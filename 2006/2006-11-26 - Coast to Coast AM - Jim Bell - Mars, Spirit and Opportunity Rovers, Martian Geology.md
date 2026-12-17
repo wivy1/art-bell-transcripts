@@ -254,7 +254,7 @@ I love to hear him again.
 Okay, buddy.
 
 [00:33:52] Caller 4 (Stephen):  
-Thank you. Take care yourself and take care of that wonderful lady and Happy holidays to you.
+Thank you. Take care of yourself and take care of that wonderful lady and Happy holidays to you.
 
 [00:33:56] Art Bell:  
 Very same to you. Take care. She is a wonderful lady. Her name is Airyn. I call her Erin. It's actually Irene. She to give you a an idea of the difference in cultures, something that I'm working very hard on. Yesterday during the program, she went to a family picnic here in Manila. She has quite a couple of brothers here in Manila, and she asked me, "Could I go?" And I said, "Of course you can go." And she here in the Philippines, we all communicate by text. We don't call each other. It's all Text back and forth, and she sent me a text during the show yesterday, and said, "Thank you for allowing me to go." And I went, "Oh, there now, there is the difference in culture for you." And I went, "Oh my God!" And I texted her back, and I said, "Hun, don't even say anything like that. You are my wife, not my employee, not I'm not your boss. Don't ever say anything like that to me again. You can do whatever you want to do. You are woman."
@@ -266,7 +266,7 @@ The thing I'm having difficulty with right now is getting her to eat. She's not 
 Okay, let's go to Andrew. I believe Andrew is in Oklahoma. Andrew, hello.
 
 [00:36:27] Caller 5 (Andrew):  
-Hi, how you doing? How you doing?
+Hi, Art. How you doing? How you doing?
 
 [00:36:29] Art Bell:  
 I'm fine.
@@ -766,7 +766,7 @@ Well, it would change certainly the tides. The Moon is a major cause of the ocea
 Oh, it sure would.
 
 [01:34:26] Jim Bell:  
-No more full moon in the sky. Some people have hypothesized that the moon actually helped life on Earth form originally by keeping the Earth's orbit stable and creating these nice tidal environments that are changing in some rhythmic pattern. It's not clear to me that if some somehow the moon were to be catastrophically yanked away from us, that it would dramatically change life on Earth. Except for you know the cycles of tides and life forms that rely on tide pools and things like that, it would dramatically affect those ecosystems. But I would wager that people
+No more full moon in the sky. Some people have hypothesized that the moon actually helped life on Earth form originally by keeping the Earth's orbit stable and creating these nice tidal environments that are changing in some rhythmic pattern. It's not clear to me that if some somehow the moon were to be catastrophically yanked away from us, that it would dramatically change life on Earth. Except for you know the cycles of tides and life forms that rely on tide pools and things like that, it would dramatically affect those ecosystems. But I would wager that people could survive.
 
 [01:35:09] Art Bell:  
 We'd survive.
@@ -960,7 +960,7 @@ Most all private funding now. People visionaries, you know, saying hey, let's lo
 It would be awfully sad if in the end we don't find anything, to contemplate the fact that of all of this, to go back to the movie Contact, what an incredible waste of space!
 
 [02:05:24] Jim Bell:  
-What a waste of space! One of my favorite lines. Yeah, you know, I agree with you, but I also think that we are just in the infancy of doing the search art. I mean, we have the technology, and we've been looking for enough time to survey a you know a tiny number of stars in our neighborhood, and this is a search that can go on for a very long time before we could get positive or negative results. Our galaxy is enormous, and it's just one of you know an enormous number of galaxies, and There may, you know, one possible end result of this may be, and it may not be possible for us to know this, but it may be the case that our galaxy and other galaxies are teeming with civilizations, advanced civilizations, and we just have no way of communicating with each other because the distances are so vast. I mean, that that's a possibility. I have no idea.
+What a waste of space! One of my favorite lines. Yeah, you know, I agree with you, but I also think that we are just in the infancy of doing the search, Art. I mean, we have the technology, and we've been looking for enough time to survey a you know a tiny number of stars in our neighborhood, and this is a search that can go on for a very long time before we could get positive or negative results. Our galaxy is enormous, and it's just one of you know an enormous number of galaxies, and There may, you know, one possible end result of this may be, and it may not be possible for us to know this, but it may be the case that our galaxy and other galaxies are teeming with civilizations, advanced civilizations, and we just have no way of communicating with each other because the distances are so vast. I mean, that that's a possibility. I have no idea.
 
 [02:06:20] Art Bell:  
 There's one other possibility, Professor, and that is that we are being visited. Now, it is very difficult to ignore all of the sightings that there have been and there continue to be. I mean, I certainly can't. I've had my own sightings. Now, these are things that are just completely inexplicable, and I suppose it could be some experimental U.S. Craft that I saw, but it certainly didn't seem that way. And maybe we are being visited. Maybe, perhaps we are being monitored. Have you ever wondered about that?
