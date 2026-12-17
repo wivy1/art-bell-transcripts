@@ -48,13 +48,19 @@ Yeah, and then you were talking about the little fellows, the little people from
 Aliens. huh.
 
 [00:25:49] Art Bell:  
-I'll bear that in mind if I should I run into one that they like strawberry ice cream. It's funny. Actually, this whole thing with Edgar is is. I had a chance, you know, with hours of talk radio, this open forum kind of thing that we have. We have not just soundbite opportunities, but you can take somebody like Edgar who's been to the moon, and you can really talk. And one of the strangest things that he said in the hours of interviewing and actually debating that he was in. And one of the most interesting things was that he had a funny, funny kind of psychological place that he was in when he was on the moon. And he remembers so little of his emotional thinking and whether he thought about what he was seeing and doing. It was kind of a strange moment for him on the moon. Well, of course, it'd be strange on the moon, but he didn't remember too much of the intense emotions that you would expect. Wasn't really odd. Wildcard line, you're on the air. Hi. Hello. Hello. Yes, sir.
+I'll bear that in mind if I should I run into one that they like strawberry ice cream. It's funny. Actually, this whole thing with Edgar is is. I had a chance, you know, with hours of talk radio, this open forum kind of thing that we have. We have not just soundbite opportunities, but you can take somebody like Edgar who's been to the moon, and you can really talk. And one of the strangest things that he said in the hours of interviewing and actually debating that he was in. And one of the most interesting things was that he had a funny, funny kind of psychological place that he was in when he was on the moon. And he remembers so little of his emotional thinking and whether he thought about what he was seeing and doing. It was kind of a strange moment for him on the moon. Well, of course, it'd be strange on the moon, but he didn't remember too much of the intense emotions that you would expect. Wasn't really odd. Wildcard line, you're on the air.
+
+[00:26:48] Caller 2 (Larry):  
+Hi. Hello. Hello.
+
+[00:26:50] Art Bell:  
+Yes, sir.
 
 [00:26:51] Caller 2 (Larry):  
-Yeah, my name is Larry, and I usually listen to you on 1110
+Yeah, my name is Larry, and I usually listen to you on 1110 KFAB.
 
 [00:26:56] Art Bell:  
-KFAB. Oh, okay.
+Oh, okay.
 
 [00:26:58] Caller 2 (Larry):  
 And yeah, I wanted to comment on this gay marriage bit.
