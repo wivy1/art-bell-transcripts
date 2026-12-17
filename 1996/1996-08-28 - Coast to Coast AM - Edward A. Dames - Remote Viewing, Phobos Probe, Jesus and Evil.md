@@ -1022,7 +1022,7 @@ Oh, all right, then I will ask you about the opposite. Scientists have puzzled, 
 I have not done any work like that using technical remote viewing. Not nothing like that. I probably have not had the interest.
 
 [01:31:44] Art Bell:  
-Uh huh. Well, all right. Then that one stays on the table, and everybody will remain puzzled. Major, stand by. We'll be right back to you. Boy, is this fascinating stuff or what? My guest is PSI TECH's Major Ed Dames. If you would like a copy of this program, and I can imagine you would, you can get one by calling one eight hundred nine one seven four two seven eight. If you want to get to the major's website, go to my website and jump `www.artbell.com`. We'll be right back, Major.
+Uh huh. Well, all right. Then that one stays on the table, and everybody will remain puzzled. Major, stand by. We'll be right back to you. Boy, is this fascinating stuff or what? My guest is PSI TECH's Major Ed Dames. If you would like a copy of this program, and I can imagine you would, you can get one by calling 1-800-917-4278. If you want to get to the major's website, go to my website and jump `www.artbell.com`. We'll be right back, Major.
 
 [01:32:23] Art Bell:  
 This is going to be a hard one. Could you look ahead to the moment of and manner of your own physical death?
