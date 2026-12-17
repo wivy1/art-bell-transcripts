@@ -223,7 +223,7 @@ I don't know whether he knew or not, but I believe it's very possible that peopl
 [00:19:20] Art Bell:  
 All right, all right. I already got that. Thank you very much. I'm going to show you something. I think it's reprehensible. Those people, as a matter of fact, is absolutely reprehensible. Those people who think that Bush ordered somehow this whole operation and the airplanes-I might add-to attack and kill thousands of Americans-that our own president did that. I'm not a big Bush fan at all. On the other hand, I'm not a big Bush opponent either. However, as I said last night, and I'll reiterate right now, I don't for one second think that this president or any other president ordered an attack that would kill thousands of Americans. And I think it's sad for those who did die that it is represented by some. I mentioned the Rense site last night, so I'm going to carry through with it right now. This is the kind of thing that I'm talking about. I just took a picture of a headline from a story that came from the Rense site. That's why I mentioned it last night. This was originally printed 9/17/04, and you'll be able to read the headline for yourself. Government insider says Bush authorized 9/11 attacks. I think the headline should be clearly legible for you to read. So if you go to `coasttocoastam.com` right now, you'll be able to see exactly what I mean in a moment or so. From the High Desert, this is Coast to Coast AM.
 
-[00:23:14] Ross Mitchell:  
+[00:23:14] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:55] Art Bell:  
@@ -703,7 +703,7 @@ Not a clue at all. Well, thank you, Art, and keep up the good work.
 [00:42:39] Art Bell:  
 Okay. Well, thank you very much for the call. And by the way, coming up in a moment, in a very few moments, is Robert Zimmerman, who wrote among other things, a book called Leaving Earth. Some we may have to do sooner or later. Some of us perhaps a little bit sooner. That's Robert Zimmerman and Leaving Earth: Space Stations, Rival Superpowers, and the Quest for Interplanetary Travel. Let's rock.
 
-[00:45:01] Ross Mitchell:  
+[00:45:01] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:42] Art Bell:  
@@ -1159,7 +1159,7 @@ And in fact, the astronauts could even repair some of its other capabilities.
 [01:26:55] Art Bell:  
 All right, Robert, hold it right there. We're at the top of the hour, and we'll be right back. We'll continue with the current Hubble trouble. Hubble's been troubled since it's been up there. Remember all the Hubble trouble headlines. Cute, huh? Anyway, to let it deorbit, to let it fail, or to get a replacement up. What do you think we ought to do? It's money out of your pocket too. From the high desert in the middle of the night, where we do biz. This is Coast to Coast AM.
 
-[01:28:38] Ross Mitchell:  
+[01:28:38] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:20] Art Bell:  
@@ -1699,7 +1699,7 @@ It was absolutely crazy. And what was more disgraceful is there were actually pe
 [02:10:37] Art Bell:  
 Let him do it. All right, let's rocket to the top of the hour, shall we? My guest is Robert Zimmerman. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:12:39] Ross Mitchell:  
+[02:12:39] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:20] Art Bell:  
