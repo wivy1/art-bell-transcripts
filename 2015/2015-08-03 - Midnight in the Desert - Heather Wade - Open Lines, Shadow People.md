@@ -5,13 +5,13 @@
 **Topics:** Open Lines, Shadow People  
 
 [00:00:31] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever the case may be, wherever you are in the world, all of which is covered by this program, Midnight in the Desert. My name is Art Bell, and we're going to have an interesting evening. I can tell already. Let me enumerate the rules. That takes about five minutes. No, it takes about one second. No bad language, and only one call per show. No bad language, one call per show. That was more seconds than that. Didn't need that many, did I? All right. I want to thank the usual people at the outset of the show. Telos for the great sound. Joe Talbot, and it is great sound. And I want to say this again. If you have not yet fitted some earbuds into whatever it is you use, oh man, you got to get to it. You really have got to get to it because we are in stereo and it sounds really good. All thanks to Telos, Keith Rowland, my webmaster, the producer position a new person in the seat. Heather Wade, welcome to Midnight in the Desert. Dr. J had a lot on his plate, however, he remains associate producer, and so he is still with us and assisting Heather, who I think is going to be dynamite in the job. The BellGab website, if you dare. People who love Art Bell got to change that name. I just can't say it. Midnight in Desert. That's another chat site. So people are asking, you know, where can I go to chat about the show? You can go to BellGab if you dare, or you can go to Midnight in Desert, and all will be well. BellGab is a little rough, vaguely lovable as always, but rough. And the stream guys who get us out there to you, `LV.net` gets it from here to there, and sales, of course, Peter Eberhardt. He is our sales guy up in Alaska, way up north.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, whatever the case may be, wherever you are in the world, all of which is covered by this program, Midnight in the Desert. My name is Art Bell, and we're going to have an interesting evening. I can tell already. Let me enumerate the rules. That takes about five minutes. No, it takes about one second. No bad language, and only one call per show. No bad language, one call per show. That was more seconds than that. Didn't need that many, did I? All right. I want to thank the usual people at the outset of the show. Telos for the great sound. Joe Talbot, and it is great sound. And I want to say this again. If you have not yet fitted some earbuds into whatever it is you use, oh man, you got to get to it. You really have got to get to it because we are in stereo and it sounds really good. All thanks to Telos, Keith Rowland, my webmaster, the producer position a new person in the seat. Heather Wade, welcome to Midnight in the Desert. Dr. J had a lot on his plate, however, he remains associate producer, and so he is still with us and assisting Heather, who I think is going to be dynamite in the job. The BellGab website, if you dare. People who love Art Bell got to change that name. I just can't say it. Midnight in Desert. That's another chat site. So people are asking, you know, where can I go to chat about the show? You can go to BellGab if you dare, or you can go to Midnight in Desert, and all will be well. BellGab is a little rough, vaguely lovable as always, but rough. And the stream guys who get us out there to you, `lv.net` gets it from here to there, and sales, of course, Peter Eberhardt. He is our sales guy up in Alaska, way up north.
 
 Okay, a little announcement. Many are asking for Brendan and Barbara, you know the GIS, Ghost Investigators Society. The 20th. Actually, we were going to have them on this week, but it now looks like it will be the 20th. But they are scheduled for then, so yay! All right, a couple of things. We are actively now. Listen very carefully. If you're a computer person, if you're an app developer, attention! If you're knowledgeable in creating both iOS and Android apps, that's a lot of knowledge. That can access our subscriber database. That's what we're doing. We need a new app. So if you can design something that would access our subscriber database of logins to securely download and play the podcasts on mobile devices, then we need you. Or if you have expertise in adapting-these are not my words- or interfacing with existing membership software to publish a secure, password-protected RSS feed to current podcast players, that might work also. Greek to me. If you're interested, send your proposals to webmaster at `artbell.com`. That's webmaster at `artbell.com`. Okay, I hope somebody out there, and I'm certain there is somebody out there that can do it.
 
 And by the way, we have announced on Facebook. I don't know if you received the announcement that the price of the show is going to $7.99 beginning August 20th. Now, not for those of you who have already subscribed as time travelers. You, as long as you maintain your membership month to month, are locked in forevermore at $5. In fact, don't panic. You can still join and become a time traveler for five bucks, and that locks you in as long as you remain current. Why are we going to $7.99? Well, because we're miserable, S.O.B., money-grubbing, you know, whatever. No, not really. Because this is a you-supported radio program, meaning, you know, if we don't have advertisements, for example, I mean, we do have them right now. We have minuscule six minutes an hour, but even if they were to go away, this was designed to be a listener-supported program, and the whole concept was to have this live program, the one we're doing right now, right? Live, live and free. That's good, and it is free. And the reason it's free is because of members like you. So there you have it.
 
-Couple of items in the news. Obama's power plant climate plan shifts to the courts. Of course, he wants to clamp down on power plants. You know, emissions. New federal plan that, if successful, would attempt to slow down global warming by dramatically shifting the way Americans get and use electricity. Touting the plan at a White House ceremony, he described his unprecedented carbon dioxide limits as the biggest step ever taken on U.S. climate. On that point, at least his opponents agreed. They denounced it, of course, as an egregious federal overreach that would spend all kinds of money on things that we shouldn't spend it on and send power prices surging. And you know, if you look at Obamacare and what that did, you got to listen to this, I guess. Former President Jimmy Carter is okay, but he has undergone a liver operation to remove a little something in his liver that shouldn't be there. They're saying he'll be fine. It really was an elective kind of thing, but you know, when a president has something like this, it's certainly worth noting. This is from the Anomalist and a chupacabra apparently has hit a Russian village. Now this is interesting. Dozens of chickens were slaughtered. The carcasses and feathers strewn about after what definitely looks like a violent encounter, and no blood. This would be a Linda item. No blood. These attacks were fast and accurate, leaving behind only one live chicken who can tell no stories, unfortunately. But they're thinking this looks very much like a chupacabra type of attack. All right. There is a prominent scientist now who I'm going to look for, Dr. Lanza is his name, and he thinks that consciousness. And I so agree to this. He thinks that consciousness may be the answer to everything. Everything. Wouldn't that be something? So we will seek him out, get him on the air, and ask all about it. All right, we're going to take a very quick break, I think, and when we get back, we're going to attempt to get to Stephen Bassett. Now I'm not sure we're going to make it for some reason he hadn't been there. But Stephen, if this music doesn't wake you up. Nothing will, buddy. Stephen Bassett, we're looking for you, and we'll be right back. This is Midnight in the Desert.
+A couple of items in the news. Obama's power plant climate plan shifts to the courts. Of course, he wants to clamp down on power plants. You know, emissions. A new federal plan that, if successful, would attempt to slow down global warming by dramatically shifting the way Americans get and use electricity. Touting the plan at a White House ceremony, he described his unprecedented carbon dioxide limits as the biggest step ever taken on U.S. climate. On that point, at least his opponents agreed. They denounced it, of course, as an egregious federal overreach that would spend all kinds of money on things that we shouldn't spend it on and send power prices surging. And you know, if you look at Obamacare and what that did, you got to listen to this, I guess. Former President Jimmy Carter is okay, but he has undergone a liver operation to remove a little something in his liver that shouldn't be there. They're saying he'll be fine. It really was an elective kind of thing, but you know, when a president has something like this, it's certainly worth noting. This is from the Anomalist and a chupacabra apparently has hit a Russian village. Now this is interesting. Dozens of chickens were slaughtered. The carcasses and feathers strewn about after what definitely looks like a violent encounter, and no blood. This would be a Linda item. No blood. These attacks were fast and accurate, leaving behind only one live chicken who can tell no stories, unfortunately. But they're thinking this looks very much like a chupacabra type of attack. All right. There is a prominent scientist now who I'm going to look for, Dr. Lanza is his name, and he thinks that consciousness. And I so agree to this. He thinks that consciousness may be the answer to everything. Everything. Wouldn't that be something? So we will seek him out, get him on the air, and ask all about it. All right, we're going to take a very quick break, I think, and when we get back, we're going to attempt to get to Stephen Bassett. Now I'm not sure we're going to make it for some reason he hadn't been there. But Stephen, if this music doesn't wake you up. Nothing will, buddy. Stephen Bassett, we're looking for you, and we'll be right back. This is Midnight in the Desert.
 
 [00:10:40] Ross Mitchell:  
 Take a walk on the wild side of midnight from the Kingdom of Nye. This is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
@@ -53,7 +53,7 @@ Oh.
 And it looked like it ducked down, almost as if it had recognized me seeing it and was trying to hide. And at first, in my mind, immediately, I thought we'd had a bunch of break-ins and it's just somebody creeping around the parking lot.
 
 [00:23:31] Art Bell:  
-Least I had a whole body. I mean, I don't want half a body of anything. That's-
+At least I had a whole body. I mean, I don't want half a body of anything. That's-
 
 [00:23:37] Caller 1 (Trey):  
 Yeah, it's not good.
@@ -174,16 +174,16 @@ For Dark Matter News, I'm Leo Ashcraft. Nearly 50,000 customers were without pow
 
 A hitchhiking robot that captured the hearts of fans worldwide met its demise in the United States. The Canadian researchers who created hitchBOT as a social experiment said that someone in Philadelphia damaged the robot beyond repair early Saturday, ending its first American tour after about two weeks. The kid-sized robot set out to travel cross country after successfully hitchhiking across Canada in 26 days last year and parts of Europe. It's immobile on its own, relying on the kindness of strangers.
 
-[00:30:35] hitchBOT:  
+[00:30:35] hitchBOT (recording):  
 Please pick me up and put me in your vehicle. I am hitchBOT, a hitchhiking robot.
 
-[00:30:40] Unknown Speaker 1:  
+[00:30:40] Unknown Speaker 1 (recording):  
 Whoa, we talked again, Debbie.
 
 [00:30:42] Leo Ashcraft:  
 Those who picked it up often passed it to other travelers or left it where others might notice it. It started in Marblehead, Massachusetts, on July 17th with its thumb raised skyward, a grin on its digital face and tape wrapped around its cylindrical head that read San Francisco or bust.
 
-[00:30:59] hitchBOT:  
+[00:30:59] hitchBOT (recording):  
 Maybe I can make a cameo appearance in a film when we get to California. I will make my big Hollywood debut. I can see it now, hitchBOT, the first robot TV star.
 
 [00:31:08] Leo Ashcraft:  
@@ -400,7 +400,7 @@ This is why I want a real witch. They know. They know about spiritual warfare, a
 Oh, absolutely.
 
 [00:42:03] Art Bell:  
-All right, thank you so very much. I appreciate your call. Good talking to you. And again, anything you want to talk about is fair game tonight. That was a good one. That was definitely a good one. Can you imagine that? A hex on the both of them. What daddy would do that to his daughter? I could understand a hex on the guy. But his own daughter. Wow. Let's go. I don't know where I'm going. It doesn't really matter. It says anonymous. Welcome to the program.
+All right, thank you so very much. I appreciate your call. Good talking to you. And again, anything you want to talk about is fair game tonight. That was a good one. That was definitely a good one. Can you imagine that? A hex on the both of them. What daddy would do that to his daughter? I could understand a hex on the guy. But his own daughter. Wow. Let's go. Oh, I don't know where I'm going. It doesn't really matter. It says anonymous. Welcome to the program.
 
 [00:42:33] Caller 4:  
 Hi, Art.
@@ -427,7 +427,7 @@ Okay. Well, it's kind of like getting out of sleep paralysis. You know, the hard
 Right. So how do you do that? How do you get rid of fear? I mean, when you see something that is pretty much not of this world, I mean, you can see through it, and you can see other parts of the room, right? It's just a figure. I don't know how you conquer that fear because it's just abnormally-
 
 [00:43:29] Caller 4:  
-What I did was the first time I saw the thing, it scared me to death. I mean, and I'm a fairly rational person, and I looked at this thing. I didn't blink, I didn't look away because I assume it was one of those things where, you know, my mind was mistaking shadows and making a shape that wasn't really there, like a coat rack looks like a guy standing there. Anyway, it wasn't that, and I never looked away from it. And the thing was standing in a stairwell, and it just kind of tipped back. And you know, I got up, I turned all the lights, I got a gun, I freaked out. Next day, I was telling a buddy at work about it, and I never heard tell of a shadow person my entire life. And I was describing it to him, and he said, "You know, that's a real thing. You could look it up on the internet. People have seen these things." So I went home and looked it up. I thought, well, this is horrible. So the more research I did, I never found anybody got hurt by one. There was never, you know, nobody was sent to hospital by shadow person. So I was resolved that the next time I saw one, I was going to do the same thing I did with sleep paralysis. It didn't hurt me the first time I saw it. I'm just going to assume it's not going to hurt me the second time I see it. I'm going to relax.
+What I did was the first time I saw the thing, it scared me to death. I mean, and I'm a fairly rational person, and I looked at this thing. I didn't blink, I didn't look away because I assume it was one of those things where, you know, my mind was mistaking shadows and making a shape that wasn't really there, like a coat rack looks like a guy standing there. Anyway, it wasn't that, and I never looked away from it. And the thing was standing in a stairwell, and it just kind of tipped back. And you know, I got up, I turned all the lights, I got a gun, I freaked out. Next day, I was telling a buddy at work about it, and I never heard tell of a shadow person my entire life. And I was describing it to him, and he said, "You know, that's a real thing. You could look it up on the internet. People have seen these things." So I went home and looked it up. I thought, well, this is horrible. So the more research I did, I never found anybody that got hurt by one. There was never, you know, nobody was sent to a hospital by a shadow person. So I was resolved that the next time I saw one, I was going to do the same thing I did with sleep paralysis. It didn't hurt me the first time I saw it. I'm just going to assume it's not going to hurt me the second time I see it. I'm going to relax.
 
 [00:44:35] Art Bell:  
 And so you did.
@@ -484,7 +484,7 @@ So I don't know. You're talking this relaxation stuff. You're going to have to d
 Well, well, yes and no. Now that I knew what I was dealing with, me do a little more research, and I could well the internet's your friend. But I went and did a little more research, and found out this was another common experience that people, many people, had had. And again, nobody had been hurt by one of these things.
 
 [00:46:14] Art Bell:  
-Sometimes the internet's your friend. I remember back when I started this whole damn topic in the first place, long ago. I went looked it up on the internet, and all it had was terrifying pictures of these shadow people. I didn't even think it was real when somebody first brought it up. I said shadow person. Yeah, no, I. It's all over the internet.
+Sometimes the internet's your friend. I remember back when I started this whole damn topic in the first place, long ago. I went and looked it up on the internet, and all it had was terrifying pictures of these shadow people. I didn't even think it was real when somebody first brought it up. I said shadow person. Yeah, no, I. It's all over the internet.
 
 [00:46:35] Caller 4:  
 But anyway, the way to get rid of it is positivity, and I. That sounds kind of cliched. The way I got rid of it was with Howard Jones music and '80s comedies. But it kind of feeds on. It seemed to get worse the more afraid I was, but the less consumed. Because at the time when I was seeing these things, I was you know I was miserable. My life sucked, and I was upset about a few things, and it seemed to kind of show up more often the angrier I was. So I consumed myself with, you know, I made sure I wasn't watching anything dark on television. I surrounded myself with you know upbeat music, and anyway, it just kind of went away after that. Like, I still see one occasionally, but I'm not afraid of it. It doesn't bother me. It's not this, but it seems to be. You need to relax.
@@ -673,7 +673,7 @@ Absolutely.
 And B, he's much more interested in having communication with them than he is in doing the things he did years ago.
 
 [00:57:12] Caller 6 (Stephen):  
-Absolutely. What I've gleaned from what he said is that he's more interested in less listen to disclosure because he doesn't think that's really a viable possibility, or not so much that, but so much he thinks that.
+Absolutely. What I've gleaned from what he said is that he's more interested in less listen to disclosure because he doesn't think that's really a viable possibility, or not so much that, but so much as he thinks that.
 
 [00:57:28] Art Bell:  
 You know, that's what we were going to do tonight. We were going to have Stephen Bassett on, right? He's been working on this disclosure project for years and years and years. And frankly, I was going to ask him at the beginning of the interview, Stephen, while I applaud your efforts, I don't think we're ever going to know. It's never going to be disclosed, unless I don't know, unless some president comes forward. Maybe Trump, somebody who is, you know, just immune to the talk. And maybe Trump would be immune to the talk that all presidents are apparently given.
@@ -688,7 +688,7 @@ It's all fun watching, anyway. I just can't.
 Absolutely, it's my favorite time of the year.
 
 [00:58:15] Art Bell:  
-Favorite time, yeah.
+I can't wait for the debate. Favorite time, yeah.
 
 [00:58:16] Caller 6 (Stephen):  
 Election season, it's always great.
@@ -739,7 +739,7 @@ Well, yeah, just sitting here having a beer, thinking about the shadow people th
 Okay, here's my theory, and you're welcome to either reject it or explore it. It is that once you've stared at a computer screen long enough with that refresh frequency.
 
 [01:02:14] Caller 8 (Cameron):  
-Well, that's what I was getting to. Might not be that; it could be something electromagnetic with the screen or the lighting. But like, what was it, Van Gogh or somebody who painted all those pictures with the eerie blue hue to it?
+Well, that's what I was getting to. It might not be that; it could be something electromagnetic with the screen or the lighting. But like, what was it, Van Gogh or somebody who painted all those pictures with the eerie blue hue to it?
 
 [01:02:27] Art Bell:  
 Right.
@@ -787,7 +787,7 @@ Take the time to look into them when you're not busy.
 Thank you very very much for the call. When I'm not busy, goodness, when is that? When you do a radio program, you're pretty busy a lot of the time. Going outside the country, I think to Ireland. Hello there.
 
 [01:04:05] Caller 9 (Liam):  
-My name's Liam, calling from Cork, Ireland. Correct.
+My name's Liam, I'm calling from Cork, Ireland. Correct.
 
 [01:04:08] Art Bell:  
 Cork, Ireland, and you're bored. It says bored.
@@ -829,7 +829,7 @@ Yeah.
 Midnight in the Cemetery is pretty good.
 
 [01:05:08] Caller 9 (Liam):  
-Thinking about it for a while.
+I've been thinking about it for a while.
 
 [01:05:10] Art Bell:  
 But you know, the traditional name has been Ghost to Ghost, right?
@@ -874,7 +874,7 @@ Count your lucky Irish stars. That's what I would say.
 So far, I don't have any.
 
 [01:06:11] Art Bell:  
-All right. Thank you very much. You know, one of the cool things about being on the program is that there is about a 30-second time differential between when we actually talk to you live and then when you finish your call. If you turn your radio on or your stream or whatever, you will hear your call. You'll hear the last at least 30 seconds of your call. So once again, that gentleman from Ireland, if you're outside the country, we'd love to have you. You're probably, if it's in Europe, having cup coffee right now or tea, and you're welcome to call us at MITD 55 on Skype. MITD 55. Let us go to. Well, no, we better not. I guess I better get it out of the way. We've got a break coming up, so let me do that. We're in open lines, and we're talking about anything you want. Now, I did bring up the subject of shadow people because I just couldn't keep it inside any longer. I'm Art Bell. This is Midnight in the Desert.
+All right. Thank you very much. You know, one of the cool things about being on the program is that there is about a 30-second time differential between when we actually talk to you live and then when you finish your call. If you turn your radio on or your stream or whatever, you will hear your call. You'll hear the last at least 30 seconds of your call. So once again, that gentleman from Ireland, if you're outside the country, we'd love to have you. You're probably, if it's in Europe, having a cup of coffee right now or tea, and you're welcome to call us at MITD 55 on Skype. MITD 55. Let us go to. Well, no, we better not. I guess I better get it out of the way. We've got a break coming up, so let me do that. We're in open lines, and we're talking about anything you want. Now, I did bring up the subject of shadow people because I just couldn't keep it inside any longer. I'm Art Bell. This is Midnight in the Desert.
 
 [01:08:44] Ross Mitchell:  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
@@ -949,7 +949,7 @@ Actually, yes, they are. Sorry, as soon as you want to make a call, they want to
 I bet it was. What would you, if you had to guess about what it, what was that? An entity, a ghost, a shadow person?
 
 [01:11:11] Caller 10 (Michelle):  
-It had solid form. It was there. I don't think it was a ghost. Somehow, I don't think it was a shadow person. To this day, I don't know what it was. And I'll tell you another experience is when I was in my early 20s. I was living in the city in Sydney with my boyfriend, and I woke up one morning, went and had a shower, and I found a whole of squiggles, like somebody had been drawing with red Texta or red pen on my stomach. Now I'm a black girl, and so but it was very very bright.
+It had solid form. It was there. I don't think it was a ghost. Somehow, I don't think it was a shadow person. To this day, I don't know what it was. And I'll tell you another experience is when I was in my early 20s. I was living in the city in Sydney with my boyfriend, and I woke up one morning, went and had a shower, and I found a whole lot of squiggles, like somebody had been drawing with red Texta or red pen on my stomach. Now I'm a black girl, and so but it was very very bright.
 
 [01:11:54] Art Bell:  
 Wow.
@@ -1009,7 +1009,7 @@ And I wanted to mention the fact that I had that one time about 30 years ago whe
 Right.
 
 [01:13:48] Caller 11:  
-And I never spent money on it, and so I, you know, I bought two tickets, and everybody was like, "Well, who's the winner? Who's the winner?" And I go, " I am." And they were like, "Well, how do you know?" And I go, "Well, the ticket's in my pocket. I just know." And I did win, so that confirms your, you know, your story with the car. But as far as the ghost thing, there's a place in south of Buffalo. It's Jamestown, and it's called Lily Dale.
+And I never spent money on it, and so I, you know, I bought two tickets, and everybody was like, "Well, who's the winner? Who's the winner?" And I go, "I am." And they were like, "Well, how do you know?" And I go, "Well, the ticket's in my pocket. I just know." And I did win, so that confirms your, you know, your story with the car. But as far as the ghost thing, there's a place in south of Buffalo. It's Jamestown, and it's called Lily Dale.
 
 [01:14:16] Art Bell:  
 Right.
@@ -1018,10 +1018,10 @@ Right.
 I've gone there for seminars, and when you're dealing with spiritualism and mediumship, and they have prayers that you can open the door to communication, and they train you to become intuitive. I mean, we all are. But there's a prayer, and I don't know if you know if do you want me to give you the prayer over the air?
 
 [01:14:40] Art Bell:  
-I'll tell you what. Email it to me. I don't have. I'm.
+I'll tell you what. Email it to me. I don't have control.
 
 [01:14:45] Caller 11:  
-I'm. You know what? It's a real simple one. You surround yourself with God's white. I always say a prayer when I'm driving. Almighty God, surround me with the white light of Your protection, three times for body, soul, and mind.
+You know what? It's a real simple one. You surround yourself with God's white light. I always say a prayer when I'm driving. Almighty God, surround me with the white light of Your protection, three times for body, soul, and mind.
 
 [01:14:56] Art Bell:  
 How about trying to keep those idiots away from me?
@@ -1093,7 +1093,7 @@ How are you this evening?
 I'm fine. Perplexed, but fine. Fine.
 
 [01:17:42] Caller 12 (Matt):  
-Glad to hear that. Well, my name is Matt, and I am calling from Johnstown, Pennsylvania. And that's why I start by saying that it is an extreme honor to be able to speak with you. So thank you very much for taking my call.
+Glad to hear that. Well, my name is Matt, and I am calling from Johnstown, Pennsylvania. And that's why I just want to start by saying that it is an extreme honor to be able to speak with you. So thank you very much for taking my call.
 
 [01:17:51] Art Bell:  
 It's an honor to be here to take it. Believe me, I am so glad to be here.
@@ -1129,7 +1129,7 @@ Right. Well, be that as it may, she discusses more about the collapse and what h
 Oh yes.
 
 [01:19:12] Caller 12 (Matt):  
-Okay. Right. Yeah. She references the Hutchison effect, and believe me, her research and her looking into this is so extensive. I wouldn't be able to do it justice here with this few short minutes I have with you. But she's a fascinating guest. She's also caught the eye of many people, including Richard C. Hoagland, who's looked into this, and I don't know if you can say that he is a convert to her line of thinking, but I mean it definitely, you know, caught his attention.
+Okay. Right. Yeah. She references the Hutchison effect, and believe me, her research and her looking into this is so extensive. I wouldn't be able to do it justice here with this few short minutes that I have with you. But she's a fascinating guest. She's also caught the eye of many people, including Richard C. Hoagland, who's looked into this, and I don't know if you can say that he is a convert to her line of thinking, but I mean it definitely, you know, caught his attention.
 
 [01:19:39] Art Bell:  
 Well, are you aware of the fact that he's got a show that follows mine?
@@ -1223,7 +1223,7 @@ Oh.
 What's the subject?
 
 [01:30:04] Art Bell:  
-Well, the subject is whatever you want it to be. Now we were talking about shadow people or whatever the hell they are. But we can talk about anything you want.
+Well, the subject is whatever you want it to be. Now we were talking about shadow people or whatever in the hell they are. But we can talk about anything you want.
 
 [01:30:16] Caller 14:  
 Okay. Well, first, can I give a plug for our new Art Bell Time Travelers Facebook page?
@@ -1256,7 +1256,7 @@ I hope so, and we're having fun, and we're enjoying you, and we missed you so mu
 Thank you so much.
 
 [01:31:23] Caller 14:  
-And we're hearing you on shortwave here too. Ted Randall's got it playing, you know, 5085,
+And we're hearing you on shortwave here too. Ted Randall's got it playing, you know, on 5085,
 
 [01:31:32] Art Bell:  
 Right?
@@ -1316,7 +1316,7 @@ Hi. Does it count if it's a time traveler story about a child seeing a time trav
 All right,
 
 [01:33:33] Caller 16:  
-I've been wanting to tell you this story for years. When I was still a girl, nine years old, I believe I saw a time traveler.
+I've been wanting to tell you this story for years. When I was still a little girl, nine years old, I believe I saw a time traveler.
 
 [01:33:41] Art Bell:  
 Well, wait a minute. Let me qualify you first. Now this is a time traveler's line. Are you a time traveler?
@@ -1334,7 +1334,7 @@ Well, I believe I did.
 All right.
 
 [01:33:58] Caller 16:  
-I was in my backyard, and I was about nine years old, and it was after dinner. I was pulling up my bike out of our cellar, the cellar stairs, and I turned back and I looked behind me, and there was a man standing in my backyard about thirty feet. There was no way he could have gotten in there, and he looked kind of shocked or kind of confused.
+I was in my backyard, and I was about nine years old, and it was after dinner. I was pulling up my bike out of our cellar, the cellar stairs, and I turned back and I looked behind me, and there was a man standing in my backyard about 30 feet. There was no way he could have gotten in there, and he looked kind of shocked or kind of confused.
 
 [01:34:23] Art Bell:  
 Yeah, but what makes him a time traveler?
@@ -1346,7 +1346,7 @@ He was out. He was out of time. His clothing was out of time.
 Oh.
 
 [01:34:29] Caller 16:  
-His were like in the '50s, and this was like 1977, 1978, and he had like a haircut that you would have in the '50s, and a type of shirt and khaki pants. And then, as I was pulling the bike out, I looked back, I saw him. Looked forward again, and then I realized, wait a minute, there's something wrong. I turned back around, and he was gone. And there was no way he could have left my yard. There was no way he was too far from the gate.
+His clothes were like in the '50s, and this was like 1977, 1978, and he had like a haircut that you would have in the '50s, and a type of shirt and khaki pants. And then, as I was pulling the bike out, I looked back, I saw him. Looked forward again, and then I realized, wait a minute, there's something wrong. I turned back around, and he was gone. And there was no way he could have left my yard. There was no way he was too far from the gate.
 
 [01:35:00] Art Bell:  
 Okay, well, I'm gonna thank you. I'm gonna let you slip through barely on that. I really want. Now I'm gonna be strict about this. That line that I gave out is for time travelers only. All right. Let me give you the number again, so you don't make a mistake. You better be a time traveler if you call this line. It is area code 575-208-7787. Non time travelers, well, I've got a little button here, and I can send 130,000 volts right through this phone line. So the potential danger for you extends beyond being hung up on. Time travelers only. Kurt, hello, on Skype, you're on the air. Hello, Kurt. No.
@@ -1406,7 +1406,7 @@ It was the same age as I was as a sophomore. But it was a spitting image. Even D
 Right. So, in other words, you met your- I believe you. Thank you very much. No need to swear. I believe you met yourself twice. Outside the country, we go. Hello, Raymond.
 
 [01:38:30] Caller 18 (Raymond):  
-How we doing?
+How are we doing?
 
 [01:38:31] Art Bell:  
 It's going well. Where are you, my friend?
@@ -1550,7 +1550,7 @@ And they could do it for both the uplink and the downlink.
 How do you get to it?
 
 [01:43:35] Caller 19 (Plasmon Polariton):  
-Well, first of all, what's happening now is is about to be destroyed by a move in Congress started by a bill introduced by Senator Mark Warner in Virginia, unfortunately, that wants to take the UHF TV spectrum, which is the largest spectrum grant ever given to the American public in 1952, and repackage it and remove all the white spaces so we can't have them. And I would like your listeners to think seriously about how nice it would be to have about you know 15 or 16 TV channels' worth of spectrum in your portable device.
+Well, first of all, what's happening now is it's about to be destroyed by a move in Congress started by a bill introduced by Senator Mark Warner in Virginia, unfortunately, that wants to take the UHF TV spectrum, which is the largest spectrum grant ever given to the American public in 1952, and repackage it and remove all the white spaces so we can't have them. And I would like your listeners to think seriously about how nice it would be to have about you know 15 or 16 TV channels' worth of spectrum in your portable device.
 
 [01:44:10] Art Bell:  
 Okay, well, you are aware that I mean most of the companies providing internet now, along with phone service, are increasing drastically the amount of data that you can get. And I'll tell you a little secret. If you call them up and say, "Listen, you know, I'm kind of fed up. I'm thinking of canceling," they will send you over to a retention person who probably will increase by a gigabit or more how much they give you just to save you.
@@ -1610,13 +1610,13 @@ No, no. Yeah, exactly. I went to the Indianapolis 500 on Salvia divinorum, and I
 Really?
 
 [01:48:41] Caller 20:  
-I see the last lap, the checkered flag. This is coming down. People are going crazy in the stands, waving their flags, and turn to the left. I can see these old cars coming. I'm like, "Wow, man, this is too much." I'm not even really a race fan. I'm thinking this is fantastic. And I wanted to tap somebody on the shoulder and say, "Here's my phone number. Call me in ten minutes. I'll be back."
+I see the last lap, the checkered flag. This is coming down. People are going crazy in the stands, waving their flags, and turn to the left, and I can see these old cars coming. I'm like, "Wow, man, this is too much." I'm not even really a race fan. I'm thinking this is fantastic. And I wanted to tap somebody on the shoulder and say, "Here's my phone number. Call me in ten minutes. I'll be back."
 
 [01:49:05] Art Bell:  
 Okay.
 
 [01:49:05] Caller 20:  
-I've also gone back to 1950s on salvia divinorum, and it's pretty common.
+I've also gone back to the 1950s on salvia divinorum, and it's pretty common.
 
 [01:49:09] Art Bell:  
 All right. Pretty common. I want to ask you a couple of questions, please. One is, by what method, if you can tell us, do you travel in time?
@@ -1721,7 +1721,7 @@ That's right.
 Okay, so my second question is, I know that you haven't been actively pursuing it, but are you aware of any other terrestrial radio stations across the country that have expressed interest in picking up your show as an affiliate?
 
 [01:52:53] Art Bell:  
-Yes, yes, yes. We have. Ooh. Well, you know what? We're not. You're absolutely right. We're not aggressively pursuing it. We haven't called any of these stations that have joined us. They all came to us, and I'm still not sure. I mean, I guess it's cool, but you know, this is such an experiment we're doing. I don't know what direction we're going to go. Ultimately, maybe you know the commercials will go and we'll be listener supported. I don't know. Sure, you know everything's open.
+Yes, yes, yes. We have. Ooh. Well, you know what? We're not. You're absolutely right. We're not aggressively pursuing it. We haven't called any of these stations that have joined us. They all came to us, and I'm still not sure. I mean, I guess it's cool, but you know, this is such an experiment we're doing that I don't know what direction we're going to go. Ultimately, maybe you know the commercials will go and we'll be listener supported. I don't know. Sure, you know everything's open.
 
 [01:53:26] Caller 21 (Michael):  
 I think that having terrestrial stations gives you a larger audience, certainly, right?
@@ -1754,10 +1754,10 @@ He's always above board, right?
 Or he just can't help reacting, can he?
 
 [01:54:50] Caller 21 (Michael):  
-No, he can't. He's scared, and why wouldn't he be? You're Art Bell, and he's not,
+No, he can't. He's scared, and why wouldn't he be? You're Art Bell, and he's not, right?
 
 [01:54:53] Art Bell:  
-Right? Yeah. Well, I hear that he's crowd funded his way to the star system Tumerik, where he'll probably attempt a landing on the planet.
+Yeah. Well, I hear that he's crowdfunded his way to the star system Tumerik, where he'll probably attempt a landing on the planet.
 
 [01:55:03] Art Bell:  
 At 11:11, I'm sure.
@@ -1847,7 +1847,7 @@ I see. Okay. And your son was when?
 2060\.
 
 [01:58:54] Art Bell:  
-2060\. Okay. I guess your son could be that age. And you actually, how did you do it? That's first question.
+2060\. Okay. I guess your son could be that age. And you actually, how did you do it? That's the first question.
 
 [01:59:04] Caller 23 (Frank):  
 Well, as I say, he arranged it. And the reason that I'm calling before I answer your question is because he's very interested in revealing some facts about the future that might cause a spinoff in the space-time continuum and provide other possibilities for alternative futures.
@@ -1982,7 +1982,7 @@ Good. I like that last comment there.
 Well.
 
 [02:07:20] Caller 25 (Cam):  
-Hey, what a great show! Who needs a guest when you got all these callers?
+Hey, what a great show! Who needs a guest when you've got all these callers?
 
 [02:07:23] Art Bell:  
 Well, there is that.
@@ -2021,10 +2021,10 @@ Well, let me tell you, your audio here is like you're sitting next to me. That's
 Oh well, great thanks.
 
 [02:08:04] Art Bell:  
-You're very well.
+You're very welcome.
 
 [02:08:05] Caller 25 (Cam):  
-With when I hear you over my mixer, I just turned it down. You sound like you're sitting in my room with me too. So
+When I hear you over my mixer, I just turned it down. You sound like you're sitting in my room with me too. So
 
 [02:08:10] Art Bell:  
 There you have it.
@@ -2060,7 +2060,7 @@ But I mean, if you if he's tall and you really thought he was Bigfoot, you know,
 Yeah, it's a good point, and I really appreciate it. Anything else?
 
 [02:09:17] Caller 25 (Cam):  
-Well, my shadow cat story. I bought my house some years ago, and it's an older house. And I had my friend with me. We were taking out a temporary wall, and we pulled back the ugly paneling, and we both saw this what we thought was a cat jump out from behind the paneling in the wall and run out the front. But when we both acknowledged it to each other, we realized first of all it had no solid form. It was black. It was kind of fuzzy, and it dissipated once it got out of the room.
+Well, my shadow cat story. I bought my house some years ago, and it's an older house. And I had my friend with me, and we were taking out a temporary wall, and we pulled back the ugly paneling, and we both saw this what we thought was a cat jump out from behind the paneling in the wall and run out the front. But when we both acknowledged it to each other, we realized first of all it had no solid form. It was black. It was kind of fuzzy, and it dissipated once it got out of the room.
 
 [02:09:48] Art Bell:  
 Ooh, that's weird.
@@ -2208,7 +2208,7 @@ CNN has reported that worms can invade your brain if you eat this common food. O
 While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART, that's 1-952-225-5278.
 
 [02:19:17] Art Bell:  
-Some of you feel I gave the guy with the son on Mars short shrift. Maybe he can call back. About that, we'll bend the rule for that. Maybe I should have listened a little more. It just-I don't know. It caught me as unlikely, but one never knows. This is Midnight in the Desert, and one with this really never knows. Back now to-is it? Help me pronounce your name. Is it Ido or Ido? Hello?
+Some of you feel I gave the guy with the son on Mars short shrift. Maybe he can call back. How about that? We'll bend the rule for that. Maybe I should have listened a little more. It just-I don't know. It caught me as unlikely, but one never knows. This is Midnight in the Desert, and one with this really never knows. Back now to-is it? Help me pronounce your name. Is it Ido or Ido? Hello?
 
 [02:19:53] Caller 27 (Carlin):  
 Hello.
@@ -2250,7 +2250,7 @@ We have archives, and you can go back and listen to old shows. Pretty cool.
 Cool. I'd love to hear this again because I really didn't think I'd get through.
 
 [02:20:39] Art Bell:  
-Okay, if you go to `ArtBell.com`, that's my name. A R T B E L `L.com`. Sign up there, and right now it's five bucks, and then you get grandfathered in at five bucks. It's really cool.
+Okay, if you go to `artbell.com`, that's my name. A R T B E L L dot com. You can sign up there, and right now it's five bucks, and then you get grandfathered in at five bucks. It's really cool.
 
 [02:20:53] Caller 27 (Carlin):  
 Cool. That no, that sounds good to me because no, I want to support your show. It's awesome that you're back.
@@ -2307,7 +2307,7 @@ And I just thought it was a very cool subject. You might be able to get somebody
 I would. I'd love to. You're in a better place to you know get that person for me than I am.
 
 [02:22:07] Caller 27 (Carlin):  
-It sounds good. Yeah. I can't really get much information up, but I'll send you links if I find something. You know.
+It sounds good. Yeah. I can't really get much information on it, but I'll send you links if I find something. You know.
 
 [02:22:11] Art Bell:  
 Would you please?
@@ -2517,7 +2517,7 @@ Well, I sent you an email at artbell at artbell dot com with the four versions o
 No, no, no, no, no. What I'm asking for is actual renderings of what you came up with. If viewed,
 
 [02:29:37] Caller 28:  
-There are schematic drawings. I'm blind and I can't do much good artwork, but I have what's a computer generated pictures of the maps. And what's interesting is at first the maps came out as if it had been hoaxes, but I found out what happened is the photos weren't hoaxes at all. The scene was very real. What happened was people had doctored some of the pictures to make the details in the formation show up in perspective. And they took the pictures off of the picture, as it were, turned them into rectangles, put in the details, and then tried to put them back in perspective again. And they didn't put them back exactly where they had taken them from, and that ruined those pictures. Of course,
+There are schematic drawings. I'm blind and I can't do much good artwork, but I have what's a computer generated pictures of the maps. And what's interesting is at first the maps came out as if it had been hoaxes, but I found out what happened is that the photos weren't hoaxes at all. The scene was very real. What happened was people had doctored some of the pictures to make the details in the formation show up in perspective. And they took the pictures off of the picture, as it were, turned them into rectangles, put in the details, and then tried to put them back in perspective again. And they didn't put them back exactly where they had taken them from, and that ruined those pictures. Of course,
 
 [02:30:27] Art Bell:  
 Yes.
@@ -2535,7 +2535,7 @@ Well, it's in the email I sent you. If you can give me a subject header you want
 Crop formation phone call.
 
 [02:30:53] Caller 28:  
-Okay, all right. I would love to be on Midnight in the Desert to be interviewed about this project. I put a lot of time and energy in.
+Okay, all right. I would love to be on Midnight in the Desert to be interviewed about this project because I put a lot of time and energy into it.
 
 [02:31:00] Art Bell:  
 I can understand, and that might happen. Thank you very, very much for the call. And what he is saying makes so much sense. It's almost like Contact. You remember Contact when they were trying to figure out how it all fit together, and it turned out to be a three-dimensional thing, and you had to put it together. And until you put it together, it made no sense at all. Makes sense? Okay, so many things ringing here. Let's try for Dale on Skype. Hello, Dale, are you there?
@@ -2547,7 +2547,7 @@ Hey,
 Hey, Dale,
 
 [02:31:40] Caller 29 (Dale):  
-How you doing, Art?
+How are you doing, Art?
 
 [02:31:41] Art Bell:  
 Very well.
@@ -2559,7 +2559,7 @@ Wow, this is awesome. I, the first time I remember talking to you, I had been li
 Sure, sure,
 
 [02:31:59] Caller 29 (Dale):  
-And that captivated me. It was like two or three hours of this amazing story. But I wanted to talk about you. You were talking about shadow creatures earlier, and got me to thinking. I'm an electrical engineer. And I'm wondering what substances are made out of, or do they only manifest as something in the electromagnetic spectrum? And then I'm wondering how could we interact with them.
+And that captivated me. It was like two or three hours of this amazing story. But I wanted to talk about you. You were talking about shadow creatures earlier, and it got me to thinking. I'm an electrical engineer. And I'm wondering what substance they're made out of, or do they only manifest as something in the electromagnetic spectrum? And then I'm wondering how could we interact with them.
 
 [02:32:25] Art Bell:  
 I want all the same answers, buddy. I want all the same answers. I can tell you that I could see about halfway through it. In other words, stuff in the background behind it was about half as visible as it should have been with the amount of light in the room. Follow me?
