@@ -26,7 +26,7 @@ It's kind of a long story. Let me think. I you know sort of as a journalist, I w
 Right.
 
 [00:22:17] John Chambers:  
-And I expected that the speakers would be you know rather elderly people of von Däniken's generation. I was fascinated by the subject, of course. I got up there, and there were a whole bunch of young, brilliant speakers-half from America, the other half from Germany, mostly Germany and Switzerland. Fellow named Peter Krassa, they got up from Austria, and they gave a talk about Father Ernetti's Chronovisor. And Peter had just published a book on Father Ernetti's Chronovisor. I had never heard of this before. And at that time, I was starting a publishing company, and it occurred to me that maybe I should buy the rights to this book and translate it into English. It was an astonishing subject.
+And I expected that the speakers would be you know rather elderly people of von Däniken's generation. I was fascinated by the subject, of course. I got up there, and there were a whole bunch of young, brilliant speakers-half from America, the other half from Germany, mostly Germany and Switzerland. A fellow named Peter Krassa, they got up from Austria, and they gave a talk about Father Ernetti's Chronovisor. And Peter had just published a book on Father Ernetti's Chronovisor. I had never heard of this before. And at that time, I was starting a publishing company, and it occurred to me that maybe I should buy the rights to this book and translate it into English. It was an astonishing subject.
 
 [00:23:01] Art Bell:  
 Well, then it hit you exactly the way it did me. I went, "Oh my God! This really could be true." And if the Vatican really did have such thing, what would they do with it? You bet! Exactly what it is said here, they allegedly did.
@@ -161,7 +161,7 @@ Yes, apparently that's exactly what it was. Although I don't know exactly the ap
 Hundred books. All right, but still, there must have been this moment, John, when Father Ernetti had perfected to the degree that he had the chronovisor, and then he must have gone to the Vatican. He must have started upstairs, saying, "Look, I'm a priest, and I have invented a way to look at the past. What does the Vatican want me to do?"
 
 [00:34:54] John Chambers:  
-Well, likely he did something like that. You know, the last maybe ten fifteen years of his life, he stopped talking about the chronovisor. And François Brune, in his first book, and also in a new book that's come out, says he thinks that the Vatican told him to stop talking, and then told him not to tell people that the Vatican had told him to stop talking, and but you know the thing is that one of the reasons why I got so interested is that you begin to think about. I'm sure you thought about this for years. The implications of time travel, of course, the power that it would bestow on the possessor and how powerful.
+Well, likely he did something like that. You know, for the last maybe ten fifteen years of his life, he stopped talking about the chronovisor. And François Brune, in his first book, and also in a new book that's come out, says he thinks that the Vatican told him to stop talking, and then told him not to tell people that the Vatican had told him to stop talking, and but you know the thing is that one of the reasons why I got so interested is that you begin to think about. I'm sure you thought about this for years. The implications of time travel, of course, the power that it would bestow on the possessor and how powerful.
 
 [00:35:32] Art Bell:  
 Yeah, well, this is not. Yeah, but this is not exactly.
@@ -288,7 +288,7 @@ I don't know what to believe, Art. I know that François Brune he got brought ou
 Yes,
 
 [00:45:28] John Chambers:  
-She thought that she thought that maybe this this was not this was this was not genuine that Ernetti could have put it together. She had offered certain proofs for not proofs, but certain bits of evidence to suggest, very mildly, suggest that.
+She thought that she thought that maybe this this was not this was this was not genuine that Ernetti could have put it together. She had offered certain little proofs for not proofs, but certain bits of evidence to suggest, very mildly, suggest that.
 
 [00:45:41] Art Bell:  
 All right, in other words, to say that Ernetti lied about all of this is what that would be saying.
@@ -891,7 +891,7 @@ I want to tell you about an experience I had maybe a year ago, in a Walmart. I w
 You really of a Walmart. We're going to get a big new 177,000 foot square foot a super Walmart here in little Pahrump, Nevada, and we're all waiting for it. So, so you're telling me you can have a cool experience in a Walmart, huh?
 
 [01:21:19] Caller 5:  
-Yeah. Well, what it was, it on the surface it looked like it could have been an ordinary happening, but it was just so unusual that you wouldn't think of it as happening in every day. I was in there with my girlfriend. She was looking at something. We were near the entrance, and I saw a woman walk in. She's pushing an empty shopping cart,
+Yeah. Well, what it was, it on the surface it looked like it could have been an ordinary happening, but it was just so unusual that you wouldn't think of it as happening in every day. I was in there with my girlfriend. She was looking at something. We were near the entrance, and I saw a woman walk in. She was pushing an empty shopping cart,
 
 [01:21:38] Art Bell:  
 Right?
@@ -1389,7 +1389,7 @@ Two three times a week, and I tried to explain it to a few people. And the only 
 And you explained that you told him about that.
 
 [01:48:20] Caller 12 (Gilbert):  
-Well, and I did. And he said, "Did you have migraines after this?" And I said, "Always, always within a day or so." And he said, "That was some type of premonition that you're having a migraine." I don't know to understand that doesn't make any sense to me. But I would always have migraines sometime within a 24 hour period after that. And I tell you, I'm shaking right now talking about this. But it stopped when I was. It stopped when I was about twelve or thirteen years old. Thank God and thank Jesus, you know, for whatever stopped it, because I probably would have lost it in today's world as fast things are moving today. You know, you know, it was a rather slow world in the sixties and seventies. Yeah, it's already like today.
+Well, and I did. And he said, "Did you have migraines after this?" And I said, "Always, always within a day or so." And he said, "That was some type of premonition that you're having a migraine." I don't know to understand that doesn't make any sense to me. But I would always have migraines sometime within a 24 hour period after that. And I tell you, I'm shaking right now talking about this. But it stopped when I was. It stopped when I was about twelve or thirteen years old. Thank God and thank Jesus, you know, for whatever stopped it, because I probably would have lost it in today's world as fast things are moving today. You know, you know, it was a rather slow world in the sixties and seventies. Yeah, it's already like compared to today.
 
 [01:49:03] Art Bell:  
 That's right. It's like fast forward today.
@@ -1558,7 +1558,7 @@ Okay. It says basically how how's this for innovative marketing techniques? Disn
 Yeah, that'd be serious marketing, all right. But that doesn't that does not affect the mystery of the crop circles to me because they've been going on before. Signs was the gleam in any movie producer's whatever wherever they get their gleam. You follow me? They've been going on for a long time now. So
 
 [01:57:21] Caller 14 (Eric):  
-I just thought possibly could be one of those. Could not.
+I just thought possibly it could be one of those. Could not.
 
 [01:57:24] Art Bell:  
 Does that look like a Disney crop circle?
@@ -1891,7 +1891,7 @@ And I had the girls at home. We was looking at TV and just watching TV waiting f
 Oh.
 
 [02:13:21] Caller 17 (Don):  
-And the strangest thing, my girls heard it too, and they both looked at me and they said, "Dad, is a mom out eating dinner with the teacher friends?" And I said, "Yeah." She said, "Well, I heard her call your name." And I don't want to. I don't want them to get frightened. So I said, "Well, you might have been hearing things," but I heard it. It was clear, loud and clear. Matter of fact, I almost responded to it. So I walked to the other side of the house because I figured that something must be wrong for her to call my name like that.
+And the strangest thing, my girls heard it too, and they both looked at me and they said, "Dad, is a mom out eating dinner with the teacher friends?" And I said, "Yeah." She said, "Well, I heard her call your name." And I don't want to. I don't want them to get frightened. So I said, "Well, you might have been hearing things," but I heard it. It was clear, loud and clear. As a matter of fact, I almost responded to it. So I walked to the other side of the house because I figured that something must be wrong for her to call my name like that.
 
 [02:13:48] Art Bell:  
 Yeah.
