@@ -1914,7 +1914,7 @@ Apparently was attempting to deal with it, and apparently, well, hey, the other 
 [01:41:20] Art Bell:  
 You keep calling them your flock. Well, so she was virtually feeding on your flock.
 
-[01:41:26] Unknown Speaker 17:  
+[01:41:26] Caller 6 (Cat):  
 This
 
 [01:41:26] Caller 6 (Cat):  
@@ -2506,7 +2506,7 @@ Oh, that song has knocked me out since I've heard it again. Yes. By the way, be 
 [02:15:01] Caller 12 (Dave):  
 It's about thirty feet away. Is it?
 
-[02:15:03] Unknown Speaker 18:  
+[02:15:03] Unknown Speaker 17:  
 I
 
 [02:15:04] Art Bell:  
@@ -2518,7 +2518,7 @@ This better?
 [02:15:05] Art Bell:  
 No, don't do that.
 
-[02:15:07] Unknown Speaker 19:  
+[02:15:07] Unknown Speaker 18:  
 Okay,
 
 [02:15:07] Caller 12 (Dave):  
@@ -2793,7 +2793,7 @@ Of belief. Yeah, no, I
 [02:28:27] Art Bell:  
 Understand.
 
-[02:28:27] Unknown Speaker 20:  
+[02:28:27] Unknown Speaker 19:  
 You know,
 
 [02:28:28] Caller 13 (Shane):  
@@ -3178,7 +3178,7 @@ Well, my father's Native American, and we had polk fish every year until I was l
 [02:49:29] Art Bell:  
 Fish that
 
-[02:49:30] Unknown Speaker 21:  
+[02:49:30] Unknown Speaker 20:  
 Has
 
 [02:49:34] Caller 19:  
