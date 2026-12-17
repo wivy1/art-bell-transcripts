@@ -5,16 +5,16 @@
 **Topics:** Comet Impacts, Science Fiction, Open Lines  
 
 [00:00:24] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good morning. From cactus country to the Hawaiian and Tahitian island chains, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet, this is coast to coast AM, and I'm Art Bell. Hello. Well, I've got a lot to tell you about something you're going to run and want to get your calendar for, I'm sure. And I would not have believed it was possible, but I did give it a try, and I am amazed. Coming up this next Wednesday, May fifteenth, at one o'clock in the morning Pacific time, Richard C. Hoagland in debate with Apollo 14 astronaut Dr. Edgar Mitchell. Kind of going to be the radio event of the century, And I make no predictions about its outcome, none. But you wanted it, you got it. Richard C. Hoagland wanted it, he got it. And I will tell you a little bit about the genesis of this. Richard C. Hoagland, as you know, has been on my show many, many times, and now Dr. Edgar Mitchell with a recent appearance. And Richard C. Hoagland has done a lot of work to try and prove to show that there are large glass structures on the moon. We've had him on the show many times, and then we had Dr. Edgar Mitchell, Apollo 14 astronaut, on. and he basically said green cheese and bologna in response to Richard's work. And so earlier in the day today, I called Dr. Mitchell and offered him a debate with Richard Hoagland. And his initial comments withheld. He said no. I said okay, fine. That's kind of what I expected. And then he said, now wait a minute. Maybe I've been a little hasty. Let's do it. So I said fine. Let's do it. So I suggest you mark that one down on your calendar. Richard Hoagland, an Apollo 14 astronaut, the guy who stood there, Doctor Edgar Mitchell, together. For at least some period of time, May fifteenth at one in the morning, and I want to thank both of them for accepting the opportunity. And I need not tell you how interesting it's going to be. Now this evening at when about twenty minutes, we're going to have a brief guest on the program. As you know, I'm a science fiction aficionado. I love it. One of the first science fiction books I ever read was one of my favorites remains one of my favorites to this day, and it's called Lucifer's Hammer. Well, guess what? We've got the co-author of Lucifer's Hammer, Dr. Jerry Pournelle, as a guest coming up in about 20 minutes here, and I'm really looking forward to that. I I read Lucifer's Hammer. I don't know how many times. It is one of my favorite topics. For those of you who have not read it, it is a book about an asteroid and the Earth, and we'll talk more about that. And I know Dr. Pournelle is working on a new book right now. We'll talk to him about that as well, if he's willing to talk about it. We'll see. So there is a little bit of what's coming up on on the show, both next Wednesday and this this evening. Otherwise, we will have open lines during the night tonight. You all know by now about Operation Purple Star, the biggest, actually the biggest war game that has been played most recently with tragic results. Fifty thousand U.S. and British people involved, biggest actually in a decade. Two helicopters collided, and there are fourteen dead. Fourteen dead Marines. As a result, that was at Camp Lejeune, which is where I was born, Camp Lejeune, North Carolina. And it's pretty awful. A CH-46C night helicopter transport collided with an AH-1 Cobra attack helicopter. Both great big monsters. There was at the time darkness. Night vision goggles were in use. I'm sure many of you have seen some of the coverage of some of the faults thought to be contained when using night vision goggles. The misperceptions that may or may not be part of it. We don't know yet. Today's helicopter crash brought back painful memories for me. Eighty-one, I was a naval corpsman attached to the Marine Air Wing in Tustin, California. One evening while I stood watch in the sick bay, the crash phone sounded. It's like the one today. Two choppers had collided, gone down. Seven Marines died in this one. One survived. I'll never forget the sights, sounds, especially the smells, that terrible night. So there's going to be a lot of investigation. They're going to try and determine whether military planes and aircraft, helicopters, are kept in the same kind of condition as civilian. There's some indication that the military craft Ron Brown was flying was not safety-wise anywhere near ready for civilian standards. Awful tragedy at my birthplace. The House has passed adoption benefits. You adopt a child, you get a five thousand dollar tax credit. For families earning up to seventy five thousand, somewhat less for those to one fifteen hundred and fifteen thousand. Colby's autopsy results are back. No foul play indicated. The State Department says the Clinton administration has decided against imposing sanctions on China, for the alleged export of nuclear Weapons-related technology to Pakistan. Ooh, isn't that something? State Department spokesman Nicholas Burns says no sanctions are needed because China has now agreed to make no such sales in the future. How many of you think we can trust the Chinese? Raise your hands. A newly declassified U.S. intelligence document says that Nazi leaders plotted in the waning days of World War II. Get this: a post-war returned power in Germany. Document refers to meetings in 1944 between Nazi leaders and top German industrialists to plan a secret post-war international network to restore the Nazis to power. Can you believe that? That sounds just like something out of a science fiction novel. You know, the Nazis are back, but they almost were. So it seems what man can imagine, more times than not, occurs. Tonight, an hour ago, Reuters. Is it a bat? Is it a witch? Is it from Mars? We only know this much: it is furry, has big bulbous eyes, and sucks the blood of goats and other creatures. The mysterious vampire-like creature known as chupacabras has gripped the fevered imaginations of many Mexicans. How people here, while government officials appeal for calm, enterprising trinket sellers have jumped on the bandwagon with chupacabra T-shirts, keyrings, and so forth. In Tijuana, they're offering tours of sites allegedly linked to the creature. This is Reuters. I'm reading you about an hour ago. Some say it is extraterrestrial. Others say drought in Mexico's northern states has driven bats, wolves, and coyotes to carry out the attacks. Witnesses say it sucks their blood until they die, leaving telltale puncture marks on the neck and other mutilations. A one man so far has been attacked in Mexico. Two bite marks. And so the mystery of the chupacabra continues, and certainly, folks begins to deepen. This art last night. No, check that, Art. I thought you might like to know the goat sucker, is now in Arizona. Last night on the news channel three, they reported that the chupacabra, was seen in Tucson, Arizona last week. A boy woke up to see it in his room. After he screamed, the creature jumped through the window, breaking it as he did. Really? Can you imagine that nightmare? I mean, when you're little, you jump under the covers frequently enough to avoid imaginary monsters. How'd you like to have old Chupacabra show up in your room? Good Lord. Then this-aren't they at a teaser for the 10 p.m. news here in Los Angeles on Fox Channel 11? One of the stories they talked about was about what in the world is killing small animals. They showed about half a dozen dead rabbits with big holes in their necks. Is Chupacabra here in L.A.? Yeah, and all we have is rumor. The fact that some Mexican cowboy may have killed one, it is claimed. A powerful concoction of illicit drugs, dubbed homicide. Dubbed homicide on the street, sent 116 of the drug abusers into Philadelphia hospitals. Philadelphia, I said. An official with the Philadelphia Department of Health said most of those admitted Thursday night had been released, but several people remained in the hospital. he said the drug killed five people in Philadelphia in February. Lewis said the drug was analyzed as a concoction of heroin, cocaine, scopolamine. I guess it is, which is used as a sedative or hypnotic, vitamins, and a cough suppressant. Health department officials said that for about seven hours Thursday, drug users with overdose symptoms were being rushed to Philadelphia hospitals. It gives me the heebie-jeebies, folks, to talk about something and then have it come true before my eyes. You know what we talked about the last few days, and then all of a sudden, boom! Here we go. Ah, so there you've got it. And again, I want to remind you because it will be the event of the century. Ah, it's going to be interesting. Look, I, this next Wednesday at one o'clock, we're going to have Richard Hoagland and Doctor Edgar Mitchell here. And it should be it should be something indeed. I've got another newspaper article here, this time from the Oregonian, yesterday. Entitled "Militias Draw Up Plans for War." And so it is a confirmation of the story that I've been giving you for the last couple of days about what lies directly ahead with regard to the militias, and I'll try and get to that this morning as well. I'll hold this militia thing until after Doctor Pournelle. Howdy, Art. Have you heard about the creation cannibal? Rodney Hines, a California resident, was recently arrested on charges of stealing and eating the remains of four people. Hines explained to police that he believed doing so would enable him to live forever. Unlike Jeff Dahmer, Hines did not kill the people he ate. In fact, what he had stolen was cremated ashes. Hines ingested the ashes by sprinkling them on regular food, seasoning, I guess, and by snorting them. After hearing Hines bragging about his immortality scheme, an acquaintance tipped off the local police. The authorities in Chico, California, had been investigating the disappearance of several urns from a local cemetery, and they made the connection. Gives a whole new meaning to the idea of having a friend for dinner. The full story is in our Enigma section in Periscope. See you in cyberspace. Indeed, cyberspace. If you would like to join us in a chat, you may do so. Be a lot of fun. what you do is go on America Online right now. click on keyword, no keyword, and enter the word Periscope. That's P-A-R-A-S-C-O-P-E. Periscope. Then, when you get to Periscope, you go to the grassy knoll. Don't you like that name for a chat room, the Grassy Knoll, where I guess you can all lurk, and I'll probably be in there in a bit. So AOL Periscope area, then the Grassy Knoll chat room, and it's a big gathering every night now, and you'll enjoy some people that listen to this program, and the comments are ongoing about it in there. Let me give you the appropriate telephone numbers to call when we get to that. The first time caller line for those that never have ventured forth is area code seven o two, seven two seven one two, two two seven o two, seven two seven twelve twenty two, the wild card direct dial lines area code seven o two, seven two seven, one two nine five twelve ninety five, west of the Rockies it's 1-800-618-8255, 1-800-618-8255, east of the Rockies 1-800-825-5033, 1-800-825-5033. If you're outside the good old U.S. of A., get hold of your AT&T USA Direct operator, or get the USA Direct number for your country, and then dial 800-893-0903. 800-893-0903. Well, okay. When I was a youngster, I say youngster, I was really on the island of Okinawa at the time. I read Lucifer's Hammer. It was a book About a collision with Earth of an asteroid, it's one of the better science fiction books that I have ever written. It was co-authored by Larry Niven and Dr. Jerry Pournelle, and we're going to have Dr. Pournelle here in a few minutes. And it captivated me; it originally sparked much of my interest in space and topics of this kind. It simply riveted me. And I'm kind of curious what what book Dr. Pournelle is working on now, and what he thinks about all the rather recent close visitations of comets and asteroids and meteorites and all the rest of it. I mean, there really has been a lot. The modern version of that might have been " Without Warning," which also was, I thought, one of the better television shows I had ever seen. It was a modern version. "Without Warning" was the modern version of Lucifer's Hammer. So we're going to explore all of that here in a moment and talk with Dr. Pournelle. I think you'll find it absolutely fascinating, and I recommend you stay right where you are. Pass the word, folks. It'll be Dr. Edgar Mitchell, the man who stood on the moon in Apollo 14, and Richard C. Hoagland. Wednesday at 1 a.m. Pacific time. You don't want to miss it. We'll be right back.
+From the high desert and the great American Southwest, I bid you all good morning. From cactus country to the Hawaiian and Tahitian island chains, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet, this is coast to coast AM, and I'm Art Bell. Hello. Well, I've got a lot to tell you about something you're going to run and want to get your calendar for, I'm sure. And I would not have believed it was possible, but I did give it a try, and I am amazed. Coming up this next Wednesday, May fifteenth, at one o'clock in the morning Pacific time, Richard C. Hoagland in debate with Apollo 14 astronaut Dr. Edgar Mitchell. Kind of going to be the radio event of the century, And I make no predictions about its outcome, none. But you wanted it, you got it. Richard C. Hoagland wanted it, he got it. And I will tell you a little bit about the genesis of this. Richard C. Hoagland, as you know, has been on my show many, many times, and now Dr. Edgar Mitchell with a recent appearance. And Richard C. Hoagland has done a lot of work to try and prove to show that there are large glass structures on the moon. We've had him on the show many times, and then we had Dr. Edgar Mitchell, Apollo 14 astronaut, on. and he basically said green cheese and bologna in response to Richard's work. And so earlier in the day today, I called Dr. Mitchell and offered him a debate with Richard Hoagland. And his initial comments withheld. He said no. I said okay, fine. That's kind of what I expected. And then he said, now wait a minute. Maybe I've been a little hasty. Let's do it. So I said fine. Let's do it. So I suggest you mark that one down on your calendar. Richard Hoagland, an Apollo 14 astronaut, the guy who stood there, Doctor Edgar Mitchell, together. For at least some period of time, May fifteenth at one in the morning, and I want to thank both of them for accepting the opportunity. And I need not tell you how interesting it's going to be. Now this evening at when about twenty minutes, we're going to have a brief guest on the program. As you know, I'm a science fiction aficionado. I love it. One of the first science fiction books I ever read was one of my favorites remains one of my favorites to this day, and it's called Lucifer's Hammer. Well, guess what? We've got the co-author of Lucifer's Hammer, Dr. Jerry Pournelle, as a guest coming up in about 20 minutes here, and I'm really looking forward to that. I I read Lucifer's Hammer. I don't know how many times. It is one of my favorite topics. For those of you who have not read it, it is a book about an asteroid and the Earth, and we'll talk more about that. And I know Dr. Pournelle is working on a new book right now. We'll talk to him about that as well, if he's willing to talk about it. We'll see. So there is a little bit of what's coming up on on the show, both next Wednesday and this this evening. Otherwise, we will have open lines during the night tonight. You all know by now about Operation Purple Star, the biggest, actually the biggest war game that has been played most recently with tragic results. Fifty thousand U.S. and British people involved, biggest actually in a decade. Two helicopters collided, and there are fourteen dead. Fourteen dead Marines. As a result, that was at Camp Lejeune, which is where I was born, Camp Lejeune, North Carolina. And it's pretty awful. A CH-46C night helicopter transport collided with an AH-1 Cobra attack helicopter. Both great big monsters. There was at the time darkness. Night vision goggles were in use. I'm sure many of you have seen some of the coverage of some of the faults thought to be contained when using night vision goggles. The misperceptions that may or may not be part of it. We don't know yet. Today's helicopter crash brought back painful memories for me. Eighty-one, I was a naval corpsman attached to the Marine Air Wing in Tustin, California. One evening while I stood watch in the sick bay, the crash phone sounded. It's like the one today. Two choppers had collided, gone down. Seven Marines died in this one. One survived. I'll never forget the sights, sounds, especially the smells, that terrible night. So there's going to be a lot of investigation. They're going to try and determine whether military planes and aircraft, helicopters, are kept in the same kind of condition as civilian. There's some indication that the military craft Ron Brown was flying was not safety-wise anywhere near ready for civilian standards. Awful tragedy at my birthplace. The House has passed adoption benefits. You adopt a child, you get a five thousand dollar tax credit. For families earning up to seventy five thousand, somewhat less for those to one fifteen hundred and fifteen thousand. Colby's autopsy results are back. No foul play indicated. The State Department says the Clinton administration has decided against imposing sanctions on China, for the alleged export of nuclear Weapons-related technology to Pakistan. Ooh, isn't that something? State Department spokesman Nicholas Burns says no sanctions are needed because China has now agreed to make no such sales in the future. How many of you think we can trust the Chinese? Raise your hands. A newly declassified U.S. intelligence document says that Nazi leaders plotted in the waning days of World War II. Get this: a post-war returned power in Germany. Document refers to meetings in 1944 between Nazi leaders and top German industrialists to plan a secret post-war international network to restore the Nazis to power. Can you believe that? That sounds just like something out of a science fiction novel. You know, the Nazis are back, but they almost were. So it seems what man can imagine, more times than not, occurs. Tonight, an hour ago, Reuters. Is it a bat? Is it a witch? Is it from Mars? We only know this much: it is furry, has big bulbous eyes, and sucks the blood of goats and other creatures. The mysterious vampire-like creature known as chupacabras has gripped the fevered imaginations of many Mexicans. How people here, while government officials appeal for calm, enterprising trinket sellers have jumped on the bandwagon with chupacabra T-shirts, keyrings, and so forth. In Tijuana, they're offering tours of sites allegedly linked to the creature. This is Reuters. I'm reading you about an hour ago. Some say it is extraterrestrial. Others say drought in Mexico's northern states has driven bats, wolves, and coyotes to carry out the attacks. Witnesses say it sucks their blood until they die, leaving telltale puncture marks on the neck and other mutilations. A one man so far has been attacked in Mexico. Two bite marks. And so the mystery of the chupacabra continues, and certainly, folks begins to deepen. This art last night. No, check that, Art. I thought you might like to know the goat sucker, is now in Arizona. Last night on the news channel three, they reported that the chupacabra, was seen in Tucson, Arizona last week. A boy woke up to see it in his room. After he screamed, the creature jumped through the window, breaking it as he did. Really? Can you imagine that nightmare? I mean, when you're little, you jump under the covers frequently enough to avoid imaginary monsters. How'd you like to have old Chupacabra show up in your room? Good Lord. Then this-aren't they at a teaser for the 10 p.m. news here in Los Angeles on Fox Channel 11? One of the stories they talked about was about what in the world is killing small animals. They showed about half a dozen dead rabbits with big holes in their necks. Is Chupacabra here in L.A.? Yeah, and all we have is rumor. The fact that some Mexican cowboy may have killed one, it is claimed. A powerful concoction of illicit drugs, dubbed homicide. Dubbed homicide on the street, sent 116 of the drug abusers into Philadelphia hospitals. Philadelphia, I said. An official with the Philadelphia Department of Health said most of those admitted Thursday night had been released, but several people remained in the hospital. he said the drug killed five people in Philadelphia in February. Lewis said the drug was analyzed as a concoction of heroin, cocaine, scopolamine. I guess it is, which is used as a sedative or hypnotic, vitamins, and a cough suppressant. Health department officials said that for about seven hours Thursday, drug users with overdose symptoms were being rushed to Philadelphia hospitals. It gives me the heebie-jeebies, folks, to talk about something and then have it come true before my eyes. You know what we talked about the last few days, and then all of a sudden, boom! Here we go. Ah, so there you've got it. And again, I want to remind you because it will be the event of the century. Ah, it's going to be interesting. Look, I, this next Wednesday at one o'clock, we're going to have Richard Hoagland and Doctor Edgar Mitchell here. And it should be it should be something indeed. I've got another newspaper article here, this time from the Oregonian, yesterday. Entitled "Militias Draw Up Plans for War." And so it is a confirmation of the story that I've been giving you for the last couple of days about what lies directly ahead with regard to the militias, and I'll try and get to that this morning as well. I'll hold this militia thing until after Doctor Pournelle. Howdy, Art. Have you heard about the creation cannibal? Rodney Hines, a California resident, was recently arrested on charges of stealing and eating the remains of four people. Hines explained to police that he believed doing so would enable him to live forever. Unlike Jeff Dahmer, Hines did not kill the people he ate. In fact, what he had stolen was cremated ashes. Hines ingested the ashes by sprinkling them on regular food, seasoning, I guess, and by snorting them. After hearing Hines bragging about his immortality scheme, an acquaintance tipped off the local police. The authorities in Chico, California, had been investigating the disappearance of several urns from a local cemetery, and they made the connection. Gives a whole new meaning to the idea of having a friend for dinner. The full story is in our Enigma section in Periscope. See you in cyberspace. Indeed, cyberspace. If you would like to join us in a chat, you may do so. Be a lot of fun. what you do is go on America Online right now. click on keyword, no keyword, and enter the word Periscope. That's P-A-R-A-S-C-O-P-E. Periscope. Then, when you get to Periscope, you go to the grassy knoll. Don't you like that name for a chat room, the Grassy Knoll, where I guess you can all lurk, and I'll probably be in there in a bit. So AOL Periscope area, then the Grassy Knoll chat room, and it's a big gathering every night now, and you'll enjoy some people that listen to this program, and the comments are ongoing about it in there. Let me give you the appropriate telephone numbers to call when we get to that. The first time caller line for those that never have ventured forth is area code seven o two, seven two seven one two, two two seven o two, seven two seven twelve twenty two, the wild card direct dial lines area code seven o two, seven two seven, one two nine five twelve ninety five, west of the Rockies it's 1-800-618-8255, 1-800-618-8255, east of the Rockies 1-800-825-5033, 1-800-825-5033. If you're outside the good old U.S. of A., get hold of your AT&T USA Direct operator, or get the USA Direct number for your country, and then dial 800-893-0903. 800-893-0903. Well, okay. When I was a youngster, I say youngster, I was really on the island of Okinawa at the time. I read Lucifer's Hammer. It was a book About a collision with Earth of an asteroid, it's one of the better science fiction books that I have ever written. It was co-authored by Larry Niven and Dr. Jerry Pournelle, and we're going to have Dr. Pournelle here in a few minutes. And it captivated me; it originally sparked much of my interest in space and topics of this kind. It simply riveted me. And I'm kind of curious what what book Dr. Pournelle is working on now, and what he thinks about all the rather recent close visitations of comets and asteroids and meteorites and all the rest of it. I mean, there really has been a lot. The modern version of that might have been "Without Warning," which also was, I thought, one of the better television shows I had ever seen. It was a modern version. "Without Warning" was the modern version of Lucifer's Hammer. So we're going to explore all of that here in a moment and talk with Dr. Pournelle. I think you'll find it absolutely fascinating, and I recommend you stay right where you are. Pass the word, folks. It'll be Dr. Edgar Mitchell, the man who stood on the moon in Apollo 14, and Richard C. Hoagland. Wednesday at 1 a.m. Pacific time. You don't want to miss it. We'll be right back.
 
 [00:19:45] Unknown Speaker 1:  
 Call.
 
 [00:20:15] Ross Mitchell:  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:37] Art Bell:  
-Network. One and the same. Morning, everybody. Coming up at a moment, Dr. Jerry Pournelle, co-author of Lucifer's Hammer, one of the greatest science fiction works of all time, in my opinion. He's working on a new one. We'll see what information we can pry from him about that. And now it is truly a great honor to have Doctor Jerry Pournelle on the show, who co-authored many years ago with Larry Niven, Lucifer's Hammer. Doctor, welcome to the program.
+One and the same. Morning, everybody. Coming up at a moment, Dr. Jerry Pournelle, co-author of Lucifer's Hammer, one of the greatest science fiction works of all time, in my opinion. He's working on a new one. We'll see what information we can pry from him about that. And now it is truly a great honor to have Doctor Jerry Pournelle on the show, who co-authored many years ago with Larry Niven, Lucifer's Hammer. Doctor, welcome to the program.
 
 [00:21:11] Jerry Pournelle:  
 Hello.
@@ -32,10 +32,10 @@ In years, huh? When you say this show, I guess you used to be on with Ray Briem 
 Yes, right. Yeah, it's sort of the Insomniacs hour on Friday nights particularly.
 
 [00:21:28] Art Bell:  
-Doctor, I'll tell you what. We're almost going to have to ask you to switch to a phone. I know it's not going to be as good for you, but the audio's just not coming through. Yes, a second. Okay, thank you. He's got a headset there. Is that
+Doctor, I'll tell you what. We're almost going to have to ask you to switch to a phone. I know it's not going to be as good for you, but the audio's just not coming through. Yes, a second. Okay, thank you. He's got a headset there.
 
 [00:21:39] Jerry Pournelle:  
-Better?
+Is that better?
 
 [00:21:40] Art Bell:  
 Oh, that's very much better.
@@ -53,31 +53,25 @@ Well, that's terrific.
 And it's just-I think it's one of the best works ever done on the subject. For those who haven't ever read it, it's a classic. And could you, would you give them a brief outline of the premise of *Lucifer's Hammer*?
 
 [00:22:13] Jerry Pournelle:  
-Well, *Lucifer's Hammer* starts off with a comet. You, somebody-it's in fact-it starts at a Hollywood party, and an amateur astronomer has just discovered a comet and having a good time telling everybody about its coming and it's going to come close to the Earth. Well, as time goes on, it turns out it's going to get a lot closer than they thought. Indeed, it turns out it's going to get very close, like it's going to hit us, or pieces of it are.
-
-[00:22:42] Art Bell:  
-And
-
-[00:22:43] Jerry Pournelle:  
-That's the first half of the book: is that it's coming. The second half is what happens afterwards, because it makes a unholy mess of things.
+Well, *Lucifer's Hammer* starts off with a comet. You, somebody-it's in fact-it starts at a Hollywood party, and an amateur astronomer has just discovered a comet and having a good time telling everybody about its coming and it's going to come close to the Earth. Well, as time goes on, it turns out it's going to get a lot closer than they thought. Indeed, it turns out it's going to get very close, like it's going to hit us, or pieces of it are. And that's the first half of the book: is that it's coming. The second half is what happens afterwards, because it makes a unholy mess of things.
 
 [00:22:53] Art Bell:  
-Well, you know, it was strangely prophetic in a lot of ways. We have had a lot of very recent close calls in the last few years. I remember. I remember. I think it was ' 89, wasn't it? That they announced sort of the day after. Gee, a big one almost hit.
+Well, you know, it was strangely prophetic in a lot of ways. We have had a lot of very recent close calls in the last few years. I remember. I remember. I think it was '89, wasn't it? That they announced sort of the day after. Gee, a big one almost hit.
 
 [00:23:13] Jerry Pournelle:  
-Well, that was a big meteor, which in fact I guess came closer than the moon's orbit, which is that would have made a mess-not quite as big a mess as Lucifer's hammer. With Lucifer's hammer, I mean, we actually had some storyteller's art in there. We instead of having one great big thing that fried a whole lot of the Earth or maybe all of it at once, we broke it into chunks so that there was enough left that you could have a story afterwards.
+Well, that was a big meteor, which in fact I guess came closer than the moon's orbit, which is that would have made a mess-not quite as big a mess as Lucifer's Hammer. With Lucifer's Hammer, I mean, we actually had some storyteller's art in there. We instead of having one great big thing that fried a whole lot of the Earth or maybe all of it at once, we broke it into chunks so that there was enough left that you could have a story afterwards.
 
 [00:23:47] Art Bell:  
-Right, which may not be the case in real life. Well, you never
+Right, which may not be the case in real life.
 
 [00:23:51] Jerry Pournelle:  
-Know. I mean, we now know that about every well, it's not generally known. The Earth is hit by about twenty megatons worth of energy every year of foreign objects. That's a lot-twenty megatons.
+Well, you never know. I mean, we now know that about every well, it's not generally known. The Earth is hit by about 20 megatons worth of energy every year of foreign objects. That's a lot, 20 megatons.
 
 [00:24:05] Art Bell:  
 That is a lot.
 
 [00:24:06] Jerry Pournelle:  
-But most of it burns up in the higher atmosphere, and you don't you don't know about it. Every now and then, you get something like the Tunguska event of nineteen five in Siberia, where a stony asteroid went off with about ten megatons of force at maybe ten or eleven thousand feet. Fortunately, that happened before we had all these nuclear weapons poised to blow each other up, or somebody because you couldn't have told the difference between the one and the other. They the Russians could easily have thought it would have been an atom bomb, except that it wasn't, of course.
+But most of it burns up in the higher atmosphere, and you don't know about it. Every now and then, you get something like the Tunguska event of 1905 in Siberia, where a stony asteroid went off with about ten megatons of force at maybe ten or eleven thousand feet. Fortunately, that happened before we had all these nuclear weapons poised to blow each other up, or somebody because you couldn't have told the difference between the one and the other. They the Russians could easily have thought it would have been an atom bomb, except that it wasn't, of course.
 
 [00:24:42] Art Bell:  
 If there was something coming our way, evil comet, asteroid, whatever. Do we have the ability, in your opinion? Everybody always asks this. To stop it, do we have the?
@@ -128,25 +122,25 @@ You know,
 If you had a crash program and you threw everything at it and you try to do it, who knows? I, I, I, I am sort of an unofficial advisor to NASA on a lot of things, and I know something about our capabilities. And if if you just went all out for everything, you might get something up there. You, you, what you're trying to do, of course, is to get enough explosive force at the center of gravity of whatever's coming at you to aim it in a slightly different direction.
 
 [00:26:56] Art Bell:  
-Well, if it if it was an iron, a piece of iron, you wouldn't
+Well, if it was an iron, a piece of iron.
 
 [00:26:59] Jerry Pournelle:  
-See it.
+You wouldn't see it.
 
 [00:27:01] Art Bell:  
-See it.
+See it?
 
 [00:27:01] Jerry Pournelle:  
-You wouldn't see it. You wouldn't know it was there. That's the problem. Again, if you had space-based radars looking, it's not undetectable in theory. Especially something like a large iron, an iron asteroid. We know one of those hit, and by the way, it wasn't all that big. You know, Meteor Crater in Arizona.
+You wouldn't see it. You wouldn't know it was there. That's the problem. Again, if you had space-based radars looking, it's not undetectable in theory. Especially something like a large iron, an iron asteroid. We know one of those hit, and by the way, it wasn't all that big. You know, Meteor Crater in Arizona?
 
 [00:27:23] Art Bell:  
 Yes.
 
 [00:27:23] Jerry Pournelle:  
-Yeah, that was a an iron asteroid of quite small, under a hundred feet in diameter.
+Yeah, that was an iron asteroid of quite small, under 100 feet in diameter.
 
 [00:27:31] Art Bell:  
-Under a hundred feet.
+Under 100 feet.
 
 [00:27:33] Jerry Pournelle:  
 Wow! It was quite small. If it, you know, when it there was a company formed to go mine it, thinking that anything that made that big a crater would had to be a lot of very valuable nickel iron down there.
@@ -158,22 +152,22 @@ Right.
 Turned out there isn't much. It wasn't very big. It just was a lot of energy moving very fast.
 
 [00:27:52] Art Bell:  
-Tell me, if Shoemaker-Levy nine, the pieces from Shoemaker-Levy nine,
+Tell me, if Shoemaker-Levy 9, the pieces from Shoemaker-Levy 9,
 
 [00:27:57] Jerry Pournelle:  
 Yeah,
 
 [00:27:58] Art Bell:  
-Had hit Earth instead of Jupiter, it
+Had hit Earth instead of Jupiter?
 
 [00:28:00] Jerry Pournelle:  
-Would have been just about like Lucifer's hammer. The result would have ended up about like that. You'd had big tidal waves, lots of coastal areas flooded, mud mud showers all over the place, salt rain ruining crops.
+It would have been just about like Lucifer's Hammer. The result would have ended up about like that. You'd have big tidal waves, lots of coastal areas flooded, mud showers all over the place, salt rain ruining crops.
 
 [00:28:16] Art Bell:  
-All right. Well, what I've heard, Doctor, is that we will not see the one in all likelihood that would hit us because it would be coming directly at us, and that would prevent astronomers from getting a good look at it. Is there anything to
+All right. Well, what I've heard, Doctor, is that we will not see the one in all likelihood that would hit us because it would be coming directly at us, and that would prevent astronomers from getting a good look at it. Is there anything to that?
 
 [00:28:28] Jerry Pournelle:  
-That? Well, that's again not necessarily the case. You need to look from space. Yeah. What you really need, if if you know, every ten million years approximately, something really big hits. I'll give you give you a number that'll surprise you. Your chances of being killed by a large object from space are approximately the same as your chances of being killed on in an airplane crash.
+Well, that's again not necessarily the case. You need to look from space. Yeah. What you really need, if you know, every 10 million years approximately, something really big hits. I'll give you a number that'll surprise you. Your chances of being killed by a large object from space are approximately the same as your chances of being killed in an airplane crash.
 
 [00:28:58] Art Bell:  
 Well,
@@ -185,19 +179,19 @@ That's just to say it's a low probability event for any individual.
 Yeah.
 
 [00:29:02] Jerry Pournelle:  
-But in the case of a large object from space, the while it's a very low probability event, the number of people that it kills is a very high number. If you see what I mean.
+But in the case of a large object from space, while it's a very low probability event, the number of people that it kills is a very high number. If you see what I mean.
 
 [00:29:12] Art Bell:  
-I do, Doctor. Did you happen to see on television what I thought was the modern version of Lucifer's Hammer, which was called Without Warning.
+I do, Doctor. Did you happen to see on television what I thought was the modern version of Lucifer's Hammer, which was called Without Warning?
 
 [00:29:20] Jerry Pournelle:  
 No, I didn't see that.
 
 [00:29:21] Art Bell:  
-Oh, what a great flick that was on television! But I'm more concerned with reality. There's have you heard of a a comet out there called Makhtes II?
+Oh, what a great flick that was on television! But I'm more concerned with reality. There's... have you heard of a comet out there called Machholz II?
 
 [00:29:35] Jerry Pournelle:  
-Yeah, there there are a bunch of them. I used to be on the board of directors of the Lowell Observatory, and we'd get briefings on what they know of out there. It is about every ten million years something big hits the Earth. It's in that range, and by big I mean big compared to meteor crater is small.
+Yeah, there are a bunch of them. I used to be on the board of directors of the Lowell Observatory, and we'd get briefings on what they know of out there. It is about every 10 million years something big hits the Earth. It's in that range, and by big I mean big compared to Meteor Crater is small.
 
 [00:29:54] Jerry Pournelle:  
 I mean big. I mean like the Gulf of Mexico type big or Hudson's Bay type big.
@@ -218,7 +212,7 @@ It wouldn't do us any good. You'd have about four years with almost no crops. Yo
 No, it's unthinkable. It would destroy the economy of the world.
 
 [00:30:31] Jerry Pournelle:  
-The economy'd be gone. Some people would live through it, but you wouldn't have much crops. You wouldn't have much economy. You'd just a great deal of the of the electrical generating structure would be gone, that you're not going to grow stuff under lights, and you're talking about what? I don't know. When Lucifer's hammer, I think we figured something like a quarter of the population survived. Maybe that, maybe less.
+The economy'd be gone. Some people would live through it, but you wouldn't have much crops. You wouldn't have much economy. You'd just a great deal of the electrical generating structure would be gone, that you're not going to grow stuff under lights, and you're talking about what? I don't know. In Lucifer's Hammer, I think we figured something like a quarter of the population survived. Maybe that, maybe less.
 
 [00:30:59] Art Bell:  
 Does our solar system? I'm not an astronomer, but does it move through areas of greater density of these objects?
@@ -230,19 +224,19 @@ It appears to be the case.
 Yeah,
 
 [00:31:09] Jerry Pournelle:  
-And again, that-that you know, you got me on the exact numbers, but we orbit the center of the galaxy with a period in the millions of years, and some parts of where we go appear to be richer with with with debris out there and so forth and others,
+And again, that-that you know, you got me on the exact numbers, but we orbit the center of the galaxy with a period in the millions of years, and some parts of where we go appear to be richer with debris out there and so forth than others.
 
 [00:31:32] Art Bell:  
-The premise of your book that an amateur astronomer discovered Lucifer's Hammer. That is, in fact, it seems like the way comets are
+The premise of your book that an amateur astronomer discovered Lucifer's Hammer. That is, in fact, it seems like the way comets are discovered.
 
 [00:31:43] Jerry Pournelle:  
-Discovered. Yeah, because professional astronomers spend most of their time looking with great big telescopes at very far away objects. There are a few observatories like the Lowell that that spend a lot of time looking for smaller objects and solar system stuff. But most professional astronomers aren't interested in anything that's under a billion light years away nowadays.
+Yeah, because professional astronomers spend most of their time looking with great big telescopes at very far away objects. There are a few observatories like the Lowell that spend a lot of time looking for smaller objects and solar system stuff. But most professional astronomers aren't interested in anything that's under a billion light years away nowadays.
 
 [00:32:04] Art Bell:  
-Great, great, and and how much do you think our military is actually doing in terms of having some sort of radar that could see? Not
+Great, great, and how much do you think our military is actually doing in terms of having some sort of radar that could see?
 
 [00:32:12] Jerry Pournelle:  
-Very much. They'd like to, but they but the trouble is that the administration has interpreted the Strategic Defense Treaty, which was made with the Union of Soviet Socialist Republics, which no longer exists.
+Not very much. They'd like to, but the trouble is that the administration has interpreted the Strategic Defense Treaty, which was made with the Union of Soviet Socialist Republics, which no longer exists.
 
 [00:32:26] Art Bell:  
 Right.
@@ -260,43 +254,43 @@ Well, not really. I mean, if I've got something that can shoot down things comin
 Well, I can almost see the committee and Senate hearings that would be held after something hit.
 
 [00:33:11] Jerry Pournelle:  
-Oh yeah, yeah, yeah. Why didn't we do it well? This, that, and the other. I mean, people would be impeached. They'd be well. That's assuming it was it that the Capitol survived, so that you could have
+Oh yeah, yeah, yeah. Why didn't we do it? Well, this, that, and the other. I mean, people would be impeached. They'd be well. That's assuming it was it that the Capitol survived, so that you could have
 
 [00:33:20] Art Bell:  
 Hearings,
 
 [00:33:21] Jerry Pournelle:  
-Hearings, and you know the the the yeah. Well, yeah. By the way, I'm supposed to push a book.
+Hearings, and you know the, yeah. Well, yeah. By the way, I'm supposed to push a book.
 
 [00:33:28] Art Bell:  
-Oh, I want you to push
+Oh, I want you to push a book now.
 
 [00:33:29] Jerry Pournelle:  
-Book now. Higher education by Charles Sheffield and Jerry Pournelle, which is a Jupiter's books book series from Tor Books, the imprint Jupiter belongs to Charlie Sheffield and me.
+Higher Education by Charles Sheffield and Jerry Pournelle, which is a Jupiter's book series from Tor Books. The imprint Jupiter belongs to Charlie Sheffield and me.
 
 [00:33:43] Art Bell:  
-Higher education.
+Higher Education.
 
 [00:33:44] Jerry Pournelle:  
-Higher education. It's a young adult book, and it got tremendously good review in booklist just this week. So we're we're quite proud of that.
+Higher Education. It's a young adult book, and it got tremendously good review in Booklist just this week. So we're quite proud of that.
 
 [00:33:54] Art Bell:  
-So they can get it in major bookstores.
+So they can get it in major bookstores?
 
 [00:33:56] Jerry Pournelle:  
-It will be shortly. I think it's not quite out, but it but it's like a week or two.
+It will be shortly. I think it's not quite out, but it's like a week or two.
 
 [00:34:01] Art Bell:  
 All right. Are you working on a book now?
 
 [00:34:04] Jerry Pournelle:  
-Several, actually. Several. Nevin and I are doing one that is set some twelve thousand years ago in a in a in a in a in a universe in which magic works. This is the fall of Atlantis type of thing.
+Several, actually. Several. Niven and I are doing one that is set some 12,000 years ago in a universe in which magic works. This is the fall of Atlantis type of thing.
 
 [00:34:20] Art Bell:  
 I see.
 
 [00:34:20] Jerry Pournelle:  
-And I am at present finishing another young adult for this Jupiter series that's my own called Star Swarm. That I don't know. It may be the best thing I've ever done.
+And I am at present finishing another young adult for this Jupiter series that's my own called Starswarm. That I don't know. It may be the best thing I've ever done.
 
 [00:34:31] Art Bell:  
 Really?
@@ -308,7 +302,7 @@ Well, I like it anyway.
 What's the premise?
 
 [00:34:35] Jerry Pournelle:  
-Ah, it's ah, you have to have faster than light to have this happen. But it's an it's an it's an alien life form that is very different.
+Ah, it's ah, you have to have faster than light to have this happen. But it's an alien life form that is very different.
 
 [00:34:46] Art Bell:  
 Have you been hearing all the recent stories about this strange creature they're calling chupacabra?
@@ -320,16 +314,16 @@ No, I don't think so.
 Yeah, very strange animal that is killing goats, taking the blood. Very strange. Showed showed up first in Puerto Rico, then South America.
 
 [00:35:03] Jerry Pournelle:  
-No, I've I've not heard of
+No, I've not heard of that.
 
 [00:35:04] Art Bell:  
-That. Now in our country, yes, very very strange.
+Now in our country, yes, very, very strange.
 
 [00:35:07] Jerry Pournelle:  
-It's an animal.
+It's an animal?
 
 [00:35:08] Art Bell:  
-It is some type of animal. Yes,
+It is some type of animal. Yes.
 
 [00:35:12] Jerry Pournelle:  
 Like a bat or a.
@@ -341,22 +335,22 @@ Well, it's described to be about four feet tall, with red eyes, a lizard-like ap
 Great heavens!
 
 [00:35:20] Art Bell:  
-Yes, yes, indeed. I
+Yes, yes, indeed.
 
 [00:35:23] Jerry Pournelle:  
-Don't know nothing about it, and and what these things are running wild there.
+I don't know nothing about it, and what, these things are running wild there?
 
 [00:35:27] Art Bell:  
-Well, they're killing animals, and strangely, there are two bite marks on, and all the blood is gone from the. You mean like
+Well, they're killing animals, and strangely, there are two bite marks on, and all the blood is gone from the.
 
 [00:35:34] Jerry Pournelle:  
-A vampire?
+You mean like a vampire?
 
 [00:35:35] Art Bell:  
-Like a vampire, two marks on the outside of the
+Like a vampire, two marks on the outside of the neck.
 
 [00:35:38] Jerry Pournelle:  
-Neck. This is a natural phenomenon, not a supernatural thing. A lizard-like creature. I know nothing about it. Where would? No, I'm afraid you've got me by surprise on that.
+This is a natural phenomenon, not a supernatural thing. A lizard-like creature. I know nothing about it. Where would? No, I'm afraid you've got me by surprise on that.
 
 [00:35:48] Art Bell:  
 Okay, well that's fine. You may want to look into it. It's a pretty strange story.
@@ -380,10 +374,10 @@ Huh.
 Very strange.
 
 [00:36:07] Jerry Pournelle:  
-That is very strange, and I, I must say that I haven't seen a bit of it. Mm-hmm. I'm, I'm, I'm astonished,
+That is very strange, and I must say that I haven't seen a bit of it. Mm-hmm. I'm astonished.
 
 [00:36:14] Art Bell:  
-Doctor. What do you think the possibility or probability is that there is extraterrestrial life, anybody, anywhere, other than ourselves?
+Doctor, what do you think the possibility or probability is that there is extraterrestrial life, anybody, anywhere, other than ourselves?
 
 [00:36:23] Jerry Pournelle:  
 Yeah, I understand. The best answer to that is Enrico Fermi's question. Fermi, the one of the guys that helped develop the atom bomb and so forth.
@@ -392,13 +386,7 @@ Yeah, I understand. The best answer to that is Enrico Fermi's question. Fermi, t
 Yes.
 
 [00:36:35] Jerry Pournelle:  
-Fermi was famous for his little seminar dinners, where he would have his graduate students over to dinner, and they would discuss things, and then he would ask a question at the end of his dinner.
-
-[00:36:47] Art Bell:  
-And
-
-[00:36:48] Jerry Pournelle:  
-One night, the question was this: If you assume that the galaxy consists of a hundred billion suns, and one percent of those could have planets, and one percent of those planets could have would would could possibly support life, and one percent of the ones that can support life do, and of those one percent of those have life that's a million years older than we are, so would be more evolved. You are still talking about billions of planets. Do you see? So where are they?
+Fermi was famous for his little seminar dinners, where he would have his graduate students over to dinner, and they would discuss things, and then he would ask a question at the end of his dinner. And one night, the question was this: If you assume that the galaxy consists of 100 billion suns, and 1% of those could have planets, and 1% of those planets could possibly support life, and 1% of the ones that can support life do, and of those 1% of those have life that's a million years older than we are, so would be more evolved. You are still talking about billions of planets. Do you see? So where are they?
 
 [00:37:23] Art Bell:  
 So where are they? Yes.
@@ -410,16 +398,16 @@ Why have the aliens not got here? And the problem is that on any set of rational
 Perhaps they have been.
 
 [00:37:41] Jerry Pournelle:  
-Yeah, well, that's that's yeah. Bob Bussard says, "Well, yes, they they've been here, and we're them."
+Yeah, well, that's, yeah. Bob Bussard says, "Well, yes, they've been here, and we're them."
 
 [00:37:49] Jerry Pournelle:  
 That people didn't actually evolve on this planet; that we were put here by something. The the DNA evidence is becoming clearer and clearer that that's probably not true.
 
 [00:37:57] Art Bell:  
-Well, there is quite a bit of mounting evidence that that man has been here, or some form of man has been here before.
+Well, there is quite a bit of mounting evidence that man has been here, or some form of man has been here before.
 
 [00:38:04] Jerry Pournelle:  
-Yeah, that and that's kind of Bob Bussard's argument. That's one problem. Another one is that I wrote a series called Janissaries, which is being reissued from Bantam Books, by the way. Isaac Asimov once said that there is no possible explanation for the notion that alien beings powerful enough to get here across interstellar distances, if they wanted to remain hidden from us, they could remain hidden from us. There is no explanation for why we would see them at all if they didn't want us to.
+Yeah, that and that's kind of Bob Bussard's argument. That's one problem. Another one is that I wrote a series called Janissaries, which is being reissued from Baen Books, by the way. Isaac Asimov once said that there is no possible explanation for the notion that alien beings powerful enough to get here across interstellar distances, if they wanted to remain hidden from us, they could remain hidden from us. There is no explanation for why we would see them at all if they didn't want us to.
 
 [00:38:41] Art Bell:  
 Right.
@@ -443,7 +431,7 @@ I see.
 I don't claim that's true. You understand? I merely, but certainly, as I pointed out to Isaac, at least that's a possible explanation. You can't tell me there is no possible explanation here.
 
 [00:39:45] Art Bell:  
-Doctor. We're very near the top of the hour here. Love to have you for another half hour if you can stick around.
+Doctor, we're very near the top of the hour here. Love to have you for another half hour if you can stick around.
 
 [00:39:51] Jerry Pournelle:  
 Sure.
@@ -461,7 +449,7 @@ One thing that I would like you to think about during the break.
 All right.
 
 [00:39:56] Art Bell:  
-Is there was something called the Brookings Report, which I I'm I would imagine you're familiar with that says that the American people are not ready. They are not ready to accept the fact that there is a greater intelligence or that there would be anybody from elsewhere with a greater intelligence. Yeah,
+Is there was something called the Brookings Report, which I would imagine you're familiar with that says that the American people are not ready. They are not ready to accept the fact that there is a greater intelligence or that there would be anybody from elsewhere with a greater intelligence. Yeah,
 
 [00:40:18] Jerry Pournelle:  
 Sure, but the people that wrote that are eggheads.
@@ -470,16 +458,16 @@ Sure, but the people that wrote that are eggheads.
 Well, some of them do radio talk shows, and with the calls I get, I wonder if the Brookings Report might not be right, but we'll talk about that when we come back.
 
 [00:40:32] Jerry Pournelle:  
-All right,
+All right.
 
 [00:40:32] Art Bell:  
 Stay right there, Doctor Jerry Pournelle, co-author with Larry Niven of Lucifer's Hammer, one of the greatest science fiction novels of all time, and we'll be right back.
 
 [00:41:15] Ross Mitchell:  
-Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell. Doctor
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:41:39] Art Bell:  
-Jerry Pournelle, co-authored with Larry Niven, one of, I guess, the all-time greatest science fiction novels in all of history, as far as I'm concerned, was called Lucifer's Hammer. He's our guest, and he'll be back in just a moment. I want to remind everybody that the chat room is open and on America Online. And tonight you've got a real treat because I've parked my wife in the other room and she's logged on for me. So you're going to get a chance to chat with my other half. If you want to do that, log on to America Online ( AOL). Go into the Periscope section or hit keyword Periscope ( P-A-R-A-S-C-O-P-E). Then, when you get there, go into a little area known as the Grassy Knoll chat room, and there my wife will be chatting with you. All right, back now to Doctor Pournelle. Doctor, I wonder if it'd be possible for you to give us kind of a brief resume of yourself.
+Doctor Jerry Pournelle, co-authored with Larry Niven, one of, I guess, the all-time greatest science fiction novels in all of history, as far as I'm concerned, was called Lucifer's Hammer. He's our guest, and he'll be back in just a moment. I want to remind everybody that the chat room is open and on America Online. And tonight you've got a real treat because I've parked my wife in the other room and she's logged on for me. So you're going to get a chance to chat with my other half. If you want to do that, log on to America Online ( AOL). Go into the Periscope section or hit keyword Periscope ( P-A-R-A-S-C-O-P-E). Then, when you get there, go into a little area known as the Grassy Knoll chat room, and there my wife will be chatting with you. All right, back now to Doctor Pournelle. Doctor, I wonder if it'd be possible for you to give us kind of a brief resume of yourself.
 
 [00:42:51] Jerry Pournelle:  
 Well, get as old as I am, I've done everything.
@@ -491,31 +479,28 @@ I got started off in when I was in the Korean War, so that tell you how old I am
 Okay.
 
 [00:43:04] Jerry Pournelle:  
-As a as an artilleryman, and then I I used to run the human factors program for Boeing back in the late fifties and early sixties, and I come to California in ' 64 at the Aerospace Corporation, and went over from there to North America and part of the Apollo program, that sort of thing. So I did a lot of aerospace operations research work, and human factors work-that sort of thing.
-
-[00:43:34] Art Bell:  
-And
+As an artilleryman, and then I used to run the human factors program for Boeing back in the late '50s and early '60s, and I come to California in '64 at the Aerospace Corporation, and went over from there to North America and part of the Apollo program, that sort of thing. So I did a lot of aerospace operations research work, and human factors work-that sort of thing.
 
 [00:43:34] Jerry Pournelle:  
-Then I, back in, and then I was deputy mayor of Los Angeles. I was actually executive assistant to the mayor, but it's the same position in in Yordy's time in ' 69, and got out of City Hall and decided to hack with it and try to make a living writing, and have been doing it ever since.
+And then I, back in, and then I was deputy mayor of Los Angeles. I was actually executive assistant to the mayor, but it's the same position in Yorty's time in '69, and got out of City Hall and decided to hack with it and try to make a living writing, and have been doing it ever since.
 
 [00:43:53] Art Bell:  
 Were you surprised at the great reception that Lucifer's Hammer got?
 
 [00:43:58] Jerry Pournelle:  
-Well, yeah, it was at the time when it it was it that they had a big book auction on it, and it was the first science fiction novel that ever got paid any large amount of money. It was about $250,000.
+Well, yeah, it was at the time when it was it that they had a big book auction on it, and it was the first science fiction novel that ever got paid any large amount of money. It was about $250,000.
 
 [00:44:14] Art Bell:  
 Oh my!
 
 [00:44:15] Jerry Pournelle:  
-And that was the largest amount of money that that had ever been paid for a science fiction novel in history. For Fawcett Books bought it for from the the paperback right. And it was 15 weeks as number two on the bestseller list. And during those same 15 weeks, The Thorn Birds was number one on the list. And then that that woman had the nerve to go write the best historical novel I've ever read in my life after she kept me off the best being number one on the bestseller list. We never made number one with Lucifer's Hammer. We were number two for 15 weeks. We got number one with a book called Footfall a few years later, but
+And that was the largest amount of money that had ever been paid for a science fiction novel in history. For Fawcett Books bought it for from the paperback right. And it was 15 weeks as number two on the bestseller list. And during those same 15 weeks, The Thorn Birds was number one on the list. And then that woman had the nerve to go write the best historical novel I've ever read in my life after she kept me off the best being number one on the bestseller list. We never made number one with Lucifer's Hammer. We were number two for 15 weeks. We got number one with a book called Footfall a few years later, but
 
 [00:45:01] Art Bell:  
 Well, I can tell you this: it was magic for many of us and got us started in science fiction. And that's
 
 [00:45:09] Jerry Pournelle:  
-Thank you. I'm that that's it does seem to have had some some influence. And it's time. It was a big survivalist book back in the days when survivalism was when we thought World War Three might really happen, and people really paid attention to having places on the Rogue River and keeping camping outfits and that sort of that kind of thing.
+Thank you. I'm... that's... it does seem to have had some influence in its time. It was a big survivalist book back in the days when survivalism was when we thought World War III might really happen, and people really paid attention to having places on the Rogue River and keeping camping outfits and that sort of that kind of thing.
 
 [00:45:34] Art Bell:  
 It may be coming back into vogue.
@@ -524,10 +509,10 @@ It may be coming back into vogue.
 Yeah, yeah, it could be.
 
 [00:45:40] Art Bell:  
-There have been there are a couple things I want to talk to you about. One is something that I've noticed doing talk radio over the years, and that is things are quickening socially, economically, politically, almost every way you can imagine. Even earth changes, earthquakes, and all the rest of it. There seems to be more of it all going on, and it seems to be happening faster. So we're we're headed, it seems, like some toward some sort of change.
+There have been there are a couple things I want to talk to you about. One is something that I've noticed doing talk radio over the years, and that is things are quickening socially, economically, politically, almost every way you can imagine. Even earth changes, earthquakes, and all the rest of it. There seems to be more of it all going on, and it seems to be happening faster. So we're headed, it seems, like some toward some sort of change.
 
 [00:46:09] Jerry Pournelle:  
-It could be, of course, as you get more people and you get the the communications are better, of course. I mean, when I was a young man, they had a a big tornado in Tupelo, Mississippi. I was in Memphis, and we saw people being brought up to the Memphis hospitals on on on flatcars from the railroad. There were that many, but nationally, almost nobody knew about it. Today, that would be on television if you if you see what I mean. I certainly did. Yeah, I think you're right. The the pace of bizarre happenings is picking up. It is also the case that more of them get reported.
+It could be, of course, as you get more people and you get the communications are better, of course. I mean, when I was a young man, they had a big tornado in Tupelo, Mississippi. I was in Memphis, and we saw people being brought up to the Memphis hospitals on flatcars from the railroad. There were that many, but nationally, almost nobody knew about it. Today, that would be on television if you see what I mean. I certainly did. Yeah, I think you're right. The pace of bizarre happenings is picking up. It is also the case that more of them get reported.
 
 [00:46:57] Art Bell:  
 It's true. How how do you feel? You'll recall the the Unabomber and his manifesto, which call which decry technology and the march of technology and the fact that we're not keeping up with technology and it will eventually ruin civilization. How do you how do you feel about that?
@@ -539,13 +524,13 @@ Well, I think that you have no choice.
 Well, that's true.
 
 [00:47:24] Jerry Pournelle:  
-If you, one of my one of my friends is Wendell Berry, who is a farmer in Kentucky and wrote a wonderful book called Another Turn of the Crank. Wendell has much the sentiments that many people have that that these huge agro businesses there is not very good farming, but I'm not sure what you do about it. If you try to go back to the old family farm concept, your farm productions will fall fairly rapidly, and food prices will either go up or people will start starving or both. In a sense, we have built ourselves into a box, haven't we?
+If you, one of my friends is Wendell Berry, who is a farmer in Kentucky and wrote a wonderful book called Another Turn of the Crank. Wendell has much the sentiments that many people have that these huge agro businesses there is not very good farming, but I'm not sure what you do about it. If you try to go back to the old family farm concept, your farm productions will fall fairly rapidly, and food prices will either go up or people will start starving or both. In a sense, we have built ourselves into a box, haven't we?
 
 [00:48:03] Art Bell:  
-In a sense, we have, and the
+In a sense, we have.
 
 [00:48:05] Jerry Pournelle:  
-American people are not. You know, if you could conserve your way into prosperity, Bangladesh would be the richest nation on earth. Mm-hmm.
+And the American people are not. You know, if you could conserve your way into prosperity, Bangladesh would be the richest nation on earth. Mm-hmm.
 
 [00:48:13] Art Bell:  
 Let's take a few phone calls and let the audience ask you some questions. Are you up for that? Sure. All right, good. Everybody out there should know the numbers. Here we go on the wild card line. You're on the air with Dr. Pournelle. Hi.
@@ -575,7 +560,7 @@ And sorry about that. And one thing I want to Dr. Pournelle to to speak on at wh
 Yes,
 
 [00:48:52] Caller 1:  
-That's a very interesting topic for me because I'm a big advocate of you know space exploration at any cost, and and I just was wondering if you could discuss that at length or at whatever length you can on the air, and also give me a hint as to what happens after Footfall because I've I've always wanted to know.
+That's a very interesting topic for me because I'm a big advocate of you know space exploration at any cost, and I just was wondering if you could discuss that at length or at whatever length you can on the air, and also give me a hint as to what happens after Footfall because I've always wanted to know.
 
 [00:49:14] Art Bell:  
 All right, Doctor.
@@ -629,49 +614,43 @@ Well, you must understand that as the mission planner for Apollo 21, or one of t
 Yes.
 
 [00:52:35] Jerry Pournelle:  
-Clearly, I had some stake in in it continuing. In fact, that's why I left the aerospace business: is that there weren't any more Apollo missions. The reason we stopped is because we did it the wrong way.
+Clearly, I had some stake in it continuing. In fact, that's why I left the aerospace business: is that there weren't any more Apollo missions. The reason we stopped is because we did it the wrong way.
 
 [00:52:50] Art Bell:  
 How would you have done it?
 
 [00:52:52] Jerry Pournelle:  
-Basically, well, I'll even tell you the story. What happened when when Kennedy proposed that we go to the moon? Art Kantrowitz went and talked to Jerry Wiesner, who was at that time Kennedy's science advisor, and he pointed out that if you really wanted to do it, the way to do it was to not to build those huge disintegrating totem poles and do it all in one whack. You built basically a space station, and you use the space station to fuel a ship, and you fly the ship from the space station to the moon. It comes back, and you would build the structure up, and you could do it fairly routinely, having done that.
+Basically, well, I'll even tell you the story. What happened when Kennedy proposed that we go to the moon? Art Kantrowitz went and talked to Jerry Wiesner, who was at that time Kennedy's science advisor, and he pointed out that if you really wanted to do it, the way to do it was to not to build those huge disintegrating totem poles and do it all in one whack. You built basically a space station, and you use the space station to fuel a ship, and you fly the ship from the space station to the moon. It comes back, and you would build the structure up, and you could do it fairly routinely, having done that.
 
 [00:53:36] Art Bell:  
 And it would be reusable.
 
 [00:53:38] Jerry Pournelle:  
-Yes. And Weiser went in to tell Kennedy, and he came back with his head under his arm, basically. And he said, "Don't you ever do that to me again?" Because it turns out the hidden agenda for the Apollo program was was Lyndon Johnson's prize, which was the reindustrialization of the South.
+Yes. And Wiesner went in to tell Kennedy, and he came back with his head under his arm, basically. And he said, "Don't you ever do that to me again?" Because it turns out the hidden agenda for the Apollo program was Lyndon Johnson's prize, which was the reindustrialization of the South.
 
 [00:53:57] Art Bell:  
 Mm-hmm.
 
 [00:53:59] Jerry Pournelle:  
-And all of that huge structures built in Florida and in Texas and in Tennessee and Michoud in in New Orle in in in outside New Orleans in Louisiana and the rest of that was part of the price of the political support of the program by Johnson. He literally wanted the reindustrialization of the South as part of the as as his price for supporting the the Moon program.
+And all of that huge structures built in Florida and in Texas and in Tennessee and Michoud in New Orle... in... outside New Orleans in Louisiana and the rest of that was part of the price of the political support of the program by Johnson. He literally wanted the reindustrialization of the South as part of the as his price for supporting the Moon program.
 
 [00:54:28] Art Bell:  
 Brother,
 
 [00:54:29] Jerry Pournelle:  
-And as a consequence, we went about doing it in a way that built a huge standing army of of space people, rather than just getting the job done. Do you see what I'm getting?
+And as a consequence, we went about doing it in a way that built a huge standing army of space people, rather than just getting the job done. Do you see what I'm getting?
 
 [00:54:43] Art Bell:  
 I do.
 
 [00:54:44] Jerry Pournelle:  
-And that hidden agenda has eaten the dream ever since, because the shuttle was designed to employ twenty six thousand development scientists rather than to just go to space and come back.
-
-[00:54:58] Art Bell:  
-And
-
-[00:55:00] Jerry Pournelle:  
-It does that. It, I mean, if you think of the shuttle as the full employment act for a bunch of civil servants,
+And that hidden agenda has eaten the dream ever since, because the shuttle was designed to employ 26,000 development scientists rather than to just go to space and come back. And it does that. It, I mean, if you think of the shuttle as the full employment act for a bunch of civil servants,
 
 [00:55:08] Art Bell:  
-What do you what do you see ahead for us? Are we going to pull away from that political? Well, yeah,
+What do you see ahead for us? Are we going to pull away from that political?
 
 [00:55:12] Jerry Pournelle:  
-You know, have you seen the DCX? Have you seen the flights of this little little ship that flies out in the desert that goes straight up and comes straight down again, lands on the tail of fire like God and Robert Heinlein intended?
+Well, yeah, you know, have you seen the DC-X? Have you seen the flights of this little ship that flies out in the desert that goes straight up and comes straight down again, lands on the tail of fire like God and Robert Heinlein intended?
 
 [00:55:24] Art Bell:  
 Well, I tell you, I live in a place called Pahrump, Nevada, adjacent to, or just across the mountain range from Area 51.
@@ -680,10 +659,10 @@ Well, I tell you, I live in a place called Pahrump, Nevada, adjacent to, or just
 Ah,
 
 [00:55:32] Art Bell:  
-So we see a
+So we see a lot of things.
 
 [00:55:33] Jerry Pournelle:  
-Lot of things. We've been flying this this DCX at White Sands for a long time. Now that ship was essentially designed in my living room. The story is fairly well known that in the last part of the eighties, Dan Quayle, the vice president, was the chairman of the National Space Council. Clinton abolished the National Space Council, and thus Mr. Gore does not have that job. But under Bush, the chairman of the Space Council was the vice president of the United States and General Daniel Graham and an engineer named Max Hunter and I went to the White House and talked Dan Quayle into building this reusable spaceship, this little DCX that you see on television. And oh, by the way, they're flying the A model of it on the 17th of this month.
+We've been flying this DC-X at White Sands for a long time. Now that ship was essentially designed in my living room. The story is fairly well known that in the last part of the eighties, Dan Quayle, the vice president, was the chairman of the National Space Council. Clinton abolished the National Space Council, and thus Mr. Gore does not have that job. But under Bush, the chairman of the Space Council was the vice president of the United States and General Daniel Graham and an engineer named Max Hunter and I went to the White House and talked Dan Quayle into building this reusable spaceship, this little DC-X that you see on television. And oh, by the way, they're flying the A model of it on the 17th of this month.
 
 [00:56:30] Art Bell:  
 What are the capabilities of the DCX?
@@ -704,19 +683,19 @@ Which is to say, unlike the shuttle, where the flights are in the order of betwe
 Yeah,
 
 [00:57:05] Jerry Pournelle:  
-You're talking about about somewhere between nine and nineteen thousand pounds to orbit for a few million dollars, not a billion.
+You're talking about somewhere between nine and nineteen thousand pounds to orbit for a few million dollars, not a billion.
 
 [00:57:15] Art Bell:  
 Wow.
 
 [00:57:16] Jerry Pournelle:  
-Well, I don't want to get too technical, but the the amount most airlines operate at about three to five times fuel cost.
+Well, I don't want to get too technical, but the amount most airlines operate at about three to five times fuel cost.
 
 [00:57:29] Art Bell:  
 Right.
 
 [00:57:29] Jerry Pournelle:  
-That that that's just basically the operating cost of an airplane airline, and the fuel cost is largely the driver of an airline.
+That's just basically the operating cost of an airplane airline, and the fuel cost is largely the driver of an airline.
 
 [00:57:36] Art Bell:  
 Right. Yes.
@@ -724,14 +703,11 @@ Right. Yes.
 [00:57:37] Jerry Pournelle:  
 It takes the same amount of fuel to put a pound in orbit as it does to fly that pound from here to Sydney, Australia.
 
-[00:57:45] Unknown Speaker 3:  
-There
-
 [00:57:45] Jerry Pournelle:  
-Isn't any reason why space operations should cost a heck of a lot more than flying from here to Australia. The difference is when I fly to Australia, I don't land the ship and then push it off into the Coral Sea and build a new one.
+There isn't any reason why space operations should cost a heck of a lot more than flying from here to Australia. The difference is when I fly to Australia, I don't land the ship and then push it off into the Coral Sea and build a new one.
 
 [00:58:01] Art Bell:  
-Well, that's true. So it was cost when I when I asked Dr. Mitchell the same question.
+Well, that's true. So it was cost when I asked Dr. Mitchell the same question.
 
 [00:58:06] Jerry Pournelle:  
 Yeah.
@@ -740,16 +716,13 @@ Yeah.
 Why we haven't been back? He said because the American people don't care.
 
 [00:58:13] Jerry Pournelle:  
-I think that's not true. But whether they care enough at at again, let me see. Dr. Mitchell comes from NASA and he sees things the NASA way.
+I think that's not true. But whether they care enough at again, let me see. Dr. Mitchell comes from NASA and he sees things the NASA way.
 
 [00:58:25] Art Bell:  
 Right.
 
 [00:58:27] Jerry Pournelle:  
-Let me let me try to try Let me tell you something. You have to take it on faith. I could prove it if you asked the right question. But if you were to come to me and say, "We want to go to the moon," and you, as the chairman of the Lunar Society, the non-profit corporation, what would it take to, if I to to put a colony on the
-
-[00:58:48] Art Bell:  
-Moon?
+Let me try to... Let me tell you something. You have to take it on faith. I could prove it if you asked the right question. But if you were to come to me and say, "We want to go to the moon," and you, as the chairman of the Lunar Society, the non-profit corporation, what would it take to, if I... to put a colony on the moon?
 
 [00:58:49] Jerry Pournelle:  
 By colony, I mean you know, self-sustaining colony. People go up there, they live there, they're going to die there, they're going to have kids there.
@@ -758,49 +731,49 @@ By colony, I mean you know, self-sustaining colony. People go up there, they liv
 Yes.
 
 [00:58:56] Jerry Pournelle:  
-If you were to tell me that, I'd say it'd cost two billion dollars if I do it. You hand me the money, get the heck out of my way. I'll do some of it in Grenada and places other than the United States, simply because of the Occupation Health and Safety Acts and the I don't need to hire crippled astronauts. I'm sorry to put it that way, but the the Americans with Disability Act would require me to have wheelchair access.
+If you were to tell me that, I'd say it'd cost $2 billion if I do it. You hand me the money, get the heck out of my way. I'll do some of it in Grenada and places other than the United States, simply because of the Occupation Health and Safety Acts and the I don't need to hire crippled astronauts. I'm sorry to put it that way, but the Americans with Disability Act would require me to have wheelchair access.
 
 [00:59:23] Art Bell:  
-All right. So assuming you could avoid all
+All right. So assuming you could avoid all of that?
 
 [00:59:25] Jerry Pournelle:  
-Of that, I could do it for about $2 billion.
+I could do it for about $2 billion.
 
 [00:59:26] Art Bell:  
 $2 billion.
 
 [00:59:27] Jerry Pournelle:  
-Now, if you were to tell the Air Force to do it, and you say, "But do it black," which is to say you're not hampered by the Armed Services Procurement Regulations, just go to a skunk works and get it done. The Air Force had won about four because their red tape is just they just they have more than I do. They have more of an overhead than I do.
+Now, if you were to tell the Air Force to do it, and you say, "But do it black," which is to say you're not hampered by the Armed Services Procurement Regulations, just go to a skunk works and get it done. The Air Force would want about four because their red tape is just they just they have more than I do. They have more of an overhead than I do.
 
 [00:59:46] Art Bell:  
-Cost overruns,
+Cost overruns, though.
 
 [00:59:47] Jerry Pournelle:  
-Though. Now we would still have. You understand that we would both be hiring the same people to do the job. If you were to advertise in Commerce Daily and say, given all of the The restrictions, but the the Air Force wants you to put a lunar colony up. What will you bid? And the major aerospace companies bid. The bids would come in at about $8 billion.
+Now we would still have. You understand that we would both be hiring the same people to do the job. If you were to advertise in Commerce Daily and say, given all of the restrictions, but the Air Force wants you to put a lunar colony up. What will you bid? And the major aerospace companies bid. The bids would come in at about $8 billion.
 
 [01:00:11] Art Bell:  
 Why would we want to have a lunar colony?
 
 [01:00:13] Jerry Pournelle:  
-Well, just just I'm just trying to get across the.
+Well, just I'm just trying to get across the.
 
 [01:00:17] Art Bell:  
-No, I understand. What would be a good?
+No, I understand. What would be a good idea?
 
 [01:00:19] Jerry Pournelle:  
 NASA has already said that if they do it, they want $80 billion.
 
 [01:00:24] Art Bell:  
-$80 billion. So
+$80 billion.
 
 [01:00:26] Jerry Pournelle:  
-Do you see what I'm getting at? That the the the the difference in cost is depending on who does it. As to why it would be a good idea for the United States, I'm not sure it would. That the government ought to do it. I'm not. I'm not at all sure. If we really wanted a lunar colony, by the way, I tell you the exact way to do it. The Congress should just say that we determine that it is in the national interest to have an American colony on the moon, and the first American company that puts fifty Americans on the moon and keeps them there alive and well for two years in a day is to get the sum of a $5 billion tax-free prize, and no other public money shall be spent on this venture.
+So do you see what I'm getting at? That the difference in cost is depending on who does it. As to why it would be a good idea for the United States, I'm not sure it would. That the government ought to do it. I'm not. I'm not at all sure. If we really wanted a lunar colony, by the way, I tell you the exact way to do it. The Congress should just say that we determine that it is in the national interest to have an American colony on the moon, and the first American company that puts 50 Americans on the moon and keeps them there alive and well for two years in a day is to get the sum of a $5 billion tax-free prize, and no other public money shall be spent on this venture.
 
 [01:01:08] Art Bell:  
-A new space race. All right, Doctor, hold on. We'll be right back to you. Doctor Jerry Pournelle is my guest. You're listening to the American CBC Radio Network. Good morning, everybody. My guest is Doctor Jerry Pournelle. He, along with Larry Niven, wrote, I think, one of the world's most famous science fiction novels, Lucifer's Hammer. He'll be back in a moment. Back to Los Angeles and Doctor Jerry Pournelle. Doctor, a couple of questions for you by fax. One is, what advice would you give to a young aspiring science fiction writer in Oklahoma City.
+A new space race. All right, Doctor, hold on. We'll be right back to you. Doctor Jerry Pournelle is my guest. You're listening to the American CBC Radio Network. Good morning, everybody. My guest is Doctor Jerry Pournelle. He, along with Larry Niven, wrote, I think, one of the world's most famous science fiction novels, Lucifer's Hammer. He'll be back in a moment. Back to Los Angeles and Doctor Jerry Pournelle. Doctor, a couple of questions for you by fax. One is, what advice would you give to a young aspiring science fiction writer in Oklahoma City?
 
 [01:02:16] Jerry Pournelle:  
-Okay. Same advice I'd give to any writer: if you want to be a writer, you have to write. And most people who want to be writers don't really want to be writers; they want to be authors. They want to have written. The Mr. Heinlein, Robert Heinlein, who was the the best of a lot of us in my judgment, years ago published the rules for how to be a professional writer. You have to you have to write. You have to finish what you write.
+Okay. Same advice I'd give to any writer: if you want to be a writer, you have to write. And most people who want to be writers don't really want to be writers; they want to be authors. They want to have written. The Mr. Heinlein, Robert Heinlein, who was the best of a lot of us in my judgment, years ago published the rules for how to be a professional writer. You have to write. You have to finish what you write.
 
 [01:02:52] Art Bell:  
 Ah.
@@ -812,13 +785,13 @@ You have to then take it and send it to an editor, who can buy it, and you have 
 Most people begin a novel and never finish it.
 
 [01:03:08] Jerry Pournelle:  
-Never finish it, or they, or they do finish it. They don't send it to anybody who can, who could buy it. They get their friends to read it, or, or they trot pieces of it out and read it to people in bars.
+Never finish it, or they do finish it. They don't send it to anybody who can, who could buy it. They get their friends to read it, or they trot pieces of it out and read it to people in bars.
 
 [01:03:21] Art Bell:  
 So, in other words, don't talk about it. Do it.
 
 [01:03:23] Jerry Pournelle:  
-You just have to. The only way to become a writer is to write. Now, if if you will find that you write more by joining a club or a group of people who read each other's works, that's fine. But most of those turn out not to be much use simply because they really are places to go to tell the story of why you didn't write anything today. The other piece of advice I'll give somebody who wants to be a professional writer is that four pages a day is four books a year.
+You just have to. The only way to become a writer is to write. Now, if you will find that you write more by joining a club or a group of people who read each other's works, that's fine. But most of those turn out not to be much use simply because they really are places to go to tell the story of why you didn't write anything today. The other piece of advice I'll give somebody who wants to be a professional writer is that four pages a day is four books a year.
 
 [01:03:55] Art Bell:  
 Oh, that's something to think about. All right,
@@ -827,10 +800,10 @@ Oh, that's something to think about. All right,
 Now one page a day is one book in a year.
 
 [01:03:59] Art Bell:  
-All right, now this one. I think a good reason that extraterrestrials don't land at a place of science or higher learning is because they're probably afraid we'll take them captive, cut them up to see how they work. What do you think about that? That goes back to my question about the Brookings report. Yeah,
+All right, now this one. I think a good reason that extraterrestrials don't land at a place of science or higher learning is because they're probably afraid we'll take them captive, cut them up to see how they work. What do you think about that? That goes back to my question about the Brookings Report.
 
 [01:04:16] Jerry Pournelle:  
-I understand what you're saying. My guess is if they're powerful enough to get here, they're not in much danger.
+Yeah, I understand what you're saying. My guess is if they're powerful enough to get here, they're not in much danger.
 
 [01:04:24] Art Bell:  
 Yeah, it's a very, very good point. East of the Rockies, you're on the air with Doctor Pournelle. Where are you calling from, please?
@@ -845,7 +818,7 @@ Yes, sir.
 Doctor, I wanted to ask about
 
 [01:04:34] Art Bell:  
-First time callers area 702-727-1222.
+First-time callers, area 702-727-1222.
 
 [01:04:39] Jerry Pournelle:  
 I haven't read any of Howard's current books. I listened to him on the radio a couple of times when I was in New York to do speeches and things, but really I am not very familiar with Howard.
@@ -854,19 +827,19 @@ I haven't read any of Howard's current books. I listened to him on the radio a c
 Good answer. West of the Rockies, you're on the air with Doctor Pournelle. Hi.
 
 [01:04:56] Caller 3 (Andy):  
-Hi, Art. Hi, Doctor Pournelle. Andy in Eugene, Oregon. Hi. I was wondering, Doctor Pournelle, your considered opinion on on Robert Monroe's work in involving interdimensional travel and so on. Are you familiar?
+Hi, Art. Hi, Doctor Pournelle. Andy in Eugene, Oregon. Hi. I was wondering, Doctor Pournelle, your considered opinion on Robert Monroe's work in involving interdimensional travel and so on. Are you familiar with that?
 
 [01:05:13] Jerry Pournelle:  
-I'm afraid I'm not. I'm I am what you would call a hard science writer, and I I spend more time at things like the American Association for the Advancement of Science meetings than I do in places that discuss philosophy and metaphysics and occult and that sort of thing. I I know some people who do pay a great deal of attention to that sort of thing, but I am not one of them.
+I'm afraid I'm not. I am what you would call a hard science writer, and I spend more time at things like the American Association for the Advancement of Science meetings than I do in places that discuss philosophy and metaphysics and occult and that sort of thing. I know some people who do pay a great deal of attention to that sort of thing, but I am not one of them.
 
 [01:05:39] Caller 3 (Andy):  
 Sure. Okay. Thanks. And Art, congratulations on being number one, pal.
 
 [01:05:42] Art Bell:  
-Oh, thank you, my friend. All right. Take care. Yes, I rather have always enjoyed the style of science fiction that you do. The good hard sciences kind of science fiction, as opposed to the the paranormal aspect. Although I look into that as well.
+Oh, thank you, my friend. All right. Take care. Yes, I rather have always enjoyed the style of science fiction that you do. The good hard sciences kind of science fiction, as opposed to the paranormal aspect. Although I look into that as well.
 
 [01:05:59] Jerry Pournelle:  
-Yeah, and and you know, for instance, my friend Tim Powers has this new book out, expiration date, in which the basically the ghost of Thomas Edison is imprisoned in a vial and is allowed to get loose. Now, I don't write that sort of thing, but Powers does it splendidly.
+Yeah, and you know, for instance, my friend Tim Powers has this new book out, Expiration Date, in which the basically the ghost of Thomas Edison is imprisoned in a vial and is allowed to get loose. Now, I don't write that sort of thing, but Powers does it splendidly.
 
 [01:06:22] Art Bell:  
 Well,
@@ -875,16 +848,16 @@ Well,
 There you would think that you were reading about Los Angeles until you suddenly realize that there really is a ghost in this story.
 
 [01:06:30] Art Bell:  
-Well, there really may be ghosts. Oh, I
+Well, there really may be ghosts.
 
 [01:06:33] Jerry Pournelle:  
-Didn't mean. I don't mean that there might not be. What all I mean is that Powers makes it extremely real. That isn't the kind of thing I write, but there are people who do what you might call fantasy with rivets and
+Oh, I didn't mean. I don't mean that there might not be. What all I mean is that Powers makes it extremely real. That isn't the kind of thing I write, but there are people who do what you might call fantasy with rivets and
 
 [01:06:46] Art Bell:  
 Yeah,
 
 [01:06:46] Jerry Pournelle:  
-And powers is certainly one of them.
+And Powers is certainly one of them.
 
 [01:06:48] Art Bell:  
 No, I like science fiction that may well or could easily be seen to become science fact.
@@ -905,16 +878,22 @@ Duluth, Minnesota. Yes, sir.
 Yeah, I just want to make comment on something that washed up on shore here in Duluth, a giant egg, five foot across.
 
 [01:07:15] Art Bell:  
-A giant egg five feet across. It's
+A giant egg five feet across?
 
 [01:07:17] Caller 4:  
-At the Duluth Zoo right now.
+Yep, it's at the Duluth Zoo right now.
 
 [01:07:19] Art Bell:  
 Well, are they trying to hatch it?
 
 [01:07:22] Caller 4:  
-Well, they say there's a heartbeat inside of it. Where? In Duluth. It washed up on Lake Superior.
+Well, they say there's a heartbeat inside of it.
+
+[01:07:25] Jerry Pournelle:  
+Where?
+
+[01:07:26] Caller 4:  
+In Duluth. It washed up on Lake Superior.
 
 [01:07:29] Jerry Pournelle:  
 I know nothing of it. I, boy, I.
@@ -935,10 +914,10 @@ Yeah, they have it under isolation. They're not sure what it is. I guess they ha
 Now the question is, how many zoologists will it take to sit on it?
 
 [01:07:53] Caller 4:  
-I don't know. Do you
+I don't know.
 
 [01:07:54] Jerry Pournelle:  
-Remember that wonderful old Charles Adams cartoon? The the archaeologists are out in the desert and they're digging around, and there is this one rather overweight lady in shorts, and the two guys in khaki shorts are looking at him and saying, "Miss Abrams, we have a very strange request to make of you." And they're looking down at this egg.
+Do you remember that wonderful old Charles Addams cartoon? The archaeologists are out in the desert and they're digging around, and there is this one rather overweight lady in shorts, and the two guys in khaki shorts are looking at him and saying, "Miss Abrams, we have a very strange request to make of you." And they're looking down at this egg.
 
 [01:08:24] Art Bell:  
 Well, the guy who called is probably serious, and the way things are going these days, I don't doubt that what he said is accurate.
@@ -947,19 +926,19 @@ Well, the guy who called is probably serious, and the way things are going these
 Well, I really don't know. Have you at all looked at the Roswell films?
 
 [01:08:36] Art Bell:  
-I've I've seen I think all of them, Doctor. And and there's something even more interesting than that. About three weeks ago now, somebody sent me a letter and what purports to be debris from Roswell, from the Roswell crash, and I actually have pieces of metal.
+I've seen I think all of them, Doctor. And there's something even more interesting than that. About three weeks ago now, somebody sent me a letter and what purports to be debris from Roswell, from the Roswell crash, and I actually have pieces of metal.
 
 [01:08:53] Jerry Pournelle:  
-What What is it like? Is it a Is it an odd metal?
+What is it like? Is it an odd metal?
 
 [01:08:56] Art Bell:  
 It is an odd metal. It's extremely light. I've got photographs of it up on the internet now.
 
 [01:09:02] Jerry Pournelle:  
-Hi, what's the what's the URL there? I'd like to take a look.
+Hi, what's the URL there? I'd like to take a look.
 
 [01:09:06] Art Bell:  
-Okay, it's www dot artbell. My name, no spaces. That's a r t b e l l dot com. And you'll see the.
+Okay, it's www dot artbell. My name, no spaces. That's A-R-T-B-E-L-L dot com. And you'll see the.
 
 [01:09:17] Jerry Pournelle:  
 You got your own domain name and everything.
@@ -977,7 +956,7 @@ Mm-hmm.
 I will have to have a look.
 
 [01:09:23] Art Bell:  
-And and I might add, those pieces of metal are now being tested, and I expect within the next day or so to have the results of that testing.
+And I might add, those pieces of metal are now being tested, and I expect within the next day or so to have the results of that testing.
 
 [01:09:30] Jerry Pournelle:  
 I wouldn't mind looking at that myself. Is it really metal? I mean, it's electrically conductive and.
@@ -986,7 +965,7 @@ I wouldn't mind looking at that myself. Is it really metal? I mean, it's electri
 We will deter. All that is being determined now. It's in a lab.
 
 [01:09:39] Jerry Pournelle:  
-Because the speculations I have heard on the Roswell incident, about which I know no more than I've seen the movies, where that possibly there were some new plastics involved, and plastics were not were not common in in nineteen forty seven.
+Because the speculations I have heard on the Roswell incident, about which I know no more than I've seen the movies, were that possibly there were some new plastics involved, and plastics were not common in 1947.
 
 [01:09:58] Art Bell:  
 Well, these metals are so light that they are not aluminum, but they're also not plastic. So I don't,
@@ -998,13 +977,13 @@ You
 Know, layman.
 
 [01:10:05] Jerry Pournelle:  
-I mean, if it's conductive and a metal and it's very, I mean, that would be very interesting. Ted Sturgeon used to say that the only thing that would convince him of the existence of flying saucers would be wreckage and bodies, and he'd have to see it himself. I don't know. I've I I took the trouble to talk to a couple of the chaps involved in making the Special effects for the first Star Wars.
+I mean, if it's conductive and a metal and it's very, I mean, that would be very interesting. Ted Sturgeon used to say that the only thing that would convince him of the existence of flying saucers would be wreckage and bodies, and he'd have to see it himself. I don't know. I took the trouble to talk to a couple of the chaps involved in making the special effects for the first Star Wars.
 
 [01:10:32] Art Bell:  
 Oh,
 
 [01:10:32] Jerry Pournelle:  
-Out of out of Dykstra's shop, just to see what it would cost to make the special. To if you were to do the Roswell autopsy films as a special effect, and they claim that with modern techniques they could do it for a few million dollars.
+Out of Dykstra's shop, just to see what it would cost to make the special. To if you were to do the Roswell autopsy films as a special effect, and they claim that with modern techniques they could do it for a few million dollars.
 
 [01:10:49] Art Bell:  
 Well,
@@ -1013,16 +992,16 @@ Well,
 That's now. This is not a small sum.
 
 [01:10:52] Art Bell:  
-No, it
+No, it isn't.
 
 [01:10:53] Jerry Pournelle:  
-Isn't. And it couldn't have been done at all twenty years ago. But of course, the you don't know that the film was shot twenty years ago. You only know that at least some of the film came from a batch that was made in nineteen, actually fifty years ago.
+And it couldn't have been done at all 20 years ago. But of course, you don't know that the film was shot 20 years ago. You only know that at least some of the film came from a batch that was made in nineteen, actually 50 years ago.
 
 [01:11:08] Art Bell:  
-Well, let me just straight. Let me just straight out ask you your impression. You saw it. What was your impression?
+Well, let me just straight out ask you your impression. You saw it. What was your impression?
 
 [01:11:12] Jerry Pournelle:  
-Well, my impression is I really don't believe because I don't want to, but I I didn't see anything on it that that I couldn't explain in terms of it being real. If you understand what I mean,
+Well, my impression is I really don't believe it because I don't want to, but I didn't see anything on it that I couldn't explain in terms of it being real. If you understand what I mean,
 
 [01:11:25] Art Bell:  
 Sure I do.
@@ -1031,10 +1010,10 @@ Sure I do.
 People say, well, why are they wearing radiation suits and and and because it's a biological hazard? Well, because radiation suits are what would be around at the that that heavy bomber wing. And why are the autopsies done so clumsily? Well, because they're flight surgeons, for God's sake, they're not professional pathologists that are doing this. They've got deteriorating corpses, and they're flight surgeons, and they're wearing this clumsy equipment because it's the only thing they've got. And you know, it's kind of a scary situation. There isn't anything, in other words, that doesn't ring. I think it was probably staged, I but only because that's the probability, if you understand what I mean.
 
 [01:12:09] Art Bell:  
-But there's no specific hole you. But
+But there's no specific hole you...
 
 [01:12:11] Jerry Pournelle:  
-I don't see one doggone thing that really that really says not. And you know, I saw these issues of the Skeptical Enquirer, in which that. But but the trouble with the Skeptical Enquirer is that, as far as I can see, there ain't nothing ever happened that wasn't explained.
+But I don't see one doggone thing that really says no. And you know, I saw these issues of the Skeptical Inquirer, in which that. But the trouble with the Skeptical Inquirer is that, as far as I can see, there ain't nothing ever happened that wasn't explained.
 
 [01:12:29] Art Bell:  
 All right, on the wildcard line, you're on the air with Doctor Pournelle. Hello.
@@ -1052,10 +1031,10 @@ Yeah, this is Mark from Collinsville, Illinois, on Secom.
 Yes,
 
 [01:12:38] Caller 5 (Mark):  
-Art. Considering Jerry's expertise, I'm surprised you haven't asked him about Hale Bob, In the controversy surrounding it.
+Art, considering Jerry's expertise, I'm surprised you haven't asked him about Hale-Bopp and the controversy surrounding it.
 
 [01:12:47] Art Bell:  
-All right. Well, we'll ask him about Hale Bop. I'm not sure what controversy are you referring to.
+All right. Well, we'll ask him about Hale-Bopp. I'm not sure what controversy are you referring to?
 
 [01:12:52] Caller 5 (Mark):  
 Well, the one you are aware of and are more or less a part of.
@@ -1073,43 +1052,40 @@ Ah yes, I had Mr. Dr. Sitchin on my show. Yes.
 Well, there you go.
 
 [01:13:11] Art Bell:  
-All right. Well, he wants to ask about the the comet Hale Bop, and it's a big one out there. All right.
+All right. Well, he wants to ask about the comet Hale-Bopp, and it's a big one out there. All right.
 
-[01:13:18] Unknown Speaker 4:  
+[01:13:18] Unknown Speaker 3:  
 Yes.
 
 [01:13:20] Art Bell:  
-And now, Zecharia Sitchin thinks that Hale Bop may be a harbinger of more to come.
+And now, Zecharia Sitchin thinks that Hale-Bopp may be a harbinger of more to come.
 
 [01:13:30] Jerry Pournelle:  
 Well, he's got to know more about it than I do. I what I know about comets, I largely get from Gene Shoemaker.
 
-[01:13:39] Art Bell:  
-When
-
-[01:13:40] Jerry Pournelle:  
-I was, I was, you know, as I said, I've been on the board of directors of the Lowell Observatory, where where Shoemaker is, and so I can call people out there, and they will talk to me. And that's basically, I know far less about this sort of thing than they do. If you if you really want to know a lot about comets, get Shoemaker on the on the phone. He's a nice guy, and you know, you'd have to make an arrangement with there, but but they're on the same time as Los Angeles because they're in Arizona, and that's Mountain Time, but they don't believe in daylight saving, so
+[01:13:39] Jerry Pournelle:  
+When I was, you know, as I said, I've been on the board of directors of the Lowell Observatory, where Shoemaker is, and so I can call people out there, and they will talk to me. And that's basically, I know far less about this sort of thing than they do. If you really want to know a lot about comets, get Shoemaker on the phone. He's a nice guy, and you know, you'd have to make an arrangement with there, but they're on the same time as Los Angeles because they're in Arizona, and that's Mountain Time, but they don't believe in daylight saving, so
 
 [01:14:15] Art Bell:  
 Yes,
 
-[01:14:15] Unknown Speaker 5:  
+[01:14:15] Unknown Speaker 4:  
 I know that their time scheme is the same as ours.
 
 [01:14:18] Art Bell:  
 All right. Well, that sounds like it.
 
 [01:14:20] Jerry Pournelle:  
-And Gene Shoemaker is the right guy to ask about comets and and that sort of events. He knows more about them than the next three people I know have put together.
+And Gene Shoemaker is the right guy to ask about comets and that sort of events. He knows more about them than the next three people I know have put together.
 
 [01:14:27] Art Bell:  
-All right, Doctor West of the Rockies, you're on the air with Doctor Jerry Pournelle. Good evening.
+All right, Doctor. West of the Rockies, you're on the air with Doctor Jerry Pournelle. Good evening.
 
 [01:14:32] Caller 6:  
 Hi, Art. I'd like to ask the doctor what he thinks of Dean Koontz.
 
 [01:14:39] Art Bell:  
-Oh, where where are you by the way?
+Oh, where are you by the way?
 
 [01:14:42] Caller 6:  
 The science Earl from Oakland, California.
@@ -1118,7 +1094,7 @@ The science Earl from Oakland, California.
 Oakland. All right. Dean Koontz, the author.
 
 [01:14:48] Jerry Pournelle:  
-I think Dean Koontz is one of the scariest writers I've ever read. I've known him for 20 years. He's in person a very nice guy, but boy, I think he's scarier than than Stephen King.
+I think Dean Koontz is one of the scariest writers I've ever read. I've known him for 20 years. He's in person a very nice guy, but boy, I think he's scarier than Stephen King.
 
 [01:14:59] Art Bell:  
 All right, there you go. East of the Rockies, your turn with Doctor Jerry Pournelle. Good evening.
@@ -1130,10 +1106,10 @@ Hello, this is Jack in Charleston, South Carolina.
 Hi, Jack.
 
 [01:15:08] Caller 7 (Jack):  
-That DCX ship which you mentioned is that the one I think must have been on the news? I guess two or three years ago now, which took up, moved horizontally, and landed.
+That DC-X ship which you mentioned is that the one I think must have been on the news? I guess two or three years ago now, which took up, moved horizontally, and landed.
 
 [01:15:18] Jerry Pournelle:  
-That's correct. That's that's the ship. It was more or less designed in my living room.
+That's correct. That's the ship. It was more or less designed in my living room.
 
 [01:15:23] Caller 7 (Jack):  
 Yes, that was when I first saw that. I thought, wow, that is a real science fiction spaceship. I couldn't believe it.
@@ -1148,10 +1124,10 @@ That's right
 Out of, and that's of course the way Buck Rogers used to go to space. You fill up the ship with fuel, you fly to space, you come back, you land, you fill it up, you fly out again.
 
 [01:15:39] Caller 7 (Jack):  
-I love seeing that. I wish that there be well.
+I love seeing that. I wish that there be...
 
 [01:15:42] Jerry Pournelle:  
-The next one will that that one was you know like single stage to to to a thousand feet. It didn't go very high. It was a scale model to demonstrate you could control the ship, and the tankage was made out of iron. That ship, they have since taken the iron tanks out and put in aluminum, lithium, oxygen tanks, and carbon carbon hydrogen tanks, and it should fly like a third of the way to orbit now.
+Well, the next one will... that one was you know like single stage to 1,000 feet. It didn't go very high. It was a scale model to demonstrate you could control the ship, and the tankage was made out of iron. That ship, they have since taken the iron tanks out and put in aluminum, lithium, oxygen tanks, and carbon carbon hydrogen tanks, and it should fly like a third of the way to orbit now.
 
 [01:16:12] Art Bell:  
 Wow!
@@ -1160,10 +1136,10 @@ Wow!
 It'll go well out of sight, and of course the next demonstration is to fly two or three times in one day to demonstrate that you turn around, you know, not like the shuttle where it takes weeks to months.
 
 [01:16:23] Art Bell:  
-Doctor, if the money was available, would you like to head a private effort to put that kind of vehicle? Oh
+Doctor, if the money was available, would you like to head a private effort to put that kind of vehicle?
 
 [01:16:30] Jerry Pournelle:  
-Yeah, sure. I am the chairman of a thing called the Lunar Society, which is a nonprofit corporation, and we actually are. We have bid to NASA to to do a ship, something like that. It's even weirder. We have there is a competition for for a thing called the X thirty four, and some of my people put together a proposal for it. Now I don't believe we'll win it. You understand? Because we would have to contract everything out. I don't have an aerospace company, but I think we could we could in fact demonstrate some fairly interesting stuff, and I think that would be to the national interest to do it. I think that that the control of space in the next century is going to be as important as the control of the sea was in the last.
+Oh, yeah, sure. I am the chairman of a thing called the Lunar Society, which is a nonprofit corporation, and we actually are. We have bid to NASA to do a ship, something like that. It's even weirder. We have there is a competition for a thing called the X-34, and some of my people put together a proposal for it. Now I don't believe we'll win it. You understand? Because we would have to contract everything out. I don't have an aerospace company, but I think we could in fact demonstrate some fairly interesting stuff, and I think that would be to the national interest to do it. I think that the control of space in the next century is going to be as important as the control of the sea was in the last.
 
 [01:17:26] Art Bell:  
 I'm sure you're correct, Doctor. I've had on the show many times a fellow named Richard Hoagland.
@@ -1175,13 +1151,13 @@ Hoagland, yeah.
 Well,
 
 [01:17:34] Jerry Pournelle:  
-Yeah. Dick Hoagland used to be science advisor to Walter Cronkite. That's right. Knows how many years ago.
+Yeah. Dick Hoagland used to be science advisor to Walter Cronkite. That's right. God knows how many years ago.
 
 [01:17:41] Art Bell:  
 That's right.
 
 [01:17:42] Jerry Pournelle:  
-Let us say that I am more skeptical about some things than than than Dick Hoagland is.
+Let us say that I am more skeptical about some things than Dick Hoagland is.
 
 [01:17:49] Art Bell:  
 Well, you know, he talks
@@ -1196,34 +1172,40 @@ Well, his newer course of investigation has been the moon, and he believes there
 Yeah, I understand. He says that. I again, I don't see those, but the easy way to find out is to go there and look.
 
 [01:18:09] Art Bell:  
-That's right. That's right. And you say you would love to head an effort to do exactly that. And I would love to
+That's right. That's right. And you say you would love to head an effort to do exactly that.
 
 [01:18:13] Jerry Pournelle:  
-Go up and do it. For for two billion bucks, I could put you a permanent colony on the moon.
+And I would love to go up and do it. For 2 billion bucks, I could put you a permanent colony on the moon.
 
 [01:18:19] Art Bell:  
-Two billion dollars. All
+$2 billion. All right.
 
 [01:18:20] Jerry Pournelle:  
-Right. I don't have any trouble getting people to do it. By the way, we once advertised just to see the Lunar Society has a registry of several hundred people who would actually pay a hundred thousand each for a one way ticket to the moon.
+I don't have any trouble getting people to do it. By the way, we once advertised just to see the Lunar Society has a registry of several hundred people who would actually pay $100,000 each for a one-way ticket to the moon.
 
 [01:18:35] Art Bell:  
 If I had the money, I'm sure I would. East of the Rockies, you're on the air with Doctor Jerry Pournelle. Hi.
 
 [01:18:41] Caller 8 (Mark):  
-Hello. This Mark outside of Fort Wayne.
+Hello, this is Mark outside of Fort Wayne.
 
 [01:18:43] Art Bell:  
-Fort Wayne, Indiana. Yes. Hi, Mark.
+Fort Wayne, Indiana.
+
+[01:18:44] Caller 8 (Mark):  
+Yes.
+
+[01:18:44] Art Bell:  
+Hi, Mark.
 
 [01:18:45] Caller 8 (Mark):  
-Hi, I have a question for your guest. I haven't. I'm not familiar with any of his work, but from listening to him speak, he sounds like he's very similar to the writings of Arthur C. Clarke. I was wondering quickly if he could do a quick compare contrast
+Hi, I have a question for your guest. I haven't. I'm not familiar with any of his work, but from listening to him speak, he sounds like he's very similar to the writings of Arthur C. Clarke. I was wondering quickly if he could do a quick compare contrast.
 
 [01:18:59] Art Bell:  
-Between himself and Mr. Clark. Well,
+Between himself and Mr. Clarke?
 
 [01:19:01] Jerry Pournelle:  
-I wrote Lucifer's Hammer before Arthur Clarke wrote his his comet novel last year. I've known Arthur for a very long time. He is a very dear and splendid man. I don't know comparing contrast very fair. He's won more awards than I have.
+Well, I wrote Lucifer's Hammer before Arthur Clarke wrote his comet novel last year. I've known Arthur for a very long time. He is a very dear and splendid man. I don't know if comparing contrast is very fair. He's won more awards than I have.
 
 [01:19:21] Caller 8 (Mark):  
 Well, it sounds like both your writing is based more in science. Your fiction is based around science.
@@ -1232,10 +1214,10 @@ Well, it sounds like both your writing is based more in science. Your fiction is
 Yes.
 
 [01:19:27] Caller 8 (Mark):  
-Is that is that fair?
+Is that fair?
 
 [01:19:28] Jerry Pournelle:  
-Now that's very yeah. No, Arthur and I-I mean, I have been called the successor to Arthur Clarke. Whether or not that's true is is not for me to say. Arthur, of course, has been at it a lot longer than I have.
+Now that's very yeah. No, Arthur and I-I mean, I have been called the successor to Arthur Clarke. Whether or not that's true is not for me to say. Arthur, of course, has been at it a lot longer than I have.
 
 [01:19:43] Caller 8 (Mark):  
 He stopped writing, though, hasn't he?
@@ -1247,7 +1229,7 @@ Oh, he hasn't exactly stopped writing, but he is an elderly man, and he has been
 Oh, I wasn't aware of that.
 
 [01:19:57] Jerry Pournelle:  
-I think it was called mine was Lucifer's Hammer. I think his was called the Hammer of God. I believe it was called.
+I think it was called... Mine was Lucifer's Hammer. I think his was called The Hammer of God. I believe it was called.
 
 [01:20:06] Caller 8 (Mark):  
 Okay, I do appreciate your comparing. I'll hope to get out and pick up the book then.
@@ -1259,22 +1241,22 @@ Yeah, much better.
 All right. Listen, is there a phone number or something that people can call to get hold of your books?
 
 [01:20:21] Jerry Pournelle:  
-I I I think that at the Fawcett books was bought by Ballantine books, and at the moment I don't believe it's in print. They are about to get it out again. It was. It's been through thirty-five or forty printings, and this is the first time it has been out of print since it was sent since it first came out. And given how much money they paid for it, I think they will get it back in print. But I believe Lucifer's Hammer is not in print. With regards to higher education, that should be in bookstores within the week.
+I think that at the Fawcett Books was bought by Ballantine Books, and at the moment I don't believe it's in print. They are about to get it out again. It was. It's been through 35 or 40 printings, and this is the first time it has been out of print since it was sent since it first came out. And given how much money they paid for it, I think they will get it back in print. But I believe Lucifer's Hammer is not in print. With regards to Higher Education, that should be in bookstores within the week.
 
 [01:20:59] Art Bell:  
-Oh, that's wonderful. Well, all right. That's
+Oh, that's wonderful. Well, all right.
 
 [01:21:02] Jerry Pournelle:  
-Tour books.
+That's Tor Books.
 
 [01:21:02] Art Bell:  
 Okay, Doctor, it has been a real pleasure to have you on, and I would like to be able to file you away and come back to you when there's reason.
 
 [01:21:12] Jerry Pournelle:  
-You know how to get hold of me with email. Just just check it out first, because I never know my schedule, and of course, if I have deadlines, I have deadlines.
+You know how to get hold of me with email. Just check it out first, because I never know my schedule, and of course, if I have deadlines, I have deadlines.
 
 [01:21:19] Art Bell:  
-I I fully understand, and we'll work around them.
+I fully understand, and we'll work around them.
 
 [01:21:22] Jerry Pournelle:  
 But it's been a lot of fun.
@@ -1286,13 +1268,13 @@ It has, Doctor. Thank you.
 Thank you.
 
 [01:21:25] Art Bell:  
-That's Doctor Jerry Pournelle, and he is the author of Lucifer's Hammer, and when I tell you that it was the first science fiction book that I read, that sort of launched me into the world of science fiction and the continuing, everlasting interest that I now have, you can believe it's true. If you have not read it, though it is out of print right now, you can probably find it in a library, in a secondhand bookstore. Scrounge around, talk to your friends, get a copy of it. It is as as good today, as good a read today as it was when it was brand new on the shelf. That's all I can say about it. That's that's of course an incredible man with an incredible. I'm glad to have had the opportunity to interview him, and we will do it again. Lucifer's Hammer, co-authored by Dr. Jerry Pournelle, who says he could take us back to the moon. He could put a colony on the moon for two billion dollars, which is by a factor of many times less than it would cost NASA. We'll be right back.
+That's Doctor Jerry Pournelle, and he is the author of Lucifer's Hammer, and when I tell you that it was the first science fiction book that I read, that sort of launched me into the world of science fiction and the continuing, everlasting interest that I now have, you can believe it's true. If you have not read it, though it is out of print right now, you can probably find it in a library, in a secondhand bookstore. Scrounge around, talk to your friends, get a copy of it. It is as good today, as good a read today as it was when it was brand new on the shelf. That's all I can say about it. That's of course an incredible man with an incredible. I'm glad to have had the opportunity to interview him, and we will do it again. Lucifer's Hammer, co-authored by Dr. Jerry Pournelle, who says he could take us back to the moon. He could put a colony on the moon for $2 billion, which is by a factor of many times less than it would cost NASA. We'll be right back.
 
 [01:23:03] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:23:28] Art Bell:  
-Top of the morning, everybody. I am Art Bell, and a couple of announcements coming up in a moment. If you missed the last two hours, you missed some real fun. Doctor Jerry Pournelle, author of Lucifer's Hammer, was my guest. Maybe you can catch it later on in the morning in a repeat. If not, you can always get a copy by calling one. As a matter of fact, you can get a copy of any guest appearances by calling 1-800-917-4278. 1-800-917-4278. In a moment, a couple of intriguing announcements. Don't move. All right. I would like to announce that this coming Tuesday night, Wednesday morning, actually Wednesday morning at 1 a.m. Pacific time, 4 a.m. Eastern time, we will have two people here. Richard C. Hoagland and Apollo 14 astronaut Edgar Mitchell have agreed to meet. Incredibly, it should be something to behold. Richard is sending the relevant photographs to Dr. Mitchell in Florida. We'll all be working from the same page. So if you want to hear what's bound to be the radio event of this century, tune in. Actually, I have no idea what'll happen. It may be a five-minute event. It may be a fifteen-minute event. It may be an explosive event. It may be an informative event. I don't have the slightest idea. I can only tell you they have agreed to meet here, 1 a.m. Pacific time. This coming Wednesday morning. Don't miss it. That's one item, pretty important one too. You better put it on your calendar. You don't have a Reel-Talk yet. You better get a Reel-Talk. Whatever, don't miss it. Now listen, I've just received a fax indicating there has just been a 5.4 earthquake in the Virgin Islands. That occurred today, or should I say yesterday evening? Now, and I would like to open a line for the Virgin Islands. So, would everybody do me a big favor and clear the line at area code 702-727-1222? I want to hear from the Virgin Islands. Get a report on this earthquake. You all do a little shaking there in the Virgin Islands. So if you are in the U.S. Virgin Islands, call me now at area code seven o two seven two seven one two two two. U.S. Virgin Islands only. Everybody else, please do us all a favor and back off. I want to get a call a report on this earthquake, five point four in the U.S. Virgin Islands. People up in people up in Seattle can tell you that. Believe me, you feel those. So again, the U.S. Virgin Islands only at seven o two seven Two Seven One Two Two Two. The other item is, it's been a chat week on America Online, and we're going to wrap it up tonight with kind of a special. We're doing that right now. If you would like to join in a chat, my soulmate and great helper is in that chat room right now, chatting with you all. It's an opportunity to chat with my wife. Her name is Ramona, and she is presently chatting with people on America Online. So come join in. All you've got to do is get on America Online, go and hit keyword, and type in periscope, P-A-R-A-S-C-O-P-E, periscope. When you get to the periscope area, all you've got to do is go into the grassy knoll. What a name, huh? The grassy knoll chat room, and there will be Ramona answering lots of embarrassing questions about me. Somebody wanted to know, do I have a pot belly? And she said, no, it's a booty belly. We were in the Orient. A number of young ladies wanted to come up and rub my belly. Good luck, they said, booty belly. So look, it's going to be open lines tonight. We're getting so much information. so much information on chupacabra. I've got a Reuters story here tonight-a brand new Reuters story on the chupacabra, about two hours old now. It's beginning to hit the mainstream press everywhere. Los Angeles. everybody's suddenly doing reports on this thing that attacks animals and some humans. Chupacabra. Had a had a definite request from Linda Moulton Howe, who called and said, "You know, we heard rumour that somebody'd killed a chupacabra. What can you tell me?" She said, "We're about to get a report, by the way, on art's parts, which I call them." So we'll learn a little bit more. In fact, matter of fact, I would imagine there's going to be some news Sunday on Dreamland about the report coming back on those parts. And I've got more, but we're going to go to open lines now and just see what's out there. I know you're there, west of the Rockies. You're on the air. Hi.
+Top of the morning, everybody. I am Art Bell, and a couple of announcements coming up in a moment. If you missed the last two hours, you missed some real fun. Doctor Jerry Pournelle, author of Lucifer's Hammer, was my guest. Maybe you can catch it later on in the morning in a repeat. If not, you can always get a copy by calling one. As a matter of fact, you can get a copy of any guest appearances by calling 1-800-917-4278. 1-800-917-4278. In a moment, a couple of intriguing announcements. Don't move. All right. I would like to announce that this coming Tuesday night, Wednesday morning, actually Wednesday morning at 1 a.m. Pacific time, 4 a.m. Eastern time, we will have two people here. Richard C. Hoagland and Apollo 14 astronaut Edgar Mitchell have agreed to meet. Incredibly, it should be something to behold. Richard is sending the relevant photographs to Dr. Mitchell in Florida. We'll all be working from the same page. So if you want to hear what's bound to be the radio event of this century, tune in. Actually, I have no idea what'll happen. It may be a five-minute event. It may be a fifteen-minute event. It may be an explosive event. It may be an informative event. I don't have the slightest idea. I can only tell you they have agreed to meet here, 1 a.m. Pacific time. This coming Wednesday morning. Don't miss it. That's one item, pretty important one too. You better put it on your calendar. You don't have a Reel-Talk yet. You better get a Reel-Talk. Whatever, don't miss it. Now listen, I've just received a fax indicating there has just been a 5.4 earthquake in the Virgin Islands. That occurred today, or should I say yesterday evening? Now, and I would like to open a line for the Virgin Islands. So, would everybody do me a big favor and clear the line at area code 702-727-1222? I want to hear from the Virgin Islands. Get a report on this earthquake. You all do a little shaking there in the Virgin Islands. So if you are in the U.S. Virgin Islands, call me now at area code 702-727-1222. U.S. Virgin Islands only. Everybody else, please do us all a favor and back off. I want to get a call a report on this earthquake, 5.4 in the U.S. Virgin Islands. People up in Seattle can tell you that. Believe me, you feel those. So again, the U.S. Virgin Islands only at 702-727-1222. The other item is, it's been a chat week on America Online, and we're going to wrap it up tonight with kind of a special. We're doing that right now. If you would like to join in a chat, my soulmate and great helper is in that chat room right now, chatting with you all. It's an opportunity to chat with my wife. Her name is Ramona, and she is presently chatting with people on America Online. So come join in. All you've got to do is get on America Online, go and hit keyword, and type in periscope, P-A-R-A-S-C-O-P-E, periscope. When you get to the periscope area, all you've got to do is go into the grassy knoll. What a name, huh? The grassy knoll chat room, and there will be Ramona answering lots of embarrassing questions about me. Somebody wanted to know, do I have a pot belly? And she said, no, it's a Buddha belly. We were in the Orient. A number of young ladies wanted to come up and rub my belly. Good luck, they said, Buddha belly. So look, it's going to be open lines tonight. We're getting so much information, so much information on chupacabra. I've got a Reuters story here tonight - a brand new Reuters story on the chupacabra, about two hours old now. It's beginning to hit the mainstream press everywhere. Los Angeles. Everybody's suddenly doing reports on this thing that attacks animals and some humans. Chupacabra. Had a definite request from Linda Moulton Howe, who called and said, "You know, we heard rumour that somebody'd killed a chupacabra. What can you tell me?" She said, "We're about to get a report, by the way, on Art's Parts, which I call them." So we'll learn a little bit more. In fact, matter of fact, I would imagine there's going to be some news Sunday on Dreamland about the report coming back on those parts. And I've got more, but we're going to go to open lines now and just see what's out there. I know you're there, west of the Rockies. You're on the air. Hi.
 
 [01:29:38] Caller 9:  
 Hello.
@@ -1319,19 +1301,19 @@ Art.
 Yes.
 
 [01:29:54] Caller 10:  
-Okay, let me turn off my two radios. I had country and western here in Birmingham, and you picking it up out of San Antonio, 1200. can
+Okay, let me turn off my two radios. I had country and western here in Birmingham, and you picking it up out of San Antonio, 1200.
 
 [01:30:00] Art Bell:  
-You listen country and west? How can you listen to country and western me at the same time, sir? How can you listen to country and western and me at the same time? I
+Can you listen country and west? How can you listen to country and western me at the same time, sir? How can you listen to country and western and me at the same time?
 
 [01:30:08] Caller 10:  
-Was fixing a lot of cigarette today, nicotine.
+I was fixing a lot of cigarette today, nicotine.
 
 [01:30:10] Art Bell:  
 You were.
 
 [01:30:11] Caller 10:  
-Listen, I was going to tell you about your your trumpet.
+Listen, I was going to tell you about your trumpet.
 
 [01:30:14] Art Bell:  
 Oh! You mean my Gabriel's trumpet?
@@ -1355,19 +1337,10 @@ Shriller and longer. It's got to be longer.
 I wanted to see if we could do this and listen to country music at the same time.
 
 [01:30:32] Caller 10:  
-Yes,
-
-[01:30:33] Caller 10:  
-Right. They get the country again, man. I think that's.
+Yes, right. They get the country again, man. I think that's.
 
 [01:30:35] Art Bell:  
-See, it doesn't
-
-[01:30:35] Caller 10:  
-Work. You can't
-
-[01:30:36] Art Bell:  
-Do that. You can't do it.
+See, it doesn't work. You can't do that. You can't do it.
 
 [01:30:38] Art Bell:  
 So we're going to get you
@@ -1379,10 +1352,7 @@ Back in Birmingham. What are we going to pick up? I mean, it's coming through pr
 Well, I'm glad you're here.
 
 [01:30:55] Caller 10:  
-Oh
-
-[01:30:56] Caller 10:  
-Man! Hey, listen about the polls.
+Oh man! Hey, listen about the polls.
 
 [01:30:58] Art Bell:  
 Yes, sir.
@@ -1397,7 +1367,7 @@ Yeah.
 I think we're lying to the polls. I think we're going to put old Dole in there, put in a pineapple, let it grow a little while, and then figure out what we're going to do in the 21st century.
 
 [01:31:13] Art Bell:  
-Well, you know what? I hope you're right, but I fear you're not. I think the polls are correct, at least for right now. I think he's. I hardly even want to talk about it. I mean, there's no campaign going on. It's kind of depressing to discuss, in my opinion, if a real campaign begins, then maybe we can sink our teeth into something. But right now, all I see is four more years west of the Rockies. You're on the air. Hello.
+Well, you know what? I hope you're right, but I fear you're not. I think the polls are correct, at least for right now. I think he's. I hardly even want to talk about it. I mean, there's no campaign going on. It's kind of depressing to discuss, in my opinion, if a real campaign begins, then maybe we can sink our teeth into something. But right now, all I see is four more years. West of the Rockies, you're on the air. Hello.
 
 [01:31:44] Caller 11:  
 Yes, Art. I'm calling from Portland, Oregon.
@@ -1415,10 +1385,10 @@ I'm sorry, I don't have the reports about Oregon. I know of them, but yes, it is
 Oh, yeah. I'm not going to go out and look for it or anything. I was just wondering.
 
 [01:32:14] Art Bell:  
-Why not take a little John out into the woods?
+Why not take a little jaunt out into the woods?
 
 [01:32:16] Caller 11:  
-Well, that sounds good. I love your show. I I've only been listening for a couple weeks, but it's a great show.
+Well, that sounds good. I love your show. I've only been listening for a couple weeks, but it's a great show.
 
 [01:32:24] Art Bell:  
 Well, I'm glad you enjoy it, sir. Yes, take a little stroll in the woods. Take a tape recorder with you, and that way, if there's an attack, I doubt the chupacabra would want to eat the radio or the tape recorder. So there'd be a record left. Probably awful. All we'd hear is munching sounds, or maybe just one, and then you'd be gone. East of the Rockies? No, make that first-time caller line. You're on the air.
@@ -1442,7 +1412,7 @@ I haven't heard anything about it. To tell you the truth, I wasn't really callin
 Well, that's quite all right. But he's down there, so watch yourself.
 
 [01:33:06] Caller 12 (Jeff):  
-All right. Well, you know, the first thing I want to let you know is that you know I'm I'm 23 years old, and I believe I've been listening to you for at least 10 years. All right. That Grew up in Phoenix, and I listened to you on KFOI, and I just wanted to let you know that you've been a part of my well, pretty much my subconscious for most of the time, but my my conscious listening for a couple of years now.
+All right. Well, you know, the first thing I want to let you know is that you know I'm 23 years old, and I believe I've been listening to you for at least 10 years. All right. That grew up in Phoenix, and I listened to you on KFYI, and I just wanted to let you know that you've been a part of my well, pretty much my subconscious for most of the time, but my conscious listening for a couple of years now.
 
 [01:33:26] Art Bell:  
 Well, that's good to know.
@@ -1450,7 +1420,7 @@ Well, that's good to know.
 [01:33:27] Caller 12 (Jeff):  
 Yeah. I had two things. First thing is you can answer this maybe after I get off the air.
 
-[01:33:34] Unknown Speaker 6:  
+[01:33:34] Art Bell:  
 All right.
 
 [01:33:34] Caller 12 (Jeff):  
@@ -1460,16 +1430,16 @@ But I was taking a trip up to Alaska to do the work on the fishing boats and pos
 Any advice for you?
 
 [01:33:50] Caller 12 (Jeff):  
-Well, yeah, I mean, you know, I mean, on how things work up there. I heard some stories about, you know, I mean, you know, ornery fishing fishing captains, you know, kind of throwing you overboard if they didn't like you or wanted to, you know, they wanted to get some profit off you or something like that. And
+Well, yeah, I mean, you know, I mean, on how things work up there. I heard some stories about, you know, I mean, you know, ornery fishing captains, you know, kind of throwing you overboard if they didn't like you or wanted to, you know, they wanted to get some profit off you or something like that. And
 
 [01:34:05] Art Bell:  
-Really,
+Really?
 
 [01:34:06] Caller 12 (Jeff):  
 Well, I heard stories about it. Well,
 
 [01:34:07] Art Bell:  
-One of the best places you one of the best places you can go in Alaska, sir, is in Kodiak, Alaska. Now, I've got an affiliate in Kodiak where they do a lot of fishing, commercial fishing, and canning and processing. And so, if you like, we'll see if we can get hold of somebody in Kodiak.
+One of the best places you can go in Alaska, sir, is in Kodiak, Alaska. Now, I've got an affiliate in Kodiak where they do a lot of fishing, commercial fishing, and canning and processing. And so, if you like, we'll see if we can get hold of somebody in Kodiak.
 
 [01:34:21] Caller 12 (Jeff):  
 Okay, yeah, I'll listen the rest of the night. You're on. I'm in Tucson right now, and I'm listening on KTUC 1400 here.
@@ -1481,7 +1451,7 @@ You bet.
 And I'll be listening until you know until four o'clock when you get off. The other thing I was wondering about is, you know, you have a lot of militia, you know, type people on here, and you know, a lot of I guess would to be described as right wing type guys. And I was wondering if you yourself, you live in in well, I guess in western Western Nevada, if you yourself own any firearms, and if so, what kind?
 
 [01:34:51] Art Bell:  
-All my life, thank you. I own shotguns. I own rifles of various assortments. I have handguns. I've got an AK forty seven. I've got SKS's. So I have an assortment. Thank you. Been collecting over the years. Now I want to hear from the Virgin Islands. It just occurred to me that I answered that phone. He was in Tucson. Now, I'm trying to hold that line open for the U.S. Virgin Islands. I want to hear from the Virgin Islands. Do you hear me? Everybody else, hold off, please. If you're in the Virgin Islands, area code seven o two seven two seven one two two two. I forgot what I said. I should have adhered to that. Now I want to hear from Kodiak too. In just a moment, I've got a caller from Mexico, Tijuana, way wants to talk about Chupacabra. You're on the air.
+All my life, thank you. I own shotguns. I own rifles of various assortments. I have handguns. I've got an AK forty seven. I've got SKS's. So I have an assortment. Thank you. Been collecting over the years. Now I want to hear from the Virgin Islands. It just occurred to me that I answered that phone. He was in Tucson. Now, I'm trying to hold that line open for the U.S. Virgin Islands. I want to hear from the Virgin Islands. Do you hear me? Everybody else, hold off, please. If you're in the Virgin Islands, area code 702-727-1222. I forgot what I said. I should have adhered to that. Now I want to hear from Kodiak too. In just a moment, I've got a caller from Mexico, Tijuana, way wants to talk about Chupacabra. You're on the air.
 
 [01:35:47] Caller 13 (Enrique):  
 Yeah, hi, this is a first-time caller from Tijuana. It's Enrique.
@@ -1498,11 +1468,8 @@ What can you tell us?
 [01:35:53] Caller 13 (Enrique):  
 Yeah, well, apparently the news that you got is wrong. They found one supposedly dead in a Sonora dam.
 
-[01:36:00] Art Bell:  
-It apparently
-
 [01:36:00] Caller 13 (Enrique):  
-Drowned there or something.
+It apparently drowned there or something.
 
 [01:36:02] Art Bell:  
 Oh, really?
@@ -1517,13 +1484,13 @@ Oh, you've got photographs?
 Yeah, well, they look like pictures taken from the TV or something.
 
 [01:36:12] Art Bell:  
-Oh boy. listen, do you have a computer?
+Oh boy. Listen, do you have a computer?
 
 [01:36:15] Caller 13 (Enrique):  
-Yeah, well, yeah, but it's my brother's and I, I don't know how quite how to use it.
+Yeah, well, yeah, but it's my brother's and I don't know how quite how to use it.
 
 [01:36:19] Art Bell:  
-I, I would surely love to get those photographs. What publication did they appear in?
+I would surely love to get those photographs. What publication did they appear in?
 
 [01:36:24] Caller 13 (Enrique):  
 Well, it's the Tijuana newspaper called the Heraldo, and it's Thursday's edition.
@@ -1538,13 +1505,13 @@ Well, it's sort of like a mixture between like an iguana and a vampire bat. Ther
 How hot is the news? You're in Mexico, so how hot is the news? How much is Mexican television and radio talking about this thing?
 
 [01:37:03] Caller 13 (Enrique):  
-A lot. There's a lot of also Mexican talk show radios. Excuse me, radio talk shows, and it's all over. There's the most respected news news show in Mexico is by a name by a man of name of Sabludovski. I don't know if you've heard of him. He's like the Mexican equivalent to Brokard. You know, somebody really important.
+A lot. There's a lot of also Mexican talk show radios. Excuse me, radio talk shows, and it's all over. There's the most respected news show in Mexico is by a name by a man of name of Zabludovsky. I don't know if you've heard of him. He's like the Mexican equivalent to Brokaw. You know, somebody really important.
 
 [01:37:26] Art Bell:  
 Yes.
 
 [01:37:26] Caller 13 (Enrique):  
-And like for the last week or so, every day there's a story on his newscast, and that is something like I don't know, incredible because he is the most respected figure in in broadcasting here in Mexico.
+And like for the last week or so, every day there's a story on his newscast, and that is something like I don't know, incredible because he is the most respected figure in broadcasting here in Mexico.
 
 [01:37:38] Art Bell:  
 Well, you should know that we are also getting many reports in our major media here in Los Angeles.
@@ -1555,11 +1522,11 @@ Yeah,
 [01:37:44] Art Bell:  
 Yeah,
 
-[01:37:44] Unknown Speaker 7:  
+[01:37:44] Unknown Speaker 5:  
 Yeah.
 
 [01:37:45] Caller 13 (Enrique):  
-Well, since I'm here in Tijuana, I can get Univision and Telemundo, also the two Spanish broadcasting channels in in the USA, and it's also been a daily news since about a year ago. It all started in Puerto Rico, and it's just about extended everywhere.
+Well, since I'm here in Tijuana, I can get Univision and Telemundo, also the two Spanish broadcasting channels in the USA, and it's also been a daily news since about a year ago. It all started in Puerto Rico, and it's just about extended everywhere.
 
 [01:37:59] Art Bell:  
 All right, what is the speculation there about what this damn thing is?
@@ -1570,7 +1537,7 @@ Well, there's there are those of us you know who think that something exists, so
 [01:38:24] Art Bell:  
 Yes. Let me ask you about those, as long as I've got you. Yeah. I was in Mazatlan. Yeah. Not long ago.
 
-[01:38:30] Unknown Speaker 8:  
+[01:38:30] Caller 13 (Enrique):  
 Mm-hmm.
 
 [01:38:31] Art Bell:  
@@ -1580,25 +1547,25 @@ And when I was there, I talked to a number of cab drivers and just regular peopl
 Yeah. Well, there's a lot of talk about that, you know, because of the PRI party ruling for something like 66 years, and you know, people feel oppressed, and there's the Zapatistas and everything like that. But I wouldn't call it a revolution yet, but it could be. It could be.
 
 [01:38:54] Art Bell:  
-It could be. So you, some people think this might be an invention of the press to keep keep the minds
+It could be. So you, some people think this might be an invention of the press to keep the minds off.
 
 [01:39:00] Caller 13 (Enrique):  
-Off. Yeah, there are those you know who think that it's an actual creature preying on on innocent animals and stuff, and there are those those that say that it's just you know something that that the the government invented so that people would have something else to talk about and you know.
+Yeah, there are those you know who think that it's an actual creature preying on innocent animals and stuff, and there are those that say that it's just you know something that the government invented so that people would have something else to talk about and you know.
 
 [01:39:14] Art Bell:  
-Well, that might explain that might explain your Mexican press, but it doesn't explain the American press.
+Well, that might explain your Mexican press, but it doesn't explain the American press.
 
 [01:39:20] Caller 13 (Enrique):  
 Yeah, well, that's true. That's true.
 
 [01:39:23] Art Bell:  
-All right, my friend, I thank you for the call and and the update. So there you have it, ladies and gentlemen. There is apparently now existing, if you believe what you heard, a photograph of a chupacabra, which this caller in Mexico says drowned. Woof! Are these not strange times we live in. They really are. All right, I'm reserving away. Doggone it! Hear me. This line for people in the Virgin Islands because I know you had a 5.4 earthquake in the Caribbean. I want to hear about it. Where was it? How much shaking went on? What's going on in the Caribbean? So if you're in the U.S. Virgin Islands, call me now. Everybody else, don't call me. But if you're in the U.S. Virgin Islands, call me now at area code 702-727-1222. And one other item again. My wife chatting on America Online right now in the Periscope section. The way you get there is just go into AOL and hit keyword, type in Periscope, P-A-R-S-C-O-P-E. When you get to the Periscope area, you want to go to the Grassy Knoll chat room. I wonder who thought up that name, the Grassy Knoll chat room. I love that. And there will be my wife Ramona chatting away with people answering very embarrassing questions about me, which probably will come echoing back to me on the program. Mr. Buttabelly will be back shortly. You're listening to the American CBC Radio Network. I'm Art Bell. Stay right where you are. Freeze.
+All right, my friend, I thank you for the call and the update. So there you have it, ladies and gentlemen. There is apparently now existing, if you believe what you heard, a photograph of a chupacabra, which this caller in Mexico says drowned. Woof! Are these not strange times we live in? They really are. All right, I'm reserving away. Doggone it! Hear me. This line for people in the Virgin Islands because I know you had a 5.4 earthquake in the Caribbean. I want to hear about it. Where was it? How much shaking went on? What's going on in the Caribbean? So if you're in the U.S. Virgin Islands, call me now. Everybody else, don't call me. But if you're in the U.S. Virgin Islands, call me now at area code 702-727-1222. And one other item again. My wife chatting on America Online right now in the Periscope section. The way you get there is just go into AOL and hit keyword, type in Periscope, P-A-R-S-C-O-P-E. When you get to the Periscope area, you want to go to the Grassy Knoll chat room. I wonder who thought up that name, the Grassy Knoll chat room. I love that. And there will be my wife Ramona chatting away with people answering very embarrassing questions about me, which probably will come echoing back to me on the program. Mr. Buddha Belly will be back shortly. You're listening to the American CBC Radio Network. I'm Art Bell. Stay right where you are. Freeze.
 
 [01:42:08] Ross Mitchell:  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:42:31] Art Bell:  
-It sure is, and I'll tell you what I'm holding open a line only, only for the Virgin Islands at area code 702-727-1222. That's area code 702-727-1222, for the Virgin Islands only. Anybody else is going to be wasting their money, so please don't call that number until we get a call through from the U.S. Virgin Islands. Good to be here this morning. We're talking about whatever it is you want to talk about. Anything at all happens to be fair game. Right now, let me tell you my fax number in case you want to fax me something. It's area code seven zero two seven two seven eight four nine nine. Seven zero two seven two seven eight four nine nine. All right, here we go. Told you. On our Virgin Island line, you're on the air. Hello.
+It sure is, and I'll tell you what I'm holding open a line only, only for the Virgin Islands at area code 702-727-1222. That's area code 702-727-1222, for the Virgin Islands only. Anybody else is going to be wasting their money, so please don't call that number until we get a call through from the U.S. Virgin Islands. Good to be here this morning. We're talking about whatever it is you want to talk about. Anything at all happens to be fair game. Right now, let me tell you my fax number in case you want to fax me something. It's area code 702-727-8499. 702-727-8499. All right, here we go. Told you. On our Virgin Island line, you're on the air. Hello.
 
 [01:43:27] Caller 14:  
 Hello.
@@ -1613,13 +1580,13 @@ I'm in St. Thomas.
 St. Thomas, the U.S. Virgin Islands. All right, we just got word here that there was a 5.4 earthquake somewhere near you earlier tonight.
 
 [01:43:39] Caller 14:  
-Well, I I I was listening to the radio and I heard you say that, but that was the first time that I had heard anything of it.
+Well, I was listening to the radio and I heard you say that, but that was the first time that I had heard anything of it.
 
 [01:43:48] Art Bell:  
-Well, you know what? That's really good, considering how much trouble you guys have had. If you didn't feel it, then it couldn't have been that bad. And and I guess St. Thomas is still cleaning up, isn't it?
+Well, you know what? That's really good, considering how much trouble you guys have had. If you didn't feel it, then it couldn't have been that bad. And I guess St. Thomas is still cleaning up, isn't it?
 
 [01:43:58] Caller 14:  
-Yes, St. Thomas is still still recovering from Hurricane Marilyn.
+Yes, St. Thomas is still recovering from Hurricane Marilyn.
 
 [01:44:03] Art Bell:  
 Yes, indeed. So, in other words, no shaking that you felt.
@@ -1631,13 +1598,13 @@ Not any that I felt.
 Oh,
 
 [01:44:10] Caller 14:  
-That. So I was I was quite surprised to hear anything of it. I I experience no, no indication of of an earthquake.
+That. So I was quite surprised to hear anything of it. I experience no, no indication of an earthquake.
 
 [01:44:21] Art Bell:  
 That's wonderful news. That's absolutely wonderful news. Well, listen, how's everything going in the Virgin Islands? Is it getting back to normal?
 
 [01:44:29] Caller 14:  
-It's moving well. You know, many of the houses are are under under reconstruction or under repairs. It's moving along. It's moving along very well.
+It's moving well. You know, many of the houses are under reconstruction or under repairs. It's moving along. It's moving along very well.
 
 [01:44:40] Art Bell:  
 Let me ask you about one other thing that we've been talking about on the program since you're way out in the Caribbean. Have you heard any news of this strange creature called the chupacabra?
@@ -1646,22 +1613,22 @@ Let me ask you about one other thing that we've been talking about on the progra
 Only on your show.
 
 [01:44:55] Art Bell:  
-So, in other words, it's not crawling around and sucking the blood of things in the islands. there?
+So, in other words, it's not crawling around and sucking the blood of things in the islands there?
 
 [01:45:00] Caller 14:  
 No, no, not at all. No, no. As far as I know, it only exists on the radio.
 
 [01:45:06] Art Bell:  
-Well, now don't say that. Now we had a man from Mexico. You heard that man here a little while ago. I
+Well, now don't say that. Now we had a man from Mexico. You heard that man here a little while ago.
 
 [01:45:11] Caller 14:  
-Heard him. Yes, I heard him.
+I heard him. Yes, I heard him.
 
 [01:45:12] Art Bell:  
-So there may be one drowned and a body floating around somewhere. It
+So there may be one drowned and a body floating around somewhere.
 
 [01:45:15] Caller 14:  
-Could be, you know. But again, I haven't, I haven't heard of it.
+It could be, you know. But again, I haven't heard of it.
 
 [01:45:20] Art Bell:  
 All right, my friend. I thank you for the report.
@@ -1670,7 +1637,7 @@ All right, my friend. I thank you for the report.
 Okay,
 
 [01:45:23] Art Bell:  
-Very good. That's that's from our affiliate WSTA in St. Thomas, which covers all of the U.S. Virgin Islands. All right, that opens the line then for everybody once again on the first-time caller line at 702-727-1222. I wanted to get that report. It's well. Then there was indeed an earthquake, but if it wasn't felt, then certainly there wasn't damage, was there? West of the Rockies, you're on the air. Hi.
+Very good. That's from our affiliate WSTA in St. Thomas, which covers all of the U.S. Virgin Islands. All right, that opens the line then for everybody once again on the first-time caller line at 702-727-1222. I wanted to get that report. It's well. Then there was indeed an earthquake, but if it wasn't felt, then certainly there wasn't damage, was there? West of the Rockies, you're on the air. Hi.
 
 [01:45:48] Caller 15 (Ed):  
 Hello, Art.
@@ -1685,7 +1652,7 @@ Hey, this is Ed from Portland.
 Yes, sir.
 
 [01:45:52] Caller 15 (Ed):  
-I want to see if you'd heard anything about that tacit blue stealth aircraft the Air Force is releasing now.
+I want to see if you'd heard anything about that Tacit Blue stealth aircraft the Air Force is releasing now.
 
 [01:45:58] Art Bell:  
 Ah, yeah, I've seen photographs of it.
@@ -1718,7 +1685,7 @@ I was.
 Ah. Sir, was that down at Lackland?
 
 [01:46:27] Art Bell:  
-I was at Lackland. Thank you for eight torturous weeks, then I was. Then I went to tech school, Greenville, Mississippi, and Gunner Air Force Base in Alabama. Then over to Amarillo Air Force Base in Texas, and then they kicked me out of the country altogether. I went to the Far East.
+I was at Lackland. Thank you for eight torturous weeks, then I was. Then I went to tech school, Greenville, Mississippi, and Gunter Air Force Base in Alabama. Then over to Amarillo Air Force Base in Texas, and then they kicked me out of the country altogether. I went to the Far East.
 
 [01:46:46] Caller 15 (Ed):  
 Oh, you never went over to Europe at all?
@@ -1730,7 +1697,7 @@ No, not Europe. I'm going to Europe this summer.
 A nice place over there.
 
 [01:46:51] Art Bell:  
-Well, we'll find out. Thank you very much for the call. Going, going on vacation around the first, first part of August. It's not just Europe. I'm going to go to. I'm going to Moscow. I hear it's a little dangerous, but hell, you only live once, right? So I'm going to go to Moscow. Should be really interesting. East of the Rockies, you're on the air. Hello.
+Well, we'll find out. Thank you very much for the call. Going on vacation around the first part of August. It's not just Europe. I'm going to go to. I'm going to Moscow. I hear it's a little dangerous, but hell, you only live once, right? So I'm going to go to Moscow. Should be really interesting. East of the Rockies, you're on the air. Hello.
 
 [01:47:16] Caller 16 (Steve):  
 Yes, Art, Steve from South Dakota.
@@ -1745,7 +1712,7 @@ How are you doing?
 Fine.
 
 [01:47:20] Caller 16 (Steve):  
-I really enjoyed talking to Mister Hoagland the other night. Thank you for lending me on.
+I really enjoyed talking to Mister Hoagland the other night. Thank you for letting me on.
 
 [01:47:24] Art Bell:  
 Well, try and imagine the dynamics of Richard Hoagland and Apollo 14 astronaut Edgar Mitchell together.
@@ -1763,13 +1730,13 @@ Say, I wanted to recommend a book to you and your readers.
 Sure.
 
 [01:47:37] Caller 16 (Steve):  
-I tried to get into your guest. There is an author by the name of Duncan Steele.
+I tried to get into your guest. There is an author by the name of Duncan Steel.
 
 [01:47:43] Art Bell:  
-Oh, I know that name so
+Oh, I know that name so much.
 
 [01:47:44] Caller 16 (Steve):  
-Much. And he put out a book called "Rogue Asteroids and Doomsday Comets."
+And he put out a book called "Rogue Asteroids and Doomsday Comets."
 
 [01:47:47] Art Bell:  
 Really.
@@ -1790,19 +1757,7 @@ Did you hear Jerry, Doctor Pournelle, earlier?
 Yes, I did.
 
 [01:48:11] Art Bell:  
-He's quite something, isn't
-
-[01:48:12] Caller 16 (Steve):  
-He?
-
-[01:48:12] Art Bell:  
-He's
-
-[01:48:13] Caller 16 (Steve):  
-Really
-
-[01:48:13] Art Bell:  
-Delightful.
+He's quite something, isn't he? He's really delightful.
 
 [01:48:14] Caller 16 (Steve):  
 Well, thank you, Art.
@@ -1811,7 +1766,7 @@ Well, thank you, Art.
 Thank you, my friend. Take care. West of the Rockies, you're on the air. Good morning.
 
 [01:48:19] Caller 17 (Ed):  
-Oh, hi, Art. This is Ed in Finland, California.
+Oh, hi, Art. This is Ed in Sunland, California.
 
 [01:48:22] Art Bell:  
 How you doing?
@@ -1829,22 +1784,22 @@ Has they ever heard any noise from this creature? Does it make a sound or?
 You know, that's a very good question, and I'm not really familiar whether it does normally make a sound or what.
 
 [01:48:40] Caller 17 (Ed):  
-Because if it could, you know, you could, I guess, have a chupacabra call, and maybe call this thing in and see what happens because I
+Because if it could, you know, you could, I guess, have a chupacabra call, and maybe call this thing in and see what happens because
 
 [01:48:50] Art Bell:  
-Don't think that'd be such a good idea. Why would you want to call something like that toward you?
+I don't think that'd be such a good idea. Why would you want to call something like that toward you?
 
 [01:48:55] Caller 17 (Ed):  
 Well, of course you want to capture it. Be ready to capture it. That's the main thing. But you had a recording of the Bigfoot scream.
 
 [01:49:07] Art Bell:  
-No, I like this one better. Out. By the way, that's a wave file now available on my web page as a wave file for anybody who wants it.
+No, I like this one better. Out. By the way, that's a WAV file now available on my web page as a WAV file for anybody who wants it.
 
 [01:49:17] Caller 17 (Ed):  
 Well, my other question is: Have you ever had anybody talking about electric vehicles and if they're going to ever be practical?
 
 [01:49:25] Art Bell:  
-Oh yes, I certainly have, and I'm particularly fascinated with that whole thing, so we'll try and find another guest who will talk about that electric vehicles. I'd love to have one. I'd love to have one. Wouldn't that be neat? Hey, listen. If you are listening to us outside the USA, I always forget to do this, and I've sort of been putting it off until we get on short wave. But you know, we have so many big 50,000 watt affiliates that you can hear us outside the USA. Of course, internet real audio takes us around the world. So if you're somewhere else in the world, anywhere else, you can call us toll free. We have the world's first true toll free international line, and here's how you do it. You call. Just pick up the telephone, no matter what country you're in, and get the AT&T direct access number for your country. They differ from country to country, or if you have to get hold of the AT&T operator, and call us at 800-893-0903. That's the way you get hold of us internationally. 800-893-0903, and for you it'll be toll-free. Won't cost you a penny, not a penny, to call from anywhere in the world. And I've been neglectful in giving out that number, so there you've got it. Shortly, we'll be on short wave. We're working very, very hard on that. East of the Rockies, you're on the air. Hi.
+Oh yes, I certainly have, and I'm particularly fascinated with that whole thing, so we'll try and find another guest who will talk about that. Electric vehicles. I'd love to have one. I'd love to have one. Wouldn't that be neat? Hey, listen. If you are listening to us outside the USA, I always forget to do this, and I've sort of been putting it off until we get on short wave. But you know, we have so many big 50,000-watt affiliates that you can hear us outside the USA. Of course, internet RealAudio takes us around the world. So if you're somewhere else in the world, anywhere else, you can call us toll free. We have the world's first true toll-free international line, and here's how you do it. You call. Just pick up the telephone, no matter what country you're in, and get the AT&T direct access number for your country. They differ from country to country, or if you have to get hold of the AT&T operator, and call us at 800-893-0903. That's the way you get hold of us internationally. 800-893-0903, and for you it'll be toll-free. Won't cost you a penny, not a penny, to call from anywhere in the world. And I've been neglectful in giving out that number, so there you've got it. Shortly, we'll be on short wave. We're working very, very hard on that. East of the Rockies, you're on the air. Hi.
 
 [01:51:07] Caller 18 (Tim):  
 Hi, Art. This is Tim in Minneapolis.
@@ -1868,7 +1823,7 @@ No, there wasn't. Only yours. People did not pick up on it. Don't ask me why. Ok
 Well, I guess we'll leave it alone then. That's all I wanted to talk about.
 
 [01:51:27] Art Bell:  
-All right. Thank you. Yeah, no particular reaction to it. He he wanted to see a dream sheet. In other words, on the ballot, you would make a first choice and then other choices, second, third choices, and so forth, so that your vote would mean something. West of the Rockies, you're on the air. Hello. Goodbye. East of the Rockies, you're on the air. Hi.
+All right. Thank you. Yeah, no particular reaction to it. He wanted to see a dream sheet. In other words, on the ballot, you would make a first choice and then other choices, second, third choices, and so forth, so that your vote would mean something. West of the Rockies, you're on the air. Hello. Goodbye. East of the Rockies, you're on the air. Hi.
 
 [01:51:51] Caller 19:  
 Hey Art, did you catch the special edition of The Abyss on the Sci-Fi Channel?
@@ -1883,10 +1838,10 @@ Oh yeah. Well, they had some extra footage with like a huge tidal wave at the en
 Oh, you're kidding.
 
 [01:52:03] Caller 19:  
-Yeah, I didn't see it, but I saw it advertised in USA Today. Oh,
+Yeah, I didn't see it, but I saw it advertised in USA Today.
 
 [01:52:07] Art Bell:  
-I'm sorry, I missed it.
+Oh, I'm sorry, I missed it.
 
 [01:52:08] Caller 19:  
 And I don't have the Sci-Fi Channel. I thought, and I know you said you'd like the film, which I love too.
@@ -1895,37 +1850,28 @@ And I don't have the Sci-Fi Channel. I thought, and I know you said you'd like t
 Oh, I yes, I thought it was.
 
 [01:52:13] Caller 19:  
-But
+But don't you read that the end sort of sucked when that thing came up?
 
 [01:52:13] Art Bell:  
-Don't you read that the
-
-[01:52:13] Caller 19:  
-End sort of sucked when that thing came up? No, I thought it was great.
+No, I thought it was great.
 
 [01:52:17] Art Bell:  
 Why?
 
 [01:52:18] Art Bell:  
-I mean, it's it it sort of validated the whole thing when it came up into the real world.
+I mean, it's, it sort of validated the whole thing when it came up into the real world.
 
 [01:52:22] Caller 19:  
-Well, anticlimactic. Like you're you're so sucked into that movie,
-
-[01:52:26] Art Bell:  
-It's
-
-[01:52:26] Caller 19:  
-So great, and then when that sort of happens, you go, well, wait a minute. I went through all this great stuff for
+Well, anticlimactic. Like you're so sucked into that movie, it's so great, and then when that sort of happens, you go, well, wait a minute. I went through all this great stuff for this?
 
 [01:52:32] Art Bell:  
-This. Well, there's always people disappointed in endings. How would you have written the ending to it?
+Well, there's always people disappointed in endings. How would you have written the ending to it?
 
 [01:52:37] Caller 19:  
-Well, look. Come
+Well, look.
 
 [01:52:39] Art Bell:  
-On now, come on now. Improve on it, sir.
+Come on now, come on now. Improve on it, sir.
 
 [01:52:41] Caller 19:  
 I know. If you're going to criticize, don't criticize unless you can improve. Yeah, go ahead and improve. Give us an ending. Well,
@@ -1958,31 +1904,25 @@ Ah, dear, I called you last Saturday off the air. Do you remember?
 Ah, yes, I do.
 
 [01:53:18] Caller 20:  
-Yeah, I, I felt a little foolish afterwards, but I still feel the same way.
+Yeah, I felt a little foolish afterwards, but I still feel the same way.
 
 [01:53:24] Art Bell:  
 Well, why don't you tell the audience what you mean?
 
 [01:53:28] Caller 20:  
-Well, ah, it's kind of embarrassing. Okay, I was just driving down the freeway, and I was just I'm in a very good mood. Life is good. Surfs up, and all of a sudden, I I just had these mental pictures of earthquake devastation here in Sonoma County, and well, actually, not just here, but very widespread.
+Well, ah, it's kind of embarrassing. Okay, I was just driving down the freeway, and I was just I'm in a very good mood. Life is good. Surf's up, and all of a sudden, I just had these mental pictures of earthquake devastation here in Sonoma County, and well, actually, not just here, but very widespread.
 
 [01:53:54] Art Bell:  
 Well, you know, the recent news has been that the Hayward Fault
 
 [01:53:59] Caller 20:  
-Yeah
+Yeah.
 
 [01:53:59] Art Bell:  
 Is slipping now at an incredible rate, and has been what they actually call lunging. And so it would not surprise me, but to see some activity there soon. So maybe your dreams are prophetic.
 
 [01:54:14] Caller 20:  
-Well, wide awake dreams. I mean,
-
-[01:54:16] Art Bell:  
-I had a
-
-[01:54:17] Caller 20:  
-Physical reaction.
+Well, wide awake dreams. I mean, I had a physical reaction.
 
 [01:54:18] Art Bell:  
 Yes, yes. It's called lucid dreaming.
@@ -2012,10 +1952,10 @@ Well, you know what?
 What?
 
 [01:55:12] Caller 20:  
-I think the way the devil operates, he, you know, the Bible says he appears as an angel of light. I'm telling you, I'm
+I think the way the devil operates, he, you know, the Bible says he appears as an angel of light. I'm telling you.
 
 [01:55:21] Art Bell:  
-Telling you, it's not true.
+I'm telling you, it's not true.
 
 [01:55:22] Caller 20:  
 Ooh, not true. Ooh, don't! It's two o'clock. I'm in the kitchen alone.
@@ -2030,10 +1970,10 @@ Hi, Art. This is Bill calling from Youngstown, Ohio.
 Hi, Bill.
 
 [01:55:39] Caller 21 (Bill):  
-As per Chupacabra, I don't think I have too much to contribute. Nor did I call to name drop, but I have done some readings for some people in very high places in Puerto Puerto Rico and the government. And I've had three calls, maybe over the past month, just asking me if I can get any take on this. And all I I have a feeling they might be involved with UFOs. It's just a gut feeling, but I can tell you this that these official people are very very scared. They're taking it very seriously.
+As per Chupacabra, I don't think I have too much to contribute. Nor did I call to name drop, but I have done some readings for some people in very high places in Puerto Rico and the government. And I've had three calls, maybe over the past month, just asking me if I can get any take on this. And all I have a feeling they might be involved with UFOs. It's just a gut feeling, but I can tell you this that these official people are very, very scared. They're taking it very seriously.
 
 [01:56:13] Art Bell:  
-I know it. Thank you. There's a lot of people taking this very seriously. People think that I'm crazy. I, of course, pick up on these things a little earlier than most others because we delve into these sorts of topics. So we had it early on, and a lot of people were criticizing, saying, "Oh, come on, this is baloney," all the rest of it. And then so many press stories began to hit, and people aren't saying that anymore. It's obvious that something is here. Something is going on. There is something to this, but but I I don't know what. East of the Rockies, you're on the air. Hello.
+I know it. Thank you. There's a lot of people taking this very seriously. People think that I'm crazy. I, of course, pick up on these things a little earlier than most others because we delve into these sorts of topics. So we had it early on, and a lot of people were criticizing, saying, "Oh, come on, this is baloney," all the rest of it. And then so many press stories began to hit, and people aren't saying that anymore. It's obvious that something is here. Something is going on. There is something to this, but I don't know what. East of the Rockies, you're on the air. Hello.
 
 [01:56:53] Caller 22:  
 Hi, Art.
@@ -2042,10 +1982,10 @@ Hi, Art.
 I can barely hear you.
 
 [01:56:56] Caller 22:  
-Okay, I'm on a bad cordless
+Okay, I'm on a bad cordless here.
 
 [01:56:57] Art Bell:  
-Here. Yeah, you really are. Where are you?
+Yeah, you really are. Where are you?
 
 [01:56:59] Caller 22:  
 I'm in Duluth, Minnesota, calling about that egg that someone called about earlier.
@@ -2060,10 +2000,10 @@ Yeah, there's truth to it.
 No, you're kidding. What could produce? What could lay a five-foot egg?
 
 [01:57:13] Caller 22:  
-Well, see, I don't know. It washed up on the lake, and some kids found it, threw it in the truck, and brought it to the zoo. You've got to be kidding. And
+Well, see, I don't know. It washed up on the lake, and some kids found it, threw it in the truck, and brought it to the zoo.
 
 [01:57:22] Art Bell:  
-They've detected. The caller said they've detected some sort of heartbeat or something.
+You've got to be kidding. And they've detected. The caller said they've detected some sort of heartbeat or something.
 
 [01:57:27] Caller 22:  
 Yeah, there's vital signs. What? And I don't understand, but I want to get the. Basically, the news thinks that it's a hoax, but they're not letting anyone see it right now in quarantine.
@@ -2075,7 +2015,7 @@ And where is it exactly?
 It's at the well, the Lake Superior Zoo.
 
 [01:57:48] Art Bell:  
-All right. Well, listen. Thank you for the call. I, I, I don't know what to think anymore. I this used to be the kind of thing that you'd laugh off. What the hell would lay a five foot egg? A five foot egg? I wouldn't even want to see the thing that would lay a five foot egg. That's, well, you want to see? It's impossible. But what would come out of a five foot egg? Nothing you'd want to see. Doctor Pournelle had it right when he said you're going to want to put an A1 M1A1A of Abrams, with its main turret pointed right at the egg. That sucker begins to crack open. Who knows? East of the Rockies, you're on the air. Hello.
+All right. Well, listen. Thank you for the call. I don't know what to think anymore. I this used to be the kind of thing that you'd laugh off. What the hell would lay a five-foot egg? A five-foot egg? I wouldn't even want to see the thing that would lay a five-foot egg. That's, well, you want to see? It's impossible. But what would come out of a five-foot egg? Nothing you'd want to see. Doctor Pournelle had it right when he said you're going to want to put an A1 M1A1A of Abrams, with its main turret pointed right at the egg. That sucker begins to crack open. Who knows? East of the Rockies, you're on the air. Hello.
 
 [01:58:34] Caller 23:  
 Buenos días, Art. Oh, that's wrong show.
@@ -2108,7 +2048,7 @@ That's an interesting guy, isn't it?
 Yep.
 
 [01:59:03] Caller 23:  
-He's a. He's been. He means a lot to me. Roy Masters has done. He's done a lot for me, and. I just, I just think the world of Roy Masters. He's a good fella.
+He's a. He's been. He means a lot to me. Roy Masters has done. He's done a lot for me, and I just think the world of Roy Masters. He's a good fella.
 
 [01:59:13] Art Bell:  
 Yes, he is.
@@ -2117,28 +2057,28 @@ Yes, he is.
 And well, actually, if I this could be melodramatic, but I guess you could say, say my life.
 
 [01:59:22] Art Bell:  
-Well, he in a certain way he has a view of life that is different than many people are willing to accept, and a lot of people tend to respond to his message with anger, but that's natural. And he'll he'll be the first to tell you you got to hit people over the head or they don't listen.
+Well, he in a certain way he has a view of life that is different than many people are willing to accept, and a lot of people tend to respond to his message with anger, but that's natural. And he'll be the first to tell you you got to hit people over the head or they don't listen.
 
 [01:59:39] Caller 23:  
-He's been on the radio for well, he's been doing what he's been doing for forty years, and he's only got twenty five stations. And how long's Rush been? You guys been doing yours about? How long you been doing radio?
+He's been on the radio for well, he's been doing what he's been doing for 40 years, and he's only got 25 stations. And how long's Rush been? You guys been doing yours about? How long you been doing radio?
 
 [01:59:49] Art Bell:  
-Oh, I've been all my adult life. I've been doing this program for about twelve years now, coast to coast for about twelve years.
+Oh, I've been all my adult life. I've been doing this program for about 12 years now, coast to coast for about 12 years.
 
 [01:59:57] Caller 23:  
-So Roy can't even get more than twenty five stations, and Rush and you, y'all got seven hundred, eight hundred stations.
+So Roy can't even get more than 25 stations, and Rush and you, y'all got 700, 800 stations.
 
 [02:00:02] Art Bell:  
-Yeah, I think it's good. You can
+Yeah, I think it's good.
 
 [02:00:03] Caller 23:  
-See his message is not really easy to swallow.
+You can see his message is not really easy to swallow.
 
 [02:00:05] Art Bell:  
 Well, that's because it's not a traditional message.
 
 [02:00:08] Caller 23:  
-Oh, yes, it is. I think it is a traditional message that's been that's been buried.
+Oh, yes, it is. I think it is a traditional message that's been buried.
 
 [02:00:12] Art Bell:  
 Well, I understand that you think that, but I'm saying that a lot of people who hear it for the first time, as you can tell in the preamble to his program,
@@ -2168,16 +2108,16 @@ Pretty good. I want to update you on that sperm count deal.
 Yes.
 
 [02:00:38] Caller 24 (Nonpartisan Tim):  
-In Time Magazine this week, there's a report that that that original finding was not right.
+In Time Magazine this week, there's a report that that original finding was not right.
 
 [02:00:45] Art Bell:  
 Well, that they went to New York City and found, in fact, higher than normal sperm counts.
 
 [02:00:50] Caller 24 (Nonpartisan Tim):  
-Yeah, in general, the sperm counts are remain remaining stable or rising. But yeah, New York City.
+Yeah, in general, the sperm counts are remaining stable or rising. But yeah, New York City.
 
 [02:00:56] Art Bell:  
-And then there's that five foot egg. I mean, come on.
+And then there's that five-foot egg. I mean, come on.
 
 [02:00:59] Caller 24 (Nonpartisan Tim):  
 Ah, that's going to be a hoax.
@@ -2189,7 +2129,7 @@ You think so?
 Yeah, fun to think about stuff like that, but it's going to be a hoax.
 
 [02:01:05] Art Bell:  
-Would you stand next to a five foot egg while it while the hoax hatched?
+Would you stand next to a five-foot egg while it while the hoax hatched?
 
 [02:01:09] Caller 24 (Nonpartisan Tim):  
 No.
@@ -2201,7 +2141,7 @@ No.
 Yeah, I wouldn't either. Good talking to you.
 
 [02:01:15] Art Bell:  
-All right, take care. How many of you would be willing to stand? You know, as as it began to crack open, and the first hairy protrusions began to be apparent. and then a claw comes out. First-time caller line, you're on the air. Hello. Hello, hello. Going once, twice, three times. East of the Rockies, you're on the air.
+All right, take care. How many of you would be willing to stand? You know, as it began to crack open, and the first hairy protrusions began to be apparent. And then a claw comes out. First-time caller line, you're on the air. Hello. Hello, hello. Going once, twice, three times. East of the Rockies, you're on the air.
 
 [02:01:43] Caller 25 (Jason):  
 Hello, Art.
@@ -2222,16 +2162,16 @@ I'm in Fort Smith. This is Jason again.
 Fort Smith, Arkansas. All right.
 
 [02:01:50] Caller 25 (Jason):  
-Yeah, got a few things for you tonight. Go. First, that guy in Portland is wanting the the one that lives in the city wanting to meet the chupacabra.
+Yeah, got a few things for you tonight. Go. First, that guy in Portland is wanting the one that lives in the city wanting to meet the chupacabra.
 
 [02:01:58] Art Bell:  
 He doesn't really want to meet it.
 
 [02:01:59] Caller 25 (Jason):  
-Maybe he should go out in the woods and knock on some logs. He might be able to meet a bigfoot and chupacabra both. That's what I told
+Maybe he should go out in the woods and knock on some logs. He might be able to meet a bigfoot and chupacabra both.
 
 [02:02:05] Art Bell:  
-Him. Go on out there. Take a tape recorder so we can hear the sounds while it eats you. Yeah.
+That's what I told him. Go on out there. Take a tape recorder so we can hear the sounds while it eats you. Yeah.
 
 [02:02:12] Caller 25 (Jason):  
 Another thing with that Hoagland debate. Is there a station west of the Rockies that I can pick up here?
@@ -2243,13 +2183,13 @@ Oh, that's right. I might be late for you, huh?
 Yeah, because I'll be going off the air.
 
 [02:02:23] Art Bell:  
-Well, I don't know. I would say call your radio station and say hold that sucker over because we want to see, we want to hear the Hoagland Mitchell debate. That's going to be classic stuff coming up Wednesday at 1:00 a.m. Both parties have agreed. Dr. Edgar Mitchell and Richard C. Hoagland, look out!
+Well, I don't know. I would say call your radio station and say hold that sucker over because we want to see, we want to hear the Hoagland-Mitchell debate. That's going to be classic stuff coming up Wednesday at 1:00 a.m. Both parties have agreed. Dr. Edgar Mitchell and Richard C. Hoagland, look out!
 
 [02:03:11] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:03:35] Art Bell:  
-Oh, I'll tell you, the faxes are boiling in from Mexico, from Rosarita, B.C., Mexico. Dear Art, what Enrique from Tijuana failed to mention is that the chupacabra has been attacking sheep and goats in Rosarito and Ensenada, as close as 20 miles south of the U.S. border. It is true the chupacabra is daily news here. Many believe they are related to the numerous UFOs that also are being cited here. That's from Diane. Thank you, Diane. East of the Rockies, you're on the air.
+Oh, I'll tell you, the faxes are boiling in from Mexico, from Rosarito, B.C., Mexico. "Dear Art, what Enrique from Tijuana failed to mention is that the chupacabra has been attacking sheep and goats in Rosarito and Ensenada, as close as 20 miles south of the U.S. border. It is true the chupacabra is daily news here. Many believe they are related to the numerous UFOs that also are being sighted here." That's from Diane. Thank you, Diane. East of the Rockies, you're on the air.
 
 [02:04:11] Caller 26 (Shane):  
 Yes, this is Shane from Texas.
@@ -2261,7 +2201,7 @@ Hi, Shane.
 Yeah, I talked to you last night, and I just wanted to say that you know, it was the first time I'd been on the radio, and I was a little kind of shook up.
 
 [02:04:22] Art Bell:  
-Everybody is Shane when they first get on.
+Everybody is, Shane, when they first get on.
 
 [02:04:24] Caller 26 (Shane):  
 Well, Art, I'd like to bring up that here's two names for you that you can ask about the Chupacabra, Dr. Jacques Vallée did a book called Confrontations in 1990, where he went down for a few years to Brazil to study a thing called the Chupas. And Chupas have been accused of killings.
@@ -2270,7 +2210,7 @@ Well, Art, I'd like to bring up that here's two names for you that you can ask a
 Okay.
 
 [02:04:48] Caller 26 (Shane):  
-And there's an American reporter, Bob Pratt from Florida, who also wrote another book, but I don't know the name of it. But he wrote it in 93, and these guys are pretty good in the field. Dr. Jacques Vallée is a good UFO researcher.
+And there's an American reporter, Bob Pratt from Florida, who also wrote another book, but I don't know the name of it. But he wrote it in '93, and these guys are pretty good in the field. Dr. Jacques Vallée is a good UFO researcher.
 
 [02:05:05] Art Bell:  
 I know exactly who he is, yes.
@@ -2279,13 +2219,13 @@ I know exactly who he is, yes.
 Right now I was surprised to see that he wrote a book. Now I'm doing a study on this, and I thought I'd keep you informed. And his book is called Confrontation, and it was published in 1990.
 
 [02:05:15] Art Bell:  
-All right. Well, we'll we'll look into it.
+All right. Well, we'll look into it.
 
 [02:05:17] Caller 26 (Shane):  
-And it it was on the Chupa.
+And it was on the Chupa.
 
 [02:05:19] Art Bell:  
-Yeah. I. Right. Right. Okay. We'll look into it. Thank you very much. On the Chupas. Sounds like the same thing. Chupa copper. Chupas. Five foot egg. I'm still thinking about that five foot egg. You think that could be real? What the hell could lay a five foot egg? Dinosaur maybe. No, dinosaurs laid eggs. What could lay a five foot egg? Can't be true. And if it is true, then then there's definitely something new under the sun. First time caller line. You're on the air. Hello.
+Yeah. I. Right. Right. Okay. We'll look into it. Thank you very much. On the Chupas. Sounds like the same thing. Chupacabra. Chupas. Five-foot egg. I'm still thinking about that five-foot egg. You think that could be real? What the hell could lay a five-foot egg? Dinosaur maybe. No, dinosaurs laid eggs. What could lay a five-foot egg? Can't be true. And if it is true, then there's definitely something new under the sun. First-time caller line, you're on the air. Hello.
 
 [02:05:55] Caller 27 (Corey):  
 Hi, Art.
@@ -2312,10 +2252,10 @@ Okay. I just wanted to find out if there's anything going on with the tethered s
 Oh, it burned up long ago, Corey. Thank you. It burned up long ago. The tethered satellite reentered and went psh and burned up to a cinder. So there's nothing new on it because it doesn't exist anymore. East of the Rockies, you're on the air.
 
 [02:06:28] Caller 28:  
-Hi. How about a 20 foot chicken?
+Hi. How about a 20-foot chicken?
 
 [02:06:31] Art Bell:  
-To lay a five foot egg?
+To lay a five-foot egg?
 
 [02:06:33] Caller 28:  
 Yeah. Well, why not? I mean, if there's chupacabra, if there's Bigfoot, if there's life on the moon,
@@ -2324,10 +2264,10 @@ Yeah. Well, why not? I mean, if there's chupacabra, if there's Bigfoot, if there
 Then why not?
 
 [02:06:39] Caller 28:  
-A 20 foot chicken?
+A 20-foot chicken?
 
 [02:06:40] Art Bell:  
-Why not a 20 foot chicken?
+Why not a 20-foot chicken?
 
 [02:06:42] Caller 28:  
 Why not?
@@ -2345,7 +2285,7 @@ Something for Colonel Sanders to get his hands on.
 Watch out for those big drumsticks, Art.
 
 [02:06:51] Art Bell:  
-All right, thank you. A five-foot egg. I I don't know if I believe this. Now I've had two reports. They say they've got it. They say they've detected signs of life inside. How many of you believe that? Hold up your hands. It's getting weird out there. Really getting weird out there. Wildcard line, you're on the air.
+All right, thank you. A five-foot egg. I don't know if I believe this. Now I've had two reports. They say they've got it. They say they've detected signs of life inside. How many of you believe that? Hold up your hands. It's getting weird out there. Really getting weird out there. Wildcard line, you're on the air.
 
 [02:07:15] Caller 29 (Eric):  
 Hey, Art, this is Eric in Pullman.
@@ -2354,13 +2294,7 @@ Hey, Art, this is Eric in Pullman.
 Hi, Eric.
 
 [02:07:18] Caller 29 (Eric):  
-A couple quick comments. One that your cat noise
-
-[02:07:22] Art Bell:  
-It works
-
-[02:07:22] Caller 29 (Eric):  
-On dogs too.
+A couple quick comments. One, that your cat noise, it works on dogs too.
 
 [02:07:23] Art Bell:  
 Well, dogs, I am told, enjoy it.
@@ -2375,7 +2309,7 @@ You know, it is apparently the sound of a cat getting its tail stepped on, and i
 Uh huh. A second point was on.
 
 [02:07:35] Art Bell:  
-No, no, no, no. You're you're fading out on us.
+No, no, no, no. You're fading out on us.
 
 [02:07:38] Caller 29 (Eric):  
 Hold on a second. Is that better?
@@ -2390,7 +2324,7 @@ Yeah.
 Now this is the sound, ladies and gentlemen, of what happens when you get interfered with on a portable phone.
 
 [02:07:51] Caller 29 (Eric):  
-Yes. The the second comment was on NASA.
+Yes. The second comment was on NASA.
 
 [02:07:55] Art Bell:  
 Yes.
@@ -2399,7 +2333,7 @@ Yes.
 And they found that rats that the were reproducing in our space, the babies developed quicker.
 
 [02:08:04] Art Bell:  
-I'll be darned. Well, listen, I'm going to leave now because that's awful. That that is what happens when you get interfered with. Did you hear that kind of warbly tone in the background? That was another. Well, the the in the in the first channel he had two channels. First channel, he was breaking up, lousy, typical portable phone. Then what he did was when you heard him go click, he switched channels, and he was on the same channel as somebody else. That's why those old portable phones need to be put in trash compactors. First time caller line, you're on the air. Hello. Hello. No, guess not. East of the Rockies, you're on the air. Hello.
+I'll be darned. Well, listen, I'm going to leave now because that's awful. That is what happens when you get interfered with. Did you hear that kind of warbly tone in the background? That was another. Well, the, in the first channel he had two channels. First channel, he was breaking up, lousy, typical portable phone. Then what he did was when you heard him go click, he switched channels, and he was on the same channel as somebody else. That's why those old portable phones need to be put in trash compactors. First-time caller line, you're on the air. Hello. Hello. No, guess not. East of the Rockies, you're on the air. Hello.
 
 [02:08:44] Caller 30 (Mike):  
 Yeah. Hey, Art. This is Mike again from North Dakota.
@@ -2417,97 +2351,91 @@ Yes.
 I was wondering if you were going to comment on that tonight or not?
 
 [02:09:01] Art Bell:  
-All right, you've got it. I did promise, so let me do it. I've got a follow-up letter from the guy who sent the Roswell parts. Let me read it to you. All right. Hi, Art. At great risk, I am writing to you in regard to the package sent your way. I had opportunity to listen to a tape recording of the radio broadcast when I returned home, after having participated in the mobility readiness exercises. My son, who is a senior in college, recorded them for me. I must say I was somewhat surprised by the negative, enclosed-minded responses directed your way by some of your own listeners. you seem to indicate that receiving the package has vastly upset your life. And in this, I would like to say it was not my intention. I offer my apologies. Further information regarding the Roswell crash and my own grandfather's affiliation would likely be potentially beneficial to your efforts at correlation and verification. In this regard, I can only say, based on past conversations on the subject with Grandad, that the retrieval team consisted of three segments: the on-site team, the in-house team, and the security team. The credentials of the team members weren't only military-related; there were individuals with backgrounds from the University of Colorado, Office of Naval Research, AAF/USAF, and U.S. Army, UCLA, and the Atomic Energy Commission and the National Advisory Committee on Aeronautics, and the Office of Scientific Research and Development. Additionally, there were consultants from England, France, and Russia involved. Grandad stated, "Their own analysis of the samples indicated it was pure extract aluminum, as a conductor for the electromagnetic fields created in the propulsion systems." However, critically needed data was eliminated by the self-destruct mechanisms on the disc vehicle itself. Furthermore, the occupant survivor of the crash refused to disclose technical information, despite a series of interrogative attempts to extract technological data. No means could be found to secure the information. There were always two security team members present at every face-to-face meeting with the survivor. The survivor had the ability to deduce thoughts and questions prior to them being asked. Sometimes it became frustrating. The disc itself was literally dissected, and it was discovered that the propulsion system had actually fused together the many interior components. There were control-type devices forged in the shape of the alien hand, which were assumed as controls and activation surfaces. What is today fiber-optic technology was part and parcel of the alien technology within the control panels, albeit fused and melted when the self-destruct mechanism was activated. There were Westinghouse-affiliated persons on the team, and Granddad always thought some of them had gone back with the knowledge and incorporated it into the future research with our phone systems. Of course, the military was concerned as to the ability of the aliens to enter our atmosphere at will, undetected, and thusly they recommended to our president that a space program be set into motion, and that a system of satellites be placed into orbit by 1957. The satellite system would be patched into the then the then Do Line early warning systems, which later became NORAD. Grandad stated that it was his opinion that NORAD was formed not only to track possible ICBMs from hostile nations, but as an established detection system for UFO craft. That is why the NASA space agency has been incorporated by and large with our armed forces. There are so many classified missions. This is my opinion, but Grandad prophesized such occurring as far back as 1971. Well, I'm scheduled to travel back to Charleston Air Force Base. Then Pope, I'll mail this from somewhere in South Carolina. It's not likely I'll communicate again. My wife is concerned, as am I, that the intelligence agencies are going to easily put two and two together. So it's advisable, inadvisable, to further communicate this information. I hope you understand my position. I could likely face a court-martial or sedition charges for stating some of the information and opinions. You'd be surprised at the extent of internal policies on this subject, and the consequences for current commissioned officers talking about UFO phenomena. I was surprised by Edgar Mitchell's statements of recent date. I imagine there are many involved with Roswell who are a bit upset at events underway. However, he is a man of outstanding character and integrity, and knows of what he speaks, as do quite a few other astronauts. I wish you all the best. I'll be listening. I commend your courage and integrity. Hope your listeners understand that the subject of Roswell has great potential to extrapolate the truth about UFOs and what has come to be known as a cosmic Watergate. It's only the tip of the iceberg. Grandad said when the truth does come out, humanity will be changed beyond comprehension. He also said many on the in-house team lobbied to release this information to the public. Not all of them were paranoid in trusting the public with the truth. Sign me, still, a friend, and that was indeed mailed from Charleston, South Carolina, as was the original package. So there you are. You wanted wanted to hear about it. You heard about it. That is the second letter, first reading of it too. Wildcard line, you're on the air.
+All right, you've got it. I did promise, so let me do it. I've got a follow-up letter from the guy who sent the Roswell parts. Let me read it to you. All right. "Hi, Art. At great risk, I am writing to you in regard to the package sent your way. I had opportunity to listen to a tape recording of the radio broadcast when I returned home, after having participated in the mobility readiness exercises. My son, who is a senior in college, recorded them for me. I must say I was somewhat surprised by the negative and closed-minded responses directed your way by some of your own listeners. You seem to indicate that receiving the package has vastly upset your life. And in this, I would like to say it was not my intention. I offer my apologies. Further information regarding the Roswell crash and my own grandfather's affiliation would likely be potentially beneficial to your efforts at correlation and verification. In this regard, I can only say, based on past conversations on the subject with Grandad, that the retrieval team consisted of three segments: the on-site team, the in-house team, and the security team. The credentials of the team members weren't only military-related; there were individuals with backgrounds from the University of Colorado, Office of Naval Research, AAF/USAF, and U.S. Army, UCLA, and the Atomic Energy Commission and the National Advisory Committee on Aeronautics, and the Office of Scientific Research and Development. Additionally, there were consultants from England, France, and Russia involved. Grandad stated, 'Their own analysis of the samples indicated it was pure extract aluminum, as a conductor for the electromagnetic fields created in the propulsion systems.' However, critically needed data was eliminated by the self-destruct mechanisms on the disc vehicle itself. Furthermore, the occupant survivor of the crash refused to disclose technical information, despite a series of interrogative attempts to extract technological data. No means could be found to secure the information. There were always two security team members present at every face-to-face meeting with the survivor. The survivor had the ability to deduce thoughts and questions prior to them being asked. Sometimes it became frustrating. The disc itself was literally dissected, and it was discovered that the propulsion system had actually fused together the many interior components. There were control-type devices forged in the shape of the alien hand, which were assumed as controls and activation surfaces. What is today fiber-optic technology was part and parcel of the alien technology within the control panels, albeit fused and melted when the self-destruct mechanism was activated. There were Westinghouse-affiliated persons on the team, and Granddad always thought some of them had gone back with the knowledge and incorporated it into the future research with our phone systems. Of course, the military was concerned as to the ability of the aliens to enter our atmosphere at will, undetected, and thusly they recommended to our president that a space program be set into motion, and that a system of satellites be placed into orbit by 1957. The satellite system would be patched into the then DEW Line early warning systems, which later became NORAD. Grandad stated that it was his opinion that NORAD was formed not only to track possible ICBMs from hostile nations, but as an established detection system for UFO craft. That is why the NASA space agency has been incorporated by and large with our armed forces. There are so many classified missions. This is my opinion, but Grandad prophesized such occurring as far back as 1971. Well, I'm scheduled to travel back to Charleston Air Force Base. Then Pope, I'll mail this from somewhere in South Carolina. It's not likely I'll communicate again. My wife is concerned, as am I, that the intelligence agencies are going to easily put two and two together. So it's advisable, inadvisable, to further communicate this information. I hope you understand my position. I could likely face a court-martial or sedition charges for stating some of the information and opinions. You'd be surprised at the extent of internal policies on this subject, and the consequences for current commissioned officers talking about UFO phenomena. I was surprised by Edgar Mitchell's statements of recent date. I imagine there are many involved with Roswell who are a bit upset at events underway. However, he is a man of outstanding character and integrity, and knows of what he speaks, as do quite a few other astronauts. I wish you all the best. I'll be listening. I commend your courage and integrity. Hope your listeners understand that the subject of Roswell has great potential to extrapolate the truth about UFOs and what has come to be known as a cosmic Watergate. It's only the tip of the iceberg. Grandad said when the truth does come out, humanity will be changed beyond comprehension. He also said many on the in-house team lobbied to release this information to the public. Not all of them were paranoid in trusting the public with the truth. Sign me, still, a friend." And that was indeed mailed from Charleston, South Carolina, as was the original package. So there you are. You wanted to hear about it. You heard about it. That is the second letter, first reading of it too. Wildcard line, you're on the air.
 
-[02:15:34] Caller 31 (Charlie):  
-Charlie liberal in California.
+[02:15:34] Caller 31 (Charlie Liberal):  
+Charlie Liberal in California.
 
 [02:15:36] Art Bell:  
 Hey,
 
-[02:15:37] Caller 31 (Charlie):  
-You know you've had several people criticize Bill Clinton on taking things from Republicans. I want to say this about liberalism: the concept of liberalism has not changed. What What's happened with Bill Clinton is that is that liberalism has evolved, not changed. We're still interested.
+[02:15:37] Caller 31 (Charlie Liberal):  
+You know you've had several people criticize Bill Clinton on taking things from Republicans. I want to say this about liberalism: the concept of liberalism has not changed. What's happened with Bill Clinton is that liberalism has evolved, not changed. We're still interested.
 
 [02:15:58] Art Bell:  
 Did you say evolved or devolved?
 
-[02:16:00] Caller 31 (Charlie):  
+[02:16:00] Caller 31 (Charlie Liberal):  
 Evolved.
 
 [02:16:01] Art Bell:  
 Evolved.
 
-[02:16:02] Caller 31 (Charlie):  
+[02:16:02] Caller 31 (Charlie Liberal):  
 Liberalism is still. We still support the environment, education, and we still have that one word that conservatives simply do not understand. They cannot comprehend. It's called compassion.
 
 [02:16:15] Art Bell:  
 Compassion.
 
-[02:16:16] Caller 31 (Charlie):  
+[02:16:16] Caller 31 (Charlie Liberal):  
 And I think, and it's conservatives who don't understand that you can be fiscally responsible and compassionate.
 
 [02:16:24] Art Bell:  
-No, well, what conservatives don't understand is liberals that that want to be compassionate constantly with other people's money.
+No, well, what conservatives don't understand is liberals that want to be compassionate constantly with other people's money.
 
-[02:16:33] Caller 31 (Charlie):  
+[02:16:33] Caller 31 (Charlie Liberal):  
 Well, you know, here's the thing about it. The thing about other peop-this quote-unquote other people's money.
 
 [02:16:38] Art Bell:  
 OPM.
 
-[02:16:39] Caller 31 (Charlie):  
-Okay. We we the government the government basically has the authority to spend a certain given amount of money. Other people's money. Well, you can say that, but the thing is, I
+[02:16:39] Caller 31 (Charlie Liberal):  
+Okay. We, the government basically has the authority to spend a certain given amount of money. Other people's money. Well, you can say that, but the thing is
 
 [02:16:51] Art Bell:  
-Just did.
+I just did.
 
-[02:16:52] Caller 31 (Charlie):  
+[02:16:52] Caller 31 (Charlie Liberal):  
 But the thing is, is
 
 [02:16:53] Art Bell:  
-Because they have they have no source of money. They have no source of money other than other people's money.
+Because they have no source of money. They have no source of money other than other people's money.
 
-[02:16:58] Caller 31 (Charlie):  
-The question is, how are we going to spend it? Are we going to are we going to spend it investing in an over an overdone military? Are we going to spend it making sure that our elderly are taken care of? Making sure that the environment is taken care of. Well, when you when
+[02:16:58] Caller 31 (Charlie Liberal):  
+The question is, how are we going to spend it? Are we going to spend it investing in an over an overdone military? Are we going to spend it making sure that our elderly are taken care of? Making sure that the environment is taken care of.
 
 [02:17:12] Art Bell:  
-You spend it on the military to some degree, you ensure the elderly are taken care of, Charles.
+Well, when you spend it on the military to some degree, you ensure the elderly are taken care of, Charles.
 
-[02:17:17] Caller 31 (Charlie):  
-Well, I think when you when you spend it on the elderly, you make sure they're taken care. But that's what the problem. And the problem is, is that you know it's amazing they can talk about other people's money. But the thing about it, the thing about it is that when you talk about elderly, or you're talking about the handicap, or you're talking about young people trying to get an education, those are positive investments. And those, and this is what conservatives don't. When they think about an investment, they think about an investment in stock or whatever. They don't think about investing in people. They don't think about being compassionate toward people. They are not, and the conservatives are just not people oriented. And we happen to be people oriented, and we're not going to change. What?
+[02:17:17] Caller 31 (Charlie Liberal):  
+Well, I think when you spend it on the elderly, you make sure they're taken care. But that's what the problem. And the problem is, is that you know it's amazing they can talk about other people's money. But the thing about it is that when you talk about elderly, or you're talking about the handicap, or you're talking about young people trying to get an education, those are positive investments. And those, and this is what conservatives don't. When they think about an investment, they think about an investment in stock or whatever. They don't think about investing in people. They don't think about being compassionate toward people. They are not, and the conservatives are just not people oriented. And we happen to be people oriented, and we're not going to change. What?
 
 [02:17:57] Art Bell:  
 Yeah, but what liberals do that conservatives object to, is that no matter what the problem is, the solution is throwing money at it.
 
-[02:18:06] Caller 31 (Charlie):  
-Oh, I don't know if that's necessarily true. I think that's I think that's a lie that the conservatives have been saying for years. No, it's true. It's not throwing money at it. But the thing is, is that we are not afraid to to spend money if you can get a positive result. And I think the conservatives the conservatives basic basically believe that that that people should just be left out in the cold.
+[02:18:06] Caller 31 (Charlie Liberal):  
+Oh, I don't know if that's necessarily true. I think that's a lie that the conservatives have been saying for years. No, it's true. It's not throwing money at it. But the thing is, is that we are not afraid to spend money if you can get a positive result. And I think the conservatives basically believe that people should just be left out in the cold.
 
 [02:18:27] Art Bell:  
-Yeah, but Charlie, Charlie, the difference is that Charlie, the difference is that liberals, even when you've got a program that we can all stand back and say, it's failed, it's not working, the money's going down a black hole, the liberals, their solution is to throw more money at it in the hopes that more money might cause it. Come
+Yeah, but Charlie, Charlie, the difference is that Charlie, the difference is that liberals, even when you've got a program that we can all stand back and say, it's failed, it's not working, the money's going down a black hole, the liberals, their solution is to throw more money at it in the hopes that more money might cause it.
 
-[02:18:48] Caller 31 (Charlie):  
-On, you know the the problem. This is why the this is why the guys like Newt Gingrich, their popularity has gone down, is because rather than trying to change welfare, which liberals want to do, rather than trying to change that, for example, they simply say, okay, we'll give you, we'll give a state a couple billion, a few billion dollars, and do what you want. Well,
+[02:18:48] Caller 31 (Charlie Liberal):  
+Come on, you know the problem. This is why the guys like Newt Gingrich, their popularity has gone down, is because rather than trying to change welfare, which liberals want to do, rather than trying to change that, for example, they simply say, okay, we'll give you, we'll give a state a couple billion, a few billion dollars, and do what you want.
 
 [02:19:07] Art Bell:  
-Look, here's the argument, Charlie. Look, let's get down to the argument on welfare for a second. What the conservatives say is not that there should not be welfare, but that it should be administered at a local level.
+Well, look, here's the argument, Charlie. Look, let's get down to the argument on welfare for a second. What the conservatives say is not that there should not be welfare, but that it should be administered at a local level.
 
-[02:19:18] Caller 31 (Charlie):  
-Oh, that's a bunch of bull. What the conservatives say is that
-
-[02:19:20] Art Bell:  
-We'll give
-
-[02:19:21] Caller 31 (Charlie):  
-You some money, and if the money runs out, well, that's just too damn bad.
+[02:19:18] Caller 31 (Charlie Liberal):  
+Oh, that's a bunch of bull. What the conservatives say is that we'll give you some money, and if the money runs out, well, that's just too damn bad.
 
 [02:19:24] Art Bell:  
-Yeah, but see, if it's yeah, but if it's administered, Charlie, at a local level where real decisions about real people's needs can be made. Then you won't have to spend all that money. But when it's done at a federal level, most of the money is always wasted and taken and defrauded and all the rest of it. It's not
+Yeah, but see, if it's yeah, but if it's administered, Charlie, at a local level where real decisions about real people's needs can be made. Then you won't have to spend all that money. But when it's done at a federal level, most of the money is always wasted and taken and defrauded and all the rest of it. It's not about
 
-[02:19:43] Caller 31 (Charlie):  
-About you know something. If I I I honestly wish what you were saying is true, but what you're saying is absolutely. You've been brainwashed by people like Newt Gingrich who say who give you that kind of garbage all the time. But no, the bottom the bottom the bottom line is this: we are interested in real reform, but real reform doesn't mean going into a glass house with a with a sledgehammer and breaking everything in sight and slashing everything in sight. That is not reform.
+[02:19:43] Caller 31 (Charlie Liberal):  
+You know something? If I honestly wish what you were saying is true, but what you're saying is absolutely. You've been brainwashed by people like Newt Gingrich who say who give you that kind of garbage all the time. But no, the bottom line is this: we are interested in real reform, but real reform doesn't mean going into a glass house with a sledgehammer and breaking everything in sight and slashing everything in sight. That is not reform.
 
 [02:20:09] Art Bell:  
-All right, Charles. Look, you're wrong, and the difference between liberals and conservatives is not that we don't have compassion. It's that we've got good clear sight, and we can see that programs administered at the federal level generally take about eighty or ninety cents to get ten cents to anybody at the user end, because of the godforsaken bureaucracy that's generated by these liberal programs. And so the latest greatest idea of the conservatives, and it's a good one, is to get these things done at the local level, so that you can have real people looking and talking to real people, and ensuring there are real problems before real checks are cut. And I think you're going to be amazed, Charles, when you see some of these programs finally come to local, state, local levels, and you see how much less fraud and waste there is. Then the people that you claim you want to care for will be cared for, and a lot of people who could be out there working when they're warm and their backsides on a couch, courtesy of the federal government, get off these programs. That's the difference. There's compassion, and there's just blind spending. First-time caller line, you're on the air. Going what's gone west of the Rockies? You're on the air.
+All right, Charles. Look, you're wrong, and the difference between liberals and conservatives is not that we don't have compassion. It's that we've got good clear sight, and we can see that programs administered at the federal level generally take about 80 or 90 cents to get 10 cents to anybody at the user end, because of the godforsaken bureaucracy that's generated by these liberal programs. And so the latest greatest idea of the conservatives, and it's a good one, is to get these things done at the local level, so that you can have real people looking and talking to real people, and ensuring there are real problems before real checks are cut. And I think you're going to be amazed, Charles, when you see some of these programs finally come to local, state, local levels, and you see how much less fraud and waste there is. Then the people that you claim you want to care for will be cared for, and a lot of people who could be out there working when they're warming their backsides on a couch, courtesy of the federal government, get off these programs. That's the difference. There's compassion, and there's just blind spending. First-time caller line, you're on the air. Going once, gone. West of the Rockies, you're on the air.
 
 [02:21:50] Caller 32 (Reggie):  
 Good morning, Art. This is Reggie in Vallejo.
@@ -2516,13 +2444,13 @@ Good morning, Art. This is Reggie in Vallejo.
 Hey.
 
 [02:21:53] Caller 32 (Reggie):  
-I have a thought concerning your five foot egg.
+I have a thought concerning your five-foot egg.
 
 [02:21:56] Art Bell:  
-Not mine. My five foot egg. The reported five foot egg. With my luck lately, somebody will send me a five foot egg. That'd be interesting.
+Not mine. My five-foot egg. The reported five-foot egg. With my luck lately, somebody will send me a five-foot egg. That'd be interesting.
 
 [02:22:05] Caller 32 (Reggie):  
-I believe that In light of this egg, the movie Aliens might be a documentary and not just a plain movie. And this big egg is the queen bee of the colony.
+I believe that in light of this egg, the movie Aliens might be a documentary and not just a plain movie. And this big egg is the queen bee of the colony.
 
 [02:22:19] Art Bell:  
 Well, that's a cheery little thought.
@@ -2531,10 +2459,10 @@ Well, that's a cheery little thought.
 Well, enjoying your show. Have a good evening.
 
 [02:22:24] Art Bell:  
-I'm, I'm glad you are. Thank you very much for the call.
+I'm glad you are. Thank you very much for the call.
 
 [02:22:30] Art Bell:  
-We're going to break here at the bottom of the hour. Boy, think about it, folks. The size of an omelet one could construct with a five foot egg. Talk about
+We're going to break here at the bottom of the hour. Boy, think about it, folks. The size of an omelet one could construct with a five-foot egg. Talk about
 
 [02:23:15] Ross Mitchell:  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
@@ -2542,32 +2470,29 @@ We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art
 [02:23:23] Art Bell:  
 Here I am, and here they are.
 
-[02:23:26] Unknown Speaker 9:  
+[02:23:26] Pointer Sisters (recording):  
 Tonight's the night we're gonna make it happen. Tonight we'll put all other things aside. Give in this time and show me some affection.
 
 [02:23:40] Art Bell:  
 I tell you, it'll get your blood going. These are the Pointer Sisters.
 
-[02:23:46] Unknown Speaker 9:  
+[02:23:46] Pointer Sisters (recording):  
 I want to love you, feel you, wrap myself around you. I want to squeeze you, please you. I just can't get enough. And if you move real slow, I'll Yes.
 
 [02:24:03] Art Bell:  
-Ooh. Art, about the five foot egg. Wouldn't it be a kick in the pants if when it cracks open, about a dozen baby chupas pop out. Of course, from the reports, the chupa isn't big enough to lay a five foot egg unless all the chupas running around are also babies. Imagine, imagine a thirty foot chupa. From Kevin in Phoenix, where the chupa has been last seen. Yeah, that's right. It's in Arizona.
+Ooh. "Art, about the five-foot egg. Wouldn't it be a kick in the pants if when it cracks open, about a dozen baby chupas pop out? Of course, from the reports, the chupa isn't big enough to lay a five-foot egg unless all the chupas running around are also babies. Imagine, imagine a 30-foot chupa." From Kevin in Phoenix, where the chupa has been last seen. Yeah, that's right. It's in Arizona.
 
-[02:24:40] Unknown Speaker 9:  
-God,
+[02:24:40] Art Bell:  
+God, I love this thing.
 
-[02:24:42] Art Bell:  
-I love this thing.
-
-[02:24:44] Unknown Speaker 9:  
+[02:24:44] Unknown Speaker 6:  
 I've
 
 [02:24:57] Art Bell:  
-Got a little supposed news release here. I don't believe it, but you never know. Says Bob Dole will be our next president. Phil Graham has just been chosen for vice president. Wonderful news! Now I, there's no ID here. I suspect this might be a hoax, but you never know. Could it be true? Has anybody else heard that?
+Got a little supposed news release here. I don't believe it, but you never know. Says Bob Dole will be our next president. Phil Gramm has just been chosen for vice president. Wonderful news! Now I, there's no ID here. I suspect this might be a hoax, but you never know. Could it be true? Has anybody else heard that?
 
 [02:25:20] Art Bell:  
-Would be exciting, wouldn't it? Can you imagine? See, I was waiting to get to this piano. Don't you love piano? I mean, listen, listen to how this guy's hit those keys. Ah man, that's my kind of piano. All right, back back to the phones. West of the Rockies, you're on the air.
+Would be exciting, wouldn't it? Can you imagine? See, I was waiting to get to this piano. Don't you love piano? I mean, listen, listen to how this guy's hit those keys. Ah man, that's my kind of piano. All right, back to the phones. West of the Rockies, you're on the air.
 
 [02:25:50] Caller 33 (Dan):  
 Hi. Hi, this is Dan from Garden Grove, California. How are you doing?
@@ -3325,7 +3250,7 @@ Well, I agree with you, but if you come across in a strong, clear, assertive fas
 [02:57:43] Art Bell:  
 Yeah, I guess so. That and that's a shame because it hurts everybody. You're listening to CBC.
 
-[02:58:04] Unknown Speaker 10:  
+[02:58:04] Unknown Speaker 7:  
 Midnight at the Oasis. Sing your camel to bed. Shadows painting on faces. Traces of romance in our heads. Heaven's holding a half moon, shining just for
 
 [02:58:48] Art Bell:  
