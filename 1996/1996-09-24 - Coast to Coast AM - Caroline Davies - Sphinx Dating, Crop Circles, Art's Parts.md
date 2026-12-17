@@ -1619,7 +1619,7 @@ Mystery of the Sphinx.
 The Mystery of the Sphinx.
 
 [01:27:57] Caroline Davies:  
-Yeah, actually, it was a great thing to be a participant of because up until that time, networks weren't really airing documentaries of that ilk, you know, mystery kind. And it really broke that paradigm, and we had great ratings for that year, and all the networks got really excited. And that's why you've seen a slew of documentaries like that over the past few years.
+Yeah, actually, it was a great thing to be a participant of because up until that time, networks weren't really airing documentaries of that ilk, you know, the mystery kind. And it really broke that paradigm, and we had great ratings for that year, and all the networks got really excited. And that's why you've seen a slew of documentaries like that over the past few years.
 
 [01:28:19] Art Bell:  
 All right. Well, it was controversial because it attempted to date the Sphinx to what date, and how did that collide with traditional thought on the subject?
@@ -1646,7 +1646,7 @@ Do you mean the age of the Sphinx?
 Yes, ma'am.
 
 [01:30:03] Caroline Davies:  
-Well, I think that when we are going to university or to school, that we have a perpetual cycle of education standards, and within those, we have a certain amount of textbooks. And I know that from you know a couple of centuries ago, when we were bringing artifacts out of different areas, that we didn't have as much knowledge about certain places as we do now, and it's something that's been handed down. I think that today, our world of academics have a lot at stake in the fact that they've spent their lives, you know, being educated about one idea and what it is, and then they've gone off and taught that same idea, and we get rigid as human beings and don't give ourselves a lot of space or flexibility to realize that we might have made a mistake, or you know, that we can change our minds and come to new understandings. The fact that the age that the Sphinx is thousands of years older just displaces a line of history and how humanity has developed at that time. I mean, even if the Sphinx was built, you know, during seven or eight thousand BC, who was on the planet at that time that could build such an extraordinary sculpture as the Sphinx? I mean, it's built, carved out of one piece of limestone bedrock.
+Well, I think that when we are going to university or to school, that we have a perpetual cycle of education standards, and within those, we have a certain amount of textbooks. And I know that from you know a couple of centuries ago, when we were bringing artifacts out of different areas, that we didn't have as much knowledge about certain places as we do now, and it's something that's been handed down. I think that today, our world of academics have a lot at stake in the fact that they've spent their lives, you know, being educated about one idea and what it is, and then they've gone off and taught that same idea, and we get rigid as human beings and don't give ourselves a lot of space or flexibility to realize that we might have made a mistake, or you know, that we can change our minds and come to new understandings. The fact that the age that the Sphinx is thousands of years older just displaces our line of history and how humanity has developed at that time. I mean, even if the Sphinx was built, you know, during seven or eight thousand BC, who was on the planet at that time that could build such an extraordinary sculpture as the Sphinx? I mean, it's built, carved out of one piece of limestone bedrock.
 
 [01:31:25] Art Bell:  
 Well, let me turn that question on you. Who could have been?
@@ -1844,7 +1844,7 @@ All right, I've got.
 I mean, you know, it's a good start. Give people credit for being able to at least, you know, switch on a plug in their minds. But when I'm looking at our revolution that we're having in society, I'm seeing that it looks like there's a process that goes on, you know, a light switch goes on and then suddenly goes, oh yeah, that that has some significance, but it takes a while to break the habit, you know, of behaving in a certain way.
 
 [01:50:28] Art Bell:  
-All right, Caroline, hold on just a moment. I want to bring some callers online. If you have a question for Caroline, she's done extensive work in Egypt, photography, documentary work, and so forth, and has a lot to say about this area. You're welcome to come now, and we'll take a brief break and then get you on the air. If you're east of the Rockies, the number is 1-800-825-5033. Are you in L.A., Caroline?
+All right, Caroline, hold on just a moment. I want to bring some callers online. If you have a question for Caroline, she's done extensive work in Egypt, photography, documentary work, and so forth, and has a lot to say about this area. You're welcome to come now, and we'll take a brief break and then get you on the air. If you're east of the Rockies, the number is 1-800-825-5033. We'll be right back. Are you in L.A., Caroline?
 
 [01:50:57] Caroline Davies:  
 I'm on the fringes of Los Angeles. Actually, I live in the foothills of the San Gabriel Mountains.
@@ -1865,7 +1865,7 @@ Yeah, this is Tim from Clear Lake, Texas. Yes, sir.
 Texas, yes, sir.
 
 [01:51:15] Caller 24 (Tim):  
-Okay, well, golly, after hearing that, makes me feel a little more comfortable. I thought I was weird. The world's flying around all over the place. No, really, and just hearing you, wow, you got to have her on a special, Art. Anyway, I've had these experiences and these visions in '95. I've seen '96 this year. I've seen things in '97. I've seen things all over the news. I've been seeing these, and I've got a question to you, Art, about: has anybody ever called you and plainly straight out said they've ever seen the guys the big guys with the big eyes?
+Okay, well, golly, after hearing that, it makes me feel a little more comfortable. I thought I was weird. The world's flying around all over the place. No, really, and just hearing you, wow, you got to have her on a special, Art. Anyway, I've had these experiences and these visions in '95. I've seen '96 this year. I've seen things in '97. I've seen things all over the news. I've been seeing these, and I've got a question to you, Art, about: has anybody ever called you and plainly straight out said they've ever seen the guys the big guys with the big eyes?
 
 [01:51:55] Art Bell:  
 Of course, many people, sir, have said that. And whether there is a relationship to what is in Egypt and what is on Mars, I don't know. I kind of have this feeling, Caroline, there is. I lean toward that. What I can see on Mars the face, the artifacts, the pyramidal shapes they seem to have a relationship to what's here on Earth.
@@ -2090,7 +2090,7 @@ Yeah, and you know, it. There was definitely a nominal like when it happened, ju
 As a matter of interest, were there any sightings there in Saskatchewan, or what was attendant with the formation of this crop circle?
 
 [02:09:19] Caller 28:  
-Well, actually, if I told you I actually know, you know, how it happened, it would probably sound pretty stupid, but kind of nervous, but.
+Well, actually, if I told you I actually know, you know, how it happened, it would probably sound pretty stupid, but I'm kind of nervous, but.
 
 [02:09:28] Art Bell:  
 Well, why don't if you know how it happened, go ahead and sound stupid. Let's hear it.
@@ -2474,7 +2474,7 @@ Good evening, Art, and your guest, Caroline.
 Yes.
 
 [02:30:57] Caller 36:  
-Two things. First of all, excuse me. 10,500 years, or 12,500 years ago, is the date of all the monuments according to the stars. Whether that's when they were built or that's some significance, I don't know. But that's the date of you know they all line up with the stars, including the Sphinx, is 12,500 years ago. And second, was about the today. I heard something on the news. It was very interesting. I just caught the end of it, and it was something about something being 150,000 years older than they originally thought. That's right. And the archaeologists were in an uproar.
+Two things. First of all, excuse me. 10,500 years, or 12,500 years ago, is the date of all the monuments according to the stars. Whether that's when they were built or that's some significance, I don't know. But that's the date of you know they all line up with the stars, including the Sphinx, is 12,500 years ago. And the second was about the today. I heard something on the news. It was very interesting. I just caught the end of it, and it was something about something being 150,000 years older than they originally thought. That's right. And the archaeologists were in an uproar.
 
 [02:31:41] Art Bell:  
 That's right.
