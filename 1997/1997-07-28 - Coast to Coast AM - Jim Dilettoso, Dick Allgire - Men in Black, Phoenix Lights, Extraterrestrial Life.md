@@ -1397,10 +1397,10 @@ Can you tell me what shape those things were in?
 What shape?
 
 [01:21:14] Caller 27 (Ricky):  
-These are different from Art's parts. Art's parts were aluminum.
+These are different from Art's Parts. Art's Parts were aluminum.
 
 [01:21:17] Art Bell:  
-No. No, no, no. The bizmag was the second shipment, sir. These are Art's parts.
+No. No, no, no. The bizmag was the second shipment, sir. These are Art's Parts.
 
 [01:21:22] Caller 27 (Ricky):  
 And have you tried to electrically?
