@@ -1606,7 +1606,7 @@ And we had a really good talk. I really like Phil. I think he's an incredibly ta
 Oh, that's for sure.
 
 [02:16:03] Art Bell:  
-And yeah, I'd love to have him on. That's actually a pretty good idea. I wonder what I would do with Phil though. I wonder how I'd handle it.
+And yeah, I'd love to have him on. That's actually a pretty good idea. I wonder what I would do with Phil, though. I wonder how I'd handle it.
 
 [02:16:12] Caller 7 (Roger):  
 What he'd do to you?
@@ -1693,7 +1693,7 @@ Hi. This is Art, right?
 Yes.
 
 [02:20:06] Caller 9:  
-Have Are you familiar with Daniel Quinn?
+Have... Are you familiar with Daniel Quinn?
 
 [02:20:09] Art Bell:  
 Daniel Quinn. First of all, turn your radio off for us.
@@ -1729,7 +1729,7 @@ I would love to suggest him to you.
 I have not had him on.
 
 [02:20:35] Caller 9:  
-I believe he's fairly well known, and it is it's considered a fictional book, but Ishmael is. But it's his theories are amazing.
+I believe he's fairly well known, and it is... it's considered a fictional book, but Ishmael is... But his theories are amazing.
 
 [02:20:46] Art Bell:  
 Well, there are many works that are, that are said to be fiction for various protections. I know all about that.
@@ -1741,13 +1741,13 @@ Exactly.
 I know all about that. Believe me.
 
 [02:20:56] Caller 9:  
-I'm also wondering, considering that Bush is in office, maybe somebody who I don't know who the author is, but the Illuminatus trilogy. Are you familiar with that?
+I'm also wondering, considering that Bush is in office, maybe somebody who I don't know who the author is, but The Illuminatus! Trilogy? Are you familiar with that?
 
 [02:21:10] Art Bell:  
 Say it again.
 
 [02:21:11] Caller 9:  
-The Illuminatus trilogy.
+The Illuminatus! Trilogy?
 
 [02:21:12] Art Bell:  
 No.
@@ -1756,7 +1756,7 @@ No.
 Okay. Well. Nope. Anyhow, either of those authors, I would love to hear.
 
 [02:21:20] Art Bell:  
-All right. Well, I'll see what I can do. The best thing you can do if you want an author on, and I'll tell you and I'll tell everybody else, is to give me a way to contact them. In other words, just don't write to me and say, oh, please have so and so on. I need some kind of lead. Sometimes it can be a website. Sometimes it can be a you know a company that publishes a book. It can be many ways, but give me if you're able some kind of lead.
+All right. Well, I'll see what I can do. The best thing you can do if you want an author on, and I'll tell you and I'll tell everybody else, is to give me a way to contact them. In other words, just don't write to me and say, "Oh, please have so-and-so on." I need some kind of lead. Sometimes it can be a website. Sometimes it can be a you know a company that publishes a book. It can be many ways, but give me if you're able some kind of lead.
 
 On the international line, you're on the air. Good morning.
 
@@ -1770,7 +1770,7 @@ I'm just fine. Where are you?
 I'm calling from Melbourne, Australia.
 
 [02:21:55] Art Bell:  
-Melbourne. All right. Glad to have you. What's up or down in your case?
+Melbourne. All right. Glad to have you. What's up? Or down, in your case?
 
 [02:22:00] Caller 10:  
 Well, mate, I just thought I'll call and congratulate you on the show. I've been listening to you for a very long time, and basically, I wanted to give you a little bit of weather news for your superstorm.
