@@ -861,7 +861,7 @@ All right.
 There was even rumors of an Indian burial ground under the house. Who knows what really happened there? I don't know.
 
 [00:47:20] Art Bell:  
-All right, dear Art. I wonder if you would ask your guest if the super collider was in any way planned to be used with the project he was working on, Montauk.
+All right. "Dear Art. I wonder if you would ask your guest if the super collider was in any way planned to be used with the project he was working on, Montauk."
 
 [00:47:28] Preston Nichols:  
 No, because the super collider came afterwards. Although we have been getting a lot of information lately that they are using particle accelerators as particle beam weapons, of course, a particle beam power source or a particle beam amplifier.
@@ -910,7 +910,7 @@ So that in effect, 100 correct. You cannot surpass the speed of light within our
 Another thing is, I believe it's possible to go past it, but not in our reality as we know it. You got to warp into another reality to go past the speed of light relative to us here.
 
 [00:49:43] Art Bell:  
-All right, listen. This comes from St. Louis, Missouri. Please ask Mister Nichols if there's a way that anybody can render himself or herself impervious to mind control by any outside force or protection.
+All right, listen. This comes from St. Louis, Missouri. "Please ask Mister Nichols if there's a way that anybody can render himself or herself impervious to mind control by any outside force or protection."
 
 [00:49:59] Preston Nichols:  
 Well, what you have to do is you have to consider the level of consciousness and awareness this thing is operating at, and you just got to raise your level of awareness above that. The mind, if it's aware of what's going on, the mind can automatically protect against this.
