@@ -409,7 +409,7 @@ That's the fight song.
 [00:42:43] Art Bell:  
 Would you fight? Or would you go out, stand in the middle of your lawn, and watch that baby come in?
 
-[00:42:50] Ross Mitchell:  
+[00:42:50] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:43:27] Art Bell:  
@@ -1204,8 +1204,8 @@ Well, many times. Well, his political interests centered pretty much around the 
 [01:22:39] Music:  
 No foolish dream to make me cry. You meet an obstacle, you go round it.
 
-[01:23:59] Ross Mitchell:  
-Midnight bell, night, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+[01:23:59] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:24:37] Art Bell:  
 This song fits so well. This topic, doesn't many that we discuss on this program. Oh, I want to remind you what we're discussing this morning is a scenario, not necessarily known to be scientific fact at all, though thought to be true by certainly many. It is a scenario of Planet X, either a burned-out sun or another planetary body that is inbound toward Earth. Those who believe this say it's coming in 2003, and that soon we will know. Soon the entire world will know, and the question is, if you realized you had about say three months, and that was it. What do you think the world would do? What would you personally do? How would you react? Would you hang around? Would you? Well, Ken in Winnipeg, Canada says, "Do you think it'd be easy living after Planet X knocks out our planet right out of orbit?" No, it would be almost impossible to live. Impossible to grow food. The dead would be lucky. They'd be the lucky ones, indeed. Arch. All right, back into the night we go. What an absolutely fascinating topic. You know, I don't, I don't know anybody else who really has ever done a topic like this before? First-time caller line, you're on the air. Hello.
@@ -1683,7 +1683,7 @@ Thank you. Have a good evening.
 [01:43:10] Art Bell:  
 Right. I would think thighs would be good, perhaps. You know, if you had to go there. Or, of course, I can't say that on the radio. I'm Art Bell, and despite it all, I feel love.
 
-[01:44:40] Ross Mitchell:  
+[01:44:40] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [01:45:14] Art Bell:  
@@ -2117,7 +2117,7 @@ Uh huh. Right. All right. Well, listen, I got to go. Thank you. I'm Art Bell fro
 [02:05:10] Unknown Speaker 2:  
 You went away, but I can't make
 
-[02:05:53] Ross Mitchell:  
+[02:05:53] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:06:27] Art Bell:  
@@ -2548,7 +2548,7 @@ That's it. I mean, the end, the kaput, the the very end of all everything. Goodb
 [02:26:39] Art Bell:  
 Gonna just change the words to when we're gone? The conversation is about Planet X. Everybody, you want to see the articles on my website? It's the first item under What's New right now. A couple of mainstream articles. They don't say it's coming to Earth, but they do say they see something out there at the location that all these Planet X people are talking about. That's enough for me to do a " What If" program, and that's what we're doing this morning. What if? What if it's really true and it's coming?
 
-[02:27:24] Ross Mitchell:  
+[02:27:24] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:27:59] Art Bell:  
