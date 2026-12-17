@@ -92,10 +92,10 @@ Well, when I played this, you know, I'm married again. I played it for my wife, 
 No. I have been cutting it back some. It's not quite as long, but it's hard to get rid of something that's been there as long as it has. So that's one thing. But you know, I do dream about having short hair. You know, where I can just wash it and go.
 
 [00:09:25] Art Bell:  
-How hard is it? I mean, that's when I saw you. It was at your ankles. Now I can't even imagine hair that long. But it's part of your trademark now. So I'm sure anybody connected with you is also saying no, don't cut it. Right?
+How hard is it? I mean, that's when I saw you. It was at your ankles. Now I can't even imagine hair that long. But it's part of your trademark now. So I'm sure anybody connected with you is also saying, "No, don't cut it." Right?
 
 [00:09:43] Crystal Gayle:  
-You know, some have said through the years cut it. Some have said no. But you know, I you know I owe my long hair to my American Indian heritage. I'm Cherokee, and it just grows so fast. And
+You know, some have said through the years, "Cut it." Some have said no. But you know, I you know I owe my long hair to my American Indian heritage. I'm Cherokee, and it just grows so fast. And
 
 [00:09:56] Art Bell:  
 I had no idea you had Cherokee.
