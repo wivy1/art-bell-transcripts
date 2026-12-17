@@ -69,7 +69,7 @@ By- on our troops.
 [00:19:17] Art Bell:  
 Well, it's a- actually, it's a very, very good point, sir. You're right. Now, of course, the car bombs are going off on a regular basis now, and we know there's no shortage of people who are willing to give their lives. You know. In fact, one of the recent diplomats who was wounded in Iraq, he was in a convoy and he was hit by a car bomb, and then interviewed later. And his one comment was, as he sat there on his hospital bed, that he was amazed that there were so many numbers of people willing to give their lives to set off a car bomb and extinguish their own lives in the process. So certainly, if he's got a bomb, there will be no shortage of people willing to stand next to it and push the button. Forget timers. They don't need timers. They've got people who. It would be, I'm sure, in the eyes of our enemy, a glorious way to go. You know, push the button on a big one, right? So now they've received religious approval to do exactly that- to drop a bomb, to bring a bomb in, to set up a bomb- off in a large American city. Oh my God! It's the bottom of the hour, and we'll be right back.
 
-[00:20:57] Ross Mitchell:  
+[00:20:57] Ross Mitchell (recording):  
 Subscribe to the After Dark newsletter online at `www.coasttocoastam.com`. Just click through the orange type to the secure server.
 
 [00:22:47] Ross Mitchell:  
@@ -372,7 +372,7 @@ When events in say like 9/11, when 9/11 happened, or comets ever happened to be 
 [00:41:30] Art Bell:  
 Oh, oh, well, listen, American natives thought, and a lot of people continue to think to this day and age that comets foretell something about to occur. It's absolutely true. Certainly is true that the passage of a comet, a comet, rather, even a close passage, foretells an event that's about to happen. On the other hand, I don't know if I you know if I really believe that that's true or not. There are a lot of comets up there that take a passage, a swing. Some of them between the sun and the earth, some very close. And whether actually there has been one at every major event as you track back through history or not, I suppose you can try and sort of prove it all in reverse and go back through events and find. Say, well, look, that was there, and so the following must be true. I don't know. One thing I do know: this is not the age of Aquarius, nor even close. It would have been nice, huh? That age had come, and there really had been peace and no more war.
 
-[00:44:34] Ross Mitchell:  
+[00:44:34] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:15] Art Bell:  
@@ -1431,7 +1431,7 @@ I think I'd want to spend some time with the Buddha. By the way, I would spend t
 [02:09:23] Art Bell:  
 With Buddha too. All right, all right, Professor Wolf, hold on. When we come back, we're going to open up the phone lines. Is this interesting or what? I'm Art Bell in the middle of the darkness, which is where we do this kind of work.
 
-[02:09:40] Ross Mitchell:  
+[02:09:40] Ross Mitchell (recording):  
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
 
 [02:11:28] Ross Mitchell:  
