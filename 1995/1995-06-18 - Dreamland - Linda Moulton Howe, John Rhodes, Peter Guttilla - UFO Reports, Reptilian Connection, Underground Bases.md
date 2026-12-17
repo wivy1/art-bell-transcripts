@@ -680,18 +680,18 @@ All right, hold that thought. We'll be right back to you. I want to remind every
 [00:57:56] John Rhodes:  
 The modern religion, but the one we can most identify with is the Christian religion for the majority of people.
 
-[00:58:02] Caller 2:  
+[00:58:02] Art Bell:  
 That's right.
 
 [00:58:03] John Rhodes:  
-And I will only say this is that all you have to do is look at the reptilian in the Garden of Eden, and when he had interfered originally with the overall plan, God, Jehovah, whatever, came down and said, "You haven't behaved like I've told you. You know you've interfered. Now get the underground. I will cast the underground, and man's heels shall be upon your forehead, and you shall be at man's heel."
+And I will only say this is that all you have to do is look at the reptilian in the Garden of Eden, and when he had interfered originally with the overall plan, God, Jehovah, whatever, came down and said, "You haven't behaved like I've told you. You know you've interfered. Now get thee underground. I will cast thee underground, and man's heels shall be upon your forehead, and you shall be at man's heel."
 
 In other words, they were cast underground. There wasn't-
 
 There are many ancient religions that talk about these reptilians being underground. Only one of them is the Hopi religion, where they talk about their ancestors not being human but being snakes or reptilian, and they call them the Snake People. And like we we're coming full circle now from like the beginning of the show, the Ant People, the Snake People. They believe, according to their legends, that at the end of each great cycle, when these devastations happen, they're taken underground to safety by the Ant People, and this area that they lived in was the underworld, and they finally came up after the devastation through a hole in the ceiling of this great underground cave or this underworld called the Sipapuni. Nobody has ever known where the Sipapuni is, and they've always thought of it as lit- a legend and myth.
 
 [00:59:34] Art Bell:  
-Okay, in that case, John, this question may answer itself. It's from John up in Seattle, Washington. Given their underground status as of now, how did they survive the catastrophe that wiped out all other higher reptile life forms millions of years ago? And that kind of answers itself, I guess.
+Okay, in that case, John, this question may answer itself. It's from John up in Seattle, Washington. "Given their underground status as of now, how did they survive the catastrophe that wiped out all other higher reptile life forms millions of years ago?" And that kind of answers itself, I guess.
 
 [00:59:54] John Rhodes:  
 Right. If there's something happening on the surface, the immediate response is to try and go underground. Not only with our own government like they're doing now, but it's shown back in very medieval pictures, and it's even reported back in the times like the Velikovsky, you know, series of when they said that the great, you know, the stars fell from heaven and that the great earthquake. There's many depictions of people running for caves. If there was a more highly evolved form of intelligence in the age of the dinosaur, then perhaps their immediate instinct was to run for cover as well.
@@ -829,31 +829,31 @@ Self-hypnosis tape.
 [01:11:07] Art Bell:  
 All right. East of the Rockies, you're on the air with John Rhodes. Hi.
 
-[01:11:11] Caller 3:  
+[01:11:11] Caller 2:  
 Good evening, gentlemen.
 
 [01:11:12] Unknown Speaker 6:  
 Hi.
 
-[01:11:12] Caller 3:  
+[01:11:12] Caller 2:  
 Recently, all about a year so ago in Northern California, extremely Northern California.
 
 [01:11:17] Art Bell:  
 Where are you, sir?
 
-[01:11:18] Caller 3:  
+[01:11:18] Caller 2:  
 I am calling from the Ozarks.
 
 [01:11:21] Art Bell:  
 Okay.
 
-[01:11:22] Caller 3:  
+[01:11:22] Caller 2:  
 But in extreme Northern California, actually [unclear: Fort Smith] area, there was a lot of land, off-road land, rugged terrain, that was made off-limits to the public. And for one reason or another, I think one government agency made it off-limits to protect another one for whatever they were doing. And the reason for this is what appeared to be forest rangers were heavily armed with shoulder-strapped machine guns. Now it made no sense at all, and I know they weren't looking for marijuana.
 
 [01:11:56] Art Bell:  
 Well, that's not the reason to cordon it off. That is the amount of security to accomplish it. What do you think they were cordoning off?
 
-[01:12:02] Caller 3:  
+[01:12:02] Caller 2:  
 I have no idea, but I know that they were not protect- They were they were keeping it close under wraps. I mean, why in the world would they have shoulder strap machine guns in the first place? And this, like I said, in extreme northern California, near the Oregon border.
 
 [01:12:20] Art Bell:  
@@ -893,7 +893,7 @@ Great. Okay.
 [01:16:53] Art Bell:  
 All the way out to Maui, Hawaii. You're on the air with John Rhodes. How are you doing?
 
-[01:16:59] Caller 4:  
+[01:16:59] Caller 3:  
 Hi, John. Thank you very much for the excellent information, and Art, thanks for a great program. I just wanted to mention that initially when I was listening to your show tonight, I was- my guard was up and I started resisting the potential of having any connection with reptiles, but then I remembered an experience that my ten-year-old son had just a couple years ago, and I'll quote him on it. He first of all had experience an alien abduction experience that described Greys, entities with oval dark eyes, did not blink, etc. But what it is important is these entities showed Joshua, quote, “bad aliens” that had dark skin with many small bumps on them like a reptile, and the key point is the aliens said they did not fight them with weapons or try to destroy them, but they kept them at bay with their minds.
 
 My question is, has there been any other reports that reptilians are hostile, or are they more benevolent and friendly toward the human race?
@@ -917,25 +917,25 @@ Oh yeah, openly invite you to. I think that there's a lot to- I think there's a 
 [01:19:36] Art Bell:  
 All right, east of the Rockies, you're on the air with John Rhodes. Where are you calling from, please?
 
-[01:19:41] Caller 5:  
+[01:19:41] Caller 4:  
 Baton Rouge, Louisiana.
 
 [01:19:42] Art Bell:  
 Yes, sir.
 
-[01:19:44] Caller 5:  
+[01:19:44] Caller 4:  
 I've studied reptiles for many years, and one of the things about reptiles that's rather interesting is that the male's genitalia are located in many species, most species, on both sides of the tail. There are two, and they have very unique shape in such a manner that they will uniquely fit the female of that species and and and no other. There was a comment earlier about rape of abductees, and it seems to me that this would be one interesting way to try to validate those.
 
 [01:20:25] John Rhodes:  
 Well, that's an interesting point you're bringing up. I don't know the particulars of what you're talking about as regards to the the sexual genitalia of the reptile as opposed to the human being. That's something that I haven't really looked into, so I couldn't give you an informative opinion on that.
 
-[01:20:41] Caller 5:  
+[01:20:41] Caller 4:  
 Well, for no other reason that most reptiles have two, that ought to be an interesting cross-check. And the fact that these things are very oddly shaped, very, very oddly shaped.
 
 [01:20:54] John Rhodes:  
 And probably quite popular.
 
-[01:20:57] Caller 5:  
+[01:20:57] Caller 4:  
 They would they would probably be very painful, as matter of fact. Well-
 
 [01:21:00] John Rhodes:  
@@ -970,25 +970,25 @@ And we've got to remember that the reptiles, primarily, people think of them as 
 [01:23:30] Art Bell:  
 Well, the person sending the fax is named Don from Redmond, Washington. So be so notified, Don. He'd like to hear from you. On the wildcard line, You're on the air with John Rhodes.
 
-[01:23:41] Caller 6 (Michael):  
+[01:23:41] Caller 5 (Michael):  
 Yes, this is Michael in Wichita, Kansas.
 
 [01:23:43] Art Bell:  
 Hi, Michael.
 
-[01:23:43] Caller 6 (Michael):  
+[01:23:43] Caller 5 (Michael):  
 And I have a material comment about blackouts in the the coast, both coasts, and if that has anything to do with Project HAARP that I've heard related to on your show before.
 
 [01:23:54] Art Bell:  
 Okay, I would answer that. I think not. I don't know that for sure, but I don't think the blackouts relate to HAARP. They occurred actually prior to HAARP's beginning its activity. So I will leave that one there. First time caller line, you're on the air with John Rhodes. Hi.
 
-[01:24:14] Caller 7:  
+[01:24:14] Caller 6:  
 Hi, Art. Congratulations for a great show. This is New Orleans calling.
 
 [01:24:19] Art Bell:  
 New Orleans, yes sir.
 
-[01:24:19] Caller 7:  
+[01:24:19] Caller 6:  
 Yes, sir. Art, several weeks ago you had a UFO guest on that talked about UFOs, and he brought up a particular incident where the United States military had surrounded a downed craft, went on board, discovered that the occupants were reptilian type occupants on board, and when apparently in a alcove of this spaceship, discovered human remains, human bones, and I was wondering if your guest had any knowledge of that incident or any similar incidents.
 
 [01:25:00] Art Bell:  
@@ -1102,19 +1102,19 @@ Absolutely not.
 [01:29:55] Art Bell:  
 All right, east of the Rockies, you're on the air with John Rhodes. Hi.
 
-[01:30:00] Caller 8:  
+[01:30:00] Caller 7:  
 I'm calling from St. Louis.
 
 [01:30:01] Art Bell:  
 St. Louis, yes, sir.
 
-[01:30:02] Caller 8:  
+[01:30:02] Caller 7:  
 Yes, I have a friend of mine. I read a book once about underground caverns and stuff. And this one guy I was talking to here at work, he grew up in an area, I believe it's Creve Coeur, but there's a lot of caves out in that area. And he said that twice he's seen some odd-looking creatures out there around these particular caves, and he's offered many times to take me out there to the area where it was at. But he says he knows exactly where they were coming from, and he said the one night that he got the best look at them, he said that he had pulled off the side of off side of road in his car. You know, he was changing a flat tire.
 
 [01:30:39] Art Bell:  
 Right.
 
-[01:30:39] Caller 8:  
+[01:30:39] Caller 7:  
 And he said that with his brake lights, he's seen these two creatures. He said they were about four foot tall or something like that. He said they ran across one side of the road. He said they were like in this farmer's field, and he said they ran in like a kind of hobbling fashion. And he said they jumped, you know, across the road over to these weeds on the other side toward the cave. And he said, you know, with the brake lights, he could see them, you know.
 
 And he said that one of them stuck his head up through the weeds, you know, looking at him. And he said it was only like forty feet away. And he said it had a large head and had large black eyes. So he said he jumped up and took off running, you know, and left the car there, you know.
@@ -1128,13 +1128,13 @@ Have the tow truck driver go get it.
 [01:31:24] Art Bell:  
 That's right. That's right.
 
-[01:31:25] Caller 8:  
+[01:31:25] Caller 7:  
 But he's offered many times to take me, you know, to the area where he said they're at, and also I know another guy.
 
 [01:31:32] Art Bell:  
 Sounds like you have not yet taken him up on that.
 
-[01:31:35] Caller 8:  
+[01:31:35] Caller 7:  
 No, I didn't.
 
 [01:31:36] Art Bell:  
@@ -1435,19 +1435,19 @@ But then again, just to comfort you, I know that the mind is so much more powerf
 [02:01:34] Art Bell:  
 Well, thanks for the comfort, John. East of the Rockies, you're on the air with John Rhodes. Hi.
 
-[02:01:39] Caller 9:  
+[02:01:39] Caller 8:  
 Hi.
 
 [02:01:40] Art Bell:  
 Where are you? Where are you?
 
-[02:01:41] Caller 9:  
+[02:01:41] Caller 8:  
 I'm calling from Oklahoma City.
 
 [02:01:43] Art Bell:  
 Okay.
 
-[02:01:44] Caller 9:  
+[02:01:44] Caller 8:  
 I've been listening to your show, and I just caught in on the latter part of your show this evening.
 
 One of the things I had in question when we were talking about reptilian is I have a large amount of paperwork and work that's been gathered for the past ten years from a friend of mine who believes she's an alien or a part alien, and she's given me her work, and it has hundreds of drawings and cryptic writing, and I'd like to know whom I can get in touch with to show this work to.
@@ -1455,13 +1455,13 @@ One of the things I had in question when we were talking about reptilian is I ha
 [02:02:18] Art Bell:  
 Well, cryptic writings, aliens. Does it seem to relate to some sort of reptilian connection?
 
-[02:02:26] Caller 9:  
+[02:02:26] Caller 8:  
 To some degree, in some parts of her notes, it does.
 
 [02:02:29] Art Bell:  
 It does.
 
-[02:02:30] Caller 9:  
+[02:02:30] Caller 8:  
 I've went and bought a particular book on cryptic writing from past centuries, trying to decipher some of the information.
 
 [02:02:39] Art Bell:  
