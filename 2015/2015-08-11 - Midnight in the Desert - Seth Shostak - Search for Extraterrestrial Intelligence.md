@@ -1888,7 +1888,7 @@ Well, I listen. I welcome their interest. I really do. I think it's important th
 Include your cell number.
 
 [02:15:01] Seth Shostak:  
-Yeah, that's right. I'm gonna what I'm gonna have to drop my cell off at a six floor, whatever. Yeah, the email address is simple. It's `seth@seti.org`. That's it. That's all there is to it. And I'll try and answer as many as I can. But hey, look, you know we're interested in science. We're interested in hearing from you, and you know.
+Yeah, that's right. I'm gonna what I'm gonna have to drop my cell off at a sixth floor, whatever. Yeah, the email address is simple. It's `seth@seti.org`. That's it. That's all there is to it. And I'll try and answer as many as I can. But hey, look, you know we're interested in science. We're interested in hearing from you, and you know.
 
 [02:15:24] Art Bell:  
 Well, my friend, as always, you know, having you on the air is just such a pleasure. I really enjoy it. I know I have a lot of fun with you, and you're welcome to have fun back, and we'll have you back again if you're willing.
