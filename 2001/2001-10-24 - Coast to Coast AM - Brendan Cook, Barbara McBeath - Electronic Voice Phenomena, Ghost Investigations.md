@@ -1028,7 +1028,7 @@ Well, you're going for a ride this next hour. Thank you very much, hon. Here she
 That's this one. You know my network up in Oregon. Just as we do here in this house, take in cats. Recently, one of the radio station network cats was smushed by a car. Very sad. But something strange happened the other day. A golden colored cat came in through the old cat door, and that seems to happen with animals. I don't know if you're an animal person, you know what I mean. You lose an animal, and then another one comes in. And this cat, they've decided to call Nightshift. So I thought this would be a good song to say welcome to the network, Nightshift. I understand she's really something. They've got a new cat, and we've got a show coming up all about the other side. Brendan Cook and Barbara McBeath, and I'll tell you, you've never heard anything like this in your life. The following hours are going to either encourage you about the other side, or scare the hell out of you about the other side. It tends to do the latter to me because I kind of figured when you go to the other side, you ascend to some nice, lovely place. Probably not 70 virgins, but you know, it's nice, right? As you listen to some of the voices that have been recorded on tape, this electronic voice phenomena, you will begin to debate with yourself what the nature of the other side really is, and how anxious, therefore you are to get to it. At any rate, it will, I promise you, cause you to think. So stand by for that electronic voice phenomena, voices from the other side. You can hear coming up.
 
 [00:48:31] Art Bell:  
-Now, GIS, the Ghost Investigators Society, GIS was started by Jenny Nielsen, Roger, and Barbara McBeath and Brendan Cook. Brendan is the webmaster of the GIS website. `www.ghostpix.com`. He's been conducting ghost research and ghost investigations in the field for the last three years. Brendan was very skeptical about electronic voice phenomena until he first recorded it for himself. As about three and a half years ago, his desire to learn how EVP happens has been the driving force in his continuation of conducting ghost research and investigations. His goal is to help explain the phenomena of EVP. Since Barbara was a small child and able to read, she has researched and read everything she could get her hands on concerning true ghost experiences from true ghost stories of experiencers, as we get here on the air, two case files from ghost researchers in the field, plus her own interviews with those who have experienced ghost phenomena. Although she grew up with grandparents who had practiced spiritualism, and she indulged in it herself, at least until she reached young adulthood, her views have changed over the years toward the entities that she used to deal with in her seances and the ghosts that linger in our realm. She was raised not to fear the entities who were in her house as a child, and does not fear the ghosts who remain among us. She has been researching and investigating for over 30 years. Well, welcome back to the program, you two.
+Now, GIS, the Ghost Investigators Society, GIS was started by Jenny Nielsen, Roger and Barbara McBeath, and Brendan Cook. Brendan is the webmaster of the GIS website. `www.ghostpix.com`. He's been conducting ghost research and ghost investigations in the field for the last three years. Brendan was very skeptical about electronic voice phenomena until he first recorded it for himself. That was about three and a half years ago. His desire to learn how EVP happens has been the driving force in his continuation of conducting ghost research and investigations. His goal is to help explain the phenomena of EVP. Since Barbara was a small child and able to read, she has researched and read everything she could get her hands on concerning true ghost experiences from true ghost stories of experiencers, as we get here on the air, to case files from ghost researchers in the field, plus her own interviews with those who have experienced ghost phenomena. Although she grew up with grandparents who had practiced spiritualism, and she indulged in it herself, at least until she reached young adulthood, her views have changed over the years toward the entities that she used to deal with in her seances and the ghosts that linger in our realm. She was raised not to fear the entities who were in her house as a child, and does not fear the ghosts who remain among us. She has been researching and investigating for over 30 years. Well, welcome back to the program, you two.
 
 [00:50:15] Barbara McBeath:  
 Thank you. It's nice to be back. Thank you, Art.
@@ -1037,10 +1037,10 @@ Thank you. It's nice to be back. Thank you, Art.
 And Barbara, your last name, I do pronounce Macbeth. Is that correct?
 
 [00:50:22] Barbara McBeath:  
-No. No, see
+No.
 
 [00:50:24] Art Bell:  
-Every. I don't know every time.
+No, see? Every- I don't know every time.
 
 [00:50:25] Barbara McBeath:  
 Do you have a hard time with that name?
@@ -1058,13 +1058,13 @@ All right. Well, you know, I think the first, most important thing to do before 
 Exactly, EVP. It's a fairly simple process to record. However, there's a lot of different theories on how it ends up on tape. You basically just get a micro cassette recorder, a regular tape recorder, anything that uses the electromagnetic field to record, and we use an external microphone, of course, just to cut out motor noise. You always use a blank tape, and other than that, you just go to known haunted locations.
 
 [00:51:39] Art Bell:  
-Yeah, I think the blank tape part is the most important because it's so easy to say, "Ah, come on." It was recorded on before it wasn't properly erased.
+Yeah, I think the blank tape part is the most important because it's so easy to say, "Ah, come on. It was recorded on before. It wasn't properly erased."
 
 [00:51:48] Brendan Cook:  
 Yeah, the blank tape part is definitely the most important part about doing this.
 
 [00:51:52] Art Bell:  
-So there would normally be nothing other than a soft hiss on a unrecorded tape. It would be brand new. It has never been impressed magnetically. There is no way in the world these voices could be showing up other than
+So there would normally be nothing other than a soft hiss on an unrecorded tape. It would be brand new. It has never been impressed magnetically. There is no way in the world these voices could be showing up other than
 
 [00:52:09] Brendan Cook:  
 Other than any some kind of a anomalous phenomenon.
@@ -1079,7 +1079,7 @@ Well, if you're talking about personally discovered it, it was probably three th
 Well, I'll tell you what. Let me draw it away from the personal. How old is EVP itself? When was it discovered?
 
 [00:52:33] Brendan Cook:  
-EVP has been around for a long, long time. People just now are thinking it's a new phenomenon. However, it's been around easily the '20s, and the majority of the research has been done around the '50s.
+EVP has been around for a long, long time. People just now are thinking it's a new phenomenon. However, it's been around since easily the '20s, and the majority of the research has been done around the '50s.
 
 [00:52:49] Art Bell:  
 Okay, so a long time. Can you name any of the real pioneers in the field?
@@ -1088,7 +1088,7 @@ Okay, so a long time. Can you name any of the real pioneers in the field?
 There's Raudive, Hans Jürgenson, even Thomas Edison had been working on something, although it never got finished.
 
 [00:53:06] Art Bell:  
-Thomas Edison.
+Thomas Edison?
 
 [00:53:07] Brendan Cook:  
 Yes.
