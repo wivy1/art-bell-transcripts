@@ -1590,37 +1590,37 @@ Well, but you can't really damage it because there is, as you know, this big iro
 Yes.
 
 [03:04:33] Richard C. Hoagland:  
-And they had planned this thing. It was, I think, was aluminum superstructure, and it was covered with gold foil, and it was going to be lowered by a helicopter with some lasers for positioning, and guys up there would carefully, you know, set it down. So, I mean, it's not. No, no, that was not the reason. The real reason is somehow lost in the in the labyrinth of this secret stuff that's going on beneath the surface. We're not supposed to know about. Well, Gordon
+And they had planned this thing. It was, I think, was aluminum superstructure, and it was covered with gold foil, and it was going to be lowered by a helicopter with some lasers for positioning, and guys up there would carefully, you know, set it down. So, I mean, it's not. No, no, that was not the reason. The real reason is somehow lost in the in the labyrinth of this secret stuff that's going on beneath the surface. We're not supposed to know about.
 
 [03:04:57] Art Bell:  
-Michael Scallion. Gordon Michael Scallion spent a good part of three hours telling us about what's below, and and there is a lot below, and it's about to be discovered, and or already has been.
+Well, Gordon Michael Scallion. Gordon Michael Scallion spent a good part of three hours telling us about what's below, and and there is a lot below, and it's about to be discovered, and or already has been.
 
 [03:05:08] Richard C. Hoagland:  
-Well, you know, it's so extraordinary, and of course, I did listen, and amongst you know, doing a bunch of other stuff here tonight to to Gordon, the the station we normally get that comes from Tennessee TRN through satellite
+Well, you know, it's so extraordinary, and of course, I did listen, and amongst, you know, doing a bunch of other stuff here tonight to to Gordon. The the station we normally get that comes from Tennessee, TRN through satellite
 
 [03:05:19] Art Bell:  
-Oh yes
+Oh, yes.
 
 [03:05:19] Richard C. Hoagland:  
-Did not carry you in the first three hours right
+Did not carry you in the first three hours.
 
 [03:05:22] Art Bell:  
-Well
+Right, well.
 
 [03:05:22] Richard C. Hoagland:  
-So I had to pick you up with you know the old fashioned AM radio on KOB here in Albuquerque it
+So I had to pick you up with, you know, the old-fashioned AM radio on KOB here in Albuquerque. It
 
 [03:05:28] Art Bell:  
-It works
+It works.
 
 [03:05:29] Richard C. Hoagland:  
-There's a big mountain between me and KOB and I have been replacing all our lamps with fluorescents you know just to save energy
+There's a big mountain between me and KOB, and I have been replacing all our lamps with fluorescents, you know, just to save energy.
 
 [03:05:37] Art Bell:  
-So you have noise
+So you have noise.
 
 [03:05:38] Richard C. Hoagland:  
-Well unless I position the radio just right stand on one foot and kind of point my head towards the anyway I was able to hear and it was extraordinary what Scallion was saying which comes as you know from his visions and his sources and what we have figured out from the science and the due diligence and the elbow grease, and there's an extraordinary overlay art. I was absolutely fascinated, and in the coming weeks and months, as we do these things, as we get ready and post things on the web, people will be able to see a remarkable correlation between some of the things the Scallion was saying tonight and some of the real history that we are unearthing as part of the Enterprise Science Do It By The Numbers research.
+Well, unless I position the radio just right, stand on one foot and kind of point my head towards the south. Anyway, I was able to hear, and it was extraordinary what Scallion was saying, which comes, as you know, from his visions and his sources and what we have figured out from the science and the due diligence and the elbow grease, and there's an extraordinary overlay, Art. I was absolutely fascinated, and in the coming weeks and months, as we do these things, as we get ready and post things on the web, people will be able to see a remarkable correlation between some of the things the Scallion was saying tonight and some of the real history that we are unearthing as part of the Enterprise Science Do It By The Numbers research.
 
 [03:06:25] Art Bell:  
 All right, listen, Richard. Wonderful having you here. The new millennium is about to crash upon your head. There. Would you like to make a prediction for the year 2000? A prediction? Yeah, sure.
@@ -2529,22 +2529,28 @@ Would suppose. All right. Well, listen. Thank you, and happy New Year to you.
 Happy New Year. Take care. I'm trying to hold that line open for anywhere in Europe, Asia, Africa. Wouldn't it be fun to hear from Africa? I wonder if they could get through. Somebody in Africa, give it a try. Now the number is. You call the AT and T. You get the AT T operator. It's a free call, no matter where you are in the world. It's 800-893-0903. 800-893-0903. West of the Rockies, you're on the air.
 
 [03:54:17] Caller 19 (Lance):  
-Hi, Art. This is Lance from
+Hi, Art. This is Lance from Salmon Falls, Oregon.
+
+[03:54:22] Art Bell:  
+Hi, Lance.
+
+[03:54:23] Caller 19 (Lance):  
+Hi. How are you?
 
 [03:54:24] Art Bell:  
-Salmon Falls, Oregon. Hi, Lance. Hi. How are you? awaiting in about ten and a half minutes the new year,
+Awaiting in about ten and a half minutes the new year, as you are.
 
 [03:54:30] Caller 19 (Lance):  
-As you are. Ten and a half minutes. Okay, I got a prediction for the next millennium.
+Ten and a half minutes. Okay, I got a prediction for the next millennium.
 
 [03:54:34] Art Bell:  
 Okay.
 
 [03:54:35] Caller 19 (Lance):  
-I predict that we're going to see
+I predict that we're going to see a
 
 [03:54:40] Art Bell:  
-A. Okay, you've got to turn your radio off, or you're
+Okay, you've got to turn your radio off, or you're
 
 [03:54:43] Caller 19 (Lance):  
 Going to go off the California, California,
@@ -2553,28 +2559,22 @@ Going to go off the California, California,
 All of California.
 
 [03:54:53] Caller 19 (Lance):  
-Yes, from the
+Yes, from the south to the north, all the way up to Oregon.
 
 [03:54:58] Art Bell:  
-South to the north, all the way up to Oregon. Okay, south to north, got it.
+Okay, south to north, got it.
 
 [03:55:02] Caller 19 (Lance):  
-Okay, I want to wish you and your wife a happy
-
-[03:55:07] Art Bell:  
-New Year and good luck
-
-[03:55:07] Caller 19 (Lance):  
-With
-
-[03:55:11] Gordon-Michael Scallion:  
-Everything else.
+Okay, I want to wish you and your wife a happy New Year and good luck with everything else.
 
 [03:55:12] Art Bell:  
-Just good luck to us all. Okay, all right. See you later. Good luck to us all. About nine and one half minutes. It's really racing toward me right now. Well, you know, I can say no matter whatever else happens, I made it to the year two thousand. I bet there's a lot of people out there saying that. You've got to think about it. You've got to sit back and relax a little bit and think about it. That there are not many human beings who get
+Just good luck to us all.
 
-[03:55:44] Art Bell:  
-To experience the thousand-year change. I mean, there just aren't. You are a very privileged group. We are all a very privileged group to greet the year 2000. To see it come and go, it's an eventful thing for humanity for all of us. West of the Rockies, you're on the air. Hi. Hi. Hello. Who am I calling? Well, now with regard to who you're calling, you would know more about that than I would.
+[03:55:13] Caller 19 (Lance):  
+Okay, all right.
+
+[03:55:14] Art Bell:  
+See you later. Good luck to us all. About nine and one half minutes. It's really racing toward me right now. Well, you know, I can say no matter whatever else happens, I made it to the year two thousand. I bet there's a lot of people out there saying that. You've got to think about it. You've got to sit back and relax a little bit and think about it. That there are not many human beings who get to experience the thousand-year change. I mean, there just aren't. You are a very privileged group. We are all a very privileged group to greet the year 2000. To see it come and go, it's an eventful thing for humanity for all of us. West of the Rockies, you're on the air. Hi. Hi. Hello. Who am I calling? Well, now with regard to who you're calling, you would know more about that than I would.
 
 [03:56:14] Art Bell:  
 I just I was dialing
@@ -2601,79 +2601,85 @@ No
 Thanks.
 
 [03:56:50] Art Bell:  
-You did order one anchovies, right? no, no anchovies. I can't stand anchovies. No. No. All right. Well, all right. You sure you're canceling this order then? No, no, no pizza. All right. Well, all right. Fine. On the international line, you're on the air. Hello. Yeah,
+You did order one anchovies, right? no, no anchovies. I can't stand anchovies. No. No. All right. Well, all right. You sure you're canceling this order then? No, no, no pizza. All right. Well, all right. Fine. On the international line, you're on the air.
 
 [03:57:09] Caller 20 (Dave):  
-This is Dave from London, Ontario,
+Hello. Yeah, this is Dave from London, Ontario, calling.
 
 [03:57:12] Art Bell:  
-Calling. Dave, we're trying to hold this line
+Dave, we're trying to hold this line for you.
 
-[03:57:14] Unknown Speaker 29:  
-For you. Yeah, I just wanted to tell you about an Y2K glitch. Oh,
+[03:57:14] Caller 20 (Dave):  
+Yeah, I just wanted to tell you about an Y2K glitch.
 
 [03:57:20] Art Bell:  
-Really?
+Oh, really?
 
-[03:57:21] Unknown Speaker 29:  
+[03:57:21] Caller 20 (Dave):  
 Woodstock, Ontario.
 
 [03:57:23] Art Bell:  
 Woodstock, Ontario.
 
-[03:57:23] Unknown Speaker 29:  
-I'm in London, Ontario. My cousin just called me a while a while ago. Said the power was all out in Woodstock. It's about a fifty, sixty thousand. Oh no kidding! Population city
+[03:57:23] Caller 20 (Dave):  
+I'm in London, Ontario. My cousin just called me a while a while ago. Said the power was all out in Woodstock. It's about a fifty, sixty thousand. Oh no kidding! Population city.
 
 [03:57:37] Art Bell:  
 Really?
 
-[03:57:38] Unknown Speaker 29:  
-Yeah. So that's that's quite interesting. How?
+[03:57:38] Caller 20 (Dave):  
+Yeah. So that's, that's quite interesting.
 
 [03:57:42] Art Bell:  
-When did it go out? Did
+How? When did it go out, did he say?
 
-[03:57:45] Unknown Speaker 29:  
-He say? well I just talked to him and he said it was out for about it's been out for about two and a half hours it's 2:52 time in London Ontario Canada
+[03:57:45] Caller 20 (Dave):  
+Well, I just talked to him, and he said it was out for about, it's been out for about two and a half hours. It's 2:52 time in London, Ontario, Canada here.
 
 [03:57:56] Art Bell:  
-Here oh my so in other words
+Oh, my. So, in other words,
 
-[03:58:00] Unknown Speaker 29:  
-Just after just after midnight
+[03:58:00] Caller 20 (Dave):  
+Just after, just after midnight.
 
 [03:58:04] Art Bell:  
-Sometime have the local authorities said it is not
+Sometime. Have the local authorities said it is not
 
-[03:58:07] Art Bell:  
-I I haven't heard I'm
+[03:58:07] Caller 20 (Dave):  
+I, I haven't heard. I'm, I'm just checking on the the local news here, see if I can see anything.
 
-[03:58:09] Art Bell:  
-I'm just checking on
+[03:58:14] Art Bell:  
+We'll see if they say it is not Y2K related.
 
-[03:58:11] Art Bell:  
-The the local news
+[03:58:18] Caller 20 (Dave):  
+Yeah.
 
-[03:58:12] Art Bell:  
-Here see if I can see anything we'll see if they say it is not Y2K related yeah that seems to be the the general comment tonight on most of the outages so far okay all right thank you very much for the call well that would be a Woodstock Ontario oh, we just had a pretty good glitch here too. That's interesting. Well, it may be that the the grid is doing a little adjusting and so forth. Wall card line, you are on the air.
+[03:58:19] Art Bell:  
+That seems to be the the general comment tonight on most of the outages so far.
+
+[03:58:23] Caller 20 (Dave):  
+Okay.
+
+[03:58:24] Art Bell:  
+All right. Thank you very much for the call. Well, that would be a Woodstock, Ontario. Oh, we just had a pretty good glitch here too. That's interesting. Well, it may be that the the grid is doing a little adjusting and so forth. Wildcard line, you are on the air.
 
 [03:58:46] Caller 21 (Todd):  
-Hello. Hello. How
+Hello.
 
 [03:58:48] Art Bell:  
-Are you doing?
+Hello. How are you doing?
 
 [03:58:48] Caller 21 (Todd):  
-I'm doing okay. Hey. Hey
+I'm doing okay. Hey. Hey.
 
 [03:58:52] Art Bell:  
 What?
 
 [03:58:52] Caller 21 (Todd):  
-I got a prediction for
+I got a prediction for you.
 
 [03:58:54] Art Bell:  
-You. You do. Where are you?
+You do. Where are you?
 
 [03:58:55] Caller 21 (Todd):  
 I'm going across Illinois. I'm a truck driver.
@@ -2682,25 +2688,22 @@ I'm going across Illinois. I'm a truck driver.
 My name's Todd.
 
 [03:58:59] Art Bell:  
-Okay. And what do you predict for the year 2000? Okay,
+Okay. And what do you predict for the year 2000?
 
 [03:59:02] Caller 21 (Todd):  
-I predict all the truck drivers are finally going to get together and go on strike.
+Okay, I predict all the truck drivers are finally going to get together and go on strike.
 
 [03:59:08] Art Bell:  
 Ooh, you really think so?
 
-[03:59:09] Art Bell:  
-Yeah,
-
 [03:59:09] Caller 21 (Todd):  
-I think so. I think it's about time they start standing up for themselves again.
+Yeah, I think so. I think it's about time they start standing up for themselves again.
 
 [03:59:15] Art Bell:  
-All right. Well. Are Are you trying to organize that by saying this, or are you actually just predicting it? Ah, I don't know.
+All right. Well. Are Are you trying to organize that by saying this, or are you actually just predicting it?
 
 [03:59:25] Caller 21 (Todd):  
-Probably kind of both.
+Ah, I don't know. Probably kind of both.
 
 [03:59:28] Art Bell:  
 What is it that the truck drivers want?
@@ -2709,13 +2712,31 @@ What is it that the truck drivers want?
 Ah, I don't know. Quite a bit. I don't know. It's kind of seems like they're just kind of everybody is starting to go against us a little bit, and.
 
 [03:59:42] Art Bell:  
-Oh, no, no. We we we love truck drivers. I live I live out here in the middle of the desert. If it wasn't for truck drivers, I wouldn't have a damn thing out here. Even toilet paper. We need you. Yes. Well,
+Oh, no, no. We we we love truck drivers. I live I live out here in the middle of the desert. If it wasn't for truck drivers, I wouldn't have a damn thing out here. Even toilet paper. We need you. Yes.
 
 [03:59:54] Caller 21 (Todd):  
-I mean, there's, you know, just like there's a few bad truck drivers.
+Well, I mean, there's, you know, just like there's a few bad truck drivers.
 
 [04:00:03] Art Bell:  
-Bad truck drivers are the truck drivers that, when there's only two lanes, there's two trucks and they they go side by side. Those are bad truck drivers. With about a million cars behind them, and I know that they're talking on the CB, going. You've never done that, have you? Ah. Yeah. I can't really tell you if I have or not. Yeah. Right. All right. Well. Good luck with your strike. All right. Thank you very much for the call. Sure. Yeah. Take care. You ever run into that on the road? East of the Rockies, you're on the air.
+Bad truck drivers are the truck drivers that, when there's only two lanes, there's two trucks and they they go side by side. Those are bad truck drivers. With about a million cars behind them, and I know that they're talking on the CB, going. You've never done that, have you?
+
+[04:00:23] Caller 21 (Todd):  
+Ah. Yeah. I can't really tell you if I have or not.
+
+[04:00:25] Art Bell:  
+Yeah. Right.
+
+[04:00:27] Caller 21 (Todd):  
+All right.
+
+[04:00:27] Art Bell:  
+Well. Good luck with your strike. All right. Thank you very much for the call.
+
+[04:00:33] Caller 21 (Todd):  
+Sure. Yeah.
+
+[04:00:34] Art Bell:  
+Take care. You ever run into that on the road? East of the Rockies, you're on the air.
 
 [04:00:41] Caller 22:  
 Hello, Art.
