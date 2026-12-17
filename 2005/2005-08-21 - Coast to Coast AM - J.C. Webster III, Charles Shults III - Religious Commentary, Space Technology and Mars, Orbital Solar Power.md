@@ -2054,10 +2054,10 @@ And that's yeah, that's true. That's a very good possibility. That now that we k
 Well, we don't. I mean, we've got SETI and some of the SETI officials will frankly tell you, if in another, you know, at least 50 years, and I think it could be sooner than that, they don't find something, then you know, there's a legitimate question there about whether there is something.
 
 [01:26:27] Charles Shults III:  
-Well, you know, that's another interesting point too. Notice that as we have moved from analog to digital technology, what we transmit by radio has changed very dramatically. In many cases, if you pick up a radio signal and it could be voice or data or anything, you can't decode it without a certain specific key
+Well, you know, that's another interesting point too. Notice that as we have moved from analog to digital technology, what we transmit by radio has changed very dramatically. In many cases, if you pick up a radio signal and it could be voice or data or anything, you can't decode it without a certain specific key or a frame.
 
 [01:26:47] Art Bell:  
-Or a frame. That's right. Yes.
+That's right. Yes.
 
 [01:26:49] Charles Shults III:  
 Now, it has been suggested that up to one quarter of the radio noise we receive from the sky could, in fact, be mixed digital signals from all over, and we, without the key, would be unable to decode it.
