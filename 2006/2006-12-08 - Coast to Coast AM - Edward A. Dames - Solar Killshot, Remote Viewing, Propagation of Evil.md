@@ -592,7 +592,7 @@ Actually, I had several Hopi on. Yes.
 [01:18:44] Caller 7 (Bruce):  
 Yeah, I was just convinced that that one you had on was the word of God,
 
-[01:18:53] Unknown Speaker 1:  
+[01:18:53] Caller 7 (Bruce):  
 Right?
 
 [01:18:56] Art Bell:  
