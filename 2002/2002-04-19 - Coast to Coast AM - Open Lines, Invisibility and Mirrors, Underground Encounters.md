@@ -46,7 +46,7 @@ Yeah. If you will, so I just, you know, just happened to look down at my face an
 What? You mean you had you saw yourself? Do you think it was like from a few seconds before, or in in some pose that you had never been in at all? I mean, you saw yourself not looking at yourself. holy moly! Was it a previous image or or what?
 
 [00:22:36] Caller 1 (Sandy):  
-I would know. That's what I'm. You know, that's what I was asking my friend. I was like, " Well, wow." You know, I was telling him. I said, " Man, was that a you know been?"
+I would know. That's what I'm. You know, that's what I was asking my friend. I was like, "Well, wow." You know, I was telling him. I said, "Man, was that a you know been?"
 
 [00:22:47] Art Bell:  
 Okay, the first thing anybody would do is move. So, right. And I take it you moved, and the image in the mirror did not.
@@ -349,7 +349,7 @@ Yes.
 After the fact of that, like years after that, I've been trying that in the mirror. Except with she said there was like a light to her side. I just focus at my face at a certain way, and I do that same thing she's talking about. Except it's not like a crystal clear picture. It's more like some weird energy being staring at me. Sometimes it's an old man. It's like bright yellow, dark. You know, it's like an energy being. I don't know what it is.
 
 [00:36:39] Art Bell:  
-Okay, I appreciate the story. Thank you. All right. Well, now, oh my. So, other than the pot part, you know, which is going to disqualify that story for a lot of people I know, and I appreciate his truthfulness. I don't think pot generally puts on shows for you in mirrors, but you never know; people's metabolism is different, so a lot of people are going to scratch that one off, toss it straight into at least the gray box, and say, " No, because of the pot." Nevertheless, very, very, very, very interesting. Wildcard line, you're on the air. Good morning.
+Okay, I appreciate the story. Thank you. All right. Well, now, oh my. So, other than the pot part, you know, which is going to disqualify that story for a lot of people I know, and I appreciate his truthfulness. I don't think pot generally puts on shows for you in mirrors, but you never know; people's metabolism is different, so a lot of people are going to scratch that one off, toss it straight into at least the gray box, and say, "No, because of the pot." Nevertheless, very, very, very, very interesting. Wildcard line, you're on the air. Good morning.
 
 [00:37:14] Caller 6 (Roger):  
 Yes, Howard.
@@ -511,7 +511,7 @@ I've been able to do it more than one time. And apparently, I can do that when s
 Yeah, well,
 
 [00:44:55] Caller 7 (Mary):  
-And if I see the cop, I'll say, " Oh, I hope he don't see us." And
+And if I see the cop, I'll say, "Oh, I hope he don't see us." And
 
 [00:44:59] Art Bell:  
 And and it works.
@@ -679,7 +679,7 @@ Yeah.
 Better way to put it: you were in an state, and the second you snapped out of that altered state, boom, it was gone.
 
 [00:51:04] Caller 8 (Kelly):  
-Yes, and so I tried to concentrate again. I started making myself relax again, and as soon as I did this, as soon as I started to see a picture again, it's like something inside of me-not really a clear voice, but just something in my head-and it said to me, " Do you really want to be shown this?" And.
+Yes, and so I tried to concentrate again. I started making myself relax again, and as soon as I did this, as soon as I started to see a picture again, it's like something inside of me-not really a clear voice, but just something in my head-and it said to me, "Do you really want to be shown this?" And.
 
 [00:51:21] Art Bell:  
 Ah, listen, dear.
@@ -772,7 +772,7 @@ Absolutely fascinating stuff. We're talking about spontaneous. Actually, no, we'
 All right.
 
 [01:06:12] Art Bell:  
-Once again, back to our caller, and caller, you said that you said that a voice then said to you, " Do you want essentially? Do you want to proceed? Is that correct?"
+Once again, back to our caller, and caller, you said that you said that a voice then said to you, "Do you want essentially? Do you want to proceed? Is that correct?"
 
 [01:06:26] Caller 8 (Kelly):  
 Yes. Well, first, I'd like to clarify. I've never done drugs, and I don't drink alcohol.
@@ -781,7 +781,7 @@ Yes. Well, first, I'd like to clarify. I've never done drugs, and I don't drink 
 Ah, thank you.
 
 [01:06:30] Caller 8 (Kelly):  
-Okay. Well, actually, it was more like my subconscious kind of, you know, it wasn't actually a voice, like an audible voice. Just something inside of me said, " Are you sure you want to see this?"
+Okay. Well, actually, it was more like my subconscious kind of, you know, it wasn't actually a voice, like an audible voice. Just something inside of me said, "Are you sure you want to see this?"
 
 [01:06:41] Unknown Speaker 5:  
 Huh.
@@ -1021,7 +1021,7 @@ From which locusts with scorpion-type stingers on them come out, and their job i
 Be to attack people for five months. That's
 
 [01:14:46] Caller 10:  
-What it says. They're not going to attack the trees and the plants like they would normally do, but they're going to go after people for five months. One, these are creatures coming out of the earth. Now, people might say, " Well, this is all figurative language."
+What it says. They're not going to attack the trees and the plants like they would normally do, but they're going to go after people for five months. One, these are creatures coming out of the earth. Now, people might say, "Well, this is all figurative language."
 
 [01:14:59] Art Bell:  
 Let me ask you a question.
@@ -1362,13 +1362,13 @@ And we kept talking. I didn't pay too much attention to what the picture was tur
 Yes,
 
 [01:36:19] Caller 19:  
-And everyone was going, " Oh my God! I can't believe this! I can't believe this!" And they kept saying my name, so I turned around and I said, " What's going on?" And Sorolta, who was who was a friend of mine, who was the hostess of the party, and I was standing talking to her brother, said, " You're not in the picture. You disappeared." I said, " Come on!" And I thought they were joking.
+And everyone was going, "Oh my God! I can't believe this! I can't believe this!" And they kept saying my name, so I turned around and I said, "What's going on?" And Sorolta, who was who was a friend of mine, who was the hostess of the party, and I was standing talking to her brother, said, "You're not in the picture. You disappeared." I said, "Come on!" And I thought they were joking.
 
 [01:36:43] Art Bell:  
 Yes.
 
 [01:36:43] Caller 19:  
-And they said, " No," and they were all dead serious. Their mouths were hanging open, and I went over and looked, and I said, " Oh my God, I wasn't there." You could see the wall behind me.
+And they said, "No," and they were all dead serious. Their mouths were hanging open, and I went over and looked, and I said, "Oh my God, I wasn't there." You could see the wall behind me.
 
 [01:36:55] Art Bell:  
 Did anybody, most specifically the person having the conversation with you, notice that anything at the time when the picture was snapped?
@@ -1437,7 +1437,7 @@ My phone was missing, and my alarm clock was missing, and I was so scared.
 In other words, in other words, all the things, all the modern things were gone,
 
 [01:40:34] Caller 20 (Lisa):  
-And she had slipped back into time, and she didn't know how to get out of that that little loop she was in, and so she she just got back under the covers and cried herself back to sleep, and and then she woke up a couple of times, still heard it, and then the third time she woke up, the noises were the ambient noise was different, and so she right away reached up and the phone was there, and she grabbed it and she called me. Now this happened one other time with her. Oh, that's incredible! And so I said, " You've got to get out of the old house. You're slipping back into that timeline, and you mustn't do that. You've got to get into a new house where there are there's nothing there, no doors to open." And she knew about the doors and that because we had talked about there's an elderly Indian friend of ours, relative that is keeper of some doors up here in this area, and has had to shut a few because every once in a while some people fooling around with mirrors and stuff they open a door, and then these other dimensional things can come out and they they mess with the other elementals that are supposed to be where they are like the little people and that so he has to get them back and shut the door so she knew about stuff like that and she did move and didn't have the problem again and and so
+And she had slipped back into time, and she didn't know how to get out of that that little loop she was in, and so she she just got back under the covers and cried herself back to sleep, and and then she woke up a couple of times, still heard it, and then the third time she woke up, the noises were the ambient noise was different, and so she right away reached up and the phone was there, and she grabbed it and she called me. Now this happened one other time with her. Oh, that's incredible! And so I said, "You've got to get out of the old house. You're slipping back into that timeline, and you mustn't do that. You've got to get into a new house where there are there's nothing there, no doors to open." And she knew about the doors and that because we had talked about there's an elderly Indian friend of ours, relative that is keeper of some doors up here in this area, and has had to shut a few because every once in a while some people fooling around with mirrors and stuff they open a door, and then these other dimensional things can come out and they they mess with the other elementals that are supposed to be where they are like the little people and that so he has to get them back and shut the door so she knew about stuff like that and she did move and didn't have the problem again and and so
 
 [01:41:51] Art Bell:  
 So I suppose somebody of that level a medicine man probably has a lot of disdain for people who toy around with this kind of thing
@@ -1602,7 +1602,7 @@ Well, they put me under hypnosis to find out if this actually happens. To see, y
 Fair enough. Yeah, sure.
 
 [01:46:57] Caller 21:  
-And they, it sure enough, they said, " Well, you believe it's happening."
+And they, it sure enough, they said, "Well, you believe it's happening."
 
 [01:47:03] Art Bell:  
 I'm like, okay. I mean, that's actually what they came back with. That yes, yeah, you do believe.
@@ -1817,7 +1817,7 @@ I'll follow, I'll follow, I'll follow him. Call Art Bell in the Kingdom of Nye f
 Mirrors and invisibility-that seems to be where we're going this night. And to continue with what this investigator Donna Higbee has said, she says in our culture we have sayings like she looked right through me. acted like I wasn't there, and so forth. There are several reasons why someone might use that kind of phraseology. There's been the supposition that minorities, and to some extent women, are somehow less in our society. Thankfully, this attitude has been undergoing a change in recent years. But a person falls into that category that society has traditionally considered less and important might take on the stereotype role and believe this to be true to the extent he or she feels so unimportant that to him they don't even notice he or she feels invisible. Another reason could be the mental health of the person involved. Severely depressed people can experience what is termed nihilism, or the feeling of such uselessness and worthlessness that they feel invisible to people about them. A person with extremely low self-esteem, I feel he or she is unworthy of being noticed. Therefore, feels invisible. In these cases, the feeling of invisibility is a subjective one, on the part of the experiencer, not necessarily based in fact. And I think we have all had the experience of a person simply not paying attention to us, not seeing us, or what we're doing. But if we were to go up to them, stand directly in front of them, and speak to them, their attention would be drawn to us, and we'd interact. The phenomena of human spontaneous, involuntary invisibility is quite different. My research has shown the people to be well-adjusted, well-educated, and taken totally by surprise at the occurrence of invisibility. often it takes several such occurrences before they realize they're truly invisible during certain times to other people. They attempt to interact with those around them, simply can't be seen nor heard. This produces frustration and, in many cases, a sense of fear at something which they don't understand. There's big difference between a person purposely not interacting with you because some cultural or personal reason, versus a person not interacting with you because he can neither see nor hear you. Well, here's something new under the sun. I guess ask yourself this: Would you like the best night's sleep you've ever had in your whole life? When you think back, there are times when you have simply had a stupendous night's sleep, and you wake up in the morning and you know it, and you know you've just had a really good, and you're going to have a good day, right? How would you like to have that experience every night of your life? Well, then select comfort. I say the select comfort number bed, folks. Here's what it is: it's got air chambers inside, electronic controls on each side of the bed for you and your partner, and you can adjust this bed until it perfectly conforms to your body, until it gives you the exact firmness that you want, and then an electronic number is assigned to that very special setting, and you and your partner can have it your own way on each side of the bed. Want a brochure? Want a free video on all of this? I mean, you you need make no decision. Right now, you just send away and it'll come free. Just say you're listening to Art Bell and you'd like to get the free information on the Sleep Number bed. It's one eight hundred nine eight five seven one hundred. That's 1-800-985-7100. Tell them you would like to sleep like Art Bell. Select comfort. Well, all right, back we go, and you are back on the air once again.
 
 [02:07:18] Caller 22 (Trace):  
-All right. Hi. Hi. Well, as I said, I was looking in the mirror and I heard this voice because I was really frightened. But it wasn't like a preteen voice. was like this adult voice, saying, " I'm not ready for this yet."
+All right. Hi. Hi. Well, as I said, I was looking in the mirror and I heard this voice because I was really frightened. But it wasn't like a preteen voice. was like this adult voice, saying, "I'm not ready for this yet."
 
 [02:07:36] Art Bell:  
 Really?
@@ -1826,13 +1826,13 @@ Really?
 Yeah.
 
 [02:07:38] Art Bell:  
-In one other case, a young gal earlier said the voice that appeared to her or that she heard in her head was, " Are you sure you want to proceed?" or something like that.
+In one other case, a young gal earlier said the voice that appeared to her or that she heard in her head was, "Are you sure you want to proceed?" or something like that.
 
 [02:07:50] Caller 22 (Trace):  
 Ah.
 
 [02:07:51] Art Bell:  
-And you-you heard, " You're not ready."
+And you-you heard, "You're not ready."
 
 [02:07:53] Caller 22 (Trace):  
 You know, it was in the first person. I'm not ready for this yet, and it was just that tone from an adult part of my spirit, I guess.
@@ -1865,7 +1865,7 @@ I felt like my energy was being pulled into the
 Mirror. Your energy was being pulled into the mirror.
 
 [02:08:30] Caller 22 (Trace):  
-Yes, it's a it was it's a very strange sensation. That's the only way I can really express it. And I thought, oh well, okay, let's see. I mean, it wasn't that I was standing in there saying, " Okay, come on, let's go and let's do everything."
+Yes, it's a it was it's a very strange sensation. That's the only way I can really express it. And I thought, oh well, okay, let's see. I mean, it wasn't that I was standing in there saying, "Okay, come on, let's go and let's do everything."
 
 [02:08:47] Art Bell:  
 So, so you you let it go. What happened?
@@ -1925,7 +1925,7 @@ And I'm wondering if if that was her ghost, but I just saw the shadow of her foo
 I wonder if you had been looking directly instead of through that reflection, you would have seen anything at all.
 
 [02:12:46] Caller 24 (Laura):  
-That's what I've always wondered, and they they always said, " Well, you know, you must have got freaked out for whatever reason." But I was calm at the time when I seen it, so afterwards.
+That's what I've always wondered, and they they always said, "Well, you know, you must have got freaked out for whatever reason." But I was calm at the time when I seen it, so afterwards.
 
 [02:12:55] Art Bell:  
 No, I'm with you all the way. I hear you. All right, thank you very much. Again, though, I wonder if you had been, if you had had the ability to see directly as well, whether you would have seen it, or if it was only the reflection or the little dip into the beginning of infinity. That's only the beginning of infinity. I'm still somewhat mesmerized by the gentleman calling about the camera into the monitor. That is a trip into infinity, and the higher resolution you would have, as in HDTV or whatever the next step in The further into, in other words, from a pixel point of view, as the resolution increases, the depth into infinity in which you're traveling increases. Right? Wildcard line, you're on the air.
@@ -2046,7 +2046,7 @@ Right. Well, let me tell you, I had no success with that because by the time I s
 Somehow that calls the picture to mind, you know. Bloody Mary, there you go, swinging around, get halfway there and flop into the tub.
 
 [02:16:40] Caller 26:  
-I lost my balance and said, " Wait a minute, this is too painful." So, but I started doing other things over the years, and I would notice sometimes I would catch a glimpse of someone else in the mirror.
+I lost my balance and said, "Wait a minute, this is too painful." So, but I started doing other things over the years, and I would notice sometimes I would catch a glimpse of someone else in the mirror.
 
 [02:16:54] Art Bell:  
 Oh, when
@@ -2145,7 +2145,7 @@ I was assuming at one point that maybe these were guardians of the past and the 
 Yes.
 
 [02:20:44] Caller 26:  
-And say, " Who would like to help me with this?"
+And say, "Who would like to help me with this?"
 
 [02:20:47] Art Bell:  
 Boy, isn't that ever so slightly dangerous, though? I mean, who do you know? I mean, how do you know who you're making a deal with, or you know, just thought I'd throw that in. that in.
@@ -2217,7 +2217,7 @@ Yeah, I have a something kind of a weird thing that happened to me about a week 
 Yes.
 
 [02:22:32] Caller 27:  
-Anyway, I felt something grab me on the outside of the blanket and squeeze me, was holding me down from the outside of the blanket, holding me, literally holding me down. And I heard my son coming. He's 14, and I couldn't yell. I had my eyes open, but when my son see me, I heard him say, " Dad, Dad, what's wrong with you? What's wrong with you?" And I couldn't speak. And as soon as he touched me, I let go. And I told him, " What did you see me doing after I jumped up?"
+Anyway, I felt something grab me on the outside of the blanket and squeeze me, was holding me down from the outside of the blanket, holding me, literally holding me down. And I heard my son coming. He's 14, and I couldn't yell. I had my eyes open, but when my son see me, I heard him say, "Dad, Dad, what's wrong with you? What's wrong with you?" And I couldn't speak. And as soon as he touched me, I let go. And I told him, "What did you see me doing after I jumped up?"
 
 [02:22:59] Art Bell:  
 Did it feel like hands holding you?
@@ -2339,7 +2339,7 @@ That's
 Right.
 
 [02:25:47] Art Bell (recording):  
-Hello. The satanic feminist. You know, there's a lot of people say, " Well, they're all satanic."
+Hello. The satanic feminist. You know, there's a lot of people say, "Well, they're all satanic."
 
 [02:25:59] Art Bell (recording):  
 Coast to coast AM with Art Bell. Anyone for a dentist? East of the Rockies, you're on the air.
@@ -2452,7 +2452,7 @@ No, no, not at all. It was. It was just. It was it was just an event in my life,
 Holy mackerel!
 
 [02:36:56] Caller 28 (Jeremy):  
-So it was it was pretty it was definitely interesting. I had another quick story I had I just had to tell you about that's a little off the subject, but definitely in similar vein. It happened to my cousin. I'll make it quick. He he's a guitar player and a songwriter in Nashville, and when he he gets ideas, he'll pick up his acoustic guitar and play his little miniature cassette recorder, and just put it on his leg and strum a melody. Right. And he was just playing a song that he was coming up with, and he does this all the time. And and he he took a moment to put the guitar down before he stopped it, so there was a space at the end where it was completely blank, and he listened to himself playing. And as he got to the end of the guitar playing, just about to turn it off, and he heard a voice on the recorder. And it it was a a very it was it was kind of in the background. It was staticky, but he heard a like very irrational sounding voice say, " Get me out of here! Get me out of here! Get get me out of here!" You know, like completely freaked out, saying, " Get me out of here! Get me out of here!" And it completely freaked my cousin out.
+So it was it was pretty it was definitely interesting. I had another quick story I had I just had to tell you about that's a little off the subject, but definitely in similar vein. It happened to my cousin. I'll make it quick. He he's a guitar player and a songwriter in Nashville, and when he he gets ideas, he'll pick up his acoustic guitar and play his little miniature cassette recorder, and just put it on his leg and strum a melody. Right. And he was just playing a song that he was coming up with, and he does this all the time. And and he he took a moment to put the guitar down before he stopped it, so there was a space at the end where it was completely blank, and he listened to himself playing. And as he got to the end of the guitar playing, just about to turn it off, and he heard a voice on the recorder. And it it was a a very it was it was kind of in the background. It was staticky, but he heard a like very irrational sounding voice say, "Get me out of here! Get me out of here! Get get me out of here!" You know, like completely freaked out, saying, "Get me out of here! Get me out of here!" And it completely freaked my cousin out.
 
 [02:37:58] Art Bell:  
 Yeah, I'm sure it did.
@@ -3717,13 +3717,13 @@ Incredible. All right, I appreciate the story, sir.
 Thank you very much.
 
 [03:43:18] Art Bell:  
-Thank you. Take care. Oh wow! Can you imagine that? You just you get behind somebody, and you get well. He said, " In their shadow," but obviously he had he was able to become invisible, found a seat, took a flight.
+Thank you. Take care. Oh wow! Can you imagine that? You just you get behind somebody, and you get well. He said, "In their shadow," but obviously he had he was able to become invisible, found a seat, took a flight.
 
 [03:43:41] Art Bell:  
 East of the Rockies, you're on the air. Hello.
 
 [03:43:43] Caller 36 (Tom):  
-Hi, Art. This is Tom from Philly, outside Philly. WPHT, the big talker, 1210 AM That's right. A couple quick hits. All right. First of all, about the mirrors. Garry Shandling once said that he had something that said, " The mirror over my bed reads, objects appear larger than they are." But anyway, the great Colin Wilson. I don't know if he was on your show, Art, or one of your cohorts, but you should get him one. I have had an interest in mirrors for years, and every book I read, I will index it myself.
+Hi, Art. This is Tom from Philly, outside Philly. WPHT, the big talker, 1210 AM That's right. A couple quick hits. All right. First of all, about the mirrors. Garry Shandling once said that he had something that said, "The mirror over my bed reads, objects appear larger than they are." But anyway, the great Colin Wilson. I don't know if he was on your show, Art, or one of your cohorts, but you should get him one. I have had an interest in mirrors for years, and every book I read, I will index it myself.
 
 [03:44:24] Art Bell:  
 Well, you've heard a multitude of stories tonight. Some of them sounded absolutely straight on to me.
@@ -3843,7 +3843,7 @@ Don't think I would be afraid of that. I mean, I wasn't afraid of it at the time
 Why do women do that?
 
 [03:50:12] Caller 37:  
-I don't know why we do that, but I did, and it's grown back dark. So the woman in the dream was dark headed, and I didn't have any connection to that. But you know, so not until just a couple of months ago did I go, " Wow, that-that was me."
+I don't know why we do that, but I did, and it's grown back dark. So the woman in the dream was dark headed, and I didn't have any connection to that. But you know, so not until just a couple of months ago did I go, "Wow, that-that was me."
 
 [03:50:28] Art Bell:  
 So you-you actually went from a a true blonde,

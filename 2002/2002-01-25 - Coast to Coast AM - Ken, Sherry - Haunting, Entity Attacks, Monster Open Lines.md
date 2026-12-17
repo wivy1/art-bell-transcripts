@@ -93,7 +93,7 @@ And so started off with she said that she'd seen like angels around the house.
 Angels.
 
 [00:15:20] Ken:  
-Yeah, you know, which I thought you know was kind of odd. And she says, " Well, it's a good thing, you know." And okay, so I never seen them. And but she said there was always just one out by this tree, and then he'd be in this other room. She had this thing about being in the kitchen all the time that she felt safe there. Didn't like being in any other rooms in the house, especially the front room area.
+Yeah, you know, which I thought you know was kind of odd. And she says, "Well, it's a good thing, you know." And okay, so I never seen them. And but she said there was always just one out by this tree, and then he'd be in this other room. She had this thing about being in the kitchen all the time that she felt safe there. Didn't like being in any other rooms in the house, especially the front room area.
 
 [00:15:41] Art Bell:  
 Yeah, rooms can have a feel to them.
@@ -201,7 +201,7 @@ Which I did all the time, and so this went along, and then her then went through
 Time to kill.
 
 [00:20:20] Ken:  
-Yes. So she rips the cord out of the wall, turning the radio off, walks out of the room, and there's Greg is sitting at the top of the stairs, just white as a ghost, looking at her, and he goes, " I am not sleeping down there by myself. Can I sleep in your room? Because something has just pinned me on the couch."
+Yes. So she rips the cord out of the wall, turning the radio off, walks out of the room, and there's Greg is sitting at the top of the stairs, just white as a ghost, looking at her, and he goes, "I am not sleeping down there by myself. Can I sleep in your room? Because something has just pinned me on the couch."
 
 [00:20:38] Art Bell:  
 Ah, Ken, hold on. We're here at the bottom of the hour. There's more, more to this. He was the last caller last night. You didn't get to hear all of this tonight. You are. I'm Art Bell. This is Coast to Coast AM. Then I bet you can tell.
@@ -390,7 +390,7 @@ It took six weeks, and he kept putting peroxide, and it, you know, it was quite 
 You know, I ask Ken, and I'll ask you too, and maybe, maybe you'll have the same answer. But after going in to your son's room and hearing a radio blaring " Time to Kill, Time to Kill," most people would be so out of there, Sherry.
 
 [00:29:45] Sherry:  
-Oh, I tried. I was so terrified. I was so scared, and yet it was there was some kind of a power that took over. And Ken was such a skeptic, even though he was hearing the things that were happening, you know, he said, " Well, nothing happens when you're with me."
+Oh, I tried. I was so terrified. I was so scared, and yet it was there was some kind of a power that took over. And Ken was such a skeptic, even though he was hearing the things that were happening, you know, he said, "Well, nothing happens when you're with me."
 
 [00:30:04] Art Bell:  
 I take it you were not as much of a skeptic.
@@ -701,7 +701,7 @@ And after he had left, the activity started picking up. this one friend of ours,
 Right.
 
 [00:39:53] Ken:  
-And was trying that, you know, and it's like Sherry's going, " This, she's pissing it off, you know, she's really making this thing agitated."
+And was trying that, you know, and it's like Sherry's going, "This, she's pissing it off, you know, she's really making this thing agitated."
 
 [00:40:01] Art Bell:  
 What was she doing?
@@ -725,7 +725,7 @@ Okay, so she's she had come over here a few times, trying to get rid of this thi
 Taking it off.
 
 [00:40:35] Ken:  
-Anyway, Sherry and and Wendy were outside at the tree out there, and Sherry's going, " I really feel something out here by this tree." So to humor them, I went out and dug a hole, and I a friend of mine, he's a search and rescue, and I worked with him for years, did doing search and rescue.
+Anyway, Sherry and and Wendy were outside at the tree out there, and Sherry's going, "I really feel something out here by this tree." So to humor them, I went out and dug a hole, and I a friend of mine, he's a search and rescue, and I worked with him for years, did doing search and rescue.
 
 [00:40:52] Art Bell:  
 You wait a minute. You dug a hole.
@@ -806,7 +806,7 @@ Well, we went and put him in the truck, and we walked through the house. And Har
 Right.
 
 [00:47:34] Ken:  
-But he goes, " Well, tell you what," he goes, " Why don't we take take her down to the basement and see what happens down there?"
+But he goes, "Well, tell you what," he goes, "Why don't we take take her down to the basement and see what happens down there?"
 
 [00:47:39] Art Bell:  
 Take the dog.
@@ -860,7 +860,7 @@ That was enough for me. So, we went up and we talked for a while. We're going to
 You know,
 
 [00:49:05] Ken:  
-Try and calm ourselves down. My kids were at my folks' for the weekend, and so we went. Ended up going out that evening, and when we came back, I ran down to the store because Sherry goes, " Well, run down to the store. We need this real quick." And I got something I got to do, and I come back up. She's in the basement.
+Try and calm ourselves down. My kids were at my folks' for the weekend, and so we went. Ended up going out that evening, and when we came back, I ran down to the store because Sherry goes, "Well, run down to the store. We need this real quick." And I got something I got to do, and I come back up. She's in the basement.
 
 [00:49:25] Art Bell:  
 She's in the basement.
@@ -872,7 +872,7 @@ She's in the basement in that room with a shovel and a flashlight, going, " I'm 
 Oh my God!
 
 [00:49:32] Ken:  
-Oh yes, that was my thoughts. I come down there, and she just freaks and goes running out of there. So we talk about this stuff, and you know, I go, " You gotta, you can't do this." You know, I mean,
+Oh yes, that was my thoughts. I come down there, and she just freaks and goes running out of there. So we talk about this stuff, and you know, I go, "You gotta, you can't do this." You know, I mean,
 
 [00:49:42] Art Bell:  
 You had told her about the room and the dog and all the rest of it.
@@ -944,7 +944,7 @@ Rotating
 In the air
 
 [00:53:04] Ken:  
-Yeah yeah and I'm looking at the dog, and the dogs look you know looking at it, and it's like you know dogs being like well screw me you know and and sure, he just drops to his knees, and I just there's just the thought going through my mind is if this thing looks up, I'm done, I'm dead. This thing is coming. This is has an agenda. It is right now. It is decided that it is going to do some damage, and it starts coming towards us. It's just like I don't know if you ever seen the movie Alien, where there's a part in the film where it comes at the one girl in the spaceship, and it's just like in slow motion as it comes to her, she's just freaked out. That's the way this thing was coming. You know, like there was nothing I could do, and it was going to have me. And as it came towards me, it got just about to the door, and it just turned to the right and was a blur, gone, blink, and I'm she just screams out, " Did you see that?" And I'm like, " Hell yes!" Did you see the size of the head on this thing? And I run to the door and I look out, expecting to see this thing right there, but there's nothing. All the doors are shut. You know, there's no light in the hallway except for the light that's coming from our room, which is just the light through the windows.
+Yeah yeah and I'm looking at the dog, and the dogs look you know looking at it, and it's like you know dogs being like well screw me you know and and sure, he just drops to his knees, and I just there's just the thought going through my mind is if this thing looks up, I'm done, I'm dead. This thing is coming. This is has an agenda. It is right now. It is decided that it is going to do some damage, and it starts coming towards us. It's just like I don't know if you ever seen the movie Alien, where there's a part in the film where it comes at the one girl in the spaceship, and it's just like in slow motion as it comes to her, she's just freaked out. That's the way this thing was coming. You know, like there was nothing I could do, and it was going to have me. And as it came towards me, it got just about to the door, and it just turned to the right and was a blur, gone, blink, and I'm she just screams out, "Did you see that?" And I'm like, "Hell yes!" Did you see the size of the head on this thing? And I run to the door and I look out, expecting to see this thing right there, but there's nothing. All the doors are shut. You know, there's no light in the hallway except for the light that's coming from our room, which is just the light through the windows.
 
 [00:54:16] Art Bell:  
 You know, I'm just speculating, Ken, but it sounds like when your wife was downstairs with that shovel in that room, it knew it had been found.
@@ -1046,7 +1046,7 @@ Okay, so at this point, now you've both seen this thing. You, your skepticism, o
 Oh yeah, that just that already made it out of the house.
 
 [00:56:48] Art Bell:  
-So, at what point did you two say, " That's it"? That must have been the point.
+So, at what point did you two say, "That's it"? That must have been the point.
 
 [00:56:53] Ken:  
 Well, this this is anyway. So I, that was later. Well, actually, the next day or later that night. That that was it, because I look out out there and there was no nothing there. And I turn around and she's back pedaling towards the windows,
@@ -1138,7 +1138,7 @@ And we went to bed that night, and the activity moved from downstairs up to our 
 Right.
 
 [01:00:24] Ken:  
-And I don't know what it is because I can't see it. It's on top of me, and it's pushing all the air out of my lungs, and to where I can't breathe. And I'm struggling, and I say Sherry's name like Sherry, but as hard as I can, trying to get her name out. And you know, I'm trying to look at her, and she opens up her eyes and she looks, and I said her name again, and she kind of looks at me like, " What?" You know, and I was able to say it one more time, and she sat up, and then it quit.
+And I don't know what it is because I can't see it. It's on top of me, and it's pushing all the air out of my lungs, and to where I can't breathe. And I'm struggling, and I say Sherry's name like Sherry, but as hard as I can, trying to get her name out. And you know, I'm trying to look at her, and she opens up her eyes and she looks, and I said her name again, and she kind of looks at me like, "What?" You know, and I was able to say it one more time, and she sat up, and then it quit.
 
 [01:00:53] Art Bell:  
 This thing was trying to kill you.
@@ -1168,7 +1168,7 @@ To have somebody go through what we went through, I don't want to see that becau
 How convinced are you that whatever it is may have followed you and be with you now?
 
 [01:01:45] Ken:  
-Because when we moved from there to the other house we were at, we had several incidents that happened there, and then it managed to calm down, and we got the house that we're in now, and we had been moving stuff in here. My kids were staying the night at their friend's house over by the old place, and we were here alone the first night that we first night alone in the house here, and we'd went to bed, and Like Sherry had told you earlier, she wrote was laying there in bed, and she like literally jumped on top of me. You know, she goes, " I'm scared," and I hear this, that this echoing, like kind of in a dimension, but not the one that we're in, like in a tunnel. You know, like if somebody off in the distance going from the bed out the doorway of the bedroom. And I just thought, like you bastard, you know, this here's this evil laugh. Like I found you.
+Because when we moved from there to the other house we were at, we had several incidents that happened there, and then it managed to calm down, and we got the house that we're in now, and we had been moving stuff in here. My kids were staying the night at their friend's house over by the old place, and we were here alone the first night that we first night alone in the house here, and we'd went to bed, and Like Sherry had told you earlier, she wrote was laying there in bed, and she like literally jumped on top of me. You know, she goes, "I'm scared," and I hear this, that this echoing, like kind of in a dimension, but not the one that we're in, like in a tunnel. You know, like if somebody off in the distance going from the bed out the doorway of the bedroom. And I just thought, like you bastard, you know, this here's this evil laugh. Like I found you.
 
 [01:02:44] Art Bell:  
 Yeah.
@@ -1222,7 +1222,7 @@ Thank you.
 Good night. Say good night to Sherry. Ah yeah yeah. Okay. Onward, monsters. The subject for tonight. I guess that was a pretty good warm up, wasn't it? From the High Desert. I'm Art Bell. This is Coast to Coast AM.
 
 [01:07:08] Art Bell:  
-You know, in my opinion, from what you just heard, that's as bad as it gets, and I mean that's as bad as it gets. And I understand the inclination of people to say, " Look here, something like that happened to me." I've been gone out of there so long before that your head had been spinning. But in real life, it doesn't always work out that way. You've rented a place. You've got money down. You don't have a lot of money to spare. You've got a job, got a wife and children to take care of. You just don't easily jump, especially when you are skeptical. But boy, that went on for an awful long time, didn't it? Pretty freaky stuff. But then again, that's what this is-the home of. Stay right there.
+You know, in my opinion, from what you just heard, that's as bad as it gets, and I mean that's as bad as it gets. And I understand the inclination of people to say, "Look here, something like that happened to me." I've been gone out of there so long before that your head had been spinning. But in real life, it doesn't always work out that way. You've rented a place. You've got money down. You don't have a lot of money to spare. You've got a job, got a wife and children to take care of. You just don't easily jump, especially when you are skeptical. But boy, that went on for an awful long time, didn't it? Pretty freaky stuff. But then again, that's what this is-the home of. Stay right there.
 
 [01:08:25] Art Bell:  
 That was strange. Does that qualify as a monster? Well, maybe ghost monster sounded like a monster, didn't it? So, you know, I thought I would ask you about monsters. Anybody who's encountered monsters, and I sure did get a good start there. That was the last. He was actually the last caller on last night's program. He didn't get that kind of detail. Just one more item, and then we go to open lines. In 1966, Art, I passed through a pickup. I was riding a Honda 305 touring bike. This happened in front of a Catholic church just after Mass, when the congregation was loitering outside, 50 feet away. The event, in fact, was witnessed by almost the entire church, Nashville, Arkansas, including the local newspaper editor. The miracle did not, however, appear in the paper. Huh? He passed through a pickup. In other words, and you can't believe how many emails I've had since we had this call. I don't know when it was, some nights ago, from a man who was in an obvious fatal accident. In other words, that instant when you know you've blown a stop sign at high speed, you see the other car directly in your path, and you know you're dead. Only you're not dead because you pass somehow right through the vehicle in your path. A lot of emails like that, like this one. An entire church congregation saw it happen. East of the Rockies, you are on the air. Thank you for waiting.
@@ -2176,7 +2176,7 @@ I don't know. I have no idea why he was sitting there.
 Well, if he was stopped, then I would conclude that he saw whatever it was in the road.
 
 [01:53:07] Caller 8 (Jay):  
-Yeah, and the way he blew his horn, it made me turn around and look at him, and I was like, " What the hell? What the hell's going on?" You know. And then I looked and I saw it, and it was floating in the middle of in the middle of the highway,
+Yeah, and the way he blew his horn, it made me turn around and look at him, and I was like, "What the hell? What the hell's going on?" You know. And then I looked and I saw it, and it was floating in the middle of in the middle of the highway,
 
 [01:53:17] Art Bell:  
 Just floating,
@@ -2292,13 +2292,13 @@ Exactly. Either my antennas or somebody was out there to do something to him. Yo
 Right.
 
 [01:57:33] Caller 9 (Albert):  
-And what I saw are is something that was so incredible that to this day I'm still freaked out over it. I can't understand what I saw, but basically it comes in line with what you guys have been talking about. It's it was like a black figure. It was tall. This thing was tall. It was at least six and a half feet tall, and it was totally black. It seemed like like it just was a figure of a person, but not quite. And again, the same thing, like almost like it had red eyes, and it just stood there and stared back at me. And I said, " God, this must be somebody wearing a disguise or something," you know?
+And what I saw are is something that was so incredible that to this day I'm still freaked out over it. I can't understand what I saw, but basically it comes in line with what you guys have been talking about. It's it was like a black figure. It was tall. This thing was tall. It was at least six and a half feet tall, and it was totally black. It seemed like like it just was a figure of a person, but not quite. And again, the same thing, like almost like it had red eyes, and it just stood there and stared back at me. And I said, "God, this must be somebody wearing a disguise or something," you know?
 
 [01:58:18] Art Bell:  
 Right. That the mind tries to make it into something we understand.
 
 [01:58:22] Caller 9 (Albert):  
-Yeah, and then I said to myself, " I'm going to catch this sucker because I'm not going to allow him to, you know, be on top of my roof."
+Yeah, and then I said to myself, "I'm going to catch this sucker because I'm not going to allow him to, you know, be on top of my roof."
 
 [01:58:30] Art Bell:  
 With my antennas.
@@ -2376,7 +2376,7 @@ And I I art I was so flipped I could not reach out and touch that doorknob and s
 And he's going to go catch the bat.
 
 [02:03:10] Caller 10 (David):  
-Yes, he did. He brought it downstairs about five ten minutes later. I was sitting at the kitchen table, ramrod upright. I mean, I wasn't moving. He said, " I'm going to release it out in the backyard." My brother loves animals. He said, " Come on along." I said, " There's no way." And he said, " Well, it's more afraid of you are than a bit. It's an old wives' tale about them landing in your hair, which I knew." I went out there, tipped the he tipped the bag over. I was standing back about fifteen feet. Well, first it was upright; the bat wouldn't leave. Then he tipped the bag over in the grass, and the bat. I guess it's got little claws on its wings or something. He was telling me you have to be really careful of them because their their bones are so fragile; you'll break them.
+Yes, he did. He brought it downstairs about five ten minutes later. I was sitting at the kitchen table, ramrod upright. I mean, I wasn't moving. He said, "I'm going to release it out in the backyard." My brother loves animals. He said, "Come on along." I said, "There's no way." And he said, "Well, it's more afraid of you are than a bit. It's an old wives' tale about them landing in your hair, which I knew." I went out there, tipped the he tipped the bag over. I was standing back about fifteen feet. Well, first it was upright; the bat wouldn't leave. Then he tipped the bag over in the grass, and the bat. I guess it's got little claws on its wings or something. He was telling me you have to be really careful of them because their their bones are so fragile; you'll break them.
 
 [02:03:46] Art Bell:  
 Right.
@@ -2402,7 +2402,7 @@ Okay. Well, he goes to put the flashlight down to tie his shoe. He something I s
 Uh huh.
 
 [02:06:52] Caller 11:  
-And he's like, " I'm like, you know, get up, get up." What was that? He's like, " I've seen that before, you know. That's why I don't want to come out here. Let's go back."
+And he's like, "I'm like, you know, get up, get up." What was that? He's like, "I've seen that before, you know. That's why I don't want to come out here. Let's go back."
 
 [02:06:58] Art Bell:  
 What exactly did you see?
@@ -2699,7 +2699,7 @@ Right?
 That nature, you know. She would find the Ouija board out on her bed all the time.
 
 [02:24:54] Art Bell:  
-Didn't you ever feel compelled to sit down? As you noticed, she was taking a cut to somebody or a relationship was beginning. Didn't you ever feel compelled to sit down and say, " Listen, my friend, you really don't know what you're getting into here."
+Didn't you ever feel compelled to sit down? As you noticed, she was taking a cut to somebody or a relationship was beginning. Didn't you ever feel compelled to sit down and say, "Listen, my friend, you really don't know what you're getting into here."
 
 [02:25:09] Caller 13 (Shane):  
 Well, you know, the Janet was my best friend, and you know, you know, she. I wanted her to be happy, and you know, she would it would come and go. Like I said, you know, she would have like spells, and nothing would happen for a long time, and she would come back in the swing of things.
@@ -2955,7 +2955,7 @@ A small little town there. Actually, this happened when I was about five years o
 Well,
 
 [02:36:47] Caller 15:  
-The house we eventually moved into, which my parents still live in today, is it's legitimately haunted. And I can say this because when I was about five years old, he we he came to see the property, and it was on the market. It was extremely, I mean, extremely cheap for the size of the house in the neighborhood. And when it was questioned, the person's brother said, " Well, my sister died in the house." Turns out she was murdered in the house.
+The house we eventually moved into, which my parents still live in today, is it's legitimately haunted. And I can say this because when I was about five years old, he we he came to see the property, and it was on the market. It was extremely, I mean, extremely cheap for the size of the house in the neighborhood. And when it was questioned, the person's brother said, "Well, my sister died in the house." Turns out she was murdered in the house.
 
 [02:37:15] Art Bell:  
 Murdered.
@@ -2997,13 +2997,13 @@ The thing is, when I sat in the chair, it felt like somebody had, like, I don't 
 Yes.
 
 [02:38:29] Caller 15:  
-You know, it was like that. I kept assuming like I hit in my head, and then I heard a chattering, and the chattering got louder, and the chattering got louder, and it got loud. And I'm five years old, and I'm sitting in this chair, looking at these heads, and it was, it was very intense. And my father's screaming me like, " Get out of that chair!" And I snaps out of it.
+You know, it was like that. I kept assuming like I hit in my head, and then I heard a chattering, and the chattering got louder, and the chattering got louder, and it got loud. And I'm five years old, and I'm sitting in this chair, looking at these heads, and it was, it was very intense. And my father's screaming me like, "Get out of that chair!" And I snaps out of it.
 
 [02:38:49] Art Bell:  
 You think those? Do you think those heads were chattering?
 
 [02:38:53] Caller 15:  
-I don't know. I have, I have no. I don't think it was the heads. I think it was more of the. had all this going on, and I'm looking at these heads. I'm looking all around the room. I'm only like five years old, and he screams and he's like, " Get out of the chair! That's the chair she died in."
+I don't know. I have, I have no. I don't think it was the heads. I think it was more of the. had all this going on, and I'm looking at these heads. I'm looking all around the room. I'm only like five years old, and he screams and he's like, "Get out of the chair! That's the chair she died in."
 
 [02:39:11] Art Bell:  
 Oh,
@@ -3021,7 +3021,7 @@ Actually, I moved out about three four months ago. Just recently got married, mo
 Out. Very recently, huh?
 
 [02:39:30] Caller 15:  
-Yeah, but instances all over the house. I've seen her. I had that experience. I saw her silhouette go across windows. And and this is like not coincidental stuff. Like when I was a kid, I used to tell my friends I have a ghost in the house, and they'd be like, " No, you don't." And one time, just joking around, I said, " Her name was Marguerite." I said, " Marguerite, why don't you show yourself?" And a silhouette went across the window of a figure. Yeah, my mom saw her from her bedroom. She was reading a book. She looked up. We have a hallway, and she looked up from her where she was in bed. The door was open. She said she saw her float across. Look at my mom keep floating.
+Yeah, but instances all over the house. I've seen her. I had that experience. I saw her silhouette go across windows. And and this is like not coincidental stuff. Like when I was a kid, I used to tell my friends I have a ghost in the house, and they'd be like, "No, you don't." And one time, just joking around, I said, "Her name was Marguerite." I said, "Marguerite, why don't you show yourself?" And a silhouette went across the window of a figure. Yeah, my mom saw her from her bedroom. She was reading a book. She looked up. We have a hallway, and she looked up from her where she was in bed. The door was open. She said she saw her float across. Look at my mom keep floating.
 
 [02:40:12] Art Bell:  
 Yeah. All right. Well, I appreciate the story, sir. And I know exactly the kind of stairwell that he's talking about. It goes down one flight of stairs, and then it turns and goes down another flight. But before it turns, there's a little area there, and a lot of people have little storage areas in in that area, you know, it's easy to build a little storage area in there, and the chair where she died. Oh, great! Well, you see, that is why people don't move into those kind of homes where there's been a murder. Yikes! Wildcard line, you're on the air. Hello.
@@ -3093,7 +3093,7 @@ Having said that, sometime the 1970s, roughly between 1970 and 1980, I can't pin
 Did it get there?
 
 [02:46:03] Caller 17 (Bill):  
-Yes, how did like a you know a large circle of water about three foot, say like a big pool of water? My mother said to me, " Did you urinate on the floor?" Of course not, Mom. No, I did not. Believe me, I did not urinate do that on the floor. She she was inexplicable. She went and she got some mops and dried it up, and I was just wondering how the heck did a big pool of water get on the floor? Now that's the only thing in my whole life that is inexplicable to me that I can't explain. I don't know how it happened. Now does that mean a ghost? Would you say or a monster or ghost or something or how would you how would
+Yes, how did like a you know a large circle of water about three foot, say like a big pool of water? My mother said to me, "Did you urinate on the floor?" Of course not, Mom. No, I did not. Believe me, I did not urinate do that on the floor. She she was inexplicable. She went and she got some mops and dried it up, and I was just wondering how the heck did a big pool of water get on the floor? Now that's the only thing in my whole life that is inexplicable to me that I can't explain. I don't know how it happened. Now does that mean a ghost? Would you say or a monster or ghost or something or how would you how would
 
 [02:46:32] Art Bell:  
 You?

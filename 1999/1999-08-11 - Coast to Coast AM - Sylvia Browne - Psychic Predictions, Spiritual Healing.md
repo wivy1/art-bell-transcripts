@@ -77,13 +77,13 @@ Yeah, I don't think the Earth is necessarily sentient. So much so is that you kn
 Sylvia, describe if you can your psychic abilities. In other words, are you able to, in effect, see into our collective future as well as into- I know you do a lot of individual readings and that kind of thing, but are you able to also look into the collective future?
 
 [00:09:11] Sylvia Browne:  
-Mm-hmm. Oh yeah. And in many ways, some of it can be a little bit frightening. I mean, the fact that we're going to have some skirmishes and you know upsurges, but I have never ever, and I've really let's say plumbed the depths. I've never seen a big you know like a third world war or the ending of mankind as we know it. I the only thing that when I was writing my book is that and it was funny because Montel asked me a very interesting question. He said, " Okay," and we went through the whole hundred years. And he said, " Okay, now what do you see at 2100?"
+Mm-hmm. Oh yeah. And in many ways, some of it can be a little bit frightening. I mean, the fact that we're going to have some skirmishes and you know upsurges, but I have never ever, and I've really let's say plumbed the depths. I've never seen a big you know like a third world war or the ending of mankind as we know it. I the only thing that when I was writing my book is that and it was funny because Montel asked me a very interesting question. He said, "Okay," and we went through the whole hundred years. And he said, "Okay, now what do you see at 2100?"
 
 [00:09:51] Art Bell:  
 Yes.
 
 [00:09:52] Sylvia Browne:  
-I said, " I don't see anything." Now that could be two things because even with being psychic, I have to be practical and I have to try to be somewhat researching and scientific. Either I can't see that far, or-
+I said, "I don't see anything." Now that could be two things because even with being psychic, I have to be practical and I have to try to be somewhat researching and scientific. Either I can't see that far, or-
 
 [00:10:06] Art Bell:  
 Or there's nothing to see. Or there's nothing to see.
@@ -155,13 +155,13 @@ Oh, if they ask me, I don't ever volunteer it. But if the person and you'd be su
 Yes.
 
 [00:14:20] Sylvia Browne:  
-But people began to ask me, " How am I doing spiritually, Sylvia?" Which really made me feel truly marvelous. Not so much. I don't mind if people are churchy mystic or whatever they want to be. I think it's fine. But to ask the question, Sylvia, am I on track or am I spiritual? I think that's a wonderful sign because you see, the minute the person asks, then you are very aware that they're already in a search.
+But people began to ask me, "How am I doing spiritually, Sylvia?" Which really made me feel truly marvelous. Not so much. I don't mind if people are churchy mystic or whatever they want to be. I think it's fine. But to ask the question, Sylvia, am I on track or am I spiritual? I think that's a wonderful sign because you see, the minute the person asks, then you are very aware that they're already in a search.
 
 [00:14:48] Art Bell:  
 Is there a way to read their degree of spirituality, how far they have come, and whether they have many more trips to make back to Earth?
 
 [00:14:59] Sylvia Browne:  
-Absolutely. For instance, and you don't have to, you know, but this gives me a lot of information on you. Is for instance, this is your last time around, and even if you are not aware of what that means, it gives me a lot of information. Is that you really have searched in this life? You've thought out. I don't mean just because of being on the show. You've always been that way. The experiencing what's around the next corner, what causes that to happen, what makes that happen. See, that's also a good sign that the person is. Well, it's very much like Christ said, " Seek and ye shall find, and knock and it shall be open to you." A gnostic person, G-N-O-S-T-I-C, means, you know, the reasoning, the determination to find, to seek. You're pretty assured then that not only the person is on their last life, but the fact that they've completed, they're going to graduate, and I think they're in a fury almost to find out everything they can find out. It's sort of like the last year of school when you run to your counselor and say, " Please, have I taken everything?" and they say, " No, you've got physics and chemistry." So, damn it, but you do it anyway.
+Absolutely. For instance, and you don't have to, you know, but this gives me a lot of information on you. Is for instance, this is your last time around, and even if you are not aware of what that means, it gives me a lot of information. Is that you really have searched in this life? You've thought out. I don't mean just because of being on the show. You've always been that way. The experiencing what's around the next corner, what causes that to happen, what makes that happen. See, that's also a good sign that the person is. Well, it's very much like Christ said, "Seek and ye shall find, and knock and it shall be open to you." A gnostic person, G-N-O-S-T-I-C, means, you know, the reasoning, the determination to find, to seek. You're pretty assured then that not only the person is on their last life, but the fact that they've completed, they're going to graduate, and I think they're in a fury almost to find out everything they can find out. It's sort of like the last year of school when you run to your counselor and say, "Please, have I taken everything?" and they say, "No, you've got physics and chemistry." So, damn it, but you do it anyway.
 
 [00:16:18] Art Bell:  
 Sylvia, when you said it's your last time round, did you mean me?
@@ -209,7 +209,7 @@ I guess the best way it just comes so fast, and I guess it's because I was born 
 Yes.
 
 [00:21:58] Sylvia Browne:  
-Candida, and I didn't know exactly what it was, but I certainly would fight with the doctors that I worked with and said, " Now listen to me. This is not some kind of psychosomatic thing. This is a real thing." So, along with getting rid of some of these horrible, terrible, you know, cancer and a lot of other things, we've got almost these insidious things now coming about.
+Candida, and I didn't know exactly what it was, but I certainly would fight with the doctors that I worked with and said, "Now listen to me. This is not some kind of psychosomatic thing. This is a real thing." So, along with getting rid of some of these horrible, terrible, you know, cancer and a lot of other things, we've got almost these insidious things now coming about.
 
 [00:22:20] Art Bell:  
 I have. You're not the only one, Sylvia, who's come on the show and said that they see immune deficiency problems becoming almost unmanageable in the future. I've had quite a number of people come on and say that. Even my guest tomorrow night, Ed Dames, a remote viewer, said that two or three years ago. He said he sees this horrid immune deficiency problem. And you saw this back when?
@@ -227,7 +227,7 @@ Mm-hmm.
 You see-
 
 [00:22:55] Sylvia Browne:  
-I began to fight with a lot of doctors saying there is something wrong, and I kept saying it's kind of like a yeasty thing in the blood, and they said, " Oh, sure, right, you know." And so, but it is there is a real reality to this. I mean, there's people can get yeast in their blood. They have these chronic fatigue. I mean, and I think that going back to the atmospheric conditions, it's almost as if the body is responding to the fact that our atmospheric conditions are breaking down, and thereby, because we're all part of one complete unit. I mean, we live in this place. Is that why wouldn't it stand to reason that the cell structure would also suffer?
+I began to fight with a lot of doctors saying there is something wrong, and I kept saying it's kind of like a yeasty thing in the blood, and they said, "Oh, sure, right, you know." And so, but it is there is a real reality to this. I mean, there's people can get yeast in their blood. They have these chronic fatigue. I mean, and I think that going back to the atmospheric conditions, it's almost as if the body is responding to the fact that our atmospheric conditions are breaking down, and thereby, because we're all part of one complete unit. I mean, we live in this place. Is that why wouldn't it stand to reason that the cell structure would also suffer?
 
 [00:23:41] Art Bell:  
 Well, it does stand to reason. It does.
@@ -275,7 +275,7 @@ Yes, I know that. I felt the same thing with my own father. There is a, well, it
 What is our soul? Wait, is it in our composite beings? Is it?
 
 [00:28:01] Sylvia Browne:  
-Yeah. I went into this very thoroughly, not only with my guide because I never like to take one source, but so many thousands of regressions that I've done, and everyone, whether they're Buddhist, Christian, doesn't matter, Taoist, everyone, amazingly enough, sees the same thing. And I know scientists say that it's a deprivation of, you know, oxygen or whatever, but that cannot explain the fact that people have the regressive knowledge of what goes on, as well as the person who's astrally projected that knows what goes on. There's no deprivation of energy there, or oxygen, I should say. But from everything that I have been able to garner, we have a real reality to our body. I remember as a young girl in Missouri when my guide said, " I'm more solid than you are." I said to myself, " That is just absolutely insane."
+Yeah. I went into this very thoroughly, not only with my guide because I never like to take one source, but so many thousands of regressions that I've done, and everyone, whether they're Buddhist, Christian, doesn't matter, Taoist, everyone, amazingly enough, sees the same thing. And I know scientists say that it's a deprivation of, you know, oxygen or whatever, but that cannot explain the fact that people have the regressive knowledge of what goes on, as well as the person who's astrally projected that knows what goes on. There's no deprivation of energy there, or oxygen, I should say. But from everything that I have been able to garner, we have a real reality to our body. I remember as a young girl in Missouri when my guide said, "I'm more solid than you are." I said to myself, "That is just absolutely insane."
 
 [00:29:08] Art Bell:  
 I'm more solid?
@@ -341,7 +341,7 @@ Right.
 And so, to imagine a change in which there's no longer a presidency, but rather some sort of Greek Senate-type governing situation, would mean that our Constitution had changed in some way. It would mean that there had been some sort of massive political change of what sort?
 
 [00:34:46] Sylvia Browne:  
-Yeah, I don't see it necessarily as a revolution, though. I think it becomes a gradual melding of, let's say, Congress and Senate, in which it becomes very apparent that it's going to change. I don't think that's going to, you know, there's been so many Bill of Rights and codicils put on the original Declaration that I'm sure our forefathers would look at and say, " Who the hell wrote all this?" You know, I mean, it turned out to be a very simplistic document, you know, and then we started adding everything to it. So I don't think it'd be too unusual to say that, yeah, that we melded this group of people that would have, because if you've ever watched any Senate and congressional meetings, I mean that's all they're doing anyway. I mean they're voting on what is the best for the masses.
+Yeah, I don't see it necessarily as a revolution, though. I think it becomes a gradual melding of, let's say, Congress and Senate, in which it becomes very apparent that it's going to change. I don't think that's going to, you know, there's been so many Bill of Rights and codicils put on the original Declaration that I'm sure our forefathers would look at and say, "Who the hell wrote all this?" You know, I mean, it turned out to be a very simplistic document, you know, and then we started adding everything to it. So I don't think it'd be too unusual to say that, yeah, that we melded this group of people that would have, because if you've ever watched any Senate and congressional meetings, I mean that's all they're doing anyway. I mean they're voting on what is the best for the masses.
 
 [00:35:35] Art Bell:  
 So then, kind of like the British, which slowly seem to be pulling away from their royalty.
@@ -350,7 +350,7 @@ So then, kind of like the British, which slowly seem to be pulling away from the
 Exactly.
 
 [00:35:42] Art Bell:  
-We are going to pull a- And Sylvia, Here's a pretty good question right down the alley of what we've been talking about. Matthew in Bristol, Tennessee, asks, " Would you ask Sylvia what would happen to the souls of those individuals who have not completed their cycle of life, in other words, reincarnated an appropriate number of times to be done, should human life suddenly cease to exist as we know it, say in the year 2100 or sooner?"
+We are going to pull a- And Sylvia, Here's a pretty good question right down the alley of what we've been talking about. Matthew in Bristol, Tennessee, asks, "Would you ask Sylvia what would happen to the souls of those individuals who have not completed their cycle of life, in other words, reincarnated an appropriate number of times to be done, should human life suddenly cease to exist as we know it, say in the year 2100 or sooner?"
 
 [00:36:13] Sylvia Browne:  
 I think that's why we're seeing a great influx of souls. If we're going to go along with that premise that I can't see beyond that point or that is ultimately the end, I think that's why we're seeing such a great amount of almost frantic. I guess you might put an entry into this life, and this would also sort of stand up to the fact that why we're seeing so much horrendous things. It's almost like whatever you haven't finished, whatever you haven't completed, sometimes you save the worst for the last, and that doesn't mean that life can't be joyous and fun, and that there's not a lot of spirituality and love of family and all of that. But still, it's like you said, wherever we look, whenever we turn on the news, there's another horrible thing happening.
@@ -407,7 +407,7 @@ Yeah, it's almost the antithesis of the other.
 Precisely, but they're both sensing the same pending event.
 
 [00:40:45] Sylvia Browne:  
-Well, I think the spiritual view is like we were saying that this is a bad camping trip and the food isn't really that good, but we'll make the best of it. We'll kind of like my father used to say, laugh and scratch through it. Where the others on the other side, and there is such a thing as darkness in the soul. I mean, anybody who doesn't know that, I think they're very deluded. Is that whenever, like I said, this was almost a separation of light, and not just by Lucifer and his band of crazy men, but or women, whatever the case may be. But I think we have a lot of dark entities in this world, and I have been told, and seem to validate this again through regressions, is that when these souls cannot be rehabilitated, that God in His mercy just reabsorbs them. But like I say, because I lecture all over the country to 4,000 and 5,000 people, and I've always stood to the group and asked them point blank if I were to say to you in five minutes the world was going to come to an end, what would you do? And almost in unison, people will say, we'd sit right here. And I always say the worst that is going to happen is that the tunnel is crowded, so we'd all be saying, " Would you please move your tail?" And you know, like you do in an airplane when everybody's trying to get out. I think that's the worst thing that happens if we'd all go in tandem. But getting back to the question that this person, the young man, asked, is that I think that it would be the end of people coming in. I think that would be the schematic that we've gone through. It's the end of times in which people have completed their graduation process.
+Well, I think the spiritual view is like we were saying that this is a bad camping trip and the food isn't really that good, but we'll make the best of it. We'll kind of like my father used to say, laugh and scratch through it. Where the others on the other side, and there is such a thing as darkness in the soul. I mean, anybody who doesn't know that, I think they're very deluded. Is that whenever, like I said, this was almost a separation of light, and not just by Lucifer and his band of crazy men, but or women, whatever the case may be. But I think we have a lot of dark entities in this world, and I have been told, and seem to validate this again through regressions, is that when these souls cannot be rehabilitated, that God in His mercy just reabsorbs them. But like I say, because I lecture all over the country to 4,000 and 5,000 people, and I've always stood to the group and asked them point blank if I were to say to you in five minutes the world was going to come to an end, what would you do? And almost in unison, people will say, we'd sit right here. And I always say the worst that is going to happen is that the tunnel is crowded, so we'd all be saying, "Would you please move your tail?" And you know, like you do in an airplane when everybody's trying to get out. I think that's the worst thing that happens if we'd all go in tandem. But getting back to the question that this person, the young man, asked, is that I think that it would be the end of people coming in. I think that would be the schematic that we've gone through. It's the end of times in which people have completed their graduation process.
 
 [00:42:33] Art Bell:  
 So everybody, you're saying everybody would have
@@ -485,7 +485,7 @@ Well, it begins to submerge because you see, it's not that unusual or that great
 Yes.
 
 [00:47:55] Sylvia Browne:  
-The guide will look up and say, " You see, this used to be underwater because you can see the erosion of what the water eddies used to do."
+The guide will look up and say, "You see, this used to be underwater because you can see the erosion of what the water eddies used to do."
 
 [00:48:02] Art Bell:  
 That's right. That's right.
@@ -533,7 +533,7 @@ Yeah, I do.
 Gordon said all of these, roughly, Sylvia, these same things. To be honest with you, in fact, he has produced a map which depicts basically the changes that you're saying are going to happen.
 
 [00:50:39] Sylvia Browne:  
-Yeah, except for the fact that he, I think he has, if my memory serves me right, and at my age you don't always know, but he had it a little bit closer than I did. And if you really look back on what Edgar Cayce had, he had it even closer still. I mean, he was really pinpointing around 2002 to 2011. I think what happens is the closer we get. This is certainly no disparaging remark on anybody, but I think the closer we get, the more we can see. I mean, when I was on television maybe 20, 25 years ago, and I said we're in a polar tilt, everybody went, " Oh my God!" And then, as time went on, I began to have ecologists call me and said, " What did you say again? What were you saying? What does it mean?" And so apparently they didn't think it was that crazy, but 26 years certainly gives people enough. I know that seems like a short time, but it certainly gives us enough time to not panic and all run out and go jumping off into something.
+Yeah, except for the fact that he, I think he has, if my memory serves me right, and at my age you don't always know, but he had it a little bit closer than I did. And if you really look back on what Edgar Cayce had, he had it even closer still. I mean, he was really pinpointing around 2002 to 2011. I think what happens is the closer we get. This is certainly no disparaging remark on anybody, but I think the closer we get, the more we can see. I mean, when I was on television maybe 20, 25 years ago, and I said we're in a polar tilt, everybody went, "Oh my God!" And then, as time went on, I began to have ecologists call me and said, "What did you say again? What were you saying? What does it mean?" And so apparently they didn't think it was that crazy, but 26 years certainly gives people enough. I know that seems like a short time, but it certainly gives us enough time to not panic and all run out and go jumping off into something.
 
 [00:51:44] Art Bell:  
 It's true. Atlantis will begin to show itself by 2023.
@@ -584,7 +584,7 @@ Yeah, and I think we're seeing it now. Let's just look at even not so much just 
 A lot of people are faxing me, asking me to have you comment on the end of the Mayan calendar, which what is it? I believe 2012, and they just for some reason stopped their calendar in 2012. A coincidence, or did they stop it for a reason there?
 
 [00:58:05] Sylvia Browne:  
-I think it could have been maybe the same as I am, you know, speaking from this point. Maybe they got to 2012 and said, " Hey, that's far enough," or maybe it just all went blank. I've never seen the end come that quick, but like I do believe, and even Christ said, " No man can really predict the end," and I do believe that. That, but it could have been just the fact that maybe they, their prophets or their seers or whoever it might have been, might have just gone blank at that point, instead because at one point they were quoting the Aztec calendar, Mayan calendar, to be 2002.
+I think it could have been maybe the same as I am, you know, speaking from this point. Maybe they got to 2012 and said, "Hey, that's far enough," or maybe it just all went blank. I've never seen the end come that quick, but like I do believe, and even Christ said, "No man can really predict the end," and I do believe that. That, but it could have been just the fact that maybe they, their prophets or their seers or whoever it might have been, might have just gone blank at that point, instead because at one point they were quoting the Aztec calendar, Mayan calendar, to be 2002.
 
 [00:58:50] Art Bell:  
 Okay, but you said,
@@ -608,7 +608,7 @@ No.
 And I wonder if you imagine that there's a 101-year limit to what you can see, or whether you believe you don't see anything after 2100 because there isn't anything after 2100.
 
 [00:59:13] Sylvia Browne:  
-That's what I've been in such a quandary about, and it really shook me up. I mean, not that the world's coming to an end, because I mean, like I said, the worst thing that happens is that we all go together. But the fact that I never had thought about going that far until Montel said, " Okay, what about 2020? What about 2060? You know, and then okay, then what about the next hundred years?" And all of a sudden, I just sat there and I said, " I really can't see anything," and that sort of made me take notice. And like you asked me earlier, did I try again? Yes, many times, and I've tried to stretch, you know, almost like you're trying to frown it into being, and I can't seem to get any images of anything. It just blanks out on me.
+That's what I've been in such a quandary about, and it really shook me up. I mean, not that the world's coming to an end, because I mean, like I said, the worst thing that happens is that we all go together. But the fact that I never had thought about going that far until Montel said, "Okay, what about 2020? What about 2060? You know, and then okay, then what about the next hundred years?" And all of a sudden, I just sat there and I said, "I really can't see anything," and that sort of made me take notice. And like you asked me earlier, did I try again? Yes, many times, and I've tried to stretch, you know, almost like you're trying to frown it into being, and I can't seem to get any images of anything. It just blanks out on me.
 
 [00:59:59] Art Bell:  
 Which, if you look, Sylvia, if you look 50 years into the future, do you see a cacophony of things? I mean, do you see many
@@ -674,7 +674,7 @@ Oh, I do too. I do too, and I think we've had it for ages and ages. And not just
 You said extraterrestrials, and then you said ultra-terrestrials. What do you mean?
 
 [01:06:27] Sylvia Browne:  
-Well, ultra-terrestrials are what we call the spirit guides. Those are the spirits that have passed. We have a whole conglomeration of entities around us. I'm convinced that we have the ultra-terrestrials, which of course are our guides and our passed over loved ones, and you know, and then we have the extraterrestrials, which are the planetary beings from the other side. I think one of the most fascinating regressions that I ever got into, and it was many, many, many years ago, when I really, really wasn't so much into UFOs and thought, well, they probably are there, but I'm not going to get too excited about it. Where my grandmother, on the other hand, was a great psychic, Missouri, and believed in this thoroughly. I was sort of on the fence about it, and I got a hold of this man who was a very, very respected person, and I was doing a regression on him. And this was at the time, I'm going to date myself, and everybody of course knows I'm 63 anyway. But the Bridey Murphy thing, and I began to ask him. It was nothing more than a weight hypnosis, and he began to tell me about anti-gravitational rods, in which the stones of the pyramids were lifted. And I began to pick up and take notice. And then this man began to speak in this strange, funny, sing-song kind of dialectic thing. And I thought, Oh my God, I've got another Bridey Murphy on my hands, and what the hell am I going to do with that? And I asked him, which I never do with any of my clients, could I please keep this tape? And I ran it up to Stanford to a professor friend of mine who was very deeply into linguistics. And he called me back some time later, and he said, Where did you get this? And I related to him without divulging the person's name, and said, He said, Well, we don't know that much about if you know because after all, cuneiform and hieroglyphics were pictorial language. But he said, " What you have here is what we can figure out phonetically as an ancient dialect." Now this man was a Silicon Valley, you know, person that had no relation to that. And I was so amazed by that that's really what started the ball rolling for me was bringing in 500 people at a time to do regressive therapy on them.
+Well, ultra-terrestrials are what we call the spirit guides. Those are the spirits that have passed. We have a whole conglomeration of entities around us. I'm convinced that we have the ultra-terrestrials, which of course are our guides and our passed over loved ones, and you know, and then we have the extraterrestrials, which are the planetary beings from the other side. I think one of the most fascinating regressions that I ever got into, and it was many, many, many years ago, when I really, really wasn't so much into UFOs and thought, well, they probably are there, but I'm not going to get too excited about it. Where my grandmother, on the other hand, was a great psychic, Missouri, and believed in this thoroughly. I was sort of on the fence about it, and I got a hold of this man who was a very, very respected person, and I was doing a regression on him. And this was at the time, I'm going to date myself, and everybody of course knows I'm 63 anyway. But the Bridey Murphy thing, and I began to ask him. It was nothing more than a weight hypnosis, and he began to tell me about anti-gravitational rods, in which the stones of the pyramids were lifted. And I began to pick up and take notice. And then this man began to speak in this strange, funny, sing-song kind of dialectic thing. And I thought, Oh my God, I've got another Bridey Murphy on my hands, and what the hell am I going to do with that? And I asked him, which I never do with any of my clients, could I please keep this tape? And I ran it up to Stanford to a professor friend of mine who was very deeply into linguistics. And he called me back some time later, and he said, Where did you get this? And I related to him without divulging the person's name, and said, He said, Well, we don't know that much about if you know because after all, cuneiform and hieroglyphics were pictorial language. But he said, "What you have here is what we can figure out phonetically as an ancient dialect." Now this man was a Silicon Valley, you know, person that had no relation to that. And I was so amazed by that that's really what started the ball rolling for me was bringing in 500 people at a time to do regressive therapy on them.
 
 [01:08:44] Art Bell:  
 Well, Sylvia, I stood in front of the Great Pyramid with Dr. Zahi Hawass, and Dr. Hawass makes- minces no bones. He says exactly what he wants to say, and he doesn't suffer fools lightly. And I asked Dr. Hawass about the pyramid, and he showed me how limestone could be split. In fact, he split a five-ton piece in front of me.
@@ -689,7 +689,7 @@ But then, when you finally get down to asking Dr. Hawass exactly how they got al
 Yeah.
 
 [01:09:23] Art Bell:  
-Tons and tons and tons of stones onto the pyramid, his face goes blank, and he says, " Ah, but that is the mystery, isn't it? It's an impossible thing. It could not have been done with technology we have today, much less that which we had."
+Tons and tons and tons of stones onto the pyramid, his face goes blank, and he says, "Ah, but that is the mystery, isn't it? It's an impossible thing. It could not have been done with technology we have today, much less that which we had."
 
 [01:09:44] Sylvia Browne:  
 No, they've tried to duplicate it, as you know. They've tried to duplicate it time and time again. They can't even get the rock down-
@@ -773,7 +773,7 @@ Yeah, you're trying to wrap your mind around a time when we're so time bound her
 Going back for a second to Egypt, which is where we were at the top of the hour. How did they build the pyramid, Sylvia?
 
 [01:15:00] Sylvia Browne:  
-I really do believe. The more I've researched it, and I hate to keep talking about von Däniken, there's certainly much. Not that he wasn't great; he still continued, has continued to write. But I really have accepted the fact, or believe it with all my heart, that they were put there by UFOs or extraterrestrials, whichever way. And it was some type of anti-gravitational rods or molecular displacement of some law of physics that we have no knowledge of, because that to me makes more sense to be able to lift those stones and plant them on there. And it's very much like the Bible says someday the stones will speak. When I was in Egypt and went to Cheops. I said, " My God, it really is almost a symbol of man's ascent, not descent, but ascent." Because as I was walking up into this, you know, this horrible oven-like place, even though it was gigantic and marvelous, I began to see, like murals on the wall, which I later found out there weren't any, but I could see them. It was almost like watching man's passage through the different survival mechanisms of his life, and then getting to the top where the open sarcophagus was.
+I really do believe. The more I've researched it, and I hate to keep talking about von Däniken, there's certainly much. Not that he wasn't great; he still continued, has continued to write. But I really have accepted the fact, or believe it with all my heart, that they were put there by UFOs or extraterrestrials, whichever way. And it was some type of anti-gravitational rods or molecular displacement of some law of physics that we have no knowledge of, because that to me makes more sense to be able to lift those stones and plant them on there. And it's very much like the Bible says someday the stones will speak. When I was in Egypt and went to Cheops. I said, "My God, it really is almost a symbol of man's ascent, not descent, but ascent." Because as I was walking up into this, you know, this horrible oven-like place, even though it was gigantic and marvelous, I began to see, like murals on the wall, which I later found out there weren't any, but I could see them. It was almost like watching man's passage through the different survival mechanisms of his life, and then getting to the top where the open sarcophagus was.
 
 [01:16:18] Art Bell:  
 Yes.
@@ -983,7 +983,7 @@ So I think what we're going to find is the more purest form of Christianity than
 All right. Somebody also asked about families, and that's a good question. Community structures, families. We have mom, dad, the children. We still sort of have that, but it's changing now. And what do you see it moving towards?
 
 [01:29:24] Sylvia Browne:  
-No, I- great hopes for that, and I think that's what's been wrong with the. I even addressed this, not to give a plug, but my book, " The Other Side and Back," is when. What happens is in the gangs. If you notice, it's always the head honcho, which is so called mother figure, the father figure. That should give society a good inclination that the first unit of our culture has broken at the family and being what we think we are or we call ourselves a Christian society. We've broken down that bond, and if we don't repair that, aside from anything else, that'll happen to us in the topography of the world, or the air that we breathe, or whatever. This is going to be the ruination of mankind if we don't pull our families together. Like you said, the mother, the father, the I do know there's. I had to raise the time by myself, which was through no fault of my own. It's the way life deals its hand, but nevertheless, you can try to make the best of that and try to raise your children with some kind of moral upbringing. We have too many latchkey children. We have too many kids that are just out there with no supervision and nobody cares.
+No, I- great hopes for that, and I think that's what's been wrong with the. I even addressed this, not to give a plug, but my book, "The Other Side and Back," is when. What happens is in the gangs. If you notice, it's always the head honcho, which is so called mother figure, the father figure. That should give society a good inclination that the first unit of our culture has broken at the family and being what we think we are or we call ourselves a Christian society. We've broken down that bond, and if we don't repair that, aside from anything else, that'll happen to us in the topography of the world, or the air that we breathe, or whatever. This is going to be the ruination of mankind if we don't pull our families together. Like you said, the mother, the father, the I do know there's. I had to raise the time by myself, which was through no fault of my own. It's the way life deals its hand, but nevertheless, you can try to make the best of that and try to raise your children with some kind of moral upbringing. We have too many latchkey children. We have too many kids that are just out there with no supervision and nobody cares.
 
 [01:30:38] Art Bell:  
 Yes. Oh, your book. Your book is The Other Side and Back.
@@ -1085,7 +1085,7 @@ I don't even know what they look like if I were to meet one. And yet the Bible i
 Right.
 
 [01:33:14] Sylvia Browne:  
-I think that that probably was a way of controlling. You know, I've had people say, " Well, if you teach everybody to be psychic, we'll be out of business." And I think, well, who cares if we all could have a psychic spiritual sense? See, I think for years and years they tried to separate it. It's not separate because if you're truly a psychic, then you truly feel that you have some connection with the Holy Spirit. And I don't mean it as being humble, but I mean it's a great gift, and it has to be guarded very, very closely. You can't ever use it for your own good.
+I think that that probably was a way of controlling. You know, I've had people say, "Well, if you teach everybody to be psychic, we'll be out of business." And I think, well, who cares if we all could have a psychic spiritual sense? See, I think for years and years they tried to separate it. It's not separate because if you're truly a psychic, then you truly feel that you have some connection with the Holy Spirit. And I don't mean it as being humble, but I mean it's a great gift, and it has to be guarded very, very closely. You can't ever use it for your own good.
 
 [01:33:50] Caller 5 (Jenny):  
 Well, that's another thing too. I was going to ask if you've ever found for my friends or people, well, strangers even. I just I've only a few times have heard voices where I thought I was losing my mind. And as I've gotten older, I accept it more.
@@ -1136,13 +1136,13 @@ It's not in a textbook.
 That's right. In college, the pressure would be even greater to be very specifically focused narrowly on an academic acquisition of knowledge.
 
 [01:35:57] Sylvia Browne:  
-Yes. Well, and you said something very valid to me when she said, " I don't know how I know." See, that's what I have to always say to people, and it sounds like such a dumb answer, but I don't know how to explain any other way. "How do you know, Sylvia?" I know because I know, and I don't know how I know it, but I know that I know it from the you know the tip of my toes to the top of my hair. It's just a sense of knowing.
+Yes. Well, and you said something very valid to me when she said, "I don't know how I know." See, that's what I have to always say to people, and it sounds like such a dumb answer, but I don't know how to explain any other way. "How do you know, Sylvia?" I know because I know, and I don't know how I know it, but I know that I know it from the you know the tip of my toes to the top of my hair. It's just a sense of knowing.
 
 [01:36:24] Art Bell:  
 Yeah. So it's not really something you can explain.
 
 [01:36:29] Sylvia Browne:  
-No, and Art, don't you find it amazing that we could be great musicians, we could be great singers, we could have ability to be great artists? Nobody questions that, but then you start talking about something that has to do with the mind, and everybody says, " Oh God, that's crazy."
+No, and Art, don't you find it amazing that we could be great musicians, we could be great singers, we could have ability to be great artists? Nobody questions that, but then you start talking about something that has to do with the mind, and everybody says, "Oh God, that's crazy."
 
 [01:36:43] Art Bell:  
 That's right. Yes, I do. *The Other Side and Back* again, your book. How long has it been out, Sylvia?
@@ -1565,7 +1565,7 @@ No, I don't believe in it honestly myself. I mean, I believe that it exists.
 Oh, it happens. It happened to me once, and it so surprised me. It shocked me, and it was instantaneous. It so shocked me that I popped right. I went right back in my body. But-
 
 [01:57:54] Sylvia Browne:  
-I did not. I wasn't thrilled about it. I did it once during a tantric yoga situation, and I was like you. I popped out, and I said, " Well, I don't like anything where I feel out of control." And for that moment, I really felt out of control, and I thought-
+I did not. I wasn't thrilled about it. I did it once during a tantric yoga situation, and I was like you. I popped out, and I said, "Well, I don't like anything where I feel out of control." And for that moment, I really felt out of control, and I thought-
 
 [01:58:08] Art Bell:  
 Yep.
@@ -1577,7 +1577,7 @@ Yep.
 I don't know if I would say I didn't like it. It was an overwhelming experience, but I was so shocked.
 
 [01:58:19] Sylvia Browne:  
-Mm-hmm. I was too. And as much as I've been in this business, you wouldn't think that anything had shocked me. But to find myself outside of my body, I said, " Oh well, there you are," and I'm going to get myself right back into where I should be.
+Mm-hmm. I was too. And as much as I've been in this business, you wouldn't think that anything had shocked me. But to find myself outside of my body, I said, "Oh well, there you are," and I'm going to get myself right back into where I should be.
 
 [01:58:31] Art Bell:  
 Indeed, west of the Rockies, you're on the air with Sylvia Browne. Good morning.
@@ -1646,7 +1646,7 @@ Well, I think that they're always there. I think it makes it nice though just to
 So it's just a matter of stepping back and.
 
 [02:01:36] Sylvia Browne:  
-That's right. Stepping back. My spirit guide always says, " Please don't be in the body. Try to be above the body." I think we get too earthbound in this body, and I don't mean like we're talking about earlier in a state of astral, but be a little bit removed from. Don't be so earthbound, you know, because it's like illness or anything else. You get too settled in your body, you get too involved in your own aches and pains, you're just miserable. Somebody calls on the phone that's happy and wants to take you out somewhere, and all of a sudden you forget all that and you go out and have a great time.
+That's right. Stepping back. My spirit guide always says, "Please don't be in the body. Try to be above the body." I think we get too earthbound in this body, and I don't mean like we're talking about earlier in a state of astral, but be a little bit removed from. Don't be so earthbound, you know, because it's like illness or anything else. You get too settled in your body, you get too involved in your own aches and pains, you're just miserable. Somebody calls on the phone that's happy and wants to take you out somewhere, and all of a sudden you forget all that and you go out and have a great time.
 
 [02:02:06] Caller 13 (Amy):  
 Right. Well, thank you very much, and I'll be seeing you in Minneapolis in October.
@@ -1718,7 +1718,7 @@ Well, thank you very much.
 Okay, thank you for the call. Have you seen the movie?
 
 [02:06:09] Sylvia Browne:  
-No, but I'm very anxious to see the movie because being a child growing up and seeing, I've seen the trailers and seen people walking around and all that and crying to my grandmother that I saw this spirit or that spirit and she just sort of scoffed it off and said, " Oh, don't be silly. We've all done that." You know, it's very real to me. So I, yeah, I'm going to be very interested to see that movie.
+No, but I'm very anxious to see the movie because being a child growing up and seeing, I've seen the trailers and seen people walking around and all that and crying to my grandmother that I saw this spirit or that spirit and she just sort of scoffed it off and said, "Oh, don't be silly. We've all done that." You know, it's very real to me. So I, yeah, I'm going to be very interested to see that movie.
 
 [02:06:32] Art Bell:  
 Me too. All right, Wildcard Line, you're on the air with Sylvia Browne. Hi.

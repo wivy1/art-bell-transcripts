@@ -200,7 +200,7 @@ Right at $1.3 billion, and again, it makes the chances of a Titan IV. I mean, yo
 Well, it sure as hell did blow up. We all know it was very expensive. Some serious kind of defense satellite. As a matter of fact, I think the Secretary of Defense came out and made a statement that, as a result of the loss of the satellite, the explosion of the Titan, that U.S. national security would not be compromised. Whatever in the world he said that, I don't know. It makes one wonder why you've got to launch something so expensive if it isn't going to make any difference to our national security if it isn't there. However, having said that, let's have you read, if you wouldn't mind, the text of this answering machine message.
 
 [00:23:22] Karl Grossman:  
-Okay. The guy begins, " Hi, I'm calling in regards to the accident on Wednesday involving the Vortex classified satellite being launched by the Titan." I'll make this very brief. I'm a project engineer, and I think the public needs to know there was an RTG power device. That's called a radioisotope thermal electric generator. It's one of these devices, like Cassini with plutonium.
+Okay. The guy begins, "Hi, I'm calling in regards to the accident on Wednesday involving the Vortex classified satellite being launched by the Titan." I'll make this very brief. I'm a project engineer, and I think the public needs to know there was an RTG power device. That's called a radioisotope thermal electric generator. It's one of these devices, like Cassini with plutonium.
 
 [00:23:44] Art Bell:  
 Yes.
@@ -542,7 +542,7 @@ And then I'll say I believe that based on all this information and hundreds and 
 Yes.
 
 [00:50:06] Tricia McGill:  
-And based on that and some really incredible things that people can come back with from their experience, this is the key thing. You see, a lot of people say, " Oh, you know, this is the brain that's starving of oxygen, or these chemicals released to help ease your trauma."
+And based on that and some really incredible things that people can come back with from their experience, this is the key thing. You see, a lot of people say, "Oh, you know, this is the brain that's starving of oxygen, or these chemicals released to help ease your trauma."
 
 [00:50:22] Art Bell:  
 That's right.
@@ -716,7 +716,7 @@ Yeah. Being raised Catholic, she didn't want to try to have anybody help her, so
 Hemorrhaging?
 
 [01:02:12] Tricia McGill:  
-Yeah. Yeah. She hemorrhaged quite badly. Lost a lot of blood. She did call the ambulance, and then she passed out. She was taken into the emergency room, and people started doing a lot of things, you know, the typical emergency room type procedures, trying to save her life. She remembered popping out of her body and floating above her body, watching everybody below, hectically and frantically trying to save her life. At two times during this experience, the doctors had said, " Well, we lost her, and we lost the baby," because she was about three or four months long at that point. I think four months. Right. Anyway, she floated out of her body. She passed through a ceiling fan.
+Yeah. Yeah. She hemorrhaged quite badly. Lost a lot of blood. She did call the ambulance, and then she passed out. She was taken into the emergency room, and people started doing a lot of things, you know, the typical emergency room type procedures, trying to save her life. She remembered popping out of her body and floating above her body, watching everybody below, hectically and frantically trying to save her life. At two times during this experience, the doctors had said, "Well, we lost her, and we lost the baby," because she was about three or four months long at that point. I think four months. Right. Anyway, she floated out of her body. She passed through a ceiling fan.
 
 [01:02:58] Art Bell:  
 Ceiling fan.
@@ -764,7 +764,7 @@ He or the entity, the being of pure light.
 Yes.
 
 [01:05:11] Tricia McGill:  
-Ah, I'm sorry. Did I leave that out? Anyway, she came out of the tunnel and saw the being of light. The being of light basically said to her telepathically, " Do you want to stay or go back?" Well, she immediately fell on her knees in a begging position and said, " I want to stay." Well, then he said, " Watch this." And then there formed a bubble. Inside the bubble, there was a little baby nursing at a woman's breast. She couldn't tell who the woman was because the head was down.
+Ah, I'm sorry. Did I leave that out? Anyway, she came out of the tunnel and saw the being of light. The being of light basically said to her telepathically, "Do you want to stay or go back?" Well, she immediately fell on her knees in a begging position and said, "I want to stay." Well, then he said, "Watch this." And then there formed a bubble. Inside the bubble, there was a little baby nursing at a woman's breast. She couldn't tell who the woman was because the head was down.
 
 [01:05:49] Art Bell:  
 Yes.
@@ -788,13 +788,13 @@ Bond.
 Okay, yes.
 
 [01:06:18] Tricia McGill:  
-Then the child became a teenager, and then a young adult, and then a full-grown man. And she was looking at this person, and she was not sure who this person was, but you know she was, you know, curious, and she said, " Who's that?" And the being of light said, " That's your son, Michael." Well, she didn't have a son, Michael, but she was shown that this could be her son if she did not say she could go back. That this could be her son, the one that she was trying to abort.
+Then the child became a teenager, and then a young adult, and then a full-grown man. And she was looking at this person, and she was not sure who this person was, but you know she was, you know, curious, and she said, "Who's that?" And the being of light said, "That's your son, Michael." Well, she didn't have a son, Michael, but she was shown that this could be her son if she did not say she could go back. That this could be her son, the one that she was trying to abort.
 
 [01:06:51] Art Bell:  
 Got you.
 
 [01:06:52] Tricia McGill:  
-Now in her mind, she was panicking, and she's saying, " But I can't afford. I can barely afford to support myself." And all she was doing was just housecleaning, and this was over me.
+Now in her mind, she was panicking, and she's saying, "But I can't afford. I can barely afford to support myself." And all she was doing was just housecleaning, and this was over me.
 
 [01:07:02] Art Bell:  
 Which was the reason that she was doing this botched abortion on herself in the first place, I presume, right?
@@ -818,25 +818,25 @@ In another city. Well, that just made her feel worse.
 Of course.
 
 [01:07:33] Tricia McGill:  
-And she's trying to struggle and make it on her own. She couldn't stand living with her mother, who was overbearing and extremely religious fanatic. So she ended up going out on her own, getting pregnant in a very poverty like situation. So she's saying, " Oh, I don't know how in the hell I, excuse me, how in the world I can possibly raise this child."
+And she's trying to struggle and make it on her own. She couldn't stand living with her mother, who was overbearing and extremely religious fanatic. So she ended up going out on her own, getting pregnant in a very poverty like situation. So she's saying, "Oh, I don't know how in the hell I, excuse me, how in the world I can possibly raise this child."
 
 [01:07:56] Art Bell:  
 This is not an unusual story, anyway. This is a usual. There's lots of this going on, of course.
 
 [01:08:00] Tricia McGill:  
-Yeah. Well, anyway, she was panicking about this. She felt a little guilty about it, but she was still asking the Being of Light, " How in the world can I manage? I can't. I can barely manage my own life." Then he showed her a picture a man holding like a baby, not a baby, but a toddler's hand, and then she was in the background. So she understood instantly that this was her future husband, that there would be somebody provided in her life to help her with this child. And then she felt an overwhelming sense of guilt that she was trying to murder this child, essentially because she was worried about finances and basically being very selfish, in her opinion. This was her own words. And then pop, she was back in her body, and all the pain and all the anguish and all the everything came right back to her. And there was a nurse standing over her, and this was the only nurse that was in a blue uniform, and she'd seen that woman when she was admitted to the hospital. The one woman in the blue uniform was like the head nurse.
+Yeah. Well, anyway, she was panicking about this. She felt a little guilty about it, but she was still asking the Being of Light, "How in the world can I manage? I can't. I can barely manage my own life." Then he showed her a picture a man holding like a baby, not a baby, but a toddler's hand, and then she was in the background. So she understood instantly that this was her future husband, that there would be somebody provided in her life to help her with this child. And then she felt an overwhelming sense of guilt that she was trying to murder this child, essentially because she was worried about finances and basically being very selfish, in her opinion. This was her own words. And then pop, she was back in her body, and all the pain and all the anguish and all the everything came right back to her. And there was a nurse standing over her, and this was the only nurse that was in a blue uniform, and she'd seen that woman when she was admitted to the hospital. The one woman in the blue uniform was like the head nurse.
 
 [01:09:09] Art Bell:  
 Right.
 
 [01:09:10] Tricia McGill:  
-So she recognized that nurse when she came to, you know, when she was basically over the worst part of her situation. The doctor came in and said, " It's a miracle that we saved your life."
+So she recognized that nurse when she came to, you know, when she was basically over the worst part of her situation. The doctor came in and said, "It's a miracle that we saved your life."
 
 [01:09:22] Art Bell:  
 Sure.
 
 [01:09:22] Tricia McGill:  
-We thought we'd lost you and the baby. I don't understand how. It's an absolute miracle. He kept saying, " It's a miracle that we saved the baby," and she said, " Yes, I know," and his name is going to be Michael. And the doctor kind of looked at her like, " Oh God," you know, slipping out, hallucinating, and so he didn't want to hear about it.
+We thought we'd lost you and the baby. I don't understand how. It's an absolute miracle. He kept saying, "It's a miracle that we saved the baby," and she said, "Yes, I know," and his name is going to be Michael. And the doctor kind of looked at her like, "Oh God," you know, slipping out, hallucinating, and so he didn't want to hear about it.
 
 [01:09:42] Art Bell:  
 Sure.
@@ -986,7 +986,7 @@ Have you interfaced with anybody who has actually done work on brain cell death 
 Yes, absolutely. Yeah, that certainly. Yes, it sounds like that's what's going on.
 
 [01:25:22] Art Bell:  
-So potentially, then, you really could be laying there in the basket, thinking, " Well, here I am in the basket."
+So potentially, then, you really could be laying there in the basket, thinking, "Well, here I am in the basket."
 
 [01:25:30] Jeffrey Long:  
 I suppose conceivably for a little while the brain is very the brain has about as high a dependency on blood flow as any other organ in the body. So once it loses its blood flow, as you would if it's been severed from the body, it's you're talking about a matter of a relatively short number of seconds before you're you would lose consciousness, at least the way we conceive of it medically.
@@ -1073,7 +1073,7 @@ People are certainly more concerned about their spiritual side. All the major re
 Right, and we'll get them in a moment. But she did give us one example of the lady who I think converted. She said to a more liberal religion of some sort.
 
 [01:35:56] Jeffrey Long:  
-Well, she actually remained in the Catholic Church. She started out in the Catholic Church and remained in the Catholic Church, but I think you know across all religions are there's going to be people that are close-minded, that are judgmental, that will hear a person describe a near-death experience and say, " Hey, this is something that is so outside of my personal life experience that this can't be real," and come up with some negative judgment about the near-death experience.
+Well, she actually remained in the Catholic Church. She started out in the Catholic Church and remained in the Catholic Church, but I think you know across all religions are there's going to be people that are close-minded, that are judgmental, that will hear a person describe a near-death experience and say, "Hey, this is something that is so outside of my personal life experience that this can't be real," and come up with some negative judgment about the near-death experience.
 
 [01:36:22] Art Bell:  
 Do you reject the people who came back and said they were in hell?
@@ -1187,7 +1187,7 @@ Yes.
 But he saw in his past life review where he had been egotistical. He had been insufferably boring at times, and he did some things that were kind of like self-serving and greedy, and a lot of these things came up in his past life review, and basically the being of light said it really doesn't matter. What really counts is what's in your heart. You could be the highest of all the high. You could be a pope, for example.
 
 [01:41:26] Art Bell:  
-Or in other words, the being of light told him, " We don't care what your position is in the church."
+Or in other words, the being of light told him, "We don't care what your position is in the church."
 
 [01:41:31] Tricia McGill:  
 That's exactly right. What really counts, and this came as a horrible shock to him, and he didn't even like telling it. But what really counts is, did you live a good life? How did you treat others? What was your intention? Intention counts for a lot. For example, if you go to church three times a week and you do all the right things, but in your heart you think you're better than everyone, if you lord it over them, for example, and act like you know you're so much better and so much more godly. That's the opposite of what God really wants. This is counterproductive to the bigger picture.
@@ -1691,7 +1691,7 @@ If I'm correct on this, Art, I remember when you interviewed Al Taylor.
 Yes,
 
 [02:16:04] Tricia McGill:  
-He said, " Why don't you try it?"
+He said, "Why don't you try it?"
 
 [02:16:06] Art Bell:  
 Yes, exactly.
@@ -1772,7 +1772,7 @@ Let me also add one other thing, if I might. I had lunch yesterday with Dr. Mood
 Right.
 
 [02:21:17] Tricia McGill:  
-And every single one of the staff members that I interviewed, I took an opportunity after lunch to run around and talk to everybody. They were all 100% convinced, beyond a shadow of a doubt, that there is survival of the human spirit after bodily death. They had all seen many cases of people who had what's called the near death vision, where they suddenly perk up, sit up in bed, and say, " Dad," or " Grandpa," or " Mom," or something along this light, and they light up.
+And every single one of the staff members that I interviewed, I took an opportunity after lunch to run around and talk to everybody. They were all 100% convinced, beyond a shadow of a doubt, that there is survival of the human spirit after bodily death. They had all seen many cases of people who had what's called the near death vision, where they suddenly perk up, sit up in bed, and say, "Dad," or " Grandpa," or " Mom," or something along this light, and they light up.
 
 [02:21:51] Art Bell:  
 Doctors, has there ever been a survey of physicians with regard to belief in an afterlife? Forget the religious angle for a second, but has there ever been an official survey in a medical journal or anything?
@@ -1910,13 +1910,13 @@ What you described is exactly right. Right. When I was in the Air Force in Amari
 Okay.
 
 [02:31:06] Art Bell:  
-And so I went in and I saw the doctor. He said, " Oh boy, it's a big lump. We're going to have to operate." And so they did, and it was a big, long, protracted, horrible operation. And they took this out. It was just nothing but a. It turned out to be nothing but a fatty tumor. In those days, they had to send. I was at Amarillo Air Force Base, and I think they sent the tumor. I can't remember. I think the Lackland or not Lackland, some other base, you know, for a biopsy.
+And so I went in and I saw the doctor. He said, "Oh boy, it's a big lump. We're going to have to operate." And so they did, and it was a big, long, protracted, horrible operation. And they took this out. It was just nothing but a. It turned out to be nothing but a fatty tumor. In those days, they had to send. I was at Amarillo Air Force Base, and I think they sent the tumor. I can't remember. I think the Lackland or not Lackland, some other base, you know, for a biopsy.
 
 [02:31:39] Jeffrey Long:  
 Uh-huh.
 
 [02:31:39] Art Bell:  
-And I had to wait several days to find out. Mhm. And he brought me in his office, and sat me down when he got the report, stared at me stone cold, and said, " Well, you got about six months."
+And I had to wait several days to find out. Mhm. And he brought me in his office, and sat me down when he got the report, stared at me stone cold, and said, "Well, you got about six months."
 
 [02:31:52] Jeffrey Long:  
 No, you're kidding, no.
@@ -2003,7 +2003,7 @@ And so I went to the hospital the next day.
 Better hurry.
 
 [02:34:29] Caller 1 (Judy):  
-All right, and she told me that she had died. She said, " Mother, I died," and she said I didn't want to tell Dad because I didn't want to upset him. And she said that she just felt very peaceful when she died, but she told God that she couldn't go then. And I don't know what he said, but she came back into her body. But she told my sister that she told God that she couldn't go because her parents weren't ready yet.
+All right, and she told me that she had died. She said, "Mother, I died," and she said I didn't want to tell Dad because I didn't want to upset him. And she said that she just felt very peaceful when she died, but she told God that she couldn't go then. And I don't know what he said, but she came back into her body. But she told my sister that she told God that she couldn't go because her parents weren't ready yet.
 
 [02:34:55] Art Bell:  
 All right, so
@@ -2438,7 +2438,7 @@ I'm Sharon.
 Sharon, okay. Sharon, you were drowning. Yes. And you felt you said a hand.
 
 [02:58:06] Caller 5 (Sharon):  
-Yes, it was incredible. There was a brief conversation, telling me that I had to be realistic and understand that I wasn't breathing underwater, which I felt I was. And this conversation went back and forth, and so we have to get back up to the surface. I said, I don't want to go. I like us here. It's peaceful. And the conversation went back and forth for a short while, and then finally it said, " You have to go back up. It's not your time yet." And with that, this perception of a large hand that came up and just kind of scooped me up very gently and started to push me towards the surface, and I didn't want to go, so I kept trying to swim out of the hand and go back down.
+Yes, it was incredible. There was a brief conversation, telling me that I had to be realistic and understand that I wasn't breathing underwater, which I felt I was. And this conversation went back and forth, and so we have to get back up to the surface. I said, I don't want to go. I like us here. It's peaceful. And the conversation went back and forth for a short while, and then finally it said, "You have to go back up. It's not your time yet." And with that, this perception of a large hand that came up and just kind of scooped me up very gently and started to push me towards the surface, and I didn't want to go, so I kept trying to swim out of the hand and go back down.
 
 [02:58:46] Art Bell:  
 You fought it,
@@ -2456,7 +2456,7 @@ I just fought it. It was a very-I had been going through a great deal of trauma 
 Dr. McGill, have you heard stories like this?
 
 [02:58:59] Tricia McGill:  
-Oh, yes. Sharon, I got a chance to talk to her on the break a little bit, although we had to scream a lot. Yeah, there's been lots of cases. I don't even know where to start. There's so many cases of that where people have been absolutely guided by some mysterious force, a hand, a gentle nudge. I myself was saved from imminent death in a horrible wreck by the most mysterious magic. Do I have time to talk about that? Yep. Okay, quickly. I was coming back from a ski trip with my husband. Okay. I stopped in the Denny's. We had lunch. I left, and just as I was pulling out of the Denny's, I said, " Oh my gosh, I can't find my prescription sunglasses. I have to run back in and look for them." I looked everywhere, couldn't find them. Jumped back in the car. That took about a total four minutes.
+Oh, yes. Sharon, I got a chance to talk to her on the break a little bit, although we had to scream a lot. Yeah, there's been lots of cases. I don't even know where to start. There's so many cases of that where people have been absolutely guided by some mysterious force, a hand, a gentle nudge. I myself was saved from imminent death in a horrible wreck by the most mysterious magic. Do I have time to talk about that? Yep. Okay, quickly. I was coming back from a ski trip with my husband. Okay. I stopped in the Denny's. We had lunch. I left, and just as I was pulling out of the Denny's, I said, "Oh my gosh, I can't find my prescription sunglasses. I have to run back in and look for them." I looked everywhere, couldn't find them. Jumped back in the car. That took about a total four minutes.
 
 [02:59:51] Art Bell:  
 Right.
@@ -2522,7 +2522,7 @@ Well, it depends if they're an open-minded person.
 Let's say an average psychologist.
 
 [03:02:26] Tricia McGill:  
-The average psychologist. Yes. Would probably walk away with the feeling of God, that was an interesting story, but you know, I don't know what to make of it. They, I don't think. Well, I'm not sure about this. I don't think the average psychologist would dismiss it right offhand and say, " Oh, she's hallucinating."
+The average psychologist. Yes. Would probably walk away with the feeling of God, that was an interesting story, but you know, I don't know what to make of it. They, I don't think. Well, I'm not sure about this. I don't think the average psychologist would dismiss it right offhand and say, "Oh, she's hallucinating."
 
 [03:02:44] Art Bell:  
 All right. All right. Here is one more good question. Then it's back to the phones.
@@ -2795,7 +2795,7 @@ Well, I wanted to tell you quick what it was, and my question to your guests was
 Fire away.
 
 [03:10:37] Caller 7 (Doreen):  
-I fell thirty-five, forty feet. When I hit the ground, there was no break in my consciousness. I passed through it as though it was a curtain, and I was in a dark void speckled like with stars, like deep space or something. And I could see and think, but I couldn't hear or feel anything. And I was very calm. And I thought to myself, " I'm dead, you know, silly me that I kill myself." And then I wondered where I was. And then these different shaped, colored light blobs, blobs of light, came and they started dancing around me. And I didn't know what they were, but I watched them for a few minutes, and then I looked up past them at the stars again, thinking, " Oh man, where am I?" You know, and one of the stars at that moment flared up really bright, and at the same time, feeling came back, and I was staring up into the face of my horse. I'd fallen from a very high barn, and the horse was standing over me, going, " My God, are you alive?" You know, I was wondering if anyone's ever, you know, like, " Where the heck was that?" The only thing I could think of was like that reference. And I'm not religious at all. I'm not a Bible pounder, but you know, do they say the valley of shadow?
+I fell thirty-five, forty feet. When I hit the ground, there was no break in my consciousness. I passed through it as though it was a curtain, and I was in a dark void speckled like with stars, like deep space or something. And I could see and think, but I couldn't hear or feel anything. And I was very calm. And I thought to myself, "I'm dead, you know, silly me that I kill myself." And then I wondered where I was. And then these different shaped, colored light blobs, blobs of light, came and they started dancing around me. And I didn't know what they were, but I watched them for a few minutes, and then I looked up past them at the stars again, thinking, "Oh man, where am I?" You know, and one of the stars at that moment flared up really bright, and at the same time, feeling came back, and I was staring up into the face of my horse. I'd fallen from a very high barn, and the horse was standing over me, going, "My God, are you alive?" You know, I was wondering if anyone's ever, you know, like, "Where the heck was that?" The only thing I could think of was like that reference. And I'm not religious at all. I'm not a Bible pounder, but you know, do they say the valley of shadow?
 
 [03:11:52] Art Bell:  
 I don't know.
@@ -2813,7 +2813,7 @@ Okay. It could be that you were knocked somewhat unconscious and saw stars. That
 Right. I actually thought about that. It. Yeah.
 
 [03:12:31] Tricia McGill:  
-You remember the old, just like the old saying, " There's a light at the end of the tunnel." You might have just been knocked slightly unconscious for a short time and saw stars. But it's possible that you had an NDE to the degree that you went to this void, and then the little stars are actually angelic figures who are somewhat watching over you.
+You remember the old, just like the old saying, "There's a light at the end of the tunnel." You might have just been knocked slightly unconscious for a short time and saw stars. But it's possible that you had an NDE to the degree that you went to this void, and then the little stars are actually angelic figures who are somewhat watching over you.
 
 [03:12:58] Caller 7 (Doreen):  
 There was one other quick thing, if I have time. I don't know if I could.

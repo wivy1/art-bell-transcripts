@@ -83,10 +83,10 @@ Well, there's a couple of reasons. Of course, it depends somewhat on your age, b
 Cuss, that's true. That really is true. I listen to a lot of people, older people, talking on seventy-five meters. You know, sometimes I'll just sit and listen, and it's obvious that these are people connecting with other people that otherwise would be home alone in front of a TV, not talking to a soul.
 
 [00:16:28] Wayne Green:  
-Well, loneliness. Sure, I don't know if you've ever felt it, but sometimes in the past, before we had little handy talkies that we could take along, I go to some city that I hadn't visited before, and I'd sit there in the hotel room and I'd say, " Boy, I wish I had somebody to talk to." Well, so I know what the feeling is, and it's a terrible feeling of loneliness. With amateur radio, if I have my little handy talkie along with me and it fits in my shirt pocket, no matter what city I'm in in the world, I have people to talk to right there.
+Well, loneliness. Sure, I don't know if you've ever felt it, but sometimes in the past, before we had little handy talkies that we could take along, I go to some city that I hadn't visited before, and I'd sit there in the hotel room and I'd say, "Boy, I wish I had somebody to talk to." Well, so I know what the feeling is, and it's a terrible feeling of loneliness. With amateur radio, if I have my little handy talkie along with me and it fits in my shirt pocket, no matter what city I'm in in the world, I have people to talk to right there.
 
 [00:17:02] Art Bell:  
-Another thing people say is, " I can't afford it; it's too expensive." And and and sure enough, Wayne, if you go look through your magazine or QST at the ads, and you were to go out and buy brand new equipment, it's not. It's not cheap.
+Another thing people say is, "I can't afford it; it's too expensive." And and and sure enough, Wayne, if you go look through your magazine or QST at the ads, and you were to go out and buy brand new equipment, it's not. It's not cheap.
 
 [00:17:17] Wayne Green:  
 Well, by golly, you can get yourself a little, you know, a little handy talkie for two meters for around $200, brand new.
@@ -149,13 +149,13 @@ Yeah.
 All right. A lot of people, including somebody who just faxed me, said you're crazy. You've done things over the years that absolutely verifiably have got to put you in the loony bin. Why do people say that about you, Wayne?
 
 [00:21:21] Wayne Green:  
-Well, I think it's because I'm a little bit out of step as far as time goes with everybody else, and I seem to be able to figure out what's going to happen in the future and kind of help the world get there a little bit. And of course, that goes against the grain for an awful lot of people, and they say, " Oh well, he's nuts."
+Well, I think it's because I'm a little bit out of step as far as time goes with everybody else, and I seem to be able to figure out what's going to happen in the future and kind of help the world get there a little bit. And of course, that goes against the grain for an awful lot of people, and they say, "Oh well, he's nuts."
 
 [00:21:41] Art Bell:  
 Yeah,
 
 [00:21:41] Wayne Green:  
-I remember when I started. In you know, when I spotted the idea of repeaters for amateurs, which we now all know comfortably as cellular telephones, I said, " Gee, that's something that I think people are going to really get a lot of fun out of, and it has all kinds of potential for making a major industry."
+I remember when I started. In you know, when I spotted the idea of repeaters for amateurs, which we now all know comfortably as cellular telephones, I said, "Gee, that's something that I think people are going to really get a lot of fun out of, and it has all kinds of potential for making a major industry."
 
 [00:22:04] Art Bell:  
 And
@@ -167,13 +167,13 @@ I started publishing articles one after the other on how to set up these automat
 Now, repeaters are on large buildings or on top of mountains, and they simply allow you with a little handheld, you know, small radio to communicate literally hundreds of miles in many cases.
 
 [00:22:23] Wayne Green:  
-That's right. And so I started publishing articles on how to build those and how to use them, and the readers of my magazine responded enthusiastically, saying, " We don't want to see any more articles on that, or we'll cancel our subscription." And I wrote my editorial. I said, " No, you're wrong." And I published a few hundred more articles.
+That's right. And so I started publishing articles on how to build those and how to use them, and the readers of my magazine responded enthusiastically, saying, "We don't want to see any more articles on that, or we'll cancel our subscription." And I wrote my editorial. I said, "No, you're wrong." And I published a few hundred more articles.
 
 [00:22:44] Art Bell:  
 Why were they afraid of repeaters, Wayne? Why, why were hams scared of repeaters?
 
 [00:22:49] Wayne Green:  
-Well, it wasn't so much scared as, " Oh, that's just baloney," and they weren't used to it, and it's out of the ordinary for them. So, hams
+Well, it wasn't so much scared as, "Oh, that's just baloney," and they weren't used to it, and it's out of the ordinary for them. So, hams
 
 [00:23:00] Art Bell:  
 Had
@@ -215,7 +215,7 @@ And and again, and hate
 Me for it.
 
 [00:24:52] Art Bell:  
-Yeah. Well, a lot of people hated you for what you did with regard to computers. Again, they wrote in, I'm sure, and said, " You keep this up, we're canceling."
+Yeah. Well, a lot of people hated you for what you did with regard to computers. Again, they wrote in, I'm sure, and said, "You keep this up, we're canceling."
 
 [00:25:00] Wayne Green:  
 Oh, sure.
@@ -446,7 +446,7 @@ Well, that makes
 Me crazy.
 
 [00:39:18] Art Bell:  
-Right. In 1989, two research chemists announced they had triggered a nuclear fusion reaction at room temperature, cold fusion. Now, I recall that there was a big hubbub, and I mean, it was sort of like, " Here it comes, the savior for the world, cold fusion, cheap, available power." It was on all the the networks, and then, it all fell apart. Other labs tried to duplicate it. Is my recollection is, and they couldn't. And we had story after story after story saying no, it's a mistake. Cold fusion does not work, and it's still being debated today. But but what do you say? Does cold fusion work?
+Right. In 1989, two research chemists announced they had triggered a nuclear fusion reaction at room temperature, cold fusion. Now, I recall that there was a big hubbub, and I mean, it was sort of like, "Here it comes, the savior for the world, cold fusion, cheap, available power." It was on all the the networks, and then, it all fell apart. Other labs tried to duplicate it. Is my recollection is, and they couldn't. And we had story after story after story saying no, it's a mistake. Cold fusion does not work, and it's still being debated today. But but what do you say? Does cold fusion work?
 
 [00:40:10] Wayne Green:  
 Yes, it works, and boy does it work. And of course, yes, there were a few labs that were unable to duplicate the results that doctors Pons and Fleischmann reported back in 1989. But we found now that some of those labs budge their figures
@@ -878,7 +878,7 @@ Right.
 Anyway, this is fascinating, and so this is real. It works. The people can go see for themselves, try it for themselves, and I guess we need to do something about it.
 
 [00:55:48] Wayne Green:  
-One of the major funders, excuse me, in this field is Toyota, and indeed, doctors Pons and Fleischmann were so humiliated by the media response to the few laboratories that said, " Oh, this is baloney," and of course, the the newspapers love anything negative like that and played it up big. Well, Toyota came along to Pons and Fleischmann and said, " Look, we'll build you the laboratory of your dreams anywhere in the world. Where would you like it?" And they are now in a $25 million laboratory over in the French Riviera. Thank you.
+One of the major funders, excuse me, in this field is Toyota, and indeed, doctors Pons and Fleischmann were so humiliated by the media response to the few laboratories that said, "Oh, this is baloney," and of course, the the newspapers love anything negative like that and played it up big. Well, Toyota came along to Pons and Fleischmann and said, "Look, we'll build you the laboratory of your dreams anywhere in the world. Where would you like it?" And they are now in a $25 million laboratory over in the French Riviera. Thank you.
 
 [00:56:25] Art Bell:  
 Well, they've got good taste. Now, how are they doing? I mean, are we getting any reports, or is it all now proprietary information?
@@ -890,13 +890,13 @@ We were getting reports up until just a little over a year ago, and then all of 
 In
 
 [00:57:02] Wayne Green:  
-An interview, and he held up a bottle about the size of a thermos bottle. And they said, " Well, Dr. Fleischmann, you know how much power can you get out of that little thing?" And he says, " Oh, about ten thousand watts."
+An interview, and he held up a bottle about the size of a thermos bottle. And they said, "Well, Dr. Fleischmann, you know how much power can you get out of that little thing?" And he says, "Oh, about ten thousand watts."
 
 [00:57:13] Art Bell:  
 What?
 
 [00:57:14] Wayne Green:  
-Well, that's enough to run a car. And they said, " Well, yes, but how often do you have to replenish the fuel in there?" He says, " Oh, about every ten to the fifth years, every hundred thousand years."
+Well, that's enough to run a car. And they said, "Well, yes, but how often do you have to replenish the fuel in there?" He says, "Oh, about every ten to the fifth years, every hundred thousand years."
 
 [00:57:25] Art Bell:  
 It's just so disappointing, Wayne, that it's going to be a Toyota or whatever, and not a Chevy or a Ford.
@@ -1022,7 +1022,7 @@ Certainly reported as that, and was reported as that by the Albert Einstein Coll
 All right, let's review what we're talking about. AIDS is a virus. Well, maybe. Well, maybe. Yeah, maybe. Right. All right. So I do think they've isolated it, and they found they say it's a virus. As far as I know, we have never cured a virus. And when people get AIDS, their T cell count begins to drop. The traditional reaction is to give them AZT. As a a matter of fact, there's even been talk in Congress of mandating AZT for a mother who would be pregnant who tests positive.
 
 [01:06:54] Wayne Green:  
-Well, thank you, welcome. That's the company that markets AZT. One of the books you need to read-that's on my list of books-you're crazy if you don't read-is called " Dirty Medicine," and a lot of that is the history of the Welcome Company and their promotion of AZT, which has never shown any sign of helping people with AIDS.
+Well, thank you, welcome. That's the company that markets AZT. One of the books you need to read-that's on my list of books-you're crazy if you don't read-is called "Dirty Medicine," and a lot of that is the history of the Welcome Company and their promotion of AZT, which has never shown any sign of helping people with AIDS.
 
 [01:07:19] Art Bell:  
 All right, I'll tell you. Indeed,
@@ -1058,13 +1058,13 @@ I heard a couple of years ago that a fellow named Bob Beck had come up with a so
 That's remarkable.
 
 [01:10:32] Wayne Green:  
-So Beck promoted this, and I said, " Gee, this sounds like a good idea." So I made copies of his material available, along with a very simple electric circuit to provide the twenty-five volts and to flip it back and forth a few times a second, so that you don't build up any resistance to it.
+So Beck promoted this, and I said, "Gee, this sounds like a good idea." So I made copies of his material available, along with a very simple electric circuit to provide the twenty-five volts and to flip it back and forth a few times a second, so that you don't build up any resistance to it.
 
 [01:10:49] Art Bell:  
 So it's changing polarities. He's
 
 [01:10:51] Wayne Green:  
-Changed polarity back and forth, yeah. And I put this in a booklet and sent out several thousand of these, and kind of waited to hear from anybody that was having success. And I didn't hear very much. I did get a call from a fellow over in France thanking me profusely for saving his son's life, but other than that, I didn't hear much. And so I said, " Gee, you know, does this really work or not?" Because I'm a reporter, not a religious zealot on these things. And then in January, Bob Beck gave a talk down at the Global Sciences Conference in Tampa, and I was on the program too, talking about cold fusion and anything else that was in my mind rattling around. And Bob Beck had the had his unit there, and had a whole sheaf of laboratory reports of people who were in dire's you know dying of AIDS, and then a few weeks later, their T cells were back up, and they were pronounced cured. So that kind of convinced me that well maybe this is working, and so I have rewritten the my booklet and brought it up to date. And in the latest issue of seventy three, the May issue, I have a circuit diagram and the parts list and everything for a very simple what is called a bioelectrofire, which will generate the voltage necessary for this, and do it all electronically. Beck's unit used a little relay to flip back and forth to change the voltage, and we do it with a couple of transistors instead or ICs. So, at any rate, I have upgraded the AIDS booklet as I call it, but of course it works for syphilis, gonorrhea. Epstein Barr, herpes, or just about any other rotten thing that's floating around in the blood. Beck came up with one other. Does
+Changed polarity back and forth, yeah. And I put this in a booklet and sent out several thousand of these, and kind of waited to hear from anybody that was having success. And I didn't hear very much. I did get a call from a fellow over in France thanking me profusely for saving his son's life, but other than that, I didn't hear much. And so I said, "Gee, you know, does this really work or not?" Because I'm a reporter, not a religious zealot on these things. And then in January, Bob Beck gave a talk down at the Global Sciences Conference in Tampa, and I was on the program too, talking about cold fusion and anything else that was in my mind rattling around. And Bob Beck had the had his unit there, and had a whole sheaf of laboratory reports of people who were in dire's you know dying of AIDS, and then a few weeks later, their T cells were back up, and they were pronounced cured. So that kind of convinced me that well maybe this is working, and so I have rewritten the my booklet and brought it up to date. And in the latest issue of seventy three, the May issue, I have a circuit diagram and the parts list and everything for a very simple what is called a bioelectrofire, which will generate the voltage necessary for this, and do it all electronically. Beck's unit used a little relay to flip back and forth to change the voltage, and we do it with a couple of transistors instead or ICs. So, at any rate, I have upgraded the AIDS booklet as I call it, but of course it works for syphilis, gonorrhea. Epstein Barr, herpes, or just about any other rotten thing that's floating around in the blood. Beck came up with one other. Does
 
 [01:12:55] Art Bell:  
 It have any? Does it have any side effects? Negative side effects?
@@ -1304,7 +1304,7 @@ Oh, be darned. Well, I know you're now six O B B. That's right. Right.
 All right. Look, I I have I've taken you all over the map here, Wayne. I want to give you a chance to light up any topic you would like. I know there are some things close to your heart. So
 
 [01:26:29] Wayne Green:  
-Well, indeed. as I say, one of the things that I do is read an awful lot of books, trying to find those that I think that are really important. And for instance, one of my readers sent in a book that he had written and self published, and I found it so fascinating that I called him up and said, " Gee, what else have you written?" And he sent me a second book that he had written called " The Last Skeptic of Science," and it's a fascinating book. And in there, he claims, for instance, that there have never been any ice ages, and he explains why. And he makes an awfully good case, and convinced me. He points out that the moon does not make the tides, and he points out what does, and how you prove that the moon doesn't make tides. And again, it makes awfully good sense. He points out that volcanoes are not fed by
+Well, indeed. as I say, one of the things that I do is read an awful lot of books, trying to find those that I think that are really important. And for instance, one of my readers sent in a book that he had written and self published, and I found it so fascinating that I called him up and said, "Gee, what else have you written?" And he sent me a second book that he had written called "The Last Skeptic of Science," and it's a fascinating book. And in there, he claims, for instance, that there have never been any ice ages, and he explains why. And he makes an awfully good case, and convinced me. He points out that the moon does not make the tides, and he points out what does, and how you prove that the moon doesn't make tides. And again, it makes awfully good sense. He points out that volcanoes are not fed by
 
 [01:27:25] Art Bell:  
 Wait Wait a minute! Wait a minute! Let's back up. The moon doesn't make tides. What does?
@@ -1364,7 +1364,7 @@ Fingerprints is it? Oh yeah, right. Fingerprints of the Gods. Right. Thank you. 
 My wife is plagued
 
 [01:29:20] Wayne Green:  
-With asthma. Well, I have it too. And when I read the book by about immunization, I said, " Oh my gosh, that's what happened to me." I had no allergies and no asthma and so forth until I got my immunization shots. And then all of a sudden, I had sinus trouble, ear trouble, and asthma for the rest of my life. And this fellow in the book, immunization, points out how that these immunization shots are doing this to millions and millions and millions of people.
+With asthma. Well, I have it too. And when I read the book by about immunization, I said, "Oh my gosh, that's what happened to me." I had no allergies and no asthma and so forth until I got my immunization shots. And then all of a sudden, I had sinus trouble, ear trouble, and asthma for the rest of my life. And this fellow in the book, immunization, points out how that these immunization shots are doing this to millions and millions and millions of people.
 
 [01:29:50] Art Bell:  
 Let me tell you though, there's a problem, Wayne. I'm a world traveler, and so are you. You've been all over the world. I'm going to Russia, Scandinavia in August, all over the place, and they won't let you go unless you get the shots, Wayne. You've got to have the shots.
@@ -1403,10 +1403,10 @@ Them. Does that work?
 Oh yeah,
 
 [01:30:35] Art Bell:  
-It does. In other words, you can go to the passport people and the customs people, and you can say, " Look, it's against my religion." Sorry.
+It does. In other words, you can go to the passport people and the customs people, and you can say, "Look, it's against my religion." Sorry.
 
 [01:30:41] Wayne Green:  
-Exactly. No kidding. Well, we have the semi-freedom of religion in this country. Anyway, that's a that was one book that was fascinating, and he just goes into all kinds of things that we've always believed and scientists always believe, and says, " Oh, baloney! Don't believe everything that they tell you." And his other book was called *NASA Mooned America!*, and in there he claims that NASA never went to the moon.
+Exactly. No kidding. Well, we have the semi-freedom of religion in this country. Anyway, that's a that was one book that was fascinating, and he just goes into all kinds of things that we've always believed and scientists always believe, and says, "Oh, baloney! Don't believe everything that they tell you." And his other book was called *NASA Mooned America!*, and in there he claims that NASA never went to the moon.
 
 [01:31:09] Art Bell:  
 Really?
@@ -1418,7 +1418,7 @@ That the whole thing was hooked up just like that movie Capricorn One.
 Yeah.
 
 [01:31:15] Wayne Green:  
-And unfortunately, you know, I went in and I said, " Oh, baloney! What a bunch of crap this is!"
+And unfortunately, you know, I went in and I said, "Oh, baloney! What a bunch of crap this is!"
 
 [01:31:19] Art Bell:  
 Now, look, I interviewed Edgar Mitchell, Apollo fourteen astronaut, the other day. He'd be very upset about this,
@@ -1430,7 +1430,7 @@ Right? Well, I would think he would be.
 So we never went to the moon.
 
 [01:31:29] Wayne Green:  
-That's what this fellow claims, and as I say, I went, I opened the book, saying, " Oh, you know what a bunch of baloney this is going to be." He convinced me.
+That's what this fellow claims, and as I say, I went, I opened the book, saying, "Oh, you know what a bunch of baloney this is going to be." He convinced me.
 
 [01:31:38] Art Bell:  
 I
@@ -1808,7 +1808,7 @@ Well, information, and I have a little booklet here that lists all of the differ
 And
 
 [01:45:30] Wayne Green:  
-Because I keep getting more books, and mostly recommendations from your readers saying, " Hey, you didn't mention this one,"
+Because I keep getting more books, and mostly recommendations from your readers saying, "Hey, you didn't mention this one,"
 
 [01:45:37] Art Bell:  
 Right?
@@ -2146,7 +2146,7 @@ WHAM gets in here very well in New England.
 Oh, okay, Wayne. What's the deal on cancer?
 
 [01:52:33] Wayne Green:  
-Okay, there are a number of excellent books on cancer that I've recommended. First, by any means, is the one by Doctor Comby called " Maximize Immunity," and that I would run not walk to get that book. The Beck device has been reported numerous times to help with cancer. There are just a number of approaches to cancer, none of which are being used by commercial medicine. And as I say, there's a number of books on my list that have to do with that.
+Okay, there are a number of excellent books on cancer that I've recommended. First, by any means, is the one by Doctor Comby called "Maximize Immunity," and that I would run not walk to get that book. The Beck device has been reported numerous times to help with cancer. There are just a number of approaches to cancer, none of which are being used by commercial medicine. And as I say, there's a number of books on my list that have to do with that.
 
 [01:53:12] Art Bell:  
 All right, let me ask you a little bit about a different kind of cancer, skin cancer. There was a report the other day that because of the thinning ozone and exposure to the sun, skin cancers, particularly the awful melanoma, is has just gone up horrendously. Do you give credence to this theory of the thinning ozone?
@@ -2434,7 +2434,7 @@ All right. I know. But
 Do read that book.
 
 [02:03:55] Art Bell:  
-All right. I know it's painful, Wayne, but I've got a whole stack of faxes here saying, " Come on, get them to repeat the cold fusion experiment. We missed the first part of the show." So I'm sorry, but we're going to have to roll over it once more. Cold fusion at home, folks. Here's how you do it, Wayne Green.
+All right. I know it's painful, Wayne, but I've got a whole stack of faxes here saying, "Come on, get them to repeat the cold fusion experiment. We missed the first part of the show." So I'm sorry, but we're going to have to roll over it once more. Cold fusion at home, folks. Here's how you do it, Wayne Green.
 
 [02:04:12] Wayne Green:  
 Okay. Let's see now. You use potassium carbonate in water, and it doesn't make an awful lot of difference what your concentration is, and you have a couple of nickels which you hang into it, put some either solder on or clip leads onto them, but don't have anything but the nickel in the water, and you pass a current through it. And if you have a couple of batteries there, 24 to 30 volts or something like that, will generate enough current so that you can heat that water. You put a thermometer in the water and then a thermometer outside so that you can measure the difference in heat. And you will find after a few hours and maybe a couple of days, it depends on how fast the hydrogen from the liquid goes into the into the nickel, that heat will start being generated and the temperature of the liquid will go way up. And then you want to have a little stir in there to stir it, and that's a simple experiment that you can do on your kitchen table.
@@ -3333,7 +3333,7 @@ All right. Thank you very much.
 Is that it?
 
 [02:34:30] Caller 23 (Steve):  
-My question for you, Mister Green, is about the moon thing and everything. I mean, you you explain a little bit here and there, but basically, you keep coming back to, " Well, why don't you read the book?" Right. I'm sorry, sir. I'm listening to a radio, and I I drive a truck for a living. I okay. You know, I would like to hear more about things. I would just like to hear you explain more because I think you're a very intelligent person. But I would, I I too am inquisitive, but I don't seem to be hearing much from you other than read the book. All right.
+My question for you, Mister Green, is about the moon thing and everything. I mean, you you explain a little bit here and there, but basically, you keep coming back to, "Well, why don't you read the book?" Right. I'm sorry, sir. I'm listening to a radio, and I I drive a truck for a living. I okay. You know, I would like to hear more about things. I would just like to hear you explain more because I think you're a very intelligent person. But I would, I I too am inquisitive, but I don't seem to be hearing much from you other than read the book. All right.
 
 [02:35:01] Wayne Green:  
 Okay. Well, yes, because that that would be the topic for a couple of hours. There's the matter of the sun's heat. Cold does not radiate. You know how a thermos bottle works. and therefore we have this sun's heat because they're there on the moon only in the daytime, and you have to have an enormous cooling system to keep them from boiling. Number two, the solar flares and the solar wind, which cause our aurora, we're protected by the Van Allen belt. As soon as you get out of there, you have a thousand to a million times more radiation than the body can stand, and it takes an estimated six feet of lead to protect you from that. And they didn't have that on any of our trips out there. There's no, let's see now. There's no mention whatever at any time of these astronauts seeing the stars, and yet that's the one thing that's going to really jump out at you once you're outside there. Then there's a matter of the spacesuit pressure. It takes at least five or six pounds per square inch to keep the body from falling apart. And yet, if you have five or six pounds per square inch over our atmospheric pressure, you have something like a a football which doesn't bend. And those suits should look like Michelin men. Then you have the matter of navigation, where they were able to pinpoint navigate over an enormous distance with almost no corrections, which is almost impossible. Then you have the 1967, when this whole thing first got going, and we had 11 astronauts die under strange circumstances, all in one year. Some of them reputed to be causing trouble and maybe blowing the whistle on this. So the book goes through all of these things in great detail.
@@ -3702,7 +3702,7 @@ Well, that makes two of us. So I can't just call Neil Armstrong up because I don
 But I think that'd only be fair because you know I mean that'd have to be a terrible because all the people involved and you know NASA didn't just
 
 [02:51:53] Art Bell:  
-Well my experience with Wayne Green's statements and Richard C. Hoagland's statements and Edgar Mitchell's statements are if you examine them all carefully without quite saying so they're all calling each other liars, right? So I wrote a letter, a little letter that I put up on my I think it's up on my web page. I don't know if it's up there yet or not. However, I said what I feel about all of this, and that is, I don't call anybody a liar. I give people airtime. I gave Richard C. Hoagland a great deal of airtime, and let him say what he wanted to say. Then I gave Edgar Mitchell time and let him say what he wanted to say. And I just now gave Wayne Green time, and let him say what he wanted to say. And that's the way I do interviews. I don't bring people on here to call them liars. I don't do that. I let them come on and say what they want to say, and let you all determine for yourself what the truth is. And that is my style of interviewing. Somebody called me up and said, " Oh, you ought to call him a liar." Well, I don't do that. I don't do that. That's up to you. I allow airtime for the information to be dispensed, and I allow you all to be the the judges of that information. So, there you are, east of the Rockies. You're on the air. Hello.
+Well my experience with Wayne Green's statements and Richard C. Hoagland's statements and Edgar Mitchell's statements are if you examine them all carefully without quite saying so they're all calling each other liars, right? So I wrote a letter, a little letter that I put up on my I think it's up on my web page. I don't know if it's up there yet or not. However, I said what I feel about all of this, and that is, I don't call anybody a liar. I give people airtime. I gave Richard C. Hoagland a great deal of airtime, and let him say what he wanted to say. Then I gave Edgar Mitchell time and let him say what he wanted to say. And I just now gave Wayne Green time, and let him say what he wanted to say. And that's the way I do interviews. I don't bring people on here to call them liars. I don't do that. I let them come on and say what they want to say, and let you all determine for yourself what the truth is. And that is my style of interviewing. Somebody called me up and said, "Oh, you ought to call him a liar." Well, I don't do that. I don't do that. That's up to you. I allow airtime for the information to be dispensed, and I allow you all to be the the judges of that information. So, there you are, east of the Rockies. You're on the air. Hello.
 
 [02:53:20] Caller 29:  
 Hello, Art Bell.
@@ -3717,7 +3717,7 @@ It's JB in Central
 Kentucky. Howdy.
 
 [02:53:24] Caller 29:  
-Howdy. I've been thinking about Richard Holblen and this UFO stuff that we've been you've been talking about lately. And you asked the question, " Why now?" and " What's going on?" and " Where did it come from?" and all that stuff. I have a theory that, and I'm not necessarily into the conspiracy idea, but have a theory, and that is that how else would you or would you solidify a group of people except by presenting to them
+Howdy. I've been thinking about Richard Holblen and this UFO stuff that we've been you've been talking about lately. And you asked the question, "Why now?" and " What's going on?" and " Where did it come from?" and all that stuff. I have a theory that, and I'm not necessarily into the conspiracy idea, but have a theory, and that is that how else would you or would you solidify a group of people except by presenting to them
 
 [02:53:53] Art Bell:  
 A common threat, a common enemy? Yes, indeed.
@@ -3957,7 +3957,7 @@ Phobos, yes.
 Yes.
 
 [03:02:18] Art Bell:  
-All right. Well, yeah. There's nothing in this letter about that. As a matter of fact, though, I've got a request in to Mr. Scallion to find out exactly what it is he said. Actually, in a lot of ways, this is far more important. So, if you'd like to go up to my web page, the Scallion letter is there. If you know somebody with a computer, ask them; they'd be glad to get it for you, I'm sure. And aside from that, it's about a page and a half, and I'll try and get it repeated either Sunday on Dreamland or Monday night, Tuesday morning, when we resume the week. Hey, do you have a cat nearby? Somebody sent me this sound. as a what's called a computer wave file, and I tried it on my cats. I've got a big 17 pounder, you know. And he goes nuts. Absolutely crazy. They sent me email and said, " Try this on your cat." So you know what I did? I put it in Windows. Every time I go into Windows or go out of Windows, I get this cat noise, and it has my cats on the edge of total paranoia. I mean, they are running around from window to window, to area to area, trying to figure out where this sound is coming from. I'm having a blast with it. So get your cat off your lap if you have a cat on your lap right now. Get it off, because here comes the sound once again. Ha ha ha ha! I think that is the sound of a cat getting its tail stepped on. At least that's what it reminds me of. It's severe trauma of some kind or another. One more time. See how your cat responds to that. East of the Rockies, you're on the air.
+All right. Well, yeah. There's nothing in this letter about that. As a matter of fact, though, I've got a request in to Mr. Scallion to find out exactly what it is he said. Actually, in a lot of ways, this is far more important. So, if you'd like to go up to my web page, the Scallion letter is there. If you know somebody with a computer, ask them; they'd be glad to get it for you, I'm sure. And aside from that, it's about a page and a half, and I'll try and get it repeated either Sunday on Dreamland or Monday night, Tuesday morning, when we resume the week. Hey, do you have a cat nearby? Somebody sent me this sound. as a what's called a computer wave file, and I tried it on my cats. I've got a big 17 pounder, you know. And he goes nuts. Absolutely crazy. They sent me email and said, "Try this on your cat." So you know what I did? I put it in Windows. Every time I go into Windows or go out of Windows, I get this cat noise, and it has my cats on the edge of total paranoia. I mean, they are running around from window to window, to area to area, trying to figure out where this sound is coming from. I'm having a blast with it. So get your cat off your lap if you have a cat on your lap right now. Get it off, because here comes the sound once again. Ha ha ha ha! I think that is the sound of a cat getting its tail stepped on. At least that's what it reminds me of. It's severe trauma of some kind or another. One more time. See how your cat responds to that. East of the Rockies, you're on the air.
 
 [03:04:01] Caller 33 (Mike):  
 Hello, Mister Bell. This is Mike in Casper, Wyoming.

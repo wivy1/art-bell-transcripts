@@ -38,13 +38,13 @@ Oh, good heavens! That'll fill up your whole four hours.
 No, let's not do that. Give me the short version.
 
 [00:02:18] Wayne Green:  
-Well, very short version is that back around 1949, I got interested in amateur radio teletype and had a lot of fun with that. And said, " Gee, somebody out there's got to put out a newsletter on this to get more activity."
+Well, very short version is that back around 1949, I got interested in amateur radio teletype and had a lot of fun with that. And said, "Gee, somebody out there's got to put out a newsletter on this to get more activity."
 
 [00:02:35] Art Bell:  
 Ah.
 
 [00:02:36] Wayne Green:  
-And I looked around, and there wasn't someone, so I said, " Oh heck!" And at the time, I was a television director out at WXEL in Cleveland, Ohio, and
+And I looked around, and there wasn't someone, so I said, "Oh heck!" And at the time, I was a television director out at WXEL in Cleveland, Ohio, and
 
 [00:02:47] Wayne Green:  
 They had a mimeograph machine. So I started Amateur Radio Frontiers, a little newsletter for to get people more information about amateur radio teletype, and that grew very quickly. And the next thing I knew, I had a column in CQ magazine, which was one of the two ham magazines at the time.
@@ -316,7 +316,7 @@ Well, never stopped me.
 No, it hasn't. And anybody who's read your editorials in 73 for years knows that you've got a bent gene.
 
 [00:15:56] Wayne Green:  
-Well, I have a couple of them. One of the reasons that I enjoy putting out the magazine so much is that I have this defective gene which says, " Gee, if you're enjoying something, let's get some other people to enjoy it too, and have them have fun." And so that's a big part of my putting out 73 is because I am having so much fun, and I just have to share it.
+Well, I have a couple of them. One of the reasons that I enjoy putting out the magazine so much is that I have this defective gene which says, "Gee, if you're enjoying something, let's get some other people to enjoy it too, and have them have fun." And so that's a big part of my putting out 73 is because I am having so much fun, and I just have to share it.
 
 [00:16:21] Art Bell:  
 Well, look, if somebody wanted to get into ham radio, one of the very first questions you always get is, and it's a it's a valid question these days. I can't afford it. Old
@@ -478,7 +478,7 @@ And they will not, you will not be able to operate on voice on anything but 160 
 Right.
 
 [00:30:19] Wayne Green:  
-Well, the amateur world responded by tens of thousands of hams saying, " I can't go down and take a new test. I've forgotten everything I knew, and that means I'm going to have to learn the code again." And so, tens of thousands of them put their equipment up for sale for ten cents on the dollar. The result was that within one year, over eighty-five percent of the ham distributors in the country, the radio stores went out of business. We had when I started 73 magazine in nineteen sixty. I had over eight hundred and fifty amateur radio stores carrying it on their counters. This hit in nineteen sixty three. By nineteen sixty four, I was down to one hundred and twenty five stores left in the country.
+Well, the amateur world responded by tens of thousands of hams saying, "I can't go down and take a new test. I've forgotten everything I knew, and that means I'm going to have to learn the code again." And so, tens of thousands of them put their equipment up for sale for ten cents on the dollar. The result was that within one year, over eighty-five percent of the ham distributors in the country, the radio stores went out of business. We had when I started 73 magazine in nineteen sixty. I had over eight hundred and fifty amateur radio stores carrying it on their counters. This hit in nineteen sixty three. By nineteen sixty four, I was down to one hundred and twenty five stores left in the country.
 
 [00:31:06] Art Bell:  
 Wow!
@@ -502,7 +502,7 @@ And the sales of amateur equipment dropped 85 percent in one year.
 Wow!
 
 [00:31:36] Wayne Green:  
-So no, that was a great catastrophe. I fought that whole thing for five years, and finally the FCC kind of went halfway and said, " Okay, we'll take half of the frequencies away, but not all of them."
+So no, that was a great catastrophe. I fought that whole thing for five years, and finally the FCC kind of went halfway and said, "Okay, we'll take half of the frequencies away, but not all of them."
 
 [00:31:48] Art Bell:  
 Yes.
@@ -550,7 +550,7 @@ And point out, hey, look, amateur radio teletype is a blast, but here's what you
 You were also, weren't you, Wayne? Early, early on with computers, back in the days when it was almost sacrilegious for a ham magazine to enter into the world of computers at all. You were doing it, and people were raking you over the coals.
 
 [00:34:05] Wayne Green:  
-Oh, sure, but I was used to that. Back, we had this disaster in 1963 called incentive licensing, and up until that time, amateur radio had been growing at 11 percent per year, steadily for 18 years after World War II. And all of a sudden, we went into a negative growth where we were losing hams by the thousands, and this went on for several years. And in 1969, I said, " Hey, this repeater thing looks like this could be real fun, and maybe we can get the amateurs into this." And what repeaters are is automatic relay stations, particularly for the higher the high bands, two meters, where we stick a receiver and a transmitter on top of a mountain or a tall building or a television tower, and it receives the signals on one frequency and then retransmits them on another.
+Oh, sure, but I was used to that. Back, we had this disaster in 1963 called incentive licensing, and up until that time, amateur radio had been growing at 11 percent per year, steadily for 18 years after World War II. And all of a sudden, we went into a negative growth where we were losing hams by the thousands, and this went on for several years. And in 1969, I said, "Hey, this repeater thing looks like this could be real fun, and maybe we can get the amateurs into this." And what repeaters are is automatic relay stations, particularly for the higher the high bands, two meters, where we stick a receiver and a transmitter on top of a mountain or a tall building or a television tower, and it receives the signals on one frequency and then retransmits them on another.
 
 [00:35:05] Art Bell:  
 So you can use a little handheld kind of radio and transmit a long distance.
@@ -562,13 +562,13 @@ Instead of being able to talk maybe a half a mile or so, all of a sudden could t
 Right?
 
 [00:35:16] Wayne Green:  
-And I thought that that would be the savior of amateur radio. So I started publishing articles on how to do this, and I published them by the hundreds. And the readers responded immediately with enthusiasm. They said, " If you publish one more damn article on repeaters, I'm going to cancel my subscription." So, but pretty soon the tide turned, and I began to get more and more letters. Hey, you know, you're right. This is fun. Wow! And by 1972, it was the largest activity in amateur radio in the world. So that's why when the first microcomputer came out in January 1975, I had already published a bunch of articles on computers, and that's why I said, " Hey, I had this success with repeaters." And by the way, it is repeaters and the ham work that made it possible for cellular radio that we have today.
+And I thought that that would be the savior of amateur radio. So I started publishing articles on how to do this, and I published them by the hundreds. And the readers responded immediately with enthusiasm. They said, "If you publish one more damn article on repeaters, I'm going to cancel my subscription." So, but pretty soon the tide turned, and I began to get more and more letters. Hey, you know, you're right. This is fun. Wow! And by 1972, it was the largest activity in amateur radio in the world. So that's why when the first microcomputer came out in January 1975, I had already published a bunch of articles on computers, and that's why I said, "Hey, I had this success with repeaters." And by the way, it is repeaters and the ham work that made it possible for cellular radio that we have today.
 
 [00:36:16] Art Bell:  
 That's a true fact,
 
 [00:36:17] Wayne Green:  
-And because it was so much fun, I loved it. Back in 1970, I was skiing on mountains with my you know out west and up here in New England with my little handie-talkie in my pocket, and I could talk to people for 100 to 200 miles around by way of repeaters. I could make phone calls, and I said, " This is something everybody needs to have. Everybody's going to want this." And the people, the hams in Chicago, developed the cellular system where they had receivers all around the town to receive these mobile and handie-talkies, and then relay them through one master transmitter and up on top of the Sears building. So that was the prototype for cellular radio, and of course many of those hams worked at Motorola, and that didn't hurt. At any rate, when the first microcomputer came on the market, it was a kit put out by a little outfit down in Albuquerque, New Mexico, named MITS, and they were advertising in my magazine. So I said, " Hey, I bet I can do this again," and that's when I started Byte magazine for microcomputers. Right, and sure enough, I was right. That turned out to be one of the largest magazines in the country.
+And because it was so much fun, I loved it. Back in 1970, I was skiing on mountains with my you know out west and up here in New England with my little handie-talkie in my pocket, and I could talk to people for 100 to 200 miles around by way of repeaters. I could make phone calls, and I said, "This is something everybody needs to have. Everybody's going to want this." And the people, the hams in Chicago, developed the cellular system where they had receivers all around the town to receive these mobile and handie-talkies, and then relay them through one master transmitter and up on top of the Sears building. So that was the prototype for cellular radio, and of course many of those hams worked at Motorola, and that didn't hurt. At any rate, when the first microcomputer came on the market, it was a kit put out by a little outfit down in Albuquerque, New Mexico, named MITS, and they were advertising in my magazine. So I said, "Hey, I bet I can do this again," and that's when I started Byte magazine for microcomputers. Right, and sure enough, I was right. That turned out to be one of the largest magazines in the country.
 
 [00:37:36] Art Bell:  
 But then I remember a lot of articles began to sneak sneak into 73 about computers.
@@ -598,13 +598,13 @@ Have you tried slow scan?
 Oh, years ago the old Robot 400. Sure. Oh sure. Years ago.
 
 [00:38:43] Wayne Green:  
-No, I had a lot of fun with that. A little story. When I got word that King Hussein had gotten a ham radio set for Christmas back in 1970, I sent him saying, " Hey, you need somebody to show you how to use that, don't you?"
+No, I had a lot of fun with that. A little story. When I got word that King Hussein had gotten a ham radio set for Christmas back in 1970, I sent him saying, "Hey, you need somebody to show you how to use that, don't you?"
 
 [00:39:04] Art Bell:  
 Did did you really?
 
 [00:39:05] Wayne Green:  
-Yeah, and so I got a telegram back saying, " Yeah, sure, come on over." So I went over to Jordan and sat down with King Hussein for two weeks in the palace and operated JY1 and showed him how to do it. And in the meantime, I also worked thousands and thousands of stations so that he would have less of a a load of people trying to knock him off the air, trying you know, looking for a contact with Jordan because Jordan hadn't been on the air in years.
+Yeah, and so I got a telegram back saying, "Yeah, sure, come on over." So I went over to Jordan and sat down with King Hussein for two weeks in the palace and operated JY1 and showed him how to do it. And in the meantime, I also worked thousands and thousands of stations so that he would have less of a a load of people trying to knock him off the air, trying you know, looking for a contact with Jordan because Jordan hadn't been on the air in years.
 
 [00:39:35] Art Bell:  
 Right,
@@ -622,7 +622,7 @@ So I took a lot of the load off by doing that, and we would sit up all night lon
 An asset to your whole nation, sure.
 
 [00:40:35] Wayne Green:  
-Exactly. So he said, " Well, yeah, that's a pretty good idea." And he rounded up the government, and they had me address the whole government of Jordan. Wow! Sitting around a big table,
+Exactly. So he said, "Well, yeah, that's a pretty good idea." And he rounded up the government, and they had me address the whole government of Jordan. Wow! Sitting around a big table,
 
 [00:40:48] Art Bell:  
 Wayne.
@@ -661,7 +661,7 @@ So all of a sudden the voice broke in. W2NSD, this is Juliet Yankee One, and it 
 Right.
 
 [00:43:28] Wayne Green:  
-He he said he was going to be in Washington few days and would like to meet me, so I went down to Washington and met him at Blair House, and he handed me an envelope with two first class round trip tickets for me and my wife to go to Jordan. He says, " I want you to come over and see what you've done." So we went over, and I met over 400 licensed amateurs, all of them in their teens.
+He he said he was going to be in Washington few days and would like to meet me, so I went down to Washington and met him at Blair House, and he handed me an envelope with two first class round trip tickets for me and my wife to go to Jordan. He says, "I want you to come over and see what you've done." So we went over, and I met over 400 licensed amateurs, all of them in their teens.
 
 [00:43:54] Art Bell:  
 Wow!
@@ -712,7 +712,7 @@ There are a lot of people who think the entire educational system, school system
 Well, it certainly needs that. But then we have a lot of things. We our health system is just as bad. Where health-that's the wrong word for it. Our sickness care system. Well, we'll get into that. It's also the most expensive in the world and one of the least effective.
 
 [00:46:09] Art Bell:  
-I want to lead you into one other area. I know that you've done a lot of research into cold fusion, and published a lot on cold fusion. And what I'll let me tell you what I remember about cold fusion. And now, and you update me from there. There were a couple of guys from Utah, from some university in Utah, said we've got it. We've got cold fusion, and then there was a long pause, and the world scientific community basically said, " No, you don't. We can't duplicate this. Cold fusion is not a reality. It's a bunch of baloney." Dead silent since.
+I want to lead you into one other area. I know that you've done a lot of research into cold fusion, and published a lot on cold fusion. And what I'll let me tell you what I remember about cold fusion. And now, and you update me from there. There were a couple of guys from Utah, from some university in Utah, said we've got it. We've got cold fusion, and then there was a long pause, and the world scientific community basically said, "No, you don't. We can't duplicate this. Cold fusion is not a reality. It's a bunch of baloney." Dead silent since.
 
 [00:46:45] Wayne Green:  
 Well, here we are six years later, and those two chaps, professors Pons and Fleischmann, who were at the University of Utah, are now working for Toyota.
@@ -721,16 +721,16 @@ Well, here we are six years later, and those two chaps, professors Pons and Flei
 Oh.
 
 [00:46:57] Wayne Green:  
-And Toyota came to them and said, " We will give you any amount of money you want for a laboratory anywhere in the world. Where do you want it?" And they are over in the French Riviera, with a dream laboratory, twenty-five million dollar laboratory.
+And Toyota came to them and said, "We will give you any amount of money you want for a laboratory anywhere in the world. Where do you want it?" And they are over in the French Riviera, with a dream laboratory, twenty-five million dollar laboratory.
 
 [00:47:13] Art Bell:  
 Wow.
 
 [00:47:14] Wayne Green:  
-And of a year ago, Professor Fleischmann - and I know both of them quite well - Professor Fleischmann was on Canadian television on a program called Closer to the Sun, and which was about cold fusion. And he was showing a bottle a little bit larger than a thermos bottle. And they said, " Well, now, Professor Fleischmann, you know how much power can you get out of that little thing?" And he said, " Well, about ten thousand watts."
+And of a year ago, Professor Fleischmann - and I know both of them quite well - Professor Fleischmann was on Canadian television on a program called Closer to the Sun, and which was about cold fusion. And he was showing a bottle a little bit larger than a thermos bottle. And they said, "Well, now, Professor Fleischmann, you know how much power can you get out of that little thing?" And he said, "Well, about ten thousand watts."
 
 [00:47:42] Wayne Green:  
-And well, how often do you have to replenish the fuel? He said, " About every ten to the fifth years, every hundred thousand years."
+And well, how often do you have to replenish the fuel? He said, "About every ten to the fifth years, every hundred thousand years."
 
 [00:47:49] Art Bell:  
 Yes.
@@ -774,10 +774,10 @@ So what's wrong with us? Well. another half hour. But I mean, I have proposed so
 Right?
 
 [00:51:11] Wayne Green:  
-At the request of the governor, and I told him at the time, said, " If you point me to this commission, I'm going to raise help." And he said, " Well, that's why I'm appointing you." So, the result of it was that I looked into each of these situations-the healthcare, the education, and so forth, and so on-and wrote a series of papers saying, " Well, now here is what I found." And I had-we held hearings by the dozens and dozens. Here's what I found, and here are some proposed solutions to these.
+At the request of the governor, and I told him at the time, said, "If you point me to this commission, I'm going to raise help." And he said, "Well, that's why I'm appointing you." So, the result of it was that I looked into each of these situations-the healthcare, the education, and so forth, and so on-and wrote a series of papers saying, "Well, now here is what I found." And I had-we held hearings by the dozens and dozens. Here's what I found, and here are some proposed solutions to these.
 
 [00:51:39] Wayne Green:  
-And of course, nobody-I couldn't get people to even read the papers. The legislature. I'd sent them out to the legislature and the governor, and I'd say, " Well, now, did you read this?" Well, I haven't had time to read that yet. And so I finally got fed up and put all of my reports together and published them as a book. And I've been distributing that to anybody that wants to find out that there are some simple, inexpensive solutions to virtually all of our major problems in this country. And I call the book " We the People Declare War on Our Lousy Government." So there is a way to make Congress honest and stop being a bunch of crooks. There is a way to have the bureaus pare themselves down, and for any bureau in the country, any federal or state bureau, to cut itself in half within three years and do it cooperatively and enthusiastically,
+And of course, nobody-I couldn't get people to even read the papers. The legislature. I'd sent them out to the legislature and the governor, and I'd say, "Well, now, did you read this?" Well, I haven't had time to read that yet. And so I finally got fed up and put all of my reports together and published them as a book. And I've been distributing that to anybody that wants to find out that there are some simple, inexpensive solutions to virtually all of our major problems in this country. And I call the book " We the People Declare War on Our Lousy Government." So there is a way to make Congress honest and stop being a bunch of crooks. There is a way to have the bureaus pare themselves down, and for any bureau in the country, any federal or state bureau, to cut itself in half within three years and do it cooperatively and enthusiastically,
 
 [00:52:33] Art Bell:  
 But you can't blame it all on the government, Wayne.
@@ -893,7 +893,7 @@ Yeah, because EMFs also are harmful, and I don't know if you've read much about 
 I've heard that from a lot of people.
 
 [00:58:43] Wayne Green:  
-Right. Well, there's several. There's there's a couple of really good books out on that, and of course, as I say, I recommend. Oh, one of the best books that I read recently is called " Maximize Immunity" by Doctor Bruno Comby, and a French doctor, and he has changed my way of eating completely. So, but there are a whole bunch of these books, and I've got a, as I say, a list of forty nine books that I recommend, and some of them are exciting. For instance, I have one book that explains how you can communicate with animals, and I don't mean just simple communication. I mean in depth.
+Right. Well, there's several. There's there's a couple of really good books out on that, and of course, as I say, I recommend. Oh, one of the best books that I read recently is called "Maximize Immunity" by Doctor Bruno Comby, and a French doctor, and he has changed my way of eating completely. So, but there are a whole bunch of these books, and I've got a, as I say, a list of forty nine books that I recommend, and some of them are exciting. For instance, I have one book that explains how you can communicate with animals, and I don't mean just simple communication. I mean in depth.
 
 [00:59:25] Art Bell:  
 Really?
@@ -1071,7 +1071,7 @@ Well, while I was there, we got on twenty meters and talked with my home station
 Right.
 
 [01:13:37] Wayne Green:  
-And they said, " Hey, while you're there, let's try seventy five meters and see how it goes." So I said, " Oh, that's great." So we went down to seventy five, and my signal there was S nine, strong signal on seventy five meters. So what you're hearing is your signal going all around the world and coming back to you
+And they said, "Hey, while you're there, let's try seventy five meters and see how it goes." So I said, "Oh, that's great." So we went down to seventy five, and my signal there was S nine, strong signal on seventy five meters. So what you're hearing is your signal going all around the world and coming back to you
 
 [01:13:55] Art Bell:  
 On seventy five.
@@ -1341,7 +1341,7 @@ I just haven't had room to print them yet.
 Oh, okay.
 
 [01:25:52] Wayne Green:  
-I'm 32 pages ahead, and I only run four pages a month. I have a book on solutions, proposed solutions to all of our major social problems, called " Declare War," and that's $13 postpaid. And I have Wayne Green's or Uncle Wayne's adventures in world submarine adventures in World War II. The inside story of what it's like to be on a submarine on five war patrols, and almost get killed a few times. And that's seven and a half dollars for sixty-page book.
+I'm 32 pages ahead, and I only run four pages a month. I have a book on solutions, proposed solutions to all of our major social problems, called "Declare War," and that's $13 postpaid. And I have Wayne Green's or Uncle Wayne's adventures in world submarine adventures in World War II. The inside story of what it's like to be on a submarine on five war patrols, and almost get killed a few times. And that's seven and a half dollars for sixty-page book.
 
 [01:26:29] Art Bell:  
 Okay. And
@@ -1446,7 +1446,7 @@ Well, because nobody has done it. I talked with the owners of several of the com
 Right.
 
 [01:29:58] Wayne Green:  
-And I wrote about this in my editorial, and I said, " Well, now ARRL, do something about this. The channels are available. It's a wonderful, an incredibly good emergency system that we could set up." You
+And I wrote about this in my editorial, and I said, "Well, now ARRL, do something about this. The channels are available. It's a wonderful, an incredibly good emergency system that we could set up." You
 
 [01:30:10] Art Bell:  
 Bet.
@@ -1626,7 +1626,7 @@ Well, I've been running radio equipment for probably thirty years. I run a Colli
 Well, yeah, I can. I think Wayne can too. And we did at the beginning of the program. Wayne and I do seem to agree. The airwaves are free, yes, but we don't want them to be anarchy, or they will not be of use to anybody. So there is the FCC and other equivalent organizations around the world that try and bring some order. I mean, if you want to know what anarchy is, listen to the CB band. Would you agree with that, Wayne?
 
 [01:37:22] Wayne Green:  
-Oh, absolutely. No, we do have to have some control over things. It is a scarce and you just can't say, " Oh, okay, everybody do everything they want," because then a few people will hog it.
+Oh, absolutely. No, we do have to have some control over things. It is a scarce and you just can't say, "Oh, okay, everybody do everything they want," because then a few people will hog it.
 
 [01:37:55] Art Bell:  
 East of the Rockies, you're on the air with Wayne Green. Where are you calling from, please?
@@ -1851,7 +1851,7 @@ This is Ray from Southern Oregon on KPNW.
 Yes, sir.
 
 [01:46:59] Caller 15 (Ray):  
-I wanted to get the author of that book, " Kinship with All Life," and the address again for the electric treatment machine that you're talking about.
+I wanted to get the author of that book, "Kinship with All Life," and the address again for the electric treatment machine that you're talking about.
 
 [01:47:10] Art Bell:  
 All right. Let's do it again quickly.
@@ -1998,7 +1998,7 @@ All right, there you are. So it doesn't have to be war. West of the Rockies, you
 Yes, this is Rick from Seattle, Washington, and I've got the classic dumb question: What is the significance of 73 in his magazine?
 
 [01:51:33] Wayne Green:  
-Okay, 73 has to do with the first landline operators out west, the Morse code operators on the landlines, and the gun that opened the West was the Winchester 73. So they signed their messages, " I will you my 73" at the end, and so when the first hams got started, they continued on with that and just headed 73. Makes sense.
+Okay, 73 has to do with the first landline operators out west, the Morse code operators on the landlines, and the gun that opened the West was the Winchester 73. So they signed their messages, "I will you my 73" at the end, and so when the first hams got started, they continued on with that and just headed 73. Makes sense.
 
 [01:51:55] Art Bell:  
 Well, the the modern meaning of 73s is goodbye and best wishes.
@@ -2013,7 +2013,7 @@ Maybe that's and that comes from the gun, huh? That's right. As in goodbye, see 
 No,
 
 [01:52:14] Wayne Green:  
-As well as what they said is, " I will you my 73 Winchester rifle."
+As well as what they said is, "I will you my 73 Winchester rifle."
 
 [01:52:19] Art Bell:  
 I've got you.

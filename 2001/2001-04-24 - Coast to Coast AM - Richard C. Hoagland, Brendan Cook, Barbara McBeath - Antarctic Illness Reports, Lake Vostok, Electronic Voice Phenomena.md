@@ -281,7 +281,7 @@ But if it was radiation,
 If it's radiation sickness, Art, you give them stopgap measures. You get an air flight in there as rapidly as possible. You bring them out. You isolate them. They don't know where these guys are in their own hospital tonight.
 
 [00:19:32] Art Bell:  
-Listen, let me tell you. I got a million emails. Some people said, " Ah, it's nothing more than some Raytheon employees who got fired." I got one that said, " Oh, there was a big bar fight down there. Somebody got drunk." You said two people in critical condition, right?
+Listen, let me tell you. I got a million emails. Some people said, "Ah, it's nothing more than some Raytheon employees who got fired." I got one that said, "Oh, there was a big bar fight down there. Somebody got drunk." You said two people in critical condition, right?
 
 [00:19:47] Richard C. Hoagland:  
 That's what the official spokesperson for Raytheon confirmed tonight.
@@ -314,7 +314,7 @@ Somebody does know. Somebody knows.
 Yeah.
 
 [00:21:37] Richard C. Hoagland:  
-Hopefully they will call you. They will email you. They will email us. We were asked by the way last night after we posted our story on the web. Just go to Enterprise Mission and go to the first new article called " What's Happening at the South Pole."
+Hopefully they will call you. They will email you. They will email us. We were asked by the way last night after we posted our story on the web. Just go to Enterprise Mission and go to the first new article called "What's Happening at the South Pole."
 
 [00:21:50] Art Bell:  
 Yes,
@@ -326,7 +326,7 @@ We were asked to join 70 South.
 Oh, now that's an honor, 70 South, really.
 
 [00:21:57] Richard C. Hoagland:  
-They have put up our story with a link on their site as one of their stories, and they formally asked us today to exchange links so that we will put 70 South on Enterprise, which we have done, and they will put Enterprise on 70 South, which they have done. I see. And that, of course, gets us into the conversation. Merle Sagan said years ago, " It's not whether you're right or wrong, sir. You're not even in the conversation."
+They have put up our story with a link on their site as one of their stories, and they formally asked us today to exchange links so that we will put 70 South on Enterprise, which we have done, and they will put Enterprise on 70 South, which they have done. I see. And that, of course, gets us into the conversation. Merle Sagan said years ago, "It's not whether you're right or wrong, sir. You're not even in the conversation."
 
 [00:22:18] Art Bell:  
 The only problem is every time we say 70 South, the site goes down.
@@ -650,7 +650,7 @@ Yeah.
 And obviously, that would be the place that y'all would go to, along with graveyards. All right, here we go again. Another one.
 
 [00:46:42] Brendan Cook:  
-All right, this next one. This goes along with the children too. This will be a child's voice, and we believe the child is saying, " Can you talk with it?" And it's referring to one of the recorders that we use. Barbara's husband Roger was playing with this recorder, and the child says, " Can you talk with it?"
+All right, this next one. This goes along with the children too. This will be a child's voice, and we believe the child is saying, "Can you talk with it?" And it's referring to one of the recorders that we use. Barbara's husband Roger was playing with this recorder, and the child says, "Can you talk with it?"
 
 [00:47:04] Art Bell:  
 That's what a child would say, huh? All right, let's hear it. This time, I agree completely. Can you talk with it? Is what's being said. I can hear it. Oh my!
@@ -792,7 +792,7 @@ Yeah, we were using you know we used the infrared cameras, and I believe that I 
 All right, let's move on. We're at number four. We've got a long way to go here.
 
 [01:08:36] Barbara McBeath:  
-This was recorded in a beautiful old theater. It's still in operation. They conduct live plays, and in it now, and we were me and Barry, one of the GIS members, were discussing the decor in the lobby of the theater, and I recorded this voice that says, " I like how it was."
+This was recorded in a beautiful old theater. It's still in operation. They conduct live plays, and in it now, and we were me and Barry, one of the GIS members, were discussing the decor in the lobby of the theater, and I recorded this voice that says, "I like how it was."
 
 [01:09:02] Art Bell:  
 I like how it was.
@@ -900,7 +900,7 @@ Oh yeah, it's just, it's amazing when we can get these voices just out of nothin
 Do you have any theories about what kind of existence these, the people who are voicing these things, live? Got any hints? Or maybe I shouldn't be asking you all that question.
 
 [01:15:27] Brendan Cook:  
-No, you know, it'd be strictly guesswork. Yeah. Although when we're out, one of the questions we do ask is, " What is it like where you're at?" And I've heard responses from " It's cold" to " It's hot," or voices or responses that don't even go along with the question we asked.
+No, you know, it'd be strictly guesswork. Yeah. Although when we're out, one of the questions we do ask is, "What is it like where you're at?" And I've heard responses from " It's cold" to " It's hot," or voices or responses that don't even go along with the question we asked.
 
 [01:15:48] Art Bell:  
 Uh huh. A little while ago, I was asking you about emotions, and clearly these beings seem to have emotions, right? And the next track, I guess, would prove that.
@@ -969,7 +969,7 @@ I think it's the state of mind that they are in.
 Right, all right. Where do we go from here? Number eight.
 
 [01:19:35] Barbara McBeath:  
-Number eight. Me and Roger had gone into a cemetery, and we were walking around. And I asked, " Is there anything that I can do for you?" And I recorded this voice. To me, it sounds like it says, " We're fine."
+Number eight. Me and Roger had gone into a cemetery, and we were walking around. And I asked, "Is there anything that I can do for you?" And I recorded this voice. To me, it sounds like it says, "We're fine."
 
 [01:19:55] Art Bell:  
 All right. Oh, I'm not so sure about that. I'm going to have to hear it one more time. I might have heard fine. I'm not sure of that one, folks. I don't know if I hear that, but then again, I don't know what I do hear.
@@ -1059,7 +1059,7 @@ This next one, I believe, it's the same person talking as the very first voice, 
 Right.
 
 [01:35:37] Barbara McBeath:  
-I recorded this voice within ten minutes of the that first one, and what took place? It was in the old Victorian mansion house. The homeowner had two bull or boxers that he had locked up in an upstairs room, and we didn't know that these dogs were there, and someone opened the door and let them out, and they came running. One of them came running up to me, and they were kind of intimidating. And I recorded this voice that says, " I like him."
+I recorded this voice within ten minutes of the that first one, and what took place? It was in the old Victorian mansion house. The homeowner had two bull or boxers that he had locked up in an upstairs room, and we didn't know that these dogs were there, and someone opened the door and let them out, and they came running. One of them came running up to me, and they were kind of intimidating. And I recorded this voice that says, "I like him."
 
 [01:36:17] Art Bell:  
 I like him. All right. Yep, it sounds like I like him. All right, that's what it sounds like.
@@ -1077,7 +1077,7 @@ All right, this one we recorded on an investigation that we were called to by th
 Mm-hmm.
 
 [01:37:09] Brendan Cook:  
-And we were down in the basement, and somebody, for some reason that was from our group, had grabbed one of the empty artillery shells that was down there and set it out in the middle of the floor. I don't know if it was to get a reaction from whatever ghost was supposed to be haunting there, but this is one of the longest EVPs that I've heard. It's almost a full sentence. It's an old guy saying, " I ain't never seen anything that can compare to this."
+And we were down in the basement, and somebody, for some reason that was from our group, had grabbed one of the empty artillery shells that was down there and set it out in the middle of the floor. I don't know if it was to get a reaction from whatever ghost was supposed to be haunting there, but this is one of the longest EVPs that I've heard. It's almost a full sentence. It's an old guy saying, "I ain't never seen anything that can compare to this."
 
 [01:37:36] Art Bell:  
 Really?
@@ -1131,7 +1131,7 @@ Clem and the kids. Yeah.
 All right. Where do we go from here?
 
 [01:39:50] Barbara McBeath:  
-On this one, we were at an old pioneer cemetery, and it was quite cold on this particular night. And Roger had asked Brendan a few times to go and let him get this coat for him out of the car because Brendan didn't have a coat. And you'll hear Roger say, " You should at least go get that coat for you." And Brendan just shook his head no. And this guy says, " What a jerk!" It's kind of a whispery.
+On this one, we were at an old pioneer cemetery, and it was quite cold on this particular night. And Roger had asked Brendan a few times to go and let him get this coat for him out of the car because Brendan didn't have a coat. And you'll hear Roger say, "You should at least go get that coat for you." And Brendan just shook his head no. And this guy says, "What a jerk!" It's kind of a whispery.
 
 [01:40:20] Art Bell:  
 What a jerk! Kind of a whispery. What a jerk! All right, let's see.
@@ -1239,7 +1239,7 @@ They're trapped already.
 Get it in there. Poke sticks at it and see what it does. I don't know. All right, let's move on to the next one here.
 
 [01:45:30] Barbara McBeath:  
-In this next one, me and Roger had gone into a cemetery that we had previously investigated, and there was some people there, and I was about to get out of the car, and Roger, you'll hear him say, " Let them be gone." He wanted me to stay in the car before we started walking around, and this ghost repeats him and says, " Be gone."
+In this next one, me and Roger had gone into a cemetery that we had previously investigated, and there was some people there, and I was about to get out of the car, and Roger, you'll hear him say, "Let them be gone." He wanted me to stay in the car before we started walking around, and this ghost repeats him and says, "Be gone."
 
 [01:45:57] Art Bell:  
 Really? All right, let's see. Be gone. Be gone. Be gone. Ah, be gone. Ah, be gone could be taken a lot of different ways, of course. Yes, they could. Huh. And I would be gone right away as soon as I deciphered that. But most of this, then, you don't find until you get home and sit down. What do you all do? Sit, put this on a table, and just sit there for hours on end, listening to it, or what?
@@ -1356,7 +1356,7 @@ Yes.
 But it would make sense that they would, frankly, be there all the time. All right. Hold on, you two. Brendan Cook and Barbara McBeath from GIS, the Ghost Investigator Society, and boy, mean, think of a jealous, vindictive, angry ghost with some power to slap you, for starters.
 
 [01:53:53] ABC News anchor:  
-From ABC News. I'm Joe Fox. Floods run away in Davenport, Iowa, and in other towns along the Mississippi River. Despite levees and sandbags, flood waters seem to get through. In Davenport, the water is just inches below an all-time record, and it may remain high for a week and a half. They say while they battle the flood along the Mississippi, the mayor of Davenport is furious at comments from the head of FEMA, Joe Allbaugh, who wondered out loud if U.S. taxpayers should be footing the bill for floods in Davenport that he says might have been prevented if they had a flood wall. Mayor Phil Yerington says, " I thought it was an inappropriate comment to make when you don't know anything about our community. You have not been able to see what we've done to respond and keep the damage to a minimum this time. An unobstructed riverfront is who we are. That's our identity." In the meantime, the sandbag levee they worked so hard on in Davenport, Iowa, seems to be holding. They didn't dare shut off the plane's engines. It's almost ninety degrees below zero at the South Pole. They'd never get them started again if they did shut them down, and so while the crew took a ten-hour rest on the ground, the rescue plane's motors continue running. The ski-equipped plane is to take off this morning, airlifting a seriously ill American doctor out to get medical attention. It's a daring rescue from the South Pole, the first ever in the Antarctic winter. They say. The head of the Senate Intelligence Committee says he is shocked by the downing of that plane with American missionaries aboard in Peru, and he says he agrees with the suspension of the U.S. aid program to stop drug trafficking in Peru while the investigation of the incidents carried out. Says Senator Richard Shelby, if the procedures can be improved to where we will not be killing innocent people, I think it's very important to do so. Shelby says he's sure it was a lack of communication between the U.S. drug interdiction program people and the Peruvian Air Force that resulted in that tragic incident. Nevertheless, he says, if something can't be done, maybe that program is in peril. You're listening to ABC News.
+From ABC News. I'm Joe Fox. Floods run away in Davenport, Iowa, and in other towns along the Mississippi River. Despite levees and sandbags, flood waters seem to get through. In Davenport, the water is just inches below an all-time record, and it may remain high for a week and a half. They say while they battle the flood along the Mississippi, the mayor of Davenport is furious at comments from the head of FEMA, Joe Allbaugh, who wondered out loud if U.S. taxpayers should be footing the bill for floods in Davenport that he says might have been prevented if they had a flood wall. Mayor Phil Yerington says, "I thought it was an inappropriate comment to make when you don't know anything about our community. You have not been able to see what we've done to respond and keep the damage to a minimum this time. An unobstructed riverfront is who we are. That's our identity." In the meantime, the sandbag levee they worked so hard on in Davenport, Iowa, seems to be holding. They didn't dare shut off the plane's engines. It's almost ninety degrees below zero at the South Pole. They'd never get them started again if they did shut them down, and so while the crew took a ten-hour rest on the ground, the rescue plane's motors continue running. The ski-equipped plane is to take off this morning, airlifting a seriously ill American doctor out to get medical attention. It's a daring rescue from the South Pole, the first ever in the Antarctic winter. They say. The head of the Senate Intelligence Committee says he is shocked by the downing of that plane with American missionaries aboard in Peru, and he says he agrees with the suspension of the U.S. aid program to stop drug trafficking in Peru while the investigation of the incidents carried out. Says Senator Richard Shelby, if the procedures can be improved to where we will not be killing innocent people, I think it's very important to do so. Shelby says he's sure it was a lack of communication between the U.S. drug interdiction program people and the Peruvian Air Force that resulted in that tragic incident. Nevertheless, he says, if something can't be done, maybe that program is in peril. You're listening to ABC News.
 
 [02:00:45] Ross Mitchell:  
 West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1404,7 +1404,7 @@ I say a little dissension in the troops there.
 Well, no, I thought it was just kind of a playful. Oh, I see. You know, I mean, it wasn't hard enough to really hurt it. Left a little bit of a mark, but
 
 [02:06:16] Art Bell:  
-Well, that's hard. It was it. That's hard enough. I mean, here's Amber in Utah. Amber says, " Gosh, a ghost would slap him, and they don't consider that harmful." I think telling people to head on out is asking for trouble and putting people in harm's way from the dead or the living. Well, that may be. And here's one that a lot of people are asking, and then we'll go back to the CD. Have Brendan and Barbara ever recorded animal ghosts?
+Well, that's hard. It was it. That's hard enough. I mean, here's Amber in Utah. Amber says, "Gosh, a ghost would slap him, and they don't consider that harmful." I think telling people to head on out is asking for trouble and putting people in harm's way from the dead or the living. Well, that may be. And here's one that a lot of people are asking, and then we'll go back to the CD. Have Brendan and Barbara ever recorded animal ghosts?
 
 [02:06:47] Brendan Cook:  
 I don't know if we have.
@@ -1428,7 +1428,7 @@ All right. I'll set this one up, and I think you're going to like this one. This
 All right.
 
 [02:08:01] Brendan Cook:  
-We were talking about somebody that we used to go out and do ghost investigations with, and Barbara had said, " Good, she can keep herself busy." And directly after, we were in a cemetery when we recorded this, and directly after she says that, you hear a voice say, " Good, she can come down here."
+We were talking about somebody that we used to go out and do ghost investigations with, and Barbara had said, "Good, she can keep herself busy." And directly after, we were in a cemetery when we recorded this, and directly after she says that, you hear a voice say, "Good, she can come down here."
 
 [02:08:20] Art Bell:  
 Ha ha ha ha! Oh oh oh oh oh! Oh great, here we go. Keep it fast, baby.
@@ -1458,7 +1458,7 @@ Yes.
 Now I still claim to have the freakiest down here of them all, the Siberian hole, and I've been begged to play it, so I will. If you guys were to record something like this, I wonder. Well, I just wonder. To be recorded from a microphone lowered into a hole in Siberia. Now, if you came away with a tape like that, what would you think? It'd be extremely interesting. I'll give you that. So I don't know about down here, but okay. Onward, number sixteen. Who wants to do this one?
 
 [02:10:21] Barbara McBeath:  
-Well, this one we recorded in a cemetery, and I think it sounds quite. I felt really bad when I heard this one because it sounds to me like it was a self-realization of this person that they realized that they were dead. We were talking about some pictures that we had gotten, and this voice says, " I'm completely dead."
+Well, this one we recorded in a cemetery, and I think it sounds quite. I felt really bad when I heard this one because it sounds to me like it was a self-realization of this person that they realized that they were dead. We were talking about some pictures that we had gotten, and this voice says, "I'm completely dead."
 
 [02:10:48] Art Bell:  
 Oh my! Really? All right. Let's see. Let's see what we've got here.
@@ -1506,7 +1506,7 @@ I don't know. I've interviewed a funeral director, and he said he was telling me
 You would think that a suicide ghost would understand, perhaps better than most. Why? I hear she was there, having planned the act.
 
 [02:14:21] Barbara McBeath:  
-Especially well, especially if it's an accidental suicide, you'd be in a panic, thinking, " My God, I don't want this to happen." You know, I didn't mean for this to happen.
+Especially well, especially if it's an accidental suicide, you'd be in a panic, thinking, "My God, I don't want this to happen." You know, I didn't mean for this to happen.
 
 [02:14:30] Art Bell:  
 Well, I don't. I'm not sure what an accidental suicide is.
@@ -1518,10 +1518,10 @@ Well, he was in a sleeping bag, inhaling some kind of a drug, and it.
 Oh, I guess that that would fit into that class. I guess. Yeah, I see what you're saying. I guess that could be true. All right, onward number seventeen.
 
 [02:14:55] Brendan Cook:  
-All right. This one was also recorded in a cemetery, and in this clip, you're going to hear Barbara say what we say after every investigation. Or ever after every investigation, we always tell them that they're not welcome to come home with us and they have to stay where they're at. And in this clip, you'll hear Barbara say, " Don't come with us. You're not welcome to go. Stay here at your home." And what's interesting is the voice responds, " Face me." But Barbara, and she was in her car at this time. Barbara was facing directly forward out the windshield, and it's almost like this voice was coming from behind them.
+All right. This one was also recorded in a cemetery, and in this clip, you're going to hear Barbara say what we say after every investigation. Or ever after every investigation, we always tell them that they're not welcome to come home with us and they have to stay where they're at. And in this clip, you'll hear Barbara say, "Don't come with us. You're not welcome to go. Stay here at your home." And what's interesting is the voice responds, "Face me." But Barbara, and she was in her car at this time. Barbara was facing directly forward out the windshield, and it's almost like this voice was coming from behind them.
 
 [02:15:32] Art Bell:  
-And the voice is going to say, " Face me."
+And the voice is going to say, "Face me."
 
 [02:15:34] Brendan Cook:  
 Exactly.
@@ -1572,7 +1572,7 @@ Yeah, so far. Although there is one hospital that'll be torn down. They're build
 That would be a fertile source of possible disincarnate. Oh, the whole thing just kills me. All right, onward, number eighteen.
 
 [02:18:23] Barbara McBeath:  
-This one, I had asked if I was. It was dark, and my night vision is horrible. And I had asked if I was going in the right direction, and this voice responds and says, " Yeah, you are." And then there's kind of a like a pig snorting sound. I don't know what in the world that was.
+This one, I had asked if I was. It was dark, and my night vision is horrible. And I had asked if I was going in the right direction, and this voice responds and says, "Yeah, you are." And then there's kind of a like a pig snorting sound. I don't know what in the world that was.
 
 [02:18:44] Art Bell:  
 Oh, a pig snorting sound. In other words, it says yeah you are, as in going the right direction. Then a pig snorting sound. Oh yeah, there is a kind of a sound after that. I don't know if it's a pig snort. It's almost as though it's attached to the voice.
@@ -1671,7 +1671,7 @@ But we get these voices directly after asking a question, and that's still, I me
 I've got to agree with you. It's simply too coincidental. I've, my, my, my. All right. Here we go again. Anyway, we are at number twenty.
 
 [02:34:03] Barbara McBeath:  
-This one we were at a private residence. It's an old farm. It was a working farm up until about maybe five years ago, and the grandsons inherited this property from their grandfather. And me and Roger were in a one of the little houses on the property, and Roger had asked me what time we had arrived there, and I said at about five. You'll hear me say about five, and there's this voice that responds. It's kind of a singsongy voice, and it and I believe it says, " Yes, she did."
+This one we were at a private residence. It's an old farm. It was a working farm up until about maybe five years ago, and the grandsons inherited this property from their grandfather. And me and Roger were in a one of the little houses on the property, and Roger had asked me what time we had arrived there, and I said at about five. You'll hear me say about five, and there's this voice that responds. It's kind of a singsongy voice, and it and I believe it says, "Yes, she did."
 
 [02:34:44] Art Bell:  
 Yes, she did. All right. Yes, she did. Yes, she did. Yes, she did. It does sound like yes, she did. But remember, a little while ago we talked about time.
@@ -1809,7 +1809,7 @@ Yes, I mean any kind of research to see what kind of response we get. We are wil
 Well, there's one number twenty two.
 
 [02:42:37] Barbara McBeath:  
-This one was recorded by Barry, and we were investigating an old historic hotel, the Ben Lomond Hotel. They're quite proud of their ghost, and in fact, the manager of the hotel he has been documenting ghost experiences from clients and from staff there for last several years. And Barry and Brendan and Jenny were in one of the rooms, and Barry recorded this voice saying, " Give me all the money."
+This one was recorded by Barry, and we were investigating an old historic hotel, the Ben Lomond Hotel. They're quite proud of their ghost, and in fact, the manager of the hotel he has been documenting ghost experiences from clients and from staff there for last several years. And Barry and Brendan and Jenny were in one of the rooms, and Barry recorded this voice saying, "Give me all the money."
 
 [02:43:13] Art Bell:  
 Give me all the money. Give me all the money. All right. Give me all the money. Give me all the money. Oh, that's exactly what it's saying. It's give me all the money. Now that too is very troubling because you just wouldn't expect to hear from the other side where money would be the last thing you would ever consider, right? Because you don't need it anymore, because you don't have any physical needs anymore, and yet. So how do you all rationalize that one?
@@ -1869,7 +1869,7 @@ Yeah,
 Excellent idea. Absolutely an excellent idea. All right, number twenty four.
 
 [02:46:45] Barbara McBeath:  
-This one was recorded at a abandoned military hospital, and I had stepped outside to go get some more video equipment, and from this building. And everybody else in the building hadn't heard me say I was going outside, so they didn't know where I was. It was a three story building, and it had been vandalized quite bad, and two of the members had stepped outside after they'd been looking for me in this building, and saw that I was outside, and they hollered that I was out there. And Zane, one of the guys that was with us, said, " Oh, thank God! I was so scared." And this voice was recorded saying, " You little murdering tramps," and he sounds quite deranged.
+This one was recorded at a abandoned military hospital, and I had stepped outside to go get some more video equipment, and from this building. And everybody else in the building hadn't heard me say I was going outside, so they didn't know where I was. It was a three story building, and it had been vandalized quite bad, and two of the members had stepped outside after they'd been looking for me in this building, and saw that I was outside, and they hollered that I was out there. And Zane, one of the guys that was with us, said, "Oh, thank God! I was so scared." And this voice was recorded saying, "You little murdering tramps," and he sounds quite deranged.
 
 [02:47:40] Art Bell:  
 You little murdering tramps. All right. Okay. Oh, that one's not good. That one's not good. Bad. Very bad, very bad, very.
@@ -1881,7 +1881,7 @@ Sounds quite psychotic.
 Yeah, psychotic, absolutely psychotic spirits. Huh. All right, we have one last on this program and a series of programs, and this one is what?
 
 [02:48:20] Brendan Cook:  
-Well, this one I actually put at the end just for you. Oh, great! I think you should like this. I know you've heard this before. This was recorded in a cemetery that we go to quite a lot, and Barbara had recorded a voice earlier in the cemetery, and we were all kind of gathered around her trying to figure out what this voice was saying. She was playing it back for us, and as she was playing this back, somebody else recorded this voice saying, " It says Arthur."
+Well, this one I actually put at the end just for you. Oh, great! I think you should like this. I know you've heard this before. This was recorded in a cemetery that we go to quite a lot, and Barbara had recorded a voice earlier in the cemetery, and we were all kind of gathered around her trying to figure out what this voice was saying. She was playing it back for us, and as she was playing this back, somebody else recorded this voice saying, "It says Arthur."
 
 [02:48:50] Art Bell:  
 Great. I have a day of unrelenting nightmares in the afternoon, and you get this for me. Great. Here we are. That's just great. That's just great. All right, folks. So all they've got, they're not selling anything. They don't have any book to sell, and that should worry you all. Now, you might want to email them, and if you want to ask questions about the phenomena that have not been answered tonight, want to do it yourself, want to become involved, I don't know. Their email address is G-I-S, as in Ghost Investigator Society, at ghostpix, G-H-O-S-T-P-I-X dot com, and you don't mind getting email, huh?
@@ -1890,7 +1890,7 @@ Great. I have a day of unrelenting nightmares in the afternoon, and you get this
 Oh no, no, it's great to see what people think about what's going on.
 
 [02:49:48] Art Bell:  
-Just very quickly, what kind of reactions do you get? Yeah, I'm sure you get people saying, " Oh, what a bunch of BS," right?
+Just very quickly, what kind of reactions do you get? Yeah, I'm sure you get people saying, "Oh, what a bunch of BS," right?
 
 [02:49:54] Brendan Cook:  
 Oh yeah, of course we do.
