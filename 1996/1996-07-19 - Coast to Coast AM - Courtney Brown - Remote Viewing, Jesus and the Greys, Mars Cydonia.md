@@ -1099,7 +1099,7 @@ Okay, since time is short, I want to ask. I've had Graham Hancock on my program,
 [02:12:38] Courtney Brown:  
 Well, the Martian Cydonia complex, where the pyramid is, as well as the the face and so on like that. Those are clearly the ruins of an ancient Martian city. We send people there all the time. It's one of our favorite spots to send people because it's such a clear target. We send them back in time to the time when that place was actually active, and in fact, you see people running around, people doing things that you can actually see the city in dismay when a volcano erupts nearby and
 
-[02:13:03] Unknown Speaker 6:  
+[02:13:03] Art Bell:  
 Really,
 
 [02:13:04] Courtney Brown:  
