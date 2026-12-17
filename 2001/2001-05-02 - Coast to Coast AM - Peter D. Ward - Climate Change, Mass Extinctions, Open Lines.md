@@ -401,10 +401,10 @@ Well, you know the one thing you said before about the scientists. You know, lik
 I don't. Right. All right. Have a good night, sir. We certainly agree. Coming next, mass extinctions. They've happened before. Will they happen again? What do you think?
 
 [00:44:36] Art Bell:  
-Top of the morning, or whatever time of day it is to you. I am Art Bell. Coming up in a moment, Professor Peter D. Ward, who wrote a book with the elegant title *Rivers in Time*. Oh, I really like that title, *Rivers in Time: The Search for Clues to Earth's Mass Extinctions*. It fits quite well, I think you'll find, into a lot of what we've talked about on this program. The professor has traveled the earth in search of clues to what's happened before we got here and may occur, if you want to think about it this way, after we're gone. So that's what's coming up. If you'll just stay exactly where you are, this is Coast to Coast AM.
+Top of the morning, or whatever time of day it is to you. I am Art Bell. Coming up in a moment, Professor Peter D. Ward, who wrote a book with the elegant title *Rivers in Time*. Oh, I really like that title, *Rivers in Time: The Search for Clues to Earth's Mass Extinctions*. It fits quite well, I think you'll find, into a lot of what we've talked about on this program. The professor has traveled the earth in search of clues to what's happened before we got here and may occur, if you want to think about it this way, after we're gone. So that's what's coming up if you'll just stay exactly where you are. This is Coast to Coast AM.
 
 [00:46:50] Art Bell:  
-Here we go, folks. Here comes the professor. He is Professor Peter D. Ward. He is a professor of geological sciences at the University of Washington, Seattle. He is author of many books, including *Rare Earth*, *In Search of Nautilus*, *The End of Evolution*. It was finalist for the Los Angeles Times Book Award. *On Methuselah's Trail*, which won the Paleontological Society's Golden Trilobite Award for the best popular science book of 1992. Here is Professor Ward. Professor, welcome.
+Here we go, folks. Here comes the professor. He is Professor Peter D. Ward. He is a professor of geological sciences at the University of Washington, Seattle. He is author of many books, including *Rare Earth*, *In Search of Nautilus*, *The End of Evolution* (it was a finalist for the Los Angeles Times Book Award), and *On Methuselah's Trail*, which won the Paleontological Society's Golden Trilobite Award for the best popular science book of 1992. Here is Professor Ward. Professor, welcome.
 
 [00:47:36] Peter D. Ward:  
 Hey, thanks, Art.
@@ -425,7 +425,7 @@ Yes, this is NASA's new big thing. It's called the NASA Astrobiology Institute.
 Uh-huh. So we're good friends here with NASA.
 
 [00:48:00] Peter D. Ward:  
-I'm getting to be.
+Well, I'm getting to be.
 
 [00:48:00] Art Bell:  
 You take the position- I really like your book title, "Rivers in Time." That's really good.
