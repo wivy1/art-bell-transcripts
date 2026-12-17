@@ -2211,10 +2211,10 @@ You're not tied to any of the topics that I've laid out for you. Just a few thin
 Radio Free America.
 
 [01:50:33] Art Bell:  
-Hello there,
+Hello there.
 
 [01:50:34] Caller 21:  
-Art. Listen, you know you've been talking about if you Linda was going up to Washington with a peaceful protest, you'd join in.
+Art, listen, you know you've been talking about if you Linda was going up to Washington with a peaceful protest, you'd join in.
 
 [01:50:44] Art Bell:  
 That's what I've said. Yes.
