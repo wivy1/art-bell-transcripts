@@ -653,7 +653,7 @@ Today we launch one of the largest land preservation efforts in America's histor
 [00:52:30] Jason Walker:  
 American and Colombian drug agents have broken up a massive drug trafficking organization. The group allegedly moved 20 to 30 tons of cocaine each month into the United States. More heavy losses on Wall Street Wednesday for the second day in a row. The Dow is off 185 points at 10,232. 821 million shares traded. The Nasdaq was down 71 points for the day at 2801. Jason Walker with news on the USA Radio Network.
 
-[00:53:03] Ross Mitchell:  
+[00:53:03] Ross Mitchell (recording):  
 Have you subscribed to the After Dark newsletter? What are you waiting for? After Dark is full of all the fun stuff you love about this program. Killer viruses, toxic contrails, dire prophecies, visions of the afterlife, and much more. There's Y2K information, articles on recent guests, and editorials from Art himself. Call toll free 888-727-5505 to subscribe right now. For only $39.95 a year, you'll receive After Dark every month, full of color pictures and articles you can't find in any other magazine or on Art's website. Give it as a gift. It's great reading, and your favorite Art Bell fan will love it. Do it right now by dialing toll free 1-888-727-5505. That's 1-888-727-5505. A one year subscription is only $39.95 for twelve monthly issues. Two years is $64.90. Call right now 1-888-727-5505. Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:55:11] Art Bell:  
@@ -933,8 +933,8 @@ All right, hold it right there for a moment, Ellen, and we'll be right back. It'
 [01:17:04] Ross Mitchell:  
 Wake up in the morning and ask, "Was that a dream, or was that Art Bell?" Well, here's how to keep track of the strange things you hear on this program with Art Bell's After Dark newsletter for only $39.95, After Dark helps you see in print before your very eyes what you hear about on our show. Amazing articles, color pictures, evidence. Plus, you'll get Art's monthly article where Art gets up close and personal. You don't always hear this stuff on the air or see it on Art's website `www.artbell.com`. Subscribe now for the new and improved look of After Dark. Call toll free 1-888-727-5505. That's 1-888-727-5505. A one year subscription is only $39.95 for twelve monthly issues. This is not a weird dream. After Dark is very real. Call right now 1-888-727-5505.
 
-[01:22:39] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222.
+[01:22:39] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222.
 
 [01:22:55] Art Bell:  
 Good morning, everybody. Dr. Ellen Crystall is here. She has two thousand photographs of UFOs. Two thousand photographs, mind you. We'll continue with her in a moment. She's had close encounters, close enough to actually touch a spacecraft. She's back in New York. And so, more of Ellen Crystall coming up in a moment.
@@ -1430,10 +1430,10 @@ Trade and farming are the main focus of the WTO's agenda, President Clinton said
 [01:52:39] Jason Walker:  
 Wilt Chamberlain will be laid to rest Saturday in Los Angeles. The basketball Hall of Famer died Tuesday from congestive heart failure at the age of 63. More heavy losses on Wall Street Wednesday. The Dow was off 185 points. The Nasdaq was down nearly 72 points. Jason Walker with news on the USA Radio Network.
 
-[01:53:03] Ross Mitchell:  
+[01:53:03] Ross Mitchell (recording):  
 Only After Dark brings you the most thought provoking and mind bending stories from the other side. In print, the October issue of After Dark takes you into the world of vampires. Learn vampire myth and vampire absolute truth. Then read about a secret Navy Y2K report. You'll listen to government reports of compliance with a whole new skepticism. You'll find real evidence of an ancient UFO incident in China, which has been preserved and chronicled in an amazing archaeological find. Subscribe now by calling 1-888-727-5505. Order today and you'll also receive a special gift, Art Bell: The First Thousand Years, a two-hour audio cassette showcasing some of Art's most memorable broadcasts. One year, twelve issues of After Dark plus that great Art Bell audio tape are just $39.95. Call now to start your subscription with the October issue. That's 888-727-5505.
 
-[01:54:31] Ross Mitchell:  
+[01:54:31] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:55:03] Art Bell:  
@@ -1873,7 +1873,7 @@ All right, listen, we've got to hold that. Hold it right. Stay right there, and 
 [02:17:03] Ross Mitchell:  
 Weird stuff on the radio. Art Bell wrote the book. Actually, Art really did write the book. His bestseller, The Quickening. Art's also behind one of the hottest websites on the internet. `ArtBell.com`. It should come as no surprise to you that Art Bell has a radical newsletter as well. It's called After Dark. It's not the internet. It's not a newsstand. It's not to be missed. To subscribe, call 1-888-727-5505. After Dark is chock full of beautiful color photos, detailed articles on the very subjects that fascinate Art, and articles written by who else but Art. A one year subscription is only $39.95 for twelve monthly issues. Call toll free 1-888-727-5505. We've never looked this good. Call right now 1-888-727-5505. It's called After Dark.
 
-[02:22:53] Ross Mitchell:  
+[02:22:53] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:23:29] Art Bell:  
@@ -2269,7 +2269,7 @@ We will ensure that our grandchildren will be able to hike up to this peak, that
 [02:52:41] Jason Walker:  
 Another day of heavy losses on Wall Street Wednesday. Dow Industrials losing 185 points, closing at 10,232. 821 million shares traded. Nasdaq down 71 for the day at 2801. Jason Walker with news on the USA Radio Network.
 
-[02:53:02] Ross Mitchell:  
+[02:53:02] Ross Mitchell (recording):  
 Have you subscribed to the After Dark newsletter? What are you waiting for? After Dark is full of all the fun stuff you love about this program: killer viruses, toxic contrails, dire prophecies, visions of the afterlife, and much more. There's Y2K information, articles on recent guests, and editorials from Art himself. Call toll free 888-727-5505 to subscribe right now. For only $39.95 a year, you'll receive After Dark every month, full of color pictures and articles you can't find in any other magazine or on Art's website. Give it as a gift. It's great reading, and your favorite Art Bell fan will love it. Do it right now by dialing toll free 1-888-727-5505. That's 1-888-727-5505. A one year subscription is only $39.95 for twelve monthly issues. Two years is $64.90. Call right now 1-888-727-5505. To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:55:20] Art Bell:  
@@ -2649,11 +2649,11 @@ Okay, thanks.
 [03:16:03] Art Bell:  
 All right, because I want to see what the symbol is, frankly. Embroidery on the back of the technician during an abduction experience. We shall see.
 
-[03:16:28] Ross Mitchell:  
+[03:16:28] Ross Mitchell (recording):  
 Have you subscribed to the After Dark newsletter? Well, have you? What are you waiting for? After Dark is full of all the fun stuff you love about this program. Killer viruses, toxic contrails, dire prophecies, visions of the afterlife, and much more. There's Y2K information, articles on recent guests, and editorials from Art himself. Call toll free 888-727-5505 to subscribe right now. For only $39.95 a year, you'll receive After Dark every month, full of color pictures and articles you can't find in any other magazine or on Art's website. Give it as a gift. It's great reading, and your favorite Art Bell fan will love it. Do it right now by dialing toll free 1-888-727-5505. That's 1-888-727-5505. A one year subscription is only $39.95 for twelve monthly issues. Two years $64.90. Call right now 1-888-727-5505.
 
-[03:22:45] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
+[03:22:45] Ross Mitchell (recording):  
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [03:23:20] Art Bell:  
 Now, was that a hundred pounds of clay or a hundred pounds of gray? Alright, just can't resist. We'll be right back.
@@ -3198,7 +3198,7 @@ The bill is the second big bailout in as many years for producers clobbered by l
 [03:52:34] Jason Walker:  
 Well, troubling news from Uncle Sam. The Agriculture Department says at least ten percent of the households in eighteen states and the District of Columbia are going hungry. On Wall Street yesterday, Dow Industrials lost 185 points, closing at 10,232. The Nasdaq was off 71 points for the session at 2,801. Jason Walker with news on the USA Radio Network.
 
-[03:53:03] Ross Mitchell:  
+[03:53:03] Ross Mitchell (recording):  
 Only After Dark brings you the most thought provoking and mind bending stories from the other side. In print, the October issue of After Dark takes you into the world of vampires. Learn vampire myth and vampire absolute truth. Then read about a secret Navy Y2K report. You'll listen to government reports of compliance with a whole new skepticism. You'll find real evidence of an ancient UFO incident in China, which has been preserved and chronicled in an amazing archaeological find. Subscribe now by calling 1-888-727-5505. Order today and you'll also receive a special gift, Art Bell: The First Thousand Years, a two-hour audio cassette showcasing some of Art's most memorable broadcasts. One year, twelve issues of After Dark, plus that great Art Bell audio tape, are just $39.95. Call now to start your subscription with the October issue. That's 888-727-5505. Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [03:55:24] Art Bell:  
