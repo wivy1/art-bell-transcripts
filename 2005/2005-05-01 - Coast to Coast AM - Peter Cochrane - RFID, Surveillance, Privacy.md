@@ -54,7 +54,10 @@ I don't know about a new religion that'll bring you to your knees, but we'll cer
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:07] Art Bell:  
-It is indeed top of the morning, everybody. Listen, I've got a lot of requests to do it, so here it is one more time. That website on ESSB is `nu9n.com`. Very simple, `nu9n.com`. Nancy United Nine, Nancy dot com. Go on over there and go to the MPEG-3 pull-down menu and listen to some of that stuff. It's pretty cool. All right, we'll be right back. All right, let's rock with open lines, shall we? First-time caller line seems like a good place to start. You're on the air, hi.
+It is indeed top of the morning, everybody. Listen, I've got a lot of requests to do it, so here it is one more time. That website on ESSB is `nu9n.com`. Very simple, `nu9n.com`. Nancy United Nine, Nancy dot com. Go on over there and go to the MPEG-3 pull-down menu and listen to some of that stuff. It's pretty cool. All right, we'll be right back.
+
+[00:24:54] Art Bell:  
+All right, let's rock with open lines, shall we? First-time caller line seems like a good place to start. You're on the air, hi.
 
 [00:25:01] Caller 1 (Gary):  
 Oh, hi, it's Gary from Pomona, California.
