@@ -38,4 +38,5 @@ This archive was created because complete and accurate text transcriptions of th
 23. Remove obvious stutters and duplicated low-information prefixes. Preserve emphasis, grammatical repetition, self-corrections, and questions repeated because a connection failed.
 24. Format years, decades, telephone numbers, station frequencies, quantities and currency consistently. 
 25. Repair punctuation around questions, quotations, cutoffs and interruptions.
-26. Update accumulated knowledge guide and cleanup rules.
+26. Mark every voice being played-back as (recording), excluding whole-show replays.
+27. Update accumulated knowledge guide and cleanup rules.
