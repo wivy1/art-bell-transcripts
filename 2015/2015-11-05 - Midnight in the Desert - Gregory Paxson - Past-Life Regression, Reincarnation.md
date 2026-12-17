@@ -1809,10 +1809,10 @@ Okay,
 Or came back into another body. I mean,
 
 [01:51:13] Art Bell:  
-All right. How many people like you, Gregory, are there? I mean, that's actually a question from a listener here on the computer. I've just got screens full of it here. If somebody wants to find a somebody who will do regressions as you do, there is you. But how many others? I mean, you're semi-retired,
+All right. How many people like you, Gregory, are there? I mean, that's actually a question from a listener here on the computer. I've just got screens full of it here. If somebody wants to find a somebody who will do regressions as you do, there is you. But how many others? I mean, you're semi-retired, right?
 
 [01:51:39] Gregory Paxson:  
-Right? I don't know. I would refer someone to the website for it's called IARRT, which stands for the International Association for Regression Research and Therapy.
+I don't know. I would refer someone to the website for it's called IARRT, which stands for the International Association for Regression Research and Therapy.
 
 [01:51:55] Art Bell:  
 Okay, all right. Here's what I'm going to do. I'm turning you off for just a second to give my audience to talk. The lines are already full. Our national line is area code 952-225-5278, 952-225-5278. There's another way to get to us, and I can see that's filling too, and that is by Skype in North America and Canada. Simply call us at MITD51, M-I-T-D-51. In the rest of the world, outside the country, it would be MITD55. That's MITD55. Okay, that's it. If you're ready, I would like to allow some questions. I could have done the whole three hours with you without ever opening a phone line, Gregory. But you know, it's a talk show, and it feels selfish. It's just that you're so interesting, and there's so much more we could do. That there's another show in you. I can feel it. So let's begin. I've got to let these people ask questions.
@@ -2370,10 +2370,10 @@ Yes, but you have so much knowledge about this subject, so very much knowledge, 
 Thank you very much.
 
 [02:22:24] Art Bell:  
-It has been an absolute pleasure having you on the show, and I hope you will come back and be here again because we need you,
+It has been an absolute pleasure having you on the show, and I hope you will come back and be here again because we need you.
 
 [02:22:35] Gregory Paxson:  
-Art. That's an amazing and lovely thing for you to say. Thank you.
+Art, that's an amazing and lovely thing for you to say. Thank you.
 
 [02:22:39] Art Bell:  
 Just say you'll come back.
