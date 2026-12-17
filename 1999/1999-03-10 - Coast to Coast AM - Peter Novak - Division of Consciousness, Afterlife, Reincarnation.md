@@ -1413,7 +1413,10 @@ I don't know, but they do.
 I just can't understand how they would dispute it. Not from a two or three year old? You say they do. Well, all right. You have been very, very, very interesting to have on the air, and I hope that people will run out and get your book.
 
 [01:55:44] Peter Novak:  
-I hope so too. Thank you.
+I hope so too.
+
+[01:55:44] Art Bell:  
+Thank you.
 
 [01:55:45] Art Bell:  
 It has been a pleasure to have you on the air, Peter, and you've given me a lot to think about. And the high point of the night for me-I discuss this kind of thing all the time-has been the explanation, rather elegant, I must say, of what I call the tape reel or the tape loop ghost. No one has ever, ever, ever answered that one for me until you came around. How long did you take to write this book, Peter?
