@@ -274,7 +274,7 @@ Did you know? Did you know that?
 No, who is that?
 
 [00:20:35] Art Bell:  
-You mean who can do that? Labs can do it. They can actually determine if if these are things, if it's material that came from offworld. For example, that's how they know when they get a you know a Mars rock or something.
+You mean who can do that? Labs can do it. They can actually determine if if these are things, if it's material that came from offworld. For example, that's how they know when they get a you know a Mars rock or something like that.
 
 [00:20:49] James Hughes:  
 Oh yeah, I know how NASA does that, but they but this was a levitating machine, so.
@@ -1314,7 +1314,7 @@ So in my future history, we all do it openly. We help the dolphins along, and as
 We give them the vote.
 
 [01:16:28] David Brin:  
-The vote, and we try our best treat them nicely. In other words, the opposite of the cliche, the mad scientist, the enslaving them cliche. And then I ask the question: Wouldn't these creatures, wouldn't these people, these new people, have interesting problems anyway?
+The vote, and we try our best to treat them nicely. In other words, the opposite of the cliche, the mad scientist, the enslaving them cliche. And then I ask the question: Wouldn't these creatures, wouldn't these people, these new people, have interesting problems anyway?
 
 [01:16:44] Art Bell:  
 Well, it would be really interesting because it would absolutely ensure in every presidential election that there would be a gigantic debate about environmental issues as they impact the dolphin world.
@@ -1326,7 +1326,7 @@ Oh yes, of course.
 And you'd need the dolphin vote.
 
 [01:16:59] David Brin:  
-Well, of course, and and this is just an extension of the process of inclusion that we've been engaged in, Republican and Democrat, for the last forty years. And that's one of the philosophical underpinnings deep underneath science. But
+Well, of course, and and this is just an extension of the process of inclusion that we've been engaged in, Republican and Democrat, for the last forty years. And that's one of the philosophical underpinnings deep underneath science fiction. But
 
 [01:17:15] Art Bell:  
 Here's why the dolphins would never get the vote because they would generally tend toward the the Democrat. Of course.
@@ -1368,7 +1368,7 @@ Well, it's fascinating. We are building. We can't do it now. We can't even desig
 Why no? But but but is it? It's thinkable.
 
 [01:18:39] David Brin:  
-It is definitely thinkable. And some of my friends were engaged in dolphin research. They say something very interesting.
+It is definitely thinkable. And some of my friends who are engaged in dolphin research, they say something very interesting.
 
 [01:18:45] Art Bell:  
 Listen, I'll hold it. We're right at the top of the hour, so hold on. You can take a woman, for example, and uplift her by putting her in a beautiful black dress.
@@ -1647,7 +1647,7 @@ I see. Okay. Well, I want to just tell you a little story, and you can make of i
 Was just there a week ago.
 
 [01:38:38] Art Bell:  
-You were then, you know, and at night during the summer it is deathly quiet. I mean, it's so quiet that you can hear crickets at a quarter mile away. It's wonderful, great place to live. And so we got out of the car, and you could hear the crickets at a quarter mile away. But coming up behind us, David, was this monstrous triangular craft? I'd estimated to be no more than about 150 feet in the air. It felt like if I had a rock, and I hadn't been so much in shock at the time, I could have picked it up and thrown it at the damn thing. It didn't fly, David. It it floated. It would be. It was maybe doing 30 miles an hour. You know, nothing that would support aerodynamic flight. It was, David, defying gravity. It was really, really big, big enough so that when it came over our head and it came directly over us, David, it it blotted out the stars and the moon. You know, just like in a classic movie or something. And we stood there with our mouths open and watched it float across the valley, headed in the direction of Area 51, over the mountains from us here, and David, that happened. Period. That happened. It was-I don't know how close an encounter you would call that, but real close.
+You were then, you know, and at night during the summer it is deathly quiet. I mean, it's so quiet that you can hear crickets at a quarter mile away. It's wonderful. It's a great place to live. And so we got out of the car, and you could hear the crickets at a quarter mile away. But coming up behind us, David, was this monstrous triangular craft? I'd estimated to be no more than about 150 feet in the air. It felt like if I had a rock, and I hadn't been so much in shock at the time, I could have picked it up and thrown it at the damn thing. It didn't fly, David. It it floated. It would be. It was maybe doing 30 miles an hour. You know, nothing that would support aerodynamic flight. It was, David, defying gravity. It was really, really big, big enough so that when it came over our head and it came directly over us, David, it it blotted out the stars and the moon. You know, just like in a classic movie or something. And we stood there with our mouths open and watched it float across the valley, headed in the direction of Area 51, over the mountains from us here, and David, that happened. Period. That happened. It was-I don't know how close an encounter you would call that, but real close.
 
 [01:40:01] David Brin:  
 Let me tell you why I find that more plausible than UFOs.
@@ -1758,7 +1758,7 @@ Well, that may very well be, Art, but here's the here's the quandary that both P
 Oh sure.
 
 [01:46:01] David Brin:  
-And so what I've done is I've backed off and I've talked about, for instance, the excrucibly stupid behavior that these UFOs suppose. If any of these sightings are true, the behavior described is stupid. And and the whole business of Roswell, three generations of our very best people. These, if you've ever known the very best engineers and scientists, they're the most libertarian people you've ever met. They might keep something secret if there's a good reason. But like those people on United Airlines 93, they were they're Americans who believe, show me a reason.
+And so what I've done is I've backed off and I've talked about, for instance, the execrably stupid behavior that these UFOs suppose. If any of these sightings are true, the behavior described is stupid. And and the whole business of Roswell, three generations of our very best people. These, if you've ever known the very best engineers and scientists, they're the most libertarian people you've ever met. They might keep something secret if there's a good reason. But like those people on United Airlines 93, they were they're Americans who believe, show me a reason.
 
 [01:46:52] Art Bell:  
 Well, this thing that flew over myself and my wife sound sound soundlessly. Soundlessly, I might add. I mean, what do you believe about that? You don't believe that we have anti-gravitic technology.
@@ -1881,7 +1881,7 @@ And it's the biggest pile of lard I ever saw.
 Lard.
 
 [01:52:55] David Brin:  
-Oh, it's awful. It's direct lard. Lard is euphemism for what I really mean. Look, we have been hearing this.
+Oh, it's awful. It's dreck. Lard. Lard is a euphemism for what I really mean. Look, we have been hearing this.
 
 [01:53:03] Art Bell:  
 Now, now, now, are you saying that based on your own reaction should there be contact, or based on what you really believe a society as a whole would do?
@@ -2347,7 +2347,7 @@ Yes, and I'm a longtime fan of both of you.
 Thank you.
 
 [02:27:37] Caller 5 (Steve):  
-You're welcome. I've read your books ever since I was in high school, and Startide Rising had me so engrossed I nearly flunked communications class.
+You're welcome. I've read your books ever since I was in high school, and Startide Rising had me so engrossed I nearly flunked a communications class.
 
 [02:27:47] David Brin:  
 Do you know that that is the kindest thing you can possibly say to an author? To come up to them and curse them and say, "You made me late for class, late to work, late to study, late to feed the cats, and especially, you made me miss making love."
@@ -2479,7 +2479,7 @@ Well, actually, you know, the Brookings report, which you did pretty much dismis
 Well, of course, scientists would be. Will they be thrown? They would feel it intensely. They would. They would be fantastically thrilled. They'd be curious. Some of them would be deeply worried that all of their knowledge would be made obsolete overnight. The best scientists would be instantly thrilled and want whatever they hunger to find out what's going on.
 
 [02:37:00] Art Bell:  
-Matter of curiosity, what percentage would you make that out to be?
+As a matter of curiosity, what percentage would you make that out to be?
 
 [02:37:03] David Brin:  
 Oh, you know, it's a sliding scale. One goes into the other. You know, I knew when I was at Caltech, I knew some of the best in the world, and they all had artistic hobbies. They were all irascibly independent. You read the stories of Richard Feynman, and during the during the Manhattan Project, he couldn't keep a secret. He broke into all the safes. They had to let him go because he was too valuable.
@@ -2521,7 +2521,7 @@ I think that's an utterly fascinating subject, an utterly fascinating possibilit
 All alone.
 
 [02:38:59] David Brin:  
-We may be first to go out there, and there may be something that's systematically winnowing and chaffing, just just cutting down the numbers, cutting down new life forms as they as they make it up. Now we used to think that it would be nuclear war, but we seem to at least prove that it's possible to get past it. Even if we fry ourselves in the nuclear war, we proved that we could have not done it. Maybe it's ecological self-destruction. But you know what? Each time we run into one of these things, we turn out to be a little smarter than we thought we were. Just as we're proving to be a little nicer and a little wiser than we thought we were a few years ago. Now I may be known as this freaking optimist, but it may be that we will be the first intelligent life form to evade all of these traps and get out there and and teach the others. In other words, instead of like the Earth stood still, aliens coming down and lecturing to us, maybe we'll be the ones to get out there and rescue, not only dolphins and chimps from their frustration here on Earth, but to go out there and rescue everybody else who might get trapped or or might get destroyed by their own self indulgences.
+We may be the first to go out there, and there may be something that's systematically winnowing and chaffing, just just cutting down the numbers, cutting down new life forms as they as they make it up. Now we used to think that it would be nuclear war, but we seem to at least prove that it's possible to get past it. Even if we fry ourselves in the nuclear war, we proved that we could have not done it. Maybe it's ecological self-destruction. But you know what? Each time we run into one of these things, we turn out to be a little smarter than we thought we were. Just as we're proving to be a little nicer and a little wiser than we thought we were a few years ago. Now I may be known as this freaking optimist, but it may be that we will be the first intelligent life form to evade all of these traps and get out there and and teach the others. In other words, instead of like the Earth stood still, aliens coming down and lecturing to us, maybe we'll be the ones to get out there and rescue, not only dolphins and chimps from their frustration here on Earth, but to go out there and rescue everybody else who might get trapped or or might get destroyed by their own self indulgences.
 
 [02:40:12] Art Bell:  
 Well, and or even going a step further, there is no other life. In other words, we are alone.
