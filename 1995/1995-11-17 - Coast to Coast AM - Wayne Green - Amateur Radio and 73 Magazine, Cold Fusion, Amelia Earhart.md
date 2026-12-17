@@ -1629,7 +1629,13 @@ Alberta, Canada. All right.
 Hi there, Alberta. I was in Edmonton recently. Wonderful area up there.
 
 [01:38:08] Art Bell:  
-Turn your sir, turn your turn your radio off. Okay, that's very important. We have a delay system here, and it will confuse the caller and me.
+Turn your sir, turn your turn your radio off.
+
+[01:38:11] Caller 9:  
+Okay.
+
+[01:38:11] Art Bell:  
+That's very important. We have a delay system here, and it will confuse the caller and me.
 
 [01:38:17] Caller 9:  
 Okay.
