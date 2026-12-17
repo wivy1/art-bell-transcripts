@@ -272,7 +272,7 @@ Thank you, Peter.
 [00:20:03] Art Bell:  
 Right, and all of you who have not had the opportunity yet, do take a moment to get to your computer and go to the `coasttocoastam.com` website and look at this video, it's unusual. Normally, all we have is words, but there is a man who took the time and trouble to get a video camera out and hit us with what he saw. I mean, that's just absolutely wonderful. So that's what we're. If you go up there and take a look, that's what we're talking about tonight, folks. We're talking about things that are in our skies. There's no doubt about it about what they are. Perhaps yes, but not that they're up there, and not that they're doing something in our skies. And you just know that our military has to know about it. Either that, or our military isn't in control of the skies, and this is a group who says they'll be in control of the weather soon, right? So you know they know what's up there. It may not be a close up, but it's a pretty good video. From the high desert and the great American Southwest. This is Coast to Coast AM.
 
-[00:21:44] Ross Mitchell:  
+[00:21:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:22:59] Art Bell:  
@@ -539,7 +539,7 @@ Okay. Well, thank you very much.
 [00:42:19] Art Bell:  
 Right. Take care. And Peter, of course, hang tough, and we'll be right back. All right. My guest is Peter Davenport, who for years has been listening to reports, actually, like the ones that you're hearing tonight, thousands and thousands of them. We've got one more witness coming up shortly, and then we're going to broaden the discussion, and it's going to be a tough one into ufology in general.
 
-[00:44:07] Ross Mitchell:  
+[00:44:07] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:48] Art Bell:  
@@ -842,7 +842,7 @@ Good night, Peter.
 [01:03:34] Art Bell:  
 Good night. Right, these are there's no question about it. These are heroes, Peter. These folks are doing what a lot of people, even most people, just wouldn't do. They wouldn't risk it. All right, hold on. We're at the bottom of the hour. My guest is Peter Davenport, and we're talking about UFOs.
 
-[01:05:25] Ross Mitchell:  
+[01:05:25] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:07] Art Bell:  
@@ -1060,7 +1060,7 @@ Yeah.
 [01:24:27] Art Bell:  
 Unless, unless Peter, they accept the fact that it's all being covered up, and the American people have simply come to the point where they accept that. And so when they hear all the records are missing, they just, I don't know, they just like sigh and go internally, mentally, mentally, yeah, they trashed it. You know, I mean, after all, Rose Mary Woods, she did what she did. It wouldn't be very hard for the government to do what they do, and they just accept that. All right, hold on, Peter. My guest is Peter Davenport. We're having to talk about ufology and UFOs in general from the High Desert. I'm Art Bell.
 
-[01:25:06] Ross Mitchell:  
+[01:25:06] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on now.
 
 [01:26:53] Ross Mitchell:  
@@ -1227,7 +1227,7 @@ There was some. There was some question with regard to that issue. Art, it was a
 [01:46:04] Art Bell:  
 They must have suspected that you somehow knew more that you were keeping something off your website. Otherwise, why contact you? It's all there on the web. So they must have suspected that you had some, perhaps smoking gun kind of evidence. Or I don't know. Let me think about this. Is really very interesting. Why would high government officials come and see Peter Davenport, lest they thought he had evidence he hadn't made public yet. Maybe hard evidence. Maybe they. It was just a worry check. You know, kind of a worry check. We're worried he might know more than he's got up on his website. Let's go pay him a visit and see what he knows. What do you think?
 
-[01:48:10] Ross Mitchell:  
+[01:48:10] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:48:51] Art Bell:  
@@ -1728,7 +1728,7 @@ At this point in time, the laws of physics does not support it.
 [02:29:02] Art Bell:  
 Okay, hold on. That's a worthy point, and we'll address that when we get back from the high desert in the middle of the night, which is exactly where we ought to be. This is Coast to Coast AM. I'm Art Bell.
 
-[02:29:59] Ross Mitchell:  
+[02:29:59] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:18] Art Bell:  
