@@ -302,7 +302,7 @@ Well, actually, first of all, we actually- we carry the microcassette recorder w
 All right.
 
 [00:23:52] Brendan Cook:  
-We attach the external mic normally on our shoulder, kind of behind the head, you know, so we don't make any noises into it through our mouth, we do it. You know, anywhere that somebody has called us and told us, reported a ghost, you know, phenomena, just places that we think may be haunted. I mean, you can do it pretty much anywhere that you think might be a ghost.
+We attach the external mic normally on our shoulder, kind of behind the head, you know, so we don't make any noises into it through our mouth. We do it, you know, anywhere that somebody has called us and told us, reported a ghost, you know, phenomena, just places that we think may be haunted. I mean, you can do it pretty much anywhere that you think might be a ghost.
 
 [00:24:19] Barbara McBeath:  
 We, if we hear of activity taking place at a location, we'll go and ask permission from the- either the property owner or the manager of a business and ask them if we can conduct an investigation. A couple of times we've been turned down, but the majority of times they'll let us do it.
@@ -338,7 +338,7 @@ All right, let me hear it again. Huh. Pretty weird. And you're telling me that c
 Yes, it did. We always use brand new tape. It gets very expensive.
 
 [00:26:09] Art Bell:  
-Yeah, it does. That's pretty weird stuff. That has a kind of a weird. It has a weird sound to it, like it's a. It's coming through some dimension, or it's coming through some. I'm going to listen again. No, wait a minute. That isn't it. That's the next one we're going to play. See, I've got to hear this again because it's got some sort of quality to it. I can't put my finger. Oh, that's really weird.
+Yeah, it does. That's pretty weird stuff. That has a kind of a weird... It has a weird sound to it, like it's a... It's coming through some dimension, or it's coming through some... I'm going to listen again. No, wait a minute. That isn't it. That's the next one we're going to play. See, I've got to hear this again because it's got some sort of quality to it. I can't put my finger. Oh, that's really weird.
 
 [00:26:42] Brendan Cook:  
 And you know, with these voices, you get a- I mean, you got to keep in mind they don't have the physical means that we do to produce sound.
@@ -359,7 +359,7 @@ I also think that it's a quality, an ability that they learn.
 All right, this will be interesting because one thing I want to learn from all of this is whether the audience has heard any of these sounds. We get so many ghost stories, and I wonder if anything that we play tonight is going to resonate with any of the audience who will say, "Oh my God, I've heard that before," or something, you know, something like it.
 
 [00:27:53] Barbara McBeath:  
-This is most of these voices that we record. We don't hear them at the time we record them. When we're out on an investigation, I always ask them, the ghosts, to interact with us and join in our conversation. And there are times when we go out on an investigation and we get no voices. But when we do, that's one of the most exciting things to me is when we.
+This is... most of these voices that we record, we don't hear them at the time we record them. When we're out on an investigation, I always ask them, the ghosts, to interact with us and join in our conversation. And there are times when we go out on an investigation and we get no voices. But when we do, that's one of the most exciting things to me is when we.
 
 [00:28:25] Art Bell:  
 What percentage of the time do you get an answer? Just a rough guess.
@@ -383,10 +383,10 @@ And we always ask if there is anyone there that would like to talk with us or jo
 All right, you two. Track 2. What are we going to hear?
 
 [00:29:16] Barbara McBeath:  
-This was recorded in a old historic hotel that has had a lot of activity take place. A lot of the clients that stay there and staff have had ghost experiences there. And we were conducting an investigation in the hotel, and I was going to take a break and step outside. We had been in there for a couple of hours, and I recorded this voice responding, "We're all down here."
+This was recorded in an old historic hotel that has had a lot of activity take place. A lot of the clients that stay there and staff have had ghost experiences there. And we were conducting an investigation in the hotel, and I was going to take a break and step outside. We had been in there for a couple of hours, and I recorded this voice responding, "We're all down here."
 
 [00:29:46] Art Bell:  
-We're all down here, is what it says.
+"We're all down here" is what it says?
 
 [00:29:48] Barbara McBeath:  
 Yes.
@@ -410,10 +410,10 @@ Uh huh. No doubt.
 It was a while ago when you played it.
 
 [00:31:54] Art Bell:  
-Yeah, that's right. Year, maybe a year ago, two years ago. I don't know.
+Yeah, that's right. Year, maybe a year ago, two years ago.
 
 [00:31:58] Barbara McBeath:  
-Yeah, it may have been. And I did a while ago. I took that and ran it through the same voice graph that we used to do these EVPs with.
+I don't know. Yeah, it may have been. And I did a while ago. I took that and ran it through the same voice graph that we used to do these EVPs with.
 
 [00:32:07] Art Bell:  
 Uh huh.
