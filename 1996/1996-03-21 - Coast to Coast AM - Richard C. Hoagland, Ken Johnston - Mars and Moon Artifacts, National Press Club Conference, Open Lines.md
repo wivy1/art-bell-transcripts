@@ -12,7 +12,7 @@ This fax is typical. “Dear Art, It is beginning to look like the only way most
 
 “Dear Art, I have a tape of the following report with video graphics, which was broadcast on our local news at 5 p.m. Channel 11, NBC, in Minneapolis. Does NASA have something to hide? A private science research group called the Mars Mission thinks so. The former NASA scientists and engineers and other researchers said today that suppressed NASA and Soviet photographs show apparent lunar ruins that may have been created by another civilization.”
 
-I want to certainly thank Adrian Abbott at KOH, which actually is Citadel Communications. After hearing our show Friday night. a repeat of the Friday night show. She got hold of ABC, and ABC ran some actualities from the news conference. ABC ran a story on the news conference. So our sincere thanks to our friends up at Citadel and Adrian and the whole group.
+I want to certainly thank Adrienne Abbott at KOH, which actually is Citadel Communications. After hearing our show Friday night, actually a repeat of the Friday night show. She got hold of ABC, and ABC ran some actualities from the news conference. ABC ran a story on the news conference. So our sincere thanks to our friends up at Citadel and Adrienne and the whole group.
 
 The IRC chat channel, I understand, was something of a disaster. That's because the IRC chat channel is kind of like anarchy. In other words, you got a million people on there at once, and so that's what you get-a million people on there at once. That's why I don't do it here on the air. It's simply too diverting and too anarchistic for my tastes, and so I guess that was a little rough.
 
@@ -208,7 +208,7 @@ So and we had a hundred show up. All right. We had a hundred show up this time. 
 All right. Well, I had to run it by you, Ken. You've looked at these photographs. Do you see the same anomalies? Do you see the same things that Richard C. Hoagland sees?
 
 [00:19:10] Ken Johnston:  
-The more and more I've been exposed to looking at the data and realizing, actually, without the aid of any kind of instrumentation, you can actually see some of the anomalies on the just the raw film and pictures itself. One of the most striking things I have found, and one of the comments that one of the analysts was making is says if you really want to see what somebody doesn't want you to see on the moon, look in the visor of the person being photographed, and it was rather unique experience. We started started looking at that with magnifying glasses and looking at the reflections and the curvature of the face mask of the astronaut on the lunar surface, and there's some rather striking pictures that show what appears to be constructed structures, ladders, portals, very very interesting things in the in the visor in a number of pictures. So the answer is yes, there there are definitely things you can see with the naked eye, and then when you start getting some of the enhancement and techniques that Alex Cook had done, just a young man in his own, in a dark room, working by
+The more and more I've been exposed to looking at the data and realizing, actually, without the aid of any kind of instrumentation, you can actually see some of the anomalies on the just the raw film and pictures itself. One of the most striking things I have found, and one of the comments that one of the analysts was making is says if you really want to see what somebody doesn't want you to see on the moon, look in the visor of the person being photographed, and it was a rather unique experience. We started started looking at that with magnifying glasses and looking at the reflections and the curvature of the face mask of the astronaut on the lunar surface, and there's some rather striking pictures that show what appears to be constructed structures, ladders, portals, very very interesting things in the in the visor in a number of pictures. So the answer is yes, there there are definitely things you can see with the naked eye, and then when you start getting some of the enhancement and techniques that Alex Cook had done, just a young man in his own, in a dark room, working by
 
 [00:20:16] Art Bell:  
 Himself. Ken, I'm going to ask you to hold it there. We're breaking here at the bottom of the hour, and we'll pick this back up out of the bottom of the hour. A contractor for NASA, actually, with all the data and photo documentation. A supervisor, Ken Johnston, and Richard C. Hoagland. Back in a moment.
@@ -220,7 +220,7 @@ Sure is, and I have with me Richard C. Hoagland, who was a science advisor to Wa
 Back now to Richard C. Hoagland and Ken Johnston. Ken, you were you were in the middle of something, so please continue.
 
 [00:23:13] Ken Johnston:  
-Well, I was just explaining you about whether or not I think you asked us whether we had seen any unusual features in the pictures.
+Well, I was just explaining about whether or not I think you asked us whether we had seen any unusual features in the pictures.
 
 [00:23:20] Art Bell:  
 Right.
@@ -526,7 +526,7 @@ So between the missions, there was no pause. There was no breathing space. There
 And
 
 [00:47:35] Richard C. Hoagland:  
-The procedure was that they would take the photos the astronauts had taken on the moon, the still photos. They would make up prints. They'd rush them over to this production house. I think it was in Houston, run by Ken Grimm at the time. And they would put them on what's called an Oxberry animation stand. And they would point a 60 millimeter camera at them, and they would pan the stills, and they would make their film from the film of the stills that the astronauts had taken on Apollo twelve. The astronauts did not take any sixteen millimeter motion picture film on the surface outside the lunar module. They took Hasselblad stills from still cameras mounted on their on the chest of their of their spacesuits, and then those were used to make up the film as as part of the elaborate production process when they came back. Well, we noticed when one of our colleagues, the same gentleman who drove his equipment ten thousand miles from California, from from Los Angeles to Goddard, when we put one of these original films, which is now thirty years old, it's faded, it's brittle, you know, it breaks in the projector in the telecine. when we put it on the instrument and had him look at it, there were some remarkable peculiarities about this official NASA released film. And what I did was I had him make a videotape copy of the film through this very high quality electronic system which he's developed based on German engineering for the Hollywood film industry out in California, state of the art art. Okay.
+The procedure was that they would take the photos the astronauts had taken on the moon, the still photos. They would make up prints. They'd rush them over to this production house. I think it was in Houston, run by Ken Grimm at the time. And they would put them on what's called an Oxberry animation stand. And they would point a 16 millimeter camera at them, and they would pan the stills, and they would make their film from the film of the stills that the astronauts had taken on Apollo twelve. The astronauts did not take any sixteen millimeter motion picture film on the surface outside the lunar module. They took Hasselblad stills from still cameras mounted on their on the chest of their of their spacesuits, and then those were used to make up the film as as part of the elaborate production process when they came back. Well, we noticed when one of our colleagues, the same gentleman who drove his equipment ten thousand miles from California, from from Los Angeles to Goddard, when we put one of these original films, which is now thirty years old, it's faded, it's brittle, you know, it breaks in the projector in the telecine. when we put it on the instrument and had him look at it, there were some remarkable peculiarities about this official NASA released film. And what I did was I had him make a videotape copy of the film through this very high quality electronic system which he's developed based on German engineering for the Hollywood film industry out in California, state of the art art. Okay.
 
 [00:49:10] Art Bell:  
 Yes.
@@ -838,7 +838,7 @@ Him
 Again.
 
 [01:09:48] Art Bell:  
-See, this is the kind of thing that it seems to me they cannot ignore. Now, during the news conference, Sara McClendon, I'm well familiar with Sarah, White House reporter, apparently was there, and she asked who constructed these artifacts. Another journalist is wondering why the SETI program appears to be searching for extraterrestrial life, yet ignores this data. That's a damn good question. Spending what, a hundred million dollars? Was SETI or something?
+See, this is the kind of thing that it seems to me they cannot ignore. Now, during the news conference, Sarah McClendon, I'm well familiar with Sarah, White House reporter, apparently was there, and she asked who constructed these artifacts. Another journalist is wondering why the SETI program appears to be searching for extraterrestrial life, yet ignores this data. That's a damn good question. Spending what, a hundred million dollars? Was SETI or something?
 
 [01:10:16] Richard C. Hoagland:  
 No, not really. It's not that much.
@@ -1035,7 +1035,7 @@ Let me tell you some other positive news because I don't want to end on a downer
 Yes,
 
 [01:21:10] Richard C. Hoagland:  
-There were awful. There were it was it was it was a mob scene. There were, as I said, almost twenty cameras. We could not move for having a camera and a microphone stuck on our face, and there were not silly questions. There were very serious questions. A lot of information has gone out somewhere and is reaching someone. And when I got back to the hotel, one of my press people, you know, ran down the hall and said, "You got to come here immediately. John Holliman is on the phone."
+There were awful. There were it was it was it was a mob scene. There were, as I said, almost twenty cameras. We could not move for having a camera and a microphone stuck on our face, and there were not silly questions. There were very serious questions. A lot of information has gone out somewhere and is reaching someone. And when I got back to the hotel, one of my press people, you know, ran down the hall and said, "You've got to come here immediately. John Holliman is on the phone."
 
 [01:21:38] Art Bell:  
 Oh,
@@ -1080,7 +1080,7 @@ And I have a nine o'clock interview tomorrow morning.
 Oh my! Well, you both better get to bed. And I want to thank you both again for being here. The audience was starving for information. They'd been teased by all you'd said and I'd said, and then they never got to see it on C-SPAN. So I'm glad to be able to get the real story of what occurred out. And-
 
 [01:23:34] Richard C. Hoagland:  
-Well, you know, this is just the beginning. I think we've started the process. The the reaction of of the rank and file in the press corps that were there was very positive. And Ken, you know, if you if you if you question me, you know, just you know, don't be shy. The fact that Sara McClendon was there, that she's invited me back, that she wants to introduce me to more people.
+Well, you know, this is just the beginning. I think we've started the process. The the reaction of of the rank and file in the press corps that were there was very positive. And Ken, you know, if you if you if you question me, you know, just you know, don't be shy. The fact that Sarah McClendon was there, that she's invited me back, that she wants to introduce me to more people.
 
 [01:23:54] Art Bell:  
 Absolutely.
@@ -1212,7 +1212,7 @@ Well, all I can say is if man and dinosaur were created together, and there's ev
 Oh, it's all over the
 
 [01:52:29] Art Bell:  
-Place. Sure, that they were here. Then, then, sir, pause a moment, please. Man must have felt as a mouse feels to a cat.
+Place. Sure, that they were here. The thing is this. Then, sir, pause a moment, please. Man must have felt as a mouse feels to a cat.
 
 [01:52:43] Caller 2:  
 Well, not necessarily, because the Bible says that in the beginning, before things went awry, that there was no discord between man and nature. That only became after mankind fell.
@@ -1698,7 +1698,7 @@ Yes.
 And each time. they finally learned from their mistakes, and they were able to learn from that to where, not to think logically, but to take what they've learned and go on and you know, and live, live on.
 
 [02:19:00] Art Bell:  
-You know, sir. Since I've been baby, you know, my favorite food has been
+You know, sir. Since I've been a baby, you know, my favorite food has been
 
 [02:19:03] Caller 10 (Brian):  
 What's that?
