@@ -975,7 +975,7 @@ What my theological statement of that: the Noah flood was a bolide hit. The Eart
 [00:56:58] Art Bell:  
 Absolutely, Father. Hold on, we'll pick it up at that point when we come back. The great flood, a bolide. Well, if it was that, how did Noah have time to prepare the ark? Because the bolide would have been not quite immediate, but nearly immediately disaster.
 
-[00:57:52] Ross Mitchell:  
+[00:57:52] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:58:36] Art Bell:  
@@ -2211,7 +2211,7 @@ Yes, I am aware of it. I have been down there to the mesas, and I spent time wit
 [02:16:06] Art Bell:  
 All right. Well, it'll have to hold for the bottom of the hour. We'll be right back. This is Coast to Coast AM.
 
-[02:16:55] Ross Mitchell:  
+[02:16:55] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:17:34] Art Bell:  
@@ -2536,7 +2536,7 @@ Well, not just a religious experience. I'm just wondering. You know, well, maybe
 [02:38:06] Art Bell:  
 I'm dying to make a comment here, but not while a good father is around. Listen, you want to hold on? We'll pick up on this. We'll hold you over. This is Coast to Coast AM.
 
-[02:38:57] Ross Mitchell:  
+[02:38:57] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages.
 
 [02:39:26] Art Bell:  
@@ -2842,7 +2842,7 @@ July 6th is the date that Nostradamus gives for the bolide. June 30th is the one
 [02:57:34] Art Bell:  
 Indeed, Father, hold on. Let me get a couple of things on the air here at a break point. One is that I can well understand that many of you will want to have a copy of this program, and I'm already getting many questions about that. So, if you want a copy, this program or any other with a guest that I do on Coast or Dreamland is available by calling 1-800-917-4278. You can call that number 24 hours a day, including right now. In the case of this program, you would want to ask about the four-hour interview with Father Charles L. Moore, or whatever other guest I've had that you would like to get a copy of the show of. Once again, that number is 1-800-917-4278 1-800-917-4278. We will be right back.
 
-[02:59:24] Ross Mitchell:  
+[02:59:24] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [03:00:09] Art Bell:  
