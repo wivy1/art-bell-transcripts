@@ -5,7 +5,7 @@
 **Topics:** Disaster Preparedness, Underground Shelters  
 
 [00:00:01] Art Bell:  
-This is Coast to Coast AM. I'm Art Bell. Well, good morning everybody, and good morning in Canada. One of our new affiliates, CFUN, CFUNAM, Vancouver, British Columbia, fifty thousand big non-directional watts on fourteen ten. Great to have you on board. We've been hoping to get on CFUN during the week. They've been with us on Dreamland for some time, and now they join us during the week.
+This is Coast to Coast AM. I'm Art Bell. Well, good morning everybody, and good morning in Canada. One of our new affiliates, CFUN, CFUN-AM, Vancouver, British Columbia, 50,000 big non-directional watts on 1410. Great to have you on board. We've been hoping to get on CFUN during the week. They've been with us on Dreamland for some time, and now they join us during the week.
 
 [00:00:44] Art Bell:  
 If we are lucky, we are going to connect with somebody named Philip Hoag here shortly, and he has a very, very interesting book that's called "No Such Thing as Doomsday," which is an interesting title. And actually, I guess that's the way we're going to begin our discussion with him about it. It should be very, very instructive indeed. He's actually a preparedness expert, prepared for what? Prepared for all kinds of things. The Soviet threat gone? Really? Maybe not. At any rate, we'll try and connect with him here in a moment. Are you a survivor? You may find out tonight. The book is No Such Thing as Doomsday. The author, Philip Hoag, lives in the state of Montana with his wife Arlene and their five children. Philip has a long involvement in preparedness. He organized, designed, and helped team manage the building of a large underground shelter project. Underground. The project is one of the largest civilian-built underground shelters in the U.S. He also organized a local volunteer fire department, and later, with one of his associates, started a volunteer ambulance service, which they currently operate. Philip lectures and gives classes on the subject of shelter building, and preparedness. He's written articles which have appeared in American Survival Guide. He's been interviewed on numerous radio talk shows. Now another. He does consulting in the area of shelter design, systems, and organization. So here he is, Philip Hoag. Philip, welcome to the program.
@@ -182,7 +182,7 @@ Yeah, dry land.
 Animals? Have you lost your mind? That's right. All right. Somebody named Bill in Rockport, Missouri, sent a fax just now and said, "Art, ask Philip. Does his perspective on the future reflect generally the current views of Elizabeth Clare Prophet?"
 
 [00:19:08] Philip Hoag:  
-I'm not sure what he's referring to as the present views of Elizabeth Clare Prophet. I think that, from my understanding of her views, that she is concerned about the situation of the communist threat, but I don't think her concern is is limited solely to the communist threat. I think she's also concerned about the potential for disruption of what I would call natural earth changes. And you know, I I am concerned about all of this.
+I'm not sure what he's referring to as the present views of Elizabeth Clare Prophet. I think that, from my understanding of her views, that she is concerned about the situation of the communist threat, but I don't think her concern is is limited solely to the communist threat. I think she's also concerned about the potential for disruption of what I would call natural earth changes. And you know, I am concerned about all of this.
 
 [00:19:47] Art Bell:  
 So the answer really is yes, to some degree. Do you know Elizabeth Clare?
@@ -194,7 +194,7 @@ Yes, I know her.
 Huh. I find that woman an extremely interesting individual, and I have been trying to interview her for a long time. Very interesting. What can you tell me about her?
 
 [00:20:05] Philip Hoag:  
-Well, I've actually known her for I think about twenty-four years now, and You know she. You know, let me let me clarify one thing here. There are, what I see, two categories of people who fall into this area. You've got the people that claim to be channels.
+Well, I've actually known her for, I think, about 24 years now, and you know, she- you know, let me clarify one thing here. There are, what I see, two categories of people who fall into this area. You've got the people that claim to be channels.
 
 [00:20:30] Art Bell:  
 Yeah.
@@ -221,10 +221,10 @@ A bad attitude?
 Yeah, they say, "You know, I'm positive. I think positive. I don't need any of this because I think positive. No. Well, I said now wait a minute, wait a minute, wait a minute. Come on over here. I said now do you own a car? The guy says yeah I own a car. I said do you drive a car? He says yeah I drive a car. He says your car have a spare tire. He says yeah. I said would you take a long trip, a thousand mile trip, without a spare tire? He goes no of course not. I said then why the heck would you consider living in a nuclear age with the proliferation of biological and nuclear technology out there and a lot of third world countries that hate us? Why would you travel through a nuclear age without a spare tire in your trunk? I said preparedness is your spare tire. Obviously if you decided to go on that long trip and you knew there was nails scattered on the road, wouldn't it be a little foolish to say I'm going to protect myself with a positive attitude. He stuttered and stammered and stumbled the way he couldn't argue with me. And you know, this is the point. You know that I think Elizabeth Clare Prophet has tried to make. You know, she's gotten a lot of bad rap from the media, being the doomsayer.
 
 [00:24:24] Art Bell:  
-And well, then maybe the title of your book is appropriate. No Such Thing as Doomsday. No such thing as you know a flat tire if if you've got a spare. Same sort of thing. So that accounts for the title of your book. You're saying there may be a big problem, but it need not be doomsday for you personally if you prepare, prepare.
+And well, then maybe the title of your book is appropriate. No Such Thing as Doomsday. No such thing as you know a flat tire if you've got a spare. Same sort of thing. So that accounts for the title of your book. You're saying there may be a big problem, but it need not be doomsday for you personally if you prepare.
 
 [00:24:47] Philip Hoag:  
-I mean, my attitude is, I have a different attitude about preparedness. I mean, there's a lot. There's several preparedness camps out there. There's one camp of people that look at it from a purely survival point of view. Now, I'm not in this to save my skin. I'm in this out of a sense of mission, and I believe, and my goal is to get to the other side. I think we're we've got a storm coming. I can't tell you the wind speed or the wind direction and velocity. What I can tell you is there's a storm on the horizon. I can't tell you how high the waves are going to be because I, you know, I don't profess to have a crystal ball. But I'm looking on getting to the other side, and the reason I'm looking to get to the other side is I think there's going to be a brighter day, and I want to to retain and carry through my values, spiritual values, and I want my children to get to the other side to carry these things on. I mean, I really believe that all of us, you know, sooner or later we all got to die. Let's face it. That's one thing I really deal with in my book that you know very other few people very few people have really dealt with is you know how to deal with death and dying. I mean, in our society we like to shove that back in a corner, you know, and we don't like to deal with it. But that's something that we may see on the future. And my attitude is, we all need to do our best and prepare. You know, and if our number's up, our number's up. You know, many of us have philosophies of the ongoing nature of life, and I also do. And I don't really fear death. I've had near death death experiences in the past, and but I have a sense of mission, and that's why I prepare, and that's what I why I suggest other people prepare. You know, and what I tried to do in this book is make a how-to book of how to turn your concern into action. I think your show has been phenomenal in waking people up, and they've got concern now. And and what I come through on this book is how to take that concern and actually translate it.
+Prepare. I mean, my attitude is, I have a different attitude about preparedness. I mean, there's a lot. There's several preparedness camps out there. There's one camp of people that look at it from a purely survival point of view. Now, I'm not in this to save my skin. I'm in this out of a sense of mission, and I believe, and my goal is to get to the other side. I think we're we've got a storm coming. I can't tell you the wind speed or the wind direction and velocity. What I can tell you is there's a storm on the horizon. I can't tell you how high the waves are going to be because I, you know, I don't profess to have a crystal ball. But I'm looking on getting to the other side, and the reason I'm looking to get to the other side is I think there's going to be a brighter day, and I want to to retain and carry through my values, spiritual values, and I want my children to get to the other side to carry these things on. I mean, I really believe that all of us, you know, sooner or later we all got to die. Let's face it. That's one thing I really deal with in my book that you know very other few people very few people have really dealt with is you know how to deal with death and dying. I mean, in our society we like to shove that back in a corner, you know, and we don't like to deal with it. But that's something that we may see on the future. And my attitude is, we all need to do our best and prepare. You know, and if our number's up, our number's up. You know, many of us have philosophies of the ongoing nature of life, and I also do. And I don't really fear death. I've had near death death experiences in the past, and but I have a sense of mission, and that's why I prepare, and that's what I why I suggest other people prepare. You know, and what I tried to do in this book is make a how-to book of how to turn your concern into action. I think your show has been phenomenal in waking people up, and they've got concern now. And and what I come through on this book is how to take that concern and actually translate it.
 
 [00:27:05] Art Bell:  
 What to do?
@@ -236,7 +236,7 @@ Yeah, right.
 All right. Well, number one, what to do? A lot of people that are listening to you right now live in the middle of Los Angeles, San Diego, Seattle, Chicago. You name it. You know the big cities. What can they do?
 
 [00:27:25] Philip Hoag:  
-Well, obviously, what I do in the book is I kind of talk about different threats when I work through. Obviously, let's let's just look at a threat scenario.
+Well, obviously, what I do in the book is I kind of talk about different threats when I work through. Obviously, let's just look at a threat scenario.
 
 [00:27:34] Art Bell:  
 All right.
@@ -248,10 +248,10 @@ Okay. What would happen if we had a nuclear attack on this country? We have a ve
 Not too many people have to think real hard about that. We've got, as I said, in the Northwest, hundreds of thousands of people lost power. And you know, when the power is there, you don't even think about it. When it goes off, you begin to realize how much it really affects everything you need to do.
 
 [00:28:39] Philip Hoag:  
-Right. In fact, even here, I live in rural Montana, and I have neighbors, and I say to them, and a lot of these people are very preparedness-minded. I say to them, well, what are you going to do if the power goes down? And you know, I say you've got a 600-foot well there. You know, you're not going to be able to flush the toilet. You're not going to be able to get a drink of water. You know, what are you going to do? And going back to people in the cities, all I can say to you is, if you're in a situation where you can't relocate out of a highly populated area,
+Right. In fact, even here, I live in rural Montana, and I have neighbors, and I say to them, and a lot of these people are very preparedness-minded. I say to them, well, what are you going to do if the power goes down? And you know, I say you've got a 600-foot well there. You know, you're not going to be able to flush the toilet. You're not going to be able to get a drink of water. You know, what are you going to do? And going back to people in the cities, all I can say to you is, if you're in a situation where you can't relocate out of a highly populated area-
 
 [00:29:09] Art Bell:  
-And a lot of people can't,
+And a lot of people can't.
 
 [00:29:10] Philip Hoag:  
 And I understand, you can only do the best you can do. And number one, you need to get a long-term food storage program. And a lot of people now, this gets really badmouthed in the mainline media. Anybody who puts long, who puts aside long-term food storage is a hoarder. You know, and that is just a very distorted view of the situation. If you put away long-term food storage when there's an abundance of food available, you're making it easier for everybody else because you're not going to be competing for food rationing when it happens.
@@ -260,10 +260,10 @@ And I understand, you can only do the best you can do. And number one, you need 
 Right.
 
 [00:29:47] Philip Hoag:  
-So it should be encouraged. But the reason that certain elements in the government don't like this is because it makes you less
+So it should be encouraged. But the reason that certain elements in the government don't like this is because it makes you less dependent.
 
 [00:29:56] Art Bell:  
-Dependent, controllable.
+Less controllable.
 
 [00:29:58] Philip Hoag:  
 Right, and dependency breeds control. Now, don't get me wrong. I'm not anti-government. I think we've got a lot of good people in the government. Unfortunately, we have some black elements, a minority that seem to have control of what's going on.
@@ -275,13 +275,13 @@ Actually, I'm not a big anti-government person either. However, there was some r
 Right, and I think it's whatever they decide is a two-week food supply.
 
 [00:30:29] Art Bell:  
-Anything other? What are they talking about? What right do they have to tell us that we can't have more than two weeks, or two months, or two years of food if we want to?
+Anything other? What are they talking about? What right do they have to tell us that we can't have more than two weeks, or two months, or two years of food if we want to? Well, I don't get that.
 
 [00:30:38] Philip Hoag:  
-Well, I don't get that, Art. If you go and you read the U.S. Constitution and you look at sixty percent of the laws on the books, you would say, what right do they have to do this?
+Art, if you go and you read the U.S. Constitution and you look at 60% of the laws on the books, you would say, "What right do they have to do this?"
 
 [00:30:50] Art Bell:  
-Yeah, but I'm asking about this specific one. What what do they care? There's plenty of food out there right now. If we want to store some up, so what?
+Yeah, but I'm asking about this specific one. What do they care? There's plenty of food out there right now. If we want to store some up, so what?
 
 [00:30:59] Philip Hoag:  
 Well, I think you know, and I I cover this in the book. When you look back to what the Soviets did to the people in the Ukraine, they created an artificial. They couldn't subjugate the people, so they created an artificial famine. There were tons of food in the warehouse, and they starved millions of people. And when you start looking at weather modification technology and and some of the stuff with HAARP and the capabilities of modifying weather, and you start putting together the big picture. It's a marvelous tool for controlling people to control food.
@@ -305,10 +305,7 @@ Or some sort of civil disruption. I I absolutely don't rule that out. It doesn't
 Right.
 
 [00:33:25] Art Bell:  
-Very concerned about that. And so there are a variety of threats, whether it's terrorism, the old nuclear threat, domestic disruption. You are correct. A million different things could happen. Financial collapse. That's one I'm very personally concerned with. We just had a presidential election, the debt, the the monstrous debt we have, and what that is going to do, not even debated, not even debated, and in a very few years, all the money we would use for any social programs is going to be gone, to interest on the debt, and that's going to cause some serious trouble, Philip.
-
-[00:34:10] Unknown Speaker 3:  
-Serious.
+Very concerned about that. And so there are a variety of threats, whether it's terrorism, the old nuclear threat, domestic disruption. You are correct. A million different things could happen. Financial collapse. That's one I'm very personally concerned with. We just had a presidential election, the debt, the the monstrous debt we have, and what that is going to do, not even debated, not even debated, and in a very few years, all the money we would use for any social programs is going to be gone, to interest on the debt, and that's going to cause some serious trouble, Philip. Serious.
 
 [00:34:10] Philip Hoag:  
 It's an impending storm that's on the horizon.
@@ -335,7 +332,7 @@ And this is, you know, government studies. And so, when I started studying into 
 That's a long time in a shelter.
 
 [00:36:35] Philip Hoag:  
-It's like it's like building a submarine or a spaceship, except it doesn't go anywhere.
+It's like building a submarine or a spaceship, except it doesn't go anywhere.
 
 [00:36:41] Art Bell:  
 Underground.
@@ -421,7 +418,7 @@ I'm not. I'm not going to badmouth the militia. I think they've gotten a lot of 
 Oh, very, very well. Yes, indeed.
 
 [00:43:53] Art Bell:  
-As a matter of fact, even even in the lesser disasters, I'll tell you something. Up in Washington, in Eastern Washington and elsewhere, when the power went out, the lines went down, the ice got on the lines, everything went down. Frankly, a lot of civil authorities told people, "You're on your own," and that was a minor matter compared to what could occur.
+As a matter of fact, even in the lesser disasters, I'll tell you something. Up in Washington, in Eastern Washington and elsewhere, when the power went out, the lines went down, the ice got on the lines, everything went down. Frankly, a lot of civil authorities told people, "You're on your own," and that was a minor matter compared to what could occur.
 
 [00:44:19] Philip Hoag:  
 That's correct, and unfortunately, but true. I think that in a real emergency, like we saw the story of Noah, all those people that mocked him while he was building the ark, they all came banging on his door when the water started rising. Now, I really believe that Noah could he have opened the door? Would have opened the door and let the people in? I think he was a big-hearted guy. The problem was, is he if God had let him open the door, those people would have thrown him and the animals overboard.
@@ -448,16 +445,16 @@ Again, it goes back to the air supply system.
 Exactly.
 
 [00:46:07] Philip Hoag:  
-In our system, we've got about twelve hundred CFM, and you know, according to the government recommendations, it's seven point five CFM for our climatic region. You know, that equates to about one hundred and fifty people.
+In our system, we've got about 1,200 CFM, and you know, according to the government recommendations, it's 7.5 CFM for our climatic region. You know, that equates to about 150 people.
 
 [00:46:23] Art Bell:  
-About one hundred and fifty people.
+About 150 people.
 
 [00:46:25] Philip Hoag:  
 You know, and the point is, is it's a very impersonal issue. At the point that you fill the capacity of your shelters, it's an it's an impersonal issue of closing the door. You've got nothing personal against the people that are still outside, but I'll guarantee you they will take it very personally, and that's where
 
 [00:46:45] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:46:45] Philip Hoag:  
 That's where the security issues come in. And you know, I discuss things in the book about practical security and how to protect your air supply systems, and that's what it basically focalizes around. But it's everybody needs to know what the capacity of their shelter is. Now, you know, there's a lot of people that say, well, you know, I could never deal with that situation, so I won't build a shelter. I'd just as soon die. Well,
@@ -466,7 +463,7 @@ That's where the security issues come in. And you know, I discuss things in the 
 That's right.
 
 [00:47:10] Philip Hoag:  
-You know, somebody's got to carry things on,
+You know, somebody's got to carry things on.
 
 [00:47:14] Art Bell:  
 And well, apparently the government feels that way now. While they have not sponsored a big effort for the civilian population to build shelters, for some reason they have felt a need to build them for themselves.
@@ -565,7 +562,7 @@ Oh, pepper. Yes.
 You know, people can be very creative. The other thing is, is I really emphasize we have a very comprehensive communication section, is having the ability to communicate with the authorities, and communicate with the authorities and say, hey, I've got a problem here. I'm a taxpayer. How do you want us to deal with it? Put the ball back in their lap. Tape record it. You know, because you know life's going to go on, and and these situations are probably going to have to be resolved after the fact. You know, I don't mean to harp too much on the security aspect, but it's a real concern.
 
 [00:54:04] Art Bell:  
-Of course, of course, all the people about spare tires, they're going to want tires, and you're going to be the guy with tires.
+Of course, of course, all the people without spare tires, they're going to want tires, and you're going to be the guy with tires.
 
 [00:54:12] Philip Hoag:  
 And you know, I I really wish if I had the money and the resources, I could fulfill myself in life just going out and building shelters for the civilian population. And I think our government has an obligation to do this. What people don't realize is Oak Ridge Laboratories spent, I think, close to twelve years after they developed the bomb, developing civil defense technology. And then the Soviets took that technology. They they took it and they applied it. We signed something in the McNamara period of time called the MAD treaty. It's called mutual assured destruction. And what that means is that the Soviets are going to hold our civilian population as a nuclear hostage, and we are supposed to be able to hold the Soviet population as a nuclear hostage.
@@ -598,7 +595,7 @@ Not necessarily. I go into a lot of options. I have a chapter called shelter typ
 Okay.
 
 [00:57:51] Philip Hoag:  
-There's a there's a divine solution to every problem if we pursue it.
+There's a divine solution to every problem if we pursue it.
 
 [00:57:57] Art Bell:  
 All right. Give Give him an idea then. Can you you say you could build a could you build an adequate shelter in a basement?
@@ -760,13 +757,13 @@ Yeah, I I go through all of the means of water purification in this chapter. Whe
 Yes.
 
 [01:13:15] Philip Hoag:  
-Because, like when the Kurds were fleeing Saddam and they got into these makeshift, makeshift relocation centers up in the mountains, they were losing half their kids to bad water in those camps.
+Because, like when the Kurds were fleeing Saddam and they got into these makeshift relocation centers up in the mountains, they were losing half their kids to bad water in those camps.
 
 [01:13:27] Art Bell:  
 Right. I'm curious. You built a large shelter. Other than your family, which would be obvious, how did you decide who you would include?
 
 [01:13:39] Philip Hoag:  
-Well, I organized it and put together a corporation, and people, different families, bought into it. And that brings up another interesting chapter in the book called the management chapter. There's a lot of people that have an attitude that you can't work with other people, and your best just to go it alone. I kind of, I don't believe that. I believe that there's strength in community and there's strength in numbers. No one of us is a Mr. Rambo. That's a brain surgeon and a diesel mechanic and a good cook, all in one. You know, it's just we all have a particular facet that we're a genius in. If you know what I mean.
+Well, I organized it and put together a corporation, and people, different families, bought into it. And that brings up another interesting chapter in the book called the management chapter. There's a lot of people that have an attitude that you can't work with other people, and you're best just to go it alone. I kind of, I don't believe that. I believe that there's strength in community and there's strength in numbers. No one of us is a Mr. Rambo. That's a brain surgeon and a diesel mechanic and a good cook, all in one. You know, it's just we all have a particular facet that we're a genius in. If you know what I mean.
 
 [01:14:21] Art Bell:  
 Sure.
@@ -778,13 +775,13 @@ And if you can bring a group of people together and work together, you've got mo
 So then, in part, did you pick them for their talent?
 
 [01:14:32] Philip Hoag:  
-No, no. I I picked people for their concern and their commitment to making it happen. And it wasn't me per se because I'm a real advocate of group management as opposed to you know one little potentate that makes a lot of decisions. I organized a team management structure when we built a large structure, a large facility, and we did it on a team management basis.
+No, no. I picked people for their concern and their commitment to making it happen. And it wasn't me per se because I'm a real advocate of group management as opposed to you know one little potentate that makes a lot of decisions. I organized a team management structure when we built a large structure, a large facility, and we did it on a team management basis.
 
 [01:15:09] Art Bell:  
-So then you you you would not be the benign dictator, right?
+So then you would not be the benign dictator, right?
 
 [01:15:12] Philip Hoag:  
-I'm not a believer in benign dictators. I'm into the horizontal management structure, and I go into this in the management section. We learned a lot of lessons on, you know, how to draw up agreements, the do's and don'ts of working with a group, and how you can make a group effort succeed. You know, a lot of it goes back to the motives of the people who start and instigate the project. I've seen this over and over. If somebody has a less than perfect motive when they start the project. If if they're trying to make themselves a hero, if they're trying to make themselves some money on the side, you know it usually flavors the project right to the end and created problems. If you know what I mean.
+I'm not a believer in benign dictators. I'm into the horizontal management structure, and I go into this in the management section. We learned a lot of lessons on, you know, how to draw up agreements, the do's and don'ts of working with a group, and how you can make a group effort succeed. You know, a lot of it goes back to the motives of the people who start and instigate the project. I've seen this over and over. If somebody has a less than perfect motive when they start the project, if they're trying to make themselves a hero, if they're trying to make themselves some money on the side, you know it usually flavors the project right to the end and created problems. If you know what I mean.
 
 [01:15:59] Art Bell:  
 I do. All right. Would you be willing to answer questions from the audience?
@@ -801,8 +798,8 @@ Okay.
 [01:16:12] Art Bell:  
 All right. Philip Hoag is my guest, and by now you ought to know what we're talking about: shelters from whatever nuclear devastation, chemical, biological, civil disturbance. Think any of that could happen? Impossible, you say? Well, have you got a spare tire? Would you come knocking at his door? We'll be right back.
 
-[01:16:42] Unknown Speaker 4:  
-President Clinton announced a plan Tuesday for the federal takeover of much of the District of Columbia. U.S. News Conilon reports Washington D.C. has relinquished its dream of home rule. President Clinton has proposed a partial federal takeover of the District of Columbia, and Mayor Marion Barry says it's an acceptable plan. Under the 3.9-billion-dollar five-year plan, the U.S. government would take over a variety of services. They include care of the prisons, courts, and roads. The city would have to relinquish some of the home rule it gained from the Congress 20 years ago. Tommy Lohn, USA Radio News, Washington.
+[01:16:42] Unknown Speaker 3:  
+President Clinton announced a plan Tuesday for the federal takeover of much of the District of Columbia. USA's Connie Lawn reports Washington, D.C., has relinquished its dream of home rule. President Clinton has proposed a partial federal takeover of the District of Columbia, and Mayor Marion Barry says it's an acceptable plan. Under the $3.9 billion five-year plan, the U.S. government would take over a variety of services. They include care of the prisons, courts, and roads. The city would have to relinquish some of the home rule it gained from the Congress 20 years ago. Connie Lawn, USA Radio News, Washington.
 
 [01:17:24] Art Bell:  
 Now here again, Art Bell. My guest is Philip Hoag. He's authored a book called No Such Thing as Doomsday. I guess if you prepare. In the beginning of the book, a quote from Patrick Henry on threats. We are apt to shut our eyes against a painful truth. For my part, whatever anguish of the spirit it may cost, I am willing to know the whole truth, to know the worst, and to provide for it. If you are uninterested in the truth, what might occur and what you could do should it occur, then you're going to want to tune out now to any one of the other radio stations that no doubt are talking about how somebody picked up Newt Gingrich's phone call. Otherwise, we will continue here in a moment. All right, back now to Philip Hoag, and I would ask my audience to ask yourself if something occurred - nuclear, biological, chemical, natural, whatever - would you be one of the people in a shelter in an area where you had food and water and some sort of electricity, or would you be one of the people knocking on somebody's shelter door? Which category would you be in if that occurred right this minute? It's an interesting question.
@@ -820,7 +817,7 @@ We're going to go to the phones and let some of the audience ask you questions. 
 Some people worry, others prepare.
 
 [01:19:23] Art Bell:  
-First time caller line, you're on the air with Philip Hoag. Hi.
+First-time caller line, you're on the air with Philip Hoag. Hi.
 
 [01:19:27] Caller 1 (Ted):  
 Hello, Art. My name's Ted. I'm calling from Longview, Texas.
@@ -832,7 +829,7 @@ Yes, sir.
 Listening over AudioNet. My question - I don't have a question yet - but I want to tell you about a little something. There is a local regional supermarket chain in our area that has a distribution center that services 250 stores. And this supermarket chain, it's widely known, has has a trained security force which is prepared for the event of a major emergency. They have 15-foot perimeter fences around the entire distribution center. There are heavy-gauge steel sniper nests all over the tops of the buildings, and the security force does train the practice of automatic weapons in the event that there'll be some sort of a run on the distribution center. And I was wanting to ask wanted to ask Philip, if there, if he has heard of any other companies which have plans in place like this.
 
 [01:20:20] Philip Hoag:  
-No, that's very interesting, and I'd love to see some documentation on it. It doesn't surprise me in the least bit. But no, I'm sorry, I, I haven't seen anything like this elsewhere in the country. But it stands to reason, especially, I would imagine, if you investigated around the major population areas, you'd probably see similar situations.
+No, that's very interesting, and I'd love to see some documentation on it. It doesn't surprise me in the least bit. But no, I'm sorry, I haven't seen anything like this elsewhere in the country. But it stands to reason, especially, I would imagine, if you investigated around the major population areas, you'd probably see similar situations.
 
 [01:20:42] Art Bell:  
 I wonder if that is a privately done affair or if it is mandated by the government. For example, large radio stations that serve as emergency broadcast centers were mandated by the government, subsidized by the government to harden their broadcast locations, and I wonder if the government might have done the same thing with some food supply centers. Do you know, caller?
@@ -886,10 +883,10 @@ I just came back by a train traveling through Russia by a route few Western peop
 Oh, I know.
 
 [01:22:41] Caller 2 (Will):  
-Not necessarily in the small lobby.
+Not necessarily in the small lobbies.
 
 [01:22:43] Art Bell:  
-Oh, I look. I I went to a broadcast facility in Saint Petersburg, and there was Lenin, a big bust of Lenin. Trust me, he's right. It's all over the place.
+Oh, I- look. I went to a broadcast facility in St. Petersburg, and there was Lenin, a big bust of Lenin. Trust me, he's right. It's all over the place.
 
 [01:22:54] Caller 2 (Will):  
 Oh yes, and one of the towns, big towns, there still stands a big statue in the square of Lenin. No, it's not all over yet. Until it's all over. Now, I have a question of the guest. Now we have a problem, and even Art has mentioned it in some of his advertisers. We are deeply in debt. Our debt is not decreasing, but it is increasing.
@@ -898,22 +895,22 @@ Oh yes, and one of the towns, big towns, there still stands a big statue in the 
 That's right.
 
 [01:23:23] Caller 2 (Will):  
-And we're fudging with the budget. We talk about on budget and off budget. And the off budget to take care of our paying of the interest, etc. The money's been taken from our Social Security, from our Medicare, etc., etc. We're in a very hideous situation. And I would like the guest. I I don't know how much the guest knows about what kind of skulduggery has gone on in the past. And I apologize, Art, if I I you know go into something a little bit and you cut me short if I'm getting on some tender nerves. If you understand what I'm talking about.
+And we're fudging with the budget. We talk about on-budget and off-budget. And the off-budget to take care of our paying of the interest, etc. The money's been taken from our Social Security, from our Medicare, etc., etc. We're in a very hideous situation. And I would like the guest- I don't know how much the guest knows about what kind of skulduggery has gone on in the past. And I apologize, Art, if I, you know, go into something a little bit and you cut me short if I'm getting on some tender nerves. If you understand what I'm talking about.
 
 [01:24:04] Art Bell:  
-Well, spend less time worrying about that and telling us what you want to tell us, sir. Go go ahead.
+Well, spend less time worrying about that and telling us what you want to tell us, sir. Go ahead.
 
 [01:24:09] Caller 2 (Will):  
 Okay. And I thank you, kindly. And I thank your holders of your radio network for allowing average people to get on. Right.
 
 [01:24:18] Art Bell:  
-Go right ahead, sir. Okay.
+Go right ahead, sir.
 
 [01:24:20] Caller 2 (Will):  
-There has been a sugar daddy who has put a lot of money into a certain politician. And these men who play this game, they find young men who they invest money into, so to speak. They're their horses. And every now and then these fellows meet. They call it the Landau Club, and they chat with how's their candidate doing. Somebody's got him in as mayor. Somebody as governor, etc., etc. Finally, this sugar daddy got his horse to the finish line, got him into the nice big tent in Washington.
+Okay. There has been a sugar daddy who has put a lot of money into a certain politician. And these men who play this game, they find young men who they invest money into, so to speak. They're their horses. And every now and then these fellows meet. They call it the Landau Club, and they chat with how's their candidate doing. Somebody's got him in as mayor. Somebody as governor, etc., etc. Finally, this sugar daddy got his horse to the finish line, got him into the nice big tent in Washington.
 
 [01:25:02] Art Bell:  
-All right, you're going to have to finish this up now. What what what is your point?
+All right, you're going to have to finish this up now. What is your point?
 
 [01:25:05] Caller 2 (Will):  
 The point is that that man now is sugar daddy, Robert Rubin, Secretary of Treasury, and he has made billions playing the high leverage foreign currency derivatives markets. And these gentlemen are ruining our currency and our country. And this man may be right on. Maybe we may have to prepare for something. So lastly, how do you prevent yourself from nerve gas?
@@ -937,7 +934,7 @@ It's a good question.
 The other point is, is eight out of nine, eight out of ten of their space shots are military oriented. They do more space shots than the U.S.
 
 [01:26:52] Art Bell:  
-It's all a good question. I I have no answers except to say, what we think they are is not what they are. Simple as that.
+It's all a good question. I have no answers except to say, what we think they are is not what they are. Simple as that.
 
 [01:27:01] Philip Hoag:  
 You know, I would be very concerned with a collapse in the U.S. economy because there have been defectors, high-ranking defectors from the Soviet bloc, who have said that part of the plan, the long-term plan, was in the event of a economic catastrophe in the U.S. that would be a point to move on their war plans.
@@ -964,22 +961,22 @@ Hi. Hi. I understand, and this has been scientifically proven in court that some
 All right, it's a good question, Philip. There are lots of people claiming to have machines that output more than they input. I would take it in in the shelter business. You've looked into that.
 
 [01:29:59] Philip Hoag:  
-Yes. I'm. I know that that technology exists. I mean, the ETS may be the only one that's got the operational stuff, but it exists. I just haven't seen it. You know, it seems like a million blind trails when you start chasing it. If anybody's got it, I'd love to talk to him. I've just never found.
+Yes. I'm- I know that that technology exists. I mean, the ETs may be the only one that's got the operational stuff, but it exists. I just haven't seen it. You know, it seems like a million blind trails when you start chasing it. If anybody's got it, I'd love to talk to him. I've just never found it.
 
 [01:30:23] Art Bell:  
-Well, you've been to shows. They've had shows where they claim they have demonstrations.
+Well, you've been to shows. They've had shows where they claim they have demonstrations going on.
 
 [01:30:27] Philip Hoag:  
 Well, I have some friends that bought a distributorship on a small engine that you know you can mix a lot of water in with the fuel, but I still haven't seen the. I haven't seen it. You know, they've got a good practical operating model.
 
 [01:30:43] Philip Hoag:  
-Right, I just just haven't seen it. I mean, I've got a very extensive section in this book in extreme detail on how to build power generation systems, you know, battery storage systems.
+Right, I just haven't seen it. I mean, I've got a very extensive section in this book in extreme detail on how to build power generation systems, you know, battery storage systems.
 
 [01:30:55] Art Bell:  
 Yeah, what? But that's conventional. That's conventional. What it usually conventional. What it comes down to with these guys is usually you see some sort of machine or engine, and then there's a little black box, and you can't look in the little black box.
 
 [01:31:09] Philip Hoag:  
-Yeah, I I just you know I wish somebody would do it. I think the fear of loss. I think we got two things. One is fakes, and two is somebody's really got it, but they're afraid to let go of it.
+Yeah, I just, you know, I wish somebody would do it. I think the fear of loss. I think we got two things. One is fakes, and two is somebody's really got it, but they're afraid to let go of it.
 
 [01:31:24] Art Bell:  
 Sure, west of the Rockies, you're on the air with Philip Hoag. Hi.
@@ -994,10 +991,10 @@ How much do the shelters cost?
 Well, they can cost as much money as you want to throw into them.
 
 [01:31:39] Art Bell:  
-All right,
+All right, how much?
 
 [01:31:40] Philip Hoag:  
-Or or they can cost as little. I mean,
+Or they can cost as little. I mean-
 
 [01:31:42] Art Bell:  
 All right, your big seven-thousand-square-foot shelter. How much have you sunk into that?
@@ -1009,10 +1006,10 @@ Well, that particular shelter, you know, is pretty luxurious. You know, that cos
 Wow.
 
 [01:31:55] Philip Hoag:  
-You know, but I mean, you can you can do something for as little as five hundred dollars a head. You can develop a little basement facility and stock it and make use of what you've got there, and and survive. You know, it it it can be done. Where there's a will, there is a way, and, you know the particular one that I built here is kind of a Cadillac,
+You know, but I mean, you can do something for as little as $500 a head. You can develop a little basement facility and stock it and make use of what you've got there, and survive. You know, it can be done. Where there's a will, there is a way, and, you know the particular one that I built here is kind of a Cadillac.
 
 [01:32:21] Art Bell:  
-Arm, Armaged, Armageddon Estates.
+Armageddon Estates.
 
 [01:32:25] Philip Hoag:  
 But it can be done on a lesser fashion, on a single family or a group of families can do something very cost-effectively. And I give all the information for the basics. What I did with this book is I took a lot of high-level engineering information in many cases and I brought it all down to layman's terms because that's the way I operated. Sometimes it would take me weeks of trying to figure out what these guys are saying. Many times people in the field will try and intimidate you with high-level engineering talk as a control factor, or as an ego factor. But if you really get down to it, it's all understandable, and that's what I tried to do in the book - to bring this down so you can make your own intelligent decisions and devise your own options.
@@ -1021,7 +1018,7 @@ But it can be done on a lesser fashion, on a single family or a group of familie
 All right. First-time caller line, you're on the air with Philip Hoag. Hi.
 
 [01:33:20] Caller 5:  
-Hi, Bert.
+Hi, Art.
 
 [01:33:21] Art Bell:  
 Yes.
@@ -1045,7 +1042,7 @@ Destroying chemical weapons there.
 Right.
 
 [01:33:52] Art Bell:  
-So there you go, man.
+So there you go, ma'am.
 
 [01:33:54] Philip Hoag:  
 You know, but then again, understand that if you live 12 miles away from the facility and you're downwind, the biggest thing you're going to have to deal with probably is radioactive fallout, and it's not that hard to protect yourself against radioactive fallout particles. All right. The big thing that's difficult is if you're living close to those targets and you've got to protect yourself against the direct effects of the weapon. And I talk about that in the book. You know, whether it's neutron radiation, whether it's overpressure or heat, it's very difficult to protect yourself against that stuff, and you don't have much time to implement the protective measures.
@@ -1078,7 +1075,7 @@ Yes, Philip, have you heard of a book called The Ultimate Frontier?
 No, I don't think I have.
 
 [01:35:04] Caller 6:  
-Uh huh. Well, in there they say that the final battle of Armageddon will be in 1998 and end in November of 1999, and then it says I get to May of 2000 is the reapportionment of the of the Earth.
+Uh huh. Well, in there they say that the final battle of Armageddon will be in 1998 and end in November of 1999, and then it says, I guess, in May of 2000 it'll be a reapportionment of the Earth.
 
 [01:35:26] Art Bell:  
 Well, caller, he's not in the prophecy business. He's in the protection business.
@@ -1087,7 +1084,7 @@ Well, caller, he's not in the prophecy business. He's in the protection business
 Well, what I'm talking about the reapportionment, what they talk about is a very major reapportionment where most of the United States will be thousands of feet under the ocean. So I don't know how a shelter would help in a situation like that.
 
 [01:35:44] Philip Hoag:  
-Well, you know, you can you can look at the worst case scenario and throw up your hands and say, you know, what's the use? You know, there's a lot of people that have a lot of prophecies. Or prophecies. You've got Michael Gordon Scallion. You know, he talks about California being underwater or just being a chain of islands. You know, I don't know.
+Well, you know, you can look at the worst-case scenario and throw up your hands and say, you know, what's the use? You know, there's a lot of people that have a lot of philosophies or prophecies. You've got Michael Gordon Scallion. You know, he talks about California being underwater or just being a chain of islands. You know, I don't know.
 
 [01:36:05] Philip Hoag:  
 All I can say is I would be very careful of the people that paint a picture of total doomsday. I'm going to find it hard to imagine that the United States is going to be completely underwater. But you know, I'm going to make my preparations, use common sense, and that's what I'm going to do, and that's what I recommend you do. You know, you may want to get away from large cities and coastal areas. We, all we can do is look at the threats and make preparation. You know.
@@ -1099,7 +1096,7 @@ You know that's easily said, Philip. But most of the population lives on the coa
 This is the CBC Radio Network.
 
 [01:37:05] Art Bell:  
-It is indeed, and if you will run and get a pencil, we will answer the question: Where do you get this book? So get your pencil and get ready, because I get requests every every day. After we give the address or the phone number, the name of the book is No Such Thing as Doomsday, and it's a sort of do-it-yourself book, very valuable. Get a pencil. We'll get you that information. Philip, are you there?
+It is indeed, and if you will run and get a pencil, we will answer the question: Where do you get this book? So get your pencil and get ready, because I get requests every day. After we give the address or the phone number, the name of the book is No Such Thing as Doomsday, and it's a sort of do-it-yourself book, very valuable. Get a pencil. We'll get you that information. Philip, are you there?
 
 [01:37:39] Philip Hoag:  
 I'm here.
@@ -1114,16 +1111,16 @@ Well, you can call our 800 number.
 Okay.
 
 [01:37:56] Philip Hoag:  
-At one eight hundred two three seven. Excuse me. Let me read that.
+At 1-800-237- excuse me. Let me read that.
 
 [01:38:03] Art Bell:  
 You'll be very careful.
 
 [01:38:04] Philip Hoag:  
-Right. 1-800-327-7656. That's 1-800-327-7656, or you can send us a check or money order to Yellowstone River Publishing, and that's post office box P.O. Box 206 Emigrant. That's spelled E-M-I-G-R-A-N-T, Montana, M T five nine o two seven, and that book is twenty nine ninety five plus four dollars for shipping and handling, comes to a total of thirty three ninety five, and we send that book out to you priority mail. You won't have to wait two weeks. We send it right out to you.
+Right. 1-800-327-7656. That's 1-800-327-7656, or you can send us a check or money order to Yellowstone River Publishing, and that's post office box P.O. Box 206, Emigrant. That's spelled E-M-I-G-R-A-N-T, Montana, MT 59027, and that book is $29.95 plus $4 for shipping and handling, comes to a total of $33.95, and we send that book out to you priority mail. You won't have to wait two weeks. We send it right out to you.
 
 [01:38:55] Art Bell:  
-It's like three hundred and fifteen pages or more. It's a big book.
+It's like 315 pages or more. It's a big book.
 
 [01:39:00] Philip Hoag:  
 326 pages with 312 pictures, illustrations, and charts.
@@ -1198,10 +1195,10 @@ Yeah. Well, you can down in that area. The war on drugs is evident because when 
 You mean the war on the government's competitors?
 
 [01:42:26] Caller 7 (Dick):  
-Well, that's a possibility. I don't know. That's up to you, you and Art to discuss on the air. I guess. Well, I'm
+Well, that's a possibility. I don't know. That's up to you, you and Art to discuss on the air, I guess.
 
 [01:42:33] Philip Hoag:  
-Not an expert, Dan.
+Well, I'm not an expert there.
 
 [01:42:34] Caller 7 (Dick):  
 Yeah, but so the army, you know, they support Wachuka down there, and back in '93, I guess they had a bunch of soldiers come back from from the war there, and they were all wearing the blue berets. Of the it was the first time I ever saw that. You remember that, Art?
@@ -1231,31 +1228,31 @@ Oh well, yeah. And I wondered if he had any serious thoughts on possibilities of
 Well, I think it was a facetious comment, sir, more more directed toward the observation that there doesn't seem to be anything real and workable that we can lay our hands on.
 
 [01:43:44] Caller 8 (Andy):  
-I imagine that. Such, and on a more serious note, I want to know if he had any thoughts, and I look forward to trying to track down a copy of that book. And I did get the information. Thanks.
+I imagine as such. And on a more serious note, I want to know if he had any thoughts, and I look forward to trying to track down a copy of that book. And I did get the information. Thanks.
 
 [01:43:54] Art Bell:  
-Is it in bookstores? By the way,
+Is it in bookstores, by the way?
 
 [01:43:57] Philip Hoag:  
-It's in in some bookstores, like
+It's in some bookstores.
 
 [01:43:59] Art Bell:  
-Any of the larger chains.
+Like any of the larger chains?
 
 [01:44:01] Philip Hoag:  
-No, it isn't at this point. You know, unfortunately, the common man out there there isn't enough of a big calling for preparedness. Your major preparedness suppliers, most of them, are carrying the book right now. Whether it's the Survival Center or Safe Trek Outfitters, oh,
+No, it isn't at this point. You know, unfortunately, the common man out there, there isn't enough of a big calling for preparedness. Your major preparedness suppliers, most of them, are carrying the book right now. Whether it's the Survival Center or Safe Trek Outfitters-
 
 [01:44:20] Caller 8 (Andy):  
-I did get the mailing address, and that's good enough. Right. All right,
+Oh, I did get the mailing address, and that's good enough.
 
 [01:44:22] Art Bell:  
-Good.
+Right. All right, good.
 
 [01:44:22] Caller 8 (Andy):  
 Well, about about pole shift, the possibility of such, and what kind of climate controls you may have prepared in your taking your own personal shelter for such. You know, if you are in a certain climate, if there was such an event, well, it might be different.
 
 [01:44:38] Philip Hoag:  
-It's kind of hard. Pole shift is is a theory. Of course, it's scientifically verified that it's happened many, many times throughout the history of the Earth, and we're potentially, give or take a hundred thousand years, maybe at the point for another one. It's kind of hard to tell where you're going to end up when that stuff starts moving, or what the real effects are of that sort of activity. All you can do is bolt your equipment down really well, and you know what can I say?
+It's kind of hard. Pole shift is a theory. Of course, it's scientifically verified that it's happened many, many times throughout the history of the Earth, and we're potentially, give or take 100,000 years, maybe at the point for another one. It's kind of hard to tell where you're going to end up when that stuff starts moving, or what the real effects are of that sort of activity. All you can do is bolt your equipment down really well, and you know what can I say?
 
 [01:45:14] Art Bell:  
 What about an earthquake? Now, an earthquake is a definite possibility.
@@ -1267,7 +1264,7 @@ The key is that buried structures are more or less immune to the effects of eart
 Of course, the only the only problem is Philip. Earthquakes give less warning than ICBM attacks.
 
 [01:46:05] Philip Hoag:  
-Oh, I agree. They're awesome. I I was in California during an earthquake, and it it made me feel so little. When the earth shakes underneath you, it just makes you feel insignificant.
+Oh, I agree. They're awesome. I was in California during an earthquake, and it made me feel so little. When the earth shakes underneath you, it just makes you feel insignificant.
 
 [01:46:18] Art Bell:  
 That's right.
@@ -1363,13 +1360,13 @@ Well, I mean, but after the fact and only once a year is truly ridiculous.
 Well, 30 days' notice is ridiculous.
 
 [01:51:36] Caller 10:  
-Certainly, but after the fact is, to a certain extent, even worse. And the other thing that I would like to mention is that I know you speak of a lot of books on your program, books that are sometimes hard to find. But as far as I can tell, you can find any book, no matter how rare, no matter how hard to find, at `Amazon.com`, which I'm sure is a service you've heard of.
+Certainly, but after the fact is, to a certain extent, even worse. And the other thing that I would like to mention is that I know you speak of a lot of books on your program, books that are sometimes hard to find. But as far as I can tell, you can find any book, no matter how rare, no matter how hard to find, at `amazon.com`, which I'm sure is a service you've heard of.
 
 [01:52:02] Art Bell:  
 No.
 
 [01:52:03] Caller 10:  
-The largest bookstore in the world is `www.amazon.com`. They don't hold all the books at once, but they have connections to suppliers of books that are out of print, have been way out of print, currently in print, a million books at a time, and any book, even even ones that are out of print or haven't been printed yet, you can find them there and order them online.
+The largest bookstore in the world is `www.amazon.com`. They don't hold all the books at once, but they have connections to suppliers of books that are out of print, have been way out of print, currently in print, a million books at a time, and any book, even ones that are out of print or haven't been printed yet, you can find them there and order them online.
 
 [01:52:28] Art Bell:  
 All right. Well, thank you very much. That's a good resource. East of the Rockies, you're on the air with Philip Hoag.
@@ -1381,13 +1378,13 @@ Yeah, have you mentioned anything about Mormons?
 Well, we talked to a lady in Utah.
 
 [01:52:42] Caller 11:  
-No, no, no. Mormons, pretty much as a tentative faith, believe that in being prepared, and one of one of the things that they normally do is have a year supply of food.
+No, no, no. Mormons, pretty much as a tenet of faith, believe that in being prepared, and one of the things that they normally do is have a year's supply of food.
 
 [01:52:55] Art Bell:  
 That is correct.
 
 [01:52:56] Caller 11:  
-So, if you don't know where to get a hold of a year supply of food, which would be packaged in tins, nitrogen, and all like that, you might ask a Mormon if you know any.
+So, if you don't know where to get a hold of a year's supply of food, which would be packaged in tins, nitrogen, and all like that, you might ask a Mormon if you know any.
 
 [01:53:11] Philip Hoag:  
 In fact, there's a very good Mormon civil defense group out of Salt Lake, run by a lady named Sharon Packard, and they've been building shelters one every two or three months in the Idaho, Utah area, in Wyoming area. A pretty strong Mormon civil defense group. Although it seems like the Mormon Church is trying to downplay a lot of the preparedness aspects.
@@ -1399,7 +1396,7 @@ Well, it's not just a good idea to have it in case of a war. I mean, suppose you
 True. Very good idea.
 
 [01:53:49] Philip Hoag:  
-The the the Mormon preparedness program and their community preparedness is just a great example. They they helped in the California flooding. There's so many examples where their whole system is just sprung right into action and been a great salvation.
+The Mormon preparedness program and their community preparedness is just a great example. They helped in the California flooding. There's so many examples where their whole system is just sprung right into action and been a great salvation.
 
 [01:54:08] Art Bell:  
 All right, thank you. Thank you very much. Are you going to write another book? Is this your great work, or where do you go from here, John Philip?
@@ -1417,22 +1414,22 @@ Okay.
 In the meantime, it has been a pleasure having you on the program. I want to give out again the number where people can get your book. No Such Thing as Doomsday. It's 1-800-327-7656. Correct?
 
 [01:55:26] Philip Hoag:  
-Yes. And for those who have gotten on the logjam trying to get into your website tomorrow. I've got another website that I'm just opening up at No Doom. That's N-O-D-O-O-M. Dot Simple Net. One word: Simple Net. Dot Com.
+Yes. And for those who have gotten on the logjam trying to get into your website, tomorrow I've got another website that I'm just opening up at No Doom. That's N-O-D-O-O-M dot SimpleNet. One word, `simplenet.com`.
 
 [01:55:50] Art Bell:  
 All right.
 
 [01:55:51] Philip Hoag:  
-That's on an OC-3 service out of San Francisco, and it's really easy to get in and out of. I think we just got the text up tonight there, but we'll have the graphics up tomorrow, and then.
+That's on an OC-3 service out of San Francisco, and it's really easy to get in and out of. I think we just got the text up tonight there, but we'll have the graphics up tomorrow, and then-
 
 [01:56:07] Art Bell:  
-All right. In the meantime, though, our website will will get people to your website, right?
+All right. In the meantime, though, our website will get people to your website, right?
 
 [01:56:12] Philip Hoag:  
 It'll get me to my complete website here in Montana, which has all the graphics and everything on it.
 
 [01:56:17] Art Bell:  
-All right, my friend. I thank you, and we will come back to you and have you have you back again.
+All right, my friend. I thank you, and we will come back to you and have you back again.
 
 [01:56:22] Philip Hoag:  
 Thanks. Nice talking with you, Art.
@@ -1440,10 +1437,10 @@ Thanks. Nice talking with you, Art.
 [01:56:23] Art Bell:  
 Philip Hoag. Thank you from Montana. There you go, folks. Do you feel sheltered? I'm Art Bell, and this is the American CBC Radio Network.
 
-[01:56:36] Unknown Speaker 5:  
-The Food and Drug Administration approved 139 new drugs and biological products in 1996. That's a record increase of 63 percent over the year before. And FDA spokesman Donald McLearn attributes that increase to the hiring of more reviewers and not lower standards.
+[01:56:36] Unknown Speaker 4:  
+The Food and Drug Administration approved 139 new drugs and biological products in 1996. That's a record increase of 63% over the year before. And FDA spokesman Donald McLearn attributes that increase to the hiring of more reviewers and not lower standards.
 
-[01:57:06] Donald McLearn:  
+[01:57:06] Donald McLearn (recording):  
 When you hire 600 additional reviewers, you don't have anything lost by applications being held up in the queue waiting for a reviewer to look at it.
 
 [01:57:18] Art Bell:  
@@ -1472,13 +1469,13 @@ But I just wondered if you've had your attitude since elementary school.
 Yeah, I've had an attitude since then.
 
 [02:00:00] Caller 12 (Joe):  
-Okay. Well, it seems to me that you always have the man and man and I know something you don't know, and I can't tell you about it until later. It, I guess, lends to getting listeners to the show. But well,
+Okay. Well, it seems to me that you always have the "Na-na, na-na, I know something you don't know, and I can't tell you about it until later." It, I guess, lends to getting listeners to the show. But-
 
 [02:00:18] Art Bell:  
-There's one thing about me though. I follow through.
+Well, there's one thing about me, though. I follow through.
 
 [02:00:23] Caller 12 (Joe):  
-Well, yes, here you have.
+Well, yes, sir, you have.
 
 [02:00:25] Art Bell:  
 If I say there's something I'm going to do, I do it.
@@ -1496,7 +1493,7 @@ Thank you, sir.
 Take care.
 
 [02:00:38] Art Bell:  
-Yeah, I mean, look, there are secrets sometimes, things I can't tell you. For example, since you mention it, there's one right now. There is a new affiliate coming that is so big, so gigantic that I literally burst to want to tell you about it. But can I tell you? No. Will you eventually find out? Yes. But I mean, there are things, you know, that it's like this whole thing with Hale-Mary and Hale-Bopp. I've been holding onto this photograph for two months. I've had it. Whitley had it. We really wanted to make it public, but couldn't. We assigned what we thought was a reasonable time, we expected a news conference in a week, two weeks, three weeks. It's been two months. So finally, I'm sure. In fact, I know Professor Brown is very unhappy with me right now. But that's too bad. I tried to weigh both sides and I waited two months. It's a long time. It is a reasonable, or better than reasonable, amount of time. And so there it is. We put it up. First time caller line, you're on the air. Hi.
+Yeah, I mean, look, there are secrets sometimes, things I can't tell you. For example, since you mention it, there's one right now. There is a new affiliate coming that is so big, so gigantic that I literally burst to want to tell you about it. But can I tell you? No. Will you eventually find out? Yes. But I mean, there are things, you know, that it's like this whole thing with Hale-Mary and Hale-Bopp. I've been holding onto this photograph for two months. I've had it. Whitley had it. We really wanted to make it public, but couldn't. We assigned what we thought was a reasonable time, we expected a news conference in a week, two weeks, three weeks. It's been two months. So finally, I'm sure. In fact, I know Professor Brown is very unhappy with me right now. But that's too bad. I tried to weigh both sides and I waited two months. It's a long time. It is a reasonable, or better than reasonable, amount of time. And so there it is. We put it up. First-time caller line, you're on the air. Hi.
 
 [02:02:04] Caller 13:  
 How you doing?
@@ -1511,7 +1508,7 @@ I had some information for you about some alternative housing. I was just listen
 Oh yes.
 
 [02:02:14] Caller 13:  
-And. I thought you might be interested to know that there is. I'm not speaking on his behalf, mind you. I just happen to know of him by reading some literature. That he built houses out of recycled materials, tires, aluminum cans, and whatnot.
+And I thought you might be interested to know that there is. I'm not speaking on his behalf, mind you. I just happen to know of him by reading some literature. That he built houses out of recycled materials, tires, aluminum cans, and whatnot.
 
 [02:02:29] Art Bell:  
 Really?
@@ -1529,7 +1526,7 @@ Well, they're they're extreme, obviously, but we're not talking like you know al
 I need a good sponsor for alien alien invasion shelters.
 
 [02:02:59] Caller 13:  
-Well, hey, well, the the idea involved here, you know, I've I've been doing quite a bit of reading on it. I'm going to be moving to Colorado myself, probably to build one in a couple years.
+Well, hey, well, the idea involved here, you know, I've been doing quite a bit of reading on it. I'm going to be moving to Colorado myself, probably to build one in a couple years.
 
 [02:03:10] Art Bell:  
 Really?
@@ -1541,13 +1538,13 @@ Yeah. The idea is that the house heats and cools itself, collects its own rainwa
 Oh.
 
 [02:03:23] Caller 13:  
-And I really like. I tried to get on the air with the.
+And I really liked it. I tried to get on the air with the-
 
 [02:03:27] Art Bell:  
 Could we call it the Chia House?
 
 [02:03:29] Caller 13:  
-It would be similar to a Chia House, but it's a it's an idea that it's really a lay idea because it doesn't require any special skills to build. He calls it an Earthship. His name was Michael Reynolds at Solar Survival Architecture in Taos, New Mexico, and this type of housing is becoming pretty popular out west. It's just accessible to people who don't want to spend 140 150 thousand dollars on a crappy little house.
+It would be similar to a Chia House, but it's an idea that it's really a lay idea because it doesn't require any special skills to build. He calls it an Earthship. His name was Michael Reynolds at Solar Survival Architecture in Taos, New Mexico, and this type of housing is becoming pretty popular out west. It's just accessible to people who don't want to spend $140,000, $150,000 on a crappy little house.
 
 [02:04:00] Art Bell:  
 Well, I've always been thank you. I've always been very interested in underground homes. Anyway, we've got a number of them around here. I mean, full underground homes. They're actually ecologically very efficient, and not just in case of war or you know whatever disaster might occur, but as a matter of natural living, they're very very ecologically efficient. Not big on windows, I guess, but well, you know, there's a new Japanese technology that allows sunlight to be transferred from the outside to the inside. It's really, really, really an interesting technology, and that would make underground living bearable. West of the Rockies, you're on the air, hi. You would have been wild card line. You're on the air. Good morning.
@@ -1568,10 +1565,10 @@ Yes, sir.
 I haven't been able to find a number.
 
 [02:05:04] Art Bell:  
-My goodness, WLS Chicago 890. Hey, Hindy.
+My goodness, WLS Chicago 890.
 
 [02:05:08] Caller 14:  
-Hey, thanks a lot.
+890. Hey, thanks a lot.
 
 [02:05:09] Art Bell:  
 Hey, you're welcome.
@@ -1580,10 +1577,10 @@ Hey, you're welcome.
 Ah, only I'm in Philadelphia.
 
 [02:05:15] Art Bell:  
-You're in Philadelphia.
+Only you're in Philadelphia?
 
 [02:05:16] Caller 14:  
-Yeah, because it's after five, and I tried to get you then. I switched from Charlotte or or Cleveland to Chicago, and I I can't find it tonight.
+Yeah, because it's after five, and I tried to get you then. I switched from Charlotte or Cleveland to Chicago, and I can't find it tonight.
 
 [02:05:26] Art Bell:  
 I see. Well, I mean, radio conditions being what they are...
@@ -1604,7 +1601,7 @@ Well, that’s...
 Prepare, but pray and keep the negative away.
 
 [02:05:58] Art Bell:  
-Well, I think that's what he was saying. Look, I'm all for thinking positively, but I'm also very aware of what's going on in the world. And what Mr. Hoag said was pretty much right on. With regard to Russia, China, Korea, the world situation, what may occur the next few years, what I call the quickening, however you want to put it together, he was pretty much right on. Now, there are attitudes, like the guy said, called me a little while ago about my attitude. There are attitudes, and if your attitude is who cares, then who cares? You know, just live your life. First time caller line, you're on the air.
+Well, I think that's what he was saying. Look, I'm all for thinking positively, but I'm also very aware of what's going on in the world. And what Mr. Hoag said was pretty much right on. With regard to Russia, China, Korea, the world situation, what may occur the next few years, what I call the quickening, however you want to put it together, he was pretty much right on. Now, there are attitudes, like the guy said, called me a little while ago about my attitude. There are attitudes, and if your attitude is "Who cares?" then who cares? You know, just live your life. First-time caller line, you're on the air.
 
 [02:06:42] Caller 15:  
 Yes, sir. This is a reference to the guest he had on last night.
@@ -1613,7 +1610,7 @@ Yes, sir. This is a reference to the guest he had on last night.
 Ah, oh yes.
 
 [02:06:47] Caller 15:  
-I was unable to listen to the rest of your show, and I don't know if he gave the address for ordering his catalog or not. I'm just curious if he had that.
+I was unable to listen to the rest of your show, and I don't know if you gave the address for ordering his catalog or not. I'm just curious if you had that.
 
 [02:06:57] Art Bell:  
 Yes, I gave it, and luckily for you, I saved it.
@@ -1628,7 +1625,7 @@ Are you ready?
 Yes, sir, I am.
 
 [02:07:05] Art Bell:  
-It is R R, as in railroad.
+It is RR, as in railroad.
 
 [02:07:09] Caller 15:  
 Yes, sir.
@@ -1637,10 +1634,10 @@ Yes, sir.
 RR 1, Box 79. Seventy nine. Clearwater, Nebraska.
 
 [02:07:19] Caller 15:  
-Clearwater, Nebraska.
+Clearwater, Nebraska. Just got it.
 
 [02:07:22] Art Bell:  
-Just got it. Zip code 68726.
+Zip code 68726.
 
 [02:07:27] Caller 15:  
 68726\.
@@ -1649,7 +1646,7 @@ Just got it. Zip code 68726.
 Yep. All right.
 
 [02:07:29] Caller 15:  
-Is there any other information that I need to provide for this? Just ask with the catalog.
+Is there any other information that I need to provide for this? Just ask for the catalog?
 
 [02:07:35] Art Bell:  
 Yeah, I mean, I think it was a buck or something.
@@ -1688,7 +1685,7 @@ Yeah.
 I would rather be dead.
 
 [02:08:33] Art Bell:  
-Well, you know, there's a lot of people that attitude. That's cool. I mean, just go out. You know, if they give you 30 minutes warning, there's incoming. You go out and you look at the sky, greet your maker, and wait for the flash. I mean, cool.
+Well, you know, there's a lot of people with that attitude. That's cool. I mean, just go out. You know, if they give you 30 minutes warning, there's incoming. You go out and you look at the sky, greet your maker, and wait for the flash. I mean, cool.
 
 [02:08:48] Caller 16:  
 Well, that was my thought.
@@ -1697,7 +1694,7 @@ Well, that was my thought.
 All right. Well, good luck and blessed be. West of the Rockies, you're on the air. Hi.
 
 [02:08:56] Caller 17:  
-Hey, cool, Art. Hey, you're my. It's my. You're my nighttime babysitter. Remember me from last time?
+Hey, cool, Art. Hey, you're my- it's my- you're my nighttime babysitter. Remember me from last time?
 
 [02:09:01] Art Bell:  
 I recall your voice. Yes.
@@ -1715,19 +1712,19 @@ Yeah. How you doing? I finally got through.
 I'm doing fine.
 
 [02:09:09] Caller 17:  
-Good. Good. I I just got over a little episode with my MS. I take Can I say the medication I take?
+Good. Good. I just got over a little episode with my MS. I take- can I say the medication I take?
 
 [02:09:18] Art Bell:  
 What?
 
 [02:09:19] Caller 17:  
-Oh, it's called it's called Betaseron, and it gives you like after you get your shot.
+Oh, it's called Betaseron, and it gives you like after you get your shot.
 
 [02:09:24] Art Bell:  
 Yeah.
 
 [02:09:24] Caller 17:  
-I get every other day.
+I get it every other day.
 
 [02:09:25] Art Bell:  
 Yes.
@@ -1757,7 +1754,7 @@ Yeah. I I caught your That was very interesting. The last the what I caught in t
 Yes.
 
 [02:09:47] Caller 17:  
-Very interesting. Yeah, we always we always keep extra food and stuff in the house.
+Very interesting. Yeah, we always keep extra food and stuff in the house.
 
 [02:09:51] Art Bell:  
 So where would you go if something terrible was coming? Where would you run?
@@ -1814,13 +1811,13 @@ Oh yes, I knew that was coming.
 And it was really good.
 
 [02:11:08] Art Bell:  
-All right, all right. What did? What was the scenario? In other words, they picked it up, and what did they think would be the consequence?
+All right, all right. What did- what was the scenario? In other words, they picked it up, and what did they think would be the consequence?
 
 [02:11:18] Caller 18:  
 What they did, it just followed along from 1997 to 1999, from doubt to belief to debate. United Nations, they held a news conference, realistic news conference, just like they did about the Mars rock. And in the end, they found out it was a machine, and they theorized. And then they had the real people on that. were in that real conference. They interviewed them at the end, and they said, Mr. Shostak in particular said that he thought we have to be prepared that if we do pick up a signal and it's from a machine, it could be a machine built by another machine. Something about intelligent machines. That just because we're biological, we should be prepared for something else too.
 
 [02:12:09] Art Bell:  
-Interesting.
+That was very interesting.
 
 [02:12:11] Art Bell:  
 What did they say the social implications would be?
@@ -1838,25 +1835,25 @@ Yeah, and by the way, I have a habit now. Sometimes I do interviews with people,
 Yes.
 
 [02:12:54] Caller 18:  
-And at the end, it's because of you. I ask them, what do you know about UFOs?
+And at the end, it's because of you, I asked them, "What do you know about UFOs?"
 
 [02:12:58] Art Bell:  
 Really?
 
 [02:12:59] Caller 18:  
-And she said she's a member of a church. She said I believe there's something out there.
+And she said she's a member of a church. She said, "I believe there's something out there."
 
 [02:13:04] Art Bell:  
-Of course there is. Of course there is. We'll be right back. This is C B C.
+Of course there is. Of course there is. We'll be right back. This is CBC.
 
 [02:13:11] Art Bell:  
-By the way, we got to talk about signals. will in one moment.
+By the way, we got to talk about signals. Will in one moment.
 
 [02:13:40] Unknown Speaker 2:  
 This is the CBC Radio Network.
 
 [02:13:54] Art Bell:  
-That's what it is, all right. Good morning. I want to enlist the the help of some ham operators out there. I know a lot of hams. Listen, I've been getting a lot of faxes and a lot of emails about strange signals located generally between five and about eight megahertz, five and eight megs. And if some of you would do some listening, some of them in the five meg band, some six meg band. I would really appreciate the frequencies. And I'm not sure what I'm going to do about it because every time I've aired one of the frequencies, the signal has stopped. And I mean these really are weird. And I've been listening to signals on shortwave for all my adult life. So I'm not making any claims about what they are or might be. Just that there are some very very strange signals that have been popping up. And if you have a frequency, please send it to me. And by the way, I'm presently sitting up in one of my own chat rooms on my webpage right now, the general chat room. So if you're able, the Guinean, if you have Java, Windows 95 and Java, come on up into the general chat room and you'll see me there. All right, back to it we go. Open lines, first time caller line. You're on the air.
+That's what it is, all right. Good morning. I want to enlist the help of some ham operators out there. I know a lot of hams listen. I've been getting a lot of faxes and a lot of emails about strange signals located generally between 5 and about 8 megahertz, 5 and 8 megs. And if some of you would do some listening, some of them in the 5 meg band, some 6 meg band, I would really appreciate the frequencies. And I'm not sure what I'm going to do about it because every time I've aired one of the frequencies, the signal has stopped. And I mean these really are weird. And I've been listening to signals on shortwave for all my adult life. So I'm not making any claims about what they are or might be. Just that there are some very, very strange signals that have been popping up. And if you have a frequency, please send it to me. And by the way, I'm presently sitting up in one of my own chat rooms on my webpage right now, the general chat room. So if you're able to get in, if you have Java, Windows 95 and Java, come on up into the general chat room and you'll see me there. All right, back to it we go. Open lines, first-time caller line. You're on the air.
 
 [02:15:31] Caller 19 (Morning Star):  
 All right.
@@ -1880,10 +1877,10 @@ Ah, thank you.
 You sound like you feel good now.
 
 [02:15:44] Art Bell:  
-A little better. I've been fighting a you know something.
+A little better. I've been fighting a- you know, something.
 
 [02:15:47] Caller 19 (Morning Star):  
-Oh, well, I was I began ringing when the gentleman called much earlier in the program about he was speaking about Lenin and Russia.
+Oh, well, I was- I began ringing when the gentleman called much earlier in the program about- he was speaking about Lenin in Russia.
 
 [02:16:00] Art Bell:  
 Yes.
@@ -1907,7 +1904,7 @@ No, well I did hear it from someone who lives in San Diego, and I was just wonde
 Well, thank you, Morning Star. No, I haven't heard about the naval base, the Chinese naval base in San Diego. That's a new one, but I do know about Gorbachev, certainly, and I definitely know about Russia. For those of you who think Russia has really changed, you really have your heads in the sand. It has not. I could tell you a very embarrassing story, which I will not relate right now about Moscow. West of the Rockies, you're on the air. Hello.
 
 [02:17:23] Caller 20 (Mike):  
-Yes, all right.
+Yes, Art.
 
 [02:17:23] Art Bell:  
 Yes.
@@ -1934,7 +1931,7 @@ Well, yes. I mean, it was. It's obvious, and he didn't. We didn't have to press 
 Yes. Also, I'm wondering is if you had said anything about what the government is doing to our rights for firearms.
 
 [02:18:13] Art Bell:  
-Well, they're slowly closing it. I mean, you're you're asking the obvious, sir.
+Well, they're slowly closing it. I mean, you're asking the obvious, sir.
 
 [02:18:18] Caller 20 (Mike):  
 Well, yes, sir. But I'm just wanting to get that in there a little bit.
@@ -1943,25 +1940,25 @@ Well, yes, sir. But I'm just wanting to get that in there a little bit.
 I see.
 
 [02:18:24] Caller 20 (Mike):  
-Apologize for the the way I'm doing it, but I think sometimes asking questions of people is better than just giving them the answer.
+I apologize for the way I'm doing it, but I think sometimes asking questions of people is better than just giving them the answer.
 
 [02:18:33] Art Bell:  
 I see. All right. Well, the the answers are obvious. Barbara Boxer, as a matter of fact, just introduced a bill that will put, interestingly seeks to put quality controls on U.S. manufactured weapons, quality controls. And she makes a case that we have quality controls for imported weapons. Why not for those made here? First time caller line, you're on the air.
 
 [02:19:09] Caller 21:  
-Hi. Hi. Hi. My question pertains to that. The guy was talking earlier in the evening. He said that one of the things that we would want to hang on to would be gold. And I never could understand what use that would be. You know, hanging on to something that, like, you know, you can't eat, you can't burn it. It's not fuel or or nothing. What good would it be?
+Hi. Hi. Hi. My question pertains to that. The guy was talking earlier in the evening. He said that one of the things that we would want to hang on to would be gold. And I never could understand what use that would be. You know, hanging on to something that, like, you know, you can't eat, you can't burn it. It's not fuel or nothing. What good would it be?
 
 [02:19:34] Art Bell:  
 Well, throughout all of history, gold has been a medium of exchange. Now, in an emergency, food, weapons, water,
 
 [02:19:50] Caller 21:  
-Right,
+Right.
 
 [02:19:51] Art Bell:  
-Right, and gold would be staples. So,
+Right, and gold would be staples.
 
 [02:19:54] Caller 21:  
-Like if we had to go back to to when where we were starting all over again with with money, then gold would be our standard.
+So like if we had to go back to when- where we were starting all over again with money, then gold would be our standard.
 
 [02:20:01] Art Bell:  
 Well, let me put it this way, sir. If you and I were going to make an exchange, let's say you had a lot of food and I didn't.
@@ -1976,22 +1973,22 @@ Okay. You had food, guns, and all the basics, and I wanted something. And I I ga
 Right, but I probably would do the same thing with gold too, because what can I do with it? I mean, I could eat, and I can hunt with my weapons and my food.
 
 [02:20:24] Art Bell:  
-That's correct, but there's always going to be a medium of exchange. And now some of it is going to be barter, but when you get down to it, gold is going to be the thing. There's no no question about it, sir.
+That's correct, but there's always going to be a medium of exchange. And now some of it is going to be barter, but when you get down to it, gold is going to be the thing. There's no question about it, sir.
 
 [02:20:36] Caller 21:  
-Okay,
+Okay.
 
 [02:20:37] Art Bell:  
 And do a little bit of research. Go back through all history. Gold has been the medium of exchange.
 
 [02:20:42] Caller 21:  
-Right. Okay. Another thing was that a guy, another guy mentioned earlier about that thing on What If? If you get a chance, I would I'd look at that. That was really good. I saw that tonight too, and I recommended. If you can get a copy of the tape or something, you should check that out. It was pretty cool.
+Right. Okay. Another thing was that a guy, another guy mentioned earlier about that thing on What If? If you get a chance, I would- I'd look at that. That was really good. I saw that tonight too, and I recommend it. If you can get a copy of the tape or something, you should check that out. It was pretty cool.
 
 [02:20:58] Art Bell:  
 I wish I had seen it.
 
 [02:20:59] Caller 21:  
-You know, I I recorded it. I'd be happy to send it to you.
+You know, I recorded it. I'd be happy to send it to you.
 
 [02:21:02] Art Bell:  
 Would you?
@@ -2000,13 +1997,13 @@ Would you?
 Yeah, I don't really have your address or nothing.
 
 [02:21:08] Art Bell:  
-Well, I'll give you my address. Okay,
+Well, I'll give you my address.
 
 [02:21:10] Caller 21:  
-Go ahead.
+Okay, go ahead.
 
 [02:21:10] Art Bell:  
-It's Art Bell. P
+It's Art Bell. P-
 
 [02:21:11] Caller 21:  
 Art Bell.
@@ -2015,19 +2012,19 @@ Art Bell.
 Yep, yep, yep.
 
 [02:21:14] Caller 21:  
-Okay. P O
+Okay.
 
 [02:21:14] Art Bell:  
-Box.
+P.O. Box.
 
 [02:21:15] Caller 21:  
-P O Box.
+P.O. Box.
 
 [02:21:16] Art Bell:  
 4755\.
 
 [02:21:18] Caller 21:  
-Four seven five five.
+4755\.
 
 [02:21:20] Art Bell:  
 In Pahrump. Pahrump. Yes, yes, yes. P-A-H.
@@ -2054,7 +2051,7 @@ Yes, the place destroyed by the Martians. Zip code 89041.
 Yep.
 
 [02:21:44] Caller 21:  
-I'll trade you that for an eight by ten. How's that? I got both both ones that they showed. They showed the one on the earthquakes the night before, and then they showed the one tonight about what if the aliens, you know, what if Roswell, what you know.
+I'll trade you that for an 8 by 10. How's that? I got both ones that they showed. They showed the one on the earthquakes the night before, and then they showed the one tonight about what if the aliens, you know, what if Roswell, what- you know.
 
 [02:21:57] Art Bell:  
 Why do you think? Why do you think that they are showing programs like this?
@@ -2063,7 +2060,7 @@ Why do you think? Why do you think that they are showing programs like this?
 I know exactly why. There, it's a subliminal program to get us thinking in that direction, so that when they drop the bomb on us, you know, the the you know, when they crack it open, it's not going to be that big of a surprise.
 
 [02:22:18] Art Bell:  
-I really do agree, sir. Thank you very much. I really do agree. And again, remember, I am making no claims about signals being heard. However, well, I'll tell you. There have been some very strange signals between about five and eight megahertz. And every time I've broadcast one, it has disappeared like that. Get me those frequencies, and a group of us will investigate them. And at the right time, make them public. But there is something going on west of the Rockies. You're on the air. Hi. First time caller line. You're on the air.
+I really do agree, sir. Thank you very much. I really do agree. And again, remember, I am making no claims about signals being heard. However, well, I'll tell you. There have been some very strange signals between about 5 and 8 megahertz. And every time I've broadcast one, it has disappeared like that. Get me those frequencies, and a group of us will investigate them. And at the right time, make them public. But there is something going on. West of the Rockies, you're on the air. Hi. First-time caller line. You're on the air.
 
 [02:23:09] Caller 22 (James):  
 Hello, Art. Hi, James from Anchorage.
@@ -2111,25 +2108,25 @@ Yes, sir.
 Yesterday I was listening to your your friend Steve. Seven point eight. That's that's the killer. I everything. I've been playing with time travel for oh years now, and the protocols and rules that control time travel. got all wrong, but the thing is that mechanism. You've got it all right. No, well, no. What I'm saying is that that our relationship is between energy and and mass, and electromagnetism is a dimension outside of ours. A dimension is defined by infinity, an infinite quality, a finite quality, and a base, and that's what defines a dimension. Well, electromagnetism doesn't have its infinite quality that you can measure in our dimension. in our relationship, we're a phase between two dimensions. When he jumps into this this machine, I don't know what's going on. But the thing is that our relationship is that that magic seven point eight, which you you know you touched on. Am I getting confusing?
 
 [02:25:07] Art Bell:  
-To me, you are. Yes. I mean, the seven point eight. I certainly understand that frequency, but beyond that, I'm not sure. Okay.
+To me, you are. Yes. I mean, the 7.8. I certainly understand that frequency, but beyond that, I'm not sure.
 
 [02:25:15] Caller 23:  
-Let me let me make an interesting thought. Okay. There's a distinct difference between Tuesday and New York. Tuesday is measured in hours and minutes. You can't measure New York in hours and minutes. You can't measure Tuesday in feet and and miles. They're distinctly different things. We are a relationship between those two different things. We're
+Okay. Let me make an interesting thought. Okay. There's a distinct difference between Tuesday and New York. Tuesday is measured in hours and minutes. You can't measure New York in hours and minutes. You can't measure Tuesday in feet and miles. They're distinctly different things. We are a relationship between those two different things. We're-
 
 [02:25:43] Art Bell:  
 Well, what if you're in New York on Tuesday?
 
 [02:25:46] Caller 23:  
-That's that's the whole point. We are. That's where we are. That's consciousness occupies a place between two dimensions. We're the relationship between two distinctly different things. Your body has has occupies inches and feet. Your mind, which is the synaptic connections, the dendrites and and axons, they. I mean, your your mind is not is is not a thing that occupies space. It occupies relationships,
+That's the whole point. We are. That's where we are. That's- consciousness occupies a place between two dimensions. We're the relationship between two distinctly different things. Your body has- occupies inches and feet. Your mind, which is the synaptic connections, the dendrites and axons, they- I mean, your mind is not a thing that occupies space. It occupies relationships,
 
 [02:26:24] Art Bell:  
-Like time does,
+Like time does.
 
 [02:26:25] Caller 23:  
 Like energy does.
 
 [02:26:26] Art Bell:  
-Okay, okay, okay. Let look. I'm not understanding all of this. So, let us cut to the chase.
+Okay, okay, okay. Let- look. I'm not understanding all of this. So, let us cut to the chase.
 
 [02:26:31] Caller 23:  
 Okay.
@@ -2138,22 +2135,22 @@ Okay.
 Do you have a time machine?
 
 [02:26:33] Caller 23:  
-Oh no, I I travel in time, but that's different. I mean, I I do the remote viewing thing.
+Oh no, I travel in time, but that's different. I mean, I do the remote viewing thing.
 
 [02:26:39] Art Bell:  
 Oh, I see.
 
 [02:26:40] Caller 23:  
-So it's it's. I mean,
+So it's- I mean-
 
 [02:26:43] Art Bell:  
 Well, that's not the same.
 
 [02:26:44] Caller 23:  
-No, it isn't. It's hard. The thing that that that struck me was I'm listening to this guy and I'm thinking, you know, just like you were probably that. Aside from the fact that he doesn't he doesn't come over very well, you know. He he can't speak very well. Besides that, the thing is that he's saying key things that are telling me, you know. There's got to be something to this.
+No, it isn't. It's hard. The thing that struck me was I'm listening to this guy and I'm thinking, you know, just like you were probably that. Aside from the fact that he doesn't come over very well, you know. He can't speak very well. Besides that, the thing is that he's saying key things that are telling me, you know. There's got to be something to this.
 
 [02:27:10] Art Bell:  
-Well, that's what I thought too. I don't go by the way somebody delivers what they say. I go by the the content of what they say. And his delivery was halting, but his content was haunting. And that's why I kept him on.
+Well, that's what I thought too. I don't go by the way somebody delivers what they say. I go by the content of what they say. And his delivery was halting, but his content was haunting. And that's why I kept him on.
 
 All right. Steve Gibbs' comments on time travel last night raised some interesting questions about the nature of time travel. If we can truly travel to the future as easily as the past, and then return to our own time, we must assume the future is as unchanging as the past. That is to say, preordained. This would suggest that time is unchanging within a closed universe, and that our perception of time, that would be progressing from the past through the present and into the future, is a false one. Another point to consider: if time, as we perceive it, that is a linear progression from the past through the present to the future, then the past and future are separate places. If one travels physically to the past or future, one must replace an equal amount of mass energy from those places to the present. Laws of conservation of energy. This would be like displacing water when you jump into a pool. What would be the consequence to the present if this transfer occurs as pure energy?
 
@@ -2172,25 +2169,25 @@ Got that off.
 There you go.
 
 [02:28:58] Caller 24:  
-You remember when Dukes of Hazzard were popular in the late ' 70s?
+You remember when Dukes of Hazzard were popular in the late '70s?
 
 [02:29:02] Art Bell:  
 I do.
 
 [02:29:03] Caller 24:  
-Okay, then Sheriff Lobo came out, and a whole bunch of other spin-offs like.
+Okay, then Sheriff Lobo came out, and a whole bunch of other spin-offs like-
 
 [02:29:09] Art Bell:  
 Yes.
 
 [02:29:10] Caller 24:  
-Now we weren't trying to gear us to hillbillies. And the reason that there's so many shows about aliens,
+Now they weren't trying to gear us to hillbillies. And the reason that there's so many shows about aliens,
 
 [02:29:21] Art Bell:  
-Yes,
+Yes.
 
 [02:29:22] Caller 24:  
-Is because The X-Files.
+Is because The X-Files sold.
 
 [02:29:24] Art Bell:  
 Because it is popular.
@@ -2208,10 +2205,10 @@ Probable, actually.
 Well, possible.
 
 [02:29:34] Caller 24:  
-That's all I really wanted to say. You you do this a lot. You say, oh they're trying to gear us up. I don't think Hollywood knows aliens are coming any more than we do. We have you know we have theories. I mean I believe in extraterrestrials. You kind of be foolish not to.
+That's all I really wanted to say. You do this a lot. You say, "Oh, they're trying to gear us up." I don't think Hollywood knows aliens are coming any more than we do. We have you know we have theories. I mean I believe in extraterrestrials. You'd kind of be foolish not to.
 
 [02:29:50] Art Bell:  
-I agree. But but are they preparing us? Maybe not. All they're trying to do is, you're suggesting what Hollywood does, and that is sell movies and TV shows. Well, sure, there's some of that, but look, there's also this. There's a reason why all of this is selling. There's a reason why it's popular, and I just don't. I think that it has more to do with the fact that at one point we we loved westerns. You remember that, or the Dukes of Hazzard, or whatever else. There is more to it. There is an awakening. Wildcard line, you're on the air. Hi.
+I agree. But are they preparing us? Maybe not. All they're trying to do is, you're suggesting what Hollywood does, and that is sell movies and TV shows. Well, sure, there's some of that, but look, there's also this. There's a reason why all of this is selling. There's a reason why it's popular, and I just don't. I think that it has more to do with the fact that at one point we loved westerns. You remember that, or the Dukes of Hazzard, or whatever else. There is more to it. There is an awakening. Wildcard line, you're on the air. Hi.
 
 [02:30:37] Caller 25 (T):  
 Hey, Art, how's it going?
@@ -2220,7 +2217,7 @@ Hey, Art, how's it going?
 Okay.
 
 [02:30:39] Caller 25 (T):  
-This is T from Vegas. Hey, is is there any anti-grav machines besides the Levitron that you got out there?
+This is T from Vegas. Hey, is there any anti-grav machines besides the Levitron that you got out there?
 
 [02:30:48] Art Bell:  
 I don't know.
@@ -2244,7 +2241,7 @@ Well, if it came down softly at a soft angle, and and it hit and canceled out it
 Trajectory.
 
 [02:31:29] Caller 25 (T):  
-Right. exactly. So all that weight is going to stop there dead, but it's going to be driven into the top part of that machine.
+Right. Exactly. So all that weight is going to stop there dead, but it's going to be driven into the top part of that machine.
 
 [02:31:37] Art Bell:  
 Like the Road Runner.
@@ -2268,7 +2265,7 @@ You kind of visually.
 Yes.
 
 [02:31:44] Caller 25 (T):  
-But now imagine waves going around like clackers. Do you remember clackers?
+But now imagine weights going around like clackers. Do you remember clackers?
 
 [02:31:49] Art Bell:  
 Yes.
@@ -2325,7 +2322,7 @@ Your cat is eating cantaloupe.
 It's her favorite food.
 
 [02:32:43] Art Bell:  
-What? Really? I I've never seen a cat touch fruit.
+What? Really? I've never seen a cat touch fruit.
 
 [02:32:48] Caller 26:  
 Try cantaloupe.
@@ -2334,16 +2331,16 @@ Try cantaloupe.
 You're kidding.
 
 [02:32:50] Caller 26:  
-No, wouldn't lie to you. Anyways, I wanted to comment on one of your callers that was concerned about the discrimination case
+No, wouldn't lie to you. Anyways, I wanted to comment on one of your callers that was concerned about the discrimination case-
 
 [02:33:02] Art Bell:  
-Toll free at 1-800-618-8255. I'd rather I'd rather not have you name the store.
+Toll free at 1-800-618-8255. I'd rather not have you name the store.
 
 [02:33:10] Caller 26:  
-Oh okay
+Oh, okay.
 
 [02:33:12] Art Bell:  
-Okay okay okay. Let's just say you were working.
+Okay, okay, okay. Let's just say you were working.
 
 [02:33:13] Caller 26:  
 I was working in a restaurant that made hamburgers, and you could see all the chefs from the restaurant. And so one of the customers complained because it was a black cook, so they fired him. So the next night we all went down, and there was like this little, well, it's a big fat statue in front of the restaurant, you know, of the guy holding a hamburger. So we painted it dark brown, and we gave him big lips, and the guy got on with his life after that.
@@ -2351,17 +2348,17 @@ I was working in a restaurant that made hamburgers, and you could see all the ch
 [02:33:40] Art Bell:  
 Oh my God! All right, thank you very much for the call. Anybody who would fire somebody because a customer complained about the cook's skin deserves the biggest, fattest federal lawsuit that anybody can muster up. Unbelievable! This country is going to be torn apart by stupid, stupid, stupid prejudices. I'm Art Bell, and this is the American CBC Network.
 
-[02:34:11] Unknown Speaker 5:  
+[02:34:11] Unknown Speaker 4:  
 Groups of doctors and patients are suing Clinton administration officials for threatening a federal crackdown against doctors who recommend marijuana. At a conference Tuesday in Los Angeles, Dr. Marcus Conant says the government should not interfere with the doctor-patient.
 
-[02:34:25] Dr. Marcus Conant:  
+[02:34:25] Dr. Marcus Conant (recording):  
 When a patient comes to a physician and you close that door and you start talking about things that are important to that patient. There is no place for the intrusion of government.
 
-[02:34:39] Unknown Speaker 5:  
+[02:34:39] Unknown Speaker 4:  
 The Clinton administration announced last month the doctors who prescribe or recommend marijuana will face loss of their federal authority to prescribe any drugs.
 
 [02:34:47] Unknown Speaker 2:  
-Now, here again, Art.
+Now, here again, Art Bell.
 
 [02:34:49] Art Bell:  
 All right, another hour of just open lines and heads. Anything you want to talk about? West of the Rockies, you're on the air. Hi.
@@ -2379,13 +2376,13 @@ I'm in Longview, Washington. I pick up from Spokane.
 Right.
 
 [02:35:12] Caller 27:  
-So, anyways, I want to what I want to get is like the update on Spaceship Al. I, you know, I heard him a couple weeks ago and.
+So, anyways, I want to- what I want to get is like the update on Spaceship Al. I, you know, I heard him a couple weeks ago and-
 
 [02:35:23] Art Bell:  
 Ah, you heard him?
 
 [02:35:25] Caller 27:  
-Oh no, no, no! I heard you. Somebody was talking about him, and I just wanted to get an update on him and see if he's gotten his spaceship going yet or.
+Oh no, no, no! I heard you. Somebody was talking about him, and I just wanted to get an update on him and see if he's gotten his spaceship going yet or-
 
 [02:35:32] Art Bell:  
 No, he expects it to be flying before the grass grows.
@@ -2394,7 +2391,7 @@ No, he expects it to be flying before the grass grows.
 Before the grass grows.
 
 [02:35:37] Art Bell:  
-That's that's his words.
+That's his words.
 
 [02:35:40] Caller 27:  
 Okay, well I guess I got another month or two to find out that.
@@ -2406,7 +2403,7 @@ Well, I don't know when the grass grows in Arkansas. Okay.
 All right. Okay. Thanks a lot.
 
 [02:35:50] Art Bell:  
-All right. Take care. I'm contemplating my interview with Spaceship Al. I called and I had a conversation with Spaceship Al. and there are a couple of possible problems attendant with interviewing Spaceship Al. So we'll see if we can get those worked out. Wildcard line, you're on the air. Hello.
+All right. Take care. I'm contemplating my interview with Spaceship Al. I called and I had a conversation with Spaceship Al. And there are a couple of possible problems attendant with interviewing Spaceship Al. So we'll see if we can get those worked out. Wildcard line, you're on the air. Hello.
 
 [02:36:15] Caller 28 (Otto):  
 Well, Art.
@@ -2439,10 +2436,10 @@ And it's split in two.
 Yes.
 
 [02:36:42] Caller 28 (Otto):  
-Because one is going to be used for the mission here. and the other is to be used to go home. Now, one thing I don't know, and I don't know if anybody else knows.
+Because one is going to be used for the mission here, and the other is to be used to go home. Now, one thing I don't know, and I don't know if anybody else knows.
 
 [02:36:56] Art Bell:  
-No, you you can't even really know the first part.
+No, you can't even really know the first part.
 
 [02:36:57] Caller 28 (Otto):  
 Well, no.
@@ -2466,13 +2463,13 @@ No.
 Now, I thought after Chuck Shramek's picture,
 
 [02:37:13] Art Bell:  
-Yes,
+Yes.
 
 [02:37:14] Caller 28 (Otto):  
 And all that, you know, that developed after that,
 
 [02:37:17] Art Bell:  
-Yes,
+Yes.
 
 [02:37:17] Caller 28 (Otto):  
 A short time after that, that they said the comet itself split in two.
@@ -2481,7 +2478,7 @@ A short time after that, that they said the comet itself split in two.
 Who said that?
 
 [02:37:25] Caller 28 (Otto):  
-I don't know. No. I thought.
+I don't know. No. I thought-
 
 [02:37:28] Art Bell:  
 I don't either.
@@ -2499,7 +2496,7 @@ Not listening carefully.
 But there have been photographs that show objects with Hale-Bopp as large or larger than Hale-Bopp. Now that doesn't mean Hale-Bopp split in two.
 
 [02:37:48] Caller 28 (Otto):  
-Well, no, no, I I realize all this.
+Well, no, no, I realize all this.
 
 [02:37:51] Art Bell:  
 Good.
@@ -2541,16 +2538,16 @@ Little tiny space. I got a fistful of things for you this morning.
 All right.
 
 [02:38:50] Caller 29 (Lance):  
-One, the Ebonics issue. I don't understand why they want to try to get teachers to understand slang. You know, children speak. I mean, it's not a black or white issue. It's a it's a slang thing that everybody speaks when they're young. You know.
+One, the Ebonics issue. I don't understand why they want to try to get teachers to understand slang. You know, children speak. I mean, it's not a black or white issue. It's a slang thing that everybody speaks when they're young. You know.
 
 [02:39:05] Caller 29 (Lance):  
-I mean, it's not something that. I mean, if you write, you know, something in slang on a test, then you know you shouldn't get credit for it. You know, part of the test is you know if you can answer quickly and you respond to what's on the paper.
+I mean, it's not something that- I mean, if you write, you know, something in slang on a test, then you know you shouldn't get credit for it. You know, part of the test is you know if you can answer quickly and you respond to what's on the paper.
 
 [02:39:18] Art Bell:  
 Well, I think what they were suggesting was that that is the language, the slang, if you will, that is being used, and in order to bring them toward a proper use of English, they're going to deal with Ebonics.
 
 [02:39:35] Caller 29 (Lance):  
-Yeah, but I mean.
+Yeah, but I mean-
 
 [02:39:36] Art Bell:  
 On the way.
@@ -2562,13 +2559,13 @@ Yeah. Oh, I can understand, but I mean slang.
 I mean that's all I could conclude.
 
 [02:39:41] Caller 29 (Lance):  
-That's not something you should bring into school. I mean, you should know. I mean, mean, most people who speak slang know that that's not their full language. I mean, you know, I mean,
+That's not something you should bring into school. I mean, you should know. I mean, most people who speak slang know that that's not their full language. I mean, you know, I mean-
 
 [02:39:50] Art Bell:  
 Right?
 
 [02:39:50] Caller 29 (Lance):  
-They they try to say it was something from you know North African villages from a long time ago. Well, I'm sorry, but how many you know people do you know that can even speak African? More or less a derivative of an African language, you know? Not at all.
+They try to say it was something from you know North African villages from a long time ago. Well, I'm sorry, but how many you know people do you know that can even speak African? More or less a derivative of an African language, you know? Not at all.
 
 [02:40:04] Art Bell:  
 First time callers, area 702-727-1222. Okay,
@@ -2583,7 +2580,7 @@ Sorry. Yeah, I know how that goes already.
 Not not good. Yes. Not.
 
 [02:40:17] Caller 29 (Lance):  
-Another thing about the airplanes. People were saying, oh, well, I'm not going to get on the airplane if it was built in ' eighty six. That plane's you know ten years old or fifteen or twenty years old. Well, I could understand. I wouldn't want to get in a car that. I mean, people, you know, they're concerned with their cars, you know. Well, Ford doesn't build their cars to last 20 years, you know. Boeing builds planes to last, and if it's a decent maintenance plan, they do. I mean, if if you fix your car as much as they fix their planes,
+Another thing about the airplanes. People were saying, "Oh, well, I'm not going to get on the airplane if it was built in '86. That plane's, you know, 10 years old or 15 or 20 years old." Well, I could understand. I wouldn't want to get in a car that- I mean, people, you know, they're concerned with their cars, you know. Well, Ford doesn't build their cars to last 20 years, you know. Boeing builds planes to last, and if it's a decent maintenance plan, they do. I mean, if you fix your car as much as they fix their planes-
 
 [02:40:45] Art Bell:  
 That's true.
@@ -2595,13 +2592,13 @@ I'm not saying you know that every plane gets fixed quite as much as it should, 
 Do you even go out and look at your tires every time you drive?
 
 [02:40:59] Caller 29 (Lance):  
-Right. Right. So I mean, if if people fix their cars as much as they fix their planes, Ford's you know overall at the end of the year would be down by half at least.
+Right. Right. So I mean, if people fix their cars as much as they fix their planes, Ford's you know overall at the end of the year would be down by half at least.
 
 [02:41:10] Art Bell:  
 Yeah.
 
 [02:41:10] Caller 29 (Lance):  
-So I mean, people. I mean, if if you look at you know and you know the airbag thing. Companies, you know General Motors, and then they, you know, airbags, you know, they figured that out in the mid- to late '60s. They didn't put it in because they knew, you know, the physics just didn't work. I mean, you have a car going 60. You know, people don't realize you hit a wall or a tree. That's instant. That's instant when you're stopping. And you want an airbag to deploy and keep you safe. That airbag has to come out at 60 or more to keep you in the car.
+So I mean, people. I mean, if you look at you know and you know the airbag thing. Companies, you know General Motors, and then they, you know, airbags, you know, they figured that out in the mid- to late '60s. They didn't put it in because they knew, you know, the physics just didn't work. I mean, you have a car going 60. You know, people don't realize you hit a wall or a tree. That's instant. That's instant when you're stopping. And you want an airbag to deploy and keep you safe. That airbag has to come out at 60 or more to keep you in the car.
 
 [02:41:45] Art Bell:  
 Right.
@@ -2619,7 +2616,7 @@ Yes, they did.
 No, I don't think they did. I mean, they are now.
 
 [02:42:22] Caller 29 (Lance):  
-But even then, I mean, when you bought a child seat, you know, for your baby, it says install in back seat. In the back seat,
+But even then, I mean, when you bought a child seat, you know, for your baby, it says, "Install in back seat." In the back seat.
 
 [02:42:28] Art Bell:  
 Yeah.
@@ -2631,7 +2628,7 @@ Not in the front seat.
 Right.
 
 [02:42:29] Caller 29 (Lance):  
-You know, just because you're lazy to put the seat up to push, you know, to pee in the butt, I can understand. You know, I know how that goes. But I mean, it's just
+You know, just because you're lazy to put the seat up to push, you know, to pee in the butt, I can understand. You know, I know how that goes. But I mean, it's just-
 
 [02:42:38] Art Bell:  
 All right, my friend. Thank you very much. It's true. But I think in the beginning, when they first came out with airbags, there were no warnings that I knew of about children. How about the rest of you? First-time caller line, you're on the air.
@@ -2649,7 +2646,7 @@ I just wanted to mention about the weather, the way it's changing.
 Yes.
 
 [02:43:06] Caller 30 (Tony):  
-For several years, about I don't know, in 12 years, I've kind of thought that maybe it's because the the Earth is tilting a little bit on its axis or a little off the axis. Probably because of overpopulation.
+For several years, about I don't know, in 12 years, I've kind of thought that maybe it's because the Earth is tilting a little bit on its axis or a little off the axis. Probably because of overpopulation.
 
 [02:43:26] Art Bell:  
 In other words, the weight of people.
@@ -2658,7 +2655,7 @@ In other words, the weight of people.
 That and materials being shipped back and forth from one side of the planet to the other, and just you know, just the slightest movement could affect our weather patterns.
 
 [02:43:43] Art Bell:  
-Well, I'm not sure about that, but if you listen to this, I think you might be enlightened. The Associated Press: As the moon waxes and wanes, the temperature at the Earth's pole rises or falls by nearly a full degree, much more than previously thought, researchers say. That is the classic line. "When we saw that dramatic polar region, we went, 'Wow!'" According to John Shaffer of the Arizona State University, lead author of the report in the Geophysical Research Letters, "It was surprising. We did not expect to find that much variation." Using data collected by satellites from January 1, 1979, through January 31, 1996, scientists found that temperatures at the North Pole and the South Pole varied by just under one degree Fahrenheit. That's 0.55 of a degree Celsius over a 29.5-day period, the time it takes for the Moon to complete its phases. Now, how can that be? Both the poles were warmer during full moons than during new moons. Why would that be? When the moon is full, there is a strong flow of heat toward the poles, which seems to weaken substantially during the time the new moon is present. We're still trying to figure out why. So there you go. First time caller line, you're on the air.
+Well, I'm not sure about that, but if you listen to this, I think you might be enlightened. The Associated Press: As the moon waxes and wanes, the temperature at the Earth's pole rises or falls by nearly a full degree, much more than previously thought, researchers say. That is the classic line. "When we saw that dramatic polar region, we went, 'Wow!'" According to John Shaffer of the Arizona State University, lead author of the report in the Geophysical Research Letters, "It was surprising. We did not expect to find that much variation." Using data collected by satellites from January 1, 1979, through January 31, 1996, scientists found that temperatures at the North Pole and the South Pole varied by just under one degree Fahrenheit. That's 0.55 of a degree Celsius over a 29.5-day period, the time it takes for the Moon to complete its phases. Now, how can that be? Both the poles were warmer during full moons than during new moons. Why would that be? When the moon is full, there is a strong flow of heat toward the poles, which seems to weaken substantially during the time the new moon is present. We're still trying to figure out why. So there you go. First-time caller line, you're on the air.
 
 [02:45:29] Caller 31 (Carol):  
 Hello, what?
@@ -2697,7 +2694,7 @@ Oh, excuse me. My name is Carol from Portland.
 Right.
 
 [02:46:27] Caller 31 (Carol):  
-Isn't it interesting about the Kennewick Man, the bones.
+Isn't it interesting about the Kennewick Man, the bones?
 
 [02:46:33] Art Bell:  
 Oh yes.
@@ -2709,7 +2706,7 @@ Because everyone wants them, but what's so interesting about this new find is th
 Well, that's right. That's what the big argument is right now.
 
 [02:46:49] Caller 31 (Carol):  
-Yeah, now
+Yeah, now-
 
 [02:46:51] Art Bell:  
 Isn't that something?
@@ -2724,7 +2721,7 @@ Thank you. Take care. Nobody knows for sure. East of the Rockies, you're on the 
 Hi.
 
 [02:47:00] Art Bell:  
-Hello,
+Hello.
 
 [02:47:00] Caller 32 (Roy):  
 Art. This is Roy from Austin.
@@ -2733,16 +2730,16 @@ Art. This is Roy from Austin.
 Yes, sir.
 
 [02:47:04] Caller 32 (Roy):  
-I'm. I've just been listening to your show for about a month now,
+I'm- I've just been listening to your show for about a month now.
 
 [02:47:08] Art Bell:  
 Right?
 
 [02:47:08] Caller 32 (Roy):  
-And it really hit home with me because I'm a libertarian, and I've you know I believe, I wholeheartedly believe most of the things that you talk about on the show. Something I wanted to talk about was what a lot of your callers don't understand when they call in and they speculate about a lot of the things that you discuss and a lot of the people that people that you have on your show.
+And it really hit home with me because I'm a libertarian, and I've- you know, I believe, I wholeheartedly believe most of the things that you talk about on the show. Something I wanted to talk about was what a lot of your callers don't understand when they call in and they speculate about a lot of the things that you discuss and a lot of the people that you have on your show.
 
 [02:47:29] Art Bell:  
-Yes,
+Yes.
 
 [02:47:29] Caller 32 (Roy):  
 Is that it all ties together? It's all part of the quickening.
@@ -2754,10 +2751,10 @@ I believe that.
 You know, the Hale-Bopp. What Dannion? It all starts with what Dannion Brinkley talks about. I mean, we aren't humans in a spiritual sense. We are spiritual beings having a human experience.
 
 [02:47:44] Art Bell:  
-Right,
+Right.
 
 [02:47:44] Caller 32 (Roy):  
-And that directly directly applies to everything. And the extraterrestrials are all. That's all part of it, you know. I think that we're being prepared. The quickening is something that we're being prepared for for a very bad time that's going to come soon, and if, and some will survive and some won't.
+And that directly applies to everything. And the extraterrestrials are all. That's all part of it, you know. I think that we're being prepared. The quickening is something that we're being prepared for for a very bad time that's going to come soon, and if, and some will survive and some won't.
 
 [02:48:06] Art Bell:  
 How? What do you? What do you think you will?
@@ -2769,25 +2766,25 @@ Well, I've been a preparedness advocate for a number of years. I hope that I wil
 Well, I have made some preparations as well. I haven't gone nuts, you know, but I've done moderately reasonable things. Moderately reasonable.
 
 [02:48:34] Caller 32 (Roy):  
-Well, those that you can within your
+Well, those that you can within your-
 
 [02:48:36] Art Bell:  
-That's
+That's-
 
 [02:48:36] Caller 32 (Roy):  
-Economic
+Economic-
 
 [02:48:37] Art Bell:  
 And that's right.
 
 [02:48:38] Caller 32 (Roy):  
-Wherewithal, I mean. But it just a lot of people call up and they talk about one subject and they speculate about it, and if they just step back and look at the big picture, I think that they'll get a lot better view of what's really being communicated by your show. You know, whether whether you're, I mean, this whether you're really conscious of it or not.
+Wherewithal, I mean. But it just a lot of people call up and they talk about one subject and they speculate about it, and if they just step back and look at the big picture, I think that they'll get a lot better view of what's really being communicated by your show. You know, whether you're, I mean, this whether you're really conscious of it or not.
 
 [02:48:59] Art Bell:  
-I I agree, and I I thank you for the call. I I think that is part of what this program is about, is communicating to those who will hear it, the larger view. No single subject tells it all, but if you listen and continue to listen, I think a central theme becomes obvious. West of the Rockies, you're on the air.
+I agree, and I thank you for the call. I think that is part of what this program is about, is communicating to those who will hear it, the larger view. No single subject tells it all, but if you listen and continue to listen, I think a central theme becomes obvious. West of the Rockies, you're on the air.
 
 [02:49:23] Caller 33 (D-Man):  
-Hi, Art. Yes, this is the the D-Man from Paso Robles, California.
+Hi, Art. Yes, this is the D-Man from Paso Robles, California.
 
 [02:49:29] Art Bell:  
 Yes, sir.
@@ -2802,16 +2799,16 @@ There you go.
 Just wanted to say, first of all, I just love the heck out of your show, and you really got some really interesting subjects you put up there. And my question is, it was for Phil, but I couldn't get in at the time. Was do you need a building permit to dig a bomb shelter in the back of your yard?
 
 [02:50:02] Art Bell:  
-Boy, there is a good question. I can tell you, I do not here in Pahrump, but and I guess it depends on local regulations,
+Boy, there is a good question. I can tell you, I do not here in Pahrump, but and I guess it depends on local regulations.
 
 [02:50:12] Caller 33 (D-Man):  
-Right? California, they they'll charge you for putting bricks in your front yard just to step on, you know.
+Right? California, they- they'll charge you for putting bricks in your front yard just to step on, you know.
 
 [02:50:19] Art Bell:  
 Exactly.
 
 [02:50:20] Caller 33 (D-Man):  
-But anyhow, I was just curious if you may have known that you you didn't, but that's all right.
+But anyhow, I was just curious if you may have known that you didn't, but that's all right.
 
 [02:50:26] Art Bell:  
 Well, it's so individual.
@@ -2829,7 +2826,7 @@ Right. Yeah. And another thing, my neighbors might think I'm a little strange si
 And are you going to do that?
 
 [02:50:43] Caller 33 (D-Man):  
-I I think I'm gonna. It's that thing out there. It's coming this way. And I seen that movie Independence Day.
+I think I'm gonna. It's that thing out there. It's coming this way. And I seen that movie Independence Day.
 
 [02:50:52] Art Bell:  
 Yes.
@@ -2910,7 +2907,7 @@ All right. Take care. That's a lot of work digging. Here in the desert, particul
 This is the CBC Radio Network.
 
 [02:52:43] Art Bell:  
-It is. Good morning, everybody. I'm Art Bell. And all right, all right. Let's try something here. We've got kind of a strange signal reported from somebody in Alaska, coming from Big Lake, Alaska. And I hear it here. It's on 2850 megahertz. That's 2.850. It probably won't last very long. Now that we've mentioned it, but anybody with the ability, take a listen to it. Let me see if I can still hear it here. Odd sounding, indeed.
+It is. Good morning, everybody. I'm Art Bell. And all right, all right. Let's try something here. We've got kind of a strange signal reported from somebody in Alaska, coming from Big Lake, Alaska. And I hear it here. It's on 2850 megahertz. That's 2.850. It probably won't last very long now that we've mentioned it, but anybody with the ability, take a listen to it. Let me see if I can still hear it here. Odd sounding, indeed.
 
 [02:53:15] Art Bell:  
 You hear that? I'm not sure exactly what that is. That's 2.850, and this fellow in Alaska says it is so strong in Alaska with all antennas disconnected, he continues to receive it very, very strongly. God, that's weird.
@@ -2933,7 +2930,7 @@ My name is Max from Morgan Hill, California.
 Yes, sir.
 
 [02:55:19] Caller 34 (Max):  
-I wanted to inform you or let you know that there's a company that has. It's called Solatube. Possibly you've heard about them.
+I wanted to inform you or let you know that there's a company that has- it's called Solatube. Possibly you've heard about them.
 
 [02:55:28] Art Bell:  
 Solar.
@@ -2942,7 +2939,7 @@ Solar.
 You were talking about underground homes.
 
 [02:55:32] Art Bell:  
-Oh yes, for light. Yes,
+Oh yes, for light. Yes.
 
 [02:55:35] Caller 34 (Max):  
 Into them. And this is a device that can be installed on a roof or out into the open and brings light down into a darkened area.
@@ -2999,7 +2996,7 @@ Oh, that's too bad, hon.
 Thank you.
 
 [02:56:51] Caller 35:  
-Oh, well, I wanted just I wanted to read something to you to make you feel better before you get off the air tonight.
+Oh, well, I wanted just- I wanted to read something to you to make you feel better before you get off the air tonight.
 
 [02:56:55] Art Bell:  
 All right.
@@ -3008,7 +3005,7 @@ All right.
 This is called The Art of the Airwaves.
 
 [02:56:59] Art Bell:  
-Okay. not not a poem.
+Okay. Not a poem?
 
 [02:57:01] Caller 35:  
 Oh yeah.
@@ -3032,13 +3029,13 @@ I already feel bad.
 Oh, but this is good.
 
 [02:57:10] Art Bell:  
-I know, but it's
+I know, but it's-
 
 [02:57:11] Caller 35:  
 Totally awesome.
 
 [02:57:11] Art Bell:  
-I know, but it's it's. I bet it's sickeningly sweet, right?
+I know, but it's- I bet it's sickeningly sweet, right?
 
 [02:57:15] Caller 35:  
 No.
@@ -3050,7 +3047,7 @@ No.
 No. It's totally cool. It talks about radio show hosts.
 
 [02:57:25] Art Bell:  
-No, I'm. All right, all right, all right. I'm in a weakened condition.
+No, I'm- all right, all right, all right. I'm in a weakened condition.
 
 [02:57:28] Caller 35:  
 I know you are.
@@ -3149,7 +3146,7 @@ Okay.
 I think. Now he began on the 14th in this time zone. Wonder how they handle that.
 
 [03:01:29] Caller 36 (DJ):  
-Well, I'll just I'll cover both ends of it and say the show of January fourteenth slash fifteenth.
+Well, I'll just- I'll cover both ends of it and say the show of January 14th/15th.
 
 [03:01:35] Art Bell:  
 There you go.
@@ -3170,7 +3167,7 @@ Thank you. See you later.
 Yeah, I do too.
 
 [03:01:44] Art Bell:  
-I really hate this. It's not exactly disabling, although last Thursday it was, and it's kind of coming back on me now, and I don't like it. First time caller line, you're on the air. Hello.
+I really hate this. It's not exactly disabling, although last Thursday it was, and it's kind of coming back on me now, and I don't like it. First-time caller line, you're on the air. Hello.
 
 [03:02:01] Caller 37:  
 Hello, Art.
@@ -3302,7 +3299,7 @@ I don't know. What was your prediction?
 I think it's 146 or 145.
 
 [03:05:08] Art Bell:  
-I don't have the list. What What was it?
+I don't have the list. What was it?
 
 [03:05:10] Caller 38:  
 And Art Bell will do what he says he's not going to do. Read a poem.
@@ -3314,7 +3311,7 @@ I didn't read a poem.
 Of a loud poem, sonder.
 
 [03:05:22] Art Bell:  
-It was oh, I see. It was a weak moment. So if that's what you predicted, then congratulations. Ding ding ding ding. First-time caller line, you're on the air.
+It was- oh, I see. It was a weak moment. So if that's what you predicted, then congratulations. Ding ding ding ding. First-time caller line, you're on the air.
 
 [03:05:35] Caller 39:  
 Hi, Art.
@@ -3332,7 +3329,7 @@ All right. Second call tonight from Maui. All right.
 Great to talk to you. Listen, one day they'll be talking about how you changed the paradigm shift. Very high sexual energy around. Did you notice?
 
 [03:05:55] Art Bell:  
-No. I'm kind of under the weather. My my my libido is suppressed.
+No. I'm kind of under the weather. My libido is suppressed.
 
 [03:06:03] Caller 39:  
 Take two and call me in the morning. The Philadelphia Experiment.
@@ -3341,7 +3338,7 @@ Take two and call me in the morning. The Philadelphia Experiment.
 Yeah.
 
 [03:06:08] Caller 39:  
-That ship is supposed to reappear in ninety seven.
+That ship is supposed to reappear in '97.
 
 [03:06:12] Art Bell:  
 That would be cool.
@@ -3371,7 +3368,7 @@ Listen, on so here's my take on the future. Everything that's been predicted is 
 Really?
 
 [03:06:33] Caller 39:  
-All of it. Everything. Look, when man, what man thinks becomes reality.
+All of it. Everything. Look, when man- what man thinks becomes reality.
 
 [03:06:39] Art Bell:  
 That's true.
@@ -3392,12 +3389,10 @@ I thought you said sex.
 Sex is very high now.
 
 [03:07:00] Art Bell:  
-See, women always women always accuse guys of getting them confused.
+See, women always accuse guys of getting them confused.
 
 [03:07:04] Caller 39:  
-Well, I'm not. You may have them confused.
-
-No, I began with sex, but when you asked me what we should be thinking about,
+Well, I'm not. You may have them confused. No, I began with sex, but when you asked me what we should be thinking about,
 
 [03:07:10] Art Bell:  
 You said love.
@@ -3415,7 +3410,7 @@ Oh, hi, Art. This is Bill from Medford.
 Yes.
 
 [03:07:25] Caller 40 (Bill):  
-Art, I know how you feel. I feel the same way. I take get some ginger and get some ground ginger and put a little hot water and drink that. That'll help your stomach.
+Art, I know how you feel. I feel the same way. I take- get some ginger and get some ground ginger and put a little hot water and drink that. That'll help your stomach.
 
 [03:07:36] Art Bell:  
 Ginger. Yeah, ginger or Earl. Oh, I see. You mean that kind of ginger.
@@ -3502,13 +3497,13 @@ And it wears you out.
 I might have cancer. I might have leukemia. I might have a cold.
 
 [03:11:16] Caller 43:  
-It has a great signature. It gets you real sick for a couple days, and you feel drained for weeks and weeks, and it doesn't kick with anything but but antibiotics, and it helps a little bit.
+It has a great signature. It gets you real sick for a couple days, and you feel drained for weeks and weeks, and it doesn't kick with anything but antibiotics, and it helps a little bit.
 
 [03:11:27] Art Bell:  
 Well, do me a big favor. Say good night, America.
 
 [03:11:30] Caller 43:  
-Good night, America, from the Ortez Show.
+Good night, America, from the Art Bell Show.
 
 [03:11:33] Art Bell:  
 That's it. We're out of time, everybody. You have a great night, and I shall heal, I think. Good night, all.
