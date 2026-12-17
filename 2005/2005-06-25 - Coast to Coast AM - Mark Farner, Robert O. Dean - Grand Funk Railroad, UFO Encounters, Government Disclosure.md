@@ -230,13 +230,13 @@ Yeah.
 Well, what happened?
 
 [00:15:43] Mark Farner:  
-You know, we got back together in after I did the Ringo Starr tour. We got back together '96, and they wanted me to stop touring. Don and Mel wanted me to stop touring solo for the time period that I was going to be out with them. And I said, "Well, I'll do that, but only for two years." And I actually put in an additional year because the first year was kind of like we were being booked by Punch Andrews, Bob Seger's manager, and
+You know, we got back together in after I did the Ringo Starr tour. We got back together in '96, and they wanted me to stop touring. Don and Mel wanted me to stop touring solo for the time period that I was going to be out with them. And I said, "Well, I'll do that, but only for two years." And I actually put in an additional year because the first year was kind of like we were being booked by Punch Andrews, Bob Seger's manager, and
 
 [00:16:13] Art Bell:  
 Right.
 
 [00:16:13] Mark Farner:  
-And managed by them. And we moved on after that and did the Behind the Music thing with the VH1. But at the end of that third year, then I was going to go back and do my solo, like I told them. And then they went, "Well, we want to keep going." I said, "Well, too bad because the agreement was two years, and I put in three. So I'm really going to go do this. I can't do this anymore. You know, I mean, the reunion was fun, but I got my solo career, and we had talked about this previously." And then all of a sudden, they go, "Well, we don't. We remember you saying that, but we don't remember it being two years." Anyways, it was just a bunch of crap. And because the corporation GFR controls the trademark, see, Don Brewer came to me one day, and he's gone to law school, and I never graduated high school, which I'm not proud of that. But I just to let you know that I don't know much about law itself. But Don told me that if I signed my ownership of the corporation or my trademark into the corporation that it would have some kind of a protective umbrella or something. It sounded good to me, and I said, "Okay, cool, let's do it." And then the next thing you know, they're voting me out, telling me they're going to go on the road and they're going to get replacements for me, and there's not a thing I can do about it because I'm only one third of the corporation.
+And managed by them. And we moved on after that and did the Behind the Music thing with the VH1. But at the end of that third year, then I was going to go back and do my solo, like I told them. And then they went, "Well, we want to keep going." I said, "Well, too bad because the agreement was two years, and I put in three. So I'm really going to go do this. I can't do this anymore. You know, I mean, the reunion was fun, but I got my solo career, and we had talked about this previously." And then all of a sudden, they go, "Well, we don't. We remember you saying that, but we don't remember it being two years." Anyways, it was just a bunch of crap. And because the corporation GFR controls the trademark, see, Don Brewer came to me one day, and he's gone to law school, and I never graduated high school, which I'm not proud of that. But I just to let you know that I don't know much about law in itself. But Don told me that if I signed my ownership of the corporation or my trademark into the corporation that it would have some kind of a protective umbrella or something. It sounded good to me, and I said, "Okay, cool, let's do it." And then the next thing you know, they're voting me out, telling me they're going to go on the road and they're going to get replacements for me, and there's not a thing I can do about it because I'm only one third of the corporation.
 
 [00:17:33] Art Bell:  
 Well, maybe a third, but I mean, you were the voice.
@@ -287,7 +287,7 @@ So all right. So the big breakup. It seems like - why do all the big groups brea
 I haven't. I think it's - a lot of it is ego. To tell you the truth, I mean, you know, and we think so much of ourselves, and well, you can't tell me that because I'm the one that made that, and oh, God is just back and forth, and well, I'm the one responsible for that, and I, I'm, you know -
 
 [00:18:51] Art Bell:  
-Is it a natural thing to occur? Because you're always worried that you know, like you're just part, your success is just because you're part of a group, and somehow you, I'm sure you want to prove to yourself. Mark, you have a book out. You had it out for a couple of years. What is the name of your book?
+Is it a natural thing to occur? Because you're always worried that you know, like you're just part, your success is just because you're part of a group, and somehow you, I'm sure you want to prove to yourself. Mark, you have a book out. You had it out for, what, a couple of years? What is the name of your book?
 
 [00:19:22] Mark Farner:  
 It's From Grand Funk to Grace.
@@ -302,7 +302,7 @@ It's my story, which includes the years of Grand Funk, but also tells about my f
 No kidding.
 
 [00:19:51] Mark Farner:  
-Oh yeah. Yeah, it's quite a story. Kristofer Engelhardt, the author, is a Michigan resident, knows the whole the history of Michigan and the different groups. That of course, a lot of music came out of Michigan because I believe from the auto factories being there that it drew people from all over the United States, different various types of you know musical tastes, especially from well, my mother's side of the family was Leachville, Arkansas, and my grandpa Cotton, Uncle Woody, everybody moved to Flint, Michigan to get these high-paying auto factory jobs. Brought a lot of musicians into the area that you know combined their musical talents with other musicians who were brought in from there, and so we had a nice pool of talent in Michigan. A lot of bands came out of the area, and so Chris put together the whole book in a really good way. I mean, you know, kids, he's very meticulous about detail, and I'm very satisfied with the job that was done on it.
+Oh yeah. Yeah, it's quite a story. Kristofer Engelhardt, the author, is a Michigan resident, knows the whole the history of Michigan and the different groups. That of course, a lot of music came out of Michigan because I believe from the auto factories being there that it drew people from all over the United States, different various types of you know musical tastes, especially from well, my mother's side of the family was Leachville, Arkansas, and my grandpa Cotton, Uncle Woody, everybody moved to Flint, Michigan to get these high-paying auto factory jobs. It brought a lot of musicians into the area that you know combined their musical talents with other musicians who were brought in from there, and so we had a nice pool of talent in Michigan. A lot of bands came out of the area, and so Chris put together the whole book in a really good way. I mean, you know, kids, he's very meticulous about detail, and I'm very satisfied with the job that was done on it.
 
 [00:20:55] Art Bell:  
 All right, so if you want to know the story, that's how it's available. Well, I don't know `amazon.com`, probably, right?
@@ -362,7 +362,7 @@ Okay. Well, let me tell you about it. It was the first one I saw, which was the 
 You could make out the solid shape of a disc?
 
 [00:26:00] Mark Farner:  
-Yes, yes. And I dove through the window on my way back into the house, hollering to the top of my lungs, "Get out of bed!" And I ran in, and my mom, stepdad were like trying to you know rub it off. What's going on? I said, get out on the porch out front now, and I and saw all my brothers and sisters, my mom, stepdad, get out on the front porch and here this thing is still sitting there, not making a sound, not making or you know a motion or anything, just and it was almost like dang, is this thing real? Is that being projected into the atmosphere? What is this, you know? And we are all in awe, standing there, you know, and I didn't think of you know taking a picture or whatever. I'm just thinking, what the hell is going on here, you know?
+Yes, yes. And I dove through the window on my way back into the house, hollering to the top of my lungs, "Get out of bed!" And I ran in, and my mom and stepdad were like trying to you know rub it off. What's going on? I said, get out on the porch out front now, and I and saw all my brothers and sisters, my mom and stepdad, get out on the front porch and here this thing is still sitting there, not making a sound, not making or you know a motion or anything, just and it was almost like dang, is this thing real? Is that being projected into the atmosphere? What is this, you know? And we are all in awe, standing there, you know, and I didn't think of you know taking a picture or whatever. I'm just thinking, what the hell is going on here, you know?
 
 [00:26:47] Art Bell:  
 Yes, of course.
@@ -392,7 +392,7 @@ Well, it caused a lot of questions.
 Like that.
 
 [00:27:33] Mark Farner:  
-Like, where the hell did that come from? And who was in it? You know. Yeah, and I don't think it has any, you know, varying effect on what I believe as far as the unconditional love of God. I just because that's my creator, and my mother's side. I'm Cherokee Indian, and in fact, I was given the Cherokee Medal of Honor last year. And it's the creator, and we refer to him within the Cherokee, you know, the Cherokee Nation, and the creator created that. I don't know what for. I don't have any answers.
+Like, where the hell did that come from? And who was in it? You know. Yeah, and I don't think it has any, you know, varying effect on what I believe as far as the unconditional love of God. I just am, because that's my creator, and my mother's side. I'm Cherokee Indian, and in fact, I was given the Cherokee Medal of Honor last year. And it's the creator, and we refer to him within the Cherokee, you know, the Cherokee Nation, and the creator created that. I don't know what for. I don't have any answers.
 
 [00:28:15] Art Bell:  
 Mark, do you think that what you saw was not of this earth? I'm sure that you've turned that over in your mind enough times.
@@ -440,7 +440,7 @@ Shared this with anybody, and she just happens to be there and just happened to 
 You know, what did you tell her? Do you recall?
 
 [00:31:06] Mark Farner:  
-Well, I told her because she was crying. I mean, she was just losing it, and she thought, you know, had something to do with God, or and I just calmed her down. I said, I don't think it has anything to do with you know, or supposed to. She says, "Well, what is this supposed to mean? What do we do with it?" I said, "Sit on it. I don't know. You don't try to, you know, manufacture something within yourself. Let's just go on. What is and what is is the next thing that happens, you know, in the next second."
+Well, I told her because she was crying. I mean, she was just losing it, and she thought, you know, it had something to do with God, or and I just calmed her down. I said, I don't think it has anything to do with you know, or supposed to. She says, "Well, what is this supposed to mean? What do we do with it?" I said, "Sit on it. I don't know. You don't try to, you know, manufacture something within yourself. Let's just go on. What is and what is is the next thing that happens, you know, in the next second."
 
 [00:31:34] Art Bell:  
 I mean, a million things could run through your head. Seeing something as close as you did, you could think we were being invaded. You could think a million different things could go through your mind. How much from where you were standing when you saw this disc? How big would you describe the disc? And by that I mean, like we all know how big a full moon looks up in the sky, right? We know how big certain things look. So how big was it to you?
@@ -908,7 +908,7 @@ Yeah, I'll vote for that.
 They repeatedly demonstrated technology that was so far beyond anything we had. Art, they used to fly circles around our high-performance fighters, they would do foolish things. They would make us, you know, they went out of their way apparently to show us what they could do, what they were capable of. And the conclusions reached is that they apparently were not malevolent or hostile. But we also concluded in '64 that this had been going on for a hell of a long time.
 
 [00:56:52] Art Bell:  
-Good morning again, Robert. Robert, I described a kind of a cycle a few minutes ago, and you know, my good friend John Lear. I've known John long, long time now, and he's a very wise man. But he, like everybody, has their ups and their downs. And John has come to me a couple times, said, "Hey, Art, you know, I want to go on the air and just say I don't believe in this anymore. I don't, you know, it was all a bunch of junk." I mean, he's come full circle in a lot of ways, Robert. You may recall the Lear test.
+Good morning again, Robert. Robert, I described a kind of a cycle a few minutes ago, and you know, my good friend John Lear. I've known John a long, long time now, and he's a very wise man. But he, like everybody, has their ups and their downs. And John has come to me a couple times and said, "Hey, Art, you know, I want to go on the air and just say I don't believe in this anymore. I don't, you know, it was all a bunch of junk." I mean, he's come full circle in a lot of ways, Robert. You may recall the Lear test.
 
 [00:57:31] Robert O. Dean:  
 I was amused when he, when John ran you through that test, Art.
@@ -1370,7 +1370,7 @@ A lot. A lot of things are preferable to nuclear war, and that certainly would b
 I think you could too, and I've always believed this. Your listening audience is not typical.
 
 [01:19:17] Art Bell:  
-You're right. You're absolutely right about that. You're right. A lot in the audience would say the same thing. I
+You're right. You're absolutely right about that. You're right. A lot in the audience would say the same thing I am.
 
 [01:19:22] Robert O. Dean:  
 Your listening audience is about ten or twelve cuts above the average American out there, in my opinion. I believe this for a long time.
@@ -2189,7 +2189,7 @@ Okay, George. Let me tell you. First of all, I'm scared. George has what? Three 
 I don't know. George isn't here.
 
 [02:04:11] Caller 5 (Average Caller):  
-Yeah, but he has three guest hosts coming next week. So that does not mean you are relinquishing the weekends. Is that correct?
+Yeah, but he has three guest hosts coming in next week. So that does not mean you are relinquishing the weekends. Is that correct?
 
 [02:04:19] Art Bell:  
 George is on vacation, sir.
