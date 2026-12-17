@@ -640,7 +640,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is, and I keep using this bumper music so that Phil Hendrie's parodies of me will continue to be contemporary in nature. Good morning, everybody. Jim Berkland, geologist Jim Berkland, as many of you know, or some don't, was suspended from a California government geology job when he made a prediction that he shouldn't have made. A major quake would occur during the '89 World Series. Well, it happened. Remember? And then they thanked him. They suspended him. It hit. Government told him, "Don't make any more predictions." Now he's retired. He publicly states, "Quake windows." Mr. Berkland uses tidal flooding tables based upon lunar perigee, the time when the moon is closest to the Earth, to affect more gravitational pull on the Earth. And I've got you know that caller and myself about weeks ago, both had the same idea. Jim Berkland would be exactly the guy to ask about it, and we shall in a moment. Couple of ways to open a bottle of champagne, right? One is, and then of course you get champagne everywhere. And another is to just open it a little bit, and you get right. Now, I know this is probably a crackpot idea, no doubt. But this call two weeks ago, I mentioned this myself, and this caller just mentioned it as well with respect to volcanoes and the dome of the volcano. We get stories constantly about the dome of a volcano growing x number of inches or feet or whatever it's done, you know, bulging. And both that caller and myself think that well, why not send some kind of a drilling team up to the dome of a volcano and drill a hole and let it go, you know, and prevent an explosion? Now that's probably a crackpot idea, but it seems like it ought to have some merit, maybe, except for the guys probably drilling the hole. Jim, what about that?
 
 [00:48:05] Jim Berkland:  
-Well, good to talk to you again, Art.
+Well, it's good to talk to you again, Art.
 
 [00:48:08] Art Bell:  
 Yeah, good to have you.
@@ -700,7 +700,7 @@ Yes.
 Uh-huh.
 
 [00:49:52] Jim Berkland:  
-Uh-huh. And often it forms pillows, and it'll chill down there. But when it hardens, it sort of shoulders aside the pre-existing chilled crust, and that's what makes it move laterally. It moves the ridges are almost north south, and so they move everything west and east. And the part that goes west pretty soon goes down in the Cascadia Trench off the coast of Oregon, Washington, and Northern California, and every time it moves, it makes a quake, and every time it moves, it generates friction, and that helps to melt rock down larger depths, especially with all that water in there, in the soil and you know the clays that are going down in the marine sediments.
+Uh-huh. And often it forms pillows, and it'll chill down there. But when it hardens, it sort of shoulders aside the pre-existing chilled crust, and that's what makes it move laterally. It moves the ridges are almost north south, and so they move everything west and east. And the part that goes west pretty soon goes down in the Cascadia Trench off the coast of Oregon, Washington, and Northern California, and every time it moves, it makes a quake, and every time it moves, it generates friction, and that helps to melt rock down at larger depths, especially with all that water in there, in the soil and you know the clays that are going down in the marine sediments.
 
 [00:50:39] Art Bell:  
 Well, Jim, they were getting thousands of earthquakes. That seemed rather upsetting.
@@ -778,7 +778,7 @@ Yeah.
 Okay. Now, of course, now we had St. Helens burp pretty hard the other day too.
 
 [00:53:46] Jim Berkland:  
-Yes, the strongest since 1980. I was up on the mountain. They were doing a television show called "The Invisible: Earthquakes and Volcanoes," some show from back Boston area, educational TV, and I had the last part of the section on earthquakes, and I was waving my arms over the Calaveras Fault and telling about how it was due to go, and it did in a couple of months. But as they were folding up the cameras, the director said, "Jim, speaking of other things, what do you think about Mount St. Helens?"
+Yes, the strongest since 1980. I was up on the mountain. They were doing a television show called "The Invisible: Earthquakes and Volcanoes," some show from back in the Boston area, educational TV, and I had the last part of the section on earthquakes, and I was waving my arms over the Calaveras Fault and telling about how it was due to go, and it did in a couple of months. But as they were folding up the cameras, the director said, "Jim, speaking of other things, what do you think about Mount St. Helens?"
 
 [00:54:16] Art Bell:  
 Right.
@@ -844,7 +844,7 @@ Yeah, that's pretty unusual, though.
 Okay.
 
 [00:57:36] Jim Berkland:  
-But in every volcano, every eruption, just like every earthquake, is unique, and so you always are lot of guesswork involved, but when you see the signs of the tilt and the increasing heat flow, and then test the gases, and you see which of the gases are most abundant just before an eruption, it's they're getting closer, and certainly they're a lot closer to accepting a prediction of volcanic eruptions than they are of accepting prediction of earthquakes, and that's partly, I think, because with magma, you can picture it actually has it's a fluid; it has a tide in it, and it responds to gravitational pressures from the sun and moon, mainly the moon, and we find that there seems to be a kind of a cyclical pattern with many volcanoes. Certainly not all of them, but a few are showing a pretty good fingerprint, helping to predict actual eruptions.
+But in every volcano, every eruption, just like every earthquake, is unique, and so you always are, there's a lot of guesswork involved, but when you see the signs of the tilt and the increasing heat flow, and then test the gases, and you see which of the gases are most abundant just before an eruption, it's they're getting closer, and certainly they're a lot closer to accepting a prediction of volcanic eruptions than they are of accepting prediction of earthquakes, and that's partly, I think, because with magma, you can picture it actually has it's a fluid; it has a tide in it, and it responds to gravitational pressures from the sun and moon, mainly the moon, and we find that there seems to be a kind of a cyclical pattern with many volcanoes. Certainly not all of them, but a few are showing a pretty good fingerprint, helping to predict actual eruptions.
 
 [00:58:44] Art Bell:  
 Now I realize that there are seismic readings associated with the movement of magma and volcanoes, but is there any relationship to tectonic activity and volcanic activity?
@@ -1162,7 +1162,7 @@ The next day we had the five magnitude quake over here in Bolinas on the San And
 Right.
 
 [01:25:17] Jim Berkland:  
-Well, that was a pretty good jolt. And then in the year 2000, in September, third, we had a 5.2 quake that did $50 million damage in the wine country at Napa. It was only centered about three miles from our house. It shook us really violently, but we didn't have any damage here. The energy mainly propagated southward, and we're to the west of the epicenter. But I hit both of those quakes right on the money. I had a TV crew from Great Britain come here, and they said, "Well, will you give us a specific prediction for our British audience?" And I said, "Well, based on all of these missing animals in the San Jose paper, the fact that I have three days left of my window here, I'm predicting we have at least a 4.5 in the Bay Area within the next three days." And they said, "Fine, thank you." They folded up their cameras and they went down to San Francisco to spend the night before they headed for Japan to continue their program. That night, a 5.5 shook the heck out of me in San Francisco. So they called me to congratulate me. This happens fairly frequently, and we just had talk. You were mentioning about animals, for sure.
+Well, that was a pretty good jolt. And then in the year 2000, in September, third, we had a 5.2 quake that did $50 million damage in the wine country at Napa. It was only centered about three miles from our house. It shook us really violently, but we didn't have any damage here. The energy mainly propagated southward, and we're to the west of the epicenter. But I hit both of those quakes right on the money. I had a TV crew from Great Britain come here, and they said, "Well, will you give us a specific prediction for our British audience?" And I said, "Well, based on all of these missing animals in the San Jose paper, the fact that I have three days left of my window here, I'm predicting we have at least a 4.5 in the Bay Area within the next three days." And they said, "Fine, thank you." They folded up their cameras and they went down to San Francisco to spend the night before they headed for Japan to continue their program. That night, a 5.5 shook the heck out of me in San Francisco. So they called me to congratulate me. This happens fairly frequently, and we just had a talk. You were mentioning about animals, for sure.
 
 [01:26:31] Art Bell:  
 Yes.
@@ -1207,7 +1207,7 @@ But the Upland quake hit on the 28th, and that did quite a bit of damage about 3
 Uh huh.
 
 [01:32:49] Jim Berkland:  
-But it, you know, people say this was just an anecdote. No, I did it in advance, and it's recorded. And just like the newspaper account, any other of these accounts that I give?
+But it, you know, people say this was just an anecdote. No, I did it in advance, and it's recorded. And just like the newspaper account or any other of these accounts that I give?
 
 [01:33:03] Art Bell:  
 Well, I mean, here you are on national radio. It's you've already made one prediction, sort of a loose one, a six quake, I think you said, in my area, meaning Southern California, Southern Nevada, within three months.
@@ -1465,7 +1465,7 @@ Well, I haven't really seen you know just an occasional one. I haven't seen a co
 Yes.
 
 [01:53:31] Jim Berkland:  
-And I worked first work I had with the USGS was in paleomagnetic studies of the western lava flows. And back in the late fifties, they still thought they could explain the variations by changes by polar wandering that the magnetic field would wander, and they didn't accept plate tectonics. That was really not born officially until 1969.
+And I worked, the first work I had with the USGS was in paleomagnetic studies of the western lava flows. And back in the late fifties, they still thought they could explain the variations by changes by polar wandering that the magnetic field would wander, and they didn't accept plate tectonics. That was really not born officially until 1969.
 
 [01:53:59] Art Bell:  
 Right?
@@ -1537,7 +1537,7 @@ Well, back in I mentioned I missed that first one in April of 1976, the first ti
 Yeah, I can see that. Of course, in other words, if you miss, you just sink to the back of the you know, and then out from sight altogether. But if you hit, then you become a target.
 
 [01:59:27] Jim Berkland:  
-Very much so. And then in 1990, I was written up in the Wall Street Journal, and of course they went to USGS for comments, and one of the geologists said, "We've known this fellow for his entire career, and he's been nothing but a clown." Now I'm listed in Who's Who in America and Who's Who in Science and Technology, and a bunch of other Who's Whos, and I'm a fellow in the Geological Society of America and a member of Association of Engineering Geologists and Earthquake Engineering Research Institute, and on and on, so I'm not a clown at all, and I. But that was a little too much. While I was still county geologist, and they're demeaning me like that, so I went to Pete McCloskey, an attorney, and he wrote them a letter, and they got off my back. It cost me a bundle, but it was worth it.
+Very much so. And then in 1990, I was written up in the Wall Street Journal, and of course they went to USGS for comments, and one of the geologists said, "We've known this fellow for his entire career, and he's been nothing but a clown." Now I'm listed in Who's Who in America and Who's Who in Science and Technology, and a bunch of other Who's Whos, and I'm a fellow in the Geological Society of America and a member of the Association of Engineering Geologists and Earthquake Engineering Research Institute, and on and on, so I'm not a clown at all, and I. But that was a little too much. While I was still county geologist, and they're demeaning me like that, so I went to Pete McCloskey, an attorney, and he wrote them a letter, and they got off my back. It cost me a bundle, but it was worth it.
 
 [02:00:19] Art Bell:  
 Maybe you're nothing but a heartache for them.
@@ -1573,7 +1573,7 @@ And I really enjoyed it. A fantastic experience. And really had thought I would 
 Yes.
 
 [02:02:10] Jim Berkland:  
-I hit four out of fifty, but the one that I hit was really almost spectacular. We took a trip to Egypt, toured up the Nile, and the day we arrived was in the shadow of the pyramids and saw a fellow reading Al Ahram. And I had predicted in my newsletter we would have a 4.5 quake or better in Egypt while I was there. The ten days I was there.
+I hit four out of fifty, but the one that I hit was really almost spectacular. We took a trip to Egypt, toured up the Nile, and the day we arrived, I was in the shadow of the pyramids and saw a fellow reading Al Ahram. And I had predicted in my newsletter we would have a 4.5 quake or better in Egypt while I was there. The ten days I was there.
 
 [02:02:33] Art Bell:  
 Yes.
@@ -2008,7 +2008,7 @@ Yes.
 My question, one thing is, I'd like to be sympathetic to Jim and tell him that his job has to be like looking outside of a soundproof window, and you're trying to yell at the person that there's a tidal wave coming, and they're only looking at your gestures of jumping up and down and not hearing what you're trying to say. And I hope that you do be able to sleep at night because you can't save the world. And the reason why I think that it's such a problem for you is that it's life versus economics. If you try to get to a large TV station and tell people what's going to happen, what would we do? And there's a question within itself: What would you do if you could get on Channel 10 at five o'clock and warn everyone? Are we saying evacuate a whole city? What's the cost of that? Where are we going to put them? Or are you telling them to prepare? And isn't it awful, like knowing that that's like somebody from across the field shooting a bullet, and in three days to four days it may hit you? Is it more like that? That's why maybe they don't want us to know.
 
 [02:24:13] Jim Berkland:  
-Just view me as a like a meteorologist, recognizing a low pressure cell developing out in the Atlantic, saying, "Watch it. Let's see what other clues are coming." You can make your own decisions if you're going to board up your windows or not and evacuate. But you're not going to evacuate for an earthquake. That just is not practical. There's too many problems that would develop. The traffic couldn't move. But you know, I urge people to check the seismic windows when the maximum tides are occurring, and then watch for the local effects. If you have, in San Jose, for example, here was this formerly artesian well that hadn't been artesian for 25 years that suddenly began to flow so rapidly, was flooding out the neighborhood, and so the city fathers came out and put a stop on the top, and it blew it, blew the cork. So they put a stronger cap on it, and they walked away and figured their job was done. It was April 17, 1906, the day before the big one hit San Francisco.
+Just view me as a like a meteorologist, recognizing a low pressure cell developing out in the Atlantic, saying, "Watch it. Let's see what other clues are coming." You can make your own decisions if you're going to board up your windows or not and evacuate. But you're not going to evacuate for an earthquake. That just is not practical. There's too many problems that would develop. The traffic couldn't move. But you know, I urge people to check the seismic windows when the maximum tides are occurring, and then watch for the local effects. If you have, in San Jose, for example, here was this formerly artesian well that hadn't been artesian for 25 years that suddenly began to flow so rapidly, it was flooding out the neighborhood, and so the city fathers came out and put a stop on the top, and it blew it, blew the cork. So they put a stronger cap on it, and they walked away and figured their job was done. It was April 17, 1906, the day before the big one hit San Francisco.
 
 [02:25:18] Art Bell:  
 Wow!
