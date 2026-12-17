@@ -807,7 +807,7 @@ Now something's going to happen to you. Well, you know that's what the Russians 
 I don't either at this point. But should we get the kind of hits that so many fear? I don't think it's likely. But should there be a lot of bombings going off, if we suffered anything, Art, like the Israelis suffer from the suicide bombers, unfortunately, you would see that. I think.
 
 [01:14:07] Art Bell:  
-I wonder. I wonder. Maybe I don't think we'd ever say it, though. I don't think we'd say, " Look, we're going to take out two groups that we don't like, whether or not they're responsible for what happened." It just doesn't seem like something we might do it, but-
+I wonder. I wonder. Maybe I don't think we'd ever say it, though. I don't think we'd say, "Look, we're going to take out two groups that we don't like, whether or not they're responsible for what happened." It just doesn't seem like something we might do it, but-
 
 [01:14:22] Bart Kosko:  
 It seems like an awfully good place to start when you're undertaking the redress of a problem like that. Again, what you're essentially saying is the cost of striking us, on average,
@@ -891,7 +891,7 @@ Well, man has never been short of periods of history where genocide went on. It 
 I don't know. It's pretty high. And unfortunately, we're not there. But the darn thing about nanotechnology is with the massive promise. I mean, NSF itself thinks we'll be up to a trillion dollars in economic benefits in a decade or two from this. With those incredible benefits, have to be equally unforeseen costs that we have not yet thought through. And actually, the nano garbage I think is a good idea because it gives us a huge statistical tank in which to work, and something will emerge out of that over the next decades. And it may be very easy for someone to seize on that and extrapolate from it, make a better form of the bad agent.
 
 [01:21:41] Art Bell:  
-Wonderful. Well, gee, isn't it a good thing that we don't live in a world today where we actually have people saying, " You know, the non-believers should all die." I mean, that's pretty scary, Professor. Pretty scary. We do have that, of course. And in two seconds, if they had it in their hands, do you think they'd hesitate to find somebody willing to give their life to set it all off, if necessary? Not for a second.
+Wonderful. Well, gee, isn't it a good thing that we don't live in a world today where we actually have people saying, "You know, the non-believers should all die." I mean, that's pretty scary, Professor. Pretty scary. We do have that, of course. And in two seconds, if they had it in their hands, do you think they'd hesitate to find somebody willing to give their life to set it all off, if necessary? Not for a second.
 
 [01:22:12] Bart Kosko:  
 Yeah, I think you're right. I think once you're willing to give up your life, very likely you'll help others give up theirs.
@@ -978,7 +978,7 @@ No, but you got the idea. You saw enough to know what it was about.
 Yeah, but it's been a while.
 
 [01:30:09] Art Bell:  
-Well, you know, the way I remember it, and it's been a while. You're right, but you know, there was some vials of things that this guy had in a container, and he got up to customs, and customs did what they do. You know, they said, " What the hell is this?" And they opened it and sniffed it, and that was like the end of the world. So, without going any further, it seems to me that nanotechnology, some stem cell research, all of these things that are being worked on one day will result in vials like that. Something, some agent or something so deadly that it could race around and kill a great deal of the human race. Is that within the realm of possibility in these areas of technology?
+Well, you know, the way I remember it, and it's been a while. You're right, but you know, there was some vials of things that this guy had in a container, and he got up to customs, and customs did what they do. You know, they said, "What the hell is this?" And they opened it and sniffed it, and that was like the end of the world. So, without going any further, it seems to me that nanotechnology, some stem cell research, all of these things that are being worked on one day will result in vials like that. Something, some agent or something so deadly that it could race around and kill a great deal of the human race. Is that within the realm of possibility in these areas of technology?
 
 [01:30:58] Bart Kosko:  
 One thing I think you could do is if you could take a virus and make it really nasty, take an AIDS virus, say that would not just mutate faster, but that would be
@@ -1023,7 +1023,7 @@ That's true, but this one's unique because it's the gatekeeper of those engines 
 Sure, engines of creation-that's a pretty interesting phrase to use for this area of advancement.
 
 [01:34:07] Bart Kosko:  
-And if you recall, that was the title that Eric Drexler used in his book called " Engines of Creation: The Coming Era of Nanotechnology" when he coined the phrase.
+And if you recall, that was the title that Eric Drexler used in his book called "Engines of Creation: The Coming Era of Nanotechnology" when he coined the phrase.
 
 [01:34:16] Art Bell:  
 Yes. Does that still hold up as being that dramatically true today? Is that what we're looking at? Engines of creation. I mean, that's pretty dramatic.
@@ -1961,7 +1961,7 @@ Real problem.
 Real problem with those devices. Something related we didn't touch on it that came out a few years ago. A lot of cops sitting at speedway speed traps, male cops keeping the handheld radar in their lap irradiated their testicles and had a much higher incidence of testicular cancer than the general population. You have to be careful.
 
 [02:42:10] Art Bell:  
-That's true. That's true. And I'm sure downtown at the precinct, they probably used that information to say, " Keep the damn thing pointed at the speeders. We need money."
+That's true. That's true. And I'm sure downtown at the precinct, they probably used that information to say, "Keep the damn thing pointed at the speeders. We need money."
 
 [02:42:20] Bart Kosko:  
 You mentioned recklessness and negligence.
@@ -1982,7 +1982,7 @@ I was going to ask a professor there in his macro/micro science world that what 
 Well, that's a good question. If the premise is accurate, and I'm sure the professor would argue it isn't, right?
 
 [02:42:51] Bart Kosko:  
-Not necessarily, Art. Some of my best scientific friends, scientists friends, have said, " You know, Art, this is going to sound hard to believe, but I just can't explain this type of precognition that I've had." And let's grant the perception as being accurate and accurately relayed.
+Not necessarily, Art. Some of my best scientific friends, scientists friends, have said, "You know, Art, this is going to sound hard to believe, but I just can't explain this type of precognition that I've had." And let's grant the perception as being accurate and accurately relayed.
 
 [02:43:05] Art Bell:  
 Wait a minute. You believe it because some of your scientific friends?
@@ -2225,7 +2225,7 @@ So, so-
 The threat of litigation is important to achieve that.
 
 [02:52:46] Art Bell:  
-At some future date, some cell phone executive may sit in front of a Senate committee and say, " Some cell phones had to explode for this industry to advance."
+At some future date, some cell phone executive may sit in front of a Senate committee and say, "Some cell phones had to explode for this industry to advance."
 
 [02:52:57] Bart Kosko:  
 They may try that argument.
