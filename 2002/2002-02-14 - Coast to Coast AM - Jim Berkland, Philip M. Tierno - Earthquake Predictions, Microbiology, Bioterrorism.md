@@ -500,7 +500,7 @@ So they were going by his pattern, a pattern.
 And you can't deny history, but it's not the final answer. And they went way overboard on their probabilities. They had the statistics, you know. But
 
 [00:37:44] Art Bell:  
-I remember on seeing on CNN people packing up and leaving and all the rest. Oh yeah, I remember.
+I remember seeing on CNN people packing up and leaving and all the rest. Oh yeah, I remember.
 
 [00:37:52] Jim Berkland:  
 Well, so I don't suggest anything like that. If you're living in earthquake country, you should be well aware of it. You should explain it to the kids. You should pick up things from the Red Cross and the Office of Emergency Services and the planning departments and the geology departments. Educate yourself. Get the book of Peace of Mind in Earthquake Country by Peter Yanev, or the book "Earthquake Country by Sunset." If you want to find out about what the animals are doing, the best, absolutely the top book on that subject that should be reprinted is "When the Snakes Awake" by Helmut Tributsch. An absolutely incredible book. And he said in the foreword, "When a scientist comes up against a totally inexplicable, mysterious phenomenon, he is inclined to be cautious. If he is smart and concerned about his reputation, he will take no public position on it. But when the phenomenon is one on which life and death may depend, and when those enigmatic observations made under tragic circumstances are passed on to him by people whom he knows and trusts, then he cannot escape serious conflicts of conscience." And that was exactly the position that I've been in.
