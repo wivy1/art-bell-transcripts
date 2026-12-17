@@ -131,13 +131,13 @@ You got the time machine? Oh, you know what? I'm going to have Steve Gibbs back 
 I just got it. I'm reading the instructions, and I'm getting ready to maybe try it out. Not so much to travel through time.
 
 [00:27:06] Art Bell:  
-People out there, my friend, are not going to know what you're talking about because we had them on so long ago. Stephen Gibbs is an entrepreneur, scientist, crazy dude who has actually built he claims a time machine. Now he also has a time machine catalog. Did you get that first?
+People out there, my friend, are not going to know what you're talking about because we had them on so long ago. Steven Gibbs is an entrepreneur, scientist, crazy dude who has actually built he claims a time machine. Now he also has a time machine catalog. Did you get that first?
 
 [00:27:29] Caller 2 (Terry):  
 Yeah, I did. I bought his books, and actually, I had a friend try to build one of his machines, but it didn't work. So I think we I think he made a mistake.
 
 [00:27:38] Art Bell:  
-All right, well, all right, well, that may well be. I mean, Stephen's got it down. So we did. I don't know a couple hours Stephen at least, and he's fascinating. I mean, he's an average guy, but he really claims and he gives examples of people who have traveled in time with his machine, and you don't run into this very frequently. So, my question to you is, if it works, where are you first going to try to go?
+All right, well, all right, well, that may well be. I mean, Steven's got it down. So we did. I don't know a couple hours Steven at least, and he's fascinating. I mean, he's an average guy, but he really claims and he gives examples of people who have traveled in time with his machine, and you don't run into this very frequently. So, my question to you is, if it works, where are you first going to try to go?
 
 [00:28:10] Caller 2 (Terry):  
 Well, you know, I actually have thoughts of wanting to travel dimensionally, in other words, travel to a higher dimension versus traveling to another time, because he claims that you can use it for that as well.
@@ -155,7 +155,7 @@ Well, those deep thinkers like Dr. Michio Kaku agree.
 Uh huh.
 
 [00:28:43] Art Bell:  
-So it's certain; it's entirely possible. Now, Michio Kaku would say, "No, we do not yet have enough energy to travel." But of course, Stephen Gibbs' machine is a little different, and I don't know. There are several who say it works anyway. So you may make a dimensional hop, huh?
+So it's certain; it's entirely possible. Now, Michio Kaku would say, "No, we do not yet have enough energy to travel." But of course, Steven Gibbs' machine is a little different, and I don't know. There are several who say it works anyway. So you may make a dimensional hop, huh?
 
 [00:29:04] Caller 2 (Terry):  
 Well, we're going to give it a shot. But before you let me go, I just wanted to say one other thing about the fact that it was 666 days to 2000. Yes. When you said that, my heart about jumps because when I got the machine the UPS number the last three numbers on it were six six six. It's not a big deal about the number. It was more or less the synchronicity.
@@ -350,13 +350,13 @@ Which one?
 Steve Gibbs.
 
 [00:38:06] Art Bell:  
-Stephen Gibbs? You want to talk to Stephen, huh?
+Steven Gibbs? You want to talk to Steven, huh?
 
 [00:38:08] Caller 4 (Ron):  
 Since he is just
 
 [00:38:09] Art Bell:  
-You know what, I think he would be ideal for a chat club, and when I call Stephen probably tomorrow, I will ask him about exactly that. How about that? Okay. Okay.
+You know what, I think he would be ideal for a chat club, and when I call Steven probably tomorrow, I will ask him about exactly that. How about that? Okay. Okay.
 
 [00:38:19] Caller 4 (Ron):  
 I'll send you an email with my email address.
