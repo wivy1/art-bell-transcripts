@@ -2447,67 +2447,67 @@ All right. Thank you.
 [01:53:34] Art Bell:  
 Thank you, and I'll look forward to that. Yes, I I wanted to see that. I sat there, and it was sort of a little interesting, but you know, it's kind of would the people in the front all move toward the back, please, and you know that kind of thing, and fill out forms, and we're handing out these forms, and you can only watch that so long, so I missed the good part. Wildcard line, you're on the air.
 
-[01:53:54] Caller 33 (Charlie):  
-Hi. It's Charlie, liberal in California. don't think you're the Antichrist. I want you to know that right off the bat. And B, let me tell all these alien nuts out there. Let me just tell you something. If I were an alien, and I'm serious, if I were an alien, the Earth is the last place I'd want to settle. A, you've got some highly developed, well, semi highly developed primate dominating a middle aged star that lacks a lot of the natural minerals that it had just a few million years ago. It's not well, yes, not a good planet.
+[01:53:54] Caller 33 (Charlie Liberal):  
+Hi. It's Charlie, liberal in California. Let me tell you something. A, I don't think you're the Antichrist. I want you to know that right off the bat. And B, let me tell all these alien nuts out there. Let me just tell you something. If I were an alien, and I'm serious, if I were an alien, the Earth is the last place I'd want to settle. A, you've got some highly developed, well, semi highly developed primate dominating a middle aged star that lacks a lot of the natural minerals that it had just a few million years ago. It's not well, yes, not a good planet.
 
 [01:54:32] Art Bell:  
 It may be that compared to other planets, we are still mineral rich, particularly deep down.
 
-[01:54:38] Caller 33 (Charlie):  
+[01:54:38] Caller 33 (Charlie Liberal):  
 We're mineral rich, but why would you want to deal with a planet that has a somewhat advanced technology and nuclear weapons, even though they could probably easily defeat us, we could ruin the planet.
 
 [01:54:49] Art Bell:  
 Charlie,
 
-[01:54:49] Caller 33 (Charlie):  
+[01:54:49] Caller 33 (Charlie Liberal):  
 Why would you want to deal with that when you could deal with relatively?
 
 [01:54:52] Art Bell:  
 Charlie, Charlie, we eat cows, right?
 
-[01:54:55] Caller 33 (Charlie):  
+[01:54:55] Caller 33 (Charlie Liberal):  
 That's true.
 
 [01:54:57] Art Bell:  
 So, why do you think that an alien would not necessarily think of us as a cow?
 
-[01:55:02] Caller 33 (Charlie):  
+[01:55:02] Caller 33 (Charlie Liberal):  
 Actually, you have you have a reasonable point there. I know a lot of the religious people might not like that, but but what you're saying in that sense is true, and that and that humans may not, even though we are the highest life form on the planet right now, it doesn't necessarily mean that we're a very high life form.
 
 [01:55:18] Art Bell:  
 To a fully evolved life form, we might be as the ants are to us.
 
-[01:55:23] Caller 33 (Charlie):  
+[01:55:23] Caller 33 (Charlie Liberal):  
 That's true. That's true. I wouldn't argue that point. Let me say. Let me say. As far as poor Bob Dole is concerned, isn't it? Just too bad that that that Colin Powell has seen the light. That Colin Powell realizes that the only place for him to go is the Democratic Party.
 
 [01:55:40] Art Bell:  
 Oh, Is that hogwash? He already said he'd vote for Bob Dole. Where are you coming from?
 
-[01:55:44] Caller 33 (Charlie):  
+[01:55:44] Caller 33 (Charlie Liberal):  
 No, I'm saying is that well, he has to vote for Bob Dole. I mean, he's already, but he's already said that he's not going to. He's not going to campaign with this guy, and he's not going to have any big speech at the Republican National Convention. Let's face it here he supports he supports affirmative action, and he supports abortion rights. And only and if he comes to the Democratic Party, we will welcome welcome him and all Republicans who support those things with open arms.
 
 [01:56:11] Art Bell:  
 Look, whatever Colin Powell is, he's smart enough not to go to your party.
 
-[01:56:15] Caller 33 (Charlie):  
+[01:56:15] Caller 33 (Charlie Liberal):  
 Well, I think Colin Powell. Colin Powell will wake up and see the light. As many as many moderates and Republicans have.
 
 [01:56:21] Art Bell:  
 Because, Alan, you're talking about it has been a conversion after conversion after conversion. It's been from the Democrats to the Republicans. Where Where have you been?
 
-[01:56:28] Caller 33 (Charlie):  
+[01:56:28] Caller 33 (Charlie Liberal):  
 Well, first of all, these are you're talking about politicians. I'm not talking about politics because politicians are always rolling around in the mud trying to see it.
 
 [01:56:36] Art Bell:  
 Wait a minute. Let me get this straight. You're talking about Clinton. You're talking about Dole. You're talking about Powell, and you say you're not talking about politicians. I'm talking about. Have you truly lost what little mind you have?
 
-[01:56:46] Caller 33 (Charlie):  
+[01:56:46] Caller 33 (Charlie Liberal):  
 Well, Powell. Powell. Fortunately, is not a quote unquote politician. I think that's what makes him popular. But I'm talking about people like Powell who who are who who have changed, who have taken a look at this Republican Party led by Newt Gingrich, and said, you know what, We're gonna, we we are going to switch to the Democrats and move to the left because we realize that they support the working class Americans, that they support this, basically support the government and the country, and that the Republicans basically don't. That they're a bunch.
 
 [01:57:14] Art Bell:  
 Charlie, there's been so damn much attrition with the Democrats lately. You're lucky. You're lucky. You've got even a minimal vote you can muster in the House anymore.
 
-[01:57:22] Caller 33 (Charlie):  
+[01:57:22] Caller 33 (Charlie Liberal):  
 Well, a, there's the the Republicans right now are are no longer concerned about whether they're going to win the presidency or not. They're worried about whether they're going to keep control of Congress. Well, you are. The bottom line.
 
 [01:57:33] Art Bell:  
