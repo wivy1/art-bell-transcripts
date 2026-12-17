@@ -190,7 +190,7 @@ Oh, this will be just a standard PC, a 486-type thing.
 Four, you're going to interface with a 486?
 
 [00:16:46] Kevin Warwick:  
-The thing too technical, yeah.
+Nothing too technical, yeah.
 
 [00:16:50] Art Bell:  
 Running.
@@ -571,7 +571,7 @@ Well, you know, if you look at our drug laws, both those here in the U.S. and I 
 Yeah, not too different.
 
 [00:45:21] Art Bell:  
-Not too different. We generally legislate against a lot of drugs, perhaps because they provide escapism, because they are anti-productive. In other words, people tend to sit around on their butts, taking trips and such. Now, this would be that times one thousand. So, if it's anti-productive, if productivity of a nation would suffer because of it, like the Chinese suffered with the drug problems they had, and then don't you see the possibility of laws and that would immediately come down against this sort of thing?
+Not too different. We generally legislate against a lot of drugs, perhaps because they provide escapism, because they are anti-productive. In other words, people tend to sit around on their butts, taking trips and such. Now, this would be that times 1,000. So, if it's anti-productive, if productivity of a nation would suffer because of it, like the Chinese suffered with the drug problems they had, and then don't you see the possibility of laws and that would immediately come down against this sort of thing?
 
 [00:46:09] Kevin Warwick:  
 Oh, I and I think it would be right. But we're talking here on the negative side, and with any technological change, or with most technological changes, you get potential negatives, but you get potential enormous positives. And the enormous positives we're talking about here would be electronic medicine. Again, most of the medicine in the Western world so far is chemically based, but the possibility of having electronic signals to get rid of your headache, let's say, or to keep you slim, or to stop somebody becoming pregnant electronically, and already there are electronic implants treatments in place for things like Parkinson's disease, epilepsy is being studied. So there are some pretty serious situations that are already where there is a considerable amount of success. So opening it up for perhaps more everyday problems such as headaches and so on. Yeah, okay. We have potential enormous positives there. Maybe instead of smoking cigarettes, you can take an electronic signal which gives you the same effect but without the same side effects. Again, you're looking at potential enormous positives.
@@ -772,7 +772,7 @@ Roger was running for the sun, trying to get six feet away from the sun, essenti
 Which he never was going to do.
 
 [01:05:21] Kevin Warwick:  
-Which would have been a world first, I think. But no, it crashed into the curb, and that was the end. That we had students crying and things like that. Because Roger was essentially dead. Roger was dead, so we didn't get the world's first half marathon robot. After all, remains to be done. But we did get the world's first robot with an athletic injury. So,
+Which would have been a world first, I think. But no, it crashed into the curb, and that was the end. We had students crying and things like that. Because Roger was essentially dead. Roger was dead, so we didn't get the world's first half-marathon robot after all. It remains to be done. But we did get the world's first robot with an athletic injury. So,
 
 [01:05:42] Art Bell:  
 Indeed, so well, yes. But now, if you translate those unintended consequences to hooking up a chip to your central nervous system.
