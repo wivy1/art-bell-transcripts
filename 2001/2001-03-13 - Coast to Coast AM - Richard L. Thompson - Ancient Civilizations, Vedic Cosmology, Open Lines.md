@@ -20,10 +20,10 @@ All right, Dr. Thompson, welcome to the program.
 Well, thank you.
 
 [00:03:46] Art Bell:  
-It's great to have you. And it's hard to even know where to begin. A lot of your work is very technical. You're a mathematician, and a lot of the research is very technical. I guess I would begin by asking you your title, Mysteries of the Sacred Universe. What exactly are the mysteries?
+It's great to have you. And it's hard to even know where to begin. A lot of your work is very technical. You're a mathematician, and a lot of the research is very technical. I guess I would begin by asking you... your title, Mysteries of the Sacred Universe. What exactly are the mysteries?
 
 [00:04:08] Richard L. Thompson:  
-Well, what happened is that I was involved in studying an ancient text, which describes the universe. And at the first glance, this looks like a mythological description. It talks about the universe in terms of geography. It appears to describe what you could call the flat Earth, but what I found on looking more closely at this ancient document is that it's actually giving a very sophisticated description of the solar system and of a number of other features of which are only known in modern astronomy. So this is somewhat mysterious.
+Well, what happened is that I was involved in studying an ancient text, which describes the universe. And at the first glance, this looks like a mythological description. It talks about the universe in terms of geography. It appears to describe what you could call the flat Earth, but what I found on looking more closely at this ancient document is that it's actually giving a very sophisticated description of the solar system and of a number of other features which are only known in modern astronomy. So this is somewhat mysterious.
 
 I also found that the basic geographical description of cosmology, which is given in the text, is found all over the world, and this is also a bit mysterious in that it indicates that certain ideas were apparently spread all over the world long before Columbus and modern exploration.
 
@@ -383,7 +383,7 @@ So if you had to lean toward one explanation or the other between the planets or
 [00:38:46] Richard L. Thompson:  
 Well, I would lean towards the historical explanation, namely saying that we're dealing with a tradition actually coming down from that time period, and there's a number of reasons for that. Basically, the way all the evidence fits together suggests to me that there's something historical.
 
-Now, one thing I mentioned in the book is this align this solar system map. Going back to that topic, that involves a unit of length. It's called the yojana, but it's about eight miles, and all the distances are given in terms of that unit. The interesting thing is that the this map of the orbits tells you exactly how long the yojana should be. The traditional information that I started out with said the yojana should be eight miles, and it actually comes out exactly to about 8.5, 8.49-something miles. Well, the interesting thing is that this opened up a whole avenue of exploration, because I asked, well, is there any historical evidence for the use of a unit of that length? And it turns out there's a lot of it, in fact, and that points towards ancient Egypt, as it turns out.
+Now, one thing I mentioned in the book is this... this solar system map, going back to that topic, that involves a unit of length. It's called the yojana, but it's about eight miles, and all the distances are given in terms of that unit. The interesting thing is that the this map of the orbits tells you exactly how long the yojana should be. The traditional information that I started out with said the yojana should be eight miles, and it actually comes out exactly to about 8.5, 8.49-something miles. Well, the interesting thing is that this opened up a whole avenue of exploration, because I asked, well, is there any historical evidence for the use of a unit of that length? And it turns out there's a lot of it, in fact, and that points towards ancient Egypt, as it turns out.
 
 [00:40:22] Art Bell:  
 Egypt. Here we go again.
@@ -1417,7 +1417,7 @@ You'd have to say, well, you know, he thought I'll really fake them out. So then
 Doctor, we are coming to the end of the hour. Where is your book available?
 
 [02:04:51] Richard L. Thompson:  
-Well, we have a website, sacreduniverse.com. The book is available there, and apart from that, bookstores like Borders, Books, Amazon.com.
+Well, we have a website, sacreduniverse.com. The book is available there, and apart from that, bookstores like Borders Books, amazon.com.
 
 [02:05:03] Art Bell:  
 All the usual suspects.
@@ -1429,7 +1429,7 @@ Yeah.
 Bookstores, Amazon, website. We've got a link on our website to yours. It has really, really been a pleasure to have you here tonight. You've opened up my mind to all kinds of things, and I'm sure many minds out there. And I hope that you will come back and visit with us again.
 
 [02:05:23] Richard L. Thompson:  
-Okay, well thank you,
+Okay, well, thank you.
 
 [02:05:24] Art Bell:  
 Doctor. Thank you and good night.
