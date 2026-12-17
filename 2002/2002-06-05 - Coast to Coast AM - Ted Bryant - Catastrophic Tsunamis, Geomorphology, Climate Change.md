@@ -424,7 +424,7 @@ We were seeing in a sheltered location some angular bits of rock jammed into a c
 As in slammed there?
 
 [00:46:01] Ted Bryant:  
-As in, yeah, well, you- yeah, slammed. Yeah, they were rock tight and we couldn't move them, and so we needed a storm wave, but yet if we had storm waves up there, they would have rounded the boulders, and then we started looking where the boulders came from and realized they'd fallen off a cliff, and it was quite a sheltered location, and so we just couldn't put it down to ordinary processes that we saw along the coast, and I thought ah just a small tsunami about a meter and high meter in height, and about one of them, just one would do. And as soon as we then realized that the coastline, an Australian coastline, nothing really happens in the way of tsunami. As soon as we twigged that, maybe tsunami were important or could move things or do things. Then we visited some other sites, and tsunami was the easiest explanation for what we were seeing. And it was it just got bigger and bigger this tsunami event. And then we twigged that there was more than one, which was disturbing. And we went chasing dates and looking at more and more coastline. A good excuse to get out and look at coastline around Australia. And everywhere we went, we kept on seeing the evidence, and it just got bigger and bigger and bigger.
+As in, yeah, well, you- yeah, slammed. Yeah, they were rock tight and we couldn't move them, and so we needed a storm wave, but yet if we had storm waves up there, they would have rounded the boulders, and then we started looking at where the boulders came from and realized they'd fallen off a cliff, and it was quite a sheltered location, and so we just couldn't put it down to ordinary processes that we saw along the coast, and I thought ah just a small tsunami about a meter and high meter in height, and about one of them, just one would do. And as soon as we then realized that the coastline, an Australian coastline, nothing really happens in the way of tsunami. As soon as we twigged that, maybe tsunami were important or could move things or do things. Then we visited some other sites, and tsunami was the easiest explanation for what we were seeing. And it was it just got bigger and bigger this tsunami event. And then we twigged that there was more than one, which was disturbing. And we went chasing dates and looking at more and more coastline. A good excuse to get out and look at coastline around Australia. And everywhere we went, we kept on seeing the evidence, and it just got bigger and bigger and bigger.
 
 [00:47:12] Art Bell:  
 Can I ask you a couple of questions about tsunamis that I have recent knowledge of because of stories that have run in the press. Could I ask you about those?
@@ -604,7 +604,7 @@ I hadn't thought about that. I guess the analogy I would take would go to the Cr
 But that's very very good point. But indeed, it would more or less, particularly something really, really big would-I've heard-could extinguish life down to the microbial level if it was big enough. I mean, you know, sort of sterilize everything.
 
 [01:08:25] Ted Bryant:  
-It could, but then we have nothing in the geological record for probably 200 million more years that shows any sign of an object that big that you would require. Certainly, if you went back to the early Earth, billions of years, and then we're talking about well, we haven't even got the rock deposits because the Earth is a unique planet that manages to recycle its crust, and so there's very little that is going back a couple billion years.
+It could, but then we have nothing in the geological record for probably 200 million more years that shows any sign of an object that big that you would require. Certainly, if you went back to the early Earth, billions of years, and then we're talking about well, we haven't even got the rock deposits because the Earth is a unique planet that manages to recycle its crust, and so there's very little that is going back a couple of billion years.
 
 [01:08:57] Art Bell:  
 Okay, well, I'm going to really take you out on a ledge here. Yeah, they told me you might do that. Yeah, I'm good at doing that. So this is really out on a ledge. But there's a man named Zecharia Sitchin, who is, I think, world famous. You might have heard of him, even New South Wales, who talks about this rogue planet that he believes passed by Earth some time ago. He calls it the tenth planet or Planet X or whatever. And interestingly, there was this ABC News story not very long ago that said there may well be something out there, not all that far away by galactic standards, that could pass by Earth, and it could be a burned out sun. It could be as something as large as a planet, large planet or a burned-out sun, they're really not sure. But there was sort of an article about that, and there are people who speculate that a large body or every X number of years could pass by the Earth and have a devastating effect on the Earth. You know, even tilting it on its axis and doing all kinds of you know to have a very large effect. Indeed, not necessarily hitting Earth, but after all, scientists do believe that Mars once had an atmosphere. You know, that got stripped away by some sort of event like that.
@@ -1023,10 +1023,10 @@ That's okay. I mean, I get wild questions from students, and I get wild question
 How often do you teach?
 
 [02:02:28] Ted Bryant:  
-I've just finished my teaching. We go through about sixteen weeks twice a year, and we're fairly intense. We don't do a lot of volume teaching, but we take a course, and we're responsible for the lecturing and the practicals and the organization of it, and so it allows me to put a fairly good effort into the class, and I quite enjoy teaching. And yeah, this year's class wasn't the best. It sort of was one that brought you down to mediocrity, no matter how much you tried enthuse them, that I like teaching.
+I've just finished my teaching. We go through about sixteen weeks twice a year, and we're fairly intense. We don't do a lot of volume teaching, but we take a course, and we're responsible for the lecturing and the practicals and the organization of it, and so it allows me to put a fairly good effort into the class, and I quite enjoy teaching. And yeah, this year's class wasn't the best. It sort of was one that brought you down to mediocrity, no matter how much you tried to enthuse them. But I like teaching.
 
 [02:03:03] Art Bell:  
-Really, you would think, in the way that you are able and have discussed things on tonight's program, that you would absolutely catch their interest, and I don't see how they could not, you know, listen every word you say.
+Really, you would think, in the way that you are able and have discussed things on tonight's program, that you would absolutely catch their interest, and I don't see how they could not, you know, listen to every word you say.
 
 [02:03:19] Ted Bryant:  
 You're being complimentary, thank you. Students here are very parochial. I've actually had more international students. About ten percent of my class this year was international study abroad students, mainly from the United States. They're pretty loyal because they're the bright students and they're here to learn. But a lot of our local students are parochial. They're interested in their part-time job and they've got other interests, and so they weigh up a lecture against a commitment for some extra cash on the job, and they take the job.
@@ -1173,7 +1173,7 @@ Well, that has meaning.
 I mean, I can see the water from my window.
 
 [02:15:11] Art Bell:  
-That has meaning too. But I mean, if you have, I see why you ask the question. If you have shells, you know there in your set. Well, first of all, if you have sand, I mean, right there, you know that something brought the sand there, and then secondary to that, if there are shells in it, that would mean that there was marine life there too, which would mean there was water there once before.
+That has meaning too. But I mean, if you have, I see why you ask the question. If you have shells, you know, they're in your sand. Well, first of all, if you have sand, I mean, right there, you know that something brought the sand there, and then secondary to that, if there are shells in it, that would mean that there was marine life there too, which would mean there was water there once before.
 
 [02:15:33] Caller 7:  
 Yes, yes, I think. Or it got swept up by the last tsunami. This is wonderful.
@@ -1326,7 +1326,7 @@ On a set up enormous earthquake, and we talk about things on the Richter scale, 
 All right, you might like to know, Ted, that on my website right now we've got links to not one but three of your books, actually. I guess that they're over on `amazon.com`. So people have enjoyed listening tonight. Might want to look into the following books: Climate Process and Change. That's one book. Another is Natural Hazards, and the third book is Tsunami: The Underrated Hazard. So actually, Ted, we've got links on my website to all of your books. And thank you.
 
 [02:32:36] Ted Bryant:  
-But you'll probably find the first one is now totally out of print. Natural Hazards, but `amazon.com` also sells secondhand books, so there might be some secondhand copies of it. Yeah,
+But you'll probably find the first one is now totally out of print. Natural Hazards, but `amazon.com` also sells secondhand books, so there might be some secondhand copies of those. Yeah,
 
 [02:32:46] Art Bell:  
 They're pretty good. They give you a good discount too.
@@ -1389,4 +1389,4 @@ Good night.
 Good night. Pleasure talking to you.
 
 [02:36:09] Art Bell:  
-Or actually, good evening for you there, seventeen time zones away. That's Ted Bryant, New South Wales. Tomorrow night, Bob Lazar. But for tonight, I'm Art Bell from the High Desert. Good night.
+Or actually, good evening for you there, seventeen time zones away. That's Ted Bryant in New South Wales. Tomorrow night, Bob Lazar. But for tonight, I'm Art Bell from the High Desert. Good night.
