@@ -1477,7 +1477,7 @@ How is Comet doing? And the other kitty cats?
 They're all just fine.
 
 [01:38:12] Caller 22 (Norm):  
-Happy New Year to you, Ramona, and the kitty cat. I have a prediction,
+Happy New Year to you, Ramona, and the kitty cats. I have a prediction.
 
 [01:38:16] Art Bell:  
 And it will be number thirty.
@@ -2158,13 +2158,13 @@ Well, I think that if the industry, well, yeah, the industry, right?
 Yeah.
 
 [02:17:09] Caller 31:  
-If it moves away from sex and violence, it will. But I mean, as far as commercial MTV and this is not concerned. It's going to stay where it is, but I think there's going to be uprising in the underground music of America.
+If it moves away from sex and violence, it will. But I mean, as far as commercial MTV and this is not concerned. It's going to stay where it is, but I think there's going to be an uprising in the underground music of America.
 
 [02:17:21] Art Bell:  
 Is it possible that music could become music again?
 
 [02:17:26] Caller 31:  
-Good question. Yeah, absolutely. From musicians' point of view, yes.
+Good question. Yeah, absolutely. From a musician's point of view, yes.
 
 [02:17:30] Art Bell:  
 Now I'm certain this reflects my age, but I cannot listen to the music today.
@@ -2173,7 +2173,7 @@ Now I'm certain this reflects my age, but I cannot listen to the music today.
 Well, I can't either.
 
 [02:17:37] Art Bell:  
-I just I can't.
+I just- I can't.
 
 [02:17:38] Caller 31:  
 I dig some Cream, you know. I dig some Dead, some Phish, which is a little off the wall, but it's still the music.
@@ -2203,7 +2203,7 @@ Something, yeah, anything. All right, very good, sir.
 That's prediction, and
 
 [02:18:39] Art Bell:  
-Yeah, it's a good one. It's a good one. Thank you. Essentially, his music and the way I will record it, is music to become music again, a revolution in music. That is a very cheerful thought, but I don't think it's going to happen. I think more than likely, my attitude about music today is because of my age. And the only reason I say that is because that is absolutely historically true. I was 13, and I was recording songs and going nuts over rock. My dad was sad, sad about something that he called. He said it was not music, and that's exactly what I'm saying. So it's probably my age. However, it doesn't change what I feel is a reality. Now, the reality is that you could sing to songs, you could enjoy the beat, you could there was a melody, you could actually understand the words. That was to me music. Even in my dad's day, bless his now gone soul, music, and I can listen to a lot of that. But what's happening today is, I don't know what it is. It's like the French. East of the Rockies, you're on the air. Hi. Hello.
+Yeah, it's a good one. It's a good one. Thank you. Essentially, his music and the way I will record it, is music to become music again, a revolution in music. That is a very cheerful thought, but I don't think it's going to happen. I think more than likely, my attitude about music today is because of my age. And the only reason I say that is because that is absolutely historically true. When I was 13, and I was recording songs and going nuts over rock, my dad was sad. Sad about something that he called. He said it was not music, and that's exactly what I'm saying. So it's probably my age. However, it doesn't change what I feel is a reality. Now, the reality is that you could sing to songs, you could enjoy the beat, you could- there was a melody, you could actually understand the words. That was to me music. Even in my dad's day, bless his now gone soul, music, and I can listen to a lot of that. But what's happening today is, I don't know what it is. It's like the French. East of the Rockies, you're on the air. Hi. Hello.
 
 [02:20:13] Caller 32:  
 Okay, I called with a comment. Comment, you had a gentleman a while ago call about that we would absorb the first strikes.
