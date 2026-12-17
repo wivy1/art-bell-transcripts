@@ -809,7 +809,7 @@ I want to ask you a question.
 Yeah.
 
 [00:35:59] Caller 12 (Dee):  
-You have you and then this is getting way off the subject, but have you ever been so in love with someone that you knew precisely what they were thinking, even when you know when you all were not together and you kind of almost like remote remoted each other?
+You- have you- and then this is getting way off the subject, but have you ever been so in love with someone that you knew precisely what they were thinking, even when, you know, when you all were not together and you kind of almost like remote- remoted each other?
 
 [00:36:16] Art Bell:  
 Of course.
@@ -830,13 +830,13 @@ What are you in? Are you in that condition?
 I'm afraid not now.
 
 [00:36:22] Art Bell:  
-Not now.
+Not now?
 
 [00:36:23] Caller 12 (Dee):  
-Uh huh. Presently, I am in the desert. It feels like Lent all year.
+Uh-uh. Presently, I am in the desert. It feels like Lent all year.
 
 [00:36:27] Art Bell:  
-Well, then why did you? I'm curious. Why did you ask that question?
+Well, then why did you- I'm curious, why did you ask that question?
 
 [00:36:31] Caller 12 (Dee):  
 Well, because I wanted to say that in 1973 I was blessed with such an affair. I was about 17, 18 years old, and I never met the person face to face.
@@ -854,7 +854,7 @@ Well, in what manner did you communicate?
 It was by phone, and it was by letter. It was lovely, and it was a and.
 
 [00:36:58] Art Bell:  
-What presented the what prevented rather the physical.
+What presented the- what prevented, rather, the physical-
 
 [00:37:02] Caller 12 (Dee):  
 I was like a I think it's like a junior or a sophomore in high school, and I was attending a residential school, and they would certainly not allow us to see each other.
@@ -863,10 +863,10 @@ I was like a I think it's like a junior or a sophomore in high school, and I was
 I see. Well, that's an ultra safe relationship.
 
 [00:37:19] Caller 12 (Dee):  
-It was very safe, and it was the most wonderful thing that ever happened to me. I want to say in case he's listening, because I have not. I don't know what ever become of him, and I have looked in the internet and every place I can think of, and I just wanted to say, in case he is listening, he put my feet on the path to heaven, and I didn't stay on quite the same path, but he put me on a path which ultimately led me to the shortest cut to what you and I would call paradise.
+It was very safe, and it was the most wonderful thing that ever happened to me. I want to say in case he's listening, because I have not- I don't know what's ever become of him, and I have looked in the internet and every place I can think of, and I just wanted to say, in case he is listening, he put my feet on the path to heaven, and I didn't stay on quite the same path, but he put me on a path which ultimately led me to the shortest cut to what you and I would call paradise.
 
 [00:37:49] Art Bell:  
-Well, that's awfully close to a personal message, which we're not supposed to allow. But since it's an unknown recipient, sent basically by an unknown sender, wonder what he would do, you know, if he got the message. Would he suddenly send a letter, make a phone call, resume the relationship that never touched? West of the Rockies, you're on the air now. Hello.
+Well, that's awfully close to a personal message, which we're not supposed to allow. But since it's an unknown recipient, sent basically by an unknown sender, I wonder what he would do, you know, if he got the message. Would he suddenly send a letter? Make a phone call? Resume the relationship that never touched? West of the Rockies, you're on the air now. Hello.
 
 [00:38:15] Caller 13 (Rob):  
 Hi, Art.
