@@ -392,7 +392,7 @@ Comes now, John Cogan, who I just told you a little bit about. John, welcome to 
 Ah, thank you, Art.
 
 [00:48:14] Art Bell:  
-I asked you just prior to coming on whether you'd heard the first hour and this WWF report on the state of the world and the fact that by 2050. And by the way, folks, that entire report is can be read on my web page under the links portion. You can read the whole thing in detail. I didn't have enough time to get to all of it, but I got to a lot of the major facts. They're saying we need two new planets by 2050. They are, of course, saying they're sort of being facetious because I know we're not going to get them, but the facts are pretty stark and worrisome. What do you think, John?
+I asked you just prior to coming on whether you'd heard the first hour and this WWF report on the state of the world and the fact that by 2050. And by the way, folks, that entire report is can be read on my web page under the links portion. You can read the whole thing in detail. I didn't have enough time to get to all of it, but I got to a lot of the major facts. They're saying we need two new planets by 2050. They are, of course, saying they're sort of being facetious because they know we're not going to get them, but the facts are pretty stark and worrisome. What do you think, John?
 
 [00:48:52] John Cogan:  
 Yeah, I don't. I agree. There's a lot to worry about, and that's only half of it. Art, in regards to my book, the New Order of Man's History, one of the things about the asteroid impact was that it caused the end of the ice age, and the ice actually had reached glacial maximum about 18,000 years ago. The asteroid hit 10,500 years ago, but the ice had held pretty even during that time. Then the asteroid hit, caused the melt, and all the ice was gone in 4,000 years. Now it took 120,000 years for the ice to come down.
@@ -713,7 +713,7 @@ What four civilizations do you refer?
 The Indus in India, the Tiger Tigris-Euphrates. Called the first one is called Sumer, and then Egypt, and then a little bit later Central America. These four all developed at just about the same time, 5,000 years ago, and they're all very similar, but they weren't connected. In other words, it turned out in 1492 when Europeans saw Montezuma and his country that Lord, this is just like we've heard Egypt was and Sumer and so on.
 
 [01:16:47] Art Bell:  
-John, out of curiosity, could this be why the biblical conservative folk out there, the fundamentalists, are saying that man really has only been here 6,000 years ago and are able to cite some degree some scientific evidence on their side? Maybe what they're citing is evidence of the Grand Slam 10,500 years ago, because you made mention a sort of a jump in man's ability at about what 5,000 years ago, something like that.
+John, out of curiosity, could this be why the biblical conservative folk out there, the fundamentalists, are saying that man really has only been here 6,000 years ago and are able to cite some degree some scientific evidence on their side? Maybe what they're citing is evidence of the Grand Slam 10,500 years ago, because you made mention of a sort of a jump in man's ability at about what 5,000 years ago, something like that.
 
 [01:17:20] John Cogan:  
 That's right.
@@ -979,7 +979,7 @@ There seems to be irrefutable evidence. Is it to the point that it's just about 
 That's what I'd say, Art. I don't see how anyone can come to a conclusion other than that an asteroid hit 10,500 years ago.
 
 [01:37:20] Art Bell:  
-What if you if you were to present the ice core evidence to a geologist today, a mainstream geologists from one of the universities, for example, that you named, what how would they explain away the evidence in the ice core that you talked about?
+What if you if you were to present the ice core evidence to a geologist today, a mainstream geologist from one of the universities, for example, that you named, what how would they explain away the evidence in the ice core that you talked about?
 
 [01:37:39] John Cogan:  
 They try to take each item one by one.
