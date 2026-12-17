@@ -737,7 +737,7 @@ In your wildest dreams, indeed. We're about to talk to a monster hunter. How's t
 
 Peter von Puttkamer has been producing international award-winning films in the U.S. and Canada over the last twenty years. His documentaries have aired on Discovery Channel, TLC, Canada, U.S. and Europe, Global TV, CBC, CTV, SBS, everywhere it seems. These programs have won more than fifty international awards. Von Puttkamer has also directed short dramas and worked as a director of photography and editor on PBS documentaries. Programs have dealt with a variety of issues: anthropology, environment, socio-political themes of various sorts, medical breakthroughs, and films produced for and about Native Americans.
 
-His interest in the mythology and cultures of Native peoples led to a lifelong fascination with unknown mysteries, monsters, legendary animals, and of course, the supernatural. His 1992 film, The Spirit of the Mask, provided an unprecedented look at the fantastic world of Northwest Coast Native masks and spiritual messages they contain for our world. Hosted by bestselling author. Wade Davis, The Serpent and the Rainbow. The film featured rarely seen Native ceremonies. Sasquatch Odyssey came about through his interest in the wild man myths of the world. We know all about those, don't we? Discussions with producer Julie Lee about the life of René Dahinden and his 45 years search for Bigfoot.
+His interest in the mythology and cultures of Native peoples led to a lifelong fascination with unknown mysteries, monsters, legendary animals, and of course, the supernatural. His 1992 film, The Spirit of the Mask, provided an unprecedented look at the fantastic world of Northwest Coast Native masks and spiritual messages they contain for our world. Hosted by bestselling author Wade Davis, The Serpent and the Rainbow. The film featured rarely seen Native ceremonies. Sasquatch Odyssey came about through his interest in the wild man myths of the world. We know all about those, don't we? Discussions with producer Julie Lee about the life of René Dahinden and his 45 years search for Bigfoot.
 
 His most recent film, Monster Hunters, won the Platinum Award from the 35th annual Worldfest Houston Festival in two categories: Best TV Documentary Series and Best TV Documentary Special. He is a monster hunter, and we've got eyewitness taped reports for you tonight. You're just not going to believe it. Stay right
 
@@ -745,7 +745,7 @@ His most recent film, Monster Hunters, won the Platinum Award from the 35th annu
 Well, all right. Here is Peter von Puttkamer, and I hope I'm doing that fairly well.
 
 [01:08:00] Peter von Puttkamer:  
-Good evening. That's great to be on the show, Art.
+Good evening. It's great to be on the show, Art.
 
 [01:08:02] Art Bell:  
 Good evening, Peter. Where are you?
@@ -2602,7 +2602,7 @@ All right. Right now to reserve your copy of the April issue of the one and only
 East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [03:29:28] Art Bell:  
-It certainly is. Good morning, everybody. My guest is Peter von Puttkamer and in a moment we've got, I guess a colleague of hers, his rather, Jason Walton, who is a caddie researcher. We'll find out what that is in just a moment. Stay right where you are.
+It certainly is. Good morning, everybody. My guest is Peter von Puttkamer and in a moment we've got, I guess a colleague of hers, his rather, Jason Walton, who is a Caddy researcher. We'll find out what that is in just a moment. Stay right where you are.
 
 I'm going to send this again, just make sure. I want to get it up on the website right away for all of you. This is an amazing, amazing picture. So let's see. Let me send it to a different address. Okay, got to do this sometimes on the fly, on the sly, on the fly and sly. So there it goes to yet another address. All right, this amazing photograph, which I have just sent off to Keith to get up on the web, and this is, oh my God, what?
 
