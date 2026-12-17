@@ -765,7 +765,7 @@ Warnings is not a good word.
 [01:15:14] Art Bell:  
 Not a good word. All right, these are indications.
 
-[01:15:17] Unknown Speaker 2:  
+[01:15:17] Art Bell:  
 Indications
 
 [01:15:17] Albert Taylor:  
@@ -1347,7 +1347,7 @@ The Monroe Institute is, as I say, they have done about the most extensive resea
 [02:19:37] Caller 4 (Brent):  
 Was a good book.
 
-[02:19:39] Unknown Speaker 3:  
+[02:19:39] Caller 4 (Brent):  
 Okay,
 
 [02:19:40] Caller 4 (Brent):  
@@ -1596,7 +1596,7 @@ All right.
 [02:44:19] Albert Taylor:  
 And I ask this in all my lectures that I do up and down the coast and in various places in the country. One of those is that if you fly in your dreams, whether you think you're really having a flying dream or not, that is a clue that you may be having an OBE or close to one. Another one, the one of the callers mentioned vibration.
 
-[02:44:38] Unknown Speaker 4:  
+[02:44:38] Unknown Speaker 2:  
 Yep.
 
 [02:44:38] Albert Taylor:  
@@ -1851,13 +1851,13 @@ Do you know how important that is? What you just said. I swear, I it's like magi
 [03:09:49] Caller 8:  
 Just, you know, just all of a sudden, I said, "Calm down, just calm down."
 
-[03:09:53] Unknown Speaker 5:  
+[03:09:53] Unknown Speaker 3:  
 Right.
 
 [03:09:54] Caller 8:  
 And in remembering it, in all my faculties about me, just remembered it, and I just went straight forward and came out the other side. It was the most exciting thing that I've experienced. I was so excited with all the possibilities. I was like, "I'm here. I'm here." Oh my God! I looked at my hands and they and I saw myself, and I was I woke myself up.
 
-[03:10:14] Unknown Speaker 6:  
+[03:10:14] Albert Taylor:  
 Wonder.
 
 [03:10:14] Albert Taylor:  
@@ -1866,7 +1866,7 @@ And I've done that. I've done that. I've done that. Too much enthusiasm, too muc
 [03:10:21] Caller 8:  
 It sure does. It sure does. And now this, like I said, this was about six months ago that I actually was to the point where I can control it, that I really could just calm myself down and go through. And one interesting thing, I've not had the paralysis since, and I don't know if that's that I just now maybe I just go through. And sometimes when I go to sleep, I try to concentrate and I actually feel myself going there, and I get really excited. And I go, "Calm down, calm down."
 
-[03:10:50] Unknown Speaker 6:  
+[03:10:50] Unknown Speaker 4:  
 Right?
 
 [03:10:50] Caller 8:  
@@ -1905,7 +1905,7 @@ I'm a cat person. I can relate. Do you have a question, ma'am?
 [03:11:32] Caller 8:  
 Ah, yes. Actually, one more comment is that the best time seems to be during light sleep for me. When I wake up in the morning and I can doze off for just a few minutes, and it happens then or for a quick nap in the afternoon. Yes. Sometimes go in, lay down for a quick nap. I go right there, fly around for a while, come back. It's amazing. Right. And one thing I wanted to ask, a couple quick questions is I can do what I call being in both worlds, and is that unusual? I'll be flying, and which is my favorite thing to do. It's just the most amazing thing, and I'll hear the trash truck out front,
 
-[03:12:08] Unknown Speaker 6:  
+[03:12:08] Unknown Speaker 4:  
 Right?
 
 [03:12:08] Caller 8:  
@@ -2181,7 +2181,7 @@ But I could control it like an out of body experience.
 [03:36:39] Caller 11 (Christy):  
 And then they started turning into like nightmares. And then I would try to come out of it to wake up, and I would have to say, I found you know I thought if I said you know I want to wake up, that I could you know come out of it, and I couldn't say it. And then finally, if I did say it, I would think that I woke up. You know, I would you know sit up in bed, but the dream you know the nightmare would continue, and I'd have to do this five or six times before I would actually wake up.
 
-[03:37:13] Unknown Speaker 7:  
+[03:37:13] Unknown Speaker 5:  
 Huh.
 
 [03:37:13] Albert Taylor:  
@@ -2445,7 +2445,7 @@ All right, we're almost out of time, Al. But maybe one more wild card line. You'
 [03:49:06] Caller 16 (Richard):  
 Hello, Art. Richard in Kelso. I was hoping Mr. Taylor could explain what happened to me. I was having a vivid dream one night a couple years ago. I was dreaming I was at my old house where I grew up, ten miles away. I woke up. I was wide awake, and yet I was paralyzed. I couldn't move. I tried to yell into my wife. She couldn't. I mean, I couldn't get anything out. So I blinked my eyes, and suddenly I was back at my old house, ten miles away. I was still conscious that I was paralyzed, and I blinked my eyes, and I was back in my bedroom. I still couldn't move. I blinked my eyes again. I was back at the old house, ten miles away.
 
-[03:49:48] Unknown Speaker 8:  
+[03:49:48] Unknown Speaker 6:  
 Wow!
 
 [03:49:49] Caller 16 (Richard):  
