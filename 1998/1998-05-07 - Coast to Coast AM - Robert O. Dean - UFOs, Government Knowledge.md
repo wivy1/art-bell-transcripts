@@ -1690,7 +1690,7 @@ I know it, and so my question is to ask you to speculate. What message do you th
 [01:51:53] Robert O. Dean:  
 Well, to me, if I were a student being taught by a teacher, I would say the message was damned clear. Knock it off! Don't screw around with nuclear things.
 
-[01:52:04] Art Bell:  
+[01:52:04] Art Bell (recording):  
 Call the wildcard lines area 702-727-1295.
 
 [01:52:10] Robert O. Dean:  
