@@ -118,7 +118,7 @@ It is.
 Pretty big stuff. So, how to? What do you have to do to get this rolling?
 
 [00:18:08] Willie Nelson:  
-Well, talk about it. You know, I'm doing. You know, I'm listening to you on XM Radio now, and a friend of mine, Bill Mack, has a show on XM Radio on channel I think it's 171, and every Wednesday I've been having an hour show where I talk to truckers who call in, and we've been talking about biodiesel, and I've been getting their opinions and telling where they can find it. So far, I have had no complaints. Every trucker who's used it said he gets better gas mileage, it burns cleaner, and it's the future, and it's going to. A little talking about it. The demand will have to get there before we get the supply.
+Well, talk about it. You know, I'm doing. You know, I'm listening to you on XM Radio now, and a friend of mine, Bill Mack, has a show on XM Radio on channel I think it's 171, and every Wednesday I've been having an hour show where I talk to truckers who call in, and we've been talking about biodiesel, and I've been getting their opinions and telling where they can find it. So far, I have had no complaints. Every trucker who's used it said he gets better gas mileage, it burns cleaner, and it's the future, and it's going to take a little talking about it. The demand will have to get there before we get the supply.
 
 [00:18:47] Art Bell:  
 Well, I've got about a gazillion truckers listening to this program right now. So the bottom line for these truckers is, if they go by one of these locations or go to `biodiesel.org` and find out where they are, they can give it a try. And that's how we can make this happen, huh?
@@ -163,7 +163,7 @@ In the meantime, buddy, take care in the night.
 Ah, you do the same. We'll be listening.
 
 [00:21:12] Art Bell:  
-All right, see you later. Willie Nelson, folks, and biodiesel. He's using it, and you can too. And I'm going to give it a try. I'll find one of these sites, fill up, and French fry my way down the road. As I said, it's self-perpetuating. Everybody's going to get hungry behind you. Something pretty cool stuff from the high desert in the middle of the night. Open lines directly ahead.
+All right, see you later. Willie Nelson, folks, and biodiesel. He's using it, and you can too. And I'm going to give it a try. I'll find one of these sites, fill up, and French fry my way down the road. As I said, it's self-perpetuating. Everybody's going to get hungry behind you or something. Pretty cool stuff from the high desert in the middle of the night. Open lines directly ahead.
 
 [00:22:45] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
@@ -688,7 +688,7 @@ Near death experience.
 That's right. How's how truly similar are they?
 
 [00:51:34] Peter Novak:  
-Well, they seem to be to follow a basic pattern. They start off with a dark phase, and then they end up with a light phase, and statistically they've shown that majority of people actually report the dark phase more than the light phase. However, the people that -
+Well, they seem to be to follow a basic pattern. They start off with a dark phase, and then they end up with a light phase, and statistically they've shown that the majority of people actually report the dark phase more than the light phase. However, the people that -
 
 [00:52:00] Art Bell:  
 What do you mean by dark? Did you say dark face or-
@@ -922,10 +922,10 @@ There are some very, very good reports of verified past life memories. Yes, but 
 Well, do you have any examples of people who have described prior lives, and then the proof has been obtained that they were right, or in some cases wrong, or I mean, how does that work out?
 
 [01:16:22] Peter Novak:  
-Well, actually, you'd want to look at the basically the life work of Ian Stevenson. He's professor at the University of Virginia, and he has devoted his entire life to researching memories of past lives. It's not past life regression; it's spontaneous memories of past lives. And you know, he's written many books and articles, and he's basically devoted his entire professional life to researching this. And he's come up with you know an entire mountain of data suggestive that these past life memories have been validated. He goes and he looks at the memories, he writes them down, and he verifies you know different details within the recorded memories. So you know, there's a lot of data like that out there. It's very impressive.
+Well, actually, you'd want to look at the basically the life work of Ian Stevenson. He's a professor at the University of Virginia, and he has devoted his entire life to researching memories of past lives. It's not past life regression; it's spontaneous memories of past lives. And you know, he's written many books and articles, and he's basically devoted his entire professional life to researching this. And he's come up with you know an entire mountain of data suggestive that these past life memories have been validated. He goes and he looks at the memories, he writes them down, and he verifies you know different details within the recorded memories. So you know, there's a lot of data like that out there. It's very impressive.
 
 [01:17:18] Art Bell:  
-Can you cite any specific examples? You know, the hard proof kind of stuff of what people have said and then has been verified later. Are there any good examples of that?
+Can you cite any specific examples? You know, the hard proof kind of stuff of what people have said and then it has been verified later. Are there any good examples of that?
 
 [01:17:30] Peter Novak:  
 Well, there was one. There was one example within Stevenson's work where there was a young boy that claimed to have been the husband of a wife of a family in India when he was like six years old. He started making these claims, and they took him to the other town, and he identified, you know, a whole host of people that he had never seen before, and he identified them by name and by profession, and identified where they lived within the town. It was a very detailed recollection.
@@ -934,7 +934,7 @@ Well, there was one. There was one example within Stevenson's work where there w
 That's pretty impressive, all right. Especially coming from a child, very impressive. Okay, let's say that reincarnation is real and that we do live many lives. Have you come to the conclusion, Peter, that we do live many lives? Is that your personal belief?
 
 [01:18:34] Peter Novak:  
-I believe that at least some of us live many lives. I don't know that we all do. Maybe we all do. I don't know everybody. All I know is that the data I have seen has convinced me that it is a phenomenon that has occurred repeatedly, you know, among members of the human race. What is interesting to me is that in a lot of past life regression reports, it seems that reincarnation is pointless. They seem to go through life after life after life, and they never seem to actually get anywhere. They never seem to learn lessons. They seem to every life they're making the same mistake over and over and over.
+I believe that at least some of us live many lives. I don't know that we all do. Maybe we all do. I don't know everybody. All I know is that the data I have seen has convinced me that it is a phenomenon that has occurred repeatedly, you know, among members of the human race. What is interesting to me is that in a lot of past life regression reports, it seems that reincarnation is pointless. They seem to go through life after life after life, and they never seem to actually get anywhere. They never seem to learn lessons. They seem to every life they're making the same mistake over and over and over again.
 
 [01:19:23] Art Bell:  
 That was going to be exactly my point, Peter. If you have no active recollection of a past life, then what good does living many of them do you? If you cannot carry the experience from one to the next, to the next,
@@ -1024,7 +1024,7 @@ Just read it. Just finished a third one.
 A third one?
 
 [01:30:17] Peter Novak:  
-Yeah, I just got in the mail yesterday, so it should be hitting the shelves probably in October or November.
+Yeah, I just got it in the mail yesterday, so it should be hitting the shelves probably in October or November.
 
 [01:30:23] Art Bell:  
 And the name of it?
@@ -1090,7 +1090,7 @@ You have to be nonphysical. It's only your non physical elements that can go thr
 I see. Okay, that makes sense.
 
 [01:32:43] Peter Novak:  
-Okay, so you have your two non physical elements going through the upper passageway, then you find you come to a second fork in the road, and unlike the first fork in the road, both passageways are open, but like the first fork in the road, one passageway is something special about it, right? The upper passageway has a much higher ceiling. It's called I forget where it's called, but anyway, it's a real high ceiling, and it really encourages it visually encourages you to take the upper passageway. But there is a fork in the road, and I believe that actually it's okay. So there are two forks in this passageway. I think the first fork in the road represents the first death when the mental half of the person divides apart from the physical half.
+Okay, so you have your two non physical elements going through the upper passageway, and then you find you come to a second fork in the road, and unlike the first fork in the road, both passageways are open, but like the first fork in the road, one passageway is something special about it, right? The upper passageway has a much higher ceiling. It's called I forget where it's called, but anyway, it's a real high ceiling, and it really encourages it visually encourages you to take the upper passageway. But there is a fork in the road, and I believe that actually it's okay. So there are two forks in this passageway. I think the first fork in the road represents the first death when the mental half of the person divides apart from the physical half.
 
 [01:33:41] Art Bell:  
 Yes.
@@ -1150,7 +1150,7 @@ A lot of- Yeah, that is the fundamental element of the Christian belief, and we 
 All right, you said proof. That's a very strong word. What has been uncovered?
 
 [01:38:53] Peter Novak:  
-Well, the Nag Hammadi scriptures that were found in Egypt in 1945 have documented that they did in fact believe at least certain segments or certain sects of Christianity believed in reincarnation from their very earliest years. Now poses a very interesting problem because how could they have believed in reincarnation and also have believed in resurrection at the same time?
+Well, the Nag Hammadi scriptures that were found in Egypt in 1945 have documented that they did in fact believe at least certain segments or certain sects of Christianity believed in reincarnation from their very earliest years. Now, it poses a very interesting problem because how could they have believed in reincarnation and also have believed in resurrection at the same time?
 
 [01:39:22] Art Bell:  
 I don't know.
@@ -1180,7 +1180,7 @@ Right. Absolutely, absolutely.
 It essentially is that. If there's no carrying forth of the memories and the experiences, the life experiences from one life to another, then you might as well say you're dead.
 
 [01:40:22] Peter Novak:  
-Exactly right. And that's exactly right. And you have touched upon the central problem with religion, a center problem with Christianity, a center problem with the Eastern religions that believe in reincarnation. I think the answer to that, you know, we're going deeper and deeper into religion here.
+Exactly right. And that's exactly right. And you have touched upon the central problem with religion, the central problem with Christianity, the central problem with the Eastern religions that believe in reincarnation. I think the answer to that, you know, we're going deeper and deeper into religion here.
 
 [01:40:44] Art Bell:  
 Yeah, that's fine. Is this split in the soul, right?
@@ -1432,7 +1432,7 @@ Yeah. The other half of the coin is the poltergeist. I think that the haunting g
 Huh. I suppose that's true. Huh. But there must be then also. Well, I guess I shouldn't say must. Are there a group then that go where it to a traditional? Do they get to a traditional heaven or something in between, or where do the rest of these souls that don't become poltergeists or ghosts go?
 
 [02:04:36] Peter Novak:  
-Well, see, the question is, if you see this ghost, right?
+Well, see, the question is, the question is, if you see this ghost, right?
 
 [02:04:41] Art Bell:  
 Yes.
@@ -1933,7 +1933,7 @@ No, I don't.
 No, huh?
 
 [02:36:10] Peter Novak:  
-I'm no holy man. No, I'm just a researcher, and other than that, I'm screwed up as the rest of us.
+I'm no holy man. No, I'm just a researcher, and other than that, I'm as screwed up as the rest of us.
 
 [02:36:18] Art Bell:  
 Ha! All right, first time caller line. Hold on, Ed. I had to excise that out. We don't allow last names, so that made me push the button. Let's start again. Your first name is?
