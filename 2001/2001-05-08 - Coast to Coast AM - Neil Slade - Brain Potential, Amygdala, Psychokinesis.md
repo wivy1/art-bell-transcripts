@@ -839,28 +839,28 @@ Right.
 It's the same force that he uses to make that newspaper reach the flashpoint. And that power and force is in your human brain. And that's why I brought this video for people to see. Here's a person who has learned to focus his brain, mind, energy on healing.
 
 [01:16:21] Art Bell:  
-Well, I you're preaching to the choir to me. I know you're right. I know the brain is very powerful, but for the skeptics out there,
+Well, I... You're preaching to the choir to me. I know you're right. I know the brain is very powerful, but for the skeptics out there,
 
 [01:16:33] Neil Slade:  
 Yeah.
 
 [01:16:34] Art Bell:  
-How carefully was this fellow investigated? I mean, you must admit that what he, what we see on this video, is to us magic. It's magic to us. What you know, our little brains explain something like this as ah, it's a magic trick. It's baloney. It can't be true because we don't perceive that it can be true. I mean, it just is unacceptable to our brains that something like this that we can see here could occur. So we explain it as magic, or we say what a bunch of bunk, or something. I don't know. We you know it's inexplicable. So we try and explain it. We fit it into a category, and either it's magic or it's bunk.
+How carefully was this fellow investigated? I mean, you must admit that what he... what we see on this video is, to us, magic. It's magic to us. What... You know, our little brains explain something like this as, “Ah, it's a magic trick.” It's baloney. It can't be true because we don't perceive that it can be true. I mean, it just is unacceptable to our brains that something like this that we can see here could occur. So we explain it as magic, or we say, “What a bunch of bunk,” or something. I don't know. We... You know, it's inexplicable, so we try and explain it. We fit it into a category, and either it's magic or it's bunk.
 
 [01:17:15] Neil Slade:  
 Yeah,
 
 [01:17:16] Art Bell:  
-That's what people. Some people are going to do now.
+That's what people... some people are going to do now.
 
 [01:17:20] Neil Slade:  
-Sure, and I, you know, I've even gotten a couple emails already to that effect. Yep. And what you have to say to those kind of people is, well, number one, I implicitly trust the filmmakers, and we're talking about Lawrence and Lorne Blair, who are essentially documentary filmmakers, highly respected, have had their work on PBS. They are not out to fool or trick anyone, or to there's no motive for them to presenting a fraudulent bit of information. That's number one.
+Sure, and I, you know, I've even gotten a couple emails already to that effect. Yep. And what you have to say to those kind of people is, well, number one, I implicitly trust the filmmakers. And we're talking about Lawrence and Lorne Blair, who are essentially documentary filmmakers, highly respected, have had their work on PBS. They are not out to fool or trick anyone, or to... there's no motive for them to presenting a fraudulent bit of information. That's number one.
 
 [01:17:55] Art Bell:  
 Yeah, I wouldn't suggest that.
 
 [01:17:57] Neil Slade:  
-The other thing people might say is, well, yeah, but this guy pulled the wool over their eyes. Well,
+The other thing people might say is, “Well, yeah, but this guy pulled the wool over their eyes.” Well,
 
 [01:18:03] Art Bell:  
 Right,
