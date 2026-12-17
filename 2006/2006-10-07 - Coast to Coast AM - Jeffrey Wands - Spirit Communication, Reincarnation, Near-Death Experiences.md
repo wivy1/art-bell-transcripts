@@ -32,7 +32,7 @@ Well, all right, it's going to be a fascinating show coming up. Somebody who wro
 Life really is quite a ride, isn't it? An absolute ride. Good morning, good afternoon, good evening, whatever it is, wherever you are, and we cover most of the time zones and most of the situations that might be involved. So I always try and include all the greetings. At any rate, we have an awful lot of lines to answer. A lot of people want to say something or another. So that coming up, open lines, as it were, in a moment. Diana in Jamestown, California says, " Hey, Art, wanted to wish you and your beloved huge congratulations to both! I couldn't help but think about the cycle of life, given the loss of your dearest Ramona and the deeper meaning of you now being an expectant father. With every death, there is a life." Yeah, the cycle of life is really, really something to contemplate, isn't it? Let's do as we said we would do and go to the lines. Wildcard line, you are on the air. Hello.
 
 [00:22:06] Caller 1:  
-Hi, Art. I just wanted to call and congratulate you. And this is a blessing from God. Hi, you have helped so many people, and you've touched so many lives. And you know the way this all happened. There's no coincidences in life, and this was meant to happen. And
+Hi, Art. I just wanted to call and congratulate you. And this is a blessing from God. Hi, you have helped so many people, and you've touched so many lives. And you know the way this all happened. There's no coincidences in life, and this was meant to happen. And -
 
 [00:22:25] Art Bell:  
 Well, I agree. It was meant to happen,
@@ -62,7 +62,7 @@ I would just want to congratulate you on your expected baby.
 That's kind. Thank you.
 
 [00:22:58] Caller 2:  
-And I was wondering about an autograph picture from you.
+And I was wondering about an autographed picture from you.
 
 [00:23:03] Art Bell:  
 Well, I'm not sure how the network is handling this now. Obviously, it's a pretty long trip by mail, so I'm not sure how it would happen.
@@ -77,7 +77,7 @@ Who's they?
 The people in the states.
 
 [00:23:25] Art Bell:  
-Yeah. Oh, you can send me email, sure. Art Bell at mindspring dot com. That's A R T B E L L at mindspring M I N D S P R I N G dot com.
+Yeah. Oh, you can send me email, sure. Art Bell at MindSpring dot com. That's A R T B E L L at MindSpring M I N D S P R I N G dot com.
 
 [00:23:36] Caller 2:  
 Yeah, I don't have a computer.
@@ -104,7 +104,7 @@ Yes.
 Good lord!
 
 [00:24:03] Caller 2:  
-I listen to your the show. You know, I find it fascinating.
+I listen to your - the show. You know, I find it fascinating.
 
 [00:24:08] Art Bell:  
 Well, be careful about single source information; it'll warp you.
@@ -119,7 +119,7 @@ All right, buddy. You contact the network, and we'll see what we can work out. A
 Okay.
 
 [00:24:20] Art Bell:  
-All right, yeah. See you later. Little tough since we're on the other side of the world right now. Let's go to the first time caller line and say you're on the air. Hi.
+All right, yeah. See you later. Little tough since we're on the other side of the world right now. Let's go to the first-time caller line and say you're on the air. Hi.
 
 [00:24:30] Caller 3 (Allie):  
 Yeah. Hi. This is Allie from Vancouver, British Columbia, Canada.
@@ -182,7 +182,7 @@ Okay, bye-bye.
 Oh boy, let's go here to the wildcard line and say hello. You're on the air.
 
 [00:25:42] Caller 4:  
-Hello, how are you? I'm. I just like to. I like to also congratulate you on for you soon to be a father.
+Hello, Art, how are you? I'm - I just like to - I like to also congratulate you on - for you soon to be a father.
 
 [00:25:49] Art Bell:  
 Thank you.
@@ -212,7 +212,7 @@ Is there any basis for this death threat?
 Well, yes. I mean, if you see, a lot of people don't know the history of this. Some jerk, according to the FBI, went into the University of California at San Diego, went to the library there where they don't monitor or did not at that time monitor who used their computers. This was years ago now, and wrote this hate letter against Filipino people and signed my name to it. Now, my dearly departed wife was half Filipino, and so that probably was the motivation for whoever did it doing it. But now that I'm here in the Philippines, of course, it's kind of dangerous.
 
 [00:27:40] Caller 4:  
-Yeah, well,
+Yeah, well -
 
 [00:27:40] Art Bell:  
 And you know, somebody decided to start it circulating again. No doubt, because I am here in the Philippines. So there you have it.
@@ -269,7 +269,7 @@ Yeah, I did try that. Now I had no idea what I was eating until just the other d
 But fantastic, isn't it?
 
 [00:29:06] Art Bell:  
-I do recall saying, you know, that's pretty good. And of course, I didn't know what I was eating, so
+I do recall saying, you know, that's pretty good. And of course, I didn't know what I was eating, so -
 
 [00:29:12] Caller 5 (Tim):  
 Oh, and she can make you adobo and all that stuff.
@@ -281,7 +281,7 @@ But oh, the food over here. And you know, I want to be careful here. A lot of th
 Absolutely, I've been around it nine years. Again, I'm divorced, but you know, I'm still very close to my ex and the kids and the family. And I can tell you, you're in a beautiful place and a beautiful part of the world. And you were missed while you were gone. I'm so glad to have you back, and I'm so glad I got a chance to say hello.
 
 [00:29:40] Art Bell:  
-Well, it is nothing short of I'm glad you did say hello, and it's nothing short of amazing that we have the ability to actually do a radio program from one side of the world to the other. Only a company as big as Clear Channel would have the facilities and the oomph and the everything it takes to get something like that done, to be able to broadcast from one side of the world to the other, is you know just absolutely even to me just simply amazing. Going back to the first time caller line, you're on the air, Matt. I think from California.
+Well, it is nothing short of I'm glad you did say hello, and it's nothing short of amazing that we have the ability to actually do a radio program from one side of the world to the other. Only a company as big as Clear Channel would have the facilities and the oomph and the everything it takes to get something like that done, to be able to broadcast from one side of the world to the other, is you know just absolutely even to me just simply amazing. Going back to the first-time caller line, you're on the air, Matt. I think from California.
 
 [00:30:10] Caller 6 (Matt):  
 Yes, Art. I was just wanting to call and talk about the North Korean situation.
@@ -395,7 +395,7 @@ Well, good point. Actually, it's Airyn's office that will be sacrificed and beco
 Ah, there you go.
 
 [00:39:59] Art Bell:  
-Now that'll give you some idea. Give you some idea of how inexpensive it is. A full-time live-in maid here is $30 or $40 American a month.
+Now that'll give you some idea. Give you some idea of how inexpensive it is. A full-time live-in maid here is $30 or $40 American dollars a month.
 
 [00:40:08] Caller 8:  
 Oh God! Wow, that's makes. You know what? I think you've done so much on the radio. I think there's going to be a major exodus from this country to move to where you're at because the standard of living is so much better there.
@@ -473,10 +473,10 @@ Give me some sort of further explanation of what you mean by that. There's a rea
 Yes, I mean I look at it from the point. You went through the tragedy of losing your wife. You went through all these tough experiences. Okay, and then you brought all this happiness in now. So it's like you went the full gamut or the full circle to get to that point. So I really believe in my experiences and what I've come to learn through the spirit world is the factor that the spirits play a role in that, and that's where the reincarnation line comes in, and that's where we really learn to understand our, you know, our potential and our purpose.
 
 [00:47:16] Art Bell:  
-Is it your view? And in recent weeks, I've had guests on who have. I mean, it's always bothered me, Jeffrey, that what in the heck is reincarnation good for? If you cannot consciously remember any of the triumphs or mistakes or tragedies from previous life, but people have said, no, no, no, nobody could stand that consciously. It's all in the subconscious, and
+Is it your view? And in recent weeks, I've had guests on who have said - I mean, it's always bothered me, Jeffrey, that what in the heck is reincarnation good for if you cannot consciously remember any of the triumphs or mistakes or tragedies from a previous life? But people have said, no, no, no, nobody could stand that consciously. It's all in the subconscious, and -
 
 [00:47:39] Jeffrey Wands:  
-Absolutely,
+Absolutely.
 
 [00:47:40] Art Bell:  
 And I think you agree with that, huh?
@@ -554,13 +554,13 @@ And I mean, I would know. You know what it's like. You have kids, and to go thro
 Oh my God!
 
 [00:52:18] Jeffrey Wands:  
-And then she lost five family members in the Holocaust. On top of that, so that doesn't get you. I don't know. You know, losing the kids would definitely put the topper on it.
+And then she lost five family members in the Holocaust. On top of that, so if that doesn't get you, I don't know. You know, losing the kids would definitely put the topper on it.
 
 [00:52:27] Art Bell:  
 Okay. Well, here's an obvious question, and that is these tragedies, these horrible things that come along in the middle of a good life and just absolutely bring an axe down in the middle of your life. Is there any way, in your opinion, to alter the probability of these things or change the probability of these things from happening?
 
 [00:52:47] Jeffrey Wands:  
-I think that's part of the soul map that has to take place. I mean, I've had it with people. To give you an instance, recently I had two clients come, and the gentleman was sitting in front of me, and I said to him, "You know, your dad is standing behind you. He's referencing something with the heart, and he's showing me something with the valve. I would really go have it checked." And he pooh-poohed, and you know, of course, being skeptical, and you know, I find it to be with a lot of men, and I find it to be with most people because it's more if you can't see it or you can't feel it; it doesn't exist. And I said to him, "I said, look, I'll make you a bet. Why don't you go and you know to your doctor and have him give you a test?" And sure enough, he had a major heart valve that had to be replaced.
+I think that's part of the soul map that has to take place. I mean, I've had it with people. To give you an instance, recently I had two clients come, and the gentleman was sitting in front of me, and I said to him, "You know, your dad is standing behind you. He's referencing something with the heart, and he's showing me something with the valve. I would really go have it checked." And he pooh-poohed it, and you know, of course, being skeptical, and you know, I find it to be with a lot of men, and I find it to be with most people because it's more if you can't see it or you can't feel it; it doesn't exist. And I said to him, "I said, look, I'll make you a bet. Why don't you go and you know to your doctor and have him give you a test?" And sure enough, he had a major heart valve that had to be replaced.
 
 [00:53:26] Art Bell:  
 My God!
@@ -590,7 +590,7 @@ When I saw her, she was coming through where she was translucent, where I could 
 I would think you said you were six.
 
 [00:55:13] Jeffrey Wands:  
-Yeah,
+Yeah.
 
 [00:55:14] Art Bell:  
 I would think that would just scare the hell out of a situat-
@@ -708,7 +708,7 @@ In my experiences, when I've done stuff, they'll be very specific. They'll say, 
 Okay, well, that's kind of where my next question was going. You said a lingering energy.
 
 [01:08:44] Jeffrey Wands:  
-Yes,
+Yes.
 
 [01:08:46] Art Bell:  
 Jeffrey, in your opinion, are is what you receive from the other side contemporary information? In other words, let's see how am I trying to put this. There's a certain line of thinking out there that what we think we receive from the other side is sort of like that giant tape loop, the residual something or another that's left from somebody who has passed away.
@@ -726,22 +726,22 @@ I think some cases you will get residual, but in most cases, because in my exper
 So you think it's contemporary, current, real, conscious information from the other side?
 
 [01:09:42] Jeffrey Wands:  
-Oh, very much so, because I've had things come through where somebody will say to me. The perfect example. This is recently. You know, I had a woman that her dad had passed away, and she was trying to get pregnant. And during the session, he came through and said, "You know, you're going to be pregnant in three weeks," and she was.
+Oh, very much so, because I've had things come through where somebody will say to me - the perfect example of this is recently, you know, I had a woman that her dad had passed away, and she was trying to get pregnant. And during the session, he came through and said, "You know, you're going to be pregnant in three weeks," and she was.
 
 [01:10:01] Art Bell:  
 Huh. So, Jeffrey, what everybody would want to know the answer to this one, and that is, what do you know of the nature of the other side?
 
 [01:10:10] Jeffrey Wands:  
-Well, in my experiences, I mean, I'll give you an interesting thing. I got a chance to go down to see Doctor Raymond Moody, and I got a chance to go into his psychomantium.
+Well, in my experiences, I mean, I'll give you an interesting thing. I got a chance to go down to see Doctor Raymond Moody, and I got a chance to go into his psychomanteum.
 
 [01:10:21] Art Bell:  
 Huh.
 
 [01:10:22] Jeffrey Wands:  
-And I had a really profound experience when I was down there. Actually, went out of my body, and I kind of did like a near death experience when I was there. And he was telling me afterwards. And if you've ever gotten the opportunity to sit with him, you know he goes through a whole psychological profile. He'll sit with you for a good two and a half hours, ask you all these questions, make sure that you're not on any kind of drug or any kind of hallucinant or anything like that, and he prepares you mentally. I remember going in the room, and if people are not familiar with the psychomantium, it goes all the way back to ancient Greece, and it's real, really interesting. And I remember going through that process, and when I was going through that process, of course you stand in front of the mirror, you go into the mirror at one point. I could actually feel myself coming out of my body, going into the mirror, and kind of walking down a tunnel. And as I was walking down this tunnel, I could see all these faces, and there were some faces of clients that had passed away, some were relatives, all different people, and I remember it was that feeling, you know, when you come out on a spring day and that the sun hits you for the first time.
+And I had a really profound experience when I was down there. Actually, went out of my body, and I kind of did like a near death experience when I was there. And he was telling me afterwards. And if you've ever gotten the opportunity to sit with him, you know he goes through a whole psychological profile. He'll sit with you for a good two and a half hours, ask you all these questions, make sure that you're not on any kind of drug or any kind of hallucinant or anything like that, and he prepares you mentally. I remember going in the room, and if people are not familiar with the psychomanteum, it goes all the way back to ancient Greece, and it's real, really interesting. And I remember going through that process, and when I was going through that process, of course you stand in front of the mirror, you go into the mirror at one point. I could actually feel myself coming out of my body, going into the mirror, and kind of walking down a tunnel. And as I was walking down this tunnel, I could see all these faces, and there were some faces of clients that had passed away, some were relatives, all different people, and I remember it was that feeling, you know, when you come out on a spring day and that the sun hits you for the first time.
 
 [01:11:22] Art Bell:  
-Sure,
+Sure.
 
 [01:11:23] Jeffrey Wands:  
 That's what it felt like. And I remember going and all of a sudden I got to a point, I got to a bright light, and they're like, you went too far. And then I remember after that Raymond coming back in the room, and you know, it was like a bounce back, but it was like a very profound feeling. But in my experiences with going through that and seeing what I deal with it in an everyday life, I think there's different levels of souls in the spirit world, and that's where we get the idea of ghosts. That's where we get the idea of good spirits, bad spirits, you know, spirits that are you know around that haven't really grown or haven't really let go, and that's where I think we get the whole good and evil experience.
@@ -795,7 +795,7 @@ Any idea? Jeffrey? Once you pass, how long it is before another incarnation occu
 I would say to you, I've had two instances of experiences with clients where they had people in their family reincarnate very quickly. I remember also seeing a thing. If I'm not mistaken, ABC had a thing about a little boy who supposedly was on a ship during World War II and had a connection to the ship because he was a flyer on the ship, and he was able to trace it back. And I don't think he was more than eight or nine years old. But I would say the majority of the things I've come across, most these incarnations are more out of our time frame.
 
 [01:18:05] Art Bell:  
-Out of our time frame, so
+Out of our time frame, so -
 
 [01:18:07] Jeffrey Wands:  
 Yeah, meaning in our lifetime.
@@ -843,7 +843,7 @@ You're absolutely right about how many people are having these experiences. And 
 No, I didn't. I wish I would have.
 
 [01:22:35] Art Bell:  
-Go back if you're able to listen to programs and take a listen to that one. My God, it was interesting. He's going down really a lot of the same paths we are, not quite as psychically, but more scientifically. Now, is your psychic ability increasing as you get? How old are you now, Jeffrey?
+Go back if you're able to listen to programs and take a listen to that one. My God, it was interesting. He's going down really a lot of the same paths we are, not quite as psychically, but more scientifically. Now, is your psychic ability increasing as you get older? How old are you now, Jeffrey?
 
 [01:22:55] Jeffrey Wands:  
 I'm 42.
@@ -855,7 +855,7 @@ I'm 42.
 I think as I'm getting older, I'm more relaxed with it. So I would say to you that I probably handle it better now than I did before.
 
 [01:23:09] Art Bell:  
-Okay, I really have always wondered. There is something magical, mystical about mirrors, I you know, and I by the way, I know Raymond Moody very well. I've interviewed him for years and years now. I know about the psychometry, and what is it about mirrors, Jeffrey? What is it?
+Okay, I really have always wondered. There is something magical, mystical about mirrors, I - you know, and I - by the way, I know Raymond Moody very well. I've interviewed him for years and years now. I know about the psychomanteum, and what is it about mirrors, Jeffrey? What is it?
 
 [01:23:29] Jeffrey Wands:  
 I think it's the especially with what Raymond does. It's the idea of I think making that connection because that mirror is like the other door, and it allows us to get into that state. And maybe it's more of the unconsciousness coming up more so than anything else. But I know when I you know it's funny because when I went down to Raymond's house and I had that experience, Raymond had told me that there were two other mediums that had come down that had the same experience. So it was kind of interesting. And you know, Raymond, Raymond's very science oriented.
@@ -867,7 +867,7 @@ No, I do. All right, let's talk for a moment. It's October. It's Ghost to Ghost 
 Well, I think it depends on the situation you're saying with the residence. I find it to be when I'm called into a house, it usually is really more connected to the land than the actual house. It'll depend also with that soul and how that soul has died or you know how that soul has moved on. I remember probably about four or five months ago, I had gotten a call and a woman asked me to come to her house. They were having problems at her house, and what had happened was before she had bought the house, there was a murder in the house, and it wasn't disclosed to her. And her two kids were waking up in the middle of the night, telling the mother that there was a gentleman in the house with a shotgun, and he was pointing it at them. And what had happened was the gentleman that was the owner before had killed his family and killed himself.
 
 [01:25:24] Art Bell:  
-Yes,
+Yes.
 
 [01:25:25] Jeffrey Wands:  
 And that energy was lingering, and you know that was what was causing. And I find it to be especially with kids. Kids are extremely open and extremely sensitive, and they're not polluted yet, you know, in the way that we are.
@@ -897,10 +897,10 @@ I really absolutely believe that.
 Well, and you know my belief system. You know nothing happens by accident.
 
 [01:28:45] Art Bell:  
-Near-death experiences. That's been another one that has confused me. It seems as though people who have had NDEs frequently turn their lives around. I mean, if they were you know doing something somewhat unsavory or whatever, after they have their NDE and a life review, that sort of thing, they turn their lives around. Well, it's always seemed. I mean, maybe that's part of their soul map, as you call it. I would.
+Near-death experiences. That's been another one that has confused me. It seems as though people who have had NDEs frequently turn their lives around. I mean, if they were you know doing something somewhat unsavory or whatever, after they have their NDE and a life review, that sort of thing, they turn their lives around. Well, it's always seemed. I mean, maybe that's part of their soul map, as you call it.
 
 [01:29:13] Jeffrey Wands:  
-Yeah, definitely.
+I would say, yeah, definitely.
 
 [01:29:14] Art Bell:  
 Oh, you think so?
@@ -930,7 +930,7 @@ Not this one.
 Not that one. All right. Well, then my question to you is this: When you get somebody sitting in front of you, or that you are consulting, and you look at their soul path, their soul map, if you will, and you see really something tragic, really something awful coming up, do you tell them about it?
 
 [01:31:46] Jeffrey Wands:  
-I will tell them in a way where I wouldn't say, God forbid, if you were sitting in front of me, and I would say to you know, you're going to die three weeks from now. I will tell them in a way to tell them to look for this bump in the road, and hopefully they can prevent this bump in the road. And a lot of
+I will tell them in a way where I wouldn't say, God forbid, if you were sitting in front of me, and I would say to you know, you're going to die three weeks from now. I will tell them in a way to tell them to look for this bump in the road, and hopefully they can prevent this bump in the road. And a lot of -
 
 [01:32:01] Art Bell:  
 Yeah, but that's not a bump in the road. That's more like a ravine opening up after a nine point earthquake.
@@ -951,7 +951,7 @@ But you must, as frequently as not, see some sort. I mean, life is full of trage
 I usually will give a person a heads up. I had a situation recently where had a young woman come. She hadn't spoken to her dad in 12 years, and I nudged her about getting in contact with the father, and she was able to resolve with the father, and the father ended up dying four weeks later. So things like that, you know, you can do it in a way where you nudge them, or you strongly suggest that they should take care of this immediately, without scaring them and saying, "Oh my God, you know, your loved one's going to pass in two weeks."
 
 [01:33:13] Art Bell:  
-A nudge. I mean, for example, do you say somebody that you? I mean, if you look at somebody and you see the Grim Reaper ahead, do you say, "Listen, by the way, have you updated your will?" Or
+A nudge. I mean, for example, do you say somebody that you? I mean, if you look at somebody and you see the Grim Reaper ahead, do you say, "Listen, by the way, have you updated your will?" Or -
 
 [01:33:25] Jeffrey Wands:  
 I wouldn't say it that way, or I wouldn't. No, I wouldn't say, "You know, have you bought life insurance?" I would say, "You know, this is a good time to get things in order, work relationships through." I would do it in a more subtle way.
@@ -981,7 +981,7 @@ Huh? Do you get pretty much what you want to get, Jeffrey? In other words, if yo
 No, it doesn't. I usually I will sit with somebody. Let's say, for example, you know you wanted to contact your wife, and I was speaking to you. It may be a grandparent, it may be a grandmother first that will be the table setter that will bring her through. Initially, I usually get somebody else before that person will come through.
 
 [01:37:19] Art Bell:  
-Do you enjoy your work, or do you find it? You know, as in the case of the television program with Ms. DuBois, it seems as much a curse many times as a blessing.
+Do you enjoy your work, or do you find it? You know, as in the case of the television program with Ms. DuBois, it seems as much of a curse many times as a blessing.
 
 [01:37:33] Jeffrey Wands:  
 I love what I do in the sense of the result. I have only I would say in the last three four years I'm more at peace with it since I've been doing national TV and I got through getting over the bump of not being afraid of it so much. And I, you know, it's amazing because people like every time I do national TV, I'll get these emails from people. It'll be about you know people unsolved murders and things of that nature, and they write all these emails. And I try to pick out things that I could try to help people with, and I think that's probably the best part of what I do in regards that if I can bring that little ounce of closure to somebody, it's going to bring them a little peace.
@@ -993,10 +993,10 @@ How do you delineate between what you do and what so-called remote viewers do?
 I think they're very similar, except that in my experiences with a remote viewer, it's probably more so because they're going after a particular object or a particular thing. I think with me, I think it's a part of it. I think it's a different form of it.
 
 [01:38:35] Art Bell:  
-Remote viewing is a very structured, in its purest form, very disciplined thing, and they try and remove all ego and all you know, current ego's the right word, I guess, from
+Remote viewing is a very structured, in its purest form, very disciplined thing, and they try and remove all ego and all you know, current ego's the right word, I guess, from -
 
 [01:38:51] Jeffrey Wands:  
-That's right
+That's right.
 
 [01:38:52] Art Bell:  
 And emotions from what they do. A psychic or a medium doesn't really do that, do they?
@@ -1005,7 +1005,7 @@ And emotions from what they do. A psychic or a medium doesn't really do that, do
 No, and we do feel you know, especially I'm a dad, I have kids. When I sit with somebody who lost a kid, of course I'm going to feel that. Might be a good way to do it sometimes, but I think it would be too robotic, and I don't think I would be as effective from that point.
 
 [01:39:13] Art Bell:  
-So anyway, you say you're now pretty much at peace with yourself with regard to what you do, and even being in the media and doing it, you're still at peace. That must be. I mean, that's if you go on television, for example, and you're required to perform on cue. That's a little rough, isn't it?
+So anyway, you say you're now pretty much at peace with yourself with regard to what you do, and even being in the media and doing it, you're still at peace. That must be tough. I mean, that's if you go on television, for example, and you're required to perform on cue. That's a little rough, isn't it?
 
 [01:39:31] Jeffrey Wands:  
 It is, but you know what? I've gotten to the point now. It's kind of funny. Every time I do something with cameras or I do something like that, we have all kinds of problems with equipment. I did a book signing today, and they give me a cordless mic, and sure enough, I went through three cordless mics. It was very funny, but I'm at a point now, like in front of the cameras, I don't even pay attention to the fact that the cameras are there. You know, I'm good in the sense that I'm in my zone and I'm focused on what I got to do, and I'm not afraid to be wrong. I'm not God by any means, and I tell people, you know, this is not 100 science. I can be having a bad day. You know, it's like an athlete who you know you could be
@@ -1107,7 +1107,7 @@ It's a there is no better way to communicate. Television, of course, requires pi
 No problem.
 
 [01:49:57] Art Bell:  
-Simply because it satisfies the one person who calls, but is a tremendous kind of bore to the rest of the audience. So I would hope that the people that would call would call with general questions about psychic ability, with about the other side, about talking to people on the other side, that kind of thing. That's what I'm looking for, audience. If you can hear me, not individual readings. That's sort of a trap that I think that a lot of people in radio fall into. Of course, if you do individual readings, the phones light up like a Christmas tree. But it's just a trap that talk show hosts fall into. So what? That they light up. It's just going to bore the hell out of the rest of the audience. So I want to stay away from that, folks. So don't ask for specific readings, please. But rather, generally, kind of interview Jeffrey in the way I have been, if that's okay with you, Jeffrey.
+Simply because it satisfies the one person who calls, but is a tremendous kind of bore to the rest of the audience. So I would hope that the people that would call would call with general questions about psychic ability, with - about the other side, about talking to people on the other side, that kind of thing. That's what I'm looking for, audience. If you can hear me, not individual readings. That's sort of a trap that I think that a lot of people in radio fall into. Of course, if you do individual readings, the phones light up like a Christmas tree. But it's just a trap that talk show hosts fall into. So what? That they light up. It's just going to bore the hell out of the rest of the audience. So I want to stay away from that, folks. So don't ask for specific readings, please. But rather, generally, kind of interview Jeffrey in the way I have been, if that's okay with you, Jeffrey.
 
 [01:50:54] Jeffrey Wands:  
 Oh, absolutely. It's my honor to share my knowledge. It would be great.
@@ -1128,7 +1128,7 @@ Oh, absolutely. I call them stubborn people.
 Stubborn people.
 
 [01:51:54] Jeffrey Wands:  
-Yeah, they're definitely stubborn. They definitely have their own aspect. You know, no matter what you do, you know, that's probably the worst part of my job. I call it, you know, it's pulling a rabbit out of your hat. You know, they want you to do the smoke and mirrors thing, and you know, you could give them, you know, the license plate of the car, and I laugh. The thing that I get all the time from people is, oh, you could have googled me. You couldn't get all this information if I had time to Google everybody. It would be crazy.
+Yeah, they're definitely stubborn. They definitely have their own aspect. You know, no matter what you do, you know, that's probably the worst part of my job. I call it, you know, it's pulling a rabbit out of your hat. You know, they want you to do the smoke and mirrors thing, and you know, you could give them, you know, the license plate of the car, and I laugh. The thing that I get all the time from people is, "Oh, you could have Googled me. You could have got all this information." If I had time to Google everybody, it would be crazy.
 
 [01:52:20] Art Bell:  
 So,
@@ -1161,7 +1161,7 @@ Oh, so do I. But again, as I mentioned, that is kind of a trap that you fall int
 I agreed, but unfortunately, you know, people do like it.
 
 [01:53:25] Art Bell:  
-I know. I'm well aware of it. I mean, you're only satisfying one person, and we have a giant audience out there that's interested in this sort of general topic. So let's give it a try. Let's see how we do here on the first time caller line. We've got somebody or another for Jeffrey Wands. You're on the air.
+I know. I'm well aware of it. I mean, you're only satisfying one person, and we have a giant audience out there that's interested in this sort of general topic. So let's give it a try. Let's see how we do here on the first-time caller line. We've got somebody or another for Jeffrey Wands. You're on the air.
 
 [01:53:44] Caller 9:  
 Good day. How's it going?
@@ -1212,10 +1212,10 @@ Absolutely. By the way, folks, it's electronic voice phenomena, and it's people 
 Yeah, because I think that's where we get into what we talked about earlier-the idea of the good spirits and the bad spirits. You are going to, in some cases, those EVPs are more lower form energy, you know, which are you know basically spirits that haven't moved on. But in other cases, you will get some really good EVPs where you know there are departed family members that just want to come through and let you know that they're there.
 
 [01:58:38] Art Bell:  
-Well, why are so many so damn scary? Like it's dark, it's cold in here. Get the hell out! You know the typical
+Well, why are so many so damn scary? Like it's dark, it's cold in here. Get the hell out! You know the typical -
 
 [01:58:48] Jeffrey Wands:  
-Because
+Because -
 
 [01:58:49] Art Bell:  
 Halloween scare the hell out of you kind of message.
@@ -1255,13 +1255,13 @@ No problem. No problem. And Jeffrey, I have a question for you. I use a candle v
 Well, I think what you're doing in essence, and I actually talk about an exercise in my first book about doing the whole candle work in regards to the fact that you're tapping into a consciousness, which is probably what you're seeing with those people are actually people from the spirit world.
 
 [02:05:00] Art Bell:  
-Let me follow up, Jeffrey. Whether it's a candle or whether it's mirrors and a psychomantium or some other process that a person concocts, Jeffrey, does it really matter? Or does it really matter? Or is it just the intent of the person to find a psychic path?
+Let me follow up, Jeffrey. Whether it's a candle or whether it's mirrors and a psychomanteum or some other process that a person concocts, Jeffrey, does it really matter? Or does it really matter? Or is it just the intent of the person to find a psychic path?
 
 [02:05:18] Jeffrey Wands:  
 I think it's probably it doesn't matter per se as much. It just helps us get on the path, and I think it enhances it in the way that it gets us to be more aware of it.
 
 [02:05:29] Art Bell:  
-Okay, fair enough. First time caller line from Florida. I think you're on the air with Jeffrey Wands.
+Okay, fair enough. First-time caller line from Florida. I think you're on the air with Jeffrey Wands.
 
 [02:05:35] Caller 12 (Joan):  
 Hi.
@@ -1378,10 +1378,10 @@ Hi, Art and Jeff.
 Hi.
 
 [02:15:01] Art Bell:  
-Yes,
+Yes.
 
 [02:15:01] Caller 15:  
-Yes. It's wonderful to talk to you, Art. The dead zone in our oceans-a sperm whale washed up on our shore on Wednesday, and I thought.
+Yes. It's wonderful to talk to you, Art. The dead zone in our oceans - a sperm whale washed up on our shore on Wednesday, and I thought -
 
 [02:15:14] Art Bell:  
 Where are you located, sir?
@@ -1474,7 +1474,7 @@ Haleakala, actually, I was I work there, so I know it quite well. It is a very s
 Absolutely not.
 
 [02:19:17] Art Bell:  
-Okay, all right, hold it right there, Jeffrey. We're at the bottom of the hour. It's going so quickly, isn't it? Jeffrey Wands is my guest, and you might want to check out his book. That's always a good way to follow up if you're fascinated. It's called Another Door Opens, and I'm sure you can find it at `Amazon.com` or your favorite bookstore. From Manila, the Philippines, I'm Art Bell. That's the Highwaymen, folks, and it's all about reincarnation. And we'll just let this roll to its conclusion. My guest is Jeffrey Wands, and regarding reincarnation, it seems to me that if you believe in life after death, then reincarnation, I don't know, just makes all kinds of sense. How cool is this? Somebody calling themselves LJ from Pahrump, Nevada-that's my hometown, as you all know-and no doubt a listener to KNYE FM 95.1 asks two really good questions, Jeffrey, and they are: Does our talking to our past loved ones prevent them from incarnating and reincarnating? I guess I had to say, and when they incarnate, does that cut off our communication with them?
+Okay, all right, hold it right there, Jeffrey. We're at the bottom of the hour. It's going so quickly, isn't it? Jeffrey Wands is my guest, and you might want to check out his book. That's always a good way to follow up if you're fascinated. It's called Another Door Opens, and I'm sure you can find it at `amazon.com` or your favorite bookstore. From Manila, the Philippines, I'm Art Bell. That's the Highwaymen, folks, and it's all about reincarnation. And we'll just let this roll to its conclusion. My guest is Jeffrey Wands, and regarding reincarnation, it seems to me that if you believe in life after death, then reincarnation, I don't know, just makes all kinds of sense. How cool is this? Somebody calling themselves LJ from Pahrump, Nevada-that's my hometown, as you all know-and no doubt a listener to KNYE FM 95.1 asks two really good questions, Jeffrey, and they are: Does our talking to our past loved ones prevent them from incarnating and reincarnating? I guess I had to say, and when they incarnate, does that cut off our communication with them?
 
 [02:20:52] Jeffrey Wands:  
 It definitely doesn't hurt them in regards to the fact that we're not stopping them by speaking to them, and once they do reincarnate, yes, we do. We don't hear them anymore.
@@ -1525,37 +1525,37 @@ Oh, sorry, sorry, I didn't know that would be too much for you. Go ahead.
 Jeff?
 
 [02:23:30] Jeffrey Wands:  
-Well, I was going to say to you-you said how old were you when you were there?
+Well, I was going to say to you - you said how old were you when you were there?
 
 [02:23:34] Caller 18:  
 Fifteen.
 
 [02:23:35] Jeffrey Wands:  
-So, I always find to be that when you're dealing with younger people and you're dealing with the so-called psychic world, there are these-you know-what we say, there's less guards up from that point, and it's quite possible that your consciousness or your psychic side was picking up on the fact that that could happen and it was going to happen. So, I would have to agree with you from the point of throwing the rock in the pond that that would be part of that ability to pick up things
+So, I always find to be that when you're dealing with younger people and you're dealing with the so-called psychic world, there are these - you know - what we say, there's less guards up from that point, and it's quite possible that your consciousness or your psychic side was picking up on the fact that that could happen and it was going to happen. So, I would have to agree with you from the point of throwing the rock in the pond that that would be part of that ability to pick up things.
 
 [02:24:02] Caller 18:  
-On any time stream,
+On any time stream.
 
 [02:24:04] Jeffrey Wands:  
-Yeah,
+Yeah.
 
 [02:24:04] Caller 18:  
 Right. Okay, my question, my second question is really short and sweet. It's about The Secret. Do you guys know what The Secret is?
 
 [02:24:12] Jeffrey Wands:  
-No,
+No.
 
 [02:24:13] Art Bell:  
 No. I guess we don't.
 
 [02:24:15] Caller 18:  
-I just, you know, what I think everybody truly knows, but I just watched a documentary on it, which explains it further, and it's actually the law of attraction of the universe, which what you think is what your is manifested in your life. It becomes so. If you're negative person, you're going to draw negative.
+I just - you know what? I think everybody truly knows, but I just watched a documentary on it, which explains it further, and it's actually the law of attraction of the universe, which what you think is what your - is manifested in your life. It becomes so. If you're a negative person, you're going to draw negative -
 
 [02:24:36] Art Bell:  
 Oh, I see.
 
 [02:24:37] Caller 18:  
-In your life, if you're positive person, you're going to stay positive. But that is the.
+In your life. If you're a positive person, you're going to stay positive. But that is the significance.
 
 [02:24:41] Art Bell:  
 I suppose that's a kind of a general truth. What do you think, Jeffrey?
@@ -1648,7 +1648,7 @@ Oh yes. Hi, hi, Art.
 Yes.
 
 [02:28:44] Caller 21 (Judy):  
-This is Judy from Madison Heights, Michigan, and I have a question for Jeff. How to deal with an out of body experience? I've had it was a three way, meaning I was watching myself watch myself die, and after that, I have been able to see through mirrors like three way, like around. It's and I thought maybe everyone could, so I thought everyone's lying to me. And on the floor, I see also there's images of lions and it's just not my imagination because when I go to my friend's house, they see lions, they see images of, and they don't want to speak with me or come around me because these things happen. My paintings, things change. Every it's not normal. I don't know what to do with. I can go on and on with a book about what's going on with me, but I just don't know how to deal with these voices and that the that come over my telephone when I'm recording something, you know. And they'll go, "Oh God, not again!" Because they say, "I these voices don't smoke, don't drink, read the Bible." So, just the other day, I mean, I'll give them to. I'll give it to my friend, and my friend will say, "I don't want to hear it no more, Judy. Don't bring the ghosts here." Because when I come to their house, things happen: doors slam, lights go out, and they're afraid. I'm not.
+This is Judy from Madison Heights, Michigan, and I have a question for Jeff. How to deal with an out-of-body experience? I've had - it was a three-way, meaning I was watching myself watch myself die, and after that, I have been able to see through mirrors like three way, like around. It's - and I thought maybe everyone could, so I thought everyone's lying to me. And on the floor, I see also there's images of lions and it's just not my imagination because when I go to my friend's house, they see lions, they see images of, and they don't want to speak with me or come around me because these things happen. My paintings, things change. Every - it's not normal. I don't know what to do with. I can go on and on with a book about what's going on with me, but I just don't know how to deal with these voices and that - the - that come over my telephone when I'm recording something, you know. And they'll go, "Oh God, not again!" Because they say in these voices, "Don't smoke, don't drink, read the Bible." So, just the other day, I mean, I'll give them to - I'll give it to my friend, and my friend will say, "I don't want to hear it no more, Judy. Don't bring the ghosts here." Because when I come to their house, things happen: doors slam, lights go out, and they're afraid. I'm not.
 
 [02:30:10] Art Bell:  
 In other words, you live in a completely psychic kind of happening world. Jeffrey, I wonder how many people are in our mental institutions across America who hear voices, who are experiencing psychic phenomena, and have been diagnosed as mentally ill as a result of that, and are not necessarily so.
@@ -1741,7 +1741,7 @@ All right, listen, we're at the end of this episode, Jeffrey. Another Door Opens
 It's just been out, actually, about three weeks.
 
 [02:37:52] Art Bell:  
-All right, well, let's hope this kicks it right in the tail end, and it does really well. If you're interested in what Jeffrey's had to say tonight, you want to follow up on it. Another Door Opens is his book, and I suppose that door is available on `Amazon.com`, right?
+All right, well, let's hope this kicks it right in the tail end, and it does really well. If you're interested in what Jeffrey's had to say tonight, you want to follow up on it. Another Door Opens is his book, and I suppose that door is available on `amazon.com`, right?
 
 [02:38:06] Jeffrey Wands:  
 Yes, it is.
