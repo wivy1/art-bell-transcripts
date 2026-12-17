@@ -1139,7 +1139,7 @@ It is. They can most- you know, all the major booksellers have it. And if you ca
 And we've got a link to `amazon.com` where they- right now for your book, where they discount everything to the point where I wonder how much longer they're going to be in business. They make it so cheap.
 
 [02:07:55] Gordon-Michael Scallion:  
-They're going to do well. I forecasted years ago that they were going to make it. The distribution would be a problem once they solve that. `amazon.com` is going to do well, and they're good folks. And-
+They're going to do well. I forecasted years ago that they were going to make it. The distribution would be a problem. Once they solve that, `amazon.com` is going to do well, and they're good folks. And-
 
 [02:08:08] Art Bell:  
 Yeah, they are.
@@ -1394,7 +1394,7 @@ So if it's a bad summer-
 Anybody can go to my website or go to your website.
 
 [02:46:26] Art Bell:  
-Right?
+Right.
 
 [02:46:27] Gordon-Michael Scallion:  
 And if there's something that's important, it'll be there for everybody.
