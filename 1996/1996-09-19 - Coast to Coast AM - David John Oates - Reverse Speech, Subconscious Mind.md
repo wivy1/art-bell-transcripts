@@ -1862,13 +1862,13 @@ Okay.
 All right.
 
 [01:59:06] Caller 6 (Les):  
-Yeah, that was great. Also, I was wondering, do you still deal with the people from Luprina?
+Yeah, that was great. Also, I was wondering, do you still deal with the people from L'Aprina?
 
 [01:59:12] Art Bell:  
 Not at the moment, but they're going to be back.
 
 [01:59:16] Caller 6 (Les):  
-Okay, because my wife has arthritis really bad, and she is also diabetic, and we're having really hard problems, you know, finding medications for that, you know, doesn't mess with her stomach. And I was wondering if that Lupron would be good for her.
+Okay, because my wife has arthritis really bad, and she is also diabetic, and we're having really hard problems, you know, finding medications for that, you know, doesn't mess with her stomach. And I was wondering if that L'Aprina would be good for her.
 
 [01:59:31] Art Bell:  
 Well, I'll give you the number.
@@ -1877,16 +1877,16 @@ Well, I'll give you the number.
 Okay.
 
 [01:59:32] Art Bell:  
-It's one eight hundred. All right. Three zero eight.
+It's 1-800. All right. 308.
 
 [01:59:36] Caller 6 (Les):  
 Okay.
 
 [01:59:36] Art Bell:  
-Four five six five.
+4565.
 
 [01:59:38] Caller 6 (Les):  
-Six five. That's great. Okay. Well, I appreciate it.
+6-5. That's great. Okay. Well, I appreciate it.
 
 [01:59:41] Art Bell:  
 All right, sir. Take care. West of the Rockies, you're on the air.
