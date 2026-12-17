@@ -1530,7 +1530,7 @@ We go. Yeah, we can go and investigate and get it on get evidence for them, eith
 Okay, going to Skype. You're on the air with Dr. Lynch. Hi,
 
 [02:20:23] Caller 7:  
-Roswell's Art. Hi, and hello there, Dr. Lynch. A pleasure to have you on the program and to be listening tonight. I just wanted to call in and sort of validate previous callers' experience tuning in through the radio and hearing what he said were sort of spirits or phenomena.
+Roswells, Art. Hi, and hello there, Dr. Lynch. A pleasure to have you on the program and to be listening tonight. I just wanted to call in and sort of validate previous callers' experience tuning in through the radio and hearing what he said were sort of spirits or phenomena.
 
 [02:20:40] Art Bell:  
 Oh yes, yes, yes.
