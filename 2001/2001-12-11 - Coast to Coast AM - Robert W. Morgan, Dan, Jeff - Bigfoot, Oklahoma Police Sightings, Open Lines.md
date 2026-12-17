@@ -497,25 +497,25 @@ I suppose, but that's another thing I've never understood: is doing things just 
 Yeah, but a lot of people aren't counting, Robert.
 
 [00:59:18] Robert W. Morgan:  
-I guess, I count every single one of them, and I have for a long time. But I was a kid from Ohio, and I had no way of making a comparison. I had to compare it with something that I knew about, and there was that one girl that always fascinated me, Gargantua, and so that's the only thing that's the only equation I could make at the time.
+I guess, I count every single one of them, and I have for a long time. But I was a kid from Ohio, and I had no way of making a comparison. I had to compare it with something that I knew about, and there was that one gorilla that always fascinated me, Gargantua, and so that's the only thing- that's the only equation I could make at the time.
 
 [00:59:43] Art Bell:  
-You organized a whole bunch of dem or what would you call them? Oh, I guess expeditions is what you'd call them. You took people out for magazines, got involved with magazines, took people out in hunt of looking for this creature, right?
+You organized a whole bunch of them, or what would you call them? Oh, I guess expeditions is what you'd call them. You took people out for magazines, got involved with magazines, took people out in hunt of- looking for this creature, right?
 
 [01:00:03] Robert W. Morgan:  
-Well, not in the beginning. My very first trip, I was going alone. I had moved to Miami, Florida, and I organized myself. I always wanted to live in Miami, and I had worked with the FAA, and I had some problems there that I just couldn't tolerate. They were buying useless parts for 86,000 percent markup, things like this, and I discovered it. And my position was fairly responsible, and I just couldn't, I couldn't handle that. So I realized the air traffic control system was in serious trouble. Met a fellow by the name of F. Lee Bailey. I'm sure you've heard of him.
+Well, not in the beginning. My very first trip, I was going alone. I had moved to Miami, Florida, and I organized myself. I always wanted to live in Miami, and I had worked with the FAA, and I had some problems there that I just couldn't tolerate. They were buying useless parts for 86,000% markup, things like this, and I discovered it. And my position was fairly responsible, and I just couldn't, I couldn't handle that. So I realized the air traffic control system was in serious trouble. Met a fellow by the name of F. Lee Bailey. I'm sure you've heard of him.
 
 [01:00:39] Art Bell:  
 I've spoken with F. Lee. Yes,
 
 [01:00:41] Robert W. Morgan:  
-And he and Ed Genata, he had formed PATCO, which unfortunately ran up against Ronald Reagan. But I thought I spoke to him, and I just couldn't go on. And they said, "Well, why don't you resign, write a book?" So I did. It was called The Life Jugglers. But anyway, it was about the situation. I got to Miami, and I thought I'm going to the mountains. And I had run a probability, a statistical program, and I had chosen places in America, or in North America actually, where the ecology had not necessarily changed, not essentially, and that the systems, the ecosystems, could still support a life form such as that.
+And he and Ed Genata, he had formed PATCO, which unfortunately ran up against Ronald Reagan. But I thought I spoke to him, and I just couldn't go on. And they said, "Well, why don't you resign, write a book?" So I did. It was called "The Life Jugglers." But anyway, it was about the situation. I got to Miami, and I thought, "I'm going to the mountains." And I had run a probability, a statistical program, and I had chosen places in America, or in North America actually, where the ecology had not necessarily changed, not essentially, and that the systems, the ecosystems, could still support a life form such as that.
 
 [01:01:24] Art Bell:  
 Yeah, I guess you could sit down with a topographical, a really good map, and basically look at the totally isolated probable places.
 
 [01:01:33] Robert W. Morgan:  
-Yep, and you factor in things like Indian legends, and recent sightings, and just all sorts of things. I had a lot of fun. I had a lot of late night times and working with the computers. So I was able to write these little programs and run this thing, and it was testing the computer, and at the same time it was doing some good. And so I decided to go by myself, and I was going in the month of March because I figured they were going to come out of wherever they were, and they had to leave tracks, and little Bobby was going to be there on his snowshoes. So I set this up, and well, two fellows found out I was going. They said, "No, you're not going by yourself. We're going with you." And so that's how it began. And when we got back, I was petitioned by Ivan Tors Studios. You remember the people that made Gentle Ben and all that?
+Yep, and you factor in things like Indian legends, and recent sightings, and just all sorts of things. I had a lot of fun. I had a lot of late-night times and working with the computers. So I was able to write these little programs and run this thing, and it was testing the computer, and at the same time it was doing some good. And so I decided to go by myself, and I was going in the month of March because I figured they were going to come out of wherever they were, and they had to leave tracks, and little Bobby was going to be there on his snowshoes. So I set this up, and well, two fellows found out I was going. They said, "No, you're not going by yourself. We're going with you." And so that's how it began. And when we got back, I was petitioned by Ivan Tors Studios. You remember the people that made Gentle Ben and all that?
 
 [01:02:25] Art Bell:  
 Sure.
