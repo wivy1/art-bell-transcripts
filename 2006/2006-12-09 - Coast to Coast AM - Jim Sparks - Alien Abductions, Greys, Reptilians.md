@@ -285,10 +285,10 @@ Yeah. My question is, with 22, you better neuter them because let's see, you cou
 I don't want that. That's terrible.
 
 [00:35:18] Art Bell:  
-I don't know how you got to twenty-two. Okay,
+I don't know how you got to twenty-two.
 
 [00:35:21] Caller 5 (Charlie):  
-Sir.
+Okay, sir.
 
 My question is: When I was about, I'd say three, five years old, I experienced something that I never forget in my life.
 
