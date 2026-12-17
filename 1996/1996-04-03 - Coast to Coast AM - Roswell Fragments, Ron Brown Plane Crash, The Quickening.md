@@ -638,11 +638,8 @@ Yes,
 [00:47:55] Caller 10:  
 Art Bell. Yes, for a moment, Okay.
 
-[00:48:01] Unknown Speaker 2:  
-Okay,
-
-[00:48:02] Art Bell:  
-I think we're holding for something here. I can't figure out what.
+[00:48:01] Art Bell:  
+Okay, I think we're holding for something here. I can't figure out what.
 
 [00:48:06] Caller 10:  
 Hello, Art Bell.
@@ -1427,7 +1424,7 @@ Fairly intense. How did you stumble into this?
 [01:40:34] Caller 19 (Scott):  
 I'm an artist.
 
-[01:40:35] Unknown Speaker 3:  
+[01:40:35] Unknown Speaker 2:  
 Huh.
 
 [01:40:36] Caller 19 (Scott):  
@@ -1705,7 +1702,7 @@ Yeah, it's really neat. And like the people that are coming through are like it'
 [02:11:27] Art Bell:  
 Maybe, maybe I'm going to jab everybody and I'm going to call it One World Radio.
 
-[02:11:31] Unknown Speaker 4:  
+[02:11:31] Unknown Speaker 3:  
 Well, you know,
 
 [02:11:32] Caller 22 (Mike):  
@@ -1924,7 +1921,7 @@ Oh, absolutely. But see now, their means have have been met as far as now that t
 [02:22:35] Art Bell:  
 Well, the fax didn't say they got what they wanted, sir. It said they got what they deserved, and and they were referring to the two people got beaten, and that's absolutely asinine, in my opinion. They did not get what they deserved. What they deserve is what a court would hand them for very serious felonies that were committed. That's what they deserve, and they deserve, as the rest of us, a fair trial, and they even deserve to be rendered innocent until be until proven guilty. They do enjoy those privileges, as do we, under the Constitution. Did you know that? We'll be back.
 
-[02:28:30] Unknown Speaker 5:  
+[02:28:30] Unknown Speaker 4:  
 That for you.
 
 [02:29:26] Art Bell:  
@@ -2323,7 +2320,7 @@ First-time caller line, you're on the air. Hello.
 [02:43:04] Caller 15 (Bowman):  
 Okay, Art. Bowman again, out in KOMO Country. Sorry about the cellular glitch before.
 
-[02:43:08] Unknown Speaker 6:  
+[02:43:08] Unknown Speaker 5:  
 Okay.
 
 [02:43:09] Caller 15 (Bowman):  
