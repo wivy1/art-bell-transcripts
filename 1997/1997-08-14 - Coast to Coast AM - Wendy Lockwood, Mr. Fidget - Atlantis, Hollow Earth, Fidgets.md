@@ -2744,16 +2744,16 @@ All right, ninety six point three behind bars. Thanks.
 Okay. Bye.
 
 [02:16:22] Art Bell:  
-Bye. Well, wild card line, you're on the air with Mr. Fidget. Hello.
+Bye. Well, wild card line, you're on the air with Mr. Fidget.
 
 [02:16:28] Caller 19:  
-Oh, Mr. Fidget, still there.
+Hello. Oh, Mr. Fidget's still there?
 
-[02:16:30] Art Bell:  
-Yeah, yeah.
+[02:16:30] Mr. Fidget:  
+Yeah.
 
 [02:16:31] Caller 19:  
-Oh, I thought there was some kind of plot going on. My radio station cut away an hour early. I figured, ah, catch him on a, catch him on the internet, and they're playing Major Ed Dames all over again. Just kick that off.
+Yeah. Oh, I thought there was some kind of plot going on. My radio station cut away an hour early. I figured, ah, catch him on a, catch him on the internet, and they're playing Major Ed Dames all over again. Just kick that off.
 
 [02:16:44] Art Bell:  
 That's impossible.
