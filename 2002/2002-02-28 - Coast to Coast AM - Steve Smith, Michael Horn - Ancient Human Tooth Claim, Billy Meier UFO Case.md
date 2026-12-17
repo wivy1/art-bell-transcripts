@@ -110,7 +110,7 @@ Right. And I didn't tell him what it was. I just said.
 What's this?
 
 [00:16:24] Steve Smith:  
-What is this? And he looked at it and said, "It's a Mr. Child's don't know why it's black, but it's just a child's tooth. And then I told him where it came from, and he was kind of nonplussed. I don't think it really registers.
+What is this? And he looked at me and said, "It's a child's tooth." I said, "I don't know why it's black, but it's just a child's tooth." And then I told him where it came from, and he was kind of nonplussed. I don't think it really registers.
 
 [00:16:40] Art Bell:  
 On some people, it does not register what it means that a tooth would come from 4,300 feet below the earth.
@@ -378,7 +378,7 @@ I guess there are a lot of people out there. They've heard the name Billy Meier.
 Well, as you kind of mentioned the beginning, in about 1979, I went into a bookstore in Los Angeles called the Bodhi Tree. I looked down and there was a big coffee table size book with some very startling, clear photographs of UFOs on the cover and, of course, throughout the book. Also inside the book were some commentaries and quotes from the alleged contact tours of this one-armed Swiss man, often referred to as a Swiss farmer named Billy Meier. Well, I picked up that book and I said, I've got to have this. This just rings true. I want to study it. Took it home with me, read it, looked at it. You know, was just enthralled with the whole thing. It wasn't until several years later, in 1986, that I was in a little sleepy vegetarian cafe in Sedona, waiting for some kind of sandwich with sprouts to show up. And there was a guy sitting in the back of the place, and we kind of were the only ones there, just a couple people with me. And we started to talk. He was a retired IRS agent. He and I were starting to talk about things like UFOs and what have you. I mentioned Billy Meier, and he said, "Have you read the Contact Notes?" And I said, "What are the Contact Notes?" And he said, "Well, those are the virtually verbatim transcripts of Mr. Meier's conversations with these people who were at the time referred to as Pleiadians." I said, "Gosh, no, I sure would love to." And he said, "Well, you know, I live in Decker Canyon, and out there in Malibu, area when you get back to town, give me a call, which I did, and this guy was kind enough to give me volumes, about eighteen hundred, almost two thousand pages, of some of the more difficult to read things I've ever had in my life, because the Swiss German translation to English looks like it was done with a dictionary at the time. So there was a lot of words that were bouncing around. But what caught my eye consistently throughout this, and I read these for days at a time. I was up reading wee hours of the morning. I would reread because I wanted to get it straight. But what I found was that there was some very specific information that was not affected by the quixotic kind of translations. It was scientific in nature, and so I started to reflect on this. And what I've come to after twenty three years, you know, your show. You speak about some of the most unusual things in the universe that are going on. We speculate on a lot of things. You break news about chemtrails, which I might add are being sprayed all over the city of Los Angeles now for months. All this kind of stuff. And so I thought to myself, how does one really approach something like the Billy Meier case? Wouldn't it be the most important event in human history if it were real and true? Human contact with provable human contact.
 
 [00:42:28] Art Bell:  
-It would be.
+I think it would be.
 
 [00:42:29] Michael Horn:  
 Okay. So the next question for me, well, what's the evidence? And of course, the last question would be, well, what does it mean to us if we could find out that this was so?
@@ -608,7 +608,7 @@ I was getting a little headache. I've got phones on.
 I was going to say I hope you don't get one too. You're closer, but you know since you played that, people might say, "Well, what's the big deal?" Just sounds like somebody. Let me take something out of the book for you because people can read this from And Yet They Fly themselves. But let me just
 
 [01:05:12] Art Bell:  
-Now that's the name of the book. You keep flying by it. Called And Yet They Fly.
+Now that's the name of the book. You keep flying by it. It's called And Yet They Fly.
 
 [01:05:17] Michael Horn:  
 And Yet They Fly. All right. That's where my website is called. All right, they can find it. All right. But here's a little bit about it. It was discovered the sounds were a mixture of 32 simultaneous frequencies, 24 of them within the audible range, eight of them outside of it. Now Steve Ambrose said that there were number the sound recordings have a number of surprising characteristics. How can they be produced? He wasn't speaking of how the carriers can duplicate something of the kind, but how it was possible to get these things on a spectrum sound analyzer and on the oscillograph.
@@ -653,10 +653,10 @@ Okay.
 Believe me.
 
 [01:08:49] Michael Horn:  
-When you hear the predictions, you'll get really.
+When you hear the predictions, you'll get really excited.
 
 [01:08:51] Art Bell:  
-I understand why. I just thought it very important before we got to any of the predictions, you know, to establish some of the investigative work that's going on with regard to the Meier contacts, which again began when?
+I understand. Well, I just thought it very important before we got to any of the predictions, you know, to establish some of the investigative work that's going on with regard to the Meier contacts, which again began when?
 
 [01:09:04] Michael Horn:  
 Oh my goodness! Well, the truth of the matter is, he went public with in '75 as he was having him, but he had his first contacts in about 1942 when he was five years old. He's been having contacts for 60 years.
@@ -940,7 +940,7 @@ Yes, the ones we're talking about, indeed. May I give you? I want to give you a 
 You know, I'd like to go to a skeptics meeting. I bet they're fun. I wonder what they sit around and do at a skeptics meeting.
 
 [01:35:25] Michael Horn:  
-Well, I'm skeptical the whole thing, to tell you the truth. I haven't gone, but I did meet with this gentleman. I then spoke with him after he'd obtained the two cameras, and I stayed in touch on the phone with him. I met with him two or three times, and there was always some reason he couldn't quite get to it. And I said to him one day, I said, "Finally, I said, look, do me the favor. Take your computer, your special effects, digital Photoshop, anything you want, but what I would only ask you to do if you want to be a sport is duplicate this stuff with one arm." It's now one year later. It's been very silent. They failed to duplicate one of anything. Little
+Well, I'm skeptical of the whole thing, to tell you the truth. I haven't gone, but I did meet with this gentleman. I then spoke with him after he'd obtained the two cameras, and I stayed in touch on the phone with him. I met with him two or three times, and there was always some reason he couldn't quite get to it. And I said to him one day, I said, "Finally, I said, look, do me the favor. Take your computer, your special effects, digital Photoshop, anything you want, but what I would only ask you to do if you want to be a sport is duplicate this stuff with one arm." It's now one year later. It's been very silent. They failed to duplicate one of anything. Little
 
 [01:36:00] Art Bell:  
 All you need is one arm. I mean, for the mouse, right?
