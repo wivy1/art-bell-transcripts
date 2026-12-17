@@ -2434,4 +2434,7 @@ Take care, my friend. We'll do it again.
 Okay, great. Thanks, Art.
 
 [03:28:50] Art Bell:  
-Good night. That should have caused a bit of thought. Well, listen, everybody, we are out of time. Thank you very much. Good radio is good radio, but time's up. Later.
+Good night.
+
+[03:28:52] Art Bell:  
+That should have caused a bit of thought. Well, listen, everybody, we are out of time. Thank you very much. Good radio is good radio, but time's up. Later.
