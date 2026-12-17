@@ -1019,13 +1019,13 @@ Yesterday I had a fax from somebody who said they clearly heard their cat in a c
 Well, no, not really. I've done it occasionally. I've been asked that question a surprising number of times in my lectures. I haven't found anything. I'm finding meows forwards, meows backwards, and barks forwards and barks backwards. So I'm really-that's all I can tell you. You know, if they are speaking a language, then I can't translate it.
 
 [01:09:33] Art Bell:  
-It's their own. I've got you. All right. Another fact says, "Come on, Art. We're all dying to hear Bill and Hillary." Okay. If you've got anything.
+It's their own. I've got you. All right. Another fax says, "Come on, Art. We're all dying to hear Bill and Hillary." Okay. If you've got anything.
 
 [01:09:41] David John Oates:  
-Oh, what? Yeah. Well, I have a wealth of information on Bill, in particular, I'm just having a massive debate here as to how controversial do I get? You know. Well, when
+Oh, what? Yeah. Well, I have a wealth of information on Bill, in particular, I'm just having a massive debate here as to how controversial do I get? You know.
 
 [01:09:52] Art Bell:  
-It comes to Bill Clinton, I don't care.
+Well, when it comes to Bill Clinton, I don't care.
 
 [01:09:53] David John Oates:  
 Yeah, well,
@@ -1034,10 +1034,10 @@ Yeah, well,
 Do what you want to do.
 
 [01:09:55] David John Oates:  
-Let's start off slowly first. Okay. Play a couple of tame examples, and then I'll I will take a little bit of courage and get a little bit heavier. I mean, I've got lots of these. Okay, this is Bill Clinton talking about the day the an American plane was shot down just out by the Cuban waters a couple of months ago. I
+Let's start off slowly first. Okay. Let me play a couple of tame examples, and then I will take a little bit of courage and get a little bit heavier. I mean, I've got lots of these. Okay, this is Bill Clinton talking about the day the an American plane was shot down just out by the Cuban waters a couple of months ago.
 
 [01:10:16] Art Bell:  
-Remember that.
+I remember that.
 
 [01:10:17] David John Oates:  
 Yeah. Okay. This is a fairly tame example.
@@ -1046,7 +1046,10 @@ Yeah. Okay. This is a fairly tame example.
 All charter air travel from the United States to Cuba will be suspended indefinitely.
 
 [01:10:27] David John Oates:  
-And backwards, he says, denounce this evil." Denounce this evil.
+And backwards, he says, "Denounce this evil."
+
+[01:10:32] Bill Clinton (reversed recording):  
+Denounce this evil.
 
 [01:10:33] Art Bell:  
 Oh man,
@@ -1058,7 +1061,7 @@ That was. Denounce this evil. Denounce this evil. Okay, that's
 Holy mackerel. Was that clear?
 
 [01:10:42] David John Oates:  
-Yeah, yeah, that's fairly tame, and he's being quite con con congruent there. Here he is. Here he is on a campaign trail. This was one I just dumped down last week, I think. this is this gets this is still fairly tame. There's nothing personally incriminating here. He's he's talking about he's talking about an 82 year old lady who has helped with the election campaign.
+Yeah, yeah, that's fairly tame, and he's being quite congruent there. Here he is on a campaign trail. This was one I just dumped down last week, I think. This is, this gets, this is still fairly tame. There's nothing personally incriminating here. He's talking about an 82-year-old lady who has helped with the election campaign.
 
 [01:11:05] Art Bell:  
 All right.
@@ -1067,7 +1070,7 @@ All right.
 Example.
 
 [01:11:07] Bill Clinton (recording):  
-There are a lot of people in West Virginia who embody the America I want to see. Dorothy Slack, 82 years old, who's given 1,300 thirteen hundred hours to the Ronald McDonald House.
+There are a lot of people in West Virginia who embody the America I want to see. Dorothy Slack, 82 years old, who's given 1,300 hours to the Ronald McDonald House.
 
 [01:11:18] David John Oates:  
 And backwards he says, "We used id id idiots." Excuse me, I must stutter there. We used idiots, idiots, idiot. Thank you.
@@ -1082,13 +1085,13 @@ Yeah, that's quite clear.
 Yes, it is.
 
 [01:11:36] David John Oates:  
-Okay, let me find let me find some stuff on Vincent
+Okay, let me find some stuff on Vincent Foster.
 
 [01:11:41] Art Bell:  
-Foster. Oh yes, oh please, by all means, oh by all means.
+Oh yes, oh please, by all means, oh by all means.
 
 [01:11:44] David John Oates:  
-Okay, and I mean you know I've got a whole bunch of stuff here. I mean you know there's no one's heard these these have been in my files for years. You know. Okay, here he is talking about the in inverted commas of Winston Foster. Let me just the system's loading up. I'll just pick it up halfway in. I think it's a fairly long forward section. I'm not too sure how much I've got. I haven't played this. I've never played this one publicly. We're just debating it here, and I decided I would.
+Okay, and I mean you know I've got a whole bunch of stuff here. I mean you know there's no one's heard these have been in my files for years. You know. Okay, here he is talking about the suicide, in inverted commas, of Vincent Foster. Let me just see, the system's loading up. I'll just pick it up halfway in. I think it's a fairly long forward section. I'm not too sure how much I've got. I haven't played this. I've never played this one publicly. We're just debating it here, and I decided I would.
 
 [01:12:19] Art Bell:  
 All right.
@@ -1108,16 +1111,16 @@ Okay, and backwards he says. Now this is fairly long, so I'll read it out to you
 [01:13:03] Art Bell:  
 Alright.
 
-[01:13:05] Bill Clinton (recording):  
+[01:13:05] Bill Clinton (reversed recording):  
 Silly hit nerves are worn. They killed to stay, get out of it. Silly hit nerves are worn. They killed to stay, get out of it.
 
 [01:13:21] Art Bell:  
 Okay, now that one was not as clear to me.
 
 [01:13:23] David John Oates:  
-Right. Let me. Okay. Yeah, it's fairly long. That's the trouble. Let me. Let me just turn the treble up. We'll do it one more time and see when we get when we get into the long ones. It gets a bit tough. Let's try again.
+Right. Let me. Okay. Yeah, it's fairly long. That's the trouble. Let me just turn the treble up. We'll do it one more time and see when we get into the long ones. It gets a bit tough. Let's try again.
 
-[01:13:37] Bill Clinton (recording):  
+[01:13:37] Bill Clinton (reversed recording):  
 Silly hit.
 
 [01:13:42] David John Oates:  
@@ -1139,7 +1142,7 @@ Right. Okay. Essentially, what I'm getting,
 Well, now, now again, David, I understand that it's a matter of ear calibration. Correct. I work for the County of Monterey, California, as a 911 dispatcher. All right. And for weeks before they would allow you to begin work, they would require that you literally sit there with a pair of headphones next to a real dispatcher, a full dispatcher, and listen because, frankly, you things were occurring so rapidly and you were trying to keep track of so much that your ear wasn't calibrated, and you literally didn't hear things. And so they had you sit there for weeks in training, learning how to hear it.
 
 [01:14:25] David John Oates:  
-Right, and that's exactly what I do with with with reverse speech training as well. It's literally sitting down for hundreds and hundreds of hours, getting used to the different sounds of backward speech. It takes it takes it takes a long time.
+Right, and that's exactly what I do with reverse speech training as well. It's literally sitting down for hundreds and hundreds of hours, getting used to the different sounds of backward speech. It takes a long time.
 
 [01:14:42] Art Bell:  
 All right, for the sake of an audience that doesn't have a greatly calibrated ear, some of your earlier ones were just incredible. You know, you know which ones are most easily heard.
