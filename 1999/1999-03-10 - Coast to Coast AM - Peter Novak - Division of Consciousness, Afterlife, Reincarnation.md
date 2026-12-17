@@ -1038,7 +1038,7 @@ And I think that could very well be the conscious mind when it's separated from 
 It might not even know it's dead.
 
 [01:30:33] Peter Novak:  
-Right. It wouldn't know much of it. It wouldn't be able to make sense out of anything that it saw, wandering aimlessly, lost, confused. That's it's very commonly reported type of ghost, not as common as the other one, of course.
+Right. It wouldn't know much of anything. It wouldn't be able to make sense out of anything that it saw, wandering aimlessly, lost, confused. That's it's very commonly reported type of ghost, not as common as the other one, of course.
 
 [01:30:50] Art Bell:  
 That makes all the sense in the world. So, what kind of transition did you make in your own mind as you began investigating all of this? Do you think that you arrived at the conclusions you arrived at because you wanted to, or because of objective research? You understand the nature of that question. Obviously, you were emotionally impacted by the suicide of your wife, and so have you ever wondered yourself, Peter, whether your conclusions are a result of your experience?
@@ -1329,7 +1329,7 @@ No, I didn't because it freaked me out so bad and it was bothering her too. And 
 Brenda. Thank you. That is remarkable. That is really remarkable, and it certainly would scream for more research. West of the Rockies, you're on the air with Peter Novak. Hi.
 
 [01:50:28] Caller 10:  
-Evening, Art. Personally, like to share my thoughts with Richard.
+Good evening, Art. Firstly, I'd like to say my thoughts are with Richard.
 
 [01:50:32] Art Bell:  
 Thank you.
