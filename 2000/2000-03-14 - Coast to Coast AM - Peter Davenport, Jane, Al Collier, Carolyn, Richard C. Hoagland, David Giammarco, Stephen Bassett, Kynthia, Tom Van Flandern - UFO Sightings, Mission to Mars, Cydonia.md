@@ -1316,7 +1316,13 @@ Obviously over the years and behind the scenes of that, glad to have you on the 
 Thank you, Art. Thank you, everyone.
 
 [01:51:26] Art Bell:  
-Good night, Kynthia. Good night, Kynthia. All right. When we come back, Richard C. Hoagland and Thomas Van Flandern will continue. I'm Art Bell from the High Desert. This is Coast to Coast and Beyond AM.
+Good night, Kynthia.
+
+[01:51:26] Richard C. Hoagland:  
+Good night, Kynthia.
+
+[01:51:28] Art Bell:  
+All right. When we come back, Richard C. Hoagland and Thomas Van Flandern will continue. I'm Art Bell from the High Desert. This is Coast to Coast and Beyond AM.
 
 [01:52:27] Ross Mitchell:  
 5-5-0-3-3. First-time callers may reach Art at 1-7-7-5-7-2-7-12-22, or use the wildcard line at 1-7-7-5-7-2-7-12-95. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
