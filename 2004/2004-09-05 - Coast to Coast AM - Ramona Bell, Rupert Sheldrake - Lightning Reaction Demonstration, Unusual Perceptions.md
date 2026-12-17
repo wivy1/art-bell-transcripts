@@ -639,7 +639,7 @@ Yes.
 [01:12:42] Rupert Sheldrake:  
 We film them so that we know exactly when the dog starts waiting. On about eighty-five percent of the occasions, the dog goes and waits. Doesn't just start any old time; it starts when the owner decides to come home. So it's responding to her intention even before she's got in the car or taxi.
 
-[01:13:01] Unknown Speaker 4:  
+[01:13:01] Art Bell:  
 Wow!
 
 [01:13:02] Rupert Sheldrake:  
@@ -891,7 +891,7 @@ Yes,
 [01:45:07] Rupert Sheldrake:  
 In the business world where you have to make decisions with incomplete information, you know you have to hire people, fire them, you have to guess with the way the markets are going to go, you have to have a feeling of whether something's going to work out or not.
 
-[01:45:21] Unknown Speaker 5:  
+[01:45:21] Unknown Speaker 4:  
 Right.
 
 [01:45:21] Rupert Sheldrake:  
@@ -1017,7 +1017,7 @@ Well,
 [02:00:32] Rupert Sheldrake:  
 There were twenty different words, and we did seventy-two trials with in which the parrot said one of these key words. The success rate was about thirty-five percent. I mean, it was way, way above chance. Oh yes, hugely significant. So, we well, we had all the videotapes independently transcribed. We had a professor of statistics independently do the statistics. It's hugely significant. This was published recently in the Journal of Scientific Exploration. So, it's also described in my book, The Sense of Being Stared At. So, these experiments worked in the sense they gave dramatically good evidence for telepathy. This parrot was much better than most human subjects in telepathy tests. And you know, the whole thing's on film, so we've got the entire experiment objectively recorded. So, I think that the evidence for this parrot being telepathic is overwhelmingly strong, and it's probably the most remarkable case of animal telepathy I've ever come across.
 
-[02:01:37] Unknown Speaker 6:  
+[02:01:37] Unknown Speaker 5:  
 Whew!
 
 [02:01:37] Art Bell:  
@@ -1143,7 +1143,7 @@ All right. I wish now to allow the audience to ask a couple of questions. So I'm
 [02:21:54] Caller 9:  
 Hello.
 
-[02:21:55] Unknown Speaker 7:  
+[02:21:55] Art Bell:  
 Hi.
 
 [02:21:55] Caller 9:  
@@ -1329,7 +1329,7 @@ That is strange, but I've heard of it, even experienced it. Yes.
 [02:39:37] Caller 11:  
 Yeah. Well, I've even found like an earring in a silverware drawer and strange stuff like.
 
-[02:39:41] Unknown Speaker 8:  
+[02:39:41] Unknown Speaker 6:  
 Okay.
 
 [02:39:43] Caller 11:  
