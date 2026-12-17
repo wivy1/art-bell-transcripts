@@ -112,11 +112,8 @@ Obviously, most of the important work in this area then is going to go on with r
 [00:20:05] Richard Berendzen:  
 Yes, absolutely. The problem with optical light is that you cannot transmit it over vast distances of the galaxy. It's blocked too easily by gas and dust, and the galactic plane, whereas radio is not. You also have all kinds of problems about keeping a collimated beam. Radio is really advantageous over all of those. It's so easy to transmit.
 
-[00:20:27] Unknown Speaker 1:  
-Yes,
-
 [00:20:27] Art Bell:  
-Doctor, I've got a question with regard to possible radio reception. When we get back in just a moment.
+Yes, Doctor, I've got a question with regard to possible radio reception. When we get back in just a moment.
 
 [00:21:13] Art Bell:  
 My guest, Dr. Richard Berendzen. He's a physicist, something of an astronomer. He's been connected with SETI, and and we're talking about that, and we'll get back to that in just a moment. Back now to Dr. Berendzen. Welcome back. Good. Doctor, I'm a ham radio operator, so I understand a little bit about the radio spectrum, and the lower frequencies, of course, tend to pretty much bounce off the ionosphere and return to Earth. That which we're on now, AM radio, does it very well at night. Short wave frequencies do it, and not until you get up, oh, I don't know, into at least VHF, can you be assured that it'll pass through the ionosphere and keep going out to space. Now, the center of my question here is, what are the most likely frequencies to listen to that would arrive, you know, make it across all this space and make it to Earth. Where would you listen?
@@ -124,14 +121,14 @@ My guest, Dr. Richard Berendzen. He's a physicist, something of an astronomer. H
 [00:22:36] Richard Berendzen:  
 Well, where most of the listening has occurred is close to 21 centimeters, which is about 1420 megacycles.
 
-[00:22:42] Unknown Speaker 2:  
-Really,
+[00:22:42] Art Bell:  
+Really?
 
 [00:22:43] Richard Berendzen:  
-And the reason for that is that that is where hydrogen, the most abundant element in the universe, has its own natural signal. And so the logic is that if nature is sending a signal in that frequency band, wherever beings happen to be elsewhere in the universe, if they knew as much as we knew, they would surely be aware of that particular radiation. And so it might be sort of a natural beacon throughout the cosmos. With respect to our atmosphere, we have to be very cautious because an atmosphere elsewhere, an ionosphere elsewhere might be different from ours. Well,
+And the reason for that is that that is where hydrogen, the most abundant element in the universe, has its own natural signal. And so the logic is that if nature is sending a signal in that frequency band, wherever beings happen to be elsewhere in the universe, if they knew as much as we knew, they would surely be aware of that particular radiation. And so it might be sort of a natural beacon throughout the cosmos. With respect to our atmosphere, we have to be very cautious because an atmosphere elsewhere, an ionosphere elsewhere might be different from ours.
 
 [00:23:18] Art Bell:  
-That's true.
+Well, that's true.
 
 [00:23:18] Richard Berendzen:  
 And so we have to have sort of a universal mode of communication.
@@ -163,11 +160,8 @@ I don't I don't I don't buy that kind of thinking at all. First of all, it may o
 [00:25:48] Art Bell:  
 Just before you answer that, here on Earth, when we have contacted very old peoples, we have generally subverted what culture they have. I don't want to necessarily say we've enslaved them, though in past times we've done that. In other words, greater technological societies have a way of what's the word I'm searching for subverting lesser ones. What makes you think that wouldn't happen in this case?
 
-[00:26:19] Unknown Speaker 3:  
-Oh,
-
-[00:26:20] Richard Berendzen:  
-It could. Or we could be we could consume for dinner, or we could be put in a jar, or we could be put in a zoo. I mean, there's all kinds of possibilities. Or maybe we would be considered something benign, and they would be advanced enough to where they would not be so bellicose as we and our earthly tendencies tend to be. I just don't know. But with respect to fearing something from elsewhere, one of the things that astronomers I think seem to relish a great deal, and I participate in this too, is warning the American people about the potentiality of real doom and disaster. When the comet Shoemaker-Levy nine, for example, plowed into Jupiter a couple of years ago, Many of us pointed out that that could, in fact, have occurred here on Earth, and indeed has in past occurred here on Earth, and that's probably what led to the end of the dinosaurs 65 million years ago.
+[00:26:19] Richard Berendzen:  
+Oh, it could. Or we could be we could consume for dinner, or we could be put in a jar, or we could be put in a zoo. I mean, there's all kinds of possibilities. Or maybe we would be considered something benign, and they would be advanced enough to where they would not be so bellicose as we and our earthly tendencies tend to be. I just don't know. But with respect to fearing something from elsewhere, one of the things that astronomers I think seem to relish a great deal, and I participate in this too, is warning the American people about the potentiality of real doom and disaster. When the comet Shoemaker-Levy nine, for example, plowed into Jupiter a couple of years ago, Many of us pointed out that that could, in fact, have occurred here on Earth, and indeed has in past occurred here on Earth, and that's probably what led to the end of the dinosaurs 65 million years ago.
 
 [00:27:11] Art Bell:  
 What they call the K-T event.
@@ -223,7 +217,7 @@ Okay, you take the traditional position that there was what is known as the Big 
 [00:33:34] Richard Berendzen:  
 No, nothing. I I think the modern the answer of the modern cosmologists is that there was no time before the Big Bang. You know, intuition tells you that time has existed forever, that it's infinite and it had no beginning. But stop and and consider that, challenge that assumption for a moment.
 
-[00:33:54] Unknown Speaker 4:  
+[00:33:54] Art Bell:  
 Right.
 
 [00:33:55] Richard Berendzen:  
@@ -262,11 +256,8 @@ Oh, they're just awe inspiring.
 [00:36:32] Art Bell:  
 They are. They really are. There, I've never in my life seen anything like those photographs.
 
-[00:36:37] Unknown Speaker 5:  
-Isn't
-
 [00:36:37] Richard Berendzen:  
-That something? It's very difficult for me to look at that and think it's just random, absolute chance. But that's a personal point of view. So yes, I do believe that there is some higher form that I understand, and if you wish to call it God, that's fine.
+Isn't that something? It's very difficult for me to look at that and think it's just random, absolute chance. But that's a personal point of view. So yes, I do believe that there is some higher form that I understand, and if you wish to call it God, that's fine.
 
 [00:36:52] Art Bell:  
 Okay, I've got a story here that basically says astronomers are now puzzled by the age of stars, and they seem to have found some stars that are one to one point five billion years older, they say, than the universe itself ought to be. And under the model that you have described, that would be impossible.
@@ -578,16 +569,7 @@ Hi, Jerry.
 Yeah, Doctor, you just hit just about on the question I was going to ask. Why don't we take when we know some of these asteroids and these comets are coming by in our close in our proximity? Why don't we hitch a ride on these asteroids or comets with a beeping device or some type of sensor device that can send back data to the United to the United States to the world to us here on their travels?
 
 [01:10:21] Richard Berendzen:  
-Actually, that's a that's a really a very good point, Jerry. And indeed, we intend to do that. And one of the things which is on the drawing board to do early in the next century is to send a craft. Think about this; it's really the stuff of romance to fly alongside a comet. A comet, as you know, is this iceberg which is in orbit around the sun. And as it approaches the sun, it begins to defrost and forms this long filamentary tail, which can stretch tens of millions of miles. Well, we flew through Halley's comet in 1986, or rather, the Europeans did. But this would give us a case, a chance, actually, to fly along with it throughout its entire course. We have just not yet studied very well these near Earth passing objects, and we really should because it's a terrific opportunity, and they could be life threatening as well as life giving. Some of the organic material in your body came from comets that fell on Earth, and the next time you get a drink of water, ask yourself where did the water come from,
-
-[01:11:20] Unknown Speaker 4:  
-And
-
-[01:11:20] Unknown Speaker 6:  
-You
-
-[01:11:20] Richard Berendzen:  
-Say, well, it came from the reservoir. Yeah, and where did it come from? Well, it came from the rain, and where did it come from? What came from volcanoes that blew it out of the center of the Earth? But where did it come from? Well, we think we think about. You know, like much of it, in fact, came from comets falling on Earth,
+Actually, that's a that's a really a very good point, Jerry. And indeed, we intend to do that. And one of the things which is on the drawing board to do early in the next century is to send a craft. Think about this; it's really the stuff of romance to fly alongside a comet. A comet, as you know, is this iceberg which is in orbit around the sun. And as it approaches the sun, it begins to defrost and forms this long filamentary tail, which can stretch tens of millions of miles. Well, we flew through Halley's comet in 1986, or rather, the Europeans did. But this would give us a case, a chance, actually, to fly along with it throughout its entire course. We have just not yet studied very well these near Earth passing objects, and we really should because it's a terrific opportunity, and they could be life threatening as well as life giving. Some of the organic material in your body came from comets that fell on Earth, and the next time you get a drink of water, ask yourself where did the water come from, and you say, well, it came from the reservoir. Yeah, and where did it come from? Well, it came from the rain, and where did it come from? What came from volcanoes that blew it out of the center of the Earth? But where did it come from? Well, we think we think about. You know, like much of it, in fact, came from comets falling on Earth,
 
 [01:11:36] Caller 3 (Jerry):  
 Like like the the comet that they just found. They didn't know where it came from, or comets that we know come by every two two thousand years or so. Why not hitch a ride on one of those? Because they go so far out into the solar system, and the data and stuff like that that it could retrieve while traveling and send back that data to Earth.
@@ -625,11 +607,8 @@ I'm not sure whether anybody's thought about this, but I would like to ask Dr. B
 [01:14:26] Richard Berendzen:  
 Well, that's certainly been an interesting hypothesis. It's one that Stephen Hawking in England has written about. It would require extraordinary conditions, and the only time we know of that those kind of extraordinary conditions to have caused such a thing would have been during the Big Bang itself.
 
-[01:14:43] Unknown Speaker 4:  
-And
-
-[01:14:44] Richard Berendzen:  
-So Hawking's has done the computations, and others have too, which has suggested that given the exceptional blast of radiation that we think occurred then, in theory there could be very miniature black holes, which would be tiny things, not the mass of a star, but much, much smaller. So far, none have been found, but they're fascinating to think about because they could be anywhere. They could be floating right through our own Earth.
+[01:14:43] Richard Berendzen:  
+And so Hawking's has done the computations, and others have too, which has suggested that given the exceptional blast of radiation that we think occurred then, in theory there could be very miniature black holes, which would be tiny things, not the mass of a star, but much, much smaller. So far, none have been found, but they're fascinating to think about because they could be anywhere. They could be floating right through our own Earth.
 
 [01:15:10] Art Bell:  
 Well, that's my next question. If we should run into even a miniature black hole, theoretically, what would happen?
@@ -764,22 +743,13 @@ Okay, I'll buy that. I'm an American and a Canadian, so I can work both sides of
 Why? You know, that's a good question. Why do you choose to live where you live, Stan?
 
 [01:24:47] Stanton Friedman:  
-Well, after all, I live near San Francisco. Doesn't everybody move from there to Fredericton, New Brunswick? It's easy. Art, my wife's from this part of the world. She's one of nine kids, and there are a lot of family back here. There was none in Northern California, and yeah, people say, gee whiz, the winters are rough. Well, they're not too bad. We have two seasons here: winter and two months of poor sleetin', and it's a great place to raise a family. And you know, I really don't miss some of the California advantages like big earthquakes, drive-by shootings, drugs, smog. I
-
-[01:25:23] Unknown Speaker 4:  
-Don't
-
-[01:25:23] Stanton Friedman:  
-Need to tell you about living away from some of the advantages of big city life.
+Well, after all, I live near San Francisco. Doesn't everybody move from there to Fredericton, New Brunswick? It's easy. Art, my wife's from this part of the world. She's one of nine kids, and there are a lot of family back here. There was none in Northern California, and yeah, people say, gee whiz, the winters are rough. Well, they're not too bad. We have two seasons here: winter and two months of poor sleetin', and it's a great place to raise a family. And you know, I really don't miss some of the California advantages like big earthquakes, drive-by shootings, drugs, smog. I don't need to tell you about living away from some of the advantages of big city life.
 
 [01:25:28] Art Bell:  
 Yes,
 
-[01:25:28] Unknown Speaker 7:  
-And
-
 [01:25:28] Stanton Friedman:  
-I travel all over the place anyway, and I'm near the American border, and I mention that because my post office box is in Maine, and people say, " Well, wait a minute, wait a minute. You said New Brunswick, you give out an address in Maine. What, you know, what's going on here?" Well, it's convenient and close, and Americans don't know postage is higher to Canada than
+And I travel all over the place anyway, and I'm near the American border, and I mention that because my post office box is in Maine, and people say, " Well, wait a minute, wait a minute. You said New Brunswick, you give out an address in Maine. What, you know, what's going on here?" Well, it's convenient and close, and Americans don't know postage is higher to Canada than
 
 [01:25:47] Art Bell:  
 Sure
@@ -1001,16 +971,10 @@ Obviously, he's not seeking attention. It's in my gray basket, maybe. Now, I bet
 He also mentioned having seen bodies. Now, I his story was known by Len Stringfield, who's dead now. But this was one of fifty stories Len had about crashed saucers. And I managed to locate Pappy's wife. Len wouldn't give me the address to protect her identity, and she told me what he had told her. And she was on the Unsolved Mysteries program in 1989.
 
 [01:46:17] Stanton Friedman:  
-After the program, which was only seen by 28 million people, she found out that another old buddy of Pappy's. I mean, I'd already gotten the names of several of his people, and one of them had confirmed as World War II bombardier that Pappy had told them the story. But after the program was on, another one, a dentist, mind you, came forward. He, a mutual friend, and he told Saffo and I talked to him. Not only had Pappy told him the story in 1978 on his honor as a former Navy officer, not to talk about it, which he didn't, but in 1979 he actually handed him a piece of the material,
+After the program, which was only seen by 28 million people, she found out that another old buddy of Pappy's. I mean, I'd already gotten the names of several of his people, and one of them had confirmed as World War II bombardier that Pappy had told them the story. But after the program was on, another one, a dentist, mind you, came forward. He, a mutual friend, and he told Saffo and I talked to him. Not only had Pappy told him the story in 1978 on his honor as a former Navy officer, not to talk about it, which he didn't, but in 1979 he actually handed him a piece of the material, which unfortunately he took back and we haven't been able to find. But when you have a dentist telling you about this and what the material felt like and stuff, as Pappy had a piece, remembering the GI attitudes of World War II, if it moves, grab it.
 
-[01:46:57] Unknown Speaker 4:  
-Which
-
-[01:46:58] Stanton Friedman:  
-Unfortunately he took back and we haven't been able to find. But when you have a dentist telling you about this and what the material felt like and stuff, as Pappy had a piece, remembering the GI attitudes of World War II, if it moves, grab
-
-[01:47:14] Unknown Speaker 4:  
-It. Yes, sir.
+[01:47:14] Art Bell:  
+Yes, sir.
 
 [01:47:15] Stanton Friedman:  
 Other people must have had pieces as well, especially from the Corona site where there was debris all over the place.
@@ -1018,7 +982,7 @@ Other people must have had pieces as well, especially from the Corona site where
 [01:47:22] Art Bell:  
 All right. So it is reasonable to assume that people could have slipped them into pockets. People could have in
 
-[01:47:29] Unknown Speaker 8:  
+[01:47:29] Unknown Speaker 1:  
 Their
 
 [01:47:29] Stanton Friedman:  
@@ -1040,13 +1004,7 @@ Semiconductor. Fifty years ago, we couldn't even have analyzed it well enough to
 Exactly.
 
 [01:50:15] Stanton Friedman:  
-And so it takes a lot of digging to come up with something. And also, there's a complication. I worked on classified nuclear programs. We often used exotic materials, things like lithium hydride, boron carbide, beryllium oxide, a tungsten, rhenium. I mean, weird stuff. Now, it may well be that there are special alloys created, special structures for various military programs that the average good scientist in the lab knows nothing about. And so you have to be very careful before you say this is odd. Therefore, extraterrestrial. You got to get somebody who can say, well, no, we didn't use that in our latest laser weapons device,
-
-[01:51:01] Unknown Speaker 9:  
-Stuff
-
-[01:51:03] Stanton Friedman:  
-Like that. So it's a long, difficult process.
+And so it takes a lot of digging to come up with something. And also, there's a complication. I worked on classified nuclear programs. We often used exotic materials, things like lithium hydride, boron carbide, beryllium oxide, a tungsten, rhenium. I mean, weird stuff. Now, it may well be that there are special alloys created, special structures for various military programs that the average good scientist in the lab knows nothing about. And so you have to be very careful before you say this is odd. Therefore, extraterrestrial. You got to get somebody who can say, well, no, we didn't use that in our latest laser weapons device, stuff like that. So it's a long, difficult process.
 
 [01:51:05] Art Bell:  
 Yes, it is, and it's been underway for a while. I spoke with Linda Moulton Howe earlier today, and she has been looking very carefully into the bismuth industry, such as it is, and has yet found no application. And she's talked to some fairly, you know, heavyweights
@@ -1130,10 +1088,10 @@ No.
 Who it is? But he's a
 
 [01:57:56] Stanton Friedman:  
-Biologist, isn't
+Biologist, isn't he?
 
 [01:57:57] Art Bell:  
-He? And he's a very well thought of and qualified. I don't want to say any more than that.
+And he's a very well thought of and qualified. I don't want to say any more than that.
 
 [01:58:03] Stanton Friedman:  
 Yeah.
@@ -1141,11 +1099,8 @@ Yeah.
 [01:58:03] Art Bell:  
 But that that he's
 
-[01:58:05] Unknown Speaker 10:  
-Donating
-
-[01:58:06] Stanton Friedman:  
-His time.
+[01:58:05] Stanton Friedman:  
+Donating his time.
 
 [01:58:06] Art Bell:  
 That's right.
@@ -1163,13 +1118,10 @@ But this work does not come cheap.
 So at the end of the investigation, and I'll tell you, Stan. I turned it over to Linda. It's not. I'll tell you, Stan. It's not such a blessing getting materials like this. At first, you think, Wow, this is really cool. This is great. You quickly realize, from several points of view, that it's not such a blessing as you might imagine it is, and the world begins to come toward you with all kinds of criticisms and boy, I'll see you know. So it's been a little rough going, but I'm committed to keep going, and I'm glad we did, or else we never would have come to the point we are we are at now, which is a fascinating point. And I suppose at the end of this, if the anomalies remain unanswered, then you go out and you look for funding, and you get the kind of work done that you just talked about.
 
 [01:59:19] Stanton Friedman:  
-Well, there is something else, but I hope the guy who sent the stuff in is listening. You know, when I first read the first letter you got, my thought was science fiction, and it sounds science fiction. I hate to say that, but it's true. If we could work more on the other end, that is the provenance. If we could find out who his grandfather was and establish that that person was indeed at Roswell, I've got a copy of the base yearbook, and there's a lot of checking you can do on people. I've located lots of people and records on them and stuff. That would give us, even without going public with that, getting a certified notarized statement from somebody that they have checked the records and so forth that the party of the first part was indeed at Roswell and and that sort of thing that would give us a real leg up because not knowing who got it or how he got it there's a story there but we don't know who the person was I that would make life a great deal simpler and for example suppose he had picked up pieces of strange material at some other site entirely where they were testing the latest in rocket systems or lord knows what that would be very different from being involved with Roswell
+Well, there is something else, but I hope the guy who sent the stuff in is listening. You know, when I first read the first letter you got, my thought was science fiction, and it sounds science fiction. I hate to say that, but it's true. If we could work more on the other end, that is the provenance. If we could find out who his grandfather was and establish that that person was indeed at Roswell, I've got a copy of the base yearbook, and there's a lot of checking you can do on people. I've located lots of people and records on them and stuff. That would give us, even without going public with that, getting a certified notarized statement from somebody that they have checked the records and so forth that the party of the first part was indeed at Roswell and and that sort of thing that would give us a real leg up because not knowing who got it or how he got it there's a story there but we don't know who the person was I that would make life a great deal simpler and for example suppose he had picked up pieces of strange material at some other site entirely where they were testing the latest in rocket systems or lord knows what that would be very different from being involved with Roswell.
 
-[02:00:40] Unknown Speaker 4:  
-All
-
-[02:00:41] Unknown Speaker 11:  
-Right
+[02:00:40] Art Bell:  
+All right.
 
 [02:00:41] Stanton Friedman:  
 I will say this if he actually heard about this your source back in the early 70s, which is how the story goes, that was before I first talked to Marcel in 78. Even Lydia Slupsky's story about the the military or the FBI shutting down transmission of a story from Roswell to Albuquerque on this, that was I heard in the early 70s. That would make life a great deal easier and might make it simpler to get somebody to come forth with the money to do the job properly.
@@ -1261,7 +1213,7 @@ John Mack was also down there, wasn't he?
 [02:08:03] Stanton Friedman:  
 Well, that's what I was going to add, and we found out that John Mack had been down there, met with some of the witnesses.
 
-[02:08:09] Unknown Speaker 12:  
+[02:08:09] Art Bell:  
 Wow.
 
 [02:08:10] Stanton Friedman:  
@@ -1289,28 +1241,16 @@ No genitals. apparently, from what we heard, no clothes, and the beings-I'll use
 Some sort of state of shock.
 
 [02:10:08] Stanton Friedman:  
-Yeah, seemingly, and more than one creature. And the initial report involved three young ladies, two sisters, ages what, fourteen and sixteen, I think. No, twenty-two. Yeah, the two girls were fourteen and sixteen. They had a friend with them who was twenty-two. All
+Yeah, seemingly, and more than one creature. And the initial report involved three young ladies, two sisters, ages what, fourteen and sixteen, I think. No, twenty-two. Yeah, the two girls were fourteen and sixteen. They had a friend with them who was twenty-two.
 
 [02:10:27] Art Bell:  
-Right.
+All right.
 
 [02:10:28] Stanton Friedman:  
 And they were walking home, go past an empty lot. They look over, and one of the girls at first thought it was a statue. Here's a creature bent down, seemingly in distress, not moving or anything, and they screamed. I mean, you know,
 
-[02:10:45] Art Bell:  
-There
-
-[02:10:46] Stanton Friedman:  
-Are three bumps on the head as well,
-
-[02:10:48] Unknown Speaker 13:  
-Incidentally,
-
-[02:10:49] Art Bell:  
-And
-
-[02:10:49] Stanton Friedman:  
-Relatively large feet, and crouched down, and the girls scream, and one of them thought it might be the devil because it sounds a little, you know, red eyes, bumps on the head, the whole business.
+[02:10:45] Stanton Friedman:  
+There are three bumps on the head as well, incidentally, and relatively large feet, and crouched down, and the girls scream, and one of them thought it might be the devil because it sounds a little, you know, red eyes, bumps on the head, the whole business.
 
 [02:11:01] Art Bell:  
 I understand.
@@ -1482,11 +1422,8 @@ Yeah. Hi. My name is Olaf from Los Angeles, and I had a statement regarding you 
 [02:24:28] Stanton Friedman:  
 Such rumors have been swirling around for more than a decade right there in Las Vegas or Dulce or other places Area 51 Groom Lake you name it I've heard these stories I've heard the claims at best it's in my gray basket I won't discount them. I won't say it can't be. It isn't, et cetera. But I have yet to see any convincing evidence that it is. And I recognize people are going to say, " Well, how about Bob Lazar?" And I hate to say it. I've done a lot of checking on Mr. Lazar. He is not a scientist. No degrees from anywhere. He didn't go to MIT or Caltech. He was not a scientist for Los Alamos. It's kind of a sad tale, and his UFO propulsion scheme won't work either. And I bring this up because I was on a Larry King show out of the desert. There.
 
-[02:25:18] Unknown Speaker 14:  
-Oh,
-
-[02:25:19] Art Bell:  
-I remember that desk out in the middle of the desert. Yeah,
+[02:25:18] Art Bell:  
+Oh, I remember that desk out in the middle of the desert. Yeah,
 
 [02:25:22] Stanton Friedman:  
 Really crazy setting. I mean, I've never done such an exotic.
@@ -1498,7 +1435,7 @@ Was it getting cold out there, Stan?
 Yeah,
 
 [02:25:29] Stanton Friedman:  
-It was. started at 5 p.m. local time. That was October 1st, 1994. However,
+It was. Started at 5 p.m. local time. That was October 1st, 1994. However,
 
 [02:25:35] Art Bell:  
 Right
@@ -1554,7 +1491,7 @@ All right. All right. West of the Rockies, you're on the air with Stanton Friedm
 [02:31:05] Caller 6 (Carol):  
 Hi, Art. Hi, Stanton. Hi. Hi. This is Carol from Los Angeles. I spoke to you about 26 years ago when I saw a flying.
 
-[02:31:15] Unknown Speaker 4:  
+[02:31:15] Unknown Speaker 2:  
 Yeah.
 
 [02:31:16] Caller 6 (Carol):  
@@ -1564,10 +1501,10 @@ When I saw a flying saucer here on, off of Melrose on La Brea.
 My goodness.
 
 [02:31:23] Caller 6 (Carol):  
-And you made you sent me papers and I had to fill them out. The whole thing. You asked how big it was, and the color and the speed it when it went off. You know when it flew off. Yes, and I did
+And you made you sent me papers and I had to fill them out. The whole thing. You asked how big it was, and the color and the speed it when it went off. You know when it flew off.
 
 [02:31:36] Stanton Friedman:  
-Live in the area at that time.
+Yes, and I did live in the area at that time.
 
 [02:31:38] Caller 6 (Carol):  
 You did.
@@ -1576,10 +1513,10 @@ You did.
 Yes.
 
 [02:31:40] Caller 6 (Carol):  
-Yes, I know you were either in Hermosa Beach or Manhattan
+Yes, I know you were either in Hermosa Beach or Manhattan Beach.
 
 [02:31:44] Stanton Friedman:  
-Beach. Redondo.
+Redondo.
 
 [02:31:46] Caller 6 (Carol):  
 Redondo.
@@ -1592,7 +1529,7 @@ I remember because I had your home phone number. You had mine. We used to corres
 
 But the question I have for you, Art, also is what color when when you Stanton asked me what it looked like that I saw how big it was and so forth because it was going around but it was standing still and it was as high as a two story building. It was high up. I mean, not big that way.
 
-[02:32:34] Unknown Speaker 4:  
+[02:32:34] Unknown Speaker 2:  
 Yes. Yes.
 
 [02:32:35] Caller 6 (Carol):  
@@ -1617,11 +1554,9 @@ All right. Well, the aluminum portions were fairly shiny, and the bismuth and ma
 Good morning, Art, longtime listener, and I must tell you that today's show has been one of the best that I've heard so far. I would like to, if possible, get some information from Stan in regards to this story out of Brazil. I myself am Portuguese, speak Portuguese, and read Portuguese, and am interested in trying to obtain this story that he's referring to from there, he mentioned a magazine that featured, I believe, a six-page. Yes. That
 
 [02:33:55] Stanton Friedman:  
-I can tell you the name of that and the date. It's Isto É, and pardon my pronunciation, I S T O E. Isto É magazine, which is published in São Paulo, it was the May twenty-second issue, and I can even give you an address for the magazine. I don't know the cost of the magazine, to be, to tell you the truth. It's rua William Spears, one thousand. Strange name for a Brazilian street, Lapa, L A P A. E P colon o five o six seven dash nine hundred, Sao Paulo, S P. That's the state for the listeners, Brazil. And that was the May twenty second issue. Now I don't know whether that magazine might be available at foreign publications or a library in the
+I can tell you the name of that and the date. It's Isto É, and pardon my pronunciation, I S T O E. Isto É magazine, which is published in São Paulo, it was the May twenty-second issue, and I can even give you an address for the magazine. I don't know the cost of the magazine, to be, to tell you the truth. It's rua William Spears, one thousand. Strange name for a Brazilian street, Lapa, L A P A. E P colon o five o six seven dash nine hundred, Sao Paulo, S P. That's the state for the listeners, Brazil. And that was the May twenty second issue. Now I don't know whether that magazine might be available at foreign publications or a library in the area.
 
 [02:34:55] Caller 7:  
-Area.
-
 I really don't know. I have daily contact with journalists out of Brazil. This is I have heard of the story, so I'm I believe I can get it directly from them. The city in which that this transpired in, I heard you mention it. I am not familiar with the city.
 
 [02:35:14] Stanton Friedman:  
