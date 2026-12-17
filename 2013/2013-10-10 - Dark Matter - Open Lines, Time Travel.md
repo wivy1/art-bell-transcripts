@@ -61,10 +61,10 @@ Okay, I appreciate it. All right, thanks.
 That's all you need.
 
 [00:10:56] Caller 1:  
-Yes. A
+Yes.
 
 [00:10:57] Art Bell:  
-Website. Okay. All right. Well, that was easy. Somebody send it to me in the wormhole. I'm trying to think of it. I've heard it a million times, and it just won't come. You'll get old. You'll see. Hello there, Dark Matter. You're on the air.
+A website. Okay. All right. Well, that was easy. Somebody send it to me in the wormhole. I'm trying to think of it. I've heard it a million times, and it just won't come. You'll get old. You'll see. Hello there, Dark Matter. You're on the air.
 
 [00:11:13] Caller 2 (Benjamin):  
 Hi, this Benjamin Baron.
