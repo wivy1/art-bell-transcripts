@@ -3002,4 +3002,7 @@ Thank you. Have us back.
 Thank you.
 
 [03:27:30] Art Bell:  
-Oh, we definitely will. All right. Later. Yeah, we've got calls and calls and calls and calls. All right, everybody, take care. It has been kind of spooky, frankly, really spooky, and I was glad to be able to present it to you, with the clarity of satellite radio. Now I don't know if that served you to be more informed, or perhaps a little more scared than you were previously. But it is clear. Don't forget we've got the Art's Parts, Art's Parts. That's coffee mugs, t-shirts, that kind of thing. Just got it start the other day, but it's at `artbell.com`. Once again, it's called Art's Parts, and it's at `artbell.com`. Between now and tomorrow, I hope you all recover and have a great night. It's been my pleasure. Ciao.
+Oh, we definitely will. All right. Later. Yeah, we've got calls and calls and calls and calls. All right, everybody, take care. It has been kind of spooky, frankly, really spooky, and I was glad to be able to present it to you, with the clarity of satellite radio. Now I don't know if that served you to be more informed, or perhaps a little more scared than you were previously. But it is clear. Don't forget we've got the Art's Parts, Art's Parts. That's coffee mugs, t-shirts, that kind of thing. Just got it start the other day, but it's at `artbell.com`. Once again, it's called Art's Parts, and it's at `artbell.com`.
+
+[03:28:19] Art Bell:  
+Between now and tomorrow, I hope you all recover and have a great night. It's been my pleasure. Ciao.
