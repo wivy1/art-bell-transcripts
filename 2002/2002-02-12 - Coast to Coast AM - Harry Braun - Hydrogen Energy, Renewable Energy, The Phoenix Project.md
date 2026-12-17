@@ -189,7 +189,7 @@ Listen, I would like to hear the rest of this, and I will after we're coming up 
 I can hold.
 
 [00:19:15] Art Bell:  
-Can you? All right. I'm sure that you heard the story about the lady who was dead for what three hours or something like that. She now has since, by the way, passed away, and I meant to pass that fact on to you. But after three hours, she simply came back to life. And believe me, she'd had no pulse, and she was ice cold to the touch. That's what they said. Those were the words, ice cold to the touch. From a beautiful little town in the high desert called Pahrump, I am indeed Art Bell. Great to be here. Talking about anything you want. We're in open lines right now. And again, I remind you, as we will be Friday all night long till Saturday morning, the early hours of. Feeling no essential. If you've got a suggestion, something you think would make a good theme, send it off to me at `artbell@mindspring.com` or `artbell@aol.com`. And who knows? We just might pick yours. All right, back to our little guest here. Hello there. You're back on the air again, sir, and you said there was more to tell.
+Can you? All right. I'm sure that you heard the story about the lady who was dead for what three hours or something like that. She now has since, by the way, passed away, and I meant to pass that fact on to you. But after three hours, she simply came back to life. And believe me, she'd had no pulse, and she was ice cold to the touch. That's what they said. Those were the words, ice cold to the touch. From a beautiful little town in the high desert called Pahrump, I am indeed Art Bell. Great to be here. Talking about anything you want. We're in open lines right now. And again, I remind you, as we will be Friday all night long till Saturday morning, the early hours of. Feeling no essential. If you've got a suggestion of something you think would make a good theme, send it off to me at `artbell@mindspring.com` or `artbell@aol.com`. And who knows? We just might pick yours. All right, back to our little guest here. Hello there. You're back on the air again, sir, and you said there was more to tell.
 
 [00:20:41] Caller 3 (Thomas):  
 Well, Art, like I said, the Mesa Desert Samaritan staff had recorded that her heart had stopped for like eight seconds. This is about 10 a.m. Sunday morning, and she said she saw the light from the hereafter, and she'd been seeing it quite some time, a lot recently, both unconscious and conscious. But I also share a frustration with technology with you. To go to a separate topic, if I may.
@@ -1579,7 +1579,7 @@ Well, the reason that's difficult to answer is because if you, this is like look
 Right.
 
 [01:38:10] Harry Braun:  
-And therefore he said, "Gee, this is going to take at least 50 years to get all these nuclear power plants built." And if nuclear power plants are the way you're going to go, he's right. But when I mentioned to him wind machines, he said, "Which is something that's very common." PhDs know a great deal about very little, and he knew a lot about nuclear reactors, but didn't know anything about wind machines. And so his understanding-and he's an expert. He's a professor of engineering at Stanford University, well published author in the technical literature. Yet he didn't have important pieces to the puzzle understood, and therefore he arrives at a very different conclusion. So you got to have the right facts.
+And therefore he said, "Gee, this is going to take at least 50 years to get all these nuclear power plants built." And if nuclear power plants are the way you're going to go, he's right. But when I mentioned to him wind machines, he said, "Which is something that's very common." PhDs know a great deal about very little, and he knew a lot about nuclear reactors, but didn't know anything about wind machines. And so his understanding-and he's an expert. He's a professor of engineering at Stanford University, well published author in the technical literature. Yet he didn't have important pieces to the puzzle understood, and therefore he arrives at a very different conclusion. So you've got to have the right facts.
 
 [01:38:56] Art Bell:  
 So your real answer is, other than that comment, which I agree with you, was uneducated. Other than that, there is no hole to shoot in this idea.
@@ -1621,7 +1621,7 @@ Well, they were as high as gasoline was $2.30 a gallon in some parts of the coun
 Yes, sir, I saw it myself.
 
 [01:41:38] Harry Braun:  
-So we were getting, and I remember all of the analysts that we were talking about. Yeah, it was getting right where it needs to be.
+So we were getting, and I remember all of the analysts that we were talking about. Yeah, it's getting right where it needs to be.
 
 [01:41:42] Art Bell:  
 Yeah, that's right. But you're talking about doubling that, Harry, and if you were to double that, the impact on our economy would you care to elucidate? What would the
@@ -2175,7 +2175,7 @@ Hi, Harry. Joe from Boston, WRKO.
 Hi, Joe.
 
 [02:10:39] Caller 13 (Joe):  
-Hi, Harry. I want to pick a couple bones with you. We're getting near the break. I can maybe wait after.
+Hi, Harry. I want to pick a couple bones with you. I know we're getting near the break. I can maybe wait after.
 
 [02:10:44] Art Bell:  
 More bone pick quickly.
