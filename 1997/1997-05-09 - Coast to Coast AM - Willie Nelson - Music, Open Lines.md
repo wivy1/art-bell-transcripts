@@ -2797,13 +2797,13 @@ Mean, like you've hung in there for the entire five hours. What a total pleasure
 Same here.
 
 [02:10:38] Art Bell:  
-When when you come out play some golf here in Prom, we'll get together.
+When when you come out play some golf here in Pahrump, we'll get together.
 
 [02:10:42] Willie Nelson:  
-I'd love to do
+I'd love to do it.
 
 [02:10:43] Art Bell:  
-It, Willie Nelson. Thank you, my friend.
+Willie Nelson. Thank you, my friend.
 
 [02:10:47] Willie Nelson:  
 My pleasure. I'll talk to you later.
