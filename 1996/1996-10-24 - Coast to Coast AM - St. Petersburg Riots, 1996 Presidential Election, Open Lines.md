@@ -255,11 +255,8 @@ Yes, you did.
 [00:26:11] Art Bell:  
 No, I don't.
 
-[00:26:11] Unknown Speaker 2:  
-Who
-
-[00:26:12] Caller 3:  
-Wrote the different novels? Who?
+[00:26:11] Caller 3:  
+Who wrote the different novels? Who?
 
 [00:26:13] Art Bell:  
 Goodbye. Goodbye. I know who you are. You're the same guy that called the other night. I finally recognized your voice there. You're the guy who said, "Aren't you rude?" That's who you are. And you were on the Hoagland thing the other night too. I'm very good, sir, with voices. And what you just ran through there was an utter exercise in futility and stupidity. And if it was designed to get me angry, that's probably it did a very good job. Because you can't talk about St. Petersburg with an utter lack of knowledge, and I certainly admit an utter lack of knowledge about what happened. And you certainly haven't. And boil it just down to a white man, black man deal. You don't know what the hell happened there. and to start talking about whatever occurred in Saint Louis, whatever that was, has no relationship, bears no relationship to what has occurred in Saint Petersburg, because you don't know what happened there. And as far as Richard Hoagland is concerned, this goes back to your call the other day. I don't extol Richard more than any other human being. Richard is a damn good guest. Richard is a very good guest, but do I hold him up as one would a heroic figure beyond all others? No. So your call was all over the place, going nowhere productive. West of the Rockies, you're on the air. Hello.
@@ -283,10 +280,10 @@ And you know, I also want to say that on the frog thing.
 Yes.
 
 [00:27:54] Caller 4:  
-You know, there are many prominent scientists, including a Dr. Bill Wattenberg out of KGO in San Francisco. Yes. Who do not believe that we have an ozone depletion due to something we have done, and I think that we should listen to some of these scientists before we make a judgment. You know, groups like the Sierra Club in our. Just
+You know, there are many prominent scientists, including a Dr. Bill Wattenburg out of KGO in San Francisco. Yes. Who do not believe that we have an ozone depletion due to something we have done, and I think that we should listen to some of these scientists before we make a judgment. You know, groups like the Sierra Club in our.
 
 [00:28:16] Art Bell:  
-A matter of curiosity. What does Bill think the frogs are, the deformities are due to?
+Just a matter of curiosity. What does Bill think the frogs are, the deformities are due to?
 
 [00:28:21] Caller 4:  
 I don't know, Art. He hasn't talked about that. I'd like to get through to him this weekend and talk to him about it. But it could be a mutation that is occurring from a natural phenomenon. You know, much of the ozone is depleted through volcanoes and things in our universe.
@@ -369,11 +366,8 @@ Okay. Well, maybe that'll be it.
 [00:32:09] Caller 5:  
 I hope so.
 
-[00:32:10] Unknown Speaker 3:  
-All
-
 [00:32:10] Art Bell:  
-Right. Well, that's that's not a prediction. That's a piece of information. Of course, they could be wrong. I think that it relates to Egypt, but frankly, I'm guessing. He hasn't told me. Richard hasn't told me, so we'll find out. West of the Rockies, you're on. Whoops, would have been. East of the Rockies, you're on the air. Good morning. Going once.
+All right. Well, that's that's not a prediction. That's a piece of information. Of course, they could be wrong. I think that it relates to Egypt, but frankly, I'm guessing. He hasn't told me. Richard hasn't told me, so we'll find out. West of the Rockies, you're on. Whoops, would have been. East of the Rockies, you're on the air. Good morning. Going once.
 
 [00:32:32] Caller 6:  
 Yeah.
@@ -448,34 +442,13 @@ And it was all about five or six people there, I guess, and this little lady was
 When was this?
 
 [00:34:34] Caller 7:  
-I'll give it. I'll give it
+I'll give it about seven years ago.
 
-[00:34:36] Art Bell:  
-About
-
-[00:34:37] Caller 7:  
-Seven years ago.
-
-[00:34:37] Unknown Speaker 4:  
-Oh,
-
-[00:34:38] Art Bell:  
-Seven years. Oh, I see. All right, seven years ago. Yeah,
+[00:34:37] Art Bell:  
+Oh, seven years. Oh, I see. All right, seven years ago.
 
 [00:34:40] Caller 7:  
-It's been at least seven years ago, and and at that time they were already concerned about the about the all of the pollutants in the air and the
-
-[00:34:48] Art Bell:  
-Air
-
-[00:34:49] Caller 7:  
-Conditioning and all that, and they were they were amazed that it was doing the reverse of what they thought it would do.
-
-[00:34:53] Art Bell:  
-And
-
-[00:34:56] Caller 7:  
-So I said, "Well, so much for that." But right now, my refrigerant for my car, I need some right now. It costs me forty dollars a pound.
+Yeah, it's been at least seven years ago, and at that time they were already concerned about all of the pollutants in the air and the air conditioning and all that, and they were amazed that it was doing the reverse of what they thought it would do. And so I said, "Well, so much for that." But right now, my refrigerant for my car, I need some right now. It costs me $40 a pound.
 
 [00:35:05] Art Bell:  
 Yep, it's getting real expensive.
@@ -574,10 +547,10 @@ They used a frog DNA to create the links for the portion of the DNA they did not
 Maybe the writer of that movie knows something we don't. Then,
 
 [00:37:37] Art Bell:  
-Yeah, that could be. That could be. Anyway, it is puzzling and troubling, and we need to get to the bottom of why this is
+Yeah, that could be. That could be. Anyway, it is puzzling and troubling, and we need to get to the bottom of why this is occurring.
 
 [00:37:46] Caller 8:  
-Occurring. It doesn't seem that something something that can travel remote distances in short period of time. It it seems like all of these all these deformities have been found over a large area in a relatively short period of time, have they not?
+It doesn't seem that something something that can travel remote distances in short period of time. It it seems like all of these all these deformities have been found over a large area in a relatively short period of time, have they not?
 
 [00:37:59] Art Bell:  
 Correct.
@@ -591,11 +564,8 @@ So you've got to imagine something on a global scale, or I suppose Doug and Dave
 [00:38:13] Caller 8:  
 Well, I'm. That's my entry.
 
-[00:38:14] Unknown Speaker 5:  
-Okay.
-
 [00:38:14] Art Bell:  
-All right. I appreciate the call, sir. Thank you. We'll be right back.
+Okay. All right. I appreciate the call, sir. Thank you. We'll be right back.
 
 [00:39:16] Art Bell:  
 Wildcard line, you're on the air. Hi.
@@ -607,16 +577,13 @@ Hey, Jim, that's in California.
 Well, hello there.
 
 [00:39:21] Caller 9:  
-Hey, Dr. Wattenberg attributed the frog to its natural for genetic mutation.
+Hey, Dr. Wattenburg attributed the frog to its natural for genetic mutation.
 
 [00:39:28] Art Bell:  
 Well, unfortunately, scientists looking at the genome have as yet found no problems.
 
-[00:39:36] Unknown Speaker 6:  
-Well,
-
-[00:39:37] Art Bell:  
-So in other words, if there is a if there is a change in the genetic structure of the frog, then it should be apparent when they look at the the frog's DNA, and it is not apparent.
+[00:39:36] Art Bell:  
+Well, so in other words, if there is a change in the genetic structure of the frog, then it should be apparent when they look at the frog's DNA, and it is not apparent.
 
 [00:39:48] Caller 9:  
 Yeah, you want to hear my millennium theory?
@@ -669,11 +636,8 @@ Yep.
 [00:41:07] Art Bell:  
 Out there, raggedy tagedy, walking around.
 
-[00:41:09] Unknown Speaker 7:  
-I
-
 [00:41:09] Caller 9:  
-Look awful too.
+I look awful too.
 
 [00:41:10] Art Bell:  
 Sort of a Mad Maxine thing.
@@ -804,11 +768,8 @@ Thank you.
 [00:45:51] Caller 11 (Jeff):  
 One of my biggest fears that I have regarding St. Petersburg, the city of Rochester, and this is a northern city, is comprised of 78 percent. I could be off by a couple digits of minority. Okay. My wife and I are stuck with this house that we have here in a really nice part of the city. And if something like that was to happen here in Rochester, you know, I I I don't know what we would do. You know.
 
-[00:46:25] Unknown Speaker 8:  
-Well,
-
-[00:46:26] Art Bell:  
-The same thing other people have done, sir. I was in Las Vegas when the riots occurred there in Los Angeles over Rodney King, and then they occurred very much so in Las Vegas as well. And what you do is try to put the community back together again, and look for calmer, calmer heads.
+[00:46:25] Art Bell:  
+Well, the same thing other people have done, sir. I was in Las Vegas when the riots occurred there in Los Angeles over Rodney King, and then they occurred very much so in Las Vegas as well. And what you do is try to put the community back together again, and look for calmer, calmer heads.
 
 [00:46:47] Caller 11 (Jeff):  
 Well, I have never seen race relations so low in my life since the mid and latter sixties than there are going on right now, and I see neither candidate addressing that issue.
@@ -847,13 +808,7 @@ Well, you hear of like you heard of Reagan and the Pope talking about.
 Well, wait a minute. Wait a minute. Maybe you're onto something. Maybe it does have something to do with the Mars rock.
 
 [00:49:29] Caller 12:  
-Maybe.
-
-[00:49:29] Art Bell:  
-Maybe someone
-
-[00:49:30] Caller 12:  
-Could enlighten us tomorrow night.
+Maybe. Maybe someone could enlighten us tomorrow night.
 
 [00:49:32] Art Bell:  
 Maybe he will.
@@ -864,23 +819,35 @@ And I believe NASA has said, according to places on the website, that they will 
 [00:49:44] Art Bell:  
 That that is correct, sir. But you know something? Originally, NASA said that they were going to show live footage of Cydonia. All right.
 
-[00:49:59] Unknown Speaker 9:  
+[00:49:59] Caller 12:  
 Yeah.
 
 [00:50:00] Art Bell:  
-That that it would actually be delivered to the internet as it was cleared through NASA. That's what
+That that it would actually be delivered to the internet as it was cleared through NASA.
 
 [00:50:05] Caller 12:  
-I'm reading today, Andrew.
+That's what I'm reading today, Andrew.
 
 [00:50:06] Art Bell:  
-Okay. Well, the latest news I'm afraid is that they have decided not to provide it live. And the reason they're giving is the translation from digital to analog. That's their reason. That's their reason, and it's not a good one because the translation from digital to analog can be accomplished for very, very little amount of money. I mean, I could do it if I had to.
+Okay. Well, the latest news I'm afraid is that they have decided not to provide it live. And the reason they're giving is the translation from digital to analog.
+
+[00:50:21] Caller 12:  
+That's their reason?
+
+[00:50:22] Art Bell:  
+That's their reason, and it's not a good one because the translation from digital to analog can be accomplished for very, very little amount of money. I mean, I could do it if I had to.
 
 [00:50:35] Caller 12:  
 And what time is Mister Hoagland on tomorrow night?
 
 [00:50:38] Art Bell:  
-First hour, eleven o'clock Pacific. First hour, okay. I'll be prepared for it. Well, if anybody ever is. All right. Thank you very much. Yeah, this is remarkable. And maybe the caller's right. Maybe some of the recent scientific news has pushed the Pope. Maybe the news about discovery of albeit primitive life on Mars billions of years ago, maybe that pushed the Pope the final little bit to begin to suggest that well look at what the Pope said that evolution he said quote, "is more than just a theory," end quote. Good heavens to Betsy that's quite a remarkable statement for a Pope isn't it more than just a theory so the caller may be onto something it may be the Mars discovery pushed the Pope what do you think first time caller line you're on the air.
+First hour, eleven o'clock Pacific.
+
+[00:50:40] Caller 12:  
+First hour, okay. I'll be prepared for it.
+
+[00:50:42] Art Bell:  
+Well, if anybody ever is. All right. Thank you very much. Yeah, this is remarkable. And maybe the caller's right. Maybe some of the recent scientific news has pushed the Pope. Maybe the news about discovery of albeit primitive life on Mars billions of years ago, maybe that pushed the Pope the final little bit to begin to suggest that, well, look at what the Pope said. That evolution, he said, quote, "is more than just a theory," end quote. Good heavens to Betsy, that's quite a remarkable statement for a Pope, isn't it? More than just a theory. So the caller may be onto something. It may be the Mars discovery pushed the Pope. What do you think? First time caller line, you're on the air.
 
 [00:51:46] Caller 13 (Tom):  
 Yes, this is Tom calling from El Paso.
@@ -1090,16 +1057,13 @@ Well, if I was president and that went on, I probably wouldn't want to be presid
 Ah, you make an interesting point. I, I just, you know, It's so hard for me to believe that a president who would have to be aware of this could even live with himself, come out and face the American people, knowing that kind of information. I mean, it's just-it's depressing, frankly, to even think about.
 
 [01:02:33] Caller 16:  
-Yeah, and he was the one, you know, that sent him over there and found, you know, and then this all happened, and I just wonder if that might
+Yeah, and he was the one, you know, that sent him over there and found, you know, and then this all happened, and I just wonder if that might have...
 
 [01:02:42] Art Bell:  
-Have-if that is the kind of thing that a president has to bear, then I'll tell you this: I could never do that job.
-
-[01:02:50] Unknown Speaker 10:  
-Oh,
+If that is the kind of thing that a president has to bear, then I'll tell you this: I could never do that job.
 
 [01:02:50] Caller 16:  
-I don't know why anybody would want to be president.
+Oh, I don't know why anybody would want to be president.
 
 [01:02:52] Art Bell:  
 I wonder about it myself. Thank you. Can you imagine, folks? Let us just say there is some national security strategic reason, a why we would have to have maintained silence, knowing that our troops were being exposed to biological and chemical weapons, and that you, as president, were aware of that fact. You would have to live with that, and it seems to me that's something that I could not live with. How about you? Could you face the American people at all, knowing that sort of information? I think not. East of the Rockies, you're on the air. Hello. Yeah, Artel. Yeah, that's me. All right, and I'm fine.
@@ -1213,7 +1177,7 @@ Oh, you better do that. Yes.
 Boy, there's quite a delay there. Art, I wanted to talk about this business with the Pope. Sure. And if I get a moment afterwards, I'll tell you about Malachi Martin and Roswell.
 
 [01:09:42] Art Bell:  
-Malachi. All right. let's go to the Pope. He's saying that he, in essence, has no problem with the. He says evolution is not just a theory.
+Malachi. All right. Let's go to the Pope. He's saying that he, in essence, has no problem with the. He says evolution is not just a theory.
 
 [01:09:54] Caller 19:  
 Well, you know, Art, there was a statement that was out a few years ago. I can't remember. I think it was Paul the Sixth that they had a statement that actually coming out and saying that evolution was not contrary to the Church's teaching. So this is not new entirely, and in fact.
@@ -1224,14 +1188,14 @@ Well, I've sure never heard it before.
 [01:10:15] Caller 19:  
 No, this has been several years. It might have been even earlier than that.
 
-[01:10:18] Unknown Speaker 11:  
+[01:10:18] Art Bell:  
 Huh.
 
 [01:10:20] Caller 19:  
 This idea that you know something similar to evolution may have occurred, but that it was guided by God is hardly new. It's not. I think the question is: Did the Pope state this as a doctrinal thing, or did he talk about it as?
 
 [01:10:36] Art Bell:  
-Well, the pope said, " quote, evolution is more than just a theory." End. End quote.
+Well, the pope said, quote, "evolution is more than just a theory." End. End quote.
 
 [01:10:43] Caller 19:  
 Yes.
@@ -1269,19 +1233,19 @@ Well, you know, most people aren't familiar with a lot of these things that are 
 [01:12:01] Art Bell:  
 I see. All right. Well, thank you very much. Yes, Reuters needs to know this is nothing new, because they are certainly presenting it that way. And I have never, never, never heard Pope say anything like this. Doesn't mean it hasn't happened, I guess. But evolution is more than just a theory. That's a pretty strong statement, I would say. Somebody just sent me this, and I have no idea what it is. It's from the Rocky Mountain News. He said he was going to send it, and it's an ad for an Art Bell listeners hotline. Rocky Mountain News. Why would there be an Art Bell listeners hotline? I suppose I could call it and find out. Suppose it's for people like, you know, that are hooked on the show, or something to help them. Or I wonder what it could be-the Art Bell listeners hotline. Well, maybe I'm curious enough to try to call it. I wonder if there's anybody answering it at this time of the morning. Let me try it. Art Bell listeners hotline. Okay, let me see if we can get it. I'm not sure about this, but we will try. Let's see. Here we go. Calling the Art Bell listeners hotline, whatever that is, from the Rocky Mountain News. Now maybe nobody's there at this time of the morning. Ho hum.
 
-[01:13:45] Unknown Speaker 12:  
+[01:13:45] Unknown Speaker 2:  
 Hello.
 
 [01:13:46] Art Bell:  
 Hello there. Have I called the wrong number? I've called what is listed here as the Art Bell listeners hotline.
 
-[01:13:53] Unknown Speaker 12:  
+[01:13:53] Unknown Speaker 2:  
 You have the wrong number.
 
 [01:13:54] Art Bell:  
 I'm sorry. God, I've got the wrong number. All right, let me try it again. I'm sorry about that. Okay, let's try it again. Could have sworn I dialed the right number. Let's see. If I didn't wake anybody up, he sounded. sounded awake. Okay, let's see. I hope I don't get the same guy. If I do, I give up. Here we go again, again from the Rocky Mountain News.
 
-[01:14:32] Art Bell Chat Club Recording:  
+[01:14:32] Art Bell Chat Club (recording):  
 Hello, thank you for calling the Art Bell Chat Club. If you are an Art Bell listener, then you're invited to join us on Saturday, November second, from seven to nine p.m. at the Rising Phoenix Bookstore, located at fifty three forty North Sheridan Boulevard. Copies of Art Bell's book, The Art of Talk, along with past issues of his After Dark newsletter, will be available. Coast to Coast AM with Art Bell can be heard nightly on 630 KHOW, midnight to five AM. Dreamland can be heard on Sunday from eight to eleven PM on 1190 KHOW2. Come and join us in exciting conversation and make new and interesting friends. Admission is free and refreshments will be served. If you have any questions, please leave your message after the tone. Thank you for calling.
 
 [01:15:33] Art Bell:  
@@ -1512,17 +1476,11 @@ Run this by me again, Montana.
 [01:23:36] Caller 23:  
 It's in Montana.
 
-[01:23:36] Unknown Speaker 13:  
-I'm
-
-[01:23:37] Art Bell:  
-Not NASA.
-
-[01:23:37] Caller 23:  
-I I don't know a city or anything. And
+[01:23:36] Caller 23:  
+I'm not sure. I don't know a city or anything.
 
 [01:23:39] Art Bell:  
-Somebody is going to land some kind of experimental craft there?
+And somebody is going to land some kind of experimental craft there?
 
 [01:23:42] Caller 23:  
 Yeah, NASA. NASA was going to have some town meeting type things with people, so they wouldn't be, you know, going out of their minds seeing whatever was flying over.
@@ -1662,11 +1620,8 @@ Sure.
 [01:30:46] Caller 25 (Terry):  
 It's kind of a roundabout way of a solution, but it's just something that occurred to me today. Whatever you think about the little crazy Texan down there, Ross Perot.
 
-[01:30:58] Unknown Speaker 14:  
-Ross
-
 [01:30:58] Art Bell:  
-Perot. Yeah.
+Ross Perot. Yeah.
 
 [01:30:58] Caller 25 (Terry):  
 Yeah. He seems he has he has the power and the influence and the patriotic inclination to thrust this matter into the public limelight if it's true. And I've sent off for her information.
@@ -1731,11 +1686,8 @@ And there's a lot of there's a lot of evidence of people saying, "Gee, it worked
 [01:34:07] Caller 26 (Chris):  
 But you know, it's very hard to do this without spending millions of dollars, and there is very little incentive to do that, considering the fact that Bob Beck has essentially given the plans on how to build those two units, literally at home, if you're so inclined.
 
-[01:34:23] Unknown Speaker 15:  
-Yep.
-
-[01:34:24] Art Bell:  
-You're absolutely right.
+[01:34:23] Art Bell:  
+Yep. You're absolutely right.
 
 [01:34:24] Caller 26 (Chris):  
 Okay, and one more word.
@@ -1816,13 +1768,7 @@ Was your name Joyce?
 Jennifer.
 
 [01:37:18] Art Bell:  
-Jennifer,
-
-[01:37:18] Caller 27 (Jennifer):  
-I'm
-
-[01:37:19] Unknown Speaker 16:  
-Sorry.
+Jennifer, I'm sorry.
 
 [01:37:19] Art Bell:  
 Jennifer, if I was an alien,
@@ -2124,16 +2070,13 @@ All right.
 [01:53:15] Caller 32 (John):  
 I first I wanted to commend you on the show with the bishop or whatever the Catholic guy doing the exorcism.
 
-[01:53:23] Unknown Speaker 17:  
-Catholic
-
-[01:53:24] Art Bell:  
-Priest, yes.
+[01:53:23] Art Bell:  
+Catholic priest, yes.
 
 [01:53:25] Caller 32 (John):  
 Yeah, that was a great show. I thought any guest you've had on in the about the year that I've been listening, he was the most on the money for the questions that you asked them. But anyways, my question was, I called before one time and I got the Gabriel's horn on me before I got to finish.
 
-[01:53:43] Unknown Speaker 18:  
+[01:53:43] Unknown Speaker 3:  
 But
 
 [01:53:43] Art Bell:  
@@ -2142,23 +2085,14 @@ Oh yes.
 [01:53:44] Caller 32 (John):  
 And what it was is I was wondering if sometime you'd have somebody on to talk about Bible prophecy, and the person I would recommend is Irving Baxter.
 
-[01:53:56] Unknown Speaker 19:  
-Who
-
-[01:53:59] Art Bell:  
-Who was that, sir?
+[01:53:56] Art Bell:  
+Who? Who was that, sir?
 
 [01:54:00] Caller 32 (John):  
-Irving Baxter. He's the editor for End Times Magazine. I was wondering if I could get your if I got your address, I could send you a copy of the magazine, and then if you wanted to, you could follow the lead,
+Irving Baxter. He's the editor for End Times Magazine. I was wondering if I could get your if I got your address, I could send you a copy of the magazine, and then if you wanted to, you could follow the lead for an interview.
 
 [01:54:13] Art Bell:  
-Sure,
-
-[01:54:13] Caller 32 (John):  
-An interview.
-
-[01:54:13] Art Bell:  
-Sure. Do you have a pencil?
+Sure. Sure. Do you have a pencil?
 
 [01:54:15] Caller 32 (John):  
 Yes, sir.
@@ -2287,13 +2221,10 @@ Well, I just you know heard about you through the grapevine and
 The grapevine.
 
 [01:57:32] Caller 34 (Tracy):  
-Yes. The
+Yes.
 
 [01:57:32] Art Bell:  
-Last caller said it was by accident, and for you, it was the grapevine,
-
-[01:57:35] Unknown Speaker 20:  
-Huh?
+The last caller said it was by accident, and for you, it was the grapevine, huh?
 
 [01:57:36] Caller 34 (Tracy):  
 Yes.
@@ -2415,13 +2346,7 @@ David.
 Yes. Have you thought about maybe having him analyze some of that speech just to?
 
 [02:01:22] Art Bell:  
-Well,
-
-[02:01:22] Caller 34 (Tracy):  
-He
-
-[02:01:23] Art Bell:  
-Doesn't work for me. I'd be glad to suggest it.
+Well, he doesn't work for me. I'd be glad to suggest it.
 
 [02:01:26] Caller 34 (Tracy):  
 Pass that along, if you wouldn't mind.
@@ -2429,8 +2354,8 @@ Pass that along, if you wouldn't mind.
 [02:01:28] Art Bell:  
 All right.
 
-[02:01:30] Unknown Speaker 21:  
-Else?
+[02:01:30] Art Bell:  
+Anything else?
 
 [02:01:32] Caller 34 (Tracy):  
 Yeah, actually, I've got one other thing about the the frogs.
@@ -2667,31 +2592,19 @@ Your cat doesn't like Bigfoot.
 I had to go to the doctor the last time.
 
 [02:08:53] Art Bell:  
-Oh
+Oh no.
 
 [02:08:53] Caller 38:  
-No. He left scratch marks over my arm. I kind of half dozed off, I guess, and That came on and she laughed, and
-
-[02:09:01] Art Bell:  
-I
-
-[02:09:03] Caller 38:  
-Hurt all over.
+He left scratch marks over my arm. I kind of half dozed off, I guess, and that came on and she laughed, and I hurt all over.
 
 [02:09:04] Art Bell:  
-I really shouldn't laugh. I
+I really shouldn't laugh.
 
 [02:09:06] Caller 38:  
-Know, but now my cats,
+I know, but now my cats,
 
 [02:09:07] Art Bell:  
-Now my cats, have become immune
-
-[02:09:10] Caller 38:  
-To
-
-[02:09:10] Art Bell:  
-This cat sound.
+Now my cats have become immune to this cat sound.
 
 [02:09:12] Caller 38:  
 Oh, this thing's different.
@@ -2703,13 +2616,13 @@ They finally become immune to it. But when I first played this cat sound, I'm te
 Yeah,
 
 [02:09:27] Art Bell:  
-There were there were certain of it.
+They were certain of it.
 
 [02:09:28] Caller 38:  
 Couldn't find it.
 
 [02:09:29] Art Bell:  
-And so, cat, you know, they react differently.
+And so cats, you know, they react differently.
 
 [02:09:31] Caller 38:  
 Oh yeah, oh yeah. Like like this cat, we got her when she was about a year old. Somebody just dumped her.
@@ -2721,16 +2634,10 @@ Yeah.
 And typical. We felt sorry, and we took her in, but we couldn't get her to come when you called Kitty Kitty Kitty. She wouldn't look at you.
 
 [02:09:48] Art Bell:  
-I know. A comment won't do that either.
+I know. Comet won't do that either.
 
 [02:09:49] Caller 38:  
-You got a whistle like you're whistling for a dog,
-
-[02:09:52] Art Bell:  
-And
-
-[02:09:53] Caller 38:  
-She looks right to you.
+You got to whistle like you're whistling for a dog, and she looks right to you.
 
 [02:09:54] Art Bell:  
 Really?
@@ -2765,14 +2672,14 @@ I bet Mama pulled a good one on him.
 [02:10:25] Art Bell:  
 I bet. I'll see you.
 
-[02:10:26] Unknown Speaker 22:  
+[02:10:26] Unknown Speaker 4:  
 Paper
 
 [02:10:26] Caller 38:  
 For it, or?
 
 [02:10:26] Art Bell:  
-Yep. That's the thing. Bye bye. your cats, everybody! I'm telling you, look out. We will return.
+Yep. That's the thing. Bye bye. Watch your cats, everybody! I'm telling you, look out. We will return.
 
 [02:12:31] Art Bell:  
 Do you remember at the beginning of the show when I told you you've got to be careful about these reports of situations that are fluid and underway? I'm referring now to what occurred in Saint Petersburg. I can't even tell you this is the straight stuff, but I've got a story from this morning's Tampa Tribune in front of me, and I'll read it to you or some of it. St. Petersburg, a police shooting sparked a violent outburst on the city's south side Thursday night, with hundreds of people rioting, looting, torching cars and stores, hurling Molotov cocktails, firing guns, and attacking police and journalists. The frenzy erupted when some people in the predominantly black area learned that a white police officer had shot a black motorist at the corner of 16th Street and 18th Avenue South. Details of the shooting were sketchy, but early today, police confirmed late Thursday, that the 18-year-old motorist died en route to the hospital. Police have not released his name. Police said the suspect's car was traveling east on 18th Avenue at more than 70 miles per hour when police pulled it over near the intersection at about 4:40 p.m. A witness said after the car was stopped, the suspect put his hands up. The car was still in gear, and the man's foot was on the brake. Police ordered the man out of the car. As the man opened the door and began to get out, it began moving toward the officer. The officer shot the suspect three times. said the witness, an 18-year-old woman who was in a car behind the suspects. The woman did not give her name. She said a woman passenger in the suspect's car was not injured. The White House expressed immediate concern about the riot. " Quote," said Mike McCurry, "We're making inquiries of local officials for an assessment of the situation." Police identified the police officer who shot the man as Jim Knight. He shot the suspect several times. By 11:30, fires were popping up at several locations in South St. Petersburg, with a community resort center at 15th Avenue and Fourth Street South, and a nearby post office reportedly destroyed. Rioting then mushroomed to surrounding neighborhoods, and police set up a command center near Tropicana Field. So, I guess I can see both sides of this. And to me, it looks like a tragedy. In other words, to the observer, to the casual observer on the sidewalk or behind the vehicle, it probably looked like the police assassinated this guy. Wouldn't you say? However, to the policeman, and I still question why a policeman would be in front of a stopped vehicle in a traffic stop, to that cop, I'm sure it looked like attempted murder, vehicular homicide. It's called. To him, it looked that way, and he was protecting his life. He thought. But this is obviously not going to go down easily. And on the face of it, you can understand why there was a riot. It looked like an assassination. If it came down as described here, I'm sure to the casual observer, it looked like an assassination. So now we know a little more, maybe, but even this. you know, who knows? We've got to wait. West of the Rockies, you're on the air.
@@ -2885,10 +2792,7 @@ We're the wave of the future.
 Okay.
 
 [02:22:53] Caller 41 (Jack):  
-Bye
-
-[02:22:53] Unknown Speaker 23:  
-Bye.
+Bye-bye.
 
 [02:22:53] Art Bell:  
 Well, we'll find out on election day how much of the wave of a wave of the future you are. We'll be able to carefully tally up the votes cast for all the various parties and know who is the wave of the future and who is the wave of the present. And I don't need anybody to, you know, put me on or take me off the hook. I will vote as my conscience dictates, and I assume, particularly as a libertarian, you will do the very same.
@@ -3010,20 +2914,17 @@ I have no questions, no complaints. I have a short poem. It's called "Ode to Mr.
 [02:26:02] Art Bell:  
 Oh no.
 
-[02:26:02] Unknown Speaker 24:  
-It's
-
-[02:26:03] Caller 43 (Mary):  
-Good. It's good. Are you ready?
+[02:26:02] Caller 43 (Mary):  
+It's good. It's good. Are you ready?
 
 [02:26:05] Art Bell:  
-Well, if I don't like it, I'm blowing you out of here like a
+Well, if I don't like it, I'm blowing you out of here like a bad dream.
 
 [02:26:08] Caller 43 (Mary):  
-Bad dream. Okay, that's fine. You know how, when you were a little kid, you would write your letters of your name vertically, and then you'd give a good word for each letter, so we're going to put Art Bell vertically. Do that in your head, okay? All right. Okay. I
+Okay, that's fine. You know how, when you were a little kid, you would write your letters of your name vertically, and then you'd give a good word for each letter, so we're going to put Art Bell vertically. Do that in your head, okay? All right. Okay.
 
 [02:26:21] Art Bell:  
-Can do better than that. I can do it on paper.
+I can do better than that. I can do it on paper.
 
 [02:26:23] Caller 43 (Mary):  
 Okay, great. Well, okay. I'm ready when you are.
@@ -3116,12 +3017,15 @@ Great. Thanks.
 Thank you. Take care. Yeah, I think an awful lot of people were, including an early earlier caller to my show, were ready to jump out on this much too soon. And I've dealt now with these kinds of stories long enough to know the early reports almost inevitably are wrong, and I wouldn't even put my money on this one. We will know eventually, but it will take a careful, honest investigation to make that determination. In the meantime, hopefully, at this point, cooler heads will begin to prevail on both sides, and a search for the truth will actually begin. East of the Rockies, you're on the air.
 
 [02:29:37] Caller 45 (Rob):  
-Hi, this is Rob in St. Paul. Hi. Two
+Hi, this is Rob in St. Paul.
 
-[02:29:41] Art Bell:  
-Things.
+[02:29:40] Art Bell:  
+Hi.
 
-[02:29:42] Unknown Speaker 25:  
+[02:29:41] Caller 45 (Rob):  
+Two things.
+
+[02:29:42] Art Bell:  
 Okay.
 
 [02:29:43] Caller 45 (Rob):  
@@ -3130,11 +3034,8 @@ First off, I live here in St. Paul, Minneapolis, and I have not heard a word abo
 [02:29:48] Art Bell:  
 No.
 
-[02:29:49] Caller 45 (Rob):  
-And they're
-
-[02:29:50] Art Bell:  
-All around you, sir.
+[02:29:49] Art Bell:  
+And they're all around you, sir.
 
 [02:29:51] Caller 45 (Rob):  
 Well, with all the liberals and earth lovers up here, I'd expect people to be pounding doors down and hear nothing about it. I hear everything about every other thing Environmental, but there hasn't been a word about mutated frogs.
@@ -3158,10 +3059,10 @@ Probably
 Pretty sick. Yeah. Well, anyway.
 
 [02:30:20] Art Bell:  
-No, they are there. I'm sorry to say it
+No, they are there. I'm sorry to say it is true.
 
 [02:30:22] Caller 45 (Rob):  
-Is true. I would believe you. You wouldn't doubt me. This place is so weird. Now, with the deal in Florida, I understand that a cop took somebody's life, and that's not good. But I wonder why people don't get this upset when they shoot each other, and they don't have the authority to protect themselves with a gun when they're on a job. I mean, the cop had had the job where he's out there protecting us every day, eight hours a day, to provide food for his family.
+I would believe you. You wouldn't doubt me. This place is so weird. Now, with the deal in Florida, I understand that a cop took somebody's life, and that's not good. But I wonder why people don't get this upset when they shoot each other, and they don't have the authority to protect themselves with a gun when they're on a job. I mean, the cop had had the job where he's out there protecting us every day, eight hours a day, to provide food for his family.
 
 [02:30:51] Art Bell:  
 Well, that doesn't give anybody the right to assassination,
@@ -3193,11 +3094,8 @@ All right, not a lot of time. Well, as a matter of fact, I would do somebody a t
 [02:33:39] Art Bell:  
 Morning, everybody, and welcome back. Anybody out there?
 
-[02:33:47] Unknown Speaker 26:  
-Any
-
 [02:33:47] Art Bell:  
-Idea what what kind of sound a mutated frog would make? Wouldn't be ribbit, ribbit. Clearly, it would be something else. Anybody want to give it a shot? Anyway, we'll get underway in a moment.
+Have any idea what kind of sound a mutated frog would make? Wouldn't be ribbit, ribbit. Clearly, it would be something else. Anybody want to give it a shot? Anyway, we'll get underway in a moment.
 
 [02:34:45] Art Bell:  
 East of the Rockies, you're on the air. Hello.
@@ -3272,19 +3170,19 @@ Well, do you embrace evolution as fact, sir?
 Yeah,
 
 [02:37:01] Art Bell:  
-You
+You do?
 
 [02:37:02] Caller 47 (Rafael):  
-Do. Yeah, I'm a scientist. I have a PhD in biochemistry. Evolution is a fact. Now there's a theory of evolution, Darwin's theory of evolution, that may be faulty, and because of the discussion in the scientific community about may be faulty, then the Christian take it like the whole thing's faulty.
+Yeah, I'm a scientist. I have a PhD in biochemistry. Evolution is a fact. Now there's a theory of evolution, Darwin's theory of evolution, that may be faulty, and because of the discussion in the scientific community about may be faulty, then the Christian take it like the whole thing's faulty.
 
 [02:37:24] Art Bell:  
 Well, a lot of times, sir, when Christians, thank you, have called here, they have been incredibly upset, Incredibly upset when you have suggested to them that evolution or the Darwin business is the way it all occurred. They just they get beside themselves. And so for the Pope to say this, I think, is absolutely amazing. And the Pope said, " Quote, evolution is more than just a theory." End quote. It's a very radical statement. And one lady called here and made reference to a disease that he had, as if to suggest that's the reason he would say something like this. And that tells you the level of a distress that this statement has produced. Wildcard line, you're on the air.
 
 [02:38:14] Caller 48:  
-Yes, Mr. Bell. Hello. Several weeks ago, I was listening to the program, and there was a report of a large egg or something that had been found up in the north. Oh
+Yes, Mr. Bell. Hello. Several weeks ago, I was listening to the program, and there was a report of a large egg or something that had been found up in the north.
 
 [02:38:26] Art Bell:  
-Yes.
+Oh yes.
 
 [02:38:27] Caller 48:  
 Yeah, Minnesota.
@@ -3293,10 +3191,10 @@ Yeah, Minnesota.
 Yes, yes, yes.
 
 [02:38:29] Caller 48:  
-And I'd never heard anything more about it. I was just kind of curious. It
+And I'd never heard anything more about it. I was just kind of curious.
 
 [02:38:33] Art Bell:  
-Hatched.
+It hatched.
 
 [02:38:35] Caller 48:  
 Oh, really?
@@ -3304,14 +3202,11 @@ Oh, really?
 [02:38:36] Art Bell:  
 Oh yeah.
 
-[02:38:37] Unknown Speaker 27:  
-Okay.
-
-[02:38:38] Caller 48:  
-Well, what was it or anything?
+[02:38:37] Caller 48:  
+Okay. Well, what was it or anything?
 
 [02:38:40] Art Bell:  
-Trionosaurus Rex.
+Tyrannosaurus rex.
 
 [02:38:44] Caller 48:  
 Okay. Okay.
@@ -3646,22 +3541,19 @@ I was talking about drugs.
 And so was I.
 
 [02:47:55] Caller 49:  
-You were talking
+You were talking about.
 
 [02:47:56] Art Bell:  
-About. How do you think? How do you think drugs get here? Across the borders.
+How do you think? How do you think drugs get here? Across the borders.
 
-[02:47:59] Unknown Speaker 28:  
+[02:47:59] Unknown Speaker 5:  
 How do you think drugs,
 
 [02:47:59] Caller 49:  
 For the most part, get across the borders? Because there's demand.
 
-[02:48:03] Unknown Speaker 29:  
-Oh,
-
-[02:48:04] Art Bell:  
-That's right. And anything you do, anything I do, won't stop it, huh?
+[02:48:03] Art Bell:  
+Oh, that's right. And anything you do, anything I do, won't stop it, huh?
 
 [02:48:10] Caller 49:  
 It won't stop the demand.
@@ -3670,18 +3562,18 @@ It won't stop the demand.
 Uh huh. Well, I sure as hell could cut it down. I could cut down the supply.
 
 [02:48:16] Caller 49:  
-Well, you you can cut down the demand, and there are people that instead
+Well, you couldn't cut down the demand, and there are people that instead of paying,
 
 [02:48:22] Art Bell:  
-Of paying, well, you asked me what I would do, and I and I told you
+Well, you asked me what I would do, and I told you.
 
 [02:48:25] Caller 49:  
-They'd pay a
+They'd pay $1,000 a gram.
 
 [02:48:27] Art Bell:  
-Thousand dollars a gram. I I told you what I would do. Now, what would you do? Hello.
+I told you what I would do. Now, what would you do? Hello?
 
-[02:48:32] Unknown Speaker 30:  
+[02:48:32] Caller 49:  
 Yes.
 
 [02:48:33] Art Bell:  
@@ -3694,10 +3586,10 @@ I'm thinking.
 I don't know.
 
 [02:48:36] Art Bell:  
-Okay. Thanks. This
+Okay. Thanks.
 
 [02:48:37] Caller 49:  
-Is this one is unknowable.
+This one is unknowable.
 
 [02:48:39] Art Bell:  
 All right. Well, unknowable. Well, your your answer to a lot of things you don't know is that it is unknowable, and with that course, no doubt something is going to shortly crash into our planet because it was unknowable that it was headed toward us. Oh my! West of the Rockies, you're on the air.
@@ -3734,7 +3626,7 @@ How about Jimir? This is just basically ribbit backwards.
 [02:49:44] Art Bell:  
 Jimir. If I hear frogs sounding like that, I'm gone.
 
-[02:49:49] Unknown Speaker 31:  
+[02:49:49] Unknown Speaker 6:  
 Okay.
 
 [02:49:53] Art Bell:  
@@ -3912,10 +3804,16 @@ Yes.
 I finally downloaded that on the computer.
 
 [02:53:03] Art Bell:  
-You
+You did?
 
 [02:53:04] Caller 52 (Rick):  
-Did. Does that still work? Oh yes. I got through to Bob Crane.
+Does that still work?
+
+[02:53:05] Art Bell:  
+Oh yes.
+
+[02:53:07] Caller 52 (Rick):  
+I got through to Bob Crane.
 
 [02:53:09] Art Bell:  
 Yes. And what did you see?
@@ -3923,11 +3821,8 @@ Yes. And what did you see?
 [02:53:10] Caller 52 (Rick):  
 He had it showing on a room, and there were some people moving around in there and talking. I'm not sure who they were.
 
-[02:53:17] Unknown Speaker 32:  
-Oh,
-
-[02:53:18] Art Bell:  
-That's good. They are alive.
+[02:53:17] Art Bell:  
+Oh, that's good. They are alive.
 
 [02:53:19] Caller 52 (Rick):  
 They are alive. It really is cool. The web page has been the subject at work for the last couple of days.
