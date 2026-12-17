@@ -2531,7 +2531,13 @@ Can you promise me to try that?
 I'll be praying about it.
 
 [02:15:16] Art Bell:  
-All right, my friend. Thank you. Thank you. Take care. East of the Rockies, you are on the air. Hello.
+All right, my friend. Thank you.
+
+[02:15:17] Caller 26 (Phil):  
+Thank you.
+
+[02:15:18] Art Bell:  
+Take care. East of the Rockies, you are on the air. Hello.
 
 [02:15:22] Caller 27 (Cindy):  
 Hi, Art. Cindy in Kansas City.
