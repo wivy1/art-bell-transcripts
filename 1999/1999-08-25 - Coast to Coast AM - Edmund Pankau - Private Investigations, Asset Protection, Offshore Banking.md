@@ -2232,10 +2232,10 @@ We were talking about, you know, the way you feel about things and the way I fee
 I think there's a lot of truth to that.
 
 [02:35:47] Art Bell:  
-Yeah, so do I. First-time caller line, you're on the air with Ed Pankau. Hi.
+Yeah, so do I. First-time caller line, you're on the air with Ed Pankau.
 
 [02:35:51] Caller 15 (Diane):  
-Hi. Am I on?
+Hi. Hi. Am I on?
 
 [02:35:52] Art Bell:  
 Well, yes, you are.
