@@ -17,10 +17,10 @@ And let me add this: There's also big news on the show front. I can't talk about
 Right, it's a pleasure to be with you. And can we run with your opening story for a few more minutes? Because
 
 [00:20:56] Art Bell:  
-I don't see how I don't see how we can't. Well,
+I don't see how we can't.
 
 [00:20:59] William R. Forstchen:  
-Last time you and I chatted was several years back, and between then and now, I wrote a book in cooperation with NASA called Pillar to the Sky, which was about building the first space elevator.
+Well, the last time you and I chatted was several years back, and between then and now, I wrote a book in cooperation with NASA called Pillar to the Sky, which was about building the first space elevator.
 
 [00:21:13] Art Bell:  
 You know what? I'm reading that right now.
@@ -353,7 +353,7 @@ Seriously?
 Yes, you have a weight that is rocket powered, and you guide it down. It's like a contest. I remember as a kid where you had like a fishing pole with a line on it, and you had to drop it down through like a little hole to pick up a prize or something. I remember those. You find down at the boardwalk. So basically the same thing. You're dropping it from geosync down to the earth surface. The tricky part will be the last hundred miles. But once anchored.
 
 [00:46:00] Art Bell:  
-All right, hold it right there. Hold it right there. We're two minute break here, so take a deep breath and we'll be right back. Professor Forstchen is my guest. I'm Art Bell, and you know what this is, right? Midnight in the desert. Think about it, a space elevator, pillar to the sky.
+All right, hold it right there. Hold it right there. We're at a two-minute break here, so take a deep breath and we'll be right back. Professor Forstchen is my guest. I'm Art Bell, and you know what this is, right? Midnight in the desert. Think about it, a space elevator, pillar to the sky.
 
 [00:46:49] Ross Mitchell:  
 Sweeps across America, you found an oasis for the mind. To call Midnight in the Desert, please dial one nine five two. Call Art. That's one nine five two two two five fifty two seventy eight.
