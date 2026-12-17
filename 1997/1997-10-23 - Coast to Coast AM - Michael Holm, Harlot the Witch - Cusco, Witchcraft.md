@@ -115,7 +115,7 @@ It has to be that way with me also. Years before, with Cusco, I cannot say so. I
 [00:19:05] Art Bell:  
 All right, Michael, hold tight if you would please, and we'll be back to you after the bottom of the hour. We're talking with Michael Holm, Cusco's Michael Holm. What you're hearing right now from Apurimac 3 is a little song called "Pahrump, Big Water." And from Pahrump, I'm Art Bell. This is Coast to Coast AM.
 
-[00:20:31] Ross Mitchell:  
+[00:20:31] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [00:20:57] Art Bell:  
@@ -367,7 +367,7 @@ And for you, good night.
 [00:39:57] Art Bell:  
 Take care. All right, that's Michael Holm, all the way from Bavaria, the genius of Michael Holm, and you will continue to hear me play his music all the time. I heard it, I fell in love with it, and apparently so have many of you. If you listen carefully as the morning wears on, you will hear how you can get the music of Michael Holm and of course Cusco. All right, we're going to take a break, and then we're going to do something classically strange. I'm Art Bell, and from the high desert, this is Coast to Coast AM.
 
-[00:41:06] Ross Mitchell:  
+[00:41:06] Ross Mitchell (recording):  
 To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [00:41:25] Art Bell:  
@@ -607,7 +607,7 @@ In my opinion, yes, he is my God. He is my Saviour. He is my way. He is my truth
 [00:59:56] Art Bell:  
 Okay, hold it right there. My guest is Harlot, she says she is a witch, the coven of the unholy, and I think she means every word she says. We will, of course, get the lines open, and as you can tell, this is going to be a rather interesting evening. In a way, it's kind of like interviewing Charlie Manson. We'll be right back.
 
-[01:00:57] Ross Mitchell:  
+[01:00:57] Ross Mitchell (recording):  
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A., then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell,
 
 [01:01:16] Art Bell:  
@@ -751,7 +751,7 @@ His kingdom, his virtual world, his heaven, if you will. You see, vital existenc
 [01:20:45] Art Bell:  
 All right, Harlot, we're at the top of the hour. Hold on, you've got a good long rest here, and we'll be right back. And when we do come back, I think I'm going to be tempted, perhaps bad choice of words, to ask how many of our politicians have made their pact. She'd be the one to know.
 
-[01:22:44] Ross Mitchell:  
+[01:22:44] Ross Mitchell (recording):  
 To talk with Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [01:22:59] Art Bell:  
@@ -1702,7 +1702,7 @@ Yes.
 [02:39:27] Art Bell:  
 We've got news at the top of the hour, and we will return. Absolutely fascinating. Never heard anything like this before. I wonder if you have. We're headed toward the top of the hour. I want to remind you, book signing Saturday, Encinitas, Barnes and Noble, 1040 North El Camino Real in Encinitas. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:40:28] Ross Mitchell:  
+[02:40:28] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from east of the Rockies. Dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:41:07] Art Bell:  
