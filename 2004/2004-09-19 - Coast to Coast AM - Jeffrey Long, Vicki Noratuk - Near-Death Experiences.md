@@ -935,7 +935,7 @@ Taste and sound, right? Only, only, and so that's exactly how you dream. So one 
 Musical performances. You know, I dream of playing different musical performances, or having encounters, conversations, bad or good. I have nightmares. You know, I have dreams of falling. I have dreams of flying. I have dreams. You know, weird. Just it's just typical, except for no visual impressions.
 
 [01:11:39] Art Bell:  
-Okay, but your dream of flying. You said you dreamed of flying. That's very common to many of us. In my dreams, I of course visualize what I'm flying over, and in fact, that's very large part of the sense of flying that you're you know going over the trees and the buildings and you know zooming around in the sky above you in the clouds and the things that decided associate with flying.
+Okay, but your dream of flying. You said you dreamed of flying. That's very common to many of us. In my dreams, I of course visualize what I'm flying over, and in fact, that's very large part of the sense of flying that you're you know going over the trees and the buildings and you know zooming around in the sky above you in the clouds and the things that the sighted associate with flying.
 
 [01:12:02] Vicki Noratuk:  
 Not for me. It's just the feeling of flying, but there's no impressions of any visual things.
@@ -971,7 +971,7 @@ Ah, all right. What happened to you? It was a car accident, right?
 Yes.
 
 [01:13:07] Art Bell:  
-Were you the driver of the car, or how did that?
+Were you the driver of the car, or how did that happen?
 
 [01:13:10] Vicki Noratuk:  
 No, no.
@@ -1907,7 +1907,7 @@ Well, first of all, they almost certainly, if they've been working that long, ar
 Surgical tech. Yes,
 
 [02:22:19] Jeffrey Long:  
-Surgical tech. Yeah. The thing of it is, usually people that have had these profound near-death experiences, when they come back, they're critically ill. They often are intubated. That means they have a tube down their throat in their trachea, and they're on a ventilator, and they really can't share about their experience initially. Furthermore, they're usually not inclined to immediately come out of these experiences and immediately tell the doctor or nurse that's nearby. Oh gosh, guess what happened?
+Surgical tech. Yeah. The thing of it is, usually people that have had these profound near-death experiences, when they come back, they're critically ill. They often are intubated. That means they have a tube down their throat in their trachea, and they're on a ventilator, and they really can't share about their experience initially. Furthermore, they're usually not inclined to immediately come out of these experiences and immediately tell the doctor or nurse that's nearby. Oh gosh, guess what happened to me?
 
 [02:22:44] Art Bell:  
 I'm sure that's right. Or in other cases, you would think it would just blurt out.
@@ -1958,7 +1958,7 @@ Right.
 Well, what this published research study I did indicated that there was absolutely zero statistical significant difference in the experience elements whether you had your NDE prior to 1975 or after it. There seems to be absolute, and these are very large numbers of near-death experiencers studied. So that's pretty conclusive that you know whether you knew you had your NDE at a time you potentially could know about it or not made absolutely no difference in the experience that you have.
 
 [02:27:46] Art Bell:  
-Okay, if we go back two years prior to Doctor Moody, there's plenty of years of human awareness and writings and recordings of human activities and happenings that go well as far back as man can write. What evidence is there that 100, 200 years ago, 300 years ago, people experienced and dared to write about this?
+Okay, if we go back to years prior to Doctor Moody, there's plenty of years of human awareness and writings and recordings of human activities and happenings that go well as far back as man can write. What evidence is there that 100, 200 years ago, 300 years ago, people experienced and dared to write about this?
 
 [02:28:08] Jeffrey Long:  
 Sure. About several thousand years ago.
@@ -2228,7 +2228,7 @@ Yeah, I'm aware. I have interacted with some people that have expressed some int
 Aha!
 
 [02:49:38] Jeffrey Long:  
-First of all, it would be highly unethical. Second of all, because of its unethical nature, it would never be published or respected in any scientific.
+First of all, it would be highly unethical. Second of all, because of its unethical nature, it would never be published or respected in any scientific journal.
 
 [02:49:45] Art Bell:  
 I'm sure not. But just whisper it in my ear here.
@@ -2246,7 +2246,7 @@ I've heard of people interested in doing it. I have not heard of anybody that ac
 Yeah, yeah. Don't do this at home.
 
 [02:50:10] Jeffrey Long:  
-Yeah, indie ears are very clear that you don't want to, and that would be a form of of getting close to committing suicide, and that is even among near-death experiencers, wisdom they bring back absolutely not what we are supposed to be doing. No, no, no.
+Yeah, NDErs are very clear that you don't want to, and that would be a form of of getting close to committing suicide, and that is even among near-death experiencers, wisdom they bring back absolutely not what we are supposed to be doing. No, no, no.
 
 [02:50:22] Art Bell:  
 I'm sure not, but it was an irresistible question. I'm sorry. I mean, if there's such a fascination with this, I guess I could understand, as depicted in that movie, how a group of perhaps young people could become so interested that they might go to that length. And but as you point out, it probably wouldn't be printed. There wouldn't be a story about it. It would never see the light of day.
