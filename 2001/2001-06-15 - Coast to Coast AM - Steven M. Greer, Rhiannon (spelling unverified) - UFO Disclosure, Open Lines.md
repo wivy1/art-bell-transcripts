@@ -284,7 +284,7 @@ So that more and more of these insiders can come forward and establish this to t
 Doctor, hold on. We'll be right back. It's the top of the hour. We'll have a surprise guest for you in this coming hour. Doctor Steven Greer is my guest.
 
 [00:43:29] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:44:25] Art Bell:  
 Well, good morning, Doctor Steven Greer is here. He said he's Steven Greer, and you know what he just did at the National Press Club. If not, you're hearing about it this morning. What do you think? We'll get right back to him. Stay right there. All right, once again, back to Doctor Steven Greer. We have a special guest waiting on the line in a moment, Doctor Greer. I guess I would like to ask you one more, well, a couple of more questions, maybe. The people are asking these. Hank in Galveston, Texas. Everybody would ask it. Doctor Greer, do any of your eyewitnesses have any physical evidence to offer of any kind?
@@ -1022,7 +1022,7 @@ No, no, no. I'm not guy in the oldies.
 I hear you. I'm into them too. Witness the following. We'll be right back.
 
 [01:46:41] Ross Mitchell:  
-Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:47:16] Art Bell:  
 Good morning. We're still talking about what Doctor Greer had to say, and that doesn't surprise me one bit. Pretty compelling stuff, huh? I'm Art Bell. Open lines directly ahead. Into the night, stormy night once again. First time caller line, you're on the air. Hello.
@@ -2174,7 +2174,7 @@ Good night.
 Be right back.
 
 [02:50:16] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:50:52] Art Bell:  
 Hey, you know that's really a good idea. Let's open the international lines. Europe, Asia, South America, wherever you are, across the face of this great globe of ours, come join us. We have a code for you on the website, or you call the AT&T operator internationally. It's a free call. We'll pay for the call. You just somehow out there manage to dial 800-893-0903. Again, internationally, 800-893-0903. We'll be right back. Now here's an interesting article from my own website, from the Quickening part of my own website at `artbell.com`. The headline is, "Global Warming Natural May End Within 20 Years," says Ohio State University researcher. This is the other side of the coin, folks. Columbus, Ohio, global warming is a natural geological process that could begin to reverse itself within 10 to 20 years, predicts an Ohio State University researcher. The researcher suggests that atmospheric carbon dioxide, often thought of as a key greenhouse gas, isn't the cause of global warming. The opposite is most likely to be true, according to Robert Essenhigh, E. G. Bailey, professor of energy conservation in Ohio State's Department of Mechanical Engineering. It is, he says, the rising global temperatures that are naturally increasing the levels of carbon dioxide, not the other way around. Essenhigh explains his position in a viewpoint article in the current issue of the Journal of Chemical Innovation, published by the American Chemical Society. I hadn't read down this far. Okay, west of the Rockies, you're on the air. Hello.
