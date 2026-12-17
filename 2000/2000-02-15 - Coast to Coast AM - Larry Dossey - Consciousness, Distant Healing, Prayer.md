@@ -51,9 +51,7 @@ Well, I must say that I didn't develop these ideas overnight, and as a matter of
 Did you, by any chance, catch the show I did last week with Matthew Alper? Or I?
 
 [00:07:53] Larry Dossey:  
-No, I did
-
-Not.
+No, I did not.
 
 [00:07:53] Art Bell:  
 You didn't. All right. Matthew Alper wrote a book called " The God Part of the Brain." In it, he suggests, and he makes a very powerful argument that the greatest fear that man has is what fear of death. Greatest fear we have collectively, I guess, is of death, and that the brain, our brains, cannot cope with that fear, and as a result, through the process of evolution, our brain has developed a a portion of it which demands virtually wires us to believe in something, and it's a very interesting argument of, and that that is the only way that we overcome the fear of death by inventing a creator, inventing an afterlife, inventing life beyond the mere physical that we now experience.
@@ -124,16 +122,11 @@ Yeah, this was in a moment of you know brazen honesty, and so Feynman told it li
 [00:18:51] Art Bell:  
 Yet in Fort Collins, Colorado, we have an atomic clock that keeps a very, very accurate-I don't know-record, I guess, of how time, in fact, is passing in a very linear fashion, right down to the billions of a second. Right. They've got that. So I mean, there, there really is, there really is a linear time, and it's hard to imagine. Hold on, Doctor. We're at the bottom of the hour. We'll come right back to this. I'm Art Bell, and this is Coast to Coast AM with Doctor Larry Dossey.
 
-[00:19:29] Unknown Speaker 1:  
-Days?
-
 [00:20:46] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:22] Art Bell:  
-It
-
-Certainly is. My guest is Dr. Larry Dossey, and he was a very, very mainstream doctor, chief of staff, medical center Dallas, internal medicine, that kind of thing. But that's not what he's here to talk about tonight. It's going to be a very interesting show, and you're going to want to listen very carefully. Back now to Dr. Larry Dossey. Here we are again, Doctor. You said there was evidence, evidence for non-local activity. I don't want to say of our brains because I. What we were talking about time, and you quoted somebody who said, " Don't ask me about that."
+It certainly is. My guest is Dr. Larry Dossey, and he was a very, very mainstream doctor, chief of staff, medical center Dallas, internal medicine, that kind of thing. But that's not what he's here to talk about tonight. It's going to be a very interesting show, and you're going to want to listen very carefully. Back now to Dr. Larry Dossey. Here we are again, Doctor. You said there was evidence, evidence for non-local activity. I don't want to say of our brains because I. What we were talking about time, and you quoted somebody who said, " Don't ask me about that."
 
 [00:22:20] Larry Dossey:  
 That's right.
@@ -597,12 +590,9 @@ This has been called the broken heart syndrome. There is some fabulous research 
 That's right.
 
 [01:07:26] Larry Dossey:  
-And you know, you know who I'm thinking about here, Charles who died just hours before the last Peanuts cartoon ran.
+And you know, you know who I'm thinking about here? Charles Schulz, who died just hours before the last Peanuts cartoon ran.
 
 [01:07:35] Art Bell:  
-I know.
-
-[01:07:35] Unknown Speaker 2:  
 I know.
 
 [01:07:35] Larry Dossey:  
@@ -889,9 +879,7 @@ Hello. Good evening, Art and Dr. Dossey. Hi. How are you doing this evening?
 Good. Where are?
 
 [01:31:12] Caller 3:  
-I'm pleasure
-
-To listen to you. It's a very stimulating conversation.
+It's a pleasure to listen to you. It's a very stimulating conversation.
 
 [01:31:15] Art Bell:  
 Yes. Where Where are you?
@@ -2228,9 +2216,7 @@ Oh yes, okay. I'm a radio guy, just like yourself, and I'm not a ham, but you kn
 Well, it would be repeating what you and I are saying six seconds later, and it would be horrendously confusing for you.
 
 [02:39:22] Caller 25 (Larry):  
-No
-
-Feedback loops or anything like that.
+No feedback loops or anything like that?
 
 [02:39:24] Art Bell:  
 There can't be feedback unless it's unless the delay system is not on. You see, I have a built-in delay system here, so if you say something terrible, I can push a button and it it gets erased.
