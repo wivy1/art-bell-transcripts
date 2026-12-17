@@ -47,7 +47,7 @@ And that physics change is not because the sun is getting brighter. It's not bec
 No, I was not aware of that. but maybe what you maybe what you can do for us, Richard, is to give us a quick one-on-one on the change that's actually occurring, not only here as you mentioned, but to the other planets as well. What the hell is going on?
 
 [00:22:42] Richard C. Hoagland:  
-Well, you know, when when the the coast folks called, you know, earlier this evening and said, " Could you come on and talk to Art?" Of course, it was really a joy and a pleasure, and I'm I feel so honored because this is only your second show from the outpost of the edge of the world. You are on the edge of the Western Pacific Rim, the Ring of Fire, and not only are there volcanoes going off around you, but if you look at Google or you look at any of the geological sites, there are volcanoes erupting all around the Ring of Fire, including apparently rumblings from Mount St. Helens.
+Well, you know, when when the the coast folks called, you know, earlier this evening and said, "Could you come on and talk to Art?" Of course, it was really a joy and a pleasure, and I'm I feel so honored because this is only your second show from the outpost of the edge of the world. You are on the edge of the Western Pacific Rim, the Ring of Fire, and not only are there volcanoes going off around you, but if you look at Google or you look at any of the geological sites, there are volcanoes erupting all around the Ring of Fire, including apparently rumblings from Mount St. Helens.
 
 [00:23:16] Art Bell:  
 Yes, and and of course, there's a little information on some activity at Yellowstone as well. So, yeah, a lot of geologic activity going on, and you think you know why?

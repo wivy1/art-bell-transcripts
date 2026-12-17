@@ -1150,7 +1150,7 @@ So that was my first call, and then you know his phone line was busy. I called s
 Oh, really? How did that happen?
 
 [01:50:21] Stanley Alpert:  
-The FBI. I said, " Please send somebody over to guard my dad."
+The FBI. I said, "Please send somebody over to guard my dad."
 
 [01:50:23] Art Bell:  
 Oh, okay.

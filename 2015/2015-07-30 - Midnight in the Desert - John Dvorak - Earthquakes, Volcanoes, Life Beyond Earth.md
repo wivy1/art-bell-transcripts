@@ -1068,7 +1068,7 @@ That's right. I was watching
 Really intriguing.
 
 [01:13:09] Art Bell:  
-Yes, I was watching the NASA news conference, and some reporter in the back of the room said, "You know, I don't see what the big deal is. I'm we have got these pictures. It's not very exciting." And the scientist looked at him on the panel like he was from another planet, literally. He said, " Oh my God! Of course it's exciting. Look at this geology."
+Yes, I was watching the NASA news conference, and some reporter in the back of the room said, "You know, I don't see what the big deal is. I'm we have got these pictures. It's not very exciting." And the scientist looked at him on the panel like he was from another planet, literally. He said, "Oh my God! Of course it's exciting. Look at this geology."
 
 [01:13:31] John Dvorak:  
 It was completely unexpected. I don't know of anyone, and I was in that, who would have thought that this was Pluto. I really thought it was just going to be a big part of ice with some craters on it.

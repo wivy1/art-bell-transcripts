@@ -269,7 +269,7 @@ A report by the National Science Foundation has found that scientists in Antarct
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:32:19] Art Bell:  
-Here I am. You know, it's interesting. My daughter Asia, is now eight years old. And so this last Christmas, I got her an Xbox for Christmas. You know, when she was younger, I used to tell her, "Hun, I got to go to work and buy diapers for you." She, of course, at that age, didn't understand what I was saying. But tonight, just for fun, I went to get my kiss, and I said, "Hun, I've got to go to work because that's the only way we can buy games." She said, " Go, go, go to work." Not sure how I felt about that, but anyway, my guests are Ron Morehead and Scott Nelson. Here is Ron. You're back, right?
+Here I am. You know, it's interesting. My daughter Asia, is now eight years old. And so this last Christmas, I got her an Xbox for Christmas. You know, when she was younger, I used to tell her, "Hun, I got to go to work and buy diapers for you." She, of course, at that age, didn't understand what I was saying. But tonight, just for fun, I went to get my kiss, and I said, "Hun, I've got to go to work because that's the only way we can buy games." She said, "Go, go, go to work." Not sure how I felt about that, but anyway, my guests are Ron Morehead and Scott Nelson. Here is Ron. You're back, right?
 
 [00:33:01] Ron Morehead:  
 I am.

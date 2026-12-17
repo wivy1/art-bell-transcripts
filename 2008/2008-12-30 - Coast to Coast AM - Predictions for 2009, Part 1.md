@@ -787,7 +787,7 @@ Yes, I win prizes all the time.
 All right.
 
 [00:56:32] Caller 16 (Sonny):  
-Everywhere I go, people say, "Where are you from?" And I tell them. They say, " You know Art Bell?"
+Everywhere I go, people say, "Where are you from?" And I tell them. They say, "You know Art Bell?"
 
 [00:56:37] Art Bell:  
 I know. I know. I know.

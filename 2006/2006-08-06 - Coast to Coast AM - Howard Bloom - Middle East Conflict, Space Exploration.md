@@ -367,7 +367,7 @@ And if there's any attack that's been made on Mel Gibson, he brought it on himse
 Mel, yes, he's a hero. He didn't tell a lie, did he?
 
 [00:33:53] Art Bell:  
-Well, the heroic thing that he may have done, J.C., is to have made an actual apology instead of saying, " No, I apologize to those that I may have offended." He made an actual apology,
+Well, the heroic thing that he may have done, J.C., is to have made an actual apology instead of saying, "No, I apologize to those that I may have offended." He made an actual apology,
 
 [00:34:05] Caller 8 (J.C. Webster III):  
 And now they're making up apologies for him. He's not. He shouldn't be apologizing. He should be standing up before us and proclaiming his righteousness and his truthfulness. Why is it that-

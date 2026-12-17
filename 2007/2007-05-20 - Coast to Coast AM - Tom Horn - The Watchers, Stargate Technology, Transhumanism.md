@@ -820,7 +820,7 @@ Well, the Watchers are described in the Book of Enoch as two hundred powerful an
 So whether or not it's ancient myth, you think that we're on the verge, or perhaps even past the verge, of doing what the ancients did?
 
 [01:16:46] Tom Horn:  
-Absolutely. Listen, here's what we know today: molecular biologists they classify the functions of genes within their native species, but molecular biologists will tell you that they don't know, in most cases, how a gene's coding is going to react from one species to another. And in our book, The Ahriman Gate, that's why we chose transgenics because transgenics is the science of not only altering genetic structure, but in most cases even the nature of a species by introducing the DNA of one species into the genome of another species. There was a Washington Post article recently called " Chimera is a Step Closer to Reality."
+Absolutely. Listen, here's what we know today: molecular biologists they classify the functions of genes within their native species, but molecular biologists will tell you that they don't know, in most cases, how a gene's coding is going to react from one species to another. And in our book, The Ahriman Gate, that's why we chose transgenics because transgenics is the science of not only altering genetic structure, but in most cases even the nature of a species by introducing the DNA of one species into the genome of another species. There was a Washington Post article recently called "Chimera is a Step Closer to Reality."
 
 [01:17:35] Art Bell:  
 Yes,

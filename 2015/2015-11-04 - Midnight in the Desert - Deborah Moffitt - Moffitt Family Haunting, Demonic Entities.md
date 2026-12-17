@@ -302,7 +302,7 @@ She said I can suggest something to do, whether you do it or not, it's up to you
 Okay.
 
 [00:31:18] Deborah Moffitt:  
-She said, "If you take one room upstairs and empty it, and give it the room and pay homage to this, this won't hurt you, and it'll actually make your life better," she said. " Because I can't get rid of it, and I don't know if your mother-in-law can be saved." So,
+She said, "If you take one room upstairs and empty it, and give it the room and pay homage to this, this won't hurt you, and it'll actually make your life better," she said. "Because I can't get rid of it, and I don't know if your mother-in-law can be saved." So,
 
 [00:31:39] Art Bell:  
 Oh good lord,
