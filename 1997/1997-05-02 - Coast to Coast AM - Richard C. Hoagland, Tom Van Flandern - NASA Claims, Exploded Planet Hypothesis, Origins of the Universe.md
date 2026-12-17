@@ -1120,9 +1120,7 @@ It was a a streak of meteorites that came one after the other over a period of f
 Yeah, in a line. By the way, when I'm using the expression breaking apart loosely,
 
 [01:42:38] Richard C. Hoagland:  
-You
-
-Don't mean breaking apart.
+You don't mean breaking apart.
 
 [01:42:40] Tom Van Flandern:  
 Yeah, just escaping of satellites gravitationally bound to the nucleus.
@@ -1265,10 +1263,10 @@ And it can be done in an afternoon. Absolutely. Now, if they're not ours, if the
 Right.
 
 [01:49:47] Richard C. Hoagland:  
-Number two, if they won't answer the phone, the very fact that the technology that physics exists means that we should be declassifying all black programs looking at electrogravitics, which I know exists, because that technology is critical to the maintenance and preservation of civilized life on planet Earth. All
+Number two, if they won't answer the phone, the very fact that the technology that physics exists means that we should be declassifying all black programs looking at electrogravitics, which I know exists, because that technology is critical to the maintenance and preservation of civilized life on planet Earth.
 
 [01:50:08] Art Bell:  
-Right, Richard, we are going to discuss coming up Cydonia, but somebody writes: Is there anything germane in your mind with regard to Arthur C. Clarke's great warning to the effect not mess with Europa?
+All right, Richard, we are going to discuss coming up Cydonia, but somebody writes: Is there anything germane in your mind with regard to Arthur C. Clarke's great warning to the effect not mess with Europa?
 
 [01:50:29] Art Bell:  
 Tom?
@@ -1277,7 +1275,7 @@ Tom?
 No, I hear. Short answer to that one is no. That that was it was great science fiction, but no, it was just it was like who was it? Jonathan the prediction of the moons of Mars before they were discovered. Swift. Yes, it was just an inspiration by a well educated, well informed, and very creative writer.
 
 [01:50:54] Art Bell:  
-Yes, but it it it points to the high probability in his mind when he that science fiction of life of Europa being the one place where life is most likely other than Earth to exist,
+Yes, but it it it points to the high probability in his mind when he wrote that science fiction of life of Europa being the one place where life is most likely other than Earth to exist,
 
 [01:51:09] Richard C. Hoagland:  
 Well, no, wait, wait, is that fair? Arthur and I have known each other a long time, and obviously, I know the background of 2010. Arthur admits that he developed 2010 as the successor to 2001, correct? Based on my idea, life in the oceans of Europa.
@@ -1304,12 +1302,10 @@ Were in fact the creation of creators. Yes, yes, yes. In ten in 2010, having giv
 Right?
 
 [01:52:11] Richard C. Hoagland:  
-He extended the idea to the experiment going on at present on Europa. the the the the The worn off was not because of Europans not wanting company. It was that was the new place where the experiment would be continued, and that was the reason. Okay,
+He extended the idea to the experiment going on at present on Europa. The warn-off was not because of Europans not wanting company. It was that was the new place where the experiment would be continued, and that was the reason why.
 
 [01:52:30] Art Bell:  
-Well
-
-Then the answer to my question is yes, Richard. In other words, it is the next most likely place where life would be.
+Okay, well, then the answer to my question is yes, Richard. In other words, it is the next most likely place where life would be.
 
 [01:52:37] Richard C. Hoagland:  
 Yeah, but you're missing my point, which is
