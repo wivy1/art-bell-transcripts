@@ -236,7 +236,7 @@ It didn't notice us.
 It didn't notice you.
 
 [00:28:01] Caller 4:  
-No, it just on with its own business, like we weren't even there. And then, you know, me and my friends were following the sidewalk as it started turning. And you know, I had asked him, you know, if he seen because he was in front of me, and I asked him, I was like, "Did you see that?" And he was like, "Yeah." And I was like, "Well, what was that? What was it?" And he was like, "I don't know. I don't know." So then I told him, I was like, "Let's turn around and see if it's still there." And we turned around, and it was gone. And the only way that it could have left was the way that we were going, or the way that we had came in through?
+No, it just on with its own business, like we weren't even there. And then, you know, me and my friends, we were following the sidewalk as it started turning. And you know, I had asked him, you know, if he seen because he was in front of me, and I asked him, I was like, "Did you see that?" And he was like, "Yeah." And I was like, "Well, what was that? What was it?" And he was like, "I don't know. I don't know." So then I told him, I was like, "Let's turn around and see if it's still there." And we turned around, and it was gone. And the only way that it could have left was the way that we were going, or the way that we had came in through?
 
 [00:28:32] Art Bell:  
 Okay, well, again, that's very much like, in some ways, like what I was talking about, what the last caller was talking about. It may well be that there is something in another dimension, and it may not actively be entering our dimension. It may not even know it's here, though. On occasion, when we get these reports of things that are kind of like shadow people, if you want to call them that, when they notice that they have been seen, it scares the hell out of them, and they just take off like bunny rabbits, or and or disappear. So, what these things are, we have no way of knowing. It's just that everybody, so many people, keep seeing them. West of the Rockies, you're on the air.
@@ -574,7 +574,7 @@ A lot of coordination. There's a whole lot of you know just really advanced stuf
 Okay, you have compared universes to the surface tension in soap bubbles.
 
 [00:49:28] Jennifer Ouellette:  
-Oh, I haven't. Actually a paper that was published last year in Physical Review Letters. I don't know if you're familiar. I'm sure you are with the accelerating universe. The fact that the expansion of universe is actually speeding up, and that's due to they believe something called dark energy. And that's sort of there's a number that they call the cosmological constant that is essentially a kind of tension pervading the universe that's kind of forcing it to speed up in its expansion. So there's a husband and wife cosmology team who have come up with this sort of theoretical model based on the surface tension in soap bubbles. Bubbles have that spherical shape because their surface the surface tension along them essentially forces them to adopt a shape that has you know the minimum surface area possible, and it's somewhere between a sphere and a cube essentially.
+Oh, I haven't. Actually a paper that was published last year in Physical Review Letters. I don't know if you're familiar. I'm sure you are with the accelerating universe. The fact that the expansion of the universe is actually speeding up, and that's due to they believe something called dark energy. And that's sort of there's a number that they call the cosmological constant that is essentially a kind of tension pervading the universe that's kind of forcing it to speed up in its expansion. So there's a husband and wife cosmology team who have come up with this sort of theoretical model based on the surface tension in soap bubbles. Bubbles have that spherical shape because their surface the surface tension along them essentially forces them to adopt a shape that has you know the minimum surface area possible, and it's somewhere between a sphere and a cube essentially.
 
 [00:50:20] Art Bell:  
 Trouble with soap bubbles is they burst.
@@ -607,7 +607,7 @@ I spent a day on Friday with Robert Bigelow. He's Bigelow Aerospace. He's alread
 Oh,
 
 [00:52:30] Art Bell:  
-And one of the points he was making actually traveled to Bigelow Aerospace in Las Vegas. He said, "We're going to have to eventually figure a way to get off this planet because one way or the other, it's going to die, or we're going to die, and it's going to keep going. One of the two, we're going to need to be able to colonize Mars and other planets, or else."
+And one of the points he was making, I actually traveled to Bigelow Aerospace in Las Vegas. He said, "We're going to have to eventually figure a way to get off this planet because one way or the other, it's going to die, or we're going to die, and it's going to keep going. One of the two, we're going to need to be able to colonize Mars and other planets, or else."
 
 [00:52:53] Jennifer Ouellette:  
 He's got a point. In fact, I would. There's a physicist at Columbia named Michio Kaku who would take it one step further, who thinks that we need to actually find a different universe.
@@ -859,10 +859,10 @@ That's right.
 Just not, it's impossible for us to conceive of that because our universe is us. I mean, the world does revolve around us in the respect in terms of our own psyche.
 
 [01:09:33] Art Bell:  
-Okay, is there nothing in your science background that says, well, maybe consciousness, which we don't certainly we don't fully understand yet, a bunch of electrons racing around doing their job, and maybe at the moment of physical death, there is some sort of continuation. It's possible.
+Okay, is there nothing in your science background that says, well, maybe consciousness, which we don't certainly we don't fully understand yet, is a bunch of electrons racing around doing their job, and maybe at the moment of physical death, there is some sort of continuation. It's possible.
 
 [01:09:58] Jennifer Ouellette:  
-It is, you know, because I mean, if we accept that you know matter is neither created or destroyed, you know, our bodies may die, but something must continue, and I think that's kind of the root at the idea of you know the soul or whatever. I mean, people just have this; it's just impossible for them to conceive the fact that that animating force doesn't go somewhere. But you're right. I mean, we don't know the first thing about consciousness, really.
+It is, you know, because I mean, if we accept that you know matter is neither created or destroyed, you know, our bodies may die, but something must continue, and I think that's kind of the root at the idea of you know the soul or whatever. I mean, people just have this; it's just impossible for them to conceive of the fact that that animating force doesn't go somewhere. But you're right. I mean, we don't know the first thing about consciousness, really.
 
 [01:10:22] Art Bell:  
 When we go,
@@ -1174,7 +1174,7 @@ I understand what you're saying. I mean, quantum mechanics is weird, and those l
 They've attempted communication through quantum mechanics, and it's never worked. In other words, you should be able to, you know, somehow send a message using quantum mechanics. But the answer is no, right?
 
 [01:35:14] Jennifer Ouellette:  
-No, they can't send a message. They have been able to quote-unquote teleport particles, but it's not the way that we would conceive of teleportation on Star Trek. Essentially, what happens is the original particle. You know, when you scan it, you essentially destroy it, and then you have to kind of do this little tricky thing with entanglement, so that basically you create a new particle, an entirely new particle in a new location. They've actually done it, you know, over, you know, several kilometers. I mean, and they've done it with like clouds of atoms over a few feet. That they've actually done some really amazing things with little clouds of particles through this little method, but they can only do it once because you destroy the original particle, and they have not been able to encode any kind of information on those particles, these are those nuances that you know that we all get hung up on.
+No, they can't send a message. They have been able to quote-unquote teleport particles, but it's not the way that we would conceive of teleportation on Star Trek. Essentially, what happens is the original particle is, you know, when you scan it, you essentially destroy it, and then you have to kind of do this little tricky thing with entanglement, so that basically you create a new particle, an entirely new particle in a new location. They've actually done it, you know, over, you know, several kilometers. I mean, and they've done it with like clouds of atoms over a few feet. That they've actually done some really amazing things with little clouds of particles through this little method, but they can only do it once because you destroy the original particle, and they have not been able to encode any kind of information on those particles, these are those nuances that you know that we all get hung up on.
 
 [01:36:08] Art Bell:  
 And science wants things that are utterly repeatable.
@@ -1213,7 +1213,7 @@ Are quantum computers eventually going to be able to create that kind of a world
 I'm not sure if it's really a question of processing power, which I think is the main advantage of quantum computing. You get like very very rapid parallel processing, so you can solve things. Computers are always going to be kind of limited. This gets back to the question of consciousness and things like that.
 
 [01:38:00] Art Bell:  
-Right. In fact, that was going to be my next question: Is artificial intelligence is that going to be part of the quantum world? In other words, at some point, is a matter of storage? Is it a matter of processor speed? What is it?
+Right. In fact, that was going to be my next question: Is artificial intelligence is that going to be part of the quantum world? In other words, at some point, is it a matter of storage? Is it a matter of processor speed? What is it?
 
 [01:38:19] Jennifer Ouellette:  
 Well, I think until we figure out what human consciousness is, we can't even begin to emulate it, and that's still very much an area of debate. I mean, everything I've read on AI, they're still arguing with each other over what constitutes artificial intelligence. It certainly isn't something as simple as the Turing test. John Searle's famous Chinese Room paradox doesn't really seem to seems to be very overly simplistic. Daniel Dennett has some very interesting ideas on it, but again, those are also you know quite controversial. I think until they find some sort of consensus on what it is and how they're going to define it and get a little bit more understanding of you know of how our brains work, I don't think we
