@@ -31,7 +31,7 @@ It's in my very next sentence or paragraph.
 All right, fire away.
 
 [00:05:47] Linda Moulton Howe:  
-Paulina Zelitsky is a former Russian ocean engineer who defected to Canada some years ago and married Canadian businessman Paul Weinzweig. She has been testing deep ocean equipment on a boat off the coast of Mexico since the Reuters story broke with her comments. In that mid-May article, she said that her company, Advanced Digital Communications, found, quote, a huge land plateau with clear images of what appears to be man-made, large-size architectural designs partly covered by sand. From above, the shapes resemble pyramids, roads, and buildings. Unquote. Four years ago, the couple joined other funding partners from Australia to create ADC in Victoria, British Columbia, to work deep ocean waters for science and underwater archaeology. Paulina Zelitsky is still testing equipment in Mexico now for this ROV mission that will take video cameras down to the 2,200-foot site to see what is making these mysterious geometric side-scan sonar images. And for Coast listeners who would like to see what a side-scan sonar image looks like, you can see one now on my website `www.earthfiles.com`. It's the top story in the science section about Cuba. That's `www.earthfiles.com` in science, and it is an odd-looking image, not what I expected. And we can talk more about that after the break because now what I want to do is move on to something very important, which is that I recently was able to talk with her husband, Paul Weinzweig. And at first, he did not want to say anything on the record because he said that after the Reuters article, Cuban officials asked him to not do any more media interviews until there is hard photographic evidence of what's underwater. I said that all I wanted on the record for radio was a status report about what his wife, Paulina Zelitsky, had already talked about with Reuters. And I also pointed out that ABC and Disney got to use a clip from the ADC research ship to promote Disney's animated feature about Atlantis that was on this past Sunday. With that, Mr. Weinzweig finally agreed to say a few guarded comments.
+Paulina Zelitsky is a former Russian ocean engineer who defected to Canada some years ago and married Canadian businessman Paul Weinzweig. She has been testing deep ocean equipment on a boat off the coast of Mexico since the Reuters story broke with her comments. In that mid-May article, she said that her company, Advanced Digital Communications, found, quote, "a huge land plateau with clear images of what appears to be man-made, large-size architectural designs partly covered by sand. From above, the shapes resemble pyramids, roads, and buildings." Unquote. Four years ago, the couple joined other funding partners from Australia to create ADC in Victoria, British Columbia, to work deep ocean waters for science and underwater archaeology. Paulina Zelitsky is still testing equipment in Mexico now for this ROV mission that will take video cameras down to the 2,200-foot site to see what is making these mysterious geometric side-scan sonar images. And for Coast listeners who would like to see what a side-scan sonar image looks like, you can see one now on my website `www.earthfiles.com`. It's the top story in the science section about Cuba. That's `www.earthfiles.com` in science, and it is an odd-looking image, not what I expected. And we can talk more about that after the break because now what I want to do is move on to something very important, which is that I recently was able to talk with her husband, Paul Weinzweig. And at first, he did not want to say anything on the record because he said that after the Reuters article, Cuban officials asked him to not do any more media interviews until there is hard photographic evidence of what's underwater. I said that all I wanted on the record for radio was a status report about what his wife, Paulina Zelitsky, had already talked about with Reuters. And I also pointed out that ABC and Disney got to use a clip from the ADC research ship to promote Disney's animated feature about Atlantis that was on this past Sunday. With that, Mr. Weinzweig finally agreed to say a few guarded comments.
 
 [00:08:21] Art Bell:  
 Okay, should be interesting.
@@ -52,7 +52,7 @@ Would July itself be too early?
 I don't want to say.
 
 [00:08:55] Linda Moulton Howe (recording):  
-Okay, and in terms of the promotion for the Voyage to Atlantis movie, which was on Sunday, June 10th. They did discuss a little bit about Cuba, and on the ABC station, they said that it was, quote, most likely the site of an underground civilization such as Atlantis. And they are promoting that movie. What was your perspective on what ABC is doing with the movie and their comments and using a clip of?
+Okay, and in terms of the promotion for the Voyage to Atlantis movie, which was on Sunday, June 10th. They did discuss a little bit about Cuba, and on the ABC station, they said that it was, quote, "most likely the site of an underground civilization such as Atlantis." And they are promoting that movie. What was your perspective on what ABC is doing with the movie and their comments and using a clip of yours?
 
 [00:09:33] Paul Weinzweig (recording):  
 Well, I haven't seen the film. I haven't seen the TV. Well, there's obviously a lot of interest in the subject. In ancient, there's a lot of interest in ancient civilizations the mysteries that surround them, and in the idea of Atlantis, which was supposedly an advanced civilization, which Mother Nature sent to the bottom of the ocean, and who knows, maybe Mother Nature will send a few more advanced civilizations to the bottom of the ocean.
@@ -64,7 +64,7 @@ And right now, though, you might be in a position to get down there and confirm 
 That's right, exactly.
 
 [00:10:24] Linda Moulton Howe (recording):  
-And in terms of those shapes of the pyramids and the rectangles, that Paulina Zelitsky discussed with Reuters, that they might fit with what was once upon a time the ancient culture on the Yucatan or something else.
+And in terms of those shapes of the pyramids and the rectangles, that Paulina Zelitsky discussed with Reuters, that they might fit with what was once upon a time the ancient culture on the Yucatan or something else?
 
 [00:10:43] Paul Weinzweig (recording):  
 Possibly, possibly. We're not. Nobody's seen these before, so it's very difficult to say what they are. But they're interesting.
@@ -100,7 +100,7 @@ And the videotape will be conclusive, or the video images will be conclusive.
 Well, I think it would be for us, yes.
 
 [00:13:10] Linda Moulton Howe:  
-Yes. What do the side scans, sonar images show at 2,200 feet down off the western tip of Cuba? I have talked with a man who saw them. He is Dr. Frank Muller-Karger, Caribbean expert and professor of oceanography in the College of Marine Science at the University of South Florida in St. Petersburg. He knows Paulina Zelitsky and her husband Paul Weinzweig, and has worked with them on the study of ocean currents and plankton. That was the initial work that Paulina Zelitsky was doing last summer when her ship's sonar showed peculiar images covering several kilometers, nearly one half mile down on the ocean floor. Here is Dr. Muller-Karger.
+Yes. What do the side-scan sonar images show at 2,200 feet down off the western tip of Cuba? I have talked with a man who saw them. He is Dr. Frank Muller-Karger, Caribbean expert and professor of oceanography in the College of Marine Science at the University of South Florida in St. Petersburg. He knows Paulina Zelitsky and her husband Paul Weinzweig, and has worked with them on the study of ocean currents and plankton. That was the initial work that Paulina Zelitsky was doing last summer when her ship's sonar showed peculiar images covering several kilometers, nearly one half mile down on the ocean floor. Here is Dr. Muller-Karger.
 
 [00:13:53] Frank Muller-Karger (recording):  
 It looks very interesting, and the fact that things have such sharp edges is very, very interesting, of course, and that's what is piquing so much interest.
@@ -112,7 +112,7 @@ What is that? What is unusual about seeing sharp images with using sonar?
 Well, there's not too many sharp edges that nature forms in such large scale, in and over such a wide area. You may have a couple of rocks that may look square, but if you have so many square things strewn about in a large area, it would be a very very unique geological formation, or it could be some man-made type of construction. Now that's the interesting part of it. In unless we go there and look, we won't know exactly what it is. So right now, all you can do is speculate, and I would not want to just say that these are man-made objects because I have no clue what they really are.
 
 [00:14:58] Linda Moulton Howe (recording):  
-Could you, with your own eyes, make out pyramidal type shapes.
+Could you, with your own eyes, make out pyramidal type shapes?
 
 [00:15:05] Frank Muller-Karger (recording):  
 There are triangular type shapes and other types of geometrical forms. But remember, the sonar is a it's just a tool, and it's not a perfect tool. So what you're looking at is if you imagine what you would see with radar. So if you have something that that has a face pointing toward you, it'll give you a reflection. But then you have a shadow behind it, and it depends on the angle that you're looking at. These shadows could be long or short. So shadows can be interpreted as angular features, and so that you have to. It's very hard to interpret what is a shadow and what is not a shadow, what is a strong reflection, what isn't, and it's the combination of these things that looks very interesting. So I, yeah, you do see things that are that have straight edges, and that that is a curious thing about it. There's very few things that have straight edges that are natural at those large scales.
@@ -154,7 +154,7 @@ Good morning. It would be the story of the century, or maybe many centuries, if 
 Well, I have quite a few questions, but right now, immediately back to Linda Moulton Howe in Philadelphia, Linda.
 
 [00:23:56] Linda Moulton Howe:  
-Yeah, thanks, Art. Just before the break, I was about to finish this famous quote from Plato, and it was the paragraph. But at a later time, there occurred portentous earthquakes and floods, and the island of Atlantis, in like manner, was swallowed up by the sea and vanished. Wherefore, also the ocean at that spot has now become impassable and unsearchable, being blocked up by the shoal mud which the island created as it settled down. Unquote. What can you see under the water with side scan sonar? Well, it operates by sending out sonar pulses from what's called a fish, because it looks sort of like a torpedo as it's dragged behind a boat, and the sonar goes out from either side of this fish, and it hits rock surfaces and sand surfaces below, and then reflects back to produce an image that archaeologists can then study to try to figure out what they are looking at on the ocean floor. But it's not really so simple, as I learned today in a conversation with Michael Arbuthnot, who is working toward his Ph.D. in anthropology and underwater archaeology at Florida State University. Michael works with side-scanning sonar radar, studying an ancient underwater campsite that goes back to the last ice age off the coast of Tallahassee. This one is only about 14 feet underwater, whereas the Cuban one is 2,200 feet down. But side-scanning sonar is going to give approximately the same kind of image. And at my website, `earthfiles.com`, in the science section, you can see a side scan sonar image that Michael provided of this underwater campsite, which shows how difficult the sonar images are to interpret, even to people who are experienced. There are many complex factors, as Michael Arbuthnot explains.
+Yeah, thanks, Art. Just before the break, I was about to finish this famous quote from Plato, and it was the paragraph: "But at a later time, there occurred portentous earthquakes and floods, and the island of Atlantis, in like manner, was swallowed up by the sea and vanished. Wherefore, also the ocean at that spot has now become impassable and unsearchable, being blocked up by the shoal mud which the island created as it settled down." Unquote. What can you see under the water with side scan sonar? Well, it operates by sending out sonar pulses from what's called a fish, because it looks sort of like a torpedo as it's dragged behind a boat, and the sonar goes out from either side of this fish, and it hits rock surfaces and sand surfaces below, and then reflects back to produce an image that archaeologists can then study to try to figure out what they are looking at on the ocean floor. But it's not really so simple, as I learned today in a conversation with Michael Arbuthnot, who is working toward his Ph.D. in anthropology and underwater archaeology at Florida State University. Michael works with side-scanning sonar radar, studying an ancient underwater campsite that goes back to the last ice age off the coast of Tallahassee. This one is only about 14 feet underwater, whereas the Cuban one is 2,200 feet down. But side-scanning sonar is going to give approximately the same kind of image. And at my website, `earthfiles.com`, in the science section, you can see a side scan sonar image that Michael provided of this underwater campsite, which shows how difficult the sonar images are to interpret, even to people who are experienced. There are many complex factors, as Michael Arbuthnot explains.
 
 [00:26:06] Michael Arbuthnot (recording):  
 Because there are all kinds of factors that play into it: depth, the water conditions, the movements of the ship. You can get similar readings from completely different types of materials underwater. It doesn't distinguish between something that is say made of metal versus something that's made of stone.
@@ -394,7 +394,7 @@ How are you?
 I'm just fine. You've got a little hum on that phone, huh?
 
 [00:50:49] Stephan A. Schwartz:  
-I have a little hum.
+I have a little hum?
 
 [00:50:50] Art Bell:  
 I can hear a little hum on your phone.
@@ -460,7 +460,7 @@ Everything I've got.
 Well, then try this.
 
 [00:51:41] Stephan A. Schwartz:  
-Try another phone.
+I'll try another phone.
 
 [00:51:41] Art Bell:  
 Well, that's what I meant.
@@ -508,10 +508,10 @@ Is this better?
 Oh, it's absolutely clear.
 
 [00:53:30] Stephan A. Schwartz:  
-Oh well, there you go. Okay,
+Oh well, there you go.
 
 [00:53:31] Art Bell:  
-That was worth doing.
+Okay, that was worth doing.
 
 [00:53:32] Stephan A. Schwartz:  
 Wonders of technology.
@@ -1050,7 +1050,7 @@ Ah well, okay, sure. Can I give a final little plug for IRVA?
 That's why you're here.
 
 [01:47:47] Stephan A. Schwartz:  
-Okay, well let me tell you, I think this is going to be a good conference. The astronaut Ed Mitchell is going to be the keynote speaker. Russ Targ is going to be a speaker who's one of the original researchers, along with me, in remote viewing, Dean Radin's going to be a speaker. Paul Smith, who you know,
+Okay, well let me tell you, I think this is going to be a good conference. The astronaut Ed Mitchell is going to be the keynote speaker. Russ Targ is going to be a speaker who's one of the original researchers, along with me, in remote viewing, Dean Radin's going to be a speaker. Paul Smith, who you know, is on your show.
 
 [01:48:07] Art Bell:  
 Oh I know Paul. Is there a phone number?
