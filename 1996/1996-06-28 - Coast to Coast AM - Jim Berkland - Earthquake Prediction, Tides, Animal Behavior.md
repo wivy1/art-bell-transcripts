@@ -320,7 +320,7 @@ Absolutely.
 That's one of some fifty clues that have been used at various times by various people.
 
 [00:23:15] Art Bell:  
-The the the sun causing a great disturbance in the upper atmosphere might also affect things.
+The sun causing a great disturbance in the upper atmosphere might also affect things.
 
 [00:23:23] Jim Berkland:  
 Oh gosh, yes.
@@ -655,7 +655,7 @@ Huh. And I don't want to scare anybody. In fact, we should issue the standard wa
 Yes.
 
 [00:39:14] Art Bell:  
-Even if it's one with a high probability, it is. And how how probable, by the way, you you you you said that was part of the prediction. How probable are the earthquakes that you're predicting to come in this window?
+Even if it's one with a high probability, it is. And how how probable, by the way, you said that was part of the prediction. How probable are the earthquakes that you're predicting to come in this window?
 
 [00:39:28] Jim Berkland:  
 Well, this window it gets the highest rating that I've ever gone. Eighty-five percent. I did that with the Loma Prieta earthquake, also.
@@ -796,7 +796,7 @@ Well, very responsible assistant, Cal. It associated with what I've been doing f
 Yes, I know.
 
 [00:53:40] Jim Berkland:  
-But but they know that I've been through those things, and so they confide in me. And then when they find out they're not alone in the world, that there are a lot of people with these same symptoms, then that's very reassuring to them. Now, the first time I ever heard about it, and each of these things I get into, it's rather reluctantly. You know, I'm a scientist, and so I have this skepticism sort of built in, but then I want to see what happens, and so I am willing to test things. And so this lady called me from New Brunswick, Canada, where she said she was a native New Brunswicker. Actually, the first contact was by letter. About a week after they had a 5.9 quake on the day of the eclipse of the moon on January 9, 1982. And since my wife is from Eastern Canada, I sort of an affinity there. And she heard me on a local station because Stan Friedman, you know well, had a science radio show back there. He just moved into Fredericton, and he knew that their quake fit my theory. And so they called me from the radio station. Did I predict their quake? Well, I said no, I predicted the window, but I didn't know what was happening locally there to actually pin down your area as likely. Well, what do you mean? I said, well, like the water well changes and the radon gas and the tilt of the ground and any creeping faults and and and animal activity. And she said, that sounds interesting. Do you mind if I roll a tape? And I said, no, go right ahead. She said, just a moment. Oh, oh, oh, oh, my god! Not another one. And she had a 5.5 magnitude quake while she was on the phone with me. And I thought, what are the chances you have a transcontinental call and a 5.5 hits and the epicenter's on the east end of that call? Unusual.
+But but they know that I've been through those things, and so they confide in me. And then when they find out they're not alone in the world, that there are a lot of people with these same symptoms, then that's very reassuring to them. Now, the first time I ever heard about it, and each of these things I get into, it's rather reluctantly. You know, I'm a scientist, and so I have this skepticism sort of built in, but then I want to see what happens, and so I am willing to test things. And so this lady called me from New Brunswick, Canada, where she said she was a native New Brunswicker. Actually, the first contact was by letter. About a week after they had a 5.9 quake on the day of the eclipse of the moon on January 9, 1982. And since my wife is from Eastern Canada, I sort of an affinity there. And she heard me on a local station because Stan Friedman, you know well, had a science radio show back there. He just moved into Fredericton, and he knew that their quake fit my theory. And so they called me from the radio station. Did I predict their quake? Well, I said no, I predicted the window, but I didn't know what was happening locally there to actually pin down your area as likely. Well, what do you mean? I said, well, like the water well changes and the radon gas and the tilt of the ground and any creeping faults and animal activity. And she said, that sounds interesting. Do you mind if I roll a tape? And I said, no, go right ahead. She said, just a moment. Oh, oh, oh, oh, my god! Not another one. And she had a 5.5 magnitude quake while she was on the phone with me. And I thought, what are the chances you have a transcontinental call and a 5.5 hits and the epicenter's on the east end of that call? Unusual.
 
 [00:55:19] Art Bell:  
 Very unlikely.
@@ -1475,7 +1475,7 @@ You're giving me those symptoms that
 I. And two deer were down in my backyard at noon, less than a week ago.
 
 [01:38:14] Art Bell:  
-Yeah. See, my my my fax machine right now is going absolutely crackers with the exact kind of thing this lady just said. huh. Exactly. So.
+Yeah. See, my fax machine right now is going absolutely crackers with the exact kind of thing this lady just said. huh. Exactly. So.
 
 [01:38:21] Jim Berkland:  
 Well, see, this is what I've been hoping to get a clearinghouse for this kind of exotic information, and it could be based on the seismic window known for your particular area. As I say, most of the windows are for the United States are the same window we have that I've been talking about. But if you lived in the Salton Sea, you would find it didn't fit. I had one woman that around here that was just panicked about earthquakes, and I said, "Well, you could get another place down by Brawley, and you could move down there during the windows here, and move up back up here during the windows down there."
@@ -2156,7 +2156,7 @@ Yes.
 They have proven through research that dogs and cats, and I suppose it could mean birds also, read like an MRI. You know how an MRI sure does the colorization. Well, they see the heat part of us radiating and know whether it's we're okay or not, et cetera.
 
 [02:11:22] Art Bell:  
-That that that may be.
+That may be.
 
 [02:11:23] Caller 15 (Sunshine):  
 And I wonder if, regarding earthquakes, if they feel certain things in atmosphere to know exactly what it is. All right.

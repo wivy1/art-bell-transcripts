@@ -324,7 +324,7 @@ See, I wasn't aware of that.
 Now you are.
 
 [00:34:39] Caller 5:  
-You you you can't get these things from the media. It's not just McVeigh, but when you find out that they have been involved in these many different other acts of violence and terrorism, it it's I guess just another example of why we got to turn to talk radio to get the truth.
+You can't get these things from the media. It's not just McVeigh, but when you find out that they have been involved in these many different other acts of violence and terrorism, it it's I guess just another example of why we got to turn to talk radio to get the truth.
 
 [00:34:56] Art Bell:  
 Well, at least here you hear both sides. No matter how you feel about it, you will hear what you don't hear elsewhere. And yes, yes, I think it is important that people understand there is a link. Now that doesn't mean that I'm deaf to environmental concerns, because far from it, I am not. But like so many other things, there is a decent middle ground. To me, as I said last week, you don't use animals to research makeup. You don't hurt animals and expend animal lives to create a new makeup. All right. But on the other hand, if you're doing AIDS research, then to me it is a moral thing to use the life of an animal to save the life of a human being. Now that's the middle ground that I would stake out and do. Just makes common sense.
@@ -404,7 +404,7 @@ A couple of things. Hillary Clinton channeling Eleanor Roosevelt and Mahatma Gan
 Yeah.
 
 [00:38:47] Caller 8 (Buzz):  
-Seems pretty strange to me. Is she working off of an old list? And and and another thing, I know you're coming up on the top of the hour.
+Seems pretty strange to me. Is she working off of an old list? And another thing, I know you're coming up on the top of the hour.
 
 [00:38:56] Unknown Speaker 1:  
 And
@@ -1956,7 +1956,7 @@ Well, they didn't say anything. They just thanked us for the call. They sent pla
 Did they stay there while the Hamilton?
 
 [01:45:41] Caller 33 (Gloria):  
-No, they didn't. They took off like well, they they they they went so fast that they didn't look like anything moving. They they looked more like a streak going across the sky. They went so fast.
+No, they didn't. They took off like well, they went so fast that they didn't look like anything moving. They they looked more like a streak going across the sky. They went so fast.
 
 [01:45:56] Art Bell:  
 Well, there you are, typical UFO story. And the poor guys from Hamilton probably came screaming out at about Mach one or a little better, little under, and didn't even have a chance of catching them. East of the Rockies, you're on the air. Hi.
@@ -2044,7 +2044,7 @@ What will happen? Yes, I'm aware of of all this. It sounds like a tracheal mite 
 Yes. A little cold. I've got going on here.
 
 [01:50:52] Art Bell:  
-Yes. If if if the majority of the honey bees or the wild bees disappear, I'm more interested since it is occurring and what the impact of that will be.
+Yes. If the majority of the honey bees or the wild bees disappear, I'm more interested since it is occurring and what the impact of that will be.
 
 [01:51:03] Caller 35 (Rich):  
 Well, from what I understand, first of all, you know, I don't, I don't believe that this is going to be as significant as people think it's going to be.

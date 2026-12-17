@@ -131,7 +131,7 @@ Yeah, it was hovering there, and I didn't quite get under it because there was t
 What kind of sound was it?
 
 [00:05:46] Travis Walton:  
-Well, it was a really strange kind of a sound. You know, the closer I got to it, the more I became aware of it. First, you know, it was such a low sound that I didn't notice it. But then, when I got up close to it, it it it rose up and started to move, and there was this powerful swell in the sound and the volume.
+Well, it was a really strange kind of a sound. You know, the closer I got to it, the more I became aware of it. First, you know, it was such a low sound that I didn't notice it. But then, when I got up close to it, it rose up and started to move, and there was this powerful swell in the sound and the volume.
 
 [00:06:05] Art Bell:  
 You you were close enough to it that you should have been able to see. I really shouldn't say that. Oh, was it just a light glow, or could you perceive substance of a craft?
@@ -143,7 +143,7 @@ I could. You know, I it was not so. It was not like this blinding light that you
 Well, everybody's had electrical shocks, or yeah, it was kind of like that, was it?
 
 [00:07:28] Travis Walton:  
-Yeah, but you know, it also felt like I'd been hit too. You know, I you ever been blindsided? You know, in football or been tackled, where you're hit, your whole body is is is hit. You know, really hard from
+Yeah, but you know, it also felt like I'd been hit too. You know, I you ever been blindsided? You know, in football or been tackled, where you're hit, your whole body is hit. You know, really hard from
 
 [00:07:43] Art Bell:  
 Yeah, kaboom. Yeah,
@@ -173,7 +173,7 @@ For myself personally, all I saw was a blinding light because I turned away just
 As a bolt of lightning.
 
 [00:09:21] Mike Rogers:  
-Yeah, and but you know, the picture that I painted for the cover of this book is is is more exactly the the picture that everybody describes.
+Yeah, and but you know, the picture that I painted for the cover of this book is more exactly the the picture that everybody describes.
 
 [00:09:29] Art Bell:  
 Oh no, kidding! You painted this.
@@ -227,7 +227,7 @@ Well, that is a very accurate scene of all the things that they did in the film 
 How far do you think you got before you stopped?
 
 [00:12:45] Mike Rogers:  
-Not very far, really. Especially at the speed I was going, we'd only covered a quarter of a mile at best. Maybe not even that far from where the object was to where I stopped the truck. And where I stopped the truck was partly due to because there was a great big pile of dirt, and I I I couldn't go over it the way I headed at it. I had to go around it usually at a slow rate of speed. And I knew I was just going to nose the truck right into it. And so I braked, and that's where I stopped. But we'd already put enough distance between us and it. That in fact also we'd made a left-hand turn in the road, which put the object to my left and out my window, where I could look back that way. And once I was in that position, once the truck was stopped, you know where it was, and I looked over there, I could see that it wasn't following us, and that you could still see a little of the glow through the trees, even though there was a lot of dense foliage between us and it at that time.
+Not very far, really. Especially at the speed I was going, we'd only covered a quarter of a mile at best. Maybe not even that far from where the object was to where I stopped the truck. And where I stopped the truck was partly due to because there was a great big pile of dirt, and I couldn't go over it the way I headed at it. I had to go around it usually at a slow rate of speed. And I knew I was just going to nose the truck right into it. And so I braked, and that's where I stopped. But we'd already put enough distance between us and it. That in fact also we'd made a left-hand turn in the road, which put the object to my left and out my window, where I could look back that way. And once I was in that position, once the truck was stopped, you know where it was, and I looked over there, I could see that it wasn't following us, and that you could still see a little of the glow through the trees, even though there was a lot of dense foliage between us and it at that time.
 
 [00:13:36] Art Bell:  
 Wow!
@@ -398,7 +398,7 @@ It was the fifth day after Travis disappeared.
 Fifth day, all right. And so at that point, really, you had passed the lie detector test with the exception of one that was inconclusive. So did they at that point begin to leave you alone?
 
 [00:29:54] Mike Rogers:  
-Well, they they the polygraph examiner told them that these guys have not committed murder. They have none of these people have done anything. Not even Allen Dalis. None of these people have hurt Travis Walton or killed him. And the the sheriff didn't know what to think. Then they were beginning to believe that maybe the UFO story was true. And the sheriff very much, in fact, did lean that direction. Even though he straddled the fence later on, you know, in public, you know, publicly, but privately he admitted that he pretty much believed it. He he he leaned that direction.
+Well, they they the polygraph examiner told them that these guys have not committed murder. They have none of these people have done anything. Not even Allen Dalis. None of these people have hurt Travis Walton or killed him. And the the sheriff didn't know what to think. Then they were beginning to believe that maybe the UFO story was true. And the sheriff very much, in fact, did lean that direction. Even though he straddled the fence later on, you know, in public, you know, publicly, but privately he admitted that he pretty much believed it. He leaned that direction.
 
 [00:30:27] Art Bell:  
 What about the rest of the town? Was it sort of torn one way and the other?
@@ -407,7 +407,7 @@ What about the rest of the town? Was it sort of torn one way and the other?
 Travis has an interesting story to tell about that concerning the local.
 
 [00:30:35] Travis Walton:  
-Oh yeah, you know, you know, it would have. It was portrayed in the movie as you know everybody's down on this whole thing, but you know it was worse than that. You know, it was fifty-fifty. You know, in parts of the town, were against each other. The the town deputy, he he he sort of, you know, believed it, but his wife didn't. But his brother, who was the town marshal, didn't believe it, but his wife did. So, you know, there was all these people, you know, even along close lines that were divided in their opinions,
+Oh yeah, you know, you know, it would have. It was portrayed in the movie as you know everybody's down on this whole thing, but you know it was worse than that. You know, it was fifty-fifty. You know, in parts of the town, were against each other. The the town deputy, he sort of, you know, believed it, but his wife didn't. But his brother, who was the town marshal, didn't believe it, but his wife did. So, you know, there was all these people, you know, even along close lines that were divided in their opinions,
 
 [00:31:10] Art Bell:  
 Right down the middle.
@@ -581,7 +581,7 @@ Because I felt like I was in pretty bad shape. I was struggling to catch my brea
 So you went down a hall.
 
 [00:38:44] Travis Walton:  
-Yeah, and you know, this hall curved sharply to the right, and so it was it actually curved so much that I couldn't see if they were behind me, and I really couldn't see if they were ahead of me, and I had this fear, you know, being they're all around, but probably behind me, you know. So running ahead may get me away from them, may be getting me into something worse, and it was just kind of this panic. I was torn in in in many ways, you know. But I just kind of lost it there for a minute and and took off running. And I went even went past an open doorway. I don't know what was in there. And oh,
+Yeah, and you know, this hall curved sharply to the right, and so it was it actually curved so much that I couldn't see if they were behind me, and I really couldn't see if they were ahead of me, and I had this fear, you know, being they're all around, but probably behind me, you know. So running ahead may get me away from them, may be getting me into something worse, and it was just kind of this panic. I was torn in many ways, you know. But I just kind of lost it there for a minute and and took off running. And I went even went past an open doorway. I don't know what was in there. And oh,
 
 [00:39:20] Art Bell:  
 All right, you two hold on right there. We'll pick it up right at that point. We're headed to the bottom of the hour. My guests, Mike Rogers, Travis Walton. Their movie was Fire in the Sky, but more to the point, they've got a book, and we'll tell you how to get it. Their book is called Fire in the Sky: The Walton Experience. It's almost 400 pages, and it's very, very well documented, as this entire case is.
@@ -614,7 +614,7 @@ And then $5 shipping and handling.
 To Travis Walton, Post Office Box 1072, Snowflake, Arizona. That's a neat name. Zip code 85937. Boy, absolutely excellent. All right. Now let us pick up. There you are, scooting down a corridor, going by one open room that you didn't even bother to, and I wouldn't either, to stop and look. And you keep going. Then what?
 
 [00:44:08] Travis Walton:  
-Well, you know, it's kind of hard to explain the incredible fear. You know, I was not the kind of a person to to to scare easily, you know, and to me, I even puzzle over why I was that terrified. I was practically out of my mind with fear, and I, you know, I I can't really, you know, yeah, to a certain extent, you can understand, but you know, there there was more there, and I I I can't really put my finger on it, but I was just desperate to find a way out any way I could.
+Well, you know, it's kind of hard to explain the incredible fear. You know, I was not the kind of a person to scare easily, you know, and to me, I even puzzle over why I was that terrified. I was practically out of my mind with fear, and I, you know, I I can't really, you know, yeah, to a certain extent, you can understand, but you know, there there was more there, and I can't really put my finger on it, but I was just desperate to find a way out any way I could.
 
 [00:44:37] Art Bell:  
 No, look, I I do understand. I think it would be wet your pants kind of fear myself. I mean, just so totally alien, no pun intended, that you would you'd you'd be out of your mind.
@@ -688,7 +688,7 @@ I I went to see if I could open the door. What I took to be doorways, and I didn
 Where am I? Who the hell are you?
 
 [00:49:14] Travis Walton:  
-Yeah. Where? Yeah. Sure. What are these things in here? You know, get me out of here, kind of a basically, it was just babbling really, but he didn't respond to me. But I thought maybe because of the helmet he was wearing, he couldn't really hear me or maybe couldn't speak because of that. So when he wanted to take me with him and and and and took me by the arm and led me out of there. I went with him, you know. I was only too eager. He took me on down the hallway in the direction I had been going, and to a small room or passage, which I you know take to be some kind of an airlock thing, to the left. And when we got outside of that, at this point, we were inside of a a large room, a huge domed or curved ceiling room.
+Yeah. Where? Yeah. Sure. What are these things in here? You know, get me out of here, kind of a basically, it was just babbling really, but he didn't respond to me. But I thought maybe because of the helmet he was wearing, he couldn't really hear me or maybe couldn't speak because of that. So when he wanted to take me with him and took me by the arm and led me out of there. I went with him, you know. I was only too eager. He took me on down the hallway in the direction I had been going, and to a small room or passage, which I you know take to be some kind of an airlock thing, to the left. And when we got outside of that, at this point, we were inside of a a large room, a huge domed or curved ceiling room.
 
 It was very much easier to breathe outside there. The the air was much fresher. and cooler, and the light was brighter, and it was a lot like sunlight in a way. Anyway, he took me down the ramp onto the floor below, and I tried to look around because there were the other other craft, disc-shaped object, large ones inside of here that were sort of sort of different than the one we came out of. But he just hurried me on out of this room, and you know, while we were moving quickly, I didn't-I keep trying to ask questions, but He he took me down this hallway, out out of this room, down a hallway to another room, and there were some people in there who looked, they were dressed like him,
 
@@ -698,7 +698,7 @@ Right?
 [00:51:13] Travis Walton:  
 Basically human-looking people.
 
-He sat me in the chair and went on out the door on the other side. They came over to me and I started, you know, asking them all these questions again, thinking, you know, that since they didn't have helmets on, that maybe they could hear me and would be able to to speak to me. but they didn't answer me, and they started taking me over towards this table, and they started putting me up on this table, and I I was starting to, you know, have second thoughts about was had I been rescued? You know, they weren't they weren't answering my questions, and I was of their silence was very, very upsetting. You know, so I started to resist, and and and there was just too many of them, and and I was still very weak, and they didn't have too much trouble putting me down onto this table. Although I did able, I was able to to get my hand free. They put this mask over my face, and I almost was able to pull it away before I blacked out and just lost consciousness.
+He sat me in the chair and went on out the door on the other side. They came over to me and I started, you know, asking them all these questions again, thinking, you know, that since they didn't have helmets on, that maybe they could hear me and would be able to to speak to me. but they didn't answer me, and they started taking me over towards this table, and they started putting me up on this table, and I I was starting to, you know, have second thoughts about was had I been rescued? You know, they weren't they weren't answering my questions, and I was of their silence was very, very upsetting. You know, so I started to resist, and there was just too many of them, and and I was still very weak, and they didn't have too much trouble putting me down onto this table. Although I did able, I was able to to get my hand free. They put this mask over my face, and I almost was able to pull it away before I blacked out and just lost consciousness.
 
 [00:52:18] Art Bell:  
 So there was some kind of anesthetic.
@@ -818,7 +818,7 @@ Ah, so well, this is very interesting. So he decided apparently that he wanted t
 That's right. He did talk us into it. He talked he talked me into getting Allen Dalis to to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going, and then he then he wanted me to take one, and I and I I gave in fairly easily. I put up a little bit of fight. My my main concern was that wouldn't the new tests sort of say that the old tests weren't weren't valid somehow, you know?
 
 [00:58:52] Art Bell:  
-And and and actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
+And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.
 
 [00:59:00] Mike Rogers:  
 Right, and that's that's one of the main reasons why Jerry Black wanted us to do this, besides the fact that we were taking a polygraph examination sponsored by a skeptic himself, and he had picked out Cy Gilson, who had tested us seventeen years earlier, and by this time, Cy Gilson had new methodology, newly developed technology, computer-assisted equipment, and he was by this time one of the best in the world. He was he was the best in the state at the time in '75. His best, one of the best in the world, three years ago when these tests were conducted. So he picked him, and one of his main concern, one of his main aspects of this was that if we took this test now, the three of us, the three that he considered most key to the case, if we took this at a time when the movie was already in progress, it hadn't come out yet, and still had two months or so to go before it came out.
@@ -881,7 +881,7 @@ Yeah. In in the scoring system, he was using. He had both a percentile sort of a
 Right?
 
 [01:03:31] Travis Walton:  
-And and and a point scale. You know, one was the computer, and one was the examiner. And to
+And a point scale. You know, one was the computer, and one was the examiner. And to
 
 [01:03:39] Mike Rogers:  
 Put it more in perspective, there's actually a 200 point spread, especially on the computer analysis readout, it goes 100 points in the positive and 100 points in the negative, and all three of us passed these tests at 90-something plus 96 to.
@@ -1040,7 +1040,7 @@ Oh yeah. As a matter of fact, are you talking about the newly discovered physica
 Yes, sir.
 
 [01:10:15] Mike Rogers:  
-Yeah. In in in '93, right before the movie came out, they the Paramount sent a bunch of film crews, various people, Hard Copy, Entertainment Tonight, and the like. One of which went out on snowcats in the middle of the winter. There's two and a half foot of snow, or so. And I think it was Entertainment Tonight. And and when we got to the site, it didn't look like the site. I mean, this was a clearing. By clearing, it was specifically it was a clearing in large timber. It had a few small trees, you know, very short and like jack pines, scattered throughout the opening. But basically, it was a clearing except for that. When we went back there, you know, we we recognized the road. I mean, the road's even labeled and and it's very recognizable. We've been there many times, especially way back many many years ago. I hadn't been there in several years until then. And this clearing no longer existed due to the fact that these small trees that were in the middle of the opening had had grown tremendously, almost to the size of the larger trees around it.
+Yeah. In '93, right before the movie came out, they the Paramount sent a bunch of film crews, various people, Hard Copy, Entertainment Tonight, and the like. One of which went out on snowcats in the middle of the winter. There's two and a half foot of snow, or so. And I think it was Entertainment Tonight. And and when we got to the site, it didn't look like the site. I mean, this was a clearing. By clearing, it was specifically it was a clearing in large timber. It had a few small trees, you know, very short and like jack pines, scattered throughout the opening. But basically, it was a clearing except for that. When we went back there, you know, we we recognized the road. I mean, the road's even labeled and and it's very recognizable. We've been there many times, especially way back many many years ago. I hadn't been there in several years until then. And this clearing no longer existed due to the fact that these small trees that were in the middle of the opening had had grown tremendously, almost to the size of the larger trees around it.
 
 [01:11:18] Art Bell:  
 Wow!
