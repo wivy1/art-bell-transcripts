@@ -1726,7 +1726,7 @@ Why? Yes. I mean, what do we look like, Democrats?
 Well, I, I, I don't know. I mean, there are certainly several ideological differences between the two parties.
 
 [01:44:12] Art Bell:  
-Well, I, there sure are, and I think that the the ideological purity of the Republicans is makes it makes the Democrats look silly. I mean, they they they just thrive on hypocrisy.
+Well, I, there sure are, and I think that the the ideological purity of the Republicans is makes it makes the Democrats look silly. I mean, they just thrive on hypocrisy.
 
 [01:44:24] Caller 29 (Bill):  
 Well,
@@ -1822,7 +1822,7 @@ It absolutely worked. I am so elated; it's unbelievable.
 The question is where we go from here. You see, it may of necessity mean gridlock. The president looks as though he's going to proceed with his agenda, even though he said, even though he said, I understand the message that's been sent to me. Obviously, he doesn't.
 
 [01:49:51] Caller 30 (the Representative Republic):  
-I tried to get through Tuesday night. I know that Doc got through, and I was amazed at the way he presented himself. But he he he had to humble himself because, after all, it's about time the pendulum swung the other way.
+I tried to get through Tuesday night. I know that Doc got through, and I was amazed at the way he presented himself. But he had to humble himself because, after all, it's about time the pendulum swung the other way.
 
 [01:50:05] Art Bell:  
 I did not hear any humble pie eating there at all.
@@ -1944,7 +1944,7 @@ That's right. I mean, in some in some districts, that still it'll still sell. Yo
 Well, it could be, but you know, traditionally vetoes very hard to override, and he could make it very difficult. Now, the one thing we do have, of course, are the committee ships. We have the head. We're going to head these committees. For example, your Jesse Helms there is going to head foreign relations, and foreign relations. And I I very much doubt that Jesse would be in the category of a friend, a person friendly to the UN, the one world order.
 
 [01:57:42] Caller 33 (Dennis):  
-That's right, right, right. I think what what may see happening is sort of a like a two two front war. You'll have the frontal assault with the the the Contract with America, but you'll also have the aerial attack of the various committees dragging, you know, Helms's Foreign Relations Committee and D’Amato’s Banking Committee, and and the President. I mean, he's going to be isolated.
+That's right, right, right. I think what what may see happening is sort of a like a two two front war. You'll have the frontal assault with the Contract with America, but you'll also have the aerial attack of the various committees dragging, you know, Helms's Foreign Relations Committee and D’Amato’s Banking Committee, and and the President. I mean, he's going to be isolated.
 
 [01:58:10] Art Bell:  
 It is going to be a very difficult two years.
@@ -3240,7 +3240,7 @@ Well, just okay. I know I got to get you going, but can I ask you one question o
 Uh huh.
 
 [02:47:39] Caller 52:  
-I mean, if you were the Duke, right? You're the number one guy, and you're the only Republican I like, by the way. I mean, the average person is out of work for nine months to a year or more. I mean, that's what what what a friend of mine told me what he heard at the unemployment office-the Boeing thing.
+I mean, if you were the Duke, right? You're the number one guy, and you're the only Republican I like, by the way. I mean, the average person is out of work for nine months to a year or more. I mean, that's what a friend of mine told me what he heard at the unemployment office-the Boeing thing.
 
 [02:47:56] Art Bell:  
 Yeah.
