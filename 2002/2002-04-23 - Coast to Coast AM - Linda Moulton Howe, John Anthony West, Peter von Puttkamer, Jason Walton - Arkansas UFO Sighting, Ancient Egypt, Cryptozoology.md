@@ -234,7 +234,10 @@ Well, very likely because ancient Egyptian is a language that had to be reconstr
 When we come back, Art, we'll go back and back further and further in time.
 
 [00:23:08] Art Bell:  
-Okay, that's exactly what we want to do, and that's what they're doing in Egypt right now. But they're doing it as though they're being dragged every inch through every minute back in time because of what it means. It's absolutely fascinating what's going on in Egypt right now. John Anthony West is definitely the person to tell us what's going on. Been a lot of changes. Zahi Hawass is now exalted with a new title. I think John Linda probably will have that. We'll be right back. Time caller line, you're on the air. Hello.
+Okay, that's exactly what we want to do, and that's what they're doing in Egypt right now. But they're doing it as though they're being dragged every inch through every minute back in time because of what it means. It's absolutely fascinating what's going on in Egypt right now. John Anthony West is definitely the person to tell us what's going on. Been a lot of changes. Zahi Hawass is now exalted with a new title. I think John Linda probably will have that. We'll be right back.
+
+[00:23:59] Art Bell (recording):  
+First time caller line, you're on the air. Hello.
 
 [00:24:01] Caller 1 (recording):  
 How are you?
@@ -942,6 +945,7 @@ I mean, this lady told this story. You know, without any great embellishment. I 
 [01:23:12] Art Bell:  
 Right here on Earth, right now. All right, hold on, I'm Art Bell, and we have with us a monster hunter camera person. Maybe that would be better. We've got a whole lot of cuts for you on these things that science says aren't there, but I think most of us know they certainly are there in one form or another, one dimension or another. We'll be right back.
 
+[01:23:57] Art Bell (recording):  
 You are on the air on the international line. Where are you calling from, please?
 
 [01:24:02] Caller 5 (recording):  
@@ -1253,9 +1257,8 @@ All right, hold that thought. We're at the top of the hour. Hold that thought, a
 [01:51:51] Art Bell:  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get fourteen issues for the price of twelve. That's two free, free. The number again 1-888-727-5505 or subscribe online at ArtBell.com. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
-First time caller line, you're on the air.
-
-Hello.
+[01:52:47] Art Bell (recording):  
+First time caller line, you're on the air. Hello.
 
 [01:52:50] Caller 1 (recording):  
 How are you?
@@ -1575,7 +1578,8 @@ That's different for a scientist, right, Peter? Hold on. Ah, we're talking with 
 
 We'll be right back.
 
-Time caller line, you're on the air. Hello.
+[02:24:01] Art Bell (recording):  
+First time caller line, you're on the air. Hello.
 
 [02:24:03] Caller 1 (recording):  
 How are you?
@@ -2014,7 +2018,10 @@ Okay, then we'll consider that a done deal. Stay right where you are. When we ge
 [02:51:51] Art Bell:  
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get fourteen issues for the price of twelve. That's two free, free. The number again 1-888-727-5505 or subscribe online at ArtBell.com. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
-Coast to Coast AM with Art Bell. If it's important to you, it's important to him. You must really like enclosed spaces.
+Coast to Coast AM with Art Bell. If it's important to you, it's important to him.
+
+[02:52:51] Art Bell (recording):  
+You must really like enclosed spaces.
 
 [02:52:54] Caller 12 (recording):  
 Well, some. I was thinking if you could build your own coffin and get used to it.
@@ -2889,6 +2896,7 @@ Absolutely wild stuff from the high desert. Good night.
 [03:51:50] Art Bell:  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on ArtBell.com, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
+[03:53:17] Art Bell (recording):  
 West of the Rockies, you're on the air. Hello.
 
 [03:53:18] Caller 17 (recording):  
