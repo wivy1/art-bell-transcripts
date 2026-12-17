@@ -38,7 +38,7 @@ Okay. Well, my name is Albert Taylor. I'm an engineer scientist. I've had a secr
 This doesn't make sense. You're going to have to explain to us how you get from space shuttles, space stations, SDI stuff, and all that exotic hardware to a metaphysical whatever book, spiritual book.
 
 [00:17:58] Albert Taylor:  
-Yes. Well, I didn't go looking to write the book. The book came to me, and it came to me through and the experiences that I've been having since the age of five. And one of the things that, as you know, and I've gotten tons of mail on this subject. One of the things that I didn't know was related to the out of body experience is night paralysis, and that's where you wake up in the middle of the night after going to sleep or so, and maybe about two or three o'clock in the morning, and you're very alert and aware, but you're completely paralyzed.
+Yes. Well, I didn't go looking to write the book. The book came to me, and it came to me in the experiences that I've been having since the age of five. And one of the things that, as you know, and I've gotten tons of mail on this subject. One of the things that I didn't know was related to the out of body experience is night paralysis, and that's where you wake up in the middle of the night after going to sleep or so, and maybe about two or three o'clock in the morning, and you're very alert and aware, but you're completely paralyzed.
 
 [00:18:30] Art Bell:  
 That's how you got on this program. Some guy, more than not, it happens this way. Called my program and said, "Hey, Art, I have this terrible thing that keeps happening to me. I'm paralyzed. I'm in bed and I'm paralyzed and I can't move." And he said, "Does anybody else ever have this?" Oh man, it was a week. My phones kept going, email I couldn't stop it, and I tried to figure out what was going on. So many people said they were having this. I said, "Look, I'll try to find a guest and try to find out what I can for you about this paralysis." And I found you,
@@ -464,7 +464,7 @@ I never usually talk about this, too, but it's something that I've experienced, 
 Oh, believe me, it's something the movie guy's going to want in there.
 
 [00:53:33] Albert Taylor:  
-Definitely. Yeah, I think just because I've mentioned it and it's not in the screenplay now, that may have to change.
+Definitely. Yeah, I think just because I've mentioned it and it's not in the screenplay now, that that may have to change.
 
 [00:53:42] Art Bell:  
 That's a change, I'm sure. I don't want to get too personal here, but have you actually yourself experienced this astral sexual experience?
@@ -924,7 +924,7 @@ I could find your boxes if I had an emotional attachment to your boxes,
 Only I can have an emotional attachment to a radio.
 
 [01:42:35] Albert Taylor:  
-That's about this. All right. Sending me something, I'd have a better chance.
+That's about this. All right. If you're sending me something, I'd have a better chance.
 
 [01:42:37] Art Bell:  
 I understand. All right. Here's somebody else. This topic hits home. I thought I was the only one. When I leave my body, I feel alone sometimes. I'm out of control, and I just bounce off the walls. Once I leave the body, I'm okay. Then I'm not scared anymore, but still very alone. Have you ever heard that before?
@@ -972,7 +972,7 @@ I don't think it was an astral traveler, but I do think that something happened 
 Does astral sex have to be consensual?
 
 [01:45:40] Albert Taylor:  
-Meaning, with someone who's out of body. It's not like you're forcing yourself on someone. It's more like, and this may sound real superficial, but it's really kind of like this. It's kind of like shaking a person's hand. That's how casual it can be, meaning that you reach out and you embrace someone because it's a thing that is very- It's a shared thing.
+Meaning, with someone who's out of body. It's not like you're forcing yourself on someone. It's more like, and this may sound real superficial, but it's really kind of like this. It's kind of like shaking a person's hand. That's how casual it can be, meaning that you reach out and you embrace someone because it's a thing that is very shared. It's a shared thing.
 
 [01:46:13] Art Bell:  
 All right, Bob. Bob goes on. This guy, meaning you, sounds like an ungodly predator. I think this guy is a space cadet. All of it is in his mind. Yes, even sex can be a mind enhanced affair. Does he think God is responsible for his enhancements? I think not. Who then is in control here?
@@ -1091,7 +1091,7 @@ Who are these guides? Yes. Well, let's say they are guardian angels. Let's say t
 With all we've covered this morning, you have no risk in this area. Go right ahead.
 
 [02:00:32] Albert Taylor:  
-But what I have, and this is what's in the movie now, and it's not in the book. What I did is I answered a lot of questions that are left open in the book because I didn't know the answers at that time. But it's in the movie, and it's also going to be in my new book, Soul Traveler Two: The Meaning of Life. And what it is is my numerous encounters with my higher self. And I'm not talking about something that's out there that I have this mental link with, and that's about it. I'm talking about really encountering a being that is is you in a way, but is a lot more than you. And it's not about. I had to be convinced that it was me. I knew it beyond a shadow of a doubt. So that's something else that I have found that is around me, and a lot of people may have found a similar thing. Dannion did because he was one of he was the first person that I ever asked about this, and I had to say, Dannion, when you have these experiences, I've never heard you say it on the radio, but did you find yourself a higher aspect of yourself? And he said yes.
+But what I have, and this is what's in the movie now, and it's not in the book. What I did is I answered a lot of questions that I left open in the book because I didn't know the answers at that time. But it's in the movie, and it's also going to be in my new book, Soul Traveler Two: The Meaning of Life. And what it is is my numerous encounters with my higher self. And I'm not talking about something that's out there that I have this mental link with, and that's about it. I'm talking about really encountering a being that is is you in a way, but is a lot more than you. And it's not about. I had to be convinced that it was me. I knew it beyond a shadow of a doubt. So that's something else that I have found that is around me, and a lot of people may have found a similar thing. Dannion did because he was one of he was the first person that I ever asked about this, and I had to say, Dannion, when you have these experiences, I've never heard you say it on the radio, but did you find yourself a higher aspect of yourself? And he said yes.
 
 [02:01:40] Art Bell:  
 All right, I'm going to turn you over to the masses. Are you ready?
@@ -1205,7 +1205,7 @@ Hello. Hi. Hi, Art. Hi. First time caller.
 Okay, where are you?
 
 [02:05:22] Caller 2 (Dwight):  
-I'm San Bernardino, California. My name is Dwight.
+I'm in San Bernardino, California. My name is Dwight.
 
 [02:05:26] Art Bell:  
 Hello, Lloyd.
@@ -1415,7 +1415,7 @@ But I couldn't wake up for nothing until my wife kind of rolled over and nudged 
 Well, you were out of body, no doubt about it. So many people, because when you have an out of body experience, it doesn't feel very abnormal, and a lot of times you don't know it. You think you're in your physical body because you feel as if you have legs, arms, and everything. So many people get up in the middle of the night. That's one of the best indications is if you wake up twice, where you wake up once and you get up and walk around, and then all of a sudden you find out you never did any of that. You were very disconnected. Where you came back and put your arm through the wall and all that. That's wonderful.
 
 [02:20:14] Caller 4:  
-It really is. Seems so wonderful at the time.
+It really is. It seems so wonderful at the time.
 
 [02:20:16] Albert Taylor:  
 Oh, of course not, because it's the unknown. It's a new experience, and you don't know how to take it. And you automatically, we as humans always jump to the negative. So you we automatically think there's something wrong with this, but that's because of our conditioning. All it was is that you didn't know what was going on, but it's truly wonderful. Think about this: before this happened, and now that it has happened, don't you think of yourself as a little bit different than you did before?
@@ -1691,7 +1691,7 @@ Yeah, that's part of it. That's when you're transitioning from a slower vibratio
 Al, I've heard that, and it's you're right. It's deafening, and it's also frightening, and actually, I'll go a little further. It's nauseating.
 
 [02:38:19] Albert Taylor:  
-Mm hmm. It can- The thing that you want to do is transition past that as rapidly as possible. Now, you said that you were able to feel as if your arms and legs were swinging out in all directions or something like that. Yeah. Well, the astral body. What's interesting about the astral body is, yes, it does simulate arms, legs, and a torso and a head. But it is like it's totally. It's like you remember the old green Gumbys we used to have when we were kids, the little green thing you could bend in any direction. That's kind of how the astral form is. It can achieve. It can pretty much simulate any shape or distance or stretch or curve or even turn yourself into the astral body is capable of doing anything because, of course, it's boneless, boneless and muscleless, and it's only a product of thought. So that might be why you felt that your arms and legs were all over the place, but then when you looked at your physical body, they weren't.
+Mm hmm. It can- The thing that you want to do is transition past that as rapidly as possible. Now, you said that you were able to feel as if your arms and legs were swinging out in all directions or something like that. Yeah. Well, the astral body. What's interesting about the astral body is, yes, it does simulate arms, legs, and a torso and a head. But it is like it's totally. It's like you remember the old green Gumbys we used to have when we were kids, the little green thing you could bend in any direction. That's kind of how the astral form is. It can achieve. It can pretty much simulate any shape or distance or stretch or curve or even turn yourself into an astral pretzel. The astral body is capable of doing anything because, of course, it's boneless, boneless and muscleless, and it's only a product of thought. So that might be why you felt that your arms and legs were all over the place, but then when you looked at your physical body, they weren't.
 
 [02:39:19] Caller 9 (David):  
 Right. But what I'm saying is, at that point, I mean, it comes and goes so quickly that I have no time to allow it to, you know, when that as that vibration leaves, it's like I'm back in my body and everything.
@@ -1733,7 +1733,7 @@ Mm-hmm. Because I don't want to seem sound like there's some kind of powerful de
 I got you. All right, hang tight. We'll be right back. It's the bottom of the hour once again, and this is Linda. Remember that. Remember Linda back when she sang this. She defined cute at that moment.
 
 [02:45:32] Art Bell:  
-Good morning, my guest is Al Taylor, and he is the author of Soul Traveler, which is going to be a television and soon maybe a movie. He's written the screenplay himself. Smart move. Hopefully, get on set and keep directorial disintegration from occurring.
+Good morning, my guest is Al Taylor, and he is the author of Soul Traveler, which is going to be a television and soon maybe a movie. He's written the screenplay himself. Smart move. Hopefully, you can get on set and keep directorial disintegration from occurring.
 
 [02:47:15] Art Bell:  
 Here is Albert Taylor once again. Stretch run, Albert. We're almost done. Five hours. Whoosh.
@@ -1949,7 +1949,7 @@ Great, Art. Could you give that number again for the this book?
 Oh, you asked at just the right time. Sure, go ahead, Albert. Give it again.
 
 [03:01:26] Albert Taylor:  
-Okay, it's 1-800-220-2289. And like I like to remind anybody again, in ten of the books, there's a hidden $20 bill, $20, and in ten of the books, so you may end up getting the book free if you order right away.
+Okay, it's 1-800-220-2289. And I'd like to remind anybody again, in ten of the books, there's a hidden $20 bill, $20, and in ten of the books, so you may end up getting the book free if you order right away.
 
 [03:01:42] Art Bell:  
 So there's no condition to this; it's just sitting in there, huh?
