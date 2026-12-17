@@ -371,7 +371,7 @@ Hey, when are you going to have? I'm excuse me. I'm listening to you from the gr
 Of course, KDWN, the alma mater station for me.
 
 [00:24:06] Caller 5:  
-There you go. Hey, I was listening to the radio earlier today, and a woman said that there was a guy. He was a race car driver, and he was from Canada, and he'd won several races in Australia and whatnot. But the car he was driving was a electric car, just powered by batteries. And she said that that you had interviewed this guy and talking to him, talk to him a couple times.
+There you go. Hey, I was listening to the radio earlier today, and a woman said that there was a guy. He was a race car driver, and he was from Canada, and he'd won several races in Australia and whatnot. But the car he was driving was an electric car, just powered by batteries. And she said that, that you had interviewed this guy and talking to him... talked to him a couple of times.
 
 [00:24:29] Art Bell:  
 Well, that's where they have the solar power races and other races like it. I know they have a lot of races there.
@@ -758,7 +758,7 @@ Are you proud of that?
 You notice where it is on my bookcase.
 
 [00:42:47] Art Bell:  
-It goes on and on. It's a long article here, but I that stopped me. I was looking up while you read it. That stopped me cold. Ernest and the Great Pizza Race. What was that guy? Did you work with him?
+It goes on and on. It's a long article here, but I... that stopped me. I was looking up while you read it. That stopped me cold. Ernest and the Great Pizza Race. What was that guy? Did you work with him?
 
 [00:42:58] Leland Gregory:  
 I hung Jim Varney. Yeah. The movie was written. I got paid for it, and it was never produced. I see. Simply because he well he passed away before it was made.
@@ -779,7 +779,7 @@ So anyway, I mean, you got to do what you got to do sometimes, right?
 That's right.
 
 [00:43:22] Leland Gregory:  
-I got he got me my Writers Guild card.
+I got... he got me my Writers Guild card.
 
 [00:43:24] Art Bell:  
 Oh, did it?
@@ -788,7 +788,7 @@ Oh, did it?
 Oh yeah.
 
 [00:43:26] Art Bell:  
-All right. All right. Listen. Anyway, that stopped me, and I came to you, and I shouldn't have come to you yet. So hold on while I do some business, and we'll be right back to leave Ernest and the Great Pizza Race.
+All right. All right. Listen. Anyway, that stopped me, and I came to you, and I shouldn't have come to you yet. So hold on while I do some business, and we'll be right back to *Ernest and the Great Pizza Race*.
 
 Now here is Leland Gregory. Hi, Leland.
 
@@ -799,10 +799,10 @@ Hello, Art.
 I thought the last program you and I did together was the single funniest show I've ever done. I have never laughed so hard in my whole life.
 
 [00:43:51] Leland Gregory:  
-It's like following the banjo player now. Thank you. Yeah,
+It's like following the banjo player now. Thank you.
 
 [00:43:56] Art Bell:  
-You're very welcome. Listen, there are some other things before we get into what we're going to do tonight with the audio, which will be fun, that I would like to ask you about that that you've done, and first and foremost, Ernest and Well, you know, not so much Ernest, I guess. I that just stopped me cold. I always thought Ernest was something else, and yes, he was. He was actually he was very very funny. He really was funny. Dumb dumbest criminals. You know, you're apparently doing more on dumb criminals, and I see dumb criminals stuff come across the internet all the time, and some of it is pretty doggone stupid and funny. So you must have a few squirreled away that you'd let out.
+Yeah, you're very welcome. Listen, there are some other things before we get into what we're going to do tonight with the audio, which will be fun, that I would like to ask you about that that you've done, and first and foremost, Ernest and... well, you know, not so much Ernest, I guess. I that just stopped me cold. I always thought Ernest was something else, and yes, he was. He was actually he was very very funny. He really was funny. Dumb dumbest criminals. You know, you're apparently doing more on dumb criminals, and I see dumb criminals stuff come across the internet all the time, and some of it is pretty doggone stupid and funny. So you must have a few squirreled away that you'd let out.
 
 [00:44:46] Leland Gregory:  
 Oh yeah, I mean I haven't really started work. I mean I've got the research done on the next book, but I haven't started concentrating on it. But I know some stories from the first book that I can spew out.
