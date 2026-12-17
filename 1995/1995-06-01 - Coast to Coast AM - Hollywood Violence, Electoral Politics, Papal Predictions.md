@@ -576,7 +576,7 @@ Two. Your name is Two Birds.
 [00:49:43] Caller 11 (Two Birds):  
 Right.
 
-[00:49:43] Unknown Speaker 3:  
+[00:49:43] Caller 11 (Two Birds):  
 Okay.
 
 [00:49:44] Art Bell:  
@@ -663,7 +663,7 @@ Why?
 [00:52:55] Art Bell:  
 Because somebody sent me a large sword and dubbed and and had inscribed on it. You know, like I'm talking the big sword. I'm talking a big regular sword. It says Sir Arthur Bell on it. Now,
 
-[00:53:07] Unknown Speaker 4:  
+[00:53:07] Unknown Speaker 3:  
 uh-oh,
 
 [00:53:08] Caller 11 (Two Birds):  
@@ -1180,7 +1180,7 @@ There it is, ladies and gentlemen. That is the Pope's predictions to the year 20
 
 Oh, incidentally, these are in a text form, and you can get a copy of these by calling our bulletin board service, which is open 24 hours a day with many photographs and these predictions.
 
-[01:42:44] Unknown Speaker 5:  
+[01:42:44] Unknown Speaker 4:  
 Ah.
 
 [01:43:40] Art Bell:  
@@ -1699,7 +1699,7 @@ And he wrote this article, and there's a lot to this article, and he's in Santa 
 [02:10:54] Art Bell:  
 All right. Well, I'll tell you what. Have him contact me, and big pardon.
 
-[02:10:56] Unknown Speaker 6:  
+[02:10:56] Unknown Speaker 5:  
 I beg
 
 [02:10:57] Art Bell:  
@@ -1723,7 +1723,7 @@ Yeah. Hey, Art. How you doing?
 [02:11:40] Art Bell:  
 I'm pretty well.
 
-[02:11:40] Unknown Speaker 7:  
+[02:11:40] Unknown Speaker 6:  
 Hi.
 
 [02:11:41] Caller 31 (Anthony):  
@@ -2253,7 +2253,7 @@ I wonder. Hey,
 [02:33:20] Caller 38:  
 I
 
-[02:33:21] Unknown Speaker 8:  
+[02:33:21] Unknown Speaker 7:  
 Wonder. I
 
 [02:33:21] Art Bell:  
