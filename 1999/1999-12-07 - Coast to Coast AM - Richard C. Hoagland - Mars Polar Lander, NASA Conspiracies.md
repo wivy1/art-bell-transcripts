@@ -1304,19 +1304,7 @@ Let me tell you another coincidence, which I don't believe is coincidence.
 I'm dealing to bring up by the way. I don't mean to interrupt.
 
 [01:52:18] Richard C. Hoagland:  
-We we
-
-[01:52:18] Caller 2 (Dave):  
-We
-
-[01:52:18] Richard C. Hoagland:  
-Are dealing with with people that
-
-[01:52:20] Caller 2 (Dave):  
-Are
-
-[01:52:20] Richard C. Hoagland:  
-Pretty nasty.
+We are dealing with people that are pretty nasty.
 
 [01:52:21] Caller 2 (Dave):  
 Oh yeah,
