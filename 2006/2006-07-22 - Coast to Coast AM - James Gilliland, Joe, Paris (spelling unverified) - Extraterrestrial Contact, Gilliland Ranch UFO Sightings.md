@@ -167,7 +167,7 @@ I mean, it's like I mean, you're like right next door to me talking. But anyway,
 You know. Oh, help me out here! Help. Listen, help me out here. I had heard about this, the New Gospel of Judas. I'd heard about the Gospel of Judas, but I didn't get an opportunity to actually hear what was what it was. I tried to catch the program and I missed it. What is? Can you give me a rough idea of what the New Gospel of Judas is?
 
 [00:31:47] Caller 4 (Richard):  
-Sure. I just rented. I just checked the book. I've read. I'm just about to start reading it. But what I know right now, prior to reading the book, back somewhere in the late ' 70s or mid ' 70s, somewhere I don't know, probably over there in Egypt or Syria or Iran or who knows where. Somebody found some new manuscripts, okay, or some type,
+Sure. I just rented. I just checked the book. I've read. I'm just about to start reading it. But what I know right now, prior to reading the book, back somewhere in the late '70s or mid '70s, somewhere I don't know, probably over there in Egypt or Syria or Iran or who knows where. Somebody found some new manuscripts, okay, or some type,
 
 [00:32:15] Art Bell:  
 Right?
