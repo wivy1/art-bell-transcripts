@@ -877,11 +877,8 @@ But anyway, here's another one of kids. This is this is at I think it's 14 month
 [00:55:45] Art Bell:  
 Oh, Jesus! Oh, yeah, it's quite clear.
 
-[00:55:55] Unknown Speaker 13:  
-Yeah,
-
-[00:55:56] David John Oates:  
-That's quite clear. And one of the things we see we see in reverse speech is the young mind processing and sorting out information. This this is a tree. That is mum. That is dad. I've just moved from this room to a to the next room. And what reverse speech can offer child psychology is just well, it's just mind blowing because
+[00:55:55] David John Oates:  
+Yeah, that's quite clear. And one of the things we see we see in reverse speech is the young mind processing and sorting out information. This this is a tree. That is mum. That is dad. I've just moved from this room to a to the next room. And what reverse speech can offer child psychology is just well, it's just mind blowing because
 
 [00:56:19] Art Bell:  
 Because
@@ -907,7 +904,7 @@ And this is a fairly long one, but you should be able to pick it out now. She sa
 [00:57:52] Art Bell:  
 Right, let's see.
 
-[00:57:53] Unknown Speaker 14:  
+[00:57:53] Unknown Speaker 13:  
 She
 
 [00:57:53] David John Oates:  
@@ -916,16 +913,16 @@ Wants the wealth, but
 [00:57:56] Art Bell:  
 I
 
-[00:57:56] Unknown Speaker 15:  
+[00:57:56] Unknown Speaker 14:  
 Got as much money.
 
 [00:58:00] Unknown Speaker 2:  
 She wants
 
-[00:58:00] Unknown Speaker 16:  
+[00:58:00] Unknown Speaker 15:  
 The
 
-[00:58:01] Unknown Speaker 15:  
+[00:58:01] Unknown Speaker 14:  
 Wealth,
 
 [00:58:07] Unknown Speaker 2:  
@@ -1129,7 +1126,7 @@ Okay, let me find let me find some stuff on Vincent
 [01:11:41] Art Bell:  
 Foster. Oh yes, oh please, by all means, oh by all means.
 
-[01:11:44] Unknown Speaker 17:  
+[01:11:44] Unknown Speaker 16:  
 Okay,
 
 [01:11:44] David John Oates:  
@@ -1177,13 +1174,13 @@ Right.
 [01:13:46] Art Bell:  
 Silly hit. That was very clear and deteriorated. Then
 
-[01:13:49] Unknown Speaker 19:  
+[01:13:49] Unknown Speaker 17:  
 I
 
 [01:13:50] David John Oates:  
 Couldn't. Right. Okay. Essentially, what I'm getting,
 
-[01:13:52] Unknown Speaker 20:  
+[01:13:52] Unknown Speaker 18:  
 Well,
 
 [01:13:53] Art Bell:  
@@ -1231,7 +1228,7 @@ And
 [01:16:36] Unknown Speaker 3:  
 I'll see doing the showman. And I'll
 
-[01:16:39] Unknown Speaker 22:  
+[01:16:39] Unknown Speaker 19:  
 See doing the showman. I
 
 [01:16:41] Art Bell:  
@@ -1243,7 +1240,7 @@ Correct. Correct. It does hold together. One of the reasons why I do it in three
 [01:17:07] Art Bell:  
 I've
 
-[01:17:08] Unknown Speaker 23:  
+[01:17:08] Unknown Speaker 20:  
 Got
 
 [01:17:08] David John Oates:  
@@ -1255,7 +1252,7 @@ All right, David, we've got about 12 more minutes, so hit us with some of your b
 [01:17:41] David John Oates:  
 Let's. Ah, look, this is a classic one. This one got me into a lot of trouble in Australia. This is I'm just going down my computer screen now and just pulling out some simple sound.
 
-[01:17:51] Unknown Speaker 24:  
+[01:17:51] Unknown Speaker 21:  
 Sure. Sure.
 
 [01:17:52] David John Oates:  
@@ -1270,7 +1267,7 @@ Alcohol.
 [01:18:14] David John Oates:  
 So he wins the election, and a reporter very sarcastically says to him, " Well, how do you plan to celebrate?" And he replies, " Forward several cups of tea."
 
-[01:18:24] Unknown Speaker 25:  
+[01:18:24] Unknown Speaker 22:  
 Yeah,
 
 [01:18:24] David John Oates:  
@@ -1522,7 +1519,7 @@ Hi, Marty.
 [01:42:04] Caller 1 (Marty):  
 Hi. I wanted to ask a question. You know, you had Richard C. Hoagland on last Friday night, and he was talking about the superconductivity.
 
-[01:42:15] Unknown Speaker 26:  
+[01:42:15] Unknown Speaker 23:  
 Mm-hmm.
 
 [01:42:16] Caller 1 (Marty):  
@@ -1648,7 +1645,7 @@ So that you could determine what sort of man he is. But you only got two minutes
 [01:49:05] Art Bell:  
 Let's take the word kook. Yeah, that's what that caller said. Sometimes you have kooks on. A lot of times, the the use of the word kook, when you examine it carefully, comes from somebody who simply is suddenly being exposed to a new idea that they don't understand. So to them, it is kooky. That doesn't make it kooky, it just makes it kooky from your perspective or your lack of understanding. So that's what we do here. Sometimes we have kooky people on, but sometimes they're really not so kooky. After you, after you, you know, you've had an opportunity to sit down and think about it a little bit. You start to you're provoked and you begin to think about it. Then all of a sudden, it doesn't seem quite so kooky. I love that kind of stuff, you know I do. Art thought you might find this interesting. I normally listen to Dreamland, but due to increased business, I don't normally listen during the week anymore. I just can't get getting old, I guess. Anyway, There was a news bulletin handed to Rush this afternoon, and it's not verbatim, but it basically says the following: The President, Bill Clinton, announced today a new space policy that will benefit all of the people of the world. He announced a policy to put robot space vehicles on Mars by the year 2000, thereby expanding the space program and opening up Earth to quote free and fair trade with anyone or anything occupying other worlds. End quote.
 
-[01:50:49] Unknown Speaker 27:  
+[01:50:49] Unknown Speaker 24:  
 Amazing.
 
 [01:50:51] Art Bell:  
@@ -1702,7 +1699,7 @@ Yes, that
 [01:53:14] Art Bell:  
 Is affirmed in reverse speech. If you lie, okay. That is contradicted in reverse speech.
 
-[01:53:19] Unknown Speaker 28:  
+[01:53:19] Unknown Speaker 25:  
 Aha!
 
 [01:53:19] Caller 3 (Bennett):  
@@ -1792,7 +1789,7 @@ You poor thing, you.
 [01:56:24] Caller 5 (Alan):  
 Oh, it's great. In Honolulu.
 
-[01:56:25] Unknown Speaker 29:  
+[01:56:25] Unknown Speaker 26:  
 What is?
 
 [01:56:26] Art Bell:  
@@ -1897,7 +1894,7 @@ Sing it to me. It
 [01:58:50] Caller 6 (Les):  
 It it has the, it kind of sounds like water dripping.
 
-[01:58:53] Unknown Speaker 30:  
+[01:58:53] Unknown Speaker 27:  
 Do do do do do do.
 
 [01:58:54] Art Bell:  
@@ -1960,7 +1957,7 @@ Let me tell you. Yeah, I was kicking back for a while. Let me tell you about the
 [02:00:06] Art Bell:  
 Yeah,
 
-[02:00:07] Unknown Speaker 31:  
+[02:00:07] Unknown Speaker 28:  
 I
 
 [02:00:07] Caller 7 (Charlie):  
@@ -1969,7 +1966,7 @@ Know, and helped himself to the Northeast. I know, and you got these idiots in U
 [02:00:21] Art Bell:  
 Well, you're not demonstrating how brilliantly environmentalist he is. You're demonstrating how brilliantly political he is. In other words, he
 
-[02:00:31] Unknown Speaker 32:  
+[02:00:31] Unknown Speaker 29:  
 Doesn't give he doesn't give
 
 [02:00:31] Art Bell:  
@@ -2425,7 +2422,7 @@ Yes.
 [02:23:18] Caller 12:  
 Usually the crickets there are deafening. Nothing. Nothing. No. And the air was a vacuum. And I looked down into this little pool of water and I saw this little tiny baby, maybe nine months old, with a little white dress on, laying in the bottom of the water. Now she wasn't there when we sat down there. You know, just talking and looking into the water.
 
-[02:23:42] Unknown Speaker 33:  
+[02:23:42] Unknown Speaker 30:  
 Huh.
 
 [02:23:42] Caller 12:  
@@ -2596,7 +2593,7 @@ Oh, yes, it was. I
 [02:35:06] Caller 15 (Matt):  
 Was kind of got into listening a little bit of you know back when the big rock music scare and all the satanic stuff.
 
-[02:35:12] Unknown Speaker 34:  
+[02:35:12] Unknown Speaker 31:  
 The
 
 [02:35:12] Art Bell:  
@@ -2902,7 +2899,7 @@ Yes, he did. Well, sometimes it is in metaphors. Sometimes it's quite clear, and
 [02:52:02] Caller 19 (Jane):  
 Yeah, that'd be fun.
 
-[02:52:03] Unknown Speaker 35:  
+[02:52:03] Unknown Speaker 32:  
 Okay,
 
 [02:52:04] Caller 19 (Jane):  
