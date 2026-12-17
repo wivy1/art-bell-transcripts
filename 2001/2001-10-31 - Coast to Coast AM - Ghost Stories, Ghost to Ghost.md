@@ -315,8 +315,11 @@ Hello.
 [00:20:31] Caller 4 (Burke):  
 Yes, Art. I have.
 
-[00:20:32] Art Bell:  
-West of the Rockies, call toll-free 1-800-618-8255. Okay, I've got to bleep out your last name. You're not allowed to give your last name, so you made me hit the button. Your first name is Burke, and you're in Washington, right?
+[00:20:32] Art Bell (recording):  
+West of the Rockies, call toll-free 1-800-618-8255.
+
+[00:20:38] Art Bell:  
+Okay, I've got to bleep out your last name. You're not allowed to give your last name, so you made me hit the button. Your first name is Burke, and you're in Washington, right?
 
 [00:20:46] Caller 4 (Burke):  
 That's right.
