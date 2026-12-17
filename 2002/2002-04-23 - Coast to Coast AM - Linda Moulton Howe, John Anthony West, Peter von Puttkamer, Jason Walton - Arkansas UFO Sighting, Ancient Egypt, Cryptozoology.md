@@ -9,7 +9,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 
 We've got a really, really packed show tonight. Linda Moulton Howe with John Anthony West. But first, she'll have a really chilling record for you - an audio on a sighting. It's incredible, and then in the next hour we've got a monster hunter here. I believe it's Peter von Puttkamer who is a monster hunter. He's got a lot of cuts, eyewitness type stuff that we're going to play for you. A monster hunter, so it should be a very, very interesting night.
 
-I just want to first, I want to thank the people of New York City and Los Angeles, California. As always, I try and keep you updated and abreast of what's going on when we get ratings in. And current ratings period is breaking now like crazy, and we are totally bucking the trend. Now, you know, a lot of news talk stations because of the post-9/11 business took a bit of a hit in the ratings, but let me tell you folks, our program. I woke up this morning. My wife woke me up. Said Phil Boyce from WABC called and call him back. And I got on there and he said, Oh Art, number one, men, check it out, Art, men, 12 plus a 9.6 share, which in New York that's I mean like totally huge. 25-54 a 7.8 share, a 77 percent increase. I wrote these down as he said them. 35 to 54, number one with an 88 percent increase. 35 to 64, number one with a 10.3 share and a 49 percent increase. That's awesome, totally awesome at a time when the others were, you know, were sort of turning around.
+I just want to first, I want to thank the people of New York City and Los Angeles, California. As always, I try and keep you updated and abreast of what's going on when we get ratings in. And current ratings period is breaking now like crazy, and we are totally bucking the trend. Now, you know, a lot of news talk stations because of the post-9/11 business took a bit of a hit in the ratings, but let me tell you folks, our program. I woke up this morning. My wife woke me up and said Phil Boyce from WABC called and call him back. And I got on there and he said, Oh Art, number one, men, check it out, Art, men, 12 plus a 9.6 share, which in New York that's I mean like totally huge. 25-54 a 7.8 share, a 77 percent increase. I wrote these down as he said them. 35 to 54, number one with an 88 percent increase. 35 to 64, number one with a 10.3 share and a 49 percent increase. That's awesome, totally awesome at a time when the others were, you know, were sort of turning around.
 
 In Los Angeles, a 7.7 share for adults 25 to 54. Awesome. So listen, I want to thank everybody in New York City and Los Angeles, and we'll kind of keep you informed you know as the ratings come in. But really, truly, from the heart, everybody, for being here, for listening, for supporting everything the way you have, thank you so very much. Get ready, because we've got a big report coming in from Linda.
 
@@ -23,7 +23,7 @@ Thanks, Art, and I am still haunted by what happened a week ago on Sunday night,
 Where were you?
 
 [00:06:06] Linda Moulton Howe:  
-I was in the Ozark National Forest of Northwest Arkansas with eight other people who had driven up there at the from the Eureka Springs Earth Mysteries Conference, and there was no moon. The sky was absolutely clear and vivid with stars. We were there to look for the mysterious lights that have long been reported in the Piney River Valley, ten miles north of Dover, which is about an hour northwest of Little Rock.
+I was in the Ozark National Forest of Northwest Arkansas with eight other people who had driven out there from the Eureka Springs Earth Mysteries Conference, and there was no moon. The sky was absolutely clear and vivid with stars. We were there to look for the mysterious lights that have long been reported in the Piney River Valley, ten miles north of Dover, which is about an hour northwest of Little Rock.
 
 Four of us were at one end of a long wall above the valley, and four more witnesses were at the other end of the wall. I was staring down into the dark valley, looking for light activity, when I heard pilot and flight mechanic Bob Martin's voice from the furthest group say, "Oh my God!"
 
@@ -181,7 +181,7 @@ What if a non-human intelligence has been monitoring Earth for thousands or mill
 That's an incredible story with an incredible, impressive array of witnesses, of which you were one.
 
 [00:19:24] Linda Moulton Howe:  
-Yes, and that the constellations there was a starting point and a stopping point in what we know as constellations, and now what I'd like to have is to join.
+Yes, and that the constellations there was a starting point and a stopping point in what we know as constellations, and now what I'd like to have is to join us.
 
 [00:19:36] Art Bell:  
 Just before you do, Linda, I should note for the audience that Linda, I'm sorry, but we've killed your website temporarily. Oh, I'm getting a thousand fast blasts, and we took it down like a mafia-led weight on a bad guy. You know.
@@ -219,7 +219,7 @@ John, John-
 Who knows?
 
 [00:21:42] Art Bell:  
-The one thing that might do that would be a shift, or a pole shift.
+The one thing that might do that would be a shift in orbit, or a pole shift.
 
 [00:21:47] John Anthony West:  
 Something like that. That's right, or in the work on catastrophe theory, an asteroid strikes the Earth and it wobbles or something of the sort. Really, don't know, but certainly the Egyptians were obsessed with following the stars. I mean, astronomy plays astronomy, astrology plays a tremendous part in Egypt from beginning to end. The temples are very carefully sighted and oriented to equinoxes and solstices and stars and that sort of thing. So,
@@ -733,7 +733,7 @@ Call right now to reserve your copy of the April issue of the one and only After
 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:01:44] Art Bell:  
-In your wildest dreams, indeed. We're about to talk to a monster hunter. How's that for a job description, huh? Somebody who actually hunts monsters. Peter von Puttkamer, film director, joined the monster hunters on their quest to prove the existence of creatures science says aren't there, don't exist. He's been traveling through dark jungles and mountain caves around the world to document their journey. Two years in the making, segments shot in England, Puerto Rico, Tasmania, Southern Australia, New Jersey-that's right, New Jersey-and British Columbia. There is a Jersey Devil, you know. His documentary delves into the bizarre world of cryptozoology and the obsessed people who inhabit it. Obsessed.
+In your wildest dreams, indeed. We're about to talk to a monster hunter. How's that for a job description, huh? Somebody who actually hunts monsters. Peter von Puttkamer, film director, joined the monster hunters on their quest to prove the existence of creatures science says aren't there, don't exist. He's been traveling through dark jungles and mountain caves around the world to document their journey. Two years in the making, featuring six segments shot in England, Puerto Rico, Tasmania, Southern Australia, New Jersey-that's right, New Jersey-and British Columbia. There is a Jersey Devil, you know. His documentary delves into the bizarre world of cryptozoology and the obsessed people who inhabit it. Obsessed.
 
 Peter von Puttkamer has been producing international award-winning films in the U.S. and Canada over the last twenty years. His documentaries have aired on Discovery Channel, TLC, Canada, U.S. and Europe, Global TV, CBC, CTV, SBS, everywhere it seems. These programs have won more than fifty international awards. Von Puttkamer has also directed short dramas and worked as a director of photography and editor on PBS documentaries. Programs have dealt with a variety of issues: anthropology, environment, socio-political themes of various sorts, medical breakthroughs, and films produced for and about Native Americans.
 
@@ -1568,7 +1568,7 @@ And.
 You know, and so you kind of go, oh yeah, well, gee, that sounds pretty fantastic. But then I'm up on an unrelated on a different project actually. I'm in a native community in northern British Columbia, and I'm talking to these people. And I said to them, these are Native Indian women, and I asked them about this island that's just off of their reservation there, and they said, well, that's a special place. That's where our young people went for initiation. So we've left that alone. We don't touch that at all. It's all forested, and we've left it. And they said the other thing that was special. That's the place where a serpent used to come out of the water onto the beach. And if you were a young person on a vision quest and you saw that you had brought you great luck in your life, and but this was described as the place where a serpent came up on the beach.
 
 [02:21:53] Art Bell:  
-Well, yeah, but these descriptions, for example, of the long neck, that sounds like Nessie. Yeah. That mean? I mean, there have been pictures of Nessie, and we've all seen that long neck coming up out of the water. Sounds just like that.
+Well, yeah, but these descriptions, for example, of the long neck, that sounds like Nessie. Yeah. Doesn't it? I mean, there have been pictures of Nessie, and we've all seen that long neck coming up out of the water. Sounds just like that.
 
 [02:22:08] Peter von Puttkamer:  
 Mm-hmm. Well, I, I mean, the one thing that we talked to, you know, a well-respected scientist, and about this whole phenomenon, and he was actually pretty open-minded about it. I mean, he said for him, the deep ocean is, you know, uncharted territory, and he is open to the idea of there being these types of creatures there, and a friend of his, he told us kind of off the record, I guess, but he said that a friend of his who is also you know whose opinion he respects as a trained scientist and so on did see a wake moving at about 20 knots through deep cove one day, and it just you know totally confused him. He couldn't figure out what it was. It wasn't a whale. It wasn't a seal, and it was very very odd. So he had an open mind. So I think that there's something to this.
@@ -1965,7 +1965,7 @@ Which it did, I guess.
 Well, it actually after a couple hundred yards, it actually cleared up into a bigger chamber. But then to get to the next chamber, we had to crawl on our hands, well, actually on our stomachs. We had to crawl underneath this huge slab for about another, I don't know, maybe 150 yards to get into the bigger chamber. And there was water down there. There were scorpions in there. There were vampire bats.
 
 [02:47:20] Art Bell:  
-Vampire bats. What sort of legends have you heard? And believe me, I've heard a lot of Native Americans I've had on the air here about a whole underworld that we don't even know about. We know so little about the ground beneath us, the water beneath our seas. We know more about near space than we do about these things.
+Vampire bats. What sort of legends have you heard? And believe me, I've heard a lot from Native Americans I've had on the air here about a whole underworld that we don't even know about. We know so little about the ground beneath us, the water beneath our seas. We know more about near space than we do about these things.
 
 [02:47:41] Peter von Puttkamer:  
 That's true, actually. I think that's the great, you know, other than the deep oceans, you know, that what's inside the earth is.
@@ -2128,7 +2128,7 @@ It is Peter von Puttkamer is my guest. He's a monster hunter. Let that loose tit
 
 Oh, and by the way, Mary in New Mexico says, referring to the picture on my website, which you all can see. Let me tell you one more time. Go to tonight's guest, and you'll see World Trade Center, devil or angel, something like that. Click on that. That's picture we're talking about. Tonight's guest. That's where to find it at ArtBell.com. Now, Mary says, you know, that picture looks more like either the angel of death or a dragon, I'm not sure. But God says in the end times, you'll see signs and wonders. Don't concern yourself with them.
 
-But All right, back now to my guest, Peter. You're back on the air again, and I guess we're going to talk a little bit about the Tasmanian tiger before we take any calls here. It's the last item that I've got on a list here. The what is the Tasmanian tiger?
+But All right, back now to my guest, Peter. You're back on the air again, and I guess we're going to talk a little bit about the Tasmanian tiger before we take any calls here. It's the last item that I've got on the list here. The what is the Tasmanian tiger?
 
 [03:07:06] Peter von Puttkamer:  
 Story, and it's unfolding as we speak. Tasmanian tiger was a creature, a real animal. It looks like a cross between a kangaroo and a wolf, and it has tiger stripes. And it would hop initially like a kangaroo, and then run more like a wolf-like gait.
@@ -2889,7 +2889,7 @@ Well, you certainly set out to do it tonight and achieved it, Jason. I want to t
 Thank you very much.
 
 [03:50:55] Art Bell:  
-Good night. Good night to both of you. There you have it, monsters. You're gonna want to check out this picture we just got up there minutes ago. Came from Peter. It's called Pterodactyl with Soldiers.
+Good night. Good night to both of you. There you have it, folks. Monsters. You're gonna want to check out this picture we just got up there minutes ago. Came from Peter. It's called Pterodactyl with Soldiers.
 
 Absolutely wild stuff from the high desert. Good night.
 
