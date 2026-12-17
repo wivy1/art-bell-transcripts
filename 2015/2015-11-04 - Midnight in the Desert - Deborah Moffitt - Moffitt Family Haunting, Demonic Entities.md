@@ -356,7 +356,7 @@ Things that happened earlier. I never saw, so it's only hearsay.
 Fair enough. Thank you.
 
 [00:32:48] Deborah Moffitt:  
-What I actually witnessed, the first thing was apports. We had a tenant that moved into my husband rented his house out. We lived with his mother and father.
+What I actually witnessed, the first thing was apports. We had a tenant that moved into- my husband rented his house out, and we lived with his mother and father.
 
 [00:32:59] Art Bell:  
 Right.
@@ -416,7 +416,7 @@ Mm-hmm.
 And so here are his bobbleheads on the floor in a triangle.
 
 [00:34:26] Deborah Moffitt:  
-Right. We locked it back up. Talked like I said. Talked to the tenant. Well, he assured us he didn't touch it. Well, what could we say? We thought he did, but we said, well, don't do it again.
+Right. We locked it back up. Like I said, talked to the tenant. Well, he assured us he didn't touch it. Well, what could we say? We thought he did, but we said, well, don't do it again.
 
 [00:34:36] Art Bell:  
 Right.
@@ -464,7 +464,7 @@ And they'd end up on her chest by her religious statues.
 I see, I see. So it started all around religious artifacts,
 
 [00:36:18] Deborah Moffitt:  
-Right? We went down to the house. We-it's very hard to explain to the man. Listen, we have your things up at our house. Yes, you know you can't do that. You'd think we took the things from his house.
+Right. We went down to a house. It's very hard to explain to the man. Listen, we have your things up at our house. Yes, you know you can't do that. You'd think we took the things from his house.
 
 [00:36:31] Art Bell:  
 That wasn't was that his underwear?
@@ -1181,10 +1181,10 @@ Did he get-
 Everyone that came. And we called, we went, we there was no one we didn't try. We tried magicians, we tried people that practice Wiccan. We tried, we went to Thelma Moss. She sent out Kerry Gaynor because she wasn't doing it at the time. He came to try to help us. No one could get rid of it. They would say, " We'll pray for you." We had religious people come out. We'll pray for you, but no one could help us.
 
 [01:09:07] Art Bell:  
-Oh. Well. Okay. I. I'm lost. I mean, what at this point? What does anybody do? You mentioned he had a meter. Did anything register on the meter?
+Oh. Well. Okay. I'm lost. I mean, at this point, what does anybody do? You mentioned he had a meter. Did anything register on the meter?
 
 [01:09:21] Deborah Moffitt:  
-He didn't tell me anything. All he would tell me was, you know, there's some things in this world you're never going to understand.
+He didn't tell me anything. All he would tell me was, "There's some things in this world you're never going to understand."
 
 [01:09:27] Art Bell:  
 All right. Well, I know Loyd, so I'll talk to him about it.
