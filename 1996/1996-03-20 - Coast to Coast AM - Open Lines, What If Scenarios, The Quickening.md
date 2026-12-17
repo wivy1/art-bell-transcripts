@@ -2944,13 +2944,13 @@ My wife knows I am. So.
 In fact, the other night, I on Friday night listening to Richard Hoagland, they had began my morning on Friday at three thirty, and I ended it at two Saturday morning because I couldn't go to sleep listening to that. So, I'm very honored, and I'm just really taken with your show. I want to say I'm your biggest newfound fan up in the Seattle area. Actually, calling from a place called Mukilteo.
 
 [02:44:58] Art Bell:  
-Wow, I've never heard from that place. Yeah, you
+Wow, I've never heard from that place.
 
 [02:45:00] Caller 42:  
-Thought Pahrump? Is that what it is?
+Yeah, you thought Pahrump? Is that what it is?
 
 [02:45:02] Art Bell:  
-Perumpia?
+Pahrump, yeah?
 
 [02:45:03] Caller 42:  
 You thought you guys had all the funny names, but this is just south of where they make the 777s at the Everett Boeing plant.
