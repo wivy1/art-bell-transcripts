@@ -2117,7 +2117,13 @@ Well, I'm not sure that we're going to have time. You can hear that theme music.
 Okay.
 
 [02:54:13] Art Bell:  
-Maybe we can do this another time. All right. Thank you. Tell everybody out there goodbye.
+Maybe we can do this another time.
+
+[02:54:15] Caller 17:  
+All right. Thank you.
+
+[02:54:16] Art Bell:  
+Tell everybody out there goodbye.
 
 [02:54:17] Caller 17:  
 Well, good night, everyone. And you might want to look over your shoulder.
