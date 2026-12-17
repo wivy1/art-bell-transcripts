@@ -12,7 +12,7 @@ This is kind of an interesting story. Fred Dunham, a former employee of EG&G Spe
 
 All right, open lines. Anything you want to talk about is fair game. I am going to open up a special line, sort of in dedication to the quality of last night's show. My God, it was a good show. We talked about past lives, and it really, really, really was interesting. God, what a show! If you if you're not a time traveler, Oh, you should be! You have access to all our past shows. You can listen to them on your iPhone or your Android device or whatever. You know, we've got an RSS feed, and these are good shows. Last night was just over the top good. We talked about past lives, and so that prompts me tonight to open one line at least for people who think they know what their past life was. Now, you know, the reason another reason I'm doing it is because he told this story last night about skiing. Remember putting on the skis and going rocketing down the slope, and he knew what he was doing, and he had learned that in a past life, right? For me, I think that I was Asian. I really, really do think that, folks. I was Asian. I like Asian culture. I love Asian food. I eat Asian rice virtually every night. I spent a lot of time in Asia. My daughter is named Asia. I could go on. Asian women, of course. So all the way around, I think that in a past life I probably was Asian. I've told my wife that a million times. She's Catholic. I don't know how she is on prior lives. We'll have to talk about that.
 
-Anyway, if you think you know what you were in a previous life, the number for you is area code - are you ready? 575-208-7787. Once again, area code 575-208-7787. I will also open the first-time caller line if you have never called this show. It's area code 775-285-5800. I'll try and repeat this. I know I forget. 775-285-5800. I guess I need to have Ross cut some more with these new numbers. And by the way, when I pick up your line, if you are listening to a radio station, please give their call letters. Give them credit. Okay. I also forget to do that all the time. We've got more and more coming on all the time. So give their call letters if you can. And something else is nagging at me that I was supposed to do, but I don't recall what it was. So we'll go to break. There is something else. What was it? This is what happens when you get old. All right. So I thought Keith was screwing with me, actually, with a psychic treadmill repairman. Really, I was sure he was messing with me, but no. All right. So I meant to finish up on two things. It did cross the gray matter, and I got it. Time travelers get all kinds of-I don't know-advantages. Frankly, you can download any show, RSS, play at any time you want. You can use the wormhole, which I've got right next to me, and read from all the time. Somebody wants me to have a section of the show called Wormhole Corner. I don't know; that's kind of corny. Where I just sit and read wormhole messages, but maybe I'll have to come up with a-I mean-Wormhole Corner. I'm not going to call it that. Sounds like out of the 1950s or '40s or something. If you want to become a time traveler, you go to `artbell.com`, my website `artbell.com`, and then it'll be right there hitting you in the eye: join the Time Travelers. And you get a lot of stuff for it, including my gratitude. So there was that, and then the talk. I get so many requests for this. I mean, it's just unbelievable. People just writing me emails, phone calls. It never ends. Even a few texts from people I know wanting the talk. Okay, here is the talk. You can sound better - better than the people on the phone. They sound pretty good because we've got a superb phone system actually here, and by the way, that's really true, we do. But you can sound better on Skype, more authoritative, clear. You know the whole ball of wax, and it's so easy to do. If you've got a portable device of some sort, even frankly your computer-it doesn't matter. The world has changed. I know you've got one of them, so download Skype. It's free. Skype is free all the way around. Free, always free. Of course, Microsoft might change that, but for now, it's free. And then you can put in and put us in there. If you're in North America, meaning America and Canada, please enter. You know, as though you would a new contact is a little plus sign for it up there. Put in MITD51 for North America. MITD51 for North America. The rest of the world, MITD55. And even if you don't call right away, it's all right. You'll have it in there in your contacts after you've done that, and you can go back to it and just go and call us for free from anywhere, virtually anywhere in the world.
+Anyway, if you think you know what you were in a previous life, the number for you is area code - are you ready? 575-208-7787. Once again, area code 575-208-7787. I will also open the first-time caller line if you have never called this show. It's area code 775-285-5800. I'll try and repeat this. I know I forget. 775-285-5800. I guess I need to have Ross cut some more with these new numbers. And by the way, when I pick up your line, if you are listening to a radio station, please give their call letters. Give them credit. Okay. I also forget to do that all the time. We've got more and more coming on all the time. So give their call letters if you can. And something else is nagging at me that I was supposed to do, but I don't recall what it was. So we'll go to break. There is something else. What was it? This is what happens when you get old. All right. So I thought Keith was screwing with me, actually, with a psychic treadmill repairman. Really, I was sure he was messing with me, but no. All right. So I meant to finish up on two things. It did cross the gray matter, and I got it. Time travelers get all kinds of-I don't know-advantages. Frankly, you can download any show, RSS, play at any time you want. You can use the wormhole, which I've got right next to me, and read from all the time. Somebody wants me to have a section of the show called Wormhole Corner. I don't know; that's kind of corny. Where I just sit and read wormhole messages, but maybe I'll have to come up with a-I mean-Wormhole Corner. I'm not going to call it that. Sounds like out of the 1950s or '40s or something. If you want to become a time traveler, you go to `artbell.com`, my website `artbell.com`, and then it'll be right there hitting you in the eye: join the Time Travelers. And you get a lot of stuff for it, including my gratitude. So there was that, and then the talk. I get so many requests for this. I mean, it's just unbelievable. People just writing me emails, phone calls. It never ends. Even a few texts from people I know wanting the talk. Okay, here is the talk. You can sound better - better than the people on the phone. They sound pretty good because we've got a superb phone system actually here, and by the way, that's really true, we do. But you can sound better on Skype, more authoritative, clear. You know the whole ball of wax, and it's so easy to do. If you've got a portable device of some sort, even frankly your computer-it doesn't matter. The world has changed. I know you've got one of them, so download Skype. It's free. Skype is free all the way around. Free, always free. Of course, Microsoft might change that, but for now, it's free. And then you can put in and put us in there. If you're in North America, meaning America and Canada, please enter. You know, as though you would a new contact. There's a little plus sign for it up there. Put in MITD51 for North America. MITD51 for North America. The rest of the world, MITD55. And even if you don't call right away, it's all right. You'll have it in there in your contacts after you've done that, and you can go back to it and just go and call us for free from anywhere, virtually anywhere in the world.
 
 With that in mind, let us begin. It's hard to know where to start. Everything's full, as you might imagine. So let's, I guess, go here, Rochester, New York. I'm guessing.
 
@@ -623,7 +623,7 @@ All right, I'll wait.
 Let me disconnect. It won't take long.
 
 [00:41:11] Art Bell:  
-All right, all right, good. I'll wait. I want you
+All right, all right, good. I'll wait. I want you to.
 
 [00:41:15] Caller 8 (Jonathan):  
 Here I am. I'm on the phone directly
@@ -743,7 +743,7 @@ Okay, real quick, because we're at a break. What's the name?
 Death in the Pines by Thom Hartmann.
 
 [00:45:42] Art Bell:  
-On Fridays, I get to play around a little more with bumper music, and I do. I play a little everything, actually. Fridays are open lines, and that's exactly what we're in the middle of right now. So, if you are just joining us, here's the deal: anything goes. All right, we've got a national line of area code 952-225-5278. You can call that one. You can call the oh, we do have a special past lives line. That'd be area code 575-208-7787, 575-208-7787, and first time callers to the program code 775-285-5800, and the talk. No, I'm not going to do it again. Everybody just cringed, right? Hello there, you're on the air from well, on our special line, actually. Hello.
+On Fridays, I get to play around a little more with bumper music, and I do. I play a little everything, actually. Fridays are open lines, and that's exactly what we're in the middle of right now. So, if you are just joining us, here's the deal: anything goes. All right, we've got a national line of area code 952-225-5278. You can call that one. You can call the oh, we do have a special past lives line. That'd be area code 575-208-7787, 575-208-7787, and first time callers to the program, area code 775-285-5800, and the talk. No, I'm not going to do it again. Everybody just cringed, right? Hello there, you're on the air from well, on our special line, actually. Hello.
 
 [00:46:49] Caller 11:  
 Yes, Me?
@@ -971,7 +971,7 @@ I bet that was that must been.
 Oh, go ahead.
 
 [00:53:33] Art Bell:  
-Must been some cleanup.
+Must have been some cleanup.
 
 [00:53:36] Caller 13 (Mark):  
 The reason the plane had to make an emergency landing is that the methane gas alarms went off in the plane.
@@ -1076,7 +1076,7 @@ I looked up, and there was the building.
 Yeah,
 
 [00:57:39] Caller 15 (Tony):  
-And I knew that I was there at one time. Well, the way it affected me rest of my life is. I realized at that point in time, I still had a few more years left in the Navy. I realized at a point in time that, you know, my artistic talents that I had when I was younger, I needed to develop, and I did. And I spent my life doing artwork, actually military artwork, and it just was amazing. Now, what actually happened is after we did see the light go, after I'm sorry, after I did see the fountain where the light went off, I went into the backyard of the building, and there was another fountain back there made out of a seashell, and I seen that in my dream originally. I wanted to cut the dream a little short for time.
+And I knew that I was there at one time. Well, the way it affected me the rest of my life is. I realized at that point in time, I still had a few more years left in the Navy. I realized at a point in time that, you know, my artistic talents that I had when I was younger, I needed to develop, and I did. And I spent my life doing artwork, actually military artwork, and it just was amazing. Now, what actually happened is after we did see the light go, after I'm sorry, after I did see the fountain where the light went off, I went into the backyard of the building, and there was another fountain back there made out of a seashell, and I seen that in my dream originally. I wanted to cut the dream a little short for time.
 
 [00:58:28] Art Bell:  
 Okay,
@@ -1289,7 +1289,7 @@ So, I mean,
 I just wondered if that had been brought up by anybody, you know, because if you actually believed in reincarnation, I think that'd be a very viable option if things weren't going well.
 
 [01:09:31] Art Bell:  
-Well, certainly to be a test of faith, yes.
+Well, certainly it'd be a test of faith, yes.
 
 [01:09:35] Caller 19 (Lloyd):  
 Yeah, sure would. Well, it's nice talking to you. First time I've ever called.
@@ -1575,7 +1575,7 @@ All right, fine.
 I don't imagine that. I was just throwing out names.
 
 [01:24:23] Art Bell:  
-I see. All right, name dropping.
+I see. All right, name-dropper.
 
 [01:24:28] Caller 22:  
 So I was just wondering. You know, maybe his interpretation of what these people are remembering isn't exactly on point, and I was just.
