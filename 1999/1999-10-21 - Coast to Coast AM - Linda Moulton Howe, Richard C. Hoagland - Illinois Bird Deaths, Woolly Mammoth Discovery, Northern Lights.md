@@ -283,8 +283,8 @@ Well, I've seen all the Japanese monster movies, and all right, Richard. Listen,
 [00:17:47] Unknown Speaker 1:  
 You're listening to the Twin Cities Talk Station, AM 1500
 
-[00:18:44] Ross Mitchell:  
-Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+[00:18:44] Ross Mitchell (recording):  
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:19:18] Art Bell:  
 Good morning, everybody. I'm Art Bell. Richard C. Hoagland is here. And by the way, our woolly mammoth friend, perfectly preserved in ice, has been where, Arizona. Now, I live in the American Southwest, as you well know from the recent earthquake info. And during the summer here, it can get to 118 degrees, as it does down in Arizona. And of course, Y2K is coming, and you know me. I always tend to sort of look at the negative side of things, and somehow in my mind, I picture this 118 degree day. Oh, Harry, better check it. The power has failed. Try it again. By the way, this coming Monday night, live because toward the end of the week I'm going to be going to Mackinac Island in Michigan for the Somewhere in Time reunion. So live with Ghost to Ghost on Monday, and then Tuesday Chris Carter, executive producer of Harsh Realm and of course X-Files, and on and on and on is going to be here in the first hour. Second hour is going to be Uri Geller. So I thought I would pass that on to you once again, Richard C. Hoagland. Richard, you're back on the air. Hi there. Hi.
