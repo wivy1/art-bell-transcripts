@@ -1433,16 +1433,16 @@ Yes, yes, Richard. I have a fantastic theory. Let me tell you about what I think
 No, no! I'm not laughing. I'm laughing with you because Mike Bara and I were discussing this outrageous idea.
 
 [01:57:50] Caller 3 (Bill):  
-And while and while they were sending the signal to MCO, NASA was following the South Poles, so relaying the there the fake signal signal to the Mars. What was the there?
+And while they were sending the signal to MCO, NASA was following the South Poles, so relaying the there the fake signal to the Mars. What was the there?
 
 [01:58:00] Richard C. Hoagland:  
 Technically, it is not at all impossible.
 
 [01:58:03] Caller 3 (Bill):  
-All
+All right.
 
 [01:58:03] Richard C. Hoagland:  
-Right. The key thing here is who in their right mind designs a mission like Mars Observer was designed back in '93? Yes. Where you turn off the signal and can't follow for any engineering the flight all the way to the surface.
+The key thing here is who in their right mind designs a mission like Mars Observer was designed back in '93? Yes. Where you turn off the signal and can't follow for any engineering the flight all the way to the surface.
 
 [01:58:18] Caller 3 (Bill):  
 Yes.
