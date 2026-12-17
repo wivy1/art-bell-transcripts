@@ -190,7 +190,7 @@ All right, Michael, hold tight. So it's not some big commune. You know, there's 
 [00:22:26] Unknown Speaker 1:  
 Wanna, I wanna, I wanna, I wanna. In the depths of my mind, I wanna. Can you hear my heartbeat in this heart? Do you know
 
-[00:22:40] Ross Mitchell:  
+[00:22:40] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:20] Art Bell:  
@@ -416,7 +416,7 @@ All right, all right. Hold it right there, Michael. We're at the top of the hour
 [00:44:37] Art Bell:  
 Life is not a journey to the grave with the intention of arriving safely in a pretty and well-preserved body, but rather an opportunity to skid in broadside, thoroughly used up, totally worn out, and loudly proclaiming, "Wow, what a ride!"
 
-[00:44:54] Ross Mitchell:  
+[00:44:54] Ross Mitchell (recording):  
 Want to take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:35] Art Bell:  
@@ -710,7 +710,7 @@ Yeah, sure.
 [01:04:07] Art Bell:  
 Lawrence Livermore, that's pretty impressive. In November of '88, delivered in 1956. Well, I didn't know about the prediction, and I absolutely didn't know about Lawrence Livermore having said that. So all of that is new information and kind of interesting to me. And then there were a raft of additional predictions that apparently came true, all designed to underscore the fact that it really happened to Billy Meier, but more importantly, I guess, that the message that the Plejaren gave was real.
 
-[01:05:59] Ross Mitchell:  
+[01:05:59] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:40] Art Bell:  
@@ -943,7 +943,7 @@ You don't, and you can prove it because the books are have been published and th
 [01:25:46] Art Bell:  
 All right, hold it right there, Michael. Well, we have heard a lot of what seems to be extremely strong evidence regarding the validity of the physical evidence, including now the prophecy that came true. When we get back, we'll begin to talk about what Billy Meier actually was told. There were warnings given to us, given to Billy Meier for us. So if you believe part one, you're gonna want to listen to part two.
 
-[01:27:44] Ross Mitchell:  
+[01:27:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:28:40] Art Bell:  
@@ -1863,7 +1863,7 @@ Would seem.
 [02:32:09] Unknown Speaker 1:  
 I must believe in something, so I'll make myself believe it. This night will never go.
 
-[02:32:25] Ross Mitchell:  
+[02:32:25] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:07] Art Bell:  
