@@ -449,7 +449,7 @@ To the crypt I was at after I had been on Rick's morning program.
 Really.
 
 [00:27:16] Vincent Lords:  
-Kind of talking about. I didn't talk about the levitation because this hadn't happened yet. I just talked about you know some of the weird things, the astral projection, some strange things.
+Kind of talking about. I didn't talk about the levitation because this hadn't happened yet. I just talked about you know some of the weird things, the astral projection, some of the strange things.
 
 [00:27:24] Art Bell:  
 Okay, I understand. How long ago was this when you appeared with these in the morning?
@@ -1127,7 +1127,7 @@ No, no, no, absolutely not.
 No, I'm telling you right now, we're on coast to coast.
 
 [01:21:57] Mark Hazlewood:  
-Oh, I see what you're.
+Oh, I see what you're talking about.
 
 [01:21:59] Art Bell:  
 We're on coast to coast in Canada. So, so in other words, what I'm saying is, you're giving at least some reasonable news to some portion of my audience.
@@ -1724,7 +1724,7 @@ Not whatsoever.
 Well, then why not stay in Florida?
 
 [02:05:31] Mark Hazlewood:  
-Well, no. I mean, for someone who has lived, you know, a long good life. I mean, why would they want to pull up roots? Yeah. And start again. It would just be too hard. So they experience, you know, as long as they don't sit around and fear this, you know, as it comes, just to welcome it. I mean, there's no reason for them to try to start over again. I really believe that's the reason why there's so many elder people here in Florida. They just been naturally led here.
+Well, no. I mean, for someone who has lived, you know, a long good life. I mean, why would they want to pull up roots? Yeah. And start again. It would just be too hard on them. So they experience, you know, as long as they don't sit around and fear this, you know, as it comes, just to welcome it. I mean, there's no reason for them to try to start over again. I really believe that's the reason why there's so many elder people here in Florida. They just been naturally led here.
 
 [02:06:02] Art Bell:  
 I see. So their level of acceptance, you feel, would be much higher. Their que sera, sera kind of attitude.
@@ -2033,7 +2033,7 @@ Yeah, yeah, 3,600 actually.
 That's very Sagan-like. I'm sorry. So anyway, the granite starship part of it. You want to explain that?
 
 [02:37:17] Caller 14 (John):  
-Well, I guess it's conversations with aliens concerning the natures of the secrets of the universe. To do with this guy Daniel Hammer that gets abducted by aliens and they give him all this knowledge
+Well, I guess it's conversations with aliens concerning the natures of the secrets of the universe. It has to do with this guy Daniel Hammer that gets abducted by aliens and they give him all this knowledge
 
 [02:37:46] Art Bell:  
 About building a granite starship.
