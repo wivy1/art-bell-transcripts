@@ -989,25 +989,25 @@ I know so,
 And we love them.
 
 [01:14:57] Art Bell:  
-I know so. My question for you is, the doctors and the nurses who would work in your hospital, how would they live?
+I know. So my question for you is, the doctors and the nurses who would work in your hospital, how would they live?
 
 [01:15:05] Patch Adams:  
 They would live there.
 
 [01:15:07] Art Bell:  
-They would live there.
+They would live there?
 
 [01:15:07] Patch Adams:  
 We live in the hospital. You come to our home. It's our home. I mean, it's a whole what the environmental movement calls an eco-village. The 310 acres will be actually a village. It's a hospital and community that has a farm and a school and all of those things, so that we can show humans living together, dirt cheap.
 
 [01:15:35] Art Bell:  
-If you had all of this physical facility, how many doctors and nurses do you think you'd have a hard time getting them to live this life.
+If you had all of this physical facility, how many doctors and nurses- do you think you'd have a hard time getting them to live this life?
 
 [01:15:47] Patch Adams:  
 No, thousands apply a year. I need twenty. Thou, and that's thousands apply not having it. If we had it, and they saw how much fun it was. Oh God, it's unlimited. See all of the compassionate doctors and nurses out there that are quitting. You know, there's a giant nursing shortage. No one's going into nursing.
 
 [01:16:12] Art Bell:  
-Oh, I saw
+Oh, I saw that.
 
 [01:16:13] Patch Adams:  
 Because the context sucks.
@@ -1016,13 +1016,13 @@ Because the context sucks.
 Big story on nurses on CNN earlier today. Forty percent of them are having terrible stress problems and
 
 [01:16:22] Patch Adams:  
-Yeah, and most of them are over forty. What does that say? We. And yet they're dying to work for us. A day doesn't go by. I don't get letters saying, "I'll do anything. What can I do? I'm a surgeon. I'm a nurse. What can I do?"
+Yeah, and most of them are over forty. What does that say? We. And yet they're dying to work for us. A day doesn't go by I don't get letters saying, "I'll do anything. What can I do? I'm a surgeon. I'm a nurse. What can I do?"
 
 [01:16:41] Art Bell:  
 Because at least I guess even today, a healthy percentage of people who go into healthcare as nurses or doctors really want to perform their art, and they don't want to be in the stock market in the first year or two, and all the rest of that. The fast track that doctors have. You're saying enough of a percentage of them.
 
 [01:17:04] Patch Adams:  
-And whoever has a heart sees the intoxication of giving. That's the real secret. Why am I so high on it, Art? I'm high on it because giving the unencumbered act of loving another person and caring for them is is as great as life gets, and that being in a setting where you can do that and that's your job, you're going to stay and bust your butt for nothing because it feels so good to do it.
+And whoever has a heart sees the intoxication of giving. That's the real secret. Why am I so high on it, Art? I'm high on it because giving, the unencumbered act of loving another person and caring for them, is- is as great as life gets, and that being in a setting where you can do that and that's your job, you're going to stay and bust your butt for nothing because it feels so good to do it.
 
 [01:17:43] Art Bell:  
 How many people?
