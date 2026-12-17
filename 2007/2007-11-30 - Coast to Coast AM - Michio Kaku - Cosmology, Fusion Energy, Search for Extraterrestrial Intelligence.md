@@ -1541,4 +1541,4 @@ Take care.
 Anytime.
 
 [02:36:00] Art Bell:  
-Good night, Professor. Good night. That's it, folks. Professor Michio Kaku from the High Desert. I'm Art Bell. Good night.
+Good night, Professor. Good night. That's it, folks. Professor Michio Kaku. From the High Desert, I'm Art Bell. Good night.
