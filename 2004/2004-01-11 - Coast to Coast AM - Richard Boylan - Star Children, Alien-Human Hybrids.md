@@ -9,13 +9,13 @@ From the high desert in the great American Southwest, I bid you good evening, go
 
 So, what's going on in the world? We're going to do open lines here in a moment. Under a under fire, rather in a campaign debate, Howard Dean conceded grudgingly Sunday night that he never named a black or Latino to his cabinet during the nearly 12 years he had as governor of Vermont. I guess he was served up that zinger by Al Sharpton. Impatience with Iraq's occupying forces-they are impatient over there-boiled over Sunday as unemployed Iraqis pelted British troops with thank yous and love. No, actually, stones and a top Shiite Muslim cleric demanded the country's next parliament be elected, a position at odds with American plans.
 
-Now, I didn't get an opportunity to see 60 Minutes, but I am assured by Fast Blast that there was a "It's bigger than Watergate" type story, right? Ex Secretary of the Treasury Paul O'Neill came out with a book, "The Price of Loyalty," right? How the administration was planning war before with Iraq before 9/11. Well, I, you know, I wouldn't be shocked by that, really. I think I halfway believe it myself. I think there were probably plans to finish off what Dad started, and they went on to say they divided up all the oil booty to be had beforehand. I don't know about that, but yes, I think it's possible that we very well knew what we were going to do. Whatever. I mean, America does not traditionally do that, but then, what if there had not been 9/11? We would not have had. Would we have then? Wouldn't there have been a much bigger hue and cry when we invaded Iraq had there not been 9/11? Much, much bigger. Without immediate provocation. Their words of weapons of mass destruction pending over our industrial heads, aside. There really wasn't very much justification to do what we did, but you know that's history. And as I've said before, now we are there, and we have to figure out how to finish it off. You know, kind of like Brett Favre there in the last couple of minutes. You got to manage to close the deal, right? And that's what we've got to do with Iraq now, without getting too many more Americans and other allies killed. We've got to figure a way to close the deal. More in a moment. Incidentally, a lot of people already think I am the mad scientist. I'm the mad ham radio operator. I'm going to double the size of my already very large antenna. It's presently a thousand foot loop. Let's call a thousand foot loop with two actual loops, and then mesh underneath on the ground, soaring into the air. Well, I acquired another piece of property that was critical to the continuation of my madness, and so that connects, you see, to yet another piece of property that I happen to have. And so the loop will then soon grow and extend to five acres of madness. It's going to be really big. Ah, you know, people just shake their heads at me.
+Now, I didn't get an opportunity to see 60 Minutes, but I am assured by Fast Blast that there was a "It's bigger than Watergate" type story, right? Ex Secretary of the Treasury Paul O'Neill came out with a book, "The Price of Loyalty," right? How the administration was planning war before with Iraq before 9/11. Well, I, you know, I wouldn't be shocked by that, really. I think I halfway believe it myself. I think there were probably plans to finish off what Dad started, and they went on to say they divided up all the oil booty to be had beforehand. I don't know about that, but yes, I think it's possible that we very well knew what we were going to do. Whatever. I mean, America does not traditionally do that, but then, what if there had not been 9/11? We would not have had. Would we have then? Wouldn't there have been a much bigger hue and cry when we invaded Iraq had there not been 9/11? Much, much bigger. Without immediate provocation. Their words of weapons of mass destruction pending over our industrial heads, aside. There really wasn't very much justification to do what we did, but you know that's history. And as I've said before, now we are there, and we have to figure out how to finish it off. You know, kind of like Brett Favre there in the last couple of minutes. You got to manage to close the deal, right? And that's what we've got to do with Iraq now, without getting too many more Americans and other allies killed. We've got to figure a way to close the deal. More in a moment. Incidentally, a lot of people already think I am the mad scientist. I'm the mad ham radio operator. I'm going to double the size of my already very large antenna. It's presently a 1,000-foot loop, what's called a 1,000-foot loop with two actual loops, and then mesh underneath on the ground, soaring into the air. Well, I acquired another piece of property that was critical to the continuation of my madness, and so that connects, you see, to yet another piece of property that I happen to have. And so the loop will then soon grow and extend to five acres of madness. It's going to be really big. Ah, you know, people just shake their heads at me.
 
-Mars, I'm just shaking my head about Mars rocks. But it is, of course, a very, very interesting mission. And the soil that the rover hit as it bounced down is apparently really interesting and weird stuff. The rover is coming off its little stand to examine that a whole lot more. One of the things they have found on Mars so far would appear to be the evidence of water on the red planet. And of course, that would lead one to the I don't know if it's an inevitable conclusion, but certainly probability that you know, you've got water and air, you've got life, probably, but something happened to the life on Mars. Something jolting, something catastrophic, something biblical. Ooh, did I say that? And then, as I mentioned to the audience last night, I wish to mention to you again. We get this story from the journal Nature. You know, the well-respected journal Nature. Climate change, extinction, a threat to 25% of animals. What the scientists are saying, and they are the scientists that are saying this, are that in our lifetimes, well, maybe not mine, but most many of you, the planet will lose fully one quarter of all of the plant and animal species that are here right now. You give that a little bit of thought. One twenty-five percent of everything gone because of climate change. That's latest in Nature. You're definitely going to, you're really going to want to take a hard look at that. Think really hard about it.
+Mars, I'm just shaking my head about Mars rocks. But it is, of course, a very, very interesting mission. And the soil that the rover hit as it bounced down is apparently really interesting and weird stuff. The rover is coming off its little stand to examine that a whole lot more. One of the things they have found on Mars so far would appear to be the evidence of water on the red planet. And of course, that would lead one to the I don't know if it's an inevitable conclusion, but certainly probability that you know, you've got water and air, you've got life, probably, but something happened to the life on Mars. Something jolting, something catastrophic, something biblical. Ooh, did I say that? And then, as I mentioned to the audience last night, I wish to mention to you again. We get this story from the journal Nature. You know, the well-respected journal Nature. Climate change, extinction, a threat to 25% of animals. What the scientists are saying, and they are the scientists that are saying this, are that in our lifetimes, well, maybe not mine, but most many of you, the planet will lose fully one quarter of all of the plant and animal species that are here right now. You give that a little bit of thought. 25% of everything gone because of climate change. That's the latest in Nature. You're definitely going to, you're really going to want to take a hard look at that. Think really hard about it.
 
 Well, this is an interesting case. Apparently, at a Burger King drive-in, some teenage pranksters learned how to hack into the wireless frequency. You know, they have the little gal comes on and asks you what you would like, right? Whatever. Well, the teenagers are hacking into it. Policeman Gerry Scherlinck said the pranksters told one customer who just placed an order, "You need, you don't need a couple of Whoppers. You're too fat. Pull, pull ahead." The offenders are reportedly tapping into the wireless frequency at the restaurant in Troy, Michigan. Police believe the culprits are watching and broadcasting from close range, probably so they can see the reaction of the astounded customer. Right? You think? What about me? That's the sort of thing that perhaps when I was much younger, well, I may have considered.
 
-Hey, the father of the euro-that's the it's the money in Europe, right? The euro now thinks that there should be a new global currency. So that's right. The U.S. dollar would be kaput, and we'd probably have to use some of that funny colored European money. Not good. But he'd like to do it. Robert Mundell, a Nobel Prize-winning economist, often credited with paving the way to the European single currency, has now called for a global currency. And I wonder how you all feel about that-having to give up your dollars for some shiny little colored hunk of paper. There would be a world currency, spendable. Oh, it would make trade so easy, wouldn't it? Everybody had the same money. Imagine. Probably going to go that way. The new world is coming, whether we like it or not, and the answer is mostly not. It is occurring now, fortunately and hopefully. With regard to the way I feel about it, not in my lifetime, but I see an irreversible trend. Don't you? One world this, one world that. The world shrinks with more communication. Satellites ring the planet. Everybody talks to everybody in the immediate. Billions of dollars trade in the air overnight in the ether as the satellites buzz around us. So, it is morphing into a one-world kind of place, and eventually, I suppose all borders will disappear, and you can see it coming. Definitely, don't like it because I'm as red-blooded American as anybody else, and the idea of erasing the border isn't all that we are, especially in the world, doesn't appeal to me one bit.
+Hey, the father of the euro-that's the it's the money in Europe, right? The euro now thinks that there should be a new global currency. So that's right. The U.S. dollar would be kaput, and we'd probably have to use some of that funny colored European money. Not good. But he'd like to do it. Robert Mundell, a Nobel Prize-winning economist, often credited with paving the way to the European single currency, has now called for a global currency. And I wonder how you all feel about that-having to give up your dollars for some shiny little colored hunk of paper. There would be a world currency, spendable. Oh, it would make trade so easy, wouldn't it? Everybody had the same money. Imagine. Probably going to go that way. The new world is coming, whether we like it or not, and the answer is mostly not. It is occurring now, fortunately and hopefully. With regard to the way I feel about it, not in my lifetime, but I see an irreversible trend. Don't you? One world this, one world that. The world shrinks with more communication. Satellites ring the planet. Everybody talks to everybody in the immediate. Billions of dollars trade in the air overnight in the ether as the satellites buzz around us. So, it is morphing into a one-world kind of place, and eventually, I suppose all borders will disappear, and you can see it coming. Definitely, don't like it because I'm as red-blooded American as anybody else, and the idea of erasing the borders and all that we are, especially in the world, doesn't appeal to me one bit.
 
 A New Mexico funeral home owner received the surprise of his career. I'll bet he did when a man pronounced dead at a hospital and then taken to life here at the funeral home suddenly decided to come back to life just before he was going to be embalmed. In other words, we had reached a point where you were there in the funeral home and they were going to embalm you. This is passing a lot of hurdles. Of he's dead, and a fellow named well Russell Muffley of owner of Muffley Funeral Home in Clovis, New Mexico, said he noticed Felipe Padilla breathing when the man was pronounced dead. After he was pronounced dead at a hospital, as he was being transferred to his facility on Wednesday, he was rushed back to the same hospital immediately. Of course, in fact, you think they'd be rushing back the fellow at the funeral home, right? As well as this fellow, but he didn't recover. He was declared dead a second time, and I guess they waited probably the maximum amount of time before embalming him, and then went on with business, but yeah, that would give you the shock of your life, wouldn't it?
 
@@ -28,7 +28,7 @@ Is that me?
 That's you. All right.
 
 [00:13:26] Caller 1:  
-About fifty years ago, I invented a high pneumatic drive.
+About 50 years ago, I invented a high pneumatic drive.
 
 [00:13:31] Art Bell:  
 A what?
@@ -46,13 +46,13 @@ Yes, and it's a machine that runs on its own energy.
 Oh.
 
 [00:13:42] Caller 1:  
-And it uses one between one to five percent of its power to run it. And I never did nothing with it because oil was so cheap.
+And it uses one between 1 to 5% of its power to run it. And I never did nothing with it because oil was so cheap.
 
 [00:13:50] Art Bell:  
-Meaning, sir, hold it. Meaning that you get it started with one to five percent, or you have to continuously use one to five percent.
+Meaning, sir, hold it. Meaning that you get it started with 1 to 5%, or you have to continuously use 1 to 5%.
 
 [00:13:57] Caller 1:  
-I have to continually use one to five percent of its energy.
+I have to continually use 1 to 5% of its energy.
 
 [00:14:00] Art Bell:  
 Alrighty, to keep it in perpetual motion.
@@ -64,7 +64,13 @@ Now you made a challenge.
 Oh yes.
 
 [00:14:08] Caller 1:  
-And now, if I make this thing up, what kind of security do you have? Me? It won't be stolen.
+And now, if I make this thing up, what kind of security do you have?
+
+[00:14:16] Art Bell:  
+Me?
+
+[00:14:16] Caller 1:  
+It won't be stolen.
 
 [00:14:16] Art Bell:  
 Oh, that it wouldn't be stolen. Well, let's see. I've said I would like to have somebody send me so much as even a free energy toy, and you're offering a free energy drill, pneumatic thing.
@@ -172,7 +178,7 @@ Well, I have I came up with this idea, and there was one other thing I want to d
 Do exactly that.
 
 [00:17:10] Caller 2 (Chris):  
-Do exactly that. Change the background
+Do exactly that. Change the background.
 
 [00:17:13] Art Bell:  
 Or maybe or sure or maybe you know Sedona would be good because Sedona, for example, is pretty much red. Okay. There's an area just to the west side of Las Vegas called Red Rock that would be good, or the Death Valley floor would be ideal. And my contention is that if you took a picture of selected areas in those places, and then you were to turn it over to someone, here's the latest strip from Mars. You know, they'd find something.
@@ -238,7 +244,7 @@ Well, if we find them, people will realize, hey, this is something real. You kno
 Already, something awful would happen. They'd get him cornered in a cave, and we'd have a bunch of troops there, and he'd light off the only nuclear weapon he'd laid his hands on so far. Something-it's just tampering with things that we don't know about.
 
 [00:19:21] Caller 2 (Chris):  
-Oh, and one other quick thing. Yeah. What is this free energy device challenge you have? Does I have a device I built? I don't know if you'd call it free energy.
+Oh, and one other quick thing. Yeah. What is this free energy device challenge you have? Because I have a device I built. I don't know if you'd call it free energy.
 
 [00:19:29] Art Bell:  
 Well, all I've ever said, it's not really a challenge. I've just said, look, for God's sake, if there's really such a thing out there as a free energy device, bring me one. You know, a toy. I don't care anything that demonstrates over unity. I jump all over it. Nobody's ever sent one.
@@ -250,10 +256,10 @@ Well, this thing uses a special gas I developed called a build, and then you put
 You better get to me before the oil companies get to you. Gotta go. We're at a break point here, more ways than one. I'm Art Bell.
 
 [00:21:30] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:22:12] Art Bell:  
-Well, how y'all doing? It's the weekend, albeit the end of the weekend, but still the weekend. Not well, I suppose. In some time zones, it's very tipped into Monday, hasn't it? I'll tell you a little interesting story that occurred. Actually, the day before it was Friday. It would have been Friday. It was a very interesting day. My network calls up on Friday, and we always check out my uplink. You know, the thing that sends my signal from here to there to the satellite and then onward across our great nation. So I cranked it up as usual, and lo and behold, it wasn't working. Something was wrong. You could type, and you could hear a little tink, tink, tink as you typed. You know, it makes a little sound, but nothing I typed brought any response. It was a blank screen with only a blinking cursor. Well, you know, the keyboard plugged into the bottom of the monitor, and then from the monitor, and so I didn't think anything about it, and I thought, well, we're dead. This time, we're really dead. This is a true story, and I had worked on it, you know, hassled with it, and worked on it all day long, trying to get something, some any little thing from it, and I couldn't. And I finally wrote it off, and I said, oh well, you know, we'll do the program on ISDN, which is a different carried way to carry the program, you know, sort of a backup thing. Any, anyway, I went to bed. It was about five thirty in the morning, and I was almost asleep, right on the very edge of sleep, and I was thinking about this, and I thought, you know, wait a minute, the keyboard plugs into the bottom of the monitor, which is unusual. What do you think? How does the rest of it go? Well. The rest of it goes out of the back of the monitor. Comes a cable which goes to a modem, where there's a switch, and then back down to the DTV 100, which is a digital thingy at the bottom transmitter converter. And I thought, you know what? I'll and I was just about to sleep. I mean, right on the very edge of sleep. And somehow in my head, I saw that connector as being off.
+Well, how y'all doing? It's the weekend, albeit the end of the weekend, but still the weekend. Not well, I suppose. In some time zones, it's very tipped into Monday, hasn't it? I'll tell you a little interesting story that occurred. Actually, the day before it was Friday. It would have been Friday. It was a very interesting day. My network calls up on Friday, and we always check out my uplink. You know, the thing that sends my signal from here to there to the satellite and then onward across our great nation. So I cranked it up as usual, and lo and behold, it wasn't working. Something was wrong. You could type, and you could hear a little tink, tink, tink as you typed. You know, it makes a little sound, but nothing I typed brought any response. It was a blank screen with only a blinking cursor. Well, you know, the keyboard plugged into the bottom of the monitor, and then from the monitor, and so I didn't think anything about it, and I thought, well, we're dead. This time, we're really dead. This is a true story, and I had worked on it, you know, hassled with it, and worked on it all day long, trying to get something, some any little thing from it, and I couldn't. And I finally wrote it off, and I said, oh well, you know, we'll do the program on ISDN, which is a different carried way to carry the program, you know, sort of a backup thing. Any, anyway, I went to bed. It was about 5:30 in the morning, and I was almost asleep, right on the very edge of sleep, and I was thinking about this, and I thought, you know, wait a minute, the keyboard plugs into the bottom of the monitor, which is unusual. What do you think? How does the rest of it go? Well. The rest of it goes out of the back of the monitor. Comes a cable which goes to a modem, where there's a switch, and then back down to the DTV 100, which is a digital thingy at the bottom transmitter converter. And I thought, you know what? I'll and I was just about to sleep. I mean, right on the very edge of sleep. And somehow in my head, I saw that connector as being off.
 
 Buck naked, I ran across the house, pulled the uplink rack out of the closet where we keep it, and looked down. And I'll be damned. There was that cable pulled out. I reached down, put it in firmly once again, and success. And it's the reason I told that story is because there's one of those things that the mind works on all day long. It was bugging the you know what out of me, and I worked on it all day long. And then just that instant before full sleep, it hit me like a rock. I could see it. I ran across the house naked, pulled it out. What a sight, huh? And there was that connector not connected. Plugged it in, and all was well. And we plunge back into the unknown. First time caller line, you are on the air. Hello.
 
@@ -270,7 +276,7 @@ Hi, is that me?
 That would be you.
 
 [00:26:05] Caller 4:  
-Hi, Art. I've enjoyed listening to your show for since about ' 95 or so.
+Hi, Art. I've enjoyed listening to your show for since about '95 or so.
 
 [00:26:10] Art Bell:  
 Quite a while.
@@ -402,7 +408,7 @@ Yeah. Okay. Years ago.
 What do you think about that whole concept? Do you think there are half and halves here, or?
 
 [00:30:04] Caller 6:  
-Well, I don't know, but I ran into this first back in the ' 80s, and I once went to a UFO abductees conference in Boston because I was curious, and John Mack, whom I had heard lectured, you know, during the nuclear freeze era when he was, you know, working towards that goal.
+Well, I don't know, but I ran into this first back in the '80s, and I once went to a UFO abductees conference in Boston because I was curious, and John Mack, whom I had heard lectured, you know, during the nuclear freeze era when he was, you know, working towards that goal.
 
 [00:30:26] Art Bell:  
 Yes.
@@ -411,7 +417,7 @@ Yes.
 Was going to be there, and I found him very interesting, and of course he was so good looking. Anyway, so I went to this conference.
 
 [00:30:37] Art Bell:  
-Tell me something. Does that affect the believability of the speaker? If they're really
+Tell me something. Does that affect the believability of the speaker? If there really is a speaker.
 
 [00:30:42] Caller 6:  
 No, I don't think so. That was just a plus.
@@ -444,7 +450,7 @@ Well, there was some women who had arranged the conference who really irritated 
 Cope
 
 [00:31:50] Caller 6:  
-Ordinary life like school
+Ordinary life like school.
 
 [00:31:53] Art Bell:  
 Cope, cope. If I as a child, I would have given nearly anything to be able to have read my teacher's mind. All I did was annoy most of my teachers. I really did. I was, as you might imagine, I was a smart aleck in school, you know, I'm I was a joker in school. Not always, but well, yeah, more than not. Actually, I was a wiseacre. So it would have been really cool if you could have read a teacher. You can imagine if you could read the teacher's mind. First time caller line, you're on the air. Hello. Holy mackerel! What is that? That's some weird sound. Listen to that. There may be a person there.
@@ -606,7 +612,13 @@ That would be really cool if you'll listen to what Mars sounds like.
 No good on the moon because there's no atmosphere. But yeah, on Mars, I mean, why not? This, what would the sound of Mars be? Probably just.
 
 [00:37:47] Caller 10 (Chris):  
-You know, Steve Squyres might be kicking himself right now, thinking, "Oh, I should have thought of that. What did we think about that?" That's right. Hey, I was calling. I was just wondering why do people have such a hard time believing that we went to the moon?
+You know, Steve Squyres might be kicking himself right now, thinking, "Oh, I should have thought of that. Why didn't we think about it?"
+
+[00:37:57] Art Bell:  
+That's right.
+
+[00:37:58] Caller 10 (Chris):  
+Hey, I was calling. I was just wondering why do people have such a hard time believing that we went to the moon?
 
 [00:38:03] Art Bell:  
 I do wonder about that, and I think the answer may be that even today, in this new century, we actually still have a hard time believing that we could do such a thing. I mean, even today, we a lot of people just they look at the moon, they just don't believe we did it. I don't know, but we did. I'm sure we did.
@@ -686,13 +698,13 @@ And it's really a pleasure to have you back on the air. I consider you the forem
 Oh, thank you. All right. Well, you know, doctor, for most people, the concept of visitation of any form is rough. The concept of interaction between humans and aliens is very difficult for them to believe. And then the idea of hybrids-I mean, of mixing and matching-and then having these mixes and matches walking among us-that's really a rough one. And I'd like to know how you came to the conclusion firmly in your mind, and you must have a deductive scientific mind that it is so.
 
 [00:46:34] Richard Boylan:  
-Well, I didn't get there quickly or easily. I started the research into people who've had encounters with the star visitors back in ' 89, and that was as a result of certain people that year starting to come to me with their accounts of their contacts by the star visitors. And I knew these were sound people, upstanding citizens in the community, and not lunatics. And I got involved. It drew me in the curiosity about this phenomenon and learning more about it.
+Well, I didn't get there quickly or easily. I started the research into people who've had encounters with the star visitors back in '89, and that was as a result of certain people that year starting to come to me with their accounts of their contacts by the star visitors. And I knew these were sound people, upstanding citizens in the community, and not lunatics. And I got involved. It drew me in the curiosity about this phenomenon and learning more about it.
 
 [00:47:16] Art Bell:  
 There's a lot of separating of the wheat and the chaff there, though, isn't there? I mean, there are, frankly, people who either want to believe or are delusional, or you know, whatever. I mean, there's got to be that category.
 
 [00:47:29] Richard Boylan:  
-Oh yeah, I would say I've worked with over 400 experiencers of such contacts now, and I would say about five percent are of the people who step forward and say they have these contacts are seriously mentally ill.
+Oh yeah, I would say I've worked with over 400 experiencers of such contacts now, and I would say about 5% of the people who step forward and say they have these contacts are seriously mentally ill.
 
 [00:47:44] Art Bell:  
 That's very low.
@@ -782,7 +794,7 @@ Well, yeah, yeah. I use the label Star Seeds for the adults, Star Kids for the j
 Uh huh.
 
 [00:55:27] Richard Boylan:  
-And Star Seed Adults are basically either star kids who've grown up, or in some cases, an adult is has an encounter with the visitors, and they do a little tweaking of the person's physiology and genetics, maybe, and they're transformed by that way. Now, how many of the population are that? I couldn't say definitively. In my estimate, looking at the numbers of people I've dealt with, the number of people who've had encounter experiences and have been physically changed by those, and we can talk in a minute about some of those physical changes. Well, you know the Roper poll estimated one or two percent of the population. Let's be very conservative and say one quarter of one percent of the population have had an encounter with a star visitor or more during their lifetime.
+And Star Seed Adults are basically either star kids who've grown up, or in some cases, an adult is has an encounter with the visitors, and they do a little tweaking of the person's physiology and genetics, maybe, and they're transformed by that way. Now, how many of the population are that? I couldn't say definitively. In my estimate, looking at the numbers of people I've dealt with, the number of people who've had encounter experiences and have been physically changed by those, and we can talk in a minute about some of those physical changes. Well, you know the Roper poll estimated 1 or 2% of the population. Let's be very conservative and say one quarter of 1% of the population have had an encounter with a star visitor or more during their lifetime.
 
 [00:56:38] Art Bell:  
 Yes.
@@ -836,10 +848,10 @@ You know, and this track cannot go forward. I would say, if we may borrow a phra
 No, like a galactic Peace Corps. We're at the bottom of the hour, doctor. Hold on. You know, if it's really going on, then I certainly hope that's true. But you know, I read David Jacobs and I talk to people like David and I worry. This song really fits. Listen very carefully to the words.
 
 [01:02:14] Ross Mitchell:  
-Area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:03:12] Art Bell:  
-That would be me. With me this evening, Doctor Richard Boylan, and we're talking about star children, and we're talking about why they're here. We're going to talk about what the motive is of those who are putting them here might be, and that motive, as the doctor suggested, might be right in front of our eyes. If you objectively look around you, and you look at the North Pole and the South Pole melting, the North Pole is virtually two third melted. The South Pole is calving. I mean, it's just incredible what's going on. It's actually frightening. And then you get things like this from the journal Nature, the story that just broke over the weekend about climate change extinction. Talking about within fifty years, 25% of all animals and plants being gone from the planet. Then yes, we're not objectively we're not in good shape right now, Doctor. That's true. And you think that their intention is a benign one, that they're trying to help us with this.
+That would be me. With me this evening, Doctor Richard Boylan, and we're talking about star children, and we're talking about why they're here. We're going to talk about what the motive is of those who are putting them here might be, and that motive, as the doctor suggested, might be right in front of our eyes. If you objectively look around you, and you look at the North Pole and the South Pole melting, the North Pole is virtually two-thirds melted. The South Pole is calving. I mean, it's just incredible what's going on. It's actually frightening. And then you get things like this from the journal Nature, the story that just broke over the weekend about climate change extinction. Talking about within 50 years, 25% of all animals and plants being gone from the planet. Then yes, we're not objectively we're not in good shape right now, Doctor. That's true. And you think that their intention is a benign one, that they're trying to help us with this.
 
 [01:04:31] Richard Boylan:  
 Yeah, and let me as long as we're blowing people's minds, let's finish the job here. I want to put this a little historical perspective because the typical take on the star visitor phenomenon is that you know one of their ships wandered around, crashed in '47, and they've been coming back ever since. This is a very telescope kind of vision of what contact between the nations out there and Earth has been like over time. The indigenous peoples all over the Earth hold in their oral traditions origin from the stars and the star people, and the star people say that same thing to people that they meet with currently. You know, in the last 50 years, the indications are also from anthropology that there is discontinuity in the evolution picture of primates to man. The missing link problem, if you will.
@@ -896,7 +908,7 @@ There are billions and billions of stars out there with planets revolving around
 Since you mentioned Mars, you know it's quite something right now with the lander there and everything. Do you think there once was some sort of civilization on Mars in a day when it had a thick atmosphere and lots of water flowing on the surface and all the rest of it? Would that be your
 
 [01:13:59] Richard Boylan:  
-Well, Dr. Wolf says that that that is the case, and it certainly looks like you know what Richard Hoagland has said. The Cydonia complex is clearly not art, not natural land features. It's artificial.
+Well, Dr. Wolf says that that is the case, and it certainly looks like you know what Richard Hoagland has said. The Cydonia complex is clearly not art, not natural land features. It's artificial.
 
 [01:14:14] Art Bell:  
 Indeed, it would.
@@ -965,16 +977,16 @@ Well, when you look at the timeline, that moment is going to be real quick. Doct
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on now.
 
 [01:22:44] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:23:25] Art Bell:  
 It is, you know, I can get computer messages as you well know while we go along in the night. And Bob in Havelock, North Carolina. Hey, Bob, he says, "All communism, all the time. You environmental freakoids make me sick." And that's probably not the fast blast of a star child, I would guess. You know, I don't know, Bob. You really ought to think about it a little bit. Communism. Just notice what's going on around you. To notice that 25% of all the plants and animals and people, at least animals and plants could be gone in your lifetime, Bob. That's worth noticing. To notice is the North Pole is melting. Well, you know that's worth noticing. These things, Bob, like our rapid climate change, they're all worth noticing, Bob. I don't know that it's communism to notice them. I suppose you it is. Yeah, Bob, definitely not a star child. Once again, Doctor Boylan, Doctor, there's a lot of Bobs out there, and you know when we look at what's going on objectively in the world right now, and we look at the timeline and the timeline of the apparent star children, star seed situation. It doesn't look like the timeline is fitting. It doesn't look like there's going to be movement fast enough to prevent our own extinction. It really doesn't look that way now.
 
 [01:25:02] Richard Boylan:  
-Yeah, they're
+Yeah.
 
 [01:25:04] Art Bell:  
-Going to have to speed it up.
+They're going to have to speed it up.
 
 [01:25:06] Richard Boylan:  
 Well, right. And you've got some background in the speeding up dynamics in your book, which I found most interesting. Personally, and my Native American shaman friends concur that 2012 is not only an interesting date on the Mayan calendar, but pretty much the window by which we need to make changes. That's only nine years out. Looking at it just from the perspective of the way we normally time we take to make changes in our society across the board, it doesn't look like even with the avalanche of star kids coming in now, that things are going to change fast enough. But the wild card in the deck that is rising to the top rapidly is made up of two things: the Earth changes and the star visitor's presence coming out in the open. Now, by Earth changes, I'm sure your listeners are all well aware what that means. But if there's some new people tuning in, let me just summarize it by saying: this is sort of shorthand for a series of very major global tumults that will shake up society as we know it. Already starting to happen, but will get more intense apparently over the next three years, is the timeline I've been told. We're talking about everything from major earthquakes to tidal waves to volcanoes going off, illnesses getting out there, but also social and political upheavals, wars, famines, pestilence. You and your associate writer did that book on the superstorm.
@@ -986,7 +998,7 @@ Yes, sir. That is about to be a movie, by the way, called "The Day After Tomorro
 Yeah, I saw the trailers for that. That's quite outstanding. It's going to come out next May, and that I think is based on some NASA or National Oceanic Atmospheric Scientists' data models using chaos theory and high grade computer analysis that the effects in the Earth are such now that it would take a relatively modest amount of destabilization to cascade some events. Well, it's your book; you can tell it better than I can. But why don't you quickly summarize that, just as one example of how things might dramatically change almost overnight?
 
 [01:28:10] Art Bell:  
-Oh, there are any number of ways that that can occur. I mean, the Atlantic current has been destabilizing, and of course there could be a sudden change in its temperature, whether resulting freezing, for example, of Europe, and perhaps even a global superstorm. I mean, our weather is obviously undergoing a radical, rapid climate change. Period. And yeah, there's a lot. And socially, I could jump into every one of those fields and did in The Quickening, and point toward the global superstorm. I mean, it was a logical jump to write about, and it certainly does. It both of those books are absolutely representative of where I feel we're going right now. And so that that that really was my question. It was about the timeline. I just don't see anything challenging this direction for the world right now sufficiently to change its direction at all. And there's a lot of Bobs out there.
+Oh, there are any number of ways that that can occur. I mean, the Atlantic current has been destabilizing, and of course there could be a sudden change in its temperature, whether resulting freezing, for example, of Europe, and perhaps even a global superstorm. I mean, our weather is obviously undergoing a radical, rapid climate change. Period. And yeah, there's a lot. And socially, I could jump into every one of those fields and did in The Quickening, and point toward the global superstorm. I mean, it was a logical jump to write about, and it certainly does. It both of those books are absolutely representative of where I feel we're going right now. And so that really was my question. It was about the timeline. I just don't see anything challenging this direction for the world right now sufficiently to change its direction at all. And there's a lot of Bobs out there.
 
 [01:29:18] Richard Boylan:  
 Yeah, well, let me say a word about where I think the Star Seed, Star Kid thing fits in with the Earth changes and the timeline.
@@ -995,7 +1007,7 @@ Yeah, well, let me say a word about where I think the Star Seed, Star Kid thing 
 Okay.
 
 [01:29:26] Richard Boylan:  
-If we were just going linear, meaning using the past to predict the future, I would commit a formal act of despair, as I'm sure you would, and say we ain't going to get there in time. But as I say, the wild cards are all of these changes, both in the physical environment and in the social and political environment, that are going to destabilize the Earth, both physically and people-wise, in ways that are going to break down institutions. People aren't going to, in some cases, be able to get information the way they used to. Satellites aren't going to work. Power lines are going to be down. Now some government power centers are not going to be operational, and people are going to be more on their own. In such an environment, everything is up for change and having to be jury rigged. And what I know, we were taught in grad school about crisis is that it's a wonderful opportunity for change, since people have to make the changes anyway. They're ready to look at fresh, new ideas, and that is where I think the star kids and star seeds, especially the adults, are going to step into the breach and have some powerful new ways of dealing with the situation that people are going to be ready to listen to. The other wild card is the star visitor presence coming out in the open. We've had a kind of cascade of UFO visibility over the last few years. I can remember back 20 years ago when nobody could get a picture of a UFO. Their camera would freeze up or their video camera wouldn't work. Then after the UFO left, it would work just fine. But now people are getting miles of videotape footage of craft all over the world. Certainly, the experiences are so numerous now. There have to be in the tens of millions globally, and a number of them are bold enough to come forward and tell their experiences in public settings.
+If we were just going linear, meaning using the past to predict the future, I would commit a formal act of despair, as I'm sure you would, and say we ain't going to get there in time. But as I say, the wild cards are all of these changes, both in the physical environment and in the social and political environment, that are going to destabilize the Earth, both physically and people-wise, in ways that are going to break down institutions. People aren't going to, in some cases, be able to get information the way they used to. Satellites aren't going to work. Power lines are going to be down. Now some government power centers are not going to be operational, and people are going to be more on their own. In such an environment, everything is up for change and having to be jury rigged. And what I know, we were taught in grad school about crisis is that it's a wonderful opportunity for change, since people have to make the changes anyway. They're ready to look at fresh, new ideas, and that is where I think the star kids and star seeds, especially the adults, are going to step into the breach and have some powerful new ways of dealing with the situation that people are going to be ready to listen to. The other wild card is the star visitor presence coming out in the open. We've had a kind of cascade of UFO visibility over the last few years. I can remember back 20 years ago when nobody could get a picture of a UFO. Their camera would freeze up or their video camera wouldn't work. Then after the UFO left, it would work just fine. But now people are getting miles of videotape footage of craft all over the world. Certainly, the experiencers are so numerous now. There have to be in the tens of millions globally, and a number of them are bold enough to come forward and tell their experiences in public settings.
 
 [01:31:46] Art Bell:  
 Doctor, by percentage, how many star children or seeds know fully who they are?
@@ -1109,7 +1121,7 @@ Yes, yes. And the reason I say that is because after I finished going there and 
 I too have seen it. All right, Doctor, hold tight. We'll be right back. We're at the bottom of the hour. That's pretty good stuff. Anytime you can get professional eyewitness testimony like that, well.
 
 [01:43:22] Ross Mitchell:  
-Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:44:03] Art Bell:  
 It is and a very deeply credentialed Dr. Richard Boylan. He'll be back in a moment. He believes we have Star Children basically here to pull it out just in time, right around the end of the Mayan calendar would be good, I guess. Anyway, stay right where you are. We've got a lot more territory to cover. The phone lines here are ringing with an obvious urgency. So I know there are a lot of people who want to speak to Doctor Boylan, and surely we will get to that. But boy, we've got a lot of material we really do to cover. Doctor Boylan, an eyewitness at Area 51, Doctor, I've interviewed Doctor Greer many times, and it's his feeling that we've actually shot that our military has shot at UFOs, and I know you've written the government is violating the treaty against weapons in space. What are we doing?
@@ -1265,7 +1277,7 @@ Well, as a whole book out, Project Epiphany is the latest, but I have updated La
 Well, if somebody listening for the first time tonight is fascinated and many are by what you've been saying, and they want to do more reading. Where would you suggest they start?
 
 [02:06:05] Richard Boylan:  
-Well, I think "Labored Journey to the Stars" is the comprehensive briefing book that will get you from zero to sixty five miles an hour in the world of UFO reality.
+Well, I think "Labored Journey to the Stars" is the comprehensive briefing book that will get you from zero to 65 miles an hour in the world of UFO reality.
 
 [02:06:15] Art Bell:  
 Labored Journey to the Stars. That would be available on Amazon and.
@@ -1412,13 +1424,13 @@ But very few compared to the good guys.
 Gotcha.
 
 [02:17:05] Richard Boylan:  
-About the same percentage as my research with 400 experiencers, and listening to Dr. Sprinkle and Dr. Mack have gone. I would estimate it's about the same percentage as in the human race, where we have about one percent sociopaths in the population,
+About the same percentage as my research with 400 experiencers, and listening to Dr. Sprinkle and Dr. Mack have gone. I would estimate it's about the same percentage as in the human race, where we have about 1% sociopaths in the population,
 
 [02:17:25] Art Bell:  
 At least.
 
 [02:17:26] Richard Boylan:  
-And I would say maybe one percent rogue operators out there.
+And I would say maybe 1% rogue operators out there.
 
 [02:17:32] Caller 11 (Angelique):  
 Wouldn't you agree, Doctor, that a cosmic psychopath could be potentially harmful to a lot of people on Earth versus a human psychopath? And I'm not disagreeing with you that there's probably, you know, very good aliens or angels, synonymous that you know have humanity in their hearts for us. But I do believe what Dr. Bell is saying that you know is the possibility of them, of some of them, being harmful or threatening to us, especially not even allowing us to know that we are possibly being engineered with star children. You know, there's plenty of us, including myself, calling me crazy that would probably be willing to be part of the experiment. And I know we don't tell dogs we're taking them to the vet, but at the same time, I think that you know some of us should be allowed to know. And I do have a couple more statements if that's okay.
@@ -1451,7 +1463,7 @@ Some of them, yes. There are a lot of them. I've enumerated 54 characteristics, 
 I read even a little lower than you do.
 
 [02:20:53] Richard Boylan:  
-Well, my friend, that tells me something about you. And by the way, I dowsed your photo. You know, people know about these dowsing rods. Everybody throws a bioelectric field out, and what I found is the fields have flavor to them. In other words, the field of a bad guy is different than the field of a good guy. And aren't you come out on the good guy side of the equation?
+Well, my friend, that tells me something about you. And by the way, I dowsed your photo. You know, people know about these dowsing rods. Everybody throws a bioelectric field out, and what I found is the fields have flavor to them. In other words, the field of a bad guy is different than the field of a good guy. And Art, you come out on the good guy side of the equation.
 
 [02:21:18] Art Bell:  
 Do I?
@@ -1505,10 +1517,10 @@ Well, the scenario of a lot of volcanoes going off is certainly foretold. Didn't
 Yes.
 
 [02:29:56] Richard Boylan:  
-And maybe a larger swath than that. Could be at least temporary climate change, and so
+And maybe a larger swath than that. Could be at least temporary climate change.
 
 [02:30:05] Art Bell:  
-You are you're talking about changes of the magnitude that we were discussing earlier that would begin to bring about this acceleration of change to catch up.
+So you're talking about changes of the magnitude that we were discussing earlier that would begin to bring about this acceleration of change to catch up.
 
 [02:30:14] Richard Boylan:  
 We would have change on the order that FEMA could not handle it, and the beginning of breakdown of regular, expectable society in that part of the American West would not happen. You would have things like economic collapse, farming and ranching in that area not able to go forward any longer, massive loss of probably some power generating facilities in that area. The ash could bring down airliners and certainly make it difficult to fly in that general area, etc. We're talking about major disruption and likely to go on for years, not just weeks.
@@ -1559,7 +1571,7 @@ That when the big ones happen along the California, Oregon, Washington coastline
 All right. Sounds like I might make it.
 
 [02:32:45] Richard Boylan:  
-Oh, I think you'll make it, but I would keep your surfboard, handy.
+Oh, I think you'll make it, but I would keep your surfboard handy.
 
 [02:32:50] Art Bell:  
 Wildcard line, you're on the air with Dr. Richard Boylan. Hello.
@@ -1586,7 +1598,7 @@ Hello.
 Hi.
 
 [02:35:13] Caller 13:  
-Hi. My question is my when you were talking about the Sumerians and the gold and how you know it's a lot of artistic privilege I would it made me really curious if you've read any of Laurence Gardner's work on the monatomic gold
+Hi. My question is my when you were talking about the Sumerians and the gold and how you know it's a lot of artistic privilege I would it made me really curious if you've read any of Laurence Gardner's work on the monatomic gold.
 
 [02:35:29] Art Bell:  
 On the monatomic?
@@ -1685,7 +1697,7 @@ Out of my own pocket.
 Out of your own pocket.
 
 [02:42:07] Richard Boylan:  
-Yeah, I don't have some hidden philanthropist pouring money at me. This is bootstrapping. My friend, our kids' project and the workshops there, bootstrapping. We self finance from one thing to the next, and try and keep it very low cost so that people have access.
+Yeah, I don't have some hidden philanthropist pouring money at me. This is bootstrapping. My Star Kids Project and the workshops there are bootstrapping. We self-finance from one thing to the next, and try and keep it very low cost so that people have access.
 
 [02:42:29] Art Bell:  
 Gotcha, doctor. We're out of time. It's been a pleasure.
