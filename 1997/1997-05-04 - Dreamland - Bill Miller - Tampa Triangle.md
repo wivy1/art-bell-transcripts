@@ -1122,7 +1122,7 @@ Yeah.
 Wildcard line, you're on the air with Captain Bill Miller. Hi.
 
 [01:14:23] Caller 10 (Brad):  
-Yeah, this is Brad from Saint Edward.
+Yeah, this is Brad from St. Edward.
 
 [01:14:24] Art Bell:  
 Yes, sir.
@@ -1134,7 +1134,7 @@ I guess so.
 Wait a minute. I'm sorry. From where?
 
 [01:14:27] Caller 10 (Brad):  
-From Saint Edward.
+From St. Edward.
 
 [01:14:29] Art Bell:  
 Where is that?
