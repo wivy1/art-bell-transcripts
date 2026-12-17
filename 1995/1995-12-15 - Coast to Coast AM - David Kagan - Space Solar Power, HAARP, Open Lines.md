@@ -1060,13 +1060,13 @@ Phoenix.
 In the great Southwest.
 
 [01:27:36] Art Bell:  
-Yes, all the great Southwest. Oh, I
+Yes, all the great Southwest.
 
 [01:27:38] David Kagan:  
-Love it. Love
+Oh, I love it. Love it.
 
 [01:27:38] Art Bell:  
-It. So do I. And you're right. We've got plenty of sun here.
+So do I. And you're right. We've got plenty of sun here.
 
 [01:27:42] David Kagan:  
 We sure do.
