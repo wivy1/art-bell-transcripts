@@ -1273,7 +1273,7 @@ Yes. Okay. Okay. The reptile brain and mammal brain make up 10, 15 percent of th
 [01:34:20] Art Bell:  
 They are the areas of intense interest for us this night, right? Particularly that outermost portion. All right, Neil, hold on. We'll be right back. We're going to break here at the bottom of the hour. Pretty interesting stuff, huh? Which way do you think your switch is this night? A lot to learn. Stick around from the high desert. I'm Art Bell, and this is the program that sort of doesn't do the same thing every night. Have you noticed? It's called Coast to Coast AM. And if you'll stick around for a while, it'll be quite an adventure. Don't move.
 
-[01:35:04] Ross Mitchell:  
+[01:35:04] Ross Mitchell (recording):  
 Now, here again is Art Bell.
 
 [01:35:06] Art Bell:  
@@ -1855,7 +1855,7 @@ Well, no, my, I'm sorry. Okay. I thought it was excellent myself, but my take on
 [02:11:18] Art Bell:  
 All right, caller, I appreciate that, but I consider Neil's explanation to be far more elegant and consistent with what he's been saying all evening long. I appreciate your call. Listen, we've got a break here at the bottom of the hour. Neil, hang tight. We'll be right back. Neil Slade is my guest. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:11:39] Ross Mitchell:  
+[02:11:39] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
 
 [02:11:45] Art Bell:  
