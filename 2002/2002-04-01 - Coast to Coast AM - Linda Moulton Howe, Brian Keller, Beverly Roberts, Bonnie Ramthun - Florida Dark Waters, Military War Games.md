@@ -2501,7 +2501,7 @@ I know.
 It's a whale of a machine.
 
 [02:40:30] Art Bell:  
-Morning, sir. Thank you very much. Take care. It certainly is. West of the Rockies, you're on the air with Bonnie Ramthun. Hi. No, I didn't press button. Now you're on there. I think. Hello.
+Morning, sir. Thank you very much. Take care. It certainly is. West of the Rockies, you're on the air with Bonnie Ramthun. Hi. No, I didn't press button. Now you're on the air, I think. Hello.
 
 [02:40:42] Caller 9 (Ron):  
 Art?
