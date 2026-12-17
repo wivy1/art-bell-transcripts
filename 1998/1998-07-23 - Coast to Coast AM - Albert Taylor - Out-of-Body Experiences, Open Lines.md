@@ -67,7 +67,7 @@ Well, the interesting thing about it was the report that you know they were extr
 [00:17:44] Art Bell:  
 You know, that's kind of like a human being ending up with one little extra piece of DNA. Yeah, something like that. Oh my God! All right, thank you very much. Would anybody with any information on that story beyond what he just said, please contact me. Could a microprocessor modify itself? Maybe. This is Coast to Coast AM.
 
-[00:19:06] Ross Mitchell:  
+[00:19:06] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:19:44] Art Bell:  
@@ -526,7 +526,7 @@ No, and I don't have time to become familiar with him because we're coming up on
 [00:36:44] Network Announcer:  
 Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 1-800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[00:38:07] Ross Mitchell:  
+[00:38:07] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye from East of the Rockies, dial 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:38:50] Art Bell:  
@@ -700,7 +700,7 @@ Well, I know what time I went to bed, and as soon as I return, it's not like I r
 [00:55:25] Art Bell:  
 That's it. Oh, there! Look, there's no question about my experience. Hold on, Al. We're at the bottom of the hour. Oh, but yes, I absolutely had it. Never before. I wonder if ever again.
 
-[00:55:40] Ross Mitchell:  
+[00:55:40] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. 1-800-618-8255. Now again, here's Art.
 
 [00:56:33] Art Bell:  
@@ -892,8 +892,8 @@ We can talk about the movie and the television show.
 [01:15:05] Art Bell:  
 Oh yeah, do a far more extensive program. So, so here you are, and I, you know, I just really appreciate you coming on the air, and I would like if you're willing, I would like to take about an hour of calls, assuming the thunderstorm lightning storm will allow us to stay on the air here. It's really what I live for. All right, so we will do exactly that. Stay right there, Al. Albert Taylor is my guest, and we're going to do about another hour. In this next hour, I am going to devote to any of you who have questions about this most remarkable, astounding. It's just- you know, I couldn't talk about it this way previously, but now it has happened to me, and I've got to tell you, I've got to tell you, it's as real as anything I experienced in my life. Take my word for it when I tell you I've had flying dreams. I wake up, I know that I have had a flying dream. I know it was a dream. What occurred to me in Paris was no dream. It was absolutely real. And so, soul travel, or whatever it is, is absolutely real. And I'm sure there are many of you who know it as well. An hour of calls coming up next.
 
-[01:16:29] Ross Mitchell:  
-Talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222 from east of the Rockies. 1-800-825-5033 west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255 or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+[01:16:29] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222 from east of the Rockies. 1-800-825-5033 west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255 or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:17:44] Art Bell:  
 Well, good morning, everybody. What a morning it is in more ways than one. My guest is Al Taylor, Doctor Al Taylor. He has a book called Soul Traveler. Rest yourself. You can't get it right now. You'll be able to get it in August as he begins a, yeah, I don't know about a 15-city tour or so. And the reason I have Al on tonight is because it finally happened to me. I had a definite out-of-body experience. There was no warning. There was no humming. There was no paralysis. Is that a word? I wasn't paralyzed. None of that. Just Al and I went very short, very ecstatic, hard to describe, but the most joyful feeling I've ever felt in my whole life at a garden party. And I got hold of Al as soon as I could. So I'm going to take this next hour, and we're going to take calls for Al, and any of you who have any questions about this, I assure you, very real, probably phenomenon is not the right word. It's probably a very natural thing. How could it not be? But it seems like the phenomenon. Certainly, if you've never had it. Sally in Washington State writes the following: "Dear Art, now you know why people cultivate the OBE or out of body experience. That feeling accompanies each and every experience. Yes, the opportunity for exploration and growth is unlimited, but the feeling that's worth pursuing in and of itself." Albert, welcome back.
@@ -1594,7 +1594,7 @@ Thank you, Art. Good night.
 [01:57:00] Art Bell:  
 Good night. That's Albert Taylor. We'll be right back.
 
-[01:57:10] Ross Mitchell:  
+[01:57:10] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:58:18] Art Bell:  
@@ -1702,7 +1702,7 @@ Okay.
 [02:17:24] Art Bell:  
 Right. Have a good one. Break at the bottom of the hour. We'll be right back.
 
-[02:18:12] Ross Mitchell:  
+[02:18:12] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:18:52] Art Bell:  
@@ -2227,7 +2227,7 @@ Yes. And interestingly enough, since they also have few cones in the back of the
 [02:38:11] Art Bell:  
 Listen, you were right. I'm now out of time. I gotta go. All right, you bet. All right, see you later. Thank you. Your message did get across, and you're absolutely correct. I'm Art Bell. This is Coast to Coast AM. Just gonna play some of this. I think. Gotta listen to the words.
 
-[02:40:30] Ross Mitchell:  
+[02:40:30] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [02:41:15] Art Bell:  
