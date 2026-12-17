@@ -151,16 +151,16 @@ All right.
 I can't quite pick up your station tonight. I'm wondering if he was on the Freeman subject tonight.
 
 [00:28:04] Art Bell:  
-No. Why can't you pick us up? We're on KCR.
+No. Why can't you pick us up? We're on KCNR.
 
 [00:28:07] Caller 3 (Steve):  
-I try getting eight forty, and it it's not working.
+I try getting 840, and it's not working.
 
 [00:28:12] Art Bell:  
-Well, why don't you try KCR in Salt Lake?
+Well, why don't you try KCNR in Salt Lake?
 
 [00:28:16] Caller 3 (Steve):  
-KCR. Yeah,
+KCNR. Yeah,
 
 [00:28:17] Art Bell:  
 Right there in your town, sir.
