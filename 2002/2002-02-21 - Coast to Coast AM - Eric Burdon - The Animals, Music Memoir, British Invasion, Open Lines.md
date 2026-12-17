@@ -956,7 +956,7 @@ No, I'd never seen her before, and I at that time I understood that they were an
 But dead two days later. See, that doesn't sound like somebody who was going to go commit suicide.
 
 [01:15:58] Eric Burdon:  
-No, it doesn't. But in my first book, I did theorize that it was a suicide because I thought that he was so depressed, and I found a letter by his bedside, which to me read exactly like a suicide note. So I assumed that it was a possible suicide, or he'd just gone too far and couldn't pull out of the dive. But after doing much research and looking at every interview that was ever done with his girlfriend at the time, I think now that I was wrong, and I have come up with a different.
+No, it doesn't. But in my first book, I did theorize that it was a suicide because I thought that he was so depressed, and I found a letter by his bedside, which to me read exactly like a suicide note. So I assumed that it was a possible suicide, or he'd just gone too far and couldn't pull out of the dive. But after doing much research and looking at every interview that was ever done with his girlfriend at the time, I think now that I was wrong, and I have come up with a different theory.
 
 [01:16:50] Art Bell:  
 What do you now believe?
@@ -1121,7 +1121,7 @@ That was going to be my next question about the mafia, about the about organized
 Well, organized crime basically stayed away from music. I mean, who wants, who would want to manage a rock star? I mean, it ain't easy.
 
 [01:28:42] Art Bell:  
-No, but there wasn't a lot of money flying around.
+No, but there was a lot of money flying around.
 
 [01:28:44] Eric Burdon:  
 Yeah, but jukeboxes and clubs and stuff like that, and record distribution is another total different aspect, way of reaping money. So, of course, there was involvement on that level. Always has been wherever there's money to be made, in huge amounts. But you know, I could be wrong. I don't know because I haven't seen Hendrix's FBI file or whatever. But you know, he was projected towards the end as a sort of peace warrior, peace leader, and just around the time he departed, there was a standoff at Wounded Knee with the Dakota Indians.
@@ -1172,7 +1172,7 @@ That I should not go any further, and they were pretty pressing about it.
 So they knew you were coming.
 
 [01:33:38] Eric Burdon:  
-I don't think know I was coming, but I don't think I just think they were turning everybody around. So I literally turned around and went to Mexico, and I stayed in Mexico, drove around Mexico, went down to Belize and Honduras, and when I came back, I really thought that America was wasn't going to be there when I got back, because the imagery that in my head as I left was just total, you know, close to absolute civil unrest. And but you know, as luck would have it, and once again timing came into play. Richard Nixon's tapes came to light, and that put everything on the back burner, and the standoff at Wounded Knee and all that were involved were forgotten completely.
+I don't know if they knew I was coming, but I just think they were turning everybody around. So I literally turned around and went to Mexico, and I stayed in Mexico, drove around Mexico, went down to Belize and Honduras, and when I came back, I really thought that America was wasn't going to be there when I got back, because the imagery that in my head as I left was just total, you know, close to absolute civil unrest. And but you know, as luck would have it, and once again timing came into play. Richard Nixon's tapes came to light, and that put everything on the back burner, and the standoff at Wounded Knee and all that were involved were forgotten completely.
 
 [01:34:33] Art Bell:  
 Probably most of the FBI files and the government surveillance, rather than Wounded Knee, most of it was probably because of the anti-war movement, wouldn't you think?
@@ -1280,7 +1280,7 @@ He was gone. John was gone in New York. By that time, Yoko had taught him how to
 He sure did.
 
 [01:40:52] Eric Burdon:  
-And he had the courage. Paul had the courage enough to take his woman into his band with him, so that she could be everywhere with him. And he was, you know, I can remember how much he was slighted by musicians and laughed at by musicians at the time for doing that. But I thought that was a courageous thing to do. But they all, you got to remember that the Beatles lost the best years of their lives to being the band, the Beatles, and they desperately, after it was over, after the break came between basically between John and Paul, they desperately wanted to have their own lives. I mean, not so understandable.
+And he had the courage. Paul had the courage enough to take his woman into his band with him, so that she could be everywhere with him. And he was, you know, I can remember how much he was slighted by musicians and laughed at by musicians at the time for doing that. But I thought that was a courageous thing to do. But they all, you got to remember that the Beatles lost the best years of their lives to being the band, the Beatles, and they desperately, after it was over, after the break came between basically between John and Paul, they desperately wanted to have their own lives. I mean, that's understandable.
 
 [01:41:32] Art Bell:  
 Yeah, it is. It is. But you know, somehow also understandable would be, you know, after the after enough years have gone by, just to sort of get together again and see if the magic's still there.
@@ -1508,10 +1508,10 @@ It is really tough to deal with, and I've made a life out of snaking my way thro
 That's not easy.
 
 [01:59:46] Eric Burdon:  
-No, it's not. But it can be done. It can be done, and being small and stodgy helps because you can. I can get out of any place to help with security. I don't need security. I can get out of anywhere.
+No, it's not. But it can be done. It can be done, and being small in stature helps because you can. I can get out of any place to help with security. I don't need security. I can get out of anywhere.
 
 [02:00:01] Art Bell:  
-There been many times in your career when you've been worried enough to, you know, admit the security?
+Have there been many times in your career when you've been worried enough to, you know, admit the security?
 
 [02:00:10] Eric Burdon:  
 Well, there's been times when I've gotten myself into situations where security was the problem, and nobody could help me. I was arrested in Germany for terrorist acts against the state under the Emergency Powers Act.
