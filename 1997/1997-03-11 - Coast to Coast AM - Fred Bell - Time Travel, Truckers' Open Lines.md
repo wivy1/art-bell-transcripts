@@ -3013,19 +3013,19 @@ Hundred. Hello.
 Hello.
 
 [02:34:28] Art Bell:  
-Yes, sir. Turn your radio off. Okay,
+Yes, sir. Turn your radio off.
 
 [02:34:30] Caller 30:  
-It's off.
+Okay, it's off.
 
 [02:34:32] Art Bell:  
 Okay, where are you?
 
 [02:34:33] Caller 30:  
-Okay, I'm down here just north of Wichita,
+Okay, I'm down here just north of Wichita, Kansas.
 
 [02:34:36] Art Bell:  
-Kansas. Yes sir.
+Yes, sir.
 
 [02:34:37] Caller 30:  
 And I tell you, I'd rather listen to you than any of the truckers' networks because, well, I mean, like the other the other driver said, it's it keeps your mind active. It keeps you thinking.
