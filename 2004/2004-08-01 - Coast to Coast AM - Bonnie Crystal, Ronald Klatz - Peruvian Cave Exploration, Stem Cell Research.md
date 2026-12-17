@@ -60,7 +60,7 @@ That's right. Well, you get acclimatized after a little while. I live at sea lev
 Yeah.
 
 [00:08:39] Bonnie Crystal:  
-You know, you have to stay in shape to do this kind of thing, and it's one of the things that not a whole lot of people do in the world, and I think part of that's part of the intrigue of it is to get out there and that's one of the reasons why these caves have not been previously explored is because it's just so difficult to get to them.
+You know, you have to stay in shape to do this kind of thing, and it's one of those things that not a whole lot of people do in the world, and I think part of that's part of the intrigue of it is to get out there and that's one of the reasons why these caves have not been previously explored is because it's just so difficult to get to them.
 
 [00:09:02] Art Bell:  
 How about the fear? How about the fear of death, Bonnie? The fear of death, that would enter into it for me. I mean, when you're crawling through something horizontally that's 1,000 feet below the ground and it's like something you can barely get through, don't you ever worry about the ground shifting way down there? And you know, I think that it's prone to earthquakes, isn't it?
@@ -108,13 +108,13 @@ Yes. So one of the ways that we do it is over a period of time, the limestone th
 Right.
 
 [00:12:48] Bonnie Crystal:  
-And preserve it. But you can measure the depth of the actual rock covering the solution of rock that is formed over the painting, and somewhat get a date for this. There's carbon dating as well, and a couple of other different forms of dating.
+And preserve it. But you can measure the depth of the actual rock covering the solution of rock that has formed over the painting, and somewhat get a date for this. There's carbon dating as well, and a couple of other different forms of dating.
 
 [00:13:09] Art Bell:  
 Well, the implication then would be that long, long ago, you tell me maybe how long ago they made it from Asia to South America. That's the implication, right?
 
 [00:13:23] Bonnie Crystal:  
-That's one of the implications there, and there is a lot of different theories on the movement ancient civilizations. Now we know for sure through carbon dating that here in Peru there is a city that was recently uncovered that is 5,000 years old and it has pyramids. I just visited that and it's really amazing to see that. One of the great things about it is that this particular city lived for at least 500 years, totally in peace without having armies in battles with anybody else, and you know they it's really remarkable that at that point in history there was a great civilization here in Peru, contemporary with the pyramids being built over there in Egypt.
+That's one of the implications there, and there is a lot of different theories on the movement of ancient civilizations. Now we know for sure through carbon dating that here in Peru there is a city that was recently uncovered that is 5,000 years old and it has pyramids. I just visited that and it's really amazing to see that. One of the great things about it is that this particular city lived for at least 500 years, totally in peace without having armies in battles with anybody else, and you know they it's really remarkable that at that point in history there was a great civilization here in Peru, contemporary with the pyramids being built over there in Egypt.
 
 [00:14:23] Art Bell:  
 Yes, isn't that odd? Pyramids in Peru and pyramids in Egypt, and apparently appearing on the Earth, are constructed at about the same time. Any thoughts on how that could be?
@@ -132,7 +132,7 @@ Possibly. You know, a lot of inventions happen around the same time, and through
 What about the possibility of intervention?
 
 [00:15:32] Bonnie Crystal:  
-Certainly, that's a possibility. One of the interesting things I found, I was just up at Machu Picchu ruins, the famous Machu Picchu, and I thought, well, I'll take a look under Machu Picchu, and so I started looking around the base of it, and I found a cave under Machu Picchu, and right near the entrance to the cave was a rock carving, very vivid rock carving that someone had made next the entrance to the cave, and it looked remarkably like one of those gray alien heads.
+Certainly, that's a possibility. One of the interesting things I found, I was just up at Machu Picchu ruins, the famous Machu Picchu, and I thought, well, I'll take a look under Machu Picchu, and so I started looking around the base of it, and I found a cave under Machu Picchu, and right near the entrance to the cave was a rock carving, very vivid rock carving that someone had made next to the entrance to the cave, and it looked remarkably like one of those gray alien heads.
 
 [00:16:06] Art Bell:  
 Really?
@@ -168,7 +168,7 @@ Say it again, please.
 All right. A lot of people are going to be up there looking for that. That's incredible, and you know that's at least as viable an explanation, intervention, is what I'm talking about as is some sort of telepathy. I'm willing to bite on one as easily as the other. How about you?
 
 [00:17:17] Bonnie Crystal:  
-Yeah, it's a total mystery for me. I don't particularly have any evidence either way on this. So, you know, and neither does anyone else, as far as I can tell. There's with 5,000 years of history of here in Peru of people living around the caves and performing ceremonies in the caves and having cave writing and art and as well as a lot of tombs in some of the caves here. They're finding artifacts and that sort of thing from back then. I think there was quite a bit of civilization happening at that point, and maybe there is some link between the old world and the new world here. Maybe the new world is not so new as they once thought it was.
+Yeah, it's a total mystery for me. I don't particularly have any evidence either way on this. So, you know, and neither does anyone else, as far as I can tell. There's with 5,000 years of history here in Peru of people living around the caves and performing ceremonies in the caves and having cave writing and art and as well as a lot of tombs in some of the caves here. They're finding artifacts and that sort of thing from back then. I think there was quite a bit of civilization happening at that point, and maybe there is some link between the old world and the new world here. Maybe the new world is not so new as they once thought it was.
 
 [00:18:11] Art Bell:  
 You know, you told me you found a cavern so deep that the only thing at the bottom of it were bones, human and animal. Is that true?
@@ -264,7 +264,7 @@ Like the sinkholes in Brazil, and there's enough light that reaches down into th
 Have you ever wondered, Bonnie, whether you're going to like wander into a lost world? I mean, really, a lost world where everything is so far down and deep and different that you're dealing with, you know, the land time forgot. I don't know how to put it, but something very different.
 
 [00:28:26] Bonnie Crystal:  
-Yeah, and in fact, some of the experiences I've had have all- have been parallel to, like the land that time forgot, running into different species that have been thought to be non-existent at this point, or new kinds of species of plants and animals that we haven't seen before, and have discovered several different types of them. And one of the great things about it is that you never know what you're going to find down there, and that's one thing that keeps me going. It keeps me wanting to go out in the wilderness and find these kind of caves. Is you just don't know what's going to be down there?
+Yeah, and in fact, some of the experiences that I've had have all- have been parallel to, like the land that time forgot, running into different species that have been thought to be non-existent at this point, or new kinds of species of plants and animals that we haven't seen before, and have discovered several different types of them. And one of the great things about it is that you never know what you're going to find down there, and that's one thing that keeps me going. It keeps me wanting to go out in the wilderness and find these kind of caves. Is you just don't know what's going to be down there?
 
 [00:29:12] Art Bell:  
 Yeah, I guess not. And in terms of life, are you at all surprised by what you find or don't find in caves? Is there what kind of life lives there, if any?
@@ -345,7 +345,7 @@ Wow.
 So during that time, and especially at this altitude, it takes a lot of work. And I've been training for this particular expedition. I trained for six months, solid rock climbing and working at the gym and that sort of thing. So it's the sort of thing where speleology, which is the science of caves and knowing what is in caves, is really one of those sciences. It's considered kind of a dirty science, and one that there's not a whole lot of people involved in because it just takes so much effort, and you have to be in good shape in order to practice it.
 
 [00:37:02] Art Bell:  
-And when well, I think I'm going to ask a question that I want to know, and I know a lot of people will ask too. As you go into the earth, does it get warmer or does it get cooler? A lot action going on in the background there. Does it get warmer or cooler, Bonnie? What are the temperatures like underground?
+And when well, I think I'm going to ask a question that I want to know, and I know a lot of people will ask too. As you go into the earth, does it get warmer or does it get cooler? A lot of action going on in the background there. Does it get warmer or cooler, Bonnie? What are the temperatures like underground?
 
 [00:37:25] Bonnie Crystal:  
 Well, a lot of the caves seem to exchange their air with the outside once or twice a day, so there is still good air in the caves when you go down further down. So we don't have to worry most of the time about breathing apparatus or that sort of thing.
@@ -360,7 +360,7 @@ Most of the caves are about the medium temperature of the night and daytime of t
 Oh, that's so.
 
 [00:38:00] Bonnie Crystal:  
-Let's say you have a desert cave; it's going to be warmer in that cave. But if you get very, very deep, it starts to get a little hotter. And some of the deep mines for gold and that sort of thing in South Africa tend to get very very hot because they're getting down there closer to the magma. I've been in some caves. One of the caves I was in Hawaii was a steam vent cave, and it erupted sort of like Old Faithful every 40 minutes. So we could only go about 15 minutes into the cave between burps of steam, in order to explore the cave, and we had to you know get back out before the next burst of steam.
+Let's say you have a desert cave; it's going to be warmer in that cave. But if you get very, very deep, it starts to get a little hotter. And some of the deep mines for gold and that sort of thing in South Africa tend to get very very hot because they're getting down there closer to the magma. I've been in some caves. One of the caves I was in in Hawaii was a steam vent cave, and it erupted sort of like Old Faithful every 40 minutes. So we could only go about 15 minutes into the cave between burps of steam, in order to explore the cave, and we had to you know get back out before the next burst of steam.
 
 [00:38:51] Art Bell:  
 Isn't that like being in a car and trying to get just across the tracks before the train comes? A little. I mean, what happens to you if you don't get back out in time.
@@ -405,7 +405,7 @@ I guess that's the whole reason, because we don't know where it's going to end. 
 Yeah, in this new location on a mountaintop, I hope to be able to talk to you directly, pretty good on the ham radio.
 
 [00:41:51] Art Bell:  
-All right. Well, we'll stay in touch, and all I can say is, in behalf of the audience listening and everybody out there, be safe, Bonnie.
+All right. Well, we'll stay in touch, and all I can say is, on behalf of the audience listening and everybody out there, be safe, Bonnie.
 
 [00:41:59] Bonnie Crystal:  
 Thanks, Art.
@@ -423,7 +423,7 @@ Good luck, my friend.
 Thank you.
 
 [00:42:18] Art Bell:  
-That's Bonnie Crystal, ladies and gentlemen. She does something that I surely would not in a million years. But hearing about it and then being able to see it here on the website sort of lets you be along. From Lima, Peru, that was Bonnie Crystal. I'm Art Bell.
+That's Bonnie Crystal, ladies and gentlemen. She does something that I surely would not, not in a million years. But hearing about it and then being able to see it here on the website sort of lets you be along. From Lima, Peru, that was Bonnie Crystal. I'm Art Bell.
 
 [00:44:31] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
