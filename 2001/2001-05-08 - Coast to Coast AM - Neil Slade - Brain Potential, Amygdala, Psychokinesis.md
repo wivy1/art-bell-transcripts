@@ -878,7 +878,25 @@ There's a fellow, and I got a lot of information on this fellow. His name is Swa
 Now, shouldn't this video cost Randi a million bucks?
 
 [01:20:23] Neil Slade:  
-Yeah, it should, shouldn't it? Yes, it should. It really should. Should make Randi a million bucks? Well, you know, I'll I should pass that along to Lawrence and say, hey, listen, here's a here's an easy million, and I'll mention that to him. Never easy with Randi. Yeah. Well, you know, I've noticed that too. That Randi manages to find loopholes and things like that.
+Yeah, it should, shouldn't it?
+
+[01:20:24] Art Bell:  
+Yes, it should.
+
+[01:20:25] Neil Slade:  
+It really should.
+
+[01:20:26] Art Bell:  
+It should make Randi's million bucks.
+
+[01:20:28] Neil Slade:  
+Well, you know, I'll- I should pass that along to Lawrence and say, "Hey, listen, here's an easy million," and I'll mention that to him.
+
+[01:20:37] Art Bell:  
+It's never easy with Randi.
+
+[01:20:39] Neil Slade:  
+Yeah. Well, you know, I've noticed that too, that Randi manages to find loopholes and things like that.
 
 [01:20:47] Art Bell:  
 But you would think, though, that I mean, Dynamo Jack, much as he might not want to be in the public eye,
@@ -950,10 +968,10 @@ That's right. And it also ties in with other information that that I've gathered
 Well, scientists have extensively x-rayed, MRI'd, and otherwise looked at our bellies, and as far as I know, they haven't seen anything that looks like brain stuff down there.
 
 [01:29:04] Neil Slade:  
-Well, here's what it is. There's a nervous system in the belly, and we're talking about in the intestines called the enteric nervous system, and it's been kind of, you know, we knew about this, but it's been kind of ignored. But doctors are now understanding how it is so similar to our big brain in our head, and that it's just not an extension of the nervous system. Now, what it is, it's a network of nerves that surrounds the that's let me state it this way: scientists who study the network surrounding the esophagus, stomach, and intestines compare the better-known brain in the head to a mainframe computer, for example, right? Okay, but our
+Well, here's what it is. There's a nervous system in the belly, and we're talking about in the intestines called the enteric nervous system, and it's been kind of, you know, we knew about this, but it's been kind of ignored. But doctors are now understanding how it is so similar to our big brain in our head, and that it's just not an extension of the nervous system. Now, what it is, it's a network of nerves that surrounds the that's let me state it this way: scientists who study the network surrounding the esophagus, stomach, and intestines compare the better-known brain in the head to a mainframe computer, for example, right? Okay, but-
 
 [01:30:05] Art Bell:  
-Intestinal brain is more like the Commodore 64.
+Our intestinal brain is more like a Commodore 64?
 
 [01:30:08] Neil Slade:  
 Well, yes, because the biological belly brain is a relic of the distant past, when at a time when the most important thing in life was eating, as opposed to thinking. Okay, now you know millions of years before the dinosaurs. Okay, thinking about tomorrow was distinctly less important than finding the good grub for today. For example, these primitive animals had another concern, and the main concern was keeping their belly full. Okay. Now, when they
