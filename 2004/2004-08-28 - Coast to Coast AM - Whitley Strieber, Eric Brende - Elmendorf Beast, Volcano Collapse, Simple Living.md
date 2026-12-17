@@ -465,7 +465,7 @@ You too,
 [00:42:41] Art Bell:  
 Whitley Strieber, my co-author. I'm Art Bell.
 
-[00:42:46] Ross Mitchell:  
+[00:42:46] Ross Mitchell (recording):  
 Subscribe to the After Dark newsletter online at `www.coasttocoastam.com`. Just click through the orange type to the secure server.
 
 [00:44:49] Ross Mitchell (recording):  
@@ -1783,8 +1783,8 @@ Provided me an incentive that the average person wouldn't have had.
 [02:30:18] Art Bell:  
 Absolutely not at all. That isn't what I was trying to say. Just that you unleashed your, I guess, anger over what happened with you and your dad by writing about it, by going and living this lifestyle. Anyway, there certainly are parallels. Darkness, quiet, silence. Certainly, the typical Minimite night.
 
-[02:31:10] Ross Mitchell:  
-Find out more about tonight's guest. Log on to `coasttocoastam.com`.
+[02:31:10] Ross Mitchell (recording):  
+To find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
 [02:33:06] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, is Coast to Coast AM with Art Bell.
