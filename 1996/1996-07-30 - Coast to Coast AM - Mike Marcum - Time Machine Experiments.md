@@ -1234,16 +1234,16 @@ My guest is Madman Marcum. His plans have increased exponentially. In fact, a lo
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code seven zero two seven twenty seven one two two two, and the wildcard line is area code seven zero two seven twenty seven one two nine five. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:42:06] Ross Mitchell:  
-Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:31] Art Bell:  
-Thank you, WTAZ. I've been looking for this WTAZ, send me back. Said we've got it right here in our hot little hands. How would you like us to send you a copy?
+Thank you, WTAZ. I've been looking for this song. The people at WTAZ sent me back, said, "We've got it right here in our hot little hands. How would you like us to send you a copy?"
 
 [00:42:57] Unknown Speaker 2:  
 Yes.
 
 [00:42:59] Art Bell:  
-All right. I have as my guest, Madman Marcum, Mike Marcum, actually, who began by building a simple Jacob's ladder controlled by a laser, which, if I recall correctly, took out of a laser disc machine. He threw a screw through it. It disappeared. Then he moved on up, borrowed, stole, actually, transformers from the power company got arrested just short of his gigantic experiment. Now there have been many developments, and he has done the most incredible job. He's got a garage now, a laboratory, where he has built what he believes to be a time machine, and it's big. I mean, the scale of this thing is massive, and we'll catch up on that in a second. Then we'll launch into the phones and let you talk to him while he's still here in this time frame. Honor it.
+All right. I have as my guest, Madman Marcum, Mike Marcum, actually, who began by building a simple Jacob's ladder controlled by a laser, which, if I recall correctly, he took out of a laser disc machine. He threw a screw through it. It disappeared. Then he moved on up, borrowed, stole, actually, transformers from the power company got arrested just short of his gigantic experiment. Now there have been many developments, and he has done the most incredible job. He's got a garage now, a laboratory, where he has built what he believes to be a time machine, and it's big. I mean, the scale of this thing is massive, and we'll catch up on that in a second. Then we'll launch into the phones and let you talk to him while he's still here in this time frame. Honor it.
 
 [00:44:03] Art Bell:  
 All right, back now to Madman Marcum. Madman, because there is an audience that joins us at midnight, just if you would, you've now got it's out of your apartment. You're not using the power company power anymore, you are using this giant generator. You've got 15 kilowatt generator with a 440 output. You've got a whole series of gigantic transformers. How big again, please?
