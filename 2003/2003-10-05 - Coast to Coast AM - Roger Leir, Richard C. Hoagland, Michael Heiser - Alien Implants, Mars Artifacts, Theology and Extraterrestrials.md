@@ -1502,7 +1502,7 @@ Remember earlier on the telephone, we were talking about. You said you enjoyed l
 Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:27:23] Art Bell:  
-Is there just one God, man's God, or do you think that He's God for all? No, feeling we'll talk about stuff like that coming up. Mike Heiser earned a master's degree in ancient history with emphasis in Egyptology and ancient Palestine, and earned a second master's degree in Hebrew and Semitic languages. Mike's graduate work has resulted in his ability to do translation work in over a dozen ancient languages. He recently completed work on his first academic paper in English in the last fifty years on the subject. Make that the first paper, not his, on the subject of Nibiru. You know Nibiru, right? Mike has also had a lifelong interest in the paranormal, particularly ufology. His interest prompted him to write *The Facade* two years ago, which is a fictionalization of Mike's thoughts on two questions: Could mainstream Christianity and Judaism accommodate a genuine ET reality? And is there any relationship between the modern ET and abduction phenomena and various ancient texts, biblical and otherwise, that describe human encounters with serpentine beings? I guess that's really serpentine anyway. Coming up in a moment, we're going to talk about this and who's God he is anyway. That kind of thing. Stay right there. Once again, Richard C. Hoagland. Here he is, Richard.
+Is there just one God, man's God, or do you think that He's God for all? No, feeling we'll talk about stuff like that coming up. Mike Heiser earned a master's degree in ancient history with emphasis in Egyptology and ancient Palestine, and earned a second master's degree in Hebrew and Semitic languages. Mike's graduate work has resulted in his ability to do translation work in over a dozen ancient languages. He recently completed work on his first academic paper in English in the last fifty years on the subject. Make that the first paper, not his, on the subject of Nibiru. You know Nibiru, right? Mike has also had a lifelong interest in the paranormal, particularly ufology. His interest prompted him to write *The Facade* two years ago, which is a fictionalization of Mike's thoughts on two questions: Could mainstream Christianity and Judaism accommodate a genuine ET reality? And is there any relationship between the modern ET and abduction phenomena and various ancient texts, biblical and otherwise, that describe human encounters with serpentine beings? I guess that's really serpentine anyway. Coming up in a moment, we're going to talk about this and whose God he is anyway. That kind of thing. Stay right there. Once again, Richard C. Hoagland. Here he is, Richard.
 
 [01:29:09] Richard C. Hoagland:  
 Hi there.
@@ -1703,7 +1703,7 @@ But the question I ask myself, you know, in this issue or whatever issue, is wha
 Yeah.
 
 [01:41:01] Michael Heiser:  
-Grammatically, you can have great stretches of time in which, okay, again, this is all theoretical. I wasn't there, so I don't know. In which you have lots of things happening. So again, the only people.
+Grammatically, you can have great stretches of time in which, okay, again, this is all theoretical. I wasn't there, so I don't know. In which you can have lots of things happening. So again, the only people.
 
 [01:41:14] Art Bell:  
 I'm not sure what you just said. I mean,
@@ -1715,7 +1715,7 @@ Okay. What I'm saying is, see, I'm with literal people. Let me illustrate it. Le
 Day by day, it said what he did.
 
 [01:41:24] Michael Heiser:  
-Okay, let me illustrate it with the first verse. Says in the beginning, God created. Now, in Hebrew, the very first word of the Bible is *bereshit*. Okay, that word does not have the word the in Hebrew in it. So you should translate the verse without using the word the, which is really difficult. What it means is it's indefinite. It is an indefinite time. Okay, the verse could be translated like this.
+Okay, let me illustrate it with the first verse. It says in the beginning, God created. Now, in Hebrew, the very first word of the Bible is *bereshit*. Okay, that word does not have the word the in Hebrew in it. So you should translate the verse without using the word the, which is really difficult. What it means is it's indefinite. It is an indefinite time. Okay, the verse could be translated like this.
 
 [01:41:54] Art Bell:  
 But Mike, Mike, Mike, Mike, Mike, Mike. I understand technically how you can go and make this case, but my point is, and we already talked about this. That isn't what people believe, Mike. What people believe is written quite clearly, and they take it quite literally.
@@ -1751,7 +1751,7 @@ The other thing that happened is that I got called before you and I hitched up a
 Yes,
 
 [01:43:20] Richard C. Hoagland:  
-Yeah. All the mainstream shows. The most penetrating, the most careful, thoughtful presentation of our data, and got the tape. To date, then was done by CBN, by the Christian Broadcasting Network, by Pat Robertson, *The 700 Club*.
+Yeah. All the mainstream shows. The most penetrating, the most careful, thoughtful presentation of our data, and I've got the tape. To date, then was done by CBN, by the Christian Broadcasting Network, by Pat Robertson, *The 700 Club*.
 
 [01:43:39] Michael Heiser:  
 What do you make of that, Art?
@@ -2015,7 +2015,7 @@ You know those are the people who are dogmatic and fundamentalist.
 That was another finding of the Brookings report, was it not?
 
 [01:59:24] Richard C. Hoagland:  
-Didn't say that the group most threatened would be the scientists?
+Didn't it say that the group most threatened would be the scientists?
 
 [01:59:28] Art Bell:  
 Yes, yes, sir.
