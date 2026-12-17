@@ -41,7 +41,7 @@ Yes, sir.
 All that unnecessary stuff. Yeah, I mean, I think that it's better. I think it's better this way.
 
 [00:03:10] Art Bell:  
-I agree. All right, I've got to ask a little bit about Fear Factor because I was like a total fan. In fact, here's a question for you. I was used to seeing it every week, and then suddenly there were some weird splits where Fear Factor wouldn't be on for a long time, and then there'd be an episode and wouldn't be on again for a long time. Do you remember that?
+I agree. All right, I've got to ask a little bit about Fear Factor because I was like a total fan. In fact, here's a question for you. I was used to seeing it every week, and then suddenly there were some weird splits where Fear Factor wouldn't be on for a long time, and then there'd be an episode and it wouldn't be on again for a long time. Do you remember that?
 
 [00:03:30] Joe Rogan:  
 I sort of. I don't know what that was about. It's probably just they had saved a few episodes, and yeah, they do weird stuff with ratings. Ratings, you know, they're always trying to manipulate things during sweeps, and I never really understood how that all that stuff works.
@@ -125,13 +125,13 @@ And we would too.
 Oh, immediately, right away would put it would snap things into perspective. You know, I think the idea of this whole entire planet as being one community would really come into focus if we really experienced something from another planet, a life form, a super intelligent life form, especially if we felt threatened by them.
 
 [00:08:07] Art Bell:  
-Well, we are a warrior like people, and I speak of Americans when I say that. And I suppose as a world, we're a warrior people, so it figures we'd have to have a war to bring us together.
+Well, we are a warrior-like people, and I speak of Americans when I say that. And I suppose as a world, we're a warrior-like people, so it figures we'd have to have a war to bring us together.
 
 [00:08:19] Joe Rogan:  
-Yeah, a lot of ways. That's unfortunate, but true.
+Yeah, in a lot of ways. That's unfortunate, but true.
 
 [00:08:21] Art Bell:  
-Right. I do you do politics on your show at all?
+All right. Do you do politics on your show at all?
 
 [00:08:26] Joe Rogan:  
 Well, I do a little, but you know, quite honestly, the game is so rigged. It's such a hustle.
@@ -374,7 +374,7 @@ Yes, I have one in my house. I have one in my basement, and I have been a big fa
 Right,
 
 [00:31:35] Joe Rogan:  
-That was where I was first introduced to him, and then I got into John Lilly's books. I read some of his stuff on them, and then I realized that that Altered States movie was actually based a lot of it was based on him. The crazy, if you don't know Lilly is John Lilly was the guy who invented the sensory deprivation tank, and he was a pioneer in interspecies communication. He would do all these experiments on dolphins and trying to communicate with dolphins. And one of the things he used to do is he used to take LSD and set up a sensory deprivation tank near dolphins and try to communicate with them.
+That was where I was first introduced to him, and then I got into John Lilly's books. I read some of his stuff on them, and then I realized that that Altered States movie was actually based a lot of it was based on him. The crazy, if you don't know who Lilly is, John Lilly was the guy who invented the sensory deprivation tank, and he was a pioneer in interspecies communication. He would do all these experiments on dolphins and trying to communicate with dolphins. And one of the things he used to do is he used to take LSD and set up a sensory deprivation tank near dolphins and try to communicate with them.
 
 [00:32:09] Art Bell:  
 Wow,
@@ -503,7 +503,7 @@ Okay, Dwight. What's going on, dude?
 Oh, not a lot. Man, I catch you all the time when you're on UFC, and I especially loved when you were on Chappelle's Show and you did the parody of Fear Factor.
 
 [00:37:02] Art Bell:  
-That's too bad. That's right. I took care of it. I have a button for that. Kansas.
+That's too bad. That's all right. I took care of it. I have a button for that. Kansas.
 
 [00:37:07] Joe Rogan:  
 I couldn't remember his name. I was like, that's
@@ -515,10 +515,10 @@ Yeah, strange.
 Not that good, but
 
 [00:37:12] Art Bell:  
-Yeah, Kansas City. You're on with Joe. Hi,
+Yeah, Kansas City. You're on with Joe. Hi.
 
 [00:37:17] Caller 2:  
-Alan. Is that me?
+Hello. Is that me?
 
 [00:37:18] Art Bell:  
 Yes, you.
@@ -703,7 +703,7 @@ That's exactly how I feel about what we do. It's fun. I love it, Joe Rogan. Man,
 Please do the tank and the UFC anytime you want. It's an open invitation.
 
 [00:46:49] Art Bell:  
-You got all right. Coming up now, David Sereda. Believe it or not, kind of hate stuff. I really hate reading this. Began his career by being interviewed by me for the first time in the year 2000. He was a regular guest on the show and has been since seen on Ancient Aliens, History Channel, TLC, Fox News, CNN, Coast for the past 15 years. David B. Sereda did his first radio show appearance in the year 2000 with me on the NASA UFO phenomena, the NASA STS-75 UFOs pulse and the frequency use of pulsing by ETs.
+You got it. All right, coming up now, David Sereda. Believe it or not, kind of hate stuff. I really hate reading this. Began his career by being interviewed by me for the first time in the year 2000. He was a regular guest on the show and has been since seen on Ancient Aliens, History Channel, TLC, Fox News, CNN, Coast for the past 15 years. David B. Sereda did his first radio show appearance in the year 2000 with me on the NASA UFO phenomena, the NASA STS-75 UFOs pulse and the frequency use of pulsing by ETs.
 
 After seeing a UFO in '68 with dozens of other witnesses in Berkeley, David's first aspiration in life was to become an astronaut or to learn how to make ET contact. Interesting choice, but kind of related, really. I guess he studied world religions, meditation, yoga, nuclear fusion for nearly a decade with world class physicists. He brings you his personal experience with ET contact and human transformation, as well as scientific understanding. Hello there. Again, David did his first radio show appearance in 2000 with me, so it's interesting now to have him back. David, welcome back to the program. Ah, you are there somewhere. Hello, there you are.
 
@@ -744,7 +744,7 @@ Was it me? What was this? Well, obviously, far after you told them that.
 [00:51:01] David B. Sereda:  
 Yeah. Oh, yeah. I mean, it's no, they dropped me before when I was only a few, you know, weeks old. When my mom was changing the diapers, she didn't think babies at that age would roll over. And I rolled over and hit the floor, and she raced me to the hospital.
 
-But you know, this was something everybody saw. I mean, there was pandemonium on the street. You know, wasn't the Goodyear blimp? This thing was a flying saucer, and the only thing I could relate it to was the Star Trek crew and the Enterprise, and no markings, not a single rivet. This thing was down close so that everyone could see it, and remarkably, many years later, I was lecturing at a UFO convention for Bob Brown in Nevada, actually one of the last conferences he ever did. I gave the very last lecture under Bob Brown in his entire career there. And this man approaches me in the elevator, and he said, "I work at the space lab at the Lawrence Berkeley National Lab, right up on the hill."
+But you know, this was something everybody saw. I mean, there was pandemonium on the street. You know, it wasn't the Goodyear blimp. This thing was a flying saucer, and the only thing I could relate it to was the Star Trek crew and the Enterprise, and no markings, not a single rivet. This thing was down close so that everyone could see it, and remarkably, many years later, I was lecturing at a UFO convention for Bob Brown in Nevada, actually one of the last conferences he ever did. I gave the very last lecture under Bob Brown in his entire career there. And this man approaches me in the elevator, and he said, "I work at the space lab at the Lawrence Berkeley National Lab, right up on the hill."
 
 And I said, "Oh yeah, I've been there. I actually had lunch with Glenn Seaborg there, the who was chairman of the Atomic Energy Commission under Kennedy, Johnson, and Nixon, and the scientist who discovered the explosive type of plutonium, won the Nobel Prize." And I said, "I even told Seaborg, Glenn Seaborg, that I saw the UFO, and this lab would have had a good view of it." Well, this gentleman told me, "I work at the lab. I'm a scientist at the space lab, and in 1972, all of us saw a flying saucer come right up to the window, and that would have been a great many very very prominent scientists working up at that lab who saw it,
 
@@ -786,7 +786,7 @@ Right.
 [00:55:27] David B. Sereda:  
 and became a Nobel Prize winner and all his peers who are in my appearance in my mind are much more brilliant than he is. The way they appear in my mind, I mean, and Niels Bohr, Heisenberg, and these guys are saying that there's something going on when researchers are getting near the experiments. Their consciousness seems to be affecting the behavior of the particles. When you're looking at these explosions of subatomic particles in bubble chambers and cloud chambers, which is how they used to photograph subatomic particle explosions, so that was the beginning of the idea that consciousness was part of the whole thing, the whole universe. And Einstein really agreed that there was something going on, and so did Max Planck and so did Niels Bohr. All of them did. All of them knew.
 
-And then there was this thing that Einstein called spooky action at a distance. Was that you know normally communication via radio or the internet, like we're using now, everything travels through electromagnetism at the speed of light, which is very slow at one hundred eighty six thousand two hundred eighty two miles per second.
+And then there was this thing that Einstein called spooky action at a distance. Was that you know normally communication via radio or the internet, like we're using now, everything travels through electromagnetism at the speed of light, which is very slow at 186,282 miles per second.
 
 [00:56:38] Art Bell:  
 Right.
@@ -813,7 +813,7 @@ Right, I'm with you there.
 Yeah, so they does a wave. So because it's they can't see the wave, or of course we don't know how to measure wavelengths even at the Planck length or smaller, the smallest units ever measured. So we don't know if it's a wave or not actually, but we know it's there, and scientists know it's there, and it's been notable since the time of Einstein, Niels Bohr, and Planck, and all the great masters. So why aren't we using it in? And we are. I'm going to be talking about tonight how I've been able to use it in talking to very distant star systems.
 
 [00:58:36] Art Bell:  
-Well, look, here's the deal. Here's the deal. If we are ever going to get to another star system, we're going to have to figure out how this communication works and either use it to communicate or use it in some way to travel. Because oh, I don't know, this recent Earth two they found it's a thousand light years away. A thousand light years. So we're not
+Well, look, here's the deal. Here's the deal. If we are ever going to get to another star system, we're going to have to figure out how this communication works and either use it to communicate or use it in some way to travel. Because oh, I don't know, this recent Earth two they found it's 1,000 light years away. 1,000 light years. So we're not
 
 [00:59:03] David B. Sereda:  
 Not very far, actually.
@@ -880,10 +880,10 @@ And the free the way you cut crystal and its size, and you excite electrons in i
 Well, transistors perform the same function with less noise.
 
 [01:05:46] David B. Sereda:  
-Right. So then we moved on to transistors, and they're the same. They're made out of quartz. You know, they used to make them out of germanium crystal and quartz, and so the crystals are doing the work, and they're doing the tuning and the amplification part of the job, but they don't have the ability to go faster than light, and this is where it's starting to get really interesting because what I did in it was before 2010 on my birthday, which is this Friday years ago, I decided to actually calculate the frequencies of the Pleiadian star systems, and I knew how to do it because NASA uses this system called parallax to determine the radius of the star, and if I they know the radius of five Pleiadian stars 440 light years away, so you're talking about this new exoplanet that's it's a hundred thousand light years away. So not I mean sorry no a thousand light years.
+Right. So then we moved on to transistors, and they're the same. They're made out of quartz. You know, they used to make them out of germanium crystal and quartz, and so the crystals are doing the work, and they're doing the tuning and the amplification part of the job, but they don't have the ability to go faster than light, and this is where it's starting to get really interesting because what I did in it was before 2010 on my birthday, which is this Friday years ago, I decided to actually calculate the frequencies of the Pleiadian star systems, and I knew how to do it because NASA uses this system called parallax to determine the radius of the star, and if I they know the radius of five Pleiadian stars 440 light years away, so you're talking about this new exoplanet that's it's 100,000 light years away. So not, I mean, sorry, no, 1,000 light years away.
 
 [01:06:45] Art Bell:  
-Thousand light years, yes.
+1,000 light years, yes.
 
 [01:06:46] David B. Sereda:  
 So the Pleiades are four hundred and forty-ish. You know, there's different depths of stars, and but if you know the radius, you can calculate the frequency really easily. So I calculated the frequencies of five Pleiadian suns because NASA knows the radius of five of them, and I immediately understood that first of all that Tesla actually measured the frequency of the Earth and Schumann confirmed it, and that every planet and every star has its own frequency, and they're all different because they're all different wavelengths, they're all different sizes.
@@ -930,7 +930,7 @@ Well, we could hold on. We're at a break.
 [01:10:31] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Is our universe a fake, an elaborate computer simulation? Philosopher Nick Bostrom, director of the Future of Humanity Institute of Oxford University, describes a fake universe as a richly detailed software simulation of people, including their historical predecessors. He says this fake universe was created by a very technologically advanced civilization. David Brin, sci-fi writer and space scientist, relates the Chinese parable of an emperor dreaming that he was a butterfly, dreaming that he was an emperor. In contemporary versions, Brin said it may be the year 2050, and people are living in a computer simulation of what life was like in the early 21st century, or it may be billions of years from now, and people are in the simulation of what primitive plants and people were once like.
 
-David said he began bemused. The notion that humanity might be living in an artificial reality, a simulated universe, seemed sophomoric at best, science fiction. But speaking with scientists and philosophers on Closer to the Truth, he says he realizes that the notion that everything humans see and know is a gigantic computer game of sorts. The creation of super smart hackers existing somewhere else is not a joke. Exploring a whole world simulation, he says he discovered is a deep probe of reality. Check out the video from Closer to the Truth at DarkMatterNews.com.
+David said he began bemused. The notion that humanity might be living in an artificial reality, a simulated universe, seemed sophomoric at best, science fiction. But speaking with scientists and philosophers on Closer to the Truth, he says he realizes that the notion that everything humans see and know is a gigantic computer game of sorts. The creation of super smart hackers existing somewhere else is not a joke. Exploring a whole world simulation, he says he discovered is a deep probe of reality. Check out the video from Closer to the Truth at darkmatternews.com.
 
 Well, we might be a little closer to interplanetary travel after scientists have recently confirmed that an electromagnetic propulsion drive, which is fast enough to get to the moon in four hours, actually works. The EmDrive was developed by the British inventor Roger Shawyer nearly 15 years ago, but was ridiculed at the time as being scientifically impossible. It produces thrust by using solar power to generate multiple microwaves that move back and forth in an enclosed chamber. This means that until something fails or wears down, theoretically the engine could keep running forever without the need for rocket fuel.
 
@@ -938,7 +938,7 @@ The drive, which has been likened to Star Trek's impulse drive, has left scienti
 
 It seems like close encounters of the window seat kind are happening more frequently these days. Videos have been released of three different UFO sightings near commercial aircraft that have occurred over the past several months, with more undoubtedly unrecorded or unreported. What's causing this sudden attraction of UFOs to airplanes? The most recent sighting has been getting a lot of publicity since it occurred at JFK Airport at New York City while the plane was taking off. The video taken by an anonymous plane enthusiast shows a Virgin Atlantic plane rising in the sky on July 7th and then being overtaken by a UFO seen flying above it. The cigar-shaped object is too close to be another commercial aircraft, and no military jets were reported in the area.
 
-The next two sightings took place in England. One from June 12th over Lambourn, England, showing an airplane passing by a UFO, and the third sighting was made by a passenger inside a plane flying over Liverpool. There's been no definitive identifications of any of these UFOs seen accompanying or passing the planes. Commercial and military pilots admit they see a lot of UFOs, but sightings by passengers and ground witnesses are less frequent. So, what do you think these objects are? Why are they hanging around airplanes? Check out the photos and videos at DarkMatterNews.com, and let us know your opinion. I'm Leo Ashcraft for Dark Matter News.
+The next two sightings took place in England. One from June 12th over Lambourn, England, showing an airplane passing by a UFO, and the third sighting was made by a passenger inside a plane flying over Liverpool. There's been no definitive identifications of any of these UFOs seen accompanying or passing the planes. Commercial and military pilots admit they see a lot of UFOs, but sightings by passengers and ground witnesses are less frequent. So, what do you think these objects are? Why are they hanging around airplanes? Check out the photos and videos at darkmatternews.com, and let us know your opinion. I'm Leo Ashcraft for Dark Matter News.
 
 [01:14:29] Art Bell:  
 Back now to David Sereda, and I've got some things I've got to sort of get straight in my head, David. And here they are. I think we're mixing things up a little bit. A quartz, for example, indeed, if you pass an excitation through it, a current, electricity, depending on how it's cut, it will produce a certain frequency, and that is a crystal, right? But transistors are, you know, I just looked up a. Oh, there he is. There he is. I thought we had lost you. Transistors are made from various materials, and they're all semiconductors. I'm not really aware, and various types of materials for semiconductors, David. But I'm not aware that crystal is used in transistors.
@@ -1048,9 +1048,9 @@ So that's where it gets really interesting when you get into the subject of indu
 Yes.
 
 [01:22:50] David B. Sereda:  
-And the frequency of Earth is where we dream. Seven, you know, 7.83 hertz is fundamental, but it actually there is a whole range of frequencies because we have a sphere. When you have a sphere, your wavelength at your equator is like seven and a half, or it's a little under seven and a half. And then by the time you are in Norway, you know, you've got really high higher frequencies up there. But what's amazing about the frequency of Earth and the fact that DNA will read it is phenomenal because what that means, Art, is what I did.
+And the frequency of Earth is where we dream. Seven, you know, 7.83 hertz is fundamental, but it actually there is a whole range of frequencies because we have a sphere. When you have a sphere, your wavelength at your equator is like 7.5 hertz, a little under 7.5. And then by the time you are in Norway, you know, you've got really high higher frequencies up there. But what's amazing about the frequency of Earth and the fact that DNA will read it is phenomenal because what that means, Art, is what I did.
 
-This is an experiment I just did recently. I take the wavelength of Pluto because we were, you know, we were going to Pluto with New Horizons, and I did this right in tandem when the New Horizons was going by Pluto. I'm lying in my bed, my daughter's asleep next to me and my wife, and I'm pulsing my body with one of my transmitters with the frequency of Pluto. And suddenly, I go out of body. I'm at Pluto, and I'm behind Pluto, looking towards the sun. And Pluto has a huge atmosphere and all these beautiful colors. And in five seconds later, I'm back in my body. I'm like, that was perfectly clear. I was out in space, looking at Pluto, and NASA doesn't believe it could have an atmosphere. How could it have an atmosphere? It's an icy planet. Well, three days later, when New Horizons went beyond Pluto, looking back at the sun, they were shocked. It had an atmosphere, fifteen hundred miles deep, just as I had saw it, remote viewing it with the frequency of Pluto.
+This is an experiment I just did recently. I take the wavelength of Pluto because we were, you know, we were going to Pluto with New Horizons, and I did this right in tandem when the New Horizons was going by Pluto. I'm lying in my bed, my daughter's asleep next to me and my wife, and I'm pulsing my body with one of my transmitters with the frequency of Pluto. And suddenly, I go out of body. I'm at Pluto, and I'm behind Pluto, looking towards the sun. And Pluto has a huge atmosphere and all these beautiful colors. And then five seconds later, I'm back in my body. I'm like, that was perfectly clear. I was out in space, looking at Pluto, and NASA doesn't believe it could have an atmosphere. How could it have an atmosphere? It's an icy planet. Well, three days later, when New Horizons went beyond Pluto, looking back at the sun, they were shocked. It had an atmosphere, 1,500 miles deep, just as I had saw it, remote viewing it with the frequency of Pluto.
 
 [01:24:23] Art Bell:  
 Okay, so you remote viewed it. You weren't actually at Pluto.
@@ -1062,7 +1062,7 @@ Well, no, it looked like I was there. Like I didn't see it in my mind. It's like
 All right, now tell me about these frequencies that I'm staring at in front of me?
 
 [01:24:46] David B. Sereda:  
-Okay, what you're staring at is quite amazing because you know using this system called parallax, NASA knows the radius of five Pleiadian stars. So let's start with Pleiades, and the biggest star in Pleiades is Alcyone. And Alcyone, what I've given you there are the tones where I take the wavelength of the star, and at the equator you would never hear that because that's ultra, you know, very low frequency radio bands. You know, typically VLF is three to thirty thousand hertz, and Earth is 7.83 hertz. So when and that's look at the size of Earth. So when you look at the size of a star, and the Pleiadian suns are younger and bigger than our sun. They're very low frequencies, but the higher up the side of the star you go, the wavelength gets smaller, and you can hear it.
+Okay, what you're staring at is quite amazing because you know using this system called parallax, NASA knows the radius of five Pleiadian stars. So let's start with Pleiades, and the biggest star in Pleiades is Alcyone. And Alcyone, what I've given you there are the tones where I take the wavelength of the star, and at the equator you would never hear that because that's ultra, you know, very low frequency radio bands. You know, typically VLF is 3,000 to 30,000 hertz, and Earth is 7.83 hertz. So when and that's look at the size of Earth. So when you look at the size of a star, and the Pleiadian suns are younger and bigger than our sun. They're very low frequencies, but the higher up the side of the star you go, the wavelength gets smaller, and you can hear it.
 
 [01:25:40] Art Bell:  
 All right.
@@ -1412,7 +1412,7 @@ Because okay, DNA. This is how you would build an old magnetic field sensor: is 
 Okay, but as what you're discussing now is off in the theoretical world; it has not yet been done.
 
 [01:54:19] David B. Sereda:  
-Well, when you look at some of the articles about, you know, like this one in New Scientist, DNA transistors pave the way for living computers. It's not-I mean, the direction I'm saying to use it is theoretical because what I'm saying is I'm having so many people doing this, pulsing their body with inductance with these coils, the frequencies of distant stars, and having experiences behind sleep and even things happening in the house that you would it would prompt you to say that there's got to be something going on here because it's not just me there's hundreds of people having experiences like I'm talking about remote viewing with frequencies a distant planet or a distant star so I don't I believe one of the greatest mistakes we've made in physics is that we have ignored what Einstein Niels Bohr and Max Planck have said about consciousness as we just keep pretending you know the universe isn't conscious but this is the funny part when they're measuring the Big Bang and they're saying the first second, second second they're acting like somebody's watching the universe banging but if there's nobody around and you don't believe the universe is conscious, nothing's happening, because there's nothing there to observe it, and that's the funny part to me about physicists is when they say that there's no consciousness. What do you mean? You're consciousness. You're looking at the experiment. If you're not looking at the experiment, isn't happening. And they're saying there's no consciousness. And Max Planck was crazy, and Einstein didn't really mean to say that.
+Well, when you look at some of the articles about, you know, like this one in New Scientist, DNA transistors pave the way for living computers. It's not-I mean, the direction I'm saying to use it is theoretical because what I'm saying is I'm having so many people doing this, pulsing their body with inductance with these coils, the frequencies of distant stars, and having experiences behind sleep and even things happening in the house that you would it would prompt you to say that there's got to be something going on here because it's not just me there's hundreds of people having experiences like I'm talking about remote viewing with frequencies a distant planet or a distant star so I don't I believe one of the greatest mistakes we've made in physics is that we have ignored what Einstein Niels Bohr and Max Planck have said about consciousness as we just keep pretending you know the universe isn't conscious but this is the funny part when they're measuring the Big Bang and they're saying the first second, second second they're acting like somebody's watching the universe banging but if there's nobody around and you don't believe the universe is conscious, nothing's happening, because there's nothing there to observe it, and that's the funny part to me about physicists is when they say that there's no consciousness. What do you mean? You're a consciousness. You're looking at the experiment. If you're not looking at the experiment, it isn't happening. And they're saying there's no consciousness. And Max Planck was crazy, and Einstein didn't really mean to say that.
 
 I mean, believe me, I've sat around and worked with some of the best Nobel Prize winners in the world on nuclear fusion and landmine and bomb detection. I know a lot about how electronic systems work and how they're developed, and I know these guys. They tell me. I mean, these are current winners of prizes in physics. That they were just being philosophical when Einstein said that about consciousness, and that when Max Planck said that, and I think that's where we made the biggest mistake: is we don't realize the human nervous system is an electrical system. It can be inducted, like in the case of an alien abduction, your body becomes paralyzed by a field of energy that overtakes you.
 
@@ -1424,7 +1424,7 @@ For Dark Matter News, I'm Leo Ashcraft. Earth may have a hairy mane of dark matt
 
 Crime sentencing has long been based on the present crime and sometimes the defendant's past criminal record in Pennsylvania. Judges could soon consider a new dimension: the future. Pennsylvania is on the verge of becoming one of the first states in the country to base criminal sentences not only on what crimes people have committed and been convicted of, but also on whether they are deemed likely to commit additional crimes. As early as next year, judges there could receive statistically derived tools known as risk assessments to help them decide how much prison time, if any, to assign.
 
-Got paranormal news tips? Strange news? Take a look at past and future programs at DarkMatterNews.com.
+Got paranormal news tips? Strange news? Take a look at past and future programs at darkmatternews.com.
 
 If you've ever dreamed of cruising around town on a floating skateboard like Marty McFly does in the classic '80s flick Back to the Future Part Two, then you could soon be in luck. A pair of innovators is trying to make the futuristic fantasy of riding a hoverboard into a reality. Husband and wife design team Jill and Greg Henderson launched a Kickstarter campaign for their Hendo hoverboard, a levitating skateboard that could hit hover parks as early as October of this year.
 
@@ -1443,7 +1443,7 @@ Hey, McFly, you bojo! Those boards don't work on water.
 Unless you've got power.
 
 [02:00:11] Leo Ashcraft:  
-But it could also be made to hover over aluminum as well as a variety of non-metal materials that are also inductors. The technology behind the hoverboard is also offered in a scaled-back form as the white box developer kit, which is simply a box equipped with the company's signature hover engines. For a look at these new futuristic hoverboards in action, visit DarkMatterNews.com. I'm Leo Ashcraft for Dark Matter News.
+But it could also be made to hover over aluminum as well as a variety of non-metal materials that are also inductors. The technology behind the hoverboard is also offered in a scaled-back form as the white box developer kit, which is simply a box equipped with the company's signature hover engines. For a look at these new futuristic hoverboards in action, visit darkmatternews.com. I'm Leo Ashcraft for Dark Matter News.
 
 [02:00:37] Art Bell:  
 I think David, we actually have somebody in a truck. Now that's kind of unusual for this program. Brian, are you there?
@@ -1472,7 +1472,13 @@ Not easily, and not easily.
 And part of what the caller is talking about, I believe, a lot of the chaos in the electromagnetic transmissions around the planet are what's causing a lot of the heat because chaos produces heat.
 
 [02:02:54] Art Bell:  
-Well, if radio waves could be seen, we'd all be ducking. Trust me, it would just be a soup out there, Denver. I mean, Denver, Colorado. You're on with David.
+Well, if radio waves could be seen, we'd all be ducking. Trust me, it would just be a soup out there.
+
+[02:03:00] David B. Sereda:  
+Absolutely.
+
+[02:03:01] Art Bell:  
+Denver, Colorado. You're on with David.
 
 [02:03:03] Caller 8:  
 Hey, Art, love the show. I'm actually one of the people from the TuneIn app, so I got Joe Rogan to retweet that for you to get you some more listeners. I love Joe.
@@ -1555,10 +1561,10 @@ Okay, let's go to Missouri. Hello, Missouri.
 Yes, actually, it's Christy from Oregon. I just wanted to go ahead and ask you guys your viewpoints on how frequency waves connected with binaural beats, lucid dreaming, out of body experiences, and sleep paralysis. I've been practicing lucid dreaming for about six years now, and you know meditating with binaural beats, and I have found some crazy reactions from it. That's for sure. I was just a little more curious about those frequency waves that we were hearing earlier and how they connected and change our signals in our brain.
 
 [02:07:10] Art Bell:  
-You want that one, David? David,
+You want that one, David? David?
 
 [02:07:13] David B. Sereda:  
-Can you hear me?
+Hello, can you hear me?
 
 [02:07:13] Art Bell:  
 Yes, I hear you.
@@ -1582,7 +1588,7 @@ Yeah, so I'll send you those.
 Okay,
 
 [02:07:54] David B. Sereda:  
-But the point is, over and over and over again. I mean, the caller just asked about sleep paralysis. Yes, when a being or consciousness with a greater magnetic field than your nervous system, which is not very powerful, the human nervous system, usurps it, you become paralyzed because there's far more energy coming from their magnetic field in yours, and therefore they can transfer either a negative or a positive experience to you through that taking over your electrical nervous system. But they wouldn't permanently take over your system. Like there's a story of Robert Monroe in Claude Swanson's book, The Synchronized Universe, where Robert Monroe is sleeping in this cage with all these wires wrapped around the sleeping area, right? And he goes out of body, goes through the wires, and then they put certain frequencies in the wires, and he can't get out of body; he's trapped. And that's what happens with disharmonic.
+But the point is, over and over and over again. I mean, the caller just asked about sleep paralysis. Yes, when a being or consciousness with a greater magnetic field than your nervous system, which is not very powerful, the human nervous system, usurps it, you become paralyzed because there's far more energy coming from their magnetic field than yours, and therefore they can transfer either a negative or a positive experience to you through that taking over your electrical nervous system. But they wouldn't permanently take over your system. Like there's a story of Robert Monroe in Claude Swanson's book, The Synchronized Universe, where Robert Monroe is sleeping in this cage with all these wires wrapped around the sleeping area, right? And he goes out of body, goes through the wires, and then they put certain frequencies in the wires, and he can't get out of body; he's trapped. And that's what happens with disharmonic.
 
 [02:08:52] Art Bell:  
 Hold on, David. Hold on. Caller, caller.
@@ -1599,7 +1605,7 @@ Ones where I was out of body experiences, where I was pulling, I could feel lite
 [02:09:42] David B. Sereda:  
 Well, see that you described the intense vibrations when you're going out, and that's when the electrical nervous system starts getting pulsed, and so it feels like a pulsing because there's a lot of energy moving through the spine and the nervous system, and then eventually you have enough energy in the right frequency to get out. But what I'm saying in the Monroe experiment is there are certain frequencies that will trap you and keep you stuck here, and there's other frequencies that can liberate you and get you out there.
 
-And I found when what really binds us to this body, we can't get out, we can't get past the solar system, or we can't even get past Earth because we're all dreaming at the same frequency as our own planet. So how do you get past it? How do you get out there? And it's simple. The same way you change a radio station, you just got to use a different mantra, is what they would call it in India, in ancient India, in the Vedas, a different sound that would tune you, or a different drum beat in a native, you know, American or First Nation circle, and the timing of that drum beat would be the timing of the wavelength of a distant star, and that's how you would do it.
+And I found when what really binds us to this body, we can't get out, we can't get past the solar system, or we can't even get past Earth because we're all dreaming at the same frequency as our own planet. So how do you get past it? How do you get out there? And it's simple. The same way you change a radio station, you just got to use a different mantra, is what they would call it in India, in ancient India, in the Vedas, a different sound that would tune you, or a different drum beat in a native, you know, American or First Nations circle, and the timing of that drum beat would be the timing of the wavelength of a distant star, and that's how you would do it.
 
 But see, I eventually think this is going to get to the point where these biotransistors, these DNA transistors, will be able to amplify this signal, the very weak signal that goes through the nervous system that may appear as a voice. You may hear a voice, or you may have a vision, but you'll eventually be able to amplify those ultra weak signals, and you'll be able to hear them, just like EVP and reverse speech, you know, or all that stuff that was coming out years ago that you were having on your show. I mean, that's the beginning of consciousness interfacing with technology.
 
@@ -1632,7 +1638,7 @@ Sorry, breaking down in tears.
 Don't panic.
 
 [02:12:04] David B. Sereda:  
-Well, yeah, what I'm saying about dolphins is that they're tonally far more advanced than us. I mean, they can sing in tone far higher frequency than humans. I mean, beyond a hundred thousand hertz, and also very, very low frequencies. But so we don't really have a lot of range. I mean, I have this online course where I teach people how to tone all these tones from the Great Pyramid scale and expand their brainwave range and their consciousness range. But dolphins clearly exhibit a far greater, far more harmonized magnetic field than humans. And what I'm saying in these studies is, with children and even autistic children is the dolphins clearly exhibit a more superior, more desirable, peaceful brainwave state, and they can transpose it onto a human so they can experience it, and that's a form of biological.
+Well, yeah, what I'm saying about dolphins is that they're tonally far more advanced than us. I mean, they can sing in tone far higher frequency than humans. I mean, beyond 100,000 hertz, and also very, very low frequencies. But so we don't really have a lot of range. I mean, I have this online course where I teach people how to tone all these tones from the Great Pyramid scale and expand their brainwave range and their consciousness range. But dolphins clearly exhibit a far greater, far more harmonized magnetic field than humans. And what I'm saying in these studies is, with children and even autistic children is the dolphins clearly exhibit a more superior, more desirable, peaceful brainwave state, and they can transpose it onto a human so they can experience it, and that's a form of biological.
 
 I guess it is magnetic field abduction, and it's a it's a kind abduction, and then there are certain abductions that are involuntary abductions that are not desirable.
 
@@ -1723,4 +1729,4 @@ Thank you, Art.
 [02:17:11] Art Bell:  
 Take care. That's it.
 
-This on every night, five nights a week. It's called Midnight in the Desert. Thank you all and have a worldwide through all the time zones. Have a great night. See you tomorrow.
+It goes on every night, five nights a week. It's called Midnight in the Desert. Thank you all and have a worldwide through all the time zones. Have a great night. See you tomorrow.
