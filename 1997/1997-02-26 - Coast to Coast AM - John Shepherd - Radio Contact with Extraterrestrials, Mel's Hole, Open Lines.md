@@ -332,14 +332,18 @@ All right. So, again, referring to this photograph, what, in God's name, is all 
 Okay, you're looking. Are you talking about the one where I'm standing down in the lower level of the accelerator lab? I'm sure.
 
 [00:34:53] Art Bell:  
-An accelerator lab. Okay. For sure.
+An accelerator lab. Okay.
 
 [00:34:57] John Shepherd:  
-Okay.
+For sure. Okay.
 
 [00:34:57] Art Bell:  
-All right. It's gigantic. Whatever it is, it towers way, way above you. 18 feet 6 inches.
+All right. It's gigantic. Whatever it is, it towers way, way above you.
 
+[00:35:02] John Shepherd:  
+18 feet 6 inches.
+
+[00:35:04] Art Bell:  
 Yeah. What is it?
 
 [00:35:06] John Shepherd:  
@@ -352,19 +356,19 @@ Okay.
 It's an array of capacitors, resonator plates that work together with capacitors to create. You don't get a tuned notch in these frequencies. You tend to get a an efficiency range or a hump. That's the best way to describe it. You don't get such a thing as a perfectly tuned, real tight spike. Right. If you do, then you've limited your frequency to that range, and that's it. Here, you kind of got a. You either got to approach it on the shotgun effect, or you've got to go with a spread spectrum.
 
 [00:35:53] Art Bell:  
-So you want something broader,
+So you want something broader?
 
 [00:35:55] John Shepherd:  
-Right? And still have some degree of efficiency, but because of the frequencies, of course, physically everything is bigger,
+Right. And still have some degree of efficiency, but because of the frequencies, of course, physically everything is bigger.
 
 [00:36:03] Art Bell:  
-Gigantic actually.
+Gigantic, actually.
 
 [00:36:04] John Shepherd:  
 Yes.
 
 [00:36:05] Art Bell:  
-Down in the Hertz range, gigantic,
+Down in the hertz range, gigantic.
 
 [00:36:07] John Shepherd:  
 Huge, and the voltage is operating here as high as 150 kilovolts.
@@ -379,19 +383,19 @@ The physical separation of the equipment is absolutely essential. You find yours
 Have you blown many up?
 
 [00:36:22] John Shepherd:  
-Yes. There was a really interesting experience a few years back. I would say about four years ago during the testing phase of this this new capacitor bank that's in this picture.
+Yes. There was a really interesting experience a few years back. I would say about four years ago during the testing phase of this new capacitor bank that's in this picture.
 
 [00:36:33] Art Bell:  
 Yeah.
 
 [00:36:33] John Shepherd:  
-There are glass plates in there that I that I got scrounged from a glass plate company and from some old TV sets.
+There are glass plates in there that I got scrounged from a glass plate company and from some old TV sets.
 
 [00:36:42] Art Bell:  
 Huh.
 
 [00:36:42] John Shepherd:  
-I I polished them up real good and they're about a quarter inch thick. They're 24 by 20, and I put screen on each side of these glass plates. Okay, ordinary screen, cut it to size to tune it to give it a tuning range. And these plates were hooked up as capacitors in the circuit.
+I polished them up real good and they're about a quarter inch thick. They're 24 by 20, and I put screen on each side of these glass plates. Okay, ordinary screen, cut it to size to tune it to give it a tuning range. And these plates were hooked up as capacitors in the circuit.
 
 [00:37:00] Art Bell:  
 Right.
@@ -415,40 +419,46 @@ Well, with all the incredible land restrictions and things that are going on the
 But they must have seen the publicity of what you've got there.
 
 [00:38:18] John Shepherd:  
-Yes, they have. A matter of fact, here's here's an interesting story related to that, a brief one. Where when I first started doing this stuff, before the room was added on, and there was equipment creeping out into the dining room of the house and the living room, one of the neighbors stopped over, and he he was a farmer kind of guy, and he he looks around, you know, and he looks at my grandma and grandpa and the equipment, and he's looking at some kind of radio or something. He's looking at this, he can't quite figure it out. There's racks, floor to ceiling, of course, full of instruments.
+Yes, they have. A matter of fact, here's an interesting story related to that, a brief one. Where when I first started doing this stuff, before the room was added on, and there was equipment creeping out into the dining room of the house and the living room, one of the neighbors stopped over, and he was a farmer kind of guy, and he looks around, you know, and he looks at my grandma and grandpa and the equipment, and "Is he into some kind of radio or something?" He looks at this, he can't quite figure it out. There's racks, floor to ceiling, of course, full of instruments.
 
 [00:38:54] Art Bell:  
 And there is a photograph on the website of your grandma and grandpa with you there. It looks like you've already absorbed half the living room to me.
 
 [00:39:00] John Shepherd:  
-That's correct. Uh-huh. And and they're kind of they got one side, the TV's got the other side, and equipment's got the rest. It's pretty much that's what it is. And there was even lab equipment and microscopes and other things in the entryway between the living room and dining room.
+That's correct. Uh-huh. And they're kind of they got one side, the TV's got the other side, and equipment's got the rest. It's pretty much that's what it is. And there was even lab equipment and microscopes and other things in the entryway between the living room and dining room.
 
 [00:39:16] Art Bell:  
 I mean, surely people would come over and ask your grandparents whether you had lost your mind, or whether they had lost theirs, or worried about an explosion, or I mean, when you look at all of this equipment, John, to be honest with you, because of I understand the frequencies you're working with, everything is so gigantic that, I mean, to the average person, John, it looks like a madman's laboratory.
 
 [00:39:47] John Shepherd:  
-Oh yeah, that's probably in a abstract sense. I suppose that's where the aspect of art, or where this idea of it being an art form came in, kind of. And totally coincidental to the fact that I've always had a creative spirit to build things and work with my hands. Well, when people see this stuff, now here's a good example. Not too long ago, just after this edition was put on, there was a couple that had a car problem out front.
+Oh yeah, that's probably in a abstract sense. I suppose that's where the aspect of art, or where this idea of it being an art form came in, kind of. And totally coincidental to the fact that I've always had a creative spirit to build things and work with my hands. Well, when people see this stuff, now here's a good example. Not too long ago, just after this addition was put on, there was a couple that had a car problem out front.
 
 [00:40:19] Art Bell:  
-All right, John, we're going to hold on to this until we get back from the top of the hour. All right, sure. Everybody, you've got to see this. Trust me when I tell you. Go to my web page and look at what's there. Project S.T.R.A.T. at www.artbell.com.
+All right, John, we're going to hold on to this until we get back from the top of the hour, all right?
+
+[00:40:25] John Shepherd:  
+Sure.
+
+[00:40:26] Art Bell:  
+Everybody, you've got to see this. Trust me when I tell you. Go to my web page and look at what's there. Project S.T.R.A.T. at `www.artbell.com`.
 
 [00:40:38] Ross Mitchell:  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:41:59] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:42:30] Art Bell:  
-Well, all right, my guest is John Shepherd. John has built what it is very difficult to describe. He has converted his house in Michigan into this gigantic transmitter. This ultra low frequency transmitter designed to attract UFOs. It really is hard in words to describe what he has done. The photographs are on my website. What I would like to do when I begin to take calls here shortly is take calls from those of you who have seen the photographs. So, if everybody else would hold off a little bit, and if you have been fortunate enough to have been to my website and seen the photographs, you will understand the magnitude of what John has done. Or maybe you've seen him on TV or have seen newspaper articles showing these photographs. He convinced his grandmother to invest her entire life savings along with his entire life savings, and they converted their entire house into a transmitter. It's incredible, and we're discussing various aspects of it right now. But I would like to restrict the lines to those who have seen the photographs for now. So, if you would be so kind, everybody just sort of hold off on the phones, unless you have actually seen the photographs, and we'll begin to get calls here shortly. All right, John Shepherd is in Michigan. He's trying to attract UFOs. He noticed that UFOs appear to be appear to be attracted to power lines, and that has long, of course, been the case. And so he decided to transmit incredibly high-powered signals down in the Hertz range, around 40 Hertz, in that area. And in doing so, he has converted his home there, which was, I guess, his grandparents' home, into one megungus transmitter. The size of which you can only understand if you have seen the photographs on my website, and I heartily recommend it. And I am restricting calls in the beginning to those who have seen this, because you've got to see it to believe it. Actually, so if you want to call in, please try and view the photographs first. if not, just sit back and listen, and you'll get a sense by I'm sure what the audience says of the magnitude of what we're talking about. John, how much money have you spent on all this?
+Well, all right, my guest is John Shepherd. John has built what it is very difficult to describe. He has converted his house in Michigan into this gigantic transmitter. This ultra low frequency transmitter designed to attract UFOs. It really is hard in words to describe what he has done. The photographs are on my website. What I would like to do when I begin to take calls here shortly is take calls from those of you who have seen the photographs. So, if everybody else would hold off a little bit, and if you have been fortunate enough to have been to my website and seen the photographs, you will understand the magnitude of what John has done. Or maybe you've seen him on TV or have seen newspaper articles showing these photographs. He convinced his grandmother to invest her entire life savings along with his entire life savings, and they converted their entire house into a transmitter. It's incredible, and we're discussing various aspects of it right now. But I would like to restrict the lines to those who have seen the photographs for now. So, if you would be so kind, everybody just sort of hold off on the phones, unless you have actually seen the photographs, and we'll begin to get calls here shortly. All right, John Shepherd is in Michigan. He's trying to attract UFOs. He noticed that UFOs appear to be attracted to power lines, and that has long, of course, been the case. And so he decided to transmit incredibly high-powered signals down in the Hertz range, around 40 Hertz, in that area. And in doing so, he has converted his home there, which was, I guess, his grandparents' home, into one megungus transmitter. The size of which you can only understand if you have seen the photographs on my website, and I heartily recommend it. And I am restricting calls in the beginning to those who have seen this, because you've got to see it to believe it. Actually, so if you want to call in, please try and view the photographs first. If not, just sit back and listen, and you'll get a sense by I'm sure what the audience says of the magnitude of what we're talking about. John, how much money have you spent on all this?
 
 [00:45:12] John Shepherd:  
-Boy, that's a good question. You know, over all the years we've done this, I would it would be easy, pretty realistic, I think, to say between thirty and sixty thousand dollars. A lot of it was handmade, hand built pieces made, and my grandfather was a tool and die maker, so he taught me machine shop.
+Boy, that's a good question. You know, over all the years we've done this, I would it would be easy, pretty realistic, I think, to say between $30,000 and $60,000. A lot of it was handmade, hand-built pieces made, and my grandfather was a tool-and-die maker, so he taught me machine shop.
 
 [00:45:32] Art Bell:  
 Uh huh.
 
 [00:45:33] John Shepherd:  
-So I was able to machine and make from raw material a lot of the components and parts, taking many years, of course, but saving many thousands of dollars in cost that would normally prohibited.
+So I was able to machine and make from raw material a lot of the components and parts, taking many years, of course, but saving many thousands of dollars in costs that would normally be prohibited.
 
 [00:45:47] Art Bell:  
 All right, so here's this giant room with what is a final tank circuit, and that is the circuit just before you go to the antenna, folks. That literally takes not one floor, but it goes up. I'm trying to think. I'm trying to think of what to compare it to visually. It's like a scene out of Forbidden Planet.
@@ -457,10 +467,10 @@ All right, so here's this giant room with what is a final tank circuit, and that
 Yeah, actually.
 
 [00:46:09] Art Bell:  
-Now, now you remember when they were in the power grid portion in Forbidden Planet? That's what it reminds me of. And then below this, I've got a photograph of you in what appears to be the the high voltage section. I'm not sure it's a black and white photograph, John, and it says danger, high voltage there. What am I looking at? This looks absolutely incredible.
+Now, now you remember when they were in the power grid portion in Forbidden Planet? That's what it reminds me of. And then below this, I've got a photograph of you in what appears to be the high-voltage section. I'm not sure. It's a black-and-white photograph, John, and it says "Danger, High Voltage" there. What am I looking at? This looks absolutely incredible.
 
 [00:46:33] John Shepherd:  
-Okay, Beth, you're looking at the upper story, upper level of the lab, where the final output point is to the antenna through the ceiling of the room. There's a 75 kilovolt cable that goes to the power from the ceiling there, and that's the top side of the transmitter, the output side.
+Okay, you're looking at the upper story, upper level of the lab, where the final output point is to the antenna through the ceiling of the room. There's a 75 kilovolt cable that goes to the power from the ceiling there, and that's the top side of the transmitter, the output side.
 
 [00:46:52] Art Bell:  
 I mean, to me, this puts a lot of these power stations that you see that power cities to shame, and you have everything connected to everything here. And I wish that I fully understood exactly what I'm looking at. Is this the actual coupling to the antenna?
@@ -487,7 +497,7 @@ I'm surprised you've never set your house on fire.
 Oh God, the insurance companies would love it. Actually, they'd hate it. No, that hasn't been a problem. I've been very careful about how I wire everything and how I insulate it and isolate it from flammable surfaces.
 
 [00:48:04] Art Bell:  
-Well, I can clearly see the craftsmanship here is superb. I mean, it's absolutely superb. I I really would love to see all this in person.
+Well, I can clearly see the craftsmanship here is superb. I mean, it's absolutely superb. I really would love to see all this in person.
 
 [00:48:14] John Shepherd:  
 I wish you could, Art. I would love to have you come out and spend some time here in beautiful Michigan and look at this.
@@ -496,25 +506,25 @@ I wish you could, Art. I would love to have you come out and spend some time her
 You develop how much voltage to power this now again?
 
 [00:48:27] John Shepherd:  
-Okay, between the two potential sides of the circuit, since it's basically single phase, but you've got 180 degrees difference between your your signal, your your output stages in the system. So you it's high as 150 kilovolts. By that time, though, when you're running at that high a voltage, you can hear and feel it in the air around you, and you can smell the ozone. That room. We got big ventilator fans. We've had to add to the room to reduce the ozone concentration.
+Okay, between the two potential sides of the circuit, since it's basically single phase, but you've got 180 degrees difference between your signal, your output stages in the system. So you it's high as 150 kilovolts. By that time, though, when you're running at that high a voltage, you can hear and feel it in the air around you, and you can smell the ozone. That room. We got big ventilator fans. We've had to add to the room to reduce the ozone concentration.
 
 [00:48:57] Art Bell:  
-Yeah, I'm sure that's true. I'm sure that's true. And you're broadcasting from, forty to a thousand hertz. Is that about right? Or
+Yeah, I'm sure that's true. I'm sure that's true. And you're broadcasting from 40 to 1,000 hertz. Is that about right? Or...
 
 [00:49:07] John Shepherd:  
-Actually, efficiently between forty hertz is a good. It's really good on the low end at forty hertz. It tapers off as you go above about eight hundred, a thousand hertz. But we still push it to about twelve kilohertz. So we we really push it at twelve. Things get warm at twelve.
+Actually, efficiently between 40 hertz is a good. It's really good on the low end at 40 hertz. It tapers off as you go above about 800, 1,000 hertz. But we still push it to about 12 kilohertz. So we really push it at 12. Things get warm at 12.
 
 [00:49:25] Art Bell:  
 I can imagine they do. Was all of this operating when your grandma was alive?
 
 [00:49:34] John Shepherd:  
-She got to see. Yes, she got to see the first. She was here during the filming for " Look at Us" with Richard Crenna for that TV segment. That time the station was just coming together and going on the air full power. So she did get to see this dream realized, and she was very happy. She she truly enjoyed it. She felt that it was a worthwhile effort to try to discover what these things were and to look into them deeper.
+She got to see. Yes, she got to see the first. She was here during the filming for "Look at Us" with Richard Crenna for that TV segment. That time the station was just coming together and going on the air full power. So she did get to see this dream realized, and she was very happy. She truly enjoyed it. She felt that it was a worthwhile effort to try to discover what these things were and to look into them deeper.
 
 [00:50:02] Art Bell:  
 What about John Shepherd and the FCC? Does the Federal Communications Commission rule in the area in which you transmit?
 
 [00:50:09] John Shepherd:  
-Well, they didn't used to. If I recall correctly, from what I have read, and this is this is kind of what I based it on. Now maybe they changed the rules then. They haven't notified me of the fact, but maybe they will at tonight. But at the time that I did this, I started this. There was like I think it was up to fourteen four or twenty four four kilohertz. It was pretty much unregulated, unlicensed experimental frequencies. They were pretty open down there because nobody used them for anything. They weren't commercially viable, basically. They weren't used for except now that they've got had Project Alpha and some of these other projects for submarine communication. There had been no real use for that frequency, as far as I was aware. And obviously, there's no interference. Or by now they would have said something. We haven't caused any problems with local reception or anything like that by being a low frequency.
+Well, they didn't used to. If I recall correctly, from what I have read, and this is kind of what I based it on. Now maybe they changed the rules then. They haven't notified me of the fact, but maybe they will at tonight. But at the time that I did this, I started this. There was like I think it was up to 14.4 or 24.4 kilohertz. It was pretty much unregulated, unlicensed experimental frequencies. They were pretty open down there because nobody used them for anything. They weren't commercially viable, basically. They weren't used for except now that they've got had Project Alpha and some of these other projects for submarine communication. There had been no real use for that frequency, as far as I was aware. And obviously, there's no interference. Or by now they would have said something. We haven't caused any problems with local reception or anything like that by being a low frequency.
 
 [00:51:03] Art Bell:  
 You're not interfering with anybody's submarine communications.
@@ -526,7 +536,7 @@ Not that I know of. I've been watching the lakefront out here to see if a submar
 Do you have collaborators and friends who help you with this, or are you all on your own?
 
 [00:51:24] John Shepherd:  
-Well, for I will. I'd like to take that back a few years, so I can kind of bring that into a better focus. All right. Okay. in the early '60s, when I was first got into all this electrical stuff in the mid, early to mid '60s, my grandfather was interested in what I did, and and he, I say, he was a tool and die maker, but he had a fascination with automotive coils and and relays and basic things like that. He wasn't real electronically minded, but he had extremely good knowledge of mechanics, so he was able to build things that I kind of asked him to build. Like if I needed a rotating spark gap device, he could make it on the lathe, machine it, and he taught me, of course, the same thing. But I I started off pretty much with building these things, experimenting with stuff I used to find in the alleys of Detroit. I used to roam the alleys looking for old radios, old TVs, anything I could find because I didn't have any real money. An allowance was two dollars a week back then, So you didn't go out and buy much, and there wasn't even really a Radio Shack.
+Well, for I will. I'd like to take that back a few years, so I can kind of bring that into a better focus. All right. Okay. In the early '60s, when I was first got into all this electrical stuff in the mid, early to mid '60s, my grandfather was interested in what I did, and he, I say, he was a tool and die maker, but he had a fascination with automotive coils and relays and basic things like that. He wasn't real electronically minded, but he had extremely good knowledge of mechanics, so he was able to build things that I kind of asked him to build. Like if I needed a rotating spark gap device, he could make it on the lathe, machine it, and he taught me, of course, the same thing. But I started off pretty much with building these things, experimenting with stuff I used to find in the alleys of Detroit. I used to roam the alleys looking for old radios, old TVs, anything I could find because I didn't have any real money. An allowance was $2 a week back then. So you didn't go out and buy much, and there wasn't even really a Radio Shack.
 
 [00:52:34] Art Bell:  
 Sure.
@@ -535,16 +545,16 @@ Sure.
 So anyway, I started out on that kind of a level with it, and it wasn't long before I was really able to put those components together. I got best way to describe is I got a feel for the electrical properties of things and how electricity behaved. I didn't have it written down in formulas. I didn't have the math to do that, but I had a feel for it, and I could put these things together and get certain results. Sometimes there were some rather amusing moments where there'd be an explosion and a pretty black hole in the carpet. My grandpa, number of times, gave me a reprieve from such efforts, and then then I would come back and try it again, and usually either with the result of a much larger explosion and a bigger hole, or a breakthrough, and that's how it all kind of got going. And then moving forward a little now, into the mid 70s, I still do to this day have a very good friend by the name of Mike Johnson, who you probably may have asked you one time. He is an artist, a creative person, very very interesting person. He always he he and I grew up together. Okay, his dad has a cottage next door to this place where I live now with the lab.
 
 [00:53:56] Art Bell:  
-Okay,
+Okay.
 
 [00:53:56] John Shepherd:  
-And it started out back in about I think '72 or '73, just shortly after this station went on the air, I I used to go out with this spotting scope. I had the same 10 power spotting scope that I saw the object with, and I I just go out and look at the stars and play around. I was just having fun. And one day they were over next door in the fall, burning leaves, and I just sat down behind a pile of leaves here that were in our yard, and I watched through the spotting scope, and I saw Mike. He was young then too, about about my age, actually a little younger, and I would see him through the heatwave, and I was kind of just watching him and checking out the neighbors. You know, didn't know really know them, and I got brave enough to the point where I actually walked over and said hello, and I told him what I was doing. And at that point, he just seemed to be fascinated, and we sort of we struck our struck up a great friendship, just a fantastic friendship. And ever since that time, we've shared a lot of inspiration, ideas, and things related to a lot of the same same areas.
+And it started out back in about I think '72 or '73, just shortly after this station went on the air, I used to go out with this spotting scope. I had the same 10-power spotting scope that I saw the object with, and I'd just go out and look at the stars and play around. I was just having fun. And one day they were over next door in the fall, burning leaves, and I just sat down behind a pile of leaves here that were in our yard, and I watched through the spotting scope, and I saw Mike. He was young then too, about my age, actually a little younger, and I would see him through the heatwave, and I was kind of just watching him and checking out the neighbors. You know, didn't really know them, and I got brave enough to the point where I actually walked over and said hello, and I told him what I was doing. And at that point, he just seemed to be fascinated, and we sort of we struck up a great friendship, just a fantastic friendship. And ever since that time, we've shared a lot of inspiration, ideas, and things related to a lot of the same areas.
 
 [00:55:07] Art Bell:  
 So he's helped you out. He's helped you.
 
 [00:55:10] John Shepherd:  
-Yes, yes, in in the sense of a very powerful kind of a very a very level-headed and down-to-earth kind of person. He has his feet on the ground, maybe a little firmer than I do, because I tend to get more abstract and more out on concepts and ideas and maybe the art of it or whatever the the far-out off concepts of it, where he he does that too, but he has his feet maybe rooted a little firmer on Terra Firma. But his influences got me into music, basically got my interests in creative music. I mean, things that are non not really commercial per se, but are truly truly artistic expressions that the individual artist expresses himself through, you know, and in music.
+Yes, yes, in the sense of a very powerful kind of a very level-headed and down-to-earth kind of person. He has his feet on the ground, maybe a little firmer than I do, because I tend to get more abstract and more out on concepts and ideas and maybe the art of it or whatever the far-out off concepts of it, where he does that too, but he has his feet maybe rooted a little firmer on Terra Firma. But his influences got me into music, basically got my interests in creative music. I mean, things that are non not really commercial per se, but are truly truly artistic expressions that the individual artist expresses himself through, you know, and in music.
 
 [00:55:56] Art Bell:  
 Well, you remember Close Encounters of the Third Kind?
@@ -556,22 +566,34 @@ Yes.
 The communication with the saucer in that movie was with musical tones. Correct. And there is a mathematical precision, of course, to music. So it does make sense, I suppose, particularly in view of the fact that UFOs appear to be attracted to these very low frequencies, as evidenced by 60 hertz, which is the frequency of transmission lines, electricity in this country, AC. Right. So it makes sense, I guess, to me that you're doing what you're doing. Have you ever, in your opinion, actually brought a UFO down?
 
 [00:56:44] John Shepherd:  
-In my opinion, and I stress that it's circumstantial. I make no claims that I've actually done it, but I would say that the circumstantial indications are that that there have been a number of times when in '73 and even in '72, when these things were attracted to the signals we were sending out, something it appeared that they were. I want to I want to stress that they appeared that they were.
+In my opinion, and I stress that it's circumstantial. I make no claims that I've actually done it, but I would say that the circumstantial indications are that there have been a number of times when in '73 and even in '72, when these things were attracted to the signals we were sending out, something it appeared that they were. I want to stress that they appeared that they were.
 
 [00:57:11] Art Bell:  
 Is there any difference between what you were sending then and what you're sending now?
 
 [00:57:16] John Shepherd:  
-Yes, quite quite a degree of difference. At that time, of course, the transmitter, the only transmitter on the air, was the 150 watt V L V M B vertical micro beacon, and that was just basically I had an amplifier wired up that would feedback on itself and would pulse and modulate, make all kinds of racket. That was the best way to describe it. And then after I got that refined to the point where I could control that racket and actually get exact tones or pulses and given time sequences, and I had a tone pulse transmitter, and that signal was what I started with. And then we added about a year later, I added this song from a humpback whale, and then music from the group Soft Machine, which was a rather interesting kind of almost fusion electronic jazz group. And then things just kept going on from there, and I got more and more involved in creating even my own music and signals sent out. And Mike, by nature, was artistically inclined. He had a real strong interest in these areas, music and so forth. And we often played together and created our own music, and even in live settings, recorded it, then brought it back and aired it. So it was kind of like a real grassroots create your own radio program radio station thing.
+Yes, quite a degree of difference. At that time, of course, the transmitter, the only transmitter on the air, was the 150-watt V L V M B, vertical marker beacon, and that was just basically I had an amplifier wired up that would feed back on itself and would pulse and modulate, make all kinds of racket. That was the best way to describe it. And then after I got that refined to the point where I could control that racket and actually get exact tones or pulses and given time sequences, and I had a tone pulse transmitter, and that signal was what I started with. And then we added about a year later, I added this song from a humpback whale, and then music from the group Soft Machine, which was a rather interesting kind of almost fusion electronic jazz group. And then things just kept going on from there, and I got more and more involved in creating even my own music and signals sent out. And Mike, by nature, was artistically inclined. He had a real strong interest in these areas, music and so forth. And we often played together and created our own music, and even in live settings, recorded it, then brought it back and aired it. So it was kind of like a real grassroots create your own radio program radio station thing.
 
 [00:58:35] Art Bell:  
 Yep. All right. I've got a couple of people who would like to say hello to you. Sure. West of the Rockies, you're on the air with John Shepherd. Hello.
 
 [00:58:44] Caller 1 (Frank):  
-Yes. Hi, Frank in Seattle.
+Yes.
+
+[00:58:44] Art Bell:  
+Hi.
+
+[00:58:44] Caller 1 (Frank):  
+Frank in Seattle.
 
 [00:58:46] Art Bell:  
-Seattle. Yes. Hi, Frank.
+Seattle.
+
+[00:58:46] Caller 1 (Frank):  
+Yes.
+
+[00:58:46] Art Bell:  
+Hi, Frank.
 
 [00:58:47] Caller 1 (Frank):  
 Yeah. Hello, John. Myself, I'm also an amateur radio operator here. I don't know, is John a ham operator?
@@ -589,7 +611,7 @@ Okay. Yes, I have them on my web. I see them all in Ken's and his room where he 
 And yes, that's correct. About 18 feet 6 inches tall. That room has modular flooring and steel frame floors that you can adjust or remove entire sections of, so you can accommodate such large equipment.
 
 [00:59:39] Caller 1 (Frank):  
-And then I see the high voltage part of it, that part there too, that goes up to the antennas.
+And then I see the high-voltage part of it, that part there too, that goes up to the antennas.
 
 [00:59:44] John Shepherd:  
 Mm-hmm.
@@ -619,10 +641,10 @@ Yes.
 And you know it's going to be dealing with some very low frequencies. In fact, even lower than the ones you're fooling with right now, that are thought to be very close to our brains' operating frequency.
 
 [01:00:22] John Shepherd:  
-Yes, very, very, very concerned and very interested at the same time in this. And I will be doing some serious efforts toward monitoring this activity. Now, you mentioned not only on your web page but on your program the other night about the frequencies and that they'll actually be visual in cart. That's rather fascinating. But most of those frequencies are forgiven. We're in the, I think, was 6.99 or 9.
+Yes, very, very, very concerned and very interested at the same time in this. And I will be doing some serious efforts toward monitoring this activity. Now, you mentioned not only on your web page but on your program the other night about the frequencies and that they'll actually be issuing a card. That's rather fascinating. But most of those frequencies that were given were in the, I think it was 6.99 or 9.
 
 [01:00:49] Art Bell:  
-Yeah, three, three point four four megacycles or something megahertz and 6.99, something like that.
+Yeah, 3.44 megacycles or something megahertz and 6.99, something like that.
 
 [01:00:55] John Shepherd:  
 Right.
@@ -631,7 +653,7 @@ Right.
 But eventually they're going to be fooling with very, very low frequencies, and yours are pretty low, and that's why I asked you about the biological effects. You're running awfully high power on very low frequencies, and I really would be concerned for for some sort of biohazard connected with this. And but you tell me you have no third eye yet, and
 
 [01:01:18] John Shepherd:  
-Right. It is interesting though that I I have felt some unusual. In one case, I will say there is one case where.
+Right. It is interesting though that I have felt some unusual. In one case, I will say there is one case where.
 
 [01:01:26] Art Bell:  
 All right, hold the case. We're at the bottom of the hour. We'll come back and discuss that in a moment. One case where something happened. We'll find out.
@@ -652,22 +674,22 @@ This is Art Bell. If human beings only use a small portion of our brains, what m
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:03:44] Art Bell:  
-And story we're doing is that of a very, very, very interesting man named John Shepherd. And I'm not sure we should be doing it on radio. This probably is a story for television, because of the visual aspect of it. I know that not all of you, by a long shot, have computers and can see the photographs that we've got up on the website. I've intentionally had them there for several days, so that you could see the magnitude of what it is we're talking about. As a matter of fact, a faxer here says it quite well. Art, the photographs on your web page are a must. The visual provided brings his efforts alive. This is more than obsession. It's dedication, genius at work. That's Daryl in Rancho Mirage, and I absolutely agree with that. John has converted his entire house to a ultra low frequency transmitter in the 40 hertz range, running about a thousand watts, which is a lot of power at that frequency, extremely high voltage, and it looks like the wildest lab that you've ever seen in your whole life. John looks a little eccentric, perhaps, but sounds and otherwise looks quite normal, and he's trying to attract UFOs with these ultra low frequencies. And again, I would ask that only those of you that have seen the photographs call, so the audience can get a sense of what it is we're talking about. Because without this visual, it's really it's hard to imagine, frankly. Incidentally, Christie Brinkley was just a guest, I guess, tonight on the Jay Leno show, and it seems Christie Brinkley just had a UFO encounter of some sort, with which the FBI became involved. Yes, the FBI. All right, back now to John Shepherd. John,
+And the story we're doing is that of a very, very, very interesting man named John Shepherd. And I'm not sure we should be doing it on radio. This probably is a story for television, because of the visual aspect of it. I know that not all of you, by a long shot, have computers and can see the photographs that we've got up on the website. I've intentionally had them there for several days, so that you could see the magnitude of what it is we're talking about. As a matter of fact, a faxer here says it quite well. "Art, the photographs on your web page are a must. The visual provided brings his efforts alive. This is more than obsession. It's dedication, genius at work." That's Daryl in Rancho Mirage, and I absolutely agree with that. John has converted his entire house to a ultra low frequency transmitter in the 40 hertz range, running about 1,000 watts, which is a lot of power at that frequency, extremely high voltage, and it looks like the wildest lab that you've ever seen in your whole life. John looks a little eccentric, perhaps, but sounds and otherwise looks quite normal, and he's trying to attract UFOs with these ultra low frequencies. And again, I would ask that only those of you that have seen the photographs call, so the audience can get a sense of what it is we're talking about. Because without this visual, it's really it's hard to imagine, frankly. Incidentally, Christie Brinkley was just a guest, I guess, tonight on the Jay Leno show, and it seems Christie Brinkley just had a UFO encounter of some sort, with which the FBI became involved. Yes, the FBI. All right, back now to John Shepherd. John?
 
 [01:05:48] John Shepherd:  
-Yes,
+Yes?
 
 [01:05:49] Art Bell:  
 In Michigan. Again, a lot of people who want to talk to you, John. What would you say to the people of America about what you're doing?
 
 [01:05:58] John Shepherd:  
-Well, I think first of all, I'd that I'm just an individual who had a curiosity about things that maybe reached beyond the normal realms, and I I followed that curiosity up by actually dedicating and putting forth the effort, time and money to try to better understand it, to get a better handle on it. And I'm strong. What can I say? I had an experience when I was younger that influenced me for the rest of my life that set me on a course creatively, inspirationally, and technically to try to get a better better look at this fascinating subject. And ever since, I I have not lost my enthusiasm for searching out that mystery.
+Well, I think first of all, I'd express that I'm just an individual who had a curiosity about things that maybe reached beyond the normal realms, and I followed that curiosity up by actually dedicating and putting forth the effort, time and money to try to better understand it, to get a better handle on it. And I'm strong. What can I say? I had an experience when I was younger that influenced me for the rest of my life that set me on a course creatively, inspirationally, and technically to try to get a better look at this fascinating subject. And ever since, I have not lost my enthusiasm for searching out that mystery.
 
 [01:06:42] Art Bell:  
 What are you going to do with this house when you pass on, I mean, should it become a museum?
 
 [01:06:48] John Shepherd:  
-That's a thought I've had. That is has been one of the thoughts. A lot of things have been going on due to the economics of all this. Just to put it in quick nutshell, I've had the place, the house, and the project up for sale, and it may be a situation where it may be sold to someone. I, it's hard to say. Nothing's happened yet. It's just it's just in the works, and the that was one of the interesting highlights of of trying to do this kind of thing is, you know, you think you can pretty much do just about anything with with what you have, but you realize real quick, you realize how expensive it really is.
+That's a thought I've had. That is has been one of the thoughts. A lot of things have been going on due to the economics of all this. Just to put it in quick nutshell, I've had the place, the house, and the project up for sale, and it may be a situation where it may be sold to someone. I, it's hard to say. Nothing's happened yet. It's just in the works, and the that was one of the interesting highlights of trying to do this kind of thing is, you know, you think you can pretty much do just about anything with what you have, but you realize real quick, you realize how expensive it really is.
 
 [01:07:31] Art Bell:  
 Oh yes. Out of curiosity, what would any buyer do with this?
@@ -676,10 +698,10 @@ Oh yes. Out of curiosity, what would any buyer do with this?
 I would imagine it would be a situation where either the person would want to would have to have the kind of eccentric degree of interest in electronics or in the UFO phenomena, or, say, a movie company or somebody that would want this for some use like that for filming or for studio for whatever.
 
 [01:07:59] Art Bell:  
-Yeah, that I can understand. All right, first time caller line. You're on the air with John Shepherd in Michigan. Hello.
+Yeah, that I can understand. All right, first-time caller line. You're on the air with John Shepherd in Michigan. Hello.
 
 [01:08:08] Caller 2 (Jack):  
-Yes, name is Jack.
+Yes, my name is Jack.
 
 [01:08:09] Art Bell:  
 Hi, Jack. Where are you?
@@ -694,7 +716,7 @@ All right.
 KC4PWE all the time.
 
 [01:08:17] Art Bell:  
-Oh, you're ham, all right.
+Oh, you're a ham, all right.
 
 [01:08:18] Caller 2 (Jack):  
 Right, yeah. I've tinkered around with. Right now, I'm in the process of building one of Wayne Green's bioelectrifiers.
@@ -703,7 +725,7 @@ Right, yeah. I've tinkered around with. Right now, I'm in the process of buildin
 Yeah, I saw you.
 
 [01:08:25] Caller 2 (Jack):  
-So anyway, I got a question for John. Smithville station. I ran up on. Been several months back. Fella had built a thing he called a Stelatron. His name was Doctor L. G. Lawrence, and he's the president of the E. Coli Institute of San Bernardino, California Research Institute. Are you familiar with him, John?
+So anyway, I got a question for John. Some information I ran up on. It's been several months back. Fella had built a thing he called a Stelatron. His name was Doctor L. G. Lawrence, and he's the president of the Ecola Institute of San Bernardino, California, a research institute. Are you familiar with him, John?
 
 [01:08:53] John Shepherd:  
 No, matter of fact, not.
@@ -721,13 +743,13 @@ Okay, what what this Stelatron thing is that he built is it picks up the the bio
 What did you think of the photographs of what John has done?
 
 [01:09:51] Caller 2 (Jack):  
-Well, it was amazing. Some of the some of the arrays he built there, especially the one in the that was about eighteen foot tall in that one addition, that additional room that he had.
+Well, it was amazing. Some of the arrays he built there, especially the one in the that was about 18 foot tall in that one addition, that additional room that he had.
 
 [01:10:03] Art Bell:  
 All right, it brings up an interesting question, John. How do things grow around your house? Do they grow normally?
 
 [01:10:09] John Shepherd:  
-Yes, they do. I see, as far as plants or animals. A matter of fact, there's a raccoon just outside the studio right now walking around. It doesn't seem to have any effect. There doesn't appear to be any any real variation that I can determine visually, at least.
+Yes, they do. I see, as far as plants or animals. A matter of fact, there's a raccoon just outside the studio right now walking around. It doesn't seem to have any effect. There doesn't appear to be any real variation that I can determine visually, at least.
 
 [01:10:27] Art Bell:  
 Because the man is right, plants. You know the old thing about you sing to them and they grow better and all of that. I would imagine these kinds of frequencies would affect growing things, but that's just a guess. There's certainly a lot of research going on now indicating that 60 hertz or power lines may be even carcinogenic.
