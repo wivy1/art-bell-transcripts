@@ -350,7 +350,7 @@ And I want to acknowledge him over and over again because that's what science is
 Yes,
 
 [00:26:38] Richard C. Hoagland:  
-In the summer of 1984, within days of our presenting this paper that Rautenberg and I and Brandenburg and DiPietro, Molenaar, and others all participating in our first SRI study had collaborated on and had given to John to present at the case for Mars conference in Boulder, Colorado, in that summer of ' 84, within days of that paper, Soviet Life carried this story by Avinsky called "Pyramids on Mars?" which was shocking and incredibly prescient because the Soviets, through that, claimed they had discovered Sidonia and they were the ones proposing it was artificial and that it was connected to Egypt. And Avinsky, specifically in that story, simultaneous with our own work, claimed that the key to resolving the whole problem was the geometry of the city and the pyramids connected to the face at Sidonia. In other words, my own geometric relationship model, which in turn was borrowed liberally from you know our friend Carl Sagan, it was Carl in Cosmos back in the ' 60s who said, if I'm not mistaken, actually was the ' 70s. I'm making him a little bit older than he is. That terrestrial intelligent life, intelligent life on Earth, first manifests itself through the geometric regularity of its constructions. I.e., if you want to look down on another planet and see if there's anybody at home, look for the geometry. It's that simple.
+In the summer of 1984, within days of our presenting this paper that Rautenberg and I and Brandenburg and DiPietro, Molenaar, and others all participating in our first SRI study had collaborated on and had given to John to present at the case for Mars conference in Boulder, Colorado, in that summer of '84, within days of that paper, Soviet Life carried this story by Avinsky called "Pyramids on Mars?" which was shocking and incredibly prescient because the Soviets, through that, claimed they had discovered Sidonia and they were the ones proposing it was artificial and that it was connected to Egypt. And Avinsky, specifically in that story, simultaneous with our own work, claimed that the key to resolving the whole problem was the geometry of the city and the pyramids connected to the face at Sidonia. In other words, my own geometric relationship model, which in turn was borrowed liberally from you know our friend Carl Sagan, it was Carl in Cosmos back in the '60s who said, if I'm not mistaken, actually was the '70s. I'm making him a little bit older than he is. That terrestrial intelligent life, intelligent life on Earth, first manifests itself through the geometric regularity of its constructions. I.e., if you want to look down on another planet and see if there's anybody at home, look for the geometry. It's that simple.
 
 [00:28:14] Art Bell:  
 Okay.
@@ -398,7 +398,7 @@ The facts are that we've got data unequivocally demonstrating that NASA knew tha
 So you're not claiming to have found Mariner Nine data.
 
 [00:32:18] Richard C. Hoagland:  
-No, we have not found Mariner Nine Cydonia frames. We have not. But it is logical to presume that as part of that very exhaustive and comprehensive mission, with somewhat primitive television systems, but they were comparable to what was on Viking, because the technology really hadn't changed between the two space missions. Even though Mariner Nine was in ' 71 and Viking was in ' 76, the technology was basically the same. It is reasonable to presume that they had a heads up because of the Mariner Nine data.
+No, we have not found Mariner Nine Cydonia frames. We have not. But it is logical to presume that as part of that very exhaustive and comprehensive mission, with somewhat primitive television systems, but they were comparable to what was on Viking, because the technology really hadn't changed between the two space missions. Even though Mariner Nine was in '71 and Viking was in '76, the technology was basically the same. It is reasonable to presume that they had a heads up because of the Mariner Nine data.
 
 [00:32:51] Art Bell:  
 Do we know that Mariner Nine overflew the area?
@@ -998,7 +998,7 @@ You think you'd want to get there first, right?
 Yes.
 
 [01:13:25] Richard C. Hoagland:  
-So we sent three astronauts, John Young, Tom Stafford, and Gene Cernan, in their intrepid Apollo 10 mission, which was a duplicate down to the lunar module, to basically go around the moon and rehearse the landing, and we didn't give Tom Stafford, who then became General Stafford later on, the fuel to land Apollo 10 on the moon. Now think about that. You're in an all-out race with the Russians. You had a brilliantly successful Apollo 8 in December of ' 68. It's now May of ' 69. The end of the year is approaching at warp nine. I mean, the end of the decade.
+So we sent three astronauts, John Young, Tom Stafford, and Gene Cernan, in their intrepid Apollo 10 mission, which was a duplicate down to the lunar module, to basically go around the moon and rehearse the landing, and we didn't give Tom Stafford, who then became General Stafford later on, the fuel to land Apollo 10 on the moon. Now think about that. You're in an all-out race with the Russians. You had a brilliantly successful Apollo 8 in December of '68. It's now May of '69. The end of the year is approaching at warp nine. I mean, the end of the decade.
 
 [01:14:03] Art Bell:  
 So you're saying, why do a recon? Why not give them the fuel and do it on that mission?
@@ -1184,7 +1184,7 @@ Now we were told, as you know, part of our our briefings with Cronkite, that the
 Makes sense. Okay.
 
 [01:27:04] Richard C. Hoagland:  
-So, I factored in all the known data, and I I picked as my source an impeccable authority. There is a geologist named Donald Wilhelms, who was one of the high-level geologists at the U.S. Geological Survey, who's written a brilliant tour de force of the scientific aspect of the Apollo missions to the moon. It's called "To a Rocky Moon," published by the University of Arizona Press. Pub date is ' 94, I think. It's available now in trade paperback. It's got a beautiful silver cover with an Apollo 17 image of the Taurus-Littrow region on the on the cover. I recommend strongly. Anybody interested in this, go out and get this book. Find this book, because in this book is a very careful and detailed chronology of the involvement of science and geology with the lunar process, moving through the unmanned missions, the Rangers, the Surveyors, the Lunar Orbiters, and then through Apollo and then into the post-Apollo phase. It's a meticulous step by step, with copious footnotes and a highly documented chronology of how we did it.
+So, I factored in all the known data, and I I picked as my source an impeccable authority. There is a geologist named Donald Wilhelms, who was one of the high-level geologists at the U.S. Geological Survey, who's written a brilliant tour de force of the scientific aspect of the Apollo missions to the moon. It's called "To a Rocky Moon," published by the University of Arizona Press. Pub date is '94, I think. It's available now in trade paperback. It's got a beautiful silver cover with an Apollo 17 image of the Taurus-Littrow region on the on the cover. I recommend strongly. Anybody interested in this, go out and get this book. Find this book, because in this book is a very careful and detailed chronology of the involvement of science and geology with the lunar process, moving through the unmanned missions, the Rangers, the Surveyors, the Lunar Orbiters, and then through Apollo and then into the post-Apollo phase. It's a meticulous step by step, with copious footnotes and a highly documented chronology of how we did it.
 
 [01:28:14] Art Bell:  
 Less than a minute.
@@ -1478,7 +1478,7 @@ Baloney.
 Baloney.
 
 [01:40:04] Richard C. Hoagland:  
-Baloney. What I think happened, and I've now checked with some of the engineers who were part of the actual team in mission control that afternoon, and I've checked this with them, and they say, "Holy cow, you're right. It could have happened that way." I think that they got updates from the computers and the tracking stations on Earth to guide them to the exact coordinates where the ISIS 19.5 degrees alignment would occur, and that meant they had to land about five miles long. That meant information had to be radioed from Earth up to the spacecraft, but most of NASA was not supposed to know. All right, because they're not in on it.
+Baloney. What I think happened, and I've now checked with some of the engineers who were part of the actual team in mission control that afternoon, and I've checked this with them, and they say, "Holy cow, you're right. It could have happened that way." I think that they got updates from the computers and the tracking stations on Earth to guide them to the exact coordinates where the Isis 19.5 degrees alignment would occur, and that meant they had to land about five miles long. That meant information had to be radioed from Earth up to the spacecraft, but most of NASA was not supposed to know. All right, because they're not in on it.
 
 [01:40:47] Art Bell:  
 Right.
@@ -1745,43 +1745,25 @@ While we're all outside, gathered around this incredible opening of the Sphinx l
 Hey, Richard.
 
 [01:52:29] Richard C. Hoagland:  
-It has to happen now. Let me finish my punchline.
-
-[01:52:31] Art Bell:  
-You know, I've got to
-
-[01:52:32] Richard C. Hoagland:  
-Get my punchline.
+It has to happen now. Let me finish my punchline. You know, I've got to get my punchline.
 
 [01:52:33] Art Bell:  
 All right, punch.
 
 [01:52:34] Richard C. Hoagland:  
-Guess how many days precisely? And Keith Rowland helped me figure this out because it's on our website. And when I told him, he could not believe I was because I predicted this before he knew why it was significant the other night,
-
-[01:52:49] Art Bell:  
-Two nights
-
-[01:52:49] Richard C. Hoagland:  
-Ago. We have a counter on our website. Number of days since the lunar landing.
+Guess how many days precisely? And Keith Rowland helped me figure this out because it's on our website. And when I told him, he could not believe I was because I predicted this before he knew why it was significant the other night, two nights ago. We have a counter on our website. Number of days since the lunar landing.
 
 [01:52:54] Art Bell:  
 Yes.
 
 [01:52:55] Richard C. Hoagland:  
-He said to me, "You know, it's going to turn over at ten thousand soon." And I said, "Holy cow! I'll bet it's December fifth." He did a quick calculation. December fifth, it will be precisely ten thousand days since we landed at Tranquility on July twentieth on the moon with ISIS at 19.5 degrees,
-
-[01:53:16] Art Bell:  
-Until
-
-[01:53:17] Richard C. Hoagland:  
-It reads capitulates precisely again. That's when they're going to open it. And now you know, as Paul Harvey said, the rest of the story.
+He said to me, "You know, it's going to turn over at 10,000 soon." And I said, "Holy cow! I'll bet it's December 5." He did a quick calculation. December 5, it will be precisely 10,000 days since we landed at Tranquility on July 20 on the moon with Isis at 19.5 degrees, until it recapitulates precisely again. That's when they're going to open it. And now you know, as Paul Harvey said, the rest of the story.
 
 [01:53:30] Art Bell:  
-Well, you know what I have here in my hand? Your invitation to the opening, Richard. He's
+Well, you know what I have here in my hand? Your invitation to the opening, Richard.
 
 [01:53:40] Richard C. Hoagland:  
-Flourishing paper, folks.
+He's flourishing paper, folks.
 
 [01:53:41] Art Bell:  
 I don't think you're going. I don't think I'm going. Ah, they'll never let you anywhere near it now, Richard.
@@ -1793,7 +1775,7 @@ But you see, we have our sources. It doesn't matter. If this comes off the way I
 Was that a point?
 
 [01:54:07] Richard C. Hoagland:  
-This has to happen this year before the end of ' 96 because this geometry will not repeat. This is almost at the level of can I even use the word prophecy?
+This has to happen this year before the end of '96 because this geometry will not repeat. This is almost at the level of can I even use the word prophecy?
 
 [01:54:19] Art Bell:  
 Well, you can. So in other words, it
@@ -1820,10 +1802,10 @@ Exactly.
 Which means we'll catch them. Now, of course, I really piss somebody off.
 
 [01:54:31] Art Bell:  
-Now maybe you'll catch
+Now maybe you'll catch them.
 
 [01:54:33] Richard C. Hoagland:  
-Them. No, we'll catch them. And your audience.
+No, we'll catch them. And your audience.
 
 [01:54:36] Art Bell:  
 How is anybody going to be caught unless there's a presence there?
@@ -1832,10 +1814,10 @@ How is anybody going to be caught unless there's a presence there?
 There will be.
 
 [01:54:40] Art Bell:  
-Well, maybe there will be. Look at your invitation. It's in tatters. It's absolutely. It's not my
+Well, maybe there will be. Look at your invitation. It's in tatters. It's absolutely -
 
 [01:54:44] Richard C. Hoagland:  
-Invitation. I don't have to be there. Remember, we have sources everywhere,
+It's not my invitation. I don't have to be there. Remember, we have sources everywhere,
 
 [01:54:49] Art Bell:  
 Even
@@ -1853,13 +1835,13 @@ Anyway,
 Well, not anyway. No, that's important, Richard.
 
 [01:55:08] Richard C. Hoagland:  
-Oh no, no, I totally understand. I totally understand. It's because this is this is preparation time. Now there will be a fake, not out of fake. It'll be kind of a false alarm the first week in November regarding all this,
+Oh no, no, I totally understand. I totally understand. It's because this is preparation time. Now there will be a fake, not a fake. It'll be kind of a false alarm the first week in November regarding all this.
 
 [01:55:22] Richard C. Hoagland:  
-And then it will go away. And the real date is December fifth. Mark it on your calendars, folks.
+And then it will go away. And the real date is December 5. Mark it on your calendars, folks.
 
 [01:55:29] Art Bell:  
 Oh, I've marked it.
 
 [01:55:30] Richard C. Hoagland:  
-It's exactly ten thousand nights since we...
+It's exactly 10,000 nights since we...
