@@ -1551,7 +1551,7 @@ Yeah.
 [01:17:46] Art Bell:  
 Yeah. Have a good night. Oh, I think they have souls. I do, and I know all the arguments that would suggest it can't be, isn't, and the Bible says it cannot be so, and so forth and so on. Sorry, I believe differently. I think animals do have souls. I've always thought that. And if you're a real animal person, whether you're a dog person or a cat person or you know kangaroo person, whatever it is you fancy, then you know that all animals have separate, distinct, discernible, unmistakable personalities-real personalities. They have passion. They have love. They have dislikes. They have so many measurable things. They may not have speech, but that's okay. They don't have to talk to you most times for you to understand what it is they think or want or feel. And with so much, with emotions, with so many identifiable intelligence-like traits, well, I think they have souls. I've always thought that, and I suppose I always will. But moreover, I think I have encountered the ghosts of animals. I'm Art Bell. This is Coast to Coast AM. Not much point fearing him, because when he comes for you, it's your time, right? Might as well go peaceably.
 
-[01:19:45] Ross Mitchell:  
+[01:19:45] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295.
 
 [01:20:14] Art Bell:  
@@ -2277,7 +2277,7 @@ Yeah. Well, I had never done that before.
 [01:59:00] Art Bell:  
 Yeah. That's your version of I see dead people. There's a lot of stories, you know, about truck drivers and the road, and maybe that's because a lot of people die on the road. This is Ghost to Ghost AM. I'm Art Bell.
 
-[01:59:29] Ross Mitchell:  
+[01:59:29] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:00:00] Art Bell:  
