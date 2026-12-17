@@ -55,7 +55,7 @@ Well, you know, you got to sign away your constitutional rights to fight, protec
 [00:20:06] Art Bell:  
 Well, that's a very broad political. This is dichotomy. I mean, yeah, it is. Of course, the Constitution is being eroded. You know, in the broader sense, as we fight terrorism, the natural outcome of terrorism is going to be an erosion of personal rights. To fight it, we've got to search where we did not previously search. To fight it, we've got to be able to come up with all kinds of new technology, face face recognition programs, that sort of thing. There's got to be tighter controls at the border, and those things that you consider to be your right of privacy are certainly becoming eroded as we fight terrorism. Just no question about it. But I don't see any contradiction with regard to somebody taking an oath to, you know, join one of the U.S. armed services, and protect the Constitution. Not, maybe in the very broadest sense, but in the meantime, believe me, a soldier still follows orders. When you're in the military, that's what you do. You follow orders, and you let policy be decided in Washington. That's just how it works. Good morning.
 
-[00:23:14] Ross Mitchell:  
+[00:23:14] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:55] Art Bell:  
@@ -405,7 +405,7 @@ What's your opinion? Do you feel that we are running out of gas, out of you know
 [00:41:58] Art Bell:  
 I think, sir, that The Long Emergency-that was the title of the article that I read-and by the way, I have scheduled the author of that Rolling Stone article on the show. So I thought you might be interested in that. Those of you who thought that that was an inspired article, the man who wrote it in person is even more inspiring. Very vocal. It's called the Long Emergency, and in answer to your question, caller, no, I don't think we're running out of oil. I think that we're at the top of the bell curve, which means we have already extracted the first half of the known reserves in the world. We've already taken them out of the ground. The second half is going to be much harder, much more expensive to extract, so we're not out of oil, but the price of oil is going to spiral to a point that it could do irreparable damage to our economy. That was kind of the point made in that article, and I was so impressed with that article that not only did I read the bulk of it to you here on the air, but I also invited the author who wrote for Rolling Stone magazine onto the program. That'll be here coming up in the next couple of weeks or so. Coming up next is Dr. Raymond Moody. I've known Raymond for many, many years. Probably the top of his field. His field is near-death experience. It's a wild one. It'll be a wild show. Coming up next.
 
-[00:45:03] Ross Mitchell:  
+[00:45:03] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:45] Art Bell:  
@@ -519,7 +519,7 @@ Not that I know of. I mean, I mean, you know, it's easy for people to say, "Oh, 
 [01:04:54] Art Bell:  
 Doc, doctor, hold that story. We'll get right back to it. We're at a break point here at the bottom of the hour. Fey, that moment of absolute lucidity, fascinating stuff from a fascinating man, Dr. Raymond Moody, foremost researcher on near death in the world, from the high desert in the midst of the night, which is where we belong. Of course, this is Coast to Coast AM. Good morning.
 
-[01:07:13] Ross Mitchell:  
+[01:07:13] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:54] Art Bell:  
@@ -657,10 +657,10 @@ Oh, good.
 [01:26:54] Art Bell:  
 So wonderful. Hold it right there, Doctor Moody. As a matter of fact, in that case, one like it was on 60 Minutes. It, it's a remarkable story. Doctor Raymond Moody is my guest.
 
-[01:27:08] Ross Mitchell:  
+[01:27:08] Ross Mitchell (recording):  
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.
 
-[01:28:43] Ross Mitchell:  
+[01:28:43] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:29:24] Art Bell:  
@@ -854,7 +854,7 @@ To really get closer to the truth about this. You know, I've been telling you fo
 [01:49:00] Art Bell:  
 Maybe one day a scientific explanation will be possible. Dr. Raymond Moody is my guest. I wonder what that would do to the world. Don't you? If science said, we've got it, we've got the proof. There is life after death. What would that do to the world?
 
-[01:50:49] Ross Mitchell:  
+[01:50:49] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:30] Art Bell:  
@@ -1019,7 +1019,7 @@ Some
 [02:11:14] Unknown Speaker 3:  
 White only you believed photo, my five times a dreamer. Yeah, yeah, yeah, yeah. Found
 
-[02:12:46] Ross Mitchell:  
+[02:12:46] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:27] Art Bell:  
@@ -1208,7 +1208,7 @@ All right, Doctor Moody, hold it right there. We're at the bottom of the hour. D
 [02:34:29] Art Bell:  
 Morning, everybody. I'm Art Bell. We're talking with Dr. Raymond Moody, and we're looking for people on the lines who have had actual NDEs, probably clinically dead, that sort of thing. That's what he specializes in. So, if that's you, please give us a call. If not, sit back and listen.
 
-[02:34:49] Ross Mitchell:  
+[02:34:49] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:35:31] Art Bell:  
