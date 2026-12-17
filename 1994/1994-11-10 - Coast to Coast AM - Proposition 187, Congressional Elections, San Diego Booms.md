@@ -1447,10 +1447,10 @@ My face is sore from four shots into my gum yesterday.
 Oh
 
 [01:32:41] Art Bell:  
-Man! Oh, oh! I tell you, the root canal was bad enough, but it is not what's hurting right now. What's hurting are the four impact areas. oh! I
+Man! Oh, oh! I tell you, the root canal was bad enough, but it is not what's hurting right now. What's hurting are the four impact areas. oh!
 
 [01:32:53] Caller 24 (the Godmother):  
-Also wanted to. I couldn't get in to give you a headline, but I had a description for Clinton after the election.
+I also wanted to. I couldn't get in to give you a headline, but I had a description for Clinton after the election.
 
 [01:32:59] Art Bell:  
 Oh, okay.
