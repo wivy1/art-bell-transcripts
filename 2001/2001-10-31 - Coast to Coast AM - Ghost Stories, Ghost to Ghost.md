@@ -2548,7 +2548,7 @@ Yeah, the last one was really good. Okay, my story kind of has a little bit a lo
 Right.
 
 [02:12:32] Caller 29 (Rosemary):  
-And she had one in town on the Strip, and then she had one out of town in Walnut Shade, on the outskirts of Branson. And we stayed in that one a lot because it was nobody else was stay out there, and it was private. So one morning, I wanted to sleep in. My mom went into town, and I had gotten up after she had left, and I was downstairs in the living room playing on the couch with my Barbie dolls. And all of a sudden, the fireplace doors started to open and close, open and close, and it was a little windy outside. But I mean, these really opened and closed.
+And she had one in town on the Strip, and then she had one out of town in Walnut Shade, on the outskirts of Branson. And we stayed in that one a lot because it was- nobody else would stay out there, and it was private. So one morning, I wanted to sleep in. My mom went into town, and I had gotten up after she had left, and I was downstairs in the living room playing on the couch with my Barbie dolls. And all of a sudden, the fireplace doors started to open and close, open and close, and it was a little windy outside. But I mean, these really opened and closed.
 
 [02:13:14] Art Bell:  
 You mean what kind of fireplace door? Is the type that you know, the-
@@ -2557,7 +2557,7 @@ You mean what kind of fireplace door? Is the type that you know, the-
 Folding kind?
 
 [02:13:20] Art Bell:  
-The folding kind, opened and closed.
+The folding kind, open and closed?
 
 [02:13:22] Caller 29 (Rosemary):  
 Uh huh. And this was a-
@@ -2572,19 +2572,19 @@ And that's what it did. And this was a really old, cool house, and I thought, we
 Yeah.
 
 [02:13:44] Caller 29 (Rosemary):  
-Then move the handles on the shopping bag, and all of a sudden it moves the handles back and forth and back and forth. And I scrambled up those stairs to the top bedroom, like you've never seen anybody run before. I sat up in that room, and I looked out the window over the driveway, and I thought, I knew exactly at one o'clock my mom would come back from in town. It was it wasn't one o'clock yet, and there's a bathroom upstairs, and the toilet kept going off and on, off and on, and these doors between the rooms kept opening, shutting.
+I said, "Move the handles on this shopping bag." And all of a sudden it moves the handles back and forth and back and forth. And I scrambled up those stairs to the top bedroom, like you've never seen anybody run before. I sat up in that room, and I looked out the window over the driveway, and I thought, I knew exactly at one o'clock my mom would come back from in town. It was- it wasn't one o'clock yet, and there's a bathroom upstairs, and the toilet kept going off and on, off and on, and these doors between the rooms kept opening, shutting.
 
 [02:14:16] Art Bell:  
 Oh my!
 
 [02:14:17] Caller 29 (Rosemary):  
-I thought, well, maybe I'll run back downstairs. But I went out into the hall. I looked into the stairwell, and there was something that looked like from Scooby-Doo, an orb, a orb like, just glowing on the wall. I ran back into the bedroom, and I waited till one o'clock. And one o'clock on the dot, she pulled in that driveway. I ran down those stairs through that orb so fast.
+I thought, well, maybe I'll run back downstairs. But I went out into the hall. I looked into the stairwell, and there was something that looked like from Scooby-Doo, an orb, an orb-like- just glowing on the wall. I ran back into the bedroom, and I waited till one o'clock. And one o'clock on the dot, she pulled in that driveway. I ran down those stairs through that orb so fast.
 
 [02:14:39] Art Bell:  
 Through the orb?
 
 [02:14:41] Caller 29 (Rosemary):  
-It was like right above me. I-it probably could touch my head. I just didn't even care. I ran down those stairs, opened that door. I was crying, and she wouldn't believe me.
+It was like right above me. I- it probably could have touched my head. I just didn't even care. I ran down those stairs, opened that door. I was crying, and she wouldn't believe me.
 
 [02:14:52] Art Bell:  
 I understand now.
@@ -2596,13 +2596,13 @@ Come to find out that the house in town that this lady had in Branson-there were
 You realize, other than this audience, perhaps there are a lot of people who would say, "What a bunch of baloney." But you know, once you've seen it yourself, you don't have any more questions. I mean, you don't doubt for one second, do you?
 
 [02:15:23] Caller 29 (Rosemary):  
-No, I'll tell you something else, Art. That night, because we had another night in that house, Mom snored, so I had to sleep downstairs in downstairs bedroom, and I heard moaning behind the bed, and it sounded like a woman who would have like a bad stomachache.
+No. I'll tell you something else, Art. That night, because we had another night in that house, Mom snored, so I had to sleep downstairs in the downstairs bedroom, and I heard moaning behind the bed, and it sounded like a woman who would have like a bad stomachache.
 
 [02:15:40] Art Bell:  
-Moaning behind the bed. Yes.
+Huh, moaning behind the bed.
 
 [02:15:42] Caller 29 (Rosemary):  
-And you know, there's really nowhere to go when you're stuck out there in the middle of the night and you're trying to get through another night. So I just-I went and slept on the couch.
+Yes. And you know, there's really nowhere to go when you're stuck out there in the middle of the night and you're trying to get through another night. So I just-I went and slept on the couch.
 
 [02:15:54] Art Bell:  
 Well, how come your mom wouldn't believe you? I mean, obviously, as you told this story, she must have understood that you were really terrified, but just figured you had a bad dream or what?
