@@ -183,7 +183,7 @@ We'll just have to wait and see. It could just subside again.
 [00:21:00] Art Bell:  
 That's what we have to do. Yeah. Well, sure. But that's what we always have to do with Mother Nature: is wait and see. And as he mentioned, they're not Republicans. They're not Democrats. This Mother Nature, she's completely without political persuasion whatsoever. She's just going to do what she's going to do, and we, human beings, have to wait and see. Well, now there is one other possibility, and we'll talk about that in a moment.
 
-[00:21:50] Ross Mitchell:  
+[00:21:50] Ross Mitchell (recording):  
 The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:22:24] Art Bell:  
@@ -392,7 +392,7 @@ Talk to you soon, brother.
 [00:42:56] Art Bell:  
 Take care. All right, so there you have it: hurricanes, earthquakes, odd weather, maybe a little bit of control of that weather. And by the way, while we're on the subject of control and the weather, coming up next is one of the nation's great. Oh, I don't know what is he? He's a great investigative journalist, really. Will Thomas and chemtrails. I'm Art Bell.
 
-[00:43:40] Ross Mitchell:  
+[00:43:40] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:44:28] Art Bell:  
@@ -500,7 +500,7 @@ Yes.
 [01:04:27] Art Bell:  
 A yes was good. A yes will do, and we will pursue the yes in a moment. After all, good hard scientific proof. There's just nothing like it, is there? So, keep your ears and your mind open as we explore chemtrails with William Thomas. I'm Art Bell.
 
-[01:06:09] Ross Mitchell:  
+[01:06:09] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:51] Art Bell:  
@@ -698,8 +698,8 @@ Oh, absolutely. And in fact, I had the same thought the other day. Hurricanes ar
 [01:25:58] Art Bell:  
 All right, all right, William, hold on. William Thomas is my guest. Subject: Chemtrails, the seeding of hurricanes, and I guess maybe sort of a general discussion, don't you know, about what man ought and ought not be doing with regard to the weather. It seems like we can do so little, and yet behind the scenes they may be doing so much. Who knows? That's what we're talking about.
 
-[01:27:52] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:27:52] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:33] Art Bell:  
 In order to understand a little more about whether all this really could be going on, or whether it's simple fantasy, is to ask yourself the question: If you were a high government official, virtually ruling the country that ran the world, that would be us. Well, at least partially run the world, certainly. And you saw all these catastrophes occurring. You looked at the North Pole and saw it was melting. Saw the South calving away, and you saw the hurricanes getting bigger and fiercer and more damaging. And whether all or deserts encroaching on towns, you saw all this happening in our environment, and you had the power. Wouldn't you turn to your scientists? Incidentally, should you wish to connect with me for some important reason, it's eminently possible. I would be Art Bell, A R T B E L L at `mindspring.com`, or alternately Art Bell at `aol.com`. That would be how you could. Oh, you could also go to my website, or no, incorrect. The website, `coasttocoastam.com`, and go to Fast Blast, and then dispatch me off a quick message, which, with some luck, will appear on my computer. As many have now referenced what we're talking about at the moment with Will Thomas, Jeremy Willett in Greensboro, North Carolina, asks: Have your guest explain just how it is that chemtrail chemicals could possibly be introduced into jet fuel when the combustion chamber of a typical jet engine reaches more than eleven hundred degrees Fahrenheit? Most particulate matter would simply be vaporized at any such temp.
@@ -902,7 +902,7 @@ Good.
 [01:47:40] Art Bell:  
 All right, then that's coming up here in a moment. There are so many questions about all of this-from HAARP to the possible manipulation of hurricanes to the chemtrail story that we've now been following for years. All of it open ground. If you have questions for Will Thomas, you know the doors to walk through from the high desert in the middle of the night, which is exactly where we do business. This is Coast to Coast AM. Who loved you, baby? The U.S. Air Force loved you, and they're here to make sure it's a sunny day every day.
 
-[01:49:26] Ross Mitchell:  
+[01:49:26] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:08] Art Bell:  
@@ -1127,8 +1127,8 @@ Well, maybe, maybe they would go to jail for a very long time.
 [02:09:19] Art Bell:  
 Well, maybe we'll get that. Nevertheless, William, hold tight. We'll be right back. This is Coast to Coast AM.
 
-[02:10:32] Ross Mitchell:  
-Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell
+[02:10:32] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell
 
 [02:11:35] Art Bell:  
 And William Thomas. Tomorrow night, ladies and gentlemen, Doctor Jeffrey Long is going to be here. And in case you don't remember who Doctor Jeffrey Long is, he's one of the nation's leading researchers on NDEs, near death experiences. He's the guy who brought us Sarah. I know some of you longtime listeners will remember Sarah, which was arguably the most intense, dramatic, nail you to the wall kind of NDE that anybody has ever laid out on the airwaves. I'm always tempted to bring that back and just play it for you again. It's just incredible. And Dr. Long is back tomorrow night with a young lady, Vicki, who has been blind since birth. Something you've all asked a lot about with reference to NDEs in the past. Well, Vicki has one hell of a story to tell you tomorrow night. And I probably shouldn't have used that word. It's not indicative of the nature of the NDE, but it is one hell of a story. So that is tomorrow night. If you'll just stay right where you are, it's back to William Thomas and all of you. Top of the morning, everybody. My guest is Will Thomas, and Will Thomas is an investigative reporter who's been looking into chemtrails and now the manipulation of hurricanes that are about to affect the United States. William, welcome back.
@@ -1511,7 +1511,7 @@ Yes, let's jump on something right here. This is important. The aluminum oxide i
 [02:30:44] Art Bell:  
 All right, and I'm glad you said so. When that happens to be the case, hold on. William Thomas is my guest. We're talking about things that are much bigger than us, right? The weather, that sort of thing. They are bigger than us, right? Or do we own them?
 
-[02:32:14] Ross Mitchell:  
+[02:32:14] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:33] Art Bell:  
