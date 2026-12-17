@@ -1457,7 +1457,7 @@ I think that they have a very difficult time sometimes in trying to communicate.
 I got the message on that one. Trust me, I got the message. We're going to break here at the bottom of the hour, and we'll be right back from the high desert. I'm Art Bell. GIS is with us tonight, and we're listening to voices from the other side, or whatever you believe.
 
 [01:47:00] Ross Mitchell:  
-Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:47:34] Art Bell:  
 It's funny, and the song kind of works in a funny, strange sort of way. Footsteps. This is Coast to Coast AM. We're interviewing the GIS about what they do, and that's recording voices from the other side. More in a moment. All right, You two. Welcome back. We're doing sort of a best of show. This would be, I don't know, the best, the scariest, the clearest recordings that the GIS has done in the years that they've been doing this. Which is how long now, by the way?
@@ -2183,7 +2183,7 @@ Yeah, all right, with our standard.
 All right, hold on. We're at the bottom of the hour. We'll be right back. Wow, 30 degrees. I'm Art Bell. This is Coast to Coast AM.
 
 [02:27:51] Ross Mitchell:  
-From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:28:25] Art Bell:  
 It certainly is. Life may be a circle, or maybe not. Sometimes it seems like circle, doesn't it? I've got Brendan Cook and Barbara McBeath from the GIS tonight, and you're up next with them on the telephones. Well, all right, you two. You're listening to the GIS, who are actually Barbara and Brendan. That's Brendan Cook and Barbara McBeath, and three others who usually don't appear on the radio. We'll have to get them on the air one of these days. Drag one of them in here. People are going to want to know how to get hold of you, and I don't want to complete any show with you without giving out an email address. I would like to also ask you what you would like to hear from people. What would you like to hear from people?
