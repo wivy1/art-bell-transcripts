@@ -574,7 +574,7 @@ Do you know anything about the nature of the radio signal?
 [00:59:45] Prudence Calabrese:  
 Now all that I know is that it had some type of complicated pattern to it, and that would lend one to think that it is some type of intelligence signal. Now there are some astronomical objects that do give off patterned radio signals, pulsars, quasars, that kind of thing.
 
-[01:00:07] Unknown Speaker 1:  
+[01:00:07] Prudence Calabrese:  
 Sure.
 
 [01:00:07] Prudence Calabrese:  
@@ -1009,7 +1009,7 @@ I bet you did. And so I have a lot of respect for you on that level. And I, you 
 [01:30:30] Prudence Calabrese:  
 All right. And Jeff, one thing that I'd like to to bring up is that there have been rumors that other other people also have some type of confirmation that there is an object out there, and we're hoping that that this is going to give them enough courage to, at the very least, pass their information on to someone who's willing to come forward with the information. So
 
-[01:30:56] Unknown Speaker 2:  
+[01:30:56] Caller 1 (Jeff):  
 Yeah,
 
 [01:30:56] Caller 1 (Jeff):  
@@ -1743,7 +1743,7 @@ Please.
 [02:42:56] Whitley Strieber:  
 Raven Dana called me. I had came home from church literally expecting to hear from her because of things that I had they had said to me inside the church. She called me, and for whatever reason she had gone to mass that morning herself. She's not even a Catholic, and had received a message at that mass. And the mass was tell Whitley to be prepared. We're going to come into more consciousness soon. A week later, I had a rare face-to-face, totally conscious encounter that where I learned a lot of things about why the there's this static when we are when when we try to come conscious with one another and what to do to change that.
 
-[02:43:42] Unknown Speaker 3:  
+[02:43:42] Unknown Speaker 1:  
 Okay.
 
 [02:43:44] Whitley Strieber:  
@@ -2226,7 +2226,7 @@ Oh, I see.
 [03:15:38] Whitley Strieber:  
 Okay. The object the object is coming in from deep space behind the Hale-Bopp comet. It's substantially larger than the Earth, perhaps as much as four times larger. It is luminescent in the sense that it is shining from within, from energy within it. We don't think it has a very high mass content because the Hale-Bopp comet is not reacting to it as if it had a lot of gravity. But but obviously the comet is reacting to it to to some degree. We feel from the fact that there are radio signals and apparently light flashes coming from it that that it may be and probably is under intelligent intelligent control. Theoretically, it may be hollow, and people are speculating that this may be the the mothership of all motherships. Obviously, and. the same time that this is drawing closer, the number of UFO sightings around the world is rising astronomically. And what we're all sitting here doing is trying to figure out how do we respond. And my time is about up with y'all. And I want to remind you again about this meditation.
 
-[03:16:51] Unknown Speaker 4:  
+[03:16:51] Unknown Speaker 2:  
 Right.
 
 [03:16:52] Whitley Strieber:  
