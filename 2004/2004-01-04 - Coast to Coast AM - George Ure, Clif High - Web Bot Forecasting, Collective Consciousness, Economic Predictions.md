@@ -2002,7 +2002,7 @@ I would say that that's very fair. That in fact at this stage, I actually saw th
 [02:12:10] Art Bell:  
 Absolutely,
 
-[02:12:11] Unknown Speaker 8:  
+[02:12:11] Art Bell:  
 Sure.
 
 [02:12:11] Clif High:  
@@ -2101,7 +2101,7 @@ You don't think, do you, that they're utilizing any technology like we've been d
 [02:18:26] Clif High:  
 I think more likelihood that it's occurring now than two years ago.
 
-[02:18:33] Unknown Speaker 9:  
+[02:18:33] Unknown Speaker 8:  
 Huh?
 
 [02:18:33] Clif High:  
@@ -2257,7 +2257,7 @@ This would be a tool that a government could use against terrorism, obviously, r
 [02:34:49] Clif High:  
 Correct.
 
-[02:34:50] Unknown Speaker 10:  
+[02:34:50] Unknown Speaker 9:  
 Yep.
 
 [02:34:50] Art Bell:  
