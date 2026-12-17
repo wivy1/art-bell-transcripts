@@ -1164,7 +1164,7 @@ Yeah, you are the pack leader. And so, guess who he's going to challenge?
 Yeah.
 
 [01:17:51] Art Bell:  
-Interesting. Interesting. I once had. I tend to have big cats. I tend to have cats that go over twenty pounds, I once had a cat whose name was Jesu, and this is a true story, Don. Jesu and I got into a fight. You know we would roughhouse a lot.
+Interesting. Interesting. I once had. I tend to have big cats. I tend to have cats that go over twenty pounds, I once had a cat whose name was Yaesu, and this is a true story, Don. Yaesu and I got into a fight. You know we would roughhouse a lot.
 
 [01:18:09] Don Zaidle:  
 I can believe that.
@@ -1176,7 +1176,7 @@ We got into a fight, but when I tell you that I got into a fight with this cat, 
 Yep.
 
 [01:18:28] Art Bell:  
-And I ended up giving Jesu a boot in the can, finally, and booted him out the door. And this was an inside cat normally, and this cat went away for like several hours. And when he came back, he was all of a sudden himself again, and it was like he was sorry about what he did. He was cuddling up to me. He was purring. He was back to Mister. I love you. I love you. I'm sorry for what I did. It was almost like that. Now, it may have been some kind of challenge.
+And I ended up giving Yaesu a boot in the can, finally, and booted him out the door. And this was an inside cat normally, and this cat went away for like several hours. And when he came back, he was all of a sudden himself again, and it was like he was sorry about what he did. He was cuddling up to me. He was purring. He was back to Mister. I love you. I love you. I'm sorry for what I did. It was almost like that. Now, it may have been some kind of challenge.
 
 [01:18:55] Don Zaidle:  
 Well, with cats, it's not going to be a pack leadership type of move there. Cats ordinarily are solitary. You know, in the in a natural environment, they're going to be solitary. They do, however, have territories which they are highly defensive of, and so it may be that your cat's instinct to possess and protect a territory was elicited by the roughhouse playing.
