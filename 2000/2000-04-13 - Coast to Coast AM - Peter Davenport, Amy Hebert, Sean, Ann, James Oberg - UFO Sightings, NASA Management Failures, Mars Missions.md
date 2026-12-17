@@ -410,7 +410,7 @@ And good night. Okay. There's Amy, and now Peter. Why don't you go ahead very qu
 Fifty-eight second cut. This is gentlemen driving on the Pennsylvania Turnpike, the 25th of August, 1995. This is what happened right after that fireball went over Windsor or Ontario, Canada. Here we go. He describes the thing when it stopped over Pennsylvania. Here we are. Okay.
 
 [00:24:15] Turnpike driver (recording):  
-Coming down a mountain pass, and suddenly, just the valley was lit up by a very strong blue strobeoscopic effect. This object was very difficult to say, but anywhere from just a couple hundred yards to my left off the highway, a quarter of a mile off the highway, and was probably 200 feet in the air. I guess it was circular shaped globe. It was blue with a dark band around the midsection and a dark concentric circle towards the bottom of it. So the was pulsing with a very pronounced blue light. Pulsed, probably to be stationary, and it pulsed about eight times with a blue light and then switched to a green light.
+Coming down a mountain pass, and suddenly, just the valley was lit up by a very strong blue stroboscopic effect. This object was very difficult to say, but anywhere from just a couple hundred yards to my left off the highway, a quarter of a mile off the highway, and was probably 200 feet in the air. I guess it was circular shaped globe. It was blue with a dark band around the midsection and a dark concentric circle towards the bottom of it. So the was pulsing with a very pronounced blue light. Pulsed, probably to be stationary, and it pulsed about eight times with a blue light and then switched to a green light.
 
 [00:25:14] Peter Davenport:  
 So the object was stationary over southern Pennsylvania. Art, this is an astonishing event, and of course part of the reason I wanted to play this and describe this tonight and have Amy on, who is by the way publishing a book. She's sending it to the printers later this summer. The Pretender, she calls it, is not only to share it with our listeners tonight. It's a fascinating story, but if we have anybody in the press listening tonight, to alert them to the fact, as you have said many many times, these fast bright objects in the night sky, not all of them are meteors.
@@ -812,7 +812,7 @@ April 12th, '81 was the first flight of Columbia, the shuttle.
 Oh, Columbia. Okay.
 
 [00:41:30] James Oberg:  
-And also happened to be the time the twentieth anniversary of the first manned flight in space, Yuri Gagarin. So last week, a couple days ago, was the thirty-ninth anniversary of a manned flight in space, and that was a definitely event too. We remember that, and I was a kid at the time. I was a space nut even before the space age. And well,
+And it also happened to be the time, the 20th anniversary of the first manned flight in space, Yuri Gagarin. So last week, a couple days ago, was the thirty-ninth anniversary of a manned flight in space, and that was definitely an event too. We remember that, and I was a kid at the time. I was a space nut even before the space age. And well,
 
 [00:41:51] Art Bell:  
 I remember that Sputnik and then Yuri Gagarin scared the hell out of us.
@@ -1412,7 +1412,7 @@ Is he on a review panel, or does he join the staff? Because there's all kinds of
 Yeah, he talked about the great help of Bobby Inman and so forth and so on.
 
 [01:59:55] James Oberg:  
-Yeah, I think more likely, Mr. Goldin just wants Inman's reputation him out rather than vice versa. Don't see that he'd be affecting things. You know, people have wondered about some of these transmissions from space, and I've been writing about that. In fact, on another website called `space.com` that got the Area 51 site, and I've always been puzzled why people think there's some kind of half hour delay or there's some kind of censorship button because the people involved in it don't usually catch on to the videos or watch them. I think in the old days they were thinking maybe if there were ever some shots of some fight or some naked astronauts or some bodies being sucked out through holes they'd want to cut that off. But we can tell when things happen on Challenger that there wasn't any cut offs, and you can measure this yourself. You know, in terms of delays, you can actually watch things happen, like when the shuttle docks to the space station, on the NASA TV. Measure that time it, and compare it to the announced time later, and it's usually within a couple seconds.
+Yeah, I think more likely, Mr. Goldin just wants Inman's reputation to help him out rather than vice versa. Don't see that he'd be affecting things. You know, people have wondered about some of these transmissions from space, and I've been writing about that. In fact, on another website called `space.com` that got the Area 51 site, and I've always been puzzled why people think there's some kind of half hour delay or there's some kind of censorship button because the people involved in it don't usually catch on to the videos or watch them. I think in the old days they were thinking maybe if there were ever some shots of some fight or some naked astronauts or some bodies being sucked out through holes they'd want to cut that off. But we can tell when things happen on Challenger that there wasn't any cut offs, and you can measure this yourself. You know, in terms of delays, you can actually watch things happen, like when the shuttle docks to the space station, on the NASA TV. Measure that time it, and compare it to the announced time later, and it's usually within a couple seconds.
 
 [02:00:58] Art Bell:  
 So, yes, but a lot of us imagine that there certainly would be, and I would think there definitely would be, a secure channel from the shuttle to Houston or wherever, a secure channel that the mission control is not necessarily that not everybody would hear.
@@ -1487,7 +1487,7 @@ Oh, what a very good point, Bert. And the assumption has to be that we have to p
 Well, Congress mandated, didn't it, James? Privatization begin to occur, and has it really occurred at the rate that Congress expected with that mandate?
 
 [02:09:05] James Oberg:  
-Well, privatization has its own risks. It's sloppy and wasteful as well. It's not. It's not like privatization is some kind of magic key. We were seeing right now the one of the tragedies of privatization is this the failure of the Iridium satellite program, which got itself crosswise to about to mark to inadequate marketing, perhaps market research, and it hit some the Asian recession that cut back on its customer base, and now we have.
+Well, privatization has its own risks. It's sloppy and wasteful as well. It's not. It's not like privatization is some kind of magic key. We were seeing right now the one of the tragedies of privatization is this the failure of the Iridium satellite program, which got itself crosswise to inadequate marketing, perhaps market research, and it hit some the Asian recession that cut back on its customer base, and now we have.
 
 [02:09:34] Art Bell:  
 You mean that's not supposed to be a big fireworks show?
