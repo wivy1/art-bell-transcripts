@@ -630,7 +630,7 @@ I think the general agenda right now is to assist us in our awakening and healin
 All right, hold on, I'm on the way up to the site right now. I want to see it. Where do I look?
 
 [01:06:25] James Gilliland:  
-Okay, that's on your.
+Okay, that's on your site.
 
 [01:06:25] Art Bell:  
 Oh, there it is, right on the front page.
@@ -714,7 +714,7 @@ It seems that way. I know there are some still working with governments, and the
 Even the skeptics, it seems to me, James, have got to wonder. I mean, the most dramatic encounters, the most dramatic landings or shootdowns, including Roswell. You would think these records would be carefully maintained, and yet they are strangely disappeared. And this happens in case after case after case. When Congressman Schiff went after the records, they were-I forget what the official response was-something about they were all destroyed or something like that. Well, this happens once maybe, but again and again and again. No way. So obviously, our governments know a great deal more than they have told us.
 
 [01:11:53] James Gilliland:  
-Oh, they definitely do. Paul Hellyer, who was the Canadian former defense minister, he was at the Hawaii conference where I spoke, and after I gave my presentation, he came up and he shook my hand. He goes, "Thank you so much." He goes, "That was very enlightening," and he just loved all the information I was giving him-the different types of beings and why they're here. And you know, he-
+Oh, they definitely do. Paul Hellyer, who was the Canadian former defense minister, he was at the Hawaii conference where I spoke, and after I gave my presentation, he came up and he shook my hand. He goes, "Thank you so much." He goes, "That was very enlightening," and he just loved all the information I was giving him-the different types of beings and why they're here. And you know, he talked about-
 
 [01:12:16] Art Bell:  
 Run over that for all of us. The different types of beings and why they're here. I'd like to hear that myself.
@@ -966,7 +966,7 @@ I would say a lot. I would say much more of that than the positive, you might sa
 Right,
 
 [01:35:32] James Gilliland:  
-A gig that they have going, you know, and they want to focus mainly on nuts and bolts or on abductions or they want to make everything evil. All those groups they get very upset when you step on their toes and you say, "Look, there's a lot more going on. There's something far beyond, you know, this scenario." And so it's
+A gig that they have going, you know, and they want to focus mainly on nuts and bolts or on abductions or they want to make everything evil. All those groups they get very upset when you step on their toes and you say, "Look, there's a lot more going on. There's something far beyond, you know, this scenario." And so it's kind of sad.
 
 [01:35:51] Art Bell:  
 Why do you think ufology eats its young this way?
