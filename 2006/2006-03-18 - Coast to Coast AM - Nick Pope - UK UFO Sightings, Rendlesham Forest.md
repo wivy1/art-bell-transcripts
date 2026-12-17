@@ -37,7 +37,7 @@ And the other thing about cats when you're on the telephone.
 So what are you saying? Build little perches for them.
 
 [00:12:24] Caller 1:  
-Well, they they built a shelf that went all the way around the room in like a little, little steps, like a little, like it would be like a knickknack shelf,
+Well, they built a shelf that went all the way around the room in like a little, little steps, like a little, like it would be like a knickknack shelf,
 
 [00:12:31] Art Bell:  
 Kind of. Yeah,
@@ -55,7 +55,7 @@ Yeah.
 And anyway, the other thing when you're on the telephone, cats don't know what a phone is. They hear you talking. They think you're talking to them. And why aren't you paying attention to them? Well, that's why they're always bugging you when you're on the phone.
 
 [00:12:44] Art Bell:  
-I have five of them, so close. Close your eyes and and try and imagine what it's like to have five cats. Every one of them a darling, but they all well. There is something about a closed door that causes alarms go to go off in a little cat brain inside that little furry head. Alarm bells go off, and doors must not be closed. And whatever's going on on the other side of that closed door is obviously more interesting than where they are. So even though they have the entire house to roam and trouble to get in, it is that one room they must get in. In that in that case, my studio wild card line. You're on the air. Hello.
+I have five of them, so close. Close your eyes and try and imagine what it's like to have five cats. Every one of them a darling, but they all well. There is something about a closed door that causes alarms go to go off in a little cat brain inside that little furry head. Alarm bells go off, and doors must not be closed. And whatever's going on on the other side of that closed door is obviously more interesting than where they are. So even though they have the entire house to roam and trouble to get in, it is that one room they must get in. In that case, my studio wild card line. You're on the air. Hello.
 
 [00:13:26] Caller 2:  
 Hey Art. Hey. I want to know. There's a lot of things I'd love to do both, but I want to know if you were to talk to somebody from the future, let's just say that's me. What would be the one science question you would absolutely want to know first and foremost?
@@ -69,14 +69,11 @@ That's a science question. Oh,
 [00:13:51] Art Bell:  
 It certainly is. Yes.
 
-[00:13:52] Unknown Speaker 2:  
-Oh,
-
 [00:13:52] Caller 2:  
-I thought you were a time travel guy. I was hoping you'd go that way, but the date itself is one that is not absolute. You're looking for something that's absolute, and that's never going to be the case because that would
+Oh, I thought you were a time travel guy. I was hoping you'd go that way, but the date itself is one that is not absolute. You're looking for something that's absolute, and that's never going to be the case because that would be a good idea.
 
 [00:14:06] Art Bell:  
-Well, unless you're a time traveler, and then you can look ahead and you can see bodies all over the place, people not being able to breathe, gasping for breath. You know, the climate changing. You can see if you're a time traveler all these things, and tell me roughly by what day or what what year it becomes uninhabitable.
+Well, unless you're a time traveler, and then you can look ahead and you can see bodies all over the place, people not being able to breathe, gasping for breath. You know, the climate changing. You can see if you're a time traveler all these things, and tell me roughly by what day or what year it becomes uninhabitable.
 
 [00:14:28] Caller 2:  
 Well, you're speaking of some gross circumstance, and there's never a gross circumstance.
@@ -121,10 +118,10 @@ But there's interesting things. Let me just take one. You want to go climate? Le
 Yes.
 
 [00:15:20] Caller 2:  
-Blah blah blah. But there's various climate. Hold on. There's various climatologists that have said to us, " Hey, the Vikings were gardening on Greenland.
+Blah blah blah. But there's various climate. Hold on. There's various climatologists that have said to us, "Hey, the Vikings were gardening on Greenland.
 
 [00:15:29] Caller 2:  
-You Know that, Don't you?"
+You know that, don't you?"
 
 [00:15:30] Art Bell:  
 See, look, sir. Most climatologists now have gone off the bandwagon of trying to unsell this because they can't, because the truth is now in front of us, and so I would urge you. I'll tell you what, buddy. You get out and you talk to some of the people that you respect in climatology these days, and see what kind of opinion you get. See how many dissenters you still find to the obvious fact that our climate is in very, very fast, fast change. East of the Rockies, you're on the air. Hi.
@@ -195,7 +192,7 @@ But my main comment was,
 [00:17:15] Art Bell:  
 Boy, if you're a general, you'd be really ticked, you know. I mean, here come half a million Americans, you know, and the generals go, " Hey, okay, so where is our big weapons?" And he'd he'd do what? He'd say, " Well, you know, there's something about that that I was going to mention to you.
 
-[00:17:29] Unknown Speaker 3:  
+[00:17:29] Unknown Speaker 2:  
 Yeah,
 
 [00:17:29] Art Bell:  
@@ -364,7 +361,7 @@ Not plural. I only had one.
 Yeah, I saw that movie. Plus, you're talking about global warming. So, is the next progression then a deep freeze? And
 
 [00:25:02] Art Bell:  
-Entirely certainly entirely possible. The premise in the movie, sir, is also not only possible, but actually more or less underway right now. The the current that keeps England and Europe, most of Europe, temperate, is beginning to splinter and and stop.
+Entirely certainly entirely possible. The premise in the movie, sir, is also not only possible, but actually more or less underway right now. The current that keeps England and Europe, most of Europe, temperate, is beginning to splinter and stop.
 
 [00:25:20] Caller 5 (Tim):  
 So, will it affect just the North Pole or North and South?
@@ -379,7 +376,7 @@ Just
 We're talking about all of Europe here.
 
 [00:25:29] Caller 5 (Tim):  
-Right, Right, right, right. So there wouldn't be like a a deep freeze freeze on the southern hemisphere then.
+Right, Right, right, right. So there wouldn't be like a deep freeze on the southern hemisphere then.
 
 [00:25:34] Art Bell:  
 Now, if you're talking about, see, we're talking of several different things. The ocean current. Sorry. The ocean current is what, for example, would freeze Europe. The fact that the North Pole is melting, and what ultimate consequences that'll have for man, we're not really sure yet. But you know, if all the ice at the north part of the world is suddenly gone, you just know it's going to have some effect.
@@ -388,31 +385,31 @@ Now, if you're talking about, see, we're talking of several different things. Th
 Right.
 
 [00:26:00] Art Bell:  
-Definitely. What What do you What do you think? I'm just scared. You've seen a lot of pictures of the world, right? And there's always all that ice cap up there,
+Definitely. What do you think? I'm just scared. You've seen a lot of pictures of the world, right? And there's always all that ice cap up there,
 
 [00:26:11] Caller 5 (Tim):  
 Right?
 
 [00:26:11] Art Bell:  
-And if if that's gone, that's probably important.
+And if that's gone, that's probably important.
 
 [00:26:15] Caller 5 (Tim):  
-Very. But I was wondering, also, will it will the same thing happen in the the the Antarctic? So that means that the safest place to be on on Earth then is on the the equator. Then
+Very. But I was wondering, also, will it will the same thing happen in the Antarctic? So that means that the safest place to be on Earth then is on the equator. Then
 
 [00:26:26] Art Bell:  
-We've already lost several ice sheets in in the Antarctic, and some of the big ones are considered to be unstable. Now, when I say big ones, I mean the ones that are on land. The ones that are already in water is no big deal. It's like ice cubes in water. You know, you don't get more. But when the big ones on land begin to melt, that also, sir, is very important.
+We've already lost several ice sheets in the Antarctic, and some of the big ones are considered to be unstable. Now, when I say big ones, I mean the ones that are on land. The ones that are already in water is no big deal. It's like ice cubes in water. You know, you don't get more. But when the big ones on land begin to melt, that also, sir, is very important.
 
 [00:26:49] Caller 5 (Tim):  
 Because I have relatives in Japan, so I guess they're in trouble then, huh?
 
 [00:26:52] Art Bell:  
-Well, people in Miami would be in trouble. You know, I mean, New Orleans, for example, would would be in trouble even without a hurricane.
+Well, people in Miami would be in trouble. You know, I mean, New Orleans, for example, would be in trouble even without a hurricane.
 
 [00:27:02] Caller 5 (Tim):  
 Ah, God, this is scary. Well, thank you very, very much for having me on the air.
 
 [00:27:06] Art Bell:  
-Does seem scary, doesn't it? Yeah. Thank you very much. And and and what's even scarier to me, or just as scary, is that. And I'm not a bush basher. Honest to God, I'm not. But the administration's attitude about what's going on with our climate, is reprehensible. I mean, it's absolutely reprehensible. I understand why they have the attitude. He's an oil guy. But, I mean, really, these these headlines are getting very disturbing, very. When they begin using words like irreversible, it should be getting your attention and theirs. Instead, they're editing stuff again. Watch 60 Minutes tomorrow night. East of the Rockies, you're on the air. Hello.
+Does seem scary, doesn't it? Yeah. Thank you very much. And what's even scarier to me, or just as scary, is that. And I'm not a bush basher. Honest to God, I'm not. But the administration's attitude about what's going on with our climate, is reprehensible. I mean, it's absolutely reprehensible. I understand why they have the attitude. He's an oil guy. But, I mean, really, these headlines are getting very disturbing, very. When they begin using words like irreversible, it should be getting your attention and theirs. Instead, they're editing stuff again. Watch 60 Minutes tomorrow night. East of the Rockies, you're on the air. Hello.
 
 [00:27:50] Caller 6 (Brad):  
 Hey, Art. How are you?
@@ -424,10 +421,10 @@ I'm okay, sir.
 Just wanted to say regarding your cats. I've discovered something with my cats that keep them very occupied, and it was something that I never would have expected. But we, me, and my girlfriend just recently bought a Russian tortoise, a baby Russian tortoise, and we have her in a tank, and they are fascinated. It's just like their nature channel.
 
 [00:28:13] Art Bell:  
-Well, that's because the tortoise moves slowly but surely. I think they forget it's
+Well, that's because the tortoise moves slowly but surely.
 
 [00:28:19] Caller 6 (Brad):  
-A real living thing.
+I think they forget it's a real living thing.
 
 [00:28:21] Art Bell:  
 Oh, but you don't want to let them get at that tortoise.
@@ -436,7 +433,7 @@ Oh, but you don't want to let them get at that tortoise.
 Oh
 
 [00:28:24] Art Bell:  
-Well,
+Well -
 
 [00:28:24] Caller 6 (Brad):  
 They don't have claws.
@@ -466,7 +463,7 @@ Yes, Brad.
 And I I've not been here long. I've visited a lot when I was a child, but I've only been here maybe two years. And I am right down the street from Wright-Patt. As a matter of fact, above my home is all military airspace. And I've heard stories. You know, I know a lot of the things that I guess have allegedly went on, as far as maybe you know, like Roswell and them transporting the craft to Wright Field.
 
 [00:29:46] Art Bell:  
-Is there is there a lot of you know talk that goes on in your area about what what's going on at Wright-Patt?
+Is there a lot of you know talk that goes on in your area about what's going on at Wright-Patt?
 
 [00:29:53] Caller 6 (Brad):  
 That's the point. There's really hardly any. There. Sometimes you will you know talk to somebody and you know oh well I heard they've got you know underground hangars and and all this but for the most part there's really not much of a discussion and you see a lot of MPs you see a lot of different military craft overhead and you know you can see all of that but you know I've listened to your show for a little while now and I've heard you know quite a bit of mention of Wright-Patt on your show and my question to you was just based on your knowledge what do you think they've got going on there and I'll take your answer off the air thank you for taking my call
@@ -490,22 +487,22 @@ Well, I'm jealous. I wish they'd done it here in Nevada.
 Well, they they chose they I guess they were shooting between somewhere back east, New Mexico and California, and they picked New Mexico for the clear weather and clear airspace.
 
 [00:32:17] Art Bell:  
-I don't blame them at all. How do you like to have to launch something up through L.A.? Plus, you know the Californians are so-I mean, you just-you'd never get authorization for something like that. But you come here to the sensible, what I call the sensible West: Nevada, Arizona, New Mexico. Now you're talking.
+I don't blame them at all. How do you like to have to launch something up through L.A.? Plus, you know the Californians are so - I mean, you just - you'd never get authorization for something like that. But you come here to the sensible, what I call the sensible West: Nevada, Arizona, New Mexico. Now you're talking.
 
 [00:32:39] Caller 7 (Adam):  
 Yeah, too much air traffic.
 
 [00:32:40] Art Bell:  
-Yeah,
+Yeah.
 
 [00:32:41] Caller 7 (Adam):  
-And and clear space out there. Now, one other thing I was going to ask you too-I haven't heard a show about the SpaceShipOne project at all. But I was curious, and I know you like contact information. If you could ever get a hold of Burt Rutan, the designer of Spaceship spacecraft one
+And clear space out there. Now, one other thing I was going to ask you too - I haven't heard a show about the SpaceShipOne project at all. But I was curious, and I know you like contact information. If you could ever get a hold of Burt Rutan, the designer of Spaceship spacecraft one
 
 [00:33:00] Art Bell:  
-Love to interview
+Love to interview him.
 
 [00:33:02] Caller 7 (Adam):  
-Him, and right now they're building five of these things that can hold, I believe, six or seven passengers, one pilot, and five or six passengers apiece.
+And right now they're building five of these things that can hold, I believe, six or seven passengers, one pilot, and five or six passengers apiece.
 
 [00:33:10] Art Bell:  
 Hey, I'm curious, how much would you pay to take a ride in that thing?
@@ -589,7 +586,7 @@ No, no. This is a continuation.
 You forget.
 
 [00:35:34] Caller 8 (Robert):  
-You forget. There's a there's a beginning, a middle, and an end.
+You forget. There's a beginning, a middle, and an end.
 
 [00:35:37] Art Bell:  
 Oh
@@ -604,7 +601,7 @@ Can't sell that one here. Come on, you can't sell that. At
 The
 
 [00:35:42] Art Bell:  
-Facts. Give me a break. Come on. We we declared victory and we left.
+Facts. Give me a break. Come on. We declared victory and we left.
 
 [00:35:45] Caller 8 (Robert):  
 Ah, ah. The facts.
@@ -708,7 +705,7 @@ The whole no. See, see, you can't.
 [00:37:10] Art Bell:  
 Yes, I can. Oh, yeah, no, sir, I can. Oh, you
 
-[00:37:12] Unknown Speaker 4:  
+[00:37:12] Unknown Speaker 3:  
 Can't
 
 [00:37:12] Art Bell:  
@@ -727,7 +724,7 @@ No, no.
 We won. We kept them out of Kuwait. We did exactly what we said we did.
 
 [00:37:28] Caller 8 (Robert):  
-You're forgetting a component, and there was a there was a component why we left.
+You're forgetting a component, and there was a component why we left.
 
 [00:37:33] Art Bell:  
 And that was they had
@@ -760,13 +757,13 @@ Oh
 Yes, I'm not.
 
 [00:37:54] Art Bell:  
-Did I hear you correctly? Would you would you repeat that, please?
+Did I hear you correctly? Would you repeat that, please?
 
 [00:37:56] Caller 8 (Robert):  
 I'm not afraid to say it. Did you walk to work today? Say it again. Did you walk to work today? It's about oil. Are you telling me that you want the people with a mindset that would kill themselves like they do in control of the oil? If you if it comes rolling, sir, if it
 
 [00:38:12] Art Bell:  
-Comes rolling off your lips so easily, then, how come it can't come rolling off the the lips of our president? Are
+Comes rolling off your lips so easily, then, how come it can't come rolling off the lips of our president? Are
 
 [00:38:18] Caller 8 (Robert):  
 You going to?
@@ -811,7 +808,7 @@ Yes. Therefore, they're not
 A threat.
 
 [00:43:58] Nick Pope:  
-It's a sort of negative assumption, isn't it? And in a sense, it's rather disturbing because oh yes, if somebody rather more powerful than you just hasn't done anything so far, but you don't really know what their intentions are, then then it's a fairly, you know, big assumption for for any intelligence analyst to make.
+It's a sort of negative assumption, isn't it? And in a sense, it's rather disturbing because oh yes, if somebody rather more powerful than you just hasn't done anything so far, but you don't really know what their intentions are, then it's a fairly, you know, big assumption for any intelligence analyst to make.
 
 [00:44:21] Art Bell:  
 It sure is.
@@ -844,10 +841,10 @@ Oh.
 Although back in in 1950, the project has its roots in something called the Flying Saucer Working Party. Now that I mean that's very interesting. If if if you're interested in a little bit of history and about how one of the greatest figures in the British establishment got involved in in this and started the whole thing off, it was the great World War II radar scientist Sir Henry Tizard, who actually said that UFO sightings shouldn't be dismissed without some form of proper scientific study. And he said this in 1950. Winston Churchill had brought him back into government after the Second World War in in the difficult post-war years.
 
 [00:45:38] Art Bell:  
-Yes,
+Yes.
 
 [00:45:38] Nick Pope:  
-And he he was a chief scientific advisor. So when when the Ministry of Defence's chief scientific adviser is the one setting up your UFO project, I think that's quite interesting.
+And he was a chief scientific advisor. So when the Ministry of Defence's chief scientific adviser is the one setting up your UFO project, I think that's quite interesting.
 
 [00:45:50] Art Bell:  
 I should say.
@@ -862,13 +859,13 @@ Well, what's the matter with you people that you would that you wouldn't give it
 I know that's it's slightly odd because to me, every kind of project should have a name. It should have terms of reference, and it should have detailed outputs that are required, so that you know any project manager will tell you that you've got to have them output deliverables, and then you get assessed on how well you do against them.
 
 [00:46:40] Art Bell:  
-Okay. Actually, I want to take you off course for just a moment. Maybe it's not really off course, but I'm very concerned with our climate change over here, and over here. I mean, we're all experiencing the same possible climate change. In fact, Europe could be victim of a ocean current change that would freeze you guys. And anyway, what I'm getting at is whether you agree or disagree with any of that. So much of the news that I'm getting, Nick, comes from your country, actually, from various publications in Great Britain, and and all of these climate change things are, as a matter of fact, are coming from Great Britain, and they're not being published here, Nick. And I wonder why Great Britain, which really, in our way of thinking as Americans, isn't supposed to be that open, but you guys are publishing all this stuff, and we're not here. I don't get it.
+Okay. Actually, I want to take you off course for just a moment. Maybe it's not really off course, but I'm very concerned with our climate change over here, and over here. I mean, we're all experiencing the same possible climate change. In fact, Europe could be victim of a ocean current change that would freeze you guys. And anyway, what I'm getting at is whether you agree or disagree with any of that. So much of the news that I'm getting, Nick, comes from your country, actually, from various publications in Great Britain, and all of these climate change things are, as a matter of fact, are coming from Great Britain, and they're not being published here, Nick. And I wonder why Great Britain, which really, in our way of thinking as Americans, isn't supposed to be that open, but you guys are publishing all this stuff, and we're not here. I don't get it.
 
 [00:47:32] Nick Pope:  
-It's. I have to say, it's not my area of expertise, but I share your concerns, as do most people here. I I just think we are a very open society, and we have one or two figures, and I'd better not name names, but some senior figures who who are concerned about this and who are prepared to speak out and start the debate. And I think that's it. Well,
+It's. I have to say, it's not my area of expertise, but I share your concerns, as do most people here. I just think we are a very open society, and we have one or two figures, and I'd better not name names, but some senior figures who are concerned about this and who are prepared to speak out and start the debate. And I think that's it. Well,
 
 [00:47:52] Art Bell:  
-That is. That's what I'm saying. It is happening in Britain, and and you know, it's being published, but here, not so much. And we're the great open, free America, you know. But I've got to read these articles from Britain to get anything out. It's odd, and and really, it may relate to the UFO topic as well. I mean, many countries seem more open about it than does America, even France. My God, France of all countries!
+That is. That's what I'm saying. It is happening in Britain, and you know, it's being published, but here, not so much. And we're the great open, free America, you know. But I've got to read these articles from Britain to get anything out. It's odd, and really, it may relate to the UFO topic as well. I mean, many countries seem more open about it than does America, even France. My God, France of all countries!
 
 [00:48:20] Nick Pope:  
 And France is quite open. Italy is quite open. I went to a conference a couple of years back, and the Italian Air Force sent a delegation in full uniform to give a presentation. Now you don't see that in many countries.
@@ -883,7 +880,7 @@ Even Brazil, of course. Yeah. And
 Even the Vatican.
 
 [00:48:39] Nick Pope:  
-Yeah, there's there's a lot of openness there, and I think to a certain extent, I think the internet and the increasingly global nature of our our societies is is pushing this in the right direction and giving us a a more global mindset than than purely national and that of course I think is a good thing.
+Yeah, there's a lot of openness there, and I think to a certain extent, I think the internet and the increasingly global nature of our societies is pushing this in the right direction and giving us a more global mindset than purely national and that of course I think is a good thing.
 
 [00:49:00] Art Bell:  
 All right. First of all, I guess we ought to have a base of operations here, and that would be in the years Nick that you ran this operation. I mean, the obvious, very important question is, what were the more interesting things that you investigated, and can you tell us a few stories from those years and how they really turned out?
@@ -892,7 +889,7 @@ All right. First of all, I guess we ought to have a base of operations here, and
 Certainly. I received about two or three hundred UFO reports each year whilst I was doing the job in the early 90s, and of course, like like any any other UFO researcher, like a civilian UFO researcher, and like my predecessors both in in Britain and America, most of them turned out to be misidentifications. The figures that I would say are most accurate is to say about 80 percent I could explain very well as aircraft lights, weather balloons, satellites, meteors, all the usual things. Another 15 percent probably went into the insufficient data category, leaving a five percent of extremely interesting cases. Upon me, one case that we were looking at, and it happened just before my watch, but I saw the report from the pilot was on fifth of November nineteen ninety. A half squadron of Royal Air Force fast jets were crossing the North Sea, and they were overtaken by a UFO. And they were talking to Dutch military air traffic control about that. They described a sort of large metallic object of some sort, and they actually had to take evasive action. So again, it's interesting talking what you mentioned in your introduction about defence significance.
 
 [00:50:50] Art Bell:  
-Yes,
+Yes.
 
 [00:50:51] Nick Pope:  
 There's a whole subset of ufology which we could get into about the flight safety implications of this. And I've seen files with our civil aviation authority talking about some terrifying near misses between aircraft, both civil and military.
@@ -904,10 +901,10 @@ I've heard the same stuff, Nick. Out of Mexico, that Mexican authorities have ta
 Yes, there was a case from 1995. A passenger airliner was coming into Manchester Airport here in England, and a UFO suddenly, effectively, crossed the the front of the aircraft and and the pilot instinctively grabbed for the control stick.
 
 [00:51:52] Art Bell:  
-Of course,
+Of course.
 
 [00:51:53] Nick Pope:  
-Had had he made that sharp evasive move maneuver, the UFO actually went before he could complete it. But his instinct was to throw the the stick violently to the side because he feared a collision. As I say, if he'd actually made that maneuver, he could have crashed the aircraft. And a friend of a friend of mine who sadly died last year, but there was a a man called Graham Sheppard, a senior British Airways pilot, and he lobbied the Civil Aviation Authority here in Britain to include in the pilots' training syllabus some material about UFOs, so that aircrew were were at least ready for for these things to occur. And
+Had had he made that sharp evasive move maneuver, the UFO actually went before he could complete it. But his instinct was to throw the stick violently to the side because he feared a collision. As I say, if he'd actually made that maneuver, he could have crashed the aircraft. And a friend of a friend of mine who sadly died last year, but there was a man called Graham Sheppard, a senior British Airways pilot, and he lobbied the Civil Aviation Authority here in Britain to include in the pilots' training syllabus some material about UFOs, so that aircrew were at least ready for these things to occur. And
 
 [00:52:40] Art Bell:  
 I'm curious, what did he ever get that in?
@@ -925,10 +922,10 @@ Yeah, I think the first thing is is almost before you get to the UFO encounter t
 That that was it, huh?
 
 [00:53:53] Nick Pope:  
-There was a fundamental mindset there, which is, you know, it couldn't possibly be anything else. But there's no proof. There's no there's no way of knowing what it was.
+There was a fundamental mindset there, which is, you know, it couldn't possibly be anything else. But there's no proof. There's no way of knowing what it was.
 
 [00:54:03] Art Bell:  
-No, you're quite right. I mean, unless they find an impact point, and then they can say, "Oh, gee, look, a meteorite." Otherwise, something going that fast, you know, is automatically said to be a meteorite or or whatever. And I've always said, "How do you know it's a meteorite?" You know, that stops people cold. They go, "Well, you know, actually, I I don't."
+No, you're quite right. I mean, unless they find an impact point, and then they can say, "Oh, gee, look, a meteorite." Otherwise, something going that fast, you know, is automatically said to be a meteorite or whatever. And I've always said, "How do you know it's a meteorite?" You know, that stops people cold. They go, "Well, you know, actually, I don't."
 
 [00:54:25] Nick Pope:  
 Sure, but going back to your question, I think what I would tell pilots is, generally speaking, if you see a UFO, it's probably got greater speed and maneuverability than you, and I'm sure it doesn't want to crash. In a sense, the advice is probably
@@ -937,7 +934,7 @@ Sure, but going back to your question, I think what I would tell pilots is, gene
 Do nothing.
 
 [00:54:43] Nick Pope:  
-Do nothing because very good. Yeah, the risk is is making a violent evasive manoeuvre that's going to actually endanger the aircraft.
+Do nothing because very good. Yeah, the risk is making a violent evasive manoeuvre that's going to actually endanger the aircraft.
 
 [00:54:51] Art Bell:  
 Oh no, you're absolutely right. And from a UFO's point of view, I suppose we must be dangerous because when they get near us, we do violent manoeuvres.
@@ -961,10 +958,10 @@ Yeah, I had one person say to me, and he made a joke of it, but it's a comment t
 Yeah.
 
 [00:56:53] Nick Pope:  
-So when you've got that mindset, it's difficult because, of course, those are probably the best sorts of UFO reports you could could have got from trained observers such as pilots.
+So when you've got that mindset, it's difficult because, of course, those are probably the best sorts of UFO reports you could have got from trained observers such as pilots.
 
 [00:57:16] Art Bell:  
-If you're just tuning in, what the hell's wrong with you? This is important stuff. You should have been here some time ago. We've got Nick Pope here. He's he's the guy who ran the equivalent of Project Blue Book in Great Britain, and that's where we've got him on the phone from right now, is Great Britain. And he mentioned metal, and you know that that's an important one for me. If you get a pilot reporting a metallic UFO, in other words, you didn't just see a light, baby. You saw something big-you saw a disc or whatever-and you really saw it and you're a pilot. You reported it. That's serious stuff. What kind of reports in that category, Nick, have you had?
+If you're just tuning in, what the hell's wrong with you? This is important stuff. You should have been here some time ago. We've got Nick Pope here. He's the guy who ran the equivalent of Project Blue Book in Great Britain, and that's where we've got him on the phone from right now, is Great Britain. And he mentioned metal, and you know that that's an important one for me. If you get a pilot reporting a metallic UFO, in other words, you didn't just see a light, baby. You saw something big - you saw a disc or whatever - and you really saw it and you're a pilot. You reported it. That's serious stuff. What kind of reports in that category, Nick, have you had?
 
 [00:57:55] Nick Pope:  
 Well, several, and one that stands out in my mind-and this goes back to your question about interesting UFO incidents that happened on my watch-is that in March 1993 we had a massive wave of UFO sightings in the UK, particularly on the 30th and the 31st of March, and UFOs were seen all around the country, and the descriptions were fairly common. We were talking about our old friend, the triangular-shaped craft, which which of course, well, is is very much a feature in our skies. So it seems. Is it? And and this this UFO was seen, as I say, all around the country. But it was particularly noteworthy that it flew directly over two military bases in in the Midlands.
@@ -988,24 +985,24 @@ Reason I'm laughing, Nick, because I saw one of them.
 Oh wow!
 
 [01:00:05] Art Bell:  
-Oh yeah! Oh, real close, Nick. Well, I'm
+Oh yeah! Oh, real close, Nick.
 
 [01:00:08] Nick Pope:  
-Extremely envious of you.
+Well, I'm extremely envious of you.
 
 [01:00:09] Art Bell:  
 Real close, Nick. I mean, my wife and I were on the way home from Las Vegas one night, and she turned around, said, "What the hell's that?" And I stopped the car. It's in the desert where you could hear crickets at a quarter mile, and this thing flew straight over our head and out toward Area 51, Nick. And it made no sound. The moon and the stars went away above us. It was that big. I felt like I could have thrown a rock at it, Nick. It made no noise whatsoever, absolutely silent. And we stood and just watched it sail. And and that's a word I'd use, sail, because it wasn't flying; it wasn't supported by aerodynamic flight. It was floating, either because of anti-gravity or lighter than air. I have no way of knowing, but it didn't look at all earthly to me, and that's how close it was. That's why I was laughing because,
 
 [01:01:00] Nick Pope:  
-Well,
+Well -
 
 [01:01:00] Art Bell:  
 I was as close as you can get to one.
 
 [01:01:03] Nick Pope:  
-Well, well, the meteorological officer he said this thing was about two hundred feet above the ground and maybe another two hundred feet to the side, so it didn't come directly over his head. And a really interesting feature of this case is he said how slow this craft was going.
+Well, well, the meteorological officer he said this thing was about 200 feet above the ground and maybe another 200 feet to the side, so it didn't come directly over his head. And a really interesting feature of this case is he said how slow this craft was going.
 
-[01:01:22] Unknown Speaker 5:  
+[01:01:22] Unknown Speaker 4:  
 There you
 
 [01:01:22] Nick Pope:  
@@ -1015,9 +1012,9 @@ Go. Start with, but I'm going to tell you the story, and you may laugh again bec
 That I didn't see.
 
 [01:01:55] Nick Pope:  
-Well, he said he said it was almost as if the thing was looking for something.
+Well, he said it was almost as if the thing was looking for something.
 
-[01:01:58] Unknown Speaker 6:  
+[01:01:58] Unknown Speaker 5:  
 Huh.
 
 [01:01:59] Nick Pope:  
@@ -1027,7 +1024,7 @@ He said there was a faint sound. He didn't hear it at first, but it was a low fr
 Well, that's one hell of a story.
 
 [01:02:38] Nick Pope:  
-And there's an extremely interesting little postscript about that. I I could talk for the rest of the show about the investigation.
+And there's an extremely interesting little postscript about that. I could talk for the rest of the show about the investigation.
 
 [01:02:45] Art Bell:  
 No, no, no, go on, go ahead.
@@ -1044,13 +1041,13 @@ Oh, isn't that interesting? I don't know why, but it, you know, it's certainly a
 I had a, I had a little theory which I, I never put in the official report.
 
 [01:04:06] Art Bell:  
-Oh,
+Oh.
 
 [01:04:06] Nick Pope:  
 But my theory was that I don't know what you call it in the states, but first of April we call April Fool's Day.
 
 [01:04:15] Art Bell:  
-Yeah,
+Yeah.
 
 [01:04:16] Nick Pope:  
 And it's a day when sometimes everyone, you know, plays jokes on each other.
@@ -1061,7 +1058,7 @@ We have that. We have that too, Nick.
 [01:04:22] Nick Pope:  
 Okay.
 
-[01:04:22] Unknown Speaker 7:  
+[01:04:22] Unknown Speaker 6:  
 Yes.
 
 [01:04:23] Nick Pope:  
@@ -1086,10 +1083,10 @@ I knew it when I saw it.
 Yeah, if we had those sorts of things for real, well, you know, we wouldn't be driving motorcars and taking seven or eight hours to fly across the Atlantic.
 
 [01:05:27] Art Bell:  
-Ah, quite correct. We would have a new-I mean, beyond that, we'd have a new power source. Certainly, the Earth is starved for some sort of alternative to oil, and a drive that can do what that apparently was doing would probably solve that problem as well. So,
+Ah, quite correct. We would have a new - I mean, beyond that, we'd have a new power source. Certainly, the Earth is starved for some sort of alternative to oil, and a drive that can do what that apparently was doing would probably solve that problem as well. So,
 
 [01:05:43] Nick Pope:  
-Yes,
+Yes.
 
 [01:05:44] Art Bell:  
 This is big stuff-very, very important stuff. Is it your feeling, Nick, that your government and my government know about all of this that we have encountered and made some kind of deal with these beings, whoever it is, or what do you think the state of knowledge is in our governments?
@@ -1098,7 +1095,7 @@ This is big stuff-very, very important stuff. Is it your feeling, Nick, that you
 My honest answer to the question about the American government is, I have no idea. I could never get any access. Even I could never get anything other than the party line, which is we're not in this game anymore and haven't been since Blue Book was shut down in ' 69. In my own government, where I can speak, I hope with some degree of of authority. My view, my feeling is that there is not a cover up. That there's not any knowledge that these things are real. I think we're searching for answers. There are certainly many people in government in the military who are prepared to look at this with an open mind. But it's not my feeling that somewhere there's someone here that knows
 
 [01:06:57] Art Bell:  
-About it. All right, all right, all right. Let me ask you this then: Is it your view and the view of a lot of Brits that the American government does know about it, has made contact, and does know a hell of a lot more than it's saying? I mean, do do the British suspect the American government of knowing what they don't?
+About it. All right, all right, all right. Let me ask you this then: Is it your view and the view of a lot of Brits that the American government does know about it, has made contact, and does know a hell of a lot more than it's saying? I mean, do the British suspect the American government of knowing what they don't?
 
 [01:07:18] Nick Pope:  
 A lot of people do, but I'd better not answer that question.
@@ -1113,22 +1110,22 @@ Because of course I still work for the Ministry of Defence.
 Oh, well then maybe you better not.
 
 [01:07:27] Nick Pope:  
-I just can't answer or or speculate on that.
+I just can't answer or speculate on that.
 
 [01:07:32] Art Bell:  
-Just whisper it in my ear, Nick. Do Do you think that? Do you think that a lot of people in Great Britain do? I mean, you can answer it this way. Do Do you think they suspect the American government knows much more than anybody's been told?
+Just whisper it in my ear, Nick. Do you think that? Do you think that a lot of people in Great Britain do? I mean, you can answer it this way. Do you think they suspect the American government knows much more than anybody's been told?
 
 [01:07:50] Nick Pope:  
 That's a fairly widely held belief. Yes, as to whether it's a belief within government here, I would say probably not. But that said, don't don't let me imply in any way that many many people in government, in the military, in intelligence, don't actually believe this. They do. They certainly believe in the possibilities of an extraterrestrial reality, it's just that it's a difficult subject to talk about. But you know, this is where this is one of the things that I think with all of this, you know, a lot of listeners may be saying, "Well, so what?"
 
 [01:08:29] Art Bell:  
-Well, I mean, I just heard you get very cautious, Nick, and and so I I guess I want to ask, how many things are there that you would react just that way too if I were to ask about them? Things that you just cannot talk about that's in some way related to ufology.
+Well, I mean, I just heard you get very cautious, Nick, and so I guess I want to ask, how many things are there that you would react just that way too if I were to ask about them? Things that you just cannot talk about that's in some way related to ufology.
 
 [01:08:46] Nick Pope:  
-There are several such things, but I promise you, there's there's nothing there's nothing that if I said it, you would say, " Well, he's seen one of these things in a hangar somewhere, or seen a file that explains what it's all about. I, to the best of my knowledge, we don't have anything like that in the UK.
+There are several such things, but I promise you, there's nothing that if I said it, you would say, "Well, he's seen one of these things in a hangar somewhere, or seen a file that explains what it's all about." I, to the best of my knowledge, we don't have anything like that in the UK.
 
 [01:09:09] Art Bell:  
-But isn't that what isn't that what you'd have to say?
+But isn't that what you'd have to say?
 
 [01:09:12] Nick Pope:  
 No, I would probably say no comment. So I'm giving you a definitive answer and saying I have not seen these things.
@@ -1140,7 +1137,7 @@ Well, so then if I were to ask you, does Great Britain have an ET at some secret
 I would not say no comment. No, I would answer your question and say, to the absolute best of my knowledge, no. Now, of course, people might say, well, maybe Nick was out of the loop. People might say, maybe the United Kingdom was out of the loop. And of course, I can't. I really can't prove a negative on that.
 
 [01:09:49] Art Bell:  
-Did you ever have a feeling when you were doing your job, heading up essentially Blue Book in Britain, that you were being a patsy, Nick? Did you ever have that feeling that that you were just sort of a, you know, a store dressing that you were there to do what we think Blue Book did, which was to just sort of wash the whole thing away? Did you ever feel like you were being assigned to do that, Nick?
+Did you ever have a feeling when you were doing your job, heading up essentially Blue Book in Britain, that you were being a patsy, Nick? Did you ever have that feeling that you were just sort of a, you know, a store dressing that you were there to do what we think Blue Book did, which was to just sort of wash the whole thing away? Did you ever feel like you were being assigned to do that, Nick?
 
 [01:10:16] Nick Pope:  
 I didn't because I was receiving military reports as well as public reports, and I worked very, very closely with the defence intelligence staff and the sorts of people who conspiracy theorists here say must have been doing the real UFO job. Well, in fact, we were in and out of each other's offices all the time.
@@ -1157,20 +1154,20 @@ Was there ever any indication from your military or from intelligence people in 
 [01:10:59] Nick Pope:  
 Well, Britain, like America, of course, has prototype aircraft and UAVs being developed and being test flown. But the bottom line is, we know where we fly our own bits of kit. But there is an interesting postscript to the story, which I think will answer your question. Oh! Part of my investigation into these 1993 sightings did involve our contacting the American government through the embassies, and we put the question to them. Look, we've had this sighting.
 
-[01:11:37] Unknown Speaker 8:  
+[01:11:37] Unknown Speaker 7:  
 Yes.
 
 [01:11:37] Nick Pope:  
 Do you have a vast triangular-shaped hypersonic craft that can do these things?
 
-[01:11:43] Unknown Speaker 8:  
+[01:11:43] Unknown Speaker 7:  
 Huh.
 
 [01:11:43] Nick Pope:  
-The American government said, "No." Do you? And did they
+The American government said, "No, do you?"
 
 [01:11:48] Art Bell:  
-Really? Did they come back and say, "No, we don't"? Do you?
+And did they really? Did they come back and say, "No, we don't. Do you?"
 
 [01:11:51] Nick Pope:  
 Yeah. Oh. This was the interesting thing. Wow. The reason they were asking, of course, is because in places like Hudson Valley, they'd had sightings of these things as well. They were asking. They took the opportunity to ask if the Royal Air Force had had such a craft, and we just smiled and said, "Well, we wish we did."
@@ -1191,7 +1188,7 @@ It's it. It has been released under freedom of information. I think there's one 
 You know offhand who in the American government responded to that particular? You say it was done at the embassy level.
 
 [01:12:38] Nick Pope:  
-I don't have the names, no. But I can I can check my own notes and see.
+I don't have the names, no. But I can check my own notes and see.
 
 [01:12:44] Art Bell:  
 That's fascinating. So, no, we don't. Do you? Was honestly was a response.
@@ -1202,8 +1199,8 @@ I'm that's paraphrasing it, but that's certainly what was relayed to me.
 [01:12:59] Art Bell:  
 I don't think so. Having seen it personally, I do believe that the odds are very heavily that it was an extraterrestrial craft. And and by the way, the newspaper reports with regard to the object that I saw, Nick, came out. Oh, I don't know, about a week later in our newspaper. Many people, not just myself and my wife, had seen this, but many people here in the valley, and they contacted the military. And and the military's response was really funny. They the newspaper article said, " yes. The military said there had been a secret mission which may have overflown the Pahrump Valley where I live here, and that the aircraft involved was a C-130.
 
-[01:13:39] Unknown Speaker 9:  
-Yeah,
+[01:13:39] Unknown Speaker 8:  
+Yeah.
 
 [01:13:41] Art Bell:  
 And I laughed and laughed and laughed. I flew in C-130s, and of course, if it were that far over your head, it would rattle your teeth with the noise. Yeah,
@@ -1230,16 +1227,16 @@ Oh no kidding!
 And of course the British government has released under the Freedom of Information Act. Now our Act has only been on the statute book for just over a year, but we've already released the file on the Rendlesham Forest issue, including the fact that the Defence Intelligence Staff assessed the radiation readings taken from the landing site.
 
 [01:15:52] Art Bell:  
-Well, all right. The UFO in the forest-that sounds like it was a big story. The Wimbledon-is it Rendlesham? Wendlesham, thank you. The
+Well, all right. The UFO in the forest - that sounds like it was a big story. The Wimbledon - is it Rendlesham? Wendlesham, thank you.
 
 [01:16:02] Nick Pope:  
-Rendlesham with an R.
+The Rendlesham with an R.
 
 [01:16:04] Art Bell:  
 Got it. All right. Talk about it.
 
 [01:16:10] Nick Pope:  
-Okay. Well, this is without doubt Britain's most famous UFO case, and it's certainly the most compelling evidence for an exotic explanation. And we've just got through the 25th anniversary of this this fascinating incident, and it made a lot of media coverage here, which is is interesting in itself.
+Okay. Well, this is without doubt Britain's most famous UFO case, and it's certainly the most compelling evidence for an exotic explanation. And we've just got through the 25th anniversary of this fascinating incident, and it made a lot of media coverage here, which is interesting in itself.
 
 [01:16:35] Art Bell:  
 Not here, Nick.
@@ -1247,23 +1244,23 @@ Not here, Nick.
 [01:16:37] Nick Pope:  
 Well, you know that's a great shame. But I had been working very hard to promote this anniversary, and in fact, I was commissioned by one of the national newspapers here in Britain, the Daily Express,
 
-[01:16:50] Unknown Speaker 10:  
-Really, to
+[01:16:50] Unknown Speaker 9:  
+Really?
 
 [01:16:50] Nick Pope:  
-Write a full page feature on this, and and that was very successful. There was also a lot of radio coverage, some television coverage too.
+To write a full-page feature on this, and that was very successful. There was also a lot of radio coverage, some television coverage too.
 
 [01:17:03] Art Bell:  
 Well, then obviously you're in a unique position to tell us all about it.
 
 [01:17:08] Nick Pope:  
-Yeah, the story is that in December 1980, effectively on Christmas night, a patrol of United States Air Force security officers at the twin bases of Bentwaters and Woodbridge in Suffolk saw lights in the forest, and they thought that a an aircraft from these these bases these were American Air Force bases in Britain
+Yeah, the story is that in December 1980, effectively on Christmas night, a patrol of United States Air Force security officers at the twin bases of Bentwaters and Woodbridge in Suffolk saw lights in the forest, and they thought that an aircraft from these bases - these were American Air Force bases in Britain.
 
 [01:17:34] Nick Pope:  
-They thought that maybe one of the aircraft had crashed, so they went out to investigate and to initiate a search and rescue operation. They didn't find a a crashed aircraft. They found a landed UFO, a small, a triangular shaped craft which was manoeuvring through the trees, and at one point this thing actually touched down in a clearing, and this is hugely important because this is where some of the best evidence came. And effectively, one of them, Jim Penniston, there were three people in the patrol. Jim Penniston got close enough to touch the side of this craft. So you know, this is for all the people who say, "Well, it was a meteor or just the lights of the lighthouse." No, this was something that you could reach up and touch the side of. And there are sketches in the official witness statement, the United States Air Force documentation, showing the craft and showing some symbols on the side of it, which I can only liken to Egyptian hieroglyphs.
+They thought that maybe one of the aircraft had crashed, so they went out to investigate and to initiate a search and rescue operation. They didn't find a crashed aircraft. They found a landed UFO, a small, a triangular-shaped craft which was manoeuvring through the trees, and at one point this thing actually touched down in a clearing, and this is hugely important because this is where some of the best evidence came. And effectively, one of them, Jim Penniston, there were three people in the patrol. Jim Penniston got close enough to touch the side of this craft. So you know, this is for all the people who say, "Well, it was a meteor or just the lights of the lighthouse." No, this was something that you could reach up and touch the side of. And there are sketches in the official witness statement, the United States Air Force documentation, showing the craft and showing some symbols on the side of it, which I can only liken to Egyptian hieroglyphs.
 
 [01:18:42] Art Bell:  
-Very much like the symbols, and of course I actually have heard this story before, Nick. But I'm kind of comparing notes here. What I heard and what I'm hearing now is very much the same. But but hieroglyphic type things.
+Very much like the symbols, and of course I actually have heard this story before, Nick. But I'm kind of comparing notes here. What I heard and what I'm hearing now is very much the same. But hieroglyphic type things.
 
 [01:18:58] Nick Pope:  
 Yes. Again, they're widely available on the internet. I just posted them on my own site.
@@ -1272,7 +1269,7 @@ Yes. Again, they're widely available on the internet. I just posted them on my o
 How similar? How similar in nature to the hieroglyphics described from Roswell?
 
 [01:19:11] Nick Pope:  
-I'd have to do a comparative analysis. I'm just trying to recall, and I haven't I haven't got the Roswell material in front of me.
+I'd have to do a comparative analysis. I'm just trying to recall, and I haven't got the Roswell material in front of me.
 
 [01:19:24] Art Bell:  
 But well, actually, there isn't Roswell material. I interviewed Jesse Marcel Junior.
@@ -1281,22 +1278,22 @@ But well, actually, there isn't Roswell material. I interviewed Jesse Marcel Jun
 Yeah, I'm just trying to think of that I-beam and
 
 [01:19:33] Art Bell:  
-The I-beam. Yes, and he described the hieroglyph. He described them actually as hieroglyphic-like. Yes, I have
+The I-beam. Yes, and he described the hieroglyph. He described them actually as hieroglyphic-like.
 
 [01:19:41] Nick Pope:  
-Seen the. I've seen the representation of that, but I'm afraid I can't recall the details well enough to say how much it has in common.
+Yes, I have seen the - I've seen the representation of that, but I'm afraid I can't recall the details well enough to say how much it has in common.
 
 [01:19:49] Art Bell:  
-How specifically are what's on the side of the craft there in in Great Britain? The one you're talking about. How how specifically accurate are the representations we have of what was on written on that craft?
+How specifically are what's on the side of the craft there in Great Britain? The one you're talking about. How how specifically accurate are the representations we have of what was on written on that craft?
 
 [01:20:04] Nick Pope:  
 I believe they're accurate because Jim Penniston had his police notebook with him at the time.
 
 [01:20:11] Art Bell:  
-I see,
+I see.
 
 [01:20:11] Nick Pope:  
-And he was actually able to sketch the thing contemporaneously. when he then got back to the base, he took his notebook, and of course, he frankly his hand had been shaking. I think the the the drawings in his notebook are a little bit wobbly. But he he immediately wrote up a better version, and so I think, given that this was sketched at the time by a security policeman, I think there is a fairly high degree of certainty that he got it pretty close.
+And he was actually able to sketch the thing contemporaneously. When he then got back to the base, he took his notebook, and of course, he frankly his hand had been shaking. I think the drawings in his notebook are a little bit wobbly. But he immediately wrote up a better version, and so I think, given that this was sketched at the time by a security policeman, I think there is a fairly high degree of certainty that he got it pretty close.
 
 [01:20:48] Art Bell:  
 I could not agree more, and I sure would like to see a copy of that shown to Jesse Marcel.
@@ -1308,31 +1305,31 @@ Yes, that would be interesting.
 Oh, wouldn't it ever? I wonder. I wonder if it is the same. I wonder if you'd say, "Yeah, that's it."
 
 [01:21:03] Nick Pope:  
-Well, as I say, I've posted it on my website in in the photographic section,
+Well, as I say, I've posted it on my website in the photographic section,
 
 [01:21:09] Art Bell:  
 So he can have a look.
 
 [01:21:10] Nick Pope:  
-So he could just go in. It's Nick Pope dot net. It's as simple as that, and the the Rendlesham sketches are there.
+So he could just go in. It's `nickpope.net`. It's as simple as that, and the Rendlesham sketches are there.
 
 [01:21:17] Art Bell:  
 Okay, all right. So this thing actually came down, and then its relative size was small. How big?
 
 [01:21:27] Nick Pope:  
-Pretty small. Nothing like the craft that we were talking about in the previous hour. This thing was probably no more than maybe four or five feet across, and maybe nine nine or ten feet tall. Kind of almost like dare I say, a lunar landing module, something like that,
+Pretty small. Nothing like the craft that we were talking about in the previous hour. This thing was probably no more than maybe four or five feet across, and maybe nine or ten feet tall. Kind of almost like dare I say, a lunar landing module, something like that,
 
 [01:21:49] Art Bell:  
 Or perhaps a robotic craft of some sort.
 
 [01:21:52] Nick Pope:  
-Yeah, very possibly. And as I say, this thing actually touched down, and the indentations where this thing had landed were were still there the following morning when they re-investigated the landing site.
+Yeah, very possibly. And as I say, this thing actually touched down, and the indentations where this thing had landed were still there the following morning when they re-investigated the landing site.
 
 [01:22:08] Art Bell:  
 Ah.
 
 [01:22:09] Nick Pope:  
-And they plotted it out, and it formed the shape of an equilateral triangle, suggesting that the thing had been on on some sort of tripod-like landing Legs.
+And they plotted it out, and it formed the shape of an equilateral triangle, suggesting that the thing had been on some sort of tripod-like landing Legs.
 
 [01:22:22] Art Bell:  
 The quality of the witnesses. There were three total witnesses to it. Is that correct? Actually, seeing it on the ground.
@@ -1350,13 +1347,13 @@ They were, yes. All United States Air Force from I think the eighty-first Securi
 My God!
 
 [01:22:43] Nick Pope:  
-So these these were the sort of security law enforcement cops, basically.
+So these were the sort of security law enforcement cops, basically.
 
 [01:22:49] Art Bell:  
 Yes. I mean, this something of this magnitude obviously can't be just brushed away. Did they actually do radiation readings?
 
 [01:23:01] Nick Pope:  
-They did, yes. They took a Geiger counter out to the landing site and they got higher than than average readings, and the readings peaked. It won't surprise you to learn in the three holes where this thing had had come down. Now, these readings were then sent to the Ministry of Defence, and again the defence intelligence staff looked at them and their assessments. And again, this is now a matter of public knowledge. This is in no way me telling a story that can't be backed up by the officially released papers. They're all out there. The defence intelligence staff said that the readings taken were quote significantly higher than background unquote, and it goes on to talk about the figures and it's higher by a factor of about seven. Now this this wasn't high enough to pose a danger to any of the people there, but it's evidentially significant. Most
+They did, yes. They took a Geiger counter out to the landing site and they got higher than average readings, and the readings peaked. It won't surprise you to learn in the three holes where this thing had had come down. Now, these readings were then sent to the Ministry of Defence, and again the defence intelligence staff looked at them and their assessments. And again, this is now a matter of public knowledge. This is in no way me telling a story that can't be backed up by the officially released papers. They're all out there. The defence intelligence staff said that the readings taken were quote significantly higher than background unquote, and it goes on to talk about the figures and it's higher by a factor of about seven. Now this wasn't high enough to pose a danger to any of the people there, but it's evidentially significant. Most
 
 [01:24:04] Art Bell:  
 Sure, of course it is. Since you know the details of the story, one obvious question is: when you see something of this magnitude, you see a craft on the ground. My God, don't you immediately call in the cavalry?
@@ -1371,10 +1368,10 @@ I'm sure that's true,
 And I won't say they froze, but they were certainly just mesmerised by this.
 
 [01:24:55] Art Bell:  
-Is there any any indication at all, Nick, that they were actually perhaps directly affected in some manner, anything like that?
+Is there any indication at all, Nick, that they were actually perhaps directly affected in some manner, anything like that?
 
 [01:25:06] Nick Pope:  
-There are some hints and clues, and certainly I've subsequently seen some interviews with Jim Penniston, and it's quite clear it's affected him quite deeply. But you know the interesting thing about all this is this wasn't just these three people that saw it because it came back on the following night, and on that occasion, there were many, many more witnesses, including a man who I'm sure you and your listeners have heard a lot about, Colonel Charles Halt. And what happened was, Halt, of course, knew about these UFO sightings, and it was he who had the the witness statements drawn up, the sketches formally recorded. And he was at a a function the following evening, and the door burst open, and a young airman rushed up to him, and he said, "Sir, it's back." And Halt looked a bit confused, and he said, "What? What's back?" And the person said, "The UFO. The UFO's back, sir." So Halt threw together a small team of about half a dozen people, and they went out into the woods. He he took again a Geiger counter with him. He took a tape recorder and he's recorded his progress through the crime scene, if I can call it almost the crime scene, because that's almost the mentality. So
+There are some hints and clues, and certainly I've subsequently seen some interviews with Jim Penniston, and it's quite clear it's affected him quite deeply. But you know the interesting thing about all this is this wasn't just these three people that saw it because it came back on the following night, and on that occasion, there were many, many more witnesses, including a man who I'm sure you and your listeners have heard a lot about, Colonel Charles Halt. And what happened was, Halt, of course, knew about these UFO sightings, and it was he who had the witness statements drawn up, the sketches formally recorded. And he was at a function the following evening, and the door burst open, and a young airman rushed up to him, and he said, "Sir, it's back." And Halt looked a bit confused, and he said, "What? What's back?" And the person said, "The UFO. The UFO's back, sir." So Halt threw together a small team of about half a dozen people, and they went out into the woods. He took again a Geiger counter with him. He took a tape recorder and he's recorded his progress through the crime scene, if I can call it almost the crime scene, because that's almost the mentality. So
 
 [01:26:31] Art Bell:  
 With the recorder,
@@ -1398,7 +1395,7 @@ They're fairly widely available, and the genuine tape recording. I think sometim
 How long is the recording?
 
 [01:27:17] Nick Pope:  
-It's about 17 minutes, but he was hitting the the stop button every now and then. So...
+It's about 17 minutes, but he was hitting the stop button every now and then. So...
 
 [01:27:26] Art Bell:  
 Do you have that recording?
@@ -1431,7 +1428,7 @@ All right. You want to spell that for us, please?
 It's R-E-N-D-L-E-S-H-A-M dot. Sorry, hyphen, incident dot co dot uk. So rendlesham-incident.co.uk. Alternatively, if you just go on to Google and search on something like Charles Halt, and that's H-A-L-T, and tape recording, something like that.
 
 [01:28:35] Art Bell:  
-Okay,
+Okay.
 
 [01:28:35] Nick Pope:  
 And you'll find it.
@@ -1455,10 +1452,10 @@ See, see that.
 No one tried. No one tried to engage this craft.
 
 [01:29:03] Art Bell:  
-Well,
+Well -
 
 [01:29:05] Art Bell:  
-And and now why not?
+And now why not?
 
 [01:29:09] Nick Pope:  
 Well, I don't know the answer to that, but knowing the technology of these things, it's probably a good good job that they didn't.
@@ -1467,7 +1464,7 @@ Well, I don't know the answer to that, but knowing the technology of these thing
 Well, maybe so, Nick. But you know, there's somewhere there's a commander who is commander of that base, and he's got an unknown, possibly threatening object above a military base. So to not respond, it seems to me somewhere along the chain of command, if you could get it from the military, somebody said no.
 
 [01:29:39] Nick Pope:  
-I think there were two problems. The first problem was that for most of this encounter, the UFO was actually out in the forest, and Colonel Halt, who was the senior officer on duty, of course, was there, and they had comms problems. Their radios kept cutting out, so it's doubtful that they would have been able to radio back to base. That was the first problem. The second issue is interesting in itself because this happened over the Christmas period and at night. You know, there there was fairly limited number of people. A lot of the key players were on leave. A lot of the key commanders would have probably had to have been gotten up. And again, this, as I say, I didn't want to inadvertently mislead anyone. The UFO being directly over the base, it only happened very briefly, right at the end of the incident.
+I think there were two problems. The first problem was that for most of this encounter, the UFO was actually out in the forest, and Colonel Halt, who was the senior officer on duty, of course, was there, and they had comms problems. Their radios kept cutting out, so it's doubtful that they would have been able to radio back to base. That was the first problem. The second issue is interesting in itself because this happened over the Christmas period and at night. You know, there was fairly limited number of people. A lot of the key players were on leave. A lot of the key commanders would have probably had to have been gotten up. And again, this, as I say, I didn't want to inadvertently mislead anyone. The UFO being directly over the base, it only happened very briefly, right at the end of the incident.
 
 [01:30:37] Art Bell:  
 What about radar?
@@ -1544,10 +1541,10 @@ Well, okay. If this will drag you off point a little bit, but if a I don't know,
 They wouldn't. I think Stanton Friedman characterized us as a primitive civilization whose primary activity is tribal warfare.
 
 [01:40:42] Art Bell:  
-We do seem to have a lot of that. I think that
+We do seem to have a lot of that.
 
 [01:40:43] Nick Pope:  
-Stands quite.
+I think that Stan's quote.
 
 [01:40:44] Art Bell:  
 We have a lot of that. Yes, no question about it.
@@ -1555,28 +1552,28 @@ We have a lot of that. Yes, no question about it.
 [01:40:47] Nick Pope:  
 Yeah, a lot of that.
 
-But for every Hitler, there's a Shakespeare, and and for every you know person who's doing some questionable things, there are people doing charitable works, and people concerned about the environment, and people concerned about animal welfare, and and such like. So I think if someone was truly looking at us, they would see that well, there's good and bad.
+But for every Hitler, there's a Shakespeare, and for every you know person who's doing some questionable things, there are people doing charitable works, and people concerned about the environment, and people concerned about animal welfare, and such like. So I think if someone was truly looking at us, they would see that well, there's good and bad.
 
 [01:41:13] Art Bell:  
 Well, do you know? I hope you're right, Nick. But somebody like Dr. Michio Kaku, who I interview frequently, thinks that the kind of civilization that would produce the craft that would get here, that would be monitoring us right now, might perhaps not regard us any more than we would regard an ant hill. Some of the ants having come into our kitchen and crawling across the floor. So they might not regard us any more than that, and they might step on us without even thinking about it twice.
 
 [01:41:48] Nick Pope:  
-I accept that there is probably going to be a gulf of technology, and that they'll be more advanced. But I I don't agree with that because I think that we do display things that that would set us apart.
+I accept that there is probably going to be a gulf of technology, and that they'll be more advanced. But I don't agree with that because I think that we do display things that that would set us apart.
 
 [01:42:05] Art Bell:  
-You think the good qualities would shine through, Nick?
+Do you think the good qualities would shine through, Nick?
 
 [01:42:08] Nick Pope:  
-I think they would, and I think the curiosity as well-the fact that we're doing things like sending space probes to to nearby planets and indeed out of the solar system-the fact that we have a SETI program listening-I think it it shows shows that the human spirit is is ultimately one of questing, one of adventure, one of trying to reach out for answers. And I think even if they are more advanced than us by a big factor, that there's something about that that would say, well, you know, they're explorers too; they're adventurers.
+I think they would, and I think the curiosity as well - the fact that we're doing things like sending space probes to nearby planets and indeed out of the solar system - the fact that we have a SETI program listening - I think it shows that the human spirit is ultimately one of questing, one of adventure, one of trying to reach out for answers. And I think even if they are more advanced than us by a big factor, that there's something about that that would say, well, you know, they're explorers too; they're adventurers.
 
 [01:42:43] Art Bell:  
-Let's talk a little bit about reaction. You mentioned SETI, and I've always been fascinated by that. And of course, you're right. If we got a signal, in all likelihood, it would be so many light years away that we, in our lifetimes, we would not have an opportunity to respond. But, Nick, what if instead, we had the equivalent of a fifty thousand watt broadcast from low orbit, saying, "Earthlings, look up. We're here." Now, what kind of reaction do you think that would provoke?
+Let's talk a little bit about reaction. You mentioned SETI, and I've always been fascinated by that. And of course, you're right. If we got a signal, in all likelihood, it would be so many light years away that we, in our lifetimes, we would not have an opportunity to respond. But, Nick, what if instead, we had the equivalent of a 50,000-watt broadcast from low orbit, saying, "Earthlings, look up. We're here." Now, what kind of reaction do you think that would provoke?
 
 [01:43:18] Nick Pope:  
-Well, I'm not a psychologist, but I think what I could say is that the world would change forever on that day, and people would look back and and they would characterize this as as there being a time before we knew for sure, and there being a time after we knew for sure that we're not alone.
+Well, I'm not a psychologist, but I think what I could say is that the world would change forever on that day, and people would look back and they would characterize this as there being a time before we knew for sure, and there being a time after we knew for sure that we're not alone.
 
 [01:43:39] Art Bell:  
-Yes,
+Yes.
 
 [01:43:41] Nick Pope:  
 But further than that, not being a psychologist, I really don't know. I've heard all the theories, of course, and
@@ -1585,16 +1582,16 @@ But further than that, not being a psychologist, I really don't know. I've heard
 Well, but Brooks did even more than theories. They sort of studied the whole thing, and you know, a faraway signal. Oh, that'd be great, fascinating. We'd all have a blast with it. There'd be no threat. But if it were that fifty thousand watt from low Earth orbit with an obvious ship attached to it, you know, I think institutions would crumble. I think religions would stumble. I think that infrastructure would come to a halt. I think that all kinds of things would happen, because then it would be immediate. It wouldn't be something that you'd academically study for the next hundred years and try to decode. It would be, oh my God, look, there it is.
 
 [01:44:27] Nick Pope:  
-Yes, I agree with you on that. It's the immediacy that that would certainly provoke a reaction. But at risk of sounding glib, I think that reaction would depend what the message was. If it was prepared to be invaded, then you know I take your point. But if it's something like you're not alone, and we have technology to share with you, and and we have a welcoming hand to extend,
+Yes, I agree with you on that. It's the immediacy that that would certainly provoke a reaction. But at risk of sounding glib, I think that reaction would depend what the message was. If it was prepared to be invaded, then you know I take your point. But if it's something like you're not alone, and we have technology to share with you, and we have a welcoming hand to extend,
 
 [01:44:56] Art Bell:  
 Which do you think is more likely, Nicky?
 
 [01:44:57] Nick Pope:  
-Obviously, the the latter.
+Obviously, the latter.
 
 [01:45:00] Nick Pope:  
-Yes, I I like to think so.
+Yes, I like to think so.
 
 [01:45:02] Art Bell:  
 You're an optimist.
@@ -1606,16 +1603,16 @@ Maybe that's the optimist in me.
 You are an optimist. There are others who write of the other, and you've got to admit that there is the possibility that perhaps Earth is pretty rare after all. In so many ways, we're a green oasis. As we look at different planets and different systems, we are quite rare, and perhaps we have a place that is would be coveted by others.
 
 [01:45:30] Nick Pope:  
-I can't I can't dispute that it's a possibility, and of course, if we were judging by our own pretty dire record, instances of contact between technologically advanced and less technologically advanced civilizations have not played out very well for the underdog.
+I can't dispute that it's a possibility, and of course, if we were judging by our own pretty dire record, instances of contact between technologically advanced and less technologically advanced civilizations have not played out very well for the underdog.
 
 [01:45:49] Art Bell:  
 Not historically, not on planet Earth.
 
 [01:45:52] Art Bell:  
-Yeah,
+Yeah.
 
 [01:45:53] Nick Pope:  
-So we're back to optimism. Let's hope they're better than we are. morally.
+So we're back to optimism. Let's hope they're better than we are. Morally.
 
 [01:45:59] Art Bell:  
 Well, yes. Let's hope. At any rate, eventually you left this official project, and the obvious question is why.
@@ -1651,7 +1648,7 @@ Ha ha!
 Good.
 
 [01:46:40] Nick Pope:  
-There was nothing untoward or sinister. It was just it's just the regular cycle of postings that you get in in government all the time.
+There was nothing untoward or sinister. It was just it's just the regular cycle of postings that you get in government all the time.
 
 [01:46:49] Art Bell:  
 A lot of people in the audience would certainly like to know that during your tour of duty doing this, was there ever an instance where somebody in greater authority than yourself said, "Don't report that." Don't.
@@ -1666,10 +1663,10 @@ There never was.
 No.
 
 [01:47:08] Art Bell:  
-Nor even even subtle pressure, like, do you like your job?
+Nor even subtle pressure, like, do you like your job?
 
 [01:47:13] Nick Pope:  
-Well, there were some comments along the lines of, "I think you've probably spent as much time on that investigation as as oh really productive." But I don't read that before before you before you react. I I don't read that as anything other than effectively good line management. Just saying, look, there comes a point in any UFO investigation where if you're not going to crack it, you're not going to crack it. There are other things. It wasn't at all sinister.
+Well, there were some comments along the lines of, "I think you've probably spent as much time on that investigation as oh really productive." But I don't read that - before you react. I don't read that as anything other than effectively good line management. Just saying, look, there comes a point in any UFO investigation where if you're not going to crack it, you're not going to crack it. There are other things. It wasn't at all sinister.
 
 [01:47:47] Art Bell:  
 Okay. Of course, there'd be no way of knowing whether that person who had just made that comment to you, which is sort of a suggestion, might have known that you were about to stumble into something gigantic.
@@ -1681,16 +1678,16 @@ Yes, I mean I, I can't prove that, but I suspect that had that been the case, I 
 And I was, you know, I was never, I was never really obstructed in any way. It's just
 
 [01:48:24] Art Bell:  
-That you were
+That you were aware.
 
 [01:48:25] Nick Pope:  
-Aware. I had, I had other things to be doing, and resources were limited.
+I had other things to be doing, and resources were limited.
 
 [01:48:31] Art Bell:  
 Well, you said you got a promotion when you left. Yes. Did you issue an official conclusion?
 
 [01:48:39] Nick Pope:  
-No. Effectively, the conclusions were almost done on a case by case basis. In other words, they were either explained as whatever it was that we tracked down, that in all probability had been seen, or they were unexplained. Now, of course, I took my my job as being to try and have as few unexplained as possible. If I was doing a good investigation, I figured I should be able to get a solution to most of these UFO sightings. But of course, I I began to realise, and my conclusion, although it wasn't an official one at the end of the project, was that there are always going to be ones that that we can't explain, and there is some intriguing evidence that some of these UFOs really are craft. They're displaying speeds and manoeuvres way ahead of anything that we've got,
+No. Effectively, the conclusions were almost done on a case-by-case basis. In other words, they were either explained as whatever it was that we tracked down, that in all probability had been seen, or they were unexplained. Now, of course, I took my job as being to try and have as few unexplained as possible. If I was doing a good investigation, I figured I should be able to get a solution to most of these UFO sightings. But of course, I began to realise, and my conclusion, although it wasn't an official one at the end of the project, was that there are always going to be ones that we can't explain, and there is some intriguing evidence that some of these UFOs really are craft. They're displaying speeds and manoeuvres way ahead of anything that we've got,
 
 [01:49:35] Art Bell:  
 Nick. That's wonderful. If you had actually given that to them as an official sort of wrap-up explanation, do you think you would have been promoted?
@@ -1702,19 +1699,25 @@ I don't know.
 Ah.
 
 [01:49:50] Nick Pope:  
-Because that wouldn't quite have been the party line. Although, to be fair, the party line, which you can read on the Ministry of Defence website, is is that the department is open-minded about the possibilities.
+Because that wouldn't quite have been the party line. Although, to be fair, the party line, which you can read on the Ministry of Defence website, is that the department is open-minded about the possibilities.
 
 [01:50:02] Art Bell:  
 Well, that is that's not bad.
 
 [01:50:04] Nick Pope:  
-It's an encouraging statement. It is. The the official statement also says we are aware of no evidence that would support an extraterrestrial conclusion. The way I characterize it personally now is there is some evidence, but there isn't proof. And I think that's a subtle distinction which is often not made.
+It's an encouraging statement.
+
+[01:50:05] Art Bell:  
+It is.
+
+[01:50:06] Nick Pope:  
+The official statement also says we are aware of no evidence that would support an extraterrestrial conclusion. The way I characterize it personally now is there is some evidence, but there isn't proof. And I think that's a subtle distinction which is often not made.
 
 [01:50:25] Art Bell:  
-Yes, quite right. So I
+Yes, quite right. So -
 
 [01:50:27] Nick Pope:  
-Think we've been talking about some of the things that that I would constitute as evidence: sightings by trained observers, radiation readings.
+I think we've been talking about some of the things that I would constitute as evidence: sightings by trained observers, radiation readings.
 
 [01:50:36] Art Bell:  
 Well, yes. See, it's so compelling that I wonder why it didn't force some kind of, you know, conclusion statement on your part. That oh God, I don't know, hinted at something so gigantic, Nick. How could you avoid making such a statement?
@@ -1726,7 +1729,7 @@ Yeah. Well, we didn't really do end of tour reports.
 Just like you didn't have a name.
 
 [01:51:02] Nick Pope:  
-Yeah, exactly. It's maybe we should have done, but we we never did. It was not the the process. You just simply I took over from someone who'd been doing that job, and I handed over to someone who carried on doing that job.
+Yeah, exactly. It's maybe we should have done, but we never did. It was not the process. You just simply I took over from someone who'd been doing that job, and I handed over to someone who carried on doing that job.
 
 [01:51:17] Art Bell:  
 Oh, is there any body of stories to be had about your predecessor or he who followed you?
@@ -1738,10 +1741,10 @@ Not really. Very few of them have spoken out in public. One of my predecessors, 
 Well, you certainly have spoken out. Were you concerned when you began speaking publicly, as you are tonight, about all of this, that maybe there'd be repercussions?
 
 [01:51:55] Nick Pope:  
-Well, I did wonder whether it would affect my career, but I think looking back over the years, and again, I've written about this quite widely. But looking back, even right at the heart of the British establishment, there's been almost a skeptic versus believer debate raging for for many years about the UFO phenomenon, and many many senior figures in Britain, great figures like Lord Mountbatten, Earl Mountbatten, Mountbatten, Lord Dowding, great establishment heroes, have spoken out as to their belief in an extraterrestrial reality.
+Well, I did wonder whether it would affect my career, but I think looking back over the years, and again, I've written about this quite widely. But looking back, even right at the heart of the British establishment, there's been almost a skeptic versus believer debate raging for many years about the UFO phenomenon, and many many senior figures in Britain, great figures like Lord Mountbatten, Earl Mountbatten, Mountbatten, Lord Dowding, great establishment heroes, have spoken out as to their belief in an extraterrestrial reality.
 
 [01:52:40] Art Bell:  
-It's just the nature of the connection with Great Britain. Now, beyond that, obviously, don't call and say, "Nick, my uncle Fred saw a light back in back in Ohio somewhere. Can you tell me what it was?" Because obviously, he's not going to be able to. Here we have the man who ran the equivalent of Project Blue Book in Britain. So, if you have something to ask about his career, or about what he's encountered, or you know something that would make sense to ask Nick, then please bring it on. We just gave the the numbers, the portals, to get in and be part of all this. It should be a very interesting hour. It all depends on the nature of your questions coming up. Once again, Nick Pope. And just before we go to the phones, Nick, I I want to ask something. most of our world is water, not land, right?
+It's just the nature of the connection with Great Britain. Now, beyond that, obviously, don't call and say, "Nick, my uncle Fred saw a light back in Ohio somewhere. Can you tell me what it was?" Because obviously, he's not going to be able to. Here we have the man who ran the equivalent of Project Blue Book in Britain. So, if you have something to ask about his career, or about what he's encountered, or you know something that would make sense to ask Nick, then please bring it on. We just gave the numbers, the portals, to get in and be part of all this. It should be a very interesting hour. It all depends on the nature of your questions coming up. Once again, Nick Pope. And just before we go to the phones, Nick, I want to ask something. Most of our world is water, not land, right?
 
 [01:53:50] Nick Pope:  
 Sure.
@@ -1753,7 +1756,7 @@ Yeah. There there have been all these reports, Nick, that we've sort of heard ru
 Well, certainly we've had all sorts of uncorrelated targets on the radar, and I was saying earlier about the mindset. Sometimes is that whether you're looking at a conventional air traffic control radar, whether you're looking at a military radar, or even if you're using, say, the ballistic missile early warning center space tracking radar, all sorts of strange things, as you say, do turn up. But if the mindset is that anything that moves incredibly fast must be a fireball, then then it's the mindset that that you really need to challenge. Yes, we do get these things, but until the training manuals say, "Don't assume," please don't assume that just because it goes that fast, it's a meteor or a fireball. Until that change is made, we won't get any answers.
 
 [01:55:19] Art Bell:  
-All right, let's go to the phones. First time caller line, you're on the air with Nick Pope.
+All right, let's go to the phones. First-time caller line, you're on the air with Nick Pope.
 
 [01:55:23] Caller 9 (Carmen):  
 Hi. Good evening, gentlemen. This is Carmen near Cleveland in the great state of Ohio.
@@ -1762,13 +1765,13 @@ Hi. Good evening, gentlemen. This is Carmen near Cleveland in the great state of
 Yes, sir.
 
 [01:55:27] Caller 9 (Carmen):  
-Mr. Pope, pardon me for being particularly inquisitive. It's rare stage to ask a person of such stature and establishment with the questions in the search for truth and clarity. But I make a couple of assumptions here. I assume there there are aspects of your distinguished career that, or your previous career that, you're not privy to freely discuss with the public.
+Mr. Pope, pardon me for being particularly inquisitive. It's rare stage to ask a person of such stature and establishment with the questions in the search for truth and clarity. But I make a couple of assumptions here. I assume there are aspects of your distinguished career that, or your previous career that, you're not privy to freely discuss with the public.
 
 [01:55:51] Art Bell:  
-I sort of asked him that. He said, " Well, Nick,
+I sort of asked him that. He said - well, Nick?
 
 [01:55:54] Nick Pope:  
-Yeah, that's entirely correct. Yes, there are various things that I can't go into. There's nothing that's going to there's nothing that's going to turn anything that I've said on its head.
+Yeah, that's entirely correct. Yes, there are various things that I can't go into. There's nothing that's going to turn anything that I've said on its head.
 
 [01:56:07] Caller 9 (Carmen):  
 Correct. There's no implication through that. I assume you were never briefed at any time during your tenure about the existence or even the possibility of extraterrestrial intelligence outside of our Earth, through physical or tangible or communicative evidence.
@@ -1786,7 +1789,7 @@ Oh yes. Dating back, there are many, many people have held the job.
 Yes.
 
 [01:57:09] Nick Pope:  
-Dating right back to to the fifties.
+Dating right back to the fifties.
 
 [01:57:11] Art Bell:  
 Is there somebody holding that job now?
@@ -1795,13 +1798,13 @@ Is there somebody holding that job now?
 There is, but the slightly, depending on your view, disheartening thing is that we have been a victim of our own openness, if I can say it that way. You can say it. Our Freedom of Information Act,
 
 [01:57:30] Art Bell:  
-Yes,
+Yes.
 
 [01:57:31] Nick Pope:  
 Which only came fully into force just over a year ago. Now, it won't surprise you to learn that, in terms of the requests made under the Freedom of Information Act to the Ministry of Defence. Requests for information about UFOs are right up there in about the top three, alongside things like the Iraq War and various other situations.
 
 [01:57:59] Art Bell:  
-How about answers? I mean, what what kind of answers are people getting?
+How about answers? I mean, what kind of answers are people getting?
 
 [01:58:03] Nick Pope:  
 People are getting documents. There has been a steady programme of official disclosure, both at our national archives and indeed online at the Ministry of Defence's website, and an increasing number of UFO documents are now steadily being published.
@@ -1816,10 +1819,10 @@ The same rules apply. Yes, information can be redacted, but so far the documents
 Oh, we get a lot more than that redacted.
 
 [01:59:04] Nick Pope:  
-Oh yes, I've seen I've seen the sorts of documents that again researchers like Stan Friedman show around from the NSA, but generally speaking, there's a limited, very, very limited redaction in the British documents. But going back to the original question, what this has meant is that the section that is involved in the UFO phenomenon is now having to devote virtually all of its time to dealing with these FOI requests. And I do not believe that they are really even in the business of research and investigation of the phenomenon anymore.
+Oh yes, I've seen the sorts of documents that again researchers like Stan Friedman show around from the NSA, but generally speaking, there's a limited, very, very limited redaction in the British documents. But going back to the original question, what this has meant is that the section that is involved in the UFO phenomenon is now having to devote virtually all of its time to dealing with these FOI requests. And I do not believe that they are really even in the business of research and investigation of the phenomenon anymore.
 
 [01:59:47] Art Bell:  
-Well, maybe the the staff needed to answer these requests will grow larger than the staff looking into the problem.
+Well, maybe the staff needed to answer these requests will grow larger than the staff looking into the problem.
 
 [01:59:54] Nick Pope:  
 I think that's that may well be the case. Yes.
@@ -1843,7 +1846,7 @@ Because.
 Because after what I've seen, it would turn our civilization upside down.
 
 [02:00:30] Art Bell:  
-Well, why don't you enlarge on that a little bit, then? What What What do you mean it would turn civilization upside down? What have you seen?
+Well, why don't you enlarge on that a little bit, then? What do you mean it would turn civilization upside down? What have you seen?
 
 [02:00:38] Caller 10 (Bob):  
 Number one, I've worked with people, investigative community, and I've investigated the Information UFO phenomena for about twenty five years, like I said.
@@ -1867,7 +1870,7 @@ Just do the best you can with words and try and answer that question, sir. What 
 The first of all, if the government were to tell people,
 
 [02:01:29] Art Bell:  
-Yeah,
+Yeah.
 
 [02:01:30] Caller 10 (Bob):  
 That there is a another existence, be it a biological robot or extraterrestrial, that were conducting surveillance, monitoring us, doing medical research on us, cataloguing us, manipulating our events of history, and doing things like securing military bases so they can't do their, they can't perform certain technologies that they're developing, interfering with cities and technologies and so on. But the main the main reason actually I I called was basically that in the early fifties our scientists were. investigating UFO phenomenon and we did actually have one crash that we intentionally used. We figured out our scientists, our physicists figured out how they were operating, and we used an oscillated microwave frequency to deorbit one of these things.
@@ -1915,19 +1918,19 @@ Yeah.
 The one I saw was up in Franconia Notch, up in New Hampshire, back in 1994 in October. was up there looking at the Milky Way. You can actually read a book up in Franconia Notch by the Milky Way. That's how bright it is. The stars are at night, and it was a totally you know cold, clear night. And this craft, it blotted out the stars. There were no running lights.
 
 [02:04:52] Caller 11:  
-It was easily 300 feet on the side, equilateral triangle, and it appeared to have some type of hemispheric dome on its belly. But the curious thing about this, and I really appreciate talking to somebody who's actually an official with some government About this, and and has and you mentioned that you saw one,
+It was easily 300 feet on the side, equilateral triangle, and it appeared to have some type of hemispheric dome on its belly. But the curious thing about this, and I really appreciate talking to somebody who's actually an official with some government about this, and has - and you mentioned that you saw one,
 
 [02:05:18] Art Bell:  
-And and your question, sir, is
+And your question, sir, is?
 
 [02:05:20] Caller 11:  
-My question is, did he notice any type of engines firing on this thing? I noticed nine, like engines on the side of it, probably a hundred feet across on the three hundred foot side, and when these bright blue engines or whatever they are flashed, it took off like a bat out of hell. It was unbelievable.
+My question is, did he notice any type of engines firing on this thing? I noticed nine, like engines on the side of it, probably 100 feet across on the 300-foot side, and when these bright blue engines or whatever they are flashed, it took off like a bat out of hell. It was unbelievable.
 
 [02:05:44] Art Bell:  
 Okay, well that's a new one. I haven't heard that described before.
 
 [02:05:46] Nick Pope:  
-Okay, well I should just clarify the situation. I haven't seen this this thing myself. I think I was describing an RAF officer at a base called RAF Shawbury, and he was relaying this to me. And then, of course, Art, you were saying about your own.
+Okay, well I should just clarify the situation. I haven't seen this thing myself. I think I was describing an RAF officer at a base called RAF Shawbury, and he was relaying this to me. And then, of course, Art, you were saying about your own.
 
 [02:06:05] Art Bell:  
 Yeah, I take it you've never personally.
@@ -1939,7 +1942,7 @@ I've never seen a UFO myself, sadly. Although I, I do live in hope. I think it's
 I wonder. I wonder. I wonder, Nick, if you had seen one and you had become public about it, whether you would still have the job.
 
 [02:06:35] Nick Pope:  
-Yes, I don't know, but of course I'm not doing that job now. So, you know, it would be interesting to to see.
+Yes, I don't know, but of course I'm not doing that job now. So, you know, it would be interesting to see.
 
 [02:06:43] Art Bell:  
 Do you think you could have if you had seen something, for example, as that caller has seen, and I have seen at that, you know, that close, so that you were really seeing it.
@@ -1948,16 +1951,16 @@ Do you think you could have if you had seen something, for example, as that call
 Yes.
 
 [02:06:55] Art Bell:  
-Could you could you do the job? Then, from that point forward, could you really do the job?
+Could you do the job? Then, from that point forward, could you really do the job?
 
 [02:07:01] Nick Pope:  
 I probably could not have done the job because I think I could only really do that job effectively if I was coming to each and every case really with an open mind and a blank sheet of paper. If I had believed in any of this or had seen something, I don't think I could have been even-handed in my investigations.
 
 [02:07:25] Art Bell:  
-Very
+Very interesting.
 
 [02:07:25] Nick Pope:  
-Interesting. And with great reluctance, because of course it was a fantastic job. I think if I'd have seen something, I would have had to have placed an official report on the record.
+And with great reluctance, because of course it was a fantastic job. I think if I'd have seen something, I would have had to have placed an official report on the record.
 
 [02:07:35] Art Bell:  
 Oh, absolutely.
@@ -1972,18 +1975,18 @@ Well, it
 Was. I think that would have been compromised.
 
 [02:07:46] Art Bell:  
-It was not very many years, Nick. You know, after I started doing this kind of program, that I had my sighting, and I struggled terribly with whether or not to make it public. And then when I finally did, I dragged my poor wife in front of the microphone as well and made her confirm everything that I was saying. But I, prior to that, I struggled with it terribly because I discussed this kind of subject matter, and I I wasn't sure what it would do to me.
+It was not very many years, Nick. You know, after I started doing this kind of program, that I had my sighting, and I struggled terribly with whether or not to make it public. And then when I finally did, I dragged my poor wife in front of the microphone as well and made her confirm everything that I was saying. But I, prior to that, I struggled with it terribly because I discussed this kind of subject matter, and I wasn't sure what it would do to me.
 
 [02:08:17] Nick Pope:  
-Sure,
+Sure.
 
 [02:08:17] Art Bell:  
 And it has affected me. There's no way not to be affected once you've actually seen it close up. Your life is never quite the same, ever.
 
 [02:08:25] Nick Pope:  
-That's certainly what I understand from from my dealings with witnesses. But I'm conscious I haven't answered your caller's original question, which is about the the lights and the potential engines, power source, or whatever.
+That's certainly what I understand from my dealings with witnesses. But I'm conscious I haven't answered your caller's original question, which is about the lights and the potential engines, power source, or whatever.
 
-[02:08:39] Unknown Speaker 11:  
+[02:08:39] Unknown Speaker 10:  
 Right.
 
 [02:08:39] Nick Pope:  
@@ -1993,16 +1996,16 @@ Just to describe what was seen in this particular UFO sighting in 1993, and this
 Wow.
 
 [02:09:19] Nick Pope:  
-And this this craft was again just to go back to the point the caller made. I I sort of talk about a flat triangle, almost like a at risk of trivializing it, a slice of pizza or something, but that kind of shape. But
+And this craft was again just to go back to the point the caller made. I sort of talk about a flat triangle, almost like a at risk of trivializing it, a slice of pizza or something, but that kind of shape. But
 
 [02:09:37] Art Bell:  
-That definitely trivializes it a bit because it was just monstrous and silent and amazing and I'm
+That definitely trivializes it a bit because it was just monstrous and silent and amazing.
 
 [02:09:45] Nick Pope:  
-Just trying to really characterize a flat, something flat
+I'm just trying to really characterize a flat, something flat and triangular.
 
 [02:09:48] Art Bell:  
-And triangular. I've got it.
+I've got it.
 
 [02:09:50] Nick Pope:  
 Some of the other descriptions did suggest a little bit more height and depth. So there were some indications that we were dealing, in some of these cases at least, not with something flat and triangular, but something more diamond shaped.
@@ -2017,31 +2020,31 @@ Hello. This is Roger from Washington State.
 Yes, sir.
 
 [02:10:16] Caller 12 (Roger):  
-And two years ago, I think it was about two years ago, and I can't remember whether it was a magazine article. It seems to me that it was actually a newspaper article. I read that Israel was developing a craft with a light alloy exostructure, which would be filled with a helium or a lighter-than-air gas, and and it would be parked in a in a geosynchronous orbit, suborbit above their country. And I was wondering if Nick had maybe heard anything about anything like that.
+And two years ago, I think it was about two years ago, and I can't remember whether it was a magazine article. It seems to me that it was actually a newspaper article. I read that Israel was developing a craft with a light alloy exostructure, which would be filled with a helium or a lighter-than-air gas, and it would be parked in a geosynchronous orbit, suborbit above their country. And I was wondering if Nick had maybe heard anything about anything like that.
 
 [02:10:50] Nick Pope:  
 I'm afraid the very short answer to that is I haven't.
 
 [02:10:54] Caller 12 (Roger):  
-I know that I I I know that I saw this article. And and and yet, have you ever heard anything like that, Art?
+I know that I know that I saw this article. And yet, have you ever heard anything like that, Art?
 
 [02:11:01] Art Bell:  
 No. And it was going to be parked where?
 
 [02:11:03] Caller 12 (Roger):  
-It would be. It would be the the the structure would be filled with this gas, and and so that it would be lighter than, basically, not lighter than air, but it would be easy to to elevate. up to a sub orbit.
+It would be. It would be the structure would be filled with this gas, and so that it would be lighter than, basically, not lighter than air, but it would be easy to elevate up to a sub orbit.
 
 [02:11:28] Art Bell:  
-You know, tomorrow night's going to be really interesting. James McCanney is going to be here. He's a physicist and he's had decades in promoting, among other things, and we're going to talk many things. His view of what comets are-not the dirty snowballs that NASA has been always saying they, you know, they thought they were, knew they were really-and now Project Stardust is done. We have obtained material from a comet tail. We have it back. We've analyzed it, and so it's going to be a hell of a night to have McCanney on the air, and that'll be tomorrow night. Tonight, Nick Pope in in Great Britain, and Nick, welcome back.
+You know, tomorrow night's going to be really interesting. James McCanney is going to be here. He's a physicist and he's had decades in promoting, among other things, and we're going to talk many things. His view of what comets are-not the dirty snowballs that NASA has been always saying they, you know, they thought they were, knew they were really - and now Project Stardust is done. We have obtained material from a comet tail. We have it back. We've analyzed it, and so it's going to be a hell of a night to have McCanney on the air, and that'll be tomorrow night. Tonight, Nick Pope in Great Britain, and Nick, welcome back.
 
-[02:12:10] Caller 12 (Roger):  
-Hello,
+[02:12:10] Nick Pope:  
+Hello.
 
 [02:12:10] Art Bell:  
 Yeah. The caller, you're also back. I cut you off, so anything else?
 
 [02:12:15] Caller 12 (Roger):  
-Well, no, huh? I I I thought I've always thought that that would be a logical type of craft to develop, you know, something with with a lighter than than air gas in it, and I don't, I you know, I can't remember if it was an article, but I've always watched for some follow up on that article, and I've never seen anything.
+Well, no, huh? I thought I've always thought that that would be a logical type of craft to develop, you know, something with a lighter-than-air gas in it, and I don't, I you know, I can't remember if it was an article, but I've always watched for some follow up on that article, and I've never seen anything.
 
 [02:12:39] Art Bell:  
 I must admit, I haven't either, and so Nick, you know, he's right in a way. I don't know that it would go to the kind of altitudes he was talking about geosynchronous, but certainly some kind of. I mean, we didn't really abandon the whole project after the Hindenburg, right?
@@ -2056,25 +2059,25 @@ There you have it, international line. Good morning, you're on the air with Nick
 Good morning, right, gentlemen?
 
 [02:13:17] Art Bell:  
-Yes,
+Yes.
 
 [02:13:17] Caller 13:  
 It's a pleasure to be on your show, Art. I've been a long time listener, first time caller from Winnipeg, Canada.
 
 [02:13:23] Art Bell:  
-Yes, sir,
+Yes, sir.
 
 [02:13:23] Caller 13:  
-Listening on the superstation CJOB, and we're glad to have it. Just a question for your guest. basically, I'm a, I'm like Art has mentioned. I've spotted a couple UFOs up here in Canada. I spent a good deal of time up north, and I saw a documentary number of months ago, for the second or third time, on orbs that you have tremendous amount of crop circles over in in the UK, and there was a number of amateur, I would imagine them to be amateur, photographers up on a hillside. They had a beautiful view of the valley and this this huge cornfield. I guess it was perhaps.
+Listening on the superstation CJOB, and we're glad to have it. Just a question for your guest. Basically, I'm a, I'm like Art has mentioned. I've spotted a couple UFOs up here in Canada. I spent a good deal of time up north, and I saw a documentary number of months ago, for the second or third time, on orbs that you have tremendous amount of crop circles over in the UK, and there was a number of amateur, I would imagine them to be amateur, photographers up on a hillside. They had a beautiful view of the valley and this huge cornfield. I guess it was perhaps.
 
 [02:14:04] Art Bell:  
-I'll bet Nick has seen the video, haven't you, Nick? I bet
+I'll bet Nick has seen the video, haven't you, Nick?
 
 [02:14:07] Caller 13:  
-He has.
+I bet he has.
 
 [02:14:08] Nick Pope:  
-Now, is is this? There are two videos that people often mention. One is where you actually see a formation appear, and I think most of the reports that I've heard suggest that that is a fake. But the one-do you mean the one with the little ball of light moving quite fast and very low through the fields, and then coming close to a tractor? Is that the one?
+Now, is this? There are two videos that people often mention. One is where you actually see a formation appear, and I think most of the reports that I've heard suggest that that is a fake. But the one - do you mean the one with the little ball of light moving quite fast and very low through the fields, and then coming close to a tractor? Is that the one?
 
 [02:14:35] Caller 13:  
 Absolutely, that is the one I had in mind.
@@ -2089,7 +2092,7 @@ Yes, now that is an intriguing piece of film footage, not least because I believ
 Oh, that's interesting.
 
 [02:14:54] Nick Pope:  
-That's-I'm virtually certain that's something that Colin and Colin Andrews has has published. Yes, that is an extremely intriguing piece of film footage. I've seen it. Of course, it was never sent to me at the Ministry of Defence. I can't recall quite when it was taken, so it's not a piece of footage that I was able to get any experts to look at, analyze, and.
+That's - I'm virtually certain that's something that Colin and Colin Andrews has published. Yes, that is an extremely intriguing piece of film footage. I've seen it. Of course, it was never sent to me at the Ministry of Defence. I can't recall quite when it was taken, so it's not a piece of footage that I was able to get any experts to look at, analyze, and.
 
 [02:15:23] Art Bell:  
 Maybe I should ask you: Did your agency, your no named agency, investigate crop circles, mutilations, that kind of thing?
@@ -2113,31 +2116,31 @@ But I think that there is a genuine phenomenon in terms of the very simple circl
 Maybe you could explain to us how these intricate, amazing formations get done over acres and acres and acres of land without people getting caught and that sort of thing. I, I just, we all wonder about that.
 
 [02:17:58] Nick Pope:  
-I think the first point is to stress that although people have this image of Doug and Dave as being of a kind of archetypal crop circle hoaxers, I think that firstly the answer is there are much larger teams of people out, so there's just more or less less work for for the individuals to do, and everyone has their little piece to do. The other answer to your question, and I'm going to have to choose my words extremely carefully here for legal reasons and not mention any names, is that of course some farmers might find it quite lucrative to have a pattern on their crop.
+I think the first point is to stress that although people have this image of Doug and Dave as being of a kind of archetypal crop circle hoaxers, I think that firstly the answer is there are much larger teams of people out, so there's just more or less work for the individuals to do, and everyone has their little piece to do. The other answer to your question, and I'm going to have to choose my words extremely carefully here for legal reasons and not mention any names, is that of course some farmers might find it quite lucrative to have a pattern on their crop.
 
 [02:18:39] Art Bell:  
 No,
 
 [02:18:40] Nick Pope:  
-Because the value of the lost and trampled corn pales into insignificance when you add up the fact that once word gets around, as long as you put a couple of people at the gate and take a pound a time for someone to come in and lurk over the course of a long summer's weekend, certain farmers could stand to make several thousand pounds because the the interest, of course, is that big. So, again, choosing my words carefully, the issue about not being discovered and things like that. Well, they might have some inside help or even inside sponsorship to to produce these patterns.
+Because the value of the lost and trampled corn pales into insignificance when you add up the fact that once word gets around, as long as you put a couple of people at the gate and take a pound a time for someone to come in and lurk over the course of a long summer's weekend, certain farmers could stand to make several thousand pounds because the interest, of course, is that big. So, again, choosing my words carefully, the issue about not being discovered and things like that. Well, they might have some inside help or even inside sponsorship to produce these patterns.
 
 [02:19:27] Art Bell:  
 Well, I mean, you've certainly seen them. Some of them are gigantic, complex beyond all reason for a bunch of kids with boards or whatever.
 
 [02:19:37] Nick Pope:  
-Well, I think it's more sophisticated than
+Well, I think it's more sophisticated than that.
 
 [02:19:39] Art Bell:  
-That. Oh, it
+Oh, it must be.
 
 [02:19:39] Nick Pope:  
-Must be. I suspect people are doing computer programs. I suspect there are artists and designers engaged on this.
+I suspect people are doing computer programs. I suspect there are artists and designers engaged on this.
 
 [02:19:48] Art Bell:  
 Let's say that I buy all of that. Shouldn't we by now caught some people or had some people come up and admit they were part of a very complex scheme and then laid out for us how they've done it? Because looking at some of them, it just doesn't seem humanly possible, particularly for them to have formed in such relatively short periods of time. There is a legitimate, perhaps criminal mystery here.
 
 [02:20:12] Nick Pope:  
-Yes. Two answers to your question. firstly, at least one person has been caught making crop circles and was actually charged and convicted of criminal damage. Well,
+Yes. Two answers to your question. Firstly, at least one person has been caught making crop circles and was actually charged and convicted of criminal damage. Well,
 
 [02:20:25] Art Bell:  
 Good.
@@ -2149,13 +2152,13 @@ The the second answer is is as to why the people engaged in really complex patte
 Well, they're doing a damn good job of it. For the most part,
 
 [02:20:48] Nick Pope:  
-I think of these formations as being art, and in a sense, I think to understand it, one has to look at the mindset of the conceptual artist artist, where for a conceptual artist, the effect of the artwork on the population is as much part of what they're creating as the pattern itself, and part of the conceptual art is, I think, getting these things in the papers, getting them discussed at
+I think of these formations as being art, and in a sense, I think to understand it, one has to look at the mindset of the conceptual artist, where for a conceptual artist, the effect of the artwork on the population is as much part of what they're creating as the pattern itself, and part of the conceptual art is, I think, getting these things in the papers, getting them discussed at
 
 [02:21:15] Art Bell:  
 Sure
 
 [02:21:16] Nick Pope:  
-News at news conferences, UFO conferences, and wherever. Now, I know there's a very deep held belief in the minds of many people that there's more to it than that, and I know I know I'll have just upset a big bunch of people, and I apologise for that.
+News at news conferences, UFO conferences, and wherever. Now, I know there's a very deep held belief in the minds of many people that there's more to it than that, and I know I'll have just upset a big bunch of people, and I apologise for that.
 
 [02:21:34] Art Bell:  
 No, that's all right.
@@ -2164,13 +2167,13 @@ No, that's all right.
 I can't I can't not tell you what I think, and that's what I think.
 
 [02:21:40] Art Bell:  
-Okay, well, I just you know I'm willing to follow that path with you, but it just seems the the size and the quickness with with which some of these are laid down, and then of course you mentioned the lights, right? That were captured on video. I mean, there is something. I'm sure that a lot of it is I don't know physics students maybe out having a blast at night, a lot of them, or something, but not all of them. And
+Okay, well, I just you know I'm willing to follow that path with you, but it just seems the size and the quickness with which some of these are laid down, and then of course you mentioned the lights, right? That were captured on video. I mean, there is something. I'm sure that a lot of it is I don't know physics students maybe out having a blast at night, a lot of them, or something, but not all of them. And
 
 [02:22:06] Nick Pope:  
-Well, I I guess the the last point that I would make on that is is that of course I might be wrong, and I keep an open mind.
+Well, I guess the last point that I would make on that is that of course I might be wrong, and I keep an open mind.
 
 [02:22:18] Art Bell:  
-Well, again, they're doing a good job. First time caller line, you're on the air with Nick Pope. Good morning.
+Well, again, they're doing a good job. First-time caller line, you're on the air with Nick Pope. Good morning.
 
 [02:22:23] Caller 14:  
 Good morning, gentlemen. I'm interested to know what information you can share with with us. of Mister Bell's audience about UFOs in regard to either war games or other sites of battle, in you know, say in the Falkland Islands or in the Middle East or wherever, and I'll be glad to take your comments off the off the air.
@@ -2203,7 +2206,7 @@ Yes, sir.
 I think we all made some interesting inferences about that exchange that your government had with the U.S.
 
 [02:24:39] Art Bell:  
-Yes,
+Yes.
 
 [02:24:39] Caller 15:  
 Concerning. I was wondering if you had any other examples of that. I think the last caller might have diluted this question a bit, but you know the proximity you have with other European nations. I was wondering if you had any other examples, such as that.
@@ -2212,10 +2215,10 @@ Concerning. I was wondering if you had any other examples of that. I think the l
 No, there are very few. That very few examples. I my brief when I was doing the job was really just to look at sightings in the United Kingdom. Inevitably, I did try to make some contacts a little bit wider, and for example, where we got questions as we did still about the Belgian sightings.
 
 [02:25:16] Art Bell:  
-When you say brief, Nick, you mean your orders, your directive? Is that
+When you say brief, Nick, you mean your orders, your directive? Is that what you mean?
 
 [02:25:21] Nick Pope:  
-Yes? Effectively, the terms of reference of the project, which which is just to look at UFO sightings reported to me in the UK. to see if there was evidence of a threat. My brief did not say go and start investigating UFO reports that you might have read occurred in China or anything like that.
+Yes. Effectively, the terms of reference of the project, which is just to look at UFO sightings reported to me in the UK to see if there was evidence of a threat. My brief did not say go and start investigating UFO reports that you might have read occurred in China or anything like that.
 
 [02:25:44] Art Bell:  
 At any time, to your knowledge, with the man who had the job previous to you and/or the ones subsequent, has there been an assessment of threat?
@@ -2233,7 +2236,7 @@ Or rather, a former chairman, someone like Colin Powell, suddenly coming out and
 You're right. That's big.
 
 [02:26:43] Nick Pope:  
-When people of that calibre speak out, I think I think people should listen.
+When people of that calibre speak out, I think people should listen.
 
 [02:26:48] Art Bell:  
 I agree. East of the Rockies, you're on the air with Nick Pope. Good morning.
@@ -2245,7 +2248,7 @@ Yes, am I on the air?
 You are.
 
 [02:26:55] Caller 16:  
-Yes. Going back a couple of calls, I wanted a comment on the crop circles. I think you perceive a substance to them, Art, because say the Tibetans-they make very intricate. They call them mandala symbols, and a mandala symbolism is a reflection, a psychic reflection of a person's mind. And these Tibetans-they meditate on these.
+Yes. Going back a couple of calls, I wanted a comment on the crop circles. I think you perceive a substance to them, Art, because say the Tibetans - they make very intricate. They call them mandala symbols, and a mandala symbolism is a reflection, a psychic reflection of a person's mind. And these Tibetans - they meditate on these.
 
 [02:27:29] Art Bell:  
 Okay, we're very short on time. So, your point is or question?
@@ -2257,10 +2260,10 @@ That was just a comment. That that's what you might be saying. My actual questio
 All right. I think portion of it. I think we've got it all right. So how much of it is I don't know? Can be attributed to some sort of psychological maladjustment on the part of the people claiming these stories.
 
 [02:28:13] Nick Pope:  
-I think a very small percentage, but it would be irresponsible to pretend that it wasn't there. And I think one could say the same of the abduction reports. That certainly there there may well be psychological explanations to some, but not all of those points. Picking up on your caller's first point, there's some very interesting potential research to be done. I guess between linkages in crop circle patterns, symbols seen by people on the side of UFOs, and some of the symbols reported by the abductees, and again, there's a whole symbology, as it were, a science of symbology, and some of the ancient patterns drawn.
+I think a very small percentage, but it would be irresponsible to pretend that it wasn't there. And I think one could say the same of the abduction reports. That certainly there may well be psychological explanations to some, but not all of those points. Picking up on your caller's first point, there's some very interesting potential research to be done. I guess between linkages in crop circle patterns, symbols seen by people on the side of UFOs, and some of the symbols reported by the abductees, and again, there's a whole symbology, as it were, a science of symbology, and some of the ancient patterns drawn.
 
 [02:28:53] Art Bell:  
-All right. Well, the the title of your book is a good way to wrap it up. The title of your book is " Open Skies, Closed Minds." Open skies, closed minds. I love the title, buddy. We're out of time.
+All right. Well, the title of your book is a good way to wrap it up. The title of your book is " Open Skies, Closed Minds." Open skies, closed minds. I love the title, buddy. We're out of time.
 
 [02:29:06] Nick Pope:  
 Okay. Well, it's been great to be on the show.
