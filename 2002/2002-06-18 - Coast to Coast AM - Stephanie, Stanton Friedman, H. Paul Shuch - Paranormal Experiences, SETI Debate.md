@@ -1003,16 +1003,16 @@ A northern
 Hemisphere object. That's true.
 
 [00:57:56] Stanton Friedman:  
-There's one other point about this. These two stars are roughly a billion years older than the sun. A
+There's one other point about this. These two stars are roughly a billion years older than the sun.
 
 [00:58:05] Art Bell:  
-Billion years.
+A billion years.
 
 [00:58:06] Stanton Friedman:  
 A billion years. And from a planet around one, looking over at the other, be 25 times brighter than Sirius is say to us. It would be awful bright, and you could directly observe planets around the other star from a planet around one looking over at the other. We have trouble right now directly observing anything useful about other stars. So you'd expect that there would be earlier interstellar travel.
 
 [00:58:31] H. Paul Shuch:  
-You're absolutely right, and in fact, eclipsing binaries make very, very attractive SETI candidates for several reasons. One of which, of course, is if there are planets around two nearby stars, pairs of members of a binary pair. If those planets are there, they know about the planets around their neighboring stars. There will be eventually travel between them, even before there is travel, and perhaps even after there will be communications between them. And whatever form that communication might take, if the alignment happens to be edge on toward us, we have an opportunity to observe that communication.
+You're absolutely right, and in fact, eclipsing binaries make very, very attractive SETI candidates for several reasons. One of which, of course, is if there are planets around two nearby stars, members of a binary pair. If those planets are there, they know about the planets around their neighboring stars. There will be eventually travel between them, even before there is travel, and perhaps even after there will be communications between them. And whatever form that communication might take, if the alignment happens to be edge on toward us, we have an opportunity to observe that communication.
 
 [00:59:08] Art Bell:  
 But but Dr. What about his point that in another fifty years, in all likelihood, you won't see any more electromagnetic emissions of the kinds we have right now. In other words, basically, we'll go silent because technologies will eclipse the need for terrestrial transmission.
@@ -1598,7 +1598,7 @@ Stan and I have some disagreements also. I think SETI, like all science, demands
 That's the key point in my article about *UFOs: Challenge to SETI Specialists*, is that all the SETI people, the SETI Institute people, if you will, present company accepted, however you want to put that, ignore the facts about flying saucers. They all mention flying saucers. UFO shows up in all all the books, but never with any reference to the huge amount of data. They're proclamations without a basis. And as a scientist, I am personally affronted when scientists make proclamations without having done their homework. It's easy to say there is no evidence or the evidence isn't convincing without dealing with that evidence. What meaning do those claims have? None, as far as I'm concerned. other words, if you look at the references given, I reference SETI stuff because I try to pay attention to it. I'm interested in the search for extraterrestrial intelligence. When they talk about UFOs, they don't reference any of the large-scale scientific studies. That's one of my pet peeves. If you're going to talk about make a pronouncement from on high because your professor so and so, doctor so and so, whatever, editor so and so, they're just as bad. Then you should study the evidence first. Personal opinions aren't the same as professional opinions, to my mind, anyway. That is why, and
 
 [01:47:05] H. Paul Shuch:  
-Precisely why, I defer to experts in the field of ufology, people like Stanton Friedman, who have done their research. Now, Stan has been one of the first to admit that there are in the U F O field charlatans, and of course there are there are in the SETI field as well. So we have to be very careful when we analyze data.
+That is why, and precisely why, I defer to experts in the field of ufology, people like Stanton Friedman, who have done their research. Now, Stan has been one of the first to admit that there are in the U F O field charlatans, and of course there are there are in the SETI field as well. So we have to be very careful when we analyze data.
 
 [01:47:24] Stanton Friedman:  
 Hey, what did you just say? You mean there are charlatans?
@@ -2033,7 +2033,7 @@ Well, I have no direct knowledge of the extraterrestrial craft that are alleged.
 Now, in fact, the Soviet, the former Soviet Union, had a very strong SETI program. I know they have extremely high level of interest in these matters. But I think what the story tells us more important is about our own terrestrial communications capability. I'm not giving away any government secrets to say that I was in the 1960s in the Air Force in communications, and I did some work with the White House Communications Agency. So I'm no stranger to hotlines, and I can tell you that it's a great relief to me that when we reach a high alert state, there is communication between the heads of government, and more than once it has prevented war. No matter what had stimulated the the arming of the missiles, the fact is our leaders on both sides had the good sense to talk to each other, and I think that is our hope for the future: is to maintain good communication worldwide.
 
 [02:18:26] Art Bell:  
-All right, gentlemen. Here's another one for you. Since it's so hard to go to the phones, everybody, if you would just fast blast me the questions, and we'll do it that way. You can do that on my website. All right, Doctor Steven Greer of the Disclosure Project, SETI.
+All right, gentlemen. Here's another one for you. Since it's so hard to go to the phones, everybody, if you would just fast blast me the questions, and we'll do it that way. You can do that on my website. All right, Doctor Steven Greer of the Disclosure Project, CSETI,
 
 [02:18:43] Stanton Friedman:  
 Yes.
@@ -2289,10 +2289,10 @@ Well, I wasn't given the choice. The fact is, if we have an all-powerful Supreme
 Oh,
 
 [02:39:07] H. Paul Shuch:  
-Very prolific. The fact is, some of my friends have more, some have fewer. Some of my friends have chosen to have no children at all. Well, how in the world
+Very prolific. The fact is, some of my friends have more, some have fewer. Some of my friends have chosen to have no children at all.
 
 [02:39:15] Art Bell:  
-Do you ever find the time to listen to anything?
+Well, how in the world do you ever find the time to listen to anything?
 
 [02:39:18] H. Paul Shuch:  
 Well, the fact is, he doesn't need
