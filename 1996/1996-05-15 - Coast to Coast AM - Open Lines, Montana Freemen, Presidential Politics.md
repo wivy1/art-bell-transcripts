@@ -840,10 +840,10 @@ Well, he's got some work to do, Shane.
 I know that, but I really believe that he made a wake-up call tonight. I've been waiting for him to open his dang mouth, and he opened his mouth. And I swear to you that we're going to see a lot of new things coming out of the Republican Party. I think this is a wake-up call.
 
 [01:06:30] Art Bell:  
-Well, it may be. I hope it is. Now, you know what he's done. I believe in resigning from the Senate is exactly the right thing. I mean, it's an all-or-nothing proposition. I
+Well, it may be. I hope it is. Now, you know what he's done. I believe in resigning from the Senate is exactly the right thing. I mean, it's an all-or-nothing proposition.
 
 [01:06:41] Caller 15 (Shane):  
-Agree with you.
+I agree with you.
 
 [01:06:42] Art Bell:  
 Anyway, because you Know he's older now, and he's probably ready to wrap up his Senate career.
@@ -2193,10 +2193,10 @@ Ah, yes.
 I just remembered that if you wrote it down, that I made I made a prediction in January, that that was after the Alien film came out, you know, and I didn't think I wasn't too impressed. Yeah. I said that somebody would have a box in their house that would and it would be full of Roswell evidence and it would be the real smoking gun.
 
 [02:11:38] Art Bell:  
-Well, did you make that prediction during our official prediction period or was that after? I
+Well, did you make that prediction during our official prediction period or was that after?
 
 [02:11:43] Caller 38:  
-Think I did. I can't remember.
+I think I did. I can't remember.
 
 [02:11:44] Art Bell:  
 Well, I've got it all sealed in the vault. Are
