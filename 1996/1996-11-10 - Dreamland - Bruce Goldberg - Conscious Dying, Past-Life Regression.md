@@ -14,7 +14,7 @@ Hi, Art. How are you doing this evening?
 I am very well indeed, thank you, Doctor. What in the world is conscious dying?
 
 [00:02:14] Bruce Goldberg:  
-You introduced me earlier at seven by saying, " Why would anybody want to consciously die?"
+You introduced me earlier at seven by saying, "Why would anybody want to consciously die?"
 
 [00:02:19] Art Bell:  
 That's right.
@@ -144,7 +144,7 @@ One of the characteristics and reasons for the paralysis is you're describing, a
 Yes.
 
 [00:11:35] Bruce Goldberg:  
-Now that can be interpreted in a very deep level trance as being paralysis. In reality, of course, they can move. They just don't choose to move, therefore they don't move. And of course, if you ask them afterwards, they would say, " Well, I felt I was paralyzed."
+Now that can be interpreted in a very deep level trance as being paralysis. In reality, of course, they can move. They just don't choose to move, therefore they don't move. And of course, if you ask them afterwards, they would say, "Well, I felt I was paralyzed."
 
 [00:11:48] Art Bell:  
 What about the rushing sound or the the big humming sound that people seem to hear?
@@ -285,7 +285,7 @@ Right. He described the exact same, which is a very very dynamic experience of b
 Exactly now robed figures, human beings or
 
 [00:22:14] Bruce Goldberg:  
-No? These were these were these would be the equivalent of of like his his guides, if you will, or spirit guides and angels, if you will. That wasn't the higher self. The cheesecloth, if you will, was blocking out the very persistent white light. Which when the cheesecloth finally he saw like an opening through it, almost like a break in the ozone layer. What he saw then, of course, was the blinding white light, which of course was his higher self. But these four entities were really his spirit guides, trying to guide him and trying to calm him down and trying to orient him. And they instructed him that he would be back. He would have to return to the body. And his only concern, this was on the show. He says, " I don't want to go to hell." That was his only concern. He thought that that was his fate was. And and they were trying to reassure him that that wasn't going to happen, of course. And and then he went right back into the body with a blinding flash of light. And
+No? These were these were these would be the equivalent of of like his his guides, if you will, or spirit guides and angels, if you will. That wasn't the higher self. The cheesecloth, if you will, was blocking out the very persistent white light. Which when the cheesecloth finally he saw like an opening through it, almost like a break in the ozone layer. What he saw then, of course, was the blinding white light, which of course was his higher self. But these four entities were really his spirit guides, trying to guide him and trying to calm him down and trying to orient him. And they instructed him that he would be back. He would have to return to the body. And his only concern, this was on the show. He says, "I don't want to go to hell." That was his only concern. He thought that that was his fate was. And and they were trying to reassure him that that wasn't going to happen, of course. And and then he went right back into the body with a blinding flash of light. And
 
 [00:23:01] Art Bell:  
 What are spirit guides? Are they beings who have lived previously or not?
@@ -525,7 +525,7 @@ Right. There's no way. I mean, of course, a skeptic will always say, "Well, how 
 Yes. This
 
 [00:41:35] Bruce Goldberg:  
-Is a case where this was documented. A networked and independent researcher there. This is a case that I received a couple of calls from some reporters who said, " Doctor, we're going to get you on this one." And I said, " Fine, do your research." I never heard from them again, which means that they confirmed the research.
+Is a case where this was documented. A networked and independent researcher there. This is a case that I received a couple of calls from some reporters who said, "Doctor, we're going to get you on this one." And I said, "Fine, do your research." I never heard from them again, which means that they confirmed the research.
 
 [00:41:48] Art Bell:  
 Yeah, that's right. I'm sure that's right. Or you would have. I
@@ -729,7 +729,7 @@ It's a debt.
 Good. Good. and if I die, just try and collect.
 
 [00:50:15] Bruce Goldberg:  
-Look, as a matter of fact, you ask about questions. Let me tell you about a skeptical question. People say to me, " You know, doctor, how do I know that if I'm going to consciously die, this is going to work?" And I said, " Look, if you come back to the Earth plane when you consciously die, and if you don't perfect yourself, you come to me in your next life, and all your fees will be refunded."
+Look, as a matter of fact, you ask about questions. Let me tell you about a skeptical question. People say to me, "You know, doctor, how do I know that if I'm going to consciously die, this is going to work?" And I said, "Look, if you come back to the Earth plane when you consciously die, and if you don't perfect yourself, you come to me in your next life, and all your fees will be refunded."
 
 [00:50:33] Art Bell:  
 You'll have
@@ -765,13 +765,13 @@ Sue.
 Sue.
 
 [00:51:07] Caller 1 (Sue):  
-Suey. Sue. Yeah. Hi. I had had a couple of spontaneous out-of-body experiences when I was fairly young and didn't know what they were until I started reading some literature about astral projection and out-of-body experiences. Right. And when I tried to start practicing it to do it consciously, I had an experience one of the first times I tried it of there being this kind of flash of blue light in the room, and it felt like there was a hand in front of my face, about an inch above my nose, and I heard this voice say, " No," and I never tried it again.
+Suey. Sue. Yeah. Hi. I had had a couple of spontaneous out-of-body experiences when I was fairly young and didn't know what they were until I started reading some literature about astral projection and out-of-body experiences. Right. And when I tried to start practicing it to do it consciously, I had an experience one of the first times I tried it of there being this kind of flash of blue light in the room, and it felt like there was a hand in front of my face, about an inch above my nose, and I heard this voice say, "No," and I never tried it again.
 
 [00:51:50] Bruce Goldberg:  
 All right. Now, this hand that said no. Did you feel any kind of a feeling of like impending doom or negativity or positivity or anything in between when you had that experience?
 
 [00:51:59] Caller 1 (Sue):  
-It was like someone was protecting me and saying, " Don't do this. It's dangerous."
+It was like someone was protecting me and saying, "Don't do this. It's dangerous."
 
 [00:52:04] Bruce Goldberg:  
 Oh, but that's not. But that's not my question. My question was, did you feel yourself uncomfortable as a result of that instruction or the presence of that blue light, if you will?
@@ -780,7 +780,7 @@ Oh, but that's not. But that's not my question. My question was, did you feel yo
 Uncomfortable in the sense that it. I was afraid that I was doing something dangerous, and that was. Let me give you a snapshot.
 
 [00:52:22] Bruce Goldberg:  
-Very, I'm very. It's a very good question, too. I'm really glad you you brought this up. If you are in the presence of a higher self, your higher self, which by the way, blue or white-you know-it doesn't really make a difference. Very often, it's blue, yellow, or gold, but it doesn't make a difference. You will never feel anything but absolutely immersed in a feeling of love and peace and harmony, and you name it. If you are surrounded by an angel, a spirit guide, or whatever you want to call that, the equal the equal effect will occur. If somebody, no spirit guide, no higher self, will ever say, " Don't do this." If anything, they will encourage you to do that. So my guess is you had one of two things: either you had a poltergeist, disoriented entity who is just not in a very good mood, or you may have even had, possibly although unlikely, a minor demonic entity. This was not a positive entity who was with you. Never do that.
+Very, I'm very. It's a very good question, too. I'm really glad you you brought this up. If you are in the presence of a higher self, your higher self, which by the way, blue or white-you know-it doesn't really make a difference. Very often, it's blue, yellow, or gold, but it doesn't make a difference. You will never feel anything but absolutely immersed in a feeling of love and peace and harmony, and you name it. If you are surrounded by an angel, a spirit guide, or whatever you want to call that, the equal the equal effect will occur. If somebody, no spirit guide, no higher self, will ever say, "Don't do this." If anything, they will encourage you to do that. So my guess is you had one of two things: either you had a poltergeist, disoriented entity who is just not in a very good mood, or you may have even had, possibly although unlikely, a minor demonic entity. This was not a positive entity who was with you. Never do that.
 
 [00:53:09] Art Bell:  
 All right, ma'am. Thank you very much. It was such a good question. I look. Why? why would you say that it could not have been, in effect, a guardian angel, the guides, whoever you want to, whatever you want to call it, whatever entity, saying, no, wait a minute, this is dangerous. You're not headed for a good place. Whoa, protecting.
@@ -819,7 +819,7 @@ Fresno, California.
 All right.
 
 [00:54:19] Caller 2:  
-I am 68 years old now. When I was 29, I first started to leave my body, and nothing was ever written about it. And I tell my husband about it, and he'd say, " Keep your mouth shut. People think you're crazy." And then over the years, finally things was written about it. And one time, when my son-in-law was out at Lamor, he worked out there. He's in the Navy. He come in at night. That morning, I'd been out of my body that night, and I told him about the huge underground complex out there, and the silos and missiles. He looked at me, turned around, walked away, and never said a word. But I got confirmation of it about eight years ago.
+I am 68 years old now. When I was 29, I first started to leave my body, and nothing was ever written about it. And I tell my husband about it, and he'd say, "Keep your mouth shut. People think you're crazy." And then over the years, finally things was written about it. And one time, when my son-in-law was out at Lamor, he worked out there. He's in the Navy. He come in at night. That morning, I'd been out of my body that night, and I told him about the huge underground complex out there, and the silos and missiles. He looked at me, turned around, walked away, and never said a word. But I got confirmation of it about eight years ago.
 
 [00:54:59] Bruce Goldberg:  
 You you you were doing remote viewing, and actually in the old days, in those days, there was books written by Robert Crookall and several others, but they were pretty technical and pretty heavy. But you're right; most of the books weren't weren't out until the seventies or so on out of body experiences.
@@ -1493,7 +1493,7 @@ But why can you do that with electrical stimulation?
 Because the synapses are are electrochemical, if you will, and the soul is electromagnetic radiation equivalent to a television or radio signal. Yeah. So electricity, being part of electromagnetic, if you will, what you're doing is simply sort of like like static electricity. You're simply if you do enough shocks and if you
 
 [01:22:31] Art Bell:  
-Sense. Makes sense. He said, " Father said, nitroglycerin for the soul." How would you respond to that?
+Sense. Makes sense. He said, "Father said, nitroglycerin for the soul." How would you respond to that?
 
 [01:22:38] Bruce Goldberg:  
 Well, again, he's referring to what I alluded to earlier about the mystery school mentality and about things that are metaphysical must be evil. Or if people, if the average person, just like I'm doing, is conscious dying, if the average person doesn't need the agent, namely the minister, priest, the rabbi, then what do you need the church for? And that goes against self-interest, and that means you must make it evil so people don't do it.

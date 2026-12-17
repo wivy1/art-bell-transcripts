@@ -71,7 +71,7 @@ Well, I hope you get a chance to see it on your vacation.
 Maybe I will.
 
 [00:16:27] Caller 2 (Ed):  
-Everything's going fine down here. We haven't had any problems with the verdict. In fact, most people down in San Diego are saying, " Thank God it's over," and I just want to go on with my life.
+Everything's going fine down here. We haven't had any problems with the verdict. In fact, most people down in San Diego are saying, "Thank God it's over," and I just want to go on with my life.
 
 [00:16:36] Art Bell:  
 Well, I've been going on with mine anyway. How about you?
@@ -200,7 +200,7 @@ I am very well, sir. It's an honor to have you here.
 A great pleasure to be with you.
 
 [00:22:24] Art Bell (recording):  
-Thank you. I'm a moderately successful talk show host, and I have started to make a little bit of money. and this question will serve, I think, for many in the audience. I've watched the market over the last year, and it has been amazing, absolutely amazing. And I have a financial advisor. My financial advisor comes to my home and tries to convince me why I should put money into the market. Says, " Oh, look, no matter what happens, in the long run, the market is going to make you money, no matter what." And I say, " But I think there's this big correction coming. I think it's oversold." And and we argue back and forth. What do you think, Mr. Forbes?
+Thank you. I'm a moderately successful talk show host, and I have started to make a little bit of money. and this question will serve, I think, for many in the audience. I've watched the market over the last year, and it has been amazing, absolutely amazing. And I have a financial advisor. My financial advisor comes to my home and tries to convince me why I should put money into the market. Says, "Oh, look, no matter what happens, in the long run, the market is going to make you money, no matter what." And I say, "But I think there's this big correction coming. I think it's oversold." And and we argue back and forth. What do you think, Mr. Forbes?
 
 [00:23:06] Steve Forbes (recording):  
 Well, the market certainly has reached extraordinary heights in the last two years. There's never been anything like it in the last 50 years, and so your caution is understandable. Your advisor is right that if you are around for enough years, even if you get a correction, you're going to do fine. The problem with market timing is not just getting out of the market. The problem is when you get back in.
@@ -992,7 +992,7 @@ Mhm. And then moved quite a bit so we.
 Oh, hopscotched all over the country.
 
 [01:10:00] Art Bell:  
-That's right. So I had a fax from somebody here a little while ago and said, " How could you possibly allow Arthur to go into the Air Force after you and my dad were in the Marines?"
+That's right. So I had a fax from somebody here a little while ago and said, "How could you possibly allow Arthur to go into the Air Force after you and my dad were in the Marines?"
 
 [01:10:13] Jane Bell:  
 We didn't really have anything to say about it.
@@ -2017,7 +2017,7 @@ Yeah, he had the tape of your show playing.
 Oh, he did, huh?
 
 [01:40:23] Caller 32:  
-Yeah, I listened to that, and I said, " Whoa, he's on shortwave."
+Yeah, I listened to that, and I said, "Whoa, he's on shortwave."
 
 [01:40:26] Art Bell:  
 Well, they do strange things out there.
@@ -3861,7 +3861,7 @@ Ah, can I tell to you real quick? It's a real clean to get the good housekeeping
 Ah, all right.
 
 [02:41:13] Caller 61 (Dave):  
-Ah, young Marine Boot was walking down a hallway in Marines, and it was dimly lit. And he passed this lieutenant, and the lieutenant said, " Hey, Mister, don't you believe in saluting officers?" And Boot said, " Oh, sorry, sir, I didn't see your rank." So he gave him a snappy salute, and the officer said, " By the way, Mister, there's no hallways in the Marine Corps. They're all passageways." And Boot said, " Yes, sir," and gave him the slight snappy salute, and they're walking off singing, " From the passageways of Montezuma." Now, isn't that Marine Corps logic?
+Ah, young Marine Boot was walking down a hallway in Marines, and it was dimly lit. And he passed this lieutenant, and the lieutenant said, "Hey, Mister, don't you believe in saluting officers?" And Boot said, "Oh, sorry, sir, I didn't see your rank." So he gave him a snappy salute, and the officer said, "By the way, Mister, there's no hallways in the Marine Corps. They're all passageways." And Boot said, "Yes, sir," and gave him the slight snappy salute, and they're walking off singing, "From the passageways of Montezuma." Now, isn't that Marine Corps logic?
 
 [02:41:56] Art Bell:  
 Yeah, yes, it is. But things are as officers tell you they are, no matter what service. You just say yes, sir. West of the Rockies, you're on the air. Hello.
@@ -4406,7 +4406,7 @@ All right. Thank you. Bye
 Bye.
 
 [02:59:04] Art Bell:  
-Take care. Yeah, Comet. So far is a kind of a one-person cat. Comet is my wildcat, and he's still. I wouldn't say wild because I can hold him. He'll let me hold him, or he'll sit on my lap. But whenever another person of any sort is around, he looks at them like, " Oh my God, you probably eat cats, don't you?" And then he takes off. First time caller line. You're on the air. Hi.
+Take care. Yeah, Comet. So far is a kind of a one-person cat. Comet is my wildcat, and he's still. I wouldn't say wild because I can hold him. He'll let me hold him, or he'll sit on my lap. But whenever another person of any sort is around, he looks at them like, "Oh my God, you probably eat cats, don't you?" And then he takes off. First time caller line. You're on the air. Hi.
 
 [02:59:34] Caller 70 (Chris):  
 Hey Art, how you doing?
@@ -4786,7 +4786,7 @@ Yes. I guess my comment is this. I believe that Ed Dames is absolutely correct w
 So do
 
 [03:13:57] Caller 76:  
-I. My God, we have 12,000 cheetahs left in the wild. We have we have the rhino on the verge of extinction. They say that it used to be one species every 500 years going extinct. Now it's about 500 a year. Most of them in the rainforest. my fear is that this man is profiteering off of something that, when one year comes and goes, a lot of people are going to say, " Oh well, we're going to tie into the environmental movement. All hope, we're not going to believe any of it anymore."
+I. My God, we have 12,000 cheetahs left in the wild. We have we have the rhino on the verge of extinction. They say that it used to be one species every 500 years going extinct. Now it's about 500 a year. Most of them in the rainforest. my fear is that this man is profiteering off of something that, when one year comes and goes, a lot of people are going to say, "Oh well, we're going to tie into the environmental movement. All hope, we're not going to believe any of it anymore."
 
 [03:14:29] Art Bell:  
 Yeah, I know.

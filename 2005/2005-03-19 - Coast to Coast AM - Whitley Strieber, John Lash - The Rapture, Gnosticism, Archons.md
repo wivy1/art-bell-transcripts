@@ -227,7 +227,7 @@ Creed
 Of hate," and I'm sorry, I just don't buy it.
 
 [00:25:52] Art Bell:  
-I know, but they would say, " But in the service of God, you cannot be too extreme."
+I know, but they would say, "But in the service of God, you cannot be too extreme."
 
 [00:25:57] Whitley Strieber:  
 I sat in a. I spent some time, spent a fair amount of time in various churches where I was not known to be who I was not recognized as who I am, and I sat and listened to a church group talking about lying for Christ,
@@ -625,7 +625,7 @@ You know it really is, where it seems like it is very important to modern Ufolog
 Good news about a.
 
 [01:08:11] Art Bell:  
-John, as I do the program, I have a computer next to me, and the listeners are able to fire in questions as they listen. And Dan in Flagstaff, Arizona says, " Wouldn't these archons then be angels, unable to exist in our form? You know, that's kind of an angel, right? A spirit or a being down from heaven, but not existing in our form, and yet there since the creative moment, just about, John."
+John, as I do the program, I have a computer next to me, and the listeners are able to fire in questions as they listen. And Dan in Flagstaff, Arizona says, "Wouldn't these archons then be angels, unable to exist in our form? You know, that's kind of an angel, right? A spirit or a being down from heaven, but not existing in our form, and yet there since the creative moment, just about, John."
 
 [01:08:40] John Lash:  
 Well, well, sure. You could, in a way, equate archons with angels, but the real issue there is what kind of angels are they, and what are they up to? What are these angels doing?
@@ -781,7 +781,7 @@ I mean, this is a very, very sophisticated cosmological picture these people had
 It certainly is for that time. It sure is.
 
 [01:17:02] John Lash:  
-Yeah. And to those, you know, people who would doubt, or listeners who may be saying, " Well, how is it possible that they could have known such intimate details of physics and astrophysics?" Ah, which is something that I've asked myself a lot too, because I I came to these studies with, I think, a healthy sense of skepticism as well. It's my understanding that yogis and shamans through the ages can develop powers that are equal to the the powers of of technological instruments. They can see, for instance, Amazonian shamans, as you probably know, who who do the ayahuasca rituals and so forth, claim that they can see the molecular structure of nature. And so we're talking about shamans who had developed higher faculties, and I believe that it is from those faculties and from direct observation by those faculties, that they were able to to put together this picture.
+Yeah. And to those, you know, people who would doubt, or listeners who may be saying, "Well, how is it possible that they could have known such intimate details of physics and astrophysics?" Ah, which is something that I've asked myself a lot too, because I I came to these studies with, I think, a healthy sense of skepticism as well. It's my understanding that yogis and shamans through the ages can develop powers that are equal to the the powers of of technological instruments. They can see, for instance, Amazonian shamans, as you probably know, who who do the ayahuasca rituals and so forth, claim that they can see the molecular structure of nature. And so we're talking about shamans who had developed higher faculties, and I believe that it is from those faculties and from direct observation by those faculties, that they were able to to put together this picture.
 
 [01:18:07] Art Bell:  
 Okay, I'm still, I guess, not clear on the archons. Well, and I don't know why I'm not. But in other words, they they were created very early on before the biological thing began to happen.
@@ -892,7 +892,7 @@ Got it, John. Hold on, John Lash, all the way from Belgium, is my guest, and I g
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:11] Art Bell:  
-It is, and from all the way in Belgium, John Lash is here, and what he is saying this night seems to be resonating with many of you out there quite well. Mike in Kent, Washington says, " You know, I've long thought that Greys and other visitors envy us for our emotions and ability to experience feelings. Many abductions seem to be centered on forcing the abductee to relive emotions and emotional experiences." Or this from area in Fort Lauderdale, Florida, Mr. Bell. I'm rather new listener to C2C, and in addition to saying I love the program as usual, thank you. I wanted to thank you for tonight's guest as a Wiccan. I'm rather proud to have my religious ancestors given the credit they deserve. Today is our Ostara holiday. Blessed be. So, and and then from Christians, they see this course as proof of angelic presence. So it's resonating obviously with a lot of people, but for different reasons. Would
+It is, and from all the way in Belgium, John Lash is here, and what he is saying this night seems to be resonating with many of you out there quite well. Mike in Kent, Washington says, "You know, I've long thought that Greys and other visitors envy us for our emotions and ability to experience feelings. Many abductions seem to be centered on forcing the abductee to relive emotions and emotional experiences." Or this from area in Fort Lauderdale, Florida, Mr. Bell. I'm rather new listener to C2C, and in addition to saying I love the program as usual, thank you. I wanted to thank you for tonight's guest as a Wiccan. I'm rather proud to have my religious ancestors given the credit they deserve. Today is our Ostara holiday. Blessed be. So, and and then from Christians, they see this course as proof of angelic presence. So it's resonating obviously with a lot of people, but for different reasons. Would
 
 [01:30:22] Unknown Speaker 9:  
 You?
@@ -1099,7 +1099,7 @@ Because they can't succeed.
 But they're driven to to.
 
 [01:46:41] John Lash:  
-But they're driven to do it anyway. For me, you know, one of the things that was most enlightening when I, after I made the the Archon alien connection, and then I started to read a lot of Jacques Vallée, and at one point I think it's in Messengers of Deception, Jacques Vallée says, " The way to a man's belief is through absurdity," and that really struck me as a very revealing comment because, from what I can make out of the alien behavior, alien Archon behavior, it's really quite absurd, and I think that
+But they're driven to do it anyway. For me, you know, one of the things that was most enlightening when I, after I made the the Archon alien connection, and then I started to read a lot of Jacques Vallée, and at one point I think it's in Messengers of Deception, Jacques Vallée says, "The way to a man's belief is through absurdity," and that really struck me as a very revealing comment because, from what I can make out of the alien behavior, alien Archon behavior, it's really quite absurd, and I think that
 
 [01:47:21] Art Bell:  
 Well, maybe John, but if if the motive of the aliens is explained as their envy for us, right, they're they're wanting to essentially replace us or even become us,
@@ -1159,7 +1159,7 @@ You really don't know why. near, slide to help the shadow drift away. Come to me
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell. Who
 
 [01:51:18] Art Bell:  
-Loves you, baby? Well, the scaly ones and the grays-they love you. Just a wonderful connection with John Lash, Lash, all the way in Belgium, and in very much more than just one way. John, I've got a question from Stephen in Boulder, Colorado, and a good question at this juncture. He asks, " How about asking your guest, Art, to comment on human alien hybrids?"
+Loves you, baby? Well, the scaly ones and the grays-they love you. Just a wonderful connection with John Lash, Lash, all the way in Belgium, and in very much more than just one way. John, I've got a question from Stephen in Boulder, Colorado, and a good question at this juncture. He asks, "How about asking your guest, Art, to comment on human alien hybrids?"
 
 [01:52:06] John Lash:  
 It's right
@@ -1399,7 +1399,7 @@ Yes. It says here that resistance to, and I thought this was interesting. ET sla
 That's right. That's exactly true. Yeah, they felt that as long as we have a biological, a real physical connection with the Earth, and as long as we are co-evolving with with nature, that the archons have very little chance of intruding on us. You know, it's only when we allow ourselves to become dissociated from from our bodies, that we become very, very vulnerable to intrusion.
 
 [02:15:08] Art Bell:  
-So, if you are about to be abducted, you would be better off saying " Mother Earth, help" than you would making a cross and say " Jesus, make it go away."
+So, if you are about to be abducted, you would be better off saying "Mother Earth, help" than you would making a cross and say "Jesus, make it go away."
 
 [02:15:22] John Lash:  
 Oh, indeed! If we follow the text here again, I mentioned this text, the Second Apocalypse, the First Apocalypse of James, which is on the site, by the way. It's called the Gnostic Catechism on `metahistory.org`, in which the Gnostic teacher instructs the pupil on exactly what to say when they face the archons.
@@ -1576,7 +1576,7 @@ Are you there?
 Yes,
 
 [02:23:15] Caller 3 (Al):  
-Yes. Waiting for the question. All right, I didn't hear you. All right, I have a question. I was wondering if you think the aliens are could be fallen angels or other angels. My other question is, I remember a previous show when one of the guests said that when the aliens are abducting people, that the people would say, " Help me, Jesus!" and the people and the aliens would scream and yell and they'd leave. I'm wondering if that has any connection between the aliens and being the same thing as demons and them being afraid of Christ's name.
+Yes. Waiting for the question. All right, I didn't hear you. All right, I have a question. I was wondering if you think the aliens are could be fallen angels or other angels. My other question is, I remember a previous show when one of the guests said that when the aliens are abducting people, that the people would say, "Help me, Jesus!" and the people and the aliens would scream and yell and they'd leave. I'm wondering if that has any connection between the aliens and being the same thing as demons and them being afraid of Christ's name.
 
 [02:23:44] Art Bell:  
 All right, are they angels? We sort of covered that already.
@@ -1804,10 +1804,10 @@ Does,
 Yeah. God did not create the Archons; who did? It was according to the Gnostic story, and believe me, this is some story. It's an entirely different story than we're familiar with through the Bible and through the Christian idea of creation.
 
 [02:39:26] Art Bell:  
-Yes. Well, when I said the devil's in the details early on in this, I would think a lot of Christians would be going, " Yes, yes, yes, yes." But when you get down to the details, they're going to be going, " Huh? Well, no. Wait a minute. Hold on. Well, no."
+Yes. Well, when I said the devil's in the details early on in this, I would think a lot of Christians would be going, "Yes, yes, yes, yes." But when you get down to the details, they're going to be going, "Huh? Well, no. Wait a minute. Hold on. Well, no."
 
 [02:39:41] John Lash:  
-They're going to be going, " No, very, very strongly." Yes, and that's not due to my interpretation of Gnosticism. It's a fact that Gnosticism contains a great many points which are frontal challenges to Christian beliefs. This is a fact.
+They're going to be going, "No, very, very strongly." Yes, and that's not due to my interpretation of Gnosticism. It's a fact that Gnosticism contains a great many points which are frontal challenges to Christian beliefs. This is a fact.
 
 [02:39:56] Art Bell:  
 Clearly, yes. First time caller line, you're on the air with John Lash in Belgium. Hi. Hello.
