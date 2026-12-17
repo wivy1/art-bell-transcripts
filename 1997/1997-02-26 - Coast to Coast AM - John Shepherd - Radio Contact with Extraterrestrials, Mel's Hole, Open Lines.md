@@ -2308,7 +2308,7 @@ Hi, thank you very much, Art. This is Chris in Seminole, Florida.
 Hi, Chris.
 
 [02:59:04] Caller 33 (Chris):  
-Hi. By the way, I don't get we don't get your last hour in this area, so any responses I wouldn't be able to hear on the air. But I'm calling for a couple reasons. First of all, regarding your caller, or I'm sorry, your guest earlier tonight, right? Where he he's trying to attract UFOs. Strange Universe about a month or so ago had a segment where a man devised a technique for filming the sky, where he would put his camera just underneath an overhang, for example, just to barely block the sun, and both he and Strange Universe were able to get footage.
+Hi. By the way, I don't get... we don't get your last hour in this area, so any responses I wouldn't be able to hear on the air. But I'm calling for a couple reasons. First of all, regarding your caller, or I'm sorry, your guest earlier tonight, right? Where he's trying to attract UFOs. Strange Universe about a month or so ago had a segment where a man devised a technique for filming the sky, where he would put his camera just underneath an overhang, for example, just to barely block the sun, and both he and Strange Universe were able to get footage.
 
 [02:59:40] Art Bell:  
 Oh yes, I saw it.
@@ -2317,22 +2317,22 @@ Oh yes, I saw it.
 Okay, and the second thing was a possible reason for the government wanting to suppress the any possible discovery from Mel's now leased hole is an article from February 1965, Flying Saucers magazine entitled "Earth's Center of Gravity Up or Down," where they dug a couple, or they had a couple mine shafts that were connected by a tunnel. These mine shafts were over a mile long, and they hung a plumb bob, a weight, with both metallic and non-metallic weights and lines and cables, and because they thought it might be affecting the outcome, but it never did. What they discovered was that at the bottom, these weights were actually further apart, always in every experiment, than they were at the top of the shaft. So this led them to believe that Earth's center, or the center of gravity, was 4,000 miles approximately from Earth's surface at any point, because they found this no matter where they discovered it. So maybe they're trying to suppress our understanding of the nature of gravity.
 
 [03:00:52] Art Bell:  
-As good a theory as anybody, sir. That's all I can say about it. All right, you bet. Take care. Maybe they are. Mel's leased hole. Mel is now set for life. He says, which is certainly a better situation than he had the other day when he was worried about getting arrested and losing his property, having it confiscated, and having somebody say that he had some sort of drug lab on the property. First time caller line, you're on the air. Hello.
+As good a theory as anybody, sir. That's all I can say about it. All right, you bet. Take care. Maybe they are. Mel's leased hole. Mel is now set for life. He says, which is certainly a better situation than he had the other day when he was worried about getting arrested and losing his property, having it confiscated, and having somebody say that he had some sort of drug lab on the property. First-time caller line, you're on the air. Hello.
 
 [03:01:28] Caller 34:  
-Hello. Artelmer.
+Hello. Art Bell there?
 
 [03:01:32] Art Bell:  
-Somewhere, yes. Is it Artelmer you're wanting to talk to?
+Somewhere, yes. Is it Art Bell you're wanting to talk to?
 
 [03:01:40] Caller 34:  
 Yes.
 
 [03:01:40] Art Bell:  
-What would you say to him if you could talk
+What would you say to him if you could talk to him?
 
 [03:01:43] Caller 34:  
-To him? Oh, this is you, huh?
+Oh, this is you, huh?
 
 [03:01:45] Art Bell:  
 I'm the only one here.
@@ -2362,7 +2362,7 @@ Like a little black hole.
 I've had one of those. Like a little black hole?
 
 [03:02:02] Caller 34:  
-Mm, kind of like that. I got I got three computer systems here, plus all my little electronic hardware that I got in here. And the neat thing is, I figured out a way of doing this. This is my fifteenth generation
+Mm, kind of like that. I got three computer systems here, plus all my little electronic hardware that I got in here. And the neat thing is, I figured out a way of doing this. This is my 15th generation.
 
 [03:02:15] Art Bell:  
 Of what?
@@ -2371,25 +2371,25 @@ Of what?
 It's a device that sucks up RF.
 
 [03:02:20] Art Bell:  
-Sucks up RF? It
+Sucks up RF?
 
 [03:02:23] Caller 34:  
-Actually works. It uses the static electricity that runs off of like, let's say you got your coax. I got a 11 meter radio.
+It actually works. It uses the static electricity that runs off of like, let's say you got your coax. I got an 11-meter radio.
 
 [03:02:33] Art Bell:  
 CB.
 
 [03:02:34] Caller 34:  
-Right. But my friends are using it with their hams. And what it does is that it knocks the signal they're even using in their mobiles. It takes 80 percent of the RF out.
+Right. But my friends are using it with their hams. And what it does is that it knocks the signal they're even using in their mobiles. It takes 80% of the RF out.
 
 [03:02:46] Art Bell:  
 Why would you want to do that?
 
 [03:02:49] Caller 34:  
-You know, it takes the the static. The
+You know, it takes the static.
 
 [03:02:51] Art Bell:  
-What?
+The what?
 
 [03:02:52] Caller 34:  
 It sucks all the static out. So it cleans up their ears so they can hear better.
@@ -2401,7 +2401,7 @@ I have no idea what you're talking about.
 Okay, well this is electromagnetic.
 
 [03:03:06] Art Bell:  
-Look, RF transmitted is one thing,
+Look, RF transmitted is one thing.
 
 [03:03:08] Caller 34:  
 Right?
@@ -2416,16 +2416,16 @@ I know. The difference is with this though is that it sounds because of the prop
 That's called shielding.
 
 [03:03:31] Caller 34:  
-Something like
+Something like that.
 
 [03:03:33] Art Bell:  
-That. I think you've reinvented the wheel, sir.
+I think you've reinvented the wheel, sir.
 
 [03:03:36] Caller 34:  
-Well the thing is that it runs off of magnetism. Is what makes it run.
+Well, the thing is that it runs off of magnetism. That's what makes it run.
 
 [03:03:47] Art Bell:  
-Magnetism,
+Magnetism?
 
 [03:03:48] Caller 34:  
 Basically.
@@ -2434,22 +2434,22 @@ Basically.
 Why don't you just tell us what it is exactly?
 
 [03:03:52] Caller 34:  
-Well, the way this is set up is that I've got I've got two versions. I got one that's got it's a liquid form.
+Well, the way this is set up is that I've got two versions. I got one that's got... it's a liquid form.
 
 [03:03:59] Art Bell:  
 A liquid form of what?
 
 [03:04:00] Caller 34:  
-Oh, it's a you got two magnets. You got salt water.
+Oh, it's a... you got two magnets. You got salt water.
 
 [03:04:04] Caller 34:  
-You got a container, and you run all your all your grounds into the positive side of this unit.
+You got a container, and you run all your grounds into the positive side of this unit.
 
 [03:04:11] Art Bell:  
-Ah, now you're beginning to make a little bit of sense. And
+Ah, now you're beginning to make a little bit of sense.
 
 [03:04:15] Caller 34:  
-What it does with it, it leaches up all that excess, and then allows you to shoot out the little portions of it. It changes from one form into another, and then. Oh
+And what it does with it, it leaches up all that excess, and then allows you to shoot out the little portions of it. It changes from one form into another, and then. Oh
 
 [03:04:27] Art Bell:  
 Wait, wait, wait, Ari, let me stop you. Hold it. Stop.
@@ -2458,16 +2458,22 @@ Wait, wait, wait, Ari, let me stop you. Hold it. Stop.
 Yeah.
 
 [03:04:32] Art Bell:  
-You've got how how large a container?
+You've got how large a container?
 
 [03:04:36] Caller 34:  
 Right now, this one is about, let's say, about a couple gallons.
 
 [03:04:40] Art Bell:  
-Couple of gallons. And inside, you've got what? Two magnets and salt water.
+Couple of gallons. And inside, you've got what?
 
-[03:04:46] Caller 34:  
-Two permanent magnets. Yeah.
+[03:04:44] Caller 34:  
+Two magnets and salt water.
+
+[03:04:46] Art Bell:  
+Two permanent magnets?
+
+[03:04:47] Caller 34:  
+Yeah.
 
 [03:04:48] Art Bell:  
 Two permanent magnets and salt water.
@@ -2476,7 +2482,7 @@ Two permanent magnets and salt water.
 They're opposing.
 
 [03:04:53] Art Bell:  
-That are opposing. The permanent magnets are in opposition to each other on on each side of this container.
+That are opposing. The permanent magnets are in opposition to each other on each side of this container.
 
 [03:04:59] Caller 34:  
 Right.
@@ -2488,7 +2494,7 @@ And inside, you've got salt water, a conductor.
 Right.
 
 [03:05:02] Art Bell:  
-And you're taking the. You're taking the lead from the radio.
+And you're taking the... you're taking the lead from the radio.
 
 [03:05:10] Caller 34:  
 Radio. Any kind of equipment, whatsoever, goes directly to that.
@@ -2503,7 +2509,7 @@ Right.
 Well, you know what? That makes some sense.
 
 [03:05:21] Caller 34:  
-And then the bottom magnet catches up all the excess that's broken down inside that that that field, and then sends it out to the to your natural ground, and then you don't end up overloading or saturating the outside area. I got a friend that has a problem with his tried to set his alarm on his car.
+And then the bottom magnet catches up all the excess that's broken down inside that field, and then sends it out to the... to your natural ground, and then you don't end up overloading or saturating the outside area. I got a friend that has a problem with his tried to set his alarm on his car.
 
 [03:05:43] Art Bell:  
 Yeah.
@@ -2521,10 +2527,10 @@ Yeah.
 All right, I'm going to break here. This man is actually perhaps onto something. I've never heard about this, but it sounds logical. This is CBC.
 
 [03:06:12] Unknown Speaker 1:  
-This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
+This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:06:44] Ross Mitchell:  
-Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [03:07:08] Art Bell:  
 It is. Good morning, everybody. I'm Art Bell. Hey, this guy may be onto something. This is a very interesting story. Are you still there, sir?
@@ -2542,25 +2548,28 @@ Right.
 So, are you able to notice a significant difference with the addition of the magnets?
 
 [03:07:39] Caller 34:  
-Yeah, it it's sort of like it creates its own little gravity field.
+Yeah, it's sort of like it creates its own little gravity field.
 
 [03:07:45] Art Bell:  
-Boy, you might really be onto something. I've
+Boy, you might really be onto something.
 
 [03:07:48] Caller 34:  
-Been building this for quite a while. I just got sick and tired. Everybody complained about oh, there's too much static. I can't hear anything. And then they complain about every time I hear them transmit on sideband with audio, I can hear the static coming in with them. So when I put this in line, it was like certain people, key individuals that I told to build one, they put it in line, and there actually it seemed like it crippled their audio output, and it also their receive was more sensitive.
+I've been building this for quite a while. I just got sick and tired. Everybody complained about, "Oh, there's too much static. I can't hear anything." And then they complain about every time I hear them transmit on sideband with audio, I can hear the static coming in with them. So when I put this in line, it was like certain people, key individuals that I told to build one, they put it in line, and there actually it seemed like it crippled their audio output, and it also their receive was more sensitive.
 
 [03:08:23] Art Bell:  
 Huh.
 
 [03:08:28] Caller 34:  
-And I even got I've got some friends that rent ham radios. They did the same thing. And the guy says, God, I can't believe what you know. I'm in these upper freaks, and I have all these. I'm running these two meter to whatever, and I'm listening. And usually I get all this static, and I have to filter it out with my special filters.
+And I even got... I've got some friends that run ham radios. They did the same thing. And the guy says, "God, I can't believe what you know. I'm in these upper freqs, and I have all these. I'm running these two meter to whatever, and I'm listening. And usually I get all this static, and I have to filter it out with my special filters."
 
 [03:08:45] Art Bell:  
 Yeah.
 
 [03:08:45] Caller 34:  
-Well, he turned the filters off. I said, Okay, now watch this. Put this in line. Now turn your filter on. He turned the filter on. Dead silence. He keeps the keeps your radio from overloading.
+Well, he turned the filters off. I said, "Okay, now watch this. Put this in line. Now turn your filter on." He turned the filter on. Dead silence.
+
+[03:08:56] Art Bell:  
+It keeps your radio from overloading.
 
 [03:08:59] Art Bell:  
 How much? How strong are these permanent magnets?
@@ -2572,22 +2581,22 @@ Well, I just make them out of car speakers.
 Well, they're not strong at all. Is the answer?
 
 [03:09:08] Caller 34:  
-No. Yeah. Well, I got one right now. That this is the last generation. When I just showed somebody today.
+No. Yeah. Well, I got one right now. That... this is the last generation one I just showed somebody today.
 
 [03:09:13] Art Bell:  
-You ought to try a larger magnetic field. I I used to. Oh,
+You ought to try a larger magnetic field. I used to... Oh...
 
 [03:09:17] Caller 34:  
 I got 150 pull on this one.
 
 [03:09:19] Art Bell:  
-I used to work in microwave, and there are klystron magnets that are absolutely incredible. I mean, they're probably a hundred times stronger than what you're using there.
+I used to work in microwave, and there are klystron magnets that are absolutely incredible. I mean, they're probably 100 times stronger than what you're using there.
 
 [03:09:31] Caller 34:  
 Mm-hmm.
 
 [03:09:31] Art Bell:  
-And so that's you're really onto something.
+And so that's... you're really onto something.
 
 [03:09:37] Caller 34:  
 Well, I usually, I'm the kind of person that if I can't afford it, okay. And but I know I can get parts. I'll build it. If I can't afford the darn thing, then I'll build the darn thing. I'll figure out what makes it fit and build it.
@@ -2596,19 +2605,19 @@ Well, I usually, I'm the kind of person that if I can't afford it, okay. And but
 All right, I'm going to do some investigation. Please contact me privately.
 
 [03:10:01] Caller 34:  
-I also build. I also work on computer systems.
+I also build... I also work on computer systems.
 
 [03:10:04] Art Bell:  
-Huh. I I understand. All right, sir. Thank you very much. And please contact me privately. What he's doing does make some sense. We're dealing here with electromagnetic radiation. Now, salt water in a container would, to some degree, serve certainly as an artificial ground. That much is reasonable and true. The addition of opposing magnetic fields within that, I can imagine would have some sort of very, very interesting. I'm still contemplating what that man had to say. At first, it did not make sense, and then suddenly it began to sink in. And I wonder if any of the rest of you with a technical background would care to comment by fax or email to me on what that man just said about an artificial ground of a sort I've never heard of before. Definitely intriguing. All right, east of the Rockies, you're on the air. Good morning.
+Huh. I understand. All right, sir. Thank you very much. And please contact me privately. What he's doing does make some sense. We're dealing here with electromagnetic radiation. Now, salt water in a container would, to some degree, serve certainly as an artificial ground. That much is reasonable and true. The addition of opposing magnetic fields within that, I can imagine would have some sort of very, very interesting. I'm still contemplating what that man had to say. At first, it did not make sense, and then suddenly it began to sink in. And I wonder if any of the rest of you with a technical background would care to comment by fax or email to me on what that man just said about an artificial ground of a sort I've never heard of before. Definitely intriguing. All right, east of the Rockies, you're on the air. Good morning.
 
 [03:11:15] Caller 35:  
-Good morning, WKY, Sarasota. Good job. Our interviewing that man just now with the water and the magnets.
+Good morning, WKXY, Sarasota. Good job, Art, interviewing that man just now with the water and the magnets.
 
 [03:11:22] Art Bell:  
 Very interesting, huh?
 
 [03:11:24] Caller 35:  
-But that was a good job you did. It. What you have said before that sometimes people who are not really articulate are really people who have a lot to say. And when he first started talking, you stayed with him, and and you drew him out. And anyway, I I really appreciate you because what you have said that sometimes ordinary people have extraordinary aptitudes or gifts. So thank you.
+But that was a good job you did. It. What you have said before that sometimes people who are not really articulate are really people who have a lot to say. And when he first started talking, you stayed with him, and you drew him out. And anyway, I really appreciate you because what you have said that sometimes ordinary people have extraordinary aptitudes or gifts. So thank you.
 
 [03:11:55] Art Bell:  
 Well, thank you.
@@ -2620,10 +2629,10 @@ Okay. And about the lamb, the first thing I noticed was that this lamb is now se
 Yes.
 
 [03:12:11] Caller 35:  
-And now they didn't tell you until the lamb seven months old, and they have turned it out so it's you know got free range with other animals instead of just keeping it isolated, which makes me think also that there's more stuff going on out there, right?
+And now they didn't tell you until the lamb's seven months old, and they have turned it out so it's you know got free range with other animals instead of just keeping it isolated, which makes me think also that there's more stuff going on out there, right?
 
 [03:12:29] Art Bell:  
-I I must agree. Yes.
+I must agree. Yes.
 
 [03:12:31] Caller 35:  
 Okay. Thank you.
@@ -2632,10 +2641,10 @@ Okay. Thank you.
 Thank you very much. Take care. West of the Rockies, you're on the air. Good morning. Hello. Hello.
 
 [03:12:43] Caller 36:  
-I'm looking at the radio
+I'm looking at the radio station.
 
 [03:12:44] Art Bell:  
-I can barely hear you. What What do you say?
+I can barely hear you. What do you say?
 
 [03:12:49] Caller 36:  
 Well, I'm just wondering there. I can hear your radio station, but you're talking. It seems kind different.
@@ -2656,28 +2665,28 @@ Well, I have a couple comments about what you were saying about ancient prophets
 Yes.
 
 [03:13:12] Caller 36:  
-Well, this one of them. It's about the guy who was talking about a time capsule and a and a snake.
+Well, this is one of them. It's about the guy who was talking about a time capsule in the Sphinx.
 
 [03:13:21] Art Bell:  
 What guy?
 
 [03:13:23] Caller 36:  
-I can't remember his name. It was It was on in the 50s. It was
+I can't remember his name. It was on in the '50s. It was...
 
 [03:13:30] Art Bell:  
 There's something wrong with your phone there, so you're getting all kinds of clicks and stuff.
 
 [03:13:37] Caller 36:  
-Hold on. Well, it was, I think, fifty. Well, I know it was in fifty, and we were talking about how in the 1998 there was going to be a time capsule found under the left paw of the.
+Hold on. Well, it was, I think, fifty. Well, I know it was in the '50s, and he was talking about how in the 1998 there was going to be a time capsule found under the left paw of the Sphinx.
 
 [03:13:53] Art Bell:  
 Oh yes, yes, yes, yes. What about it?
 
 [03:13:57] Caller 36:  
-I was just wondering, did he? Do you know when the the actual date was?
+I was just wondering, did he? Do you know when the actual date was?
 
 [03:14:02] Art Bell:  
-No, I'm terribly sorry. I don't. There have been various predictions made, of course, about what is going to be found under the paw of the Sphinx. There have been some archaeological and X-ray studies that have shown that there are areas to explore and things to see that we have not yet seen. But the Egyptian authorities, thus far, and probably until 1998, late 97 or 98, are not going to allow any further explanation or exploration. I mean to say, west of the Rockies, you're on the air.
+No, I'm terribly sorry. I don't. There have been various predictions made, of course, about what is going to be found under the paw of the Sphinx. There have been some archaeological and X-ray studies that have shown that there are areas to explore and things to see that we have not yet seen. But the Egyptian authorities, thus far, and probably until 1998, late '97 or '98, are not going to allow any further explanation or exploration, I mean to say. West of the Rockies, you're on the air.
 
 [03:14:42] Caller 37:  
 Hello. Hello. Is this Art Bell?
@@ -2692,43 +2701,43 @@ I'm trying to. I have been trying very hard to reach you.
 Well, you've got me, so go ahead.
 
 [03:14:53] Caller 37:  
-My brother from England was here, and he listened to your show, and he was very impressed with your lead in music.
+My brother from England was here, and he listened to your show, and he was very impressed with your lead-in music.
 
 [03:15:04] Art Bell:  
 Oh.
 
 [03:15:05] Caller 37:  
-And also, you used to, you used to tell us about the four brothers who made that very nice music, and we would like to get a tape.
+And also, you used to tell us about the four brothers who made that very nice music, and we would like to get a tape.
 
 [03:15:23] Art Bell:  
-Well, I I don't know where you would get that. I don't know anything about four brothers.
+Well, I don't know where you would get that. I don't know anything about four brothers.
 
 [03:15:31] Caller 37:  
-Oh, well, there was a group. They had very unusual music. He was looking. My brother was looking for Aztec music, and we a
+Oh, well, there was a group. They had very unusual music. He was looking. My brother was looking for Aztec music, and we go into, you know.
 
 [03:15:46] Art Bell:  
-That would be a group called Cusco, C U S C O.
+That would be a group called Cusco, C-U-S-C-O.
 
 [03:15:48] Caller 37:  
-K U S.
+K-U-S.
 
 [03:15:50] Art Bell:  
-C U S C O.
+C-U-S-C-O.
 
 [03:15:54] Caller 37:  
-C C for.
+C? C for...
 
 [03:15:55] Art Bell:  
-C for Charlie. C U C U S C O.
+C for Charlie. C-U, C-U-S-C-O.
 
 [03:16:00] Caller 37:  
-C O Cusco.
+C-O. Cusco?
 
 [03:16:01] Art Bell:  
 Yes.
 
 [03:16:02] Caller 37:  
-They're brothers.
+They're brothers?
 
 [03:16:04] Art Bell:  
 No.
@@ -2764,13 +2773,13 @@ I see. And what type of music is that? What is it?
 Well, it sounds very Peruvian.
 
 [03:16:32] Caller 37:  
-Peruvian, well, it's not exactly Aztec, but
+Peruvian. Well, it's not exactly Aztec, but...
 
 [03:16:36] Art Bell:  
 Well, very close.
 
 [03:16:37] Caller 37:  
-It's yeah, it's the same family, right?
+It's... yeah, it's the same family, right?
 
 [03:16:40] Art Bell:  
 Yes.
@@ -2788,7 +2797,7 @@ And I want to tell you that you have turned me into a regular insomniac.
 Well, I never know what to say about that.
 
 [03:16:51] Caller 37:  
-What happened to the eleven o'clock hour where you started?
+What happened to the 11 o'clock hour where you started?
 
 [03:16:57] Art Bell:  
 Oh, you're in Los Angeles.
@@ -2797,13 +2806,13 @@ Oh, you're in Los Angeles.
 Yes.
 
 [03:16:59] Art Bell:  
-Well, we came to an agreement with KABC because of a program that comes on earlier, Mister KABC.
+Well, we came to an agreement with KABC because of a program that comes on earlier, Mr. KABC.
 
 [03:17:05] Caller 37:  
-I know, and are they curious about why this man first calls himself Mister KFI, and then after a while while switches over, takes one hour from you.
+I know, and I'm very curious about why this man first calls himself Mr. KFI, and then after a while switches over, takes one hour from you.
 
 [03:17:18] Art Bell:  
-Well, I, I, Mr. KABC. Well, I, I think that KABC would be very upset if he continued to call himself Mr. KFI while he was on KABC.
+Well, I... Mr. KABC. Well, I think that KABC would be very upset if he continued to call himself Mr. KFI while he was on KABC.
 
 [03:17:29] Caller 37:  
 Doesn't the man have a name?
@@ -2818,16 +2827,16 @@ Why?
 Well, I don't know because that's what he does.
 
 [03:17:39] Caller 37:  
-I mean, you know, you get he gives a lot of advice and opinions, and you don't even know his name, and one can't check up on him. I mean, one must always consider the source, where advice is being given, right?
+I mean, you know, you get... he gives a lot of advice and opinions, and you don't even know his name, and one can't check up on him. I mean, one must always consider the source when advice is being given, right?
 
 [03:17:56] Art Bell:  
 I suppose so. Yes.
 
 [03:17:57] Caller 37:  
-Well, this is Mr.
+Well, this is mystery.
 
 [03:18:00] Art Bell:  
-All right. Well, thank you very much for the call. And it is intended to be a mystery. It is indeed intended to be a mystery. That's part of the whole, the whole thing, I guess. You know, it's intended that you not understand who he truly is. A little mystery is good in life, right? East of the Rockies, you're on the air. Hi.
+All right. Well, thank you very much for the call. And it is intended to be a mystery. It is indeed intended to be a mystery. That's part of the whole thing, I guess. You know, it's intended that you not understand who he truly is. A little mystery is good in life, right? East of the Rockies, you're on the air. Hi.
 
 [03:18:28] Caller 38:  
 Hi, Art.
@@ -2836,10 +2845,10 @@ Hi, Art.
 Hello.
 
 [03:18:31] Caller 38:  
-Yes. Yes. Sorry, I got a animal ghost story. If you're interested.
+Yes. Yes, Art, I got an animal ghost story, if you're interested.
 
 [03:18:35] Art Bell:  
-An animal ghost story.
+An animal ghost story?
 
 [03:18:36] Caller 38:  
 A cat.
@@ -2851,7 +2860,7 @@ A cat.
 Domestic.
 
 [03:18:39] Art Bell:  
-Really? I well, I love cats.
+Really? I... well, I love cats.
 
 [03:18:41] Caller 38:  
 Okay. Here's the story. Years ago, visiting some friends of a friend sitting on a couch at the end of the room. There was a long hallway off to the right that looked down the rest of the house, and very much engaged in the conversation. I had my hand dangling over the edge of the couch, and I felt this cat rub up against my hand. I'm very familiar with cats.
@@ -2869,7 +2878,7 @@ No, that's not true.
 Oh, sorry. Well, I misunderstood then.
 
 [03:20:04] Art Bell:  
-Actually, I've heard of a number of cases of animals appearing after they'd been dead. So,
+Actually, I've heard of a number of cases of animals appearing after they'd been dead. So...
 
 [03:20:11] Caller 38:  
 Well, anyway, that's what happened. I thought you might be interested. I have a question.
@@ -2887,16 +2896,16 @@ Ed Dames. Yes, Ed Dames has located the man's body. He's dead.
 I figured that.
 
 [03:20:32] Art Bell:  
-And on March 6th, Ed Dames will be here to give us a more detailed.
+And on March 6th, Ed Dames will be here to give us a more detailed...
 
 [03:20:39] Caller 38:  
 Great.
 
 [03:20:39] Art Bell:  
-A rendition, and and Kathy Kramer will be on that program as well.
+A rendition, and Kathy Kramer will be on that program as well.
 
 [03:20:45] Caller 38:  
-Great. That's my birthday. One comment. You know, a lot of us don't have computers, and few of us have access to the Washington Post. And boy, my curiosity is really up. You know what? On the Courtney thing.
+Great. That's my birthday. One comment. You know, a lot of us don't have computers, and few of us have access to the Washington Post. And boy, my curiosity is really up, you know what, on the Courtney thing.
 
 [03:20:59] Art Bell:  
 Yes.
@@ -2917,13 +2926,13 @@ No, no, no. It's an investigative piece, and I think you would find it very inte
 Right. Are you going to put it in your newsletter?
 
 [03:21:19] Art Bell:  
-Let me. That's a good idea.
+Let me... that's a good idea.
 
 [03:21:21] Caller 38:  
 I think that's a good idea.
 
 [03:21:22] Art Bell:  
-Let me see what I can do. All right. Kind of mine. All right. Thank you. Maybe we can get permission from the Washington Post to reprint it in the newsletter. That really is a good idea. Are you listening out there, network? A wild card line. You're on the air. Hi.
+Let me see what I can do. All right. Kind of mine. All right. Thank you. Maybe we can get permission from the Washington Post to reprint it in the newsletter. That really is a good idea. Are you listening out there, network? A wild card line, you're on the air. Hi.
 
 [03:21:37] Caller 39:  
 KQMS, Redding, California.
@@ -2938,10 +2947,10 @@ You know, I think we need mystery in life too. I was always thinking, if I was G
 Right. There's got to be some mystery in life.
 
 [03:21:49] Caller 39:  
-I think so too. Hey, when you go to Alaska, can I come to your house and house sit?
+I think so too. Hey, when you go to Alaska, can I come to your house and house-sit?
 
 [03:21:53] Art Bell:  
-I always have a house sitter when I leave.
+I always have a house-sitter when I leave.
 
 [03:21:58] Caller 39:  
 I know, and I'm volunteering.
@@ -2956,7 +2965,7 @@ I know you have Nintendo.
 I do. Yeah, it's true. How did you know that?
 
 [03:22:04] Caller 39:  
-I just well because you said your son, your Nintendo playing son.
+I just knew. Well, because you said your son, your Nintendo-playing son.
 
 [03:22:08] Art Bell:  
 Yeah, it's true.
@@ -2968,13 +2977,13 @@ Mm-hmm.
 He's a fanatic.
 
 [03:22:12] Caller 39:  
-Well, I'd rather house sit for you than sleep in some stuffy little room.
+Well, I'd rather house-sit for you than sleep in some stuffy little room.
 
 [03:22:16] Art Bell:  
 Well, I figure if the White House can, in effect, auction off one of their rooms, that I could auction off the famous Uplink Room.
 
 [03:22:26] Caller 39:  
-Well, if I house sit for you, I promise not to go bubble bath in the hot tub. Have you ever tried that?
+Well, if I house-sit for you, I promise not to put bubble bath in the hot tub. Have you ever tried that?
 
 [03:22:32] Art Bell:  
 Bubble bath in the hot tub?
@@ -2986,13 +2995,13 @@ It's a big mistake.
 Disgusting.
 
 [03:22:36] Caller 39:  
-Well, it seems romantic, and you like candles and everything. It's a
+Well, it seems romantic, and you light candles and everything. It's a...
 
 [03:22:39] Art Bell:  
 Yeah. It's a terrible, terrible idea.
 
 [03:22:42] Caller 39:  
-Ten minutes later, when like you know you can't see, are you there through the bubble? You know.
+Ten minutes later, when, like, you know, you can't see, "Are you there?" through the bubble? You know.
 
 [03:22:47] Art Bell:  
 Terrible.
@@ -3007,10 +3016,10 @@ What radio show?
 You know, I'm going to have a radio show.
 
 [03:22:53] Art Bell:  
-You are.
+You are?
 
 [03:22:53] Caller 39:  
-When they if they get that microband radio.
+When they... if they get that microband radio.
 
 [03:22:57] Art Bell:  
 Oh yes. Oh yes.
@@ -3043,27 +3052,25 @@ You sure you don't want to bid on the uplink room?
 Well, how much is it?
 
 [03:23:23] Art Bell:  
-Well, there is there is no set price. I mean, it's like there can be no set price because then it would be a sale. We've got to operate the way the White House does and and go by donation. It's got to be a very loose arrangement, you know.
+Well, there is no set price. I mean, it's like there can be no set price because then it would be a sale. We've got to operate the way the White House does and go by donation. It's got to be a very loose arrangement, you know.
 
 [03:23:35] Caller 39:  
 Oh, really?
 
 [03:23:36] Art Bell:  
-Donation. We get there tonight. The uplink room. That's how it goes.
+A donation. You get to spend a night in the uplink room. That's how it goes.
 
 [03:23:40] Caller 39:  
 Yeah. Well, we'll have to talk later then if we have to do it like the White House.
 
 [03:23:43] Art Bell:  
-Yes. Send send send a representative with a briefcase. Yeah,
+Yes. Send a representative with a briefcase.
 
 [03:23:49] Caller 39:  
-Full of greens.
-
-See you later,
+Yeah, full of greens.
 
 [03:23:52] Art Bell:  
-West. West of the Rockies are on the air. Hi.
+See you later. West. West of the Rockies, you're on the air. Hi.
 
 [03:23:56] Caller 40 (Pat):  
 Good morning, Art. This is Pat from Burbank, California again.
@@ -3075,15 +3082,13 @@ Hi, Pat.
 Hi. Could you continue on with what you got interrupted with? You were saying that you came to an agreement with KABC before I talk about what I want.
 
 [03:24:08] Art Bell:  
-Well, I can't disclose the. I'm not allowed yet to disclose what's going to happen.
+Well, I can't disclose the... I'm not allowed yet to disclose what's going to happen.
 
 [03:24:15] Caller 40 (Pat):  
-Oh, okay.
-
-I thought you you got cut off on your.
+Oh, okay. I thought you got cut off on your...
 
 [03:24:18] Art Bell:  
-No, no, no. I I was telling the caller that there there is an arrangement. Okay. Be patient. It will be apparent.
+No, no, no. I was telling the caller that there is an arrangement. Okay. Be patient. It will be apparent.
 
 [03:24:25] Caller 40 (Pat):  
 Good. Okay. Great. I wanted to talk directly to that caller that said that we were the only creatures of our type in the universe.
@@ -3095,7 +3100,7 @@ Yes.
 It's. I was exasperated when I heard it. When he, if he ever took a look at the Hubble Deep Field that they took a picture of with billions of galaxies to behold, trails of starbeach.
 
 [03:24:52] Art Bell:  
-I know,
+I know.
 
 [03:24:52] Caller 40 (Pat):  
 And I think I know what the whole thing is. What the whole universe is made of? God and everything. It seems like to me that it is as vast as it is. It's made up of protons and neutrons and what have you, and all the laws that govern the molecular structure, the molecules and the atoms and the compounds, and everything that goes into that soup. The the the weak force, the strong force, the magnetic force, the gravity. All of that is what governs the building blocks that turn into proteins and and the stuff that we're made out of. And there is no actual God. the the actual physical force physics of the universe is actually where the the God comes in. Now there it seems to be such an elaborate amount of people, places, and things in the universe. In other words, aliens and different civilizations. That's what we see as our gods because they probably come here. They've planted life. They've nurtured us along. You know, there's like stories behind all these things, and we turned it into some vast religious thing. And we need to have a higher consciousness about it. It doesn't make sense that we stick to these religious views so strongly.
@@ -3107,10 +3112,10 @@ Oh, I don't know. I, you know, it has been said that if there wasn't religion an
 Oh, sure, because we're a murderous monkey. That's part of us. You know, the.
 
 [03:26:29] Art Bell:  
-I don't take that much of a negative view of it, and I think there probably is a God. I, I do believe in God. I really do.
+I don't take that much of a negative view of it, and I think there probably is a God. I do believe in God. I really do.
 
 [03:26:36] Caller 40 (Pat):  
-Couldn't it be a God from another part of our of the galaxy that planted us here, and we call it God, but it's not really a God of of everything, but the God of our galaxy, that they were our part of the galaxy, or your this part of the universe.
+Couldn't it be a God from another part of our... of the galaxy that planted us here, and we call it God, but it's not really a God of everything, but the God of our galaxy, let's say, or our part of the galaxy, or your... this part of the universe?
 
 [03:26:50] Art Bell:  
 It could be, sir. It could be, and it could be that if we clone, as we're no doubt going to do, that that created creature would look at us as we look at what we call God, and with that, my program is over. You get the honors. Do it quick.
