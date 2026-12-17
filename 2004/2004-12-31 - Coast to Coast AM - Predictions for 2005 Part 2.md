@@ -395,7 +395,7 @@ All right.
 Take care. So there you have it. Yeah, it's a pretty close call under any circumstances, whether or not they're going to be able to pull off these elections, and if they do, how much they mean. Because of course there is still part of Iraq that's held by the insurgents, and the insurgents certainly, even in land that we officially control, have so much influence with the terror that they've been visiting upon the Iraqi people that they might not be held, and if they are, they might be sort of a sham. I don't know. Doesn't look like they're ready for it, but they keep saying they're on schedule. Wildcard line, you are on the air. Good morning.
 
 [00:30:27] Caller 6 (Lena):  
-Yes, good morning, and greetings to you, and I wish you well in the new year and all of yours and the listening audience.
+Yes, good morning, and greetings to you, and I wish you well in the new year, to all of yours and to the listening audience.
 
 [00:30:35] Art Bell:  
 Well, thank you. What is your first name?
@@ -478,7 +478,7 @@ Yes. So I'm up the northern end of the Red River, which runs down into the state
 [00:33:10] Art Bell:  
 Yes, our climate is obviously in the middle of change. Thank you very, very much for the call and the prediction. It is number 63.
 
-Let's review some predictions that were made last year. That's part of what we do here. Number 54 last year was we figure out the Mayan calendar. I think that's a safe bonk, right? We still don't really know. Number 55, the USA basketball team wins gold, and I believe that's a bonk. I stand, by the way, to be corrected. I'm only going by my own memory, which is increasingly weak. Number 56, earthquake in New Mexico. I think that's a safe bonk, right? Number 57, President Bush loses the election. Well, that'd be a big bonk, wouldn't it? Number 58, Russian, oh my, neo-Nazis release Ebola. That, thank God, is a bonk. Number 59, let's see, Cheney is not the running mate, but instead Condoleezza Rice. Wrong, bonk, didn't happen. Number 60, Bigfoot caught. I believe that's a bonk. Haven't heard the headlines otherwise. Number 61, terrible foreign oil spill. That one is a great big ding. In fact, somewhere here, I've got that story. Unfortunately, I'm not sure where. But Ramona brought that into me earlier and said, "Hey, Art, this is going to be a great big ding. There has just been a terrible foreign oil spill." Number 62, cold fusion. There are advances in cold fusion. I'm tempted to give that a tentative ding because there's been a lot of news out of Europe on cold fusion. Let's see, number 63, more Mars lost. I have no idea what that means. We'll give that a tentative. Well, oh more. I'm sure it meant more of our Mars probes are lost. That would be a bonk then, because I believe that our probes have done very well. In fact, unexpectedly well. In fact, there's been a lot of weather that has actually been cleaning off the solar panels and giving what we've got on Mars right now more power.
+Let's review some predictions that were made last year. That's part of what we do here. Number 54 last year was we figure out the Mayan calendar. I think that's a safe bonk, right? We still don't really know. Number 55, the USA basketball team wins gold, and I believe that's a bonk. I stand, by the way, to be corrected. I'm only going by my own memory, which is increasingly weak. Number 56, earthquake in New Mexico. I think that's a safe bonk, right? Number 57, President Bush loses the election. Well, that'd be a big bonk, wouldn't it? Number 58, Russian, oh my, neo-Nazis release Ebola. That, thank God, is a bonk. Number 59, let's see, Cheney is not the running mate, but instead Condoleezza Rice. Wrong, bonk, didn't happen. Number 60, Bigfoot caught. I believe that's a bonk. Haven't heard the headlines otherwise. Number 61, terrible foreign oil spill. That one is a great big ding. In fact, somewhere here, I've got that story. Unfortunately, I'm not sure where. But Ramona brought that in to me earlier and said, "Hey, Art, this is going to be a great big ding. There has just been a terrible foreign oil spill." Number 62, cold fusion. There are advances in cold fusion. I'm tempted to give that a tentative ding because there's been a lot of news out of Europe on cold fusion. Let's see, number 63, more Mars lost. I have no idea what that means. We'll give that a tentative. Well, oh more. I'm sure it meant more of our Mars probes are lost. That would be a bonk then, because I believe that our probes have done very well. In fact, unexpectedly well. In fact, there's been a lot of weather that has actually been cleaning off the solar panels and giving what we've got on Mars right now more power.
 
 Number 64. Oh boy, is this a bonk? Troops out of Iraq by the end of the year. I don't think that we're going to get troops out of Iraq by the end of the decade. Minus much less the end of the year. Big bonk. 65. Al Qaeda gets stronger. You know, that's an unknown. I couldn't. I can't ding it. I can't bonk it. Nobody really knows the strength of Al Qaeda. There are people saying that we're overestimating Al Qaeda. I've had them on as guests, so I don't know what to do with that. You know what, ding? They probably are stronger with all of the publicity about their activities. I'm going to guess they probably are stronger. Number 66: one third of mankind to be destroyed. Well, that came from a biblical belief, of course, and it's safely a bonk. It's an awful lot of people that have died as a result of this tsunami, but nowhere near a third. Number 67: no terrorism in the U.S. in 2004. Now there's a ding. You know, when you think about it, ding, ding, ding, ding, ding, ding, big ding. I give you a big ding for that because really, there was no major terrorist incident in the U.S., and that would have been a very, very, very unlikely belief in 2003, wouldn't it? In fact, even here in what's left of 2004 and 2005 coming, it's not very easy to predict there will be no terrorism, huh? But surprisingly, shockingly, thus far there has not been. East of the Rockies, you're on the air. Hello.
 
@@ -861,13 +861,13 @@ My, what I really feel is going to come true is I think we are going to have som
 All right. What is the center of your prediction? In other words, where did it get it? Where did it come from? How do you feel that you know this?
 
 [00:51:11] Caller 11 (Matt):  
-Well, I guess because just listening to the over the years, hanging around the waters and everything, and there's a lot of things that go on in the water that nobody hears about.
+Well, I guess because just listening to the- over the years and hanging around the waters and everything, and there's a lot of things that go on in the water that nobody hears about.
 
 [00:51:23] Art Bell:  
 That's for sure.
 
 [00:51:24] Caller 11 (Matt):  
-And last year, there was, you know, my father-in-law. He's passed away, but he was with Ducks Unlimited. He used to go clean up all those birds and everything when they when that stuff happened.
+And last year, there was, you know, my father-in-law. He's passed away, but he was with Ducks Unlimited, and he used to go clean up all those birds and everything when they when that stuff happened.
 
 [00:51:36] Art Bell:  
 Yes.
@@ -978,7 +978,7 @@ Right.
 And the New Madrid Fault seems it runs right through where we're at up here in this area, and a lot of people are talking about it. That's you know that's what all the old timers sitting at the local gas stations and stuff. That's what everybody's talking about, and everybody kind of feels it like we're long overdue.
 
 [00:56:57] Art Bell:  
-Well, I appreciate your call. It's number 69. All right, thank you very much, and again, a very dire prediction. The New Madrid Fault is capable. We know what it's capable of, don't we? And once again, it certainly would be true, or could be true. I better be very careful that an event of this magnitude could affect. Well, it's affected what the Earth's rotation, so it could affect other fault lines. And I guess we're all going to just have to wait and see because we don't really know about these things, do we? Other than sharp predictions by all of you. West of the Rockies, you're on the air.
+Well, I appreciate your call. It's number 69. All right, thank you very much, and again, a very dire prediction. The New Madrid Fault is capable. We know what it's capable of, don't we? And once again, it certainly would be true, or it could be true. I better be very careful that an event of this magnitude could affect. Well, it's affected what the Earth's rotation, so it could affect other fault lines. And I guess we're all going to just have to wait and see because we don't really know about these things, do we? Other than sharp predictions by all of you. West of the Rockies, you're on the air.
 
 [00:57:38] Caller 14 (Kerry):  
 Hello.
@@ -1083,7 +1083,7 @@ And I'm a kind of psychic that you will not find anymore. I divine species split
 Also, it's going to be all right. Cool. It's going to be a new cat then, huh?
 
 [01:01:20] Caller 15 (Alex):  
-Yeah, the most intelligent cat anywhere. It's going to come around late in 2005.
+Yeah, the most intelligent cat anywhere. It's going to come around, around late in 2005.
 
 [01:01:24] Art Bell:  
 Well, cats are very intelligent, anyways.
@@ -1092,7 +1092,7 @@ Well, cats are very intelligent, anyways.
 Oh yeah, but you see, the key to intelligence is using your two front hands, and these cats in South America are cats that use both their front hands. Nobody knows about them yet, but-
 
 [01:01:33] Art Bell:  
-You're telling me some cat is going to come along and it's going to look at its paws. It's going to say to itself, "I can do things with these paws."
+You're telling me some cat is going to come along and it's going to look at its paws. It's going to say to itself, "Hmm, I can do things with these paws."
 
 [01:01:44] Caller 15 (Alex):  
 Right, you hit it right on the head.
@@ -1649,7 +1649,7 @@ Yes, it is.
 Okay.
 
 [01:26:26] Caller 23 (Zena):  
-There's more, but that's only one you can give me.
+There's more, but that's the only one you can give me.
 
 [01:26:29] Art Bell:  
 Well-
@@ -1733,7 +1733,7 @@ I just pictured some volcanoes, which came into play with, I believe, it's predi
 Right.
 
 [01:32:26] Caller 24:  
-However, what they're going to do is they're going to cloud over and cause the earth to cool, which will, in sense, put the weather into a deep freeze. I see it coming, not this winter, but winter for 2005.
+However, what they're going to do is they're going to cloud over and cause the earth to cool, which will, in a sense, put the weather into a deep freeze. I see it coming, not this winter, but winter for 2005.
 
 [01:32:40] Art Bell:  
 Well, there is no question about the fact that volcanoes, when they go off, do cool regions. In fact, the earth, in some cases, so that could well occur. And you're thinking it's going to be a really major thing with not just volcano, as in singular, but plural, perhaps.
@@ -2102,7 +2102,7 @@ What were the specifics of the disturbing dream?
 Well, I just I was sleeping one night, and I don't know. I just have a feeling that they're going to start taking people down there and keeping them captive. It's going to be exposed. It was something like that. It's going to come under public scrutiny.
 
 [01:47:17] Art Bell:  
-All right, sir. Thank you very much. So, you know, there are some urban myths about the Denver Airport. They involve oh, all kinds of things. It's sort of a, I guess, urban legend is right phrase with regard to the Denver Airport. There's just something about it. I had the unusual opportunity to take a full tour of the Denver Airport. Now I'm telling you, ladies and gentlemen, that I went to places and my wife went to places in the Denver Airport the average person never gets to go to. We got to see the secret baggage handling system. It was monitored oh so carefully by electronic panels that were absolutely fascinating. Yes, we saw that. But that's all we saw. I'm Art Bell. This is Ghost to Ghost AM predictions.
+All right, sir. Thank you very much. So, you know, there are some urban myths about the Denver Airport. They involve oh, all kinds of things. It's sort of a, I guess, urban legend is the right phrase with regard to the Denver Airport. There's just something about it. I had the unusual opportunity to take a full tour of the Denver Airport. Now I'm telling you, ladies and gentlemen, that I went to places and my wife went to places in the Denver Airport the average person never gets to go to. We got to see the secret baggage handling system. It was monitored oh so carefully by electronic panels that were absolutely fascinating. Yes, we saw that. But that's all we saw. I'm Art Bell. This is Ghost to Ghost AM predictions.
 
 [01:50:41] Ross Mitchell:  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033, from west of the Rockies. Call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2702,7 +2702,7 @@ All right, I'll put it down. Let's see what happens.
 All right, thank you much.
 
 [02:22:23] Art Bell:  
-All right, thank you, and take care. It's like a big test, you know, where you're hearing from people in every. I think pretty much every category of life. If I've been listening carefully, and I'm pretty good judge, people we're getting them in every category of life out across the country, and they're trying to make. I think this night we're getting a particular group of people who have who really have concentrated, and it's going to be fascinating to see how you do. West of the Rockies, you're on the air. Hi.
+All right, thank you, and take care. It's like a big test, you know, where you're hearing from people in every. I think pretty much every category of life. If I've been listening carefully, and I'm a pretty good judge of people, we're getting them in every category of life out across the country, and they're trying to make. I think this night we're getting a particular group of people who have who really have concentrated, and it's going to be fascinating to see how you do. West of the Rockies, you're on the air. Hi.
 
 [02:22:52] Caller 42 (Jason):  
 Good morning, Art.
