@@ -300,7 +300,7 @@ Well, and that's kind of what I'm wondering, and I hope maybe you or somebody co
 [00:17:33] Art Bell:  
 Oh, there's a million different explanations for it. Thank you very much. A million different explanations, but one possible explanation is that all living things, present and past, have a spirit that can leave the body. This has been a particular point of interest actually for me for some time. Ghosts of the living. What does that mean? If there are really ghosts of the living, as there are certainly of the dead, then it says something fairly profound, I think, about the nature of spirit itself, the nature of the soul itself, doesn't it? It's an area that I would like to see some ghost investigators really bore in on. They tend not to do it, I think, because to them a ghost has to be dead, you know, out of the old living body to be a ghost. Well, I have a different vision of all of this, and it includes the possibility that every living and passed-on soul has a nature of spirit that we don't fully understand yet. But the kind of call we just had, the kind of report we just got, begins to take us down a path of understanding that may buck up against some of the mainstream thinking. If you can call ghosts and stories about ghosts mainstream at all ever, probably not. I'm Art Bell, and this is Ghost to Ghost AM.
 
-[00:19:15] Ross Mitchell:  
+[00:19:15] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:05] Art Bell:  
@@ -741,7 +741,7 @@ Thank you.
 [00:37:43] Art Bell:  
 Take care. Very interesting stuff. Now, but the youngest and the oldest seem to have the best contact with the other side of the veil, and can even perhaps readily communicate. It seems to go away, you know, as the busyness of life and the necessity of living in this world we're in today, and it's no easy world, as we all well know today. You know that takes up all your attention. It closes the opportunity to get through the veil, because you simply don't have time for it. But clear your mind like that young man earlier, or let your mind be young and not yet trained not to see these things, or let your mind be old, in which case it may well be preparing to go on to the next world. And as you get toward the very end, if you're lucky enough to live that long and don't go by a truck, you know, or some other violent method, and you can feel your death coming, then slowly you are indoctrinated from the other side. That would seem to be the case, and that would seem to be what that story was all about. All right, only the best, only the scariest ghost stories need apply. Everybody else can sit at home and listen. This is Ghost to Ghost 2001. I'm Art Bell. Only the very best stories, folks. Otherwise, just sit there and listen to your radio.
 
-[00:39:18] Ross Mitchell:  
+[00:39:18] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295.
 
 [00:39:51] Art Bell:  
@@ -1917,7 +1917,7 @@ Yes, absolutely.
 [01:38:21] Art Bell:  
 All right, stay right there. It's a good place to leave it, where the door opens by itself. I've seen the movies. I know what that means. You go through, and you're a headless guy in a suit. From the high desert. This is Ghost to Ghost AM. I'm Art Bell. Out on
 
-[01:38:59] Ross Mitchell:  
+[01:38:59] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:39:43] Art Bell:  
@@ -2691,7 +2691,7 @@ Sure.
 [02:17:19] Art Bell:  
 All right. Most go to the basement immediately. That's where the dismemberment usually takes place.
 
-[02:17:32] Ross Mitchell:  
+[02:17:32] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:18:28] Art Bell:  
