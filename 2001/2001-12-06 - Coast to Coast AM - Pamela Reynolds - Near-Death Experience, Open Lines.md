@@ -3047,7 +3047,7 @@ If they find it.
 Mm-hmm.
 
 [02:30:38] Art Bell:  
-You're going to write a book. You're writing a book.
+You're going to write a book. You're writing a book?
 
 [02:30:41] Pamela Reynolds:  
 Yes, I am. My book will be available for presentation early in 2002, January, February.
@@ -3056,16 +3056,16 @@ Yes, I am. My book will be available for presentation early in 2002, January, Fe
 What are you going to call it?
 
 [02:30:49] Pamela Reynolds:  
-I'm not sure yet. I'm thinking 15 seconds that changed my life.
+I'm not sure yet. I'm thinking “15 Seconds That Changed My Life.”
 
 [02:30:58] Art Bell:  
 That'd be good.
 
 [02:31:01] Pamela Reynolds:  
-Huh? Or maybe death experience.
+Huh? Or maybe “Death Experience.”
 
 [02:31:03] Art Bell:  
-Yeah, you probably want a title that pretty much says what happened to you somehow or another. Right. Best you can come up with it. I'm sure you'll get lots of suggestions for titles. But we'll get you say it's `pamreynolds.com`. Mm-hmm. Okay, Keith, are you listening? `Pamreynolds.com`, if you'd get that link up, please. Okay, to the phones very quickly. Wildcard line, you're on the air with Pam Reynolds. Hello. Hello.
+Yeah, you probably want a title that pretty much says what happened to you somehow or another. Right. As best you can come up with it. I'm sure you'll get lots of suggestions for titles. But we'll get... you say it's `pamreynolds.com`? Mm-hmm. Okay, Keith, are you listening? `Pamreynolds.com`, if you'd get that link up, please. Okay, to the phones very quickly. Wildcard line, you're on the air with Pam Reynolds. Hello. Hello.
 
 [02:31:31] Caller 15 (Stephanie):  
 Hi.
@@ -3200,10 +3200,10 @@ Thank you for the call. West of the Rockies, you're on the air with Pamela Reyno
 Hi, this is Gary from Redmond. Hey, Art. Thank you for a most extraordinary interview.
 
 [02:37:55] Art Bell:  
-You're very welcome,
+You're very welcome.
 
 [02:37:56] Caller 17 (Gary):  
-Pam. I must congratulate you. I think you have tremendous strength and courage, and I thank you for coming back to tell us your story.
+Pam, I must congratulate you. I think you have tremendous strength and courage, and I thank you for coming back to tell us your story.
 
 [02:38:02] Pamela Reynolds:  
 Thank you, Gary.
