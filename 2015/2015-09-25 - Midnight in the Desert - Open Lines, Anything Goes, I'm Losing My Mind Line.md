@@ -318,7 +318,7 @@ Good.
 My first Skype call. How am I sounding?
 
 [00:31:49] Art Bell:  
-I'm just like you're right here.
+Just like you're right here.
 
 [00:31:52] Caller 6 (Craig):  
 Excellent. Excellent. So I've had the strangest experience I've ever had in my life in August, and I thought maybe you could give me some feedback and let me know how to proceed. Have you got a minute for a story?
@@ -357,7 +357,7 @@ So and I've always told her, look, when I'm gone, you can do anything you want w
 Yes.
 
 [00:33:28] Caller 6 (Craig):  
-So during the summer, I like to get up early and before I go into the office, and I'll stop in at Starbucks with my planner and have a cup of coffee and get ready for the day, usually between 6:30 and 7. So second week of August, I think it was the Wednesday, the twelfth. I am sitting in Starbucks having a cup of coffee. I've ridden my little Honda 250 down in the that morning, and a fellow comes in and he says, " Hey, who's little Honda's that outside?" And I said, " Hey, it's mine." And he said, " Hey, I've got one. You know, this just like that." And so he comes over to the table and he stands there and we chat for a few minutes. And you know how sometimes you just run into somebody and you just have this rapport with them. And I just, I mean, this guy looked like he was maybe in his late twenties, early thirties. And we talked about cars and motorcycles. And in this short conversation we had, he also mentioned. He said, " Yeah," he said, " my grandfather left me a Model A and this bike." And I said, " Oh, that's you know, that's a coincidence because I've got a Model A as well." And I'm thinking, " God, you know, I had to get to know this guy as my soul brother."
+So during the summer, I like to get up early and before I go into the office, and I'll stop in at Starbucks with my planner and have a cup of coffee and get ready for the day, usually between 6:30 and 7. So second week of August, I think it was the Wednesday, the twelfth. I am sitting in Starbucks having a cup of coffee. I'd ridden my little Honda 250 down that morning, and a fellow comes in and he says, "Hey, whose little Honda is that outside?" And I said, " Hey, it's mine." And he said, " Hey, I've got one. You know, this just like that." And so he comes over to the table and he stands there and we chat for a few minutes. And you know how sometimes you just run into somebody and you just have this rapport with them. And I just, I mean, this guy looked like he was maybe in his late twenties, early thirties. And we talked about cars and motorcycles. And in this short conversation we had, he also mentioned. He said, " Yeah," he said, " my grandfather left me a Model A and this bike." And I said, " Oh, that's you know, that's a coincidence because I've got a Model A as well." And I'm thinking, " God, you know, I had to get to know this guy as my soul brother."
 
 [00:34:38] Art Bell:  
 Yeah, yeah.
@@ -369,7 +369,7 @@ You know, somebody that you know that that gets their hands greasy, and we can y
 Yes.
 
 [00:34:48] Caller 6 (Craig):  
-So we talked for a few minutes, and you know, and I've about you know I was going to go get a refill, and my cup is empty. So I stand up by the side table and I said, " Hey, can I get a cup of coffee?" Because he hadn't gone to get one, and he said, " No," he said, " I don't have much time." He said, " I and I really need to be going." He said, " But I need to tell you something." He said, " And I know this is going to sound crazy." He said, " But and I can't tell you how I know, and it's the-" And it was really weird. And he started to get all serious. Look, he right into my eyes, and his tears started to well up at his eyes, and he says, " Do not go to Alaska in October." And I, you know, and I probably go. I'm a geologist. I go work all over the Western U.S. and I go to Alaska five, six, seven times a year. And I don't didn't have a trip planned, but and I kind of laughed. And he said, " You know," he said, " I can't tell you how you know I know this, but I just need to tell you, do not go." And you know, and tears were in his eyes, and he reached out and grabbed around me and gave me a big hug, and he whispered something while he was hugging me, and I was so kind of taken aback. And you know how sometimes when you hear something, and it takes a little while to-I didn't understand what he said. And he let go of me, and said, " Remember that." And he turned and strode towards the door, and I saw him go out the door and past the windows, and I sat there for about ten seconds processing what did he say? And suddenly, I it came to me. He said, " Love you, Grandpa." And
+So we talked for a few minutes, and you know, and I've about you know I was going to go get a refill, and my cup is empty. So I stand up by the side table and I said, " Hey, can I get a cup of coffee?" Because he hadn't gone to get one, and he said, " No," he said, " I don't have much time." He said, " I and I really need to be going." He said, " But I need to tell you something." He said, " And I know this is going to sound crazy." He said, " But and I can't tell you how I know, and it's the-" And it was really weird. And he started to get all serious, looking right into my eyes, and his tears started to well up in his eyes, and he says, " Do not go to Alaska in October." And I, you know, and I probably go. I'm a geologist. I go work all over the Western U.S. and I go to Alaska five, six, seven times a year. And I don't didn't have a trip planned, but and I kind of laughed. And he said, " You know," he said, " I can't tell you how you know I know this, but I just need to tell you, do not go." And you know, and tears were in his eyes, and he reached out and grabbed around me and gave me a big hug, and he whispered something while he was hugging me, and I was so kind of taken aback. And you know how sometimes when you hear something, and it takes a little while to-I didn't understand what he said. And he let go of me, and said, " Remember that." And he turned and strode towards the door, and I saw him go out the door and past the windows, and I sat there for about ten seconds processing what did he say? And suddenly, I it came to me. He said, " Love you, Grandpa." And
 
 [00:36:30] Art Bell:  
 Oh my god! Oh my god!
@@ -1891,7 +1891,7 @@ You bumped it twice tonight at the very beginning of the show. That same song.
 Well, what I actually did was I played the beginning of it, and then I let two minutes of it go, and I played the last part of it, so it would seem complete.
 
 [01:37:27] Caller 23 (Amy):  
-Well, in any event, still it was just the completed out like that. You know the chances of that happening within a two-hour span.
+Well, in any event, still it was just to complete it out like that. You know the chances of that happening within a two-hour span.
 
 [01:37:36] Art Bell:  
 Very small.
