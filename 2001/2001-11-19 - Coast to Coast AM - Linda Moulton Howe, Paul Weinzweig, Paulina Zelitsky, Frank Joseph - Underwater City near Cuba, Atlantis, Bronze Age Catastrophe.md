@@ -365,16 +365,16 @@ Hello. Where are you, Wayne?
 I'm in Anchorage, Alaska.
 
 [00:35:23] Art Bell:  
-Anchorage, and a first time caller at that.
+Anchorage. And a first-time caller at that?
 
 [00:35:25] Caller 5 (Wayne):  
 Absolutely.
 
 [00:35:26] Art Bell:  
-Okay. Welcome. Welcome to you.
+Okay. Welcome.
 
 [00:35:28] Caller 5 (Wayne):  
-Thank you. Welcome back. He, there's, you used to do something. I can only call it rapid fire radio. You had a specific name for it. I can't remember what it was.
+Welcome to you. Thank you. Welcome back. He, there's, you used to do something. I can only call it rapid-fire radio. You had a specific name for it. I can't remember what it was.
 
 [00:35:38] Art Bell:  
 Yeah, we called it Fast Blast. That's where the whole Fast Blast thing came from.
@@ -389,7 +389,7 @@ No, and you know we'll do it one night. Would you like to?
 I would absolutely. It's been a long, like five years or more since I heard it last.
 
 [00:35:53] Art Bell:  
-Yeah, it's just a thing where we, for one hour or half hour or whatever it is, we let people go on the air in rapid fire fashion, and say one sentence.
+Yeah, it's just a thing where we, for one hour or half hour or whatever it is, we let people go on the air in rapid-fire fashion and say one sentence.
 
 [00:36:02] Caller 5 (Wayne):  
 Yeah, exactly.
@@ -398,13 +398,13 @@ Yeah, exactly.
 One sentence, or at least one extremely short paragraph, and no more. Usually one sentence, and it is very, very, very interesting. Yeah, we'll do it one night.
 
 [00:36:12] Caller 5 (Wayne):  
-It is great. We'll do it. Perfect.
+It is great. We'll do it.
 
 [00:36:14] Art Bell:  
-All right.
+Perfect.
 
 [00:36:15] Caller 5 (Wayne):  
-Thanks, sir.
+All right. Thanks, sir.
 
 [00:36:15] Art Bell:  
 Right. Thank you. Wildcard line, you're on the air. Good morning.
@@ -443,7 +443,7 @@ We will have Ed on again shortly. That's all I can tell you. We'll have him on a
 Well, that's great. Thanks a lot, Art. Great to have you back.
 
 [00:37:39] Art Bell:  
-All right, thank you. And it's you can't imagine how good it is. How good it feels to get back. Coming up in a moment is Linda Moulton Howe with breaking news. I repeat, breaking news on Cuba. You're going to want to drop everything you're doing, whatever it is you're doing. Turn your radio up and pay close attention to what's coming up. Right now, I'm going to go away. I'm Art Bell, and this is Coast to Coast AM, roaring through the nighttime once again. With me, Art Bell.
+All right, thank you. And it's you can't imagine how good it is. How good it feels to get back. Coming up in a moment is Linda Moulton Howe with breaking news. I repeat, breaking news on Cuba. You're going to want to drop everything you're doing, whatever it is you're doing. Turn your radio up and pay close attention to what's coming up. Right now, I'm going to go away. I'm Art Bell, and this is Coast to Coast AM, roaring through the nighttime once again with me, Art Bell.
 
 [00:38:15] Art Bell:  
 She has been an investigator for many, many years on this program as well as Dreamland, and she is she's impeccable. Her reports are absolutely impeccable. Here tonight's guest, and she is the guest for this evening, is Linda Moulton Howe. First on the agenda tonight is Cuba. Linda, welcome to the program.
@@ -452,7 +452,7 @@ She has been an investigator for many, many years on this program as well as Dre
 Thank you, Art. Well, I wanted to know if you got to see the Leonid meteor shower Saturday to Sunday.
 
 [00:38:54] Art Bell:  
-You betcha. My wife and I, of course, in Pahrump, Nevada. The skies are relatively dark compared to the rest of the world, in the middle of the desert and clear with low humidity, and it was a perfectly clear night. Oh, Linda, was incredible! It was incredible.
+You betcha. My wife and I, of course, in Pahrump, Nevada. The skies are relatively dark compared to the rest of the world, in the middle of the desert and clear with low humidity, and it was a perfectly clear night. Oh, Linda, it was incredible! It was incredible.
 
 [00:39:09] Linda Moulton Howe:  
 Same here. It was crystal clear. There wasn't a cloud. And at one point between four and five, I was counting at least eighty to ninety in the hour. And at one point, there were five trails all in the sky at the same time, followed by wish, wish, wish, wish.
