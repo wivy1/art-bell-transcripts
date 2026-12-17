@@ -21,13 +21,13 @@ Oh, top of the hour. Top of the hour. Zeph Daniel's going to be here, and it's g
 
 That this was a very interesting email I got from one of you out there. Hey, Art, I'm listening to your show on the Streamlink right now. Oh, by the way, that reminds me, I didn't bring it in here, but you know, every now and then HBO and Showtime and all of those services they have, you know, free weekends, right? So you can get a sample of what they've got, and they put all their best movies forward, your best foot, right, on that weekend, and then they hope you order. Well, we're going to do something like that on Streamlink. Streamlink is the service that allows you to download programs, listen to programs. It's pretty cool. And I'm being handed something here. Okay, here it is. Yeah, the stream. I knew what it was anyway. This is Ramona handed me the Streamlink announcement. So I'm not going to go through all this. It's free next weekend. We're doing a free Streamlink weekend, so it'll give you a chance if you wish to sample all the goodies that those who do pay for Streamlink get. It amounts to about I don't know 15 cents a day or something. It's not much. Anyway, this gentleman was listening on Streamlink, and he writes, " I'm compelled to let you know the results from some experiments I did. You remember the show we did about plants?" Well, he says. So I sent love to one plant, and I sent hate to the other. This was now several months ago. Real hate. I had taken two healthy starts from the same plant, put them in water in my kitchen window. Every time I went to the sink, I'd send a nice, loving, encouraging thought to one plant on the left, and a hateful, discouraging, death thought to the right one. Within two weeks, the plant on the right was deader than a doornail, and the one on the left, it was flourishing. I frankly thought the whole thing was pretty profound. What do you think, Terry? Well, Terry, I think it is profound, and I think it's real, and I think that the guests that we've had on the program on this particular subject are dead on. I mean, there's a lot about plants and animals that we don't understand. We don't know about it. We just don't know. So, you know, there's a lot about our minds we don't know, and obviously, your mind has the ability to communicate in some manner with a plant, some way that we don't understand, may never understand in my lifetime. It's quantum. It's at the quantum level, certainly, but I don't give it a try yourself if you can, if you want to risk Killing one of your plants to prove it to yourself, it would be murder, but you could do it. All right, we've got a heck of a show ahead. Open lines coming right up. Stay right where you are.
 
-[00:21:24] Ross Mitchell:  
+[00:21:24] Ross Mitchell (recording):  
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
 
 [00:22:35] Art Bell:  
 Right, everybody, listen very carefully. The numbers are a little different on the weekend, and we're about to go into open lines. So, if it applies to you, here it comes.
 
-[00:22:43] Ross Mitchell:  
+[00:22:43] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903.
 
 [00:23:42] Art Bell:  
@@ -483,7 +483,7 @@ I don't think it's. I think manhood has a lot more to do with your mental state 
 [00:42:46] Art Bell:  
 You think so? Okay, all right. Thank you very much for the call, and good luck in your new life. We'll have a guest, Zeph Daniel, coming up right after the news break at the top of the hour from the High Desert in the middle of the night, which is where we do our very best work. You're listening to Coast to Coast AM.
 
-[00:44:51] Ross Mitchell:  
+[00:44:51] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:32] Art Bell:  
@@ -741,7 +741,7 @@ Well, it was a long time. I mean, they-they just after that, my life was totally
 [01:04:40] Art Bell:  
 All right, hold tight, right there, Zeph. We're at the bottom of the hour. Zeph Daniel is my guest from the High Desert in the Darkness, Coast to Coast AM.
 
-[01:06:01] Ross Mitchell:  
+[01:06:01] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:42] Art Bell:  
@@ -969,7 +969,7 @@ Very short time.
 [01:26:05] Art Bell:  
 Yeah. All right, Zeph. Listen, hold on. We're here at the top of the hour, so take a break. This is some pretty wild stuff, and this is one of those programs you can listen to, and you know definitely make your own decisions about. Actually, they're all that way. It is the unusual we deal with on this program. I'm Art Bell.
 
-[01:28:40] Ross Mitchell:  
+[01:28:40] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell
 
 [01:29:21] Art Bell:  
@@ -1233,7 +1233,7 @@ All those things stopped happening.
 [01:47:30] Art Bell:  
 Zeph, hold tight. We're going to go to the phones pretty quickly with Zeph Daniel, and I'm going to let you ask questions. He's a very interesting man in a whole lot of different ways. And I suppose the initial thing is, well, he's crazy. Well, you know what? Listen more carefully. Maybe he's not. I'm Art Bell.
 
-[01:49:19] Ross Mitchell:  
+[01:49:19] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222, to talk with Art Bell from East of the Rockies, call toll free at 1-800-825-5033. From West of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:00] Art Bell:  
@@ -1593,7 +1593,7 @@ All right. Okay.
 [02:09:17] Art Bell:  
 All right. Good. Zeph and his wife are my guests at the moment. I'm Art Bell. This is Coast to Coast AM.
 
-[02:11:12] Ross Mitchell:  
+[02:11:12] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:54] Art Bell:  
@@ -1911,7 +1911,7 @@ Well, and that was her suggestion.
 [02:31:10] Art Bell:  
 All right. What was happening? Hold on for a moment. Not 72 hours, but just a very few less, and we'll be right back. I'm Art Bell, and this is Coast to Coast AM, like a freight train through the night.
 
-[02:32:11] Ross Mitchell:  
+[02:32:11] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at 1-775-727-1295. The first time caller line is 1-775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903.
 
 [02:33:31] Art Bell:  
