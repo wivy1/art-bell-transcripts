@@ -118,20 +118,20 @@ Thanks, Art.
 [00:17:57] Art Bell:  
 Right, east of the Rockies, you're on the air. Cheerio.
 
-[00:18:00] Caller 2 (Bob):  
+[00:18:00] Caller 2:  
 Good morning, Art.
 
 [00:18:01] Art Bell:  
 Yes, good morning. Where are you?
 
-[00:18:03] Caller 2 (Bob):  
+[00:18:03] Caller 2:  
 I'm in Myrtle Beach, South Carolina.
 
 [00:18:05] Art Bell:  
 Okay.
 
-[00:18:06] Caller 2 (Bob):  
-This guy, this is short. I'm Bob. Says I've studied a little bit about this global warming effect, and all. I've always wondered with the holes appearing over the poles, if this is just some effect of the majesty of the Earth and releasing these chlorofluorocarbon gases into interstellar space, and then contracting back, basically moving and adding as like a pop-off valve situation. And I've not yet found any information whatsoever to back up anything of that thought. But seems to me through the millennium of the Earth's history itself, through the volcanism that's happened, that we would have had some major things happened in the past, and the Earth would have not renewed itself as it has. But just a thought.
+[00:18:06] Caller 2:  
+Just a short hypothesis. I've studied a little bit about this global warming effect, and all. I've always wondered with the holes appearing over the poles, if this is just some effect of the majesty of the Earth and releasing these chlorofluorocarbon gases into interstellar space, and then contracting back, basically moving and adding as like a pop-off valve situation. And I've not yet found any information whatsoever to back up anything of that thought. But seems to me through the millennium of the Earth's history itself, through the volcanism that's happened, that we would have had some major things happened in the past, and the Earth would have not renewed itself as it has. But just a thought.
 
 [00:18:52] Art Bell:  
 That's what we're all about, right here, serious thoughts. Thank you very much. You take care. From the high desert, I'm Art Bell, and this is Coast to Coast AM. Oh, by the way, there's a new Mars face or an old Mars face? A new one to us. We're going to be talking about it next hour. It's going to be interesting.
@@ -1347,7 +1347,7 @@ Right.
 Now, what do you conclude from that?
 
 [01:35:08] Michael C. Luckman:  
-Well, it was more than that actually, because there was change in the instrumentation. Yes. NASA put out something like a 375-page report on it, and they had absolutely no explanation for how the instrumentation and several different factors on the instruments had changed, and that wasn't done by us. So how did that occur? And it happened in the same at the same point at which there was a swarm of these what the serried of these is two mile across circular objects.
+Well, it was more than that actually, because there was change in the instrumentation. Yes. NASA put out something like a 375-page report on it, and they had absolutely no explanation for how the instrumentation and several different factors on the instruments had changed, and that wasn't done by us. So how did that occur? And it happened in the same at the same point at which there was a swarm of these what Sereda believes is two-mile-across circular objects.
 
 [01:35:42] Art Bell:  
 That's right. Yes. So you think that I mean, what speculate for me? Do you think that we were in the process of, in your opinion, discovering something that they did not wish for us to discover?
@@ -2239,7 +2239,7 @@ I have heard them. I have heard them. Two scientists recently just made some kin
 Pole shift would be really bad. Really, very bad. Yeah. East of the Rockies, you're on the air with Michael C. Luckman. Hi.
 
 [02:32:50] J.C. (recording):  
-Hello. Hello. I want to say, who are you, Mister? Who are you, an atheistic, drug abusing hippie, New Ager, to come and tell us to usurp six thousand years of truth and light from the Bible. Call us Bible thumpers. Listen to this. I love the Bible. I thumb the Bible. I live by the Bible. And if you want to know about hell, you tell me about hell. Hell is not a Star Trek black hole. Hell is the pits of boiling sewage where your skin is pulled from your face and you are dumped into the boiling sewage. And spiders crawl over your bodies and snakes and every orifice of your body will cover you. If that's what you want more, you want more. That is hell. You know nothing of hell. More J C.
+Hello. Hello. I want to say, who are you, Mister? Who are you, an atheistic, drug abusing hippie, New Ager, to come and tell us to usurp six thousand years of truth and light from the Bible. Call us Bible thumpers. Listen to this. I love the Bible. I thump the Bible. I live by the Bible. And if you want to know about hell, you tell me about hell. Hell is not a Star Trek black hole. Hell is the pits of boiling sewage where your skin is pulled from your face and you are dumped into the boiling sewage. And spiders crawl over your bodies and snakes and every orifice of your body will cover you. If that's what you want more, you want more. That is hell. You know nothing of hell. More J C.
 
 [02:33:32] Art Bell:  
 Give us more. I've always wanted to know what your hell boiling pits of sewage. I remember that.
