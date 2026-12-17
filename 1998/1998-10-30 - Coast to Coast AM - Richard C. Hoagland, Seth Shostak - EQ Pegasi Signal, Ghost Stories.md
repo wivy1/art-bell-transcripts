@@ -776,7 +776,13 @@ Exactly. Now, then he complained that the SETI League wasn't interested in verif
 He's anonymous, yes.
 
 [01:08:59] Seth Shostak:  
-Exactly. All right. Then next thing he does is he puts a plot on this site, a JIF file, or is it a GIF file?
+Exactly.
+
+[01:09:00] Art Bell:  
+All right.
+
+[01:09:00] Seth Shostak:  
+Then next thing he does is he puts a plot on this site, a JIF file, or is it a GIF file?
 
 [01:09:06] Art Bell:  
 I always call it a GIF file, but it's really JIF. I'm always corrected about it.
