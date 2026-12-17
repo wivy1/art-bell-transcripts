@@ -5,19 +5,25 @@
 **Topic:** Jonathan Reed Update  
 
 [00:00:45] Art Bell:  
-From the high desert and the great American Southwest, I bid you good evening, good morning, whatever the case may be, wherever you are across this great land of ours, and frankly worldwide. This is Coast to Coast AM, and I'm Art Bell, and I thought this music would be most appropriate to open this hour with, rather than my theme, because folks, this is how it all began. Somebody sent me a fax which said, "Want to take a ride?" And that and the movie, of course, that inspired want to take a ride, with Jodie Foster, Contact. Anyway, what we're going to be talking about tonight in the first hour is probably the single most controversial alien contact story in modern times. Not understated, that of Doctor Jonathan Reed and the alien in the freezer story, and that, of course, understates what we're talking about. But in a moment, in case you've never heard it, we'll get underway, recap, and then tell you what's new. Yes, that's how it all began. A fax and said, "Do you want to take a ride? Want to take a ride?" And that was sent to me by Robert Raith in behalf of Dr. Jonathan Reed, who had the experience. And Robert, good morning.
+From the high desert and the great American Southwest, I bid you good evening, good morning, whatever the case may be, wherever you are across this great land of ours, and frankly worldwide. This is Coast to Coast AM, and I'm Art Bell, and I thought this music would be most appropriate to open this hour with, rather than my theme, because folks, this is how it all began. Somebody sent me a fax which said, "Want to take a ride?" And that and the movie, of course, that inspired "Want to take a ride?" with Jodie Foster, Contact. Anyway, what we're going to be talking about tonight in the first hour is probably the single most controversial alien contact story in modern times. Not understated, that of Doctor Jonathan Reed and the alien in the freezer story, and that, of course, understates what we're talking about. But in a moment, in case you've never heard it, we'll get underway, recap, and then tell you what's new. Yes, that's how it all began. A fax that said, "Do you want to take a ride? Want to take a ride?" And that was sent to me by Robert Raith on behalf of Dr. Jonathan Reed, who had the experience. And Robert, good morning.
 
 [00:02:41] Robert Raith:  
 Good morning, Art. How are you?
 
 [00:02:42] Art Bell:  
-I am just fine. And again, I want to thank you for beginning it all with that fax. Yes, you are, Dr. Reed. Are you there?
+I am just fine. And again, I want to thank you for beginning it all with that fax.
+
+[00:02:49] Robert Raith:  
+Thank you, Art.
+
+[00:02:50] Art Bell:  
+Dr. Reed, are you there?
 
 [00:02:52] Jonathan Reed:  
 Yes, sir. How you doing, Art?
 
 [00:02:54] Art Bell:  
-I'm fine. As I said at the beginning of the show, this is the most controversial alien contact story of modern times. There's no question about that. In the last couple decades, you have the most controversial story to tell, and I'm going to ask you to do something that is very painful for you, Doctor, in a short one-on-one kind of way. Run through. There are obviously there are a lot of people out there who haven't heard it yet, so we're not going to be able to do justice to it tonight. But if you would, from the beginning through the end, in the next oh sixteen minutes, give us the story, and then in the second half hour, we'll catch up with what's new.
+I'm fine. As I said at the beginning of the show, this is the most controversial alien contact story of modern times. There's no question about that. In the last couple decades, you have the most controversial story to tell, and I'm going to ask you to do something that is very painful for you, Doctor, in a short one-on-one kind of way. Run through. There are obviously there are a lot of people out there who haven't heard it yet, so we're not going to be able to do justice to it tonight. But if you would, from the beginning through the end, in the next, oh, 16 minutes, give us the story, and then in the second half hour, we'll catch up with what's new.
 
 [00:03:38] Jonathan Reed:  
 Okay. Well, my event took place in the Pacific Northwest, Washington State area, in the Cascade Mountain Range, and what happened was in October, mid-October of 1996, I decided that I would take a hike, a day hike, with my dog Susie, which is a golden retriever, and we'd take a ride up into the mountains, some 60 miles east of Seattle, approximately 15 miles northeast of Snoqualmie Pass. That's in the Wilderness Lakes area for a great day hike. We had done this many times before. I took a pack with a few day rations, a little dog food, a couple of cameras because occasionally we'd find wildlife, and it's just a beautiful, pristine area. We took off and-
@@ -38,7 +44,7 @@ Yes, sir.
 All right, proceed.
 
 [00:04:50] Jonathan Reed:  
-Anyway, we parked the car and started off walking up some trails for about an hour and a half, and we decided to take a less beaten path, a separate trail, and after walking for another probably fifteen twenty minutes, all of a sudden my dog took off running. As she did, would occasionally take off after raccoons and squirrels, you know, dog stuff.
+Anyway, we parked the car and started off walking up some trails for about an hour and a half, and we decided to take a less beaten path, a separate trail, and after walking for another probably 15, 20 minutes, all of a sudden my dog took off running, as she did occasionally. She would occasionally take off after raccoons and squirrels, you know, dog stuff.
 
 [00:05:21] Art Bell:  
 Sure.
@@ -47,10 +53,10 @@ Sure.
 And barking wildly, and I didn't think much of it at the time. But soon after that, the barking tone changed. It changed to an angry sound, almost like she had found something that may have been a predator.
 
 [00:05:38] Art Bell:  
-She was over a rise from you, correct? She was totally out of sight.
+She was over a rise from you, correct?
 
 [00:05:42] Jonathan Reed:  
-All right, over a rise, probably close to 300, 400 feet in front of me.
+She was totally out of sight. All right, over a rise, probably close to 300, 400 feet in front of me.
 
 [00:05:47] Art Bell:  
 Oh, okay.
@@ -71,7 +77,7 @@ Well, that was the first part of the encounter. In other words, you hit this cre
 I hit it hard enough to knock it four and a half, five feet back and split its skull open, approximately one and a half by one inches.
 
 [00:08:07] Art Bell:  
-You know, a lot of people have criticized you for that, for hitting the creature. But I'll tell you right now, a lot of pet owners would have done precisely the same thing without even thinking about it, just reaction.
+You know, a lot of people have criticized you for that, for hitting the creature. But I'll tell you right now, a lot of pet owners would have done precisely the same thing without even thinking about it, just reaction to it.
 
 [00:08:20] Jonathan Reed:  
 And there was no question that the sight of my dog Susie being literally torn in half, without any question, was one of the worst things I have ever seen in my life.
@@ -89,7 +95,7 @@ Right.
 It's really hard to imagine unless you saw this in your own vicinity in front of your own eyes.
 
 [00:08:55] Art Bell:  
-Armchair contactees. Anyway. So then you sat there for a hundred, virtually in shock,
+Armchair contactees. Anyway. So then you sat there for a hundred, virtually in shock.
 
 [00:09:02] Jonathan Reed:  
 And I began to get sick and very violently sick. I threw up. I-
@@ -98,7 +104,13 @@ And I began to get sick and very violently sick. I threw up. I-
 You were hyperventilating.
 
 [00:09:10] Jonathan Reed:  
-I was hyperventilating. I saw that the videotape. I couldn't catch my breath. I tried to stand. I would fall to the ground. I was not in control of most of my bodily functions. But to make a short story out of the long, I tried to regain my composure, which took a long time. And while I had the time to literally lay there on the ground, I had time to look at what I had hit, realizing that it was not a child, realizing that it was not a figment of my imagination, that in fact it was a being like nothing I had ever seen before.
+I was hyperventilating.
+
+[00:09:11] Art Bell:  
+I saw that in the videotape.
+
+[00:09:12] Jonathan Reed:  
+I couldn't catch my breath. I tried to stand. I would fall to the ground. I was not in control of most of my bodily functions. But to make a short story out of the long, I tried to regain my composure, which took a long time. And while I had the time to literally lay there on the ground, I had time to look at what I had hit, realizing that it was not a child, realizing that it was not a figment of my imagination, that in fact it was a being like nothing I had ever seen before.
 
 [00:09:53] Art Bell:  
 Dead, you thought?
@@ -107,10 +119,10 @@ Dead, you thought?
 Dead, absolutely.
 
 [00:09:56] Art Bell:  
-Then you also finally had time to notice an object hovering in the woods nearby, which we call the obelisk. A lot of people think, and I thought originally that it was some sort of transport craft, but obviously it wasn't big enough for that. A hovering obelisk-is that fair? Yeah, not obelisk. Sort of a-I don't know. How do you describe it?
+Then you also finally had time to notice an object hovering in the woods nearby, which we call the obelisk. A lot of people think, and I thought originally that it was some sort of transport craft, but obviously it wasn't big enough for that. A hovering obelisk- is that fair? Yeah, not obelisk. Sort of a- I don't know. How do you describe it?
 
 [00:10:16] Jonathan Reed:  
-Well, we coined the name obelisk because it's a marquee-type, diamond-shaped, laying it on its side. It was approximately four feet wide, two and a half to three feet high, and about nine, nine and a half feet long
+Well, we coined the name obelisk because it's a marquise-type, diamond-shaped, laying it on its side. It was approximately four feet wide, two and a half to three feet high, and about nine, nine and a half feet long.
 
 [00:10:31] Art Bell:  
 And hovering in midair?
@@ -122,13 +134,13 @@ Hovering in midair approximately 38 inches off of the ground.
 You got the guts and you walked up and touched that thing.
 
 [00:10:40] Jonathan Reed:  
-Yes, I heard this at first. I heard this sound, this harmonic sound through the woods. I at first thought it was another hiker or camper, and I thought these guys can help me because I really needed some help because I was so sick, I could barely move, and I was excited about the fact that maybe this was another camper. I ran to where this sound was, and I could not find anything at first. Finally, out of the woods, I saw what looked like a mirage, like a shimmering through the trees, right. Where the trees actually looked like they were bending a little bit in the light, but in fact what I was looking at was the other side. On the other side of this grove of trees was this object, and I finally got strength enough to walk up to it, take a look, and actually fell against this hovering craft. And as I did so, I burned my hand like you would burn it if you touched dry ice. It was extremely cold.
+Yes, I heard this at first. I heard this sound, this harmonic sound through the woods. I at first thought it was another hiker or camper, and I thought these guys can help me because I really needed some help because I was so sick, I could barely move, and I was excited about the fact that maybe this was another camper. I ran to where this sound was, and I could not find anything at first. Finally, out of the woods, I saw what looked like a mirage, like a shimmering shape through the trees, right, where the trees actually looked like they were bending a little bit in the light, but in fact what I was looking at was the other side. On the other side of this grove of trees was this object, and I finally got strength enough to walk up to it, take a look, and actually fell against this hovering craft. And as I did so, I burned my hand like you would burn it if you touched dry ice. It was extremely cold.
 
 [00:11:44] Art Bell:  
 Gotcha.
 
 [00:11:44] Jonathan Reed:  
-And its consistency was that of like granite or marble, hard as stone, shiny with a almost a fibrous look underneath the shiny surface, but absolutely solid, though.
+And its consistency was that of like granite or marble, hard as stone, shiny with a- almost a fibrous look underneath the shiny surface, but absolutely solid, though.
 
 [00:12:02] Art Bell:  
 And you took photographs not only of this alien with the we thought fatal wound, but of the obelisk as well. Yeah, we have those photographs on the website tonight, as we have had them before, and you can see this creature, folks, and you can see the obelisk. At any rate, you remained there for a period of time. Finally, you decided to take this creature with you. Why did you do that, by the way?
@@ -158,7 +170,7 @@ What kind of car?
 Yeah, had a Jeep Grand Cherokee.
 
 [00:14:10] Art Bell:  
-So you put it in the back of the Jeep.
+So you put it in the back of the Jeep?
 
 [00:14:11] Jonathan Reed:  
 I threw it in the back of the Jeep, closed the door, and got in and decided to try to get home before I was, you know, going to be completely sick.
@@ -167,19 +179,19 @@ I threw it in the back of the Jeep, closed the door, and got in and decided to t
 You made it home okay?
 
 [00:14:24] Jonathan Reed:  
-I stopped along the way to get out and relieve myself from time to time. But I got home, drove in my carport, and sat there for about fifteen minutes, imagining that maybe this was an illusion. Maybe none of this had happened. Maybe I had made this up in my mind, and it was just a bad dream. When I looked in the rearview mirror, I could see the thermal blanket in the back of my Jeep, and I knew it wasn't.
+I stopped along the way to get out and relieve myself from time to time. But I got home, drove in my carport, and sat there for about 15 minutes, imagining that maybe this was an illusion. Maybe none of this had happened. Maybe I had made this up in my mind, and it was just a bad dream. When I looked in the rearview mirror, I could see the thermal blanket in the back of my Jeep, and I knew it wasn't.
 
 [00:14:54] Art Bell:  
 So you took that creature ultimately and put it where?
 
 [00:14:59] Jonathan Reed:  
-I took the creature out of the jeep and put it in my garage, which was next to my carport, in a freezer, a crypt freezer, like a coffin freezer.
+I took the creature out of the Jeep and put it in my garage, which was next to my carport, in a freezer, a crypt freezer, like a coffin freezer.
 
 [00:15:11] Art Bell:  
-One of those long freezers. I've got one too. Right.
+One of those long freezers. I've got one too.
 
 [00:15:13] Jonathan Reed:  
-Which was semi-empty, 99 percent empty at the time. I didn't put it in there with my steaks and roasts, but-
+Right, which was semi-empty, 99% empty at the time. I didn't put it in there with my steaks and roasts, but-
 
 [00:15:21] Art Bell:  
 You didn't. You didn't have any steaks and roasts in there.
@@ -197,7 +209,7 @@ But I put it in there and I closed the door, locked it, and went in the house. A
 I indeed have. Not many people have seen the videotape. A lot have seen the stills. You also took still photographs of the creature as well as the obelisk. One question people always have is how would you have the presence of mind to take photographs of the creature and the obelisk on the scene?
 
 [00:16:59] Jonathan Reed:  
-Well, probably the only thing I can actually say to that is I knew I had my cameras with me. Photography was a semi hobby with me, and I thought, here is this thing I can't move in the middle of the woods, this big stone floating I couldn't believe, and I thought if I can photograph this, at least I will be able to know that I wasn't going insane.
+Well, probably the only thing I can actually say to that is I knew I had my cameras with me. Photography was a semi-hobby with me, and I thought, here is this thing I can't move in the middle of the woods, this big stone floating object that I couldn't believe, and I thought if I can photograph this, at least I will be able to know that I wasn't going insane.
 
 [00:17:24] Robert Raith:  
 You know, with many of the very strange things that have happened with extraterrestrials and UFOs, the interesting thing that always fascinates me is when people say, "How could you have the presence of mind?" When many of these people would turn around and say, "Well, gee, if I only had my camera, I would have taken a picture of it."
@@ -218,10 +230,10 @@ And a lot of this evidence is absolutely undeniable.
 Well, the photographs are what they are, and I've got to tell you, after all this time, nary one person. There have been a lot of complaints, but nobody has shot a hole in it. Nobody has shot a hole in it. So we'll finish up this story and tell you what's new coming up next. My guest is Dr. Jonathan Reed from Parts Unknown, and Robert Raith from the high desert. I'm Art Bell.
 
 [00:19:30] Ross Mitchell:  
-Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to-
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:15] Art Bell:  
-...Raith and Dr. Jonathan Reed, and the story of the most controversial alien encounter in modern times. All right, back now to Dr. Jonathan Reed and Robert Raith, and let's finish up because I think we can do it pretty quickly. You took photographs of the creature of the obelisk; they're on my website right now. And in addition, Doctor, picking it up, you've got this thing in the freezer. You pull it out, you take photographs of it, and then what? What happens? You put it back in the freezer.
+With Robert Raith and Dr. Jonathan Reed, and the story of the most controversial alien encounter in modern times. All right, back now to Dr. Jonathan Reed and Robert Raith, and let's finish up because I think we can do it pretty quickly. You took photographs of the creature of the obelisk; they're on my website right now. And in addition, Doctor, picking it up, you've got this thing in the freezer. You pull it out, you take photographs of it, and then what? What happens? You put it back in the freezer.
 
 [00:20:45] Jonathan Reed:  
 Yeah. Put it back in the freezer. And to get to, I think the point you are getting to is approximately three and a half days after I had brought it home. I went out to the garage to basically get ready to show this. I had been showing this to several people.
@@ -236,10 +248,10 @@ My frozen stiff. Yeah. And I had made arrangements to show it to somebody who ha
 But it wasn't rats, was it?
 
 [00:21:46] Jonathan Reed:  
-I went to investigate, and I found that the sound was coming from within the freezer. And I thought, oh, you know, maybe they've not a hole inside. And without thinking, I just opened the top of the freezer. Yeah. And to my surprise, my creature sat up and looked right at me and let out a scream that basically forced me back away from the freezer.
+No, it wasn't. I went to investigate, and I found that the sound was coming from within the freezer. And I thought, oh, you know, maybe they've gnawed a hole inside. And without thinking, I just opened the top of the freezer. Yeah. And to my surprise, my creature sat up and looked right at me and let out a scream that basically forced me back away from the freezer.
 
 [00:22:13] Art Bell:  
-We have that, and that's actually recorded on audio tape. That scream, isn't it?
+We have that, and that's actually recorded on audiotape. That scream, isn't it?
 
 [00:22:16] Jonathan Reed:  
 I also have it. Yeah. In case you wanted it.
@@ -263,10 +275,10 @@ Yeah, but still, for effect, though not recorded at that instant. Here is the sc
 No, definitely not me either. But at that moment, I realized I had something that was alive and very injured, and I was again very afraid. And it took a great deal of courage to go back in there with my friend and again see this thing sit up and scream, but it was moving very slowly at this time.
 
 [00:23:26] Art Bell:  
-Well, it was frozen,
+Well, it was frozen, half frozen.
 
 [00:23:27] Jonathan Reed:  
-Half frozen. And it had a wound in its head.
+And it had a wound in its head.
 
 [00:23:29] Art Bell:  
 That's right.
@@ -290,7 +302,7 @@ And yeah, this is something that people don't know about. It actually shows earl
 Right. The original video that I shot in my house of unwrapping the creature and basically documenting it, I felt was a dead piece of meat at that time. Somebody brought it to our attention a few days before the Laughlin International UFO conference and brought me a tape showing me that in fact the creature not only blinked but his head moves, his whole facial muscles move and change shape.
 
 [00:24:37] Art Bell:  
-But I can understand a, you would not have noticed that, and b, that that should be true since the creature was still alive. I mean, it's that simple, right?
+But I can understand, A, you would not have noticed that, and B, that that should be true since the creature was still alive. I mean, it's that simple, right?
 
 [00:24:46] Robert Raith:  
 The reaction in Laughlin was one of complete shock, and you have to understand that I saw this tape the night before we spoke, and I just about fell out of my chair.
@@ -314,16 +326,16 @@ All right. Fine.
 But I didn't think I had any video at that point of the creature being alive.
 
 [00:25:13] Art Bell:  
-Well, when you've got a camera running, you discover a lot of stuff later. I mean, that's just the way it is. All right. So anyway, how did this creature finally, or did it finally expire? In other words,
+Well, when you've got a camera running, you discover a lot of stuff later. I mean, that's just the way it is. All right. So anyway, how did this creature finally, or did it finally expire? In other words-
 
 [00:25:24] Jonathan Reed:  
-Well, it didn't. What finally happened is through the process of elimination, not necessarily the most intelligent of processes. We tried to find somebody to help us. We tried to go through the process of calling people and finding out what to do with this thing. What if you had this? And we found that our house had been gone through. That our we were being followed by infamous vehicles. We had been run off the road twice. And through all of this, we were trying to gather some kind of idea again what to do. And in the end, what happened was my house was torn apart literally, boards out of the walls and the floors and holes everywhere, and the freezer taken out of my garage, the door ripped out of the side of my garage to get the freezer out, and nobody.
+Well, it didn't. What finally happened is through the process of elimination, not necessarily the most intelligent of processes. We tried to find somebody to help us. We tried to go through the process of calling people and finding out what to do with this thing. What if you had this? And we found that our house had been gone through. That our- we were being followed by infamous vehicles. We had been run off the road twice. And through all of this, we were trying to gather some kind of idea again what to do. And in the end, what happened was my house was torn apart literally, boards out of the walls and the floors and holes everywhere, and the freezer taken out of my garage, the door ripped out of the side of my garage to get the freezer out, and no body.
 
 [00:26:24] Art Bell:  
 So that creature is in somebody else's hands now, and it may, for all we know, still be alive.
 
 [00:26:33] Jonathan Reed:  
-Well, I think it is still alive because I had some other evidence that I wrote in our book that in fact when I went into the garage, I saw some footprints from this small creature going toward the wall, stopping, and I believe it dimensionally shifted. So I believe it got-
+Well, I think it is still alive because I had some other evidence that I wrote in our book that in fact when I went into the garage, I saw some footprints from this small creature going toward the wall, stopping, and I believe it dimensionally shifted. So I believe it got away.
 
 [00:27:02] Art Bell:  
 Well, of course, that's supposition on your part. With the freezer gone and with the house ransacked, that part has to be supposition.
@@ -341,13 +353,13 @@ Absolutely.
 I mean, you had a practice going.
 
 [00:27:21] Jonathan Reed:  
-Yes, I was working as a research physician, psychologist at the current university that I was at, and that is all gone. My life was taken from me,
+Yes, I was working as a research physician, psychologist at the current university that I was at, and that is all gone. My life was taken from me.
 
 [00:27:32] Art Bell:  
 And you've been on the run since then, haven't you? You still are basically on the run.
 
 [00:27:37] Jonathan Reed:  
-On and off, less now that we've gone public, thanks to people like you. It the problems, other than occasionally, we have come up again against some pretty hard times. A year ago, I was shot in a parking lot after giving a lecture in San Diego. A few days before, I consider that to be fairly serious.
+On and off, less now that we've gone public, thanks to people like you. It has lessened some of the problems, other than occasionally, we have come up again against some pretty hard times. A year ago, I was shot in a parking lot after giving a lecture in San Diego a few days before. I consider that to be fairly serious.
 
 [00:28:05] Art Bell:  
 I'd consider it to be real serious. It sure would keep my feet moving.
@@ -356,10 +368,10 @@ I'd consider it to be real serious. It sure would keep my feet moving.
 With ongoing problems being followed, with ongoing problems with computers being taken down, people's houses being broken into, people being beat up for talking about my information, I'd say it's an ongoing problem.
 
 [00:28:25] Art Bell:  
-Yeah, so would I, Robert. How have you fared through this? Have suffered any of the same problems, Doctor Reed?
+Yeah, so would I. Robert, how have you fared through this? Have you suffered any of the same problems Dr. Reed has?
 
 [00:28:32] Robert Raith:  
-Have I've some threats, but a lot of problems with any kind of communication that I have-telephone, cell phone, computer, everything. When I got back from Laughlin, I found that somebody had taken, had broken into my place, basically, and taken the top of my computer off and messed around inside. So it's an ongoing problem with these people. What they're looking for or how they're doing it-it's psychological, and it's done to create such incredible amounts of stress.
+I've some threats, but a lot of problems with any kind of communication that I have-telephone, cell phone, computer, everything. When I got back from Laughlin, I found that somebody had taken, had broken into my place, basically, and taken the top of my computer off and messed around inside. So it's an ongoing problem with these people. What they're looking for or how they're doing it-it's psychological, and it's done to create such incredible amounts of stress.
 
 [00:29:12] Art Bell:  
 Maybe they think one of you has evidence that you have not yet talked about or turned over or made public.
@@ -374,7 +386,7 @@ The Link. Yeah, we've got a photo of that on the website too.
 Yes, and I've had that analyzed and stored away, and I no longer have control of that item. I'm going to make that perfectly clear that I do not have that with me. But some people think that they can get that information out of me, and they have tried several times. And again, we have hard evidence. Hard evidence that can be viewed. Hard evidence that can be seen. That's been looked at by other people. That has been analyzed. That this is some type of a controller of sorts.
 
 [00:30:07] Art Bell:  
-All right, you-you've got a website, and obviously the latest information is going to be up there. And you've finally written a book. Yeah. Called Link: An Extraterrestrial Odyssey.
+All right, you've got a website, and obviously the latest information is going to be up there. And you've finally written a book. Yeah. Called Link: An Extraterrestrial Odyssey.
 
 [00:30:19] Jonathan Reed:  
 Yeah.
@@ -413,10 +425,10 @@ And again, some of the hierarchy within the UFO community has postured and has q
 New people are coming together, people like Jonathan and others, and the idea is to create a unified forum, one conducive to the elements of uncensored communication. We want to allow for a safe place for people to tell of their events and events happening all around the world without character assassination and things of this nature. People should not have to have their lives and their loved ones' lives rummaged through simply because people don't understand or they are afraid of the information like Dr. Reed has to offer to them.
 
 [00:32:58] Jonathan Reed:  
-And this is what we are going to be doing. We are gathering a team, a very dedicated team, who will help bring my encounter and many others to the world to see, to hear, and to let people witness for themselves what is going on out here. You know, Art, it's no longer a question in regard to whether alien life or extraterrestrial life exists. It's absolutely a fact, and I'm not the one saying it. You talk to people like, for instance, Daniel Sheehan is an incredible, brilliant attorney who spoke in Laughlin and talked about creating a new forum where people can create a new world and prepare for embracing this idea.
+And this is what we are going to be doing. We are gathering a team, a very dedicated team, who will help bring my encounter and many others to the world to see, to hear, and to let people witness for themselves what is going on out here. You know, Art, it's no longer a question in regard to whether alien life or extraterrestrial life exists. It's absolutely a fact, and I'm not the one saying it. You talk to people like, for instance, Daniel Sheehan is an incredible, brilliant attorney who spoke in Laughlin and talked about creating a new forum where people can create a new worldview and prepare for embracing this idea.
 
 [00:33:48] Robert Raith:  
-And there's many others of individuals like Ron Russell who studied and researched crop circles, Dr. Lloyd Pye, Dr. Simeon Hein, Larry Warren, and many, many others. George Knapp, Jacques Vallee, Jaime Maussan, Don Ware.
+And there's many others of individuals like Ron Russell who studied and researched crop circles, Dr. Lloyd Pye, Dr. Simeon Hein, Larry Warren, and many, many others. George Knapp, Jacques Vallée, Jaime Maussan, Don Ware.
 
 [00:34:08] Art Bell:  
 Oh, the list goes on endlessly.
@@ -428,13 +440,13 @@ And these are some of the people who have supported me and my issue of taking th
 Are you?
 
 [00:34:23] Jonathan Reed:  
-And present this on a world forum. And I, you don't know that I was going this, but I want to give you an invitation to go with us if and when you feel appropriate to present this truth to the world.
+And present this on a world forum. And I, you don't know that I was going to do this, but I want to give you an invitation to go with us if and when you feel appropriate to present this truth to the world.
 
 [00:34:43] Art Bell:  
 Well, that's ever so kind of you, but as you know, I am retiring.
 
 [00:34:46] Jonathan Reed:  
-I know that,
+I know that.
 
 [00:34:48] Art Bell:  
 And so I'm really happy for you. I hope that, and I trust, frankly, that the Japanese will give it the proper exposure. You may, in fact, if you want to know the truth, you do. You'll be a lot better off with the Japanese media than you will be the American media.
@@ -449,13 +461,13 @@ I know.
 They attack it on one hand, and then the next hand, they talk about these incredible things happening.
 
 [00:35:35] Jonathan Reed:  
-But that is what happens when we look at things that we have fear of. This does not have to be about fear. This is about hope for all of us, and I personally believe that if we can start to look at this thing not as a fear based idea.
+But that is what happens when we look at things that we have fear of. This does not have to be about fear. This is about hope for all of us, and I personally believe that if we can start to look at this thing not as a fear-based idea-
 
 [00:35:53] Art Bell:  
 Well, let me stop you there for a second, Doctor. Yes. Let's consider your story. As I consider your story, I'm not sure that I'm comfortable that it's a warm and fuzzy story, and I'm not sure that I'm comfortable that I should be fearful of your encounter or encounters like your encounter. I'm not sure which it should be. I'm not sure what your encounter tells us about how we should feel about them.
 
 [00:36:19] Jonathan Reed:  
-Well, and let's, Robert, let's put it this way. All right, in regard to the alien being, which I took to fondly calling Freddie, I was in his presence for hours and hours while he was alive. He never attacked me. In fact, he almost playfully gestured to me. He had the strength of probably times what I did. He probably could have torn me apart just with his muscles, but he was extremely gentle. This was an intelligent creature. The ones we need to be afraid of may be within our own camp.
+Well, and let's, Robert, let's put it this way. All right, in regard to the alien being, which I took to fondly calling Freddie, I was in his presence for hours and hours while he was alive. He never attacked me. In fact, he almost playfully gestured to me. He had the strength of probably three times what I did. He probably could have torn me apart just with his muscles, but he was extremely gentle. This was an intelligent creature. The ones we need to be afraid of may be within our own camp.
 
 [00:37:01] Art Bell:  
 Yeah, no kidding. Like the ones who went through your house.
@@ -464,7 +476,7 @@ Yeah, no kidding. Like the ones who went through your house.
 Exactly.
 
 [00:37:04] Art Bell:  
-I'm with you there. Well, all right. So all of this is in your book. Again, it's called Link: An Extraterrestrial Odyssey. I take it you've not turned it over to `Amazon.com` yet, or have you?
+I'm with you there. Well, all right. So all of this is in your book. Again, it's called Link: An Extraterrestrial Odyssey. I take it you've not turned it over to `amazon.com` yet, or have you?
 
 [00:37:17] Jonathan Reed:  
 Not yet.
@@ -488,7 +500,7 @@ And we've got a link on our website right now, as well as the photographs and th
 Well, there's one other way.
 
 [00:37:37] Art Bell:  
-All right. Well, let me give the phone number. Okay. 1-800-905-8367. That's 1-800-905-8367. Or you can write. I guess is that right?
+All right. Well, let me give the phone number. Okay. 1-800-905-8367. That's 1-800-905-8367. Or you can write, I guess. Is that right?
 
 [00:37:50] Jonathan Reed:  
 That's right. We now have a newsletter which is brand new for people who do not have computers, and there are a lot of them.
@@ -497,7 +509,13 @@ That's right. We now have a newsletter which is brand new for people who do not 
 Yeah, there are.
 
 [00:37:59] Jonathan Reed:  
-And all they have to do is write to the word Link, L-I-N-K, right, P.O. Box 16007, Seattle, Washington. The zip is 9816.
+And all they have to do is write to the word Link, L-I-N-K.
+
+[00:38:04] Art Bell:  
+Right.
+
+[00:38:05] Jonathan Reed:  
+P.O. Box 16007, Seattle, Washington. The zip is 98116.
 
 [00:38:15] Art Bell:  
 All right, let me give that again. Link, P.O. Box 16007, Seattle, Washington, zip code 98116. Right?
@@ -506,7 +524,7 @@ All right, let me give that again. Link, P.O. Box 16007, Seattle, Washington, zi
 That's right.
 
 [00:38:27] Art Bell:  
-All right. Well, we're out of time. It's not enough time to have done a follow up on this, but I'm glad we got to do it. I did hear a few new things tonight. I had no idea the alien had been that apparently friendly.
+All right. Well, we're out of time. It's not enough time to have done a follow-up on this, but I'm glad we got to do it. I did hear a few new things tonight. I had no idea the alien had been that apparently friendly.
 
 [00:38:41] Robert Raith:  
 There's so much more to say, and perhaps we'll have the opportunity to do that with your predecessor. But I'd like to say that I'm really going to miss you, Art. Actually, he's one of the human beings. Thank you.
@@ -515,10 +533,10 @@ There's so much more to say, and perhaps we'll have the opportunity to do that w
 He's going to be my successor. Successor. I'm not sure who my predecessor was. Might be Long John Nebel. Successor. Excuse me.
 
 [00:39:01] Jonathan Reed:  
-All right, I want to say thank you so very much for giving me the opportunity to come out from behind the rock to tell my truth, and for giving me the opportunity to do this with your listeners.
+Art, I want to say thank you so very much for giving me the opportunity to come out from behind the rock to tell my truth, and for giving me the opportunity to do this with your listeners.
 
 [00:39:19] Art Bell:  
-Thank you so very much, Doctor. Thank you. Good luck to you and Robert to you as well. Both of you in Japan, you're going to enjoy that.
+Thank you so very much, Doctor. Thank you. Good luck to you, and Robert, to you as well. Both of you in Japan, you're going to enjoy that.
 
 [00:39:24] Jonathan Reed:  
 Yes, and we'll be in touch, Art.
