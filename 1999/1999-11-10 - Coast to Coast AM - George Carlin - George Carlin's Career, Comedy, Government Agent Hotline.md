@@ -2002,7 +2002,7 @@ Ah, you know, it's exciting to me. I just love that that punctuation in history 
 [02:05:15] Art Bell:  
 They warned me. East of the Rockies, you're on the air with George Carlin. Good morning.
 
-[02:05:19] Unknown Speaker 4:  
+[02:05:19] Caller 9:  
 Hello.
 
 [02:05:20] Art Bell:  
@@ -2032,19 +2032,19 @@ Somebody just picked him off.
 [02:05:33] Art Bell:  
 That's right. West of the Rockies, you're on the air with George Carlin and Art Bell.
 
-[02:05:37] Caller 9 (Mac):  
+[02:05:37] Caller 10 (Mac):  
 Oh, yeah. Hello. Hello.
 
 [02:05:38] George Carlin:  
 Hi there.
 
-[02:05:39] Caller 9 (Mac):  
+[02:05:39] Caller 10 (Mac):  
 I'm calling from L.A. Mac.
 
 [02:05:43] George Carlin:  
 Hi Mac. How are you doing? I'm George.
 
-[02:05:44] Caller 9 (Mac):  
+[02:05:44] Caller 10 (Mac):  
 Old yuppieville suburb. But the comment I had was a, it's kind of weird the way humans think with the, you know, profanity and everything. Doesn't really make any sense. Like a teacher at one time brought up a good point. Like if you switch the words " crap" and " red," then it'd be perfectly fine to say, "Yeah, could you hand me that crap pen?" But you say, "Oh, yeah, I really got to take a red." The teacher yells at you.
 
 [02:06:21] Art Bell:  
@@ -2113,7 +2113,7 @@ Well, there is erosion. I mean, Newsweek would not have even put that much in th
 [02:09:43] Art Bell:  
 Well, you're very good at behaving yourself, aren't you? In other words, you can either be George, the HBO George, or the record album George, or you can be the George under control. Even doing stuff for kids, you do some stuff.
 
-[02:09:57] Unknown Speaker 5:  
+[02:09:57] Unknown Speaker 4:  
 No,
 
 [02:09:57] George Carlin:  
@@ -2158,13 +2158,13 @@ Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. Eas
 [02:13:55] Art Bell:  
 It is, and that was two hours with George Carlin. That was fun. I had absolutely no idea of what we were going to talk about, none whatsoever, and so it just sort of happened, which is fine by me. And I don't know what's going to happen this hour, except for one thing: I am going to retain my government agent line. So, if you're a government agent, Area 51 employee, or otherwise either have connections to or belong to a alphabet organization, you know them all. There's a special line for you, open, and I'm asking that everybody else stay away on that line. It is area code 775-727-1222. Once again, that's area code 775-727-1222. Government guys, and I guess gals. I don't, you know, I don't think I've ever had a government gal call me. Not once. Surely there must be some agents out there, right, Shirley? Sorry. Anyway, other than that, we've got open lines dead ahead. Stay right, right where you are. You know, next week I'm going to have some kind of interesting people on. For example, on Monday, oh, I'm going to be here Monday next week. Monday, live. Monday, Tuesday, and Wednesday of next week. And Monday, we're going to have Shehan Shemus. Shemus, I believe it's Shemus. Shehan Shemus, and he is an IRS employee. Cutting back to what George said about the IRS, he is an IRS employee who had an NDE, he's still an IRS employee, and you've got to wonder how an NDE would affect an IRS employee and how they conduct themselves following it. Can you imagine a life review of a IRS employee? Wonder if he had a full life review. We'll ask. And then let me see. What else do I have next week? Some pretty cool stuff, actually. If I can get to. Oh, oh, yes, oh, yes, yes, yes, yes. David Israel will be the next night, Tuesday night. David Israel, and he has produced Y2K, the movie, you know, the one that's going to air on NBC Sunday, November 21st. Y2K the movie, just in time, right? And so we're going to have David Israel. He's a guy who is responsible for this. And there are some people who are more afraid of Y2K the movie and its effect than they are of Y2K itself. So that should be a very interesting interview next week. I'm very much looking forward to that. And then toward the end of the week, or the end of my week, what am I going to have? There's so much material here. Again, Y2K, so timely, right? Y2K ready or not? Here it comes. Title of the book by my guest, who is Mark Stevens, and he'll talk about what you can do to get ready for what the president says will not happen. Y2K. In the meantime, on my government line, you're on the air. Hello.
 
-[02:17:37] Caller 10:  
+[02:17:37] Caller 11:  
 Hello, Mister Bell.
 
 [02:17:38] Art Bell:  
 Hello there.
 
-[02:17:39] Caller 10:  
+[02:17:39] Caller 11:  
 How are you tonight?
 
 [02:17:40] Art Bell:  
@@ -2173,322 +2173,322 @@ Well, I'm just fine, actually.
 [02:17:44] Art Bell:  
 You're a government agent.
 
-[02:17:46] Caller 10:  
+[02:17:46] Caller 11:  
 I used to be.
 
 [02:17:47] Art Bell:  
 Used to be. Yes.
 
-[02:17:49] Caller 10:  
+[02:17:49] Caller 11:  
 And.
 
 [02:17:50] Art Bell:  
 When I pick this up, and I do screen this line to be sure, you know, I have to do that. You said it's a secure line.
 
-[02:17:57] Caller 10:  
+[02:17:57] Caller 11:  
 Yeah.
 
 [02:17:58] Art Bell:  
 Would Would you turn your radio off, please?
 
-[02:18:00] Caller 10:  
+[02:18:00] Caller 11:  
 Hold on.
 
 [02:18:01] Art Bell:  
 Okay. Secure line or not, you still got to turn off your radio. Those are the rules. Very confusing to me, if not the caller.
 
-[02:18:10] Caller 10:  
+[02:18:10] Caller 11:  
 Yes.
 
 [02:18:11] Art Bell:  
 Okay, good. That's better.
 
-[02:18:13] Caller 10:  
+[02:18:13] Caller 11:  
 So, I had a brief history with the NSA, and I was assigned to a detachment called Griffith Force One.
 
 [02:18:26] Art Bell:  
 Griffith Force One?
 
-[02:18:27] Caller 10:  
+[02:18:27] Caller 11:  
 Yes. There's a there's two of these units, and there's northern, south, and I served in the northern northern group, which is comprised of about 17 people, and a third of them are involved in logistics and communications, and and the others are just basically not even necessarily all comprised of Americans. Some of it is international. There's a lot of a lot of Europeans, especially a lot of Germans. Out of as you know, probably the Germans have an air force base.
 
 [02:19:03] Art Bell:  
 Well, I know
 
-[02:19:04] Caller 10:  
+[02:19:04] Caller 11:  
 In New Mexico, they do a lot of testing there, and
 
 [02:19:08] Art Bell:  
 Well, that's because we have good desert areas where you can test.
 
-[02:19:13] Caller 10:  
+[02:19:13] Caller 11:  
 Exactly.
 
 [02:19:14] Art Bell:  
 Of course, what they're testing. I mean, who knows? But what what was the the mandate, the mission of Griffith Force One?
 
-[02:19:22] Caller 10:  
+[02:19:22] Caller 11:  
 To to become available during rapid for rapid assistance, for the most part, I really wasn't the brains of the group. A lot of times, I wasn't even told what we were doing.
 
 [02:19:35] Art Bell:  
 Were you a grunt?
 
-[02:19:36] Caller 10:  
+[02:19:36] Caller 11:  
 To some degree, just a foot soldier of the unit. But
 
 [02:19:42] Art Bell:  
 You put out fires, that kind of thing.
 
-[02:19:44] Caller 10:  
+[02:19:44] Caller 11:  
 Things that occur, like toxic waste spills, we secure the area if it happens in a civilian location.
 
 [02:19:52] Art Bell:  
 I see.
 
-[02:19:53] Caller 10:  
+[02:19:53] Caller 11:  
 We have a certain radius that we work out of, and
 
 [02:19:57] Art Bell:  
 In other words, Griffith Force One would respond to things. You'd say the perimeter
 
-[02:20:02] Caller 10:  
+[02:20:02] Caller 11:  
 Security.
 
 [02:20:04] Art Bell:  
 Say in the southern tier of the U.S., while the other would take care of the northern tier.
 
-[02:20:08] Caller 10:  
+[02:20:08] Caller 11:  
 No, it's pretty regional to the the west side of Lake Tahoe, up to Modoc County area, up to Siskiyou, and then it stretches across probably to northern parts of Idaho. But the base is mostly in Nevada.
 
 [02:20:23] Art Bell:  
 Are you for? Yeah, we're full of bases. Are you for any reason disenchanted? I mean, why did you leave the force?
 
-[02:20:31] Caller 10:  
+[02:20:31] Caller 11:  
 Well, some threats were made against against people of my family, which I don't really have much of. I was taken because of basically my detachment to my family. I never really brought it up, but some things came about during a certain time. We had a a we did mostly of the perimeter security. We had a problem where some people were attempting to come on. The ammonia sensors were alerted about 50 miles from the the south southern part of the base, and what we had to do was go out and provide assistance to a team that was basically having problems keeping security. There, when we arrived for the for the incident, all we saw was just basically the the whole group, probably about 12 men, every one of them a specialist. They were all extremely dehydrated and bleeding from the eyes on both sides of their eyes, and some of them had hemorrhaged and they were bleeding out of their ears and their mouth and out of their other orifices.
 
 [02:21:43] Art Bell:  
 Due to what?
 
-[02:21:44] Caller 10:  
+[02:21:44] Caller 11:  
 Their fingernails, but they were dehydrated and seemed like a good portion of the blood just oozed.
 
 [02:21:52] Art Bell:  
 I've got the picture. What happened to them?
 
-[02:21:56] Caller 10:  
+[02:21:56] Caller 11:  
 I don't particularly know, but the dogs responded instantly, and that's when I knew I had to be ready for something. And a lot of people weren't even paying attention to these animals, and all of a sudden something basically reappeared, which was a human that I could best say very, very large, and they were probably maybe about nine feet, nine and a half feet tall.
 
 [02:22:26] Art Bell:  
 Aliens?
 
-[02:22:27] Caller 10:  
+[02:22:27] Caller 11:  
 I don't know. I don't know if they're from this, from this particular, I don't know if they look like people from Earth. This was the thing that really concerned me.
 
 [02:22:37] Art Bell:  
 Except that much bigger.
 
-[02:22:39] Caller 10:  
+[02:22:39] Caller 11:  
 Very big, and there was also a female in the group, and they were basically mostly human, except they had a few extra.
 
 [02:22:48] Art Bell:  
 Good Lord, man, where did this occur?
 
-[02:22:51] Caller 10:  
+[02:22:51] Caller 11:  
 Well, around the south side of Area 51, which I was really not allowed inside into any of the hangars or any of the underground labyrinths that are there. Only about three times did I ever respond, which was basically with employee problems. But these people were very. I can't. It's hard for me to talk about it. So something terrible happened. It almost seems like a dream because the things that happened to me after I saw this.
 
 [02:23:22] Art Bell:  
 Okay, yeah, that's where I was going next. And you said your family was threatened. Why?
 
-[02:23:29] Caller 10:  
+[02:23:29] Caller 11:  
 Because I took something from the the female of the group. She, I was wearing a very large gold chain with a very large ank that I that I had received as a as a heirloom passed down to me.
 
 [02:23:43] Art Bell:  
 Right.
 
-[02:23:43] Caller 10:  
+[02:23:43] Caller 11:  
 And I instantly she she was looking at me once she appeared. They were wearing some kind of black like Cordura, like a nylon. Definitely not any of what we have, but it looks similar to that, kind like a shiny.
 
 [02:23:58] Art Bell:  
 Yes.
 
-[02:23:59] Caller 10:  
+[02:23:59] Caller 11:  
 You know. chemical clothing. You know, whatever we wear, nylon. But it was really, really pretty, shiny, blackish-purple color with silver stripes on the on the parts of the limbs. And no real no real gadgetry. They were basically nude except for this like nylon webbing clothing over them. And they were both very attractive. I would say they were the most attractive humans I'd ever seen. They looked like supermodels, but they were very big. I've
 
 [02:24:29] Art Bell:  
 Got you right. Probably from the German base. Supers. I
 
-[02:24:32] Caller 10:  
+[02:24:32] Caller 11:  
 Don't know.
 
 [02:24:33] Art Bell:  
 Anyway, they were
 
-[02:24:33] Caller 10:  
+[02:24:33] Caller 11:  
 Very exotic.
 
 [02:24:34] Art Bell:  
 I've got you. All right. So you took something from the female. You said.
 
-[02:24:38] Caller 10:  
+[02:24:38] Caller 11:  
 Well, she took my Onk. She took my necklace from me. Just by it, it flew right through my my shirt and almost took off my vest. I ripped open my vest and the and the it landed on the ground.
 
 [02:24:54] Art Bell:  
 Yes.
 
-[02:24:55] Caller 10:  
+[02:24:55] Caller 11:  
 And I moved away from it because it was getting like to the point where it was turning white hot. And this was gold, and it was still holding its shape. So came and picked it up. Nobody really opened fire. We were just in amazement. The dogs had calmed down, and that's when they they just started attacking everyone in the group. They just saw that we were, you know, I don't know, by not responding, they just, you know, I guess they expected us to leave.
 
 [02:25:26] Art Bell:  
 Okay, I don't have a lot of time, so we've got to wrap this up. Okay. So what did you take? You did you take what was yours back?
 
-[02:25:34] Caller 10:  
+[02:25:34] Caller 11:  
 No, I took a purple crystal from her, and
 
 [02:25:40] Art Bell:  
 Purple crystal.
 
-[02:25:41] Caller 10:  
+[02:25:41] Caller 11:  
 I ran the other way, and I kept running and running, and I don't know why I was never chased, but I heard the screams of the people behind me, and I knew that anything I had could not take care of what was going on, and
 
 [02:25:58] Art Bell:  
 Maybe they needed that purple crystal to get back to wherever they came from.
 
-[02:26:02] Caller 10:  
+[02:26:02] Caller 11:  
 I don't know. I they they left again.
 
 [02:26:05] Art Bell:  
 What'd you do with it?
 
-[02:26:06] Caller 10:  
+[02:26:06] Caller 11:  
 Well, we went to a fourth level security code. The base was shut down. The the black Blackhawks came in and I was surrounded by probably about ten Humvees, and that's when I had to go into debriefing. And they pulled me they pulled me in and they sat me down with a team of people. They probed me and they they really wanted to know what was going on. They had some artist render sketches, and they became very concerned. And evidently, there is a race of alien species that that maybe is from another planet, but they definitely are are involved in the politics of of mankind on an international scale. Apparently, that's one of the the dual purposes of NATO is is also for some of these you know some of these things that happen, and it's pretty scary to see how advanced we are as a culture technically already, and some things that we don't do for the inhabitants of the planet. I just began to become upset thinking that you know I didn't have the IQ some of these people had, and they knew all these things. And see, I have a degree. I'm educated.
 
 [02:27:31] Art Bell:  
 Okay, so we've got to get down to it. So you you left the organization with the purple crystal in tow, I take it, and so that's what got you threatened.
 
-[02:27:39] Caller 10:  
+[02:27:39] Caller 11:  
 Yeah.
 
 [02:27:40] Art Bell:  
 And and you got out from under, I take it, by turning the purple crystal back to them.
 
-[02:27:45] Caller 10:  
+[02:27:45] Caller 11:  
 Well, somehow everything that happens everywhere can be seen. I don't know what it is. I mean, I can't.
 
 [02:27:53] Art Bell:  
 Oh, I know. I everything. Listen,
 
-[02:27:55] Caller 10:  
+[02:27:55] Caller 11:  
 They're everywhere. They can see every single thing.
 
 [02:27:58] Art Bell:  
 Did you see Enemy of the State?
 
-[02:28:00] Caller 10:  
+[02:28:00] Caller 11:  
 Well, that that to some degree is a little bit of a bit of hype.
 
 [02:28:04] Art Bell:  
 Yeah, but not too much.
 
-[02:28:06] Caller 10:  
+[02:28:06] Caller 11:  
 Well, I I don't know. I I just think that.
 
 [02:28:09] Art Bell:  
 Oh, listen. All right, I've got to run because we're out of time. But I'll tell you this: a lot of it wasn't hype. A lot of it was true, and a lot of it was even understated. In other words, what they can track from satellite would cause you heartaches if you knew. The way they can listen in to a conversation in what you think is a private area would blow your mind. The ability in the modern day and age, this modern day and age, I think I saw an ad for it, and they said the more electronics, the more modern conveniences you have, the more of an opportunity they have to keep track of every everything you do, everything you say, all your private moments, if they want to. And I believe the majority of that is true. Well, I don't know what to say about that man who just called. Hell of a story. Might be true. He told it like it happened. It really happened. My B.S. detector wasn't going off too strongly. It might be. You never know about this line. That's why I opened that line because you just simply never know what you're going to hear. It's really weird. Easy to the Rockies. You're on the air. Hi.
 
-[02:29:28] Caller 11:  
+[02:29:28] Caller 12:  
 Hi, Art.
 
 [02:29:29] Art Bell:  
 Hello.
 
-[02:29:30] Caller 11:  
+[02:29:30] Caller 12:  
 I just want this to say. I I used to like George Carlin, but after hearing his comments, he's he's whacked.
 
 [02:29:41] Art Bell:  
 Think so?
 
-[02:29:42] Caller 11:  
+[02:29:42] Caller 12:  
 Oh yeah.
 
-[02:29:42] Unknown Speaker 6:  
+[02:29:42] Unknown Speaker 5:  
 What
 
 [02:29:43] Art Bell:  
 What what comment did he make that makes you think he's whacked?
 
-[02:29:46] Caller 11:  
+[02:29:46] Caller 12:  
 Well, the thing with the earthquakes. Yeah. And he thought if it was a big one.
 
 [02:29:52] Art Bell:  
 You mean he'd like to see a disaster?
 
-[02:29:54] Caller 11:  
+[02:29:54] Caller 12:  
 Yeah.
 
 [02:29:55] Art Bell:  
 Bigger the better.
 
-[02:29:56] Caller 11:  
+[02:29:56] Caller 12:  
 Yeah, that's kind of. What? That sounds kind of strange to me.
 
 [02:30:00] Art Bell:  
 Well, there are people like that, though. I mean, they feel that things are so screwed up right now that something needs to come along, and you know, it's like everybody out of the pool and start again.
 
-[02:30:11] Caller 11:  
+[02:30:11] Caller 12:  
 Well, that's yeah, that's true. I kind of feel the same way, but
 
 [02:30:15] Art Bell:  
 I've always known that I've always known that George is kind of cracked. So he was. So you know, it's like I wasn't disappointed.
 
-[02:30:25] Caller 11:  
+[02:30:25] Caller 12:  
 Yeah. And one more thing, Warren.
 
 [02:30:28] Art Bell:  
 Yeah.
 
-[02:30:30] Caller 11:  
+[02:30:30] Caller 12:  
 If you don't think the new world order is coming,
 
 [02:30:31] Art Bell:  
 Yeah.
 
-[02:30:33] Caller 11:  
+[02:30:33] Caller 12:  
 I think it is.
 
 [02:30:35] Art Bell:  
 Well, prove it.
 
-[02:30:38] Caller 11:  
+[02:30:38] Caller 12:  
 Well, well, I was doing to a radio station. Yeah.
 
 [02:30:44] Art Bell:  
 Yeah, I'm here.
 
-[02:30:46] Caller 11:  
+[02:30:46] Caller 12:  
 It's called News Watch Magazine.
 
 [02:30:47] Art Bell:  
 News Watch Magazine, yes. And they say it's coming. Yes. Well, how does that? But how does that prove it? I mean, a lot of magazines say a lot of things.
 
-[02:30:59] Caller 11:  
+[02:30:59] Caller 12:  
 Well, it's not. It's not a magazine. It's a magazine, but it's a radio station, and they have their facts straight. Everything that they everything they say is backed up by comments from people, and I don't have time to get into it, you
 
 [02:31:16] Art Bell:  
 Know. Well, okay. I I don't know how you could know it's all true. I mean, it may be that you say it's true because you agree with it, but that doesn't necessarily make it a fact. Well, yeah, that's true. In other words, they're sort of backing up what you're saying, reinforcing your own belief, and so you're sitting there saying, "Right on, got to be the truth." That doesn't necessarily mean it is the truth.
 
-[02:31:42] Caller 11:  
+[02:31:42] Caller 12:  
 Yeah, yeah, you're right. But I, I don't, I don't believe everything they say.
 
 [02:31:46] Art Bell:  
 Well, if let me ask you this: if there is a new world order, do you want to be on the inside or the outside? Tell the truth. I want to be on the outside. You want to be on the outside?
 
-[02:31:57] Caller 11:  
+[02:31:57] Caller 12:  
 Oh yes.
 
 [02:31:58] Art Bell:  
 Well, then you're going to a camp. You know that?
 
-[02:32:01] Caller 11:  
+[02:32:01] Caller 12:  
 Well, if I have to, if I have to, you know, put a ball in my head, then.
 
 [02:32:05] Art Bell:  
@@ -2503,148 +2503,148 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [02:34:05] Art Bell:  
 Somebody named Peter writes to me and says, " Aren't you goofed tonight? It's supposed to be Wednesday night. The guest list is George Carlin. Means tomorrow night is Thursday and the guest is not Ed Dames. It's a historic show with Peter Davenport." Well, you're wrong. It's both. Peter Davenport will be here in the first hour of the program. So if you don't get the first hour of the program, You're really gonna miss it tomorrow night, or tonight technically. And after Peter Davenport comes Ed Dames, so it's gonna be historic all the way around. Five cent calls, right? That what it makes you think about? Now they haven't ruined it. Well, if you'd like to get to me on the internet, send me email. You may do so. I'm Art Bell. A R T B E L L at `mindspring.com`, All right. I am told that I have one more thing that I must do, and then we will return to open lines. And yes, I have another government agent. Well, all right, here we go. Government agents appear to be addicted to cell phones, and I've got one on a cell phone here. Hello.
 
-[02:41:06] Caller 12:  
+[02:41:06] Caller 13:  
 Good morning.
 
 [02:41:07] Art Bell:  
 Good morning. You have that sort of wavy, digital disguise to your sound because you're on a cell phone of some sort.
 
-[02:41:16] Caller 12:  
+[02:41:16] Caller 13:  
 Well, unfortunately, just before you came on, I think I was switching between cells because the signal is quite as good as it was previously.
 
 [02:41:23] Art Bell:  
 I see. Well, this gives you sort of an eerie government sound, anyway. So that's cool. You're actually a government agent.
 
-[02:41:31] Caller 12:  
+[02:41:31] Caller 13:  
 Retired government agent. Retired in 1994.
 
 [02:41:34] Art Bell:  
 Same thing. They say you're never really out.
 
-[02:41:36] Caller 12:  
+[02:41:36] Caller 13:  
 Well, there's more truth to that than I'd
 
 [02:41:39] Art Bell:  
 Like to think about. Uh huh. What agency can you tell us? Were you part of?
 
-[02:41:45] Caller 12:  
+[02:41:45] Caller 13:  
 Oh yes, I was recruited by NSA. Why was at Fort Bragg in 1967?
 
 [02:41:54] Art Bell:  
 Okay. And I'm curious. When NSA comes to you, what attributes do they look for in somebody when they come to recruit you? You were at Fort Bragg, so you're in the military, obviously. Well,
 
-[02:42:07] Caller 12:  
+[02:42:07] Caller 13:  
 Actually, I didn't know exactly why they approached me. I later found out it was because of my uncle who had recommended me. He was a 30-year Marine who was also
 
 [02:42:17] Art Bell:  
 NSA. I see. And during your tenure, how long were you with the NSA? Actually,
 
-[02:42:23] Caller 12:  
+[02:42:23] Caller 13:  
 I was only with the NSA specifically for the time I was in country in Vietnam, Laos, Cambodia.
 
 [02:42:34] Art Bell:  
 Oh.
 
-[02:42:34] Caller 12:  
+[02:42:34] Caller 13:  
 But I spent the last 22 years after that in the U.S. Marshal Service.
 
 [02:42:40] Art Bell:  
 In the U.S. Marshal Service?
 
-[02:42:42] Caller 12:  
+[02:42:42] Caller 13:  
 Yes.
 
 [02:42:44] Art Bell:  
 That also is very, very interesting duty, isn't it? Well,
 
-[02:42:48] Caller 12:  
+[02:42:48] Caller 13:  
 It's one of those things, like they say, it's hours and hours of boredom punctuated by moments of sheer terror.
 
 [02:42:57] Art Bell:  
 Was there anything? Is there anything during your career with the NSA in the Far East or with the U.S. Marshal Service that would be of particular interest to this audience?
 
-[02:43:09] Caller 12:  
+[02:43:09] Caller 13:  
 Well, the I was involved in several, well, actually two different wet ops, in one in Laos and another one in Vietnam in 1968.
 
 [02:43:22] Art Bell:  
 Yeah, I know there's, there's a lot of that.
 
-[02:43:25] Caller 12:  
+[02:43:25] Caller 13:  
 The U.S. Marshal Service, though, what was interesting is basically I retired prematurely because I became a somewhat of a relic, I guess, an artifact, and a lot of it came to pass after the Ruby Ridge debacle and some of the things that happened. I was still with the Marshal Service when the Oklahoma City bombing occurred. A lot of the reasons that the Marshal Service, I think, decided to retire me, other than the fact that they wanted to put, once the Democrats had come into power, they wanted to replace the those in supervisory positions with their own people.
 
 [02:44:06] Art Bell:  
 That's right.
 
-[02:44:08] Caller 12:  
+[02:44:08] Caller 13:  
 You know, as a matter of fact,
 
 [02:44:09] Art Bell:  
 Actually, they did the same thing with federal judges.
 
-[02:44:12] Caller 12:  
+[02:44:12] Caller 13:  
 Oh yes, yeah, that's part of the spoils system of our political process, but the I think one of the most interesting aspect of it was I think when the first teletype came over, actually it's not a teletype anymore, but that's one of the archaic terms we us relics would use.
 
 [02:44:35] Art Bell:  
 Yeah.
 
-[02:44:36] Caller 12:  
+[02:44:36] Caller 13:  
 Talking about how Billy Beaton had been killed there in Ruby Ridge, and they told the story of how allegedly they'd been up there surveilling the area, and the young boy and the young man that he was with had observed them and supposedly sicked a dog on it, and it just didn't have the ring of truth there. I investigated a lot of different crime scenes and had the various different reports of crimes.
 
-[02:45:11] Caller 12:  
+[02:45:11] Caller 13:  
 We're
 
 [02:45:11] Art Bell:  
 Beginning to lose you. Were you involved in the investigation into Ruby Ridge and what occurred there? It looks
 
-[02:45:19] Caller 12:  
+[02:45:19] Caller 13:  
 Like I'm going to be losing cell signal.
 
 [02:45:22] Art Bell:  
 Yeah, we're going to lose you.
 
-[02:45:23] Caller 12:  
+[02:45:23] Caller 13:  
 Okay, maybe it's coming back. I got a little stronger signal. That's
 
 [02:45:26] Art Bell:  
 A little better.
 
-[02:45:28] Caller 12:  
+[02:45:28] Caller 13:  
 Yeah, yeah. I'm westbound on I-84. I got a kick out of your secret agent truck driver.
 
 [02:45:34] Art Bell:  
 Well, again, my question was, were you actually involved in the investigation into Ruby Ridge? What occurred there?
 
-[02:45:40] Caller 12:  
+[02:45:40] Caller 13:  
 No, I wasn't. I was working in the witness protection program at the way it came over didn't make any sense. And well,
 
 [02:45:51] Art Bell:  
 All right, then let me ask you then about something you know about the witness protection program. If if somebody rats on the mob or rats on somebody that would you know kill them for giving testimony, and they enter the witness protection program, can they really feel safe? Will the witness protection program really do what it says it does, or will they get to you anyway?
 
-[02:46:19] Caller 12:  
+[02:46:19] Caller 13:  
 There's a value.
 
 [02:46:24] Art Bell:  
 We lost. Must be a coincidence. We're losing all the important parts here. That's it. Yes. Now, now he's gone. That's it. Well, see now, that phone call. It depends on what you believe with regard to the government's ability to control things. He could have been just obviously passing into a poor cell site, or did you see enemy of the state? Ah, boy. East of the Rockies, you're on the air. Hello.
 
-[02:47:13] Caller 13:  
+[02:47:13] Caller 14:  
 Hello, Art. Good morning.
 
 [02:47:15] Art Bell:  
 Good morning to you.
 
-[02:47:16] Caller 13:  
+[02:47:16] Caller 14:  
 I'm calling from New Orleans.
 
 [02:47:19] Art Bell:  
 New Orleans,
 
-[02:47:19] Caller 13:  
+[02:47:19] Caller 14:  
 Yes, sir. Yeah, from WSMB Sports Radio 1350 AM.
 
 [02:47:24] Art Bell:  
 That's the one, except for me.
 
-[02:47:26] Caller 13:  
+[02:47:26] Caller 14:  
 Ah, except for you, yes. Yeah, that's right.
 
 I'm glad they kept you, though.
@@ -2652,199 +2652,199 @@ I'm glad they kept you, though.
 [02:47:31] Art Bell:  
 Well, good.
 
-[02:47:34] Caller 13:  
+[02:47:34] Caller 14:  
 Something you you play my favorite song early on the evening. That nothing but heartache. I love that song. I didn't. I thought I was the only one.
 
 [02:47:41] Art Bell:  
 You just can't believe it. I mean, you just can't believe it. No, you're not the only one. I am getting a million. I'm getting a million faxes about that.
 
-[02:47:50] Caller 13:  
+[02:47:50] Caller 14:  
 I thought I was the only one. No,
 
 [02:47:52] Art Bell:  
 Somebody needs to re-release that song. I wonder if the people who did that song are still around.
 
-[02:47:59] Caller 13:  
+[02:47:59] Caller 14:  
 I hope so. I really do. Because
 
 [02:48:01] Art Bell:  
 I guess I got to find out more about it and talk to them. Because if that song got re-released today, oh man, it would be a hit.
 
-[02:48:08] Caller 13:  
+[02:48:08] Caller 14:  
 Yeah, and when you played, you know how it actually begins with the piano and everything like that. Man, that thing rocks. I tell you. Well,
 
 [02:48:15] Art Bell:  
 How about the way it starts?
 
-[02:48:17] Caller 13:  
+[02:48:17] Caller 14:  
 I mean. Oh, I love that. That's what I'm talking about-the way you play it. You know. I
 
 [02:48:26] Art Bell:  
 Mean, come on, this thing rocks. Is that a dynamic intro or what? Oh,
 
-[02:48:34] Caller 13:  
+[02:48:34] Caller 14:  
 That's that's great.
 
 [02:48:35] Art Bell:  
 Yeah, that
 
-[02:48:36] Caller 13:  
+[02:48:36] Caller 14:  
 Is great. And something else I want to mention, I too am a fellow ham, also here.
 
 [02:48:47] Art Bell:  
 Oh, you are?
 
-[02:48:47] Caller 13:  
+[02:48:47] Caller 14:  
 Yes, I am.
 
 [02:48:48] Art Bell:  
 Well, I want to mention to my fellow hams again that now that conditions are getting better, and they really are. Oh man, they're getting so much better. I am going to be on twenty-nine point six during the daytime on on FM on ten meters.
 
-[02:49:02] Caller 13:  
+[02:49:02] Caller 14:  
 Now the FM. Let's see, that's a that's a band. I've worked ten meters before, but I haven't really. I'm familiar with that area of the band. I've just never worked there.
 
 [02:49:13] Art Bell:  
 Well, FM is really cool. It's so cool that when the band is right, you can be talking to somebody in New Zealand.
 
-[02:49:22] Caller 13:  
+[02:49:22] Caller 14:  
 God.
 
 [02:49:23] Art Bell:  
 Full quieting FM. Every bit as good as a two meter contact across town. It's absolutely amazing, and the the band is opening up on ten just about every day now. So oh,
 
-[02:49:33] Caller 13:  
+[02:49:33] Caller 14:  
 I know
 
 [02:49:34] Art Bell:  
 It's
 
-[02:49:35] Caller 13:  
+[02:49:35] Caller 14:  
 Great. Yep, it's something else, and and you know this is one of the things I like about the you know the Solar Max, you know when everything is really going up and everything like that. I have a guess a question. I don't know how you can get in touch with this guy, but I guess if I write you and send you this guy's letter, maybe you could get in touch with him. Send you an address. All right. His name is Alan Weiner. He's with WBCQ of the Planet. Really? Yeah, he's it's a relatively new shortwave radio station down in. What kind of what kind
 
 [02:50:11] Art Bell:  
 Of stuff does he talk about?
 
-[02:50:13] Caller 13:  
+[02:50:13] Caller 14:  
 Well, okay, basically what he does is he rents commercial airtime to not only the religious groups and everybody, but he rents a lot of time to people who just want to put on programs. You know, like they have all these shows and things like that. Oh yeah. They have you know basically all kinds of music on there.
 
 [02:50:35] Art Bell:  
 The problem, you know, what the problem is with commercial shortwave?
 
-[02:50:39] Caller 13:  
+[02:50:39] Caller 14:  
 Yes.
 
 [02:50:40] Art Bell:  
 The problem is that they've got to pay the electric bill, and they have big transmitters, and so they end up selling time to people who can't get on anywhere else. You know, the total fanatics. Yes. A lot of that type of thing, and it's kind of too bad.
 
-[02:51:00] Caller 13:  
+[02:51:00] Caller 14:  
 It is because it's such a dynamic medium. It really is.
 
 [02:51:05] Art Bell:  
 It really is. You're correct. I agree with
 
-[02:51:08] Caller 13:  
+[02:51:08] Caller 14:  
 You. I've listened to it actually since I say I've been listening to shortwave since 1972. I think I missed WNYW, your former commercial shortwave station out in New York. I missed them by about a year or two, I think. Yeah, and they were around. They were the old. I think they were the old W R U L, which was out of Boston, Mass, and then they moved it to New York.
 
 [02:51:33] Art Bell:  
 Well, we have contemplated now for years, thank you, putting the show on shortwave, but we just haven't done it. And you know why? Because of what I just talked about. Because we don't want to get mixed up with a lot of what's on there now. That's not to say we will not eventually go on some shortwave station, but there's so much of radical radio that we just don't want to get mixed up in it. So we've had some opportunities and haven't done it. Then, of course, there's been sort of a race of technology that has overtaken shortwave. With satellite delivery, you can you can talk to people all over the world without any fading and the rest of that because so much has changed. Eventually, radio will come to you. Let me bitch about something while I've got the chance. You know these various television services like the Dish Service or DirecTV, I've got both of them here, and they're wonderful, but they've got like a hundred music channels. I mean, you can hear Italian polka channel music 24 hours a day. And so my question is, since talk radio is the number one format in the world, how are these satellite services servicing their customers by not put putting talk having at least one channel, one channel for talk radio? I think it's an abomination. It's ridiculous. Why aren't we on these direct satellite services? Talk radio should be all over it. At least one channel. So if you next time you send in your build a dish or direct or RCA whoever you deal with, raise hell with them. Tell them how come you don't have talk radio on there? What the hell's the matter with you people? Who needs all of that music? I mean, the music is nice. It's fine, but there is this other medium. In fact, the all-consuming talk radio medium, number one right now, and you guys don't even have it. What the hell's the matter with you? Raise hell with them. Lester the Rockies, you're on the air.
 
-[02:53:57] Caller 14:  
+[02:53:57] Caller 15:  
 Hi Art. You know the the the song you were asking about, mother and child reunion.
 
 [02:54:03] Art Bell:  
 Yes.
 
-[02:54:04] Caller 14:  
+[02:54:04] Caller 15:  
 I heard that that was what happened was that Paul Simon went to a Chinese restaurant and that was on the menu. And what it referred to was chicken and eggs. So that's the mother and child reunion.
 
 [02:54:20] Art Bell:  
 Oh come on.
 
-[02:54:21] Caller 14:  
+[02:54:21] Caller 15:  
 Ah really? I heard that on TV.
 
 [02:54:24] Art Bell:  
 Really?
 
-[02:54:24] Caller 14:  
+[02:54:24] Caller 15:  
 Mm-hmm.
 
 [02:54:26] Art Bell:  
 Paul Simon actually said that.
 
-[02:54:28] Caller 14:  
+[02:54:28] Caller 15:  
 He said that himself, yeah. And that's where he got the idea for the song. Of course, you know it got more complicated afterwards, but just began with it was inspired by a Chinese menu.
 
 [02:54:40] Art Bell:  
 Well, you know what I thought it was.
 
-[02:54:41] Caller 14:  
+[02:54:41] Caller 15:  
 What?
 
 [02:54:42] Art Bell:  
 I thought the only thing it could mean is that a child had died, and the mother was about to pass on, and he was singing about how his wife and his child were about to be together again.
 
-[02:54:56] Caller 14:  
+[02:54:56] Caller 15:  
 Well, sorry, it was just a chicken
 
 [02:54:57] Art Bell:  
 And an
 
-[02:55:00] Caller 14:  
+[02:55:00] Caller 15:  
 Egg on a plate. Chicken and egg. It's the chicken and an egg on a plate.
 
 [02:55:04] Art Bell:  
 Another one that you might try and answer, since you came up with this one, is the sounds of silence. Now, what does that one mean?
 
-[02:55:12] Caller 14:  
+[02:55:12] Caller 15:  
 I don't know. I don't know. I don't know that one.
 
 [02:55:15] Art Bell:  
 Yeah.
 
-[02:55:15] Caller 14:  
+[02:55:15] Caller 15:  
 Could be anything. What can you guess?
 
 [02:55:17] Art Bell:  
 Nobody knows that one.
 
-[02:55:18] Caller 14:  
+[02:55:18] Caller 15:  
 Maybe it was, you know, waiting for the menu.
 
 [02:55:23] Art Bell:  
 You know, you don't. You know what I heard?
 
-[02:55:26] Caller 14:  
+[02:55:26] Caller 15:  
 What?
 
 [02:55:27] Art Bell:  
 I heard that that it meant nothing. They they actually said, it meant nothing, and that it was supposed to be interpretive.
 
-[02:55:36] Caller 14:  
+[02:55:36] Caller 15:  
 As nothing? No, no, no, no. Oh, you
 
 [02:55:39] Art Bell:  
 Were supposed to. In other words, the ear of the listener. You know, whatever you you were to listen to it and assign your own meaning to it, kind of like an impressionistic painting.
 
-[02:55:50] Caller 14:  
+[02:55:50] Caller 15:  
 I see. Well, that makes sense. The sound of silence.
 
 [02:55:54] Art Bell:  
 Well, I've definitely attached lots of meaning to that. Anyway, listen. The program appears to be over. I'm out of time. Where where are you, by the way?
 
-[02:56:03] Caller 14:  
+[02:56:03] Caller 15:  
 I'm in Arcadia.
 
 [02:56:04] Art Bell:  
 Arcadia, California.
 
-[02:56:05] Caller 14:  
+[02:56:05] Caller 15:  
 That's right.
 
 [02:56:07] Art Bell:  
 All right. Well, then say good night, everybody.
 
-[02:56:09] Caller 14:  
+[02:56:09] Caller 15:  
 Good night, the world.
 
 [02:56:11] Art Bell:  
