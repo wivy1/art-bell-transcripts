@@ -934,7 +934,13 @@ Nothing.
 Nothing. But if we move the decimal point, that becomes three- that's the periphery of the Great Pyramid, by the way, in inches. That comes out to 365.24. Now, don't feel bad about this, but how many days are there in a year?
 
 [01:19:55] Art Bell:  
-365\. Exactly? No, I suppose you- are we averaging here with leap years and such?
+365\.
+
+[01:19:57] John Zajac:  
+Exactly?
+
+[01:19:58] Art Bell:  
+No, I suppose you- are we averaging here with leap years and such?
 
 [01:20:03] John Zajac:  
 Yeah. Well, either way, most people would say 365 and a quarter, which would be 365.25, and say that's pretty close, but not close enough. Because, you see, it wasn't until George Washington's time that we even adopted the Gregorian calendar, and the Gregorian calendar basically says, yep, you'll have a leap year every four years to make it come out right, but not exactly. So to make it come out exactly, we have a leap year every four years, except in years ending in double zero, except in years evenly divisible by 400, in which case we put it back in anyway.
