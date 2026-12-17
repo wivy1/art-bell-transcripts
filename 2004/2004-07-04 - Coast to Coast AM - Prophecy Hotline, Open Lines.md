@@ -433,7 +433,7 @@ And you?
 In all seriousness, Art, my predictions have been so true. The FBI has been to see me.
 
 [00:38:36] Art Bell:  
-Yeah, well, you know that thing about predictions-they're too true. You do get a knock on the door. I mean, there's no question about it. Well, go ahead, risk it, stick your neck out. What's going to happen?
+Yeah, well, you know, that's the thing about predictions-they're too true. You do get a knock on the door. I mean, there's no question about it. Well, go ahead, risk it, stick your neck out. What's going to happen?
 
 [00:38:47] Caller 7 (Professor):  
 You've already heard most of my predictions. It is amazing how accurate the people are tonight. My predictions that I have given, and many have come true. Like I said, to the point that I've had the attention of the FBI. It was a good visit. It was two Christian agents, and they quoted Bible scripture at me, and we had a Bible study. I kid you not, Art. You and I have had discussions over the years where you know I've even elicited from you a comment that the Bible was the owner's manual for life here on this planet. Sure. I mean, one time, another time, you said I had to listen.
@@ -574,7 +574,7 @@ Where you looking for Waldo?
 Yes.
 
 [00:51:54] Caller 9 (Colleen):  
-Well, you kind of, when given the opportunity to do this, you know, you have this in your life all the time. And actually, what I do for living, I happen to be a clinical therapist. Which, if my colleagues knew I was doing this, they probably think I was crazy. But anyway, for me, it's like you kind of look at the picture, and then suddenly it just becomes really clear. And it doesn't happen all the time, but when it does happen, you just kind of get a real sense, a feeling that it's going to be okay or it's going to be fine. So anyway, that's my prediction.
+Well, you kind of, when given the opportunity to do this, you know, you have this in your life all the time. And actually, what I do for a living, I happen to be a clinical therapist. Which, if my colleagues knew I was doing this, they probably think I was crazy. But anyway, for me, it's like you kind of look at the picture, and then suddenly it just becomes really clear. And it doesn't happen all the time, but when it does happen, you just kind of get a real sense, a feeling that it's going to be okay or it's going to be fine. So anyway, that's my prediction.
 
 [00:52:25] Art Bell:  
 Well, I'm rooting.
@@ -670,7 +670,7 @@ Hope you have him on soon.
 Maybe.
 
 [00:55:57] Caller 11:  
-Yeah, I called. I wanted to run something a story past you because you've heard it all, and maybe you'll have an idea. I'm a ham radio operator. I actually heard this on several ham radio operators talking. I think it's on 20 meters, about fifteen years ago or so. These guys were from Louisiana, and they would go out to I wasn't the bay. I think was down to the ocean, and they would go crabbing or something like that, frogging late at night.
+Yeah, I called. I wanted to run some of this story past you because you've heard it all, and maybe you'll have an idea. I'm a ham radio operator. I actually heard this on several ham radio operators talking. I think it's on 20 meters, about fifteen years ago or so. These guys were from Louisiana, and they would go out to I wasn't the bay. I think was down to the ocean, and they would go crabbing or something like that, frogging late at night.
 
 [00:56:26] Art Bell:  
 Yes.
@@ -712,7 +712,7 @@ And he says, unfortunately, they just couldn't get it. All their lamps have been
 See, that's where your story begins to get possibly unrealistic. I mean, there's no way in hell that I'd climb a tree where there was a monster. Well, why would anybody climb a tree where there's a monster? A known monster.
 
 [00:58:08] Caller 11:  
-I understand that, but this thing it didn't come at them when they're in the water. The way the guy described is their curiosity. You know, sometimes, Art, no matter how frightened you are, your curiosity takes you in the wrong direction.
+I understand that, but this thing it didn't come at them when they're in the water. The way the guy described it is their curiosity. You know, sometimes, Art, no matter how frightened you are, your curiosity takes you in the wrong direction.
 
 [00:58:20] Art Bell:  
 And on top of that, never underestimate the actions at the bottom of the gene pool. Continue with your story.
@@ -898,7 +898,7 @@ It's absolutely my. I have a keen sense about me, and it's because of your uncen
 I do really believe that listening to this program over a period of time would help anybody open their mind to things they had not considered previously, and perhaps even other doors may open.
 
 [01:08:10] Caller 13:  
-Well, your show is my hope for the education the rest of the people out there that are kind of being conditioned to not listen to shows like this, right? But I would like to tell you some feelings that I have about things that are going to happen. One that's really specific is with Joe Lieberman. I'm really worried about him. He's making some noise for himself, and I think he's causing some problems for Congress. I think by the end of the year, he's going to announce that he has Parkinson's disease.
+Well, your show is my hope for the education of the rest of the people out there that are kind of being conditioned to not listen to shows like this, right? But I would like to tell you some feelings that I have about things that are going to happen. One that's really specific is with Joe Lieberman. I'm really worried about him. He's making some noise for himself, and I think he's causing some problems for Congress. I think by the end of the year, he's going to announce that he has Parkinson's disease.
 
 [01:08:43] Art Bell:  
 Oh, sorry to hear that. I hope that's not true.
@@ -991,7 +991,7 @@ All right. Well, then I'm not going to write it down as prediction. Okay. What d
 Well, I think it's going to be a factor, and by 2006, I don't know, 30, 40 percent of the population of North America is going to have it.
 
 [01:13:18] Art Bell:  
-Brother. All right. Thank you very much. Thankfully, that's not a vision. And I've thought about many times. I have no idea what I would do if beef was not available to be eaten. If it was scarier, impossible to eat beef, I'd be in terrible trouble. Terrible trouble. I mean, I just absolutely love beef. Give me a burger. Give me a beef sandwich. Give me a barbecue beef sandwich. Give me a French dip. Give me beef. Give me beef. Give me beef any way at all. I love beef. If beef were taken away, it would be a personal tragedy as well as a giant national tragedy. But personally, for me, it would be a gigantic, a big thick steak. I mean, give me beef. East of the Rockies, you're on the air. Hello.
+Brother. All right. Thank you very much. Thankfully, that's not a vision. And I've thought about many times. I have no idea what I would do if beef was not available to be eaten. If it was scary or impossible to eat beef, I'd be in terrible trouble. Terrible trouble. I mean, I just absolutely love beef. Give me a burger. Give me a beef sandwich. Give me a barbecue beef sandwich. Give me a French dip. Give me beef. Give me beef. Give me beef any way at all. I love beef. If beef were taken away, it would be a personal tragedy as well as a giant national tragedy. But personally, for me, it would be a gigantic, a big thick steak. I mean, give me beef. East of the Rockies, you're on the air. Hello.
 
 [01:14:06] Caller 15 (Ed):  
 Hello, Art.
@@ -1711,7 +1711,7 @@ Yeah,
 Gotcha. All right, all right. Well, thank you very much. I'm not going to put that down, but only personally observed prophecy. Now, the one exception to that, of course, is the man who talked to the fellow on the you know the park bench. But I thought that was really a good one. So generally, we're looking for your personal prophecy, if possible. Wildcard line, you're on the air. Hello.
 
 [01:51:26] Caller 26 (Norton):  
-Hey Art, how you doing tonight?
+Hey Art, how are you doing tonight?
 
 [01:51:27] Art Bell:  
 Ah, just great.
@@ -1924,7 +1924,7 @@ Yeah, because I was going to ask you how's it going to end.
 Yeah, it's terrorism's not going to end. Terrorism is a frame of mind. Just like depression. I mean, if someone's depressed, if that's a personal choice. So if they're going to be a terrorist, they're going to be a terrorist. And I just think that it's something that everybody should think about if they are of a Christian sect.
 
 [01:59:36] Art Bell:  
-All right. Well, you know, I'm not all that strictly Christian. I mean, I'm sort of, I'm a believer, certainly in a creator, but I was never sensitive to these numbers ever until I began to do this program. You know, all those many years ago, and certainly the audiences made me sensitive to them. And now I go in, I look at the thermometer, and the temperature outside is 66.6, and I go, and those numbers never bothered me before. Not that they really do now, but I mean, I do look at it, and I realize that it's a specific number, and I don't know. It's one of those things you notice. Oh my God, he's out there. West of the Rockies, you're on the air. Hello.
+All right. Well, you know, I'm not all that strictly Christian. I mean, I'm sort of, I'm a believer, certainly in a creator, but I was never sensitive to these numbers ever until I began to do this program. You know, all those many years ago, and certainly the audience has made me sensitive to them. And now I go in, I look at the thermometer, and the temperature outside is 66.6, and I go, and those numbers never bothered me before. Not that they really do now, but I mean, I do look at it, and I realize that it's a specific number, and I don't know. It's one of those things you notice. Oh my God, he's out there. West of the Rockies, you're on the air. Hello.
 
 [02:00:24] Caller 30 (Margaret Ann):  
 Hello.
@@ -2164,7 +2164,7 @@ Hold on, sir. I've got to take a break. Hold on. All right.
 Okay.
 
 [02:08:10] Art Bell:  
-Stay. Oh, good. Stay right there. We definitely have to get back to this. From the high desert, the middle of the night, I'm Art Bell. This is Coast to Coast AM.
+Stay. Oh, good. Stay right there. We definitely have to get back to this. From the high desert, in the middle of the night, I'm Art Bell. This is Coast to Coast AM.
 
 [02:10:05] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2341,7 +2341,7 @@ I have a spirit guide.
 Yes.
 
 [02:19:54] Caller 34:  
-And he's told me this, and he has. Oh, I think was before Perot, he was saying about jobs starting to leave. So actually, I voted for Perot.
+And he's told me this, and he has. Oh, I think it was before Perot, he was saying about jobs starting to leave. So actually, I voted for Perot.
 
 [02:20:04] Art Bell:  
 Well, don't you think it's going to be a campaign issue? I mean, you know, Kerry.
