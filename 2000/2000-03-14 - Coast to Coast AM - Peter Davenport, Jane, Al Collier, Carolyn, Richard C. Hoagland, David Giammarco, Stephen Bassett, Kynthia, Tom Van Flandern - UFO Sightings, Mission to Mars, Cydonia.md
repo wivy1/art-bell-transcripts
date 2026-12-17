@@ -707,7 +707,7 @@ And she, I believe, spoke to him because she's you know friends with him sociall
 So obviously, she didn't want to press any more. He didn't want to talk about it. All right, both of you, hold on a moment. We'll be right back.
 
 [00:54:44] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at one eight hundred eight five zero three three. First time callers may reach Art at area code seven seven five seven two seven twelve twenty two, or call the wild card line at seven seven five seven two seven twelve ninety five to talk with Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
+Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code seven seven five seven two seven twelve twenty two, or call the wild card line at seven seven five seven two seven twelve ninety five to talk with Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
 
 [00:55:55] Art Bell:  
 Yes, it is, and Richard C. Hoagland is here, along with David Giammarco, and to be joined shortly by Stephen Bassett in Washington D.C. or actually just outside, but in the Beltway area. So if you'll stand by, we've got a lot planned for you tonight and a lot so we'll be right back.
@@ -974,7 +974,13 @@ No. McCain is first of all, and I also want to refer to Dick's statement, namely
 For his theme song, for God's sake.
 
 [01:23:49] Stephen Bassett:  
-And you don't get to be great unless you take on the really tough stuff, and just waiting around to win an election isn't how you get that way. In fact, that's what we've seen in the past recently. McCain. I can't imagine McCain vice president to George Bush. I think that would be just an awful idea. No, I doubt it. And what happened? What's the important thing about his run for the presidency is that if you look at the whole thing, which went on for about a year, what it finally came to, the point of it all, turned out maybe it wasn't the intention, but it turned out is that he did two things. One, he ended up, unlike any Republican in some time, picking up huge interest from Independents and other Democrats, which is why he won so big in New Hampshire. And secondly, the Reagan Democrats. Yes, well, you know what? Let me tell you. No, there was some. There was some Clinton Democrats vote before him. Well, there were, but their motivation wasn't the same. And the other thing he did was repudiate the extreme right, the Republican Party, religious right, and I think to some extension, the military right. And you may say, " Wait, wait, wait, wait!" No, he can't be the military right. Something that a lot of people don't know about McCain, you pick up if you read *Theocracy*, is that McCain upset a lot of Republicans a number of years ago when, not that long after his return from the POW experience, after he was in office, he came forward and very aggressively pursued rapprochement with Vietnam, and they just didn't like that at all.
+And you don't get to be great unless you take on the really tough stuff, and just waiting around to win an election isn't how you get that way. In fact, that's what we've seen in the past recently. McCain. I can't imagine McCain vice president to George Bush. I think that would be just an awful idea.
+
+[01:24:07] Art Bell:  
+No, I doubt it.
+
+[01:24:08] Stephen Bassett:  
+And what happened? What's the important thing about his run for the presidency is that if you look at the whole thing, which went on for about a year, what it finally came to, the point of it all, turned out maybe it wasn't the intention, but it turned out is that he did two things. One, he ended up, unlike any Republican in some time, picking up huge interest from Independents and other Democrats, which is why he won so big in New Hampshire. And secondly, the Reagan Democrats. Yes, well, you know what? Let me tell you. No, there was some. There was some Clinton Democrats vote before him. Well, there were, but their motivation wasn't the same. And the other thing he did was repudiate the extreme right, the Republican Party, religious right, and I think to some extension, the military right. And you may say, " Wait, wait, wait, wait!" No, he can't be the military right. Something that a lot of people don't know about McCain, you pick up if you read *Theocracy*, is that McCain upset a lot of Republicans a number of years ago when, not that long after his return from the POW experience, after he was in office, he came forward and very aggressively pursued rapprochement with Vietnam, and they just didn't like that at all.
 
 [01:25:14] Art Bell:  
 Well, another thing, the Bush presidents do not pick vice presidents smarter than they are.
@@ -1316,7 +1322,7 @@ Good night, Kynthia. Good night, Kynthia. All right. When we come back, Richard 
 5-5-0-3-3. First-time callers may reach Art at 1-7-7-5-7-2-7-12-22, or use the wildcard line at 1-7-7-5-7-2-7-12-95. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:52:54] Art Bell:  
-With a man who wrote the book On the Face on Mars, Richard C. Hoagland. He's been at that and working on it for the better part of twenty years. That's a long time. With us also tonight, Thomas Van Flandern, an astronomer who has a unique view of what might occasionally How does all that fit in? Well, I'm sure we'll get to that shortly. I'm Art Bell. Once again, Richard C. Hoagland and Professor Van Flandern. Gentlemen, welcome back. Tom, have you seen Mission Mars yet?
+With a man who wrote the book On the Face on Mars, Richard C. Hoagland. He's been at that and working on it for the better part of twenty years. That's a long time. With us also tonight, Thomas Van Flandern, an astronomer who has a unique view of what might occasionally occur to planets. How does all that fit in? Well, I'm sure we'll get to that shortly. I'm Art Bell. Once again, Richard C. Hoagland and Professor Van Flandern. Gentlemen, welcome back. Tom, have you seen Mission Mars yet?
 
 [01:53:36] Tom Van Flandern:  
 Yes, I saw it on opening night for last Friday. Haha! See that? Reaction? I liked the movie. Wasn't great. I'd give it a six on a scale of one to ten, but I did like the ending very much. I liked that because, of course, I knew a lot of things about it being even more fact the movie makers probably gave it credit for themselves.
@@ -1613,4 +1619,4 @@ Good night, Richard, and Art.
 Good night, Art.
 
 [02:29:57] Art Bell:  
-Good night, Richard. Good night, America. That's it. And good night, America. That's it, folks. We are out of time. Tomorrow night, the possessed.
+Good night, Richard. Good night, Tom. America, that's it. And good night, America. That's it, folks. We are out of time. Tomorrow night, the possessed.
