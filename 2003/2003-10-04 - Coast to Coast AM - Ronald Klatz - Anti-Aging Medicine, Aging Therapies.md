@@ -100,7 +100,7 @@ Oh, yes.
 [00:31:01] Caller 2:  
 Okay. You know where
 
-[00:31:01] Unknown Speaker 1:  
+[00:31:01] Caller 2:  
 I'm.
 
 [00:31:01] Art Bell:  
@@ -298,13 +298,13 @@ All right, have a good one.
 [00:41:48] Art Bell:  
 Right, take care. Be right back. What do you think? Could we? Have you ever done that? Have you ever? Have you ever flown? Have you ever suspended yourself in midair in any way at all? There might be a couple times when I was much much younger when I might remember I don't know a little something like that, a little extra suspension than one would expect. Coming up in a moment, boy, do we have a show for you! Ronald Klatz, Doctor Ronald Klatz is here. He's the physician founder and president of the American Academy of Anti-Aging Medicine. It's real McCoy, science-wise. Anybody out there want to live to
 
-[00:42:44] Unknown Speaker 2:  
+[00:42:44] Unknown Speaker 1:  
 Whether you're
 
 [00:42:45] Art Bell:  
 Be a hundred, maybe a thousand, stay right there.
 
-[00:43:17] Unknown Speaker 3:  
+[00:43:17] Unknown Speaker 2:  
 We'll see you next week.
 
 [00:43:45] Ross Mitchell:  
@@ -623,7 +623,7 @@ Sure, sure, but I mean, what? right. Well, hold on. We'll we'll get back to this
 [01:04:04] Ross Mitchell:  
 Subscribe to After Dark. Call toll free 1-888-727-5505.
 
-[01:04:13] Unknown Speaker 2:  
+[01:04:13] Unknown Speaker 1:  
 Electricity so fine. Look and dry your eyes.
 
 [01:05:12] Ross Mitchell:  
@@ -1220,7 +1220,7 @@ Let's hear it for polio and for leg braces. Gotcha. All right, hold on, doctor. 
 [01:46:56] Ross Mitchell:  
 Miss part of the show? Listen online with Streamlink. Log on to `CoastToCoastAM.com`. All the people
 
-[01:47:06] Unknown Speaker 4:  
+[01:47:06] Unknown Speaker 3:  
 Who are doing wrong. Yes, I've had a collar, but the a man. for now, there again.
 
 [01:48:10] Art Bell:  
@@ -2042,7 +2042,7 @@ As we did that, this that this scenario of old age will change, just as in the 1
 [02:30:10] Art Bell:  
 Gotcha. Hold on, Doctor. Doctor Ronald Klatz is my guest, and we're talking about anti-aging. Want to live forever out there? Huh? Maybe it's coming.
 
-[02:31:24] Unknown Speaker 5:  
+[02:31:24] Unknown Speaker 4:  
 Ronald
 
 [02:31:36] Ross Mitchell:  
