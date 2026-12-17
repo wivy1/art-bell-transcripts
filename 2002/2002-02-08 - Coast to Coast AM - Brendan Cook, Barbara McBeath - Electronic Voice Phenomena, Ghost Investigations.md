@@ -1840,10 +1840,10 @@ Hi. Where are you?
 I'm Marcia in Fort Smith, Arkansas, listening to you on KWHN 1650 and 1320 AM out of Fort Smith.
 
 [02:19:30] Art Bell:  
-Well, that's the way to do it. All right.
+Well, that's the way to do it.
 
 [02:19:31] Caller 9 (Marcia):  
-Thank you. Good morning, Barbara, Brendan. It's been a wonderful show. I have a young friend with me who is just embarking on her journey into spirituality, so this has been very enlightening for her. And the questions I had were actually hers. She's a little bashful about talking to you.
+All right. Thank you. Good morning, Barbara, Brendan. It's been a wonderful show. I have a young friend with me who is just embarking on her journey into spirituality, so this has been very enlightening for her. And the questions I had were actually hers. She's a little bashful about talking to you.
 
 [02:19:49] Art Bell:  
 That's all right. That's okay. Don't worry about it. Just get
