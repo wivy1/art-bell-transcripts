@@ -1761,10 +1761,16 @@ Or what? Or what? Yep.
 Double pain of death, of course.
 
 [01:53:04] Art Bell:  
-Pain of death. All right. Family values. First-time callers, call area 702-727-1222. Zap. First-time caller line, you're on the air. Yeah, all right. Hello.
+Pain of death. All right. Family values.
+
+[01:53:06] Art Bell (recording):  
+First-time callers, call area 702-727-1222.
+
+[01:53:13] Art Bell:  
+Zap. First-time caller line, you're on the air. Yeah, all right. Hello.
 
 [01:53:18] Caller 40 (Bob):  
-Hi, this Bob, in Dallas.
+Hi, this is Bob in Dallas.
 
 [01:53:20] Art Bell:  
 Hi, Bob.
@@ -3060,7 +3066,7 @@ Not exactly. Do the wild thing. It's 702-727-1295.
 Here.
 
 [02:45:32] Art Bell:  
-Yeah. Well, no, thank you. See, I've heard that before. You know, he was just calling up to say something foul, and it didn't get on the air, and you wasted your call. Plus, you're a jerk. and now I know your voice. So it's too bad people like that. Wildcard line, you're on the air.
+Yeah. Well, no, thank you. See, I've heard that before. You know, he was just calling up to say something foul, and it didn't get on the air, and you wasted your call. Plus, you're a jerk. And now I know your voice. So it's too bad people like that. Wildcard line, you're on the air.
 
 [02:45:56] Caller 68 (Christine):  
 Hi. Hi. Good morning, Art.
