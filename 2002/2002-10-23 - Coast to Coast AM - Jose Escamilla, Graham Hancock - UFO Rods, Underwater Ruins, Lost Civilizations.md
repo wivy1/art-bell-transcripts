@@ -311,7 +311,7 @@ And one of the most extraordinary things about it is that it's still not been po
 Have you been privileged to see these?
 
 [00:44:21] Graham Hancock:  
-Yeah, I've seen some of the images and for when I was researching Underworld, the new book, we talked to Paulina Zelitsky and we talked to other people around her and I've included some material and discussion of this in the new book. And what's amazing is that over the last few months, it really hasn't moved forward much. And this to me says where are our priorities in research and why do we get so focused on a particular idea of the past that when something new and intriguing comes like this, we don't have scientists rushing from all over the world to put in the necessary funding to provide the equipment to get down there and find out what's going on? I mean, at this stage, you have to say maybe, maybe not. I am more and more inclined to view that we are looking at the remains of a great city underwater, but it has to be settled with research in the field. And the staggering thing is, although we've known about this for more than a year now, that it's not been possible to put in place the necessary equipment and personnel to do this research properly. I hope that it will come. The depth of the site is the most mysterious thing about it.
+Yeah, I've seen some of the images, and when I was researching *Underworld*, the new book, we talked to Paulina Zelitsky and we talked to other people around her and I've included some material and discussion of this in the new book. And what's amazing is that over the last few months, it really hasn't moved forward much. And this to me says where are our priorities in research and why do we get so focused on a particular idea of the past that when something new and intriguing comes like this, we don't have scientists rushing from all over the world to put in the necessary funding to provide the equipment to get down there and find out what's going on? I mean, at this stage, you have to say maybe, maybe not. I am more and more inclined to view that we are looking at the remains of a great city underwater, but it has to be settled with research in the field. And the staggering thing is, although we've known about this for more than a year now, that it's not been possible to put in place the necessary equipment and personnel to do this research properly. I hope that it will come. The depth of the site is the most mysterious thing about it.
 
 [00:45:36] Art Bell:  
 What do we know about that? In other words, in order for something to have gone below the surface that far, how old would that - In conventional thinking, how old would that make whatever is down there?
@@ -891,7 +891,7 @@ Yeah.
 And the result is sort of a nervous chuckle, and then back onto the internet.
 
 [01:52:14] Graham Hancock:  
-Yeah, that's absolutely correct. I had a very moving experience in the Hopi Nation back in 1994, where I met with and talked at length with a Hopi elder. He changed my perspective on the world forever. There was such Paul Sifki, he was called. There was such gravity about him and such depth
+Yeah, that's absolutely correct. I had a very moving experience in the Hopi Nation back in 1994, where I met with and talked at length with a Hopi elder. He changed my perspective on the world forever. There was such Paul Saufkie, he was called. There was such gravity about him and such depth
 
 [01:52:38] Art Bell:  
 Oh, yes.
