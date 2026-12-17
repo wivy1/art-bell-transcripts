@@ -1588,7 +1588,13 @@ East of the Rockies, you're on the air. Good morning. Hello.
 Hello.
 
 [01:30:06] Art Bell:  
-Yes. Hello, Art. Yes.
+Yes.
+
+[01:30:06] Caller 3:  
+Hello, Art.
+
+[01:30:07] Art Bell:  
+Yes.
 
 [01:30:08] Caller 3:  
 I'm just thankful just to be able to talk to you about this because I never knew about Art Bell, and there's two things that I've always wanted to talk to you about. The first thing is I have no recollection of what from a past experience moving into a house the first time as a child at five years old. Basically, what I'm getting at is it was like I was in a dream state, but I was awake.
