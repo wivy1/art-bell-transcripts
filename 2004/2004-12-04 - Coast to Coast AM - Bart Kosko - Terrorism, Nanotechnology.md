@@ -135,7 +135,7 @@ Oh.
 Do you see a voltage change? Are you- is your voltage going up or down?
 
 [00:28:23] Art Bell:  
-Oh well, that's an awfully good question, and I will answer it for you, but I can't answer it right now. I have not lately out and measured the voltage. As you know, I have any number of devices on there to prevent that voltage from getting in here and ruining equipment. And those devices remain in place. So to test that, I would have to go out and disconnect the antenna from all of that and measure it. And every time I do that, I get the hell shocked out of me. But I will go out and make a measurement. Would be interesting to know if it's varied. East of the Rockies, you're on the air. Hello.
+Oh well, that's an awfully good question, and I will answer it for you, but I can't answer it right now. I have not lately gone out and measured the voltage. As you know, I have any number of devices on there to prevent that voltage from getting in here and ruining equipment. And those devices remain in place. So to test that, I would have to go out and disconnect the antenna from all of that and measure it. And every time I do that, I get the hell shocked out of me. But I will go out and make a measurement. Would be interesting to know if it's varied. East of the Rockies, you're on the air. Hello.
 
 [00:29:00] Caller 3 (Dave):  
 Hi, this is Dave.
@@ -204,7 +204,7 @@ The Bahá'í. It's a religion called the Bahá'í.
 Oh, I have. Yeah, sure.
 
 [00:32:36] Caller 4:  
-Yes, I was wondering if you've had any guests or if you plan on having any guests talk about that.
+Yes, I was wondering if you've had any guests or if you plan on having any guests to talk about that.
 
 [00:32:41] Art Bell:  
 I hadn't considered it until you just now asked. Why? Why would it be interesting?
@@ -582,7 +582,7 @@ And we all thought that was it. I had discussions with some of my graduate stude
 Well, at some point, professor, certainly it will indicate that it's kind of like you know, SETI has been searching the skies now for alien talk for a lot of years, and even the people at SETI are now admitting. Look, given another, I don't know, 30, 40 years, whatever, if nothing is found, they're going to have to step forward and say nothing has been found. We've searched a lot of the sky, and sorry, nothing's found.
 
 [00:53:16] Bart Kosko:  
-That's a great point, Art, and it brings up the subtlety involved in negative evidence, which is the size of the search space. Negative evidence says if you search something and you don't find anything, it's evidence that there is nothing. I like to use the example: if you go shopping in a store and you leave the store, oh my God, I left my keys in the store. How much of the store will you have to search before you say, No, I was wrong, I didn't? Or if you think a particular book is in a library, that's a reasonably well-defined search space. And we go to other things like the Loch Ness, looking for Nessie, and for example, to compare that to the Northern California forest where Bigfoot might be roaming. And whatever the merits of the hypothesis that there's a Loch Ness monster or Bigfoot, we have stronger negative evidence that there's not a Loch Ness. Not conclusive, just because of the sonar sweeps there. It's easier to sonar sweep the Loch Ness, the Loch there, than it is to search the mountainous forests of California.
+That's a great point, Art, and it brings up the subtlety involved in negative evidence, which is the size of the search space. Negative evidence says if you search something and you don't find anything, it's evidence that there is nothing. I like to use the example: if you go shopping in a store and you leave the store and say, "Oh my God, I left my keys in the store". How much of the store will you have to search before you say, No, I was wrong, I didn't? Or if you think a particular book is in a library, that's a reasonably well-defined search space. And we go to other things like the Loch Ness, looking for Nessie, and for example, to compare that to the Northern California forest where Bigfoot might be roaming. And whatever the merits of the hypothesis that there's a Loch Ness monster or Bigfoot, we have stronger negative evidence that there's not a Loch Ness. Not conclusive, just because of the sonar sweeps there. It's easier to sonar sweep the Loch Ness, the Loch there, than it is to search the mountainous forests of California.
 
 [00:54:13] Art Bell:  
 Sure.
@@ -1041,13 +1041,13 @@ And that's governed by patents.
 How close are we, professor, to the molecular limit now?
 
 [01:34:50] Bart Kosko:  
-You know, we keep hearing kind of a scare sense that we're going to hit it next five years, and we've been hearing that for about twenty years. It's very much like coming upon the year 2000. There was that window we would think about it, the year 1990, and we think about it sort of the same way in '95. But it does seem now, really, truly, as if we're coming up on it. Where the devices, the lithography, the ways of carving the little patterns for the electrons to flow can't be taken that much further. Doesn't mean though you can't squeeze a lot more efficiency out of the current designs, and that's really what the chip makers have been doing. But in some sense, Art, a lot of what happens is a kind of a stenciling program. You have a design for the circuit and you shrink it, for example, intuitively on a copy machine. Then you shrink it again and shrink it again and shrink it again. Then you enshrine that, you burn that in somehow. That whole technique is going to have to change. And one way it looks promising is with polymer type chips, plastic chips. They don't have the electrical capability of the current devices. But
+You know, we keep hearing kind of a scare sense that we're going to hit it in the next five years, and we've been hearing that for about twenty years. It's very much like coming upon the year 2000. There was that window we would think about it, the year 1990, and we think about it sort of the same way in '95. But it does seem now, really, truly, as if we're coming up on it. Where the devices, the lithography, the ways of carving the little patterns for the electrons to flow can't be taken that much further. Doesn't mean though you can't squeeze a lot more efficiency out of the current designs, and that's really what the chip makers have been doing. But in some sense, Art, a lot of what happens is a kind of a stenciling program. You have a design for the circuit and you shrink it, for example, intuitively on a copy machine. Then you shrink it again and shrink it again and shrink it again. Then you enshrine that, you burn that in somehow. That whole technique is going to have to change. And one way it looks promising is with polymer type chips, plastic chips. They don't have the electrical capability of the current devices. But
 
 [01:35:49] Art Bell:  
 Well, we should be able to project, shouldn't we, fairly reasonably when we get to the molecular stopping point. What's your best guess?
 
 [01:36:00] Bart Kosko:  
-It's a fuzzy boundary. I think we will have surmounted it within ten years. But here's what we can do: we can kind of stop in front of it and spend a lot of time improving the efficiency of the chips we have in the software. And
+It's a fuzzy boundary. I think we will have surmounted it within ten years. But here's what we can do: we can kind of stop in front of it, Art, and spend a lot of time improving the efficiency of the chips we have in the software. And
 
 [01:36:13] Art Bell:  
 Well, we might have to do that if we're not ready for the leap.
@@ -1095,7 +1095,7 @@ Maybe, and it's stimulated an immense amount of creativity, which you have to vi
 Right.
 
 [01:37:55] Bart Kosko:  
-Doing that now, and a variety of other things. So the actual device that will be in your next computer you order from Dell or whatever, you're not going to see that for a while. That may seem to be that, but at the research level, it's just the opposite. It's an explosion. It's an exponentialization, as you also see, by the way, in the filing of nanotech and nanotype patents.
+Doing that now, and a variety of other things. So the actual device that will be in your next computer that you order from Dell or whatever, you're not going to see that for a while. That may seem to be that, but at the research level, it's just the opposite. It's an explosion. It's an exponentialization, as you also see, by the way, in the filing of nanotech and nanotype patents.
 
 [01:38:14] Art Bell:  
 How much of a- if we manage to develop nanotechnology and put it into computer application, can you project for us how big a leap that would be? Can you give conceptualize for us somehow or another in words as compared to today's top line computer where we'd be?
@@ -1536,7 +1536,7 @@ In other words, a fighter jet controlled at the speed of thought. That's what we
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:01] Art Bell:  
-Heaven in a chip. Oh yes. Even if you know, I got to think about it. Even if it was really short little trips, nano trips, so to speak, and you were back fairly rapidly. Well, who wouldn't want another shot of that right away? Oh no. Now I think that'd be illegal as heck. That'd be imported from some, probably from China. Heaven in a chip trips from China could be, huh? We'll be right back. I'll say. Pretty interesting. Brandy in Niagara-on-the-Lake writes, "Heaven chips, what you're describing has been explored in science fiction. There's an episode called 'Better Than Life' in the TV show Red Dwarf. I think they have a book by that name too." So, I, you know, my position is it would be absolutely illegal. No doubt it's coming, and probably from China. They'd probably be the center of it. You know, the way the Golden Triangle is for dope or whatever. Professor, one other thing before we get the phones, the big question, and that is, do you feel? And this was a question I was entitled to ask you. There is more to the self or soul than memory and signal processing. Now you work in those fields, and you're a scientist. And I wonder how hardcore you are. I mean, is the human brain nothing more than an extremely complex? Oh yes, indeed. But nothing more than signal processing and memory and speed and computation. Is there a soul beyond all of that? Do you think, professor?
+Heaven in a chip. Oh yes. Even if you know, I got to think about it. Even if it was really short little trips, nano trips, so to speak, and you were back fairly rapidly. Well, who wouldn't want another shot of that right away? Oh no. Now I think that'd be illegal as heck. That'd be imported from some, probably from China. Heaven in a chip trips from China could be, huh? We'll be right back. I'll say. Pretty interesting. Brandy in Niagara-on-the-Lake writes, "Heaven chips, what you're describing has been explored in science fiction. There's an episode called 'Better Than Life' in the TV show Red Dwarf. I think they have a book by that name too." So, I, you know, my position is it would be absolutely illegal. No doubt it's coming, and probably from China. They'd probably be the center of it. You know, the way the Golden Triangle is for dope or whatever. Professor, one other thing before we get to the phones, the big question, and that is, do you feel? And this was a question I was entitled to ask you. There is more to the self or soul than memory and signal processing. Now you work in those fields, and you're a scientist. And I wonder how hardcore you are. I mean, is the human brain nothing more than an extremely complex? Oh yes, indeed. But nothing more than signal processing and memory and speed and computation. Is there a soul beyond all of that? Do you think, professor?
 
 [02:14:09] Bart Kosko:  
 Two questions there. The first question is: Just memory and signal processing? Answer: Yes. Is there more? No.
@@ -1590,7 +1590,7 @@ Yes.
 And it's a good shorthand, I agree, but to ask the question the way you've asked it, no.
 
 [02:15:49] Art Bell:  
-Straight out of nowhere. But tomorrow night, I'm going to have a fellow named Matthew Alper. He's a brilliant guy that a lot of my audience hates, and you know why they hate him?
+Straight out of nowhere. But tomorrow night, I'm going to have a fellow on named Matthew Alper. He's a brilliant guy that a lot of my audience hates, and you know why they hate him?
 
 [02:15:58] Bart Kosko:  
 Why?
@@ -1695,7 +1695,7 @@ Right, and so it doubles every three years. But in a wink of a digital eye, Art.
 Yes.
 
 [02:21:55] Bart Kosko:  
-We are at a point where powers of computers that cost a nickel greatly outstrip anything the human brain can do. And the porting technology gets better. Again, whether we can upload into that, that's a tougher proposition. I think we'll do it in fuzzy little steps. We already have the preliminary implants underway, and there'll be many, many more of those, and primarily with people suffering maladies from near blindness or deafness and things like that. But it's not a big step from that, technologically speaking, to supplement the brain. If you can really supplement it, and eventually, why not back it up and, frankly, replace it outright. Play the music on many different instruments.
+We are at a point where the powers of computers that cost a nickel greatly outstrip anything the human brain can do. And the porting technology gets better. Again, whether we can upload into that, that's a tougher proposition. I think we'll do it in fuzzy little steps. We already have the preliminary implants underway, and there'll be many, many more of those, and primarily with people suffering maladies from near blindness or deafness and things like that. But it's not a big step from that, technologically speaking, to supplement the brain. If you can really supplement it, and eventually, why not back it up and, frankly, replace it outright. Play the music on many different instruments.
 
 [02:22:34] Art Bell:  
 Wouldn't immortality frighten you?
@@ -1994,7 +1994,7 @@ No, no, no, no. I'm just taking the first order of the description of the event,
 Okay.
 
 [02:43:14] Bart Kosko:  
-And I offer this in my earlier book, Fuzzy Thinking, and in my textbooks and some of the papers you can download online. On, I developed something called the BAM, or the Bidirectional Associative Memory, and a whole family of math models. So have a lot of other researchers, we know a lot about how we store patterns in memory, we are pattern recognition creatures, and so it can well be that your brain is doing a lot for you in its unconscious mode, is taking similar events, triggering events that you may not be fully aware of, and maybe for survival type reasons, associating those with patterns that may assist you, and it can cause a flash. In particular, I've used this to explain the effect of your life flashing before your eyes when you're about to die. I mean, that makes perfect evolutionary sense. You have a massive associative memory search. It would be in parallel, not in serial, and those creatures who had associative memories that searched such a way would have outlived on the margin those who did not. So I think we can account for the mechanism for those kinds of things. My argument against it, Art, if there really is in your brain, in the meat, in the neurons, an ability, a precognition, that would convey such incredible selective pressure in the evolutionary arms race to pass on your genes that everybody should have it. And unless it's just starting to break now, which is technically possible, the fact that it's not here is powerful negative evidence that it's not there.
+And I offer this in my earlier book, Fuzzy Thinking, and in my textbooks and some of the papers you can download online. On, I developed something called the BAM, or the Bidirectional Associative Memory, and a whole family of math models. So have a lot of other researchers, we know a lot about how we store patterns in memory, we are pattern recognition creatures, and so it can well be that your brain, which is doing a lot for you in its unconscious mode, is taking similar events, triggering events that you may not be fully aware of, and maybe for survival type reasons, associating those with patterns that may assist you, and it can cause a flash. In particular, I've used this to explain the effect of your life flashing before your eyes when you're about to die. I mean, that makes perfect evolutionary sense. You have a massive associative memory search. It would be in parallel, not in serial, and those creatures who had associative memories that searched such a way would have outlived on the margin those who did not. So I think we can account for the mechanism for those kinds of things. My argument against it, Art, if there really is in your brain, in the meat, in the neurons, an ability, a precognition, that would convey such incredible selective pressure in the evolutionary arms race to pass on your genes that everybody should have it. And unless it's just starting to break now, which is technically possible, the fact that it's not here is powerful negative evidence that it's not there.
 
 [02:44:39] Art Bell:  
 Well, I kind of thought that's what you'd say in the first place-that it just isn't there-and you did say that.
@@ -2123,7 +2123,7 @@ Yes.
 Don't these radio frequencies that we're talking about with cell phones and all that- Aren't we being bombarded anyway, even if we're not using the cell phones?
 
 [02:48:55] Art Bell:  
-It's a actually a very good question. In the modern world, Professor, if you could see, into the electromagnetic spectrum, it would scare the holy you know what out of you. It really would. I mean, there would be rays going everywhere, passing through you. And so, his question in larger scheme of things is a good one.
+It's a actually a very good question. In the modern world, Professor, if you could see, into the electromagnetic spectrum, it would scare the holy you know what out of you. It really would. I mean, there would be rays going everywhere, passing through you. And so, his question in the larger scheme of things is a good one.
 
 [02:49:18] Bart Kosko:  
 It is, and, Art, the first chapter of my novel, Nanotime, which is about World War III. The bad guy, in effect, has a chip in the brain and pauses for a moment, and you get to see all those thousands of signals bombarding it. Now they're very faint, so it doesn't cause a problem in terms of the intensity of the electromagnetic fields or anything like that. But you're right. Right now, if you could, if you really had the signal processing capability, you could watch thousands of, hundreds of TV programs in effect and listen to thousands of conversations. It's all passing through in a very faint but detectable way.
