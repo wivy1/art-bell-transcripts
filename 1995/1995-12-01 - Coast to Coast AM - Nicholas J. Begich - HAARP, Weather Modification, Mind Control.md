@@ -740,10 +740,10 @@ Know,
 The fact is, if you look at where they're located, you know, there there are anomalous occurrences there, which which again would indicate that you have an area on the planet that's already got some unique characteristics that are unusual, that are different from other places. So what happens when you add energy into a system like that?
 
 [01:30:11] Art Bell:  
-Good question. You
+Good question.
 
 [01:30:11] Nicholas J. Begich:  
-Know, your guess is as good as mine. Could it? Is it going to create a lesser effect? I doubt it.
+You know, your guess is as good as mine. Could it? Is it going to create a lesser effect? I doubt it.
 
 [01:30:17] Art Bell:  
 All right. With respect to protection, could you please ask Dr. Begich what power levels you would need with a white noise generator to be effective? In other words, would it need to be X number of watts for X number of square feet of protection?
@@ -1341,10 +1341,10 @@ Right.
 But if this is capable of creating a complete disorientation among its number one, could it possibly be used to disorient a certain amount of the of the population here in America, so that a certain echelon or special people are allowed to escape to the tunnels if there is a I mean global catastrophe.
 
 [02:31:09] Art Bell:  
-All right. Very quickly, Doctor, because we're about out of
+All right. Very quickly, Doctor, because we're about out of time.
 
 [02:31:12] Nicholas J. Begich:  
-Time. Basically, you know, I I don't know that the earlier show, but can it disrupt my mental function? A large percentage population. The answer to that is yes.
+Basically, you know, I I don't know that the earlier show, but can it disrupt my mental function? A large percentage population. The answer to that is yes.
 
 [02:31:21] Art Bell:  
 All right. I want to tell you, it has been enlightening, to say the least. A little frightening, a little hopeful, but and and so I don't know how to feel about it. I guess it's going to go on, whether we want it to or not. That's I guess the way I feel. I mean we might write letters to congressmen or senators, but the bottom line is I'll bet this sucker gets funded, no matter what we do, doctor. So we're going to come back to you at some point as you find out more, which you're doing, I know.
