@@ -2245,13 +2245,13 @@ I have a couple of questions for you.
 Okay.
 
 [01:57:44] Caller 34 (Tracy):  
-First of all, do these changes at Giza relate to art parts?
+First of all, do these changes at Giza relate to Art's Parts?
 
 [01:57:50] Art Bell:  
 Well, I don't think so. I I don't know. I mean, Richard C. Hoagland will not tell me what he's going to talk about, so I
 
 [01:57:59] Caller 34 (Tracy):  
-Don't know. Okay, and I haven't caught everything that you have talked about in terms of art parts, and I'm really curious if he could maybe give me some quick and dirty information on what they
+Don't know. Okay, and I haven't caught everything that you have talked about in terms of Art's Parts, and I'm really curious if he could maybe give me some quick and dirty information on what they
 
 [01:58:12] Art Bell:  
 Are. they are allegedly from a crash at Roswell, they or or at Socorro. Actually, we know where, but we haven't said yet. In that area, let's put it that way.
