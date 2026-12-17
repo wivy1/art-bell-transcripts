@@ -1686,7 +1686,7 @@ They both had a lot of attention. When the experiment took place, one leaf conti
 We have considered that, as I say, as I said, one thing that Dr. Schwartz has wondered about is whether or not this is a neglect effect, whether the the control leaf is just getting neglected. But the interesting thing that would suggest otherwise is the fact that there was a big glow effect, bigger than normal, that we that that leaf truly did glow, much more than normal, and that would suggest the power of a you know a positive force of intention.
 
 [02:35:50] Art Bell:  
-All right, Lynne, we have come to the end of the program. Again, The Field, which has been out for a while, is your book, The Quest for the Secret Force of the Universe, and of course now The Intention Experiment. Those who are interested, I recommend you go to `Amazon.com`, look up The Intention Experiment, get it on the way to you, and read all about this. This, which may be the biggest force in the universe someday. Lynne, thank you so very much for being on Coast.
+All right, Lynne, we have come to the end of the program. Again, The Field, which has been out for a while, is your book, The Quest for the Secret Force of the Universe, and of course now The Intention Experiment. Those who are interested, I recommend you go to `amazon.com`, look up The Intention Experiment, get it on the way to you, and read all about this. This, which may be the biggest force in the universe someday. Lynne, thank you so very much for being on Coast.
 
 [02:36:17] Lynne McTaggart:  
 It's been my pleasure, Art, and I look forward to these experiments.
