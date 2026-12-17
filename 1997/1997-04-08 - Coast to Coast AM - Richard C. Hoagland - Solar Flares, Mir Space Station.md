@@ -241,7 +241,7 @@ Because it's rotating, the the blob of stuff does not fly straight out. It flies
 [00:13:02] Art Bell:  
 The on the ground. Or, or like when a golfer puts on a little hill, he sends it up on a little curve to the hole.
 
-[00:13:06] Unknown Speaker 1:  
+[00:13:06] Richard C. Hoagland:  
 Right.
 
 [00:13:07] Richard C. Hoagland:  
@@ -604,7 +604,7 @@ We couldn't
 [00:29:00] Richard C. Hoagland:  
 Have that now.
 
-[00:29:00] Unknown Speaker 2:  
+[00:29:00] Unknown Speaker 1:  
 No,
 
 [00:29:01] Art Bell:  
@@ -656,10 +656,13 @@ The cosmonauts on MIR.
 Okay. They have a storm cellar in MIR.
 
 [00:30:08] Art Bell:  
-We have not been able to be in communication with
+We have not been able to be in communication with MIR for four days.
 
-[00:30:13] Unknown Speaker 3:  
-MIR for four days. Okay. I don't know
+[00:30:12] Richard C. Hoagland:  
+Okay.
+
+[00:30:13] Art Bell:  
+I don't know
 
 [00:30:14] Art Bell:  
 What that means. I'm just telling you it's true.
@@ -736,7 +739,7 @@ Go on and read the next sentence right after where you where you concluded.
 [00:34:13] Art Bell:  
 All right. Ah, let's move more. Bell brushes off critics who charge that his uncritical airing of such nonsense only promotes scientific illiteracy, and as in the case of Heaven's Gate, can actually have harmful consequences.
 
-[00:34:27] Unknown Speaker 4:  
+[00:34:27] Unknown Speaker 2:  
 Okay.
 
 [00:34:27] Richard C. Hoagland:  
