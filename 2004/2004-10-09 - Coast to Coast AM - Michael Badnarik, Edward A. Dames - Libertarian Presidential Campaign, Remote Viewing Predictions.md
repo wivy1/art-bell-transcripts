@@ -11,7 +11,7 @@ First though, I want to wish my wife, my beautiful wife Ramona, happy birthday, 
 
 The webcam photograph up there tonight is an interesting one. You remember, or maybe you don't. ABC was here, ABC Network Television, and they came back. They came back for a second visit and more high definition photography. This was pretty cool, actually. They went out, if you can imagine this, the ABC crew went out into the field, up adjacent from my house, and you know photographed the house for a special reason. Actually, for the opening of this ABC documentary, it should be really cool. I can't divulge just how cool it'll be. They've told me, but it's going to be a special on UFOs coming up in either February or March. They're about to get their air date. And so I snuck around the long way, went up into the field, about an eighth of a mile from my house actually, and took a photograph of them taking a photograph of my house, and so that's up on the webcam. That happened on Thursday, so that kept us busy for a while. Anytime they're around, they're quite a group, let me tell you.
 
-Anyway, don't forget about that special when see I can't remind you of exactly when it is. Sometime in February or March, be a two hours special with Peter Jennings on UFOs, a serious look at ufology, and I must say they've done a wonderful job. They've shot about ninety hours of video so far in high definition, and it should be serious and real. So this is one you're going to want to catch when it comes around. Now debates. How many of you saw the debates? Well, of those of you that did, I wonder if you share with me the, you know, the thought that my God, they were scripted. Holy smokes! I've never seen anything like it in my life. There was just literally no interaction, and of course, this is because it was choreographed in sort of a collective bargaining session between the right and the left. You know, the Democrats and the Republicans about what they could and couldn't do, and they couldn't do most things. So, I guess you'll call them debates if you wish. There, you know, whatever happened to the League of Women Voters anyway? Didn't they used to set that up? Since I was a child, I remember that League of Women Voters, and now somehow it's passed from their hands into the hands of the respective political parties, which don't have a whole lot of interest in anything really spirited. Not either one of them. They want to keep any possibility of a goof to a minimum for each candidate, and that results in pure pap as far as I'm concerned. And then there was the audience. Did anybody out here notice that the audience? They must have scared the holy hell out of those people, because there wasn't so much as a chuckle, a groan, a cough. Even the people who were asking the questions looked scared to death. I wonder if they had them in for psychological observation or something, you know, about whether they might go crazy and ask a real question, something like that. You know, make sure they weren't the type of person prone to you know going off on their own and asking something unscripted. God forbid something unscripted should have happened in the debates. Anyway, my candidate, I'm a libertarian. In case you didn't know, I'm official member of Libertarian Party. I've been for I don't know 12 years or something. My candidate, well, he was there. He was at the debates. The trouble is though that my candidate got arrested. Michael Badnarik got arrested. He went to the debates and he got arrested. And so, in a moment, if you know, he's on his way from a some kind of function, you know, trying to get to a telephone. So, in a moment, if I can raise him, no guarantees of that, but if I can raise him, we're going to get him here on the air, and we're going to talk a little bit about well, why he ends up in handcuffs while the well, if you want to call a debate, goes on inside. Well, this is a very interesting situation. I'm actually trying to get the hotel on the phone right now. Well, hello there. This is a radio broadcast, and I need to get hold of room four two two zero, please. Four two two zero. We'll just let that go out. We don't even know what hotel it is here. So, all right, Michael, hold on a moment, please. All right, we're going to do this. Hallelujah, Michael literally just walked through the door. Michael Badnarik, welcome to the program.
+Anyway, don't forget about that special when see I can't remind you of exactly when it is. Sometime in February or March, be a two-hour special with Peter Jennings on UFOs, a serious look at ufology, and I must say they've done a wonderful job. They've shot about 90 hours of video so far in high definition, and it should be serious and real. So this is one you're going to want to catch when it comes around. Now debates. How many of you saw the debates? Well, of those of you that did, I wonder if you share with me the, you know, the thought that my God, they were scripted. Holy smokes! I've never seen anything like it in my life. There was just literally no interaction, and of course, this is because it was choreographed in sort of a collective bargaining session between the right and the left. You know, the Democrats and the Republicans about what they could and couldn't do, and they couldn't do most things. So, I guess you'll call them debates if you wish. There, you know, whatever happened to the League of Women Voters anyway? Didn't they used to set that up? Since I was a child, I remember that League of Women Voters, and now somehow it's passed from their hands into the hands of the respective political parties, which don't have a whole lot of interest in anything really spirited. Not either one of them. They want to keep any possibility of a goof to a minimum for each candidate, and that results in pure pap as far as I'm concerned. And then there was the audience. Did anybody out here notice that the audience? They must have scared the holy hell out of those people, because there wasn't so much as a chuckle, a groan, a cough. Even the people who were asking the questions looked scared to death. I wonder if they had them in for psychological observation or something, you know, about whether they might go crazy and ask a real question, something like that. You know, make sure they weren't the type of person prone to you know going off on their own and asking something unscripted. God forbid something unscripted should have happened in the debates. Anyway, my candidate, I'm a libertarian. In case you didn't know, I'm official member of Libertarian Party. I've been for I don't know 12 years or something. My candidate, well, he was there. He was at the debates. The trouble is though that my candidate got arrested. Michael Badnarik got arrested. He went to the debates and he got arrested. And so, in a moment, if you know, he's on his way from a some kind of function, you know, trying to get to a telephone. So, in a moment, if I can raise him, no guarantees of that, but if I can raise him, we're going to get him here on the air, and we're going to talk a little bit about well, why he ends up in handcuffs while the well, if you want to call a debate, goes on inside. Well, this is a very interesting situation. I'm actually trying to get the hotel on the phone right now. Well, hello there. This is a radio broadcast, and I need to get hold of room 4220, please. 4220. We'll just let that go out. We don't even know what hotel it is here. So, all right, Michael, hold on a moment, please. All right, we're going to do this. Hallelujah, Michael literally just walked through the door. Michael Badnarik, welcome to the program.
 
 [00:07:26] Michael Badnarik:  
 Thank you very much.
@@ -44,7 +44,7 @@ Absolutely.
 So this was a full downtown arrest. Did they know? They were aware, weren't they? Who they were cuffing?
 
 [00:08:54] Michael Badnarik:  
-Well, they were eventually, and it should have caused them some suspicion when they had five or six different television cameras there. I was, you know, catching a small sun tan there late at night with all the lights and cameras.
+Well, they were eventually, and it should have caused them some suspicion when they had five or six different television cameras there. I was, you know, catching a small suntan there late at night with all the lights and cameras.
 
 [00:09:10] Art Bell:  
 Yeah, I'm sure. So you were arrested for what? Should I assume trespassing?
@@ -68,7 +68,7 @@ And the two of us were doing this together. In fact, based on the way this was a
 The riot police, Michael. Though the Libertarian, though our party is a, you know, it's not as big as the Republican or the Democrat party. It is a party of significance. I doubt you could talk to any American who would not have heard of the Libertarian Party. So it's not insignificant. And from that point of view, to be arresting its candidate for the presidency at a so-called debate is a little ludicrous, isn't it?
 
 [00:11:18] Michael Badnarik:  
-Well, you know, it's a whole lot ludicrous. And as David Cobb and I were eventually handcuffed and put into the police van, the officers were asking us questions. And there were a couple of officers who didn't know. And one one police officer said, " Which one of you is a presidential candidate?" I said, " We're both presidential candidates." And I said, " Isn't it a little bit odd that you have two presidential candidates that you're cuffing at a presidential debate?"
+Well, you know, it's a whole lot ludicrous. And as David Cobb and I were eventually handcuffed and put into the police van, the officers were asking us questions. And there were a couple of officers who didn't know. And one police officer said, "Which one of you is a presidential candidate?" I said, "We're both presidential candidates." And I said, "Isn't it a little bit odd that you have two presidential candidates that you're cuffing at a presidential debate?"
 
 [00:11:50] Art Bell:  
 God, how did the police officer respond?
@@ -86,7 +86,7 @@ Yes, they did.
 Oh my!
 
 [00:12:31] Michael Badnarik:  
-That was the trespassing. You know, originally it was refusing to obey a reasonable order, instruction from a police officer, and then later they added the
+That was the trespassing. You know, originally it was refusing to obey a reasonable order, instruction from a police officer, and then later they added the-
 
 [00:12:44] Art Bell:  
 Trespassing.
@@ -95,7 +95,7 @@ Trespassing.
 Trespassing.
 
 [00:12:46] Art Bell:  
-So where does it out of curiosity? Before I've got a million other questions, but where does it go from here? I mean, do you end up going to court on this?
+So where does it go, out of curiosity? Before I've got a million other questions, but where does it go from here? I mean, do you end up going to court on this?
 
 [00:12:52] Michael Badnarik:  
 I could if I choose.
@@ -137,7 +137,7 @@ Well, I think even a majority of them, no doubt, but I wonder how many of the pe
 Yes. Well, I like to point out that Henry Ford once said that you can have your car painted any color you want as long as it's black, which is not a legitimate choice. Now the Democrats and Republicans are trying to convince us that you can have any president you want as long as it's Bush or Kerry.
 
 [00:15:56] Art Bell:  
-Yeah,
+Yeah.
 
 [00:15:57] Michael Badnarik:  
 That is also not a legitimate choice.
@@ -224,7 +224,7 @@ I've been challenging George Bush and John Kerry to the debates for the last thr
 Well, I'm going for the latter offering. I'm absolutely certain that is the case because it would have been just would have been an entirely it would have been a real debate. Actually, it would have been a real debate. I mean, even if in the end one of those two were to be elected, if you and perhaps a couple of others, how much, how many states does Green Party have?
 
 [00:20:24] Michael Badnarik:  
-Thirty-seven, I believe.
+37, I believe.
 
 [00:20:27] Art Bell:  
 Well, that's legit too, then.
@@ -236,16 +236,16 @@ Yes, it is. Yes, it is. Any candidate who is on the ballot in enough states to m
 This is absolutely incredible. I mean, to me, it's absolute arrested for God's sakes. Hold on, Michael. We're going to take the bottom of the hour break. Michael Badnarik, who is the Libertarian Party candidate for the presidency of the United States. I guess. Well, I guess he just got bailed out, and so that's how he's able to be with us tonight because he got arrested. He got arrested at the debates. Arrested at the debates. From the high desert in the middle of the night. This is Coast to Coast.
 
 [00:21:22] Ross Mitchell:  
-Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`. With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 1-800-825-5033. From West of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`. To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:25] Art Bell:  
-And this hour, my guest is Michael Badnarik. He is the Libertarian Party's candidate for the office of the presidency of the United States. And he went to the debates. No, you didn't miss anything if you saw the debates. He didn't get take part in them. In fact, actually, when he got there, he was arrested, slammed in handcuffs, and I don't know, carted away to wherever it is he went. We'll ask about that in a moment. Stay right where you are. It would be absolute political heresy to have somebody in there who might present ideas and questions that could capture the imagination and the fire of the American public, and so instead of allowing such, why they arrested this candidate? Forty-eight states, he's on the ballot in forty-eight states in Washington and Washington D.C., and they arrested him. Did they take you to a police station or what?
+And this hour, my guest is Michael Badnarik. He is the Libertarian Party's candidate for the office of the presidency of the United States. And he went to the debates. No, you didn't miss anything if you saw the debates. He didn't get take part in them. In fact, actually, when he got there, he was arrested, slammed in handcuffs, and I don't know, carted away to wherever it is he went. We'll ask about that in a moment. Stay right where you are. It would be absolute political heresy to have somebody in there who might present ideas and questions that could capture the imagination and the fire of the American public, and so instead of allowing such, why they arrested this candidate? 48 states, he's on the ballot in 48 states in Washington and Washington D.C., and they arrested him. Did they take you to a police station or what?
 
 [00:24:41] Michael Badnarik:  
-Absolutely, we were put into a van, handcuffed and put into a van, and they were getting ready to transport us to the police station when five college students were, you know, walking home and the same way they go home every other time, and didn't realize that they had stumbled into a zone. So they arrested, you know, three young men and two young ladies. Wow. And so we were there for about an additional hour and a half. So it was from eight o'clock when we crossed the line, and they finally, you know, released us back onto the street at twelve o' one, just after midnight.
+Absolutely, we were put into a van, handcuffed and put into a van, and they were getting ready to transport us to the police station when five college students were, you know, walking home and the same way they go home every other time, and didn't realize that they had stumbled into a zone. So they arrested, you know, three young men and two young ladies. Wow. And so we were there for about an additional hour and a half. So it was from eight o'clock when we crossed the line, and they finally, you know, released us back onto the street at 12:01, just after midnight.
 
 [00:25:17] Art Bell:  
-Twelve o' one. By then, of course, they were well aware of who they had in custody.
+12:01. By then, of course, they were well aware of who they had in custody.
 
 [00:25:22] Michael Badnarik:  
 Oh sure. I mean, we were advertising who we were.
@@ -254,16 +254,16 @@ Oh sure. I mean, we were advertising who we were.
 Huh.
 
 [00:25:26] Michael Badnarik:  
-And I've just been told that a copy of the lawsuit that we have filed is posted on our website now. So if anybody wants to go out and review that document,
+And I've just been told that a copy of the lawsuit that we have filed is posted on our website now. So if anybody wants to go out and review that document-
 
 [00:25:38] Art Bell:  
-And that website would be
+And that website would be?
 
 [00:25:40] Michael Badnarik:  
-That website would be `Badnarik.org`.
+That website would be `badnarik.org`.
 
 [00:25:42] Art Bell:  
-That is
+That is?
 
 [00:25:43] Michael Badnarik:  
 B-A-D-N-A-R-I-K.
@@ -446,7 +446,7 @@ Well, absolutely. Those are the people who perpetrated the crime, and if they ar
 Yeah, that's right.
 
 [00:38:04] Michael Badnarik:  
-You know,
+You know-
 
 [00:38:04] Art Bell:  
 Speaking of that, neighboring fat lips. There's Iran and there's North Korea. Now, while we went after this country and now occupied at a high cost, which didn't have weapons of mass destruction. Iran is well on the way. I think North Korea is now said to have maybe six or seven atomic bombs. Michael, what's your expectation? Do you think that the United States, as represented by either one of the political parties, is going to go after these nations soon and next?
@@ -455,16 +455,16 @@ Speaking of that, neighboring fat lips. There's Iran and there's North Korea. No
 I again, I don't have enough political savvy to know what the Democrats and Republicans are going to do. And I do recognize that there are other countries out there that have nuclear weapons, and it's not possible. It's not possible to prevent them from getting nuclear weapons. The only thing that we can do is to proceed with a foreign policy that's not going to trigger them into using it on us,
 
 [00:39:02] Art Bell:  
-Which, in your estimation, would be one of disengagement-absolutely
+Which, in your estimation, would be one of disengagement.
 
 [00:39:07] Michael Badnarik:  
-Non-interventionism, as libertarians prefer to call it. We want to follow the advice that George Washington gave us during his farewell address, when he said that we should have economic ties with all countries and entangling alliances with none. In other words, we should, you know, open up our markets to other countries, sell them goods, which is going to improve our economy. It's going to raise their standard of living, and when we're giving them food and cell phones, they're going to be far less likely to blow up our buildings.
+Absolutely. Non-interventionism, as libertarians prefer to call it. We want to follow the advice that George Washington gave us during his farewell address, when he said that we should have economic ties with all countries and entangling alliances with none. In other words, we should, you know, open up our markets to other countries, sell them goods, which is going to improve our economy. It's going to raise their standard of living, and when we're giving them food and cell phones, they're going to be far less likely to blow up our buildings.
 
 [00:39:37] Art Bell:  
 I think I agree with you. Now, the other half of the debate-we have so little time-was basically on domestic policy, and there were criticisms from the Kerry camp of, you know, current economic policy and the size of the current deficit and debt that we have as a nation. I mean, we were pretty well debt-free here not very many years ago. Now of a sudden, oh my God, it's trillions of dollars.
 
 [00:40:03] Michael Badnarik:  
-Yes, and I mean every one of us, and in fact, even our young people when they move away from home and get their own apartment, one of the first rules they learn is that you can't spend more money than you make. Yeah, you know how much money you've got coming in, and you write a budget, meaning you pay for the rent, your phone calls, and you know other necessities, and then you know whatever you have left over, you can spend on beer and pizza. Well, when Congress writes a budget, they promptly spend seven hundred billion dollars more than they planned. I mean, that's not a budget.
+Yes, and I mean every one of us, and in fact, even our young people when they move away from home and get their own apartment, one of the first rules they learn is that you can't spend more money than you make. Yeah, you know how much money you've got coming in, and you write a budget, meaning you pay for the rent, your phone calls, and you know other necessities, and then you know whatever you have left over, you can spend on beer and pizza. Well, when Congress writes a budget, they promptly spend $700 billion more than they planned. I mean, that's not a budget.
 
 [00:40:38] Art Bell:  
 No.
@@ -476,7 +476,7 @@ I mean, why bother putting it down on paper if you're going to miss by over half
 No, I don't know.
 
 [00:40:46] Michael Badnarik:  
-And there was an article recently, just last week in the USA Today front page story, that said that the average American family has about eighty thousand dollars in personal debt, and that their share of the national debt is four hundred and seventy three thousand dollars. That's a half a million dollars per family.
+And there was an article recently, just last week in the USA Today front page story, that said that the average American family has about $80,000 in personal debt, and that their share of the national debt is $473,000. That's a half a million dollars per family.
 
 [00:41:10] Art Bell:  
 That's a lot of money.
@@ -485,13 +485,13 @@ That's a lot of money.
 I mean, I don't know about you, but I mean, I have to work a long time to make that money, and that would mean that starving to death.
 
 [00:41:20] Art Bell:  
-Me too. That's a lot of money. That is a lot of money, and
+Me too. That's a lot of money.
 
 [00:41:24] Michael Badnarik:  
-I can't imagine. I it boggles my imagination to think that people in America can continue to vote for the Democrats and Republicans who got us into this mess.
+That is a lot of money, and I can't imagine. I- it boggles my imagination to think that people in America can continue to vote for the Democrats and Republicans who got us into this mess.
 
 [00:41:34] Art Bell:  
-Well, but one of the reasons they can do that, Michael, is because they're not presented with any other choices. I mean, somebody on forty-eight states' ballots in Washington, damn well, should be in the debates, and if he isn't, it's
+Well, but one of the reasons they can do that, Michael, is because they're not presented with any other choices. I mean, somebody on 48 states' ballots in Washington, damn well, should be in the debates, and if he isn't, it's-
 
 [00:41:47] Michael Badnarik:  
 Criminal.
@@ -500,13 +500,13 @@ Criminal.
 Well, yeah, criminal. Criminal is a good word. It's good word. Criminal is a great word, and I hope that you win the lawsuit. I hope that, and if you don't, that you get enough publicity to shake somebody up! Somebody's got to shake up this country. I tell you, I voted for Ross Perot when he ran, just because I thought he'd shake up the status quo.
 
 [00:42:08] Michael Badnarik:  
-Yes, yes, I agree. Well, I'm planning to, you know, continue lighting the fires of liberty, even after the election. I have a new book that's being published, currently available at `Amazon.com`. The name of the book is " Good to Be King," and it talks about why we have a constitution at all. I mean, why not just you know live in anarchy? And if that's not acceptable, why this form of government? Why did the founding fathers give us a constitutional republic? And I
+Yes, yes, I agree. Well, I'm planning to, you know, continue lighting the fires of liberty, even after the election. I have a new book that's being published, currently available at `amazon.com`. The name of the book is "Good to Be King," and it talks about why we have a constitution at all. I mean, why not just you know live in anarchy? And if that's not acceptable, why this form of government? Why did the founding fathers give us a constitutional republic? And I-
 
 [00:42:41] Art Bell:  
 Well, I hope it sells well. It's out now, Amazon, those kind of places.
 
 [00:42:44] Michael Badnarik:  
-`Amazon.com`. You can go and look for Good to Be King.
+`amazon.com`. You can go and look for Good to Be King.
 
 [00:42:48] Art Bell:  
 Okay. All right. It has been a pleasure having you on. I'm sorry we're out of time, as my Canadian friends would say. Out of time. Yeah, out of time. Michael, thank you.
@@ -524,7 +524,7 @@ I will certainly try.
 See you later. Michael Badnarik, the Libertarian candidate for the presidency of the United States. Yikes.
 
 [00:45:01] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:42] Art Bell:  
 Indeed, so you know I let the music go because it sets the mood for me, and I'm sure for a lot of other people too. I mean, this is just the right music for Major Ed Dames. Period. And what that means, among other things, is that this is my instruction to you to, if you're going to be upset by dire predictions, they don't call him what they call him for nothing. And it's going to be rough. I mean, what can I tell you? It's liable what you're going to hear is going to be rough. So if you're going to be upset by it, or you have children in the room, shoo them out. It's their bedtime. They don't need to hear what we may be about to hear. Doctor Doom is for a reason. It's some pretty rough predictions. I mean, it's just the way it is. And so, if you're upset by this kind of thing, tune out. You know, turn off the radio, go watch some television, or something else. This will challenge you. I guarantee what you're about to hear is going to challenge you. I know who Ed Dames is. A lot of you know who he is, and a lot of you may not. He's a remote viewer. He was in the U.S. government's the CIA's remote viewing program. I know. I read his whole military record. He's exactly what he says he is. That's exactly what he did. It was in the official military record. I said it took a while. It was a big one, big fat military record. So he really did this for the CIA. But I, you know, a lot of what he's going to say, I'm telling you, is going to upset you.
@@ -595,10 +595,10 @@ It wasn't a hit.
 It was no, that wasn't a hit because it wasn't the thing that I've been predicting for eight years, which will be the next use of a nuclear weapon in anger. That will be on the Korean Peninsula, and that was not it. Now, you're going to see it. You're going to see it soon because the DPRK is upping the ante here. I mean, so are we. We're it's been a big provocation. We now have a missile cruiser, patrolling the straits there. So, and you have a statement that's only a week old that, and I quote using this translation: " The U.S. has no monopoly on a first strike." Unquote.
 
 [00:55:14] Art Bell:  
-So, well, the Chris, you know, I take it that was probably over North Korean radio.
+So, well, of course, you know, I take it that was probably over North Korean radio.
 
 [00:55:22] Ed Dames:  
-It wasn't, yeah,
+It wasn't, yeah.
 
 [00:55:23] Art Bell:  
 Yeah.
@@ -673,10 +673,10 @@ Have you done that?
 To a limited degree, because frankly, it wouldn't pay off in terms of information. Would not be that great in light of other things I'll say tonight. Things are happening so fast and furious now. I mean, I've been, I think, 2005 and 2000. For instance, this Thanksgiving, stay home and give thanks, because last year was the last Merry Christmas we're going to have. This Christmas, don't go out and buy anything. Stay home. Just stay home.
 
 [00:59:57] Art Bell:  
-All right. Well, you can't stop with just saying that. I mean, you've got to tell us. What
+All right. Well, you can't stop with just saying that. I mean, you've got to tell us.
 
 [01:00:01] Ed Dames:  
-I'm saying is, you're facing a global economic collapse in 2005. You're facing at least one or both of these two scenarios: one in the Middle East, one on the Korean Peninsula.
+What I'm saying is, you're facing a global economic collapse in 2005. You're facing at least one or both of these two scenarios: one in the Middle East, one on the Korean Peninsula.
 
 [01:00:11] Art Bell:  
 Hold on, that was a big one all by itself-a global economic collapse in 2005.
@@ -706,7 +706,7 @@ No, I haven't looked at the actual thing that facilitates it.
 Is it a nuclear? I mean, could it be something like a nuclear strike, a terrorist strike on the U.S. that would precipitate that?
 
 [01:01:18] Ed Dames:  
-I'm not sure. I just see the house coming down. That's all. What I'm saying here is that that there are so many things happening. What it's difficult. It's not that difficult to go in piecemeal, and break out all the things that are happening. But the big picture is that the great nothing is looming. The curtain is falling on this age. This great purge that I've been talking about. This kill shot. It's right. It's right here in front of us now. We can't see it because it's so close. Like the blind men and the elephant. You're standing right next to the elephant. You can't see the elephant because the elephant's so close. All these things, this confluence of events, are right here.
+I'm not sure. I just see the house coming down. That's all. What I'm saying here is that there are so many things happening at once. It's difficult. It's not that difficult to go in piecemeal, and break out all the things that are happening. But the big picture is that the great nothing is looming. The curtain is falling on this age. This great purge that I've been talking about. This kill shot. It's right. It's right here in front of us now. We can't see it because it's so close. Like the blind men and the elephant. You're standing right next to the elephant. You can't see the elephant because the elephant's so close. All these things, this confluence of events, are right here.
 
 [01:01:58] Art Bell:  
 All right. Stop at kill shot. Let's get that one out of the way. This is one of your most notorious statements. This kill shot thing. You have done this through remote viewing. You have determined that the sun has already predicted the you predicted the prediction is I guess a bad word huh you what should I say you saw or what should I say when I'm referring to.
@@ -727,16 +727,16 @@ And you believe that the first of this series might begin as soon as?
 I know that this is is true. When wars really begin to flare up on several continents, these wars, remember the comment that I made in the past is that all the warring parties all of a sudden look up, literally look into the sky, and then disperse because their priorities change. So, that, in other words, this would preclude the idea of a nuclear slugfest, a world nuclear war. That doesn't happen. It might happen. It might be one of those things that would happen, but this kill shot precludes that from happening.
 
 [01:04:06] Art Bell:  
-Wow. So so the kill shot precludes it from happening because
+Wow. So the kill shot precludes it from happening because-
 
 [01:04:13] Ed Dames:  
 Of our distance. The geophysical impacts.
 
 [01:04:15] Art Bell:  
-Geophysical. Yeah, obviously, if the sun spit at us and people died, then wars would seem immediately rather insignificant compared to the entire planet being in peril. There's no question about that. But we've got to talk a lot more about it because people have said, you know, the kill shot. Ah, see, it never happened. Well, look, a lot of things that this man has said have happened. Some haven't, not a hundred percent, but an awful lot of them really have happened. I'm a witness to that. So you got to listen and you know be careful. This is all worrisome stuff. And if this kind of thing you can't digest it, you're going to want to turn the radio off and not torture yourself from the high desert in the middle of the night. Major Ed Dames is my guest, and this is Coast to Coast AM.
+Geophysical. Yeah, obviously, if the sun spit at us and people died, then wars would seem immediately rather insignificant compared to the entire planet being in peril. There's no question about that. But we've got to talk a lot more about it because people have said, you know, the kill shot. Ah, see, it never happened. Well, look, a lot of things that this man has said have happened. Some haven't, not 100%, but an awful lot of them really have happened. I'm a witness to that. So you got to listen and you know be careful. This is all worrisome stuff. And if this kind of thing you can't digest it, you're going to want to turn the radio off and not torture yourself from the high desert in the middle of the night. Major Ed Dames is my guest, and this is Coast to Coast AM.
 
 [01:06:43] Ross Mitchell:  
-Talk with Art Bell, call line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 1-800-825-5033. From West of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:23] Art Bell:  
 Indeed, so how many of you remember the movie The Core? Remember that in The Core, the Earth's magnetic field became disturbed, actually stopped, for reasons that were explained in the movie, and this then exposed the Earth to whatever might happen. And they used a peach as an example, and a can of hairspray or something that they lit on fire. The peach just went and burned right up. And of course, you know there some hold the view that the Earth, if unprotected by the field, the magnetic field, would suddenly be vulnerable to a strike from the sun. And if you were to have an eruption the size of the sun headed toward the Earth that we had not very long ago, that big one, that the major called the shot over the bow that he predicted, remote viewed, excuse me. Well, then that's it. I mean, we're talking about a very serious event here, and a lot of people have emailed about this, so we'll expand on it. This kill shot thing. We'll be right back. So Ed, I'm curious, did you see The Core, the movie?
@@ -745,16 +745,16 @@ Indeed, so how many of you remember the movie The Core? Remember that in The Cor
 I did. In fact, I know Aaron Eckhart, the star of that. I trained him for his role in Suspect Zero.
 
 [01:08:53] Art Bell:  
-I thought actually The Core was quite a good movie and underrated or something. You know, I'm a science fiction buff, and I thought it was pretty damn good. Anyway, you remember the scene where they had the peach, right? And they roasted the peach until it was on fire, and then dunked it in a glass of water, and they said, " Gentlemen, that's going to be the Earth."
+I thought actually The Core was quite a good movie and underrated or something. You know, I'm a science fiction buff, and I thought it was pretty damn good. Anyway, you remember the scene where they had the peach, right? And they roasted the peach until it was on fire, and then dunked it in a glass of water, and they said, "Gentlemen, that's going to be the Earth."
 
 [01:09:15] Ed Dames:  
 And the scenario that I'm proposing is that the Earth turns like, and we become like a rotisserie. It isn't that fast blast that you get like that, although where protons come down to the deck as well as.
 
 [01:09:27] Art Bell:  
-Well, they had to speed it up for the movie, but I get the idea. You're saying we're like a roast on a spit,
+Well, they had to speed it up for the movie, but I get the idea. You're saying we're like a roast on a spit?
 
 [01:09:34] Ed Dames:  
-Essentially. So yes, and we get several of these shots, although not as graphic as you saw in The Core, but over time, very very damaging. And
+Essentially. So yes, and we get several of these shots, although not as graphic as you saw in The Core, but over time, very very damaging. And-
 
 [01:09:44] Art Bell:  
 Right, for that to happen, as was properly depicted in The Core, the Earth's magnetic field would virtually have to become neutralized. Right.
@@ -781,28 +781,28 @@ All right. You know, if something like that-that big-was coming at us, and I'm n
 Yeah. Depending on the trajectory and its obliquity, we'd see it. We'd see it probably. Oh, Six to three, three to six months out.
 
 [01:11:19] Art Bell:  
-Really? And I mean that alone at that point, Ed. When knowledge like that was made public, and it couldn't help but be eventually, at some point it would have to be made public, and the public would then watch all the experts on CNN and Fox and MSNBC and all the rest of them saying, " Well, here's what's going to happen," you know, or potentially could happen, just as a result of this object passing that close to Earth. So that alone could be a total panic, right?
+Really? And I mean that alone at that point, Ed. When knowledge like that was made public, and it couldn't help but be eventually, at some point it would have to be made public, and the public would then watch all the experts on CNN and Fox and MSNBC and all the rest of them saying, "Well, here's what's going to happen," you know, or potentially could happen, just as a result of this object passing that close to Earth. So that alone could be a total panic, right?
 
 [01:11:55] Ed Dames:  
-I'm not sure about that. That's problematic, but it gets two shots at us too, inbound through the solar system and outbound as well too. So it's got two two two chances of passing close.
+I'm not sure about that. That's problematic, but it gets two shots at us too, inbound through the solar system and outbound as well too. So it's got two chances of passing close.
 
 [01:12:08] Art Bell:  
 It would panic me.
 
 [01:12:10] Ed Dames:  
-Well,
+Well-
 
 [01:12:11] Art Bell:  
-I mean if I heard that, and it was close, I mean after all,
+I mean if I heard that, and it was close, I mean after all-
 
 [01:12:16] Ed Dames:  
-It appears to be a cyclic thing. The idea of Nibiru or Planet X with a period of eleven thousand five hundred years or thereabouts that does appear to be correct. Where each eleven thousand five hundred years this thing comes in to the inner orbits of the solar system and passes at some distance from the planets, Earth being one of them. This next pass, however, which we think is is pretty imminent within the next several years, at the most, is is going to be close enough to actually influence the rotational axis of the Earth. I'm not talking about the magnetic axis, magnetic field polarship. There, I'm talking about the rotational axis of the Earth. The Earth will wobble on its axis. That is why this, at least one pass before or two passes before, this city that they they're researching off the coast of Cuba at 2,200 feet under the water, suddenly made it down to 2,200 feet. It was a sudden geological shift.
+It appears to be a cyclic thing. The idea of Nibiru or Planet X with a period of 11,500 years or thereabouts that does appear to be correct. Where each 11,500 years this thing comes in to the inner orbits of the solar system and passes at some distance from the planets, Earth being one of them. This next pass, however, which we think is is pretty imminent within the next several years, at the most, is is going to be close enough to actually influence the rotational axis of the Earth. I'm not talking about the magnetic axis, magnetic field, polar shift there. I'm talking about the rotational axis of the Earth. The Earth will wobble on its axis. That is why this, at least one pass before or two passes before, this city that they're researching off the coast of Cuba at 2,200 feet under the water, suddenly made it down to 2,200 feet. It was a sudden geological shift.
 
 [01:13:24] Art Bell:  
 Incidentally, there's been a recent, I don't know, sort of like someone dropped the ball. There hasn't been any news about that geological discovery now in months and months, maybe a year. I mean, just no talk about it at all. It's really strange.
 
 [01:13:43] Ed Dames:  
-Think of the implications of an announcement. There can be only one reason why that city is down, and we'll talk about Atlantis too momentarily. There can be only one reason, only one cause for something to be that's let's say less a city-size structures to be less that are less than twenty thousand years old.
+Think of the implications of an announcement. There can be only one reason why that city is down, and we'll talk about Atlantis too momentarily. There can be only one reason, only one cause for something to be that's let's say less a city-size structures to be less that are less than 20,000 years old.
 
 [01:14:09] Art Bell:  
 You know, I hate to tell you this, Ed, but your phone is terrible. You bought a new phone and it's terrible. It's as bad as the other ones.
@@ -838,7 +838,7 @@ Okay, you got the Earth, and we're not talking precession or any of those little
 All right, I'm going to be a hopeful skeptic for a second. I'm going to say, you know, one of the things that remote viewers can't seem to get right are timelines when something is going to happen. It seems to be the Achilles' heel in remote viewing. Otherwise, you'd be able to tell us this will begin to occur January 13, 2005, or something like that.
 
 [01:15:56] Ed Dames:  
-Getting close to doing that. I'm going to get into that more when I talk about a technical breakthrough that we have. We may actually be able to, in terms of geological events, where you don't have humans making decisions, where it is a large geological event, a large spike on the horizon in terms of picking it up psychically. Those things we may actually be able to nail down to tell you the truth because of a breakthrough that we've had. However, at this juncture, the best that we can do is say this that when and I mentioned this on a last show I believe when a space shuttle is forced to the ground by a meteor shower that that is is the nearest recognizable event to the first kill shot.
+We may be getting close to doing that. I'm going to get into that more when I talk about a technical breakthrough that we have. We may actually be able to, in terms of geological events, where you don't have humans making decisions, where it is a large geological event, a large spike on the horizon in terms of picking it up psychically. Those things we may actually be able to nail down to tell you the truth because of a breakthrough that we've had. However, at this juncture, the best that we can do is say this that when and I mentioned this on our last show I believe when a space shuttle is forced to the ground by a meteor shower that that is the nearest recognizable event to the first kill shot.
 
 [01:16:47] Art Bell:  
 You know it's not the same thing, of course, but there was a story recently of the space shuttle perhaps having to be abandoned because of an oxygen generator problem. The Russians are trying to get a piece or a part up there to fix it, but if not, it would have to be abandoned.
@@ -853,7 +853,7 @@ Uh huh. Well, nevertheless, I thought about you when I heard that. You know, I m
 Our sketches were specifically of the space shuttle.
 
 [01:17:26] Art Bell:  
-Well, we can do
+Well, we can do-
 
 [01:17:27] Ed Dames:  
 Precision expert.
@@ -868,13 +868,13 @@ But this meteor shower, which in and of itself is unprecedented, forcing down th
 Is this meteor shower related to this planetoid-sized object?
 
 [01:17:46] Ed Dames:  
-We believe that it may be, but we're not sure. I mean, in terms of proximity and time, they're pretty darn close because we're saying that this event is the nearest recognizable event before the kill shot, and that the kill shot is facilitated by the passing body. So
+We believe that it may be, but we're not sure. I mean, in terms of proximity and time, they're pretty darn close because we're saying that this event is the nearest recognizable event before the kill shot, and that the kill shot is facilitated by the passing body. So-
 
 [01:18:02] Art Bell:  
 Okay, so here we are with this time problem. You're giving me right now the way a remote viewer would normally give it to me. Here's the thing you want to watch for that's going to happen just before the next thing happens, right? That's how you guys tell time.
 
 [01:18:20] Ed Dames:  
-That's we have to bracket it that way, the same way we used to do with targets on the ground, and that's changed. But
+That's we have to bracket it that way, the same way we used to do with targets on the ground, and that's changed. But-
 
 [01:18:27] Art Bell:  
 But who's to say that the shuttle being forced down by a meteor shower might not happen next year or next week? Well, pull it back next week, and then maybe the kill shot doesn't happen for another hundred years.
@@ -889,7 +889,7 @@ Right.
 So as far as we're concerned, my team is concerned, we're not going to have to worry about that until minimally then. And also, shuttle technology is getting very old very quickly and will be replaced. So there's only going to be a window of usefulness for the shuttle of about two to three years before it's replaced by other technology. So as far as we're concerned, that narrows down this particular event to somewhere between 2005 and 2008.
 
 [01:19:27] Art Bell:  
-That's a good point, but then comes the next question, which I alluded to, which is, but then there's some unsureness about how far out the kill shot might be from that, or if there is no question about it and you can tell us exactly, then be my guest. But you know we're marking events here, so I'm trying to be on the hopeful side that it might be a hundred years.
+That's a good point, but then comes the next question, which I alluded to, which is, but then there's some unsureness about how far out the kill shot might be from that, or if there is no question about it and you can tell us exactly, then be my guest. But you know we're marking events here, so I'm trying to be on the hopeful side, Ed, that it might be 100 years.
 
 [01:19:53] Ed Dames:  
 Now, when we say nearest, it's nearest in time, and that particular qualifier in terms of our search strategy works. For instance, if we were to look at let's say we were describing a very large terrorist event that we see upfront, let's say very unique, very large terrorist event, and we want to know when that happens. We've established where.
@@ -922,7 +922,7 @@ I have shifted to something bigger than the kill shot. I've shifted to the idea 
 In other words, you're now beginning to look at after the event.
 
 [01:21:29] Ed Dames:  
-I'm beginning to look at preparing now for reconstruction later, in a way that is revolutionary and a fantastic discovery that I wanted to talk to you about
+I'm beginning to look at preparing now for reconstruction later, in a way that is revolutionary and a fantastic discovery that I wanted to talk to you about tonight.
 
 [01:21:45] Art Bell:  
 How many people are going to be around to reconstruct?
@@ -952,7 +952,7 @@ It may lead to nailing the times down, but right now what it's led to is nailing
 Oh, that's that would be a big one, all right.
 
 [01:23:42] Ed Dames:  
-It we've already done it, and we're doing proof of principle operations work now. We field tested it, and it works. If I can elaborate on this a minute,
+It we've already done it, and we're doing proof of principle operations work now. We field tested it, and it works. If I can elaborate on this a minute-
 
 [01:23:51] Art Bell:  
 I want to know how. Yeah.
@@ -967,16 +967,22 @@ Right, the immediate surroundings, I guess.
 Yeah, the immediate surroundings, the health of the hostage, all that kind of stuff. But where was the where? That was has been our bugbear for the last 21 years that I have been operational as a viewer and an instructor. My colleague and partner Brent Miller has been testing a system. He told me about it. I tried it out, very skeptical, and it looked like it was working. So I had my fingers crossed. I didn't want to get overly optimistic. Field tested it, and the darn thing works like charm. What it can do is, it can return precise geographic coordinates exactly. Any target that you can describe, any person, anything, we can determine within 50 feet where it is on the planet. One viewer working by themselves. We've never had anything like this before. You can imagine the ramifications.
 
 [01:25:17] Art Bell:  
-I absolutely can. Gigantic, if true. So we're
+I absolutely can. Gigantic, if true.
 
 [01:25:22] Ed Dames:  
-Field testing it in two areas right now.
+So we're field testing it in two areas right now.
 
 [01:25:27] Art Bell:  
-And the percentage of success so far in the tests you have done.
+And the percentage of success so far in the tests you have done?
 
 [01:25:31] Ed Dames:  
-One hundred, one hundred, one hundred, and no reason to believe that it will ever fail because it's foolproof. So we've got to show the public this, and we're doing it in two two venues. One is with the cold case, the remains of a murdered child, and the other is with a gold treasure in the Southwest. What we're going to do is we picked a treasure that's on public lands. We're going to it's on homogeneous terrain.
+100.
+
+[01:25:32] Art Bell:  
+100%.
+
+[01:25:34] Ed Dames:  
+100. And no reason to believe that it will ever fail because it's foolproof. So we've got to show the public this, and we're doing it in two two venues. One is with the cold case, the remains of a murdered child, and the other is with a gold treasure in the Southwest. What we're going to do is we picked a treasure that's on public lands. We're going to it's on homogeneous terrain.
 
 [01:26:01] Art Bell:  
 Don't forget Amelia Earhart either, right?
@@ -988,7 +994,7 @@ That's an expedition.
 Well, yeah, but I mean you could really nail it down. Now listen, hold on, we're at the top of the hour. I want to know how you nail it down.
 
 [01:26:24] Ross Mitchell:  
-What you're hearing? Listen to it again when you sign up for Streamlink at `coasttocoastam.com`. It's only fifteen cents a day. I've had a lot of requests from people. Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Can't believe what you're hearing? Listen to it again when you sign up for Streamlink at `coasttocoastam.com`. It's only 15 cents a day. I've had a lot of requests from people. To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:34] Art Bell:  
 So much to talk about, but yeah, I'll buy into this. Indeed, if remote viewers all of a sudden could actually pin down whatever it is they're describing geographically to within the accuracy limits of GPS, that would be a monster for remote viewing. For remote viewing in general, it would be an absolute monster. So, of course, coming up next, Ed will tell us exactly how it is done. The two biggest problems with remote viewing have always been where and when. Where and when? That's what everybody wants to know, of course. Where and when? Well, Ed saying, Major Ed Dames is saying, my guest, that he thinks he's got the where part nailed down. Now that would be just monstrous for remote viewers worldwide. It'd be front page remote viewing headlines for sure. And so I'm sure that Ed is now going to tell us exactly how it's done. Right, Ed?
@@ -1018,7 +1024,7 @@ Or something like that. We picked up the target, and then we determine which one
 Is this done by, for example, assigning numbers to indexed points, increasingly magnified on a map? Is that what we're talking about?
 
 [01:32:04] Ed Dames:  
-Yes, I can see where you're going. I mean, I can be inside your head when you're talking like that, and I can see what you're thinking about. Essentially, that's not difficult to do. Yes, it's like that. With ever increasing magnification, this process does not take long. One viewer can do it and be a hundred percent correct, and I mean a hundred percent correct. But it is a good idea, even though you can get it right down to a natch stereoir position.
+Yes, I can see where you're going. I mean, I can be inside your head when you're talking like that, and I can see what you're thinking about. Essentially, that's not difficult to do. Yes, it's like that. With ever increasing magnification, this process does not take long. One viewer can do it and be 100% correct, and I mean 100% correct. But it is a good idea, even though you can get it right down to a natch stereoir position.
 
 [01:32:31] Art Bell:  
 Yes.
@@ -1027,7 +1033,7 @@ Yes.
 Still a good idea to use regular remote viewing to sketch and describe the location. It's still a good idea to do that. So you have you go to the field with armed with both things. So that is an extreme breakthrough. We tested it, field tested. I have to express my gratitude to my partner Brent Miller, who really developed the system. I just simplified it for my own uses. Works like a charm.
 
 [01:33:01] Art Bell:  
-Well, this ought to be enough. It seems to me to throw remote viewing back over the top again in terms of people's faith in it. If you can prove this,
+Well, this ought to be enough. It seems to me to throw remote viewing back over the top again in terms of people's faith in it. If you can prove this-
 
 [01:33:14] Ed Dames:  
 Yes, we need ground. We need success. We need ground truth. And I've chosen two targets specifically to demonstrate proof of principle and ground truth to the public.
@@ -1054,7 +1060,7 @@ Yeah. So we were in. It turns out that in August, two months ago, my team was di
 Yes. Well, I thought you were going to use that word at the top of the hour when I said Ed's going to tell us all about it. Now I thought the next thing I'd hear is proprietary.
 
 [01:34:22] Ed Dames:  
-Well, we're going to keep it proprietary for a while. I mean, it's worth its weight in gold. No pun intended. When I tell you about the next target, so that doesn't mean you know remote viewers still can't describe things and sketch the locations, but this system takes you. It's as good as the development of the GPS. I mean,
+Well, we're going to keep it proprietary for a while. I mean, it's worth its weight in gold. No pun intended. When I tell you about the next target, so that doesn't mean you know remote viewers still can't describe things and sketch the locations, but this system takes you. It's as good as the development of the GPS. I mean-
 
 [01:34:41] Art Bell:  
 Well, for remote viewing, yes, sir.
@@ -1078,10 +1084,10 @@ Yeah, and of course, long ago. But because of your show over the years, and peop
 Yeah, and some aren't. Yes, I mean it's a danger.
 
 [01:36:32] Ed Dames:  
-No, no, no, it's not really. It's not really because I have alibis. You know, go ahead and cuff me. What the heck? You know, it's pretty easy to have an alibi. Well,
+No, no, no, it's not really. It's not really because I have alibis. You know, go ahead and cuff me. What the heck? You know, it's pretty easy to have an alibi. Well-
 
 [01:36:43] Art Bell:  
-You'd be the second guest in one night that got cuffed. So,
+You'd be the second guest in one night that got cuffed. So-
 
 [01:36:47] Ed Dames:  
 Yeah, it is it isn't anything that I worry about or my team at all.
@@ -1129,7 +1135,7 @@ No.
 Going in alone and quiet.
 
 [01:38:16] Art Bell:  
-Yeah,
+Yeah.
 
 [01:38:17] Ed Dames:  
 We're going to pull that out of the ground because it's in the shallow. It's in the shallow area, but it's just it's 150 years old. It's been in the ground 150 years. We're going to take that stuff, pack it in a jeep, and drive to Pahrump and knock on your gate.
@@ -1159,7 +1165,7 @@ It does. How much?
 Yeah, I won't tell you how many gold bars because that would give away the treasure. But it's a number of gold bars and a whole bunch of gold coins.
 
 [01:38:59] Art Bell:  
-Okay. Yes. So it's
+Okay. Yes. So it's-
 
 [01:39:01] Ed Dames:  
 Not that many hundred pounds, but that'll be in a trunk. That'll be in a trunk of a car or the back of a jeep. So when we pop that and let you play with that stuff there, that'll be our photo op.
@@ -1204,7 +1210,7 @@ No, same thing. No, same thing with the child's remains. So that's two. That's t
 You have a rapt audience.
 
 [01:40:17] Ed Dames:  
-Yeah,
+Yeah.
 
 [01:40:17] Art Bell:  
 I mean, you'll just you know that would do it. I mean, all these years, people have been waiting for something they could really put their hands on that would prove that there's something beyond us. No matter what arena you want to talk about. Well, what you're saying you can do would absolutely do that.
@@ -1213,7 +1219,7 @@ I mean, you'll just you know that would do it. I mean, all these years, people h
 Yes, and I have a lot of faith in this too. I've been around in this business for 21 years, teaching and doing it. And this is the this is this along with the project that I'm going to talk to you about this evening that eclipses those other things.
 
 [01:40:52] Art Bell:  
-Yeah, well, there's the other thing, Ed. We got to go back to that now. We have to. As fascinating, really fascinating, is everything that everything you just brought forth is. It's kind of moot when you consider the kill shot. It's in fact everything seems moot once you consider you know what some people are calling Planet X or whatever, passing so close to the Earth that we all get fried, roasted, turned upside down, blown away, or something. But a bunch of us, and so, you know, a lot of people just have a hard time getting past that at all.
+Yeah, well, there's the other thing, Ed. We got to go back to that now. We have to. As fascinating, really fascinating, as everything you just brought forth is, it's kind of moot when you consider the kill shot. It's in fact everything seems moot once you consider you know what some people are calling Planet X or whatever, passing so close to the Earth that we all get fried, roasted, turned upside down, blown away, or something. But a bunch of us, and so, you know, a lot of people just have a hard time getting past that at all.
 
 [01:41:31] Ed Dames:  
 I understand.
@@ -1225,7 +1231,7 @@ And then you also said earlier, right? We can't leave our homes on Thanksgiving 
 What I mean is that that a couple of years ago, a year before last, I said on your show, " This is the last Merry Christmas we're going to have." Yep. That was just before 9/11. There ain't going to be any more Merry Christmases.
 
 [01:41:55] Art Bell:  
-And what's going to make it so un Merry specifically? I mean that that is a timeline.
+And what's going to make it so unmerry specifically? I mean that is a timeline.
 
 [01:42:00] Ed Dames:  
 I'm just saying, 2005 is is the stuff that's going to hit the fan from so many directions. Are that is why I wanted to talk to you about this next project. The reason I want successes on the missing child and the treasure.
@@ -1258,7 +1264,7 @@ I am going to tell you about it.
 You are.
 
 [01:43:26] Ed Dames:  
-Yes, but it's so on the edge that listeners outside of your bailiwick, you know, would walk away and turn it back rightly. So
+Yes, but it's so on the edge that listeners outside of your bailiwick, you know, would walk away and turn it back, rightly so.
 
 [01:43:37] Art Bell:  
 Well, a number of them do that. Believe me, they do. They don't like messengers bad bad news.
@@ -1273,7 +1279,7 @@ Well, I know, but to get to the B part of the good news, you got to go through t
 Yeah, this is something that's promising and holds great promise, and it deals with the subject of extraterrestrials and contact.
 
 [01:44:06] Art Bell:  
-Oh,
+Oh-
 
 [01:44:06] Ed Dames:  
 It is Project Starman.
@@ -1306,13 +1312,13 @@ Yeah. These children had not been exposed to Western media, TV, all that. They w
 I'm with you. All right. This is a one of the better hooks that I've seen come along. You want to know what those children said? Well, Ed saw the tape. I know. I want to know. So in a moment, if you'll just stay where you are, you too will know. I'm Art Bell. It's two a.m.
 
 [01:49:44] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:50:25] Art Bell:  
 Many things are said after any Ed Dames appearance on this program, but there's one word that's never used. Whatever they say, and they say a lot, but they never say boring. All right, we're on to something obviously very big. What you're about to hear involves something these children said to John Mack in the video that Ed has seen of that, and it all winds into Project Starman. So, here we go. Set the set us up again with the children. John Mack was where, and how many children, and when was this? And
 
 [01:51:18] Ed Dames:  
-This was this particular event. This incident took place at a school, the Ariel School, near the capital of Zimbabwe, Harare. Right. Capital in on on September 16, 1994.
+This was this particular event. This incident took place at a school, the Ariel School, near the capital of Zimbabwe, Harare. Right. Capital in- on September 16, 1994.
 
 [01:51:33] Art Bell:  
 All right.
@@ -1324,10 +1330,10 @@ There were it was a break. The staff of the school's international school was we
 Well, it's odd for children to do that. How many was it again?
 
 [01:52:03] Ed Dames:  
-About sixty.
+About 60.
 
 [01:52:05] Art Bell:  
-Six zero sixty. Huh. Wow. All right.
+Six-zero, 60. Huh. Wow. All right.
 
 [01:52:09] Ed Dames:  
 Yeah, and a number of these children were interviewed. I got the CDs on tape along with Professor Mack interviewing them. And again, these children, international, a multiracial group of children, very good school, very little exposure of the kids to Western media, Western TV,
@@ -1366,7 +1372,7 @@ Every single one were asked to sketch. The ones who were interviewed. I'm sorry,
 That's a lot.
 
 [01:53:40] Ed Dames:  
-Yeah, they all sketched the same thing, and what they said was very interesting. They kind of lined up transfix. They were afraid at the at one point, but they were kind of drawn into the eyes, particularly the big guy with the big rugby eyes. And telepathically, I say that they heard in their head the words and the idea. Many of us said they didn't hear any words. It was just the idea that your earth is dying. You need to take care of your earth, and that mankind is doomed unless you take care of the planet. That's all, and all the scene evaporated. Okay, because they were all props. You've heard me talk about this before.
+Yeah, they all sketched the same thing, and what they said was very interesting. They kind of lined up transfixed. They were afraid at one point, but they were kind of drawn into the eyes, particularly the big guy with the big rugby eyes. And telepathically, I say that they heard in their head the words and the idea. Many of them said they didn't hear any words. It was just the idea that your earth is dying. You need to take care of your earth, and that mankind is doomed unless you take care of the planet. That's all, and all the scene evaporated. Okay, because they were all props. You've heard me talk about this before.
 
 [01:54:21] Art Bell:  
 I have. Yes.
@@ -1396,7 +1402,7 @@ Now, would you call them a would you call that or it a higher intelligence?
 Well, I guess that's subjective. I mean, you know, there's plenty of people who would say that's some kind of leftist tree hugging garbage he's spewing.
 
 [01:55:33] Ed Dames:  
-No, you are. If you knew, if Professor Mack related that to you,
+No, you are. If you knew, if Professor Mack related that to you-
 
 [01:55:38] Art Bell:  
 It'd scare the, you know what, out of me.
@@ -1477,13 +1483,13 @@ And I mean, that's a total bombshell.
 Well, there's many bombshells in this ufology world that you and I are so enamored of. Many bombshells, but this one was important because it of the message there, I thought the message represented somebody that cared and somebody that is a higher intelligence.
 
 [02:02:20] Art Bell:  
-Well, it's more like a bunker buster. I mean, to say you know if you're dealing with a statement confirmed in the way you're talking about that you know, repeat it. The exact message was,
+Well, it's more like a bunker buster. I mean, to say you know if you're dealing with a statement confirmed in the way you're talking about that you know, repeat it. The exact message was-
 
 [02:02:34] Ed Dames:  
 Well, each of the paraphrase the children en masse. It was your planet is dying, mankind is doomed because you're not taking care of the planet. To me, that's not a warning announcement. That's a requiem. That's a requiem theme. Now, what do you? But Art, what do you do with something like that? Even in the military, when in the intelligence business, when we had Enigma, enigmatic situations happen. You just stick it in the file drawer somewhere. What do you do with it? You don't do anything because you can't track it. But remote viewers can. Remote viewers can look at that event and then connect the dots. We can establish connectivity to what the cause and the origin of what produced that event. Who made the props? Where are they now? Is it a they or an it or a what? That's what we did as an expert team. That led us to something very interesting. I wanted to know. I want. I want to. To. I think that I would like to contact this agency. That contact for me, à la Project Starman, means connecting with this particular agency. A lot of work, years of work, of at least four or five years went into trying to track down a way of connecting proactively, on but on their terms, with them. Now it looked as if for a while there was an artifact, a key artifact somewhere on planet Earth. Think along the lines of the monolith in 2001: Space Odyssey. That idea. It looked like there's something like that on the planet that was connected with them, but that's not true. That was wrong. What there really is, and what surprised me to the max, is this? There really is a Stargate, not exactly like the one in the movie, not like the one in the television series, but there really is a portal. It exists on Earth, and the only way to find it, and you can walk right by it and never know it's there. The only way to find it is using these higher consciousness tools, remote viewing. We have to approach this particular agency with a higher intelligence.
 
 [02:05:00] Art Bell:  
-So you're saying there's a Stargate, and you're also now, I guess, telling me that your new ability to identify virtually down to the ability of our satellites orbiting GPS down to that scale would allow you to find this Stargate
+So you're saying there's a Stargate, and you're also now, I guess, telling me that your new ability to identify virtually down to the ability of our satellites orbiting GPS down to that scale would allow you to find this Stargate?
 
 [02:05:20] Ed Dames:  
 To walk right up to it.
@@ -1546,7 +1552,7 @@ Period. Just help. So who knows?
 Huh. So is it your intent to locate and then walk through this stargate?
 
 [02:09:25] Ed Dames:  
-My intent to present myself. I don't. I think walk through is probably a misnomer. I don't think that kind of technology operates that way. I think just presenting oneself there. What I was going to do is just borrow one of your cats and kind of push it through. And if it doesn't come out, I'm going to run like hell.
+My intent to present myself there. I don't- I think walk through is probably a misnomer. I don't think that kind of technology operates that way. I think just presenting oneself there. What I was going to do is just borrow one of your cats and kind of push it through. And if it doesn't come out, I'm going to run like hell.
 
 [02:09:41] Art Bell:  
 You leave my cat alone. My cat. My cats!
@@ -1558,7 +1564,7 @@ You.
 Nah, he wouldn't do that. I wouldn't let him do that. He can stick his foot through there or something. Slip his hand through there, but he's not slipping one of my cats through. Not my cats. Good morning, everybody. I told you it was going to be rough. From the high desert in the middle of the night, which is where we do all our business. This is Coast to Coast AM.
 
 [02:11:41] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:22] Art Bell:  
 Well, we are going to allow questions of Major Ed Dames this hour. Now listen to me. There's only two things I wish you would abide by, please. One is, you know, if you want to be in very much disagreement with Ed Dames on something, fine. Just please be polite. You can do that and make your point. Believe me. And number two, for God's sake, if you get through, turn off your radio right away. That's number one. So, with those simple things in mind, it's off to the phones shortly. Once again, Major Ed Dames. Well, you've told us an awful lot tonight, Ed.
@@ -1597,7 +1603,7 @@ DVDs are $79.95.
 $79.95, and the comprehensive companion guide comes with those.
 
 [02:14:50] Art Bell:  
-And then so for the $249 versus $79,
+And then so for the $249 versus $79-
 
 [02:14:53] Ed Dames:  
 It's a better deal. But for people who just want to see if remote viewing is for them and they like it, it's a good idea to buy the first DVD.
@@ -1627,7 +1633,7 @@ Yeah, well, it hit me pretty hard too. All right, that number again is 1-866-607
 Correct.
 
 [02:16:59] Art Bell:  
-Okay, good. Let's see how we do him. Very curious. First time caller line. You're on the air with Major Ed Dames. Hi.
+Okay, good. Let's see how we do here. I'm very curious. First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [02:17:06] Caller 1 (Mike):  
 Hi there. I just have two questions for you, really quickly here.
@@ -1645,10 +1651,10 @@ And what's your first name?
 Name is Mike.
 
 [02:17:15] Art Bell:  
-Okay, Mike. Far away.
+Okay, Mike. Fire away.
 
 [02:17:18] Caller 1 (Mike):  
-Are you the same gentleman who was associated with someone named Paul Smith in the '80s, early in the ' 80s?
+Are you the same gentleman who was associated with someone named Paul Smith in the '80s, early in the '80s?
 
 [02:17:24] Ed Dames:  
 I couldn't hear the conjunction between gentleman and Paul Smith.
@@ -1690,7 +1696,7 @@ Yes, it was essentially Ingo's fundamental discovery, and you know every unit ha
 So this is a free PDF document somewhere on the web.
 
 [02:18:56] Ed Dames:  
-Yeah, you can get it on the web in several different places too. Now the remote viewing has evolved greatly since then. For instance, that comprehensive DVD that I was just talking about, that I market, is twenty one years of evolution from that point. So you can imagine how much more evolved it's been in twenty one years.
+Yeah, you can get it on the web in several different places too. Now the remote viewing has evolved greatly since then. For instance, that comprehensive DVD that I was just talking about, that I market, is 21 years of evolution from that point. So you can imagine how much more evolved it's been in 21 years.
 
 [02:19:16] Art Bell:  
 Yeah, it's been going for a long time. Wildcard line, you're on the air with Major Ed Dames. Good morning.
@@ -1702,13 +1708,13 @@ Good morning, Art. Great show, and I'll be looking forward to the ABC presentati
 All right. Earthquakes, and he also asked about stocks. Everybody always wants to know about the market.
 
 [02:19:57] Ed Dames:  
-Yeah, no, I don't. I don't have any information, vis-a-vis the stock market. And in fact, in light of what,
+Yeah, no, I don't. I don't have any information, vis-a-vis the stock market. And in fact, in light of what-
 
 [02:20:03] Art Bell:  
 Well, really, you do. I mean, worldwide economic collapse would qualify.
 
 [02:20:07] Ed Dames:  
-Well, okay, yeah, 2005. But in terms of earthquakes, the only work we've done, precision work as a team, has been on behalf for Asahi TV last year, they were very. I did a program for Japanese TV, and they wanted to know one X day, what they called X day, was a big earthquake in Tokyo, and so my team spent a lot of time looking at predicting earthquakes in Tokyo and what kind of damage would be. And it looks like late 2005, they do get some rather large quakes, and that the consequences of that, the major consequence, is the Monju fast breeder reactor breaking in Japan. Now, Japanese TV did not want to tell their viewers about that because we're talking about a mini Chernobyl.
+Well, okay, yeah, 2005. But in terms of earthquakes, the only work we've done, precision work as a team, has been on behalf for Asahi TV last year, they were very. I did a program for Japanese TV, and they wanted to know when X-Day, what they called X-Day, was a big earthquake in Tokyo, and so my team spent a lot of time looking at predicting earthquakes in Tokyo and what kind of damage would be. And it looks like late 2005, they do get some rather large quakes, and that the consequences of that, the major consequence, is the Monju fast breeder reactor breaking in Japan. Now, Japanese TV did not want to tell their viewers about that because we're talking about a mini Chernobyl.
 
 [02:20:59] Art Bell:  
 So you mean you said it? They taped it, but they didn't air it.
@@ -1723,31 +1729,31 @@ Correct.
 I'm telling you that now.
 
 [02:21:08] Art Bell:  
-Yes, that's very interesting. That's really interesting. Well,
+Yes, that's very interesting. That's really interesting. Well-
 
 [02:21:11] Ed Dames:  
 You know, think about the consequences.
 
 [02:21:13] Art Bell:  
-All right. I can't let you get away tonight without at least asking you, in behalf of all my Northwest friends, about Mount St. Helens. It's gurgling and popping and spewing and earthquakeing and looking very unstable. Anything to tell the people up there by St. Helens?
+All right. I can't let you get away tonight without at least asking you, in behalf of all my Northwest friends, about Mount St. Helens. It's gurgling and popping and spewing and earthquaking and looking very unstable. Anything to tell the people up there by St. Helens?
 
 [02:21:35] Ed Dames:  
-No, no. We'd have to actually target the. We'd have to actually target the. The effects of that eruption, let's say it's going to erupt. What we would do is focus on the effects in terms of everything, atmospheric loss of
+No, no. We'd have to actually target the. We'd have to actually target the. The effects of that eruption, let's say it's going to erupt. What we would do is focus on the effects in terms of everything, atmospheric loss of volume.
 
 [02:21:57] Art Bell:  
-Yeah. No, I do I understand how remote viewing works. A lot of the American public, Ed thinks that it's you know like they're like I'm talking or interviewing a psychic right now. I'm not. That's not what remote viewing is. For those of you who are thinking, well, why can't he tell us? He can if we assign him this task or he takes it on. Then the next time he could come on and tell us about Mount St. Helens. Can we plead for that to be put on the list?
+Yeah. No, I do. I understand how remote viewing works. A lot of the American public, Ed thinks that it's you know like they're like I'm talking or interviewing a psychic right now. I'm not. That's not what remote viewing is. For those of you who are thinking, well, why can't he tell us? He can if we assign him this task or he takes it on. Then the next time he could come on and tell us about Mount St. Helens. Can we plead for that to be put on the list?
 
 [02:22:25] Ed Dames:  
 You got it. Yeah, of course it may be history by then.
 
 [02:22:30] Art Bell:  
-It may,
+It may-
 
 [02:22:31] Ed Dames:  
 But yes, we can take a look at that too.
 
 [02:22:34] Art Bell:  
-Okay,
+Okay.
 
 [02:22:35] Ed Dames:  
 I'm not going to put too many things on my docket because of the two projects I told you about.
@@ -1759,7 +1765,7 @@ Yeah, you're over your head already. East of the Rockies, you're on the air with
 Yeah, thanks for taking my call. This is Barney in Kansas.
 
 [02:22:47] Art Bell:  
-Yes,
+Yes.
 
 [02:22:48] Caller 3 (Barney):  
 And I just wanted to confirm what Major Dames was talking about. I saw a portion of that interview on a program on mainstream TV, Unexplained Mysteries, and it was phenomenal.
@@ -1786,7 +1792,7 @@ Do you have a boat? No, just kidding. I have not focused upon that. The only thi
 You believe crop circles to be a marker of safety zone?
 
 [02:24:16] Ed Dames:  
-Yes, that doesn't mean life's going to be halcyon, but it means that that the way the Earth ends up tilting and other factors, apparently, those are safe zones, and that's what most of the crop circles are. The meaning is in the place. Well, then
+Yes, that doesn't mean life's going to be halcyon, but it means that that the way the Earth ends up tilting and other factors, apparently, those are safe zones, and that's what most of the crop circles are. The meaning is in the place. Well, then-
 
 [02:24:32] Art Bell:  
 If I did have a dust circle in my yard, that could be good.
@@ -1831,7 +1837,7 @@ Morning.
 When Ed was talking earlier about what the children had kind of heard without actually hearing, and the fact that there were UFOs involved, just it made the I got goosebumps on my arms when he said that.
 
 [02:26:07] Art Bell:  
-I hear you. He also said that those were props. If you were listening really carefully,
+I hear you. He also said that those were props. If you were listening really carefully-
 
 [02:26:14] Caller 4:  
 I didn't quite understand what the prop thing was.
@@ -1879,7 +1885,7 @@ Anything else, caller?
 Yeah, I wanted to mention what happened to me that was similar. And this was on the morning of 9/11 at about six o'clock mountain time in Phoenix. It was really strange. I woke up at six o'clock in the morning, and my answering machine was going off, and it sounded like a like an AT&T multiple voice mixture.
 
 [02:28:36] Art Bell:  
-Yes,
+Yes.
 
 [02:28:36] Caller 4:  
 It was a female, and she was saying similar things that you know someone's trying to contact you. The world is in needs help, and it was basically stating that it was wanting me to wise up, and it was really strange. I went back to bed, and my girlfriend came over at about 6:30 or 6:45, just before my alarm went off, and she woke me up, and I jumped out of bed screaming. I was terrified. Oh, but the other thing I missed was when the call is what I thought someone was on my phone, I walked out into the kitchen, and I have never sleepwalked. I walked out into the kitchen, thinking that someone had just left a strange message on my phone, and the message light was not blinking. Played the message; there was nothing on it.
@@ -1888,19 +1894,19 @@ It was a female, and she was saying similar things that you know someone's tryin
 Yeah, I've got okay. I've got the idea, sir. Now he, in other words, he had a thought laid into his brain, much the way those children did. Do you think, Ed, that that this is a frequent occurrence, or more frequent than we imagine that people, you know, on the Earth right now, are getting these messages and probably not talking about it? I mean, you know, if you go out in public and say, " Look, I just, you know, I heard from aliens in my head or God in my head," you're not going to get a lot of action.
 
 [02:30:09] Ed Dames:  
-Yeah, I don't know of
+Yeah, I don't know of-
 
 [02:30:10] Art Bell:  
 The kind you'll like.
 
 [02:30:11] Ed Dames:  
-Yeah, all I know is that the popular, the ones that have made it, that one Raymond Fowler's interview Betty Andreasson,
+Yeah, all I know is that the popular, the ones that have made it, that one Raymond Fowler's interview Betty Andreasson-
 
 [02:30:20] Art Bell:  
-Yes,
+Yes.
 
 [02:30:20] Ed Dames:  
-And books like that, and Communion, Whitley's original book, but that when these this agency talks, when the abductees, let's call them that for lack of better terms, say that whether or not they're being gynecologically probed or whatever, it's interesting to listen to what the so-called bug-eyed props say, and they are props; they're not real. There's really no greys that look like that. Those are all disguises. I'll talk to you about the real form, if you like. To Betty Andreasson, they say when she says, " Why are you doing this to me?" They say, " We're looking for the light. The light is going out in man, and doors have been left open." Well, I thought that was like the Hopi idea of the hole on the top of your head. Don't let it close because that's the spiritual contact. But it may be literal. That maybe the Stargate that I'm referring to.
+And books like that, and Communion, Whitley's original book, but that when these this agency talks, when the abductees, let's call them that for lack of better terms, say that whether or not they're being gynecologically probed or whatever, it's interesting to listen to what the so-called bug-eyed props say, and they are props; they're not real. There's really no greys that look like that. Those are all disguises. I'll talk to you about the real form, if you like. To Betty Andreasson, they say when she says, "Why are you doing this to me?" They say, "We're looking for the light. The light is going out in man, and doors have been left open." Well, I thought that was like the Hopi idea of the hole on the top of your head. Don't let it close because that's the spiritual contact. But it may be literal. That maybe the Stargate that I'm referring to.
 
 [02:31:14] Art Bell:  
 Maybe.
@@ -1912,7 +1918,7 @@ But I think it is good. I think it has at some levels. John Mack, I'm sure you w
 John Mack was a scientist. That I would agree with. If he really did those interviews and got those results, then that will stand the hair on the back of my neck up.
 
 [02:32:51] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:32] Art Bell:  
 It absolutely is, and one thing's for darn sure: what you're hearing in these dark hours has no relationship whatsoever, or so little, it's not even funny to anything you'll ever hear during the daytime in any media-that would be right here. You know, I wonder, Ed. Do you regret the fact that you were long ago dubbed Doctor Doom?
@@ -1933,7 +1939,7 @@ Ed, do you have anything at all on the current war on terror? I'm forced to ask 
 I'm concerned about domestic terrorism. I think that that I mean you've still got the Timothy McVeys out there, but in terms of foreign terrorism, for press, by the way, you folks who have learned remote viewing or thinking about this as a vocation, make sure that you differentiate when you use the term terrorism between foreign and domestic. But it's so difficult to get. It really is difficult to get high explosives and other things into the country. So what you're going to see in our country is assassinations. You're going to see a bullet, a gun, a bullet, and a takedown of people that matter. That you will see more more than the high explosives.
 
 [02:36:05] Art Bell:  
-Okay, here we go again. First time caller line, you're on the air with Major Ed Dames. Hi.
+Okay, here we go again. First-time caller line, you're on the air with Major Ed Dames. Hi.
 
 [02:36:11] Caller 5 (George):  
 Good morning, Art, Ed.
@@ -1954,7 +1960,7 @@ Are you? I just had a question sitting here on my little artificial island, watc
 Oh yeah.
 
 [02:36:35] Caller 5 (George):  
-And I'm wondering on your ultimate life path that you usually ask people. Are you still getting the same responses of people being underground because I'm getting ready to dig in, especially if this continues.
+And I'm wondering on your ultimate life path that you usually task people. Are you still getting the same responses of people being underground because I'm getting ready to dig in, especially if this continues.
 
 [02:36:51] Ed Dames:  
 What George is referring to is the years ago where we started to look at what the heck is going on way out there. What we call the discontinuity up ahead is many many people who are looking at a particular attempting to optimize their personal pathways. This businesses as well as individuals a point was reached where the optimum appeared to be themselves underground. That's when we began to look at why that was the case. So the answer is still yes.
@@ -1963,7 +1969,7 @@ What George is referring to is the years ago where we started to look at what th
 So caller, you viewed this you remote viewed this the need to be underground. All the you did that.
 
 [02:37:33] Caller 5 (George):  
-Well, actually, it was interesting because when Ed blind gives this as a blind task. In other words, he doesn't tell you what the question is going to be. And my drawing basically showed a kind of an orbit, much like a planet, Saturn being the a ring or an orbit. And I saw a break, as if that there was an event that happened. And I had myself in an artificial structure that would have been probably underground, and that was rather interesting. And when I heard Ed mention on your show that that that this is often what people are answering, it certainly makes one wonder.
+Well, actually, it was interesting because when Ed blind gives this as a blind task. In other words, he doesn't tell you what the question is going to be. And my drawing basically showed a kind of an orbit, much like a planet, Saturn being the a ring or an orbit. And I saw a break, as if that there was an event that happened. And I had myself in an artificial structure that would have been probably underground, and that was rather interesting. And when I heard Ed mention on your show that this is often what people are answering, it certainly makes one wonder.
 
 [02:38:15] Art Bell:  
 Yes, indeed. Did remote? Do you think remote viewing did you a lot of good? Are you glad you took the course and did it?
@@ -1987,7 +1993,7 @@ Yeah, yeah. I have a project there, and so so I guess I'll see it again with som
 Do you ever do foreign interviews? Do you do interviews for example the German press?
 
 [02:39:11] Ed Dames:  
-Yes, many times. Do documentaries in Japan? Many times I live on the Hawaiian island, so oftentimes I make them come to me. So and that's tough for them. A tough for people to come to paradise, right? So the Germans, the Brits, the Japanese have been here recently.
+Yes, many times. Do documentaries in Japan? Many times I live on the Hawaiian Islands, so oftentimes I make them come to me. So and that's tough for them. A tough for people to come to paradise, right? So the Germans, the Brits, the Japanese have been here recently.
 
 [02:39:30] Art Bell:  
 I'm sure the Germans are just heartbroken when they're told they have to go to Hawaii. Right, absolutely heartbroken. Wildcard line, you're on the air with Major Ed Dames. Hi.
@@ -2017,13 +2023,13 @@ Yeah. In other words, if one is living a life that is already being supportive o
 Yeah.
 
 [02:41:40] Ed Dames:  
-I don't know. I'm a man of faith. I'm you know, big supporter of Jesus of Nazareth and prayer and all that. But I still like to have my back covered. I like to be in an area where there's a lot of fresh water. I don't like carrying weapons, so I don't know what to tell you. I don't know. I don't know the answer to that
+I don't know. I'm a man of faith. I'm you know, big supporter of Jesus of Nazareth and prayer and all that. But I still like to have my back covered. I like to be in an area where there's a lot of fresh water. I don't like carrying weapons, so I don't know what to tell you. I don't know. I don't know the answer to that question.
 
 [02:42:00] Art Bell:  
 So it may not depend. Not it. It may not matter how you live.
 
 [02:42:05] Ed Dames:  
-It may not. Indeed, I think it matters how personally. I think it matters how you lived, because this planet is a breeding ground for souls, and souls are being harvested from this planet continuously. It's a garden. The garden's going to lay fallow for a while, but
+It may not. Indeed, I think it matters how personally. I think it matters how you lived, because this planet is a breeding ground for souls, and souls are being harvested from this planet continuously. It's a garden. The garden's going to lay fallow for a while, but-
 
 [02:42:21] Art Bell:  
 So many have said that.
@@ -2038,7 +2044,7 @@ East of the Rockies, you're on the air with Major Ed Dames. Morning.
 Good morning. How are you guys doing tonight?
 
 [02:42:30] Art Bell:  
-Just biffy.
+Just spiffy.
 
 [02:42:32] Caller 7:  
 Hey, I got a question for Ed.
@@ -2089,10 +2095,10 @@ No, no, no, no, no. Now that for that, there's just the idea of federation is th
 I see. Okay. And also, I wanted to say when the kill shot happens, will it even be worth it to try to survive it? I mean, if our souls are being harvested, and if there's a better place to go, will it?
 
 [02:45:13] Ed Dames:  
-That's a cop out. No, no. Why? That's a cop out. That's a cop out. If I mean, of faith for sure. If you're somebody that where faith means something to you. Why is it a cop out?
+That's a cop-out. No, no. Why? That's a cop-out. That's a cop-out. If I mean, of faith for sure. If you're somebody that where faith means something to you.
 
 [02:45:22] Art Bell:  
-Why?
+Why is it a cop-out? Why?
 
 [02:45:23] Ed Dames:  
 Well, because you jump in ship you jump in ship where there's a chance to maybe help if you can't help yourself to help somebody else, and I'm sure that's meaningful to you. There's a whole bunch of Vietnamese orphans that are eternally grateful to Art Bell, and their whole lives are have been changed forever because of one act, now think of it that way. If you don't want to help yourself, then there's opportunities to help others.
@@ -2101,7 +2107,7 @@ Well, because you jump in ship you jump in ship where there's a chance to maybe 
 How do you know about that?
 
 [02:45:54] Ed Dames:  
-I just do. My, you know,
+I just do. My, you know-
 
 [02:45:56] Art Bell:  
 International. Yes, international line. You're on the air with Major Ed Dames. Hello.
@@ -2131,19 +2137,19 @@ I just can't comment on it.
 Yeah, I can't relate to it. However, it has been a horrific hurricane season.
 
 [02:47:12] Ed Dames:  
-All right. Coming global superstorm. You said it. Whitley said it, and you guys are right. So, and I said it seven years ago that the Earth's weather is going to change so rapidly in a logarithmic scale that we will not corporately be able to grow crops the same way that we've grown them in the past. Many people will starve as a result of that, and these storms are going to get bigger and bigger. There was one of your shows when I said, " Watch for the impossible," an F5 tornado, the mother of all tornadoes, that popped right up in Iowa.
+Art, The Coming Global Superstorm. You said it. Whitley said it, and you guys are right. So, and I said it seven years ago that the Earth's weather is going to change so rapidly in a logarithmic scale that we will not corporately be able to grow crops the same way that we've grown them in the past. Many people will starve as a result of that, and these storms are going to get bigger and bigger. There was one of your shows when I said, "Watch for the impossible," an F5 tornado, the mother of all tornadoes, that popped right up in Iowa.
 
 [02:47:44] Art Bell:  
-Well, actually, the weather-I saw the Weather Channel the other day, Ed, and they said it actually wasn't an F5. They said the final measurement showed it to be only was it a four? No, I'm sorry. Yeah, it was a five. And oh, I remember, Ed. Yes, you're right. It's five. They said somebody said it was a six, or the rumor was out there that it had attained category six, which is supposed to be impossible. Possible, right?
+Well, actually, the weather-I saw the Weather Channel the other day, Ed, and they said it actually wasn't an F5. They said the final measurement showed it to be only- was it a 4? No, I'm sorry. Yeah, it was a 5. And oh, I remember, Ed. Yes, you're right. It's 5. They said somebody said it was a 6, or the rumor was out there that it had attained category 6, which is supposed to be impossible.
 
 [02:48:17] Ed Dames:  
-Well,
+It was impossible, right? Well-
 
 [02:48:18] Art Bell:  
-But it did get to the very upper part of the scale of F five, so it got damn close, but it wasn't F five.
+But it did get to the very upper part of the scale of F5, so it got damn close, but it wasn't F5.
 
 [02:48:28] Ed Dames:  
-Yeah, but we know that we see it happening too. So it doesn't. It no longer takes an over the horizon radar remote viewer to say, " Hey, this is what's coming." Now it's here. It's here. We've been doing this show for eight years. That over the horizon event is now on the horizon, so everybody can see it.
+Yeah, but we know that we see it happening too. So it doesn't. It no longer takes an over the horizon radar remote viewer to say, "Hey, this is what's coming." Now it's here. It's here. We've been doing this show for eight years. That over the horizon event is now on the horizon, so everybody can see it.
 
 [02:48:51] Art Bell:  
 West of the Rockies. You're on the air with Major Ed Dames. Hi.
@@ -2167,22 +2173,22 @@ Hello, Art.
 Hello.
 
 [02:49:41] Caller 11:  
-I'm a longtime listener, first time caller.
+I'm a longtime listener, first-time caller.
 
 [02:49:44] Art Bell:  
 Welcome.
 
 [02:49:45] Caller 11:  
-Yes, thank you very much. I've been trying to get through to Ed Dames every time he's been on the show.
+Yes, thank you very much. I've been trying to get through to Ed Dames every time he's been on the show, so I'm very excited.
 
 [02:49:49] Art Bell:  
-So I'm very well. This time you made it, but we're at the end of the show, so let's rock and roll.
+Well, this time you made it, but we're at the end of the show, so let's rock and roll.
 
 [02:49:53] Caller 11:  
-Ed Dames, I just wanted to ask. There was a time traveler on the day before, and I'm just curious. He talked about world lines and his world line. Does remote viewing correspond with quantum physics, or is it strictly a reality basis kind of thing where it's just us?
+Ed Dames, I just wanted to ask. There was a time traveler on the day before, and I'm just curious. He talked about world lines and his world line. Does remote viewing correspond with quantum physics, or is it strictly a reality-based kind of thing where it's just us?
 
 [02:50:15] Ed Dames:  
-I think there's a few, there's two non sequiturs there, and I won't get into dissecting your statement for the non sequiturs. I will say that this, and this is non sequitur too. We do not have a theory for why we can do what we can do. We don't have a theory. We have a working model. We have to have that in order to teach it, right? And we teach in class. But we're going to have to leave it to the academicians and the theoreticians to come up with a working model. We have replicability. We can do the same thing every time. Train remote viewers can do that. But we don't. And quantum theory actually supports the, and more so.
+I think there's a few, there's two non sequiturs there, and I won't get into dissecting your statement for the non sequiturs. I will say that this, and this is non sequitur too. We do not have a theory for why we can do what we can do. We don't have a theory. We have a working model. We have to have that in order to teach it, right? And we teach in class. But we're going to have to leave it to the academicians and the theoreticians to come up with a working model. We have replicability. We can do the same thing every time. Trained remote viewers can do that. But we don't. And quantum theory actually supports the, and more so.
 
 [02:50:53] Art Bell:  
 It sure does.
@@ -2194,25 +2200,31 @@ What we're able to do this global mind.
 It absolutely does. It does, and in interview after interview, particularly in last year, that's become increasingly apparent. From actually the science side of the aisle, the metaphysical side of the aisle, everybody is actually starting to almost get together on this. It's very interesting.
 
 [02:51:17] Ed Dames:  
-Any of my students are leading scientists, so they have no problem. Problem when they're just coming up with the theory that it's going to take a little while longer if we have that much time at all.
+Many of my students are leading scientists, so they have no problem with it. It's just coming up with the theory that it's going to take a little while longer if we have that much time at all.
 
 [02:51:26] Art Bell:  
-I know, but the whole quantum thing is is the I don't know the glue that binds perhaps both sides together. It makes what you say possible, explains what you're able to do, and for the scientists, it neatly answers a lot of questions for them too. And then there's on top of that there's some real science that's been done to begin to prove the whole quantum thing. It's freaky stuff. Well, at the bottom of all that is consciousness. I think our consciousness. Two places at one time, Ed. Transmission at the speed of thought. And I say thought because there's apparently no speed limit to thought. It occurs across whatever distance you need instantaneously. Correct.
+I know, but the whole quantum thing is the, I don't know, the glue that binds perhaps both sides together. It makes what you say possible, explains what you're able to do, and for the scientists, it neatly answers a lot of questions for them too. And then there's on top of that there's some real science that's been done to begin to prove the whole quantum thing. It's freaky stuff. Well, at the bottom of all that is consciousness. I think our consciousness. Two places at one time, Ed. Transmission at the speed of thought. And I say thought because there's apparently no speed limit to thought. It occurs across whatever distance you need instantaneously. Correct.
 
 [02:52:10] Ed Dames:  
 I agree at parsec distances. Uh huh. It's instantaneous and it's transluminal.
 
 [02:52:16] Art Bell:  
-And according to science, all you need to have that occur is for the items in question to have been coexistent at some point. And then there's a connection that is is always will always hold true. It's you know. So in other words, this is one of the first times, isn't it, Ed? That that the people on the metaphysical side and the people on the science side are beginning to sit
+And according to science, all you need to have that occur is for the items in question to have been coexistent at some point. And then there's a connection that is always- will always hold true. It's you know. So in other words, this is one of the first times, isn't it, Ed, that the people on the metaphysical side and the people on the science side are beginning to sit-
 
 [02:52:40] Ed Dames:  
-Down together at the same table.
+Beginning to sit down together at the same table.
 
 [02:52:42] Art Bell:  
 Yes, beginning to sit down together at the same table.
 
 [02:52:45] Ed Dames:  
-In fact, as you probably know, a year ago, for the first time, physicists wringing their hands and pulling their hair out finally had to ask philosophers to sit down with them. This is yes, that's right. And discuss time. What is time?
+In fact, as you probably know, a year ago, for the first time, physicists wringing their hands and pulling their hair out finally had to ask philosophers to sit down with them. This is a discussion.
+
+[02:52:55] Art Bell:  
+Yes, that's right.
+
+[02:52:56] Ed Dames:  
+And discuss time. What is time?
 
 [02:52:58] Art Bell:  
 Yes.
