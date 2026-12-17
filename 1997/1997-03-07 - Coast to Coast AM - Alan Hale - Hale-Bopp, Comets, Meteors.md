@@ -2371,22 +2371,22 @@ Oh, I believe you.
 Okay.
 
 [02:33:03] Caller 16:  
-I believe you. Wow. I just it just rang once. I couldn't believe
+I believe you. Wow. I just it just rang once. I couldn't believe it.
 
 [02:33:06] Art Bell:  
-It. I know it's because I've got this line open for.
+I know it's because I've got this line open for.
 
 [02:33:09] Caller 16:  
 Oh yeah. Okay. Well, I'd like to say hi to my wife. She's working right now. Probably this.
 
 [02:33:12] Art Bell:  
-First time callers call area 702-727-1222. Oh, you're not allowed. Hold it now. See, you gave your last name. You're really having a problem here. You
+First time callers call area 702-727-1222. Oh, you're not allowed. Hold it now. See, you gave your last name. You're really having a problem here.
 
 [02:33:22] Caller 16:  
-Bleep
+You bleep that out?
 
 [02:33:23] Art Bell:  
-That out. Slow down. I bleeped it out. Take a nice deep breath. Turn your radio off.
+Slow down. I bleeped it out. Take a nice deep breath. Turn your radio off.
 
 [02:33:28] Caller 16:  
 Oh, it's off.
