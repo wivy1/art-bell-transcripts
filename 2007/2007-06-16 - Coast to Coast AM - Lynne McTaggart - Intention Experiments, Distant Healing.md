@@ -1698,4 +1698,4 @@ All right, set it up. We'll rock.
 Wonderful.
 
 [02:36:24] Art Bell:  
-All right, folks. That's Lynne McTaggart. Good night. And listen, ladies and gentlemen, we'll be back tomorrow night. My guest tomorrow night, Bart Kosko, fascinating man from the high desert. I'm Art Bell.
+All right, folks. That's Lynne McTaggart. Good night. And listen, ladies and gentlemen, we'll be back tomorrow night. My guest tomorrow night, Bart Kosko, fascinating man. From the high desert, I'm Art Bell.
