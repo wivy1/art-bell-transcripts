@@ -799,10 +799,10 @@ Yes, sir?
 When Congress approves a treaty, it becomes the supreme law of the land.
 
 [01:13:28] Caller 14:  
-Yes, sir. You and I both know that treaties, all right. Right now, it's the president's word, and the president's word, in order to become a treaty, has to be done with advice and consent and approval of two thirds of the U.S. Senate. And I think you're well aware of
+Yes, sir. You and I both know that treaties, all right. Right now, it's the president's word, and the president's word, in order to become a treaty, has to be done with advice and consent and approval of two thirds of the U.S. Senate. And I think you're well aware of that.
 
 [01:13:44] Art Bell:  
-That. That is a treaty, yes.
+That is a treaty, yes.
 
 [01:13:45] Caller 14:  
 And we have nothing in the NATO treaty which obligates us to go into something like this. And what's worse,
@@ -823,10 +823,10 @@ And as you're well aware, also, I think what Schwartzkopf says is true: that the
 That's a different... no, no, sir. All right, thank you. Look, that's a different argument. You're drifting all over the place there. It's a different argument. What I said is that Michael knew had a lawful order, and he disobeyed it. And he's in the military. And if you want to change that, then change the treaties that make it a lawful order. You don't do that inside the military as a ground pounder. You understand? This is what I I just somehow I can't get through to people. When you hold up your hand, you go into the military. You say you will accept lawful orders, constitutional orders. Well, this is a constitutional order. When you disobey it, you get court-martialed. That's how it works in the military under the UCMJ. West of the Rockies, you're on the air.
 
 [01:15:03] Caller 15:  
-Hey, Arnold. Pope calling you from Fairfax, California. I need to turn my radio down just for half a
+Hey, Arnold. Pope calling you from Fairfax, California. I need to turn my radio down just for half a second.
 
 [01:15:08] Art Bell:  
-Second. Turn it off, actually.
+Turn it off, actually.
 
 [01:15:09] Caller 15:  
 Okay, we'll do.
@@ -1432,21 +1432,19 @@ People.
 Well, proposing and disposing are two different things.
 
 [01:48:35] Caller 24 (Doctor Democrat):  
-Yeah, but he's also going to have a safety mechanism that the tax cuts won't kick in until we have a balanced budget. That's going to sell with American people. He's going to have 140. billion less Medicare cuts. That's going to sell. He's going to readjust the priorities, so he's definitely going to win that. No question about
+Yeah, but he's also going to have a safety mechanism that the tax cuts won't kick in until we have a balanced budget. That's going to sell with American people. He's going to have $140 billion less Medicare cuts. That's going to sell. He's going to readjust the priorities, so he's definitely going to win that. No question about it.
 
 [01:48:53] Art Bell:  
-It. One little problem.
+One little problem.
 
 [01:48:55] Caller 24 (Doctor Democrat):  
-What's
+What's that?
 
 [01:48:55] Art Bell:  
-That? And that is that to balance the budget in seven years, the numbers have got to come from somewhere.
+And that is that to balance the budget in seven years, the numbers have got to come from somewhere.
 
 [01:49:02] Art Bell:  
-That's
-
-Right. And wait a minute now. And when our president has to tell the country the way the Republicans already had the guts to do, where he's going to get the money, then there's going to be a problem.
+That's right. And wait a minute now. And when our president has to tell the country the way the Republicans already had the guts to do, where he's going to get the money, then there's going to be a problem.
 
 [01:49:11] Caller 24 (Doctor Democrat):  
 Well, no, no, there isn't. Oh yes, there is. For instance, the Republicans propose 270 billion in Medicare cuts. He's proposing 124. The way he's going to pay for that is less tax cuts.
