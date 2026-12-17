@@ -779,10 +779,10 @@ I don't know if they've given it back or not, but the gentleman that you were ta
 Walt Andrus. Yes, I've interviewed Walt.
 
 [01:27:23] Caller 6 (Dorothy):  
-He was saying it's some personnel at the Air Force said it's not theirs. It belongs to the rancher ultimately, and so he's hoping that the don't give it back. Air Force loses interest and gives it back, but that's the last thing you know. Well, I
+He was saying it's some personnel at the Air Force said it's not theirs. It belongs to the rancher ultimately, and so he's hoping that the don't give it back. Air Force loses interest and gives it back, but that's the last thing you know.
 
 [01:27:40] Art Bell:  
-Wouldn't- I wouldn't hold my breath for that one.
+Well, I wouldn't- I wouldn't hold my breath for that one.
 
 [01:27:43] Caller 6 (Dorothy):  
 No. We have a real good photograph of it here.
