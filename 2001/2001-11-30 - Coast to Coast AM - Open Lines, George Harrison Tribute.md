@@ -82,10 +82,10 @@ You mean roadies?
 You got it, man. Do you know that there's a legion of them from a group called Stage Call that are devout followers of yours?
 
 [00:16:45] Art Bell:  
-I know. I didn't know that, but yeah, I'm certainly happy to hear. You know, I understand a roadie's life. Believe me, I understand a roadie's life, and so I can understand why they'd be listeners to this program.
+I know... I didn't know that, but yeah, I'm certainly happy to hear it. You know, I understand a roadie's life. Believe me, I understand a roadie's life, and so I can understand why they'd be listeners to this program.
 
 [00:16:56] Caller 3 (Anne):  
-Oh, they are. Matter of fact, a friend of mine, personal friend of mine, is driving the personal equipment for Aerosmith right now.
+Oh, they are. Matter of fact, a friend of mine, a personal friend of mine, is driving the personal equipment for Aerosmith right now.
 
 [00:17:03] Art Bell:  
 There you are.
@@ -109,16 +109,16 @@ Sure.
 Yeah. How are you involved?
 
 [00:17:38] Caller 3 (Anne):  
-All right. My husband Tim lived over in Tulsa, and we were out in the backyard barbecuing one day, and a friend of his, whose parents lived next door to him, as a was a killer guitar player named Carl Radle. He played, jammed a lot with Eric Clapton, and was on a lot of different records. And Carl drove up in his new BMW and got out and came over and Tim and I are barbecuing back there and everything, and he walks up with George Harrison.
+All right. My husband Tim lived over in Tulsa, and we were out in the backyard barbecuing one day, and a friend of his, whose parents lived next door to him, as a was a killer guitar player named Carl Radle. He played... jammed a lot with Eric Clapton, and was on a lot of different records. And Carl drove up in his new BMW and got out and came over and Tim and I are barbecuing back there and everything, and he walks up with George Harrison.
 
 [00:18:08] Art Bell:  
 No kidding.
 
 [00:18:09] Caller 3 (Anne):  
-Yeah, totally cool. So we're standing around visiting and everything, and George goes, you know, and he's British accent. What are you cooking on the barbecue and all this kind of stuff? And Tim goes, man, I'm smoking some ribs, and apparently they had the munchies, and George said, could I try one? And Tim says, of course, you know. So he pulls out some clean paper towels and opens up the smoking barbecue and wraps a big old rib up and hands it to him, and we all stand around munching ribs with George Harrison, and he was so real, Art. He was such a nice person, you know.
+Yeah, totally cool. So we're standing around visiting and everything, and George goes, you know, in his British accent, "What are you cooking on the barbecue?" and all this kind of stuff. And Tim goes, man, I'm smoking some ribs, and apparently they had the munchies, and George said, could I try one? And Tim says, of course, you know. So he pulls out some clean paper towels and opens up the smoking barbecue and wraps a big old rib up and hands it to him, and we all stand around munching ribs with George Harrison, and he was so real, Art. He was such a nice person, you know.
 
 [00:18:46] Art Bell:  
-Well, look, most people are. I mean, there are a few people get great fame, and you know, they become new body orifices, right? But for the most part, people are just people. I mean, that's all there is to it. They're just people, and sure, he was a nice guy. So you've hobnobbed quite a bit, haven't you? I can tell.
+Well, look, most people are. I mean, there are a few people who get great fame, and you know, they become new body orifices, right? But for the most part, people are just people. I mean, that's all there is to it. They're just people, and sure, he was a nice guy. So you've hobnobbed quite a bit, haven't you? I can tell.
 
 [00:19:06] Caller 3 (Anne):  
 Yes, I have. I used to be a disc jockey, and I met a lot of cool people in the music industry.
@@ -226,7 +226,7 @@ Oh, please! Oh, please! No, don't start putting me in that league. No, no. You w
 Why are you being so modest?
 
 [00:27:31] Art Bell:  
-Because I am, sir. Thank you very much for the call. But no, no, don't do that. I'm not in that league. Don't. Wouldn't ever begin to think so, and don't need you telling me that I'm not. And I just do a talk show. That's all. And my contribution, I'll be well to be remembered, you know, at all in some circles. But the Beatles, huh? Huh? The Beatles changed everything forever. Bless them. East of the Rockies, you're on the air.
+Because I am, sir. Thank you very much for the call. But no, no, don't do that. I'm not in that league. Don't... wouldn't ever begin to think so, and don't need you telling me that I'm not. And I just do a talk show. That's all. And my contribution, I'll be well to be remembered, you know, at all in some circles. But the Beatles, huh? Huh? The Beatles changed everything forever. Bless them. East of the Rockies, you're on the air.
 
 [00:28:06] Caller 6 (Ryan):  
 Hello. Hello?
