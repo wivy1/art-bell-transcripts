@@ -581,7 +581,7 @@ This is Dick. I'm calling from Reno.
 Yes, Dick.
 
 [01:06:57] Caller 6 (Dick):  
-We have not been able to receive you tonight because this lousy station KO H has preempted your program with a football game.
+We have not been able to receive you tonight because this lousy station KOH has preempted your program with a football game.
 
 [01:07:03] Art Bell:  
 Well, don't say they're lousy.
