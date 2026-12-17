@@ -1586,7 +1586,7 @@ Yes.
 Who's done a lot of work on abductions?
 
 [01:29:10] Kathleen Keating:  
-Yes. Isn't he a friend of Bud Hopkins?
+Yes. Isn't he a friend of Budd Hopkins?
 
 [01:29:12] Art Bell:  
 Ah, indeed, so yes. It's in the second chapter of his book, Passport to the Cosmos. Kathleen Keating, it says, is right. The end is near. It is the final warning. The only difference is what is ending. In fact, it could be her own church is ending, and possibly all organized religion in the face of aliens. So, she is sensing something just the wrong thing. Now, listen to this. Healer and clairvoyant Rosalind Brier, I think that's French, remarked to Karen Wozlowski, quote, "There has never been a group of people in religious ecstasy who did not think the world was coming to an end. Their world is coming to an end. Not the world, their world, the world as they knew it will fall apart, because the old world isn't going to be here anymore, and everything you thought to be true is going to turn out not to be true." That's the quote.
