@@ -1055,10 +1055,10 @@ There's no point of reference. There's no baseline. There's no common denominato
 So, in other words, once I gave you the baseline information at what you were trying to see and look at, then you could go and see it.
 
 [01:24:39] Ed Dames:  
-I'm not sure if all you are.
+I'm not sure I follow you, Art.
 
 [01:24:41] Art Bell:  
-Well, in other words, you said create a machine that would penetrate this other dimension, gather information about this other dimension, and bring you back sort of a baseline of information from which you could begin to remote view. So you'd understand what you're going after.
+Well, in other words, you said create a machine that would penetrate this other dimension, gather information about this other dimension, and bring you back sort of a baseline of information from which you could begin to remote view, so you'd understand what you're going after.
 
 [01:24:55] Ed Dames:  
 No, no, what I'm saying is that remote viewing is not good enough because it's a tool of the mind, and our mind is an adjunct of the way that mind is. Mind is unitary. The reason that we can remote view is because our brains are processing information that come from this mind field, which is a unitary field. We call it the matrix or the collective unconscious. But even though these other patterns of information about other dimensions may be part of this matrix, we do not have the wiring in our brains to comprehend what we're remote viewing. Here's a good example: an angel.
@@ -1067,7 +1067,7 @@ No, no, what I'm saying is that remote viewing is not good enough because it's a
 Yes.
 
 [01:25:36] Ed Dames:  
-Whatever an angel is, and there have been there's been a lot of remote viewing history looking at this class of phenomena of entities. It does appear to be a real intelligent entity. This thing that humans call angels.
+Whatever an angel is, and there have been... there's been a lot of remote viewing history looking at this class of phenomena, of entities. It does appear to be a real intelligent entity. This thing that humans call angels.
 
 [01:25:51] Art Bell:  
 Okay. Yes. Okay.
@@ -1079,10 +1079,10 @@ But we are not able to sketch one. No matter what we do, no remote viewer has ev
 Maybe they don't have form.
 
 [01:26:04] Ed Dames:  
-Well, if they have a form, it's not anything that we can comprehend. And if they don't have a form, do they take up space? We're getting into some real problematic areas here, but that if they have intelligence, do they occupy space? If something occupies space, then it normally has a form. It normally has a form we can comprehend.
+Well, if they have a form, it's not anything that we can comprehend. And if they don't have a form, do they take up space? We're getting into some real problematic areas here. But if they have intelligence, do they occupy space? If something occupies space, then it normally has a form. If it normally has a form, we can comprehend some aspect of it.
 
 [01:26:25] Art Bell:  
-Some aspects, right? But it could easily be so far out of our frame of reference. You and I are saying the same thing.
+Right, but it could easily be so far out of our frame of reference. You and I are saying the same thing.
 
 [01:26:30] Ed Dames:  
 That's exactly what I'm saying.
