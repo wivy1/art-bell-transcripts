@@ -954,7 +954,7 @@ Well, they certainly know where the coast to coast audience interest is.
 [01:42:37] Art Bell:  
 Well, no, even the larger audience, Richard. I mean, what do you expect? Are they going to land on some red barren rock strewn nowhere, or are they going to land where something extraordinary might occur? If you're making a movie,
 
-[01:42:49] Unknown Speaker 4:  
+[01:42:49] Art Bell:  
 Well,
 
 [01:42:49] Art Bell:  
