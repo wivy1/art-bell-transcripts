@@ -752,7 +752,7 @@ Yeah, on this clip, you're going to hear Barbara say, "Parker, don't leave," and
 [01:08:04] Art Bell:  
 All right, here we go. Take a listen to this, folks.
 
-[01:08:07] EVP recording:  
+[01:08:07] Barbara McBeath (recording):  
 Parker, don't leave.
 
 [01:08:17] Art Bell:  
@@ -915,10 +915,10 @@ Yeah. Yeah. Yeah.
 Oh, that could not be more clear and yet eerie at the same time. Listen again, folks. No, wait a minute, wait a minute. Here we go.
 
 [01:16:32] Roger (recording):  
-Time don't mean nothing to him. Usually,
+Time don't mean nothing to them usually.
 
 [01:16:32] EVP recording:  
-yes, yes, yes.
+Yes, yes, yes.
 
 [01:16:38] Art Bell:  
 That one creeps me out. That creeps me out a little bit. But that's also what I hear from everybody in the field of study that whatever we understand time wise here has no meaning whatsoever, no relevance on the other side. Time is meaningless.
@@ -1269,7 +1269,7 @@ Oh.
 I know what I hear.
 
 [01:36:57] Art Bell:  
-All right. So another would you want to play them cold?
+All right. So in other words, you want to play them cold?
 
 [01:37:00] Barbara McBeath:  
 Yes.
@@ -1289,13 +1289,13 @@ Yes.
 [01:37:32] Art Bell:  
 It happened again. Okay, here we go, folks.
 
-[01:37:35] EVP recording:  
+[01:37:35] Unidentified Woman (recording):  
 It happened again.
 
 [01:37:45] Art Bell:  
 Wow, is that weird? But I'm not sure what was said. All right, here it is again, folks. Somebody send me some quick, fast blasts about what you think is being said here.
 
-[01:37:57] EVP recording:  
+[01:37:57] Unidentified Woman (recording):  
 It happened again.
 
 [01:38:03] Art Bell:  
@@ -1325,7 +1325,7 @@ Yes.
 [01:39:18] Art Bell:  
 All right. With all of that in mind, one more time with feeling, folks. Here we go.
 
-[01:39:24] EVP recording:  
+[01:39:24] Unidentified Woman (recording):  
 Happened again.
 
 [01:39:34] Art Bell:  
