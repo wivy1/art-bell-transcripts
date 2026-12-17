@@ -80,7 +80,7 @@ Running?
 Yes, running, and there's no one else in the building, and I know for a fact because I
 
 [00:20:11] Art Bell:  
-Have. what? Okay, what kind of places this you're in again?
+Have. what? Okay, what kind of place is this you're in again?
 
 [00:20:15] Caller 1:  
 It's a machine shop.
@@ -410,7 +410,7 @@ He used some kind of microwave bug zappers. But you know, to and he had it someh
 Well, thank you for your time, sir.
 
 [00:35:06] Art Bell:  
-Well, hey, listen, do what your God tells you to do, man. All right. All right. Thanks. See you. Good luck. Let us know. Call us back. And Margaret's not even there. From the, she's going to tell the whole echelon story. I'm telling you, that's too odd. Just too odd. Where is Margaret? Welcome to the Rockies. You're on the air. Hello.
+Well, hey, listen, do what your God tells you to do, man. All right. All right. Thanks. See you. Good luck. Let us know. Call us back. And Margaret's not even there. From the, she's going to tell the whole echelon story. I'm telling you, that's too odd. Just too odd. Where is Margaret? West of the Rockies, you're on the air. Hello.
 
 [00:35:32] Caller 2 (Towasi):  
 Hello, Art Bell. This is Towasi calling from Eugene, Oregon.
@@ -728,7 +728,7 @@ Oh, oh, yeah, it was the hell. That that was the beginning. I was at the gates o
 That's true.
 
 [00:57:52] Albert Taylor:  
-So I put it in there, and that was the best thing I've ever done because you and I would not be speaking if I hadn't done that. But AOL was going to cut off my email account because I couldn't pay them, even. And I'm sitting there, and all I had was I had a little. I just gotten back from a little bit a tour, a California tour, book signing tour, where I spent literally my last bit of savings that I had to go around and speak at Barnes and Noble and these different bookstores all over the place. And I spoke at this one little tiny little bookstore in Fresno, I believe it was Fresno, California, where it was about maybe 25 people were still there. This woman jumped up in the middle of my lecture, which was real strange, and interrupted the lecture and started telling me about a party she was going to. And I listened to her for a while, and then that trip ended. And and I, I thought nothing of that lady jumping up and doing that. And I was kind to her, and she gave her a book, and she left. So I came home, and two months later, I was sitting here with all these eviction notices and all that. And I sat there because now this is where the spiritual part comes in. I know beyond a shadow of a doubt, and it has nothing to do with my beliefs or. I know that I have had experiences out of body in my soul with a non-physical entity that I think is like an angel. I and and it's not about me trying to convince anybody. That is a part of my reality now, and it was something that I literally ran from. I did not want to believe that.
+So I put it in there, and that was the best thing I've ever done because you and I would not be speaking if I hadn't done that. But AOL was going to cut off my email account because I couldn't pay them, even. And I'm sitting there, and all I had was I had a little. I just gotten back from a little bit a tour, a California tour, book signing tour, where I spent literally my last bit of savings that I had to go around and speak at Barnes and Noble and these different bookstores all over the place. And I spoke at this one little tiny little bookstore in Fresno, I believe it was Fresno, California, where it was about maybe 25 people were still there. This woman jumped up in the middle of my lecture, which was real strange, and interrupted the lecture and started telling me about a party she was going to. And I listened to her for a while, and then that trip ended. And and I, I thought nothing of that lady jumping up and doing that. And I was kind to her, and I gave her a book, and she left. So I came home, and two months later, I was sitting here with all these eviction notices and all that. And I sat there because now this is where the spiritual part comes in. I know beyond a shadow of a doubt, and it has nothing to do with my beliefs or. I know that I have had experiences out of body in my soul with a non-physical entity that I think is like an angel. I and and it's not about me trying to convince anybody. That is a part of my reality now, and it was something that I literally ran from. I did not want to believe that.
 
 [00:59:21] Art Bell:  
 Jay, what do we know about angels? What
@@ -845,7 +845,7 @@ That's what you always say. And Danyan is a wonderful friend of mine, and he has
 Let me return to my question. You are very thankful for what this angel, God, an angel, has done for you in this physical world, right?
 
 [01:03:29] Albert Taylor:  
-Yes, as far as my understanding of why I'm here, yes. Because if I would remained in the dark, I think that would have promoted hopelessness. But it it allowed me to have have a spiritual light at the end of the tunnel, no matter how bad my life got, and that's what this is all about. I still realize that there was something more.
+Yes, as far as my understanding of why I'm here, yes. Because if I would have remained in the dark, I think that would have promoted hopelessness. But it it allowed me to have have a spiritual light at the end of the tunnel, no matter how bad my life got, and that's what this is all about. I still realize that there was something more.
 
 [01:03:49] Art Bell:  
 Well, you know that thing that you travel with, your soul.
@@ -1369,7 +1369,7 @@ But you made it you kind of made it sound that way because you said that it was 
 Is that the question? No, well, not from afar necessarily. More like they felt differently after the act, like as if someone else did it, even though they have the memories. Now, I'm not saying, and this is just the questions. It has nothing to do with my beliefs or what I share with them. These are just the questions that I've gotten. How they felt.
 
 [01:41:04] Art Bell:  
-All right, well, look, there's a million people want to talk to you. Okay. I've got a line, you know, bank full of lines here, so I better do some of that. I could occupy your time all night long. First time caller line. You're on the air with Albert Taylor. Hello.
+All right, well, look, there's a million people who want to talk to you. Okay. I've got a line, you know, bank full of lines here, so I better do some of that. I could occupy your time all night long. First time caller line. You're on the air with Albert Taylor. Hello.
 
 [01:41:17] Caller 5:  
 Hello. I just had a question and a comment. Yep. Question: If you think that out-of-body experience is so great, and that you know existence on this earth on a physical body is negative, I answer
@@ -1438,10 +1438,10 @@ And then yeah, you see it coming. So, I mean, I went to bed and I got up the nex
 That's right.
 
 [01:45:13] Albert Taylor:  
-A few, the next few weeks, my book went ballistic, and it changed my life for the better. So, so you are definitely a part. I just don't know what part you, or who's your mentor.
+A few, the next few weeks, my book went ballistic, and it changed my life for the better. So, so you are definitely a part. I just don't know what part you are, or who's your mentor.
 
 [01:45:26] Art Bell:  
-Well, then I've got a little story for you. Okay. In the middle of the night, one night, long ago, there was a dark entity with red glowing eyes that came to me, foot of my bed. This was before I checked my email, and it said, "I've got a deal with this guy. You got to help me out, Bill. Check your email." Then he walked right through the wall. I'm just kidding. All right, people.
+Well, then I've got a little story for you. Okay. In the middle of the night, one night, long ago, there was a dark entity with red glowing eyes that came to me at the foot of my bed. This was before I checked my email, and it said, "I've got a deal with this guy. You got to help me out, Bill. Check your email." Then he walked right through the wall. I'm just kidding. All right, people.
 
 [01:46:03] Albert Taylor:  
 Well, I wish he hadn't told me that. That changes all of my.
@@ -1876,7 +1876,7 @@ This hour is all you and Al Taylor. We're going to stick to the phones as much a
 All right, back to the lines we go. And line one, you're on the air with Albert Taylor. Good morning.
 
 [02:14:26] Caller 10:  
-Hello. Hello. Good morning. Yes. Good morning, Arch Bell and Albert Taylor. I've been wanting to tell my out of body experience for the last 22 years since it first occurred to me.
+Hello. Hello. Good morning. Yes. Good morning, Art Bell and Albert Taylor. I've been wanting to tell my out of body experience for the last 22 years since it first occurred to me.
 
 [02:14:34] Art Bell:  
 Tell it.
@@ -2085,7 +2085,7 @@ Yeah. Well, that's reassuring. I mean, lose your keys or your wallet-that's bad 
 Yeah.
 
 [02:26:55] Art Bell:  
-Lose your body, and it's very traumatic. It's extremely. It's hard to find a new one. Yeah. You can't go down there and throw out a card and get a new one. First time, reissue. First time caller line. You're on the air with Albert Taylor.
+Lose your body, and it's very traumatic. It's extremely. It's hard to find a new one. Yeah. You can't go down there and fill out a card and get a new one. First time, reissue. First time caller line. You're on the air with Albert Taylor.
 
 [02:27:08] Caller 14 (Andrew):  
 Hi, Art. This is Andrew from Boston.
