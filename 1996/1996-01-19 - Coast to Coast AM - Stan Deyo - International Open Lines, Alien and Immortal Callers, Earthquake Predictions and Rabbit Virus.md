@@ -12,12 +12,12 @@ During the last, oh, I don't know, forty-five minutes to hour of the show yester
 [00:09:41] Art Bell:  
 How would you characterize that statement? Guess you could try and make that argument. It seems poor timing to make that argument after after what just occurred to that village and the women and children and everybody else. I mean, they just massively, frontally attacked and leveled that village without respect to the hostages, without a whole lot of negotiation. They did not wait nearly so long as our government did at Waco. And so Bill Clinton's response is, " Well, they're fundamentally a democracy, so we've got to give them latitude in going after these terrorists." It's a weird world, huh?
 
-Big story on NBC about the baby boomers, and I always pay attention to these because I'm a boomer, sort of, on the on the cusp of the boom. 1945, middle of the year. 78 million baby, kaboomers out there. Maybe that's better name. Worried now very much about their golden years with good cause because they may not be so golden. One baby boomer turns 50 every 7.5 seconds. 10,000 a day. And you know what? What a surprise, huh? They are not ready for retirement. Many, with no retirement money at all. none. They have borrowed, they have spent, they are in debt. They are the generation which once said and practiced their " live for today" slogan. The only problem is they had their fun then, and now today is over, and tomorrow is almost here. And it is a very interesting story in a lot of ways. In other words, where, how do you, what are your expectations? Do you think that that you're going to be comfortable in retirement? Are you beginning to get scared? You know, if you're in your 50s and you're not beginning to get ahead a little bit, you're going to live to be an average 76. something or another years of age. So you've got about 13, 15 years that you're going to have to make it without a regular income. Are you ready for that? I have a feeling that's what shapes a lot of political opinion in this country. And when you're making money, you obviously pretty much want to keep it, or as much of it as you can. Now, when the boomers get to the point where they're at the end of their work life and they're ready for the the golden years. Go on fishing, only they can't go fishing because they can't even afford a pole and a little little bit of fishing line and a hook and sinker. Because they're sunk. So what do you think? And be honest with me. Are you ready now for retirement, or can you see that by the time you're going to retire, you're going to be comfortable? Company pensions, the social security system, a little iffy. And so, if those don't come through for you, have you saved money? Have you invested wisely? Do you have a nice little nest egg put away? Are you going to be able to live? I don't know. It's a big, big problem for the baby boomers. I'm one of them.
+Big story on NBC about the baby boomers, and I always pay attention to these because I'm a boomer, sort of, on the on the cusp of the boom. 1945, middle of the year. 78 million baby, kaboomers out there. Maybe that's a better name. Worried now very much about their golden years with good cause because they may not be so golden. One baby boomer turns 50 every 7.5 seconds. 10,000 a day. And you know what? What a surprise, huh? They are not ready for retirement. Many, with no retirement money at all. none. They have borrowed, they have spent, they are in debt. They are the generation which once said and practiced their " live for today" slogan. The only problem is they had their fun then, and now today is over, and tomorrow is almost here. And it is a very interesting story in a lot of ways. In other words, where, how do you, what are your expectations? Do you think that that you're going to be comfortable in retirement? Are you beginning to get scared? You know, if you're in your 50s and you're not beginning to get ahead a little bit, you're going to live to be an average 76. something or another years of age. So you've got about 13, 15 years that you're going to have to make it without a regular income. Are you ready for that? I have a feeling that's what shapes a lot of political opinion in this country. And when you're making money, you obviously pretty much want to keep it, or as much of it as you can. Now, when the boomers get to the point where they're at the end of their work life and they're ready for the the golden years. Go on fishing, only they can't go fishing because they can't even afford a pole and a little little bit of fishing line and a hook and sinker. Because they're sunk. So what do you think? And be honest with me. Are you ready now for retirement, or can you see that by the time you're going to retire, you're going to be comfortable? Company pensions, the social security system, a little iffy. And so, if those don't come through for you, have you saved money? Have you invested wisely? Do you have a nice little nest egg put away? Are you going to be able to live? I don't know. It's a big, big problem for the baby boomers. I'm one of them.
 
 Now, you want to talk about intriguing, speculating, speculative, inviting news? This is it. The Galileo probe survived in Jupiter's atmosphere for one hour, but in that hour, we got a hell of a lot of data, And apparently, the scientists have already interpreted much of this data. And what NBC said is that NASA says the information from Galileo that we have gathered about Jupiter's atmosphere may force-I'm quoting now-may force a reevaluation of how the solar system was formed. Oh, that's a very nontrivial thing to say. I wonder how far out on a limb they're going to go. But the information is that hot. It may force a reevaluation of how the solar system was formed in the first place. The information is due to be released tomorrow. So, what do you think? What do you think they might have discovered on Jupiter? An intriguing planet, anyway. That would lead us away from our present scientific ideas of the formation of the universe. Now, this is a very, very non-trivial thing for them to come out and say something that strong. What do you think they mean? There was no big bang. There was no solid mass and void, and then explosion. And what do they mean? A more trivial aspect of the formation of the universe-nothing really trivial about it, in an awful lot of ways. So, so I don't know. But I think we'll stop there. And I've got some more. I've got Bosnia seems on track for now. Spring, I believe, will tell the tale. If there's going to be trouble in Bosnia, it will not come for the most part until the spring. Anyway, I think I'll get the phone lines open.
 
 [00:16:26] Art Bell:  
-I am. I am so intrigued, you could well imagine, by this kind of drop in by NBC about the Jupiter probe Galileo having gathered information so startling that it may force a reevaluation of how the entire solar system was formed. You ever wonder how wrong we might have it? I know what it says in the Bible, but I have always felt that the hand of God may well have been absolutely involved in the beginning of the process that we call creation and what seems to be a specific creation by the hand of God may be a non-specific creation. In other words, we're not gods. We don't know. And His hand-that's that's why I don't find these two theories of evolution and creation to be so much at odds with each other. I mean, who is to say that God didn't say, "All right, let there be," and then the process of nature, even with nature to some degree having in effect a free will, the process began. The creation began, and maybe God didn't tend every little tiny detail. He just sort of said, "Let the games begin," as it were, Anyway, this is the kind of story that you know I love. So, if you would like to get your two cents worth in, you're welcome to do so. Let me give you the official version of the numbers. And next hour, I'm going to open up a DX line for an hour, an international line, and it'll be kind of fun to see where we are heard. Anyway, right now, if you are a first time caller to the program, the number is area code 702-727-1222. The wildcard lines, area code seven two, seven two seven one two nine five seven zero two seven two seven twelve ninety five. Naturally, there is a free way for you to call in. West of the Rockies, it's 1-800-618-8255. 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. 1-800-825-5033. Also, Paul Niskanen will be here in about an hour and a half to talk about briefly talk about the cruise we're going to take. He's the guy who plans these things, and he is brilliant at what he does. I've got coming after the bottom of the hour here a very special announcement about a guest that I've got coming up Monday, that I think a lot of you knew that I was working on, and I have found somebody who is going to be more than suitable. Monday's program is Monday night, Tuesday morning is going to be a knockdown, drag out, and that's the tease I'll give you right now. In a minute, when we come back, I'll tell you all about him.
+I am. I am so intrigued, as you could well imagine, by this kind of drop in by NBC about the Jupiter probe Galileo having gathered information so startling that it may force a reevaluation of how the entire solar system was formed. You ever wonder how wrong we might have it? I know what it says in the Bible, but I have always felt that the hand of God may well have been absolutely involved in the beginning of the process that we call creation and what seems to be a specific creation by the hand of God may be a non-specific creation. In other words, we're not gods. We don't know. And His hand-that's that's why I don't find these two theories of evolution and creation to be so much at odds with each other. I mean, who is to say that God didn't say, "All right, let there be," and then the process of nature, even with nature to some degree having in effect a free will, the process began. The creation began, and maybe God didn't tend every little tiny detail. He just sort of said, "Let the games begin," as it were, Anyway, this is the kind of story that you know I love. So, if you would like to get your two cents worth in, you're welcome to do so. Let me give you the official version of the numbers. And next hour, I'm going to open up a DX line for an hour, an international line, and it'll be kind of fun to see where we are heard. Anyway, right now, if you are a first time caller to the program, the number is area code 702-727-1222. The wildcard lines, area code seven two, seven two seven one two nine five seven zero two seven two seven twelve ninety five. Naturally, there is a free way for you to call in. West of the Rockies, it's 1-800-618-8255. 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. 1-800-825-5033. Also, Paul Niskanen will be here in about an hour and a half to talk about briefly talk about the cruise we're going to take. He's the guy who plans these things, and he is brilliant at what he does. I've got coming after the bottom of the hour here a very special announcement about a guest that I've got coming up Monday, that I think a lot of you knew that I was working on, and I have found somebody who is going to be more than suitable. Monday's program is Monday night, Tuesday morning is going to be a knockdown, drag out, and that's the tease I'll give you right now. In a minute, when we come back, I'll tell you all about him.
 
 [00:21:43] Art Bell:  
 Top of the morning to, to you! It's good to be here. It's a Friday night, Saturday morning, or Sunday night, Monday morning, depending on when you're hearing this, and that's kind of a cool thing too. You can call on this program, and then I guess listen to your own call on Sunday night, Monday morning in many areas. Now, listen.
@@ -148,7 +148,7 @@ Well, for our life.
 For our life.
 
 [00:33:22] Art Bell:  
-It is very statistical to imagine that life can only be based as we are based. There may be carbon based life.
+It is very egotistical to imagine that life can only be based as we are based. There may be carbon based life.
 
 [00:33:29] Caller 2:  
 And also, the satellite that saw those planets that are possibly capable of sustaining life.
@@ -617,7 +617,7 @@ Okay, hang on. I'm building slowly because I don't want you to cut me off.
 Well, it's good. You're going to be if you don't get there.
 
 [00:57:59] Caller 6:  
-Okay. Anyway, so we don't have malicious and we don't have hysterica over the weather.
+Okay. Anyway, so we don't have malicious and we don't have hysteria over the weather.
 
 [00:58:04] Art Bell:  
 Yeah, yeah, yeah.
@@ -740,7 +740,7 @@ Ah,
 How you going?
 
 [01:04:36] Art Bell:  
-So, in other words, it is an inner. You are in Perth, but you got there by knowing about all this from the IRC chat channel.
+So, in other words, it is an Internet. You are in Perth, but you got there by knowing about all this from the IRC chat channel.
 
 [01:04:43] Stan Deyo:  
 I did. Stanley here.
@@ -770,7 +770,7 @@ Oh, oh! Now this this is deteriorating to the thin paint on Chevy's call.
 Oh, sorry about that. What are you talking about today?
 
 [01:05:47] Art Bell:  
-Well, how's up? Actually, you know what? I'd like to ask you about the weather in Australia. May sound mundane, but we're having what seems to be very weird, unusual, bizarre weather in America, both during this last summer and now our winter, your summer, I guess. And I would like to ask you if the weather is what you would consider normal down under.
+Well, how's up? Actually, you know what? I'd like to ask you about the weather in Australia. It may sound mundane, but we're having what seems to be very weird, unusual, bizarre weather in America, both during this last summer and now our winter, your summer, I guess. And I would like to ask you if the weather is what you would consider normal down under.
 
 [01:06:13] Stan Deyo:  
 Oh, slightly different, I suppose. But I mean, over my part of the country, it's about as dry as ever. It was 108 degrees in the shade the other day.
@@ -1085,7 +1085,7 @@ No, my dad's a geothermal. I forget the rest of it.
 A geothermal something, huh?
 
 [01:17:19] Caller 9:  
-Yeah, he goes around to the oil fields here, and I think he surveys them. Not really sure.
+Yeah, he goes around to the oil fields here, and I think he surveys them. I'm not really sure.
 
 [01:17:27] Art Bell:  
 And so, what do you do there?
@@ -1658,7 +1658,7 @@ I know, but
 Completely agreeable, absolutely.
 
 [01:45:08] Art Bell:  
-Oh, I see. So it was volunteer.
+Oh, I see. So it was a volunteer.
 
 [01:45:11] Caller 15:  
 Pardon me.
@@ -1901,7 +1901,7 @@ Really? That's a hell of a story. Now, do you think that was your daughter?
 No, she was not not not
 
 [01:50:20] Art Bell:  
-Not the woman you married. I'm saying you saw her later than with her daughter.
+Not the woman you married. I'm saying you said you saw her later than with her daughter.
 
 [01:50:26] Caller 16:  
 At the time we were married, her daughter was 11 years old. The last time I saw her was 13 years later.
@@ -2071,7 +2071,7 @@ You mean you're the real thing, and they're the fakes?
 Yeah.
 
 [01:54:04] Art Bell:  
-All right, John. Ah, you really ought to be on my immortal line, not on this line. But I'm intrigued. Well, two thousand years. In other words, you you were born about the time Christ, somewhere around there.
+All right, John. Ah, you really ought to be on my immortal line, not on this line. But I'm intrigued. Well, two thousand years. In other words, you you were born about the time of Christ, somewhere around there.
 
 [01:54:16] Caller 18 (John):  
 Well, knew him.
