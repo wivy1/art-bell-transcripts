@@ -1892,7 +1892,7 @@ I have no idea.
 Yeah, me either.
 
 [01:07:30] Caller 3 (Dr. Joe):  
-Let me give a few more suggestions. One of them is we need to put one of Art's parts through there and see what happens when it's energized, like Stan Deyo recommended. Remember, he said if you just oscillate it, it'll.
+Let me give a few more suggestions. One of them is we need to put one of Art's Parts through there and see what happens when it's energized, like Stan Deyo recommended. Remember, he said if you just oscillate it, it'll.
 
 [01:07:43] Art Bell:  
 Please, my parts are already scattered all over the place. One, one, one at a time here, please. They're at universities. That's a whole nother story. East of the Rockies, you're on the air with Madman Marcum. Hello.
