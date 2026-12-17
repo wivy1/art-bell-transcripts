@@ -455,13 +455,13 @@ And it is an ebook that's posted on my website, and fully illustrated and and mu
 Yeah, it sounds a little bit like you've gone from being a Nostradamus scholar to sort of entering the Nostradamus arena yourself.
 
 [00:44:03] John Hogue:  
-Well, it's always been there. It's just more and more kind of. Some people come out of the closet. Other people come out of the Nostradamian mask, and I think if one is really involved deeply into the work, one does start to make similar predictions because it is a talent that we all have. The other thing that is important, as you were saying the last hour, is to document.
+Well, it's always been there. It's just more and more kind of. Some people come out of the closet. Other people come out of the Nostradamian mask, and I think if one is really involved deeply into the work, one does start to make similar predictions because it is a talent that we all have. The other thing that is important, as you were saying the last hour, is to document-
 
 [00:44:38] Art Bell:  
 That's right.
 
 [00:44:38] John Hogue:  
-What one does, and with my Hogue Prophecy Archives, and with every show I've done of those seven hundred plus shows, I've always had a recording of every show.
+what one does. And with my Hogue Prophecy Archives, and with every show I've done of those seven hundred plus shows, I've always had a recording of every show.
 
 [00:44:48] Art Bell:  
 Okay, that's right. You're lucky, John. Look, in furtherance of something that I think you and I and the a lot of this audience darn well knows is true, this whole paranormal, this ability to prognosticate, this ability to know things before they're going to happen-it's real. But the only way we're ever going to nail it down scientifically is to do exactly that: either write a book, send it off to somebody in a way that can be proven later. We've got to start nailing this down, and that'll stop the laughing.
