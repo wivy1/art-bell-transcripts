@@ -681,10 +681,10 @@ Right?
 I would in effect be fired.
 
 [00:52:28] Art Bell:  
-Yeah, you can't
+Yeah.
 
 [00:52:29] Benjamin Baruch:  
-Can't get out.
+You can't get out.
 
 [00:52:30] Art Bell:  
 Yeah, I think I've I've got that. How much money were you handling?
