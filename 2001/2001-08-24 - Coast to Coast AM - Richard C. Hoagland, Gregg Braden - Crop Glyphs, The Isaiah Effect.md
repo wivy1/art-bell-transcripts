@@ -941,7 +941,7 @@ Well, good morning, Art. It's a pleasure to be here and hear your voice.
 Good to have you. And I, in the last day or so, I've been speaking with you about this whole thing coming down in wheat fields in Great Britain, and of course the message that went out from Arecibo and all the rest of it. I know you've had a chance to look, and I thought I would solicit your immediate reaction if I could.
 
 [00:49:10] Gregg Braden:  
-Ah, so we'll start with all the easy questions first tonight, and then we'll work into the to the big stuff. Tonight is your northern New Mexico night, I guess. I guess. I know Richard C. Hoagland was on earlier, right?
+Ah, so we'll start with all the easy questions first tonight, and then we'll work into the big stuff. Tonight is your northern New Mexico night, I guess. I guess. I know Richard C. Hoagland was on earlier, right?
 
 [00:49:21] Art Bell:  
 Yes.
@@ -953,13 +953,13 @@ From southern New Mexico.
 Yes.
 
 [00:49:23] Gregg Braden:  
-And I'm speaking to you from the mountains of northern New Mexico this evening, and you know I sense you might ask a question like that as I was listening to the introduction, and I think before we even get into this, Art, we're just going to cover so much material over these next few hours. I'd just like to make a statement about context-the context within which all of these mysteries are unfolding in our lives and many of the programs of previous guests. Almost universally, ancient texts and traditions say that this is a very unique time in human as well as cosmic history.
+And I'm speaking to you from the mountains of northern New Mexico this evening, and you know I sense you might ask a question like that as I was listening to the introduction, and I think before we even get into this, Art, we're just going to cover so much material over these next few hours. I'd just like to make a statement about context, the context within which all of these mysteries are unfolding in our lives and many of the programs of previous guests. Almost universally, ancient texts and traditions say that this is a very unique time in human as well as cosmic history.
 
 [00:50:01] Art Bell:  
 Why? And why is it unique? It's 2001, and that's unique because it was made that way by a novel and a motion picture, and so I guess we all have great expectations.
 
 [00:50:12] Gregg Braden:  
-Well, we you know the texts and many ancient indigenous traditions, Mayan, Egyptian, certainly the ancient Essene traditions, the authors, the Dead Sea Scrolls, Native North and South American oral traditions, in their own ways, they all say that in at this time, at the close of the last millennium and the birth of this new century, that we could expect to see unusual phenomenon. Our own science now comes from the world of science, and what I'm finding is that our scientists are finding what they consider to be anomalous, discrete, unrelated phenomenon, unprecedented in our recorded history.
+Well, we you know the texts and many ancient indigenous traditions, Mayan, Egyptian, certainly the ancient Essene traditions, the authors of the Dead Sea Scrolls, Native North and South American oral traditions, in their own ways, they all say that at this time, at the close of the last millennium and the birth of this new century, that we could expect to see unusual phenomenon. Our own science now... I come from the world of science, and what I'm finding is that our scientists are finding what they consider to be anomalous, discrete, unrelated phenomenon, unprecedented in our recorded history.
 
 [00:50:52] Art Bell:  
 It is true.
@@ -995,7 +995,7 @@ We put some images up there earlier today that I'll reference.
 I know, but please don't reference them yet.
 
 [00:52:34] Gregg Braden:  
-Well, I couldn't see them. So so what I'd like to say about the crop circles, I've been deeply involved with many researchers from many walks of life. Crop circles, the Shroud of Turin, researchers, Dead Sea Scrolls, Egyptology, Genesis, and we're going to bring all that to bear on the mystery of tonight. Many people have asked me whether or not I believe this crop circle phenomenon is authentic or if it if it's a hoax. And what I can say is I was in the fields in 1993 and '94 studying the crop circles.
+Well, I couldn't see them. So so what I'd like to say about the crop circles, I've been deeply involved with many researchers from many walks of life. Crop circles, the Shroud of Turin, researchers, Dead Sea Scrolls, Egyptology, Genesis, and we're going to bring all that to bear on the mystery of tonight. Many people have asked me whether or not I believe this crop circle phenomenon is authentic or if it... if it's a hoax. And what I can say is I was in the fields in 1993 and '94 studying the crop circles.
 
 [00:53:08] Art Bell:  
 Yes,
