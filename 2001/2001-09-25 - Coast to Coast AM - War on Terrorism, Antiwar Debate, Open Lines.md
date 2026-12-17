@@ -1050,8 +1050,14 @@ Yes, Brian.
 [00:54:47] Caller 10 (Brian):  
 I've got to come out in favor of this action. I don't see where we have any choice. Like Ashley, I think we don't need to call it revenge, or I'm not really comfortable with the terms revenge or justice as applies to this. I think we just have to remove a bad apple, and we cannot look the other way. And if there's any lesson from history to be taken, I mean, Hitler has been the main bad guy we've encountered so far in the course of history. And what we let
 
-[00:55:16] Art Bell:  
-West of the Rockies call toll free 1-800-618-8255. Sorry about that. Yeah, I had to take that out.
+[00:55:16] Art Bell (recording):  
+West of the Rockies call toll free 1-800-618-8255.
+
+[00:55:22] Caller 10 (Brian):  
+Sorry about that.
+
+[00:55:23] Art Bell:  
+Yeah, I had to take that out.
 
 [00:55:25] Caller 10 (Brian):  
 Yeah.
