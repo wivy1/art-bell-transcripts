@@ -2117,12 +2117,15 @@ And here's another one of a similar note. Actually, it's good we've got this hal
 Really, all of reverse speech is amazing and dangerous, and all the things that we've talked about.
 
 [01:57:50] David John Oates:  
-All of the above. Absolutely. Here is me in session work with a client, and I've said several times on your program, you know, I use this in therapy quite a lot. We just get stunning success using this in therapy. It goes right to the root cause of someone's psychosis or problem, and normally just one half an hour tape recording. So, but this one is showing communication. Claire had come to me to give up cigarette smoking, and halfway through the interview, I'm trying to find out how long she's been smoking. Yeah, how long have you been smoking?
+All of the above. Absolutely. Here is me in session work with a client, and I've said several times on your program, you know, I use this in therapy quite a lot. We just get stunning success using this in therapy. It goes right to the root cause of someone's psychosis or problem, and normally just one half an hour tape recording. So, but this one is showing communication. Claire had come to me to give up cigarette smoking, and halfway through the interview, I'm trying to find out how long she's been smoking. Yeah.
+
+[01:58:22] David John Oates (recording):  
+How long have you been smoking?
 
 [01:58:25] Claire (recording):  
 Since I was 17.
 
-[01:58:28] David John Oates:  
+[01:58:28] David John Oates (recording):  
 And you're?
 
 [01:58:28] Claire (recording):  
