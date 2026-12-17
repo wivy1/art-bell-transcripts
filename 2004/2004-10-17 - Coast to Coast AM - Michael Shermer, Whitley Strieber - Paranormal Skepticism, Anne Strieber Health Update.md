@@ -38,7 +38,7 @@ Oh, this is Jerry, and I'm in Tempe, Arizona.
 All righty. What's up there?
 
 [00:17:01] Caller 1 (Jerry):  
-Several. I think it was several years ago. Mel was supposed to give a dime to Richard Holgland.
+Several. I think it was several years ago. Mel was supposed to give a dime to Richard Hoagland.
 
 [00:17:13] Art Bell:  
 Oh yeah, I remember. I never,
@@ -239,7 +239,7 @@ Art, how you doing tonight?
 Quite well, thank you.
 
 [00:26:46] Caller 5 (Bill):  
-This is Bill in Memphis. Spong, you should mention the broadband over power line.
+This is Bill in Memphis. It's funny you should mention the broadband over power line.
 
 [00:26:50] Art Bell:  
 Huh.
@@ -491,7 +491,7 @@ They are now.
 It's a little late. I'm telling you, the horse is out of the barn, sir. The horse
 
 [00:40:11] Caller 12:  
-Out of the barn, but the truckers control the barn door of this country. Everything you get comes by a truck. I know. And what's going to happen is these truckers. There's a.
+The horse is out of the barn, but the truckers control the barn door of this country. Everything you get comes by a truck. I know. And what's going to happen is these truckers. There's a.
 
 [00:40:22] Art Bell:  
 I think maybe there's going to be a convoy.
@@ -761,7 +761,7 @@ Well, it just seems to me though that the amount we don't understand about the q
 Concerned
 
 [00:59:06] Art Bell:  
-About well, from a skeptic's point of view, in other words, that well, you know, if this actually is really happening, it's so impossible, according to everything we understand with physics, right? It's just beyond our.
+Well, from a skeptic's point of view, in other words, that well, you know, if this actually is really happening, it's so impossible, according to everything we understand with physics, right? It's just beyond our.
 
 [00:59:21] Michael Shermer:  
 Here's the problem: is that you, is that we have this micro quantum level and this macro level of classical physics.
