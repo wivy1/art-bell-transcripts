@@ -1838,28 +1838,28 @@ Hi. I'm in Flint, Michigan.
 Yes, sir.
 
 [01:46:29] Caller 2:  
-I have a little bit of a problem with the thing where he was talking about that there has to be moisture for the on the moon print for a moon footprint yes footprint on the moon has he ever worked with cement
+I have a little bit of a problem with the thing where he was talking about that there has to be moisture for the on the moon print, for a moon footprint, yes, footprint on the moon. Has he ever worked with cement?
 
 [01:46:43] Wayne Green:  
-Yes and I don't think there's that much cement on the moon
+Yes, and I don't think there's that much cement on the moon.
 
 [01:46:46] Caller 2:  
-Well it has the same you know you don't have I
+Well, it has the same, you know, you don't have to.
 
 [01:46:50] Wayne Green:  
-Know there we can put things together to do that
+I know there, we can put things together to do that.
 
 [01:46:53] Caller 2:  
-Yes I mean the the bag of cement you can like put your fingerprint in it and there's no moisture in there
+Yes, I mean, the the bag of cement, you can, like, put your fingerprint in it, and there's no moisture in there.
 
 [01:46:58] Wayne Green:  
-Oh yes there is
+Oh, yes, there is.
 
 [01:46:59] Caller 2:  
-Well
+Well, very little.
 
 [01:47:00] Wayne Green:  
-Very little is how are you going to get something dry here it's not it's not easy it has to be out in the in the desert somewhere to be really dry
+There is. How are you going to get something dry here? It's not, it's not easy. It has to be out in the in the desert somewhere to be really dry.
 
 [01:47:09] Caller 2:  
 Or in an airless environment and you got a you know that does a lot for separating grains of sand, you know, there's a lot of air in there. You know what I mean,
