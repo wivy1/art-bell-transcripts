@@ -531,7 +531,7 @@ Doesn't want to know anything. So when I'm interviewing you, in a real remote vi
 Yes.
 
 [01:17:44] Russell Targ:  
-And you also have the powerful connection of your experience in a little while, because we know that you're able to describe objects that are not yet chosen, and you can see those just as well. If you have a precognitive dream, you have a dream tonight about an elephant walking across the path in front of your house. You say, "My God, I've never seen such a thing. I've never had such a dream. That's really amazing." And then the next afternoon, the circus comes to town. The elephant gets loose and walks across your path. We would say that Wednesday afternoon's elephant was the cause of your dream the previous night. Your experience of the elephant at a later time caused you to have the dream of the elephant on Tuesday night.
+And you also have the powerful connection of your experience in a little while, because we know that you're able to describe objects that are not yet chosen, and you can see those just as well. If you have a precognitive dream, if you have a dream tonight about an elephant walking across the path in front of your house. You say, "My God, I've never seen such a thing. I've never had such a dream. That's really amazing." And then the next afternoon, the circus comes to town. The elephant gets loose and walks across your path. We would say that Wednesday afternoon's elephant was the cause of your dream the previous night. Your experience of the elephant at a later time caused you to have the dream of the elephant on Tuesday night.
 
 [01:18:41] Art Bell:  
 At a later, but that's time travel.
@@ -920,7 +920,7 @@ All right, hold it.
 In order to have that experience, you must be quiet.
 
 [01:55:20] Art Bell:  
-Hold it right there, because I've got more I wish to ask you about Carl Sagan. Russell Targ is here, a physicist and a very prolific author. You can check them out on my website right now. I'm Art Bell. This is Coast to Coast AM.
+Hold it right there, because I've got more I wish to ask you about Carl Sagan. Russell Targ is here, a physicist and a very prolific author. You can check him out on my website right now. I'm Art Bell. This is Coast to Coast AM.
 
 [01:56:40] Ross Mitchell:  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -995,7 +995,7 @@ Sure.
 You say no, you can't do that. You've got to separate out your imagination. You've got to surrender your judgment analysis, because analysis is what makes us so capable as human beings. You have to quiet all of that chatter and begin to inflow the information. And when you have given up your capabilities, whether in alcohol or marijuana or anything else, once you've begun to dampen your acuity, then you no longer can control that chatter. So, although, I mean, the joke in parapsychology research is really what I said before: is that when people are smoking marijuana, they feel psychic, but the truth is that's not a way to develop psychic abilities.
 
 [02:04:13] Art Bell:  
-So, that's your answer with respect to psychic abilities. His statement was with regard to creativity, and I suppose they're very closely related, but they may not be the same thing. Is that true? You think?
+So, that's your answer with respect to psychic abilities. His statement was with regard to creativity, and I suppose they're very closely related, but they may not be the same thing. Is that true? Do you think?
 
 [02:04:31] Russell Targ:  
 Well, creativity usually comes when you start to surrender your judgment, when you take a step outside of your ordinary experiences.
@@ -1076,7 +1076,7 @@ I have known, but both the Russian and the Chinese do rather poor experiments in
 You told me that in the lab experiments with the cards, that the lab environment itself actually began to kill the ability of those doing the reading.
 
 [02:13:48] Russell Targ:  
-Well, there are two reasons. One is that guessing cards obviously a very boring task, and that's sort of the simple explanation.
+Well, there are two reasons. One is that guessing cards is obviously a very boring task, and that's sort of the simple explanation.
 
 [02:13:54] Art Bell:  
 It is boring.
@@ -1303,7 +1303,7 @@ And the fellow goes, well, just one moment. So then I'm thinking at that point, 
 True.
 
 [02:29:38] Caller 2 (Rick Maisel):  
-Then she came on and said, "Hey, this is Michelle. Remember me from the par-" And I said, "You remember me from the party last night? This is Rick," and she's like, "Yeah, hey, how's it going?" And actually, well, anyway, my mouth is really dry and-
+Then she came on and said, "Hey, this is Michelle. Remember me from the party?" And I said, "You remember me from the party last night? This is Rick," and she's like, "Yeah, hey, how's it going?" And actually, well, anyway, my mouth is really dry and-
 
 [02:29:50] Russell Targ:  
 It shows you can be psychic when the necessity level is high enough.
@@ -2092,7 +2092,7 @@ Oh yeah, Jim in Portland.
 Yes, Jim.
 
 [03:32:23] Caller 11 (Jim):  
-I guess my question was comparing to the what is it, the remote viewer receiver to like a radio receiver. And in radio, I guess there's an inherent energy in the wave, and they used to have these little crystal sets. Didn't run on any batteries or electrical power, and it could pick up the signal. And I remember I'm talking about Carl Sagan, not quiet enough, you know. And I'm thinking with high powered intellect, maybe if the simple crystal set works better than the high powered electronic radio set, you know. I'm groping for an analogy, but I was wondering if he thought that was onto something.
+I guess my question was comparing to the what is it, the remote viewer receiver to like a radio receiver. And in radio, I guess there's an inherent energy in the wave, and they used to have these little crystal sets. Didn't run on any batteries or electrical power, and it could pick up the signal. And I remember him talking about Carl Sagan, not quiet enough, you know. And I'm thinking with high powered intellect, maybe if the simple crystal set works better than the high powered electronic radio set, you know. I'm groping for an analogy, but I was wondering if you thought that was onto something.
 
 [03:33:05] Russell Targ:  
 Well, it depends what you're looking for. If Sagan is out there trying to understand the workings of the cosmos, his powerful intellect is just the right way to do it. If he's trying to experience something that's ephemeral, trying to become one with the universe or to fill his life with love, that does not require a lot of intellect. It requires some surrender of control in order to experience what's out there and what's available. Love is a place to reside, a way to fill your life rather than something to do. The mindset. That is the love that the mystics talk about, that that fills your life, that overwhelms your being, is not love of a boyfriend or girlfriend or love of an object. It's the experience of indwelling love that's available.
