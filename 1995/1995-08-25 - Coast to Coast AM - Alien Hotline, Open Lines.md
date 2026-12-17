@@ -784,7 +784,7 @@ You may be listening to my program too much.
 [00:50:10] Caller 10 (Tanya):  
 Well, this could be true, but I mean, I did this before Kobe and Northridge and local earthquakes here in Santa Rosa, and I'm not saying earthquake, but I'm really curious.
 
-[00:50:21] Unknown Speaker 2:  
+[00:50:21] Caller 10 (Tanya):  
 Something.
 
 [00:50:22] Caller 10 (Tanya):  
@@ -1544,7 +1544,7 @@ There's another good one too, though, like a freight train headed for
 [01:14:29] Art Bell:  
 Yeah.
 
-[01:14:30] Unknown Speaker 3:  
+[01:14:30] Unknown Speaker 2:  
 Yeah.
 
 [01:14:30] Caller 21 (Tim):  
@@ -1821,7 +1821,7 @@ The, the liberals.
 [01:31:17] Caller 24:  
 Yeah.
 
-[01:31:17] Unknown Speaker 4:  
+[01:31:17] Unknown Speaker 3:  
 Huh.
 
 [01:31:18] Caller 24:  
@@ -2720,7 +2720,7 @@ Yeah, kind of like where you live. But there's some big old lakes. We can go boa
 [02:02:18] Art Bell:  
 Mm-hmm.
 
-[02:02:19] Unknown Speaker 5:  
+[02:02:19] Unknown Speaker 4:  
 Yeah.
 
 [02:02:19] Caller 32:  
@@ -2738,7 +2738,7 @@ Oh, you sail then?
 [02:02:27] Caller 32:  
 Well, yeah, sail. We put a big old sock like up. Yeah.
 
-[02:02:31] Unknown Speaker 6:  
+[02:02:31] Unknown Speaker 5:  
 Mm-hmm.
 
 [02:02:32] Art Bell:  
@@ -3154,7 +3154,7 @@ All right, is is this a part of the nano?
 [02:20:29] Caller 39:  
 You couldn't have a seam because if you were to travel through time and space with a seam, it would cause an eruption. So it had to be a solid vessel.
 
-[02:20:36] Unknown Speaker 7:  
+[02:20:36] Unknown Speaker 6:  
 Okay.
 
 [02:20:37] Caller 38 (Karen):  
