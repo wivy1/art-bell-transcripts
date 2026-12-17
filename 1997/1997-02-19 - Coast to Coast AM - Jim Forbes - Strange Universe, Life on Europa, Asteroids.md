@@ -1828,13 +1828,13 @@ All right.
 If a '52 Chevy fell out of the sky and no one was around to hear it, would it really make a noise?
 
 [02:07:14] Art Bell:  
-Well, Yes.
+Well, yes.
 
 [02:07:17] Caller 19:  
 All right.
 
 [02:07:18] Art Bell:  
-Yes, it would, and and and if it fell in a city, people in apartment buildings would hear that noise, sir.
+Yes, it would, and if it fell in a city, people in apartment buildings would hear that noise, sir.
 
 [02:07:23] Caller 19:  
 And kids would run for ground zero.
@@ -1852,7 +1852,7 @@ Wasn't it? The first part of it was good, even though there would have been a lo
 Right.
 
 [02:07:39] Art Bell:  
-But they had focused on one woman, and it was all okay until the little kid started wandering away from his granddaddy and headed straight for Ground Zero, like the woman in the low cut blouse who always goes down to the basement for the ghost. I mean, come on, folks.
+But they had focused on one woman, and it was all okay until the little kid started wandering away from his granddaddy and headed straight for Ground Zero, like the woman in the low-cut blouse who always goes down to the basement for the ghost. I mean, come on, folks.
 
 [02:07:53] Caller 19:  
 That's exactly it.
@@ -1861,7 +1861,7 @@ That's exactly it.
 You know, I was so angry at the end. I was rooting for the kid to lose his grip and fall in.
 
 [02:08:00] Caller 19:  
-Well, how you just how far away were they from Ground Zero for him to walk there in what half an hour?
+Well, how you just how far away were they from Ground Zero for him to walk there in, what, half an hour?
 
 [02:08:06] Art Bell:  
 I know it.
@@ -1873,10 +1873,10 @@ I the I
 Uh huh uh huh.
 
 [02:08:11] Art Bell:  
-So I see you you share that.
+So I see you share that.
 
 [02:08:13] Caller 19:  
-Yes, but a caller earlier said that something about reminding him about the movie the the day after, and I I also had that impression when when that grandfather's house just blew up. That totally reminded me of the last or of the day after.
+Yes, but a caller earlier said that something about reminding him about the movie The Day After, and I also had that impression when that grandfather's house just blew up. That totally reminded me of the last or of The Day After.
 
 [02:08:30] Art Bell:  
 Well, some of the effects were pretty good.
@@ -1891,7 +1891,7 @@ Well, what bothered me a little bit was they allowed Kansas City to be struck wi
 Yeah,
 
 [02:08:53] Art Bell:  
-I mean that didn't occur to them until the the bigger one showed up. See that that part didn't make sense either.
+I mean that didn't occur to them until the bigger one showed up. See, that part didn't make sense either.
 
 [02:08:59] Caller 19:  
 The probability.
@@ -1900,7 +1900,7 @@ The probability.
 No, no matter how much you don't like Kansas City.
 
 [02:09:04] Caller 19:  
-Well, the probability of FEMA evacuating the entire metropolitan area in forty-eight hours is, to me, is unlikely.
+Well, the probability of FEMA evacuating the entire metropolitan area in 48 hours is, to me, is unlikely.
 
 [02:09:14] Art Bell:  
 Well, I don't know about that. I mean, if people would be definitely motivated to move.
@@ -1909,13 +1909,13 @@ Well, I don't know about that. I mean, if people would be definitely motivated t
 Yes, yes.
 
 [02:09:22] Art Bell:  
-If an asteroid was going to another thing that bothered me, our scientists have tried to predict. You know, when satellites come back and re-enter the atmosphere, they've tried to predict. They try to predict where they're going to fall. They usually miss it by about half a world. So how could they predict that an asteroid tumbling in would hit Kansas City? I don't. I was just in a rotten mood, so I picked it apart. You know, I got angry at it. Yeah. Apart.
+If an asteroid was going to- Another thing that bothered me, our scientists have tried to predict. You know, when satellites come back and re-enter the atmosphere, they've tried to predict. They try to predict where they're going to fall. They usually miss it by about half a world. So how could they predict that an asteroid tumbling in would hit Kansas City? I don't. I was just in a rotten mood, so I picked it apart. You know, I got angry at it. Yeah. Apart.
 
 [02:09:49] Caller 19:  
 Okay. Well, thanks for the time.
 
 [02:09:51] Art Bell:  
-Thanks for the call, sir. I, I really, I was angry with that show. Really angry. I just, you know, when you're in a bad mood, you pick things apart. But the special effects-they were pretty good, far as it went. But I sure would have done a more serious production. Plus, oh well, I, I better not get myself started. I was, I was just, I was in a foul mood. Really, really sick. Fevered even. West of the Rockies, you're on the air. Hi.
+Thanks for the call, sir. I really, I was angry with that show. Really angry. I just, you know, when you're in a bad mood, you pick things apart. But the special effects-they were pretty good, far as it went. But I sure would have done a more serious production. Plus, oh well, I better not get myself started. I was just, I was in a foul mood. Really, really sick. Fevered even. West of the Rockies, you're on the air. Hi.
 
 [02:10:20] Caller 20:  
 Hi, Art. I'm calling from Hanapepe, Hawaii.
@@ -1969,7 +1969,7 @@ Turn your radio off. Okay. Standard instruction one on one. When you get on the 
 I know. I was waiting. All right. Okay. I was calling because I had a couple of questions. I was wondering what you thought about crop circles.
 
 [02:12:19] Art Bell:  
-What do I think about crop circles? I think they are not. But for a few of them done by human beings.
+What do I think about crop circles? I think they are not, but for a few of them, done by human beings.
 
 [02:12:27] Caller 21 (Jennifer):  
 Do you?
@@ -1981,16 +1981,16 @@ That's right. Okay. A lot of people think that you know, couple of guys with a c
 Uh huh. Some of them are huge.
 
 [02:12:38] Art Bell:  
-Yeah, that's right. That's correct. Hundred ninety-one circles, that sort of thing. No way.
+Yeah, that's right. That's correct. 191 circles, that sort of thing. No way.
 
 [02:12:44] Caller 21 (Jennifer):  
 And then also, I heard I or I was watching something on TV just recently that a guy had videotaped during the day and like made an eclipse himself, and they could see like something flying right by the sun. They were thinking that they might be UFOs during the day, and they're not just here during the night.
 
 [02:13:09] Art Bell:  
-Oh no, UFO UFOs occur during the day as well, of course.
+Oh no, UFOs occur during the day as well, of course.
 
 [02:13:13] Caller 21 (Jennifer):  
-I I had no idea about that. I thought that was really interesting.
+I had no idea about that. I thought that was really interesting.
 
 [02:13:16] Art Bell:  
 You thought UFOs only came at night?
@@ -2011,7 +2011,7 @@ No.
 Art, did you hear the story about something in Scotland where they found porpoises right beaching themselves?
 
 [02:14:22] Art Bell:  
-Yeah, I I heard something about that.
+Yeah, I heard something about that.
 
 [02:14:24] Caller 22:  
 They were practically beaten to death. They didn't know what was causing it.
@@ -2041,7 +2041,7 @@ Well,
 The coast of Scotland.
 
 [02:14:59] Art Bell:  
-You know what I think is going to happen one day, sir.
+You know what I think is going to happen one day, sir?
 
 [02:15:01] Caller 22:  
 The quickening for animals.
@@ -2053,19 +2053,19 @@ Ah, animals are going to turn against the human race.
 Oh.
 
 [02:15:06] Art Bell:  
-Cats are going to be jumping on on human faces and attaching themselves to human faces. Dogs are going to attack. Every domestic animal is going to turn bizarre and weird and attack its owner.
+Cats are going to be jumping on human faces and attaching themselves to human faces. Dogs are going to attack. Every domestic animal is going to turn bizarre and weird and attack its owner.
 
 [02:15:19] Caller 22:  
 Well, it could be true. I could be true.
 
 [02:15:23] Art Bell:  
-For example, what what kind of pet do you have?
+For example, what kind of pet do you have?
 
 [02:15:25] Caller 22:  
 What kind of pet do I have?
 
 [02:15:27] Art Bell:  
-That's right. You have an iguana. Imagine that iguana affixed to your nose. Thank you for the call. In an unrelenting clinch, imagine that iguana just affixed, sir, to your nose. West of the Rockies, you're on the air,
+That's right. You have an iguana. Imagine that iguana affixed to your nose. Thank you for the call. In an unrelenting clinch, imagine that iguana just affixed, sir, to your nose. West of the Rockies, you're on the air.
 
 [02:15:49] Caller 23 (Mitch):  
 King Arthur.
@@ -2092,7 +2092,7 @@ Sorry to hear that. Well, I was. It was a good, good rerun show you had with Al 
 Yes, it was.
 
 [02:16:07] Caller 23 (Mitch):  
-I think that was before I started listening. So I've been listening to you for a little over two years, and.
+I think that was before I started listening. So I've been listening to you for a little over two years, and-
 
 [02:16:13] Art Bell:  
 Mitch, you need a new phone.
@@ -2110,7 +2110,7 @@ Huh. Well, try to work our way through it. One guy came right up to the precipic
 Yes.
 
 [02:16:33] Caller 23 (Mitch):  
-Of this generation, and but he didn't ask it. So I'm going to ask you if you if you've ever talked to people who who promote or believe in time travel, such as Al Bielek. If they have ever looked at Stephen Hawking's work, in which he postulates that theoretically it is possible to travel in time forward only. He says that that it's.
+Of this generation, and but he didn't ask it. So I'm going to ask you if you've ever talked to people who promote or believe in time travel, such as Al Bielek. If they have ever looked at Stephen Hawking's work, in which he postulates that theoretically it is possible to travel in time forward only. He says that it's-
 
 [02:16:58] Art Bell:  
 Yeah, I've heard that.
@@ -2131,7 +2131,7 @@ Hello.
 And I was just wondering, kind of a thought that I had a couple of days ago. You know, all the lights in the sky at night, like we're like you were just talking about. We have a lot of satellites and junk in space, and couldn't there be any possibility that not, you know, people who physically see an object come down or anything like that, or who claim to be abducted, that people who just see lights in the sky that, you know, go really fast or whatnot, you know, go from a point A to point B at the speed of light. Could that possibly be a reflection? You know, actually, like the sunlight bounced off a satellite into the Earth, and somehow it's reflected.
 
 [02:18:51] Art Bell:  
-I suppose such a thing is possible. satellites generally reflect light very evenly, though, hon. And when you watch them move across the sky, they move in a very plodding, even speed. Satellites are very easy to spot.
+I suppose such a thing is possible. Satellites generally reflect light very evenly, though, hon. And when you watch them move across the sky, they move in a very plodding, even speed. Satellites are very easy to spot.
 
 [02:19:08] Caller 24 (Kate):  
 Huh. Okay. Well, it was just a thought.
@@ -2146,7 +2146,7 @@ Oh, hello, Art. This is Phil from Medford.
 Hello, Phil. What's on your mind?
 
 [02:19:53] Caller 25 (Phil):  
-Oh, you know, I I viewed that movie, that asteroid, and I was very disappointed. But
+Oh, you know, I viewed that movie, that Asteroid, and I was very disappointed. But-
 
 [02:19:59] Art Bell:  
 Were you?
@@ -2161,7 +2161,7 @@ You wanted God included.
 Well, you know, they should have had like people, you know, praying or praying for to be saved or something. You know.
 
 [02:20:13] Art Bell:  
-Well, they they actually depicted people, Phil. I thought in a very realistic manner. They were doing what people usually do under those circumstances. I saw pictures of them carrying out television sets, and stereos, and whatever else they could glom their hands onto. Didn't you see that? They were looting. They were doing what people do under circumstances like that, Phil. They looted. Did they get down on their hands and knees and pray to God? Well, they didn't show any of that. They did show the looting, though. You can imagine that would certainly go on. Listen, everybody, don't forget we're going to Alaska. If you want to go with us, you've got to act quickly. You cannot wait. There are two numbers. East of the Rockies, call in the morning, 800-633-2732. West of the Rockies, 1-800-848-7120. This is CBC.
+Well, they actually depicted people, Phil. I thought in a very realistic manner. They were doing what people usually do under those circumstances. I saw pictures of them carrying out television sets, and stereos, and whatever else they could glom their hands onto. Didn't you see that? They were looting. They were doing what people do under circumstances like that, Phil. They looted. Did they get down on their hands and knees and pray to God? Well, they didn't show any of that. They did show the looting, though. You can imagine that would certainly go on. Listen, everybody, don't forget we're going to Alaska. If you want to go with us, you've got to act quickly. You cannot wait. There are two numbers. East of the Rockies, call in the morning, 800-633-2732. West of the Rockies, 1-800-848-7120. This is CBC.
 
 [02:22:00] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -2188,10 +2188,10 @@ Well, how about Monday night? Was it a rerun? Was of Dreamland?
 No, Dreamland. What I had done live Sunday.
 
 [02:24:30] Caller 26:  
-Well, I I was listening to it, and I fell asleep almost at the end of where they cut off at five o'clock.
+Well, I was listening to it, and I fell asleep almost at the end of where they cut off at five o'clock.
 
 [02:24:36] Art Bell:  
-Right
+Right.
 
 [02:24:37] Caller 26:  
 At KCMO, Kansas City.
@@ -2200,13 +2200,13 @@ At KCMO, Kansas City.
 Right.
 
 [02:24:39] Caller 26:  
-I I heard clear as a bell. Art Bell is dead.
+I heard clear as a bell, "Art Bell is dead."
 
 [02:24:44] Art Bell:  
 Did you?
 
 [02:24:45] Caller 26:  
-Well, and I, I waited for the next hour to hear again for them to say it at the at the news thing, you know.
+Well, and I waited for the next hour to hear again for them to say it at the news thing, you know.
 
 [02:24:51] Art Bell:  
 Yeah.
@@ -2239,7 +2239,7 @@ Because it was so out of control. People thought I was dead.
 Yeah. Yeah.
 
 [02:25:16] Art Bell:  
-Really bad. Did you see asteroid?
+Really bad. Did you see Asteroid?
 
 [02:25:19] Caller 26:  
 No, I did not. I was not able to.
@@ -2278,7 +2278,7 @@ The salads.
 Oh.
 
 [02:25:57] Art Bell:  
-Eat salads, and there's you know there's moisture on the on the salad.
+Eat salads, and there's you know there's moisture on the salad.
 
 [02:26:01] Caller 26:  
 Yeah.
@@ -2290,7 +2290,7 @@ Yeah. And so they get you that way, or when you brush your teeth or something.
 I see. I. Well, I get better, please.
 
 [02:26:09] Art Bell:  
-I'm working on it. Thank you. Or Maybe this is an alternative reality, and maybe I did die. And maybe you're all figments of my dead imagination. I mean, it's pretty weird to have to explain to people that you're not dead. I was only gone two days. I mean, I did Dreamland Sunday. I was off what Monday night, Tuesday morning, Tuesday night, Wednesday morning, and people are already thinking I'm dead. That's pretty fast. East of the Rockies, you're on the air. Hello.
+I'm working on it. Thank you. Or maybe this is an alternative reality, and maybe I did die. And maybe you're all figments of my dead imagination. I mean, it's pretty weird to have to explain to people that you're not dead. I was only gone two days. I mean, I did Dreamland Sunday. I was off what Monday night, Tuesday morning, Tuesday night, Wednesday morning, and people are already thinking I'm dead. That's pretty fast. East of the Rockies, you're on the air. Hello.
 
 [02:26:47] Caller 27:  
 Good morning, Art.
@@ -2302,7 +2302,7 @@ Good morning to you.
 Reports of your demise are greatly exaggerated.
 
 [02:26:53] Art Bell:  
-Well, that's what I'm here to try to prove. I mean, it's somewhat subjective. I feel almost dead, but the reality is, I think I'm here,
+Well, that's what I'm here to try to prove. I mean, it's somewhat subjective. I feel almost dead, but the reality is, I think I'm here.
 
 [02:27:02] Caller 27:  
 And that lady got some Legionnaires' disease.
@@ -2344,7 +2344,7 @@ Yeah, I think I would.
 And it's a crying shame. I was just sitting around tonight, got home from work late, and thinking I'd wonder if Art would agree with that because Carter was a wimp.
 
 [02:27:42] Art Bell:  
-Yeah, Carter was. Carter's a good ex
+Yeah, Carter was. Carter's a good ex-
 
 [02:27:45] Caller 27:  
 Clinton's average.
@@ -2356,10 +2356,10 @@ Carter's actually the best ex-president we've had.
 I think he's the worst foreign policy president.
 
 [02:27:52] Art Bell:  
-Oh, he was as a president. He was terrible. Carter micromanaged everything, and that's not the job. the The job of a president is to use a bully pulpit. The job of a president is to motivate people and to lead and to delegate. And Carter didn't do any of that. He had to do every little job.
+Oh, he was as a president. He was terrible. Carter micromanaged everything, and that's not the job. The job of a president is to use a bully pulpit. The job of a president is to motivate people and to lead and to delegate. And Carter didn't do any of that. He had to do every little job.
 
 [02:28:11] Caller 27:  
-Well, Democrats never seem to have any control over foreign policy when they're in the executive branch. It seems Clinton's got Chinese spies got free reign in the White House. I mean, the greatest foreign policy president we ever had was Richard Milhous Nixon.
+Well, Democrats never seem to have any control over foreign policy when they're in the executive branch. It seems Clinton's got Chinese spies got free rein in the White House. I mean, the greatest foreign policy president we ever had was Richard Milhous Nixon.
 
 [02:28:36] Art Bell:  
 I think that's probably a true statement. Thank you. Deng Xiaoping is dead. I thought it would affect the stock market mightily. It did not. I'm going to have a guest on. I think from Hong Kong in the next few days. She is a legislator, one of the few elected legislators in Hong Kong, and I think she's liable to get herself killed. So I've debated mightily about whether to put her on or not. The Chinese are taking over Hong Kong, you know. Deng said that he wanted to live until he could see Hong Kong come back to China. China agreed to continue the freedoms and human rights, and they agreed when Britain made the pact with them to give Hong Kong back. The communist Chinese have already gone back on that, as a joke. And the elected legislators in Hong Kong, I believe, are probably going to be thrown in jail or worse. but I've got one of them who wants to come on the air, all the way from Hong Kong, and I'll call Hong Kong. I don't care. My network might, but I don't. I'm going to interview her from Hong Kong, and I think she's asking for it. But she's very brave, and I'm so sorry. What's you know what's about to occur to Hong Kong, is criminal. It is the most vibrant, capitalist, happy place, and it's about to undergo a radical, horrible transformation. And I'm very concerned about what's going on in Hong Kong. I don't know how many of you have ever had the pleasure of being there, but it's a wonderful city. The Chinese are about to screw that all up. So I'm going to have a guest that relates to this topic. I imagine the people over there right now are about half scared to death, and I certainly don't blame them. West of the Rockies, you're on the air. Hello.
@@ -2425,13 +2425,13 @@ Listen, have you heard anything about the white helicopters and the UN equipment
 Well, yes, I've heard something about that.
 
 [02:33:30] Caller 29 (John):  
-Well, there were some people talking on some radio stations earlier on shortwave saying they had films of actually tanks and stuff roaming through the areas and stuff, and it's kind of a curious deal there. I was wondering, wondering if you'd heard from any of your your sources about any of that sort of thing going on, you know.
+Well, there were some people talking on some radio stations earlier on shortwave saying they had films of actually tanks and stuff roaming through the areas and stuff, and it's kind of a curious deal there. I was wondering if you'd heard from any of your sources about any of that sort of thing going on, you know.
 
 [02:33:49] Art Bell:  
 No, not of tanks. No.
 
 [02:33:53] Caller 29 (John):  
-Okay, and I enjoyed your your two shows while you while you were off there. But I'm glad you're back, and it's a pleasure to hear you. You're just about through with your show this evening, too.
+Okay, and I enjoyed your two shows while you were off there. But I'm glad you're back, and it's a pleasure to hear you. You're just about through with your show this evening, too.
 
 [02:34:05] Art Bell:  
 Well, I've got actually another hour and ten minutes to go.
@@ -2458,7 +2458,7 @@ Well,
 That's the answer. Everybody's going to ask me this morning, "How am I doing?" That's the answer they're going to get. I'm sick.
 
 [02:34:56] Caller 30:  
-Well, look at look at this, Art. There's one good thing about it.
+Well, look at this, Art. There's one good thing about it.
 
 [02:34:58] Art Bell:  
 Watch.
@@ -2476,7 +2476,7 @@ Well, anyway, I have to agree with you about the asteroid. I didn't see it. Howe
 Yeah, it too deteriorated into a soap opera in the middle of it.
 
 [02:35:39] Caller 30:  
-It was terrible. Yeah, I mean, and I, I was I was waiting for for.
+It was terrible. Yeah, I mean, and I was waiting for-
 
 [02:35:44] Art Bell:  
 I thought the first hour of The Stand was the best hour of television I'd seen a long time. That was great. Then it went to hell.
@@ -2548,16 +2548,16 @@ I was looking at a scenario. Maybe they threatened the United States with some b
 There are no coincidences, George. No coincidences. Check this out. Remember this, anybody? Listen to the words here, real quick.
 
 [02:40:42] Art Bell:  
-This is a special little version I made up for you. Heard that the other day, and I said I'm just gonna use that as bumper music somehow or another. That's it.
+This is a special little version I made up for you. Heard that the other day, and I said, "I'm just gonna use that as bumper music somehow or another." That's it.
 
 [02:41:05] Art Bell:  
-Anyway, we're gonna break here at the top of the hour, and I've got all kinds of quickening related items, things that I've been collecting during the last few days while I've been under the weather, people have been sending me those, so we'll try and get those on the air. We're going to remain with open lines the remainder of this evening. Don't forget Friday night, Saturday morning, right here. Dr. Steven Greer of CSETI is going to be my guest, and that's one you're not going to want to miss from the High Desert. This is the American CBC Radio Network. Don't touch that dial.
+Anyway, we're gonna break here at the top of the hour, and I've got all kinds of Quickening-related items, things that I've been collecting during the last few days while I've been under the weather, people have been sending me those, so we'll try and get those on the air. We're going to remain with open lines the remainder of this evening. Don't forget Friday night, Saturday morning, right here. Dr. Steven Greer of CSETI is going to be my guest, and that's one you're not going to want to miss from the High Desert. This is the American CBC Radio Network. Don't touch that dial.
 
 [02:42:23] Ross Mitchell:  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:42:45] Art Bell:  
-Well, here's a nice fax, Art. When you do die, would you please put it on your web page so we can know? Also, understand it is not difficult to tell when you've died. Your telephone calls will taper off sharply. Dan in Nashville. Thanks for that, Dan. So if all of a sudden the phones aren't lighting up as they should, Dan, sounds like something out of the Twilight Zone, doesn't it? Talk show host dies on air, doesn't know it. Phones stop ringing. Boom! Terrible. Back to the lines east of the Rockies. You're on the air. Good morning.
+Well, here's a nice fax. "Art, when you do die, would you please put it on your web page so we can know? Also, understand it is not difficult to tell when you've died. Your telephone calls will taper off sharply." Dan in Nashville. Thanks for that, Dan. So if all of a sudden the phones aren't lighting up as they should, Dan, sounds like something out of the Twilight Zone, doesn't it? Talk show host dies on air, doesn't know it. Phones stop ringing. Boom! Terrible. Back to the lines east of the Rockies. You're on the air. Good morning.
 
 [02:43:24] Caller 33 (Don):  
 Good morning, Art Bell. Welcome back. This is Don in Birmingham.
@@ -2569,7 +2569,7 @@ Hi, Don.
 Hey, the name of that closeout on the Cusco's for your program is called the Inca Dance. Just interesting.
 
 [02:43:40] Art Bell:  
-Oh, the Inca Dance, the the final closeout song I use. Thank you. That'll help a lot of people.
+Oh, the Inca Dance, the final closeout song I use. Thank you. That'll help a lot of people.
 
 [02:43:46] Caller 33 (Don):  
 Well, I'm sure it will. But it's just interesting the choice of music that you have, mostly Peruvian. You know, out of the Cusco's line, isn't it?
@@ -2578,13 +2578,13 @@ Well, I'm sure it will. But it's just interesting the choice of music that you h
 Ah, Cusco, yeah.
 
 [02:43:58] Caller 33 (Don):  
-Yeah,
+Yeah.
 
 [02:43:59] Art Bell:  
 That's right. It's real good stuff.
 
 [02:44:01] Caller 33 (Don):  
-It is. And good morning to you. And drink 0.55 ounces per pounds every day of water, and you shall flush your system out rapidly.
+It is. And good morning to you. And drink 0.55 ounces per pound every day of water, and you shall flush your system out rapidly.
 
 [02:44:18] Art Bell:  
 I'll drown. I appreciate that. Thank you. Yeah, I know. Lots of liquids. Lots of liquids. You know why can't we do something about the cold and the flu? Huh? What's the matter with us? We've literally cured polio. We've conquered so many diseases. But we can't even take care of what we catch on an airplane. Pathetic. Absolutely pathetic. I'm so angry at the airlines. I feel like naming the airline that gave me this disease. I ought to. Serve them right. Trouble is, I can't prove it, so I'd get in trouble. But I know damn well where I caught it. I know exactly where I caught it, and I even remember the person hacking and coughing and sneezing. I remember, and I remember thinking at the time that crap is washing right over me. And it was. East of the Rockies, you're on the air. Hello.
@@ -2596,7 +2596,7 @@ Hello. This is Rick in Austin.
 Hi, Rick.
 
 [02:45:25] Caller 34 (Rick):  
-I was. I saw that asteroid, and I was not impressed with the movie at all. It just didn't didn't cut any ice with me at all.
+I was. I saw that Asteroid, and I was not impressed with the movie at all. It just didn't cut any ice with me at all.
 
 [02:45:33] Art Bell:  
 Well, that's probably because it destroyed a Texas city. You people all hang together. I know how that is.
@@ -2605,10 +2605,10 @@ Well, that's probably because it destroyed a Texas city. You people all hang tog
 You know, Dallas is just south of the Red River, so it really doesn't. We don't consider it part of Texas anymore.
 
 [02:45:46] Art Bell:  
-You mean you wouldn't even actually mind seeing Dallas destroyed? That's Charlie.
+You mean you wouldn't even actually mind seeing Dallas destroyed?
 
 [02:45:50] Caller 34 (Rick):  
-No.
+Not really, no.
 
 [02:45:51] Art Bell:  
 Okay.
@@ -2626,7 +2626,7 @@ Yeah, Volcano, the greatest something or other. But anyway, I'm glad to hear you
 Well, I'm not well now.
 
 [02:46:11] Caller 34 (Rick):  
-Well, I hope you.
+Well, I hope you-
 
 [02:46:12] Art Bell:  
 I'm not at all well. In fact, I'm right on the very edge of just keeling right over. No. Don't laugh.
@@ -2638,16 +2638,16 @@ Well, yeah, well, you will get better.
 I mean, did you hear Jim Forbes?
 
 [02:46:23] Caller 34 (Rick):  
-Yeah,
+Yeah.
 
 [02:46:24] Art Bell:  
-He said he said I would like to have an exclusive. It's a cold business, Art.
+He said, "I would like to have an exclusive. It's a cold business, Art."
 
 [02:46:28] Caller 34 (Rick):  
 Yeah, cold. That was cold.
 
 [02:46:30] Art Bell:  
-That was cold. Yeah, very cold. Thank you for the call. It was cute actually, but he's serious, you know. If I died, they'd drag out their stock footage of me. You know they would. It is a cold business, media. They really thought I died. Media yesterday thought I died. It was very upsetting. It's like I didn't have a media access to the air. I couldn't tell anybody, and had I been gone tonight, the network was going to make it worse. They were they were going to run this bumper. I wish. I I wonder if they found it up there. They found it up there. I'd have them run it for you. Had had to do with R.I.P. Something about me in the desert, funnier than hell. They played it for me on the phone, and I thought, well, you know, with all the rumors going on out there right now, anyway, to the point my affiliates are calling my house to find out if I'm dead. That one more night and a few hints from the network, and it would have been utterly out of control. Welcome to the Rockies. You're on the air. Hello.
+That was cold. Yeah, very cold. Thank you for the call. It was cute actually, but he's serious, you know. If I died, they'd drag out their stock footage of me. You know they would. It is a cold business, media. They really thought I died. Media yesterday thought I died. It was very upsetting. It's like I didn't have a media access to the air. I couldn't tell anybody, and had I been gone tonight, the network was going to make it worse. They were going to run this bumper. I wish. I wonder if they found it up there. They found it up there. I'd have them run it for you. Had to do with R.I.P. Something about me in the desert, funnier than hell. They played it for me on the phone, and I thought, well, you know, with all the rumors going on out there right now, anyway, to the point my affiliates are calling my house to find out if I'm dead. Then one more night and a few hints from the network, and it would have been utterly out of control. West of the Rockies, you're on the air. Hello.
 
 [02:47:43] Caller 35:  
 Good morning, Art.
@@ -2704,10 +2704,10 @@ Uh huh. Did you see on Discovery Channel where they were taken and laced in part
 No. But it certainly doesn't surprise me.
 
 [02:48:57] Caller 35:  
-Go back about three and a half, four years ago. I called you and told you that that Boeing was building an experimental aircraft to take off conventionally from an airport and then go into outer space. It refuel in in the atmosphere and then go into outer space. They showed it on Discovery. It is a it is a working model now.
+Go back about three and a half, four years ago. I called you and told you that Boeing was building an experimental aircraft to take off conventionally from an airport and then go into outer space. It refuel in the atmosphere and then go into outer space. They showed it on Discovery. It is a working model now.
 
 [02:49:25] Art Bell:  
-Well, I know that there. Thank you. There was a a craft That would go suborbital. A passenger aircraft. They had planned that was going to be suborbital, and it would, you know, like get you to Japan in an hour or something. Really incredible. But they gave up plans for that. Sadly. First-time caller line. You're on the air. Hi.
+Well, I know that there. Thank you. There was a craft that would go suborbital. A passenger aircraft. They had planned that was going to be suborbital, and it would, you know, like get you to Japan in an hour or something. Really incredible. But they gave up plans for that. Sadly. First-time caller line. You're on the air. Hi.
 
 [02:49:51] Caller 36 (Linda):  
 Good morning, Art. Sorry, you're feeling so poorly. This is Linda in Quincy, California.
@@ -2722,7 +2722,7 @@ Do you remember Adelle Davis and all her health books? Remember to hear about he
 No.
 
 [02:50:03] Caller 36 (Linda):  
-She she recommended something I found real helpful. If you're interested.
+She recommended something I found real helpful. If you're interested.
 
 [02:50:06] Art Bell:  
 I remember a guy who preached about nuts and eating natural stuff, and he died.
@@ -2740,13 +2740,13 @@ Good point. Okay, well, never mind then. Can I talk about Ed Dames?
 Sure.
 
 [02:50:33] Caller 36 (Linda):  
-It seems to me that he has made a very grim prediction, but we don't have much of a track record on his crystal ball. And I wonder, especially with your earthquake central website and everything, it seems like it would be worthwhile to pin him down on his ability to accurately and specifically, with hundred percent accuracy, predict geophysical events, especially earthquakes and stuff.
+It seems to me that he has made a very grim prediction, but we don't have much of a track record on his crystal ball. And I wonder, especially with your earthquake central website and everything, it seems like it would be worthwhile to pin him down on his ability to accurately and specifically, with 100% accuracy, predict geophysical events, especially earthquakes and stuff.
 
 [02:51:02] Art Bell:  
 How do you do that?
 
 [02:51:03] Caller 36 (Linda):  
-What I would suggest, since he has claimed over and over that he could do it, and that even new remote viewers could easily predict earthquakes, I would suggest that he post to your site or elsewhere some near-term earthquake predictions, no less than three days in advance, so there's not, so the panic is not worse. You know, I mean, if I told you that there's going to be the big one in San Francisco in two hours, that probably would cause worse disaster than the earthquake. So, not less than three days in advance, give people some warning, and then see how his track record is. What do we know about his ability to predict geophysical
+What I would suggest, since he has claimed over and over that he could do it, and that even new remote viewers could easily predict earthquakes, I would suggest that he post to your site or elsewhere some near-term earthquake predictions, no less than three days in advance, so there's not, so the panic is not worse. You know, I mean, if I told you that there's going to be the big one in San Francisco in two hours, that probably would cause worse disaster than the earthquake. So, not less than three days in advance, give people some warning, and then see how his track record is. What do we know about his ability to predict geophysical events?
 
 [02:51:45] Art Bell:  
 Well, it's a good point. I mean, if he wants to do that, I'm certainly willing to do it. You know me.
@@ -2755,19 +2755,19 @@ Well, it's a good point. I mean, if he wants to do that, I'm certainly willing t
 Because otherwise, it seems like it's very similar to the Courtney Brown situation, where you were promised evidence.
 
 [02:51:58] Art Bell:  
-No, it's not similar at all. In the in the Courtney Brown situation, dear, we were given physical evidence that turned out later to be it. That turned out to be a hoax. It's not similar at all.
+No, it's not similar at all. In the Courtney Brown situation, dear, we were given physical evidence that turned out later to be it. That turned out to be a hoax. It's not similar at all.
 
 [02:52:09] Caller 36 (Linda):  
-Well, it may be the evidence that Major Dames has presented so far. In looking at it real carefully, I don't believe is is evidence. The stories that he's given you about the jet stream and the deformed frogs were already out there. So at the best, he's made projections.
+Well, it may be. The evidence that Major Dames has presented so far, in looking at it real carefully, I don't believe it's evidence. The stories that he's given you about the jet stream and the deformed frogs were already out there. So at the best, he's made projections.
 
 [02:52:28] Art Bell:  
-Well, that's that's really not true. When he talked about the jet stream, for example, I had never ever heard a weatherman say the jet stream is actually down on deck. It was months afterwards, months afterward that I I began to hear that.
+Well, that's really not true. When he talked about the jet stream, for example, I had never ever heard a weatherman say the jet stream is actually down on deck. It was months afterwards, months afterward that I began to hear that.
 
 [02:52:43] Caller 36 (Linda):  
 Well, I can point you to sites that talk about it. NOAA sites that talk about strange things going on with the jet stream back in '95.
 
 [02:52:54] Art Bell:  
-Well, that that may be, but in terms of weather people talking about the jet stream actually coming down to the deck, as Ed Dames put it, I never heard that prior to his saying it. Never, never, never. Now the jet stream does some pretty weird writhing and moving about, but I don't recall it ever coming down on deck, and I don't recall the kind of wind speeds that we've had this winter, unusually and frequently. This winter, particularly in the northwest, some of the coastal areas have had wind speeds that are just unbelievable. West of the Rockies, you're on the air. Hi.
+Well, that may be, but in terms of weather people talking about the jet stream actually coming down to the deck, as Ed Dames put it, I never heard that prior to his saying it. Never, never, never. Now the jet stream does some pretty weird writhing and moving about, but I don't recall it ever coming down on deck, and I don't recall the kind of wind speeds that we've had this winter, unusually and frequently. This winter, particularly in the northwest, some of the coastal areas have had wind speeds that are just unbelievable. West of the Rockies, you're on the air. Hi.
 
 [02:53:35] Caller 37:  
 Hey, Art.
