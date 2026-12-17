@@ -1565,7 +1565,7 @@ Now, one thing that he has not done, though, and I've never again heard anyone d
 It's a good point.
 
 [02:35:07] Caller 12:  
-And it goes back to where he said, you know, the watcher had, you know, was fearsome like a serpent. That doesn't necessarily mean he looks like he's a six foot tall walking snake, but maybe he just has those serpentine, pointy beak face. You know.
+And it goes back to where he said, you know, the watcher had, you know, was fearsome like a serpent. That doesn't necessarily mean he looks like he's a six-foot-tall walking snake, but maybe he just has a serpentine, pointy beak face. You know?
 
 [02:35:21] Art Bell:  
 All right. Yes. A very good point, actually.
@@ -1577,7 +1577,7 @@ But the text there in 4Q Amram actually says his appearance, you know, was like 
 Suggests suggests.
 
 [02:35:38] Michael Heiser:  
-You know, Art, I'm very curious where you would disagree with me on The Facade. I think you do as you do favor the interdimensional view. I think
+You know, Art, I'm very curious where you would disagree with me on The Facade. I think you do... as you do favor the interdimensional view, I think.
 
 [02:35:50] Art Bell:  
 I share its possibility with you. I don't favor it over.
@@ -1589,7 +1589,7 @@ Truly interplanetary.
 That's right, and nor do I favor one over the other. I think both equally possible. In fact, they may both be occurring simultaneously. That's what I think. Well, the only problem I have is I think you've done a wonderful job on The Bible Code Myth, and that is only said because obviously I agree with you. I just think that all the points that you make there reflect back, or should reflect back, and get somebody thinking a little bit about The Facade, since we're dealing with such small changes blowing the whole thing up.
 
 [02:36:43] Michael Heiser:  
-Well, again, there's nothing to hide in the text that I use in The Facade because sometimes the Hebrew Bible is Elohim plural and most times it's not. Some sometimes it is, and what I'm saying is you take all of them, put them together, and you know ask yourself what is the picture that emerges. Okay, so I'm not you know it wouldn't matter to me one bit whether one verse oh I thought that was a singular and sure enough there here's an here's a manuscript problem and it's a plural. So what I'm acknowledging fully that there are singulars and plurals, and the texts are pretty clear. Now I haven't you know come across any textual problems except for the one in Ezekiel 28, and that really is a passage that deals with a Satan figure. I guess I can leave it at that. And so that doesn't really deal with the divine council. It deals with a certain member of it. But other than that, there really are no textual issues in something like Psalm, you know, 82:1 that would dictate it one way or the other. It's not like every verse has these horrendous textual problems.
+Well, again, there's nothing to hide in the text that I use in The Facade because sometimes the Hebrew Bible is Elohim plural and most times it's not. Some sometimes it is, and what I'm saying is you take all of them, put them together, and, you know, ask yourself, what is the picture that emerges? Okay, so I'm not... you know, it wouldn't matter to me one bit whether one verse... "Oh, I thought that was a singular," and sure enough, there... here's an... here's a manuscript problem, and it's a plural. So what? I'm acknowledging fully that there are singulars and plurals, and the texts are pretty clear. Now I haven't you know come across any textual problems except for the one in Ezekiel 28, and that really is a passage that deals with a Satan figure. I guess I can leave it at that. And so that doesn't really deal with the divine council. It deals with a certain member of it. But other than that, there really are no textual issues in something like Psalm, you know, 82:1 that would dictate it one way or the other. It's not like every verse has these horrendous textual problems.
 
 [02:37:50] Art Bell:  
 I understand. But as you point out in The Bible Code Myth, it only takes one.
