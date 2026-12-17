@@ -4,9 +4,10 @@
 **Guests:** Robert Monroe, F. Holmes Atwater, Dave Mulvey  
 **Topics:** Out-of-Body Experiences, Hemi-Sync
 
-[00:00:18] Art Bell:  
+[00:00:18] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:45] Art Bell:  
 Good evening, everybody. This should be quite the program. As promised, we will have Robert Monroe of the Monroe Institute here. What an honor that is, Mr. Monroe. Actually, Robert Monroe, just Robert Monroe, coming up next. He'll tell us about the Monroe Institute. Have you ever wondered about travel? Not the type you take on a domestic airline, but the type you might take from your own body. Robert Monroe did. He'll tell you about it coming up. You're listening to Dreamland on the CBC Radio Network. I'm Art Bell.
 
 The Monroe Institute travels from the body. The Monroe Institute was founded by Robert Monroe, a former broadcasting executive who began to undergo spontaneous experiences in 1958 that drastically altered his life. Unpredictably and without willing it, Mr. Monroe found himself leaving his physical body via a second body to explore locales unbounded by conventional concepts of time and space. He has documented these experiences in Journeys Out of the Body, a Doubleday book in 1971, published in eight languages worldwide, and in Far Journeys, Doubleday 1985.
