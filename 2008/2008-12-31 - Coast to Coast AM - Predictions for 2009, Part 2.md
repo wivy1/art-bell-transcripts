@@ -84,8 +84,8 @@ Yeah, my prediction is that I think next year we're going to see changes in the 
 [00:09:16] Art Bell:  
 So you think the new president Obama will what come in and
 
-[00:09:21] Caller 2 (Richard):  
-Level the playing field?
+[00:09:21] Art Bell:  
+level the playing field?
 
 [00:09:24] Art Bell:  
 Yeah, but you know that's what brought on the Great Depression. Was you know isolationism.
