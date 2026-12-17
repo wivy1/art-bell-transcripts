@@ -20,7 +20,7 @@ Well, it looks to me in some quarters as if it's damage control. The thing every
 Right.
 
 [00:05:46] Richard C. Hoagland:  
-First one was Gordon Cooper. On your show.
+The first one was Gordon Cooper on your show.
 
 [00:05:51] Art Bell:  
 Gordon has oh yes, on my show indeed. That's right. I mean, he just flat out said it. That's right.
@@ -32,7 +32,7 @@ And then a week ago, plus a few days and hours, you know, we have Arthur Clarke 
 I said it a million times, but those other programs now that have followed mine, Richard, are coming on there. What's the big deal? My God, it was just comedy. Well, that's what I said in the first place. But it apparently is a big deal to bring out people ripping at me for even bringing it up.
 
 [00:06:39] Richard C. Hoagland:  
-Well, if you're going to make that claim, as Oberg is claiming, that it's quote just comedy, you have to look at the entire context of the half hour, and what is so peculiar is that John's soliloquy is done in total isolation. There's no interaction with any other character. The other characters don't even know he's doing it. And then at the end of the bit, he comes into the control room and says, "When he finds there's a tape, I got to have that tape." Yeah. And then NBC puts a partial recording of this. They didn't use the whole thing. They only used part of it, and they used part of it which would lend credence to the oh, it's just comedy. But the part they put has no relevance to the soliloquy that Glenn actually utters.
+Well, if you're going to make that claim, as Oberg is claiming, that it's quote just comedy, you have to look at the entire context of the half hour, and what is so peculiar is that John's soliloquy is done in total isolation. There's no interaction with any other character. The other characters don't even know he's doing it. And then at the end of the bit, he comes into the control room and says, when he finds there's a tape, "I got to have that tape." Yeah. And then NBC puts a partial recording of this. They didn't use the whole thing. They only used part of it, and they used part of it which would lend credence to the oh, it's just comedy. But the part they put has no relevance to the soliloquy that Glenn actually utters.
 
 [00:07:29] Art Bell:  
 Well, quite true. They put this much in. This is what you'll see on a video clip if you go to my website and click on the link. Back in the glory days, I was very uncomfortable when they asked us to say things that I didn't want to say and deny other things. Some people asked, you know, were you alone out there? We never gave the real answer. Yet we've seen things out there, strange things, and that's where the video clip ends. They don't do the second oh two thirds of the thing.
@@ -101,10 +101,10 @@ He. That's from his mouth.
 From his mouth, sitting on the set with a PR camera running, but you can tell that that clip was shot weeks ago. Whenever this show was actually produced, I'm sure the lead time.
 
 [00:10:21] Art Bell:  
-I'm sure they do all the little promo things while you're sitting there. Sure.
+I'm sure. They do all the little promo things while you're sitting there.
 
 [00:10:24] Richard C. Hoagland:  
-The comment today was made in real time after this whole thing had erupted, and the production company is saying officially John Glenn approached us. Now, if you understand Hollywood, and you of course do, Art, you understand that the only thing that makes any sense in Hollywood is ego and money, and they both go hand in hand. So if the production company had gone out to get John Glenn, they would brag to the rooftops that they had managed to snag this genuine American hero, U.S. Senator, Senior, etc., etc., to come on and do a show. They would not be giving away the ego part by claiming that it was Glenn's idea to come to them. In other words, there's no reason for this spokesperson to have lied about this. And what Glenn did on the show, given that no one realized there was going to be any big deal. I mean, come on, it's just a TV show, right?
+Sure. The comment today was made in real time after this whole thing had erupted, and the production company is saying officially John Glenn approached us. Now, if you understand Hollywood, and you of course do, Art, you understand that the only thing that makes any sense in Hollywood is ego and money, and they both go hand in hand. So if the production company had gone out to get John Glenn, they would brag to the rooftops that they had managed to snag this genuine American hero, U.S. Senator, Senior, etc., etc., to come on and do a show. They would not be giving away the ego part by claiming that it was Glenn's idea to come to them. In other words, there's no reason for this spokesperson to have lied about this. And what Glenn did on the show, given that no one realized there was going to be any big deal. I mean, come on, it's just a TV show, right?
 
 [00:11:18] Art Bell:  
 On the other hand, there's no reason for Glenn to lie either.
@@ -143,13 +143,13 @@ I know, I know he's saying that.
 So you've got John Glenn's statement in context. Now, look, there is the classic game in Washington of plausible deniability. If you want to run something up the flagpole to see who salutes, as they used to say in New York City in the ad game, how would you do it? Would you call a press conference? No, it's called the trial balloon. Presidents and secretaries of state and secretaries of defense and all kinds of senators do this every single day in the week. They run something up to see whether what the reaction is going to be. Now, what better way to see what the reaction is going to be to such an extraordinary statement from a man like Glenn, than to put it in the frame of a comedy show, and it wasn't some two-bit, whoever heard of a comedy show.
 
 [00:13:41] Art Bell:  
-No, it's very good.
+No, it's Frasier.
 
 [00:13:42] Richard C. Hoagland:  
-The number one show that everybody, including myself, watched very carefully because it's well written, it's intelligent, it's articulate, it's funny.
+It's the number one show that everybody, including myself, watched very carefully because it's well written, it's intelligent, it's articulate, it's funny.
 
 [00:13:49] Art Bell:  
-And I will say this: the entire program seemed to be a frame for that few moments of John Glenn, rather than the other way around. Rather than John Glenn doing a, you know, just a sort of a quick appearance, it wasn't that at all. It was the other way around.
+And I will say this: the entire program seemed to be a frame for that few moments of John Glenn, rather than the other way around. Rather than John Glenn doing a, you know, just a sort of a quick, quick appearance, it wasn't that at all. It was the other way around.
 
 [00:14:05] Richard C. Hoagland:  
 And for those who didn't see the show, what was remarkable is that while Glenn is doing his from the heart, this is the way it really was. Yeah. Roz and Frasier are in the control room having a fight over Frasier's ego, and they miss the biggest story of their lives.
