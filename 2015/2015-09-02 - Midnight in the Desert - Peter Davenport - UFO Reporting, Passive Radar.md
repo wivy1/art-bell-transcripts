@@ -41,7 +41,7 @@ Yeah.
 It was really big. It took us months and years, really, to put the pieces together. It was so big and so complex. But boy, that was an interesting night to be talking about what had taken place over Phoenix that night. We knew something had happened.
 
 [00:11:35] Art Bell:  
-When you've done as much radios I have, you know, so many nights, thousands and thousands of shows, then yes, when something like that happens, you're just part of it, and I'm sure it may happen again. I want to read you something real quick and get your reaction. Well, you know what? Before I read you this, I want to get your reaction to what I said about the infighting that's going on, you're an old hand, so maybe you can help out here.
+When you've done as much radio as I have, you know, so many nights, thousands and thousands of shows, then yes, when something like that happens, you're just part of it, and I'm sure it may happen again. I want to read you something real quick and get your reaction. Well, you know what? Before I read you this, I want to get your reaction to what I said about the infighting that's going on, you're an old hand, so maybe you can help out here.
 
 [00:12:05] Peter Davenport:  
 Yep, you're spot on, Art. There's a great deal of infighting going on. I've been the target of some of it. I don't understand what is happening, but I agree with you. It has to stop. We've got to start cooperating instead of chewing on one another. Doesn't happen with every entity that I deal with. I, for example, I work very comfortably with MUFON. Its international director is now Jan Harzan. He and I get along fine, but there are some people in the field for whom the important thing appears to be to chew on their fellow UFO investigators,
@@ -50,7 +50,7 @@ Yep, you're spot on, Art. There's a great deal of infighting going on. I've been
 Right?
 
 [00:12:47] Peter Davenport:  
-And I took the brunt of it. Oh, probably six or eight years ago when I started talking about a phenomenon we'll talk about later in the program. Probably the most important development in all of ufology over the last four to eight years: these clusters of red, orange, yellow, amber, and gold lights that are being reported in great numbers. When I first started bringing this to the attention of some of the internet-based forums, boy, I was ridiculed roundly. And as part of the reason that, although working alone can be lonely and it constitutes a lot of work, I prefer to do it rather than getting involved in an imbroglio or a kerfuffle with other UFO investigators.
+And I took the brunt of it. Oh, probably six or eight years ago when I started talking about a phenomenon we'll talk about later in the program. Probably the most important development in all of ufology over the last four to eight years: these clusters of red, orange, yellow, amber, and gold lights that are being reported in great numbers. When I first started bringing this to the attention of some of the internet-based forums, boy, I was ridiculed roundly. And it's part of the reason that, although working alone can be lonely and it constitutes a lot of work, I prefer to do it rather than getting involved in an imbroglio or a kerfuffle with other UFO investigators.
 
 [00:13:36] Art Bell:  
 Yes, good. All right, let me read you this. See what you think of it. Seth Shostak. This comes from a website that I frequently go to, which I'll come up with in a second. “Seth Shostak of SETI joins the growing ranks of those disenchanted with the stagnant evidence pool of UFOs and alien visitations, stating that his own research has turned up the surprising conclusion that the bulk of important UFO cases occurred in the first half of the past 76 years, since the dawn of the modern UFO era in the 1940s, Shostak thinks it's possible our alien visitors are simply done with us and have packed up their probes and left the galaxy. What the world needs is another, he says, huge UFO event like Roswell or the Phoenix Lights or even another Wow signal to revive the whole shebang.” And that comes from `theanomalist.com`. Thank you. So, reaction, Peter, what do you think?
@@ -119,7 +119,7 @@ Okay.
 Nine letters, one word. They can go right there, and we've got, as I mentioned earlier, about 102,000 reports posted there now.
 
 [00:23:44] Art Bell:  
-Wow. How does your organization interact with Muon, which is sort of the official? I don't know. Muon is. You tell me what Muon is compared to what you do,
+Wow. How does your organization interact with MUFON, which is sort of the official? I don't know. MUFON is. You tell me what MUFON is compared to what you do,
 
 [00:24:01] Peter Davenport:  
 Yeah, yeah. Well, MUFON is a much larger organization. They're a membership-based organization. They send out about three thousand of their journals every month. They have more more members than that who do not take the journal, or they're in households that already received the journal. And they're more involved in research and investigation than I am. The National UFO Reporting Center, on the other hand, is principally a conduit of information. People who see something need somebody to talk to immediately,
@@ -893,10 +893,10 @@ I share your concern, Art.
 And today's politics reflects exactly that. All right, well, hold tight. When we come back, we will do that. We'll take a few calls, please, generally on some of the amazing things that Peter's had to say tonight. Keep your questions there, as opposed to individual UFO sightings. This is Midnight in the Desert.
 
 [02:00:44] Ross Mitchell:  
-Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer and call MITD fifty five. That's MITD fifty five.
+Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer and call MITD55. That's MITD55.
 
 [02:01:19] Art Bell:  
-By the way, for the person on the wormhole, yes, Hawaii and Alaska can call MITD five one. We lump them in with North America, so no problem. MIT D51. In fact, let me give out the numbers generally. We are going to. It's very unusual for Peter to take questions or comments. So if you would like to say something, it's area code 952, 225, 5278. We're not taking sighting reports tonight. Once again, unless there's something obviously really going nuts out there, this is more of a. Peter said some amazingly profound things tonight. In fact, probably the most profound, in my opinion, of his career. So again, the public number 952, 225, 5278. Here is Peter. It's been an amazing night, Peter, with you. It really has. Here comes a caller from, I think, Atlanta. Atlanta, hello.
+By the way, for the person on the wormhole, yes, Hawaii and Alaska can call MITD51. We lump them in with North America, so no problem. MITD51. In fact, let me give out the numbers generally. We are going to. It's very unusual for Peter to take questions or comments. So if you would like to say something, it's area code 952, 225, 5278. We're not taking sighting reports tonight. Once again, unless there's something obviously really going nuts out there, this is more of a. Peter said some amazingly profound things tonight. In fact, probably the most profound, in my opinion, of his career. So again, the public number 952, 225, 5278. Here is Peter. It's been an amazing night, Peter, with you. It really has. Here comes a caller from, I think, Atlanta. Atlanta, hello.
 
 [02:02:24] Caller 1:  
 Yes. Good evening, Art. Good evening, Peter.
@@ -1109,7 +1109,7 @@ Yeah, I think you're right, Art, and I'm very concerned about what's going on. W
 Many times. Thank you, my friend.
 
 [02:18:46] Peter Davenport:  
-Thank you very much. It's been a great pleasure, and I really appreciate it.
+Thank you very much. It's been a great pleasure, Art. I really appreciate it.
 
 [02:18:50] Art Bell:  
 I do too. Good night, Peter.
