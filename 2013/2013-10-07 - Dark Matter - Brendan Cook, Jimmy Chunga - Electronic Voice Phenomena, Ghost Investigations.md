@@ -715,7 +715,7 @@ Yeah, that's correct. Terrestrial radio. You're not.
 [01:05:37] Art Bell:  
 The other thing that makes me skeptical about the Spirit Box, and sorry, but I've got to do this.
 
-[01:05:43] Unknown Speaker 1:  
+[01:05:43] Jimmy Chunga:  
 Sure.
 
 [01:05:43] Art Bell:  
