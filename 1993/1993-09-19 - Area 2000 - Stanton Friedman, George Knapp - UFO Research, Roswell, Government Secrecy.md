@@ -8,7 +8,7 @@
 The following program is made possible by a grant from the Bigelow Foundation. Welcome to Area 2000. This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near-death and after-death experiences. To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:42] Art Bell:  
-Good evening and welcome to Area-
+Good evening and welcome to Area 2000.
 
 [00:00:45] Art Bell:  
 I'm Art Bell, and my guest this evening, right after our report from George Knapp, is going to be Stanton Friedman, all the way from Canada, a nuclear physicist, a lecturer, and a big name in UFO circles. And we will get to Mr. Friedman in just very few moments.
