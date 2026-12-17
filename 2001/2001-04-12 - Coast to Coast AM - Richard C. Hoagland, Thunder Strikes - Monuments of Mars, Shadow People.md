@@ -361,8 +361,8 @@ It is huge because either way, it's a huge story. You're absolutely right. The r
 [00:19:55] Art Bell:  
 Tell you what, we don't have time to develop this properly. Hold on, stay right there. We'll get to why he held these for three years. These are amazing photographs, and he held on to them for three years. So there's got to be a good story here. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:20:59] Ross Mitchell:  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[00:20:59] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:49] Art Bell:  
 Y'all just got to trust me when I tell you. If you can get access to a computer, go run into it now. Go to my website `www.artbell.com`. Go to the program section. Tonight's guest, Richard C. Hoagland, first hour. The D&M photographs. Take a look. There is no question about what's there. The only question is how did it get there? And there are only two answers to that question. One is they were there when they took the pictures. The implications of that are obvious. The other is somebody decided to put Arabic there and broke the chain of custody of the photographs. Either one of those two answers, if what we see is what we see, is an incredible story. All right. So now we get to this part of it. I think it's important, and Richard has some 'splaining to do. He held onto these photographs for three years. Right, Richard?
