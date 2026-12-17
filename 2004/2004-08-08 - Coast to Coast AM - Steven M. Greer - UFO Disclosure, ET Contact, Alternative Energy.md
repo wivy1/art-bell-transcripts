@@ -665,7 +665,7 @@ I know, but there are also people. There's also people out there who think the M
 There's too much evidence. I mean, there's just there's a lot of photographic evidence, sir.
 
 [00:32:41] Art Bell:  
-Right. But there's a lot of people who think the whole Meier thing is a hoax, and there's web pages dedicated to the fact that that Meier's a hoax. I'm not saying so. No. I'm just saying that every single thing in ufology is fought over like dogs over a scrap of meat.
+Right. But there's a lot of people who think the whole Meier thing is a hoax, and there's web pages dedicated to the fact that Meier's a hoax. I'm not saying so. No. I'm just saying that every single thing in ufology is fought over like dogs over a scrap of meat.
 
 [00:32:56] Caller 7:  
 Oh, right. But I know what I saw. I mean, I'll never forget it as long as I live.
@@ -692,7 +692,7 @@ Okay. I was taking my mom to the store. Went up to the stop sign, and to the lef
 Right.
 
 [00:33:33] Caller 8 (Matt):  
-It hurt your eyes, so I turned away, kind of rubbed my eyes, and when I looked back, it was gone. Me and my mother both.
+It hurt your eyes, so I turned away, kind of rubbed my eyes, and when I looked back, it was gone. Me and my mother both saw it.
 
 [00:33:40] Art Bell:  
 You would classify it though as almost as bright as the sun.
@@ -809,7 +809,7 @@ I spent 18 months at Amarillo Air Force Base. There you are.
 Well, I had what I thought was a dream as a child that I encountered a some type of strange being that had 10 fingers on each hand.
 
 [00:36:39] Art Bell:  
-Oh, well, 10 10 fingers on each hand.
+Oh, well, 10 fingers on each hand.
 
 [00:36:41] Caller 10 (Philip):  
 Yes, and I'm curious if anyone else has ever experienced that one.
@@ -1058,7 +1058,7 @@ Oh, I appreciate you guys.
 Thank you very much. All right, take care and good night. Well, there you have it. Coming up, the man leading the charge, Doctor Steven Greer, and of course we'll discuss this call I played for you in the first hour. In fact, Nick will do the whole thing. There's more to it. From the high deserts, as the night progresses across the land, I'm Art Bell, and this is Coast to Coast AM.
 
 [00:42:58] Ross Mitchell:  
-Interested in a trip to the moon? Some a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint Access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Interested in a trip to the moon? Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint Access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:58] Art Bell:  
 All right, all right, we've been doing sightings tonight. So what we're about to do is absolutely appropriate. Coming up, Dr. Steven Greer. Now, Dr. Greer is founder and CEO of Space Energy Access Systems, also the founder and director of the Disclosure Project. And that might be why I get some threats. He's an emergency room physician and a former chairman of the Department of Emergency Medicine at Caldwell Memorial Hospital. Dr. Greer is a lifetime member of Alpha Omega Alpha, the nation's most prestigious medical honor society. He's appeared on all kinds of TV programs, to include Larry King, CBS, BBC, and TV in Japan. Dr. Greer has been supervising a worldwide search for alternative energy sources, specifically those known as zero point or over unity devices, with the plan to identify and develop systems which will eliminate the need for fossil fuels. Ladies and gentlemen, coming up in a moment, Dr. Steven Greer. Would Dr. Steven Greer has been at the front of the parade with regard to disclosure. Dr. Steven Greer has been the man, putting his life on the line and trying to pull or dredge from the government, ah, or civilians, or pilots, or anybody he can, the information about what we're going through here on Earth with unidentified flying objects. And one of the reasons I think one of the main motivations, though he can speak with his own tongue on this issue, is that if they are there, that means they have a propulsion system that would free the world from the war for oil. I mean, you know, basically, folks, you can reason many, you can look many reasons why we might be at war right now, but oil's got to be somewhere near the top of the list equals energy, equals if they've got it, we need it. And I think that's what he's chasing, but I don't know. I'd like to let Dr. Greer speak for himself. Dr. Greer, you're an emergency room physician, for goodness sakes. Right? Why are you doing what you're doing?
@@ -1390,7 +1390,7 @@ Yes, this would disturb people, and I think that is stupid to do that. On the ot
 Unless okay, in a moment, but unless it really is a threat, there are those in our community ufology who believe that they're not warm fuzzy guys that they may be a threat, and that should be addressed. I mean, most of these abduction stories and the rest of it don't sound too damn friendly. So that's at least got to be a 50 percent possibility, doesn't it?
 
 [01:33:09] Steven M. Greer:  
-Well, no, it isn't a 50 percent pie. It's an infinitesimally small possibility.
+Well, no, it isn't a 50% possibility. It's an infinitesimally small possibility.
 
 [01:33:14] Art Bell:  
 Why?
@@ -1486,7 +1486,7 @@ Yes.
 Okay.
 
 [01:42:04] Steven M. Greer:  
-And what's interesting is that there is a hardcore center of it that are eschatologists. Okay, these are people who fantasize about how the world is going to end, and so if that is your belief system, and you think, oh well, you know, the world's going to come to an end, and you know, there's going to be this big event, you don't worry if you're melting both polar ice caps. Now, of course, this becomes a self-fulfilling prophecy based on the misinterpretation of many things, including most of the scriptures. My point is is that if that is what is causing people to create policy, and I remind people that you know this is historical fact that James Watt, who was the Interior Secretary during the Reagan years was an eschatologist, and he stated to the public that we didn't need the well. He said it when the mic was open; he didn't mean it to be recorded. But he said, "You know, we don't need to worry about the environment and all this because the world's going to come to an end, and there's going to be the return of Christ. And since the world's going to be destroyed anyway, we might as well just go ahead and let it be destroyed." So there's this bizarre sort of not spirituality, but weird religiosity that informs this stuff.
+And what's interesting is that there is a hardcore center of it that are eschatologists. Okay, these are people who fantasize about how the world is going to end, and so if that is your belief system, and you think, oh well, you know, the world's going to come to an end, and you know, there's going to be this big event, you don't worry if you're melting both polar ice caps. Now, of course, this becomes a self-fulfilling prophecy based on the misinterpretation of many things, including most of the scriptures. My point is is that if that is what is causing people to create policy, and I remind people that you know this is historical fact that James Watt, who was the Interior Secretary during the Reagan years was an eschatologist, and he stated to the public that we didn't need to worry. Well, he said it when the mic was open; he didn't mean it to be recorded. But he said, "You know, we don't need to worry about the environment and all this because the world's going to come to an end, and there's going to be the return of Christ. And since the world's going to be destroyed anyway, we might as well just go ahead and let it be destroyed." So there's this bizarre sort of not spirituality, but weird religiosity that informs this stuff.
 
 [01:43:15] Art Bell:  
 It is weird, but let me tell you a little story.
@@ -1899,7 +1899,7 @@ Yes, let me tell you something that was said to me. You know, one of the ways I'
 So the best thing, other than those witnesses that you obviously want to talk to, the best thing for the general public to do in trying to support you, and a lot of them want to support you in your effort, is to what? Just be in touch.
 
 [02:44:54] Steven M. Greer:  
-Write their members of Congress and the president saying they want a disclosure. Help us find these technologies that are hidden in people's garages that have been suppressed. Help us find more witnesses like this wonderful man who called in tonight. Maybe pray for us. I mean, you know, quite. I'm not a religious person, but you know, hey, you know, I would like for people to hold us in light and pray for our guidance. And we want to do this because I think the time has come for the truth to be known. And I appreciate anything that people can do to help.
+Write their members of Congress and the president saying they want a disclosure. Help us find these technologies that are hidden in people's garages that have been suppressed. Help us find more witnesses like this wonderful man who called in tonight. Maybe pray for us. I mean, you know, quite frankly, I'm not a religious person, but you know, hey, you know, I would like for people to hold us in light and pray for our guidance. And we want to do this because I think the time has come for the truth to be known. And I appreciate anything that people can do to help.
 
 [02:45:28] Art Bell:  
 All of this said, do you take precautions for your? I mean, it's not just you; it's your wife, it's staff members. Do you take some precautions?
@@ -1941,7 +1941,7 @@ But a very. I mean, we're talking a major player and a G7, G8 country who is ext
 The U.S. seems so far behind some other countries, notably one to the north of us, Canada, Mexico to the south of us, much more involved publicly and from a government point of view than the United States. It just seems so unlikely unless we know something they don't.
 
 [02:49:14] Steven M. Greer:  
-Well, the fact is is that we are the superpower that is straddling the earth, and we do have these technologies developed very fully. While there may be other countries who have significant case files, such as in France and Spain and other places. The facts of the matter is we have had an intensive project that is over 50 years old, dealing with the technologies behind these systems. And because we're sitting on those secrets, that's where the disinformation is greatest, the control is greatest, and the risk is greatest. And for that reason, it's most dysfunctional here. And I think that this is a serious problem that needs resolution. I will say something here rather counterintuitive. There are people within the covert group running the secrecy who desperately want to see a solution to it, but they have painted themselves into a corner and don't know how to get out of it. Now they're still a small minority. I mean, but if at one time I was told when I met with the Clintons for CIA director Jim Woolsey, I was told about a third of this policy group was in favor of bringing this out. I am told now it's 40 to 50 percent. So it's a growing number of people who want to have this disclosed. And whether or not time is on our side remains to be seen. But certainly the truth is on our side, and ultimately the truth will be out there.
+Well, the fact is is that we are the superpower that is straddling the earth, and we do have these technologies developed very fully. While there may be other countries who have significant case files, such as in France and Spain and other places. The facts of the matter is we have had an intensive project that is over 50 years old, dealing with the technologies behind these systems. And because we're sitting on those secrets, that's where the disinformation is greatest, the control is greatest, and the risk is greatest. And for that reason, it's most dysfunctional here. And I think that this is a serious problem that needs resolution. I will say something here rather counterintuitive. There are people within the covert group running the secrecy who desperately want to see a solution to it, but they have painted themselves into a corner and don't know how to get out of it. Now they're still a small minority. I mean, but if at one time I was told when I met with Clinton's first CIA director, Jim Woolsey, I was told about a third of this policy group was in favor of bringing this out. I am told now it's 40 to 50 percent. So it's a growing number of people who want to have this disclosed. And whether or not time is on our side remains to be seen. But certainly the truth is on our side, and ultimately the truth will be out there.
 
 [02:50:40] Art Bell:  
 Is there any indication, Doctor, that there have been communications between the U.S. and other countries on this topic? And we're almost out of time. Damn it.
