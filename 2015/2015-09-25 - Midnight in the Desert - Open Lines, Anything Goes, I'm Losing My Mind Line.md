@@ -609,13 +609,13 @@ Not all the time. Ah, yeah, most definitely.
 When you do, I've always been curious about this. When you do read somebody's mind, Michelle, how does it come to you? Is it as though something is speaking in your mind, or can you hear thoughts? I mean, how does that work?
 
 [00:44:04] Caller 8 (Michelle):  
-It. You can hear the thought, but most of all, it will come as a complete sentence. So let's say I'm, and this is something that I was very confused about in my thirties. Let's say I think of a friend, but I hear their voice. I hear the mention, whatever it is that they mention, and the sentence that they say. And often I think, oh, oh, oh, I haven't spoken to Sarah for a while. Let me give her a call.
+It. You can hear the thought, but most of all, it will come as a complete sentence. So let's say I'm, and this is something that I was very confused about in my thirties. Let's say I think of a friend, but I hear their voice. I hear them mention whatever it is that they mention, and the sentence that they say. And often I think, oh, oh, oh, I haven't spoken to Sarah for a while. Let me give her a call.
 
 [00:44:42] Art Bell:  
 Huh.
 
 [00:44:43] Caller 8 (Michelle):  
-And I call them, call her, whomever, and they will say, "We were just thinking about you, and we were just talking about you."
+And I call them, call her or whomever, and they will say, "We were just thinking about you, and we were just talking about you."
 
 [00:44:51] Art Bell:  
 Yes, actually, Michelle, there's a scientist doing a whole study on this right now. ESP, as it results, as it Involves getting or making calls. You know that. Yeah. I was just thinking about you, kind of deal. So that's actually being studied. But
@@ -987,7 +987,7 @@ I can understand him. I can understand him. I do have a quick question for you, 
 Yes.
 
 [00:57:31] Caller 11 (Jack):  
-Could I quote you in a research paper for the for one of my college courses?
+Could I quote you in a research paper for one of my college courses?
 
 [00:57:38] Art Bell:  
 Well, what's it about? Quoting me on about what?
@@ -1828,7 +1828,7 @@ Well,
 You know, I was just hoping it was kind of like an open lines night.
 
 [01:35:24] Art Bell:  
-Well, it is an open lines night on every other line, but you've called the. I'm losing my. So you're going to have to quickly sound like you're losing your mind, or I can't keep you here.
+Well, it is an open lines night on every other line, but you've called the "I'm Losing My Mind." So you're going to have to quickly sound like you're losing your mind, or I can't keep you here.
 
 [01:35:35] Caller 22:  
 No, I'm not losing my mind. Yeah, I'm sorry about that, big guy.
