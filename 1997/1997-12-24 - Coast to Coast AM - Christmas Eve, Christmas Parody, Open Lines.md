@@ -130,7 +130,7 @@ Well, he's listening too.
 Okay. I have. See, it's hard to describe what I do. I believe that I should be called. Well, I call myself amateur remote viewer. Okay. Are you familiar with that?
 
 [00:07:51] Ramona Bell:  
-Well, and I am familiar with remote viewing. Yes.
+Well, I'm not sure. I am familiar with remote viewing. Yes.
 
 [00:07:54] Caller 3 (Ben):  
 Yeah, I have a lot of answers that I have come up with during this time of remote viewing since I've been doing since '86. You know, and that was way back before I even heard of the term. So when I heard about the term, I thought, oh, that's something that I do. Then you know, I try to look into the future, you know, taking astral projections out of my body and things like that. And I believe I can name a lot of answers to a lot of questions, like the true motivation between the Men in Black, who the what I believe the Four Beasts of the Apocalypse are, the true. Yeah, the caller that was supposed to be a Men in Black, and he talked about that he had a lot of information that he can get killed for and stuff like that, or whatever he was talking about, and I believe that if, or were to read my email, I mean, I've sent him some email. I'm being patient. I'm kind of nervous, you know. Never been on his program, and I'm trying for hours, you know. I don't want. I don't like giving unsolicited information, though. So if he wants to know these answers that he seems to be looking for, he can get back to me. My name is Ben. I'm not going to give my last name.
