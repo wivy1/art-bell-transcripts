@@ -1204,7 +1204,7 @@ I've certainly heard of the Billy Meier case and looked at the evidence. You kno
 Some of the photographs were pretty impressive. Some of the photographs looked like they, you know, you had a craft attached to a tree. Frankly, so.
 
 [02:22:42] Steven M. Greer:  
-Yes, yes, and that's actually. There's a researcher I know that found that what happened was that many of there were some real events happened, and then when they stopped, things started then getting staged a little, and that it kind of hurt the credibility of it.
+Yes, yes, and that's actually. There's a researcher I know that found that what happened was that many of- there were some real events happened, and then when they stopped, things started then getting staged a little, and that it kind of hurt the credibility of it.
 
 [02:22:57] Art Bell:  
 Yeah, exactly.
@@ -1216,7 +1216,7 @@ Now, whether that's true or not, I don't know, but I try to be careful with thin
 All right, Doctor. Listen, it's been a wonderful show. The show is ending. I cannot control the clock. I wish I could, but I can't. So, is there anything you would like to leave the audience with very quickly?
 
 [02:23:27] Steven M. Greer:  
-Sure, I'd like to invite people to come to our event in Washington on November 21st. It's going to be a live event and also a webinar. And they want to find out about it, then go to `siriusdisclosure.com`. I think it's going to be a big exposé of how the secret government really works.
+Sure, I'd like to invite people to come to our event in Washington on November 21st. It's going to be a live event and also a webinar. And if they want to find out about it, then go to `siriusdisclosure.com`. I think it's going to be a big exposé of how the secret government really works.
 
 [02:23:42] Art Bell:  
 You're an amazing guy, Doctor Greer. Thank you for being here. We'll do it again, buddy.
