@@ -38,10 +38,10 @@ Yeah. Last week NASA announced that they were going to go blow up an asteroid.
 Ah, yes.
 
 [00:13:13] Caller 1 (Jamie):  
-Now we are going to be able to see it from Earth here, and that date was going to be on the fourth of July. Did you hear anything about that?
+Now we are going to be able to see it from Earth here, and that date was going to be on the Fourth of July. Did you hear anything about that?
 
 [00:13:21] Art Bell:  
-Well, I didn't hear that it would be July 4th. I'm well aware that we are going to smack into an asteroid at rather high speed. Some sort of scientific purpose, but I wasn't aware it was on Fourth of July. I certainly wasn't aware that we'd be able to see it. But
+Well, I didn't hear that it would be July 4th. I'm well aware that we are going to smack into an asteroid at rather high speed. Some sort of scientific purpose, but I wasn't aware it was on Fourth of July. I certainly wasn't aware that we'd be able to see it. But -
 
 [00:13:37] Caller 1 (Jamie):  
 Yeah, they announced it on Sundays.
@@ -62,7 +62,7 @@ Yeah. So, but that's it. I just want to know if you heard anything about it.
 No. I well, not with respect to the Fourth of July. Thank you very much, sir.
 
 [00:13:53] Caller 1 (Jamie):  
-It was going to be this year on the Fourth of July.
+I thought it was going to be this year on the Fourth of July.
 
 [00:13:55] Art Bell:  
 Got you. All right. Thank you. I'll check into it. Is that indeed, folks, when it's going to be? I know we have plans to smack into one of those suckers, and then I also know we have plans to collect some stuff from behind one of these fast movers. I don't know if it's one of the icebergs or rocks, but we're going to collect the leavings and bring them back to Earth. And I thought a lot about that. I'm not sure it's an altogether wise thing for us to do, but we're going to do it. Wildcard line, you are on the air. Hi.
@@ -260,10 +260,10 @@ You too.
 Man, I'll tell you what, these drums do rock, don't they? Really awesome. The numbers are coming up, and I want you to pay very close attention because here on the weekend they're just a little bit different. Here they are.
 
 [00:23:01] Ross Mitchell:  
-Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:40] Art Bell:  
-Albeit a mite mangled, those are the numbers. Good morning, everybody. It's open lines from now until the top of the hour, and then we're going to explore the world - the very deep world, actually - of biofeedback. Don't touch that dial. Well, all right. To the lines we go, and first time caller line, let us begin there. You are on the air. Hello.
+Albeit a mite mangled, those are the numbers. Good morning, everybody. It's open lines from now until the top of the hour, and then we're going to explore the world - the very deep world, actually - of biofeedback. Don't touch that dial. Well, all right. To the lines we go, and first-time caller line, let us begin there. You are on the air. Hello.
 
 [00:24:19] Caller 5 (Ron):  
 Hello, Art. This is Ron from San Diego.
@@ -287,10 +287,16 @@ The drums.
 Yeah, it was your intro music or your exit music that you just had on. It sounded really neat. They had some like chanting and then the drums. Drums. Drums. Something like that. That is it.
 
 [00:24:48] Art Bell:  
-All right, that would be a group called Cusco, C U S C O, and they do a lot of, oh, I don't know, South American influenced music. Cusco, C U S C O.
+All right, that would be a group called Cusco, C-U-S-C-O, and they do a lot of, oh, I don't know, South American-influenced music. Cusco, C-U-S-C-O.
 
 [00:25:04] Caller 5 (Ron):  
-Great. All right. Thank you so much.
+Great.
+
+[00:25:04] Art Bell:  
+All right.
+
+[00:25:05] Caller 5 (Ron):  
+Thank you so much.
 
 [00:25:06] Art Bell:  
 So rock and get a copy. It's really something. Wildcard line, you're on the air. Top of the morning.
@@ -314,7 +320,7 @@ When you get to Charlottesville, that more or less the foothills of Blue Ridge, 
 Yeah.
 
 [00:25:55] Caller 6:  
-Well, last year at the big first week of December, we had a 4.5 in this area, and then exactly almost to the day a year later, we had a 2, 2.5, I think it was, and then the north side of the city here, they have put in some seismic act- You call it? Recording devices, because they've had these booms. Now no one knew what these booms were coming from. Now they think it's just underneath the ground, just a shaking kind of a small.
+Well, last year at the big first week of December, we had a 4.5 in this area, and then exactly almost to the day a year later, we had a 2, 2.5, I think it was, and then the north side of the city here, they have put in some seismic act- You call it? Recording devices, because they've had these booms. Now no one knew what these booms were coming from. Now they think it's just underneath the ground, just a shaking kind of a small amount.
 
 [00:26:29] Art Bell:  
 My dear lady, my dear lady, we have been experiencing the booms you're talking about out west here forever.
@@ -368,7 +374,7 @@ Oh no, I did not know.
 Oh, he's been all over that for a long time.
 
 [00:27:44] Caller 6:  
-Well, see, that's-I don't know if that's part of the Ring of Fire, but
+Well, see, that's - I don't know if that's part of the Ring of Fire, but -
 
 [00:27:48] Art Bell:  
 It is. It certainly is.
@@ -425,7 +431,7 @@ I didn't make any deal with anybody. That was a certain director's sense of humo
 It shows good taste.
 
 [00:29:13] Art Bell:  
-Well, you'll recall that the theatrical Pahrump was nothing but a bunch of bleachers in the middle of nowhere,
+Well, you'll recall that the theatrical Pahrump was nothing but a bunch of bleachers in the middle of nowhere.
 
 [00:29:20] Caller 7 (Steve):  
 Middle of the desert.
@@ -470,13 +476,13 @@ I'd be pretty tired if I was running in the cold.
 I would think.
 
 [00:30:29] Caller 8:  
-I have a question about. I hear these stories about an upcoming polar shift. Is that a physical polar shift or electro electrostatic polar shift?
+I have a question about - I hear these stories about an upcoming polar shift. Is that a physical polar shift or electro - electrostatic polar shift?
 
 [00:30:39] Art Bell:  
 Well, your choice. Both stories are circulating. One would be a very mundane, you'd barely notice it, but the compass would be different kind of shift. And the other brings on 300-mile-an-hour winds and sort of wipes mankind off the face of the globe kind of deal. So, both.
 
 [00:30:59] Caller 8:  
-Okay, so so was that the basis behind your story and the movie Day After Tomorrow?
+Okay, so was that the basis behind your story and the movie The Day After Tomorrow?
 
 [00:31:05] Art Bell:  
 Not at all.
@@ -515,13 +521,13 @@ Okay.
 Okay. In the north, though, here's what I'm thinking: If that fresh water, which is out there, and all the ice melts, basically in the north,
 
 [00:31:59] Art Bell:  
-Yes,
+Yes.
 
 [00:32:00] Caller 8:  
 It'll go down towards the North Atlantic, which will block the Gulf Stream, which would push it further south, and then the northern polar ice cap would form over towards, say, Iceland and Scotland and Finland, instead of where it is now geographically physically located.
 
 [00:32:15] Art Bell:  
-Again, visiting this just for the sake of discussion, the danger in the freshwater melt is not so much as you described, as it is the freshwater diluting the salinity of the ocean, and then perhaps the North Atlantic or the Atlantic current halting. And should that occur, why Europe would very quickly freeze over, and North America to a lesser but still catastrophic extent would be affected. So it's not as though it's meaningless what's going on up there. It's still very dangerous. It's just that it will not account for sea level rise. Different - or dangerous, rather - in a different way. First time caller line, you're on the air. Hi.
+Again, visiting this just for the sake of discussion, the danger in the freshwater melt is not so much as you described, as it is the freshwater diluting the salinity of the ocean, and then perhaps the North Atlantic or the Atlantic current halting. And should that occur, why Europe would very quickly freeze over, and North America to a lesser but still catastrophic extent would be affected. So it's not as though it's meaningless what's going on up there. It's still very dangerous. It's just that it will not account for sea level rise. Different - or dangerous, rather - in a different way. First-time caller line, you're on the air. Hi.
 
 [00:33:01] Caller 9 (Sean):  
 Hi, Art. I am humbled.
@@ -542,10 +548,10 @@ Now, I don't know if you remember ever heard a few months ago, Paul Harvey, and 
 It's got to be true.
 
 [00:33:18] Caller 9 (Sean):  
-Did a story on a bouncer in London that got stabbed, and his blood was not human, and there was never any follow up.
+Did a story on a bouncer in London that got stabbed, and his blood was not human, and there was never any follow-up.
 
 [00:33:26] Art Bell:  
-I rem. Oh, you're so right. I remember the story, and it's one of those where there's never any follow up. I don't know what else to tell you. I remember the story when he told it. They tested it. It wasn't human, and you're right. There was no follow up, and isn't that exactly what you would expect if the blood really wasn't human?
+I rem- Oh, you're so right. I remember the story, and it's one of those where there's never any follow-up. I don't know what else to tell you. I remember the story when he told it. They tested it. It wasn't human, and you're right. There was no follow-up, and isn't that exactly what you would expect if the blood really wasn't human?
 
 [00:33:47] Caller 9 (Sean):  
 Yeah, absolutely, and I would do anything to hear it. But I do want to make a comment about your tape.
@@ -554,7 +560,7 @@ Yeah, absolutely, and I would do anything to hear it. But I do want to make a co
 Oh, the tape.
 
 [00:33:54] Caller 9 (Sean):  
-The- of the Siberian thing
+The - of the Siberian thing.
 
 [00:33:57] Art Bell:  
 Yes.
@@ -587,7 +593,7 @@ And so I took the time, and I think we made not just one, but actually two shows
 Sounds great.
 
 [00:35:48] Art Bell:  
-Okay, thank you very much. Not just to do it, but if there is a reason to do it, east of the Rockies, you're on the air. Hello.
+Okay, thank you very much. Not just to do it, but if there is a reason to do it. East of the Rockies, you're on the air. Hello.
 
 [00:35:56] Caller 11:  
 Hello.
@@ -647,7 +653,7 @@ So you won't miss it.
 Great, great. Well, keep up the good work. Oh, by the way, I'm prediction number 68 that those comet parts are coming down and starting the fires.
 
 [00:38:34] Art Bell:  
-Ah, that's right. He made a prediction about us hitting a comet, and then there being fires because of pieces and parts that come scorching their way into Earth. Yes, we did a special, which I thought was, in fact, it accounted for a ding with regard to the mainstream press. They came here, and Peter Jennings is doing a big special now. What ABC has told me, is that this is going to be a not you know not a chuckle piece. It's not going to. It's going to take a serious, hard look at ufology, and that's what they have promised. We'll see whether that's what they deliver or not. But it should be coming in February, perhaps March, but I think February, and you'll begin to see the promos for it when they decide on an air date. First time caller line, you're on the air. Hi.
+Ah, that's right. He made a prediction about us hitting a comet, and then there being fires because of pieces and parts that come scorching their way into Earth. Yes, we did a special, which I thought was, in fact, it accounted for a ding with regard to the mainstream press. They came here, and Peter Jennings is doing a big special now. What ABC has told me, is that this is going to be a not you know not a chuckle piece. It's not going to. It's going to take a serious, hard look at ufology, and that's what they have promised. We'll see whether that's what they deliver or not. But it should be coming in February, perhaps March, but I think February, and you'll begin to see the promos for it when they decide on an air date. First-time caller line, you're on the air. Hi.
 
 [00:39:28] Caller 13 (Chris):  
 Hey, Art. This is Chris.
@@ -662,7 +668,7 @@ Yeah, just a comment on your voices that you played earlier and stuff like that.
 That's allegedly where it came from. Yes.
 
 [00:39:43] Caller 13 (Chris):  
-Wasn't there like a website that was put up on that like not like a few years back? I say about three or four years, put back when-
+Wasn't there like a website that was put up on that like not like a few years back? I say about three or four years, but back when -
 
 [00:39:48] Art Bell:  
 There have been many websites about it, sir, some calling it a fraud, some saying it's real. You choose.
@@ -740,7 +746,7 @@ Right.
 Because it means that in some way there's time travel, precognition, something going on.
 
 [00:42:34] Caller 14 (Pete):  
-Angels, demons,
+Angels, demons.
 
 [00:42:36] Art Bell:  
 Angels, something's going on. Demons, if you wish, whatever.
@@ -752,7 +758,7 @@ Angel.
 But baby, it's going to be a big story. All right. Yeah, I can tell your bias toward the angel possibility, which is fine. One thing, as I said, though, for sure is that whatever, as Paul would say, the rest of the story turns out to be, it's going to be major, a major, and it's going to just rock everybody's world. All right, coming up in a moment, we'll begin a different kind of adventure from the high desert, the soggy high desert in the middle of the night. I'm Art Bell.
 
 [00:44:46] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:28] Art Bell:  
 My pleasure to escort you through the weekend. Coming up now, Doctor James V. Hardt. That's H A R D T. Hardt serves as the president and founder of Biocybernaut Institute. That's right, Biocybernaut Institute Inc. He holds a B.S. in physics from Carnegie Institute of Technology, an M.S. and Ph.D. in psychology from Carnegie Mellon University. Has done postdoctoral training in psychophysiology at the University of California in San Francisco. Dr. Hardt has earned a national reputation as a preeminent research scientist for his over 30 years of work in biofeedback. He regularly presents at numerous prestigious national and international meetings, and has published in leading scholarly journals such as Science, Psychophysiology, and the Journal of Experimental Psychology. In a moment, Doctor Hardt.
@@ -950,13 +956,13 @@ Well, I should warn you that in the past he's given much poorer odds.
 Yeah.
 
 [00:51:25] Art Bell:  
-I mean,
+I mean -
 
 [00:51:25] James V. Hardt:  
 Yeah.
 
 [00:51:26] Art Bell:  
-Like one in a million or something awful. So so that was somewhat
+Like one in a million or something awful. So that was somewhat -
 
 [00:51:30] James V. Hardt:  
 Encouraging.
@@ -980,7 +986,7 @@ Okay.
 But the question: Could it be used negatively? Yes. If any experience that you have as a living human being, you have only because you have a certain pattern of brainwaves, and if you learn how to change that pattern, you will have different experiences. But the thing is, people prefer to move into happiness, joy, contentment, understanding, rather than moving into anger and fear and things like that. So if you have them, if you give them a choice,
 
 [00:52:48] Art Bell:  
-Yes,
+Yes.
 
 [00:52:48] James V. Hardt:  
 They're going to move toward the light.
@@ -1052,13 +1058,13 @@ Yes.
 In '78, I published a paper in Science, which demonstrated that you could take people at the extreme high end of anxiety,
 
 [00:56:07] Art Bell:  
-Yes,
+Yes.
 
 [00:56:08] James V. Hardt:  
 Give them alpha feedback training,
 
 [00:56:10] Art Bell:  
-Yes,
+Yes.
 
 [00:56:11] James V. Hardt:  
 And they could end up below average in anxiety.
@@ -1091,7 +1097,7 @@ Well, the technology has continuously improved.
 But then, is it the way you did it by?
 
 [00:56:32] James V. Hardt:  
-Oh yeah, yes, by teaching people to increase their alpha brainwaves. Now, to do this really quickly, we embed the feedback in another process which involves depth interviews. People interact with a computerized mood scale program, which asks them to describe both before and after their feedback training how they feel in relationship to hundreds of adjectives. They're wired up while they're doing this,
+Oh yeah, yes, by teaching people to increase their alpha brainwaves. Now, to do this really quickly, we embed the feedback in another process which involves depth interviews. People interact with a computerized mood scale program, which asks them to describe both before and after their feedback training how they feel in relationship to hundreds of adjectives. They're wired up while they're doing this.
 
 [00:56:58] Art Bell:  
 Right?
@@ -1133,7 +1139,7 @@ Yes. Oh, absolutely. So I said, you know, the computer can detect emotions below
 Yes.
 
 [00:58:28] James V. Hardt:  
-And he loudly and angrily yelled, "No!" So of course, you know,
+And he loudly and angrily yelled, "No!" So of course, you know -
 
 [00:58:34] Art Bell:  
 Hell no! I'm not angry! Get out of my face!
@@ -1193,10 +1199,10 @@ And then he goes through all the items in his list, and he gets clear. That's wh
 And then he gets clear. That sounds like a certain religion I know of.
 
 [01:01:53] James V. Hardt:  
-Well, not sorry, it's not a religion.
+Well, I'm sorry, it's not a religion.
 
 [01:01:54] Art Bell:  
-Okay, so, so what's happening? What is the process here? Why would you get these deep emotional remembrances and clearings? And I mean, this sounds like a psychologist's dream. Just build this into the dream couch, you know.
+Okay, so what's happening? What is the process here? Why would you get these deep emotional remembrances and clearings? And I mean, this sounds like a psychologist's dream. Just build this into the dream couch, you know.
 
 [01:02:18] James V. Hardt:  
 And this is why. Well, at one point when I was a grad student doing research for my dissertation, I recruited a bunch of students from San Francisco State and selected the most 10% disturbed and the least 10% disturbed. And then I trained them, and then I gave them, you know, MMPIs, which is the Minnesota Multiphasic Personality Inventory, and other personality tests. I had these scored the before and after, and I took them to Maureen O'Sullivan, who was a clinical psychologist working with patients on the locked wards at Langley Porter, part of UCSF. And she could not believe it. She was astonished. She said, "What did you do to these people? I've never seen people so disturbed Look so healthy afterwards. What are you doing?"
@@ -1232,10 +1238,10 @@ Okay, fine.
 You can sit in the chamber all week and not participate in pretty much nothing.
 
 [01:04:42] Art Bell:  
-Yeah, but that being said, that could still perhaps happen. And anyway, hold on, listen, we're at a break point. Hold on, Doctor Hardt. I mean, isn't there a certain A type personality with an incredible drive who just wants to want nothing but make money? What if that left him?
+Yeah, but that being said, that could still perhaps happen. And anyway, hold on, listen, we're at a break point. Hold on, Doctor Hardt. I mean, isn't there a certain A-type personality with an incredible drive who just wants to do nothing but make money? What if that left him?
 
 [01:06:33] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:14] Art Bell:  
 It is indeed yes. What if this process, whatever it would be, sucked the - I don't know - the mean chief executive officer who would have thought nothing about sucking up little companies and totally devastating them for his personal and corporate profit, and he could no longer do that because he thought about the men and women who were working in this little company. He couldn't stand affecting their lives. Well, he'd be a better guy, but that company - oh, she's going under. Once again, Dr. James Hardt, and Dr. Hardt, before we return to our CEO, because I do want to ask about that again. Laura in Hell's Canyon, Washington, there's a name for you. Says, "Hey, Art, you know the techniques your guest is describing are almost exactly like those of Scientology." That was my little religious reference.
@@ -1277,7 +1283,7 @@ Kind of like an airplane taking off on a runway. The only way you're going to ta
 Yes.
 
 [01:10:02] James V. Hardt:  
-If you taxied a hundred feet and stopped and came back three days later and taxied another hundred feet and so on, eventually you'd reach the runway. But this transformation, we call flight, wouldn't have happened.
+If you taxied 100 feet and stopped and came back three days later and taxied another 100 feet and so on, eventually you'd reach the runway. But this transformation, we call flight, wouldn't have happened.
 
 [01:10:14] Art Bell:  
 All right.
@@ -1373,10 +1379,10 @@ You know that, but you don't need statistics if you see a big enough, you know, 
 Okay.
 
 [01:14:30] James V. Hardt:  
-And as people get older, their blood vessels become
+And as people get older, their blood vessels become -
 
 [01:14:32] Art Bell:  
-Constricted, yes,
+Constricted, yes.
 
 [01:14:34] James V. Hardt:  
 Inelastic and clogged.
@@ -1400,7 +1406,7 @@ You were simulating senility.
 They were simulating senility exactly.
 
 [01:15:11] Art Bell:  
-Yes,
+Yes.
 
 [01:15:12] James V. Hardt:  
 And we can unsimulate it or we can reverse it by teaching people how to increase their alpha brain waves.
@@ -1415,13 +1421,13 @@ Well, do you know about hand temperature biofeedback? Where people learn to warm
 Tell me about it.
 
 [01:15:25] James V. Hardt:  
-Well,
+Well -
 
 [01:15:26] Art Bell:  
 I have cold hands.
 
 [01:15:27] James V. Hardt:  
-Okay,
+Okay.
 
 [01:15:27] Art Bell:  
 Very cold hands.
@@ -1448,7 +1454,7 @@ This really is very interesting. Do you document it? See, I keep coming back to 
 Well, as I said-
 
 [01:16:19] Art Bell:  
-You do it with brain. Okay.
+Do you do it with brain? Okay.
 
 [01:16:21] James V. Hardt:  
 Double-blind study.
@@ -1457,10 +1463,10 @@ Double-blind study.
 Right. And the brain-
 
 [01:16:23] James V. Hardt:  
-Done $250,000 federal grant, and you know we do we work with patients. At one point, we worked with a retired general who was 88,
+Done a $250,000 federal grant, and you know, we do - we work with patients. At one point, we worked with a retired general who was 88,
 
 [01:16:32] Art Bell:  
-Right,
+Right.
 
 [01:16:33] James V. Hardt:  
 And his 87-year-old girlfriend. Now, on the fifth day, when they came out of the chamber, they were so, shall we say, youthened, that they joined hands, danced around in a circle, and he wanted to throw her over his shoulder and run up and down the stairs.
@@ -1475,7 +1481,7 @@ I said, "You know, Henry, I don’t think our insurance will cover this. Please 
 Uh-huh. Well, holy mackerel! I guess that's all I can say. And now you're also claiming, are you not, that people have certain experiences sometimes, as in seeing entities, what they might regard as angels, or these kinds of experiences.
 
 [01:17:18] James V. Hardt:  
-There's a brainwave pattern for perceiving what we would generically call astral plane beings. Most people would describe them as angels, and I can give you one interesting example because there's a complex pattern that relates to this. One time we had a San Francisco 49er in training, and he was
+There's a brainwave pattern for perceiving what we would generically call astral plane beings. Most people would describe them as angels, and I can give you one interesting example because there's a complex pattern that relates to this. One time we had a San Francisco 49er in training, and he was -
 
 [01:17:39] Art Bell:  
 Really? What was he trying to accomplish?
@@ -1598,7 +1604,7 @@ Okay.
 Because our experience has been that businessmen and women typically say that in the year after their training, they've had the most successful year of their life in their business and in their personal relationships. In fact, you can go to the website `biocybernaut.com` and there are testimonials there from businessmen and businesswomen saying exactly this thing.
 
 [01:25:39] Art Bell:  
-Well, if the success of your business, Doctor, depends on the ruthlessness with which you conduct your business,
+Well, if the success of your business, Doctor, depends on the ruthlessness with which you conduct your business -
 
 [01:25:49] James V. Hardt:  
 That's a category or a stage zero civilization. You and I both want to help us move to a stage one.
@@ -1607,7 +1613,7 @@ That's a category or a stage zero civilization. You and I both want to help us m
 But we live here in zero. Much as we're looking forward to the possibility of becoming a one, the fact is we are a zero. Listen, hold on, we're at the top of the hour, and this is fascinating. It will continue in a moment. I'm Art Bell.
 
 [01:27:53] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:34] Art Bell:  
 It is indeed, Dr. James Hardt is my guest, and I guess I bite. It seems like there's a lot of really good science behind this, so I guess I bite. There really is something to his work, maybe even a big something. It certainly is interesting. The results you've heard are fascinating so far, but still, I still wonder about that CEO. Ladies and gentlemen, all the knowledge of the Krell can be yours. Once again, Dr. James Hardt. All right, let's before we move on, let's stay with our CEO. And I was saying, look, what if his success in business had been based on his ruthlessness, his willingness to destroy others in his path to success? Now, how about that?
@@ -1634,7 +1640,7 @@ I'm not saying that it can't be done ethically. My question is very narrow. It r
 Well, let's ask about that guy.
 
 [01:30:49] Art Bell:  
-Okay,
+Okay.
 
 [01:30:50] James V. Hardt:  
 That guy, in fact, came back many times and offered free advice to us. He loved what we were doing so much.
@@ -1649,7 +1655,7 @@ Well, no, he was coaching us more on how to run the business.
 Yes.
 
 [01:31:04] James V. Hardt:  
-For example, he was saying, for a marketing person, you need to find somebody who successfully marketed an intangible. Then you need to find somebody who has done that and build an organization of people who could successfully market an intangible. So he was willing to provide us with knowledge about what to look for. And in fact, we're looking for such a person to help us with marketing. I might add parenthetically that our building was sold on Monday, and we're also looking for a new building to move into.
+For example, he was saying, for a marketing person, you need to find somebody who successfully marketed an intangible. Then you need to find somebody who has done that and built an organization of people who could successfully market an intangible. So he was willing to provide us with knowledge about what to look for. And in fact, we're looking for such a person to help us with marketing. I might add parenthetically that our building was sold on Monday, and we're also looking for a new building to move into.
 
 [01:31:35] Art Bell:  
 Sold your building out from under you?
@@ -1676,16 +1682,16 @@ I see. Well, they're very expensive in the Bay Area. Expensive real estate up th
 Oh, sure.
 
 [01:32:18] Art Bell:  
-I have a feeling it has to do with the process. In other words, the person's brain is being monitored, and then I would guess that there's a baseline established that represents,
+I have a feeling it has to do with the process. In other words, the person's brain is being monitored, and then I would guess that there's a baseline established that represents -
 
 [01:32:28] James V. Hardt:  
-Yeah,
+Yeah.
 
 [01:32:29] Art Bell:  
 That is represented by the white noise, and then there are beeps when that baseline is exceeded by some certain amount. As the person sits there and tries to reproduce that again and again, that's biofeedback, right?
 
 [01:32:42] James V. Hardt:  
-Oh, yeah, pretty close. Except the white noise happens before they get to the feedback. The feedback consists of: if you make alpha, you hear musical instruments, flutes, oboes, organ music. If the alpha gets bigger, the music gets louder. Each one of the sites on your head runs a note of a different pitch,
+Oh, yeah, pretty close. Except the white noise happens before they get to the feedback. The feedback consists of: if you make alpha, you hear musical instruments, flutes, oboes, organ music. If the alpha gets bigger, the music gets louder. Each one of the sites on your head runs a note of a different pitch.
 
 [01:33:02] Art Bell:  
 And during no alpha activity whatsoever, what is the feedback?
@@ -1748,7 +1754,7 @@ But that wasn't a question. Don't worry about that.
 I would not recommend that.
 
 [01:35:53] Art Bell:  
-Ah, yeah. Understood. That said, though,
+Ah, yeah. Understood. That said, though -
 
 [01:35:55] James V. Hardt:  
 Let me speak to that directly because frequently people who have done psychedelics will come in, do this training, and long about day five, they'll say they'll come out of the chamber and they'll say, "Man, that was better than my best acid trip."
@@ -1796,7 +1802,7 @@ That's still a yes. That's a yes with, you know, not the best way maybe, but sti
 Well, I think it would be better for people not to use illegal drugs.
 
 [01:37:26] Art Bell:  
-Okay, all right, all right, all right. That's as close as we're going to get. So let's move on. Scott in Austin, Texas. A lot of Texas this morning. So please ask the doctor to get to the point. How you get to point where you can reach where you can. I'm sorry. Reach the increased alpha wave state that allows you to achieve these astral images that he was talking about. In what way does that differ from what we've been discussing? Is there some specific answer you can give? Better yet, can this be done by individuals at home?
+Okay, all right, all right, all right. That's as close as we're going to get. So let's move on. Scott in Austin, Texas - a lot of Texas this morning - says, please ask the doctor to get to the point. How you get to the point where you can reach where you can. I'm sorry. Reach the increased alpha wave state that allows you to achieve these astral images that he was talking about. In what way does that differ from what we've been discussing? Is there some specific answer you can give him? Better yet, can this be done by individuals at home?
 
 [01:38:03] James V. Hardt:  
 Good question. We have found that the training really only works if you do the first week with a skilled trainer and with the protocol, which is optimized. If you're going to do it at home, what if the phone rings or somebody comes to the door, or you get you know an urge to go to the refrigerator? If you do it under guidance, you're going to optimize your results. Then a portable unit could help you to sustain and maybe even take the results further. But the initial training, we believe, needs to be done with the guide.
@@ -1847,7 +1853,7 @@ Anxiety and aging - that's what we were looking at. We wanted to be able to reve
 So, there's no actual physical proof of regression, is there? And when you say youthful, you mean entirely mentally, right?
 
 [01:41:10] James V. Hardt:  
-Yeah. Yeah. Well, for example, on the website,
+Yeah. Yeah. Well, for example, on the website -
 
 [01:41:14] Art Bell:  
 I you know there was. I was going to ask, were there physical manifestations?
@@ -1916,7 +1922,7 @@ Yes.
 And depending on the frequency of the two brainwaves that are coherent, and they have to follow Fibonacci scaling according to the Fibonacci numbers, what you get then is a torus in phase space. And the fact that Fibonacci the brainwave frequency center frequencies are related as Fibonacci numbers means that their ratios are irrational and they resist mode locking at the border of chaos, and so the halo can be stable, or the torus in phase space can be stable.
 
 [01:44:23] Art Bell:  
-Well, you just went off a cliff on me there a little bit. You're going to have to slow down, and I'm still working on the halo. And
+Well, you just went off a cliff on me there a little bit. You're going to have to slow down, and I'm still working on the halo. And -
 
 [01:44:31] James V. Hardt:  
 Well, some people can see auras.
@@ -1952,7 +1958,7 @@ Stop! Oh no, that doesn't do it either.
 Simultaneous coherence in alpha waves and theta waves at the same time.
 
 [01:45:46] Art Bell:  
-Okay, and that's something you can look at with what machine? With a,
+Okay, and that's something you can look at with what machine? With a -
 
 [01:45:50] James V. Hardt:  
 Well, you measure the brainwaves and then you have to analyze it with a statistical process called coherence analysis. And basically, it says are the waves sort of in phase?
@@ -2003,7 +2009,7 @@ Yes. I've seen people come in with long lists of non-negotiable demands, heading
 And the marriage is cured. All right, Doctor James Hardt is my guest, and we're talking. Well, we're actually in a journey to the center of the mind. Stay right where you are. Phone lines open shortly.
 
 [01:49:42] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:50:24] Art Bell:  
 Indeed, so Dr. James Hardt is my guest on this night, and a rainy night in the desert. It is indeed. You have questions for him? That'll be coming up shortly. All you've got to do is stay planted. Once again, Dr. James Hardt, welcome back, Doctor. All right. Well, the audience has many, many questions, and so I'm tempted to do that shortly. But I do want to ask you first. I don't see that you have a book listed or anything. You certainly have a website, and so are you going to write a book?
@@ -2045,7 +2051,7 @@ Several times.
 Uh huh. And what exactly did you figure out from that? And how did you apply that then to what you're doing now?
 
 [01:52:23] James V. Hardt:  
-Well, I found out that there are major differences in the superconscious state of yogis than the state of Zen monks. In India, it's called samadhi, and in Japan, in the Zen tradition, it's called satori. Both are characterized by very high alpha, but with significant differences. A yogi in samadhi is gone to this world. You can bang cymbals in his ear, touch him with a branding iron, put his bucket in a- put his arm in a bucket of water for a half hour filled with ice. And his alpha just keeps going. It's like he's not there, and this goes along with the philosophy of yoga that all of four-dimensional space-time is an illusion, and there is a higher reality that you can get to with meditation.
+Well, I found out that there are major differences in the superconscious state of yogis than the superconscious state of Zen monks. In India, it's called samadhi, and in Japan, in the Zen tradition, it's called satori. Both are characterized by very high alpha, but with significant differences. A yogi in samadhi is gone to this world. You can bang cymbals in his ear, touch him with a branding iron, put his bucket in a- put his arm in a bucket of water for a half hour filled with ice. And his alpha just keeps going. It's like he's not there, and this goes along with the philosophy of yoga that all of four-dimensional space-time is an illusion, and there is a higher reality that you can get to with meditation.
 
 [01:53:09] Art Bell:  
 When he's not there, doctor, where is he?
@@ -2150,7 +2156,7 @@ I mean, we're talking about altered states, right?
 Well, yeah, but every great mystic and mystical teacher has said once, one after another after another, that that is not a useful path for 1 in 10,000.
 
 [01:58:05] Art Bell:  
-And that's what Doctor Hardt's
+And that's what Doctor Hardt's -
 
 [01:58:07] Caller 16 (Michael):  
 Right. And so, my question for him was: Has he done any research with people who were already doing healing work and PK stuff and remote viewing, and to see what the increase would be in their facility with these abilities?
@@ -2159,7 +2165,7 @@ Right. And so, my question for him was: Has he done any research with people who
 That's a superb question, Doctor.
 
 [01:58:28] James V. Hardt:  
-Yes.
+The answer is yes.
 
 [01:58:29] Art Bell:  
 Okay.
@@ -2177,7 +2183,7 @@ They have enhanced theta and delta waves.
 His question, though, directly was: When you take these people already involved in these disciplines, oh, for example, remote viewing,
 
 [01:58:54] James V. Hardt:  
-Yeah,
+Yeah.
 
 [01:58:54] Art Bell:  
 Are you able to assist them in even further enhancing their-
@@ -2201,7 +2207,7 @@ Yeah.
 Okay. About how much of our brain does the average person honestly use? I mean, I'm assuming that with instruments we really can see how much is being used, how much is active, yes?
 
 [02:00:18] James V. Hardt:  
-Yes. Well, and active in terms of you know sometimes an area will be active, but it's the way that it's active that determines the pattern of brain waves that determines what the brain is doing. You can take somebody and we increase the creativity of Stanford Research Institute scientists 50% in one week. Now,
+Yes. Well, and active in terms of you know sometimes an area will be active, but it's the way that it's active that determines the pattern of brain waves that determines what the brain is doing. You can take somebody and we increase the creativity of Stanford Research Institute scientists 50% in one week. Now -
 
 [02:00:41] Art Bell:  
 Wow!
@@ -2210,7 +2216,7 @@ Wow!
 How much of the brain were they using before? Well, that's only their creativity. What about if they did training to increase some of their remote viewing abilities or their psychic healing abilities?
 
 [02:00:50] Art Bell:  
-Yes,
+Yes.
 
 [02:00:50] James V. Hardt:  
 The range of abilities that can be enhanced by this technology are beyond our present ability to imagine.
@@ -2222,7 +2228,7 @@ All right, west of the Rockies, you're on the air with Dr. James Hardt. Hello. H
 Or the telephone did.
 
 [02:01:13] Art Bell:  
-For- Well, first time caller line, you're on the air with Dr. James Hardt. Hello.
+For- Well, first-time caller line, you're on the air with Dr. James Hardt. Hello.
 
 [02:01:17] Caller 17 (Doug):  
 Hi.
@@ -2273,13 +2279,13 @@ In other words, you don't want any other input, I guess.
 You don't want any other input. The brain is- If it's doing busy work of sensory signal processing.
 
 [02:03:00] Art Bell:  
-Right,
+Right.
 
 [02:03:00] James V. Hardt:  
 You can't go into the deeper states.
 
 [02:03:02] Art Bell:  
-Got it, got it. All right, first time caller line. You're on the air with Dr. James Hardt. Hello.
+Got it, got it. All right, first-time caller line. You're on the air with Dr. James Hardt. Hello.
 
 [02:03:08] Caller 18:  
 Hi, I'm wondering if your guest is familiar with the Hemi-Sync technology or Robert Monroe.
@@ -2426,13 +2432,13 @@ And so in their minds, they were holding on and not willing to let go.
 Oh well, now that's really interesting. At least in this case.
 
 [02:08:47] Art Bell:  
-They had all. Wait a minute. They had all had major surgery.
+They had all - wait a minute. They had all had major surgery.
 
 [02:08:50] James V. Hardt:  
 Uh-huh.
 
 [02:08:51] Art Bell:  
-And
+And -
 
 [02:08:51] James V. Hardt:  
 Nearly died.
@@ -2459,7 +2465,7 @@ And so, oh my God, we're losing this one. Oh, and then expletive deleted, explet
 Yeah, that's awful. I mean, I can just imagine lying on the operating table, and the last things you ever hear in your life are seven expletive deletions. You know, drop the damn thing! Oh no! All right, doctor, hold on. We're at the top of the hour. Doctor James Hardt is my guest. How are your alpha waves? So sounds fascinating. To a degree, but I don't like little places. I don't like little places.
 
 [02:11:31] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:12:13] Art Bell:  
 Music has a profound effect on me, and I bet many, if not most, of you too. And when I say that, I really mean it. It's an altered state when you really get into music. It's absolutely profound and an altered state. Saxophone, for example, can do that to me. I'm sure if they were measuring my brain while I was listening to a good sax like this, they'd see something different was going on, Doctor James Hardt. Back in a moment. There seems no end to what this process can do, but the question I think I have about it will be exemplified by the following. You said, Doctor, that you could take, for example, somebody who was about to get a divorce, put them through this, and at the end of it, they realize the original love they had for that person, and all is well again in the marriage. Right?
@@ -2483,7 +2489,7 @@ Yes.
 But couldn't it also have a different result? In other words, for example, somebody who was in a happy relationship, or so they thought, would have some realization while in this altered state that it's not for them at all, and come out and get a divorce?
 
 [02:14:00] James V. Hardt:  
-Well, we can speculate, in fact, but the results of the training are that it opens your heart, it enhances love, and I can think of only one instance, and it's almost a humorous instance, in which people in the training, a husband and wife decided to get divorced. Tell you the story if I may.
+Well, we can speculate, in fact, but the results of the training are that it opens your heart, it enhances love, and I can think of only one instance, and it's almost a humorous instance, in which people in the training, a husband and wife decided to get divorced. I'll tell you the story if I may.
 
 [02:14:19] Art Bell:  
 No, you may. I'd be interested. Yes.
@@ -2573,7 +2579,7 @@ Ah, hi. How are you doing, Art?
 Just fine, sir.
 
 [02:19:58] Caller 19:  
-That's great. Yes, I was just calling to find out if in these studies, if people can regress back and possibly prevent like health problems and actually be able to, and then you know in themselves so that they may live longer, and you know we hear tales that in future man is going to live longer in the first place.
+That's great. Yes, I was just calling to find out if in these studies, if people can regress back and possibly prevent like health problems and actually be able to, and then instill health in themselves so that they may live longer, and you know we hear tales that in future man is going to live longer in the first place.
 
 [02:20:28] Art Bell:  
 Well, thanks to medical science, we already are living longer now. But it is a valid question. We know our brains have an awful lot to do, doctor, with a lot of things, like my loss of weight when I wanted to, or gee, I guess we can do a lot of things, really. So, what about major? Let's say somebody had some very serious disease. Could they put a part of their brain to work that would actually have an effect on that disease? And if so, do you have any documentation of that happening?
@@ -2633,7 +2639,7 @@ But we can do a lot also with our minds. If you look at the Type A personality, 
 Some people, doctor, would call me cynical. Other people might look at me, for example, and say, "No, realistic." Now, is it not realistic to perhaps be somewhat cynical in today's world?
 
 [02:24:00] James V. Hardt:  
-Well, skeptical certainly,
+Well, skeptical certainly.
 
 [02:24:02] Art Bell:  
 Cynical even.
@@ -2771,10 +2777,10 @@ Yep, it's a mirror for the mind.
 A mirror for the mind. All right, hold on. Dr. James Hardt is my guest. From the high, soggy desert, I'm Art Bell.
 
 [02:33:33] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:14] Art Bell:  
-If only you believe as I believe. Well, I wonder how important belief is to this process. If somebody didn't believe, or perhaps was too cynical, would that be a big fat zero? In a moment, we'll ask Dr. Hardt once again, Dr. James Hardt. Dr. Hardt, I realize that the majority of the people you work with, obviously, I guess, are pretty much volunteers and people who want this experience. People who have perhaps even a certain expectation about what will happen. If somebody sufficiently cynical or not wanting to do this were subjected to it, what would happen?
+If only you believe as I believe. Well, I wonder how important belief is to this process. If somebody didn't believe, or perhaps was too cynical, would that be a big fat zero? In a moment, we'll ask Dr. Hardt. Once again, Dr. James Hardt. Dr. Hardt, I realize that the majority of the people you work with, obviously, I guess, are pretty much volunteers and people who want this experience. People who have perhaps even a certain expectation about what will happen. If somebody sufficiently cynical or not wanting to do this were subjected to it, what would happen?
 
 [02:35:13] James V. Hardt:  
 Very good question. During the break, I grabbed Webster's New World Dictionary to look up cynical, which means inclined to question the sincerity and the goodness of people's motives and actions, or even the value of living. Secondary definition is morose, sarcastic, and sneering.
@@ -2942,7 +2948,7 @@ Well, we have time payment programs. People can use credit cards, and also, like
 And the major cost involved in this now?
 
 [02:40:04] James V. Hardt:  
-Well, we have about a million dollars in technology. We've got computer programmers and engineers working continuously to upgrade both the software and the hardware. And to give you an idea, you know, if there's any people out there that would like to be trainers for this process,
+Well, we have about $1 million in technology. We've got computer programmers and engineers working continuously to upgrade both the software and the hardware. And to give you an idea, you know, if there's any people out there that would like to be trainers for this process -
 
 [02:40:19] Art Bell:  
 So you've got a lot of money in it now.
@@ -2984,7 +2990,7 @@ Doctor, do you think your process would have any effect, or could be used with a
 Ah, good question.
 
 [02:41:00] James V. Hardt:  
-I've worked with some blind people. One of the Zen masters that we trained was blind, and there are two options. And what I've done is to sit in a beanbag chair in the chamber next to the person, and when the scores come up, I read them. Alternatively, we could use voice synthesis.
+I've worked with some blind people. One of the Zen masters that we trained was blind, and there are two options. And what I've done is to sit in a beanbag chair in the chamber next to the person, and when the scores come up, I read them to him. Alternatively, we could use voice synthesis.
 
 [02:41:18] Art Bell:  
 Yes, I would think the process for a person who is not sighted might even be easier in a way. I mean, you did say that it's eyes wide shut, right?
@@ -2993,7 +2999,7 @@ Yes, I would think the process for a person who is not sighted might even be eas
 Yes, yes, yes.
 
 [02:41:31] Art Bell:  
-And so, so wouldn't they be less distracted by external stimuli than a sighted person?
+And so wouldn't they be less distracted by external stimuli than a sighted person?
 
 [02:41:42] James V. Hardt:  
 Yes, you do need to interact with the mood scale program, but that can be done by voice synthesis, or somebody can read the words to them, and then they can, you know, key in their answer.
@@ -3026,7 +3032,7 @@ All right. All right. No, that's a wonderful question, and really, I meant to co
 Well, many dementias have at their base cerebral vascular insufficiency, meaning reduced blood flow to the brain.
 
 [02:42:46] Art Bell:  
-Right,
+Right.
 
 [02:42:47] James V. Hardt:  
 And if you can learn alpha training, you're learning to increase the alpha. Now, this happens. For example, I've done some preliminary work with Parkinson's people, where they have theta and delta. Their brains are not getting enough alpha. They go into a dementia. There are Alzheimer's dementias. Now, we're not talking about a cure. We're talking about reversing temporarily some of the symptoms by increasing blood flow to the brain.
@@ -3035,7 +3041,7 @@ And if you can learn alpha training, you're learning to increase the alpha. Now,
 Okay, so I guess that's a yes. This would seem to be an area where well-documented work could be done.
 
 [02:43:23] James V. Hardt:  
-Oh yes,
+Oh yes.
 
 [02:43:24] Art Bell:  
 Because you've already got some sort of diagnosis, right?
@@ -3089,7 +3095,7 @@ Did it help you?
 It did at the time.
 
 [02:45:58] Art Bell:  
-Okay, well then that brings up this question, Doctor. That is, is this a lasting change? If somebody goes through a week of this, at fifteen grand or whatever it costs, is it a lasting change, or does it need to be renewed and enforced every now and then?
+Okay, well then that brings up this question, Doctor. That is, is this a lasting change? If somebody goes through a week of this, at $15,000 or whatever it costs, is it a lasting change, or does it need to be renewed and enforced every now and then?
 
 [02:46:18] James V. Hardt:  
 Well, the answer is yes and no. First of all, in all learning, your retention is a function of how much overlearning you do, and so two days is typically not going to be enough of just about anything. That's one of the reasons we do seven. If we could cram it into two days, we wouldn't plan seven. But in the federal grant, we actually had funding to do a six-month follow-up and a 12-month follow-up. And people with no clue. I mean, some I heard some of the ladies when they were leaving begging their technicians to tell them something they could do to keep this wonderful thing going. We were not allowed to even say meditate. We couldn't tell them anything. They just had to be thrown out on their own for a year.
@@ -3113,7 +3119,7 @@ Story away.
 Okay. This was a businessman. Actually, he was a venture capitalist, and he had had a very profound experience in his training. And thereafter, Cloud Seven on website. Okay. Best you know period of his life after his training in terms of his business, but he did something else that was very interesting. He was a Stanford MBA, and he was an electrical engineer. Very hot property in Silicon Valley, and so every two years he would come back for four-day tune-up, and he would have headhunters after him. Headhunters are recruiters where they were recruiting him for other businesses.
 
 [02:48:12] Art Bell:  
-Yes,
+Yes.
 
 [02:48:13] James V. Hardt:  
 And he would take the first two days to kind of get back into the alpha, and then on the third day he would one at a time review each one of the business offerings. He would live it out in his mind and see what his alpha scores were. And imagine, and you know, like okay, Western Regional Marketing Manager for Hitachi, and what kind of people would he talk to? What kind of projects? What kind of travel? And then he would see what his scores were.
