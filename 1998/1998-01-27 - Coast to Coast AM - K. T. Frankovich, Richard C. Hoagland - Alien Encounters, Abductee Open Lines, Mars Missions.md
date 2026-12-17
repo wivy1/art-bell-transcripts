@@ -233,7 +233,7 @@ I recall. Well, how's everything? I guess you were living like a king in Singapo
 Well, not here in Kyoto.
 
 [00:09:06] Art Bell:  
-I know. Quite expensive. Yes, it's quite a shock to your system, I'm sure.
+I know. It's quite expensive. Yes, it's quite a shock to your system, I'm sure.
 
 [00:09:12] Caller 3 (Norm):  
 Yes, I left Bangkok. It was 93 degrees. I got here. It was freezing.
@@ -242,7 +242,7 @@ Yes, I left Bangkok. It was 93 degrees. I got here. It was freezing.
 Freezing in Kyoto. Yes. Gee, what a shock to the system! Freezing, and it's costing you a fortune.
 
 [00:09:24] Caller 3 (Norm):  
-Yes, it is. I just wanted to say hello, and I missed your show like always. And I just want to put a plug in for Crane Company. I listen to my Sanjeen 303 every night.
+Yes, it is. I just wanted to say hello, and I missed your show like always. And I just want to put a plug in for Crane Company. I listen to my Sangean 303 every night.
 
 [00:09:35] Art Bell:  
 Do you really?
@@ -317,7 +317,7 @@ Neill.
 Yeah,
 
 [00:11:32] Art Bell:  
-I've heard the name. On Sightings and all that stuff, right?
+I've heard the name. He's on Sightings and all that stuff, right?
 
 [00:11:36] Caller 4 (Jason):  
 Well, he's just a. He's been. I've been talking to him through email, and it's interesting the stories that you know. He say that like these people that really do study this stuff and have actually had these experiences. It's really an X Files life: black helicopters and people living in their bushes and looking at you know looking them at night.
@@ -1187,7 +1187,7 @@ Maybe we should be revisiting the whole Cydonia question. It's astounding that T
 Well, it's even more astounding because there was a secret meeting at NASA headquarters last November 24th, and that's why Tom is making these very bold pronouncements.
 
 [01:16:44] Art Bell:  
-All right, hold tight. We'll be right back. Charles in Albuquerque, viente, viente in Spanish means come. It is the familiar or non formal friendly form of the word. In other words, come, friend. And so K. T. Frankovich was running along with somebody was saying there was something that was saying come, friend. Moment, coming up once again, Richard C. Hoagland, and we are going to discuss Cydonia, something very early and very dear to his research. And now, of course, the incredible news that apparently what is at Cydonia is not natural. This from Tom Van Flandern, who was so conservative on the issue, will ask why the sudden courage. Are you having arthritis pain, Hoagland, in Albuquerque? And you mentioned it at the top of this fax that you sent, Richard. The sudden courage of Van Flandern with regard to what is at Cydonia. Where is it coming from?
+All right, hold tight. We'll be right back. Charles in Albuquerque, viente, viente in Spanish means come. It is the familiar or non formal friendly form of the word. In other words, come, friend. And so K. T. Frankovich was running along with somebody was saying there was something that was saying come, friend. In a moment, coming up once again, Richard C. Hoagland, and we are going to discuss Cydonia, something very early and very dear to his research. And now, of course, the incredible news that apparently what is at Cydonia is not natural. This from Tom Van Flandern, who was so conservative on the issue, will ask why the sudden courage. Are you having arthritis pain, Hoagland, in Albuquerque? And you mentioned it at the top of this fax that you sent, Richard. The sudden courage of Van Flandern with regard to what is at Cydonia. Where is it coming from?
 
 [01:17:59] Richard C. Hoagland:  
 Well, you know, this is such a complex political situation. We have the State of the Union tonight. I have talked with David Oates a few minutes ago. I actually woke him up after you called me and wanted me to do something on this issue. And the very last statement that Clinton made at the end of the speech has a remarkable reference to NASA in the most amazing context. And as you obviously are aware, David is working on it tomorrow, and should probably have the entire speech done sometime the next day or so. And I would strongly recommend that we do something together on this because it's looking more and more like we have two realities here. We have the reality that we're seeing on CNN and in the joint you know House Senate State of the Union address, and then we have the real reality behind the scenes that everybody in the know knows about, except us, the American people who should know. And this release from NASA, which was run by Gannett today, based on a letter issued by the acting administrator of NASA for spaceflight on January ninth, is just another data point that the fix is in. The human race is effectively quarantined. And my model for what's going on is that we've had for many, many years, thirty years, Art, we've had the in-crowd, the deep level at NASA that knew the secrets, and then everybody else who didn't. And how can you possibly have an agency where a tiny group of people know crucial things and the rest don't? The answer is control of information, control of data. If you control the data and you only give the twenty or thirty thousand honest people pre-digested pap, the things that you want them to know,
@@ -1366,7 +1366,7 @@ It makes no sense at all, unless, as I keep saying, you know, and I sounded like
 Sure.
 
 [01:40:30] Richard C. Hoagland:  
-You know the leaks and all of that. There has been a quiet group of people, part of Enterprise, whose names we will reveal shortly, and who I would like to bring on as guests, who have been doing some stunningly important work, going through the archives, doing the grunt work on the photographs that we began looking at many years ago in NASA's own files, and they have turned up such astonishingly, incredibly impressive things that we're almost ready for prime time. And what I wanted to do when the next month or two after we really knew that we had a spacecraft giving us data was to do a show with you and simultaneously with the web, laying out what we know is there. I never imagined that we would be kicking it off, you know, tonight, with this announcement in the next, the last couple of days, that we have basically decided to stay at the shores, you know, not even venture into the deep ocean, and turn our backs on this idea of going back to the moon.
+You know the leaks and all of that. There has been a quiet group of people, part of Enterprise, whose names we will reveal shortly, and who I would like to bring on as guests, who have been doing some stunningly important work, going through the archives, doing the grunt work on the photographs that we began looking at many years ago in NASA's own files, and they have turned up such astonishingly, incredibly impressive things that we're almost ready for prime time. And what I wanted to do in the next month or two after we really knew that we had a spacecraft giving us data was to do a show with you and simultaneously with the web, laying out what we know is there. I never imagined that we would be kicking it off, you know, tonight, with this announcement in the next, the last couple of days, that we have basically decided to stay at the shores, you know, not even venture into the deep ocean, and turn our backs on this idea of going back to the moon.
 
 [01:41:32] Art Bell:  
 What has happened to us? I mean, what has happened to us?
@@ -1573,7 +1573,7 @@ Hit me with it.
 The boundary between Iraq and Kuwait.
 
 [01:53:54] Art Bell:  
-Well, I was close. Middle East, anyway. All right. Hold on, Richard. We'll be right back, and we are going to open lines if you have questions, the quarantine. We'll be right back. Shocked, almost wordless. David Oates facing a half million dollar lawsuit with regard to the destruction of his house. Richard C. Hoagland reporting to us that NASA plans to eliminate all Moon Mars projects manned, quarantined, virtually quarantined to Earth. Just a remarkable set of developments, and we're going to get phone lines open here shortly, and invite you to ask questions of Richard. I think sometimes he is best, as you all know, when he's pinned down a bit. Absolutely. Now to Richard C. Hoagland. Richard, you're back on the air again. What a morning! All right, you mentioned you have one more thing you want to get out before we go to calls.
+Well, I was close. Middle East, anyway. All right. Hold on, Richard. We'll be right back, and we are going to open lines if you have questions, the quarantine. We'll be right back. Shocked, almost wordless. David Oates facing a half million dollar lawsuit with regard to the destruction of his house. Richard C. Hoagland reporting to us that NASA plans to eliminate all Moon Mars projects manned, quarantined, virtually quarantined to Earth. Just a remarkable set of developments, and we're going to get the phone lines open here shortly, and invite you to ask questions of Richard. I think sometimes he is best, as you all know, when he's pinned down a bit. Absolutely. Now to Richard C. Hoagland. Richard, you're back on the air again. What a morning! All right, you mentioned you have one more thing you want to get out before we go to calls.
 
 [01:54:52] Richard C. Hoagland:  
 Yeah, it's very important to understand that all of this has to be viewed against the context of this political initiative that Steve Bassett and Stephen Greer and I and many others have been attempting in Washington vis-a-vis this White House and the model that Bassett has that I have disagreed with privately, you know, in a very you know good way. I mean, people can disagree and respect each other, of course, and keep going. And I keep trying to tell Steve, my dear friend Steve, that it's not a level playing field. And at some level, Stephen has to believe, in order to be effective in that weird world inside the Beltway in Washington, that it is a level playing field, that we're dealing with people who are politically naive and don't know the game, and if you simply educate them, they'll come to the quote correct decision. And so he was taking the lead because of certain you know developments here on this last minute effort to get to the president and get to the staff of the White House, as he described last night, a briefing sheet that basically laid out some options for the president to use in tonight's speech that would basically capture the imagination of the country and the world, and at least invite potential hearings with all these witnesses on the UFO front and on the NASA ET artifacts front to come and present their evidence in the next several months, and I gently kept telling him, Stephen, it ain't going to work because it's not a level playing field. Well, tonight, I have what I would consider to be compelling proof, David's reversals notwithstanding, that the fix is in, and it goes back to those lunar charts that we have been developing, the sky charts, the celestial programs from Redshift.
@@ -1636,7 +1636,7 @@ How's it going?
 Ah, it's fine.
 
 [01:59:14] Caller 6 (Sebastian):  
-Listen to you all the time at work. Two questions for Richard. First of all, I do like your show, and I've heard Richard a couple times. I have a computer, and that's how I listen to you because my radio doesn't pick up real well.
+Listen to you all the time at work. Two questions for Richard. First of all, I do like your show, and I've heard Richard a couple of times. I have a computer, and that's how I listen to you because my radio doesn't pick up real well.
 
 [01:59:25] Art Bell:  
 Thank you.
