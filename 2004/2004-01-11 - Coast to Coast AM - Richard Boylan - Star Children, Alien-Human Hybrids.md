@@ -606,7 +606,7 @@ That's a pretty good idea that guy had earlier about putting a microphone on a s
 Wouldn't that be cool?
 
 [00:37:35] Caller 10 (Chris):  
-That would be really cool if you'll listen to what Mars sounds like.
+That would be really cool to be able to listen to what Mars sounds like.
 
 [00:37:40] Art Bell:  
 No good on the moon because there's no atmosphere. But yeah, on Mars, I mean, why not? This, what would the sound of Mars be? Probably just.
@@ -728,7 +728,7 @@ The truth.
 All right. How what is that process? I mean, how? I guess you can't give it all away, but generally, what is the process? How do you validate?
 
 [00:48:34] Richard Boylan:  
-Well, first I check for their mental soundness. You know, as a psychologist, by education and training and many decades of experience, I know the signs to look for in that department. Then I look for the details of their account of what happened. By now, I have accumulated enough experience working with accounts that I know the various races involved, their behavioral patterns, the kinds of messages they give, the kind of craft they come in, typical durations of encounters, and a lot of details, right down to some of the insignia and uniforms and so forth. And when somebody gets too far out away from this and makes up stuff that neither I nor Dr. John Mack nor Dr. Leo Sprinkle or any of the other shall we say heavyweight people with lots and hundreds of cases under their belt and you know good scientific advanced training when they get outside of probably between the three of us we probably have anywhere between a fifteen hundred and three thousand case database. Now you figure that's a pretty good sample of everything that's going on, and when you get outside of that with a story that's way out left field from that, then I begin to think that this person may be making it up.
+Well, first I check for their mental soundness. You know, as a psychologist, by education and training and many decades of experience, I know the signs to look for in that department. Then I look for the details of their account of what happened. By now, I have accumulated enough experience working with accounts that I know the various races involved, their behavioral patterns, the kinds of messages they give, the kind of craft they come in, typical durations of encounters, and a lot of details, right down to some of the insignia and uniforms and so forth. And when somebody gets too far out away from this and makes up stuff that neither I nor Dr. John Mack nor Dr. Leo Sprinkle or any of the other shall we say heavyweight people with lots and hundreds of cases under their belt and you know good scientific advanced training when they get outside of probably between the three of us we probably have anywhere between a fifteen hundred and three thousand case database. Now you figure that's a pretty good sample of everything that's going on, and when you get outside of that with a story that's way out in left field from that, then I begin to think that this person may be making it up.
 
 [00:50:09] Art Bell:  
 All right, what about this? If there were really hybrids here, then I would guess that there would be a genetic giveaway. I mean, we've unraveled the human genome for the most part, and I know that you know we can look at it. The police have labs and they can make all kinds of determinations about your genetic makeup. So if we actually had hybrids here, shouldn't they be genetically detectable as such?
@@ -788,7 +788,7 @@ And dolphins do very high level too, which is another story we'll get into maybe
 Okay, I is there any? Do you have any indication, any idea of? I mean, we talk about Indigo Children, Star Children, and that's been going on. That talk has been going on for years. Presumably, the process has been going on for years. So we might have some Star Adults by now, or even more. Do you know where we are with that?
 
 [00:55:19] Richard Boylan:  
-Well, yeah, yeah. I use the label Star Seeds for the adults, Star Kids for the juveniles.
+Well, yeah, yeah. I use the label Star Seeds for the adults and Star Kids for the juveniles.
 
 [00:55:26] Art Bell:  
 Uh huh.
@@ -854,7 +854,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 That would be me. With me this evening, Doctor Richard Boylan, and we're talking about star children, and we're talking about why they're here. We're going to talk about what the motive is of those who are putting them here might be, and that motive, as the doctor suggested, might be right in front of our eyes. If you objectively look around you, and you look at the North Pole and the South Pole melting, the North Pole is virtually two-thirds melted. The South Pole is calving. I mean, it's just incredible what's going on. It's actually frightening. And then you get things like this from the journal Nature, the story that just broke over the weekend about climate change extinction. Talking about within 50 years, 25% of all animals and plants being gone from the planet. Then yes, we're not objectively we're not in good shape right now, Doctor. That's true. And you think that their intention is a benign one, that they're trying to help us with this.
 
 [01:04:31] Richard Boylan:  
-Yeah, and let me as long as we're blowing people's minds, let's finish the job here. I want to put this a little historical perspective because the typical take on the star visitor phenomenon is that you know one of their ships wandered around, crashed in '47, and they've been coming back ever since. This is a very telescope kind of vision of what contact between the nations out there and Earth has been like over time. The indigenous peoples all over the Earth hold in their oral traditions origin from the stars and the star people, and the star people say that same thing to people that they meet with currently. You know, in the last 50 years, the indications are also from anthropology that there is discontinuity in the evolution picture of primates to man. The missing link problem, if you will.
+Yeah, and let me as long as we're blowing people's minds, let's finish the job here. I want to put this in a little historical perspective because the typical take on the star visitor phenomenon is that you know one of their ships wandered around, crashed in '47, and they've been coming back ever since. This is a very telescope kind of vision of what contact between the nations out there and Earth has been like over time. The indigenous peoples all over the Earth hold in their oral traditions origin from the stars and the star people, and the star people say that same thing to people that they meet with currently. You know, in the last 50 years, the indications are also from anthropology that there is discontinuity in the evolution picture of primates to man. The missing link problem, if you will.
 
 [01:05:41] Art Bell:  
 Sure.
@@ -893,7 +893,7 @@ Indeed,
 In number of places in the world, who have a consensus on what this is about. So this is not just my prejudice or Leo Sprinkle's or John Mack's. This is hundreds of people who've got a consensus about what this is about.
 
 [01:11:55] Art Bell:  
-Yes. Yes. That's very true. But again, you know, we only know so much about this, and it may well be that as somebody who is our manipulator or a group that would be our manipulators, could have motives that we don't yet fully understand. That that has to be allowed for as at least a possibility. For example, we do seem to be a really neat planet. When you look back on planet Earth, it does seem unlike so many others, really green, lots of good oxygen still, no matter what we've done, lots of nice water and minerals, and it's a pretty decent place compared to most what you see out there. And maybe it's prized real estate.
+Yes. Yes. That's very true. But again, you know, we only know so much about this, and it may well be that as somebody who is our manipulator or a group that would be our manipulators, could have motives that we don't yet fully understand. That that has to be allowed for as at least a possibility. For example, we do seem to be a really neat planet. When you look back on planet Earth, it does seem unlike so many others, really green, lots of good oxygen still, no matter what we've done, lots of nice water and minerals, and it's a pretty decent place compared to most of what you see out there. And maybe it's prized real estate.
 
 [01:12:41] Richard Boylan:  
 Well, I think that's with all due respect, a kind of an Earth-centered viewpoint.
@@ -1199,7 +1199,7 @@ That would be a mild statement. Yes, he. And furthermore, he's kind of hanging o
 You might say he's twisting in the Vatican breeze.
 
 [01:53:09] Richard Boylan:  
-Yes, that would not be unfair characterization of it all. I had the pleasure of going over there, December of '02, and meeting with Monsignor Balducci, and he graciously took us upstairs to his house, and he lives within very easy eyeshot of the Vatican. And we had a very long evening of discussion. He was just finishing a paper he was writing on UFOs and the Star Visitors. How this is consistent with Church teachings. It doesn't represent any problem for the Church. It's not forbidden by the Bible or anything else. It's consistent with what, in fact, he'd spent a lot of time saying that the early church fathers, teachers and bishops and theologians said that there is life out there and that's not a problem. That God made all the people on all the planets, and if I may be colloquial, no big deal. You know, take a deep breath and live with it. This is not the kind of stuff you hear from your Sunday pulpit, but it is what Monsignor is being allowed to say in Italy. And may I say that the big man, Pope John Paul II, even on one occasion, squeaked out a comment of his own. He was asked during a audience by one of the people there, "Holy Father, but what about the extraterrestrials?" And his cryptic answer was, "We have to remember they are God's children too." He didn't say what extraterrestrials or, you know, they are of Satan. He just said we have to remember they're God's children too.
+Yes, that would not be an unfair characterization of it all. I had the pleasure of going over there, December of '02, and meeting with Monsignor Balducci, and he graciously took us upstairs to his house, and he lives within very easy eyeshot of the Vatican. And we had a very long evening of discussion. He was just finishing a paper he was writing on UFOs and the Star Visitors. How this is consistent with Church teachings. It doesn't represent any problem for the Church. It's not forbidden by the Bible or anything else. It's consistent with what, in fact, he'd spent a lot of time saying that the early church fathers, teachers and bishops and theologians said that there is life out there and that's not a problem. That God made all the people on all the planets, and if I may be colloquial, no big deal. You know, take a deep breath and live with it. This is not the kind of stuff you hear from your Sunday pulpit, but it is what Monsignor is being allowed to say in Italy. And may I say that the big man, Pope John Paul II, even on one occasion, squeaked out a comment of his own. He was asked during a audience by one of the people there, "Holy Father, but what about the extraterrestrials?" And his cryptic answer was, "We have to remember they are God's children too." He didn't say what extraterrestrials or, you know, they are of Satan. He just said we have to remember they're God's children too.
 
 [01:55:17] Art Bell:  
 Can you recall the occasion upon which he said that?
@@ -1289,7 +1289,7 @@ Well, that one is self published, so I am the principal source for that one. The
 Where and how? On your website, I guess.
 
 [02:06:29] Richard Boylan:  
-Yeah, yeah. You can go to the website. It'll say one of the links there says "Dr. Boylan's Books." Just go there, and it'll tell you just how to order.
+Yeah, yeah. You can go to the website, and it'll say one of the links there says "Dr. Boylan's Books." Just go there, and it'll tell you just how to order.
 
 [02:06:37] Art Bell:  
 Do you have any operators standing by at this hour, frothing at the mouth, waiting to take orders?
@@ -1679,7 +1679,7 @@ A huge amount of information about the Star Visitors, including a number of intr
 Okay,
 
 [02:40:22] Richard Boylan:  
-When you go there, you can see that descriptions of the various races, what the Native American other indigenous shamans have to say about the star nations among us. What some of the church people have to say. Lots of UFO information. Some of my research about bases that aren't supposed to exist but do on the southwest, using ET technology, and just a ton of stuff that anybody who goes there and says they're bored, I would have to feel their pulse.
+When you go there, you can see that descriptions of the various races, what the Native American and other indigenous shamans have to say about the star nations among us. What some of the church people have to say. Lots of UFO information. Some of my research about bases that aren't supposed to exist but do on the southwest, using ET technology, and just a ton of stuff that anybody who goes there and says they're bored, I would have to feel their pulse.
 
 [02:40:55] Art Bell:  
 So in other words, those who have been intrigued tonight, obviously many by the phones, really to follow up, do that. Go to Dr. Boylan's website, which is drboylan, D-R-B-O-Y-L-A-N dot com, and from there you can proceed to perhaps Labored Journey to the Stars, his book, and certainly you can begin to dive in if you're intrigued enough and find out more. Fair description, Doctor?
