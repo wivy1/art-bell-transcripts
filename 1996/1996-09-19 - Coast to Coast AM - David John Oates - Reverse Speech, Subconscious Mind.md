@@ -167,25 +167,19 @@ Yeah.
 What would be your first example?
 
 [00:14:06] David John Oates:  
-Well, let's start off with something fairly simple first. This is Bob Dole resigning from the Senate. Before I play this, let me just give a brief, just give me a brief technical description. Reverse. My claim is that reverse speech is a second form of communication. As the brain is constructing the sounds of speech, it's constructing it in such a way that two messages are communicated simultaneously, forward and backward. Now, reverse speech is also complementary. By complementary, I mean that that that the forward and reverse dialogues directly relate to to to each other. It will either confirm what's being said forward, or deny what was being said forward, or it will add extra extra information to what's being said forward.
+Well, let's start off with something fairly simple first. This is Bob Dole resigning from the Senate. Before I play this, let me just give a brief, just give me a brief technical description. Reverse. My claim is that reverse speech is a second form of communication. As the brain is constructing the sounds of speech, it's constructing it in such a way that two messages are communicated simultaneously, forward and backward. Now, reverse speech is also complementary. By complementary, I mean that the forward and reverse dialogues directly relate to each other. It will either confirm what's being said forward, or deny what was being said forward, or it will add extra information to what's being said forward.
 
 [00:14:54] Art Bell:  
-In other words, if somebody is lying, David, that is then denied in what's heard in reverse,
+In other words, if somebody is lying, David, that is then denied in what's heard in reverse?
 
 [00:15:00] David John Oates:  
-Correct. If
-
-[00:15:01] Art Bell:  
-Someone
-
-[00:15:02] David John Oates:  
-Is lying forwards, you will get the truth backwards. If someone is hiding information forwards, you will get that extra information in reverse.
+Correct. If someone is lying forwards, you will get the truth backwards. If someone is hiding information forwards, you will get that extra information in reverse.
 
 [00:15:09] Art Bell:  
-And if they're telling the truth,
+And if they're telling the truth?
 
 [00:15:11] David John Oates:  
-You will get the truth in reverse. Like this example on the the example I'm about to play you on Bob Dole, for example. You hear him resigning from from the from the Senate. So why don't I play that and have your listeners listen very carefully to what he's saying forwards?
+You will get the truth in reverse. Like this example on the example I'm about to play you on Bob Dole, for example. You hear him resigning from the Senate. So why don't I play that and have your listeners listen very carefully to what he's saying forwards?
 
 [00:15:29] Art Bell:  
 All right, fine. Fire away. By all means.
@@ -206,10 +200,10 @@ Okay, so let's say what I'm going to do is isolate a small section of this and p
 It's an honor.
 
 [00:16:04] David John Oates:  
-It's an honor. It's an honor. It's an honor. And that should, and that should, have been fairly
+It's an honor. It's an honor. It's an honor. And that should, and that should, have been fairly clear.
 
 [00:16:14] Art Bell:  
-Clear. So that was very clear. Yes, very clear. So he said three times, and you did it at three different speeds.
+So that was very clear. Yes, very clear. So he said three times, and you did it at three different speeds.
 
 [00:16:20] David John Oates:  
 Correct.
@@ -218,31 +212,34 @@ Correct.
 To demonstrate, in other words, that it is not just a speed, a function of speed.
 
 [00:16:25] David John Oates:  
-Oh, right. Correct. Yeah, I do that for several reasons. Yeah, because as you vary the speed, the sound doesn't change because all you're simply doing is reversing the syll syllables. You know, I also run run at three speed too because the sounds of reverse speed tend to sound different than normal forward speed. As a ham ray operator, you would know the sounds of single sideband. It sounds very, very, very similar to single sideband because essentially what you're doing is you are removing the conscious information from from speech by reversing the tape, and you're left with the side sidebands of speech.
+Oh, right. Correct. Yeah, I do that for several reasons. Yeah, because as you vary the speed, the sound doesn't change because all you're simply doing is reversing the syllables. You know, I also run it at three speed too because the sounds of reverse speed tend to sound different than normal forward speed. As a ham radio operator, you would know the sounds of single sideband. It sounds very, very, very similar to single sideband because essentially what you're doing is you are removing the conscious information from speech by reversing the tape, and you're left with the sidebands of speech.
 
 [00:17:04] Art Bell:  
-All right, well that's that's very believable. He said it's an honor, and I think that Bob Dole, no matter what you think of him, and there are many varied opinions, but he served honorably in the Senate.
+All right, well that's very believable. He said it's an honor, and I think that Bob Dole, no matter what you think of him, and there are many varied opinions, but he served honorably in the Senate.
 
 [00:17:14] David John Oates:  
 Oh, absolutely.
 
 [00:17:15] Art Bell:  
-And I'm sure that would have been his emotion as he gave that speech. Correct. He would have been feeling it's an honor, and that was quite clear.
+And I'm sure that would have been his emotion as he gave that speech.
+
+[00:17:19] David John Oates:  
+Correct.
+
+[00:17:19] Art Bell:  
+He would have been feeling it's an honor, and that was quite clear.
 
 [00:17:22] David John Oates:  
-Yeah. Well, these reversals are quite clear. I mean, the most amazing thing to me is that someone hasn't discovered this this before because they are occurring as clear as this once every five or ten seconds of speech. Well, now once again, it depends on the speech itself because the reverse speech is a right is a right brain hemisphere function. Forward speech is left brain, and reverse speech is right brain. So, so as speech becomes more emotionally charged, the speech reversals will increase quite dramatically. So you could have a left brain situation like a public media broadcast or a politician speaking, and you may only get reversals once every twenty or thirty seconds.
-
-[00:18:08] Art Bell:  
-But
+Yeah. Well, these reversals are quite clear. I mean, the most amazing thing to me is that someone hasn't discovered this before because they are occurring as clear as this once every five or ten seconds of speech. Well, now once again, it depends on the speech itself because the reverse speech is a right brain hemisphere function. Forward speech is left brain, and reverse speech is right brain. So as speech becomes more emotionally charged, the speech reversals will increase quite dramatically. So you could have a left brain situation like a public media broadcast or a politician speaking, and you may only get reversals once every twenty or thirty seconds.
 
 [00:18:08] David John Oates:  
-As soon as you go into normal, relaxed conversation or highly emotional speech, they will increase quite dramatically. And you know, we've done many tests. For example, I've just run a tape backwards, and I've just noted the percentages of speech reversal that that occur in in any given time frame. And you can get a fairly good indication of what type of speech it is it is coming from without knowing what's on the forward.
+But as soon as you go into normal, relaxed conversation or highly emotional speech, they will increase quite dramatically. And you know, we've done many tests. For example, I've just run a tape backwards, and I've just noted the percentages of speech reversal that occur in any given time frame. And you can get a fairly good indication of what type of speech it is coming from without knowing what's on the forward.
 
 [00:18:37] Art Bell:  
 Oh, that's fascinating. All right, why don't we do one more before the bottom of the hour?
 
 [00:18:43] David John Oates:  
-Okay. Well, actually, I just queued up. I just cued up a famous soundbite. I actually moved on to another one. This is Neil Armstrong taking his famous first words onto the moon. Obviously, a very highly emotional situation. All right. All right.
+Okay. Well, actually, I just cued up a famous soundbite. I actually moved on to another one. This is Neil Armstrong taking his famous first words onto the moon. Obviously, a very highly emotional situation. All right. All right.
 
 [00:18:56] Art Bell:  
 Neil Armstrong.
@@ -254,10 +251,10 @@ Neil Armstrong walking on the moon. Oh, son! Sorry, my computer just glitched fo
 All right.
 
 [00:19:04] David John Oates:  
-Get that back. No
+Get that back.
 
 [00:19:04] Art Bell:  
-Problem.
+No problem.
 
 [00:19:05] David John Oates:  
 Yeah.
@@ -269,13 +266,13 @@ All right. This is coming off a computer then.
 Correct.
 
 [00:19:08] Art Bell:  
-All right. Yes, correct.
+All right.
 
 [00:19:09] David John Oates:  
-I've got the two computers here, and I just draw on them all depending on what I have to do at the time. Okay. Okay. Would you believe Neil
+Yes, correct. I've got the two computers here, and I just draw on them all depending on what I have to do at the time. Okay.
 
 [00:19:19] Art Bell:  
-Armstrong won't speak?
+Okay. Would you believe Neil Armstrong won't speak?
 
 [00:19:21] David John Oates:  
 Neil Armstrong will not speak to us. So let's try it again.
@@ -295,17 +292,14 @@ Okay, now when he says his famous first word, that's one small step for man. Bac
 [00:19:45] Art Bell:  
 Ooh, really? Let me hear that.
 
-[00:19:47] David John Oates:  
-Oh
-
 [00:19:49] Art Bell:  
-My God. Oh, there's no doubt about it,
+Oh my God. Oh, there's no doubt about it.
 
 [00:19:57] David John Oates:  
-And that's fairly clear too. And that and that is fairly logical expression of his thought at the time as he stepped on the surface of the moon. He's he's obviously thinking about the future of humanity in space. Can
+And that's fairly clear too. And that is fairly logical expression of his thought at the time as he stepped on the surface of the moon. He's obviously thinking about the future of humanity in space.
 
 [00:20:12] Art Bell:  
-I? Can I? May I, David? Ask you to do one, make a request, special request. Neil Armstrong made a statement in the White House, right? I think about a year ago, which was a very famous, very intriguing statement about going to places that will amaze us when the veil of true, when the false veils are lifted.
+Can I? Can I? May I, David? Ask you to do one, make a request, special request. Neil Armstrong made a statement in the White House, right? I think about a year ago, which was a very famous, very intriguing statement about going to places that will amaze us when the veil of true, when the false veils are lifted.
 
 [00:20:37] David John Oates:  
 Oh yes, I've been trying to get hold of that speech actually.
@@ -317,7 +311,7 @@ Oh, all right, we'll see if we can find it for you. But if if you, boy, would I 
 I have got so many mysteries for you guys.
 
 [00:20:51] David John Oates:  
-I've been, I've been doing this for thirteen years.
+I've been doing this for thirteen years.
 
 [00:20:54] Art Bell:  
 I understand, David. Hold tight. David John Oates is my guest. Reverse speech is the topic. We'll be right back.
@@ -341,10 +335,10 @@ And now coming backwards, a man will spacewalk at three speed.
 Man will spacewalk. Man will spacewalk. Man will spacewalk. Yeah.
 
 [00:24:59] David John Oates:  
-And there's a very interesting thing about this example too. Was Neil Armstrong actually had a prepared script to say? He was supposed to say that's one small step for a man, but he got his lines wrong and said it's one small step for man instead. Now, had he said his prepared script, that speech reversal would not have occurred. So it's my contention that that his unconscious mind automatically switched his speech just prior him speaking to it, so the reversal could could appear.
+And there's a very interesting thing about this example too. Was Neil Armstrong actually had a prepared script to say? He was supposed to say that's one small step for a man, but he got his lines wrong and said it's one small step for man instead. Now, had he said his prepared script, that speech reversal would not have occurred. So it's my contention that his unconscious mind automatically switched his speech just prior to him speaking to it, so the reversal could appear.
 
 [00:25:33] Art Bell:  
-You know, I I don't know if it relates, but of course I do nothing but talk for five hours.
+You know, I don't know if it relates, but of course I do nothing but talk for five hours.
 
 [00:25:39] David John Oates:  
 Right.
@@ -359,25 +353,31 @@ Right.
 And I'm considering my next sentence or whatever. And there are many times when I will suddenly, though I meant to say one thing, absolutely, absolutely, something else comes out.
 
 [00:25:59] David John Oates:  
-Oh, absolutely, it happens all the time. How many times have you know you've been you've been talking to someone, for example, and you're thinking something, you are just about to say that, and then the other person in the room says it before you say it.
+Oh, absolutely, it happens all the time. How many times have you know you've been talking to someone, for example, and you're thinking something, you are just about to say that, and then the other person in the room says it before you say it.
 
 [00:26:13] Art Bell:  
 Oh yes.
 
 [00:26:14] David John Oates:  
-Because the reverse speech is a com commune communication process. We are all receiving the reversals of of of others all the time, and I maintain that is a lot of what human intuition is all about. We just get a gut sense. We know and feel there's more to what's being said than what's been said, and it's very common in reverse to see entire conversations backwards. People are actually communicating in reverse. It's that it's that second form of communi communication.
+Because the reverse speech is a communication process. We are all receiving the reversals of others all the time, and I maintain that is a lot of what human intuition is all about. We just get a gut sense. We know and feel there's more to what's being said than what's been said, and it's very common in reverse to see entire conversations backwards. People are actually communicating in reverse. It's that second form of communication.
 
 [00:26:46] Art Bell:  
 David, the politicians are going to have you killed. You know,
 
 [00:26:50] David John Oates:  
-I this will change the whole face of not just politics but the whole face of civilization once this once this hits because it essentially means the human mind is no longer private, and every secret that has ever been hidden is stored on tape somewhere back in the archives. People are going to go crazy because this will quite seriously propel society into a whole new age of truth and honesty. Because we now have
+I this will change the whole face of not just politics but the whole face of civilization once this hits because it essentially means the human mind is no longer private, and every secret that has ever been hidden is stored on tape somewhere back in the archives. People are going to go crazy because this will quite seriously propel society into a whole new age of truth and honesty. Because we now have no choice.
 
 [00:27:22] Art Bell:  
-No choice. All right, let's move to somebody who might thought to be not telling the truth. And of course, there's great controversy about the O.J. Simpson trial. Right. And I watched every minute of that trial, or very nearly so. I'm telling you, I was glued to it. And so this of intense interest, and you have some reversals, so to speak, on O.J. Simpson, don't you?
+All right, let's move to somebody who might thought to be not telling the truth. And of course, there's great controversy about the O.J. Simpson trial.
+
+[00:27:36] David John Oates:  
+Right.
+
+[00:27:37] Art Bell:  
+And I watched every minute of that trial, or very nearly so. I'm telling you, I was glued to it. And so this is of intense interest, and you have some reversals, so to speak, on O.J. Simpson, don't you?
 
 [00:27:51] David John Oates:  
-I have some stunning reversals on O.J. Simpson. O.J. Simpson is-I love doing his his reversals. He's so incon- incongruent. It it makes you laugh, you know. So let's start off with one. This is pretty much this is a fantastic example. Considering what I'm saying about reverse speech, in as simply that now all we need to do to find out what someone is thinking is to is to record their speech and run it backwards.
+I have some stunning reversals on O.J. Simpson. O.J. Simpson is-I love doing his reversals. He's so incongruent. It makes you laugh, you know. So let's start off with one. This is pretty much this is a fantastic example. Considering what I'm saying about reverse speech, in as simply that now all we need to do to find out what someone is thinking is to record their speech and run it backwards.
 
 [00:28:24] David John Oates:  
 Listen very carefully to what O.J. is saying forwards.
@@ -409,14 +409,23 @@ Turn a tape recorder on the next time you have an argument and play it back. You
 [00:29:02] David John Oates:  
 And backwards he says, I skinned them all.
 
-[00:29:07] O. J. Simpson (recording):  
+[00:29:07] O. J. Simpson (reversed recording):  
 I skinned them all. I skinned them all. I skinned them all.
 
 [00:29:12] David John Oates:  
-And what I and what I want to do now is just play it forwards and backwards, forwards and backwards at at the precise point where the reversal occurs. In essence, all we just turn a tape recorder on next time, and that is the exact word that caused that speech reversal to occur. So here it is: forwards, backwards, forwards, backwards.
+And what I want to do now is just play it forwards and backwards, forwards and backwards at the precise point where the reversal occurs. In essence, all we just turn a tape recorder on next time, and that is the exact word that caused that speech reversal to occur. So here it is: forwards, backwards, forwards, backwards.
 
 [00:29:33] O. J. Simpson (recording):  
-Just turn the tape recorder on the next time. Now it's getting tomorrow. Just turn the tape recorder on the next time. Now it's getting tomorrow.
+Just turn the tape recorder on the next time.
+
+[00:29:36] O. J. Simpson (reversed recording):  
+Now it's getting tomorrow.
+
+[00:29:37] O. J. Simpson (recording):  
+Just turn the tape recorder on the next time.
+
+[00:29:40] O. J. Simpson (reversed recording):  
+Now it's getting tomorrow.
 
 [00:29:42] David John Oates:  
 And there's O.J. Simpson. Quite stunning stuff, hey?
@@ -425,13 +434,13 @@ And there's O.J. Simpson. Quite stunning stuff, hey?
 Yes.
 
 [00:29:47] David John Oates:  
-Yeah, I've been dying to one of one of one of my fondest dreams is to see OJ face to face and play him these speech reversals and just see what his reaction I would love to do that.
+Yeah, I've been dying to one of my fondest dreams is to see OJ face to face and play him these speech reversals and just see what his reaction I would love to do that.
 
 [00:30:01] Art Bell:  
 I would love to see that.
 
 [00:30:03] David John Oates:  
-Yeah, I think that would be quite an amazing TV TV special.
+Yeah, I think that would be quite an amazing TV special.
 
 [00:30:07] Art Bell:  
 Yes. Well, he's busy now. He's going back to court again.
@@ -443,39 +452,45 @@ Yeah. Okay. So let's do some more on OJ.
 All right. Oh, absolutely.
 
 [00:30:13] David John Oates:  
-Yeah. One of the things you see in reverse speech is is past conversations repeated. So, for example, if I'm telling you something I said to someone a week a week ago, the the unconscious mind accesses that event, and if what you're saying forwards is not what was actually said, the speech reversal will say, in essence, what the real conversation was. So, in light of that, this is OJ talking forwards about what a lovely, compassionate man he is towards Nicole.
+Yeah. One of the things you see in reverse speech is past conversations repeated. So, for example, if I'm telling you something I said to someone a week ago, the unconscious mind accesses that event, and if what you're saying forwards is not what was actually said, the speech reversal will say, in essence, what the real conversation was. So, in light of that, this is OJ talking forwards about what a lovely, compassionate man he is towards Nicole.
 
 [00:30:48] O. J. Simpson (recording):  
-I mean, she had some very emotional issues with the men that she was involved with. She came to me. I don't think a woman would do that if she felt that this person was insensitive or abusive, and certainly not jealous or or possessive.
+I mean, she had some very emotional issues with the men that she was involved with. She came to me. I don't think a woman would do that if she felt that this person was insensitive or abusive, and certainly not jealous or possessive.
 
 [00:31:05] David John Oates:  
 And now we'll play it in reverse, and he says, "Damn, you're lost. Never see lovers."
 
 [00:31:10] Art Bell:  
-Wait a minute. Wait a minute. Say that again. Never see lovers.
+Wait a minute. Wait a minute. Say that again.
+
+[00:31:13] O. J. Simpson (reversed recording):  
+Never see lovers.
 
 [00:31:15] Art Bell:  
-No, no. I'm sorry. Never see lovers.
+No, no. I'm sorry.
 
-[00:31:18] Unknown Speaker 2:  
+[00:31:15] O. J. Simpson (reversed recording):  
+Never see lovers.
+
+[00:31:18] O. J. Simpson (reversed recording):  
 Never see lovers.
 
 [00:31:23] Art Bell:  
 All right, David. I missed it when you said what that was going to be. I missed it.
 
 [00:31:28] David John Oates:  
-Oh, I'm sorry. Okay, let's get back. No,
+Oh, I'm sorry. Okay, let's get back.
 
 [00:31:30] Art Bell:  
-No, no, no. In reverse. What What is it saying?
+No, no, no, no. In reverse. What is it saying?
 
 [00:31:33] David John Oates:  
 Damn, damn your lust. Never see lovers.
 
 [00:31:37] Art Bell:  
-All right. Now give me the give me the reverse playback of that again.
+All right. Now give me the reverse playback of that again.
 
-[00:31:42] Unknown Speaker 3:  
+[00:31:42] Unknown Speaker 2:  
 Okay.
 
 [00:31:53] Art Bell:  
@@ -499,7 +514,7 @@ Okay, now so damn it! You...
 [00:32:36] David John Oates:  
 Saying, Damn it! You see men. I give snow. Is snow a street name for cocaine? Damn it! You see men.
 
-[00:32:45] Unknown Speaker 3:  
+[00:32:45] Unknown Speaker 2:  
 I give snow.
 
 [00:32:48] Art Bell:  
@@ -592,7 +607,7 @@ All right.
 [00:36:54] David John Oates:  
 All right. So let's look at. We'll just look at a couple. First of all, let's look at the live commentary of the President Kennedy assassination in Dallas, Texas. This is a fascinating example because, like the Neil Armstrong, it's live and on the spot. So this is actually catching his actual thoughts as the shooting was occurring. All right. See here we have it forwards
 
-[00:37:18] Unknown Speaker 4:  
+[00:37:18] Unknown Speaker 3:  
 First. Boston Hospital. There has been a shooting. Boston Hospital has been advised to stand by for a severe gunshot wound. The
 
 [00:37:25] Unknown Speaker 1:  
@@ -613,7 +628,7 @@ Well, it sure does.
 [00:37:42] Unknown Speaker 1:  
 He shot bad.
 
-[00:37:45] Unknown Speaker 5:  
+[00:37:45] Unknown Speaker 4:  
 Hold it. Look
 
 [00:37:50] David John Oates:  
@@ -661,7 +676,7 @@ Right. Okay. We'll try this backwards. He says the killer was careful.
 [00:40:19] Unknown Speaker 1:  
 Yes. Yes. Yes. Yes. Yes.
 
-[00:40:25] Unknown Speaker 6:  
+[00:40:25] Unknown Speaker 5:  
 Yes.
 
 [00:40:26] David John Oates:  
@@ -811,7 +826,7 @@ Run it backwards at three speeds. Listen to very carefully and tell me what you 
 [00:52:01] Art Bell:  
 All right.
 
-[00:52:06] Unknown Speaker 7 (recording):  
+[00:52:06] Unknown Speaker 6 (recording):  
 Daddy loves. Daddy loves. Daddy loves.
 
 [00:52:13] David John Oates:  
@@ -868,7 +883,7 @@ All right, what have you got in good celebrities?
 [00:56:54] David John Oates:  
 Oh, goodly, I got some great ones. Let's go to let's go to Whoopi Goldberg first. Here she is. I'm just going to cue this one. Here she is talking about her latest movie, and she's asked why. Anyway, so let's so let's play. This is just coming online now. Yeah, I tend not to get into celebrities and politicians all that much, quite frankly, because most of my work is spent in my practice, and I normally have the TV going in the background. And if some interesting sound clip comes on, I whack it on. So here's Whoopi Goldberg.
 
-[00:57:32] Unknown Speaker 8 (recording):  
+[00:57:32] Unknown Speaker 7 (recording):  
 How much fun was this film then to do?
 
 [00:57:35] Whoopi Goldberg (recording):  
@@ -1156,7 +1171,7 @@ That's quite clear.
 [01:15:55] David John Oates:  
 Yes, that one's quite clear. Now, okay. Now listen to what the reporter says. This is now the reporter hears that and then responds forward.
 
-[01:16:03] Unknown Speaker 9 (recording):  
+[01:16:03] Unknown Speaker 8 (recording):  
 If a Republican Congress sent you legislation cracking down on abortion, would you sign it?
 
 [01:16:08] David John Oates:  
@@ -1165,7 +1180,7 @@ And backwards he says, I now see you will show them. So what he so what happens 
 [01:16:31] Art Bell:  
 I've got you.
 
-[01:16:33] Unknown Speaker 9 (recording):  
+[01:16:33] Unknown Speaker 8 (recording):  
 And I'll see doing the showman. And I'll see doing the showman. And I'll see doing the showman.
 
 [01:16:41] Art Bell:  
@@ -1207,7 +1222,7 @@ Yeah.
 [01:18:24] David John Oates:  
 Here we are.
 
-[01:18:26] Unknown Speaker 10 (recording):  
+[01:18:26] Unknown Speaker 9 (recording):  
 What's your celebration plan?
 
 [01:18:28] Bob Hawke (recording):  
@@ -1732,7 +1747,7 @@ You poor thing, you.
 [01:56:24] Caller 5 (Alan):  
 Oh, it's great. In Honolulu.
 
-[01:56:25] Unknown Speaker 11:  
+[01:56:25] Unknown Speaker 10:  
 What is?
 
 [01:56:26] Art Bell:  
@@ -1837,7 +1852,7 @@ Sing it to me. It
 [01:58:50] Caller 6 (Les):  
 It it has the, it kind of sounds like water dripping.
 
-[01:58:53] Unknown Speaker 12:  
+[01:58:53] Unknown Speaker 11:  
 Do do do do do do.
 
 [01:58:54] Art Bell:  
@@ -2830,7 +2845,7 @@ Yes, he did. Well, sometimes it is in metaphors. Sometimes it's quite clear, and
 [02:52:02] Caller 19 (Jane):  
 Yeah, that'd be fun.
 
-[02:52:03] Unknown Speaker 13:  
+[02:52:03] Unknown Speaker 12:  
 Okay,
 
 [02:52:04] Caller 19 (Jane):  
