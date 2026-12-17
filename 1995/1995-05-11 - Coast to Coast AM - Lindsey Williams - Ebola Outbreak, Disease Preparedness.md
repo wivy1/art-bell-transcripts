@@ -1170,13 +1170,13 @@ And on that note, hold on, we'll be right back.
 [02:04:44] Art Bell:  
 Good to be here. That's good bumper music for what we're doing, isn't it? Some of you will recognize that from Medicine Man, which was an absolutely incredible movie. Get a chance to go out and rent Medicine Man this this weekend. Look for it on the shelves of a video store. Medicine Man. It's about the rainforest and disease and cure, and it's fascinating.
 
-And we're talking about disease and trying to talk about cure. The subject is the Ebola virus. It's much easier to talk about the disease than it is the cure, because there isn't one. Well, at least there isn't one for nine out of ten. Maybe the occasional strong immune system, maybe the occasional who knows what factor, would save somebody exposed. In a moment, some criticism from my guest, and we'll see how he handles it. Lindsey Williams, are you there?
+And we're talking about disease and trying to talk about cure. The subject is the Ebola virus. It's much easier to talk about the disease than it is the cure, because there isn't one. Well, at least there isn't one for nine out of ten. Maybe the occasional strong immune system, maybe the occasional who knows what factor, would save somebody exposed. In a moment, some criticism for my guest, and we'll see how he handles it. Lindsey Williams, are you there?
 
 [02:05:45] Lindsey Williams:  
 Yes, Art.
 
 [02:05:46] Art Bell:  
-All right. Dear Art, you keep referring to your guest, Mr. Williams, as a researcher. It seems to me he does all his research with the New York Times bestseller list and USA Today. Jason in Chandler, Arizona. How do you respond?
+All right. "Dear Art, you keep referring to your guest, Mr. Williams, as a researcher. It seems to me he does all his research with the New York Times bestseller list and USA Today." Jason in Chandler, Arizona. How do you respond?
 
 [02:06:01] Lindsey Williams:  
 Well, the subject matter that we're dealing with tonight is something that only started up two days ago. As far as being a real, should I say, realistic? I mean, it's here for the first time. It's coming to being. Probably you remember, Art, last time that I was on your show. I was covering the total gamut of all of these new microbial mutations.
