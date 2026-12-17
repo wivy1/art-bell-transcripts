@@ -286,7 +286,7 @@ He did pay attention to it. But in any case, it wasn't viewed. Our book was not 
 Absolutely not. No.
 
 [00:31:05] Whitley Strieber:  
-And when they started writing their movie, I don't recall that. You know, there's a vice president in the movie who is very sort of anti global warming, et cetera, and so forth. But that was a choice that they made. Again, it wasn't a political choice. It was simply a fictional choice. But when the movie was being written, I don't think they were looking at as a political statement either.
+And when they started writing their movie, I don't recall that. You know, there's a vice president in the movie who is very sort of anti global warming, et cetera, and so forth. But that was a choice that they made. Again, it wasn't a political choice. It was simply a fictional choice. But when the movie was being written, I don't think they were looking at it as a political statement either.
 
 [00:31:33] Art Bell:  
 Well, you know, I can't tell everybody. I mean, this is a science fiction movie. It's not being proffered by those
@@ -652,7 +652,7 @@ Now, I'm not ready to say that we're alone in the entire universe. I just don't 
 A new version.
 
 [00:58:38] Guillermo Gonzalez:  
-Yes, we have twenty factors. If you remember the original version that Drake produced around 1960, had seven factors.
+Yes, we have twenty factors. If you remember the original version that Drake, Frank Drake, produced around 1960, had seven factors.
 
 [00:58:46] Art Bell:  
 It was okay. No, I didn't know there were actually seven factors.
@@ -872,7 +872,7 @@ Yeah, that the Drake Equation that we produced
 Yes.
 
 [01:14:57] Guillermo Gonzalez:  
-Is based completely just on straight science, without any kind of religious assumptions whatsoever, and using those assumptions, we came to the conclusion that life is extremely rare, and civilizations we may be the only one, or they may be extremely rare in the universe. Okay, that's based on just assuming that the universe is just material, and there is no design. But if it is design, if the universe really is designed, then that increases the odds for life, because then the designer could have created the conditions for life on other planets.
+Is based completely just on straight mainstream science, without any kind of religious assumptions whatsoever, and using those assumptions, we came to the conclusion that life is extremely rare, and civilizations we may be the only one, or they may be extremely rare in the universe. Okay, that's based on just assuming that the universe is just material, and there is no design. But if it is design, if the universe really is designed, then that increases the odds for life, because then the designer could have created the conditions for life on other planets.
 
 [01:15:36] Art Bell:  
 But wouldn't we, as earthlings, Professor, be inclined to view it that way, no matter what? In other words, conditions obviously are ideal for life. I'll certainly give you that and agree with you on the rare, rareness of Earth and that we are certainly privileged. But that doesn't necessarily all add up to creation. Our view of how neat and perfect everything is right now could be the simple function of evolution getting us here.
@@ -950,7 +950,7 @@ Yeah, consciousness, self-awareness, our beliefs, our free will, free choices.
 Huh. I never thought about it that way before.
 
 [01:21:54] Guillermo Gonzalez:  
-I'd recommend somebody, philosopher J.P. Moreland, who's written about this. If you maybe have him on one day, he would be a good one.
+I'd recommend somebody, philosopher J.P. Moreland, who's written about this. If you could maybe have him on one day, he would be a good one.
 
 [01:22:02] Art Bell:  
 But are there metaphysical aspects to your research, any at all, that you've run into?
@@ -1069,7 +1069,7 @@ Five, just five or six years. What a difference.
 Yeah.
 
 [01:34:28] Art Bell:  
-I'm willing to consider the possibility that we're not alone, but I don't know. Certainly, I can't prove that any more than I can prove that they are there. I still allow for that possibility, though strong possibility even that they are there or that they have even been here. I mean, there is some pretty impressive. I mean, for example, how did you process the information about Roswell?
+I'm willing to consider the possibility that we're not alone, but I don't know. Certainly, I can't prove that any more than I can prove that they are there. I still allow for that possibility, though, a strong possibility even, that they are there or that they have even been here. I mean, there is some pretty impressive. I mean, for example, how did you process the information about Roswell?
 
 [01:34:54] Guillermo Gonzalez:  
 Roswell.
@@ -1138,7 +1138,7 @@ Yeah.
 But again, that would of course shock you and cause you to begin to examine your own belief system.
 
 [01:38:28] Guillermo Gonzalez:  
-Oh, all my assumptions, of course, and I think everybody would. So, like I said, it wouldn't be that much of a problem for me because I am convinced the universe is designed, and so there's always the possibility then that it was designed, so that there would be other civilizations out there. But there's no empirical evidence that I find convincing. I find Fermi's paradox very powerful argument, for example.
+Oh, all my assumptions, of course, and I think everybody would. So, like I said, it wouldn't be that much of a problem for me because I am convinced the universe is designed, and so there's always the possibility then that it was designed, so that there would be other civilizations out there. But there's no empirical evidence that I find convincing. I find Fermi's paradox a very powerful argument, for example.
 
 [01:38:55] Art Bell:  
 What are the main objections to your thesis?
@@ -1228,7 +1228,7 @@ Yeah.
 Ah, you see, we live in this wonderful digital age where anything can be created. So I'm not sure anything short.
 
 [01:44:28] Guillermo Gonzalez:  
-No, that I would have to say that would have to be very credible witnesses. Would present that data, that evidence.
+No, that I would have to say that would have to be very credible witnesses who would present that data, that evidence.
 
 [01:44:35] Art Bell:  
 Do you get asked to speak frequently in front of groups like CSICOP? And
@@ -1474,7 +1474,7 @@ The beginning of civilization.
 Well, of the beginning of technological civilization.
 
 [02:05:00] Guillermo Gonzalez:  
-Compared to the duration of civilization so far, a civilized society, yes, technology is very young. And but again, if time is eternal and is the future, or at least very, very, very, very long. Then compared to that, if you're living now, or a thousand, or a million years from now, it still looks like you're right at the beginning.
+Compared to the duration of civilization so far, a civilized society, yes, technology is very young. And but again, if time is eternal into the future, or at least very, very, very, very long. Then compared to that, if you're living now, or a thousand, or a million years from now, it still looks like you're right at the beginning.
 
 [02:05:26] Art Bell:  
 I'm not sure that I can grasp that, but okay. East of the Rockies, you're on the air with Professor Gonzalez. Hello. Hello.
@@ -1645,7 +1645,7 @@ No, no, no, no. But see, I'm really open-minded. I love having these discussions
 Well, perhaps as a man who believes in God, you'd like to answer?
 
 [02:19:40] Guillermo Gonzalez:  
-Yeah. Well, first of all, let me say with regard to whether we should be more afraid or afraid if we were alone in the galaxy, I'd say we might be more afraid if we weren't alone. First of all, but I'd say look at the evidence for the non-materiality of the soul, or of the mind. Say, work by philosopher J. P. Moreland and neuroscientist Eccles, and also the quantum physicists who are convinced about the non-materiality of the soul or of the mind based on quantum physics, on the Copenhagen interpretation. They talk a lot
+Yeah. Well, first of all, let me say with regard to whether we should be more afraid or afraid if we were alone in the galaxy, I'd say we might be more afraid if we weren't alone. First of all, but I'd say look at the evidence for the non-materiality of the soul, or, sorry, of the mind. Say, work by philosopher J. P. Moreland and neuroscientist Eccles, and also the quantum physicists who are convinced about the non-materiality of the soul or of the mind based on quantum physics, on the Copenhagen interpretation. They talk a lot
 
 [02:20:17] Art Bell:  
 About non-locality.
@@ -2116,7 +2116,7 @@ Yes, they're demonic deceptions. That's another position I've heard. So there's 
 Okay. First time caller line. You're on the air with Professor Gonzalez. Hello.
 
 [02:46:15] Caller 11:  
-Hi. Hi. I have a couple comments on probability and empirical evidence that you've been talking about.
+Hi. Hi. I have a couple of comments on probability and empirical evidence that you've been talking about.
 
 [02:46:21] Art Bell:  
 Yes.
