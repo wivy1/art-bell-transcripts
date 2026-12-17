@@ -65,7 +65,7 @@ Uh huh. And so when you put that together with a lot of people reporting strange
 I know that's been an important factor for you, and I've seen earthquake predictions come true in those windows again and again and again and again.
 
 [00:07:40] Jim Berkland:  
-Well, let's just lay it out. I summarize it here on the last page of my latest newsletter, Syzygy. And if people would like to get a sample copy, they can, you know, send me a self-addressed envelope with a couple of bucks in it.
+Well, let's just lay it out. I summarize it here on the last page of my latest newsletter, Syzygy. And if people would like to get a sample copy, they can, you know, send me a self-addressed stamped envelope with a couple of bucks in it.
 
 [00:07:52] Art Bell:  
 All right.
@@ -113,7 +113,7 @@ We normally get around the world sixteen major quakes per year. This year so far
 Wow, that's some record. So, so, so, in other words, we're looking at your window, the biggest probably opportunity of the year from your point of view, and we're looking at Jack Coles'. May I understand more about what exactly is Jack Coles' monitoring? You said television interference of some kind.
 
 [00:11:52] Jim Berkland:  
-Yes, you remember the work of Stanford professor Tony Fraser-Smith, Doctor was doing some work for the military on communication with the naval submarines, nuclear submarines.
+Yes, you remember the work of Stanford professor Tony Fraser-Smith, Doctor Smith was doing some work for the military on communication with the naval submarines, nuclear submarines.
 
 [00:12:08] Art Bell:  
 Yes.
@@ -524,7 +524,7 @@ So, yes, yes, indeed.
 So we have to be persistent. My colleague at the U.S. Geological Survey. In fact, my mentor, Edgar Bailey, he said, "Jim, I don't know about this Syzygy thing you're dealing with, but you know you're never going to convince your severest critics. Your goal should be to outlive them or have your ideas outlive them." And I'm working on that.
 
 [00:40:01] Art Bell:  
-We're all watching on watching these days. All right, listen. Thank you for being on the program, Syzygy. The newsletter available. Just send a couple bucks,
+We're all watching these days. All right, listen. Thank you for being on the program, Syzygy. The newsletter available. Just send a couple bucks,
 
 [00:40:10] Jim Berkland:  
 Self-addressed stamped envelope. Otherwise, they won't get it.
@@ -872,7 +872,7 @@ All right,
 What I fear the most,
 
 [01:21:58] Art Bell:  
-Doctor, hold it right there. We're at the top of the hour. My guest is Doctor Tierno. He has a book. We'll tell you all about that book. But as I've mentioned to you, he acts as consultant to the Office of Attorney General of New York State, Department of Health of New York City, the NIH, Bethesda College of American Pathologists. Doctor Tierno is a member of New York City Mayor's Task Force on Bioterrorism. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
+Doctor, hold it right there. We're at the top of the hour. My guest is Doctor Tierno. He has a book. We'll tell you all about that book. But as I've mentioned to you, he acts as consultant to the Office of Attorney General of New York State, Department of Health of New York City, the NIH, Bethesda, College of American Pathologists. Doctor Tierno is a member of New York City Mayor's Task Force on Bioterrorism. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
 
 [01:24:41] Art Bell:  
 Dr. Philip M. Tierno Jr. among other things. Since 1977, for example, has been recognized as a biographer in consecutive editions to date of Who's Who, for his work in the field of microbiology. He'll be right back.
@@ -1043,7 +1043,7 @@ Well, I don't know if it's only them, but primarily it's they who are being look
 Huh.
 
 [01:50:05] Philip M. Tierno:  
-Interestingly, the prion is is is unique, as you pointed out, from every known germ in its structure and effects on people. In fact, not a full cell, and therefore, unlike viruses, which are primitive as they are, they contain no nucleic acids of any kind, and solely made up of proteins. It's interesting in that they're able to particularly attack the brain's axons and neurons, and they actually eat them to create sponge-like appearances. You might hear the term "spongiform encephalopathy." Yes, in fact, mad cow is called bovine spongiform encephalopathy.
+Interestingly, the prion is unique, as you pointed out, from every known germ in its structure and effects on people. In fact, not a full cell, and therefore, unlike viruses, which are primitive as they are, they contain no nucleic acids of any kind, and solely made up of proteins. It's interesting in that they're able to particularly attack the brain's axons and neurons, and they actually eat them to create sponge-like appearances. You might hear the term "spongiform encephalopathy." Yes, in fact, mad cow is called bovine spongiform encephalopathy.
 
 [01:50:49] Art Bell:  
 So it virtually turns your brain into a sponge.
@@ -1547,7 +1547,7 @@ So I would imagine if you develop an immune response, you're not going to carry 
 By the way, your books, "The Secret Life of Germs: Observations and Lessons from a Microbe Hunter," the hardback, and "Protect Yourself Against Bioterrorism," the softcover that you've got out right now, are both of these currently available at Amazon and the usual?
 
 [02:42:04] Philip M. Tierno:  
-`Amazon.com`, Barnes and Nobles, and available at most bookstores. You may have to ask for it. Sometimes they put it in the science section, so they put it off the you know front of the store.
+`Amazon.com`, Barnes and Noble's, and available at most bookstores. You may have to ask for it. Sometimes they put it in the science section, so they put it off the you know front of the store.
 
 [02:42:16] Art Bell:  
 Have you written this? I mean, you are a microbiologist. Have you written this so that people really, the average person, can understand what you're saying?
@@ -1607,4 +1607,4 @@ I hope you sell lots and lots of books, and I'm sure you will. Good night, sir.
 Thank you, and good night to you all.
 
 [02:47:22] Art Bell:  
-And that was Dr. Philip M. Tierno Jr. His books available at `Amazon.com` through my website link to his book, and you certainly may want to read "Protect Yourself Against Bioterrorism" or "The Secret Life of Germs." Sounds fascinating. From the High Desert, you know who I am. Tata.
+And that was Dr. Philip M. Tierno Jr. His book's available at `Amazon.com` through my website link to his book, and you certainly may want to read "Protect Yourself Against Bioterrorism" or "The Secret Life of Germs." Sounds fascinating. From the High Desert, you know who I am. Tata.
