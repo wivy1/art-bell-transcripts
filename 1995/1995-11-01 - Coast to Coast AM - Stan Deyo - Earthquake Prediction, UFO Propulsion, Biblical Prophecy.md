@@ -2066,7 +2066,7 @@ Well, since you let me read out my web page address over the air few minutes ago
 [02:22:35] Art Bell:  
 Yeah, see there you go. Amazing,
 
-[02:22:36] Unknown Speaker 1:  
+[02:22:36] Art Bell:  
 It
 
 [02:22:37] Art Bell:  
