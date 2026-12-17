@@ -1055,10 +1055,10 @@ It was not a narcotic.
 It did the opposite. It opened up my mind to the possibilities of everything. In fact, I moved out here to the desert to Joshua Tree, where I now live, originally because it was a UFO center. It was the place where you came to gaze at the stars at night and take a psychedelic to enhance that, which is unfortunate now because it cancels out any visions that I've had of lights moving across the sky at night, because I was stoned at the time. But it doesn't make any difference. I saw them. I know what I saw.
 
 [01:22:42] Art Bell:  
-You know what you saw. We're believe me. We're going to talk about that. By the way, I don't live all that far from you. I'm a little place called Pahrump, Nevada, which is just kind of like where you are, actually. Very serious desert, high desert, yeah. And it's also known. You know, I'm just right across the mountain range here from that place called Area 51. Oh yeah.
+You know what you saw. We're believe me. We're going to talk about that. By the way, I don't live all that far from you. I'm in a little place called Pahrump, Nevada, which is just kind of like where you are, actually. Very serious desert, high desert, yeah. And it's also known. You know, I'm just right across the mountain range here from that place called Area 51.
 
 [01:23:01] Eric Burdon:  
-Dun dun dun.
+Oh, yeah. Dun dun dun.
 
 [01:23:03] Art Bell:  
 Dun dun dun is right, and people see here things here all the time, and I've seen them too. And so you actually you came to the desert for that reason.
