@@ -36,7 +36,7 @@ Krsanna Duran.
 Ah, Krsanna Duran. Okay. Krsanna, let's. It's hard to know where to begin. First of all, I have never fully understood what the Mayan calendar is and how it differs from our calendar. So let us begin with the basics, because if I don't know, a lot of other people don't know either.
 
 [00:14:13] Krsanna Duran:  
-Okay. Well, going to start off. I've been. I started working with the Mayan concept in '92, after I got involved with José Argüelles's Dreamspell. The Dreamspell is not the Mayan calendar.
+Okay. Well, I'm going to start off. I've been. I started working with the Mayan concept in '92, after I got involved with José Argüelles's Dreamspell. The Dreamspell is not the Mayan calendar.
 
 [00:14:30] Art Bell:  
 What is it?
@@ -687,7 +687,7 @@ And we're and and it's subtle, and we know that somehow this planet is being ele
 Absolutely.
 
 [00:48:44] Krsanna Duran:  
-And it's the interplay between the two that create this whole system of planetary lie, or I won't say create it, but power it. And humans, their human body is a part of that. So when you're getting a dramatic shift in planetary environment of electrical and magnetic factors, you're going to get a corresponding shift in human behavior.
+And it's the interplay between the two that create this whole system of planetary life, or I won't say create it, but power it. And humans, their human body is a part of that. So when you're getting a dramatic shift in planetary environment of electrical and magnetic factors, you're going to get a corresponding shift in human behavior.
 
 [00:49:07] Art Bell:  
 Well, we sure are getting that.
@@ -1217,7 +1217,7 @@ Yeah, I do, kinda.
 All right, kinda. Go ahead.
 
 [01:14:53] Caller 4:  
-It's for your guest, and I'm wondering if she can think back. It's quite a few years ago, and see if anything significant was going on in this particular time. Would have been late October of 1978 in the Midwestern, something like that, you know, in the Michigan area. As far as UFO activities or anything like that.
+It's for your guest, and I'm wondering if she can think back. It's quite a few years ago, and see if anything significant was going on in this particular time. It would have been late October of 1978 in the Midwest or something like that, you know, in the Michigan area. As far as UFO activities or anything like that.
 
 [01:15:23] Art Bell:  
 Oh, good question, and I know why you're asking.
@@ -1328,7 +1328,7 @@ Oh, I'm from Eastern Long Island, out on the tip of Long Island near Montauk Poi
 Oh, yes.
 
 [01:24:10] Jane Bell:  
-I do want to thank everybody for the avalanche of faxes which have been pouring in, and I wish I could thank you all personally, but it's wonderful to know how much you love Art, and it's hard for me to call Art, and if I once in a while call him Trey, you'll understand that.
+I do want to thank everybody for the avalanche of faxes which have been pouring in, and I wish I could thank you all personally, but it's wonderful to know how much you love Art, and it's hard for me to call him Art, and if I once in a while call him Trey, you'll understand that.
 
 [01:24:29] Art Bell:  
 For the hour, go ahead and call me Trey. It doesn't matter.
@@ -1538,7 +1538,7 @@ I'm in Chandler, Arizona.
 Chandler. All right.
 
 [01:30:04] Caller 11:  
-I'm looking at her picture in your book right now. It's very attractive, woman.
+I'm looking at her picture in your book right now. She's a very attractive woman.
 
 [01:30:08] Jane Bell:  
 Thank you.
@@ -1962,7 +1962,7 @@ Sure,
 I hate them. All right, and when I was a teenager, he asked about the ladies.
 
 [01:42:56] Jane Bell:  
-He was always very popular with the girls. I won't say that he always. When he was younger, he didn't pay attention to them. But about the time he became Boy Scout, I think was about the time he- maybe it was the uniform.
+He was always very popular with the girls. I won't say that he always. When he was younger, he didn't pay attention to them. But about the time he became a Boy Scout, I think it was about the time he- maybe it was the uniform.
 
 [01:43:10] Art Bell:  
 It was, it was Kathy Jarrett, actually.
@@ -2208,7 +2208,7 @@ This is remarkable technology.
 Oh, fascinating!
 
 [01:52:01] Art Bell:  
-Going to have to remember not to pick my nose or scratch. First time calling the line. You're on the air with Ma Bell. Hi.
+Going to have to remember not to pick my nose or scratch. First time caller line. You're on the air with Ma Bell. Hi.
 
 [01:52:09] Caller 26 (Bob):  
 Hi. How you doing there, Art? All right. I don't think I'd ever get through to you. This is Bob in Tacoma.
@@ -2334,7 +2334,7 @@ Where it's very, very cold.
 Oh yeah, definitely. This is the coldest I've ever remember in my thirty-two years. But anyway, the main question I had to ask was, no matter how many women you ever have, who's your number one gal in your life? Would it be mom?
 
 [01:54:51] Jane Bell:  
-That's not a fair. No,
+That's not a fair question. No,
 
 [01:54:53] Art Bell:  
 That is not a fair
@@ -3261,7 +3261,7 @@ Yeah.
 Oh man.
 
 [02:17:48] Caller 41:  
-So I'm all through with the heater, trying to melt that out.
+So I'm out there with the heater, trying to melt that out.
 
 [02:17:50] Art Bell:  
 Keep your car alive. That actually that could do damage, serious damage to a car.
