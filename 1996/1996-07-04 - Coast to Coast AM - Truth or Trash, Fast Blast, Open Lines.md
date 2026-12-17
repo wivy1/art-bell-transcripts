@@ -3736,7 +3736,7 @@ Oh, see, that's mean spirited too. East to the Rockies, you're on the air.
 Yeah, all right. When's the next time you're going to be on AOL?
 
 [02:31:41] Art Bell:  
-Well, probably in about twenty minutes. West to the Rockies, you're on the air.
+Well, probably in about twenty minutes. West of the Rockies, you're on the air.
 
 [02:31:45] Caller 181:  
 Hey, Rocky, watch me pull a chupacabra out of my head.
