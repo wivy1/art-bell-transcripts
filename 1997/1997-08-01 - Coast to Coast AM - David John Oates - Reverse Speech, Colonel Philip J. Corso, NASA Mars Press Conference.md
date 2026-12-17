@@ -1810,7 +1810,7 @@ David, I have a few faxed questions that I consider to be good ones. Can I ask?
 Oh, sure. Let's go for it.
 
 [02:17:40] Art Bell:  
-All right, dear Art, fascinating. Please ask David if stammering is a cue for possible reverse speech. I swear that almost without fail, I've heard it in all the segments thus far.
+All right. "Dear Art, fascinating. Please ask David if stammering is a cue for possible reverse speech. I swear that almost without fail, I've heard it in all the segments thus far."
 
 [02:17:53] David John Oates:  
 Yes, absolutely correct. There's certain places where reversals will nearly always occur. One is status of stutters, sutters and stammers like that.
@@ -1828,10 +1828,10 @@ All right, you need to move your wire a little bit again.
 Oh, I'm sorry. Okay, it drags over the phone line. Oh, how's that?
 
 [02:18:32] Art Bell:  
-Just spiffy. Good morning, Mr. Bell. I was wondering if you could ask Mr. Oates if he has ever done any reversals on people with schizophrenia and retardation, and what he has found in that research.
+Just spiffy. "Good morning, Mr. Bell. I was wondering if you could ask Mr. Oates if he has ever done any reversals on people with schizophrenia and retardation, and what he has found in that research."
 
 [02:18:45] David John Oates:  
-I haven't done anything with the retardation. I've done a couple of schizophrenia. I'm fascinating studies. You will get two voices talking to each other. In one case, they were, yeah, and you're two completely different. You can tell the obvious difference in the two tonalities, and they're dialoguing with each other.
+I haven't done anything with the retardation. I've done a couple of schizophrenia. Fascinating studies. You will get two voices talking to each other. In one case, they were, yeah, and you're two completely different. You can tell the obvious difference in the two tonalities, and they're dialoguing with each other.
 
 [02:19:09] Art Bell:  
 Wow,
@@ -1840,7 +1840,7 @@ Wow,
 Just amazing stuff.
 
 [02:19:11] Art Bell:  
-All right, here's something from Prophecy Today, the newsletter, Mr. Bell. I am not certain that David has the answer to this question, but here goes. If reverse speech is occurring on a subconscious level, then is it possible that the uneasy feeling we get around some people is because subconsciously we know they're lying or shifty?
+All right, here's something from Prophecy Today, the newsletter. "Mr. Bell. I am not certain that David has the answer to this question, but here goes. If reverse speech is occurring on a subconscious level, then is it possible that the uneasy feeling we get around some people is because subconsciously we know they're lying or shifty?"
 
 [02:19:33] David John Oates:  
 Oh, sure, absolutely correct. We are all receiving the reversals of each other unconsciously all the time. It is a communication process. We are unconsciously hearing them and we are recognizing those messages as intuition or that gut feeling. I've got entire conversations running backwards.
@@ -2137,13 +2137,13 @@ Now, David, are you there?
 Yes, I am.
 
 [02:35:45] Art Bell:  
-It says here, dear Art, Alpha. Remember Alpha?
+It says here, "Dear Art, Alpha." Remember Alpha?
 
 [02:35:51] David John Oates:  
 Oh yeah.
 
 [02:35:51] Art Bell:  
-Alpha refers to the Alpha Proton X-ray Spectrometer on the Rover Sojourner.
+"Alpha refers to the Alpha Proton X-ray Spectrometer on the Rover Sojourner."
 
 [02:35:58] David John Oates:  
 Oh.
