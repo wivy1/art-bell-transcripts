@@ -725,7 +725,7 @@ Yes, I was able to leave the body.
 But I do that here. The difference is, of course, that I've got business all day long.
 
 [00:58:38] Albert Taylor:  
-But could have been a number of factors, but or it could have been the lack of tension, the lack of preparation. So when I tell people to do things, you don't get up and start doing all kinds of activities like working, preparing for a show, things like that. Right. So it really has a lot to do with relaxation. Now, if you were having a wonderful, relaxing time there, that is a major plus.
+There could have been a number of factors, or it could have been the lack of tension, the lack of preparation. So when I tell people to do things, you don't get up and start doing all kinds of activities like working, preparing for a show, things like that. Right. So it really has a lot to do with relaxation. Now, if you were having a wonderful, relaxing time there, that is a major plus.
 
 [00:58:58] Art Bell:  
 Oh, look, it was wonderful. I sat and I read Jon Krakauer's Into Thin Air about the Everest business. I was reading books, had time to do things that I don't have time to do when I'm doing the show during the week. It was a completely different atmosphere.
@@ -1082,7 +1082,7 @@ One hundred percent.
 And can you, like, could you go into the ocean and see what's down in the ocean? I mean, could you have a spotlight on? Could you see lighter?
 
 [01:28:51] Albert Taylor:  
-Well, okay. Now we're not talking about an optic nerve here. We're talking about sensory, let's say, senses that we don't have available to us from the physical body. That's right. Anywhere you can focus your thoughts on, you can go. Anywhere, underwater, outer space, the moon-anywhere you can focus your thoughts on, you can go.
+Well, okay. Now we're not talking about an optic nerve here. We're talking about sensory, let's say, senses that we don't have available to us in the physical body. That's right. Anywhere you can focus your thoughts on, you can go. Anywhere, underwater, outer space, the moon-anywhere you can focus your thoughts on, you can go.
 
 [01:29:12] Caller 13:  
 And there's one more. Can I go to places? Can I go to people that I don't know.
@@ -1094,7 +1094,7 @@ That's difficult because you have to care about them in some kind of way. If you
 Uh-huh.
 
 [01:29:26] Albert Taylor:  
-You're only going to go on what really has an emotional impact on you because that seems to be the only things that you can remember when you're out of body anyway.
+You're only going to go on what really has an emotional impact on you because that seems to be the only thing that you can remember when you're out of body anyway.
 
 [01:29:34] Caller 13:  
 Okay.
@@ -1106,7 +1106,7 @@ Or that you even care about.
 Okay.
 
 [01:29:38] Art Bell:  
-All right. Thank you. There. What happened to me was totally out of my control, and so an obvious question is.
+All right. Thank you. What happened to me was totally out of my control, and so an obvious question is...
 
 [01:29:46] Albert Taylor:  
 You went ballistic.
@@ -1262,7 +1262,7 @@ Hi. Hi, this is Jeff from Northern California, listening on KOH.
 Hi, Jeff.
 
 [01:39:42] Caller 15 (Jeff):  
-And great to talk to you, Al. Yes, sir. My question for you is kind of regards into your conversation with your I guess I wouldn't call her a dead aunt, but an aunt that passed from the physical plane. Does she have any perception of time, or does she have any perception of your life? Is she living in the physical plane, or did you only contact when you're in the astral plane?
+And great to talk to you, Al. Yes, sir. My question for you is kind of in regards to your conversation with your I guess I wouldn't call her a dead aunt, but an aunt that passed from the physical plane. Does she have any perception of time, or does she have any perception of your life? Is she living in the physical plane, or did you only contact when you're in the astral plane?
 
 [01:40:05] Albert Taylor:  
 Okay, well, time is an element of the physical.
@@ -1520,7 +1520,7 @@ Pretty good.
 Wondrous.
 
 [01:52:12] Caller 20 (Paul):  
-I had a question about when once you're entering sleep, you know the sometimes you start almost hallucinating before you actually enter sleep, and the mind can be really playful with you. And I wondered, I've been reading a lot of Carlos Castaneda, and he talks a lot about there's beings within our sleep, and how sometimes they can take your naive perceptions of going into sleep and kind of lure you in and take you places, and you're very intrigued and you're very entertained with it, but yet they will kind of somehow absorb your energy. I mean, I'm not really like a into the kind of new age like oh let your mind you know blah blah blah, but the it they talk about how you're influenced by these other beings, their souls or whatever, and I wondered how that could relate to some of the feelings of joy and everything. If you can get sucked in, and if that's a if that can be a negative thing, I know you talked a little bit about like your perception of negativity can be influenced or whatever. But are could there possibly be an exterior force kind of pulling you in? And if you get pulled in, can it have a negative effect on your reality during the your waking life?
+I had a question about once you're entering sleep, you know, sometimes you start almost hallucinating before you actually enter sleep, and the mind can be really playful with you. And I wondered, I've been reading a lot of Carlos Castaneda, and he talks a lot about there's beings within our sleep, and how sometimes they can take your naive perceptions of going into sleep and kind of lure you in and take you places, and you're very intrigued and you're very entertained with it, but yet they will kind of somehow absorb your energy. I mean, I'm not really like a into the kind of new age like oh let your mind you know blah blah blah, but the it they talk about how you're influenced by these other beings, their souls or whatever, and I wondered how that could relate to some of the feelings of joy and everything. If you can get sucked in, and if that's a if that can be a negative thing, I know you talked a little bit about like your perception of negativity can be influenced or whatever. But are could there possibly be an exterior force kind of pulling you in? And if you get pulled in, can it have a negative effect on your reality during the your waking life?
 
 [01:53:38] Albert Taylor:  
 Well, this is how I look at it, and through my experiences, is first of all I don't believe in a negative force. I don't believe in sucking me anywhere or doing anything to me because what I found out is that I'm very much on even terms with them. The only time a lot of things have happened to me now there are spirits out there who will play games with you? The only time I have really been, I'd say, a victim, if you want to call it that, is when I didn't know that we were very much on even ground. But since then, I don't have any negative experiences, and I'm not alone when I'm having these experiences. There is another, let's see, people call it a guide, a higher self, or they have numerous names for it. That is definitely there with you, monitoring your progress. So you are never alone, and you are never ever in danger of something doing something to you.
