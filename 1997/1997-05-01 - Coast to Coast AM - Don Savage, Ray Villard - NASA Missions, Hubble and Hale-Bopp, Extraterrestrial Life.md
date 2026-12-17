@@ -10,10 +10,10 @@ Geography scholars, Minnesota is east of the Rockies, and you're listening to AM
 [00:00:27] Art Bell:  
 From the high desert and the Great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many varied time zones, stretching from the Hawaiian and Tahitian island chains all the way east to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is coast to coast AM. I'm Art Bell. Good morning. Well, all right. In a moment, Don Savage from the public affairs, actually a public affairs officer, I guess, the Office of Space Science for NASA, and Ray Villard, public affairs officer for the Space Telescope Science Institute, are going to be my guests. In other words, folks, here comes NASA. It should be rather interesting. And so we'll get to all of that and a lot more throughout the night. Welcome to Open Line, unscreened, anything goes talk radio. Seven nine one one. That's 1-800-447-7911. Well, all right. Here we go. I'm going to read you first what began this, and then we will go to our guests. I received a letter, a two page letter by fax from NASA, and it says as follows: Dear Mr. Bell, the reason we're writing is to ask your help in setting the record straight on the subject of the Hubble Space Telescope's observations of Comet Hale-Bopp, which we learned was discussed by a guest on one of your recent programs. Apparently, the interview motivated a number of people to send faxes to NASA headquarters this week. Unfortunately, from reading many of the letters, it seems most of them were reacting based on incorrect information. We will send a copy of this letter to all those who left their addresses or phone numbers, but many didn't. So I'd appreciate it if you can let your listeners know the facts first. Most wrote that they were upset when your guest, that would be Richard Hoagland, my ad, said that Hubble has not been used to observe Hale-Bopp, or perhaps it had, but we were hiding the images. These accusations are totally false. Hubble has been used to observe Hale-Bopp a number of times since 1995, and the images have been widely available on the internet and have been in the news. I suppose it's a measure of how much people have come to appreciate Hubble's capabilities they look to it whenever something happens in space, but Hubble is far from the only instrument available to astronomers to study this comet. Most major discoveries made about Hale-Bopp, including the finding of organic molecules and the sodium tail, were made with ground-based observatories as well as other spacecraft. Hubble's major contribution has been to accurately measure the diameter of the nucleus, about 25 miles. Late last month, NASA put out a press release and a series of images when Dr. Harold Weaver of Johns Hopkins University, the principal scientist researching Hale-Bopp with Hubble, published his findings in the prestigious magazine Science. A number of newspapers and TV stations around the country reported. The press release and images are available widely on the internet. They provide a list. Another point some people asked about was the possibility of using Hubble, even though the comet is in the solar avoidance zone, that is within 50 degrees of the sun, as seen from Hubble's location in orbit around the Earth. In fact, one of the few disappointing aspects of this apparition, apparition rather, of Comet Hale-Bopp was its relatively poor viewing geometry. Hubble cannot normally view objects at angles closer than 50 degrees to the sun because of possible damage to the observatory. Hubble's pointing restriction can be relaxed somewhat under certain unusual circumstances. And Dr. Weaver had requested observation observations make that of Hale-Bopp during the first two weeks in March. However, a detailed analysis showed that Hale-Bopp would be visible to Hubble for about five minutes while the observatory was in Earth shadow and thus protected from sunlight. This was not enough time to make observations and slew the telescope back into a safe configuration prior to emerging into potentially damaging sunlight. Even if observations were attempted, no spectroscopy, I believe it is. Sorry guys, was possible because the new instruments installed during the servicing mission only a few weeks earlier were not yet ready to make astronomical observations. Thus, the prime scientific motivation for Hubble observations searching for new chemical species in the comet could not be achieved. As I have said before, many other observatories and spacecraft are observing Hale-Bopp, many with specialized instruments that Hubble doesn't have, and they are studying the comet right now. Now let's see if we can bring on Don Savage, the public affairs officer of the Office of Space Science, and Ray Villard, once again, public affairs officer for Space Telescope Science Institute. Gentlemen, are you there?
 
-[00:06:16] Unknown Speaker 2:  
+[00:06:16] Don Savage:  
 Yeah. Good morning.
 
-[00:06:18] Unknown Speaker 3:  
+[00:06:18] Unknown Speaker 2:  
 Good morning.
 
 [00:06:19] Art Bell:  
@@ -94,7 +94,7 @@ All right, Tom Van Flandern, astronomer, has a model, a theory, which suggests t
 [00:11:18] Ray Villard:  
 Models I've heard about for the nucleus. Again, talk of it as sort of a flying rubble pile.
 
-[00:11:23] Unknown Speaker 4:  
+[00:11:23] Unknown Speaker 3:  
 Yes.
 
 [00:11:23] Ray Villard:  
@@ -220,10 +220,10 @@ Yeah, and we certainly did that back in August.
 [00:20:22] Art Bell:  
 Well, you did. 1996. Yeah, you did. I listen, guys. We're at the bottom of the hour, and I've got to break away. Networks demand exact clockwork, so we'll get back to this right after the break. Relax, everybody, and we will be back. Don Savage and Ray Villard, both NASA people, are my guests. There'll be more from the High Desert. This is CBC.
 
-[00:20:59] Ross Mitchell:  
+[00:20:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
-[00:21:37] Ross Mitchell:  
+[00:21:37] Ross Mitchell (recording):  
 Now here again, Art Bell.
 
 [00:21:39] Art Bell:  
@@ -469,7 +469,7 @@ The the scientific position, I guess, is that we have a very limited data set. W
 [01:02:01] Art Bell:  
 Thing. Gee, looks like a face. Listen, I've got to ask you both to pause. We're once again at the bottom of the hour. Okay. I believe it was Dr. Goldin himself who has suggested that the public interest in the face on Mars may indeed, in fact, the way NASA proceeds in trying to examine it. In other words, public pressure, and and we'll ask about that, and more about the face on Mars when we return. This is CBC.
 
-[01:02:58] Ross Mitchell:  
+[01:02:58] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:03:23] Art Bell:  
@@ -663,10 +663,10 @@ That's both of us. of us. Yeah, and in fact I'd like to comment on that question
 [01:23:18] Art Bell:  
 If you come back. All right, good. It is an important one. My guests are Don Savage and Ray Villard, both from NASA. A very unusual opportunity to ask the people of NASA questions. Now I am going to try and open the phone lines. As you know, I've got a new phone system here, and so I trust that it will work properly. But when we come back, we will deal with the question of who would be told and when, and we'll try and get the phone lines open. Okay, that's the deal. I'm Art Bell, and from the High Desert, this is CBC.
 
-[01:24:01] Ross Mitchell:  
+[01:24:01] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC
 
-[01:24:28] Ross Mitchell:  
+[01:24:28] Ross Mitchell (recording):  
 Radio Network.
 
 [01:24:28] Art Bell:  
@@ -816,7 +816,7 @@ Yeah, I've heard about that and some other proposals as well to to try to by doi
 [01:49:59] Art Bell:  
 Yes,
 
-[01:49:59] Unknown Speaker 4:  
+[01:49:59] Unknown Speaker 3:  
 Yes.
 
 [01:49:59] Don Savage:  
@@ -942,7 +942,7 @@ All right, to both of you, thank you, and we will look forward to doing it again
 [02:04:32] Don Savage:  
 Thank you, sir.
 
-[02:04:35] Unknown Speaker 5:  
+[02:04:35] Unknown Speaker 4:  
 Okay, thank you, Art. Take care.
 
 [02:04:35] Art Bell:  
@@ -1179,7 +1179,7 @@ Yes.
 [02:29:27] Art Bell:  
 Yes. All right, stand by. We'll bring you back right after the break. This is CBC.
 
-[02:30:03] Ross Mitchell:  
+[02:30:03] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:31:01] Art Bell:  
