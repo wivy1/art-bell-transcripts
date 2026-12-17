@@ -881,13 +881,13 @@ KDWN Las Vegas. Want to take a ride? Call Art Bell from west of the Rockies at 1
 Ah, good morning, everybody. Let me give you an idea of what's coming up on future shows. Tomorrow night is going to be open lines with the exception of the first 30 minutes. Linda Moulton Howe has a report, a scientific report on our landing on an asteroid, the most incredible landing. That'll be 10:00 to 10:30, or in the first half hour of the show for other time zones. Followed by open lines, and we're going to talk about entities tomorrow night. I am now getting flooded with reports of people who work around MRI machines, MRI technicians, suddenly willing to come forward and talk about the fact that they see entities. They've seen things disappear. They've seen a lot of anomalous occurrences around MRI machines, which have gigantic electromagnetic fields. So we're going to talk in general about entities tomorrow night. Those who have dealt with them and have seen them. That'll be in open lines, and that'll be all but the first 30 minutes of the program. The following night, Thursday, is going to be consumed by in the first hour, Richard C. Hoagland on the new pictures of Mars, the face, and more. Actually, followed by a man I had on toward the end of my last reign, David Anderson, Doctor David Anderson, who's president of Time Travel Research Center and Association, and you know the way I feel about time travel. He's actually doing experiments in time travel, so he'll be quite a fellow to talk to. Then on Friday, we're going to speak with Doctor Melvin Morse, who has written a book about near death experiences, and actually may have some tapes for us on patients that he's been associated with. He'll have a lot to say about that. Next Monday it'll be Don Ecker, who publishes UFO magazine, and he's got some new pictures of the moon that will rock you back, and I'm certainly looking forward to that. Don Ecker, it's been a long time since I've talked to Don Ecker, so we will do that. And let me keep going here, just to give you an idea. Then the next night on Tuesday, we will talk with Brendan Cook and Barbara McBeath on from the. Let me see, what are they? The Ghost Investigators Society, the Ghost Investigators Society, and they are going to have electronic voice tapes for us. As a matter of fact, they're making up a special version of a CD with voices from beyond the grave that they actually have recorded. We'll have about 20 or 30 tracks for you. The night after that is Dr. Lorraine Day, and she'll be here talking about mad cow disease. And what she has written about mad cow disease scares the hell out of me. She wrote me a fax saying the following: saying Art, great to have you back. Art, there's another big cover up going on, and that's the mad cow epidemic. Listen to this, and it's related forms in pigs, sheep, chickens, and so forth, which she says will make AIDS seem like a day at the beach. And she goes on, but it's pretty scary stuff. Mad cow disease. Dr. Lorraine Day, well qualified to talk about it. Then on Thursday, a kind of a different show. It should be very, very interesting for a lot of you out there. I know a lot of you are hams or CBers, Or in some way have a license to operate something or another from the Federal Communications Commission. Riley Hollingsworth, who is the enforcer at the FCC, the Federal Communications Commission, has agreed to be a guest, and I'm going to be honored to have him here. So that's what's coming up. But in a moment, Major Ed Dames, the single most controversial remote viewer I think in the world, is going to tell us what it is. Here's a little information for you. Next week on Friday, I am now adding. I've had so many requests that next week Friday we will do Ghost to Ghost AM once again, that's next week. So that maps out the remainder of this week and next week for you. Just one more item. I know I'm holding Ed and holding you all up here, but Keith has returned to the website all of the UFO and alien photographs that we have collected over the years. They are back there as of tonight. So if you've never seen that collection, I think perhaps we have one of the best collections in the world of UFO photographs and alien photographs, and it's back up on the website as of right now, which is `www.artbell.com`. Also up there, some pictures. Bob, when I came back on the air, first night back on the air, Bob and Sue Crane went up to the network. Get this to take photographs of the technicians doing whatever they were doing and the staff up at Medford as the button was pushed. And I came back on the air. This guy takes a six-hour trip in his car to take a photograph of somebody throwing a switch. Anyway, those photographs are up there, and it's more than just throwing a switch. He got the whole staff or a large portion of the staff in photographs, as well as his own wife too. So those photographs are a whole bunch of new stuff on the website at `www.artbell.com` right now. Most importantly, this giant collection of UFO photographs and alien photographs that I think really, I guess, with as many years as we have been doing it, has no real competitor. I mean, there are websites, but we I'll tell you we've got some good stuff. All right. Once again, here is Major Ed Dames. Ed, come back. Welcome back. Indeed, you are. All right. I hate holding people in too much suspense. So you remote viewed IT or Ginger? What is it?
 
 [01:13:07] Ed Dames:  
-What do you think it is?
+What do you think it is, Art?
 
 [01:13:08] Art Bell:  
 All right. My best guess. You know, I've actually got it written down here. If I can find it, it's way back in my stuff. But I think that it's a personal transportation. All right, here it is. I just found it. Let me read you what I think it is. It stands for Inductance Transportation Vehicle, a neat little mobile gadget that may eliminate the need for cars in the future. However, if there are a large number of vehicles operating in the same area, it does require magnetic tracks to be installed to prevent the possibility of collisions of magnetic interference with other ITs. The breakthrough technology that runs the IT is Ginger, the geomagnetic inductance neutralizing gasoline engine replacement. This clean, quiet, inexpensive engine will be the real money maker, whether the IT becomes popular or not. It could be used extensively in defense, shipping, and many other industries. So that's the best explanation I've seen for it, or the one I liked when I read it. But there's a million of them. What's yours?
 
 [01:14:14] Ed Dames:  
-It indeed a personal transportation apparatus.
+It is indeed a personal transportation apparatus.
 
 [01:14:17] Art Bell:  
 Really?
@@ -896,7 +896,7 @@ Really?
 Yes, it is. You hold on to it and it goes. It takes you. It's very quiet. There's a whirring noise. It almost moves like a. There are parts of it that flex and parts of it that look like a slinky when it moves. It's like an amusement park ride, but it's unrestrained. It's extremely stable. You can't drop it like a motorcycle, as if it's gyro stabilized.
 
 [01:14:41] Art Bell:  
-Can you see whether you sit on it or whether you stand on it?
+Can you see whether you sit on it or whether you stand on it, or?
 
 [01:14:45] Ed Dames:  
 You can do either. It depends on how you make it. You can do. It can be. It can be made either way. But once you turn it on, it's extremely stable. It's like riding. Well, it's like has shades of a gyroscope and a yo-yo, very very stabilized and very quiet.
@@ -911,7 +911,7 @@ Actually, we didn't look at it that closely, but we have not. There's a possibil
 Is it as revolutionary as the hype is advertising?
 
 [01:15:41] Ed Dames:  
-I think it is. I think that it is. It essentially. Not the coup de grace necessarily to the combustion engine, but it's the beginning of the end for the combustion engine.
+I think it is. I think that it is. It essentially is not the coup de grace necessarily to the combustion engine, but it's the beginning of the end for the combustion engine.
 
 [01:15:53] Art Bell:  
 Well, there needs to be a beginning of the end for the combustion engine.
@@ -920,7 +920,7 @@ Well, there needs to be a beginning of the end for the combustion engine.
 I think we will all agree with you on that.
 
 [01:15:57] Art Bell:  
-So that we don't have a begin, you know, the beginning of the end if it has not already yet begun.
+So that we don't have a begin... you know, the beginning of the end if it has not already yet begun.
 
 [01:16:03] Ed Dames:  
 Yes.
@@ -938,7 +938,7 @@ Can you give me?
 You'll drop your jaw when you see it.
 
 [01:16:16] Art Bell:  
-Can you describe it beyond that? I mean, physically, does it look like a scooter? I've seen pictures on the web of a little single. It depicts a single wheeled scooter, and it's hard to imagine how that would be stable, but I've seen those photographs supposedly from a.
+Can you describe it beyond that? I mean, physically, does it look like a scooter? I've seen pictures on the web of a little single... it depicts a single-wheeled scooter, and it's hard to imagine how that would be stable, but I've seen those photographs supposedly from a.
 
 [01:16:37] Ed Dames:  
 It doesn't look like a. In that regard, it does not look like a scooter. It's fatter, much much fatter, and it has an ingenious number of parts, engineering parts. It has torsion bars, things like springs, and again, it has this slinky-like motion as it moves along, very quiet. Whirr and the whirr falls off, the whirr picks up again, that kind of thing, like a flywheel that that is translating energy into the wheels into the movement.
