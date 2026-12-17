@@ -131,7 +131,7 @@ Okay.
 The other thing, one of the other things they measured was some kind of spectrographic analysis of the colors of the material, and they determined that this piece had reached temperatures above 1 million degrees centigrade.
 
 [00:10:48] Art Bell:  
-That'd be the sun's temperature. Just about the center of the sun, million degrees, I believe.
+That'd be the sun's temperature. Just about the center of the sun. A million degrees, I believe.
 
 [00:10:53] Roger Leir:  
 So that's pretty hot. And now, physically, you could, without any laboratory, we did this many times. You could hold one end of it and dip it into just cold water, and the end that we you were holding got so cold that it would actually burn your fingers. You'd have to drop it.
@@ -161,7 +161,7 @@ However, I almost hesitate to say this on the air.
 No, go ahead.
 
 [00:12:28] Whitley Strieber:  
-But I have well hidden quite a bit of the material that Bill Mallow produced, the files that he produced on these things.
+But I have well hidden quite a bit of the material that Bill Mallow produced, of the files that he produced on these things.
 
 [00:12:37] Art Bell:  
 Oh, you do?
@@ -212,7 +212,7 @@ Well, you know, you dial in the URL, and usually, if you can't get it, you get a
 Right.
 
 [00:15:09] Roger Leir:  
-Well, you dial this URL, and the screen would go black. I mean, like night, black, no writing, no nothing. So you do it once, you figure, oh, there's something wrong with the machine. So I do it again, do it a couple times, and the screen goes black. Yeah, you know, I didn't know what was going on. That night, I got a call from Bill Mallow, and he sounded rather upset on the phone.
+Well, you dial this URL, and the screen would go black. I mean, like night, black, no writing, no nothing. So you do it once, you figure, oh, there's something wrong with the machine. So I do it again, do it a couple of times, and the screen goes black. Yeah, you know, I didn't know what was going on. That night, I got a call from Bill Mallow, and he sounded rather upset on the phone.
 
 [00:15:39] Art Bell:  
 Yes.
@@ -227,7 +227,7 @@ Silicon.
 I said, "What?" It's nothing but a piece of ordinary silicone.
 
 [00:15:57] Art Bell:  
-Now wait a minute, this man who had confirmed the isotope ratios earlier.
+Now wait a minute, this is a man who had confirmed the isotope ratios earlier.
 
 [00:16:00] Roger Leir:  
 Yes.
@@ -299,7 +299,7 @@ He has high-
 Knew a lot of secrets.
 
 [00:19:43] Art Bell:  
-Did he give you any idea what this gentle pressure consisted of?
+Did he give you any idea of what this gentle pressure consisted of?
 
 [00:19:47] Whitley Strieber:  
 Yeah, I had the impression that it came from the military. It came from friends of his in the military. I don't know exactly who they were, but it was pressure that he was not interested in. And basically, he just ignored it. But he wanted me to know that it was there.
@@ -407,7 +407,7 @@ And they're quite well known. They've been in business for some time, and-
 I know John Cosgrove perfectly well.
 
 [00:27:51] Roger Leir:  
-So anyway, they contacted me and wanted to do a story on a couple of things. One, of course, was implants, and they wanted to know if I had anything else. And I said, well, I hesitate to mention this, but there is a very interesting piece of material, and it's got you know quite a story to it, and perhaps I can get the wife of the deceased individual who I got it from to go on the air, and also I did not mention that Jesse Marcel Jr. looked at this piece, and he was also at the press conference, and he said that this looked like a piece of material which he called Bakelite because it was dark, and he claimed that his father brought all this material and laid it out on the kitchen floor, and this looked like a piece of the Bakelite material, and he said he had not seen it since he was twelve years old.
+So anyway, they contacted me and wanted to do a story on a couple of things. One, of course, was implants, and they wanted to know if I had anything else. And I said, well, I hesitate to mention this, but there is a very interesting piece of material, and it's got you know quite a story to it, and perhaps I can get the wife of the deceased individual who I got it from to go on the air, and also I did not mention that Jesse Marcel Jr. looked at this piece, and he was also at the press conference, and he said that this looked like a piece of material which he called Bakelite because it was dark, and he claimed that his father brought all this material in and laid it out on the kitchen floor, and this looked like a piece of the Bakelite material, and he said he had not seen it since he was twelve years old.
 
 [00:28:52] Art Bell:  
 I interviewed him. I recall that description actually.
@@ -455,7 +455,7 @@ Oh, what do you know? What do you know? I don't have the piece of material that 
 What do you mean, no answer?
 
 [00:30:50] Roger Leir:  
-There's no answer at the production company. So I call and call and call and call, and over a period of weeks, I finally don't get anybody. And I had a number that I had gotten originally that I was not calling. So I called that number, and a girl answers the phone, and I said, "Oh my gosh, I finally got somebody, a live person there." She laughed, thought that was funny. I said, "Is there anybody there still from the production staff of Proof Positive?" And she says, "Oh no, no, they're all gone. They're all." I said, "Well, where are they?" She says, "Oh, I don't have the slightest idea." But you know, the program was done, shot, which is not unusual, and I said, "Well, you know, you must have other people there." I said, "Haven't been able to getting an answer on the phone." She's, "No, there's nobody else here, only me." And I said, "You mean you have no other productions going on?" She's, "No, no, no, no, nothing, nothing happening, nothing going on." And I said, "Well, we have a problem." And she's, "What's that?" And I said, "Well, you know, I supplied a piece of material." She knew right away who I was, strangely too. This is Doctor Leir. Oh yes, hi, how are you? Anyway, I said, "I lent him a piece of material to test." I said, "I never got that back. I never got any of the scientific data, etc., etc., etc." And she says, "Oh, I'll put you in touch with this lady," and she gave me the phone number, and I called, and I didn't get an answer back for about three days. Finally, she called me back, and I said, you know, I told her what I was missing, and she says, okay. She says, I'll see what I can do. In the meantime, I was able to find out the name of the scientist at UCLA who did the testing on the piece.
+There's no answer at the production company. So I call and call and call and call, and over a period of weeks, I finally don't get anybody. And I had a number that I had gotten originally that I was not calling. So I called that number, and a girl answers the phone, and I said, "Oh my gosh, I finally got somebody, a live person there." She laughed. I thought that was funny. I said, "Is there anybody there still from the production staff of Proof Positive?" And she says, "Oh no, no, they're all gone. They're all." I said, "Well, where are they?" She says, "Oh, I don't have the slightest idea." But you know, the program was done, shot, which is not unusual, and I said, "Well, you know, you must have other people there." I said, "I haven't been able to get an answer on the phone." She's, "No, there's nobody else here, only me." And I said, "You mean you have no other productions going on?" She's, "No, no, no, no, nothing, nothing happening, nothing going on." And I said, "Well, we have a problem." And she's, "What's that?" And I said, "Well, you know, I supplied a piece of material." She knew right away who I was, strangely too. This is Doctor Leir. Oh yes, hi, how are you? Anyway, I said, "I lent him a piece of material to test." I said, "I never got that back. I never got any of the scientific data, etc., etc., etc." And she says, "Oh, I'll put you in touch with this lady," and she gave me the phone number, and I called, and I didn't get an answer back for about three days. Finally, she called me back, and I said, you know, I told her what I was missing, and she says, okay. She says, I'll see what I can do. In the meantime, I was able to find out the name of the scientist at UCLA who did the testing on the piece.
 
 [00:32:34] Art Bell:  
 And so you called him.
@@ -578,7 +578,7 @@ All right. Well, you've got a website, `alienscalpel.com`. You've got a phone nu
 That is correct. And if they have a credit card, they can get the book from the publisher, which is very simply info, I-N-F-O, at `truthseekersnetwork.com`.
 
 [00:39:45] Art Bell:  
-Yeah, you know, I had a piece. I still have a piece, and I don't say where it is either. And I must tell you, I had a lot of testing done on it, and the money for it, Linda Moulton Howe and myself split the costs of getting it tested. I mean, this doesn't it doesn't come from mid air. You've got if you've got a piece like this, you got to yank the money out of your own pocket to get the testing done, and it's not cheap.
+Yeah, you know, I had a piece. I still have a piece, and I don't say where it is either. And I must tell you, I had a lot of testing done on it, and the money for it, Linda Moulton Howe and myself split the costs of getting it tested. I mean, this doesn't it doesn't come from mid air. You've got if you've got a piece like this, you've got to yank the money out of your own pocket to get the testing done, and it's not cheap.
 
 [00:40:12] Roger Leir:  
 Exactly, and that's exactly what I've been doing since I started doing this until I my finances are not so good this morning.
@@ -790,7 +790,7 @@ So maybe there's a really good reason for the American natives to have a great d
 Right, and the thing is, in modern astronomical history, we have not seen the really big comets. I'm talking about the ones that stretch from the end of the sky to the other end of the sky, and they're blazing in the daylight sky.
 
 [00:58:36] Art Bell:  
-And by the way, I just had the movie run, and I saw exactly what you were talking about. I saw the comets pass. I saw something as it passed, and I sure as hell saw the full coronal discharge. Yeah, this is a fairly accelerated view, folks, of what happened, and it's taken by again the satellite we've got out. I think it's about a million miles out, and its sole job is to watch Sol Sun.
+And by the way, I just had the movie run, and I saw exactly what you were talking about. I saw the comets pass. I saw something as it passed, and I sure as hell saw the full coronal discharge. Yeah, this is a fairly accelerated view, folks, of what happened, and it's taken by again the satellite we've got out. I think it's about a million miles out, and its sole job is to watch Sol, the sun.
 
 [00:59:04] James McCanney:  
 Right,
@@ -937,7 +937,7 @@ New.
 But yes, but volcanism implies a process going inside that.
 
 [01:14:47] James McCanney:  
-Exactly, exactly, exactly. So, our and what I've been saying all along, our solar system is far more dynamic than this picture that we've been painted of, you know, it formed 4.5 billion years ago, and nothing has changed since then. But back to Planet X, I believe there are many Planet X objects. And let's define the word Planet X. Planet X is a term that goes back to the Middle Ages, used by astronomers in standard astronomy to define any object that has yet to be named or discovered. For example, when Neptune and Uranus had their orbits being pulled down, astronomers, the National Naval Observatory in Washington, had a 15-year study to look for the object that was pulling these planets down out of their-
+Exactly, exactly, exactly. So, our and what I've been saying all along, our solar system is far more dynamic than this picture that we've been painted of, you know, it formed 4.5 billion years ago, and nothing has changed since then. But back to Planet X, I believe there are many Planet X objects. And let's define the word Planet X. Planet X is a term that goes back to the Middle Ages, used by astronomers in standard astronomy to define any object that has yet to be named or discovered. For example, when Neptune and Uranus had their orbits being pulled down, astronomers, the National Naval Observatory in Washington, had a 15-year study to look for the object that was pulling these planets down out of their orbits.
 
 [01:15:40] Art Bell:  
 I have a question, Professor. This Planet X would it be defined? In other words, it's something that comes at perhaps I've been told 3,600-year intervals. Okay, so let me imagine that, and it makes a close swing by us, or at times close, at times not as close, but certainly it passes through our system. So this is like a rogue planet that's not attached to any sun. Well, when it passes through our system, what keeps it from getting captured by our sun and made into a planet, or colliding with one, or whatever?
@@ -1711,7 +1711,7 @@ Hey, Art. This is Carl. I'm listening to you on XM Satellite Radio channel 165.
 Yes, sir.
 
 [02:16:28] Caller 2 (Carl):  
-Truck driver, let me give you some air horn. Anyways, y'all were talking about the meteor showers, and I knew by listening to last night's show to be on the lookout for some meteors tonight. I saw one. It did not have any hang time at all. It fell like a stone straight down, and I was just wondering if you could ask your guest to see how many good stories about buildings being damaged by meteors and why we don't hear more about them and how often that happens.
+Truck driver, let me give you some air horn. Anyways, y'all were talking about the meteor showers, and I knew by listening to last night's show to be on the lookout for some meteors tonight. I saw one. It did not have any hang time at all. It fell like a stone straight down, and I was just wondering if you could ask your guest, does he have any good stories about buildings being damaged by meteors and why we don't hear more about them and how often that happens?
 
 [02:16:57] Art Bell:  
 And I'm wondering even how many. Okay, good question. How many even make it to the ground, percentage wise?
