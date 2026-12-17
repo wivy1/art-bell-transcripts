@@ -1835,7 +1835,7 @@ Well, we have to look at things from our side. Our side. In other words, if they
 Lot to fear.
 
 [01:56:42] Art Bell:  
-We have a lot fear, sure, and it would not be benign, not by our point of view,
+We have a lot to fear, sure, and it would not be benign, not by our point of view,
 
 [01:56:47] David B. Sereda:  
 Not by our standards. But on the other hand, if they do have an energy technology far beyond ours, and I believe we're close at understanding how their craft work, we're very close, and I believe John Hutchison, who is a friend of mine, also who is very close, also to understanding and true anti-gravity. In fact, Hutchison has been able to get steel disappear.
@@ -1910,10 +1910,10 @@ But then they would also listen to the blues and they listen to classical.
 You think so, huh?
 
 [02:00:20] David B. Sereda:  
-I think music tells would tell an extraterrestrial civilization just on its tonality if they couldn't understand our tonality.
+I think music tells would tell an extraterrestrial civilization just on its tonality if they couldn't understand our language.
 
 [02:00:27] Art Bell:  
-Well, then in that case, there's going to be one more rap song, and the death ray is going to shine.
+Tonality. Well, then in that case, there's going to be one more rap song, and the death ray is going to shine.
 
 [02:00:31] David B. Sereda:  
 Eminem is going to be the cause of us all.
@@ -1958,10 +1958,10 @@ And Zecharia Sitchin's work.
 Yes. So, so what convinced you that they are our creators?
 
 [02:02:43] David B. Sereda:  
-Well, I can't say that the particular ones who are visiting us right now. I've had a number of my own mystical experiences, but that's another subject. For myself, I'm convinced that there are certain extraterrestrials here who mean have the greatest intentions for. Aykroyd proposes the most logical way to do this, and that is to have a proper, you know, landing and form and exchange of information, rather than just coming in, slamming in, and abducting people without you know, permission. All right.
+Well, I can't say that the particular ones who are visiting us right now. I've had a number of my own mystical experiences, but that's another subject. For myself, I'm convinced that there are certain extraterrestrials here who mean have the greatest intentions for. Aykroyd proposes the most logical way to do this, and that is to have a proper, you know, landing and form and exchange of information, rather than just coming in, slamming in, and abducting people without you know, permission.
 
 [02:03:16] Art Bell:  
-Well, while we're on that subject, the premise proffered in Taken, that series on TV, and not just born there, but really taken from ufology, is that there is a tampering with our genetic structure going on, perhaps for their benefit, or if you are the half full glass of water kind of guy, then for our benefit, or maybe mutual benefit, or God knows what else. I mean, all kinds of possibilities. But they are tampering with, or changing everything's oriented toward reproduction. All the stories, reproduction, and genetic works. Now, where do you, what do you believe in that area?
+All right. Well, while we're on that subject, the premise proffered in Taken, that series on TV, and not just born there, but really taken from ufology, is that there is a tampering with our genetic structure going on, perhaps for their benefit, or if you are the half full glass of water kind of guy, then for our benefit, or maybe mutual benefit, or God knows what else. I mean, all kinds of possibilities. But they are tampering with, or changing everything's oriented toward reproduction. All the stories, reproduction, and genetic works. Now, where do you, what do you believe in that area?
 
 [02:04:07] David B. Sereda:  
 Well, okay. Let me just put myself in the perspective of the creator. If I don't mean the supreme creator of the universe, I mean perhaps those who biologically engineered us, or co-engineered us.
