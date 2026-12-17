@@ -5,7 +5,7 @@
 **Topics:** Extraterrestrial Contact, The Seres Agenda  
 
 [00:00:00] Art Bell:  
-Well, okay. I was not here last night, and there's a really good reason for that. I'm going to explain what's been going on as best I can. I guess first I should tell you all. I thought it was slightly common knowledge, but apparently not. I do my show from not the main house as I used to do years ago, for a very good reason or reasons. One is I have an eight-year-old daughter who's got her first crush. By the way, hope she didn't hear that, or she'll be jumping up and down. And her room is directly adjacent to my ham radio shack, which is where I used to do the radio program from. Now, instead, faced with wanting to do a program and not having, you know, I can't very well have a hundred decibels blasting out right next to where my daughter is. So, I have moved the studio to the we have a guest house, or what we call the guest house. Now it is just the studio house. All right, so I do it from our guest house, which is adjacent to our main house, and like our main house, is fully fenced. You know, everything is fenced in. Don't fence me in. I don't mind. Really, I don't. So here's the deal. Some. Or somebodies don't want me on the air. It's really as simple as that. Here's what's happened here since October 21st. I think most of you know about this. At about 10:30 or so at night during my show on October 21st, a person was observed by a neighbor of mine directly in front of my studio with a rifle, and he fired off several fast shots, fast rounds, either at or near my residence. Now, the next day, of course, we searched for brass, and none was recovered. We looked for holes in the house and didn't find any. So you know, it was like a warning, I guess. A full police report was filed. Many of my neighbors actually heard the shots. Only one of my neighbors actually saw the man with the rifle and was interviewed by the police, enabled to describe a dark car to the police, which drove quickly away after firing the shots. Anyway, the police spent a lot of time interviewing everybody involved. Interestingly, I was on the air at the time and didn't even hear the shots. That's what I mean by you know, I like my everything loud, so I didn't even hear them. Everybody else did. Then on November 18th, you don't know about this. At about 8:50 p.m., that would be actually that's incorrect. It'd be 7:50 p.m. 7:50 p.m. That that was just before I would leave the house to come to the studio. A call was made to my home, and a man's voice told me that if I went on the air that night, both myself and my family would be killed. But I did, in fact, go on the air that night. I was so angry. It was a blocked number, of course. AT and T tells me they cannot recover it, and even if they could, it's probably some phony number. But it was quite a serious call, but I was angry. I that night I was just so angry I couldn't see straight, and so I went on the air. That was the eighteenth of November. Now fast forward to the twenty third of November. The other night, last not last night, prior night at eight thirty five p.m. Always just before the show, right? We've got security lights all around both houses here, the main house and the guest house. Well, a security light in the rear of my guest house here Went on, and there's no reason for it to go on. So I grabbed a gun and went to the rear door. And this all happened very quickly. I observed a man crouch down near my studio window, but I couldn't make him out. Unfortunately, you see, the I've got like these double spotlights that shine out at 45 degree angles, and when I opened the rear door, the spotlights are right next to the rear door. So I was blinded by that light. My night vision shot all to hell. I think there are 150 watt floods aiming in two different directions. Right? That particular light. Well, it was right in my eye, directly at eye level. As I looked down the side of the house, I could see this guy crouched by my window, and I leveled the gun. You know, he took off immediately, and he was gone very quickly around the west side of the house, out toward the BLM land. Ah, but I've got to tell you, it was that close. I mean, when I hold my fingers together, it was that close. You know, normally when you hold a gun, you're taught not to put your finger on the trigger, right? You have it next to the trigger guard always. I was at the point where I had my finger on the trigger, and you know with the Glock, with one in the chamber, that was just a tiny squeeze, and off she'd go. And I might or might not have hit anything, including this jerk. So I was really, really, really, really shaken up. So what's been going on here is is kind of a personal. It's terrorism on a personal level, which has really caused a lot of grief for everybody involved. My wife and child have slept on the floor for three separate nights with all this going on, and obviously it makes doing a talk show really difficult, and then moreover, well, let's go back to Michio Kaku. I was really, really, really looking forward to that show, but because this occurred, you know, and again, a police report was done. They came out, looked for footprints and all that kind of stuff. I was so shaken that I don't even remember opening the show with Michio. I was like on automatic or something, and not doing very well at that. So there have been three major events that have occurred that you know have shaken everybody up, And it does making. I tell you, in the first twenty minutes, I don't even know what I said. I was told by my producer that I said somebody was on the property, and I don't remember saying that at all. I said no, I didn't, and I had to go back to the replay to even hear that. So there you go. I was beyond automatic, I guess, not even really knowing what I was saying. I was so shaken, and then the next day, you know, I had a long talk with myself, sort of. You know, I knew. I mean, it was close, as close as you can get. So he obviously made it to the west side of the house where the open BLM land is, and took off. But I came that close to shooting somebody, and the next day I realized that. I thought, " Oh God, what if I shot this guy?" So, you know, the implications of that are many. I mean, you could conceivably be charged, certainly, or maybe not if he had a gun. I don't know what he had; I didn't see. But I got close. I didn't do it, but I got close, and so the next day it hit me like a bomb. You know, I almost shot at somebody. I can't tell you how close it was. You know, after these first two events that have occurred-somebody with a rifle outside my house, someone telling me they're going to kill me and my family. You know, at that moment, you see somebody inside a fenced, marked area, and it is marked. You know, it's no trespassing all around, and pretty decent fence, as much as they will allow here. You know, your expectation is that this person sneaking up on you is wishing you ill in some way or another. So that is a little digest of what's been going on. Nevertheless, here I am tonight, and we'll do a show. Believe me, we will do a show. The network is closed for Thanksgiving. That doesn't mean you won't hear anything. There'll be replays, I think, for myself and other shows on the network. So we'll sort of be here, but we will be enjoying Thanksgiving with our families. Anyway, you know, when you have your wife and child on the floor for three nights, it gets your attention, and it certainly got mine. So that I hope that explains it. I hope that ends it. The security here is now fit for a king, or maybe a dictator. And anybody would be ill advised to further continue this. Whatever it is, we do actually have some people in mind who might do something like this. But without real evidence of it, obviously we're not going to make any allegations. So you know, life is interesting. Somehow it's always been interesting like this for me. Call that interesting. Okay, so news of the day, and there's a lot. Putin is sending these very high-class, high-tech air defense missiles to Syria. What will he do with them? Well, no doubt he'll shoot down anything that he likes that doesn't move. Particularly, I suppose, if it's Turkish. In a move raising the potential threat of a Russian NATO conflict, Russia said Wednesday it will deploy long-range air defense missiles to its base in Syria and destroy any target that may threaten its warplanes. Following the downing of a Russian military jet by Turkey, now I can't I've been saying this now for weeks. I can't tell you how damn dangerous this is. You've got Russian jets in the air. You've got a NATO country right there, Turkey. And remember, we're part of NATO. If NATO gets into a conflict with Russia, we are in a conflict with Russia. Understand? We are duty bound and treaty bound to defend Turkey if need be. So, with Russian planes all over Syria and apparently parts of Turkey, and American planes all over, and the rebels fighting Assad, and ISIS fighting virtually everybody, it is such a disaster, just waiting for that match to be lit off. You know, and that could be the beginning of World War Three. Don't kid yourself. If we get into a conflict, we meaning NATO, get into a conflict with Russia, then you can erase everything since the Cuban Missile Crisis, and we're right back in it again. The fallout from Paris continues. The occupancy rates at Paris hotels have plunged by more than thirty percent in the days since the attacks. So they're being hurt economically in Paris. There is no question about it. All right. So small groups of demonstrators are again gathering. I don't know if they're small at this hour. I would think that over the weekend, the protests in Chicago are going to grow and grow. I'm sure that most of you who watch or pay attention to the news have seen this young boy, who is carrying a small knife, get gunned down by the police. Seventeen-year-old, black kid. The cop who did it has been charged with first-degree murder. All of this happened a year ago, and there's very clear video of the incident, of the shooting, and they pumped sixteen bullets. This cop pumped sixteen bullets into this kid. This has to stop. You know, just it has to stop. I don't know what would cause that officer, other than you know, a murderous heart to do what he did. The kid was actually moving down the street, probably up to no good of some sort. But he was moving down the street, and he was actually moving away from the officers. The way I saw it, when the shooting began, so it's got to stop, you know, or something awful is going to happen in our own country. There's enough awfulness already out there. Now I'm going to give you a reason to go to my website `artbell.com`. Easy to get to `artbell.com`. There's a lot of interesting news up there. The first successful rocket return landing. Now, this is something that they've been trying again and again. And look who did it! A company called Blue Origin has put a rocket into space. They made three hundred twenty-nine thousand eight hundred thirty-nine feet, and then the rocket turned around, came back to Earth, and gently landed on its own butt. So, as many attempts have that have been made of this, you can see it up there on my website. It has finally been done. So, kind of like in the old science fiction movies where rockets did return and gently landed, they've done it. It has now been done. And then there's something else right below that. All of this below my guest information tonight. The rover on Mars has found ah, it's found a dome. You know, there's no other way to describe what's in this photograph other than a dome. It's a dome, a damn dome. So go up there, take a look at it yourself. There's no way on God's green Earth or God's red Mars that this dome could have just sprouted out of the ground naturally. There's nothing about it that looks natural. Take a good look. Let me know what you think. Some scientists speculating that Tabby's star is could be comets, and it could be, and a lot of other stories down below that. I mean, just story after story that will be of interest to you at `ArtBell.com`, and all that again, just down below. Tonight's guest info. Now let's talk about tonight's guest because it's going to be interesting. R. Scott Lemriel is a researcher and author who is very passionate about revealing hidden truth here on Earth and throughout the galactic, multi-dimensional universe. That's very ambitious indeed. In the past, Scott directed a weekly TV show exploring your spiritual life. That was in the Seattle area of Washington. Topics explored: out of body travel, past life recall, dream travel journeys along the past time track, journeys into parallel timelines and higher dimensions. Sounds like what we talk about here. Now, forty years of direct exploration and extraterrestrial contact-that's the keyword phrase here. Extraterrestrial contact inspired the writing of the Seres Agenda. He talks to a group called the Seres. In its final fourth edition, it contains a section that will assist the readers in safely exploring deliberately hidden truth about who they are and where they really came from. So, coming up in just a moment, R. Scott Lemriel, and we're going to talk about the Seres, what they have to say about everything, including all of us. You're listening to Midnight in the Desert. I'm Art Bell, raging in the night. Well, all right, Scott, welcome to the program.
+Well, okay. I was not here last night, and there's a really good reason for that. I'm going to explain what's been going on as best I can. I guess first I should tell you all. I thought it was slightly common knowledge, but apparently not. I do my show from not the main house as I used to do years ago, for a very good reason or reasons. One is I have an eight-year-old daughter who's got her first crush. By the way, hope she didn't hear that, or she'll be jumping up and down. And her room is directly adjacent to my ham radio shack, which is where I used to do the radio program from. Now, instead, faced with wanting to do a program and not having, you know, I can't very well have a hundred decibels blasting out right next to where my daughter is. So, I have moved the studio to the we have a guest house, or what we call the guest house. Now it is just the studio house. All right, so I do it from our guest house, which is adjacent to our main house, and like our main house, is fully fenced. You know, everything is fenced in. Don't fence me in. I don't mind. Really, I don't. So here's the deal. Some. Or somebodies don't want me on the air. It's really as simple as that. Here's what's happened here since October 21st. I think most of you know about this. At about 10:30 or so at night during my show on October 21st, a person was observed by a neighbor of mine directly in front of my studio with a rifle, and he fired off several fast shots, fast rounds, either at or near my residence. Now, the next day, of course, we searched for brass, and none was recovered. We looked for holes in the house and didn't find any. So you know, it was like a warning, I guess. A full police report was filed. Many of my neighbors actually heard the shots. Only one of my neighbors actually saw the man with the rifle and was interviewed by the police, enabled to describe a dark car to the police, which drove quickly away after firing the shots. Anyway, the police spent a lot of time interviewing everybody involved. Interestingly, I was on the air at the time and didn't even hear the shots. That's what I mean by you know, I like my everything loud, so I didn't even hear them. Everybody else did. Then on November 18th, you don't know about this. At about 8:50 p.m., that would be actually that's incorrect. It'd be 7:50 p.m. 7:50 p.m. That that was just before I would leave the house to come to the studio. A call was made to my home, and a man's voice told me that if I went on the air that night, both myself and my family would be killed. But I did, in fact, go on the air that night. I was so angry. It was a blocked number, of course. AT and T tells me they cannot recover it, and even if they could, it's probably some phony number. But it was quite a serious call, but I was angry. I that night I was just so angry I couldn't see straight, and so I went on the air. That was the eighteenth of November. Now fast forward to the twenty third of November. The other night, last not last night, prior night at eight thirty five p.m. Always just before the show, right? We've got security lights all around both houses here, the main house and the guest house. Well, a security light in the rear of my guest house here Went on, and there's no reason for it to go on. So I grabbed a gun and went to the rear door. And this all happened very quickly. I observed a man crouch down near my studio window, but I couldn't make him out. Unfortunately, you see, the I've got like these double spotlights that shine out at 45 degree angles, and when I opened the rear door, the spotlights are right next to the rear door. So I was blinded by that light. My night vision shot all to hell. I think there are 150 watt floods aiming in two different directions. Right? That particular light. Well, it was right in my eye, directly at eye level. As I looked down the side of the house, I could see this guy crouched by my window, and I leveled the gun. You know, he took off immediately, and he was gone very quickly around the west side of the house, out toward the BLM land. Ah, but I've got to tell you, it was that close. I mean, when I hold my fingers together, it was that close. You know, normally when you hold a gun, you're taught not to put your finger on the trigger, right? You have it next to the trigger guard always. I was at the point where I had my finger on the trigger, and you know with the Glock, with one in the chamber, that was just a tiny squeeze, and off she'd go. And I might or might not have hit anything, including this jerk. So I was really, really, really, really shaken up. So what's been going on here is is kind of a personal. It's terrorism on a personal level, which has really caused a lot of grief for everybody involved. My wife and child have slept on the floor for three separate nights with all this going on, and obviously it makes doing a talk show really difficult, and then moreover, well, let's go back to Michio Kaku. I was really, really, really looking forward to that show, but because this occurred, you know, and again, a police report was done. They came out, looked for footprints and all that kind of stuff. I was so shaken that I don't even remember opening the show with Michio. I was like on automatic or something, and not doing very well at that. So there have been three major events that have occurred that you know have shaken everybody up, And it does making. I tell you, in the first twenty minutes, I don't even know what I said. I was told by my producer that I said somebody was on the property, and I don't remember saying that at all. I said no, I didn't, and I had to go back to the replay to even hear that. So there you go. I was beyond automatic, I guess, not even really knowing what I was saying. I was so shaken, and then the next day, you know, I had a long talk with myself, sort of. You know, I knew. I mean, it was close, as close as you can get. So he obviously made it to the west side of the house where the open BLM land is, and took off. But I came that close to shooting somebody, and the next day I realized that. I thought, "Oh God, what if I shot this guy?" So, you know, the implications of that are many. I mean, you could conceivably be charged, certainly, or maybe not if he had a gun. I don't know what he had; I didn't see. But I got close. I didn't do it, but I got close, and so the next day it hit me like a bomb. You know, I almost shot at somebody. I can't tell you how close it was. You know, after these first two events that have occurred-somebody with a rifle outside my house, someone telling me they're going to kill me and my family. You know, at that moment, you see somebody inside a fenced, marked area, and it is marked. You know, it's no trespassing all around, and pretty decent fence, as much as they will allow here. You know, your expectation is that this person sneaking up on you is wishing you ill in some way or another. So that is a little digest of what's been going on. Nevertheless, here I am tonight, and we'll do a show. Believe me, we will do a show. The network is closed for Thanksgiving. That doesn't mean you won't hear anything. There'll be replays, I think, for myself and other shows on the network. So we'll sort of be here, but we will be enjoying Thanksgiving with our families. Anyway, you know, when you have your wife and child on the floor for three nights, it gets your attention, and it certainly got mine. So that I hope that explains it. I hope that ends it. The security here is now fit for a king, or maybe a dictator. And anybody would be ill advised to further continue this. Whatever it is, we do actually have some people in mind who might do something like this. But without real evidence of it, obviously we're not going to make any allegations. So you know, life is interesting. Somehow it's always been interesting like this for me. Call that interesting. Okay, so news of the day, and there's a lot. Putin is sending these very high-class, high-tech air defense missiles to Syria. What will he do with them? Well, no doubt he'll shoot down anything that he likes that doesn't move. Particularly, I suppose, if it's Turkish. In a move raising the potential threat of a Russian NATO conflict, Russia said Wednesday it will deploy long-range air defense missiles to its base in Syria and destroy any target that may threaten its warplanes. Following the downing of a Russian military jet by Turkey, now I can't I've been saying this now for weeks. I can't tell you how damn dangerous this is. You've got Russian jets in the air. You've got a NATO country right there, Turkey. And remember, we're part of NATO. If NATO gets into a conflict with Russia, we are in a conflict with Russia. Understand? We are duty bound and treaty bound to defend Turkey if need be. So, with Russian planes all over Syria and apparently parts of Turkey, and American planes all over, and the rebels fighting Assad, and ISIS fighting virtually everybody, it is such a disaster, just waiting for that match to be lit off. You know, and that could be the beginning of World War Three. Don't kid yourself. If we get into a conflict, we meaning NATO, get into a conflict with Russia, then you can erase everything since the Cuban Missile Crisis, and we're right back in it again. The fallout from Paris continues. The occupancy rates at Paris hotels have plunged by more than thirty percent in the days since the attacks. So they're being hurt economically in Paris. There is no question about it. All right. So small groups of demonstrators are again gathering. I don't know if they're small at this hour. I would think that over the weekend, the protests in Chicago are going to grow and grow. I'm sure that most of you who watch or pay attention to the news have seen this young boy, who is carrying a small knife, get gunned down by the police. Seventeen-year-old, black kid. The cop who did it has been charged with first-degree murder. All of this happened a year ago, and there's very clear video of the incident, of the shooting, and they pumped sixteen bullets. This cop pumped sixteen bullets into this kid. This has to stop. You know, just it has to stop. I don't know what would cause that officer, other than you know, a murderous heart to do what he did. The kid was actually moving down the street, probably up to no good of some sort. But he was moving down the street, and he was actually moving away from the officers. The way I saw it, when the shooting began, so it's got to stop, you know, or something awful is going to happen in our own country. There's enough awfulness already out there. Now I'm going to give you a reason to go to my website `artbell.com`. Easy to get to `artbell.com`. There's a lot of interesting news up there. The first successful rocket return landing. Now, this is something that they've been trying again and again. And look who did it! A company called Blue Origin has put a rocket into space. They made three hundred twenty-nine thousand eight hundred thirty-nine feet, and then the rocket turned around, came back to Earth, and gently landed on its own butt. So, as many attempts have that have been made of this, you can see it up there on my website. It has finally been done. So, kind of like in the old science fiction movies where rockets did return and gently landed, they've done it. It has now been done. And then there's something else right below that. All of this below my guest information tonight. The rover on Mars has found ah, it's found a dome. You know, there's no other way to describe what's in this photograph other than a dome. It's a dome, a damn dome. So go up there, take a look at it yourself. There's no way on God's green Earth or God's red Mars that this dome could have just sprouted out of the ground naturally. There's nothing about it that looks natural. Take a good look. Let me know what you think. Some scientists speculating that Tabby's star is could be comets, and it could be, and a lot of other stories down below that. I mean, just story after story that will be of interest to you at `artbell.com`, and all that again, just down below. Tonight's guest info. Now let's talk about tonight's guest because it's going to be interesting. R. Scott Lemriel is a researcher and author who is very passionate about revealing hidden truth here on Earth and throughout the galactic, multi-dimensional universe. That's very ambitious indeed. In the past, Scott directed a weekly TV show exploring your spiritual life. That was in the Seattle area of Washington. Topics explored: out of body travel, past life recall, dream travel journeys along the past time track, journeys into parallel timelines and higher dimensions. Sounds like what we talk about here. Now, forty years of direct exploration and extraterrestrial contact-that's the keyword phrase here. Extraterrestrial contact inspired the writing of the Seres Agenda. He talks to a group called the Seres. In its final fourth edition, it contains a section that will assist the readers in safely exploring deliberately hidden truth about who they are and where they really came from. So, coming up in just a moment, R. Scott Lemriel, and we're going to talk about the Seres, what they have to say about everything, including all of us. You're listening to Midnight in the Desert. I'm Art Bell, raging in the night. Well, all right, Scott, welcome to the program.
 
 [00:18:40] R. Scott Lemriel:  
 My pleasure, Art. In a long circle since you first started 20 years ago, and how apropos that I would be on tonight after what you just said to everyone.
@@ -20,13 +20,13 @@ Should I go back to childhood experiences and tell you three of them?
 You can sort of lead into it, however you want, whatever the right way to describe this is.
 
 [00:19:27] R. Scott Lemriel:  
-Okay, just to give a little background, so that you, Art, and your listeners have a little understanding of what brought me to this point.
+Okay, just to give a little background, so that you, Art, and your listeners have a little understanding of what brought me to this point-
 
 [00:19:35] Art Bell:  
-Good
+Good.
 
 [00:19:35] R. Scott Lemriel:  
-Of writing the Seres Agenda and getting on radio and doing what I'm doing now, forty years in the making. So it was certainly not overnight.
+of writing the Seres Agenda and getting on radio and doing what I'm doing now, forty years in the making. So it was certainly not overnight.
 
 [00:19:44] Art Bell:  
 Right.
@@ -56,10 +56,7 @@ At dusk, and I was above the body, I'm fully awakened for a brief time, and I lo
 You understood these at three years of age.
 
 [00:20:52] R. Scott Lemriel:  
-Yes.
-
-[00:20:53] R. Scott Lemriel:  
-So it was my body as a fully mature being.
+Yes. So it was my body as a fully mature being.
 
 [00:20:57] Art Bell:  
 Okay. Can you go back right now? Can you go back right now and remember that and remember what they meant?
@@ -83,7 +80,7 @@ Exactly, and it wasn't a violent argument, but you know, maybe to a being like m
 Okay. Okay, that
 
 [00:22:45] R. Scott Lemriel:  
-Far back at a time when you know extraterrestrial craft were being seen all over the planet, especially around that mountain. I think there was a Piper Cub pilot there that saw them and photographed some in a group or a squadron. He coined the phrase " flying saucer."
+Far back at a time when you know extraterrestrial craft were being seen all over the planet, especially around that mountain. I think there was a Piper Cub pilot there that saw them and photographed some in a group or a squadron. He coined the phrase "flying saucer."
 
 [00:22:57] Art Bell:  
 I actually remember those sightings. Yes,
@@ -125,10 +122,10 @@ That's right.
 Anyway, it's a good place to break. I was. I looked up and I saw. We'll be right back.
 
 [00:24:22] Amy Martin:  
-Dark Matter Network News. This is Amy Martin. A startup wants to build a Cube satellite to monitor for unidentified flying objects. The project, CubeSat for Disclosure, aims to launch a low orbit satellite, reportedly in the name of science and disclosure of extraterrestrial visitation to Earth. The satellite comes complete with cameras, radar, and diagnostic instruments to detect radiation, which will cost the group fifty thousand dollars to launch through the company I.O.S. Interorbital. The startup offers everything from instant data from the satellite to investment opportunities to be a part of the team. Read more about this project over on `ArtBell.com`. Could the next big natural disaster be predicted by artificial intelligence? IBM hopes so by using Watson to predict future events like volcanoes and earthquakes. The celebrity AI, which has appeared in videos alongside Bob Dylan on YouTube and also as a guest on the popular game show Jeopardy, would use data to simulate the future movement of Earth's tectonic plates in order to predict potential movement, researchers have also created a simulated model of lava flow beneath the Earth's surface to feed into the bot. The model was said to be so resource-intensive that it was initially run on the third-fastest supercomputer in the world. Still, some have their doubts about Watson's electronic clairvoyance. Critics of the lava flow models point out that no one has actually observed Earth's core, and that volcanic eruptions are not directly tied to the behavior of magma. They also point out that deep underground sensors would be needed to observe the complex behavior of tectonic plates in order to predict an earthquake. However, critics still hold hope that Watson may be able to provide valuable information to researchers with this data. Read more about IBM's latest Watson project on `ArtBell.com`. According to Cryptozoology News, a man has submitted a new video showing a purported alien in his bedroom. The man from Lee County, Florida, told the site on Sunday that the new footage shows a clearer view of the encounter which he, his mother and daughter, had with the beings in 2012. He had previously contacted the site with a blurrier video of the incident. He writes, " This is a new video. I'm not sure you would be interested. That night, I did not leave the camera on while I slept. After finding this video on my cell phone, I started to film myself while I slept. The images, which were taken from a different angle and presenting a visual improvement over the original submitted videos, show what the men call a " quote" creature in a pod and two " quote" alien robots or beings. This has been Amy Martin for Dark Matter Network News.
+Dark Matter Network News. This is Amy Martin. A startup wants to build a Cube satellite to monitor for unidentified flying objects. The project, CubeSat for Disclosure, aims to launch a low orbit satellite, reportedly in the name of science and disclosure of extraterrestrial visitation to Earth. The satellite comes complete with cameras, radar, and diagnostic instruments to detect radiation, which will cost the group $50,000 to launch through the company I.O.S. Interorbital. The startup offers everything from instant data from the satellite to investment opportunities to be a part of the team. Read more about this project over on `artbell.com`. Could the next big natural disaster be predicted by artificial intelligence? IBM hopes so by using Watson to predict future events like volcanoes and earthquakes. The celebrity AI, which has appeared in videos alongside Bob Dylan on YouTube and also as a guest on the popular game show Jeopardy, would use data to simulate the future movement of Earth's tectonic plates in order to predict potential movement, researchers have also created a simulated model of lava flow beneath the Earth's surface to feed into the bot. The model was said to be so resource-intensive that it was initially run on the third-fastest supercomputer in the world. Still, some have their doubts about Watson's electronic clairvoyance. Critics of the lava flow models point out that no one has actually observed Earth's core, and that volcanic eruptions are not directly tied to the behavior of magma. They also point out that deep underground sensors would be needed to observe the complex behavior of tectonic plates in order to predict an earthquake. However, critics still hold hope that Watson may be able to provide valuable information to researchers with this data. Read more about IBM's latest Watson project on `artbell.com`. According to Cryptozoology News, a man has submitted a new video showing a purported alien in his bedroom. The man from Lee County, Florida, told the site on Sunday that the new footage shows a clearer view of the encounter which he, his mother and daughter, had with the beings in 2012. He had previously contacted the site with a blurrier video of the incident. He writes, "This is a new video. I'm not sure you would be interested. That night, I did not leave the camera on while I slept. After finding this video on my cell phone, I started to film myself while I slept." The images, which were taken from a different angle and presenting a visual improvement over the original submitted videos, show what the men call a "quote" creature in a pod and two "quote" alien robots or beings. This has been Amy Martin for Dark Matter Network News.
 
 [00:27:19] Art Bell:  
-We've got a big story to unreal here for you. Scott Lemriel is my guest, and he is in communication with an extraterrestrial group called the Seres. Now, this all began when he was young, indeed, three years of age, and then, gee, his first experience with a beer was ruined. Yes, Again, that was at eleven or twelve or something like that. The age of trouble, really. When he grabbed a beer, went off to, I guess, gulp it down, but continue now, Scott.
+We've got a big story to unreal here for you. Scott Lemriel is my guest, and he is in communication with an extraterrestrial group called the Seres. Now, this all began when he was young, indeed, three years of age, and then, gee, his first experience with a beer was ruined. Yes, Again, that was at 11 or 12 or something like that. The age of trouble, really. When he grabbed a beer, went off to, I guess, gulp it down, but continue now, Scott.
 
 [00:28:01] R. Scott Lemriel:  
 My pleasure. Yeah, I opened that can of beer, popped it, never got to taste it. I found myself lying on my back, spread eagle, with the can open, unspilled in my left hand, and I was looking up at the craft, about thirty feet in diameter, pulsating from blue to white light. There was no sound. It was definitely an extraterrestrial craft, and the odd thing was, this was not like one of the abduction experiences that so many people have had problems with.
@@ -188,10 +185,10 @@ Wow.
 Yeah, it was a shock to me. I can tell you, I got up, I looked this beer, I dumped it in the dirt, put the can in the garbage, and went to sleep. Never told a soul. My parents never knew. About a week later, I was coming home from a choir practice, and this bus would drive a couple miles up the hill to a little wooden bus stop shed.
 
 [00:31:00] Art Bell:  
-I'm sorry to stop you, but you said you dumped the beer. Yep. And went home and went to sleep, or put
+I'm sorry to stop you, but you said you dumped the beer. Yep. And went home and went to sleep, or-
 
 [00:31:09] R. Scott Lemriel:  
-The put the can in the garbage. This was just on the road right in front of my house.
+Put the-put the can in the garbage. This was just on the road right in front of my house.
 
 [00:31:13] Art Bell:  
 Okay, so went back into the house, got in bed, and went to sleep.
@@ -221,7 +218,7 @@ And I somehow had the wisdom, and I don't say I earned it. Let's just say it was
 Sure.
 
 [00:31:41] R. Scott Lemriel:  
-The nightmarish stuff or the traumas or any of that. No, none of that, which is probably pretty unusual for the time. And about a week later, I'm coming home from a choir practice. This bus would drive a couple miles up the hill. I was the last customer on the bus to get off from a school choir practice, and it let me off. And I watched the bus go down the hill a couple miles, disappear in the trees. I took one step, and my head got pulled up, not by a frightening force, just gently. And I was looking up at two groups of saucer-shaped craft, fifteen in each one, in triangular formation, maybe at about five thousand feet.
+The nightmarish stuff or the traumas or any of that. No, none of that, which is probably pretty unusual for the time. And about a week later, I'm coming home from a choir practice. This bus would drive a couple miles up the hill. I was the last customer on the bus to get off from a school choir practice, and it let me off. And I watched the bus go down the hill a couple miles, disappear in the trees. I took one step, and my head got pulled up, not by a frightening force, just gently. And I was looking up at two groups of saucer-shaped craft, fifteen in each one, in triangular formation, maybe at about 5,000 feet.
 
 [00:32:22] Art Bell:  
 Okay,
@@ -236,13 +233,13 @@ Right.
 They broke apart and did an acrobatics thing, something like you'd see in a movie, and did all kinds of things for me. Then regrouped and just tipped towards me, like they were acknowledging me, and then shot up into space.
 
 [00:32:49] Art Bell:  
-All right, five thousand feet is pretty high. So one would imagine if there was anybody else around, they probably would have seen these craft. Yes,
+All right, 5,000 feet is pretty high. So one would imagine if there was anybody else around, they probably would have seen these craft. Yes,
 
 [00:32:58] R. Scott Lemriel:  
 You would think so, but there was nobody around. Oddly enough, no cars, no people, nothing. I mean, I was the only one on that road.
 
 [00:33:07] Art Bell:  
-Well, okay, but at five thousand feet, the line of sight would be pretty long, so somebody might have seen it somewhere else. And you also mentioned you were coming back from choir practice, right?
+Well, okay, but at 5,000 feet, the line of sight would be pretty long, so somebody might have seen it somewhere else. And you also mentioned you were coming back from choir practice, right?
 
 [00:33:19] R. Scott Lemriel:  
 Correct.
@@ -251,7 +248,7 @@ Correct.
 So you were in a religious family?
 
 [00:33:23] R. Scott Lemriel:  
-No, not really. Choir practice was for regular elementary school, or you know, at eleven, twelve years old, regular school.
+No, not really. Choir practice was for regular elementary school, or you know, at 11, 12 years old, regular school.
 
 [00:33:30] Art Bell:  
 Okay.
@@ -323,7 +320,7 @@ A lot of things happen, but I don't want to get into all those experiences. It's
 Sure.
 
 [00:35:04] R. Scott Lemriel:  
-Share this with you. We, I was traveling with a man and his wife and their new baby on kind of a spiritual journey, just around the Western states, and part of the journey, we were driving across the Salt Lake City desert. At about three in the morning, and we were on the salt flats on the highway across the salt flats. No moon, beautiful star-filled sky, and they were listening to a country western station. They liked country music, and they were listening to it. The next thing I know, I got this communication from. I also knew it was a human male, extraterrestrial, that he wanted to show me something. Next thing I know, the radio station is blurring across the dial, and it tunes in. To a commander of a nearby airbase, ordering two blackhawk helicopters to go out and check something they picked up on radar. We could hear it. This was interesting. So I was instructed to pull the car over the road. So I had them do that, and they said just turn everything off and look out the windshield. This guy introduced himself to me. His name was Monca, and he said, " I want you to see something." And we could hear this higher officer ordering these guys. He was quite upset to go out and find whatever that was. Two blackout helicopters, completely noiseless, no lights, flew right over the top of our car over the desert. And the next thing I noticed, we looked up and there was a blinding flash, spherical flash of cobalt blue light that lit up the whole desert, and it shot straight into the ground as if this thing was you know going to crash. And we could hear this officer telling these guys to find out what that was, or else. They got over the area and they reported back that there was nothing on radar, no wreckage, nothing. So, when they flew away, we started the car and went on about our merry business.
+Share this with you. We, I was traveling with a man and his wife and their new baby on kind of a spiritual journey, just around the Western states, and part of the journey, we were driving across the Salt Lake City desert. At about three in the morning, and we were on the salt flats on the highway across the salt flats. No moon, beautiful star-filled sky, and they were listening to a country western station. They liked country music, and they were listening to it. The next thing I know, I got this communication from. I also knew it was a human male, extraterrestrial, that he wanted to show me something. Next thing I know, the radio station is blurring across the dial, and it tunes in. To a commander of a nearby airbase, ordering two blackhawk helicopters to go out and check something they picked up on radar. We could hear it. This was interesting. So I was instructed to pull the car over the road. So I had them do that, and they said just turn everything off and look out the windshield. This guy introduced himself to me. His name was Monca, and he said, "I want you to see something." And we could hear this higher officer ordering these guys. He was quite upset to go out and find whatever that was. Two blackout helicopters, completely noiseless, no lights, flew right over the top of our car over the desert. And the next thing I noticed, we looked up and there was a blinding flash, spherical flash of cobalt blue light that lit up the whole desert, and it shot straight into the ground as if this thing was you know going to crash. And we could hear this officer telling these guys to find out what that was, or else. They got over the area and they reported back that there was nothing on radar, no wreckage, nothing. So, when they flew away, we started the car and went on about our merry business.
 
 [00:37:10] Art Bell:  
 Okay.
@@ -341,7 +338,7 @@ Exactly. Well, you know, from that period forward, I went into searching diligen
 Oh, I can understand why you got launched on that journey.
 
 [00:37:43] R. Scott Lemriel:  
-Oh yeah, I mean, but it was a benevolent thing. There was none of this diabolical stuff in my case, fortunately. You know, you say, " Well, okay, it's still secretive," and that's true in the sense that you know I don't really know what's going on, and beings are in touch with me; they're not giving me the whole secret. But that was for my own good, really. I mean, look at the world I live on, that you live on, and who runs it? Classified. So you have to be careful. So through the years, I began writing a series of books called the Parallel Time Trilogy. That's another story. We're not talking about that. And I finished those, and I went on countless journeys out of body and down the past time track to explore with friends from out of town because they have the ability to do it. It's normal to them to find out what truth is that's being hidden from people here from an extraterrestrial perspective from outside this world, which I really knew was the only way I was going to find it out for myself because you know classified systems classified, which means you're not going to find the smoking gun unless they want you to.
+Oh yeah, I mean, but it was a benevolent thing. There was none of this diabolical stuff in my case, fortunately. You know, you say, "Well, okay, it's still secretive," and that's true in the sense that you know I don't really know what's going on, and beings are in touch with me; they're not giving me the whole secret. But that was for my own good, really. I mean, look at the world I live on, that you live on, and who runs it? Classified. So you have to be careful. So through the years, I began writing a series of books called the Parallel Time Trilogy. That's another story. We're not talking about that. And I finished those, and I went on countless journeys out of body and down the past time track to explore with friends from out of town because they have the ability to do it. It's normal to them to find out what truth is that's being hidden from people here from an extraterrestrial perspective from outside this world, which I really knew was the only way I was going to find it out for myself because you know classified systems classified, which means you're not going to find the smoking gun unless they want you to.
 
 [00:38:53] Art Bell:  
 Right.
@@ -377,7 +374,7 @@ In fact, we can talk about that if you want now.
 Yeah. You began it, so yeah. Let's talk about it.
 
 [00:40:09] R. Scott Lemriel:  
-Okay. Okay. The Seres and how I met them happened a few years back, 2011. Really, I had already met them, but I didn't know it. I began to write the Seres Agenda, basically to explore what happened in my childhood and all the things since and all the experiences I've had with off-world friends, but mostly benevolent extraterrestrial human beings, because there are countless worlds filled with them that people on Earth are being kept from knowing about. Many people suspect it, and I, when I was writing the book, because when I write, I see through what the pineal gland in the middle of the brain, which is a really a tool that the being soul or what people from other worlds call the atma, uses to see into other realities and know things for themselves. In it is a liquid, and there's rods and cones in it like you have in your eyes, but they're tuned to precise frequencies, not for physical sight and hearing, but for seeing into other things, other places in the universe. And all human beings have this ability when they're not being suppressed, to not remember it. People call it intuition today, but to many millions, hundred, even billions, of beings on other worlds in just one quarter of our Milky Way galaxy alone, the function of telepathy is normal. They speak with vocal cords, they live at least a thousand years, at least, and they have photographic memories. This is normal. No, people on Earth do not consider that normal.
+Okay. Okay. The Seres and how I met them happened a few years back, 2011. Really, I had already met them, but I didn't know it. I began to write the Seres Agenda, basically to explore what happened in my childhood and all the things since and all the experiences I've had with off-world friends, but mostly benevolent extraterrestrial human beings, because there are countless worlds filled with them that people on Earth are being kept from knowing about. Many people suspect it, and I, when I was writing the book, because when I write, I see through what the pineal gland in the middle of the brain, which is a really a tool that the being soul or what people from other worlds call the atma, uses to see into other realities and know things for themselves. In it is a liquid, and there's rods and cones in it like you have in your eyes, but they're tuned to precise frequencies, not for physical sight and hearing, but for seeing into other things, other places in the universe. And all human beings have this ability when they're not being suppressed, to not remember it. People call it intuition today, but to many millions, hundred, even billions, of beings on other worlds in just one quarter of our Milky Way galaxy alone, the function of telepathy is normal. They speak with vocal cords, they live at least 1,000 years, at least, and they have photographic memories. This is normal. No, people on Earth do not consider that normal.
 
 [00:41:42] Art Bell:  
 No,
@@ -392,7 +389,7 @@ All right, I've got a question. I've got a question.
 Yep.
 
 [00:42:18] Art Bell:  
-So, I'm not a Bible scholar by any means, Scott, but I do seem to recall that mankind, early, very early, had perhaps a lifespan of something near a thousand years.
+So, I'm not a Bible scholar by any means, Scott, but I do seem to recall that mankind, early, very early, had perhaps a lifespan of something near 1,000 years.
 
 [00:42:33] R. Scott Lemriel:  
 That's correct. They did.
@@ -401,7 +398,7 @@ That's correct. They did.
 And I, so I'm sitting here wondering: Did the Seres, if they seeded us here, you know, create us in their own image to begin with.
 
 [00:42:47] R. Scott Lemriel:  
-Yes, they go back many billions of years. The Seres immortalized their physical bodies over one billion years ago. They are responsible. They're like the senior race behind the reptilians, the tall greys, the small greys, human beings, and every bipedal form that's base bearing. And they were all benevolent at one time.
+Yes, they go back many billions of years. The Seres immortalized their physical bodies over one billion years ago. They are responsible. They're like the senior race behind the reptilians, the tall greys, the small greys, human beings, and every bipedal form that's spacefaring. And they were all benevolent at one time.
 
 [00:43:10] Art Bell:  
 Okay, so you acknowledge that these other races you just mentioned that a lot of people are very familiar with are in fact in contact and monitoring us or doing whatever they're doing, but they're here.
@@ -449,13 +446,13 @@ It was stipulated that there would be no direct contact with the indigenous peop
 So how much of I so many questions. If you go back to the fact that we were seated here all that long ago, then the history that we think we do know is all wrong.
 
 [00:48:14] R. Scott Lemriel:  
-That's correct. How far back does most history you know of art go? Ten thousand years, twelve thousand, maybe fifteen thousand.
+That's correct. How far back does most history you know of art go? 10,000 years, 12,000, maybe 15,000.
 
 [00:48:21] Art Bell:  
 It gets a little foggy even there. Yeah, most people have a hard time getting back. You know, a couple thousand plus years to Jesus, the time of Jesus, and then of course we've all seen movies with the Romans, and I suppose we've imagined cave people and so forth and so on. So that's all. At what point is it all a mess?
 
 [00:48:42] R. Scott Lemriel:  
-Well, as you know, tyrant Dictatorships and rulerships have come and gone on this planet continuously, as far as what people know of its history, and that isn't it. All the way back to Lemuria and Atlantis, which is Lemuria, hundred thousand years ago, the last cyclic polar shift of this planet destroyed it, and so the civilizations were destroyed at different times on this planet, and the planet has had to be reseeded by different groups.
+Well, as you know, tyrant Dictatorships and rulerships have come and gone on this planet continuously, as far as what people know of its history, and that isn't it. All the way back to Lemuria and Atlantis, which is Lemuria, 100,000 years ago, the last cyclic polar shift of this planet destroyed it, and so the civilizations were destroyed at different times on this planet, and the planet has had to be reseeded by different groups.
 
 [00:49:08] Art Bell:  
 See now, what you just said bothers me because I think, and I'm talking to people who believe that we are approaching the time of a pole shift.
@@ -473,7 +470,7 @@ Yes.
 Okay, I've heard a lot. I've heard scientists, modern scientists, say Scott that North becomes South becomes North. The net result is we lose our magnetic field, we lose our protection from the sun, and things are going to be rough for a while. Now the sun might go into a period of quiet, and we might get away with it, or we might not. But I, you know, most of them don't talk about continental shifts and some of the other things that I've heard that could happen. What do you know about a pole shift, or what have you been told?
 
 [00:50:26] R. Scott Lemriel:  
-Yeah, it's a cyclic event that's happened here for a very long time, every hundred thousand years. It's been six ice ages in six hundred thousand years,
+Yeah, it's a cyclic event that's happened here for a very long time, every 100,000 years. It's been six ice ages in 600,000 years,
 
 [00:50:33] Art Bell:  
 Right?
@@ -605,13 +602,13 @@ Turned white.
 That list.
 
 [00:59:58] R. Scott Lemriel:  
-And they had a good vibration, but it scared him, and that has to do with another thing we'll talk about called implants and how they work. So he told them, he says, " I can't command the Soviet Union or the people not to give up all radioactive isotopes they're refining and making unstable and making bombs." And he knew he couldn't do that, so they basically said, " Look, we'll come back in a few years. Maybe you'll have a different heart." They left, but Bunder Treaty, and this is true: the treaty allows another group to approach Earth. They are not supposed to directly reveal themselves or intervene, so they broke the treaty to do this. But they met with Eisenhower a few months later, and those guys Were guys that really scared them because they weren't human, and they were very haughty. They had very, very eloquent, long, big ego type of names, imperial type names,
+And they had a good vibration, but it scared him, and that has to do with another thing we'll talk about called implants and how they work. So he told them, he says, "I can't command the Soviet Union or the people not to give up all radioactive isotopes they're refining and making unstable and making bombs." And he knew he couldn't do that, so they basically said, "Look, we'll come back in a few years. Maybe you'll have a different heart." They left, but under treaty, and this is true: the treaty allows another group to approach Earth. They are not supposed to directly reveal themselves or intervene, so they broke the treaty to do this. But they met with Eisenhower a few months later, and those guys Were guys that really scared them because they weren't human, and they were very haughty. They had very, very eloquent, long, big ego type of names, imperial type names,
 
 [01:00:58] Art Bell:  
 And
 
 [01:00:59] R. Scott Lemriel:  
-They said, " Look, you can make a treaty with us to get some of our advanced extraterrestrial technology. We don't care if you give up your nuclear weapons." Eisenhower turned them down on the spot. He didn't like the way they felt, neither did the generals who were meeting with him. And they said, very cleverly, " If you don't sign a treaty with us to get the technology that you want, now that you've met us, we'll go to the Soviet Union and we'll make a treaty with them. We'll make them the preeminent power on this planet."
+They said, "Look, you can make a treaty with us to get some of our advanced extraterrestrial technology. We don't care if you give up your nuclear weapons." Eisenhower turned them down on the spot. He didn't like the way they felt, neither did the generals who were meeting with him. And they said, very cleverly, "If you don't sign a treaty with us to get the technology that you want, now that you've met us, we'll go to the Soviet Union and we'll make a treaty with them. We'll make them the preeminent power on this planet."
 
 [01:01:27] Art Bell:  
 Good threat.
@@ -641,16 +638,16 @@ No, I don't mean that it's not necessary here because that's what everybody is c
 There you have it.
 
 [01:02:55] R. Scott Lemriel:  
-I understand that, of course. It's practical. All right. Not saying we can do away with money. The consciousness is not high enough here to do that. But on other worlds, it's normal. They don't have it. They're not motivated that way. Can you imagine, Art, growing up on a planet as a human being, and your parents encourage you from the time you're born to leave your body at will and know how to do it? Number
+I understand that, of course. It's practical. All right. Not saying we can do away with money. The consciousness is not high enough here to do that. But on other worlds, it's normal. They don't have it. They're not motivated that way. Can you imagine, Art, growing up on a planet as a human being, and your parents encourage you from the time you're born to leave your body at will and know how to do it? Number one.
 
 [01:03:19] Art Bell:  
-One. Very rare. I would imagine it would be a lot easier to be able to leave your body if you were conditioned to do so young.
+Very rare. I would imagine it would be a lot easier to be able to leave your body if you were conditioned to do so young.
 
 [01:03:26] R. Scott Lemriel:  
 Exactly. And you're telepathic, and you have a photographic memory, and you remember your other lives in other places in the galaxy as other races and numbers of human beings and everything, and you bring that to that childhood, and your society and your culture and the kind of government you have encourage this. They encourage you to grow, so that you will be inspired in some way that you're passionate about, to only create with the gift of your imagination, which is a powerful gift.
 
 [01:03:56] Art Bell:  
-It is
+It is.
 
 [01:03:57] R. Scott Lemriel:  
 Those things that will be of benevolence to your planet and all life everywhere. That's how they grow up. A person on another world that is human, that is not part of any tyrant group, has the equivalency of seven to ten PhDs by the time they're ten, compared to a person on Earth. But that's normal to them, and it once was normal for us. That has been taken from people here intentionally.
@@ -695,7 +692,7 @@ That's a problem. Tyrants love that. They can put plant things in the field arou
 Okay, you realize, Scott? I mean, you sound very rational, and you know you're telling a very wild story. That
 
 [01:07:00] R. Scott Lemriel:  
-I know
+I know.
 
 [01:07:01] Art Bell:  
 That right that tells us all the history we thought we had. We don't. That tells us that we can't.
@@ -713,16 +710,16 @@ That's right.
 And they haven't allowed it, and it's actually tried to happen a few times already.
 
 [01:07:17] R. Scott Lemriel:  
-Yep. So I'm basically here to do something bright and cheerful about the future because of what I know now that they've decided to do with this planet recently, which hadn't been done before in galactic history. That has to do with transforming this place that goes back to something that the Seres when they are by the way our genomes on DNA our double stranded DNA are patterned after the Seres
+Yep. So I'm basically here to do something bright and cheerful about the future because of what I know now that they've decided to do with this planet recently, which hadn't been done before in galactic history. That has to do with transforming this place that goes back to something that the Seres when they are by the way our genomes on DNA our double stranded DNA are patterned after the Seres.
 
 [01:07:42] Art Bell:  
-Right
+Right.
 
 [01:07:43] R. Scott Lemriel:  
-They are very tall human beings eighteen twenty five feet tall
+They are very tall human beings, 18, 25 feet tall.
 
 [01:07:47] Art Bell:  
-Oh
+Oh.
 
 [01:07:48] R. Scott Lemriel:  
 They're huge compared to us but we really were brought into existence because of them these forms that the atma soul gets into they help develop to this level and they brought a lot of races up to spacefaring capability all over a billion years ago and then vanished to leave everybody on their own to work stuff out that was kind of a mistake because look what's happened some people chose to be tyrants. Some people went this way. There are influences that came from other parallel dimensions that invaded this territory. It is all kinds of stuff that happened. The Seres recently went through a consciousness transformation of their own. I don't know if you're familiar with the primary energy rays of creation: different wisdom ray and the love ray and the construction ray. They're different things like that. People call them by different names, but they are energies that are used to build planets and build galaxies and that kind of thing, and to build portals or doorways between.
@@ -797,10 +794,10 @@ That's one thing. Dolphins and whales didn't originate here, out of primordial f
 Yep, I can't rule that out either.
 
 [01:11:29] R. Scott Lemriel:  
-Especially when you think in terms of the sares, because when you meet a sares or you telepathically get in touch with one, and they will never invade your psyche. They don't work psychically. Telepathic communication is a direct perception of what the communication is without them invading your psyche. It's a pure form of communication between beings.
+Especially when you think in terms of the Seres, because when you meet a Seres or you telepathically get in touch with one, and they will never invade your psyche. They don't work psychically. Telepathic communication is a direct perception of what the communication is without them invading your psyche. It's a pure form of communication between beings.
 
 [01:11:50] Art Bell:  
-Let's talk about sares for a moment, so I understand something about them. You say they're very very tall.
+Let's talk about Seres for a moment, so I understand something about them. You say they're very very tall.
 
 [01:11:56] R. Scott Lemriel:  
 Very tall.
@@ -929,10 +926,10 @@ Really, and they have the technology and the ability to do it. And there are spi
 And you're saying they have stopped it. And why are they doing all this for us?
 
 [01:25:44] R. Scott Lemriel:  
-Well, they're preparing people to go through a transformation, and that transformation is simply one of recalling who they are, how they got here, and who they really, what their real destiny really is as beings. That's a big thing to do that on a planet like this. I'll go back a little bit in planetary history about the way tyrant extraterrestrial races work, particularly one I know of, and the mentors behind them that controlled them that were defeated and sent back into the peril dimension they came from and locked there. They can't come back. So what's been running now for half a million years is an automatic, subconscious terrorizing program in the reptilian race and other races that were left in them. And the only way you could have, before a few years ago, that you could have prevented this or stopped it is to go to war and defeat them again. The problem with that approach is very simple: when they come to a planet under treaty and establish some diplomatic ties here, which they're allowed to do, they always bring a particular one device. I
+Well, they're preparing people to go through a transformation, and that transformation is simply one of recalling who they are, how they got here, and who they really, what their real destiny really is as beings. That's a big thing to do that on a planet like this. I'll go back a little bit in planetary history about the way tyrant extraterrestrial races work, particularly one I know of, and the mentors behind them that controlled them that were defeated and sent back into the peril dimension they came from and locked there. They can't come back. So what's been running now for half a million years is an automatic, subconscious terrorizing program in the reptilian race and other races that were left in them. And the only way you could have, before a few years ago, that you could have prevented this or stopped it is to go to war and defeat them again. The problem with that approach is very simple: when they come to a planet under treaty and establish some diplomatic ties here, which they're allowed to do, they always bring a particular one device.
 
 [01:26:46] Art Bell:  
-Missed a little bit of that. They bring what?
+I missed a little bit of that. They bring what?
 
 [01:26:48] R. Scott Lemriel:  
 They bring a device with them that is capable of destroying a planet from the inside out. They blow it apart. If they're kicked off by force, they would annihilate this place on their way out. So that's one thing, and how to solve that, neutralize that device, and solve the tyrant issue out there in the galaxy on their world systems and their fleets, and do it without death and destruction. That was.
@@ -956,7 +953,7 @@ All right, so we've got. I'm trying to get the big picture. We've got races here
 Yes, they do.
 
 [01:29:03] Art Bell:  
-Where
+Where?
 
 [01:29:03] R. Scott Lemriel:  
 The reptilian races? Yes, they have two bases, primary bases, and they're being policed now. They can't do the diabolical stuff they were doing. That's all I can tell you right now. The thing you're seeing in the world now is the effect of what they've done to hidden leaders, and they're just carrying out stuff not in control of what they're doing. I don't get angry at this, the government that lies to us or the hidden leaders behind them, because I know what was done to them, and they are not in control of what they're doing. That has to change, or they wouldn't do it.
@@ -1040,16 +1037,16 @@ Well, again, you know, the Earth is really in a mess right now. When aren't we i
 No, I'm very unconcerned about the future destiny of this planet now because of what I know. I'm not concerned about a nuclear war. I'm not concerned about ISIS getting to some point. You know that's all going to end. You're going to see that happen. I can tell you it's underway. I'm not in a position to tell people dates and times, and I wouldn't do it if I knew, because then people get fixated on dates and they don't do any growth. They don't change. They don't do anything to liberate themselves, and that's important.
 
 [01:33:54] Art Bell:  
-That is true. I mean, if they actually
+That is true. I mean, if they actually bought-
 
 [01:33:56] R. Scott Lemriel:  
-Bought, yeah,
+Yeah.
 
 [01:33:57] Art Bell:  
-If actually bought that there was a date that it was all going to change or end or whatever, you're right. It would stop people. It
+If actually bought that there was a date that it was all going to change or end or whatever, you're right. It would stop people.
 
 [01:34:04] R. Scott Lemriel:  
-Never happens. Those dates never come true that way. Not
+It never happens. Those dates never come true that way. Not
 
 [01:34:08] Art Bell:  
 Really. So you're going public with all of this? Why?
@@ -1073,10 +1070,10 @@ Because they can't. Because it's not. I'm going to share with you later somethin
 Yes,
 
 [01:34:44] R. Scott Lemriel:  
-We're going to get to how you can you're going to be safe and protected and neutralize
+We're going to get to how you can you're going to be safe and protected and neutralize it.
 
 [01:34:48] Art Bell:  
-It. It's the misbehavior of crazy people. You know, the world is full of it.
+It's the misbehavior of crazy people. You know, the world is full of it.
 
 [01:34:53] R. Scott Lemriel:  
 They could think that what you're saying is anti-Bible. Could be one of those people.
@@ -1157,7 +1154,7 @@ Outside,
 Just so I understand, the good guys and the bad guys both have bases here.
 
 [01:40:41] R. Scott Lemriel:  
-They do. The bases for the bad guys are pretty much, you might say, on house arrest. They're not allowed to do a lot of what they used to do, and they're being kind of kept in the solar system. They want to go home. They have to be changed a little bit before they're sent back because they want that influence to change everything else out there. So you've got a secret space program that we are in that cannot go outside the solar system. So that future of this whole system of this planet, the way it's run now, the monetary system, the classified system, thinking it's going to go out into space and stay that way, keeping the people in the dark, and then go dominate of the world is never going to happen. There's no future there, so that means that this whole thing that we you know people think we're powerless to change, maybe people on Earth are, but people outside of here certainly are not powerless to change it if they have the will to do so. They have to have a conscious reason to involve themselves here. When they woke up to more of the fact that people here were long lost friends of long ago who were imprisoned here, that got their interest up a great deal. The Sereys were responsible for a lot of that.
+They do. The bases for the bad guys are pretty much, you might say, on house arrest. They're not allowed to do a lot of what they used to do, and they're being kind of kept in the solar system. They want to go home. They have to be changed a little bit before they're sent back because they want that influence to change everything else out there. So you've got a secret space program that we are in that cannot go outside the solar system. So that future of this whole system of this planet, the way it's run now, the monetary system, the classified system, thinking it's going to go out into space and stay that way, keeping the people in the dark, and then go dominate of the world is never going to happen. There's no future there, so that means that this whole thing that we you know people think we're powerless to change, maybe people on Earth are, but people outside of here certainly are not powerless to change it if they have the will to do so. They have to have a conscious reason to involve themselves here. When they woke up to more of the fact that people here were long lost friends of long ago who were imprisoned here, that got their interest up a great deal. The Seres were responsible for a lot of that.
 
 [01:42:00] Art Bell:  
 All right. Here's a really good question for you. We have this whole history that we don't know about. We have this whole set of lives that we don't know about that have occurred before the present life we now have, and presumably they are keeping us from remembering all of this.
@@ -1187,10 +1184,10 @@ And they're not going to.
 Right.
 
 [01:42:59] R. Scott Lemriel:  
-There's a protection around this show, especially tonight. But that's going to. It
+There's a protection around this show, especially tonight. But that's going to-
 
 [01:43:03] Art Bell:  
-Can use it.
+It can use it.
 
 [01:43:05] R. Scott Lemriel:  
 It's going to go on from here for you after tonight.
@@ -1208,7 +1205,7 @@ Well, I know it sounds crude, but people with guns comes to mind.
 Right. Well, we're going to be sharing a little bit about a primordial sacred. I want to call it sacred. That would get into religious area because they don't think that way off world. No. It's a spiritual. Let's use the word spiritual. Hope people don't take it psychically because it's not what I'm referring to. There is a primordial, connective, vibratory word that was brought into existence when the beginning of all the galaxies and multi dimensions were created, and it connects everything together and every one. It's an omnipresent force that supports and sustains all life, good and bad, and everything in between.
 
 [01:44:06] Art Bell:  
-And that word is
+And that word is?
 
 [01:44:07] R. Scott Lemriel:  
 H U.
@@ -1217,7 +1214,7 @@ H U.
 Oh, I've heard that before.
 
 [01:44:11] R. Scott Lemriel:  
-Yeah, but you got to understand one thing about it. That does not did not originate on this planet. It didn't wasn't created by any group here. It's not owned or patented or cooperated by any group on this planet, and they wouldn't dare. That's the one thing that no one owns because they didn't create it. Beings from other worlds use this to keep from ever acquiring a subconscious mind. When you begin to work with it, with your family, infectly in your present situation, people from off world who are pure, they're not they don't have subconscious mind. They're loving, they're kind, wise. Hear that? They tune into it, and it is something that I never ever ask anybody to take my word for this, and I would never do that. But when I share it, I ask them to work with it and explore a little bit because the real principle of the use of it is for you to have your own direct experiences of awakening to all the stuff I reveal in *The Seres Agenda* book for yourself. It doesn't do me any good to get on a radio show and talk about this stuff if I don't have a way to help people access it.
+Yeah, but you got to understand one thing about it. That does not did not originate on this planet. It didn't wasn't created by any group here. It's not owned or patented or copyrighted by any group on this planet, and they wouldn't dare. That's the one thing that no one owns because they didn't create it. Beings from other worlds use this to keep from ever acquiring a subconscious mind. When you begin to work with it, with your family, and technically in your present situation, people from off world who are pure, they're not they don't have subconscious mind. They're loving, they're kind, wise. Hear that? They tune into it, and it is something that I never ever ask anybody to take my word for this, and I would never do that. But when I share it, I ask them to work with it and explore a little bit because the real principle of the use of it is for you to have your own direct experiences of awakening to all the stuff I reveal in *The Seres Agenda* book for yourself. It doesn't do me any good to get on a radio show and talk about this stuff if I don't have a way to help people access it.
 
 [01:45:20] Art Bell:  
 Well, there is that, Scott. I want you to take a few calls. How about that?
@@ -1241,7 +1238,7 @@ We've been worried about you. We're just hoping everything's going to go okay wi
 No, no, no, no, no, no. No, angry is more like it. Yeah. Anyway, what's up?
 
 [01:45:46] Caller 1 (Trish):  
-Okay. Well, maybe I shouldn't bring this up, but when you asked him the question, " Where are the reptilian bases?"
+Okay. Well, maybe I shouldn't bring this up, but when you asked him the question, "Where are the reptilian bases?"
 
 [01:45:53] Art Bell:  
 Yes,
@@ -1283,13 +1280,13 @@ I'm Jerry, Los Angeles.
 Okay, Jerry.
 
 [01:47:03] Caller 2 (Jerry):  
-I am an older guy. I've been involved in these things for about 60 years, and I've had quite a few experiences over those years. And I can cover quite a few of. I agree with Scott and you, Art, on these subjects. I too have been dealing with the Seyrays.
+I am an older guy. I've been involved in these things for about 60 years, and I've had quite a few experiences over those years. And I can cover quite a few of. I agree with Scott and you, Art, on these subjects. I too have been dealing with the Seres.
 
 [01:47:23] Art Bell:  
 Really.
 
 [01:47:23] Caller 2 (Jerry):  
-And most recently, let's go back three years or so ago. My first contact was with Senla Seyray. She's about eighteen feet tall, and she in turn introduced me to ones they call Silent Ones. They're very special workers, and then I eventually met Torellian. And to confirm, Scott
+And most recently, let's go back three years or so ago. My first contact was with Senla Seyray. She's about 18 feet tall, and she in turn introduced me to ones they call Silent Ones. They're very special workers, and then I eventually met Torellian. And to confirm, Scott
 
 [01:47:48] Art Bell:  
 Or any? Excuse me, are Scotts Scott? Are any of these names familiar to you?
@@ -1298,7 +1295,7 @@ Or any? Excuse me, are Scotts Scott? Are any of these names familiar to you?
 Yes,
 
 [01:47:55] Art Bell:  
-They are. Okay. See now, I never heard of Seyrays until tonight, and here's a caller who knows all about it.
+They are. Okay. See now, I never heard of Seres until tonight, and here's a caller who knows all about it.
 
 [01:48:03] Caller 2 (Jerry):  
 Well, yes, and other things as well, Art. If I may,
@@ -1364,7 +1361,7 @@ Oh, you're asking me? Yeah. No, you know the experimentation with DNA to shut do
 Okay, on Skype, you're on the air with Scott. Hello,
 
 [01:52:25] Caller 4:  
-Good evening, Art. Hello, Scott. Hi. Yeah, I'm calling up from a little hamlet in Canada, where my girlfriend, bride to be, does a little bit of sort of past life regression and dream searing and the like and she's actually been interested in this topic of extraterrestrial contact for some time and she's been probing the minds of all sorts of people from all walks of life being in Canada very diverse place we get people from the mountains and the volcanoes of Hawaii all the way to the Caucasus and the Euro mountains and going through all of their dreams they've never been able to she's never been able to find anything about these aliens so I have to ask you Scott do you have a single fact to back any of this up like where's the proof, my friend? Where is the proof?
+Good evening, Art. Hello, Scott. Hi. Yeah, I'm calling up from a little hamlet in Canada, where my girlfriend, bride to be, does a little bit of sort of past life regression and dream searing and the like and she's actually been interested in this topic of extraterrestrial contact for some time and she's been probing the minds of all sorts of people from all walks of life being in Canada very diverse place we get people from the mountains and the volcanoes of Hawaii all the way to the Caucasus and the Ural Mountains and going through all of their dreams they've never been able to she's never been able to find anything about these aliens so I have to ask you Scott do you have a single fact to back any of this up like where's the proof, my friend? Where is the proof?
 
 [01:53:17] R. Scott Lemriel:  
 Yeah, here's what I say to that, and it's a very good question. And I know how to deal with that because I'm very honest about it. The book I wrote, The Seres Agenda, has this final fourth edition has a very special, extensive technique section in the back that is designed so that when you read the story, you go through the book of the adventures of Car to go through to wake up on Earth to who they were and once they what they once knew that they were suppressed from knowing and how that was done, which is done off world. You find out that their journey. Well, let's see. I guess the best way to put it is what I'm going to share a little later on the program. If you stay listening, I will share with Art and everybody what I use and how I do it.
@@ -1394,25 +1391,25 @@ Okay, I appreciate the answer. I have to say, you would make an absolutely fanta
 Yeah, okay, take care. See, that's you know, that's not an answer that pleased anybody, Scott. Look, I understand this information has been, I guess, imparted to you, and you're imparting it to all of us. But you know, when people ask for proof, you would think that if the Seres want us to know that all of this is true, and they're using you as either an ambassador, as you once were apparently, or a present time messenger, they would give you, I don't know, some something that you could lay out so that what you was you know say would really take with people, you know? Proof,
 
 [01:55:32] R. Scott Lemriel:  
-Proof. We're getting to that. I hope. And he got off. He got a little anxious and got off before I could. Well, I'm still
+Proof. We're getting to that. I hope. And he got off. He got a little anxious and got off before I could.
 
 [01:55:39] Art Bell:  
-Here, so be my guest.
+Well, I'm still here, so be my guest.
 
 [01:55:40] R. Scott Lemriel:  
 Here's the answer. Yes. Remember, I was telling you about a primordial connective word that, when you do it or send it out at a tone of your a comfortable tone of your choosing, you will notice that when you do it vibrates the cranium or the head upward only.
 
 [01:55:56] Art Bell:  
-Is that hew?
+Is that HU?
 
 [01:55:57] R. Scott Lemriel:  
-Yes. If you remember the old alm that came out of India, so many you go alm.
+Yes. If you remember the old Om that came out of India, so many you go Om.
 
 [01:56:01] Art Bell:  
-Alm. Yes. Yes. Yes. Yes.
+Om. Yes. Yes. Yes. Yes.
 
 [01:56:03] R. Scott Lemriel:  
-Yeah. When you do that, it vibrates the throat and chest area. People need to experience this for themselves. But when you do the hew, it vibrates basically the pineal gland, the center of the brain, upward.
+Yeah. When you do that, it vibrates the throat and chest area. People need to experience this for themselves. But when you do the HU, it vibrates basically the pineal gland, the center of the brain, upward.
 
 [01:56:14] Art Bell:  
 Okay.
@@ -1427,7 +1424,7 @@ You.
 Well, it's like
 
 [01:56:18] Art Bell:  
-You. So emphasis on the u
+You. So emphasis on the U?
 
 [01:56:25] R. Scott Lemriel:  
 On a long drawn out tone to set up a connective frequency.
@@ -1454,7 +1451,7 @@ Yes, and you can. Here's the other thing. There's a protection that comes with t
 Okay.
 
 [01:57:41] R. Scott Lemriel:  
-Doing the hue cannot connect to anything of a negative nature.
+Doing the HU cannot connect to anything of a negative nature.
 
 [01:57:45] Art Bell:  
 And if you who away and nothing happens, in other words, that caller was asking you for any tidbit of you know proof. I mean, it's it seems to me it would be reasonable for you to go to the Seres and say, give me something that I can produce for the world that will cause me to be listened to beyond the who thing.
@@ -1463,16 +1460,16 @@ And if you who away and nothing happens, in other words, that caller was asking 
 Yeah, well, it's hue, not who,
 
 [01:58:14] Art Bell:  
-Hue,
+HU.
 
 [01:58:15] R. Scott Lemriel:  
-Hue, and it's this is something that beings work within higher dimensions and other worlds to keep clear to keep from ever acquiring anything subconscious. Remember, I mentioned earlier that a normal human being does not have a subconscious mind.
+HU, and it's this is something that beings work within higher dimensions and other worlds to keep clear to keep from ever acquiring anything subconscious. Remember, I mentioned earlier that a normal human being does not have a subconscious mind.
 
 [01:58:29] Art Bell:  
 Yes.
 
 [01:58:30] R. Scott Lemriel:  
-The hue connects to the core of what you are, the atma or soul, and begins to bring the awareness of that to the surface of your conscious self. That process, once it's begun, is irreversible, because it's for your benefit.
+The HU connects to the core of what you are, the atma or soul, and begins to bring the awareness of that to the surface of your conscious self. That process, once it's begun, is irreversible, because it's for your benefit.
 
 [01:58:46] Art Bell:  
 Right, but to really get mankind motivated, to really get mankind moving on onto the agenda that obviously you're talking about, I don't know, producing a ship over L.A.
@@ -1523,13 +1520,13 @@ Good question, actually, and I have a feeling you're not going to like the answe
 I wouldn't say that. What beings on other worlds call what we would call the Supreme Being, they call Prime Creator.
 
 [02:01:05] Art Bell:  
-Okay, so God is
+Okay, so God is-
 
 [02:01:06] R. Scott Lemriel:  
-God fits into it because every single atom, every single being, you are, myself, the caller, what your real shape is in the image of God is spherical energy. It's not physical. It's spherical in nature and has a shape and structure, and it can move around the universe. We do it when people die; they leave their body and go somewhere else and come back, and this is the true nature of life, and it's made of exactly the same energy as what people call the supreme being, identical in every way, on a much smaller scale. When people learn how to plug that self, their real self, into that omnipresent energy, that communication is unmistakable. People begin to remember much that they have been made to forget about God and about who
+God fits into it because every single atom, every single being, you are, myself, the caller, what your real shape is in the image of God is spherical energy. It's not physical. It's spherical in nature and has a shape and structure, and it can move around the universe. We do it when people die; they leave their body and go somewhere else and come back, and this is the true nature of life, and it's made of exactly the same energy as what people call the supreme being, identical in every way, on a much smaller scale. When people learn how to plug that self, their real self, into that omnipresent energy, that communication is unmistakable. People begin to remember much that they have been made to forget about God and about who they are.
 
 [02:01:59] Caller 5:  
-They are. When we die, do we know the people that's already passed on?
+When we die, do we know the people that's already passed on?
 
 [02:02:03] R. Scott Lemriel:  
 Excuse me.
@@ -1544,7 +1541,7 @@ Yes, certainly. Because he's not dead.
 I like the answer.
 
 [02:02:19] Art Bell:  
-Well, I didn't think you were going to like it. I had a feeling that that the Cere's were themselves to us as gods.
+Well, I didn't think you were going to like it. I had a feeling that the Seres were themselves to us as gods.
 
 [02:02:29] R. Scott Lemriel:  
 Yeah, but they don't. They don't play. They don't play the god card.
@@ -1553,7 +1550,7 @@ Yeah, but they don't. They don't play. They don't play the god card.
 Okay.
 
 [02:02:33] Caller 5:  
-Thank you
+Thank you.
 
 [02:02:34] Art Bell:  
 For setting themselves up. Okay. All right. Thank you, ma'am.
@@ -1562,7 +1559,7 @@ For setting themselves up. Okay. All right. Thank you, ma'am.
 All right. They won't set themselves up that way.
 
 [02:02:39] Art Bell:  
-No. Okay. As tall as they are, no. You know, Scott. I'm not trying to be mean to you. It's just that other than Hugh, there is we. I want. I'm the kind of person. I'm a hands-on person. I want proof. I want proof, and you know I might even be willing to give the Hugh thing a try.
+No. Okay. As tall as they are, no. You know, Scott. I'm not trying to be mean to you. It's just that other than HU, there is we. I want. I'm the kind of person. I'm a hands-on person. I want proof. I want proof, and you know I might even be willing to give the HU thing a try.
 
 [02:03:07] R. Scott Lemriel:  
 Okay, here's what I would suggest. You know the situation you're having with this intruder.
@@ -1571,25 +1568,19 @@ Okay, here's what I would suggest. You know the situation you're having with thi
 Yes, yes.
 
 [02:03:12] R. Scott Lemriel:  
-Okay,
-
-[02:03:13] Art Bell:  
-This is a
-
-[02:03:13] R. Scott Lemriel:  
-Practical situation. You want proof, but the proof needs to be your experience, not mine.
+Okay, this is a practical situation. You want proof, but the proof needs to be your experience, not mine.
 
 [02:03:21] Art Bell:  
-All right, the proof is going to have to wait. Hold tight. We're at a break. Scott Lemriel is is my guest, and he's talking about a race of beings, the Seres.
+All right, the proof is going to have to wait. Hold tight. We're at a break. Scott Lemriel is my guest, and he's talking about a race of beings, the Seres.
 
 [02:03:33] Amy Martin:  
-Dark Matter Network News. This is Amy Martin. A company has reportedly created the very first reusable rocket to safely touch down upright back on Earth. The private space company Blue Origin announced on Tuesday that it had landed a rocket upright and gently enough to be used again-a milestone in commercial aeronautics. Reusing rockets rather than discarding them would be a big step toward making space flight less expensive, according to Jeff Bezos, founder of the company. The achievement produced quote the rarest of beasts, a used rocket. Jeff is also the CEO of `Amazon.com`. Another company, SpaceX, has tried to land boosters upright on a barge in the ocean, but so far has failed. Its new Shepard vehicle consists of a capsule that is designed to take people into space for suborbital flights. In Monday's flight, the booster soared about 62 miles high and released the capsule, which parachuted to the ground. After the separation, the booster began falling back to Earth. It slowed its descent by firing its engine, starting at about 4,900 feet. It was descending at just 4.4 miles per hour when it touched back down safely at the launch site in West Texas. Residents of the United States could be in for a strange mix of holiday weather. Both a hurricane and an ice storm are on the forecast, with separate parts affecting both coasts. Winter storm Kara, causing power outages in the Pacific Northwest this week, is expected to affect travelers in the Western and Central Plains by Thanksgiving Day. Up to 23 inches of snow have been reported in some places, with snowfall at a rate of four inches in three hours. Up to 22 inches of snow was reported at Kirkwood Mountain Resort just south of Lake Tahoe on the California side of the state line. Residents as far south as parts of West Texas and New Mexico may also experience wintry weather with heavy rains and flooding expected to extend all the way to New England by the weekend. And other strange weather news: Hurricane Sandra was just upgraded to a Category Two and is expected to slow down prior to making landfall this weekend in the Baja Peninsula. Hurricane Sandra would be the most powerful hurricane on record this late in the season. An hour's-old newborn has reportedly been left in a nativity scene at a church in New York. The custodian of the church in Queens said he discovered the newborn baby with the umbilical cord still attached. The church has submitted surveillance video to the police, who have not yet identified the person who left the baby. The baby is reported to be very healthy and in stable condition. Have a strange story or a news tip? Email amy at artbell dot com. This has been Amy Martin for Dark Matter Network News.
+Dark Matter Network News. This is Amy Martin. A company has reportedly created the very first reusable rocket to safely touch down upright back on Earth. The private space company Blue Origin announced on Tuesday that it had landed a rocket upright and gently enough to be used again-a milestone in commercial aeronautics. Reusing rockets rather than discarding them would be a big step toward making space flight less expensive, according to Jeff Bezos, founder of the company. The achievement produced quote the rarest of beasts, a used rocket. Jeff is also the CEO of `amazon.com`. Another company, SpaceX, has tried to land boosters upright on a barge in the ocean, but so far has failed. Its new Shepard vehicle consists of a capsule that is designed to take people into space for suborbital flights. In Monday's flight, the booster soared about 62 miles high and released the capsule, which parachuted to the ground. After the separation, the booster began falling back to Earth. It slowed its descent by firing its engine, starting at about 4,900 feet. It was descending at just 4.4 miles per hour when it touched back down safely at the launch site in West Texas. Residents of the United States could be in for a strange mix of holiday weather. Both a hurricane and an ice storm are on the forecast, with separate parts affecting both coasts. Winter storm Kara, causing power outages in the Pacific Northwest this week, is expected to affect travelers in the Western and Central Plains by Thanksgiving Day. Up to 23 inches of snow have been reported in some places, with snowfall at a rate of four inches in three hours. Up to 22 inches of snow was reported at Kirkwood Mountain Resort just south of Lake Tahoe on the California side of the state line. Residents as far south as parts of West Texas and New Mexico may also experience wintry weather with heavy rains and flooding expected to extend all the way to New England by the weekend. And other strange weather news: Hurricane Sandra was just upgraded to a Category Two and is expected to slow down prior to making landfall this weekend in the Baja Peninsula. Hurricane Sandra would be the most powerful hurricane on record this late in the season. An hour's-old newborn has reportedly been left in a nativity scene at a church in New York. The custodian of the church in Queens said he discovered the newborn baby with the umbilical cord still attached. The church has submitted surveillance video to the police, who have not yet identified the person who left the baby. The baby is reported to be very healthy and in stable condition. Have a strange story or a news tip? Email amy at artbell dot com. This has been Amy Martin for Dark Matter Network News.
 
 [02:06:32] Art Bell:  
-My guest is Scott Lemriel, and he's talking about the Seres, a group that he's talked to that I've never heard of. Now, as I sort of, you know, I try to be polite to all my guests, and as I listen to what he's saying, I hear you know small snippets of things that I think I understand. For example, reincarnation-I'm certainly, absolutely flirting with that. Out-of-body experiences-I understand those. But when you get to things like galactic wars between races, and I've heard, of course, all of this before, and you get to these critical things that we're talking about-the you know the stoppage of nuclear conflict and all that-and then some of the physical things that he's been talking about, like polar shifts and so forth and so on-and and you start preaching all of this. It begins to sound, frankly, to some of my listeners, like Scientology, and they're asking that it sounds like some sort of affiliation. It sounds like Scientology on steroids, frankly. No,
+My guest is Scott Lemriel, and he's talking about the Seres, a group that he's talked to that I've never heard of. Now, as I sort of, you know, I try to be polite to all my guests, and as I listen to what he's saying, I hear you know small snippets of things that I think I understand. For example, reincarnation-I'm certainly, absolutely flirting with that. Out-of-body experiences-I understand those. But when you get to things like galactic wars between races, and I've heard, of course, all of this before, and you get to these critical things that we're talking about-the you know the stoppage of nuclear conflict and all that-and then some of the physical things that he's been talking about, like polar shifts and so forth and so on-and and you start preaching all of this. It begins to sound, frankly, to some of my listeners, like Scientology, and they're asking that it sounds like some sort of affiliation. It sounds like Scientology on steroids, frankly.
 
 [02:07:46] R. Scott Lemriel:  
-I don't have any affiliation with any of that.
+No, I don't have any affiliation with any of that.
 
 [02:07:49] Art Bell:  
 Have you? Have people asked you about that before?
@@ -1607,10 +1598,10 @@ And I don't have any association with that group whatsoever.
 Okay. So, if I were in your position, Scott, if I were talking to an alien race that was telling me all the things they have told you and shown you, I would be very hesitant to go out and proselytize for them until I had some kind of actual something, proof of something, you know, that the caller asked for. I'm kind of with the caller.
 
 [02:08:26] R. Scott Lemriel:  
-Yeah, well, I understand that completely. I have no problem with that whatsoever. Well,
+Yeah, well, I understand that completely. I have no problem with that whatsoever.
 
 [02:08:32] Art Bell:  
-Except that you can't supply it.
+Well, except that you can't supply it.
 
 [02:08:34] R. Scott Lemriel:  
 Well, I can.
@@ -1634,7 +1625,7 @@ Okay.
 The only way that I can do that is to provide the way for people to have it for themselves. Isn't that what they're after? My saying something isn't going to do that. What could I say to anybody? What could any human being?
 
 [02:09:01] Art Bell:  
-Okay, here is what I would say. Can't you go back to the Seres and say, " Look, I am working with a lot of skeptical people here, a very skeptical audience. I need some kind of physical proof," and have them give it to you. Why not? They want this information out, right?
+Okay, here is what I would say. Can't you go back to the Seres and say, "Look, I am working with a lot of skeptical people here, a very skeptical audience. I need some kind of physical proof," and have them give it to you. Why not? They want this information out, right?
 
 [02:09:22] R. Scott Lemriel:  
 Oh yeah.
@@ -1667,10 +1658,7 @@ In Washington.
 Ah, yes, that'd be good. Or okay, show us how you control people, or do something, some anything to help us believe beyond you.
 
 [02:10:10] R. Scott Lemriel:  
-Ah, well, that's coming. You'll experience it in your lifetime, that's for sure. So
-
-[02:10:18] R. Scott Lemriel:  
-I'm not the one who calls the shots on people being picked up in a crowd.
+Ah, well, that's coming. You'll experience it in your lifetime, that's for sure. So I'm not the one who calls the shots on people being picked up in a crowd.
 
 [02:10:23] Art Bell:  
 I get that. Yep.
@@ -1688,55 +1676,55 @@ All right. Because I've been through it.
 All right, Scott's on Skype. Do you have a question, Scott?
 
 [02:11:12] Caller 6 (Scott):  
-Yeah. In fact, I agree totally with what you just been saying. I want somebody with a signpost, otherwise you're just asking us to drink the Kool Aid.
+Yeah. In fact, I agree totally with what you just been saying. I want somebody with a signpost, otherwise you're just asking us to drink the Kool-Aid.
 
 [02:11:23] Art Bell:  
-Yeah, it is kind of like that, actually. Do
+Yeah, it is kind of like that, actually.
 
 [02:11:26] R. Scott Lemriel:  
-You want me to share with all of your audience and you how to go about this? I
+Do you want me to share with all of your audience and you how to go about this?
 
 [02:11:30] Art Bell:  
-Don't even like Kool Aid.
+I don't even like Kool-Aid.
 
 [02:11:31] Caller 6 (Scott):  
-Not how I want a point in place.
+Not how. I want a point in place.
 
 [02:11:34] Art Bell:  
-Yeah. In
+Yeah.
 
 [02:11:35] Caller 6 (Scott):  
-Other words, enough of me sitting here. In other words, meditating. I want physical proof, like art was seen.
+In other words, enough of me sitting here. In other words, meditating. I want physical proof, like Art was saying.
 
 [02:11:43] Art Bell:  
-And with that, it's
+And with that-
 
 [02:11:44] Caller 6 (Scott):  
-Time you put up or shut up.
+It's time you put up or shut up.
 
 [02:11:46] Art Bell:  
 With that physical proof, well, maybe he hasn't received it yet. Scott hasn't received it yet. Okay, fine. I'm saying go to these Seres you talk about and tell them in order to properly explain to the people that are listening to what you're saying, you need some kind of proof, something you can lay out for them. It's a reasonable request, Scott.
 
 [02:12:10] R. Scott Lemriel:  
-The first thing that's going to happen for your listeners and you, I can say from my experience, they're going to have experiences when they leave their body at night first, because they all do, even if they don't remember what it is they did when they come back. We'll
+The first thing that's going to happen for your listeners and you, I can say from my experience, they're going to have experiences when they leave their body at night first, because they all do, even if they don't remember what it is they did when they come back.
 
 [02:12:23] Art Bell:  
-See again. You're going to perhaps a reasonable area to explain the extraordinary, and you're giving us the extraordinary, but saying, well, leave your bodies. Yeah, people, I think probably can leave their bodies. That's something humans probably can do, but that doesn't prove the
+Well, see, again. You're going to perhaps a reasonable area to explain the extraordinary, and you're giving us the extraordinary, but saying, well, leave your bodies. Yeah, people, I think probably can leave their bodies. That's something humans probably can do, but that doesn't prove the
 
 [02:12:41] R. Scott Lemriel:  
-Galactic. They don't bring back the awareness of it. That's part of the implants. Most people don't.
+Galactic. They don't bring back the awareness of it. That's part of the implants. Most people don't-
 
 [02:12:47] Art Bell:  
 Scott,
 
 [02:12:48] R. Scott Lemriel:  
-Bring back much of it.
+bring back much of it.
 
 [02:12:49] Caller 6 (Scott):  
-Well, that just points out that you don't have the proof, sir. I mean, if nothing else, we missed the doctor who could take those implants out. I think he passed away not long ago. And before people on Earth, people
+Well, that just points out that you don't have the proof, sir. I mean, if nothing else, we missed the doctor who could take those implants out. I think he passed away not long ago. And before people on Earth-
 
 [02:13:04] R. Scott Lemriel:  
-On Earth are not capable of removing implants themselves. That's the problem.
+People on Earth are not capable of removing implants themselves. That's the problem.
 
 [02:13:07] Art Bell:  
 Well, there have been some removed. There have been some removed.
@@ -1748,10 +1736,10 @@ Well, and do you know any people that have had those removed that can come to yo
 Well, do you have any people that have had near-death experiences that come back and tell you where they've been? All. You're giving me is witchcraft.
 
 [02:13:33] R. Scott Lemriel:  
-No, I don't dabble in any of that nonsense. That's
+No, I don't dabble in any of that nonsense. That's not where I'm coming from.
 
 [02:13:37] Caller 6 (Scott):  
-Not where I'm coming from. No, you've got a whole different sense of nonsense.
+No, you've got a whole different sense of nonsense.
 
 [02:13:42] R. Scott Lemriel:  
 Well, that's because you want it handed to you on a silver platter. You don't want to do anything to get it.
@@ -1763,19 +1751,16 @@ No, I think look, he would accept, and I would accept any bit of real, actual pr
 Right. Correct.
 
 [02:14:04] Art Bell:  
-Well, send them a message that you need something that you can lay out. Do
+Well, send them a message that you need something that you can lay out.
 
 [02:14:08] R. Scott Lemriel:  
-You do you really believe that they weren't listening the whole time this show was taking place?
+Do you-do you really believe that they weren't listening the whole time this show was taking place?
 
 [02:14:14] Art Bell:  
 For all I know, they are.
 
-[02:14:15] R. Scott Lemriel:  
-Do
-
-[02:14:16] Caller 6 (Scott):  
-They have Wi-Fi? So
+[02:14:15] Caller 6 (Scott):  
+Do they have Wi-Fi? So-
 
 [02:14:18] R. Scott Lemriel:  
 They don't need it.
@@ -1832,7 +1817,7 @@ No, I want you to show me. Yeah.
 Oh, you okay? Then you're not open to finding this out for yourself, for your own experience.
 
 [02:15:41] Caller 6 (Scott):  
-You say you want. I'm not taking your Kool Aid.
+You say you want. I'm not taking your Kool-Aid.
 
 [02:15:44] Art Bell:  
 Oy vey.
@@ -1844,7 +1829,7 @@ Yeah, well.
 All right. Thank you for the call, and I must say I'm in agreement. I did listen very politely, Scott, and probed, you know, what you had to say, but I just
 
 [02:16:02] R. Scott Lemriel:  
-If you sit with your family and tonight or tomorrow morning, and send out the hue like this, you
+If you sit with your family and tonight or tomorrow morning, and send out the HU like this, you
 
 [02:16:10] Art Bell:  
 Yeah, I got that earlier,
@@ -1856,7 +1841,7 @@ And send this out safely. This statement safely show me purposefully hidden trut
 Yeah, yeah,
 
 [02:16:20] R. Scott Lemriel:  
-And the much greater knowing of the expansive love within it. And if you do that sincerely, and you send that hue out to this intruder that's been bothering you.
+And the much greater knowing of the expansive love within it. And if you do that sincerely, and you send that HU out to this intruder that's been bothering you.
 
 [02:16:30] Art Bell:  
 Yes,
@@ -1877,25 +1862,25 @@ Hey.
 I hope that's me.
 
 [02:16:41] Art Bell:  
-That's
+That's you.
 
 [02:16:41] Caller 7:  
-You. I'm in Anchorage anyway. Yeah. I have a kind of a comment. I sort of get what Scott's talking about, and it's interesting. I've been involved for a number of years with a spiritual growth organization in which the hue tone is one of the primary chants that we use for meditation.
+I'm in Anchorage anyway. Yeah. I have a kind of a comment. I sort of get what Scott's talking about, and it's interesting. I've been involved for a number of years with a spiritual growth organization in which the HU tone is one of the primary chants that we use for meditation.
 
 [02:17:04] Art Bell:  
-Yes, ma'am. I've heard this many times, and I'm familiar with it also. It's just that he's laid out some fantastic stuff here, and other than trying to have this hue experience, there's nothing else to back it up. And I'm just saying, why not go to these Seres and tell them, look, I need your help here.
+Yes, ma'am. I've heard this many times, and I'm familiar with it also. It's just that he's laid out some fantastic stuff here, and other than trying to have this HU experience, there's nothing else to back it up. And I'm just saying, why not go to these Seres and tell them, look, I need your help here.
 
 [02:17:28] R. Scott Lemriel:  
 They've heard you.
 
 [02:17:28] Caller 7:  
-Yeah, no, I get Art. I totally get what you're saying to Scott, and I understand that. And I'm just curious because I've never heard of what the book or the Seres or what Scott's talking about. And so I just thought it was interesting that I've been taught that hue is an ancient Sanskrit word for the name one of the names of God.
+Yeah, no, I get Art. I totally get what you're saying to Scott, and I understand that. And I'm just curious because I've never heard of what the book or the Seres or what Scott's talking about. And so I just thought it was interesting that I've been taught that HU is an ancient Sanskrit word for the name one of the names of God.
 
 [02:17:51] Art Bell:  
 Right.
 
 [02:17:51] Caller 7:  
-So you know I can understand why there might be a connection, and you know I have not had the experience that Scott's talking about chanting hue, but I have had experiences that have been meaningful and important in my personal growth. So you know, maybe it's just a matter of you know. Let's consider it from a spiritual perspective. Maybe it's not about proof as much as it's about faith and working it for yourself. I don't know.
+So you know I can understand why there might be a connection, and you know I have not had the experience that Scott's talking about chanting HU, but I have had experiences that have been meaningful and important in my personal growth. So you know, maybe it's just a matter of you know. Let's consider it from a spiritual perspective. Maybe it's not about proof as much as it's about faith and working it for yourself. I don't know.
 
 [02:18:18] Art Bell:  
 Right, I know, but without proof, it's hubris. Anyway, thank you for the call very much. And here's somebody named Steve. Hi, Steve on Skype.
@@ -1904,10 +1889,10 @@ Right, I know, but without proof, it's hubris. Anyway, thank you for the call ve
 Hey, Art, calling in because I mean, this guy-he sounds very interesting. But why does he keep dancing around when you're asking him for proof? He just
 
 [02:18:42] Art Bell:  
-Because he doesn't have it. He doesn't really answer the questions. Well, because he doesn't have it, he doesn't have proof. You
+Because he doesn't have it. He doesn't really answer the questions. Well, because he doesn't have it, he doesn't have proof.
 
 [02:18:50] R. Scott Lemriel:  
-Guys are expecting me to have a spaceship land in front of you while we're talking on the show. Is that what you're after?
+You guys are expecting me to have a spaceship land in front of you while we're talking on the show. Is that what you're after?
 
 [02:18:57] Caller 8 (Steve):  
 That would be fantastic. Telling us to go out and like hunt in the dawn. I mean, honestly, with your intruder problem, what you need is a good security system, maybe a couple security guards. You know, maybe some old retired military personnel like myself. That's what I've done. You don't need some weird third dimensional or fourth dimensional creature who may or may not exist. I am willing.
@@ -1922,16 +1907,16 @@ But
 Nothing like he's talking about. Listen to me for a second. I am willing to accept the fantastic. That's what this show is all about: examining the possibility of the fantastic, and I'm willing to accept it. I just want some kind of proof, something that says, "Hey, look, this is real."
 
 [02:19:39] R. Scott Lemriel:  
-If you begin to send out the hue under your own efforts, of your own will, you'll get that proof. There isn't any other way I know. I
+If you begin to send out the HU under your own efforts, of your own will, you'll get that proof. There isn't any other way I know.
 
 [02:19:49] Caller 8 (Steve):  
-Don't buy it.
+I don't buy it.
 
 [02:19:50] R. Scott Lemriel:  
 I can't command these guys to come down and pick you up because you're what you are, the way you are. It's not my prerogative.
 
 [02:19:57] Art Bell:  
-Look, it's your job. If you're really some kind of ambassador, in my opinion, to if you want to move all this forward, you're going to have to get past hue into something solid that people can look at and believe.
+Look, it's your job. If you're really some kind of ambassador, in my opinion, to if you want to move all this forward, you're going to have to get past HU into something solid that people can look at and believe.
 
 [02:20:16] R. Scott Lemriel:  
 I have no problem with why I'm on the show, Art.
@@ -1973,10 +1958,10 @@ News for you.
 That should be easy. I mean, look at the group Anonymous. They're able to hack the whole entire internet, and they're just a group of you know people in some basement somewhere. If there is a super intelligent alien race, they should be able to hack our satellite communications with no problem and blanket the Earth with a blanket statement very very easily.
 
 [02:21:32] Art Bell:  
-There you go. All right. Thank you. I agree with that. Something of that. I do
+There you go. All right. Thank you. I agree with that. Something of that.
 
 [02:21:37] R. Scott Lemriel:  
-Too. And if it happened, would you believe where it was coming from? How would you know it wasn't just your own government doing? How?
+I do too. And if it happened, would you believe where it was coming from? How would you know it wasn't just your own government doing? How?
 
 [02:21:44] Art Bell:  
 Well, you have a very good point there. Actually, if it happened, somebody would say it was anonymous.
