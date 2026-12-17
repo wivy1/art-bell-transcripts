@@ -1102,7 +1102,7 @@ That's
 [02:04:56] Art Bell:  
 Correct. Anybody else write a book?
 
-[02:04:58] Unknown Speaker 11:  
+[02:04:58] Paul H. Smith:  
 Not
 
 [02:04:59] Paul H. Smith:  
@@ -1548,7 +1548,7 @@ Yes. There are some things that people always ask about. You know, have you remo
 [02:41:18] Art Bell:  
 Personally, I think there'd be a lot more joy in remote viewing Marilyn Monroe's life. Right.
 
-[02:41:23] Unknown Speaker 12:  
+[02:41:23] Unknown Speaker 11:  
 Wildcard.
 
 [02:41:25] Lyn Buchanan:  
@@ -1596,7 +1596,7 @@ Damn! I hate that. I, you know, even though you feel the results will be differe
 [02:43:55] Lyn Buchanan:  
 It is to me too. In fact, one of the questions that I have on that subdirectory of your page, someone asked me about it, and I said that if it shows up on the internet, then these what's called open source intelligence gatherers-they gather intelligence from newspapers, magazines, the internet, and so on. They have search engines, and if I speak about this on the internet, I know that by the next morning, if I have said the word "Hussein," Arab country stuff like this, then that winds up in an intelligence database in a foreign country.
 
-[02:44:43] Unknown Speaker 13:  
+[02:44:43] Unknown Speaker 12:  
 Really?
 
 [02:44:44] Lyn Buchanan:  
