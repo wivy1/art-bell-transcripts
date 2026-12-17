@@ -1728,8 +1728,32 @@ All right, and so are we, and we will continue after this break. Captain Crunch,
 [01:21:39] Art Bell:  
 Here's a modern modern day tribute to the computer world. I love this thing. Listen to this.
 
-[01:21:49] Unknown Speaker 2:  
-From Airport 1975 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95. Product support, how may I help you? Please, I can't see my document. I need your help. Damn, I'll have to jot you down. You see the same icon? You have to click it once! I can't! I'm scared! Every woman has got to try! Okay. Okay. I'll click it twice. I mean once. I mean no. No. We're rebooting. We're gonna crash. So complicated. Charlton Heston, Karen Black, and George. Karen Black, and George Kennedy, and billionaire Bill Gates. Windows 95.
+[01:21:49] Unknown Speaker 2 (recording):  
+From the producers of Airport 1975 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
+
+[01:21:58] Unknown Speaker 3 (recording):  
+Product support, how may I help you?
+
+[01:22:02] Unknown Speaker 4 (recording):  
+Please, I can't save my document. I need your help.
+
+[01:22:04] Unknown Speaker 3 (recording):  
+Damn, I'll have to duck you down. You see the save icon? You have to click it once!
+
+[01:22:12] Unknown Speaker 4 (recording):  
+I can't! I'm scared!
+
+[01:22:14] Unknown Speaker 3 (recording):  
+Damn it, woman! You've got to try!
+
+[01:22:16] Unknown Speaker 4 (recording):  
+Okay. Okay. I'll click it twice. I mean once. I mean no.
+
+[01:22:20] Unknown Speaker 5 (recording):  
+No. We're rebooting. We're gonna crash. So complicated.
+
+[01:22:28] Unknown Speaker 2 (recording):  
+Charlton Heston, Karen Black, and George Kennedy as billionaire Bill Gates. Windows 95.
 
 [01:22:39] Art Bell:  
 So, Captain Crunch will be back here in a moment. You've got a question for him? I'll get the members on the air here in a second. Probably the world's most famous hacker, Captain Crunch, otherwise known as John Draper, and he's in the Bay Area at an undisclosed location, on a payphone, I might add. And he is somebody who many years ago hacked into the phone company's trunking systems, learned how to make free calls, had lots of conferences with buddies and other hackers until the FBI closed in on the captain. Captain, did a little time, paid his debt to society, had his record expunged, and is telling his story now. And we've got Captain, I think, still there, right? Captain? Oh no, Captain, where are you? Oh, Captain seems to have disappeared. Captain, Captain, where are you? Captain, Captain, Captain, what happened? You know, I might have expected this. The Captain seems to be. We'll leave this line open for a moment and see if the Captain comes back to it. This is very sad. Caller, are you there? Yes. Yes, something seems to have happened to the captain, as in a disconnect.
@@ -1875,7 +1899,7 @@ Here's one. Here's one that I know you have to respond to. This is actually I do
 [01:30:35] Art Bell:  
 That's
 
-[01:30:35] Unknown Speaker 3:  
+[01:30:35] Unknown Speaker 6:  
 Right.
 
 [01:30:35] Caller 2 (Steve):  
@@ -1893,7 +1917,7 @@ So, what is your question?
 [01:31:13] Caller 2 (Steve):  
 My question is, what did you do about that?
 
-[01:31:16] Unknown Speaker 4:  
+[01:31:16] Unknown Speaker 7:  
 All right,
 
 [01:31:17] Art Bell:  
@@ -2508,7 +2532,7 @@ I've heard about a box. I don't know what they call them-blue, red, or purple-bu
 [01:55:30] Caller 11:  
 The phones into a home into microphones without having to bug the home.
 
-[01:55:34] Unknown Speaker 5:  
+[01:55:34] Unknown Speaker 8:  
 Yeah,
 
 [01:55:35] John Draper:  
@@ -2583,7 +2607,7 @@ A really good tap that was that that was placed on the phone line at the central
 [01:57:02] Art Bell:  
 Yeah, and it's funny, you know. As much as we sit here and talk about a click on the phone or whatever, you'd never, you'd never hear a click. No, that's true. My guess is that plenty of offices are listening to us right this moment. I'm sure the people, John, Captain, do you think that people in the phone company-this is really a hard question-but those with idle time on their hands, do you think that, for example, this program right now-they know we're connected on a line, right?
 
-[01:57:33] Unknown Speaker 6:  
+[01:57:33] Unknown Speaker 9:  
 Mm-hmm.
 
 [01:57:33] Art Bell:  
@@ -2715,7 +2739,7 @@ The Tron Box. Can you fill me
 [02:01:45] Caller 14:  
 In on what that does? Well, I guess you probably didn't
 
-[02:01:48] Unknown Speaker 7:  
+[02:01:48] Unknown Speaker 10:  
 Make it then. it it's used to fool the electric company.
 
 [02:01:53] John Draper:  
@@ -2874,13 +2898,13 @@ No kidding.
 [02:05:31] Caller 16 (Linda):  
 Yeah, so they're aware of that. Yeah, and it shows the charity office. Because operators can say we can tell that.
 
-[02:05:36] Unknown Speaker 8:  
+[02:05:36] Unknown Speaker 11:  
 Oh,
 
 [02:05:36] Caller 16 (Linda):  
 You can.
 
-[02:05:37] Unknown Speaker 9:  
+[02:05:37] Unknown Speaker 12:  
 Oh,
 
 [02:05:38] John Draper:  
@@ -3996,7 +4020,7 @@ Can do it, Captain.
 [02:39:50] Art Bell:  
 Stay right there.
 
-[02:40:02] Unknown Speaker 10:  
+[02:40:02] Unknown Speaker 13:  
 To purchase all five hours of tonight's interview with Hacker Captain Crunch, all without commercial interruptions, dial 1-800-917-4278 and ask for tape number nine seven zero two zero six cost is thirty three dollars and fifty cents. That number is 1-800-917-4278. And now back to the best of Art Bell.
 
 [02:40:42] Art Bell:  
@@ -4200,7 +4224,7 @@ Yeah. I also I also was wondering about the DSS satellite chips that they're hac
 [02:47:47] Art Bell:  
 No, I don't. I don't want to get into that. That'll get us in trouble. I I know about that, but I don't want to talk about it. It's satellite service and the various encryption modes. Oh,
 
-[02:47:58] Unknown Speaker 11:  
+[02:47:58] Unknown Speaker 14:  
 Oh,
 
 [02:47:59] Caller 30:  
@@ -4416,7 +4440,7 @@ Really?
 [02:55:37] John Draper:  
 Yeah, actually, Kevin Mitnick did it. It's called social engineering. Talking to the right kind of people, convincing the person at the other end of the telephone that you are who you are, not who you are, but are somebody else. In other words, social engineering. You know, calling the switching office and say, " Hey, I got a box on this phone line. Do you have the phone number?" Say, " Let me go check."
 
-[02:56:01] Unknown Speaker 12:  
+[02:56:01] Unknown Speaker 15:  
 Ah.
 
 [02:56:02] Art Bell:  
@@ -4437,7 +4461,7 @@ To the book, anyway. Mitnick was
 [02:56:45] John Draper:  
 Actually able to contact contact the phone company's switching office and actually actually got a tap removed from his line and actually put on the FBI line.
 
-[02:56:55] Unknown Speaker 13:  
+[02:56:55] Unknown Speaker 16:  
 Ha
 
 [02:56:56] Art Bell:  
@@ -4691,7 +4715,7 @@ He was just clicking on her line. Yeah.
 [03:08:20] Art Bell:  
 Why? Now that is one.
 
-[03:08:22] Unknown Speaker 14:  
+[03:08:22] Unknown Speaker 17:  
 Type
 
 [03:08:22] John Draper:  
