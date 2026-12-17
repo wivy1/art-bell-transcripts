@@ -50,7 +50,7 @@ I'm sure you heard about the standoff, the big 56-hour standoff with a homicide 
 
 And then here it is appearing in the Associated Press. Listen to this: Could the petroleum joyride, cheap, abundant oil that has sent the global economy whizzing along with a pedal to the metal and the AC blasting for decades now be coming to an end? Some observers in the oil industry now think so. They predict that this year, maybe next, almost certainly by the end of the decade, the world's oil production, having grown exuberantly for more than a century, is going to peak and then begin to decline, and then it will really be all downhill. The price of oil will increase drastically. Major oil-consuming countries will experience crippling inflation, unemployment, and economic instability. Princeton University geologist Kenneth S. Deffeyes predicts a permanent state of oil shortage. Now that appears in this hour's five-minute Associated News summary. So what was and has been reported here for quite some time now about peak oil and where we are and what's going to happen when, you know, we begin running out. All of that is breaking from Coast to Coast into the mainstream press, as you know, occurs with so many of the stories that we have for you here. I'm afraid that this next story is indicative of something larger going on. The headline is increase in dead zones, starving the world's seas. It has arrived early, and it's bigger than ever, and it promises a summer of death and destruction. The annual dead zone in the Gulf of Mexico, starved of oxygen and thus killing fish and underwater vegetation, actually everything, has appeared earlier than usual this year, and this is just one sign of a rapidly growing crisis. The number of similar dead zones in the world's seas has doubled every decade since 1960 as a result of increasing pollution. The United Nations Environment Programme says there are now 146 dead zones worldwide, mainly around the coasts of rich countries. No surprise there. Its executive director calls their growth "a gigantic global experiment, triggering alarming and sometimes irreversible effects." Now, once again, these are gigantic zones in the world's seas, zones where nothing lives. Nothing, not fish, not any aquatic life of any sort. Perhaps right down to the microbial level. Absolutely nothing lives. So there you have it. All right, we're going to take a break, and when we come back, we're going to do all the open lines you would like. So listen carefully because the phone numbers are a little different on the weekend. But in a moment, we'll open the lines and see what awaits us in the nighttime. I'm Art Bell.
 
-[00:22:50] Ross Mitchell:  
+[00:22:50] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:32] Art Bell:  
@@ -512,7 +512,7 @@ Not at all. You know, she's, you know, a person of that vitality. You know she's
 [00:42:48] Art Bell:  
 All right. Well, thank you, thank you. And I'm sure she'd be glad to hear that. That's Susan Meckley. The story's on the website if you happen to miss it, along with the audio of the communication I had with her. She's approaching Hilo, Hawaii, and it's my sincerest hope that the Hilo media will be out there to greet her. Certainly, she is deserving of that. And what a story! I mean, what a story! Maybe the wire services ought to be out there, kind of thing. Just isn't done, not by the likes of me, anyway. Susan Meckley, pretty heroic heroine, actually. From the high desert in the middle of the night, I'm Art Bell. This is Coast to Coast AM.
 
-[00:45:00] Ross Mitchell:  
+[00:45:00] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:42] Art Bell:  
@@ -719,7 +719,7 @@ Yeah, I'd say it's real. Whether we can travel to it, that's a harder question. 
 [01:05:02] Art Bell:  
 All right, so that means there's one long line, curving or straight. I don't know, but with all events, past, current, and future, all waiting there to be explored, as Susan explores the ocean. I'm Art Bell.
 
-[01:06:54] Ross Mitchell:  
+[01:06:54] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:35] Art Bell:  
@@ -1019,7 +1019,7 @@ Not central. In other words, there was a time when people tried to say the obser
 [01:26:48] Art Bell:  
 Got it. All right, hold it right there, Professor. Professor Brian Greene is my guest from the High Desert in the middle of the night, where we talk things just like this all the time. I'm Art Bell. As the old saying goes, touch not that dial.
 
-[01:28:45] Ross Mitchell:  
+[01:28:45] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:25] Art Bell:  
