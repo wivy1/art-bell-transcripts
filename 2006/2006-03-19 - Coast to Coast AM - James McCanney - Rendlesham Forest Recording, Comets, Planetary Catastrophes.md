@@ -252,10 +252,10 @@ What do they call it up there? Three minutes, maybe four.
 Maybe.
 
 [00:14:42] Art Bell:  
-Thank you very much. East of the Rockies, you're on the air. Hello. Hi. Hi.
+Thank you very much. East of the Rockies, you're on the air.
 
 [00:14:47] Caller 7:  
-East of the Rockies.
+Hello. Hi. Hi. East of the Rockies?
 
 [00:14:48] Art Bell:  
 That be you? Yes.
