@@ -592,13 +592,13 @@ Yeah, that was you know, of course he you know it takes direction too. You know,
 Then how cool is it later to see the finished product and see how right it all was?
 
 [00:53:08] Dan Aykroyd:  
-Well, it's a miracle how movies get made in the movie place. You have 150 people coming together for three months, all of different trades. Still a business that hasn't changed since 1928, since sound came in, because you have the picture recorded separately and then the sound recorded separately, and it's all married later. That still hasn't changed. The lighting essentially hasn't changed. There's new types of lights and trucks and that, but basically it's the same technologically really, except there's video assist now and editing is done on video. But the way a movie shot is essentially the same as it is in 1928. You have this primitive system. You have you know still I believe negatives sometimes are being cut by a negative cutter with white gloves, you know, and you know you have all these different trades contributing. It takes a long time. You have a star actor working for a week or two, and then that actor might go away for a week and come back. You know, you hope nothing happens to them.
+Well, it's a miracle how movies get made in the movie place. You have 150 people coming together for three months, all of different trades. Still a business that hasn't changed since 1928, since sound came in, because you have the picture recorded separately and then the sound recorded separately, and it's all married later. That still hasn't changed. The lighting essentially hasn't changed. There's new types of lights and trucks and that, but basically it's the same technologically really, except there's video assist now and editing is done on video. But the way a movie's shot is essentially the same as it is in 1928. You have this primitive system. You have you know still I believe negatives sometimes are being cut by a negative cutter with white gloves, you know, and you know you have all these different trades contributing. It takes a long time. You have a star actor working for a week or two, and then that actor might go away for a week and come back. You know, you hope nothing happens to them.
 
 [00:54:05] Art Bell:  
 Yeah, yeah.
 
 [00:54:07] Dan Aykroyd:  
-It's amazing how these films have come together. I've just been gratified to have worked with the best people in my career. I mean, my success is due to the people I've worked with, and it's always great when you sit in that screening room and or with an audience, even better. And all the jokes are working, and all the moments are working. That's it's you know the peak of creativity and I guess satisfaction as an artist.
+It's amazing how these films have come together. I've just been gratified to have worked with the best people in my career. I mean, my success is due to the people I've worked with, and it's always great when you sit in that screening room or with an audience, even better. And all the jokes are working, and all the moments are working. That's... it's, you know, the peak of creativity and, I guess, satisfaction as an artist.
 
 [00:54:33] Art Bell:  
 Yeah, you really know when you're on, don't you?
@@ -610,7 +610,7 @@ Well, you hope you know when you're shooting it, and then you know, they're depe
 Yeah, but you can feel it when it's clicking. You can absolutely feel it.
 
 [00:54:53] Dan Aykroyd:  
-Feel it in an audience.
+You can feel it in an audience.
 
 [00:54:54] Art Bell:  
 Yeah, I mean, that's right.
@@ -634,19 +634,19 @@ We met through a mutual friend in L.A., who is doing a really interesting docume
 Oh.
 
 [00:55:54] Dan Aykroyd:  
-And she is a native Canadian, an Aboriginal Canadian from one of the tribal bands up there. David is that not the Dene?
+And she is a native Canadian, an Aboriginal Canadian from one of the tribal bands up there. David, is that not the Dene?
 
 [00:56:06] David B. Sereda:  
-It's the Stolo.
+It's the Stó:lō.
 
 [00:56:08] Dan Aykroyd:  
-Stolo, Stolo, yes. And so David is a colleague of hers, and I guess we met just to kind of hang out in L.A. at the House of Blues, and then and she told me that David had some interest in subjects that I was interested in, and then we got to sitting down and of course shared all the common references about UFOs and UAPs among other things. David is very, I would say, spiritually advanced, very healthy, and I need some of his DNA.
+Stó:lō, Stó:lō, yes. And so David is a colleague of hers, and I guess we met just to kind of hang out in L.A. at the House of Blues, and then and she told me that David had some interest in subjects that I was interested in, and then we got to sitting down and of course shared all the common references about UFOs and UAPs among other things. David is very, I would say, spiritually advanced, very healthy, and I need some of his DNA.
 
 [00:56:41] Art Bell:  
 I once did a program, by the way, Dan. If you're on a portable phone, you need to.
 
 [00:56:45] Dan Aykroyd:  
-I'm not actually. I'm on the maybe I'm on the landline here.
+I'm not, actually. I'm on the... maybe I'm on the landline here.
 
 [00:56:51] Art Bell:  
 Oh, okay.
