@@ -459,7 +459,7 @@ That's- yeah, that's a tough question. I feel on one level that I do know the re
 All right, Katharina, hold that thought. We're going to go do the news. You won't hear anything. Don't let that worry you. We'll be right back to you, Katharina Wilson. We'll pick it up at that point. This is Dreamland.
 
 [00:42:04] Ross Mitchell:  
-We continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702, 727-1222, 702-727-1222, or the wildcard line at area code 702, 727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+We continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:42:35] Art Bell:  
 Now again, here I am. My guest is Katharina Wilson. She is author of a book called The Alien Jigsaw, just picked up by Barnes and Noble. So you'll be able to get it anywhere. And we're going to find out more about her experiences in just a moment. Back now to Katharina Wilson. Katharina,
