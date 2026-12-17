@@ -631,10 +631,10 @@ Ellen. He didn't mean for real. He meant on the show.
 Yeah,
 
 [00:36:59] Unknown Speaker 6:  
-Yeah. Oh, oh, oh.
+Yeah.
 
 [00:36:59] Art Bell:  
-See, see how seriously you're taking that role. Exactly.
+Oh, oh, oh. See, see how seriously you're taking that role. Exactly.
 
 [00:37:03] Hank Cohen:  
 You got to watch what you say to her. She's always a reaper.
