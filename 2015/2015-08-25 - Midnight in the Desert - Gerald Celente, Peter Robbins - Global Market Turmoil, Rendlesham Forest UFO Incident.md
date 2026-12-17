@@ -22,7 +22,7 @@ Yes, it has.
 When did we last talk?
 
 [00:06:35] Gerald Celente:  
-God, it had to be a couple of years ago. But I was thinking back. I believe we began talking probably in the early '90s, '80s, early '90s.
+God, it had to be a couple of years ago. But I was thinking back. I believe we began talking probably in the early '90s, late '80s, early '90s.
 
 [00:06:47] Art Bell:  
 Sounds about right.
@@ -488,13 +488,13 @@ He may make good deals, and that's going to be his. That's going to be his card 
 No, they aren't. I mean, you know, he says that Bush is boring, and frankly, compared to Trump, Bush is boring. Now it may be in the end President Bush again, but you know he's right. I mean the guy is exciting. He's fun to listen to. It's fun to imagine somebody with that with those kind of cojones running things for a change. And so, what a phenomenon!
 
 [00:46:05] Gerald Celente:  
-Yeah, and as I said, if the election were held now, he would win. It's difficult to say what's going to happen between now and I mean, look how early they're starting this thing in 2016, November. But as the cards are playing now, he has no competition. These guys, you know, I mentioned you. I worked up in the Senate. It was the worst job I ever had. I'd be talking to my buddy at the back of the chamber, and a senator would walk in, and my friend would leave me and follow the senator like a little puppy dog to his desk. Pull out his chair, push it in, and help him sit down. And my friend would come back, and I'd say, "Hey, man, what's the matter? The cat can't sit down by himself. He needs some help." And they say, "You know, Gerald, if you have that kind of attitude, you're not going to get very far over here." I said, "You got it right, man. I'm not going to suck up to get my way up. That's what these parties are. These are boys."
+Yeah, and as I said, if the election were held now, he would win. It's difficult to say what's going to happen between now and I mean, look how early they're starting this thing in 2016, November. But as the cards are playing now, he has no competition. These guys, you know, I mentioned you. I worked up in the Senate. It was the worst job I ever had. I'd be talking to my buddy at the back of the chamber, and a senator would walk in, and my friend would leave me and follow the senator like a little puppy dog to his desk. Pull out his chair, push it in, and help him sit down. And my friend would come back, and I'd say, "Hey, man, what's the matter? The cat can't sit down by himself. He needs some help." And they'd say, "You know, Gerald, if you have that kind of attitude, you're not going to get very far over here." I said, "You got it right, man. I'm not going to suck up to get my way up. That's what these parties are. These are boys."
 
 [00:46:55] Art Bell:  
 All right, listen. We're coming to the end of this program. I want to give you a chance to promo whatever you want to promo.
 
 [00:47:01] Gerald Celente:  
-Well, of course, the Trends Journal, and go to our website, `trendsresearch.com`, and it's not only the Trends Journal, which is 54 pages, full color, no ads, digital and print, highest quality, and it's history before it happens, and we also have a Trends Monthly, a Trends This Week, and every weekday Trends in the News. And all right, we know that people are having a difficult time. There's a discount request page there. We try to make it available to everyone so that we could help them prepare, survive, and prevail in these coming times.
+Well, of course, the Trends Journal, and go to our website, `trendsresearch.com`, and it's not only the Trends Journal, which is 54 pages, full color, no ads, digital and print, highest quality, and it's history before it happens, and we also have a Trends Monthly, a Trends This Week, and every weekday Trends in the News. And, Art, we know that people are having a difficult time. There's a discount request page there. We try to make it available to everyone so that we could help them prepare, survive, and prevail in these coming times.
 
 [00:47:35] Art Bell:  
 Well, my daughter's college fund is going down because it's tied to the market. So I'm not happy about what's going on. Is it buy, sell, or hold?
@@ -996,7 +996,7 @@ Really?
 Yeah,
 
 [01:33:13] Art Bell:  
-Not serious, huh?
+That serious, huh?
 
 [01:33:14] Peter Robbins:  
 Yes, sir.
@@ -1166,7 +1166,7 @@ What the listeners think about this and whether they think it's a good idea, whe
 I appreciate that, and I'm sorry you feel that way, Art. Look, it's your show, and it's my first time back as a guest. But yeah, all right,
 
 [01:46:00] Art Bell:  
-All right, hold on. I'm going to take some pauses. I mean, let's see how the audience feels about it. Amy on Skype, you're on the air.
+All right, hold on. I'm going to take some calls. I mean, let's see how the audience feels about it. Amy on Skype, you're on the air.
 
 [01:46:08] Caller 1 (Amy):  
 Hi, Art. Thanks for having me again on the show.
