@@ -1716,11 +1716,8 @@ Oh well, yeah, hot time in the old times.
 [02:26:43] Art Bell:  
 Maybe literally.
 
-[02:26:44] Unknown Speaker 3:  
-Yeah,
-
-[02:26:45] Edward A. Dames:  
-Hot time in the old towns.
+[02:26:44] Edward A. Dames:  
+Yeah, hot time in the old towns.
 
 [02:26:46] Art Bell:  
 Yeah, not pretty, not pretty.
