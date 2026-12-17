@@ -188,10 +188,10 @@ And it's interesting. I'm sure you've had a million opportunities over the years
 Well, you have to be able to trust the people you're with when you're doing this. You have to believe, you know, and trust what they say. Any experiences that they have, you need to be able to trust what they're saying.
 
 [00:21:59] Brendan Cook:  
-And we all just get along so well. I mean,
+And we all just get along so well.
 
 [00:22:01] Barbara McBeath:  
-We are like family.
+I mean, we are like family.
 
 [00:22:04] Art Bell:  
 And over the years, as I mentioned earlier in the show, you've never-I don't know-you haven't written a book. You don't solicit donations. You don't do anything for money. I guess that's intentional, right?
@@ -755,10 +755,10 @@ Well, Barbara, she's talked -
 Here, here in the world.
 
 [00:57:51] Brendan Cook:  
-She's talked about you know people that have seen or people that she's talked to that have seen ghosts in different stages of their life. They've appeared as you know when they're younger, and then they've appeared as an old person. They've appeared in middle age. So I, you know, who knows? I mean,
+She's talked about you know people that have seen or people that she's talked to that have seen ghosts in different stages of their life. They've appeared as you know when they're younger, and then they've appeared as an old person. They've appeared in middle age. So I, you know, who knows?
 
 [00:58:12] Barbara McBeath:  
-You could be the state of mind of that person at the time.
+I mean, you could be the state of mind of that person at the time.
 
 [00:58:18] Art Bell:  
 Could be. We're going to take when we go to a break here. We're going to take a look at the lines. I'm hearing some for some reason. I'm hearing you cut out a little bit. Is there anything you can do with the phones on your end?
@@ -1066,7 +1066,7 @@ Well, I was just going to say I'm actually really glad we did that because I don
 [01:15:06] Art Bell:  
 No, not in real time.
 
-[01:15:07] Brendan Cook:  
+[01:15:07] Art Bell:  
 Yeah.
 
 [01:15:08] Art Bell:  
