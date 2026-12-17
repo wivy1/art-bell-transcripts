@@ -503,7 +503,7 @@ Yes.
 Yes. It looked like it was the car, the transport system stuck in the tube, abandoned long, long ago.
 
 [00:31:42] Art Bell:  
-Oh man, I'm not sure I can make that big a leap. It does. There's certainly you're right about the glint, but I couldn't make the leap to say it's probably some sort of transport stuck in there.
+Oh man, I'm not sure I can make that big a leap. It does... There's certainly... You're right about the glint, but I couldn't make the leap to say it's probably some sort of transport stuck in there.
 
 [00:31:52] Richard C. Hoagland:  
 But if you're looking at this as a transportation network, and the reason I was-
@@ -533,7 +533,7 @@ Yes.
 The sun was high enough you could see to the bottom of that trench, and the same kind of regular ribbing pattern that we see on this object is in the bottom of that trench.
 
 [00:32:54] Art Bell:  
-With regard to the whole snake or tunnel and ribbing itself, I have to ask an obvious question: Scientists say there was once much water on Mars, much water in this place. In fact, on Mars, why is a person not to imagine that? Yes, it's highly unusual. Yes, it doesn't look natural, but with erosion, as water was leaving Mars, some weird stuff happened, and somehow, this was made.
+With regard to the whole snake or tunnel and ribbing itself, I have to ask an obvious question: Scientists say there was once much water on Mars, much water in this place, in fact, on Mars. Why is a person not to imagine that, yes, it's highly unusual, yes, it doesn't look natural, but with erosion, as water was leaving Mars, some weird stuff happened, and somehow, somehow, this was made?
 
 [00:33:24] Richard C. Hoagland:  
 Well, but you have to come up with it.
@@ -599,7 +599,7 @@ Buried.
 It was buried, like the Sphinx.
 
 [00:35:18] Art Bell:  
-No, it does look like glass. The whole damn thing looks like glass. What about serrations on top?
+No, it does look like glass. The whole damn thing looks like glass. What about the serrations on top of it?
 
 [00:35:23] Richard C. Hoagland:  
 Ah, the serrations are the regular ribbing structure to hold it in place, to hold it up. They're structural supports. Now,
@@ -1013,7 +1013,7 @@ I started thinking. Now wait a minute. Arthur is a wordsmith. He does not misuse
 Well, you know, Richard, I'm in communication with Sir Arthur Clarke, and he's indicated that at some point he may be willing to come on the program. I haven't- I don't know if I've said that before, but I'm saying it now on the air. And we're waiting. It may be a while. He's not doing any interviews at all right now, but maybe.
 
 [00:55:16] Richard C. Hoagland:  
-Well, I have a channel separately, and I don't want to upstage anything you have in the works. But this is important enough, and I have a long enough relationship that I am in the process. The next few days, going to try to get some clarification of the most important ambiguity in his very strong statement, which is: Are you talking current large life or past large life?
+Well, I have a channel separately, and I don't want to upstage anything you have in the works. But this is important enough, and I have a long enough relationship that I am in the process, the next few days, going to try to get some clarification of the most important ambiguity in his very strong statement, which is: Are you talking current large life or past large life?
 
 [00:55:40] Art Bell:  
 No, you go right. I suggested this to you a few days ago on the phone. I said you go ahead and communicate directly with him or whatever channel you've got. So I think that's a really good idea.
