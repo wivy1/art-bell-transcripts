@@ -1312,7 +1312,7 @@ Well, we don't have a minute. We're at the top of the hour, so
 All right.
 
 [01:25:09] Art Bell:  
-It'll have to be after the top of the hour and then we'll finish up. All right. All right. Both of you stand by. All right. This is CBZ.
+It'll have to be after the top of the hour and then we'll finish up. All right. All right. Both of you stand by. All right. This is CBC.
 
 All right, this is simply typical of the. Well, let me hold that for just one more moment. Professor Brown, I want to have something very clear with the audience. At no time, at the beginning of all this, or up until this very moment, have you given the name of that professor, either myself, or to Whitley? Is that correct?
 
