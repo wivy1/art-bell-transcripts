@@ -1465,7 +1465,7 @@ Yes. Yes. And you believe this has been going on for three generations.
 Yes, I do.
 
 [02:03:04] Art Bell:  
-Okay. Well, thank you very much. That's typical of abduction. Of course, it is a generational. It seems to follow families and family trees and generations. No question about that. First person that would certainly tell you that would be Bud Hopkins, one of the nation's leading researchers in this area. Question is, what are they doing? Why are they taking people, and what are they doing with them, and for what purpose? It appears to be reproductively oriented, perhaps genetically oriented. The purpose, we're not sure. There are a lot of guesses. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
+Okay. Well, thank you very much. That's typical of abduction. Of course, it is a generational. It seems to follow families and family trees and generations. No question about that. First person that would certainly tell you that would be Budd Hopkins, one of the nation's leading researchers in this area. Question is, what are they doing? Why are they taking people, and what are they doing with them, and for what purpose? It appears to be reproductively oriented, perhaps genetically oriented. The purpose, we're not sure. There are a lot of guesses. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
 
 [02:03:43] Caller 22:  
 Hello.
