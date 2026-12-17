@@ -449,10 +449,10 @@ Yes.
 All right. You're on a line where you're paying for the call. I am going to give you a choice of holding you over and letting you pay for it, or I am going to come onto the line during the break and get your phone number and call you back, so I'm paying for the call. But I want to hear more, or you can call at a future time. That's A, B, or C. Which do you prefer?
 
 [00:42:14] Caller 5 (Diogenes):  
-Well, I'm going to have to call you back at a future time. I have some other commitments, but I
+Well, I'm going to have to call you back at a future time. I have some other commitments, but...
 
 [00:42:20] Art Bell:  
-See. All right, all right then. All right then. Then be sure you do. Send me email privately or fax me or whatever, and I will get you on the air and let you tell your whole story. All right.
+I see. All right, all right then. All right then. Then be sure you do. Send me email privately or fax me or whatever, and I will get you on the air and let you tell your whole story. All right.
 
 [00:42:31] Caller 5 (Diogenes):  
 Very well.
