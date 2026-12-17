@@ -847,7 +847,7 @@ Hey, thanks for having me. My best to everyone this holiday season.
 Take care, Doctor.
 
 [02:38:49] Nicholas J. Begich:  
-Take care.
+Take care, buddy.
 
 [02:38:50] Art Bell:  
 All right, ladies and gentlemen, that's the end of for me what I call my three-day weekend. I'll have some additional days, I believe, as we move into the holiday season. We'll be doing the traditional predictions, of course, for the year coming. But for this night, for this weekend, I'm Art Bell from Manila, the Philippines. Night all.
