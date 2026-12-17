@@ -474,7 +474,7 @@ Of your surroundings, of the demonstration of emotion. I'm asking these question
 Well, there may be the distinction between consciousness and self-aware consciousness might be that's probably an important distinction. I think that most people would describe self-aware consciousness as being they would equate the two as being consciousness. But I think that there would be such a thing as consciousness without being aware of being conscious. Like in some lower animals, they could very easily be aware of a number of things in their environment, but they've never actually realized that they are conscious. You know, they're more externally oriented.
 
 [00:52:30] Art Bell:  
-I'm struggling with that one too. That's another really, really interesting question, and that is whether animals have consciousness, whether animals, in effect, have souls. Those may be two separate questions, but I would, at the very least, believe that animals are conscious. Now, do you have a animal that is close to you, a dog, a cat, something like that?
+I'm struggling with that one too. That's another really, really interesting question, and that is whether animals have consciousness, whether animals, in effect, have souls. Those may be two separate questions, but I would, at the very least, believe that animals are conscious. Now, do you have an animal that is close to you, a dog, a cat, something like that?
 
 [00:52:55] Peter Novak:  
 I have some pet cats.
@@ -642,10 +642,10 @@ Yeah.
 You know, I think that was the beginning of the human unconscious. You know, why is it that our minds are divided into two parts? You know, when Freud first introduced this idea to the scientific community, the idea that the mind has this lower level that we're not familiar with, this unconscious, he thought it was an aberration. He did not think it was natural. He said it obviously exists. There's so much evidence supporting it, but there's something very wrong about this.
 
 [01:06:39] Art Bell:  
-All right, we have sort of defined consciousness as awareness or even self-awareness. What? How would you define the unconscious mind? Is that the mind that we have when we sleep, when we dream? Is that the unconscious mind?
+All right, we have sort of defined consciousness as awareness or even self-awareness. How would you define the unconscious mind? Is that the mind that we have when we sleep, when we dream? Is that the unconscious mind?
 
 [01:06:55] Peter Novak:  
-Yes, I would say so. It's also the mind that brings that gives us our memories, that gives us our emotions, that gives us our intuition.
+Yes, I would say so. It's also the mind that gives us our memories, that gives us our emotions, that gives us our intuition.
 
 [01:07:08] Art Bell:  
 Isn't that something? Because I would have thought it the other way around that that would have been an artifact. Those would be artifacts of the conscious mind, not the unconscious.
@@ -1089,7 +1089,7 @@ Hi, thanks.
 I want to give you an opportunity. We're going to go to the phones here in this segment, but I want to give you an opportunity to plug your book, The Division of Consciousness. Where is that book available?
 
 [01:39:58] Peter Novak:  
-It's available most of the big bookstores, you know, Barnes & Noble, Borders, that sort of thing, and of course you can get on the internet at `amazon.com`.
+It's available at most of the big bookstores, you know, Barnes & Noble, Borders, that sort of thing, and of course you can get on the internet at `amazon.com`.
 
 [01:40:09] Art Bell:  
 And I think we've got a link to that on my website, so they could go there. All right. Very good. So available nationally and `amazon.com` through my website. Blah blah blah. So that's good. That's easy. First time caller line, you're on the air with Peter Novak. Good morning to you.
@@ -1428,7 +1428,7 @@ I started the research. Well, after my wife died, and I came up with this theory
 Nine years. That's a lot of research. That's a whole lot of research.
 
 [01:56:36] Peter Novak:  
-Yeah, it is, and it was an awful lot of it that ended up in the book.
+Yeah, it is, and there's an awful lot of it that ended up in the book.
 
 [01:56:40] Art Bell:  
 All right. In that case, people have a lot to look forward to, Peter. Again, my thanks for coming on the air with me, and you've given me a lot to think about.
