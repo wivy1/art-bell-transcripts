@@ -789,7 +789,7 @@ You know you can.
 [01:33:10] Dannion Brinkley:  
 But what I mean is, but we're going to get to talk to people. People are going to ask questions.
 
-[01:33:15] Unknown Speaker 1:  
+[01:33:15] Dannion Brinkley:  
 That's right.
 
 [01:33:16] Art Bell:  
