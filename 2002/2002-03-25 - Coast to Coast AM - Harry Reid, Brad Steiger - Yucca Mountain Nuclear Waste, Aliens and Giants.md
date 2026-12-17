@@ -716,7 +716,7 @@ Yes, there is.
 Brad, hold on. We're up at the top of the hour. Tails. The scientist says he can give us tails now, not only wings but tails too. That's another story.
 
 [01:26:35] Art Bell:  
-We're talking about giants. Some with horns, some with tails. Who may have been here very, very, very long ago. And when you say giants, there's something else that comes to mind, and we'll get to that in moments. Once again, here is Brad Steiger. Brad, when you talk about giants, and you know, seven and eight feet tall giants, and I don't know about horns and tails, but giants certainly would come to mind. I mean, what are all these reports of Bigfoot? After all, if not either a relative of, a relic of, or in some way related to what we're talking about right now, what do you think?
+We're talking about giants. Some with horns, some with tails. Who may have been here very, very, very long ago. And when you say giants, there's something else that comes to mind, and we'll get to that in a moment. Once again, here is Brad Steiger. Brad, when you talk about giants, and you know, seven and eight feet tall giants, and I don't know about horns and tails, but giants certainly would come to mind. I mean, what are all these reports of Bigfoot? After all, if not either a relative of, a relic of, or in some way related to what we're talking about right now, what do you think?
 
 [01:27:20] Brad Steiger:  
 I think we have to think about that. That we were hoping the special would be ninety minutes long, but Discovery Learning Channel said an hour, and in the half hour you won't see. We didn't get to see the Bigfoot giant link.
@@ -1040,7 +1040,7 @@ Yes.
 Now, lately, scientists have been talking a great deal about this non-locality business. I don't know if you've been keeping up with that or not. Mm-hmm. But that everything, everything literally is connected at some level that we don't feel and interact with and understand for the most part, except occasionally.
 
 [01:52:18] Brad Steiger:  
-Well, and again, I feel shame tonight. All the gratuitous plugs I'm making, but many people have written to me in regard to The Source, saying that exciting throughout, but the last chapter is worth the price alone, where we tie it all together and say exactly that. Sure. Sure. It is all connected.
+Well, and again, I feel ashamed tonight, all the gratuitous plugs I'm making, but many people have written to me in regard to The Source, saying that exciting throughout, but the last chapter is worth the price alone, where we tie it all together and say exactly that. Sure. Sure. It is all connected.
 
 [01:52:39] Art Bell:  
 Yeah, that's right. That it's all connected. All connected.
@@ -1733,7 +1733,7 @@ Right.
 And there wasn't a whole lot there, but very long long wires that I noticed in the photograph ran to those tripods, and the top tops of those tripods are to that big tower. You say? Yeah, that towers is main. That's where he did all his stuff.
 
 [02:32:08] Brad Steiger:  
-Did I say we just saw a documentary? Probably two weeks.
+Did I say we just saw a documentary? Probably two weeks ago.
 
 [02:32:10] Caller 5 (John):  
 You go there right now. You could go there to Homestead. You can go there right now. Mean, you can go, and it's there right now. It's sitting right there. Nobody talks about it. I can't believe it. I've been dying to tell people about it.
@@ -1745,7 +1745,7 @@ All right. Well, I'll tell you what. As we speak, it's winging its way toward my
 The basic idea of what I think he was doing was changing the polarity of an atom in a mass. When you do that, it changes all the atoms in that mass.
 
 [02:32:40] Art Bell:  
-Well, yours is a very, very, very good specific photographer, and I'm going to get it up, credit you on the website. You took it yourself, right?
+Well, yours is a very, very, very good specific photograph, sir, and I'm going to get it up, credit you on the website. You took it yourself, right?
 
 [02:32:48] Caller 5 (John):  
 Yeah, took all of it.
@@ -1916,7 +1916,7 @@ It should have been.
 All right, West of the Rockies. You're on the air with Brad Steiger and Art Bell. Good morning.
 
 [02:42:22] Caller 8 (Michael):  
-Good morning, Art and Steiger. How you doing? This is really an honor. You know, I've been listening to you for almost ten years now. This is Michael in Phoenix.
+Good morning, Art and Mr. Steiger. How are you doing? This is really an honor. You know, I've been listening to you for almost ten years now. This is Michael in Phoenix.
 
 [02:42:30] Art Bell:  
 Yes, Michael.
