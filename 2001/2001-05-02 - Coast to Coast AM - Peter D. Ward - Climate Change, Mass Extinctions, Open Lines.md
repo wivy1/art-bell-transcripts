@@ -716,25 +716,25 @@ As does his wife.
 Oh yes, and Mr. Levy, they're compatriots, and these people are, as we're doing, Art, spending time not sleeping, looking out for humanity.
 
 [01:13:22] Art Bell:  
-I've noticed, and maybe you have too, that when astronomers report a near miss for Earth, usually you read an AP story that starts out, "Earth had a really close call yesterday," or the day before, and you know for some reason it's not. You never see. Well, gee, this one looks. Or you rarely see this one looks like it's really going to come close, folks. They see them after they've passed or as they're passing, which would lead one to believe that the one that gets you hardly you won't see coming.
+I've noticed, and maybe you have too, that when astronomers report a near miss for Earth, usually you read an AP story that starts out, "Earth had a really close call yesterday," or the day before, and you know for some reason it's not. You never see, "Well, gee, this one looks-" or you rarely see, "This one looks like it's really going to come close, folks." They see them after they've passed or as they're passing, which would lead one to believe that the one that gets you, you hardly- you won't see coming.
 
 [01:13:59] Peter D. Ward:  
 Well, that's completely correct, and we had one of these that almost got us in 1908 in Siberia, of course, the famous Tunguska effect.
 
 [01:14:06] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:14:07] Peter D. Ward:  
-And this was an airburst. The way telescopes work, you can see the big ones, and you can see the moderately big ones, but things that are 50 meters in diameter, 150 feet in diameter or less, we can't see now. Anything that's 150 feet, a meteor 150 feet in diameter, strangely enough, doesn't have enough oomph to go directly to the ground. It explodes several miles up, and this is called an airburst.
+And this was an airburst. The way telescopes work, you can see the big ones, and you can see the moderately big ones, but things that are 50 meters in diameter, 150 feet in diameter or less, we can't see. Now, anything that's 150 feet, a meteor 150 feet in diameter, strangely enough, doesn't have enough oomph to go directly to the ground. It explodes several miles up, and this is called an airburst.
 
 [01:14:32] Art Bell:  
 Right.
 
 [01:14:32] Peter D. Ward:  
-And this is what happened in 1908. But that airburst has enough energy to duplicate several Hiroshima bombs. Now let's take that Tunguska and just change by several minutes the impact of that on the atmosphere. Either way, and if you're over Moscow or you're over London, then you would have killed, in either case, a million people instantly in 1908. Now the world is so much more populated. We have such an event every hundred years. We can expect a Tunguska-type event, and with the world being as populated as it is, over the next several centuries, to several thousand years, there will be million people deaths from meteor explosion.
+And this is what happened in 1908. But that airburst has enough energy to duplicate several Hiroshima bombs. Now let's take that Tunguska and just change by several minutes the impact of that on the atmosphere either way, and if you're over Moscow or you're over London, then you would have killed, in either case, a million people instantly in 1908. Now the world is so much more populated. We have such an event every 100 years. We can expect a Tunguska-type event, and with the world being as populated as it is, over the next several centuries, to several thousand years, there will be million people deaths from meteor explosion.
 
 [01:15:14] Art Bell:  
-Well, as a matter of just curiosity, since you talk to the fellows in government, obviously, if something were to detonate over Washington or Moscow or even one of the lesser cities in either country, would we do we have enough safeguards in place that we would immediately understand we were not just attacked atomically and begin a retaliation? Do you think? Are there plenty of safe things in place for that?
+Well, as a matter of just curiosity, since you talk to the fellows in government, obviously, if something were to detonate over Washington or Moscow or even one of the lesser cities in either country, would we- do we have enough safeguards in place that we would immediately understand we were not just attacked atomically and begin a retaliation? Do you think? Are there plenty of safe things in place for that?
 
 [01:15:48] Peter D. Ward:  
 Things are much less safe than we imagine.
@@ -746,34 +746,34 @@ They are.
 I don't have access to the military so much. I don't travel in those circles. I talk to the scientists, who talk to the military, and I had the most wonderful lunch talking to Dr. Edward Teller, the man who invented the hydrogen bomb.
 
 [01:16:06] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:16:07] Peter D. Ward:  
 At a conference dealing just with this topic. And how safe are we? Should we have a meteor defense? And Teller, at the time, was trying to talk the Russians into not scrapping some of their intercontinental missiles that were scheduled to be scrapped through one of the treaties and save them as a meteor defense shield. The United States, at the same time, was thinking of doing the same thing that we should have on call several missiles, and of course we've had these films, Armageddon, The Deep Impact, where we do just that, where we attempt to launch missions. However, in the movies or manned missions, in reality, we are working on launching nuclear tipped missiles to try to just deflect these bodies. You can't blow them up; you can just deflect them.
 
 [01:16:47] Art Bell:  
-Well, I'm an expert to the degree that I've watched Armageddon several times, and what I remember is you have to hit it out far enough so that if you break it apart, the pieces actually miss the atmosphere of Earth. And if you don't get it far enough out, then you might just make it angry in the sense that it you get several big pieces that are going to still come down on the world's cities.
+Well, I'm an expert to the degree that I've watched *Armageddon* several times, and what I remember is you have to hit it out far enough so that if you break it apart, the pieces actually miss the atmosphere of Earth. And if you don't get it far enough out, then you might just make it angry in the sense that it- you get several big pieces that are going to still come down on the world's cities.
 
 [01:17:18] Peter D. Ward:  
-Well, there's a good news in this though too, Art. In that that same airburst scenario, if you can break up the pieces to 150 feet or less, they don't hit the planet. Now they burst, and if they burst over a city, you're in deep trouble. But nevertheless, much less energy. When it hits the earth, there's a hell of a lot more energy that's expended. So you want to break them up if you can.
+Well, there's a good news in this, though, too, Art, in that that same airburst scenario, if you can break up the pieces to 150 feet or less, they don't hit the planet. Now they burst, and if they burst over a city, you're in deep trouble. But nevertheless, much less energy. When it hits the earth, there's a hell of a lot more energy that's expended. So you want to break them up if you can.
 
 [01:17:39] Art Bell:  
-So instead of an E.L.E., you have something much less. You may much less, much much less. That's the best case scenario.
+So instead of an E.L.E., you have something much less. You may- much less, much, much less. That's the best-case scenario.
 
 [01:17:47] Peter D. Ward:  
 A better case scenario is just move them out of the way so they miss.
 
 [01:17:51] Art Bell:  
-Can could you really do that with an atomic weapon, or would you have to go up there and literally put rockets on the thing and move it?
+Can- could you really do that with an atomic weapon, or would you have to go up there and literally put rockets on the thing and move it?
 
 [01:18:00] Peter D. Ward:  
-You don't have to put rockets on it. You simply have your nuclear weapon detonate right next to it as it goes past. You have to have precise timing, but we can do that. But the scary thing is, and I was at this table. It was one of the most wonderful conversations. A Canadian journalist asked Dr. Teller, "What is the largest nuclear bomb that humans can build?" And Teller began to answer him, and the security guy next to him said, "Dr. Teller, sir, you can't answer that." And Teller said, "Shut up." So he tries to start answering again, and they gagged him. He knows we don't, but there is a finite limit to the bomb size, of course.
+You don't have to put rockets on it. You simply have your nuclear weapon detonate right next to it as it goes past. You have to have precise timing, but we can do that. But the scary thing is, and I was at this table. It was one of the most wonderful conversations. A Canadian journalist asked Dr. Teller, "What is the largest nuclear bomb that humans can build?" And Teller began to answer him, and the security guy next to him said, "Dr. Teller, sir, you can't answer that." And Teller said, "Shut up." So he tries to start answering again, and they gagged him. He knows, we don't, but there is a finite limit to the bomb size, of course.
 
 [01:18:36] Art Bell:  
-Well, apparently, but I wonder, and I'm sure you do, how big that really is. Maybe it's so big that the answer would have. What do you suppose?
+Well, apparently, but I wonder, and I'm sure you do, how big that really is. Maybe it's so big that the answer would have- what do you suppose?
 
 [01:18:48] Peter D. Ward:  
-Well, we know the Russians blew up a hundred megaton bomb. I was a little boy. This was 1960. I lived in Seattle, Washington, and for several weeks afterward, we couldn't drink the milk because of strontium 90 coming down. And this seems like a faraway nightmare now, but that was the case. And remember the early 60s. I'm sure you do.
+Well, we know the Russians blew up a hundred megaton bomb. I was a little boy. This was 1960. I lived in Seattle, Washington, and for several weeks afterward, we couldn't drink the milk because of strontium-90 coming down. And this seems like a faraway nightmare now, but that was the case. And remember the early '60s. I'm sure you do.
 
 [01:19:06] Art Bell:  
 I certainly do.
@@ -785,40 +785,40 @@ These big bombs were being blown up.
 But think of the expansion of the technology since then.
 
 [01:19:15] Peter D. Ward:  
-Again, this it's so classified. We don't know. There is certainly it gets to be a point where you can no longer build. I don't think it's theoretically possible to make a 500 megaton bomb because you get just the whole physics of the uranium isn't going to blow up. The hydrogen weapon does not completely explode, so there is an upper limit to this. But certainly, the people who are worried about planetary defense are thinking seriously about this.
+Again, this- it's so classified. We don't know. There is certainly- it gets to be a point where you can no longer build. I don't think it's theoretically possible to make a 500 megaton bomb because you get just the whole physics of the uranium isn't going to blow up. The hydrogen weapon does not completely explode, so there is an upper limit to this. But certainly, the people who are worried about planetary defense are thinking seriously about this.
 
 [01:19:40] Art Bell:  
 Now, what about these newer style weapons that I understand will detonate and kill all living things while leaving structures basically intact?
 
 [01:19:53] Peter D. Ward:  
-This is hard radiation weapons, and these again are such visions of nightmare. And again, Los Alamos and other places are working on these. Our military never sleeps, for better and for worse. And certainly, there are lots of visions of how to do this. My fear and Teller's comment when we were talking about how big a bomb could go up to deflect a meteor, Teller's point in the address that he made to us was that if one of these bombs went up, but somehow it didn't get out of the atmosphere and exploded on the way out, and we know that NASA isn't perfect, even a hundred megaton bomb exploded in the upper atmosphere could potentially cause one percent of the entire atmosphere to be blown off into space. Now that leaves you another ninety-nine percent, but the effects of that would be very catastrophic on world climate.
+This is hard radiation weapons, and these again are such visions of nightmare. And again, Los Alamos and other places are working on these. Our military never sleeps, for better and for worse. And certainly, there are lots of visions of how to do this. My fear and Teller's comment when we were talking about how big a bomb could go up to deflect a meteor, Teller's point in the address that he made to us was that if one of these bombs went up, but somehow it didn't get out of the atmosphere and exploded on the way out, and we know that NASA isn't perfect, even a hundred megaton bomb exploded in the upper atmosphere could potentially cause 1% of the entire atmosphere to be blown off into space. Now that leaves you another 99%, but the effects of that would be very catastrophic on world climate.
 
 [01:20:45] Art Bell:  
-One hundred megatons could cause one percent of the atmosphere to go,
+One hundred megatons could cause 1% of the atmosphere to go?
 
 [01:20:50] Peter D. Ward:  
 According to Teller's calculation. That this would be exploded much higher than the Russians were doing in these air tests. These are upper parts of the atmosphere. The effects are far more severe.
 
 [01:21:00] Art Bell:  
-And if we lost one percent of the atmosphere, what would happen?
+And if we lost 1% of the atmosphere, what would happen?
 
 [01:21:04] Peter D. Ward:  
 Well, I don't know because again, the calculations of this are secret. But nevertheless, Teller seemed to intimate that this would be fairly catastrophic. And when this particular man is talking about something being fairly catastrophic, you better lose track. Really bad.
 
 [01:21:21] Art Bell:  
-Really bad. Yes, good point. Do you think that Mr. Teller knows that there is such a thing as a doomsday weapon? Something so horrendous that it would kill everybody involved, including its makers.
+Really bad. Yes, good point. Do you think that Mr. Teller knows that there is such a thing as a doomsday weapon? Something so horrendous that it would kill everybody involved, including its makers?
 
 [01:21:40] Peter D. Ward:  
-I have no idea. I was only lucky enough to spend I guess two parts of two days with him, and there were very memorable moments. The funny thing is, I kept thinking, "This is Bela Lugosi's brother." The physical similarity between the two was amazing. Same accent, same face.
+I have no idea. I was only lucky enough to spend, I guess, two parts of two days with him, and there were very memorable moments. The funny thing is, I kept thinking, "This is Bela Lugosi's brother." The physical similarity between the two was amazing. Same accent, same face.
 
 [01:21:56] Art Bell:  
-What was his? What was he like? I mean, this man who created this bomb that so changed our planet and could yet spell the end of it. I mean, what was he like?
+What was his- what was he like? I mean, this man who created this bomb that so changed our planet and could yet spell the end of it. I mean, what was he like?
 
 [01:22:09] Peter D. Ward:  
 When you meet people whose brain power is obviously going at different speeds, and I think we all have this sense that, go back now to some of those very primitive early computers compared to the nice Pentiums you have now. You just see such amazing difference. Talking to some of these Nobel Prize winners is like that. You know, I feel like I'm a fairly intelligent human, but when I talk to some of these Nobel Prize winners, it's like playing basketball with a professional basketball player.
 
 [01:22:36] Art Bell:  
-Sure,
+Sure.
 
 [01:22:36] Peter D. Ward:  
 We can all throw a ball in the hoop, but they are just so qualitatively different than us. And in brain power, there are people like that. Teller was that way. Stephen Jay Gould was that way.
@@ -827,7 +827,7 @@ We can all throw a ball in the hoop, but they are just so qualitatively differen
 Well, did Teller strike you as an optimist generally, or something of a pessimist?
 
 [01:22:53] Peter D. Ward:  
-Ah, Teller simply scared me. He scared me because he is so willing and ready to promote the use of nuclear weapons on the planet for peaceful purposes. He says, "I mean, this was his dream come true: meteor defense." But this was the man who was going to build a big canal in Alaska in the '60s with hydrogen bombs.
+Ah, Teller simply scared me. He scared me because he is so willing and ready to promote the use of nuclear weapons on the planet for peaceful purposes. He says- I mean, this was his dream come true: meteor defense. But this was the man who was going to build a big canal in Alaska in the '60s with hydrogen bombs.
 
 [01:23:14] Art Bell:  
 Actually, I think they also were going to go through a part of Central America, if I recall correctly, and create a second Panama Canal.
@@ -845,7 +845,7 @@ Oh yes.
 What happened to these projects?
 
 [01:23:30] Peter D. Ward:  
-Well, wiser heads also realized that the amount of radiation that would be released would make Chernobyl and Three Mile Island look very pitiful. We're still the Grim Reaper is still getting his toll from Chernobyl.
+Well, wiser heads also realized that the amount of radiation that would be released would make Chernobyl and Three Mile Island look very pitiful. We're still- the Grim Reaper is still getting his toll from Chernobyl.
 
 [01:23:43] Art Bell:  
 Well, they do have cleaner weapons, don't they?
@@ -857,31 +857,31 @@ Well, they certainly didn't back then when Teller was trying to advocate this in
 Ah, true. Relative term, and they also have incredibly intentionally dirty weapons.
 
 [01:23:59] Peter D. Ward:  
-Oh yes,
+Oh yes.
 
 [01:24:01] Art Bell:  
 We don't talk a lot about that, but those are the doomsday scenarios, aren't they? In other words, if there were an exchange of nuclear weapons and they were the really rotten, dirty ones, then you're not habitable for a long, long time.
 
 [01:24:14] Peter D. Ward:  
-No, you're not. But if you want to get really nasty, you simply do what Larry Niven and Jerry Pournelle fantasized about in one of the great science fiction novels, Footfall. These were the authors who, The Mote in God's Eye, a couple wonderful science fiction stories.
+No, you're not. But if you want to get really nasty, you simply do what Larry Niven and Jerry Pournelle fantasized about in one of the great science fiction novels, *Footfall*. These were the authors who- *The Mote in God's Eye*, a couple wonderful science fiction stories.
 
 [01:24:29] Art Bell:  
-I read both,
+I read both.
 
 [01:24:30] Peter D. Ward:  
-And they correctly stated that really the ultimate weapon is to direct asteroids into Earth-crossing orbit and then simply let them fall in a rogue country, much more effective than a nuclear bomb,
+And they correctly stated that really the ultimate weapon is to direct asteroids into Earth-crossing orbit and then simply let them fall in a rogue country, much more effective than a nuclear bomb.
 
 [01:24:43] Art Bell:  
 Or even a rogue world, if you're considering it from the perspective of a non-human.
 
 [01:24:49] Peter D. Ward:  
-Well, it's. I think it would be very difficult to move an asteroid from one planetary system to another. And again, we're the only habitable world in this particular solar system. If you want to have aliens coming in spaceships, I guess that could be done. And I think in that novel, they certainly show that's the best way to do it. You don't bombard a planet with nasty nuclear weapons and leave a mess. You simply drop a rock on it, let the climate do its work, and come back, say, twenty years later. That's what happened to the dinosaurs. The world was actually reconstituted fairly quickly, but there's no more dinosaurs.
+Well, it's- I think it would be very difficult to move an asteroid from one planetary system to another. And again, we're the only habitable world in this particular solar system. If you want to have aliens coming in spaceships, I guess that could be done. And I think in that novel, they certainly show that's the best way to do it. You don't bombard a planet with nasty nuclear weapons and leave a mess. You simply drop a rock on it, let the climate do its work, and come back, say, 20 years later. That's what happened to the dinosaurs. The world was actually reconstituted fairly quickly, but there's no more dinosaurs.
 
 [01:25:21] Art Bell:  
-Well, how do you know that that is not exactly what happened? That some intelligent race directed a rock here, said, "Look at those nasty things down there. Here you go, rock, boom, and then came back, you know, some period of time later, and the obelisk was there. Professor, hold on, we'll be right back. Professor Peter D. Ward is my guest. I'm Art Bell.
+Well, how do you know that that is not exactly what happened? That some intelligent race directed a rock here, said, "Look at those nasty things down there. Here you go." Rock, boom, and then came back, you know, some period of time later, and the obelisk was there? Professor, hold on, we'll be right back. Professor Peter D. Ward is my guest. I'm Art Bell.
 
 [01:28:19] Art Bell:  
-My guest is Professor Peter D. Ward, professor of geological sciences at the University of Washington, Seattle, also an adjunct professor in zoology. So, you know, we can talk about animals like us. I mean, you could think of us as his book. I think it's a great title, incredible title actually. Rivers in Time, rivers in time, and we're sort of humanity is kind of like a little tipsy canoe going down the rivers of time. You know, wait a minute, what's that directly ahead? Rapids.
+My guest is Professor Peter D. Ward, professor of geological sciences at the University of Washington, Seattle, also an adjunct professor in zoology. So, you know, we can talk about animals like us. I mean, you could think of us as- his book, I think it's a great title, incredible title, actually, *Rivers in Time*, rivers in time, and we're sort of- humanity is kind of like a little tipsy canoe going down the rivers of time. You know, wait a minute, what's that directly ahead? Rapids.
 
 [01:29:23] Art Bell:  
 You think it's reasonable, Professor, to think of ourselves as sort of in a little tipsy-doo canoe going down the rivers of time?
@@ -893,19 +893,19 @@ I think it's a great analogy. And the canoe does tip every once in a while.
 Yes, every now and then. So, Professor, how many times can we document? How far back can we go with these ice cores? How many times can we document there has been a change sufficient to put water in the canoe?
 
 [01:29:55] Peter D. Ward:  
-The ice cores are only good back to about two hundred thousand years. Listen to me, only two hundred thousand years, right? But with the age of the Earth being as old as it is, this really is just a really quick drop in the bucket. We wish we could get back further. We just don't have ice thick enough. We can't go back any further than that. So two hundred thousand years is about the resolution that we have. And in that time, there have been what, oh, ten or fifteen truly catastrophic and scary rapid climate changes of ice ages coming and going back and forth between glacial and interglacial.
+The ice cores are only good back to about 200,000 years. Listen to me, only 200,000 years, right? But with the age of the Earth being as old as it is, this really is just a really quick drop in the bucket. We wish we could get back further. We just don't have ice thick enough. We can't go back any further than that. So 200,000 years is about the resolution that we have. And in that time, there have been what, oh, 10 or 15 truly catastrophic and scary rapid climate changes of ice ages coming and going back and forth between glacial and interglacial.
 
 [01:30:33] Art Bell:  
-Ten or fifteen times in that period.
+10 or 15 times in that period?
 
 [01:30:35] Peter D. Ward:  
-That would be sufficient, were they to happen now, to create I think major chaos within civilization as we know it.
+That would be sufficient, were they to happen now, to create, I think, major chaos within civilization as we know it.
 
 [01:30:46] Art Bell:  
-Uh-huh. There are more and more people who think that we are approaching, or on the maybe on the cusp right now, of such a change. Would you venture forth your opinion for us on that idea?
+Uh-huh. There are more and more people who think that we are approaching, or on the- maybe on the cusp right now, of such a change. Would you venture forth your opinion for us on that idea?
 
 [01:31:00] Peter D. Ward:  
-I was lucky enough to be in Hawaii this last year at the observatory that monitors for the world the amount of carbon dioxide. It's at about twelve thousand feet on the big Island volcano. The amount of oxygen there is so low. You're so high at such altitude, you're gasping up there. But to look at this graph, it's a straight upward graph of increasing carbon dioxide. So yes, I think that we are approaching a crisis point.
+I was lucky enough to be in Hawaii this last year at the observatory that monitors for the world the amount of carbon dioxide. It's at about 12,000 feet on the Big Island volcano. The amount of oxygen there is so low. You're so high at such altitude, you're gasping up there. But to look at this graph, it's a straight upward graph of increasing carbon dioxide. So yes, I think that we are approaching a crisis point.
 
 [01:31:30] Art Bell:  
 And how will we begin to see it manifest itself, or are we already seeing that right now?
@@ -914,22 +914,22 @@ And how will we begin to see it manifest itself, or are we already seeing that r
 You've already alluded to it, Art, in the previous segment. You mentioned that ice caps are melting in Antarctica.
 
 [01:31:41] Art Bell:  
-Yes,
+Yes.
 
 [01:31:41] Peter D. Ward:  
-That is unprecedented. Again, from those ice cores, we know that such a rapid warming as we're seeing, and again, that rapid warming paradoxically could create all of a sudden rapid cooling. But that change is as rapid as anything that's happened on the planet in the last two hundred thousand years.
+That is unprecedented. Again, from those ice cores, we know that such a rapid warming as we're seeing, and again, that rapid warming paradoxically could create all of a sudden rapid cooling. But that change is as rapid as anything that's happened on the planet in the last 200,000 years.
 
 [01:31:59] Art Bell:  
 Well, a lot of people who are real antagonists about global warming don't seem to grasp the concept that global warming could suddenly turn into a very cold place to be. They don't get how that can happen. They say, "Well, getting colder." So, what would you say to them? I mean, how do you get them to understand that global warming doesn't automatically mean everything gets hotter? It might mean that, but it doesn't automatically mean that. It could mean the opposite, and they just can't grasp it.
 
 [01:32:31] Peter D. Ward:  
-Well, one of the things that people, one of the straws that is grasped, is that gee, if you scientists know so much, how can you not be able to predict if it's going to get hotter or get colder? The climate is so complex. We look, we think of all the money we spend on meteorology and trying to predict the weather, and how poorly we do, even with this giant expenditure, because the Earth is so complex. But the simple answer is that global warming puts more water in the atmosphere. I mean, this is clear. It gets hotter, you evaporate more, and a lot of that water gets transported north, where it comes back down as snow. Glaciers form when more snow is accumulated in the winter that can melt back in the summer. The high amount of precipitation that is being produced by this tropical global warming could lead to more snowpack up north, and you start growing glaciers. The thing about glaciers is because they're white, they reflect sunlight back into space. There's a feedback mechanism. Growing glaciers make the planet colder. You get temporarily warmer, and then plunge into a really bad ice age.
+Well, one of the things that people- one of the straws that is grasped, is that, "Gee, if you scientists know so much, how can you not be able to predict if it's going to get hotter or get colder?" The climate is so complex. We look- we think of all the money we spend on meteorology and trying to predict the weather, and how poorly we do, even with this giant expenditure, because the Earth is so complex. But the simple answer is that global warming puts more water in the atmosphere. I mean, this is clear. It gets hotter, you evaporate more, and a lot of that water gets transported north, where it comes back down as snow. Glaciers form when more snow is accumulated in the winter that can melt back in the summer. The high amount of precipitation that is being produced by this tropical global warming could lead to more snowpack up north, and you start growing glaciers. The thing about glaciers is because they're white, they reflect sunlight back into space. There's a feedback mechanism. Growing glaciers make the planet colder. You get temporarily warmer, and then plunge into a really bad ice age.
 
 [01:33:41] Art Bell:  
-Let us imagine that. Scientists have more or less informed government that climate is changing and it will not be a good thing for us. I would imagine our government might try, if it thought it knew how, to change that, to have an effect on it in some manner, some way. And Edward Teller also is involved with an interesting project right now, and I wonder if you've heard about it. It's called the HAARP project in Alaska. It is, but one of many such facilities actually throughout the world. But one of the things that they claim about it, maybe, is weather modification. And I wonder if you are aware that there may be weather modification attempts going on. In other words, they may see it coming, and they may be quietly doing something, trying to do something about it. What do you think?
+Let us imagine that. Scientists have more or less informed government that climate is changing and it will not be a good thing for us. I would imagine our government might try, if it thought it knew how, to change that, to have an effect on it in some manner, some way. And Edward Teller also is involved with an interesting project right now, and I wonder if you've heard about it. It's called the HAARP project in Alaska. It is but one of many such facilities actually throughout the world. But one of the things that they claim about it, maybe, is weather modification. And I wonder if you are aware that there may be weather modification attempts going on. In other words, they may see it coming, and they may be quietly doing something, trying to do something about it. What do you think?
 
 [01:34:41] Peter D. Ward:  
-Again, I'm not aware of this project. I'm not privy. I have no military clearance. I've never been in the military, so I'm not aware of this. But I do read, and I certainly talk to my fellow scientists. I do know of other such projects, such as seeding iron into the Pacific Ocean. And there's many ways that we try to change the amount of CO2 by causing, for instance, we try to get more phytoplankton to grow. That if you can get more plants on the planet, they can pull carbon dioxide out of the atmosphere. And you can do this by seeding iron onto the surface. This acts as a fertilizer. It creates more growth of plankton. So a lot of people are worrying about it, and well, they should.
+Again, I'm not aware of this project. I'm not privy. I have no military clearance. I've never been in the military, so I'm not aware of this. But I do read, and I certainly talk to my fellow scientists. I do know of other such projects, such as seeding iron into the Pacific Ocean. And there's many ways that we try to change the amount of CO2 by causing- for instance, we try to get more phytoplankton to grow. That if you can get more plants on the planet, they can pull carbon dioxide out of the atmosphere. And you can do this by seeding iron onto the surface. This acts as a fertilizer. It creates more growth of plankton. So a lot of people are worrying about it, and well they should.
 
 [01:35:22] Art Bell:  
 Well, I worry a little bit about attempts to modify things, and it's not that I don't trust in science, but actually, I don't trust in science. Well, completely. The truth.
@@ -938,10 +938,10 @@ Well, I worry a little bit about attempts to modify things, and it's not that I 
 I think you're probably wise in that point of view. Starting in Los Alamos in 1945, we scientists have had a pretty spotty track record, haven't we?
 
 [01:35:45] Art Bell:  
-Well, if the question is, I think I said it in the first hour, comically. Well, Fred, should we push the button or not? You know, they're going to push the button. See what happens. And eventually, we're going to get to push the button on something so significant and profound that it is they're going to go oops.
+Well, if the question is, I think I said it in the first hour, comically, "Well, Fred, should we push the button or not?" You know, they're going to push the button. See what happens. And eventually, we're going to get to push the button on something so significant and profound that it is- they're going to go, "Oops."
 
 [01:36:06] Peter D. Ward:  
-The funny thing about scientists is we never believe that this generation that the politicians will take it away from us. Oh, that was the last old gen. They're better now.
+The funny thing about scientists is we never believe that this generation that the politicians will take it away from us. "Oh, that was the last old gen- they're better now."
 
 [01:36:16] Art Bell:  
 Yeah, they're better now.
@@ -953,16 +953,16 @@ They won't take our toys away.
 Oh, right.
 
 [01:36:19] Peter D. Ward:  
-So naivete is also scientists are really people who've had a really long extended childhood, and it is that aspect that lets you have that imagination, which makes a good scientist.
+So naivete is also- scientists are really people who've had a really long extended childhood, and it is that aspect that lets you have that imagination, which makes a good scientist.
 
 [01:36:31] Art Bell:  
-Sure,
+Sure.
 
 [01:36:31] Peter D. Ward:  
 But it isn't always the best training for practicality.
 
 [01:36:35] Art Bell:  
-Yes, there goes the button. All right. Well, anyway, if we were to imagine that we are headed towards something of this magnitude. Would we see exactly the kinds of changes that we're seeing now in the environment? Would we begin to see Earth changes? What about earthquakes? What about volcanoes? What about all manner of natural things? Would they begin to, in some way, intensify?
+Yes, there goes the button. All right. Well, anyway, if we were to imagine that we are headed towards something of this magnitude, would we see exactly the kinds of changes that we're seeing now in the environment? Would we begin to see Earth changes? What about earthquakes? What about volcanoes? What about all manner of natural things? Would they begin to, in some way, intensify?
 
 [01:37:06] Peter D. Ward:  
 Not necessarily. Again, the Earth's really deeply ingrained tectonic systems, plate tectonics or continental drift, is pretty much unaffected by weather.
@@ -974,10 +974,10 @@ And yet, I am told that if a volcano went off, it could certainly be part of the
 Oh yes, you're completely right on that one. Again, the weather isn't going to affect the volcanoes, but volcanoes are definitely going to affect the weather.
 
 [01:37:33] Art Bell:  
-Uh-huh. So, do you think that we should we could begin looking for very serious change in the next ten years, twenty years, fifty years, hundred years? What's the likelihood?
+Uh-huh. So, do you think that we should- we could begin looking for very serious change in the next 10 years, 20 years, 50 years, 100 years? What's the likelihood?
 
 [01:37:46] Peter D. Ward:  
-Well, I would say there's a certainty of it in the next hundred years. There's a high probability of it in the next fifty years, and there's a good chance of it in the next ten years.
+Well, I would say there's a certainty of it in the next 100 years. There's a high probability of it in the next 50 years, and there's a good chance of it in the next 10 years.
 
 [01:37:56] Art Bell:  
 Uh-huh. That's really soon.
@@ -986,10 +986,10 @@ Uh-huh. That's really soon.
 I think so.
 
 [01:38:00] Art Bell:  
-In Rivers in Time, how do you go about setting out your case?
+In *Rivers in Time*, how do you go about setting out your case?
 
 [01:38:06] Peter D. Ward:  
-Well, I've been lucky enough to be a paleontologist. I think it's one of the really, I'm constantly amazed. Maybe I shouldn't say this on nationwide radio, but they pay me to do something I would probably do anyway. Looking at fossils again, talk about the extended childhood is something I loved as a child, and I just never grew out of it.
+Well, I've been lucky enough to be a paleontologist. I think it's one of the really- I'm constantly amazed. Maybe I shouldn't say this on nationwide radio, but they pay me to do something I would probably do anyway. Looking at fossils, again, talk about the extended childhood. It's something I loved as a child, and I just never grew out of it.
 
 [01:38:25] Art Bell:  
 Are you a tenured?
@@ -1004,7 +1004,7 @@ No problem.
 Well, that leads to other problems because as you get tenured and further along, and this hair turns gray, universities try to turn you into an administrator. And just when you figure out how to be a good scientist, along comes the need to do other stuff. But I have temper tantrums every once in a while. My colleagues realize I'd be a terrible administrator.
 
 [01:38:49] Art Bell:  
-Good, keep doing it. Yeah,
+Good, keep doing it. Yeah.
 
 [01:38:54] Peter D. Ward:  
 I just got to.
@@ -1013,13 +1013,13 @@ I just got to.
 At any rate, I was asking how you actually lay out your case in that book.
 
 [01:39:02] Peter D. Ward:  
-I am looking at the big mass extinctions, and I begin in South Africa. And again, you were talking about Cape Town. I think it has to be one of my two or three favorite cities on Earth. And I started work in Cape Town in 1990, because the biggest of all mass extinctions, which happened 250 million years ago, is best laid out in the desert just north of Cape Town, the Karoo Desert. There, at that time, we know that about 90 percent of all species disappeared.
+I am looking at the big mass extinctions, and I begin in South Africa. And again, you were talking about Cape Town. I think it has to be one of my two or three favorite cities on Earth. And I started work in Cape Town in 1990, because the biggest of all mass extinctions, which happened 250 million years ago, is best laid out in the desert just north of Cape Town, the Karoo Desert. There, at that time, we know that about 90% of all species disappeared.
 
 [01:39:30] Art Bell:  
 Oh, yes, folks.
 
 [01:39:31] Peter D. Ward:  
-Yeah, there was a real interesting report in Science magazine about buckyballs. You may have seen this. That actually, a researcher at my university discovered comet impact material in C60, big molecules of carbon called buckyballs, because they look like these Buckminster Fuller
+Yeah, there was a real interesting report in *Science* magazine about buckyballs. You may have seen this, that actually a researcher at my university discovered comet impact material in C60, big molecules of carbon called buckyballs, because they look like these Buckminster Fuller-
 
 [01:39:49] Art Bell:  
 Geodesic domes.
@@ -1028,10 +1028,10 @@ Geodesic domes.
 That report is now under great attack because we cannot replicate those results. The first blush is, however, that we were hit by a really big comet 250 million years ago, and that this caused this most gigantic of mass extinctions. Personally, I don't believe it. Personally, I think that greatest of all mass extinctions was caused by global warming.
 
 [01:40:14] Art Bell:  
-Now, that would have been completely unnatural. Or do you imagine going back millions and then billions of years, if we could do that, Professor, that we might have seen other intelligent life of some sort previously come and go, possibly even some technological civilization that could have been here two billion years ago. You said our records only go back a couple hundred million years, so if you look back in the billions of years, what could have been?
+Now, that would have been completely unnatural. Or do you imagine going back millions and then billions of years, if we could do that, Professor, that we might have seen other intelligent life of some sort previously come and go, possibly even some technological civilization that could have been here 2 billion years ago? You said our records only go back a couple hundred million years, so if you look back in the billions of years, what could have been?
 
 [01:40:47] Peter D. Ward:  
-Good point. And although I hate to tout books, I wrote a book last year called Rare Earth, which made it all the way to number six on Amazon for maybe a matter of ten minutes and then languished back. But it was my one brief moment of bestsellerdom. And in this book, I was characterized as becoming the anti-Sagan because I took on Carl Sagan and his millions and billions of civilizations for a number of reasons, including these mass extinctions. I think that the probability of many intelligent races, as many as Carl thought, is just quite untrue. But I never said that we're on a unique Earth. I said a rare Earth, and I would bet my life that there are other intelligent civilizations out there. The universe is just too vast to think we're the only place.
+Good point. And although I hate to tout books, I wrote a book last year called *Rare Earth*, which made it all the way to number 6 on Amazon for maybe a matter of 10 minutes and then languished back. But it was my one brief moment of bestsellerdom. And in this book, I was characterized as becoming the anti-Sagan because I took on Carl Sagan and his millions and billions of civilizations for a number of reasons, including these mass extinctions. I think that the probability of many intelligent races, as many as Carl thought, is just quite untrue. But I never said that we're on a unique Earth. I said a rare Earth, and I would bet my life that there are other intelligent civilizations out there. The universe is just too vast to think we're the only place.
 
 [01:41:32] Art Bell:  
 But you rather think rare? And actually, if you look at all the work done by SETI so far, you could say their lack of success underlines your theory.
@@ -1040,16 +1040,16 @@ But you rather think rare? And actually, if you look at all the work done by SET
 SETI absolutely hates me.
 
 [01:41:46] Art Bell:  
-I bet
+I bet.
 
 [01:41:46] Peter D. Ward:  
-I've been loving it. I actually got to go on Nightline and debate them. And their case is that there are many civilizations out there. But you know they've spent a lot of money, about $200 million to date, and have found zip. And the SETI line is: they walk a very fine line. Is that, look, you got to give us money. We got to. We've just started looking, but the reality is they've searched about a quarter of the galaxy, and have found zip. So the first results are in: is that there isn't the million civilizations in our galaxy that Carl
+I've been loving it. I actually got to go on *Nightline* and debate them. And their case is that there are many civilizations out there. But you know they've spent a lot of money, about $200 million to date, and have found zip. And the SETI line is- see, they walk a very fine line- is that, "Look, you got to give us money. We got to- we've just started looking." But the reality is they've searched about a quarter of the galaxy, and have found zip. So the first results are in: is that there isn't the million civilizations in our galaxy that Carl-
 
 [01:42:21] Art Bell:  
-Sagan
+Sagan?
 
 [01:42:22] Peter D. Ward:  
-Carl Sagan has because another Carl of my life, Carl Sagan suggested he thought there were a million civilizations in our Milky Way right now. Well, that SETI has disproven that. Maybe there's ten.
+Carl Sagan has- because another Carl of my life, Carl Sagan suggested he thought there were a million civilizations in our Milky Way right now. Well, that- SETI has disproven that. Maybe there's ten.
 
 [01:42:35] Art Bell:  
 So intelligent life is rare.
@@ -1067,7 +1067,7 @@ Can I try out a real crackpot idea on you and your listeners?
 On my show, a crackpot idea?
 
 [01:43:02] Peter D. Ward:  
-I'd love to do that. My colleagues and I have just published a paper, and that's going to come out in Scientific American. It's already out in the technical literature. We are proposing something we call the Galactic Habitable Zone, that in any galaxy there's a fairly narrow region, a geographic region, where you should expect to find intelligent life, and that the centers of galaxies are terrible places to look for alien civilizations, as are the edges of galaxies. You need to be in fairly narrow space in the middle, and that's just where our sun is.
+I'd love to do that. My colleagues and I have just published a paper, and that's going to come out in *Scientific American*. It's already out in the technical literature. We are proposing something we call the Galactic Habitable Zone, that in any galaxy there's a fairly narrow region, a geographic region, where you should expect to find intelligent life, and that the centers of galaxies are terrible places to look for alien civilizations, as are the edges of galaxies. You need to be in a fairly narrow space in the middle, and that's just where our sun is.
 
 [01:43:33] Art Bell:  
 Why?
@@ -1076,7 +1076,7 @@ Why?
 Well, the centers of galaxies have so many supernovas and so many stars that the star-to-star interaction causes comets to fall into planets.
 
 [01:43:43] Art Bell:  
-Lots,
+Lots-
 
 [01:43:44] Peter D. Ward:  
 Lots of planets. You get more of these impact extinctions.
@@ -1100,22 +1100,22 @@ That sounds logical. At least intelligence of the sort that we can comprehend.
 Well, you've just hit the crucial point because I'm talking about life as we know it, not life as we don't know it. And there may be all kinds of varieties that we have not the inkling about. I'm talking about we carbon-based life forms.
 
 [01:44:37] Art Bell:  
-Now I do have friends in SETI, and you know I know the people in fact who run SETI. So I have to be a little careful here. But you think basically they're all they're full of it. There's it's ridiculous, and you're saying it's a waste of money.
+Now I do have friends in SETI, and you know I know the people in fact who run SETI. So I have to be a little careful here. But you think basically they're all- they're full of it. There's- it's ridiculous, and you're saying it's a waste of money?
 
 [01:44:53] Peter D. Ward:  
-Well,
+Well-
 
 [01:44:54] Art Bell:  
 Would you go that far?
 
 [01:44:55] Peter D. Ward:  
-I was. Here's a fly on the wall. I got to see-
+I was- here's a fly on the wall. I got to see-
 
 [01:44:58] Art Bell:  
-Now Jill Tarter listens to me down at Arecibo, so
+Now Jill Tarter listens to me down at Arecibo, so-
 
 [01:45:01] Peter D. Ward:  
-I got to see Jill Tarter and Paul Allen side by side, and I handed Paul Allen a copy of my book Rare Earth, and Jill Tarter looked at me like she was going, like it was, I was the Antichrist,
+I got to see Jill Tarter and Paul Allen side by side, and I handed Paul Allen a copy of my book *Rare Earth*, and Jill Tarter looked at me like she was going- like it was- I was the Antichrist.
 
 [01:45:14] Art Bell:  
 Like the stare of death.
@@ -1139,10 +1139,10 @@ That's true.
 I mean, they point that out a lot. All you need is one.
 
 [01:46:37] Peter D. Ward:  
-And I hope they find it. I hope they find it tomorrow and stand up, say, Peter Ward, ha ha ha, in your face. But that's okay. I love that.
+And I hope they find it. I hope they find it tomorrow and stand up and say, "Peter Ward, ha ha ha, in your face." But that's okay. I love that.
 
 [01:46:44] Art Bell:  
-All right, back to extinctions for a second. There are a lot of people who think that yes, there are extinctions, but it is the natural course of things and will promote the next evolutionary jump. That you know, from the next mass extinction, will come a being superior to humans in nearly every way you can imagine. That that only that produces real evolutionary jumps. That there's no such thing as this slow evolution that many scientists talk about. We'll pick up on this point when we get back. No, no, that's not what I want. What I want is number three. Thank you. It's far eerier. I kind of like it. Yeah. Have you ever listened to this? It's kind of Egyptian. Actually, it's very Egyptian. And Egyptology is something I suppose we had to talk a little bit about, huh? Because you know they're not exactly sure when the Sphinx was really put there. Might have been a whole lot longer than they say. And there was this thing about water out there in the desert. I'm Art Bell.
+All right, back to extinctions for a second. There are a lot of people who think that yes, there are extinctions, but it is the natural course of things and will promote the next evolutionary jump. That, you know, from the next mass extinction will come a being superior to humans in nearly every way you can imagine. That only that produces real evolutionary jumps. That there's no such thing as this slow evolution that many scientists talk about. We'll pick up on this point when we get back. No, no, that's not what I want. What I want is number three. Thank you. It's far eerier. I kind of like it. Yeah. Have you ever listened to this? It's kind of Egyptian. Actually, it's very Egyptian. And Egyptology is something I suppose we ought to talk a little bit about, huh? Because you know they're not exactly sure when the Sphinx was really put there. Might have been a whole lot longer than they say. And there was this thing about water out there in the desert. I'm Art Bell.
 
 [01:50:08] Art Bell:  
 Well, do you think extinctions equal evolution? And if so, should we welcome the Big Rock? I could talk it in, you know. I've been talking about that for years, right from my front yard, right from my front rocks. I could talk it in. Here it comes. Looks big as a house from here now. Glowing red. See the sparks? Should we welcome it? In other words, if evolution is a product of extinction, then hey, we should be clapping for the cockroaches because they're going to inherit, and they're going to get intelligence, and they're going to go a lot further than we ever could.
@@ -1157,13 +1157,13 @@ Well, that's one of the most interesting questions and one of the hardest to get
 Right.
 
 [01:51:46] Peter D. Ward:  
-So the removal of the dinosaurs opens up the evolutionary taps, and you get all this new stuff. And so, if that's the case, maybe you could say, "Well, gee, just because we're losing so many species today, that's a good thing. Maybe we can have a new age with a better, cooler set of organisms." That's the logical conclusion. Yet, there's a number of people, myself included, think that humans have changed the rules, and this is why I named one of my books "The End of Evolution." It's not that evolution ends; it's just that the way things will evolve and what will evolve might be totally different than has gone on before.
+So the removal of the dinosaurs opens up the evolutionary taps, and you get all this new stuff. And so, if that's the case, maybe you could say, "Well, gee, just because we're losing so many species today, that's a good thing. Maybe we can have a new age with a better, cooler set of organisms." That's the logical conclusion. Yet, there's a number of people, myself included, who think that humans have changed the rules, and this is why I named one of my books *The End of Evolution*. It's not that evolution ends; it's just that the way things will evolve and what will evolve might be totally different than has gone on before.
 
 [01:52:21] Art Bell:  
-A super cockroach? Ah, yes. You see, there are a lot of, for example, Native Americans that I've interviewed, and they say it's a coming, and then I talk to the New Age types, and they say, "Yeah, it's a coming, but it's gonna be wonderful. We're all going to be transformed into energy beings who are going to have a much better way to go. No more physical body to contend with. It's going to be wonderful." And then I, you know, I stop them, and I say, "Well, you know, I might agree with you. It's a coming, but in this transformation, this wonderful transformation you're talking about, doesn't it actually mean that most humans, if not all, die? And there's usually a long pause because they don't like that part of it. And they say, "Well, actually, yes. You know, but they're looking at sort of the bright side of the spiritual thing. On the other side, they just don't talk much about the physical death part.
+A super cockroach? Ah, yes. You see, there are a lot of, for example, Native Americans that I've interviewed, and they say it's a-coming, and then I talk to the New Age types, and they say, "Yeah, it's a-coming, but it's gonna be wonderful. We're all going to be transformed into energy beings who are going to have a much better way to go. No more physical body to contend with. It's going to be wonderful." And then I, you know, I stop them, and I say, "Well, you know, I might agree with you. It's a-coming, but in this transformation, this wonderful transformation you're talking about, doesn't it actually mean that most humans, if not all, die?" And there's usually a long pause because they don't like that part of it. And they say, "Well, actually, yes." You know, but they're looking at sort of the bright side of the spiritual thing on the other side. They just don't talk much about the physical death part.
 
 [01:53:22] Peter D. Ward:  
-Well, my prediction, Art, is that humans don't die, and that the things, the new things that do evolve, are mostly weeds. And weeds, and the most potent force going on now is genetic splicing in agricultural fields. We're making all these genetic crops.
+Well, my prediction, Art, is that humans don't die, and that the things, the new things that do evolve, are mostly weeds. And weeds- and the most potent force going on now is genetic splicing in agricultural fields. We're making all these genetic crops.
 
 [01:53:38] Art Bell:  
 I know.
@@ -1175,16 +1175,16 @@ It is ludicrous to think that those genes don't escape into the wild population.
 Stuff that we did.
 
 [01:53:57] Peter D. Ward:  
-Stuff that we.
+Stuff that we-
 
 [01:53:58] Art Bell:  
-Now this would come from genetically engineered crops? You're saying?
+Now this would come from genetically engineered crops, you're saying?
 
 [01:54:01] Peter D. Ward:  
-Yeah. First is what we're doing now is we are producing genes that can make certain crop species intolerant to insects. You want to have crops that don't have insects, and you also are building the scariest one is we're building crops that don't. The crop itself is not affected by herbicides, so you can dump huge amounts of herbicide in the field. Your corn with this new gene in it is not affected by the chemicals, but all the weeds die off. But unfortunately, these genes jump, and we are going to build both weeds that are now invulnerable to herbicide and insects, which are invulnerable to insecticide from escaping genes,
+Yeah. First is what we're doing now is we are producing genes that can make certain crop species intolerant to insects. You want to have crops that don't have insects, and you also are building- the scariest one is we're building crops that don't- the crop itself is not affected by herbicides, so you can dump huge amounts of herbicide in the field. Your corn with this new gene in it is not affected by the chemicals, but all the weeds die off. But unfortunately, these genes jump, and we are going to build both weeds that are now invulnerable to herbicide and insects, which are invulnerable to insecticide from escaping genes.
 
 [01:54:45] Art Bell:  
-It figures,
+It figures.
 
 [01:54:46] Peter D. Ward:  
 And that's the new generation of evolution.
@@ -1208,7 +1208,7 @@ Have we seen any signs yet of this gene jumping?
 Oh, we're seeing it all over the place.
 
 [01:55:08] Art Bell:  
-Oh, we are.
+Oh, we are?
 
 [01:55:09] Peter D. Ward:  
 Things are already escaping, and the scary thing to me is what we all want is we all want a new age of something. Like we had an age of dinosaurs, and now we're supposedly in an age of mammals. Well, the reality is, it's really an age of bacteria. But we want some new age of something big and glorious. But the reality is that with all the fields and roads and fences, that it's almost improbable that anything big will ever evolve again. Because you need a lot of space to evolve a big animal.
@@ -1229,7 +1229,7 @@ Oh, completely. The whales and the elephants, completely. We have big animals in
 That's right.
 
 [01:55:58] Peter D. Ward:  
-You've got big big parks, but that's it. There's no place for big animals to evolve.
+You've got big, big parks, but that's it. There's no place for big animals to evolve.
 
 [01:56:05] Art Bell:  
 That's interesting. And eventually, when the big ones are gone, then it'll be the next biggest ones.
@@ -1238,7 +1238,7 @@ That's interesting. And eventually, when the big ones are gone, then it'll be th
 That's right. What's left is a world of rat-sized mammals and a lot of insects.
 
 [01:56:16] Art Bell:  
-Now, the other thing that I guess I should ask you about, because it would it kind of fits right in, we're seeing a lot of emerging, jumping species, jumping type things come along here. Worrysome things that, for example, right now, would I go to Europe and eat beef? Not a chance.
+Now, the other thing that I guess I should ask you about, because it would- it kind of fits right in, we're seeing a lot of emerging, jumping species, jumping type things come along here. Worrisome things that, for example, right now, would I go to Europe and eat beef? Not a chance.
 
 [01:56:36] Peter D. Ward:  
 Me either. Not a chance.
@@ -1256,19 +1256,19 @@ They're lousy cooks. Boy, I tell you, but especially the French, they have no id
 They don't cook meat.
 
 [01:56:56] Art Bell:  
-You don't really want to know what's underneath. Believe me. And so, yeah, that's right. They don't cook meat. And but what's going on in Europe right now, when you think about it, is horrifying. And will it come here? Is it maybe? Is it perhaps already here? I think it's almost inevitable. It's going to get here, no matter what they say.
+You don't really want to know what's underneath. Believe me. And so, yeah, that's right. They don't cook meat. And- but what's going on in Europe right now, when you think about it, is horrifying. And will it come here? Is it maybe- is it perhaps already here? I think it's almost inevitable. It's going to get here, no matter what they say.
 
 [01:57:15] Peter D. Ward:  
 I agree with you.
 
 [01:57:17] Art Bell:  
-You do.
+You do?
 
 [01:57:17] Peter D. Ward:  
 Oh yes.
 
 [01:57:18] Art Bell:  
-All right. Well, this could have a lot to do with extinction itself. I mean, if you have a disease that's going to spread among first cows and then humans, that is going to kill cows and humans by virtually eating their brains alive, and it really is what it does. That that could be one good road to possible extinction, couldn't it?
+All right. Well, this could have a lot to do with extinction itself. I mean, if you have a disease that's going to spread among first cows and then humans, that is going to kill cows and humans by virtually eating their brains alive, and it really is what it does. That could be one good road to possible extinction, couldn't it?
 
 [01:57:43] Peter D. Ward:  
 Yeah, that's a good point. Although where I differ slightly in that is that quite often things still get old enough to breed. As you know, the mad cow disease, the prions of the mad cow disease, do kill, and they don't care how old you are when they kill.
@@ -1277,19 +1277,19 @@ Yeah, that's a good point. Although where I differ slightly in that is that quit
 That's right.
 
 [01:57:58] Peter D. Ward:  
-But all it takes is to get that next generation out, and because we humans breed at such an early age, what these things may do is vastly reduce our lifespan. But I don't think they threaten our species. I think just like HIV, so many people are capable of breeding before they die. That what happens is you continue the species, but boy, it makes life miserable.
+But all it takes is to get that next generation out, and because we humans breed at such an early age, what these things may do is vastly reduce our lifespan. But I don't think they threaten our species. I think just like HIV, so many people are capable of breeding before they die that what happens is you continue the species, but boy, it makes life miserable.
 
 [01:58:19] Art Bell:  
-Oh yes, but we've come so close. Do you remember the I think it was Reston monkey house incident?
+Oh yes, but we've come so close. Do you remember the, I think it was, Reston monkey house incident?
 
 [01:58:26] Peter D. Ward:  
-Oh yeah,
+Oh yeah.
 
 [01:58:27] Art Bell:  
-With regard to Ebola. Well, I watched on 60 Minutes. As a scientist, was sitting outside that center, and he said, "You know," he said, "We came that close. In other words, it was out." And he said, "If just one little, I forget what he said, chromosome or gene had been just ever so slightly different, it would have been airborne and human would have infected humans." And he's at the end of 60 Minutes. He said, "We came that close." So, is it? Do we get that close a lot of times with something like that?
+With regard to Ebola? Well, I watched on *60 Minutes* as a scientist was sitting outside that center, and he said, "You know," he said, "We came that close. In other words, it was out." And he said, "If just one little, I forget what he said, chromosome or gene had been just ever so slightly different, it would have been airborne and human would have infected humans." And at the end of *60 Minutes*, he said, "We came that close." So, is it? Do we get that close a lot of times with something like that?
 
 [01:59:06] Peter D. Ward:  
-Probably. For what? Again, I don't know a lot about diseases, but what from what I do understand, we know of no case where disease has ever caused a species to go extinct.
+Probably. For what- again, I don't know a lot about diseases, but what- from what I do understand, we know of no case where disease has ever caused a species to go extinct.
 
 [01:59:16] Art Bell:  
 Interesting.
@@ -1298,13 +1298,13 @@ Interesting.
 It makes them drop in number, and then they come back. And the best case is penicillin and penicillin-resistant bacteria, because we've done that really. We've unleashed the Ebola equivalent on the bacteria with our penicillins, and in many cases they're dropped down to very small numbers of these bacteria. But the ones that are left are the disease-resistant, and now they're coming back with, of course, vengeance.
 
 [01:59:43] Art Bell:  
-That's right. And now we have in our arsenal very few ultimate weapons against them. Right.
+That's right. And now we have in our arsenal very few ultimate weapons against them, right?
 
 [01:59:51] Peter D. Ward:  
 Exactly.
 
 [01:59:51] Art Bell:  
-I know it's down to like one or two. There were I've read a number of stories about that.
+I know it's down to like one or two. There were- I've read a number of stories about that.
 
 [01:59:56] Peter D. Ward:  
 Exactly.
@@ -1319,46 +1319,46 @@ Yep.
 Do you know that there's a group of Israeli scientists, Professor, that believe that a rock did not kill all the dinosaurs? They think that an intense blast of radiation from our sun might have killed them. Now, astronomers lately have been saying that they've noticed that a lot of suns out there that they observe, or quite a few, that are normal, stable, similar suns to our sun, occasionally go berserk for no discernible reason, and will emit radiation that would sterilize the planet.
 
 [02:00:49] Peter D. Ward:  
-Yeah, that happens, and it turns out that stars, the bigger they are, the more well behaved they are. When I grew up, one of the misnomers was that I was always taught our sun is this insignificant,
+Yeah, that happens, and it turns out that stars, the bigger they are, the more well-behaved they are. When I grew up, one of the misnomers was that I was always taught our sun is this insignificant-
 
 [02:01:01] Art Bell:  
-Yes,
+Yes.
 
 [02:01:02] Peter D. Ward:  
 Sniveling little star.
 
 [02:01:04] Art Bell:  
-But we very stable.
+But we are very stable.
 
 [02:01:05] Peter D. Ward:  
-Very stable, but it turns out our sun is gigantic. That we are in the upper 10 percent of mass for the whole galaxy. That 90 percent of all stars are smaller than the sun. The sun is not a normal star. It's a huge star. Well, there's many huger yet. I mean, obviously the big red giants and Rigel, and you've got things like Vega, gigantic stars. But nevertheless, if you take all the stars in our Milky Way galaxy, there's 400 billion.
+Very stable, but it turns out our sun is gigantic. That we are in the upper 10% of mass for the whole galaxy. That 90% of all stars are smaller than the sun. The sun is not a normal star. It's a huge star. Well, there's many huger yet. I mean, obviously the big red giants and Rigel, and you've got things like Vega, gigantic stars. But nevertheless, if you take all the stars in our Milky Way galaxy, there's 400 billion.
 
 [02:01:29] Art Bell:  
 I didn't know that.
 
 [02:01:30] Peter D. Ward:  
-Yeah, yeah, we're a very rare star. We're not a common, ordinary star in the least, not in the least. And the smaller you get, the more unstable you are. The little stars, which make up the majority, brown dwarfs, they're called, are very unstable. They're always spitting out nasty radiation. This is why our calculation suggests that we are rare as an intelligent species, because ninety percent of the stars will be so unstable for the reasons you just said. You can't get intelligent civilizations.
+Yeah, yeah, we're a very rare star. We're not a common, ordinary star in the least, not in the least. And the smaller you get, the more unstable you are. The little stars, which make up the majority, brown dwarfs, they're called, are very unstable. They're always spitting out nasty radiation. This is why our calculations suggest that we are rare as an intelligent species, because 90% of the stars will be so unstable for the reasons you just said. You can't get intelligent civilizations.
 
 [02:02:01] Art Bell:  
 Well, is it possible that there have been extinctions by our sun previously?
 
 [02:02:07] Peter D. Ward:  
-Sure. The other aspect that you're missing that might be equivalent to that are supernovas. You know, there's stars every once in a while blow up, and we are going around our galaxy like a big merry-go-round. We go round and round and round, but we don't stay in the same positions like merry-go-round horses. They pass, stars pass close one to another, and if one passes near enough to us and blows up as the bad manners to blow up, that could have caused mass extinction on the planet. We are now looking for evidence that has happened. Some scientists think that three times in the last 500 million years, there could have been supernovas that eliminated, created these big mass extinctions.
+Sure. The other aspect that you're missing that might be equivalent to that are supernovas. You know, there's stars every once in a while blow up, and we are going around our galaxy like a big merry-go-round. We go round and round and round, but we don't stay in the same positions like merry-go-round horses. They pass, stars pass close one to another, and if one passes near enough to us and blows up, has the bad manners to blow up, that could have caused mass extinction on the planet. We are now looking for evidence that has happened. Some scientists think that three times in the last 500 million years, there could have been supernovas that eliminated- created these big mass extinctions.
 
 [02:02:46] Art Bell:  
-Wow,
+Wow.
 
 [02:02:47] Peter D. Ward:  
-And they leave no evidence. That's the thing. There's not. It's not like a rock from space, which leaves iridium, this platinum group element discovered by the Alvarezes. It leaves no evidence. The only place we could go to find this out is the moon, the lunar soil would record isotopes that would be removed from the Earth's surface, showing supernova. And a lot of us are asking the government, let's go back and get some more lunar.
+And they leave no evidence. That's the thing. There's not- it's not like a rock from space, which leaves iridium, this platinum-group element discovered by the Alvarezes. It leaves no evidence. The only place we could go to find this out is the moon. The lunar soil would record isotopes that would be removed from the Earth's surface, showing supernova. And a lot of us are asking the government, let's go back and get some more lunar.
 
 [02:03:10] Art Bell:  
 Well, don't we have some moon rocks? Can't we look at the ones we brought back?
 
 [02:03:14] Peter D. Ward:  
-We've got moon rocks, but we want to go back and drill it. We want to take drill cores, which they never do, and actually get a core sample down into the really deep regolith, and the moon is called, and look for these past supernovas.
+We've got moon rocks, but we want to go back and drill it. We want to take drill cores, which they never do, and actually get a core sample down into the really deep regolith, in the moon it's called, and look for these past supernovas.
 
 [02:03:27] Art Bell:  
-Are you dismayed, or are you a proponent of cutting back on? How do you feel about space travel? In other words, we went to the moon, but we haven't been even back to the moon with man. Not in all these years. We've disassembled the big rockets that could do it. I'm not sure how long it would take us to get to the moon with a man if we had to, but I don't think we have the capability anymore. We've kind of given up on it. They talk about going to Mars, where there's all kinds of interesting stuff to look at, but boy, that seems a long way off too. We've kind of regressed with regard to our trying to move off planet. Is that a good thing or a really bad thing?
+Are you dismayed, or are you a proponent of cutting back on- how do you feel about space travel? In other words, we went to the moon, but we haven't been even back to the moon with man. Not in all these years. We've disassembled the big rockets that could do it. I'm not sure how long it would take us to get to the moon with a man if we had to, but I don't think we have the capability anymore. We've kind of given up on it. They talk about going to Mars, where there's all kinds of interesting stuff to look at, but boy, that seems a long way off too. We've kind of regressed with regard to our trying to move off-planet. Is that a good thing or a really bad thing?
 
 [02:04:11] Peter D. Ward:  
 I think it's neither good nor bad. I have two minds about it. The scientist in me really wants us to go to Mars, and I want us to go to Europa. These are obviously the two places we could find life outside of the Earth in our solar system. I think Mars life will be fossil life, and this is why I want to be the first off the rocket. Tell you the truth, Art, I'd love to go to Mars. I'd love to core that planet and look for fossil bacteria. But Europa, with its deep ocean, might be the place where we find extant life.
@@ -1367,7 +1367,7 @@ I think it's neither good nor bad. I have two minds about it. The scientist in m
 Well, you know, they were actually drilling in practice down at Vostok in the Antarctic,
 
 [02:04:43] Peter D. Ward:  
-I know,
+I know.
 
 [02:04:44] Art Bell:  
 So that they could see if they would be able to drill when they got to Europa. But for some reason, they stopped all the drilling at Vostok. We don't know why. We're wondering about that.
@@ -1376,13 +1376,13 @@ So that they could see if they would be able to drill when they got to Europa. B
 I'd like to know. I know that the NASA group of which I'm associated has just brought in a group from Rhode Island who is looking at bacteria in ice. And the only reason they're doing that is to test ways of finding bacteria on Europa. Now, the most wonderful thing, of course, would be to find these extraterrestrials in Europa, and find out if they have DNA, or is there something else at their core? Is DNA one way or the only way?
 
 [02:05:25] Art Bell:  
-There's another science I'd be interested in having you comment on, and that's nanotechnology. I've had some experts on the air on nanotechnology who say some things that are really, really scary. You had
+There's another science I'd be interested in having you comment on, and that's nanotechnology. I've had some experts on the air on nanotechnology who say some things that are really, really scary.
 
 [02:05:40] Peter D. Ward:  
-Bill Joy on.
+You had Bill Joy on?
 
 [02:05:41] Art Bell:  
-I beg your pardon,
+I beg your pardon?
 
 [02:05:42] Peter D. Ward:  
 Bill Joy, no, the head of Sun Microsystems, wrote a cautionary tale about nanotechnology that scared the bejesus out of me.
@@ -1391,19 +1391,25 @@ Bill Joy, no, the head of Sun Microsystems, wrote a cautionary tale about nanote
 Did you read about gray goo?
 
 [02:05:51] Peter D. Ward:  
-Yes, I.
+Yes, I did.
 
 [02:05:52] Art Bell:  
-Oh, you read about gray goo? Oh, yeah. We heard about that the other night. That's scary. Simply instructing a little machine to duplicate itself and just letting it go
+Oh, you read about gray goo?
+
+[02:05:53] Peter D. Ward:  
+Oh, yeah.
+
+[02:05:53] Art Bell:  
+We heard about that the other night. That's scary. Simply instructing a little machine to duplicate itself and just letting it go-
 
 [02:06:00] Peter D. Ward:  
-And runs away. It's a very spooky, spooky scenario,
+And runs away. It's a very spooky, spooky scenario.
 
 [02:06:05] Art Bell:  
 But not impossible at all.
 
 [02:06:07] Peter D. Ward:  
-Not impossible in the least. And in an upcoming book I have called The Future of Evolution, which I think about what could cause extinction and what might be the next evolutionary products. I talk about gray goo as one of the viable means of human extinction. I said earlier that there's not many ways I think that we could go extinct, but that's one of them.
+Not impossible in the least. And in an upcoming book I have called *The Future of Evolution*, in which I think about what could cause extinction and what might be the next evolutionary products. I talk about gray goo as one of the viable means of human extinction. I said earlier that there's not many ways I think that we could go extinct, but that's one of them.
 
 [02:06:25] Art Bell:  
 Actually, gray goo would sterilize everything.
