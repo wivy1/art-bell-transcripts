@@ -782,7 +782,7 @@ Well, he'll do well with that in Austin because we've got a very powerful affili
 Right?
 
 [01:31:35] Art Bell:  
-And eighty a ninety eight point nine on the FM dial, and so he will do very well with the free play radio, indeed.
+And 98.9 on the FM dial, and so he will do very well with the Freeplay radio, indeed.
 
 [01:31:42] Caller 1 (Richard):  
 Right. Okay, Art. Well, that's all I wanted to say, and look forward to getting those pictures priority mail.
