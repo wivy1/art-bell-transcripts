@@ -370,7 +370,7 @@ Yeah, that's what it says.
 Well, he had a grand sense of humor, didn't he?
 
 [00:31:02] Caller 7:  
-He did. I loved him. Also, a funny thing happens in Vancouver. We have a symphony of fire every year. You know, when the fireworks end.
+He did. I loved him. Also, a funny thing happens in Vancouver is we have a symphony of fire every year. You know, when the fireworks end.
 
 [00:31:09] Art Bell:  
 Yes.
@@ -670,7 +670,7 @@ Yeah, across the inlet there.
 Really?
 
 [00:40:49] Caller 11 (Dave):  
-It erupted back in '93 and dumped a whole bunch of ash on us there in Anchorage, but it's.
+It erupted back in '93 and it dumped a whole bunch of ash on us there in Anchorage, but it's.
 
 [00:40:55] Art Bell:  
 Oh yeah, I absolutely did hear about that. What's the latest? Are they really expecting it?
@@ -1074,7 +1074,7 @@ Not that bad.
 Not that bad at all. You're going to get it back in the first five cooling and heating seasons versus burning well whatever you're burning for heat and whatever you're using, usually electricity for cooling. So, you know, the first step towards any kind of energy self-sufficiency and any kind of sane energy picture is reducing the load.
 
 [01:12:15] Art Bell:  
-Okay, it may have been you, Richard. I'm not sure, but at some point in the past, somebody like you or you made the statement that my appliances, which I don't know, 13, 14 years old, compared to new ones-washers, dryers, refrigerators-that sort of thing-compared to the new ones would save some incredible amount of energy. I just could not believe it, and I checked on it, and sure as hell, you or whoever said it was exactly right. I think it was you, and I went out and bought new appliances, and oh my goodness, what a difference! What a difference!
+Okay, it may have been you, Richard. I'm not sure, but at some point in the past, somebody like you or you made the statement that my appliances, which were, I don't know, 13, 14 years old, compared to new ones-washers, dryers, refrigerators-that sort of thing-compared to the new ones would save some incredible amount of energy. I just could not believe it, and I checked on it, and sure as hell, you or whoever said it was exactly right. I think it was you, and I went out and bought new appliances, and oh my goodness, what a difference! What a difference!
 
 [01:12:51] Richard Perez:  
 Incredible differences. All right, let's just look at a light bulb, for example. Fairly common item. Folks have them all over the place. They leave them on. A light bulb is ninety-four percent of the electricity you stick into it comes off as heat, not light. So it's actually a better electric heater than it is a light.
@@ -1086,7 +1086,7 @@ Right.
 And if you're in a summer cooling area where you're running air conditioning and you have incandescent lights in your house, you're really nuts. You're working against yourself here. You go to a compact fluorescent light, which is delivering as much light for anywhere from a half to a third the amount of energy in, and it's producing very little heat.
 
 [01:13:36] Art Bell:  
-Yes, and I think we should catch people up on something, Richard. Some time ago, gee, just a few years ago, incandescent, or rather, the newer lighting, was very-it was kind of rare, and they were oddly shaped, weird bulbs. Well, people should go back to the stores in their area and look because now they're producing these incredible new bulbs that they well, they just screw in like any other bulb. They're made more conventionally looking now than they used to be. They're shorter, stubbier, easier put in all over the place, and they're amazing because oh, say a what a 60 watt bulb might burn 18 watts in electricity instead of 60. It's amazing, and plus you can put your hand on it. It's cool. Plus it lasts how much longer, Richard?
+Yes, and I think we should catch people up on something, Richard. Some time ago, gee, just a few years ago, incandescent, or rather, the newer lighting, was very-it was kind of rare, and they were oddly shaped, weird bulbs. Well, people should go back to the stores in their area and look because now they're producing these incredible new bulbs that they well, they just screw in like any other bulb. They're made more conventionally looking now than they used to be. They're shorter, stubbier, easier to put in all over the place, and they're amazing because oh, say a what a 60 watt bulb might burn 18 watts in electricity instead of 60. It's amazing, and plus you can put your hand on it. It's cool. Plus it lasts how much longer, Richard?
 
 [01:14:27] Richard Perez:  
 Oh, seven to ten times longer.
@@ -1155,7 +1155,7 @@ I'd say a few. I'm betting you somewhere around a third of the folks have compac
 Yes.
 
 [01:17:34] Richard Perez:  
-Refrigerators are a prime example. A modern Energy Star refrigerator is going to consume oh somewhere between a half and a third of the amount of energy as one that was made oh say ten years ago, and a quarter the energy of one that was made twenty years ago.
+Refrigerators are a prime example. A modern Energy Star refrigerator is going to consume oh somewhere between a half and a third of the amount of energy as one that was made oh say ten years ago, and a quarter of the energy of one that was made twenty years ago.
 
 [01:17:53] Art Bell:  
 That blew me away.
@@ -1260,7 +1260,7 @@ But let's stay with the I don't know twenty grand. Let's say twenty grand.
 Yeah, twenty grand max, and you know our system, we spent a bit more than that, but we're larger than normal. Also, we bought a lot of our modules back when they were more expensive. They're cheaper now.
 
 [01:23:37] Art Bell:  
-I hear that it's getting better. But all right, twenty grand. Let's say we spend $20,000. We're off the grid. How long is it going to take me or that person, to recover their twenty grand?
+I hear that it's getting better. But all right, twenty grand. Let's say we spend $20,000. We're off the grid. How long is it going to take me or that person, that person, to recover their twenty grand?
 
 [01:23:51] Richard Perez:  
 Well, number one, I wouldn't recommend going off the grid.
@@ -1338,7 +1338,7 @@ Right.
 This is why we have regulators on the PVs to keep from overcharging the batteries.
 
 [01:29:56] Art Bell:  
-So you mean then the grid needs your electricity? That's what you meant.
+So you mean then that the grid needs your electricity? That's what you meant.
 
 [01:30:01] Richard Perez:  
 It needs your surplus generation.
@@ -1650,7 +1650,7 @@ Because that's generating energy. All right, Richard Perez is my guest from Home
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
 
 [01:49:23] Art Bell:  
-And Richard Perez from Home Power Magazine, and it's really this really is fascinating stuff, just in case you didn't know, and I certainly didn't, about these new cars. We're kind of into that in other ways that you can save power, or maybe you'd rather think of it this way: save money. You know how I see it. I see it this way: people don't have to go out and convert their house immediately to, you know, be off the grid or sharing with the grid or whatever, and they don't have to buy a new car right away or appliances or light bulbs or anything else. But it seems to me, Richard, that as life goes along, why the next time you buy a light bulb, you buy one of these instead of rushing out replacing everything. The next time an appliance goes out, you go and you look for the Energy Star. The next time you go to buy a car, you take good hard look at the kind of car you just talked about. In other words, you do these things as the time for the decision about these things comes to pass naturally, huh?
+And Richard Perez from Home Power Magazine, and it's really this really is fascinating stuff, just in case you didn't know, and I certainly didn't, about these new cars. We're kind of into that in other ways that you can save power, or maybe you'd rather think of it this way: save money. You know how I see it. I see it this way: people don't have to go out and convert their house immediately to, you know, be off the grid or sharing with the grid or whatever, and they don't have to buy a new car right away or appliances or light bulbs or anything else. But it seems to me, Richard, that as life goes along, why the next time you buy a light bulb, you buy one of these instead of rushing out replacing everything. The next time an appliance goes out, you go and you look for the Energy Star. The next time you go to buy a car, you take a good hard look at the kind of car you just talked about. In other words, you do these things as the time for the decision about these things comes to pass naturally, huh?
 
 [01:50:40] Richard Perez:  
 That's it. You know, I've been working on this for gee over thirty years now, and there's still you know things I'm replacing, things I'm changing, and no, you don't have to change your life overnight, and but there are things that you can do overnight, like turn off those light bulbs in rooms where nobody's at, and you know, there are mindful things that you can do. And the big ticket items, you know, converting to solar power, buying a new energy efficient vehicle. When the time comes to get a new car or to buy a used one, or the time comes to reside your house or re-roof it, that's the time to put some insulation in. So you know, a bit at a time.
@@ -1854,7 +1854,7 @@ But it's going to be a little late by then, isn't it?
 It's going to be a lot late by then, and that's why I keep preaching the solar Bible. I mean, the sun, all energy on this planet comes from the sun, one form or another, with the possible exception of nuclear. And we just need to start tuning in to this infinite, long-lasting, benign nuke, 93 million miles from here.
 
 [02:08:40] Art Bell:  
-All right, hold it right there, Richard. We'll be back, and we're going to take phone calls. If you have a question about energy, well, we're your people. So coming up in the next hour, we'll let all of you ask questions. Richard Perez from Home Power Magazine.
+All right, hold it right there, Richard. We'll be back, and we're going to take phone calls. If you have a question about energy, well, we're your people. So coming up in the next hour, we'll let all of you ask questions of Richard Perez from Home Power Magazine.
 
 [02:08:56] Ross Mitchell:  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`. Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
@@ -2067,7 +2067,7 @@ $22.50 a year, and that'll buy you six issues. We come out bi-monthly, and we're
 All right. Why, Richard, is the RV world so far ahead of the housing world in terms of alternative power and so forth? Well, I mean, they're miles ahead of them.
 
 [02:26:37] Richard Perez:  
-Yeah, because you're not tied down to an electric line all the time. You're often in a place where it is inconvenient or impossible to plug in. So, what do you? I mean, you're in the same situation that I am at home. You're off grid, and if you're off grid, you have two choices: you can run a generator, which is noisy, smelly, and very expensive, or you can do something else. And something else that these people are doing is solar, and it's just revolutionized the RV industry. It's an option on most RVs these days.
+Yeah, because you're not tied down to an electric line all the time. You're often in a place where it is inconvenient or impossible to plug in. So, what do you, well, I mean, you're in the same situation that I am at home. You're off grid, and if you're off grid, you have two choices: you can run a generator, which is noisy, smelly, and very expensive, or you can do something else. And something else that these people are doing is solar, and it's just revolutionized the RV industry. It's an option on most RVs these days.
 
 [02:27:07] Art Bell:  
 Absolutely. East of the Rockies, you're on the air with Richard Perez. Hello.
