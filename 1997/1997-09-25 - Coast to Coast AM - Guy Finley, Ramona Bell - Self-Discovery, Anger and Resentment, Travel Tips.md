@@ -1939,7 +1939,7 @@ I think what bothered me about him is he was using too many generalities about. 
 [02:26:01] Art Bell:  
 That's right. Well, that's what made the discussion somewhat difficult was the fact that it was being held in just generalities and. For me to understand it, I need specific situations that we can discuss.
 
-[02:26:15] Ross Mitchell:  
+[02:26:15] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:27:06] Art Bell:  
@@ -1976,7 +1976,7 @@ In Egypt, there are a number of do's and don'ts that you want to be very very ca
 
 There are some changes that are going to be made on our itinerary coming into the port of Alexandria. We will be there from 6 a.m. until 6 p.m. rather than six or rather than 8 p.m. We will also on the on October the 5th we will be in Ashdod, Israel, from 10:30 in the morning to 11 p.m. The next port of call will be Haifa, and we will be there from 6 in the morning until 11 o'clock in the evening. Then we're out at sea for the 7th of October. Then we approach the island of Patmos, Greece. We will be there from 8 a.m. until 5 p.m. on the 9th, we will be in Rhodes, and then on the 10th, we will be approaching the island of Crete. The following day, we will be in another island, another Greek island, Nafplion. We're at sea on the 11th. On the 12th, we will be in Naples, Italy, and then our cruise will end on the 13th, or excuse me, the 15th, in Rome. Now, for all of those who for continuing tips on our itinerary for the cruise, we will be back after the break to let you know a little more about our cruising tips and our travel tips. I'm Ramona Bell, and this is Coast to Coast AM.
 
-[02:45:36] Ross Mitchell:  
+[02:45:36] Ross Mitchell (recording):  
 To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [02:45:54] Art Bell:  
