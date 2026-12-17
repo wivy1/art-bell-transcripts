@@ -206,13 +206,13 @@ Yep. But what I'm saying is, I basically have divorced myself from an American p
 All right, Stephen, we're out of time. Hour is up. Listen, brother, thank you very, very much for the information.
 
 [00:20:43] Stephen Quayle:  
-Thanks, Art. May I just tell people too that they can call me at one eight hundred four two four seven eight seven zero because a lot of people
+Thanks, Art. May I just tell people too that they can call me at 1-800-424-7870 because a lot of people
 
 [00:20:49] Art Bell:  
 Say it again. Say the number again.
 
 [00:20:50] Stephen Quayle:  
-One eight hundred four two four seven eight seven zero.
+1-800-424-7870.
 
 [00:20:54] Art Bell:  
 All right, real good. Thank you, Stephen.
