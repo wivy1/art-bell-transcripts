@@ -1550,13 +1550,10 @@ That's
 Right. So that that kind of faded in '76, '77, and along came HBO, and I had another medium, such as albums are, where I was uninterrupted by commercials, and I was uncensored by someone looking over my shoulder. On an album, you put out whatever you want, and on an HBO show, I do whatever I want, and that took my career, which was in the middle of a crossroads, and really pushed it to a high status. And I've done those shows. I average one every. I'm sorry, I've done 11. I keep thinking about the next one, but I've done 11 of them. And in 22 years now, I've done 11, and that's every two years.
 
 [01:42:54] Art Bell:  
-How did you feel about the cross from doing albums to television? That's
-
-[01:42:58] George Carlin:  
-A
+How did you feel about the cross from doing albums to television?
 
 [01:42:58] Art Bell:  
-Big jump.
+That's a big jump.
 
 [01:42:59] George Carlin:  
 Well, all during my album career, and before that, when I had an earlier surge of popularity as a straight kind of a stand-up, you know, suit and tie, short hair, I had a wonderful career in the 60s of being what you call a mainstream comedian. I did all the big variety shows. I did 25 Merv Griffin's and about 30 Mike Douglas's and 11 Ed Sullivan's. So I had a career before my hair got long and I got more personal with my comedy. But I, I always did television, and all, all I ever wanted from TV. There are two ways I do television. One is to go on Letterman or go on the Leno show, and in exchange for my coming on, just like any movie star or any you know kind of a actress or a band leader, I come on and I give them a little marquee value, and they give me a chance to plug whatever I'm plugging. So that's one way of doing television. And in those cases, I don't try to change their rules. I'm not there to be controversial. I'm there for a commercial bargain I'm striking.
