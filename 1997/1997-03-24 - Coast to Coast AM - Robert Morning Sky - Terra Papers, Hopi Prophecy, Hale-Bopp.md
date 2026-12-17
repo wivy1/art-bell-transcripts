@@ -2353,7 +2353,7 @@ Well,
 Disturbing, but we'll see.
 
 [03:16:11] Art Bell:  
-Well, that would be very disturbing, and maybe like a a corner shot in a game of eight ball. The moon, of course, what a horrible thought. West of the Rockies, you're on the air. Hello.
+Well, that would be very disturbing, and maybe like a corner shot in a game of eight ball. The moon, of course, what a horrible thought. West of the Rockies, you're on the air. Hello.
 
 [03:16:26] Caller 37:  
 Yes, this is Art Bell speaking? Is
@@ -2365,10 +2365,10 @@ No, this is Howard Stern.
 No, I don't know. Gotta be. Yeah, I was calling you guys to I heard last summer I read in the Life magazine about this underground volcano.
 
 [03:16:46] Art Bell:  
-Underground, all all volcanoes until they erupt here are underground. Wildcard line, you're on the air.
+Underground? All volcanoes until they erupt here are underground. Wildcard line, you're on the air.
 
 [03:16:54] Caller 38 (Ed):  
-Good morning, Ed. This is Ed in San Diego.
+Good morning, Art. This is Ed in San Diego.
 
 [03:16:56] Art Bell:  
 Well, you're going to get the honors, Ed, because we're about done with this program.
