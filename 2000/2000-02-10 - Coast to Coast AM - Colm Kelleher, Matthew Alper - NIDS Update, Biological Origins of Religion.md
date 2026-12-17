@@ -127,7 +127,7 @@ Then, NIDS so far in this investigation has concluded. Have you concluded anythi
 Well, we have concluded number one that the that those officers did see an object. We have not conclude. We have not fully ruled out a military black program because we're unable to. But we we think that the performance of this of this object seems to mitigate against a military program. But we're leaving that that door open.
 
 [00:15:44] Art Bell:  
-Would it be your view, Colm, that you know? I understand that we have secret programs. I we all live near Area 51 here, where they do a lot of the secret stuff. So I understand that. I mean, we have reasons to have ongoing black budget programs. I'm sure I'm comfortable with that. If the government would come back and say, " Yes, we understand the sightings of these objects, but it's a matter of national security," that might be all right. But they're saying, " Oh no, we've never seen, nor do we know anything about, or have any object of this sort in our arsenal." Period. End of story.
+Would it be your view, Colm, that you know? I understand that we have secret programs. I we all live near Area 51 here, where they do a lot of the secret stuff. So I understand that. I mean, we have reasons to have ongoing black budget programs. I'm sure I'm comfortable with that. If the government would come back and say, "Yes, we understand the sightings of these objects, but it's a matter of national security," that might be all right. But they're saying, "Oh no, we've never seen, nor do we know anything about, or have any object of this sort in our arsenal." Period. End of story.
 
 [00:16:28] Colm Kelleher:  
 Yeah. well, it it there does seem to be a an inconsistency there with with the way this the numbers of reports that we've got for for the last several weeks seems to mitigate against a a military program in that the the craft is taking these enormous risks in crashing. Yeah,
@@ -390,13 +390,13 @@ Anyway, there you are. And again, I want to thank everybody out there who helped
 Thank you, Art. It's nice to be back.
 
 [00:54:57] Art Bell:  
-It's great to have you. You know, Matthew, my wife Ramona just recorded a movie for me that I just finished playing, watching earlier today, and I wonder if you've seen it. Okay. It's called " At Play in the Fields of the Lord."
+It's great to have you. You know, Matthew, my wife Ramona just recorded a movie for me that I just finished playing, watching earlier today, and I wonder if you've seen it. Okay. It's called "At Play in the Fields of the Lord."
 
 [00:55:16] Matthew Alper:  
 I heard of it as a stage play. I didn't even know there was a film, so
 
 [00:55:20] Art Bell:  
-I'm not familiar. Oh my God, it's a wonderful film. Anybody out there should watch it. " At At Play in the Fields of the Lord," and it was filmed entirely in Amazonia, and it revolved around without giving away the plot. It involved around a contact with a never before contacted a group of Indians deep in the Amazon, and the consequences of that contact and their belief systems, what they believed, and of course why the story involves some, I think, a Catholic missionary and a couple of other missionary zealots who went down there and decided they were going to convert these savages into good Christians,
+I'm not familiar. Oh my God, it's a wonderful film. Anybody out there should watch it. "At At Play in the Fields of the Lord," and it was filmed entirely in Amazonia, and it revolved around without giving away the plot. It involved around a contact with a never before contacted a group of Indians deep in the Amazon, and the consequences of that contact and their belief systems, what they believed, and of course why the story involves some, I think, a Catholic missionary and a couple of other missionary zealots who went down there and decided they were going to convert these savages into good Christians,
 
 [00:56:13] Matthew Alper:  
 Rice-eating
@@ -699,7 +699,7 @@ Honestly, that I've never heard of.
 There should be, shouldn't there?
 
 [01:10:49] Matthew Alper:  
-Sure, there. But see, there would be. It's just that it's not the kind of thing. It's not as evident. It's not something like a doctor would notice. There probably aren't too many people who've had like someone who is really religious in the house who got banged in the head and then like ran to the doctor and said, " My son, he doesn't pray anymore." But there are cases of someone gets knocked in the head and they have like a religious conversion. And a friend of mine just wrote me an email. my friend Tanya, saying how her son was in a car accident, and after the fact, he went through this fit for like a week where he was obsessively praying, and she would tell people, " My son, he's he's changed. There's something weird about him. He's not the same person." And they'd all say, " Well, it's good that he's praying. It's a miracle that he lived." So because of the way, so you know, the the the majority of society thinks, we don't take note of the other, you know, the other extreme, but there are examples of yes, where head trauma can can trigger the spiritual function and activate it.
+Sure, there. But see, there would be. It's just that it's not the kind of thing. It's not as evident. It's not something like a doctor would notice. There probably aren't too many people who've had like someone who is really religious in the house who got banged in the head and then like ran to the doctor and said, "My son, he doesn't pray anymore." But there are cases of someone gets knocked in the head and they have like a religious conversion. And a friend of mine just wrote me an email. my friend Tanya, saying how her son was in a car accident, and after the fact, he went through this fit for like a week where he was obsessively praying, and she would tell people, "My son, he's he's changed. There's something weird about him. He's not the same person." And they'd all say, "Well, it's good that he's praying. It's a miracle that he lived." So because of the way, so you know, the the the majority of society thinks, we don't take note of the other, you know, the other extreme, but there are examples of yes, where head trauma can can trigger the spiritual function and activate it.
 
 [01:11:48] Art Bell:  
 What bothers me about your whole thesis is that it makes sense, and it rips at me because it makes sense. It just tears at me because it makes sense, and it rips at the fabric of what I believe. I mean, I really do have strong convictions. I'm not, I'm not a churchgoer. I don't go to church on Sunday, and I'm not even sure about the nature of God. But I surely believe there is a creator very strongly, and I am a spiritual person. And I believe
@@ -747,7 +747,7 @@ Right. Exactly.
 Okay.
 
 [01:13:21] Matthew Alper:  
-So that, like, when the body dies, there will be a part of you know me that will say, " Yep, here I am. I'm still Matthew."
+So that, like, when the body dies, there will be a part of you know me that will say, "Yep, here I am. I'm still Matthew."
 
 [01:13:28] Art Bell:  
 Well, there's there's an argument that says, " Look, we are electrical beings. You know we are. The neurons fire; it's electricity, my friend. And
@@ -813,7 +813,7 @@ Okay, you've experienced a sensation that leads you to believe you've been out o
 Right. That's right.
 
 [01:15:09] Matthew Alper:  
-And like you don't have on you don't have on video, like you floating around the room and your wife saying, " Hey, pass me a you know glass of water," and you're
+And like you don't have on you don't have on video, like you floating around the room and your wife saying, "Hey, pass me a you know glass of water," and you're
 
 [01:15:17] Art Bell:  
 No
@@ -882,7 +882,7 @@ You know, what really kicks me off about you is that you sound so logical, and t
 When
 
 [01:20:09] Art Bell:  
-You know, I just got a fax from somebody named Brian in Fort Wayne, Indiana, and you know what he says here? He says, "Art, I can't believe you've got this guy on your show again. He's so full of crap. Sorry, but there's just too much proof of God's existence." So I called Brian up and said, "You want a shot at him?" And Brian said, " Oh no, I need a lot of time to prepare. I can't do that." Ryan, where's your faith? Your study, your belief. Why do you need to prepare? I don't understand. The reason I bring him back is because what he says is so damn logical that I don't know if you're not challenged by it, then you're just you're not thinking. And I would think anybody who would want to be secure in their faith would consider something like you're hearing tonight. At the very least, consider what you're hearing tonight, and then reject it on equally solid grounds. At the very least, Brian, I am disappointed in you. Oh, hey, Brian in Fort Wayne, if you're sitting out there seething and have changed your mind, send me a fax. In the meantime, a doctor in Denver, Colorado, has done what Brian has not in facts, and so Matthew, I have a question for you posed by this doctor. Okay, you ready for a big one? Do you believe in the color red?
+You know, I just got a fax from somebody named Brian in Fort Wayne, Indiana, and you know what he says here? He says, "Art, I can't believe you've got this guy on your show again. He's so full of crap. Sorry, but there's just too much proof of God's existence." So I called Brian up and said, "You want a shot at him?" And Brian said, "Oh no, I need a lot of time to prepare. I can't do that." Ryan, where's your faith? Your study, your belief. Why do you need to prepare? I don't understand. The reason I bring him back is because what he says is so damn logical that I don't know if you're not challenged by it, then you're just you're not thinking. And I would think anybody who would want to be secure in their faith would consider something like you're hearing tonight. At the very least, consider what you're hearing tonight, and then reject it on equally solid grounds. At the very least, Brian, I am disappointed in you. Oh, hey, Brian in Fort Wayne, if you're sitting out there seething and have changed your mind, send me a fax. In the meantime, a doctor in Denver, Colorado, has done what Brian has not in facts, and so Matthew, I have a question for you posed by this doctor. Okay, you ready for a big one? Do you believe in the color red?
 
 [01:21:59] Matthew Alper:  
 Do I believe in the color red? Yes,
@@ -996,7 +996,7 @@ Okay, okay. Now this is the thing. When we're talking about sensory information,
 All right.
 
 [01:25:17] Matthew Alper:  
-And that's why, though you and I both see the fire truck as red, you yourself and someone from another culture will not see God as the same thing, because you're not seeing God is like everyone's looking up at the throne in the sky and saying, " Yeah, I see him. He's got a long beard." We're all seeing him in a different way because we're really only just wired to perceive a greater force.
+And that's why, though you and I both see the fire truck as red, you yourself and someone from another culture will not see God as the same thing, because you're not seeing God is like everyone's looking up at the throne in the sky and saying, "Yeah, I see him. He's got a long beard." We're all seeing him in a different way because we're really only just wired to perceive a greater force.
 
 [01:25:41] Art Bell:  
 Okay. Do you hear the interview I did the other night with a gay man, one of the longest surviving AIDS patients in the
@@ -1014,7 +1014,7 @@ Okay.
 Really? Okay.
 
 [01:27:13] Matthew Alper:  
-I'm not. I think I might have missed something. His friend was in his arms, dying, and he said, " There's a suicide."
+I'm not. I think I might have missed something. His friend was in his arms, dying, and he said, "There's a suicide."
 
 [01:27:20] Art Bell:  
 No, no, no, no, no. His friend was dead when he found him. D E A D, dead, dirt, in your your terms.
@@ -1068,7 +1068,7 @@ No, I did this because this is what I found.
 You cite. Let's get back to the science part. You cite as one of the reasons that scientific proof there exists God part of the brain, just the brain, not a God, but part of the brain that demands God be there. Temporal lobe epilepsy. How does that fit in?
 
 [01:31:49] Matthew Alper:  
-Okay. Well, it was one of the most provocative experiments done that sort of led to even the. I mean, I had written my book before that experiment was done, but now the main body of neurophysiologists believe what they call that there is a God module in the brain. That's their word for it. And this this research was triggered by a series of experiments done by a Dr. Ramachandran, who came out with a book last year called " Phantoms in the Brain," and he was at UC San Diego. And he found that there were, while studying epileptics, that there was a there was a group, a population of epileptics whose epilepsy, whereas like some people, the epilepsy was triggered by like a flashing light, in others it was triggered by a sequence of certain musical notes or chords,
+Okay. Well, it was one of the most provocative experiments done that sort of led to even the. I mean, I had written my book before that experiment was done, but now the main body of neurophysiologists believe what they call that there is a God module in the brain. That's their word for it. And this this research was triggered by a series of experiments done by a Dr. Ramachandran, who came out with a book last year called "Phantoms in the Brain," and he was at UC San Diego. And he found that there were, while studying epileptics, that there was a there was a group, a population of epileptics whose epilepsy, whereas like some people, the epilepsy was triggered by like a flashing light, in others it was triggered by a sequence of certain musical notes or chords,
 
 [01:32:44] Art Bell:  
 And
@@ -1170,7 +1170,7 @@ I hate that answer.
 All right, and and also to to quote, you know, the the theus. Here's a quote by Thomas Aquinas. It seems that the existence of God is self-evident. Those things are said to be self-evident to us, the knowledge of which is naturally implanted in us. Men have been intuiting the God part of the brain as far back as recorded time. We just didn't know neurophysiology. I mean, this is new stuff.
 
 [01:44:59] Art Bell:  
-Here's one to support you, and I asked, so I received. It says, " You were asked if there was any documentation of individuals who hit their head or whatever, and then perhaps became less religious." Well, I've got a friend in Ohio who was very religious. He went to church all the time, church events, prayed a lot, read religious books, wore religious T-shirts, went out evangelizing, you know, the whole works. He was a stagehand, and he was in Tennessee doing a gig, where he was 30 feet up on a scaffold. He fell that 30 feet down, and basically hit his head. He has not been the same since. he now does not go to church, does not pray, does not act the same, does not do the same religious things he did before. He now cusses, which is something he would never have done before. He's always telling everyone he is not the same person now as before. He even emailed the other day telling me he has doubts. He's even a Christian now. So, as your guest said, that's you. Perhaps there are cases out there, but they're just not reported. I know my friend Mark is not at all willing to come out and tell individuals about his new self, as he's somewhat, I think, ashamed of how he's acting now.
+Here's one to support you, and I asked, so I received. It says, "You were asked if there was any documentation of individuals who hit their head or whatever, and then perhaps became less religious." Well, I've got a friend in Ohio who was very religious. He went to church all the time, church events, prayed a lot, read religious books, wore religious T-shirts, went out evangelizing, you know, the whole works. He was a stagehand, and he was in Tennessee doing a gig, where he was 30 feet up on a scaffold. He fell that 30 feet down, and basically hit his head. He has not been the same since. he now does not go to church, does not pray, does not act the same, does not do the same religious things he did before. He now cusses, which is something he would never have done before. He's always telling everyone he is not the same person now as before. He even emailed the other day telling me he has doubts. He's even a Christian now. So, as your guest said, that's you. Perhaps there are cases out there, but they're just not reported. I know my friend Mark is not at all willing to come out and tell individuals about his new self, as he's somewhat, I think, ashamed of how he's acting now.
 
 [01:46:28] Matthew Alper:  
 Mm. It's probably, see, the reason that, I mean, the majority of the science is because they haven't really speculated speculated on a God part of the brain, and also because one of the battles that I have to contend with, or that this science that I call bio-theology has to contend with, is the fact that what would have been most of its proponents, the scientists, are religious as well to a large degree. Just because one has a...
@@ -1188,7 +1188,7 @@ I interview a lot of scientists here on the air.
 And a lot of them, when I pin them down, and I do it all the time, I say, "Do you believe in in the God, the God of the Bible?" Long pause. "No." So a lot of men of hard science...
 
 [01:47:13] Matthew Alper:  
-But but if you but if you ask them, if you ask them if there's a creator and if they believe in a soul, a lot of them will. I think the majority of them will because they still possess a spiritual function. They might, because of their training and in logic, they might have, you know, abandoned the, you know, their their conventional religions. But most of them will still tell you if you ask people if you want to get to the heart of someone's beliefs, even if they deny a god. Say, do you believe that your conscious experience, that your actions are just the stirrings of an organic machine that you have no control over, or do you believe in free will? Do you believe that there's a force in you that gives you the, you know, the right and ability to make choices? most people will be very reluctant to forfeit their soul. To say, " Nope, I'm just a chance combination of atoms," you know, being thrust through the whirlwind of time. Consciousness is a hallucination that has no bearing on the infinite, eternal world, and I am not immortal.
+But but if you but if you ask them, if you ask them if there's a creator and if they believe in a soul, a lot of them will. I think the majority of them will because they still possess a spiritual function. They might, because of their training and in logic, they might have, you know, abandoned the, you know, their their conventional religions. But most of them will still tell you if you ask people if you want to get to the heart of someone's beliefs, even if they deny a god. Say, do you believe that your conscious experience, that your actions are just the stirrings of an organic machine that you have no control over, or do you believe in free will? Do you believe that there's a force in you that gives you the, you know, the right and ability to make choices? most people will be very reluctant to forfeit their soul. To say, "Nope, I'm just a chance combination of atoms," you know, being thrust through the whirlwind of time. Consciousness is a hallucination that has no bearing on the infinite, eternal world, and I am not immortal.
 
 [01:48:19] Art Bell:  
 All right, let's try this out on you, just for the fun of it, Matthew. Here you are contemplating how your book's doing. After the show tonight, maybe.
@@ -1335,7 +1335,7 @@ Well, I believe that what could be done is that we could we can maximize on this
 Would there be any sense of why sense of brotherhood? To hell with brotherhood! We're here until we're dirt. Get all you can. Grab.
 
 [01:54:50] Matthew Alper:  
-No, no, no, no. That's absolutely not the message. That's because I mean it comes down to you could you could look at it instead of from a biblical or divine sense, you can look at it from a selfish sense. We are a social organism. If if each of the parts of that organism are operating only for itself, the organism as a whole will fall, and that includes ourselves. So in a sense, by being selfish, by acting on your your own most primitive impulses, you're actually doing yourself harm. Because I mean, you know, the old saying, " What goes around comes around." If we had a society of everybody, basically the you know what would be considered anarchy, nobody wins.
+No, no, no, no. That's absolutely not the message. That's because I mean it comes down to you could you could look at it instead of from a biblical or divine sense, you can look at it from a selfish sense. We are a social organism. If if each of the parts of that organism are operating only for itself, the organism as a whole will fall, and that includes ourselves. So in a sense, by being selfish, by acting on your your own most primitive impulses, you're actually doing yourself harm. Because I mean, you know, the old saying, "What goes around comes around." If we had a society of everybody, basically the you know what would be considered anarchy, nobody wins.
 
 [01:55:29] Art Bell:  
 Yeah, but what goes around comes around is really based on a faith in something beyond.
@@ -1473,7 +1473,7 @@ I mean, again, this is what Art and I were discussing before, which is what are 
 Right.
 
 [02:08:58] Matthew Alper:  
-You know, is what is its destructive potential? I open the book. The opening quote in the book is " Great is the truth, and mighty above all things." And it's actually a quote. It's a scripture. It's a scripture from the apocrypha, which were the books of the New Testament that were that were banished. They were, you know, basically taken out of the the Bible, and they're therefore called apocryphal, meaning false. But they were once part of the Bible, and I borrowed that for the reason that it was stricken from the Bible. I thought that that was sort of poetic, as well as that's the philosophy I've decided to ascribe to. That if it's true that there is no God, if it's true there's no spiritual reality, that it's the way we've been wired by natural selection, by nature, what I call nature's white lie. My feeling is that the truth is more powerful than anything, and we have to embrace the truth. And just like, as much as we can say with any white lie, like, would we rather live in ignorant bliss or would we rather be knowing creatures? And again, I subscribe to the philosophy, " Know thyself."
+You know, is what is its destructive potential? I open the book. The opening quote in the book is " Great is the truth, and mighty above all things." And it's actually a quote. It's a scripture. It's a scripture from the apocrypha, which were the books of the New Testament that were that were banished. They were, you know, basically taken out of the the Bible, and they're therefore called apocryphal, meaning false. But they were once part of the Bible, and I borrowed that for the reason that it was stricken from the Bible. I thought that that was sort of poetic, as well as that's the philosophy I've decided to ascribe to. That if it's true that there is no God, if it's true there's no spiritual reality, that it's the way we've been wired by natural selection, by nature, what I call nature's white lie. My feeling is that the truth is more powerful than anything, and we have to embrace the truth. And just like, as much as we can say with any white lie, like, would we rather live in ignorant bliss or would we rather be knowing creatures? And again, I subscribe to the philosophy, "Know thyself."
 
 [02:10:07] Caller 1:  
 Right. Know
@@ -1506,7 +1506,7 @@ Believing the truth. Thank you.
 All right. Thank you very much for the call. Wildcard line, you're on the air with Matthew Alper and Art Bell. Good morning.
 
 [02:10:56] Caller 2:  
-Good morning. Before I challenge Mr. Alper on his religious faith, I'd like to say something to you, Art. You mentioned you played that song by John Lennon. You said, " Is he ahead of his time?" All these ideas in that were in the Communist Manifesto 150 years ago. So I don't think he's ahead of his time.
+Good morning. Before I challenge Mr. Alper on his religious faith, I'd like to say something to you, Art. You mentioned you played that song by John Lennon. You said, "Is he ahead of his time?" All these ideas in that were in the Communist Manifesto 150 years ago. So I don't think he's ahead of his time.
 
 [02:11:15] Art Bell:  
 Know that's what they said, but you don't honestly believe that he was singing about communism, do you? No,
@@ -1967,7 +1967,7 @@ Means that it is ordered.
 All right. So you could say all chaos is order too. I mean, now we're just playing semantics. Yeah,
 
 [02:30:57] Art Bell:  
-We are. I, I, you know, plus I had a doctor on the other night, the leading longevity physician in the world, Dr. Klatz, and he said, " Look, you manage to live for another thirty or forty years, and there is some great possibility that we will stop, even reverse the aging process. That's how close we're getting."
+We are. I, I, you know, plus I had a doctor on the other night, the leading longevity physician in the world, Dr. Klatz, and he said, "Look, you manage to live for another thirty or forty years, and there is some great possibility that we will stop, even reverse the aging process. That's how close we're getting."
 
 [02:31:21] Unknown Speaker 2:  
 Mm-hmm.

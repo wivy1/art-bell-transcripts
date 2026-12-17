@@ -155,7 +155,7 @@ Well, we're jumping ahead here.
 Yeah, and but it comes down to this issue of what could account for such huge density difference, and it might be that there is actually something at that kind of level that is different than in normal aluminum, and we're in an area where everybody I've talked to is puzzled about the densities.
 
 [00:18:13] Art Bell:  
-All right. Well, let's stop now. We had examined the exterior of it and found it to be essentially pure aluminum. And at that at that point, we had only looked at the outside. That's when you called me and said, " Hey, we want to be able to do, or can we have your permission to do a destructive test?" In other words, obviously at this point, it might have been a bad alloy. Remember, we talked about that some other metal inside that would account for this incredible weight difference. And so I authorized a destructive test. And when we come back, we'll talk about what happened. It's interesting. Stay right where you are. My guest is Linda Moulton Howe. I'm Art Bell from the Great American Southwest High Desert. This is CBC.
+All right. Well, let's stop now. We had examined the exterior of it and found it to be essentially pure aluminum. And at that at that point, we had only looked at the outside. That's when you called me and said, "Hey, we want to be able to do, or can we have your permission to do a destructive test?" In other words, obviously at this point, it might have been a bad alloy. Remember, we talked about that some other metal inside that would account for this incredible weight difference. And so I authorized a destructive test. And when we come back, we'll talk about what happened. It's interesting. Stay right where you are. My guest is Linda Moulton Howe. I'm Art Bell from the Great American Southwest High Desert. This is CBC.
 
 [00:19:27] Ross Mitchell:  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
@@ -194,7 +194,7 @@ And the the various possibilities have included the suggestion that We might hav
 All right. Well, jumping. Let me tell everybody. We received a second letter. I did with more parts. This time, the man suggested didn't suggest said that these were the last things his grandfather had given him. That it was purportedly from the outside or the skin? I think that's right of the spacecraft. Correct, Linda.
 
 [00:24:07] Linda Moulton Howe:  
-This was his exact quote from his letter, which was the third letter sent to you with these pieces. He said, " These scrapings came from the exterior underside of the disc itself. It literally was a quote shell-like unquote shielding of the disc, brittle and layered, almost with a prefabricated design and placing unquote." Now we were lucky this afternoon that the scientist was able to get time on the scanning electron microscope and EDS again, and this is what he found: the size of the two pieces that you sent are about two inches long, by one inch wide, but only two to three millimeters thick.
+This was his exact quote from his letter, which was the third letter sent to you with these pieces. He said, "These scrapings came from the exterior underside of the disc itself. It literally was a quote shell-like unquote shielding of the disc, brittle and layered, almost with a prefabricated design and placing unquote." Now we were lucky this afternoon that the scientist was able to get time on the scanning electron microscope and EDS again, and this is what he found: the size of the two pieces that you sent are about two inches long, by one inch wide, but only two to three millimeters thick.
 
 [00:24:54] Art Bell:  
 Right.
@@ -238,7 +238,7 @@ Yes, and there's something interesting. I talked about this specific layering to
 Yes,
 
 [00:27:43] Linda Moulton Howe:  
-And he took this information and faxed back, and he said that this material would make a good, what's called an ablative shield for a spacecraft, because bismuth does have this low melting point, and along with magnesium doesn't conduct heat well. If it was attached to something as an outside coating that was moving fast to the friction of our atmosphere, it would melt, perhaps thin layer by thin layer, giving off a lot of heat energy, which would preserve the underlying layers in the craft. It is something our own space program has used, and why this is the way a if it is a technology from someplace else, why there would be this specific layering on the outside could only be known to the creators of that craft. But this is an interesting hypothesis that that's why these particular elements might be sandwiched together like this. But we have magnesium and bismuth in the new pieces, no aluminum, and we have all aluminum with tiny traces of things in all the other pieces with the anomalies of the weight and the unusual, we'll call it, bigger hardness than solid aluminum should be in terms of trying to bend these little pieces. And I'm sitting here today on this first of June, early morning, realizing that what started as maybe another wild goose chase has now got me talking to many people in many fields, wishing that I had ten PhDs, and wondering: Are it maybe this is perhaps leading toward a true anomaly? That we have something we may not ever be able to prove its source, but that we are right now in a very baffling area to scientists about this density. Why should the density be different? And historically, it's interesting to note that back in the 1950s. when an alleged craft of some sort supposedly came down in Uberaba, Brazil, there were pieces that were parcelled out to scientists back then. And there is a man who has a book out now who discusses that case. His name is Paul Hill, and it's called " Unconventional Flying Objects: A Scientific Analysis." And Mr. Hill reports that the density of one of the fragments back in the Brazil case in the 50s was determined for a small, carefully polished piece taken from the center of the fragment, sort of the way that we have been doing things, and they they weighed it, and operators and spectators alike were in for a surprise. Three successive tests all showed a density of one point eight six six. The expected density of magnesium was one point seven four one. They have this discrepancy again in the density of these tests.
+And he took this information and faxed back, and he said that this material would make a good, what's called an ablative shield for a spacecraft, because bismuth does have this low melting point, and along with magnesium doesn't conduct heat well. If it was attached to something as an outside coating that was moving fast to the friction of our atmosphere, it would melt, perhaps thin layer by thin layer, giving off a lot of heat energy, which would preserve the underlying layers in the craft. It is something our own space program has used, and why this is the way a if it is a technology from someplace else, why there would be this specific layering on the outside could only be known to the creators of that craft. But this is an interesting hypothesis that that's why these particular elements might be sandwiched together like this. But we have magnesium and bismuth in the new pieces, no aluminum, and we have all aluminum with tiny traces of things in all the other pieces with the anomalies of the weight and the unusual, we'll call it, bigger hardness than solid aluminum should be in terms of trying to bend these little pieces. And I'm sitting here today on this first of June, early morning, realizing that what started as maybe another wild goose chase has now got me talking to many people in many fields, wishing that I had ten PhDs, and wondering: Are it maybe this is perhaps leading toward a true anomaly? That we have something we may not ever be able to prove its source, but that we are right now in a very baffling area to scientists about this density. Why should the density be different? And historically, it's interesting to note that back in the 1950s. when an alleged craft of some sort supposedly came down in Uberaba, Brazil, there were pieces that were parcelled out to scientists back then. And there is a man who has a book out now who discusses that case. His name is Paul Hill, and it's called "Unconventional Flying Objects: A Scientific Analysis." And Mr. Hill reports that the density of one of the fragments back in the Brazil case in the 50s was determined for a small, carefully polished piece taken from the center of the fragment, sort of the way that we have been doing things, and they they weighed it, and operators and spectators alike were in for a surprise. Three successive tests all showed a density of one point eight six six. The expected density of magnesium was one point seven four one. They have this discrepancy again in the density of these tests.
 
 [00:31:12] Art Bell:  
 Yes,
@@ -256,7 +256,7 @@ Yes.
 Yes.
 
 [00:31:24] Linda Moulton Howe:  
-Quite a bit smaller, but it is interesting that now here is our case. here is a historic case that has always been sort of hanging out there in the history of UFO phenomena. As what were these pieces, and the fact that they did find a slight density anomaly there. Now I know that some people I've talked to that have alleged artifacts, they're going to start looking at this density issue in other pieces that have come up. It may be that this is an area that may begin to separate out something where we would have everybody says, " Well, how can we prove that this wasn't built or manufactured on the Earth?"
+Quite a bit smaller, but it is interesting that now here is our case. here is a historic case that has always been sort of hanging out there in the history of UFO phenomena. As what were these pieces, and the fact that they did find a slight density anomaly there. Now I know that some people I've talked to that have alleged artifacts, they're going to start looking at this density issue in other pieces that have come up. It may be that this is an area that may begin to separate out something where we would have everybody says, "Well, how can we prove that this wasn't built or manufactured on the Earth?"
 
 [00:32:06] Art Bell:  
 We may be on on the road with these parts to proving that.
@@ -307,13 +307,13 @@ May I please ask this for my own peace of mind? Has anybody put a determined whe
 Yeah, that was the very first test in the lab. It was it's almost standard with this particular scientist. He always tests for radioactivity, and there was none.
 
 [00:36:31] Art Bell:  
-Oh, good. You know, I've been meaning to ask you about that. People keep calling me and saying, " Yeah, did they test for radioactivity?" And I handled the heck out of these parts, so I've been meaning to ask you about that. And I'm very gratified to hear they're not radioactive.
+Oh, good. You know, I've been meaning to ask you about that. People keep calling me and saying, "Yeah, did they test for radioactivity?" And I handled the heck out of these parts, so I've been meaning to ask you about that. And I'm very gratified to hear they're not radioactive.
 
 [00:36:46] Linda Moulton Howe:  
 That's right.
 
 [00:36:47] Art Bell:  
-Good, but they are at this point really anomalous. Now we've got quite a number of people in our audience who are fairly conversant, much more so than I am, with the kind of testing that's been done and what all this may mean. And they've been faxing me and sending me messages, and increasingly, the messages have been saying, " Hey, based on what we've been hearing from Linda regarding the testing, it really is beginning to sound like you have something very anomalous."
+Good, but they are at this point really anomalous. Now we've got quite a number of people in our audience who are fairly conversant, much more so than I am, with the kind of testing that's been done and what all this may mean. And they've been faxing me and sending me messages, and increasingly, the messages have been saying, "Hey, based on what we've been hearing from Linda regarding the testing, it really is beginning to sound like you have something very anomalous."
 
 [00:37:22] Linda Moulton Howe:  
 Mm-hmm. I would agree.
@@ -406,7 +406,7 @@ I've always come from a journalistic tradition where you interview people, you i
 Right.
 
 [00:53:47] Linda Moulton Howe:  
-This appears to have the characteristics of what people have also described in Puerto Rico, in which I have many drawings and eyewitness descriptions in Puerto Rico. But it is now not confined to Puerto Rico. The reports in Juarez, Mexico, have been only part of a huge wave of these similar reports from the north to the south of Mexico. There have been reports in Costa Rica, San Jose, and in Panama and Ecuador, which means that Central America into South America, there are these similar kind of reports, similar kind of puncture marks in animals. And then in the last two months, we've had news of at least, if not the puncture marks, in a few cases, an unusual looking creature in Sweetwater, Florida, Tucson, Arizona, Sylmar, California, and this would be in areas that would be in proximity to the Mexico United States southern border, so if there is something there, it could be coming up over the border, and I think that we should give serious attention. And when the vertebrate biologist threw up his hands after discussing discussing a lot of more a lot more details about what people had reported, he said, " Well, look, you bring me in one of these things and lay it on this desk." And he said, " And I can guarantee you, I'll give it a good examination." And he said, " Even if you bring me a bone, if you bring me skin, he says, I can at least tell you where it comes from."
+This appears to have the characteristics of what people have also described in Puerto Rico, in which I have many drawings and eyewitness descriptions in Puerto Rico. But it is now not confined to Puerto Rico. The reports in Juarez, Mexico, have been only part of a huge wave of these similar reports from the north to the south of Mexico. There have been reports in Costa Rica, San Jose, and in Panama and Ecuador, which means that Central America into South America, there are these similar kind of reports, similar kind of puncture marks in animals. And then in the last two months, we've had news of at least, if not the puncture marks, in a few cases, an unusual looking creature in Sweetwater, Florida, Tucson, Arizona, Sylmar, California, and this would be in areas that would be in proximity to the Mexico United States southern border, so if there is something there, it could be coming up over the border, and I think that we should give serious attention. And when the vertebrate biologist threw up his hands after discussing discussing a lot of more a lot more details about what people had reported, he said, "Well, look, you bring me in one of these things and lay it on this desk." And he said, "And I can guarantee you, I'll give it a good examination." And he said, "Even if you bring me a bone, if you bring me skin, he says, I can at least tell you where it comes from."
 
 [00:55:22] Art Bell:  
 We would love to do that, wouldn't we?
@@ -542,7 +542,7 @@ Well, it certainly will raise an interesting question for them, and they'll have
 Well, the interesting thing too is that even if we are in our own small way beginning to understand that there is something here about density in relationship to some kind of metallic structure that doesn't fit what we have on Earth, and we get more and more scientists involved, we may, in fact, end up doing something or discovering something, even if it's old news inside of the inner sanctum in the government. We may finally, at least, we may have something that could could attract the attention of the scientific world. I hope, and that we could get some breakthroughs on the civilian end.
 
 [01:09:01] Art Bell:  
-Well, I'm beginning to wonder with the detailed information that we've dispensed tonight with regard to these parts, if we're not likely to draw attention. Again, I wonder about that. At some point, somebody out there is going to say, " We need to go visit Mr. Bell and see this stuff." Is that likely to happen? Do you think, Brent?
+Well, I'm beginning to wonder with the detailed information that we've dispensed tonight with regard to these parts, if we're not likely to draw attention. Again, I wonder about that. At some point, somebody out there is going to say, "We need to go visit Mr. Bell and see this stuff." Is that likely to happen? Do you think, Brent?
 
 [01:09:27] Brent:  
 Well, you'll probably get a something a little less scary. Technical inquiries from various folks that'll want to want to see what you really have, and you'll never really know who that who sent them.
@@ -815,7 +815,7 @@ Hi.
 I'm just jumping to the, if I may, the chupacabra photo. Right. I have some information for you on it. I believe it to be a hoax, in the sense that in 1980, been 80 or 81, there was a film made in Mexico called The Well Dwellers, and the creature in that movie looks exactly like the photo.
 
 [01:27:44] Art Bell:  
-Yeah, but you know, I've had at least ten or twelve people say that they saw a creature that looked like this or that, and it looked like this movie or that movie, and none of them have been the same. It's like everybody has seen their own little movie, and they say, " No, it's from that movie." Well, I don't know for sure that it's from any movie, and nobody has supplied any evidence yet that it's from any specific movie. It's easy to call up and say, " Well, it looks like the creature in such and such a movie," until we have evidence or a film clip to go by. I don't think that is is proven.
+Yeah, but you know, I've had at least ten or twelve people say that they saw a creature that looked like this or that, and it looked like this movie or that movie, and none of them have been the same. It's like everybody has seen their own little movie, and they say, "No, it's from that movie." Well, I don't know for sure that it's from any movie, and nobody has supplied any evidence yet that it's from any specific movie. It's easy to call up and say, "Well, it looks like the creature in such and such a movie," until we have evidence or a film clip to go by. I don't think that is is proven.
 
 [01:28:19] Linda Moulton Howe:  
 I would agree, and art often meaning not you art, but the field of art, film, and and so forth.
@@ -833,7 +833,7 @@ I've heard up to two thousand now.
 Well, in terms of the ones that have been examined, I would say they've been examined in the hundreds, and they they have these odd puncture marks, and they are not the multiple fang marks of coyotes and wolves in the sense that I literally have a hundred photographs of what natural predators do to every kind of livestock, and there's always multiple puncture holes. What I'm talking about, and I have seen in videotape and in photographs, are singular holes that, for the most part, don't have fluid blood coming out of them. There may be a slight fluid around any adjacent hair, but a lot of these holes, the hair is actually fallen out of the follicle around the sort of of a crater rim that has been created by inflammation, while the animal was still alive.
 
 [01:30:50] Art Bell:  
-Put simply, Linda, some reports being critical of the whole chupacabra mess have said, " Ah, it's nothing but dogs."
+Put simply, Linda, some reports being critical of the whole chupacabra mess have said, "Ah, it's nothing but dogs."
 
 [01:30:59] Linda Moulton Howe:  
 The problem with dogs, there are. I've seen so many photographs of dog attacks. That a dog can clamp onto something and it will leave, let's say, it's going to leave four or six or eight a chop marks, and they aren't going to be necessarily very symmetrical. Right. And quite often, dogs literally will tear something apart in a frenzy. Of course, of course. Well known when dogs really get into something.
@@ -1387,7 +1387,7 @@ One was you-you were talking about the election in Israel, and I think it's real
 They may have forgotten it, but Israel has not. I assure you,
 
 [02:14:36] Caller 18:  
-That's true. And the other thought I had when you were talking about your aluminum last night was in one of the Star Trek movies, they're blasted into the past, back into the ' 60s, and Scotty the engineer, they're trying to construct something, and he's talking to an engineer from the ' 60s, and he says, " What do you mean you've never heard of transparent aluminum before?" And I think that Technology is all relevant, and I'm really curious to see what what this turns out to be, as I'm sure all the listeners are.
+That's true. And the other thought I had when you were talking about your aluminum last night was in one of the Star Trek movies, they're blasted into the past, back into the ' 60s, and Scotty the engineer, they're trying to construct something, and he's talking to an engineer from the ' 60s, and he says, "What do you mean you've never heard of transparent aluminum before?" And I think that Technology is all relevant, and I'm really curious to see what what this turns out to be, as I'm sure all the listeners are.
 
 [02:15:08] Art Bell:  
 I am now going to be besieged. It is sufficiently now anomalous, truly scientifically, which we've just documented very carefully, that I'm going to be besieged, and I I'm just not sure how I'm going to handle it.
@@ -1689,7 +1689,7 @@ May 10.
 May 10.
 
 [02:35:25] Caller 24:  
-And he says, " I'll just give you a rehearsal here." He he went over it.
+And he says, "I'll just give you a rehearsal here." He he went over it.
 
 [02:35:29] Art Bell:  
 But wait a minute, sir.
@@ -2180,7 +2180,7 @@ Well, I'm not, Artie. Just because I don't think it's based and grounded in good
 People people complain. People people come. No, there's no disagreement. People complained that the science that said there was a depletion was no good science, and now the science is saying that there is a stabilization, and you're saying it's no good science.
 
 [03:00:27] Caller 36 (Mike):  
-Well, it still isn't. I I think it's a good thing. Okay, I'm not saying that. I I, other than getting a you know, who wants to get suntan in ten minutes? You know, when you go outside, right? Obviously, it's. shoot. Can I? I'll bring up something else too, if you don't object to this. There's one other thing, and this is the way it was sold to us as air conditioning and refrigeration mechanics. Fellas came around from various companies and said, " Look, this is an opportunity for you guys to make a lot of money here." You know, I don't know if you want to air this, but I mean, it's the truth. You know, you guys shouldn't look at this as a negative thing. We don't like the stuff, Art. Frankly, a lot of us guys just hate this stuff. The the new refrigerants that are out there, there's a lot of problems with them, and that's the truth. The toxicity kind of thing is still up in the air. You know, as far as their effect on us, and the oils that we've got to work with are a nightmare, and we've just got a lot of problems with this stuff.
+Well, it still isn't. I I think it's a good thing. Okay, I'm not saying that. I I, other than getting a you know, who wants to get suntan in ten minutes? You know, when you go outside, right? Obviously, it's. shoot. Can I? I'll bring up something else too, if you don't object to this. There's one other thing, and this is the way it was sold to us as air conditioning and refrigeration mechanics. Fellas came around from various companies and said, "Look, this is an opportunity for you guys to make a lot of money here." You know, I don't know if you want to air this, but I mean, it's the truth. You know, you guys shouldn't look at this as a negative thing. We don't like the stuff, Art. Frankly, a lot of us guys just hate this stuff. The the new refrigerants that are out there, there's a lot of problems with them, and that's the truth. The toxicity kind of thing is still up in the air. You know, as far as their effect on us, and the oils that we've got to work with are a nightmare, and we've just got a lot of problems with this stuff.
 
 [03:01:28] Art Bell:  
 All right, sir. Well, I appreciate the call. I've heard that from others. Somebody on AOL is telling me that Tamlyn Tomita is it. Her credits include the Joy Luck Club. I saw that. That was actually, you know, a chick's movie, but it was good, including Picture Bride and the pilot for Babylon 5. And then she quit. So there's somebody on AOL with information requested a few moments ago. First time caller line, you're on the air.
@@ -2273,7 +2273,7 @@ Oh, do you?
 Yeah, and I mean, I heard that.
 
 [03:05:56] Art Bell:  
-Well, in that case, you know what you can do. You can put your hands up, and you can say, " We're coming out," and wave a white flag, and and come out.
+Well, in that case, you know what you can do. You can put your hands up, and you can say, "We're coming out," and wave a white flag, and and come out.
 
 [03:06:05] Caller 38:  
 I know, but well.
@@ -2584,7 +2584,7 @@ My grandparents are from there.
 I trust you.
 
 [03:19:53] Caller 46 (Steve):  
-All right, one one last thing. I told my most of my friends how sometimes Art Bell, when you when you're listening to him, he's like a close friend. You know, sometimes you want to put your arms around him, and other times you just want to shake him and say, " What are you talking about?"
+All right, one one last thing. I told my most of my friends how sometimes Art Bell, when you when you're listening to him, he's like a close friend. You know, sometimes you want to put your arms around him, and other times you just want to shake him and say, "What are you talking about?"
 
 [03:20:08] Art Bell:  
 Strangle him. Yeah.

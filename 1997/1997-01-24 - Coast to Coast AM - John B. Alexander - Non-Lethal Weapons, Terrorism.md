@@ -112,13 +112,13 @@ Well, in reality, quite mixed, and I think the mixture tended to be based on lev
 Right?
 
 [00:13:06] John B. Alexander:  
-They would say, " I want more steel on target, now just blow the hell out of them."
+They would say, "I want more steel on target, now just blow the hell out of them."
 
 [00:13:11] Art Bell:  
 Right.
 
 [00:13:11] John B. Alexander:  
-If you talk to the very senior people, people who have responsibility for lives, who look at the long term influence of application of force, they were the ones that said, " I really want alternatives." I had talked to the vice chairman of the Joint Chiefs just before we were going into Somalia, and this was you know our first major humanitarian operation, and he was saying you know the last thing I want to do is to go in and kill people that were there to feed. Although that's exactly what we ended up doing.
+If you talk to the very senior people, people who have responsibility for lives, who look at the long term influence of application of force, they were the ones that said, "I really want alternatives." I had talked to the vice chairman of the Joint Chiefs just before we were going into Somalia, and this was you know our first major humanitarian operation, and he was saying you know the last thing I want to do is to go in and kill people that were there to feed. Although that's exactly what we ended up doing.
 
 [00:13:47] Art Bell:  
 Right. If you if your technology or what you have developed could have been used in Somalia, would it have been great assistance? Somalia is not exactly an information rich or technologically rich nation. Would it have been applicable there?
@@ -168,7 +168,7 @@ Another major operation that was quite successful is to go in and they again sim
 We did.
 
 [00:19:00] John B. Alexander:  
-Oh yes, it was a specially designed device built down at Sandia. And then we went the next day. We dropped leaflets on either side and said, " Now you remember what happened in the middle."
+Oh yes, it was a specially designed device built down at Sandia. And then we went the next day. We dropped leaflets on either side and said, "Now you remember what happened in the middle."
 
 [00:19:14] Art Bell:  
 Wait, I'm very, very curious, and I suppose there are going to be areas that you can't talk about. But what did we drop?
@@ -198,7 +198,7 @@ In Kuwait.
 It was on the southern border, just before we began the ground phase of Desert Storm.
 
 [00:23:10] Art Bell:  
-I see. Something I've always wondered about: we have one of the largest nuclear stashes in the world, if not the largest. Why do we not threaten to use nuclear weapons? You would think that in itself would be such a psychologically disabling threat as to just cause everybody to give up and say, " No, thank you. That's it."
+I see. Something I've always wondered about: we have one of the largest nuclear stashes in the world, if not the largest. Why do we not threaten to use nuclear weapons? You would think that in itself would be such a psychologically disabling threat as to just cause everybody to give up and say, "No, thank you. That's it."
 
 [00:23:41] John B. Alexander:  
 Well, in my estimation, this is just a personal issue. We have created an artificial boundary, and that is one that says nuclear weapons are so special
@@ -608,7 +608,7 @@ Now one of the major problems we had there were snipers, and what would happen i
 I recall that.
 
 [01:13:57] John B. Alexander:  
-One of the things that was done with a laser out of Kirtland Air Force Base was being able to bring in a a laser spot, and it's much like what you've seen in the movie. You talked about the red dot before having the cat around. Remember in the movies you have the prison riots and the red dot goes on the guy's chest, they go, " Oh, you mean me?"
+One of the things that was done with a laser out of Kirtland Air Force Base was being able to bring in a a laser spot, and it's much like what you've seen in the movie. You talked about the red dot before having the cat around. Remember in the movies you have the prison riots and the red dot goes on the guy's chest, they go, "Oh, you mean me?"
 
 [01:14:20] Art Bell:  
 Yeah.
@@ -617,7 +617,7 @@ Yeah.
 Same thing was used in Somalia again. This was at the time when we were ending the exfiltration. A story that's told by Lutana Island, who had the system there. They had a green laser, and they were shining it, and they spotted a mortar crew a couple of kilometers away, and they were setting up inside a building, and they put the laser spot through there, and they had four people come over to the window with their hands up, trying to surrender to it.
 
 [01:14:54] Art Bell:  
-Well, it's a very, very effective attention-getting thing to do. That's right. If you see a red dot on your chest, has deep meaning. And so you're saying that even in a crowd, where you might have shields being used, which is much the case in the kind of warfare we seem to be conducting, you can single out the person you really want and say, " Stop that."
+Well, it's a very, very effective attention-getting thing to do. That's right. If you see a red dot on your chest, has deep meaning. And so you're saying that even in a crowd, where you might have shields being used, which is much the case in the kind of warfare we seem to be conducting, you can single out the person you really want and say, "Stop that."
 
 [01:15:18] John B. Alexander:  
 They had several. They were able to stop the sniping just by putting a spot out there. And they had several cases where they spot the person with the rifle. They put the laser on him. And again, these are eye-safe lasers. They do no physical damage to him. But the idea that this person has been, you know, pointed out, and they obviously know there are lethal backups, was sufficient to stop them.
@@ -661,7 +661,7 @@ You bet your agency. Yeah.
 And and I would also say, remember talking about big big organizations. You still find individuals, and I find usually it is the younger people who didn't live through that era who come in and say, " Well, wouldn't it be great if we had some kind of mystical agent, you know, magic dust or something like that that we could sprinkle over and incapacitate people. And but the people who lived through it, and I've been counselled by some pretty senior folks there, said, not not something they would undertake. They think the repercussions from Congress would be swift and severe.
 
 [01:19:51] Art Bell:  
-It's been a long time, doctor, since we've been in a really serious war. Now, I'm not saying Desert Storm was not serious; it certainly was, but it turned out the enemy did not have the ability to resist as we thought they might. In other words, they collapsed rather easily. We get into another serious war, let us say trouble on the Korean Peninsula comes to mind, something you know at that level. How long do you think these non-lethal devices would be used before the real people in power, the generals, said, " Forget that."
+It's been a long time, doctor, since we've been in a really serious war. Now, I'm not saying Desert Storm was not serious; it certainly was, but it turned out the enemy did not have the ability to resist as we thought they might. In other words, they collapsed rather easily. We get into another serious war, let us say trouble on the Korean Peninsula comes to mind, something you know at that level. How long do you think these non-lethal devices would be used before the real people in power, the generals, said, "Forget that."
 
 [01:20:36] John B. Alexander:  
 Well, the answer to that is not at all. I don't think that's a situation in which you would use non-lethal under any circumstances. And in the policy that was signed by the Deputy Secretary of Defense, one of the things that's made clear is even if we have non-lethal weapons, we reserve the right to use lethal weapons first. It doesn't mean that we will necessarily have a graduated response. My point is that I believe that the nature of conflict has basically changed. I believe there are still bad actors. Saddam is out there. Iran is a danger. North Korea is a danger. There are others in the world who could be a major conventional threat, and for them, you need an absolutely highly lethal, highly mobile force. Having said that, we also have these emerging threats, many of whom don't have an address, and therein is where you really have a problem. If you're fighting a standard army, rule one is we win, but we know how to do that. You might get hurt in the process, but we're going to win. But we have a whole host of emerging threats, and I'll give you an example: something like the Cali cartel. If you say drug cartels are a threat to national interests, how do you respond to that? And I think our response so far has been not very effective. But you can't go bomb the Cali cartel. They're resident inside the sovereign state of Colombia. They have a agricultural system, a manufacturing and distribution system that runs through many, many countries. And we got to remember, part of them are us. So to try and bring against adversaries such as these is going to be difficult. Organized crime in the future, if not already today, is beyond the capability of law enforcement agencies to deal with it. And I think, well, I've got memos from the Bureau and CIA and others who have been. This is a trillion-dollar economy, bigger than most of the countries in the world. Now, how do you bring force against such entities in the future? You can't line them up and use bombs and tanks.
@@ -706,7 +706,7 @@ Okay, we're going to make the turn. The the particular one that I'm pretty sure 
 Wow!
 
 [01:29:03] John B. Alexander:  
-The individual, to show you how enthused he was, he put it down and said, "I wish that hadn't happened." And fortunately, we were sequestered and were able to kind of put him back together before he went home. Learned afterwards that he tried it again on his own and was able to do it once more, and then said, " That's enough." Want to stress? I had a quick talk with Penn Jillette here this week, who decided not to talk anymore. You know him, of Penn and Teller, who are real naysayers, of course. The individuals involved are strictly naive. They had, they didn't even know they were coming to do, you know, that they would be involved in these sorts of things. Had no expectation of it happening. Certainly, no trickery involved. Contrary to popular statements, we have had magicians. I I had Doug Henning over at the house, and other magicians have looked at it. Happens. It's like remote viewing. It works sometimes.
+The individual, to show you how enthused he was, he put it down and said, "I wish that hadn't happened." And fortunately, we were sequestered and were able to kind of put him back together before he went home. Learned afterwards that he tried it again on his own and was able to do it once more, and then said, "That's enough." Want to stress? I had a quick talk with Penn Jillette here this week, who decided not to talk anymore. You know him, of Penn and Teller, who are real naysayers, of course. The individuals involved are strictly naive. They had, they didn't even know they were coming to do, you know, that they would be involved in these sorts of things. Had no expectation of it happening. Certainly, no trickery involved. Contrary to popular statements, we have had magicians. I I had Doug Henning over at the house, and other magicians have looked at it. Happens. It's like remote viewing. It works sometimes.
 
 [01:30:13] Art Bell:  
 But the fact that it works at all, even sometimes, has got to be a source of intense fascination for those who would turn it into or wish to turn it into some kind of weapon.
@@ -724,7 +724,7 @@ Good morning, Art. Good morning, Doctor Alexander.
 Hi.
 
 [01:31:33] Caller 2:  
-I've got a couple things I'd like to say. One, it needs to be addressed to you, Art. Dialing to Doctor Alexander, but Art, you've got some barmacs on your line you need to get taken care of. I've been trying to call you for about four weeks on both the West Coast, West of the Rockies line, your Watts line, and else. About every fourteen rings, got this robot female that comes on the line and says, " You know, sir."
+I've got a couple things I'd like to say. One, it needs to be addressed to you, Art. Dialing to Doctor Alexander, but Art, you've got some barmacs on your line you need to get taken care of. I've been trying to call you for about four weeks on both the West Coast, West of the Rockies line, your Watts line, and else. About every fourteen rings, got this robot female that comes on the line and says, "You know, sir."
 
 [01:31:53] Art Bell:  
 Everybody, everybody suffers the same.
@@ -940,7 +940,7 @@ I was a shotgunner at that time, and we used the non-lethal ammunition. But the 
 All right, it's a good point, Doctor. He says that they had them, but the chain of command was reluctant to use them. Is that a problem with non-lethal weapons?
 
 [01:52:53] John B. Alexander:  
-Well, he's pointed. I think what's one of the critical issues: having the weapons and having effective ones are only a small part of the puzzle. You've got to have doctrine, like how are you going to use them, and then you've also got to go and have a training program wherein people are trained on the programs. I've had I had calls from CINCLANT literally the week before they left saying, " What kind of weapons can you give us?" Now he's obviously come in a little bit later. The answer is nothing. When you know when you're about to embark on a potential invasion, that is not the time to be introducing new weapons systems. Another issue that's involved, I think, this is a chain of command issue, is a matter of confidence. We understand bullets. We've been using bullets for centuries, so we understand the effects. We understand it very very well. The weapons that we're talking about now are not as well understood, and so there's going to be a learning curve within the the chain of command, starting with a grunt, and they're probably some of the most important people. Is that they have confidence that if they use a particular weapon, such as a bullet or a flashbang or whatever, it's going to work, and what kind of effects it's going to be. That also gets back to being a training issue.
+Well, he's pointed. I think what's one of the critical issues: having the weapons and having effective ones are only a small part of the puzzle. You've got to have doctrine, like how are you going to use them, and then you've also got to go and have a training program wherein people are trained on the programs. I've had I had calls from CINCLANT literally the week before they left saying, "What kind of weapons can you give us?" Now he's obviously come in a little bit later. The answer is nothing. When you know when you're about to embark on a potential invasion, that is not the time to be introducing new weapons systems. Another issue that's involved, I think, this is a chain of command issue, is a matter of confidence. We understand bullets. We've been using bullets for centuries, so we understand the effects. We understand it very very well. The weapons that we're talking about now are not as well understood, and so there's going to be a learning curve within the the chain of command, starting with a grunt, and they're probably some of the most important people. Is that they have confidence that if they use a particular weapon, such as a bullet or a flashbang or whatever, it's going to work, and what kind of effects it's going to be. That also gets back to being a training issue.
 
 [01:54:21] Art Bell:  
 That's where I was going. So it's got to be introduced at the training level, not when we're about to have an invasion.
@@ -1000,7 +1000,7 @@ Wherein some things happened that you know I certainly would have perceived quit
 Career enhancing, yes.
 
 [01:59:12] John B. Alexander:  
-So you better sit there and be quiet and hope that nothing bad happens, than to say, " Boy, something really strange just happened here."
+So you better sit there and be quiet and hope that nothing bad happens, than to say, "Boy, something really strange just happened here."
 
 [01:59:24] Art Bell:  
 All right, wildcard line. You're on the air with Doctor Alexander. Good morning.
@@ -1117,13 +1117,13 @@ That could have some mystical kinds of capabilities.
 Yes.
 
 [02:09:12] John B. Alexander:  
-How would you do that on a large scale? That means that you've got to have large numbers of people over long periods of time that would have access to the information, the planning, and all of those sorts of things. And it gets down to just doesn't make sense. The other problem, and I come down on the side actually of being against most classification, and for this reason, I find out I find generally the people that we fool are ourselves. Let me give you an example. I was in one of these NATO meetings, and I'll not be too specific. One of our allies came up and laid something on the table-a technology-and said, " What do you think of this?" And I did know about it and couldn't talk to him about it at all. And I can tell you, our people absolutely thought that we're the only ones in the world who had figured that out. And and the problem is, I'll give you another a totally different example. But I was meeting with General Abrahamson on a different topic. You know, he was the head of SDI at the time.
+How would you do that on a large scale? That means that you've got to have large numbers of people over long periods of time that would have access to the information, the planning, and all of those sorts of things. And it gets down to just doesn't make sense. The other problem, and I come down on the side actually of being against most classification, and for this reason, I find out I find generally the people that we fool are ourselves. Let me give you an example. I was in one of these NATO meetings, and I'll not be too specific. One of our allies came up and laid something on the table-a technology-and said, "What do you think of this?" And I did know about it and couldn't talk to him about it at all. And I can tell you, our people absolutely thought that we're the only ones in the world who had figured that out. And and the problem is, I'll give you another a totally different example. But I was meeting with General Abrahamson on a different topic. You know, he was the head of SDI at the time.
 
 [02:10:28] Art Bell:  
 Yes.
 
 [02:10:29] John B. Alexander:  
-And we laid some stuff out there, and he says, " My God, can we do that? Can the Soviets do that?" And we said, " Yeah, probably." And he said, " I didn't know that." Boy, here was the head of SDI, and we're keeping secrets from him. And it was it was not really intentional. It was just a matter of nobody thought to tell them these are the capabilities. So if if you had the system that you hypothesize, I think it's imperative that you actually have wide knowledge because if we have it, the chances are other people do as well. That's why I think with some of the more insidious systems that we haven't even got to yet, whether or not you choose to develop them, you'd better understand them so you can have countermeasures.
+And we laid some stuff out there, and he says, "My God, can we do that? Can the Soviets do that?" And we said, "Yeah, probably." And he said, "I didn't know that." Boy, here was the head of SDI, and we're keeping secrets from him. And it was it was not really intentional. It was just a matter of nobody thought to tell them these are the capabilities. So if if you had the system that you hypothesize, I think it's imperative that you actually have wide knowledge because if we have it, the chances are other people do as well. That's why I think with some of the more insidious systems that we haven't even got to yet, whether or not you choose to develop them, you'd better understand them so you can have countermeasures.
 
 [02:11:19] Art Bell:  
 Well, let's get to them then. Insidious systems like what?
@@ -1186,7 +1186,7 @@ Oh, they were here this past week. I went to see them Sunday. I actually gave th
 Uh huh.
 
 [02:15:56] John B. Alexander:  
-And of course, when I said, " Oh, you mean the Amazing," he said, " I would die for Randi."
+And of course, when I said, "Oh, you mean the Amazing," he said, "I would die for Randi."
 
 [02:16:01] Caller 8:  
 Oh, you're that guy. Yes, I heard about you. Now they're obviously very very skeptical people, and and I just wanted to find out what what that was about and and make sure that there was no hint of them even recognizing the possibility of remote viewing or.
@@ -1493,7 +1493,7 @@ Before I ask the doctor my particular question, I don't know if you talked to hi
 No.
 
 [02:39:20] Caller 14 (Pete):  
-Okay, Doctor. In Tom Clancy's one of his recent books, " Dead of Honor," He describes a weapon used by our boys as being a three million candle watt searchlight that shines into the eyes of Japanese pilots and knocks them out straight through their optic nerve. I was wondering if maybe it might really be something more like a pulsing light that does brainwave entrainment, sort of an artificial epileptic fit at a distance. Could you comment on that?
+Okay, Doctor. In Tom Clancy's one of his recent books, "Dead of Honor," He describes a weapon used by our boys as being a three million candle watt searchlight that shines into the eyes of Japanese pilots and knocks them out straight through their optic nerve. I was wondering if maybe it might really be something more like a pulsing light that does brainwave entrainment, sort of an artificial epileptic fit at a distance. Could you comment on that?
 
 [02:39:49] John B. Alexander:  
 Interesting.

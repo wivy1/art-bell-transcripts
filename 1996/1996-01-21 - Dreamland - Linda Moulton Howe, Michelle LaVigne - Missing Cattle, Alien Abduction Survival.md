@@ -26,13 +26,13 @@ Okay, good. Well, remember that town called Waurika, Oklahoma, and the strange s
 I recall well, yes.
 
 [00:01:42] Linda Moulton Howe:  
-I've had a lot of people who listen to our program write and say, " Whatever happened to those cows? Whatever happened to the mystery?"
+I've had a lot of people who listen to our program write and say, "Whatever happened to those cows? Whatever happened to the mystery?"
 
 [00:01:50] Art Bell:  
 Good, you know, because Linda, we talked about this, I think, last week. A lot of these stories break, and they're gigantic stories, and everybody's waiting with bated breath for some follow-up. Right, and there's nothing.
 
 [00:02:01] Linda Moulton Howe:  
-Right, it's sort of like keeping twelve plates going on those sticks in the carnival. That's what I always think that I'm trying to do, and one's wobbling down, and then I finally try to get to it. And tonight I talked with who she's in her late 60s and she speaks very, very faintly on the phone. A very dear woman, and you would not be able to hear her. But I can report this first. The good news is that the insurance company finally settled their claim on the missing cattle. So that's good for the Richardsons. But they are as puzzled as the rest of us about what did happen to the cows. And it is a fact that law enforcement never did find any of the Richardson's cows or calves. And if it was a rustling operation, no one to date has been arrested and arraigned for the crime. Mrs. Richardson told me that she and her husband, who was born and raised in Waurika and who has ranched there since 1949, and that reinforces what the bank president told me that he had known Mr. Richardson all of his life, that they had their pastures next to each other, that he knew that Mr. Richardson had never done anything that would be suggestive of, like for example, getting some operation to take his cows so he could get insurance. It just doesn't add up into this story. And after talking with Mrs. Richardson, it's even, and I think, an impossible hypothesis. She and her husband came to the conclusion that the only thing they could figure out was that somebody came in the night with many semi trailers and took the cattle all at once, and that would suggest an organized something organized. Even though no one has ever been found guilty of this, and when I asked her if anyone had talked about the possibility of UFOs taking the cattle, she said very quietly, " I've never heard of such a thing." So it is still a mystery, but it went at least to the point of the Richardsons not being hurt as badly as it appeared that they were going to be. At one point, there was even discussion that they might have to to declare bankruptcy because there were so many cows and so much money involved. And maybe we will never ever know what happened in Waurika in August of 1994.
+Right, it's sort of like keeping twelve plates going on those sticks in the carnival. That's what I always think that I'm trying to do, and one's wobbling down, and then I finally try to get to it. And tonight I talked with who she's in her late 60s and she speaks very, very faintly on the phone. A very dear woman, and you would not be able to hear her. But I can report this first. The good news is that the insurance company finally settled their claim on the missing cattle. So that's good for the Richardsons. But they are as puzzled as the rest of us about what did happen to the cows. And it is a fact that law enforcement never did find any of the Richardson's cows or calves. And if it was a rustling operation, no one to date has been arrested and arraigned for the crime. Mrs. Richardson told me that she and her husband, who was born and raised in Waurika and who has ranched there since 1949, and that reinforces what the bank president told me that he had known Mr. Richardson all of his life, that they had their pastures next to each other, that he knew that Mr. Richardson had never done anything that would be suggestive of, like for example, getting some operation to take his cows so he could get insurance. It just doesn't add up into this story. And after talking with Mrs. Richardson, it's even, and I think, an impossible hypothesis. She and her husband came to the conclusion that the only thing they could figure out was that somebody came in the night with many semi trailers and took the cattle all at once, and that would suggest an organized something organized. Even though no one has ever been found guilty of this, and when I asked her if anyone had talked about the possibility of UFOs taking the cattle, she said very quietly, "I've never heard of such a thing." So it is still a mystery, but it went at least to the point of the Richardsons not being hurt as badly as it appeared that they were going to be. At one point, there was even discussion that they might have to to declare bankruptcy because there were so many cows and so much money involved. And maybe we will never ever know what happened in Waurika in August of 1994.
 
 [00:04:30] Art Bell:  
 Well, that's sad. It's sad that it concludes that way. But well, I mean, you would think 1,700 cattle. I mean, absolutely, on this earth, couldn't disappear. I mean, they just could. That's right.
@@ -206,7 +206,7 @@ Well, actually, I was really surprised to find out when I started making connect
 I know it really-it's like remembering a dream when you wake up. If you don't write it down, it's gone in an hour or less.
 
 [00:18:28] Michelle LaVigne:  
-Yeah, it really can be that way. And so, if you get in the habit of writing things down, you tend to to remember them better. And also, details tend to fill in as you start writing. You say, " Wait a minute, I remember this led to that."
+Yeah, it really can be that way. And so, if you get in the habit of writing things down, you tend to to remember them better. And also, details tend to fill in as you start writing. You say, "Wait a minute, I remember this led to that."
 
 [00:18:40] Art Bell:  
 All right. So, give me your best recollection and as much detail because that's what everybody craves. How does it happen? How do they get you out? What do they do to you? What's what are your surroundings like? In other words, give me your most vivid recollection.
@@ -278,7 +278,7 @@ Well, then usually I'm brought into a small room, an examination-like room. The 
 All rounded.
 
 [00:23:13] Michelle LaVigne:  
-Yeah, they're all rounded. The doors seem to be like pocket doors. They sort of slide into the wall, kind of like on Star Trek. That's a bad analogy because people say, " Well, you've seen it on Star Trek," but not really, because the doorway is even rounded.
+Yeah, they're all rounded. The doors seem to be like pocket doors. They sort of slide into the wall, kind of like on Star Trek. That's a bad analogy because people say, "Well, you've seen it on Star Trek," but not really, because the doorway is even rounded.
 
 [00:23:26] Art Bell:  
 In other words, it's a seamless kind of architecture.
@@ -380,7 +380,7 @@ I know I'm going to get mail on this one.
 All right, wait, wait. This is very interesting. Describe their sense of humor. You said silly. Do you mean silly as in dry or just silly as in camp or? Well,
 
 [00:27:36] Michelle LaVigne:  
-Let's just let's just put it this way. One of the favorite things that they like to do to people is they like to return you to your home, and put you in your bed, cover you, cover you with your blankets, and then push your blankets, tuck them in underneath your your mattress so tight that you can't barely breathe, that you can't move. If you have a spouse or even a dog living with you, they'll put the spouse or the dog on top of the blankets to make make them even tighter. Okay, and then they'll look at you and say, " Sleep tight."
+Let's just let's just put it this way. One of the favorite things that they like to do to people is they like to return you to your home, and put you in your bed, cover you, cover you with your blankets, and then push your blankets, tuck them in underneath your your mattress so tight that you can't barely breathe, that you can't move. If you have a spouse or even a dog living with you, they'll put the spouse or the dog on top of the blankets to make make them even tighter. Okay, and then they'll look at you and say, "Sleep tight."
 
 [00:28:05] Art Bell:  
 Now
@@ -398,7 +398,7 @@ To.
 Maybe they think that's human bed etiquette.
 
 [00:28:12] Michelle LaVigne:  
-Who knows? You know, but the people who it's happening to, if they don't realize that it's a joke, you know, they wake up the next morning like, " My God, what did they do that to me for?"
+Who knows? You know, but the people who it's happening to, if they don't realize that it's a joke, you know, they wake up the next morning like, "My God, what did they do that to me for?"
 
 [00:28:21] Art Bell:  
 Sure.
@@ -418,7 +418,7 @@ Well, I would say that the small ones average from probably about the height of 
 Okay. Gosh. So they come in all kinds of varieties and sizes.
 
 [00:29:37] Michelle LaVigne:  
-Well, they come in an assortment. I mean, it's like I think the same question if somebody said, " So, what does the average human look like?"
+Well, they come in an assortment. I mean, it's like I think the same question if somebody said, "So, what does the average human look like?"
 
 [00:29:44] Art Bell:  
 Well, all right. My question is, would you think that you are seeing different species, varieties of the same species?
@@ -619,7 +619,7 @@ Okay,
 Beings. So you've got to communicate with them. This is done. You obviously have done it. Is it done mentally, or I take it it is done with telepathy?
 
 [00:43:17] Michelle LaVigne:  
-It can be done either way. I mean, if you talk, they can hear you. You can think to them. Obviously, it usually starts with telepathy because when you wake up to find these beings standing in your room, if you don't startle, which is a common human response, is to startle, and this is pickup anxiety. Most people actually fear that moment of pickup. Do you know how many abductees say to me, " If they knocked on the door, maybe I go." You know, or but why do they have to take me like this? Okay, so when you get when you when they when they get you in that position where they startle you, the best thing you're probably going to be able to do is to think to them, " Okay, let's talk," or open some use some sort of words to open a dialogue. Do they
+It can be done either way. I mean, if you talk, they can hear you. You can think to them. Obviously, it usually starts with telepathy because when you wake up to find these beings standing in your room, if you don't startle, which is a common human response, is to startle, and this is pickup anxiety. Most people actually fear that moment of pickup. Do you know how many abductees say to me, "If they knocked on the door, maybe I go." You know, or but why do they have to take me like this? Okay, so when you get when you when they when they get you in that position where they startle you, the best thing you're probably going to be able to do is to think to them, "Okay, let's talk," or open some use some sort of words to open a dialogue. Do they
 
 [00:44:02] Art Bell:  
 Speak back to us in aloud?
@@ -751,7 +751,7 @@ Actually, I don't. I have in the past tried to do things like that. I never got 
 Ah, now you're talking.
 
 [00:52:21] Michelle LaVigne:  
-Yeah, and they'll do that to people. And but and you know the person usually you know is so excited. I'm going to be the one, and I'm going to show the world, and I finally have proof. And then, right before they bring you home, they tell you, " Well, I'm sorry, you know, plans have changed. We can't let you do this." And they take
+Yeah, and they'll do that to people. And but and you know the person usually you know is so excited. I'm going to be the one, and I'm going to show the world, and I finally have proof. And then, right before they bring you home, they tell you, "Well, I'm sorry, you know, plans have changed. We can't let you do this." And they take
 
 [00:52:36] Unknown Speaker 2:  
 The
@@ -766,13 +766,13 @@ Yeah, you know, the interesting thing about this particular scenario is that gen
 All right. Whether
 
 [00:53:18] Michelle LaVigne:  
-Or not those answers are valid, you know, it's hard to say. Often we get answers like, " You know the answer to that," and that's very frustrating. That's more frustrating than the games themselves.
+Or not those answers are valid, you know, it's hard to say. Often we get answers like, "You know the answer to that," and that's very frustrating. That's more frustrating than the games themselves.
 
 [00:53:28] Art Bell:  
 Yeah, it really sounds like they do play a lot of games. All right. Will you ask your guest? And I don't know why, after what I just heard, but what exactly the aliens have told her about our future, and what part they will take in it?
 
 [00:53:40] Michelle LaVigne:  
-Now that is a very big question, and again, that's another question where I find that either you believe, either your experiences are such that you believe it, or your experiences are such that you say, " Well, this is ridiculous, and I'm not going to believe it." And abductees do differ on whether or not they believe the messages that they're given by the ETs. In general, the ETs do have a habit of showing people reaction test, if you will, showing people visions of of you know incredible earth disasters, catastrophes. And recently, though, interestingly enough, when I was younger, many many abductees were shown visions of nuclear war, nuclear war, nuclear war, nuclear war, over and over and over again. They would make you practice. They would put you in a scenario where you actually thought that you were in this nuclear war and you were trying to get away and you were trying to be safe. Or they would show you the world blowing up and and always reminded me of the Gary Larson cartoon with the aliens on the moon going ooh because the world's all covered in mushroom clouds. But they would show you these terrible visions of horrible things happening to the earth. And lately, in the last four or five years, the the nuclear disaster stuff has sort of shifted from nuclear war to nuclear accident, sort of like an earthquake happening near a nuclear power plant, and there's radiation and fallout and all this stuff. You know, there's a lot of theories as to why they're showing us this stuff. I know that different researchers have different theories on it, and different abductees have different theories on it. It seems that they're preparing us for something. Either that,
+Now that is a very big question, and again, that's another question where I find that either you believe, either your experiences are such that you believe it, or your experiences are such that you say, "Well, this is ridiculous, and I'm not going to believe it." And abductees do differ on whether or not they believe the messages that they're given by the ETs. In general, the ETs do have a habit of showing people reaction test, if you will, showing people visions of of you know incredible earth disasters, catastrophes. And recently, though, interestingly enough, when I was younger, many many abductees were shown visions of nuclear war, nuclear war, nuclear war, nuclear war, over and over and over again. They would make you practice. They would put you in a scenario where you actually thought that you were in this nuclear war and you were trying to get away and you were trying to be safe. Or they would show you the world blowing up and and always reminded me of the Gary Larson cartoon with the aliens on the moon going ooh because the world's all covered in mushroom clouds. But they would show you these terrible visions of horrible things happening to the earth. And lately, in the last four or five years, the the nuclear disaster stuff has sort of shifted from nuclear war to nuclear accident, sort of like an earthquake happening near a nuclear power plant, and there's radiation and fallout and all this stuff. You know, there's a lot of theories as to why they're showing us this stuff. I know that different researchers have different theories on it, and different abductees have different theories on it. It seems that they're preparing us for something. Either that,
 
 [00:55:19] Art Bell:  
 Either that, or trying to show us something that can and should be avoided, or maybe can somehow be avoided after all. At least up until this moment, no massive nuclear war.
@@ -820,7 +820,7 @@ Nobody would want a memory of that.
 No, no. You know, unless you were doing your income taxes.
 
 [00:57:59] Art Bell:  
-Ha ha ha! Yeah, good luck on that claim. Listen, what did Professor John Mack? Because he is so well respected, and people are probably sitting out there right now saying, " Ooh, what a crackpot!" But Professor Mack is anything but at Harvard, and he extensively regressed you and interviewed you. What did he conclude?
+Ha ha ha! Yeah, good luck on that claim. Listen, what did Professor John Mack? Because he is so well respected, and people are probably sitting out there right now saying, "Ooh, what a crackpot!" But Professor Mack is anything but at Harvard, and he extensively regressed you and interviewed you. What did he conclude?
 
 [00:58:21] Michelle LaVigne:  
 I I honestly don't know if John has made any definite conclusions. I know that that that he is still looking into the you know into the subject. He's doing some very fascinating work in South Africa right
@@ -1138,19 +1138,19 @@ I just had a thought that had just occurred to me the other day, and I don't kno
 All right, a fair question. Scientists the other day announced, Michelle, they found two planets 35 light years from here that they believe can sustain or capable of sustaining life. However, these planets are larger than Jupiter. That would mean the kind of life they would sustain would have to be. Well, it's hard for us to imagine. And should that life ever come here, it would it'd be like Superman coming from Krypton. In other words, they would be so dense, so strong, probably so short, they'd be horrors.
 
 [01:16:43] Michelle LaVigne:  
-But you know, you're assuming then in this question that these beings that we're encountering are indeed from another planet. We don't really know that, and they aren't really telling anyone. I mean, they could be extra-dimensional. They've alluded to that fact. There have been abductions that have sort of alluded to that fact. They could be extra-temporally. Could be from another time. They could be from another reality that we don't know-a parallel universe. They're really-they, as far as I know, they really haven't sat anyone down and said, " Hey, guys, as far as this question goes, this is where we're from." I know that they've pointed to stars, to people, and said, " Well, you know, this is our star, or that's our star." But as far as that goes,
+But you know, you're assuming then in this question that these beings that we're encountering are indeed from another planet. We don't really know that, and they aren't really telling anyone. I mean, they could be extra-dimensional. They've alluded to that fact. There have been abductions that have sort of alluded to that fact. They could be extra-temporally. Could be from another time. They could be from another reality that we don't know-a parallel universe. They're really-they, as far as I know, they really haven't sat anyone down and said, "Hey, guys, as far as this question goes, this is where we're from." I know that they've pointed to stars, to people, and said, "Well, you know, this is our star, or that's our star." But as far as that goes,
 
 [01:17:25] Art Bell:  
 But they launched.
 
 [01:17:27] Michelle LaVigne:  
-Well, they could be. And as a matter of fact, in my own personal time that this happened, I was in a room. There were stars all over the room. I mean, not just on the walls. These were like little lights hanging in the sky. It's sort of like a three-dimensional type of effect in this room. Right. And I said to Hitar, " So, which place are you from?" And he said to me, " Well, can you pick out the one that Earth is around?" And of course, I couldn't. I'm looking at all these lights. I mean, little blue ones, little orange ones. Not having an astronomy background,
+Well, they could be. And as a matter of fact, in my own personal time that this happened, I was in a room. There were stars all over the room. I mean, not just on the walls. These were like little lights hanging in the sky. It's sort of like a three-dimensional type of effect in this room. Right. And I said to Hitar, "So, which place are you from?" And he said to me, "Well, can you pick out the one that Earth is around?" And of course, I couldn't. I'm looking at all these lights. I mean, little blue ones, little orange ones. Not having an astronomy background,
 
 [01:17:56] Art Bell:  
 Sure,
 
 [01:17:57] Michelle LaVigne:  
-You wouldn't. I'm looking at these things. They were pretty, but they didn't mean anything to me. I said no, and then he said, " So what difference does it make? I could point to any of these, and it wouldn't make any difference to you, because you don't have a starting point."
+You wouldn't. I'm looking at these things. They were pretty, but they didn't mean anything to me. I said no, and then he said, "So what difference does it make? I could point to any of these, and it wouldn't make any difference to you, because you don't have a starting point."
 
 [01:18:08] Art Bell:  
 He had a good point, and we'll be right back to you, Michelle. Michelle LaVigne, experienced abductee. All right, let's roll.
@@ -1555,7 +1555,7 @@ The
 Question Michelle went to others. In other words, right?
 
 [01:35:10] Michelle LaVigne:  
-Well, you know, I don't really take surveys when I'm there. I don't ask people, " So do you believe in the Lord Jesus?"
+Well, you know, I don't really take surveys when I'm there. I don't ask people, "So do you believe in the Lord Jesus?"
 
 [01:35:14] Art Bell:  
 That's

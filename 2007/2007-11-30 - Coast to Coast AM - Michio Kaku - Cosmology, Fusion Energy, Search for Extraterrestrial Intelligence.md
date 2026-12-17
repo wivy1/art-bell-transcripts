@@ -59,7 +59,7 @@ He will be indeed.
 He'd only do it for you, Art.
 
 [00:23:27] Art Bell:  
-All right, Ian. Tomorrow night, robots, sex, and you. Good night, Ian. We'll be right back. You know that thing that we all experience as we get older, and that is, my God, you call that music? We change, right? I've been convinced for years and years, decades actually, that getting older-if you achieve it-if you make it into your fifties, sixties, seventies, eighties, whatever-by the time you're ready to die, by the time you're ready to go, you are so fed up with a world where they've outlawed spanking and robots are available for sex that you just say, " God, I'm ready to go. Take me." First time caller line, you are on the air. Good morning.
+All right, Ian. Tomorrow night, robots, sex, and you. Good night, Ian. We'll be right back. You know that thing that we all experience as we get older, and that is, my God, you call that music? We change, right? I've been convinced for years and years, decades actually, that getting older-if you achieve it-if you make it into your fifties, sixties, seventies, eighties, whatever-by the time you're ready to die, by the time you're ready to go, you are so fed up with a world where they've outlawed spanking and robots are available for sex that you just say, "God, I'm ready to go. Take me." First time caller line, you are on the air. Good morning.
 
 [00:24:17] Caller 1 (Ted):  
 Hey, good morning, Art. This is Ted down in Florida, South Florida. It's amazing that I get to talk with you. I was listening to Ian, and I was like waiting for him to hang up, and I pressed the last digit, and I got the ring, and I've been hanging on. It's great to talk with you guys. You're great. I just wanted to cover just a few things that was on my mind about the nanotechnology regarding you know getting in and starting to you know do its thing and starting to build its own you know identity and whatnot. You know, to get back to nature, I was thinking because I have a friend that has this affliction, and I you know it's a very delicate.
@@ -380,7 +380,7 @@ It seems to be undetectable, except of course by very indirect means, using our 
 Oh,
 
 [00:44:32] Michio Kaku:  
-Some people were like flipped out and said, " This is nonsense. This is science fiction, right?"
+Some people were like flipped out and said, "This is nonsense. This is science fiction, right?"
 
 [00:44:37] Art Bell:  
 That's right.
@@ -707,13 +707,13 @@ Ah, well, you know that's a tricky question. There was a group, the Global Busin
 Some conservatives probably almost ready to suggest it on our southern border right now, from what I've been hearing.
 
 [01:14:07] Michio Kaku:  
-Yeah, in fact, it could go the other way. The irony is, as reported in the report by the Global Business Network, we may be going to Canada, and the Canadians may be saying, " Oh, these illegal aliens from America, and these illegal aliens from Chicago. We should send them back to Chicago."
+Yeah, in fact, it could go the other way. The irony is, as reported in the report by the Global Business Network, we may be going to Canada, and the Canadians may be saying, "Oh, these illegal aliens from America, and these illegal aliens from Chicago. We should send them back to Chicago."
 
 [01:14:26] Art Bell:  
 Well, I guess if global warming continues as it is forecasted, then Canada would be the new farm belt. It could
 
 [01:14:35] Michio Kaku:  
-Be. It would move north. South. If you want to know what the weather is going to be like in the coming decades, look south. Okay, so the Canadians are probably looking at us and saying, " Gee, what a mild climate the Americans have for now," and thinking about the climate we're going to have in the future.
+Be. It would move north. South. If you want to know what the weather is going to be like in the coming decades, look south. Okay, so the Canadians are probably looking at us and saying, "Gee, what a mild climate the Americans have for now," and thinking about the climate we're going to have in the future.
 
 [01:14:50] Art Bell:  
 Yes, well, that is a fairly. I mean, if we're talking about nation states using nuclear weapons to preserve their borders, and we're talking about nations that are basically right now friends. How are we ever going to make it to the next bubble?
@@ -746,7 +746,7 @@ You're in New York City. You're in New York City. What would happen there?
 Well, where I'm standing would be underwater.
 
 [01:18:29] Art Bell:  
-Underwater, right? Professor, hold it right there. Professor Michio Kaku is my guest, and we're discussing various possibilities that could be in our fairly near future. I'm Art Bell. Don't fear the methane, baby. Don't fear the methane. Just take my hand and remember, God wouldn't let that happen. Dr. Michio Kaku is my guest, and believe it or not, he was actually advertised to be on here tonight. And coming up shortly, we'll in fact be talking about SETI. Now, that's the search for extraterrestrial intelligence. And well, I always thought people like Dr. Kaku kind of winked and said, " I don't know if we got some extra money, that might be all right." But kind of a wink and a nod, and maybe it's wasting money, and they're not out there, and that kind of stuff. But he wants to talk about it, so we will in a moment. Professor Kaku, just before we move towards SETI, Jerry in San Diego says, "Well, then, Art, why can't we use methane gas as fuel? It burns."
+Underwater, right? Professor, hold it right there. Professor Michio Kaku is my guest, and we're discussing various possibilities that could be in our fairly near future. I'm Art Bell. Don't fear the methane, baby. Don't fear the methane. Just take my hand and remember, God wouldn't let that happen. Dr. Michio Kaku is my guest, and believe it or not, he was actually advertised to be on here tonight. And coming up shortly, we'll in fact be talking about SETI. Now, that's the search for extraterrestrial intelligence. And well, I always thought people like Dr. Kaku kind of winked and said, "I don't know if we got some extra money, that might be all right." But kind of a wink and a nod, and maybe it's wasting money, and they're not out there, and that kind of stuff. But he wants to talk about it, so we will in a moment. Professor Kaku, just before we move towards SETI, Jerry in San Diego says, "Well, then, Art, why can't we use methane gas as fuel? It burns."
 
 [01:19:35] Michio Kaku:  
 We can, but it also creates carbon dioxide when it burns. And so, in fact, you know anything that undergoes combustion will release carbon dioxide. So that's the basic problem. We have to get away from burning.
@@ -776,7 +776,7 @@ So we should watch, and if you begin setting up shop somewhere in the Rockies, i
 It's time to worry in the sense that there could be extremes of weather. You know, farmers, for example, who snicker at all of this, they have to confront droughts. The Midwest could become a dust bowl in the future. We already are being beset with droughts in the near in near Georgia and places like that. We could have even more massive droughts. So in some areas we could have flooding, in the other areas we could have droughts because global warming predicts swings in the climate, not simply a uniform heating of the Earth. But we're talking about larger and larger violent swings of the atmosphere and the climate of the Earth as the temperature begins to rise. It's not going to be uniform at all. Okay.
 
 [01:23:32] Art Bell:  
-Okay. So swings and radical weather, and we're certainly getting a lot of that. All right, Professor. When I saw that you actually wanted to come on the air tonight and talk about SETI, I went, " Wow, really?" Because I had always thought that your attitude about SETI was kind of, ah, well, you know, okay, if we have extra money, maybe, but it might be a waste, and kind of like that.
+Okay. So swings and radical weather, and we're certainly getting a lot of that. All right, Professor. When I saw that you actually wanted to come on the air tonight and talk about SETI, I went, "Wow, really?" Because I had always thought that your attitude about SETI was kind of, ah, well, you know, okay, if we have extra money, maybe, but it might be a waste, and kind of like that.
 
 [01:24:02] Michio Kaku:  
 Well, I like to look at the big picture, and there's no point piddling with equipment that is too primitive and too cheap not to pick up anything. And
@@ -902,7 +902,7 @@ Well, that certainly is encouraging.
 Very encouraging. This is the best shot we've had in a generation. And again, I'm not saying that we're going to make contact, but I'm saying that this is the best shot we've ever had. The convergence of these two technologies, looking for extrasolar planets, and
 
 [01:38:41] Art Bell:  
-Professor, hold it, hold it, hold it right there. Now, don't get me wrong. I'm just a questioning son of a gun. But if Dr. Professor Kaku is getting excited about SETI, then I'm going to get excited about SETI. If we have 350 dishes pointed in directions, looking with a thousand times the look or listening power that we previously had, and there's really a significant chance, as compared to what we had, of detecting life elsewhere. There could not be anybody more for it than myself, and I'm sure many of you will be right back, Doctor Kaku. I've had the pleasure to interview people from SETI previously, and I've always asked, you know, if we got a signal, if we actually received something that was unambiguously alien, would we, honestly, I would ask, would we hear about it right away, or would it be some sort of national security issue right away, and they always say, " Oh no, Art! You'd hear about it right away. Oh, it'd be all over the internet. It'd be everywhere. It'd be out right away." Do you agree with that?
+Professor, hold it, hold it, hold it right there. Now, don't get me wrong. I'm just a questioning son of a gun. But if Dr. Professor Kaku is getting excited about SETI, then I'm going to get excited about SETI. If we have 350 dishes pointed in directions, looking with a thousand times the look or listening power that we previously had, and there's really a significant chance, as compared to what we had, of detecting life elsewhere. There could not be anybody more for it than myself, and I'm sure many of you will be right back, Doctor Kaku. I've had the pleasure to interview people from SETI previously, and I've always asked, you know, if we got a signal, if we actually received something that was unambiguously alien, would we, honestly, I would ask, would we hear about it right away, or would it be some sort of national security issue right away, and they always say, "Oh no, Art! You'd hear about it right away. Oh, it'd be all over the internet. It'd be everywhere. It'd be out right away." Do you agree with that?
 
 [01:39:57] Michio Kaku:  
 No, I think
@@ -1055,7 +1055,7 @@ I think it's pretty stupid.
 Oh, you do?
 
 [01:50:20] Michio Kaku:  
-However, it's the only thing we have. Hydrogen is universal, so the SETI people say, " Why not?" You know, my answer is pretty stupid.
+However, it's the only thing we have. Hydrogen is universal, so the SETI people say, "Why not?" You know, my answer is pretty stupid.
 
 [01:50:29] Art Bell:  
 Pretty stupid?
@@ -1100,7 +1100,7 @@ Yes,
 And if they saw you know I Love Lucy and all the soap operas, they would probably say you know leave these guys alone.
 
 [01:56:04] Art Bell:  
-I mean, even if they got the recent stuff, which of course they wouldn't, they'd see us in Iraq. Mm-hmm. They'd see how we're handling the energy situation and what's likely to occur with the energy situation-that is, say, wars-and I suppose they'd say, " Fred, it's another one. Zap, push the button."
+I mean, even if they got the recent stuff, which of course they wouldn't, they'd see us in Iraq. Mm-hmm. They'd see how we're handling the energy situation and what's likely to occur with the energy situation-that is, say, wars-and I suppose they'd say, "Fred, it's another one. Zap, push the button."
 
 [01:56:27] Michio Kaku:  
 Well, that's also possible too. I mean, if we're ants in an anthill, what we have to worry about is being paved over by the workers next door.
@@ -1109,13 +1109,13 @@ Well, that's also possible too. I mean, if we're ants in an anthill, what we hav
 Paved over,
 
 [01:56:35] Michio Kaku:  
-And we may be paved over without even knowing that we're about to be paved over. That's why I say let's try to find out their intentions before we advertise our existence and say, " Here we are. We are located in this sector of the Milky Way galaxy." I don't think we should do that yet. I think we should, you know, keep it under wraps. And if we know we do make contact with it, unfortunately, it'll come down to looking at military considerations first. Are
+And we may be paved over without even knowing that we're about to be paved over. That's why I say let's try to find out their intentions before we advertise our existence and say, "Here we are. We are located in this sector of the Milky Way galaxy." I don't think we should do that yet. I think we should, you know, keep it under wraps. And if we know we do make contact with it, unfortunately, it'll come down to looking at military considerations first. Are
 
 [01:57:02] Art Bell:  
 There? There would be a terrible temptation, wouldn't there, to aim a gigantic dish with lots of power at whatever it was and send an intentional transmission? I'm sure science would just love to proceed with that, wouldn't they?
 
 [01:57:18] Michio Kaku:  
-That's right, and that's why I think it would be a very bad idea. The first thing is we're going to get scientists trying to be the first to make you know send a signal to these people and say, " Hi, here we are. We picked up your transmissions." Right? I think it's a bad idea. You know, for example, the DNA and RNA of the bird flu-I mean, the Spanish flu virus-was published in a medical journal, which I think is not wise at all because any terrorist could then monkey with the greatest killer of modern times.
+That's right, and that's why I think it would be a very bad idea. The first thing is we're going to get scientists trying to be the first to make you know send a signal to these people and say, "Hi, here we are. We picked up your transmissions." Right? I think it's a bad idea. You know, for example, the DNA and RNA of the bird flu-I mean, the Spanish flu virus-was published in a medical journal, which I think is not wise at all because any terrorist could then monkey with the greatest killer of modern times.
 
 [01:57:48] Art Bell:  
 I think that's H5N1, right? And
@@ -1133,10 +1133,10 @@ Well, I think for basic things like you know stem cell research, global warming,
 Could be.
 
 [02:00:20] Michio Kaku:  
-And oh, by the way, your listeners, if they want to be part of this whole search for extraterrestrial intelligence, there's something called SETI at Home. There's so much data coming in, even from Arecibo, that they take this data, chop it up, and then they farm it out to individuals, private individuals, who download the software of SETI at Home at Berkeley, and your screensaver, even while you're asleep, Your screensaver will chug and actually analyze data from the Arecibo radio telescope. Now, with the Allen telescope array, there's going to be so much data from 350 radio telescopes that they're going to have to, you know, call out the cavalry and ask everybody with a PC if they wouldn't mind putting on a screensaver that will chug and chug even while you're asleep and analyze for signals from outer space. Now, the security issue is kind of interesting. If your screensaver does analyze this data and finds a signal from an intelligent being in outer space, chances are it was deliberately planted by the designers of the software, just to test that it works. So they do want people to call in saying, " Yes, yes, I found signals from intelligent life," even though it was planted there.
+And oh, by the way, your listeners, if they want to be part of this whole search for extraterrestrial intelligence, there's something called SETI at Home. There's so much data coming in, even from Arecibo, that they take this data, chop it up, and then they farm it out to individuals, private individuals, who download the software of SETI at Home at Berkeley, and your screensaver, even while you're asleep, Your screensaver will chug and actually analyze data from the Arecibo radio telescope. Now, with the Allen telescope array, there's going to be so much data from 350 radio telescopes that they're going to have to, you know, call out the cavalry and ask everybody with a PC if they wouldn't mind putting on a screensaver that will chug and chug even while you're asleep and analyze for signals from outer space. Now, the security issue is kind of interesting. If your screensaver does analyze this data and finds a signal from an intelligent being in outer space, chances are it was deliberately planted by the designers of the software, just to test that it works. So they do want people to call in saying, "Yes, yes, I found signals from intelligent life," even though it was planted there.
 
 [02:01:42] Art Bell:  
-And even though if they called in and said, " I found one," and it really was the real thing, they would be, of course, told that it was a test.
+And even though if they called in and said, "I found one," and it really was the real thing, they would be, of course, told that it was a test.
 
 [02:01:50] Michio Kaku:  
 That's right. Exactly. You got
@@ -1157,7 +1157,7 @@ Well, doctors, for example, have to take the Hippocratic oath, and the first pri
 That'd be doctors. But what about the guys working on? Well, I don't know, nanotechnology, for example, or.
 
 [02:03:26] Michio Kaku:  
-Well, what motivates people is you know fame, government grants, possibility of tenure, and not necessarily the loftiest motivation. But it's worked very well for the last several hundred years. Scientists want to get recognition. They want to crack open codes, solve mysteries, and look at what we've gotten. We've gotten the modern industrial age, as well as hydrogen bombs, as well as designer germs, as well as all the other things that go along with it. But just remember that it's governments. It's governments meddling with the pure science. They gave us the atomic bomb. It wasn't scientists themselves who said, " Oh, let's make an atomic bomb today." Oh no, it was the government who jumpstarted it with the Manhattan Project. Same thing with designer germs. Scientists were very happy to crack the DNA code back in the 1950s, but it was governments who said, " Okay, you cracked the code. Now let's make some designer germs to fight the next war." So scientists left to themselves do not build atomic bombs. They don't build gas chambers. They don't build designer germs. Scientists, up to themselves, simply want to investigate. You know what makes the universe tick, and a lot of them do it for very altruistic reasons. They could make a lot more money on Wall Street, but instead they want to pursue knowledge for the sake of knowledge and also for the sake of uplifting. You know the state of humanity. Politicians come in that they want to build atomic bombs and designer germs.
+Well, what motivates people is you know fame, government grants, possibility of tenure, and not necessarily the loftiest motivation. But it's worked very well for the last several hundred years. Scientists want to get recognition. They want to crack open codes, solve mysteries, and look at what we've gotten. We've gotten the modern industrial age, as well as hydrogen bombs, as well as designer germs, as well as all the other things that go along with it. But just remember that it's governments. It's governments meddling with the pure science. They gave us the atomic bomb. It wasn't scientists themselves who said, "Oh, let's make an atomic bomb today." Oh no, it was the government who jumpstarted it with the Manhattan Project. Same thing with designer germs. Scientists were very happy to crack the DNA code back in the 1950s, but it was governments who said, "Okay, you cracked the code. Now let's make some designer germs to fight the next war." So scientists left to themselves do not build atomic bombs. They don't build gas chambers. They don't build designer germs. Scientists, up to themselves, simply want to investigate. You know what makes the universe tick, and a lot of them do it for very altruistic reasons. They could make a lot more money on Wall Street, but instead they want to pursue knowledge for the sake of knowledge and also for the sake of uplifting. You know the state of humanity. Politicians come in that they want to build atomic bombs and designer germs.
 
 [02:04:58] Art Bell:  
 Yes, but the scientists do make it possible.
@@ -1241,7 +1241,7 @@ Yeah, that's the famous CP violation problem. It was Andrei Sakharov, the counte
 Yes.
 
 [02:11:13] Michio Kaku:  
-It was Andre Sakharov who asked that question, " Where did the antimatter go?" And he said there was an imbalance, a slight imbalance called symmetry breaking, that existed at the instant of creation, and we are the leftovers. We are the leftovers of this slight imbalance because matter and antimatter collide and release energy, tremendous amounts of energy.
+It was Andre Sakharov who asked that question, "Where did the antimatter go?" And he said there was an imbalance, a slight imbalance called symmetry breaking, that existed at the instant of creation, and we are the leftovers. We are the leftovers of this slight imbalance because matter and antimatter collide and release energy, tremendous amounts of energy.
 
 [02:11:34] Art Bell:  
 Somewhere there's a positron, right? Somewhere
@@ -1319,7 +1319,7 @@ Yeah, we're taking bets. We're very. It was supposed to be turned on this year, 
 Truly exciting, then.
 
 [02:16:40] Michio Kaku:  
-Truly exciting, right? And some people, of course, ask, " Is it dangerous?" And the answer is not really. It's underground for the most part. It does not have enough energy to open up a hole in space. So don't worry that a black hole is going to emerge out of Geneva, Switzerland. Cosmic rays from out of space have more energy. No,
+Truly exciting, right? And some people, of course, ask, "Is it dangerous?" And the answer is not really. It's underground for the most part. It does not have enough energy to open up a hole in space. So don't worry that a black hole is going to emerge out of Geneva, Switzerland. Cosmic rays from out of space have more energy. No,
 
 [02:16:57] Art Bell:  
 No big bangs.
@@ -1403,7 +1403,7 @@ Well, this is the fuel cell. You take ordinary water. You apply electric current
 Okay, Professor. Just out of idle curiosity, at how many dollars per gallon do you imagine the intersection of those lines.
 
 [02:22:31] Michio Kaku:  
-Okay, well, take a look at Europe. People complain about three dollars a gallon in the United States. You go to Europe, and they say, " Oh my God, that's so cheap!" I mean, how do how come you guys have such free energy in America?
+Okay, well, take a look at Europe. People complain about three dollars a gallon in the United States. You go to Europe, and they say, "Oh my God, that's so cheap!" I mean, how do how come you guys have such free energy in America?
 
 [02:22:44] Art Bell:  
 Yes. Yeah. Well, most of that's taxation in Europe, of course.
@@ -1505,7 +1505,7 @@ This is indeed a grand honor for me, sir. Now, I've followed your scientific wor
 Oh, I think that'll perhaps change the answer.
 
 [02:31:35] Michio Kaku:  
-Okay. Well, I'm in favor of looking at all different kinds of power alternatives into the coming decades because of the threat of global warming. Even though I have my doubts about commercial nuclear energy, looking at outer space cost has always been a big problem. Recently, the Pentagon did come out with a report that I've looked at, saying that perhaps power can be beamed from outer space to the troops, where price is not as essential. Just getting energy to them at all would be a great thing. So they've looked at the question of beaming power from outer space. I've looked at it, and again, there are many logistical problems. You know, stationary satellites are 22,000 miles away, and there's a lot of attenuation of the energy from 22,000 miles away. If a satellite is simply overhead, then they go around the Earth every 90 minutes. In which case, you'd have to have hundreds of these things orbiting at any given point, and you know, then aiming is a problem. If you miss, you may you know scorch a certain area of the Earth. But you know, these are technical problems, and in principle, as you point out, they can be solved, except the price has to come down. Okay. Now, on the other hand, the Pentagon also looks at the other possibility of using these things as weapons. In outer space, we forget that there are no wall sockets in outer space. Power is a premium in outer space, and so what do you do for energy? You may build these gigantic solar panels, convert the energy to microwaves, and then knock out other satellites with them. My attitude is very simple, as the Chinese say, " Never pick up a rock only to drop it on your own feet." Who is the most vulnerable to killer satellite warfare in outer space? We are. Who has the most satellites? Who has the most communication networks? We do. Who is most vulnerable if somebody decides to blow up satellites in outer space?
+Okay. Well, I'm in favor of looking at all different kinds of power alternatives into the coming decades because of the threat of global warming. Even though I have my doubts about commercial nuclear energy, looking at outer space cost has always been a big problem. Recently, the Pentagon did come out with a report that I've looked at, saying that perhaps power can be beamed from outer space to the troops, where price is not as essential. Just getting energy to them at all would be a great thing. So they've looked at the question of beaming power from outer space. I've looked at it, and again, there are many logistical problems. You know, stationary satellites are 22,000 miles away, and there's a lot of attenuation of the energy from 22,000 miles away. If a satellite is simply overhead, then they go around the Earth every 90 minutes. In which case, you'd have to have hundreds of these things orbiting at any given point, and you know, then aiming is a problem. If you miss, you may you know scorch a certain area of the Earth. But you know, these are technical problems, and in principle, as you point out, they can be solved, except the price has to come down. Okay. Now, on the other hand, the Pentagon also looks at the other possibility of using these things as weapons. In outer space, we forget that there are no wall sockets in outer space. Power is a premium in outer space, and so what do you do for energy? You may build these gigantic solar panels, convert the energy to microwaves, and then knock out other satellites with them. My attitude is very simple, as the Chinese say, "Never pick up a rock only to drop it on your own feet." Who is the most vulnerable to killer satellite warfare in outer space? We are. Who has the most satellites? Who has the most communication networks? We do. Who is most vulnerable if somebody decides to blow up satellites in outer space?
 
 [02:33:34] Art Bell:  
 That would be us.

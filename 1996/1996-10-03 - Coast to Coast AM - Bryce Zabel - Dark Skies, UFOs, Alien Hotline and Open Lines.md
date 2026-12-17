@@ -92,7 +92,7 @@ Sure.
 What kind of reception did you get? Well,
 
 [00:12:47] Bryce Zabel:  
-I got to tell you, we-that's kind of normally how you might sell a TV series. But everything about getting Dark Skies on the air has been a little different than what normally is the procedure. For example, when Brent and I decided to do this, one of my greatest concerns was that if we just simply went in and pitched kind of a cool UFO story, somebody could dismiss it by saying, " Well, that's really a terrific story, but you can never come up with five years worth of stories for it." So Brent and I decided to work very hard to answer that objection. So we literally arced out five seasons worth of stories, wrote a timeline that went from seventy-five million BC to the year two thousand and eight, and packaged it all up in this ultra classified briefing book. So by the time we actually and of course we sent that around to well actually Jeff Sagansky at Sony picked up on it right away and by the time we got to the the various networks we knew we had a pretty hot property.
+I got to tell you, we-that's kind of normally how you might sell a TV series. But everything about getting Dark Skies on the air has been a little different than what normally is the procedure. For example, when Brent and I decided to do this, one of my greatest concerns was that if we just simply went in and pitched kind of a cool UFO story, somebody could dismiss it by saying, "Well, that's really a terrific story, but you can never come up with five years worth of stories for it." So Brent and I decided to work very hard to answer that objection. So we literally arced out five seasons worth of stories, wrote a timeline that went from seventy-five million BC to the year two thousand and eight, and packaged it all up in this ultra classified briefing book. So by the time we actually and of course we sent that around to well actually Jeff Sagansky at Sony picked up on it right away and by the time we got to the the various networks we knew we had a pretty hot property.
 
 [00:13:45] Art Bell:  
 Wait a minute, five five seasons in one book?
@@ -167,13 +167,13 @@ We don't think they're we don't think they're warm and fuzzy.
 That's a good answer.
 
 [00:17:30] Bryce Zabel:  
-We we we reject the notion of the benevolent space brothers. I think that you're certainly accurate. I mean, when *Close Encounters* came out, I remember a common conversation had by people after they came out of that movie was, " Boy, you know, if they would just land in my backyard, I'd get on and go away with them."
+We we we reject the notion of the benevolent space brothers. I think that you're certainly accurate. I mean, when *Close Encounters* came out, I remember a common conversation had by people after they came out of that movie was, "Boy, you know, if they would just land in my backyard, I'd get on and go away with them."
 
 [00:17:50] Art Bell:  
 That's right,
 
 [00:17:51] Bryce Zabel:  
-Like Roy Neary did in the movie, and and our feeling, our kind of motto at Dark Skies is, " Don't get on the ship," because we just don't think it's where you want to be, and we base this on the you know the the literature that's in the movement right now that would imply to me anyway that if if you know whatever the reality of what's going on, it's it would seem that these visitors or whatever we want to call them are at the very least supremely indifferent to what we're up to. So we we think that prudence would indicate that you treat them with a certain amount of hands off status.
+Like Roy Neary did in the movie, and and our feeling, our kind of motto at Dark Skies is, "Don't get on the ship," because we just don't think it's where you want to be, and we base this on the you know the the literature that's in the movement right now that would imply to me anyway that if if you know whatever the reality of what's going on, it's it would seem that these visitors or whatever we want to call them are at the very least supremely indifferent to what we're up to. So we we think that prudence would indicate that you treat them with a certain amount of hands off status.
 
 [00:18:28] Art Bell:  
 Well, you said you believe they are not friendly little guys. Sure, based on
@@ -302,7 +302,7 @@ Yes.
 Very good job of morphing, I might say.
 
 [00:30:01] Bryce Zabel:  
-Yeah, and in fact, just to show you the kind of fun we're going to have in a later episode, Loengard is actually going to testify before the Warren Commission, and some of the tape that he believes to be true will actually have been doctored. And of course, in 1964, the Warren Commission is going to say, " Well, you can't alter videotape, Mr. Loengard."
+Yeah, and in fact, just to show you the kind of fun we're going to have in a later episode, Loengard is actually going to testify before the Warren Commission, and some of the tape that he believes to be true will actually have been doctored. And of course, in 1964, the Warren Commission is going to say, "Well, you can't alter videotape, Mr. Loengard."
 
 [00:30:20] Art Bell:  
 I see.
@@ -356,7 +356,7 @@ Well, I I don't know that anybody can go do damage to ufology at this point, and
 Sure.
 
 [00:33:36] Bryce Zabel:  
-And my feeling, and although this could change because I you know we're just getting started, I don't know how things are going to shake down, but my feeling has always been that to the people that are actually in charge of this cover-up, they probably look at Dark Skies and say, " Well, you know, it's just more adding to the mix, and for every person it causes to get riled, it'll confuse somebody else." So I suppose there is that that element to the whole thing. On the other hand, I I think that any program that can gain a wide audience, or at least a very significant audience, and that challenges them to think about what really might be going on, and to discuss at the water cooler at work on Monday when they come back to work the ideas and concepts floated in, say, Dark Skies. Sure, I think that's all to the good. I'm happy to be doing that.
+And my feeling, and although this could change because I you know we're just getting started, I don't know how things are going to shake down, but my feeling has always been that to the people that are actually in charge of this cover-up, they probably look at Dark Skies and say, "Well, you know, it's just more adding to the mix, and for every person it causes to get riled, it'll confuse somebody else." So I suppose there is that that element to the whole thing. On the other hand, I I think that any program that can gain a wide audience, or at least a very significant audience, and that challenges them to think about what really might be going on, and to discuss at the water cooler at work on Monday when they come back to work the ideas and concepts floated in, say, Dark Skies. Sure, I think that's all to the good. I'm happy to be doing that.
 
 [00:34:26] Art Bell:  
 What made you decide to begin with Roswell, just an obvious starting point.
@@ -386,7 +386,7 @@ Yeah, they're not green; they're gray.
 That's.
 
 [00:35:25] Bryce Zabel:  
-And then the other thing for the '60s-it's just one of the more colorful. It is the most colorful time frame of recent American history, so that's why we picked all that. Although your your question goes to the nature of Roswell, which we did make a very big deal about in our first standalone episode called " Moving Targets," that aired last Saturday. Mm-hmm.
+And then the other thing for the '60s-it's just one of the more colorful. It is the most colorful time frame of recent American history, so that's why we picked all that. Although your your question goes to the nature of Roswell, which we did make a very big deal about in our first standalone episode called "Moving Targets," that aired last Saturday. Mm-hmm.
 
 [00:35:49] Art Bell:  
 What about what about the president who was seen in the second episode? Is there any basis in fact or
@@ -443,7 +443,7 @@ Sure,
 Of course, and I assume that the the ganglion scene with the ganglion coming out of that guy's brain must have come to some degree from that because it did to my stomach exactly the same thing, maybe even more out of the head. Oh man!
 
 [00:39:57] Bryce Zabel:  
-Well, the ganglion, you know, there's a couple of things about the ganglion. First of all, the ganglion is as much a metaphor as a as a as a real, you know, real thing. In other words, there are some people who say, " Well, there aren't." I think one of your questions earlier was, " Look real to me." What's that?
+Well, the ganglion, you know, there's a couple of things about the ganglion. First of all, the ganglion is as much a metaphor as a as a as a real, you know, real thing. In other words, there are some people who say, "Well, there aren't." I think one of your questions earlier was, "Look real to me." What's that?
 
 [00:40:12] Art Bell:  
 I said it looked real to me.
@@ -683,7 +683,7 @@ And and I think we were relatively successful with that one.
 Where indeed you were. Where does where did you get the the title " Dark Skies" and what does it mean, if anything?
 
 [00:52:32] Bryce Zabel:  
-Well, I give Brent the credit for that one. I was working on a series that was that had a lot of the precedence to what " Dark Skies" has become. And when Brent and I started throwing things around one day talking about UFOs, he called me the next day. His wife was my assistant at the time, and he called into her and said, " Tell Bryce to think about Dark Skies, and he can use it if he wants it." And of course, that led to our partnership. And and Dark Skies for us now has taken on. Dark Skies means the resistance that begins to form in 1996 after a TV series is put on the air.
+Well, I give Brent the credit for that one. I was working on a series that was that had a lot of the precedence to what " Dark Skies" has become. And when Brent and I started throwing things around one day talking about UFOs, he called me the next day. His wife was my assistant at the time, and he called into her and said, "Tell Bryce to think about Dark Skies, and he can use it if he wants it." And of course, that led to our partnership. And and Dark Skies for us now has taken on. Dark Skies means the resistance that begins to form in 1996 after a TV series is put on the air.
 
 [00:53:11] Art Bell:  
 Yeah, I see.
@@ -707,7 +707,7 @@ Okay,
 That close, 150 feet above my head. When I was 48 years old, I'd never seen another thing like you. Some lights in the skies, maybe a few green fireballs, meteors, whatever. But Bryce, I saw something that came directly over my head, and my wife was there as well, and we pondered for some time after we saw it, and I dragged her on the air, right, with me, and made her validate what I was saying. It was a close call, and I didn't know whether I ought to go on the air and tell everybody what I saw or not. But it changed my life.
 
 [00:55:19] Bryce Zabel:  
-Well, how could it not change your life? You see something like that, and you say, " No one's telling us about these things," and there it is. And I, let's face it, you may not trust my account of something, but you trust your own account and you trust your own eyes.
+Well, how could it not change your life? You see something like that, and you say, "No one's telling us about these things," and there it is. And I, let's face it, you may not trust my account of something, but you trust your own account and you trust your own eyes.
 
 [00:55:33] Art Bell:  
 Oh yes.
@@ -1205,7 +1205,7 @@ Ah, you could have done it.
 I think we did do it, and we could do it better if if we set out to do it. I
 
 [01:26:57] Art Bell:  
-No no wait a minute. You but you better be careful with that statement. You said, " I think we did do it."
+No no wait a minute. You but you better be careful with that statement. You said, "I think we did do it."
 
 [01:27:03] Bryce Zabel:  
 Well, I mean, I think
@@ -1214,7 +1214,7 @@ Well, I mean, I think
 You did it, Bryce.
 
 [01:27:05] Bryce Zabel:  
-No, no, no, no, no. Caught me. Take that transcript, will you? I guess what I'm saying is, I think that had we set out to make an alien autopsy film that would look like it came from Roswell and had a reasonable budget and reasonable time, I never I saw that special and I never quite understood exactly why these these effects people were saying, " Boy, that's just so good." I don't know how we would do it. I I see things routinely that are that are more convincing.
+No, no, no, no, no. Caught me. Take that transcript, will you? I guess what I'm saying is, I think that had we set out to make an alien autopsy film that would look like it came from Roswell and had a reasonable budget and reasonable time, I never I saw that special and I never quite understood exactly why these these effects people were saying, "Boy, that's just so good." I don't know how we would do it. I I see things routinely that are that are more convincing.
 
 [01:27:40] Art Bell:  
 All right, first time caller line. You're on the air with Bryce Zabel. Hi,
@@ -1268,7 +1268,7 @@ Even do the Nazi question.
 Oh yeah! Listen, you know, there actually, referring to what the caller said, there was a lot of strange stories that have come out of the the Third Reich era about UFOs and all kinds of strange things.
 
 [01:28:48] Bryce Zabel:  
-You bet. In fact, I'll tell you that as we were shooting the pilot film, NBC gave us an order for six backup scripts, and so one of the backup scripts that we wrote was an episode called " Hostile Convergence" about the Socorro, New Mexico landing of 1964, where a police officer named Lonnie Zamora had actually seen something land, and our our explanation for what landed in Socorro, New Mexico, was a Nazi saucer in that script, and interestingly enough, of all the crazy, odd, bizarre ideas that I have floated and hope to float in the future past studio and network executives, this was the one where they said, " Well, nobody could ever believe that. How could you say that? That's just too outrageous." And so, there will be no Nazi saucers on Dark Skies.
+You bet. In fact, I'll tell you that as we were shooting the pilot film, NBC gave us an order for six backup scripts, and so one of the backup scripts that we wrote was an episode called "Hostile Convergence" about the Socorro, New Mexico landing of 1964, where a police officer named Lonnie Zamora had actually seen something land, and our our explanation for what landed in Socorro, New Mexico, was a Nazi saucer in that script, and interestingly enough, of all the crazy, odd, bizarre ideas that I have floated and hope to float in the future past studio and network executives, this was the one where they said, "Well, nobody could ever believe that. How could you say that? That's just too outrageous." And so, there will be no Nazi saucers on Dark Skies.
 
 [01:29:41] Art Bell:  
 I see. How many are in the can, Bryce?
@@ -1661,13 +1661,13 @@ Right.
 And in the second episode, he's taking orders from from yes,
 
 [01:49:31] Bryce Zabel:  
-You've there's an explanation for that, but it may not be good enough to satisfy anybody. I mean, let me tell you what happened. Your caller is referring to the argument between Frank Bach and John Loengard in the pilot, where where Loengard says, " Who appointed you, God?"
+You've there's an explanation for that, but it may not be good enough to satisfy anybody. I mean, let me tell you what happened. Your caller is referring to the argument between Frank Bach and John Loengard in the pilot, where where Loengard says, "Who appointed you, God?"
 
 [01:49:48] Art Bell:  
 Yes,
 
 [01:49:49] Bryce Zabel:  
-And then Frank Bach says, " Ike," and the idea and and actually both answers are right, except I know it doesn't sound right. When he said Ike appointed him God, what he meant was the idea that you don't have to tell the president of the United States what you're up to is what Ike is the power that Ike gave him by signing an executive order after Nixon lost the election to Kennedy,
+And then Frank Bach says, "Ike," and the idea and and actually both answers are right, except I know it doesn't sound right. When he said Ike appointed him God, what he meant was the idea that you don't have to tell the president of the United States what you're up to is what Ike is the power that Ike gave him by signing an executive order after Nixon lost the election to Kennedy,
 
 [01:50:14] Art Bell:  
 And
@@ -2855,7 +2855,7 @@ And I got a story for you tonight.
 Okay.
 
 [02:38:02] Caller 34 (Wade):  
-It was about seven forty, seven forty-five this evening. I was going up to university, and I saw something in the sky. And I think what makes the Fairbanks story unique is it was still light here, and in the west sky, the sun was setting, so it was a little just a contrast of colors in the north. It was still light in the west. You could see the sun setting, and when I looked to the west or to the north sky, I saw a white object. It looked kind of like a plane, and I just kind of looked up and was watching it for a while. And it looked like it was going towards the west, but once it hit the west sky, it turned bright orange, and it had just looked like a tail behind it. It was really strange looking, and I kind of pulled over, but I was kind of late where I was going, so I pulled over for a second and I watched. And he started moving. It looked like a plane was on fire, so I thought, " Oh my God, here we go again." So I'm watching, watching this plane. Our airport is in the southwest part of town, and was going towards that direction. I just kept watching it, watching it, and I thought there's got to be a plane on fire. And then I turned and I lost it because the tree line came up.
+It was about seven forty, seven forty-five this evening. I was going up to university, and I saw something in the sky. And I think what makes the Fairbanks story unique is it was still light here, and in the west sky, the sun was setting, so it was a little just a contrast of colors in the north. It was still light in the west. You could see the sun setting, and when I looked to the west or to the north sky, I saw a white object. It looked kind of like a plane, and I just kind of looked up and was watching it for a while. And it looked like it was going towards the west, but once it hit the west sky, it turned bright orange, and it had just looked like a tail behind it. It was really strange looking, and I kind of pulled over, but I was kind of late where I was going, so I pulled over for a second and I watched. And he started moving. It looked like a plane was on fire, so I thought, "Oh my God, here we go again." So I'm watching, watching this plane. Our airport is in the southwest part of town, and was going towards that direction. I just kept watching it, watching it, and I thought there's got to be a plane on fire. And then I turned and I lost it because the tree line came up.
 
 [02:39:09] Art Bell:  
 Okay, you see, it it seen it was seen all the way up there in Fairbanks, and the Associated Press is reporting that was only seen as far north as the San Francisco Bay Area. So they've got it wrong.
@@ -3287,7 +3287,7 @@ No.
 Yeah, so
 
 [02:54:45] Art Bell:  
-No, he said, " Look, we're producing an entertainment program. Take it at that."
+No, he said, "Look, we're producing an entertainment program. Take it at that."
 
 [02:54:51] Caller 41 (Dan):  
 Yeah, yeah, it's kind of what I thought. I thought they did a real good job on it. It's one of the few UFO shows I've actually enjoyed.
