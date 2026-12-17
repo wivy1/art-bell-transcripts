@@ -131,7 +131,7 @@ Hey, Art. David, Packerland, calling you, buddy.
 How you doing?
 
 [00:14:19] Caller 3 (David):  
-Good. I'm turning a new guy here. 7-Eleven here in Milwaukee. The Mike guy. He says hi to you. He used to listen to you down in North Carolina.
+Good. I'm training a new guy here at 7-Eleven here in Milwaukee. The Mike guy. He says hi to you. He used to listen to you down in North Carolina.
 
 [00:14:26] Art Bell:  
 Well, hello there.
@@ -359,7 +359,7 @@ Yeah, I thought this was quite interesting too. You know, it's another twist. I 
 I very, very much appreciate your call, and I think you're dead correct. Thank you. I'm telling you all, it may not be as bad as Ed Yourdon thinks. It may not be as bad as Gary North thinks, or it may be. But if it's only 20% as bad as Gary North thinks, then all of you should be making preparations-basic preparations: a little bit of food, a little bit of water, some sort of communications, and light. Alternative energy, something to keep you warm or cool, dependent upon your needs. I think that to use the old George Bush, "it's the prudent thing to do" kind of statement-I think that really applies here now. Really applies. On my international line, you are on the air. Hi.
 
 [00:29:44] Caller 7 (Eric):  
-Hi, Art. It's Eric. Calling from Winnipeg, Manitoba.
+Hi, Art. It's Eric. I'm calling from Winnipeg, Manitoba.
 
 [00:29:46] Art Bell:  
 Hello, Eric.
@@ -632,7 +632,7 @@ Yeah.
 I missed that part. I don't know. I would, but I'll be ready.
 
 [00:41:36] Art Bell:  
-All right. It's entitled "A Biggest Story Ever Will Shake the Whole World." Matt Drudge. Huh. And it will shake up the whole world. On record, is saying it has nothing to do with politics. Uses phrases like "After the dust settles, we will assess the impact and shake up the whole world." Now, what do you imagine that could be?
+All right. It's entitled "A Biggest Story Ever Will Shake the Whole World." Matt Drudge. Huh. And it will shake up the whole world. On record as saying it has nothing to do with politics. Uses phrases like "After the dust settles, we will assess the impact and shake up the whole world." Now, what do you imagine that could be?
 
 [00:41:59] Caller 11:  
 Well, if it's not political, I don't know what it would be. But have you got any clues?
@@ -1008,10 +1008,10 @@ About a year.
 About a year now.
 
 [01:29:38] Caller 12 (Dan):  
-Yeah, I got some sad news though. I think we're going to be going to full automation, so I may not be your board op here. But anyway, I am right now, and I basically got this job because I enjoy your show and I enjoy the topics that are covered on the show. And if I wasn't working here, I'd be home listening to you. So, well, I get paid to listen to your show, so that's pretty good deal.
+Yeah, I got some sad news though. I think we're going to be going to full automation, so I may not be your board op here. But anyway, I am right now, and I basically got this job because I enjoy your show and I enjoy the topics that are covered on the show. And if I wasn't working here, I'd be home listening to you. So, well, I get paid to listen to your show, so that's a pretty good deal.
 
 [01:29:57] Art Bell:  
-Pretty good deal. Okay, Dan. Well, it's good to know you're there and you're operating for now. Sorry to hear you may be replaced by machine.
+Pretty good deal. Okay, Dan. Well, it's good to know you're there and you're operating for now. Sorry to hear you may be replaced by a machine.
 
 [01:30:06] Caller 12 (Dan):  
 Well, you know what happens.
@@ -1047,7 +1047,7 @@ Yes, I did.
 You met a girl, and you met her because you were at a library. It says in the fax, trying to get to my website.
 
 [01:33:10] Caller 12 (Dan):  
-Yeah. Okay. Well, the deal is, you've got pretty much the hot web site. Even people that don't listen to your show, I know, go up your website because it's very interesting. And I'm one of these unfortunate guys that would like to get up there, but don't own a home computer. So I just got inventive and took suggestions and went down to the local college library because at the time, the local library didn't have computers up and running yet. So the college library did, and they're real good about it. So you know, they'll help you find a book. They'll help you find Art Bell's web page or whatever you need. And so I sat down and I, you know, plugged in the `www.artbell.com` and hit enter and somehow or another it didn't work and I guess I looked around like I was pretty lost and this girl that was sitting at the terminal next to me kind of noticed I looked like I was lost and she kind of glanced over and said, "Oh, you're trying to get up to Art Bell? I was just there. Here, do this," and she could explain what she did, but it was sort of a fluke. She said it looked like I did everything right, but somehow it was like it just didn't work purposely, so she could help me out or something. I don't know, but
+Yeah. Okay. Well, the deal is, you've got pretty much the hot web site. Even people that don't listen to your show, I know, go up to your website because it's very interesting. And I'm one of these unfortunate guys that would like to get up there, but don't own a home computer. So I just got inventive and took suggestions and went down to the local college library because at the time, the local library didn't have computers up and running yet. So the college library did, and they're real good about it. So you know, they'll help you find a book. They'll help you find Art Bell's web page or whatever you need. And so I sat down and I, you know, plugged in the `www.artbell.com` and hit enter and somehow or another it didn't work and I guess I looked around like I was pretty lost and this girl that was sitting at the terminal next to me kind of noticed I looked like I was lost and she kind of glanced over and said, "Oh, you're trying to get up to Art Bell? I was just there. Here, do this," and she could explain what she did, but it was sort of a fluke. She said it looked like I did everything right, but somehow it was like it just didn't work purposely, so she could help me out or something. I don't know, but
 
 [01:34:15] Art Bell:  
 Synchronicity.
@@ -1245,7 +1245,7 @@ Yeah. If people will go to my website `www.artbell.com`, the one we're just talk
 Okay. Well, what we have here is a photograph that was taken back in May. Still, it was taken in May. And if we look over to the left, middle part of the image, there's a disc in the middle. So let me explain the disc so people understand what they're looking at. The disc is a filter that keeps back the glare of the sun. As we're looking in the center of the disc, we're seeing a round circle, and the round circle represents the circumference of the actual physical sun. As we look to the left of that disc, we see what NASA said was a comet. They said they found a comet. So I said, "Well, where's the comet?"
 
 [01:42:38] Art Bell:  
-It doesn't look like a comet.
+It still doesn't look like a comet.
 
 [01:42:40] Robert Ghost Wolf:  
 No, it doesn't look like a comet, even this little tiny shot. And as we, if we go down to the
@@ -1605,7 +1605,7 @@ We've been here since June of last year.
 Since June of last year. But you did give a specific between.
 
 [02:08:01] Robert Ghost Wolf:  
-We were told about visitations in the calendars, in the timelines. It told us that between December fifteenth and February, that there would be windows opened, and that we would start to see lights in the heavens, and that our star brothers would be returning, and they would make various landings, not necessarily on the White House lawn. That many of these landings would take place at the ancient sacred sites, specifically that of the Mayan, who we work with most. The Mayans also told me of these return visitations, where there would be ships landing in the Middle East, and that we should watch very closely what happened with Saddam Hussein, because he was preparing for this in his understanding and his belief. He understood these prophecies as well. So, why? Why would this be going on? Are these? Is this an invade? This is not the War of the Worlds I'm talking about. This is not Orson Welles. I am not talking that something's coming to invade us. I am saying that here is evidence that has to be looked at. We have something out there that is not just a rock, and there's more than one. There's several of them. They are very big. They're tremendous. When you look at them in comparison to the size of the sun, when you look at how they're moving on the film, and when you do various computerized enhancers to show you the different parts, I don't know how to put this in proper technical terms, so I'm going to say this: When you do a desaturated enhancement, you can see the physical structure. Then you turn around and you put color in it, and you can see the lights pulsing and moving. It's right out of Spielberg. The lights are pulsing and moving. These are organic ships, ships that are capable of moving through dimensions in time.
+We were told about visitations in the calendars, in the timelines. It told us that between December fifteenth and February, that there would be windows opened, and that we would start to see lights in the heavens, and that our star brothers would be returning, and they would make various landings, not necessarily on the White House lawn. That many of these landings would take place at the ancient sacred sites, specifically that of the Mayan, who we work with most. The Mayans also told me of these return visitations, where there would be ships landing in the Middle East, and that we should watch very closely what happened with Saddam Hussein, because he was preparing for this in his understanding and his belief. He understood these prophecies as well. So, why? Why would this be going on? Are these? Is this an invade? This is not the War of the Worlds I'm talking about. This is not Orson Welles. I am not talking that something's coming to invade us. I am saying that here is evidence that has to be looked at. We have something out there that is not just a rock, and there's more than one. There's several of them. They are very big. They're tremendous. When you look at them in comparison to the size of the sun, when you look at how they're moving on the film, and when you do various computerized enhancements to show you the different parts, I don't know how to put this in proper technical terms, so I'm going to say this: When you do a desaturated enhancement, you can see the physical structure. Then you turn around and you put color in it, and you can see the lights pulsing and moving. It's right out of Spielberg. The lights are pulsing and moving. These are organic ships, ships that are capable of moving through dimensions in time.
 
 [02:10:11] Art Bell:  
 All right, all right, Robert. Rest for a few moments. When we come back, we will open the lines. So if you have questions, particularly obviously if you have seen the photographs, if you've seen the animated GIF, or if you have questions about the Seven Thunders, and we are now in the seventh thunder. We're going to go to the phones when we come back. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
@@ -1995,7 +1995,7 @@ Oh, I see. Okay.
 To my knowledge, unfortunately, I can't confirm it.
 
 [02:38:28] Caller 21:  
-Yeah. Well, I'm very sorry about. I really wanted to even talk to the man too myself about it, but unfortunately, I won't get the chance. But I just got one quick thing too. Is my fiance seems to think that the San Francisco Bay Area is going to be a safe place to be through all these changes, and I keep on telling her about the rising ocean waters and all this other fun stuff that's going to be going on. And I guess Popo has not actually had the major eruption that it's expected, but like you said, when it does go off, the whole you know it's going to go all the way up to the Cascades. Is that correct?
+Yeah. Well, I'm very sorry about it. I really wanted to even talk to the man too myself about it, but unfortunately, I won't get the chance. But I just got one quick thing too. Is my fiance seems to think that the San Francisco Bay Area is going to be a safe place to be through all these changes, and I keep on telling her about the rising ocean waters and all this other fun stuff that's going to be going on. And I guess Popo has not actually had the major eruption that it's expected, but like you said, when it does go off, the whole you know it's going to go all the way up to the Cascades. Is that correct?
 
 [02:39:09] Robert Ghost Wolf:  
 Yes.
