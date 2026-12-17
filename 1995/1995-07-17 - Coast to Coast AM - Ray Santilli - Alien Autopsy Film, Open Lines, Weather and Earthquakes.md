@@ -2568,7 +2568,7 @@ Yes.
 Yeah, so I thought that was interesting that the six digits was what caught my attention most.
 
 [02:38:13] Art Bell:  
-I see. All right. Well, thank you. View the photographs is what I would tell you. And again, toward that end, I weaselled my way into being able to publish them. Obviously, he's not going to give permission to others, so I weaselled well, didn't I? Anyway, they're going to be in our newsletter. And to get that, you can order our newsletter. And it's really fortunate timing, you know, because our newsletter will just they're requiring the photographs this week, and so I'll just be able to get them to them in time, and we will publish all five. The number to order our newsletter is one eight hundred nine one seven four two seven eight.
+I see. All right. Well, thank you. View the photographs is what I would tell you. And again, toward that end, I weaselled my way into being able to publish them. Obviously, he's not going to give permission to others, so I weaselled well, didn't I? Anyway, they're going to be in our newsletter. And to get that, you can order our newsletter. And it's really fortunate timing, you know, because our newsletter will just they're requiring the photographs this week, and so I'll just be able to get them to them in time, and we will publish all five. The number to order our newsletter is 1-800-917-4278.
 
 Wildcard line, you're on the air.
 
