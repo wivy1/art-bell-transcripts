@@ -1106,7 +1106,7 @@ I'm over in Chugiak, Alaska.
 [01:04:22] Art Bell:  
 Chugiak, all right.
 
-[01:04:23] Unknown Speaker 1:  
+[01:04:23] Caller 1:  
 Yeah,
 
 [01:04:23] Caller 1:  
@@ -4240,7 +4240,7 @@ Art Bell.
 [03:18:47] Art Bell:  
 Yes, sir.
 
-[03:18:47] Unknown Speaker 2:  
+[03:18:47] Caller 58 (Brian):  
 Alz,
 
 [03:18:48] Caller 58 (Brian):  
