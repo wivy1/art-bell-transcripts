@@ -426,7 +426,7 @@ Huh.
 [00:19:42] Art Bell:  
 Right, right. See you later. I don't necessarily agree with all that. I was just trying to help her with her prediction, and that would seem to help the scenario along.
 
-[00:21:28] Ross Mitchell:  
+[00:21:28] Ross Mitchell (recording):  
 Coast to coast and worldwide on the internet, this is Coast to Coast AM with guest host Art Bell. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint Access number, pressing option five and dialing toll free 800-893-0903. And now sitting in for George Noory. Here is Art Bell.
 
 [00:22:12] Art Bell:  
@@ -1422,7 +1422,7 @@ Why do I think that is? Well, again, I don't want to ruffle any feathers or anyt
 [01:00:11] Art Bell:  
 And scared the hell out of everybody right now. Okay, I got you. Because we've been terrorized. That's how terrorism works, right?  Yeah, but Mama didn't say anything about years.
 
-[01:01:29] Ross Mitchell:  
+[01:01:29] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with guest host Art Bell. To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. And now sitting in for George Noory, here is Art Bell.
 
 [01:02:58] Art Bell:  
@@ -2679,7 +2679,7 @@ Okay, yeah. Basically, my prediction is that we will find the missing 727 from A
 [02:01:15] Art Bell:  
 All right, thank you, Chuck. Thanks a lot. Right, missing 727, and as you know, there is a missing 727 from Africa. It's a very, very, very, very, very serious situation indeed. I mean, where could it be, and what could it be carrying? I heard some kind of worrisome things about the way it was configured when it was taken.
 
-[02:03:09] Ross Mitchell:  
+[02:03:09] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with guest host Art Bell. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. And now sitting in for George Noory, here is Art Bell.
 
 [02:03:55] Art Bell:  
@@ -3081,7 +3081,7 @@ So that's what that's the weird predicament that I'm in, and I feel very awkward
 [02:21:43] Art Bell:  
 Very weird. You shouldn't have even told me that you can't tell me, but I'll put down tsunami anyway. Number 93, actually. A lot of people think tsunami. Is that correct? We shall see. From the high desert, I'm Art Bell.
 
-[02:23:00] Ross Mitchell:  
+[02:23:00] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with guest host Art Bell. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. And now sitting in for George Noory, here is Art Bell.
 
 [02:23:47] Art Bell:  
