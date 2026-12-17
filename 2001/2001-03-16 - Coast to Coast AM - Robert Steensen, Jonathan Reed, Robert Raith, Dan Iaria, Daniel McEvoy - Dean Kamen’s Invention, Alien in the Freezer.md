@@ -833,7 +833,10 @@ It sure is. We're breaking the Ginger or IT story this morning, and before any m
 How you doing on the battle of the bulge out there? Well, I am losing some weight. I had a pretty good bulge. You know what it comes from? It comes from sitting doing a five-hour radio program every night. That's what it comes from, and just relaxing and not exercising. Do you know when you do a sedentary job like this, why you begin to get a belly? Well, mine's receding. Yours can too. Ultimate Slim is a way to do it. Here is what Ultimate Slim does. It increases your metabolism, gets everything going faster. So obviously you burn your fat away into energy. Because you're just even if you're just sitting there, your metabolism is moving faster. It relieves bloating, so the inches disappear around the waistline. It controls your appetite. It even controls sugar cravings. Can you imagine all that? Oh yes, it's in Ultimate Slim, and it can be yours. It's a really, really good guaranteed deal. Here it is. Order two bottles of Ultimate Slim. The next two bottles are free. They all come together. That means you save half off right away. And then finally, it's guaranteed to work. You get your money back. Call 1-800-557-4627. Comes from Great American Products. It's a Ultimate Slim, and you can get it by calling 1-800. Are you writing this down? 557-4627. All right, back now to my current guests, Doctor Jonathan Reed and Robert Raith, gentlemen. Welcome back.
 
 [01:25:40] Jonathan Reed:  
-Thank you, Art. Thank you, Art.
+Thank you, Art.
+
+[01:25:40] Robert Raith:  
+Thank you, Art.
 
 [01:25:41] Art Bell:  
 All right, we've got a gazillion new affiliates out there, a lot of new listeners, a lot of people that have never heard this story. So, rewind your life, Doctor Reed, if you would please. And you were a practicing clinical psychologist for children, correct? And I guess what you were, what out on a weekend hike or vacation or what?
