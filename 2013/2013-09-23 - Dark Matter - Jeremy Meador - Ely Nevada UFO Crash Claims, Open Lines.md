@@ -1318,7 +1318,7 @@ Maybe an eye floater, yeah,
 [02:04:51] Art Bell:  
 Could be. All right. Thank you very much. But what he was really talking about-that's a whole other subject. Rods. Jose Escamilla is a very interesting guy, and he's put together, I think, absolute proof that these rods really do exist. That they are some sort of life form, and they can be photographed. With very high-speed film, and he's got lots and lots of photographs, even video, of rods. There's a particularly impressive one, which occurred in a cave, and these rods were flying all about this cave. It's really amazing. Anyway, listen, we're going to break here. We're in open lines now, and anything you want to talk about is fair game. I'm Art Bell, and this is Dark Matter.
 
-[02:07:29] Ross Mitchell:  
+[02:07:29] Ross Mitchell (recording):  
 Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:07:43] Art Bell:  
@@ -1552,7 +1552,7 @@ All right.
 [02:26:07] Art Bell:  
 That creature or whatever it was saved him. Do I think they're here for that. Generally, I don't know. Wonder if anybody else has had a similar experience. Anybody out there actually been saved by one of these creatures? And again, let us define a shadow person. I know, a chuckle, right? But a shadow person. It begins in the corner of your eye. Almost everybody has had this experience. You're watching. I don't care a computer screen. Some people think actually, looking at a computer screen produces visions of shadow people, and I'll explain why. It has a certain refresh rate. And your eyes and your brain begin to get adjusted to this refresh rate. It's actually flickering. You don't know that. You don't see it, but trust me, it's flickering at a certain rate, and that does something to your brain. It begins to allow you to see something else, and by something else, I mean a movement that occurs in your peripheral vision, one way or the other, one eye or the other, and you see something move quickly across that peripheral vision, not directly. Although there have been certainly sightings of shadow people directly, but these generally are in your peripheral vision, and as for me, I'd soon have them stay there. At any rate, that's what the gentleman is talking about. Pretty scary stuff. Shadow people, peripheral vision. Surely you, you've seen something in the corner of your eye, right? Wonder what it was.
 
-[02:29:40] Ross Mitchell:  
+[02:29:40] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:29:54] Art Bell:  
