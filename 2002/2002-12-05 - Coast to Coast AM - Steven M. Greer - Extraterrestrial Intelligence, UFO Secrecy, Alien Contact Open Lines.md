@@ -281,7 +281,7 @@ Oh definitely.
 [00:20:37] Art Bell:  
 All right. Thank you very much. Well, how about that? All right. Two calls, and what do we have? One who says he basically stake his reputation on theirs, and now this caller who says, uh-uh, I wouldn't say they're friendly at all. We're going to break here at the bottom of the hour, and I continue to have all lines open for those who claim to have had physical contact with alien beings. I'm Art Bell.
 
-[00:22:43] Ross Mitchell:  
+[00:22:43] Ross Mitchell (recording):  
 Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:23:18] Art Bell:  
@@ -683,7 +683,7 @@ Thank you.
 [00:42:08] Art Bell:  
 All right, so much for this hour. We'll be back with Doctor Steven Greer, and we'll do another hour of this toward the end of the program. I'm Art Bell.
 
-[00:43:30] Ross Mitchell:  
+[00:43:30] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:33] Art Bell:  
@@ -785,7 +785,7 @@ Well, people do like a good ghost story and a horror flick, and you know, people
 [01:02:59] Art Bell:  
 Yeah, and I suppose as an emergency room doctor, physician, people don't necessarily remember, you know, when they think of you and what you did to them. They don't remember you fondly necessarily, doctor. Hold on, we'll be right back. I'm Art Bell.
 
-[01:04:29] Ross Mitchell:  
+[01:04:29] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:05:05] Art Bell:  
@@ -949,7 +949,7 @@ Great. Well, thank you so much, Art, and best to you.
 [01:24:33] Art Bell:  
 Good luck, Doctor. And thank you very much for being here. And I really mean good luck because you're brushing up against. Oh, I don't know. You're brushing up against the powers that, if all you say is true, probably would have you squished like a bug. We're going to break here, and when we come back, we're going straight back into open lines, and I'm going to be looking for calls on all my lines from any of you out there that have actually had physical contact with alien beings. As we continue to try to answer the question, friend or foe.
 
-[01:26:14] Ross Mitchell:  
+[01:26:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:27:00] Art Bell:  
@@ -1335,8 +1335,8 @@ Now, why are they here?
 [01:44:54] Art Bell:  
 I don't know. Listen, sir, I'm going to have to run on you. We're at the bottom half hour break here. So you never managed to have sex with one of them, huh? Despite those temptation eyes.
 
-[01:46:29] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[01:46:29] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:47:07] Art Bell:  
 The only calls that we are taking is from those who have had encounters with what they consider to be alien beings. The question, the larger question: Do you consider them to be friend or foe? I'd say so far that we're getting a little more on the side of friend at the moment, but it's a small margin above half. I'd say that's probably the way it's going thus far. We'll dive back in in a moment.
@@ -1772,7 +1772,7 @@ I thank you, and that's all for this hour, folks. We'll be right back. Actually,
 [02:08:00] Art Bell:  
 Now there are some aliens I'd like to meet.
 
-[02:08:04] Ross Mitchell:  
+[02:08:04] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:08:45] Art Bell:  
@@ -2252,7 +2252,7 @@ Oh yeah.
 [02:26:34] Art Bell:  
 Yes. All right. That's all I wanted to know. He felt love. The little ones and the big ones. He felt love. Good morning. I'm Art Bell.
 
-[02:28:13] Ross Mitchell:  
+[02:28:13] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:28:47] Art Bell:  
@@ -2642,7 +2642,7 @@ Yes, yes.
 [02:44:41] Art Bell:  
 Because why? You-
 
-[02:44:42] Ross Mitchell:  
+[02:44:42] Ross Mitchell (recording):  
 West of the Rockies, call toll-free 1-800-618-8255.
 
 [02:44:48] Art Bell:  
