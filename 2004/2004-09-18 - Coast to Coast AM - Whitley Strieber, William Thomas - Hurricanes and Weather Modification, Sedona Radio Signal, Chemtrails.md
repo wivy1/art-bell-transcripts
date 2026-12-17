@@ -1008,7 +1008,7 @@ That's right.
 What a name! That's a cool name. So, what is this book all about?
 
 [02:01:16] William Thomas:  
-Okay, this book is the history of weather modification and a detailed look at the three hurricanes we've been discussing tonight. I've been working day and night for the past few weeks putting this out. This will be available as an audio download, a narrated download with photographs on the net. Please check back, folks, on my website `willthomas.net` later on next week and check out this new book. Or if you like, call this number one eight six six four seven zero zero seven four zero. Quickly one eight six six four seventy zero seven forty, and they'll put you on a list, and we will contact you when this is available.
+Okay, this book is the history of weather modification and a detailed look at the three hurricanes we've been discussing tonight. I've been working day and night for the past few weeks putting this out. This will be available as an audio download, a narrated download with photographs on the net. Please check back, folks, on my website `willthomas.net` later on next week and check out this new book. Or if you like, call this number 1-866-470-0740. Quickly one eight six six four seventy zero seven forty, and they'll put you on a list, and we will contact you when this is available.
 
 [02:02:01] Art Bell:  
 And you're telling me the Imperfect Storm includes information about the last three hurricanes we just had.
