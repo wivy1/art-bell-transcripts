@@ -1092,10 +1092,10 @@ Yes. Hello. How are you gentlemen doing?
 Quite well, sir. Thank you.
 
 [02:12:22] Caller 9:  
-Thank you. I have a theory to add to the discussion of mass conscious, and if it is in fact an energy like we think of other energies, you were talking earlier a bit on the localization of these random generators, and if they in fact, or if in fact the phenomenon that's going on is that, but you guys pretty much have stated it, but I believe this energy, this mass conscious energy, undergoes an inverse square law, like how light energy is more prominent at source and it spreads out and dissipates at greater distances. And I don't, I
+Thank you. I have a theory to add to the discussion of mass conscious, and if it is in fact an energy like we think of other energies, you were talking earlier a bit on the localization of these random generators, and if they in fact, or if in fact the phenomenon that's going on is that, but you guys pretty much have stated it, but I believe this energy, this mass conscious energy, undergoes an inverse square law, like how light energy is more prominent at source and it spreads out and dissipates at greater distances.
 
 [02:13:03] Art Bell:  
-Don't think that's true, Doctor. You know, in a traditional transmitter, like a AM or an FM transmitter, what that caller said is certainly true. It's very very strong at the source and then spreads out and becomes measurably weaker as it covers more geography. That does not seem to be true, or does it?
+And I don't, I don't think that's true, Doctor. You know, in a traditional transmitter, like a AM or an FM transmitter, what that caller said is certainly true. It's very very strong at the source and then spreads out and becomes measurably weaker as it covers more geography. That does not seem to be true, or does it?
 
 [02:13:25] Dean Radin:  
 Well, it's an interesting question because there is some evidence that these effects drop off with distance, and I actually, yeah, I actually discuss that evidence in Entangled Minds because while it is very clear that something like remote viewing can work over distance of the planet, well, radio can work across the distance of the planet as well. You know, there are ways of getting signals in very far distances, and the fact is that we really haven't tested the non-locality beyond from about here to halfway to the moon, which is about as far as we've gone. When Edgar Mitchell did a test from the coming back from the moon,
