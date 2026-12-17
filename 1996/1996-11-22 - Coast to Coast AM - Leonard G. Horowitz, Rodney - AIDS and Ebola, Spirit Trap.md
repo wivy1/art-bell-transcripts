@@ -1319,22 +1319,22 @@ The only thing I can think in relation to that of how I could possibly have gott
 It's. Are you suffering from fatigue? Yes,
 
 [01:41:41] Caller 7:  
-I had been. Sounds
+I had been.
 
 [01:41:43] Leonard G. Horowitz:  
-Like a part of a chronic fatigue picture, which is associated with Epstein-Barr virus. And yes, indeed, again, I would think vaccine contamination, and I would think I know, as I show you in the book Emerging Viruses, AIDS, and Ebola, that it was the Epstein-Barr virus and Burkitt's lymphoma and non-Hodgkin's lymphoma that they were studying specifically in Central Africa. That was one of the earliest things that they were studying, and I'm clear that those things continue to break out of their labs.
+Sounds like a part of a chronic fatigue picture, which is associated with Epstein-Barr virus. And yes, indeed, again, I would think vaccine contamination, and I would think I know, as I show you in the book Emerging Viruses, AIDS, and Ebola, that it was the Epstein-Barr virus and Burkitt's lymphoma and non-Hodgkin's lymphoma that they were studying specifically in Central Africa. That was one of the earliest things that they were studying, and I'm clear that those things continue to break out of their labs.
 
 [01:42:15] Caller 7:  
 Right. I know I did some research on that as far as that goes. Do they have any information on whether Epstein Barr virus is present, the actual virus present before someone is diagnosed with the lymphoma?
 
 [01:42:28] Leonard G. Horowitz:  
-Yes, that is. That's what their theory was as early as the late 50s already, and I think that that has been the association that's that's written up in all all the medical textbooks. Okay.
+Yes, that is. That's what their theory was as early as the late 50s already, and I think that that has been the association that's that's written up in all all the medical textbooks.
 
 [01:42:41] Caller 7:  
-All
+Okay.
 
 [01:42:42] Art Bell:  
-Right. Thank you very much. Have a good morning, West of the Rockies. You're on the air with Dr. Leonard Horowitz. Hi.
+All right. Thank you very much. Have a good morning, West of the Rockies. You're on the air with Dr. Leonard Horowitz. Hi.
 
 [01:42:47] Caller 8:  
 Hi, Art. Hi, Dr. Horowitz.
@@ -3258,10 +3258,10 @@ All right, hold on, please, Rodney. Hang in there. We'll be right back. Rodney h
 Yes, I have two serious questions to ask Rodney, but before I ask them, and I hope he's honest when he answers them, I must continue on just for a minute about the Sidoni. They are the Phoenicians. Homer called them the Phoenicians, but he mentioned that they themselves have a name for themselves, the Sidoni. And you have been talking about Sidonia on your shows every now and then. It's very interesting. In any event, they are apparently a very intelligent tribe that came up with our alphabet.
 
 [02:49:56] Art Bell:  
-All
+All right.
 
 [02:49:57] Caller 24:  
-Right. About thousand seven hundred before.
+About thousand seven hundred before.
 
 [02:49:58] Art Bell:  
 All right, sir. But that may or may not relate to what. Well,
