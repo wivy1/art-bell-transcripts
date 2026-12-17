@@ -932,10 +932,10 @@ Right.
 And when we got the horizontal equipment on site here two weeks ago, we realized how we had made a terrible blunder in picking the site to open the cave that we did, because everything was true about the door that we had chosen, with the exception that it had blown the smithereens, and the interior of it was debris laden all the way down through the staircase. So there was no passageway, and there was no reasonable time frame to excavate that out. So what we did is we went back. This cavern is really about 520. It's an inverted V shape, and by the way, that picture is on your website.
 
 [01:12:39] Art Bell:  
-Okay, I'm looking at any number of photographs, and I just wouldn't start at the beginning because that's where everybody's going to start, folks. To see the photographs we're about to talk about, go to `artbell.com` under program tonight's guest info. Click on that. When you do, you'll see the name Glenn Kimball. Below that, you'll see photos. A link that says photos of artifacts and analysis. Click on that and follow along with us. These claim to be from the cave in Illinois. Now,
+Okay, I'm looking at any number of photographs, and I just wouldn't start at the beginning because that's where everybody's going to start, folks. To see the photographs we're about to talk about, go to `artbell.com`. Under Program, Tonight's Guest Info, click on that. When you do, you'll see the name Glenn Kimball. Below that, you'll see photos, a link that says “Photos of Artifacts and Analysis.” Click on that and follow along with us. These claim to be from the cave in Illinois.
 
 [01:13:15] Glenn Kimball:  
-These are artifacts that are either held by Wayne May or myself, or by the local collectors. So when you say nobody in the town knows what we're talking about, someone's giving you a little bit of bent poop here because there are people who have collections all over the place.
+Now, these are artifacts that are either held by Wayne May or myself, or by the local collectors. So when you say nobody in the town knows what we're talking about, someone's giving you a little bit of bent poop here because there are people who have collections all over the place.
 
 [01:13:33] Art Bell:  
 Well, let's put it this way: it's not front page news in that town, so a lot of people don't know about it. All right, now look. Let's take this first photograph. What have we got here? This I can't even. What is this?
@@ -1010,7 +1010,7 @@ I can.
 Yeah. These people. I'll tell you the story. We're putting the pieces of the story together this way. If you go to the very last page, and I apologize, these are not in order, and we probably haven't rehearsed this well enough. But the very last picture on this, on these three segments of photographs, is another black figure who is wearing a very typical headdress, a very dated headdress. This stone that this headdress that he is wearing is a of a Moorish sailor off the northern coast of Africa in the first right? So, in other words, the headdress is absolutely critical in dating the people who were inside this cave.
 
 [01:16:38] Art Bell:  
-Well, now I'm looking at the first photograph in on the second page, and it looks like somebody holding a staff of some sort.
+Well, now I'm looking at the first photograph on the second page, and it looks like somebody holding a staff of some sort.
 
 [01:16:47] Glenn Kimball:  
 Okay, now that that one's not the one.
@@ -1037,7 +1037,7 @@ Okay, and you go to the very bottom.
 Boy, a lot of photographs here.
 
 [01:16:58] Glenn Kimball:  
-You go to the very bottom, and you'll see a another black stone.
+You go to the very bottom, and you'll see another black stone.
 
 [01:17:01] Art Bell:  
 Oh, okay, I'm there.
@@ -1055,7 +1055,7 @@ That is a very, very typical headdress. Now, these are sailing headdresses. Thes
 Of course,
 
 [01:17:27] Glenn Kimball:  
-They were coliseums on the northern coast of Africa in the first century. Now, obviously, the ones in Gladiator were at the time of Marcus Aurelius in 125 AD, 124 AD, roughly. But these sailors were just being phased out at that particular moment of time. And you notice in the movie Gladiator too that they also had a one of the characters was a Moorish sailor. And if you look very closely, you'll see some of these kinds of headdresses there as well.
+They were coliseums on the northern coast of Africa in the first century. Now, obviously, the ones in Gladiator were at the time of Marcus Aurelius in 125 AD, 124 AD, roughly. But these sailors were just being phased out at that particular moment in time. And you notice in the movie Gladiator too that they also had a one of the characters was a Moorish sailor. And if you look very closely, you'll see some of these kinds of headdresses there as well.
 
 [01:17:55] Art Bell:  
 Okay, and again, all of these thus far have come from people in the area who received these from whoever removed them from the cave.
