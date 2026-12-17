@@ -1605,25 +1605,25 @@ Way, yes.
 But that's not the real problem. The real problem has what's already happened, and it's very sad. The Ukrainian people are a wonderful people. They're very strong, very tough, and very smart, and yet they've had a horrendous Situation to deal with because this stuff has gone into the water table. It's gone to the farming situation. It's appearing in milk. It's appearing in their fruits and vegetables. You know, hundreds of miles away, they're still getting, you know, readings off the scale, and so the results are cancers and immune deficiencies like AIDS, as it were, caused by the radiation in some context.
 
 [01:58:04] Art Bell:  
-Well, it's been a lot of years now. Do we have any estimates, or has it all been hushed up of the reality of how many deaths it's caused, how many cancers? Yeah, yeah, it's
+Well, it's been a lot of years now. Do we have any estimates, or has it all been hushed up of the reality of how many deaths it's caused, how many cancers?
 
 [01:58:15] Charles Ostman:  
-A good question because it's very complicated. The politics was very complicated, and I'm not qualified to go into detail about Ukrainian politics. But there's a lot of concern about panic and about. I mean, the Ukrainian economy has had a really tough time, and so the last thing they want to do is broadcast how serious the circumstance really is because they're trying to attract investment
+Yeah, yeah, it's a good question because it's very complicated. The politics was very complicated, and I'm not qualified to go into detail about Ukrainian politics. But there's a lot of concern about panic and about. I mean, the Ukrainian economy has had a really tough time, and so the last thing they want to do is broadcast how serious the circumstance really is because they're trying to attract investment.
 
 [01:58:35] Art Bell:  
-And right you
+And right.
 
 [01:58:36] Charles Ostman:  
-Know so I mean it's complicated there there is no clear answer for that it's not good I can say that much and so should we be looking at something like that here well to take a place like Yucca Mountain which is right near where you are I know the area well and say okay this is safe there's no damage or potential or whatever is ludicrous I I don't know where you could put this stuff that would be safe you're right we don't have a ten years in ten thousand year period of history where anything's been stable for that long that's a question that I'm not sure I have an answer
+You know, so, I mean, it's complicated. There, there is no clear answer for that. It's not good, I can say that much. And so should we be looking at something like that here? Well, to take a place like Yucca Mountain, which is right near where you are, I know the area well, and say, okay, this is safe, there's no damage or potential or whatever, is ludicrous. I, I don't know where you could put this stuff that would be safe. You're right. We don't have a ten years in ten thousand year period of history where anything's been stable for that long. That's a question that I'm not sure I have an answer for.
 
 [01:59:06] Art Bell:  
-For or can give
+Or can give.
 
 [01:59:07] Charles Ostman:  
-Or can give yeah
+Or can give, yeah.
 
 [01:59:08] Art Bell:  
-All right a few questions we're going to start peppering you with questions wildcard line you're on the air with Charles Ostman. Good morning.
+All right, a few questions. We're going to start peppering you with questions. Wildcard line, you're on the air with Charles Ostman. Good morning.
 
 [01:59:17] Caller 14 (Clint):  
 Hello, Mister Bell. Hi. I just want to say that I've enjoyed your show for many years, and I really appreciate your show.
