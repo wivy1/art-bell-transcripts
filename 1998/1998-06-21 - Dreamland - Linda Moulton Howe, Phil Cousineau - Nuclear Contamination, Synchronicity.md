@@ -179,7 +179,7 @@ God bless.
 And so, there you have it, folks. We'll be right back.
 
 [00:18:46] Ross Mitchell:  
-The Kingdom of Nye, this is Dreamland with Art Bell.
+From the Kingdom of Nye, this is Dreamland with Art Bell.
 
 [00:19:00] Art Bell:  
 Indeed, it is, and Phil Cousineau, who has written a book called Soul Moments: Marvelous Stories of Synchronicity. Something we've talked about so many times on this program, synchronicity. I will be my guest coming up in a moment. Well, Phil, welcome to the program.
