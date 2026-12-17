@@ -1550,7 +1550,7 @@ Right.
 So since 1980, Art, we've had the Dow gain twelvefold. We've seen real estate go up sixfold, and we have gold selling at half its 1980-'81 $880 peak. Right. Silver is selling for one-eighth of its $50 peak.
 
 [02:04:42] Art Bell:  
-Mm hmm. So, but that doesn't make sense. All of that you just described does not make sense. If there are enough insiders at least aware of the situation, you would think the price gold would be on the rise.
+Mm hmm. So, but that doesn't make sense. All of that you just described does not make sense. If there are enough insiders at least aware of the situation, you would think the price of gold would be on the rise.
 
 [02:04:56] Joseph Meyer:  
 Well, I think the price of gold has been artificially held down.
@@ -1688,7 +1688,7 @@ Well, I think the market here, quite frankly, is very overvalued, and I think if
 Good Lord, and you think that could happen by?
 
 [02:20:47] Joseph Meyer:  
-Well, I think once we get past the election, Art, and I think quite frankly, the Fed stops pumping money into the economy. We've had more liquidity come into this market than ever before. Again going back as I'm sure you recall, Nixon closed the gold window in 1971 when the French were trying to convert dollars into gold. When we were running the printing presses to try to pay for Vietnam, so I think we're getting to the point where the Fed just can cannot keep running the printing presses because eventually we're going to see hyperinflation.
+Well, I think once we get past the election, Art, and I think quite frankly, the Fed stops pumping money into the economy. We've had more liquidity come into this market than ever before. Again going back as I'm sure you recall, Nixon closed the gold window in 1971 when the French were trying to convert dollars into gold. When we were running the printing presses to try to pay for Vietnam, so I think we're getting to the point where the Fed just cannot keep running the printing presses because eventually we're going to see hyperinflation.
 
 [02:21:25] Art Bell:  
 And all of this could manifest over what period of time?
@@ -1721,7 +1721,7 @@ Oh, well, that's a good question, actually, in itself. If you're going to, for e
 I think it would be a combination of all of those, and I think, quite frankly, it would be prudent to have 10% of a portfolio in the precious metals. I think it would be equally prudent to have a minimum of one year's living expenses in a savings account. I know that's probably impossible for a lot of people, but we very well could be looking at 12 to 24 months in some pretty difficult times.
 
 [02:23:04] Art Bell:  
-Yes. All right. Here's somebody in L.A. who says, you know, he meaning you, you're crazy. I just refinanced the mortgage on my five-bedroom, million-dollar house here in LA at 4.625% on $160,000 balance. My payment is $1,269 on a 15-year term. My daughter, on the other hand, rents a tiny two-bedroom house with a crooked floor and no screens for two grand a month. Right. So you were talking about selling homes and going out and renting. This person is saying, well, the rental market isn't so hot here either, or maybe it's worse.
+Yes. All right. Here's somebody in L.A. who says, you know, he meaning you, you're crazy. "I just refinanced the mortgage on my five-bedroom, million-dollar house here in LA at 4.625% on $160,000 balance. My payment is $1,269 on a 15-year term. My daughter, on the other hand, rents a tiny two-bedroom house with a crooked floor and no screens for two grand a month." Right. So you were talking about selling homes and going out and renting. This person is saying, well, the rental market isn't so hot here either, or maybe it's worse.
 
 [02:23:44] Joseph Meyer:  
 Well, he's absolutely right. We have not seen rental prices pull back, Art, and these landlords are still getting very high rents from these prospective tenants. But if I'm right on the economy, and the economy continues to weaken. We're going to see these landlords having trouble collecting the rent that they're currently asking, because people are just going to not be able to have that disposable income to pay the rent. Now, getting back to this gentleman with this home in California, I realize that this is the strongest market in the country. I realize he has significant equity in the home, but I think you've got to prepare and you've got to think of the day when these homes stop appreciating and when they start to go down. I think because they're so inflated, they could fall an awful lot.
@@ -1778,7 +1778,7 @@ There's no rhyme or reason in terms of looking at the numbers, and I've got the 
 Yes.
 
 [02:28:02] Caller 13:  
-Now I'm also in Alberta. We're the energy capital of North America. Yes. Got all kinds of oil exploration that's going on here, and what I'm seeing up here doesn't relate into the numbers either. And any type of modeling you try to do now, you can't go by it. And we're so, I guess, depend on information and data, but you start running these things, and it shows clearly to me that there's something behind all this stuff.
+Now I'm also in Alberta. We're the energy capital of North America. We've got all kinds of oil exploration that's going on here, and what I'm seeing up here doesn't relate into the numbers either. And any type of modeling you try to do now, you can't go by it. And we're so, I guess, depend on information and data, but you start running these things, and it shows clearly to me that there's something behind all this stuff.
 
 [02:28:27] Art Bell:  
 Basically, you're saying you can't model because the numbers are cooked.
@@ -1901,7 +1901,7 @@ So that's a yes, ma'am. Yes. And the first part of the question about the cash a
 Well, I think Warren Buffett, as I said, is a very astute investor, and I think he has his eye on certain companies that he would like to buy, certainly at much more reasonable levels. He is short the dollar, but he is long the other foreign currencies that I had mentioned earlier. I believe he's long the Canadian dollar, New Zealand dollar, Australian dollar. So he's hedging his bet, Art, by being short the dollar and long these stronger currencies.
 
 [02:37:35] Art Bell:  
-You know, a year and a half ago, Joseph had some friends who were thinking of selling and moving to Vancouver. Vancouver was a boy. I'll tell you what, it was good idea. It was a very attractive prospect, certainly at that point. But then the dollar began to weaken severely against the Canadian dollar, and all of a sudden they're not as anxious to go.
+You know, a year and a half ago, Joseph, I had some friends who were thinking of selling and moving to Vancouver. Vancouver was a boy. I'll tell you what, it was good idea. It was a very attractive prospect, certainly at that point. But then the dollar began to weaken severely against the Canadian dollar, and all of a sudden they're not as anxious to go.
 
 [02:37:58] Joseph Meyer:  
 No.
