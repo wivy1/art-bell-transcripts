@@ -1271,7 +1271,7 @@ Yeah. Okay. I've already got you. I've got a a question for you, sir. Sure. Yes.
 [01:00:32] Unknown Speaker 5:  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[01:00:44] Art Bell:  
+[01:00:44] Art Bell (recording):  
 This is Art Bell, host of Coast to Coast AM. We focus on unscreened callers and interview people covering areas most talk show hosts wouldn't touch with a forty-foot pole. So if you're ready for something very out of the ordinary, well then be here for Coast to Coast AM with me, Art Bell. It's the hottest show of its kind on radio. It examines two areas of human experience at the edge, two questions that demand a hearing: Is there life after death, and are we alone in the universe? I'm Art Bell. The program is Dreamland.
 
 [01:01:29] Ross Mitchell:  
