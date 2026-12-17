@@ -317,10 +317,10 @@ The fourth one are the crop circles, and the crop circles are warnings to us as 
 All right. Well, I'll accept all that as certainly one reason or four reasons, if you will, why we may not be here, but we may be here too. I mean, history is on our side in terms of longevity. I'm not saying that civilizations have not come and gone. I'm not saying all the warning signs are there that we ours may not be gone by then, but the odds are on our side now. What kind of world will we have in 2051? I guess that's what we're considering with our headlines, isn't it? What kind of world will it be? Here's another one: Florida to be readmitted to union. Plague of spotted owls threatens crops, livestock. Wildcard line, you're on the air.
 
 [00:28:11] Caller 6 (Dan):  
-Hi, I'm calling from Dartmouth, Nova Scotia, Dan.
+Hi, I'm calling from Dartmouth, Nova Scotia. It's Dan.
 
 [00:28:14] Art Bell:  
-Oh, hi Dan, way out there, huh?
+Oh, hi, Dan. Way out there, huh?
 
 [00:28:16] Caller 6 (Dan):  
 Way up here. I called you there last week, and I got some other things I wanted to say. I'll save for another call. This time, I'm just wanting to make an appeal. You recall I mentioned to you that CJCH here is no longer going to be carrying you. It's going to become a 24-hour sports channel.
@@ -341,7 +341,7 @@ Exactly.
 Whereas they could carry us live and carry sports the rest of the time. So the appeal would be to have people call up and say, "Hey, we don't want it 24 hours a day. Sports are fine. Give us something else at night."
 
 [00:29:02] Caller 6 (Dan):  
-Exactly. I called the station and I complained, and I got a voicemail, and I didn't get a call back. So I wanted to ask if there's any other listeners out there from the Greater Halifax Metro area, and I know there's a few that called because the receptionist told me there's been a few, but more should call in because we hate to lose you. It's like a bastion of freedom we're going to lose here. So-
+Exactly. I called the station and I complained, and I got a voicemail, and I didn't get a call back. So I wanted to ask if there's any other listeners out there from the greater Halifax metro area. And I know there's a few that called because the receptionist told me there's been a few. But more should call in because we hate to lose you. It's like a bastion of freedom we're going to lose here. So-
 
 [00:29:23] Art Bell:  
 Flood the radio station.
@@ -368,7 +368,7 @@ All right. Well, call now, folks in Nova Scotia. Save us. Save the program. All 
 Thank you.
 
 [00:29:47] Art Bell:  
-Thank you very much. Take care. How many? How much sports can anybody handle? What are they going to talk about at two o'clock in the morning? A hockey game at two a.m.? I don't think so. East of the Rockies, you're on the air. Hi. Hi. Hi. Extinguish thy radio.
+Thank you very much. Take care. How many? How much sports can anybody handle? What are they going to talk about at 2 o'clock in the morning? A hockey game? At 2 a.m.? I don't think so. East of the Rockies, you're on the air. Hi. Hi. Hi. Extinguish thy radio.
 
 [00:30:06] Caller 7:  
 Okay.
@@ -383,7 +383,7 @@ Just outside of Pittsburgh, Pennsylvania.
 Ah, yes.
 
 [00:30:21] Caller 7:  
-What is question I'd like to ask you, Art?
+First question I'd like to ask you, Art.
 
 [00:30:24] Art Bell:  
 Yes.
@@ -425,10 +425,10 @@ Yeah. Well, anyway, I looked on your website and looked at the pictures that you
 Yes.
 
 [00:32:11] Caller 7:  
-And I couldn't determine from those pictures, anything different than what I'd seen when I was younger. Boy, I could.
+And I couldn't determine from those pictures anything different than what I'd seen when I was younger.
 
 [00:32:19] Art Bell:  
-Now, I am a baby boomer. I was born in '45. But contrast.
+Boy, I could. Now, I am a baby boomer. I was born in '45. But contrast.
 
 [00:32:24] Caller 7:  
 No no no no no. You're- if you were born in '45. I'm pre baby boom. Yeah, unless you were.
