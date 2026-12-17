@@ -288,10 +288,10 @@ Don't know about the SciTech work. To be honest with you, I haven't researched t
 Specifically. I just meant as a general rule. Have you also heard this? Well,
 
 [00:26:21] Dr. Brian O'Leary:  
-I have kind of tangentially, but again, I'm not a really a real expert in remote viewing. I had my own remote viewing experience, which which then triggered this this whole new paradigm of science for me and made me just totally change my life. And that's that was my purpose of pointing that out. But I would check that out with Ingo Swann or some of the real experts in that area. Well,
+I have kind of tangentially, but again, I'm not a really a real expert in remote viewing. I had my own remote viewing experience, which which then triggered this this whole new paradigm of science for me and made me just totally change my life. And that's that was my purpose of pointing that out. But I would check that out with Ingo Swann or some of the real experts in that area.
 
 [00:26:47] Art Bell:  
-He clearly said we are not alone.
+Well, he clearly said we are not alone.
 
 [00:26:51] Dr. Brian O'Leary:  
 That's great. I think that that's another then thread, at least, of evidence. You you can't of course give a hundred percent certainty. I'm a I basically it's interesting because a lot of people think that the claims I make are far out, but not really because I'm a very, very cautious scientist basically, and I, I seek the scientific method wherever possible to attack questions.
@@ -372,10 +372,10 @@ Correct.
 And of course, there have been allegations that perhaps NASA actually did get pictures, but was covering them up, and other allegations that well, maybe there's there's some alien activity around Mars because Phobos Two of the Soviet Union also failed when it got to Mars. So there are a number of speculations, but that's the realm of speculation. The realm of solid research suggests very strongly that these objects are artificial constructions, and if they are, obviously this is an extremely important element in the whole search for extraterrestrial intelligence. And the fact that NASA has been stonewalling this through the years was very eloquently stated in a report by Professor Emeritus Philosophy Stanley McDaniel at Sonoma State University, and he wrote what's called the McDaniel Report. And he looked at what scientists call the or philosophers call the epistemology, fancy word that basically means how do we know what we know behind investigations into these features. And he became very surprised to find that the responsible outside investigations that some of us had carried out through the years were in the peer-reviewed literature, were certainly far more solidly based scientifically than the allegations against and the ridicule, the obfuscation, the propaganda issued by NASA and by Carl Sagan on these things. Carl wrote an article in Parade magazine. He seems to like to do that. In this particular one, a number of years ago, one of the pictures of the face appears to have been doctored from its original version, which really, you know, this really gets me concerned because these are the people I used to work with, and I thought scientists were totally honest in their approach to scientific questions.
 
 [00:39:35] Art Bell:  
-Richard C. Hoagland's work is based on something that he calls tetrahedral physics. Now, do examined that? Have you looked at that? I
+Richard C. Hoagland's work is based on something that he calls tetrahedral physics. Now, do examined that? Have you looked at that?
 
 [00:39:48] Dr. Brian O'Leary:  
-Haven't, to be honest with you. You know, each of these subjects could take a scientist months to do. So I have to make my choices, and it's very difficult to do so. I do know one thing is that Dick Hulman. I admire his work a lot. He's an excellent speaker, and I think he has a lot of very valid points to raise. However, sometimes arguments based on geometry or latitudes and that kind of thing, I think, need tighter criteria to pin it down. If you know what I mean. All
+I haven't, to be honest with you. You know, each of these subjects could take a scientist months to do. So I have to make my choices, and it's very difficult to do so. I do know one thing is that Dick Hulman. I admire his work a lot. He's an excellent speaker, and I think he has a lot of very valid points to raise. However, sometimes arguments based on geometry or latitudes and that kind of thing, I think, need tighter criteria to pin it down. If you know what I mean. All
 
 [00:40:14] Art Bell:  
 Right. Well, then let's let us skip then quickly to the moon. He has said has photographs that he claims show shards and what he claims may even be old buildings or cities on the moon.
