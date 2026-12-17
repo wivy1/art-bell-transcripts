@@ -203,7 +203,7 @@ That there is a. He says they. Let's see, where are we here?
 Apologize for the delay.
 
 [00:13:25] Richard C. Hoagland:  
-These data are released and available for interpretation by the FACETS members, they were so recently acquired from the MGS that there may have appeared to have been a delay in their release, but this is not the case. When an image is acquired of Mars, it must be relayed to Earth by a specific process, and when reconstructed on the ground before it can be posted on a public website.
+These data are released and available for interpretation by the FACETS members. They were so recently acquired from the MGS that there may have appeared to have been a delay in their release, but this is not the case. When an image is acquired of Mars, it must be relayed to Earth by a specific process and then reconstructed on the ground before it can be posted on a public website.
 
 [00:13:50] Art Bell:  
 Right.
@@ -299,7 +299,7 @@ I think the NASA letter also indicates what the division is, and on the second p
 Isn't it something? They don't characterize the photographs in any way, so we can't even take any hints from that, can we?
 
 [00:17:23] Richard C. Hoagland:  
-Well, no. Wait a minute. In, on the bottom of the first page, he says the newly released Cydonia observations reveal an intriguing mesa-like feature, not unlike those found in the southwestern USA, with geological features that can be attributed to processes observed in multiple areas on Mars, in which isolated topographic features (remnants) have been observed.
+Well, no. Wait a minute. In, on the bottom of the first page, he says, "The newly released Cydonia observations reveal an intriguing mesa-like feature, not unlike those found in the southwestern USA, with geological features that can be attributed to processes observed in multiple areas on Mars, in which isolated topographic features (remnants) have been observed."
 
 [00:17:46] Art Bell:  
 Remnants,
@@ -335,7 +335,7 @@ Yeah, well, it's a long ways. In this case, the new observations have been publi
 Read the next sentence, because I think that's pretty significant.
 
 [00:18:24] Richard C. Hoagland:  
-Well, I'll get that in a second. But on the one hand, he's saying this is just a mesa. On the other hand, they're acknowledging it's an enigmatic landform. You can't have it both ways. Either you know what it is, you don't know what it is. If you know what it is, it's not enigmatic.
+Well, I'll get that in a second. But on the one hand, he's saying this is just a mesa. On the other hand, they're acknowledging it's an enigmatic landform. You can't have it both ways. Either you know what it is or you don't know what it is. If you know what it is, it's not enigmatic.
 
 [00:18:38] Art Bell:  
 Well, it's just a Mars mesa with a Mars past president's face carved in it.
