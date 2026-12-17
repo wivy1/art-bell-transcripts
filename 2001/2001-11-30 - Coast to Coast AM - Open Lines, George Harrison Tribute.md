@@ -1315,7 +1315,7 @@ Hi, Art. Yes. This is Sarah Jane from the Appalachian Mountains of Virginia.
 Sarah Jane, how are you?
 
 [01:26:59] Caller 21 (Sarah Jane):  
-Just great. It's a thrill to talk to you, and been listener since 1996.
+Just great. It's a thrill to talk to you, and I've been a listener since 1996.
 
 [01:27:04] Art Bell:  
 A while now.
@@ -1327,13 +1327,13 @@ Yeah, so I've been through a lot.
 Actually, you're right. You have.
 
 [01:27:11] Caller 21 (Sarah Jane):  
-And I just love your show, and I just had I just have to say that I had the best laugh the way J.C. and you go after each other.
+And I just love your show, and I just had... I just have to say that I had the best laugh the way J.C. and you go after each other.
 
 [01:27:24] Art Bell:  
-J.C. is he's cut from a different cloth.
+J.C. is... he's cut from a different cloth.
 
 [01:27:28] Caller 21 (Sarah Jane):  
-Well, I just he just gave I mean we just had the best laugh, and that's what you know. I love you. I love J.C. You know.
+Well, I just... he just gave... I mean, we just had the best laugh, and that's what, you know... I love you. I love J.C. You know.
 
 [01:27:35] Art Bell:  
 Well, you have to understand that J.C. is serious. I believe that, and
@@ -1513,7 +1513,7 @@ I think that we would be really, really amazed. I think that we, I think that it
 Right. I think the power of that secret would be there, along with a lot more.
 
 [01:37:38] Caller 23 (Scott):  
-I agree. I think that they might even have some kind of sort of like a time capsule, and this is why we built them. This is why we put them right here because everything I've seen the stories about how it's everything's true north and it has pi in it before pi was supposed to be available.
+I agree. I think that they might even have some kind of sort of like a time capsule saying, "This is us. This is why we built them. This is why we put them right here," because everything... I've seen the stories about how it's... everything's true north and it has pi in it before pi was supposed to be available.
 
 [01:37:55] Art Bell:  
 Oh, you can go on and on. On and on, right?
