@@ -1203,7 +1203,7 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 [01:40:57] Art Bell:  
 Now I want you to listen to the words here. This was said yesterday to be anti-family values. My wife pointed out earlier. If you listen to what she says, she says boyfriend, not husband. I repeat again. This is from my wife. She says boyfriend, not husband.
 
-[01:41:20] Unknown Speaker 5:  
+[01:41:20] Unknown Speaker 5 (recording):  
 I don't care about my boyfriend, the boy whose name is Victorino. I don't want him, can't stand him. He was no good, so I. Now come on. What was I supposed to do? He was out of town, and his two friends were so fine.
 
 [01:41:38] Art Bell:  
