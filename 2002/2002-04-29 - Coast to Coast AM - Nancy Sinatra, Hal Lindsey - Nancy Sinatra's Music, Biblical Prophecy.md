@@ -8,7 +8,7 @@
 Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:02:11] Art Bell:  
-And I open tonight with this song. Sometimes you fall in love all over again, and then you really fall hard. I began playing this as a piece of bumper music. Oh, I don't know, maybe the better part of a year ago now, and I just fell in love with it. It fit in with the program so well. I just fell in love all over again, and then everybody in my audience did too. I started getting thousands of emails. What is that Phaedra song? What is that Phaedra song? Well, it's Nancy Sinatra and Lee Hazlewood, and tonight Nancy Sinatra is here in the first hour, followed by the way by Hal Lindsey in the next hour. Nancy has achieved a 30-year-plus legacy in rock and roll, created the platform for contemporary rebel chicks like Alanis Morissette, Sheryl Crow, Deborah Harry, and many more. Songs like "So Long, Babe," "How Does That Grab You, Darling," "These Boots Are Made for Walkin'" helped Nancy change forever the image of women in rock. Indeed, "Boots" went to number one, "Sugar Town" number four, "How Does That Grab You" number seven. Perpetuated the theme of independence and free thinking, appealed to young women as well as men. Nancy recorded the title song for the James Bond movie "You Only Live Twice." Remember that, which became an anthem for many who still request it whenever she performs today. Her legendary number one record with her father, "Somethin' Stupid," is always on the best of lists, as are many of her duets with her mentor producer Lee Hazlewood: Jackson, Some Velvet Morning, Sand, Summer Wine. I play Summer Wine a lot too. In the liner notes of Nancy's Sugar album, Lee Hazlewood tried to explain the dichotomy of the woman-child figure that seemed to capture so many hearts. He's called her a girl and a woman, who is quiet and noisy, square and hip. That's quite a combination. The core of her band, some of whom still perform with her, that's amazing enough, huh? Was the world-famous Wrecking Crew, L.A.'s finest rhythm section, who also worked with the Beach Boys, the Righteous Brothers, and Phil Spector. Other producers Nancy considers herself very fortunate to have worked with are Don Costa, Bones Howe, Snuff Garrett, Charles Calello, Jimmy Bowen, Tutti Camarata, L. Russell Brown, Billy Strange, Duane Eddy. Ay ay ay. She's written two books about her legendary father, with the hope of setting the record straight about his life. Raised two daughters. Is very politically active towards American veterans, who are very dear to her since her U.S. tour of Vietnam during the war, which I'll never forget. Coming up in a moment, Nancy. You know, I would describe "Some Velvet Morning" as almost mystical. That's the way it hit me anyway, and hit so much of my audience. Nancy Sinatra, welcome to the program.
+And I open tonight with this song. Sometimes you fall in love all over again, and then you really fall hard. I began playing this as a piece of bumper music. Oh, I don't know, maybe the better part of a year ago now, and I just fell in love with it. It fit in with the program so well. I just fell in love all over again, and then everybody in my audience did too. I started getting thousands of emails. What is that Phaedra song? What is that Phaedra song? Well, it's Nancy Sinatra and Lee Hazlewood, and tonight Nancy Sinatra is here in the first hour, followed by the way by Hal Lindsey in the next hour. Nancy has achieved a 30-year-plus legacy in rock and roll, created the platform for contemporary rebel chicks like Alanis Morissette, Sheryl Crow, Deborah Harry, and many more. Songs like "So Long, Babe," "How Does That Grab You, Darling," "These Boots Are Made for Walkin'" helped Nancy change forever the image of women in rock. Indeed, "Boots" went to number one, "Sugar Town" number four, "How Does That Grab You" number seven. Perpetuated the theme of independence and free thinking, appealed to young women as well as men. Nancy recorded the title song for the James Bond movie "You Only Live Twice." Remember that, which became an anthem for many who still request it whenever she performs today. Her legendary number one record with her father, "Somethin' Stupid," is always on the best of lists, as are many of her duets with her mentor producer Lee Hazlewood: Jackson, Some Velvet Morning, Sand, Summer Wine. I play Summer Wine a lot too. In the liner notes of Nancy's Sugar album, Lee Hazlewood tried to explain the dichotomy of the woman-child figure that seemed to capture so many hearts. He's called her a girl and a woman, who is quiet and noisy, square and hip. That's quite a combination. The core of her band, some of whom still perform with her, that's amazing enough, huh? Was the world-famous Wrecking Crew, L.A.'s finest rhythm section, who also worked with the Beach Boys, the Righteous Brothers, and Phil Spector. Other producers Nancy considers herself very fortunate to have worked with are Don Costa, Bones Howe, Snuff Garrett, Charles Calello, Jimmy Bowen, Tutti Camarata, L. Russell Brown, Billy Strange, Duane Eddy. Ay ay ay. She's written two books about her legendary father, with the hope of setting the record straight about his life. Raised two daughters. Is very politically active towards American veterans, who are very dear to her since her U.S. tour of Vietnam during the war, which I'll never forget. Coming up in a moment, Nancy Sinatra. You know, I would describe "Some Velvet Morning" as almost mystical. That's the way it hit me anyway, and it hit so much of my audience. Nancy Sinatra, welcome to the program.
 
 [00:07:50] Nancy Sinatra:  
 Thanks, Art. Hi, everybody.
@@ -26,10 +26,10 @@ West Los Angeles.
 It's gorgeous. It was beautiful here today.
 
 [00:08:02] Art Bell:  
-You know, that is the way this particular song, "Some Velvet Morning," that I just play and play and play. A lot of people in the audience, you know, never heard it before. A lot of younger people, never heard the song before, and they just went absolute. I got thousands of emails, thousands. You know, they all thought.
+You know, that is the way this particular song, "Some Velvet Morning," that I just play and play and play. A lot of people in the audience, you know, never heard it before. A lot of younger people, never heard the song before, and they just went absolute. I got thousands of emails, thousands. You know, they all thought it was-
 
 [00:08:20] Nancy Sinatra:  
-Nor did I. Thanks a lot.
+So did I. Thanks a lot.
 
 [00:08:24] Art Bell:  
 And we just all fell in love. I had Lee Hazlewood on.
@@ -239,7 +239,7 @@ That's well, it's called survival, Art. Listen, you're doing it too, you know.
 That's true. That's true. I am, and but it's also love, isn't it? I mean, it's not just no, no, it's not just survival. That's part of it, I guess. But those it's in your blood, Nancy. This business, this whole show business thing, it can't be that different with what you do. It's in your blood.
 
 [00:17:43] Nancy Sinatra:  
-I love music. There's no doubt about it. You know, my first love, of course, to my children, but you know that's the priority one. But after children and family is definitely music.
+I love music. There's no doubt about it. You know, my first love, of course, is my children, but you know that's the priority one. But after children and family is definitely music.
 
 [00:17:58] Art Bell:  
 No, well, it's something that gets in your blood, and then if you don't do it for a long time, it begins nagging at you and biting at you, and you say to yourself, "I know I can still do that."
@@ -404,13 +404,13 @@ And then the celebrity mom, so it's and celebrity uncle, they you know they're s
 How do you feel about this?
 
 [00:35:54] Nancy Sinatra:  
-Well, I think it's great, and I'll tell you why. She went and got a college education. She's screenwriting student from the USC Film School, and she's a college grad, and she's got that career if she wants it.
+Well, I think it's great, and I'll tell you why. She went and got a college education. She's a screenwriting student from the USC Film School, and she's a college grad, and she's got that career if she wants it.
 
 [00:36:11] Art Bell:  
 Well, did there come a moment when you sat her down and said, "Okay, if you're going this way, then here's what you're in for"?
 
 [00:36:17] Nancy Sinatra:  
-No, I think she pretty much saw that along the road with her mom. You know, I think she's seen all that for herself. But no, I don't really give a lot of advice. My kids are pretty much their own people, unless they ask me. You know, I don't really discuss it. But I remember trying to involve myself in my dad's work and occasionally recommending something that he would agree do, which always thrilled me. And when they suggest something to me, I see the same joy in their eyes. When I say, "Well, great idea! I think I'll try that," you know, it's just it's like any other business. You know, I call it our family farm. We farm it. We farm it just like anybody else does with the products. You know.
+No, I think she pretty much saw that along the road with her mom. You know, I think she's seen all that for herself. But no, I don't really give a lot of advice. My kids are pretty much their own people, unless they ask me. You know, I don't really discuss it. But I remember trying to involve myself in my dad's work and occasionally recommending something that he would agree to do, which always thrilled me. And when they suggest something to me, I see the same joy in their eyes. When I say, "Well, great idea! I think I'll try that," you know, it's just it's like any other business. You know, I call it our family farm. We farm it. We farm it just like anybody else does with the products. You know.
 
 [00:37:09] Art Bell:  
 So how was it being Frank Sinatra's daughter? Was that rough?
@@ -479,7 +479,7 @@ Really?
 I hate not knowing that.
 
 [00:40:45] Art Bell:  
-It was just it's another sort of it takes you off into a different place kind of song like some of that which you did. It just sort of takes you. That's what music does. It takes you off to a different place. Do you have comments on today's music? I mean, all the music you produced. Gosh, you know you can sing, you can tap your foot. It's real music. It has a melody. You can actually understand the words, even if at times perhaps not what they mean. You can understand every word song now today, and I'm sure it's my age, and I'll be 57 in June. I really have a difficult time with about 90% of today's music. How about you?
+It was just it's another sort of it takes you off into a different place kind of song like some of that which you did. It just sort of takes you. That's what music does. It takes you off to a different place. Do you have comments on today's music? I mean, all the music you produced. Gosh, you know you can sing, you can tap your foot. It's real music. It has a melody. You can actually understand the words, even if at times perhaps not what they mean. You can understand every word sung now today, and I'm sure it's my age, and I'll be 57 in June. I really have a difficult time with about 90% of today's music. How about you?
 
 [00:41:28] Nancy Sinatra:  
 I can identify with a lot of it. I do enjoy some of the acts today, like Backstreet Boys and 'N Sync. I think wonderful, wonderful musicians, and I appreciate the almost like the MGM studio system that cranks these groups out. You know, I think it's great that they have all this preparation. I just wish, in my heart of hearts, that the music was better.
@@ -548,7 +548,7 @@ Well, don't think he doesn't embellish. Believe me, he does.
 Do you do you say do you remain in contact with him?
 
 [00:45:42] Nancy Sinatra:  
-We lose each other for a year or two at time, but we always find each other again. I think we spoke a few weeks ago. We were on the phone for over an hour, just getting caught up.
+We lose each other for a year or two at a time, but we always find each other again. I think we spoke a few weeks ago. We were on the phone for over an hour, just getting caught up.
 
 [00:45:52] Art Bell:  
 Wow! Wow! How does it feel to be on the eve of the release of California Girl?
