@@ -206,7 +206,7 @@ I didn't even like the series. I thought it was dumb.
 Oh, okay. Well, it's really a good movie. I think it'd be worth an afternoon for yourself.
 
 [00:25:30] Art Bell:  
-Is or a comedy?
+Is it serious or a comedy?
 
 [00:25:32] Caller 4 (Mark):  
 Semi serious and a little comic.
@@ -410,7 +410,7 @@ Well, it makes sense to me.
 Yeah, because.
 
 [00:32:58] Art Bell:  
-But I mean, all you're going to see as far as the light can penetrate, and then darkness. You're already talking about being down two miles.
+But I mean, all you're going to see is as far as the light can penetrate, and then darkness. You're already talking about being down two miles.
 
 [00:33:05] Caller 7:  
 Oh, that's true.
@@ -602,7 +602,7 @@ So he would be very familiar with these ideas. And the de Sitter space then is r
 So there are actually people then using accelerators. What are they trying to accomplish? In other words, I doubt they're trying to accomplish. Hopefully, they're not trying to accomplish a supernova. They're obviously working towards some other goal that you are worried will result in the possibility of a supernova. What are they doing?
 
 [00:48:29] Paul W. Dixon:  
-Well, the ongoing problems that they're looking at has to do with the description of the particles in quantum mechanics. They're looking then observe symmetrical relationships amongst the particles like leptons and quarks, trying to look at quarks and how they constitute particles.
+Well, the ongoing problems that they're looking at have to do with the description of the particles in quantum mechanics. They're looking then to observe symmetrical relationships amongst the particles like leptons and quarks, trying to look at quarks and how they constitute particles.
 
 [00:49:00] Art Bell:  
 We haven't actually seen a quark yet, have we?
@@ -662,7 +662,7 @@ Well, I think this is the very cautious approach that you would find then among 
 Do you believe there? Do you believe that the Big Bang, in fact, was as advertised-something smaller than a quark, suddenly, instantly becoming all that we now know and can see out to 12 billion years or whatever beyond?
 
 [00:55:23] Paul W. Dixon:  
-I think so. I think this is the accepted model now in standard physics. Then not just a point, but a wave action of some sort. That would be the modern refinement. But there's enough evidence. I think it was Wilson and Penzias then received the Nobel Prize for finding the residual radio frequency left over from the Big Bang. And so they discovered this. They were Bell Telephone Laboratory scientists, and they found this with their huge horn antenna there in near Princeton and New Jersey. And sure enough, that was worthy of the Nobel Prize. So I think there's enough evidence for that.
+I think so. I think this is the accepted model now in standard physics. It could have been then not just a point, but a wave action of some sort. That would be the modern refinement. But there's enough evidence. I think it was Wilson and Penzias then received the Nobel Prize for finding the residual radio frequency left over from the Big Bang. And so they discovered this. They were Bell Telephone Laboratory scientists, and they found this with their huge horn antenna there in near Princeton and New Jersey. And sure enough, that was worthy of the Nobel Prize. So I think there's enough evidence for that.
 
 [00:56:12] Art Bell:  
 I just find that difficult. Is there any way to explain to the layman, in some words we can understand how something smaller than a quark, which we have not yet even really seen, becomes all of this? Is there any way to explain that so we could understand it?
@@ -1235,7 +1235,7 @@ It seems to me, Professor, that this is for many of us a new concept and a new f
 I have done that out in front of Fermilab for let's see a couple of years ago. We spent six hours across the railroad tracks in Batavia. I didn't want to actually enter into Fermilab, and we had a wonderful time debating all of the fine scientists who came out of Fermilab to talk to us. So there was again. I talked even to a Dr. Johnson, the man who had constructed the ring. He had some very very good arguments.
 
 [01:57:47] Art Bell:  
-And while he bought a lot of your arguments, apparently didn't buy them well enough, or they didn't buy them well enough because they are moving ahead, pell-mell.
+And while he bought a lot of your arguments, apparently he didn't buy them well enough, or they didn't buy them well enough because they are moving ahead, pell-mell.
 
 [01:57:59] Paul W. Dixon:  
 Well, they again, I would say that they did buy them. There was again a according to the scientific literature, they held back in terms of the possibilities. When I wrote to them many years ago, about ten years ago, they had 1.8 trillion electron volts, and from that point onward, they did not increase it to the possibility of two trillion electron volts, which they could have.
@@ -1670,7 +1670,7 @@ Okay. Yeah, I don't know if it's you know it's really deep or what because.
 Well, that's how you find out.
 
 [02:25:35] Caller 20 (Rand):  
-Where I live here in Southern Utah, got a lot of volcanic rock around there. So I don't know whether it just kind of makes those a maze of the volcanic rock, or whether it goes straight down. I don't know.
+Where I live here in Southern Utah, it's got a lot of volcanic rock around there. So I don't know whether it just kind of makes those a maze of the volcanic rock, or whether it goes straight down. I don't know.
 
 [02:25:48] Art Bell:  
 Well, I don't either. That's how we're going to find out, though. So if you would do that experiment and report back. Okay.
@@ -1754,13 +1754,13 @@ Right.
 It's the best. Have you? Do you have a computer?
 
 [02:27:39] Caller 21:  
-Well, yeah, I do, but I'm at work. I work in a lab at night. I listen to you every night, but you know, we really did a lot of research, you know, on Billy Meier and stuff and everything. We saw film. I saw a projector type film of supposedly the beam ships, and you know, and when the footage first starts, you know, it's got a clock indicator down at the bottom right, and it's superimposed and it doesn't even go with the film, and we watched it, you know, and at first it looks good. The saucer is kind of going through a tree, it's going around the tree, and then it sort of looks like you're holding on a string and it's just going around. And then he shows another one where the supposed beam ships in a field.
+Well, yeah, I do, but I'm at work. I work in a lab at night. I listen to you every night, but you know, we really did a lot of research, you know, on Billy Meier and stuff and everything. We saw a film. I saw a projector type film of supposedly the beam ships, and you know, and when the footage first starts, you know, it's got a clock indicator down at the bottom right, and it's superimposed and it doesn't even go with the film, and we watched it, you know, and at first it looks good. The saucer is kind of going through a tree, it's going around the tree, and then it sort of looks like you're holding on a string and it's just going around. And then he shows another one where the supposed beam ships in a field.
 
 [02:28:28] Art Bell:  
 Right.
 
 [02:28:28] Caller 21:  
-And he says, and he's narrating and he says then you will see the beam ship take off at light speed and then return and it looks like something off the witch the film jumps but my major is in chemistry and took a lot of physics and I know that anything with any mass takes off in a an environment like an atmosphere it's going to burn up instantly unless it's
+And he says, and he's narrating and he says then you will see the beam ship take off at light speed and then return and it looks like something off Bewitched. The film jumps, but my major is in chemistry and took a lot of physics and I know that anything with any mass takes off in a an environment like an atmosphere it's going to burn up instantly unless it's
 
 [02:28:52] Art Bell:  
 Well, I have a number of problems with the Meier photographs. Thank you. For example, one of them shows a craft which appears to be planted in a tree somewhere, and you just can't buy that. I don't buy it, anyway. Other of the Meier photographs seem more inexplicable and I don't know how it's done, or was done, if it is not true. The Meier case is one of the more famous, more difficult, one of the more difficult, frankly, to explain. But if you look at the photograph I've got on the website right now, I think you will find this, in some ways, more impressive. I repeat, more impressive than the Meier photographs. Not that it's as close as the Meier photographs, but the reference in the photograph is impeccable. The reference to the buildings, the distance, the trees, the ridge, all the rest of it. This object is the best I've seen in a very long time. This is the best UFO photograph I've seen in a long time. Take a look. Let me know. West of the Rockies, you're on the air.
