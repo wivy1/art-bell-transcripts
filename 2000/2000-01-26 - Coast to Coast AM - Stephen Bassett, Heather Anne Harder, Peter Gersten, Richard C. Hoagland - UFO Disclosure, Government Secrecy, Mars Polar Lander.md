@@ -445,7 +445,7 @@ You take care, and we'll be back with Stephen Bassett and Richard C. Hoagland an
 [00:52:53] Unknown Speaker 1:  
 You're listening to the Twin Cities Talk Station, AM fifteen hundred KSTP. When the wind blows.
 
-[00:53:02] Ross Mitchell:  
+[00:53:02] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:53:41] Art Bell:  
@@ -808,7 +808,7 @@ I got it. All right, hold on, everybody. We will be right back.
 [01:29:40] Unknown Speaker 1:  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
-[01:30:46] Ross Mitchell:  
+[01:30:46] Ross Mitchell (recording):  
 First-time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is Coast to Coast AM with Art Bell.
 
 [01:30:55] Art Bell:  
@@ -1313,7 +1313,7 @@ All right, hold on, Richard. We'll be right back.
 [02:06:41] Unknown Speaker 1:  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
-[02:06:44] Ross Mitchell:  
+[02:06:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:07:54] Art Bell:  
