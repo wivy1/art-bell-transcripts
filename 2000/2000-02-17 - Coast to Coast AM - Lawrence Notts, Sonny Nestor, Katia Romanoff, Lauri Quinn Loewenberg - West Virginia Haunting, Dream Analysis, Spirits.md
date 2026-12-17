@@ -2278,7 +2278,7 @@ And the road and everything. And I go, okay, I'm all set.
 [02:27:43] Caller 3 (Wolfe):  
 And then he says, okay, yourself into it." So I pushed. I pushed in. Push forward. It's not working, right? Obviously. So I go, " Okay, well, I'll try pushing back." So next thing you know, what? Pow! I'm out of my body. I'm in the back of the bed of the truck. I go.
 
-[02:28:03] Unknown Speaker 8:  
+[02:28:03] Caller 3 (Wolfe):  
 Okay. All right.
 
 [02:28:06] Art Bell:  
