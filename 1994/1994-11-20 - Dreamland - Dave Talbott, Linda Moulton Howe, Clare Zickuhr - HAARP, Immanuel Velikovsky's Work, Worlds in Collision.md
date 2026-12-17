@@ -688,10 +688,10 @@ All right. What you're saying is you don't buy that, and that's where you differ
 Yeah, I've not been convinced of that. Let's put it this way.
 
 [01:13:13] Art Bell:  
-All right. Very good. Well, we don't have to tiptoe around things, Dave. Okay,
+All right. Very good. Well, we don't have to tiptoe around things, Dave.
 
 [01:13:17] Dave Talbott:  
-And I'll avoid that. Okay.
+Okay, and I'll avoid that. Okay.
 
 [01:13:20] Art Bell:  
 On the wildcard line, you're on the air with Dave Talbott. Hello. Hello there. No, you're not. On the second wildcard line, you're on the air with Dave Talbott. Good evening. Hello there.
@@ -1109,10 +1109,10 @@ Yes.
 Have you seen Generations yet?
 
 [01:44:15] Art Bell:  
-No, not yet. Well,
+No, not yet.
 
 [01:44:18] Dave Talbott:  
-Art, he just mentioned the the concept of alignment, and and there is an ancient mythical concept that is very crucial here, and it's fundamental to the entire reconstruction that I'm offering, and that is the myth of the Great Conjunction. The the myth is that the planets stood in line during the mythical Golden Age.
+Well, Art, he just mentioned the the concept of alignment, and and there is an ancient mythical concept that is very crucial here, and it's fundamental to the entire reconstruction that I'm offering, and that is the myth of the Great Conjunction. The the myth is that the planets stood in line during the mythical Golden Age.
 
 There was an alignment or conjunction of planets of a different sort than we see today. Today it's a very tentative and ephemeral alignment, and very remote from us. But the planetary system that I am proposing we experienced so dramatically just a few thousand years ago involved a sustained conjunction of of Saturn and Jupiter. The two bodies were moving on synchronous orbit, so we could not even see Jupiter.
 
