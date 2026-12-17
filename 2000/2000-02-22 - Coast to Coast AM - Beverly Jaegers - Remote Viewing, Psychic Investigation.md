@@ -2219,7 +2219,7 @@ Thank you.
 [01:57:24] Art Bell:  
 Good night. Do I want to do a show on that subject? We're going to do one tomorrow night. Ghost to ghost tomorrow night. Just the two of us. Or so.
 
-[01:58:30] Ross Mitchell:  
+[01:58:30] Ross Mitchell (recording):  
 Want to take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, the wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:59:49] Art Bell:  
@@ -2606,7 +2606,7 @@ Yes, sir. I think there is. I'll tell you what you do. You listen tomorrow night
 [02:17:14] Art Bell:  
 As the old saying goes, don't touch that dial.
 
-[02:18:24] Ross Mitchell:  
+[02:18:24] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255 East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Ghost to Ghost AM with Art Bell from the Kingdom of Nye.
 
 [02:19:00] Art Bell:  
