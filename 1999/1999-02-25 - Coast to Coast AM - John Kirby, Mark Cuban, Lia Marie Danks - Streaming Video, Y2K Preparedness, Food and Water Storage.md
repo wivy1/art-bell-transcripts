@@ -34,7 +34,7 @@ Friends?
 Well, not really. Just acquaintances.
 
 [00:08:15] Art Bell:  
-Just acquaintances. He, you are the person that Gary has spoken of each time he's been on my program. He said, " Look, there's a web page up that basically is for women and by a woman, and it's a woman's perspective on Y2K." Is that what your web page is? Do you think?
+Just acquaintances. He, you are the person that Gary has spoken of each time he's been on my program. He said, "Look, there's a web page up that basically is for women and by a woman, and it's a woman's perspective on Y2K." Is that what your web page is? Do you think?
 
 [00:08:37] Lia Marie Danks:  
 Basically, I think he may be speaking of another friend of his.
@@ -103,7 +103,7 @@ Okay, would you like to know the little story of why I wrote the book?
 Yes, I would.
 
 [00:11:06] Lia Marie Danks:  
-Okay, about three years ago, a professor at the college in the town that I live, whose opinion I respect, handed me a sheaf of papers, he said, " Please read this now." And something in his tone of voice caused me to go ahead and read it. And it was the computer printout of the early version of Ed Yourdon's book, Time Bomb 2000.
+Okay, about three years ago, a professor at the college in the town that I live, whose opinion I respect, handed me a sheaf of papers, he said, "Please read this now." And something in his tone of voice caused me to go ahead and read it. And it was the computer printout of the early version of Ed Yourdon's book, Time Bomb 2000.
 
 [00:11:28] Art Bell:  
 Oh yes,
@@ -112,7 +112,7 @@ Oh yes,
 When it was you know very early on. And I studied history for about 35 years. It's kind of the link that Gary and I found. He's a doctor of history. And you know, when you do that, you start seeing the larger picture, and how down through the centuries humanity's always gone right up to the edge, and fallen over sometimes. And so, when I saw what Ed Yourdon was showing in this, the possibilities, I began to be concerned, but at that time, this was nearly three years ago. Nobody else was concerned.
 
 [00:12:05] Art Bell:  
-Well, all right. I've had Ed Yourdon on, and I asked him the same scale question that I just asked you, and he said, " Well, if Gary is a nine, then I forget what he said. I'm about a seven or something like that." And so, again, asking you just on your own personal knowledge, where are you in that scale?
+Well, all right. I've had Ed Yourdon on, and I asked him the same scale question that I just asked you, and he said, "Well, if Gary is a nine, then I forget what he said. I'm about a seven or something like that." And so, again, asking you just on your own personal knowledge, where are you in that scale?
 
 [00:12:27] Lia Marie Danks:  
 Well, let's say the optimistic part of me wants to be a five.
@@ -151,7 +151,7 @@ Well, I'm a Texas gal, and we've been here 18 years, and we've lived in the coun
 Oh, and we're going to get into those. Believe me, in great detail. People right now are craving the kind of information that I know you have in your book, and you're going to be dispensing tonight. They're really craving that because people are scared. People are naturally scared of the unknown. I'm in that same camp. I'm kind of scared of this, and I don't. I really don't want things to collapse, but I have this little side of me that's saying they're gonna.
 
 [00:13:56] Lia Marie Danks:  
-Yeah, well, I do think that that fear of the unknown is our worst enemy, and the thing I've always done in the face of something like that is take some action, and I began to prepare a list of things I thought my family and myself would need to know and have and do, and I would talk to friends and family about it, and they all laughed at me. But the interesting thing, Art, was at the end of the conversation, invariably they'd say, " Well, can I have a copy of your list?"
+Yeah, well, I do think that that fear of the unknown is our worst enemy, and the thing I've always done in the face of something like that is take some action, and I began to prepare a list of things I thought my family and myself would need to know and have and do, and I would talk to friends and family about it, and they all laughed at me. But the interesting thing, Art, was at the end of the conversation, invariably they'd say, "Well, can I have a copy of your list?"
 
 [00:14:26] Art Bell:  
 They laughed at you,
@@ -628,13 +628,13 @@ All right, we'll talk more about that when we come back. Lia Danks is my guest. 
 To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:40:19] Art Bell:  
-This is the best phasing I've ever heard done, ever by anybody anywhere anytime. Robert Sampler, thank you. You're a guy who really knows what he's doing. My guest is Lia Danks. We're talking about Y2K and what you can do to get ready for it, and I've got a pretty provocative fax that I'm going to try and answer, and I'm going to get Lia to answer when we get back in just a moment. Stay right where you are. Back to Lia Danks, who has written a book which you might well get hold of called " Building Your Ark: Your Personal Survival Guide to the Year 2000 Crisis." All right, this is actually addressed to me, Lia, but I'm going to let you tackle it too. It says, " Art, what are you going to say to your listeners when the substitute brown stuff here doesn't hit the fan on January 1st, 2000?" You know, I'm open-minded to this situation, but suppose everything's okay. You got people listening to you and might spend their last dime on MREs and such for nothing. I would think your guest book better make its million by the first of January because if everything turns out okay, the book is just wasted pulp. Dave in Houston, Texas. What do you say to that?
+This is the best phasing I've ever heard done, ever by anybody anywhere anytime. Robert Sampler, thank you. You're a guy who really knows what he's doing. My guest is Lia Danks. We're talking about Y2K and what you can do to get ready for it, and I've got a pretty provocative fax that I'm going to try and answer, and I'm going to get Lia to answer when we get back in just a moment. Stay right where you are. Back to Lia Danks, who has written a book which you might well get hold of called "Building Your Ark: Your Personal Survival Guide to the Year 2000 Crisis." All right, this is actually addressed to me, Lia, but I'm going to let you tackle it too. It says, "Art, what are you going to say to your listeners when the substitute brown stuff here doesn't hit the fan on January 1st, 2000?" You know, I'm open-minded to this situation, but suppose everything's okay. You got people listening to you and might spend their last dime on MREs and such for nothing. I would think your guest book better make its million by the first of January because if everything turns out okay, the book is just wasted pulp. Dave in Houston, Texas. What do you say to that?
 
 [00:41:34] Lia Marie Danks:  
 Oh, I hope he's right. My fondest hope is that nothing at all happens. I wouldn't be happier.
 
 [00:41:40] Art Bell:  
-I couldn't agree with you more, and I'll tell my audiences right now, I'm no expert in this. I only know what I know from having talked to the people I've talked to. I am preparing. I suggest that you, if I if you are my personal friend, this is the advice I'm giving my personal friends and my family, and so I've debated heavily with myself about what my presence on the air should be about this, Lia. And I'm giving the advice on the air that I give to my friends and my own family. And I don't know what else I can say if nothing happens. You know, good. Now here's just one other fax, and then we'll dive back into it. This says, this is from Charles Ostman, who's been a guest on the show. He says, " Hi, Art. Thought you might be interested to know I was a featured guest speaker at the eighth biannual futurist conference on telecommunications in Los Angeles, October 14th and 15th, specifically on the subject of Y2K implications. It was an invitation only RSVP event. I sat on the International Policy Review and Imperatives Board along with a number of individuals, including a senior member of the World Bank. This event was attended by two U.S. congressmen and a number of CEOs and policymakers from the U.S. and abroad. What was most interesting here at the event was that the entire focus over eight hours of presentations was in the arenas of risk modeling, risk containment, and liability exposure. Many of the attendees and some of the speakers were from major insurance providers and banks. If anything, I was mildly chastised after my presentation for being too conservative in my calculations and projections on the interaction of economic and strategic implications of Y2K." So, when they get behind closed doors, Lia, the big guys seem like they're concerned, and if they're concerned, I think I'm concerned.
+I couldn't agree with you more, and I'll tell my audiences right now, I'm no expert in this. I only know what I know from having talked to the people I've talked to. I am preparing. I suggest that you, if I if you are my personal friend, this is the advice I'm giving my personal friends and my family, and so I've debated heavily with myself about what my presence on the air should be about this, Lia. And I'm giving the advice on the air that I give to my friends and my own family. And I don't know what else I can say if nothing happens. You know, good. Now here's just one other fax, and then we'll dive back into it. This says, this is from Charles Ostman, who's been a guest on the show. He says, "Hi, Art. Thought you might be interested to know I was a featured guest speaker at the eighth biannual futurist conference on telecommunications in Los Angeles, October 14th and 15th, specifically on the subject of Y2K implications. It was an invitation only RSVP event. I sat on the International Policy Review and Imperatives Board along with a number of individuals, including a senior member of the World Bank. This event was attended by two U.S. congressmen and a number of CEOs and policymakers from the U.S. and abroad. What was most interesting here at the event was that the entire focus over eight hours of presentations was in the arenas of risk modeling, risk containment, and liability exposure. Many of the attendees and some of the speakers were from major insurance providers and banks. If anything, I was mildly chastised after my presentation for being too conservative in my calculations and projections on the interaction of economic and strategic implications of Y2K." So, when they get behind closed doors, Lia, the big guys seem like they're concerned, and if they're concerned, I think I'm concerned.
 
 [00:43:43] Lia Marie Danks:  
 Yeah, I agree. You know, the President's Council and the Senate subcommittee came out with a report yesterday or day before, and they're concerned and they're chastising the various government agencies. Some are ready, they say. Some will be ready, they hope, and some will not. And very high levels of the government and of other, you know, industry and business, they're very concerned.
@@ -652,7 +652,7 @@ Bulletproof.
 Yeah.
 
 [00:45:10] Art Bell:  
-Here's one that says, " Art, Lia was talking about water filters. Would you ask her about salt water, please? What would you say to somebody about?"
+Here's one that says, "Art, Lia was talking about water filters. Would you ask her about salt water, please? What would you say to somebody about?"
 
 [00:45:17] Lia Marie Danks:  
 There actually is a salt water filter that can be used on boats.
@@ -1036,7 +1036,7 @@ Yeah. Well, actually, we had a taste of this, and it can happen to anyone. My hu
 Yep.
 
 [01:02:37] Lia Marie Danks:  
-Yep. And he was on the strongest antibiotics they have by drip, intravenously for a week before that thing even began to go down. Now, if this had been a period of crisis, and there was a shortage of antibiotics, and people were much sicker and much more desperately injured than he was, they'd have set him in the corner somewhere and said, " We'll get to you later," and he would have died.
+Yep. And he was on the strongest antibiotics they have by drip, intravenously for a week before that thing even began to go down. Now, if this had been a period of crisis, and there was a shortage of antibiotics, and people were much sicker and much more desperately injured than he was, they'd have set him in the corner somewhere and said, "We'll get to you later," and he would have died.
 
 [01:03:00] Art Bell:  
 God.
@@ -1081,7 +1081,7 @@ No, I didn't know that.
 Yeah, so you know you can just move that scenario on out. Insulin will store pretty well for about a year, but if you don't have it ahead of time, you're in trouble. And getting doctors to write prescriptions ahead of time is going to be a problem.
 
 [01:03:58] Art Bell:  
-Well, suppose you go into your doctor today and you say, and you just level with them, and you say, " Look, I require this to be alive. You know, if I don't have it for an extended period, I'm going to die. I'm concerned about Y2K. Please write me a supply." Why, will they won't do it, or what?
+Well, suppose you go into your doctor today and you say, and you just level with them, and you say, "Look, I require this to be alive. You know, if I don't have it for an extended period, I'm going to die. I'm concerned about Y2K. Please write me a supply." Why, will they won't do it, or what?
 
 [01:04:17] Lia Marie Danks:  
 Well, I haven't had any personal experience with that because I don't need any medication, and I honestly don't know. I think it would depend on the individual physician, and I think if he won't do it, you need to shop around.
@@ -1171,7 +1171,7 @@ Well, that's nobody wants to hear that. Nobody wants to hear that. Let's. I'm as
 There are of course always alternatives. To me, prevention is very important. Be scrupulously careful with sanitation, and you know, in your basic health, eat really well, take lots of vitamins, build your immune system up, and sterilize everything you get your hands on.
 
 [01:07:14] Art Bell:  
-I suppose if you were to go to a doctor and say, " Look, I'm preparing for Y2K. How about a little penicillin?"
+I suppose if you were to go to a doctor and say, "Look, I'm preparing for Y2K. How about a little penicillin?"
 
 [01:07:20] Lia Marie Danks:  
 Yeah, there's a doctor on the net that I'm in contact with. He's trying to prepare packages of Y2K, basically antibiotics. That's what he's concentrating on, and he has been prevented from doing this.
@@ -1267,7 +1267,7 @@ Well, I won't push you to the limit. I mean, I could ask. Family one comes, you 
 Yeah, at some point there's a cutoff, and these are decisions that huge moral decisions that nobody wants to have to make. And I can't honestly tell you what I do right now.
 
 [01:10:42] Art Bell:  
-I can't either. I've thought about it, and you know, in my more macho, stupid moments, I say, " Somebody coming across my property line, I'm going to put a bullet through him if I have to."
+I can't either. I've thought about it, and you know, in my more macho, stupid moments, I say, "Somebody coming across my property line, I'm going to put a bullet through him if I have to."
 
 [01:10:53] Lia Marie Danks:  
 Right.
@@ -1282,7 +1282,7 @@ Yeah.
 Shooting people for food. I. You know, so God, this is so hard.
 
 [01:11:08] Lia Marie Danks:  
-Well, I know, and I foresee the next few years as being a very interesting period in the sense of may you live in interesting times, the ancient Chinese curse. But there are going to be some serious polarities within families. There are going to be major moral decisions that people will have to make if this all comes about. And I don't think it's going to be an easy time for anyone. And we have to at least be as well prepared for it psychologically as anything. I have a chapter in my book about change, and you know people don't want to change. They don't want to deal with the fact that their world may change. But if you're a little bit prepared for it, you might get through it easier, more easily. But I don't have any sharp answers on that one. I wish I did. In fact, my fears about all of this is what drove me to write the book, just to do something positive. Have an answer for people who come to me and say, " What'll I do?" Well, start doing something. You know, whatever you can do, do it, and try to prepare to help someone else.
+Well, I know, and I foresee the next few years as being a very interesting period in the sense of may you live in interesting times, the ancient Chinese curse. But there are going to be some serious polarities within families. There are going to be major moral decisions that people will have to make if this all comes about. And I don't think it's going to be an easy time for anyone. And we have to at least be as well prepared for it psychologically as anything. I have a chapter in my book about change, and you know people don't want to change. They don't want to deal with the fact that their world may change. But if you're a little bit prepared for it, you might get through it easier, more easily. But I don't have any sharp answers on that one. I wish I did. In fact, my fears about all of this is what drove me to write the book, just to do something positive. Have an answer for people who come to me and say, "What'll I do?" Well, start doing something. You know, whatever you can do, do it, and try to prepare to help someone else.
 
 [01:12:11] Art Bell:  
 Prepare to help someone else. That really does make an awful lot of sense. What is the proper venue, do you think, for getting people alerted and doing some of the things you want them to do? Churches.
@@ -1585,7 +1585,7 @@ I think you and I both know that a good majority of them would do so, and nobody
 Right, and I'm not sure. You know, these are people who are going to be angry at themselves anyway, at some deep level, for not having prepared, and now they're looking at their kids in need, and they're going to go out take that out on people, and I don't know what you do about that.
 
 [01:25:33] Art Bell:  
-I don't either. People keep writing to me and say, saying, " Oh, Art, what a fool you're going to look to be when nothing happens."
+I don't either. People keep writing to me and say, saying, "Oh, Art, what a fool you're going to look to be when nothing happens."
 
 [01:25:40] Lia Marie Danks:  
 I hope so.
@@ -1675,7 +1675,7 @@ Right,
 And then I've got forty gallons sitting there ready for use, and I can turn the generator off.
 
 [01:28:24] Lia Marie Danks:  
-Yeah, now you've got a good setup. That brings up something I wanted to. I would like to make two comments to Robin. One, I was speaking recently at a local group, and I asked it was a fairly large group, and I asked them, " Who among you has family or friends that thinks you're crazy for preparing for the year 2000?" And every single hand in the room went up.
+Yeah, now you've got a good setup. That brings up something I wanted to. I would like to make two comments to Robin. One, I was speaking recently at a local group, and I asked it was a fairly large group, and I asked them, "Who among you has family or friends that thinks you're crazy for preparing for the year 2000?" And every single hand in the room went up.
 
 [01:28:44] Art Bell:  
 Yeah.
@@ -1827,13 +1827,13 @@ Let me tell you what I think. All right, I think you should be very thankful for
 Let me tell you about something that I probably ought not tell you. I'm not going to give you specifics. All right. I have talked to a power company, not necessarily mine. And most power companies rural cooperatives, and power companies that serve local areas are making behind-the-scenes preparations to provide what service they can, disconnected from the grid. Do you understand what I'm saying? In other words, if the grid fails, they obviously have a local responsibility to continue to supply power. They cannot talk about this and will not talk about this for legal reasons. In other words, they are committed to service the grid. But if the grid fails, you can bet just about every last dollar you have that communities are going to do what they can to get their own service back up, and a lot of them are going to do it, but they're not going to be part of the grid. What I'm telling you is what they can't tell you, Lia. Do you know what I'm talking about?
 
 [01:39:53] Lia Marie Danks:  
-Yeah, yeah. I talked at length with our local utilities, and we asked them if they could separate from the grid, and they said, " Oh, yeah, they're set up to supply electricity from a coal-fired plant."
+Yeah, yeah. I talked at length with our local utilities, and we asked them if they could separate from the grid, and they said, "Oh, yeah, they're set up to supply electricity from a coal-fired plant."
 
 [01:40:08] Art Bell:  
 That's right.
 
 [01:40:08] Lia Marie Danks:  
-And we asked them, " How long do you have coal stored for?" And they said, " Oh, thirty days." And we said, " Well, what if it goes beyond thirty days?" And they just kind of went blank. They said, " Well, we'll ship some more in via the railways." And somebody said, " Well, what if the railways aren't functioning? You know, they've taken out the electric, you know, the hand switches."
+And we asked them, "How long do you have coal stored for?" And they said, "Oh, thirty days." And we said, "Well, what if it goes beyond thirty days?" And they just kind of went blank. They said, "Well, we'll ship some more in via the railways." And somebody said, "Well, what if the railways aren't functioning? You know, they've taken out the electric, you know, the hand switches."
 
 [01:40:27] Art Bell:  
 Yes.
@@ -2169,7 +2169,7 @@ Well, that all depends on our electric supply. Everything does. We can only have
 I think that communications, if power goes off, is going to be absolutely critical. Now, a lot of radio stations have generators. That's helpful.
 
 [01:51:34] Lia Marie Danks:  
-I do foresee them nationalizing or rationing gasoline simply because the 911 services, the fire departments, and the hospitals who have generators in the communications, who have to use gasoline-powered generators, they have to have the gasoline. And I have a suggestion for people. Almost invariably, when I speak with people, they say, " Oh, I'll get a bucket of wheat and a generator, and I'm fine." And my suggestion is backing down to a generator, unless they're in a condition where you are like they have a propane generator and they have a big tank and all of that.
+I do foresee them nationalizing or rationing gasoline simply because the 911 services, the fire departments, and the hospitals who have generators in the communications, who have to use gasoline-powered generators, they have to have the gasoline. And I have a suggestion for people. Almost invariably, when I speak with people, they say, "Oh, I'll get a bucket of wheat and a generator, and I'm fine." And my suggestion is backing down to a generator, unless they're in a condition where you are like they have a propane generator and they have a big tank and all of that.
 
 [01:52:11] Art Bell:  
 Right.
@@ -2241,7 +2241,7 @@ That it took one gallon to flush your toilet if the water was shut off.
 Right.
 
 [01:54:05] Caller 8 (Kathy):  
-And it does work. Safe candles. I have a infrared vent free space heater that I called up my propane company and I asked them, " What do you have for me that's safe?" A friend of mine up the street has wood burning stove. You can put them in safely in mobile homes. They do work.
+And it does work. Safe candles. I have a infrared vent free space heater that I called up my propane company and I asked them, "What do you have for me that's safe?" A friend of mine up the street has wood burning stove. You can put them in safely in mobile homes. They do work.
 
 [01:54:24] Art Bell:  
 Mm-hmm.
@@ -2700,7 +2700,7 @@ Well, you know, it's very interesting because I have quotes from him in my book 
 In what sense?
 
 [02:20:37] Lia Marie Danks:  
-Well, earlier he said, and I can't quote it exactly, but he said something to the effect of, " Well, we the fact is, we just can't know what will happen."
+Well, earlier he said, and I can't quote it exactly, but he said something to the effect of, "Well, we the fact is, we just can't know what will happen."
 
 [02:20:46] Art Bell:  
 You know, Lia, I think that the Fed chairman, the president of the United States, and government officials have no choice.

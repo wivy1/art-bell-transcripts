@@ -230,7 +230,7 @@ It's very inclusive because people of all religions join Scientology, and I mean
 I've got another hot potato for you. What is Scientology's attitude on homosexuality? Earlier in the day, our Reverend, our Surgeon General, said that lesbians should be allowed to join the Girl Scouts. That was a follow-on to her earlier remark that homosexuals ought to be able to join the Boy Scouts. What is Scientology's attitude?
 
 [00:28:43] Heber Jentzsch:  
-Well, we don't tell people what their sexual preferences should be. It's an individual's choice. So we don't come out and say, " Well, it's got to be this way or it's got to be that way."
+Well, we don't tell people what their sexual preferences should be. It's an individual's choice. So we don't come out and say, "Well, it's got to be this way or it's got to be that way."
 
 [00:28:55] Art Bell:  
 Well, then you're almost the libertarians of religion, aren't you?
@@ -242,13 +242,13 @@ I guess we are in a way. You know, we certainly don't get into dogmatic things. 
 Should drugs be legalized, Reverend?
 
 [00:29:34] Heber Jentzsch:  
-I don't, I don't know. You know, I don't think. Here's my problem with it. You know, when somebody drives down the street and he's on a drug and he crashes into your car and does a head-on collision, he gets out and says, " Well, I'm sorry, I killed your family and so forth," but you know, I have a right to take my drugs. I don't think you can put people in into vehicles and you know, flying airplanes and driving cars and trains and everything else who are on drugs?
+I don't, I don't know. You know, I don't think. Here's my problem with it. You know, when somebody drives down the street and he's on a drug and he crashes into your car and does a head-on collision, he gets out and says, "Well, I'm sorry, I killed your family and so forth," but you know, I have a right to take my drugs. I don't think you can put people in into vehicles and you know, flying airplanes and driving cars and trains and everything else who are on drugs?
 
 [00:30:00] Art Bell:  
 All right. Well, for the purpose of this discussion, I'm going to have to take a position that I don't necessarily believe in. But why wouldn't we treat drugs legalized as we treat alcohol? In other words, alcohol is out there and it's a big problem. But you can't drive legally under the influence of alcohol. Why wouldn't legalized drugs be roughly the same?
 
 [00:30:21] Heber Jentzsch:  
-Well, because you know that that's the big promotional push by the psychiatrists who love to put people on drugs, saying, " Oh yeah, hey, listen, it's great," you know. And they call them recreation drugs out here.
+Well, because you know that that's the big promotional push by the psychiatrists who love to put people on drugs, saying, "Oh yeah, hey, listen, it's great," you know. And they call them recreation drugs out here.
 
 [00:30:33] Art Bell:  
 That's right.
@@ -434,13 +434,13 @@ Also, Scientology offers a lot of free services, and this was again assiduously 
 So you don't apologize for affluence.
 
 [00:53:11] Heber Jentzsch:  
-I don't apologize for affluence because what we've done is we've done so much to move into the communities, assist the communities. We've done a tremendous amount to deal with handling drugs. It's interesting. I talked to a guy who was a cocaine addict here in Los Angeles. He said, " Well, look, when I was an addict," he said, " I did an average of five petty crimes a day just to support the habit. You know, steal a radio from a car, break into somebody's home, take something, and so forth."
+I don't apologize for affluence because what we've done is we've done so much to move into the communities, assist the communities. We've done a tremendous amount to deal with handling drugs. It's interesting. I talked to a guy who was a cocaine addict here in Los Angeles. He said, "Well, look, when I was an addict," he said, "I did an average of five petty crimes a day just to support the habit. You know, steal a radio from a car, break into somebody's home, take something, and so forth."
 
 [00:53:38] Art Bell:  
 Yes.
 
 [00:53:39] Heber Jentzsch:  
-And he said, " You know, that's the average that I could see for addicts." Well, right or wrong, let's just say we take a thousand people off of drugs, and we've taken hardened addicts off of drugs. That's five thousand crimes a day. That's thirty-five thousand crimes a week.
+And he said, "You know, that's the average that I could see for addicts." Well, right or wrong, let's just say we take a thousand people off of drugs, and we've taken hardened addicts off of drugs. That's five thousand crimes a day. That's thirty-five thousand crimes a week.
 
 [00:53:56] Art Bell:  
 Sure is.
@@ -1063,7 +1063,7 @@ A couple people out of the thousands I've spoke to got really out of line with m
 Yeah.
 
 [01:45:21] Caller 15 (Steve):  
-And I told them straight up, " Look, pal, you lived on a fault line. If you had any real damages, you can just tell it to someone who gives a damn, and I'd hang up on them." But you know, we got inspectors going to houses where.
+And I told them straight up, "Look, pal, you lived on a fault line. If you had any real damages, you can just tell it to someone who gives a damn, and I'd hang up on them." But you know, we got inspectors going to houses where.
 
 [01:45:32] Art Bell:  
 I thought you FEMA guys, according to a lot of my callers, are the ones that are going to take over the U.S. in the middle of the night some night and turn us into a police state. Isn't that what you're all about?
@@ -1455,7 +1455,7 @@ Oh, we've got one here. It's called the Mizpah up up northern Nevada. Uh huh. Ye
 Well,
 
 [02:03:14] Art Bell:  
-But I mean, what guarantee? This lady told me this ghost was there all the time. She told me it was there when I would call her. It would be sitting there or standing there. I said, " Well, could I see the ghost if I came there?" She asked the ghost. The ghost said, " Why, sure," and so it was like a sure thing.
+But I mean, what guarantee? This lady told me this ghost was there all the time. She told me it was there when I would call her. It would be sitting there or standing there. I said, "Well, could I see the ghost if I came there?" She asked the ghost. The ghost said, "Why, sure," and so it was like a sure thing.
 
 [02:03:30] Caller 22 (Mike):  
 Yeah.
@@ -1542,7 +1542,7 @@ Yeah, this is the mighty KDWN in Las Vegas. How we doing, Art?
 Ah, just fine, sir.
 
 [02:05:12] Caller 23:  
-I just want to thank you. It's refreshing to hear somebody on the radio, especially talk radio, who has a good, healthy dose of skepticism about these conspiracy and murder fears and things like that. It just gets a little crazy after a while, and it's nice to hear somebody say, " Hey, you know, let's get some proof." And coincidences do happen, you know. And I just want to thank you for that.
+I just want to thank you. It's refreshing to hear somebody on the radio, especially talk radio, who has a good, healthy dose of skepticism about these conspiracy and murder fears and things like that. It just gets a little crazy after a while, and it's nice to hear somebody say, "Hey, you know, let's get some proof." And coincidences do happen, you know. And I just want to thank you for that.
 
 [02:05:31] Art Bell:  
 Thank you. I'm very interested in proof.
@@ -1566,7 +1566,7 @@ Really, no.
 I wanted to get on that show.
 
 [02:05:50] Art Bell:  
-Did he really say that? I mean, somebody called him up on Harder and said, " Why aren't you going, Art Bell?" And he said, " Because it's too late."
+Did he really say that? I mean, somebody called him up on Harder and said, "Why aren't you going, Art Bell?" And he said, "Because it's too late."
 
 [02:05:55] Caller 23:  
 No, he just brought it up as part of his conversation.
@@ -1575,7 +1575,7 @@ No, he just brought it up as part of his conversation.
 Oh, you mean he brought it up?
 
 [02:06:00] Caller 23:  
-He brought it up. He said, " Yeah, this Art Bell's been trying to get a hold of me, and the only reason I won't go on a show is it's too late."
+He brought it up. He said, "Yeah, this Art Bell's been trying to get a hold of me, and the only reason I won't go on a show is it's too late."
 
 [02:06:05] Art Bell:  
 Oh, I say! Well, at least finally we have an explanation. Mister Nichols can't stay up late.
@@ -1584,7 +1584,7 @@ Oh, I say! Well, at least finally we have an explanation. Mister Nichols can't s
 Oh, that floored me! It really did. This guy, this guy really sickens me.
 
 [02:06:15] Caller 23:  
-These guys are digging a hole, and you're right. Eventually, something legitimate is going to come out, and everybody's going to say, " Yeah, right." It's like the rest of the stuff.
+These guys are digging a hole, and you're right. Eventually, something legitimate is going to come out, and everybody's going to say, "Yeah, right." It's like the rest of the stuff.
 
 [02:06:24] Art Bell:  
 That's it. I mean, this stuff is just too fantastic. And people, what happens to people is they get a a kind of a scandal overload, and so then, what is it going to be if something serious comes along, but it'll seem rather mundane?
@@ -1881,7 +1881,7 @@ Well, you know what Sam Nunn said the other day, and he's got respect on both si
 Yes.
 
 [02:20:39] Caller 26 (Doctor Democrat):  
-He says, " Let's get prepared for war."
+He says, "Let's get prepared for war."
 
 [02:20:41] Art Bell:  
 That's correct.
@@ -2683,7 +2683,7 @@ I would like to say that I ordered both of your T-shirts.
 Oh, you did,
 
 [02:50:02] Caller 36 (Rita):  
-And they are beautiful. But I do have to tell you some things, and it's kind of comical. I had one of yours, the City of Knights, there, and people would come up and say, " What religion is that?"
+And they are beautiful. But I do have to tell you some things, and it's kind of comical. I had one of yours, the City of Knights, there, and people would come up and say, "What religion is that?"
 
 [02:50:14] Art Bell:  
 What religion?
@@ -2753,7 +2753,7 @@ Because they do, and they hold the shape beautifully. I mean, most of these T-sh
 Well, I'm sure glad to hear it, and I feel like I ought to give them a plug. I can't find the number right now. Do you remember what the number is to order those?
 
 [02:52:45] Caller 36 (Rita):  
-No, I don't. I got it from you, and I wrote it someplace, and then I called them up immediately. He says, " Oh, you're almost the first one that called."
+No, I don't. I got it from you, and I wrote it someplace, and then I called them up immediately. He says, "Oh, you're almost the first one that called."
 
 [02:52:53] Art Bell:  
 All right. Well, listen. Thank you. I really appreciate it. I'm glad you enjoy the shirts. They are special.
@@ -2789,7 +2789,7 @@ Well, I hope it's not real complicated because I am the most uncomplicated mecha
 Well, there's one good thing about the.
 
 [02:53:57] Caller 36 (Rita):  
-You know, I have to tell you, these people are just so wonderful. I explained that I'm not very mechanically inclined, right? And they said, " Don't worry," says you could call us at any time with a toll free number. If you have any problems, just call us.
+You know, I have to tell you, these people are just so wonderful. I explained that I'm not very mechanically inclined, right? And they said, "Don't worry," says you could call us at any time with a toll free number. If you have any problems, just call us.
 
 [02:54:10] Art Bell:  
 They'll even sit on the phone and tell you how.
@@ -3160,7 +3160,7 @@ I think the situation is I really explained all this to them. I think it's so cr
 Frankly, he finally got angry with me, and so it wouldn't surprise me at all. But that there is some sort of insulation going on, and you're back on the air again, sir.
 
 [03:06:57] Caller 40:  
-Right. Okay. Well, the word I've got is that Wayne now knows that you want to have him on the show, and says, " Oh hell yes, I'll come on."
+Right. Okay. Well, the word I've got is that Wayne now knows that you want to have him on the show, and says, "Oh hell yes, I'll come on."
 
 [03:07:05] Art Bell:  
 Oh, good.
@@ -3442,13 +3442,13 @@ Well,
 I mean, you there, you know, they may be, they may have an 818CS up there and be recording this, and you may have to answer for that.
 
 [03:17:45] Caller 43:  
-Well, if he lives in me, which the Scripture says, Christ in you, the hope of glory. Paul said, " I live, yet not I, Christ in me."
+Well, if he lives in me, which the Scripture says, Christ in you, the hope of glory. Paul said, "I live, yet not I, Christ in me."
 
 [03:17:56] Art Bell:  
 Yes.
 
 [03:17:56] Caller 43:  
-Ah, Jesus knew the answer, and he gave it to us in a nutshell. They said, " Who are you?" He said, " Well, I am. I am the way. I'm the truth. I'm the life. I am the bread of heaven." He knew who he was without a doubt, and he came to demonstrate that fact to all of us. He was our mirror. He showed us who we are.
+Ah, Jesus knew the answer, and he gave it to us in a nutshell. They said, "Who are you?" He said, "Well, I am. I am the way. I'm the truth. I'm the life. I am the bread of heaven." He knew who he was without a doubt, and he came to demonstrate that fact to all of us. He was our mirror. He showed us who we are.
 
 [03:18:17] Art Bell:  
 Well, then, why are you asking me questions that you already have the answer to?
@@ -3638,7 +3638,7 @@ Yeah, I got one thing. You know, like yeah, I got this world welfare. Why do we 
 You mean try try to help out the rest of the world?
 
 [03:24:03] Caller 46:  
-Yeah, I mean if the country can't make it on their own, it's not our responsibility. For me to work my butt off every day, eight five days a week, and then I have to turn around and give my hard-earned money to somebody like in South Africa or South America. That shouldn't instead of happening like Sally Struthers gets on the TV and says, " Well, don't you want to give these people more money so for you know so you can help these kids out?" Yeah, you what I say? Sterilize more of the sterilize more of the women down there.
+Yeah, I mean if the country can't make it on their own, it's not our responsibility. For me to work my butt off every day, eight five days a week, and then I have to turn around and give my hard-earned money to somebody like in South Africa or South America. That shouldn't instead of happening like Sally Struthers gets on the TV and says, "Well, don't you want to give these people more money so for you know so you can help these kids out?" Yeah, you what I say? Sterilize more of the sterilize more of the women down there.
 
 [03:24:35] Art Bell:  
 You know what? I always thought it'd be a good idea. Give food to the rest of the world, but put birth control in it.

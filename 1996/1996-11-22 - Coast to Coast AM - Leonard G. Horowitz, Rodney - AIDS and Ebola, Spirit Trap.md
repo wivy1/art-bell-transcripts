@@ -8,7 +8,7 @@
 Talk Radio 790 KABC presents Coast to Coast AM with Art Bell.
 
 [00:00:16] Art Bell:  
-From the high desert in the Great American Southwest, I bid you good evening or good morning, as the case may be, a Friday night, Saturday morning, or a Monday night, Tuesday morning, as the case may be, in all these great time zones, these many many time zones, from the Tahitian and Hawaiian island chains in the west all the way east to the Caribbean, U.S. Virgin Islands, soon Puerto Rico, south into South America and north all the way to the pole. Worldwide on the internet, this is Coast to Coast AM. I'm Art Bell. With all the dangers our world faces, really big dangers, the biggest may be the smallest viruses, and that's what we're going to talk about this morning with Dr. Leonard Horowitz, and he wrote a monstrous book on emerging viruses, AIDS, and Ebola. Nature accident or intentional? We'll talk about their nature. Perhaps the Gulf War. Well, I want to say virus. I don't know it's virus. Might be a virus. We're going to find out. We're going to talk generally about viruses and why there seem to be more of them, like everything else these days, and so we will get to that shortly. There was a line in a famous movie that I saw recently, in which a female agent, intelligence agent, said, " I never let the little things bother me." Some little things should bother you, and they are the small ones-the viruses. Doctor Leonard Horowitz, welcome to the program.
+From the high desert in the Great American Southwest, I bid you good evening or good morning, as the case may be, a Friday night, Saturday morning, or a Monday night, Tuesday morning, as the case may be, in all these great time zones, these many many time zones, from the Tahitian and Hawaiian island chains in the west all the way east to the Caribbean, U.S. Virgin Islands, soon Puerto Rico, south into South America and north all the way to the pole. Worldwide on the internet, this is Coast to Coast AM. I'm Art Bell. With all the dangers our world faces, really big dangers, the biggest may be the smallest viruses, and that's what we're going to talk about this morning with Dr. Leonard Horowitz, and he wrote a monstrous book on emerging viruses, AIDS, and Ebola. Nature accident or intentional? We'll talk about their nature. Perhaps the Gulf War. Well, I want to say virus. I don't know it's virus. Might be a virus. We're going to find out. We're going to talk generally about viruses and why there seem to be more of them, like everything else these days, and so we will get to that shortly. There was a line in a famous movie that I saw recently, in which a female agent, intelligence agent, said, "I never let the little things bother me." Some little things should bother you, and they are the small ones-the viruses. Doctor Leonard Horowitz, welcome to the program.
 
 [00:01:54] Leonard G. Horowitz:  
 Thank you, Art.
@@ -65,7 +65,7 @@ That was ruled out. That what they showed is that it's true that sterilization o
 Right. How do we know that Dr. Acker had the attitude you described-that he felt that the government had done this and he was going to get back at them by killing others? How do we know he had that attitude?
 
 [00:06:17] Leonard G. Horowitz:  
-Because I did something that you didn't hear about, nor did any of the American people. I cross-matched Dr. Acker's personality profile with those of 36 serial killers studied by the FBI. I used the FBI's methods and materials to evaluate and investigate the case, and Dr. Acker maintained a classic organized serial killer personality profile, crime scene profile, and developmental history. That's how come I can say with a great deal of confidence, and I published this in December ' 94 issue of the British Dental Journal, initially in a article called " Murder and Cover Up" could explain the Florida Dental Aids mystery, and then that subsequently led to the publication of my last book called " Deadly Innocence: The Kimberly Bergalis Case." Now, the American news media blacked it out. I was interviewed on the BBC. British dentists and the British people know more about this issue than the American people.
+Because I did something that you didn't hear about, nor did any of the American people. I cross-matched Dr. Acker's personality profile with those of 36 serial killers studied by the FBI. I used the FBI's methods and materials to evaluate and investigate the case, and Dr. Acker maintained a classic organized serial killer personality profile, crime scene profile, and developmental history. That's how come I can say with a great deal of confidence, and I published this in December ' 94 issue of the British Dental Journal, initially in a article called "Murder and Cover Up" could explain the Florida Dental Aids mystery, and then that subsequently led to the publication of my last book called "Deadly Innocence: The Kimberly Bergalis Case." Now, the American news media blacked it out. I was interviewed on the BBC. British dentists and the British people know more about this issue than the American people.
 
 [00:07:13] Art Bell:  
 Well, that's frequently true of BBC reporting. It's very thorough. so how many people did he infect?
@@ -116,7 +116,7 @@ Doctor, backtracking for just one second, I've never heard. How did Doctor Acker
 Got infected. I believe 1985. He was had a sex partner who was HIV positive, and that sex partner, after the affair, called Doctor Acker, told him that he was HIV positive and that Doctor Acker should get tested. And Doctor Acker lived. That's one of his traits: in denial, and so he never did get tested until it was December 18, October 8, 1987, was when he first really realized. He he waited two years at least.
 
 [00:11:18] Art Bell:  
-I see. Fascinating. let's let's backtrack before we begin talking about the origin a little bit. I've got a piece of material on you here, and it says, " Sure, AIDS came from African monkeys, but what they don't tell you is what they did to the monkeys." And I was curious what that meant.
+I see. Fascinating. let's let's backtrack before we begin talking about the origin a little bit. I've got a piece of material on you here, and it says, "Sure, AIDS came from African monkeys, but what they don't tell you is what they did to the monkeys." And I was curious what that meant.
 
 [00:11:42] Leonard G. Horowitz:  
 Well, what that means is that's exactly what I learned. What they did to the monkeys is they, and when I say they, I'm talking about now the famed or infamous Dr. Robert Gallo, the alleged discoverer of the AIDS virus
@@ -242,10 +242,10 @@ You agree with him?
 I agree with that. Well, actually, I agree that HIV is a co-factor. I'm less strong about it than he is. See when I when I see Doctor Duesberg. Now you have to understand I'm an expert in media. I'm not an expert in virology. I'm an expert in media. I know how the media is used to twist people's minds and for what purposes. And I can tell you that what Doctor Duesberg is not saying is more important than the 80 percent of what he's saying. The 80 percent of what he's saying is that HIV does not cause AIDS. That the drugs, lifestyle risks, poppers, yep, and the AZT, ddI, 3TC, protease inhibitors, all that stuff is killing people. I agree. It is. There's probably more people dying from those drugs than the people dying from the actual virus.
 
 [00:21:46] Art Bell:  
-Well, let me tell you what-that's what he said about AZT, that it's killing people. And he said, " Look, the immune system does, when you take AZT, show a brief spike. It shows a spike, and and you get a better count for a little while, but then it quickly goes downhill from there." And he claims that AZT is actually what's killing the people.
+Well, let me tell you what-that's what he said about AZT, that it's killing people. And he said, "Look, the immune system does, when you take AZT, show a brief spike. It shows a spike, and and you get a better count for a little while, but then it quickly goes downhill from there." And he claims that AZT is actually what's killing the people.
 
 [00:22:06] Leonard G. Horowitz:  
-I agree with that. See, but what he's not telling you, and it's just the typical government disinformation program, goes like this: you may be aware of it. Eighty percent is peppered, eighty percent truth peppered with about twenty percent lies. See, it was British poet Tennyson that said, " Lies peppered with half truths are the hardest matters to fight." And indeed, what Doctor Duesberg is saying is is eighty percent correct, not and then the other twenty percent is what he's not telling you is that he was intimately involved in the development of these types of viruses under the highly funded, largely secret Special Virus Cancer Program, which ran between 1962 and 1976.
+I agree with that. See, but what he's not telling you, and it's just the typical government disinformation program, goes like this: you may be aware of it. Eighty percent is peppered, eighty percent truth peppered with about twenty percent lies. See, it was British poet Tennyson that said, "Lies peppered with half truths are the hardest matters to fight." And indeed, what Doctor Duesberg is saying is is eighty percent correct, not and then the other twenty percent is what he's not telling you is that he was intimately involved in the development of these types of viruses under the highly funded, largely secret Special Virus Cancer Program, which ran between 1962 and 1976.
 
 [00:22:53] Art Bell:  
 All right, AIDS is particularly devastating in Central Africa, of course.
@@ -413,7 +413,7 @@ Okay. It was the story of a virus getting into an airplane, and then they wouldn
 Yes, correct.
 
 [00:32:17] Leonard G. Horowitz:  
-Well, a reporter from the Miami Herald called me and they said to me, " Dr. Horowitz, you're just written this book, Emerging Viruses: Agents of Bola. You're an expert." He says, " What do you think? Is this possible that you could create a virus, a respiratory virus, airborne virus that could cause heart failure?" I said to him, " That's absolutely correct. You can. There's no doubt in my mind that you could do that." So he types that in, and I said, " Now, can I talk to you off the record for a minute?" He says, " Yes." I said, " I can even tell you who made those viruses." He says, " What?" I said, " Yeah, those types of viruses were made by Mark Chitigny and Alfred Hellman from the Atomic Energy Commission." He says, " What? How do you know that?" I said, " I have their contracts."
+Well, a reporter from the Miami Herald called me and they said to me, "Dr. Horowitz, you're just written this book, Emerging Viruses: Agents of Bola. You're an expert." He says, "What do you think? Is this possible that you could create a virus, a respiratory virus, airborne virus that could cause heart failure?" I said to him, "That's absolutely correct. You can. There's no doubt in my mind that you could do that." So he types that in, and I said, "Now, can I talk to you off the record for a minute?" He says, "Yes." I said, "I can even tell you who made those viruses." He says, "What?" I said, "Yeah, those types of viruses were made by Mark Chitigny and Alfred Hellman from the Atomic Energy Commission." He says, "What? How do you know that?" I said, "I have their contracts."
 
 [00:32:59] Art Bell:  
 What made with what intent?
@@ -494,7 +494,7 @@ All right, doctor, hold tight. We'll be back to you after the top of the hour. D
 The way.
 
 [00:36:45] Art Bell:  
-Dr. Leonard Horowitz is a Harvard graduate. He's here talking to us about viruses, and I asked about Ebola prior to the hour, top of the hour. He said, " Well, if Ebola became airborne and got loose in one of our cities, it would quickly burn out after taking one of our cities." And I suppose then there'd be even more funding, wouldn't there, Doctor?
+Dr. Leonard Horowitz is a Harvard graduate. He's here talking to us about viruses, and I asked about Ebola prior to the hour, top of the hour. He said, "Well, if Ebola became airborne and got loose in one of our cities, it would quickly burn out after taking one of our cities." And I suppose then there'd be even more funding, wouldn't there, Doctor?
 
 [00:37:08] Leonard G. Horowitz:  
 Indeed. You know, before we begin, you know, I'd be grateful to ask you if we might give your listeners information on where they might get the book. Of
@@ -866,7 +866,7 @@ Yes,
 That was produced by Merck Sharp & Dohme Laboratories in cooperation with the Food and Drug Administration, the Centers for Disease Control, and the National Institute of Allergy and Infectious Diseases. These are the same people that are promoting massive inoculation programs. They have known. We have documented facts obtained through some of it through the Freedom of Information Act that knew that these vaccines were contaminated, and they still know that these vaccines are contaminated. So you have to begin to wonder what is the agenda? It's only it's either money.
 
 [01:09:11] Art Bell:  
-Well, you know, the inclination of the skeptics would be to say, " Ah, come on, conspiracy, conspiracy everywhere here." They knew they were contaminated. I just can't buy into that. But the fact of the matter is, we now know that a lot of blood was contaminated, and in various parts of the world, they were very well aware that blood was contaminated with AIDS, and they continued to produce the the anti clotting agent with massive amounts of blood they knew was contaminated and spread AIDS like crazy.
+Well, you know, the inclination of the skeptics would be to say, "Ah, come on, conspiracy, conspiracy everywhere here." They knew they were contaminated. I just can't buy into that. But the fact of the matter is, we now know that a lot of blood was contaminated, and in various parts of the world, they were very well aware that blood was contaminated with AIDS, and they continued to produce the the anti clotting agent with massive amounts of blood they knew was contaminated and spread AIDS like crazy.
 
 [01:09:45] Leonard G. Horowitz:  
 Now, who is who was associated with the decision to spread that blood?
@@ -1256,7 +1256,7 @@ Yes, as a matter of fact, Dr. Martin and Dr. Nicolson are specifically working i
 Yes.
 
 [01:36:40] Leonard G. Horowitz:  
-You know, and then the physicians. When you go back, it's horrifying how brainwashed physicians are by the pharmaceutical companies. If you go back and you say, " Well, I'm suffering from you know a disease," it looks to me like it's associated with a vaccine. They say you know it's in your genes.
+You know, and then the physicians. When you go back, it's horrifying how brainwashed physicians are by the pharmaceutical companies. If you go back and you say, "Well, I'm suffering from you know a disease," it looks to me like it's associated with a vaccine. They say you know it's in your genes.
 
 [01:36:55] Art Bell:  
 Yes, indeed, that seems the the ready explanation. You were about to say even worse.
@@ -1400,7 +1400,7 @@ Yeah, let's that because that's what people want to know about.
 Yeah. First of all, you do not have to have your children in most states vaccinated. You can say for spiritual, religious reasons exempt out of it. Get your physician to write your note. They have specific notes. Now, this goes into my situation in New York. We'll get into that maybe later. Well,
 
 [01:45:44] Art Bell:  
-Doctor, how how do you get a physician who is going to say, " Look, are you are you out of your mind? You need these inoculations." I'm not going to write something that's going to get you out of this. How do you find a doctor?
+Doctor, how how do you get a physician who is going to say, "Look, are you are you out of your mind? You need these inoculations." I'm not going to write something that's going to get you out of this. How do you find a doctor?
 
 [01:45:56] Leonard G. Horowitz:  
 Well, most of the schools even have those forms that people have to sign, and most there in most areas there are physicians that you can find that will do that for you. My family physician did that for us.
@@ -1439,7 +1439,7 @@ Good morning, Doctor Horowitz.
 Good morning.
 
 [01:47:05] Caller 9:  
-I started to say I've enjoyed this show, but that's that's kind of the wrong phrase. Yeah, the wrong phrase. I mean, it's been very enlightening, but some of the most horrifying, I guess, news that I've heard as long as I can remember. I was diagnosed in 1986 with Epstein-Barr virus. I suffered for probably about six years with so many kinds of symptoms. I mean, it is too long to go into. I was retested in 1994. Still showed symptoms of chronic mononucleosis, Epstein-Barr, and back in 86 when I was first diagnosed. I guess they didn't really know as much as they do now. It was back before it was called chronic fatigue. To my knowledge, I mean, I you know when I asked the doctor how I contracted this, he was like, " You know, well, this germ is, or this virus is present in water. It's everywhere. You know, your immune system must have just been at a low, and and it hit you." Yeah, it's
+I started to say I've enjoyed this show, but that's that's kind of the wrong phrase. Yeah, the wrong phrase. I mean, it's been very enlightening, but some of the most horrifying, I guess, news that I've heard as long as I can remember. I was diagnosed in 1986 with Epstein-Barr virus. I suffered for probably about six years with so many kinds of symptoms. I mean, it is too long to go into. I was retested in 1994. Still showed symptoms of chronic mononucleosis, Epstein-Barr, and back in 86 when I was first diagnosed. I guess they didn't really know as much as they do now. It was back before it was called chronic fatigue. To my knowledge, I mean, I you know when I asked the doctor how I contracted this, he was like, "You know, well, this germ is, or this virus is present in water. It's everywhere. You know, your immune system must have just been at a low, and and it hit you." Yeah, it's
 
 [01:48:12] Leonard G. Horowitz:  
 Garbage.
@@ -1457,7 +1457,7 @@ Yes, I did. As a matter of fact,
 So did so did I actually.
 
 [01:48:45] Leonard G. Horowitz:  
-Oh, most of us did. Most of us are walking around with monkey virus genes in our bodies right now because of it. Read the Money Magazine article this month, December ninety six issue of Money Magazine. You must get that. Okay. See, Bernice Eddy, she was the the Bureau of Biologics director in charge of testing vaccines, the Salk and Sabin vaccines, and she inoculated a dozen monkeys with the Salk vaccine. They all killed, over paralyzed, or dead. Then what happened was she took this information. She took pictures and the photographs. She took those to the director of the NIH. He confiscated the photographs, demoted and defunded her. Ten years later, she nineteen seventy two she went to Congress and in front of Congress she says, " If you continue to allow these vaccines to go out in the next 20 years, you will have epidemics unlike the world has ever seen. Epidemics of cancer, of all sorts of epidemics."
+Oh, most of us did. Most of us are walking around with monkey virus genes in our bodies right now because of it. Read the Money Magazine article this month, December ninety six issue of Money Magazine. You must get that. Okay. See, Bernice Eddy, she was the the Bureau of Biologics director in charge of testing vaccines, the Salk and Sabin vaccines, and she inoculated a dozen monkeys with the Salk vaccine. They all killed, over paralyzed, or dead. Then what happened was she took this information. She took pictures and the photographs. She took those to the director of the NIH. He confiscated the photographs, demoted and defunded her. Ten years later, she nineteen seventy two she went to Congress and in front of Congress she says, "If you continue to allow these vaccines to go out in the next 20 years, you will have epidemics unlike the world has ever seen. Epidemics of cancer, of all sorts of epidemics."
 
 [01:49:40] Art Bell:  
 And that's exactly what we have.
@@ -2362,7 +2362,7 @@ Good morning, Art Bob Pocatello.
 Hi, Bob. What's up?
 
 [02:20:39] Caller 13 (Bob):  
-Well, you know, I was laying there sleeping. I just heard part of this, and I said, " Hey, that's something interesting." But just some cautions there, Rodney, and a question. You know, when Art has interviewed Malachi Martin, and especially in this last time, I think it was five times Malachi said that we have to remember that Lucifer can appear as an angel of light. And Courtney made comment about subspace, which he makes reference to what's probably commonly known as the spirit world. Well, the spirit world has hasn't really been emphasized too much, but it is inhabited by both good and evil spirits. And perhaps Art could get the discussion from Brother Malachi in this. But but in any case, you're playing with nitro there, and and I can't help but feel that a lot of people that who might be into spirit transferal or remote viewing or anything else, when they start inviting, When they start inviting spirits, spiritual experiences-if they're not really aware of what they might be getting into-it'll turn into something like Art's Ouija board experience.
+Well, you know, I was laying there sleeping. I just heard part of this, and I said, "Hey, that's something interesting." But just some cautions there, Rodney, and a question. You know, when Art has interviewed Malachi Martin, and especially in this last time, I think it was five times Malachi said that we have to remember that Lucifer can appear as an angel of light. And Courtney made comment about subspace, which he makes reference to what's probably commonly known as the spirit world. Well, the spirit world has hasn't really been emphasized too much, but it is inhabited by both good and evil spirits. And perhaps Art could get the discussion from Brother Malachi in this. But but in any case, you're playing with nitro there, and and I can't help but feel that a lot of people that who might be into spirit transferal or remote viewing or anything else, when they start inviting, When they start inviting spirits, spiritual experiences-if they're not really aware of what they might be getting into-it'll turn into something like Art's Ouija board experience.
 
 [02:21:56] Art Bell:  
 Oh yeah, it could certainly turn into something negative. Are you at all? I mean, during this whole period, Rodney, surely, especially in the beginning, it must have had you totally freaked out,
@@ -2569,7 +2569,7 @@ Oh, she'll be back. She'll be back in the morning,
 Right? Flipping the switch, but I wouldn't dare do it without her.
 
 [02:28:39] Art Bell:  
-You know what I would do? I would do. I would do a test. I I would have her contact Everett, and again ask, " You're really going to stay if we turn this thing off?" And then turn it off, and if Everett goes sliding, slipping, and sliding back to wherever, then well, then you will know that you were definitely lied to, and that would put into question all the information, other information. Or if Everett stays, then I think that would underscore the other information,
+You know what I would do? I would do. I would do a test. I I would have her contact Everett, and again ask, "You're really going to stay if we turn this thing off?" And then turn it off, and if Everett goes sliding, slipping, and sliding back to wherever, then well, then you will know that you were definitely lied to, and that would put into question all the information, other information. Or if Everett stays, then I think that would underscore the other information,
 
 [02:29:12] Rodney:  
 Right?

@@ -20,7 +20,7 @@ Hey, I took a little fishing trip one night. Look up in the sky, and I see a lit
 And what was he saying it was?
 
 [00:13:17] Caller 1:  
-Well, we're watching this thing, and all of a sudden he says, " By God, I know what it is." He says, " It's a meteorite." Yeah. Said, but it's going the wrong way.
+Well, we're watching this thing, and all of a sudden he says, "By God, I know what it is." He says, "It's a meteorite." Yeah. Said, but it's going the wrong way.
 
 [00:13:25] Art Bell:  
 Meteorites don't exactly. I don't think you describe them as flying along.
@@ -41,7 +41,7 @@ I see.
 And we don't know what it was.
 
 [00:14:09] Art Bell:  
-Okay, well, I certainly don't either. But I appreciate the report, and I would I would not really attribute any of those characteristics to a meteorite at all. Nor, by the way, and I've said this a million times before. Let me say it again. Inevitably, when something comes crashing to the ground, people say, " Well, it was a meteorite." We don't know that until you find the hot rock, or even one tested that's cold. You don't know that it was a meteorite. There's simply no way to know that. And so I think they people tend to sling that term around too easily when you see something flashing across the sky. I suppose the natural human instinct is to assign a logical conclusion to it, but until you find that rock, well, wild card line. You're on the air. Hello.
+Okay, well, I certainly don't either. But I appreciate the report, and I would I would not really attribute any of those characteristics to a meteorite at all. Nor, by the way, and I've said this a million times before. Let me say it again. Inevitably, when something comes crashing to the ground, people say, "Well, it was a meteorite." We don't know that until you find the hot rock, or even one tested that's cold. You don't know that it was a meteorite. There's simply no way to know that. And so I think they people tend to sling that term around too easily when you see something flashing across the sky. I suppose the natural human instinct is to assign a logical conclusion to it, but until you find that rock, well, wild card line. You're on the air. Hello.
 
 [00:15:03] Caller 2 (Rick):  
 Hey, Art. How's it going?
@@ -71,7 +71,7 @@ Yes.
 And I kind of find it harder to believe because if these beings are so advanced than we are, wouldn't it be impossible to reverse engineer some craft? I mean, to me, that would be like.
 
 [00:15:41] Art Bell:  
-No, not necessarily. Even if they're very advanced, you would be quite surprised what a good scientist can do if you have the actual machinery. And I'm not saying that we've actually reverse engineered anything, but if you have the machinery in front of you, then reverse engineering is a whole lot easier than inventing. In other words, you can say to yourself, " What does this do?" Well, let's take this apart and see how it does it. That's kind of reverse engineering, going slowly and figuring out how somebody did something much easier than reinventing the wheel, so to speak. East of the Rockies, you're on the air. Hello.
+No, not necessarily. Even if they're very advanced, you would be quite surprised what a good scientist can do if you have the actual machinery. And I'm not saying that we've actually reverse engineered anything, but if you have the machinery in front of you, then reverse engineering is a whole lot easier than inventing. In other words, you can say to yourself, "What does this do?" Well, let's take this apart and see how it does it. That's kind of reverse engineering, going slowly and figuring out how somebody did something much easier than reinventing the wheel, so to speak. East of the Rockies, you're on the air. Hello.
 
 [00:16:26] Caller 3:  
 Hello. How are you doing, Art?
@@ -161,7 +161,7 @@ Yeah, I'll buy some of that. You think China really is behind this, huh?
 I think ultimately, in the long run, China's behind this. I think I view it as a proxy war.
 
 [00:19:41] Art Bell:  
-They probably got something to do with it, but I don't think you could pin a big pin on China and say, " Let's go."
+They probably got something to do with it, but I don't think you could pin a big pin on China and say, "Let's go."
 
 [00:19:48] Caller 4 (Mike):  
 No, it's not. It's not clear. It's not evidence at this point. But I think down the road, in the long run, you know, the Middle East is does provide a large share of petroleum for.
@@ -605,7 +605,7 @@ Yeah, that's what spooks me a lot. We're at 380 parts per million carbon dioxide
 Which we're doing,
 
 [00:50:08] Peter Ward:  
-Which we're doing very quickly, and interestingly, I have one of the great experts on ice caps down in my guest bedroom, Joe Kirschvink from Caltech, the man who discovered Snowball Earth, is here for four days working with me. And I asked him tonight. I said, " Look, I'm going to be on Art Bell tonight. And how long do you think it would take to melt Greenland?" And he said, " A thousand years at the rate we're going." Well, that sounds like a long time, but geologically, it's an instant. So we could start this gas attack mass extinction process in a thousand years or somewhat less. Well, we're starting the process now, but we've got a thousand years to correct it.
+Which we're doing very quickly, and interestingly, I have one of the great experts on ice caps down in my guest bedroom, Joe Kirschvink from Caltech, the man who discovered Snowball Earth, is here for four days working with me. And I asked him tonight. I said, "Look, I'm going to be on Art Bell tonight. And how long do you think it would take to melt Greenland?" And he said, "A thousand years at the rate we're going." Well, that sounds like a long time, but geologically, it's an instant. So we could start this gas attack mass extinction process in a thousand years or somewhat less. Well, we're starting the process now, but we've got a thousand years to correct it.
 
 [00:50:47] Art Bell:  
 Assuming that the thousand year figure is correct, what would you do between now and then, or now and the no turning back point, to correct it?
@@ -746,7 +746,7 @@ Wow!
 And it's going to be, and even before it's totally gone, sea level begins to rise really fast. And so this this upward rise in sea level-I mean, let's face it, our the country of Bangladesh-if they had a six-foot rise in sea level, between one third and one half the population would be displaced. Where are they going to go? They have to go inland, and the whole Bangladesh has no mountains. You know, it's stuck a big lowland. There was a big tidal wave some years ago, not the most recent one that killed many people there, just because it's so low. Bangladesh is one of many countries that even a four to five foot sea level rise will just devastate. I mean, devastate because the farmlands are gone and the displacement of people. Where are the people going to go? We.
 
 [01:07:50] Art Bell:  
-I have no idea, Professor, but I do know this: I know that when you mention when you have stories in the news about mass anything in Bangladesh, people roll their eyes like, " Yeah, you know that kind of stuff always happens in Bangladesh."
+I have no idea, Professor, but I do know this: I know that when you mention when you have stories in the news about mass anything in Bangladesh, people roll their eyes like, "Yeah, you know that kind of stuff always happens in Bangladesh."
 
 [01:08:06] Peter Ward:  
 Well, let's try San Francisco, Seattle, New York, and Washington, D.C., then.
@@ -833,7 +833,7 @@ Well, it looks like pretty soon is is certainly happening. If we if we look at t
 That's right.
 
 [01:14:38] Peter Ward:  
-And people say, " Aha, it's over. We got through that." The other thing I keep finding about this whole global warming debate that's so troubling is is that people want it to be over, and the press kind of views it as well. We've done that story now. It's time to move on to something else.
+And people say, "Aha, it's over. We got through that." The other thing I keep finding about this whole global warming debate that's so troubling is is that people want it to be over, and the press kind of views it as well. We've done that story now. It's time to move on to something else.
 
 [01:14:54] Art Bell:  
 I know that's our breath. A
@@ -902,10 +902,10 @@ Is your visitor of a mind to say a word or two?
 Well, I went down and pounded on the door, and he seems to be snoring away. Maybe not.
 
 [01:20:49] Art Bell:  
-All right. Look, I've invited the audience. The only way I can I I can reasonably see to drill this into people's heads and get them to understand is to have some contrarian points of view, and people are very hesitant to do that. You know, to approach a guest and say, " No, no, no, no, I think you're full of it," and here's why. And so I'd like to get we'll screen and we'll get to some of that. All right, it'll make it a much more interesting program. I don't want people just agreeing, or we don't get anywhere. I do want to ask you though, with respect to the Greenland ice sheet, which is very, very important because that ice, of course, is above sea level, and when it melts, if it melts, it will add to sea level in a way that'll make Manhattan and a lot of other places very uncomfortable. Now, what do we know about the stability of the Greenland ice sheet?
+All right. Look, I've invited the audience. The only way I can I I can reasonably see to drill this into people's heads and get them to understand is to have some contrarian points of view, and people are very hesitant to do that. You know, to approach a guest and say, "No, no, no, no, I think you're full of it," and here's why. And so I'd like to get we'll screen and we'll get to some of that. All right, it'll make it a much more interesting program. I don't want people just agreeing, or we don't get anywhere. I do want to ask you though, with respect to the Greenland ice sheet, which is very, very important because that ice, of course, is above sea level, and when it melts, if it melts, it will add to sea level in a way that'll make Manhattan and a lot of other places very uncomfortable. Now, what do we know about the stability of the Greenland ice sheet?
 
 [01:21:38] Peter Ward:  
-Well, we certainly know that it's melting more rapidly now than any time since people began observing. Some curious stuff going on. It's thinning at the edges. Part of it is thickening in the center, and people have taken some false hope from that, saying, " See, it's right in the middle. It's getting thicker." But this is because it's snowing a little more heavily up there because of the warming going on all around. The thinning itself is what's so scary. It thins to a certain point where then big pieces of it break off, and much more rapid melting takes place. So it's not a straight line. It's a long, slow melt, and then a really rapid disintegration.
+Well, we certainly know that it's melting more rapidly now than any time since people began observing. Some curious stuff going on. It's thinning at the edges. Part of it is thickening in the center, and people have taken some false hope from that, saying, "See, it's right in the middle. It's getting thicker." But this is because it's snowing a little more heavily up there because of the warming going on all around. The thinning itself is what's so scary. It thins to a certain point where then big pieces of it break off, and much more rapid melting takes place. So it's not a straight line. It's a long, slow melt, and then a really rapid disintegration.
 
 [01:22:20] Art Bell:  
 And a really rapid disintegration.
@@ -914,7 +914,7 @@ And a really rapid disintegration.
 Yeah, you get to a certain point, and again, we're talking about tipping points, and this is where the really the physics and the dynamics of melting ice is becoming very interesting to an awful lot of ice physicists, and they're trying to understand now: at what point does this ice, instead of slowly drip away, really start speeding up and it's melting? And that's the big fear.
 
 [01:22:45] Art Bell:  
-Professor, how many of your colleagues disagree with you? How much disagreement is left? I mean, a lot of people have come on and said, " Look, global warming now is a settled science, and meaning there's no more argument to it. It's happening, and that's that." Is that your position, or are there still a lot of contrarian scientists out there?
+Professor, how many of your colleagues disagree with you? How much disagreement is left? I mean, a lot of people have come on and said, "Look, global warming now is a settled science, and meaning there's no more argument to it. It's happening, and that's that." Is that your position, or are there still a lot of contrarian scientists out there?
 
 [01:23:11] Peter Ward:  
 I don't know of any contrarian scientists about global warming where the debate still goes on is on these mass extinctions, because there are still people that think, oh, gee, you know, large body comets and asteroids are what caused these things, or maybe supernova or something extraterrestrial. This is so brand new, this understanding that several of our groups are finding was rapid global warming. That there's a lot of interesting give and take on that. I mean, that's where the frontier of the science is right now.
@@ -959,7 +959,7 @@ I just I don't get it. On the one hand, companies make what people want, and it 
 Well, there's one place on Earth where they really do help. I just spent four blessed months in Australia, and I was up at the North End, a place called Broome. They have a wet season, and in the wet season, it gets so muddy the roads disappear, and everybody had Land Rovers, and I realized why. If you get stuck out there, they're going to these nasty saltwater crocodiles, the Salties, and you really don't want to be stuck walking home with your car in the bog in that sort of country. But other than that, there's not really a need for all those suburban SUVs that we have in America.
 
 [01:27:39] Art Bell:  
-Well, there may not be a need, but there's a want, and that's all it takes. I mean, if people want them, then U.S. automakers are going to make them, but once again, they're going to be surprised. The gas prices are already moving into a place where lots of people are beginning to say, " You know, I can't handle this. Our family budget can't handle this, and so we're going to have to get a smaller car." So we're kind of right back where we were in the '70s.
+Well, there may not be a need, but there's a want, and that's all it takes. I mean, if people want them, then U.S. automakers are going to make them, but once again, they're going to be surprised. The gas prices are already moving into a place where lots of people are beginning to say, "You know, I can't handle this. Our family budget can't handle this, and so we're going to have to get a smaller car." So we're kind of right back where we were in the '70s.
 
 [01:28:05] Peter Ward:  
 Yeah, absolutely. I've heard that it's now costing a thousand dollars more per year for the typical family just on gasoline. I mean, that's that's a hit.
@@ -1016,7 +1016,7 @@ Now, you see, Professor, you mentioned the name Al Gore.
 Yep.
 
 [01:31:55] Art Bell:  
-Now I can guarantee you that just mentioning the name Al Gore will obliterate the thinking processes of a third of the listeners. Right there, I mean, they are so upset with Al Gore, they they hate him so much that they will say, " Oh, if he's saying anything about Al Gore, then I'm turning the radio off." I guarantee it. That's kind of message I'll get.
+Now I can guarantee you that just mentioning the name Al Gore will obliterate the thinking processes of a third of the listeners. Right there, I mean, they are so upset with Al Gore, they they hate him so much that they will say, "Oh, if he's saying anything about Al Gore, then I'm turning the radio off." I guarantee it. That's kind of message I'll get.
 
 [01:32:19] Peter Ward:  
 Well, have them call. Let's. This I love this. Let's. Let's have some give. Give and take here.
@@ -1106,7 +1106,7 @@ One of the most relevant and interesting critiques of all is: could the global w
 Yeah,
 
 [01:37:37] Peter Ward:  
-Those don't relate; they don't correlate at all to the climate cycles that we see in the planet. Now, maybe we have pulses of the sun that were more energetic before human history, before we've had a record of it. Well, we just can't answer that one. But at least the solar people that I know, and I've asked them explicitly, and they say, " No, I don't think so."
+Those don't relate; they don't correlate at all to the climate cycles that we see in the planet. Now, maybe we have pulses of the sun that were more energetic before human history, before we've had a record of it. Well, we just can't answer that one. But at least the solar people that I know, and I've asked them explicitly, and they say, "No, I don't think so."
 
 [01:37:56] Art Bell:  
 No, we're at a solar minimum right now.
@@ -1178,7 +1178,7 @@ It's a great question. Where's the energy going to come from?
 That's right.
 
 [01:44:14] Peter Ward:  
-Just coming off Australia, I was seeing a huge area of land with very few people in it, and what I saw taking place there is that they had a combination of giant solar fields and big wind wind generating machines that were they were fueling small villages. So what they're trying to do is is use the local sources around them instead of trying to build a plant that's large enough to to power an entire city, is do it small and do it locally and try to generate power around you. And also in Australia, they have people now that are putting solar panels on their roof and generating enough electricity that they're starting to sell it instead of they're buying electricity. They're they can start selling electricity, it's not cheap to put these panels on. It takes you about ten years of selling to break even, but after that, you're making money. And so there are solutions. And this is, of course, a very sunny place. But it's a case where Australian industries said, " Hey, let's jump on this." There's no reason why we can't have this all over Arizona, California, anywhere where we have very
+Just coming off Australia, I was seeing a huge area of land with very few people in it, and what I saw taking place there is that they had a combination of giant solar fields and big wind wind generating machines that were they were fueling small villages. So what they're trying to do is is use the local sources around them instead of trying to build a plant that's large enough to to power an entire city, is do it small and do it locally and try to generate power around you. And also in Australia, they have people now that are putting solar panels on their roof and generating enough electricity that they're starting to sell it instead of they're buying electricity. They're they can start selling electricity, it's not cheap to put these panels on. It takes you about ten years of selling to break even, but after that, you're making money. And so there are solutions. And this is, of course, a very sunny place. But it's a case where Australian industries said, "Hey, let's jump on this." There's no reason why we can't have this all over Arizona, California, anywhere where we have very
 
 [01:45:22] Art Bell:  
 Nevada
@@ -1232,7 +1232,7 @@ That's quite true.
 Short, so it doesn't work out.
 
 [01:49:20] Art Bell:  
-Caller, you might not have thought of that, but if you take a trip far up north, you'll find out he's quite right, and the growing season is horrendously short. So, I'm not sure it would be a case where we could just say, " Well, all right, we can't grow this in the U.S. anymore, but we'll grow it up in northern Canada or Greenland or whatever."
+Caller, you might not have thought of that, but if you take a trip far up north, you'll find out he's quite right, and the growing season is horrendously short. So, I'm not sure it would be a case where we could just say, "Well, all right, we can't grow this in the U.S. anymore, but we'll grow it up in northern Canada or Greenland or whatever."
 
 [01:49:39] Caller 19 (Jim):  
 May I make one more point?
@@ -1352,13 +1352,13 @@ Well, what the your interesting listener forgot to note is that the global warmi
 Okay, Professor, we're going to break here. We'll be right back. Well, all right. Professor Ward's book is " Life as We Do Not Know It." Is that correct, Professor?
 
 [02:03:11] Peter Ward:  
-Well, that's an older one. No, the one I've got out now is called " Under a Green Sky." Just came out two weeks ago.
+Well, that's an older one. No, the one I've got out now is called "Under a Green Sky." Just came out two weeks ago.
 
 [02:03:18] Art Bell:  
 Under a Green Sky is-is that actually what we would eventually get-a green sky?
 
 [02:03:24] Peter Ward:  
-Yeah, that title comes from again. I was talking to David Battisti, a really great modeler, and we were talking about what the future will look like in a globally warmed world. And he was telling me about up in the Arctic, things will really be different because in a globally warmed world, his calculations show the clouds will be higher than they are now, in, in a position that they do not exist. He said, " If you look up in the sky in the Arctic, you would never see a truly clear day." And the other deal, he said, " Look, you know, I suspect the sky would take on a greenish tint. The sun running through those very high clouds would probably subtly change the color." I mentioned this to my book editor, and they jumped all over that. They said, " You mean the sky is going to change color?" And I said, " Well, this guy thinks so." Well, they ran with it anyway. I think it's kind of fun, anyway, isn't it?
+Yeah, that title comes from again. I was talking to David Battisti, a really great modeler, and we were talking about what the future will look like in a globally warmed world. And he was telling me about up in the Arctic, things will really be different because in a globally warmed world, his calculations show the clouds will be higher than they are now, in, in a position that they do not exist. He said, "If you look up in the sky in the Arctic, you would never see a truly clear day." And the other deal, he said, "Look, you know, I suspect the sky would take on a greenish tint. The sun running through those very high clouds would probably subtly change the color." I mentioned this to my book editor, and they jumped all over that. They said, "You mean the sky is going to change color?" And I said, "Well, this guy thinks so." Well, they ran with it anyway. I think it's kind of fun, anyway, isn't it?
 
 [02:04:14] Art Bell:  
 I don't know if I'd call it fun. I'd call it. I'd call it worrisome. Jeff in Cleveland, thanks for waiting. You're on with Professor Ward.
@@ -1487,7 +1487,7 @@ Well, yeah, I think it might be. Again, I was talking to friends about this toda
 I had actually heard that Australia was one of the rare places where it wasn't going on, so it's there now too.
 
 [02:18:46] Peter Ward:  
-Oh yeah, Perth, Australia was being hard hit, and they have fruit growers who are trying to wring their hands, saying, " What are we going to do? We need honeybees."
+Oh yeah, Perth, Australia was being hard hit, and they have fruit growers who are trying to wring their hands, saying, "What are we going to do? We need honeybees."
 
 [02:18:54] Art Bell:  
 Yeah. All right, let's go to Paul in Inglewood, California. You are on with Professor Ward.
@@ -1697,7 +1697,7 @@ Okay, no, no, I can connect it. First of all, let me say that I'm a Catholic pri
 No, go ahead.
 
 [02:31:35] Caller 30 (John):  
-And and I'm taking liberties with this because Al Gore's been invoked, and he said this is a spiritual issue, this is a moral issue. So I'm taking just a little liberty, but I'm being scientific. Let me explain. Pope St. Gregory the Great said this. All right, in regards to what our lead, our Lord said in Luke chapter 21 verse 9, you shall hear of wars and seditions. You know, you asked why there's so much evil in the world. Be not terrified. These things must first come to pass, but the end is not yet present. And then he said to them, Nation shall rise against nation, kingdom against kingdom, and there shall be great earthquakes in divers places, and pestilences, and and famines, and terrors from heaven, and there shall be great signs. Now let me go to the meteorologist, Pope St. Gregory the Great. He points out, he says, " Behold, how our Lord says, when you shall hear of wars and seditions, be not terrified. These things must first come to pass, but the end is not yet presently." We should weigh these words of our Redeemer, in which he tells us that we must suffer things both from without and from within. This is coming to the weather, for wars are waged by a foreign enemy, and seditions arise among fellow citizens. When therefore he would warn us of troubles from within and from without, our Lord tells us what shall be done on one hand by our enemies, and on the other hand by our brethren. But to these evils that go before, since the end shall not follow immediately, he adds: nations shall rise against nations, kingdom against kingdom, and there shall be great earthquakes in divers places, and pestilences, and famines, and terrors from heaven, and there shall be great signs.
+And and I'm taking liberties with this because Al Gore's been invoked, and he said this is a spiritual issue, this is a moral issue. So I'm taking just a little liberty, but I'm being scientific. Let me explain. Pope St. Gregory the Great said this. All right, in regards to what our lead, our Lord said in Luke chapter 21 verse 9, you shall hear of wars and seditions. You know, you asked why there's so much evil in the world. Be not terrified. These things must first come to pass, but the end is not yet present. And then he said to them, Nation shall rise against nation, kingdom against kingdom, and there shall be great earthquakes in divers places, and pestilences, and and famines, and terrors from heaven, and there shall be great signs. Now let me go to the meteorologist, Pope St. Gregory the Great. He points out, he says, "Behold, how our Lord says, when you shall hear of wars and seditions, be not terrified. These things must first come to pass, but the end is not yet presently." We should weigh these words of our Redeemer, in which he tells us that we must suffer things both from without and from within. This is coming to the weather, for wars are waged by a foreign enemy, and seditions arise among fellow citizens. When therefore he would warn us of troubles from within and from without, our Lord tells us what shall be done on one hand by our enemies, and on the other hand by our brethren. But to these evils that go before, since the end shall not follow immediately, he adds: nations shall rise against nations, kingdom against kingdom, and there shall be great earthquakes in divers places, and pestilences, and famines, and terrors from heaven, and there shall be great signs.
 
 [02:33:18] Art Bell:  
 All right, Father, we're almost out of time. That's a great sign.
@@ -1745,7 +1745,7 @@ Under a Green Sky.
 Under a Green Sky.
 
 [02:35:59] Peter Ward:  
-I wanted to tell you really quickly. All my undergraduates, my stature has gone way up. This is the fourth time I've been on your show. I get these emails saying, " You know, you're on Art Bell. You are cool."
+I wanted to tell you really quickly. All my undergraduates, my stature has gone way up. This is the fourth time I've been on your show. I get these emails saying, "You know, you're on Art Bell. You are cool."
 
 [02:36:11] Art Bell:  
 My friend, thank you for being here, and be cool.

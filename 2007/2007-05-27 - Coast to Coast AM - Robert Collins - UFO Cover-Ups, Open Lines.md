@@ -123,7 +123,7 @@ They charged my debit card amount, but I've got no Pizza Punch.
 It'll be coming. Don't worry. We've had gazillions of orders. They now go straight to the Santa Barbara Olive Oil Company, I guess, to be fulfilled. And so, rest easy; it'll be there. I've had zillions of emails from people who have received it and absolutely love it.
 
 [00:18:49] Caller 3:  
-Well, I'm waiting, man. I'm waiting. But I sent him two emails. Went up to my neighbor and said, " Hey, log on there again and send him two emails." Gave him my phone number. I thought they'd call me and say, " You know, hang on, it'll."
+Well, I'm waiting, man. I'm waiting. But I sent him two emails. Went up to my neighbor and said, "Hey, log on there again and send him two emails." Gave him my phone number. I thought they'd call me and say, "You know, hang on, it'll."
 
 [00:19:00] Art Bell:  
 Right. All right. Well, back it up with an email to me. Maybe something got lost in the shuffle, but almost everybody's getting it.
@@ -189,13 +189,13 @@ Hello, Art. This is Tommy from Seattle.
 Yes, sir.
 
 [00:21:57] Caller 5 (Tommy):  
-I'd like to tell you and the audience some interesting information that happened to me during the third time that I was abducted by these gray aliens. Okay. They had me on the infamous steel table, running my my memories by recording them, and I was hostile about having my privacy invaded. And I said, " What the hell are you guys doing to me?" And they said, " Physical exam." And I said, " I really blew up there." And I says, " Fifty thousand years, and you guys are going to learn something from me on a physical exam?" And they says, " Well, the psychological exam is part of the physical," and that shut me up. They were about to send me back, and I asked them. I says, " What do you guys know about God?" Okay, and
+I'd like to tell you and the audience some interesting information that happened to me during the third time that I was abducted by these gray aliens. Okay. They had me on the infamous steel table, running my my memories by recording them, and I was hostile about having my privacy invaded. And I said, "What the hell are you guys doing to me?" And they said, "Physical exam." And I said, "I really blew up there." And I says, "Fifty thousand years, and you guys are going to learn something from me on a physical exam?" And they says, "Well, the psychological exam is part of the physical," and that shut me up. They were about to send me back, and I asked them. I says, "What do you guys know about God?" Okay, and
 
 [00:22:44] Art Bell:  
 It's a very good question. And how did they answer?
 
 [00:22:46] Caller 5 (Tommy):  
-And they, everything in the room stopped, and they stared at me. And one of them said, " That is a semi-eternal group of beings that rule the galaxy, seeding life."
+And they, everything in the room stopped, and they stared at me. And one of them said, "That is a semi-eternal group of beings that rule the galaxy, seeding life."
 
 [00:23:02] Art Bell:  
 Okay, semi-eternal doesn't make sense. Eternal is forever. Semi is less than ever.
@@ -210,7 +210,7 @@ Okay,
 They were semi-eternal, and they could die if they wanted to, or they could live on forever.
 
 [00:23:18] Art Bell:  
-That in itself is an interesting concept, isn't it? Would you want to live forever? And if so, when might you actually have had enough life and just say, " I'm done"?
+That in itself is an interesting concept, isn't it? Would you want to live forever? And if so, when might you actually have had enough life and just say, "I'm done"?
 
 [00:23:30] Caller 5 (Tommy):  
 Yeah. Well, they went on to say that all the 18 gray races and all the other races in the galaxy were slowly evolving into these energy beings, and this was this was the ultimate end of evolution.
@@ -267,7 +267,7 @@ I think it's a good idea. Bugs, Bigfoot dilemma. Here's the solution: it's so si
 Again, again, I agree with you completely. The the hitch there, of course, is getting the people and the labs who would do the work, and I guess protect Bugs along the way. Now, his idea about the border was probably a good one. After all, the insurgents are pouring in across the borders. There's no question about it. I guess in some ways, and I've said this before, we're there now, and I'm not going to argue any more about the wisdom of going into Iraq in the first place or not. Fact is, we're there. So, what do we do? I guess we continue to fight those that want to kill us. But there's got to be an exit, exit, or pacification strategy, a workable one drawn up somewhere along the line. We just don't see it happening yet, and it's it certainly is a real puzzle. First time caller line, you're on the air. Hello, going once, going twice, gone west of the Rockies. You're on the air.
 
 [00:28:04] Caller 7:  
-Yes, good evening, Mister Bell. Thank you so much for taking my call. I do believe that that was very excellent. His suggestions about Bigfoot and how to exit Iraq. I do believe that if we went back to the way they were covering Vietnam and show each and every one of those coffins. Yeah, I know. Come back, and we'll say, " Oh no, we got to relive that nightmare." Myself, I'm retired Air Force, so I'm totally supporting those troops 100 because when I was nine years old, we were getting letters from a classmate's brother who was in the trenches in country, writing by burning the midnight oil and writing letters, and just we totally supported them. We loved that guy.
+Yes, good evening, Mister Bell. Thank you so much for taking my call. I do believe that that was very excellent. His suggestions about Bigfoot and how to exit Iraq. I do believe that if we went back to the way they were covering Vietnam and show each and every one of those coffins. Yeah, I know. Come back, and we'll say, "Oh no, we got to relive that nightmare." Myself, I'm retired Air Force, so I'm totally supporting those troops 100 because when I was nine years old, we were getting letters from a classmate's brother who was in the trenches in country, writing by burning the midnight oil and writing letters, and just we totally supported them. We loved that guy.
 
 [00:29:02] Art Bell:  
 I think just about sir, just about everybody. You don't hear anybody who doesn't support the troops. That's just plain anti-American. Everybody supports the troops. It is important to draw a line between supporting the troops and supporting the the fact of the war itself. Actually, I'm pretty close to supporting both at this point. I thought it was foolish prior to our going in. I certainly I I didn't support it, and those of you who are longtime listeners know that. But we're there now, and I really do believe that we are fighting an enemy that ultimately, perhaps not right away, but ultimately, given a free hand to take Iraq and turn it again into something awful, would then sponsor across the seas as many people to kill Americans as they could muster. I don't think a whole lot of doubt about that, and you really should keep that in mind before saying we should just pack up and go away. Wildcard line, you're on the air. Hello.
@@ -381,7 +381,7 @@ Okay. Well, I just wanted to throw that throw that out there. I thought it was a
 I watched a couple of anti-global warming pieces on the internet earlier today, and it was interesting. They made their points as well. So I don't know, by fire or ice, I haven't figured it out fully yet. But I'd put my money, I think, on fire or heat.
 
 [00:35:34] Caller 11 (Marcos):  
-I see. Well, I also thought there was one other interesting thing about it: how the scientist that was working on it, his question was, " Could where would life be if, if at all, if there was, if the Earth was totally frozen?" And he discovered that when ice, you know, melts at a fast rate, it gets cloudy, but when it melts at a very slow rate. It's very clear, and any sunlight would go straight through to the middle. And he found that there would be some kind of algae or some kind of life somewhere, even if the Earth was completely frozen.
+I see. Well, I also thought there was one other interesting thing about it: how the scientist that was working on it, his question was, "Could where would life be if, if at all, if there was, if the Earth was totally frozen?" And he discovered that when ice, you know, melts at a fast rate, it gets cloudy, but when it melts at a very slow rate. It's very clear, and any sunlight would go straight through to the middle. And he found that there would be some kind of algae or some kind of life somewhere, even if the Earth was completely frozen.
 
 [00:36:13] Art Bell:  
 Oh, I I agree with that. Thank you. Certainly, life is incredible. The places life can exist where you never would imagine it to be so. The volcano vents, very very deep in the ocean, harbor life. Life surrounds them. It's just amazing. There are there's life going on in places that well, if you apply the standard of where life can exist here, to even some of the harsher planets that we've examined and declared unlivable, there would be some form of life, assuming that life is abundant. And I do. Wildcard line, you're on the air.
@@ -453,7 +453,7 @@ What am I involved? No, just about everything, anything and everything from Area
 Oh no, no, no, no! What you're involved in, but what got you involved? There's got to be a trigger event, something that got you started.
 
 [00:41:35] Robert Collins:  
-Well, let's see here. Okay, now I know where you're coming from. Well, it started back in what 1985 when I was sitting there as an analyst in the Foreign Technology Division in the field of theoretical physics, and just chatting away with people there, and all of a sudden the subject of UFOs came up, and one of those people in the office said, " Well, you, there's somebody you want to talk to," and so he gave me the name of one Ernie Kellerstrass, and of course by that time Ernie was retired. And I called Ernie, and he gave me one walloping story, which I'll never forget to this day.
+Well, let's see here. Okay, now I know where you're coming from. Well, it started back in what 1985 when I was sitting there as an analyst in the Foreign Technology Division in the field of theoretical physics, and just chatting away with people there, and all of a sudden the subject of UFOs came up, and one of those people in the office said, "Well, you, there's somebody you want to talk to," and so he gave me the name of one Ernie Kellerstrass, and of course by that time Ernie was retired. And I called Ernie, and he gave me one walloping story, which I'll never forget to this day.
 
 [00:42:13] Art Bell:  
 And yeah, so but but the initial conversation-I mean, did you initiate it? Did you sit across the table from somebody and say, you know, what do you know about UFOs?
@@ -465,13 +465,13 @@ Well, the some for some reason when you're in a vault, there all the kinds of in
 Can you do it quickly? I mean, can you give us an over overview of what Ernie told you that set you on fire?
 
 [00:42:56] Robert Collins:  
-One incident was the F-106 incident at Misawa, Japan, back in nineteen fifty nine, where they had some specially modified one hundred sixes, specially equipped with new types of air to air radar, and they sent one of these things up to intercept a UFO that would normally come over. Normally, the pattern would be they normally come over the base and sit there and hover. So, on this particular day, they sent up one of these one hundred sixes to intercept it, and the pilot got within firing range, and he asked ground control if he had permission to fire. And ground control told him, " Well, let's call the we'll call the Pentagon and let's see if we can get the okay for you to do that." So, the short story is that he got the okay, and he fired his salvo of missiles at this UFO, and they all detonated, but the UFO was still there.
+One incident was the F-106 incident at Misawa, Japan, back in nineteen fifty nine, where they had some specially modified one hundred sixes, specially equipped with new types of air to air radar, and they sent one of these things up to intercept a UFO that would normally come over. Normally, the pattern would be they normally come over the base and sit there and hover. So, on this particular day, they sent up one of these one hundred sixes to intercept it, and the pilot got within firing range, and he asked ground control if he had permission to fire. And ground control told him, "Well, let's call the we'll call the Pentagon and let's see if we can get the okay for you to do that." So, the short story is that he got the okay, and he fired his salvo of missiles at this UFO, and they all detonated, but the UFO was still there.
 
 [00:43:57] Art Bell:  
 Yikes!
 
 [00:43:58] Robert Collins:  
-The pilot by that time, the pilot by that time was in a full panic. He told ground control, " It's still it's still in the air. It's it it the missiles didn't have any effect on it." And by that time, according to the story, the tractor beam came out of the UFO and latched on the 106. And the ground controllers could hear the pilot screaming and yelling as this thing was being pulled into the UFO.
+The pilot by that time, the pilot by that time was in a full panic. He told ground control, "It's still it's still in the air. It's it it the missiles didn't have any effect on it." And by that time, according to the story, the tractor beam came out of the UFO and latched on the 106. And the ground controllers could hear the pilot screaming and yelling as this thing was being pulled into the UFO.
 
 [00:44:26] Art Bell:  
 Thank God.
@@ -489,7 +489,7 @@ Typical. You're right. Typical oval, oval-looking shape, disc-shaped kind of obj
 My God, you know that's kind of like taking a high-powered pistol and pumping six shots into somebody in front of you and having them smile at you. Yeah. Oh, oh, oh. I mean, what, what, Robert? If you know, was the the authorizing rationale to fire at something like this in the first place? Many of us have wondered about this. I mean, presumably something oval-shaped, defying gravity, having come light years to get here, probably wouldn't be something you want to shoot at. Mostly.
 
 [00:45:34] Robert Collins:  
-Well, I don't know the mentality of the people who made that decision. I don't. I don't know how much they knew about what the Air Force knew, starting from 1947, that period in 1959, right? I don't know who the the bureaucrats were in the Pentagon that said, " Yeah, go ahead and try it." Maybe they just want to see how their their new weapon systems work would affect these these UFOs.
+Well, I don't know the mentality of the people who made that decision. I don't. I don't know how much they knew about what the Air Force knew, starting from 1947, that period in 1959, right? I don't know who the the bureaucrats were in the Pentagon that said, "Yeah, go ahead and try it." Maybe they just want to see how their their new weapon systems work would affect these these UFOs.
 
 [00:46:00] Art Bell:  
 Remember, UFOs are not a threat to national security.
@@ -585,7 +585,7 @@ So that would imply that you've gone to Ernie at another point, and he denied it
 He said he was having too many family problems, and he just didn't want to, you know, you know, get into any more conversations about it.
 
 [00:50:37] Art Bell:  
-Understandable, Robert. A number of people that I've interviewed over the years, including John Lear, has had a number of periods in his career when he just said, " Look, I'm washing my hands of this. I've had it. I'm not going to talk about this stuff anymore. It is affecting my family, my career. I just can't do it anymore." That kind of deal.
+Understandable, Robert. A number of people that I've interviewed over the years, including John Lear, has had a number of periods in his career when he just said, "Look, I'm washing my hands of this. I've had it. I'm not going to talk about this stuff anymore. It is affecting my family, my career. I just can't do it anymore." That kind of deal.
 
 [00:50:57] Robert Collins:  
 Sure. Sure. Right.
@@ -624,7 +624,7 @@ The big, the famous one.
 Oh yes.
 
 [00:52:27] Robert Collins:  
-And he just he showed it to me, and he said, "Do you know anything about this?" And I just looked at the document. I said, " This is news to me." And he said, " He couldn't let me have copies of it." And so that's that's how everything got started. And I went back to Dayton, Ohio, and he went back to wherever he was doing. And and then the phone calls, and we're talking about thousands and thousands of hours of phone calls. And then we had the meetings all the way from starting in the fall of 1986, and that's when I met Jamie at Ernie's house, Ernie Kellerstrass house, and we had Hal Puthoff and John Alexander and a number of other people there, and we had a big powwow about this. And Ernie then explained everything he knew about the subject to to us in the living room. And
+And he just he showed it to me, and he said, "Do you know anything about this?" And I just looked at the document. I said, "This is news to me." And he said, "He couldn't let me have copies of it." And so that's that's how everything got started. And I went back to Dayton, Ohio, and he went back to wherever he was doing. And and then the phone calls, and we're talking about thousands and thousands of hours of phone calls. And then we had the meetings all the way from starting in the fall of 1986, and that's when I met Jamie at Ernie's house, Ernie Kellerstrass house, and we had Hal Puthoff and John Alexander and a number of other people there, and we had a big powwow about this. And Ernie then explained everything he knew about the subject to to us in the living room. And
 
 [00:53:23] Art Bell:  
 Can you relate?
@@ -1752,7 +1752,7 @@ I just kind of, I guess, want to lighten the lighten the air. We all talk about 
 Okay.
 
 [02:02:01] Caller 25:  
-I want to. I've got two jokes, and the first one. Let me see. There's a grandmother walking along a beach with her beloved little grandson, and suddenly a giant wave comes out. There's a clap of lightning and thunder, and a wave comes out and takes her grandson off to sea. So she falls to her feet and looks to the sky, and she says, " Oh Lord, I know I've bothered you for so many stupid things, but please, please, just bring my grandson back. I'll never ask you for another thing." So there's another lightning and thunder, another giant wave, and the grandson is back at her feet. So she looks at him and she looks to the sky, and she says, " He was wearing a hat. Where's his hat?"
+I want to. I've got two jokes, and the first one. Let me see. There's a grandmother walking along a beach with her beloved little grandson, and suddenly a giant wave comes out. There's a clap of lightning and thunder, and a wave comes out and takes her grandson off to sea. So she falls to her feet and looks to the sky, and she says, "Oh Lord, I know I've bothered you for so many stupid things, but please, please, just bring my grandson back. I'll never ask you for another thing." So there's another lightning and thunder, another giant wave, and the grandson is back at her feet. So she looks at him and she looks to the sky, and she says, "He was wearing a hat. Where's his hat?"
 
 [02:02:51] Art Bell:  
 Okay.
@@ -2001,7 +2001,7 @@ Yeah, scary is the right word. I think I. It scared me too.
 Yeah, it really scared me. And then the Patriot Act, and yeah, now the the May ninth document. It's like, what's next?
 
 [02:11:21] Art Bell:  
-Well, it's always like, what's next? But you're you're right. The last election, the last election did scare me. I wonder how many of the rest of you watched all of that unfolding and went, " Oh God, you know this is not looking good." First time caller line, you're on the air.
+Well, it's always like, what's next? But you're you're right. The last election, the last election did scare me. I wonder how many of the rest of you watched all of that unfolding and went, "Oh God, you know this is not looking good." First time caller line, you're on the air.
 
 [02:11:41] Caller 30 (Sean):  
 Hi, Mister Bell.
@@ -2091,7 +2091,7 @@ You are, yes.
 Well, I'd like to talk about possibly, you know, once we get climate control under wraps and figuring out a global warming and all that, possibly using Mars as a test dummy before we try it on Earth, but just to try different things to the measure and pretty much just figure out as a test dummy for controlling Earth.
 
 [02:16:34] Art Bell:  
-Well, I'm not sure we're at all ready to change or affect the climate of Mars, but the concept of terraforming Mars is something that absolutely fascinates me. There are certain things we could do, certain launches we could make, programs we could do that would begin to terraform Mars. Now, it would take a very long time to do, but there's no no reason to imagine that if we wanted to, we could not begin a program, or we could begin a program if we wished to initiate eventually an atmosphere on Mars to put things that would become green, you know, release some of the water, start an atmosphere on Mars. Wouldn't that be something? I'm Art Bell. Tim in Denton, Texas, also enjoyed the Lord of War movie. That really was good, good movie. And he reminds me of a quote, and it was, " Where there's a will, there's a weapon." Where there's a will, there's a weapon. We'll be right back. Tamara in LA asks, " Which election was scary to you? The presidential election in two two thousand four, or the congressional election?" Of course, the presidential election is what I was referring to. That was just downright scary, and I would I would think that an awful lot of you would agree with me. It was disputed. It was recounted. It was kind of unsure, and it was just well. It was in this democracy, downright scary. Wildcard line, you are on the air. Hello.
+Well, I'm not sure we're at all ready to change or affect the climate of Mars, but the concept of terraforming Mars is something that absolutely fascinates me. There are certain things we could do, certain launches we could make, programs we could do that would begin to terraform Mars. Now, it would take a very long time to do, but there's no no reason to imagine that if we wanted to, we could not begin a program, or we could begin a program if we wished to initiate eventually an atmosphere on Mars to put things that would become green, you know, release some of the water, start an atmosphere on Mars. Wouldn't that be something? I'm Art Bell. Tim in Denton, Texas, also enjoyed the Lord of War movie. That really was good, good movie. And he reminds me of a quote, and it was, "Where there's a will, there's a weapon." Where there's a will, there's a weapon. We'll be right back. Tamara in LA asks, "Which election was scary to you? The presidential election in two two thousand four, or the congressional election?" Of course, the presidential election is what I was referring to. That was just downright scary, and I would I would think that an awful lot of you would agree with me. It was disputed. It was recounted. It was kind of unsure, and it was just well. It was in this democracy, downright scary. Wildcard line, you are on the air. Hello.
 
 [02:18:11] Caller 33 (Dave):  
 Hello.
@@ -2250,7 +2250,7 @@ It was two days after 9/11. Now, I work, and for 20 years, I have worked as a pr
 Oh yeah, that's very well.
 
 [02:24:06] Caller 35 (Sandra):  
-Yeah, they would not have been joking. This would not have been a prank. So, I heard that, and for a split second, I considered it, and I thought, " I must be crazy," because you know what the government does to you in your life if you, you know.
+Yeah, they would not have been joking. This would not have been a prank. So, I heard that, and for a split second, I considered it, and I thought, "I must be crazy," because you know what the government does to you in your life if you, you know.
 
 [02:24:21] Art Bell:  
 Well, did had you come up with? Did you have something?
