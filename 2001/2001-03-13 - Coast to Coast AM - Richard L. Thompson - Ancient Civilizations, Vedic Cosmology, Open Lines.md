@@ -4,7 +4,7 @@
 **Guests:** Richard L. Thompson  
 **Topics:** Ancient Civilizations, Vedic Cosmology, Open Lines
 
-[00:00:53] Ross Mitchell:  
+[00:00:53] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:01:29] Art Bell:  
@@ -208,7 +208,7 @@ Yeah, climate change might be something as boring as a drought that lasted for a
 [00:20:40] Art Bell:  
 All right, doctor, hold it right there for a moment. So it might have been a climate change. Now let me see. I've been hearing something recently about a climate change. If that's what sort of stalls civilizations and puts them in a big black period where everything falls like the market did the other day, climate change. I know I've heard something about climate change recently. Could we be coming up on one of those periods?
 
-[00:22:21] Ross Mitchell:  
+[00:22:21] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255 East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:23:05] Art Bell:  
@@ -928,7 +928,7 @@ Boy, how would you like to be the king's science advisor? You're called before t
 
 I've been thinking. There is one other way that an entire culture could be destroyed, and we've got a really recent example of it. Think for a second. Do you know what it is?
 
-[01:25:36] Ross Mitchell:  
+[01:25:36] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:26:12] Art Bell:  
@@ -1194,7 +1194,7 @@ But in any case, you're just wrecking all kinds of things this morning, just rea
 
 You know, if you think about it, maybe we always go back to where we started from.
 
-[01:46:43] Ross Mitchell:  
+[01:46:43] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:47:19] Art Bell:  
@@ -1874,7 +1874,7 @@ Well, I appreciate you sharing it with me, and I'll sit here and think about it.
 
 This is Coast to Coast AM and we'll be right back with more open lines. Don't touch that dial.
 
-[02:28:36] Ross Mitchell:  
+[02:28:36] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:29:15] Art Bell:  
