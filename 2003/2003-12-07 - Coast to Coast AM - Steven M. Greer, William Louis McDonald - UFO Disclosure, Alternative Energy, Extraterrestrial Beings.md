@@ -1622,7 +1622,7 @@ Okay, I don't believe that we're going to get replaced, but these hybrids. In fa
 So that they are the ones that are threatened, not us, and they need us.
 
 [02:46:23] William Louis McDonald:  
-That's what I've been trying to say. That's what I've been trying to say throughout our last two interviews.
+That's what I've been trying to say. That's what I've been trying to say throughout our last two interviews together.
 
 [02:46:28] Art Bell:  
 Yes, caller.
