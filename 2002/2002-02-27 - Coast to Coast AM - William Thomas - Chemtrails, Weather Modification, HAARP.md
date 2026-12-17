@@ -9,7 +9,7 @@ From the high desert and the Great American Southwest. Actually, a small high de
 
 There is a story that I was following earlier today on CNN Headline News. I don't know how many of you saw it, however. A Hawaiian volcano, apparently, according to the CNN story, and Keith is back from his road trip and frantically trying to find a story for me, and we'll get it on the website. The basics of it are though that there's a rock on a volcano, and this is not just you know like a rock. It's like a mile or two. I forget what the size was, but it was really, really, really big. And one of our satellites has seen this rock move like a couple of inches or three inches in the last few days. That's really serious, you know. It's really serious, and they were saying that if this rock should fall into the Pacific, it could create a hundred-foot tidal wave-a 100-foot tidal wave that would sweep all the way virtually around the entire Pacific Ocean. Heavy-duty story, and I don't see it in the news tonight, the written news, but I did see it all day long on CNN. So we'll try and get these specifics for you on the website shortly.
 
-Unfortunately, the nude body of a child found in a rural area east of San Diego is now believed to be that of the seven-year-old girl who vanished from her home nearly a month ago. They have somebody charged in the murder. They found blood in a motor home, I guess, and on his clothing. And they've got him charged in the death of this seven-year-old. I don't know. Sick, sick, and sick, huh? Twenty workers at Logan International Airport, including six security screeners, have been charged with lying to get their jobs or obtained security badges. Now, none of this is related to terrorism or September 11th in any way. But obviously, they're now beginning to look very closely at those who are working at airports. Going to get more of these stories, I'm sure. U.S. military advisers already in Georgia. Now, this is the Russian republic immediately next to Russia. U.S. soldiers are going to train in Georgia. Now, in my lifetime, I'm telling you, I never in a gazillion years would have imagined U.S. soldiers training in Georgia, in Russia. Well, not actually in what is Russia now, but in what was a, what was Russia. And it's just it's impossible to contemplate. And apparently, you know, the other side is not all that comfortable with it either. But it's happening, and just the fact that it is happening, it must be weird. For I just can't imagine it. You know, I was in the air force, but imagine getting orders to go to Russia. You know, you're going to be you're going to be serving in Russia. Pretty weird. Pretty weird. Andrea Yates and her husband sobbed, get this, and mouthed words of encouragement to each other in court while a videotape played of their children greeting their mother after the birth of her fifth child. Her husband said tearfully, "She's wonderful. She was so involved with the children." The only upbeat person of the day was Alan Greenspan, and Alan cautiously says it is amazing, but the American economy appears to be rebounding from the recession. Now that would be pretty doggone new, a good news if true, and so but and Alan's rarely wrong. So I've always thought you've got to give Greenspan a lot of credit, and I do. I think the guy is brilliant, and he has kept the normal business cycle recession and, of course, ultimate fear of a depression or something like that totally away from our economy. And I think he's made all the right moves within his power to adjust the economy, to see what was coming, and to adjust the economy accordingly with interest rates and whatever steps, you know, the head of the Fed can take. He's done a pretty good job. You got to admit he's done a pretty good job, and I do admit it.
+Unfortunately, the nude body of a child found in a rural area east of San Diego is now believed to be that of the seven-year-old girl who vanished from her home nearly a month ago. They have somebody charged in the murder. They found blood in a motor home, I guess, and on his clothing. And they've got him charged in the death of this seven-year-old. I don't know. Sick, sick, and sick, huh? Twenty workers at Logan International Airport, including six security screeners, have been charged with lying to get their jobs or obtained security badges. Now, none of this is related to terrorism or September 11th in any way. But obviously, they're now beginning to look very closely at those who are working at airports. Going to get more of these stories, I'm sure. U.S. military advisers already in Georgia. Now, this is the Russian republic immediately next to Russia. U.S. soldiers are going to train in Georgia. Now, in my lifetime, I'm telling you, I never in a gazillion years would have imagined U.S. soldiers training in Georgia, in Russia. Well, not actually in what is Russia now, but in what was a, what was Russia. And it's just it's impossible to contemplate. And apparently, you know, the other side is not all that comfortable with it either. But it's happening, and just the fact that it is happening, it must be weird. For I just can't imagine it. You know, I was in the air force, but imagine getting orders to go to Russia. You know, you're going to be serving in Russia. Pretty weird. Pretty weird. Andrea Yates and her husband sobbed, get this, and mouthed words of encouragement to each other in court while a videotape played of their children greeting their mother after the birth of her fifth child. Her husband said tearfully, "She's wonderful. She was so involved with the children." The only upbeat person of the day was Alan Greenspan, and Alan cautiously says it is amazing, but the American economy appears to be rebounding from the recession. Now that would be pretty doggone new, a good news if true, and so but and Alan's rarely wrong. So I've always thought you've got to give Greenspan a lot of credit, and I do. I think the guy is brilliant, and he has kept the normal business cycle recession and, of course, ultimate fear of a depression or something like that totally away from our economy. And I think he's made all the right moves within his power to adjust the economy, to see what was coming, and to adjust the economy accordingly with interest rates and whatever steps, you know, the head of the Fed can take. He's done a pretty good job. You got to admit he's done a pretty good job, and I do admit it.
 
 Now, with reference to last night's program, I've, you know, I've got a lot of email, lots and lots of it. It was a very good program, a very revealing program. And of course, my guest takes a view that the Earth is only 6,000 years old. I got a very interesting email today, and I thought I'd read it to you verbatim. "Hi, Art. When my dad was working in the oil field after a stint in the Navy during World War II. He was cracking core samples one day in 1948, and from the inside of one core sample, out popped a human tooth. Recently, I had it verified as a human tooth by my dentist, and my brother had it verified by his dentist as well. Both dentists said it was a bicuspid tooth from a child. The tooth is almost black; it is so fossilized now. My father got his degree in geology, so he knew what he was doing in the oil fields, and has a sworn statement at the request of my father and brother of this find, he is still alive, 75 years old, and actually in better health than me. Art, this tooth came out of a core sample from a well near Haynesville, Louisiana. It came from a depth of 4,300 feet under the surface of the earth. My brother took the tooth to another geologist recently, and told him where it came from and the depth where it came from. Also, the geologist got out his charts of that area and said that the depth of that tooth is called the Gloyd. That's G-L-O-Y-D, Gloyd limestone rift. And he did some calculating and found that in that particular location, at depth of forty-three hundred feet, the tooth is approximately 100 million years old. Art, we've either been here before, or someone else inhabited the Earth a long time ago. This tooth, this child's tooth, is 100 million years old." Art, now he provides me the name and a contact number, and I have left a return message. I believe him, and I believe that his statement at the end is all you can say. Either we've been here before, or somebody else was here a long time ago, and this tooth is just more evidence for that. In fact, if I can do it, I'll get the man on the air, or his father, because his father is still alive. I wonder what shelf they'll put that one on.
 
@@ -28,127 +28,127 @@ Good morning from the high desert. Let's play this one out. It's a hell of a pie
 [00:23:08] Art Bell:  
 Good morning, Wildcard Line. You're on the air.
 
-[00:23:11] Caller 1:  
+[00:23:11] Caller 1 (George):  
 Yes. Good morning, Art. Thank you for taking my call.
 
 [00:23:13] Art Bell:  
 You're very welcome.
 
-[00:23:15] Caller 1:  
-From Queens. Listen to you on WABC.
+[00:23:15] Caller 1 (George):  
+I'm George from Queens, listening to you on WABC.
 
 [00:23:18] Art Bell:  
 Yes, sir.
 
-[00:23:20] Caller 1:  
-I have a question, or I like to pass a notion by you regarding some of these genetic engineering studies that are being done, or work that's being done.
+[00:23:20] Caller 1 (George):  
+I have a question, or I'd like to pass a notion by you regarding some of these genetic engineering studies that are being done, or work that's being done.
 
 [00:23:32] Art Bell:  
 Yes.
 
-[00:23:33] Caller 1:  
+[00:23:33] Caller 1 (George):  
 You've expressed on the air your concerns about genetically engineered the pigs that are currently being raised, where they're trying to create human heart transplants.
 
 [00:23:45] Art Bell:  
 Oh yes,
 
-[00:23:46] Caller 1:  
+[00:23:46] Caller 1 (George):  
 Remember that.
 
 [00:23:47] Art Bell:  
 Yes, very well.
 
-[00:23:48] Caller 1:  
+[00:23:48] Caller 1 (George):  
 They're trying to render the pigs more accessible for the transplant situation, so that they're not as highly rejectable. I understand.
 
 [00:23:59] Art Bell:  
 Wow.
 
-[00:24:00] Caller 1:  
+[00:24:00] Caller 1 (George):  
 In doing so, they mix some human genetic properties. You know, I'm not a geneticist, but I know they are putting some human genetics or properties into the pig's DNA.
 
 [00:24:13] Art Bell:  
 Yes. Yeah.
 
-[00:24:14] Caller 1:  
+[00:24:14] Caller 1 (George):  
 And basically, they're trying to render these hearts more acceptable.
 
 [00:24:19] Art Bell:  
 Oh, I get the idea. Sure. Okay.
 
-[00:24:21] Caller 1:  
+[00:24:21] Caller 1 (George):  
 Now, the there's a lot of enthusiasm and hope that they're trying to provide hearts for human kind of people who have problem hearts.
 
 [00:24:30] Art Bell:  
 Of course.
 
-[00:24:30] Caller 1:  
+[00:24:30] Caller 1 (George):  
 But on the downside, then I guess we all recognize, or most of us recognize, that there's a problem, especially the concern about virus jumping from one species to another.
 
 [00:24:42] Art Bell:  
 That'd be one.
 
-[00:24:43] Caller 1:  
+[00:24:43] Caller 1 (George):  
 Yes. Now, I have. I want to ask you or pass this idea. I don't know if anyone's ever mentioned it or talked about it. But do you remember back in the '60s, the groundbreakers for human heart transplants, such as Christiaan Barnard?
 
 [00:25:00] Art Bell:  
 Of course, yes.
 
-[00:25:01] Caller 1:  
+[00:25:01] Caller 1 (George):  
 And like, do you remember what they were using in the beginning?
 
 [00:25:05] Art Bell:  
 Yes.
 
-[00:25:06] Caller 1:  
+[00:25:06] Caller 1 (George):  
 For their heart transplants. Remember
 
 [00:25:10] Art Bell:  
 Well the machine. You're talking about the machine, right?
 
-[00:25:13] Caller 1:  
+[00:25:13] Caller 1 (George):  
 No, no. I'm talking about.
 
 [00:25:15] Art Bell:  
 Oh, that early Barnard transplant. No, what?
 
-[00:25:18] Caller 1:  
+[00:25:18] Caller 1 (George):  
 Remember baboons?
 
 [00:25:20] Art Bell:  
 That's right. Because orangutans. Well, they're the closest to us. Yeah.
 
-[00:25:22] Caller 1:  
+[00:25:22] Caller 1 (George):  
 Remember?
 
 [00:25:23] Art Bell:  
 Yeah. I do. So, oh, I see. I know exactly. You know where I'm headed? Yes, I do now.
 
-[00:25:28] Caller 1:  
+[00:25:28] Caller 1 (George):  
 I was wondering if anyone ever did a study that tried to figure out if that was the that could have been a potential or where AIDS may have jumped the species.
 
 [00:25:40] Art Bell:  
 Oh, you're damn right. It sure could have been. Really good thinking, sir. Really, really, really good thinking.
 
-[00:25:48] Caller 1:  
+[00:25:48] Caller 1 (George):  
 You know, I wish you know. Remember when you had that microbiologist on two weeks ago?
 
 [00:25:52] Art Bell:  
 Would have been a hell of a question, huh?
 
-[00:25:53] Caller 1:  
+[00:25:53] Caller 1 (George):  
 At New York University?
 
 [00:25:54] Art Bell:  
 Yeah, where were you then?
 
-[00:25:55] Caller 1:  
+[00:25:55] Caller 1 (George):  
 I tried to get on. It was hard.
 
 [00:25:57] Art Bell:  
 All right. Well, we'll do it again, and you can be doggone sure. I will ask that question. My answer would be, I bet a lot of money. You're right.
 
-[00:26:08] Caller 1:  
+[00:26:08] Caller 1 (George):  
 I wonder if that really was the ground basis for the species jumping of that of the AIDS virus.
 
 [00:26:14] Art Bell:  
@@ -443,7 +443,7 @@ In quite a while.
 Probably several months ago. Yes.
 
 [00:37:19] Caller 6:  
-I was just wondering if there's any way maybe get back in touch with her. I'd like to, you know.
+I was just wondering if there's any way you can maybe get back in touch with her. I'd like to, you know.
 
 [00:37:23] Art Bell:  
 Well, you know, as with all my guests, sir. Yeah. If there's a reason to have her back on, if she has new information, Yeah, we'll have her back on. That's all.
@@ -595,7 +595,7 @@ That's very conclusive. Tonight, we're going to hear testimony from two scientis
 Deep Sky? Did you say?
 
 [00:56:49] William Thomas:  
-I said Deep Sky. You remember our air traffic control manager on the northeast coast? It was on this very radio program that we broke that story some time back now with radio reporter S. T. Brent, who conducted two interviews with a senior air traffic controller on the northeast coast. I helped her put the questions together. She conducted very professional interviews. We played those tapes.
+I said Deep Sky. You remember our air traffic control manager on the northeast coast? It was on this very radio program that we broke that story some time back now with radio reporter S. T. Brendt, who conducted two interviews with a senior air traffic controller on the northeast coast. I helped her put the questions together. She conducted very professional interviews. We played those tapes.
 
 [00:57:15] Art Bell:  
 Yeah, by the way, we've you know we've got a lot of time. This is radio. You don't do you still have those tapes?
@@ -613,7 +613,7 @@ I'll look during a break.
 It would be interesting if you happen to have them. It would be worth repeating as background because it's been a long time since we did a show.
 
 [00:57:34] William Thomas:  
-Maybe I'll put S. T. Brent on the spot during the break. I'll pass her phone number to your technician there. Art, you standing by tonight?
+Maybe I'll put S. T. Brendt on the spot during the break. I'll pass her phone number to your technician there. Art, you standing by tonight?
 
 [00:57:42] Art Bell:  
 I'm the only technician. Oh dear, I'll pick it up during the break. No problem.
@@ -631,7 +631,7 @@ That's right.
 So we do. We have any altitude samples yet?
 
 [00:58:33] William Thomas:  
-No, we don't. And you and I have put out public appeals repeatedly on this show asking for someone with a Learjet, please, because we need a Learjet or a pressurized twin-engine executive-type aircraft to get up. Again, we're talking 30,000 feet. Now, I've chased these things in a Cessna, loaded down with sampling equipment, and we just sat underneath. I'm holding our sampling containers out like a bucket, hoping somebody would fall in. But that's not scientific. That's not the way to proceed. So far, Art, we don't have the aircraft and the technology. Now, there is such an aircraft at a university, United States, that does atmospheric sampling. And anyone listening tonight who would like to come up with $20,000, that will buy us a one-day's flight in this aircraft, with of course no guarantee that we're going to catch these things. But probably, because these people are experts, we'll have a good shot at it.
+No, we don't. And you and I have put out public appeals repeatedly on this show asking for someone with a Learjet, please, because we need a Learjet or a pressurized twin-engine executive-type aircraft to get up. Again, we're talking 30,000 feet. Now, I've chased these things in a Cessna, loaded down with sampling equipment, and we just sat underneath them holding our sampling containers out like a bucket, hoping something would fall in. But that's not scientific. That's not the way to proceed. So far, Art, we don't have the aircraft and the technology. Now, there is such an aircraft at a university in the United States that does atmospheric sampling. And anyone listening tonight who would like to come up with $20,000, that will buy us a one-day's flight in this aircraft, with of course no guarantee that we're going to catch these things. But probably, because these people are experts, we'll have a good shot at it.
 
 [00:59:26] Art Bell:  
 Well, you've got to wonder if anything would get in the way, but okay, yes.
@@ -1828,7 +1828,7 @@ No, and this is very, very telling. We're back to September 11th again. Remember
 That is correct.
 
 [02:00:12] William Thomas:  
-So, that's another thing that September 11th did. Another connection, if you like, with chemtrails. It proved conclusively that these are military. Now, aren't you mentioned earlier the masking effect of being told, "Well, these are military flights after all," and that's what's going on? Check this out. September 12th, all airliners are grounded. We have Dr. Patrick Minnis, a name you probably have heard of. Many of your listeners have.
+So, that's another thing that September 11th did. Another connection, if you like, with chemtrails. It proved conclusively that these are military. Now, Art, you mentioned earlier the masking effect of being told, "Well, these are military flights after all," and that's what's going on? Check this out. September 12th, all airliners are grounded. We have Dr. Patrick Minnis, a name you probably have heard of. Many of your listeners have.
 
 [02:00:39] Art Bell:  
 We're suddenly getting a crackling, weird noise on our phone line. I'll reestablish the connection at the top of the hour, but we-it's getting weird. Go ahead.
@@ -1906,7 +1906,7 @@ Certainly, we can say the threat is dire. We can say it is extreme. The poles ar
 Well, again, let me go back to the severe skeptics and critics and what they say. They say mass hallucination, mass deep paranoia, people just piling on that nothing has changed from the way it always was. I mean, that is what they say. I mean, that's what the big critics say-that you're just delusional.
 
 [02:13:46] William Thomas:  
-Mostly the big corporate critics with a stake in the status quo. But the delusion does not extend certainly to the far north of this country, where the Inuit, who've been there for some 12,000 years, are looking for words, Art, for mosquito and robin, which have shown up in the far north. They've never seen them before. The poles are melting. As we've just said, we've had the warmest temperatures ever recorded in modern times since the eighteen-
+Mostly the big corporate critics with a stake in the status quo. But the delusion does not extend certainly to the far north of this country, where the Inuit, who've been there for some 12,000 years, are looking for words, Art, for mosquito and robin, which have shown up in the far north. They've never seen them before. The poles are melting. As we've just said, we've had the warmest temperatures ever recorded in modern times since the 1800s.
 
 [02:14:15] Art Bell:  
 There's a mysterious rash that's appearing on people, students, and now regular adults, geographically scattered all around the country. Medical science thus far has no explanation for it at all. Again, I suppose people will say it's mass hysteria of some sort. You know, the reports are generating more of it, and people are psychologically producing this rash. That's what they're going to say. But you know, there are others out there who think there might be some sort of connection to the kind of thing you're talking about tonight. Have you heard those reports?
@@ -1987,7 +1987,7 @@ This is a pleasure. I'm calling from Fort Wayne, Indiana. WOWO.
 Yes, sir.
 
 [02:18:23] Caller 9:  
-Yes, this these aren't sweet little lies, are it? I believe they're huge lies.
+Yes, this these aren't sweet little lies, Art. I believe they're huge lies.
 
 [02:18:28] Art Bell:  
 Yeah, they may be.
@@ -2419,7 +2419,7 @@ Gentlemen, this is a great subject because I look in the sky too. I see everythi
 Okay.
 
 [02:45:44] Caller 17:  
-I can recall, Art, when you had Joyce Riley on, as courageous she is about the Gulf War syndrome. Just the other day in the newspaper, I noticed that this fellow came forward along with others. They said that they now prove over 600,000 people suffer from the Gulf War syndrome, and you have reported this to people for a long time. It finally comes to the press, and what you're talking about tonight, I have no idea what that's what health hazards are potentially there for us. Why is it America all of a sudden, with its government, reminds us of Nazi Germany?
+I can recall, Art, when you had Joyce Riley on, as courageous as she is about the Gulf War syndrome. Just the other day in the newspaper, I noticed that this fellow came forward along with others. They said that they now prove over 600,000 people suffer from the Gulf War syndrome, and you have reported this to people for a long time. It finally comes to the press, and what you're talking about tonight, I have no idea what that's what health hazards are potentially there for us. Why is it America all of a sudden, with its government, reminds us of Nazi Germany?
 
 [02:46:35] Art Bell:  
 All right, sir. I don't know if it reminds me of Nazi Germany, William.
