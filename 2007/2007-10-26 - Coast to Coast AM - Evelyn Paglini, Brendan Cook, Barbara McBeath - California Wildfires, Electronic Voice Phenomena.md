@@ -5,7 +5,7 @@
 **Topics:** California Wildfires, Electronic Voice Phenomena  
 
 [00:00:01] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be upon the planet and all its time zones. So prolific and covered ever so well by this program, Coast to Coast AM. It's my honor and privilege to be filling in for George on this Friday night, Saturday morning. Great to be here, and let me cover a couple of things, a couple of housekeeping things right up front. The Bells are all fine. There are no photographs on the website. My webcam is up, but it's not being carried over by the coast to coast AM site, so I guess you'll not see any photos. There is one up there of Asia taken? I don't know, last week or so. But again, it's not being carried over to the Ghost to Ghost AM website yet. It may be during the program. We'll see. And if so, it'll be a few days old, a week or so old of Asia. And she's just great. Could not be better. All the Bells, well furred and non-furred. Listen, coming up. Of course, I'm going to be doing Ghost to Ghost as we do every year. This year, however, we're going to do open line Ghost to Ghost. Last year, we tried we tried screening, and so this year I thought we'd try open lines. And in that in that same note, those of you who have a really good ghost story, please feel free to email it to me. Keep it short, sweet. Usually a good punchline at the end. And you know, if you've got a really, really good ghost story, I look. I guess I should say I take the idea of life after death and therefore ghosts as a very, very serious subject, as you'll find out as the evening goes on tonight. And so, for me, it is a very serious subject. And though we're going to do open lines on the subject on Halloween, I would ask that you all refrain if you don't have a good ghost story. Just sit back and listen, because there are many who do. But if you would like to email one, I will read various ghost stories as we go through the evening. So you can email them to artbell at mindspring dot com. That's a r t b e l l at mindspring dot com or artbell at a o l dot com. I think the mindspring holds a little more mail, so you might give that the preference. And I'll take the best of the bunch and read a few to you as we as we do Halloween Eve. I'm actually into Halloween, right? Well, of course, it has been a horrendous week for California. Absolutely horrendous. I've seen all of the coverage. I watched the coverage as it unfolded, mostly KABC. Actually, ran it in high definition, and so did CNBC. And I flipped between them, and the coverage was excellent of a really horrible event, just horrible. And as we now know, assisted by the hand of man. I think it may have been the second day of the fires when we begin, we began having tens of thousands of people displaced from their homes, and it was obvious we're going to lose a thousand homes or more. It's been that nearly a million ultimately. I think relocated temporarily. was horrible. It was as horrible as I don't even know what you would compare it to. Perhaps the horrible hurricane that that hit Louisiana. I don't know. It was just horrible, and I'm so so sorry for those of you who lost everything. The heroics of the firefighters. I just was riveted by every moment of it, and I guess about the second day, I realized, oh, oh my God, she did it again. And I think the best way of illustrating that is to take you back several months when I had Evelyn Paglini on the show, and I picked three separate little clips that I think say it better than I ever could. I mean, this is a woman who predicted hundreds of thousands displaced due to the flooding of the hurricane, and has hit so many. I mean, how many soothsayers over the years, remote viewers, psychics, have I had on the program? Have any of them ever come even close to what this woman has done? No, not even close. I now take you back several months. Listen carefully.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be upon the planet and all its time zones, so prolific and covered ever so well by this program, Coast to Coast AM. It's my honor and privilege to be filling in for George on this Friday night, Saturday morning. Great to be here, and let me cover a couple of things, a couple of housekeeping things right up front. The Bells are all fine. There are no photographs on the website. My webcam is up, but it's not being carried over by the Coast to Coast AM site, so I guess you'll not see any photos. There is one up there of Asia taken, I don't know, last week or so. But again, it's not being carried over to the Coast to Coast AM website yet. It may be during the program. We'll see. And if so, it'll be a few days old, a week or so old of Asia. And she's just great. Could not be better. All the Bells, well furred and non-furred. Listen, coming up. Of course, I'm going to be doing Ghost to Ghost as we do every year. This year, however, we're going to do open line Ghost to Ghost. Last year, we tried screening, and so this year I thought we'd try open lines. And on that same note, those of you who have a really good ghost story, please feel free to email it to me. Keep it short, sweet. Usually a good punchline at the end. And you know, if you've got a really, really good ghost story, I look. I guess I should say I take the idea of life after death and therefore ghosts as a very, very serious subject, as you'll find out as the evening goes on tonight. And so, for me, it is a very serious subject. And though we're going to do open lines on the subject on Halloween, I would ask that you all refrain if you don't have a good ghost story. Just sit back and listen, because there are many who do. But if you would like to email one, I will read various ghost stories as we go through the evening. So you can email them to `artbell@mindspring.com`. That's A-R-T-B-E-L-L at mindspring.com or `artbell@aol.com`. I think the MindSpring holds a little more mail, so you might give that the preference. And I'll take the best of the bunch and read a few to you as we do Halloween Eve. I'm actually into Halloween, right? Well, of course, it has been a horrendous week for California. Absolutely horrendous. I've seen all of the coverage. I watched the coverage as it unfolded, mostly KABC. Actually, ran it in high definition, and so did CNBC. And I flipped between them, and the coverage was excellent of a really horrible event, just horrible. And as we now know, assisted by the hand of man. I think it may have been the second day of the fires when we begin, we began having tens of thousands of people displaced from their homes, and it was obvious we're going to lose a thousand homes or more. It's been that. Nearly a million ultimately, I think, relocated temporarily. It was horrible. It was as horrible as I don't even know what you would compare it to. Perhaps the horrible hurricane that hit Louisiana. I don't know. It was just horrible, and I'm so so sorry for those of you who lost everything. The heroics of the firefighters. I just was riveted by every moment of it, and I guess about the second day, I realized, oh, oh my God, she did it again. And I think the best way of illustrating that is to take you back several months when I had Evelyn Paglini on the show, and I picked three separate little clips that I think say it better than I ever could. I mean, this is a woman who predicted hundreds of thousands displaced due to the flooding of the hurricane, and has hit so many. I mean, how many soothsayers over the years, remote viewers, psychics, have I had on the program? Have any of them ever come even close to what this woman has done? No, not even close. I now take you back several months. Listen carefully.
 
 [00:05:10] Art Bell (recording, 2007-03-31):  
 The weather-it's completely bananas all over the world. The near term, in the next year or two, if you would look ahead for us, and is there any way you can tell what's coming?
@@ -551,7 +551,7 @@ By all means, keep us informed. Will you please?
 Yes, I will. And thank you for having me.
 
 [00:39:24] Art Bell:  
-Take care, Evelyn. Good night. All right, ladies and gentlemen, back with EVPs in a moment. All right. I'll be darned. They did get my webcam up there, and sure enough, there's our beautiful little Asia, and this was this was taken. oh, gee, I don't know, four or five days ago. Actually, it says October 21st, so I guess that's correct. 21st, be about five days ago, and there she is, and she's doing incredibly well. She is the happiest child the world has ever seen. So, if you look in the middle of the `coasttocoastam.com` website up at the top, there is indeed a photograph of our beautiful Asia. There, she's really unbelievable. I mean, just unbelievable. I I'll say this: at my age, I thought, boy, am I crazy or what? To have a child, but not a chance. I have been enjoying Asia more than I could ever possibly articulate on this program. My God, it's been fun. Anyway, what we're about to do is Octoberish. It's Halloweenish. It's something we do all year long, actually, and it's been way too long since I've had an opportunity to do it. Let me just read the normal introduction. Brendan Cook and Barbara McBeath are both members of the Ghost Investigators Society, the GIS. The Ghost Investigators Society, GIS, is a non-profit organization. Emphasize non-profit, dedicated to the investigation of ghosts. Not only do they conduct investigations, but they also instruct, assist, and educate anyone who believes they may be experiencing ghostly phenomena, or those who are just simply curious, all in an effort to educate the public about ghosts, the GIS hopes the EVPs, electronic voice phenomena, presented, will demonstrate that the consciousness, our consciousness, indeed survives after the body dies, and that these voices may help to give a different perspective about life, death, and ghosts. Now, here's what I want to say, and it echoes what I've said in years past. And the reason I've had these folks on again and again is I think fairly will be self-evident as you hear what you're about to hear. They originally years ago took audio tape, common audio tape, always brand new with the wrapper still on it. Took the tape out, put it in a machine, went to various places, places like cemeteries and museums, and you know places where one might expect to find a ghost, and they would record hours and hours and hours of blank tape, always in the hope of recording the voice of a ghost, for lack of a better word. And we've discussed what else it might be, but over the years, several things have become clear to me. This is not baloney. This is not a hoax. This is not a radio station somehow interfering with the tape. They've gone digital recording in the in the last few years, and it seems to work as well or even better because the signal-to-noise ratio is much better. A lot of times you're listening for a very small signal in a lot of noise, and so obviously the digital recording methods are a lot better. But I mean, these are folks who are not selling a book, they're not peddling anything, they're not making any money. In fact, it costs them money to do it. This is more of a hobby than it is any any sort of money making. In fact, there's nothing, so it gives them a great deal of credibility in my mind, and also that which they have recorded gives them a great deal of credibility. A lot of times they cannot explain the meaning of what they have recorded, nor do they many times may even make an attempt. They might offer a possible explanation, but what you're going to hear is for the most part up to you to try and decipher. So that said, I believe firmly that what you're going to hear tonight demonstrates that indeed consciousness does survive the death, the physical death of the human body. So in a moment, the GIS. Ah, yes. By the way, everybody, one more time. I'm going to do Halloween ghost to ghost. We call it, and we're going to do open line ghost to ghost. However, I would encourage you to sort of rehearse your story, the telling of it. It helps a lot, really. Or take a you know a piece of paper and jot down the relevant bullet points for your story, so that when you get on the air to tell it, you tell it well. And then one more thing, if you would like to send me an email, I will be reading various ghost stories during the evening sent in by all of you. How do you do it? Simply send it to Art Bell at mindspring dot com. That's A R T B E L L all strung together at mindspring dot com or Art Bell at aol dot com. So if you have a good ghost story, string it together, email it to me, and if it's a good one, I will read it on the air. Otherwise, last year we did screened ghost stories. This year we'll just cut all the strings and do unscreened ghost stories. So I would suggest you sort of prepare. And while we're on the subject of ghosts, back to EVP, I would like to welcome my guests, Brendan Cook and Barbara McBeath. Hello.
+Take care, Evelyn. Good night. All right, ladies and gentlemen, back with EVPs in a moment. All right. I'll be darned. They did get my webcam up there, and sure enough, there's our beautiful little Asia, and this was taken, oh, gee, I don't know, four or five days ago. Actually, it says October 21st, so I guess that's correct. 21st, be about five days ago, and there she is, and she's doing incredibly well. She is the happiest child the world has ever seen. So, if you look in the middle of the `coasttocoastam.com` website up at the top, there is indeed a photograph of our beautiful Asia. There, she's really unbelievable. I mean, just unbelievable. I'll say this: at my age, I thought, boy, am I crazy or what? To have a child, but not a chance. I have been enjoying Asia more than I could ever possibly articulate on this program. My God, it's been fun. Anyway, what we're about to do is Octoberish. It's Halloweenish. It's something we do all year long, actually, and it's been way too long since I've had an opportunity to do it. Let me just read the normal introduction. Brendan Cook and Barbara McBeath are both members of the Ghost Investigators Society, the GIS. The Ghost Investigators Society, GIS, is a non-profit organization. Emphasize non-profit, dedicated to the investigation of ghosts. Not only do they conduct investigations, but they also instruct, assist, and educate anyone who believes they may be experiencing ghostly phenomena, or those who are just simply curious, all in an effort to educate the public about ghosts, the GIS hopes the EVPs, electronic voice phenomena, presented, will demonstrate that the consciousness, our consciousness, indeed survives after the body dies, and that these voices may help to give a different perspective about life, death, and ghosts. Now, here's what I want to say, and it echoes what I've said in years past. And the reason I've had these folks on again and again is I think fairly will be self-evident as you hear what you're about to hear. They originally years ago took audio tape, common audio tape, always brand new with the wrapper still on it. Took the tape out, put it in a machine, went to various places, places like cemeteries and museums, and you know places where one might expect to find a ghost, and they would record hours and hours and hours of blank tape, always in the hope of recording the voice of a ghost, for lack of a better word. And we've discussed what else it might be, but over the years, several things have become clear to me. This is not baloney. This is not a hoax. This is not a radio station somehow interfering with the tape. They've gone digital recording in the in the last few years, and it seems to work as well or even better because the signal-to-noise ratio is much better. A lot of times you're listening for a very small signal in a lot of noise, and so obviously the digital recording methods are a lot better. But I mean, these are folks who are not selling a book, they're not peddling anything, they're not making any money. In fact, it costs them money to do it. This is more of a hobby than it is any any sort of money making. In fact, there's nothing, so it gives them a great deal of credibility in my mind, and also that which they have recorded gives them a great deal of credibility. A lot of times they cannot explain the meaning of what they have recorded, nor do they many times may even make an attempt. They might offer a possible explanation, but what you're going to hear is for the most part up to you to try and decipher. So that said, I believe firmly that what you're going to hear tonight demonstrates that indeed consciousness does survive the death, the physical death of the human body. So in a moment, the GIS. Ah, yes. By the way, everybody, one more time. I'm going to do Halloween Ghost to Ghost. We call it, and we're going to do open line Ghost to Ghost. However, I would encourage you to sort of rehearse your story, the telling of it. It helps a lot, really. Or take a you know a piece of paper and jot down the relevant bullet points for your story, so that when you get on the air to tell it, you tell it well. And then one more thing, if you would like to send me an email, I will be reading various ghost stories during the evening sent in by all of you. How do you do it? Simply send it to `artbell@mindspring.com`. That's A-R-T-B-E-L-L all strung together at mindspring.com or `artbell@aol.com`. So if you have a good ghost story, string it together, email it to me, and if it's a good one, I will read it on the air. Otherwise, last year we did screened ghost stories. This year we'll just cut all the strings and do unscreened ghost stories. So I would suggest you sort of prepare. And while we're on the subject of ghosts, back to EVP, I would like to welcome my guests, Brendan Cook and Barbara McBeath. Hello.
 
 [00:45:12] Barbara McBeath:  
 Hello.
@@ -563,7 +563,7 @@ Hi. Good morning. You're both here.
 We're both here.
 
 [00:45:16] Art Bell:  
-Okay. It has been when when did we do the last show?
+Okay. It has been when did we do the last show?
 
 [00:45:21] Barbara McBeath:  
 I think it's been about a year.
@@ -575,10 +575,10 @@ About a year. That long, huh?
 It's been a while.
 
 [00:45:27] Art Bell:  
-Okay. Well, it's great to have you both back. How have you? I guess there there was a death in the family.
+Okay. Well, it's great to have you both back. How have you? I guess there was a death in the family.
 
 [00:45:32] Brendan Cook:  
-Yeah. Yeah. My my sister-in-law.
+Yeah. Yeah. My sister-in-law.
 
 [00:45:35] Art Bell:  
 I'm so sorry.
@@ -815,7 +815,7 @@ Yeah, why did you why did you go here?
 There had been we had had reports that people emailing into us saying that they had stayed there and they had seen things, and so obviously you know if we get enough reports about a certain location, we will call the place that they haven't contacted us saying, "Hey, you know we've had these reports. Would you mind if we come out and look at it?"
 
 [00:58:52] Art Bell:  
-All right, we're not going to have enough time, so tonight we're going to we're going to go to a brewery lodge, then a mausoleum, Deer Lodge, an exchange, whatever that is, a witch's house, and then I guess a mortician's. So you can see the kind of places that these two pick. I've asked this before, and there's no real reason to, for example, go to a cemetery. Though one can readily expect that in a cemetery you would encounter those who have passed on. In a moment, we'll begin. My guests are Brendan Cook and Barbara McBeath. They comprise GIS, and in a moment, we're going to launch into voices from the other side. Some of what you're about to hear is going to freak you out. I really would be interested in what some of you conclude it is you're hearing. Feel free to email me `artbell@mindspring.com`, `artbell@aol.com`. After the program, I'd like to know what you conclude from what you're about to hear, and so it begins to the Brewery Lodge and number one, what are we about to hear, folks?
+All right, we're not going to have enough time, so tonight we're going to we're going to go to a brewery lodge, then a mausoleum, Deer Lodge, an exchange, whatever that is, a witch's house, and then I guess a mortician's. So you can see the kind of places that these two pick. I've asked this before, and there's no real reason to, for example, go to a cemetery. Though one can readily expect that in a cemetery you would encounter those who have passed on. In a moment, we'll begin. My guests are Brendan Cook and Barbara McBeath. They comprise GIS, and in a moment, we're going to launch into voices from the other side. Some of what you're about to hear is going to freak you out. I really would be interested in what some of you conclude it is you're hearing. Feel free to email me `artbell@mindspring.com`, `artbell@aol.com`. After the program, I'd like to know what you conclude from what you're about to hear, and so it begins. To the Brewery Lodge. And number one, what are we about to hear, folks?
 
 [01:00:06] Brendan Cook:  
 All right. Well, in this clip, you're going to hear Barbara saying, "If you can speak, will you speak so I can hear you?" Now, this was actually recorded on an analog recorder, and what's interesting is originally we thought that this kid's voice says Brian, and the more we've listened to it, it sounds like he says mother, and it's almost like he's referring to Barbara as mother.
@@ -980,7 +980,7 @@ Okay. We don't need to identify it beyond that. The first one in the mausoleum, 
 All right. Now this one, you're going to hear me say, all right, let's let's go see if Barb's upstairs, and of course I'm in the basement, the mausoleum, talking to another member, and we thought we heard something upstairs at the time, so we wanted to see if it was Barbara making this noise, and then you're going to hear a kid say, "I can't see."
 
 [01:06:16] Art Bell:  
-Oh, these these worry me. Here we go.
+Oh, these worry me. Here we go.
 
 [01:06:29] Unknown Speaker 5:  
 Yeah,
@@ -1004,16 +1004,16 @@ Disturbing.
 Yes, yeah. You just it's hard to deal with at times.
 
 [01:07:00] Art Bell:  
-Okay, I'm going to play this again. Listen very carefully, everybody. It does really sound like a child saying, "I can't see." No, it really does sound like I can't see, and it sounded like a child. Again, folks, we're not. You know, that's why I want you to send me an email and tell me what you conclude from hearing these yourself. Do you do you conclude that it's just the nature of the other side and children as adults go to the other side and there's a period of time when they just don't know what's going on, don't even know they're dead, or but it sounds like it's dark wherever this child is. All right, on to the next one, number four.
+Okay, I'm going to play this again. Listen very carefully, everybody. It does really sound like a child saying, "I can't see." No, it really does sound like I can't see, and it sounded like a child. Again, folks, we're not. You know, that's why I want you to send me an email and tell me what you conclude from hearing these yourself. Do you conclude that it's just the nature of the other side and children as adults go to the other side and there's a period of time when they just don't know what's going on, don't even know they're dead, or but it sounds like it's dark wherever this child is. All right, on to the next one, number four.
 
 [01:07:53] Barbara McBeath:  
-Well, I'm just when you're going to hear me telling a person that was with me to watch their step. You can hear us going down the stairs to the basement of the mausoleum, and you're going to hear a man's voice. It sounds it kind of sounds like he's down in the basement of the mausoleum, saying, " Go,
+Well, on this one, you're going to hear me telling a person that was with me to watch their step. You can hear us going down the stairs to the basement of the mausoleum, and you're going to hear a man's voice. It sounds it kind of sounds like he's down in the basement of the mausoleum, saying, "Go."
 
 [01:08:14] Art Bell:  
-Go,
+Go?
 
 [01:08:15] Barbara McBeath:  
-Go,
+Go.
 
 [01:08:16] Art Bell:  
 Go! As in, get out of here.
@@ -1024,32 +1024,29 @@ Yes, and leave.
 [01:08:19] Art Bell:  
 Yeah. Okay. Here we go.
 
-[01:08:22] Unknown Speaker 6:  
-Doctor,
-
-[01:08:23] Barbara McBeath:  
-Stay up here. Yeah,
+[01:08:23] Barbara McBeath (recording):  
+Watch your step here.
 
 [01:08:29] Art Bell:  
-That sounds exactly like go, and it really sounds as though whatever it is is telling you to get out. You have had EVPs actually tell you to get out.
+Yeah, that sounds exactly like "go," and it really sounds as though whatever it is is telling you to get out. You have had EVPs actually tell you to get out.
 
-[01:08:51] Unknown Speaker 5:  
+[01:08:51] Barbara McBeath:  
 Yes.
 
 [01:08:52] Art Bell:  
-Yeah. So go. How is it when you hear something like this, which is obviously an invitation for you to exit.
+Yeah. So go. How is it when you hear something like this, which is obviously an invitation for you to exit?
 
 [01:09:01] Brendan Cook:  
-Yeah. Well, when we hear something like " go," we just go back. It's you know.
+Yeah. Well, when we hear something like "go," we just go back. It's you know.
 
 [01:09:06] Art Bell:  
 Go back.
 
 [01:09:06] Brendan Cook:  
-Yep. I mean, there's there's something there, so it's worth going back to check it out.
+Yep. I mean, there's something there, so it's worth going back to check it out.
 
 [01:09:14] Art Bell:  
-Uh huh. How how many people were with you while you were doing these particular ones in the mausoleum? It was three of you.
+Uh huh. How many people were with you while you were doing these particular ones in the mausoleum? It was three of you?
 
 [01:09:22] Brendan Cook:  
 This was actually this was over a couple different investigations. It wasn't just one.
@@ -1061,7 +1058,13 @@ Okay.
 But the majority of the time, there's only five of us.
 
 [01:09:30] Art Bell:  
-Okay. Listen again, everybody. Very clearly, go. Doctor, stay up here. That one has kind of a pleading sound to it. More, more. I've heard anger in other ones and get out and worse, but this one has more of a kind of a pleading sound to it. Would you agree with that?
+Okay. Listen again, everybody. Very clearly, "go."
+
+[01:09:35] Barbara McBeath (recording):  
+Watch your step here.
+
+[01:09:50] Art Bell:  
+That one has kind of a pleading sound to it. More, more. I've heard anger in other ones and get out and worse, but this one has more of a kind of a pleading sound to it. Would you agree with that?
 
 [01:10:02] Barbara McBeath:  
 Yes. He's not demanding.
@@ -1088,7 +1091,7 @@ You know, recording. So if it's pretty late, we and it usually is, we will wait 
 Uh huh. Is it like a committee? Do you all sit down and listen, or do you does one of you pick them out and then sort of play them for everybody?
 
 [01:10:51] Brendan Cook:  
-Now we all listen, you know, because all of us record, all five of us, and we all listen to our own recordings, and then you know we just we pick out what we hear, and then once we do hear something, we let everybody else hear it. We all you know think you know figure out what it's saying. Just in
+No, we all listen, you know, because all of us record, all five of us, and we all listen to our own recordings, and then you know we just we pick out what we hear, and then once we do hear something, we let everybody else hear it. We all you know think you know figure out what it's saying. Just in
 
 [01:11:08] Barbara McBeath:  
 Our two cents.
@@ -1097,10 +1100,10 @@ Our two cents.
 Yeah.
 
 [01:11:10] Art Bell:  
-How often does more than one recording device pick up the same EVP. Really, is
+How often does more than one recording device pick up the same EVP?
 
 [01:11:16] Brendan Cook:  
-Not very often, and the reason is we're normally not next to each other. The one case I can think of, just off the top of my head, in Rawlins Prison in Wyoming, all five of us were in the death house, and we were all recording. The death house is a very, very small, small area, and there was a very loud " get out" that that came from just sounded like a gruff old man, and all five people recorded that voice. And
+It really is not very often, and the reason is we're normally not next to each other. The one case I can think of, just off the top of my head, in Rawlins Prison in Wyoming, all five of us were in the death house, and we were all recording. The death house is a very, very small, small area, and there was a very loud "get out" that came from just sounded like a gruff old man, and all five people recorded that voice. And
 
 [01:11:47] Barbara McBeath:  
 Also on the video camera, it picked it up.
@@ -1109,13 +1112,10 @@ Also on the video camera, it picked it up.
 Right. So it does happen if we're all next to each other, but we try to spread out and cover as much of the area as we can.
 
 [01:11:56] Art Bell:  
-Okay. Still in the mausoleum. Here comes number five. What? about this one?
+Okay. Still in the mausoleum. Here comes number five. What about this one?
 
 [01:12:00] Brendan Cook:  
-Okay, now this one. This is this is one of our newer ones. It was recorded with the condenser mic, so the quality is going to be completely different. You have to keep in mind, though, this is a mausoleum, so it's very loud and echoey, and has marble. You know all that. But
-
-[01:12:17] Brendan Cook:  
-What you're going to hear is Barbara saying, "We invite anyone to speak with us. Would you like to know, or we'd like to know your name and have you talk with us and introduce yourself? I'm Barbara." And right after that, you're going to hear the door shut because Barbara was walking out of the mausoleum at this time. We were just leaving our equipment inside to record, and nobody was in the mausoleum. And all of a sudden, after the door shuts, you're going to hear. It sounds like children laughing.
+Okay, now this one. This is one of our newer ones. It was recorded with the condenser mic, so the quality is going to be completely different. You have to keep in mind, though, this is a mausoleum, so it's very loud and echoey, and has marble. You know all that. But what you're going to hear is Barbara saying, "We invite anyone to speak with us. Would you like to know, or we'd like to know your name and have you talk with us and introduce yourself? I'm Barbara." And right after that, you're going to hear the door shut because Barbara was walking out of the mausoleum at this time. We were just leaving our equipment inside to record, and nobody was in the mausoleum. And all of a sudden, after the door shuts, you're going to hear. It sounds like children laughing.
 
 [01:12:46] Art Bell:  
 Well, let's see. Here we go.
@@ -1148,7 +1148,7 @@ Which sort of, in a way, in a way, it puzzles me because most of the time these 
 Correct.
 
 [01:13:56] Art Bell:  
-So it it it's kind of strange that it has the same.
+So it's kind of strange that it has the same.
 
 [01:14:01] Barbara McBeath:  
 Yes, but you know, when we have recorded voices in that location, most of the time they have also always been echoey, right? Like our voices when we're speaking inside there.
@@ -1160,7 +1160,7 @@ But all right, here it is again. This is again Barbara's voice says, "We invite 
 We invite you to speak with us. We would like to know your name and talk with us and introduce yourself. I'm Barbara.
 
 [01:14:57] Art Bell:  
-Ah, it's nice to hear laughing for a change. It really is. And again, it had that same acoustic quality to it. So that's that's really fascinating.
+Ah, it's nice to hear laughing for a change. It really is. And again, it had that same acoustic quality to it. So that's really fascinating.
 
 [01:15:05] Brendan Cook:  
 What is interesting is keep in mind we were all out of the mausoleum at this time when that was recorded. So it's possible we could have heard it had we been in there.
@@ -1172,10 +1172,10 @@ That's true.
 You know, it's possible we wouldn't have because it's you know very rarely do we hear it.
 
 [01:15:23] Art Bell:  
-This next one also apparently recorded in the mausoleum, and it says Brendan falling down stairs. Now I remember this. I think from a previous program. Yes.
+This next one also apparently recorded in the mausoleum, and it says Brendan falling down stairs. Now I remember this. I think from a previous program, yes?
 
 [01:15:34] Brendan Cook:  
-Yeah. Yeah. This is a for some reason Barbara's favorite clip.
+Yeah. Yeah. This is, for some reason, Barbara's favorite clip.
 
 [01:15:38] Art Bell:  
 Really.
@@ -1196,15 +1196,15 @@ Yeah. Basically, what had happened is my flashlight went out as I was walking in
 How many stairs did you fall down?
 
 [01:16:17] Brendan Cook:  
-Oh, there was the good ten. It's been this is hard marble staircase. All
+Oh, there was a good ten. It's been this is hard marble staircase.
 
 [01:16:23] Art Bell:  
-Right. Here it comes.
+All right. Here it comes.
 
-[01:16:26] Unknown Speaker 7 (recording):  
-Damn
+[01:16:26] Brendan Cook (recording):  
+Damn it!
 
-[01:16:36] Unknown Speaker 8 (recording):  
+[01:16:36] Unknown Speaker 6 (recording):  
 No, no, no, no, no, no, no.
 
 [01:16:40] Art Bell:  
@@ -1220,7 +1220,7 @@ It's not
 It's so low.
 
 [01:17:05] Art Bell:  
-It's not. I suppose somebody might suggest, oh well, it's Barbara or somebody with you, asking if you're okay. Obviously, following now that was that was that was quite a tumble. You come out of that all right?
+It's not. I suppose somebody might suggest, oh well, it's Barbara or somebody with you, asking if you're okay. Obviously, following now that was quite a tumble. You come out of that all right?
 
 [01:17:19] Brendan Cook:  
 I felt it for a few days after that. I can be honest.
@@ -1234,7 +1234,7 @@ Ouch!
 [01:17:29] Brendan Cook (recording):  
 Damn it!
 
-[01:17:31] Unknown Speaker 8 (recording):  
+[01:17:31] Unknown Speaker 6 (recording):  
 [unclear] [unclear] [unclear]
 
 [01:17:37] Art Bell:  
@@ -1265,16 +1265,16 @@ All right, this actually this is Deer Lodge Prison in Montana.
 Oh,
 
 [01:19:52] Brendan Cook:  
-Which is a huge, huge prison. It's built in the 1840s and has some pretty nasty, nasty people. Sure. But in this, and you'll kind of you'll kind of get the idea here. In this clip, you're going to hear GIS member Barry say, "Did the guards kill you, or did you kill yourself?" He recorded this in it a place called Siberia, which was the solitary confinement area of Deer Lodge, and I believe they said they've had eight or nine deaths just in that area. And then you're going to hear an old man say, "I almost had the."
+Which is a huge, huge prison. It's built in the 1840s and has some pretty nasty, nasty people. Sure. But in this, and you'll kind of get the idea here. In this clip, you're going to hear GIS member Barry say, "Did the guards kill you, or did you kill yourself?" He recorded this in a place called Siberia, which was the solitary confinement area of Deer Lodge, and I believe they said they've had eight or nine deaths just in that area. And then you're going to hear an old man say, "I almost had the key."
 
 [01:20:31] Art Bell:  
 Okay, here we go. Listen carefully.
 
 [01:20:33] Barry (recording):  
-Does the guards kill you, or do you kill yourself?
+Did the guards kill you, or did you kill yourself?
 
 [01:20:49] Art Bell:  
-Wow, that is clearly I almost had the key. and that's something you would expect, I guess, to hear in a prison. I almost had the key. Everybody wants the key, of course. Right. I'd like to ask this: How did Barry know to ask a specific question like, "Did the guards kill you, or did you kill yourself"? I mean, why that question?
+Wow, that is clearly "I almost had the key." And that's something you would expect, I guess, to hear in a prison. I almost had the key. Everybody wants the key, of course. Right. I'd like to ask this: How did Barry know to ask a specific question like, "Did the guards kill you, or did you kill yourself?" I mean, why that question?
 
 [01:21:11] Brendan Cook:  
 In that, this goes back to what I was saying: being that there were so many deaths in that in that Siberia place, it was just something that we normally ask. It's almost like you know, what is your name? Is anybody with you? You know, what's it like where you're at in that place? It was just the context of where we're at. So he was saying, you know, before this, I believe he said, "How long have you been here? You know, what were you here for? That kind of stuff." And it just happened that it was responding to that question.
@@ -1285,11 +1285,11 @@ One more time. Listen carefully now. I think we're going to get it. Here we go.
 [01:21:48] Barry (recording):  
 Did the guards kill you, or did you kill yourself?
 
-[01:21:55] Unknown Speaker 9 (recording):  
+[01:21:55] Unknown Speaker 7 (recording):  
 [unclear: I almost had the key.] [unclear: I almost had the key.] [unclear: I almost had the key.]
 
 [01:22:04] Art Bell:  
-That's awfully clear. Very, very, very clear. all right. On to the next. Taken in the same place, right?
+That's awfully clear. Very, very, very clear. All right. On to the next. Taken in the same place, right?
 
 [01:22:13] Barbara McBeath:  
 Yes. I don't. I'm not sure where Barry was when he recorded this, but you're going to hear him opening a cell door, and a voice says, "Help! I'm in here." And then you'll hear Barry say, "Anybody in here?"
@@ -1310,13 +1310,10 @@ Okay, so the EVP actually comes first. Listen carefully.
 Wow.
 
 [01:22:52] Barry (recording):  
-Anybody
-
-[01:22:54] Barry (recording):  
-In here?
+Anybody in here?
 
 [01:23:04] Art Bell:  
-Yikes! I've never heard that one before. Hope I'm in here, and that comes before the question. Anybody in here?
+Yikes! I've never heard that one before. "Help! I'm in here." And that comes before the question, "Anybody in here?"
 
 [01:23:13] Brendan Cook:  
 Right, right, and what's interesting? I mean, you hear the cell door opening just before that.
@@ -1370,13 +1367,13 @@ How do you guys get into these places?
 We ask.
 
 [01:25:06] Brendan Cook:  
-Yeah, either we ask, or it goes back to what I was saying. We get enough reports. In the case of Deer Lodge and Rawlins, we get enough reports from people saying there's things going on here. We need to we need to check it out.
+Yeah, either we ask, or it goes back to what I was saying. We get enough reports. In the case of Deer Lodge and Rawlins, we get enough reports from people saying there's things going on here. We need to check it out.
 
 [01:25:20] Art Bell:  
 Yeah, but I'm trying to figure out. I mean, how do you go to some administrator somewhere and say, "Hi, we're from the Ghost Investigators Society, and we want to take these recorders into your prison"?
 
 [01:25:31] Brendan Cook:  
-Well, in the case of Deer Lodge, they actually contacted us, so that that wasn't a problem.
+Well, in the case of Deer Lodge, they actually contacted us, so that wasn't a problem.
 
 [01:25:35] Art Bell:  
 No kidding.
@@ -1385,10 +1382,10 @@ No kidding.
 Yeah, yeah. The guy had actually said that he had reports and wanted to find somebody willing to spend a night there to check it out. In the case of Rawlins, we probably had almost a hundred emails over the years from different people, and it was just enough that I contacted the director and Barbara contacted the director with these emails and said, "These are the reports we're getting. Have you heard anything like this? And if so, would you be willing to let us check it out?"
 
 [01:26:03] Barbara McBeath:  
-And some of the people that work there have had experiences, so you know they. If if that's the case, they're usually willing to have us come in.
+And some of the people that work there have had experiences, so you know they. If that's the case, they're usually willing to have us come in.
 
 [01:26:12] Art Bell:  
-Does it take a lot of talking to talk them him into it, sometimes.
+Does it take a lot of talking to talk them into it sometimes?
 
 [01:26:16] Barbara McBeath:  
 No, well, sometimes it does, and sometimes we can't gain access to locations, even buildings that are going to be torn down. We can't gain access to them.
@@ -1397,7 +1394,7 @@ No, well, sometimes it does, and sometimes we can't gain access to locations, ev
 Okay, all right. Rawlins Prison Number Nine.
 
 [01:26:28] Brendan Cook:  
-All right. Now, this one there, there's really a lot of context, but what you're listening for is a screaming, and you're going to hear the prison director talking to me, saying, " We know that we had a dungeon here at one time. Have you guys ever read that diary we sell called ' The Sweet Smell of Sagebrush'?" And you hear me say no, and she says, " Well, the sweet, the sweet smell of sagebrush was written by an inmate there, and at about that point, you're going to start hearing just the almost blood-curdling man screaming.
+All right. Now, this one there, there's really a lot of context, but what you're listening for is a screaming, and you're going to hear the prison director talking to me, saying, "We know that we had a dungeon here at one time. Have you guys ever read that diary we sell called 'The Sweet Smell of Sagebrush'?" And you hear me say no, and she says, "Well, the sweet, The Sweet Smell of Sagebrush was written by an inmate there," and at about that point, you're going to start hearing just the almost blood-curdling man screaming.
 
 [01:27:02] Art Bell:  
 Wonderful.
@@ -1417,25 +1414,25 @@ Yeah.
 [01:27:12] Art Bell:  
 Okay, here we go. Really?
 
-[01:27:15] Unknown Speaker 10 (recording):  
+[01:27:15] Unknown Speaker 8 (recording):  
 We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
 
 [01:27:20] Brendan Cook (recording):  
-No. Well,
+No.
 
-[01:27:22] Unknown Speaker 10 (recording):  
-Sweet Smell of Sagebrush is Stanley Hudson. We share four different times, and he talks about the dungeon, so we know that there was a dungeon.
+[01:27:22] Unknown Speaker 8 (recording):  
+Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon, so we know that there was a dungeon.
 
 [01:27:29] Brendan Cook (recording):  
 He was an inmate.
 
-[01:27:30] Unknown Speaker 10 (recording):  
+[01:27:30] Unknown Speaker 8 (recording):  
 Yeah. Okay. Four times. Four different times, and he talks about the dungeon, so we know that.
 
 [01:27:37] Art Bell:  
 My.
 
-[01:27:37] Unknown Speaker 10 (recording):  
+[01:27:37] Unknown Speaker 8 (recording):  
 Four different times, and he talks about the dungeon, so we know that.
 
 [01:27:41] Art Bell:  
@@ -1445,7 +1442,7 @@ My God. There, there is no way. There's no way that everybody present, including
 That's correct.
 
 [01:27:51] Art Bell:  
-There's no way in hell, excuse me. There's there's no way that she would not have heard that. Had that been an audible, at the time she would have heard that.
+There's no way in hell, excuse me. There's no way that she would not have heard that. Had that been an audible, at the time she would have heard that.
 
 [01:28:02] Brendan Cook:  
 Correct.
@@ -1454,10 +1451,10 @@ Correct.
 Yeah. You all would have heard that, right?
 
 [01:28:05] Brendan Cook:  
-That's
+That's it.
 
 [01:28:06] Art Bell:  
-It. Yikes!
+Yikes!
 
 [01:28:07] Brendan Cook:  
 Yeah, it just goes back to the mystery of EVP. Why, you know, when these things take on the same, you know, the same atmosphere as the location you're recording, why don't you hear it?
@@ -1465,32 +1462,32 @@ Yeah, it just goes back to the mystery of EVP. Why, you know, when these things 
 [01:28:18] Art Bell:  
 I mean, a scream like that would have stopped everybody cold. Here, here it is once again.
 
-[01:28:23] Unknown Speaker 11:  
+[01:28:23] Unknown Speaker 9:  
 Be running to see Roy.
 
-[01:28:24] Unknown Speaker 10 (recording):  
+[01:28:24] Unknown Speaker 8 (recording):  
 We know that there is a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush?
 
 [01:28:29] Brendan Cook (recording):  
 No.
 
-[01:28:32] Unknown Speaker 10 (recording):  
-Famous brushes, Stanley Hudson, was here four different times, and he talks about the dungeon. So we know that there was a dungeon.
+[01:28:32] Unknown Speaker 8 (recording):  
+Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon.
 
 [01:28:38] Brendan Cook (recording):  
 He was an inmate.
 
-[01:28:39] Unknown Speaker 10 (recording):  
+[01:28:39] Unknown Speaker 8 (recording):  
 Yeah. Okay. Four times. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
 
 [01:28:50] Art Bell:  
 That one's awful, guys.
 
 [01:28:52] Barbara McBeath:  
-Yeah, that's a that's a horrible scream.
+Yeah, that's a horrible scream.
 
 [01:28:54] Art Bell:  
-Yeah, it really is. That that that sounded like torture.
+Yeah, it really is. That sounded like torture.
 
 [01:28:58] Barbara McBeath:  
 Mm-hmm.
@@ -1508,7 +1505,7 @@ Brendan, you and I are very much alike in terms of the reaction we have. Barbara
 Well, I think that's my nature.
 
 [01:29:38] Art Bell:  
-It apparently is. I mean, how how do you do that? I mean, how do you do that?
+It apparently is. I mean, how do you do that? I mean, how do you do that?
 
 [01:29:44] Barbara McBeath:  
 Oh, I don't know. It's just my makeup, I guess. I don't know.
@@ -1547,10 +1544,10 @@ Because she was so disturbed by it.
 Oh yeah,
 
 [01:31:47] Barbara McBeath:  
-Yeah, and it's a disturbing
+Yeah, and it's a disturbing recording.
 
 [01:31:49] Brendan Cook:  
-Recording. It's the worst that I've heard ever.
+It's the worst that I've heard ever.
 
 [01:31:51] Art Bell:  
 Oh,
@@ -1583,10 +1580,7 @@ Okay, here we go.
 Ooh.
 
 [01:32:39] Art Bell:  
-All
-
-[01:32:43] Art Bell:  
-Right, in in on on paper it says I broke my neck. I think it's saying you broke my neck.
+All right, in, on paper it says "I broke my neck." I think it's saying "You broke my neck."
 
 [01:32:51] Barbara McBeath:  
 What do you think?
@@ -1603,8 +1597,8 @@ Because I think it says he broke my neck.
 [01:32:59] Art Bell:  
 All right, I'm going to listen again. Everybody, listen along. Is it I broke my neck, you broke my neck, or he broke my neck? One of the above. Here we go. Yeah, yeah. It could be he broke my neck. You know, it's disturbing because you tend to hear what it is suggested to you that you're going to hear. Broke my neck was very clear, but he. I guess it. You know what? One more time, folks. One more time. Listen very carefully.
 
-[01:33:46] Unknown Speaker 5:  
-Oh, I can't do this.
+[01:33:46] Brendan Cook (recording):  
+Oh, that can't be good.
 
 [01:33:51] Art Bell:  
 All right, I'm willing to go along with he.
@@ -1655,13 +1649,7 @@ Yeah, this is this another case where it the voice comes in before any context a
 Yes,
 
 [01:35:41] Brendan Cook:  
-But we decided it was it was clear enough that that people should hear it. But what you're going to hear is it kind of sounds like an old man that says, "I'll kill you, bastard," and
-
-[01:35:54] Art Bell:  
-Then
-
-[01:35:55] Brendan Cook:  
-I say, "Okay, I'm going to go see how much time is on the laptop."
+But we decided it was clear enough that people should hear it. But what you're going to hear is it kind of sounds like an old man that says, "I'll kill you, bastard," and then I say, "Okay, I'm going to go see how much time is on the laptop."
 
 [01:35:59] Art Bell:  
 Okay, so this was being recorded on a laptop.
@@ -1673,7 +1661,7 @@ Yes, this was actually recorded on the laptop. Yes.
 All right, folks. Here it comes. Listen carefully.
 
 [01:36:09] Brendan Cook (recording):  
-Okay, I'll go see how this sounds on the laptop.
+Okay, I'll go see how much time is on the laptop.
 
 [01:36:23] Art Bell:  
 Now, see, I'd leave. Of course, again, you find these afterwards.
@@ -1718,7 +1706,7 @@ Yeah. So there's, I don't have a problem with it. I don't feel threatened, and I
 It's a good point, and perhaps they cannot reach across whatever barrier they have crossed to, to, to do whatever it is they threaten. Listen again. Here it is one more time.
 
 [01:37:32] Brendan Cook (recording):  
-See how much stands on the laptop.
+See how much time is on the laptop.
 
 [01:37:44] Art Bell:  
 Okay. All right. Well, there it was, and I would surely not go back to such a place because I would imagine that promise would be carried out.
@@ -1727,7 +1715,7 @@ Okay. All right. Well, there it was, and I would surely not go back to such a pl
 You know, and your own fear can cause you to hurt yourself.
 
 [01:37:59] Art Bell:  
-Yeah, I suppose, but again, how could you be sure, except for the length of time that you've been doing these recordings, that something like "I'll kill you, bastards" wouldn't manifest itself in one of you? I don't know, taking a bad fall. No way to know. All right, folks. EVP. Barbara's here. Brendan's here. We've got lots more. We'll be right back from the high desert and the great American Southwest. Good morning, everybody. I am Art Bell, filling in for George Noory this Friday night, Saturday morning. We're doing EVP. That's electronic voice phenomenon. Now you tell me what you think it is. And in addition to that, if you'd like to pass along a ghost story in email, I may well read it. Come ghost to ghost this Halloween. Simply put it down in a way that I can read on the air and send it to Art Bell at mindspring dot com or Art Bell at aol dot com. Ghost to ghost this year, unscreened ghost stories. We'll be right back. I wonder if you two, during the collection of these EVPs, have ever felt oh, for example, intense cold. A lot of times when there's a spirit around, it seems like it's accompanied by the feeling of intense cold, or maybe other things like sort of an electric feeling in the air with your the hair standing up on the back of your neck, that kind of deal.
+Yeah, I suppose, but again, how could you be sure, except for the length of time that you've been doing these recordings, that something like "I'll kill you, bastards" wouldn't manifest itself in one of you? I don't know, taking a bad fall. No way to know. All right, folks. EVP. Barbara's here. Brendan's here. We've got lots more. We'll be right back from the high desert and the great American Southwest. Good morning, everybody. I am Art Bell, filling in for George Noory this Friday night, Saturday morning. We're doing EVP. That's electronic voice phenomenon. Now you tell me what you think it is. And in addition to that, if you'd like to pass along a ghost story in email, I may well read it. Come Ghost to Ghost this Halloween. Simply put it down in a way that I can read on the air and send it to `artbell@mindspring.com` or `artbell@aol.com`. Ghost to Ghost this year, unscreened ghost stories. We'll be right back. I wonder if you two, during the collection of these EVPs, have ever felt oh, for example, intense cold. A lot of times when there's a spirit around, it seems like it's accompanied by the feeling of intense cold, or maybe other things like sort of an electric feeling in the air with your the hair standing up on the back of your neck, that kind of deal.
 
 [01:39:34] Brendan Cook:  
 Oh yeah, yeah,
@@ -1817,9 +1805,9 @@ Or it could be he's dead. Actually, I-I can hear he's dead when I listen to this
 All right. Well, inevitably, you know, during the last hour of the program, we usually have an opportunity for people to call in, and I will be ready to go back and re-listen to some of these folks if you think something else was said, and we're perfectly willing to consider it. Here it is.
 
 [01:44:41] Brendan Cook (recording):  
-Okay. This is our second recording from. We are now getting ready to leave.
+Okay. This is our second recording from the building, and we are now getting ready to leave.
 
-[01:44:50] Unknown Speaker 12 (recording):  
+[01:44:50] Unknown Speaker 10 (recording):  
 He's dead. He's dead. He's dead.
 
 [01:44:59] Art Bell:  
@@ -1840,9 +1828,9 @@ I don't know. But then again, remember this was or was a mental health facility.
 Yeah, very good point. All right, one more time.
 
 [01:45:33] Brendan Cook (recording):  
-Okay, this is our second recording from, and we are now getting ready to leave.
+Okay, this is our second recording from the building, and we are now getting ready to leave.
 
-[01:45:41] Unknown Speaker 12 (recording):  
+[01:45:41] Unknown Speaker 10 (recording):  
 It's dead.
 
 [01:45:50] Art Bell:  
@@ -2067,17 +2055,17 @@ You can. There is a deep, low voice in that recording.
 [01:59:38] Art Bell:  
 Yes, I heard it the last time. I'm going to play it again now, and everybody listen very carefully and see if you make of that what those people did.
 
-[01:59:52] Unknown Speaker 13 (recording):  
+[01:59:52] Unknown Speaker 11 (recording):  
 Help me. Help me.
 
 [01:59:55] Art Bell:  
-No, no, no, no, no, no, no, no, no, no, no, no, no. Wrong one, I think. Clearly, that was something awful. I I don't know if I make a whether I make that of it or not, but it was it was something bad.
+No, no, no, no, no, no, no, no, no, no, no, no, no. Wrong one, I think. Clearly, that was something awful. I don't know if I make a whether I make that of it or not, but it was something bad.
 
-[02:01:11] Unknown Speaker 14:  
+[02:01:11] Unknown Speaker 12:  
 Yes.
 
 [02:01:14] Art Bell:  
-I I'm not even going to venture a guess. All right, let's let's go on, pick up where we were. I do want to allow people to ask questions this hour, and I would ask that you make it relevant to EVPs if you have questions, folks. But let's let's go on to number sixteen right now.
+I'm not even going to venture a guess. All right, let's go on, pick up where we were. I do want to allow people to ask questions this hour, and I would ask that you make it relevant to EVPs if you have questions, folks. But let's go on to number sixteen right now.
 
 [02:01:31] Barbara McBeath:  
 Okay, you're going to hear Brendan ask. He was down in the basement of the witch's house, and she had received one of the ladies had received very thin, deep scratches across the back of her neck and on her arms, and that were drew blood. And you're going to hear Brendan ask, "Did you scratch that lady? Why would you do that?" And he recorded this voice says to cause her pain.
@@ -2086,28 +2074,28 @@ Okay, you're going to hear Brendan ask. He was down in the basement of the witch
 Oh, that sounds like a very direct response. Here we go.
 
 [02:02:05] Brendan Cook (recording):  
-Did you scratch that lady? Why would you
+Did you scratch that lady? Why would you do that?
 
 [02:02:18] Art Bell:  
-That is what it sounds like to cause her pain, and that's that's a very direct response, isn't it?
+That is what it sounds like to cause her pain, and that's a very direct response, isn't it?
 
 [02:02:23] Barbara McBeath:  
 Yes.
 
 [02:02:26] Art Bell:  
-I see. I don't like that. You know, if if you're just catching sort of random bits of something that's coming through from somewhere, that's one thing. If you're getting a direct response to something you say, and it seems undeniably so in this clip, that's I mean, they can hear us and we can't hear them. I anyway. Here it is again.
+I see. I don't like that. You know, if you're just catching sort of random bits of something that's coming through from somewhere, that's one thing. If you're getting a direct response to something you say, and it seems undeniably so in this clip, that's I mean, they can hear us and we can't hear them. I anyway. Here it is again.
 
 [02:02:51] Brendan Cook (recording):  
 Did you scratch that lady? Why would you do that?
 
-[02:02:59] Unknown Speaker 15 (recording):  
+[02:02:59] Unknown Speaker 13 (recording):  
 [unclear: To cause her pain.] [unclear: To cause her pain.] [unclear: To cause her pain.]
 
 [02:03:04] Art Bell:  
 To cause her pain. That's very clear, too clear.
 
 [02:03:09] Brendan Cook:  
-Yeah, yeah, it is. It's that again. It's just disturbing what was going on in that house. It just makes me think it wasn't an actual ghost. It was it was something else.
+Yeah, yeah, it is. It's that again. It's just disturbing what was going on in that house. It just makes me think it wasn't an actual ghost. It was something else.
 
 [02:03:22] Art Bell:  
 So, in all the years that you've been doing this, how often have you encountered something that you regard as not a ghost, not a you know life that was, but rather something in the demon world?
@@ -2119,7 +2107,7 @@ Me, this is it. This is, as far as I can recall, the only one that I would not c
 Huh. And okay, so we're going to stay with the apparent demon. And number seventeen takes us where?
 
 [02:03:56] Brendan Cook:  
-All right. Now this one, and again, this is relevant to the last last clip. You're going to hear Barbara talking to the lady of the house, and she says, "And what is transpiring here? Is it something that's fearful to you?" And the woman said, "Yes." And then you're going to hear. It sounds like a kid again say, "I'll cut you."
+All right. Now this one, and again, this is relevant to the last clip. You're going to hear Barbara talking to the lady of the house, and she says, "And what is transpiring here? Is it something that's fearful to you?" And the woman said, "Yes." And then you're going to hear. It sounds like a kid again say, "I'll cut you."
 
 [02:04:16] Art Bell:  
 Cut you. All right. Here we go.
@@ -2127,28 +2115,28 @@ Cut you. All right. Here we go.
 [02:04:19] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's fearful to you?
 
-[02:04:23] Unknown Speaker 16 (recording):  
+[02:04:23] Unknown Speaker 14 (recording):  
 Yes.
 
 [02:04:34] Art Bell:  
 Okay, that could be argued. I'm not sure. I'm not sure about that one. It could be. I'll cut you. I guess. Any other candidates?
 
 [02:04:42] Brendan Cook:  
-There have been people that have heard it. Also, they hear it as " I'll catch you."
+There have been people that have heard it. Also, they hear it as "I'll catch you."
 
 [02:04:49] Art Bell:  
 Hey, let me try listening to it that way.
 
 [02:04:53] Barbara McBeath (recording):  
-And what is transpiring here? Is it something that's spiritual?
+And what is transpiring here? Is it something that's fearful to you?
 
-[02:04:58] Unknown Speaker 16 (recording):  
+[02:04:58] Unknown Speaker 14 (recording):  
 Yes.
 
 [02:05:02] Art Bell:  
 Yeah.
 
-[02:05:06] Unknown Speaker 17:  
+[02:05:06] Unknown Speaker 15:  
 Boy,
 
 [02:05:08] Art Bell:  
@@ -2212,12 +2200,12 @@ We it's just that we weren't there, and we can't verify what's taking place.
 Good enough. All right, number eighteen.
 
 [02:07:22] Barbara McBeath:  
-On this one, this is at a different location. we went on an investigation. We are continuing on it. It's about 500 acres. There's 47 buildings, and so it's going to take quite a while to do an investigation at this place because it's just so large. But you're going to hear a man that was with us on this investigation say, "Do you want to come talk to us? Is there any? Is there something that you'd like to like us to know?" And you're going to hear a woman say, "Not really."
+On this one, this is at a different location. We went on an investigation. We are continuing on it. It's about 500 acres. There's 47 buildings, and so it's going to take quite a while to do an investigation at this place because it's just so large. But you're going to hear a man that was with us on this investigation say, "Do you want to come talk to us? Is there any? Is there something that you'd like us to know?" And you're going to hear a woman say, "Not really."
 
 [02:08:07] Art Bell:  
 Here we go.
 
-[02:08:09] Unknown Speaker 18 (recording):  
+[02:08:09] Unknown Speaker 16 (recording):  
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:08:23] Art Bell:  
@@ -2241,14 +2229,14 @@ Yeah, it could be.
 [02:09:15] Art Bell:  
 Could be. All right, here it is again.
 
-[02:09:17] Unknown Speaker 18 (recording):  
+[02:09:17] Unknown Speaker 16 (recording):  
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:09:32] Art Bell:  
 Okay, all right. We only have one more, and then we can go to questions from the audience. And and of course, there are going to be a lot of questions about all of this. Number nineteen. What have we got?
 
 [02:09:42] Brendan Cook:  
-All righty. Now this one, this was recorded in a mortician's house, and this is one of the aside from the drowning voice. This is one of the hardest things I've had trying to rationalize. It's just I can't do it, no matter what I do. I can't figure out what this would have been. But you're going to hear me say, "Is anyone here?" And then a kid is going to say, "I'm Gabe." And as he's saying this, I saw a kid in the mirror behind me, and it looked like the kid was running behind me, and his neck was or his his head was kind of turned almost unnaturally. Just it's like he was running forward, but almost looking in back of him. It was just it it it really disturbed me,
+All righty. Now this one, this was recorded in a mortician's house, and this is one of the aside from the drowning voice. This is one of the hardest things I've had trying to rationalize. It's just I can't do it, no matter what I do. I can't figure out what this would have been. But you're going to hear me say, "Is anyone here?" And then a kid is going to say, "I'm Gabe." And as he's saying this, I saw a kid in the mirror behind me, and it looked like the kid was running behind me, and his neck was or his his head was kind of turned almost unnaturally. Just it's like he was running forward, but almost looking in back of him. It was just it really disturbed me,
 
 [02:10:31] Art Bell:  
 And like they had 180 degrees.
@@ -2302,16 +2290,16 @@ Wow! So again, you ask, is anyone here? you hear I'm Gabe, and now are you looki
 Yeah, I'm actually, I'm looking in the mirror.
 
 [02:11:47] Art Bell:  
-So you you see the child say I'm Gabe, or actually see him say I'm Gabe?
+So you see the child say I'm Gabe, or actually see him say I'm Gabe?
 
 [02:11:52] Brendan Cook:  
 No, no, no, no. I didn't see him say I'm Gabe. I just, I mean, it looked like he was a good 15 feet behind me.
 
 [02:11:59] Art Bell:  
-Okay. All All right, and and nor did you did did you see him laughing?
+Okay. All right, and nor did you, did you see him laughing?
 
 [02:12:04] Brendan Cook:  
-No, he was already out. He would have been out of the out of the frame when he was laughing. I mean, it was just that quick. That's why when you hear me say no way, he was already gone.
+No, he was already out. He would have been out of the frame when he was laughing. I mean, it was just that quick. That's why when you hear me say no way, he was already gone.
 
 [02:12:14] Art Bell:  
 Okay, so no way was just your reaction to seeing him quickly in the mirror. Here it is again, folks.
@@ -2430,7 +2418,7 @@ It's rare. I mean,
 I think I think out of all the recordings we've got, I can think offhand about three.
 
 [02:16:45] Art Bell:  
-About three. Well, I guess it would be unusual, but I guess I'm glad to hear that they are over there. All right, you two, stand by. We're going to come back and do one segment of nothing but questions from the audience. So, if something here has piqued your interest or you thought you heard something a little different, indeed. So this is Art Bell in tonight for George, who's taking a well-earned day off. Brendan Cook, Barbara McBeath, the GIS are my guests. What you heard for the last several hours were the voices, I believe. Well, for the most part, anyway, save the last several from the other side. And in a moment, if you have a question for these two, we're up for it. Stay right where you are. Ghost to ghost is coming up very quickly. I want to remind everybody: this year we're going to do unscreened ghost stories. That's right, unscreened. In addition to that, if you wish to send in a ghost story, I will read some good ones on the air. Just simply email me Art Bell at mindspring dot com or Art Bell at aol dot com. And if you two are ready, we're going to go to more questions. Okay. Here we go, Corey in Stockton, California. Your turn with the GIS.
+About three. Well, I guess it would be unusual, but I guess I'm glad to hear that they are over there. All right, you two, stand by. We're going to come back and do one segment of nothing but questions from the audience. So, if something here has piqued your interest or you thought you heard something a little different, indeed. So this is Art Bell in tonight for George, who's taking a well-earned day off. Brendan Cook, Barbara McBeath, the GIS are my guests. What you heard for the last several hours were the voices, I believe. Well, for the most part, anyway, save the last several from the other side. And in a moment, if you have a question for these two, we're up for it. Stay right where you are. Ghost to Ghost is coming up very quickly. I want to remind everybody: this year we're going to do unscreened ghost stories. That's right, unscreened. In addition to that, if you wish to send in a ghost story, I will read some good ones on the air. Just simply email me `artbell@mindspring.com` or `artbell@aol.com`. And if you two are ready, we're going to go to more questions. Okay. Here we go, Corey in Stockton, California. Your turn with the GIS.
 
 [02:18:04] Caller 11 (Corey):  
 Hey Art. Yeah, I just first of all wanted to say that I was driving home from work and I started listening to your program and hearing the tortured screams in the prison. I have not had the heebie-jeebies in like that in the last couple of years since I saw a definite figure at a place where I worked.
@@ -2474,7 +2462,7 @@ Oh yeah. Yes, we would, but it's never been offered yet. So.
 [02:19:44] Art Bell:  
 Well, I guess it's as easy for the person to get out a recorder, listen to the program, learn how to do it, and do it themselves, right?
 
-[02:19:51] Unknown Speaker 19:  
+[02:19:51] Unknown Speaker 17:  
 Yep.
 
 [02:19:53] Art Bell:  
@@ -2483,7 +2471,7 @@ Okay. To Weatherford, Texas, and Devon, you're on with the GIS.
 [02:19:57] Caller 12 (Devon):  
 Hi. Well, I guess I'd like to start by saying I can sympathize with the other driver. I drive all night long delivering newspapers, so I kind of know what he's feeling. The the the recording with the woman with the broken neck. When I was listening to it, it sounded like she was asking, like, who broke her neck, as opposed to accusing.
 
-[02:20:17] Unknown Speaker 20:  
+[02:20:17] Unknown Speaker 18:  
 Oh.
 
 [02:20:21] Art Bell:  
@@ -2493,12 +2481,12 @@ Which one was that, folks? Broken neck. Anybody know?
 Number ten.
 
 [02:20:26] Art Bell:  
-Number ten. Yep. All right. While we've got this caller on the line, let's let's hit it very quickly. Here we go.
+Number ten. Yep. All right. While we've got this caller on the line, let's hit it very quickly. Here we go.
 
 [02:20:32] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:20:36] Unknown Speaker 21 (recording):  
+[02:20:36] Unknown Speaker 19 (recording):  
 [unclear: He] broke my neck. [unclear: He] broke my neck. [unclear: He] broke my neck.
 
 [02:20:44] Art Bell:  
@@ -2756,7 +2744,7 @@ The majority of them are very short, maybe one word.
 [02:32:09] Art Bell:  
 Okay, so the longer ones are very unusual.
 
-[02:32:12] Unknown Speaker 22:  
+[02:32:12] Unknown Speaker 20:  
 Yeah,
 
 [02:32:13] Art Bell:  
@@ -2831,7 +2819,7 @@ That's what I wanted to know. You guys are great. Thanks so much.
 [02:34:51] Art Bell:  
 Right. Thank you. And I I I agree completely. I've said this a million times. I you know as tempting as it must be, because I'm sure you can use the funding.
 
-[02:35:02] Unknown Speaker 23:  
+[02:35:02] Unknown Speaker 21:  
 We could.
 
 [02:35:03] Art Bell:  
@@ -2853,4 +2841,4 @@ Okay. Good night, you two.
 Good night, Art. Good night.
 
 [02:35:26] Art Bell:  
-All right. There you have it, folks. That's it for this night. Now, listen carefully. Ghost to ghost, as you know, is coming up very quickly on the 31st, and we're going to do open lines. We tried screened last time. This time, we'll go open lines, which means that you all should have your story ready. You should, of course, be prepared to turn your radio down. And if you would like to send in a ghost story, I'm going to take some of the better ones that you submit and read them on the air. Simply send them to Art Bell, A R T B E L L at mindspring m i n d s p r i n g dot com or Art Bell at a o l dot com and with that it's been a wonderful night and we'll see you we'll see you I guess the next time around in the meantime there is a picture as I mentioned of Asia up if you go to the `coasttocoastam.com` website I'm sure it'll be up oh until the very early morning or perhaps through the day tomorrow I don't I'm not.
+All right. There you have it, folks. That's it for this night. Now, listen carefully. Ghost to Ghost, as you know, is coming up very quickly on the 31st, and we're going to do open lines. We tried screened last time. This time, we'll go open lines, which means that you all should have your story ready. You should, of course, be prepared to turn your radio down. And if you would like to send in a ghost story, I'm going to take some of the better ones that you submit and read them on the air. Simply send them to Art Bell, A-R-T-B-E-L-L, at MindSpring, M-I-N-D-S-P-R-I-N-G dot com, or `artbell@aol.com`. And with that, it's been a wonderful night, and we'll see you, I guess, the next time around. In the meantime, there is a picture, as I mentioned, of Asia up. If you go to the `coasttocoastam.com` website, I'm sure it'll be up, oh, until the very early morning or perhaps through the day tomorrow. I don't, I'm not.
