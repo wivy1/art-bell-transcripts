@@ -895,7 +895,7 @@ I know it's hard to ignore.
 How can you just flip through a National Geographic and say, oh, well, that's cool? That is significant. And I think I gotta believe that there are the higher ups that are looking at this and rolling out plans to, if not, they're certainly studying it. They're watching all the time. They can't just be watching doing nothing about it.
 
 [01:35:18] Art Bell:  
-Well, I guess maybe they are. All right, Jim, hold on. We're at the bottom of the hour. We're going to go to the phones with Jim here shortly. He's a journalist, a novelist. Has written a book called The Dead Farmer's Almanac, one which I think I'd like to read. Oh, by the way, you can get to his book, of course, as usual, through my website at `Amazon.com`. Cool name, huh? The Dead Farmer's Almanac. We're talking about weather control. I'm Art Bell. This is Coast to Coast AM, and we are talking with Jim Larranaga about weather control, actual control of our weather, which he believes is going on right now. We're doing it. The Russians are doing it. The Chinese are doing it. It's happening above your very head. Are we feeling the evidence of it, or could it be some massive attempt to prevent what otherwise might occur? It's kind of hard to say. And you know the way the weather is, which has always been very, very variable. Why you can put anything off to a mistake, a weather system you didn't properly calculate. It's pretty easy cover up actually when you consider it, since it's the weather. Once again, Jim Larranaga. Jim, how much of what we're doing with modern weather control techniques do you think dates back to and was perhaps inspired by Tesla?
+Well, I guess maybe they are. All right, Jim, hold on. We're at the bottom of the hour. We're going to go to the phones with Jim here shortly. He's a journalist, a novelist. Has written a book called The Dead Farmer's Almanac, one which I think I'd like to read. Oh, by the way, you can get to his book, of course, as usual, through my website at `amazon.com`. Cool name, huh? The Dead Farmer's Almanac. We're talking about weather control. I'm Art Bell. This is Coast to Coast AM, and we are talking with Jim Larranaga about weather control, actual control of our weather, which he believes is going on right now. We're doing it. The Russians are doing it. The Chinese are doing it. It's happening above your very head. Are we feeling the evidence of it, or could it be some massive attempt to prevent what otherwise might occur? It's kind of hard to say. And you know the way the weather is, which has always been very, very variable. Why you can put anything off to a mistake, a weather system you didn't properly calculate. It's pretty easy cover up actually when you consider it, since it's the weather. Once again, Jim Larranaga. Jim, how much of what we're doing with modern weather control techniques do you think dates back to and was perhaps inspired by Tesla?
 
 [01:37:11] Jim Larranaga:  
 I think quite a bit. I mean, I think the whole HAARP thing just seems to go back to that whole coil concept that he came up with.
@@ -1474,7 +1474,7 @@ Uh-huh. All right, everybody. Thank you, caller, and Jim. Hold on. You want an a
 Thanks.
 
 [02:15:13] Art Bell:  
-Your book is available on `Amazon.com` and all the usual.
+Your book is available on `amazon.com` and all the usual.
 
 [02:15:17] Jim Larranaga:  
 Oh, that yep. Any online bookstore or walk into Barnes and Noble.
@@ -1813,7 +1813,7 @@ It could well have been something re-entering the atmosphere. I'm sorry, we're w
 Okay.
 
 [02:32:27] Art Bell:  
-This is a really, really big subject, Jim. Jim's book again is The Dead Farmer's Almanac. You can go to my website, jump over to `Amazon.com`, and check it out yourself. Jim, it's been a pleasure having you here on the program.
+This is a really, really big subject, Jim. Jim's book again is The Dead Farmer's Almanac. You can go to my website, jump over to `amazon.com`, and check it out yourself. Jim, it's been a pleasure having you here on the program.
 
 [02:32:40] Jim Larranaga:  
 Thanks for your time, Art. Appreciate it.
