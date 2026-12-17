@@ -500,7 +500,7 @@ Yes. Do remote viewers ever have problems like that, Ed?
 We have to turn our attention to a target for about forty-five minutes, and we've got to be focused before we realize we have either a problem or a solution on our hands.
 
 [00:45:07] Art Bell:  
-Uh huh. So you could be sitting there focusing on gas canisters in Iraq when your wife walks in and says, " Guess what? It's our anniversary."
+Uh huh. So you could be sitting there focusing on gas canisters in Iraq when your wife walks in and says, "Guess what? It's our anniversary."
 
 [00:45:14] Ed Dames:  
 Yeah, and then you got a big problem.
@@ -1079,7 +1079,7 @@ But it's not logical at all, and we're going to have to get smarter in order to 
 Do we want contact? That's I mean that's a very good question. The beings that you're talking about now, that we would contact would be probably a very good possibility. They would be very much advanced beyond us. And in the movie Contact, I believe if you had one question you could ask another race, what would it be? And I think that Jodie Foster's answer was how they managed to make it past the self-destructive phase that we are in right now.
 
 [01:50:54] Ed Dames:  
-I think a good question to ask would be, " Who are we?" That would be a good question also. Arthur C. Clarke, by the way, is is really a firm believer that that we're in using lasers to communicate, and that is probably the way that advanced races, at least in the intermediate stages of evolution are communicating. There are ways to bypass space time, but let's stick with the laser idea right here. What Psi Tech is doing is something very revolutionary. We are building a facility. We're actually going to transmit a signal, a laser signal.
+I think a good question to ask would be, "Who are we?" That would be a good question also. Arthur C. Clarke, by the way, is is really a firm believer that that we're in using lasers to communicate, and that is probably the way that advanced races, at least in the intermediate stages of evolution are communicating. There are ways to bypass space time, but let's stick with the laser idea right here. What Psi Tech is doing is something very revolutionary. We are building a facility. We're actually going to transmit a signal, a laser signal.
 
 [01:51:32] Art Bell:  
 Wow! Really?
@@ -1361,7 +1361,7 @@ And you're really not still positive, are you? The net effect of having this man
 I'm watching some interesting things happen in people that are in our web on our website and in our chat rooms. They're forming groups of their own and beginning to look at certain classes of targets, even in the beginning stages. And I'm wondering where this is going in the future, but it's going to be quite a powerful thing. I know that.
 
 [02:10:46] Art Bell:  
-Well, I can tell you this, and again, I'll tell the audience: I have Ed's module one, and it is one of the best produced tapes I've ever seen. The production values in it are absolutely superb; they really are, folks, superb. Now, that's from me, Ed. A lot of people say, " Well, he's blowing out TRV, and he's going to take the money and run to the Pacific somewhere," which actually is exactly what you're going to do, right?
+Well, I can tell you this, and again, I'll tell the audience: I have Ed's module one, and it is one of the best produced tapes I've ever seen. The production values in it are absolutely superb; they really are, folks, superb. Now, that's from me, Ed. A lot of people say, "Well, he's blowing out TRV, and he's going to take the money and run to the Pacific somewhere," which actually is exactly what you're going to do, right?
 
 [02:11:14] Ed Dames:  
 Well, it cost a lot of money to produce that tape, as you might guess, Art.
@@ -1826,7 +1826,7 @@ Absolutely, and now I know when I'm on and when I'm off. It's great. It really i
 Have you ventured? What have you done with it? This is a good question. Even Ed should be interested. Since leaving Psi Tech, okay, since you were there physically, what have you done with it?
 
 [02:40:21] Caller 6 (Marion):  
-Let me give you a good example. My son came over to my house one night. He says, " Mom, you got to work a project right now." I said, " Oh boy, you know." So he gave me the project. I was blind. I did not know what I was working on. I came up with the fact that I saw a man with scraggly hair, I came up with colors of black and purple, and it kind of made me think that I might be dealing with a black person. I saw that this person smashed into something or smashed something.
+Let me give you a good example. My son came over to my house one night. He says, "Mom, you got to work a project right now." I said, "Oh boy, you know." So he gave me the project. I was blind. I did not know what I was working on. I came up with the fact that I saw a man with scraggly hair, I came up with colors of black and purple, and it kind of made me think that I might be dealing with a black person. I saw that this person smashed into something or smashed something.
 
 [02:40:59] Art Bell:  
 Yes.
@@ -1925,7 +1925,7 @@ I have been used since I was a little kid. Anyone could ask me a question, and I
 Yeah, it's direct knowledge.
 
 [02:46:22] Art Bell:  
-All right. And there are a lot of people like this, and you know, inevitably when we do shows like this, people come and say, " Well, I've been remote viewing all my life."
+All right. And there are a lot of people like this, and you know, inevitably when we do shows like this, people come and say, "Well, I've been remote viewing all my life."
 
 [02:46:32] Ed Dames:  
 Not really. What we needed as an intelligence collection tool was the consistency to be able to use this ability in life or death situations, or where deadly force was to be employed, unfortunately, and the natural abilities, untrained, were slip-sliding around and not and hit and miss.

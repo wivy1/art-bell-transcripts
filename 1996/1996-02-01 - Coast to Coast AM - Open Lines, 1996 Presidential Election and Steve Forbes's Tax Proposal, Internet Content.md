@@ -454,7 +454,7 @@ And every time you go to the hospital, just like clockwork, they send you in for
 Right.
 
 [00:35:52] Art Bell:  
-Well, I got sick of it, and finally, I said to one doctor one time, "Excuse me, doctor." You know, he was writing up the X-ray order. I said, " Listen, I've had a lot of X-rays. I'm beginning to be concerned. I really don't think I want to get X-rayed again." And he stopped cold. And he looked at me and he said, " You know, you're right." I said, " I am." He said, " Yeah, we don't really need to do this," and canceled it.
+Well, I got sick of it, and finally, I said to one doctor one time, "Excuse me, doctor." You know, he was writing up the X-ray order. I said, "Listen, I've had a lot of X-rays. I'm beginning to be concerned. I really don't think I want to get X-rayed again." And he stopped cold. And he looked at me and he said, "You know, you're right." I said, "I am." He said, "Yeah, we don't really need to do this," and canceled it.
 
 [00:36:20] Caller 4 (Catherine):  
 We yeah, we have a right to refuse, you know, and I refused today. I definitely did not want that shot because I don't feel that my my day and age, I need a tetanus shot because I was afraid it would give me a tetanus. You know, it would give me the lockjaw, whatever diphtheria, whatever they wanted to give me. I just feel, you know, I heard one someone on your show one night say that he he lived a healthier life and never got a cold or anything because he didn't get.
@@ -973,7 +973,7 @@ That had been shut down by the United Nations.
 Why?
 
 [01:00:00] Caller 9:  
-Well, I don't know. That's I was shocked when my friend called me, and I said, " Well, where did your friend hear this?" Yeah, and he said on the news. Uh huh. And he also said that the people in Butte, Montana, were very upset about it, and will I guess you know guns type thing. I have heard nothing, so I thought if anybody have heard anything about this, whether you or some of your listeners there in the Butte, Montana area or West Yellowstone, I'm sure they pick you up up in that country.
+Well, I don't know. That's I was shocked when my friend called me, and I said, "Well, where did your friend hear this?" Yeah, and he said on the news. Uh huh. And he also said that the people in Butte, Montana, were very upset about it, and will I guess you know guns type thing. I have heard nothing, so I thought if anybody have heard anything about this, whether you or some of your listeners there in the Butte, Montana area or West Yellowstone, I'm sure they pick you up up in that country.
 
 [01:00:30] Art Bell:  
 They sure do.
@@ -1060,7 +1060,7 @@ Yes,
 I've got all those notes, and I've heard your conversation about it.
 
 [01:02:55] Art Bell:  
-Yeah, well, I've got I've got a little article here. Ken Goddard was saying that rabbits are not closely related to primates, and the day and the day after he said that, an article came out saying, " Guess what? Rabbits are closely related to primates."
+Yeah, well, I've got I've got a little article here. Ken Goddard was saying that rabbits are not closely related to primates, and the day and the day after he said that, an article came out saying, "Guess what? Rabbits are closely related to primates."
 
 [01:03:11] Caller 10 (Mike):  
 Yes, they are. I saw that article as well.

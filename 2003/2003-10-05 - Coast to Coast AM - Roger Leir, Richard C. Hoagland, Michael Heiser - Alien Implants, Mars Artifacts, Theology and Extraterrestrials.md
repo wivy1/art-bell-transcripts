@@ -50,7 +50,7 @@ So he tried doing this for several times and was relatively unsuccessful. So who
 Claw.
 
 [00:07:41] Roger Leir:  
-And got a hold of me. I said, " You know, I'd be very much interested in seeing this." So I made a trip up to Bakersfield and looked at the towel and looked at this thing. And by golly, it looked like a claw and it felt like a claw. So here's where it all began. I said, " We got to find out, you know, what this thing is because we may really have something here of scientific importance." So we sent it off first of all to the University of California in Berkeley to the Department of Zoology, and a professor there who was head of the department. They looked at it and he couldn't identify it. He wouldn't.
+And got a hold of me. I said, "You know, I'd be very much interested in seeing this." So I made a trip up to Bakersfield and looked at the towel and looked at this thing. And by golly, it looked like a claw and it felt like a claw. So here's where it all began. I said, "We got to find out, you know, what this thing is because we may really have something here of scientific importance." So we sent it off first of all to the University of California in Berkeley to the Department of Zoology, and a professor there who was head of the department. They looked at it and he couldn't identify it. He wouldn't.
 
 [00:08:24] Art Bell:  
 He didn't know what kind of claw it was.
@@ -566,7 +566,7 @@ Yeah, and you know what? I had Ramona in here just before showtime, and you know
 Excellent.
 
 [00:47:03] Art Bell:  
-And she just took a real quick glance at it, and she said, " What's that reflecting?" You know, and that's total layman. Ramona's, you know, and she just boom hit it right on the head, and I said, " Yep, that's what it's going to be about." What the hell's reflecting? It's like the
+And she just took a real quick glance at it, and she said, "What's that reflecting?" You know, and that's total layman. Ramona's, you know, and she just boom hit it right on the head, and I said, "Yep, that's what it's going to be about." What the hell's reflecting? It's like the
 
 [00:47:21] Richard C. Hoagland:  
 Robin test.
@@ -1487,7 +1487,7 @@ Well, that's why I wanted us to do this show tonight because after the reason I 
 And what's the name of the panel?
 
 [01:23:46] Richard C. Hoagland:  
-Well, the panel in Roswell was called " Ancient of Days." The panel that we're doing at the University of Wisconsin in a couple weeks is called " God, Man, and ET," and we're going to confront with some mainstream theologians, and myself, and Mike, and David Flynn, and a couple of other folks, the questions that we're going to entertain over the next hour, which is if this is all real, if the human race is not alone, if we have company out there, and lo and behold,
+Well, the panel in Roswell was called "Ancient of Days." The panel that we're doing at the University of Wisconsin in a couple weeks is called "God, Man, and ET," and we're going to confront with some mainstream theologians, and myself, and Mike, and David Flynn, and a couple of other folks, the questions that we're going to entertain over the next hour, which is if this is all real, if the human race is not alone, if we have company out there, and lo and behold,
 
 [01:24:15] Art Bell:  
 Yes,
@@ -2275,7 +2275,7 @@ Yes, yes.
 We now live in the internet, satellite television era. So the fears that they had that the fundamentalist anti-science doctrine, as they saw it, would have a monopoly on on their followers, on their parishioners, no longer obtains. There's a wide spectrum of communications now to these people, the same people we want to talk to, and what Mike and I are trying to do with this first conference is to get a groundswell going so people will engage in the conversation. And frankly, I think there's going to be an extraordinary conversation to engage in.
 
 [02:16:48] Art Bell:  
-Lou in Phoenix, Arizona says, " Hey, Art, you know you missed the biggest fundamentalist threat. What will the Muslims do? This would drive them insane. They'd want to start a jihad against the rest of the galaxy."
+Lou in Phoenix, Arizona says, "Hey, Art, you know you missed the biggest fundamentalist threat. What will the Muslims do? This would drive them insane. They'd want to start a jihad against the rest of the galaxy."
 
 [02:16:59] Richard C. Hoagland:  
 Absolutely wrong.

@@ -200,7 +200,7 @@ And then, somewhat later, a young woman came in and asking me to help her figure
 I once more gave the suggestion, go back to the earliest time having due to fear of drowning, and she started to groan and moan, almost falling out of her chair. She pictured herself as a man, a pirate who was so obnoxious that his fellows keelhauled him, pulling him behind the ship on a rope, almost drowning over and over and over.
 
 [00:20:22] Art Bell:  
-Can I ask a couple of questions? When she slipped into that, or the first patient you had, were there any notable changes in their manner of speech, or exactly how did you say to yourself, " Good Lord, we're not in this life, we're in some other life"? What did that for you?
+Can I ask a couple of questions? When she slipped into that, or the first patient you had, were there any notable changes in their manner of speech, or exactly how did you say to yourself, "Good Lord, we're not in this life, we're in some other life"? What did that for you?
 
 [00:20:44] Leo Sprinkle:  
 Well, yes, it's not only their mannerisms, their bodily behavior, but also their their talk. Not so much different in the sense that it was a theatrical drama, although I thought to myself, maybe they're conning me. Maybe they are an actor or actress. But in the '60s, that just wasn't a likely thing to happen.
@@ -257,7 +257,7 @@ Necessarily? It seems like it's a long-range justice.
 Yeah.
 
 [00:26:03] Leo Sprinkle:  
-Used to puzzle about that when I was a kid. You know, if God is good and God is loving, how can terrible things happen? Well, now I can see experiences in terms of people's lives that would suggest over a period of several lifetimes that whatever we send out, we get back. Or, as the biblical phrase, " As we sow, shall we reap."
+Used to puzzle about that when I was a kid. You know, if God is good and God is loving, how can terrible things happen? Well, now I can see experiences in terms of people's lives that would suggest over a period of several lifetimes that whatever we send out, we get back. Or, as the biblical phrase, "As we sow, shall we reap."
 
 [00:26:25] Art Bell:  
 I don't want to get off on this, but I am curious how you reconcile this with Christianity's view of the of what happens to the soul. Do you find? Let me just ask: is there is there some way to reconcile the two?
@@ -271,7 +271,7 @@ But then the later Christians, in time of Rome, 523 A.D., it seemed as if the ch
 I guess in one sense, one could imagine that the behavior in this lifetime, to connect it with something you said earlier, could in effect produce a heaven or a hell in the next lifetime or some succeeding lifetime,
 
 [00:27:44] Leo Sprinkle:  
-Or in this lifetime, you know, Jesus was quoted as saying to the woman at the well, " The kingdom of heaven is within." It may well be that we create within ourselves, each lifetime, what our concepts are about heaven and hell.
+Or in this lifetime, you know, Jesus was quoted as saying to the woman at the well, "The kingdom of heaven is within." It may well be that we create within ourselves, each lifetime, what our concepts are about heaven and hell.
 
 [00:27:59] Art Bell:  
 Yes. All right. I want to hopscotch around a little bit. I see here you've done some research on ESP. Yeah.
@@ -626,7 +626,7 @@ Some people give themselves terrible suggestions. Say, " I'm going to put this w
 I do that all the time,
 
 [00:59:37] Leo Sprinkle:  
-And of course, that means that they won't find it either. And then later, they forget about it. If they give themselves a suggestion, " I'm going to put this where nobody else will find it," but I'll be able to remember where it is, then they've given themselves a suggestion. They'll be able to recall where they put it.
+And of course, that means that they won't find it either. And then later, they forget about it. If they give themselves a suggestion, "I'm going to put this where nobody else will find it," but I'll be able to remember where it is, then they've given themselves a suggestion. They'll be able to recall where they put it.
 
 [00:59:50] Art Bell:  
 So, even even in that apparent conscious state, you can do that.
@@ -804,7 +804,7 @@ Well, millions of people, according to estimates, have had these experiences, an
 As a matter of fact, for many, it's a hobby.
 
 [01:15:25] Leo Sprinkle:  
-Right, and so I've joked about the idea that formerly used to be people say, " What? You mean you think you've had a UFO sighting?" And now, in a few years, it'll probably be, " What? You mean you haven't had a sighting?" It becomes socially acceptable.
+Right, and so I've joked about the idea that formerly used to be people say, "What? You mean you think you've had a UFO sighting?" And now, in a few years, it'll probably be, "What? You mean you haven't had a sighting?" It becomes socially acceptable.
 
 [01:15:43] Art Bell:  
 Yes, yes, and is do you suppose again I come back to this that that is the master plan, that the realization will be sort of a very slow, continued evolution, with one more piece of the puzzle put in place.

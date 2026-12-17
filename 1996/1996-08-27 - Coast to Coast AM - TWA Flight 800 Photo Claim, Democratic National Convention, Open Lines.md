@@ -390,7 +390,7 @@ What he does is tell people what they want to hear, and that works every time. I
 And and so how come? It seems to me that we're more as as a society. I think we're more concerned about what's inside of or what's on the outside of a package than what's on the inside. If it looks good, we think it's great, and we don't really care about the substance of what it might be. And I think that that's kind of the thing that that bothers me. That we, if if it were a Republican that were doing the same thing or had the same track record, I would think the same thing about him. Doesn't matter if it's a Democrat or Republican. Anyway, I just wanted to run that by you. See what
 
 [00:56:16] Art Bell:  
-You thought. Well, I think you're right, is what I think. Thank you very much for the call. I think you're right. That is Mr. Clinton's talent. That he is a good politician. Look, I I would never take that away from him. Now I don't know how much of a compliment that is, a good politician, but that's what he is, a good politician. He has refined it to a new level. He's a mighty morphin' man. He can be and will be what you want him to be. And if it requires that he sign welfare bills that he wouldn't have signed in a trillion years, otherwise he signs them. I mean, we're talking about a man who is president and wants desperately to be president again, and will do whatever it takes to achieve that. And I believe he will be reelected. Under the category of greatest lies to our children, Jackie submits the following: " I'll love you no matter what." Usually said right after you've done something that would blow the love out of the most maternal mother ever seen on the face of the earth-something truly horrible. They they they wind it up by saying, " I'll love you no matter what." Guess that's true. First-time caller line, you're on the air. Hi. Hello.
+You thought. Well, I think you're right, is what I think. Thank you very much for the call. I think you're right. That is Mr. Clinton's talent. That he is a good politician. Look, I I would never take that away from him. Now I don't know how much of a compliment that is, a good politician, but that's what he is, a good politician. He has refined it to a new level. He's a mighty morphin' man. He can be and will be what you want him to be. And if it requires that he sign welfare bills that he wouldn't have signed in a trillion years, otherwise he signs them. I mean, we're talking about a man who is president and wants desperately to be president again, and will do whatever it takes to achieve that. And I believe he will be reelected. Under the category of greatest lies to our children, Jackie submits the following: "I'll love you no matter what." Usually said right after you've done something that would blow the love out of the most maternal mother ever seen on the face of the earth-something truly horrible. They they they wind it up by saying, "I'll love you no matter what." Guess that's true. First-time caller line, you're on the air. Hi. Hello.
 
 [00:57:49] Caller 13 (Marion):  
 Hello. This is Marion from
@@ -504,7 +504,7 @@ I knew you would. Okay, I knew you would.
 We don't need to argue that.
 
 [01:04:20] Art Bell:  
-From now, from now, from now on, when parent when the child does something wrong, instead of saying, " When your dad gets home, we're going to be telling," I guess moms are going to start saying, " Go ahead, keep it up."
+From now, from now, from now on, when parent when the child does something wrong, instead of saying, "When your dad gets home, we're going to be telling," I guess moms are going to start saying, "Go ahead, keep it up."
 
 [01:04:32] Caller 14:  
 I'm telling Bill. Hey, see, it's that sort of thing. You know, that isn't even worthy of my comment. Well, I can't help myself. You go down and can't you say something of substance on if you're going to attack Bill on this? Okay, it takes a president.
@@ -1359,7 +1359,7 @@ Yeah. Well, I hope they don't. I mean, these are. I suppose you could love a rat
 Yeah, they they said that there was. I think it got exaggerated with each telling, but that was right from the beginning, so I believe that's probably true.
 
 [01:56:28] Art Bell:  
-It just brings back to me that that old saying in the movie: " No tongues, no tongues." All right. Well, thank you very much for the call and and take care. I mean, kissing rats. Wildcard line, you're on the air. Good morning.
+It just brings back to me that that old saying in the movie: "No tongues, no tongues." All right. Well, thank you very much for the call and and take care. I mean, kissing rats. Wildcard line, you're on the air. Good morning.
 
 [01:56:47] Caller 27:  
 Hello, Art. Yes, sir. It's good to talk to you after listening to you for so long. Where are you? I'm in Flagstaff.
@@ -1425,7 +1425,7 @@ Correct.
 And then there's what appears to be a sunspot or something, some reflection or something up to the upper right of that.
 
 [01:59:38] Art Bell:  
-Yeah, there may be those who say, " Well, is that supposed to be the 747?" I, I wouldn't have the slightest idea.
+Yeah, there may be those who say, "Well, is that supposed to be the 747?" I, I wouldn't have the slightest idea.
 
 [01:59:45] Caller 28 (Paul):  
 Well, the reason I was calling is I've been playing with this thing and adjusting the various the greens and the reds and the hues and the contrast and everything. Right. And I've got a very clear image of four wings on this cylinder,
