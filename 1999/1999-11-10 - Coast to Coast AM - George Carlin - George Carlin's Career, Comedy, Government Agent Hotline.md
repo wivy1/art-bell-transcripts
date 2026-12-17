@@ -1735,7 +1735,7 @@ In the arcades, you put in a quarter, and for a minute, they'd record your voice
 [01:54:31] Art Bell:  
 That's right. I oh yes, I remember.
 
-[01:54:33] Unknown Speaker 4:  
+[01:54:33] George Carlin:  
 Well,
 
 [01:54:33] George Carlin:  
@@ -2002,8 +2002,11 @@ Ah, you know, it's exciting to me. I just love that that punctuation in history 
 [02:05:15] Art Bell:  
 They warned me. East of the Rockies, you're on the air with George Carlin. Good morning.
 
-[02:05:19] Unknown Speaker 5:  
-Hello. Hello.
+[02:05:19] Unknown Speaker 4:  
+Hello.
+
+[02:05:20] Art Bell:  
+Hello.
 
 [02:05:21] George Carlin:  
 Hi. Who did I got here?
@@ -2110,7 +2113,7 @@ Well, there is erosion. I mean, Newsweek would not have even put that much in th
 [02:09:43] Art Bell:  
 Well, you're very good at behaving yourself, aren't you? In other words, you can either be George, the HBO George, or the record album George, or you can be the George under control. Even doing stuff for kids, you do some stuff.
 
-[02:09:57] Unknown Speaker 6:  
+[02:09:57] Unknown Speaker 5:  
 No,
 
 [02:09:57] George Carlin:  
@@ -2407,7 +2410,7 @@ Think so?
 [02:29:42] Caller 11:  
 Oh yeah.
 
-[02:29:42] Unknown Speaker 7:  
+[02:29:42] Unknown Speaker 6:  
 What
 
 [02:29:43] Art Bell:  
