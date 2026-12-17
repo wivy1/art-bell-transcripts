@@ -1046,22 +1046,28 @@ Quite correct.
 On retrograde.
 
 [01:39:41] Art Bell:  
-Yes. Call toll free 1-800-618-8255. Good night. Good night, sir. West of the Rockies, you are on the air with Moira Timms. Hello there. Oh no, I've got the wrong line. First time caller line. You're on the air with Moira Timms. Hi. Hello. Hello. Turn your radio off, sir. Okay. There you go. Okay, you're on the air.
+Yes. Call toll free 1-800-618-8255.
+
+[01:39:48] Caller 7 (Mark):  
+Good night.
+
+[01:39:48] Art Bell:  
+Good night, sir. West of the Rockies, you are on the air with Moira Timms. Hello there. Oh no, I've got the wrong line. First time caller line. You're on the air with Moira Timms. Hi. Hello. Hello. Turn your radio off, sir. Okay. There you go. Okay, you're on the air.
 
 [01:40:08] Caller 8:  
 Yes, i had a question for Moira.
 
 [01:40:10] Art Bell:  
-All right, where are you? In
+All right, where are you?
 
 [01:40:12] Caller 8:  
-Fort Smith, Arkansas.
+In Fort Smith, Arkansas.
 
 [01:40:13] Art Bell:  
-Okay.
+Okay. Go ahead and ask.
 
 [01:40:15] Caller 8:  
-Go ahead and ask. Yes, I had a question. I was wondering, does she believe in the six day theory concerning a day with God is like a thousand years? If she does, how can she correlate that with? mankind continuing to live on and die out.
+Yes, I had a question. I was wondering, does she believe in the six day theory concerning a day with God is like a thousand years? If she does, how can she correlate that with? mankind continuing to live on and die out.
 
 [01:40:35] Art Bell:  
 All right. Do you do you believe that creation was as is described in the Bible, Moira? Well,
