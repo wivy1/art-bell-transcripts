@@ -137,7 +137,7 @@ Sure.
 [00:20:57] Art Bell:  
 All right, stay right there, and believe me, I do have that. Check the internet, it's all over the place. But I thought I'd let those of you who haven't heard it hear it, coming right up.
 
-[00:23:07] Ross Mitchell:  
+[00:23:07] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:49] Art Bell:  
@@ -403,7 +403,7 @@ I love it. Thanks, Art.
 [00:42:58] Art Bell:  
 Take care. That's Michael Horn, the American representative for Billy Meier. And remember, if you want that email address to finish that email, I know you're writing. It's on his website. We've got a link up there to his website. We'll be right back.
 
-[00:45:04] Ross Mitchell:  
+[00:45:04] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:45] Art Bell:  
@@ -811,7 +811,7 @@ And it's there. It's there. And it becomes obvious because it just doesn't fit i
 [01:04:48] Art Bell:  
 All right, all right, all right. Hold on, hold on, Scott. Hold it right there. We now are at the bottom of the hour. Scott Stevens, who is a TV weatherman, who is speaking out, and you don't find them very frequently. That is, people like Scott. Most TV weathermen, they would scoff at a suggestion of the hand of man in the formation of some clouds, but you really, really might want to take a look at these. We've got a link at `coasttocoastam.com`, weatherwars.info. See you there.
 
-[01:07:31] Ross Mitchell:  
+[01:07:31] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:08:12] Art Bell:  
@@ -1087,7 +1087,7 @@ That's what's happening.
 [01:26:42] Art Bell:  
 All right, Scott, hold tight. We're at the top of the hour. A TV weatherman named Scott Stevens is my guest, and he's saying there's no question about it. It's our weather. It's being manipulated by man's hand.
 
-[01:28:54] Ross Mitchell:  
+[01:28:54] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:36] Art Bell:  
@@ -1912,7 +1912,7 @@ And what I would like to do is put together a DVD set of the best stuff, and sha
 [02:10:34] Art Bell:  
 All right, good enough. All right, hold it right there. Listeners is what you're going to encounter when we come back. We're going to open the phone lines for Scott Stevens. He's a TV weatherman in Idaho now, and he says our weather is being manipulated. No question about it. And in my eyes, I think he's provided the proof. All you've got to do is go and look. If you have questions, we'll be back to deal with those in a moment.
 
-[02:12:23] Ross Mitchell:  
+[02:12:23] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:13:04] Art Bell:  
@@ -2320,7 +2320,7 @@ Yeah.
 [02:32:29] Art Bell:  
 We're at a break point. We'll be right back. This is Coast to Coast AM in the nighttime.
 
-[02:34:21] Ross Mitchell:  
+[02:34:21] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:02] Art Bell:  
