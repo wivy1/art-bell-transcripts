@@ -69,7 +69,7 @@ Hey Art. Hey. Great Friday night. Great you so much. Thank you. I'd like to say 
 What are you? Okay. What are you calling me on, sir?
 
 [00:25:18] Caller 1:  
-Oh, I'm calling you on a cell. I'm at work right now, trying to keep the background noise low. But I just like to someday see a human being be able to maybe not with the definitely not with the grace of a bird, but to be able to use modern materials and maybe a little bit of helium for lift and actually be able to, with a little bit of assistance, flap some wing and fly. And I really think that is possible with modern materials and modern technology.
+Oh, I'm calling you on a cell. I'm at work right now, trying to keep the background noise low. But I just like to someday see a human being be able to maybe not with the definitely not with the grace of a bird, but to be able to use modern materials and maybe a little bit of helium for lift and actually be able to, with a little bit of assistance, flap some wings and fly. And I really think that is possible with modern materials and modern technology.
 
 [00:25:45] Art Bell:  
 All right, sir. Well, listen. Thank you. I, yeah, I'm all into it, flight. But I don't want to have to use helium. I appreciate that. It's lighter than air, keeps you suspended. But I mean, that's the old stuff, right? I want to be able to fly. I mean, really fly. I don't know. Maybe like Superman. If you're going to go for it, let's go whole hog. That's what I say. Let's go actually to Skype and somebody calling himself Sharky?
@@ -449,7 +449,7 @@ What did the ham operator say when he fell off his tower? Ouch! That mega hurts.
 Yeah. Thanks for that. I'll remember it when I'm climbing.
 
 [00:50:17] Caller 6:  
-Yep. Yeah. All right. That's all I got for Art.
+Yep. Yeah. All right. That's all I got for you, Art.
 
 [00:50:20] Art Bell:  
 That's it. All right. Thank you very much. Have a good, good morning or whatever it is wherever you are. Hello there. You're on the air.
@@ -1495,7 +1495,7 @@ So then, so what you're basically doing is raising prices on some consumer goods
 I know to do that. I know.
 
 [01:47:42] Caller 22:  
-I'm not a rich person myself, but Trump is playing everybody for sucker. I don't think he can win, but if he does win, I just can't wait for all the promises that will not be fulfilled because the American presidency is an dictatorship, and Donald Trump doesn't know what he wants to do either. I honestly think in other circumstances he could just as easily run as a Democrat, because if you look at a lot of what he says, he says he wants to repeal Obamacare, but he's for the individual mandate.
+I'm not a rich person myself, but Trump is playing everybody for a sucker. I don't think he can win, but if he does win, I just can't wait for all the promises that will not be fulfilled because the American presidency is an dictatorship, and Donald Trump doesn't know what he wants to do either. I honestly think in other circumstances he could just as easily run as a Democrat, because if you look at a lot of what he says, he says he wants to repeal Obamacare, but he's for the individual mandate.
 
 [01:48:05] Art Bell:  
 No, I'm with you, man.
@@ -1538,7 +1538,7 @@ No, it's our politicians.
 The people, if Social Security was put on any kind of rational basis, you'd have a by the old folks because they'd say that they're being robbed of what they paid in, even though a lot of people are getting more than they ever paid in. So the fact is, Social Security really wasn't begun for the purpose that it has evolved into. And so now people would get mad if you try to cut back. I mean, you have to do something. You have to raise.
 
 [01:51:11] Art Bell:  
-My dear friend, if they hadn't robbed the fund, there'd be plenty money to pay people from now for the next thirty or forty years with no problem at all.
+My dear friend, if they hadn't robbed the fund, there'd be plenty of money to pay people from now for the next thirty or forty years with no problem at all.
 
 [01:51:20] Caller 22:  
 Yes, yes, yes. People live now. Now people live longer. But if you were to take the money that you put in Social Security, that money does not pay for the benefits that the average worker eventually.
@@ -1625,7 +1625,7 @@ Yeah, he may get close, but that's only because he can really milk that northern
 Okay,
 
 [01:54:41] Caller 23:  
-But I don't think on a national, especially when it comes crunch time, he's not going to be able to pull it. Anyways, going back to what I was trying to get to with Apple.
+But I don't think on a national, especially when it comes to crunch time, he's not going to be able to pull it. Anyways, going back to what I was trying to get to with Apple.
 
 [01:54:51] Art Bell:  
 Sure.
@@ -1828,7 +1828,7 @@ Yes, all we've heard.
 Yeah, I changed my mind. You just need the middle wing, which I think is most people.
 
 [02:05:16] Art Bell:  
-Doesn't middle wing ultra moderate crash a lot?
+Doesn't a middle wing ultra moderate crash a lot?
 
 [02:05:21] Caller 26 (Bruce):  
 No.
@@ -2167,7 +2167,7 @@ I don't know him personally, but like we, I was one of the people like.
 Well, wait a minute, sir. A fax doesn't prove. Hold on. A fax doesn't prove anything. I'm asking you straight out. How do you know he's a real time traveler?
 
 [02:22:32] Caller 31:  
-Well, I mean, it's more so. Well, when I first met him, was a gut feeling that made me trust it because it's a long story. Like I said, when at that time it was around 1999 when I was posting on conspiracy forums, like Post to Post.
+Well, I mean, it's more so. Well, when I first met him, it was a gut feeling that made me trust it because it's a long story. Like I said, when at that time it was around 1999 when I was posting on conspiracy forums, like Post to Post.
 
 [02:22:45] Art Bell:  
 Yes, yes,
