@@ -668,7 +668,7 @@ Oh, Ann.
 Ann. Yeah. Does she? I'm sorry, Ann. Does she want to say anything?
 
 [00:33:23] Sean:  
-Well, I don't. She. I don't know. She doesn't. I don't know if she really has anything to contribute, but her story is basically the same. I don't know if I can get her over here. Hold on, second.
+Well, I don't. She. I don't know. She doesn't. I don't know if she really has anything to contribute, but her story is basically the same. I don't know if I can get her over here. Hold on a second.
 
 [00:33:34] Peter Davenport:  
 Could I break in here for just a second before you go away, Sean? I'm interested in two things. You've said that the object that you saw Tuesday night clearly changed directions. I'm curious to know whether you could describe briefly how it changed directions, and is there anything you can add about that light that apparently the main object emitted before it disappeared from your sight?
@@ -845,7 +845,7 @@ Yeah, I'm probably going to do a book on that because we do have a real dysfunct
 James, I saw The Right Stuff, and I kind of imagined that NASA in those early years really was kind of like that movie. Was it?
 
 [00:43:08] James Oberg:  
-I think the movie caught the spirit of things, a lot of jokes and stereotypes and things, but a lot of spirit was there.
+I think the movie caught the spirit of things, a lot of jokes and stereotypes and things, but a lot of the spirit was there.
 
 [00:43:19] Art Bell:  
 Is today's NASA does it have a lot of relationship to the NASA of those days?
@@ -1004,7 +1004,7 @@ And there's this dynamic tension. And Mr. Goldin is a terrific inspirer, and he 
 Oh yes,
 
 [01:04:42] James Oberg:  
-It was a great success, and there were a lot of things done right. The program manager for that was Donna Shirley, and she led that team. She wrote a book called Managing Martians, a marvelous book. And she's now, well, she left NASA because they asked her to be in charge of the follow-on probes, the ones that turned out to fail. She looked at that and said, "This can't be done. There's not enough resources. I can't redo this Pathfinder success because you're asking me to make four missions at less than the price of one, and there's too many corners have to be cut. I don't want to be here for the train wreck."
+It was a great success, and there were a lot of things done right. The program manager for that was Donna Shirley, and she led that team. She wrote a book called Managing Martians. It's a marvelous book. And she's now, well, she left NASA because they asked her to be in charge of the follow-on probes, the ones that turned out to fail. She looked at that and said, "This can't be done. There's not enough resources. I can't redo this Pathfinder success because you're asking me to make four missions at less than the price of one, and there's too many corners have to be cut. I don't want to be here for the train wreck."
 
 [01:05:14] Art Bell:  
 Nobody told us about that. I never heard that from Donna Shirley.
@@ -1022,7 +1022,7 @@ I don't know if that's the boundary where the division where the lines are. Ther
 Well, you mean like converting meters to feet?
 
 [01:07:10] James Oberg:  
-Well, that's in many ways. I think that's a distraction. That it was not meters to feet. It was actually Newtons to pound force, and because that was a rocket thrust. In when you design a system that humans are involved in, you're going to have hundreds of mistakes being made all the time. What you need to do is a system that catches mistakes, and that metric conversion example is one that has been widely interpreted. And I think in many ways NASA may have used that story to take the heat off. Well, it was just this mistake. If we hadn't done the mistake, the probe would have worked. No, the mistake was there. It had been taking place. It wasn't caught, even though for months it actually was causing the probe to be slightly off course. And the designers and the navigators and the navigation is what I did at Mission Control, so I knew the navigators here and at JPL and knew them really well. And they were suspicious of something. They said something's wrong here. We've got a little disturbing force. We're a little bit off course. And nah, well, they never filled out the proper forms, and the management kept saying, "Well, you can't prove we're off course, so let's just assume we're happy." They got closer to Mars; they started to get worried. They said, "We should make an extra course adjustment here because something is funny about this trajectory." But the management said, "Well, define funny. Prove it's funny. Prove we're off course, and if we're not, we're going to assume that everything's fine." And finally, in the final few hours as they're getting closer to Mars, they realize they're going to hit the planet, and this is all happening. And no one said anything there to the public. We all thought they were on a good course.
+Well, that's in many ways. I think that's a distraction. That it was not meters to feet. It was actually Newtons to pound force, and because that was a rocket thrust. In when you design a system that humans are involved in, you're going to have hundreds of mistakes being made all the time. What you need to do is a system that catches mistakes, and that metric conversion example is one that has been widely interpreted. And I think in many ways NASA may have used that story to take the heat off. Well, it was just this mistake. If we hadn't done the mistake, the probe would have worked. No, the mistake was there. It had been taking place. It wasn't caught, even though for months it actually was causing the probe to be slightly off course. And the designers and the navigators and the navigation is what I did at Mission Control, so I knew the navigators here and at JPL. I knew them really well. And they were suspicious of something. They said something's wrong here. We've got a little disturbing force. We're a little bit off course. And nah, well, they never filled out the proper forms, and the management kept saying, "Well, you can't prove we're off course, so let's just assume we're happy." They got closer to Mars; they started to get worried. They said, "We should make an extra course adjustment here because something is funny about this trajectory." But the management said, "Well, define funny. Prove it's funny. Prove we're off course, and if we're not, we're going to assume that everything's fine." And finally, in the final few hours as they're getting closer to Mars, they realize they're going to hit the planet, and this is all happening. And no one said anything there to the public. We all thought they were on a good course.
 
 [01:08:48] Art Bell:  
 Well, James, this is rocket science, though, and shouldn't it have been provable? I mean, it is science.
@@ -1136,7 +1136,7 @@ Well, that's it, and you can fake it. There are a lot of fields you can fake it 
 So you, Philip. Yes, I'm sorry, James. You generally agree with what Philip is saying?
 
 [01:25:52] James Oberg:  
-We're speaking from the same sheet of music here, singing the same tune.
+We're speaking from the same sheet of music here. We're singing the same tune.
 
 [01:25:56] Caller 1 (Philip):  
 Well, we just to add one more point to this mess. This is not unique just to NASA, nor to Boeing or to the Air Force or the Navy. It's endemic in society, but it's worse in aerospace because aerospace, by its very nature, is unforgiving.
@@ -1355,7 +1355,7 @@ But you don't see it because there's no air and occasionally you might see a sli
 Sure,
 
 [01:47:43] James Oberg:  
-Anything floating nearby becomes illuminated by the sun, and these little dots will appear. And that there's other dots that are closer to you that are in the shadow of the shuttle itself, and they drift away and they will then appear. They will drift out of the shuttle shadow and suddenly appear on the screen. Now they'll appear usually in the middle of the camera view because the camera is looking down toward the horizon. I've just got some video which I got to find a way to get better publicized of a water dump at sunrise on STS-75, in which you can actually see because there's so many particles, you can see where the shuttle's own shadow is, and you see these things appearing at the edge of the shadow, and they appear right there in the middle of the screen, because they move out of the shadow, and if there's Earth behind, it looks like they suddenly appear from the Earth or the Earth horizon. If there's space behind, if you're looking off into space, they'll appear in the middle of space. But these lights just pop up, and in this particular video, and in fact, I'll probably get the exact time of it so people can order it. It's just more of the shuttle debris. This stuff hanging around there moves out of the shadow at sunrise, and that's the key. This the STS-80 also occurred at sunrise. Well, I don't think it was a coincidence. I think it's because of the lighting conditions that these things will show up. And you point the camera in any direction, and there's enough of them around that some will show up eventually. People also do point these cameras looking at things because there's curiosity as to what some of them could be. What pieces are coming off? We're always getting requests from the folks at the Cape who say that we land and there's a couple tiles missing, or there's some insulation strips missing, and did you see anything looking like when them come off during the flight? And you go back and you wonder, what did we see? Something come off. If you separate a satellite, sometimes other pieces of metal and the retaining bolts go flying off. And you want to know what's. You know, they shouldn't come flying off because they're supposed to be tied down. But if something comes flying off when the satellite's deployed, you want to go and take a look at that to see what kind of piece it is, so that it doesn't go flying off again and come through your window.
+Anything floating nearby becomes illuminated by the sun, and these little dots will appear, but there's other dots that are closer to you that are in the shadow of the shuttle itself, and they drift away and they will then appear. They will drift out of the shuttle shadow and suddenly appear on the screen. Now they'll appear usually in the middle of the camera view because the camera is looking down toward the horizon. I've just got some video which I got to find a way to get better publicized of a water dump at sunrise on STS-75, in which you can actually see because there's so many particles, you can see where the shuttle's own shadow is, and you see these things appearing at the edge of the shadow, and they appear right there in the middle of the screen, because they move out of the shadow, and if there's Earth behind, it looks like they suddenly appear from the Earth or the Earth horizon. If there's space behind, if you're looking off into space, they'll appear in the middle of space. But these lights just pop up, and in this particular video, and in fact, I'll probably get the exact time of it so people can order it. It's just more of the shuttle debris. This stuff hanging around there moves out of the shadow at sunrise, and that's the key. This the STS-80 also occurred at sunrise. Well, I don't think it was a coincidence. I think it's because of the lighting conditions that these things will show up. And you point the camera in any direction, and there's enough of them around that some will show up eventually. People also do point these cameras looking at things because there's curiosity as to what some of them could be. What pieces are coming off? We're always getting requests from the folks at the Cape who say that we land and there's a couple tiles missing, or there's some insulation strips missing, and did you see anything looking like when them come off during the flight? And you go back and you wonder, what did we see? Something come off. If you separate a satellite, sometimes other pieces of metal and the retaining bolts go flying off. And you want to know what's. You know, they shouldn't come flying off because they're supposed to be tied down. But if something comes flying off when the satellite's deployed, you want to go and take a look at that to see what kind of piece it is, so that it doesn't go flying off again and come through your window.
 
 [01:49:53] Art Bell:  
 That's right.
@@ -1415,7 +1415,7 @@ Yeah, but there's a lot of new data that came out, and we did find William Moore
 Dummies, and all that. It's true. Listen, we're going to open the phone lines. Can you? All right, stay right there. We'll be right back from the High Desert. This is Coast to Coast AM with James Oberg, 22 years with NASA. I'm Art Bell.
 
 [01:58:36] Art Bell:  
-Good morning, everybody. James Oberg is here, and in a moment, I've got a question for him about the direction of the agency, and then we're about to get lines open. So it's question time. Tomorrow night, folks, Mike Siegel will be here, and with Mike Siegel tomorrow night, Zecharia Sitchin. I know you've been waiting for that one, and that followed by Alex Collier should be a really good show tomorrow night. Mike Siegel, right here now. Back to James Oberg. James, just two items before we slash into the phones here. One is, and I find this a little worrisome. It was recently announced by Mr. Goldin that an integral, important part of his staff right now is Bobby Inman. Now, while we're all hoping that NASA is more open and that there are fewer secrets and that we're all sort of made part of this again, I don't think the addition of Mr. Inman gives us a lot of hope. Care to comment on that?
+Good morning, everybody. James Oberg is here, and in a moment, I've got a question for him about the direction of the agency, and then we're about to get the lines open. So it's question time. Tomorrow night, folks, Mike Siegel will be here, and with Mike Siegel tomorrow night, Zecharia Sitchin. I know you've been waiting for that one, and that followed by Alex Collier should be a really good show tomorrow night. Mike Siegel, right here now. Back to James Oberg. James, just two items before we slash into the phones here. One is, and I find this a little worrisome. It was recently announced by Mr. Goldin that an integral, important part of his staff right now is Bobby Inman. Now, while we're all hoping that NASA is more open and that there are fewer secrets and that we're all sort of made part of this again, I don't think the addition of Mr. Inman gives us a lot of hope. Care to comment on that?
 
 [01:59:47] James Oberg:  
 Is he on a review panel, or does he join the staff? Because there's all kinds of review panels that they bring in.
@@ -1772,7 +1772,7 @@ I sure would like them to. They, I think they were embarrassed by it, and it was
 Boy, Wildcard line, you're on the air with James Oberg. Good morning.
 
 [02:36:38] Caller 5 (Marcel):  
-Hello, Art. Hi. Good to get a chance to talk to you again. This is Marcel calling from Massachusetts.
+Hello, Art. Hi. It's good to get a chance to talk to you again. This is Marcel calling from Massachusetts.
 
 [02:36:42] Art Bell:  
 Yes, sir.
@@ -1802,7 +1802,7 @@ You bet we are. Well, I mean, look, the F-117 and the B-2, they're real old news
 Well, people also have used these stories, and that's another case of a public trust. Is that not only have many I think government agencies tolerated the existence of this gap, they have they've exploited it. And an example I can give you from my own experience.
 
 [02:38:59] Art Bell:  
-Well, all right, James. We're at the top of the last hour, and I always ask my guests, "You good for one more hour?"
+Well, all right, James. We're at the top of the last hour, and I always ask my guests, "Are you good for one more hour?"
 
 [02:39:05] James Oberg:  
 Probably not, Art. I really got to get going, get the kids up in a little while, and do some work. So I'd like to. I know it's running toward the end of your current career here, but I've had a good time. But I really-
