@@ -119,10 +119,10 @@ All right. Well, here is what Stanton said earlier, and here is my idea. If ther
 Sounds like a great idea. It's a wonderful idea, but I've got to say, in some ways, it has been tried. I mean, there have been several questions asked in our federal parliament about to the prime minister and to the defense minister. Would they even confirm or deny the existence of the UK of the existence of the UK agreement? Sorry, the UK USA agreement. And in both times, one time in 1977, and again, Senator Jo Vallentine in 1986, they would refuse. They basically refused to provide any information which might confirm or deny speculation on the intelligence and security matters raised by those questions.
 
 [00:32:55] Art Bell:  
-All right, but perhaps we can get specific, a very specific about our request and turn up something, Stanton.
+All right, but perhaps we can get specific, a very specific about our request and turn up something. Stanton, what do you think?
 
 [00:33:03] Stanton Friedman:  
-What do you think? Well, we might. They're pretty good at avoiding these things. I should add that there's another card being played right now. The new government in England, one of its platform planks, if you will, was the finally the installation of a Freedom of Information Act. There isn't one as of now, but there's been a lot of pressure to put one in. In Canada, we have an Access to Information Act, and there are modest charges. The copy charges can hit you sometimes, but in England, they're talking about how they will install this new system. And you know, in England, they've got the Official Secrets Act, and a researcher named Nicholas Redfern went after UFO stuff, and some of it will indeed be released in the year 2075.
+Well, we might. They're pretty good at avoiding these things. I should add that there's another card being played right now. The new government in England, one of its platform planks, if you will, was the finally the installation of a Freedom of Information Act. There isn't one as of now, but there's been a lot of pressure to put one in. In Canada, we have an Access to Information Act, and there are modest charges. The copy charges can hit you sometimes, but in England, they're talking about how they will install this new system. And you know, in England, they've got the Official Secrets Act, and a researcher named Nicholas Redfern went after UFO stuff, and some of it will indeed be released in the year 2075.
 
 [00:33:52] Linda Moulton Howe:  
 Two thousand seventy five.
