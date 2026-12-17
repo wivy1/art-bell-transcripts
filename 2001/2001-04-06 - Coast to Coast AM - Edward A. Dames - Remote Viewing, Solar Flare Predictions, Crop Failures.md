@@ -578,10 +578,10 @@ Well, how are they launching these things? Because it seems like we would notice
 Majestic 12 is military, the top military of the U.S.
 
 [00:36:29] Art Bell:  
-Good point. All right. Well, listen, I appreciate it and keep up the good work. But we have- we just had an X5 flare. I'm gonna. I'm trying to get Keith to put the sun monitor thing back on our website, we're looking for room for it. You know the website is pretty tightly packed right now, but there's so much going on the sun that I think that all of you ought to have an opportunity, at least while it's this active, to check it whenever you want. We're just coming off the curve of an X5 flare. That's a pretty damn big flare. First-time caller line, you're on the air. Hello.
+Good point. All right. Well, listen, I appreciate it and keep up the good work. But we have- we just had an X5 flare. I'm gonna. I'm trying to get Keith to put the sun monitor thing back on our website, we're looking for room for it. You know the website is pretty tightly packed right now, but there's so much going on the sun that I think that all of you ought to have an opportunity, at least while it's this active, to check it whenever you want. We're just coming off the curve of an X5 flare. That's a pretty damn big flare. First-time caller line, you're on the air. Hello. Hello. Hi.
 
 [00:37:10] Caller 7 (Scott):  
-Hello. Hi. Hi. Is this Art?
+Hi. Is this Art?
 
 [00:37:12] Art Bell:  
 It is.
