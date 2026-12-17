@@ -83,7 +83,7 @@ Well, before we get to black, I want all the things that you described. For exam
 You don't have to wear it, okay? You can put it in your environment as an accent, and you can also do a meditation and a visualization using the color of pink as a candle, and using maybe a little bit of attraction oil, so that you can magnetize to you, to your environment, and to your family some peace, some love, and some harmony.
 
 [00:14:51] Art Bell:  
-Evelyn, are there people who are natural? Which is, in other words, who have power though they may not have used it or may not have abused it, but have more natural ability than others.
+Evelyn, are there people who are natural witches? In other words, who have power though they may not have used it or may not have abused it, but have more natural ability than others.
 
 [00:15:15] Evelyn Paglini:  
 Yes, there are. Everyone has latent psychic ability and intuition, but there are some people who have been born into a family, and it's hereditary, as mine is. There are others out there who just have, maybe from a past incarnation, the ability to have a sixth sense, second sight, sensitivity, insight, and an affinity toward natural magic. They know what tools to use. They know what herbs to use. They know what essential oils. Your wife, for instance, immediately went for the salt.
@@ -407,7 +407,7 @@ All right.
 Vibration is a power, and once you pull down that cone of power, you can learn to direct it.
 
 [00:46:26] Art Bell:  
-All right. My wife is an interesting individual, and I want to cite several instances to you with regard to things she has done, and just simply draw from you some sort of honest conclusion, and say as you will what you will after you hear what you hear. And I think one of them, or perhaps two of them, you've already heard about. When I originally decided that I was going to move from Las Vegas, simply because it's becoming very crowded, I looked for property out here in the this little desert community of Pahrump. The first property I looked at. I'm a ham operator. I like high places, so I looked at a hill which just happened to be over the hill in Clark County, and it was way up and kind of rocky, but way up high and overlooked the entire valley. And I thought, oh, what a cool place, you know, for to live. And I decided I started to buy the property. Now, one of the considerations in being that high was where to find water. It was completely undeveloped land, Evelyn. And we used to come out here and sort of sit on the land and contemplate the land and whether we were going to buy it and how we would build and where things would be, you know, the way couples do when they're trying to figure out where they're going to live. And so we were concerned about water, Evelyn. And my wife is a water witch.
+All right. My wife is an interesting individual, and I want to cite several instances to you with regard to things she has done, and just simply draw from you some sort of honest conclusion, and say as you will what you will after you hear what you hear. And I think one of them, or perhaps two of them, you've already heard about. When I originally decided that I was going to move from Las Vegas, simply because it's becoming very crowded, I looked for property out here in the this little desert community of Pahrump. The first property I looked at. I'm a ham operator. I like high places, so I looked at a hill which just happened to be over the hill in Clark County, and it was way up high and kind of rocky, but way up high and overlooked the entire valley. And I thought, oh, what a cool place, you know, for to live. And I decided I started to buy the property. Now, one of the considerations in being that high was where to find water. It was completely undeveloped land, Evelyn. And we used to come out here and sort of sit on the land and contemplate the land and whether we were going to buy it and how we would build and where things would be, you know, the way couples do when they're trying to figure out where they're going to live. And so we were concerned about water, Evelyn. And my wife is a water witch.
 
 [00:47:53] Evelyn Paglini:  
 As you say, a divining rod, yeah.
@@ -497,10 +497,16 @@ You have an altar room.
 Yes, sir.
 
 [00:55:21] Art Bell:  
-Again, referring to the movie, The Craft, I recall one portion of it where there was a room bookstore, past which nobody was invited until toward the very end of the movie. And what kind of room was that?
+Again, referring to the movie, The Craft, I recall one portion of it where there was a room in a bookstore, past which nobody was invited until toward the very end of the movie. And what kind of room was that?
 
 [00:55:42] Evelyn Paglini:  
-An altar room. That's what. Only I took exception to all the different colors of the candle. Remember.
+An altar room.
+
+[00:55:43] Art Bell:  
+An altar room?
+
+[00:55:45] Evelyn Paglini:  
+That's what. Only I took exception to all the different colors of the candle. Remember.
 
 [00:55:48] Art Bell:  
 Yes, I do. But I mean, there are such rooms,
@@ -605,7 +611,7 @@ Evelyn, we have many, many more people in the world today than we had 100 or 200
 They are coming from prior existences, not only on this plane, but on other planes, other planets, and other dimensions. Also, on this plane of existence, there can be an interim or a time span before that soul will incarnate again. Some will incarnate very rapidly, sometimes within just a few years. Others will take a hiatus for maybe a hundred to five hundred or a thousand years. You will choose the time, the environment, and the parents and the economic situation that will afford your soul the best opportunity to fulfill its next charge.
 
 [01:07:29] Art Bell:  
-There another movie, and I refer to movies because it's something the audience can identify with, and I can. I mean, you are into things so deeply that we could get beyond we could get beyond their ability and my ability, for that matter, to comprehend what we are discussing. There was once a movie called The Seventh Sign with Demi Moore, and its basic contention was that there that the number of souls are finite, and that when the last soul incarnates into a body, the guff or the place where the souls are kept would be empty, and the end of all would begin. Is that a false?
+There was another movie, and I refer to movies because it's something the audience can identify with, and I can. I mean, you are into things so deeply that we could get beyond we could get beyond their ability and my ability, for that matter, to comprehend what we are discussing. There was once a movie called The Seventh Sign with Demi Moore, and its basic contention was that there that the number of souls are finite, and that when the last soul incarnates into a body, the guff or the place where the souls are kept would be empty, and the end of all would begin. Is that a false?
 
 [01:08:21] Evelyn Paglini:  
 It's a metaphor. Okay, it's like many times when you are reading the Bible, you find that there are levels of awareness, and there are riddles that are put in that you have to decipher, depending on the consciousness or the level of awareness of your mind. And what it's saying is that when all of the souls have incarnated and lived this particular existence, then life as we know it and as the world knows it ceases to exist because now we go onto another dimension, into another realm, and another existence.
@@ -1148,7 +1154,7 @@ Oh yes, indeed. Oh, he
 That was not an exorbitant amount of money. He got a very good deal.
 
 [02:07:22] Art Bell:  
-Ah well, he did. He was just really surprised. It was actually one of the funnier stories I've heard in- First-time caller line, your turn with Dr. Evelyn Paglini. Hello.
+Ah well, he did. He was just really surprised. It was actually one of the funnier stories I've heard in a long time. First-time caller line, your turn with Dr. Evelyn Paglini. Hello.
 
 [02:07:35] Caller 5 (Sasha):  
 Hi, my name's Sasha. I'm from Columbia, Missouri. 21 years old, and I'm an Aquarius. Also, I have a couple questions. Actually, my first one is: I feel a lot of energy and anxiety. I also take antidepressants, and I feel like I'm a bit psychic. Somewhat, I was wondering if you could help me and my youth get a handle on this a little bit better.
@@ -1564,7 +1570,7 @@ Hello. Hi, Art.
 Yes.
 
 [02:35:12] Caller 14:  
-Hi. First of all, I could say I really enjoy your show.
+Hi. First of all, I'd like to say I really enjoy your show.
 
 [02:35:17] Art Bell:  
 Thank you. Where are you?
