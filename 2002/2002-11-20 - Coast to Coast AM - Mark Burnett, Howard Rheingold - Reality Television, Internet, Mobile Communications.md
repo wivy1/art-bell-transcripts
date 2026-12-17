@@ -83,7 +83,7 @@ Psychologically, but we do great testing, pre-Survivor, to make sure no one goes
 Yeah, but you test them to the point of starvation. You know, sometimes in the program, these people, even on Survivor, look like they're becoming severely malnourished.
 
 [00:10:28] Mark Burnett:  
-No, they are very malnourished, but you know people can deal with that, and you'll find, or so they say, you know, like a racehorse will go 100% and run, run, run till it dies. Human beings will give up after 5% of their effort's been given. You know, you can do a lot more than you think and survive a fruise there. And so, no, we don't test people while they're starving, but we give them a test called the MMPI, which is the same as given to law enforcement, like federal officers.
+No, they are very malnourished, but you know people can deal with that, and you'll find, or so they say, you know, like a racehorse will go 100% and run, run, run till it dies. Human beings will give up after 5% of their effort's been given. You know, you can do a lot more than you think, and Survivor proves that. And so, no, we don't test people while they're starving, but we give them a test called the MMPI, which is the same as given to law enforcement, like federal officers.
 
 [00:10:59] Art Bell:  
 Oh,
@@ -104,7 +104,13 @@ But Mark, in some cases, for example, don't you want? I don't know, insincere pe
 No, because everybody you know will do that stuff under the right pressure. If you cast someone who is insincere and manipulating to begin with, it would almost become a caricature and be unbelievable. Instead, we just merely need to cast 16 people who are very A type, who are all leaders in their own right. Put them in a situation without enough food and put stress and $1 million at stake. All 16 of them will melt down at one point and make great TV. It's more believable taking sincere, logical people than it would be casting crazy people.
 
 [00:12:26] Art Bell:  
-Yeah, take away food, add the $1 million carrot, and then just sort of see what happens. While you're slowly starving these people, that's a serious television show, and it's a Lord of the Flies. You guys joke about it a lot behind the scenes, I suppose.
+Yeah, take away food, add the $1 million carrot, and then just sort of see what happens. While you're slowly starving these people, that's a serious television show, and it's a different thing.
+
+[00:12:39] Mark Burnett:  
+It's called Lord of the Flies.
+
+[00:12:42] Art Bell:  
+You guys joke about it a lot behind the scenes, I suppose?
 
 [00:12:45] Mark Burnett:  
 Yeah, kind of. I mean, we, you know, we're all students of human psychology and social psychology. Almost, really, survival is almost social Darwinism.
@@ -176,13 +182,13 @@ Are Americans too soft?
 And the whole world.
 
 [00:17:57] Art Bell:  
-I'll make it easier for you. I'll make it easier. Australians too, too so European.
+I'll make it easier for you. I'll make it easier. Australians too, too soft?
 
 [00:18:02] Mark Burnett:  
-Yes, all of us in the industrialized world are.
+Europeans. Yes, all of us in the industrialized world are.
 
 [00:18:06] Art Bell:  
-Yeah, I rather think that's mostly true. So, how many people are there that that will go for this Eco-Challenge? Either, for example, are you left with many teams who don't get to participate? Do you have more showing up?
+Yeah, I rather think that's mostly true. So, how many people are there that will go for this Eco-Challenge? Either, for example, are you left with many teams who don't get to participate? Do you have more showing up?
 
 [00:18:21] Mark Burnett:  
 Oh, it's. I'm going to tell you, you won't believe. Remember, I'm telling you, it's $15,000 a team to enter.
@@ -191,10 +197,10 @@ Oh, it's. I'm going to tell you, you won't believe. Remember, I'm telling you, i
 Yes.
 
 [00:18:27] Mark Burnett:  
-As a team of four, and you have to come with your team of four ready. We open registration on the internet only. We announce the date. Sometimes it's February one or March one. We announce the date. We don't advertise it. In the first twenty minutes of registration opening at like ten a.m., we have a thousand teams trying to pay us.
+As a team of four, and you have to come with your team of four ready. We open registration on the internet only. We announce the date. Sometimes it's February one or March one. We announce the date. We don't advertise it. In the first 20 minutes of registration opening at like 10 a.m., we have 1,000 teams trying to pay us.
 
 [00:18:49] Art Bell:  
-Oh my gosh, a thousand in twenty minutes.
+Oh my gosh, 1,000 in 20 minutes.
 
 [00:18:54] Mark Burnett:  
 If we left the registration open, you know, for a week or a month, oh my god, I don't know how many that would try to race.
@@ -305,7 +311,7 @@ Yeah, that's the only difference. So, and other times we've been lucky enough to
 Well, do you and Jeff have an opportunity to go over video from the past days or the past day or whatever? Do you have an opportunity to do that to review what's going on and what you're likely to put on the air?
 
 [00:29:03] Mark Burnett:  
-Yeah, we do, but mainly it's from our memory because we could. But there's so much video you have to realize that we shoot about three thousand hours during the filming of the series, and so that's so that we do do, but that's not critical. What is critical is talking about what's happened during the last couple of days, or last 24 hours, or the last hour. So we're constantly talking about the live soap opera, the siege of Salzburg, Iran.
+Yeah, we do, but mainly it's from our memory because we could. But there's so much video you have to realize that we shoot about 3,000 hours during the filming of the series, and so that's so that we do do, but that's not critical. What is critical is talking about what's happened during the last couple of days, or last 24 hours, or the last hour. So we're constantly talking about the live soap opera and seeing itself before our eyes.
 
 [00:29:32] Art Bell:  
 Are there a lot of things that you wish you could put in, but for one reason or another have not been able to?
@@ -329,7 +335,7 @@ The reason is it's appropriate for children. We don't want to put nudity or viol
 That's right.
 
 [00:30:33] Mark Burnett:  
-If you do have someone going to pee on another person's hand because of coition, we don't show the vagina or the penis. You get the point. Someone squats, you cut to someone's reaction. You know, people think that oh my god, if I show the gross factor, which some other shows would do, it would work better. I disagree. I think it works better to be sensitive towards the children. And in fact, we've won various family television awards and diversity awards.
+If you do have someone going to pee on another person's hand because of a sea urchin, we don't show the vagina or the penis. You get the point. Someone squats, you cut to someone's reaction. You know, people think that oh my god, if I show the gross factor, which some other shows would do, it would work better. I disagree. I think it works better to be sensitive towards the children. And in fact, we've won various family television awards and diversity awards.
 
 [00:31:04] Art Bell:  
 Yeah, I'm sure you have great debates about that, don't you? When that incident happened, for example, you probably said, "Oh my god, this is great. We've got to show it, but how?"
@@ -413,7 +419,7 @@ No, it just fits the brand very well.
 Well, I mean, if you have an island, it's a pretty controlled situation where very nearly the TV crew for that period of time, anyway, can almost control the entire environment on that island.
 
 [00:36:51] Mark Burnett:  
-Yeah, but it's more about the fact of being cast away, being marooned. Although, as you saw, I did Africa, which was in the savanna and the big lions and stuff. Saudi Arabia would have been in a landlocked area. The Australian outback wasn't an island, so I've done a bit of each. But I do enjoy islands and I do enjoy the tropics.
+Yeah, but it's more about the fact of being cast away, being marooned. Although, as you saw, I did Africa, which was in the savanna and the big lions and stuff. Survivor Arabia would have been in a landlocked area. The Australian outback wasn't an island, so I've done a bit of each. But I do enjoy islands and I do enjoy the tropics.
 
 [00:37:12] Art Bell:  
 There's a lot of secrecy while you're actually doing Survivor, isn't there? How many people have tried to find out where and make a trek and get into the middle of your set? Has that been an issue?
@@ -434,7 +440,7 @@ So the reason they haven't done it is because they think their readers would be 
 Yes,
 
 [00:38:07] Art Bell:  
-That's excellent. What about the contestants themselves? I mean, when they get home, you just know that family and friends are hounding them, absolutely hounding them. Now I can understand they're probably warned six ways from Sunday with a million lawyers and fifty thousand documents and all the rest of it. We've heard stories about that.
+That's excellent. What about the contestants themselves? I mean, when they get home, you just know that family and friends are hounding them, absolutely hounding them. Now I can understand they're probably warned six ways from Sunday with a million lawyers and 50,000 documents and all the rest of it. We've heard stories about that.
 
 [00:38:25] Mark Burnett:  
 Big financial penalty.
@@ -467,10 +473,10 @@ Correct.
 That's interesting. Do you think reality TV is a phase that, like I suppose, everything else eventually will pass?
 
 [00:40:44] Mark Burnett:  
-No, I think that storytelling is what matters, and whether it's unscripted drama, which is what Survivor is, or whether it is comedy or drama or even news these days, it all has an entertainment storytelling value to it. And if you can tell good stories and have higher production values, you stand on TV. The audience don't really care whether it's scripted or not; they just care whether it's interesting and whether it's compelling, and that's what matters. So fear is here to stay. It's just about executing it and making it really, really good.
+No, I think that storytelling is what matters, and whether it's unscripted drama, which is what Survivor is, or whether it is comedy or drama or even news these days, it all has an entertainment storytelling value to it. And if you can tell good stories and have higher production values, you stand on TV. The audience don't really care whether it's scripted or not; they just care whether it's interesting and whether it's compelling, and that's what matters. So unscripted fare is here to stay. It's just about executing it and making it really, really good.
 
 [00:41:21] Art Bell:  
-Well, what about the pushing of the envelope part of it, though? I mean, we've got you know shows like Fear Factor now, and it every it gets wilder and wilder and wilder, and that's going to be on some minds out there. I suppose, in a way, that's going to happen with even the shows that you do. You know, the challenges get a little harder every year.
+Well, what about the pushing of the envelope part of it, though? I mean, we've got you know shows like Fear Factor now, and it gets wilder and wilder and wilder, and that's going to be on some minds out there. I suppose, in a way, that's going to happen with even the shows that you do. You know, the challenges get a little harder every year.
 
 [00:41:44] Mark Burnett:  
 Well, no, not really. I mean, if you look at like a Fear Factor, for example, the ratings are not even half of Survivor, right? And so, yeah, they it's all stunt driven, trying to get bigger and bigger and dangerous and dangerous. Ours is all about the interaction and the storytelling and the arcs between those people, who are building a world, with their bare hands, city slickers is what they are, and yet they're ripping apart that same world they've built by voting each other off. That's the interesting part about it. Not the stunt level.
@@ -535,7 +541,7 @@ That's a pretty significant chunk of the world's population in a pretty short pe
 It's the most of. It's probably the single biggest thing that's happened to the planet in some ways since I've been alive. Maybe long before that. I mean, just in the formation of the internet is staggering, isn't it, in its implication and size?
 
 [00:50:58] Howard Rheingold:  
-Well, if you think about it was not too many years ago. Let's say ten years ago, this was really just a few enthusiasts. A few, meaning maybe a hundred thousand. Now we've got what about 10% of the human race are potentially all connected to each other.
+Well, if you think about it was not too many years ago. Let's say ten years ago, this was really just a few enthusiasts. A few, meaning maybe 100,000. Now we've got what about 10% of the human race are potentially all connected to each other.
 
 [00:51:18] Art Bell:  
 Yes, and a lot of them actually have become addicted to it.
@@ -571,7 +577,7 @@ And what that is going to result in is going to be something that's going to be 
 Yes,
 
 [00:53:49] Howard Rheingold:  
-But not very powerful. You can buy a handheld device now. It's a thousand times more powerful than the PC you could buy in 1980. It's fifth the price. It's in color instead of light green on dark green.
+But not very powerful. You can buy a handheld device now. It's a thousand times more powerful than the PC you could buy in 1980. It's a fifth the price. It's in color instead of light green on dark green.
 
 [00:54:05] Art Bell:  
 You can listen. You can run your whole life from a little damn thing you can hold in your hand. That's hooked up to the internet. That's where it's going. And I just you know I sort of wonder what that means. I know you're not sociologist or anything, but you know there are some people actually say that when they look at this revolution that we're right in the middle of right now, that it actually may prevent mankind from taking the next step, or maybe it is in itself the next step. But actually there are those who argue that because of this we won't evolve. I mean there will be ten major ideas in the world, and they'll be shared worldwide. All information will be shared, and there'll be so little isolation that we just won't move forward. We won't take the next evolutionary leap that we're supposed to otherwise take. I've heard that mentioned as a possibility. What do you think?
@@ -691,7 +697,7 @@ Oh yeah, every day.
 Every day. Me too. And I just answered one. We'll be right back.
 
 [01:07:05] Art Bell:  
-Good morning. Are you a techno weenie? I am, and of course I'm. You know I'm on computers all the time. I've got like I don't know six computers in the house or something like that. So I'm far gone, and I get you know like I don't know three thousand emails a day on average, and I get about I don't know four or five Nigerian emails every single day, and these are really classy emails. These emails are always like from some government official in Nigeria, who just happens to have about $60 million or $30 million that he doesn't know what to do with, and he sent it to your account. You know, it's a total BS thing, of course. But I got tired of getting them, and so here, about a week ago, I finally answered one of them. This one truly tugged at my heartstrings. It was the untimely death of the late engineer CG Kato Ono in Nigeria, with his $30 million, and his widow, and you know she was all without money and having a hard time, need to get that money out of country real fast, and was going to give me a good part of it if I just let it come to my bank account. So I answered the letter, and in a moment I'll have that and their response.
+Good morning. Are you a techno weenie? I am, and of course I'm. You know I'm on computers all the time. I've got like I don't know six computers in the house or something like that. So I'm far gone, and I get you know like I don't know 3,000 emails a day on average, and I get about I don't know four or five Nigerian emails every single day, and these are really classy emails. These emails are always like from some government official in Nigeria, who just happens to have about $60 million or $30 million that he doesn't know what to do with, and he sent it to your account. You know, it's a total BS thing, of course. But I got tired of getting them, and so here, about a week ago, I finally answered one of them. This one truly tugged at my heartstrings. It was the untimely death of the late engineer CG Kato Ono in Nigeria, with his $30 million, and his widow, and you know she was all without money and having a hard time, need to get that money out of country real fast, and was going to give me a good part of it if I just let it come to my bank account. So I answered the letter, and in a moment I'll have that and their response.
 
 [01:08:38] Art Bell:  
 All right, so I get this message from the pathetic widow Ono that her husband has dropped dead. I mean, you know, heart attack, dead. $30 million, don't know where to put $30 million. Approaching me on the part of her dead husband is some fellow named Patrick, not exactly a real Nigerian name, but hey, making me the offer, you know. So I thought finally, I'm going to write back to one of these, and I wrote back to Patrick the following: I said, "My heart cries for poor Mr. Ono, who has died, leaving all his money with no place to go. My bank account would be a great place for it to, shall we say, hibernate. I have my own money, and I hope when I pass to the next world, there's someone as kind as yourself to handle my affairs as you're doing for poor Mr. Ono. What shall I do? Yours truly, Arthur William Bell."
@@ -729,7 +735,7 @@ Yes. Yes. And you know what's important in terms of collective action is that pe
 A giant musical jukebox. I know. But sure. Let me ask you about this. This is a big deal. I mean, here we have people on the internet. You can go to these services and you get any damn song you want to. You don't have to go to the store and buy it. You can download it in beautiful 128 bit stereo. What the hell is going to happen to the music industry? I mean, they're maybe they shut down Napster, but they're not going to shut them all down. They're never going to shut them all down. Howard, is it the end of the music industry?
 
 [01:13:37] Howard Rheingold:  
-You know, it's not the end of the music industry. It's the end of the business model of the recording industry as we know it. The Recording Industry Association is trying to protect not hundreds of thousands of musicians out there, but Britney. They've got four or five megastars that that they put all their money into. Less than 1% of the professional musicians in the U.S. make more than $600 in royalties.
+You know, it's not the end of the music industry. It's the end of the business model of the recording industry as we know it. The Recording Industry Association is trying to protect not hundreds of thousands of musicians out there, but Britney. They've got four or five megastars that they put all their money into. Less than 1% of the professional musicians in the U.S. make more than $600 in royalties.
 
 [01:14:09] Art Bell:  
 I bet that's right.
@@ -975,7 +981,7 @@ Invented by empires.
 Howard, hold it right there. We've got to take a break here. Top of the hour. Howard Rheingold is my guest, and he has a series of books. The latest, which of which is Smart Mobs, and we're talking about Smart Mobs. We're all part of the mob, aren't we? Don't think of yourself that way. Well, you're hooked up, aren't you? One way or the other, radio, television, internet, text messages, telephones, color with internet and everything. We'll be right back.
 
 [01:29:39] Art Bell:  
-Howard Rheingold, written Smart Mobs. Are we a smart mob? Or are we an informed mob? Well, we're an informed mob for sure, getting more so all the time. I'm not sure that makes us smart. It's an interesting choice of phraseology. We'll ask him about it. I'm Art Bell. This is Coast to Coast
+Howard Rheingold, written Smart Mobs. Are we a smart mob? Or are we an informed mob? Well, we're an informed mob for sure, getting more so all the time. I'm not sure that makes us smart. It's an interesting choice of phraseology. We'll ask him about it. I'm Art Bell. This is Coast to Coast AM.
 
 [01:30:55] Art Bell:  
 Well, all right. Once again, let's begin there. It's kind of interesting, actually, Howard. You call it smart mobs. It's informed mobs. But does that necessarily mean smart mobs?
@@ -1134,7 +1140,7 @@ Yes, indeed.
 They are being replaced. In fact, the Gillette manufacturing company announced today that they are buying five hundred million, half a billion of these little chips. They're called radio frequency ID tags to install on objects. They're smarter than barcodes because they can sense the environment.
 
 [01:46:20] Art Bell:  
-They can sense the environment. They're implanting people now. Oh yes. What is it with VeriChip or some company like that? They're implanting people now with discounts to the first fifty thousand people who get implants.
+They can sense the environment. They're implanting people now. Oh yes. What is it with VeriChip or some company like that? They're implanting people now with discounts to the first 50,000 people who get implants.
 
 [01:46:31] Howard Rheingold:  
 Yes, that's right. So the generic name for this kind of environment is pervasive computing. The objects around us, the places we go, are going to have information embedded in them, and they're going to sense information about the environment. Again, I think as well as dangers, there are opportunities here. You could take your telephone and say, I just got to town. How do I get to Fifth and Main from where I am now, wherever that is, and get a little map. And by the way, what's the crime rate at Fifth and Main? What kind of businesses do they have at Fifth and Main? Yep. Or point your telephone down the street and say, Is there a good Chinese restaurant in this direction, or is there one that's recommended by Zagat's, or one that's recommended by my friends, or point it at a book in a bookstore and see. Well, what does the New York Times say about this? What does Art Bell say about this? And what does my bookstore in Iowa have to say about this? Those are all possible today. In fact, I had a remarkable experience about two weeks ago. A friend of mine had taken a. You can buy a barcode reader for about $150.
@@ -1344,7 +1350,7 @@ Well, I see that normally you are probably a pretty optimistic guy. I've been wa
 Yes, I think if you want to be optimistic, you really have to look at long run and the evolutionary process. I think the printing press is a good example. When literate populations emerged, instead of just a tiny elite, as it had been for thousands of years, we got science. Science is a collective enterprise that doesn't depend on a few geniuses. It depends on a lot of people doing experiments and reporting the results. Democracy emerged. For the most part, I think most people would say, in the 500 years since the printing press, we're better off. It didn't make war go away. It made war more terrible for more people. Poverty and injustice did not go away. But I think over the long run, our societies have given more people more freedom, more health, more choices, more education than people ever had before. We've suffered enormous losses, terrible wars, terrible plagues. So I think if we are able to survive this coming turbulent period, we will reach a phase where it will be possible for everyone on Earth to get enough to eat, to get sufficient health care. What we have to do is to pass through a very dangerous period in which the power to destroy this rather fragile complex civilization is vested not in a few nations but in many groups. Are we going to survive that?
 
 [02:06:48] Art Bell:  
-I don't know because I'll tell you, it was the day before yesterday. I'm dependent on high speed and I have extremely high speed internet here, high speed access. I control things, Howard, over the internet, electronic things that are elsewhere miles away. I do things, all kinds of things, over the internet. And the other day the net went down and I just went, oh my God, the net's down. It can't be. I have lost control and I had I had no control over the things that I'm. That's how far into it I am. That's why I began this whole thing with the sort of saying, hey, don't shy away from techno weenie so much. That's me. I'm I am that. Maybe it's not you, but it's me, for sure. And so I'm dependent on that. If it were to suddenly go away,
+I don't know because I'll tell you, it was the day before yesterday. I'm dependent on high speed and I have extremely high speed internet here, high speed access. I control things, Howard, over the internet, electronic things that are elsewhere miles away. I do things, all kinds of things, over the internet. And the other day the net went down and I just went, oh my God, the net's down. It can't be. I have lost control and I had no control over the things that I'm. That's how far into it I am. That's why I began this whole thing with the sort of saying, hey, don't shy away from techno weenie so much. That's me. I'm I am that. Maybe it's not you, but it's me, for sure. And so I'm dependent on that. If it were to suddenly go away,
 
 [02:07:36] Howard Rheingold:  
 Yeah, we're helpless. We're back to where humans were for hundreds of thousands of years.
@@ -1371,7 +1377,7 @@ Yeah. Well, the few who learn it will be the ones who survive if all the machine
 Yeah, that's right.
 
 [02:08:05] Howard Rheingold:  
-But I don't think that all the machines will go away. I think that that increasingly we're going to see technologies that have a kind of redundancy in them, so that as they break down, they will self-repair. I mean, it's a it's pretty remarkable that 747s fly, and unless somebody deliberately does it, they crash very, very rarely.
+But I don't think that all the machines will go away. I think that increasingly we're going to see technologies that have a kind of redundancy in them, so that as they break down, they will self-repair. I mean, it's a it's pretty remarkable that 747s fly, and unless somebody deliberately does it, they crash very, very rarely.
 
 [02:08:28] Art Bell:  
 That's true.
@@ -1407,7 +1413,7 @@ Well,
 That was no accident.
 
 [02:09:33] Howard Rheingold:  
-Yeah. You know, an interesting thing about the fact that that what we're carrying are control devices is that these 15-year-olds I was talking about, the ones who are very comfortable carrying these telephones around and sending text messages,
+Yeah. You know, an interesting thing about the fact that what we're carrying are control devices is that these 15-year-olds I was talking about, the ones who are very comfortable carrying these telephones around and sending text messages,
 
 [02:09:47] Art Bell:  
 Yes,
@@ -1419,7 +1425,7 @@ All over the world. Ten years from now, we know two things: we know that the 15-
 All right, speaking of control, I got to take a break here, Howard. All right, all right, all right, stand by. We have that control here. We have specific times. We have to deal with it. It's called radio. And Howard Rheingold, we'll be right back. We're going to go to the phones. So if you have questions about this world we live in, technologically speaking, here we are.
 
 [02:13:07] Art Bell:  
-I've got a lot of friends who said when computers came out and there shortly thereafter, they'd never ever have one of those damn things in their house. Not a chance. Not a million years. Not in their lifetime. You know what? They've all got them now. Every single last one of them. Computer guru. At least computer users and about half of them computer
+I've got a lot of friends who said when computers came out and there shortly thereafter, they'd never ever have one of those damn things in their house. Not a chance. Not a million years. Not in their lifetime. You know what? They've all got them now. Every single last one of them. Computer guru. At least computer users and about half of them computer gurus.
 
 [02:14:53] Art Bell:  
 Once again, here comes Howard Rheingold, and this hour we're going to open up the phones with Mr. Rheingold. We've covered. We have covered all kinds of areas of technology. Somebody just, Rick just asked me, hey, Google search for Art Bell, 1.8 million hits, results took exactly 0.5 seconds to tell you there's 1.8 million things to read about me. Ha! So, Howard, here we are. I'm going to let people call in and ask some questions this hour. What's a wearable community, Howard?
@@ -1428,7 +1434,7 @@ Once again, here comes Howard Rheingold, and this hour we're going to open up th
 Well, wearable computers are something that have existed only in laboratories until recently, but as the price of the devices drives down, we're moving from technology to fashion, we're going to be able to weave screens into shirts. We're going to be able to put tiny chips, more powerful than today's desktop computers, not in the pocket. They'll be the pocket. And these devices will be able to communicate with each other. So wearable community are people who wear devices that will connect them not only with computing power, but with others. So not only could you query Google, but you could ask others whether they've got information, whether they've got something for you. What's on their playlist? What do they think is an interesting book or interesting music to read? And you don't even need to make a social query, your device will talk to their device. So, you pass by somebody in the hallway. Your device will look to their device and will see, oh, this person likes a lot of the same kind of music you like. What other music do they like? What other books do they like that you might be interested in? The end of the day, you get home, you download your playlist, and you'll find, oh, gee, here are three songs and two books that I would probably be interested in. So that's kind of the idea of the wearable community, and there are actually some experiments in which people walk around wearing computers all day long, computing, communicating with each other, doing this kind of comparison.
 
 [02:17:14] Art Bell:  
-So there comes the world we're going to be in now. Do you think, in the end, people? You heard a little story I told. I'm sure about all my friends. You know, I wouldn't have one of those damn things. Boy, I'll die if we have one of them. They all got them now. So, I mean, are people really going to have choices about whether or not they want to participate in this brave new world you've been describing?
+So there comes the world we're going to be in now. Do you think, in the end, people? You heard a little story I told. I'm sure about all my friends. You know, I wouldn't have one of those damn things. Boy, I'll die before I have one of them. They've all got them now. So, I mean, are people really going to have choices about whether or not they want to participate in this brave new world you've been describing?
 
 [02:17:33] Howard Rheingold:  
 Well, you know, some people are opting out. They don't carry the mobile phone. They don't have a PC. However, to have their garbage taken away, to have to turn their tap on and have water come in, to flush their toilet, so they're participating. Have the waste taken away
@@ -1485,7 +1491,7 @@ Yeah, from the moment that system's installed in the truck, they know everything
 How does that feel when you're out there on the road? Now there used to be the feeling of, oh my God, freedom. You know, I get to drive from the east to the west coast, maybe or wherever, and in between, I'm free as a bird. I'm a trucker. That's not true anymore, exactly, is it?
 
 [02:19:11] Caller 1:  
-No, it's not. And it didn't really bother me until I found out just how closely they monitor to me. I was unaware of the fact that you know every minute the truck is hooked up to the thing, they can pull it up. And you know, you left Chicago at nine fifteen this morning. Nine sixteen, you stopped at the rest area, and you were there for seven minutes. I mean, they actually told me that.
+No, it's not. And it didn't really bother me until I found out just how closely they monitored me. I was unaware of the fact that you know every minute the truck is hooked up to the thing, they can pull it up. And you know, you left Chicago at 9:15 this morning. 9:16, you stopped at the rest area, and you were there for seven minutes. I mean, they actually told me that.
 
 [02:19:36] Art Bell:  
 I was like, oh, this man is right, Howard. They know the rest areas that he visits. They will know what he buys. They will know whether he's doing good shopping for fuel, whether he's stopping at approved places or unapproved places. You know, I mean, they're tracking this man's life.
@@ -1497,7 +1503,7 @@ You know, and you don't need to have a highway patrol car with a radar gun to de
 Oh yes.
 
 [02:20:05] Howard Rheingold:  
-All they need to do is do a simple computation of well, you were at one place two hours ago, and you were you're a hundred miles away. An hour later, how the hell did you do that? A little bit too fast. We're automatically going to find you and deduct the money from your account.
+All they need to do is do a simple computation of well, you were at one place two hours ago, and you were you're 100 miles away an hour later. How the hell did you do that? A little bit too fast. We're automatically going to find you and deduct the money from your account.
 
 [02:20:26] Art Bell:  
 Caller? Do you, caller? Do you think they know how fast you're going?
@@ -1557,7 +1563,7 @@ Or maybe people who were being sought for minor little felonies, or maybe people
 Okay, here's here is a smart mob forecast. You've got millions of people who wear these computers. Those these wearable computers, they're going to have cameras on them. You could have not only governments but private enterprises who would be able to contract with people to take a look at what they're seeing as they walk through the city. You might be able to reconstruct a conversation between two people, neither of which recorded the conversation, simply by the people who walk by. Yeah.
 
 [02:23:21] Art Bell:  
-Well, I mean, what happens to the boss who's going to have an affair, you know, at five thirty with his secretary in the back office?
+Well, I mean, what happens to the boss who's going to have an affair, you know, at 5:30 with his secretary in the back office?
 
 [02:23:28] Howard Rheingold:  
 Well, you know, maybe they can do it in the back office, but they better not go out to a motel because the location of where their devices are is going to be tracked. Of course, we're seeing it was revealed that in England, a remarkable percentage of people had two telephones, one for their spouse and the other one for their lover, so that they don't call the wrong person at the wrong times. People will always find a way to work around these things. You may not know where the person is. You'll know where they put their device.
@@ -1623,10 +1629,10 @@ I think that is where the controls have to come in. Is that stuff is in fact del
 That's right. No, he's dead on. Is it really deleted, or is was a record made somewhere? Well, we just entered the age where probably a record is made somewhere, isn't it, Howard?
 
 [02:26:38] Howard Rheingold:  
-You know, and it's not just your desktop computer. The whole point of wearable communities and smart mobs is that we're carrying this stuff with us in our automobiles as we're walking down the street. It's you know not just which websites we visit, but where we go, where we drive, where we walk. You know,
+You know, and it's not just your desktop computer. The whole point of wearable communities and smart mobs is that we're carrying this stuff with us in our automobiles as we're walking down the street. It's you know not just which websites we visit, but where we go, where we drive, where we walk.
 
 [02:26:58] Art Bell:  
-I believe it. It may be Great Britain, but it's some country over there in Europe that two three days ago said they're going to debate and perhaps put implant chips in child molesters, in people convicted of perjury, and so that they know exactly where they are every minute of the day.
+Do you know, I believe it may be Great Britain, but it's some country over there in Europe that two or three days ago said they're going to debate and perhaps put implant chips in child molesters, in people convicted of pedophilia, and so that they know exactly where they are every minute of the day.
 
 [02:27:18] Howard Rheingold:  
 Yeah, that's right.
@@ -1779,7 +1785,13 @@ Yes, that's right.
 And they're auctioning off spectrum, which is going to be the new gold, right, Howard?
 
 [02:39:43] Howard Rheingold:  
-Oh, that's right. Well, $150 billion has been taken in by governments around the world in the last few years for what they call the 3G networks, the third generation networks. These are the big telephone operators building these infrastructures to bring us the wideband internet,
+Oh, that's right. Well, over $150 billion has been taken in by governments around the world in the last few years for what they call the 3G networks.
+
+[02:39:53] Art Bell:  
+Oh, yes.
+
+[02:39:54] Howard Rheingold:  
+The third generation networks. These are the big telephone operators building these infrastructures to bring us the wideband internet,
 
 [02:40:03] Art Bell:  
 Wideband wireless internet, is what we're talking about here, folks. 3G is what's coming.
@@ -1836,7 +1848,13 @@ Yes. I've got one that I carry with me when I travel, and at a very high speed, 
 Oh boy.
 
 [02:42:41] Howard Rheingold:  
-And these new networks. Did you know with high speeds,
+And these new networks.
+
+[02:42:43] Art Bell:  
+Did you know-
+
+[02:42:44] Howard Rheingold:  
+With high speeds,
 
 [02:42:45] Art Bell:  
 Howard, you travel a lot, don't you?
@@ -1845,10 +1863,16 @@ Howard, you travel a lot, don't you?
 A fair amount. Yeah.
 
 [02:42:47] Art Bell:  
-Did you know that if you take a wireless card with you and you go to a lot of network or a lot of airports, you can sit while you're waiting for a plane, you can surf the internet because they've got wireless inside the airport just for that.
+Did you know that if you take a wireless card with you and you go to a lot of network or a lot of airports, you can sit while you're waiting for a plane, you can surf the internet because they've got wireless inside the airport just for that?
 
 [02:42:58] Howard Rheingold:  
-Oh, absolutely. You did know that. You know, in many cities, you can simply look for a place where you can open your laptop, and there are open networks that you can use.
+Oh, absolutely.
+
+[02:42:59] Art Bell:  
+Well, you did know that.
+
+[02:43:00] Howard Rheingold:  
+You know, in many cities, you can simply look for a place where you can open your laptop, and there are open networks that you can use.
 
 [02:43:08] Art Bell:  
 Yeah, people are out there doing that all the time, just sitting in their cars with laptops. Incredible. What's going on? Anything else, caller?
@@ -1935,7 +1959,7 @@ Ah, the statement was made that anybody who is not into the computer scene is es
 May have said that in one way or the other, right?
 
 [02:47:17] Caller 5 (Cat):  
-Okay, I've got a scenario that's kind of unique. Okay, I've got basically $5,000 going out a month because I have to have a family member in managed care.
+Okay, I've got a scenario that's kind of unique. A. I've got basically $5,000 going out a month because I have to have a family member in managed care.
 
 [02:47:31] Art Bell:  
 Okay.
@@ -1944,13 +1968,13 @@ Okay.
 B. I've got a back that's even worse than yours, Art.
 
 [02:47:36] Art Bell:  
-Okay. C.
+Okay.
 
 [02:47:37] Caller 5 (Cat):  
-I've got tendonitis from shoulders to fingertips in both arms that make using a keyboard impossible. Okay. Tell her my alternatives.
+C. I've got tendonitis from shoulders to fingertips in both arms that make using a keyboard impossible. What the hell are my alternatives?
 
 [02:47:47] Art Bell:  
-Oh, there, there, there, plenty. You can get voice-operated stuff. You can, gee whiz, you can do it with your nose if you have to. I mean, you can peck out stuff with your nose. You can be on the internet. All those things you just described, they're not going to keep you off the internet, are they, Howard?
+Oh, there're plenty. You can get voice-operated stuff. You can, gee whiz, you can do it with your nose if you have to. I mean, you can peck out stuff with your nose. You can be on the internet. All those things you just described, they're not going to keep you off the internet, are they, Howard?
 
 [02:48:03] Howard Rheingold:  
 No. Speech to text systems are finally getting to the point where it's actually working, where you can talk to your computer, and text will come out that's reasonably close to what you meant it to say.
@@ -2007,7 +2031,7 @@ Yep. Well, you know, an awful lot of religious people in the world believe in sc
 Right.
 
 [02:51:15] Howard Rheingold:  
-The written word is a pretty new technology. It's only about five thousand years old. So I think we are seeing an evolution of the means by which we are connecting our thoughts and our spirits together. The written word is part of it. The telephone is part of it. The radio is part of it. Now the internet is part of it. I think we're seeing an evolution of the human spirit that is mediated by technology. The technology is not alive. The technology merely connects our minds and our thoughts in new ways.
+The written word is a pretty new technology. It's only about 5,000 years old. So I think we are seeing an evolution of the means by which we are connecting our thoughts and our spirits together. The written word is part of it. The telephone is part of it. The radio is part of it. Now the internet is part of it. I think we're seeing an evolution of the human spirit that is mediated by technology. The technology is not alive. The technology merely connects our minds and our thoughts in new ways.
 
 [02:51:50] Art Bell:  
 Not alive yet, Howard. West of the Rockies. You're on the air with Howard Rheingold. Hello.
@@ -2037,7 +2061,7 @@ That's the holy grail of advertising.
 Oh yeah.
 
 [02:52:53] Howard Rheingold:  
-Advertising is a blunt instrument. You send out your message to a million people and hope that ten thousand of them are actually your audience.
+Advertising is a blunt instrument. You send out your message to a million people and hope that 10,000 of them are actually your audience.
 
 [02:53:01] Art Bell:  
 Yes.
