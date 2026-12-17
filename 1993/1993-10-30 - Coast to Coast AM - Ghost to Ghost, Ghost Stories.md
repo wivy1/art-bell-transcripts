@@ -2442,7 +2442,13 @@ I thank you for the call.
 Welcome.
 
 [02:51:44] Art Bell:  
-You take care. Good morning. On the first-time caller line, you're on the air. Hello there. Hello. Yes, sir. You're on the air. Turn your radio off, please. Oh. Turn it off, all the way off.
+You take care. Good morning. On the first-time caller line, you're on the air. Hello there.
+
+[02:51:50] Caller 43:  
+Hello.
+
+[02:51:50] Art Bell:  
+Yes, sir. You're on the air. Turn your radio off, please. Oh. Turn it off, all the way off.
 
 [02:51:56] Caller 43:  
 It's off.
