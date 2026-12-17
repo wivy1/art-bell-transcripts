@@ -1978,10 +1978,19 @@ Well, I feel in a way guilty, Mel, but your original fax got me going, and there
 Well, you know, when you- when I originally approached this thing here, you know what I wanted to do was to you know get some good ideas about the nature of this thing here. I guess I was pretty naive about it.
 
 [02:04:01] Art Bell:  
-All
+All right, Mel. One thing I've got to ask you.
 
-[02:04:02] Art Bell:  
-Right, Mel. One thing I've got to ask you. Yeah. Don't think me rude, but I've got to ask Mel. Yeah. That's not a drug lab you've got out there, is it?
+[02:04:04] Mel Waters:  
+Yeah.
+
+[02:04:05] Art Bell:  
+Don't think me rude, but I've got to ask, Mel.
+
+[02:04:07] Mel Waters:  
+Yeah.
+
+[02:04:08] Art Bell:  
+That's not a drug lab you've got out there, is it?
 
 [02:04:10] Mel Waters:  
 No, no, no. We we are working with Native American plants. They're plants that Native Americans used in making what what they with. This was a Northern Nevada doctor back in World War One time who found a cure for the flu. He gave this stuff to his. He was a military doctor, gave to the people under his command.
