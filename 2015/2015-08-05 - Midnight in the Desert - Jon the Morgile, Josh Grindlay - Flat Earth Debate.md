@@ -334,7 +334,7 @@ Jon, let him. Jon, let him finish.
 Okay, I'm sorry.
 
 [00:23:09] Josh Grindlay:  
-No, I've just repeated the same point several times, and I don't think Jon is quite understanding that there is the frame of reference that the plane has taken off from, and when it lands in wherever it's going, it's on that still in that same frame of reference. We could expand this if you like, Jon. It's not just that the Earth is spinning; we're moving around the Sun at an enormous velocity, 30 kilometers per second.
+No, I've just repeated the same point several times, but I don't think Jon is quite understanding that there is a frame of reference that the plane has taken off from, and when it lands in wherever it's going, it's on that still in that same frame of reference. We could expand this if you like, Jon. It's not just that the Earth is spinning; we're moving around the Sun at an enormous velocity, 30 kilometers per second.
 
 [00:23:35] Art Bell:  
 All of it.
@@ -632,7 +632,7 @@ They are definitely pretty pictures.
 They are, but I mean, do they have any reality or is this just again?
 
 [00:43:11] Jon the Morgile:  
-Well, have you a guy named Matt Boylan was actually a subcontractor for NASA. He did a lot of realistic art of like you know like alien hypothetical alien worlds with predefined you know lighting scenarios with mock celestial events. And so he was one of the people that actually broke the story that NASA was basically faking just about every.
+Well, have you a guy named Matt Boylan was actually a subcontractor for NASA. He did a lot of realistic art of like you know like alien hypothetical alien worlds with predefined you know lighting scenarios with mock celestial events. And so he was one of the people that actually broke the story that NASA was basically faking just about everything.
 
 [00:43:35] Josh Grindlay:  
 Oh my goodness, Jon. That is really sad to hear you say that.
@@ -854,7 +854,7 @@ You don't even. Why would we need satellites if we can bounce radio waves off th
 Oh, you know what, gentlemen, gentlemen, doctor, hold tight. We're in a break. I have to break. I have to break.
 
 [00:52:41] Josh Grindlay:  
-The atmosphere disturbs the signal to begin with.
+The ionosphere disturbs the signal to begin with.
 
 [00:52:44] Art Bell:  
 Hold it right there, gentlemen. I have to break. This is radio. I have to deal with time. This is midnight.
@@ -902,7 +902,7 @@ Okay, okay. Okay,
 It's the simple laws of density or buoyancy that causes, you know, heavier, denser objects to find their way down and lighter, less dense objects to find their way up. It's the natural order of things, and there's no no need for gravity to explain the law of physics. What goes up must comes down, on the flat.
 
 [00:57:24] Josh Grindlay:  
-Oh, really? Well, then, I mean, why do things come down? If I throw a ball in the air, why should why does it have come down? Something's pulling it down, Jon.
+Oh, really? Well, then, I mean, why do things come down? If I throw a ball in the air, why does it have to come down? Something's pulling it down, Jon.
 
 [00:57:32] Jon the Morgile:  
 Well, it's more than likely, sir. It's electromagnetic, but gravity has never been proved, sir. It is a theory.
@@ -968,7 +968,7 @@ No, no, no, no, Jon, no, no, no, no. You're getting confused. You're jumping ahe
 Because the apple is denser than the air above it, and it's not as dense as the ground below it. So that's where it finds its way to, just like everything else. It's natural. No more things.
 
 [01:00:19] Josh Grindlay:  
-No, then if that were true, Jon, then we would have everything. If everything were density dependent, all of our laws of motion would be totally different. Airplanes wouldn't fly. Motors wouldn't work. You're denying everything that's around you.
+No, then if that were true, Jon, then we would have everything. If everything were density dependent, all of our laws of motion would be totally different. Airplanes wouldn't fly. Motors wouldn't work. You're defying everything that's around you.
 
 [01:00:32] Jon the Morgile:  
 Airplanes wouldn't fly without gravity. With all due respect, that is that's ridiculous. Airplanes fly due to barometric or the pressure beneath the wing being different than the pressure above it.
@@ -1073,7 +1073,7 @@ Well, the celestial bodies are
 Totally fanciful thinking.
 
 [01:06:30] Jon the Morgile:  
-The sun and the moon and the stars and the wandering stars, the planets, and you know the celestial bodies are definitely beautiful and mysterious features of our world. It's not a heliocentric model with an infinite universe. The model is wrong.
+The sun and the moon and the stars and the wandering stars, the planets, and you know the celestial bodies are definitely beautiful and mysterious features of our world. It's not a heliocentric model with an infinite universe. The whole model is wrong.
 
 [01:06:46] Josh Grindlay:  
 I'm afraid you've just missed out on the last 500 years of intellectual thought, and it's really shame. I don't know.
@@ -1322,7 +1322,7 @@ Well, actually the simple verifiable truth
 Reveals what-
 
 [01:19:49] Jon the Morgile:  
-Has nothing to do with the globe. The globe is demonstrably false, and in fact it's preposterous if you.
+Has nothing to do with the globe. The globe is demonstrably false, and in fact it's preposterous if you scrutinize it.
 
 [01:19:55] Josh Grindlay:  
 Well, okay. At that point, Jon, I'm sorry, I'm going to sign off because it. I've tried to can you know make you aware of the beauty.
@@ -2023,7 +2023,7 @@ No, not really. It's kind of one of those things that's in the back of my mind, 
 So you must see it real well.
 
 [02:08:50] Caller 10 (Michelle):  
-Oh yeah, you can see it right out the window here where I'm at. I've got some gorgeous. I know I'll email you one of the pictures I took from my apartment one day.
+Oh yeah, you can see it right out the window here where I'm at. I've got some gorgeous pictures. I know I'll email you one of the pictures I took from my apartment one day.
 
 [02:08:57] Art Bell:  
 I would love it.
@@ -2276,7 +2276,7 @@ And I was an audio enthusiast, and at the STS-2 launch, I was able to bring in a
 Nice.
 
 [02:23:57] Caller 13 (Adam):  
-I have this great recording launch. When the thing does the roll, you know, it clears the launch tower.
+I have this great recording of STS-2 launch. When the thing does the roll, you know, it clears the launch tower.
 
 [02:24:04] Art Bell:  
 Oh yeah. Oh yeah.
