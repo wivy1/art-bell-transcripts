@@ -31,7 +31,7 @@ Years ago, I had a strange dream that involved a rain shower in it. I knew a guy
 Well, yeah, but they weren't dreaming, right? They were.
 
 [00:12:17] Caller 1 (Levi):  
-No, I mean, well, if it's true in the dream, I figure it's good. It's good in the physical too, because he don't have to let it dream. He don't have to let it rain.
+No, I mean, well, if it's true in the dream, I figure it's good. It's good in the physical too, because he don't have to let it rain.
 
 [00:12:24] Art Bell:  
 Well, now you know you're worrying me because as soon as you said that, I started thinking: Have I ever in my life had a dream where it rained? And actually, I don't think I have.
@@ -832,7 +832,7 @@ Listen, listen, listen. I've got a break coming up, so let me hold you over. All
 Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:12] Art Bell:  
-Yeah, you know I really would like to talk to David Blaine. This is a very interesting picture. Now, if he really can levitate, I should have a talk with him, should I? If, on the other hand, it's just a simple magic trick, it's just that here's this photograph. Take a look at it. It's on my website, along with the new ghost photograph from Indonesia. That's a real knockdown ghost photograph. One of the best I've ever seen. We got that one up last night. So I'd love your opinion. In the meantime, open lines continue all night long. Stay right where you are. Once again, into the night we go. First-time caller line, you're on the air. Hi.
+Yeah, you know I really would like to talk to David Blaine. This is a very interesting picture. Now, if he really can levitate, I should have a talk with him, shouldn't I? If, on the other hand, it's just a simple magic trick, it's just that here's this photograph. Take a look at it. It's on my website, along with the new ghost photograph from Indonesia. That's a real knockdown ghost photograph. One of the best I've ever seen. We got that one up last night. So I'd love your opinion. In the meantime, open lines continue all night long. Stay right where you are. Once again, into the night we go. First-time caller line, you're on the air. Hi.
 
 [01:04:56] Caller 16 (Don):  
 Hi, Art Bell.
