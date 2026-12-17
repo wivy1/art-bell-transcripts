@@ -175,7 +175,7 @@ That's the way we do. I mean, it's a touching and feel.
 No, that's true.
 
 [00:26:53] Doug Ruby:  
-Yeah. So I mean, somebody was waiting. They knew about us. That's what I'm trying to get. These folks who made these formations know us very well? Okay, they know the way we do things. So I picked it up, and I said, "Now what do I do with it?" Well, it's got interrupted rings on it, and I put a button on the back of it, glued a button on the back of this little thing, and tossed, spun it on the tail with my fingers, just like a little flat top. You can buy them today in the Discovery Store. Where, and the thing spun great. And what happened was the interrupted rings became hole rings. And I said, "Well, what are they showing me here?" They're telling me I'm supposed to spin these things.
+Yeah. So I mean, somebody was waiting. They knew about us. That's what I'm trying to get. These folks who made these formations know us very well? Okay, they know the way we do things. So I picked it up, and I said, "Now what do I do with it?" Well, it's got interrupted rings on it, and I put a button on the back of it, glued a button on the back of this little thing, and tossed, spun it on the tail with my fingers, just like a little flat top. You can buy them today in the Discovery Store or wherever. And the thing spun great. And what happened was the interrupted rings became whole rings. And I said, "Well, what are they showing me here?" They're telling me I'm supposed to spin these things.
 
 [00:27:35] Art Bell:  
 Ah.
@@ -223,7 +223,7 @@ Okay, so at that point, I made another one, and it had longer appendages on it, 
 And again, you're working with crop circles at this point. What from '91?
 
 [00:30:13] Doug Ruby:  
-These are 1990. 1990. July 1990. Okay. I'm looking at my book here. Great Wishford created mid July 1990. Ah, now this one had appendages going out even farther, extending out from the main circle even farther, and this was not going to balance very well on my hand. And at this point, I said, I need to make a little machine that I can spin these on, that I can put the post in, and I can spin them. And I went out and stopped my research at the time and went out and made a spinning machine.
+These are 1990. 1990. July 1990. Okay. I'm looking at my book here. It's Great Wishford, created mid July 1990. Ah, now this one had appendages going out even farther, extending out from the main circle even farther, and this was not going to balance very well on my hand. And at this point, I said, I need to make a little machine that I can spin these on, that I can put the post in, and I can spin them. And I went out and stopped my research at the time and went out and made a spinning machine.
 
 [00:30:43] Art Bell:  
 Well, you know what I would have done? I'd have gone and bought a turntable.
@@ -289,7 +289,7 @@ Okay. What I did was, as I looked at this thing, I said, I know I've got to pick
 Uh huh.
 
 [00:34:43] Doug Ruby:  
-And I said, what do I do now? As I slid them together, all I made was a nice little sandwich. I said, what's going on? Well, just a week or two after that crop, Elton Barnes had been created. There was another one almost identical to it, created in Crawley, but it had a couple of additions to it. And I said, maybe these things are additive. I don't know why, but let's do it. And it was only four lines, vertical lines between two of the two on each side of the post,
+And I said, what do I do now? As I slid them together, all I made was a nice little sandwich. I said, what's going on? Well, just a week or two after that crop of Alton Barnes had been created, there was another one almost identical to it, created in Crawley, but it had a couple of additions to it. And I said, maybe these things are additive. I don't know why, but let's do it. And it was only four lines, vertical lines between two of the two on each side of the post,
 
 [00:35:15] Art Bell:  
 Right.
@@ -367,7 +367,7 @@ Thanks,
 Doug. Let's try this one more time. The simple form. You tried to figure out what crop circles were, and in doing so, you explained that you went to what was it, Sea World, or one of those places where they trained dolphins? Oh no, here in Las Vegas.
 
 [00:49:31] Doug Ruby:  
-Yeah, was there in Vegas.
+Yeah, it was there in Vegas.
 
 [00:49:32] Art Bell:  
 And asked how they what process they use to train dolphins. And they start out, of course, with the simplest of commands or communication, some sort of hand signal that will eventually cause the dolphin to understand what you want it to do. And you correct me if I'm wrong here. And then they proceed to more complex hand signals, so that slowly the trainer and the dolphin, again with synchronicity, begin to effect in effect communicate with each other.
@@ -541,7 +541,7 @@ Yes, absolutely.
 Again, going back, how did you first decide to spin these things? I mean, you know, now that we hear about it, it's like, aha, simple concept. I understand that, but before that moment of discovery, it's not simple. It's not simple at all. So, how did you get there?
 
 [01:10:22] Doug Ruby:  
-Do you want me to talk about the dolphins a bit, or we've passed that?
+Do you want me to talk about the dolphins a bit, or are we past that?
 
 [01:10:26] Art Bell:  
 Well, in a way, I guess we're past that. Okay. But I mean, how did you get from the dolphins and the simplicity to the spinning?
@@ -718,7 +718,7 @@ Okay, well that that makes sense. I mean, if you tried to give a dolphin a hand 
 I've got the man who has figured out crop circles. The book he wrote is called The Gift: The Crop Circles Deciphered. He is a commercial airline pilot named Doug Ruby. He still flies, so we're not going to talk a lot about that aspect of his career because he would like to keep it, and you can't blame him. He flies the big planes, 737s and on up, and that's all we'll say about that. This man has got it, folks. I feel it, I know it, intuitively. I know it. It all makes sense. Crop circles are meant to be spun, to be rotated. Before you can understand them, you spin them. When you do, what you've got are the plans for a ship, a spaceship, a saucer. In the later crop circles, what you have are plans for the power plant, a power plant that would utilize energy that some call zero point. There are many, many names for it. Energy that is all about us. In a moment, I've got a surprise for you.
 
 [01:32:10] Art Bell:  
-Like a circle in a spiral, like a wheel within a wheel, never ending or beginning or some half-forgotten reel like the images you find in the windmills of your mind. The more I think about this, the synchronicities in themselves resonate with a gut feeling that he, my guest Doug Ruby, is exactly right. He has figured out crop circles. They are a message. Once again, I'm going to bring Doug back on the air. Doug, you there?
+Like a circle in a spiral, like a wheel within a wheel, never ending or beginning or some half-forgotten reel like the images you find in the windmills of your mind. The more I think about this, the synchronicities in themselves resonate with a gut feeling that he, my guest Doug Ruby, is exactly right. He has figured out crop circles. They are a message. Once again, I'm going to bring Doug back on the air. Doug, are you there?
 
 [01:32:43] Doug Ruby:  
 Yes, sir.
@@ -901,7 +901,7 @@ And I think we're on some kind of timeline. You feel that?
 Absolutely. We're about to enter a period of revelations, and part of that is, if you want to participate in, I mean, if we want to participate and have the light being, excuse me, beings of the light here, we're going to have to put place a lot more interest in these formations in the crop circles, and because what they want to do, and they're very polite and considerate folks, but they're not going to walk into your house unless they're invited. They're not going to come to this planet unless they're invited, and we have to invite them. And how you do that is you just say a little prayer and you invite them. Before you do that, you better understand what the information they're conveying, and that's what they're doing. And in giving us this time to decipher these formations, a bonding process will take place.
 
 [01:48:16] Art Bell:  
-All right, hold it right there, Doug. We'll be right back. Get a pencil and paper, everybody. When I come back, I'm going to tell you how to get my book, an autographed version of it. Time is short, and we'll tell you how to get a Doug's book as well.
+All right, hold it right there, Doug. We'll be right back. Get a pencil and paper, everybody. When I come back, I'm going to tell you how to get my book, an autographed version of it. Time is short, and we'll tell you how to get Doug's book as well.
 
 [01:49:56] Art Bell:  
 You know, you've got to wonder, and I bet my guest does. We're going to ask him why an airline pilot. Why would the gift, the understanding, the revelation, come to an airline pilot? Huh? Some people might say, well, you know, he flies. He probably looked down and saw these formations wrong. I asked him about that. At the altitude he flies, you know the big airplanes, you don't see them anyway. So that isn't where it came from. I wonder if he knows where it came from. We'll ask. And then we're going to go to the phones. So if you have questions, or you're as astonished as I am, and you just want to express that, you're welcome to call. My fax machine is burning up.
@@ -910,7 +910,7 @@ You know, you've got to wonder, and I bet my guest does. We're going to ask him 
 Back now to my guest, and I'm going to first ask Doug the question I promised to ask Doug. You're a pilot, commercial pilot, but that isn't where all this came from. And so, I guess my question is, what's your best guess? I mean, why you?
 
 [01:51:28] Doug Ruby:  
-Well, I think I was, and I don't mean to get flaky on the folks, but what I look back on, I think I was chosen. Maybe my lifestyle, what I've done in my life, way I've handled myself, and the other thing was is that I see is I think 3D. It doesn't matter if you turn me upside down or which way I can see things dimensionally immediately. In other words, I have a bird brain, and this has been a real attribute in dealing with this phenomena.
+Well, I think I was, and I don't mean to get flaky on the folks, but as I look back on it, I think I was chosen. Maybe my lifestyle, what I've done in my life, the way I've handled myself, and the other thing was is that I see is I think 3D. It doesn't matter if you turn me upside down or which way I can see things dimensionally immediately. In other words, I have a bird brain, and this has been a real attribute in dealing with this phenomena.
 
 [01:52:01] Art Bell:  
 I yeah, I guess different people have different talents. Doug, do you think there's anything in your background of flying that had anything at all to do with your ability to see this?
@@ -1045,7 +1045,7 @@ And I'm just reading off of this is from Colin Andrews, back of it here, and thi
 As a matter of fact, I believe that pilot signed a deposition. Now, interestingly, again on the one that we've just got on the internet, folks, was a brand new Stonehenge crop circle. If you're just tuning in, God, I hope you're not. Hope you've been listening. We've got it on our website right now, which is `www.artbell.com`. Now, if you look at this crop circle, you'll notice that there are tire tracks, not only in within the crop circle, but beyond it, indicating that the farmer had been doing work on that field, perhaps not even knowing that he was going right across this crop circle. Is that possible?
 
 [02:02:51] Doug Ruby:  
-What you see in there are they're called tram lines, and as I recall, they're about 60 feet separated by about 60 feet, and these are the way they irrigate their fields over there. Is they have these long metal structures on these wheels, and they'll go across two or three. And these tram lines are formed by the wheels. So they were in the field when the formation appeared.
+What you see in there are they're called tram lines, and as I recall, they're about 60 feet separated by about 60 feet, and these are the way they irrigate their fields over there. Is they have these long metal structures on these wheels, and they'll go across two or three of these. And these tram lines are formed by the wheels. So they were in the field when the formation appeared.
 
 [02:03:18] Art Bell:  
 Aha, he says. So that also gives us a manner then of measuring distance. Yes, it is. I've got you. All right, here we go. East of the Rockies, you are on the air with Doug Ruby. Hi.
@@ -1069,7 +1069,7 @@ I'm becoming an insomniac. There's so much information coming out here in the la
 I know
 
 [02:03:49] Caller 2 (Dan):  
-All the answers are just falling in the place here. I know, and the thing I wanted to ask Doug about is I think he has more here than a schematic, you know, for a new power system. I think he has keys to unlocking the consciousness of mankind here.
+All the answers are just falling into place here. I know, and the thing I wanted to ask Doug about is I think he has more here than a schematic, you know, for a new power system. I think he has keys to unlocking the consciousness of mankind here.
 
 [02:04:08] Doug Ruby:  
 That's absolutely correct. That this phenomena is is on a subconscious level also. It's affecting us.
