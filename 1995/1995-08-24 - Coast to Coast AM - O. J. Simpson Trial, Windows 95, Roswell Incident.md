@@ -2252,7 +2252,7 @@ Of course.
 [02:30:08] Caller 33:  
 Okay, they're running a trip over here to Roswell on the ninth of September.
 
-[02:30:15] Unknown Speaker 5:  
+[02:30:15] Caller 33:  
 To Roswell.
 
 [02:30:17] Art Bell:  
@@ -2621,7 +2621,7 @@ Exactly.
 [02:46:52] Art Bell:  
 Yeah.
 
-[02:46:53] Unknown Speaker 6:  
+[02:46:53] Unknown Speaker 5:  
 All
 
 [02:46:54] Art Bell:  
