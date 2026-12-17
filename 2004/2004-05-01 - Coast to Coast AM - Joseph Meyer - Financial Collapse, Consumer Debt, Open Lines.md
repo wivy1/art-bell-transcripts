@@ -25,7 +25,7 @@ Whereas other people who are more conspiratorial in mind, such as myself, were t
 [00:19:49] Art Bell:  
 I suppose I don't know. I listen. I've never been a big. I guess I don't jump to conspiracies as the first probable answer to a you know a puzzling question. I'm not saying they don't exist, and I'm sure they do. People conspire to do things all the time, but I tend not to jump to it as the first probable answer. You know, the most likely one is what I jump on. And this picture I've got up here, I really would urge you to go check it out. This is just a typical day, maybe a busy day. I don't know. You know, centered on Atlanta, and yeah, there's a lot of air traffic, of course, in Atlanta. But my God, take a look at the contrails across the south southeastern U.S. That's absolutely nothing short of incredible. I'm Art Bell. This is Coast to Coast AM.
 
-[00:20:51] Ross Mitchell:  
+[00:20:51] Ross Mitchell (recording):  
 Sign up for StreamLink at `www.coasttocoastam.com`, and you can hear tonight's show over and over and over.
 
 [00:22:22] Art Bell:  
@@ -745,11 +745,11 @@ Yes.
 [01:02:54] Art Bell:  
 Yes. And I'll tell you something, Joseph. It scared me, as I've rarely ever been scared in my life, I went by 40 miles of factories, nothing but non-stop factories. If I were to close my eyes and ignore the signs in Chinese, it could have been the industrial United States back in its heyday. I mean, there it was just commerce everywhere, 18-wheelers and factories and buzzing and commerce going on like crazy. And that was some number of years ago, Joseph. And I remember looking at my wife Ramona and saying, "This is unbelievable." And in the end, either we're going to figure a way to join with them, or they're going to run over us like yesterday's laundry. Listen, we've got a break here at the bottom of the hour, but we'll pick up on this when we get back. I'm Art Bell.
 
-[01:03:48] Ross Mitchell:  
+[01:03:48] Ross Mitchell (recording):  
 Can't believe what you're hearing? Listen to it again when you sign up for StreamLink at `www.coasttocoastam.com`. It's only 15 cents a day.
 
-[01:05:42] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:05:42] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:23] Art Bell:  
 It is. Tomorrow night, Bryan Sykes will be here. He's written a fascinating book. Actually, this goes back about six months ago when I began to try and get a Dr. Sykes on the program. He's written a book called Adam's Curse, and basically, it says the Y chromosome, you know, the guy chromosome, is a genetic ruin, and that men ultimately are doomed. And I've been working, massaging Bryan for about six months to get him on the air. Tomorrow night he'll be here, and there's always something, isn't there? There's just always something. And with Bryan Sykes, it's going to be goodbye to mankind. The underline the man part. Man, I'm still thinking Walmart is China's eighth largest trading partner.
@@ -1036,7 +1036,7 @@ No.
 [01:24:48] Art Bell:  
 No, it's not reality. It's not. And so the only way to step in the middle of that and ensure that jobs stay in America would be to virtually pass a law and say you can't send those jobs overseas. Which of course in turn would have the effect of driving a business out of business, right? Yes. So it's a sort of big conundrum, isn't it, Joseph? Stay in business. They have to do it, and when they do it, they cost American jobs. Listen, stay where you are. I really do want to continue with this discussion. I'm Art Bell. Joseph Meyer is my guest.
 
-[01:27:07] Ross Mitchell:  
+[01:27:07] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:49] Art Bell:  
@@ -1594,8 +1594,8 @@ You're right. You did see it.
 [02:08:16] Art Bell:  
 All right, hold on, Joseph. We're going to get to calls here shortly. So if you have a question for Joseph Meyer, this will be a good time. He does have a website. He's not selling a book, but he's got a website. `www.meyerassociates.com`. Let me do that again. And we've got a link up there for you. It's `www.meyerassociates.com`. So if you want to take a look, that's the way to do it. From the high desert in the middle of the night, where the shadows and Art Bell roam, this is Coast to Coast AM.
 
-[02:10:16] Ross Mitchell:  
-With Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[02:10:16] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:57] Art Bell:  
 And that's Sean Hogan. For those of you who haven't heard it and don't know, he's singing about us folks and this program, and it's actually a really nice song. Anyway, we're talking with Joseph Meyer, and you know I've got a couple of detectors here, like a lot of you. One of them's a BS detector, and that goes off a lot. And then over here I've got a truth detector, and that goes off a lot too. And as I listen to Joseph Meyer, the truth detector is just really pegging out. I mean, what we're hearing here sounds like the truth. Now you may make your own assessment of that, but I certainly have, and I'm hearing a lot of truth in what's going on with our economy right now. He'll be right back, and we're going to go to the phones. I don't know. There's just the ring of truth to it all. Once again, Joseph Meyer. Joseph, it's certainly nice to have you on this program. But as you mentioned, with what you have to say about what's going on with our economy, yes. Do you think that there will be a media position for you as sort of a I don't know. There's a lot of people on the air who have talk shows and things like that about our economy. But as you pointed out earlier, they're usually the types that are sort of cheerleaders. And I understand that. I understand why, for example, a president has to come out and say the basic underlying economy is sound. That's usually a required statement when it's not.
@@ -1816,7 +1816,7 @@ And we had very significant unemployment, and we knew it was a lot higher than t
 [02:30:06] Art Bell:  
 You know, I heard that, and that's consistent with the finest cooking show that you could see on TV. I mean, that's the Iron Chef at his best. From the high desert in the middle of the night, I'm Art Bell.
 
-[02:30:20] Ross Mitchell:  
+[02:30:20] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
 [02:31:43] Ross Mitchell:  
