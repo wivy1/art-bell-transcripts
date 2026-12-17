@@ -179,7 +179,7 @@ Thank you.
 Thank you.
 
 [00:16:57] Art Bell:  
-That's Linda Moulton Howe, and she reports on. Well, I don't have to tell you. You just heard it. We've got another new affiliate. I may have mentioned this a week ago, but I don't think they caught it. So let's do it for their benefit. It is KNRY-AM in Monterey, California, right down on Cannery Row. I guess that's KNRY, in Monterey, California, and I believe that brings our affiliates for this program to an incredible 82, 82 affiliates now, for Dreamland.
+That's Linda Moulton Howe, and she reports on. Well, I don't have to tell you. You just heard it. We've got another new affiliate. I may have mentioned this a week ago, but I don't think they caught it. So let's do it for their benefit. It is KNRY-AM in Monterey, California, right down on Cannery Row, I guess. That's KNRY in Monterey, California, and I believe that brings our affiliates for this program to an incredible 82, 82 affiliates now, for Dreamland.
 
 All right, coming up, Jim Deardorff and Celestial Teachings. And as I said a moment ago, and I want to say again right now, when- when we boil it all down, I believe that Jim teaches that though it may not be so, there is significant probability after all his years of research, that Jesus actually was, repeat, was an alien. Now, if this kind of thing specifically bothers you, if you are going to be unreasonably disturbed by it, I suggest you tune out. If you are interested in what the man has to say and will listen with an open mind, stay right where you are, because in just one moment, Jim Deardorff. You're listening to the CBC Radio
 
