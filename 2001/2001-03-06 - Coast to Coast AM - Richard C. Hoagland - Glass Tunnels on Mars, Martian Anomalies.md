@@ -8,16 +8,16 @@
 I just couldn't resist. Good morning, everybody. Those of you who are just joining us, there was an occurrence last night on Frasier. It's a comedy show, and what was said was well was said in the context of comedy, but last hour somebody called and said, "You know, Art, as you get older, you get to the point where you really don't want to take any crap anymore, and you don't, and you say what you want to say." And again, remember, folks, this was said in the context of comedy on the Frasier show. But Senator John Glenn made an appearance on the Frasier show, and he said, and I quote: "Back in those glory days, I was very uncomfortable when they asked us to say things that I didn't want to say and deny other things. Some people asked, you know, were you alone out there? We never gave the real answer, and yet we've seen things out there, strange things, but we know what we saw out there, and we couldn't really say anything. The bosses were scared of this; they were afraid of the War of the Worlds type stuff and about panic in the streets. And so we had to keep quiet. And now we only see these things in our nightmares, or maybe in the movies. And some of them are pretty close to being the truth." End quote. For a laugh, or is Senator John Glenn reviewing his life like a fine wine and beginning to say something that he never could say or would say before? It's worth thinking about. See Hoagland, as I said last night, many times with Richard, he has shown me photographs of things on the Moon and Mars and other planetoids and moons and things, and he said, "There, look at that-an obvious pair of clipping shears, you know." And I don't necessarily see it that way. A lot of times, I see rocks, sort of rocks. Then sometimes, when you look closer, you begin to see what's being described. But tonight, Richard has some photographs on the website. You can get there by going to my website. Just hold your cursor over What's New. No, no, no, wrong. Over Program, and go to tonight's guest info. There you will view the name Richard C. Hoagland, and immediately below it, the Glass Tunnels of Mars. Click on that. Now I tell you, ladies and gentlemen, there is something here that defies logical explanation. It appears to be some kind of tunnel. It certainly appears to be not a natural formation by any stretch of the imagination, nor would I say rocks. I'd say here Richard really has something. So we're going to be discussing this and a lot more tonight. But I think that you ought to have a head start on the website. You heard a man call last hour, and he said, "Wow, that really is weird." Well, it really is weird. So, here's one that goes way beyond the rock scenario, and your imagination is not challenged to see this. It's easy to see. So go take a look because we're going to be discussing it and the other photographs that are there as well. Now, Richard C. Hoagland has been an advisor to NASA and to Walter Cronkite during those years. He's an Angstrom Science Award winner, the medal, science medal, and he's been a friend for. You know, I was starting to consider that, like fine wine. Richard, how long has it been that we've known each other? Forever. Probably forever. So anyway, ten years. Ten, yeah, at least a decade, maybe over a decade. I don't know, long, long, long time. Anyway, you get what I was doing there at the top of the hour with fine wine, Frankie, and all the rest of it, and you know, as you get older, it's true. How old are you now?
 
 [00:05:00] Richard C. Hoagland:  
-Fifty-five.
+55.
 
 [00:05:01] Art Bell:  
-Oh, you're fifty-five too. We're both fifty-five, so then we can share this experience. By how much?
+Oh, you're 55 too. We're both 55, so then we can share this experience. By how much?
 
 [00:05:08] Richard C. Hoagland:  
 April.
 
 [00:05:09] Art Bell:  
-April. I'm June. Junior. I'm June seventeenth. No, but your attitudes do begin to change, and after a while, you get to the point where you would have exercised caution before. You say, "Oh, what the hell?"
+April. I'm June. Junior. I'm June 17th. No, but your attitudes do begin to change, and after a while, you get to the point where you would have exercised caution before. You say, "Oh, what the hell?"
 
 [00:05:25] Richard C. Hoagland:  
 Well, I'm kind of like the wrong person to talk to about this because I've never, ever been cautious.
@@ -26,7 +26,7 @@ Well, I'm kind of like the wrong person to talk to about this because I've never
 Yeah, you've got a point there. I guess I was talking about normal people.
 
 [00:05:35] Richard C. Hoagland:  
-You know, but you do have a point. There is a trend curve where people who you know get out of the system, you know, the Senate, the military, the Marines, the Navy, whatever, retire, have an independent means. They become more independent, and they look back and they kind of think about their life and the long view of history. And
+You know, but you do have a point. There is a trend curve where people who you know get out of the system, you know, the Senate, the military, the Marines, the Navy, whatever, retire, have an independent means. They become more independent, and they look back and they kind of think about their life and the long view of history. And-
 
 [00:05:57] Art Bell:  
 Yes,
@@ -44,7 +44,7 @@ I've known him thirty some years.
 Sir Arthur is definitely getting there.
 
 [00:06:29] Richard C. Hoagland:  
-Well, but he's
+Well, but he's-
 
 [00:06:30] Art Bell:  
 And he's off in Sri Lanka, contemplating his life like a fine wine.
@@ -74,7 +74,7 @@ So for him to say what he has finally now said, with Aldrin sitting there in Sri
 Why don't you tell everybody what Sir Arthur Clarke in fact said?
 
 [00:08:33] Richard C. Hoagland:  
-Let me go read it, and then we'll go back and we'll look at the actual chronology of how this all happened because this follows a pattern. There has been a series of events that our friend Arthur Clarke has been doing since September of last year, beginning with a piece in the London Times, an op-ed piece. But what he did a week ago Sunday, which was on the 25th, he said, and I'm going to quote accurately now. He says, "I'm fairly convinced that we have discovered life on Mars." I am fairly convinced we've discovered life on Mars. This was quoted by `Space.com` by a gentleman named Andrew Chaikin, who is the editor of their hard copy `Space.com` illustrated magazine that people may have seen on the newsstands. He went on in this meeting with Buzz Aldrin because Aldrin had apparently flown halfway around the world for you know some festivities there in Sri Lanka where Arthur, of course, lives. Arthur went on. There are some incredible photographs from the Jet Propulsion Laboratory, which to me are pretty convincing proof of the existence of large forms of life on Mars.
+Let me go read it, and then we'll go back and we'll look at the actual chronology of how this all happened because this follows a pattern. There has been a series of events that our friend Arthur Clarke has been doing since September of last year, beginning with a piece in the London Times, an op-ed piece. But what he did a week ago Sunday, which was on the 25th, he said, and I'm going to quote accurately now. He says, "I'm fairly convinced that we have discovered life on Mars." I am fairly convinced we've discovered life on Mars. This was quoted by `space.com` by a gentleman named Andrew Chaikin, who is the editor of their hard copy `space.com` illustrated magazine that people may have seen on the newsstands. He went on in this meeting with Buzz Aldrin because Aldrin had apparently flown halfway around the world for you know some festivities there in Sri Lanka where Arthur, of course, lives. Arthur went on. There are some incredible photographs from the Jet Propulsion Laboratory, which to me are pretty convincing proof of the existence of large forms of life on Mars.
 
 [00:09:45] Art Bell:  
 Large forms of life on Mars.
@@ -122,7 +122,7 @@ Yeah, the orbit at 22,300 is called the Clarke Belt after Arthur C.
 And you're right; he's been very conservative. So a statement of this magnitude, large life on Mars, is not to be ignored. He's referring to photographs, maybe like the ones that you've got on the website, right?
 
 [00:11:34] Richard C. Hoagland:  
-Well, it's not maybe. This is where you have to go back in history a tad, because if you go to his previous statements, let's go to the one in September of nineteen of two thousand. On September sixteenth, in the London Times, which is not your average rag, Arthur was doing a piece called "How I Helped Save Star Trek." It turned out to forecast the future, and he goes on about how you know science fiction and things have pointed to a probable future, and there's a lot of seeming fantasy which has become fact. And science fiction is probably best known for the general prediction of space travel, even if most of the details were wrong.
+Well, it's not maybe. This is where you have to go back in history a tad, because if you go to his previous statements, let's go to the one in September of nineteen- of 2000. On September 16th, in the London Times, which is not your average rag, Arthur was doing a piece called "How I Helped Save Star Trek." It turned out to forecast the future, and he goes on about how you know science fiction and things have pointed to a probable future, and there's a lot of seeming fantasy which has become fact. And science fiction is probably best known for the general prediction of space travel, even if most of the details were wrong.
 
 [00:12:17] Art Bell:  
 Yes.
@@ -170,22 +170,19 @@ Suddenly, out of nowhere, we suddenly get all these images, and the most extraor
 Yeah, it's a lot to look through.
 
 [00:15:02] Richard C. Hoagland:  
-Oh, fifty, sixty thousand, sure is. So we went on the show, you know, with Mike holding court, and we asked for people to help. Well, they started sending in various, you know, images. Take a look at this. Take a look at that. I went through hundreds myself for a couple, three weeks until I had to basically move Enterprise. And one of the images I found was this damn thing that looks like a glass tunnel, the thing that Arthur calls the glass worm, and we published it on June seventh of last year on Enterprise. The next data point is that Arthur, in his op-ed piece, makes mention of this glass worm. Then comes December, and in December he was doing an event at the Pasadena City College for the Planetary Society, and Lou Friedman, who runs the place, at the end asked Sir Arthur, by satellite from Sri Lanka, to make a few comments. Well, here's how Arthur surprised Friedman. Quote: "I'm still waiting for an explanation of that extraordinary glass worm on Mars. How big is it? It's one of the most incredible images that have ever come from space, and there has been no official comments on it whatsoever." So this is getting more interesting because he's ratcheting up the ante. So finally, as of last Sunday, when he's sitting there with Aldrin, he basically comes right out and says, "There's life on Mars," and he says there are incredible photographs. Have a look at them. I don't see any other interpretation.
+Oh, 50,000, 60,000, sure is. So we went on the show, you know, with Mike holding court, and we asked for people to help. Well, they started sending in various, you know, images. Take a look at this. Take a look at that. I went through hundreds myself for a couple, three weeks until I had to basically move Enterprise. And one of the images I found was this damn thing that looks like a glass tunnel, the thing that Arthur calls the glass worm, and we published it on June 7th of last year on Enterprise. The next data point is that Arthur, in his op-ed piece, makes mention of this glass worm. Then comes December, and in December he was doing an event at the Pasadena City College for the Planetary Society, and Lou Friedman, who runs the place, at the end asked Sir Arthur, by satellite from Sri Lanka, to make a few comments. Well, here's how Arthur surprised Friedman. Quote: "I'm still waiting for an explanation of that extraordinary glass worm on Mars. How big is it? It's one of the most incredible images that have ever come from space, and there has been no official comments on it whatsoever." So this is getting more interesting because he's ratcheting up the ante. So finally, as of last Sunday, when he's sitting there with Aldrin, he basically comes right out and says, "There's life on Mars," and he says there are incredible photographs. Have a look at them. I don't see any other interpretation.
 
 [00:16:37] Art Bell:  
 Yes,
 
 [00:16:37] Richard C. Hoagland:  
-But large forms of life.
+But large forms of life on Mars.
 
 [00:16:39] Art Bell:  
-Large. That's the key. Large forms of life. Now, I thought originally, well, he's referring to the microbial life that they claim to have discovered in the meteorite and the crystalline formations, all the rest of it. That would be common to life here on Earth, but obviously not. Large form of life. Large form of life is very, very different.
+Large forms. That's the key. Large forms of life. Now, I thought originally, well, he's referring to the microbial life that they claim to have discovered in the meteorite and the crystalline formations, all the rest of it. That would be common to life here on Earth, but obviously not. Large form of life. Large form of life is very, very different.
 
 [00:16:58] Richard C. Hoagland:  
-Now, when we come back, we're going to kind of parse what he said because Arthur is a very sharp guy. He's also a wordsmith like you and I. He knows how to use the English language, so he's saying exactly what he means. But what he means is extraordinary at several different levels. It's not just a simple statement. I mean, imagine this: if he is saying there are large forms of life on Mars, does he mean large forms of life there now?
-
-[00:17:28] Richard C. Hoagland:  
-Well, he didn't say fossils.
+Now, when we come back, we're going to kind of parse what he said because Arthur is a very sharp guy. He's also a wordsmith like you and I. He knows how to use the English language, so he's saying exactly what he means. But what he means is extraordinary at several different levels. It's not just a simple statement. I mean, imagine this: if he is saying there are large forms of life on Mars, does he mean large forms of life there now? Well, he didn't say fossils.
 
 [00:17:30] Art Bell:  
 He didn't quantify that one.
@@ -209,7 +206,7 @@ Well, I was watching it.
 Why?
 
 [00:17:43] Richard C. Hoagland:  
-Well, I was
+Well, I was thinking about it.
 
 [00:17:44] Art Bell:  
 That's right. That's right. You had seen it live. So, what did you think?
@@ -389,13 +386,13 @@ Well, we'll see what they say because no matter what they say, it'll be more con
 Yeah, of course. So it'll be interesting. All right, now look, I want to turn for a second to this major- the major, the glass tunnel of Mars revisited. Talk to me about what I'm seeing here, folks. Go to the website and take a look along with me here, because this is an astounding picture. This is not rocks. There's no way this is rocks. How, Richard? How long is this thing?
 
 [00:26:33] Richard C. Hoagland:  
-Okay, this is one of the questions that Arthur asked because you know Malin doesn't do a very good job of tabulating his data, but we put on the web. And if you go to you know the program area of our site tonight and go over to the glass image line and click on that, you'll see a whole series of images that I uploaded to Keith earlier this evening while Frasier was in the background. That's why I was watching Frasier. I wanted something in the background while I was doing this grunt work.
+Okay, this is one of the questions that Arthur asked because you know Malin doesn't do a very good job of tabulating his data, but we put on the web. And if you go to you know the program area of Art's site tonight and go over to the glass image line and click on that, you'll see a whole series of images that I uploaded to Keith earlier this evening while Frasier was in the background. That's why I was watching Frasier. I wanted something in the background while I was doing this grunt work.
 
 [00:26:58] Art Bell:  
 Well, it was odd that I saw it, did all the emails, and then called you, and you said I saw it. It was weird.
 
 [00:27:05] Richard C. Hoagland:  
-Well, I got to tell you something here. I actually do watch Frasier, and I watch a few other things to keep track of what's going on in the country. You can't talk to people unless you know what people are interested in. I just wish I had had a heads up that Glenn was going to be on. Anyway, if you go to this image, we call it the Glass Tunnels of Mars revisited because we published this on the seventh of June last year.
+Well, I got to tell you something here. I actually do watch Frasier, and I watch a few other things to keep track of what's going on in the country. You can't talk to people unless you know what people are interested in. I just wish I had had a heads up that Glenn was going to be on. Anyway, if you go to this image, we call it the Glass Tunnels of Mars revisited because we published this on the 7th of June last year.
 
 [00:27:27] Art Bell:  
 Right. Right. Revisited. All right. But again,
@@ -449,7 +446,7 @@ And it's out under what used to be the ancient northern ocean of Mars. Remember,
 Right.
 
 [00:29:14] Richard C. Hoagland:  
-That back when Mars had oceans and atmosphere and was warm and wet, as the geologists term it would have been like San Francisco would have been sitting on a peninsula, surrounded by water on two if not three sides. And so I started looking under this ocean. And the reason I did that is because the sediments under oceans are very soft, and when they dry out, they blow away. And my theory was that if there was interesting stuff that had been built under the ocean, if the ocean levels had risen and fallen like they have in the Aegean Sea, for instance, here on Earth, that there might be better preserved archaeology ruins out under those sediments than on dry land, which was closed for a very long time,
+That back when Mars had oceans and atmosphere and was warm and wet, as the geologists term it would have been like San Francisco would have been sitting on a peninsula, surrounded by water on two if not three sides. And so I started looking under this ocean. And the reason I did that is because the sediments under oceans are very soft, and when they dry out, they blow away. And my theory was that if there was interesting stuff that had been built under the ocean, if the ocean levels had risen and fallen like they have in the Aegean Sea, for instance, here on Earth, that there might be better preserved archaeology ruins out under those sediments than on dry land, which has been exposed for a very long time.
 
 [00:30:01] Art Bell:  
 Right?
@@ -509,7 +506,7 @@ Yes. It looked like it was the car, the transport system stuck in the tube, aban
 Oh man, I'm not sure I can make that big a leap. It does. There's certainly you're right about the glint, but I couldn't make the leap to say it's probably some sort of transport stuck in there.
 
 [00:31:52] Richard C. Hoagland:  
-But if you're looking at this as a transportation network, and the reason I was
+But if you're looking at this as a transportation network, and the reason I was-
 
 [00:31:57] Art Bell:  
 You think you could imagine that, Richard?
@@ -527,7 +524,7 @@ Of Cydonia, nine new images he'd been sitting on for two years.
 Yes. Oh yes.
 
 [00:32:17] Richard C. Hoagland:  
-There's a close-up image of the fort. Now, on the old images, there was this black line, straight as an arrow, extending for a couple of fort widths out toward the Face to the east. On the new image that Malin released, in the bottom of that that line, which was dark because of the sun angles on the old Viking data.
+There's a close-up image of the fort. Now, on the old images, there was this black line, straight as an arrow, extending for a couple of fort widths out toward the Face to the east. On the new image that Malin released, in the bottom of that line, which was dark because of the sun angles on the old Viking data.
 
 [00:32:40] Art Bell:  
 Yes.
@@ -539,7 +536,7 @@ The sun was high enough you could see to the bottom of that trench, and the same
 With regard to the whole snake or tunnel and ribbing itself, I have to ask an obvious question: Scientists say there was once much water on Mars, much water in this place. In fact, on Mars, why is a person not to imagine that? Yes, it's highly unusual. Yes, it doesn't look natural, but with erosion, as water was leaving Mars, some weird stuff happened, and somehow, this was made.
 
 [00:33:24] Richard C. Hoagland:  
-Well, but you have to
+Well, but you have to come up with it.
 
 [00:33:25] Art Bell:  
 By water, by erosion, by whatever.
@@ -593,7 +590,7 @@ Entropy is taking over.
 Sure.
 
 [00:34:58] Richard C. Hoagland:  
-There's no volcanic activity. There's no rain. There's no sedimentation. There's no plate tectonics. There's no building new mountains. It's all being ground down. So the reason this thing is well preserved and the glass still looks like glass is because up until recently, and that's maybe a few thousand years. It was
+There's no volcanic activity. There's no rain. There's no sedimentation. There's no plate tectonics. There's no building new mountains. It's all being ground down. So the reason this thing is well preserved and the glass still looks like glass is because up until recently, and that's maybe a few thousand years. It was-
 
 [00:35:16] Art Bell:  
 Buried.
@@ -632,7 +629,7 @@ You know, it seems to go clearly into the ground,
 Doesn't it?
 
 [00:36:14] Art Bell:  
-Yeah, clearly into the ground, just like
+Yeah, clearly into the ground, just like-
 
 [00:36:16] Richard C. Hoagland:  
 It forks. Notice at the north there,
@@ -641,7 +638,7 @@ It forks. Notice at the north there,
 Like a tunnel within a tunnel.
 
 [00:36:20] Richard C. Hoagland:  
-Yep, yep, and it appears to be a portion exhumed by a process of erosion of the softer sediments. Now, in ten million years or however long it takes for New York to disappear, if aliens came to Earth and somehow the Earth had lost its atmosphere and its oceans and it was like Mars,
+Yep, yep, and it appears to be a portion exhumed by a process of erosion of the softer sediments. Now, in 10 million years or however long it takes for New York to disappear, if aliens came to Earth and somehow the Earth had lost its atmosphere and its oceans and it was like Mars,
 
 [00:36:39] Art Bell:  
 Yes,
@@ -662,16 +659,16 @@ And they might remain through those millions of years.
 As the sediments eroded, as the wind blew them away.
 
 [00:36:58] Art Bell:  
-Oh no! It's obvious, Richard. You would see the remains
+Oh no! It's obvious, Richard.
 
 [00:37:00] Richard C. Hoagland:  
-Of the man-made structures eventually sticking up.
+You would see the remains of the man-made structures eventually sticking up.
 
 [00:37:03] Art Bell:  
 So by the way, the picture just to the left of the main picture. It looks mildly pornographic. Oh, we got a. Well, doesn't it?
 
 [00:37:13] Richard C. Hoagland:  
-Oh, that'll get ten million hits.
+Oh, that'll get 10 million hits.
 
 [00:37:15] Art Bell:  
 We got. We got a break right here. It does. Take a look. You tell me.
@@ -707,7 +704,7 @@ Sure.
 And the thing that struck me and has struck other observers is in his projected budget, the president has set aside something like a trillion dollars for contingencies. Now, what would you think a manned mission to Mars would fall under?
 
 [00:40:57] Art Bell:  
-Well, I don't know. I guess that might be at a time when they're actually cutting funds for earthquake assistance.
+Well, I don't know. I guess that might be a connection. At a time when they're actually cutting funds for earthquake assistance.
 
 [00:41:03] Richard C. Hoagland:  
 Yes, you notice in Seattle the whole FEMA program,
@@ -716,7 +713,7 @@ Yes, you notice in Seattle the whole FEMA program,
 Yeah,
 
 [00:41:05] Richard C. Hoagland:  
-Which saved a lot of people's lives, are slashing in 25, measly $25 million, but they want us to reserve a trillion for contingencies and he's been very vague about what he means by that. If you were going to, as again, this time-release aspirin drip drip model that I keep coming back to, if there is a game plan here, a la Brookings, let's go to good old Brookings, okay?
+Which saved a lot of people's lives, are slashing a measly $25 million, but they want us to reserve a trillion for contingencies and he's been very vague about what he means by that. If you were going to, as again, this time-release aspirin drip drip model that I keep coming back to, if there is a game plan here, a la Brookings, let's go to good old Brookings, okay?
 
 [00:41:30] Art Bell:  
 May I ask a question just before you go to Brookings? Because we talked about that. I want to talk about Brookings, but I have a question for you, Richard. If we made a decision, a Kennedy-esque type decision today to go to Mars,
@@ -740,7 +737,7 @@ Crossfire.
 Yes,
 
 [00:42:13] Richard C. Hoagland:  
-They wanted me to do Crossfire to represent the reasons for going to Mars. They didn't call NASA, didn't call somebody from the White House. They called Dick Hoagland, and Hoagland at that moment happened to be in the middle of Yosemite, about as far away from a television studio as you can possibly get. So I couldn't do the show. But the president wanted to initiate a Moon Mars program, and to within you know ten fifteen years get to Mars.
+They wanted me to do Crossfire to represent the reasons for going to Mars. They didn't call NASA, didn't call somebody from the White House. They called Dick Hoagland, and Hoagland at that moment happened to be in the middle of Yosemite, about as far away from a television studio as you can possibly get. So I couldn't do the show. But the president wanted to initiate a Moon Mars program, and to within, you know, 10, 15 years get to Mars.
 
 [00:42:41] Art Bell:  
 If all our boosters are toast, our big boosters, the Saturns-they're all toast and rusted down.
@@ -758,13 +755,13 @@ You would involve the Russians. They have the big Energia boosters, which still 
 That's true.
 
 [00:43:04] Richard C. Hoagland:  
-And you would modularize it. You would use nuclear power, and there is a whole brand new concept called MHD, which has been publicized over the last year or so, put out by one of the former astronauts, Chang Diaz, I believe, where you basically run electric current through a plasma and generate a very high thrust, and all you need is a very large amount of electricity to do this, and you can be in Mars within a few months, and of course, the way to do it is nuclear power. You put nuclear reactors in orbit, you hook them to these MHD rocket engines, which are not chemical; they're plasmas. They're approaching fusion, but they're not fusion.
+And you would modularize it. You would use nuclear power, and there is a whole brand new concept called MHD, which has been publicized over the last year or so, put out by one of the former astronauts, Chang-Díaz, I believe, where you basically run electric current through a plasma and generate a very high thrust, and all you need is a very large amount of electricity to do this, and you can be in Mars within a few months, and of course, the way to do it is nuclear power. You put nuclear reactors in orbit, you hook them to these MHD rocket engines, which are not chemical; they're plasmas. They're approaching fusion, but they're not fusion.
 
 [00:43:44] Art Bell:  
 Right.
 
 [00:43:45] Richard C. Hoagland:  
-And you, I mean, all of this has been quietly being dripped out over the websites and MSNBC, and
+And you, I mean, all of this has been quietly being dripped out over the websites and MSNBC, and-
 
 [00:43:51] Art Bell:  
 So we could do it. We could do it.
@@ -782,13 +779,13 @@ Well, given that we have the surpluses we're projecting, and given we have a tri
 Half a trillion,
 
 [00:44:10] Richard C. Hoagland:  
-But
+But-
 
 [00:44:10] Art Bell:  
 Half a contingency.
 
 [00:44:11] Richard C. Hoagland:  
-But that was the high side. In fact, the NASA at time didn't want to go to Mars. They did everything they could to shoot the president down, and the core of this palace revolt inside NASA to basically get rid of the Mars option, the Mars idea, was headed by a group of people out of all places the Johnson Space Center. There's a very interesting thing which has happened in the last few days, which you probably haven't noticed because nobody would. But the president directed, and Goldin followed, with the removal of the head of the Johnson Space Center, George Abbey, who was one of the people who led the palace coup against George's father, you know, over ten years ago. And it looked to me, and it looked to some other observers, as if this was preparing the way for a Mars initiative, if and when they decide to publicly decide we're going to go to Mars. So we come back to the numbers. Okay.
+But that was the high side. In fact, the NASA at that time didn't want to go to Mars. They did everything they could to shoot the president down, and the core of this palace revolt inside NASA to basically get rid of the Mars option, the Mars idea, was headed by a group of people out of all places the Johnson Space Center. There's a very interesting thing which has happened in the last few days, which you probably haven't noticed because nobody would. But the president directed, and Goldin followed, with the removal of the head of the Johnson Space Center, George Abbey, who was one of the people who led the palace coup against George's father, you know, over ten years ago. And it looked to me, and it looked to some other observers, as if this was preparing the way for a Mars initiative, if and when they decide to publicly decide we're going to go to Mars. So we come back to the numbers. Okay.
 
 [00:45:08] Art Bell:  
 Well, if we use the newer fast, if we use the new technology, the faster, cheaper methods, and we really went for it, what do you think?
@@ -806,7 +803,7 @@ He went around NASA to Los Alamos in California, and got a guy named Dr. Lowell 
 Gotcha.
 
 [00:46:10] Richard C. Hoagland:  
-And Lowell's proposal would come in at around 10 billion in 1989 dollars, compared to 500 billion from NASA.
+And Lowell's proposal would come in at around $10 billion in 1989 dollars, compared to $500 billion from NASA.
 
 [00:46:20] Art Bell:  
 Wow.
@@ -836,7 +833,7 @@ Of delicate leaks leading up to the ultimate NASA announcement. Oh my God, Arthu
 There might be life on Mars. Do you now, Arthur, did not quantify what he meant by large life in the sense that is it current large life or is it an old ancient civilization large life?
 
 [00:47:12] Richard C. Hoagland:  
-And thereby hangs the sixty-four billion dollar tale.
+And thereby hangs the $64 billion tale.
 
 [00:47:16] Art Bell:  
 Well,
@@ -890,7 +887,7 @@ Okay, it says the title of it is "Clarke Confirms Enterprise July 18th Biologica
 Okay.
 
 [00:48:56] Richard C. Hoagland:  
-It's a graphically prepared with the images in it. Huh? Find it?
+It's a graphic we prepared with the images in it. Huh? Find it?
 
 [00:49:07] Art Bell:  
 No. No. I see one that. Okay, one says shell edges.
@@ -947,7 +944,7 @@ Yes, yes, yes.
 And I got to thinking, and this was you know just kind of free association. Suppose on Mars, like on Earth, you had a dinosaur epoch. Remember, there used to be very big guys walking around here.
 
 [00:51:26] Art Bell:  
-Well, that's
+Well, that's-
 
 [00:51:27] Richard C. Hoagland:  
 They're no longer here, are they?
@@ -965,7 +962,13 @@ All right, I might be willing to buy this. It's smaller than. But coming back to
 Yes,
 
 [00:52:09] Art Bell:  
-Then you could either speculate ancient or present. And if it was present, it obviously could not be above ground. In other words, our pictures are good enough. We would see life, present, current, large life. We would see it. There's no absolutely. So then, the only thing you can imagine is that if there is life remaining on Mars, large life, it would have to be under the surface, wouldn't it?
+Then you could either speculate ancient or present. And if it was present, it obviously could not be above ground. In other words, our pictures are good enough. We would see life, present, current, large life. We would see it. There's no question.
+
+[00:52:26] Richard C. Hoagland:  
+Absolutely.
+
+[00:52:26] Art Bell:  
+So then, the only thing you can imagine is that if there is life remaining on Mars, large life, it would have to be under the surface, wouldn't it?
 
 [00:52:36] Richard C. Hoagland:  
 Yeah, unless it pokes through. I mean, you know, worms. When you water your lawn, you get earthworms, right? They have to come up for air, but there's no air on Mars.
@@ -977,7 +980,7 @@ Right.
 No, anything on Mars.
 
 [00:52:45] Art Bell:  
-Well, that that would encourage beings like ourselves to go underground.
+Well, that would encourage beings like ourselves to go underground.
 
 [00:52:48] Richard C. Hoagland:  
 That's right. So we're looking at these things. We put this on the web and we raise the suggestion that maybe we were looking at something biological, very long time in the past, ancient, a fossil or fossils, and we have several examples.
@@ -1016,13 +1019,13 @@ Well, I have a channel separately, and I don't want to upstage anything you have
 No, you go right. I suggested this to you a few days ago on the phone. I said you go ahead and communicate directly with him or whatever channel you've got. So I think that's a really good idea.
 
 [00:55:48] Richard C. Hoagland:  
-We'll let everyone know what we find out. But see, this raises a lot of other implications that I'm sure that most people listening to us tonight and thinking that we have both gone completely off the beam are going to think about because they don't have the background, the database. And I'll put it very succinctly: If Arthur C. Clarke, my dear friend of 30 plus years, is actually saying large forms of life on Mars tonight, that raises a profound problem for the environment of Mars that exists there tonight. That NASA has given us over the last 40 years with all these separate missions, and unless we resolve that ambiguity, it's going to remain in the air. And if you go to our website, if you go to `enterprisemission.com`, you will scan down. The second item on the main page is an item we call "Sir Arthur Raises the Ante." We have a very full article with lots of references and graphs and pictures and background, tracking basically the history of Mars that we think we know, all on NASA, versus the Mars that would have to exist if Arthur's talking about big lifeforms there tonight.
+We'll let everyone know what we find out. But see, this raises a lot of other implications that I'm sure that most people listening to us tonight and thinking that we have both gone completely off the beam are going to think about because they don't have the background, the database. And I'll put it very succinctly: If Arthur C. Clarke, my dear friend of 30 plus years, is actually saying large forms of life on Mars tonight, that raises a profound problem for the environment of Mars that exists there tonight. That NASA has given us over the last 40 years with all these separate missions, and unless we resolve that ambiguity, it's going to remain in the air. And if you go to our website, if you go to `enterprisemission.com`, you will scan down. The second item on the main page is an item we call "Sir Arthur Raises the Ante." We have a very full article with lots of references and graphs and pictures and background, tracking basically the history of Mars that we think we know, à la NASA, versus the Mars that would have to exist if Arthur's talking about big life forms there tonight.
 
 [00:57:00] Art Bell:  
-All right, I'll hold it right there. You're absolutely correct. I mean, the only way you're going to get the American people to pony up the billions of dollars, however many hundreds of billions it would be to go to Mars, the only way you're going to get them to do that is to convince them that we have a real reason to go. And what would that be? Well, a living thing would do
+All right, I'll hold it right there. You're absolutely correct. I mean, the only way you're going to get the American people to pony up the billions of dollars, however many hundreds of billions it would be to go to Mars, the only way you're going to get them to do that is to convince them that we have a real reason to go. And what would that be? Well, a living thing would do it.
 
 [00:58:22] Ross Mitchell:  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:58:56] Art Bell:  
 Ah, now that would be a ride, wouldn't it? How about that? Do you want to go to Mars in our lifetimes? Hasn't seemed possible until recently, has it? But maybe with the new discoveries and some of the things being said, well, maybe just maybe we're going to get to take that ride. Back now to the mountains of New Mexico in the dark of night, Richard C. Hoagland. Richard, here we are once again.
@@ -1079,10 +1082,16 @@ Yes,
 He really is a kind of a stick in the mud scientist, hewing the NASA line very closely all these years. So when you look at it from that perspective, what has been the major discussion, apart from on this show, about life on Mars for the last decade or so. Certainly since 1996, when NASA had the so-called Mars Rock press conference.
 
 [01:02:24] Art Bell:  
-Microbial.
+Microbial life.
 
 [01:02:25] Richard C. Hoagland:  
-Little guys. Yes. Tiny guys. So in that context, when he says large forms of life, he means bigger than a microbe. Now, in order to be seen from orbit, even Malin's camera, you got to be a lot bigger than a microbe.
+Little guys.
+
+[01:02:26] Art Bell:  
+Yes.
+
+[01:02:27] Richard C. Hoagland:  
+Tiny guys. So in that context, when he says large forms of life, he means bigger than a microbe. Now, in order to be seen from orbit, even Malin's camera, you got to be a lot bigger than a microbe.
 
 [01:02:41] Art Bell:  
 Oh, absolutely.
@@ -1112,7 +1121,7 @@ If that's true, then there will be all kinds of interesting connections that we 
 Here's a really good place to talk about Brookings, isn't it?
 
 [01:05:06] Richard C. Hoagland:  
-Yeah, because Brookings in 1959, which was this official NASA study, commissioned of some of the most prestigious scientists and you know anthropologists and paleontologists and law experts and business people, then I mean they brought in everybody but the kitchen sink to kind of sit down in a room once a month for a year and tell them how to design a space program. And there was one section in this report, which we happen to have a copy of, called the implications of extraterrestrial life. And in that section, and I again was discussing this with Bassett over the weekend, there is a remarkable phrase. It talks about how it is not possible that NASA will meet extraterrestrial life forms before twenty years. And I looked at that again anew in the last few days. After you know talking about it on your show and putting on the web and publishing it in Monuments, you know, over the last decade or so, and I got to thinking: How did the authors of Brookings, NASA, the chief contractor, how did they know it would not be before twenty years that we would meet extraterrestrial lifeforms? The only way I'm arguing that one could know that is if you knew where they were, i.e., on Mars, and you were projecting the rate at which your technology, i.e., rocket power and space ships and all that,
+Yeah, because Brookings in 1959, which was this official NASA study, commissioned of some of the most prestigious scientists and you know anthropologists and paleontologists and law experts and business people, then I mean they brought in everybody but the kitchen sink to kind of sit down in a room once a month for a year and tell them how to design a space program. And there was one section in this report, which we happen to have a copy of, called the implications of extraterrestrial life. And in that section, and I again was discussing this with Bassett over the weekend, there is a remarkable phrase. It talks about how it is not possible that NASA will meet extraterrestrial life forms before twenty years. And I looked at that again anew in the last few days. After you know talking about it on your show and putting on the web and publishing it in Monuments, you know, over the last decade or so, and I got to thinking: How did the authors of Brookings, NASA, the chief contractor, how did they know it would not be before twenty years that we would meet extraterrestrial life forms? The only way I'm arguing that one could know that is if you knew where they were, i.e., on Mars, and you were projecting the rate at which your technology, i.e., rocket power and space ships and all that,
 
 [01:06:39] Art Bell:  
 Might be able to get there,
@@ -1127,7 +1136,7 @@ All right, but twenty years. The basic central tenet of the Brookings report was
 Oh, it's the classic, right, Jack Nicholson line.
 
 [01:07:05] Art Bell:  
-Okay, so
+Okay, so-
 
 [01:07:06] Richard C. Hoagland:  
 If you find it, you must hide it because they can't take it.
@@ -1160,7 +1169,7 @@ Well, in the Brookings document, there is a major section dealing with the relig
 Sure,
 
 [01:08:02] Richard C. Hoagland:  
-But here's what
+But here's what-
 
 [01:08:03] Art Bell:  
 For good reason. For good reason is what I'm saying.
@@ -1172,7 +1181,7 @@ Well, I would say that 30 years ago too, but in the document, it strongly recomm
 Right?
 
 [01:08:19] Richard C. Hoagland:  
-And it also discussed programs of public education and conditioning, which of course is back to Hoagland and his conspiracy theory number one: that we have been prepared by friends of mine like Gene Roddenberry, Steven Spielberg, Arthur Clarke, Stanley Kubrick, etc. Over a generation, that twenty years represented in the document are a generation. What was it Max Planck said, the famous physicist? He said, "New ideas in science don't take place because you know I'm paraphrasing. Old folks basically get new ideas. It's because the old folks simply die off."
+And it also discussed programs of public education and conditioning, which of course is back to Hoagland and his conspiracy theory number one: that we have been prepared by friends of mine like Gene Roddenberry, Steven Spielberg, Arthur Clarke, Stanley Kubrick, etc. Over a generation, that 20 years represented in the document, Art, a generation. What was it Max Planck said, the famous physicist? He said, "New ideas in science don't take place because you know I'm paraphrasing. Old folks basically get new ideas. It's because the old folks simply die off."
 
 [01:09:01] Art Bell:  
 Yes.
@@ -1187,7 +1196,7 @@ Well, because then it probably seemed far enough away to pick,
 Or maybe that was part of the plan.
 
 [01:10:07] Art Bell:  
-Well, maybe
+Well, maybe.
 
 [01:10:08] Richard C. Hoagland:  
 Some comments are part of the plan.
@@ -1196,7 +1205,7 @@ Some comments are part of the plan.
 Richard, Bill in Hawaii, beautiful place, asks: the tubes that you're referring to really do look exceptionally cool. However, couldn't they? You said glass. Couldn't they as easily be ice with that kind of reflectivity?
 
 [01:10:30] Richard C. Hoagland:  
-Well, the problem with ice is you have to look at where they're located. They're at about forty degrees north latitude, just about the same latitude as Cydonia. And in the summer, the temperatures on the ground get well above the freezing point: fifty, sixty, seventy degrees. And the ice would melt, and there's no way you could get ice to reform on those spars. In other words, if there's not something laterally that you know makes a coherent tube,
+Well, the problem with ice is you have to look at where they're located. They're at about forty degrees north latitude, just about the same latitude as Cydonia. And in the summer, the temperatures on the ground get well above the freezing point: 50, 60, 70 degrees. And the ice would melt, and there's no way you could get ice to reform on those spars. In other words, if there's not something laterally that you know makes a coherent tube,
 
 [01:10:56] Art Bell:  
 Yes,
@@ -1205,7 +1214,7 @@ Yes,
 You're not going to get ice once it melts. It's a good idea, but no cigar. No, the reason I pick glass- I mean, I didn't pick glass just out of you know thin air. If you look at the pictures, you'll see that they're translucent. What happens to glass in a desert, Art? If you start out with nice clear glass, what happens in a desert?
 
 [01:11:15] Art Bell:  
-Well, with the wind and with the sand blowing, of course, it gets scarred up.
+Well, with the wind and with the sand blowing, of course, it gets scoured up.
 
 [01:11:19] Richard C. Hoagland:  
 Blasted.
