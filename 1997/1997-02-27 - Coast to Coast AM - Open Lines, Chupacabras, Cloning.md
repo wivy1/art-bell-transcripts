@@ -2762,7 +2762,7 @@ You know the story, JJ, is that the chupacabra, whatever it is, has been taken t
 Yeah. as a matter of fact, when you reported that last night, I was one of the good people that did not call up and harass. I'm sorry.
 
 [02:32:46] Art Bell:  
-Not give those call letters on the air. I promised the guy they went nuts all.
+I did not give those call letters on the air. I promised the guy they went nuts all.
 
 [02:32:50] Caller 64 (JJ):  
 I'm sorry. I'm sure you pushed the button on that.
