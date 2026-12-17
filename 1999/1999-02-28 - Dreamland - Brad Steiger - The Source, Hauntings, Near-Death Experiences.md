@@ -1630,4 +1630,4 @@ Good night.
 That's it, folks. We're out of time. So until next Sunday on Dreamland, or during the week on Coast. I'm Art Bell from the High Desert near Dreamland. Good night.
 
 [02:46:31] Dreamland announcer:  
-This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not lost. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
+This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
