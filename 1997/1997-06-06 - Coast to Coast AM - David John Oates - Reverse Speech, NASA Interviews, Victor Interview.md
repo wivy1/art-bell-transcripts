@@ -859,7 +859,7 @@ And okay, now he's obviously upset. Europa was canceled, and he says in reverse,
 [01:22:12] Art Bell:  
 All right, David, I'll hold it right there, and that is a good place to hold it. And we will be right back. David John Oates is my guest. You're listening to Reverse Speech. Man, oh man, oh man. We'll be right back.
 
-[01:22:26] KSTP Announcer:  
+[01:22:26] KSTP Announcer (recording):  
 KSTP, St. Paul, Minneapolis.
 
 [01:22:30] Ross Mitchell:  
@@ -1042,7 +1042,7 @@ Oh yeah, we're still getting to the good stuff.
 [01:39:20] Art Bell:  
 Oh really? Okay. All right. Hold on, David. David John Oates, the discoverer of reverse speech, the master of reverse speech, I would say, is my guest. And if you were doubting at the beginning, how can you be doubting now? How? Ah, still there will be those who will doubt, but I think this is-it's stunning, is what it is. I'm Art Bell, and we are the Independent Americans CBC Radio Network. Yikes!
 
-[01:40:01] KSTP Announcer:  
+[01:40:01] KSTP Announcer (recording):  
 The talk station, AM 1500 KSTP.
 
 [01:40:41] Ross Mitchell:  
@@ -1501,7 +1501,7 @@ And backwards, it's on the Pleiades. I mean, you told me you tell me that's not 
 [02:19:33] Art Bell:  
 You know, no, that's there, David. That's there. I mean, this is clear as day. That's gonna floor a lot of people out there. All right, David, stand by. We'll be right back. Holy mackerel! Of all things to hear in reverse, the Pleiades. I'm Art Bell, and this is CBC.
 
-[02:19:55] KSTP Announcer:  
+[02:19:55] KSTP Announcer (recording):  
 The Talk Station, AM 1500 KSTP.
 
 [02:20:26] Ross Mitchell:  
@@ -1708,7 +1708,7 @@ Yeah, I'd love to take some calls on this one.
 [02:40:01] Art Bell:  
 You'll get some calls, all right? I'm sure. All right, David, hang tough, and we'll be back. And I mean hang tough because this has been some pretty rough stuff. If you want a copy of this program and you ought to want one, you can get it at 1-800-917-4278. It will be a total of a five hour show. That's 1-800-917-4278. I'm Art Bell and this is CBC.
 
-[02:40:29] KSTP Announcer:  
+[02:40:29] KSTP Announcer (recording):  
 The talk station, AM 1500, KSTP. You know the man.
 
 [02:41:01] Ross Mitchell:  
@@ -1957,7 +1957,7 @@ Maybe. Maybe it's a clue. What he said. Remember, he said, "I'm going to kill my
 [02:56:35] Art Bell:  
 Yeah. Yeah, I remember. The problem was that it was very, very indistinct. Even forward, that particular line was very indistinct. But it's always worth a shot, I suppose. Okay, we're going to break here, and we'll be right back. David Oates is my guest, and again, if you want a copy of this very significant program, it's 1-800-917-4278. That's 1-800-917-4278. If you have a question, lines are open now.
 
-[02:57:09] KSTP Announcer:  
+[02:57:09] KSTP Announcer (recording):  
 The talk station, AM 1500 KSTP.
 
 [02:57:44] Ross Mitchell:  
@@ -2272,5 +2272,5 @@ And you too.
 [03:18:20] Art Bell:  
 Take care. All right, that's it, folks. We're out of time. From the High Desert, I'm Art Bell. Good night.
 
-[03:18:28] KSTP Announcer:  
+[03:18:28] KSTP Announcer (recording):  
 The Talk Station, AM 1500, KSTP.
