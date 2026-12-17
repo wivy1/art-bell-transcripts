@@ -223,7 +223,7 @@ And I it's certainly at the forefront of my tenacity with what I do. I don't hav
 [00:20:31] Art Bell:  
 Now that's a good line. I'm going to steal that one. Hold on, Patch. We're at the bottom of the hour. They watch fake survivor shows when they're in the real one. That's worth some consideration, isn't it? I wonder who the last survivor in this larger case will be. That'd be worth thinking about. My guest is Patch Adams, the real Patch Adams, and you'd do well to sit by your radio, turn the volume up, quit considering meaningless things, and listen for a little while. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:22:13] Ross Mitchell:  
+[00:22:13] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at one seven seven five seven two seven twelve twenty and the wild card line is open at 1-775-727-1295. To reach art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:49] Art Bell:  
@@ -559,7 +559,7 @@ Well, you don't need much compassion to know about oil, and he's already kissing
 [00:43:11] Art Bell:  
 You can, and you are. I just did. But you can't keep doing it because we've got a break. You can do it tomorrow when we get back. Good morning. Well, I told you, be wild, one. Patch Adams is my guest. I'm Art Bell. This is Coast to Coast AM in the night time.
 
-[00:44:54] Ross Mitchell:  
+[00:44:54] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [00:45:31] Art Bell:  
@@ -865,7 +865,7 @@ And take several of your most valuable possessions. I mean that you can move you
 [01:03:22] Art Bell:  
 Hold on, Patch. We'll be right back. My guest is Patch Adams, the real Patch Adams. I'm Art Bell. This is Coast to Coast AM.
 
-[01:04:22] Ross Mitchell:  
+[01:04:22] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:04:59] Art Bell:  
