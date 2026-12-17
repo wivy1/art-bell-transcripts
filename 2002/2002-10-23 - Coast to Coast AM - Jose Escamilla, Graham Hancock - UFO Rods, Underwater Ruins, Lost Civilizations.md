@@ -35,7 +35,7 @@ Hi, Jose. Obviously, at some point today, either you happen to have the TV on an
 Oh, I've been getting emails since Sunday night. Not only from the TV station that filmed it, but from people out you know out of New York, and yeah, today when it aired on CNN headline news, man, it was just going crazy.
 
 [00:24:48] Art Bell:  
-Well, they did a wonderful job. Now we've got listen, everybody, we've got a video of this on my website, but it does not, it is not done as much justice in the video as frankly it was on CNN. They did a very good job. They slowed the video, then they stopped it, put a circle around it. This whatever in the hell they called it a UFO, you know, with the airliner. But this UFO, it was a rod.
+Well, they did a wonderful job. Now we've got listen, everybody, we've got a video of this on my website, but it does not- it has not done as much justice in the video as frankly it was on CNN. They did a very good job. They slowed the video, then they stopped it, put a circle around it. This whatever in the hell they called it a UFO, you know, with the airliner. But this UFO, it was a rod.
 
 [00:25:13] Jose Escamilla:  
 It's a rod, baby. No matter how you look at it.
@@ -284,7 +284,7 @@ And now, here from - he's actually in this country right now, I think Chicago - 
 Hi Art, how are you doing? Nice to talk to you again.
 
 [00:42:52] Art Bell:  
-Good, great to talk to you as well, Graham I've been following really closely a story down off the coast of Cuba.
+Good, great to talk to you as well, Graham. I've been following really closely a story down off the coast of Cuba.
 
 [00:43:02] Graham Hancock:  
 Me too.
@@ -1017,7 +1017,7 @@ Yeah, ten years actually.
 So what we're hearing now are conclusions.
 
 [01:59:57] Graham Hancock:  
-Major focus for me. Sorry, Art, say again?
+That's a major focus for me. Sorry, Art, say again?
 
 [01:59:59] Art Bell:  
 I say, so what we're hearing now are really sort of grand conclusions that you've come to.
