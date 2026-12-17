@@ -4,7 +4,7 @@
 **Guest:** Bob Larson  
 **Topics:** Exorcism, Demonic Possession, The Occult  
 
-[00:00:53] Ross Mitchell:  
+[00:00:53] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:01:29] Art Bell:  
@@ -244,7 +244,7 @@ Because while he was doing it, he was animated by a deep internal evil that was 
 [00:19:54] Art Bell:  
 On that note, hold on. We'll be right back. The Reverend Bob Larson is my guest, and what lies ahead is pretty dark stuff. So, be aware and be warned. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:20:59] Ross Mitchell:  
+[00:20:59] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:21:41] Art Bell:  
@@ -418,7 +418,7 @@ Bad idea.
 [00:41:39] Art Bell:  
 Darwin Award winner. We'll be right back. Reverend Bob Larson is my guest. I'm Art Bell.
 
-[00:43:10] Ross Mitchell:  
+[00:43:10] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:48] Art Bell:  
@@ -625,7 +625,7 @@ Well, those may just simply be convenient explanations for human wisdom and know
 [01:01:17] Art Bell:  
 All right, hold it right there. We'll be right back.
 
-[01:02:17] Ross Mitchell:  
+[01:02:17] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:02:53] Art Bell:  
@@ -1141,7 +1141,7 @@ I just look, I see in their soul the evil, and it looks back at me.
 [01:42:09] Art Bell:  
 All right, hold on right there, Reverend. We'll be right back. I'm Art Bell. This is Coast to Coast AM.
 
-[01:43:23] Ross Mitchell:  
+[01:43:23] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:44:02] Art Bell:  
@@ -1699,7 +1699,7 @@ Investigative producer slash reporter, but he used to be a detective. And years 
 [02:24:51] Art Bell:  
 I'll tell you what. I don't have a lot of time here, so send me information, email it to me, `artbell@mindspring.com`, about how I can get hold of him, and I will proceed to try and do so. I just sent a little memento to the people who are making a movie. Columbia Pictures is making a movie, and I'll tell you what I inscribed on the picture in a moment.
 
-[02:26:34] Ross Mitchell:  
+[02:26:34] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:27:08] Art Bell:  
