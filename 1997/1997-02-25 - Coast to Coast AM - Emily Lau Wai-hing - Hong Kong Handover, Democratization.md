@@ -1624,9 +1624,7 @@ You know, she want me to call nine one one or what? And I'm just laughing at him
 Well, but you know, being on the receiving end of that, I mean, when I when I did glue my lips shut, it wasn't funny.
 
 [02:29:41] Caller 20:  
-It's
-
-Hard too. It was funny.
+It's hard too. It was funny.
 
 [02:29:47] Art Bell:  
 I. It wasn't. It. It was not funny.
