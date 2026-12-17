@@ -76,7 +76,7 @@ Yeah.
 [00:06:43] Art Bell:  
 That's kind of like time travel. Really?
 
-[00:06:47] Unknown Speaker 1:  
+[00:06:47] Caller 1 (Connor):  
 Wow!
 
 [00:06:48] Art Bell:  
@@ -430,7 +430,7 @@ I know that's what they say here too. So, what is the future for this dimension?
 [00:18:37] Caller 2 (Robert):  
 I don't know.
 
-[00:18:37] Unknown Speaker 2:  
+[00:18:37] Unknown Speaker 1:  
 I'm
 
 [00:18:38] Art Bell:  
@@ -1140,7 +1140,7 @@ Well, you know what amazes me. Well, actually, actually, in many ways, it has. W
 [00:55:03] Art Bell:  
 Well, I'm lucky in this regard. I could ask a lot of people who probably are calling right now, but instead, I luckily have Dr. David Anderson here, who's building time warp field generators, and I can ask Dr. David Anderson what is time, and that's exactly what I'm going to do when we get back. So prepare yourself, and I'm sure you are prepared for that. Can you imagine, folks, if you could fire back, say to the Roman Age, check out a little bit of the atmosphere, something like that. We may be able to. All right, time travel. Dr. David Anderson, who's really doing it and building things like time warp field generators. And trust me when I tell you, we're going to get back to that. But in a moment, we are going to talk about the nature of time. I guess it's pretty core to whether time travel is ever going to really be possible. Dr. David Anderson certainly says. right. Once again, Dr. David Anderson, and I suppose a time traveling obstetrician would say, first you have time dilation, then you have a full grown adult popping out.
 
-[00:56:38] Unknown Speaker 3:  
+[00:56:38] Unknown Speaker 2:  
 Sorry.
 
 [00:56:41] Art Bell:  
@@ -2139,7 +2139,7 @@ Well, if he could, he would have answered the question when I asked him. Oh, the
 [02:14:02] Caller 10:  
 Yeah. Right. It's fascinating because I mean, it goes on. The day goes. The day goes. You know, and and so time must be happening as far as the sun rises and it goes down in the in the west.
 
-[02:14:14] Unknown Speaker 4:  
+[02:14:14] Unknown Speaker 3:  
 Yeah.
 
 [02:14:14] Art Bell:  
