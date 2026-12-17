@@ -710,7 +710,7 @@ They challenged us then on another show, and they had experts in the audience to
 [00:55:42] Art Bell:  
 Incredible. Again, we're at the bottom of the hour, but it brings up again the question: Who's the ghost? Exactly. Maybe we are. Thanks, Brad. Stay right there.
 
-[00:56:20] Ross Mitchell:  
+[00:56:20] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:56:44] Art Bell:  
@@ -942,7 +942,7 @@ Rest.
 [01:15:08] Art Bell:  
 We'll be back, and when we are, it's your turn.
 
-[01:15:33] Ross Mitchell:  
+[01:15:33] Ross Mitchell (recording):  
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:16:03] Art Bell:  
