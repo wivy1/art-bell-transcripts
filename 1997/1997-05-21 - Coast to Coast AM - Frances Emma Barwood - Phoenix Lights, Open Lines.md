@@ -2656,10 +2656,10 @@ It is. It's not the normal waviness of it. You know how you know how an aurora i
 Life on on this planet, my dear, is becoming a little jagged.
 
 [02:44:28] Caller 24:  
-Wavy. Okay. Hey,
+Wavy.
 
 [02:44:30] Art Bell:  
-Listen. I'm going to give you the honors because the program is over.
+Okay. Hey, listen. I'm going to give you the honors because the program is over.
 
 [02:44:35] Caller 24:  
 Wavy.
