@@ -1501,4 +1501,4 @@ Ah, midmorning, and the end of the morning for me, Professor. Thank you so very 
 A pleasure.
 
 [02:52:03] Art Bell:  
-And good night from this side of the pond. Well, there you have it. That was one that I had been wanting to do for a long time, Professor Rupert Sheldrake. Crystal Gayle has just the right words to say good night from the high desert. Good night.
+And good night from this side of the pond. Well, there you have it. That was one that I had been wanting to do for a long time, Professor Rupert Sheldrake. Crystal Gayle has just the right words to say. Good night from the high desert. Good night.
