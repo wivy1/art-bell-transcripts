@@ -145,7 +145,7 @@ Right. Which means we all, for some reason, locked into the same inaccurate or i
 [00:19:42] Art Bell:  
 Yikes! First time I've ever heard that one, Doctor. Hold on, we'll be right back to you. My guest is Doctor Barry Taff, and you just wait till you hear some of the stories he's got to tell. Thought I'd ask about the brain first. I am Art Bell, and this is CBC.
 
-[00:20:32] Ross Mitchell:  
+[00:20:32] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:54] Art Bell:  
@@ -561,7 +561,7 @@ We asked again. Another poster board. More duct tape is pulled off and flew it a
 [00:59:55] Art Bell:  
 All right, Doctor, hold on, right there. You're listening to the story of the entity. Actually, it wasn't then called the entity. Obviously, it was one later made into a movie called The Entity. I'm Art Bell, and this is CBC.
 
-[01:00:44] Ross Mitchell:  
+[01:00:44] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:01:06] Art Bell:  
@@ -1139,7 +1139,7 @@ I think there is, in the sense that it seems that whatever forces are producing 
 [01:41:14] Art Bell:  
 All right, all Doctor. Hold that answer. Hold that answer. We'll be right back. This is CBC.
 
-[01:41:19] Ross Mitchell:  
+[01:41:19] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:42:12] Art Bell:  
