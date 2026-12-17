@@ -3681,7 +3681,7 @@ Hello, Art.
 Yes.
 
 [02:50:57] Caller 28 (Ian):  
-Hey, listen. This is Ian. in in Banning, California. Yes, two things. I can't get your. I want to get you on KVEG. The KBC doesn't come in here worth a hoot. Is any other station out in Palm Springs?
+Hey, listen. This is Ian. in in Banning, California. Yes, two things. I can't get your. I want to get you on KVEG. The KABC doesn't come in here worth a hoot. Is any other station out in Palm Springs?
 
 [02:51:12] Art Bell:  
 Sure. I believe you've got an FM station in the Palm Springs area. Yeah. WZ, right? Yeah. How about that?
