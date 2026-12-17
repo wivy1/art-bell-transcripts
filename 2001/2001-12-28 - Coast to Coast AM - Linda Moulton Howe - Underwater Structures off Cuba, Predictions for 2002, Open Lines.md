@@ -1657,7 +1657,7 @@ What in the world are people doing?
 Having a good time. No, mostly it was they went home from work early on Thursday. Most people did, and then what happened was everything was closed. So as a result of vacation time, school being out, and less traffic, that type of thing, we ended up with less congestion as opposed to last year when it was just oh, it was mayhem last year. But it just worked out better this year because of less traffic and people being able to pitch in and help. That's one thing it did bring out in people with the 9/11 effect.
 
 [01:47:44] Art Bell:  
-Yeah, but this is like enough snow so that it's coming up to your windows, or you know, covering half your window, or your maybe your whole window, or something. That's incredible.
+Yeah, but this is like enough snow so that it's coming up to your windows or, you know, covering half your window, or your- maybe your whole window, or something. That's incredible.
 
 [01:47:54] Caller 17 (Carol):  
 Well, I know.
@@ -1675,7 +1675,7 @@ You don't, you know, they don't have snow like this up where the Eskimos come fr
 I know. Well, it helps to bring people together. You should see how people help each other.
 
 [01:48:35] Art Bell:  
-Oh, I'm sure, unbelievable. I'm sure that was one of the cardinal rules in Alaska that you never pass anybody that needs help when you're in that kind of weather. You just you can't do that.
+Oh, I'm sure. Unbelievable. I'm sure that was one of the cardinal rules in Alaska, that you never pass anybody that needs help. When you're in that kind of weather, you just- you can't do that.
 
 [01:48:44] Caller 17 (Carol):  
 Oh gosh, it's an experience. A friend of ours came from Florida, next door neighbor, and he took and just to go skiing, and ironically, the ski area did get no snow at all. Only maybe a couple of inches. Unbelievable. But now it's supposed to take and go down there for them for a couple of feet. But it's all this way from Florida to go skiing, no snow in the like in the southern real southern part of the state.
@@ -1687,13 +1687,13 @@ So, is it a sunny forecast, or are they talking about more snow?
 Another one to two feet.
 
 [01:49:17] Art Bell:  
-Another one to two feet.
+Another one to two feet?
 
 [01:49:19] Caller 17 (Carol):  
 That's what they say. Yeah, oscillate back up here north again, and then go back down south to the ski country and stay there.
 
 [01:49:26] Art Bell:  
-What do you say to the people who are saying Buffalo has done something really bad, and they are being punished from above for this.
+What do you say to the people who are saying Buffalo has done something really bad, and they are being punished from above for this?
 
 [01:49:35] Caller 17 (Carol):  
 No, I think it's just a test of our strength and our fortitude and our willingness to help each other.
@@ -1711,7 +1711,7 @@ Yes, sir.
 Hi. That's really strange. I think that was my sister. I just called you. Are you got in contact with Carol in
 
 [01:50:15] Art Bell:  
-Think that was your sister?
+You think that was your sister?
 
 [01:50:17] Caller 18 (Mark):  
 Absolutely, sounds just like her.
@@ -1768,7 +1768,7 @@ I didn't catch his name though.
 Well, I didn't get his name either. But he thinks that you're his sister.
 
 [01:51:29] Caller 17 (Carol):  
-Right. The brother. What's the dynasty from? I have a brother in.
+Right, the brother. What state is he from? I have a brother in-
 
 [01:51:33] Art Bell:  
 Hold on. Hold on. Are you there?
@@ -1777,7 +1777,7 @@ Hold on. Hold on. Are you there?
 Yeah.
 
 [01:51:35] Art Bell:  
-Caller. Your name again is. What's your first name?
+Caller, your name again is- what's your first name?
 
 [01:51:40] Caller 18 (Mark):  
 Mark in Lima, Ohio.
