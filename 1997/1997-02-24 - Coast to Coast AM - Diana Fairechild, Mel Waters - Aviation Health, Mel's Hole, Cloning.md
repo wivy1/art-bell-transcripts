@@ -1746,9 +1746,7 @@ Okay.
 Normally they go like seven kilometers per second. These are going like eight kilometers per second when they go through there, and it's believed that it has to do with a chemical chemical difference in the type in in that area of the Earth. So you've got the crust, you have the Moho discontinuity, then you have the mantle, and so that region is very very little known, as you can well imagine, because you really can't get to it, at least not yet, and they really the scientists really don't understand that. But we have this thing that goes on underneath the crust that is very very peculiar, and I just thought I might mention that.
 
 [01:51:46] Art Bell:  
-All
-
-Right. Well, I don't know anything about that. That's very interesting. All I know is we had all kinds of cool plans. I mean, we were going. I had Mel. I'm telling you, I've got volunteers who are willing to go down in your hole. But now, now that's obviously not going to occur, because they have your hole. I mean, this is outrageous. This is your property.
+All right. Well, I don't know anything about that. That's very interesting. All I know is we had all kinds of cool plans. I mean, we were going. I had Mel. I'm telling you, I've got volunteers who are willing to go down in your hole. But now, now that's obviously not going to occur, because they have your hole. I mean, this is outrageous. This is your property.
 
 [01:52:07] Mel Waters:  
 It is my property. That's the the incredible thing. I could not step one inch onto my property. You know, my my deepest incursion only got me onto the access road. I mean, I still got. I mean, I mean, I was kept way away from that thing there.
@@ -2448,9 +2446,7 @@ Yeah.
 You know, and and and that that's that's how I view beliefs. You know, is should they've had a a metal detector on it for 60 years?
 
 [02:28:08] Art Bell:  
-All
-
-Right. Look, let me ask you this. You have neighbors.
+All right. Look, let me ask you this. You have neighbors.
 
 [02:28:12] Mel Waters:  
 Mm
