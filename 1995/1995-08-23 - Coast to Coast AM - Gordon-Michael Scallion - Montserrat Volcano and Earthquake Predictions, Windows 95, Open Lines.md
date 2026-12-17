@@ -903,10 +903,10 @@ Yes.
 [01:36:10] Caller 17 (Porter):  
 This is Porter in
 
-[01:36:11] Art Bell:  
+[01:36:11] Caller 17 (Porter):  
 Wyoming.
 
-[01:36:12] Unknown Speaker 1:  
+[01:36:12] Art Bell:  
 Wyoming.
 
 [01:36:13] Caller 17 (Porter):  
@@ -1283,7 +1283,7 @@ Yeah, exciting.
 [02:05:38] Art Bell:  
 That's right. You never know what you're going to get.
 
-[02:05:41] Unknown Speaker 2:  
+[02:05:41] Unknown Speaker 1:  
 Yeah.
 
 [02:05:41] Caller 23:  
@@ -1939,7 +1939,7 @@ Yeah, well, look, I'm with you. I'm staying with 3.11 in until I get a lot of ca
 [02:31:52] Caller 34:  
 For multitasking, it would make sense from a user's point. But you know, if you're offering something to somebody, then you know, you I don't know. Like you said, if it's not broken, why mess with it? Like if the car engine's dirty, why clean it?
 
-[02:32:06] Unknown Speaker 3:  
+[02:32:06] Unknown Speaker 2:  
 Yeah,
 
 [02:32:07] Art Bell:  
@@ -1969,7 +1969,7 @@ Thanks for talking there.
 [02:32:40] Art Bell:  
 You bet. I feel we feel exactly the same way, sir. We're both chicken. I'll be right back.
 
-[02:33:14] Unknown Speaker 4:  
+[02:33:14] Unknown Speaker 3:  
 So you think you-
 
 [02:34:32] Art Bell:  
@@ -2302,7 +2302,7 @@ Yes.
 [02:45:49] Caller 39 (Douglas):  
 Yes, that's going to go bye-bye because of the fact that we use a different file system now with the long file names, which those softwares aren't aware of. There's that growing pain for everyone.
 
-[02:45:59] Unknown Speaker 5:  
+[02:45:59] Unknown Speaker 4:  
 There.
 
 [02:45:59] Art Bell:  
@@ -2365,7 +2365,7 @@ Ah, I just wanted to make a note on your. You had talked about the brain, people
 [02:49:18] Art Bell:  
 Yes.
 
-[02:49:19] Unknown Speaker 6:  
+[02:49:19] Unknown Speaker 5:  
 Yes.
 
 [02:49:19] Caller 40 (Chris):  
@@ -2494,7 +2494,7 @@ Right. All right. All I want to tell you about.
 [02:53:40] Art Bell:  
 Well, listen. How's New Orleans?
 
-[02:53:42] Unknown Speaker 7:  
+[02:53:42] Unknown Speaker 6:  
 How
 
 [02:53:42] Caller 42 (Robert):  
