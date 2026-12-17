@@ -296,7 +296,7 @@ Five aggregates. No, I'm not.
 Yes, and they teach that so much of what we call the self is dependent on outside influences, like what we perceive with our senses.
 
 [00:28:25] Art Bell:  
-So that when we think we're making decisions and doing things of our own free will, really not that sort of thing.
+So that when we think we're making decisions and doing things of our own free will, we're really not. That sort of thing?
 
 [00:28:32] Caller 5:  
 Well, they use the analogy of the chair. They say, "What is the chair? Is it the legs? Is it the seat? Is it the back?" They say the components can be broken down, and they do that basically with the human personality.
@@ -3481,7 +3481,7 @@ You'd have a lot of dead tourists.
 Yeah. Absolutely. Well, all right. Time is short. Anything else you want to get through at the very end here?
 
 [02:47:06] Richard C. Hoagland:  
-Well, if you want to buy a copy of the book, which I offered to sign for those people that are lining up to be extras in our film, and next time I'm on, Art, I'll give you a very important update on how the movie is coming.
+Well, if you want to buy a copy of the book, which I offered to sign for those people that are lining up to be extras in our film, and the next time I'm on, Art, I'll give you a very important update on how the movie is coming.
 
 [02:47:18] Art Bell:  
 Short update. How is it coming?
