@@ -1570,7 +1570,7 @@ We do, and if if that's if it's all right with you, I'd like to give the waynet 
 Yeah, go ahead.
 
 [02:16:44] Robert Raith:  
-Fantastic, thank you. The number is one eight hundred nine zero five eight three six seven. That's one eight hundred nine zero five eight three six seven, and operators are standing by to take your orders right now.
+Fantastic, thank you. The number is 1-800-905-8367. That's 1-800-905-8367, and operators are standing by to take your orders right now.
 
 [02:17:00] Art Bell:  
 Really,
@@ -1585,7 +1585,7 @@ What is the name of the book?
 The the name of the book is Link: An Extraterrestrial Odyssey, written of course by Dr. Jonathan Reed and myself.
 
 [02:17:11] Art Bell:  
-All right, one eight hundred nine zero five eight three six seven.
+All right, 1-800-905-8367.
 
 [02:17:16] Robert Raith:  
 Eight three six seven.
@@ -2445,7 +2445,7 @@ Right.
 Or for those of you who don't have a computer, you can call one eight hundred nine zero five eighty three sixty seven.
 
 [03:00:35] Art Bell:  
-That's one eight hundred nine zero five eight three six seven. All right, Doctor, you were shot.
+That's 1-800-905-8367. All right, Doctor, you were shot.
 
 [03:00:41] Jonathan Reed:  
 I was shot, and the unique thing of what happened during this moment was the gun went off, and the gentleman that had his face in my face looked really surprised, like this wasn't supposed to happen.
@@ -3260,10 +3260,10 @@ Link: An Extraterrestrial Odyssey.
 All right.
 
 [03:35:51] Robert Raith:  
-And the phone number is one eight hundred nine zero five eight three six seven. And operators are standing by. The book price is nineteen ninety five plus shipping and handling.
+And the phone number is 1-800-905-8367. And operators are standing by. The book price is nineteen ninety five plus shipping and handling.
 
 [03:36:02] Art Bell:  
-All right, one eight hundred nine zero five eight three six seven, $19.95, and it is it is the story that you've heard here and a lot more.
+All right, 1-800-905-8367, $19.95, and it is it is the story that you've heard here and a lot more.
 
 [03:36:14] Jonathan Reed:  
 And we will we will be speaking at the international UFO conference in March in Laughlin, Nevada.
