@@ -371,7 +371,7 @@ Military weather control, the Indiana Hum, Planet X, Earth changes, underground 
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:29:35] Art Bell:  
-It is exactly that. Good morning, everybody. At the top of the hour, Richard C. Hoagland, new pictures of Cydonia, in very important new pictures of Cydonia. I intentionally have not looked. I want to see them same time you do tonight as we engage Richard C. Hoagland. That's top of the hour right now with an incredible story. We've got Whitley Strieber, and boy, I've got a couple more questions. Things going on, for example in Ecuador and you know if that kind of thing really was going on, I too would get on an airplane, no
+It is exactly that. Good morning, everybody. At the top of the hour, Richard C. Hoagland, new pictures of Cydonia, in very important new pictures of Cydonia. I intentionally have not looked. I want to see them same time you do tonight as we engage Richard C. Hoagland at the top of the hour right now with an incredible story. We've got Whitley Strieber, and boy, I've got a couple more questions. Things going on, for example in Ecuador and you know if that kind of thing really was going on, I too would get on an airplane, no
 
 [00:32:16] Art Bell:  
 My webmaster Keith Rowland is on the road right now, so he didn't get a link up to Whitley's website. But if you want to see the translated story he's talking about, go to his website. It's `unknowncountry.com`. `Unknowncountry.com`, right, Whit?
@@ -1256,7 +1256,7 @@ Two X-rays,
 You would have. So why then would Tim Cleghorn, a radiation expert, NASA's Johnson Space Center in Houston say this as though it kills the idea of a manned mission to Mars. I mean, that's the way the story reads.
 
 [01:35:23] Richard C. Hoagland:  
-Maybe he's secretly being paid by JPL. I mean, look, we know JPL doesn't play fair, and we know that they have been extraordinarily unhappy with the idea of going to Mars with anything that could give us the truth about what's there. So, when this story came out, this is not a new story. This is maybe a month or two old. There were a lot of people in the space business who were extremely skeptical of both the writer. I forget.
+Maybe he's secretly being paid by JPL. I mean, look, we know JPL doesn't play fair, and we know that they have been extraordinarily unhappy with the idea of going to Mars with anything that could give us the truth about what's there. So, when this story came out, this is not a new story. This is maybe a month or two old. There were a lot of people in the space business who were extremely skeptical of both the writer. I forget what it was.
 
 [01:35:47] Art Bell:  
 It's about a month. It's a March 23rd.
@@ -2009,7 +2009,7 @@ Right. Sure.
 In these things, I thought maybe they were more interesting in that they were also architectural forms, like entrances. Now we get the THEMIS image with enough resolution so you can see the geometry, particularly on the left-hand one, which is not destroyed.
 
 [02:19:14] Art Bell:  
-No, I clearly.
+No, I see it.
 
 [02:19:15] Richard C. Hoagland:  
 Where you see the rectangular, and if you click on it, it gets bigger, and you can see it easier.
@@ -2570,7 +2570,7 @@ So, what's the most likely landing spot?
 Ah, somewhere where you would have access to those three regions, I would think, which would mean somewhere slightly north of the equator, probably on the edge of the Chryse Basin, which is about a thousand miles shot over to Cydonia, but maybe a few hundred miles to the canyon and a few hundred miles to the volcano.
 
 [02:50:47] Art Bell:  
-Richard, Richard, is that where they're going to land in your movie? Big long pause. Don't even bother balls like that every now and then just for fun. Listen, this is Coast and we'll be right back.
+Richard, Richard, is that where they're going to land in your movie? Big long pause. Don't even bother to answer it. All right, stay right there. You can throw people balls like that every now and then just for fun. Listen, this is Coast and we'll be right back.
 
 [02:51:52] Art Bell:  
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
@@ -3287,7 +3287,7 @@ In between, you know, there's that large area right above the tetrahedron, tetra
 Yes.
 
 [03:41:57] Caller 7 (Don):  
-And I noticed on the Global Surveyor pictures, especially that when you look at it from the west, it looks oddly symmetrical, not perfectly so. But when you look at each of the slopes of it, it looks like it maybe was symmetrical. Also, looks like it took a huge pounding from the right, almost a hole in it. I don't know. You can especially again see it from the Global Surveyor. Anyway, just wondering if you'd happen to notice that or had any comments on that.
+And I noticed on the Global Surveyor pictures, especially that when you look at it from the west, it looks oddly symmetrical, not perfectly so. But when you look at each of the slopes of it, it looks like it maybe was symmetrical. Also, looks like it took a huge pounding from the right, almost a hole in it. I don't know. You can especially again see it from the Global Surveyor. Anyway, I was just wondering if you had happened to notice that or had any comments on that?
 
 [03:42:29] Richard C. Hoagland:  
 There's a lot of things in the Cydonia region that we haven't had time to look at carefully and plot out mathematically. But I would not be surprised if that's another reshaped or former ruin or something of that nature. I mean, this whole region is so interesting and is so exquisitely interconnected mathematically that I don't think we've mined maybe ten percent of what's ultimately there.
