@@ -612,7 +612,7 @@ I could try. There's a lot of things I could try.
 Well, there you are.
 
 [00:39:59] Tish Owen:  
-I mean, there are. There's a lot of things that.
+I mean, there are. There's a lot of things that you can-
 
 [00:40:00] Art Bell:  
 See, I didn't even know you were from the South till you said "try."
@@ -753,7 +753,7 @@ Well, I mean, that's probably a general truth. You don't make enemies; they don'
 But you ought to have a pretty good idea. It's probably your baby daddy, other girlfriend.
 
 [00:45:37] Art Bell:  
-Well, I when I said organizations earlier, I was thinking the Curse of the Bambino, right?
+Well, I when I said organizations earlier, I was thinking of the Curse of the Bambino, right?
 
 [00:45:43] Tish Owen:  
 Right.
@@ -876,7 +876,7 @@ Absolutely. Absolutely. Absolutely. But I also think that whatever happened with
 Oh yes.
 
 [00:53:53] Tish Owen:  
-Well, talk about it. We're talking about. There's a TV show about it. People in Adams are scared of it. People, you know, that is a rite of passage in the state of Tennessee, to drive up with a carload of other kids and go to the cave on the Bell property. It's a rite of passage. It's like drinking beer, having your first shot of Jack Daniel's.
+Well, talk about it. We're talking about it. There's a TV show about it. People in Adams are scared of it. People, you know, that is a rite of passage in the state of Tennessee, to drive up with a carload of other kids and go to the cave on the Bell property. It's a rite of passage. It's like drinking beer, having your first shot of Jack Daniel's.
 
 [00:54:14] Art Bell:  
 Yeah, but how can you be sure the passage won't be to the other side?
@@ -1379,7 +1379,7 @@ Well, there is the blue pill for that, but you know it has side effects.
 Actually, now I hear there's a pink pill too.
 
 [01:24:02] Tish Owen:  
-Candles don't have side, which they don't. Only one in three gets anything from it. So, no, thanks. I'll pass. I'll pass.
+Candles don't have side effects, which they don't. Only one in three gets anything from it. So, no, thanks. I'll pass. I'll pass.
 
 [01:24:12] Art Bell:  
 Only one in three, huh?
@@ -2012,7 +2012,7 @@ I don't know about that. I don't know if I believe that.
 Why do you want to throw yourself in the you know under that bus? So, but love and money, absolutely. But more people come to me who have been hurt, and they just want to understand why this other person hurt them.
 
 [01:54:13] Art Bell:  
-Now, see, I don't want to throw myself under the bus. I want to throw somebody else under.
+Now, see, I don't want to throw myself under the bus. I want to throw somebody else under the bus.
 
 [01:54:18] Tish Owen:  
 Well, I've been there with you, and I've wanted to throw people under the bus too.
@@ -2057,7 +2057,7 @@ Okay,
 So let's back up now to love. It's a biggie, and I would never in a million years deny that. In fact, a bunch of questions on the wormhole that I get here are about love. Art, how is it possible for me to get back my ex-girlfriend, for example? They're asking.
 
 [01:55:19] Tish Owen:  
-Okay, you are when we started at the very beginning of the show. You are dealing with somebody else's free will, And so it's very very difficult. You know, you can do a whole lot of stuff for yourself because it's you and you're working on. But to try and bend somebody else to where you want them to go is more difficult. And then my question always, always, do you want to live with a person knowing that the only reason they're with you is because you did a spell, and the relationship is false?
+Okay, you are when we started at the very beginning of the show. You are dealing with somebody else's free will, And so it's very very difficult. You know, you can do a whole lot of stuff for yourself because it's you and you're working on it. But to try and bend somebody else to where you want them to go is more difficult. And then my question always, always, do you want to live with a person knowing that the only reason they're with you is because you did a spell, and the relationship is false?
 
 [01:56:00] Art Bell:  
 Tish, a lot of people are going to say, " I don't care,"
