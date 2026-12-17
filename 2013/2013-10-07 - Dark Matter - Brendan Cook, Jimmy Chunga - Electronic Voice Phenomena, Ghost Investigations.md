@@ -53,7 +53,7 @@ Thank you, Jimmy. I've got to ask this. Sue is sending a wormhole message to me,
 Now Barbara is fine. She is just getting a little older. She's not able to do stuff as much as she used to. But
 
 [00:25:37] Art Bell:  
-So she's kind of retiring, or not fully.
+So she's kind of retiring, or not fully retiring.
 
 [00:25:39] Brendan Cook:  
 No, no, I don't. I don't want to say retired. I mean, we still do stuff all the time. It's just you know. She just
@@ -146,10 +146,10 @@ Yeah, that is just you know we work day jobs to do this,
 Or we make Barbara buy it.
 
 [00:30:44] Brendan Cook:  
-Yeah. Poor Barbara.
+Yeah.
 
 [00:30:48] Art Bell:  
-All right. And now, a number of years ago, I remember urging you to switch from tape recorders to a more modern version of some kind of digital recorder.
+Poor Barbara. All right. And now, a number of years ago, I remember urging you to switch from tape recorders to a more modern version of some kind of digital recorder.
 
 [00:31:03] Brendan Cook:  
 Right.
