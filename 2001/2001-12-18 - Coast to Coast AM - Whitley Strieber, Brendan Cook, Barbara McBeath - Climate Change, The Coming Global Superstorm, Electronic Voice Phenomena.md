@@ -651,7 +651,7 @@ Thank you.
 All right. Let's talk about the first item that we have tonight.
 
 [01:04:05] Brendan Cook:  
-All right. Well, this first one was recorded in a cemetery we actually go to quite frequently, and we happened to record this on the night that we had witnessed a ghost light with our own eyes. We didn't even need our infrared to see this. We could. I believe there was nine people there at this time.
+All right. Well, this first one was recorded in a cemetery we actually go to quite frequently, and we happened to record this on the night that we had witnessed a ghost light with our own eyes. We didn't even need our infrared to see this. We could- I believe there was nine people there at this time.
 
 [01:04:25] Art Bell:  
 Can you recall? Tell me what you saw.
@@ -663,10 +663,10 @@ Well, actually, if you go to the website, there's a photograph of it on our webs
 You got a photograph.
 
 [01:04:34] Brendan Cook:  
-Yeah, in fact, it was after it landed on my back. I
+Yeah, in fact, it was after it landed on my back. I-
 
 [01:04:38] Art Bell:  
-Landed on your back. Well, all right. I'm on my way to the website. Let's see. I'm going to go to my website. I'm going to go to program. I'm going to go to tonight's guest info, and I'm going to go to your website. And I am on your website. Where do I go?
+Landed on your back? Well, all right. I'm on my way to the website. Let's see. I'm going to go to my website. I'm going to go to program. I'm going to go to tonight's guest info, and I'm going to go to your website. And I am on your website. Where do I go?
 
 [01:04:55] Brendan Cook:  
 If you click on EVP,
@@ -675,10 +675,10 @@ If you click on EVP,
 Okay.
 
 [01:05:00] Brendan Cook:  
-And you go down to I believe it's EVP Gallery Two.
+And you go down to, I believe it's EVP Gallery Two.
 
 [01:05:04] Art Bell:  
-EVP Gallery Two. I am there,
+EVP Gallery Two. I am there.
 
 [01:05:08] Brendan Cook:  
 And it'll be under a link that says Northern Utah Cemetery.
@@ -708,16 +708,16 @@ Ah, right. Ah, let's see. Oh, here it is. The link is dedicated to the voices re
 Mm-hmm.
 
 [01:05:55] Art Bell:  
-All right. Click on that, and let's see. Then?
+All right. Click on that, and let's see. What then?
 
 [01:06:03] Brendan Cook:  
 There should be a photograph that loads.
 
 [01:06:06] Art Bell:  
-Oh no, I'm afraid. What happened is I clicked on it and I got something that says aliens must have abducted this page.
+Oh, no. I'm afraid what happened is I clicked on it, and I got something that says, "Aliens must have abducted this page."
 
 [01:06:15] Brendan Cook:  
-Yeah, our ever since we were scheduled to come on your show, our site's been going a little weird.
+Yeah, our- ever since we were scheduled to come on your show, our site's been going a little weird.
 
 [01:06:21] Art Bell:  
 Yeah, we've done that. We probably do that to a lot of sites. Hundreds of sites over the years. This and this is no exception. This page must have been abducted by aliens. God. All right, let's go to the EVP. Anyway, here you were in the cemetery.
