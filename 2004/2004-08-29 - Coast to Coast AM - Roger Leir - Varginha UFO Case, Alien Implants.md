@@ -329,7 +329,7 @@ Yeah. Well.
 Okay. Anyway, go ahead.
 
 [00:37:27] Caller 7:  
-See, the funny thing about this was I've I don't really recall exactly what point in my life I started noticing it, but I just remember noticing it a lot in high school, and I was like, you know, hey, when did I get that? But so it comes out, and I didn't think about it, and I was you know I'm on my way to work I'm you know rushing so I just let it go in my truck, and I didn't even think to go back and look at it because you guys were talking about you know what it might be made of so yes I don't I kind of go look for it I guess but it was so small and so now I've never like what the other day I was thinking about this I don't recall in my you know growing up at least probably six years old and up I don't remember having a nosebleed in my entire life. You know, I must have had one when I was really young or something, because I don't remember. But since last week, since last Thursday, and up until now, I've been having frequent, random nosebleeds. Ever since I took whatever that was out, and I'm in the military, so I'm not going to go ask one of my docs. You know, hey hey, I pulled this out and I think it might be something alien because I'll think I'm crazy. You know,
+See, the funny thing about this was I've I don't really recall exactly what point in my life I started noticing it, but I just remember noticing it a lot in high school, and I was like, you know, hey, when did I get that? But so it comes out, and I didn't think about it, and I was you know I'm on my way to work. I'm, you know, rushing, so I just let it go in my truck, and I didn't even think to go back and look at it because you guys were talking about you know what it might be made of. So yes, I don't, I kind of go look for it, I guess. But it was so small. And so now I've never like what the other day I was thinking about this. I don't recall in my you know growing up at least probably six years old and up I don't remember having a nosebleed in my entire life. You know, I must have had one when I was really young or something, because I don't remember. But since last week, since last Thursday, and up until now, I've been having frequent, random nosebleeds. Ever since I took whatever that was out, and I'm in the military, so I'm not going to go ask one of my docs. You know, hey hey, I pulled this out and I think it might be something alien because I'll think I'm crazy. You know,
 
 [00:38:43] Art Bell:  
 They might, they might.
@@ -1685,7 +1685,7 @@ And the website is
 `alienscalpel.com`, with one S.
 
 [02:15:27] Art Bell:  
-`Alienscalpel.com`. I would think I haven't looked yet, but I'm sure we have a link up on my on our website `coasttocoastam.com` right now that would take you there. Otherwise, that's the website. Well, you know, because this is so recent, and because of everything you've described, this actually, you know, so far it sounds to me like it puts Roswell in the back seat.
+`alienscalpel.com`. I would think I haven't looked yet, but I'm sure we have a link up on my on our website `coasttocoastam.com` right now that would take you there. Otherwise, that's the website. Well, you know, because this is so recent, and because of everything you've described, this actually, you know, so far it sounds to me like it puts Roswell in the back seat.
 
 [02:15:52] Roger Leir:  
 Well, it does. Roswell, let's say, is a contracting case, and this is an ever expanding case. Also, we're dealing with different kinds of people. Both have been harassed, but you got to remember that the government and the military in Brazil is a little bit different than what we have here.
@@ -1727,7 +1727,7 @@ But he saw it all.
 He saw it all. But you know, again, my quest for going there was the hope of bringing back physical evidence. Right. But just almost as important as physical evidence itself sometimes is reliable eyewitness testimony, so this is a jewel.
 
 [02:18:04] Art Bell:  
-Yeah, first person stuff like this, you betcha. So anyway, he saw the being leave the facility in good or in okay condition, satisfactory.
+Yeah, first person stuff like this, you betcha. So anyway, he saw the being leave the facility in good condition or in okay condition, satisfactory.
 
 [02:18:15] Roger Leir:  
 Right, with a military contingent. Now we have eyewitness testimony again that says that this being was taken with several adjoining vehicles immediately to another hospital called Humanitas Hospital. Was taken in that hospital, and the following day, three trucks pulled up to the back of the hospital, each looking like the other military trucks, flatbed with a canvas cover and a box, something like a casket, was loaded onto the back of one of these trucks, and this being was placed in it and taken away. So within 24 hours,
