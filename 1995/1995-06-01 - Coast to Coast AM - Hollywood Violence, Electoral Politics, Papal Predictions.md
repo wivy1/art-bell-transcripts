@@ -2224,10 +2224,10 @@ A. University of Maryland.
 Oh, really? I was always curious about that. Okay, Art. Well, you have a good morning.
 
 [02:32:39] Art Bell:  
-Thank you. Thank you. See you later. Let's see. Going here west of the Rockies. You're on the air. Good morning. Good morning. Hello.
+Thank you. Thank you. See you later. Let's see. Going here west of the Rockies. You're on the air. Good morning.
 
 [02:32:51] Caller 38:  
-I'm calling from KENI up here in Anchorage,
+Good morning. Hello. I'm calling from KENI up here in Anchorage,
 
 [02:32:54] Art Bell:  
 Anchorage, Alaska,
