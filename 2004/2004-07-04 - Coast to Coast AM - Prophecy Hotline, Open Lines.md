@@ -628,10 +628,10 @@ No. No, what? No, I mean, not now. I mean, normally I'm pretty skeptical, but af
 Okay. Well, anyway, when the seventh horse that you picked, rock and roll, you had this vision of what?
 
 [00:54:06] Caller 10:  
-This is a doozy for you. The Stay Puft Marshmallow Man is coming back, and he's going to destroy New York City. The
+This is a doozy for you. The Stay Puft Marshmallow Man is coming back, and he's going to destroy New York City.
 
 [00:54:17] Art Bell:  
-Marshmallow Man, huh?
+The Marshmallow Man, huh?
 
 [00:54:18] Caller 10:  
 The Stay Puft Marshmallow Man.
@@ -2563,7 +2563,7 @@ It could be wishful thinking.
 I've been well. I've been talking about this for so many years, and have interviewed so many about the subject that you can bet I'd love to see it occur.
 
 [02:33:30] Caller 37:  
-What do I?
+So would I.
 
 [02:33:31] Art Bell:  
 I'm not so sure that it would go as well as we might hope.
@@ -2848,7 +2848,7 @@ Shreveport, Louisiana.
 Right.
 
 [02:42:26] Caller 42 (Catherine):  
-Okay. Well, Art, I just wanted to call and thank you, George and Barbara, and everybody else in between. See, I started listening at you in '97. At the time, I had just gone blind and was going to school, and every night I was do my homework and listening at you all, and I managed to get my degree. Last May, not this May, last May.
+Okay. Well, Art, I just wanted to call and thank you, George and Barbara, and everybody else in between. See, I started listening at you in '97. At the time, I had just gone blind and was going to school, and every night I was doing my homework and listening at you all, and I managed to get my degree. Last May, not this May, last May.
 
 [02:42:49] Art Bell:  
 Congratulations!
