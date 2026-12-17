@@ -785,7 +785,7 @@ All right. Thank you very much for the call and take care. That's one of the thi
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:43:19] Art Bell:  
-Welcome to the nighttime, everybody. I am Art Bell. Coming up shortly is Kathleen Keating, who is an investigative journalist who's been investigating the end time scenario for the better part of a decade, her book *The Final Warning* has been surrounded by anomalous activity and a lot of controversy. Kathleen publishes a monthly newsletter, keeping people updated on the latest developments in the precarious end times. She is continuing her research and writing a follow-up to *The Final Warning*, which is going to be called *The Gates of Hell*. In a moment, Kathleen Keating. Kathleen Keating also was a confidante of the late Father Malachi Martin, who was a very good friend of mine as well. Kathleen Keating, welcome to the program.
+Welcome to the nighttime, everybody. I am Art Bell. Coming up shortly is Kathleen Keating, who is an investigative journalist who's been investigating the end time scenario for the better part of a decade. Her book *The Final Warning* has been surrounded by anomalous activity and a lot of controversy. Kathleen publishes a monthly newsletter, keeping people updated on the latest developments in the precarious end times. She is continuing her research and writing a follow-up to *The Final Warning*, which is going to be called *The Gates of Hell*. In a moment, Kathleen Keating. Kathleen Keating also was a confidante of the late Father Malachi Martin, who was a very good friend of mine as well. Kathleen Keating, welcome to the program.
 
 [00:44:10] Kathleen A. Keating:  
 Well, thanks, Art. Thanks for having me back on, and thanks to Premiere.
@@ -800,13 +800,13 @@ Thank you.
 Your phone has a little hum in it.
 
 [00:44:17] Kathleen A. Keating:  
-That hum has been with me so long. I think I'm going to have to pay child support. It's terrible.
+That hum has been with me so long. I think I'm going to have to pay child support.
 
 [00:44:24] Art Bell:  
-All right, we've got a lot to talk about. Uh huh. The first thing I think that we ought to cover is there were a number of people, Kathleen, who ordered your book, and I've had emails from some of them, and they still have not received your book. So I guess what we ought to do is tell the book story. You're aware there are people out there who have not yet received it?
+It's terrible. All right, we've got a lot to talk about. Uh huh. The first thing I think that we ought to cover is there were a number of people, Kathleen, who ordered your book, and I've had emails from some of them, and they still have not received your book. So I guess what we ought to do is tell the book story. You're aware there are people out there who have not yet received it?
 
 [00:44:43] Kathleen A. Keating:  
-I am, and we are doing everything we can to make sure that they get a book. I've taken.
+I am, and we are doing everything we can to make sure that they get a book. I've taken-
 
 [00:44:47] Art Bell:  
 Do the wild thing at 775-727-1295.
@@ -854,19 +854,19 @@ They were getting ready to ship the books. They had a book distributor here in t
 Oh my God.
 
 [00:46:51] Kathleen A. Keating:  
-And when they finally found it, and I think it was September or almost October, they shipped it to the wrong book distributor, a distributor that didn't even have my book, and they consequently opened the book or box and found out that they didn't handle the book, so they sent it back to Picasso. So it just delayed it and delayed it further. And I've been making attempts since midsummer trying to get people their books, and it's just been a terrible wait for them. I still hear from people that haven't gotten the book yet, and I'll do everything I can. We've got attorneys on it in Canada, or solicitors rather, that are after the books. They're going to try to guarantee that these people do get their books.
+And when they finally found it, and I think it was September or almost October, they shipped it to the wrong book distributor, a distributor that didn't even have my book, and they consequently opened the book or box and found out that they didn't handle the book, so they sent it back to Picasso. So it just delayed it and delayed it further. And I've been making attempts since midsummer trying to get people their books, and it's just been a terrible wait for them. I still hear from people that haven't gotten the book yet, and I'll do everything I can. We've got attorneys on it in Canada, or solicitors rather, that are after the books. And they're going to try to guarantee that these people do get their books.
 
 [00:47:30] Art Bell:  
 All right. Now, for those who do not have their books and wish to tell you they don't have them, how do they get hold of you? Is there an email address?
 
 [00:47:39] Kathleen A. Keating:  
-They're sure as they can email me at `kathleen@kathleenkeating.com`. That's K-E-A-T-I-N-G, `kathleen@kathleenkeating.com`, or they can write to me in care of Post Office Box 352, Ainsworth, Nebraska, A-I-N-S-W-O-R-T-H, Ainsworth, Nebraska 69210, and I'll be happy to take your complaint through the attorney and to Picasso to make sure you got your book. We have had some results with this, Art. We've gotten people their books just by sheer persistence. I've even gone to the point of buying books off of `amazon.com`, trying to fill orders myself, but I just don't have the money to do that.
+There sure is. They can email me at `kathleen@kathleenkeating.com`. That's K-E-A-T-I-N-G, `kathleen@kathleenkeating.com`, or they can write to me in care of Post Office Box 352, Ainsworth, Nebraska, A-I-N-S-W-O-R-T-H, Ainsworth, Nebraska 69210, and I'll be happy to take your complaint through the attorney and to Picasso to make sure you got your book. We have had some results with this, Art. We've gotten people their books just by sheer persistence. I've even gone to the point of buying books off of `amazon.com`, trying to fill orders myself, but I just don't have the money to do that.
 
 [00:48:21] Art Bell:  
 Wow.
 
 [00:48:22] Kathleen A. Keating:  
-Picasso isn't paying me either, so it's just it's been a horrible experience. And I apologize to everybody that ordered a book that didn't get it, or anybody that had to wait for it.
+Picasso isn't paying me either, so it's just, it's been a horrible experience. And I apologize to everybody that ordered a book that didn't get it, or anybody that had to wait for it.
 
 [00:48:33] Art Bell:  
 Well, other things have happened. I just read the big terrestrial happening. I mean, 10,000 invoices, poof.
