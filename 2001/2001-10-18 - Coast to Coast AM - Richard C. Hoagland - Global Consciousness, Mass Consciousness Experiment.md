@@ -367,13 +367,13 @@ Ah, well, Dean, you actually or Costa's had on when you've not been there. One o
 I've heard the name. Yes.
 
 [00:57:56] Richard C. Hoagland:  
-He's a very famous Catholic priest who was a kind of a holistic generalist of the last century. And at the top of Nelson's description of what they did, called Gathering of Global Mind, he has this really amazing quote that I think will set the tenor for the evening. He says, "Someday, after mastering winds, waves, tides, and gravity, we shall harness the energies of love, and then, for the second time in the history of the world, man will have discovered-" So this was their resonator. This was their idea. Could they somehow measure the idea of a growing global mind? And because the technology has been improving, you know, decade after decade after decade, there's all kinds of ways to, you know, you have the internet, you have computers, you have, you know, sensory, you know, microprocessors.
+He's a very famous Catholic priest who was a kind of a holistic generalist of the last century. And at the top of Nelson's description of what they did, called Gathering of Global Mind, he has this really amazing quote that I think will set the tenor for the evening. He says, "Someday, after mastering winds, waves, tides, and gravity, we shall harness the energies of love, and then, for the second time in the history of the world, man will have discovered fire." So this was their raison d'être. This was their idea. Could they somehow measure the idea of a growing global mind? And because the technology has been improving, you know, decade after decade after decade, there's all kinds of ways to, you know, you have the internet, you have computers, you have, you know, sensory, you know, microprocessors.
 
 [00:58:54] Art Bell:  
 But how would you go about measuring the global mind?
 
 [00:58:58] Richard C. Hoagland:  
-That was the big, big MacGuffin, as Hitchcock used to say. What they finally decided to do, and apparently was based out of a project that Princeton, that Nelson was running, called PEAR, P-E-A-R, which is an acronym that stands for something which I don't remember at the moment.
+That was the big, big MacGuffin, as Hitchcock used to say. What they finally decided to do, and apparently was based out of a project at Princeton, that Nelson was running, called PEAR, P-E-A-R, which is an acronym that stands for something which I don't remember at the moment.
 
 [00:59:13] Art Bell:  
 Oh, I have the PEAR software here, as you know, where you affect a random number generator on your PC.
@@ -421,13 +421,13 @@ And you're out in the middle of the country, you'll see all that speckle.
 Yes.
 
 [01:02:11] Richard C. Hoagland:  
-That is random white noise, and what they were able to do was to hook up with a laptop, these little gadgets that they made up that were extremely portable, and they called them eggs, E-G-G-S, because it was a kind of a pun on the idea that they wanted to wire the world, and they wanted to do something like an electroencephalogram, but they actually were playing with the phrase electrogaiagram, the idea that Gaia, the consciousness of the Earth, diagram.
+That is random white noise, and what they were able to do was to hook up with a laptop, these little gadgets that they made up that were extremely portable, and they called them eggs, E-G-G-S, because it was a kind of a pun on the idea that they wanted to wire the world, and they wanted to do something like an electroencephalogram, but they actually were playing with the phrase ElectroGaiaGram, the idea that Gaia, the consciousness of the Earth, diagram.
 
 [01:02:43] Art Bell:  
 That's good.
 
 [01:02:44] Richard C. Hoagland:  
-Electrogaiagram, and then of course that was EEG.
+ElectroGaiaGram, and then of course that was EEG.
 
 [01:02:48] Art Bell:  
 Yes.
@@ -463,7 +463,7 @@ They started with Diana's death and the funeral in 1997, September of '97.
 You're kidding! So they got a- So what happened?
 
 [01:04:30] Richard C. Hoagland:  
-Well, they have page after page after page on their website, which is linked to a very long article that we have put on our website, and we've got a bunch of links up on Art Bell tonight. So just you know, click on the ones that are find you find interesting. They found a measurable effect. They had apparently 30 of these gadgets distributed around the world, as I understand it.
+Well, they have page after page after page on their website, which is linked to a very long article that we have put on our website, and we've got a bunch of links up on Art Bell tonight. So just you know, click on the ones that you find interesting. They found a measurable effect. They had apparently 30 of these gadgets distributed around the world, as I understand it.
 
 [01:04:53] Art Bell:  
 Oh.
