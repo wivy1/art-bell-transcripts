@@ -329,7 +329,7 @@ I had a chance first time to see on your internet. I've been listening to your s
 Yes.
 
 [00:32:30] Caller 7:  
-By chance, I caught your show, and I did get a chance to see on the internet some of the photographs you guys had about all these things and everything, and friend of mine was wondering, oh, some of them are fake and everything.
+By chance, I caught your show, and I did get a chance to see on the internet some of the photographs you guys had about all these things and everything, and a friend of mine was wondering, oh, some of them are fake and everything.
 
 [00:32:45] Art Bell:  
 Of course they are.
@@ -638,13 +638,13 @@ So you asked how you know how I became a skeptic. I actually used to believe a l
 Yes.
 
 [00:49:49] Michael Shermer:  
-And I remember seeing articles by about him by experimental psychologists, PhDs, who had tested him, and these were people that you know were really smart and well educated. And I wanted to be a PhD psychologist, and I thought, well, they say there's something to it. There must be something to it. And there was a paranormal lab set up at UCLA by Thelma Moss, and I thought, wow, okay, those people are they're really smart and educated, so there must be something to this. And then I saw the Amazing Randi, James Randi, on the Tonight Show with Johnny Carson, and he was doing all the same so-called paranormal tricks that the psychics were doing. And I thought, oh, well, there's something going on here. And Randi made an interesting point that I'll never forget, and that is that scientists are not trained to look for intentional deception. They're looking for unintentional deception by nature, camouflage, true hidden patterns, and things like that. But sometimes people just cheat and lie, sometimes make stuff up, and scientists are no better than anybody else at detecting that. So that told me that we can all be fooled. And then the study of illusion and magic showed me how easy it is actually, and for any of us to be fooled. Then, when you get into the study of self-deception, it becomes even more powerful and obvious.
+And I remember seeing articles by about him by experimental psychologists, PhDs, who had tested him, and these were people that you know were really smart and well educated. And I wanted to be a PhD psychologist, and I thought, well, they say there's something to it. There must be something to it. And there was a paranormal lab set up at UCLA by Thelma Moss, and I thought, wow, okay, those people are they're really smart and educated, so there must be something to this. And then I saw the Amazing Randi, James Randi, on the Tonight Show with Johnny Carson, and he was doing all the same so-called paranormal tricks that the psychics were doing. And I thought, oh, well, there's something going on here. And Randi made an interesting point that I'll never forget, and that is that scientists are not trained to look for intentional deception. They're looking for unintentional deception by nature, camouflage, true hidden patterns, and things like that. But sometimes people just cheat and lie, sometimes make stuff up, and scientists are no better than anybody else at detecting that. So that told me that we can all be fooled. And then the study of illusion and magic showed me how easy it is actually, and for any of us to be fooled. And then, when you get into the study of self-deception, it becomes even more powerful and obvious.
 
 [00:51:09] Art Bell:  
 I know a number of witches, doctor, and they fully believe their power is absolutely real. That the magic they do is very, very real. Have you ever encountered a witch? Looked into witchcraft at all? And what have you found?
 
 [00:51:29] Michael Shermer:  
-I think there's a similar effect as with the psychics. That there's a lot of self-deception going on there. They get a lot of reinforcement from their followers that that they're doing something very effective, and that makes them think that they are effective, and so what kicks in then is something called the confirmation bias, where we look for and find confirmatory evidence for what we already believe, and we ignore disconfirmatory evidence. And so this is what fuels conspiracy theories. Once you have the conspiracy theory in place, it's easy to find evidence to support it and just ignore all the evidence that doesn't fit. You don't need much evidence to reinforce something you really want to believe. So, for example, people that go to psychics, we've tape recorded the readings, and you can count the number of hits and misses just based on the people nodding yes or no, and the hit rate is pretty low. It's like 10% to 15% correct. And in that context, you think, well, why would anybody believe that? But in fact, what you see is them saying, well, it's incredible that he got this to take the way back to.
+I think there's a similar effect as with the psychics. That there's a lot of self-deception going on there. They get a lot of reinforcement from their followers that that they're doing something very effective, and that makes them think that they are effective, and so what kicks in then is something called the confirmation bias, where we look for and find confirmatory evidence for what we already believe, and we ignore disconfirmatory evidence. And so this is what fuels conspiracy theories. Once you have the conspiracy theory in place, it's easy to find evidence to support it and just ignore all the evidence that doesn't fit. And you don't need much evidence to reinforce something you really want to believe. So, for example, people that go to psychics, we've tape recorded the readings, and you can count the number of hits and misses just based on the people nodding yes or no, and the hit rate is pretty low. It's like 10% to 15% correct. And in that context, you think, well, why would anybody believe that? But in fact, what you see is them saying, well, it's incredible that he got this to take the way back to.
 
 [00:52:34] Art Bell:  
 But doctor, let me just stop you for a second. If going by your own words, you said the hit rate is 10% to 15%. When you're talking about somebody reciting completely random things,
@@ -713,7 +713,7 @@ Well, this whole statement you're making is a bit of a quantum leap, isn't it? N
 Listen. I mean, there's a simple physics problem here. These quantum effects, weird as they are, all occur at the level below the size of the atom itself. They're happening down at the size of electrons.
 
 [00:56:18] Art Bell:  
-But doctor, let's just stop. Let's stop at quantum for a second, okay? I mean, just the fact that these effects occur at all are beyond everything we know. Now we've confirmed they do occur; these quantum effects do occur. Doesn't that make you scratch your little skeptic skull?
+But doctor, let's just stop at the moment. Let's stop at quantum for a second, okay? I mean, just the fact that these effects occur at all are beyond everything we know. Now we've confirmed they do occur; these quantum effects do occur. Doesn't that make you scratch your little skeptic skull?
 
 [00:56:36] Michael Shermer:  
 No, because they've been confirmed experimentally.
@@ -956,7 +956,7 @@ No, practically speaking, no. I mean, philosophically, technically, yeah. I can'
 Well, what about the evidence there is? I mean, like the Bible, for example. I mean, you know, there's
 
 [01:13:06] Michael Shermer:  
-Bible. The Bible has written all over it evidence of its human construction. It's socially, culturally bound. It's an edited book. It's obviously an edited book. All biblical scholars agree. Virtually all biblical scholars agree that this is the case. It's obviously edited. The authors are writing against each other. They're arguing amongst themselves. There were books that were left out. Why were they left out? Because there was a committee that voted which books should go in, which books should go out.
+Bible. The Bible has written all over it evidence of its human construction. It's socially, culturally bound. It's an edited book. It's obviously an edited book. All biblical scholars agree. Virtually all biblical scholars agree that this is the case. It's obviously edited. The authors are writing against each other. They're arguing amongst themselves. There were books that were left out. Well, why were they left out? Because there was a committee that voted which books should go in, which books should go out.
 
 [01:13:33] Art Bell:  
 What do you mean a committee that voted?
@@ -1321,7 +1321,7 @@ Well, okay, we can deal with that. But no, but what does it mean to say somethin
 Okay,
 
 [01:41:52] Michael Shermer:  
-I move that. If you expand the sphere of science into the unknown, the supernatural and the paranormal are simply going to disappear, just won't exist anymore.
+I move that. If you expand the sphere of science into the unknown, the supernatural and the paranormal are simply going to disappear. They just won't exist anymore.
 
 [01:42:01] Art Bell:  
 Well, maybe what you're scoffing at now, though, will become fact.
@@ -1330,7 +1330,7 @@ Well, maybe what you're scoffing at now, though, will become fact.
 That's right. If it does, fine. But we would want to know what's the mechanism. What do you mean by prayer? Do you mean thinking positive thoughts? Do you mean actually asking something else to intercede?
 
 [01:42:17] Art Bell:  
-I'm actually, but I'm again, I want to leap beyond just prayer, if we can. Not that there's a thing in the world wrong with prayer. We're asking for it for Anne, in fact. But I'm saying that there's an awful lot of consciousness work being done at these universities that is absolutely astounding. I'm going to give you another one. All right. So we move away from God for just a moment. This study with computers or eggs-they're called. I'm sure you're at least a little up on that, aren't you?
+I'm actually, but I'm again, I want to leap beyond just prayer, if we can. Not that there's a thing in the world wrong with prayer. We're asking for it for Anne, in fact. But I'm saying that there's an awful lot of consciousness work being done at these universities that is absolutely astounding. I'm going to give you another one. All right. So we can move away from God for just a moment. This study with computers or eggs-they're called. I'm sure you're at least a little up on that, aren't you?
 
 [01:42:49] Michael Shermer:  
 On the which, I didn't hear you.
@@ -1585,7 +1585,7 @@ You the difference with science?
 Would you go as far as to scoff at faith?
 
 [01:59:19] Michael Shermer:  
-No, no, no. I mean, what would be the point? It's our point here is to understand why people believe.
+No, no, no. I mean, what would be the point? It's our point here is to understand why people believe that.
 
 [01:59:26] Art Bell:  
 So then you're a compassionate skeptic. Then
@@ -2131,7 +2131,7 @@ It's pretty damn unlikely to happen. Yeah.
 Would you say miracle?
 
 [02:36:37] Michael Shermer:  
-It's a miracle if we define a miracle as say million to one odds. But if you have enough places to try it, will happen.
+It's a miracle if we define a miracle as say million to one odds. But if you have enough places to try it, it will happen.
 
 [02:36:44] Art Bell:  
 But we, you know, but here's where it happened.
@@ -2404,7 +2404,7 @@ Oh, I think more environment. Really? Just exposure to a driving curiosity mysel
 Was there any moment when you had an epiphany and you just said suddenly, my God, I'm a skeptic.
 
 [02:47:19] Michael Shermer:  
-Really, more, my God, I'm a scientist, or I'm, I want to take a scientific perspective. And it wasn't a moment; it was a lot of moments. Really, in graduate school, I was taking a course on evolutionary theory that met Tuesday nights from seven to ten, and then the class adjourned after that. Went to the local bar, where we sat and had adult beverages and talked about you know the Big Bang and God and religion and so
+Really, more, my God, I'm a scientist, or I'm, I want to take a scientific perspective. And it wasn't a moment; it was a lot of moments. Really, in graduate school, I was taking a course on evolutionary theory that met Tuesday nights from seven to ten, and then the class adjourned after that and went to the local bar, where we sat and had adult beverages and talked about you know the Big Bang and God and religion and so
 
 [02:47:47] Art Bell:  
 That's where you figured it out.
