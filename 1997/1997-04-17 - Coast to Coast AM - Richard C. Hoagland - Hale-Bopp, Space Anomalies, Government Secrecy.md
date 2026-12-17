@@ -422,7 +422,7 @@ My God! All right, well that's yet another twist. Hold on, we'll come back and p
 Right back to where we started from. Love is good, love five. That's 702-727-1295. First time callers can recharge Bell at 702-727-1222. 702-727-1222. Now
 
 [00:56:31] Art Bell:  
-Here again, Art Bell. Good morning, everybody. My guest is Richard C. Hoagland, and we are at a critical moment. Which which he interjected just before the break. We'll get back to it in a moment. The Heaven Gate, Heaven's Gate suicides, not suicides. We'll be right back on that one. Believe me, commodities six nine. Tell the Art Bell told you to call. That's one eight hundred four zero six zero four six nine. All right, right. Here we go. Back to Richard C. Hoagland in Manhattan. Richard, an immediate pickup from where we left off. You said that the Heaven's Gate suicides may not have been suicides. On on oh, we've lost Richard C. Hoagland. Now how did that happen? That was I was assured that was impossible. That we could lose Richard C. Hoagland, but we have done that. So I'm going to have to get back in touch with him. Oh my! So it goes. So I'm going to take another quick break of break on necessity. We'll call it here and get Richard back on the telephone again. So stay right where you are. Oh, you mean to lose with those symptoms? So call one eight hundred two four nine six zero six zero again one eight hundred two four nine six zero six zero. Well, every time you say something a little sensitive, we get cut off. Hi, Richard. All right, now look. Right back to it. We have to go right back to it. You said the suicides may not have been suicide. What do you mean?
+Here again, Art Bell. Good morning, everybody. My guest is Richard C. Hoagland, and we are at a critical moment. Which which he interjected just before the break. We'll get back to it in a moment. The Heaven Gate, Heaven's Gate suicides, not suicides. We'll be right back on that one. Believe me, commodities six nine. Tell the Art Bell told you to call. That's 1-800-406-0469. All right, right. Here we go. Back to Richard C. Hoagland in Manhattan. Richard, an immediate pickup from where we left off. You said that the Heaven's Gate suicides may not have been suicides. On on oh, we've lost Richard C. Hoagland. Now how did that happen? That was I was assured that was impossible. That we could lose Richard C. Hoagland, but we have done that. So I'm going to have to get back in touch with him. Oh my! So it goes. So I'm going to take another quick break of break on necessity. We'll call it here and get Richard back on the telephone again. So stay right where you are. Oh, you mean to lose with those symptoms? So call one eight hundred two four nine six zero six zero again one eight hundred two four nine six zero six zero. Well, every time you say something a little sensitive, we get cut off. Hi, Richard. All right, now look. Right back to it. We have to go right back to it. You said the suicides may not have been suicide. What do you mean?
 
 [00:58:06] Richard C. Hoagland:  
 Well, I mean, let me start with the obvious. Has anybody asked the question? Normally, when you find thirty nine dead people, the first question that the police are supposed to ask is, did these people voluntarily walk off the plank, or did they have assistance? Of course. And if they did, you know, how deeply do you probe to find out if, in fact, they were murdered? So it would like suicide. Now the problem with the investigation, as I've been watching it from this coast, is that because these people were kooks, because they believed something that was so outrageous compared to the norms of San Diego or Rancho Santa Fe, sure. Because it was so out of bounds, immediately the normal procedure to be curious and skeptical and ask hard questions, be it detectives or whatever, seemed to go by the board. And we heard something from the coroner who seemed, frankly, more excited to be on television than he seemed to be interested in solving a problem. And nowhere did we hear one leading question about how we know for certain these people actually committed suicide, despite the blatant and repeated contradictions to what we thought we saw on television, and I could go through. I've just done the entire program going through the contradictions. That's what I do for a living these days: is look at contradiction between what we are told and what the facts really are.
@@ -1202,7 +1202,7 @@ To
 Happen.
 
 [01:53:34] Art Bell:  
-Okay, hold tight. We'll pick this up after the top of the hour. All right. Let me quickly mention, and then we will hear from Richard after the top of the hour about his book. I do have a book. It's called The Quickening, and the the first edition is nearly sold out. If you order now, you will get an autographed first edition copy. Within the next few days, it's going to be sold out. I've never seen. I guess publisher said it. He's never seen anything like it in his whole life. So if you want an autographed copy of the quickening, call one eight hundred eight six four seven nine nine one. That's one eight hundred eight six four seven nine nine one.
+Okay, hold tight. We'll pick this up after the top of the hour. All right. Let me quickly mention, and then we will hear from Richard after the top of the hour about his book. I do have a book. It's called The Quickening, and the the first edition is nearly sold out. If you order now, you will get an autographed first edition copy. Within the next few days, it's going to be sold out. I've never seen. I guess publisher said it. He's never seen anything like it in his whole life. So if you want an autographed copy of the quickening, call 1-800-864-7991. That's 1-800-864-7991.
 
 [01:54:22] Unknown Speaker 17:  
 Right now. We'll be right
@@ -1256,7 +1256,7 @@ If you want to go historically and chronologically, I would order the temperatur
 Okay.
 
 [01:58:04] Richard C. Hoagland:  
-It's available through one eight hundred eight six four seven nine nine one. That is a very familiar number. Doesn't that have a familiar ring to it? One eight hundred eight six four seven nine nine one. Hundreds
+It's available through 1-800-864-7991. That is a very familiar number. Doesn't that have a familiar ring to it? 1-800-864-7991. Hundreds
 
 [01:58:18] Art Bell:  
 Materials. Probably not. Well, it's a nice idea. Why don't we
@@ -1286,13 +1286,13 @@ And they provided us the tape, and we made that tape now available, and it's cal
 Yeah, it is.
 
 [02:01:15] Richard C. Hoagland:  
-All right. So all of that one eight hundred eight six four seven nine nine one. Then of course there are the monographs. There's the work on Clementine we've been doing on the moon, which is now analyzing you know the Apollo imagery, the Lunar Orbiter imagery, the Clementine data, then there is the paper itself that is getting a lot of press this week. That Ted Koppel very gently and graciously acknowledged.
+All right. So all of that 1-800-864-7991. Then of course there are the monographs. There's the work on Clementine we've been doing on the moon, which is now analyzing you know the Apollo imagery, the Lunar Orbiter imagery, the Clementine data, then there is the paper itself that is getting a lot of press this week. That Ted Koppel very gently and graciously acknowledged.
 
 [02:01:38] Art Bell:  
 Yes.
 
 [02:01:39] Richard C. Hoagland:  
-And Terence Dickinson and Arthur Clarke and Bob Jastrow and many others that I wrote almost 20 years ago. We have resurrected it from the stacks of Star and Sky. Ah, may she rest in peace. We put it together. We provided to you in hard copy. I will even sign it if you want. All you have to do is call one eight hundred eight six four seven nine nine one, or log on to our website enterprisemission dot com or Art Bell's website, and you'll see the Enterprise logo at the top. Follow the little arrows, and it will take you to Ships Stores.
+And Terence Dickinson and Arthur Clarke and Bob Jastrow and many others that I wrote almost 20 years ago. We have resurrected it from the stacks of Star and Sky. Ah, may she rest in peace. We put it together. We provided to you in hard copy. I will even sign it if you want. All you have to do is call 1-800-864-7991, or log on to our website enterprisemission dot com or Art Bell's website, and you'll see the Enterprise logo at the top. Follow the little arrows, and it will take you to Ships Stores.
 
 [02:02:13] Art Bell:  
 All right, Richard, want a couple of real quick things, then we'll go on to help Bob. And it is this: last night on the program, I had an array of people. One of them was Peter Davenport from the UFO Reporting Center
@@ -1436,7 +1436,7 @@ Because it's the key to our past.
 All
 
 [02:13:23] Art Bell:  
-Right, hold it right there. To get Richard's materials or to get my book, The Quickening, Richard has has a whole bunch of materials. Monuments of Mars would be a good place to start. In my book, The Quickening. You can call now. One eight hundred eight six four seven nine nine one. That's one eight hundred eight six four seven nine nine one. Hail Bob, just ahead.
+Right, hold it right there. To get Richard's materials or to get my book, The Quickening, Richard has has a whole bunch of materials. Monuments of Mars would be a good place to start. In my book, The Quickening. You can call now. 1-800-864-7991. That's 1-800-864-7991. Hail Bob, just ahead.
 
 [02:13:53] Unknown Speaker 7:  
 Parents.
@@ -1445,7 +1445,7 @@ Parents.
 Calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now
 
 [02:14:39] Art Bell:  
-Here again, Art Bell. Well, a lot of hot information on this show this morning. If you would like a copy of this program, it's going to be a five hour program, no doubt about that. You can begin ordering it now at 1-800-917-4278. That's one eight hundred nine one seven four two Richard C. Hoagland, back in a moment. Why is it a good idea? Seven four six two seven. That's one eight hundred five five seven four six two seven. You've got nothing to lose but the fat. All right. Now we're going to talk a bit about Hale-Bopp, and I think the key question is again, why it would be important whether a comet like Hale-Bopp or other comets would be made up of one single entity, one dirty snowball, burning its way across the cosmos, or many orbiting items that appear to be one item. Richard, why is it important?
+Here again, Art Bell. Well, a lot of hot information on this show this morning. If you would like a copy of this program, it's going to be a five hour program, no doubt about that. You can begin ordering it now at 1-800-917-4278. That's one eight hundred nine one seven four two Richard C. Hoagland, back in a moment. Why is it a good idea? Seven four six two seven. That's 1-800-557-4627. You've got nothing to lose but the fat. All right. Now we're going to talk a bit about Hale-Bopp, and I think the key question is again, why it would be important whether a comet like Hale-Bopp or other comets would be made up of one single entity, one dirty snowball, burning its way across the cosmos, or many orbiting items that appear to be one item. Richard, why is it important?
 
 [02:15:37] Richard C. Hoagland:  
 Okay, as I said before the break, because if it's more than one chunk, more than one iceberg,
@@ -1730,7 +1730,7 @@ Right.
 If that's true, what else might also be a blind
 
 [02:34:40] Art Bell:  
-Alley? All right. We will consider that. Stay right where you are. To get my book, The Quickening, or Richard's materials, including the Monuments of Mars, call one eight hundred eight six four seven nine nine one. I'm Art Bell, and this is CBC.
+Alley? All right. We will consider that. Stay right where you are. To get my book, The Quickening, or Richard's materials, including the Monuments of Mars, call 1-800-864-7991. I'm Art Bell, and this is CBC.
 
 [02:34:59] Unknown Speaker 22:  
 Five
@@ -1925,7 +1925,7 @@ To use it. But be careful about calling Ted your friend. I mean, he said somethi
 Well, actually, I have new data. There's another data
 
 [02:51:06] Art Bell:  
-Point. All right, another data point. We shall get to shortly. If you would like Richard C. Hoagland's material, and a good starting point, I think would be the Monuments of Mars. or you would like a signed first edition? That is an autographed copy, first edition of my book, which is now only going to be available for a few more days. That's how fast it's, and the whole first printing is going to be gone. Either way, for Richard's materials or my new book, The Quickening, you can call 24 hours a day one eight hundred eight six four seven nine nine one. That's one eight hundred eight six four seven nine nine one. From the High Desert, this is CBC, the talk station, AM fifteen hundred
+Point. All right, another data point. We shall get to shortly. If you would like Richard C. Hoagland's material, and a good starting point, I think would be the Monuments of Mars. or you would like a signed first edition? That is an autographed copy, first edition of my book, which is now only going to be available for a few more days. That's how fast it's, and the whole first printing is going to be gone. Either way, for Richard's materials or my new book, The Quickening, you can call 24 hours a day 1-800-864-7991. That's 1-800-864-7991. From the High Desert, this is CBC, the talk station, AM fifteen hundred
 
 [02:52:12] Unknown Speaker 26:  
 KSTP.
