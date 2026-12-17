@@ -3742,4 +3742,4 @@ Well, I guess when you're in Bavaria, every day is Halloween. Anyway, listen, bl
 Thank you.
 
 [03:32:00] Art Bell:  
-Good night. Good night from the homeland here. Well, all right, folks, that does it. That's Ghost to Ghost AM. Five hours' worth. It's been my pleasure, as it will be every year. I have an opportunity to do it for you. One thing it should have done is to have caused you to stop for a moment and think as you listen to some of these obviously true stories. There's got to be something more. From the high desert, good night.
+Good night. Good night from the homeland here. Well, all right, folks, that does it. That's Ghost to Ghost AM. Five hours' worth. It's been my pleasure, as it will be every year I have an opportunity to do it for you. One thing it should have done is to have caused you to stop for a moment and think as you listen to some of these obviously true stories. There's got to be something more. From the high desert, good night.
