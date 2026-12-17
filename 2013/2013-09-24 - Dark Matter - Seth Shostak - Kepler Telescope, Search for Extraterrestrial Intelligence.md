@@ -554,7 +554,7 @@ All right. Fine. I'm with you on the hundred light years away. Let's, for just a
 Yes, yes. Yeah, not sure whether it's animal, vegetable, or mineral. If it's one light year away, of course, it's closer. Yeah, it's closer than the nearest other star. So, it's something I guess artificial. It's some sort of craft.
 
 [01:11:01] Art Bell:  
-Huh. A craft, and it's coming in our direction. So, now would you announce that, or would you run that by some people before you did? And yes, I know you'd check it out, make sure that it's real, McCoy, and all that. Now, assuming that's been done, it's a light year away. It's coming our way. Who do you tell?
+Huh. A craft, and it's coming in our direction. So, now would you announce that, or would you run that by some people before you did? And yes, I know you'd check it out, make sure that it's real McCoy, and all that. Now, assuming that's been done, it's a light year away. It's coming our way. Who do you tell?
 
 [01:11:24] Seth Shostak:  
 Well, I think that that would be to begin with. You don't know that it's coming our way if you're the only one looking at it, right?
