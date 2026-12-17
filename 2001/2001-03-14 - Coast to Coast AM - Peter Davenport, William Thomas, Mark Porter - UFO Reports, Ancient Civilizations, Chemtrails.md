@@ -241,7 +241,7 @@ Okay,
 Nothing new about that. I've been saying it for years. It's going to be inscribed on my gravestone. Turn off your radio.
 
 [00:36:57] Caller 4:  
-There used to not be any screeners on this, and I called last night to.
+There used to not be any screeners on this, and I called last night to-
 
 [00:37:01] Art Bell:  
 There are no screeners. There's only me.
@@ -259,19 +259,19 @@ Well, son of a gun, you are. Oh darn it! Well, anyway, hey, your Dr. Thompson la
 Yes.
 
 [00:37:18] Caller 4:  
-Dr. Thompson, he has quite a few good points, but you know I have a whole bunch of books from prior to the first of this century. They were written, and there were a number of very good studies done on the existence of the Atlantean and the Myrian continents.
+Dr. Thompson, he has quite a few good points, but you know I have a whole bunch of books from prior to the first of this century. They were written, and there were a number of very good studies done on the existence of the Atlantean and the Lemurian continents.
 
 [00:37:42] Art Bell:  
 Yes,
 
 [00:37:43] Caller 4:  
-And one I have right in front of me here.
+And one I have right in front of me here is-
 
 [00:37:46] Art Bell:  
 All right. Well, look, no argument. I think all of us, at least that listen to this program, the majority of us believe that there were other civilizations that came before ours. We argue about whether it was Sitchin's way or Thompson's way or Forbidden Archaeologist's way, or you know, but we all pretty much agree there may have been stuff that's come and gone.
 
 [00:38:12] Caller 4:  
-Okay, that's true. But there were geological studies done prior to in the during the 18th century, or I mean during the 1800s, which right now in the center of the Atlantic Ocean there is a ridge called the Dolphin Ridge, which was discovered by a British ship called the Dolphin.
+Okay, that's true. But there were geological studies done prior to- in the- during the 18th century, or I mean during the 1800s, which right now in the center of the Atlantic Ocean there is a ridge called the Dolphin Ridge, which was discovered by a British ship called the Dolphin.
 
 [00:38:30] Art Bell:  
 Yeah.
@@ -283,7 +283,7 @@ And this ridge extends from the Azores Islands, which Ignatius Donnelly claims w
 Well, here's what catches me: if civilization has achieved some level of scientific advancement several times in the past, been more or less squished, then, well, we're doing pretty well right now. If you don't look at the stock market, we're doing pretty well right now. And yet the weather is beginning to turn terrible on us. No question about that.
 
 [00:39:39] Caller 4:  
-And the question of whether or not we are having an impact on it, or if it's a normal cycle of the planet.
+And it's a question of whether or not we are having an impact on it, or if it's a normal cycle of the planet.
 
 [00:39:45] Art Bell:  
 Well, you've got to ask yourself: Do you feel lucky this century? You know, something's gonna happen. Yeah, right. Something's gonna happen. All right, sir. I really appreciate your call. Yeah, I think there were others. First-time caller line, you're on the air. Hello.
@@ -292,7 +292,7 @@ Well, you've got to ask yourself: Do you feel lucky this century? You know, some
 Yes.
 
 [00:40:00] Art Bell:  
-Extinguish, extinguish your radio. Oh. Internet off.
+Extinguish, extinguish your radio. You turn, turn that off.
 
 [00:40:05] Caller 5:  
 I'm sorry.
