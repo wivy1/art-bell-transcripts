@@ -2064,10 +2064,10 @@ A basket which, by the way, is looking at least beginning to look for near Earth
 Yep, could happen before the show is over.
 
 [02:47:25] Art Bell:  
-East of the Rockies, you're on the air with Dr. Shostak.
+East of the Rockies, you're on the air with Dr. Shostak. Hello.
 
 [02:47:27] Caller 15:  
-Hello. Yes. Hello, Dr. Shostak. Hello. I was curious. You were a couple of things. One, I've been participating in the SETI@home situation. Is that related at all to your project, or is that a totally separate operation?
+Yes. Hello, Dr. Shostak. Hello. I was curious. You were a couple of things. One, I've been participating in the SETI@home situation. Is that related at all to your project, or is that a totally separate operation?
 
 [02:47:48] Seth Shostak:  
 Yeah. Well, in fact, it is. It is a separate project. Although we have supported the guys at the University of California, Berkeley, who are doing the SETI@home project, we have supported their data gathering. And as a matter of fact, the equipment that gathers the data that you process there on that screensaver at home is located, you know, like 15 feet away from me on the other side of the wall here. It's a big relay rack full of electronics, and it's collecting some data off this telescope. Most of the time, those data are then sent back to Berkeley and then distributed. Some fraction of it is distributed via the the web to people who are doing those data processing. And although the data aren't terribly sensitive because of the way they've been gathered, because millions of people are processing those data, it's very carefully looked at. I mean, that's you know that's a fine tooth comb extraordinaire. So it's a very interesting experiment. It's not our experiment. It's one of the other dozen guys.
