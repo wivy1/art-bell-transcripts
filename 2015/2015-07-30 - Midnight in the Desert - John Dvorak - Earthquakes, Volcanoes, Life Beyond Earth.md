@@ -298,7 +298,7 @@ Yes, it was a magnitude four.
 Okay.
 
 [00:21:42] John Dvorak:  
-So people felt the shaking, but there were. I don't think there was any destruction, but the reason people are also concerned about Hayward, the last major earthquake was 1868. There was about 24,000 people lived on in the East Bay. Today there's over 1.2 million people live in the East Bay.
+So people felt the shaking, but there were. I don't think there was any destruction, but the reason people are also concerned about Hayward, the last major earthquake was 1868. There was about 24,000 people lived in the East Bay. Today there's over 1.2 million people live in the East Bay.
 
 [00:22:06] Art Bell:  
 All right, we don't have a movie for people, but if there were a 8.3 or 4 earthquake in the San Francisco Bay Area, what should we expect?
@@ -612,13 +612,13 @@ Oh heavens, yes. Amarillo, Texas, friend of mine and I used to get in a little V
 Yes, there's been a whole series of people attempting to predict one.
 
 [00:46:19] Art Bell:  
-All right, so people are failing at predicting. Now, here's the other question: What about animals? Jim Berkland is famous for watching the newspaper for missing, lost animals because they he thinks they run away before earthquakes.
+All right, so people are failing at predicting. Now, here's the other question: What about animals? Jim Berkland is famous for watching the newspaper for missing, lost animals because he thinks they run away before earthquakes.
 
 [00:46:37] John Dvorak:  
-Yes, I'm very familiar with Jim Berkland, but no, no one has ever used animals to predict earthquakes. There's a lot of anecdotal evidence, but there's no scientific. And what I mean about that, in order to have scientific evidence for anything, it has to be consistent. You have to have other supportive evidence for it. At some point, you have to come up with a mechanism for it, and you have to be able to use it to sort of predict what's going to happen. And the problem with using animals is that people tell me that their dog, horse, Cat ran away, or they came back, or it got active, or fell asleep, and all that is inconsistent. And that's been the fundamental problem with animal predictions. And people have looked at over a hundred different species, and there's just is nothing consistent about it.
+Yes, I'm very familiar with Jim Berkland, but no, no one has ever used animals to predict earthquakes. There's a lot of anecdotal evidence, but there's no scientific. And what I mean about that, in order to have scientific evidence for anything, it has to be consistent. You have to have other supportive evidence for it. At some point, you have to come up with a mechanism for it, and you have to be able to use it to sort of predict what's going to happen. And the problem with using animals is that people tell me that their dog, horse, Cat ran away, or they came back, or it got active, or fell asleep, and all that is inconsistent. And that's been the fundamental problem with animal predictions. And people have looked at over a hundred different species, and there just is nothing consistent about it.
 
 [00:47:36] Art Bell:  
-Okay, so really, when you boil everything you've said down, there we just don't understand earthquakes. We don't understand them to the point that we can predict them at all. Fair.
+Okay, so really, when you boil everything you've said down, we just don't understand earthquakes. We don't understand them to the point that we can predict them at all. Fair.
 
 [00:47:50] John Dvorak:  
 That's right, and we don't even know if the physics of large earthquakes even permit it. For example, scientists talk about something being non-deterministic, or it is determined. For example, the orbit of the moon is determined, and I can tell you when an eclipse is going to happen. All that is deterministic. Earthquakes seem to be non-deterministic, which means we may not have any hope of predicting them.
@@ -645,7 +645,7 @@ Well, let me say I've never met a volcano I didn't like. Even Yellowstone. I fin
 Oh, that's cool. Yeah.
 
 [00:49:13] John Dvorak:  
-All of and even looking at the debris from the last major eruptions. All of that all that is very spectacular.
+All of and even looking at the debris from the last major eruptions. All of that is very spectacular.
 
 [00:49:22] Art Bell:  
 That said, if Yellowstone, if the caldera, boom, blew up, what would happen?
@@ -1242,7 +1242,7 @@ And these people said what they saw were patterns on it, and if there are patter
 Oh, oh, you had me going, and then you crushed me.
 
 [01:28:33] John Dvorak:  
-But it was intriguing. Now, I mentioned at my observatory, I've had a group of observers there. You certainly heard of dark energy and dark matter.
+But it was intriguing. Now, I mentioned at my observatory, I've had a group of observers there. You've certainly heard of dark energy and dark matter.
 
 [01:28:44] Art Bell:  
 Oh my goodness, yes.
