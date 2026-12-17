@@ -2321,10 +2321,10 @@ I'm Sacramento.
 Sacramento. All right. Well, let's hear how you follow that last act.
 
 [01:53:56] Caller 24:  
-That was that was really pretty funny. mean that guy should never be on the air.
+That was really pretty funny. I mean, that guy should never be on the air.
 
 [01:54:05] Art Bell:  
-Well, if he hadn't been, though, we wouldn't have got that last.
+Well, if he hadn't been, though, we wouldn't have got that laugh.
 
 [01:54:08] Art Bell:  
 That's right.
