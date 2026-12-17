@@ -617,10 +617,10 @@ No, but.
 All right, let's hold it a minute. Hold it a minute. Hold it a minute. Sure, slow down. Take a breath. What is it specifically that she said that you that you take issue with?
 
 [01:06:18] Caller 1:  
-Well, I think what she's saying is, it's a mixture of what Jesus has said in the Bible, in the New Testament, but it's wrapped. You know, it's kind of like the movie said. It's wrapped in an enigma. I mean, it's what she's saying is nothing that anyone can get their hands on. Jesus foretold in the Bible that we would have earthquakes, we would have beginning of birth pangs, but that there would be hope at the end of all that. I
+Well, I think what she's saying is, it's a mixture of what Jesus has said in the Bible, in the New Testament, but it's wrapped. You know, it's kind of like the movie said. It's wrapped in an enigma. I mean, it's what she's saying is nothing that anyone can get their hands on. Jesus foretold in the Bible that we would have earthquakes, we would have beginning of birth pangs, but that there would be hope at the end of all that.
 
 [01:06:48] Art Bell:  
-Think she said that.
+I think she said that.
 
 [01:06:50] Caller 1:  
 Well, at least no offense. I didn't. I didn't pick up on it, and I'm. I'm sure she's a wonderful person. I just can't. You know that to me, it's a lot of doublespeak, and and as a Christian, I don't. I don't really think that's something someone can get a handle on. You can read what she's talking about in the New
@@ -749,10 +749,10 @@ Back up
 To it. We we
 
 [01:16:58] Moira Timms:  
-Got thrown out. Yes. Nice. Vanished. So, what this means is we have free will, and the the point of the whole exercise is to get back to the place we left and qualify for godhood, And so, the fact that the world doing the things it does and the people behaving the way they do has absolutely nothing to do with God. He says, if you want to do it this way, do it and learn by your own mistakes. It's
+Got thrown out. Yes. Nice. Vanished. So, what this means is we have free will, and the the point of the whole exercise is to get back to the place we left and qualify for godhood, And so, the fact that the world doing the things it does and the people behaving the way they do has absolutely nothing to do with God. He says, if you want to do it this way, do it and learn by your own mistakes.
 
 [01:17:30] Art Bell:  
-Called free will.
+It's called free will.
 
 [01:17:31] Moira Timms:  
 Free will. So we learn. There's nothing like a bit of suffering to make us modify our behaviour. You see, it's a great learning process. We can learn through other ways, but you know the pattern of human nature has been to just wait until you know you're up against a wall and do something. So it is a place of suffering. The world it hasn't been happy, and part of what this sorting out period is about, I believe, and you know what the prophets seem to be saying, is that this is a time when you know school is over. We're coming to the graduating point. Some people will graduate and some people won't. And we look at the native traditions. People who have lived this way for hundreds of years and haven't been civilized in the same way that Western culture has. They have a phenomenon which they call an initiation. Many of the wise people in native culture, who are shamans, people of certain abilities, great healers, great visionaries. Yes. They come to qualify for this by tremendous suffering, and it's like there's always this story that is the same. It's like a brush with death, Maybe an after-death experience where you actually were dead and returned. You know there are these people that have been revived. Something that's so bad it tears you apart, and all the mythology has this model of being torn apart, falling apart, being dismembered, and then something miraculous happens, and all the parts come back together again, and reconstitute at a higher level. And so at this higher level, you've got an evolutionary anomaly: a person who is gifted psychically is the healer and moves in a way to benefit all of humanity with whom he or she comes in contact. So I feel, in a sense, this is what the world is coming to. I was talking earlier of you know the original paradise That was the perfect time, and so in all mythology and all these stories, we hear about the beginning when it was perfect and the ending when it wasn't. So as time wears on, things become more and more chaotic. We get further away from our state of wholeness until we fall apart so badly and the chaos is so distracting to us that the only thing we can do is to wait for some internal process to happen in the deep psyche, and this is where these archetypes of wholeness begin to emerge. It's part of an evolutionary process, so that some people will not make it, some people will. The good news is that it's the beginning of a new birth, a
@@ -1022,10 +1022,10 @@ That is, you know, the root for words that have to do with that. That
 Sounds close. Have you ever considered the Sumerian translation of heaven as being the firmament, the hammered bracelet, or what we call today the asteroid belt, which lies between the orbits of Jupiter and Mars?
 
 [01:39:20] Moira Timms:  
-No, I wasn't aware of that. You
+No, I wasn't aware of that.
 
 [01:39:22] Caller 7 (Mark):  
-Need to read some of Sitchin's books.
+You need to read some of Sitchin's books.
 
 [01:39:25] Moira Timms:  
 Some of the
@@ -1070,10 +1070,10 @@ Okay. Go ahead and ask.
 Yes, I had a question. I was wondering, does she believe in the six day theory concerning a day with God is like a thousand years? If she does, how can she correlate that with? mankind continuing to live on and die out.
 
 [01:40:35] Art Bell:  
-All right. Do you do you believe that creation was as is described in the Bible, Moira? Well,
+All right. Do you do you believe that creation was as is described in the Bible, Moira?
 
 [01:40:42] Moira Timms:  
-I think it's metaphorical. I mean, divine celestial time is different than Gregorian time. That's all linear, you know, chronology that we have. I think there were six stages of evolution. You know, we got first off there was energy, then there was gas, right, and then there was plants and animals and humans, and I think we're at the point where we're going to progress from Homo sapiens to probably something that would be more like Homo Christos, a blend of human and divine, superhuman people.
+Well, I think it's metaphorical. I mean, divine celestial time is different than Gregorian time. That's all linear, you know, chronology that we have. I think there were six stages of evolution. You know, we got first off there was energy, then there was gas, right, and then there was plants and animals and humans, and I think we're at the point where we're going to progress from Homo sapiens to probably something that would be more like Homo Christos, a blend of human and divine, superhuman people.
 
 [01:41:14] Art Bell:  
 Another jump in evolution.
