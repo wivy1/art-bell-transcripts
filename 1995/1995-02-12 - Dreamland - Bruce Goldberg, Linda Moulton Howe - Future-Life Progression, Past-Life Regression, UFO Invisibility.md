@@ -74,10 +74,10 @@ Well, in fact, one of the footnotes to this, what I consider to be a very import
 
 It might be more technology than what people speculate about in terms of interdimensional doorway popping in, popping out. This may be strictly technology.
 
-And if any of our Dreamland listeners have any more information about photon deflecting technology or technology that would the cones and rods of the human eye by objects flying over, so they become invisible, please contact me at my Post Office Box 538 in Huntingdon Valley, Pennsylvania, and the zip code is 19006. Well,
+And if any of our Dreamland listeners have any more information about photon deflecting technology or technology that would the cones and rods of the human eye by objects flying over, so they become invisible, please contact me at my Post Office Box 538 in Huntingdon Valley, Pennsylvania, and the zip code is 19006.
 
 [00:11:34] Art Bell:  
-This is liable to get us a contact, all right? Either you or me or both of us by somebody we don't want to talk to.
+Well, this is liable to get us a contact, all right? Either you or me or both of us by somebody we don't want to talk to.
 
 [00:11:39] Linda Moulton Howe:  
 Well, slowly, my slowly steps. I think, least dreamland. I am becoming extremely convinced that we have a lot of listeners with a lot of solid information, and that they are learning that they can communicate anonymously, and we will protect that, but the information which we all need to know.
