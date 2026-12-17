@@ -1344,7 +1344,7 @@ Yes.
 I have two cats, but I'm going to send you photographs of my cats. I think you're going to love them. I have friends who live out where you are. Because of my one male cat, Thrasher,
 
 [01:16:44] Art Bell:  
-Do the wild thing. It's seven zero two seven two seven one two nine five. No, I no, I don't want you, ma'am, ma'am, ma'am. I do not want you to mention any.
+Do the wild thing. It's 702-727-1295. No, I no, I don't want you, ma'am, ma'am, ma'am. I do not want you to mention any.
 
 [01:16:55] Caller 10 (Sherry):  
 Well, it's the only brand I.
