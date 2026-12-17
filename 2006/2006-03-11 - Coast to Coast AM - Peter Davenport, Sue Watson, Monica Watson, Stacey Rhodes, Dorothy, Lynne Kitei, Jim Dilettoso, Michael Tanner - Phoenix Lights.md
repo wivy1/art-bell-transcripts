@@ -131,10 +131,10 @@ Yes,
 I wouldn't call it. Look, I would not call it. For the record, I would not call it a Tesla antenna. I don't know what the hell's going on with that antenna. If anybody wants to do any serious research on that antenna, you're more than welcome to. There is a consistent 300 volt charge on that antenna. Has been ever since I put it up. It's there in clear weather. When foul weather comes, it's even more. But on clear, windless, beautiful days, you can continually get 300 volts, and the rise time is can't even be calculated. It's so fast. You can sit there, and I've got a knife switch on it, and you can go, and you get a big blue arc every time you do it. So, one of these days, somebody's going to come and do some research and figure out for me what it is going on with this antenna. I surely do not know. East of the Rockies, you're on the air. Hello.
 
 [00:23:33] Caller 3:  
-Hi. Hi, Art. Hi. Okay. I have got a theory of how we got down here to
+Hi. Hi, Art. Hi. Okay. I have got a theory of how we got down here to Earth.
 
 [00:23:40] Art Bell:  
-Earth. Okay. Okay.
+Okay. Okay.
 
 [00:23:41] Caller 3:  
 All right. First, Adam and Eve were sent down here, and their job was procreate and build the Great Pyramid.
