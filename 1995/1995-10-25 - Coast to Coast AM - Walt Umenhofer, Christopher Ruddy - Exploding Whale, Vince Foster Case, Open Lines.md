@@ -62,13 +62,13 @@ So we had been talking to Wilbur Turnick, who was the Port Commissioner at that 
 Ah,
 
 [00:09:46] Walt Umenhofer:  
-So I got the local air pollution guy, Vern Atkinson, and I had a realtor by the name of Hartwick and my 12-year-old son, and we had an appointment with Wilbur at nine o'clock in the morning. So we got in the car and we drove down to Florence, and we went to the port commissioner office, and I walked in and announced that we were there, and they said, " Well, Mr. Turnick isn't here." I said, " What do you mean he isn't here? We have an appointment at nine o'clock."
+So I got the local air pollution guy, Vern Atkinson, and I had a realtor by the name of Hartwick and my 12-year-old son, and we had an appointment with Wilbur at nine o'clock in the morning. So we got in the car and we drove down to Florence, and we went to the port commissioner office, and I walked in and announced that we were there, and they said, "Well, Mr. Turnick isn't here." I said, "What do you mean he isn't here? We have an appointment at nine o'clock."
 
 [00:10:12] Art Bell:  
 Right.
 
 [00:10:13] Walt Umenhofer:  
-And we were, by the way, we're also trying to, we were going to promote a port revenue bond. That's the reason we were working through the port commissioner. So I said, " Well, where is he?" He says, " Well, he's out at the north jetty. There's a whale washed ashore out there." So when we got all the information, we said, "Well, what the hell, we're here. Let's go see the whale."
+And we were, by the way, we're also trying to, we were going to promote a port revenue bond. That's the reason we were working through the port commissioner. So I said, "Well, where is he?" He says, "Well, he's out at the north jetty. There's a whale washed ashore out there." So when we got all the information, we said, "Well, what the hell, we're here. Let's go see the whale."
 
 [00:10:31] Art Bell:  
 Well, sure. Why not?
@@ -164,7 +164,7 @@ Yeah, it was a huge mushroom cloud, and this thing was red and black and white, 
 Yes, it does that.
 
 [00:15:23] Walt Umenhofer:  
-And all of a sudden, everybody realized, " Oh God!"
+And all of a sudden, everybody realized, "Oh God!"
 
 [00:15:27] Art Bell:  
 In other words, they were blown to such a high altitude that the wind began to grab them.
@@ -245,13 +245,13 @@ The guy from the everybody come up. This jeep arrived with with all these hard h
 Yeah.
 
 [00:18:19] Walt Umenhofer:  
-They said, " Well, come on to our office." I said, " I'm not going to your office. I said, ' I'm going to call the governor.'"
+They said, "Well, come on to our office." I said, "I'm not going to your office. I said, ' I'm going to call the governor.'"
 
 [00:18:24] Art Bell:  
 The governor,
 
 [00:18:25] Walt Umenhofer:  
-I couldn't get a hold of the governor, but I got a hold of the guy that run the highway commission, and I started telling him the story, and he says, " I got to stop." He says, " You got to tell me." He says, " Did anybody get hurt?" And I said, " No," and he says, " Because I have to stop." I have this is he said, " This is the funniest story I ever heard in my life."
+I couldn't get a hold of the governor, but I got a hold of the guy that run the highway commission, and I started telling him the story, and he says, "I got to stop." He says, "You got to tell me." He says, "Did anybody get hurt?" And I said, "No," and he says, "Because I have to stop." I have this is he said, "This is the funniest story I ever heard in my life."
 
 [00:18:43] Art Bell:  
 Well, is there any way that you know, other than what you told us, about the decision making of this? Somehow, I mean, you figured this gets turned over to the highway department and you know the guys.
@@ -287,7 +287,7 @@ It's worse. It's worse than it's ever been. You know, right after this happened,
 Really?
 
 [00:19:56] Walt Umenhofer:  
-I was living in Louisville then, and they want to know, you know, if I had any objections to them doing this story on this whale. And I said, I have no objections at all. So the fellow he worked on it. I still have a copy of it somewhere, and he called me. It was midnight in Louisville, and he called me from Eugene, and he said he had just come back from Florence or wherever this George lived. And he says, " I just have to tell you what he said." And I said, " What did he say?" He says, " Well, as typical bureaucrat, he says, ' I didn't use enough powder. He says, ' If I had used more dynamite, there wouldn't have been any big."
+I was living in Louisville then, and they want to know, you know, if I had any objections to them doing this story on this whale. And I said, I have no objections at all. So the fellow he worked on it. I still have a copy of it somewhere, and he called me. It was midnight in Louisville, and he called me from Eugene, and he said he had just come back from Florence or wherever this George lived. And he says, "I just have to tell you what he said." And I said, "What did he say?" He says, "Well, as typical bureaucrat, he says, ' I didn't use enough powder. He says, ' If I had used more dynamite, there wouldn't have been any big."
 
 [00:20:36] Art Bell:  
 All right, it is the bottom of the hour, Walt. Hold on. When we come back, I've got a couple more questions for you, and I've got the Channel Two rendition. It'll give everybody the flavor. Flavor. Flavor. We'll be right back.
@@ -451,7 +451,7 @@ Huh?
 Turn your radio. Yes, off. Okay, good.
 
 [00:34:00] Caller 4 (John):  
-Was there anyone that yelled, " There she blows"?
+Was there anyone that yelled, "There she blows"?
 
 [00:34:05] Art Bell:  
 I don't think so.
@@ -799,7 +799,7 @@ This is if you thought the Watergate burglary was something significant, I don't
 And I should underscore that by telling the audience I spoke with this man earlier today on the telephone.
 
 [00:47:35] Christopher Ruddy:  
-Yeah, well, anyone that speaks to him knows that he knows his business, and he has been called in to disputes. We're talking here about, let's say, you find an ancient manuscript and you say, " Well, Shakespeare wrote this." If if he really did write it, it's worth a million dollars. So usually they call in the Mike Tyson of handwriting experts, and that is Reginald Ernest Alton, Mr. Alton from Oxford University.
+Yeah, well, anyone that speaks to him knows that he knows his business, and he has been called in to disputes. We're talking here about, let's say, you find an ancient manuscript and you say, "Well, Shakespeare wrote this." If if he really did write it, it's worth a million dollars. So usually they call in the Mike Tyson of handwriting experts, and that is Reginald Ernest Alton, Mr. Alton from Oxford University.
 
 [00:48:07] Art Bell:  
 Right.
@@ -853,7 +853,7 @@ Well, it was interesting. Mr. Alton said, you know, he said, any time you have a
 Well, of course, of course. So you
 
 [00:51:44] Christopher Ruddy:  
-Why why why the letter doesn't mention suicide or death because Vince Foster apparently didn't write " I'm going to kill myself" or " Goodbye, world."
+Why why why the letter doesn't mention suicide or death because Vince Foster apparently didn't write "I'm going to kill myself" or " Goodbye, world."
 
 [00:51:55] Art Bell:  
 Uh huh. And yet that sounded like kind of a summary note. Nevertheless, I mean, summarizing everything to this point with some something in mind without having said suicide, it did sound kind of final, a summation of the failure or however you want to look at it.
@@ -877,13 +877,13 @@ Yeah.
 How could they possibly ignore evidence of this sort? I mean, I guess CBS could choose to ignore it, protecting its 60 Minutes division. But what about the others, and what about the Associated Press, and what about you know?
 
 [00:52:56] Christopher Ruddy:  
-I mean, Associated Press is the major news outlet in the country, and they didn't send a reporter. And then they got a copy of the report, and they said they were going to do a full news story, or at least a dispatch. I mean, here Reuters did a major dispatch, twice the length that they usually do on these type of were telling people, " Yeah, we're going to do a story," and it ends up they do what's the classic: bury the story. They save it for two paragraphs, literally at the end of a long story on Whitewater hearings that nobody's interested in in Washington. That a panel of experts has declared that the Foster note is a suicide. The government contends otherwise. Blah blah blah.
+I mean, Associated Press is the major news outlet in the country, and they didn't send a reporter. And then they got a copy of the report, and they said they were going to do a full news story, or at least a dispatch. I mean, here Reuters did a major dispatch, twice the length that they usually do on these type of were telling people, "Yeah, we're going to do a story," and it ends up they do what's the classic: bury the story. They save it for two paragraphs, literally at the end of a long story on Whitewater hearings that nobody's interested in in Washington. That a panel of experts has declared that the Foster note is a suicide. The government contends otherwise. Blah blah blah.
 
 [00:53:41] Art Bell:  
 But this is now a panel of three international forensic experts, and they are saying, apparently. Now you tell me, without qualification, it's a forgery. How do they come to that conclusion?
 
 [00:53:57] Christopher Ruddy:  
-Oh, okay. Well, before they even get to the issue of forgery, they're also saying that the FBI and the Park Police totally mishandled it. That nowhere in forensic examination do you ever compare a note like this or any note to one document to make the certification, which is exactly what the Park Police and the FBI did. So the big question mark is why did they suspend the normal procedure? And I quote my article, which you have, the FBI crime lab assistant director and the former head of the questioned document unit at the bureau saying, " You know, he wanted a minimum of ten documents."
+Oh, okay. Well, before they even get to the issue of forgery, they're also saying that the FBI and the Park Police totally mishandled it. That nowhere in forensic examination do you ever compare a note like this or any note to one document to make the certification, which is exactly what the Park Police and the FBI did. So the big question mark is why did they suspend the normal procedure? And I quote my article, which you have, the FBI crime lab assistant director and the former head of the questioned document unit at the bureau saying, "You know, he wanted a minimum of ten documents."
 
 [00:54:36] Art Bell:  
 Well, obviously there was funny business.
@@ -898,7 +898,7 @@ Well, who knows? There may be a lot of crime going on there.
 Well, sticking with the note for a second, the declaration that it is a forgery is a blockbuster. I mean, if that's a forgery, then the whole damn thing comes apart.
 
 [00:55:04] Christopher Ruddy:  
-Well, there's a couple of reasons why. First of all, there was a great cause for suspicion because the note is found in a briefcase that was searched. That the police said that they were suspicious. The fact that that briefcase was searched twice and was empty when Nutham looked at it. Second, it benefited people at the White House and took the onus off proving that it's and apparently the expert said, " Anytime you have a document, questioned document that is torn, mutilated, crumpled, something spilled on it, it is oftentimes an effort to make the comparison difficult."
+Well, there's a couple of reasons why. First of all, there was a great cause for suspicion because the note is found in a briefcase that was searched. That the police said that they were suspicious. The fact that that briefcase was searched twice and was empty when Nutham looked at it. Second, it benefited people at the White House and took the onus off proving that it's and apparently the expert said, "Anytime you have a document, questioned document that is torn, mutilated, crumpled, something spilled on it, it is oftentimes an effort to make the comparison difficult."
 
 [00:55:47] Art Bell:  
 Sure.
@@ -1024,13 +1024,13 @@ That the story would be run this way,
 Right? That they were going to do a story that the the AP reporter was frustrated; he was not allowed to write one. And this administration has a very close relationship with the Associated Press, and very rarely do stories get on the AP wire that are critical of this administration. I mean, even Clinton making his comments about flip-flopping on taxes. Again, that was a story that the Reuters writer wrote. AP didn't carry that.
 
 [01:11:20] Art Bell:  
-This has got to bring it to critical mass. Now I'm going to do it. I just confirm the number. I don't just give out numbers without confirming them. I'm going to give the audience the Washington Associated Press Bureau number. There should be outrage. The audience should be aware. If you call it, in all probability, they're going to say, " Well, we ran it," just as Chris told you. They will say, but it was buried. They ran it. They ran it so that it, well, almost wouldn't be read. And that's outrageous. This is a gigantic story. So, the Washington Associated Press bureau number is area code two zero two seven seven six nine four zero zero. Let me read that again. Area code two o two seven seven six nine four hundred. Anybody out there who feels this is an outrage should have that number, and it's good. What Chris? Twenty four hours a day.
+This has got to bring it to critical mass. Now I'm going to do it. I just confirm the number. I don't just give out numbers without confirming them. I'm going to give the audience the Washington Associated Press Bureau number. There should be outrage. The audience should be aware. If you call it, in all probability, they're going to say, "Well, we ran it," just as Chris told you. They will say, but it was buried. They ran it. They ran it so that it, well, almost wouldn't be read. And that's outrageous. This is a gigantic story. So, the Washington Associated Press bureau number is area code two zero two seven seven six nine four zero zero. Let me read that again. Area code two o two seven seven six nine four hundred. Anybody out there who feels this is an outrage should have that number, and it's good. What Chris? Twenty four hours a day.
 
 [01:12:38] Christopher Ruddy:  
 Yeah, twenty four hours a day. There's people at AP answering the phone, and certainly they're open. The public has a right to let AP know if they feel something's newsworthy. They want to hear about it. No one ever said they couldn't call.
 
 [01:12:53] Art Bell:  
-I rarely, if ever, do this kind of thing, Chris. But damn it all, this is a really big story. And if it takes pressure, so that by tomorrow morning, you know, the guy is telling his boss, who'll tell his boss, " Hey, boss, we're starting to get a lot of pressure on this forgery story. Maybe we better sit down and have a powwow about this."
+I rarely, if ever, do this kind of thing, Chris. But damn it all, this is a really big story. And if it takes pressure, so that by tomorrow morning, you know, the guy is telling his boss, who'll tell his boss, "Hey, boss, we're starting to get a lot of pressure on this forgery story. Maybe we better sit down and have a powwow about this."
 
 [01:13:20] Christopher Ruddy:  
 Well, I think after they get ten thousand phone calls,
@@ -1069,13 +1069,13 @@ That's number one.
 I don't disagree.
 
 [01:15:20] Christopher Ruddy:  
-Number two, this part, this one of the main supporters of my work is James Dale Davidson, head of Strategic Investment, chairman of the National Taxpayers Union. He is a former friend of Bill Clinton. Gave the maximum amount allowable campaign contribution in '92. Went to Renaissance weekends with the Clintons. To Arkansas when he was the inaugurated governor, and he thinks that the evidence here is just shocking and overwhelming. I didn't come into this saying, " Boy, I want to get Bill Clinton." I'm looking at the evidence. Where does the evidence take me? It doesn't say Bill Clinton murdered Vince Foster or Hillary Clinton. It says that something smells here. That Vince Foster, if he's a friend of the club president, or if he's just a local worker at the local deli, he deserves to have the same police investigation.
+Number two, this part, this one of the main supporters of my work is James Dale Davidson, head of Strategic Investment, chairman of the National Taxpayers Union. He is a former friend of Bill Clinton. Gave the maximum amount allowable campaign contribution in '92. Went to Renaissance weekends with the Clintons. To Arkansas when he was the inaugurated governor, and he thinks that the evidence here is just shocking and overwhelming. I didn't come into this saying, "Boy, I want to get Bill Clinton." I'm looking at the evidence. Where does the evidence take me? It doesn't say Bill Clinton murdered Vince Foster or Hillary Clinton. It says that something smells here. That Vince Foster, if he's a friend of the club president, or if he's just a local worker at the local deli, he deserves to have the same police investigation.
 
 [01:16:20] Art Bell:  
 You know, you've got to wonder if you'd had this report and the news conference had already occurred when 60 Minutes came to whether they would have even included this in the report?
 
 [01:16:33] Christopher Ruddy:  
-They probably wouldn't have. And you know the the funny thing is, a number of people said, " Well, Mrs. Foster has identified the note." Well, as the experts pointed out, the English expert was telling a number of funny stories where people believed the family members believed they had actual documents when they really had forgeries of loved ones and things like this. That a family doesn't have a particularly trained eye, and if a forger is a good forger, they can fool anyone.
+They probably wouldn't have. And you know the the funny thing is, a number of people said, "Well, Mrs. Foster has identified the note." Well, as the experts pointed out, the English expert was telling a number of funny stories where people believed the family members believed they had actual documents when they really had forgeries of loved ones and things like this. That a family doesn't have a particularly trained eye, and if a forger is a good forger, they can fool anyone.
 
 [01:17:08] Art Bell:  
 Well, except I guess the full blown experts. I mean, there have been people in museums fooled by forged artwork, but then there are levels of experts they can bring in that absolutely determine this is either the real McCoy or a fake,
@@ -1108,7 +1108,7 @@ More than that. And in fact, they believe that some of the words and sentences w
 God, Chris, would you? How would you describe this moment in the continuing investigation? Is this a linchpin? Is this a crucial, critical moment where either damn it, this story is going to be pursued, or the princes of darkness that cover this kind of thing up are going to win.
 
 [01:19:32] Christopher Ruddy:  
-Well, the problem here is that no matter, you know, Ambrose Evans-Pritchard is the great reporter from the English British Telegraph, and he has said, you know, if we had a video of someone murdering Vince Foster, they still wouldn't believe it. Ambrose just published a story this Sunday. It wasn't carried on the AP. I wonder why. About a witness that was in Fort Marcy on the night Foster died, he came in. He was the first one to spot Foster's car, and he told the FBI and the Park Police that there was a Hispanic man sitting next to Foster's car, watching it, menacing him with very menacing looks. Followed him as he urinated in the park, and this witness left immediately. The park police never went and visited him to interview him. They spelled his name wrong in the police report. When the FBI visited with him, the FBI said, " Well, who was this man that gave you menacing looks? This Mexican American man." And the FBI interview statement states very clearly that the witness was unable to identify or would be unable to identify in a lineup or composite sketch who this man was. Well, there it is in the London Telegraph this Sunday, a composite sketch of the man he saw in the park, and the FBI out and out lied in their report. Now this would maybe be a mistake if it happened once, but when we have so many instances in this case, you know, there were two witnesses later in the park that saw two men in and around Foster's car. They've said it on the record. One guy was standing with long blonde hair in front of Foster's Honda with the hood up just before the body was found.
+Well, the problem here is that no matter, you know, Ambrose Evans-Pritchard is the great reporter from the English British Telegraph, and he has said, you know, if we had a video of someone murdering Vince Foster, they still wouldn't believe it. Ambrose just published a story this Sunday. It wasn't carried on the AP. I wonder why. About a witness that was in Fort Marcy on the night Foster died, he came in. He was the first one to spot Foster's car, and he told the FBI and the Park Police that there was a Hispanic man sitting next to Foster's car, watching it, menacing him with very menacing looks. Followed him as he urinated in the park, and this witness left immediately. The park police never went and visited him to interview him. They spelled his name wrong in the police report. When the FBI visited with him, the FBI said, "Well, who was this man that gave you menacing looks? This Mexican American man." And the FBI interview statement states very clearly that the witness was unable to identify or would be unable to identify in a lineup or composite sketch who this man was. Well, there it is in the London Telegraph this Sunday, a composite sketch of the man he saw in the park, and the FBI out and out lied in their report. Now this would maybe be a mistake if it happened once, but when we have so many instances in this case, you know, there were two witnesses later in the park that saw two men in and around Foster's car. They've said it on the record. One guy was standing with long blonde hair in front of Foster's Honda with the hood up just before the body was found.
 
 [01:21:21] Art Bell:  
 All right, look, Chris, you're pushing this one to the edge, and you're beginning to now tamper. You know, in other words, if the worst case scenario is true, which seems now more likely than ever to me based on the forgery thing, then you're tampering with forces that have already gone an awful long way here and have an awful lot at stake. And even though you're a big-time reporter, I'm not convinced that you're safe.
@@ -1126,7 +1126,7 @@ If in fact this was a murder, I am one of the prime people behind exposing it,
 Yeah, I guess that's what I was saying.
 
 [01:22:33] Christopher Ruddy:  
-Well, and look, and look what you know. Here, Mike Wallace did this piece, and I think I said this to you on the last time. You know, my brother called me up afterwards. He said, " Chris, I, you know, I've known you your whole life. You've always been an honest person. You've never wanted a lot of money. You never wanted the big job on Wall Street type person." And I just watched this, and it makes you sound like you're a liar, and B you're a charlatan trying to make money.
+Well, and look, and look what you know. Here, Mike Wallace did this piece, and I think I said this to you on the last time. You know, my brother called me up afterwards. He said, "Chris, I, you know, I've known you your whole life. You've always been an honest person. You've never wanted a lot of money. You never wanted the big job on Wall Street type person." And I just watched this, and it makes you sound like you're a liar, and B you're a charlatan trying to make money.
 
 [01:22:58] Art Bell:  
 Yeah,
@@ -1249,7 +1249,7 @@ Oh, you did?
 Yeah. And what happens is it just keeps ringing and ringing and ringing, and then an operator comes on the air and says the party you have dialed is not answering. And so I check the number and I call it again, and it did the same thing.
 
 [01:44:14] Art Bell:  
-It is. It is indeed an accurate number. Now, before I gave it out, at whatever time it was in the break, I called it and I taught. I made sure it was the right number. I said, " Is this the main Associated Washington D.C. Associated Press office?" And they said, " Yes, it is."
+It is. It is indeed an accurate number. Now, before I gave it out, at whatever time it was in the break, I called it and I taught. I made sure it was the right number. I said, "Is this the main Associated Washington D.C. Associated Press office?" And they said, "Yes, it is."
 
 [01:44:34] Caller 13 (Jeff):  
 Well, I think they've realized something's cooking because it took me about twenty phone calls before I got through the first time.
@@ -1593,7 +1593,7 @@ Oh, I don't think you mentioned it last night, but you did.
 No, I did. I've mentioned it on several successive nights.
 
 [02:06:30] Caller 17:  
-Right, but you had asked, " Will we get a warning?"
+Right, but you had asked, "Will we get a warning?"
 
 [02:06:36] Art Bell:  
 I did. Well, well. I mean, in sort of a general way, I have. Yeah, sure. If a comet were to hit Earth, would we know about it? Yeah.
@@ -1850,7 +1850,7 @@ He raised taxes. Even he admitted too much.
 Yeah, on the rich because the rich were getting away with murder under Bush and Reagan.
 
 [02:24:21] Art Bell:  
-Well, wait a minute. No, no, he told the rich just the other day that he hurt them needlessly. He said, " I raised your taxes too much." Well, he wants
+Well, wait a minute. No, no, he told the rich just the other day that he hurt them needlessly. He said, "I raised your taxes too much." Well, he wants
 
 [02:24:28] Caller 20 (Doctor Democrat):  
 Their votes. He just can't beat an American style. I wish you. If you're so much fun, Doc, you you might win once in a while.
@@ -1970,7 +1970,7 @@ Bobbie Battista. Well, pick one. You're God. You got to make a choice here.
 I think I'd go to Lou Dobbs.
 
 [02:29:10] Art Bell:  
-All right. Thank you very much for the call. Here's another thing to consider: if you're God, you'd have to figure out who to go to. I mean, if you went to Dan Rather, the conservatives would deny it. They'd be in denial. They'd say, " See, look at this liberal tripe. How can anybody believe that's really God?" But if if God went to William Buckley, imagine what Dan Rather and company would say, and all the liberals. They'd be shocked. They'd be in total denial. Well, they're in denial usually anyway, but they'd really be in denial. So, you know, I don't know who God would pick. It'd be too hard a choice. I mean, he couldn't even go to PBS. Back to the phones. First time caller line. You're on the air. Hello. Hello.
+All right. Thank you very much for the call. Here's another thing to consider: if you're God, you'd have to figure out who to go to. I mean, if you went to Dan Rather, the conservatives would deny it. They'd be in denial. They'd say, "See, look at this liberal tripe. How can anybody believe that's really God?" But if if God went to William Buckley, imagine what Dan Rather and company would say, and all the liberals. They'd be shocked. They'd be in total denial. Well, they're in denial usually anyway, but they'd really be in denial. So, you know, I don't know who God would pick. It'd be too hard a choice. I mean, he couldn't even go to PBS. Back to the phones. First time caller line. You're on the air. Hello. Hello.
 
 [02:30:02] Caller 23 (Elwood):  
 Is it Art Bell?

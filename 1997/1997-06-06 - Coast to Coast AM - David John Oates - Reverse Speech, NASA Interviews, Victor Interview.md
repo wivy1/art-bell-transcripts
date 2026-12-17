@@ -59,7 +59,7 @@ Hey David.
 Yes. Yes.
 
 [00:09:19] Art Bell:  
-You know when people fight, I mean really fight, like husbands and wives or bosses and employees or whatever, and they really get into a heated argument. One thing people always say to each other is, " Well, we were in a fight, and you know, you always say things you don't mean when you get in a fight." Yeah. What they really mean is, I think you always say things you do mean when you get a big fight.
+You know when people fight, I mean really fight, like husbands and wives or bosses and employees or whatever, and they really get into a heated argument. One thing people always say to each other is, "Well, we were in a fight, and you know, you always say things you don't mean when you get in a fight." Yeah. What they really mean is, I think you always say things you do mean when you get a big fight.
 
 [00:09:45] David John Oates:  
 I think that's exactly correct. We exercise a great deal of control over our conscious speech, and when those barriers come down, what we're really feeling comes out, both forwards and backwards. You know, we get far more truth all the more emotionally charged we become.
@@ -161,7 +161,7 @@ All right, come back, you shall. In a moment, we'll take a break here at the bot
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:19:46] Art Bell:  
-Well, good morning. Our guest is David John Oates, and what you have ahead? Oh, what a treat you have ahead! So stay right where you are. Reverse speech night, NASA, Victor coming up. A couple of items that I would consider quickening items: severe weather in Metro Denver. Denver. Two tornadoes touched down in Boulder, Colorado, at about two p.m. Mountain some damage to a couple of homes. Ah, in absolutely incredible, where we're beginning to have some of this weather. A local forecasters are looking for a repeat over the weekend. CDC officials fear an outbreak of hantavirus in the Four Corners area again. According to CBS News, CDC officials are expecting a possible a hantavirus outbreak again this year because heavier than normal rain fell in the region. On a related note, according to KUSA Television, Denver, a Denver woman is now recovering after losing one arm and a leg to the flesh-eating virus Strep A, it begins with flu-like symptoms. One last thing: a 12-year-old boy in the northeastern U.S. was taken into custody after he hacked his way into the NASA website on at least two occasions and rewrote the page to read something like " Stop the cover-up. It's our money. Do what we tell you. Tell us the truth." FBI says charges are pending. So we'll find out about that. All of that relating, well, most of it anyway, to what I call the quickening, and that is a process. Of acceleration in the world that I have written about in my book called the Quickening. Now we're coming down the home stretch on the second printing and on my signing books. So I'm telling you right now, if you want an autographed copy of the Quickening, you must not wait any longer. Like a little rattlesnake warning, don't wait. If you've been procrastinating, they will ship them immediately. They have them in stock, and I'll tell you when that is no longer the case, so you can get a first edition autographed copy if you call now. 1-800-864-7991. That's 1-800-864-7991. Now, let's see. Here is David once again. David, are you there?
+Well, good morning. Our guest is David John Oates, and what you have ahead? Oh, what a treat you have ahead! So stay right where you are. Reverse speech night, NASA, Victor coming up. A couple of items that I would consider quickening items: severe weather in Metro Denver. Denver. Two tornadoes touched down in Boulder, Colorado, at about two p.m. Mountain some damage to a couple of homes. Ah, in absolutely incredible, where we're beginning to have some of this weather. A local forecasters are looking for a repeat over the weekend. CDC officials fear an outbreak of hantavirus in the Four Corners area again. According to CBS News, CDC officials are expecting a possible a hantavirus outbreak again this year because heavier than normal rain fell in the region. On a related note, according to KUSA Television, Denver, a Denver woman is now recovering after losing one arm and a leg to the flesh-eating virus Strep A, it begins with flu-like symptoms. One last thing: a 12-year-old boy in the northeastern U.S. was taken into custody after he hacked his way into the NASA website on at least two occasions and rewrote the page to read something like "Stop the cover-up. It's our money. Do what we tell you. Tell us the truth." FBI says charges are pending. So we'll find out about that. All of that relating, well, most of it anyway, to what I call the quickening, and that is a process. Of acceleration in the world that I have written about in my book called the Quickening. Now we're coming down the home stretch on the second printing and on my signing books. So I'm telling you right now, if you want an autographed copy of the Quickening, you must not wait any longer. Like a little rattlesnake warning, don't wait. If you've been procrastinating, they will ship them immediately. They have them in stock, and I'll tell you when that is no longer the case, so you can get a first edition autographed copy if you call now. 1-800-864-7991. That's 1-800-864-7991. Now, let's see. Here is David once again. David, are you there?
 
 [00:22:48] David John Oates:  
 Yes, yes, I am, sir.
@@ -170,7 +170,7 @@ Yes, yes, I am, sir.
 Okay, good. David, let's see. What would you think is proper to begin with, in terms of trying to give people sort of a beginning idea, those who have not heard it, what reverse speech is.
 
 [00:23:05] David John Oates:  
-Okay. Well, you know, I did have the fire tape queued up, but let's go before that. This is a classic example of what reverse speech is. This is a segment ago, when I first began my work, and I'm saying forwards, I've been suddenly thrust into this role where people come to me and say, " David, I want to know what's going inside my head." Here we go. Been suddenly thrust into this role where I have people coming to me and saying, " David, I want to know what's going on inside my head," and I think, " Funny, hell, you asking me? All I do is play tapes backwards." Right, and I'm not the giver. And where I say forwards, all I do is play tapes backwards. I mean, you play that section backwards and in reverse. I'm saying, " Look at that, all I am inside." There's a little bit of give between the " look at that" and the " all I am inside." So here we go. Look at that, think you can hear that fairly clearly.
+Okay. Well, you know, I did have the fire tape queued up, but let's go before that. This is a classic example of what reverse speech is. This is a segment ago, when I first began my work, and I'm saying forwards, I've been suddenly thrust into this role where people come to me and say, "David, I want to know what's going inside my head." Here we go. Been suddenly thrust into this role where I have people coming to me and saying, "David, I want to know what's going on inside my head," and I think, "Funny, hell, you asking me? All I do is play tapes backwards." Right, and I'm not the giver. And where I say forwards, all I do is play tapes backwards. I mean, you play that section backwards and in reverse. I'm saying, "Look at that, all I am inside." There's a little bit of give between the " look at that" and the " all I am inside." So here we go. Look at that, think you can hear that fairly clearly.
 
 [00:24:02] Art Bell:  
 Quite clear, yes.
@@ -203,7 +203,7 @@ This marriage will not work, which brings up a whole bunch of questions about wh
 We feel like there are at least two people on the face of this earth that know who did this, and that is the killer, and someone that that person may have confided in.
 
 [00:26:39] David John Oates:  
-Okay, she yeah, she says there's at least two people who know the killer and someone who that that person may have confided in. And backwards, we hear her say, I am that person. I'm the person. Oh my. I'm the person. And once more, and then I'm the person. And then there's one more reversal. She says, " Seen that rape." Seen that rape. Seen that rape. There, and she's clearly said, " Seen that rape." Correct. Yeah, the implications of that one are fairly obvious. I don't need to elaborate on it. And actually, let me just do one one more on Patsy Ramsey, and then we'll move off of this onto a different topic. And this is right at the very beginning of her press conference where she introduces herself. And see, this is the app. This is the implications of reverse speech. Once every ten or fifteen seconds, as clear as these ones I'm playing you now, the unconscious mind is putting out very clear and precise phrases that are what we are thinking and feeling at the time of speaking. Yes. And I planned the note.
+Okay, she yeah, she says there's at least two people who know the killer and someone who that that person may have confided in. And backwards, we hear her say, I am that person. I'm the person. Oh my. I'm the person. And once more, and then I'm the person. And then there's one more reversal. She says, "Seen that rape." Seen that rape. Seen that rape. There, and she's clearly said, "Seen that rape." Correct. Yeah, the implications of that one are fairly obvious. I don't need to elaborate on it. And actually, let me just do one one more on Patsy Ramsey, and then we'll move off of this onto a different topic. And this is right at the very beginning of her press conference where she introduces herself. And see, this is the app. This is the implications of reverse speech. Once every ten or fifteen seconds, as clear as these ones I'm playing you now, the unconscious mind is putting out very clear and precise phrases that are what we are thinking and feeling at the time of speaking. Yes. And I planned the note.
 
 [00:27:53] Art Bell:  
 A little bit faster. Now you know I don't like the slower versions. Now that's just because I guess I've heard so much of it, but I really more clearly hear the regular speed version.
@@ -221,7 +221,7 @@ Okay, Neil Armstrong's my favourite example. It was actually the very first reve
 It's one small step for man, one giant leap for man.
 
 [00:29:12] David John Oates:  
-Let me play that in reverse, and he is saying backwards, " Man will spacewalk." Man will spacewalk. And I'll just run it forwards and immediately reverse.
+Let me play that in reverse, and he is saying backwards, "Man will spacewalk." Man will spacewalk. And I'll just run it forwards and immediately reverse.
 
 [00:29:27] Neil Armstrong (recording):  
 That's one small step for man.
@@ -233,7 +233,7 @@ Man will spacewalk. And that's always been my favourite example because it was t
 Very clear. And you once told me that he did not say exactly what he had planned to say when he hit the moon.
 
 [00:29:46] David John Oates:  
-That is correct. He had prepared lines. He was supposed to say, " That's one small step for a man," but he left out the a and said, " That's one small step for man." Instead, and one of the my theories surrounding reverse speech is that the reversals occur in the pauses and mispronunciations of speech, and if you ever listen to someone talk for any long period of time, you'll hear the speech is full of pauses and stutters and tonal shifts. And my entire theory states that this is these very inconsistencies of speech that allow speech reversals to occur.
+That is correct. He had prepared lines. He was supposed to say, "That's one small step for a man," but he left out the a and said, "That's one small step for man." Instead, and one of the my theories surrounding reverse speech is that the reversals occur in the pauses and mispronunciations of speech, and if you ever listen to someone talk for any long period of time, you'll hear the speech is full of pauses and stutters and tonal shifts. And my entire theory states that this is these very inconsistencies of speech that allow speech reversals to occur.
 
 [00:30:17] Art Bell:  
 All right, look, let's change our plans a little bit. I want to do the fire reversals or the fire tape, I guess it is, after midnight. Let's continue to give everybody an idea of what it's about. And so, give me a couple of first. Give me a couple of classic baby reverse speeches, and then give me some of the newer baby reverse speeches that you've got. Now, everybody should know that children, apparently before they can talk at all in a forward direction, produce reverse speech that is coherent, that really says something. This will amaze you. Listen very, very carefully. Give me a few of the classics first.
@@ -287,19 +287,19 @@ Oh, okay. You want that one?
 Yes, I do.
 
 [00:34:54] David John Oates:  
-Yeah, sure. Okay, we'll just get that up. And yeah, the deal was I was chasing her around the room with the tape player, and she suddenly reached out for it and she saw it and reached out to grab it. Classic baby sound backwards. She says, " What's that?" Very clear.
+Yeah, sure. Okay, we'll just get that up. And yeah, the deal was I was chasing her around the room with the tape player, and she suddenly reached out for it and she saw it and reached out to grab it. Classic baby sound backwards. She says, "What's that?" Very clear.
 
 [00:35:20] Art Bell:  
 What's that?
 
 [00:35:22] David John Oates:  
-And let me run it forwards and backwards. And listen to the forward sound. She says, " Ugh." But when you reverse it, where has the G gone? It's you when you're running tapes in reverse. The whole phonetic structure changes altogether, and you can't look at a written text and look at the letters and say, " Well, that's what it's going to sound back." It would say backwards just about what the forward is.
+And let me run it forwards and backwards. And listen to the forward sound. She says, "Ugh." But when you reverse it, where has the G gone? It's you when you're running tapes in reverse. The whole phonetic structure changes altogether, and you can't look at a written text and look at the letters and say, "Well, that's what it's going to sound back." It would say backwards just about what the forward is.
 
 [00:35:48] Art Bell:  
 Right. Yeah. Anything you would put in front of a baby's face, that's exactly what they would think. What's that? Absolutely correct. Baby wonder, you know, at the world. There is another which I can't recall. My favorite, one of my favorites, probably the one where she's in the bath.
 
 [00:36:09] David John Oates:  
-That's it. She mentions my name. Okay, we'll pull that one up too. And she's in the bath, trying to reach out to pick up the cup, and she can't do it. So she reaches out to me for help. And backwards, she says, " David, help me." And the interesting thing is, she actually mentions my name. And that's one of the great things about reverse speech is you get names of people and places and towns in reverse, which is fantastic for finding out information, it just leaves the lie detector for dead. Here we go, David, help me.
+That's it. She mentions my name. Okay, we'll pull that one up too. And she's in the bath, trying to reach out to pick up the cup, and she can't do it. So she reaches out to me for help. And backwards, she says, "David, help me." And the interesting thing is, she actually mentions my name. And that's one of the great things about reverse speech is you get names of people and places and towns in reverse, which is fantastic for finding out information, it just leaves the lie detector for dead. Here we go, David, help me.
 
 [00:36:59] Art Bell:  
 I have always heard in that David help me something David. Again, I hear a second David. Ah,
@@ -338,13 +338,13 @@ Well, good morning everybody. It's great to be here. I'm Art Bell. David John Oa
 Well, all right. Back now or back in a moment to David John Oates. I want to tell you again, my book The Quickening is selling out. Second printing is selling out, selling out, selling out. I'm telling you, don't wait if you want a first edition copy of The Quickening autographed. You can still get it, but at the rate it's going, don't wait. Do not wait. The number to call is 1-800-864-7991, that's 1-800-864-7991. Now we have described it to you before, but there was a fire at Reverse Speech. To be frank, the building was burned to the ground, and David later discovered, interestingly, a tape that was running while the fire was burning. And David, I'll let you tell them about it. Let's go to that and find out exactly what occurred. What was on that tape that surprised you?
 
 [00:44:13] David John Oates:  
-Well, what surprised me was the fact that after everyone was out of the house, there was at least one person, probably two people, still in the house, rummaging through filing cabinets, opening drawers. The amazing thing is, I don't know how they were in there unless they were wearing fire breathing equipment, because you know within three minutes, anyone in there would have choked, but they were in there for fifteen minutes. So I want to play just one section of that, but before I do that, I want to play probably what is one of the most stunning reversals I have found in my career, and that is right at the time the fire broke out. And I'm going to play this tape now. You'll hear me in session with a client, and then my secretary suddenly runs into the room and says, " David, the house is on fire." Yes. What? Okay. Now, when we run that in reverse, I mean, you can hear the emotion in her voice.
+Well, what surprised me was the fact that after everyone was out of the house, there was at least one person, probably two people, still in the house, rummaging through filing cabinets, opening drawers. The amazing thing is, I don't know how they were in there unless they were wearing fire breathing equipment, because you know within three minutes, anyone in there would have choked, but they were in there for fifteen minutes. So I want to play just one section of that, but before I do that, I want to play probably what is one of the most stunning reversals I have found in my career, and that is right at the time the fire broke out. And I'm going to play this tape now. You'll hear me in session with a client, and then my secretary suddenly runs into the room and says, "David, the house is on fire." Yes. What? Okay. Now, when we run that in reverse, I mean, you can hear the emotion in her voice.
 
 [00:45:20] Art Bell:  
 Yes.
 
 [00:45:21] David John Oates:  
-Extremely obvious. And when you run that backwards, she says, " The house is on fire. Our house is on fire." Almost exactly the same thing backwards as forwards.
+Extremely obvious. And when you run that backwards, she says, "The house is on fire. Our house is on fire." Almost exactly the same thing backwards as forwards.
 
 [00:45:34] Art Bell:  
 Oh my God, that's perfectly clear, David.
@@ -368,7 +368,7 @@ Ah, very controversial ones. I've got a whole bunch of them. Incidentally, anyon
 We feel like there are at least two people on the face of this earth that know who did this, and that is the someone that that person may have conspired in.
 
 [00:48:49] David John Oates:  
-And backwards, I am that person. I'm in reverse. I'm in reverse. And again. I'm in reverse. And she says, " Seen that rape." Mm-hmm. Seen that rape. Seen that rape. Fairly clear and fairly obvious reversal. And here's the one where she, the other one I played, where she says in reverse, " I planned the note." And I'm just, excuse me, had the slight delay. Just takes a little while in putting these files up.
+And backwards, I am that person. I'm in reverse. I'm in reverse. And again. I'm in reverse. And she says, "Seen that rape." Mm-hmm. Seen that rape. Seen that rape. Fairly clear and fairly obvious reversal. And here's the one where she, the other one I played, where she says in reverse, "I planned the note." And I'm just, excuse me, had the slight delay. Just takes a little while in putting these files up.
 
 [00:49:20] Art Bell:  
 David's got a faster computer. In fact, you're ahead of me. You've got a 200 megahertz now, don't you?
@@ -437,7 +437,7 @@ No,
 I know, I know. These reversals are going to blow you out, quite frankly. I've just been so excited and hyped up, waiting to play these ones. I know
 
 [00:54:18] Art Bell:  
-They're dying too, so they're probably all sitting out there saying, " Come on, get to it, David."
+They're dying too, so they're probably all sitting out there saying, "Come on, get to it, David."
 
 [00:54:22] David John Oates:  
 Okay, we'll do the Clinton. We'll do the Clinton kiss. He's been asked a question by someone about how does he avoid being compromised in office. Give you money or give you services in your campaigns?
@@ -665,7 +665,7 @@ Now I don't pretend to know what this one means. This had my head spinning. It s
 Of course I heard it.
 
 [01:11:30] David John Oates:  
-I know. Then there's another one that says, " Don't mess Eden." Don't mess Eden. Eden. Don't mess Eden. Absolutely correct. And he's talking about Venus. Let me do that. The first one once more time. There's ships in Eden, buildings and Americans there. Isn't it funny? There'll be Americans
+I know. Then there's another one that says, "Don't mess Eden." Don't mess Eden. Eden. Don't mess Eden. Absolutely correct. And he's talking about Venus. Let me do that. The first one once more time. There's ships in Eden, buildings and Americans there. Isn't it funny? There'll be Americans
 
 [01:11:52] Art Bell:  
 There. Oh God, that's clear.
@@ -854,7 +854,7 @@ Two proposals to go to Europa did not make the cut. Is that correct?
 Yeah. Let me tell you what this is all about. Sometime last year, in the middle of last year, there was a proposal or request for proposals that NASA sent out, which we do periodically for various spacecraft programs.
 
 [01:21:58] David John Oates:  
-And okay, now he's obviously upset. Europa was canceled, and he says in reverse, " Why mess the scientist was awful? It shocked you all." Why mess the scientist was a professional.
+And okay, now he's obviously upset. Europa was canceled, and he says in reverse, "Why mess the scientist was awful? It shocked you all." Why mess the scientist was a professional.
 
 [01:22:12] Art Bell:  
 All right, David, I'll hold it right there, and that is a good place to hold it. And we will be right back. David John Oates is my guest. You're listening to Reverse Speech. Man, oh man, oh man. We'll be right back.
@@ -881,7 +881,7 @@ I certainly did. I it completely amazed me. And to be frank, I had to at the one
 Outside of the Earth. Of course, we look at Mars and we look at Europa, and with this refund excitement about Europa, and then of course these two missions they were proposed that weren't selected. I think that there was some disappointment,
 
 [01:26:58] David John Oates:  
-And disappointment and backwards he says, " A shame we see something in it." A shame we see something in that. Oh. A shame we see something in that. Yeah, I think that's fairly clear.
+And disappointment and backwards he says, "A shame we see something in it." A shame we see something in that. Oh. A shame we see something in that. Yeah, I think that's fairly clear.
 
 [01:27:09] Art Bell:  
 Oh, painfully clear.
@@ -1112,7 +1112,7 @@ Okay. Well, okay. Now this next one, I'm going to play it. The class decided tha
 Yeah, that was, I guess, one of the original, I guess, seat-of-the-pants estimates on what possibly caused the formation to look the way it does, and it ended up.
 
 [01:47:42] David John Oates:  
-Okay. Now this one, it has a completely different tone to how the reversals normally sound, which is why the class didn't want me to play it. That it says, " Now found it safe. May the research save that gun." Master safe may believe us save that who uses a gun. I think you can hear that, okay?
+Okay. Now this one, it has a completely different tone to how the reversals normally sound, which is why the class didn't want me to play it. That it says, "Now found it safe. May the research save that gun." Master safe may believe us save that who uses a gun. I think you can hear that, okay?
 
 [01:48:04] Art Bell:  
 I can hear it, yes.
@@ -1199,7 +1199,7 @@ Oh, really?
 Oh, yeah. What kind of? Oh, from concerned friends, primarily. You know, people still in shock about the fire. And, but I mean, this is what reverse speech is all about. It's time. You know, my first public appearances with reverse speech has been to present the theory. In.
 
 [01:53:48] Art Bell:  
-In other words, you've had these up on your website, so there have been people who have been hearing these right prior to the program, and they were so shocked they said, " You better not play these on the air."
+In other words, you've had these up on your website, so there have been people who have been hearing these right prior to the program, and they were so shocked they said, "You better not play these on the air."
 
 [01:53:59] David John Oates:  
 Exactly correct. But it's time to get the truth out. Reverse speech will help us to uncover all those secrets and all those mysteries that we know is being hidden by the government and by agencies. And I'm sorry, guys, but I'm here. I don't know what else to say on that one. You know. Okay, do we still have time?
@@ -1220,7 +1220,7 @@ Okay.
 They can think of any number of explanations until we get better pictures that maybe would say something else. You know, it's a wait and see attitude. They feel that you know certainly worth going back and taking pictures. We know that the public is interested in it.
 
 [01:54:42] David John Oates:  
-Okay, this one says, " Let me look." They don't. They don't want to share. They don't want to share. They don't want to share. He's even cut it. They don't want to share. He's even cut the cut out on it. Now this one is concerning. This one made me angry. The next two reversals. First one says they warned you first, but we get the gun now.
+Okay, this one says, "Let me look." They don't. They don't want to share. They don't want to share. They don't want to share. He's even cut it. They don't want to share. He's even cut the cut out on it. Now this one is concerning. This one made me angry. The next two reversals. First one says they warned you first, but we get the gun now.
 
 [01:55:05] Art Bell:  
 What?
@@ -1328,7 +1328,7 @@ And it got me going on a bad light with this interview. So if you talk about bia
 Forty-five minutes from now, I will have finished my last public pronouncement because this business with Jeff, the phone numbers is not part of the agreement.
 
 [02:09:49] David John Oates:  
-Okay, and this one first verse is slightly metaphoric, but it's significant, and this actually got my back up too when I found this one, and it says, " This will serve my muscle, sensational." And his muscle, his strength, he's looking for some backing and some, you know, some. And he is he admitted himself he's looking for money to protect himself. All right, this will serve my muscle, sensational. Serve my muscle, sensational. Okay, I think this will serve my muscle, sensational.
+Okay, and this one first verse is slightly metaphoric, but it's significant, and this actually got my back up too when I found this one, and it says, "This will serve my muscle, sensational." And his muscle, his strength, he's looking for some backing and some, you know, some. And he is he admitted himself he's looking for money to protect himself. All right, this will serve my muscle, sensational. Serve my muscle, sensational. Okay, I think this will serve my muscle, sensational.
 
 [02:10:21] Art Bell:  
 Sensational indeed.
@@ -1403,7 +1403,7 @@ And yeah, you said you got a lot of faxes. As I've gotten, I've just downloaded 
 And has amassed a constant and ever-growing stream of data supposedly emanating from them, and yet is incapable of consistently using this technology.
 
 [02:15:24] David John Oates:  
-And then reverse. He says, " I believe in you all." I believe in you all. I believe in you all. There you go. Referencing you by name.
+And then reverse. He says, "I believe in you all." I believe in you all. I believe in you all. There you go. Referencing you by name.
 
 [02:15:36] Art Bell:  
 Yes, indeed.
@@ -1610,16 +1610,16 @@ You know, the reverse was almost better than the forward.
 Yeah. Oh yeah. Really. Oh wow. Really, really, really, really much though. Okay. What are we going to move on to next? I'm. Yeah. I'm not playing all of these. You can go to my website at `www.reversespeech.com` to hear the entire transcript. Here's an interesting one. He's. It's a little bit out of context. But you've just asked him about them moving from S five from Area 51 to S five, and this is after he says that, or I think it's just before.
 
 [02:31:36] Victor (recording):  
-On your own show, the with Whitley Strieber, there was something he said that that struck me so so singularly that I wrote it down. As a matter of fact, I have it here on a scrap of paper. He said, " This is the face that mankind is turning to this other world." And I suppose, to some extent, that was my motive for attempting to place this before the public.
+On your own show, the with Whitley Strieber, there was something he said that that struck me so so singularly that I wrote it down. As a matter of fact, I have it here on a scrap of paper. He said, "This is the face that mankind is turning to this other world." And I suppose, to some extent, that was my motive for attempting to place this before the public.
 
 [02:32:09] David John Oates:  
-Two two reversals here, not in complete context, what he's saying for. So this one says, " Got a new building. It's a wuff." I I'm sorry I didn't get far enough. Cannot be harmed by your way. The other be looking at the wolf. The other be looking at the wolf. I think he's talking about the new facility. He's not too impressed with it actually. Yes. And then he says they defend this scene in it. Yep. Okay. Now we're getting to some very significant reversals. This one here I will have to explain. This also gets as a metaphoric statement, nature reverse speech, but it's such an important reversal. I definitely want to play this. Okay, he's talking about how people who've been taken by aliens are left wandering in the wilderness.
+Two two reversals here, not in complete context, what he's saying for. So this one says, "Got a new building. It's a wuff." I I'm sorry I didn't get far enough. Cannot be harmed by your way. The other be looking at the wolf. The other be looking at the wolf. I think he's talking about the new facility. He's not too impressed with it actually. Yes. And then he says they defend this scene in it. Yep. Okay. Now we're getting to some very significant reversals. This one here I will have to explain. This also gets as a metaphoric statement, nature reverse speech, but it's such an important reversal. I definitely want to play this. Okay, he's talking about how people who've been taken by aliens are left wandering in the wilderness.
 
 [02:33:04] Victor (recording):  
 They have appeared in an incomprehensible panoply of circumstances in front of five individuals who have been left metaphorically speaking wandering in the wilderness.
 
 [02:33:21] David John Oates:  
-And he speaks metaphorically backwards. Reverse says, " Send a whirlwind, you know, E.T.s, your friend." Send a whirlwind, you know, when we hit your girlfriend. Send a whirlwind, you know, when we hit your girlfriend. You hear that? Okay. Yes, clearly. Yeah, a little bit slow. Send a whirlwind, you know, when we hit your girlfriend. Okay, let me if I've got a little bit. Let me just quickly try to whirlwind. It's an extremely important metaphor in reverse speech. Reverse speech goes into great depth about the human senses that we have and our functions and how that all inter relates. And the metaphor whirlwind refers to what reverse speech describes as a fifth energy force that surrounds the earth. Reverse speech goes into great detail about it, about how all of us are connected spiritually or metaphorically to everyone else through an energy field that surrounds the planet. And some of the my own private research I've done with UFOs talk about how the ETs or aliens use this whirlwind to fly the craft and to communicate telepathically, and it's a strong theme in Reverse that I've done a lot of private work on and I've never released any of my findings on that. And so when he's saying send a whirlwind, you know ET's your friend. He's saying connect up telepathically, go back to source, so to speak, if that makes any sense. Okay, are you with me, still?
+And he speaks metaphorically backwards. Reverse says, "Send a whirlwind, you know, E.T.s, your friend." Send a whirlwind, you know, when we hit your girlfriend. Send a whirlwind, you know, when we hit your girlfriend. You hear that? Okay. Yes, clearly. Yeah, a little bit slow. Send a whirlwind, you know, when we hit your girlfriend. Okay, let me if I've got a little bit. Let me just quickly try to whirlwind. It's an extremely important metaphor in reverse speech. Reverse speech goes into great depth about the human senses that we have and our functions and how that all inter relates. And the metaphor whirlwind refers to what reverse speech describes as a fifth energy force that surrounds the earth. Reverse speech goes into great detail about it, about how all of us are connected spiritually or metaphorically to everyone else through an energy field that surrounds the planet. And some of the my own private research I've done with UFOs talk about how the ETs or aliens use this whirlwind to fly the craft and to communicate telepathically, and it's a strong theme in Reverse that I've done a lot of private work on and I've never released any of my findings on that. And so when he's saying send a whirlwind, you know ET's your friend. He's saying connect up telepathically, go back to source, so to speak, if that makes any sense. Okay, are you with me, still?
 
 [02:34:57] Art Bell:  
 Well, I'm listening. I'm you know when we get into these metaphoric things, I don't know that I understand them, and but I'm with you.
@@ -1637,13 +1637,13 @@ Are you referring to the Groom Lake facility or to S-4?
 Either one that you're able to describe.
 
 [02:35:38] David John Oates:  
-Actually, very significant because you actually said, " Tell us what the buildings are like," and he just said that in reverse. Ear earlier, you know, we've got a new building, and then you asked to tell us what the building's like, and then he says backwards, " We all moved with it." You know, they just move with the building to the new facility. This next one's a little bit scary. I want to show exactly what he means. So, let's just play it, and maybe someone can have a clue on this one.
+Actually, very significant because you actually said, "Tell us what the buildings are like," and he just said that in reverse. Ear earlier, you know, we've got a new building, and then you asked to tell us what the building's like, and then he says backwards, "We all moved with it." You know, they just move with the building to the new facility. This next one's a little bit scary. I want to show exactly what he means. So, let's just play it, and maybe someone can have a clue on this one.
 
 [02:36:18] Victor (recording):  
 Oh, what I mean by that is they, when they're autopsied, they have the organs of a biological entity, but there is a lack of the chemical and physical functions one would expect in a biological entity.
 
 [02:36:37] David John Oates:  
-That was he says. They grow in my head. Yeah. And then he says, " Listen, they walk erect."
+That was he says. They grow in my head. Yeah. And then he says, "Listen, they walk erect."
 
 [02:36:56] Art Bell:  
 Wow. Yeah. Wow, that's clear.
@@ -1952,7 +1952,7 @@ No, we'd like to know if he's still alive or what's going on with
 Him. Yeah, that's the whole idea. Is he still alive?
 
 [02:56:31] Caller 6:  
-Maybe. Maybe it's a clue. What he said. Remember, he said, " I'm going to kill myself" or something like that.
+Maybe. Maybe it's a clue. What he said. Remember, he said, "I'm going to kill myself" or something like that.
 
 [02:56:35] Art Bell:  
 Yeah. Yeah, I remember. The problem was that it was very, very indistinct. Even forward, that particular line was very indistinct. But it's always worth a shot, I suppose. Okay, we're going to break here, and we'll be right back. David Oates is my guest, and again, if you want a copy of this very significant program, it's 1-800-917-4278. That's 1-800-917-4278. If you have a question, lines are open now.
@@ -1985,7 +1985,7 @@ It's a line from one of his movies. Moving back at you it's the line from one of
 Even accurate that counts. It's being willing. I found out early that most men, regardless of cause and need, aren't willing. They blink an eye or draw a breath before they pull a trigger. I won't.
 
 [02:59:32] David John Oates:  
-Classic John Wayne. Indeed. Two great reversals here. The first one says the end result. You still argue and insult, and it rhymes like a movie line. You know, the end result. You still argue and insult. Yes. The end result. You still argue and insult. You see that? The end result. You still argue and insult. Yes. Yeah. Okay. And then the other one he says, " What is that? Carry on the guilt, kid." Carry on the guilt, kid. Classic one. I love it. Yes. Carry on the guilt, kid. Typical Wayne, forwards and backwards.
+Classic John Wayne. Indeed. Two great reversals here. The first one says the end result. You still argue and insult, and it rhymes like a movie line. You know, the end result. You still argue and insult. Yes. The end result. You still argue and insult. You see that? The end result. You still argue and insult. Yes. Yeah. Okay. And then the other one he says, "What is that? Carry on the guilt, kid." Carry on the guilt, kid. Classic one. I love it. Yes. Carry on the guilt, kid. Typical Wayne, forwards and backwards.
 
 [03:00:17] Art Bell:  
 It really is. I mean, his voice quality was the same in reverse. As a matter of fact, wasn't it?
@@ -2243,7 +2243,7 @@ He was withholding information regarding the astronomer who was hoaxing him.
 Yes.
 
 [03:17:42] Caller 13 (Daniel):  
-And there was one that David came up with where he had Courtney Brown saying very clearly, " I will call the Mystic."
+And there was one that David came up with where he had Courtney Brown saying very clearly, "I will call the Mystic."
 
 [03:17:50] David John Oates:  
 Yeah, I remember that one.

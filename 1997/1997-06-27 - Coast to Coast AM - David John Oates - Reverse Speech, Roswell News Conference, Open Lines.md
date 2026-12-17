@@ -101,7 +101,7 @@ Very common.
 Yeah. And that that of course would clearly prevent. Becoming particularly public, at least in a broadcast medium or a.
 
 [00:16:37] David John Oates:  
-Yeah, you know one of the most amusing reversals I have got that I just would I'm dying to play it on the air. I don't get in the music or songs very often, but Popeye the Sailor Man, the theme song of Popeye the Sailor Man, when you run that in reverse, it says extremely clearly, " Give me an F, give me an F now."
+Yeah, you know one of the most amusing reversals I have got that I just would I'm dying to play it on the air. I don't get in the music or songs very often, but Popeye the Sailor Man, the theme song of Popeye the Sailor Man, when you run that in reverse, it says extremely clearly, "Give me an F, give me an F now."
 
 [00:17:00] Art Bell:  
 Oh, you gotta be kidding!
@@ -203,7 +203,7 @@ All right. Well, actually, I'm just moving to step the file on that one. While I
 Legitimised,
 
 [00:26:36] David John Oates:  
-Legitimised, and that with that Department of Labour approval, which we got a few weeks ago, is a few months ago, just really puts us in the forefront. So I'm very pleased about that. And on that note, I just wanted to mention that, and we'll start with a classic reversal of all time. I always start my programs with this one, and you know which one I'm going to play. Neil Armstrong taking his first steps onto the moon. Yes. Obviously, a very emotional moment for Neil Armstrong. And seeing reverse speech occurs primarily in emotional situations, it's not surprising to hear a reversal here. Let me run it in reverse, and he says, " Man will spacewalk." Man will spacewalk. And we'll do it again. Man will
+Legitimised, and that with that Department of Labour approval, which we got a few weeks ago, is a few months ago, just really puts us in the forefront. So I'm very pleased about that. And on that note, I just wanted to mention that, and we'll start with a classic reversal of all time. I always start my programs with this one, and you know which one I'm going to play. Neil Armstrong taking his first steps onto the moon. Yes. Obviously, a very emotional moment for Neil Armstrong. And seeing reverse speech occurs primarily in emotional situations, it's not surprising to hear a reversal here. Let me run it in reverse, and he says, "Man will spacewalk." Man will spacewalk. And we'll do it again. Man will
 
 [00:27:30] Art Bell:  
 Spacewalk.
@@ -227,7 +227,7 @@ And the reversal occurs right at the precise point where he realizes the shootin
 Boston Hospital, there has been shooting.
 
 [00:28:34] David John Oates:  
-Let me run that backwards. Then he says in reverse, " He's shot bad. Hold it. Try and look up," which is his immediate thought at the time he's been shot. Stop everything. Look around where the shots come from. Here we go.
+Let me run that backwards. Then he says in reverse, "He's shot bad. Hold it. Try and look up," which is his immediate thought at the time he's been shot. Stop everything. Look around where the shots come from. Here we go.
 
 [00:28:55] Art Bell:  
 Shot bad.
@@ -274,10 +274,10 @@ I'm getting there myself, and the reason is because I have a very critical audie
 Right.
 
 [00:33:54] Art Bell:  
-And they come back to me with letters and email and faxes, and they say, " Oh my God, I tried it myself, and it's true."
+And they come back to me with letters and email and faxes, and they say, "Oh my God, I tried it myself, and it's true."
 
 [00:34:04] David John Oates:  
-I know. I get the same thing. I'm amazed no one's discovered this before. I mean, I really am. I'm constantly surprised that someone hasn't spent the time to analyze this before. Yeah. But you know, I mean, I guess that's human nature. We what's staring at us right in front of our face, we forget. And some of the most profound discoveries are very very simple, as is this. Anyway, all of that was leading up to the reversal I'm just about to play, which is one of the old classics, which I'm sure I played on your program before. And this is back in ' 87, and I'm saying for us, I got people coming to me and saying, " David, I want to know what's going on inside my head," and all I do is play tape backwards. Been suddenly thrust into this role where I have people coming to me and saying, " David, I want to know what's going on inside my head," and I think, " Funny how you're asking me. I'm all over this. Play tape backwards, right?" And but I'm standing here. And the reversal here occurs on the section where I actually the actual forward words I use is all I do is play tape backwards. And when you reverse those precise words, you hear this very clear backwards phrase. It says, " Look at that! All I am inside," which is exactly what reverse speech is. All that we are inside. So here we go. Yep, and there's just a little bit of give between the " look at that" and the " all I am." About one second of meaningless sound. Let's do it one more time. And you've got the direct complementary relationship. What happens when you play takes backwards? You see all that we are inside.
+I know. I get the same thing. I'm amazed no one's discovered this before. I mean, I really am. I'm constantly surprised that someone hasn't spent the time to analyze this before. Yeah. But you know, I mean, I guess that's human nature. We what's staring at us right in front of our face, we forget. And some of the most profound discoveries are very very simple, as is this. Anyway, all of that was leading up to the reversal I'm just about to play, which is one of the old classics, which I'm sure I played on your program before. And this is back in ' 87, and I'm saying for us, I got people coming to me and saying, "David, I want to know what's going on inside my head," and all I do is play tape backwards. Been suddenly thrust into this role where I have people coming to me and saying, "David, I want to know what's going on inside my head," and I think, "Funny how you're asking me. I'm all over this. Play tape backwards, right?" And but I'm standing here. And the reversal here occurs on the section where I actually the actual forward words I use is all I do is play tape backwards. And when you reverse those precise words, you hear this very clear backwards phrase. It says, "Look at that! All I am inside," which is exactly what reverse speech is. All that we are inside. So here we go. Yep, and there's just a little bit of give between the " look at that" and the " all I am." About one second of meaningless sound. Let's do it one more time. And you've got the direct complementary relationship. What happens when you play takes backwards? You see all that we are inside.
 
 [00:35:49] Art Bell:  
 Sure.
@@ -334,7 +334,7 @@ That who called 911?
 Karen, my fiancee.
 
 [00:40:16] Art Bell:  
-Fiancee called 911. Said something like, " Oh my God, there's a fire."
+Fiancee called 911. Said something like, "Oh my God, there's a fire."
 
 [00:40:21] David John Oates:  
 Correct.
@@ -349,7 +349,7 @@ Correct. Correct.
 And altered in what manner?
 
 [00:40:26] David John Oates:  
-The operator told Karen an extremely strange statement. She said, " Well, they will be a while in getting there." And Karen said, " They will be a while. Our house is on fire. You've got to come now." And that line was removed. Those two sentences were not in the tape that we got back. And you can actually hear the background noise shift. There's a difference. You can hear where it's been cut and spliced. And I was shocked. I was horrified. I can't believe that someone would go and actually alter the 911 tapes themselves. And we're in the process of filing suit against the fire department. They didn't come on scene for 45 minutes. So I don't know whether it's them trying to cover themselves.
+The operator told Karen an extremely strange statement. She said, "Well, they will be a while in getting there." And Karen said, "They will be a while. Our house is on fire. You've got to come now." And that line was removed. Those two sentences were not in the tape that we got back. And you can actually hear the background noise shift. There's a difference. You can hear where it's been cut and spliced. And I was shocked. I was horrified. I can't believe that someone would go and actually alter the 911 tapes themselves. And we're in the process of filing suit against the fire department. They didn't come on scene for 45 minutes. So I don't know whether it's them trying to cover themselves.
 
 [00:41:16] Art Bell:  
 Well, yeah, you could imagine the motivation might be civil litigation, whatever. Right, right. But you doing all the work you have done, you can actually hear the change in the background. Oh yeah,
@@ -490,7 +490,7 @@ And that we have a very simple reversal. Just simply says there is life, myriad 
 Yes, that is very clear. There is life.
 
 [00:57:02] David John Oates:  
-Yeah, he's hedging a bit forwards. Although you know, he says it's almost a hundred percent, and in reverse, he just says a very simple statement: " There is life." Miraculous.
+Yeah, he's hedging a bit forwards. Although you know, he says it's almost a hundred percent, and in reverse, he just says a very simple statement: "There is life." Miraculous.
 
 [00:57:12] Art Bell:  
 There is life. I mean, that is such a basic, profound, very profound statement.
@@ -544,7 +544,7 @@ Okay, well then, listen to this.
 Sorry, you referring to the what some are calling an antimatter cloud?
 
 [00:59:13] David John Oates:  
-No, that's a different thing. Now this was a burst. We think from very far away, and he says in reverse, " I'm afraid of that. Afraid it's the one." Very definitive statement. This thing does exist. I'm afraid of that. I'm afraid of that. I'm. I'll do it again. I'm afraid of that. I'm afraid of that. I'm. I'm afraid of that. It's the one.
+No, that's a different thing. Now this was a burst. We think from very far away, and he says in reverse, "I'm afraid of that. Afraid it's the one." Very definitive statement. This thing does exist. I'm afraid of that. I'm afraid of that. I'm. I'll do it again. I'm afraid of that. I'm afraid of that. I'm. I'm afraid of that. It's the one.
 
 [00:59:37] Art Bell:  
 Yeah. I'm afraid of that. Afraid it's the one. Afraid it's the one.
@@ -574,7 +574,7 @@ There you go.
 What I've heard was they did have a couple of situations of, I think, a leak in a coolant system, and
 
 [01:01:29] David John Oates:  
-It's a very amusing reversal. He's trying to downplay it forwards, but in reverse, he says, " Shows this old bucket." Michelle wished us a lot. Michelle wished us a lot. Obviously, it's not in good condition. Michelle wished us a lot.
+It's a very amusing reversal. He's trying to downplay it forwards, but in reverse, he says, "Shows this old bucket." Michelle wished us a lot. Michelle wished us a lot. Obviously, it's not in good condition. Michelle wished us a lot.
 
 [01:01:45] Art Bell:  
 Shows this old bucket.
@@ -652,7 +652,7 @@ Completely, we're riding a shielded vessel. Now, listen, yeah, the reversal befo
 And you don't have a whole lot of pixels covering it, so you know these aren't the best pictures that that you can make some kind of a determination.
 
 [01:10:02] David John Oates:  
-And two reversals here. The first one says, " Worst thing are they hiding a fort?" Or worst thing, probably the worst possible case scenario. He's talking forwards that they aren't the best pictures. They can't see it very clearly, and these are obviously questions they are asking themselves. What is there? Is it a fort? Worst thing, are they hiding a fort? I mean, as clear as day. Worst thing, are they hiding a fort? And then the next one says straight along. This next reversal occurred about three seconds later. Does their ships hide with it? Slightly grammatically incorrect. The does, which is unusual in reverse speech. Normally reversals are extremely grammatically correct. Does their ships hide with it?
+And two reversals here. The first one says, "Worst thing are they hiding a fort?" Or worst thing, probably the worst possible case scenario. He's talking forwards that they aren't the best pictures. They can't see it very clearly, and these are obviously questions they are asking themselves. What is there? Is it a fort? Worst thing, are they hiding a fort? I mean, as clear as day. Worst thing, are they hiding a fort? And then the next one says straight along. This next reversal occurred about three seconds later. Does their ships hide with it? Slightly grammatically incorrect. The does, which is unusual in reverse speech. Normally reversals are extremely grammatically correct. Does their ships hide with it?
 
 [01:10:46] Art Bell:  
 Oh, that's very clear.
@@ -820,7 +820,7 @@ Oh no, absolutely not.
 There was no secret. There was no sharing.
 
 [01:19:17] David John Oates:  
-No, and in point of fact, he actually says, " I have no information about that." Share
+No, and in point of fact, he actually says, "I have no information about that." Share
 
 [01:19:23] Art Bell:  
 A secret with NASA? Unbelievable!
@@ -847,7 +847,7 @@ I'm sure I'd like to show you this book. Tell you it's eighteen dollars and head
 So that's his. I remember that. Yes,
 
 [01:20:51] David John Oates:  
-That's his very opening statement, and he says, " Road with the plans." Road with the plans. And once more, time. Do it again. Road with the plans.
+That's his very opening statement, and he says, "Road with the plans." Road with the plans. And once more, time. Do it again. Road with the plans.
 
 [01:21:01] Art Bell:  
 Road with the plans.
@@ -922,7 +922,7 @@ Yeah, he doesn't give much away in terms of what really happened, because I don'
 This report has four main conclusions. If you have your books, turn to page three. We'll have a lesson, and
 
 [01:24:46] David John Oates:  
-He simply says, " Sell the battle, sell the battle."
+He simply says, "Sell the battle, sell the battle."
 
 [01:24:50] Art Bell:  
 Oh, that's clear. Sell the battle.
@@ -937,7 +937,7 @@ Sell the battle. Sell the battle.
 Yeah, I pondered on that one for a while, and I can't come up with a possible meaning for it. But the sell is is sell this to the public. But why the word battle? It's you know I don't pretend to have all the answers with reverse speech. I document what I hear. Most of it is very logical. That one's a little bit vague.
 
 [01:25:33] Art Bell:  
-I have begun. I've begun to find out that a lot of times, David, after you're on the air, reversals that you're unsure of, people out there glom onto and they attach meaning to them or think they know. And I get a lot of faxes and email, and people will say, " Here's what David missed," or " Here's what they were actually saying."
+I have begun. I've begun to find out that a lot of times, David, after you're on the air, reversals that you're unsure of, people out there glom onto and they attach meaning to them or think they know. And I get a lot of faxes and email, and people will say, "Here's what David missed," or " Here's what they were actually saying."
 
 [01:25:56] David John Oates:  
 Right.
@@ -952,7 +952,7 @@ No, I'm not.
 And UFOs and that sort of thing. So it is natural that they might glom onto some meaning that you might miss.
 
 [01:26:14] David John Oates:  
-Right. Well, it was quite an interesting. After the last broadcast, I spoke to Richard C. Hoagland the following couple of days or the following week, and a lot of the things that I was presented on your program that I didn't really know what meant or had no knowledge of it, Richard was just tickled pink about it because he was saying, " I've been saying this for years and years, and what you uncovered in reverse is what I know to be true." And it's just an extra validity for me and for those around. It's if because I have no knowledge, because I have no bias.
+Right. Well, it was quite an interesting. After the last broadcast, I spoke to Richard C. Hoagland the following couple of days or the following week, and a lot of the things that I was presented on your program that I didn't really know what meant or had no knowledge of it, Richard was just tickled pink about it because he was saying, "I've been saying this for years and years, and what you uncovered in reverse is what I know to be true." And it's just an extra validity for me and for those around. It's if because I have no knowledge, because I have no bias.
 
 [01:26:51] Art Bell:  
 Well, actually, that makes it all the more believable. David, stand by. We'll come back and we will continue with reversals From poor Colonel Haynes, I think of the family anyway.
@@ -985,13 +985,13 @@ Very clear. Very clear.
 Speaks for itself.
 
 [01:33:11] Art Bell:  
-Do you remember the reversal you did a little while ago that said, " It isn't something about the battle."
+Do you remember the reversal you did a little while ago that said, "It isn't something about the battle."
 
 [01:33:17] David John Oates:  
 Oh right, sell the battle. Yeah,
 
 [01:33:20] Art Bell:  
-Sell the battle. Well, somebody just sent me a fax and said, " Listen again. It's not sell the battle. It's sell the babble."
+Sell the battle. Well, somebody just sent me a fax and said, "Listen again. It's not sell the battle. It's sell the babble."
 
 [01:33:29] David John Oates:  
 You know what? I was fluctuating between babble and battle when I found it, and even an hour before I went on the air, I had Karen and we were listening to it over again, and I couldn't determine. I finally opted for battle. We'll play that in a second again, there. But let's just play that we faked it first.
@@ -1099,13 +1099,13 @@ I'm just. I'm just documenting what I hear and applying the independent unbiased
 Bodies observed in the New Mexico desert were probably test dummies that were carried aloft by U.S. Air Force high altitude balloons for scientific research.
 
 [01:37:11] David John Oates:  
-Right. Yeah. That's the reversals here actually don't relate to that. But the first one says, " Press, hurry up." He's obviously wants the press to cover this. Press, hurry up. Press, hurry up. Can you hear that one? Press,
+Right. Yeah. That's the reversals here actually don't relate to that. But the first one says, "Press, hurry up." He's obviously wants the press to cover this. Press, hurry up. Press, hurry up. Can you hear that one? Press,
 
 [01:37:26] Art Bell:  
-Hurry up. Oh yes. Yeah. Press, hurry up. Somebody sent me a cartoon yesterday, David. It showed a saucer about to crash, and there were two aliens in the saucer. Alien one said, " Oh my God, we're going to crash." Alien two said, " Okay, throw out the air force dummies."
+Hurry up. Oh yes. Yeah. Press, hurry up. Somebody sent me a cartoon yesterday, David. It showed a saucer about to crash, and there were two aliens in the saucer. Alien one said, "Oh my God, we're going to crash." Alien two said, "Okay, throw out the air force dummies."
 
 [01:37:47] David John Oates:  
-That's funny. That's hilarious. There was actually one that someone posted on my bulletin board about it. Said applying reverse psychology, and I thought was interesting considering the program we're doing now. And I had the colonel saying, " We all lied. There was a UFO there, and there were alien bodies recovered." And then the public says, " Yeah, right." Reverse you know.
+That's funny. That's hilarious. There was actually one that someone posted on my bulletin board about it. Said applying reverse psychology, and I thought was interesting considering the program we're doing now. And I had the colonel saying, "We all lied. There was a UFO there, and there were alien bodies recovered." And then the public says, "Yeah, right." Reverse you know.
 
 [01:38:16] Art Bell:  
 Yes.
@@ -1159,7 +1159,7 @@ Okay. So let's go back to
 The poor colonel.
 
 [01:40:11] David John Oates:  
-Yeah, poor colonel is really true. And there's actually a reversal on him towards the end where he says in reverse, " You know, all I want to do is serve." That's not the exact word, but when we get to it, you'll hear that. He he's really just doing his job.
+Yeah, poor colonel is really true. And there's actually a reversal on him towards the end where he says in reverse, "You know, all I want to do is serve." That's not the exact word, but when we get to it, you'll hear that. He he's really just doing his job.
 
 [01:40:27] Art Bell:  
 His job. I know.
@@ -1300,7 +1300,7 @@ Yes, I have.
 And how does that?
 
 [01:45:57] David John Oates:  
-Well, depends. There's a classic example. I have an attorney in Los Angeles who uses this occasionally. She does reversals on her depositions, and she's actually gone back and confronted people with the reversals and got chilling reactions. One man went into a cold sweat and tore off the microphone and stormed out of the room and said, " You will never get the truth out of me." Oh my! That's an investigator's situation. Reverse speech. When you hear your own reversals, it really does send chills down your spine.
+Well, depends. There's a classic example. I have an attorney in Los Angeles who uses this occasionally. She does reversals on her depositions, and she's actually gone back and confronted people with the reversals and got chilling reactions. One man went into a cold sweat and tore off the microphone and stormed out of the room and said, "You will never get the truth out of me." Oh my! That's an investigator's situation. Reverse speech. When you hear your own reversals, it really does send chills down your spine.
 
 [01:46:31] Art Bell:  
 This is not the average thing you want to say as you're leaving a deposition. You will never get the truth out of me.
@@ -1438,7 +1438,7 @@ Yeah, I know, and let's let the next one along from this is just as ominous. Let
 Because our job is to review all the Air Force documents for this era, and that's how we came up with this exciting and interesting and intriguing, quite frankly, report.
 
 [01:58:10] David John Oates:  
-And this one says, " I make you our slave." I mean, you are straight. I mean, you are straight. Hear that one, okay?
+And this one says, "I make you our slave." I mean, you are straight. I mean, you are straight. Hear that one, okay?
 
 [01:58:17] Art Bell:  
 Oh yes, yeah, very clearly.
@@ -1492,7 +1492,7 @@ Oh, absolutely. Either, and as you know, when you rung me, I was already doing i
 Because this is intriguing and fascinating research. You may have noticed this is also the 50th anniversary of the United States Air Force.
 
 [01:59:32] David John Oates:  
-And he says, " Yes, I need to serve." Yes, Tony, this room.
+And he says, "Yes, I need to serve." Yes, Tony, this room.
 
 [01:59:36] Art Bell:  
 Yes, Tony, this room.
@@ -1510,13 +1510,13 @@ Oh yeah, that's exactly what he was doing. You know, the very first reversal, he
 You may have also concluded that we have been talking about other things about space and things of that nature, and this altitude balloon research is quite fascinating. But it was left in the dust.
 
 [02:00:43] David John Oates:  
-Okay, this is right at the very end of the interview. I haven't played all of these reversals, just the highlights. Right. This is right at the very end, and he knows he's messed up. Reversal says, " I've been caught." I've been off.
+Okay, this is right at the very end of the interview. I haven't played all of these reversals, just the highlights. Right. This is right at the very end, and he knows he's messed up. Reversal says, "I've been caught." I've been off.
 
 [02:00:58] Art Bell:  
 Oh God.
 
 [02:00:59] David John Oates:  
-I've been off. Ha ha ha! He knows that this has not gone over well. Poor man. This is immediately after. Yes, I need to serve. Then he says, " I've been caught." Oops, we just lost the file for a second. All right. There it is. I've been off.
+I've been off. Ha ha ha! He knows that this has not gone over well. Poor man. This is immediately after. Yes, I need to serve. Then he says, "I've been caught." Oops, we just lost the file for a second. All right. There it is. I've been off.
 
 [02:01:19] Art Bell:  
 Oh, that is too clear.
@@ -1585,7 +1585,7 @@ Project Blue Book was the end, and that's it?
 You know, I don't ever want to speak for the Air Force about never again, but it's my opinion that they will not.
 
 [02:05:04] David John Oates:  
-Okay, two reversals here. Says I don't want to ever speak for the Air Force about ever again. And the reversal, I was so afraid of its colonel. I was so afraid of the Colonel. And one more time. Was afraid of the Colonel. There's some fear there, and then he says, " Arm more weaponing." Arm more weaponing. Arm more weaponing. Okay.
+Okay, two reversals here. Says I don't want to ever speak for the Air Force about ever again. And the reversal, I was so afraid of its colonel. I was so afraid of the Colonel. And one more time. Was afraid of the Colonel. There's some fear there, and then he says, "Arm more weaponing." Arm more weaponing. Arm more weaponing. Okay.
 
 [02:05:31] Art Bell:  
 Just fine.

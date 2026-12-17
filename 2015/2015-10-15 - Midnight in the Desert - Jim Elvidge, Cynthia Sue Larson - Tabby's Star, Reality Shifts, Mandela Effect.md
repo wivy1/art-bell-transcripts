@@ -181,7 +181,7 @@ Well, this is where the two of us before the show clashed a little bit. I said, 
 Yeah, and I agree with you there. We can't place ourselves in that mindset, and for the same reason, I think it's kind of odd that you know SETI is looking for radio waves. Distant civilizations, if they exist, may not be using radio waves. They may be communicating via their mind or via I don't know what else, something completely different. So, but we only know what we know, and it's kind of hard for us to think out of the box and to think in a completely different way than humans.
 
 [00:19:12] Art Bell:  
-Yeah, that's right. You have to get way out of the box. And as I mentioned to you, I talked to Seth, and they're going to be looking. But you know, in recent years, Jim, people have been sort of rapping on SETI's door pretty hard and saying, " Why are you looking for radio? You should be looking at light."
+Yeah, that's right. You have to get way out of the box. And as I mentioned to you, I talked to Seth, and they're going to be looking. But you know, in recent years, Jim, people have been sort of rapping on SETI's door pretty hard and saying, "Why are you looking for radio? You should be looking at light."
 
 [00:19:34] Jim Elvidge:  
 Yeah, I think there's a lot of things that they could be looking at, and maybe not SETI, but some other organization like spectral signatures of biological molecules or something like that would be kind of interesting. And I think the technology is just not sensitive enough for that yet. But those might be better ways to detect life elsewhere than radio waves.
@@ -413,7 +413,7 @@ And they also ruled out error at that time in Kepler. In other words, before the
 They did, and they ruled out the debris field because of the lack of infrared radiation. But that is based on the assumption that it was created by a collision. Maybe there's another reason for a debris field. I can't think of one right now, but you know, some like we have an asteroid belt. We have a very old solar system, but we have an asteroid belt. It's not opaque enough to block out much of the sun, but maybe there is this very unusual type of asteroid belt debris field that orbits between stars. It doesn't happen very often, and of the 145,000 stars that Kepler has tracked, they just happen to find one where there is this thing. I don't know. I mean, these are really tough questions, but I think the more they look at the data and maybe find other ways to confirm or deny some of these hypotheses, you know, hopefully they'll come up with something that's a little more credible.
 
 [00:43:54] Art Bell:  
-Well, again, you have the Yale University astronomer, right, as well as Penn State saying, " Look, we looked at all this stuff, and what we're saying is alien megastructures." Now, I just can't imagine how much they must have sat around thinking about how whether it would be really advisable to say these words before they've said them?
+Well, again, you have the Yale University astronomer, right, as well as Penn State saying, "Look, we looked at all this stuff, and what we're saying is alien megastructures." Now, I just can't imagine how much they must have sat around thinking about how whether it would be really advisable to say these words before they've said them?
 
 [00:44:21] Jim Elvidge:  
 No, I agree, and it would be great to get one of them on the show.
@@ -526,7 +526,7 @@ Well, I'm sure that's right. The problem with it is, though, that we would be to
 Right, reminds me of Hitchhiker's Guide to the Galaxy, and you know, getting the Earth blown away to make room for an interstellar spaceway,
 
 [00:57:44] Art Bell:  
-Or they might be so advanced that they would be socially advanced as well, and would greet us somehow warmly and say, " Hello, ants. Here we are."
+Or they might be so advanced that they would be socially advanced as well, and would greet us somehow warmly and say, "Hello, ants. Here we are."
 
 [00:57:57] Cynthia Sue Larson:  
 And if it's anything like what we see when we look at our just our Earth environmental systems, we see a diversity of life forms that are out there.
@@ -538,7 +538,7 @@ We sure do.
 I would expect there'd be a range of different extraterrestrial intelligences.
 
 [00:58:11] Art Bell:  
-Well, one would kind of imagine that they would be so far out of what we imagine that we can't even well, we can't even imagine. They would be so different, that far away, and that in every way far away. Anyway, it's kind of fun to think about, or worrisome, depending on your point of view. What you research is really, really interesting, and this is how we're going to start it out. I'm not sure if I was the first one, Doctor, but I was. I may have been the first one. This was back in the '80s, back in the 1980s. I actually went on the air. I don't know whether you know this is true or not. You can go back. People can go back and find the show, either the late '80s or early '90s. And somebody called me on the phone. That's what you do on a talk show, and they said, " Art, something about Nelson Mandela," and I said, " Well, Nelson Mandela died, didn't he?" I actually said that on the air, and I had never heard anything of a so-called Nelson Mandela effect or Mandela effect before. Maybe it was before that, but it's the first I had ever heard of it. Actually, when I said it on the air, that doesn't mean I was the first to say it. I'm not claiming that. I'm just claiming that's the first I ever heard of it. I thought Nelson Mandela had died,
+Well, one would kind of imagine that they would be so far out of what we imagine that we can't even well, we can't even imagine. They would be so different, that far away, and that in every way far away. Anyway, it's kind of fun to think about, or worrisome, depending on your point of view. What you research is really, really interesting, and this is how we're going to start it out. I'm not sure if I was the first one, Doctor, but I was. I may have been the first one. This was back in the '80s, back in the 1980s. I actually went on the air. I don't know whether you know this is true or not. You can go back. People can go back and find the show, either the late '80s or early '90s. And somebody called me on the phone. That's what you do on a talk show, and they said, "Art, something about Nelson Mandela," and I said, "Well, Nelson Mandela died, didn't he?" I actually said that on the air, and I had never heard anything of a so-called Nelson Mandela effect or Mandela effect before. Maybe it was before that, but it's the first I had ever heard of it. Actually, when I said it on the air, that doesn't mean I was the first to say it. I'm not claiming that. I'm just claiming that's the first I ever heard of it. I thought Nelson Mandela had died,
 
 [00:59:48] Cynthia Sue Larson:  
 Right?
@@ -547,7 +547,7 @@ Right?
 And you are actually researching something you call the Mandela effect. Am I right?
 
 [00:59:56] Cynthia Sue Larson:  
-Right. Well, it's I've been calling it the alive again phenomena before the term Mandela effect became quite popularized, and because I like you, I've been noticing sometimes people, or in my case, a cat had passed away, and then the cat was alive again. So it could be a celebrity. In the case of Nelson Mandela, what's really interesting about the Nelson Mandela situation is that we this year 2015 have reached kind of a tipping point where there are something like maybe about 30 percent of the people asked, " Do you remember Nelson Mandela passed away when he was still incarcerated?" About 30 percent of the people believe that they do remember that, and then you the best way to ask these questions, of course, is to ask when did a person die without tilting it one way or the other.
+Right. Well, it's I've been calling it the alive again phenomena before the term Mandela effect became quite popularized, and because I like you, I've been noticing sometimes people, or in my case, a cat had passed away, and then the cat was alive again. So it could be a celebrity. In the case of Nelson Mandela, what's really interesting about the Nelson Mandela situation is that we this year 2015 have reached kind of a tipping point where there are something like maybe about 30 percent of the people asked, "Do you remember Nelson Mandela passed away when he was still incarcerated?" About 30 percent of the people believe that they do remember that, and then you the best way to ask these questions, of course, is to ask when did a person die without tilting it one way or the other.
 
 [01:00:50] Art Bell:  
 Right, but no, you're correct. Now, you said 30%. What could possibly affect everybody in such a mass, seemingly time shifting or twisting? I don't even know how to put it- way? What are we talking about here?
@@ -583,7 +583,7 @@ So what they found out and everything matched. They matched the tissue sample wi
 Right.
 
 [01:05:08] Cynthia Sue Larson:  
-And she was in her, you know, she was quite elderly, so she chose to have no chemotherapy, no surgery, but she was very spiritual, so lots of people prayed for her. And then the next thing that happened is when she went in for one of the routine checkups, they were checking the blood constantly. They didn't see the usual signs and evidence of cancer in the system, so they took another set of CAT scans, and that's when the doctors were stunned to report, " You have no trace whatsoever of any kind of liver cancer."
+And she was in her, you know, she was quite elderly, so she chose to have no chemotherapy, no surgery, but she was very spiritual, so lots of people prayed for her. And then the next thing that happened is when she went in for one of the routine checkups, they were checking the blood constantly. They didn't see the usual signs and evidence of cancer in the system, so they took another set of CAT scans, and that's when the doctors were stunned to report, "You have no trace whatsoever of any kind of liver cancer."
 
 [01:05:39] Art Bell:  
 Wow!
@@ -707,7 +707,7 @@ Right? Well, that's what I. That's what we're observing. Certainly, that's what 
 Yes,
 
 [01:16:55] Cynthia Sue Larson:  
-There are lots of other examples like that, from lines in movies, such as in Star Wars when Darth Vader says, you know, that famous line saying that something. He says something, and he says, " I am your father," and a lot of people remember that what he says is, " Luke, I am your father." But now, if you watch the movie, you'll see he actually says, " No, I am your father." And it's little things like that that just seem like, well, who cares? It's a small blip. Berenstein, Berenstain. What's the difference?
+There are lots of other examples like that, from lines in movies, such as in Star Wars when Darth Vader says, you know, that famous line saying that something. He says something, and he says, "I am your father," and a lot of people remember that what he says is, "Luke, I am your father." But now, if you watch the movie, you'll see he actually says, "No, I am your father." And it's little things like that that just seem like, well, who cares? It's a small blip. Berenstein, Berenstain. What's the difference?
 
 [01:17:29] Art Bell:  
 Okay, well, right. But if we project this, could it be that we remember a lot of historical things, big ones, Doctor inaccurately, or
@@ -719,7 +719,7 @@ That is what I am suggesting exactly, and that's where it ties back into spontan
 Yes,
 
 [01:18:32] Cynthia Sue Larson:  
-And this is exactly what has been observed by researchers who conducted an experiment after the space shuttle explosion, and they were at a university asking their students in the psychology class, to write down what they were doing, how they found out, where they were, when they heard the news. This is called a flashbulb memory, and then this is all in their own handwriting. And then about a year later, they were asked the same questions again. And this time, actually, I think maybe it may have been more than a year. Anyway, some period of time had passed. The students again wrote down in their own handwriting where they were, how they found out, all this stuff, and then they were given side by side comparison with their original response. And in several cases, people said, " This is my handwriting, but that is not what happened."
+And this is exactly what has been observed by researchers who conducted an experiment after the space shuttle explosion, and they were at a university asking their students in the psychology class, to write down what they were doing, how they found out, where they were, when they heard the news. This is called a flashbulb memory, and then this is all in their own handwriting. And then about a year later, they were asked the same questions again. And this time, actually, I think maybe it may have been more than a year. Anyway, some period of time had passed. The students again wrote down in their own handwriting where they were, how they found out, all this stuff, and then they were given side by side comparison with their original response. And in several cases, people said, "This is my handwriting, but that is not what happened."
 
 [01:19:26] Art Bell:  
 Yikes! I guess if you wanted to, you could attribute this to I don't know. What would a skeptic say to you, doctor?
@@ -749,7 +749,7 @@ The idea with quantum entanglement is that it's basically the just like you said
 Right, right, exactly correct. I mean, can you actually explain it?
 
 [01:22:48] Cynthia Sue Larson:  
-No, it's this is one of those. It really requires that you start thinking in a quantum way, and when we look around our world, what I mean by that is we tend to assume that the only thing that matters is what we can measure, and nature is giving us a Zen koan. Nature is handing us when we look at this sort of thing. When we look at superposition, when we look at entanglement, we're being given an opportunity to get into that meditative state and recognize what if this is the real reality instead of saying, " Oh wow, that's weird; that can't be real." Coming at it from the other state of mind and saying, " Well, it's the sound of one hand clapping."
+No, it's this is one of those. It really requires that you start thinking in a quantum way, and when we look around our world, what I mean by that is we tend to assume that the only thing that matters is what we can measure, and nature is giving us a Zen koan. Nature is handing us when we look at this sort of thing. When we look at superposition, when we look at entanglement, we're being given an opportunity to get into that meditative state and recognize what if this is the real reality instead of saying, "Oh wow, that's weird; that can't be real." Coming at it from the other state of mind and saying, "Well, it's the sound of one hand clapping."
 
 [01:23:26] Art Bell:  
 Yes. So these particles do this at- well, nobody can measure it. It's faster than the speed of light. It is instantaneous, nearly as scientists can measure, and that, dear lady, doctor, dear doctor, is impossible. Just like the remission of the kind of cancer you talked about, it's just with what we know, impossible, and yet it is.
@@ -785,7 +785,7 @@ That's another option, and this gets into artificial intelligence, which I'm als
 I hope not too, but it's one alternative explanation for the kinds of things you're talking about.
 
 [01:26:17] Cynthia Sue Larson:  
-It's a possible explanation, yes. And Max Tegmark is, or and people like that have definitely put it out there. But then, when you look at your own life and you ask yourself, " Does that feel?" And here we get into that the idea of consciousness and what is that, which is the so-called hard problem, because we really don't know what it is that makes each of us aware of who we are and how we uniquely feel about things. Why, when you hear a certain song, you get a certain feeling about it that's different than what someone else gets.
+It's a possible explanation, yes. And Max Tegmark is, or and people like that have definitely put it out there. But then, when you look at your own life and you ask yourself, "Does that feel?" And here we get into that the idea of consciousness and what is that, which is the so-called hard problem, because we really don't know what it is that makes each of us aware of who we are and how we uniquely feel about things. Why, when you hear a certain song, you get a certain feeling about it that's different than what someone else gets.
 
 [01:26:48] Art Bell:  
 That's true, Doctor. Since you are obviously fascinated with AI, good question for you would be: How do you- what test would you use to determine that a real AI state had been reached?
@@ -803,7 +803,7 @@ And this is get this is very interesting. Well, one of my favorite questions to 
 Yes.
 
 [01:27:37] Cynthia Sue Larson:  
-And so that would be an interesting way to see if you get anything that actually sounds informative. But what's happening with a lot of these people that are trying to pass these kind of AI tests, as they're you know designing to the tests, so they would hear something like this and say, " Aha! Now we'll make it very clever so they can't tell that you know our AI system is actually you know going to be ready for that question."
+And so that would be an interesting way to see if you get anything that actually sounds informative. But what's happening with a lot of these people that are trying to pass these kind of AI tests, as they're you know designing to the tests, so they would hear something like this and say, "Aha! Now we'll make it very clever so they can't tell that you know our AI system is actually you know going to be ready for that question."
 
 [01:28:01] Art Bell:  
 Conventional wisdom has always said self-awareness would be the biggie, the big one. You think so, or you think it takes more than that?
@@ -1010,7 +1010,7 @@ Well, good. I'm so glad you're back on the air, Art.
 Thank you.
 
 [01:45:12] Caller 1:  
-Oh, I've listened to you for years, and when you disappeared there for a while, it was just kind of like, oh no. And Cynthia, you're a genius. And no, I've had the Mandela thing myself because I remember reading in the paper and watching television that he had died, and then years later he's back, and I'm like, what? Yeah. But the big one was back in between 1973 and '75. I distinctly remember watching the nightly news, and it was in the papers the next day that Iran had come into the nuclear age. Nuclear age with an above-ground nuclear test. I mean, just distinct. I remember that exactly. And when they started talking about all the stuff about Iran developing nuclear weapons, they're going, " Well, they had them forty years ago."
+Oh, I've listened to you for years, and when you disappeared there for a while, it was just kind of like, oh no. And Cynthia, you're a genius. And no, I've had the Mandela thing myself because I remember reading in the paper and watching television that he had died, and then years later he's back, and I'm like, what? Yeah. But the big one was back in between 1973 and '75. I distinctly remember watching the nightly news, and it was in the papers the next day that Iran had come into the nuclear age. Nuclear age with an above-ground nuclear test. I mean, just distinct. I remember that exactly. And when they started talking about all the stuff about Iran developing nuclear weapons, they're going, "Well, they had them forty years ago."
 
 [01:46:11] Art Bell:  
 You almost have to wonder, Doctor, if there are very large differences individually, or whether these things are sort of across the board with a healthy percentage of the population.
@@ -1217,7 +1217,7 @@ Yokohama, Japan.
 Yes, we got that Yokohama, Japan. Thank you. So, people arriving. Did you say before they left?
 
 [01:57:16] Cynthia Sue Larson:  
-Yes, it's people arrive before they get there. So it's kind of it seems almost like teleportation or something or like kind of like an echo effect or something. You'll hear this happened to me actually. I heard my daughter and her friends coming to the front door, which was open, and I could hear voices and lots of noise. I was in the kitchen, and by the time in just a couple seconds that it took me to get from the kitchen to the front door, I found there was nobody there, nobody at all, and then some period of time later, like several minutes later, my daughter and her friends arrived, and I asked, " Did you get here earlier, and then you went somewhere?" And no, that was definitely they have a word for it in Norwegian, vardøger, and so in some cultures, it's expected and understood that these kind of phenomenon exist. But I think the caller wanted to know if some kind of time traveler might have been initiating all of these things,
+Yes, it's people arrive before they get there. So it's kind of it seems almost like teleportation or something or like kind of like an echo effect or something. You'll hear this happened to me actually. I heard my daughter and her friends coming to the front door, which was open, and I could hear voices and lots of noise. I was in the kitchen, and by the time in just a couple seconds that it took me to get from the kitchen to the front door, I found there was nobody there, nobody at all, and then some period of time later, like several minutes later, my daughter and her friends arrived, and I asked, "Did you get here earlier, and then you went somewhere?" And no, that was definitely they have a word for it in Norwegian, vardøger, and so in some cultures, it's expected and understood that these kind of phenomenon exist. But I think the caller wanted to know if some kind of time traveler might have been initiating all of these things,
 
 [01:58:13] Art Bell:  
 Or if time travel could have been involved. Yes,
@@ -1256,7 +1256,7 @@ No, that's all. Great show, guys.
 All right, buddy. Thank you very much for the call. We sort of reach out and cover a lot of territory. Jereen on Skype. Hello.
 
 [02:00:30] Caller 7 (Jereen):  
-Hello, hello. Thanks, Cynthia, for coming on. Art, when I called on the Truth or Trash, I was talking about an object that I left in or that I misplaced in a room, and took everything out of the room, and then there was nothing there, and was complaining, " Hey, where is it? Where is it?" Went back in the room and boom, there the object is.
+Hello, hello. Thanks, Cynthia, for coming on. Art, when I called on the Truth or Trash, I was talking about an object that I left in or that I misplaced in a room, and took everything out of the room, and then there was nothing there, and was complaining, "Hey, where is it? Where is it?" Went back in the room and boom, there the object is.
 
 [02:00:47] Art Bell:  
 Right.
@@ -1293,10 +1293,10 @@ Researchers have produced a scientific study on the climate scenario featured in
 Actor Randy Quaid and his wife had reportedly been released from a Vermont jail after crossing the Canadian border back into the U.S. last week. The Independence Day actor and wife Evi had been squatting in their former California residence before fleeing to Canada. The couple were charged with over $5,000 worth of damages as a result to the property and brought up on felony charges. Authorities in Santa Barbara were quick to note that their release from Vermont did not change their fugitive status. Though the couple were granted permission to stay in Canada in 2011, Randy's request for permanent residency was denied in 2013. Scientists in South China have discovered evidence that the human race may be 20,000 years older than we had previously thought. In a story that has confounded scientists and disrupts the idea that Africa could have been the cradle of civilization, researchers have discovered a set of 47 human teeth buried deep beneath 80,000-year-old stalagmites in a sealed cave in China. This has been Amy Martin for Dark Matter Network News.
 
 [02:04:33] Art Bell:  
-And for those who think that I'm dancing on my guests, not just stepping on them, it's a function of Skype. Sometimes with Skype, we get, of course, the very, very good audio. But if it's more of a simplex setup, it's very, very hard for the other person to hear that you're even saying anything. Just for the record, and this is a very, very interesting comment from Gilletta, who says, " My husband and I have time slips all the time, where what is experienced, heard, recalled, and so forth, is completely different from the other's experience, even in the same car." Kind of like being in two different realities in the same space, Doctor.
+And for those who think that I'm dancing on my guests, not just stepping on them, it's a function of Skype. Sometimes with Skype, we get, of course, the very, very good audio. But if it's more of a simplex setup, it's very, very hard for the other person to hear that you're even saying anything. Just for the record, and this is a very, very interesting comment from Gilletta, who says, "My husband and I have time slips all the time, where what is experienced, heard, recalled, and so forth, is completely different from the other's experience, even in the same car." Kind of like being in two different realities in the same space, Doctor.
 
 [02:05:18] Cynthia Sue Larson:  
-Yes, exactly. I did co-author a paper on this called " When Worlds Collide" and presented it with an anthropologist at a conference. It's such a common phenomena, and I'm glad that someone called in with that one because I think unless people hear about it, they might not realize what's going on. And it's a very special relationship where two people trust each other well enough to believe the other person instead of just assuming that they're wrong and you know they're obviously totally screwed up or something.
+Yes, exactly. I did co-author a paper on this called "When Worlds Collide" and presented it with an anthropologist at a conference. It's such a common phenomena, and I'm glad that someone called in with that one because I think unless people hear about it, they might not realize what's going on. And it's a very special relationship where two people trust each other well enough to believe the other person instead of just assuming that they're wrong and you know they're obviously totally screwed up or something.
 
 [02:05:50] Art Bell:  
 It wasn't called in. It came as a computer message through what I call the wormhole, and I get them as I do the program. Trish, you're on the air with Doctor Larson. Hi.
@@ -1338,7 +1338,7 @@ And-
 That's right.
 
 [02:07:28] Cynthia Sue Larson:  
-You might think that only happens in a movie. You know. But then, when it actually happens in real life, that's when things get weird. And I've seen a sequence of repeating events happen twice in my life so far, and it's quite extraordinary. And I've had witnesses, actually, both times. But the first time that it happened, I was at a conference, and I was in a lobby where I was talking with another woman, and we both saw a woman enter from the parking lot, come through the doors, and she was a well dressed lady coming back from somewhere, maybe dinner or something. It was nighttime. She walked right past us, and then she entered the you know the other part of the hotel, going back to her room, I presume. I didn't follow her, and I continued talking to my friend. And then a few minutes later, exactly the same woman came through the doors and started walking toward us. And I had been talking with my friend, and she knew that I was interested in reality shifts, so I immediately took the opportunity to turn to her and ask, " Did you do you notice anything unusual here about this woman?" And my friend said, " Isn't that the same woman that just walked through the door a second few? I mean, really, not that long ago."
+You might think that only happens in a movie. You know. But then, when it actually happens in real life, that's when things get weird. And I've seen a sequence of repeating events happen twice in my life so far, and it's quite extraordinary. And I've had witnesses, actually, both times. But the first time that it happened, I was at a conference, and I was in a lobby where I was talking with another woman, and we both saw a woman enter from the parking lot, come through the doors, and she was a well dressed lady coming back from somewhere, maybe dinner or something. It was nighttime. She walked right past us, and then she entered the you know the other part of the hotel, going back to her room, I presume. I didn't follow her, and I continued talking to my friend. And then a few minutes later, exactly the same woman came through the doors and started walking toward us. And I had been talking with my friend, and she knew that I was interested in reality shifts, so I immediately took the opportunity to turn to her and ask, "Did you do you notice anything unusual here about this woman?" And my friend said, "Isn't that the same woman that just walked through the door a second few? I mean, really, not that long ago."
 
 [02:08:42] Art Bell:  
 I wonder, Doctor, how many of these micro or macro reality shifts occur, and people just don't register them and or simply dismiss them.
@@ -1350,19 +1350,19 @@ Exactly, I would hazard to guess a huge number.
 I would hazard that you're right. Silverdale, Washington, on the phone. You're on the air. Hello.
 
 [02:09:05] Caller 9:  
-Hello, Art. Hello, Cynthia. I wanted to ask Cynthia something happened to me years ago where I had gone for a mammogram and they found something really suspicious. So I had to go back like days later. The same doctor, the radiologist, was going to do a sonogram, and I remember for that when I was sitting there waiting for that first procedure, I had met several women that had breast cancer, and there I felt really a lot of compassion for them. And I then came back like a week later, and I had been taking healing classes in Hawaii. And when I went back a week later to have the sonogram, the same doctor was working on me. She passed over my breast and she found the conspicuous lump. She made a map of it and then she started around the breast for a few more moments to see if there was anything else suspicious. And the guy I had been given guides during the healing classes that I'd taken, and I could hear a guide saying she found it, and I was like, and then she passed around the breast, and a moment later she came back and she kept going over that area back and forth for several minutes and getting really frustrated. And then I heard the guide say it's gone, and I was like, oh my god, I don't know what's going on. So I heard the doctor tell me she said, " Do you know what's happening, and what's just happened?" I said, " No, I really don't." I was starting to sweat just profusely because I was so nervous.
+Hello, Art. Hello, Cynthia. I wanted to ask Cynthia something happened to me years ago where I had gone for a mammogram and they found something really suspicious. So I had to go back like days later. The same doctor, the radiologist, was going to do a sonogram, and I remember for that when I was sitting there waiting for that first procedure, I had met several women that had breast cancer, and there I felt really a lot of compassion for them. And I then came back like a week later, and I had been taking healing classes in Hawaii. And when I went back a week later to have the sonogram, the same doctor was working on me. She passed over my breast and she found the conspicuous lump. She made a map of it and then she started around the breast for a few more moments to see if there was anything else suspicious. And the guy I had been given guides during the healing classes that I'd taken, and I could hear a guide saying she found it, and I was like, and then she passed around the breast, and a moment later she came back and she kept going over that area back and forth for several minutes and getting really frustrated. And then I heard the guide say it's gone, and I was like, oh my god, I don't know what's going on. So I heard the doctor tell me she said, "Do you know what's happening, and what's just happened?" I said, "No, I really don't." I was starting to sweat just profusely because I was so nervous.
 
 [02:10:39] Art Bell:  
 Right.
 
 [02:10:39] Caller 9:  
-And she said, " It's gone." And she said, " It was here a moment ago. I mapped it, and it was on your mammogram, and it's totally gone now." She said, " Do you know what just happened?" And I was like, " No, ma'am, I don't know." And then she said, " This has been happening for the last days. This has been happening here over and over and over to women patients that have come in here." And I remember having the guides were like, " Did we do something wrong? You know, you can have it back." I was like, " No, I don't want it back." And she said, several women had had like spontaneous healing in there, and they said that they had done that for them because I was concerned about them.
+And she said, "It's gone." And she said, "It was here a moment ago. I mapped it, and it was on your mammogram, and it's totally gone now." She said, "Do you know what just happened?" And I was like, "No, ma'am, I don't know." And then she said, "This has been happening for the last days. This has been happening here over and over and over to women patients that have come in here." And I remember having the guides were like, "Did we do something wrong? You know, you can have it back." I was like, "No, I don't want it back." And she said, several women had had like spontaneous healing in there, and they said that they had done that for them because I was concerned about them.
 
 [02:11:20] Art Bell:  
 Why I really need that drink.
 
 [02:11:21] Caller 9:  
-It was really upsetting. I mean, I left there and I was very very upset. And actually, I got the guides saying, you know, should we just not do this anymore? And I was like, no, no, I'm sorry, you know. And I was just kind of praying to God. No, let the guides continue to help. It's just that I was too shaken by the accusatory nature of the doctor. She said, " Did you do something?" I said, " I didn't do anything." I was very upset, you know.
+It was really upsetting. I mean, I left there and I was very very upset. And actually, I got the guides saying, you know, should we just not do this anymore? And I was like, no, no, I'm sorry, you know. And I was just kind of praying to God. No, let the guides continue to help. It's just that I was too shaken by the accusatory nature of the doctor. She said, "Did you do something?" I said, "I didn't do anything." I was very upset, you know.
 
 [02:11:51] Art Bell:  
 Doctor, I don't know. I it doesn't get any better than that, does it?
@@ -1488,7 +1488,7 @@ I had a really [unclear] story to tell you. I'm an identical twin, and you were 
 Pretty cruel, pretty cruel.
 
 [02:17:54] Caller 12 (Peter):  
-And then shook hands and then walked out, and he was like, " What?" You know.
+And then shook hands and then walked out, and he was like, "What?" You know.
 
 [02:17:58] Cynthia Sue Larson:  
 Well, that's interesting. When we asked the second walk, you know, it seemed like the same person again. She was wearing a, you know, the same outfit, same kind of expression on her face. Then she got totally exasperated when we asked her about it. So it wasn't that kind of look on your face, like ha, gotcha, or anything like that. It was just like, why are you bothering me? I don't know what you're talking about. She didn't seem to understand anything we were talking about. Like, didn't you just come through here? She thought we were nuts, and it was really obvious from her facial expression. There was no trace whatsoever of ha ha.

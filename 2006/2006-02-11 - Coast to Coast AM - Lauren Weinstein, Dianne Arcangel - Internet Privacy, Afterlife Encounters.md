@@ -71,7 +71,7 @@ Oh yeah.
 Where the MPAA and the RIAA and such have been going after the people that they believe, excuse me, are committing these crimes in or again accused crimes in files.
 
 [00:06:00] Art Bell:  
-That very difficult if they go to somebody's IP and you know they obtain information? It's still not absolute. I mean, there's spoof upon spoof upon spoof. So, wouldn't the accused victim be able to say, " Look, sorry, it wasn't me"?
+That very difficult if they go to somebody's IP and you know they obtain information? It's still not absolute. I mean, there's spoof upon spoof upon spoof. So, wouldn't the accused victim be able to say, "Look, sorry, it wasn't me"?
 
 [00:06:15] Lauren Weinstein:  
 Well, there have been cases where the wrong person has been accused and it's caused a lot of problems. But in most cases, it tends to be fairly straightforward because a lot of people don't realize this. But the ISPs have records of all the connections.
@@ -185,7 +185,7 @@ There's a lot.
 There's a lot, and there's estimates all over the place. But the really tricky part of it is to figure out what the dollar losses are, because not every pirated copy necessarily represents a copy that would have been bought if it hadn't been available through a pirated means. In other words, there are people who collect everything that they can get their hands on, you know, like every Frank Sinatra song that's ever been done, just because it passed by on a file sharing system. But they never would have bought those Frank Sinatra songs.
 
 [00:13:55] Art Bell:  
-Well, I saw an advertisement for a national ISP the other day. I don't remember what it was, and it doesn't matter. But part of the commercial was, " Oh, high speed internet now we can download music like everybody else." And then there was a little thing at the end written, " Don't do anything illegal or whatever." Right.
+Well, I saw an advertisement for a national ISP the other day. I don't remember what it was, and it doesn't matter. But part of the commercial was, "Oh, high speed internet now we can download music like everybody else." And then there was a little thing at the end written, "Don't do anything illegal or whatever." Right.
 
 [00:14:12] Lauren Weinstein:  
 Please download responsibly.
@@ -410,7 +410,7 @@ Ultimately, yes. Though, of course, it takes a long time in some cases to do tha
 Well, that's a good point.
 
 [00:29:23] Lauren Weinstein:  
-You have to go through various courts. The Supreme Court may look at it. They may say, " Not today. Bring it back in a year."
+You have to go through various courts. The Supreme Court may look at it. They may say, "Not today. Bring it back in a year."
 
 [00:29:29] Art Bell:  
 Very good point. Yeah, very good point. So they could get presumably several years of whatever they needed before it was struck down, and they were told they can't do it.
@@ -428,7 +428,7 @@ Yes. Yes. Yes. And in fact, in some cases, they're doing it with the cooperation
 Right.
 
 [00:31:18] Lauren Weinstein:  
-Yahoo turned over information on a dissident. Yahoo says, " Well, I didn't know it was a dissident. You know, all we know was that it was a request from the Chinese government. We have to do what the Chinese government says if we're going to operate in China." This guy is in jail for ten years now.
+Yahoo turned over information on a dissident. Yahoo says, "Well, I didn't know it was a dissident. You know, all we know was that it was a request from the Chinese government. We have to do what the Chinese government says if we're going to operate in China." This guy is in jail for ten years now.
 
 [00:31:32] Art Bell:  
 I guess that's the truth. China can say to Yahoo or any other big provider like that, either you live by our rules or you aren't in China.
@@ -557,7 +557,7 @@ All right, listen, Lauren. We just have this hour, and it's done. We need to do 
 Anytime.
 
 [00:38:19] Art Bell:  
-Well, coming up then pretty soon because there's a lot of really heavy duty stuff here. So I want to number one thank you for being here tonight. Little over a month ago, I lost my dear love, my soulmate, Ramona, and so this is going to be inevitable. It's going to be inevitable that subject is going to come up, and I have a you know a few things to sort of tell you, run by you, and certainly run by Dianne. So we'll see how this goes. It's going to be about communication with those who have passed on, and it's coming up in a moment. I did indeed lose my soulmate a little over a month ago now, and I told you when it came in, I would give you the results after even the deep tissue samples came back. My dear wife died of severe asthmatic chronic obstructive pulmonary disease. Asthma. She went in her sleep, and so I have that to hold on to, and I'm going to dispense with anything else other than to tell you. If you have a husband, or you have a wife, and you're listening to me right now, don't ever go to bed at night without telling the person you're with you love them. Don't ever do that. I have little to hang on to. I have the fact that in 15 years, my wife and I never were apart. We were as close as two people can possibly be, and that the day of her passing, I put my arms around her, and as I did every day, I gave her a kiss and said, " Honey, I love you." And that was the last time I saw her. So, if there is a message, and there is, don't ever let that day pass because you have to know it can always be the last day. Now, Dianne is a Southerner, as you're going to detect right away. Dianne, welcome to the program.
+Well, coming up then pretty soon because there's a lot of really heavy duty stuff here. So I want to number one thank you for being here tonight. Little over a month ago, I lost my dear love, my soulmate, Ramona, and so this is going to be inevitable. It's going to be inevitable that subject is going to come up, and I have a you know a few things to sort of tell you, run by you, and certainly run by Dianne. So we'll see how this goes. It's going to be about communication with those who have passed on, and it's coming up in a moment. I did indeed lose my soulmate a little over a month ago now, and I told you when it came in, I would give you the results after even the deep tissue samples came back. My dear wife died of severe asthmatic chronic obstructive pulmonary disease. Asthma. She went in her sleep, and so I have that to hold on to, and I'm going to dispense with anything else other than to tell you. If you have a husband, or you have a wife, and you're listening to me right now, don't ever go to bed at night without telling the person you're with you love them. Don't ever do that. I have little to hang on to. I have the fact that in 15 years, my wife and I never were apart. We were as close as two people can possibly be, and that the day of her passing, I put my arms around her, and as I did every day, I gave her a kiss and said, "Honey, I love you." And that was the last time I saw her. So, if there is a message, and there is, don't ever let that day pass because you have to know it can always be the last day. Now, Dianne is a Southerner, as you're going to detect right away. Dianne, welcome to the program.
 
 [00:41:04] Dianne Arcangel:  
 Thank you so much for inviting me, Art. Especially at this time of your life, I really appreciate it.
@@ -590,10 +590,10 @@ I cannot explain it to you. He just was sure. However, he was the biggest suppor
 He did. In other words, he saw value in people believing, but did not himself.
 
 [00:42:31] Dianne Arcangel:  
-That's right, Art. He saw whenever someone believed, they didn't have the fear of death like he did. He had such a fear of death because he said, " When we die, that's it. There is no more." We talked about it quite a bit.
+That's right, Art. He saw whenever someone believed, they didn't have the fear of death like he did. He had such a fear of death because he said, "When we die, that's it. There is no more." We talked about it quite a bit.
 
 [00:42:45] Art Bell:  
-Well, you must have asked him and said, " Honey, how are you coming to that conclusion?"
+Well, you must have asked him and said, "Honey, how are you coming to that conclusion?"
 
 [00:42:51] Dianne Arcangel:  
 He said he didn't know. He just didn't believe.
@@ -674,7 +674,7 @@ To the witness.
 Right.
 
 [00:47:50] Dianne Arcangel:  
-The witness then proves that later. I'll give you an example. In my book, Beverly, a mother, had a terrible feeling one night when her son Tommy wanted to go out. He went out into a terrible, terrible snowstorm. She said, when he wasn't home by about midnight, she began calling the hospitals. Sure enough, the next morning the police arrived at her door. Said, " We are so sorry to tell you this, but Tommy was murdered."
+The witness then proves that later. I'll give you an example. In my book, Beverly, a mother, had a terrible feeling one night when her son Tommy wanted to go out. He went out into a terrible, terrible snowstorm. She said, when he wasn't home by about midnight, she began calling the hospitals. Sure enough, the next morning the police arrived at her door. Said, "We are so sorry to tell you this, but Tommy was murdered."
 
 [00:48:20] Art Bell:  
 My God.
@@ -686,7 +686,7 @@ They went inside, sat down in her living room. They began telling her the proble
 Wow.
 
 [00:49:46] Dianne Arcangel:  
-Beverly said, " Dianne, yeah, I couldn't call the police until my dead son told me this." So she said, went to a phone booth, I called him and said I had an anonymous tip. Sure enough, the police came out. They took the DNA samples. It was Tommy's blood. But here, Art, is the thing is that from there, the police found three eyewitnesses. All three eyewitnesses told exactly what happened with Tommy.
+Beverly said, "Dianne, yeah, I couldn't call the police until my dead son told me this." So she said, went to a phone booth, I called him and said I had an anonymous tip. Sure enough, the police came out. They took the DNA samples. It was Tommy's blood. But here, Art, is the thing is that from there, the police found three eyewitnesses. All three eyewitnesses told exactly what happened with Tommy.
 
 [00:50:15] Art Bell:  
 Wow!
@@ -758,7 +758,7 @@ It is up.
 So what? What about traditional biblical hell and the trip down?
 
 [00:54:38] Dianne Arcangel:  
-You know, in here again, it's just in my case studies of over ten thousand, I have never found anything negative, anything hellacious, anything other than positive, love, light, healing. In fact, I had a call this afternoon. Somebody found from your website called me and said, " How can I get in touch with my mom? I've just begged, I've pleaded, I've tried everything I can to get her to come in and see me." But you know what? They're so used to love, light, peace, and joy, they won't come down to anything that's what they consider grasping or clinging. They're not used to that. They're only used to positive, love, light, peace.
+You know, in here again, it's just in my case studies of over ten thousand, I have never found anything negative, anything hellacious, anything other than positive, love, light, healing. In fact, I had a call this afternoon. Somebody found from your website called me and said, "How can I get in touch with my mom? I've just begged, I've pleaded, I've tried everything I can to get her to come in and see me." But you know what? They're so used to love, light, peace, and joy, they won't come down to anything that's what they consider grasping or clinging. They're not used to that. They're only used to positive, love, light, peace.
 
 [00:55:25] Art Bell:  
 Okay, so you conclude then from ten thousand studies that there is no hell.
@@ -773,7 +773,7 @@ Well, I don't know. That's kind of comforting, I suppose. On the other hand, tho
 That could very well be.
 
 [00:55:51] Art Bell:  
-Okay. All right. So you wrote this book, " Afterlife Encounters." I wonder what prompted you to write it. I mean, to decide to write a book is a really big thing to do. It's a big decision, and I'm curious why you did it.
+Okay. All right. So you wrote this book, "Afterlife Encounters." I wonder what prompted you to write it. I mean, to decide to write a book is a really big thing to do. It's a big decision, and I'm curious why you did it.
 
 [00:56:13] Dianne Arcangel:  
 You got that right. It was a major decision. I'll tell you, I did it to change world view.
@@ -866,7 +866,7 @@ Yes. So finally, Charles Vance's wife called the widow. Told the widow. Of cours
 Yes.
 
 [01:02:41] Dianne Arcangel:  
-Called the daughter in Florida, said you won't believe this. I found money, and the daughter said, " Mom, Dad has been coming to me in dreams, telling me," and then she described the exact scene, word for word, the leaves in the trees, what the house looked like. There was a sign Murphy was standing by that Charles had described. So the daughter described word for word verbatim what Charles had already told his wife. So here we have, person in Houston, a person in Florida, the same apparitional account, at the same time. So that's collective, and that again is just a very quick synopsis of the story. It's really long.
+Called the daughter in Florida, said you won't believe this. I found money, and the daughter said, "Mom, Dad has been coming to me in dreams, telling me," and then she described the exact scene, word for word, the leaves in the trees, what the house looked like. There was a sign Murphy was standing by that Charles had described. So the daughter described word for word verbatim what Charles had already told his wife. So here we have, person in Houston, a person in Florida, the same apparitional account, at the same time. So that's collective, and that again is just a very quick synopsis of the story. It's really long.
 
 [01:03:27] Art Bell:  
 Yeah, that's very impressive. And you again, you checked it out, very carefully.
@@ -896,7 +896,7 @@ Let me think. Okay, one example is also in the book, and this again is a very qu
 Sure.
 
 [01:05:11] Dianne Arcangel:  
-Debbie did. She went back to school. Found out that in fact her name was Amanda. That she did not survive the infection. Debbie was at school some weeks later. Walking down the hall, looked up, and here was this exact duplicate of the girl who had been coming to her in her dreams. Another teacher was standing there and said, " Debbie, Debbie, you look like you've seen a ghost." Debbie said, " I think I have." He said, " Oh no, no, no! That was Amanda's sister. They're identical, almost like twins. Of course, they're sisters, but they look like twins. They're so much alike." Like you said, Art, I went, checked out all these stories. Debbie invited me to meet with the principal, his wife, and their two children.
+Debbie did. She went back to school. Found out that in fact her name was Amanda. That she did not survive the infection. Debbie was at school some weeks later. Walking down the hall, looked up, and here was this exact duplicate of the girl who had been coming to her in her dreams. Another teacher was standing there and said, "Debbie, Debbie, you look like you've seen a ghost." Debbie said, "I think I have." He said, "Oh no, no, no! That was Amanda's sister. They're identical, almost like twins. Of course, they're sisters, but they look like twins. They're so much alike." Like you said, Art, I went, checked out all these stories. Debbie invited me to meet with the principal, his wife, and their two children.
 
 [01:06:00] Art Bell:  
 Yes.
@@ -920,7 +920,7 @@ It's because I haven't had one.
 And when didn't you? Didn't you say at the very beginning of the interview you've had an NDE?
 
 [01:07:32] Dianne Arcangel:  
-I have, but and during my near death experience, I did see apparitions. I talked with God, but I mean, in my waking state, in my life here, in my normal life, I have not had an afterlife encounter. So yeah, I turn. In fact, we're talking about why I wrote the book. I wrote the book because I wanted to change world view. I had these ninety people saying, " Let's go for it. Let's do it. Let's all take a stand together. We've got to stop the cycle." My colleagues, let's go. Let's go. Let's do it. But I had just lost my husband.
+I have, but and during my near death experience, I did see apparitions. I talked with God, but I mean, in my waking state, in my life here, in my normal life, I have not had an afterlife encounter. So yeah, I turn. In fact, we're talking about why I wrote the book. I wrote the book because I wanted to change world view. I had these ninety people saying, "Let's go for it. Let's do it. Let's all take a stand together. We've got to stop the cycle." My colleagues, let's go. Let's go. Let's do it. But I had just lost my husband.
 
 [01:08:14] Art Bell:  
 Yes.
@@ -980,7 +980,7 @@ It absolutely is very frequent. In fact, that's what we were just talking about 
 Yes.
 
 [01:11:45] Dianne Arcangel:  
-Where Amanda came to her and said, " Here, take this to my dad."
+Where Amanda came to her and said, "Here, take this to my dad."
 
 [01:11:48] Art Bell:  
 Yes.
@@ -998,7 +998,7 @@ Now, there are a number of reasons, and one is, as you just said, maybe the pers
 Boy, I'll tell you, Dianne. I can underscore that one for you. I've been in this grief process now a little bit over a month, and I've never felt anything like it in my whole life. It's actually, it's not just mental; it's physical. My God, physical things happen to you when you grieve really hard. I mean, your vision will blur. Weird things happen to you in this process. It of course, the mind has great control over the body. We all know that, and believe me, in a situation like that, kind of serious grieving, your mind or something imposes physical problems on you as a result of it losing weight, just all kinds of things.
 
 [01:13:33] Dianne Arcangel:  
-Absolutely. Art. In fact, I wrote about that in Life After Loss. The minute we get the message that our loved one has died, there is a chemical release in the brain that circulates through our entire body. Really, it's the same thing as a physical hit. The people ask me all the time, " Can you help me? Can you give me advice?" I'm not an advice giver. The number one thing I do say, though, is you must drink at least eight ounces of water every hour.
+Absolutely. Art. In fact, I wrote about that in Life After Loss. The minute we get the message that our loved one has died, there is a chemical release in the brain that circulates through our entire body. Really, it's the same thing as a physical hit. The people ask me all the time, "Can you help me? Can you give me advice?" I'm not an advice giver. The number one thing I do say, though, is you must drink at least eight ounces of water every hour.
 
 [01:14:04] Art Bell:  
 Every hour, eight ounces.
@@ -1065,7 +1065,7 @@ All right.
 Now my guess.
 
 [01:27:43] Art Bell:  
-All right. It's not just me. I mean, obviously, I'm going to attach meaning to things very easily in my state. Now, Evelyn Paglini was very close to Ramona. Evelyn Paglini is a witch. Ramona was a practitioner of the craft, as well as a Catholic, as well as that mixes. Anyway, I read this to Evelyn, and she said, " Oh my God, Art!" And she knew Ramona very, very well. I'll have Evelyn on. She'll confirm this later. She said, " Oh my God, Art! That's the real McCoy."
+All right. It's not just me. I mean, obviously, I'm going to attach meaning to things very easily in my state. Now, Evelyn Paglini was very close to Ramona. Evelyn Paglini is a witch. Ramona was a practitioner of the craft, as well as a Catholic, as well as that mixes. Anyway, I read this to Evelyn, and she said, "Oh my God, Art!" And she knew Ramona very, very well. I'll have Evelyn on. She'll confirm this later. She said, "Oh my God, Art! That's the real McCoy."
 
 [01:28:18] Dianne Arcangel:  
 Yeah.
@@ -1242,7 +1242,7 @@ That's all right. We're making it through.
 You know, we definitely are. So it's in it is in your book.
 
 [01:42:46] Dianne Arcangel:  
-It is in the yeah the percentages and are in my book. But the other sense, of course, it can be auditory. We hear a voice, a cough. We may hear them singing. The other sense, of course, it can be olfactory. We smell pipe smoke, perfume. One story in the book, which I just love, is a young lady smelled donuts. And what was comical was when she was in high school, her boyfriend worked at a donut shop, and he would stop by her house on the way home, and she just hated it because he smelled like donuts. And she would always say, " Go home, take a shower, don't come back until you get that scent off of you."
+It is in the yeah the percentages and are in my book. But the other sense, of course, it can be auditory. We hear a voice, a cough. We may hear them singing. The other sense, of course, it can be olfactory. We smell pipe smoke, perfume. One story in the book, which I just love, is a young lady smelled donuts. And what was comical was when she was in high school, her boyfriend worked at a donut shop, and he would stop by her house on the way home, and she just hated it because he smelled like donuts. And she would always say, "Go home, take a shower, don't come back until you get that scent off of you."
 
 [01:43:24] Art Bell:  
 Interesting, but anecdotal. What's the difference between an apparition and a so-called ghost? There is a difference.
@@ -1302,7 +1302,7 @@ So, according to Lloyd, they go in and they do something that has more energy. S
 And so it in essence replaces it or pushes it out of the way or what?
 
 [01:47:08] Dianne Arcangel:  
-It covers over it basically. It's it. It would be for instance if you come into the room, there are counters now, like Geiger counters, so to speak. They can measure your energy. When you get up and move, they can say, " Okay, Art was here." Now there may be fifty-five people who can come in and sit in the same chair, but your energy will remain because your energy is higher. However, let's say a medium comes in. Medium's energy is very high. It's very, very spiritual. Not that you're not, but their energy is extremely high, more than most people. They may sit in your chair. Now, when that person gets up, we put the Geiger counter down. We measure that person's energy. Yours is no longer there. It's not that it's not there, but the new energy has replaced it.
+It covers over it basically. It's it. It would be for instance if you come into the room, there are counters now, like Geiger counters, so to speak. They can measure your energy. When you get up and move, they can say, "Okay, Art was here." Now there may be fifty-five people who can come in and sit in the same chair, but your energy will remain because your energy is higher. However, let's say a medium comes in. Medium's energy is very high. It's very, very spiritual. Not that you're not, but their energy is extremely high, more than most people. They may sit in your chair. Now, when that person gets up, we put the Geiger counter down. We measure that person's energy. Yours is no longer there. It's not that it's not there, but the new energy has replaced it.
 
 [01:47:55] Art Bell:  
 The old energy. You keep saying Geiger counter. Do you really mean?
@@ -1374,13 +1374,13 @@ Such as of the war in the Persian Gulf. Now, take into account my near-death exp
 Right.
 
 [01:51:43] Dianne Arcangel:  
-So this was the first war in the Persian Gulf, the Rodney King beating. God kept telling me, " Take a closer look. Take a closer look." He tried to get me to come back. I didn't want to. He said, " Your mother will die in 13 months." And I was arguing with him. Me arguing with God. My dad was a Baptist minister. I'm arguing with God.
+So this was the first war in the Persian Gulf, the Rodney King beating. God kept telling me, "Take a closer look. Take a closer look." He tried to get me to come back. I didn't want to. He said, "Your mother will die in 13 months." And I was arguing with him. Me arguing with God. My dad was a Baptist minister. I'm arguing with God.
 
 [01:52:03] Art Bell:  
 Wow.
 
 [01:52:04] Dianne Arcangel:  
-And but he kept telling me, " Take a closer look," and just showing me all these horrible future events. I saw a plane fly into a tower. I had no idea what that was.
+And but he kept telling me, "Take a closer look," and just showing me all these horrible future events. I saw a plane fly into a tower. I had no idea what that was.
 
 [01:52:15] Art Bell:  
 Good Lord.
@@ -1428,7 +1428,7 @@ We had each person completely wired for any kind of emotional change, skin tempe
 Right.
 
 [01:54:22] Dianne Arcangel:  
-Now the six people before George, one at a time, went in, sat down. We said, " Just sit here, see what happens." Had experiences, but the people themselves on camera were brightly colored. There were greens, blues, yellows, reds, whites, every color in the rainbow. Fine. George came in, sat down at the last day. George, at first, just like all the other sitters, completely different colors-red, blues, yellows-vibrant colors.
+Now the six people before George, one at a time, went in, sat down. We said, "Just sit here, see what happens." Had experiences, but the people themselves on camera were brightly colored. There were greens, blues, yellows, reds, whites, every color in the rainbow. Fine. George came in, sat down at the last day. George, at first, just like all the other sitters, completely different colors-red, blues, yellows-vibrant colors.
 
 [01:54:55] Art Bell:  
 See, my mind is screaming to know what spectrum was being looked at and the technical details of this, and you're not going to have them, are you? It's okay. It's okay.
@@ -1524,7 +1524,7 @@ Actually, until I go out and physically, with my own eyes, my own ears, my own f
 Okay.
 
 [01:59:12] Dianne Arcangel:  
-In my book, in the chapter titled " Considering the Controversial,"
+In my book, in the chapter titled "Considering the Controversial,"
 
 [01:59:18] Art Bell:  
 Yes.
@@ -1578,7 +1578,7 @@ And the people who were at home, like the grandmothers and so forth, who were no
 I know.
 
 [02:02:06] Dianne Arcangel:  
-They just set their little recording device, their little recorder, and captured it. And the difference is, they also captured children, but they were happy. They were giggling. They were saying " I love you." There wasn't anything frightening or negative. Or doesn't sound like the.
+They just set their little recording device, their little recorder, and captured it. And the difference is, they also captured children, but they were happy. They were giggling. They were saying "I love you." There wasn't anything frightening or negative. Or doesn't sound like the.
 
 [02:02:24] Art Bell:  
 Well, that's exactly what might have been. I can clearly see in that area the people that I deal with these GIS people who are not profiteers. They don't write books. They don't take money for what they do. They're just fascinated with this. They're a group, and they do it. And the fact that they don't, you know, write books-no offense-or whatever, you know, gives them, in my mind, anyway, some credibility. They just do this and spend their own money on it. That's that. They've never, in all the years I've interviewed them, asked for a thing. So, you know, it's quite interesting. They tend to go to graveyards and prisons and mental hospitals, and so they get associated material that you would expect to get in those places. If in fact these tape loops that we were talking about earlier really are true.
@@ -1647,13 +1647,13 @@ Are you going to keep investigating? This sounds to me like it's a lifetime miss
 It is. It began when I was six years old on my very first day of school, and now I'm with the University of Virginia. We do mediumship research, and I'm in here for the long haul.
 
 [02:07:14] Art Bell:  
-I'd be interested privately to hear about your meeting with Mr. Bigelow. He reminds me. Did you ever see the movie Contact? Ah, with Jodie. It was with Jodie Foster. It was a remarkable movie. At one point, this billionaire appears on a monitor and asks Jodie Foster, " Do you want to take a ride?" And is this sounding familiar?
+I'd be interested privately to hear about your meeting with Mr. Bigelow. He reminds me. Did you ever see the movie Contact? Ah, with Jodie. It was with Jodie Foster. It was a remarkable movie. At one point, this billionaire appears on a monitor and asks Jodie Foster, "Do you want to take a ride?" And is this sounding familiar?
 
 [02:07:42] Dianne Arcangel:  
 Oh, I have to see this movie.
 
 [02:07:44] Art Bell:  
-Oh yes, you will. And when you see it, just go and rent it or something. Think of Mr. Bigelow as the guy who says, " Want to take a ride?" I think you'll get quite a kick out of it. At any rate, what I'd like to do shortly is, and I haven't done enough of it, is to let the audience ask you questions. Obviously, people have zillions of questions about this. I'm sure you would say, " Read my book," but I want to give a few of them coming up in the half hour, an opportunity to actually ask you questions here upon the air. Well, all right. Once again, Dianne Arcangel, welcome back, Dianne.
+Oh yes, you will. And when you see it, just go and rent it or something. Think of Mr. Bigelow as the guy who says, "Want to take a ride?" I think you'll get quite a kick out of it. At any rate, what I'd like to do shortly is, and I haven't done enough of it, is to let the audience ask you questions. Obviously, people have zillions of questions about this. I'm sure you would say, "Read my book," but I want to give a few of them coming up in the half hour, an opportunity to actually ask you questions here upon the air. Well, all right. Once again, Dianne Arcangel, welcome back, Dianne.
 
 [02:08:36] Dianne Arcangel:  
 Thank you, Art.
@@ -1665,7 +1665,7 @@ And here come some questions. And by the way, your book. I oh, let me plug that.
 The usual. It's in most bookstores such as Barnes & Noble, Borders. It's also available through the publisher Hampton Roads.
 
 [02:08:56] Art Bell:  
-Okay. All right. Some authors occasionally say, " Well, if you want to order it directly from me, I'll autograph it." You want to get into that trouble?
+Okay. All right. Some authors occasionally say, "Well, if you want to order it directly from me, I'll autograph it." You want to get into that trouble?
 
 [02:09:08] Dianne Arcangel:  
 Unfortunately, I don't have any here to autograph.

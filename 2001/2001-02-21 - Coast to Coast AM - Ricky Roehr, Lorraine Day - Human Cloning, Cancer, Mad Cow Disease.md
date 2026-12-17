@@ -23,7 +23,7 @@ Thank you.
 All right. Before we move forward, last hour I had Ricky Roehr, who's president of the Raelian Religion, and they are now cloning a human baby. What do you think about that?
 
 [00:04:21] Lorraine Day:  
-Well, I think it'll probably be a disaster. When they do things like that in science, it always turns out to be a disaster. At the beginning, it may look good, but everything that science does in a major way turns out to be a disaster. Now you're going to say, " Oh no, there are good things like transplant surgery." No, transplant surgery is really a disaster.
+Well, I think it'll probably be a disaster. When they do things like that in science, it always turns out to be a disaster. At the beginning, it may look good, but everything that science does in a major way turns out to be a disaster. Now you're going to say, "Oh no, there are good things like transplant surgery." No, transplant surgery is really a disaster.
 
 [00:04:40] Art Bell:  
 It is.
@@ -314,7 +314,7 @@ I've been there,
 And so I can tell you, and some people are having one MRI after another because of certain conditions, and this cannot be good for a person to be constantly in that magnetic field because there are magnetic fields on the body and on the cells. In fact, the cell, the body is a an electrical organ. You bet. We are just a big battery, and there are surface charges on every cell. And when you start fooling around with that by putting magnetic fields, we know. You see, I started doing experiments with electrical stimulation of bone healing way back in the 70s. Some of the first studies I did with Carl Brighton at the University of Pennsylvania, who was one of the original investigators, including Dr. Becker, who has written The Body Electric. And when you can cause bone to heal faster with magnetic and electrical fields. However, if you have the wrong size field or the wrong polarity, you can actually cause tumor formation.
 
 [00:25:37] Art Bell:  
-Right. All right. I want to read something that you wrote, and we'll proceed from here. Getting back to mad cow, Doctor Day wrote to me, and this, you know, she welcomed me back and said, " All right, there's another big cover-up going on, and that's the mad cow epidemic and its related forms in pigs, sheep, chickens, etc., which will make AIDS seem like a day at the beach." Yes, an epidemic that is sweeping around the world and will cause unprecedented death and devastation. It's in this country right now, even though the authorities are denying it, as they always do. Now more than ever, people need to understand that there is a way to avoid this dreaded, fatal disease, but it's not just in the food chain. It's in gelatin capsules, fillers, and processed foods, cosmetics, gelatin as a binder in supplement pills, and so forth and so on. That's a pretty strong statement, Doctor.
+Right. All right. I want to read something that you wrote, and we'll proceed from here. Getting back to mad cow, Doctor Day wrote to me, and this, you know, she welcomed me back and said, "All right, there's another big cover-up going on, and that's the mad cow epidemic and its related forms in pigs, sheep, chickens, etc., which will make AIDS seem like a day at the beach." Yes, an epidemic that is sweeping around the world and will cause unprecedented death and devastation. It's in this country right now, even though the authorities are denying it, as they always do. Now more than ever, people need to understand that there is a way to avoid this dreaded, fatal disease, but it's not just in the food chain. It's in gelatin capsules, fillers, and processed foods, cosmetics, gelatin as a binder in supplement pills, and so forth and so on. That's a pretty strong statement, Doctor.
 
 [00:26:28] Lorraine Day:  
 That's right.
@@ -461,7 +461,7 @@ Yeah, not my skin. Only my palms, because I was handling the carrots. But the po
 They're flat out lying.
 
 [00:35:28] Lorraine Day:  
-They're flat out lying, and that's what they did with the AIDS epidemic for years. In 1983 and 84, I was operating on lots of AIDS patients, and I said this has got to be dangerous. And because now you've told us you can get it from blood, and so then they said, oh no, but you, even though you get stuck in the operating room, there's not enough blood that you're going to get exposed to. And so then when they said drug addicts can get it from needle sticks, I went to them and I said, you say drug addicts could get it from needle sticks. We get stuck in the operating room, and they say, " Oh well, healthcare workers can't get it from needle sticks." I said, " Oh really? You know, someone has lost their mind here."
+They're flat out lying, and that's what they did with the AIDS epidemic for years. In 1983 and 84, I was operating on lots of AIDS patients, and I said this has got to be dangerous. And because now you've told us you can get it from blood, and so then they said, oh no, but you, even though you get stuck in the operating room, there's not enough blood that you're going to get exposed to. And so then when they said drug addicts can get it from needle sticks, I went to them and I said, you say drug addicts could get it from needle sticks. We get stuck in the operating room, and they say, "Oh well, healthcare workers can't get it from needle sticks." I said, "Oh really? You know, someone has lost their mind here."
 
 [00:36:10] Art Bell:  
 Yes,
@@ -473,7 +473,7 @@ And it was just a flat-out lie. I found out later, on October 2, 1987, the first
 Which you?
 
 [00:36:42] Lorraine Day:  
-Well, I found out later that they had known two years earlier because I later met the man who investigated the cases two years earlier. Found out definitely that nurses had gotten AIDS from a single needle stick, and kept after the Centers for Disease Control to publish this. And his name is Gus Sermos. He wrote a book that we carry called " Doctors of Deceit and the AIDS Epidemic." He was the investigator that investigated the cases, and when he said, " You've got to tell the public. You've got to tell the healthcare workers," they just then isolated him in a room with nothing to do and said, " You'll sit here until you quit."
+Well, I found out later that they had known two years earlier because I later met the man who investigated the cases two years earlier. Found out definitely that nurses had gotten AIDS from a single needle stick, and kept after the Centers for Disease Control to publish this. And his name is Gus Sermos. He wrote a book that we carry called "Doctors of Deceit and the AIDS Epidemic." He was the investigator that investigated the cases, and when he said, "You've got to tell the public. You've got to tell the healthcare workers," they just then isolated him in a room with nothing to do and said, "You'll sit here until you quit."
 
 [00:37:22] Art Bell:  
 You'll sit here until you quit.
@@ -533,7 +533,7 @@ Horses and cows and deer are vegetarians.
 Yes.
 
 [00:38:36] Lorraine Day:  
-The bad news, maybe for you and others listening, is human beings are also vegetarians. Now you might say, " Oh no, we all eat meat." If you look at the intestine of a human being and compare it to the intestine of the horse and the deer and the cow, it's thirty feet long. It's long and coiled. It's totally different from the intestine of a meat eater. And so when you start feeding the wrong things to any animal or human being, eventually they will get sick.
+The bad news, maybe for you and others listening, is human beings are also vegetarians. Now you might say, "Oh no, we all eat meat." If you look at the intestine of a human being and compare it to the intestine of the horse and the deer and the cow, it's thirty feet long. It's long and coiled. It's totally different from the intestine of a meat eater. And so when you start feeding the wrong things to any animal or human being, eventually they will get sick.
 
 [00:39:08] Art Bell:  
 But to be technically accurate here, we don't really know what caused case zero of mad cow. It could have been an errant bit of radiation hitting a prion in the wrong way and malforming it and beginning the whole thing, and then the transmission. Of course, obviously, if you feed the dead to the living, that's going to cause a transmission, particularly with prions which last forever or something.
@@ -685,13 +685,13 @@ Well, you know, there are people. It depends. You would think that that would be
 No, I certainly would not. But all right,
 
 [00:53:15] Lorraine Day:  
-Would not. All right. Well, then it's the same sort of thing. It's the saying, " Do I want to look forward to a healthy and happy life?" See, what happens is this: we get our tastes, and then we say, " That's the only thing I like." On one of my videos called " You Can't Improve on God," I interview my 85-year-old mother, who liked to eat all sorts of things and was a big sugarholic. She got a severe disease called polymyalgia rheumatica. It's like lupus in that category. And the doctors wanted to put her on high dose prednisone. I said, " Absolutely not!" And I brought her to my house and I started giving her the plan, including the diet part of the plan. Well, she would sit there and turn up her nose at it, and I would say to her, " You know, you're too sick to fix anything for yourself, so you're just going to eat it." That's the kind of thing you told me when I was a kid. All right.
+Would not. All right. Well, then it's the same sort of thing. It's the saying, "Do I want to look forward to a healthy and happy life?" See, what happens is this: we get our tastes, and then we say, "That's the only thing I like." On one of my videos called "You Can't Improve on God," I interview my 85-year-old mother, who liked to eat all sorts of things and was a big sugarholic. She got a severe disease called polymyalgia rheumatica. It's like lupus in that category. And the doctors wanted to put her on high dose prednisone. I said, "Absolutely not!" And I brought her to my house and I started giving her the plan, including the diet part of the plan. Well, she would sit there and turn up her nose at it, and I would say to her, "You know, you're too sick to fix anything for yourself, so you're just going to eat it." That's the kind of thing you told me when I was a kid. All right.
 
 [00:54:10] Art Bell:  
 Yes.
 
 [00:54:11] Lorraine Day:  
-And so we tell our kids that, but when we grow up, we just grow into bigger bodies, and we say, " Now that I'm not a kid anymore, now I can eat whatever I want." And you can eat whatever you want, except the natural laws of health are operating. And when you're well, it seems like it's great fun to do whatever you want. But when you're sick, it doesn't seem like it was that much fun. All right. Well.
+And so we tell our kids that, but when we grow up, we just grow into bigger bodies, and we say, "Now that I'm not a kid anymore, now I can eat whatever I want." And you can eat whatever you want, except the natural laws of health are operating. And when you're well, it seems like it's great fun to do whatever you want. But when you're sick, it doesn't seem like it was that much fun. All right. Well.
 
 [00:54:32] Art Bell:  
 Right. Yes. Right.
@@ -739,7 +739,7 @@ No. Well, when I first did this, I wasn't really ill. I only had a small tumor a
 Mm-hmm. Why? Why did? What? What gave you the clues? Since you had previously been like everybody else. What gave you the clue to start doing this? I mean, when did the light bulb go off? What caused it?
 
 [00:57:51] Lorraine Day:  
-Well, when I was speaking out on the AIDS issue, all over the world, and I was on all these radio shows and television shows, a lot of people started writing to me, and they said, " If you think there's a big cover-up in AIDS, you ought to see the cover-up in cancer." And I thought, " Oh, come on, you know, I'm very high up in medicine. How could that be? Why wouldn't I know?" And then I thought, " Well, you know, I didn't know about the AIDS cover-up at the beginning, so I'll investigate this." And when I did, I was shocked to find out there was so much information about the cover-up in cancer. So then, for about a year, I started going around the country investigating alternative doctors and found patients who had been cancer-free for 12 and 14 years with liver cancer and pancreatic cancer, cancers that are 100% fatal with orthodox methods. And I found out they had been biopsied by legitimate doctors in legitimate hospitals, and here they were 12 and 14 years later, totally well and cancer-free. And I was shocked. I was absolutely amazed. And I started investigating how they did it. And in fact, one of the biggest things they did was they all changed their diet.
+Well, when I was speaking out on the AIDS issue, all over the world, and I was on all these radio shows and television shows, a lot of people started writing to me, and they said, "If you think there's a big cover-up in AIDS, you ought to see the cover-up in cancer." And I thought, "Oh, come on, you know, I'm very high up in medicine. How could that be? Why wouldn't I know?" And then I thought, "Well, you know, I didn't know about the AIDS cover-up at the beginning, so I'll investigate this." And when I did, I was shocked to find out there was so much information about the cover-up in cancer. So then, for about a year, I started going around the country investigating alternative doctors and found patients who had been cancer-free for 12 and 14 years with liver cancer and pancreatic cancer, cancers that are 100% fatal with orthodox methods. And I found out they had been biopsied by legitimate doctors in legitimate hospitals, and here they were 12 and 14 years later, totally well and cancer-free. And I was shocked. I was absolutely amazed. And I started investigating how they did it. And in fact, one of the biggest things they did was they all changed their diet.
 
 [00:59:08] Art Bell:  
 And so, really, you think that's what got rid of your? You're convinced that's what got rid of your?
@@ -859,7 +859,7 @@ Oh wow!
 Now back to mad cow for a second. Mad cow is going to spread around the world, and your position is there's not a damn thing we can do about it except change our own ways, right?
 
 [01:07:36] Lorraine Day:  
-That's correct because the government's not doing anything to stop it. Even the New York Times on January 14 of this year, they had tucked away in a misleading headline, which was entitled " Stringent Steps Taken by U.S. on Cow Illness." They admitted that the U.S. mad cow feed ban has been a joke. U.S. feed companies, pet food companies, pharmaceutical firms, and even nutritional supplement manufacturers have been carrying on with business as usual by importing large quantities of possibly contaminated bovine parts and rendered animal parts, even though the FDA has banned it.
+That's correct because the government's not doing anything to stop it. Even the New York Times on January 14 of this year, they had tucked away in a misleading headline, which was entitled "Stringent Steps Taken by U.S. on Cow Illness." They admitted that the U.S. mad cow feed ban has been a joke. U.S. feed companies, pet food companies, pharmaceutical firms, and even nutritional supplement manufacturers have been carrying on with business as usual by importing large quantities of possibly contaminated bovine parts and rendered animal parts, even though the FDA has banned it.
 
 [01:08:22] Art Bell:  
 How many cases in Europe of mad cow human variety? That's where I want to go now. Have they thus far had confirmed?
@@ -931,7 +931,7 @@ Yes. Yes. In fact, I have a friend who just died in the last two years. She was 
 Wouldn't they be able to do some sort of brain scan or an autopsy that would confirm that the brain erosion that you had talked about was present.
 
 [01:12:09] Lorraine Day:  
-Oh, of course. Would they tell anybody? Okay. The whole point is we have documents and stories of people who. One man told his story. His son was very very sick, and he went to the doctor with him. And the two neurologists were arguing with each other in front of the father, saying, " You tell him." The other guy says, " No, you tell him." And so then they said, " Your son has mad cow disease." And they said, " But don't tell the press." I mean, this is the kind of thing that's going on. This is juvenile behavior because the government does not, the government is in the business of protecting the beef industry and the whole meat industry. It's a billion dollar industry.
+Oh, of course. Would they tell anybody? Okay. The whole point is we have documents and stories of people who. One man told his story. His son was very very sick, and he went to the doctor with him. And the two neurologists were arguing with each other in front of the father, saying, "You tell him." The other guy says, "No, you tell him." And so then they said, "Your son has mad cow disease." And they said, "But don't tell the press." I mean, this is the kind of thing that's going on. This is juvenile behavior because the government does not, the government is in the business of protecting the beef industry and the whole meat industry. It's a billion dollar industry.
 
 [01:12:54] Art Bell:  
 Oh yes.
@@ -979,7 +979,7 @@ Well, in a way, I will. I'll tell you why.
 Okay.
 
 [01:15:41] Lorraine Day:  
-If you have a tumor in your brain, you say, " Well, I need to. I need to know if there's a tumor in my brain."
+If you have a tumor in your brain, you say, "Well, I need to. I need to know if there's a tumor in my brain."
 
 [01:15:45] Art Bell:  
 Yes.
@@ -1456,7 +1456,7 @@ Well, you're probably scaring the hell out of everybody. I would imagine you cer
 Well, the thing is, it's better to know than not to know because then you have the option to do whatever you want to do. Again, I've never told anybody how they have to eat. I don't tell anybody they have to follow the plan I used to get well. But everybody has the right to have the option available to them to remain healthy. Because everybody's sick and dying now, and there's not one family that hasn't been touched by cancer. And now cancer is the second leading cause of death in children. This is a terrible thing when parents realize that they have fed their children the very thing that that helped cause their disease. They don't want to do that, so they have to have the option of at least knowing what's going on. The diet that people are feeding their children is also causing very premature puberty. When children enter puberty at a very young age, it destroys their lives and it increases their risk of getting cancer. Little girls who enter puberty early have a much higher risk of getting breast cancer. If they become sexually active at a young age and have an abortion, they have a much higher risk of getting breast cancer. These are the kinds of things that parents need to know, and they're not being told by the medical establishment.
 
 [01:48:24] Art Bell:  
-Steve, in Niagara Falls, on the Canadian side, on the fast blast, asks Dr. Day, " You remarked on the negativity of coffee and so forth. Are these not vegetable-based items?"
+Steve, in Niagara Falls, on the Canadian side, on the fast blast, asks Dr. Day, "You remarked on the negativity of coffee and so forth. Are these not vegetable-based items?"
 
 [01:48:39] Lorraine Day:  
 Well, arsenic is a vegetable-based item too. I mean, you have to really be a little bit discriminating. Just because something is a vegetable, doesn't mean that it is edible. So that that's not really a legitimate question.
@@ -1606,7 +1606,7 @@ No, no, for people. And half of the prison is vegetarian. Now, when the man buil
 Yeah.
 
 [01:56:46] Lorraine Day:  
-And so when he built the prison, he wanted to have the whole prison vegetarian. They said absolutely not. State of California said no. And he said, well, how about half of it and just let the prisoners choose? And they said no prisoner in the whole state would ever want to go to a vegetarian prisoner? Prisoners love their meat, so they said. But finally, they said, " We'll let you do it." Well, now he has had the prison open for, I guess, five or six or seven years, and not only is the vegetarian side full, but there is a waiting list from the other side of the prison waiting to get on the vegetarian side, and a waiting list from the entire state of California from other prisons waiting to get there. And you know why?
+And so when he built the prison, he wanted to have the whole prison vegetarian. They said absolutely not. State of California said no. And he said, well, how about half of it and just let the prisoners choose? And they said no prisoner in the whole state would ever want to go to a vegetarian prisoner? Prisoners love their meat, so they said. But finally, they said, "We'll let you do it." Well, now he has had the prison open for, I guess, five or six or seven years, and not only is the vegetarian side full, but there is a waiting list from the other side of the prison waiting to get on the vegetarian side, and a waiting list from the entire state of California from other prisons waiting to get there. And you know why?
 
 [01:57:27] Art Bell:  
 I'll bet you the vegetarian side's more docile, aren't they?
@@ -1951,7 +1951,7 @@ It's true.
 Sperm counts are down. Right, they are. Well, yeah, but then other people argue that's baloney. The study is not valid. You're saying it is.
 
 [02:14:06] Lorraine Day:  
-Oh, it is true, and there are a number of things that are happening that are lowering sperm counts. One of them is fluoride in the water, that decreases fertility dramatically, and the way people are eating. On one of my videos called " Believing Is Seeing," I have a woman who was infertile and she actually had cervical cancer as well as polycystic ovaries. When she went on the plan, doctors wanted to take out her uterus and they said she would never get pregnant. She not only cured her uterine cancer, but she became pregnant and had twin baby girls without any fertility drugs whatsoever. And I show those little babies on the video, and they the doctors practically dropped over when she became pregnant and when she cured her uterine cancer. So these things can all happen. By the way, I wanted to mention, caller, if you do have another question, I wanted to mention a couple of other things.
+Oh, it is true, and there are a number of things that are happening that are lowering sperm counts. One of them is fluoride in the water, that decreases fertility dramatically, and the way people are eating. On one of my videos called "Believing Is Seeing," I have a woman who was infertile and she actually had cervical cancer as well as polycystic ovaries. When she went on the plan, doctors wanted to take out her uterus and they said she would never get pregnant. She not only cured her uterine cancer, but she became pregnant and had twin baby girls without any fertility drugs whatsoever. And I show those little babies on the video, and they the doctors practically dropped over when she became pregnant and when she cured her uterine cancer. So these things can all happen. By the way, I wanted to mention, caller, if you do have another question, I wanted to mention a couple of other things.
 
 [02:15:03] Art Bell:  
 No, just those. Okay, and you've answered them.
@@ -2244,7 +2244,7 @@ And plugged it. Pulled out the juicer and destroyed a bunch of carrots.
 Good for you. Good for you.
 
 [02:34:49] Caller 15 (Missing Learjet Tim):  
-I started that. I think you're on Art a year. It was a year ago last November, and I listened to the program and I just said, " Hey, man, you got to smarten up."
+I started that. I think you're on Art a year. It was a year ago last November, and I listened to the program and I just said, "Hey, man, you got to smarten up."
 
 [02:34:57] Lorraine Day:  
 Good.
@@ -2274,7 +2274,7 @@ In my, you know, in my stool. Yes.
 Oh,
 
 [02:35:35] Caller 15 (Missing Learjet Tim):  
-Stool. Yes, stool. So it was in testing. So I went in and had a bunch of tests on the barium and all that kind of stuff, and they said, " Well, we don't see any problem." But so I've been experimenting, and whenever I drink, you know, like five or six beer at once, it triggers in. It happens all over again. But if I stay away from it and I know the carrot juice. It really helps because it helps.
+Stool. Yes, stool. So it was in testing. So I went in and had a bunch of tests on the barium and all that kind of stuff, and they said, "Well, we don't see any problem." But so I've been experimenting, and whenever I drink, you know, like five or six beer at once, it triggers in. It happens all over again. But if I stay away from it and I know the carrot juice. It really helps because it helps.
 
 [02:36:02] Art Bell:  
 Well, I'm not a doctor, but I don't think you should get blood in your stool from beer.
@@ -2289,13 +2289,13 @@ Like the alcohol, maybe the alcohol in the beer is triggering an ulcer.
 Well, but if you had an ulcer, let me tell you, if you have an ulcer in your stomach, the alcohol can dehydrate you and help cause an ulcer in your stomach. But you don't have bright red blood in your stool. What you will have is like black tarry stools because by the time the blood gets to the end of your intestine, it will turn dark, and so it won't be bright red. Bright red blood, if you have bright red blood in your stool, that's something that's lower down, and so if you're having some problem lower down in your intestine, that's triggered by the alcohol. That's a very unusual thing. But if you have found that that happens each time, then of course the logical thing to do would be stop drinking the beer.
 
 [02:36:58] Art Bell:  
-Well, I'll tell you a little story for all you juicers out there, and this is a true story too. I went on a cruise, you know, took a few hundred listeners with me, and one of the features of this gigantic luxurious cruise ship was a juice bar. And I've never been a juicer, but you know it was free, so I sat down, said pour us a double, you know, and they gave us. They put in all these things into the juicer and they let you see it while they do it, and then they give you this concoction that looks like a witch's brew, and you down it, and you say, " Boy, I just did a good thing for my body." And then about two hours later, you walk in to take a-I mean-to relieve yourself, and your urine is bright red, and you go, " Oh my God!"
+Well, I'll tell you a little story for all you juicers out there, and this is a true story too. I went on a cruise, you know, took a few hundred listeners with me, and one of the features of this gigantic luxurious cruise ship was a juice bar. And I've never been a juicer, but you know it was free, so I sat down, said pour us a double, you know, and they gave us. They put in all these things into the juicer and they let you see it while they do it, and then they give you this concoction that looks like a witch's brew, and you down it, and you say, "Boy, I just did a good thing for my body." And then about two hours later, you walk in to take a-I mean-to relieve yourself, and your urine is bright red, and you go, "Oh my God!"
 
 [02:37:47] Lorraine Day:  
 That's because you have beets in it.
 
 [02:37:49] Art Bell:  
-That's right. There were beets in it, and I-I'll tell you, I thought I-I said, " Come here, this is it. It's the end." Yeah. Yeah. Well.
+That's right. There were beets in it, and I-I'll tell you, I thought I-I said, "Come here, this is it. It's the end." Yeah. Yeah. Well.
 
 [02:37:58] Lorraine Day:  
 Well, beets will also make your stool red as well as your urine red. You just have to know that.
@@ -2469,7 +2469,7 @@ Break.
 Yeah, you'll reach a critical point, and they're going to have to say something.
 
 [02:47:48] Lorraine Day:  
-That's right. Well, see, one, one, it may be even sooner than that because they're preparing the public right now. They're saying we don't think it's here, but maybe it's here, and we really have to watch out for this. But you're really safe, and I give you a scenario on this information that I have on my website. You know, first thing they do is they outright deny it, and then they say, " Well, we thought it might be a problem, but it's really not. So keep on doing what you're doing." And then the next thing is they say, " Well, it kind of is a problem, but it's don't panic. It's not really. Keep on eating what you're eating." And then the next one is, " Well, there have been some people dying of it, but there aren't very many, and your risk is low. So keep on eating what you're eating." And you know that's the way they do for a long time.
+That's right. Well, see, one, one, it may be even sooner than that because they're preparing the public right now. They're saying we don't think it's here, but maybe it's here, and we really have to watch out for this. But you're really safe, and I give you a scenario on this information that I have on my website. You know, first thing they do is they outright deny it, and then they say, "Well, we thought it might be a problem, but it's really not. So keep on doing what you're doing." And then the next thing is they say, "Well, it kind of is a problem, but it's don't panic. It's not really. Keep on eating what you're eating." And then the next one is, "Well, there have been some people dying of it, but there aren't very many, and your risk is low. So keep on eating what you're eating." And you know that's the way they do for a long time.
 
 [02:48:32] Art Bell:  
 All right. Well, as always, it has been very enlightening having you on the program.

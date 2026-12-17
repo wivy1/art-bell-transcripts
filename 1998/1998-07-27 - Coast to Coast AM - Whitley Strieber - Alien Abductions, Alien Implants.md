@@ -77,7 +77,7 @@ That's right.
 And at this point, he said, " Look, we're not going to rip your ear apart. We're going to close you back up. Is that about the way it went?
 
 [00:07:33] Whitley Strieber:  
-That's exactly how it went, and the video of that will be part of the special. By the way, my wife made a video of it because we hadn't really, to be honest, told him very much about it except that it was irritating. It was irritating me because the when I slept on it at night, the my ear would get sore and it would wake me up. And he felt it and quite casually said, " Oh, it's a little cyst. I'll gladly take it out for you." And but he knew. I mean, he was aware of Communion and all of this, and so he was wary. He kept saying, " You know, this isn't an implant, is it?" And I said, " Oh, I'm not sure. I don't think so. I maybe could be." And so when he opened the thing up, he there was this long silence, and on the video you see him just staring in there. And he finally says, " It's a white disc." And
+That's exactly how it went, and the video of that will be part of the special. By the way, my wife made a video of it because we hadn't really, to be honest, told him very much about it except that it was irritating. It was irritating me because the when I slept on it at night, the my ear would get sore and it would wake me up. And he felt it and quite casually said, "Oh, it's a little cyst. I'll gladly take it out for you." And but he knew. I mean, he was aware of Communion and all of this, and so he was wary. He kept saying, "You know, this isn't an implant, is it?" And I said, "Oh, I'm not sure. I don't think so. I maybe could be." And so when he opened the thing up, he there was this long silence, and on the video you see him just staring in there. And he finally says, "It's a white disc." And
 
 [00:08:31] Art Bell:  
 A white disc.
@@ -209,7 +209,7 @@ Yes.
 In front of me, I've got the headline: Indonesia volcano spurs evacuations. Jakarta, they're evacuating now. More than 3,000 people from nearby villages. Mexico issues warning on volcano. A good old Popo, they think, is about to let go. An 18,000-foot volcano. All over the world, volcanoes are getting ready. Even in our American Northwest, they're beginning to have rumblings that indicate something is going on. Volcanism worldwide is about to let go. What's going on?
 
 [00:16:19] Whitley Strieber:  
-Well, I think that the people who were scoffing at the millennium were wrong. Frankly, I mean, I was one of them at one point. I was saying to myself, " Well, millennium madness." Well, yeah. I mean, why would the change of the calendar in one particular religion make a difference? But it's actually deeper than that. It's very very deep. This change in the calendar that's happening because let me explain to you something that's this is virtually unknown. But when the birth of Christ and the remeasurement of calendars at the time that Christ was born in the ancient world, there were seven or eight calendars running.
+Well, I think that the people who were scoffing at the millennium were wrong. Frankly, I mean, I was one of them at one point. I was saying to myself, "Well, millennium madness." Well, yeah. I mean, why would the change of the calendar in one particular religion make a difference? But it's actually deeper than that. It's very very deep. This change in the calendar that's happening because let me explain to you something that's this is virtually unknown. But when the birth of Christ and the remeasurement of calendars at the time that Christ was born in the ancient world, there were seven or eight calendars running.
 
 [00:17:07] Art Bell:  
 Yes,
@@ -401,7 +401,7 @@ Yeah, and so people seem moved toward that. Do you think, Whitley, that it's mil
 You can measure the changes. It's too obvious. The situation with the weather. Some years ago, I read a study. I mean, this was quite a number of years ago, in the late '70s, which theorized that if we began to see a temperature increases on the order of half a degree a year, we would that would mean that we were in a runaway global warming situation, a run away atmosphere, weather discontinuity, and we saw that very amount of increase last year, and the way this year is looking, it's going to be even more.
 
 [00:31:01] Art Bell:  
-On Friday, July third, the largest eruption of Montserrat since December of '97 occurred, and I'm beginning. You know, geologists say, " Look, volcanoes cannot possibly be connected," and I think they're full of it. I mean, I look around the world right now, and they're all going at once. Now, how can that be an accident? I don't believe in that much synchronicity. Do you?
+On Friday, July third, the largest eruption of Montserrat since December of '97 occurred, and I'm beginning. You know, geologists say, "Look, volcanoes cannot possibly be connected," and I think they're full of it. I mean, I look around the world right now, and they're all going at once. Now, how can that be an accident? I don't believe in that much synchronicity. Do you?
 
 [00:31:32] Whitley Strieber:  
 No, it's obvious that there's something going on with the interior of the planet, and I personally, you know, we just we really, you know, we have such wonderful science, but in one respect, we seem to just live in the dark ages, and that is, we've never been able to get enough different scientific disciplines together to where they could work together to understand the total picture well enough to predict what's going to happen next.
@@ -652,13 +652,13 @@ Yeah, in a hotel called the Delta Chelsea Hotel in room 2454. Remember it very e
 You're on the air right now in Toronto, so well, there will be people trying to book that room. I'm sure now.
 
 [00:51:10] Whitley Strieber:  
-Maybe so, but in any case, I there was a knock on the door, and for some reason, I thought that I had fallen asleep waiting for room service, which and I jumped up out of the bed, which I normally I would not do in the middle of the night, and rushed to the door, yelling, " Oh, I'm terribly sorry!" I threw the door open, and this man walked in. He was not as tall as I was. I am. He was shorter. He was. He looked sort of familiar to me. He didn't look like an alien at all.
+Maybe so, but in any case, I there was a knock on the door, and for some reason, I thought that I had fallen asleep waiting for room service, which and I jumped up out of the bed, which I normally I would not do in the middle of the night, and rushed to the door, yelling, "Oh, I'm terribly sorry!" I threw the door open, and this man walked in. He was not as tall as I was. I am. He was shorter. He was. He looked sort of familiar to me. He didn't look like an alien at all.
 
 [00:51:49] Art Bell:  
 Yeah.
 
 [00:51:50] Whitley Strieber:  
-And the reason he looked familiar to me is because the children back in the days when we had our cabin in upstate New York used to see this man in the woods a lot, running through the woods. And some of the workmen who worked in the once I had some workmen take down some poison ivy that had gotten into some trees, and they saw him, and they came up to the house and they said, " We're finished. We're not going to work here anymore because of that man that's running around out in the woods. Is weird, and he looks like someone out of one of your books." So he had a rather angular face, but he was like a man in his seventies. About what he looked like, a small, compact man in his seventies, and you know, he could have walked down any street. He was wearing very dark clothes that night, but if he had been wearing a suit, no one would have taken a second look at him. He walked straight down into the room and stood in front of the windows, and I was at first I was simply appalled because I thought I had let someone. You know, I'd done a very foolish thing. But then there was something about him. There was something about what was going on that was. I immediately realized that this was some kind of a contact experience, even though it wasn't like any of the others I had had. He may have said something in my head or something. I don't remember exactly what he did, but I walked over to him and I said, " Where are you from?" And he only smiled at me, and I felt a extraordinary sense of companionship with this person, so I sat down on the edge of the bed, and he began talking in a quiet, very pleasant sort of voice, a very firm voice, and he said he spoke with kind of excessive clarity, like he was afraid I wouldn't be able to understand him.
+And the reason he looked familiar to me is because the children back in the days when we had our cabin in upstate New York used to see this man in the woods a lot, running through the woods. And some of the workmen who worked in the once I had some workmen take down some poison ivy that had gotten into some trees, and they saw him, and they came up to the house and they said, "We're finished. We're not going to work here anymore because of that man that's running around out in the woods. Is weird, and he looks like someone out of one of your books." So he had a rather angular face, but he was like a man in his seventies. About what he looked like, a small, compact man in his seventies, and you know, he could have walked down any street. He was wearing very dark clothes that night, but if he had been wearing a suit, no one would have taken a second look at him. He walked straight down into the room and stood in front of the windows, and I was at first I was simply appalled because I thought I had let someone. You know, I'd done a very foolish thing. But then there was something about him. There was something about what was going on that was. I immediately realized that this was some kind of a contact experience, even though it wasn't like any of the others I had had. He may have said something in my head or something. I don't remember exactly what he did, but I walked over to him and I said, "Where are you from?" And he only smiled at me, and I felt a extraordinary sense of companionship with this person, so I sat down on the edge of the bed, and he began talking in a quiet, very pleasant sort of voice, a very firm voice, and he said he spoke with kind of excessive clarity, like he was afraid I wouldn't be able to understand him.
 
 [00:54:19] Art Bell:  
 Yes. And with an accent of any kind?
@@ -676,7 +676,7 @@ Breaking up was the phrase.
 Breaking up.
 
 [00:54:45] Whitley Strieber:  
-And this cannot continue as it is. The die has already been cast. This is finished. And when he said, " This is finished," that was one of the moments when it was seemed to be so much connected with. It was as if the whole of history had flashed through my mind, carried on the tone of voice that he used in saying and uttering the words. And it was just amazing. I've never had an experience like that in my life, hearing somebody speak in such a way that their tone of voice carried a whole world with it. It was awesome. Then he explained to me. He used an analogy. He said the fish has been carried in the water, and now the urn, I guess he said, will be cast down and broken. And I thought to myself, Then what happens? And he responded immediately to my thought. He said, and again, this was one of these things, moments when there were words that weren't that were bigger than our words somehow. But I understood it to mean that this was a moment as big in terms of the history of life on our planet as the moment when creatures first walked out of the ocean, that we were living through such a moment, and that we had been created to survive this moment. That most of human history had been spent in a state of two and three dimensional consciousness. That we are now active in three dimensions, but we're about to leap beyond this and become, in effect, a self-creator.
+And this cannot continue as it is. The die has already been cast. This is finished. And when he said, "This is finished," that was one of the moments when it was seemed to be so much connected with. It was as if the whole of history had flashed through my mind, carried on the tone of voice that he used in saying and uttering the words. And it was just amazing. I've never had an experience like that in my life, hearing somebody speak in such a way that their tone of voice carried a whole world with it. It was awesome. Then he explained to me. He used an analogy. He said the fish has been carried in the water, and now the urn, I guess he said, will be cast down and broken. And I thought to myself, Then what happens? And he responded immediately to my thought. He said, and again, this was one of these things, moments when there were words that weren't that were bigger than our words somehow. But I understood it to mean that this was a moment as big in terms of the history of life on our planet as the moment when creatures first walked out of the ocean, that we were living through such a moment, and that we had been created to survive this moment. That most of human history had been spent in a state of two and three dimensional consciousness. That we are now active in three dimensions, but we're about to leap beyond this and become, in effect, a self-creator.
 
 [00:56:42] Art Bell:  
 You know, did you perchance hear my Dreamland show Sunday?
@@ -733,7 +733,7 @@ You know what he talked about? He talked about. Do you swear to me on a stack of
 Well, you know, I'm a very faithful person, and I swear to you by. The religion in which I believe that I did not.
 
 [00:59:03] Art Bell:  
-He said, " Let me tell you what he said, and let's see if it is synchronistic to you." He said that there are things now that have been found that are carbon dated to over 200,000 years ago. Found metal discs that have been carbon dated to 200,000 years ago. Now, these are, and I asked him at the time. I said, " Couldn't these be some from some prior civilization?" And he said, " No, these are things that are from the future that have been left in the past." And he referred to Forbidden Archeology.
+He said, "Let me tell you what he said, and let's see if it is synchronistic to you." He said that there are things now that have been found that are carbon dated to over 200,000 years ago. Found metal discs that have been carbon dated to 200,000 years ago. Now, these are, and I asked him at the time. I said, "Couldn't these be some from some prior civilization?" And he said, "No, these are things that are from the future that have been left in the past." And he referred to Forbidden Archeology.
 
 [00:59:39] Whitley Strieber:  
 Anyway, on page 811, Forbidden Archeology, which, by the way, I have here and is by Michael Cremo and Richard Thompson.
@@ -751,7 +751,7 @@ Years old.
 Uh-huh. There was even a hole in the shoe. The stitching around the edges of this shoe is visible in the fossil print.
 
 [01:00:37] Art Bell:  
-No. Well, you know what I asked him. I asked him, " Couldn't this be from some previous civilization, as opposed to being from the future?" And he argued strongly against it. What do you think?
+No. Well, you know what I asked him. I asked him, "Couldn't this be from some previous civilization, as opposed to being from the future?" And he argued strongly against it. What do you think?
 
 [01:00:53] Whitley Strieber:  
 From a previous civilization?
@@ -966,7 +966,7 @@ No, it wasn't. In fact, all of my novels sort of prefigure my close encounter ex
 Uh-huh.
 
 [01:18:34] Whitley Strieber:  
-I was so embarrassed because I could hear her mind, and she was like a little trapped bird. She wanted so badly to be over with this job, that I kept trying to hurry. I was going from bookstore to bookstore signing books, and I was trying so hard to hurry so that I could get her out of there and get her back to where she wanted to go and what she wanted to do. It was such an acute feeling, but then within half hour or so, I was rushing off to the airport, and I forgot about that, and it faded and never came back. But it represented to me a little hint of what we're going to be, and like the strange synchronicity between this show and what happened on Sunday night has to do with that in a way that our minds are linked. It's not a coincidence and it's not an accident. It's because your mind and my mind and his mind are somehow linked, and we're creating this structure right now between the three of us, kind of playing off of each other. And there's an effort to maybe make it all a little bit more powerful and a little bit stronger in the minds of those who are receptive to it, and maybe close the minds of those who are just going to sit back and say, " Oh well, they cooked it all up." You know, it's all nonsense.
+I was so embarrassed because I could hear her mind, and she was like a little trapped bird. She wanted so badly to be over with this job, that I kept trying to hurry. I was going from bookstore to bookstore signing books, and I was trying so hard to hurry so that I could get her out of there and get her back to where she wanted to go and what she wanted to do. It was such an acute feeling, but then within half hour or so, I was rushing off to the airport, and I forgot about that, and it faded and never came back. But it represented to me a little hint of what we're going to be, and like the strange synchronicity between this show and what happened on Sunday night has to do with that in a way that our minds are linked. It's not a coincidence and it's not an accident. It's because your mind and my mind and his mind are somehow linked, and we're creating this structure right now between the three of us, kind of playing off of each other. And there's an effort to maybe make it all a little bit more powerful and a little bit stronger in the minds of those who are receptive to it, and maybe close the minds of those who are just going to sit back and say, "Oh well, they cooked it all up." You know, it's all nonsense.
 
 [01:20:09] Art Bell:  
 Oh no! Oh no! No no! I know darn well it's not cooked up.
@@ -1122,7 +1122,7 @@ I called you before, and actually, when Linda Moulton Howe said what Art's parts
 Right.
 
 [01:32:45] Caller 2 (Dina):  
-I stood up and said, " Well, that's a strange combination. Wonder what that's for." And a voice in my ear said, " Hall effect." That's why I told you what it was. And you know what, though? I think it's not a sensing device. I think that's what moves the Instead, it jumps sideways when they apply electricity. Yep.
+I stood up and said, "Well, that's a strange combination. Wonder what that's for." And a voice in my ear said, "Hall effect." That's why I told you what it was. And you know what, though? I think it's not a sensing device. I think that's what moves the Instead, it jumps sideways when they apply electricity. Yep.
 
 [01:33:03] Art Bell:  
 Anything's possible.
@@ -1245,7 +1245,7 @@ Well, he just stood up. He'd been sitting on the sort of. I guess. I guess he wa
 Huh?
 
 [01:38:58] Whitley Strieber:  
-You know, there was for many years, those of the guests of the listeners who have followed me, they know that I always would say, " We have to keep this in question. We're not sure. I'm not sure." But I'm not saying that anymore. And also, this is the first time I've ever talked in detail about an encounter. I understand.
+You know, there was for many years, those of the guests of the listeners who have followed me, they know that I always would say, "We have to keep this in question. We're not sure. I'm not sure." But I'm not saying that anymore. And also, this is the first time I've ever talked in detail about an encounter. I understand.
 
 [01:39:17] Art Bell:  
 Yes, I know.
@@ -1299,7 +1299,7 @@ Very good. That's worth some discussion. And I want to backtrack a little bit. Y
 Yes.
 
 [01:43:14] Art Bell:  
-Somebody sent me a fax earlier tonight that was really, really interesting. And in it, he suggested that time is completely our invention. And as an example of that, he said, " Have you ever noticed the only time you ever have a sense of time is when you are awake. When you're asleep, you have absolutely no concept of time whatsoever." So you know,
+Somebody sent me a fax earlier tonight that was really, really interesting. And in it, he suggested that time is completely our invention. And as an example of that, he said, "Have you ever noticed the only time you ever have a sense of time is when you are awake. When you're asleep, you have absolutely no concept of time whatsoever." So you know,
 
 [01:43:44] Whitley Strieber:  
 I never thought of that, but that's really true.
@@ -1311,7 +1311,7 @@ Isn't it true? Time is a conscious invention.
 So that's a fabulous fax because that's a really new idea.
 
 [01:43:57] Art Bell:  
-I know it is. When I read it, I went, " That's true." You know, that's true.
+I know it is. When I read it, I went, "That's true." You know, that's true.
 
 [01:44:03] Whitley Strieber:  
 Yeah, it is because the dream world has its own timelessness and its own time.
@@ -1347,7 +1347,7 @@ Well, there's some. There have been some very interesting speculations about tha
 Uh huh.
 
 [01:46:05] Whitley Strieber:  
-He had been the one who was always saying, " Well, where are the tourists?" And then the question of that this caller brings up, of course, immediately came to the forefront. If movement through time is possible, then would we in effect be part of a big machine? We would no longer have free will because we would know too much to have free will. And then a Russian scientist came forth with the idea that in order for movement through time to be feasible without expending more energy than exists in the universe, it must be true that the so-called principle of least action holds for the time traveler as well.
+He had been the one who was always saying, "Well, where are the tourists?" And then the question of that this caller brings up, of course, immediately came to the forefront. If movement through time is possible, then would we in effect be part of a big machine? We would no longer have free will because we would know too much to have free will. And then a Russian scientist came forth with the idea that in order for movement through time to be feasible without expending more energy than exists in the universe, it must be true that the so-called principle of least action holds for the time traveler as well.
 
 [01:46:58] Art Bell:  
 The principle of least action.
@@ -1416,7 +1416,7 @@ Well, I wouldn't think that if the government is and has any contact with them, 
 Yeah,
 
 [01:55:39] Whitley Strieber:  
-It would be very, very difficult. You know, we were talking a little earlier about Phil Corso, and Phil had an incredibly profound influence on my life. I thought he was one of the most wonderful men I ever met. He was a very powerful, extraordinary man, and one of the things that he told me that forms the last chapter in Confirmation. He said that they had asked that the military had had a certain number of contacts with these creatures and had asked the question, " What's on offer? What's there for us?" And they had received an answer. The answer was a new world, if you can take it. In other words, if you can take it, that is to say, wrest it out of our hands. And if you can take it, that is to say, if we can bear it, and that's the kind of thing. And it sort of looks like not so much like evil, but like tough love in a way.
+It would be very, very difficult. You know, we were talking a little earlier about Phil Corso, and Phil had an incredibly profound influence on my life. I thought he was one of the most wonderful men I ever met. He was a very powerful, extraordinary man, and one of the things that he told me that forms the last chapter in Confirmation. He said that they had asked that the military had had a certain number of contacts with these creatures and had asked the question, "What's on offer? What's there for us?" And they had received an answer. The answer was a new world, if you can take it. In other words, if you can take it, that is to say, wrest it out of our hands. And if you can take it, that is to say, if we can bear it, and that's the kind of thing. And it sort of looks like not so much like evil, but like tough love in a way.
 
 [01:56:45] Art Bell:  
 That's kind of like saying a democracy or a republic, if you can keep it.
@@ -1434,19 +1434,19 @@ Oh, I know it, and I heard some of it. And it was he's so everyone here knows is
 Right.
 
 [01:57:56] Whitley Strieber:  
-And I said to Phil, " Why did you write this book? Because it must be that you've broken your oath." And he said, " Well, no, I didn't. I did break an oath. I broke the oath I made to his commanding general." But he said, " I decided after he died that I had the right to."
+And I said to Phil, "Why did you write this book? Because it must be that you've broken your oath." And he said, "Well, no, I didn't. I did break an oath. I broke the oath I made to his commanding general." But he said, "I decided after he died that I had the right to."
 
 [01:58:16] Art Bell:  
 That's right.
 
 [01:58:16] Whitley Strieber:  
-I said, " What about your security oath?" And he, I said, " Have you broken that? Your secrecy agreement. I mean, have you broken that?"
+I said, "What about your security oath?" And he, I said, "Have you broken that? Your secrecy agreement. I mean, have you broken that?"
 
 [01:58:26] Art Bell:  
 Yes.
 
 [01:58:27] Whitley Strieber:  
-And he said, " Well, I can't tell you that. If I told you that, I'd break it."
+And he said, "Well, I can't tell you that. If I told you that, I'd break it."
 
 [01:58:32] Art Bell:  
 An interesting answer.
@@ -1608,19 +1608,19 @@ I want to just touch on something that this listener mentioned, and that was the
 Yes,
 
 [02:04:34] Whitley Strieber:  
-I had a an experience with this phenomenon once that really was very striking, and I'd like to let everyone know about it. I was spending some time at the Chautauqua Institution in upstate New York at the time, which is near a place called the Lily Dale Assembly, which is where the old Spiritualist Church of America goes for the summer. All of the mediums in that church go there. One of them is a man named Gregory Kehn, who is an extraordinary medium. I had never been to one before, and it was not something that I was very interested in. But some friends convinced me to give it a try, and he turned out to be shocking. He was more than it was. He knew so much about the little details of my life because I went in thinking, " Oh, well, he will have read my books," and you know. But he knew things about the kind of chair I used in my office and that sort of thing. That was just amazing.
+I had a an experience with this phenomenon once that really was very striking, and I'd like to let everyone know about it. I was spending some time at the Chautauqua Institution in upstate New York at the time, which is near a place called the Lily Dale Assembly, which is where the old Spiritualist Church of America goes for the summer. All of the mediums in that church go there. One of them is a man named Gregory Kehn, who is an extraordinary medium. I had never been to one before, and it was not something that I was very interested in. But some friends convinced me to give it a try, and he turned out to be shocking. He was more than it was. He knew so much about the little details of my life because I went in thinking, "Oh, well, he will have read my books," and you know. But he knew things about the kind of chair I used in my office and that sort of thing. That was just amazing.
 
 [02:05:33] Art Bell:  
 Really?
 
 [02:05:34] Whitley Strieber:  
-One of the things he said, " Do you remember the time your car stopped on the highway?" I had a Volvo, and anyone who has Volvos know they don't just do that. But incredibly enough, it had happened once, and so I said, "Yes, I do," quite mystified by the fact that he could even know that. And the odds, you know, the odds against him. I mean, there was a time when cars were not as good as they are now, when you might have made a lucky guess with something like that. But this was not the kind of thing that you would be saying, you know, under those circumstances. In other words, he wasn't just trying to guess it. It was too specific and too unlikely. And so I said, " Yes, I do remember that." He said, " Well, you know that you have a guardian angel," and I said, " Well, I hadn't thought of it in those terms." And what had happened is we'd been coming to a highway interchange. The car was traveling along completely normally, and suddenly it just ceased to function, and it rolled off to the side of the road, stayed there for a few seconds and then started up on its own. I tried to start it a few times unsuccessfully, and we went on home. He said, " Well, there were some people going through that exchange who would have followed you home and killed you if they had seen you, and your guardian angel had no choice but to stop the car."
+One of the things he said, "Do you remember the time your car stopped on the highway?" I had a Volvo, and anyone who has Volvos know they don't just do that. But incredibly enough, it had happened once, and so I said, "Yes, I do," quite mystified by the fact that he could even know that. And the odds, you know, the odds against him. I mean, there was a time when cars were not as good as they are now, when you might have made a lucky guess with something like that. But this was not the kind of thing that you would be saying, you know, under those circumstances. In other words, he wasn't just trying to guess it. It was too specific and too unlikely. And so I said, "Yes, I do remember that." He said, "Well, you know that you have a guardian angel," and I said, "Well, I hadn't thought of it in those terms." And what had happened is we'd been coming to a highway interchange. The car was traveling along completely normally, and suddenly it just ceased to function, and it rolled off to the side of the road, stayed there for a few seconds and then started up on its own. I tried to start it a few times unsuccessfully, and we went on home. He said, "Well, there were some people going through that exchange who would have followed you home and killed you if they had seen you, and your guardian angel had no choice but to stop the car."
 
 [02:07:06] Art Bell:  
 Oh my!
 
 [02:07:06] Whitley Strieber:  
-I was riding along, telling my son this story, and I laughingly said, " And I suppose if I really did have a guardian angel, he'd stop the car again just to prove it." And the car died.
+I was riding along, telling my son this story, and I laughingly said, "And I suppose if I really did have a guardian angel, he'd stop the car again just to prove it." And the car died.
 
 [02:07:17] Art Bell:  
 Really?
@@ -1740,7 +1740,7 @@ Hi, this is Kim from Austin, Texas.
 Welcome.
 
 [02:18:09] Caller 9 (Kim):  
-Thank you. Most of my 40 years, I've dreamt of friendly humanoid aliens taking me and through vortexes on wonderful scenic trips in alien crafts and returning me home. I have dreamt many beautiful, colorful lighted night parades of various kinds of spacecraft, and I can really resonate with your experiences. In my more current dreams, I'm there at beautiful resorts where everyone has mental telepathy and are all positively optimists. I had the honor of viewing my one fully awake UFO experience. I named the Silver Phoenix, and I recently edited Michael Unum's book, " Hackers Guide to UFO Technology," although I didn't really understand it. And he's active with MUFON.
+Thank you. Most of my 40 years, I've dreamt of friendly humanoid aliens taking me and through vortexes on wonderful scenic trips in alien crafts and returning me home. I have dreamt many beautiful, colorful lighted night parades of various kinds of spacecraft, and I can really resonate with your experiences. In my more current dreams, I'm there at beautiful resorts where everyone has mental telepathy and are all positively optimists. I had the honor of viewing my one fully awake UFO experience. I named the Silver Phoenix, and I recently edited Michael Unum's book, "Hackers Guide to UFO Technology," although I didn't really understand it. And he's active with MUFON.
 
 [02:19:10] Art Bell:  
 How do you edit something that you can't understand?
@@ -2089,7 +2089,7 @@ Of course I do.
 Yeah, sure.
 
 [02:45:26] Whitley Strieber:  
-It's a huge question when I'm writing a book because I don't want to put my own dreams and imagination in it. I want to put in what really happened. And you know, it's funny that the books always start out, the dots are perfectly connected, and it all seems just as real as it can be. And my wife Anne reads them, and she's always she'll say, " Well, now, when you describe this to me, it didn't sound as like it does. You know, you need to back off on this and make it a little less clear and less distinct." And so the books are revised again and again, not to make them more clear, but to make them less clear until they have the same flavor as my own actual experience did.
+It's a huge question when I'm writing a book because I don't want to put my own dreams and imagination in it. I want to put in what really happened. And you know, it's funny that the books always start out, the dots are perfectly connected, and it all seems just as real as it can be. And my wife Anne reads them, and she's always she'll say, "Well, now, when you describe this to me, it didn't sound as like it does. You know, you need to back off on this and make it a little less clear and less distinct." And so the books are revised again and again, not to make them more clear, but to make them less clear until they have the same flavor as my own actual experience did.
 
 [02:46:06] Art Bell:  
 Sure. No, I understand. It's fascinating, absolutely fascinating. Wildcard line, you're on the air with Whitley Strieber and Art Bell. Hi.

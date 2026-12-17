@@ -682,7 +682,7 @@ He goes to the hotel with her. He passes out. He wakes up in a bathtub full of i
 Mm-hmm.
 
 [00:42:37] Art Bell:  
-And there's a note next to him saying, " Quick, call 911." and he's had a kidney removed. In other words, it was a kidney sting. And when I first read that, I went, " Oh my god!" Right over the hill in Las Vegas, they're taking kidneys now. And that one has gone around the internet like like a virus.
+And there's a note next to him saying, "Quick, call 911." and he's had a kidney removed. In other words, it was a kidney sting. And when I first read that, I went, "Oh my god!" Right over the hill in Las Vegas, they're taking kidneys now. And that one has gone around the internet like like a virus.
 
 [00:43:01] Richard Roeper:  
 That's probably the single most prevalent urban legend that's out there. And this is classic example, Art, of of a story that definitely has some foundations in truth. Because you know, oh, you're kidding. Well, there absolutely are some cases of gentlemen, if you will, on business conventions or vacations or whatever, who have been slipped Mickeys by women who have robbed them. Yeah,
@@ -775,7 +775,7 @@ Well, if if some newspaper falls for it somewhere and they do a story on it, the
 Absolutely.
 
 [00:49:13] Art Bell:  
-And so, by the time you get it, you've got these clippings, and you're going. I'm imagine the first time you got it, you went, " Wow." Absolutely. Or did you go, " B.S."?
+And so, by the time you get it, you've got these clippings, and you're going. I'm imagine the first time you got it, you went, "Wow." Absolutely. Or did you go, " B.S."?
 
 [00:49:22] Richard Roeper:  
 Well, my antennae are pretty, you know, they're pretty finely tuned at this point. So I, I just thought, well, you know, this has got all the makings of an urban legend because, again, little kernel of truth. If you want to say kernel reference to KFC, because Kentucky Fried Chicken did change its name to KFC, so there's that little bit of truth. Beyond that, it's all bogus. So I mean, I look at something like that. It goes, is it true? Probably not. But a lot of times in the urban legend, they'll say, well, it was reported on CNN or it was reported on this and that radio show, and it's the kind of thing where you might not, you know, if you weren't listening or watching at the time, it's kind of hard to prove that it was never reported on a particular network.
@@ -784,7 +784,7 @@ Well, my antennae are pretty, you know, they're pretty finely tuned at this poin
 What got you interested in urban legends anyway? Was it just the fact that you had to deal with so many reports, or what got you going?
 
 [00:50:09] Richard Roeper:  
-Yeah, and also I just think it's a real fascinating study in human nature. And when I first started writing about these, I mean, I was like you. I came real close to reporting one as fact. And when I first started writing about these in the '80s, and that was the story about. It's kind of similar to the kidney theft one. It's another one where somebody wakes up, and this in this case, it's a it's a guy who has a one night stand, and he wakes up the next morning, and written in lipstick on the mirror in his bathroom is the message: " Welcome to the world of AIDS."
+Yeah, and also I just think it's a real fascinating study in human nature. And when I first started writing about these, I mean, I was like you. I came real close to reporting one as fact. And when I first started writing about these in the '80s, and that was the story about. It's kind of similar to the kidney theft one. It's another one where somebody wakes up, and this in this case, it's a it's a guy who has a one night stand, and he wakes up the next morning, and written in lipstick on the mirror in his bathroom is the message: "Welcome to the world of AIDS."
 
 [00:50:36] Art Bell:  
 Oh my God!
@@ -844,7 +844,7 @@ Yeah,
 Right. And how many of those are true?
 
 [00:54:13] Richard Roeper:  
-Yeah, those have been almost always untrue. But again, we have heard stories. I mean, just in the last couple of months, about hackers who have created trouble with major internet companies and have you know spread viruses where people have had their whole systems crash and that sort of thing. But most of the time, in those cases, are once again, it's my belief that the people spreading those stories are disgruntled ex-employees of companies or rivals of companies. So you'll see someone saying, you know, there's a lot of warnings about AOL, America Online, is one of the giants of the industry, and they're saying, " Don't get AOL 5.0 because if you install it, your computer's going to crash."
+Yeah, those have been almost always untrue. But again, we have heard stories. I mean, just in the last couple of months, about hackers who have created trouble with major internet companies and have you know spread viruses where people have had their whole systems crash and that sort of thing. But most of the time, in those cases, are once again, it's my belief that the people spreading those stories are disgruntled ex-employees of companies or rivals of companies. So you'll see someone saying, you know, there's a lot of warnings about AOL, America Online, is one of the giants of the industry, and they're saying, "Don't get AOL 5.0 because if you install it, your computer's going to crash."
 
 [00:54:53] Art Bell:  
 Or
@@ -853,7 +853,7 @@ Or
 Don't open this. Or if you see, and you know, again, I think you know they're trying to they're trying to damage a company's reputation there.
 
 [00:55:01] Art Bell:  
-Or they'll have little things like, " Don't open Party Hardy" or " Don't open Happy Days." Or actually, Happy Days was one. I'm not sure, but how I know was Happy99.exe, which is a stupid little virus. So there are stupid little viruses out there, but 99 percent of the warnings are all complete and total BS. Richard, we're at the bottom of this hour, so hold on. We'll be right back. There's a million of them out there. Richard Roeper is my guest, and we're discussing urban legends. Every now and then there is a little bit truth behind some of these. So it's not 100 untrue, and they they're interesting to listen to. Imagine waking up in the ice. Call 911.
+Or they'll have little things like, "Don't open Party Hardy" or " Don't open Happy Days." Or actually, Happy Days was one. I'm not sure, but how I know was Happy99.exe, which is a stupid little virus. So there are stupid little viruses out there, but 99 percent of the warnings are all complete and total BS. Richard, we're at the bottom of this hour, so hold on. We'll be right back. There's a million of them out there. Richard Roeper is my guest, and we're discussing urban legends. Every now and then there is a little bit truth behind some of these. So it's not 100 untrue, and they they're interesting to listen to. Imagine waking up in the ice. Call 911.
 
 [00:56:19] Ross Mitchell:  
 Take a ride? Well, call Art Bell. From west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is coast to coast AM with Art Bell on the Premiere Radio Network.
@@ -979,10 +979,10 @@ Yeah,
 And it wouldn't be believed. So if somebody came forward and admitted this, nobody believe them.
 
 [01:07:03] Richard Roeper:  
-Isn't that the truth? Somebody could step forward with a film of themselves with Lee Harvey Oswald planning it out, and people say, " Well, they just created that film. That can't be true." So you know, yeah, even if somebody stepped forward and said, " You know, I'm the guy who wrote the urban legend about Neil Armstrong, and here's the documentation," we'd all say, " Oh yeah, sure." So I think in a lot of these cases, either the people who came up with these realize that there's no point in stepping forward, or a lot of them were created sort of over time in a group effort. Somebody told the story as a joke, maybe, and then it got embellished. It got finely tuned a little more, and then it becomes this sort of perfectly crafted urban legend.
+Isn't that the truth? Somebody could step forward with a film of themselves with Lee Harvey Oswald planning it out, and people say, "Well, they just created that film. That can't be true." So you know, yeah, even if somebody stepped forward and said, "You know, I'm the guy who wrote the urban legend about Neil Armstrong, and here's the documentation," we'd all say, "Oh yeah, sure." So I think in a lot of these cases, either the people who came up with these realize that there's no point in stepping forward, or a lot of them were created sort of over time in a group effort. Somebody told the story as a joke, maybe, and then it got embellished. It got finely tuned a little more, and then it becomes this sort of perfectly crafted urban legend.
 
 [01:07:41] Art Bell:  
-So, in other words, if you could do it, you would likely get down to somebody who said, " All I did was write up what Fred told me."
+So, in other words, if you could do it, you would likely get down to somebody who said, "All I did was write up what Fred told me."
 
 [01:07:50] Richard Roeper:  
 Yeah, and Fred would tell you, " Hey, I heard the joke in a bar one night, and the bartender would say, ' Well, a guy walked in the other day, swore it was true.' You know, I mean, you just keep going and going, and there has to be a beginning point. But I don't even know if sometimes the person who created it knows what they've wrought.
@@ -997,7 +997,7 @@ Yeah, and I could never quite figure out exactly why one finally dies and then i
 The new suckers,
 
 [01:09:00] Richard Roeper:  
-Exactly, and the teachers who have been on campus longer than professors are saying, " Oh man, we heard this four years ago."
+Exactly, and the teachers who have been on campus longer than professors are saying, "Oh man, we heard this four years ago."
 
 [01:09:07] Art Bell:  
 Any specific examples?
@@ -1213,7 +1213,7 @@ Maybe. I'm saying maybe, and it's sort of like the truth is in the eye of the be
 Well, you you looked, right? So, what have you beheld?
 
 [01:27:41] Richard Roeper:  
-I have, all in the name of research. I've spent some time on this. Well, I can give you one case where absolutely there was an image, and that's the movie called The Rescuers, which was released originally in 1977, but was re-released just about one year ago in the in the winter of 1999. And about 38 minutes into the movie, there was a scene where a train is is flying through a town, and in the the window of a particular building, you can see a topless woman, and you have to actually freeze frame the VCR because it was exactly two frames out of 110,000 frames in the movie. But sure enough, there was this topless girl, and Disney had to recall 3.4 million copies of the movie because of some animators' prank, and they actually did release a statement saying, " Yep, it's there, and yep, we're sorry, and yep, we're going to recall the movie because this is supposed to be for kids."
+I have, all in the name of research. I've spent some time on this. Well, I can give you one case where absolutely there was an image, and that's the movie called The Rescuers, which was released originally in 1977, but was re-released just about one year ago in the in the winter of 1999. And about 38 minutes into the movie, there was a scene where a train is is flying through a town, and in the the window of a particular building, you can see a topless woman, and you have to actually freeze frame the VCR because it was exactly two frames out of 110,000 frames in the movie. But sure enough, there was this topless girl, and Disney had to recall 3.4 million copies of the movie because of some animators' prank, and they actually did release a statement saying, "Yep, it's there, and yep, we're sorry, and yep, we're going to recall the movie because this is supposed to be for kids."
 
 [01:28:36] Art Bell:  
 And I wonder if the animator is still at Disney.
@@ -1258,7 +1258,7 @@ I'm told is that it's actually the letters S F X, and that somebody that would b
 Effects,
 
 [01:30:18] Richard Roeper:  
-Right? Exactly. So somebody was having a little fun just putting S F X for special effects, but ooh, a lot of religious groups got really bad about that. They said, " Look at Disney; they're trying to tell kids sex is good."
+Right? Exactly. So somebody was having a little fun just putting S F X for special effects, but ooh, a lot of religious groups got really bad about that. They said, "Look at Disney; they're trying to tell kids sex is good."
 
 [01:30:28] Art Bell:  
 Another, another total. Just you'd like to find the people who do these things and wring their necks.
@@ -1282,7 +1282,7 @@ Yeah, and that really is one of the many examples of a fictional film that kind 
 Perverted pleasure,
 
 [01:31:31] Richard Roeper:  
-For somebody, yeah, and there are all kinds of stories about European snuff films, and even to this day, I'm hearing from people saying, " Oh, you're naive to think they don't exist." But in almost every case, like in every case I've been able to find, the supposed snuff movies are just repackaged versions of old horror movies, or they're elaborately staged ruses in which actors participate in this kind of grainy documentary that makes it look as if somebody was actually killed. But
+For somebody, yeah, and there are all kinds of stories about European snuff films, and even to this day, I'm hearing from people saying, "Oh, you're naive to think they don't exist." But in almost every case, like in every case I've been able to find, the supposed snuff movies are just repackaged versions of old horror movies, or they're elaborately staged ruses in which actors participate in this kind of grainy documentary that makes it look as if somebody was actually killed. But
 
 [01:31:56] Art Bell:  
 So, so to the best of your knowledge, there's no such thing as a snuff movie, a real one.
@@ -1552,7 +1552,7 @@ All right. What about this Nike shoe rebate thing?
 Oh yeah, boy! You know, all you have to do is send them your old shoes, and they'll send you a pair of new shoes, according to the urban legend, at least. And that's another one where, you know, a company gets besieged by these well-meaning emails and responses from people who really believe that Nike's giving away free shoes. Well, you know, if they did that, they'd kind of go out of business at some point. They're going to have to do more than just get your old shoes.
 
 [01:45:24] Art Bell:  
-Well, I think the big question is if you call Nike and say, " How many shoes do you get back?" Yeah, demanding the offer, what do they say? They they call you bad names and hang up on you
+Well, I think the big question is if you call Nike and say, "How many shoes do you get back?" Yeah, demanding the offer, what do they say? They they call you bad names and hang up on you
 
 [01:45:33] Richard Roeper:  
 Because that's
@@ -1928,7 +1928,7 @@ Yes. I leave the phone booth. I can't speak for three days.
 Chad, why do you do this?
 
 [02:02:43] Chad Martin:  
-I really don't know. I mean, I don't. Some callers. I had a caller from a guy in Toledo, Ohio, who said, " What the hell are you doing standing in the middle of a desert answering a payphone?" And I said, " Sir, what are you doing calling a payphone in the middle of the desert?" To which he replied, " He said, I don't know." And I said, " Well, you know, I really don't know why I'm here. What does it all mean?" You know, we came to the conclusion that it's just, you know, people just want to connect, and that is just an extremely unique way to do it. I mean, we have the internet, and you can sit in your house and you can talk to the world. There is just something so unique about standing in the middle of nowhere on a plateau, talking to Australia.
+I really don't know. I mean, I don't. Some callers. I had a caller from a guy in Toledo, Ohio, who said, "What the hell are you doing standing in the middle of a desert answering a payphone?" And I said, "Sir, what are you doing calling a payphone in the middle of the desert?" To which he replied, "He said, I don't know." And I said, "Well, you know, I really don't know why I'm here. What does it all mean?" You know, we came to the conclusion that it's just, you know, people just want to connect, and that is just an extremely unique way to do it. I mean, we have the internet, and you can sit in your house and you can talk to the world. There is just something so unique about standing in the middle of nowhere on a plateau, talking to Australia.
 
 [02:03:24] Art Bell:  
 Well, yeah.
@@ -1958,7 +1958,7 @@ Oh, definitely. You can meet some really unique people out there. I mean, this o
 It's amazing. How does this phone number of this phone booth get passed around the world? I suppose the internet, huh?
 
 [02:04:44] Chad Martin:  
-Well, I think it's on the internet now. But before it was passed, I guess it got picked up on the AP service. LA Times reported this little small article on it, and it spread from there. Like one day, I hung up the phone, Art, and I got about twenty-five calls in a row from Scotland. I'm starting asking these people, " Where are you getting this number?"
+Well, I think it's on the internet now. But before it was passed, I guess it got picked up on the AP service. LA Times reported this little small article on it, and it spread from there. Like one day, I hung up the phone, Art, and I got about twenty-five calls in a row from Scotland. I'm starting asking these people, "Where are you getting this number?"
 
 [02:05:00] Art Bell:  
 Right, right.
@@ -2126,7 +2126,7 @@ Yes. Now I'm not saying you know if anybody goes up there, you're going to get s
 How many of the people that call on the phone think you're crazy, and it ought to be called crazy, Chad.
 
 [02:12:05] Chad Martin:  
-Well, a lot of them, you know, I get a lot of calls from Florida, and they're just shocked that someone answers the phone, and they all say the same thing: " You're a nut." They love that word " nut" down there. You're a nut. You're a nut. And I can't believe people just. And I suppose the best believe you're standing in the desert. I suppose the best comeback
+Well, a lot of them, you know, I get a lot of calls from Florida, and they're just shocked that someone answers the phone, and they all say the same thing: "You're a nut." They love that word " nut" down there. You're a nut. You're a nut. And I can't believe people just. And I suppose the best believe you're standing in the desert. I suppose the best comeback
 
 [02:12:21] Art Bell:  
 Is, " Well,
@@ -2360,7 +2360,7 @@ Aren't you worried that, like some maybe some forest rangers or something, will 
 Anytime I see a uniform, I panic.
 
 [02:21:09] Art Bell:  
-Well, I mean, they're going to say typical cop of any kind is going to say, " Hi there, what are you doing? What you doing out here?" And you're going to say, " Well, I come out here and camp to answer this phone when it rings." See, at that point, they're going to start thinking psychiatric evaluation.
+Well, I mean, they're going to say typical cop of any kind is going to say, "Hi there, what are you doing? What you doing out here?" And you're going to say, "Well, I come out here and camp to answer this phone when it rings." See, at that point, they're going to start thinking psychiatric evaluation.
 
 [02:21:28] Chad Martin:  
 Exactly. I, you know, I've always been slightly worried about that. So far, yeah, so far it's been cool.
@@ -2516,13 +2516,13 @@ Well, here's Art. This is great. I want to tell you about this. If we can go int
 Yeah.
 
 [02:27:58] Chad Martin:  
-Three guys from New York City called me two days before New Year's Eve, and they've been calling the booth for six or seven months. No one ever answered. I answered. We ended up talking for about twenty or thirty minutes, and before the conversation ended, the guy goes, " You know, Chad, I think I'm going to come out there and visit you. I'm going to fly into Vegas, rent an SUV, and let's have a party New Year's Eve." I said, " Sure." Three guys from Vegas called, told me the same thing. I said, " Sure." A couple from Santa Barbara, sure. A couple from Michigan, okay. Couple guys, some somewhere in Southern California. Before I knew it, Art, I was being descended on. You know, New Year's Day Eve, by people. I had like forty people. I had to dig another fire pit.
+Three guys from New York City called me two days before New Year's Eve, and they've been calling the booth for six or seven months. No one ever answered. I answered. We ended up talking for about twenty or thirty minutes, and before the conversation ended, the guy goes, "You know, Chad, I think I'm going to come out there and visit you. I'm going to fly into Vegas, rent an SUV, and let's have a party New Year's Eve." I said, "Sure." Three guys from Vegas called, told me the same thing. I said, "Sure." A couple from Santa Barbara, sure. A couple from Michigan, okay. Couple guys, some somewhere in Southern California. Before I knew it, Art, I was being descended on. You know, New Year's Day Eve, by people. I had like forty people. I had to dig another fire pit.
 
 [02:28:34] Art Bell:  
 What? What? You mean they actually came out?
 
 [02:28:36] Chad Martin:  
-Art, they came out. I was standing on the phone talking to how Germany or something, and this little Willy Jeep comes up, and this guy opens the door and says, " Are you Chad?" I said, " Yeah." He goes, " I'm Nick from New York. I talked to you the day before yesterday." He goes, " Well, a bit." And I tell Art, it was amazing because I started to worry because no one knew no one knew each other, and we were miles from any kind of help. And I'm thinking, there's alcohol. It's New Year's Eve. What if there's a personality clash here? Yeah. What What is going to happen? And you know what? No worries. That phone booth seems to only draw a certain type of person. I figured that out out of everybody that's passed my way up there.
+Art, they came out. I was standing on the phone talking to how Germany or something, and this little Willy Jeep comes up, and this guy opens the door and says, "Are you Chad?" I said, "Yeah." He goes, "I'm Nick from New York. I talked to you the day before yesterday." He goes, "Well, a bit." And I tell Art, it was amazing because I started to worry because no one knew no one knew each other, and we were miles from any kind of help. And I'm thinking, there's alcohol. It's New Year's Eve. What if there's a personality clash here? Yeah. What What is going to happen? And you know what? No worries. That phone booth seems to only draw a certain type of person. I figured that out out of everybody that's passed my way up there.
 
 [02:29:15] Art Bell:  
 Mean, it's like there's a profile for a person
@@ -2534,13 +2534,13 @@ Who they are extremely cool, laid back. Respect the landscape, the booth, what's
 Be a.
 
 [02:29:30] Chad Martin:  
-Even though Art, these guys from Iran. Ooh, let me tell you something about this. You got culture on your end. I can't even say the word on radio, but there's this. Ooh, this guy, he gets me all the time, and I don't let him get me riled on the phone. But sometimes I'm getting a little sick of him. I don't know how he gets through so many times, but he tells me all these nasty things about my mother. And in the background, I hear these guys screaming, " Down with America! Down with America!"
+Even though Art, these guys from Iran. Ooh, let me tell you something about this. You got culture on your end. I can't even say the word on radio, but there's this. Ooh, this guy, he gets me all the time, and I don't let him get me riled on the phone. But sometimes I'm getting a little sick of him. I don't know how he gets through so many times, but he tells me all these nasty things about my mother. And in the background, I hear these guys screaming, "Down with America! Down with America!"
 
 [02:29:52] Art Bell:  
 He insults you?
 
 [02:29:53] Chad Martin:  
-Oh yeah, and he insults me beyond all belief. And I try to kill him with kindness, and finally he gets so mad at me because I'm just so nice. He hangs up. But finally, I got something up with Art. He called and I recognized his voice right away. And I said, " You know what, buddy? Bill Clinton's coming over to kick your ass." He said, " What?" I go, " I'm sending my president over there. I'm tired of you." And then I hung up on him. And you know what? That's the only caller I've ever hung up on.
+Oh yeah, and he insults me beyond all belief. And I try to kill him with kindness, and finally he gets so mad at me because I'm just so nice. He hangs up. But finally, I got something up with Art. He called and I recognized his voice right away. And I said, "You know what, buddy? Bill Clinton's coming over to kick your ass." He said, "What?" I go, "I'm sending my president over there. I'm tired of you." And then I hung up on him. And you know what? That's the only caller I've ever hung up on.
 
 [02:30:17] Art Bell:  
 So in other words, normally you don't hang up on.
@@ -3021,7 +3021,7 @@ You know. Yes.
 I mean, NASA, you know, it is observing all this.
 
 [02:52:51] Art Bell:  
-Says Handsome Lake said, " They said the maple tree, leader of all trees, will begin dying from the top down." Yep. And nobody knows how to deal with it. So, what you're saying is true. In other words, NASA has run into an obvious brick wall with regard to climate change, which no longer can be explained by saying La Nina, El Nino, or any of those things, it's changed way beyond that already, and they damn well know it, and they can see it and document it, and they can't explain it
+Says Handsome Lake said, "They said the maple tree, leader of all trees, will begin dying from the top down." Yep. And nobody knows how to deal with it. So, what you're saying is true. In other words, NASA has run into an obvious brick wall with regard to climate change, which no longer can be explained by saying La Nina, El Nino, or any of those things, it's changed way beyond that already, and they damn well know it, and they can see it and document it, and they can't explain it
 
 [02:53:23] Caller 14 (Dave):  
 Because there is no way they would go to the. I mean, publicly,
@@ -3320,7 +3320,7 @@ But they must have. He must have thought his bosses were out of their minds.
 Yeah. Oh, by the way, I'm Dago Dave from Phoenix, Arizona.
 
 [03:04:04] Art Bell:  
-All right, my friend. Is it still raining? There, I saw there was like a low that was sitting over Phoenix. It was like God said, " Rain on Phoenix and keep raining."
+All right, my friend. Is it still raining? There, I saw there was like a low that was sitting over Phoenix. It was like God said, "Rain on Phoenix and keep raining."
 
 [03:04:15] Caller 17 (Dago Dave):  
 Yeah, rain for about two and a half days, and then cleared up today.

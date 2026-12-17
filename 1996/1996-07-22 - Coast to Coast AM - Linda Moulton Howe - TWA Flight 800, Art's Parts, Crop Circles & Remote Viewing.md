@@ -14,7 +14,7 @@ Is this Art Bell?
 It is, and you are my first caller for the week.
 
 [00:17:03] Caller 1 (Anthony):  
-Fantastic. I'm delighted to get through. I enjoy your show tremendously. I'm calling. This is Anthony from San Diego, California, and Art, I have a question that I think you might know the answer to, or some of your listeners. And the question is, about fifteen years ago, I had heard about a book, and the name of the book was called " We Never Went to the Moon." I saw it on PM Magazine, which was it's a magazine type show. I don't believe the premise for a second. I never read the book, but I was wondering if you were familiar with it and whether or not any of your listeners may be. The author. No,
+Fantastic. I'm delighted to get through. I enjoy your show tremendously. I'm calling. This is Anthony from San Diego, California, and Art, I have a question that I think you might know the answer to, or some of your listeners. And the question is, about fifteen years ago, I had heard about a book, and the name of the book was called "We Never Went to the Moon." I saw it on PM Magazine, which was it's a magazine type show. I don't believe the premise for a second. I never read the book, but I was wondering if you were familiar with it and whether or not any of your listeners may be. The author. No,
 
 [00:17:39] Art Bell:  
 We never went to the moon.
@@ -437,7 +437,7 @@ Last time I spoke with you was the evening you had received Art's parts.
 Oh, that very night.
 
 [00:35:02] Caller 7 (Tim):  
-That very night, and I was one of the first callers, and I said, " You really think you have something, don't you, Art?" And you said, " Yes, I do."
+That very night, and I was one of the first callers, and I said, "You really think you have something, don't you, Art?" And you said, "Yes, I do."
 
 [00:35:09] Art Bell:  
 And I, by the way, I still do.
@@ -505,7 +505,7 @@ And exactly, mine too. The the evening that I received my After Dark this month'
 Yeah. Whatever. Yeah.
 
 [00:37:13] Caller 7 (Tim):  
-And it just struck me, page three. If you look in the middle of the page, the article excerpt that they brought out and and highlighted, it says, " We just don't realize how vulnerable we are to missile attack."
+And it just struck me, page three. If you look in the middle of the page, the article excerpt that they brought out and and highlighted, it says, "We just don't realize how vulnerable we are to missile attack."
 
 [00:37:26] Art Bell:  
 That's right.
@@ -628,7 +628,7 @@ The ion radiation.
 Of my, of the ion magnesium.
 
 [00:46:40] Art Bell (recording):  
-Yes, and Richard Hoagland said, " Art, quickly go investigate the crystalline structure." He said, " What you have is a diamagnetic material, and you might just find that if you put about a million volts to it, it's going to rise up off the kitchen table."
+Yes, and Richard Hoagland said, "Art, quickly go investigate the crystalline structure." He said, "What you have is a diamagnetic material, and you might just find that if you put about a million volts to it, it's going to rise up off the kitchen table."
 
 [00:46:59] Linda Moulton Howe (recording):  
 Which you and I have heard before from other sources.
@@ -682,7 +682,7 @@ And so that's what we're left with.
 And the mystery continues, and we're going to continue to do some more testing. And it may be in the end that we will learn a little bit more about this whole issue of diamagnetic, magnetic resisting material and applications that no one in the civilian world is aware of.
 
 [00:50:04] Art Bell:  
-All right. Well, we'll leave it there. There you have it. That updates you on the latest testing of Art's parts that occurred at Carnegie, and I thought you would want to hear that. So we are plowing ahead very seriously, and expensively. I'm glad with this whole project, but there is very little choice. Either you follow a path, or you don't, and we are following it. The big news: Flight 800. CNN reported at nine o'clock. Preliminary testing indicated there was an explosive device on board the jet. This, they said, by chemical traces found on a wing piece near the baggage compartment. In the last hour or two, there have been federal denials of this, so we can't seem to get it together, which is one thing I truly don't understand. I mean, I understand there's a lot of mystery about this. A lot of the aircraft still down below. The pinging from the black boxes has ceased, despite the fact that there are reports the batteries were brand new. Strange, but you would think, at least with regard to the testing we're doing, we could get some straight reports. Do you think it was domestic or foreign terror? If it was terror, would you say domestic or foreign? There was a day in America where it would be true heresy to ask such a question, but you know me, I'll ask. And then, in response to my biggest problem with all of this, and that is why you would kill a lot of innocent people and then not claim credit. or do so beforehand, so that it was truly known. I got this response, which I think is a good one. Sad, but good. Aren't you overlook the best reason for terrorism? Terrorism to create it. Terrorism to create terror. Whenever a terrorist group claims responsibility for an act, ninety-nine percent of the people in the country breathe a big, heavy sigh of relief once they realize they don't fit the description of the target victims. But now, with the seemingly senseless bombing of this TWA flight, who can say they feel excluded as they board their next plane? Just as in a biological epidemic, we are all now at risk. We are all potential victims. Terrorism, in its purest form, and that is a sad, sad thing to contemplate, isn't it? As you know, in about two weeks, ten days, I board an aircraft similar to the one that was shot down. TWA flight 866, leaving eight o'clock out of New York's Kennedy Airport, bound for Copenhagen, Denmark. And so it's on my mind. And then I heard in the news last hour that an airplane going into St. Louis, which is going to be my first stop again, TWA, lost an engine on landing. It's not a big deal. I have been on aircraft that have lost engines before. As a matter of fact, I may not have told you this, but I flew to Paris on the Concorde, and as we came into Kennedy, our Concorde lost an engine. A boom, a big bang sound, and as we landed and they put it in the thrust reverse, the engine went boom. A moment of excitement. Dear Art, today ABC announced the FBI has over one hundred eyewitnesses who talk of a flare-like device streaking toward TWA a hundred seconds before it burst into a ball of fire? How would a bomb inside the plane do that? Well, I agree, and I don't discount at all the possibility of a missile. Now they have found evidence-chemical evidence or not, depending on what you believe-that there was some sort of explosive external device. I'm not sure that means it was inside the aircraft. It just means, I guess, that it was terrorism. Aren't one possible reason for the 747 bombing that I haven't heard anybody mention is for the insurance money. Many beneficiaries will be paid some very large sums of money. Scott in Memphis. True. And I'm sure they will look into that. Art about flight 800. I have an idea of what could have occurred. I sincerely believe there's a good chance it was a stinger. However, it was not a terrorist attack. I suspect a militia group, street gang, youth gang, village idiot, a drunk, maybe even somebody who would have thought that there wasn't a chance the missile would strike at that range. Could have even been a member of the army reserves. Yeah, I suppose all of that is possible. And then I've got one sort of generalized question I'm asking you this morning. It is one they asked of Sam Nunn, on Meet the Press, and it is simply, " What is it that you now know about life that you wish you had known 20 years ago?" Anybody want to bite on that one? First-time caller line, you're on the air.
+All right. Well, we'll leave it there. There you have it. That updates you on the latest testing of Art's parts that occurred at Carnegie, and I thought you would want to hear that. So we are plowing ahead very seriously, and expensively. I'm glad with this whole project, but there is very little choice. Either you follow a path, or you don't, and we are following it. The big news: Flight 800. CNN reported at nine o'clock. Preliminary testing indicated there was an explosive device on board the jet. This, they said, by chemical traces found on a wing piece near the baggage compartment. In the last hour or two, there have been federal denials of this, so we can't seem to get it together, which is one thing I truly don't understand. I mean, I understand there's a lot of mystery about this. A lot of the aircraft still down below. The pinging from the black boxes has ceased, despite the fact that there are reports the batteries were brand new. Strange, but you would think, at least with regard to the testing we're doing, we could get some straight reports. Do you think it was domestic or foreign terror? If it was terror, would you say domestic or foreign? There was a day in America where it would be true heresy to ask such a question, but you know me, I'll ask. And then, in response to my biggest problem with all of this, and that is why you would kill a lot of innocent people and then not claim credit. or do so beforehand, so that it was truly known. I got this response, which I think is a good one. Sad, but good. Aren't you overlook the best reason for terrorism? Terrorism to create it. Terrorism to create terror. Whenever a terrorist group claims responsibility for an act, ninety-nine percent of the people in the country breathe a big, heavy sigh of relief once they realize they don't fit the description of the target victims. But now, with the seemingly senseless bombing of this TWA flight, who can say they feel excluded as they board their next plane? Just as in a biological epidemic, we are all now at risk. We are all potential victims. Terrorism, in its purest form, and that is a sad, sad thing to contemplate, isn't it? As you know, in about two weeks, ten days, I board an aircraft similar to the one that was shot down. TWA flight 866, leaving eight o'clock out of New York's Kennedy Airport, bound for Copenhagen, Denmark. And so it's on my mind. And then I heard in the news last hour that an airplane going into St. Louis, which is going to be my first stop again, TWA, lost an engine on landing. It's not a big deal. I have been on aircraft that have lost engines before. As a matter of fact, I may not have told you this, but I flew to Paris on the Concorde, and as we came into Kennedy, our Concorde lost an engine. A boom, a big bang sound, and as we landed and they put it in the thrust reverse, the engine went boom. A moment of excitement. Dear Art, today ABC announced the FBI has over one hundred eyewitnesses who talk of a flare-like device streaking toward TWA a hundred seconds before it burst into a ball of fire? How would a bomb inside the plane do that? Well, I agree, and I don't discount at all the possibility of a missile. Now they have found evidence-chemical evidence or not, depending on what you believe-that there was some sort of explosive external device. I'm not sure that means it was inside the aircraft. It just means, I guess, that it was terrorism. Aren't one possible reason for the 747 bombing that I haven't heard anybody mention is for the insurance money. Many beneficiaries will be paid some very large sums of money. Scott in Memphis. True. And I'm sure they will look into that. Art about flight 800. I have an idea of what could have occurred. I sincerely believe there's a good chance it was a stinger. However, it was not a terrorist attack. I suspect a militia group, street gang, youth gang, village idiot, a drunk, maybe even somebody who would have thought that there wasn't a chance the missile would strike at that range. Could have even been a member of the army reserves. Yeah, I suppose all of that is possible. And then I've got one sort of generalized question I'm asking you this morning. It is one they asked of Sam Nunn, on Meet the Press, and it is simply, "What is it that you now know about life that you wish you had known 20 years ago?" Anybody want to bite on that one? First-time caller line, you're on the air.
 
 [00:55:51] Caller 8:  
 Yeah, this is the hair from Los Angeles.
@@ -874,7 +874,7 @@ Oh yeah, well that's interesting. I was invited to a Tesla birthday celebration,
 No, he's not.
 
 [01:04:37] Caller 10 (Ed):  
-He's not, not really. He his listeners come in, come on and say, " Dittos." Is that it? Dittos.
+He's not, not really. He his listeners come in, come on and say, "Dittos." Is that it? Dittos.
 
 [01:04:44] Art Bell:  
 Dittos. Yeah.
@@ -961,7 +961,7 @@ So who the hell knows what they are? But I'll tell you this: I can tell you what
 No. Well, what about the troopa cabra?
 
 [01:08:18] Art Bell:  
-Well, that's always possible. I I like the guy last hour who said, " You remember when Ross Perot talked about the giant sucking sound from the south?" All right,
+Well, that's always possible. I I like the guy last hour who said, "You remember when Ross Perot talked about the giant sucking sound from the south?" All right,
 
 [01:08:30] Caller 12 (Eric):  
 Nice talking to you, Art.
@@ -1204,7 +1204,7 @@ About. I just you know if you if you want to think conspiracy, think the reason 
 Yeah. Well, I'm not trying to think of a conspiracy. I think it just seems almost the more obvious.
 
 [01:15:48] Art Bell:  
-I I appreciate your call, ma'am, and it is a possibility. Though you would think that had we fired a missile, a the missile would no longer be there, and somebody would say, " Gee, look, a missing missile." Now, we have to investigate that. On the other hand, maybe not. I I wouldn't think that the Navy or the military on on Long Island would be firing missiles at all. But I could be wrong about that too. What do I know? Others have speculated about a submarine. Could have been a submarine. Could have been a terrorist in a rowboat. Could have been a bomb on board. At this point, we don't know. What I am objecting to is the apparent confusion of information regarding the investigation itself. Now that ticks me off. We ought to we ought to know the truth. And why don't we? First time caller line, you're on the air. Hi.
+I I appreciate your call, ma'am, and it is a possibility. Though you would think that had we fired a missile, a the missile would no longer be there, and somebody would say, "Gee, look, a missing missile." Now, we have to investigate that. On the other hand, maybe not. I I wouldn't think that the Navy or the military on on Long Island would be firing missiles at all. But I could be wrong about that too. What do I know? Others have speculated about a submarine. Could have been a submarine. Could have been a terrorist in a rowboat. Could have been a bomb on board. At this point, we don't know. What I am objecting to is the apparent confusion of information regarding the investigation itself. Now that ticks me off. We ought to we ought to know the truth. And why don't we? First time caller line, you're on the air. Hi.
 
 [01:16:49] Caller 17:  
 Hi, Art. How you doing today? I'm calling from Reno.
@@ -1260,7 +1260,7 @@ We'll be right back.
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:19:50] Art Bell:  
-None other. Good morning, everybody. I'm Art Bell. Good to be here. If you like mysteries, we sure have got one. CNN reported that there was an explosive device on board Flight 800. They said they had evidence that was that consisted of a report, a chemical report, of of a trace elements found on a piece of wing near the baggage compartment, or would it be fuselage? I think they said wing. Then the government said, no, that's not true. The black boxes, which had brand new batteries, were not pinging anymore. As of today, they had been pinging, but now they're not. Now, why would that be? Has it occurred to anybody that they might not be pinging because they might not be there anymore? Thought I'd feed the conspiracy crowd a little bit. And if that's not enough for you, consider the possibility of a missile, because there's about a hundred eyewitnesses that saw something headed up toward that airplane before the explosion, and then the big question. There a CNN show that has the big question. Assuming that it was terrorism, would you be more inclined to think it was domestic or foreign? And then consider the fact that there was a day in America where to ask such a question would have been considered heresy. Too bad it isn't today. Domestic or foreign? What do you think? And somebody said, " Well, no, it was me." I said, " Well, what's the good of a terrorist act if you're not trying to manipulate the foreign policy of a nation or whatever it is, stupid thing you're trying to do?" and somebody answered all too well for me, and the answer was, you just scare the hell out of everybody, who gets on an airplane. That's true, isn't it? True. Vincent Bouleos, Bouleosy, I've got to learn that Bouleosy. The G is silent. Vincent Bouleosy tomorrow night at eleven. You're not going to want to miss that first hour of the program. Then Friday night, Saturday morning, the return of Richard Hoagland, and he's got some news for you. Then we're asking sort of a general question. What is it that you now know about life, right now, that you wish you had known twenty years ago? Somebody asked Sam on that on Meet the Press Sunday, and I thought, oh man, what a great, great question. So I am asking you tonight. Think about it. What is it that you now know about life in general, that you wish you had known twenty years ago? Then remember, we were talking about kilo, talking about saying kilo, say kilo on the air. Some guy just sent me a fax. Said Art, I did just as you said while on the phone with a friend. I repeated kilo three times soon after the DEA broke down my door and took all ten kilos of my stash. I'm never going to listen to you again, Dave in Houston, Texas. What had I wished I'd known? Art, I wish I'd known that when I was younger, I was going that going on diets would only make me fatter. Had I known that then, my quality of life today would be much better. Art, you can perform a valuable public service by sharing this information. If you seriously wish to learn the truth about obesity, check, and he gives me a, World Wide Web address. So he thinks youthful dieting has made him, a fat guy. First time caller line, you're on the air. Hello.
+None other. Good morning, everybody. I'm Art Bell. Good to be here. If you like mysteries, we sure have got one. CNN reported that there was an explosive device on board Flight 800. They said they had evidence that was that consisted of a report, a chemical report, of of a trace elements found on a piece of wing near the baggage compartment, or would it be fuselage? I think they said wing. Then the government said, no, that's not true. The black boxes, which had brand new batteries, were not pinging anymore. As of today, they had been pinging, but now they're not. Now, why would that be? Has it occurred to anybody that they might not be pinging because they might not be there anymore? Thought I'd feed the conspiracy crowd a little bit. And if that's not enough for you, consider the possibility of a missile, because there's about a hundred eyewitnesses that saw something headed up toward that airplane before the explosion, and then the big question. There a CNN show that has the big question. Assuming that it was terrorism, would you be more inclined to think it was domestic or foreign? And then consider the fact that there was a day in America where to ask such a question would have been considered heresy. Too bad it isn't today. Domestic or foreign? What do you think? And somebody said, "Well, no, it was me." I said, "Well, what's the good of a terrorist act if you're not trying to manipulate the foreign policy of a nation or whatever it is, stupid thing you're trying to do?" and somebody answered all too well for me, and the answer was, you just scare the hell out of everybody, who gets on an airplane. That's true, isn't it? True. Vincent Bouleos, Bouleosy, I've got to learn that Bouleosy. The G is silent. Vincent Bouleosy tomorrow night at eleven. You're not going to want to miss that first hour of the program. Then Friday night, Saturday morning, the return of Richard Hoagland, and he's got some news for you. Then we're asking sort of a general question. What is it that you now know about life, right now, that you wish you had known twenty years ago? Somebody asked Sam on that on Meet the Press Sunday, and I thought, oh man, what a great, great question. So I am asking you tonight. Think about it. What is it that you now know about life in general, that you wish you had known twenty years ago? Then remember, we were talking about kilo, talking about saying kilo, say kilo on the air. Some guy just sent me a fax. Said Art, I did just as you said while on the phone with a friend. I repeated kilo three times soon after the DEA broke down my door and took all ten kilos of my stash. I'm never going to listen to you again, Dave in Houston, Texas. What had I wished I'd known? Art, I wish I'd known that when I was younger, I was going that going on diets would only make me fatter. Had I known that then, my quality of life today would be much better. Art, you can perform a valuable public service by sharing this information. If you seriously wish to learn the truth about obesity, check, and he gives me a, World Wide Web address. So he thinks youthful dieting has made him, a fat guy. First time caller line, you're on the air. Hello.
 
 [01:24:02] Caller 18:  
 Yes.
@@ -1332,7 +1332,7 @@ Not overly large. What did they do to you?
 All right, I. They told me they didn't open their mouth or anything, but they told me not to be afraid, and I said I wasn't. In fact, I was very peaceful. It was a very peaceful thing.
 
 [01:25:18] Art Bell:  
-Yeah, kind of like when a dentist says, " This isn't going to hurt."
+Yeah, kind of like when a dentist says, "This isn't going to hurt."
 
 [01:25:20] Caller 18:  
 It didn't. It didn't. And good aliens. They brought me to like to a table, and they pointed to it, and I went willingly and got up on the table.
@@ -1353,7 +1353,7 @@ I had no fear. I was. It was very peaceful, and they were very kind to me. It se
 What do you think they did?
 
 [01:26:17] Caller 18:  
-Well, that I I remember I would put when people would come in or somebody and I would go to greet somebody or if I get uptight, I remember I used to put my legs very tight together and come standing erect, and I would keep my hands and my arms straight down to my body, but I would spread my hands out and sort of bow. And I remember my daughter saying, " Why are you doing that?" I said, " Doing what?" I hadn't I had no recall of why I was doing it then.
+Well, that I I remember I would put when people would come in or somebody and I would go to greet somebody or if I get uptight, I remember I used to put my legs very tight together and come standing erect, and I would keep my hands and my arms straight down to my body, but I would spread my hands out and sort of bow. And I remember my daughter saying, "Why are you doing that?" I said, "Doing what?" I hadn't I had no recall of why I was doing it then.
 
 [01:26:45] Art Bell:  
 So then, why?
@@ -1362,7 +1362,7 @@ So then, why?
 Well, I just because it made me feel peaceful, and I recall that's the way that I greeted these people on the ship or wherever.
 
 [01:26:56] Art Bell:  
-Oh, I see. All right. Well, maybe that was it. Sort of like Spock's " Live long and prosper," signal, right? Abductee. Many people claim they have been abducted. I would not get on the table though. It's like it's like going to the dentist when the dentist says, " This may pinch a little bit." That means this is going to hurt like hell. Prepare yourself, nurse. Hold him down. When they tell you wound hurt at all, it's going to be moderate pain. East of the Rockies, you're on the air. Hello.
+Oh, I see. All right. Well, maybe that was it. Sort of like Spock's " Live long and prosper," signal, right? Abductee. Many people claim they have been abducted. I would not get on the table though. It's like it's like going to the dentist when the dentist says, "This may pinch a little bit." That means this is going to hurt like hell. Prepare yourself, nurse. Hold him down. When they tell you wound hurt at all, it's going to be moderate pain. East of the Rockies, you're on the air. Hello.
 
 [01:27:32] Caller 19:  
 Good morning, Art. I've been trying to reach you for a long, long time.
@@ -1664,7 +1664,7 @@ Well, there was another film on there that that showed the explosion, and you co
 If they had that, they'd have been showing it over and over and over again.
 
 [01:33:53] Caller 22 (Jim):  
-I would think so too, but I haven't seen it again. And and I just thought when you brought it up, I said, " Well, I saw that on TV myself, and why haven't they reshown that?"
+I would think so too, but I haven't seen it again. And and I just thought when you brought it up, I said, "Well, I saw that on TV myself, and why haven't they reshown that?"
 
 [01:34:02] Art Bell:  
 All right, sir. I I appreciate the call, but I think you're wrong. I really do. If they had a picture of the explosion of that airliner, I guarantee by now you would have seen it until you thought your head would explode. No, I I don't believe so. The photograph they did have might because it was dark in the background. You might have thought that you were seeing something in the air, but indeed it was burning debris on the ground. Now, if I'm wrong about that, fine. Somebody come on along and tell me so. But I'm-I believe that's correct. You're on the air, coast to coast, am with Art Bell. Good morning.
@@ -1724,19 +1724,19 @@ That. Well, I found out that God is within us. The last place I looked, but afte
 Wait, wait, wait, wait! You you were in the bathroom and you disappeared in a flash of light. Obviously, you had to at some point reappear. Where where where were you when you came back? Were you in a stall or?
 
 [01:36:28] Caller 23 (Ken):  
-Well, my knees turned to jello. No, I was standing in front of the mirror, and my knees turned to jello. And I said, " Is that you?" And he said, " It's me, son." And I said, " Well, can you turn down the light a little? It's kind of freaking me out a little bit." And he did, and he said, " I'm here to answer your questions."
+Well, my knees turned to jello. No, I was standing in front of the mirror, and my knees turned to jello. And I said, "Is that you?" And he said, "It's me, son." And I said, "Well, can you turn down the light a little? It's kind of freaking me out a little bit." And he did, and he said, "I'm here to answer your questions."
 
 [01:36:47] Art Bell:  
 Uh huh.
 
 [01:36:48] Caller 23 (Ken):  
-And I said, " Well, the first one." Then I began to doubt my own sanity at that point. Art,
+And I said, "Well, the first one." Then I began to doubt my own sanity at that point. Art,
 
 [01:36:53] Art Bell:  
 I understand.
 
 [01:36:53] Caller 23 (Ken):  
-And I said, " Well, what's the meaning to life?" And it was so simple. He said, " I am," and he spoke from inside of me. And I realized at that point that God has always been inside of me. Well, after this,
+And I said, "Well, what's the meaning to life?" And it was so simple. He said, "I am," and he spoke from inside of me. And I realized at that point that God has always been inside of me. Well, after this,
 
 [01:37:11] Art Bell:  
 But it took a bathroom experience. Strange place to meet God, isn't it?
@@ -1748,7 +1748,7 @@ But after this, Art, I sat on the stool, and when I got up, there was blood and 
 And that's and then your cancer was gone.
 
 [01:37:29] Caller 23 (Ken):  
-It was gone. It was gone. And I found out who I am, as the Scripture says, " Christ in you, the hope of glory."
+It was gone. It was gone. And I found out who I am, as the Scripture says, "Christ in you, the hope of glory."
 
 [01:37:39] Art Bell:  
 That is a remarkable story, sir. That is a remarkable story. Really,
@@ -1790,7 +1790,7 @@ Well, that sounds like a typical Nevada weather.
 Yes, it is at this time of year, and so I'm looking forward to your weather for a couple of weeks. It's going to really be nice, and it sounds like you're in a beautiful location.
 
 [01:40:26] Caller 24:  
-Oh, it's wonderful. Oh, the reason I called though I was curious because listening to your show back home, when we came over here, one of the things I wanted to do was check out the difference of the hundred dollar bill, like you've been talking about. You know, I've heard a lot of people say, " Well, that's different over in Europe."
+Oh, it's wonderful. Oh, the reason I called though I was curious because listening to your show back home, when we came over here, one of the things I wanted to do was check out the difference of the hundred dollar bill, like you've been talking about. You know, I've heard a lot of people say, "Well, that's different over in Europe."
 
 [01:40:41] Art Bell:  
 Yes.
@@ -2066,7 +2066,7 @@ Okay. That same same deal. If I knew 20 years ago, I'm 24 now. I'm going to be 2
 Right.
 
 [01:51:46] Caller 28 (Joel):  
-I would say when I'm four years old, I would tell myself, " Listen to your parents, but not as dumb as you think."
+I would say when I'm four years old, I would tell myself, "Listen to your parents, but not as dumb as you think."
 
 [01:51:53] Art Bell:  
 Boy, there's some wisdom. That's that's a truth, isn't it? But
@@ -2544,7 +2544,7 @@ Yes, sir.
 And I'm very happy you decided to go. It's an excellent place, and I met some excellent people there.
 
 [02:09:41] Art Bell:  
-Well, everybody's warning me against it. You know, everybody's saying, " Don't do it. It's too dangerous." Yeah,
+Well, everybody's warning me against it. You know, everybody's saying, "Don't do it. It's too dangerous." Yeah,
 
 [02:09:46] Caller 34 (Joe):  
 It's not. It. I felt safe. I there was never a time where I felt afraid. You know, and and there, as long as you're careful, everything goes fine.
@@ -3021,7 +3021,7 @@ I'm in a Jeep club that that explores the desert, and ten years ago, we set out 
 Right.
 
 [02:26:27] Caller 42 (Mike):  
-And that is where the Manson family was last captured, and we used Bugliosi's book, Bugliosi's book, *Helter Skelter* to locate the ranch, which was treacherous in getting there. And I truly believe that very few people have been there. We we got to within a mile or so, and we came across a crude, hand painted sign saying, " Trespassers will be shot and are not welcome."
+And that is where the Manson family was last captured, and we used Bugliosi's book, Bugliosi's book, *Helter Skelter* to locate the ranch, which was treacherous in getting there. And I truly believe that very few people have been there. We we got to within a mile or so, and we came across a crude, hand painted sign saying, "Trespassers will be shot and are not welcome."
 
 [02:26:56] Art Bell:  
 Mm-hmm.
@@ -3312,7 +3312,7 @@ Great, great. yeah. Courtney Brown, Brad Steiger, and Hoagland are just yeah. I 
 Well, Hoagland Friday night, Saturday morning.
 
 [02:42:54] Caller 46:  
-Great, great. Brad Steiger wrote a book that was called " In My Soul I Am Free," and it dealt with soul travel, which appears very remarkable to this remote viewing. I guess they're just similar terms.
+Great, great. Brad Steiger wrote a book that was called "In My Soul I Am Free," and it dealt with soul travel, which appears very remarkable to this remote viewing. I guess they're just similar terms.
 
 [02:43:14] Art Bell:  
 They are, and it tracks to Robert Monroe, who I also got to interview. And coming up this week on Dreamland, this next Sunday is going to be Dr. Michael Newton, author of " Journey of Souls."
@@ -3914,7 +3914,7 @@ Well, for the people that haven't seen them, though,
 I see.
 
 [03:06:52] Caller 54 (Adam):  
-You know, because there have been people that are like, " Well, I want to see what Charlie and Doc look like."
+You know, because there have been people that are like, "Well, I want to see what Charlie and Doc look like."
 
 [03:06:56] Art Bell:  
 I know that's one secret I hold, so people will be forced to buy my book.
@@ -3968,7 +3968,7 @@ Okay. Back where I'm from in Dickenson County, Virginia, there's a lot of rural 
 Yes,
 
 [03:08:26] Caller 55 (Nathan):  
-Okay. One morning, about six a.m., they haul coal quite early that morning. He come into his mother's bedroom and said, " The little girl told me I better come sleep with you." And she said, " Now, Cody, go on back to bed. Go on back to bed. Everything's going to be all right." And he wouldn't go back to bed. He refused to. So she let him sleep with her. And swear to God, ten minutes later, a coal truck skipped off the curve, crashed right through his bedroom, and did about ten thousand dollars worth of damage to their house.
+Okay. One morning, about six a.m., they haul coal quite early that morning. He come into his mother's bedroom and said, "The little girl told me I better come sleep with you." And she said, "Now, Cody, go on back to bed. Go on back to bed. Everything's going to be all right." And he wouldn't go back to bed. He refused to. So she let him sleep with her. And swear to God, ten minutes later, a coal truck skipped off the curve, crashed right through his bedroom, and did about ten thousand dollars worth of damage to their house.
 
 [03:08:59] Art Bell:  
 Oh my God. I believe these things do occur. There's no question about it. It's precognition. It's a guardian angel. It's whatever you want to call it, but it does happen. Yeah, it does. And anybody who denies it is just flat out wrong. Absolutely. I appreciate your call, sir. Bristol, Tennessee. These warnings do occur. Some people will say it was my guardian angel. Some will simply call it precognition or a psychic insight. Whatever you want to call it, I don't care. These things do occur. It has happened to me one time. That's all. My whole life, once. But there was no question about it. It wasn't an iffy situation. I knew. I saw an event, and I knew an event was coming before it occurred. In fact, it was like the only way I can describe the feeling was it was like waves washing over me, irresistible, strong, and they continued to get stronger until the event occurred. I mean, waves just washing over me, one after another after another, telling me this was about to happen. I've told this story a few times on the air. One of these days, I'll tell it again. But these things do occur. You put whatever name on them you want. Wild card line, you're on the air.
