@@ -2138,77 +2138,77 @@ And up here in the Sierras, we're having no rain, no snow, no nothing compared t
 [02:10:31] Art Bell:  
 I know, even in Alaska, sir. In fact, I should invite. Take a listen. I think this man's on to something. Something's going on. Can't you feel it? Something's changing. You know, the guy called a little while ago about the government death clinics or whatever it was. How would you not want to stick around to see where all this is going? Oh man, these are very exciting times. Very exciting times. There should be a lot of snow up in Anchorage, up in Alaska. Some of you Alaskans, call down here. Has it begun to snow yet? I know it's getting cold. I saw the or the weather charts and the will. The wind chill was way down below zero for Anchorage, I believe. How cold is it getting? One and two. Are you getting any snow yet? It's a weird year. First time caller line. You're on the air.
 
-[02:11:32] Caller 29:  
-Good morning, Mister Bill Carl, Como Country. How are you today?
+[02:11:32] Caller 29 (Carl):  
+Good morning, Mister Bell. Carl, KOMO Country. How are you today?
 
 [02:11:36] Art Bell:  
 Ah, just fine. Glad to have you.
 
-[02:11:38] Caller 29:  
+[02:11:38] Caller 29 (Carl):  
 Yes, sir. Well, I hope all is well, and particularly as we approach the holiday season. And that brings up a question in my mind concerning depression of the season, which I can relate to to a certain extent. But beyond that, for many years, due to declining physical condition, I'm only about a year or two older than you are. However, unable to find myself ready to face the 21st century, I wanted to ask you what you personally felt about the improvement of the quality of human life, generally speaking, by the introduction of euthanasia clinics to benefit those of us who might voluntarily opt out of the loop. In fact, would what what would be your read on that as a viable governmental policy?
 
 [02:12:25] Art Bell:  
 Well, I would say it's not viable.
 
-[02:12:29] Caller 29:  
+[02:12:29] Caller 29 (Carl):  
 Considering our present moral code, all of the moral handwringing and hypocrisy, I take it you're referring to that.
 
 [02:12:38] Art Bell:  
 No, I'm referring to it's not the government's job to be into death any more than it is into a lot of the rest of our personal lives. People want to do themselves in. There's a multitude ways to do that. You don't need the government help.
 
-[02:12:51] Caller 29:  
+[02:12:51] Caller 29 (Carl):  
 Well, since the government is
 
 [02:12:54] Art Bell:  
 Why hold it, hold it, hold it. Wait, why would you want to go to a euthanasia clinic?
 
-[02:13:00] Caller 29:  
+[02:13:00] Caller 29 (Carl):  
 Well, you know, one thing I've always remembered since about 1975. You might recall the movie Soylent Green.
 
 [02:13:05] Art Bell:  
 Yes.
 
-[02:13:06] Caller 29:  
-Starring Edward G. Robinson and
+[02:13:06] Caller 29 (Carl):  
+Starring Edward G. Robinson and Charles.
 
 [02:13:08] Art Bell:  
-Charles. Yes, yes, yes.
+Yes, yes, yes.
 
-[02:13:09] Caller 29:  
+[02:13:09] Caller 29 (Carl):  
 I remember that one scene in there where it was so such a streamlined operation, and it seemed to me to make a total, complete sense, logic. In other words, this is the way to do it because.
 
 [02:13:21] Art Bell:  
 So you think you think the government could make the death trains run on time?
 
-[02:13:26] Caller 29:  
+[02:13:26] Caller 29 (Carl):  
 It's been done before, and since they're into every facet of our existence, anyway. I thought, why not enter this arena?
 
 [02:13:36] Art Bell:  
 I am astounded that you would suggest it.
 
-[02:13:40] Caller 29:  
+[02:13:40] Caller 29 (Carl):  
 Well, years ago, I would have been equally astounded, but due to prevailing circumstances, the decline of the country, our political system, the system of economics, and the technology coming in the next century, which is actually here right now.
 
 [02:13:54] Art Bell:  
-Yeah, but don't you really want to stick around long enough to see how it all comes out? I mean, well, Art,
+Yeah, but don't you really want to stick around long enough to see how it all comes out?
 
-[02:13:58] Caller 29:  
-I won't profess to have seen it all-not by any means-but in 5.2 decades of existence, I dare say I've seen enough.
+[02:13:58] Caller 29 (Carl):  
+I mean, well, Art, I won't profess to have seen it all-not by any means-but in 5.2 decades of existence, I dare say I've seen enough.
 
 [02:14:07] Unknown Speaker 12:  
 Well,
 
-[02:14:08] Caller 29:  
+[02:14:08] Caller 29 (Carl):  
 That's you know what I've seen and heard and experienced is a great sufficiency.
 
 [02:14:13] Art Bell:  
 Gee, not for me.
 
-[02:14:14] Caller 29:  
-I guess it's all in how you view things. But I wanted to put this idea forward to
+[02:14:14] Caller 29 (Carl):  
+I guess it's all in how you view things. But I wanted to put this idea forward to see.
 
 [02:14:19] Art Bell:  
-See. Okay, well, you believe me, you'll get a reaction from the audience. Government death clinics. What do you folks think? Good idea, bad idea? Report here. Fill out the form. Put Social Security number. Let's have your fingerprint. Into the chamber, you go. Crushed like a puppy. Yeah, great. Government death chambers. Sure, why not? Not me. I'm going to stick around for. You know, I realize there are a lot of negative things going on, but to me, it is like a great story. I mean, it's better than the O.J. trial. On a daily basis, things like the miracle in Kalamazoo, things like that, on a day-to-day basis. How can you not want to see what's coming next? Besides, think of all the forms you'd have to fill out. East of the Rockies, you're on the air.
+Okay, well, you believe me, you'll get a reaction from the audience. Government death clinics. What do you folks think? Good idea, bad idea? Report here. Fill out the form. Put Social Security number. Let's have your fingerprint. Into the chamber, you go. Crushed like a puppy. Yeah, great. Government death chambers. Sure, why not? Not me. I'm going to stick around for. You know, I realize there are a lot of negative things going on, but to me, it is like a great story. I mean, it's better than the O.J. trial. On a daily basis, things like the miracle in Kalamazoo, things like that, on a day-to-day basis. How can you not want to see what's coming next? Besides, think of all the forms you'd have to fill out. East of the Rockies, you're on the air.
 
 [02:15:23] Caller 30 (Dave):  
 Hi, Art. This is Dave in Illinois.
@@ -2418,25 +2418,16 @@ Oh boy. Well, I'm fifty, so.
 Well, you don't sound like it.
 
 [02:21:56] Art Bell:  
-Really? Does
+Really?
 
 [02:21:56] Caller 32 (Judy):  
-That help?
+Does that help?
 
 [02:21:57] Art Bell:  
 Is there a way that you sound when you get to be fifty?
 
 [02:22:00] Caller 32 (Judy):  
-Oh, I think
-
-[02:22:01] Art Bell:  
-So.
-
-[02:22:01] Unknown Speaker 13:  
-Yeah.
-
-[02:22:01] Caller 32 (Judy):  
-Yeah, I really do. Oh, anyway, I was going to say, you know, with the the glass half empty and half full.
+Oh, I think so. Yeah. Yeah, I really do. Oh, anyway, I was going to say, you know, with the glass half empty and half full.
 
 [02:22:07] Art Bell:  
 Yes.
