@@ -717,7 +717,7 @@ I don't know. I don't know how many times. I couldn't give you an exact number o
 [00:47:54] Art Bell:  
 Well, there's a reason for that question because other abductees have actually been introduced to what they suppose to be their ultimate goal. Just relax, Michelle.
 
-[00:48:29] Ross Mitchell:  
+[00:48:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222 or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:48:54] Art Bell:  
