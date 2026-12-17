@@ -533,7 +533,7 @@ That's a good answer.
 [00:46:36] Art Bell:  
 That's the truth.
 
-[00:46:37] Unknown Speaker 2:  
+[00:46:37] Art Bell:  
 The truth.
 
 [00:46:38] Edward A. Dames:  
@@ -713,7 +713,7 @@ Yes.
 [01:02:26] Edward A. Dames:  
 And then they stumbled upon the Wizard's lair, pulled the curtain back, and there he was, caught him in the act.
 
-[01:02:32] Unknown Speaker 3:  
+[01:02:32] Unknown Speaker 2:  
 Yeah.
 
 [01:02:32] Edward A. Dames:  
@@ -776,7 +776,7 @@ There is a a system out there. I don't want to get into the system right now, bu
 [01:05:44] Art Bell:  
 I am.
 
-[01:05:44] Unknown Speaker 4:  
+[01:05:44] Unknown Speaker 3:  
 Yes.
 
 [01:05:45] Edward A. Dames:  
@@ -1260,7 +1260,7 @@ I hope so.
 [01:44:13] Edward A. Dames:  
 These public service projects, I just want to let you know that these are public service projects that Matrix Intelligence Agency does, and they cost money. I pay my viewers $200 to $300 a session. That's one hour to one and a half hours worth of work. We have a project right now to to dig up the body of a murdered child to prove that that she was murdered.
 
-[01:44:38] Unknown Speaker 5:  
+[01:44:38] Unknown Speaker 4:  
 Yeah,
 
 [01:44:39] Art Bell:  
@@ -1638,7 +1638,7 @@ I, I, I have to. I believe that that collective consciousness is pretty much cha
 [02:14:58] Art Bell:  
 Ed, there is now a six second difference in my clocks.
 
-[02:15:04] Unknown Speaker 6:  
+[02:15:04] Art Bell:  
 Six
 
 [02:15:05] Art Bell:  
@@ -1704,7 +1704,7 @@ I want to ask you: could you could you remote view the singular claims that the 
 [02:17:10] Edward A. Dames:  
 No, we could not. It's too abstract. There's nothing we can get our teeth into. We have to. We we need something that's physical, an actual. In almost all cases, we we we need to have something that's physically related to the target, rather than an abstract.
 
-[02:17:25] Unknown Speaker 7:  
+[02:17:25] Unknown Speaker 5:  
 Right.
 
 [02:17:26] Art Bell:  
@@ -1827,7 +1827,7 @@ It'll be a while before I get over this clock thing. All right, west of the Rock
 [02:23:42] Caller 10 (Ria):  
 Hello.
 
-[02:23:42] Unknown Speaker 8:  
+[02:23:42] Art Bell:  
 Hi.
 
 [02:23:43] Caller 10 (Ria):  
@@ -2047,7 +2047,7 @@ Okay.
 [02:34:12] Caller 14 (Joel):  
 It was really great. Okay.
 
-[02:34:14] Unknown Speaker 9:  
+[02:34:14] Unknown Speaker 6:  
 That's
 
 [02:34:15] Edward A. Dames:  
