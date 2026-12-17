@@ -615,7 +615,7 @@ Almost the almost the premise of 2001. Almost,
 But even less mythological than that. I think it's going to be incredibly personal. That this that this relationship between the individual and God is going to be like the most like the deepest, oldest, most perfect, most difficult, most beautiful, most sentimental, most objective marriage that could ever exist. All right.
 
 [00:56:42] Art Bell:  
-On that note, relax. You've got several minutes. Whitley Strieber is my guest. I'm well aware you're going to want a copy of this interview. If you do, you can get it by calling 1-800-917-4278. I'm going to repeat that number, and I will not repeat it again. So perhaps at the end of the show, take it down. I know you want a copy. It's 1-800-917-4278. This is CBC. Whitley Strieber, and there's a million people waiting, of course, to talk to you. Somebody, Dave from Redwood City, just said, " Simply bingo. God was lonely, thus man was created." Yeah, I
+On that note, relax. You've got several minutes. Whitley Strieber is my guest. I'm well aware you're going to want a copy of this interview. If you do, you can get it by calling 1-800-917-4278. I'm going to repeat that number, and I will not repeat it again. So perhaps at the end of the show, take it down. I know you want a copy. It's 1-800-917-4278. This is CBC. Whitley Strieber, and there's a million people waiting, of course, to talk to you. Somebody, Dave from Redwood City, just said, "Simply bingo. God was lonely, thus man was created." Yeah, I
 
 [00:57:32] Whitley Strieber:  
 Think that's something like
@@ -848,7 +848,7 @@ Yes.
 Something I learned from my letters I have not had too much direct experience of this myself. Some is that the there is a big connection between encounter and with aliens and encounter with the dead. The two come together sometimes. I give family is at home. The son is asleep on the second floor. The parents are downstairs with the dog. The dog becomes very nervous. The wife starts to take the dog out. As she steps out onto the porch, she sees a huge ball of light go flying away from the upstairs of the house out across the woods.
 
 [01:16:52] Whitley Strieber:  
-Yes. The little boy comes downstairs yelling, " Mommy, Daddy! Little blue men came into my room and they had his older sister with him, with with with them." And she said to tell you that she's okay. She had died recently, just previously, a few weeks previously.
+Yes. The little boy comes downstairs yelling, "Mommy, Daddy! Little blue men came into my room and they had his older sister with him, with with with them." And she said to tell you that she's okay. She had died recently, just previously, a few weeks previously.
 
 [01:17:08] Art Bell:  
 So it's connected.
@@ -869,7 +869,7 @@ And yet, as Mr. Hoagland is quick to point out, NASA goes out of its way to avoi
 There's only one explanation for that. You talk to people at JPL; anyone talking off the record will say the face has got to be studied further. The fact that they have not only have avoided studying it-it's-it's beyond belief. Two probes, I mean, three probes-the two Mars, the two Prometheus probes that Russia sent, and our the spacecraft, the recent orbiter that we sent-have all mysteriously been destroyed.
 
 [01:19:29] Whitley Strieber:  
-You know, you talk about a civilization five hundred thousand years in the past. When I saw Dick a couple weeks ago, I said, " Help! I think Mars is still alive." I mean, I'm serious about that. The Russians, that they have video of an object approaching their probe just before it disappeared, as it was as it was on its way to to to analyze the moon probes.
+You know, you talk about a civilization five hundred thousand years in the past. When I saw Dick a couple weeks ago, I said, "Help! I think Mars is still alive." I mean, I'm serious about that. The Russians, that they have video of an object approaching their probe just before it disappeared, as it was as it was on its way to to to analyze the moon probes.
 
 [01:19:53] Art Bell:  
 I've heard that.

@@ -179,7 +179,7 @@ Yes, basically, and there are political factors involved in this too. You know, 
 Right.
 
 [00:18:26] Richard L. Thompson:  
-So we're dealing with something similar in this case, and from a political standpoint, one of the motives behind the filtering process in this case is the tension between the cultures of the East, India, and so forth, and of the West. So there's a tendency, for example, from people on the side of people in India to say, " Well, our civilization is very glorious and it goes back a very long time." Whereas there's a tendency to say, " Well, this is actually just due to their national pride, and it doesn't really go back so far. In fact, it doesn't go back as far as our civilization."
+So we're dealing with something similar in this case, and from a political standpoint, one of the motives behind the filtering process in this case is the tension between the cultures of the East, India, and so forth, and of the West. So there's a tendency, for example, from people on the side of people in India to say, "Well, our civilization is very glorious and it goes back a very long time." Whereas there's a tendency to say, "Well, this is actually just due to their national pride, and it doesn't really go back so far. In fact, it doesn't go back as far as our civilization."
 
 [00:19:13] Art Bell:  
 Well, if we go back to the religious discussion for a moment, I think that they, it is widely believed that the flood was a result of angels down here messing around with earth women and God getting upset and saying, " Okay, flood. That's it. Everybody out of the pool. Whatever. That's kind of what's believed, right?
@@ -2310,7 +2310,7 @@ I did get some. Yes, it's fascinating. A ghost seems to be, or at least one poss
 expectation.
 
 [02:46:21] Art Bell:  
-Something or another behind. So that's something I had never even occurred to me to investigate before. But once you open it up, all of a sudden you've got people coming forward saying, " Oh yes, I experienced that."
+Something or another behind. So that's something I had never even occurred to me to investigate before. But once you open it up, all of a sudden you've got people coming forward saying, "Oh yes, I experienced that."
 
 [02:46:35] Caller 18 (Steve):  
 And the other thing I was wondering also is the near-death experiences you were just talking about with the other caller.

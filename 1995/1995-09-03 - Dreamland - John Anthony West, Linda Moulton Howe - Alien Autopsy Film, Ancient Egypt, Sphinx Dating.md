@@ -456,7 +456,7 @@ Yeah, but they're not. an interesting point, actually, because the the the phara
 Yes, as we imagine our spiritual selves to travel.
 
 [00:56:11] John Anthony West:  
-Hard to say. And look, the the the more I mean, if you asked me that question ten years ago, I'd have said, " Well, I just don't buy the the the actual the physical side of things." They're not talking about spaceships; they're talking about spiritual bodies. I still actually believe that, but the the evidence for you know for extraterrestrial life, as far as I'm concerned, gets better and better. So that the same words that I would have said ten years ago are definitely spiritual. I would now say, " Well, gee, not so sure anymore."
+Hard to say. And look, the the the more I mean, if you asked me that question ten years ago, I'd have said, "Well, I just don't buy the the the actual the physical side of things." They're not talking about spaceships; they're talking about spiritual bodies. I still actually believe that, but the the evidence for you know for extraterrestrial life, as far as I'm concerned, gets better and better. So that the same words that I would have said ten years ago are definitely spiritual. I would now say, "Well, gee, not so sure anymore."
 
 [00:56:44] Art Bell:  
 All right, from Mike in Seattle, please ask your guest to comment on the city of thieves. These people live near the pyramids, make a living, make a living by grave robbing and hacking statues to pieces and selling them about the world.
@@ -557,7 +557,7 @@ Fine. Fine. I've I've got a little response to your question about the evolution
 Yes. Yes.
 
 [01:06:58] Caller 3 (Karen):  
-All right. Speaking from personal experience, I think that can be gauged. And again, it has to be on the individual basis on the level of answer given to questions asked. And when you continually have answers coming to questions that, you know, are just sort of not in the norm, then you go, " Wow, okay." and it and if it's forward progress, then that's great. I can give you an example. Again.
+All right. Speaking from personal experience, I think that can be gauged. And again, it has to be on the individual basis on the level of answer given to questions asked. And when you continually have answers coming to questions that, you know, are just sort of not in the norm, then you go, "Wow, okay." and it and if it's forward progress, then that's great. I can give you an example. Again.
 
 [01:07:24] Art Bell:  
 All right.

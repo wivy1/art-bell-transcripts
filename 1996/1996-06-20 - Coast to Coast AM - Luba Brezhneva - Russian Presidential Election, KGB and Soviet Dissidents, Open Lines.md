@@ -994,7 +994,7 @@ I thought one of the things that you wanted a person of good character in there 
 Yes, sir.
 
 [01:37:11] Caller 12 (Robert):  
-So this is completely crazy. It's like this president's made out of Teflon; everything just rolls right off of him. And the first thing they jump back is is they're going to say, " Well, Dole's against abortion. Dole's against the gays." I mean, this is crazy. Kind of country are we running into where we're just beginning the important things like character?
+So this is completely crazy. It's like this president's made out of Teflon; everything just rolls right off of him. And the first thing they jump back is is they're going to say, "Well, Dole's against abortion. Dole's against the gays." I mean, this is crazy. Kind of country are we running into where we're just beginning the important things like character?
 
 [01:37:30] Art Bell:  
 That's what I'm trying to point out in my discouraged little way here. That it is the American people, and the polls that are showing us what they're showing right now, prove my point. I'm sorry to say.
@@ -1210,7 +1210,7 @@ Well, I still might take my car to him to be fixed. If if you presuppose that he
 No,
 
 [01:57:08] Art Bell:  
-He talks a good game. He's like he's like the guy. You know, you go and you take your car, and he said the guy says, " Yeah, I'm going to have three of my best guys on it right away, and we're going to take care of you and blah blah." He really talks that talk, but he doesn't walk that walk, and your car will never be the same again. That's the way I view Clinton.
+He talks a good game. He's like he's like the guy. You know, you go and you take your car, and he said the guy says, "Yeah, I'm going to have three of my best guys on it right away, and we're going to take care of you and blah blah." He really talks that talk, but he doesn't walk that walk, and your car will never be the same again. That's the way I view Clinton.
 
 [01:57:26] Caller 18:  
 Right, but I just mean if you if you did have that choice, if you could have the good president, but he was going to be sleeping around and he was going to be doing these things, but he could run the country great. I mean, would you rather let that slide and let the country be run great?
@@ -1811,7 +1811,7 @@ In my analogy, even if they find out Clinton was behind this, it's not going to 
 Probably not. You're actually probably right, and that is part of the reason for my abject depression.
 
 [02:35:10] Caller 29 (Doctor Democrat):  
-Right. My analogy is that the American people know that American politics is digging up dirt. For years, Republicans have dug up dirt on Democrats, and vice versa. So they say, " Par for the course." So, using
+Right. My analogy is that the American people know that American politics is digging up dirt. For years, Republicans have dug up dirt on Democrats, and vice versa. So they say, "Par for the course." So, using
 
 [02:35:22] Art Bell:  
 Using our national investigative agency, the FBI, to dig up dirt on political enemies-that's cool, huh?

@@ -425,7 +425,7 @@ Ah, for a change, I have some good news.
 For a change, some good news. All right, and we will get to that. But first, I have been in communication with, or received, I guess, a communication from James Randi. James Randi. So let me read that, and then let me get your response and add my comments. From James Randi, Art, I understand that Ed Dames made some false statements about me and my challenge on his last appearance with you. I have informed him via email, and I hope you will confront him with this the next time he is on your show. This is the message I sent to my list with a copy to Dames. I've been informed that on the Art Bell show, remote viewer Ed Dames claims that he has taken me up on my one million ninety-four thousand dollar challenge, but that I backed out for some reason. if Dames did indeed say that he lied, he also said, " I'm told that he thought that my financial backers would not put up money against him for fear of losing." If he said this, he was, to my surprise, both wrong and misinformed. I have no backers who approve or disapprove my decisions. I have a board of directors, and the board has given me the authority to make the challenge without prior approval. I have not the slightest fear that Ed Dames will take the prize. If he were to really apply for it, he'd find that to be so. But he has never contacted me. I've never heard that he has any interest in doing so. If these reports of what Dame said are true, he will be aping the others, unnamed, who choose to avoid confrontation with reality by saying the JREF is afraid to test them, or that we tested them, and they won but were not paid. Nonsense. Such an event has never occurred. Ed Dames, do you wish to accept the challenge of the JREF as stated clearly at http: colon forward slash forward slash `www.randi.org`? So there is, and I should add before you respond, Ed. I after I got this, I called James Randi and spoke with him. I said, James, if you feel this strongly about it, why not come on the air and confront Ed Dames in person? And he declined to do so and requested that I read this to you. So he didn't want to come on the air. That's what he says, Ed. And if you want to respond, you may.
 
 [00:44:36] Edward A. Dames:  
-I'd love to respond. In fact, I've been trying to get a hold of Mr. Amazing Randi for quite a while since individuals associated with his August organization have emailed me very politely over the year, last year, and said, " Why don't you do this to show how effective TRV works?" And our company felt that that was a good idea to to build up credibility in the public's eyes of of how effective we are. Absolutely, and it would also be a lot of fun too.
+I'd love to respond. In fact, I've been trying to get a hold of Mr. Amazing Randi for quite a while since individuals associated with his August organization have emailed me very politely over the year, last year, and said, "Why don't you do this to show how effective TRV works?" And our company felt that that was a good idea to to build up credibility in the public's eyes of of how effective we are. Absolutely, and it would also be a lot of fun too.
 
 [00:45:07] Art Bell:  
 And a lot of money. It's a lot of money.
@@ -1475,7 +1475,7 @@ Go ahead.
 Yeah, I want to know something with the 24 hours. Within 24 hours, you can tell us that would happen.
 
 [02:17:40] Art Bell:  
-That's what. No, I I don't have to ask you that. I can tell you that the answer is no, and it goes back to a basic understanding of what what remote viewing is. People, Ed, come to you and they think you're a psychic. Yeah, it's the crystal ball. Yeah, the crystal ball. In other words, we can just look in your crystal ball. But we do it a different way. That's right. Remote viewing is a long, disciplined process that takes many people quite a bit of work, and you just don't say, " Tell me what's going to happen tomorrow." But people are impatient, and that's what they want, and so it just is not the way it works. So sorry to disappoint, caller.
+That's what. No, I I don't have to ask you that. I can tell you that the answer is no, and it goes back to a basic understanding of what what remote viewing is. People, Ed, come to you and they think you're a psychic. Yeah, it's the crystal ball. Yeah, the crystal ball. In other words, we can just look in your crystal ball. But we do it a different way. That's right. Remote viewing is a long, disciplined process that takes many people quite a bit of work, and you just don't say, "Tell me what's going to happen tomorrow." But people are impatient, and that's what they want, and so it just is not the way it works. So sorry to disappoint, caller.
 
 [02:18:15] Edward A. Dames:  
 Now, Art, you don't have to work as a team to achieve results.
@@ -1634,7 +1634,7 @@ He based that on?
 He was an investigator for the for the FAA for a number of years,
 
 [02:26:16] Art Bell:  
-And he would come on and he would say, " Don't believe a word they would say," wouldn't he?
+And he would come on and he would say, "Don't believe a word they would say," wouldn't he?
 
 [02:26:23] Caller 10:  
 I don't know. Again, you're

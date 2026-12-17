@@ -473,7 +473,7 @@ Thing. Gee, looks like a face. Listen, I've got to ask you both to pause. We're 
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:03:23] Art Bell:  
-Once again, here I am. Good morning. There are millions of Americans who have cellular phone out there. From NASA, Don Savage and Ray Villard will be right back. Do you three pure call right now? One eight hundred three one three P U R E. Back now to my guests, Don Savage and Ray Villard, let us return to the subject of the face on Mars. To most Americans, they look at it and they say, " Boy, that looks like a face." And it seems like it is intended to be seen from at the very least Mars orbit or with our telescopes like Hubble. I don't know what we can see. I guess we can't resolve Ray. That would be a good question for you. Can Hubble resolve the Cydonia region to any effect?
+Once again, here I am. Good morning. There are millions of Americans who have cellular phone out there. From NASA, Don Savage and Ray Villard will be right back. Do you three pure call right now? One eight hundred three one three P U R E. Back now to my guests, Don Savage and Ray Villard, let us return to the subject of the face on Mars. To most Americans, they look at it and they say, "Boy, that looks like a face." And it seems like it is intended to be seen from at the very least Mars orbit or with our telescopes like Hubble. I don't know what we can see. I guess we can't resolve Ray. That would be a good question for you. Can Hubble resolve the Cydonia region to any effect?
 
 [01:04:19] Ray Villard:  
 No, this
@@ -1549,7 +1549,7 @@ So.
 I also heard that. I
 
 [02:42:41] Caller 15 (Jess):  
-Thought that that was the most the credibility lending factor his voice. There was something that you know seemed a little staged. But when he said, " Hang on, we're going to this turn here," and you could hear, you know, actually almost feel the the engines pulling to the right
+Thought that that was the most the credibility lending factor his voice. There was something that you know seemed a little staged. But when he said, "Hang on, we're going to this turn here," and you could hear, you know, actually almost feel the the engines pulling to the right
 
 [02:42:57] Art Bell:  
 Or the left, whichever way. Well, there was also one other thing that I would like to note for the technical people out there, and that is that I heard what seemed to be a squelch system in his audio. In other words, do you notice? Well,

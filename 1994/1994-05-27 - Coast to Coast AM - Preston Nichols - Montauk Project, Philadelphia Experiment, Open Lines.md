@@ -1228,7 +1228,7 @@ St. Louis, Missouri. I have one more question.
 All right.
 
 [01:00:50] Caller 6:  
-Quick question. I have a book called " Mind Machines You Can Build" by G. Harry Stine, and in the book, it's a little diagram on an instrument he called a wishing machine.
+Quick question. I have a book called "Mind Machines You Can Build" by G. Harry Stine, and in the book, it's a little diagram on an instrument he called a wishing machine.
 
 [01:01:01] Preston Nichols:  
 A what machine?
@@ -1545,7 +1545,7 @@ Lance in Seattle, KVI.
 Okay.
 
 [01:11:58] Caller 11 (Lance):  
-That mind control device that he's talking about is manufactured here. It's in a suitcase. It's like a small suitcase, and it says on the side of it, " For animal control use only." And when it's used for people control, you can call the FCC and file a complaint, and they know all about it. It's nothing new.
+That mind control device that he's talking about is manufactured here. It's in a suitcase. It's like a small suitcase, and it says on the side of it, "For animal control use only." And when it's used for people control, you can call the FCC and file a complaint, and they know all about it. It's nothing new.
 
 [01:12:19] Art Bell:  
 Well, it sure is new to me. What is it?
@@ -2870,7 +2870,7 @@ You got it. You got to give him that.
 If I could, I'd I'd like to take a minute and issue kind of you know kind of a stern warning to people that have sons and daughters in the military. What they share with you in confidence needs to stay that way. I can't stress this enough.
 
 [02:24:23] Art Bell:  
-Yeah, they used to say, " Loose lips sink ships."
+Yeah, they used to say, "Loose lips sink ships."
 
 [02:24:26] Caller 32 (Rob):  
 Well, that's very true. On top of being a major breach of security, and possibly it coming back to that person, you may never see your loved ones alive again. You know, and if you want to see censorship in America, well, hey, you know, thanks did it in World War II.

@@ -913,7 +913,7 @@ Very weird. We were treated with kid gloves, Art, and that's not usual. That is 
 No, it isn't. Were you actually interrogated?
 
 [00:39:40] Vance Davis:  
-Yes, we were. We were supposed to be interrogated for three weeks at Fort Benning, Georgia, and it only lasted three days. When the captain came in, the captain became Captain Brown. He actually told us what was going on. We didn't even know we were in the news until he told us. We weren't allowed to watch TV, but they were doing the interrogation. And a guy, the captain came in, knocked on the door. Ken was being interrogated. Time told the guy he had a phone call, and the guy said, " Well, can we take it later?" And he said, " No, you have to take it now. It's the White House." Next thing we know,
+Yes, we were. We were supposed to be interrogated for three weeks at Fort Benning, Georgia, and it only lasted three days. When the captain came in, the captain became Captain Brown. He actually told us what was going on. We didn't even know we were in the news until he told us. We weren't allowed to watch TV, but they were doing the interrogation. And a guy, the captain came in, knocked on the door. Ken was being interrogated. Time told the guy he had a phone call, and the guy said, "Well, can we take it later?" And he said, "No, you have to take it now. It's the White House." Next thing we know,
 
 [00:40:16] Art Bell:  
 The White went. Excuse me, it was the White House.
@@ -925,7 +925,7 @@ It was his boss from the White House.
 I see.
 
 [00:40:20] Vance Davis:  
-Okay. Next thing we know, about ten minutes later, he comes back and says, " Pack it up, we're leaving. They're being released." One guy was very upset about it. NIS guy. You heard of them?
+Okay. Next thing we know, about ten minutes later, he comes back and says, "Pack it up, we're leaving. They're being released." One guy was very upset about it. NIS guy. You heard of them?
 
 [00:40:32] Art Bell:  
 Oh, sure.
