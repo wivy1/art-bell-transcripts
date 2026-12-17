@@ -416,7 +416,7 @@ Yeah, he would tell him like where my grandmother had been, like to the grocery 
 No, I've got you. I know, I know. Same problem with my guests last night and the work they do. They get all kinds of contemporary information, and that's really scary. It is scary to me because you know when you're trying to sit and decide what it's like on the other side, and the other side is telling us things that are going on now or will go on. Exactly. Well, yeah, exactly is right.
 
 [00:40:40] Caller 9:  
-The other thing is, my mom has been doing some really weird stuff lately. She's been like the other day, actually was last week. She was in her room and she was trying to fix a blind, and she was going to get up on the arm of the chair. And she, as she put one foot up on the chair, she thought to herself, "You know, this is dumb. I tell my kids not to do this all the time. I'm going to hurt myself." And as she was getting down, she lost her balance and sprained her ankle.
+The other thing is, my mom has been doing some really weird stuff lately. She's been like the other day, actually it was last week. She was in her room and she was trying to fix a blind, and she was going to get up on the arm of the chair. And she, as she put one foot up on the chair, she thought to herself, "You know, this is dumb. I tell my kids not to do this all the time. I'm going to hurt myself." And as she was getting down, she lost her balance and sprained her ankle.
 
 [00:41:10] Art Bell:  
 Yes.
@@ -437,7 +437,7 @@ Sure.
 She knew something was the matter when she saw that blaze over that hill. So we started packing and we left.
 
 [00:41:39] Art Bell:  
-And well, that's usually a key to hey, we're in trouble there when you see the entire hillside on fire behind you, orange or something against the night sky. That's even the most primitive creatures know what that means. But humans do have precognitive experiences, and maybe even parrots. I thought this story from the BBC about N'kisi, the parrot, was outstanding. I mean, a parrot who thinks in the past, the present, and the future can construct sentences, if not small paragraphs, and responds, and has a sense of humor. Now, think about what that means. If birds, and they're not exactly the top or the mammal chain, right? Have that sort of intelligence, or is it just that one parrot?
+And well, that's usually a key to hey, we're in trouble there when you see the entire hillside on fire behind you, or orange or something against the night sky. That's even the most primitive creatures know what that means. But humans do have precognitive experiences, and maybe even parrots. I thought this story from the BBC about N'kisi, the parrot, was outstanding. I mean, a parrot who thinks in the past, the present, and the future can construct sentences, if not small paragraphs, and responds, and has a sense of humor. Now, think about what that means. If birds, and they're not exactly the top or the mammal chain, right? Have that sort of intelligence, or is it just that one parrot?
 
 [00:42:38] Art Bell:  
 "Get that stupid, stinking human hand off me!"
@@ -614,7 +614,7 @@ I have to agree. In fact, one of the reasons I bring this topic up and I'm discu
 And I'd kind of like to know at Matrix, how you can take the time to do the kind of things that, frankly, on this program, you know, we love. I mean, we love this kind of stuff, but I would think that the real meat and money in remote viewing would be, oh, working for corporations and probably pretty boring stuff like that compared to this kind of stuff.
 
 [00:57:13] Edward A. Dames:  
-It's quality of life issues and sense of well-being. I have all the money I need. My God, I live in paradise. I travel and I teach. I love my job. It isn't about money. It's about personal choices and job satisfaction. Why do you- you're stuck out in the middle of one of the hottest places I know? Dry, dreary, dusty.
+It's quality of life issues and a sense of well-being. I have all the money I need. My God, I live in paradise. I travel and I teach. I love my job. It isn't about money. It's about personal choices and job satisfaction. Why do you- you're stuck out in the middle of one of the hottest places I know? Dry, dreary, dusty.
 
 [00:57:34] Art Bell:  
 No, no, no, no, no.
@@ -680,7 +680,7 @@ Well, the French Academy of Sciences, when the hunt the schooner Pearl was attac
 Do you believe that ultimately science will be able to explain everything, or the majority of things that say we today regard as paranormal?
 
 [01:03:27] Edward A. Dames:  
-The things today, yes, I think, but there'll still be infinite number of mysteries out there. There will always keep us.
+The things today, yes, I think, but there'll still be an infinite number of mysteries out there. There will always keep us.
 
 [01:03:33] Art Bell:  
 The paranormal will always be ahead of us.
@@ -695,13 +695,13 @@ But the things that we do regard as paranormal today.
 Well, I'll talk about ghosts later on.
 
 [01:03:45] Art Bell:  
-Well, that would be one of them right there. All right, Ed, hold on. Major Ed Dames. And I, by the way, something I've noted about all the emails I get on the negative emails I get on Doctor Doom, the people who hate Major Ed Dames are more than likely the people who would never miss one word that man ever says. They're here like glue when he's here. And I'm listening, and I know why. From the high desert, this is Coast to Coast AM.
+Well, that would be one of them right there. All right, Ed, hold on. Major Ed Dames. And I, by the way, something I've noted about all the emails I get on the negative emails I get on Doctor Doom, that the people who hate Major Ed Dames are more than likely the people who would never miss one word that man ever says. They're here like glue when he's here. And I'm listening, and I know why. From the high desert, this is Coast to Coast AM.
 
 [01:05:20] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:07] Art Bell:  
-How you doing out there in the middle of the night? The weekend rages forth with Coast to Coast AM. Major Ed Dames, nicknamed Doctor Doom, is my guest, and he'll be right back. By the way, if your radio station doesn't carry both weekend nights, Saturday and Sunday, in their completeness, you need to call them up. Say, "Hey, what's up with that?" Because there's some pretty good stuff here on the weekends, both nights. Back now to Major Ed Dames and Ed, there, there's a raging little pixel person controversy going on right now. As you know, on the Coast to Coast AM website, we have a photograph. In fact, for my own edification, let me bring back up here of what appears to be an object in the sky of Mars taken by the rover, and it is, it's an interesting picture. It, it's a real interesting picture, Ed. I mean, it could be a speck of dust, I suppose. I did see it. Yeah, or it could be the mothership, or it could be. Could be anything at all, but it does look suspicious out there. Maybe a pixel. I mean, what is it, Ed? I know you looked. So.
+How you doing out there in the middle of the night? The weekend rages forth with Coast to Coast AM. Major Ed Dames, nicknamed Doctor Doom, is my guest, and he'll be right back. By the way, if your radio station doesn't carry both weekend nights, Saturday and Sunday, in their completeness, you need to call them up and say, "Hey, what's up with that?" Because there's some pretty good stuff here on the weekends, both nights. Back now to Major Ed Dames and Ed, there, there's a raging little pixel person controversy going on right now. As you know, on the Coast to Coast AM website, we have a photograph. In fact, for my own edification, let me bring it back up here of what appears to be an object in the sky of Mars taken by the rover, and it is, it's an interesting picture. It, it's a real interesting picture, Ed. I mean, it could be a speck of dust, I suppose. I did see it. Yeah, or it could be the mothership, or it could be. Could be anything at all, but it does look suspicious out there. Maybe a pixel. I mean, what is it, Ed? I know you looked. So.
 
 [01:07:37] Edward A. Dames:  
 No, no, I didn't look at that one. What I looked at, what I used remote viewing to investigate, was that thing that has the two projections from it, the Opportunity photograph that's sitting atop the Martian surface.
@@ -1394,7 +1394,7 @@ Yeah, yeah. I strap that baby back on quick.
 You're a good. You have got a good sense of humor.
 
 [01:50:41] Edward A. Dames:  
-And the Beagle 2. I have lots of UK emails asking about the Beagle 2. What happened to the UK spacecraft? That spacecraft made it all the way down successfully. The problem is it got caught literally between a rock and a hard spot, the Beagle came up against a rock outcropping, and when it tried to back away, there was a small ditch. So all the thing kept doing was going back and forth, back and forth, back and forth, within you know inches, rolling back and forth and back forth and couldn't go anywhere. Simply, it was stuck in this position where it unraveled itself.
+And the Beagle 2. I have lots of UK emails asking about the Beagle 2. What happened to the UK spacecraft? That spacecraft made it all the way down successfully. The problem is it got caught literally between a rock and a hard spot, the Beagle came up against a rock outcropping, and when it tried to back away, there was a small ditch. So all the thing kept doing was going back and forth, back and forth, back and forth, within you know inches, rolling back and forth and back and forth and couldn't go anywhere. Simply, it was stuck in this position where it unraveled itself.
 
 [01:51:22] Art Bell:  
 Ed, I saw a really cute Hewlett-Packard commercial that's gone around on the net. God, it's funny. It shows these Martians in front of the rover, you know, and this guy, this little green Martian is holding up a picture, just like we see, you know, the arid nothingness. But you know, of course, there's cities and stuff all around. There's other Martians, and then the rover suddenly moves, and the other Martian panics, and they quickly copy another picture from a Hewlett-Packard printer, and they hold that up, and everything's okay. It's funny as hell. That's great. But you know what I really want to know, Ed, is it really looks lifeless up there? Really lifeless up there?
@@ -1508,13 +1508,13 @@ Yeah, I do. I think that this particular method, it's very possible that this is
 Okay. Let's assume that's all true. How does SETI, which now uses radio receivers generally near the hydrogen frequency, looking for life somewhere out there, re-adapt everything and come up with equipment to look for what you're discussing right now. How do they do that?
 
 [01:57:48] Edward A. Dames:  
-Well, if you look at some of these orb photographs, orbs appear to be actually purposely getting in front of the camera, making themselves known. So if we set up, if we know what attracts them the most, and we set up cameras that are interactive rather than after the fact, because it's usually when we get film developed or we look at our charge-coupled or our camera, in retrospect we see these things. If we do this real time, we now have real time interaction with these orbs, which are vicarious, which are surrogates for the for an alien race.
+Well, if you look at some of these orb photographs, these orbs appear to be actually purposely getting in front of the camera, making themselves known. So if we set up, if we know what attracts them the most, and we set up cameras that are interactive rather than after the fact, because it's usually when we get film developed or we look at our charge-coupled or our camera, in retrospect we see these things. If we do this real time, we now have real time interaction with these orbs, which are vicarious, which are surrogates for the for an alien race.
 
 [01:58:25] Art Bell:  
 Are you suggesting they want to make contact? They're trying to make contact. They're trying to be seen.
 
 [01:58:30] Edward A. Dames:  
-Yes, that's what I'm suggesting. And once we know that, and we have real time, then we can let them determine what the language should be. Whether you know, like the dancing ball on those old tunes on the movies, you know, bouncing around, they could actually form out letters, do whatever they want. Actually, what?
+Yes, that's what I'm suggesting. And once we know that, and we have real time, then we can let them determine what the language should be. Whether you know, like the dancing ball on those old tunes on the movies, you know, bouncing around, they could actually form out letters or do whatever they want. Actually, what?
 
 [01:58:48] Art Bell:  
 Well, you remember Close Encounters of the Third Kind, right? Where they played octaves.
@@ -1904,7 +1904,7 @@ They have spirits which are different than souls.
 The spirit is different than a soul. All right. I guess I've- I can sort of- well, no, I can't understand that. In what way? Define the difference.
 
 [02:21:55] Edward A. Dames:  
-Hard to define. Let's see if I could use an analogy here. Yeah, maybe. In a radio transmitter, let's say you can have a piece of electrical equipment that does not give off RF energy, but it's very much alive, electricity flowing through it.
+Hard to define. Let's see if I could use an analogy here. Yeah, maybe. In a radio transmitter, let's say you can have a piece of electrical equipment that does not give off RF energy, but it's very much alive with electricity flowing through it.
 
 [02:22:16] Art Bell:  
 Yes.
@@ -2051,7 +2051,7 @@ Yes, I actually had some ghost stories, sort of, that I would like to talk about
 Well, we're not taking ghost stories right now, caller. I appreciate it, but what we're doing is instead talking broadly about what a ghost is, and I guess more like what it isn't, right, Ed?
 
 [02:27:25] Edward A. Dames:  
-Yeah, I have to point one thing out. There's so many mysteries about the mind, so many levels of consciousness that still remain a mystery. There are ghosts of living people. Are- it's a rare phenomenon.
+Yeah, I have to point one thing out. There's so many mysteries about the mind, and so many levels of consciousness that still remain a mystery. There are ghosts of living people. Are- it's a rare phenomenon.
 
 [02:27:37] Art Bell:  
 So they are, and they aren't ghosts. In other words, they're not the active consciousness and soul of what was. They're not that, but-
