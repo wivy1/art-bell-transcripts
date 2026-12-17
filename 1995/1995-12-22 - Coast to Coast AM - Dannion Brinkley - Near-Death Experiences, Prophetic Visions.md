@@ -538,7 +538,7 @@ You're listening to Coast to Coast AM here on Talk 102.
 [01:09:27] Unknown Speaker 9:  
 This hour of Art Bell was recorded for rebroadcast at this time. Please do not call.
 
-[01:09:44] Ross Mitchell:  
+[01:09:44] Ross Mitchell (recording):  
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:10:14] Art Bell:  
