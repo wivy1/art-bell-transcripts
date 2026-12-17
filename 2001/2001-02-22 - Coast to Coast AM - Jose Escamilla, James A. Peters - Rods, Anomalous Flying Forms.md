@@ -620,7 +620,7 @@ Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. Eas
 As sure as I know that I'm a creature of the night, I know that we share this world of ours with other creatures that you don't know anything about. Tonight is going to be a mind-expanding experience for you. If there are legitimate scientists out there of whatever discipline, then I suggest you open your minds a little crack further, and we will prove to you before the night is over that we share this planet with another life force. I don't know what they are. They're called rods. Jose Escamilla, who I believe is the discoverer of rods, calls them rods, and so probably he could have called them Escamillas, but he calls them rods. You can't see them, but occasionally, man, last hour who had smoked some pot said he saw them. But we have incontrovertible video and still photography tonight that will prove to you that in fact the rods are here. They are some kind of life form. They live in our atmosphere much as a fish lives in water, with some distinct differences. They may be intelligent or not. That's something we'll ask about. But one thing's for sure, they are here, and we've got the proof on the website right now. We're going to be discussing it, so I suggest you merge with us. The way you do that is go to `www.artbell.com`. If you have a computer, you go to click on program, and then tonight's guest info. You will see the name Jose Escamilla below it. You will see three links. The first of which says, "Photos and videos of rods." When you click on that, you will see a large number of very, very impressive still photographs of rods, and we're going to talk about those. And then you will see a whole bunch of RealVideo clips and MPEG video clips. And by the time you've made it through those, and we're going to talk about them singly here in a moment, if you don't believe as we believe, and I say we, as in Jose and myself, I don't often say that I think we've got incontrovertible evidence of something, but here I think we do. You don't hear me say that very frequently. This is an important program, and this is an important subject, and I would like some legitimate scientists to kind of move along with us through the night. You're welcome to do it as well. It will blow your mind. I have one listener who hates it when I say that, so I'm trying to use it as often as I can. Now, all of that is coming up, and information about Jose himself. But start up to the website right now and begin to get a look. We'll describe to you what you're seeing, although you probably don't need that. You'll be amazed at what you're seeing. To imagine that we coexist with another life form on the planet right now, and that they're all around you, possibly even going through you, right now. A whole other life form. That's kind of a revelation, isn't it? Now comes Jose Escamilla. By the way, folks, again, bear with me. I've got a. I'm getting a cold. It's been trying to get me now for four days. So just bear with me. Producer director Jose Escamilla has been editing film and video for over 17 years. Video productions in release nationwide include L.A. Gang Violence, a documentary about L.A. gangs, and Donny, the educational dinosaur, a cartoon series starring Ruth Buzzi. No kidding. Richard Moll, Swoosie Kurtz, Brenda Vaccaro, Kathy Ireland. No kidding. Ed Begley, Jr., Doctor Joyce Brothers, Tom Bosley, Carlos Palomino, and Nell Carter. Wow. There's too much to read here about Jose. He's 40 years old, born in Denver, Colorado, has a strong physical science background. He attended Texas A&M University as a geology major. After marrying and becoming a father, James joined the Medical Corps of the U.S. Army as a preventive medicine specialist, whose mission is the prevention of disease and non-battle-related injuries. Completed training at the top of his class as an honor graduate. Courses included entomology training for the capture, identification, and control of disease-carrying and venomous arthropods. Really, stationed at Fort Lewis, Washington, he completed the nuclear, biological, and chemical warfare course as the enlisted honor graduate and became the NBC noncommissioned officer NCO for his unit, which was the 105th Medical Detachment, 62nd Medical Group. Supported operations of the 1990 Team Spirit training maneuvers in Korea before he left active duty to be a single dad for his daughter after his split with his wife. Returned active duty for Operation Desert Shield. Eventually, was assigned to the Army Environmental Health Agency to support their engineering division as an engineering technician and industrial hygiene technician, and it just goes on and I've got pages and pages and pages of what this man has done. But I think perhaps his most significant work has been rods. That's what you're going to hear about tonight. Another life form that coexists with us on this planet, one that you cannot see. Well, tonight you're going to see it. It's on my website now, so you better get started up there right now. `www.artbell.com`. Click on guest information. Then let's see. Let me be sure I tell you correctly. Click on program first, and then click on tonight's guest info, and you will see Jose Escamilla's name. It says related info right below that. Click on photos and videos of rods, and then you'll be in the right place. Jose, welcome to the program.
 
 [00:51:18] Jose Escamilla:  
-Hey Art, it's good to be back, man.
+Hey, Art, it's good to be back, man.
 
 [00:51:19] Art Bell:  
 It's great to have you back, Jose. Where are you right now?
@@ -629,10 +629,10 @@ It's great to have you back, Jose. Where are you right now?
 I'm in Studio City, California.
 
 [00:51:25] Art Bell:  
-Studio City, California. All right. Where in your career? And you sent me a total of actually printed as three pages, Jose. Everything I was gonna or thinking of reading about you.
+Studio City, California. All right. Where in your career- and you sent me a total of, actually it printed as three pages, Jose, everything I was gonna- or thinking of reading about you.
 
 [00:51:36] Jose Escamilla:  
-Well,
+Well-
 
 [00:51:37] Art Bell:  
 There's a lot here.
@@ -641,13 +641,13 @@ There's a lot here.
 Well, you know, I must apologize, Art. I forgot to put, you know, the video production stuff and all the stuff that I've done as a producer-that's my stuff. The second part of the army and the marriage and all that-that's my partner, Jim Peters.
 
 [00:51:51] Art Bell:  
-Oh,
+Oh.
 
 [00:51:52] Jose Escamilla:  
 My partner in crime, man. He's the second Rod man that's here with me tonight.
 
 [00:51:55] Art Bell:  
-He-he's actually there with you tonight.
+He-he's actually there with you tonight?
 
 [00:51:58] Jose Escamilla:  
 Yeah, yeah. He's going to be on the show with me if you don't mind, man.
@@ -662,7 +662,7 @@ We're a team, man. We're the Rod team.
 The Rod team. All right.
 
 [00:52:06] Jose Escamilla:  
-Jim's the guy the right you know the guy that's done all the studies, man, environmental studies and things like that. So he's really helped me.
+Jim's the guy the right you know the guy that's done all the studies, man, environmental studies and things like that. So he's really helped me out.
 
 [00:52:12] Art Bell:  
 All right, James A. Peters. When did James get involved?
@@ -695,7 +695,7 @@ All right. Well, you had not mentioned to me James was going to be with us tonig
 All right. Well, he's here.
 
 [00:53:30] Art Bell:  
-I'm. I'm happy to have his input. How did you discover rods, Jose?
+I'm- I'm happy to have his input. How did you discover rods, Jose?
 
 [00:53:36] Jose Escamilla:  
 Well, right after the Northridge earthquake, I went back to Roswell, New Mexico. I grew up in New Mexico and grew up in Roswell, and I went back home to see my mom after the Northridge earthquake occurred here. And on March 5th, 1994, I had a UFO encounter. I videotaped 16 minutes of video that were shot about nine miles south of Roswell near the airbase, the former Walker Air Force Base. And after that, I went back on the 19th of March and was kind of just doing a little pseudo documentary of what I documented on the 5th of March. And on March 19th, I saw something that you know that flew right over me in the viewfinder. I saw it, and you can hear me say, "That's an insect. That's a bird. That's an insect." Well, when I looked at the stuff in slow motion, you know, as an editor, I look for things. Especially in those days, I was looking for UFOs. I saw this thing. It looked like a snake came from across the road and flew right over me, and it was what I thought was a misfilmed insect.
