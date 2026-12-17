@@ -393,7 +393,7 @@ Thank you.
 Okay. See you later. I would look for lightning to strike before you get it, but you can ask.
 
 [00:25:00] Art Bell (recording):  
-A West of the Rockies, you're on the air. Are you going to speak?
+West of the Rockies, you're on the air. Are you going to speak?
 
 [00:25:02] Caller 2 (Deborah) (recording):  
 Art.
