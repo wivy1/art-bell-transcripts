@@ -1894,17 +1894,14 @@ Technically without without
 [02:49:50] Art Bell:  
 Risk without
 
-[02:49:51] Unknown Speaker 29:  
-Without risk
-
-[02:49:52] Richard C. Hoagland:  
-With no problems.
+[02:49:51] Richard C. Hoagland:  
+Without risk, with no problems.
 
 [02:49:53] Art Bell:  
-And they're not doing
+And they're not doing it.
 
 [02:49:54] Richard C. Hoagland:  
-It. They're not doing it. At least that's what they're saying. They're not doing. In fact, I don't think anybody in their right mind would let this opportunity go by and not bring all those instruments to bear on extraordinary problems which have incredible implications. Even if you discount Van Flandern totally,
+They're not doing it. At least that's what they're saying. They're not doing. In fact, I don't think anybody in their right mind would let this opportunity go by and not bring all those instruments to bear on extraordinary problems which have incredible implications. Even if you discount Van Flandern totally,
 
 [02:50:14] Art Bell:  
 So then then, you think they're doing it, and we're not getting the data. Exactly.
@@ -1939,7 +1936,7 @@ Well, actually, I have new data. There's another data
 [02:51:06] Art Bell:  
 Point. All right, another data point. We shall get to shortly. If you would like Richard C. Hoagland's material, and a good starting point, I think would be the Monuments of Mars. or you would like a signed first edition? That is an autographed copy, first edition of my book, which is now only going to be available for a few more days. That's how fast it's, and the whole first printing is going to be gone. Either way, for Richard's materials or my new book, The Quickening, you can call 24 hours a day one eight hundred eight six four seven nine nine one. That's one eight hundred eight six four seven nine nine one. From the High Desert, this is CBC, the talk station, AM fifteen hundred
 
-[02:52:12] Unknown Speaker 30:  
+[02:52:12] Unknown Speaker 29:  
 KSTP.
 
 [02:52:29] Ross Mitchell:  
@@ -1954,7 +1951,7 @@ Bell.
 [02:53:12] Art Bell:  
 Good morning, everybody. Richard C. Hoagland is my guest, and this morning's program has not been, as as you can tell, a caller-driven program. We may get to a few calls here. I don't know. I've got something that I think Richard is going to very much enjoy in a moment,
 
-[02:53:31] Unknown Speaker 31:  
+[02:53:31] Unknown Speaker 30:  
 Or maybe not.
 
 [02:53:32] Art Bell:  
@@ -2253,7 +2250,7 @@ Yes.
 [03:08:08] Caller 5:  
 Okay. There's a super mall here. That has the Navy store here.
 
-[03:08:18] Unknown Speaker 32:  
+[03:08:18] Unknown Speaker 31:  
 Okay. Okay.
 
 [03:08:21] Caller 5:  
@@ -2277,7 +2274,7 @@ Exactly.
 [03:09:37] Caller 5:  
 You know what I'm talking about? Yeah. You know, and so it was just weird because I went in. She never looked up at me once, not even once. No eye contact. But I, I just decided to leave. But I, I said, well, can you tell me where the nearest bathroom is? Because I'm four months along, pregnant, you know, first I had to go to the bathroom at the wrong time. But she goes, yes. She goes, the closest one is right outside the doorway, down the hall, and to the right. So before, which is stupid, what I did is I did exactly what she said. But I went down this hallway in the mall, thinking you know it's just a hallway in the mall, never looking up to see what the hallway sign said above where I was going, right? I went down this hallway. I swear to you, this is a hundred percent true story. I have no reason to lie. I went down this hallway, which had cameras, you know, like cameras when you see in the malls, in the hallways. But then I took a left because then it did say down there that there was a bathroom, and I saw two huge rooms with cast iron like steel doors, and they said that there was there showers, shower rooms which I don't know why they have in the mall, but I'm just trying to everything I saw down there. Then I saw someone opening a door. I was a man dressed like she was, but it was a man. I mean he had this head set on too.
 
-[03:10:52] Unknown Speaker 32:  
+[03:10:52] Unknown Speaker 31:  
 Mm-hmm.
 
 [03:10:53] Caller 5:  
