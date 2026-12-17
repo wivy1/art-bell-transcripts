@@ -119,7 +119,7 @@ That's about it. It also it has just a vague resemblance to an Egyptian cartouch
 Yeah.
 
 [00:13:30] Jim Berkland:  
-Or they're stretched out like that. Now, if even if that's all there is and there is no third dimension, you don't see the classic third dimension here. That thing's 1,500 feet high, as they know from the stereo photographic got from the 1976 mission. And this looks like it's just you know a couple hundred feet high, just sand dunes. So also, but it does show this unusual pediment feature around it. This ring around it, which is the base of the face. But how was this formed? On the Earth, they might call it a laccolith, an intrusion from below that just domed up the land and then the inner part of it eroded away. There's no bedding revealing here. It, but it does make sense if we're only seeing one third of the data. If they had newspaper picture and they took away two thirds of the dots, you wouldn't have much.
+Or they're stretched out like that. Now, if even if that's all there is and there is no third dimension, you don't see the classic third dimension here. That thing's 1,500 feet high, as they know from the stereo photographs they got from the 1976 mission. And this looks like it's just you know a couple hundred feet high, just sand dunes. So also, but it does show this unusual pediment feature around it. This ring around it, which is the base of the face. But how was this formed? On the Earth, they might call it a laccolith, an intrusion from below that just domed up the land and then the inner part of it eroded away. There's no bedding revealing here. It, but it does make sense if we're only seeing one third of the data. If they had newspaper picture and they took away two thirds of the dots, you wouldn't have much.
 
 [00:14:29] Art Bell:  
 No, you wouldn't. Not, not, not anything recognizable.
@@ -173,7 +173,7 @@ To malinger is to shun your duty, to fail to do your duty, and I think that's mo
 You believe Doctor Malin, Michael Malin, has failed to do his duty?
 
 [00:17:02] Jim Berkland:  
-I do. Uh huh. He's the one that had complete control of the timing, the camera, the angles, and why were not these pictures as? This mission, let alone the one of 1976.
+I do. Uh huh. He's the one that had complete control of the timing, the camera, the angles, and why were not these pictures as finely tuned as the previous ones on this mission, let alone the one of 1976?
 
 [00:17:21] Art Bell:  
 Well, let me pin you in the corner. You don't have to answer this. Do you think, under the circumstances, that what we got was an accidental, poor resolution and rendition of the face on Mars, or do you think that it was an intentional?
@@ -857,7 +857,7 @@ Again, I'm back. Now, Richard Hoagland has made a very, very serious allegation.
 Sir Art, this tonight has the same sort of stimulating intellectual stimulation that discovering new minerals, new fossils, or new geologic formations has had in the past for me. This is going to be tough to go to sleep after this tonight.
 
 [01:03:33] Art Bell:  
-I understand. Believe me, I understand, Jim. Now, some people joined at midnight in the Los Angeles area. You, even before Richard Hoagland came on tonight, we had hour in which you virtually suggested the exact same thing with very strong words regarding the imaging from the face on Mars of the face on Mars. That I don't know if you said fraud.
+I understand. Believe me, I understand, Jim. Now, some people joined at midnight in the Los Angeles area. You, even before Richard Hoagland came on tonight, we had a full hour in which you virtually suggested the exact same thing with very strong words regarding the imaging from the face on Mars of the face on Mars. That I don't know if you said fraud.
 
 [01:04:02] Jim Berkland:  
 I did. Technological fraud. Technological travesty.
@@ -878,7 +878,7 @@ Play misty for me.
 Oh please.
 
 [01:04:29] Jim Berkland:  
-You know, been on your show before. Have been important for earthquakes, and with the generating a separate earthquake here, maybe a quake on Mars. But we started out on Good Friday, and that is exactly 34 years after the Good Friday earthquake in Alaska, the 8.5.
+You know, times I've been on your show before have been important for earthquakes, and with the generating a separate earthquake here, maybe a quake on Mars. But we started out on Good Friday, and that is exactly 34 years after the Good Friday earthquake in Alaska, the 8.5.
 
 [01:04:49] Art Bell:  
 Right.
@@ -992,7 +992,7 @@ See, that was my calculation. I did that about 15 years ago.
 Really?
 
 [01:12:44] Jim Berkland:  
-And hadn't heard come up with it, but I put it on my website, and I've talked about a section on El Nino and past earthquakes. I feel so strongly that by this end of this summer, we're going to have at least one six plus magnitude quake in California, based on all of these factors. This is a year in which we're having four cases of perigean spring tides, where the closest approach of the month of the moon is on the same day as the new or full moon. In this case, it's the new moon, and that's coming up on the twenty-sixth.
+And hadn't heard anybody else come up with it, but I put it on my website, and I've talked about a section on El Nino and past earthquakes. I feel so strongly that by this end of this summer, we're going to have at least one six plus magnitude quake in California, based on all of these factors. This is a year in which we're having four cases of perigean spring tides, where the closest approach of the month of the moon is on the same day as the new or full moon. In this case, it's the new moon, and that's coming up on the twenty-sixth.
 
 [01:13:17] Art Bell:  
 Got an article here from the Washington Post. You know what the headline is? It says fault runs through downtown L.A.
@@ -1316,7 +1316,7 @@ Yes.
 The last two things, and I'm not saying this as an absolute prediction, as part of it, but I'm starting to get some vague feelings about Portland, Oregon, and particularly this Sunday, April twelfth. I don't know if your guest has any feelings about that city or that day in particular.
 
 [01:36:30] Art Bell:  
-Well, I can tell you this: we're coming up on a full. I believe the full moon is going to be Saturday.
+Well, I can tell you this: we're coming up on a full moon. I believe the full moon is going to be Saturday.
 
 [01:36:36] Jim Berkland:  
 It's today.
@@ -1355,7 +1355,7 @@ Yes, yes. So, when the moon and the sun line up, you get the effect.
 Ah.
 
 [01:37:45] Jim Berkland:  
-This happens twice a month at the time of the new or full moon. But only once a month is the moon very close to the moon. Oh. I have my newsletter, physics, and my website and everything.
+This happens twice a month at the time of the new or full moon. But only once a month is the moon very close to the moon. Oh. I have my newsletter, *Syzygy*, and my website and everything.
 
 [01:37:55] Art Bell:  
 All right. Well, hold on. We've got to take a break here. Clock says we do. We'll be right back with Jim Berkland.
@@ -1433,7 +1433,7 @@ Lots of things. Unexpectedly, they may rise 15 or 10, 20 feet, or they may drop,
 Why does these water wells suddenly become inoperative in an earthquake?
 
 [01:44:51] Jim Berkland:  
-Well, it shuts off the aquifer. That happened in this very house I'm sitting. It fell in back in 1943, and it operated until 1980, and suddenly, with the Livermore earthquake that I mentioned, my cat came back with the power. The water well dried up. We couldn't. We had to quickly get the well driller to come out and buzz down a 450 foot. And I, of course, claimed as a casualty loss from the earthquake. And the IRS said, "No way." I said, "Well, this type of thing does happen associated with a lot of earthquakes. It's not that unusual." Well, maybe if some geologist would sign a statement along that line, I said, "I don't think that'll be too much trouble." And maybe it was. Yeah, it was legitimate. I did a little research paper, and the same thing happened with the Hatchby earthquake and the 1906 quake, and so.
+Well, it shuts off the aquifer. That happened in this very house I'm sitting. It fell in back in 1943, and it operated until 1980, and suddenly, with the Livermore earthquake that I mentioned, my cat came back with the power. The water well dried up. We couldn't. We had to quickly get the well driller to come out and buzz down a 450 foot. And I, of course, claimed as a casualty loss from the earthquake. And the IRS said, "No way." I said, "Well, this type of thing does happen associated with a lot of earthquakes. It's not that unusual." Well, maybe if some geologist would sign a statement along that line, I said, "I don't think that'll be too much trouble." And maybe it was. Yeah, it was legitimate. I did a little research paper, and the same thing happened with the Tehachapi earthquake and the 1906 quake, and so.
 
 [01:45:43] Art Bell:  
 Good for you. Good for you.
