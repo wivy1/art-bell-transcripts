@@ -1115,19 +1115,16 @@ We saw a video, and I got to tell you the explanation that the National Guard an
 Well, I think flares are the rough. You know, when you're down in Florida, it's swamp gas. When you're in the desert, it's got to be flares.
 
 [02:14:03] Robert Morning Sky:  
-I guess so. Would you believe we actually had a media person suggest that there was some sort of the equivalent of a desert swamp gas that might be causing
+I guess so. Would you believe we actually had a media person suggest that there was some sort of the equivalent of a desert swamp gas that might be causing this?
 
-[02:14:14] Caller 11 (Bill):  
-This? I
-
-[02:14:15] Robert Morning Sky:  
-Believe this. They actually went on the air and said this.
+[02:14:14] Robert Morning Sky:  
+I couldn't believe this. They actually went on the air and said this.
 
 [02:14:18] Caller 11 (Bill):  
-However, well, they can't resist.
+Well, they can't resist.
 
 [02:14:19] Robert Morning Sky:  
-One one of the prophecies, and we touched on it last time I was on your program. But one of the prophecies that may be disturbing suggests that we will see. The wording is very clear: warriors descending from the sky, and a second part or another part of the prophecy, I should say, suggests that we will see balls of light, silver balls of light descending in the west. And so, I I would suggest this indicates certainly some sort of visitation, and certainly the appearance of some sort of extraterrestrial with some sort of contact.
+However, one of the prophecies, and we touched on it last time I was on your program. But one of the prophecies that may be disturbing suggests that we will see. The wording is very clear: warriors descending from the sky, and a second part or another part of the prophecy, I should say, suggests that we will see balls of light, silver balls of light descending in the west. And so, I I would suggest this indicates certainly some sort of visitation, and certainly the appearance of some sort of extraterrestrial with some sort of contact.
 
 [02:14:56] Art Bell:  
 All right, first time caller line. You're on the air with Robert Morning Sky. Good morning.
