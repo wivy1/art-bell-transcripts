@@ -282,10 +282,10 @@ All right. Well, I've got I've got one for you, Ray. Stand by a second. I want y
 You know, as a matter of fact, I know the fellow who took that tape originally.
 
 [00:31:29] Art Bell:  
-Oh, you do? do. What can you tell us? What about it? What do
+Oh, you do? do. What can you tell us? What about it? What do you know?
 
 [00:31:33] Ray Crowe:  
-You know? He thinks it's very good. As a matter of fact, I've had other tapes come in. Two other tapes come in, and the sounds are very similar. There's another. Both these are from Oregon, but then I have another one from North California, and they're still very similar. I think they got an actual creature in there. I think it's a good tape.
+He thinks it's very good. As a matter of fact, I've had other tapes come in. Two other tapes come in, and the sounds are very similar. There's another. Both these are from Oregon, but then I have another one from North California, and they're still very similar. I think they got an actual creature in there. I think it's a good tape.
 
 [00:31:51] Art Bell:  
 Yeah, so do
@@ -487,7 +487,7 @@ Hi, our call from L.A.
 Yes, sir.
 
 [01:13:23] Caller 1:  
-Talk to you in a fast blast. I'm trying to go to ask if you ever had a station running in Florida, like Tampa or somewhere.
+I talked to you on a Fast Blast some time ago to ask if you ever had a station running in Florida, like Tampa or somewhere.
 
 [01:13:30] Art Bell:  
 Oh, we have a number of stations in Florida. Yes, the Tampa area. Yeah,
@@ -541,7 +541,7 @@ It's Charlie, liberal in California. You know, I never thought I'd be grateful t
 Actually, I think you're expressing your gratitude to Larry Pratt of Gun Owners of America.
 
 [01:16:14] Caller 2 (Charlie):  
-I think they've I think they've done a great job for their country. Let me tell you one thing. Even though a Papu can't, I'm going to basically destroy the Republican Party. I have to say that I consider myself to be an American first, and I think he hurt. I think his getting the nomination would hurt the country, and that's
+I think they've I think they've done a great job for their country. Let me tell you one thing. Even though Pat Buchanan would basically destroy the Republican Party, I have to say that I consider myself to be an American first, and I think he hurt. I think his getting the nomination would hurt the country, and that's
 
 [01:16:29] Art Bell:  
 Why. How?
