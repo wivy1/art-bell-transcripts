@@ -110,7 +110,7 @@ Well, it's from my father. My father was a very talented musically, and my mothe
 Wow!
 
 [00:14:37] Merle Haggard:  
-So I got some writing from her, and I got some music from my dad, and then all these things happened to me when I was very young, which allowed me to experience maybe some things that I would never have known about otherwise. My sister compares me to the Bible, I mean, it was like I had to go to or David, you know, I had to go, I had to be king, then I had to go to jail, or I had to go to jail and then be king, or something, in order to see both sides of the coin.
+So I got some writing from her, and I got some music from my dad, and then all these things happened to me when I was very young, which allowed me to experience maybe some things that I would never have known about otherwise. My sister compares me to Paul in the Bible. I mean, it was like I had to go to jail, or David, you know, I had to go, I had to be king, then I had to go to jail, or I had to go to jail and then be king, or something, in order to see both sides of the coin.
 
 [00:15:12] Art Bell:  
 Do you remember making any conscious decision? You know, sitting in jail, saying, "Not again," or did it happen a different way? I mean, did you just sort of get lucky?
@@ -386,16 +386,16 @@ It was isolation. It was actually where my life turned around. I never went back
 Really, you always sort of hear the opposite. And it is
 
 [00:36:52] Merle Haggard:  
-Now. It's there's a lot of racial things I understand that are in high spirited fashion going on there, like you know between the blacks and the Mexicans and the whites, and it's really bad now. You can't even speak to someone outside of your own race. It wasn't that way when
+Now. It's there's a lot of racial things I understand that are in high spirited fashion going on there, like you know between the blacks and the Mexicans and the whites, and it's really bad now. You can't even speak to someone outside of your own race. It wasn't that way when I was there.
 
 [00:37:12] Art Bell:  
-I was there. I wonder. You know, prison is like just a microcosm of society, and we're a little bit more polite about our racism out here, but it's still everywhere, and it's probably worse, not better. People, what is it with people anyway?
+I wonder. You know, prison is like just a microcosm of society, and we're a little bit more polite about our racism out here, but it's still everywhere, and it's probably worse, not better. People, what is it with people anyway?
 
 [00:37:25] Merle Haggard:  
-I don't know. I hate it. I'm not a racist. I believe everyone with the feathers flock together, but when they go to the waterhole, they all get along. It's true,
+I don't know. I hate it. I'm not a racist. I believe everyone with the feathers flock together, but when they go to the waterhole, they all get along.
 
 [00:38:06] Art Bell:  
-But what I can't figure out is why it's getting worse. I mean, we've got laws. The laws are all there. They say everybody's equal. Hiring practices, all that kind of stuff, but I believe the heart-you know-the hearts are getting worse.
+It's true, but what I can't figure out is why it's getting worse. I mean, we've got laws. The laws are all there. They say everybody's equal. Hiring practices, all that kind of stuff, but I believe the heart-you know-the hearts are getting worse.
 
 [00:38:21] Merle Haggard:  
 I really believe, Art, there is an increased endeavor from the dark side to make it to intensify satanic or the whatever represents the bad side. There's been some intensification of that here lately.
@@ -518,7 +518,7 @@ Well, I'll tell you what, I'm a pilot. I have a pilot's license. I've been a pil
 Sure.
 
 [00:56:38] Merle Haggard:  
-So, and in my half slumber, half state of slumber, I saw this light begin to fill the cockpit, and I thought, well, a car is going to pass us. And then I realized I was in an airplane. My son, brother, my nephew and I both turned around and we looked and we saw this enormous searchlight that just seemingly it was like upon us and then we realized that it wasn't even anywhere close yet. And for about ten minutes it came at us and then it just kind of seeming seemed to be about fifteen hundred feet above us. It shot over us at an enormous speed, and it's hard to see light when there's nothing for light to shine against. But the light was so bright we could see that light shining out into the darkness, but we couldn't tell what was behind it. It came directly over the top of the airplane.
+So, and in my half slumber, half state of slumber, I saw this light begin to fill the cockpit, and I thought, well, a car is going to pass us. And then I realized I was in an airplane. My son, or rather my nephew, was in the back seat, and he and I both turned around and we looked and we saw this enormous searchlight that just seemingly it was like upon us and then we realized that it wasn't even anywhere close yet. And for about ten minutes it came at us and then it just kind of seeming seemed to be about fifteen hundred feet above us. It shot over us at an enormous speed, and it's hard to see light when there's nothing for light to shine against. But the light was so bright we could see that light shining out into the darkness, but we couldn't tell what was behind it. It came directly over the top of the airplane.
 
 [00:57:41] Art Bell:  
 Yeah, it couldn't have been another aircraft conventional.
