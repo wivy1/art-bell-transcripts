@@ -1923,7 +1923,7 @@ Yeah, this is Tim from Clear Lake, Texas. Yes, sir.
 Texas, yes, sir.
 
 [01:51:15] Caller 24 (Tim):  
-Okay, well, golly, after hearing that, makes me feel a little more comfortable. I thought I was weird. The world's flying around all over the place. No, really, and just hearing you, wow, you got to have her on a special art. Anyway, I've had these experiences and these visions in ' 95. I've seen ' 96 this year. I've seen things in ' 97. I've seen things all over the news. I've been seeing these, and I've got a question you are about has anybody ever called you and plainly straight out said they've ever seen the guys the big guys with the big eyes?
+Okay, well, golly, after hearing that, makes me feel a little more comfortable. I thought I was weird. The world's flying around all over the place. No, really, and just hearing you, wow, you got to have her on a special art. Anyway, I've had these experiences and these visions in ' 95. I've seen ' 96 this year. I've seen things in ' 97. I've seen things all over the news. I've been seeing these, and I've got a question to you, Art, about: has anybody ever called you and plainly straight out said they've ever seen the guys the big guys with the big eyes?
 
 [01:51:55] Art Bell:  
 Of course, many people, sir, have have said that. And whether there is a relationship to what is in Egypt and what is on Mars, I don't know. I kind of have this feeling, Caroline. There is. I lean toward that. What what I can see on Mars the face, the artifacts, the pyramidal shapes they seem to have a relationship to what's here on Earth.
