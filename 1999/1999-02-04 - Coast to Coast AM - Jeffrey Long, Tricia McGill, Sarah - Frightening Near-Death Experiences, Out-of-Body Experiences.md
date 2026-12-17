@@ -669,7 +669,7 @@ Well, I spoke about it when I first came out and back to my body. I actually was
 [00:38:42] Art Bell:  
 That I can, Sarah. Hold on, we'll come right back to you and to Doctor Jeffrey Long and Tricia McGill as well. I'm Art Bell.
 
-[00:39:56] Ross Mitchell:  
+[00:39:56] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255 or call Art on the Wild Card Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:40:48] Art Bell:  
@@ -1860,7 +1860,7 @@ Well, an OBE, I think you can pretty much do whatever you want. In I've had two 
 [02:00:10] Art Bell:  
 Doctor, doctor, hold, hold. That's a good cliffhanger point. Anyway, we're at the top of the hour. We'll be right back.
 
-[02:00:50] Ross Mitchell:  
+[02:00:50] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:01:34] Art Bell:  
