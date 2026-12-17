@@ -263,7 +263,7 @@ Yeah, I'm sure a lot do, and it's because of lack of self awareness and ability 
 I wonder if it profoundly changes a lot of people to watch how they acted.
 
 [00:27:04] Mark Burnett:  
-I'm certain it does. If you saw a videotape of yourself for a day at work and saw reactions of other people to some of your stupid comments and the way you behave, it'd be far less likely to keep making those comments.
+I'm certain it does. If you saw a videotape of yourself for a day at work and saw reactions of other people to some of your stupid comments and the way you behave, you'd be far less likely to keep making those comments.
 
 [00:27:16] Art Bell:  
 I've had a lot of that. I mean, if you listen to audio tapes of the shows you do, you're going, "Oh God, what's that mean?" Now, those who are voted off in Survivor leave usually skinny, itching their legs with sores everywhere, and they look terrible. And I've always wondered, what's life for them? You never say much about what life's for those who are voted off. I mean, are they flown to some hotel somewhere and sort of catered to, or what's their life like while they're on the jury and waiting?
@@ -1170,7 +1170,7 @@ Tickling the tummy of the beast, huh, Howard?
 Well, it was pretty interesting. He said, "Well, go try it out." I went into his kitchen. I scanned a box of prunes.
 
 [01:48:21] Art Bell:  
-Oh, the whole the prune story, Howard. We'll be right back. Bottom of the hour. I'm Art Bell. Maybe that's what's coming next. You know, computer wars. We'll substitute human flesh and blood. We'll have our wars with computers instead. We'd be good at that.
+Oh, hold the prune story, Howard. We'll be right back. Bottom of the hour. I'm Art Bell. Maybe that's what's coming next. You know, computer wars. We'll substitute human flesh and blood. We'll have our wars with computers instead. We'd be good at that.
 
 [01:51:08] Art Bell:  
 Where are you going to go when you've gone too far? Maybe we've already gone too far with what we're doing. Anybody out there think about that? We're so dependent on the wires and now the very air around us and the information that flows. Do we tap into it and be part of it, or sign off on the Fourth Amendment and say, "No, I'll take, give me that latest PDA."
