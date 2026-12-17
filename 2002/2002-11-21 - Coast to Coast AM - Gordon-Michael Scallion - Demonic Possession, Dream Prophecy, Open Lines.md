@@ -1277,4 +1277,4 @@ Good night.
 Good night.
 
 [02:47:23] Art Bell:  
-For those nights from the high desert, I'm Art Bell. Good night. Bye.
+For this night, from the high desert, I'm Art Bell. Good night. Bye.
