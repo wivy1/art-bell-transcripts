@@ -14,7 +14,10 @@ Now everybody listen very closely because the numbers on the weekend are a littl
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:01] Art Bell:  
-That's what it is. Good morning, everybody. Top of the hour, Dr. Tess Gerritsen, who wrote a book called Gravity that you must go out and buy right away. I'm telling you, I know you guys. I know what you like, and I'm telling you, you're going to fall in love with this book. We'll be right back. All right, as promised, let us now and go see what's in the dark of night. First time caller line, you would be number one this night. How are you?
+That's what it is. Good morning, everybody. Top of the hour, Dr. Tess Gerritsen, who wrote a book called Gravity that you must go out and buy right away. I'm telling you, I know you guys. I know what you like, and I'm telling you, you're going to fall in love with this book. We'll be right back.
+
+[00:24:32] Art Bell:  
+All right, as promised, let us now and go see what's in the dark of night. First time caller line, you would be number one this night. How are you?
 
 [00:24:41] Caller 1 (Jason):  
 Pretty good, Art. How are you?
