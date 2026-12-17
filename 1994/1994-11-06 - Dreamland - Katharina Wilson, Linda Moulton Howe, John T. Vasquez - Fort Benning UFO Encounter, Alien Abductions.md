@@ -1135,7 +1135,7 @@ And my mother just out of the blue blurted out, "Well, your father was an alien.
 [01:31:53] Art Bell:  
 You know,
 
-[01:31:54] Unknown Speaker 1:  
+[01:31:54] Katharina Wilson:  
 Oh,
 
 [01:31:54] Katharina Wilson:  
@@ -1395,7 +1395,7 @@ All right. With reference to that child, which you said was yours, she asked, "D
 [01:46:09] Katharina Wilson:  
 I, with my experiences, most of it is most of this genetic manipulation. The pregnancies are artificially created. I did have an experience during which they told me that my baby was in the spindle phase, which is during the initial stages of cell, when the cell splits during mitosis.
 
-[01:46:35] Unknown Speaker 2:  
+[01:46:35] Unknown Speaker 1:  
 Yes.
 
 [01:46:36] Katharina Wilson:  
