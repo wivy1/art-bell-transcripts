@@ -794,13 +794,13 @@ You are evading my question.
 Well, okay, I'm getting to.
 
 [00:57:23] Art Bell:  
-What do you think the world would look like? Would there still be human beings? I if I'm listening to correctly between lines, I don't think you think there would be human beings there, do you?
+What do you think the world would look like? Would there still be human beings? I if I'm listening to you correctly between the lines, I don't think you think there would be human beings there, do you?
 
 [00:57:32] J. Richard Gott III:  
 Well, I'm not sure.
 
 [00:57:34] Art Bell:  
-Why don't they ask for best guess?
+Well, I only ask for your best guess.
 
 [00:57:36] J. Richard Gott III:  
 Yes. Well, I guess I'd err on the side of optimism and say yes at 200,000 years. If you ask me about a further time in the future, though, like you know, 7.8 million years in the future, then
@@ -1067,7 +1067,7 @@ Okay, okay, and so now the two mouths are desynchronized, you see, because you'v
 Right, I understand.
 
 [01:17:46] J. Richard Gott III:  
-So now you're on the year 3000 and six months, and you it's four light years back to Earth. You just travel the ordinary way back through at nearly the speed of light. You arrive a little more than four years later, and so now it's 2004 in six months, and you've arrived back home before you started. So it was these. What built the time machine was desynchronizing those wormhole mouths, and that was something you did in the year of 2000. And so prior to that,
+So now you're on the year 3000 and six months, and you it's four light years back to Earth. You just travel the ordinary way back through at nearly the speed of light. You arrive a little more than four years later, and so now it's 3004 and six months, and you've arrived back home before you started. So it was these. What built the time machine was desynchronizing those wormhole mouths, and that was something you did in the year of 3000. And so prior to that,
 
 [01:18:23] Art Bell:  
 Professor, professor, hold on, we'll be right back. This is Coast to Coast AM, top of the hour, coming up.
