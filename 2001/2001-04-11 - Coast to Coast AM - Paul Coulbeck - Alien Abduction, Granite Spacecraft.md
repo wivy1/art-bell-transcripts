@@ -833,7 +833,7 @@ Well, evidently these people actually they live in these craft.
 Sure.
 
 [01:09:04] Paul Coulbeck:  
-And as some people would have houses, they have different sites on different planets that they go to, and different meetings and reunions and gatherings and what did they call it? They it was they said it was kind the closest thing we had to the way they would get together was like a regatta.
+And as some people would have houses, they have different sites on different planets that they go to, and different meetings and reunions and gatherings and what did they call it? They... It was... They said it was kind of the closest thing we had to the way they would get together was like a regatta.
 
 [01:09:30] Art Bell:  
 A regatta. Did they say that?
@@ -854,7 +854,7 @@ Whole thing is odd, but that's all right. Klandon,
 Yes, it they live on. It's on like two universes away, kind of thing. They live across our universe, straight across it on the other side, and then on the other side of theirs. So that's how far they came.
 
 [01:10:14] Art Bell:  
-Mujo many light years, huh?
+Mucho many light years, huh?
 
 [01:10:15] Paul Coulbeck:  
 Yes.
@@ -911,7 +911,7 @@ I think they're talking about the Sphinx, and Stonehenge,
 Oh,
 
 [01:12:29] Paul Coulbeck:  
-And the pyramids, and what when things were really built and what they were really for.
+And the pyramids, and what... when things were really built and what they were really for.
 
 [01:12:35] Art Bell:  
 Yes. Well, in fact, those monuments approximate the kind of thing you saw, or not you? I'm sorry, but what Daniel Hammer saw in their craft, right? In a way, you talked about stone. You talked about granite.
@@ -947,7 +947,7 @@ Yes.
 And all, but you know what? In a way, we've got to jump ahead, and then we'll jump back if that's all right. Because we've got all of these photographs on the website, and people are probably going, "Huh? What? What is this? What are all these?" Now, how and why did Daniel get plans for a starship, a granite starship?
 
 [01:14:05] Paul Coulbeck:  
-Well, that's one of the things that they did when they had- when he was on board. They actually in his OBE state, I guess, out of body state. They shrank him down to atomic size and guided him through the workings of the energy frequency generator, the motor or the engine or the power or whatever you want to call it. This.
+Well, that's one of the things that they did when they had- when he was on board. They actually in his OBE state, I guess, out-of-body state, they shrank him down to atomic size and guided him through the workings of the energy frequency generator, the motor or the engine or the power or whatever you want to call it. This.
 
 [01:14:37] Art Bell:  
 You mean like so much Quaker State motor oil? He was running through the virtual engine of this craft.
@@ -962,7 +962,7 @@ Visions, so that he could understand,
 So that he could understand it,
 
 [01:15:33] Art Bell:  
-So that he could design one of these craft himself. He took that as the challenge.
+So that he could design one of these craft himself. He took that as the challenge?
 
 [01:15:38] Paul Coulbeck:  
 Yes.
@@ -971,7 +971,7 @@ Yes.
 And does Daniel Hammer seem to you to be otherwise? You know, other than being a little cranky, and a typical Canadian, you guys are a little different up there. Does he otherwise seem to be a pretty straightforward guy?
 
 [01:15:58] Paul Coulbeck:  
-Oh yes, he does. Oh yeah, he's your typical French Canadian, straight-up, honest, you know, straightforward guy. He'll tell you know where you stand right now.
+Oh yes, he does. Oh yeah, he's your typical French Canadian, straight-up, honest, you know, straightforward guy. He'll tell you, you know where you stand right now.
 
 [01:16:07] Art Bell:  
 Yep, with him, huh?
