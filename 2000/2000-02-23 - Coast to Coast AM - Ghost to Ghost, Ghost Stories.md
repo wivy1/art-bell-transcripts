@@ -79,7 +79,7 @@ WSYR. Mm-hmm. I live in a house where a lot of strange occurrences have happened
 Right.
 
 [00:27:26] Caller 2 (Mary Ann):  
-And we had my aunt and her husband owned it. She passed away. We bought it, and my father and mother each passed away in the house. Well, I've had two strange occurrences with my telephone. I'll tell you about one of them. 1989 in the fall, and I was sitting in my front parlor watching television. It was getting late, and so I turned the television off and laid down on the couch and covered up with a quilt. And I keep a light in my kitchen, which shines into my little dining room and then my parlor.
+And we had my aunt and her husband owned it. She passed away. We bought it, and my father and mother each passed away in the house. Well, I've had two strange occurrences with my telephone. I'll tell you about one of them. It was 1989 in the fall, and I was sitting in my front parlor watching television. It was getting late, and so I turned the television off and laid down on the couch and covered up with a quilt. And I keep a light in my kitchen, which shines into my little dining room and then my parlor.
 
 [00:27:57] Art Bell:  
 Sure.
@@ -103,7 +103,7 @@ And so I'm lying there very still because I figure maybe he can't see me and may
 Exactly what most people would do.
 
 [00:28:34] Caller 2 (Mary Ann):  
-Right, and he's talking on the phone. I'm hearing saying, "Oh yes, I've got to get that done. I've got a lot of work to do." And he's going on and on about work, but I couldn't catch what he was talking about. And he was a oh, a young man, probably in his thirties, and he had a baseball cap on.
+Right, and he's talking on the phone. I'm hearing him saying, "Oh yes, I've got to get that done. I've got a lot of work to do." And he's going on and on about work, but I couldn't catch what he was talking about. And he was a oh, a young man, probably in his thirties, and he had a baseball cap on.
 
 [00:28:50] Art Bell:  
 So, in other words, he was talking as though he were speaking on the phone in in his house.
@@ -256,7 +256,7 @@ Well, I do believe my mother is still around because we. When my aunt came in on
 Yes.
 
 [00:34:22] Caller 2 (Mary Ann):  
-And my aunt said to me, Marian, can't you smell that? And I said, smells like spaghetti sauce. You see your mother. Your mother cooking sauce.
+And my aunt said to me, Marian, can't you smell that? And I said, "It smells like spaghetti sauce." She said, "It's your mother. It's your mother cooking sauce."
 
 [00:34:31] Art Bell:  
 And do you still live in that house?
@@ -328,7 +328,7 @@ Yes. Yes. You know, I'll tell you when my, which I believe is my mother in the h
 Oh.
 
 [00:36:05] Caller 2 (Mary Ann):  
-And we could not find out who the house was insured by because I would I would help her pay the insurance, but I didn't know who was insured by.
+And we could not find out who the house was insured by because I would I would help her pay the insurance, but I didn't know who it was insured by.
 
 [00:36:13] Art Bell:  
 Right.
@@ -586,10 +586,10 @@ I know. I mean, I just, you know, the guy called me. Did you happen to hear the 
 No.
 
 [00:51:45] Art Bell:  
-Oh, you didn't hear the okay. The guy called and said, " Art, you're not going to believe this. You know, I know you're going doing Ghost to Ghost tomorrow night, and I must be honest with you. I really didn't believe it. I mean, an evil entity between the two Democrat candidates in a debate-something that could be seen live on TV. I didn't believe it. But none
+Oh, you didn't hear the okay. The guy called and said, " Art, you're not going to believe this. You know, I know you're going doing Ghost to Ghost tomorrow night, and I must be honest with you. I really didn't believe it. I mean, an evil entity between the two Democrat candidates in a debate-something that could be seen live on TV. I didn't believe it.
 
 [00:52:06] Caller 5 (George):  
-Of the networks reported this, right?
+But none of the networks reported this, right?
 
 [00:52:10] Art Bell:  
 No, are you kidding? Give me a break. Do you honestly think they would report this kind of thing? The only place you're going to hear about that is here.
@@ -657,7 +657,7 @@ You can imagine-you know-here we are, putzing along a little Volkswagen, and I j
 So you're thinking you got to drive back by this ghost?
 
 [00:55:42] Caller 5 (George):  
-Oh, geez, we were scared out of our wits. So, anyways, we got to this motel, and fortunately, the guy still had a room available. And since we got in door in the room, we just locked the door and put chairs against the wall. And I was an experience.
+Oh, geez, we were scared out of our wits. So, anyways, we got to this motel, and fortunately, the guy still had a room available. And as soon as we got in the room, we just locked the door and put chairs against the wall. And I was an experience.
 
 [00:55:59] Art Bell:  
 The rest of the night was uneventful.
@@ -723,10 +723,10 @@ Absolutely not. And there was, there's no other speakers. The speakers were righ
 The voice is coming from where?
 
 [00:57:33] Caller 6 (Tony):  
-The living room, about twenty feet away. We both walked into the living room. Nobody
+The living room, about twenty feet away. We both walked into the living room.
 
 [00:57:38] Art Bell:  
-Else was supposed to be home.
+Nobody else was supposed to be at home?
 
 [00:57:39] Caller 6 (Tony):  
 No. You walked into into the living room, and there was the voice, as clear as a bell. Nobody. Nobody. Just a voice. Just a voice. Nothing else there.
