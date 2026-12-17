@@ -620,10 +620,10 @@ Okay, here you. All right. Oh, you can't do it right now. Oh, the scanner's not 
 Oh.
 
 [00:30:30] Cynthia L. Turnage:  
-We don't have software loaded on. See, we've been having computer problems. He just had to rebuild my computer. He knows how to do stuff like that. He's my husband's a genius. I mean, kind of like Nikola Tesla.
+We don't have software loaded on. See, we've been having computer problems. He just had to rebuild my computer. He knows how to do stuff like that. My husband's a genius. I mean, kind of like Nikola Tesla.
 
 [00:30:41] Art Bell:  
-Well, too bad because gee, I would just dearly love to get some of these photographs. Let me ask you this. I want to send you some. Okay, here we go. That's right. That's right. That's you have negatives.
+Well, too bad. Gee, I would just dearly love to get some of these photographs. Let me ask you this. I want to send you some. Okay, here we go. That's right. That's right. That's you have negatives.
 
 [00:30:52] Cynthia L. Turnage:  
 Oh yeah.
@@ -854,7 +854,7 @@ Well, okay, my husband is working on that right now. It's on one of those old re
 Right.
 
 [00:42:35] Cynthia L. Turnage:  
-I think he did fix it, and he's been listening to it. But it's a there's a lot of long, boring stuff you have to listen to before you get to the good part.
+I think he did fix it, and he's been listening to it. But there's a lot of long, boring stuff you have to listen to before you get to the good part.
 
 [00:42:43] Art Bell:  
 I see.
@@ -1448,13 +1448,13 @@ And I just hope that you know, I have read some of some excerpts of Zecharia Sit
 Yeah, actually, a lot of what she is saying, Zecharia Sitchin, it comes from Sitchin. There's no question about it.
 
 [01:14:15] Caller 6:  
-Oh yeah, and well, I've listened to Zecharia. I've heard him talk in person, and it's always it's quite a study of all of his. But the only thing that I got to say, I commend her at it. And anybody who calls in who don't have the research that she has and says, well, she's wrong, I wish they just ask her an intelligent question so we can learn something.
+Oh yeah, and well, I've listened to Zecharia. I've heard him talk in person, and it's always it's quite a study of all of his. But the only thing that I got to say, I commend her at it. And anybody who calls in who don't have the research that she has and says, well, she's wrong, I wish they'd just ask her an intelligent question so we can learn something.
 
 [01:14:37] Art Bell:  
 Well, why don't you do that?
 
 [01:14:38] Caller 6:  
-Well, I just really don't. Everything that she says, I have to agree with. The dark side of the moon, and matter of fact, there was a guy. Even the trees and the landscape. I would. No, no, I would. There was a guy that I listened to talk quite a long time ago at the library out there in West Charleston, Doctor Stranges. I don't know if you ever heard of him.
+Well, I just really don't. Everything that she says, I have to agree with. The dark side of the moon, and matter of fact, there was a guy. Even the trees and the landscape. I would. No, no, I would. There was a guy that I listened to talk quite a long time ago at the library out there in West Charleston, Doctor Stranges. I don't know if you've ever heard of him.
 
 [01:15:02] Art Bell:  
 Oh yes, I've interviewed him.
