@@ -1016,7 +1016,7 @@ I wonder if perhaps there was water on the other side.
 It could be.
 
 [01:14:28] Art Bell:  
-In other words, we've all speculated. I think that when you die, you may move into a different dimension. So many good physicists believe that the other dimension is just that far away, you know, holding my fingers very close to us. And so perhaps there was water.
+In other words, we've all speculated. I think that when you die, you may move into a different dimension. So many good physicists believe that the other dimension is just that far away, you know, holding my fingers very close, very close to us. And so perhaps there was water.
 
 [01:14:50] Barbara McBeath:  
 Yes, and but I, you know, we both, both me and her, heard the sound of water when she stepped into this, you know.
@@ -1043,7 +1043,7 @@ All right. Well, actually, this next one is a little bit different from anything
 Yeah. Oh, yes. That's right.
 
 [01:15:27] Brendan Cook:  
-And this, you know, we got a wonderful response from it. And unfortunately, we could only put a few onto this CD. But this was from a man named Brian. He had lived in Maine, and he had heard us on the show and decided to go out and try it. And he had just went to his local cemetery, and picked up this voice, which it sounds to me like it's saying store, but there seems to be another word before that. But when he had edited the wave file, he cut it off, so I don't know if that first part was a ghost voice or just the store was a ghost voice. But what you're going to be listening for is the word store.
+And this, you know, we got a wonderful response from it. And unfortunately, we could only put a few onto this CD. But this was from a man named Brian. He had lived in Maine, and he had heard us on the show and decided to go out and try it. And he had just went to his local cemetery, and picked up this voice, which it sounds to me like it's saying store, but there seems to be another word before that. But when he had edited the WAV file, he cut it off, so I don't know if that first part was a ghost voice or just the store was a ghost voice. But what you're going to be listening for is the word store.
 
 [01:16:06] Art Bell:  
 Okay. Ah, here we go. Ah, that's quite clear. It simply says store. Did they when they send these to you, do they specify in what manner they did them?
@@ -2549,7 +2549,7 @@ Uh-huh.
 Get a little bit creeped out, you know.
 
 [02:32:06] Barbara McBeath:  
-But have a tape recorder with you?
+But do you have a tape recorder with you?
 
 [02:32:10] Caller 16:  
 No.
@@ -2600,7 +2600,7 @@ Good morning. Hi. At the bottom of the hour, you had a gentleman call, and he wa
 Oh, that's right. I meant to go back to that. What we call shadow people.
 
 [02:33:04] Caller 17:  
-No, wait, wait, wait. One second. Because a lot of these aren't really shadow type people. They either have black cowl on, or they have those hats that almost look like miniature Zorro hats. But they're not really fuzzy. They're pretty distinct. I guess they fall into the category. Anyway, could they comment on that, please?
+No, wait, wait, wait. One second. Because a lot of these aren't really shadow type people. They either have black cowls on, or they have those hats that almost look like miniature Zorro hats. But they're not really fuzzy. They're pretty distinct. I guess they fall into the category. Anyway, could they comment on that, please?
 
 [02:33:21] Art Bell:  
 Yes, of course.
