@@ -4,9 +4,10 @@
 **Guest:** John Anthony West  
 **Topics:** Alien Autopsy Film, Ancient Egypt, Sphinx Dating  
 
-[00:00:00] Art Bell:  
+[00:00:00] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:26] Art Bell:  
 Good evening, another Sunday, another Dreamland. It's going to be a good one. Linda Moulton Howe is still in Britain. She's got new information on the Santilli film, the one to be repeated, I might add, with new footage here in the USA tomorrow night. The one that purports to be of an alien. In the show, we say examination, autopsy, shredding. Very nearly. It's serious stuff, and she'll have a new report for us as well as a guest herself. That will be followed by John Anthony West, who is not an archaeologist but an Egyptologist, and we've got all kinds of fascinating things to talk with him about. And so it's going to be a very, very interesting Dreamland, as would be the case with our newest affiliate, KVEG in Las Vegas. Last minute apparent technical difficulties are going to present - prevent them from airing the program this week, but trust me, it will be on as should be next week. So there you've got it, and we'll get onto it all in a moment.
 
 I want to remind my audience of two very very important things. One is our deadline for subscription to the newsletter. The deadline for ordering that newsletter is midnight Pacific time tonight, or when this program goes off the air. You don't - so that's it. I mean, if you want it, you've got to begin dialing now, and you've got to get through by the end of the program to order the newsletter. Simply call 1-800-917-4278, 1-800-917-4278.
