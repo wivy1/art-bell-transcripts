@@ -8,7 +8,7 @@
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:00:40] Art Bell:  
-It is. Good morning, everybody. I'm Art Bell from the High Desert to the Nation. This is Coast to Coast AM, the granddaddy of ham radio. Coming up, the irrepressible Wayne Green. We'll tell you all about him in just a moment.
+It is. Good morning, everybody. I'm Art Bell from the High Desert to the Nation. This is Coast to Coast AM. The granddaddy of ham radio coming up, the irrepressible Wayne Green. We'll tell you all about him in just a moment.
 
 [00:01:04] Art Bell:  
 All the way from New Hampshire, getting up early, the great grandfather of ham radio, a man who probably sent the first signals with sparks, a man who has been a supporter and honorary member of the American Radio Relay League Board of Directors nearly since day one, owner and publisher of QST magazine. It's Wayne Green.
