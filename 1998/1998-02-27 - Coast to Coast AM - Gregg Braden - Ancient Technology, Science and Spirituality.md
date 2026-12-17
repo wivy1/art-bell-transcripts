@@ -527,7 +527,7 @@ You know, they went up on the shuttles for testing, and once they were testing, 
 And that too is another discussion, and maybe we'll have it. We're at the top of the hour. I'm Art Bell. Gregg Braden is my guest, and this, of course, is Coast to Coast AM.
 
 [00:40:29] Ross Mitchell:  
-Kingdom of Nye, Coast to Coast AM continues with Art Bell.
+From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [00:40:35] Art Bell:  
 Once again, here's Gregg Braden. Gregg, I'm here. All right. I guess we're going to backtrack a little bit. And regardless of, and by the way, I want to say one more thing. Having said everything I said last hour to you, I am still in favor, regardless of what I think the consequences are going to be, of plowing ahead and learning the truth, no matter what the truth may turn out to be.
