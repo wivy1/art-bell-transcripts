@@ -3546,7 +3546,7 @@ You were talking about.
 [02:47:56] Art Bell:  
 How do you think? How do you think drugs get here? Across the borders.
 
-[02:47:59] Unknown Speaker 5:  
+[02:47:59] Art Bell:  
 How do you think drugs,
 
 [02:47:59] Caller 49:  
