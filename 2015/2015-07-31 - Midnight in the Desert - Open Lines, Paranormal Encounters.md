@@ -44,7 +44,7 @@ And if you're overseas, if you're outside the country, anywhere else in the worl
 
 Oh, by the way, I was on air with Tom Leykis for about an hour earlier today. That was pretty cool and fun, and you know we talked about radio and we had a good time. Now it's our turn. We're gonna have a good time with you. Any sort of paranormal event that you want to tell us all about, maybe freak us out a little bit. That's tonight. That's now. On Midnight in the Desert.
 
-[00:13:39] Ross Mitchell:  
+[00:13:39] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:13:54] Art Bell:  
@@ -856,7 +856,7 @@ Yeah, I'm doing great now. Better than I have been in 17 years. So it's somethin
 [00:52:37] Art Bell:  
 It certainly is. All right, thank you very much. Text frequency treatments. I've got a bad back. Maybe I'll ship you my cell number.
 
-[00:54:38] Ross Mitchell:  
+[00:54:38] Ross Mitchell (recording):  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:54:46] Art Bell:  
