@@ -322,7 +322,7 @@ Exactly.
 [01:00:21] Art Bell:  
 All right, hold on. We're at the bottom of the hour. We'll be right back. Nuclear physicist Stanton Friedman is my guest. He's in New Brunswick. I'm in the high desert, in an area near that called Dreamland. This is a program called Dreamland.
 
-[01:00:44] KSTP Station ID:  
+[01:00:44] KSTP Station ID (recording):  
 The talk station, AM 1500 KSTP. AM 1500 KSTP.
 
 [01:01:08] Ross Mitchell (recording):  
