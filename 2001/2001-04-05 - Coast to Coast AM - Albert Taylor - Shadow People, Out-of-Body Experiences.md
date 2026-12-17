@@ -861,7 +861,13 @@ Where in England?
 In the south part, in Hampshire.
 
 [00:59:04] Art Bell:  
-Okay. Hello. Yes. Hello.
+Okay.
+
+[00:59:05] Albert Taylor:  
+Hello.
+
+[00:59:05] Art Bell:  
+Yes. Hello.
 
 [00:59:06] Caller 3 (Brenna):  
 Hi. I had a question about what I think might have been an out-of-body experience one time.
