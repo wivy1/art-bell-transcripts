@@ -342,10 +342,10 @@ And I didn't talk about that in public until for for five years until we publish
 All right, hold it right there, Richard. Relax for a few minutes. We'll get back to you. Since you mentioned Memphis, of course I have an affiliate right there in Memphis, a WMC, the mighty WMC, and I would like to invite anybody who attended that particular talk to give us a call right now at 1-800-825-5033. If everybody else would be so kind as to hold off, 1-800-825-5033. If you happen to be one of the people that were in the audience there in Memphis, that would be a useful bit of input to get from you as we continue this morning with Richard C. Hoagland, science advisor to Walter Cronkite, Angstrom Science Award winner. There'll be more coming up next. Stay right there.
 
 [00:38:42] Ross Mitchell:  
-Calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:39:06] Art Bell:  
-Here again, Art Bell. Once again, here I am. My guest, as promised, is Richard C. Hoagland, Angstrom Science Award winner, science advisor to Walter Cronkite, advisor to NASA, and because of recent events, so many of them, we decided to have him back, and he is here this morning. Tomorrow night, Apollo fourteen astronaut, the man who walked on the moon, Doctor Edgar Mitchell, is going to be here. So it should be an interesting double shot. Now going back to Richard C. Hoagland, but first this little bit of email. Richard will like this.
+Once again, here I am. My guest, as promised, is Richard C. Hoagland, Angstrom Science Award winner, science advisor to Walter Cronkite, advisor to NASA, and because of recent events, so many of them, we decided to have him back, and he is here this morning. Tomorrow night, Apollo fourteen astronaut, the man who walked on the moon, Doctor Edgar Mitchell, is going to be here. So it should be an interesting double shot. Now going back to Richard C. Hoagland, but first this little bit of email. Richard will like this.
 
 “Hi, Art. After hearing Richard C. Hoagland explain that because of hyperdimensional physics, 19.5 degrees latitude on a planet, any planet, has special qualities, an article in the current issue of Aviation Week and Space Technology caught my eye. The article concerns Project Pathfinder, which is going to land on Mars and send out a rover to explore the surface. Guess where they're sending it? That's right. It'll land at 19.5 degrees north latitude on Mars. Quote: The landing site is an oval area located in an outflow channel near the mouth of the is it Ares Vallis, 19.5 degrees north, 32.8 degrees west. The site was selected for its position near the equator, which provides a higher level of solar energy, and for its relatively low elevation. The elevation requirement necessary to provide sufficient time for the 24 foot diameter parachute to slow the entry vehicle to terminal velocity, and to give the radar altimeter time to acquire the surface and begin making readings.” Would you please ask Richard C. Hoagland about this, Richard?
 
@@ -706,7 +706,7 @@ All right, hold it right there, Richard. We'll be right back to you, my guest, o
 This is CBC.
 
 [00:58:42] Ross Mitchell:  
-Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network,
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:59:03] Art Bell:  
 Raging through the night time with live talk radio, and you can thank the radio station you're listening to right now, instead of recycling, regurgitating, relentlessly old repeats of stuff that happened in some other time. So, good morning. Back to Richard in a moment. Richard, here is yet another young man in Memphis, Tennessee, asking ye shall receive. What is your your first name, please?
@@ -2140,22 +2140,19 @@ Yes, yes. Is it? You know, Mr. Hoagland, when you spoke, it was in the previous 
 All right, sir. Well, we really.
 
 [02:24:54] Caller 5:  
-Okay, just just just just just bear with me, just very quickly. Very quickly. Other callers, I have tried to call in. Yes, go
+Okay, just bear with me, just very quickly. Very quickly. Other callers, I have tried to call in. Yes.
 
 [02:25:00] Art Bell:  
-Ahead,
-
-[02:25:00] Unknown Speaker 6:  
-Go
+Go ahead.
 
 [02:25:00] Richard C. Hoagland:  
-Ahead,
+Go ahead.
 
 [02:25:00] Caller 5:  
 Go ahead. Yes, Sir. Thank you. Is that?
 
 [02:25:02] Caller 5:  
-Is one one other quick quote is that a foolboard style only knows all at once, but a wise man holds his tongue. Therefore, in listening to your program, you have done so. See, and that by golly, at this time there is certainly time that, like you said, we're ready.
+Is one other quick quote is that a fool blurts out all he knows all at once, but a wise man holds his tongue. Therefore, in listening to your program, you have done so. See, and that by golly, at this time there is certainly time that, like you said, we're ready.
 
 [02:25:23] Art Bell:  
 All right, sir. I appreciate the call. There is another kind of tyranny, though, Richard, and another kind of censorship. even in our supposed free society today, there is a censorship of omission, and there is a tyranny of inaccurate information. So while we have personal freedoms as the world may never have known before, I don't know what good they do you without without information, without real good information. You you have no direction to go, but in a circle.
@@ -2339,11 +2336,11 @@ Okay.
 [02:34:15] Art Bell:  
 We'll take the sun up a little further on the east coast. Stay right where you are. You're listening to the CBC Radio Network, the American CBC Radio Network. We'll be right back.
 
-[02:35:04] Unknown Speaker 7:  
-Come on, wake up out there! Don't touch that dial. Art Bell is taking
+[02:35:04] Unknown Speaker 6:  
+Come on, wake up out there! Don't touch that dial.
 
 [02:35:15] Ross Mitchell:  
-Taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:35:38] Art Bell:  
 Once again, here I am reminding you. At any point outside the U.S., Canada, and Mexico, you can call us toll free internationally by getting hold of your AT and T Direct Access number or the AT and T operator, and then calling 800-893-0903. That's 800-893-0903. Now back to Richard C. Hoagland. Hi,
@@ -2492,7 +2489,7 @@ No, no kidding.
 [02:41:36] Caller 8 (Paul):  
 No, and I guest starred in the title role of a Ray Bradbury theater episode entitled, appropriately enough, The Martian.
 
-[02:41:43] Unknown Speaker 8:  
+[02:41:43] Unknown Speaker 7:  
 Marvelous.
 
 [02:41:44] Caller 8 (Paul):  
