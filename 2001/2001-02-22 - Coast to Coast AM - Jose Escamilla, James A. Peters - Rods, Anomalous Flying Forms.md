@@ -1052,7 +1052,7 @@ Yeah.
 Otherwise, to a rod, we're almost an inanimate object.
 
 [01:14:01] Jose Escamilla:  
-Yeah, we're like a big monolith that it's circling around, or something. You know, you we have a shot that's called free falling with a rod. It's an MPEG video towards the bottom of the page. That one is one of the most incredible shots of a rod ever. It was taken by Fox Television and Channel Thirteen.
+Yeah, we're like a big monolith that it's circling around, or something. You know, you... we have a shot that's called "Free Falling with a Rod." It's an MPEG video towards the bottom of the page. That one is one of the most incredible shots of a rod ever. It was taken by Fox Television and Channel Thirteen.
 
 [01:14:18] Art Bell:  
 Well, see now you're going to make me jump all around.
@@ -1064,7 +1064,7 @@ I'm sorry, but that's right.
 Which one?
 
 [01:14:22] Jose Escamilla:  
-It's called Man. Let me see. Free falling with a rod.
+It's called... man, let me see. "Free Falling with a Rod."
 
 [01:14:26] Art Bell:  
 All right. It's an MPEG video, so I'm going to have to bring that up.
@@ -1082,7 +1082,7 @@ The guy's falling straight down. As you see in the background, the camera is fol
 All right, hold on. I just finally got loaded here, so I think I can watch it now.
 
 [01:15:04] Jose Escamilla:  
-The most incredible shot. That's the most incredible shot we have yet of a rod, and that was taken by Fox Television. It was used by Channel Thirteen News recently.
+The most incredible shot. That's the most incredible shot we have yet of a rod. And that was taken by Fox Television. It was used by Channel 13 News recently.
 
 [01:15:12] Art Bell:  
 All right, I'm buffering. I think we're starting to get challenged for bandwidth. I could be wrong, but it's taking a while to buffer here. I really want to see this.
@@ -1100,7 +1100,7 @@ Underneath.
 Under- let me see this one more time here. Underneath him, huh?
 
 [01:15:31] Jose Escamilla:  
-Uh huh. And you see where the emblem is for the Channel Thirteen News? Right around there, it makes a U turn and goes back where it came from. But you have to see the picture. The guy and the camera is tilting straight down. Everything's a blur in the background. Both the rod and you know the jumper are in focus. But the thing is, the guy's going straight down. The rod is falling straight down with him, yet traveling in a path makes a U turn and goes back.
+Uh huh. And you see where the emblem is for the Channel Thirteen News? Right around there, it makes a U-turn and goes back where it came from. But you have to see the picture. The guy and the camera is tilting straight down. Everything's a blur in the background. Both the rod and, you know, the jumper are in focus. But the thing is, the guy's going straight down. The rod is falling straight down with him, yet traveling in a path, makes a U-turn and goes back.
 
 [01:15:58] Art Bell:  
 Okay.
@@ -1109,7 +1109,7 @@ Okay.
 There is no creature in the world that can do that.
 
 [01:16:00] Art Bell:  
-To you, what does that? What kind of interaction does that mean? The rod is doing? Is it being? Is it being playful? Is it just being curious that something else is moving very fast in this case?
+To you, what does that... What kind of interaction does that mean the rod is doing? Is it being... Is it being playful? Is it just being curious that something else is moving very fast in this case?
 
 [01:16:12] Jose Escamilla:  
 I think it's probably showing off for the cameras and saying, "Look what I can do!" Ah, I'm serious. That's the most incredible shot ever of a rod.
