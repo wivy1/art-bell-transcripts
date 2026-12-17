@@ -17,7 +17,7 @@ Now, I don't know whether I should be telling you about this or not because I do
 
 Well, it may be, you know how I've always said that I believe that cloning is about to either take place or has already done so. This is a pretty interesting story, and it comes from a Dubai, you know where Dubai is, right? A woman taking part in a controversial human cloning program for infertile couples is now eight weeks pregnant, according to Dr. Severino Antinori, the well-known Italian doctor involved in the cloning project banned in his home country, and of course here in the USA, speaking on his flying visit to the UAE, that would be Dubai, to lecture at the conference on future of genetic engineering and debate on cloning programs throughout the world. He revealed, quote, "Our project is at a very advanced stage. One woman among the thousands of infertile couples in the program is eight weeks pregnant." He was replying to a question on the status of his project, which he had outlined last year, along with another doctor, a Kentucky-based infertility expert. He refused to reveal the country from which the woman comes. I said we have about 5,000 infertile couples in the project now. So not having to read between the lines here, it would appear as though the first public clone is on the way in the cooker. And I wonder what you all think about that fact. In other words, it was inevitable. I knew it. You knew it. Everybody knew the clones were coming. But now, in less than nine months, one of them is going to be here. Maybe it'll just be a sort of a happy, normal child. But I have severe reservations. Severe reservations.
 
-Well, here's a cheery little story, entitled "As from `ABCNews.com`." Polluted coastline. Check this out. Nearly half of all the waters off the coast of the United States, that would be everywhere, folks. East coast, west coast, everywhere. Gulf. Nearly half of all waters in the U.S. are so damaged that they cannot fully support aquatic life. For instance, more clams once came from the Great South Bay on New York's Long Island than any other place in the U.S. But the harvest has deteriorated steadily since 1976. Certain clamming areas now are closed after rain because of runoff. EPA gave poor marks to the Northeast and Great Lakes. The worst coastal waters, it said, were in the Gulf of Mexico, where in some places there is no fishing at all. Best marks went to the waters off the Southeast and West coasts, but those were graded only as fair. So, in other words, half of all our coastline is polluted to the degree that, so damaged, they cannot fully support aquatic life anymore. Now it seems to me that ought to be a pretty big bell going off. This one is not, of course, from Mother Nature. This is not some long cyclic thing that occurs. This is all of us. You know what we're dumping into the oceans, one way or the other, either directly or indirectly. You know, most things make their way to the ocean, right? And so the hand man directly is involved here. You think about that. Half our entire coastlines can no longer fully support aquatic life, and that's from us. That's not from some mysterious new bug or algae or bloom or whatever. That's just from us. Something to think about. East of the Rockies, you're on the air. Good morning.
+Well, here's a cheery little story, entitled "As from `ABCNews.com`." Polluted coastline. Check this out. Nearly half of all the waters off the coast of the United States, that would be everywhere, folks. East coast, west coast, everywhere. Gulf. Nearly half of all waters in the U.S. are so damaged that they cannot fully support aquatic life. For instance, more clams once came from the Great South Bay on New York's Long Island than any other place in the U.S. But the harvest has deteriorated steadily since 1976. Certain clamming areas now are closed after rain because of runoff. EPA gave poor marks to the Northeast and Great Lakes. The worst coastal waters, it said, were in the Gulf of Mexico, where in some places there is no fishing at all. Best marks went to the waters off the Southeast and West coasts, but those were graded only as fair. So, in other words, half of all our coastline is polluted to the degree that, so damaged, they cannot fully support aquatic life anymore. Now it seems to me that ought to be a pretty big bell going off. This one is not, of course, from Mother Nature. This is not some long cyclic thing that occurs. This is all of us. You know what we're dumping into the oceans, one way or the other, either directly or indirectly. You know, most things make their way to the ocean, right? And so the hand of man directly is involved here. You think about that. Half our entire coastlines can no longer fully support aquatic life, and that's from us. That's not from some mysterious new bug or algae or bloom or whatever. That's just from us. Something to think about. East of the Rockies, you're on the air. Good morning.
 
 [00:17:32] Caller 1:  
 Hello, Art.
@@ -182,7 +182,7 @@ Yes. I worked up there, and I turned the contractor in not only for shoddy const
 Don't tell me any names or anything.
 
 [00:25:08] Caller 3:  
-I won't because I don't be a deep doo-doo.
+I won't because I don't be in deep doo-doo.
 
 [00:25:10] Art Bell:  
 Yeah.
@@ -322,7 +322,7 @@ And got was coming home late, so it was dark. Just coming over the pass on 160,
 Right?
 
 [00:30:01] Caller 4:  
-As you're descending that pass summit, I thought I saw a cloud, and I thought, well, maybe it's smoke, whatever, and turned out to be the car. My truck got pelted, and I thought, what am I going through?
+As you're descending that pass summit, I thought I saw a cloud, and I thought, well, maybe it's smoke, whatever, and it turned out to be the car. My truck got pelted, and I thought, what am I going through?
 
 [00:30:19] Art Bell:  
 Well, now your truck got pelted with what?
@@ -2189,7 +2189,7 @@ Yeah, I would have thought definitely possible. I mean, I hope it's not going to
 How long did it take you before they let you go from airport security when you kept trying to tell them, "I'm a human cyborg"? How long before they let you go?
 
 [02:43:59] Kevin Warwick:  
-Oh well, that I'll tell you next week. I haven't actually travelled, haven't actually flown with it next until next week, off to this the digital art symposium at Tucson.
+Oh well, that I'll tell you next week. I haven't actually travelled, haven't actually flown with it next until next week, off to this the digital arts symposium at Tucson.
 
 [02:44:10] Caller 16:  
 I thought I remember reading that you had been stopped at airport security because of some piece of hardware that was in you.
