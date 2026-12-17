@@ -1436,10 +1436,10 @@ Well, you said there's tens of thousands or hundreds of thousands of practitione
 I'm going to say maybe oh forty, forty five percent, if not more. Oh
 
 [01:23:34] Art Bell:  
-My God,
+My God!
 
 [01:23:36] Evelyn Paglini:  
-Art! When you deal in magic, you gain knowledge and power, and power can corrupt. If you are not in balance, then you are going to be prone to lean toward the dark side because your ego is going to get involved, and you're going to want to manipulate, control, and subjugate, and intimidate.
+Art, when you deal in magic, you gain knowledge and power, and power can corrupt. If you are not in balance, then you are going to be prone to lean toward the dark side because your ego is going to get involved, and you're going to want to manipulate, control, and subjugate, and intimidate.
 
 [01:24:00] Art Bell:  
 All right, let's talk about that. Controlling, for example, I've had a whole string of remote viewers on the air that I've interviewed over the years, and one subject I inevitably get to with them is remote influencing, and that means remotely making somebody do something. And you know what? They all get real quiet, where they say, " Oh no, no, no, that can't be done." Or just a few select will say, " Well, you know what? We've started to experiment with that, and it would appear as though it's possible." And then they won't say very much else about it at all, Evelyn.
