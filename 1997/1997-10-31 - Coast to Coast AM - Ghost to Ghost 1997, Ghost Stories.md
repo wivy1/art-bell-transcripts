@@ -529,7 +529,7 @@ Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by 
 To reach Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:02:05] Art Bell:  
-Well, that takes care of it, except for the international line. And I am encouraged tonight to give it out. I've been getting so many international emails. Boy, they just have been flooding in. I got a nice one from Scotland earlier tonight. Somebody said, "Man, you've got a lot of listeners here in Scotland. They don't do the kind of show you do here." And so I thought I would tell everybody in Scotland and England and Japan and all over the world that we have one of the first, no, the first true international toll-free line that AT&T ever constructed. It's toll-free from anywhere in the world. It's absolutely remarkable. Actually, let me tell you how to call us from anywhere in the world. Be a fun night to get a bunch of international calls, wouldn't it? So here we go. You get the AT&T operator on the line. She's not hard to find. You call your local operator and just ask for the AT&T operator and say, "I would like to call in the United States toll free, 800-893-0903." From anywhere outside this great nation, we are borderless on this radio program. That's 1-800. No, not one. Actually, you don't dial the one. You just have the AT&T operator dial 800-893-0903. And from wherever you are in the world, it will be absolutely toll free. We'll get back to our stories of strange and evil things here in a moment. By the way, my boss Alan Corbeth is preparing to wing his way to Great Britain, and one of the things he's going to be doing there is consummating the deal with a talk radio network in Britain to carry the program. So we are going to spread our wings a little bit, and we are, for at least a period of the evening, going to be live throughout the British Isles, Scotland, and who knows where else we're heard in Europe? But we're going to get on a radio network there. It's going to be a lot of fun, particularly with the toll-free line. So once again, if you're outside the country, scare up an AT&T operator and have her call 800-893-0903 from any place in the world, and we will whisk you in toll-free. First-time caller line, you're on the air. Hello.
+Well, that takes care of it, except for the international line. And I am encouraged tonight to give it out. I've been getting so many international emails. Boy, they just have been flooding in. I got a nice one from Scotland earlier tonight. Somebody said, "Man, you've got a lot of listeners here in Scotland. They don't do the kind of show you do here." And so I thought I would tell everybody in Scotland and England and Japan and all over the world that we have one of the first, no, the first true international toll-free line that AT&T ever constructed. It's toll-free from anywhere in the world. It's absolutely remarkable. Actually, let me tell you how to call us from anywhere in the world. It'd be a fun night to get a bunch of international calls, wouldn't it? So here we go. You get the AT&T operator on the line. She's not hard to find. You call your local operator and just ask for the AT&T operator and say, "I would like to call in the United States toll free, 800-893-0903." From anywhere outside this great nation, we are borderless on this radio program. That's 1-800. No, not one. Actually, you don't dial the one. You just have the AT&T operator dial 800-893-0903. And from wherever you are in the world, it will be absolutely toll free. We'll get back to our stories of strange and evil things here in a moment. By the way, my boss Alan Corbeth is preparing to wing his way to Great Britain, and one of the things he's going to be doing there is consummating the deal with a talk radio network in Britain to carry the program. So we are going to spread our wings a little bit, and we are, for at least a period of the evening, going to be live throughout the British Isles, Scotland, and who knows where else we're heard in Europe? But we're going to get on a radio network there. It's going to be a lot of fun, particularly with the toll-free line. So once again, if you're outside the country, scare up an AT&T operator and have her call 800-893-0903 from any place in the world, and we will whisk you in toll-free. First-time caller line, you're on the air. Hello.
 
 [01:07:12] Caller 6 (Sherry):  
 Hi, Art. My name's Sherry, and I'm from Kansas City.
@@ -730,7 +730,7 @@ And his parents had bought a sports complex, okay. And when we were remodeling t
 Very bad.
 
 [01:17:25] Caller 8:  
-Walked towards an exit, or it went towards an exit away from him and went out the door. Okay, three weeks later, my friend Aaron is this is his parents' place. He was you know locking up, and we weren't there, but he was going to the office door and he seen something of the back of you know corner of his eye, and he turned around and this thing was reaching for him.
+Walked towards an exit, or it went towards an exit away from him and went out the door. Okay, three weeks later, my friend Aaron is this is his parents' place. He was you know locking up, and we weren't there, but he was going to the office door and he seen something out of the back of, you know, corner of his eye, and he turned around and this thing was reaching for him.
 
 [01:17:51] Art Bell:  
 Mm mm mm mm.
@@ -1216,7 +1216,7 @@ No.
 No.
 
 [02:13:18] Caller 14 (Connie):  
-That's why I called him. I thought it was so weird, and she explained it. Well, then one night I don't know how far in between within the same six months a year, nobody was home. I was pregnant, so I went to sleep, took a nap, and I woke up because I knew everybody was gone for the day. And I woke up, and the reclining chair, Grandpa's chair, was one of the kind where if you wanted the foot thing to come up,
+That's why I called him. I thought it was so weird, and she explained it. Well, then one night I don't know how far in between within the same six months or a year, nobody was home. I was pregnant, so I went to sleep, took a nap, and I woke up because I knew everybody was gone for the day. And I woke up, and the reclining chair, Grandpa's chair, was one of the kind where if you wanted the foot thing to come up,
 
 [02:13:44] Art Bell:  
 Sure, you got to lean back.
@@ -1366,7 +1366,7 @@ Think some TV program. But I have eleven-year-old daughter now. Just I found out
 Oh my!
 
 [02:19:22] Caller 15:  
-And we told her that you know it must have been Charlie. That's the only thing we could figure out. And then my wife also told me last week that her and the daughter was sleeping in my bedroom. I work nights, and she woke up, and there's a nightlight in the living room that shines through the doorway.
+And we told her that you know it must have been Charlie. That's the only thing we could figure out. And then my wife also told me last week that her and the daughter was sleeping in my bedroom because I work nights. And she woke up, and there's a nightlight in the living room that shines through the doorway.
 
 [02:19:39] Art Bell:  
 Yes.
@@ -1654,7 +1654,7 @@ Just discovered your show about a week ago. It's very good. Like listening to it
 Thank you.
 
 [02:47:40] Caller 20 (Tom):  
-And my story starts in Flint, Michigan. Uh huh. Worked at a place called the Capitol Theater. Old theater had a balcony covered over orchestra pit.
+And my story starts in Flint, Michigan. Uh huh. I worked at a place called the Capitol Theatre. The old theater had a balcony, a covered-over orchestra pit.
 
 [02:47:49] Art Bell:  
 Right.
@@ -1906,7 +1906,7 @@ I'm calling from Vancouver, British Columbia, Canada.
 Ah, BC. All right.
 
 [03:16:08] Caller 23:  
-Yeah, on C Sun. Anyways, great show. I like that last story because I like to think that spirits are wherever heaven, whatever, but they can transcend whatever time.
+Yeah, on CFUN. Anyways, great show. I like that last story because I like to think that spirits are wherever heaven, whatever, but they can transcend whatever time.
 
 [03:16:19] Art Bell:  
 You mean come back down?
@@ -2248,7 +2248,7 @@ Great. Well, 73s.
 Okay.
 
 [03:44:36] Art Bell:  
-73 to you. See you later. There's a horrid little ham story for you. He's right. That's a terrifying thought. And that the dream ceased probably means it was resolved, which means it's going to happen, which means he's going to be a ghost. Ah, but all good hams go to heaven. Well, except for a few of them, 40 meters. West of the Rockies, you're on the air. Hello.
+73 to you. See you later. There's a horrid little ham story for you. He's right. That's a terrifying thought. And that the dream ceased probably means it was resolved, which means it's going to happen, which means he's going to be a ghost. Ah, but all good hams go to heaven. Well, except for a few of them on 40 meters. West of the Rockies, you're on the air. Hello.
 
 [03:45:05] Caller 28 (Anita):  
 Hello.
@@ -2731,7 +2731,7 @@ They're nice and creepy. I know.
 Yes.
 
 [04:38:07] Caller 35 (Ron):  
-I've got the candle lit. The lights are out, and I'm reminiscing about 20 years ago when I lived in an apartment. My name is Ron. I live in Santa just north of the city. Right. And for a long time, I lived in this apartment for eight years, and eventually my girlfriend moved in. We got married, and that was the last three years. Now I had a waterbed. I was in sales. I'd come home in the afternoon before going back to the office. I'd lay down to take a nap, and there'd be a tugging on my body. Sometimes I would have that pressing sensation.
+I've got the candle lit. The lights are out, and I'm reminiscing about 20 years ago when I lived in an apartment. My name is Ron. I live in San Rafael, just north of the city. Right. And for a long time, I lived in this apartment for eight years, and eventually my girlfriend moved in. We got married, and that was the last three years. Now I had a waterbed. I was in sales. I'd come home in the afternoon before going back to the office. I'd lay down to take a nap, and there'd be a tugging on my body. Sometimes I would have that pressing sensation.
 
 [04:38:40] Art Bell:  
 Yes.
