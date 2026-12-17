@@ -662,7 +662,7 @@ Got
 [01:18:42] Unknown Speaker 2:  
 A heartache.
 
-[01:18:45] Ross Mitchell:  
+[01:18:45] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and then dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:19:20] Art Bell:  
@@ -991,7 +991,7 @@ Okay. One other really big topic I want to cover with you. We've got one more se
 [01:39:06] Art Bell:  
 This is for the fellow who called during the break, who's been racking his brain for the name of the song. That's the name of it, "Ready for the Times to Get Better" by the Angelic Crystal Gayle. And by the way, Crystal's going to be on the show pretty soon. I talked. Actually, I got a got a fax from her manager, and she said the next time she's out West, she's indicated a desire to be on the program. So I'm looking forward to that. Absolute angel, no question about it.
 
-[01:39:42] Ross Mitchell:  
+[01:39:42] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [01:40:17] Art Bell:  
