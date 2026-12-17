@@ -4,7 +4,7 @@
 **Guests:** Jim Berkland, Richard C. Hoagland  
 **Topics:** Earthquake Predictions, Mars Images, Sounds of Hell Update  
 
-[00:00:00] Ross Mitchell:  
+[00:00:00] Ross Mitchell (recording):  
 In the kingdom of Nye, on the wild card line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:00:16] Art Bell:  
@@ -196,7 +196,7 @@ I think that's absolutely true, and eventually the truth will out.
 [00:19:20] Art Bell:  
 All right, hold it right there, Jim Berkland, geologist. We'll be back in a moment from the high desert. I'm Art Bell, and this
 
-[00:20:29] Ross Mitchell:  
+[00:20:29] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [00:20:50] Art Bell:  
@@ -490,7 +490,7 @@ No, it's not very likely because in the middle the fault is creeping and relievi
 [00:39:17] Art Bell:  
 All right, Jim, hold on. We're at the top of the hour. When we come back, we'll kind of recap a little bit and move forward because I do want to talk about earthquakes because I have this feeling. Actually, I have more than that. I have word from Jack Coles, and I've got a funny little feeling right back here. How about you? This is Coast to Coast AM.
 
-[00:40:17] Ross Mitchell:  
+[00:40:17] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255, 1-800-618-8255. Now again, here's Art Bell.
 
 [00:41:00] Art Bell:  
@@ -847,8 +847,8 @@ And we have five days till the next photography pass over Cydonia. Hopefully, ov
 [00:59:11] Art Bell:  
 Take care, my friend. We'll be right
 
-[00:59:14] Ross Mitchell:  
-The kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again
+[00:59:14] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again
 
 [01:00:00] Art Bell:  
 Again, I'm back. Now, Richard Hoagland has made a very, very serious allegation. He's saying the Mars photos were hoaxed, tampered with. They are a lie. Now, the information is in Keith Rowland's hands right now. He's my webmaster. He's also the webmaster for Richard C. Hoagland. However, my website is so jammed right now that even Keith can't get in to post them. So all I can say is bear with it. Everybody, just sort of relax for a little while. Stop hitting the site. Let Keith get in and let's stuff posted. I want to see it too. So I know everybody's going up after the picture of the sphinx and the audio from the sounds from hell and all the rest of it. Please give it a break for a few minutes so Keith can get in. It's so busy, my own webmaster can't get to our own website. So please, everybody, just sort of lighten up for a few minutes. All right, we'll get this information up there and then you can flood it again. All right, remarkable news from Richard Hoagland. Breaking news: a direct charge with proof to be posted the minute we can get it up there. Richard says of a fraud committed on the American people, outright fraud, and so this is the you know first time we've certainly heard anything like that with proof to be offered. Now, let us go back to Jim Berkland. Jim Berkland, all his life, a geologist, worked for USGS. Well, as a matter of fact, let me go through it because I know some of you have joined since the top of the hour. He is a fellow in the Geological Society of America, a member of eight other professional organizations. Ten years of college in university geological education, thirty-five years in practical application. He has had broad experience in field geology and aerial photograph interpretation. He worked ten years for the Department of the Interior, and about equally divided between the U.S. Geological Survey and the U.S. Bureau of Reclamation. He is a registered geologist by the state of California, certified as an engineering geologist, number fifty-eight. Major part of his career has been more than twenty years as the first county geologist for the most populous county in northern California, Santa Clara County. In addition, has taught geology at the university level on both coasts, including engineering geology, geomorphology, oceanography, geology for science teachers. He's published more than fifty scientific papers in geology, and has had a lifelong avocation of astronomy. Once again, here is Jim Berkland. Jim,
@@ -1081,8 +1081,8 @@ He did. But his bosses said, don't worry about it. We checked with USGS, and the
 [01:20:08] Art Bell:  
 Berkland, hold on. We'll be back to you after the break, and we'll finish this story. This is Coast to Coast AM.
 
-[01:20:43] Ross Mitchell:  
-Of Nye on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
+[01:20:43] Ross Mitchell (recording):  
+Call Art Bell in the Kingdom of Nye on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [01:20:56] Art Bell:  
 My guest is geologist. The following is apparently from the Malin Space Science Systems site. Malin says Mars face photo bad because of clouds and haze. Listen to this now. We now have an explanation from Antonio. Almost black. Remember, you remember I told you again on again and again on the air that it shouldn't have been that way. And people wrote to me and said that I was a wide angled shot shows significant cloud cover. This explains why nothing was visible in the raw image, and even the enhanced image shows very detail. Furthermore, cloud cover might mean that some of the whitish areas of the face might be clouds and not actual surface features. Oh my God! How about that, folks? How about that, folks? One other piece of news: Richard C. Hoagland with a very serious allegation and proof. It's now up on his website. That's the Enterprise Mission website. `Artbel.com`. I think that's. I hope that's right. It's also available through my site at `www.artbell.com`. Get in proof up. It's up there now. So we've got a whole array of things on the website. Probably too many at one time, and that's why it keeps getting shut down. For you to see the enhanced, re-imaged, re-scanned Ghost Wolf photographs, which are astounding. The sounds from hell, and now very, very importantly, of course, the link to Richard C. Hoagland's site and the proof. I said proof of what Richard alleges is a fraud perpetrated on the American people. Now we begin to get messages from Dr. Malin indicating that clouds and haze account for the black strip, I complain mightily, and strongly, and repeatedly about that black strip. And we did not have been luck that there would not have been data loss, that there was error correction. Indeed, we should have seen a strip much like the one that I put up there. So I was right about that, obviously. And now we're beginning to hear about the worth of the photograph itself. Oh my, my, my! How things change. Back to Jim Berkland and his reaction to all this in a moment. Back now to Jim Berkland. Jim, what do you think about that?
@@ -1360,7 +1360,7 @@ This happens twice a month at the time of the new or full moon. But only once a 
 [01:37:55] Art Bell:  
 All right. Well, hold on. We've got to take a break here. Clock says we do. We'll be right back with Jim Berkland.
 
-[01:38:43] Ross Mitchell:  
+[01:38:43] Ross Mitchell (recording):  
 Bell in the Kingdom of Nye. From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, one eight hundred six one eight eight two five thirty seven two seven twelve twenty two. And you may call Art o two seven two seven twelve ninety five. To reach Art from outside the U.S., first dial your access number to the USA. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:39:18] Art Bell:  
