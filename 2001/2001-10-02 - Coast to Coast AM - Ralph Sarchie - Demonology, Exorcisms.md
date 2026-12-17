@@ -632,7 +632,7 @@ No, I'm sure that it is a real consciousness in there. That is the basically the
 All right, Sergeant. Hold on, we're at the bottom of the hour. We'll be right back. Sergeant Ralph Sarchie, New York City Police Department, is my guest. He's been on the force there for 16 years. We've got a lot to talk about tonight with somebody who knows an awful lot. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [00:51:11] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:51:47] Art Bell:  
 Oh, you're on a ride, all right. Sergeant Ralph Sarchie is with us, New York City Police Department, for 16 years. We're talking about all kinds of things you probably wouldn't expect. We're going to talk about. Stand by. All right. You were treated to an extra commercial or so then, and that means there'll be less later. Sergeant, welcome back. You know those spirits that you were talking about that were photographed. How would you delineate between those spirits of departed and something that might be demonic or evil?
