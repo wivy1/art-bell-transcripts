@@ -889,8 +889,8 @@ Which at the moment is doing nothing more or less than listening to the voices o
 [01:28:08] Barbara McBeath:  
 I really cannot say that we have. We've been into locations where there's a an oppressive, heavy feeling. I have never experienced anything that
 
-[01:28:26] Art Bell:  
-Fit that description.
+[01:28:26] Barbara McBeath:  
+fit that description.
 
 [01:28:27] Barbara McBeath:  
 No.
