@@ -1486,9 +1486,7 @@ You know,
 You know, he told me that I won't be able to go out there until the accident's been investigated, and I was insistent about my property rights, and he seemed to indicate that this might not necessarily be my property in regards to the drug lab. So, but the problem is, I do have I do have a sort of a lab on the property. But
 
 [01:37:02] Art Bell:  
-Oh
-
-No, no, wait a minute! Ooh, you have a sort of lab. What kind of lab?
+Oh, no, no, wait a minute! Ooh, you have a sort of lab. What kind of lab?
 
 [01:37:07] Mel Waters:  
 Well, I I work or working in the alternative health field here and on on the property, and that's one of the reasons. And this can all come out now. I imported some plant life from northern Nevada. They were Native American plants that the Indians used there for treatment of various illnesses, mostly cold and flu.
@@ -2022,9 +2020,7 @@ That that was that that to me was utterly utterly utterly fascinating. Yeah, the
 Yeah, I couldn't begin to explain it.
 
 [02:09:41] Mel Waters:  
-I
-
-Mean, it was you know the way he described it, it was just.
+I mean, it was you know the way he described it, it was just.
 
 [02:09:46] Art Bell:  
 All right, all right. Look, let's bring some people on. East of the Rockies, you're on the air with Mel. Hello, where are you?
@@ -2065,18 +2061,16 @@ Lawyer and get a local group of citizens and press and militia, and that's a goo
 Well, that's easy to say, you know, from a distance. I'm not sure I'd call their bluff. I, I've got to be honest. Look, if you had a property, sir, and you're trying to get on it, and they had it all roped off, and they said, " Go away," you know, we could.
 
 [02:10:43] Caller 11 (Philip):  
-I
-
-Would come back with a gun.
+I would come back with a gun.
 
 [02:10:45] Art Bell:  
 Well,
 
 [02:10:45] Caller 11 (Philip):  
-And and they they haul in a bunch
+And and they they haul in a bunch of people.
 
 [02:10:47] Art Bell:  
-Of. Then you know what you'd be. You'd be a dead martyr. You take a gun up to a military.
+Then you know what you'd be? You'd be a dead martyr. You take a gun up to a military.
 
 [02:10:51] Caller 11 (Philip):  
 No, I'd have the press with me, and I mean I would not go at this alone.
@@ -2085,9 +2079,7 @@ No, I'd have the press with me, and I mean I would not go at this alone.
 Oh, I see.
 
 [02:10:55] Caller 11 (Philip):  
-You
-
-Know, but they're not going to drag in a bunch of military trailers to to examine a drug lab.
+You know, but they're not going to drag in a bunch of military trailers to to examine a drug lab.
 
 [02:11:05] Art Bell:  
 Well, no,
@@ -2632,9 +2624,7 @@ Well, I look, I get wound up in all kinds of things, dear. I'm not going to stop
 Oh, okay. Well, I was just.
 
 [02:35:41] Art Bell:  
-But
-
-I mean, if you if you doubt some part of Mel's story, go ahead and say so to Mel. He's here.
+But I mean, if you if you doubt some part of Mel's story, go ahead and say so to Mel. He's here.
 
 [02:35:46] Caller 19:  
 Mel, I I think that you're looking for some kind of notoriety for some reason, and I think that you think everybody is pretty gullible that is listening to Art Bell's program. and that you're taking unfair advantage of him.
