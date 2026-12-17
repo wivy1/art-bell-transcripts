@@ -32,7 +32,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [00:21:39] Art Bell:  
 Hey, guess what, folks? I heard from Richard C. Hoagland earlier today. We have new photographs of the Cydonia region of Mars. That's right, new photographs of the face and the surrounding area on Mars from NASA. And so, yes, Richard C. Hoagland, along with a lot of other things, will be giving us his evaluation of the new photos and what they mean. That's coming up Tuesday. You're not going to want to miss it. Now we've got a lot of special lines going on tonight. We'll sort of go over them one more time. But really, it's open lines. So anything you want to talk about all night long is absolutely fair game. That's Tom Bodett. I'm thinking of interviewing Tom Bodett. Short, maybe a short interview. It'd be fun to talk to him. I think. I don't know why.
 
-Anyway, it has been suggested that we have the all-dead line. Those who are dead and intend to stay that way. I don't think they would call, though. You know, if they're going to intend to stay that way, then they're probably not. But you must admit, it would be interesting getting a call from the other side. I mean, it is well said that spirits on the other side can use things like the internet, telephones, electronic devices, particularly those subject to electromagnetic activity. So you know that'd be really interesting. Get a call from the outside. Then other suggestions were inventors, anybody who's got a microchip implanted in their ear or their brain. I'll take either one. Then I think the winner here is this category with everything seemingly going to hell in a handbasket in the world right now. How about opening up lines to two of the following categories? Any time travelers, any time travelers who have information about the outcome of the world based on current events, the Middle East, Afghanistan, the whole world-weather changes, earthquakes, melting ice caps-good idea. Any time travelers out there who can tell us where all of this is headed, welcome. Any ETs who are out there for the purpose of aiding and assisting during this time of change on Earth, what can they tell us about the present course we're on and the outcome? So anybody in any of those categories is welcome to call on any line, any of the numbers we just gave out. With that in mind, we plunge. Wildcard line, you are on the air. Good evening.
+Anyway, it has been suggested that we have the all-dead line. Those who are dead and intend to stay that way. I don't think they would call, though. You know, if they're going to intend to stay that way, then they're probably not. But you must admit, it would be interesting getting a call from the other side. I mean, it is well said that spirits on the other side can use things like the internet, telephones, electronic devices, particularly those subject to electromagnetic activity. So, you know, that'd be really interesting to get calls from the other side. Then other suggestions were inventors, anybody who's got a microchip implanted in their ear or their brain. I'll take either one. Then I think the winner here is this category with everything seemingly going to hell in a handbasket in the world right now. How about opening up lines to two of the following categories? Any time travelers, any time travelers who have information about the outcome of the world based on current events, the Middle East, Afghanistan, the whole world-weather changes, earthquakes, melting ice caps-good idea. Any time travelers out there who can tell us where all of this is headed, welcome. Any ETs who are out there for the purpose of aiding and assisting during this time of change on Earth, what can they tell us about the present course we're on and the outcome? So anybody in any of those categories is welcome to call on any line, any of the numbers we just gave out. With that in mind, we plunge. Wildcard line, you are on the air. Good evening.
 
 [00:24:38] Caller 1 (Ricardo):  
 Hello, Lord.
@@ -908,7 +908,7 @@ Okay.
 And if I were a religious person, I would swear on a stack of Bibles.
 
 [00:52:44] Art Bell:  
-But you see, having preface your comments with the whole truth or trash concept, you put what you're saying in doubt. Why didn't you just call up and say, "God, I have this absolutely true story for you."
+But you see, having prefaced your comments with the whole truth or trash concept, you put what you're saying in doubt. Why didn't you just call up and say, "God, I have this absolutely true story for you."
 
 [00:52:55] Caller 9 (Chuck):  
 This is an incredibly true story. I have to tell you.
@@ -935,7 +935,7 @@ So this went on for probably about half an hour or so.
 Oh, really?
 
 [00:53:49] Caller 9 (Chuck):  
-Oh, yeah. And so I said to my friend Stav, "I said, you go get your tape recorder." So he ran and got his tape recorder and started out and sat it next to the cats.
+Oh, yeah. And so I said to my friend Stav, "I said, you go get your tape recorder." So he ran and got his tape recorder and set it out and sat it next to the cats.
 
 [00:53:57] Art Bell:  
 Oh.
@@ -1112,7 +1112,7 @@ Well, that's entirely possible. Sure, we've concocted all this based on our phys
 Well, the other choice, well, well, we have a choice not to measure time at all. And the
 
 [01:01:01] Art Bell:  
-No, we don't. What kind of world would it be if we didn't measure time at all? You're probably one of those people who just doesn't want to arrive on to work in on time or something. I don't know. Listen, we got a break. Bottom of the hour is coming up. I'm Art Bell. This is Nancy.
+No, we don't. What kind of world would it be if we didn't measure time at all? You're probably one of those people who just doesn't want to arrive to work on time or something. I don't know. Listen, we got a break. Bottom of the hour is coming up. I'm Art Bell. This is Nancy.
 
 [01:02:59] Art Bell:  
 Hey, it's open lines, everybody. Friday night, Saturday morning. We'll entertain just about anything under the sun. Actually, we've already done that. The gorilla story, the females, the sun, the females, the babies, the ritual-that was pretty good. And then I'd say the cat story was right on up there too. The argument, then the yelled statements. Oh man! Anybody else with one like that? We'll be right back. And then, of course, we can't prevent. We can't. We can't forget the prison guard. Gone a little while ago. I thought that was classic too. The suggestion of giving these prisoners one gun, one bullet, and then putting them on a military base, giving them military practice-I don't know-it's-it's stuff of a new reality TV show. I think we could call it Organ Dash. You know, they try and make it off the base live, right? If they don't make it off, either their organs are donated for a worthy cause, you know, like that man's friend who died, waiting for the bone transplant. And if they make it out, then they win their freedom. Organ Dash tonight at ten. East of the Rockies, you're on the air. Hello.
@@ -2378,7 +2378,7 @@ Oh, thank you. I just called to find out about your cats. How they doing? I reme
 Oh, my wildcat! Yes.
 
 [01:51:49] Caller 20:  
-Yes. How does he now?
+Yes. How old is he now?
 
 [01:51:51] Art Bell:  
 Oh, he's getting better every day, and I know I've been saying that for years. But this process, this cat was so wild, ma'am, that it's almost impossible to describe to you how wild this cat was. Now he will come around me, and he'll circle around me, and rub up against me, and he'll get up on my knee, and that's about five million miles from where he was. This cat was so wild; he'd scratch your eyes out. I mean, he was bad. He had to live in my bathroom for six months.
@@ -2534,7 +2534,7 @@ Okay.
 No, I still hear it.
 
 [02:00:01] Caller 22 (James):  
-Got it for you. All right, sorry about that. This is my first time calling, and really enjoy your show.
+Got it for you. All right, sorry about that. This is my first time calling, and I really enjoy your show.
 
 [02:00:06] Art Bell:  
 Thank you.
@@ -3106,7 +3106,7 @@ I'm in North Hollywood, California.
 Okay.
 
 [02:37:28] Caller 30:  
-Sorry to get in on the call person before me, but being that I've been skeptical about things, the only thing that that I recall is that the other caller brought the mirror.
+Sorry to get in on the call of the person before me, but being that I've been skeptical about things, the only thing that that I recall is that the other caller brought the mirror.
 
 [02:37:41] Art Bell:  
 Oh, the mirror.
@@ -3250,7 +3250,7 @@ Hi, this is Debbie from Kingston, Washington.
 Well, hello, Debbie.
 
 [02:42:57] Caller 31 (Debbie):  
-Hello. I wanted to talk about mirrors too. The young man had some really.
+Hello. I wanted to talk about mirrors too. The young man had some really interesting things.
 
 [02:43:02] Art Bell:  
 Oh, I knew it. Here we go. Okay, sure.
