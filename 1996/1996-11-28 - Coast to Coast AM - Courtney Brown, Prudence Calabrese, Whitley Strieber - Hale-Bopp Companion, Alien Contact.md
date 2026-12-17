@@ -164,7 +164,7 @@ Good morning. My guest is Professor Courtney Brown from Emory University. He is 
 I'm here, Art.
 
 [00:21:54] Art Bell:  
-People are naturally reacting and saying, " Oh, come on, give us his name." Well, his name will be apparent when he holds a news conference. In all probability, next week he's consulting with his family because he knows what's going to occur is going to be very much like that which occurred to Chuck Shramek, and he's going to take a lot of heat. And frankly, he may take it before his announcement. I'm going to ask you about this, Doctor. There are already rumors on the internet of what university this professor, this tenured professor, what top ten university he is at? And those rumors are already on the internet. And so I would ask you, as press will come to you, professor, and ask you, is it such and such a university? And how do you respond?
+People are naturally reacting and saying, "Oh, come on, give us his name." Well, his name will be apparent when he holds a news conference. In all probability, next week he's consulting with his family because he knows what's going to occur is going to be very much like that which occurred to Chuck Shramek, and he's going to take a lot of heat. And frankly, he may take it before his announcement. I'm going to ask you about this, Doctor. There are already rumors on the internet of what university this professor, this tenured professor, what top ten university he is at? And those rumors are already on the internet. And so I would ask you, as press will come to you, professor, and ask you, is it such and such a university? And how do you respond?
 
 [00:22:47] Courtney Brown:  
 Well, I can only say the following: that there is only one Farsight Institute, and that's in Atlanta. And that we have never given the identity of the person, nor the university of that person, because he totally trusted us to keep that information confidential. We have never publicly stated this information, and we have to tell you, we have never publicly stated this information, and we have to tell you that, for those of us here at the Farsight Institute in Atlanta, we and that's where we are. We're not anywhere else. We have to respect that person's the time that that person needs in order to make this decision. All right. And let me say, Art, you know it's actually possible. It's absolutely possible that the person may decide. I don't think the person is going to. The person feels deeply committed, as he has communicated with us, that he must come forward with this. But it is possible that something could happen, and he would say, " This is just not something I want to do. It's just too, too big a thing or something. This is his choice. But that's why we must understand we live in a free will universe. It is his choice. It is his responsibility to make that choice, and we have never stated so. If there are rumors out there on the on the internet, there is no Farsight Institute other than Atlanta, here in Atlanta.
@@ -347,7 +347,7 @@ Yes.
 We targeted Hale-Bopp and found out through the remote viewing sessions that there apparently was some large object as a companion to Hale-Bopp, but we didn't stop there. We decided, as we always do with any professional session at the Farsight Institute, that we need to find cooperating cooperating evidence. And as far as a large companion to Hale-Bopp, if it's there, someone somewhere must have seen it.
 
 [00:47:35] Art Bell:  
-All right, this is where it begins to get very serious because a lot of people in the audience will say, " Okay, remote viewing. Yes, the government did it. Yes, it's very interesting, but it's still off into the land in the publics from a lot of the public's point of view of psychic research." Now, when you begin to talk about cooperating evidence, then you're talking about a very very serious revelation. Tell us, please, what you can about this professor.
+All right, this is where it begins to get very serious because a lot of people in the audience will say, "Okay, remote viewing. Yes, the government did it. Yes, it's very interesting, but it's still off into the land in the publics from a lot of the public's point of view of psychic research." Now, when you begin to talk about cooperating evidence, then you're talking about a very very serious revelation. Tell us, please, what you can about this professor.
 
 [00:48:05] Prudence Calabrese:  
 Okay, this astronomer-he's an astrophysicist, actually-and he is one of just impeccable credentials. He has taught at more than one of the top ten universities in the United States in the areas of physics, astrophysics, and astronomy. Now, his specialty is in planetary science, which is the formation and the life of planets and planet-like material, of which comets is included in that. So, he has the ideal specialty for an expert involved in this kind of discovery.
@@ -389,7 +389,7 @@ Now the immediate audience reaction. We've got some people who have joined since
 Right?
 
 [00:50:18] Art Bell:  
-And we're going to describe this object, but they're going to say right away, " Well, then, why the hell don't you put these these photographs up on the web so we can all see them?" And I certainly wish I could. Please tell them why we can't.
+And we're going to describe this object, but they're going to say right away, "Well, then, why the hell don't you put these these photographs up on the web so we can all see them?" And I certainly wish I could. Please tell them why we can't.
 
 [00:50:30] Prudence Calabrese:  
 Now, just the nature of the telescope involved in this particular series of photographs that we have, anyone with any type of astronomical training would be able to narrow it down to a few different observatories in the country, just because of the type of image.
@@ -833,7 +833,7 @@ And the corona was very bright with Hale-Bopp, months before one would expect it
 Where was the energy coming from to create that corona then?
 
 [01:17:26] Prudence Calabrese:  
-No one has been able to answer that satisfactorily. Most astronomers on the record have been saying, " Well, you know, every comet's different." But but that that's that's a question that just has not been addressed adequately.
+No one has been able to answer that satisfactorily. Most astronomers on the record have been saying, "Well, you know, every comet's different." But but that that's that's a question that just has not been addressed adequately.
 
 [01:17:40] Art Bell:  
 Prudence, is it possible that Hale-Bopp's companion is emitting some sort of energy that back before the sun affected this comet? In other words, could the companion account for the energy?
@@ -854,7 +854,7 @@ All right, within with respect to the image that Chuck Shramek took.
 Yeah.
 
 [01:18:45] Art Bell:  
-The astronomical community, Alan Hale, others, all crashed in on Chuck and said, " Wrong, it's a star." And they gave the number of the star and so forth and so on, a red giant or whatever it was.
+The astronomical community, Alan Hale, others, all crashed in on Chuck and said, "Wrong, it's a star." And they gave the number of the star and so forth and so on, a red giant or whatever it was.
 
 [01:18:59] Prudence Calabrese:  
 Right.
@@ -1528,7 +1528,7 @@ Yes. Now this this astronomer that we've been discussing all morning. When did y
 No, no, no. I've never communicated directly with him. I thought about doing it, but then I decided I would wait. And
 
 [02:08:04] Art Bell:  
-All right. Well, this is also worth saying for the sake of the audience, Whitley, who's probably they're all sitting back saying, " Oh, come on, Whitley." When you first heard about this astronomer, you began an immediate investigation on your own, separate, separate from before you would go public on something like this. Obviously, and you confirmed you know who this astronomer is.
+All right. Well, this is also worth saying for the sake of the audience, Whitley, who's probably they're all sitting back saying, "Oh, come on, Whitley." When you first heard about this astronomer, you began an immediate investigation on your own, separate, separate from before you would go public on something like this. Obviously, and you confirmed you know who this astronomer is.
 
 [02:08:28] Whitley Strieber:  
 Yeah, he exists, all right. And I think that his data is probably really pretty good. I'd be surprised if if this data was was proved conclusively to be incorrect. I think there's reason to expect that even if the community of astronomers or the space scientists at NASA or somebody like that who might have a vested interest throw up a lot of flack about this, the fact remains is, it's real and the public, us, we can react to it in a sane manner. Even if that unfortunately doesn't happen in the, in the scientific culture. Only I must tell you that, I the scientific culture has been changing a lot just as in recent years. People are are not stupid. They wake. They know something's going on out there, and even even people within the sciences are well aware of that, and they see the sort of orchestrated denial that takes place, and they just a lot of people, who I would never have expected would be getting into contact with me, have been calling me, writing me, or coming up to me at conferences and things, and. they're you know they're interested that they realize there's something on going on here, and I think now that this is probably going to cause the the pendulum to really swing because a lot of scientists are going to just say to themselves, well, listen, we're we can't go on ignoring this data here. This is this is a mistake, and we've got to change things. And and I think that probably there's going to be a groundswell of interest as soon as this data gets out, as long as it's presented in a very coherent way.
@@ -1570,7 +1570,7 @@ Any doubt in your mind, but that the government is well aware of this object.
 Well, I note that the Hubble Space Telescope hasn't released any pictures of the of the Hale-Bopp in a year, despite they had the fact that they had a number of photographic sessions scheduled in 1996. I think they probably. My guess is they do know something, and However, my guess also is they actually don't know much more than the rest of us know, which is that this is an enormous object. It is somewhat luminous. It appears to be under intelligent control, and we really don't know what it is.
 
 [02:13:46] Art Bell:  
-All right. In in the warning that I read at the beginning of the program, at the end I said, " What follows is, to the best of our knowledge, real, not a drama." I just got a fax from Jerry in Sparks, Nevada, and it says, " Art, can you absolutely state that you're not kidding with this topic?" And this really will answer many people out there who are sitting there saying, " Well, come on, are these guys? Is this another War of the Worlds kind of broadcast? Is are they kidding? Is this a hoax?" To the best of your knowledge, Whitley?
+All right. In in the warning that I read at the beginning of the program, at the end I said, "What follows is, to the best of our knowledge, real, not a drama." I just got a fax from Jerry in Sparks, Nevada, and it says, "Art, can you absolutely state that you're not kidding with this topic?" And this really will answer many people out there who are sitting there saying, "Well, come on, are these guys? Is this another War of the Worlds kind of broadcast? Is are they kidding? Is this a hoax?" To the best of your knowledge, Whitley?
 
 [02:14:17] Whitley Strieber:  
 No, it's not a hoax. I spent some some time today and yesterday talking to various astronomers and people in astrophysics whom I know, basically trying to figure out because it's clear that the datum is is exists. The photographs that we've been given are quite real.
@@ -2101,7 +2101,7 @@ Powers and real problems.
 And how do you suspect they will react? Not well, obviously. Well,
 
 [03:09:46] Whitley Strieber:  
-I think it was two summers ago. Laurance Rockefeller took Clinton and his and Hillary out to his ranch and sat them down and said, " What is going on here?" And they replied to him, " We don't want to talk about it again. Don't bring it up anymore." And that was that. And that is not that they have to do something.
+I think it was two summers ago. Laurance Rockefeller took Clinton and his and Hillary out to his ranch and sat them down and said, "What is going on here?" And they replied to him, "We don't want to talk about it again. Don't bring it up anymore." And that was that. And that is not that they have to do something.
 
 [03:10:11] Art Bell:  
 Let me be clear, Laurance Rockefeller. You say,

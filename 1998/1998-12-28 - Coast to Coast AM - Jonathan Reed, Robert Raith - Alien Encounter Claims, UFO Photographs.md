@@ -367,7 +367,7 @@ You do not believe this was a ship, do you?
 No, I don't. I never thought of it as a get on board craft. I think it had something to do with communication between the ET and something else, and I dubbed it the obelisk.
 
 [00:23:52] Art Bell:  
-You call it the obelisk. Somebody writes and simply asks, " What is an obelisk? Why did you decide to call it that?"
+You call it the obelisk. Somebody writes and simply asks, "What is an obelisk? Why did you decide to call it that?"
 
 [00:23:57] Jonathan Reed:  
 Well, if you look up the definition of an obelisk. It's actually between Robert and I. We coined that term to give it a name.
@@ -472,7 +472,7 @@ Now I started to think about, you know, what am I going to do? Nobody's going to
 Or maybe you're going to be charged with murder.
 
 [00:29:09] Jonathan Reed:  
-Exactly. And all of these things went spinning in my head, and I had already been spinning with all that had happened, and tried to get enough strength up to say to myself, " What am I going to do?" And at that point, I started thinking, " Well, nobody's going to believe this. Nobody's going to see this." But I remembered that I had my cameras with me. I had a video camera with me, and I had a 35 millimeter camera with me, and I thought.
+Exactly. And all of these things went spinning in my head, and I had already been spinning with all that had happened, and tried to get enough strength up to say to myself, "What am I going to do?" And at that point, I started thinking, "Well, nobody's going to believe this. Nobody's going to see this." But I remembered that I had my cameras with me. I had a video camera with me, and I had a 35 millimeter camera with me, and I thought.
 
 [00:29:43] Art Bell:  
 And this was because you did a lot of hunting of animals with cameras. Is that right?
@@ -517,7 +517,7 @@ Well, you sure had enough? I mean, what I've got here is astounding.
 I had three rolls of film with me, 35 millimeter film, when I was in the woods. And out of the woods scene, I don't have very much of the alien. I do have quite a bit of the obelisk.
 
 [00:31:35] Art Bell:  
-Okay, and I have two of the obelisk pictures, photographs, up on my website now. People really should look at these. And by the way, there has been some, you know, armchair quarterbacking going on regarding the obelisk. I think somebody put one up on a website and said, " See, look, it's the same one," but it actually went up on the website after your photograph, so that doesn't count. With regard to the alien, people have complained that all they see is the head and the, I think, the arms, and they don't see. But we're getting ahead of ourselves. Anyway, you packed up. You had to sort of what a heat What do you call that? A thermal blanket?
+Okay, and I have two of the obelisk pictures, photographs, up on my website now. People really should look at these. And by the way, there has been some, you know, armchair quarterbacking going on regarding the obelisk. I think somebody put one up on a website and said, "See, look, it's the same one," but it actually went up on the website after your photograph, so that doesn't count. With regard to the alien, people have complained that all they see is the head and the, I think, the arms, and they don't see. But we're getting ahead of ourselves. Anyway, you packed up. You had to sort of what a heat What do you call that? A thermal blanket?
 
 [00:32:17] Jonathan Reed:  
 I have a thermal blanket in my pack for safety's sake. When you hike in the woods, you never know what's going to happen. You could fall. You could break your leg. You may be there for days. So you take you know some basic rations with you, and one of those is a thermal blanket. It's a very lightweight, almost a mylar-based piece of material that's reflective and totally will block the wind and will keep you alive in the case of an emergency. Well, I had that with me. At that point, I had taken every picture I could take. I had exhausted that. I thought, okay, I'll go back. Maybe I can hide this thing, this creature, to keep from animals getting at it.
@@ -721,7 +721,7 @@ There was a professor that was supposed to be there.
 Yes,
 
 [00:43:29] Robert Raith:  
-But he was scared off. I mean, he was fascinated. He wanted to be involved with it. He didn't know exactly what it was all about, but he knew Jonathan. He was friends with Jonathan, and when the day came for him to show up, he called and just said, " I can't be there."
+But he was scared off. I mean, he was fascinated. He wanted to be involved with it. He didn't know exactly what it was all about, but he knew Jonathan. He was friends with Jonathan, and when the day came for him to show up, he called and just said, "I can't be there."
 
 [00:43:51] Jonathan Reed:  
 Basically, backed out without any reason, which is something that has happened many many times, including with a publisher currently. But I back to the story where we were. This the pictures that you now have, Art, are of the examination that Gary and I performed the close up topical examination. During that, I opened the eyes. I took close-up pictures of the eye, the eyelid, the mouth, as close as I could get in the mouth. I didn't have the kind of equipment necessary to do a fabulous interior capture.
@@ -760,7 +760,7 @@ I do.
 Okay.
 
 [00:45:39] Art Bell:  
-I should tell my audience just so they don't say, " Oh, gee, faked up computer photographs." Wrong. I've got the original Kodak photographs. I scanned them. I sent them to Keith.
+I should tell my audience just so they don't say, "Oh, gee, faked up computer photographs." Wrong. I've got the original Kodak photographs. I scanned them. I sent them to Keith.
 
 [00:45:51] Robert Raith:  
 No, no shadow boxing here.
@@ -820,7 +820,7 @@ Right.
 And at those sources, I lost a huge amount of evidence.
 
 [00:47:58] Art Bell:  
-I can understand that. Now, to wrap this story up, gentlemen, the body. People would ask, " Where is the body now? Where is the rest of the evidence now? And what about your friend who participated with you in all of this?" Those things, I think, we have to cover.
+I can understand that. Now, to wrap this story up, gentlemen, the body. People would ask, "Where is the body now? Where is the rest of the evidence now? And what about your friend who participated with you in all of this?" Those things, I think, we have to cover.
 
 [00:48:18] Jonathan Reed:  
 Well, there were several people that helped me during this ten-day event, from start to finish. Gary, one of them. Dolly was another dear, close friend. Dolly is dead. I actually found Dolly dead in her house the day when I had called her to go up and pick up package she was holding for me, with more of this information. That package was never found.
@@ -892,7 +892,7 @@ What model or type of camcorder did you use?
 The camcorder was a eight millimeter camcorder, a Nikon.
 
 [00:52:46] Art Bell:  
-A straight eight and a Nikon. All right, Doctor, hold on. We'll be right back. And yes, we are now opening phone lines. I've got a couple of other fax questions, and then we're going to the phone lines for Doctor Reed and Robert Raith. I'm Art Bell. This is Coast to Coast AM. Let me continue once again, Doctor Reed and Robert Raith, gentlemen. Welcome back. Just a few more fax questions, and off to the phones. This one says, " Art, you have seen Dr. Reed's video? Could you give the listening audience an honest, straight-out opinion of it and a little more verbal description of it?" Well, my opinion would be that it was a verbal description. Let's see, it was a lot of running, a lot of very hard breathing. Somebody in the middle of a well, I guess, a panic attack would be what I would describe. And some of it was steady. Most of it was running or moving. And you got to see the obelisk in the video, the alien. All of it appears roughly as in the still photographs, and backs those up. So I don't know what else I can say. You've got to see the video, and I assume at some point the audience will get an opportunity to do that. Did Dr. Reed meet any hikers coming back down the trail while carrying the alien bundle?
+A straight eight and a Nikon. All right, Doctor, hold on. We'll be right back. And yes, we are now opening phone lines. I've got a couple of other fax questions, and then we're going to the phone lines for Doctor Reed and Robert Raith. I'm Art Bell. This is Coast to Coast AM. Let me continue once again, Doctor Reed and Robert Raith, gentlemen. Welcome back. Just a few more fax questions, and off to the phones. This one says, "Art, you have seen Dr. Reed's video? Could you give the listening audience an honest, straight-out opinion of it and a little more verbal description of it?" Well, my opinion would be that it was a verbal description. Let's see, it was a lot of running, a lot of very hard breathing. Somebody in the middle of a well, I guess, a panic attack would be what I would describe. And some of it was steady. Most of it was running or moving. And you got to see the obelisk in the video, the alien. All of it appears roughly as in the still photographs, and backs those up. So I don't know what else I can say. You've got to see the video, and I assume at some point the audience will get an opportunity to do that. Did Dr. Reed meet any hikers coming back down the trail while carrying the alien bundle?
 
 [00:54:16] Jonathan Reed:  
 No, no.
@@ -1537,7 +1537,7 @@ Oh, I'm behind it.
 Call some publishers and tell them to get on the ball to help us get this thing out.
 
 [01:23:20] Caller 8:  
-Well, I sketched on that one night. I had three encounters with three different things, and I sketched them. I called Art one night and I said I was going to fax them, but I don't have a fax machine. And I sat here for months and months thinking, " What fax person am I going to bring these pictures to?"
+Well, I sketched on that one night. I had three encounters with three different things, and I sketched them. I called Art one night and I said I was going to fax them, but I don't have a fax machine. And I sat here for months and months thinking, "What fax person am I going to bring these pictures to?"
 
 [01:23:32] Art Bell:  
 Yeah, well, that's true. All right, thank you very much. Yeah, this is getting more and more serious by the moment, and I guess the most serious job for you now is trying to get this published. Correct.
@@ -1576,7 +1576,7 @@ You can characterize.
 Well, we had the ideal example of that earlier in the evening on Fox.
 
 [01:27:20] Jonathan Reed:  
-Right, we did. One of the things that people keep saying is they say, " Well, these pictures are too clear."
+Right, we did. One of the things that people keep saying is they say, "Well, these pictures are too clear."
 
 [01:27:25] Art Bell:  
 I know. Well, I know people aren't satisfied.
@@ -2872,7 +2872,7 @@ Okay, is that? Are you going to include copies of that or anything in your?
 No, I'm not, because these people are innocent bystanders that are left, and my life and my significant other's life were totally torn apart because of this event. I mean, I lost my relationship because of this event. I lost my best friend because of this event, and I am not going to throw their names into the hat to again be torn apart.
 
 [02:12:20] Caller 26 (Jerry):  
-You know, I kind of wish I was your friend because I'd throw my name in. That's what I would do for a true friend of mine. Second question I had was, why do you? If you fear this whole incident, you know, you did. I did hear the first airing that you had on this, and you said that you spent a lot of time dodging people that were out after you, and you spent much time in fear, intense fear. In fact, you had said, " Why now do you want to write a book about this? I mean, wouldn't you just want to get away from it?"
+You know, I kind of wish I was your friend because I'd throw my name in. That's what I would do for a true friend of mine. Second question I had was, why do you? If you fear this whole incident, you know, you did. I did hear the first airing that you had on this, and you said that you spent a lot of time dodging people that were out after you, and you spent much time in fear, intense fear. In fact, you had said, "Why now do you want to write a book about this? I mean, wouldn't you just want to get away from it?"
 
 [02:12:58] Jonathan Reed:  
 Well, I've tried to get away from it for two years, and I've learned a lot of things in those two years that I never knew before. And I think a lot of those things that I've experienced and that I've learned, other people would like to know also.

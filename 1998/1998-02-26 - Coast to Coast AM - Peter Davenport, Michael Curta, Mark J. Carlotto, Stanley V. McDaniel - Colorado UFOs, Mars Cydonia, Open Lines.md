@@ -62,7 +62,7 @@ And four minutes. Of course, this is only a preliminary estimate on the basis of
 Right.
 
 [00:09:03] Peter Davenport:  
-But in preparation for the program tonight, I pulled down a copy of an old UFO book published in 1956, written by Edward J. Ruppelt or Ruppelt. I'm not sure how it's pronounced. It's very popular. It's entitled " The Report on Unidentified Flying Objects." That was back in the days when the Air Force admitted that they were investigating this type of phenomenon.
+But in preparation for the program tonight, I pulled down a copy of an old UFO book published in 1956, written by Edward J. Ruppelt or Ruppelt. I'm not sure how it's pronounced. It's very popular. It's entitled "The Report on Unidentified Flying Objects." That was back in the days when the Air Force admitted that they were investigating this type of phenomenon.
 
 [00:09:26] Art Bell:  
 Blue Book time.
@@ -518,7 +518,7 @@ All right, I would like to ask you about this. Professor Van Flandern has said p
 Mark, you just did a statistical study. Do you want to go on that?
 
 [00:52:01] Mark J. Carlotto:  
-You know, people ask, " What do you think the odds are?" And I did a fairly detailed study based on a lot of people's work over the years, and came up with odds between a hundred to one and a hundred thousand to one in favor of the you know in favor of artificiality. So I would be you know people ask me, and I tell them I would be very surprised if these structures turned out to be natural. That's not you know if they turn out to be natural then you know there's always a possibility that we're looking at very strange geology here but all the indicators and there's well over a dozen independent pieces of evidence that point towards artificiality.
+You know, people ask, "What do you think the odds are?" And I did a fairly detailed study based on a lot of people's work over the years, and came up with odds between a hundred to one and a hundred thousand to one in favor of the you know in favor of artificiality. So I would be you know people ask me, and I tell them I would be very surprised if these structures turned out to be natural. That's not you know if they turn out to be natural then you know there's always a possibility that we're looking at very strange geology here but all the indicators and there's well over a dozen independent pieces of evidence that point towards artificiality.
 
 [00:52:44] Stanley V. McDaniel:  
 I should mention in the I'm sorry did I interrupt?
@@ -776,7 +776,7 @@ That's the type of thing that might be found, and you can predict perhaps what w
 Yeah.
 
 [01:14:05] Stanley V. McDaniel:  
-That that raised suspicions that he actually had a photo because he may have taken one in October and it still looked like a face, and so then he had to try to cover himself by saying, " Well, if it still looks like a face, then that doesn't prove anything." But I don't think that either the public or the scientists are going to fall for that kind of reasoning.
+That that raised suspicions that he actually had a photo because he may have taken one in October and it still looked like a face, and so then he had to try to cover himself by saying, "Well, if it still looks like a face, then that doesn't prove anything." But I don't think that either the public or the scientists are going to fall for that kind of reasoning.
 
 [01:14:26] Art Bell:  
 Well, I had to say this, or maybe I don't, but with the exception of the difference, tonight's show versus the show we did with Hoagland the other night, Hoagland suggested there would be an ideal imaging opportunity mid March. You seem to disagree with that.
@@ -1211,7 +1211,7 @@ You mean like the last days?
 Yeah.
 
 [01:55:17] Art Bell:  
-I'll answer that this way. I am not a very traditionally religious person myself. I am a spiritual person. I think I'm quite spiritual, but in the classic sense of the God of the Bible and so forth, I'm certainly not what one would call devout. I think there is a Creator. I believe in a Creator. I no longer call myself a Christian because when I do, people get angry and say, " With what you believe, you can't be a Christian." Well, all right. So I am whatever I am. Do do I? You look. I think something is coming. That's why I wrote the book I wrote. I wrote a book called The Quickening, by the way. I should tell you how to get that. I haven't done it in a long time. And it outlined what virtually is going on right now in the world. About well, now over a year ago, huh? So I'm sorry, I can't give you a religiously based take on what I think is coming. I just think something is coming, a big change is coming, and pretty soon. West of the Rockies, you're on the air.
+I'll answer that this way. I am not a very traditionally religious person myself. I am a spiritual person. I think I'm quite spiritual, but in the classic sense of the God of the Bible and so forth, I'm certainly not what one would call devout. I think there is a Creator. I believe in a Creator. I no longer call myself a Christian because when I do, people get angry and say, "With what you believe, you can't be a Christian." Well, all right. So I am whatever I am. Do do I? You look. I think something is coming. That's why I wrote the book I wrote. I wrote a book called The Quickening, by the way. I should tell you how to get that. I haven't done it in a long time. And it outlined what virtually is going on right now in the world. About well, now over a year ago, huh? So I'm sorry, I can't give you a religiously based take on what I think is coming. I just think something is coming, a big change is coming, and pretty soon. West of the Rockies, you're on the air.
 
 [01:56:32] Caller 6:  
 Hi. Hi, Art.
@@ -1793,7 +1793,7 @@ Sure.
 All right. Stay right where you are. Don't move, especially on that phone.
 
 [02:27:37] Art Bell:  
-Oh, you're not gonna believe this. I got a fax. Well, I'll tell you about it in a minute. This ought to be good though. Keith, if you've got that handy, put it back on the front page so people can see it. Would you please? On the latest news and web items. We've got a caller on the line. I need to finish this call and then the author of the article entitled " Is Art Bell on Secret Government Black Op Payroll" is online. He sent me a fax. I'll read you the fax. If you want to see this article, saying that I, speculating that I might be on the black ops payroll, I did say indictment earlier. Invites me sort of. This person is on the line, and we're going to talk to him in a moment. West of the Rockies, you're back on the air. Hello.
+Oh, you're not gonna believe this. I got a fax. Well, I'll tell you about it in a minute. This ought to be good though. Keith, if you've got that handy, put it back on the front page so people can see it. Would you please? On the latest news and web items. We've got a caller on the line. I need to finish this call and then the author of the article entitled "Is Art Bell on Secret Government Black Op Payroll" is online. He sent me a fax. I'll read you the fax. If you want to see this article, saying that I, speculating that I might be on the black ops payroll, I did say indictment earlier. Invites me sort of. This person is on the line, and we're going to talk to him in a moment. West of the Rockies, you're back on the air. Hello.
 
 [02:28:39] Caller 14 (Crow):  
 Hi. Yeah, I was just wanted to kind of go along with you on what you are saying about the Big Bang theory and stuff. I can't really get into it either. It doesn't seem possible that all the material in the universe could be squeezed down.
@@ -1868,7 +1868,7 @@ Yeah, I just turned it on. I was getting actually I was going to go to bed early
 My words, huh?
 
 [02:31:18] Caller 15 (Michael Hemmingson):  
-Yeah, and I called my girlfriend up, and she goes, " Isn't that something?" She goes, " Don't you remember that article?" And I went, " Oh, yeah, that is my writing."
+Yeah, and I called my girlfriend up, and she goes, "Isn't that something?" She goes, "Don't you remember that article?" And I went, "Oh, yeah, that is my writing."
 
 [02:31:26] Art Bell:  
 Uh huh.
@@ -1904,7 +1904,7 @@ Yeah, I noticed that the posting said July of '97. I know I wrote it long before
 Little time compression there, Michael.
 
 [02:32:20] Caller 15 (Michael Hemmingson):  
-Well, yeah, I think it had been reposted or bounced around because since then, you know, I usually get like one or two emails a month about it. Usually, people saying, " Oh, I agree with you," you know.
+Well, yeah, I think it had been reposted or bounced around because since then, you know, I usually get like one or two emails a month about it. Usually, people saying, "Oh, I agree with you," you know.
 
 [02:32:30] Art Bell:  
 But it was so specific, you know. There I am, a talk show host, languishing in obscurity, a regional celebrity, but not known worldwide. Then all of a sudden, I connect with the right guys in government, and the show goes.
@@ -2009,7 +2009,7 @@ Can you understand that a lot of people reading your story, your speculation, wo
 I could understand that, but having gone when I went on your webpage to reread it again of something I wrote a year ago and riddled with typos too because I was probably up late at night when I did it. Not sure if they would actually think I was being serious, or if it was just merely a speculation. Not as, oh yes, our Bill is a CIA agent or something like that.
 
 [02:36:11] Art Bell:  
-That this regional talk show host would meet up with these MIB types, and they would say, " Let's not stop him. It is decided. Your words, quote, let's make him bigger for our purposes."
+That this regional talk show host would meet up with these MIB types, and they would say, "Let's not stop him. It is decided. Your words, quote, let's make him bigger for our purposes."
 
 [02:36:24] Caller 15 (Michael Hemmingson):  
 Well, I'm not too sure about your history. As I understand it, you originally, when you were regional, your show was more political in nature. You weren't discussing
@@ -2072,7 +2072,7 @@ Yeah. Well, it's one of them. It's an old Macintosh SE.
 Oh, Macintosh! That explains it.
 
 [02:38:28] Caller 15 (Michael Hemmingson):  
-It's a little fast. And there's a writer who recently wrote this great novel about being in prison. And he was I was talking to him, and we got I started talking about you, and he said, " Oh yeah, we all listen to him all the time." And I can just imagine people being in prison listening to your show, and their paranoia is being fueled too, you know.
+It's a little fast. And there's a writer who recently wrote this great novel about being in prison. And he was I was talking to him, and we got I started talking about you, and he said, "Oh yeah, we all listen to him all the time." And I can just imagine people being in prison listening to your show, and their paranoia is being fueled too, you know.
 
 [02:38:50] Art Bell:  
 Well, I suppose so. It also mentions here two of his frequent guests are Linda Moulton Howe and Whitley Strieber, both of whom have been known operatives of the CIA on UFO disinformation. Now, where did you get that?

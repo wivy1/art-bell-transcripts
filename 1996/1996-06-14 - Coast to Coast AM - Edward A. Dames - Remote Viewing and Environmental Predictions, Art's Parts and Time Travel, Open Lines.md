@@ -23,7 +23,7 @@ Well, you know, this guy, since the fact, seemed to feel that you were hiding yo
 Well, I enlisted as a paratrooper in 1967. I took a short break to go to Berkeley, University of California at Berkeley, where I was the distinguished military graduate from Berkeley's ROTC program in 1978. And after being commissioned, served some time with the Second Armored Cavalry Regiment in Nuremberg, Germany, as an electronic warfare officer. I was recruited from that assignment to go into the world of black intelligence, and there my odyssey began.
 
 [00:05:02] Art Bell:  
-Do they come to you, by the way, and tap you on the shoulder and say, " We've got special work for you"? Or can you even talk about how it happens?
+Do they come to you, by the way, and tap you on the shoulder and say, "We've got special work for you"? Or can you even talk about how it happens?
 
 [00:05:11] Edward A. Dames:  
 Only in the very elite units. Some of the the the sexier jobs in the military, and by the way, it's the CIA and the Army that collect intelligence. The others analyze, but it's the Army and the CIA that actually have intelligence officers. For the for the very sexy jobs, you have to be a water walker, superb officer. But for the extremely elite units, you are tapped on the shoulder. I was tapped on the shoulder. You were tapped on the shoulder for three very elite units.
@@ -59,10 +59,10 @@ Right, and and so I guess that brings us to at some point, you got converted fro
 Yes, I can in both a general and a specific way, but the specifics aren't aren't that interesting. Essentially, the CIA and the Army saw some promise in using naturally gifted psychics to explore remotely-that is, at a distance-foreign intelligence problems. And an experiment was begun at Stanford Research Institute in the late 1970s under the auspices of Dr. Harold Puthoff and the Remote Viewing Laboratory there to take a look at the performance of some of these natural psychics. And it was deemed by the CIA and later by the Army that there was something worthy of being looked at, so money was thrown at that-a few million dollars a year, actually a couple of million dollars a year for the first several years. And what we were looking for was one, proof that the capability existed, and two, validation that it could be useful against in intelligence operations. And that's essentially where the money began to to to flow. All
 
 [00:09:29] Art Bell:  
-Right, I saw Stansfield Turner, former CIA head, affirm on a videotape that you sent. It was a Seattle story, I think. He affirmed, " Yes, this works." Yes, he said. We had one psychic, for example, that described specific military installations inside the Soviet Union, information that turned out to be in detail correct. So, so he said it works. And then there was the head of the Navy, at the time they interviewed as well, and he said, " Yes, there is such an operation underway. No, I won't talk about it, and I can't talk about it." So everybody way up is affirming that all this went on, but they still won't talk about it, will they?
+Right, I saw Stansfield Turner, former CIA head, affirm on a videotape that you sent. It was a Seattle story, I think. He affirmed, "Yes, this works." Yes, he said. We had one psychic, for example, that described specific military installations inside the Soviet Union, information that turned out to be in detail correct. So, so he said it works. And then there was the head of the Navy, at the time they interviewed as well, and he said, "Yes, there is such an operation underway. No, I won't talk about it, and I can't talk about it." So everybody way up is affirming that all this went on, but they still won't talk about it, will they?
 
 [00:10:13] Edward A. Dames:  
-It's. I never have I seen a black program, and this was very classified at the time. Only a handful of people in America were read on or briefed on the project. Never have I seen a intelligence program Subject is such ostracism and revulsion by so many officials, and yet so attractive to so many others. We often called ourselves. I was the operations and training officer for the United States training officer because there were breakthrough techniques that were developed. I can talk about if you'd like. This program was was connected in some people's minds with the occult. For instance, most some people are familiar with something called the the Presidential Foreign Intelligence Board, the PFIAD. And this the head of this group in the early 1980s was approached by a colleague of mine and was briefed on the existence of my unit, this man went sheet white and said that man should not know these things until he dies. And at that time, we closed the books up and said, " Well, that's all we have, sir. We're out of here."
+It's. I never have I seen a black program, and this was very classified at the time. Only a handful of people in America were read on or briefed on the project. Never have I seen a intelligence program Subject is such ostracism and revulsion by so many officials, and yet so attractive to so many others. We often called ourselves. I was the operations and training officer for the United States training officer because there were breakthrough techniques that were developed. I can talk about if you'd like. This program was was connected in some people's minds with the occult. For instance, most some people are familiar with something called the the Presidential Foreign Intelligence Board, the PFIAD. And this the head of this group in the early 1980s was approached by a colleague of mine and was briefed on the existence of my unit, this man went sheet white and said that man should not know these things until he dies. And at that time, we closed the books up and said, "Well, that's all we have, sir. We're out of here."
 
 [00:11:29] Art Bell:  
 I would you say the military and the Pentagon and so forth keep all of this secret and won't talk about it because of its sensitive nature or because it is to them an embarrassment?
@@ -161,7 +161,7 @@ Kuwait. I'm sorry.
 The National Security Council, 48 hours prior to the entrance of the Allies into Kuwait, actually we had recon units in, in as you might guess, special forces recon and Marine LURPS, and they were reporting all clear except the NSC was concerned that with pullout of Baghdad troops of Iraqi troops, there may have been a stay behind weapon of mass destruction, either something like the equivalent of a tactical nuclear weapon, half a meg, one meg, or a biological or chemical weapon, and that's when my company was asked to take a look.
 
 [00:24:53] Art Bell:  
-So this is after you were gone from the military. You had established PSI TECH, and they came to you on a private basis and said, " Take a look, will you?"
+So this is after you were gone from the military. You had established PSI TECH, and they came to you on a private basis and said, "Take a look, will you?"
 
 [00:25:02] Edward A. Dames:  
 That's correct.
@@ -193,7 +193,7 @@ I see.
 And there we found the the biological warfare program hidden amidst the agricultural department. And I was actually the Army's biological warfare case officer. So together with Dr. Barry Ehrlich at the Armed Forces Medical Intelligence Center, we demonstrated to the National Security Council that biochemical warfare was offensive. Biochemical warfare program was ongoing in the Soviet Union, and as a result of that, we briefed the President of the United States, and we set up the Btac, the Biological Threat Analysis Center, Fort Detrick, Maryland, the former home of the Army's own offensive chemical warfare program, biological warfare program.
 
 [00:27:04] Art Bell:  
-Wow. So I thought it was important that the audience understand a little background and what you have done, and that you were involved with the military. People have been, as I said, sending me faxes saying things like, " You have no idea what this man was doing. He was involved in the military."
+Wow. So I thought it was important that the audience understand a little background and what you have done, and that you were involved with the military. People have been, as I said, sending me faxes saying things like, "You have no idea what this man was doing. He was involved in the military."
 
 [00:27:20] Edward A. Dames:  
 I'm quite proud of my background and the job I did for my country. And the taxpayers should note that the technology that my company possesses today, they essentially paid for.
@@ -265,7 +265,7 @@ All right, all right, all right. Good enough. I appreciate that. It's just that 
 It was extremely frightening to members of Congress that were briefed on the existence of our programs. Exactly. The heads of the Senate and the House Intelligence Committees-they were frightened to death because in a world an ideal world where there were no secrets, politicians had a very difficult time surviving in that world. They were the ones that were the most brittle.
 
 [00:32:22] Art Bell:  
-Yeah, they have a tough enough time as it is. So, if Bob Dole's campaign people came to PSI TECH and said, " Look, we're in trouble with this campaign. We've got this guy Clinton. We need to know what's going on," and they laid cash on the table at PSI TECH. Now, I know you've done work, for example, looking at Japanese car companies for American car companies.
+Yeah, they have a tough enough time as it is. So, if Bob Dole's campaign people came to PSI TECH and said, "Look, we're in trouble with this campaign. We've got this guy Clinton. We need to know what's going on," and they laid cash on the table at PSI TECH. Now, I know you've done work, for example, looking at Japanese car companies for American car companies.
 
 [00:32:47] Edward A. Dames:  
 Actually, that was serendipitous. We were approached by a very large automobile company that wanted to help us. They wanted us to help them research hydrogen power plants and to take a look at some of their potential designs to see if there were dead end research pathways. In so doing, when you go into this library in the sky, if you will, what we call the matrix, the collective unconscious, we pulled out designs that were Japanese and German. And so it was it was serendipitous. It was not intentional. That's called you know corporate espionage or the the more polite term these days is business research. Business
@@ -295,7 +295,7 @@ Well, you've had a lot of students. Do you, without naming any, because I wouldn
 Yes, they're out there doing the work. Most I I just trained a team of about ten Germans, extremely good remote viewers, and they're putting together their own team.
 
 [00:34:36] Art Bell:  
-Suppose again, I was on the Bob Dole campaign, and I came in, laid cash on the table, and said, " All right, I understand you can't do it. Give me some names."
+Suppose again, I was on the Bob Dole campaign, and I came in, laid cash on the table, and said, "All right, I understand you can't do it. Give me some names."
 
 [00:34:44] Edward A. Dames:  
 I would never give you the names of my students, unless the students volunteered their names.
@@ -1110,7 +1110,7 @@ Only a few. Only a few, and those are the ones that lack one of the aforemention
 Mm-hmm. Are
 
 [01:50:45] Edward A. Dames:  
-There? We need stable people. They have to be emotionally stable. They're going to be undergoing some. One, it'll start off as, " Oh my God!" on day two or three. This really works to the point where they perceive things that they may wish they've never seen.
+There? We need stable people. They have to be emotionally stable. They're going to be undergoing some. One, it'll start off as, "Oh my God!" on day two or three. This really works to the point where they perceive things that they may wish they've never seen.
 
 [01:51:01] Art Bell:  
 May wish they'd never seen. Is it? Is it? What do we know about the nature of the threat of the future, Major? Knowing some of the things that you know, can we change them? And if we can, should we?
@@ -1347,7 +1347,7 @@ Yes.
 Sounds very genuine. I believe that from just listening that he believes what he says.
 
 [02:09:10] Art Bell:  
-Okay, let me stop you, okay, and tell you that prior to the show, I did do quite a bit of research. He supplied me with the material. Former CIA chief Stansfield Turner said, " Yes, absolutely, this is real." That's chief former chief CIA.
+Okay, let me stop you, okay, and tell you that prior to the show, I did do quite a bit of research. He supplied me with the material. Former CIA chief Stansfield Turner said, "Yes, absolutely, this is real." That's chief former chief CIA.
 
 [02:09:30] Caller 1 (Dan):  
 We're willing that they're doing it,
@@ -1470,7 +1470,7 @@ Then, then again, like Major James said, something rose up from the surface of M
 Well, did you know that Gordon Michael Scallion predicted that Phobos would break from its orbit and head toward Earth?
 
 [02:15:06] Caller 2:  
-Oh yes, I remember hearing that. That was another one of those. I said, " Give me a break."
+Oh yes, I remember hearing that. That was another one of those. I said, "Give me a break."
 
 [02:15:10] Art Bell:  
 Yeah, I know, but the trouble is, thank you. You hear it, and then you hear it again, and you hear it again, and you begin to hear it from so many sources, and it begins to get to you a little bit. It gets to me. But I'll tell you, you should do what I do, and that is reset yourself, even if life is going to end tomorrow, the next day, next year, five years, six years, whatever life you've got to live. For goodness' sakes, go ahead and live it. That's that's my attitude. Enjoy life. Love your family. Do the right thing. Take individual action. Just you know, don't go crackers. Live your life and enjoy it for whatever amount of time we're gifted with it, and then you'll be okay, no matter what happens. Does that cheer you up? Wildcard line, you're on the air.
