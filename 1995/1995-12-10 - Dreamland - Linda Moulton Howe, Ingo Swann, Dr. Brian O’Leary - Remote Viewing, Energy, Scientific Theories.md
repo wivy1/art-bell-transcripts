@@ -915,7 +915,13 @@ Well, do you know of Wayne Green?
 Yes, I know of him, and and we exchange our magazines, and I respect or not magazine, my books for his magazine and and his books, and and I respect his work a lot. I I think that we're all like pioneers, sometimes lonely, attempting to bring in a new paradigm. Because boy, do we ever need it. We need it for the earth, and as I said before, I you know I think Wayne's ideas are truly revolutionary, and a number of other people. The government, such as it is now, is not really helping us move into this new era. It needs vision and needs leadership, and we, at the very least, in terms of science and technology, need a free energy research and development laboratory.
 
 [01:30:46] Art Bell:  
-Well, we are truly rudderless in the in in the. What was it they had with Bush, President Bush, the vision thing? We we don't do the wild thing. It's 702-727-1295. Okay, first time caller line. You're on the air with Doctor O'Leary. Hello. How you doing? I'm doing fine. All right. Where are you?
+Well, we are truly rudderless in the in in the. What was it they had with Bush, President Bush, the vision thing? We we don't do the wild thing. It's 702-727-1295. Okay, first time caller line. You're on the air with Doctor O'Leary.
+
+[01:31:05] Caller 11:  
+Hello. How you doing?
+
+[01:31:06] Art Bell:  
+I'm doing fine. All right. Where are you?
 
 [01:31:10] Caller 11:  
 I'm calling from Minneapolis. Okay. I talked to you a couple weeks back when we did those compass readings.
