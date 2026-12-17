@@ -377,7 +377,7 @@ Sure.
 I don't know what people would ask. It's all pretty self-explanatory, but we can find out. East of the Rockies, you're on the air with Walt Umenhofer. Hello there. Hi. Hi. Where are you? In Eugene, Oregon. Eugene, Oregon. All right. Well, you're on the air.
 
 [00:31:27] Caller 1 (Ron):  
-This is Ron in Houston, Texas. I'm not New Zealand, Oregon.
+This is Ron in Houston, Texas. I'm not in Eugene, Oregon.
 
 [00:31:31] Art Bell:  
 Oh, Ron, Houston, Texas. Yeah, that's what I meant to ask. Where you were? Yes, sir. Okay. Well, you're on the air with Walt.
