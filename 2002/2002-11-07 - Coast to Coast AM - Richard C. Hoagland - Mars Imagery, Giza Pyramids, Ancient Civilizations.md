@@ -2911,7 +2911,7 @@ I'm sure they do, and I'm sure it's all inside, waiting for the right political 
 Let's talk about political stuff for a second. The Russian photographs that we got that so surprised me because they verified what NASA did, and then I know you went after the Russians. You tried to open a dialogue with the Russians. Tell us what happened.
 
 [02:20:47] Richard C. Hoagland:  
-Well, I this is going to sound really awful, Art, but I can't because literally the just before airtime.
+Well, I this is going to sound really awful, Art, but I can't because literally just before airtime.
 
 [02:20:56] Art Bell:  
 Yes.
