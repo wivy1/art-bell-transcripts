@@ -758,7 +758,7 @@ Oh, pretty good. Yeah, I got a ghost story. I got to kind of set the stage for a
 Is this in San Francisco?
 
 [00:40:58] Caller 3 (Steve):  
-Ah, it's just outside. All right. And so anyway, we saw somebody going up, or she did, going up to the house, and he, you know, was dressed in a suit, looked like a real estate agent. So she caught him, and he goes, "Yeah, the guy's going to sell the house." So we ended up making an offer and we bought the house. And we kept noticing it was really rundown, had old wiring in it, and you know, wasn't many lights. So it was really kind of a dark, dark house anyway. And we used to feel like somebody was, you know, following us. And you'd turn around and you'd get like a glimpse of something, you know, moving real quick away, but you never really saw it.
+Ah, it's just outside. All right. And so anyway, we saw somebody going up, or she did, going up to the house, and he, you know, was dressed in a suit and looked like a real estate agent. So she caught him, and he goes, "Yeah, the guy's going to sell the house." So we ended up making an offer and we bought the house. And we kept noticing it was really rundown, had old wiring in it, and you know, wasn't many lights. So it was really kind of a dark, dark house anyway. And we used to feel like somebody was, you know, following us. And you'd turn around and you'd get like a glimpse of something, you know, moving real quick away, but you never really saw it.
 
 [00:41:37] Art Bell:  
 So corner of the eye kind of deal.
@@ -824,13 +824,13 @@ Yeah, but I mean, you know, nothing. I mean, once in a while, you'd hear somethi
 Yes.
 
 [00:44:15] Caller 3 (Steve):  
-You know we, you know, didn't get too worried. Anyway, there was one day and we were sitting around in the front room, and I was sitting in a chair by the door, and there were three or four my friends, and we were having a few beers and just sitting back and talking. It was a nice day, and we had a cat that was given to us by a friend of my wife's who got married, and her husband was allergic to cats, so they had to get rid of it. So we adopted this cat,
+You know we, you know, didn't get too worried. Anyway, there was one day and we were sitting around in the front room, and I was sitting in a chair by the door, and there were three or four of my friends, and we were having a few beers and just sitting back and talking. It was a nice day, and we had a cat that was given to us by a friend of my wife's who got married, and her husband was allergic to cats, so they had to get rid of it. So we adopted this cat,
 
 [00:44:48] Art Bell:  
 Yeah.
 
 [00:44:49] Caller 3 (Steve):  
-And it was a very unusual cat, kind of quiet, not wild like yours, but you know, it was an interesting cat, had a personality, you know, and so anyway, we were sitting there, and this cat come running up close to where I was sitting, and sat down, and looked up over my right shoulder, like it was looking at something there. Wasn't looking at me anyway. The front door opened
+And it was a very unusual cat, kind of quiet, not wild like yours, but you know, it was an interesting cat, had a personality, you know, and so anyway, we were sitting there, and this cat come running up close to where I was sitting, and sat down, and looked up over my right shoulder, like it was looking at something there. It wasn't looking at me anyway. The front door opened
 
 [00:45:16] Art Bell:  
 By itself?
@@ -1493,7 +1493,7 @@ As the ghost was disappearing, you know, dissipating, yes, I have a dingo, and h
 Put his tongue on the mouthpiece of the phone?
 
 [01:25:58] Caller 10 (Elizabeth):  
-Yeah, while you were talking about that dog, and he was smile, he you know, he has a smile, and then he just settled right down, he's sleeping.
+Yeah, while you were talking about that dog, and he was smiley, you know, he has a smile, and then he just settled right down, he's sleeping.
 
 [01:26:08] Art Bell:  
 And a dingo? That's from Australia, isn't it?
@@ -1523,7 +1523,7 @@ Well, listen. I got a funny story for you. You were talking about people, artist
 Yeah.
 
 [01:27:02] Caller 10 (Elizabeth):  
-So during the service, a guest medium. It was a very nice elderly lady. She didn't know me from Adam, but she came over to me and put her hand on my shoulder, and she said, "My dear, I have a message from an aunt, a vibration aunt." And she said her name is Bert, and she kind of thought that was odd for a lady. And then she said, "Oh, it's Bertha. Did you have an aunt who called Bert?" And I said, "That's right." Well, she said she says to tell you, my dear, that the tears you've shed for so long will soon be over, and that was the end of the message. And I kind of had an idea what she was talking about, but I wasn't sure. And so on my way home, I was in the subway and waiting on the platform, and I was just wandering around. Suddenly, something made me turn around, and hanging in the air was- it was like life- more than life-size, and it was my aunt's ex-husband who was deceased.
+So during the service, a guest medium. It was a very nice elderly lady. She didn't know me from Adam, but she came over to me and put her hand on my shoulder, and she said, "My dear, I have a message from an aunt, a vibration aunt." And she said her name is Bert, and she kind of thought that was odd for a lady. And then she said, "Oh, it's Bertha. Did you have an aunt you called Bert?" And I said, "That's right." Well, she said she says to tell you, my dear, that the tears you've shed for so long will soon be over, and that was the end of the message. And I kind of had an idea what she was talking about, but I wasn't sure. And so on my way home, I was in the subway and waiting on the platform, and I was just wandering around. Suddenly, something made me turn around, and hanging in the air was- it was like life- more than life-size, and it was my aunt's ex-husband who was deceased.
 
 [01:28:04] Art Bell:  
 In the middle of the air.
@@ -2156,7 +2156,7 @@ I had the strangest occurrence happen to me about a week and a half ago.
 Yes.
 
 [02:08:21] Caller 16 (Josie):  
-I was listening to your program, and I fell asleep on the couch. And then when I woke up, I realized your program was off. So I went get up, went to shut the radio off, and it was totally off.
+I was listening to your program, and I fell asleep on the couch. And then when I woke up, I realized your program was all through. So I went get up, went to shut the radio off, and it was totally off.
 
 [02:08:36] Art Bell:  
 You mean it wasn't on?
@@ -2480,7 +2480,7 @@ Okay. Well, I have to say first of all that my like my family, the women in my f
 Yes.
 
 [02:29:00] Caller 20 (India):  
-And so I guess I inherited that. So when I was about 13 or so, and I wasn't supposed to be out at night, but I was anyway. I was living over at a friend's house. I went down to there's this park in town, you know, by an old, you know, by a lake, and it's surrounded. I mean, it's beautiful. It's surrounded by all these old mansions because where we live is like the biggest paper producing place in the world.
+And so I guess I inherited that. So when I was about 13 or so, and I wasn't supposed to be out at night, but I was anyway. I was living over at a friend's house. I went down there. There's this park in town, you know, by an old, you know, by a lake, and it's surrounded. I mean, it's beautiful. It's surrounded by all these old mansions because where we live is like the biggest paper producing place in the world.
 
 [02:29:25] Art Bell:  
 Yes.
@@ -2660,7 +2660,7 @@ I work here.
 Or working in a place like that.
 
 [02:47:12] Caller 22 (Trevor):  
-I don't mind it. It's actually not too bad, considering some of the other stuff that goes on here, like you go through every once in a while, you hear music and TV's off. There's no radios on, and it's just all of a sudden you just cock your head a bit and you can hear it real faint. And you try and find it, you'll never find it. People come in and where's the bar? There's no bar. There is though. I can hear the music. There is no music, but and this is when I only had three people living here at the time.
+I don't mind it. It's actually not too bad, considering some of the other stuff that goes on here, like you go through every once in a while, you hear music and the TV's off. There's no radios on, and it's just all of a sudden you just cock your head a bit and you can hear it real faint. And you try and find it, you'll never find it. People come in and where's the bar? There's no bar. There is though. I can hear the music. There is no music, but and this is when I only had three people living here at the time.
 
 [02:47:39] Art Bell:  
 Do you tell them what it is?
@@ -2702,7 +2702,7 @@ Oh, and this is four and a half stories up, and I was on the like literally almo
 Well, you must really like your job.
 
 [02:50:37] Caller 22 (Trevor):  
-That's oh, I do. I've been here for three years. The one in the cafe, I asked her what her name was one day, just on a Ouija board, and she spelled it out for me. I couldn't pronounce it, and she got mad at me, and the vacuum cleaner quit working for three days. Works in every other room except for the vacuum cleaner, except for in the cafe. Yeah. So I just call her G from now on, and I said if you want me to call you anything, I'm calling you G, and that's it, 'cause I can't pronounce what you spelt out.
+That's oh, I do. I've been here for three years. The one in the cafe, I asked her what her name was one day, just on a Ouija board, and she spelled it out for me. I couldn't pronounce it, and she got mad at me, and the vacuum cleaner quit working for three days. Works in every other room except for the vacuum cleaner, except for in the cafe. Yeah. So I just call her G from now on, and I said if you want me to call you anything, I'm just calling you G, and that's it, 'cause I can't pronounce what you spelt out.
 
 [02:51:02] Art Bell:  
 Well,
