@@ -68,7 +68,7 @@ I'm glad you're covering that geomagnetic storm we're having. You know that Drud
 It should be interesting. And again, if you're even in mid latitudes, you might want to go out at night if you've never seen the aurora borealis. It really is an amazing thing to behold, and it really may come down to middle latitudes. We are really getting whacked.
 
 [00:02:15] Caller 2 (Dave):  
-Oh, this is you had a six, a seven, two eights, and the last one was a five. I don't know what it's up to now. Two eights in a row is is unusual. You mentioned that Arctic hole opening up, the biggest one ever.
+Oh, this is you had a 6, a 7, two 8s, and the last one was a 5. I don't know what it's up to now. Two 8s in a row is unusual. You mentioned that Arctic hole opening up, the biggest one ever.
 
 [00:02:25] Art Bell:  
 Yes, sir.
@@ -116,7 +116,7 @@ Okay.
 Thank you, and have a good morning. He's right. The sun, oh oh oh, here comes the sun. Good morning, everybody. I'm Art Bell. This is Coast to Coast AM.
 
 [00:04:19] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:05:46] Art Bell:  
 It is, and you know, once this is like a fairy tale. Oh wait a minute, the sound first, Maestro. I'm still marveling at what the Church of England is going to do, they're going to upgrade hell. Hell, which had been downgraded to a state of nothingness, is now going to be upgraded to the old burning pit and the river of fire and the torture and the screams and the tradition, more traditional hell. But it just doesn't seem to me that men in churches can decide what hell is going to be, and can they really decide? In other words, if you die tomorrow and you take the unfortunate down escalator, will what the Church of England has decided hell is to be be? I somehow doubt it. Suppose that's a plus for us, huh? West of the Rockies, you're on the air. Hello.
@@ -152,7 +152,7 @@ Who in the right mind is going to stop to take a picture of that without going t
 Nobody.
 
 [00:07:07] Caller 3 (Wayne):  
-I'd be out of there so fast, and you couldn't get me in a cave anyway. But
+I'd be out of there so fast, and you couldn't get me in a cave anyway. But-
 
 [00:07:10] Art Bell:  
 Yeah, I'm with you. I don't know how they could have it, but you can't go beyond that in saying why it might be fake.
@@ -161,7 +161,7 @@ Yeah, I'm with you. I don't know how they could have it, but you can't go beyond
 Oh, I know. I mean, it's a great picture that is that out of me.
 
 [00:07:21] Art Bell:  
-Yeah is that evil or what? That's not just an alien.
+Yeah, is that evil or what? That's not just an alien.
 
 [00:07:25] Caller 3 (Wayne):  
 It was malefic.
@@ -179,7 +179,7 @@ Well, I think it's claimed that it was taken in some sort of a cave in Saudi Ara
 Oh God! I wanted to ask you too. Are you going to still be broadcasting on your ham radio?
 
 [00:07:46] Art Bell:  
-Oh yes. What a ham! I'm a ham for life. I'm a ham for life. Thirty-eight, thirty, thirty-nine, thirty. I don't know. Seventy-five meter band somewhere in there.
+Oh yes. What a ham! I'm a ham for life. I'm a ham for life. Thirty-eight, thirty, thirty-nine, thirty. I don't know. 75-meter band somewhere in there.
 
 [00:07:54] Caller 3 (Wayne):  
 Okay. And one last thing too. I wanted to ask Neil. I didn't get through then.
@@ -188,7 +188,7 @@ Okay. And one last thing too. I wanted to ask Neil. I didn't get through then.
 Yes.
 
 [00:07:59] Caller 3 (Wayne):  
-Do you think there's any connection between the energy in the brain and spontaneous human combustion, like maybe the energy gone wild or something? I know it's a speculation, but I
+Do you think there's any connection between the energy in the brain and spontaneous human combustion, like maybe the energy gone wild or something? I know it's a speculation, but I-
 
 [00:08:13] Art Bell:  
 It's as good as any. I appreciate the call, sir, and I have no idea. My wife hands me the following: Hell is waiting for the wife to finish shopping at Walmart. Boy, is that the truth? Shopping is hell. I know it isn't that way for women, but shopping is hell. It's like the worst thing that I can imagine having to do. Shopping for clothes is double hell. That's an upgraded hell, where you have to kind of just wander around these racks of clothes, and it's just never been my thing. And I get fidgety, and I don't want to be around. And so I go over to the electronics area and I kill time looking at cool electronics, that's all right. But I mean, for normal things, normal needs, food, clothes, all these things you really need, sundries, it's awful. I mean, it's simply awful. It's like, maybe that is hell. Maybe hell is just like a mall. First time caller line, you're on the air. Hello.
@@ -206,7 +206,7 @@ Hey, I was listening to you tonight, and I, you know, the solar maxes and the po
 I didn't say that. I said that if we got hit hard enough, and we're getting hit pretty hard, that the magnetic field could either head down to almost nothing, or even reverse.
 
 [00:09:47] Caller 4 (Dave):  
-Okay. Well, I was just curious about the grand alignment that's supposed to happen on May fifth.
+Okay. Well, I was just curious about the grand alignment that's supposed to happen on May 5.
 
 [00:09:51] Art Bell:  
 Yes.
@@ -245,7 +245,7 @@ Superstorm.
 Yeah, Superstorm. You bet.
 
 [00:11:01] Art Bell:  
-Yeah, it's going to be a mini series on TV. You know.
+Yeah, it's going to be a miniseries on TV. You know.
 
 [00:11:04] Caller 5 (Mark):  
 Really?
@@ -254,7 +254,7 @@ Really?
 Yep.
 
 [00:11:05] Caller 5 (Mark):  
-What was the highest that ever made it on the chart? Art.
+What was the highest that ever made it on the chart, Art?
 
 [00:11:09] Art Bell:  
 And that's a good question. It made it. What depends on what chart you're talking about? Which chart? It made it to the bestseller in the New York Times.
@@ -263,7 +263,7 @@ And that's a good question. It made it. What depends on what chart you're talkin
 Oh, it did. Okay.
 
 [00:11:16] Art Bell:  
-It made it up to I think number ten on `amazon.com`.
+It made it up to, I think, number 10 on `amazon.com`.
 
 [00:11:20] Caller 5 (Mark):  
 Okay.
@@ -389,7 +389,7 @@ That's better. Oh, much better. Yes.
 All right. I said I didn't have much luck getting through with Mr. Steiger, but I was gonna, and plus none of your Ghost to Ghost episodes.
 
 [00:14:03] Art Bell:  
-Yes. Why do you have a ghost story?
+Yes. Why, do you have a ghost story?
 
 [00:14:07] Caller 7:  
 Well, sort of. A lot of like Mexican folklore is like kept alive in my family.
@@ -413,7 +413,7 @@ Peter, just before we begin, I sent you a photograph of this godforsaken whateve
 I have no idea what that is, Art. That's one of the weirdest looking creatures I've ever seen in my life. As I stared at it, and honestly, I don't like looking at images of aliens. Interestingly, even fictional ones. I'm not sure this is an alien, but it. I mean, it's alien, but God, it doesn't look like it's from this planet. I can see qualities of chupacabra in it. It looks like a bat. It looks somewhat reminiscent of that creature that allegedly was captured down in Brazil in 1997 at Varginha, Brazil. All I hope is that I hope it's not real.
 
 [00:15:30] Art Bell:  
-I hope it's not real too. I get these pictures, and a lot of times I look at them and I go, " Well, you know." And I present it for the audience. This one, I present it to you all, and I say, " I hope it's not real." And when you see it, you'll hope it's not real too.
+I hope it's not real too. I get these pictures, and a lot of times I look at them and I go, "Well, you know." And I present it for the audience. This one, I present it to you all, and I say, "I hope it's not real." And when you see it, you'll hope it's not real too.
 
 [00:15:43] Peter Davenport:  
 Yeah.
@@ -428,13 +428,13 @@ Yeah,
 Mr. Malin releasing photographs of Cydonia that have been in his desk drawer. We'll find out about that. But right now, you've got breaking news for us with witnesses on hand.
 
 [00:16:00] Peter Davenport:  
-All of what you presented is big news, and I think what we will present over the next hour will also be construed to be fairly big news. Art, in point of fact, I think we have two programs tonight: the first half hour and the second half hour, a completely different subject. Take great pride in knowing or suspecting that we're going to keep a lot of professional drivers wide awake, at least for the next sixty minutes or so.
+All of what you presented is big news, and I think what we will present over the next hour will also be construed to be fairly big news. Art, in point of fact, I think we have two programs tonight: the first half hour and the second half hour, a completely different subject. Take great pride in knowing or suspecting that we're going to keep a lot of professional drivers wide awake, at least for the next 60 minutes or so.
 
 [00:16:25] Art Bell:  
 Attention, drivers! All right,
 
 [00:16:27] Peter Davenport:  
-We have. I know we have two very special guests standing by. It's late for them. They've got early morning jobs. Let's get it on. So what I would like to do is give about a thirty second preface and get right to them because they've got some fascinating stories to tell. I guess in honor of the presidential elections this year, we're going down to Texas tonight. We've got two reports from Texas. One from last Saturday night, April first.
+We have. I know we have two very special guests standing by. It's late for them. They've got early morning jobs. Let's get it on. So what I would like to do is give about a thirty second preface and get right to them because they've got some fascinating stories to tell. I guess in honor of the presidential elections this year, we're going down to Texas tonight. We've got two reports from Texas. One from last Saturday night, April 1.
 
 [00:16:52] Art Bell:  
 I don't honor the elections. Anyway, continue.
@@ -446,7 +446,7 @@ I speak facetiously every once in a while on this program. Of course.
 Thank you.
 
 [00:17:02] Peter Davenport:  
-A gentleman who is down just northwest of Dallas, about ninety six miles, last Saturday night. I'm going to let him tell his own story of what flew over him and his friend as they drove back to their weekend rental cabin. It's hair-raising what they experienced, and the gentleman whom we're about to hear can tell it very well. Later on this half hour, we'll have another gentleman who saw something just this afternoon, very close to Dallas, on the outskirts of Dallas. I guess I like to bring fresh news to this program.
+A gentleman who is down just northwest of Dallas, about 96 miles, last Saturday night. I'm going to let him tell his own story of what flew over him and his friend as they drove back to their weekend rental cabin. It's hair-raising what they experienced, and the gentleman whom we're about to hear can tell it very well. Later on this half hour, we'll have another gentleman who saw something just this afternoon, very close to Dallas, on the outskirts of Dallas. I guess I like to bring fresh news to this program.
 
 [00:17:34] Art Bell:  
 All right, fresh it is. Then here is Joe from the Dallas area, and we're just going to call, we've got his whole name and everything, but we're just going to call him Joe from Dallas, unless he wants to give his whole name.
@@ -482,7 +482,7 @@ After a meal, we drove back towards the cabin. The time was approximately 9:30, 
 All right.
 
 [00:18:47] Caller 8 (Joe):  
-And so the visibility was extremely limited. I, there was a low ceiling of approximately two hundred to three hundred feet. So as we drove south on Highway 16 out of Graham, there was a pickup truck ahead of us, which turned off about a mile and a half out of town.
+And so the visibility was extremely limited. I, there was a low ceiling of approximately 200 to 300 feet. So as we drove south on Highway 16 out of Graham, there was a pickup truck ahead of us, which turned off about a mile and a half out of town.
 
 [00:19:04] Art Bell:  
 You're driving a late model SUV?
@@ -506,7 +506,7 @@ And shortly after that, we noticed a very, very bright light off to our left, ab
 Right.
 
 [00:19:22] Caller 8 (Joe):  
-And at first, we thought it might be lightning. And I said, Well, I don't see how it could be. The storm's coming from behind us, from the north. But I said, " What are those lights?" They were these lights were randomly projecting themselves at various angles, and I've never seen anything like that. And I was trying to figure out, was it a beacon of some sort?
+And at first, we thought it might be lightning. And I said, Well, I don't see how it could be. The storm's coming from behind us, from the north. But I said, "What are those lights?" They were these lights were randomly projecting themselves at various angles, and I've never seen anything like that. And I was trying to figure out, was it a beacon of some sort?
 
 [00:19:45] Art Bell:  
 Sounds like a scene from a movie. That's how it always begins. My God, what are those lights?
@@ -524,7 +524,7 @@ I did not hear anything.
 Okay.
 
 [00:20:23] Caller 8 (Joe):  
-I rolled the window down as this thing was going on. I couldn't hear any noise whatsoever. Dead silent. Because I thought it might have been a helicopter at first. Okay, and then. Well, we were kind of complaining about the light, and all of a sudden it just rose in the air. Well, and I said, I asked Paul. I said, " Is that a helicopter?" It just rose straight up.
+I rolled the window down as this thing was going on. I couldn't hear any noise whatsoever. Dead silent. Because I thought it might have been a helicopter at first. Okay, and then. Well, we were kind of complaining about the light, and all of a sudden it just rose in the air. Well, and I said, I asked Paul. I said, "Is that a helicopter?" It just rose straight up.
 
 [00:20:48] Art Bell:  
 What do you mean by it?
@@ -542,7 +542,7 @@ Yes.
 Saw this object, right? Mm. She. What did she actually see aside from a light? What?
 
 [00:21:03] Caller 8 (Joe):  
-What? What was nothing? The lights were so bright you couldn't see anything. They. They blinded your. Your vision about what the object might have been at that point.
+What? What was nothing? The lights were so bright you couldn't see anything. They blinded your vision about what the object might have been at that point.
 
 [00:21:14] Art Bell:  
 How far above your head do you believe it was at first?
@@ -563,7 +563,7 @@ Well, you're lucky. That's how they got Travis Walton. So you're lucky, but this
 Yes, I, first one I'd ever seen in my life. I, you know, I've heard about UFO sightings and things, but I at this point in time, I had no idea what this was. I wasn't thinking UFO. I was thinking helicopter, some kind of explanation. I couldn't think about what in the world this could be.
 
 [00:22:11] Art Bell:  
-Well, for me, you've got a big welcome to the club because I've been there, Peter. Anything I'm missing?
+Well, for me, you've got a big welcome to the club because I've been there. Peter, anything I'm missing?
 
 [00:22:17] Peter Davenport:  
 No. I'd like Joe to describe what they saw as that object went over the SUV. As he described it to me, he saw the bottom of it, and then his friend saw it out the passenger side. She stuck her head out the window, and Joe, could you describe for our listeners tonight, please, what it was you saw on that object?
@@ -665,7 +665,7 @@ Not directly above me. At an angle, at about 45 degrees angle.
 Oh, okay.
 
 [00:26:57] Caller 9 (Bosco):  
-Yeah, but it was at a great distance. And
+Yeah, but it was at a great distance. And-
 
 [00:26:59] Art Bell:  
 What shape was it?
@@ -769,7 +769,7 @@ Bounce back up into the sky. He's probably listening tonight. He reported that a
 Sounds like a war on Texas to me.
 
 [00:30:41] Peter Davenport:  
-Yeah, we'd like to know what's going on there. All right, our next guests. We go up to California for something happened this afternoon over Northern California, specifically Fall River Mills. It's about, I think, seventy miles, roughly northeast of Redding, way up in the northern end of California. I don't necessarily believe that it was UFO related, but it was so bizarre, and the two witnesses whom we have standing by on the line tell it so well that I thought our listeners tonight would like to know about it, and it might help us distinguish some of the UFO reports from some of the reports of other things of terrestrial origin.
+Yeah, we'd like to know what's going on there. All right, our next guests. We go up to California for something happened this afternoon over Northern California, specifically Fall River Mills. It's about, I think, 70 miles, roughly northeast of Redding, way up in the northern end of California. I don't necessarily believe that it was UFO related, but it was so bizarre, and the two witnesses whom we have standing by on the line tell it so well that I thought our listeners tonight would like to know about it, and it might help us distinguish some of the UFO reports from some of the reports of other things of terrestrial origin.
 
 [00:31:23] Art Bell:  
 So something fell on Fall River.
@@ -799,7 +799,7 @@ Yes, a very pretty valley.
 What's the nearest big town?
 
 [00:32:51] Caller 10 (Sally):  
-Redding is about an hour and a half southwest. It's about eighty to a hundred thousand, and Klamath Falls is about the same time to the north in Oregon.
+Redding is about an hour and a half southwest. It's about 80,000 to 100,000, and Klamath Falls is about the same time to the north in Oregon.
 
 [00:33:06] Art Bell:  
 All right, what happened?
@@ -865,7 +865,7 @@ Right, but I think my husband has got more detail on his impression.
 All right, but yeah, you're and you were both out there, right?
 
 [00:36:22] Caller 10 (Sally):  
-Yes, we were both watering trees. He was out in the meadow. He had more of a line of sight on the horizon, whereas I was in the woods. We were separated by about three hundred feet.
+Yes, we were both watering trees. He was out in the meadow. He had more of a line of sight on the horizon, whereas I was in the woods. We were separated by about 300 feet.
 
 [00:36:33] Art Bell:  
 Oh, got you. All right, Sally, put Bill on. Let's talk to him.
@@ -883,13 +883,13 @@ All right. This is distinctly three things I've never experienced, and I was gui
 A rocket. You would have seen coming over the horizon, going up.
 
 [00:37:18] Caller 11 (Bill):  
-That's what spooked me. It. It. It didn't make me afraid. It made me. Made me awed that something was going on that had switched in pitch and sound to a from a subsonic to a freeway pace, and I started counting from that point. I counted one thousand one, one thousand two. I got to twelve.
+That's what spooked me. It didn't make me afraid. It made me awed that something was going on that had switched in pitch and sound to a from a subsonic to a freeway pace, and I started counting from that point. I counted one thousand one, one thousand two. I got to twelve.
 
 [00:37:40] Art Bell:  
 Oh,
 
 [00:37:41] Caller 11 (Bill):  
-And it so it had to have lasted eighteen to twenty seconds, my estimation, and I'm pretty good at this. But the third thing was even more bizarre. I thought it was directly overhead, so I turned around 360 degrees several times, trying to find it, of course, visually and audibly, of course, nothing. But I did ascertain that it was more to my south as to my north. I did see in the sky a thirty thousand footer commercial aircraft approaching it from the north, and he had plenty of visual if there was any possible. So
+And it so it had to have lasted 18 to 20 seconds, my estimation, and I'm pretty good at this. But the third thing was even more bizarre. I thought it was directly overhead, so I turned around 360 degrees several times, trying to find it, of course, visually and audibly, of course, nothing. But I did ascertain that it was more to my south as to my north. I did see in the sky a 30,000-footer commercial aircraft approaching it from the north, and he had plenty of visual if there was any possible. So-
 
 [00:38:15] Art Bell:  
 Whatever it was, that airliner should have seen it.
@@ -901,7 +901,7 @@ Definitely, but the third thing is the most bizarre of all the things. Instead o
 Yes, of course.
 
 [00:38:29] Caller 11 (Bill):  
-Abruptly ceased. No sound. Zero. Then I called immediately before I forgot anything. I confirmed my wife didn't see it. I got on the phone to Peter Davenport. I left a message on his service. I called my neighbor south of us, six miles. A fourteen-year-old, very very intelligent gentleman. He confirmed that he felt it more than heard it, just like I said. He also said that it was nothing he'd ever heard or seen before with the low-flying fighter jets. He felt that it was a little bit north of him, which would put it between he and I, six miles distance. So then we called some other people in town, and all they got was, " And this is the fourth bizarre thing: sonic booms." So we stopped at the Indian tribe below us, going into town, and the children were in school, and they said to my wife, " They reported that it was a sonic boom, but like nothing they'd ever heard. The building completely shook from the ground up, rather than from the sky down." Next, if there was a sonic boom, we've had so many of these, we're becoming used to it. We would have heard it 16 miles west of Fall River Mills.
+Abruptly ceased. No sound. Zero. Then I called immediately before I forgot anything. I confirmed my wife didn't see it. I got on the phone to Peter Davenport. I left a message on his service. I called my neighbor south of us, six miles. A fourteen-year-old, very very intelligent gentleman. He confirmed that he felt it more than heard it, just like I said. He also said that it was nothing he'd ever heard or seen before with the low-flying fighter jets. He felt that it was a little bit north of him, which would put it between he and I, six miles distance. So then we called some other people in town, and all they got was, "And this is the fourth bizarre thing: sonic booms." So we stopped at the Indian tribe below us, going into town, and the children were in school, and they said to my wife, "They reported that it was a sonic boom, but like nothing they'd ever heard. The building completely shook from the ground up, rather than from the sky down." Next, if there was a sonic boom, we've had so many of these, we're becoming used to it. We would have heard it 16 miles west of Fall River Mills.
 
 [00:39:46] Art Bell:  
 I have never heard it described as from the ground up versus something that impacts your building. I mean, we've all had sonic booms and they kaboom against the building. I mean, that's the way they really hit you.
@@ -928,7 +928,7 @@ But if it was not seismic, how does it, Peter? Help me out here. How does it beg
 That's a good question, Art, and I don't know if there's a possibility that the percipients are somehow mistaken, that the nature of the sound is such that it incapacitates, or overrides, or confuses their aural capability, their hearing of this event, I don't know, but it was so unusual that I thought our listeners tonight would like to know about this one.
 
 [00:41:24] Caller 11 (Bill):  
-On that note, here it felt like it was almost an intensive perpetration to hypnotize my sensory perceptions. That's how I felt, yeah. And in the sense that that something was going on. It was low, thunderously roaring, but not just pleasing to the ear like the jet coming out of the sky suddenly hitting upon us. You know, switched to something that was almost harmonic with my body and resonating. Yeah, and I could feel it, and that's what the gentleman, the young boy, said. He felt it more. He said that without my prompting. He felt it more than heard it, and that's what I felt.
+On that note, here it felt like it was almost an intensive perpetration to hypnotize my sensory perceptions. That's how I felt, yeah. And in the sense that something was going on. It was low, thunderously roaring, but not just pleasing to the ear like the jet coming out of the sky suddenly hitting upon us. You know, switched to something that was almost harmonic with my body and resonating. Yeah, and I could feel it, and that's what the gentleman, the young boy, said. He felt it more. He said that without my prompting. He felt it more than heard it, and that's what I felt.
 
 [00:42:08] Art Bell:  
 HAARP test.
@@ -955,7 +955,7 @@ No, although it doesn't sound not like one either. I mean, yeah, it's an unident
 Yeah.
 
 [00:43:48] Art Bell:  
-Or I don't know. I have no idea. But what we just heard is what we heard. So listen, folks, the UFO Reporting Center in Seattle does not operate on swamp gas, but rather on your donations. And if you can spare a few dollars to keep them going up there, this is the work they do on an ongoing basis. Peter, the address is.
+Or I don't know. I have no idea. But what we just heard is what we heard. So listen, folks, the UFO Reporting Center in Seattle does not operate on swamp gas, but rather on your donations. And if you can spare a few dollars to keep them going up there, this is the work they do on an ongoing basis. Peter, the address is?
 
 [00:44:09] Peter Davenport:  
 The address is P.O. Box 45623, University Station, Seattle, Washington, and the zip code is 98145. That address again, Art is P.O. Box 45623, University Station, Seattle, Washington 98145. And if I could make one more comment here, we've skipped over a couple very interesting cases that have been reported to us today, but we'll be talking about them at our regularly scheduled monthly meeting this Saturday, one to five. We'll be showing. We've talked about. We have some incoming calls already. We've talked about fireballs pretty frequently. We're going to show some videotape this Saturday, Art, that shows a fireball going up the from ground level up to an object passing over Canada at very high speed.
@@ -994,7 +994,7 @@ Thank you, Art.
 And you take care. Good night, Peter. Good night. And we'll talk to you again before the great retirement which looms. Now we've got more breaking news for you coming up in this next hour. It seems Mr. Malin, involved perhaps in this internecine fight between JPL and NASA, has released photographs that Richard I think believes that he had sitting in his desk of Cydonia high resolution photographs of the Cydonia area, apparently missing the face or the photograph of the face is missing. We'll ask. But brand new photographs of the Cydonia region that have just been sitting there. They just got released. We'll find out why shortly. Stay right there. Okay.
 
 [00:48:41] Ross Mitchell:  
-East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:49:12] Art Bell:  
 Good morning. I have all kinds of breaking news going on from the Drudge Report. Let me quote: "Giant solar storm rocks Earth's magnetic field. The numbers are crazy. The magnetometers off the scale. And Drudge says a powerful, fast moving solar storm that rocked Earth's magnetic field Thursday is a quote significant threat to disrupt satellites, communications, navigation instruments, even power grids. The storm hit Earth at about 2 p.m. Eastern Thursday and could continue for 24 to 36 hours. Knight Ridder circuits are first with details. The event is compared to a quote tidal wave in the ocean. End quote. It nearly doubled the speed of the ever-present solar wind. That's doubling, folks. The flow of electrons and protons outward from the sun from 839,000 miles per hour to 1.3 million miles per hour, according to a NASA bulletin. So that's going on. I've got a photograph on my website that is the most godforsaken creature you've ever seen in your whole life. You might want to take a look at that, and you might not. It came from Saudi Arabia in a cave in Saudi Arabia. The story goes of the man who sent the photo, but oh man, it's weird. It's really weird. And then I got a call from Richard C. Hoagland, who said that hey Art, they just released high resolution photographs of the Cydonia region. I said what? He said yeah, they were in Malin's drawer. So in a moment we're going to find out what that's all about. Stay right where. Oh yes, and Texas appears to be in the process of getting attacked by UFOs. Now that of course is a slight exaggeration, but not if you heard the reports last hour. All right, kind of like a bolt out of the blue, and I mean a bolt out of the blue, the way everything else has happened today, like the solar storm that is now slamming into the Earth full force. About an hour and a half ago, this slammed into me full force. Richard just dropped it on me. Richard C. Hoagland, a one-time advisor to NASA, Angstrom Science Award winner, medal winner, and advisor to Walter Cronkite, and so on and so on and so on. You know Richard, and he brings with him tonight Professor Tom Van Flandern, who has been awake, I think, for twenty-four hours straight because, like a bombshell out of the sky, all of a sudden we have from Mister Malin in the middle of this maelstrom, this internecine warfare between JPL and NASA, we've got release of never before seen high resolution pictures of the Cydonia region minus a face. Is that right, Richard?
@@ -1009,7 +1009,7 @@ That's right, and as you know, I have him scheduled on the air at the end of thi
 Next Thursday.
 
 [00:52:17] Art Bell:  
-Yes, and
+Yes, and-
 
 [00:52:17] Richard C. Hoagland:  
 We're all going to be really paying close attention because-
@@ -1114,7 +1114,7 @@ What pipes? Hello, pipes. What?
 Well, except on the scale the photographs are, they'd be subway tunnels. They'd be big enough to hold railroad cars.
 
 [00:56:33] Tom Van Flandern:  
-I call I referred to them as features that look like entrance ways. Yep. And one of them looks almost as if it's a roundish tunnel opening. What seems to go up under the plateau? You can see the bulge in the plateau where the tunnel seems to continue in under underground.
+I call, I referred to them as features that look like entranceways. Yep. And one of them looks almost as if it's a roundish tunnel opening. What seems to go up under the plateau? You can see the bulge in the plateau where the tunnel seems to continue in under underground.
 
 [00:56:52] Art Bell:  
 A tunnel. Well, we all know Mars once had water on it. Could that be an artifact of the fact that there was water there, or is this? Is this more strikingly not natural, Professor?
@@ -1126,7 +1126,7 @@ Let me give you a quick overview of the whole plateau. There seems to be a notch
 This is of the fort.
 
 [00:57:21] Tom Van Flandern:  
-Yes, of the fort. The tunnel-like entranceway on the southwest side with a possible circular opening. A small, smaller rectangular structure just off the south wall that seems quite tall because it's projected against the ravine in the background. There is a the triangular courtyard that was there before can be seen plainly too. By the way, listeners who might want to have the picture in front of them can find it at our website `metaresearch.org`. M-E-T-A `research.org`. There's a second rectangular structure just off the east side that looks somewhat like a building might look after it's been covered with sand and dust for millions of years. And it has a bright albedo feature, a very bright pattern on the surface of the mesa that seems to be very elongated and pointing toward the rectangular object. There is a very strange looking trough that comes in from well off the mesa toward the east and comes right up to the mesa and stops
+Yes, of the fort. The tunnel-like entranceway on the southwest side with a possible circular opening. A small, smaller rectangular structure just off the south wall that seems quite tall because it's projected against the ravine in the background. There is a the triangular courtyard that was there before can be seen plainly too. By the way, listeners who might want to have the picture in front of them can find it at our website `metaresearch.org`. M-E-T-A `research.org`. There's a second rectangular structure just off the east side that looks somewhat like a building might look after it's been covered with sand and dust for millions of years. And it has a bright albedo feature, a very bright pattern on the surface of the mesa that seems to be very elongated and pointing toward the rectangular object. There is a very strange looking trough that comes in from well off the mesa toward the east and comes right up to the mesa and stops.
 
 [00:58:34] Richard C. Hoagland:  
 With funny looking grooves on the bottom spaced very regularly.
@@ -1213,7 +1213,7 @@ Yes.
 Apparently, dishing out more dirt, saying he's got more evidence of wrongdoing on the part of this agency.
 
 [01:02:45] Art Bell:  
-Well, we'll see, Professor. How much more work do you have to do on the raw photographs that you have spent the last twenty four hours on? How much more work before you? I'm done. I've examined what is.
+Well, we'll see, Professor. How much more work do you have to do on the raw photographs that you have spent the last 24 hours on? How much more work before you? I'm done. I've examined what is.
 
 [01:03:00] Tom Van Flandern:  
 There are so much. There's such a wealth of detail in these images. I'll probably be working on them intensively for at least two weeks.
@@ -1240,7 +1240,7 @@ I can see stunning rectilinear, geometric, very weird, artificial-looking things
 Richard, do you think the photographs of the face are still in another drawer?
 
 [01:03:47] Richard C. Hoagland:  
-You know, I don't know. There was supposed to be a very high resolution sequence right down the western side of that bench, that that platform that it sits on, where we know there's interesting stuff.
+You know, I don't know. There was supposed to be a very high resolution sequence right down the western side of that bench, that platform that it sits on, where we know there's interesting stuff.
 
 [01:03:58] Art Bell:  
 Yes,
@@ -1291,10 +1291,10 @@ All right. All right. And Richard, for you, yes. Everybody, go to my website. Le
 Hey, good night, Art.
 
 [01:05:49] Art Bell:  
-All right. That's your update, folks. As the war continues, apparently, we'll try and keep you informed. From the High Desert, I'm Art Bell. This is Coast to Coast AM. Coming
+All right. That's your update, folks. As the war continues, apparently, we'll try and keep you informed. From the High Desert, I'm Art Bell. This is Coast to Coast AM. Coming-
 
 [01:06:36] Ross Mitchell:  
-The Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-50... First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:07:09] Art Bell:  
 You know I've still got this photograph on my screen and I think I'm going to get it off. This creature, whatever it is, sent to me by a man in Saudi Arabia. Well, I think we have the email up there from the fellow in Saudi Arabia. Not this thing. This is the ugliest, but ugly, horrible. It's you know what? I don't think it's an alien. I think what we're looking at, and I'm not a real religious guy, but that's evil. There's something inherently, obviously, you can feel it, you can see it. That's evil. It's evil. That's all there is to it. I don't know what more to tell you about this photograph. It's up on my website now, prominently displayed. As is information about the solar storm we're going through. The Earth is really getting smacked right now, folks. This is one big storm impacting Earth, and it's going to go on for the next who knows. But at higher latitudes, maybe even mid latitudes, there's every possibility that if you look carefully, you're going to see the Northern Lights ablazing because lit up there. Anybody out there remember Mike the headless chicken? If not, we're going to remind you about Mike here in a minute. Because coming up is Neil Slade, who is a composer, musician, author, artist, and was assistant to brain and behavior researcher T.D.A. Lingo for eleven years at the Dormant Brain Research and Development Laboratory. Called by paranormal psychology expert Dr. Jeffrey Mishlove, a shaman in his own right, Mr. Slade is widely known for teaching methods to turn on intelligence, creativity, pleasure, and paranormal ability, laying dormant in every human brain, even yours. Slade also maintains an extensive internet website, available a link to our website right now. All you've got to do is go off and jump across. All of his books are recommended reading by *The Bloomsbury Review*, a national book review magazine. Now, we're going to now talk with Neil Slade, and Neil Slade, for those of you who don't recall, is the man who started the cloud-busting thing on the show, and the changing of the weather, and the beginning of the great experiments that we have done here on the air, with millions of people that worked worryingly well, is the way I would put it. And so we're going to talk about weather modification. We're going to talk about our human brain, and we're going to talk about Mike the Headless Chicken and all kinds of stuff. Neil, welcome back to the program.
@@ -1303,7 +1303,7 @@ You know I've still got this photograph on my screen and I think I'm going to ge
 Hi, Art. It's a pleasure to be speaking with you again.
 
 [01:10:09] Art Bell:  
-Happy to have you. I it's always hard to know where to begin, but
+Happy to have you. It's always hard to know where to begin, but-
 
 [01:10:12] Neil Slade:  
 I think I got a spot.
@@ -1318,7 +1318,7 @@ And it takes off on something that you reported earlier in your show.
 Yeah, which one?
 
 [01:10:20] Neil Slade:  
-It had well, one of the things. Yeah, I mean, there's so many things you cover. It's great. There was the mysterious sound, the large.
+It had to, well, one of the things. Yeah, I mean, there's so many things you cover. It's great. There was the mysterious sound, the large-
 
 [01:10:29] Art Bell:  
 Described as a wall of sound.
@@ -1354,7 +1354,7 @@ Now I'll ask you and your listeners this: Have you ever heard a sound inside you
 Yes.
 
 [01:11:32] Neil Slade:  
-Okay. When people learn how to click there and make the left forward, a percentage of people actually hear a sound. Some people hear a click.
+Okay. When people learn how to click their amygdala forward, a percentage of people actually hear a sound. Some people hear a click.
 
 [01:11:43] Art Bell:  
 You mean like an actual click?
@@ -1366,7 +1366,7 @@ An actual auditory sound.
 I've had head sounds. Now Neil, by that I mean an occasional kind of a buzzing sound that you know is internal, not external.
 
 [01:11:57] Neil Slade:  
-Yeah, I'm not talking about something caused by the inner I'm talking about a perception of sound that's caused directly by the transmission of neurochemicals over the synapses. It's an internal electrical chemical stimulus that your brain interprets as a sound.
+Yeah, I'm not talking about something caused by the inner ear. I'm talking about a perception of sound that's caused directly by the transmission of neurochemicals over the synapses. It's an internal electrical chemical stimulus that your brain interprets as a sound.
 
 [01:12:20] Art Bell:  
 Okay.
@@ -1375,7 +1375,7 @@ Okay.
 Yes.
 
 [01:12:23] Art Bell:  
-But I can't. I cannot say that in trying to concentrate and click my. Maybe you should explain to everybody the basic brain function so that we all know what we're talking about. Because some people are new and they're not going to even know.
+But I can't. I cannot say that in trying to concentrate and click my. Maybe you should explain to everybody the basic brain function so that we all know what we're talking about. Because some people are new and they're not going to even know what we're doing.
 
 [01:12:38] Neil Slade:  
 Every time I'm on your show, I get this down to shorter and quicker.
@@ -1399,7 +1399,7 @@ Then probably early man, if.
 Well, early man had a very developed brain.
 
 [01:13:09] Art Bell:  
-Well, but at some point, he must not have. In other words, if you believe not in the creation model, but if you believe that evolution is what brought us about finally, then somewhere back there, Neil, we had to be very basic, very basic
+Well, but at some point, he must not have. In other words, if you believe not in the creation model, but if you believe that evolution is what brought us about finally, then somewhere back there, Neil, we had to be very basic, very basic beings, right?
 
 [01:13:30] Neil Slade:  
 Those were the, those were actually our predecessors. We're talking about reptilian type of animals. If you look at a snake or a lizard, these animals have.
@@ -1468,7 +1468,7 @@ And he was setting a one of the tie rods into the railroad tracks, and one of th
 What?
 
 [01:18:13] Neil Slade:  
-And other than that, he was fine. He was got up and they sent him home.
+And other than that, he was fine. He just got up and they sent him home.
 
 [01:18:19] Art Bell:  
 What? Wait wait a minute. They sent him home.
@@ -1492,7 +1492,7 @@ He stuck in the here and now, and he couldn't move beyond that.
 Could he say, "Hi, Art. Been a long time since I've seen you. How have you been?"
 
 [01:19:19] Neil Slade:  
-I believe he would recognize people and things. You know, people that were that that he that he knew, but he couldn't to do things.
+I believe he would recognize people and things. You know, people that he knew, but he couldn't plan to do things.
 
 [01:19:30] Art Bell:  
 Could he say, "Hi, Art. Man, you were always such a jerk. Have you improved?"
@@ -1510,7 +1510,7 @@ What goes? And I call the CICIL behaviors, the frontal lobe computes CICIL behav
 That's a lot to lose.
 
 [01:20:07] Neil Slade:  
-Well, it is. It's quite a bit of lose to lose. The cooperation, the ability to work with other people in combined efforts, you lose that. Okay.
+Well, it is. It's quite a bit to lose. The cooperation, the ability to work with other people in combined efforts, you lose that. Okay.
 
 [01:20:18] Art Bell:  
 Well, then why would they, if you don't mind my asking, medically, when they were doing frontal lobotomies, they were trying to modify frequently violent or psychotic behavior of some sort or another. Isn't that the reason they would do that?
@@ -1531,7 +1531,7 @@ If were frontal lobotomies, in your opinion, ethically, morally, appropriate to 
 I believe so. I mean, you know, I mean, frontal lobotomies were discontinued after a short number of years, primarily because, as it turns out, they were not entirely effective in reducing violent behavior.
 
 [01:21:52] Art Bell:  
-And the answer for that might be that some of the violent behavior is still generated in the primal part of the brain, that that that first part of the brain you talked about, right?
+And the answer for that might be that some of the violent behavior is still generated in the primal part of the brain, that first part of the brain you talked about, right?
 
 [01:22:02] Neil Slade:  
 Yes. Yes.
@@ -1561,7 +1561,7 @@ Now, like somebody threw the old knife switch.
 Yeah, and the energy itself. I mean, you know, you can look at it on a molecular level and follow the pathway of energy. So, you know, even on a very small molecular level, we're talking about the transference of energy. And energy, when it moves, can make an audible sound.
 
 [01:25:03] Art Bell:  
-Can you attach electrodes to a person's brain, and can you actually see when they have clicked this forward?
+Can you attach electrodes to a person's brain, and can you actually see when they have clicked this forward button?
 
 [01:25:12] Neil Slade:  
 Oh yes, and scientists have done this not only with the amygdala but other portions of the brain. And what you see is instantaneous and dramatic behavioral changes and thinking and in humans.
@@ -1600,7 +1600,7 @@ They also did this.
 Neil, hold on. We're at the top of the hour. Let me find my button here. What do you think? Can we do that? Would that be a good thing or would that be a bad thing? Well, the answer is we can do it, but I'm not sure about the question. I am Art Bell. This is Coast to Coast AM. Taking a trip inside tonight.
 
 [01:27:25] Art Bell:  
-Sure that's not dangerous.
+Sure that that's not dangerous?
 
 [01:27:27] Neil Slade:  
 Well, I think it can be dangerous.
@@ -1612,7 +1612,7 @@ Yeah, so do I.
 Here's what we know about the amygdala. When the amygdala is clicked forward, and you're sending more energy to the most advanced parts of your brain, yes, your brain gives you feedback. I mean, the most frequent question I get is, how do I know if I'm clicking my amygdala forward or not, or if I'm clicking it backwards, back in the reptile brain? Well, the answer is this: the amygdala gives positive emotion when it's clicked forward. Now, the reason you feel good clicking your amygdala feels great, okay? And the more you do it, the greater you feel. Here's a comment I got from one guy who learned how to click forward. He said the best description I can give is to say it was like walking into a pitch dark warehouse, turning on a light switch, and seeing the lights flash on into infinity. Another guy says this is truly unbelievable. My entire world has improved. So you get this flood of positive feel-good emotion.
 
 [01:28:31] Art Bell:  
-I know I've had the same emails and texts from people who have tried what you have suggested. A lot of other people say it's baloney, but too many people. I mean, really, like ninety percent of the responses are positive.
+I know I've had the same emails and faxes from people who have tried what you have suggested. A lot of other people say it's baloney, but too many people. I mean, really, like 90% of the responses are positive.
 
 [01:28:45] Neil Slade:  
 Yes, and it's because your nature wants you to use more of your brain. See, if you're using the more advanced parts of your brain, if you're using greater potential of your brain, that increases your ability to solve problems, which in turn allows you to survive better. Okay, so it's nature's way of saying yes, go this way.
@@ -1627,7 +1627,7 @@ Use more of your brain. I'm going to make you feel good.
 Be more. Be more successful.
 
 [01:29:14] Neil Slade:  
-Wants you to be more successful.
+I want you to be more successful.
 
 [01:29:15] Art Bell:  
 Make more money. Do more positive things.
@@ -1645,13 +1645,13 @@ Yeah.
 When a person is contemplating or having sex, yeah, where is their amygdala?
 
 [01:29:44] Neil Slade:  
-It depends. If you know, I mean, you can have sex as a demented, controlling, negative person, and then you're computing your sexual response out of just the dog eat reptilian portion of your brain, and your sexual experience will be over in three seconds. We know with animals that have smaller brain capacity and less of the advanced part of the brain, their sexual experience is extremely brief. Even chimpanzees with brains that are most similar to ours, they don't have the big frontal lobes, so their sexual experience is over in three seconds, and it's not intense. However, people who have learned how to utilize the cooperative, imaginative, creative parts of their brain, and we know this from researchers like Alan Brauer of Stanford, when people click into frontal lobe's behavior, the orgasmic experience and the sexual experience can go on for hours and hours of orgasm, and I mean this literally. And this has been shown time and again.
+It depends. If you know, I mean, you can have sex as a demented, controlling, negative person, and then you're computing your sexual response out of just the dog-eat-dog reptilian portion of your brain, and your sexual experience will be over in three seconds. We know with animals that have smaller brain capacity and less of the advanced part of the brain, their sexual experience is extremely brief. Even chimpanzees with brains that are most similar to ours, they don't have the big frontal lobes, so their sexual experience is over in three seconds, and it's not intense. However, people who have learned how to utilize the cooperative, imaginative, creative parts of their brain, and we know this from researchers like Alan Brauer of Stanford, when people click into frontal lobe's behavior, the orgasmic experience and the sexual experience can go on for hours and hours of orgasm, and I mean this literally. And this has been shown time and again.
 
 [01:31:04] Art Bell:  
 Now that is dangerous.
 
 [01:31:05] Neil Slade:  
-Well, the thing is, in order to have that experience, then you have to be computing, loving, giving, caring, cooperative types of behaviors. So there's a real connection between real cooperative, loving behaviors and the amount of pleasure that you get, and you know, that contrasts greatly from selfish, controlling, negative behaviors, which makes the sexual experience over in a flash. So you know, that's the most dramatic example of the difference between looking forward and looking backwards.
+Well, the thing is, in order to have that experience, then you have to be computing, loving, giving, caring, cooperative types of behaviors. So there's a real connection between real cooperative, loving behaviors and the amount of pleasure that you get, and you know, that contrasts greatly from selfish, controlling, negative behaviors, which makes the sexual experience over in a flash. So you know, that's the most dramatic example of the difference between clicking forward and clicking backwards.
 
 [01:31:55] Art Bell:  
 Is it really? I just happen to pick the most dramatic example, huh? Yeah, I think so. Hours of orgasm.
@@ -1663,7 +1663,7 @@ Yeah, and you know, and T.D.A. Lingo actually had written about this in the earl
 Well, that's true.
 
 [01:32:24] Neil Slade:  
-Written about, you know, sexual experience and sexual pleasure and how to heighten that. So in the East, it's been kind of buried in myth and folklore. But the researcher I studied with, he found that when he began teaching brain self control and specifically amygdala clicking to his students and subjects, they started reporting this tremendous increase in sexual response that he didn't expect and they didn't expect. It just happened because they were clicking their amygdala forward, and he finally put all the pieces together. Now, back in 1982, this you know a full decade after Lingo had already found this out at the brain lab, then people like Mantak Chia, who was a Chinese physician, and Alan Brauer of Stanford, then they started reporting this hour-long orgasm kind of thing. But Lingo found that people would experience this without any fancy doing any fancy exercises other than just clicking their amygdala throughout the day. So you know it's that real. The amygdala provides the pleasure connection in the brain, it's the feel-good connection in the brain. So that's how you know if you're clicking forward. If you do something which provides you with long-term, sustained pleasure, that indicates that you are in fact clicking forward. If you do something that results in very short-term, very quick types of pleasure that's over quickly at the most. Normally, what you experience when you have your amygdala click backwards is is negative emotion and pain and frustration and boredom and negative kinds of experiences. So your amygdala is like the thermostat on your wall. Not only can you use your amygdala to deliberately turn up the heat in your house or turn up the amount of activity in your frontal lobes, but the little thermometer on there is telling you through your emotions if you're clicking forward or backwards. Okay, pain equals clicking your amygdala backwards. Pleasure is equal to clicking your amygdala forward. So it's nature is is incredible that that it's devised this. And once you understand all of this, then it becomes very easy to control the way that the energy is flowing.
+Written about, you know, sexual experience and sexual pleasure and how to heighten that. So in the East, it's been kind of buried in myth and folklore. But the researcher I studied with, he found that when he began teaching brain self control and specifically amygdala clicking to his students and subjects, they started reporting this tremendous increase in sexual response that he didn't expect and they didn't expect. It just happened because they were clicking their amygdala forward, and he finally put all the pieces together. Now, back in 1982, this you know a full decade after Lingo had already found this out at the brain lab, then people like Mantak Chia, who was a Chinese physician, and Alan Brauer of Stanford, then they started reporting this hour-long orgasm kind of thing. But Lingo found that people would experience this without any fancy doing any fancy exercises other than just clicking their amygdala throughout the day. So you know it's that real. The amygdala provides the pleasure connection in the brain, it's the feel-good connection in the brain. So that's how you know if you're clicking forward. If you do something which provides you with long-term, sustained pleasure, that indicates that you are in fact clicking forward. If you do something that results in very short-term, very quick types of pleasure that's over quickly at the most. Normally, what you experience when you have your amygdala click backwards is negative emotion and pain and frustration and boredom and negative kinds of experiences. So your amygdala is like the thermostat on your wall. Not only can you use your amygdala to deliberately turn up the heat in your house or turn up the amount of activity in your frontal lobes, but the little thermometer on there is telling you through your emotions if you're clicking forward or backwards. Okay, pain equals clicking your amygdala backwards. Pleasure is equal to clicking your amygdala forward. So nature is incredible that it's devised this. And once you understand all of this, then it becomes very easy to control the way that the energy is flowing.
 
 [01:35:08] Art Bell:  
 Right. What about people, for example, Neil, that have chronic conditions like arthritis, where they're subject to constant, nearly constant physical pain of one sort or another, can they actually control that?
@@ -1678,7 +1678,7 @@ Yes,
 We know that that pain can be controlled in the body with very minute amounts of electrical stimulus. So, if you go into the brain and start directly manipulating through your own internal manipulation of electrical conductivity within the brain, it follows very very logically that that you can that you can control the amount of pain and lessen considerably the amount of pain that that you experience from some type of chronic disease. What typically will happen when a person starts clicking forward, they begin to see the causal effects of any problems that they may have. In other words, you can directly control the pain that you are experiencing, but then you also see through your increased ability to, through your increased analytical ability, you see well, oh, I'm doing this, which is causing this particular disease in my body.
 
 [01:37:00] Art Bell:  
-You are aware, are you not, of the work going on at Princeton that that is studying the brain's ability to? It's actually really PK, in other words, affecting random number generators with your brain.
+You are aware, are you not, of the work going on at Princeton that is studying the brain's ability to? It's actually really PK, in other words, affecting random number generators with your brain.
 
 [01:37:16] Neil Slade:  
 Yes, I've heard of that kind of work.
@@ -1723,13 +1723,13 @@ Now you talked earlier about the chemical magnetite, which you felt was in the b
 Yes.
 
 [01:38:46] Neil Slade:  
-Yes. Okay. There's. We also know that the brain is is eighty or ninety percent water. Okay. Very high water content in the brain. Right. In the brain, we know that the brain there's electrical and chemical activity within the brain. Now, one explanation that that may be responsible for the ability to cause effects in external objects outside of the brain is that these objects respond in the same way that the two strings in sympathetic vibration respond to each other. See, if you're talking about sitting in front of a computer, which is an electrical device, and you're talking about microcircuits and very very low voltage.
+Yes. Okay. There's. We also know that the brain is 80 or 90% water. Okay. Very high water content in the brain. Right. In the brain, we know that the brain there's electrical and chemical activity within the brain. Now, one explanation that that may be responsible for the ability to cause effects in external objects outside of the brain is that these objects respond in the same way that the two strings in sympathetic vibration respond to each other. See, if you're talking about sitting in front of a computer, which is an electrical device, and you're talking about microcircuits and very very low voltage.
 
 [01:39:44] Art Bell:  
 That's correct. It's like affecting a cloud.
 
 [01:39:48] Neil Slade:  
-Well, the electrical activity inside the brain emanates beyond the skull in the same way that magnetic fields are generated. In the same way that electrical fields generate, you know, have effects outside just the wires themselves. That is one very plausible explanation for why a person's brain can affect microcircuits. If the brain is ninety percent water, and a person is concentrating on water vapor, okay, a cloud which is water. It seems plausible to me that perhaps there is a sympathetic vibration between the water molecules inside the human brain and the water vapor. For a long time, I wondered how. Why is it that we are? Why is it so easy to manipulate clouds, but if I try to move a pencil across my table, it's so much more difficult? Well, our brains are not made of ninety percent wood and graphite. However, they are made of ninety percent water. So there is, we've got a real strong connection between our brain material and that cloud material out there.
+Well, the electrical activity inside the brain emanates beyond the skull in the same way that magnetic fields are generated. In the same way that electrical fields generate, you know, have effects outside just the wires themselves. That is one very plausible explanation for why a person's brain can affect microcircuits. If the brain is 90% water, and a person is concentrating on water vapor, okay, a cloud which is water. It seems plausible to me that perhaps there is a sympathetic vibration between the water molecules inside the human brain and the water vapor. For a long time, I wondered how. Why is it that we are? Why is it so easy to manipulate clouds, but if I try to move a pencil across my table, it's so much more difficult? Well, our brains are not made of 90% wood and graphite. However, they are made of 90% water. So there is, we've got a real strong connection between our brain material and that cloud material out there.
 
 [01:41:14] Art Bell:  
 And more likely to get a sympathetic vibration.
@@ -1741,7 +1741,7 @@ Yeah, yeah.
 All right, Neil, hold on. When we come back, we're going to open the lines and see if you all have any questions for Neil Slade. We've given you a lot to digest out there, so open lines coming up with Neil Slade. I'm Art Bell. This is Coast to Coast AM.
 
 [01:43:12] Ross Mitchell:  
-Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:43:45] Art Bell:  
-That's what it is. Good morning, everybody. Neil Slade is here and he's gonna actually a couple of books you can get now. There's a link to his website online and you can learn much more about this. We're about to go to open lines and let you talk to Neil Slade about your brain.
+That's what it is. Good morning, everybody. Neil Slade is here and he's got actually a couple of books you can get now. There's a link to his website online and you can learn much more about this. We're about to go to open lines and let you talk to Neil Slade about your brain.
