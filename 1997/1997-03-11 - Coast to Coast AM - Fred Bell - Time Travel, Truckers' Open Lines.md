@@ -1422,7 +1422,7 @@ Yeah, I've got several books, and I've got a toll free number for information.
 All right, go right ahead.
 
 [01:20:30] Fred Bell:  
-Okay, it's one eight hundred seven two nine two six zero three
+Okay, it's 1-800-729-2603
 
 [01:20:37] Art Bell:  
 Two six zero three.
@@ -1431,7 +1431,7 @@ Two six zero three.
 And then we and then we have a seven one four number. If that number is busy, which is seven one four four nine nine two six zero three. So the last digits are two six zero three.
 
 [01:20:50] Art Bell:  
-In both cases, so seven one four four nine nine two six zero three or one eight hundred seven two nine two six zero three.
+In both cases, so seven one four four nine nine two six zero three or 1-800-729-2603.
 
 [01:20:59] Fred Bell:  
 Yeah.
