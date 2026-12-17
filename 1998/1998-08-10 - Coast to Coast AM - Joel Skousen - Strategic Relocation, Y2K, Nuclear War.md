@@ -1982,4 +1982,4 @@ All right, Joel. Thank you. What can I do but say thank you very much for partic
 My pleasure. All right. Good night.
 
 [02:27:28] Art Bell:  
-Good night. Okay. Well, it happens all the time. I do shows that scare the hell out of me, and I don't scare that easily because I do a lot of scary shows. If you would like a copy of the program another prudent move. You can get it by calling 1-800-917-4278. That's 1-800-917-4278. I want to thank you all for being here this night. We'll be back tomorrow night, same time, same station, and all of that. For now, from the high desert. Good night.
+Good night. Okay. Well, it happens all the time. I do shows that scare the hell out of me, and I don't scare that easily because I do a lot of scary shows. If you would like a copy of the program tonight, another prudent move, you can get it by calling 1-800-917-4278. That's 1-800-917-4278. I want to thank you all for being here this night. We'll be back tomorrow night, same time, same station, and all of that. For now, from the high desert. Good night.
