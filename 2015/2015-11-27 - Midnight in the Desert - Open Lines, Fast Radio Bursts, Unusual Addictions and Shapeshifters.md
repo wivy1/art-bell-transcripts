@@ -409,7 +409,7 @@ TV? No, I didn't know that.
 AT&T ate, gobbled up DirecTV.
 
 [00:24:59] Caller 3:  
-Oh, I bet. Well, think about it. They're the ones that put all the power lines in in order to even put it, get it to where we're going. You know, so.
+Oh, I bet. Well, think about it. They're the ones that put all the power lines in in order to even get it to where we're going. You know, so.
 
 [00:25:06] Art Bell:  
 Well, they put the phone lines in. Power company did the power. All right, sir. Thank you very much for the call, and great to hear from you. So when we got to addiction, I heard him stumble severely. Now he may not have laid it out all on us, but apparently there was something there. So yes, we have four different lines: the weird addiction line, the I hate Art Bell line. Don't be afraid now. Make the call. The soulless people line and the shapeshifters line, and that number is area code 575-208-7787. That's 575-208-7787. Let's go to Sunny on Skype. Hello. Hello, Sunny. Sunny, Sunny, are you there? I hear you. Sunny apparently has left the room. Now I'm trying to be patient tonight. I'm actually waiting for people, not giving them the usual going once, going twice. Gone. All right, up to the state of Washington we go, and you're on the air.
@@ -1455,7 +1455,7 @@ No, no,
 Yes, yes. Well, that was one.
 
 [01:17:16] Caller 15:  
-Okay, it may have been. I, but the one that I was involved with is I sent you a fax real quick because I could never get on my telephone line. I could never call you.
+Okay, it may have been. I, but the one that I was involved with is I sent you a fax real quick because I could never get on, on my telephone line. I could never call you.
 
 [01:17:27] Art Bell:  
 Right.
