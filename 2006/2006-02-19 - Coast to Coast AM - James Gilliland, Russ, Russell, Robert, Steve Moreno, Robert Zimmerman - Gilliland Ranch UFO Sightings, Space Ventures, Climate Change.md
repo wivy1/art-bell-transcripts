@@ -170,7 +170,7 @@ Can you hear me, Art?
 I hear you. So we've got Russ and Russell. So Russ rounded you up, Russell, and others, and you both did what? Took a weekend or something and went over.
 
 [00:10:18] Russell:  
-We took the weekend and went down and visited the Trout Lake area, the whole Mount Adams routine down there. With stop over at the Llama Ranch the night before, and James' ranch on Saturday, just June 4th. It was wonderful experience.
+We took the weekend and went down and visited the Trout Lake area, the whole Mount Adams routine down there. With stop over at the Llama Ranch the night before, and James' ranch on Saturday, just June 4th. It was a wonderful experience.
 
 [00:10:33] Art Bell:  
 All right, and again, you also work for a large aerospace company.
@@ -239,7 +239,7 @@ Would it be your guess that what you were seeing was extraterrestrial, or would 
 It may be. I think James has provided explanations about how these things, you know, show up at in that area. That I agree with it. A lot of it might have to do with the mountain. There's lots of lava outcroppings everywhere, 15 to, you know, 20 miles away from the mountain. It is the most massive mountain in the Cascade chain. It's not as tall as Rainier, but it sits up on a huge plateau that would give it some magnetic properties that probably surrounding areas or the other mountains wouldn't be able to equal.
 
 [00:14:12] Art Bell:  
-Any supposition about why such an object would be interested in the largest mountain in the area, or something with a lot of magnetic anything around?
+Any supposition about why such an object would be interested in the largest mountain in the area, or something with a lot of magnetic anything around it?
 
 [00:14:21] Russell:  
 Well, I think the lava lends credence to the fact that there's underground lava tubes and lava caves and places for things to happen underground. That's your best place to hide from inquiring eyes.
@@ -755,7 +755,7 @@ Yes, you do. They're always talking about how it's very bad. We're all going to 
 Yes, but that's not everybody dies.
 
 [00:52:32] Robert Zimmerman:  
-Well, I'm using a cliche of the attitude. It's doom and gloom, and it's a disaster we have to deal with. You yourself just said we're in deep trouble.
+Well, I'm using a cliche of the attitude. It's doom and gloom, and it's a disaster. We have to deal with it. You yourself just said we're in deep trouble.
 
 [00:52:42] Art Bell:  
 Well, no, no, I set up. No, wait a minute, Robert, hold on a minute, hold on. I set up a question, a scenario, and I said, what if the day comes when Robert Zimmerman even says, "All right, the evidence is in, we're in deep trouble."
@@ -845,7 +845,7 @@ But on the other side of it, you've got James Hansen, who has been over the year
 No, no. James Hansen is a scientist, and you know he has all this concern, and you think that his concern is purely politically motivated, or do you think it's possible that as a top guy at NASA, he might know more than we do on the subject?
 
 [01:01:02] Robert Zimmerman:  
-No, it's not purely political in nature, and he's worried about this issue, and he's been you know as a scientist, he came to the conclusion almost a decade ago that global warming is definitely happening, without question. He's been a proponent of the that conclusion for a long time. A lot of other scientists, you know, want more data. I'm a more skeptic, but he, you know, and some scientists come to conclusions very early. Sometimes they're right, sometimes they're wrong. He came to this conclusion, and he hasn't been proven wrong yet. None of the data has contradicted his conclusions. You could say that not all the data has conclusively proved he's right, but it's working in his direction. I won't deny that. So, but so he's very strong in this, and he's worried about the issue. There's no question of that. And there are a lot of people sincerely worried about the issue. They sometimes let the sad tragedy is if you spend any time among scientists, you find it's almost it's become almost irrational. It's very frustrating. They are too often they are all Democrats almost routinely. It's just a shame that's the case. Though it puts them in kind of a bubble, and they be letting their party affiliations sometimes get the best of them, and that has happened too often. And I think there was an aspect of
+No, it's not purely political in nature, and he's worried about this issue, and he's been you know as a scientist, he came to the conclusion almost a decade ago that global warming is definitely happening, without question. He's been a proponent of the that conclusion for a long time. A lot of other scientists, you know, want more data. I'm a more skeptic, but he, you know, and some scientists come to conclusions very early. Sometimes they're right, sometimes they're wrong. He came to this conclusion, and he hasn't been proven wrong yet. None of the data has contradicted his conclusions. You could say that not all the data has conclusively proved he's right, but it's working in his direction. I won't deny that. So, but so he's very strong in this, and he's worried about the issue. There's no question of that. And there are a lot of people sincerely worried about the issue. They sometimes let the sad tragedy is if you spend any time among scientists, you find it's almost it's become almost irrational. It's very frustrating. They are too often they are all Democrats almost routinely. It's just a shame that's the case. Though it puts them in kind of a bubble, and they be letting their party affiliations sometimes get the best of them, and that has happened too often. And I think there was an aspect of this.
 
 [01:02:13] Art Bell:  
 Let's stop for a second. You said they're almost all Democrats. Surely you must have had some random thoughts about why that's true.
@@ -899,7 +899,7 @@ And if you look at the data closely, yes, there's no question that some of that 
 I have this vision, Robert, of you not saying admitting anything until the water is sloshing in your sneakers, you know, and still you're going to say, well, you know, yeah, there's some water here, but you know, there's really no proof that it's going to keep getting higher.
 
 [01:05:16] Robert Zimmerman:  
-Well, I'll give you another example. I was at a American Geophysical Union conference, which I had a guy. There was a guy, scientist, giving a report about his modeling of how the seas are going to rise over the next decade, next 150 years, and his model showed a graph going up steeply. And he then showed another graph, similar model, but the second graph had a had the dotted line as his prediction and had a solid line under that about what had actually happened. And he passed that graph very quickly, but the graph showed what was actually happening was significantly below his model. And so, once again, you know, we say glaciers are shrinking in Greenland, but there's some, you know, that's not. It's not completely clear, and the oceans haven't actually been rising as fast as the prediction, or even rising based on the prediction. So, once again, I'm waiting for some solid information to convince me. When I have that, I will be convinced.
+Well, I'll give you another example. I was at a American Geophysical Union conference, which I had a guy. There was a guy, scientist, giving a report about his modeling of how the seas are going to rise over the next decade, next 150 years, and his model showed a graph going up steeply. And he then showed another graph, similar model, but the second graph had a had the dotted line as his prediction and it had a solid line under that about what had actually happened. And he passed that graph very quickly, but the graph showed what was actually happening was significantly below his model. And so, once again, you know, we say glaciers are shrinking in Greenland, but there's some, you know, that's not. It's not completely clear, and the oceans haven't actually been rising as fast as the prediction, or even rising based on the prediction. So, once again, I'm waiting for some solid information to convince me. When I have that, I will be convinced.
 
 [01:06:16] Art Bell:  
 I have no problem with that. All right, let's turn our attention to space in general, and the Russians. There's a lot of talk in this country. In fact, I know some aerospace people that are actually hard at work right now on space tourism, on hotels in space. There are some incredible plans, and people actually beginning to put together hardware in this country, and the Russians apparently are doing it too. What do you know?
@@ -911,13 +911,13 @@ The Russians last about a week and a half ago, they signed a deal with a company
 And ticking off NASA.
 
 [01:07:23] Robert Zimmerman:  
-They're making yeah. Well, originally ticking off NASA. NASA is kind of like accepted the reality that they don't rule the world in space for Americans, and Americans they wish to go have the right to go, and so NASA's backed off a little bit on that. Thank goodness.
+They're making yeah. Well, originally ticking off NASA. NASA is kind of like accepted the reality that they don't rule the world in space for Americans, and Americans, if they wish to go, have the right to go, and so NASA's backed off a little bit on that. Thank goodness.
 
 [01:07:36] Art Bell:  
 Yes.
 
 [01:07:37] Robert Zimmerman:  
-However, Space Adventures is more linked with an international community. So last week they signed a deal that involved not just the they announced a deal that didn't just involve the Russians, it also involve involved the United Arab Emirates. Really fascinating combination of money and power. And
+However, Space Adventures is more linked with an international community. So last week they signed a deal that involved not just the Russians. They announced a deal that didn't just involve the Russians, it also involve involved the United Arab Emirates. Really fascinating combination of money and power. And
 
 [01:07:56] Art Bell:  
 The deal.
@@ -1048,7 +1048,7 @@ I do.
 I don't buy that at all. In fact, the proof of that is where is Elon Musk once again. Remember, he came up with PayPal. He sold it to eBay, made billions of dollars. He's got lots of money. His original goal, his original goals, he wanted to get into space, and his original idea was he was going to put together his own Mars probe to bring back a sample. And he did a lot of research, and he found he could build a probe pretty reasonably cheap. But his problem was the cost of getting it into space was so high it made it impractical. So he said, "Wait a minute, I can do that cheaper and make better money." But his original goal was to do exactly the kind of deep space stuff that NASA is doing because he wanted to do it.
 
 [01:20:33] Art Bell:  
-Not going to happen in private industry is not enough of a return. In fact, there's really no return for that except knowledge, and that's going to have to be government. There's no private organization that is going to go out and collect comet dust and do that kind of work. It's just not going to happen.
+It's not going to happen in private industry. There's not enough of a return. In fact, there's really no return for that except knowledge, and that's going to have to be government. There's no private organization that is going to go out and collect comet dust and do that kind of work. It's just not going to happen.
 
 [01:20:47] Robert Zimmerman:  
 I'll give you a scenario where it would happen.
@@ -1786,7 +1786,7 @@ All I can think is possibly how you could look something right in the face and j
 So you don't want it. You don't want it to get out that maybe this will be a thing of the past.
 
 [02:16:46] Robert Zimmerman:  
-No, I don't have stock in the home heating industry. I make no money, and in fact, I probably would benefit as a writer, a science writer, for global warming to be proven. Well, then I'm never lost because I'd write about it. It would be a major story, and I'd get benefit from it. You know, once again, I'm taking the position. I really am taking the position of the scientists I talk to, who do the research. The National Academy of Science reports are done by people who go to Washington, join committees. They're not the people down there in the trenches doing the research, and that's the people I like to talk to. And what I get from them is not the global warming I'm not getting from them. No global warming. They're not saying that. What they're not denying the reality of their evidence. What they're saying is that they're not yet ready to say for sure what they know what's happening. You also have to make a distinction, Art, between theorists who make models predicting the future and the guys who collect the data. And there is a world of difference between the people that those two camps. And in fact, most of the people you hear from, generally pushing global warming, are the ones who write the models.
+No, I don't have stock in the home heating industry. I make no money, and in fact, I probably would benefit as a writer, a science writer, for global warming to be proven. Well, then I'm never lost because I'd write about it. It would be a major story, and I'd get benefit from it. You know, once again, I'm taking the position. I really am taking the position of the scientists I talk to, who do the research. The National Academy of Science reports are done by people who go to Washington and join committees. They're not the people down there in the trenches doing the research, and that's the people I like to talk to. And what I get from them is not the global warming I'm not getting from them. No global warming. They're not saying that. What they're not denying the reality of their evidence. What they're saying is that they're not yet ready to say for sure what they know what's happening. You also have to make a distinction, Art, between theorists who make models predicting the future and the guys who collect the data. And there is a world of difference between the people that those two camps. And in fact, most of the people you hear from, generally pushing global warming, are the ones who write the models.
 
 [02:17:59] Art Bell:  
 But you know there is this. I mean, the people that collect the data sometimes don't have the whole picture, and the whole picture doesn't form until the data is correlated, and then somebody goes, "Wow, look at this."
@@ -1888,7 +1888,7 @@ Yeah.
 Yes, and no question about it.
 
 [02:23:11] Robert Zimmerman:  
-I mean, you know, it. One of the signs. One of the things I'm hopeful is that for example, L.A., the L.A. Basin -
+I mean, you know, it. One of the signs. One of the things I'm hopeful is that for example, L.A., the L.A. Basin, you have to clean up the city.
 
 [02:23:19] Art Bell:  
 Has cleaned up to some degree today.
