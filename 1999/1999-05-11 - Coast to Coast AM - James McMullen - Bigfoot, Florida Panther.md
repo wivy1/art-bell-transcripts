@@ -436,7 +436,7 @@ Well, I don't know. Ask Curtis when he thinks hell is going to freeze over and-
 Do the wild thing at 775-727-1295.
 
 [00:22:40] Art Bell:  
-Okay, Andy, just had to bleep you out. We don't - yes, we don't allow- Andy, I thought you knew that we didn't allow last names. We don't allow last names on the air, so never give me your last name.
+Okay, Andy, I just had to bleep you out. We don't - yes, we don't allow- Andy, I thought you knew that we didn't allow last names. We don't allow last names on the air, so never give me your last name.
 
 [00:22:50] Caller 8 (Andy):  
 Okay.
@@ -481,7 +481,7 @@ And you were talking to Tired Old Man.
 Yeah. After we did the show with Bonnie, a lot of people won't know I said let's go up to 3830, and Bonnie said sure. So up we went.
 
 [00:24:44] Caller 9 (Stewart):  
-And I listen to you on a Sangean radio, and they are the best.
+And I listened to you on a Sangean radio, and they are the best.
 
 [00:24:48] Art Bell:  
 Oh, they're incredible.
@@ -829,7 +829,7 @@ That's right.
 Yeah. Okay. A lot of stores have that.
 
 [00:34:46] Caller 14:  
-And I'm really disturbed about prices getting so far out of sight that people on Social Security, like me, another six months. How in the world we're going to survive on a little - what little we get?
+And I'm really disturbed about prices getting so far out of sight that people on Social Security, like me, for another six months. How in the world are we going to survive on a little - what little we get?
 
 [00:35:02] Art Bell:  
 Well, again, I would say to you. Now it may well be that I'm out of the loop here, but I don't think so. Inflation rates right now are at all-time lows. Just about at all-time lows. I can remember when we had about a 21 percent inflation rate for a while. Now that - remember that? Oh, you do. You remember? You remember that?
@@ -886,7 +886,7 @@ Yes, I did. I-
 In what way did you prove it? Did you take photographs? Did you capture one or what?
 
 [00:43:04] James McMullen:  
-No, I have what we term a naturalistic philosophy, and quite simply, what that means is that I will track the animal. I will gather information on his critical habitat and his behavior, and I want to study him out in natural habitat. I don't want to catch him and put him in a cage and maybe end up ruining him for life. But the trick there is that after learning all those different experiences with the cat over the years, I have shared it with the students and the general public through environment education and public awareness, and I feel that that is one of the strong fibers, in fact, of saving the cat from the very beginning. And having worked at a nature center, I incorporated my tracking of the panther into the nature center work and environment education.
+No, I have what we term a naturalistic philosophy, and quite simply, what that means is that I will track the animal. I will gather information on his critical habitat and his behavior, and I want to study him out in natural habitat. I don't want to catch him and put him in a cage and maybe end up ruining him for life. But the trick there is that after learning all those different experiences with the cat over the years, I have shared it with the students and the general public through environmental education and public awareness, and I feel that that is one of the strong fibers, in fact, of saving the cat from the very beginning. And having worked at a nature center, I incorporated my tracking of the panther into the nature center work and environment education.
 
 [00:43:57] Art Bell:  
 All right. Well, um, don't call me Noah, but there would have to be more than just one if they are to continue. There would have to be quite a few, right?
@@ -1057,7 +1057,7 @@ It's on the news now.
 You know, I'm going to tell you something, Art. In relation to my experiences with Bigfoot down here-
 
 [00:57:37] Art Bell:  
-All right, wait, hold on. We're at a break point, so we will break. That's a good natural break, anyway. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
+All right, wait, Jim, hold on. We're at a break point, so we will break. That's a good natural break, anyway. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
 
 [00:59:53] Art Bell:  
 James McMullen is a tracker. James McMullen tracked the Florida panther, an animal said not to be on the earth anymore. But he found not one, but 60-some-odd Florida panthers. So he's a natural when you're talking about Bigfoot, and that is what we're talking about right now. Or in a moment. Bigfoot, that creature that comes from - well, I don't know. We'll ask James. We'll be right back. All right, back now to my guest and Bigfoot. We've got a lot to talk about with regard to Bigfoot. You're talking to somebody who is a professional tracker and has been tracking for 23 years in Florida, and guess what he met up with? James, welcome back. Where were we?
@@ -1135,7 +1135,7 @@ Yeah, it just seemed reasonable to me because mammals do that in general.
 Okay, after all of these years of looking for the panther, I guess I should have asked you what caused you to begin actively trying to track a Bigfoot, and obviously stories or reports that you got from I don't know where caused you to do that, right?
 
 [01:08:04] James McMullen:  
-Yeah, and I'll be honest with you and the listeners. I set out in August of 1997 the sightings. To be honest with you, I was going to - I thought it was another Bigfoot sighting flap that was going to prove absolutely nothing, and so I set out to try and pick away at it and to prove that those sightings it was a hoax.
+Yeah, and I'll be honest with you and the listeners. I set out in August of 1997 to discount the sightings. To be honest with you, I was going to - I thought it was another Bigfoot sighting flap that was going to prove absolutely nothing, and so I set out to try and pick away at it and to prove that those sightings it was a hoax.
 
 [01:08:32] Art Bell:  
 Gotcha.
@@ -1318,7 +1318,7 @@ Oh, it's in progress, very much so. I've got a very tight outline, and I'm going
 It might be. Did this creature make any noise?
 
 [01:26:37] James McMullen:  
-Oh yeah. Well, not at the time I had the sighting, but at other key experiences, yes. And I have labeled them quickly as they had come and gone. I kind of call, you know, I kind of describe them as like savage cries, crawling yowls, and very gentle squeaks was quite intriguing. The gentle squeaks, not something menacing, more like communication. Eerie though it sounds, and at one point I had another person with me that also heard these sounds. So I've got another witness as far as the sounds go.
+Oh yeah. Well, not at the time I had the sighting, but at other key experiences, yes. And I have labeled them quickly as they had come and gone. I kind of call, you know, I kind of describe them as like savage cries, crawling yowls, and very gentle squeaks. It was quite intriguing, the gentle squeaks, not something menacing, more like communication. Eerie though it sounds, and at one point I had another person with me that also heard these sounds. So I've got another witness as far as the sounds go.
 
 [01:27:22] Art Bell:  
 All right. As long as we're on the subject of sounds, I have one that I want to play for you, James. This is said to be by Linda Moulton Howe, the authentic sound of a Bigfoot. I simply would like to play it. This was obtained at night, out in the woods, recorded by some gentlemen who claim this absolutely is the sound of a Bigfoot. Check this one out, folks. That sound is generally agreed to be the sound of a real Bigfoot. Any reaction, James?
@@ -1423,7 +1423,7 @@ Intelligent species. That's where we'll pick up now. I guess I can walk and chew
 You know what turned me on to this song? When I saw the movie Slap Shot with Paul Newman. Remember that? They used this song in that movie, and I thought it fit so well. That was a funny movie. All right. Well, we're talking about Bigfoot this night. If you have questions, we're about to get the lines open for Jim McMullen. Now I have scanned the two photographs in question and actually sent them off to Keith. How soon they will get there? Anybody? It's anybody's guess. I would guess in the next 10 or 15 minutes if we're lucky, and then Keith will reduce them in size for me because I sent them big, and we'll get them up on the website. We'll tell you all about them. All right. In a moment, we'll get back to my guest and Bigfoot and an environmental question while we're at it, and then we'll go to the phones. Jim McMullen just around the corner. There is one other candidate for a Bigfoot sound which I have held on to for a number of years now. I am not quite as convinced by this one, but it certainly is a terrorizing sound. Imagine being in the forest at night and hearing the following. Any comment, James?
 
 [01:42:38] James McMullen:  
-Yeah, I'll tell you something interesting right off. It sounded like more than one. Reason I'm a little bit intrigued with that sound, I must also tell you that it sounded a little mechanical.
+Yeah, I'll tell you something interesting right off. It sounded like more than one. The reason I'm a little bit intrigued with that sound, I must also tell you that it sounded a little mechanical.
 
 [01:42:53] Art Bell:  
 Could have been.
@@ -1561,7 +1561,7 @@ Well, Tracker was a one-man cat, and she adapted to my behavior early on as a cu
 Good.
 
 [01:52:52] James McMullen:  
-No, only one time when we had - well, actually, two times. We had a big blow once down here, and I brought her into the house. And when Hurricane Andrew went through, I brought her into the house for obvious reasons. But she, for the most part, except when she was a cub, she lived outside in the pineland forest. A friend of mine had a nice setup out the tree line, and we set her up out there in an enclosed area with a roof on it. And I would take her with me out into the swamp, and it was kind of a parallel. She was like my swamp teacher, teaching me about the behavior and the movements of the panther in the wild.
+No, only one time when we had - well, actually, two times. We had a big blow once down here, and I brought her into the house. And when Hurricane Andrew went through, I brought her into the house for obvious reasons. But she, for the most part, except when she was a cub, she lived outside in the pineland forest. A friend of mine had a nice setup out in the tree line, and we set her up out there in an enclosed area with a roof on it. And I would take her with me out into the swamp, and it was kind of a parallel. She was like my swamp teacher, teaching me about the behavior and the movements of the panther in the wild.
 
 [01:53:34] Art Bell:  
 Okay, well, this will give some idea to the people of the kind of person you are, then. And then, of course, the second photograph with this - how big was this foot?
@@ -2131,7 +2131,7 @@ Oh, why would I try and discount it?
 Right.
 
 [02:36:40] James McMullen:  
-Well, there's a reason for that because in the area where the initial sightings were taking place. This is the sighting flaps of August 1997, the summer 1997. Actually, two weeks of July and then into the month of August and a little bit of September. There were a lot of stories flying back and forth that one of the reasons why there was these sudden reports of Skunk Ape Bigfoot in that area was to prepare the people in Everglades City and Ochopee and what have you. That area were preparing publicity set up to attract interest and tourists coming down in the fall and being aware of all the physical evidence that I had gathered over the years, roughly last well 21 years at that point, the curiosity got the better part of me because there were two reporters down there doing the same thing and trying to discount all the sightings and make it kind of a joke. And I was not interested in discounting it to make it a joke. I was going to discount it if there was not physical evidence to back up the sightings. And there were some really intriguing sightings, and there was also a photograph that the chief, the fire chief down there, took of something in the tree line that he saw. And I talked to those people, and they were very sincere with their efforts and all like that. And I was having a hard time discounting it. One of my approaches, sometimes in situations like that, when you have sightings, is go in rather than object to discount it. And when you can't discount it, then you've got physical evidence that's going to come up to prove that in fact it existed. With me, I had a sighting of one, so that wiped out any possibility in the future of ever discounting Bigfoot in that particular area. I would have trouble discounting anything, any sighting on Bigfoot.
+Well, there's a reason for that because in the area where the initial sightings were taking place. This is the sighting flaps of August 1997, the summer of 1997. Actually, two weeks of July and then into the month of August and a little bit of September. There were a lot of stories flying back and forth that one of the reasons why there was these sudden reports of Skunk Ape Bigfoot in that area was to prepare the people in Everglades City and Ochopee and what have you. That area were preparing publicity set up to attract interest and tourists coming down in the fall and being aware of all the physical evidence that I had gathered over the years, roughly last well 21 years at that point, the curiosity got the better part of me because there were two reporters down there doing the same thing and trying to discount all the sightings and make it kind of a joke. And I was not interested in discounting it to make it a joke. I was going to discount it if there was not physical evidence to back up the sightings. And there were some really intriguing sightings, and there was also a photograph that the chief, the fire chief down there, took of something in the tree line that he saw. And I talked to those people, and they were very sincere with their efforts and all like that. And I was having a hard time discounting it. One of my approaches, sometimes in situations like that, when you have sightings, is go in rather than object to discount it. And when you can't discount it, then you've got physical evidence that's going to come up to prove that in fact it existed. With me, I had a sighting of one, so that wiped out any possibility in the future of ever discounting Bigfoot in that particular area. I would have trouble discounting anything, any sighting on Bigfoot.
 
 [02:38:45] Art Bell:  
 James, okay, let's talk about one on the newly revived Unsolved Mysteries. First or second episode, somebody writes there was indeed a Bigfoot sighting that they showed on tape in Florida, somewhere in the Deep South, anyway.
