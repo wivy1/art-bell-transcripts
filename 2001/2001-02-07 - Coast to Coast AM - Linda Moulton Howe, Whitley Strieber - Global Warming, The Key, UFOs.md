@@ -490,10 +490,10 @@ I think we might be able to.
 And he talks about the dead. He says, "You, the living, are changing. As this change proceeds, you will be better and better able to feel the presence of your dead." Yes. This was no ordinary person. That's for damn sure.
 
 [01:06:00] Whitley Strieber:  
-No, no, it was not an ordinary person. Absolutely not. He was. He had. I realized that after the first few minutes that clearly I was not an ordinary person, and I had the feeling that in all these years I had these close encounter experiences, and mostly they were weird and not too pleasant, as indeed many other people have had the same thing. And then suddenly this fellow showed up, and he was very human. First of all, in the way he appeared, and he kind of made up for all of the years of being given cryptic, semi-meaningless answers with a lot of meaning, that with he had, he offered a lot of meaning. And there's the implication that we can use technology to reach the world of the dead. And, you know, there are these people who say they can make a... know there's these people who say they can make audio tapes of ghost voices and even videos, and maybe that's the beginning, maybe that's the maybe they're the right one.
+No, no, it was not an ordinary person. Absolutely not. He was... he had... I realized that after the first few minutes. That clearly was not an ordinary person. And I had the feeling that in all these years I had these close encounter experiences, and mostly they were weird and not too pleasant, as indeed many other people have had the same thing. And then suddenly this fellow showed up, and he was very human, first of all, in the way he appeared. And he kind of made up for all of the years of being given cryptic, semi-meaningless answers with a lot of meaning, that with he had, he offered a lot of meaning. And there's the implication that we can use technology to reach the world of the dead. And, you know, there are these people who say they can make a... know there's these people who say they can make audio tapes of ghost voices and even videos, and maybe that's the beginning, maybe that's the maybe they're the right one.
 
 [01:07:09] Art Bell:  
-Well, you know, as I used to say in the old intro to Dreamland, Whitley, it's kind of like things seen from the corner of your eye, things that you don't quite perceive directly straight on, but in peripheral vision and sort of just barely as a moving shadow. You know, it's there. There's something there. You know, there's something there, but you can't quite really put your finger on it and look straight at it yet, yet, yet, keyword yet. And this man seemed to be saying that it is there and it's part of your natural world and you will increasingly see it.
+Well, you know, as I used to say in the old intro to Dreamland, Whitley, it's kind of like things seen from the corner of your eye, things that you don't quite perceive directly straight on, but in peripheral vision and sort of just barely as a moving shadow. You know, it's there. There's something there. You know there's something there, but you can't quite really put your finger on it and look straight at it yet. Yet, yet. Keyword "yet." And this man seemed to be saying that it is there and it's part of your natural world and you will increasingly see it.
 
 [01:07:44] Whitley Strieber:  
 That's right, and indeed that's happening because we are getting if you know if we learn to apply technology to this and the study that I referred to earlier, I think it was done by a Dr. William Roll, the name that comes to mind, and he did this study for the Mind Science Foundation, and he continued it in other ways at other times of studying areas where ghosts are said to be, and finding electromagnetic unusual electromagnetic activity at all the time,
@@ -508,16 +508,16 @@ And then there are these orb photos. There's a fellow we're going to have on Dre
 I've seen them. I've seen the orb photographs.
 
 [01:08:36] Whitley Strieber:  
-Well, you think? I thought when I first saw them. Of course, oh, it's dust particles that are out of focus because they're close. No, no, no, they're not. No, his video blows that idea totally away. It's absolutely stunning. They are something real.
+Well, you'd think. I thought when I first saw them, "Of course, oh, it's dust particles that are out of focus because they're close." No, no, no, they're not. No, his video blows that idea totally away. It's absolutely stunning. They are something real.
 
 [01:08:50] Art Bell:  
 There's all sorts of things like that. There's rods, for example.
 
 [01:08:56] Whitley Strieber:  
-Well, that's another thing. Jose Escamilla and the rods are like living things in the sky that we just never saw until we had a machine to look up there, and a machine can't pretend to itself. There's nothing there; it just sees what is.
+Well, that's another thing. Jose Escamilla and the rods are like living things in the sky that we just never saw until we had a machine to look up there, and a machine can't pretend to itself there's nothing there. It just sees what is.
 
 [01:09:13] Art Bell:  
-So it's entirely possible. There's there is this whole other world that's really not another world. It's part of our. It's all around us. It's all around. It's part of our environment, and we just are barely seeing it.
+So it's entirely possible. There's... there is this whole other world that's really not another world. It's part of our... it's all around us. It's all around. It's part of our environment, and we just are barely seeing it.
 
 [01:09:28] Whitley Strieber:  
 We're barely, but we're beginning to see it more and more. And it's ironic, isn't it, that it's machines that are able enabling us to see into what may be a higher level of reality because they can't turn away from it. They can't put blinders on. They're just machines.
@@ -529,7 +529,7 @@ Well, it's not that remarkable as I think about it because the machines that you
 Yes, that's right. That is correct. They do pick up more than the eye can see, and especially things that are moving very fast. Right. Above a certain speed, the eye filters things out automatically because it you know in the time when we were evolving beyond a certain speed wasn't important because nothing that concerns us could go that fast. It was so fast.
 
 [01:10:28] Art Bell:  
-Now, he says the teachings of Buddha, Christ, and Muhammad are interlinked. They are one system in three, not three separate religions. Well, no. Well, not so much to me. I. They would almost religions would almost have to be interlinked, and really are when you study various religions. So many of the precepts in the various religions are very much the same. I mean, they really are. There may be differences, but there are more similarities than there are differences.
+Now, he says the teachings of Buddha, Christ, and Muhammad are interlinked. They are one system in three, not three separate religions. Well, no. Well, not so much to me. I... they would almost... religions would almost have to be interlinked, and really are. When you study various religions, so many of the precepts in the various religions are very much the same. I mean, they really are. There may be differences, but there are more similarities than there are differences.
 
 [01:11:02] Whitley Strieber:  
 That's right. And in the case of Buddhism, there's even been some pretty serious scholarly study about the idea that Buddhist teachings had reached the Roman world and was influential somehow in the gospel times. So that there was probably some kind of a connection there. But you know, if you think about it, he also talks about very much about things like surrender to God, and he talks about Islam as being the part of the system that has to do with surrender, and Christianity, part of the system that has to do with active with the opposite sort of the passive and the active roles, and Buddhism is what balances the two out. It's just fascinating stuff. I had never seen any place else that talked about the three things in quite the same way.
