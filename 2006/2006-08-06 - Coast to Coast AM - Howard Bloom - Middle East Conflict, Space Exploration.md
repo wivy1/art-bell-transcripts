@@ -5,13 +5,13 @@
 **Topics:** Middle East Conflict, Space Exploration  
 
 [00:00:01] Art Bell:  
-From the Southeast Asian capital city of the Philippine Islands, 7,107 of them, I bid you good morning, good afternoon, good evening, whatever the case may be, in all those time zones covered ever so well by this program, Coast to Coast AM. I'm Art Bell, and with the Mayon Volcano to the south of me ready to blow its top, we'll first take a look at the news, and the news around the world is certainly not good, and it's going to lend itself very well to tonight's guest in the next hour, Howard Bloom. This hour, we are going to do open lines, and I will get as many of them as I can in during the hour. However, the world news-I mean, on a scale of one to ten, with ten being bad, this rounds out neatly at about eight, maybe eight and one half. Israeli warplanes pound Beirut suburbs. This whole thing is in the process of a gigantic escalation right now. A defiant Hezbollah pounded northern Israel with rockets Sunday after rejecting U.S.-French truce proposals, killing at least 15. Israel also struck hard, killing at least 14 in Lebanon. As both sides tried to take advantage of the days, that is to say, before a UN resolution is to be put to a vote, but that's I don't think it's going to end anything, and I don't think anybody thinks it will. At daybreak Monday, Israeli warplanes pounded Beirut's southern suburbs with eight airstrikes, stepping up bombardment of the Hezbollah stronghold. It was not immediately clear what was targeted. And in a fuel-starved, heat-rich country, this is certainly not good news. Major Alaskan oil field shutting down, Anchorage, in a sudden blow to the nation's oil supply. We really need that, right? Half the production on Alaska's North Slope was being shut down Sunday after BP Exploration Alaska Inc. discovered, get this, severe corrosion in a Prudhoe Bay oil transit line. BP officials said they didn't know how long the Prudhoe Bay field would be offline. They didn't even know how long it's going to take to shut it down. So, at a moment that we really, really need the oil, we're now going to have a little less of it, or significantly less of it. Cuba's vice president said Sunday, Fidel Castro indeed is going to return to work in just a few weeks after intestinal surgery that forced him to hand over power at least temporarily to his younger brother. If Fidel's going to be around for another eighty years, said the vice president, rather unlikely unless Fidel has found that magic water. Three U.S. soldiers have been killed in Iraq bombing. Fighting erupted early Monday in a Shiite militia stronghold of Baghdad, and a suicide bomber blew himself up among mourners at a funeral in Saddam Hussein's hometown that killed ten, injured twenty-two. Three U.S. soldiers were killed late Sunday in a roadside bombing southwest of Baghdad.
+From the Southeast Asian capital city of the Philippine Islands, 7,107 of them, I bid you good morning, good afternoon, good evening, whatever the case may be, in all those time zones covered ever so well by this program, Coast to Coast AM. I'm Art Bell, and with the Mayon Volcano to the south of me ready to blow its top, we'll first take a look at the news, and the news around the world is certainly not good, and it's going to lend itself very well to tonight's guest in the next hour, Howard Bloom. This hour, we are going to do open lines, and I will get as many of them as I can in during the hour. However, the world news - I mean, on a scale of 1 to 10, with 10 being bad, this rounds out neatly at about eight, maybe eight and one half. Israeli warplanes pound Beirut suburbs. This whole thing is in the process of a gigantic escalation right now. A defiant Hezbollah pounded northern Israel with rockets Sunday after rejecting U.S.-French truce proposals, killing at least 15. Israel also struck hard, killing at least 14 in Lebanon. As both sides tried to take advantage of the days, that is to say, before a UN resolution is to be put to a vote, but that's I don't think it's going to end anything, and I don't think anybody thinks it will. At daybreak Monday, Israeli warplanes pounded Beirut's southern suburbs with eight airstrikes, stepping up bombardment of the Hezbollah stronghold. It was not immediately clear what was targeted. And in a fuel-starved, heat-rich country, this is certainly not good news. Major Alaskan oil field shutting down, Anchorage, in a sudden blow to the nation's oil supply. We really need that, right? Half the production on Alaska's North Slope was being shut down Sunday after BP Exploration Alaska Inc. discovered, get this, severe corrosion in a Prudhoe Bay oil transit line. BP officials said they didn't know how long the Prudhoe Bay field would be offline. They didn't even know how long it's going to take to shut it down. So, at a moment that we really, really need the oil, we're now going to have a little less of it, or significantly less of it. Cuba's vice president said Sunday, Fidel Castro indeed is going to return to work in just a few weeks after intestinal surgery that forced him to hand over power at least temporarily to his younger brother. If Fidel's going to be around for another eighty years, said the vice president, rather unlikely unless Fidel has found that magic water. Three U.S. soldiers have been killed in Iraq bombing. Fighting erupted early Monday in a Shiite militia stronghold of Baghdad, and a suicide bomber blew himself up among mourners at a funeral in Saddam Hussein's hometown that killed ten, injured twenty-two. Three U.S. soldiers were killed late Sunday in a roadside bombing southwest of Baghdad.
 
 At home, the news is not much better. Phoenix police there say the gunmen took turns. The gunmen took turns as they drove around the city of Phoenix. Some nights it was Samuel John Dieteman, a burly electrician with a ragged mop of jet black hair. According to court documents, he'd blast at lone pedestrians randomly. This is from the window of a silver Toyota Camry, in what he called random recreational violence. That's an exact quote. Random recreational violence. Other nights, the trigger was pulled by his roommate Dale S. Hausner, a baby-faced janitor and freelance photographer. Again, according to court documents, the 9/11 conspiracy business has hit the Associated Press mainstream news, and we'll ask. We're certainly going to ask Howard Bloom about this. Kevin Barrett believes the U.S. government might have destroyed the World Trade Center. Steven Jones is researching what he calls evidence that the twin towers were brought down by explosives detonated inside them, and not by hijacked airliners. These men are not uneducated junk scientists. Barrett will teach a class on Islam at the University of Wisconsin this fall. Over the protests of more than sixty state legislators, Jones is a tenured physicist at Brigham Young University, whose mainstream academic job has made him rather a hero to conspiracy people. And I know there certainly are many out there. We'll ask Howard Bloom about this tonight. In a moment, the rest of the news. As I mentioned to many of you, I think yesterday, I'm suffering through a cold here. I think my fourth since arriving in the Philippines. So bear with me. And speaking of the Philippines, the Mayon Volcano, which is to the south of me, well, to the south of me, by the way, is indicating now that it is ripe for a full blown eruption. The Philippine Institute of Volcanology and Seismology reported that the advancing lava flow now is estimated to have reached 450 meters elevation, while the length of the main lava flow is about 4.5 aerial kilometers from the summit crater, it certainly is. It certainly is very impressive. I get to see pictures of it every day, and it's tossing stuff a good half mile into the air and threatens to do a whole lot more. So it looks like we're going to have a big eruption on this side of the Ring of Fire. Now, I want to take a moment and remind everybody that we've got a free Streamlink weekend underway. Now that means that between now and Monday morning at six o'clock, you can listen to the show live right now, along with several other things. You can listen to the show absolutely live and absolutely for free. It's just a way to introduce you to a better way to listen. And by the way, if you haven't done it, my favorite way to listen really is to get it going on the computer, and then get something like the C. Crane transmitter, hook it up to your computer, find an empty FM channel, and then you can broadcast this program kind of throughout your house, throughout your apartment, whatever. And you can take a radio and just tune to an empty FM channel and listen to the show as you walk around with a portable. It really is pretty handy, I'll tell you.
 
-Ah, global warming. I guess I want to take a second and ask you to go to the website `coasttocoastam.com`. There is something up there that is almost beyond alarming. It's an ABC news story that they were kind enough to get up for this show. That I think none of you can afford to miss. Among other things, it shows you what's going to happen to the world as what has been predicted, which is certainly coming true in spades right now, and what is predicted will continue. Now, this will affect your children. In fact, this will affect you. Actually, it will affect your children to a greater degree, but it certainly will affect you. Seventy percent of the American public now says yes. Global warming is, in fact, a problem. Fifty-eight percent of the people say the government is just simply not doing enough. In fact, at the end of the piece, you will see the ever-conservative doubter Pat Robertson openly, publicly, and finally admit that he was wrong, and that global warming is absolutely real, and that man's hand absolutely has something to do with it. So it's right on the front page; you can't miss it. ABC News. You've got to have a little program to run it, and that program is available free of charge. You know the QuickTime program. So, go watch that report. It also covers the methane bubbles that are beginning to come up out of the ocean. Very, very worrisome because they will contribute, as I've said in other shows. And by the way, some of my guests said, "Oh no, no, no, no! Methane is not going to be a problem." Well, when it begins bubbling up from the bottom of the ocean, it damn well is going to be a problem. It's going to add to global warming, and I just can't urge you enough to go to `www.coasttocoast`. That's C-O-A-S-T-T-O-C-O-A-S-T-A-M dot com and let this report run. Take it in. Now that's something to worry about. And of course, what's going on in the world is too. A handful of money scams, uncovered across the United States in recent years, bearing Hezbollah's fingerprints, have quite a few experts worried that if orders were given to launch a major attack against the U.S., the means are now in place to do so. The FBI has made Hezbollah a central target of its counterterrorism effort, setting up a unit dedicated to tracking the group and assigning agents to develop sources in Lebanese and other Middle Eastern communities across the country. Security officials worry that if Hezbollah does one day decide to strike, it can exploit an already existing network in America.
+Ah, global warming. I guess I want to take a second and ask you to go to the website `coasttocoastam.com`. There is something up there that is almost beyond alarming. It's an ABC news story that they were kind enough to get up for this show. That I think none of you can afford to miss. Among other things, it shows you what's going to happen to the world as what has been predicted, which is certainly coming true in spades right now, and what is predicted will continue. Now, this will affect your children. In fact, this will affect you. Actually, it will affect your children to a greater degree, but it certainly will affect you. 70% of the American public now says yes. Global warming is, in fact, a problem. 58% of the people say the government is just simply not doing enough. In fact, at the end of the piece, you will see the ever-conservative doubter Pat Robertson openly, publicly, and finally admit that he was wrong, and that global warming is absolutely real, and that man's hand absolutely has something to do with it. So it's right on the front page; you can't miss it. ABC News. You've got to have a little program to run it, and that program is available free of charge. You know the QuickTime program. So, go watch that report. It also covers the methane bubbles that are beginning to come up out of the ocean. Very, very worrisome because they will contribute, as I've said in other shows. And by the way, some of my guests said, "Oh no, no, no, no! Methane is not going to be a problem." Well, when it begins bubbling up from the bottom of the ocean, it damn well is going to be a problem. It's going to add to global warming, and I just can't urge you enough to go to `www.coasttocoast`. That's C-O-A-S-T-T-O-C-O-A-S-T-A-M dot com and let this report run. Take it in. Now that's something to worry about. And of course, what's going on in the world is too. A handful of money scams, uncovered across the United States in recent years, bearing Hezbollah's fingerprints, have quite a few experts worried that if orders were given to launch a major attack against the U.S., the means are now in place to do so. The FBI has made Hezbollah a central target of its counterterrorism effort, setting up a unit dedicated to tracking the group and assigning agents to develop sources in Lebanese and other Middle Eastern communities across the country. Security officials worry that if Hezbollah does one day decide to strike, it can exploit an already existing network in America.
 
-Who's getting hurt in the current heat wave? Well, as always, the elderly, the young, a lot of people living alone, of course, died during the July 1995 heat wave. During several days that week, temperature actually was over 100. Heat index on July 13th of six. Now, as you look at the ABC story, you're going to see that each year in the last five years has been hotter, and has made records hotter than that. That is to say, than the last highest temperature ever recorded anywhere on Earth was in Libya. That was in September of 1922 at 136 degrees Fahrenheit. Can you imagine? Highest temp in the U.S. Death Valley, California, 134 degrees. And while all of this is going on, as you probably begin to peruse that ABC story that you really, really need to see, how's this one from Whitley Strieber's Unknown Country? Headline: Congressman vows to fight global warming bill. House Majority Whip Roy Blunt, Republican from Missouri, says he's going to make sure that the 110th Congress will not address the climate problem. Good going, Congressman. He offered as his reason that the information is not adequate, despite the fact that as long ago as 2001, over a thousand climate experts-that's one thousand climate experts-published a report stating that quote, "There is new and stronger evidence that most of the warming observed over the last 50 years is directly attributable to human activities." `ThinkProgress.org` reports that 61 members of Congress, Republicans and Democrats alike, are co-sponsoring Henry Waxman's Safe Climate Act, that would mandate the creation of an official response to the climate problem. So, in the middle of all this news, here we have a congressman deciding that we don't need a bill on global warming. We just don't need it. And by the way, I've been neglecting to mention this, but let me read this from James in Newbury Park, California. "Hey, Art, I just had to convey to you my excitement as I recently have been playing the new game, Prey. That's P R E Y. And lo and behold, I heard you in a series of radio broadcast segments aboard the alien sphere ship. I called out to my wife, Jen, "Jen, it's Art. He's in a video game." Your radio shorts were a spectacular addition to an extraordinary game." Yes, it's true. I've been getting a million emails about this, so I guess "Prey" is getting out there pretty well at the moment. "Prey" is a new video game, and before I left the U.S., I did do the voice tracks for the video game "Prey." All right, let's turn and begin to take some calls from around the country. I really like that ABC segment, and I just please, I cannot urge you enough. If you're anywhere near a computer at all, you've got to go to `coasttocoastam.com`, and you've got to see that report. You simply have got to see it. Wildcard line, good morning. You're on the air.
+Who's getting hurt in the current heat wave? Well, as always, the elderly, the young, a lot of people living alone, of course, died during the July 1995 heat wave. During several days that week, temperature actually was over 100. Heat index on July 13th of six. Now, as you look at the ABC story, you're going to see that each year in the last five years has been hotter, and has made records hotter than that. That is to say, than the last highest temperature ever recorded anywhere on Earth was in Libya. That was in September of 1922 at 136 degrees Fahrenheit. Can you imagine? Highest temp in the U.S. Death Valley, California, 134 degrees. And while all of this is going on, as you probably begin to peruse that ABC story that you really, really need to see, how's this one from Whitley Strieber's Unknown Country? Headline: Congressman vows to fight global warming bill. House Majority Whip Roy Blunt, Republican from Missouri, says he's going to make sure that the 110th Congress will not address the climate problem. Good going, Congressman. He offered as his reason that the information is not adequate, despite the fact that as long ago as 2001, over 1,000 climate experts - that's 1,000 climate experts - published a report stating that quote, "There is new and stronger evidence that most of the warming observed over the last 50 years is directly attributable to human activities." `thinkprogress.org` reports that 61 members of Congress, Republicans and Democrats alike, are co-sponsoring Henry Waxman's Safe Climate Act, that would mandate the creation of an official response to the climate problem. So, in the middle of all this news, here we have a congressman deciding that we don't need a bill on global warming. We just don't need it. And by the way, I've been neglecting to mention this, but let me read this from James in Newbury Park, California. "Hey, Art, I just had to convey to you my excitement as I recently have been playing the new game, Prey. That's P R E Y. And lo and behold, I heard you in a series of radio broadcast segments aboard the alien sphere ship. I called out to my wife, Jen, "Jen, it's Art. He's in a video game." Your radio shorts were a spectacular addition to an extraordinary game." Yes, it's true. I've been getting a million emails about this, so I guess "Prey" is getting out there pretty well at the moment. "Prey" is a new video game, and before I left the U.S., I did do the voice tracks for the video game "Prey." All right, let's turn and begin to take some calls from around the country. I really like that ABC segment, and I just please, I cannot urge you enough. If you're anywhere near a computer at all, you've got to go to `coasttocoastam.com`, and you've got to see that report. You simply have got to see it. Wildcard line, good morning. You're on the air.
 
 [00:13:31] Caller 1 (Gina):  
 Good morning. This is Gina.
@@ -20,7 +20,7 @@ Good morning. This is Gina.
 Hello there. Yes, Gina. Extinguish your radio for me, please.
 
 [00:13:36] Caller 1 (Gina):  
-Okay. First time caller, too.
+Okay. First-time caller, too.
 
 [00:13:39] Art Bell:  
 Yes, ma'am.
@@ -32,7 +32,7 @@ Well, I just have a question about reincarnation, and I also have a lot of reocc
 All right. Well,
 
 [00:13:51] Caller 1 (Gina):  
-And I have-
+And I have -
 
 [00:13:51] Art Bell:  
 Let's have the question on reincarnation.
@@ -44,13 +44,13 @@ Okay. Well, I have a feeling that maybe reincarnation isn't real, and that when 
 Okay. Well, that may be so. Because, but you know, Gina, I would say this to you: do a little research, and you'll find the Council at Nicaea actually eliminated reincarnation. Used to be in the Bible,
 
 [00:14:24] Caller 1 (Gina):  
-Yeah,
+Yeah.
 
 [00:14:25] Art Bell:  
 And they took it out of the Bible.
 
 [00:14:27] Caller 1 (Gina):  
-Oh,
+Oh.
 
 [00:14:28] Art Bell:  
 You know that worries me.
@@ -86,7 +86,7 @@ Right.
 If reincarnation is a constant sort of school, and you're going up in grade levels, trying to get to the point where you graduate and become a "in quotes" perfect person. Then, with no conscious memory of what came previously, I just don't know how that's achieved. But that's, I guess, one of the great, great mysteries, huh? On the east of the Rockies line, you are on the air. Good morning.
 
 [00:16:53] Caller 2:  
-Oh,
+Oh.
 
 [00:16:54] Art Bell:  
 Yes.
@@ -146,7 +146,7 @@ Well, I haven't been to it yet, but I'm going to send you a letter. And we don't
 I can imagine.
 
 [00:19:35] Caller 3 (Bill):  
-Yeah,
+Yeah.
 
 [00:19:36] Art Bell:  
 Not every talk show host picks up and goes to the other side of the world and then keeps talking.
@@ -167,7 +167,7 @@ No, I absolutely do not. I do not broadcast in the Philippines.
 Okay, that's what I was wondering. And I, you still own your FM station in Pahrump?
 
 [00:20:11] Art Bell:  
-I absolutely do, and it's raging away, doing a wonderful job in Pahrump. All right, everybody, we're going to break here at the bottom of the hour. We're in open lines. Anything you want to talk about is absolutely fair game. So, from Manila in the Philippines, I'm Art Bell. This is Coast to Coast AM. Jamie from Richmond, BC, Canada, went to the website, watched what I suggested from ABC, and says, "Hey, Art, just saw the video you spoke of earlier. I'm convinced." All of you need to go take a look at that. It'll scare the hell out of you, and it should scare the hell out of you. And when you see headlines like a congressman wants to make darn sure that a global warming bill does not make it through, I just don't know what to say. We'll be right back. Incidentally, I want to thank all of you who have, and I'm convinced I've had enough emails and enough people have talked to me about Ester-C. That following today's program, I'm going out to our local market, which, interestingly, here is called Market Market.
+I absolutely do, and it's raging away, doing a wonderful job in Pahrump. All right, everybody, we're going to break here at the bottom of the hour. We're in open lines. Anything you want to talk about is absolutely fair game. So, from Manila in the Philippines, I'm Art Bell. This is Coast to Coast AM. Jamie from Richmond, BC, Canada, went to the website, watched what I suggested from ABC, and says, "Hey, Art, just saw the video you spoke of earlier. I'm convinced." All of you need to go take a look at that. It'll scare the hell out of you, and it should scare the hell out of you. And when you see headlines like a congressman wants to make darn sure that a global warming bill does not make it through, I just don't know what to say. We'll be right back. Incidentally, I want to thank all of you who have, and I'm convinced I've had enough emails and enough people have talked to me about Ester-C, that following today's program, I'm going out to our local market, which, interestingly, here is called Market Market.
 
 It's a gigantic mall. Incidentally, there's a new mall open here in Manila called the Mall of Asia, which I think is one of the largest, one of the largest malls in Asia. It's absolutely astoundingly big. It's so big that, well, frankly, it's difficult to find your way around. It's just sort of a maze. It's just store after store after store after store. But it is astounding. So I think you can probably look up on the net and see a picture of Market Market, a single picture somebody put up there. And then there's the picture of the Mall of Asia, which has just literally been built. So I'm going to go out and buy some Ester-C, a lot of Ester-C, and see if I can't rid myself of this godforsaken cold. Now, there's something else apparently going on in Alaska. Let's go. Let's see. Let's go here and say hello. Are you in Alaska by any chance?
 
@@ -184,7 +184,7 @@ My name is Rose, and I'm calling from Kenai, Alaska.
 Okay.
 
 [00:22:38] Caller 4 (Rose):  
-There was a big fire in my village where I'm from. There's 1,300 people, Yupik Eskimos that live there. I know you lived in Anchorage, Alaska. At
+There was a big fire in my village where I'm from. There's 1,300 people, Yupik Eskimos that live there. I know you lived in Anchorage, Alaska, at one time.
 
 [00:22:47] Art Bell:  
 Oh, I did, and as a matter of fact, I've been to Kenai, so I know Kenai quite well, hon. And how many have been made homeless?
@@ -193,7 +193,7 @@ Oh, I did, and as a matter of fact, I've been to Kenai, so I know Kenai quite we
 Oh, about 70 people, a little bit over. They're they lost everything from pots and pans, their winter food, clothes. Absolutely nothing left. Their guns. Their snowmachines. And I was calling to appeal to your listeners for help for donations. They don't have their homes completely burnt down. The schools burnt down.
 
 [00:23:18] Art Bell:  
-Well, in order for people to make donations, on there has to be something official and safe set up. So the way you would do that would be to contact our producers once that is done, and you have a you know a place where help can be sent. I'm very very very sorry to hear that, and that's a very serious situation, of course, in Alaska or anywhere else. And of course, also we've got the news this day of just about half of the production of Prudhoe Bay in Alaska being cut off because of any erosion, I guess, on one of the pipelines. Now they didn't indicate there had been any spill, but this is a developing story, so I guess we'll have to see. Wildcard line, you're on the air. Good morning.
+Well, in order for people to make donations, on there has to be something official and safe set up. So the way you would do that would be to contact our producers once that is done, and you have a you know a place where help can be sent. I'm very, very, very sorry to hear that, and that's a very serious situation, of course, in Alaska or anywhere else. And of course, also we've got the news this day of just about half of the production of Prudhoe Bay in Alaska being cut off because of any erosion, I guess, on one of the pipelines. Now they didn't indicate there had been any spill, but this is a developing story, so I guess we'll have to see. Wildcard line, you're on the air. Good morning.
 
 [00:24:03] Caller 5 (Ron):  
 Hi, Art. How are you?
@@ -223,13 +223,13 @@ I'm listening.
 My wife is ill, and she's got cancer that might be very dangerous to her health. Serious, it is serious, and I know you don't like doing mass consciousness experiments, but I'd sort of like to put it out there for the coast.
 
 [00:24:46] Art Bell:  
-Okay, well, what- I don't do mass consciousness experiments. We do do prayer, of course.
+Okay, well, what - I don't do mass consciousness experiments. We do do prayer, of course.
 
 [00:24:52] Caller 5 (Ron):  
 Well, that would be fine.
 
 [00:24:53] Art Bell:  
-Yeah,
+Yeah.
 
 [00:24:53] Caller 5 (Ron):  
 That's kind of. And what I was going to do was I was going to try to call Dean Radin and see if there's any blips on his screen whenever you know we talk about this and see if there is not something that is revealed in his eggs. You know the generators, the number generators.
@@ -250,13 +250,13 @@ Art.
 Yes.
 
 [00:25:46] Caller 6 (Carmine):  
-Hello, this is Carmine, Toronto. How you doing?
+Hello, this is Carmine, Toronto. How are you doing?
 
 [00:25:49] Art Bell:  
 I'm doing all right, sir.
 
 [00:25:50] Caller 6 (Carmine):  
-I'm going to make a pretty bold claim here. I have a mathematical proof that we can generate power without burning anything and without actually inputting any energy at all. And they basically teach us all we need to know in high school, except for, of course, putting some of these pieces together, like very simple equations. You're a rate payer. People that consume hydro know that they're billed for kilowatt hours, so that basically energy is power times time, right? Pretty simple. Would you concede that?
+I'm going to make a pretty bold claim here. I have a mathematical proof that we can generate power without burning anything and without actually inputting any energy at all. And they basically teach us all we need to know in high school, except for, of course, putting some of these pieces together, like very simple equations. You're a ratepayer. People that consume hydro know that they're billed for kilowatt-hours, so that basically energy is power times time, right? Pretty simple. Would you concede that?
 
 [00:26:22] Art Bell:  
 You mean power times the amount of time you use that much power?
@@ -268,31 +268,31 @@ Correct. Power over time is your energy consumption, right?
 All right.
 
 [00:26:29] Caller 6 (Carmine):  
-So that's one established relationship between energy and power and time. Einstein gave us energy equals mass times the speed of light squared. That's the second equation that I submit. The third equation is Newton: force equals mass times acceleration. This is all very simple high school level math and physics.
+So that's one established relationship between energy and power and time. Einstein gave us energy equals mass times the speed of light squared. That's the second equation that I submit. The third equation is Newton: force equals mass times acceleration. This is all very simple high school-level math and physics.
 
 [00:26:49] Art Bell:  
-Okay, and so how would this power? How would this power be generated specifically?
+Okay, and so how would this power - How would this power be generated specifically?
 
 [00:26:54] Caller 6 (Carmine):  
-There's various. There's various designs, many designs, but
+There's various. There's various designs, many designs, but -
 
 [00:26:58] Art Bell:  
 Give me one.
 
 [00:27:00] Caller 6 (Carmine):  
-Oh, Bismuth rotary engine, a Wankel rotary engine, Takahashi motor, basically closed loop systems, systems that power themselves.
+Oh, Bismuth rotary engine, a Wankel rotary engine, a Takahashi motor, basically closed-loop systems, systems that power themselves.
 
 [00:27:13] Art Bell:  
 No, they don't. The Wankel engine is a good engine, but it does not power itself.
 
 [00:27:18] Caller 6 (Carmine):  
-No, there is a variation, electromagnetic Wankel, that can be configured to power itself. But actually,
+No, there is a variation, electromagnetic Wankel, that can be configured to power itself. But actually -
 
 [00:27:24] Art Bell:  
-Actually, sir, let me fill you in on something. There's nothing eternally producing energy as far as the Wankel engine is concerned. However, I wonder how many of you I did own a car that had a Wankel engine in it, and it was very interesting because it did produce. It did produce a very large electromagnetic field. Now you ask, how would I know that? Well, I was always a fan of taking a compass and putting it right up on the dashboard. I loved to have a compass in my car, and when I had the Wankel engine, I began to notice that my compass was, after just a very few days, permanently and forever pointing toward the engine. In other words, it made no difference whatsoever where the car was pointed. After a few days of use, the compass was permanently magnetized toward the engine. Now I don't know if the Wankel engine has any use in terms of energy. In other words, it would just keep going and going and going and going with no input. It certainly required gasoline, as do other internal combustion engines. It was a very interesting engine. It was very smooth. It was fairly efficient, and it produced one hell of a magnetic field, electromagnetic. Now, actually, just magnetic. I think. I never took the time and trouble to find out if it was electromagnetic, but certainly it was magnetic and extremely strong to magnetize a compass like that. And it did it not once, but several times. And I finally gave up even trying to have a compass in a Wankel engine car. I wonder if anybody else out there experienced that, and I wonder what it means. On yet another wild card line, you are on the air. Hi.
+Actually, sir, let me fill you in on something. There's nothing eternally producing energy as far as the Wankel engine is concerned. However, I wonder how many of you I did own a car that had a Wankel engine in it, and it was very interesting because it did produce. It did produce a very large electromagnetic field. Now you ask, how would I know that? Well, I was always a fan of taking a compass and putting it right up on the dashboard. I loved to have a compass in my car, and when I had the Wankel engine, I began to notice that my compass was, after just a very few days, permanently and forever pointing toward the engine. In other words, it made no difference whatsoever where the car was pointed. After a few days of use, the compass was permanently magnetized toward the engine. Now I don't know if the Wankel engine has any use in terms of energy. In other words, it would just keep going and going and going and going with no input. It certainly required gasoline, as do other internal combustion engines. It was a very interesting engine. It was very smooth. It was fairly efficient, and it produced one hell of a magnetic field, electromagnetic. Now, actually, just magnetic. I think. I never took the time and trouble to find out if it was electromagnetic, but certainly it was magnetic and extremely strong to magnetize a compass like that. And it did it not once, but several times. And I finally gave up even trying to have a compass in a Wankel engine car. I wonder if anybody else out there experienced that, and I wonder what it means. On yet another Wildcard line, you are on the air. Hi.
 
 [00:29:14] Caller 7:  
-Hey Art, how you doing tonight?
+Hey, Art, how are you doing tonight?
 
 [00:29:16] Art Bell:  
 Just fine, sir.
@@ -301,7 +301,7 @@ Just fine, sir.
 Ah, that's good. My question, or not my question, but my theory: we all are getting really sick and tired of the moon debunk promoters out there.
 
 [00:29:29] Art Bell:  
-Yeah,
+Yeah.
 
 [00:29:30] Caller 7:  
 I kind of like. I kind of like to use their own so-called evidence against them, and they always complain about the shadows going in different directions. Well, the other night, your buddy Mister Hoagland was on talking about the ancient glass structures on the moon. Let me run this theory by you. Say you got a very large glass or crystal structure, and then you got this big old bright sun out there, and the crystal structure is cut like into facets. Well, if the sun is coming through there, and when it hits those various facets, deflecting light,
@@ -355,7 +355,7 @@ Well, hey, buddy, you've got freedom of speech too, and you abuse it all the tim
 I do not. How dare you do so? Was I not correct about global warming? Now the methane bubbles are bubbling up from the boiling pits of sewage. They're pipeline up, and now
 
 [00:33:01] Art Bell:  
-You never called that global warming. You were talking about the pits of sewage in hell. You never connected that to global warming. Don't be twisting words, JC. Come on, don't be twisting words, JC. Come on.
+You never called that global warming. You were talking about the pits of sewage in hell. You never connected that to global warming. Don't be twisting words, J.C.. Come on, don't be twisting words, J.C.. Come on.
 
 [00:33:14] Caller 8 (J.C. Webster III):  
 Sir. We know that these methane bubblers are coming from the center of hell, directly from hell, where all the dirty pornographers are. I want to talk about Mel Gibson who has the courage to make Christian movies about Jesus. He won't make the filth that Hollywood wants. They want these movies with gay cowboys that give them a Academy Awards. And now I that movie has forever. It was a direct attack on the American icon, a direct attack on America itself, because the image of the cowboy is America.
@@ -379,10 +379,10 @@ In that case you must be upset with him? Then you, J.C., slow down. You must be 
 I'd be upset with him if he's turning tail and running from the truth of his original words.
 
 [00:34:35] Art Bell:  
-Well, how else would you? How else would you? How else would you interpret
+Well, how else would you? How else would you? How else would you interpret -
 
 [00:34:40] Caller 8 (J.C. Webster III):  
-Canadian
+Canadian -
 
 [00:34:40] Art Bell:  
 J.C.
@@ -397,13 +397,13 @@ Yeah, cool. Cool your methane for a moment. How else would you interpret his sin
 I would. I would say that it's a fake. That he's not apologizing, and that they framed him in the first place. Wasn't the offending officer one of those New World bankers that arrested him and framed him, and they were stalking him, and they're trying to get payback because he made a Christian movie that told the truth about what they did to Jesus?
 
 [00:35:09] Art Bell:  
-A New World banker. Cops, most cops don't make a whole lot of money, and I doubt he was a New World banker.
+A New World banker? Cops, most cops don't make a whole lot of money, and I doubt he was a New World banker.
 
 [00:35:15] Caller 8 (J.C. Webster III):  
 About the Jews. And listen, they when you deny their so-called Holocaust, they get offended. But every day they deny the Holocaust of Jesus and get away with it. How dare them?
 
 [00:35:28] Art Bell:  
-Well, how you're not telling me you deny the Holocaust, are you?
+Well, how - you're not telling me you deny the Holocaust, are you?
 
 [00:35:32] Caller 8 (J.C. Webster III):  
 It's a dubious question.
@@ -430,13 +430,13 @@ How dare you?
 I absolutely dare.
 
 [00:35:47] Caller 8 (J.C. Webster III):  
-You insultate me constantly, Mister Bell, and all I'm trying to do is bring love forth. I'm trying to.
+You insultate me constantly, Mister Bell, and all I'm trying to do is bring love forth. I'm trying to bring forth.
 
 [00:35:52] Art Bell:  
-You're trying to bring love forth.
+You're trying to bring love forth?
 
 [00:35:54] Caller 8 (J.C. Webster III):  
-Love forth. Yes. Because I'm trying to save America.
+Love forth? Yes. Because I'm trying to save America.
 
 [00:35:58] Art Bell:  
 You are, huh?
@@ -448,10 +448,10 @@ Yes. From the dirty pornographers, and you're talking about the food porn is jus
 I don't know. I suppose that people with prostate problems are helped.
 
 [00:36:16] Caller 8 (J.C. Webster III):  
-It's disgusting and in poor taste.
+It's disgustating and in poor taste.
 
 [00:36:18] Art Bell:  
-It's disgusting. You just made a new word, J.C. Disgusting. Disgusting.
+It's disgusting? You just made a new word, J.C. Disgustating. Disgusting.
 
 [00:36:24] Caller 8 (J.C. Webster III):  
 I'm trying to make a point about how Hollywood is ruining the image of a man. I like to dress in the country and Western style, and I wear a cowboy hat.
@@ -469,19 +469,19 @@ Yeah, I saw that movie. I wasn't particularly impressed.
 Have you watched it? That was a direct attack by a Taiwanese communist with Canadian actors, where they filmed it in Canada, it makes sense. Where the queers run wild.
 
 [00:36:52] Art Bell:  
-Oh, JC, how can you be so full of hate?
+Oh, J.C., how can you be so full of hate?
 
 [00:36:56] Caller 8 (J.C. Webster III):  
-I am not full of hate. I am full of love because I'm.
+I am not full of hate. I am full of love because I'm watching you.
 
 [00:36:58] Art Bell:  
-You are full of hate, JC. It comes spewing forth from your lips like the methane out of the ocean bottom. I said it comes.
+You are full of hate, J.C.. It comes spewing forth from your lips like the methane out of the ocean bottom. I said it comes.
 
 [00:37:06] Caller 8 (J.C. Webster III):  
-I just want love and purity to come back to America. I'm saying your listeners were so disgusting they turned Edna against me. She's on the run with a biker.
+I just want to give love and purity to come back to America. I'm saying your listeners were so disgusting they turned Edna against me. She's on the run with a biker.
 
 [00:37:15] Art Bell:  
-Oh wait wait wait wait wait wait wait wait wait! Edna has left you for a biker.
+Oh, wait, wait, wait, wait, wait, wait, wait, wait, wait! Edna has left you for a biker?
 
 [00:37:20] Caller 8 (J.C. Webster III):  
 You didn't know that she fled the compound with $10,000 of the Lord's money? Yes.
@@ -511,7 +511,7 @@ What do you think Edna is doing?
 Well, I think she's doing pornographization for one thing. I don't know. I'm trying to.
 
 [00:37:44] Art Bell:  
-Well, how carefully, how carefully, J.C. Did you screen Edna before you well got together with her?
+Well, how carefully, how carefully, J.C., did you screen Edna before you, well, got together with her?
 
 [00:37:51] Caller 8 (J.C. Webster III):  
 I was together with her.
@@ -523,13 +523,13 @@ Let's find out. Were you and Edna actually married?
 You dare to incline such things if you only knew what you were insinuating.
 
 [00:38:01] Art Bell:  
-Were you actually married, J.C. Or were you living in a state of sin?
+Were you actually married, J.C., or were you living in a state of sin?
 
 [00:38:06] Caller 8 (J.C. Webster III):  
-No, not sin. How dare you? You know I am so sinless. You know I am the most pure and righteous man on the entire planet. I am not in the state of sin. And my
+No, not sin. How dare you? You know I am so sinless. You know I am the most pure and righteous man on the entire planet. I am not in the state of sin. And my original wife -
 
 [00:38:16] Art Bell:  
-Wait, wait, your- wait, wait, wait, your original wife J.C. your original wife.
+Wait, wait, your - wait, wait, wait, your original wife, J.C.? Your original wife?
 
 [00:38:24] Caller 8 (J.C. Webster III):  
 My listen, Grandma Webster is burning in the boiling pits of sewage because she used to watch that Liberace, and so I have a vested stake in keeping homosexuals off our TV and pornographers off of our TV and Canadians off of our TV.
@@ -553,15 +553,15 @@ I said your calls are just absolutely packed full of this. You know, you protest
 Let me tell you something, Mister Bell. I am trying to save America here. Listen, the boiling pits of sewage. Pretty soon, those volcanoes-the boiling sewage-is going to come up out of volcanoes. Didn't I predict floods and fires and fantastic famines and everything? I called it, didn't I? My predictions always come true, Mister Bell. And you know that that God is talking directly to me, and I'm bringing the new revelation. And when I told God, I said, God, listen, I know you said you aren't going to write another book. This is what people try to attack me with every time.
 
 [00:39:26] Art Bell:  
-Hey, wait a minute, Edna. I'm getting a vision that is to say, JC, of Edna right now. I think she's in a little red. She's in it. No, a little red sports car, JC, purchased with 10,000 bucks of the Lord's money, and I see a young man right next to her.
+Hey, wait a minute, Edna. I'm getting a vision that is to say, J.C., of Edna right now. I think she's in a little red. She's in it. No, a little red sports car, J.C., purchased with 10,000 bucks of the Lord's money, and I see a young man right next to her.
 
 [00:39:41] Caller 8 (J.C. Webster III):  
 Oh no, she took off with a dirty biker.
 
 [00:39:43] Art Bell:  
-All right, JC. Thanks for the call. We've got a break. How unfortunate! We could have continued with this. See you later, JC, from Manila in the Philippines. I'm definitely fully awake now. I'm Art Bell. This is Coast to Coast AM.
+All right, J.C.. Thanks for the call. We've got a break. How unfortunate! We could have continued with this. See you later, J.C., from Manila in the Philippines. I'm definitely fully awake now. I'm Art Bell. This is Coast to Coast AM.
 
-It is indeed from Manila in the Philippines, the land of 7,107 islands. We're now going to have to make a switch that's just about impossible, and that's from JC to Howard Bloom. Hi, I don't know how we're going to do that, but we'll give it the good old college try here. Howard Bloom is founder of the International Paleopsychology Project and the Big Bang Tango Media Lab, and in addition, is a founding board member of the Epic of Evolution Society-that's an interesting name-and the Darwin Project. He's also a member of the New York Academy of Sciences, the American Association for the Advancement of Science, the American Psychological Society, the Academy of Political Science, Human Behavior and Evolution Society, and the International Society for Human Ethology. Yikes! That's a lot. Now we're going to talk with Howard about NASA. He's got a lot to say about NASA, and that's a bit of a different topic for him. But before we do that, I mean, obviously, with the world news the way it is, the war in the Middle East escalating like crazy, minute by minute. I'm not going to be able to afford not to ask him some questions in that area first. So in a moment, Howard Bloom. Now again, we've got Howard Bloom scheduled. In fact, he's here right now. And normally, we've spent many hours talking about terrorism with Howard. But gee whiz, and we are going to talk about NASA. But Howard, welcome to the program with what's going on, Howard, in the Middle East, it's absolutely unavoidable. I just can't not ask you about it. I spent, I think, about an hour and a half watching Fox News. God bless the cable company here; they carry Fox News before I came on the air, and it looks absolutely awful. I want to get your take on the Middle East, and is this just sort of a big flurry of activity prior to some kind of actual peace, or is that could it be as Newt Gingrich suggested, the opening flurry of World War III?
+It is indeed from Manila in the Philippines, the land of 7,107 islands. We're now going to have to make a switch that's just about impossible, and that's from J.C. to Howard Bloom. Hi, I don't know how we're going to do that, but we'll give it the good old college try here. Howard Bloom is founder of the International Paleopsychology Project and the Big Bang Tango Media Lab, and in addition, is a founding board member of the Epic of Evolution Society-that's an interesting name-and the Darwin Project. He's also a member of the New York Academy of Sciences, the American Association for the Advancement of Science, the American Psychological Society, the Academy of Political Science, Human Behavior and Evolution Society, and the International Society for Human Ethology. Yikes! That's a lot. Now we're going to talk with Howard about NASA. He's got a lot to say about NASA, and that's a bit of a different topic for him. But before we do that, I mean, obviously, with the world news the way it is, the war in the Middle East escalating like crazy, minute by minute. I'm not going to be able to afford not to ask him some questions in that area first. So in a moment, Howard Bloom. Now again, we've got Howard Bloom scheduled. In fact, he's here right now. And normally, we've spent many hours talking about terrorism with Howard. But gee whiz, and we are going to talk about NASA. But Howard, welcome to the program with what's going on, Howard, in the Middle East, it's absolutely unavoidable. I just can't not ask you about it. I spent, I think, about an hour and a half watching Fox News. God bless the cable company here; they carry Fox News before I came on the air, and it looks absolutely awful. I want to get your take on the Middle East, and is this just sort of a big flurry of activity prior to some kind of actual peace, or is that could it be as Newt Gingrich suggested, the opening flurry of World War III?
 
 [00:42:32] Howard Bloom:  
 It is more likely to be the opening flurry of World War III than it is to be the opening of any kind of peace. There is no opening anywhere in this for any kind of peace right now, and if you want a connection, and there is a connection between what I've been doing with the space community and what's going on in the Middle East, Middle East has been preoccupying me tremendously. It makes me incredibly stressed.
@@ -928,37 +928,37 @@ That's absolutely correct. All right, hold tight, Howard. We're at the top of ye
 Once again, the second big news story in this hour's Associated Press is all about our Alaskan oil fields shutting down. That's right, shutting down. Anchorage: In a sudden blow to the nation's oil supply, half of the production on Alaska's North Slope was being shut down Sunday after BP Exploration Alaska Inc. discovered severe corrosion in a Prudhoe Bay oil transit line. BP officials say they had no idea how long the Prudhoe Bay field would be offline. One said, "I don't even know how long it's going to take to shut it down." That's Tom Williams, BP's senior tax and royalty counsel. So let's move a little bit in topic. And Howard, you say that you've got sources at NASA and the National Science Foundation that say that NASA and the space program are hemorrhaging blood and likely to die if their wounds are not tended to. Explain.
 
 [01:22:31] Howard Bloom:  
-True. Even though it sounds extreme when you contrast it with the kind of stuff we've been talking about up until now, and the connection to energy is right up front. Three years ago, you and I spoke about this about four months ago. Three years ago, a friend of mine at the National Science Foundation began hammering away at me week after week after week, trying to convince me of two things: that biofuels, that is, methane and ethanol, are viable; that we can replace our gasoline with methane and ethanol. And I didn't believe him. And he tried to convince me of yet another thing: that we could get unending amounts of power from space-space solar power. And again, I didn't believe him. Then I found out, thanks probably to the good work of people like Vinod Khosla, the people who are pushing the biofuels movement these days. That there are five million cars on the road that are biofuels capable. That they run off of methane and ethanol. Now, what's the advantage of running off of methane and ethanol? Methane and ethanol can be made from corn husks. Right now, we're making them from corn. That's a silly idea. You can make them from any kind of waste or refuse. They can be made from sawgrass. They can be made from sawdust. And there's a company that's working on turning the stuff that you and I defecate into ethanol and methanol as well.
+True. Even though it sounds extreme when you contrast it with the kind of stuff we've been talking about up until now, and the connection to energy is right up front. Three years ago, you and I spoke about this about four months ago. Three years ago, a friend of mine at the National Science Foundation began hammering away at me week after week after week, trying to convince me of two things: that biofuels, that is, methane and ethanol, are viable; that we can replace our gasoline with methane and ethanol. And I didn't believe him. And he tried to convince me of yet another thing: that we could get unending amounts of power from space-space solar power. And again, I didn't believe him. Then I found out, thanks probably to the good work of people like Vinod Khosla, the people who are pushing the biofuels movement these days. That there are 5 million cars on the road that are biofuels capable. That they run off of methane and ethanol. Now, what's the advantage of running off of methane and ethanol? Methane and ethanol can be made from corn husks. Right now, we're making them from corn. That's a silly idea. You can make them from any kind of waste or refuse. They can be made from sawgrass. They can be made from sawdust. And there's a company that's working on turning the stuff that you and I defecate into ethanol and methanol as well.
 
 [01:23:48] Art Bell:  
 Right.
 
 [01:23:49] Howard Bloom:  
-So this is a source that's right here in America. And the more ethanol and methanol we produce here in America, the more jobs we produce in America. And it's time for us to stop hemorrhaging blood. Economically, it's time for us to stop being a hostage to a set of oil-producing countries that hate our guts. Now, the so we've got five million cars already on the road that they're called flex fuel vehicles.
+So this is a source that's right here in America. And the more ethanol and methanol we produce here in America, the more jobs we produce in America. And it's time for us to stop hemorrhaging blood. Economically, it's time for us to stop being a hostage to a set of oil-producing countries that hate our guts. Now, the - so we've got 5 million cars already on the road that they're called flex-fuel vehicles.
 
 [01:24:14] Art Bell:  
 Right.
 
 [01:24:14] Howard Bloom:  
-You don't know if you've got one. You don't know your dealer has never told you that you have one. They've been produced in order to pull off a fast one on the government. The government requires that our major automakers decrease or increase the mileage of their cars each year. That's the CAFE standards.
+You don't know if you've got one. You don't know - your dealer has never told you that you have one. They've been produced in order to pull off a fast one on the government. The government requires that our major automakers decrease or increase the mileage of their cars each year. That's the CAFE standards.
 
 [01:24:33] Art Bell:  
 Right.
 
 [01:24:33] Howard Bloom:  
-And since, in fact, our cars have been getting bigger and bigger, they're going from SUVs to gigantic trucks. Why a normal family needs to drive a truck is beyond me. But at any rate, the gas mileage has actually been going down, but you get special credits toward your CAFE standards if you turn out cars that will operate on alternative fuels. Now you don't have to tell your customers they've got cars that operate on alternative fuels; you simply have to produce them in order to satisfy the government requirement, and that's what Chrysler, GM, and Ford have been doing. The result is five million flex fuel vehicles. What is a flex fuel vehicle? It has a sensor and a microprocessor, and the sensor and the microprocessor determine exactly what mix of gasoline, ethanol, you can't use methanol on these things yet. But what precise mixture of gasoline and ethanol you have? What's the value of that? Well, these cars were developed by Ford for Brazil. Brazil, ever since the days of dictatorship about thirty or forty years ago, has been aiming at an all-alcohol economy, that is, an all-biofuels economy.
+And since, in fact, our cars have been getting bigger and bigger, they're going from SUVs to gigantic trucks. Why a normal family needs to drive a truck is beyond me. But at any rate, the gas mileage has actually been going down, but you get special credits toward your CAFE standards if you turn out cars that will operate on alternative fuels. Now you don't have to tell your customers they've got cars that operate on alternative fuels; you simply have to produce them in order to satisfy the government requirement, and that's what Chrysler, GM, and Ford have been doing. The result is 5 million flex-fuel vehicles. What is a flex-fuel vehicle? It has a sensor and a microprocessor, and the sensor and the microprocessor determine exactly what mix of gasoline, ethanol, you can't use methanol on these things yet. But what precise mixture of gasoline and ethanol you have? What's the value of that? Well, these cars were developed by Ford for Brazil. Brazil, ever since the days of dictatorship about thirty or 40 years ago, has been aiming at an all-alcohol economy, that is, an all-biofuels economy.
 
 [01:25:44] Art Bell:  
 They're almost there, aren't they?
 
 [01:25:45] Howard Bloom:  
-Yes, they are very close. Somewhere between forty and seventy percent of their total transportation fuel supply comes from biofuels, and the biofuels didn't really take off there. It was slowly growing, but then all of a sudden it hit a takeoff point because Ford invented something amazing: the biofuels, that is, the flex fuel vehicle. And the flex fuel vehicle means that if you stop in Brazil on a roadway and the gas station you roll up to has nothing but gasoline, fill your tank with gas. Don't worry, the sensor and the microchip will determine exactly what mix of gasoline and ethanol you've got. If the next station you arrive at when you're empty is an ethanol station, so be it. Fill it up with ethanol. The engine will take care of the mix.
+Yes, they are very close. Somewhere between 40% and 70% of their total transportation fuel supply comes from biofuels, and the biofuels didn't really take off there. It was slowly growing, but then all of a sudden it hit a takeoff point because Ford invented something amazing: the biofuels, that is, the flex-fuel vehicle. And the flex-fuel vehicle means that if you stop in Brazil on a roadway and the gas station you roll up to has nothing but gasoline, fill your tank with gas. Don't worry, the sensor and the microchip will determine exactly what mix of gasoline and ethanol you've got. If the next station you arrive at when you're empty is an ethanol station, so be it. Fill it up with ethanol. The engine will take care of the mix.
 
 [01:26:31] Art Bell:  
 That's amazing.
 
 [01:26:32] Howard Bloom:  
-Yes, and those cars are being sold now in the United States. Now, in the word of Fortune magazine, is that in Brazil they are selling like iPods.
+Yes, and those cars are being sold now in the United States. Now, in the word of *Fortune* magazine, is that in Brazil they are selling like iPods.
 
 [01:26:41] Art Bell:  
 Let me tell you, I'm seeing them here in the Philippines as well.
@@ -967,7 +967,7 @@ Let me tell you, I'm seeing them here in the Philippines as well.
 Really?
 
 [01:26:44] Art Bell:  
-Fuel vehicle. Yeah, it's actually written right on the side of some of the vehicles.
+Flex-fuel vehicles. Yeah, it's actually written right on the side of some of the vehicles.
 
 [01:26:48] Howard Bloom:  
 Amazing. Well, how could we be so stupid, Art, as to not keep up with the folks in the Philippines?
@@ -976,13 +976,13 @@ Amazing. Well, how could we be so stupid, Art, as to not keep up with the folks 
 I don't know. I haven't seen a lot, but I have seen them.
 
 [01:26:57] Howard Bloom:  
-So it turns out that Ford, GM, and Chrysler are already turning out 36 different models of flex fuel vehicles, and it turns out that there are 72 companies with 93 plants that are already turning out 4.3 billion with a B gallons of biofuel per year, and there are another two billion gallons about to come online. Now, if that isn't an instant start to energy independence, nothing is. So I, there's another parallel story. There's a chapter in my book, The Lucifer Principle: A Scientific Expedition into the Forces of History, that basically says we have to do everything in our power to understand why we make war, so that we stop making war, so that eventually, somehow, we achieve Isaiah's vision of turning our swords into plows and our spears into pruning hooks. But we haven't gotten there yet. And as many understandings as the Lucifer Principle tries to throw at you, and as many understandings as Global Brain, my second book, tries to give you as to why we are so violent and how we can get out of it, it isn't enough. And I know we're not going to stop war while I'm still alive. But it says in this one chapter of the Lucifer Principle, because we're not going to be able to stop war during our lifetimes, and because war has become so dangerous in a nuclear age, especially a nuclear age where nuclear is going retail. If we don't get off this planet and put a bit of our species someplace else, we may extinguish our species utterly.
+So it turns out that Ford, GM, and Chrysler are already turning out 36 different models of flex-fuel vehicles, and it turns out that there are 72 companies with 93 plants that are already turning out 4.3 billion, with a B, gallons of biofuel per year, and there are another 2 billion gallons about to come online. Now, if that isn't an instant start to energy independence, nothing is. So I, there's another parallel story. There's a chapter in my book, The Lucifer Principle: A Scientific Expedition into the Forces of History, that basically says we have to do everything in our power to understand why we make war, so that we stop making war, so that eventually, somehow, we achieve Isaiah's vision of turning our swords into plows and our spears into pruning hooks. But we haven't gotten there yet. And as many understandings as the Lucifer Principle tries to throw at you, and as many understandings as *Global Brain*, my second book, tries to give you as to why we are so violent and how we can get out of it, it isn't enough. And I know we're not going to stop war while I'm still alive. But it says in this one chapter of the Lucifer Principle, because we're not going to be able to stop war during our lifetimes, and because war has become so dangerous in a nuclear age, especially a nuclear age where nuclear is going retail. If we don't get off this planet and put a bit of our species someplace else, we may extinguish our species utterly.
 
 [01:28:35] Art Bell:  
 There are a lot of people who think that the reason that officially we have not heard from others is because they tend to, when they get to about the stage we're at now, blow themselves up.
 
 [01:28:49] Howard Bloom:  
-That's a yes. It is a theory. It's a reasonable hypothesis, actually.
+That's a - yes, it is a theory. It's a reasonable hypothesis, actually.
 
 [01:28:53] Art Bell:  
 Right. So, look, help me out here again with NASA. You're suggesting we need to get going in space, and of course, we're sort of going backwards right now. Are we really in that dangerous a time with NASA? In other words, are they really in that much trouble?
@@ -997,7 +997,7 @@ Now, these are people you cannot name, right?
 No, I don't want to name them at all. But I was asked to contribute the chapter that I just told you about to a book called Beyond Earth, and it was being put together by the Aerospace Technologies Working Group. And I became a member of this group, thinking that it was a group of rocket enthusiasts, rocket hobbyists. I was wrong. It was a group that was founded in 1989 by NASA, and all of a sudden, I was in the midst of NASA people. One of NASA's people had a kind, an epiphany, a conversion, approximately six weeks ago, and suddenly, space solar power, which had seemed virtually impossible, he saw as not only possible but very easily realizable, and not easily, but something that can be realized and something that's absolutely necessary for America, absolutely necessary for America, and he converted me to this vision. Now, there's an important thing to keep in mind here. Why is Islam right now such a threat? Because of the power of ideas, because Muhammad's ideas have held a people together that goes all the way from Algeria to Aceh in Indonesia,
 
 [01:30:32] Art Bell:  
-Right,
+Right.
 
 [01:30:32] Howard Bloom:  
 For fourteen close to 1,400 years, and it is said in Proverbs that without a vision, the people will perish. And in the United States, I don't think we see our way. I don't think we see ourselves as on the way to some new vast frontier that will open up, and in the process of our opening it, will benefit all of humanity.
@@ -1015,16 +1015,16 @@ We really have not had a vision, honestly, Howard, and I felt that was a big mis
 Right?
 
 [01:31:26] Art Bell:  
-Collecting vast amounts of solar energy very efficiently, of course, in space, and then returning it to Earth with microwave,
+Collecting vast amounts of solar energy very efficiently, of course, in space, and then returning it to Earth with microwave.
 
 [01:31:34] Howard Bloom:  
-Which is very similar to what Tesla, who is in the current issue of After Dark magazine, was doing-broadcasting microwaves, broadcasting electricity.
+Which is very similar to what Tesla, who is in the current issue of *After Dark* magazine, was doing - broadcasting microwaves, broadcasting electricity.
 
 [01:31:45] Art Bell:  
 That's right.
 
 [01:31:46] Howard Bloom:  
-And the conversion rate of that microwaves back to electricity is 78 percent, which is a very very high conversion rate.
+And the conversion rate of that microwaves back to electricity is 78%, which is a very, very high conversion rate.
 
 [01:31:53] Art Bell:  
 Pretty damn good, yes.
@@ -1045,7 +1045,7 @@ Yeah, we do need a buffer.
 Right, space solar because we won't be able to afford space if we keep spending our money on oil like this. Nor will you and I have the spirit to continue if we feel that we're constantly like the head of a mop that's being swished around by somebody who has a handle on us, and that's the way we're being treated these days. The second step is space solar power. The third step is mining the moon and the asteroids. There are people who, when you go to these conventions, I'm at my third space convention in the last six weeks. I'm sitting here in a hotel room in Washington D.C., overlooking the Potomac River and overlooking the airport, which is off in the distance on its own island. It's a lovely view, but the point is that there are people at these sessions, every single one of them, who point out exactly what the prices are of platinum and titanium, how much platinum and titanium there is in asteroids, and how much we can bring back to Earth and how much it would be worth and what a profit we'd make.
 
 [01:34:25] Art Bell:  
-But that's why, Howard, I could not be in more agreement with you. But you know the view that you just described actually is comprised of the exact people that have to be convinced. The people at NASA, the scientists-they're probably, for the most part, all for this. I'm sure they're all for it. They realize the reasonable aspects of getting power from space. It's not NASA you've got to convince. It's the people in that view in front of you right now.
+But that's why, Howard, I could not be in more agreement with you. But you know the view that you just described actually is comprised of the exact people that have to be convinced. The people at NASA, the scientists - they're probably, for the most part, all for this. I'm sure they're all for it. They realize the reasonable aspects of getting power from space. It's not NASA you've got to convince. It's the people in that view in front of you right now.
 
 [01:34:53] Howard Bloom:  
 That's right. And so what I've been doing is I've been traveling across the country, meeting with the people in the space community, trying to get a consensus vision. By the way, step four is Mars. Step four is one of your periodic guests, Robert Zubrin's vision of how to colonize Mars. And you're right; we have to get a vision across to the public. But first, I have to pull together a consensus. It doesn't have to be me. Somebody else could do it, but the only one who's doing it right now is me, and I want to pull together a consensus vision. And once we have that consensus vision, then determine how to get together a public relations structure that can carry that vision across to the American people. You know that I spent 20 years doing field work in pop culture, and 15 of those years, as odd as it is for a person who listened to Bartok, Stravinsky, Beethoven, and Mozart to become a leading figure in the rock and roll world, I ran the largest PR firm in the record industry. You know, working with Michael Jackson, Prince, Bob Marley, Bette Midler, AC/DC, Aerosmith, Kiss, all you know, many many others, Paul Simon, Billy Joel.
@@ -1130,10 +1130,10 @@ You, of course, refer to manned access.
 Yes, manned access. That's slicing my tendons. There was serious consideration of not repairing Hubble. That's like taking out my eye, for God's sake! And I'm speaking not just about me and my selfish desires. I'm speaking about hundreds of millions of other people. There is an insensitivity to our dreams right now in NASA that is chilling and killing, and it is driving people out. And it cannot do that for $17 billion. Give me vision.
 
 [01:50:01] Art Bell:  
-Well, I think it's a job of our leaders to provide vision, to provide actual leadership. I don't blame them entirely because the American public, Howard, has itself been lacking vision, and I'm not referring, for the most part, to listeners to this program because obviously they've got a lot of vision. You know, they're into this kind of subject matter and they have that vision. But by and large, the American public sort of gave up on space and said, "Look, let's spend the money at home. We need it at home." And that, you know, that politicians heard that, and it made it easy for them to do it. Now,
+Well, I think it's a job of our leaders to provide vision, to provide actual leadership. I don't blame them entirely because the American public, Howard, has itself been lacking vision, and I'm not referring, for the most part, to listeners to this program because obviously they've got a lot of vision. You know, they're into this kind of subject matter and they have that vision. But by and large, the American public sort of gave up on space and said, "Look, let's spend the money at home. We need it at home." And that, you know, that politicians heard that, and it made it easy for them to do it. Now -
 
 [01:50:39] Howard Bloom:  
-What caused that? The Challenger disaster, the two
+What caused that? The Challenger disaster, the two -
 
 [01:50:42] Art Bell:  
 That was part of it.
@@ -1151,13 +1151,13 @@ Right.
 You know, they say Teflon and a few other things they throw out that came from space research. Actually, there was a very great deal that came from the research that got us to the moon. Howard, there was a whole lot that came out of it, but we don't talk about that. It's just not a big deal, and it became sort of politically unpopular to be in favor of a robust space program, so it just died away.
 
 [01:51:23] Howard Bloom:  
-Well, one of the people from NASA that I spent a lot of time with over the last two days said something to the following effect: "You can offer a person as much money to die as you want, and he will not take the money. But you offer him an idea, and he will live and die for it." And that again is-I mean, you're right. I don't think that the vision of space has been that its truth has been adequately sold to the American public. I don't think that the people at NASA who are currently in charge understand that truth, the emotional truth of going into space, what it means for humanity, what it means for all of life. Life is a process. This planet has gone through 146 mass extinctions. Al Gore's movie is right. We are headed for a climatic catastrophe, one way or the other. But it doesn't have anything to do with our smokestack factories.
+Well, one of the people from NASA that I spent a lot of time with over the last two days said something to the following effect: "You can offer a person as much money to die as you want, and he will not take the money. But you offer him an idea, and he will live and die for it." And that again is - I mean, you're right. I don't think that the vision of space has been that its truth has been adequately sold to the American public. I don't think that the people at NASA who are currently in charge understand that truth, the emotional truth of going into space, what it means for humanity, what it means for all of life. Life is a process. This planet has gone through 146 mass extinctions. Al Gore's movie is right. We are headed for a climatic catastrophe, one way or the other. But it doesn't have anything to do with our smokestack factories.
 
 [01:52:16] Art Bell:  
 I don't think we're going to. I did. Howard, listen. We're not going to sell the American people on the idea of a space program by saying it's the only way we're going to save some small last vestige of humanity. We're not going to sell it that way. The way we probably can sell it, though, is by selling the idea of energy, solar energy transmitted to Earth. I think that's got serious possibilities.
 
 [01:52:39] Howard Bloom:  
-Right, and then what do you think of the solar tour or the space tourism aspect?
+Right, and then what do you think of the solar tour - or the space tourism aspect?
 
 [01:52:44] Art Bell:  
 I think that that has serious possibilities. Robert Bigelow, as I mentioned, a good friend of mine, will be on next week.
@@ -1166,10 +1166,10 @@ I think that that has serious possibilities. Robert Bigelow, as I mentioned, a g
 Very interesting.
 
 [01:52:51] Art Bell:  
-Has just had a he's had a successful launch.
+Has just had a - he's had a successful launch.
 
 [01:52:53] Howard Bloom:  
-Yes, and I met him last week in or week two weeks ago in Las Vegas.
+Yes, and I met him last week in - or week - two weeks ago in Las Vegas.
 
 [01:52:57] Art Bell:  
 Yeah, that's right. By God, Howard, he's going to get a hotel up there,
@@ -1193,13 +1193,13 @@ Right.
 We've all watched the gas prices. We can all see the temperatures rising. We can all see the oil prices, gas prices rising. We can all see this happening. When will it come to a boiling point, where you know this kind of idea is going to be a relatively easy sell? How do we do that?
 
 [01:54:54] Howard Bloom:  
-It's going to take a million dollars a year, which in space terms is small, but in ordinary human terms is large. It's going to take a staff of seven to nine people. It's going to take people doing what I used to call perceptual engineering when I was in the publicity business, and now, Art, for me, because I was in publicity not to make money. I was in publicity to learn what I could about making history. To me, perceptual engineering was taking a truth, a bone deep truth that no one saw, and showing them how to see it, even if it meant taking them to lunch for four hours at a time for three years straight, before they saw it, eventually getting them to see it, and the space program needs that. But first, the space program has to have something exciting about it, and of course, space solar power is a key central point.
+It's going to take $1 million a year, which in space terms is small, but in ordinary human terms is large. It's going to take a staff of seven to nine people. It's going to take people doing what I used to call perceptual engineering when I was in the publicity business, and now, Art, for me, because I was in publicity not to make money. I was in publicity to learn what I could about making history. To me, perceptual engineering was taking a truth, a bone-deep truth that no one saw, and showing them how to see it, even if it meant taking them to lunch for four hours at a time for three years straight, before they saw it, eventually getting them to see it, and the space program needs that. But first, the space program has to have something exciting about it, and of course, space solar power is a key central point.
 
 [01:55:42] Art Bell:  
-I'm not sure that it's going to require a manned space program. This is something that
+I'm not sure that it's going to require a manned space program. This is something that -
 
 [01:55:46] Howard Bloom:  
-No, it's robotic. That one is robotic, but there will you will need to have humans to service the thing, and it's a good reason to get humans into space.
+No, it's robotic. That one is robotic, but there will - you will need to have humans to service the thing, and it's a good reason to get humans into space.
 
 [01:55:56] Art Bell:  
 Have you looked at all into the space elevator concept?
@@ -1208,7 +1208,7 @@ Have you looked at all into the space elevator concept?
 The space elevator concept seems too unlikely to happen to me. I would gladly be into it, but I don't see any signs of it really producing any results. Rocketry, we already know, even though it's an old technology. I mean, you know, Robert Goddard was fooling around with liquid-fueled rockets in the 1930s, but with rockets we can do this, and not only that, Bob Bigelow can put up his hotels. I was suggesting that Bob Bigelow put up his hotels by the space station. The International Space Station is an utterly worthless piece of junk, but it becomes useful as a tourist attraction. It becomes useful as something people can go see as the biggest boondoggle in the history of mankind.
 
 [01:56:40] Art Bell:  
-That's. I'm sure there's lots of other attractive reasons that we can offer. You're suggesting the hotel go up near it, just so you can see the biggest, most expensive boondoggle that man has ever hoisted into space.
+That's - I'm sure there's lots of other attractive reasons that we can offer. You're suggesting the hotel go up near it, just so you can see the biggest, most expensive boondoggle that man has ever hoisted into space.
 
 [01:56:55] Howard Bloom:  
 Yes, pretty much. I mean, people will be curious. They go to see the Titanic. That was one of the most expensive wrecks we've ever seen, too.
@@ -1229,7 +1229,7 @@ Right, exactly. So yes, I agree with you totally. We need vision. I agree with y
 Well, I've been reasonably convinced that enough safety could be put in place, sort of a redundant backup safety business, so that if this thing got off target, if a satellite were to drift, it would automatically shut off. I've been kind of convinced that that part of it may we may have enough technology now so that it could be safely done, and if it could, there is an just a virtually unlimited amount of power that could come from space and in a relatively small area be collected and then distributed here on Earth. And if that's not enough reason to go to space, looking at today's headlines, I don't know what is.
 
 [01:59:56] Howard Bloom:  
-We need new real estate. It's hanging above our heads, just waiting to be grasped, and we have
+We need new real estate. It's hanging above our heads, just waiting to be grasped, and we have -
 
 [02:00:02] Art Bell:  
 No. You're absolutely correct. I just can't figure out how we fire the American people up.
@@ -1241,12 +1241,12 @@ Well, my wife likes to say that when China gets there, we'll want to get there t
 But there has got to be a better reason to go to space than to beat the other guy, and that's the only thing that really got us there before.
 
 [02:00:30] Howard Bloom:  
-Well, that got us there before. We're not doing this because it's easy. We're doing it because it's hard. Said John F. Kennedy, and what he didn't put in is we're doing it to beat the Russians.
+Well, that got us there before. "We're not doing this because it's easy. We're doing it because it's hard," said John F. Kennedy, and what he didn't put in is, "We're doing it to beat the Russians."
 
 [02:00:40] Art Bell:  
 Well, that's exactly why we did it. And then after we got finished, we weren't sure why we did it, and we certainly were not sure why we should continue it. And so, of course, we did not. And many of those boosters are still laid to waste. Hold on, Howard. When we come back, we'll go to the phones. Whether you want to talk about what's going on in the Middle East, or you want to talk about what ought to be going on above our heads, and the two are related. Either way, you're welcome. You know the phone numbers, so come talk to Howard Bloom. I'm Art Bell from the land of 7,107 islands in Southeast Asia, the Philippines. We'll be right back. How do we get the vision that Howard Bloom has so, in such an articulate manner this morning, described? How do we get that vision? We've got to get it. We're not going to sell that by saying, "Well, you know, we're going to destroy ourselves." And so, if we want any of humanity left, we're going to have to position them on the moon and Mars and on outward from there. That one won't sell. I know it won't because people just refuse to believe that, even if it might be true. But energy from space? Well, yes, that one might sell. The question is, how to sell it? Boy, you need a really good public relations firm to get that one across. We certainly need vision. We haven't had one since we decided to go to the moon. Successfully did so to beat the Russians. Since then, not a whole lot of vision, whole lot of action, whole lot of movement, a whole lot of griping, complaining, but not much vision. Not in America. Anyway, listen. Howard Bloom's coming up, and it's going to be your opportunity to ask him questions. Whether you want to focus on his first hour when we were talking about what's going on in the Middle East, or the second hour when we talked about space and vision, that's up to you. You've got the phone numbers. Let's hear from you. Howard Bloom up for all of you in a moment.
 
-I would like to remind the audience that there are two excellent ways to get hold of me. And listen, I depend very heavily, by the way, on you sending me important breaking news stories that don't quite fit into the mainstream. So, if you run into one of those, by all means, send it to me. Here are my email addresses: it's `artbell@aol.com`. That's Art Bell, A R T B E L L at aol dot com. Or the bigger one is `artbell@mindspring.com`. That's A R T B E L L at mindspring dot com. And I only say bigger because the mailbox is a little bit bigger, so more of them get through, and not as many, and not quite as many bounce. Now, there are many, many of you waiting to talk with Howard. I'm going to be very curious to see what you've got to say. I hope some of you have some ideas that might work, Howard, you ready?
+I would like to remind the audience that there are two excellent ways to get hold of me. And listen, I depend very heavily, by the way, on you sending me important breaking news stories that don't quite fit into the mainstream. So, if you run into one of those, by all means, send it to me. Here are my email addresses: it's `artbell@aol.com`. That's Art Bell, A-R-T-B-E-L-L at A-O-L dot com. Or the bigger one is `artbell@mindspring.com`. That's A-R-T-B-E-L-L at mindspring dot com. And I only say bigger because the mailbox is a little bit bigger, so more of them get through, and not as many, and not quite as many bounce. Now, there are many, many of you waiting to talk with Howard. I'm going to be very curious to see what you've got to say. I hope some of you have some ideas that might work. Howard, you ready?
 
 [02:03:47] Howard Bloom:  
 Absolutely.
@@ -1267,7 +1267,7 @@ Well, sure, Art.
 Okay, hold tight for a second. Go ahead, Howard.
 
 [02:04:02] Howard Bloom:  
-Middle of digesting three weeks worth of touring these three conferences, giving seven lectures, and the whole thing, and trying to determine where to go next. Your support on the space solar thing means the world. It helps. It comes at exactly the right moment. So I just want to, as awkward as it is, to thank you on the air, Art.
+I'm in the middle of digesting three weeks' worth of touring these three conferences, giving seven lectures, and the whole thing, and trying to determine where to go next. Your support on the space solar thing means the world. It helps. It comes at exactly the right moment. So I just want to, as awkward as it is, to thank you on the air, Art.
 
 [02:04:23] Art Bell:  
 Okay. Listen, brother. Here's what you can do for me.
@@ -1291,13 +1291,16 @@ I will.
 All right, east of the Rockies, you're on the air with Howard Bloom. Hi.
 
 [02:04:58] Caller 9 (Gary):  
-Hi, Howard. It's Gary calling you from near St. Louis, Missouri. Pleasure to talk to you again after about four years.
+Hi, Art. It's Gary calling you from near St. Louis, Missouri. It's a pleasure to talk to you again after about four years.
 
-[02:05:04] Howard Bloom:  
-Wow. Hi, Gary.
+[02:05:04] Art Bell:  
+Wow.
+
+[02:05:05] Howard Bloom:  
+Hi, Gary.
 
 [02:05:06] Caller 9 (Gary):  
-How you doing, Mr. Bloom? It's pleasure to talk to you too. I've been listening to you for several years with Mr. Bell and Mr. Noory. My question for you and I'll try and see if I can listen to it off the air on the air. You were talking in the first hour about the.
+How you doing, Mr. Bloom? It's a pleasure to talk to you, too. I've been listening to you for several years with Mr. Bell and Mr. Noory. My question for you is - and I'll try and see if I can listen to it off the air - on the air. You were talking in the first hour about the -
 
 [02:05:20] Howard Bloom:  
 Can I just give you a news bulletin?
@@ -1602,10 +1605,10 @@ Hi, Todd.
 Hi, I just had a question about the fuel, the vehicles that we can use ethanol fuel in. How can we find out which vehicles that is?
 
 [02:32:14] Howard Bloom:  
-And you can go on my website for one thing, and go down the. That's `HowardBloom.net`, and on the left hand side is a table of contents of the stuff that's on the site. Go down toward the bottom, and it'll give you a chart that was accurate up to about four months ago. You can go outside, lift the lid over your gas cap, and look underneath to see if there is a decal underneath. The decal will tell you if you have a flex fuel vehicle already, and when you go to a dealership, you can ask whether it's a flex fuel vehicle.
+And you can go on my website for one thing, and go down the - That's `howardbloom.net`, and on the left-hand side is a table of contents of the stuff that's on the site. Go down toward the bottom, and it'll give you a chart that was accurate up to about four months ago. You can go outside, lift the lid over your gas cap, and look underneath to see if there is a decal underneath. The decal will tell you if you have a flex-fuel vehicle already, and when you go to a dealership, you can ask whether it's a flex-fuel vehicle.
 
 [02:32:51] Art Bell:  
-Okay, wildcard line, your turn with Howard Bloom. Hi.
+Okay, Wildcard line, your turn with Howard Bloom. Hi.
 
 [02:32:55] Caller 16:  
 Hi. How are you doing? Hi.
@@ -1644,7 +1647,7 @@ You may call it superconductors, but it's a non-resistant material. It's a mater
 Right.
 
 [02:33:50] Art Bell:  
-Okay. Well, the answer to the question- the answer to the question is-
+Okay. Well, the answer to the question - the answer to the question is -
 
 [02:33:54] Howard Bloom:  
 Excuse me. In some medical equipment, they're having a lot of problems in scaling it up the way that they thought they'd be able to scale it up in the late 1980s, because it turns out electrons don't really want to move the way that theoretically they're supposed to move. We think.
@@ -1698,7 +1701,7 @@ Yeah. Hi, Art. It's a pleasure to speak to you, Howard. Right to the point of wh
 None of them are yet. None of them are yet.
 
 [02:36:55] Caller 18:  
-No corporations.
+No corporations?
 
 [02:36:56] Howard Bloom:  
 So no, no corporations at all. And so we have to start from the get-go with this, even though the idea has been around for over 30 years. We're starting from a cold start.
@@ -1737,7 +1740,7 @@ Okay. Well, I think we both agree with you.
 Yes, indeed. Wholeheartedly.
 
 [02:38:33] Art Bell:  
-It's just that there's not enough of them going up. That's the problem. First time caller line. You're on the air with Howard Bloom. Hello.
+It's just that there's not enough of them going up. That's the problem. First-time caller line. You're on the air with Howard Bloom. Hello.
 
 [02:38:41] Caller 20 (Miles):  
 Hello. This is Miles from Wisconsin.
@@ -1746,10 +1749,10 @@ Hello. This is Miles from Wisconsin.
 Yes, sir.
 
 [02:38:45] Caller 20 (Miles):  
-I heard you all talking earlier about the lack of interest that common people have in outer space, and I was just kind of wondering a couple things. One, if there is a conspiracy to hide the existence of extraterrestrials, why wouldn't those people trying to hide it want NASA to be some unimaginative vision of old Apollo reruns? And it also makes me wonder about friends of yours who are trying to take regular civilians with enough money into space. If there is a conspiracy, why would people be allowed to do that? I'll listen to your answer off air, and I think you guys are doing a great job.
+I heard you all talking earlier about the lack of interest that common people have in outer space, and I was just kind of wondering a couple things. One, if there is a conspiracy to hide the existence of extraterrestrials, why wouldn't those people trying to hide it want NASA to be some unimaginative vision of old Apollo reruns? And it also makes me wonder about friends of yours who are trying to take regular old civilians with enough money into space. If there is a conspiracy, why would people be allowed to do that? I'll listen to your answer off air, and I think you guys are doing a great job.
 
 [02:39:24] Art Bell:  
-Okay,
+Okay.
 
 [02:39:24] Howard Bloom:  
 Thank you. A little confusing the question, but I don't think there's a conspiracy. I don't think we're trying to do a cover-up on alien abductions. I think that the reason that no one has opposed Dennis Tito spending $20 million to go up on a Soyuz rocket via a company called Space Adventures here in the United States is precisely because there is no conspiracy. We simply have dunder. Sometimes humans are dunderheaded, and right now NASA is being uncreative.
@@ -1758,10 +1761,10 @@ Thank you. A little confusing the question, but I don't think there's a conspira
 Okay, Howard, quickly, very quickly, because we're about out of time. Plug your book.
 
 [02:40:02] Howard Bloom:  
-Oh, the books. Okay, the Lucifer Principle: A Scientific Expedition into the Forces of History, which will describe to you an awful lot of the mechanisms behind the kinds of wars, hatreds, and even JC, the caller we were talking about, and Global Brain: The Evolution of Mass Mind from the Big Bang to the 21st Century.
+Oh, the books. Okay, *The Lucifer Principle: A Scientific Expedition into the Forces of History*, which will describe to you an awful lot of the mechanisms behind the kinds of wars, hatreds, and even J.C., the caller we were talking about, and *Global Brain: The Evolution of Mass Mind from the Big Bang to the 21st Century*.
 
 [02:40:21] Art Bell:  
-Anything that can explain JC has got to be read. All right, my friend.
+Anything that can explain J.C. has got to be read. All right, my friend.
 
 [02:40:25] Howard Bloom:  
 Listen, you have a great day.
@@ -1773,4 +1776,4 @@ You take care.
 Art, have a good night.
 
 [02:40:31] Art Bell:  
-We'll see you later. All right, that's Howard Bloom, folks. The incredible Howard Bloom, and I will be back. It has been my pleasure to be with you throughout the weekend. I'll be back for next weekend. We'll have more explorations into the known and the unknown. So, from the land of 7,107 islands of the Philippines, I'm Art Bell. Night all.
+We'll see you later. All right, that's Howard Bloom, folks. The incredible Howard Bloom, and I will be back. It has been my pleasure to be with you throughout the weekend. I'll be back for next weekend. We'll have more explorations into the known and the unknown. So, from the land of 7,107 islands of the Philippines, I'm Art Bell. Night, all.
