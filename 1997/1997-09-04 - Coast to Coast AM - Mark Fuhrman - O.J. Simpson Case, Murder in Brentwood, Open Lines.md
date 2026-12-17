@@ -1421,7 +1421,7 @@ Have you ever talked to him about it?
 No, they won't. They won't debate with me. They won't go on the same TV show. But you know, it's not surprising that they tried to attack me when I came out with the book and every TV show they went on, they had a different story because every time they came up with something, I had something that I was holding back that I destroyed them with, and they had to change the story again.
 
 [02:40:37] Art Bell:  
-Okay, well, Los Angeles has been listening carefully to this. I'm sure this morning we're on KBC down there. If Phil Vannatter would like to come on and debate you at some point in the future, you're up for that. You're up for it, huh?
+Okay, well, Los Angeles has been listening carefully to this. I'm sure this morning we're on KABC down there. If Phil Vannatter would like to come on and debate you at some point in the future, you're up for that. You're up for it, huh?
 
 [02:40:50] Mark Fuhrman:  
 Sure.
