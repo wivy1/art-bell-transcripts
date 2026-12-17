@@ -749,7 +749,7 @@ Yeah.
 And eventually,
 
 [00:47:58] Art Bell:  
-Do the wild thing at seven zero two seven two seven one two nine five.
+Do the wild thing at 702-727-1295.
 
 [00:48:03] John Draper:  
 If we did not have any time, want to use our technology for personal.
