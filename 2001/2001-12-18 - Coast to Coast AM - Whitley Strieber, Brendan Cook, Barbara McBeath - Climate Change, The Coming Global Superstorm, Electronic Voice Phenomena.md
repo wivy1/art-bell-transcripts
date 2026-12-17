@@ -18,7 +18,7 @@ Good to be here, Art.
 Great to have you from San Antonio, as always, right?
 
 [00:05:11] Whitley Strieber:  
-Yeah, it's right.
+Yeah, that's right.
 
 [00:05:11] Art Bell:  
 Okay, well, that was kind of interesting. An interesting little story, wasn't it?
@@ -36,10 +36,10 @@ Now we've got the National Academy of Sciences saying that abrupt climate change
 Right.
 
 [00:06:15] Whitley Strieber:  
-And you know, it's really a good thing that this is finally they finally have it faced this because one of the points that I think that you and I, when we were working on the book, found was that there's absolutely no monitoring of the strength of ocean currents. There's some. I take that back, but it's not the kind of detailed monitoring that is needed now. With the National Academy of Sciences weighing in on this and saying specifically that ocean currents are the problem, they particularly mention the Gulf Stream.
+And you know, it's really a good thing that this is finally they finally have it faced this because one of the points that I think that you and I, when we were working on the book, found was that there's absolutely no monitoring of the strength of ocean currents. There's some. I take that back, but it's not the kind of detailed monitoring that is needed. Now, with the National Academy of Sciences weighing in on this and saying specifically that ocean currents are the problem, they particularly mention the Gulf Stream.
 
 [00:06:52] Art Bell:  
-Well, I do because, of course, if it slows or disintegrates virtually, which is certainly a possibility, they're saying now, they're admitting, Europe would roughly be subjected to a climate which would approximate that of Alaska.
+Well, they do because, of course, if it slows or disintegrates virtually, which is certainly a possibility, they're saying now, they're admitting, Europe would roughly be subjected to a climate which would approximate that of Alaska.
 
 [00:07:10] Whitley Strieber:  
 Right. It would be an unparalleled disaster for Europe. But during the process of it happening, once the Gulf Stream stops, really to an extent depending on the time of year when it happens, there's evidence from the past, by the way, that this has happened before. And I want to get into the causes of it, because there's some very interesting new data that suggests that this might not be entirely man-made. That we may be the equivalent of a medium-sized volcano,
@@ -48,7 +48,7 @@ Right. It would be an unparalleled disaster for Europe. But during the process o
 Sure,
 
 [00:07:42] Whitley Strieber:  
-But not necessarily the whole cause of the.
+But not necessarily the whole cause of the thing.
 
 [00:07:45] Art Bell:  
 Oh, I've never imagined that we were. There are cycles and cycles within cycles, and then there's man's hand, and I don't. He only has a small part of it, but with people, I think the National Academy of Sciences and other organizations like the Meteorological Associations are definitely realizing what's going on now. The people that are not realizing what's going on are our leaders. Now, so far, they're just ignoring what these agencies are saying, and I'm not surprised because of the economic implications of having to you know deal with it, grasp it, and understand what it's going to mean.
@@ -69,7 +69,7 @@ Well, emissions as a general rule, Whitley, when you're talking about energy emi
 Exactly. I mean, setting up a smokestack is something that they're not selling.
 
 [00:09:30] Art Bell:  
-It's waste. It's just a waste of. In other words, is energy going up in smoke?
+It's waste. It's just a waste of. In other words, it's energy going up in smoke.
 
 [00:09:36] Whitley Strieber:  
 Right. Yeah. So the question of whether or not it would cost a great deal of money is really an open one. It might not. It might mean that a lot of companies could use this as a means of getting much more efficient, and maybe getting a government subsidy to do it.
@@ -90,16 +90,16 @@ Well, in our book, and in a number of other places, most notably in a long artic
 Oh, it's got a big one.
 
 [00:10:59] Whitley Strieber:  
-A big one. Heated the Earth up, and glaciers began to melt. As they melted, the permafrost melted, and this caused an outgassing of methane, which is also happening now, and in the Arctic.
+A big one. Heated the Earth up, and glaciers began to melt. As they melted, the permafrost melted, and this caused an outgassing of methane, which is also happening now in the Arctic.
 
 [00:11:18] Art Bell:  
-And in fact, the permafrost is melting. I saw it for myself. It was pretty kind of sad to see. Actually, Alaskans could come and tell you all about it.
+And in fact, the permafrost is melting. I saw it for myself. It was pretty kind of sad to see, actually. Alaskans could call and tell you all about it.
 
 [00:11:29] Whitley Strieber:  
 Yeah, they are really experiencing it very personally up there. What's happening? But in any case, when this happens, it makes the atmosphere so uniformly warm that the Gulf Stream, which is depend depends on the water being cold in the north and warm in the south to generate the current. It's the way the different the energy that's generated by the differing temperatures of water, what caused the current to flow?
 
 [00:12:04] Art Bell:  
-Just exactly the way differing energies and high and low weather systems. When you're in between them, you'll notice a great deal of energy in the form of wind or whatever. Right. You know the opposites they generate energy in between.
+Just exactly the way differing energies in high and low weather systems, when you're in between them, you'll notice a great deal of energy in the form of wind or whatever. Right. You know the opposites they generate energy in between.
 
 [00:12:17] Whitley Strieber:  
 And the Gulf Stream is like that. It's a sort of a permanent kind of a jet stream structure under the Atlantic.
