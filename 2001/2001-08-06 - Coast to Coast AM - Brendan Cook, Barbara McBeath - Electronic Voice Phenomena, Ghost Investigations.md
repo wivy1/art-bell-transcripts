@@ -1457,13 +1457,13 @@ Now it's kind of interesting because Barry was wearing his GIS shirt that night,
 All right, here we go.
 
 [01:38:52] Barry (recording):  
-No body down there.
+There's no bodies down there.
 
 [01:38:52] EVP recording:  
 Talk to the dead. Talk to the dead. Talk to the dead.
 
 [01:38:55] Art Bell:  
-Oh brother. One more time, talk to the dead.
+Oh brother. One more time, "Talk to the dead."
 
 [01:38:57] EVP recording:  
 No body down to the dead. Talk to the dead. Talk to the dead,
@@ -1472,7 +1472,7 @@ No body down to the dead. Talk to the dead. Talk to the dead,
 Huh? That's just great, absolutely great.
 
 [01:39:19] Barry (recording):  
-There's no body down there.
+There's no bodies down there.
 
 [01:39:19] EVP recording:  
 Talk to the dead. Talk to the dead. Talk to the dead.
