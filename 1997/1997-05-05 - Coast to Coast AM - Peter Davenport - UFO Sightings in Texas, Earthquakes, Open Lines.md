@@ -2907,7 +2907,7 @@ Yeah, it was great shows always with Mr. Hoagland. I wonder, are you familiar, o
 Never heard of it.
 
 [02:46:27] Caller 54 (Devin):  
-Ah, that's now. So they just had a. press release was a couple months ago about it, the new their rocketless space vehicles that they're going to start testing. I think in ' 99. They had something on the web about it, but I I don't know if it was Mister Hoagland or somebody mentioned that you know when they do
+Ah, that's now. So they just had a. press release was a couple months ago about it, the new their rocketless space vehicles that they're going to start testing. I think in '99. They had something on the web about it, but I I don't know if it was Mister Hoagland or somebody mentioned that you know when they do
 
 [02:46:46] Art Bell:  
 Rocketless space vehicles,

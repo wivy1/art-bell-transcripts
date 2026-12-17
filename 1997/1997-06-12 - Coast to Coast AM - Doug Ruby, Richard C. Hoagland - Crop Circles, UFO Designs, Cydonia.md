@@ -220,7 +220,7 @@ Uh huh.
 Okay, so at that point, I made another one, and it had longer appendages on it, but it was very interesting.
 
 [00:30:09] Art Bell:  
-And again, you're working with crop circles at this point. What from ' 91?
+And again, you're working with crop circles at this point. What from '91?
 
 [00:30:13] Doug Ruby:  
 These are 1990. 1990. July 1990. Okay. I'm looking at my book here. Great Wishford created mid July 1990. Ah, now this one had appendages going out even farther, extending out from the main circle even farther, and this was not going to balance very well on my hand. And at this point, I said, I need to make a little machine that I can spin these on, that I can put the post in, and I can spin them. And I went out and stopped my research at the time and went out and made a spinning machine.
@@ -469,7 +469,7 @@ No, it just happened. It just happened. I was on what they call reserve at the t
 It's like you were just given the time.
 
 [00:59:55] Doug Ruby:  
-Yet something happened. I can't. I'm not. I just can't tell you, Art. I don't know. And during that time, I did nothing but this, and I that this is all I've done since that that began in early late ' 93 and through ' 94. Got the book out in very late ' 95, November. We had it in our hands. It really wasn't on the market till ' 95.
+Yet something happened. I can't. I'm not. I just can't tell you, Art. I don't know. And during that time, I did nothing but this, and I that this is all I've done since that that began in early late '93 and through '94. Got the book out in very late '95, November. We had it in our hands. It really wasn't on the market till '95.
 
 [01:00:18] Art Bell:  
 How did your publisher accept it? When you went shopping for a publisher, I mean, you completed the book. I can understand you. You were absolutely driven to write the book. However, I can also understand that a lot of publishers would look at something like that and go, "Huh, you're right."
@@ -793,7 +793,7 @@ Noise has not interfered.
 Right.
 
 [01:39:42] Richard C. Hoagland:  
-So echoing what our friend tonight has been talking about many years ago, starting back in ' 88, when my friend at ABC went to England as part of the ABC crew, and actually took some photographs of the crop circles and sent them to me, and I started asking the question myself: How can there be two different phenomena on two separate worlds, meaning the ruins and then this inexplicability in England, and them not possibly have some commonality, some common theme? So I started quietly looking at the numbers, and in those days, you know, I mean, this is like you know the Dark Ages. No one was doing surveys and surveying of crop circles. For one thing, they were circles back then. Remember, sure, very simple.
+So echoing what our friend tonight has been talking about many years ago, starting back in '88, when my friend at ABC went to England as part of the ABC crew, and actually took some photographs of the crop circles and sent them to me, and I started asking the question myself: How can there be two different phenomena on two separate worlds, meaning the ruins and then this inexplicability in England, and them not possibly have some commonality, some common theme? So I started quietly looking at the numbers, and in those days, you know, I mean, this is like you know the Dark Ages. No one was doing surveys and surveying of crop circles. For one thing, they were circles back then. Remember, sure, very simple.
 
 [01:40:25] Art Bell:  
 That's exactly what Doug said.

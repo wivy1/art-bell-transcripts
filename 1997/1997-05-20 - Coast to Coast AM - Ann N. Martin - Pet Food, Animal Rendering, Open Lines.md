@@ -619,7 +619,7 @@ Huh. Recycled pets and potential for TSE amplification, assuming that a tiny fra
 Right.
 
 [00:45:19] Art Bell:  
-And then from the Summer ' 96 Earth Island Journal, the rendering plant a floor is piled high with raw product. Thousands of dead dogs, cats, head, hooves from cattle, sheep, pigs, horses, whole skunks, rats, raccoons, all waiting to be processed in the ninety degree heat. The piles of dead animals seem to have a life of their own as millions of maggots swarm over the carcasses. And and you're telling me without naming products, we obviously can't do that.
+And then from the Summer '96 Earth Island Journal, the rendering plant a floor is piled high with raw product. Thousands of dead dogs, cats, head, hooves from cattle, sheep, pigs, horses, whole skunks, rats, raccoons, all waiting to be processed in the ninety degree heat. The piles of dead animals seem to have a life of their own as millions of maggots swarm over the carcasses. And and you're telling me without naming products, we obviously can't do that.
 
 [00:45:50] Ann N. Martin:  
 No, no.

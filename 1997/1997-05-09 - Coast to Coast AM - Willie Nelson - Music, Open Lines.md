@@ -1906,7 +1906,7 @@ If you're having fun, then let's keep going. All right. All right. Willie Nelson
 From that time, a few including you and I was wondering if you have any that you're willing to tell on the air.
 
 [01:36:51] Willie Nelson:  
-Well, of course, I remember Bobbie Nugent. Still, you know, I run into him occasionally. He and Kris Kristofferson and some more guys hung out together in New York, and I run into him back in the ' 70s, I guess it was. And he's a good songwriter, good picker. I think he's in California now.
+Well, of course, I remember Bobbie Nugent. Still, you know, I run into him occasionally. He and Kris Kristofferson and some more guys hung out together in New York, and I run into him back in the '70s, I guess it was. And he's a good songwriter, good picker. I think he's in California now.
 
 [01:37:12] Caller 17:  
 Mm-hmm.
@@ -1989,7 +1989,7 @@ Yeah. Okay. Yeah. It was just I have a little book here. I was just looking at. 
 Great.
 
 [01:40:47] Caller 18 (Jeff):  
-Yeah, it was just fantastic. It was a fantastic show from beginning to end. I'm not a big country fan, but I like some of the the bands that some of the country and western bands that were playing there. It was pretty cool. I have a strange Willie Nelson story to tell you real quick. When I first got here to Milwaukee back in ' 85, and I had already moved here by the time you guys came to Indianapolis. I was didn't have a place to live. Went to a mission. I was wearing a Willie Nelson T-shirt, and it just was a black T-shirt. This guy just had a drawing of your face on the front of it. And I needed a place to stay, and the pastors, as well, you know, I gotta blah blah blah. I gotta, you know, stay, you know, listen to the sermon and all this, you know, and all, you know, and you gotta be up by six o'clock in the morning, you know. And he looks at my shirt. He says, " But you gotta do that. So you gotta change your shirt because Willie Nelson doesn't do the work of the Lord." And it just struck me kind of strange. And it was like, " Cause
+Yeah, it was just fantastic. It was a fantastic show from beginning to end. I'm not a big country fan, but I like some of the the bands that some of the country and western bands that were playing there. It was pretty cool. I have a strange Willie Nelson story to tell you real quick. When I first got here to Milwaukee back in '85, and I had already moved here by the time you guys came to Indianapolis. I was didn't have a place to live. Went to a mission. I was wearing a Willie Nelson T-shirt, and it just was a black T-shirt. This guy just had a drawing of your face on the front of it. And I needed a place to stay, and the pastors, as well, you know, I gotta blah blah blah. I gotta, you know, stay, you know, listen to the sermon and all this, you know, and all, you know, and you gotta be up by six o'clock in the morning, you know. And he looks at my shirt. He says, " But you gotta do that. So you gotta change your shirt because Willie Nelson doesn't do the work of the Lord." And it just struck me kind of strange. And it was like, " Cause
 
 [01:41:49] Art Bell:  
 Willie Nelson doesn't do the work of the Lord."
@@ -2006,7 +2006,7 @@ I I don't know.
 Are you serious? Are you?
 
 [01:42:04] Caller 18 (Jeff):  
-Oh no, I'm serious. I can. It happened in ' 85 when I first moved to town.
+Oh no, I'm serious. I can. It happened in '85 when I first moved to town.
 
 [01:42:08] Willie Nelson:  
 Well, I can understand why anybody out there who's a really fanatical religious person could look at Willie Nelson and say, " Well, my goodness, you know, keep your kids away from this guy.

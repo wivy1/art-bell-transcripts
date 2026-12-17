@@ -86,7 +86,7 @@ That's certainly the assessment this astronomer made from from that and other si
 All right, let me stop you there. I mean, these are all such terribly important points, so the audience understands the magnitude of the evidence that you are prepared to present. You said extraterrestrial materials, metals with inscriptions. So I would begin to ask, anomalous in what way? Found where? Thought to be from what? All those things.
 
 [00:12:36] Steven Greer:  
-Well, I'll give you an example. One of the witnesses who was there was a man who worked with President Eisenhower's military assigned to the White House when he was a quite a young man. He's now older, of course, quite a bit older. This was in ' 59, ' 60, and ' 61, and he was personally shown debris from one of the New Mexico extraterrestrial crashes. And on the debris were these symbols that looked somewhat hieroglyphic. And he was told very directly that these were items that were retrieved from a decompensated extraterrestrial device which crashed in the ' 40s in New Mexico.
+Well, I'll give you an example. One of the witnesses who was there was a man who worked with President Eisenhower's military assigned to the White House when he was a quite a young man. He's now older, of course, quite a bit older. This was in '59, '60, and '61, and he was personally shown debris from one of the New Mexico extraterrestrial crashes. And on the debris were these symbols that looked somewhat hieroglyphic. And he was told very directly that these were items that were retrieved from a decompensated extraterrestrial device which crashed in the '40s in New Mexico.
 
 [00:13:20] Art Bell:  
 All right.
