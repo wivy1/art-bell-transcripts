@@ -641,7 +641,7 @@ Inevitable. But that said, also, I'm almost alone among my colleagues and friend
 All right. There already have been a number of species that, in our lifetimes, we have seen just go away.
 
 [01:08:08] Peter D. Ward:  
-Oh, very, very quickly, and it's happening at an increasing pace. I have the sad duty of going to Hawaii this past year. I was filming actually an adaptation of one of my books about mass extinction for a PBS series.
+Oh, very, very quickly. And it's happening at an increasing pace. I had the sad, sad duty of going to Hawaii this past year. I was filming actually an adaptation of one of my books about mass extinction for a PBS series.
 
 [01:08:23] Art Bell:  
 Right.
@@ -692,16 +692,16 @@ Yeah, that's Los Alamos-type humor.
 Oh, they loved it.
 
 [01:11:23] Art Bell:  
-Uh-huh. So anything that could go underground, and that that might be true of the next mass extinction as well.
+Uh-huh. So anything that could go underground, and that might be true of the next mass extinction as well.
 
 [01:11:31] Peter D. Ward:  
-Yeah, I think things that can get through really bad times will survive. The trouble is, big animals can never get underground. So really big stuff like dinosaurs, they couldn't get away from all the nasty environmental effects of this impact. Now, what has to happen? Animals and plants that can escape us, our presence, will be okay. So I think most of the oceans' deep-sea creatures, we have yet to really penetrate the deepest parts of the oceans in any meaningful way, and the deep sea is okay, but stuff on land isn't.
+Yeah, I think things that can get through really bad times will survive. The trouble is, big animals can never get underground. So really big stuff like dinosaurs, they couldn't get away from all the nasty environmental effects of this impact. Now, what has to happen? Animals and plants that can escape us, our presence, will be okay. So I think most of the oceans' deep-sea creatures, we have yet to really penetrate the deepest parts of the oceans in any meaningful way. And the deep sea is okay, but stuff on land isn't.
 
 [01:12:03] Art Bell:  
 So life would continue even another catastrophic event of even that magnitude. Life would continue at some level, and eventually, no doubt, if you believe in evolution, crawl back up on land and begin again.
 
 [01:12:19] Peter D. Ward:  
-Oh yeah, and I think it would be very difficult. Even these almost, say, planet-sterilizing impact events, which there have been a handful in the last 500 million years, things survive, things get through. There's always little refuges, but we are the meteor now, and this is more than just metaphor in the sense that we so affect ecological habitats that we're pretty pervasive. We're like a big impact.
+Oh yeah, and I think it would be very difficult. Even these almost, say, planet-sterilizing impact events, which there have been a handful in the last 500 million years, things survive. Things get through. There's always little refuges. But we are the meteor now, and this is more than just metaphor in the sense that we so affect ecological habitats that we're pretty pervasive. We're like a big impact.
 
 [01:12:45] Art Bell:  
 Well, you can't even rule out the rock scenario. I think we've identified one out of ten Earth-crossing asteroids.
