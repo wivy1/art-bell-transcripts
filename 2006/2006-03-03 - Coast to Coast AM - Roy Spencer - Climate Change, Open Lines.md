@@ -1135,7 +1135,13 @@ I, you know, I've got five. In fact, they're ramming their little heads against 
 Isn't there some way you can you can kind of cat-proof things in the control room to where you can interact with them.
 
 [01:35:18] Art Bell:  
-I don't mean to laugh, but if you've ever seen the wires that trans, that they're going back and forth. Even if something goes wrong, even I have a very difficult time tracing it out, and it's not documented. It's been built up over many years with changes here and changes there. So the answer to your question is no, no, no way, Jose. Okay. No, you can't cat-proof things. Thank you very much, friend. Friend of mine's got a website called `thecatsdidit.com`. I think he calls it that, and `thecatsdidit.com`. And you know, things have been disappearing. Serious disappearances have occurred here at my house. Little things, some of them not so little, some of them absolutely annoying. And once they have disappeared, once a little cat mouth has carried whatever it is away, baby, you don't see it again. Now I have nowhere, I have no idea where these things might be going, land of the lost, for all I know. But somewhere there's a collection of stuff that these cats have taken away, and I'm going to find it one day or or not. On the international line, you're on the air. Good morning.
+I don't mean to laugh, but if you've ever seen the wires that trans, that they're going back and forth. Even if something goes wrong, even I have a very difficult time tracing it out, and it's not documented. It's been built up over many years with changes here and changes there. So the answer to your question is no, no, no way, Jose.
+
+[01:35:43] Caller 6 (Lewis):  
+Okay.
+
+[01:35:44] Art Bell:  
+No, you can't cat-proof things. Thank you very much, friend. Friend of mine's got a website called `thecatsdidit.com`. I think he calls it that, and `thecatsdidit.com`. And you know, things have been disappearing. Serious disappearances have occurred here at my house. Little things, some of them not so little, some of them absolutely annoying. And once they have disappeared, once a little cat mouth has carried whatever it is away, baby, you don't see it again. Now I have nowhere, I have no idea where these things might be going, land of the lost, for all I know. But somewhere there's a collection of stuff that these cats have taken away, and I'm going to find it one day or or not. On the international line, you're on the air. Good morning.
 
 [01:36:38] Caller 7 (Oscar):  
 Hello, Art. It's Oscar. I am the son of Satan, and I have some very interesting news for you tonight, Art.
@@ -1486,7 +1492,13 @@ Again, I have to put it right up there and say, I'm sorry, guys, but you're fail
 I well look, I know, but once again, it's easy for you to say, and it's easy for you to call for responsible moral behavior. But my God, if you've got a if you've got a family, you've got an established career. You know where do your loyalties lie? Well, my answer would be with your family. I think your loyalties belong with your family, and. I know that's not the right answer. But it is the answer, and it's just the way the world works. That's all. Wildcard line, you're on the air. Hello,
 
 [01:55:37] Caller 13:  
-Hello, Art. Yes. Hi. Thanks for taking my call.
+Hello, Art.
+
+[01:55:38] Art Bell:  
+Yes.
+
+[01:55:38] Caller 13:  
+Hi. Thanks for taking my call.
 
 [01:55:40] Art Bell:  
 Certainly.
