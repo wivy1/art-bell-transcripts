@@ -729,9 +729,11 @@ Right? You want to pick your fights carefully, and this is not one to be picked,
 Yeah, I mean, the only reason they're really wanting to bring them in so much is Garfield County, where they're at, is a really, really small county. If you've never been up to Montana, I mean, there might be four or five thousand people in that whole county. They don't have the kind of resources to deal with this sort of thing.
 
 [01:09:52] Art Bell:  
-Well, they really didn't in Waco either. That's true. But so, so I appreciate your call, sir. And there's another Montanan who is glad the local authorities and the federal authorities are there. I sure would like to get get that call played back. I'm going to see what I can do about that. The trouble is, we have ongoing recording of the program, so I don't know. 
+Well, they really didn't in Waco either. That's true. But so I appreciate your call, sir. And there's another Montanan who is glad the local authorities and the federal authorities are there. I sure would like to get that call played back. I'm going to see what I can do about that. The trouble is, we have ongoing recording of the program, so I don't know. 
 
-Our dear caller from Montana was a misguided fool. Although his heart's probably in the right place, he's a bit confused. His China comment almost makes him sound a bit damaged. Are they tend to side on the same side as this guy, but for different reasons. Put it this way: I support to an extent the patriot arguments out there, but if the freeman broke the law, damaged someone else, or violated somebody else's constitutional rights, and even as quote freeman end quote sovereign citizens or whatever other title they go by, they've got to be punished according to the law. Fraud is fraud, even if a freeman does it. By breaking the law, they then become suspects slash criminals. If the freeman did what is said, then they should be prosecuted like any other criminal. If they're not guilty, then any infringement on their rights, I adamantly oppose. Give yourself as a quote patriot end quote does not mean that you are free from responsibility. You must still respect others' rights. Sovereignty is no excuse to break the law. You're damn right. 
+Our dear caller from Montana was a misguided fool. Although his heart's probably in the right place, he's a bit confused. His China comment almost makes him sound a bit damaged.
+
+"Art, I tend to side on the same side as this guy, but for different reasons. Put it this way: I support to an extent the patriot arguments out there, but if the freeman broke the law, damaged someone else, or violated somebody else's constitutional rights, and even as quote freeman end quote sovereign citizens or whatever other title they go by, they've got to be punished according to the law. Fraud is fraud, even if a freeman does it. By breaking the law, they then become suspects slash criminals. If the freeman did what is said, then they should be prosecuted like any other criminal. If they're not guilty, then any infringement on their rights, I adamantly oppose. Think of yourself as a quote patriot end quote does not mean that you are free from responsibility. You must still respect others' rights. Sovereignty is no excuse to break the law." You're damn right.
 
 West of the Rockies, you're on the air. Hello.
 
@@ -742,16 +744,16 @@ Hello, Mr. Bell.
 Hi.
 
 [01:11:28] Caller 6 (Dana):  
-I'm Dana. I'm calling from Kalispell. From
+I'm Dana. I'm calling from Kalispell.
 
 [01:11:32] Art Bell:  
-Where?
+From where?
 
 [01:11:32] Caller 6 (Dana):  
 Kalispell.
 
 [01:11:34] Art Bell:  
-Montana.
+Montana?
 
 [01:11:35] Caller 6 (Dana):  
 Yes.
@@ -766,31 +768,25 @@ Thank you. I am a militia member.
 Militia of Montana?
 
 [01:11:42] Caller 6 (Dana):  
-Yeah. The the militia of Montana is actually a very small group. But I'm I I actually live in Washington. I'm in Montana right now. But you know, I I just want to make a very important point that you know I've heard a lot of people referring to the freemen as militia members, and they are not militia members, and there's a very important distinction between the two.
+Yeah. The Militia of Montana is actually a very small group. But I'm I actually live in Washington. I'm in Montana right now. But you know, I just want to make a very important point that you know I've heard a lot of people referring to the Freemen as militia members, and they are not militia members, and there's a very important distinction between the two.
 
 [01:12:07] Art Bell:  
 NBC referred to them in that manner on a number of occasions during their coverage last night.
 
 [01:12:14] Caller 6 (Dana):  
-You know, and that really makes me angry because that really stirs up a lot of.
+You know, and that really makes me angry because that really stirs up a lot of people.
 
 [01:12:17] Art Bell:  
-I know it. It makes me angry too. There's no excuse for that kind of miscoverage, and I believe it is miscoverage. I've heard no credible report whatsoever tying these men, these so-called freemen, to militias, and it was irresponsible to do so, in my opinion, on the part of NBC.
+I know it. It makes me angry too. There's no excuse for that kind of miscoverage, and I believe it is miscoverage. I've heard no credible report whatsoever tying these men, these so-called Freemen, to militias, and it was irresponsible to do so, in my opinion, on the part of NBC.
 
 [01:12:38] Caller 6 (Dana):  
-Absolutely, you know, and I, I really feel like you know my fellow militia members are law-abiding citizens who are concerned with preserving the sovereignty of of our nation, not the sovereignty of our little separate acres, and you know, I just think that it's very important to make that distinction because these are not militiamen;
-
-[01:12:59] Art Bell:  
-These are
-
-[01:12:59] Caller 6 (Dana):  
-Free
+Absolutely, you know, and I really feel like you know my fellow militia members are law-abiding citizens who are concerned with preserving the sovereignty of our nation, not the sovereignty of our little separate acres, and you know, I just think that it's very important to make that distinction because these are not militiamen; these are Freemen.
 
 [01:13:00] Art Bell:  
-Men. I'm glad you did that. And having said that, now, are you? What is your attitude about the federal people being there? Are you are you comforted by it? Worried by it?
+I'm glad you did that. And having said that, now, are you? What is your attitude about the federal people being there? Are you comforted by it? Worried by it?
 
 [01:13:11] Caller 6 (Dana):  
-I'm a little nervous because I think that the they I think they tend to get out of hand, you know. And I think that we've seen that demonstrated on on two separate occasions, and I know there are more occasions than that, but it was very evident on two separate occasions, you know. And I would urge people to to wait and and see exactly what's going to happen. And you know, I feel like if if the federal government is going to blatantly disregard these people's rights, as they have done in the past with other people, then I do think that the militias do need to get involved because you know somebody's got to stand up and say, you know, wait a minute, you can't do this. And and so, but but I would urge people to wait and see what happens before they jump the gun. And
+I'm a little nervous because I think that the they I think they tend to get out of hand, you know. And I think that we've seen that demonstrated on two separate occasions, and I know there are more occasions than that, but it was very evident on two separate occasions, you know. And I would urge people to wait and see exactly what's going to happen. And you know, I feel like if the federal government is going to blatantly disregard these people's rights, as they have done in the past with other people, then I do think that the militias do need to get involved because you know somebody's got to stand up and say, you know, wait a minute, you can't do this. And so, but I would urge people to wait and see what happens before they jump the gun. And
 
 [01:13:57] Art Bell:  
 Well, that is what's scaring me. I get faxes like this from Texas saying we're packing up and we're headed up there. And you know, no matter what else happens, if the FBI is saying they're going to sit this out with the other law enforcement officers and they're going to wait these people out and try to end it without violence. If if people begin heading in that direction, that's open country. If guys start showing up with guns, there's going to be. It's you don't have to be a rocket scientist to know where that one goes.
@@ -805,10 +801,10 @@ I know.
 A lot of militia members showing up, and I think that'll be a great deterrent and really keep those guys in check.
 
 [01:14:49] Art Bell:  
-Yeah, but what I want to try to say to people, and what I've discerned based on the calls I've had so far from the people in my panel, like yourself, and from that so-called free man here a little while This is not Ruby Ridge. This is not Waco, is it?
+Yeah, but what I want to try to say to people, and what I've discerned based on the calls I've had so far from the people in my panel, like yourself, and from that so-called free man here a little while ago. This is not Ruby Ridge. This is not Waco, is it?
 
 [01:15:05] Caller 6 (Dana):  
-Right. These guys are breaking the law, and these guys are trying to make their own laws, and and that's not what the militia is about. The you know the militia members are law-abiding citizens. You know these guys are not right in what they're doing, and they need to be accountable for that.
+Right. These guys are breaking the law, and these guys are trying to make their own laws, and that's not what the militia is about. The you know the militia members are law-abiding citizens. You know these guys are not right in what they're doing, and they need to be accountable for that.
 
 [01:15:22] Art Bell:  
 Well, if we don't make that distinction very clear tonight and every time we have an opportunity prior to whatever happens, then the militias, because of the press, are going to take the rap on this.
@@ -820,10 +816,10 @@ Yeah, like they have in the past after the Oklahoma bombing. You know, the milit
 All right, dear. I appreciate your call.
 
 [01:15:48] Caller 6 (Dana):  
-Thank you
+Thank you so much.
 
 [01:15:48] Art Bell:  
-So much. Thank you very much. Take care. Yet somebody else from Montana North holding our West of the Rockies line open for Montana for just this reason. It's too important not to do. So if you're in Montana, it's 1-800-618-8255, and we cover the great state of Montana with a great blanket. So we're heard throughout Montana, and I'm sure everybody on both sides of this is in there listening this morning. It'd be good even to hear from some law enforcement people in Montana as we did yesterday. We'll be right back.
+Thank you very much. Take care. Yet somebody else from Montana, holding our West of the Rockies line open for Montana for just this reason. It's too important not to do. So if you're in Montana, it's 1-800-618-8255, and we cover the great state of Montana with a great blanket. So we're heard throughout Montana, and I'm sure everybody on both sides of this is in there listening this morning. It'd be good even to hear from some law enforcement people in Montana as we did yesterday. We'll be right back.
 
 [01:18:14] Art Bell:  
 Now back to the lines, and again to the great state of Montana, open sky country. And who would I have on my line?
@@ -832,16 +828,16 @@ Now back to the lines, and again to the great state of Montana, open sky country
 Yes, this is Randy from Havre, Montana.
 
 [01:18:30] Art Bell:  
-Where is Havre, Montana, Randy? Havre
+Where is Havre, Montana, Randy?
 
 [01:18:32] Caller 7 (Randy):  
-Is north central Montana, about forty miles from the Canadian border.
+Havre is north-central Montana, about 40 miles from the Canadian border.
 
 [01:18:36] Art Bell:  
 All right, welcome to the program.
 
 [01:18:38] Caller 7 (Randy):  
-Yes, Mr. Bell, this is a small community, a highline community, similar to the area down there. However, there's no, there's really no sympathizers here for, for the freeman movement. At least, at least that I can gather. All the news media and local media here really expresses no, no
+Yes, Mr. Bell, this is a small community, a Hi-Line community, similar to the area down there. However, there's no, there's really no sympathizers here for the Freeman movement. At least that I can gather. All the news media and local media here really expresses no, no
 
 [01:19:08] Art Bell:  
 Sympathy.
@@ -850,31 +846,31 @@ Sympathy.
 No sympathy, and any letters to the editor are all negative.
 
 [01:19:13] Art Bell:  
-Yeah, the NBC last night in their report was trying to say that the the freemen are saying why they've got all kinds of sympathizers out there and people that are going to rush to their their defense in in this. And I'm not hearing that.
+Yeah, the NBC last night in their report was trying to say that the Freemen are saying why they've got all kinds of sympathizers out there and people that are going to rush to their defense in this. And I'm not hearing that.
 
 [01:19:28] Caller 7 (Randy):  
-Right. I'd like to mention is something that you talked about earlier: as a sovereign nation within within our nation. Yes. And it's I'd like to pose an interesting comparison of the Native American Indian reservations. When you set foot across the Indian reservation line,
+Right. One thing I'd like to mention is something that you talked about earlier: as a sovereign nation within our nation. Yes. And it's I'd like to pose an interesting comparison of the Native American Indian reservations. When you set foot across the Indian reservation line,
 
 [01:19:53] Art Bell:  
 You are on sovereign.
 
 [01:19:55] Caller 7 (Randy):  
-Yes, it's just like being in a third world country. My wife is Native American, Chippewa Cree, and when you go out there, if you so much as break their tribal law or impose yourself on any of the people out there, yes, sir, you are at their mercy. All
+Yes, it's just like being in a third world country. My wife is Native American, Chippewa Cree, and when you go out there, if you so much as break their tribal law or impose yourself on any of the people out there, yes, sir, you are at their mercy.
 
 [01:20:18] Art Bell:  
-Right. Well, I I would say what the Native Americans have now is pseudo sovereignty, sovereignty. But you're right, and that is established by treaty. Yes. There's there's no treaty that have given the so-called free men any sovereignty greater than you have or I have here in Nevada.
+All right. Well, I would say what the Native Americans have now is pseudo-sovereignty. But you're right, and that is established by treaty. Yes. There's no treaty that have given the so-called Freemen any sovereignty greater than you have or I have here in Nevada.
 
 [01:20:38] Caller 7 (Randy):  
 Yes. Okay. And one quick other point, I'd like to pose a challenge to any free man or militia group for a minority member to call in and just prove that there is a minority membership, because as far as I know, I have never seen or heard any mention of any?
 
 [01:21:00] Art Bell:  
-Not not too many black militia guys, right?
+Not too many black militia guys, right?
 
 [01:21:04] Caller 7 (Randy):  
-Or Native American, or or any other thing like
+Or Native American, or any other thing like that.
 
 [01:21:07] Art Bell:  
-That. Not too many Hispanic militia guys.
+Not too many Hispanic militia guys.
 
 [01:21:09] Caller 7 (Randy):  
 That's correct.
@@ -886,7 +882,7 @@ Mm-hmm. It is an interesting question.
 Yeah.
 
 [01:21:14] Art Bell:  
-So we'll pose it and see how many how many minority militia members we get. Thank you very much for the call.
+So we'll pose it and see how many minority militia members we get. Thank you very much for the call.
 
 [01:21:21] Caller 7 (Randy):  
 Okay. Thanks, Art.
