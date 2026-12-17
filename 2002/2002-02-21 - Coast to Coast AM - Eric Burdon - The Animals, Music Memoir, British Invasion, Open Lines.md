@@ -707,13 +707,13 @@ So for a short time, I was a roadie for a wrestler.
 A roadie for a wrestler.
 
 [00:49:03] Eric Burdon:  
-Yeah. Which was quite exciting. A kid of eighteen years of age.
+Yeah. Which was quite exciting for a kid of eighteen years of age.
 
 [00:49:08] Art Bell:  
 Yeah, I bet it was. So, I mean, where did how did the music get in you?
 
 [00:49:15] Eric Burdon:  
-Well, the music was always there. I mean, I just felt like a lot of other people, unbeknownst at the time that the same thing was happening in Liverpool and in London and Manchester and various other places where kids were going to college and art school, and we were fed up with what we were being fed because we knew it wasn't the truth, and we went we searched for our own truth, and we found it in imported music and imported movies. So I, when I was at art school at Newcastle University, I spent most of my days in the movie theater watching American movies, French movies, Italian movies.
+Well, the music was always there. I mean, I just felt like a lot of other people, unbeknownst at the time that the same thing was happening in Liverpool and in London and Manchester and various other places where kids were going to college and art school, and we were fed up with what we were being fed because we knew it wasn't the truth, and we, we went and we searched for our own truth, and we found it in imported music and imported movies. So I, when I was at art school at Newcastle University, I spent most of my days in the movie theater watching American movies, French movies, Italian movies.
 
 [00:50:06] Art Bell:  
 Really?
@@ -734,10 +734,10 @@ Wasn't that the Lonnie Donegan of chewing gum? Yeah, wasn't really. Does your ch
 I should have done that break right at the beginning. I was so anxious to get started here that I just blew right by it, as I frequently do. Back to Eric Burdon. Hey, Eric, were a lot of the bands that finally became the, you know, the British invasion here. Were they sort of all roughly forming up at about the same time?
 
 [00:52:40] Eric Burdon:  
-Absolutely. I mean, it was a total surprise and shock to me to go down to London to a club called Alexis Korner Club, which was named after a guy called Alexis Korner who started the first R&B bands in England. And stand there in the crowd and look around and see Mick and Keith and Brian Jones and Ronnie Jones and Geno Washington. Who the latter guys were two Americans who'd been in the U.S. Air Force in England and decided to stay because the scene was so groovy. Then, of course, the Beatles literally hit the world. You know, they came out of Hamburg with already about two hundred songs written already, and then went to the studio and had producer refine them, and that's how they came up with so many hit songs.
+Absolutely. I mean, it was a total surprise and shock to me to go down to London to a club called Alexis Korner Club, which was named after a guy called Alexis Korner who started the first R&B bands in England. And stand there in the crowd and look around and see Mick and Keith and Brian Jones and Ronnie Jones and Geno Washington. Who the latter guys were two Americans who'd been in the U.S. Air Force in England and decided to stay because the scene was so groovy. Then, of course, the Beatles literally hit the world. You know, they came out of Hamburg with already about two hundred songs written already, and then went to the studio and had the producer refine them, and that's how they came up with so many hit songs.
 
 [00:53:50] Art Bell:  
-Well, what I'm curious about is why something like that happens. I mean, there it is, Roxie's trucking along in this country, and nobody knows it, but building in Europe is this incredible, incredible invasion, and it's happening all over the place-not just you, not just the Beatles, but so many-all happening at the same time, all ready to break over our heads over here like a giant wave. And it just-it seems so unlikely, or maybe it isn't. You know that it would all be happening roughly at the same time.
+Well, what I'm curious about is why something like that happens. I mean, there it is, rock scene's trucking along in this country, and nobody knows it, but building in Europe is this incredible, incredible invasion, and it's happening all over the place-not just you, not just the Beatles, but so many-all happening at the same time, all ready to break over our heads over here like a giant wave. And it just-it seems so unlikely, or maybe it isn't. You know that it would all be happening roughly at the same time.
 
 [00:54:22] Eric Burdon:  
 Yeah, well, it's all down to timing. I mean, everything's timing. You can have everything on your side in any facet of life, and if you haven't got timing, you're dead in the water. And there was-it was just the coming out of the war years, coming out of the black and whiteness of the war years, and trying to inject some life into this stuffy British, you know, claustrophobic lifestyle. You know, suddenly kids had money for the first time. We had our own money and we cracked our own dress styles. And before, long before the Beatles came on the scene with the Beatles haircuts and everything, there was the Edwardian Teddy Boys who wore Edwardian suits with purple drapes and the jacket had to be thumb length, the stovepipe pants and huge thick crepe sole shoes, you know. And the girls were called Black Angels, and they wore pencil thin skirts, ballet shoes, and their weaponry was a metal comb stuck in their beehive hairdo with sharpened edges. So you had to watch out for those bad girls.
@@ -752,7 +752,7 @@ Oh yeah, sharp. Everybody was sharp. That was the thing was to be sharp, you kno
 Yeah.
 
 [00:56:14] Eric Burdon:  
-And the music just cut through because people- every- I remember coming to New York, and when I first did the streets of New York, and I met this guy on the street, and he said- I remember I stopped and looked at him because he had one shoe on, he had a shoe missing, and he said, "You want to have English bands?" and I said, "Yeah," and he said, "And people love a beat. In America, people love anything with a beat."
+And the music just cut through because people- every- I remember coming to New York, and when I first did the streets of New York, and I met this guy on the street, and he said- I remember I stopped and looked at him because he had one shoe on, he had a shoe missing, and he said, "You want to have English bands?" and I said, "Yeah," and he said, "Man, people love a beat. In America, people love anything with a beat."
 
 [00:56:45] Art Bell:  
 That's right.
@@ -812,13 +812,13 @@ I call it bone music.
 Yes, that's right. It's bone music.
 
 [01:00:06] Eric Burdon:  
-Yeah, and you can't dismiss it.
+Yeah, and you can't, you can't dismiss it.
 
 [01:00:09] Art Bell:  
 Yeah, no, it's magic. And it's really, although I'm not on your side, so I don't know what it's like performing it. But my guess is the magic is there the same way for the person who performs it as those who listen. It's the same magic, isn't it?
 
 [01:00:24] Eric Burdon:  
-Well, maybe even more so. I mean, I always say that the space between the stage and the performer, if you take a photograph of it, a Polaroid photograph of it, and take the Polaroid slide out of the camera and look at what develops, see the audience, and you'll see the stage and the performance, and between them, nothing but space and light.
+Well, maybe even more so. I mean, I always say that the space between the stage and the performer, if you take a photograph of it, a Polaroid photograph of it, and take the Polaroid slide out of the camera and look at what develops, you'll see the audience, and you'll see the stage and the performance, and between them, nothing but space and light.
 
 [01:00:52] Art Bell:  
 Right.
@@ -1886,7 +1886,7 @@ Thank you.
 A Wildcard line, you're on the air with Eric Burdon. Good morning.
 
 [02:22:30] Caller 15:  
-It is such a pleasure to speak with both you. What a show, Mr. Burdon.
+It is such a pleasure to speak with both of you. What a show, Mr. Burdon.
 
 [02:22:34] Art Bell:  
 Thank you so much.
@@ -2009,7 +2009,7 @@ Oh, I'm in Providence, Rhode Island.
 Yeah. Okay.
 
 [02:31:35] Caller 16:  
-But about 20 years ago, I was in L.A. and I was in a situation, and I got stuck, and I was hitchhiking, and Eric stopped and was very nice and gracious and helped me out and gave me ride, and it's always been a, you know, it's a very unassuming. So I wanted to thank him for that.
+But about 20 years ago, I was in L.A. and I was in a situation, and I got stuck, and I was hitchhiking, and Eric stopped and was very nice and gracious and helped me out and gave me a ride, and it's always been a, you know, it's a very unassuming. So I wanted to thank him for that.
 
 [02:31:57] Art Bell:  
 You gave this guy a ride?
@@ -2027,7 +2027,7 @@ I don't know. Well, where were you? Where was it at the time? Do you remember?
 Yeah, it was. It was in L.A. Going down. I don't exactly remember where, the exact geography of it, but it was going down towards USC area, I guess. Or, but I don't know. I don't know. But I remember it was you and you were like really cool about you know you. It just you mentioned that you were in a band and I thought it was just a little band and said, you know, the Animals. The Animals! Oh my gosh! And-
 
 [02:32:38] Eric Burdon:  
-Can you remember what car was driving?
+Do you remember what car I was driving?
 
 [02:32:40] Caller 16:  
 Was it wasn't even that's the thing. It was like a really I don't you know like it wasn't like a rock star car or anything like that. It was. It was probably
@@ -2291,7 +2291,7 @@ Okay.
 My name's Jay. Yeah, Eric. I was wanting to ask you. I know you said earlier about blues music, how you was really influenced in that. Are you influenced in any kind of country music? Like
 
 [02:44:45] Eric Burdon:  
-Yeah, I love certain country. I love any kind of music. Well, the music that I'm listening to more than anything right now is what is called termed world beat. I love Gaelic music because it was the first music I listened to.
+Yeah, I love certain country. I love any kind of music. Well, the music that I'm listening to more than anything right now is what is called termed world beat. I love Gaelic music because it was the first music I ever listened to.
 
 [02:45:03] Caller 20 (Jay):  
 Scottish,
@@ -2315,7 +2315,7 @@ Thank you very much.
 You're welcome. And I think we might have time, maybe for. Well, you know what? Let's take a second and plug at least your new book. When your new book is out now.
 
 [02:46:14] Eric Burdon:  
-It's out now. It can ordered on Amazon. `Amazon.com`, or directly from Thunder's Mouth Press in New York, and also you can get information from my website, which is `EricBurdon.com`.
+It's out now. You can order it on Amazon. `Amazon.com`, or directly from Thunder's Mouth Press in New York, and also you can get information from my website, which is `EricBurdon.com`.
 
 [02:46:30] Art Bell:  
 Yeah, we've got all that. As a matter of fact, linked on my website right now, so that's an easy step for everybody. You, how do you feel about a, you know, after writing a book like that and then it's suddenly out there? And how do you feel about it?
@@ -2333,7 +2333,7 @@ I think so. Yeah. Yeah.
 Well, listen. God, what a pleasure it has been to have you here tonight. Unusual honor, and I hope all goes very well with your new lady and all you know with the new book and new music coming out. It's like starting all over again, again,
 
 [02:47:44] Eric Burdon:  
-Again, again, again. I appreciate it. I've really enjoyed listening to the program, even though I've been a part of it. I've enjoyed.
+Again, again, again. I appreciate it. I've really enjoyed listening to the program, even though I've been a part of it. I've really enjoyed.
 
 [02:47:55] Art Bell:  
 All right, my friend. Good night.
