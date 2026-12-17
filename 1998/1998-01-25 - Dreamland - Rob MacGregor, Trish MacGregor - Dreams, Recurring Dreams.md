@@ -143,7 +143,7 @@ That's it.
 Oh boy! All right. Lots of people would like to talk with you too, so here we go. First-time caller line. You're on the air with the MacGregors. Hi.
 
 [00:08:35] Caller 2:  
-Well, hello, Art. I'd like to say hello to the MacGregors as well. Hello. And I enjoy listening to Art's show. I've listened to it for quite a few years. Thank you. I was listening to the MacGregors talk about out-of-body experiences, and I think I had something similar to an out-of-body experience only while I was awake. I'm not quite sure, and they might be able to help me understand what it was that happened to me. This happened about a couple of years ago. I was helping a friend one Saturday morning do some lawn maintenance. We were cutting grass, and it was fairly mild. It was in the mid 80s, and it was about 10 o'clock in the morning. And I was up at one house mowing this yard, and he was down at another house mowing the yard. And we had just gotten started, and all of a sudden I began to feel kind of funny or just out of whack. And I continued mowing this person's yard, but yet at the same time, it felt like I was not there mowing the yard. I could like barely make out the sound of the mower. Wow. And I was cutting the grass, and everything looked kind of fuzzy. It looked like there was some sort of a darkness over the area, but yet I could still see the sun and stuff like that. I kept on mowing the yard. I finished it up about twenty minutes later, and as soon as I left the area where I was at, everything was like boom, back to normal, and the sound of the mower picked up. I heard all the animals and everything again, and I kind of felt disoriented after I came out of the area where I was at. And when I got down to my friend, where he was at the other house mowing, I asked him if he had anything funny happen to him or if he saw anything funny happen to him, and he said no, he didn't. And he asked me what was wrong, and I said I just had the strangest experience while I was cutting this one lady's yard, and I've asked a couple of people about it, and one person told me I might have had something like an interdimension thing happen to me. And that's a
+Well, hello, Art. I'd like to say hello to the MacGregors as well. Hello. And I enjoy listening to Art's show. I've listened to it for quite a few years. Thank you. I was listening to the MacGregors talk about out-of-body experiences, and I think I had something similar to an out-of-body experience only while I was awake. I'm not quite sure, and they might be able to help me understand what it was that happened to me. This happened about a couple of years ago. I was helping a friend one Saturday morning do some lawn maintenance. We were cutting grass, and it was fairly mild. It was in the mid 80s, and it was about 10 o'clock in the morning. And I was up at one house mowing this yard, and he was down at another house mowing the yard. And we had just gotten started, and all of a sudden I began to feel kind of funny or just out of whack. And I continued mowing this person's yard, but yet at the same time, it felt like I was not there mowing the yard. I could like barely make out the sound of the mower. Wow. And I was cutting the grass, and everything looked kind of fuzzy. It looked like there was some sort of a darkness over the area, but yet I could still see the sun and stuff like that. I kept on mowing the yard. I finished it up about twenty minutes later, and as soon as I left the area where I was at, everything was like boom, back to normal, and the sound of the mower picked up. I heard all the animals and everything again, and I kind of felt disoriented after I came out of the area where I was at. And when I got down to my friend, where he was at, at the other house mowing, I asked him if he had anything funny happen to him or if he saw anything funny happen to him, and he said no, he didn't. And he asked me what was wrong, and I said I just had the strangest experience while I was cutting this one lady's yard, and I've asked a couple of people about it, and one person told me I might have had something like an interdimension thing happen to me. And that's a
 
 [00:10:37] Art Bell:  
 That's really something. I've never heard of anything quite like that. What about you two?
@@ -275,7 +275,7 @@ Well, you know, according to Seth, all inventions begin
 With an idea.
 
 [00:17:41] Trish MacGregor:  
-With an idea, but he believes that they begin in a dream state. That basically all the civilizations that have existed first as a dream.
+With an idea, but he believes that they begin in a dream state. That basically all the civilizations that have existed, existed first as a dream.
 
 [00:17:52] Art Bell:  
 Well, what I'm suggesting is, if you could record a dream, if that technology were to become available, and I think that it could, then you could play back a dream, or you could, in effect, set a dream machine and have a dream at command, or set a timer, just like a VCR, set a timer to have a dream.
@@ -293,7 +293,7 @@ Hello, hi, Art.
 Hi,
 
 [00:18:26] Caller 5 (Joey):  
-This is Joey. I tell you that I have lost my sight within the last three years, and dreaming is one of the most true connections in the feeling of disconnection because I see so very well now in my dreams.
+This is Joey. I tell you that I have lost my sight within the last three years, and dreaming is one of the most true connections and the feeling of disconnection because I see so very well now in my dreams.
 
 [00:18:43] Art Bell:  
 Do you?
@@ -479,7 +479,7 @@ All right, all right. Well, let me tell the MacGregors about this. One night, I 
 That's interesting. Yeah, it is interesting. This brings us, Rob, to that thing we were talking about before, where you, where sometimes, quite often, I think, events in your waking life are things you can interpret like you might a dream.
 
 [00:31:05] Rob MacGregor:  
-In fact, something that happened to Carl Jung and Sigmund Freud as they were talking and actually in a heated argument about psychic dreams, the psychic abilities and dreams happen very similar to this. Jung was describing these dreams as being realistic, and Freud was dismissing them, and all of a sudden there was an explosion on Jung's bookcase, and they both looked up at this loud noise. And Jung and Freud got up and left, never mentioned it again. And it reminded me of
+In fact, something that happened to Carl Jung and Sigmund Freud as they were talking and actually in a heated argument about psychic dreams, the psychic abilities and dreams very similar to this. Jung was describing these dreams as being realistic, and Freud was dismissing them, and all of a sudden there was an explosion on Jung's bookcase, and they both looked up at this loud noise. And Jung and Freud got up and left, never mentioned it again. And it reminded me of
 
 [00:31:52] Trish MacGregor:  
 We had an experience similar to this. Right for about four months, one we had these like shelves in our closet, and the shelves would periodically fall. I mean, it was like a big crash in the middle of the night.
@@ -602,7 +602,7 @@ Let me just mention, there was a psychiatrist named Judith Orloff. I think I men
 Uh huh.
 
 [00:38:02] Trish MacGregor:  
-And she talks in there about a dream that she actually recovered through regression. Uh huh. And in the dream, she her she was in utero. Her mother was five months pregnant with her and was going to have surgery for fibroid tumors. Uh huh. And while the surgery was going on, she, as a fetus, saw herself going to a farmhouse, and out in front of that farmhouse was a blonde woman, her husband, and two teenage sons. And she felt very strongly that this was her actual family, and that this family, she said, was with her throughout her mother's pregnancy. And I'm wondering, there were just some elements of your the way you described your husband's dream that this could be something similar that these two presences might have been people who had you know entities or whatever that had accompanied him from before birth, you know, up until he was a young you know what maybe went through puberty or something.
+And she talks in there about a dream that she actually recovered through regression. Uh huh. And in the dream, she her she was in utero. Her mother was five months pregnant with her and was going to have surgery for fibroid tumors. Uh huh. And while the surgery was going on, she, as a fetus, saw herself going to a farmhouse, and out in front of that farmhouse was a blonde woman, her husband, and two teenage sons. And she felt very strongly that this was her actual family, and that this family, she said, was with her throughout her mother's pregnancy. And I'm wondering, there were just some elements of your, the way you described your husband's dream, if this could be something similar that these two presences might have been people who had you know entities or whatever that had accompanied him from before birth, you know, up until he was a young you know what maybe went through puberty or something.
 
 [00:38:59] Caller 11:  
 Uh huh. Well, his mom died when he was ten. I mean, that could be
@@ -626,7 +626,7 @@ Has he had this dream since he was young? I mean, has it continued?
 I'm not sure if he has or not. He said he's had it like reoccurring dream about it.
 
 [00:39:37] Art Bell:  
-Why do we have recurring dreams? Is it because we're trying to something is trying to get worked out, or something needs to be worked out? Why do we have recurring dreams?
+Why do we have recurring dreams? Is it because we're trying to... something is trying to get worked out? Something needs to be worked out? Why do we have recurring dreams?
 
 [00:39:49] Trish MacGregor:  
 I think there are a lot of reasons. You know, I mean, I think it can be, you know, something that needs to be worked out. Certainly, that's on a, you know, on a basic level. But also, it could be that some type of memory, some type of cellular memory or past life memory, is trying to come through at a particular point in our life where we need that knowledge.
