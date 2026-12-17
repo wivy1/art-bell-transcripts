@@ -1103,19 +1103,16 @@ I'm glad you brought that up, Art, because here's where I think we're approachin
 It certainly would.
 
 [02:39:30] Douglas Mulhall:  
-And one of the results might be a liberation of these very inexpensive energy technologies. And that's why I say that we may rapidly move from having a scarcity of energy or the wrong kind of energy to having an overabundance of energy and an overabundance of materials that are created by these very cheap machines. And even
+And one of the results might be a liberation of these very inexpensive energy technologies. And that's why I say that we may rapidly move from having a scarcity of energy or the wrong kind of energy to having an overabundance of energy and an overabundance of materials that are created by these very cheap machines. And even today
 
 [02:39:54] Art Bell:  
-Today, we might Douglas, but where's my robot?
+We might, Douglas, but where's my robot?
 
 [02:39:58] Douglas Mulhall:  
 Well, your robot is sitting in Sony's store right now. If you go into any Sony store, you'll find
 
 [02:40:04] Art Bell:  
-I know.
-
-[02:40:04] Caller 2:  
-I know.
+I know. I know.
 
 [02:40:04] Douglas Mulhall:  
 AIBO the robot.
@@ -1127,7 +1124,7 @@ I know.
 And
 
 [02:40:07] Art Bell:  
-I know, but I I meant the the predicted. You know what I meant.
+I know, but I meant the predicted. You know what I meant.
 
 [02:40:11] Douglas Mulhall:  
 And I think that that day is rapidly coming, Art, and I also believe that the robots are around us everywhere. They just don't have hands, legs, and feet. They are here.
@@ -1135,26 +1132,35 @@ And I think that that day is rapidly coming, Art, and I also believe that the ro
 [02:40:22] Art Bell:  
 Okay. All right. All right. Look, a lot of people want to talk to you, so we've got very little time. First time caller line, you're on the air with Douglas Mulhall. Hi.
 
-[02:40:30] Caller 3:  
-Oh, hey there, Douglas. Hello, Art. Hi. Hi. I had a couple of questions. My first one is, Douglas, I had a question. Is it true? This is what I heard. Is it true that only humans use 10 of their brain?
+[02:40:30] Caller 2:  
+Oh, hey there, Douglas. Hello, Art. Hi. Hi. I had a couple of questions. My first one is, Douglas, I had a question. Is it true? This is what I heard. Is it true that only humans use 10% of their brain?
 
-[02:40:45] Caller 3:  
-What do you think about that? Well, first of all, I'm not a psychologist or a neurologist, but there are a lot of theories floating around. I think supported by a lot of evidence that we certainly don't use all of our brain capacity. And I think that's a good point that you have brought up because one of the arguments that is made by neurologists today is that we could use drugs and nanobots and neural connectivity to enhance the capacity of the human brain, and that is one of the ways that superhuman intelligence may evolve. So that's that's an excellent point that you brought up.
+[02:40:45] Caller 2:  
+What do you think about that?
+
+[02:40:47] Douglas Mulhall:  
+Well, first of all, I'm not a psychologist or a neurologist, but there are a lot of theories floating around. I think supported by a lot of evidence that we certainly don't use all of our brain capacity. And I think that's a good point that you have brought up because one of the arguments that is made by neurologists today is that we could use drugs and nanobots and neural connectivity to enhance the capacity of the human brain, and that is one of the ways that superhuman intelligence may evolve. So that's an excellent point that you brought up.
 
 [02:41:26] Art Bell:  
-And and your next question?
+And your next question?
 
-[02:41:27] Caller 3:  
-Oh, my next question is, Douglas, have you ever heard? Do you know what suggestopedia is? I'm sorry, it's called a suggestopedia.
+[02:41:27] Caller 2:  
+Oh, my next question is, Douglas, have you ever heard? Do you know what suggestopedia is?
+
+[02:41:32] Douglas Mulhall:  
+I'm sorry?
+
+[02:41:34] Caller 2:  
+It's called a suggestopedia.
 
 [02:41:36] Douglas Mulhall:  
 Never heard of it.
 
-[02:41:37] Caller 3:  
-Okay, well, it's this book I'm reading. It's called Super Learning, and this this person who wrote it, they're saying suggestopedia. If you do it, you can make like you can increase fifty percent of your memory. Like you can.
+[02:41:37] Caller 2:  
+Okay, well, it's this book I'm reading. It's called Super Learning, and this person who wrote it, they're saying suggestopedia. If you do it, you can make like you can increase 50% of your memory. Like you can.
 
 [02:41:47] Art Bell:  
-Oh yes, okay. I I think I know what he's talking about. There there are these various disciplines that will allow you to read ten or twenty or thirty or a hundred times faster, or remember things that you cannot remember otherwise with certain disciplines. In other words, other ways to increase your your memory capacity, that sort of thing.
+Oh yes, okay. I think I know what he's talking about. There are these various disciplines that will allow you to read ten or twenty or thirty or a hundred times faster, or remember things that you cannot remember otherwise with certain disciplines. In other words, other ways to increase your memory capacity, that sort of thing.
 
 [02:42:12] Douglas Mulhall:  
 Yeah, and as we learn more about the human brain, we may be able to leapfrog from those methodologies into other methodologies that are enhanced by the methods we talked about earlier.
@@ -1168,7 +1174,7 @@ Yeah, and again, nanotechnology doesn't come from nowhere. It's it comes from a 
 [02:42:39] Art Bell:  
 Kind of like the Krell learning machine, for example. Oh, wild card line. You're on the air. Hello.
 
-[02:42:46] Caller 4:  
+[02:42:46] Caller 3:  
 Oh, hi. You were talking about calcification, and I think you said nanobacteria or something that are causing problems like that, and that it may be eliminated. This this may be a you know a cure found for it. Do you think there really will be, or if so, when?
 
 [02:43:07] Douglas Mulhall:  
@@ -1177,25 +1183,25 @@ I think you should go to the Nanobac Labs website and read about it because they
 [02:43:43] Art Bell:  
 All right, East of the Rockies, you're on the air with Douglas Mulhall. Hi.
 
-[02:43:48] Caller 5 (Robert):  
+[02:43:48] Caller 4 (Robert):  
 Hello. Yes, Art.
 
 [02:43:49] Art Bell:  
 Yes.
 
-[02:43:50] Caller 5 (Robert):  
+[02:43:50] Caller 4 (Robert):  
 Oh, I'm sorry. He didn't say east. I didn't catch that. This is Robert from Jacksonville, Florida. Listen to you on WOKV.
 
 [02:43:56] Art Bell:  
 Yes, sir.
 
-[02:43:57] Caller 5 (Robert):  
+[02:43:57] Caller 4 (Robert):  
 I like to preface my statement by first of all, I am totally blind. I lost both natural eyes in an automobile accident 36 years ago, and I've always, when I started hearing about nanotechnology and genetic engineering and that type of stuff, My prediction is, hopefully, within a hundred years of man has not destroyed ourselves, that situations like myself, or people with spinal cord, and these type of disabilities will no longer be in existence. But I'm also curious, myself. Being, I am now just turned sixty-two, and I'm wondering myself, is there some way that I might be able to contribute to a leap forward by being a human guinea pig for genetic engineering?
 
 [02:44:47] Art Bell:  
 All right.
 
-[02:44:47] Caller 5 (Robert):  
+[02:44:47] Caller 4 (Robert):  
 Is it possible to grow eyes back again, or something like?
 
 [02:44:50] Art Bell:  
@@ -1219,7 +1225,7 @@ That would be the path you can follow, but I would suggest to do or have someone
 [02:46:32] Art Bell:  
 All right, west of the Rockies, you're on the air with Douglas Mulhall.
 
-[02:46:36] Caller 6:  
+[02:46:36] Caller 5:  
 Hello.
 
 [02:46:37] Unknown Speaker 3:  
@@ -1228,25 +1234,25 @@ Hello.
 [02:46:37] Art Bell:  
 Yes, sir.
 
-[02:46:38] Caller 6:  
+[02:46:38] Caller 5:  
 I have a couple of questions. First, do you think that the Amish, that the some of the new environmental groups, such as the WFF, might actually be the Amish of the 21st century, and that their political solutions, like the Kyoto Treaty and so forth, are actually going to paralyze our ability to be able to respond to the changes that have taken place?
 
 [02:47:01] Douglas Mulhall:  
 My concern is there's a major conference being held in Johannesburg, the 10-year anniversary, and it's called the World Sustainability Summit. And my concern is that we're not looking enough at these new technologies and new solutions, and there is a danger not that these organizations will be the Amish and somehow block things, but that they will not reach their full potential in helping us to understand our relationship with the ecology until the environmental movement learns more about how these technologies work, and that is what I would encourage them to do.
 
-[02:47:38] Caller 6:  
+[02:47:38] Caller 5:  
 That's exactly the way I feel.
 
 [02:47:40] Art Bell:  
 All right, sir. Appreciate the pat.
 
-[02:47:42] Caller 6:  
+[02:47:42] Caller 5:  
 One other question, though, with respect to artificial intelligence.
 
 [02:47:45] Art Bell:  
 Yes.
 
-[02:47:47] Caller 6:  
+[02:47:47] Caller 5:  
 One of the most important things, of course, is going to be the establishment, development, reliability of a strict moral code. How important is that going to be?
 
 [02:47:56] Douglas Mulhall:  
@@ -1261,13 +1267,13 @@ Yeah, and I think that's a great point, and I think that that's why it it it wil
 [02:49:25] Art Bell:  
 That'd be my bet. I'd I'd be laying my money on that one. First time caller line, you're on the air with Douglas Mulhall. Hi.
 
-[02:49:32] Caller 7:  
+[02:49:32] Caller 6:  
 Hello, Art. Hello, honored guest. I've been trying to call you for years and years, and I used to listen to you back in ' 92 up in Anchorage, Alaska. I'm currently in Crivitz, Wisconsin.
 
 [02:49:44] Art Bell:  
 Yes, sir.
 
-[02:49:45] Caller 7:  
+[02:49:45] Caller 6:  
 And I grew up with reading science fiction and watching science fiction programs, and my poison of choice when it came to science fiction has always been Star Trek: Next Generation and the continuing stories thereon. And one of the things that they really focused on was nanite technology, and the fact that it's getting to the point now where we can actually see it possibly happening is really exciting. My question for the guest is: Does he really believe that these things will be possible? I mean, I I know he's he's saying this, but does he really really believe this and deep inside?
 
 [02:50:24] Art Bell:  
@@ -1288,7 +1294,7 @@ And so the answer is I don't know, but I do know that we again need to start ask
 [02:51:36] Art Bell:  
 Sometimes I don't know is an okay answer. One more wild card line. You're on the air with Douglas Mulhall. Hello.
 
-[02:51:42] Caller 8:  
+[02:51:42] Caller 7:  
 Yes, Doug. This I'm calling from Omaha, Nebraska. Here with STRATCOM, and what will be the new Space Command will be moving in here too. So I've heard. Yeah, we're going to be shooting at at Arts Rocks, I guess. Anyway, my question was: Are you aware of, or did you include it in your book about the optical neural nets that we're working on to use? We're using it for cryptography, but I was wondering if you were aware of them.
 
 [02:52:09] Douglas Mulhall:  
