@@ -293,7 +293,7 @@ Well, I know, but the thing is, you'll find that stories that appear in the non-
 That's a very good point.
 
 [00:18:47] Whitley Strieber:  
-But you know, we're reading these, and we one of the great things about a system news gathering system like we have on our website is that you know there's volunteers all over the world speaking every language, reading every newspaper.
+But you know, we're reading these, and we one of the great things about a system, a news-gathering system like we have on our website is that you know there's volunteers all over the world speaking every language, reading every newspaper.
 
 [00:19:02] Art Bell:  
 Yeah, and again, yeah, and again, like
@@ -818,7 +818,7 @@ Not really. We actually have some friends that have at the house up on South Mou
 Oh yes.
 
 [01:07:18] Richard C. Hoagland:  
-It's about the same size as our friend Cydonia seen from the fort or one of those other things that we talk about.
+It's about the same size as our friend at Cydonia seen from the fort or one of those other things that we talk about.
 
 [01:07:24] Art Bell:  
 One of the downsides to your move, I understand, was that you moved into an essentially a radio blackout zone. Oh my God! In other words, you're not Edgewood is not far from Albuquerque. It's just across the Sandia Mountains. You got 770 with 50,000 watts.
@@ -992,7 +992,7 @@ My dear colleague in crime.
 That was really good.
 
 [01:12:33] Richard C. Hoagland:  
-It was superb. I cannot, you know, he has an engineer's diligence and a poet's imagination. And when you read the article, you'll see why he titled it that, because these guys at NASA, after they took this picture, which we're going to discuss, you know, the next few hours,
+It was superb. I cannot, you know, he has an engineer's diligence and a poet's imagination. And when you read the article, you'll see why he titled it that, because these guys at NASA, after they took this picture, which we're going to discuss, you know, in the next few hours,
 
 [01:12:50] Art Bell:  
 Right?
@@ -1136,7 +1136,7 @@ He was like a 90-pound weakling.
 Yeah, it's a big giant story. He did what the Egyptians did. He did what the Egyptians did. He did the impossible.
 
 [01:20:54] Richard C. Hoagland:  
-He did the impossible. There was a story and wasn't one of the booklets they give out that when he was moving it from one site to another, which is a very important point, because the geometry and the location on the terrestrial grid is important.
+He did the impossible. There was a story in one of the booklets they give out that when he was moving it from one site to another, which is a very important point, because the geometry and the location on the terrestrial grid is important.
 
 [01:21:08] Art Bell:  
 Why did he have to move it, Richard? Ah,
@@ -2516,7 +2516,7 @@ Yes,
 The atmosphere on Mars is one hundredth of the density of the air that you and I are breathing.
 
 [02:48:54] Art Bell:  
-Yeah, but they seem to get enough dust in the air to show up on very handily even on home telescopes. So
+Yeah, but they seem to get enough dust in the air to show up very handily even on home telescopes. So
 
 [02:49:01] Richard C. Hoagland:  
 Oh yeah, but it's very fine dust. It's not heavy stuff. It's not like sand.
