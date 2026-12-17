@@ -1960,7 +1960,7 @@ Actually, we did find a headstone there in the cemetery that we recorded that
 Alma Berg, I remember the name. Okay, we've got to move here. We've been slow. Eleven.
 
 [02:12:53] Brendan Cook:  
-All right. Now this was recorded in the courtyard of the Rawlins prison. And on this clip, I was asking the prison director that was walking around with us if the inmates were ever tortured here, because we found that a lot of the prisons we've been to that the inmates were tortured, you know, frequently when back in the day when it was a territorial prison. And you're going to hear her say, "We know that there was a dungeon here." And then she asks us, "Have you guys ever read the diary we sell called Sweet Smell of Sagebrush?" And then I'm going to say no. And then she continues saying, "Well, the sweet smell of sagebrush is Stanley Hudson, and he was here." And at this point, you're going to hear the beginning of two screams, and it sounds like it's in the background and it's behind her talking.
+All right. Now this was recorded in the courtyard of the Rawlins prison. And on this clip, I was asking the prison director that was walking around with us if the inmates were ever tortured here, because we found that a lot of the prisons we've been to that the inmates were tortured, you know, frequently when back in the day when it was a territorial prison. And you're going to hear her say, "We know that there was a dungeon here." And then she asks us, "Have you guys ever read the diary we sell called Sweet Smell of Sagebrush?" And then I'm going to say, "No." And then she continues saying, "Well, the Sweet Smell of Sagebrush is Stanley Hudson, and he was here." And at this point, you're going to hear the beginning of two screams, and it sounds like it's in the background and it's behind her talking.
 
 [02:13:45] Art Bell:  
 Huh.
@@ -1978,7 +1978,7 @@ Yeah. More, much more frequently than we would like. A lot.
 Here it is, folks.
 
 [02:14:03] Rawlins prison field recording:  
-We know that there was a dungeon. Have you guys ever read that diary, The Sweet Smell of Sagebrush? No. The Sweet Smell of Sagebrush is Stanley Hudson, who's here four different times, and he talks about the dungeon, so we know that there was a dungeon. He was an inmate. Yeah. Okay. Four times. Four different times. And he talks about the dungeon, so we know that. Four different times. And he talks about the dungeon.
+We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush? No. Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon, so we know that there was a dungeon. He was an inmate? Yeah. Okay. Four times. Four different times. And he talks about the dungeon, so we know that. Four different times. And he talks about the dungeon.
 
 [02:14:28] Art Bell:  
 Oh my God, that's awful. That's absolutely awful. That's a. That is a tortured scream. That's like somebody getting whipped.
@@ -1987,16 +1987,16 @@ Oh my God, that's awful. That's absolutely awful. That's a. That is a tortured s
 Yes.
 
 [02:14:38] Art Bell:  
-Now the sagebrush, the sweet smell of sagebrush, again referred to.
+Now the sagebrush, The Sweet Smell of Sagebrush, again referred to a book.
 
 [02:14:44] Brendan Cook:  
-A book. It was a book. It was actually a diary of one of the inmates, and as you hear in the clip, he was incarcerated there four separate times. So he wasn't the smartest of inmates, but he did write about the dungeon. We had later read excerpts from the book. After we heard about this,
+It was a book. It was actually a diary of one of the inmates, and as you hear in the clip, he was incarcerated there four separate times. So he wasn't the smartest of inmates, but he did write about the dungeon. We had later read excerpts from the book after we heard about this.
 
 [02:15:02] Art Bell:  
 Boy, you really brought it on tonight. Here it is again.
 
 [02:15:05] Rawlins prison field recording:  
-We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush? No. Oh, Sweet Smell of Sagebrush is Stanley Hudson. We hear four different times, and he talks about the dungeon. So we know that there was a dungeon. He was an inmate. Yeah. Okay. Four times. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
+We know that there was a dungeon. Have you guys ever read that diary we sell, Sweet Smell of Sagebrush? No. Well, Sweet Smell of Sagebrush is Stanley Hudson. He was here four different times, and he talks about the dungeon. So we know that there was a dungeon. He was an inmate? Yeah. Okay. Four times. Four different times, and he talks about the dungeon. So we know that. Four different times, and he talks about the dungeon. So we know that.
 
 [02:15:32] Art Bell:  
 I had, you know, I just had to turn my mic off. That, that, otherwise I can't resist saying something. That was horrible. Yeah. That was horrible.
