@@ -23,10 +23,10 @@ I guess the way to begin is to begin, and that is to go back and find out how yo
 Back in 1976, and the Massachusetts MUFON group was looking for a good close encounter of the fourth kind to look into, and Dr. J. Allen Hynek, who was chief scientific consultant to the Air Force's Sign, Grudge, and Blue Book, forwarded Betty's letter to us. We sent an investigator to talk to Betty to see what kind of a person she was, and then instigated an investigation that lasted between 1977 and 1978, and resulted in a three-volume, 528-page report for peer review. Betty, of course, was abducted from her home on January 25, 1967, and underwent a remarkable abduction experience, which is paralleled by you know many other cases since then.
 
 [00:01:31] Art Bell:  
-What I'm if I might back up a little bit, when you go and you investigate a case like this or any other, what kind of questions do you ask? Have you learned to ask certain key questions that will help you determine fairly quickly what you've got on your hands? I
+What I'm if I might back up a little bit, when you go and you investigate a case like this or any other, what kind of questions do you ask? Have you learned to ask certain key questions that will help you determine fairly quickly what you've got on your hands?
 
 [00:01:46] Raymond E. Fowler:  
-Guess the first thing we did was do a character reference check on on Betty to see if you know she was of good repute, and that rubbed out very well. Had her fill out forms and interrogated her as regarding how much she could remember. Basically, all she could remember consciously and her father could remember was she was in the kitchen and her children and parents were in the living room and a bright orange reddish orange light flashed through the pantry window, and the lights began blinking off and on, and then went out. And Betty's father rushed in to see what had happened, and he went to the pantry window and saw a bright light out in the field, and then saw these strange creatures coming toward the house. They really weren't walking; they were sort of floating up and down. They stopped at the window and looked at him, and that's the only thing he could remember. And then they came right through the wall, through the door, and put Betty's family into a state, I guess, for want of a better term, suspended animation, and convinced her to come with them out to a craft that was in the field, which she did. They floated up into the craft, and the smaller craft went up and entered a larger craft. And she was given the typical physical examination, etc. She, we put her under hypnosis. Her daughter under hypnosis. Her father didn't want anything to do with it, but they both relived complementary accounts of what had happened. 
+I guess the first thing we did was do a character reference check on on Betty to see if you know she was of good repute, and that rubbed out very well. Had her fill out forms and interrogated her as regarding how much she could remember. Basically, all she could remember consciously and her father could remember was she was in the kitchen and her children and parents were in the living room and a bright orange reddish orange light flashed through the pantry window, and the lights began blinking off and on, and then went out. And Betty's father rushed in to see what had happened, and he went to the pantry window and saw a bright light out in the field, and then saw these strange creatures coming toward the house. They really weren't walking; they were sort of floating up and down. They stopped at the window and looked at him, and that's the only thing he could remember. And then they came right through the wall, through the door, and put Betty's family into a state, I guess, for want of a better term, suspended animation, and convinced her to come with them out to a craft that was in the field, which she did. They floated up into the craft, and the smaller craft went up and entered a larger craft. And she was given the typical physical examination, etc. She, we put her under hypnosis. Her daughter under hypnosis. Her father didn't want anything to do with it, but they both relived complementary accounts of what had happened. 
 
 We were interested in having her sit down with a psychiatrist and have a psychiatric evaluation. Which she did. She volunteered it actually. She is a very devout fundamentalist Christian, and this was no part of her belief system. And she thought she was going crazy when these memories surfaced. so she actually asked if we could do this. And of course, we were pleased because we were embarrassed to ask her if she would like to sit down with someone like that. And she passed flying colors, and she also took a lie detector test as did her daughter. When all is said and done, we were convinced at least that she and her daughter believed that this had happened to her. And of course, since then, many of the abduction experiences that have been reported parallel many aspects of of her account. This was just the beginning, though. We found that she had had abduction experiences way back in childhood. As we continued to probe her background, So there was a, as you said, there were four books based on four what I call phase investigations between 1977 and 1994, and basically records her experiences.
 
@@ -55,10 +55,10 @@ Well, that's the problem with television, Ray. Is that you can even take somethi
 Right.
 
 [00:10:00] Art Bell:  
-That's the ability of the cutting room floor. All right. Well, you did. You've done four books now. Yeah,
+That's the ability of the cutting room floor. All right. Well, you did. You've done four books now.
 
 [00:10:06] Raymond E. Fowler:  
-Nine books actually,
+Yeah, nine books actually.
 
 [00:10:07] Art Bell:  
 But not on Luca. Right. And my question is, with what you've told me about her experience thus far, it that's a lot of material. That's a lot of material. So apparently the follow up books then looked further into her background from that first incident.
@@ -135,22 +135,16 @@ Oh, Ray, there was an article in the New Yorker magazine last month that said sp
 Yeah, and you have that global warming, warming reducing the amount of plankton. For example, plankton is at the lower end of the food chain for all living things. You get radiation from ozone layer disruption. You can go on and on and on and on. You would think that we wouldn't have to be told, but if there is a symbiotic connection between them and us, and there is some prime directive where which we have, NASA has, that we were to meet other life forms, if they have some prime directive where they only can do this or that.
 
 [00:26:00] Art Bell:  
-That's a good
+That's a good point.
 
 [00:26:00] Raymond E. Fowler:  
-Point. I don't know. As a UFO investigator, I'm a reporter, and I report. And I this is the first book that I really speculated anything like this, and I never thought I would get to the point where I'd even consider something like this, but it's gotten all fit together. And and again, I insist in the book and the if I talk to people, it's based on a what if premise. If OBEs and NDEs and OBE abductions are real, valid experiences, and the reports coming from abductees are real, then this is what you come up with. Is not what I wanted to come up with, but this is what I come up with.
+I don't know. As a UFO investigator, I'm a reporter, and I report. And I this is the first book that I really speculated anything like this, and I never thought I would get to the point where I'd even consider something like this, but it's gotten all fit together. And and again, I insist in the book and the if I talk to people, it's based on a what if premise. If OBEs and NDEs and OBE abductions are real, valid experiences, and the reports coming from abductees are real, then this is what you come up with. Is not what I wanted to come up with, but this is what I come up with.
 
 [00:26:49] Art Bell:  
-How have your colleagues greeted your latest effort? Been very
+How have your colleagues greeted your latest effort?
 
 [00:26:54] Raymond E. Fowler:  
-Silent. The people who
-
-[00:26:57] Art Bell:  
-The
-
-[00:26:58] Raymond E. Fowler:  
-People who are involved in NDE research, I think are pleased. Dr. Kenneth Ring, for example, is very pleased, and he's sort of the father of NDE research. The Dr. Hynek of NDE research,
+They've been very silent. The people who are involved in NDE research, I think are pleased. Dr. Kenneth Ring, for example, is very pleased, and he's sort of the father of NDE research. The Dr. Hynek of NDE research,
 
 [00:27:13] Art Bell:  
 Sure.
@@ -198,13 +192,13 @@ Well, I'm hoping, I'm hoping that that people within UFO research know me and fo
 Yes, of course. Yeah, you're very much out on the edge. On the fringe. Yeah, with the fringe. And as you say, your colleagues are at the moment silent. Do you think they are just absorbing what you have said, or afraid to comment on it? Period.
 
 [00:34:58] Raymond E. Fowler:  
-Really don't know. I'm just glad that the director of abduction research from MUFON on the board of directors with me put a nice blurb in my book and was complimentary, and I thought that was good because he was chosen for that position because of his prestige in that that in the area of abduction research. So, and then you have on the other end of the spectrum the the Dr. Hynek of NDE research approving the work too. So, but I've been in this so long, and and I really don't I really don't care about reputation as long as I'm trying to do what I feel is honest and objective work, no matter where it leads. So people can think what they think. Now I'm I'm 62 and who cares? I
+Really don't know. I'm just glad that the director of abduction research from MUFON on the board of directors with me put a nice blurb in my book and was complimentary, and I thought that was good because he was chosen for that position because of his prestige in that that in the area of abduction research. So, and then you have on the other end of the spectrum the the Dr. Hynek of NDE research approving the work too. So, but I've been in this so long, and and I really don't I really don't care about reputation as long as I'm trying to do what I feel is honest and objective work, no matter where it leads. So people can think what they think. Now I'm 62 and who cares?
 
 [00:35:49] Art Bell:  
-Know that that's a nice thing. But getting a little older, isn't it? I know it's older. Get I'm the same way. I'm almost to the point where I'm going to say what I want on the air. To hell with it. So I'm glad you're there, and I look forward to following your work. And as you know, we're going to talk with Betty, Betty Luca, next.
+I know. That's the nice thing about getting a little older, isn't it? I know it's older. Get- I'm the same way. I'm almost to the point where I'm going to say what I want on the air. To hell with it. So I'm glad you're there, and I look forward to following your work. And as you know, we're going to talk with Betty Luca next.
 
 [00:36:06] Raymond E. Fowler:  
-Right. And give them my regards. And next year we'll have the Andreasson Legacy, which we'll try to put more of this together.
+Right. And give her my regards. And next year we'll have the Andreasson Legacy, which we'll try to put more of this together.
 
 [00:36:12] Art Bell:  
 Wonderful. I really appreciate you having come on the show. I know how busy you are, Raymond Fowler. Thank you. Well,
@@ -361,11 +355,8 @@ I know. Yes. There's a New Yorker magazine article, as I told Raymond, suggestin
 [00:48:06] Betty Andreasson Luca:  
 Mm-hmm. And we see all the problems with the different viruses that is just running rampant, and so forth. So, I mean, there is so much that is involved here. Also, the the chemicals that have been used on our our produce and everything, the ground is saturated by it, and that can be picked up in the DNA of of the people from all over the world. It shows that this. What happens is the chemicals break down to estrogen, and it's causing a problem and possibly sterility in in certain people.
 
-[00:48:44] Unknown Speaker 3:  
-Or
-
 [00:48:46] Art Bell:  
-Perhaps in many people, that then may account for the. I'm always looking at motivation. Everybody tries to figure out what it is they're doing. Perhaps these experiments are designed to simply monitor the degree of deterioration in in us. Could that be?
+Or perhaps in many people, that then may account for the. I'm always looking at motivation. Everybody tries to figure out what it is they're doing. Perhaps these experiments are designed to simply monitor the degree of deterioration in in us. Could that be?
 
 [00:49:06] Betty Andreasson Luca:  
 Yes, that's quite possible. The the biopsies that are often like scars, often seen on abductees. It may be that they are checking what is going on in our system due to pollution and and nuclear waste being emptied in the water or air.
@@ -435,7 +426,7 @@ Okay. I have one question regarding Project HAARP. Now they're playing with the 
 [00:59:13] Art Bell:  
 I I have no idea. We spent a lot of time on that exact question Saturday morning, and I have absolutely no idea. It's not just there either. We're experimenting genetically. We're experiment. For example, there was in San Francisco recently announced after the fact a young man with AIDS was given a baboon's immune system. They tried to anyway,
 
-[00:59:38] Unknown Speaker 4:  
+[00:59:38] Unknown Speaker 3:  
 And
 
 [00:59:38] Art Bell:  
@@ -541,13 +532,10 @@ Well, a lot of people are feeling the year 2000, but I I don't feel that. I feel
 Well, we certainly have been having strange weather. You moved from Connecticut to Virginia, and I'm sure Virginia this year probably feels like Connecticut.
 
 [01:08:24] Betty Andreasson Luca:  
-It does this year. I think we took it
-
-[01:08:29] Unknown Speaker 5:  
-With us. Exactly.
+It does this year. I think we took it with us.
 
 [01:08:29] Bob Luca:  
-We need to go further south or west.
+Exactly. We need to go further south or west.
 
 [01:08:32] Art Bell:  
 Well, you'd have you'd have to go away because they had freeze well down into Florida.
@@ -665,13 +653,13 @@ Yeah, and it's like so many things that our government does. I really am am not 
 Remarkable. I know you've got a report. Does the length lend itself to doing it before the bottom of the hour?
 
 [01:21:19] Linda Moulton Howe:  
-Well, let's see here. Twelve eighteen. I tell you what, I'll do. No,
+Well, let's see here. Twelve eighteen. I tell you what, I'll do.
 
 [01:21:24] Art Bell:  
-Let's
+No, let's do that.
 
 [01:21:24] Linda Moulton Howe:  
-Do that. I can give you some news updates, and then when we come back, yes, I will share with you a rather remarkable story.
+I can give you some news updates, and then when we come back, yes, I will share with you a rather remarkable story.
 
 [01:21:31] Art Bell:  
 All right, all right. That whatever you've got in term in terms of news, we can use.
@@ -693,10 +681,10 @@ Yeah, this is really bizarre, and it gets even stranger. Outside, four rabbits i
 
 Well, photographer Eddie Conde told me that back in November, in a city called Vega Baja, northwest of San Juan, a seven-year-old girl was standing in the front yard of her house when she saw what she called a flying saucer in the sky. And then she said she saw a red light come out of it, and it struck her arm, causing pain. Conde interviewed the family and said the little girl still has bumps on her arm where she said the light hurt her skin. The next day, fourteen of the family's chickens were all found dead with puncture wounds. 
 
-Everyone in Puerto Rico is asking the same question that I and others have asked for a long time: who or what is killing and mutilating animals on this planet and why? And what is this chupacabras creature that some people have seen up close and personal? And it doesn't really fit much of anything, as much as I've tried to match it up to primates that exist. Primate monkeys have tails, except for the chimps. But this doesn't seem to sound like a chimp. It has wraparound eyes that one woman eight feet away said looked like solid, dark gray, jello, very liquidy and wet looking, big wrap around eyes, and
+Everyone in Puerto Rico is asking the same question that I and others have asked for a long time: who or what is killing and mutilating animals on this planet and why? And what is this chupacabras creature that some people have seen up close and personal? And it doesn't really fit much of anything, as much as I've tried to match it up to primates that exist. Primate monkeys have tails, except for the chimps. But this doesn't seem to sound like a chimp. It has wraparound eyes that one woman eight feet away said looked like solid, dark gray, jello, very liquidy and wet looking, big wraparound eyes.
 
 [01:24:48] Linda Moulton Howe:  
-That's not a chimp. And
+And that's not a chimp. And-
 
 [01:24:51] Art Bell:  
 Linda, what do the have there been postmortems on these chickens? Autopsies, looking into any chemical, any chemical anything induced or blood taken out, or what do we know?
@@ -744,12 +732,10 @@ Yes, and the Department of Agriculture has put out its own request to certain pe
 Right.
 
 [01:29:20] Linda Moulton Howe:  
-Those people are in the same situation that I and others who try to do our work on our own, and we are not officially funded, quote unquote, by a legislature or a government to do it. They're in the same position, and they do the best they can. And that's where we really do need some kind of a more organized and financed effort to, to stake out almost on that island and see what more we can learn. All
+Those people are in the same situation that I and others who try to do our work on our own, and we are not officially funded, quote unquote, by a legislature or a government to do it. They're in the same position, and they do the best they can. And that's where we really do need some kind of a more organized and financed effort to stake out almost on that island and see what more we can learn.
 
 [01:29:49] Art Bell:  
-Right,
-
-Linda. We got we got a pause right there. It's a good place to hold it. Linda Moulton Howe is our guest. Back in a moment. still thinking about parakeet legs. That one bothered me.
+All right, Linda. We've got to pause right there. It's a good place to hold it. Linda Moulton Howe is our guest. Back in a moment. Still thinking about parakeet legs. That one bothered me.
 
 [01:30:04] Linda Moulton Howe:  
 I know it bothers me too. And if the story that we might be dealing with beings coming from a future timeline who have a serious survival problem, and they've come back to gather genetic material from this planet to watch over this planet, whatever the scenario, then it's possible that everything that is happening is for a good and better reason than we can imagine.
@@ -768,85 +754,80 @@ Absolutely.
 [01:31:41] Linda Moulton Howe:  
 And this appears to be part of this phenomena, which always stunned, confuses, and completely disorients humans at the time. And later they realize that in this case with this man, that these beings did something to frighten this man, perhaps to keep him away from them. But he was not hurt. Now the man prefers to remain anonymous, but gave me permission to replay excerpts of our conversation on Dreamland. Excellent. 
 
-His story began around three o'clock in the afternoon, when he was cutting underbrush from the swampy forest behind his house, from nowhere a small being appeared, dressed in a sparkly metallic blue bodysuit. The eyewitness thought that the being looked like a four foot tall old man with pale skin that appears to be scarred, like Berngard. And Scott Hopkins and others have had drawings of abductees. We have drawn the surface of some of the beings that they've encountered as looking like it was a pock with scars. Now what follows on tape is the eyewitness's account of what happened next.
+His story began around three o'clock in the afternoon, when he was cutting underbrush from the swampy forest behind his house, from nowhere a small being appeared, dressed in a sparkly metallic blue bodysuit. The eyewitness thought that the being looked like a four-foot-tall old man with pale skin that appears to be scarred, like burn scars. And Scott Hopkins and others have had drawings from abductees who have drawn the surface of some of the beings that they've encountered as looking like it was pocked with scars. Now what follows on tape is the eyewitness's account of what happened next.
 
 [01:32:55] Linda Moulton Howe (recording):  
 And so Hicks, you stepped to the right.
 
-[01:32:58] Unknown Speaker 6 (recording):  
-And
+[01:32:58] Unknown Speaker 4 (recording):  
+And it's like he gets all blurry, and it's like he's doing a, it's like he's vibrating, it's like his features are contorted.
 
-[01:33:00] Unknown Speaker 6 (recording):  
-It's like he gets all blurry, and it's like he's doing a, it's like he's vibrating, it's like his features are contorted. And
-
-[01:33:10] Unknown Speaker 6 (recording):  
-Then when I got up, and of course this all happens in seconds, and it's like he's standing there vibrating, almost like he's doing doing a jitterbug or something, vibrating away. 
+[01:33:10] Unknown Speaker 4 (recording):  
+And then when I got up, and of course this all happens in seconds, and it's like he's standing there vibrating, almost like he's doing a jitterbug or something, vibrating away. 
 
 And down through the trees comes another guy, and this other guy, while he's coming down, it sounds like a hive of bees, and he's got a metallic blue uniform on, get down, because those big trees, the limbs would actually overlap each other in places. You know what I'm saying? Right. It looked like this thing was inside some kind of a tunnel of air. And looking back on it, if I was to say what it was, it looked to me like kind of a technologically advanced form of an elevator. And in other words, I feel like there was something maybe maybe a mile up in the sky that has technology to make a wind tunnel, and these things go up and down like a wind tunnel. Okay. Because when the second guys come down, like you say, coming down, they sound just like a hive of bees. 
 
 And so coming from the south, headed north, there's a noise. I thought it was kind of like a, in some ways, like a real smooth-sounding helicopter. It had a kind of a high-pitched whine to it. So it gets up to practically above our heads, and motor cuts. I hear some popping sounds. And I look up, and here's a flying saucer, and it's dropping like a tunnel end. And I'm thinking that thing is crashing. And I think that before this this point, I didn't have any fear. Anyway, the thing is dropping, and it probably gets to about I don't know twenty or thirty feet above these big fir trees out there, and it lets out a noise, and it goes like that, and the wind from that thing that that when it did that, it stopped in the air there above the tree tops, and the wind from it when it did that, it was flipping these big fir trees back and forth so violently. I thought the top was going to snap on them and fall down on them. I mean, these trees are just flipping around violently. And my clothes are flopping back and forth, and my hair was flying all around. And that thing up there, you can hear air coming out of it, and you can hear kind of like a bearing on the outside. You know, to me, it kind of reminded me of a train going along a track, because I can hear clickety click, clickety click, clickety click.
 
-[01:36:22] Unknown Speaker 6 (recording):  
+[01:36:22] Unknown Speaker 4 (recording):  
 Mm-hmm. And that that flying saucer is over my head, and they're probably, well, I'd estimate maybe fifty, sixty feet away. Mm-hmm. It's over my head, and it's over their head.
 
 [01:36:35] Linda Moulton Howe (recording):  
 Mm-hmm.
 
-[01:36:35] Unknown Speaker 6 (recording):  
-And
-
-The saucer hovers.
+[01:36:35] Unknown Speaker 4 (recording):  
+And the saucer hovers.
 
 [01:36:36] Linda Moulton Howe (recording):  
 How big?
 
-[01:36:40] Unknown Speaker 6 (recording):  
+[01:36:40] Unknown Speaker 4 (recording):  
 Well, in diameter, I'd say fifty, sixty, seventy, eighty feet, something like that.
 
 [01:36:47] Linda Moulton Howe (recording):  
 Okay. And at the tree top level,
 
-[01:36:51] Unknown Speaker 6 (recording):  
+[01:36:51] Unknown Speaker 4 (recording):  
 What's probably twenty, thirty feet above above the tops of the tallest tree there. Okay. And it's up there, and it's like they're staring over at me. Mm And and it's like I'm standing still, and it's almost like I'm scared to even swallow.
 
-[01:37:08] Unknown Speaker 6 (recording):  
+[01:37:08] Unknown Speaker 4 (recording):  
 Mm hmm. You know, I'm thinking if I stand real still, maybe maybe they didn't even see me. You know. And and anyway, somewhere in this situation, and and this really sounds like BS, Sean. It's like over there, way these specks clustered together, and. wolf with horns and a long tail. And the specks collected together, and they move towards me real fast. But it's like I couldn't even duck. And it's like when they get to me, it's like I got an electric shock, which really makes it sound like a B.S. shot.
 
 [01:38:01] Linda Moulton Howe (recording):  
 No. No. No. No, it doesn't. You saw the color of the fur, or the blue. Can you describe the color of what it was that suddenly formed in the air, out of which this wolf with the horns and the out in the tail came.
 
-[01:38:16] Unknown Speaker 6 (recording):  
+[01:38:16] Unknown Speaker 4 (recording):  
 Well, it's like it didn't have any color. I would, to me, it's like probably in the old days when you would watch a black and white television. Mm. It's it's.
 
 [01:38:26] Linda Moulton Howe (recording):  
 You mean it had a black and or like an X ray look to it?
 
-[01:38:32] Unknown Speaker 6 (recording):  
+[01:38:32] Unknown Speaker 4 (recording):  
 Well, I don't feel like it was a real animal, but I mean.
 
 [01:38:35] Linda Moulton Howe (recording):  
 But it was like you were seeing a picture form in the air and then come at you.
 
-[01:38:39] Unknown Speaker 6 (recording):  
+[01:38:39] Unknown Speaker 4 (recording):  
 To me, it was kind of like a transparent, like like specks collected together. I can't even explain it.
 
 [01:38:45] Linda Moulton Howe (recording):  
 And so this object, or this, this we'll call it, these particles formed into this image is is coming towards you.
 
-[01:38:53] Unknown Speaker 6 (recording):  
+[01:38:53] Unknown Speaker 4 (recording):  
 Yeah, it's like it's on me. I mean, just like they collected and and on me. That's all I can say.
 
 [01:39:01] Linda Moulton Howe (recording):  
 Okay, and then what happened?
 
-[01:39:03] Unknown Speaker 6 (recording):  
+[01:39:03] Unknown Speaker 4 (recording):  
 It seems to me like when this took place, it's like I felt like it was being laughed at. Like maybe there's a cackle maybe there's cackling or something.
 
 [01:39:15] Linda Moulton Howe:  
-Okay. So,
+Okay.
 
 [01:39:16] Linda Moulton Howe:  
-Art, I have never heard a better description of both the camouflage of sound and then what appears to be some kind of either a projected image. in this case, it seemed to be outside of his mind and projected at him. That has been described in the literature, but seemed to be used in this case both to either keep him away and at the same time convey information that they were making fun with of him a wolf with horns and a tail is like some of the mythological characters of history in a funny, strange way.
+So Art, I have never heard a better description of both the camouflage of sound and then what appears to be some kind of either a projected image. in this case, it seemed to be outside of his mind and projected at him. That has been described in the literature, but seemed to be used in this case both to either keep him away and at the same time convey information that they were making fun with of him a wolf with horns and a tail is like some of the mythological characters of history in a funny, strange way.
 
 [01:39:56] Art Bell:  
 No, you know, as I listened, I thought his story was very credible.
