@@ -1290,13 +1290,13 @@ Going to tell- I'm going to tell you one reason why I know why, because I do pro
 And I don't really understand that because I've seen nothing in the Bible as I read it that says that God created intelligent human creatures only once, only once on this planet. But it says nothing about other planets.
 
 [01:15:43] Art Bell:  
-That's, that's exactly right, and I react the same way. Nevertheless, some people are challenged to the point of real anger. I know this, Bob. Oh yes, I know it because I've had the calls. I've
+That's, that's exactly right, and I react the same way. Nevertheless, some people are challenged to the point of real anger. I know this, Bob. Oh yes, I know it because I've had the calls.
 
 [01:15:55] Bob Shell:  
-Talked to some of
+I've talked to some of them.
 
 [01:15:55] Art Bell:  
-Them. Indeed, east of the Rockies, you're on the air with Bob Shell. Hi.
+Indeed, east of the Rockies, you're on the air with Bob Shell. Hi.
 
 [01:16:00] Caller 6 (Kirby):  
 Hi, Art. This is Kirby in Houston.
@@ -2518,10 +2518,10 @@ Hold on. Indeed, I will. As will the whole nation.
 All right. I'll tell you. We're getting fed back. Tell you what we're going to do. We are going- We're heading into a break here. We're having to take a break at the bottom of the hour. So I'm going to- we'll try and get this straightened out. And coming out of the break, assuming that he can hold on, and I believe he can. We've got the news director from WSTA, our affiliate in the Virgin Islands, which would appear now to be very nearly the target of one of the very worst hurricanes in 50 years to come through the Caribbean, and of course, had- if it continues in the direction it's heading now toward the U.S. mainland, that would be quite some time yet. But first, the U.S. Virgin Islands. When we come back from the break, we'll try and get all this straightened out for you. We'll get the news director from WSTA on the air. You're listening to live radio because this radio station cares enough to have live talk radio on. I'm Art Bell. We'll be right back.
 
 [02:26:05] Art Bell:  
-Good morning. This is live talk radio at its very best. My name is Art Bell. On the line with me is Lee Carle. He is the news director of WSTA in St. Thomas in the U.S. Virgin Islands, our affiliate there. Normally, we're off the air at just about this hour. We are not off the air this morning. They're holding us over. And Lee, good morning. Welcome to the program. Good
+Good morning. This is live talk radio at its very best. My name is Art Bell. On the line with me is Lee Carle. He is the news director of WSTA in St. Thomas in the U.S. Virgin Islands, our affiliate there. Normally, we're off the air at just about this hour. We are not off the air this morning. They're holding us over. And Lee, good morning. Welcome to the program.
 
 [02:27:42] Lee Carle:  
-Morning, Art. And to your many listeners across the United States.
+Good morning, Art. And to your many listeners across the United States.
 
 [02:27:46] Art Bell:  
 Yes, you would appear to be in the path of this monster. What can you tell us, and what would you like to tell the people on St. Thomas?
