@@ -1267,7 +1267,7 @@ You bet.
 Okay, we'll discuss that, at least. Aaron Donahue is my guest, and you've been warned.
 
 [01:47:28] Ross Mitchell:  
-Subscribe to After Dark. Call toll free one eight eight eight seven two seven five five zero five.
+Subscribe to After Dark. Call toll free 1-888-727-5505.
 
 [01:49:29] Ross Mitchell:  
 Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell. You
@@ -1939,7 +1939,7 @@ Easily doesn't mean you lay down and let yourself get nailed.
 Hold, hold on, Aaron, young lady, hold on. We'll be right back. Rough stuff in the middle of the night. I'm Art Bell.
 
 [02:30:15] Ross Mitchell:  
-The After Dark Newsletter. Subscribe now by calling toll free one eight eight eight seven two seven fifty five zero five. take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code seven five seven two seven twelve twenty two. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+The After Dark Newsletter. Subscribe now by calling toll free 1-888-727-5505. take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code seven five seven two seven twelve twenty two. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:46] Art Bell:  
 Wanna take a ride, ladies and gentlemen? Flight 666 is boarding just over there to the left. Once again, Aaron Donahue and Aaron, I bring back with me the young lady we were discussing things with a moment ago. Are you still there?
