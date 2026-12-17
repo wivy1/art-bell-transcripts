@@ -19,7 +19,7 @@ I'm never going to get that right. I'm always interrupting him. Extraterrestrial
 If you're listening to this program on a computer, sitting at a desk somewhere, chained to the desk somewhere, then I've got a really good idea for you. It is the FM Transmitter 2 made by C. Crane Company. It was a broadcast transmitter, in essence. In other words, it broadcasts whatever you put into it onto every FM radio in the house. So instead of being chained to your computer, you simply plug in an audio plug to this thing. Set, you know, whatever frequency you want on the FM band, and voila, every radio in the house has the program. So, how much? $49.95. That's really cheap for this. Really cheap. Powered by an AC adapter, runs on a couple AA batteries as well, and it gives you freedom, so so much freedom. In fact, you know, I thought so many people have SiriusXM in their cars or trucks or whatever. You could even take this out to the car and sort of rig it up a little bit. Remember not to put that extra 30 inches of antenna on it for super extended range. Not supposed to do that. But you could put it out in the car and it would broadcast into the house. I mean, there are so many good uses. It'll broadcast whatever you put into it. 800-522-8863 is a number. 800-522-8863. C. Crane Company. See them on the web at `ccrane.com`. And such a bargain you will not find anywhere else. So, we're going to take a brief break, and when we come back, we're going to have quite an interview, I sense. John McAfee. I've been wanting to talk to John for a long time. I had McAfee antivirus software in my computer, and so I've wanted to have a talk with this man. We'll be right back.
 
 [00:06:08] Ross Mitchell:  
-It's XM baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
+It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:06:36] Art Bell:  
 John McAfee was born in the United Kingdom, raised here in the U.S., has been employed by NASA's Institute for Space Studies, Univac, Xerox, Computer Sciences Corporation, and Lockheed. While employed by Lockheed in the '80s, McAfee received a copy of the Pakistani Brain computer virus and began developing software to combat viruses. In '87, he founded McAfee Associates, a computer antivirus company. Around two years later, he quit Lockheed and began working full time at McAfee Associates. He remained with the company that he created until '94. He continues his entrepreneurial ways to this very day with various tech-related ventures, including one of the latest D-Central. I love that name, D-Central. A pocket-sized device that would, in theory, make it difficult for governmental agencies to snoop on your online activities by creating so-called floating networks. I would assume included in those would be the big NSA guys. All right, so John McAfee coming up, and I'd like right at the start of the program for him to perhaps admit some personal shame. Well, let me phrase that: admit that that he killed, no, murdered in cold blood any number of computers with his antivirus program. How about it, John?
@@ -415,7 +415,7 @@ There you have it.
 Well, at least here, John, you remember you can say, "I want a lawyer." Right? Hold tight. We'll be right back. We've got one more segment to do. John McAfee is my guest. I'm sure you've seen a lot about John or read about him. Fascinating stuff. Fascinating guy. We'll be right back.
 
 [00:42:33] Ross Mitchell:  
-If you have a serious dark matter to share, be not in fear as you dial 855-REAL-UFO. That's 855-732-5836.
+If you have a serious Dark Matter to share, be not in fear as you dial 855-REAL-UFO. That's 855-732-5836.
 
 [00:42:43] Art Bell:  
 Actually, not just yet. My guest, yeah, is John McAfee. Really a cool guy. I wish we had more time with him, John. I'm going to ask you a question that you might want to consider really hard as you answer, because I'm not sure of the answer myself. I, when I was a child, I could have answered this easily. The question is: Is America now, in your estimation, the greatest country in the world, or not?
@@ -585,7 +585,7 @@ It worked according to plan and design, and so they began shutting down. But you
 All right, I'll tell you what. I'll tell you what, Paul. Hold it right there. We're going to take. We have to take a couple of breaks an hour anyway. Paul Gunter is my guest, and we're describing actually the meltdown. I'm Art Bell, and you're listening to Dark Matter raging in the night.
 
 [01:08:52] Ross Mitchell:  
-From the Kingdom of, do I really need to say it? This is Dark Matter, exclusively on SiriusXM Radio, with Art Bell.
+From the Kingdom of... do I really need to say it? This is Dark Matter, exclusively on SiriusXM Radio, with Art Bell.
 
 [01:09:51] Art Bell:  
 Ah, sometimes the music just says it all, doesn't it? Hi, everybody. My guest is Paul Gunter, and we are discussing. You know, I don't know what we're discussing. A possible Armageddon? Something going on on Earth right now? Yes, there was a nine-point earthquake, and yes, Fukushima, the Daiichi nuclear plant at Fukushima, or plants actually, melted down. You know the China Syndrome stuff. It really actually melted down, and I don't want to interrupt you, Paul. You're describing the process, and not only would I like you to describe the whole process that occurred, but keep going and virtually in process bring us up to date with where we are with Fukushima now. And we've got plenty of time. It's a long-form talk radio, so I want the details. So we were at the point where we were melting.
@@ -880,7 +880,7 @@ All right, hold it, hold it right there. We'll come right back. We've got to tak
 Let your thoughts take a quantum leap straight to the input sensor of Dark Matter's conscious minds by dialing 855-REAL-UFO. That's 855-732-5836.
 
 [02:03:07] Art Bell:  
-We will get back to Paul Gunter in a moment. We're talking about Fukushima, some of the worst case scenario stuff. Attention drivers, if you're listening to my show on your smartphone or your tablet because you don't have a satellite receiver in your vehicle, well, then you need the Senta Ally Bluetooth speaker. Attention humans with, I'll say, an iPhone or a tablet at home, and all your favorite music stored on it. Have you noticed it has a little bitty speaker, and you can hear your music. But not really well, right? The Senta Ally will cure all that. What you do is you get it. It's Bluetooth, and you simply cause it to be friends with your phone or your iPad. And once they're friends, the Senta Ally, which by the way has batteries in it that'll last for about ten hours, will play your music and it'll sound like it's in Radio City Music Hall. I mean, this thing is only about nine inches long. It's a cylinder, oval cylinder. It's remarkable. In fact, it's even got a built-in FM radio, but best of all, it will couple by Bluetooth to anything with Bluetooth and repeat it in style. So, I'm telling you, give it a try. You get one of these, show it to your friends. They've got to have one right away. Where can I get it? How much? $69.95. Where to get it? C. Crane. Simple. You can visit them on the web, where you can see a picture of the Senta Ally, `ccrane.com`. That C is in Charles Crane, C-R-A-N-E dot com. Also available at `Amazon.com`. The Senta Ally is just incredible. I mean, that's the only way to put it. Absolutely incredible. Okay, back now to our guest, and you're back on the air, Paul. It's almost hard to know where to go. What I do want to do is open our phone lines beginning now and line up calls because I know there are a lot of people with questions about Fukushima, and I'm one of them. I want to drag you back now to the fish and the sea life and the environment. Assuming that it doesn't get any worse and that they keep the water, seawater, keeps getting contaminated and going into the sea, I wonder if anybody's making any estimations, Paul, about the environmental impact eventually.
+We will get back to Paul Gunter in a moment. We're talking about Fukushima, some of the worst case scenario stuff. Attention drivers, if you're listening to my show on your smartphone or your tablet because you don't have a satellite receiver in your vehicle, well, then you need the Senta Ally Bluetooth speaker. Attention humans with, I'll say, an iPhone or a tablet at home, and all your favorite music stored on it. Have you noticed it has a little bitty speaker, and you can hear your music. But not really well, right? The Senta Ally will cure all that. What you do is you get it. It's Bluetooth, and you simply cause it to be friends with your phone or your iPad. And once they're friends, the Senta Ally, which by the way has batteries in it that'll last for about ten hours, will play your music and it'll sound like it's in Radio City Music Hall. I mean, this thing is only about nine inches long. It's a cylinder, oval cylinder. It's remarkable. In fact, it's even got a built-in FM radio, but best of all, it will couple by Bluetooth to anything with Bluetooth and repeat it in style. So, I'm telling you, give it a try. You get one of these, show it to your friends. They've got to have one right away. Where can I get it? How much? $69.95. Where to get it? C. Crane. Simple. You can visit them on the web, where you can see a picture of the Senta Ally, `ccrane.com`. That C is in Charles Crane, C-R-A-N-E dot com. Also available at `amazon.com`. The Senta Ally is just incredible. I mean, that's the only way to put it. Absolutely incredible. Okay, back now to our guest, and you're back on the air, Paul. It's almost hard to know where to go. What I do want to do is open our phone lines beginning now and line up calls because I know there are a lot of people with questions about Fukushima, and I'm one of them. I want to drag you back now to the fish and the sea life and the environment. Assuming that it doesn't get any worse and that they keep the water, seawater, keeps getting contaminated and going into the sea, I wonder if anybody's making any estimations, Paul, about the environmental impact eventually.
 
 [02:06:09] Paul Gunter:  
 Right. I again, the accident is just over two and a half years old.
@@ -1084,7 +1084,7 @@ Yeah.
 All right. To South Carolina right now, and Matt, you're on the air.
 
 [02:24:37] Caller 2 (Matt):  
-Hey guys, Mega Roswell to you, there, Art, and how you doing there, Pete?
+Hey, guys, Mega Roswells to you there, Art, and how are you doing there, Pete?
 
 [02:24:42] Paul Gunter:  
 Thanks.
@@ -1189,7 +1189,7 @@ Well, we've seen super. We've seen some supercell tornadoes now. I mean, one of 
 All right, Paul, hold tight, hold tight. We're going to do a break here. We'll come back and explore more of all of this, all things nuclear. Actually, not just Fukushima, though. It is the main focus of the night. I might add, of the year, maybe the century. From the high desert, the Great American Southwest. This is Dark Matter.
 
 [02:37:31] Ross Mitchell:  
-Prime Directive disallows Dark Matter contact with emerging AM world lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
+The Prime Directive disallows Dark Matter contact with emerging AM world lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
 
 [02:37:44] Art Bell:  
 Sometimes music punctuates topics so well. This one does, but this one. Paul Gunter is my guest, and we're talking about Fukushima and so much more. But I guess mainly right now, Fukushima. God, it's scary stuff. Really scary stuff. To imagine what they've got to do in Japan right now to get control of this in any way at all, any real way at all, and prevent something much larger from occurring. I don't know. And confidence in TEPCO. Not really high. Now I'm speaking personally. Not really high. Let's go quickly to Skype. Michael, you're on with Paul Gunter.
@@ -1225,7 +1225,7 @@ Hi there, Paul. I have a question for you. I hear you compare this incident a lo
 Oh, these are you know 15,000 times the radiation or more than Hiroshima. Hiroshima would be a firecracker to this in terms of radiological impact.
 
 [02:42:31] Art Bell:  
-Boy, that's frightening. That's really frightening. And as you pointed out, it would depend on which way the wind was blowing. Want to remind everybody, we've got Skype. If you want to reach me on Skype, I am Art dot Bell 51. Simple as that. You're on the air, and I can't tell Texas, Mike.
+Boy, that's frightening. That's really frightening. And as you pointed out, it would depend on which way the wind was blowing. Want to remind everybody, we've got Skype. If you want to reach me on Skype, I am `art.bell51`. Simple as that. You're on the air, and I can't tell Texas, Mike.
 
 [02:42:52] Caller 8 (Mike):  
 Hey, all right, how you doing?
@@ -1357,7 +1357,7 @@ There, I'd say that there already we have a problem with how stories are being f
 Right, hold tight, Paul. We're at a break point. Paul Gunter is my guest, and we're discussing Fukushima, and things nuclear. What a joy! And by the way, thank you, Joy. I'm Art Bell.
 
 [02:55:29] Ross Mitchell:  
-Prime disallows Dark Matter contact with emerging AM world lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
+The Prime Directive disallows Dark Matter contact with emerging AM world lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
 
 [02:56:27] Art Bell:  
 Did you know the international use of SOS has been discontinued? No more SOSs are to be sent. Were you aware of that? Seems to me that we've got a fine use for it right now. My guest is Paul Gunter. We're talking about Fukushima and things nuclear. If you have a question, love to have you join us, either at 855-REAL-UFO. That's 855-732-5836, or on Skype, and you can reach me on Skype. You don't have to be a friend of mine or a contact or whatever. Just cause your Skype program to call Art. That's me, A-R-T dot Bell, B-E-L-L, 51, and that will do the trick. We'll talk to you. In meantime, let's go to Nebraska and Brian. You're on the air with Paul Gunter.
@@ -1561,13 +1561,13 @@ It would be a big problem. It's again, it would be hemispheric is the concern, a
 Okay, Dave in California, you're on the air with Paul.
 
 [03:20:13] Caller 17 (Dave):  
-Good, Dave.
+Good. Dave?
 
 [03:20:14] Art Bell:  
 That's you.
 
 [03:20:15] Caller 17 (Dave):  
-Paul. Ah, hey, Paul. Hello, Paul. Hello, Roswell, New York. I have two points that I'd like you to discuss. One is this is almost an international problem. It's not just a Japanese problem.
+Paul. Ah, hey, Paul. Hello, Paul. Hello, Roswells to you, Art. I have two points that I'd like you to discuss. One is this is almost an international problem. It's not just a Japanese problem.
 
 [03:20:29] Paul Gunter:  
 Absolutely.
