@@ -506,13 +506,13 @@ How about Burkina Faso or Swaziland?
 Well, I'm not sure about Swaziland. Yeah, there are still places, islands in the Pacific, for example, and disconnected places where only ham radio will reach. That's true, but still, there are not people clamoring to have a discussion with someone in Swaziland. So the internet-
 
 [00:57:48] Wayne Green:  
-That's always been one of the fun things for me, is to get out and talk to people anywhere in the world, and you don't know where you're going to talk to next. And for instance, I used to talk to Robbie over in Nairobi. I said, "Four E R R,"
+That's always been one of the fun things for me, is to get out and talk to people anywhere in the world, and you don't know where you're going to talk to next. And for instance, I used to talk to Robbie over in Nairobi, 5Z4ERR.
 
 [00:58:04] Art Bell:  
 Right?
 
 [00:58:05] Wayne Green:  
-And he said, " You know, why don't you come over here and go on a safari?" And I read a book by George Christian Herder on how to go on an African safari for $690.
+And he said, " You know, why don't you come over here and go on a safari?" And I read a book by George Christian Herter on how to go on an African safari for $690.
 
 [00:58:18] Art Bell:  
 Really?
