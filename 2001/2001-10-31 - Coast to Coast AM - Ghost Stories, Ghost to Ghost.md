@@ -2011,13 +2011,13 @@ Sure.
 And so they went to the front door, and across the way was a schoolyard, and they could see the figure of this man, like I described, going across the schoolyard. So my dad went out after him, and he'd gone around the corner. My dad was going to you know follow his footprints, and there weren't any. But what's really strange about it is, I mean, you know, that was pretty scary for me. But my wife is the one who wanted me to call because she found out we'd been married ten years, and ten years ago, my mother told my wife, which she'd never told me, a week before that it happened. My parents, you know, tucked me to bed, and they came in like twenty minutes later to say good night, and I wasn't there, and they couldn't find me.
 
 [01:46:22] Art Bell:  
-And you weren't there.
+And you weren't there?
 
 [01:46:24] Caller 22 (Mike):  
 I wasn't in bed, so they thought maybe I'd gotten up to you know go downstairs and play or something. They looked all over for me. They couldn't find me. And like I said, this was a little bit before this had happened. You know, so it was winter, and they looked all around for like three hours.
 
 [01:46:40] Art Bell:  
-And you weren't there.
+And you weren't there?
 
 [01:46:41] Caller 22 (Mike):  
 No, till one in the morning. My father finally happened to look up. I was sitting on the roof of the house, and you know, there was no way I could get up on the roof. You know, there was no ladders around or anything. I was just sitting there.
@@ -2026,7 +2026,7 @@ No, till one in the morning. My father finally happened to look up. I was sittin
 What do you think happened to you?
 
 [01:46:55] Caller 22 (Mike):  
-I have no idea, but I mean,
+I have no idea, but I mean, I guess...
 
 [01:46:57] Art Bell:  
 Have you considered the possibility that you were abducted?
@@ -2038,10 +2038,10 @@ Yeah, I thought. You know, I thought you might say that because my wife and I ha
 Yes, then you know how I think.
 
 [01:47:08] Caller 22 (Mike):  
-Well, you know the thing about street lights, you know, going out. Yes. To the point of like people that are with me for any length of time will comment like you know it's so strange when I'm with you.
+Well, you know the thing about street lights, you know, going out. Yes. To the point of like people that are with me for any length of time will comment, like, you know, "It's so strange when I'm with you."
 
 [01:47:19] Art Bell:  
-Yes, I've heard this from so many people, sir. That street lights extinguish and or go on as you walk down the street. I'm familiar with the phenomena. Some people will attempt to explain it by explaining there are a certain type of there's a certain kind of street light that does that, but I've never seen one. Never. West of the Rockies, you're on the air. Hello.
+Yes, I've heard this from so many people, sir. That street lights extinguish and or go on as you walk down the street. I'm familiar with the phenomena. Some people will attempt to explain it by explaining there are a certain type of... There's a certain kind of streetlight that does that, but I've never seen one. Never. West of the Rockies, you're on the air. Hello.
 
 [01:47:41] Caller 23 (Patty):  
 Hi, my name's Patty. I'm calling from Northern California.
