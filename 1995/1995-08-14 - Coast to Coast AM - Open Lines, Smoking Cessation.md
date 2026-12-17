@@ -2763,7 +2763,7 @@ Okay.
 [02:28:22] Art Bell:  
 Take care. I'll never forget that. That- that literally is how they did it.
 
-[02:28:26] Unknown Speaker 5:  
+[02:28:26] Art Bell:  
 Maybe
 
 [02:28:29] Art Bell:  
@@ -2781,7 +2781,7 @@ I was going to call you on Dreamland.
 [02:28:56] Caller 40 (Bill):  
 Huh. And there is something big that moves across the sky from east to west. Mm hmm. And at first, I thought, well, maybe it's a meteorite or something.
 
-[02:29:10] Unknown Speaker 6:  
+[02:29:10] Unknown Speaker 5:  
 Oh.
 
 [02:29:11] Caller 40 (Bill):  
@@ -2796,7 +2796,7 @@ Yeah.
 [02:29:28] Art Bell:  
 All right, good. Because I've got a fax here that will interest you from Tacoma, David in Tacoma, about UFOs. Tell you all about it in a moment.
 
-[02:29:59] Unknown Speaker 7:  
+[02:29:59] Unknown Speaker 6:  
 Ah.
 
 [02:31:01] Art Bell:  
