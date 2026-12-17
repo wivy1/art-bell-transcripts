@@ -206,31 +206,31 @@ Hi.
 I'm Aliza, and I'm calling you from KFI 6.40 in Norwalk, out of LA County.
 
 [00:30:38] Art Bell:  
-That's well. The point is in the wrong place. It's just 640.
+That's, well, the point is in the wrong place. It's just 640.
 
 [00:30:42] Caller 4 (Aliza):  
-Well, just 640. Okay. You know the gentleman that called last night about the birds dying here in LA count in LA.
+Well, just 640. Okay. You know the gentleman that called last night about the birds dying here in LA count in LA?
 
 [00:30:49] Art Bell:  
 Oh yes, I do.
 
 [00:30:50] Caller 4 (Aliza):  
-Oh my gosh, we had pigeon in our backyard that was was dying and had eventually died, and we've had other little birds that have died. We've had crows that's died here Norwalk, and this little Norwalk, and plus I'm
+Oh my gosh, we had pigeon in our backyard that was dying and had eventually died, and we've had other little birds that have died. We've had crows that's died here in Norwalk, and this little Norwalk, and plus
 
 [00:31:05] Art Bell:  
-Getting a lot of emails about this. I wonder what the hell's going on down there.
+I'm getting a lot of emails about this. I wonder what the hell's going on down there.
 
 [00:31:08] Caller 4 (Aliza):  
-I don't know that, but you know what else besides the birds, my cat she caught a bird this morning, and so it's got to be slow of stealth, you know, for her to catch it. And my my cat that's the first bird that she's caught in a long time, but I think because my cat's been throwing up, my dogs have been throwing up, and I think there's something going on here that they're not telling or doing that they should be doing, because the animals are getting sick here.
+I don't know that, but you know what else? Besides the birds, my cat, she caught a bird this morning, and so it's got to be slow of stealth, you know, for her to catch it. And my cat, that's the first bird that she's caught in a long time, but I think because my cat's been throwing up, my dogs have been throwing up, and I think there's something going on here that they're not telling or doing that they should be doing, because the animals are getting sick here.
 
 [00:31:39] Art Bell:  
 Well, you know, when miners used to take canaries down into the mine,
 
 [00:31:44] Caller 4 (Aliza):  
-Yeah, I have a canary, and
+Yeah, I have a canary.
 
 [00:31:45] Art Bell:  
-The canary dropped dead in its cage. They knew it was time to go.
+And the canary dropped dead in its cage. They knew it was time to go.
 
 [00:31:48] Caller 4 (Aliza):  
 Yeah, so
