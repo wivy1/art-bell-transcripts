@@ -470,7 +470,7 @@ Thanks.
 All right. I don't know. Sounds like a bust to me. You know, it sounds like there were airplanes, and it sounds like they're exactly the same thing my wife saw coming from this side. You know, as she pointed out in the San Francisco flight path, and that there were four of them, and but they were definitely airplanes. So there's obviously going to be local television coverage and that sort of thing, and we'll see how they report it. But based on talking with those of you that have been, we're on the scene so far. It like looks like fooey to me. First time caller line, you're on the air. Hello, hello there. No, you're not. West of the Rockies, you're on the air. Hello.
 
 [00:32:31] Caller 7:  
-Yes, this is Art Bell show.
+Yes, this is Art Bell show?
 
 [00:32:32] Art Bell:  
 Yes, it is. Where are you?
@@ -488,7 +488,7 @@ Yes.
 And what pray tell did you see?
 
 [00:32:42] Caller 7:  
-I thought I saw something, but it was it flashed across the sky so fast that I could really tell what it was. It was some kind of light.
+I thought I saw something, but it was it flashed across the sky so fast that I couldn't really tell what it was. It was some kind of light.
 
 [00:32:52] Art Bell:  
 Were you in with the crowd that?
