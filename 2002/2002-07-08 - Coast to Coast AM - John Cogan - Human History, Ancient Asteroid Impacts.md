@@ -1614,7 +1614,7 @@ And
 [02:19:12] John Cogan:  
 It does vaporize, but if it vaporizes, you know, nine miles into the earth, that's another story. The I don't know how you pronounce your crater there, the one in Yucatan.
 
-[02:19:23] Unknown Speaker 1:  
+[02:19:23] Caller 12:  
 Yeah,
 
 [02:19:23] John Cogan:  
@@ -1797,7 +1797,7 @@ Yeah, it was a warm day, wasn't it?
 [02:36:31] Caller 16:  
 Oh, yeah. I tried to get out here on this lake, but boat's not right.
 
-[02:36:37] Unknown Speaker 2:  
+[02:36:37] Unknown Speaker 1:  
 Huh.
 
 [02:36:38] Caller 16:  
