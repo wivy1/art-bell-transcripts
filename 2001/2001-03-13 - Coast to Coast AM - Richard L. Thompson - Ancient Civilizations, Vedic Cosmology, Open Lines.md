@@ -1045,7 +1045,7 @@ This is Eric calling out of Portland.
 Right.
 
 [01:35:05] Caller 2 (Eric):  
-First comment is for you, Art. Quite an amazing thing that happened earlier today, wasn't it, or yesterday?
+First comment is for you, Art. Quite an amazing thing that happened earlier today, wasn't it? Or yesterday?
 
 [01:35:12] Art Bell:  
 Yes.
@@ -1057,12 +1057,12 @@ I do have to comment because I am a former resident of Las Vegas, and I was actu
 Right. Do you have a question for my guest?
 
 [01:35:36] Caller 2 (Eric):  
-Yes, I do. Absolutely, Doctor Richard. I have a question regarding this. First of all, the Sphinx and the predating of Old Kingdom Egypt. Frankly, funny thing is, is that you had an earlier caller, which Art, I think is a very good colleague of yours, Richard C. Hoagland, that made quite a few references to backdating Old Kingdom Egypt and the Sphinx as well to prior to the flood, which was according to carbon dating, which carbon dating is not really a good theory for basis of anything anymore. But quite frankly, that the erosion of the Sphinx had to have come from water that had settled within the region that couldn't happen anywhere before the flood, which would make the Sphinx far more backdated than 3000 BC.
+Yes, I do. Absolutely. Doctor Richard, I have a question regarding this. First of all, the Sphinx and the predating of Old Kingdom Egypt. Frankly, funny thing is, is that you had an earlier caller, which Art, I think is a very good colleague of yours, Richard C. Hoagland, that made quite a few references to backdating Old Kingdom Egypt and the Sphinx as well to prior to the flood, which was according to carbon dating, which carbon dating is not really a good theory for basis of anything anymore. But quite frankly, that the erosion of the Sphinx had to have come from water that had settled within the region that couldn't happen anywhere before the flood, which would make the Sphinx far more backdated than 3000 BC.
 
-Secondly, quite frankly, in relation to cultures visiting this Earth, we'd have to look to Cydonia and kind of wondering maybe is it pre planetary visitors from Cydonia that actually came to this Earth. Simply put, were we simply spawns of Martian civilization?
+Secondly, quite frankly, in relation to cultures visiting this Earth, we'd have to look to Cydonia and kind of wondering, maybe is it pre-planetary, planetary visitors from Cydonia that actually came to this Earth? Simply put, were we simply spawns of Martian civilization?
 
 [01:37:33] Art Bell:  
-All right, I don't know, were we spawns of Martian civilization or of some other alien civilization? It's one possibility, right, Doctor?
+All right. I don't know. Were we spawns of Martian civilization or of some other alien civilization? It's one possibility, right, Doctor?
 
 [01:37:43] Richard L. Thompson:  
 Well, let's see. To respond to those two questions, first of all, regarding the Sphinx. Now, as I understand it, the story there is that the Sphinx has on its backside erosion marks of the kind that would be produced by flowing water.
@@ -1085,7 +1085,7 @@ That's right.
 [01:38:12] Richard L. Thompson:  
 So, and a geologist- Let's see. As I mentioned, Schwaller de Lubicz first noted this, and then John Anthony West followed up on it.
 
-And he got a geologist whose name I forget at the moment from Boston University, who confirmed that this really does seem to be what any geologist would call effects of water erosion. And of course, the point is that this is a desert region, and the last time that it rained there would have been in what was called the pluvial period, toward the end of the last ice age. At which time the Sahara desert region would have been well watered and with flourishing vegetation and so forth. So, the indication was well, the Sphinx must date back that far if it has these erosion marks because where could the water come from?
+And he got a geologist whose name I forget at the moment from Boston University, who confirmed that this really does seem to be what any geologist would call effects of water erosion. And of course, the point is that this is a desert region, and the last time that it rained there would have been in what was called the pluvial period, toward the end of the last ice age, at which time the Sahara Desert region would have been well watered and with flourishing vegetation and so forth. So, the indication was well, the Sphinx must date back that far if it has these erosion marks because where could the water come from?
 
 [01:39:09] Art Bell:  
 Is there another answer?
@@ -1110,7 +1110,7 @@ All right.
 I was mentioning the literature about the automata. Well, one aspect of this literature is that it talks about flying machines.
 
 [01:40:56] Art Bell:  
-Flying machines.
+Flying machines?
 
 [01:40:57] Richard L. Thompson:  
 Yeah, called vimanas. That's the name for them. Well, it turns out there's just as there's medieval literature about robots, which is pretty clearly fictional, plus some evidence of robots like that door opener, which you could build, so and which a king might, you know, like to have in his palace, just as, you know, for ostentation and so on.
