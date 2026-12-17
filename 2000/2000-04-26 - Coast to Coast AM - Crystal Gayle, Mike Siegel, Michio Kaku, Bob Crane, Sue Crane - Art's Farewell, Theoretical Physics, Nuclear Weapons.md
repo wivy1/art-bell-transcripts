@@ -9,7 +9,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 
 I've always hated them. I don't know how to say them right and all that kind of stuff. So not going to be a lot of it. In fact, as little as I can muster.
 
-In my life, there's been music that you know has affected me. I'm really really really attached to the music that I play. I don't play it just to play it. I play it the bumper music I choose because it has meaning to me, and music has always been one of the best altered states in the world, and that's true for me. I can literally alter my state by listening to a certain piece of music, and as you know, and I think you will recognize, the song I'm about to play holds a lot of meaning for me. Really holds a lot of meaning for me. Just went straight to my heart and grabbed it, and sort of tore it out, and it just holds a lot of meaning. And I know when you hear it, as many times as I've played it at critical moments, and I pick my moments with music, as you well know, you know it has a lot of meaning to me.
+In my life, there's been music that you know has affected me. I'm really really really attached to the music that I play. I don't play it just to play it. I play it. The bumper music I choose because it has meaning to me, and music has always been one of the best altered states in the world, and that's true for me. I can literally alter my state by listening to a certain piece of music, and as you know, and I think you will recognize, the song I'm about to play holds a lot of meaning for me. Really holds a lot of meaning for me. Just went straight to my heart and grabbed it, and sort of tore it out, and it just holds a lot of meaning. And I know when you hear it, as many times as I've played it at critical moments, and I pick my moments with music, as you well know, you know it has a lot of meaning to me.
 
 That song has held a lot of meaning for me, for all these years, and I've been playing it, playing it, playing it. And the angel who sings it is Crystal Gayle. Hi, Crystal.
 
@@ -23,7 +23,7 @@ Oh boy, it's great to have you on the air.
 It's great to be with you. It really is.
 
 [00:05:49] Art Bell:  
-That song really, you know, I think people do that, Crystal. I guess they attach their own meanings to a song like that. But it wasn't hard for me to attach to that one really hard,
+That song really, you know, I think people do that, Crystal. I guess they attach their own meanings to a song like that. But it wasn't hard for me to attach to that one really hard.
 
 [00:06:02] Crystal Gayle:  
 You know that that song holds a lot of meaning for me too, in so many different ways. You know, it was a song that was my mother's favorite of mine that I recorded, and every time I sing it, you know, I have these feelings. And as you were saying, music it affects me a lot in just the tones that come out.
@@ -47,7 +47,7 @@ Oh, I love the pan flute too. I've got. I'm going to tell you a little story abo
 Yes.
 
 [00:07:21] Art Bell:  
-Yeah. My wife and I, when we were first married, went on a cruise to the Bahamas. And on the cruise, they have all these, you know, silly games where you can embarrass yourself for cheap prizes, you know, and they had their version of the newlywed game, and we were up there with several other couples, and the question was, if you could wrap yourself in any famous person's woman's hair, beautiful woman's hair, whose hair would you wrap yourself in? And I, of course, my wife was, you know, in the soundproof booth and all that stuff, and not a moment's hesitation. I said, Crystal Gayle. She came back on stage and said, Crystal Gayle, and that was the twenty-five point question, and we won the game.
+Yeah. My wife and I, when we were first married, went on a cruise to the Bahamas. And on the cruise, they have all these, you know, silly games where you can embarrass yourself for cheap prizes, you know, and they had their version of the newlywed game, and we were up there with several other couples, and the question was, if you could wrap yourself in any famous person's woman's hair, beautiful woman's hair, whose hair would you wrap yourself in? And I, of course, my wife was, you know, in the soundproof booth and all that stuff, and not a moment's hesitation. I said, Crystal Gayle. She came back on stage and said, Crystal Gayle, and that was the 25-point question, and we won the game.
 
 [00:08:10] Crystal Gayle:  
 Hey, I like that.
@@ -62,7 +62,7 @@ Oh gosh, that particular picture came out of I think my third album.
 Your third album?
 
 [00:08:42] Crystal Gayle:  
-I think it was the third. I think it was just called Crystal Gayle, and
+I think it was the third. I think it was just called Crystal Gayle, and-
 
 [00:08:48] Art Bell:  
 I can only go by how long your hair was.
@@ -176,7 +176,7 @@ But I agree with you, and I've tried to say to everyone from the people at the P
 You will find your own way, and it will. I'm very, very happy. You know, the program is going to stay in its genre. It's like having a baby and seeing the baby grow. And so, but within that genre, you're going to end up to be your own person on the air. You're not me. You're you. And so there will be different adventures and roads for you to go down, which will be a good thing for you and the audience, they'll get a little taste of something a little bit different, and that should grow the show. And what I want to see happen to the show is for it to grow, and you'll grow with it, and everything will grow, and that's what I want to happen.
 
 [00:14:29] Mike Siegel:  
-Well, I agree with you, Art, and I think had you stayed with it, and I know you're very content with your decision. From what we've discussed privately, and I think the audience should know that that this is a very important decision for you, but you are fully content with it. I think you would have done the same thing. I think you would have grown the program as you've obviously been doing, and we both talked about this off the air. There is still room for this program to grow.
+Well, I agree with you, Art, and I think had you stayed with it, and I know you're very content with your decision. From what we've discussed privately, and I think the audience should know that this is a very important decision for you, but you are fully content with it. I think you would have done the same thing. I think you would have grown the program as you've obviously been doing, and we both talked about this off the air. There is still room for this program to grow.
 
 [00:14:52] Art Bell:  
 Oh, sure, sure. This is a completely different kind of talk radio, and that's why it has come to where it is right now, there was a void waiting, I guess, and you know when I modified the program years and years and years ago, it just slipped into that void, and America, I guess, has figured out that there's more to talk radio than just is the president a good guy or a bad guy. Pretty much that's what it boils down to, you know, on political talk radio, and so there's room for so much more, and lately the talk shows that have been succeeding are the ones that have been going out there and looking for something else. So that's what you've got is something else, but it's no neat little formula. In fact, I'm not exactly sure I know what the hell the show is night to night.
@@ -192,7 +192,7 @@ I guess it is, and you know, that's what you're going to do. In other words, the
 Whatever it is that you decide, and I've told you this privately, and I'll tell it to you publicly. When you get a job like this, everybody's a program director. Man, I don't care who they are, whether it's the audience or all the program directors at the affiliates or the network or whoever it is. Everybody's a program director, and everybody thinks they know how it should be done. You're the only one who really knows how it should be done, and you need to listen to yourself and forget about everybody else.
 
 [00:17:24] Mike Siegel:  
-Art, you that's a that's a profound, yet simple, word of wisdom. And you know it's very interesting because one of the major trade publications in our industry did a piece about this, and then they had a whole page. I'm sure you know about this.
+Art, you- that's a profound, yet simple, word of wisdom. And you know it's very interesting because one of the major trade publications in our industry did a piece about this, and then they had a whole page. I'm sure you know about this.
 
 [00:17:38] Art Bell:  
 Ah, you told me about it in R&R or something, wasn't it?
@@ -283,7 +283,7 @@ Good morning, everybody. Well, there was Carl Sagan. May he rest in peace, and I
 
 And then there is Dr. Michio Kaku, and he's still alive and kicking. And he is one of our nation's greatest theoretical physicists. And I think a fitting final guest on the program. He is indeed a professor of theoretical physics at City College of New York. He is co-founder of string field theory. String field theory. He is the author of the critically acclaimed and best-selling Hyperspace, as well as Beyond Einstein, Quantum Field Theory: A Modern Introduction, and Introduction to Superstrings. He hosts himself an hour-long weekly radio program that is syndicated nationally. And I guess that has forced him into doing what not many people in his position can do, and that is explain these things that otherwise cannot be understood by the general public, but nevertheless are real. In a moment, Dr. Michio Kaku.
 
-You know, one thing just occurred to me. Dr. Michio Kaku, of course, is in New York, New York City, and I, for the first time in, God, 30 years maybe, I went to New York City to visit my childhood. To visit my childhood. Actually, I got to go to WABC, and of course, I'm on WABC right now, and that was my. I all through my childhood, I listened to WABC. Cousin Brucie, the whole gang. I mean, I was there. That was it. That was the only thing you listened to. And so I want to thank Phil Boyce. Hey, Phil, for you know being the guy who called me up and said hey you want to be on in the Big Apple, you know that bowled me over.
+You know, one thing just occurred to me. Dr. Michio Kaku, of course, is in New York, New York City, and I, for the first time in, God, 30 years maybe, I went to New York City to visit my childhood. To visit my childhood. Actually, I got to go to WABC, and of course, I'm on WABC right now, and that was my- I, all through my childhood, I listened to WABC. Cousin Brucie, the whole gang. I mean, I was there. That was it. That was the only thing you listened to. And so I want to thank Phil Boyce. Hey, Phil, for you know being the guy who called me up and said hey you want to be on in the Big Apple, you know that bowled me over.
 
 And I went back to New York City after all these years, and I expected the old New York City that I remembered, one where you couldn't take five steps without getting hit over the head, and have you know if you were wearing a watch it was gone, one where people pushed and shoved you out of the way, and called nasty names after you, and it was just sort of a foul city. But New York, the New York that I went back to, was not the same New York City. In fact, it was so clean, it was so incredibly redone that it reminded me of Paris. Paris, of course, is very socialistic. They take a lot of, lot of, lot of taxpayer money over there, and they keep the place really clean. Well, New York's done that without the socialism, or at least as much as they have in France. It's a beautiful city now.
 
@@ -299,7 +299,7 @@ Oh.
 They really say that. Well, the last show - it's going to be quite a show - and they say Godspeed, Art Bell. They wish you well in whatever you do after this show.
 
 [00:44:18] Art Bell:  
-Thank you, thank you very much, and thank everybody. Boy, there's been tens of thousands, and I'll never be able to thank everybody. But then, thank you, Doctor. I'm curious. How this is sort of a take you back question, but I wonder how somebody gets to the rare atmosphere where you are, way up there in theoretical physics. It seems like a, an almost impossible place to go, and not very many people go there. And yet, there you are. So, how? What drove you in childhood to move toward where you are now?
+Thank you, thank you very much, and thank everybody. Boy, there's been tens of thousands, and I'll never be able to thank everybody. But then, thank you, Doctor. I'm curious. How this is sort of a take you back question, but I wonder how somebody gets to the rare atmosphere where you are, way up there in theoretical physics. It seems like an almost impossible place to go, and not very many people go there. And yet, there you are. So, how? What drove you in childhood to move toward where you are now?
 
 [00:44:56] Michio Kaku:  
 Well, what drove me in the direction that I pursued is that when I was eight years old, my elementary school teacher walked in one day and announced that a great scientist had just died. Everyone was talking about this; it was front page throughout the world, and they flashed a picture of his desk with the unfinished manuscript of his greatest work. Well, that man who had just died was Albert Einstein, and on his desk was the unfinished manuscript of his greatest unfinished work, the theory of everything, the unified field theory. And by golly, I said to myself, I want to know what's inside that manuscript, and if possible, finish, help finish what Einstein set out to finish, because such a great man must have embarked upon a great project, and then as I read more and more about this individual, I found out that he was chasing after this one-inch equation that would explain everything you see around you - the galaxies, the stars, the creation, DNA, people, maybe even life and love.
@@ -308,7 +308,7 @@ Well, what drove me in the direction that I pursued is that when I was eight yea
 Is it liable to be that short, one inch?
 
 [00:46:04] Michio Kaku:  
-Yes, we think it's probably that short. For example, if you take a look at light, the ancients were mystified by what is light, and yet light cannot be described by an equation that is just half an inch long. The equation is called Maxwell's equation, and it says that the four-dimensional divergence of an antisymmetric second-rank tensor equals zero, and that's light. And in fact, in Berkeley, where I got my PhD, you can buy a T-shirt which says, "In the beginning, God said the four-dimensional divergence of an antisymmetric second-rank tensor equals zero, and there was light, and it was good."
+Yes, we think it's probably that short. For example, if you take a look at light, the ancients were mystified by what is light, and yet light can now be described by an equation that is just half an inch long. The equation is called Maxwell's equation, and it says that the four-dimensional divergence of an antisymmetric second-rank tensor equals zero, and that's light. And in fact, in Berkeley, where I got my PhD, you can buy a T-shirt which says, "In the beginning, God said the four-dimensional divergence of an antisymmetric second-rank tensor equals zero, and there was light, and it was good."
 
 [00:46:47] Art Bell:  
 Wow. That was eight. When you were eight years old?
@@ -317,24 +317,24 @@ Wow. That was eight. When you were eight years old?
 That's right. And everyone was talking about this unfinished work. And I wanted to know what was it that Einstein tried to do. He wanted to find an equation that would unite gravity with light. And now we want to also include matter as well. So we want to include the nuclear forces, light, gravity into a cosmic framework, and today we think that string theory is the best bet to give us this theory. The theory is defined in ten-dimensional hyperspace, and recently the front page of the New York Times science section last month, front page article about string theory and the eleventh dimension. We're up to eleven dimensions.
 
 [00:47:38] Art Bell:  
-The eleventh dimension, really?
+The 11th dimension, really?
 
 [00:47:40] Michio Kaku:  
-That's right. We're up to eleven.
+That's right. We're up to 11 dimensions.
 
 [00:47:41] Art Bell:  
-You've always talked about ten.
+You've always talked about 10.
 
 [00:47:43] Michio Kaku:  
-That's right. We now believe, and this work comes out of Princeton, that in eleven dimensions, if you add one more dimension to string theory, then you get membranes coming out. This is called M-theory, M for membrane or M for mother of all strings.
+That's right. We now believe, and this work comes out of Princeton, that in 11 dimensions, if you add one more dimension to string theory, then you get membranes coming out. This is called M-theory, M for membrane or M for mother of all strings.
 
-and we think that if you add membranes, then this may give us a clue as to where our universe came from.
+And we think that if you add membranes, then this may give us a clue as to where our universe came from.
 
 [00:48:08] Art Bell:  
 Membranes.
 
 [00:48:09] Michio Kaku:  
-Our universe may, in some sense, be a membrane, a membrane that pulsates in hyperspace, eleven-dimensional hyperspace.
+Our universe may, in some sense, be a membrane, a membrane that pulsates in hyperspace, 11-dimensional hyperspace.
 
 [00:48:18] Art Bell:  
 You mean by that everything?
@@ -348,16 +348,16 @@ Everything we see around us, right, may be a membrane that exists in a larger oc
 Yikes!
 
 [00:48:31] Michio Kaku:  
-And well, this was the front page of the New York Times. The New York Times is finally coming around to the fact that yes, string theory is the leading candidate for this fabled unified field theory that will allow us to quote read the mind of God. That's Stephen Hawking's term for the theory.
+And well, this was the front page of the New York Times. The New York Times is finally coming around to the fact that yes, string theory is the leading candidate for this fabled unified field theory that will allow us to, quote, "read the mind of God." That's Stephen Hawking's term for the theory.
 
 [00:48:47] Art Bell:  
-Reading the mind of God,
+Reading the mind of God.
 
 [00:48:48] Michio Kaku:  
 Reading the mind of God, and if this theory is true, it means that these higher dimensions, these other dimensions that we cannot see or touch, could be quite large. They don't have to be small at all. Mystics have always assumed that these higher dimensions are very small, because otherwise we could fall into them, and atoms would disappear into these higher dimensions, and our universe would gradually evaporate.
 
 [00:49:14] Art Bell:  
-Well, are we pretty sure that never happens? By the way,
+Well, are we pretty sure that never happens, by the way?
 
 [00:49:16] Michio Kaku:  
 Well, we can't be positively sure, but it seems that matter is conserved. It seems that matter doesn't disappear, and if there was a fourth, fifth, or sixth dimension, then rocks and apples and oranges would slowly disappear into these higher dimensions, and we don't see that happening.
@@ -366,10 +366,10 @@ Well, we can't be positively sure, but it seems that matter is conserved. It see
 But we don't notice what's happening to all our rocks.
 
 [00:49:37] Michio Kaku:  
-That's right.
+That's right. It's conceivable.
 
 [00:49:38] Art Bell:  
-It's in other words, when you're thinking about the whole planet, right, and you're thinking about all the sand and rocks and dirt and everything that makes up the planet, we might not even notice a tiny shift every now and then.
+In other words, when you're thinking about the whole planet, right, and you're thinking about all the sand and rocks and dirt and everything that makes up the planet, we might not even notice a tiny shift every now and then.
 
 [00:49:51] Michio Kaku:  
 That's right. That's also been speculated that maybe it does happen, but it happens at such a slow rate that we're not aware of it. But the latest theory is that if the universe itself is as a bubble, a membrane floating in a larger space, then there could be other bubbles out there, and this could give us a measurable test of the theory, and that's what's causing all the excitement. That's why I made the front page. These bubbles could attract each other gravitationally, and we would see this attraction in our universe as something called dark matter.
@@ -390,10 +390,10 @@ That's right, and it's invisible, and it makes up 90% of the known universe. The
 Now, wait a minute. Let's see. When we look out, we see suns, we see planets, we see quasars, we see all these things that are made of matter that we do understand.
 
 [00:51:08] Michio Kaku:  
-Right, atoms,
+Right, atoms.
 
 [00:51:08] Art Bell:  
-Right atoms, and so forth and so on. But you're telling me that the dark matter comprises 90% of all that is, leaving only 10% for the stars and the planets and all of that.
+Right, atoms, and so forth and so on. But you're telling me that the dark matter comprises 90% of all that is, leaving only 10% for the stars and the planets and all of that?
 
 [00:51:21] Michio Kaku:  
 That's right. There is a halo, a gigantic halo that surrounds the Milky Way galaxy, and in fact, all the galaxies that we've measured so far, they all have this gigantic invisible halo that is perhaps 10 times the mass of the galaxy itself. So your chemistry teacher was wrong. The universe is not mainly made out of atoms. Only 10% of the universe that we see is apparently made out of atoms, and what's causing the excitement is that perhaps dark matter will give us a clue to these other universes. These other universes may affect our universe through dark matter. Dark matter may be the attraction that we feel from the presence of other universes out there.
@@ -416,7 +416,7 @@ Now, many physicists have stated that the person who could figure out what dark 
 Or otherwise put, the theory of everything that is.
 
 [00:53:52] Michio Kaku:  
-That's right, and we can now we think test it. Dark matter is such a bizarre thing. We know it exists. We have maps of it now, and so we need it to keep the galaxy, our own galaxy, stable. Otherwise, the Earth and the solar system would have been flung out from the galaxy billions of years ago.
+That's right, and we can now, we think, test it. Dark matter is such a bizarre thing. We know it exists. We have maps of it now, and so we need it to keep the galaxy, our own galaxy, stable. Otherwise, the Earth and the solar system would have been flung out from the galaxy billions of years ago.
 
 [00:54:10] Art Bell:  
 Well, I can understand the concept of an atom, even though none of us see it. I understand the concept of an atom. I don't understand the concept of dark matter as delineated from an atom. It's something, but we don't know what it is. It's not an atom, but it's something.
@@ -431,7 +431,7 @@ In other words, if you could gather some, do you mean?
 That's right. There's dark matter in your room. There's dark matter in front of you. There's dark matter everywhere. It's very rare, very fine, and there's enough of it outside the galaxy, to hold it together.
 
 [00:54:59] Art Bell:  
-Are there equal amounts in space and in, for example, the atmosphere of Earth? Do you suppose?
+Doctor, are there equal amounts in space and in, for example, the atmosphere of Earth, do you suppose?
 
 [00:55:06] Michio Kaku:  
 There's tiny amounts of it. In fact, about two months ago, a group in Rome announced that they had finally discovered dark matter in their laboratory. It created quite a sensation. And but then the physicists at Berkeley and Stanford said, no, it's a false alarm. You didn't really discover dark matter. No. So, but it created quite a flurry in the newspapers about two months ago when a group in Rome announced that they had captured dark matter in a box.
@@ -446,13 +446,13 @@ They claim that it consists of subatomic particles. They claim that it weighs ma
 Sounds like the cold fusion thing.
 
 [00:56:02] Michio Kaku:  
-Yeah. However, we have a handle on dark matter. We have maps of it now. The latest map was announced just last month. In fact, a beautiful map showing the distribution of dark matter throughout our sector of the universe
+Yeah. However, we have a handle on dark matter. We have maps of it now. The latest map was announced just last month. In fact, a beautiful map showing the distribution of dark matter throughout our sector of the universe.
 
 [00:56:15] Art Bell:  
-Done by Hubble,
+Done by Hubble?
 
 [00:56:17] Michio Kaku:  
-done through the Hubble Space Telescope, right? That's given us eyes and ears that we never had before. Well, mainly eyes, of course, not ears, to see distant objects in outer space. And that's why we now believe that dark matter is one of the great mysteries and may give us a clue - a clue to the unified field theory. Any unified field theory must explain the reason why matter, atoms, is only 10% of what really exists, and most of it is dark. It's invisible.
+Done through the Hubble Space Telescope, right. That's given us eyes and ears that we never had before. Well, mainly eyes, of course, not ears, to see distant objects in outer space. And that's why we now believe that dark matter is one of the great mysteries and may give us a clue - a clue to the unified field theory. Any unified field theory must explain the reason why matter, atoms, is only 10% of what really exists, and most of it is dark. It's invisible.
 
 [00:56:48] Art Bell:  
 What do you imagine will happen if we discover the theory of everything? How will that change our world?
@@ -483,7 +483,7 @@ Art, I personally want to thank you, and actually, our company would like to tha
 [01:02:32] Art Bell:  
 Somewhere in time. That's Bob Crane. Thanks, Bob. And it has been a very, very long, wonderful relationship with Bob. So Bob and Sue Crane and the C. Crane Company. Thank you. By the way, Bob Crane, I think fits somewhere into the theory of everything. I don't know where.
 
-Once again, Dr. Michio Kaku, and it's such a concept, Doctor, the theory of everything. I guess let me first- let me ask you this, rather than what's going to happen, I will get to that. But let me ask this: If are we ready to discover the theory of everything?
+Once again, Dr. Michio Kaku, and it's such a concept, Doctor, the theory of everything. I guess let me first- let me ask you this, rather than what's going to happen, I will get to that. But let me ask this: If- are we ready to discover the theory of everything?
 
 [01:03:20] Michio Kaku:  
 Well, I think that's a good question. I think we were probably not ready to discover atomic energy. I think the bomb was pretty much given to humanity when humanity was still in the throes of World War.
@@ -528,7 +528,7 @@ Or destroy them, and maybe one day, perhaps even to leave the universe. If the u
 Or again, with respect, all due respect to some people out on Long Island, maybe destroy it.
 
 [01:06:51] Michio Kaku:  
-Yeah. So right now, we humans simply do not have the energy to tamper with these things. But again, you know, thousands of years in the future, when we slowly go from Type 0 to Type 1 to Type 2 and to Type 3, then this could be commonplace. This could be the realm of a typical Type 3 civilization, a galactic civilization that uses these energies to bend time and space to their wishes. And again, historically,
+Yeah. So right now, we humans simply do not have the energy to tamper with these things. But again, you know, thousands of years in the future, when we slowly go from Type 0 to Type 1 to Type 2 and to Type 3, then this could be commonplace. This could be the realm of a typical Type 3 civilization, a galactic civilization that uses these energies to bend time and space to their wishes. And again, historically-
 
 [01:07:21] Art Bell:  
 I sort of understand, Doctor. Sorry for interrupting. I sort of understand what some of the possibilities are: literally creation or destruction. I mean, the theory of everything, unified field theory, would probably allow these manipulations. But my question was, if you had an epiphany, if you had this day when you woke up and there it was, one inch long, and you had it, and you sat down to consider the consequences, positive and negative, kind of like Einstein got it early, maybe earlier than humanity should have had it, and this was all put in your lap. Understanding the nature of humanity right now is more of a social question than anything else. The nature of humanity, how far we have come in our Type 0-ness. You would have to make it. You'd have to make a decision, wouldn't you?
@@ -578,10 +578,10 @@ Yes, it's very hard to predict the future. As Yogi Berra once said, "Prediction 
 Oh, you lucky dog! I understand it's just coming out. I haven't seen it yet.
 
 [01:11:48] Michio Kaku:  
-Yeah, I did a review for the Discovery Channel, which is going to air on Friday, and on Discovery News. It's about a
+Yeah, I did a review for the Discovery Channel, which is going to air on Friday, and on Discovery News.
 
 [01:11:57] Art Bell:  
-Ham operator.
+It's about a ham operator?
 
 [01:11:58] Michio Kaku:  
 Yeah, who then communicates to his dead father of 30 years ago, and as a consequence tells his dead father how to avoid dying in a fire 30 years ago, and then he saves his father from being burned, only to then endanger other people. Yes, because by accident a mass murderer, a serial murderer, is unleashed who will then go on to kill his mother, and so by talking in the past with his ham radio when the northern lights are lighting up the night sky,
@@ -590,7 +590,7 @@ Yeah, who then communicates to his dead father of 30 years ago, and as a consequ
 Like now.
 
 [01:12:31] Michio Kaku:  
-Yeah, he's able to like right now. By the way, we're in the 11-year solar cycle right now, even as we speak.
+Yeah, he's able to- like right now. By the way, we're in the 11-year solar cycle right now, even as we speak.
 
 [01:12:37] Art Bell:  
 By the way, there was a story earlier today, doctor, that the new sparkling International Space Station. They were trying to launch three times consecutively to get up there and to get it back into a higher orbit, lest it come crashing back to Earth. And they said the reason they're having this big problem is because of the solar activity. The solar activity is actually depressing the orbit of this thing, sending it back to Earth. We've got to get up there to boost it up, or else.
@@ -641,7 +641,7 @@ Was it a good movie?
 I thought it was a thrilling movie, and of course it sets you on edge because there is a serial murderer who is constantly hunting for the mother. So he has to give orders to his father of 30 years ago in order to save his mother today. However, as a physicist, I know that you cannot alter the river of time this way. You cannot have multiple memories of alternate universes in your mind. Your mind is the product of your past, your timeline. The timeline can fork into two timelines. The timeline can have whirlpools. Maybe- may be circular.
 
 [01:16:06] Art Bell:  
-So then, you they were living. Ah, they were not allowing for this possibility of the fork that you're talking about. They were imagining only a linear line that was can't be modified.
+So then, you- they were living- ah, they were not allowing for this possibility of the fork that you're talking about. They were imagining only a linear line that was- can't be modified.
 
 [01:16:16] Michio Kaku:  
 That's right. A linear line states that whenever you change the river of the past, ripples then progress toward the future, toward the present, and change the present constantly. So the guy was constantly changing the reality of the present by giving information on the radio to his father of 30 years ago. Literally, things would change. Things would change shape. Photographs would change. Memories would change inside his mind. Even as he was altering the past by talking on the ham radio.
@@ -730,7 +730,7 @@ And like I said, we've now found two of these things, and there are three hundre
 Yikes!
 
 [01:27:12] Michio Kaku:  
-They're tracking about three hundred of these things, and two of them have been calculated to have a mass of six times the mass of our sun, which is just right for a black hole.
+They're tracking about 300 of these things, and two of them have been calculated to have a mass of six times the mass of our sun, which is just right for a black hole.
 
 [01:27:21] Art Bell:  
 And how fast are they moving?
@@ -745,10 +745,10 @@ That is the ones that we've seen.
 The ones that we've seen, right? So we now know that they're quite dangerous, and if they ever do come close to the Earth, it'll give us a chance to experiment with one. But if they come really close to the Earth, it'll just suck the Earth in and not even bother to notice it.
 
 [01:27:51] Art Bell:  
-What a concept! It would just it wouldn't even burp. It would just we'd be we'd blink out. I mean, what would we would cease to exist? What?
+What a concept! It would just- it wouldn't even burp. It would just- we'd be- we'd blink out. I mean, what would- we would cease to exist? What?
 
 [01:27:58] Michio Kaku:  
-Well, what happened is we would fall through the event horizon, the Schwarzschild radius.
+Well, what would happen is we would fall through the event horizon, the Schwarzschild radius.
 
 [01:28:03] Art Bell:  
 Yes.
@@ -772,10 +772,10 @@ And we've actually photographed that now. So black holes having lunch have now b
 So they're like the mindless sharks of the ocean, aren't they? They're just eating machines.
 
 [01:28:53] Michio Kaku:  
-That's right. And there's one at the center of the Milky Way galaxy. You know, our own home galaxy is not very active. We now know where it's located in the direction of Sagittarius. In fact, and it turns out that the black hole at the center of the Milky Way galaxy is is very big, millions of times the mass of our sun. But gas orbits around this black hole, and that's why it doesn't eat up anything anymore. So our black hole is not having lunch anymore. Basically, stars orbit around the black hole at the center of our Milky Way galaxy. So we orbit around satellites orbit around the Earth. The Earth orbits around the Sun, and the Sun orbits around the black hole at the center of the Milky Way galaxy in the direction of Sagittarius.
+That's right. And there's one at the center of the Milky Way galaxy. You know, our own home galaxy is not very active. We now know where it's located in the direction of Sagittarius. In fact, and it turns out that the black hole at the center of the Milky Way galaxy is very big, millions of times the mass of our sun. But gas orbits around this black hole, and that's why it doesn't eat up anything anymore. So our black hole is not having lunch anymore. Basically, stars orbit around the black hole at the center of our Milky Way galaxy. So we orbit around- satellites orbit around the Earth. The Earth orbits around the Sun, and the Sun orbits around the black hole at the center of the Milky Way galaxy in the direction of Sagittarius.
 
 [01:29:38] Art Bell:  
-Wow. When a black hole eats a planet or a sun or a whole system, has its lunch. Does it become bigger and stronger or weaker?
+Wow. When a black hole eats a planet or a sun or a whole system, has its lunch, does it become bigger and stronger or weaker?
 
 [01:29:50] Michio Kaku:  
 It becomes bigger and stronger, and we think that the quasars, which are the farthest objects that we can photograph with our telescopes,
@@ -784,7 +784,7 @@ It becomes bigger and stronger, and we think that the quasars, which are the far
 Yes,
 
 [01:29:59] Michio Kaku:  
-are baby galaxies where we have this raging black hole having breakfast. They're quite young. They're still ravaging the stars and the gas around them. They're not quiescent like our black hole in the Milky Way galaxy. Our black hole is is it's already had its dinner, and it's quite mild. It's not eating anything right now. But the quasars, baby galaxies at the edge of the visible universe, these are the farthest objects you can photograph. These baby galaxies have raging black holes that are having breakfast. You can see them just ripping apart the gas and the molecules that that make up the quasars or quasi stellar objects, which we think are you know baby galaxies. Our galaxy, our Milky Way galaxy, was probably a quasar you know 12 billion years ago?
+are baby galaxies where we have this raging black hole having breakfast. They're quite young. They're still ravaging the stars and the gas around them. They're not quiescent like our black hole in the Milky Way galaxy. Our black hole is- it's already had its dinner, and it's quite mild. It's not eating anything right now. But the quasars, baby galaxies at the edge of the visible universe, these are the farthest objects you can photograph. These baby galaxies have raging black holes that are having breakfast. You can see them just ripping apart the gas and the molecules that make up the quasars or quasi-stellar objects, which we think are you know baby galaxies. Our galaxy, our Milky Way galaxy, was probably a quasar you know 12 billion years ago?
 
 [01:30:48] Art Bell:  
 Boy, that's hard to imagine. You said you were talking earlier about baby universes.
@@ -828,7 +828,7 @@ Pinch off a small baby balloon. Pinch off a little piece of the balloon so that 
 You create a new place for yourself.
 
 [01:34:59] Michio Kaku:  
-That's right. And you know Stephen Hawking's latest book is Black Holes and Baby Universes, where baby universes is central idea to the concept of a multiverse or megaverse that our universe is one bubble among many bubbles out there that form the multiverse or the megaverse.
+That's right. And you know Stephen Hawking's latest book is Black Holes and Baby Universes, where baby universes is a central idea to the concept of a multiverse or megaverse that our universe is one bubble among many bubbles out there that form the multiverse or the megaverse.
 
 [01:35:17] Art Bell:  
 But professor, if we could do that, wouldn't we be saying, "Let there be light"?
@@ -947,7 +947,7 @@ Maybe not this week, though.
 Right.
 
 [01:43:18] Art Bell:  
-Although, you know, what I raised when I came back. Can you imagine that? Another word's contact. Imagine contact any way you want. They reach us, we reach them. More likely, they would reach us, I suppose. And would there be, in your estimation, a prime directive that would keep that information from us, even if there was contact, or is it likely that that would be given to us as a gift that they considered us ready to receive?
+Although, you know, what I raised when I came back. Can you imagine that? Another- in other words, contact. Imagine contact any way you want. They reach us, we reach them. More likely, they would reach us, I suppose. And would there be, in your estimation, a prime directive that would keep that information from us, even if there was contact, or is it likely that that would be given to us as a gift that they considered us ready to receive?
 
 [01:43:54] Michio Kaku:  
 Yes, or there's a third possibility. If that would be, if you bump into an anthill, you don't go down to the ants and say, "I bring you trinkets, and I bring you beads, and I bring you knowledge and power and medicine." You go to the ants and you step on them.
@@ -965,10 +965,10 @@ Oh my god!
 They wouldn't have the sensors. They wouldn't have the imagination. They wouldn't have the intelligence to understand what this ten lane super highway is next door.
 
 [01:44:46] Art Bell:  
-Oh lord! I never thought about this. So somebody could come along and just build a highway through us, and we'd be like an ant hill gone.
+Oh lord! I never thought about this. So somebody could come along and just build a highway through us, and we'd be like an anthill gone.
 
 [01:44:52] Michio Kaku:  
-Yeah, we wouldn't even know it. Right. However, let me also point out that
+Yeah, we wouldn't even know it. Right. However, let me also point out that-
 
 [01:44:56] Art Bell:  
 Very depressing.
@@ -980,13 +980,13 @@ Yeah, we physicists and astronomers have now located 32 extrasolar planets in ou
 Yes,
 
 [01:45:07] Michio Kaku:  
-And we discover them at the rate of one a month now. That's how quickly we discover these planets, and
+And we discover them at the rate of one a month now. That's how quickly we discover these planets.
 
 [01:45:13] Art Bell:  
-Smaller and smaller at that.
+And smaller and smaller at that.
 
 [01:45:14] Michio Kaku:  
-They get smaller and smaller, right? And that's what's sending chills up our spine, knowing that these planets out there, we can detect them the size of Saturn. And however, there is one depressing thing: we have now so many planetary systems that we can actually catalog them, and we find much to our big disappointment that none of them have life as we know it on them. Their Jupiter-sized planets are in highly oval or elliptical shapes. Now that's very dangerous because if you if our Jupiter all of a sudden had an elliptical orbit and bypassed the Earth's orbit, it would literally fling the Earth into outer space.
+They get smaller and smaller, right? And that's what's sending chills up our spine, knowing that these planets out there, we can detect them the size of Saturn. And however, there is one depressing thing: we have now so many planetary systems that we can actually catalog them, and we find much to our big disappointment that none of them have life as we know it on them. Their Jupiter-sized planets are in highly oval or elliptical shapes. Now that's very dangerous because if you- if our Jupiter all of a sudden had an elliptical orbit and bypassed the Earth's orbit, it would literally fling the Earth into outer space.
 
 [01:45:55] Art Bell:  
 Now that is depressing.
@@ -1018,7 +1018,7 @@ Well, I think these calculations are too primitive. You cannot make any judgment
 Right.
 
 [01:48:42] Michio Kaku:  
-Frank Drake estimated that there should be ten thousand planets in our galaxy that have intelligent life. Carl Sagan estimated a million.
+Frank Drake estimated that there should be 10,000 planets in our galaxy that have intelligent life. Carl Sagan estimated a million.
 
 [01:48:51] Art Bell:  
 Wow!
@@ -1062,25 +1062,25 @@ Yeah. In 1998, two years ago, went down as the warmest year ever recorded in the
 I know.
 
 [01:53:36] Michio Kaku:  
-Last year would have made it, except for El Niño, but 1998 has gone down as the hottest year ever recorded in the history of science, and that goes back a thousand years. And by looking at tree rings and lake sediments, we can go back about a thousand years. And it's very humbling realizing that we are in a historic, geologically historic era, the hottest year ever recorded in the history of science. The last three months of this year, 2000, were the hottest months ever recorded by the National Weather Bureau.
+Last year would have made it, except for El Niño, but 1998 has gone down as the hottest year ever recorded in the history of science, and that goes back 1,000 years. And by looking at tree rings and lake sediments, we can go back about 1,000 years. And it's very humbling realizing that we are in a historic, geologically historic era, the hottest year ever recorded in the history of science. The last three months of this year, 2000, were the hottest months ever recorded by the National Weather Bureau.
 
 [01:54:07] Art Bell:  
 One after another.
 
 [01:54:08] Michio Kaku:  
-Yeah, in the hundred years since the United States has been calculating weather patterns, the last three months, January, February, March of 2000, were the hottest months recorded.
+Yeah, in the 100 years since the United States has been calculating weather patterns, the last three months, January, February, March of 2000, were the hottest months recorded.
 
 [01:54:19] Art Bell:  
 So, if you really lay it on the line for us, professor, what are our odds?
 
 [01:54:24] Michio Kaku:  
-Well, I think
+Well, I think-
 
 [01:54:24] Art Bell:  
 Present trends considered.
 
 [01:54:27] Michio Kaku:  
-I think we would have to put it pretty low, 10, 20%. It's pretty low. The way in which we are messing up the planet, and the fact that no one's doing anything about it - that's the frightening thing. The fact that we're just watching it happen. It's sort of like a deer caught in the headlights of a car, the deer sees it coming. The deer says to itself, "I think there's a car coming at me."
+I think we would have to put it pretty low, 10%, 20%. It's pretty low. The way in which we are messing up the planet, and the fact that no one's doing anything about it - that's the frightening thing. The fact that we're just watching it happen. It's sort of like a deer caught in the headlights of a car, the deer sees it coming. The deer says to itself, "I think there's a car coming at me."
 
 [01:54:51] Art Bell:  
 Yes,
@@ -1103,10 +1103,10 @@ Well, you know, there are some who are- they would say they're not caught in the
 Well, that's the best case scenario, but I think we as humans have to look at not just the best case scenario, but the most likely scenario. And the most likely scenario is that we will have sea level rise. We're going to have monster hurricanes, and a monster hurricane could dump a lot of water into Manhattan and flood the subway system. New Orleans is below sea level. New Orleans is a city that's most endangered because the greenhouse effect is below sea level for the most part.
 
 [01:56:24] Art Bell:  
-Did you know, Professor? They're evacuating some Pacific Islands now because they're going underwater.
+Did you know, Professor, they're evacuating some Pacific Islands now because they're going underwater?
 
 [01:56:31] Michio Kaku:  
-Yes, and you may be- you may have second thoughts before you buy beachfront property because you know by the time you retire and give them to your kids, the beachfront property may be worthless if one of the hurricanes develop. Hurricanes get their energy from warm water. That's where hurricanes get their ferocious power.
+Yes, and you may be- you may have second thoughts before you buy beachfront property because you know by the time you retire and give them to your kids, the beachfront property may be worthless if monster hurricanes develop. Hurricanes get their energy from warm water. That's where hurricanes get their ferocious power.
 
 [01:56:49] Art Bell:  
 Yes,
@@ -1115,22 +1115,22 @@ Yes,
 And as the ocean water is warm, it gives hurricanes more energy.
 
 [01:56:54] Art Bell:  
-Gee, I'm glad you brought that up because I'm sure you've heard that they just measured a half degree rise at 1,000 feet below sea level, and their detectable rise all the way down to 10,000 feet below sea level under the ocean. Now, it's an unimaginable amount of energy in my mind that could produce. I mean, it's not a bathtub for heaven's sakes. What could produce enough energy to cause a rise of a half degree at a thousand feet?
+Gee, I'm glad you brought that up because I'm sure you've heard that they just measured a half-degree rise at 1,000 feet below sea level, and a detectable rise all the way down to 10,000 feet below sea level under the ocean. Now, it's an unimaginable amount of energy in my mind that could produce. I mean, it's not a bathtub for heaven's sakes. What could produce enough energy to cause a rise of a half degree at 1,000 feet?
 
 [01:57:25] Michio Kaku:  
-Yes, we are talking about global warming. One of the reasons why the atmosphere of the Earth has only heated one degree after pumping all this carbon dioxide in the atmosphere, most scientists now realize that it's because it went into the oceans. The oceans do absorb a lot of heat, and they also absorb a lot of carbon dioxide. So we have a temporary sink that is preventing the Earth from rising more than just about a degree over the last hundred years. However,
+Yes, we are talking about global warming. One of the reasons why the atmosphere of the Earth has only heated one degree after pumping all this carbon dioxide in the atmosphere, most scientists now realize that it's because it went into the oceans. The oceans do absorb a lot of heat, and they also absorb a lot of carbon dioxide. So we have a temporary sink that is preventing the Earth from rising more than just about a degree over the last 100 years. However,
 
 [01:57:53] Art Bell:  
 However,
 
 [01:57:53] Michio Kaku:  
-sooner or later the oceans are going to rebel. They're going to say, "Well, look, I've absorbed enough carbon dioxide. I've absorbed enough heat. Now you take it, right?" And then at that point, the temperature of the Earth could rise very rapidly. You know, the North Pole and South Pole - they've heated parts of the South Pole have heated up four degrees, four degrees within the last fifty years.
+sooner or later the oceans are going to rebel. They're going to say, "Well, look, I've absorbed enough carbon dioxide. I've absorbed enough heat. Now you take it, right?" And then at that point, the temperature of the Earth could rise very rapidly. You know, the North Pole and South Pole - they've heated parts of the South Pole have heated up four degrees, four degrees within the last 50 years.
 
 [01:58:11] Art Bell:  
 I've heard that.
 
 [01:58:11] Michio Kaku:  
-That's catastrophic. You know, one degree in the last century is the average temperature rise of the Earth, but in the South Pole, it's been four degrees in the last fifty years in certain parts of the South Pole, and that's definitely causing concern.
+That's catastrophic. You know, one degree in the last century is the average temperature rise of the Earth, but in the South Pole, it's been four degrees in the last 50 years in certain parts of the South Pole, and that's definitely causing concern.
 
 [01:58:27] Art Bell:  
 Well, when the oceans give it back, they're going to give it back. In fact, actually, they're beginning to give it back now. We're getting the biggest hurricanes, the biggest typhoons that we've ever seen. Just really scary monsters of typhoons, and that's the beginning of the giveback, isn't it?
@@ -1294,20 +1294,20 @@ A false protection, plus it frightens the enemy because if you have a bulletproo
 Well, he shoots you in the head, is what he does. We'll be right back. Stay right where you are. I'm Art Bell. Dr. Kaku is my guest. We're going to open the phone line shortly for Dr. Kaku. I'm Art Bell. This is Coast to Coast AM in the nighttime.
 
 [02:18:18] Ross Mitchell:  
-Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222.
 
-The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and then 800-893-0903.
+The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:18:50] Art Bell:  
 That'd be all right. Good morning, everybody. My guest is one of our nation's premier theoretical physicists, co-founder of the string theory. He is Dr. Michio Kaku, and we're talking about really all that is. We'll get back to him in a moment.
 
-This is kind of a neat fax that I just got. That's from David Kagan. David is. He's the fellow who wrote something called Sunstroke, and he writes, "Dear Mr. Bell" - check this out, folks - "You have made possible a certain feature film titled Sunstroke, starring Steven Seagal. Without you, this film would not be going into production this fall. Producer Jeffrey Newman, Steven, and especially myself wish to thank you so very much for all your support for this. I greatly respect your wish to return into private life, but somehow suspect it's not over till the fat lady sings. Never let anything fall between the cracks. I'll be at the film's premiere. Thank you again for giving me the time of my life as a guest on your program and for everything. Best wishes, David Kagan."
+This is kind of a neat fax that I just got. That's from David Kagan. David is- he's the fellow who wrote something called Sunstroke, and he writes, "Dear Mr. Bell" - check this out, folks - "You have made possible a certain feature film titled Sunstroke, starring Steven Seagal. Without you, this film would not be going into production this fall. Producer Jeffrey Newman, Steven, and especially myself wish to thank you so very much for all your support for this. I greatly respect your wish to return into private life, but somehow suspect it's not over till the fat lady sings. Never let anything fall between the cracks. I'll be at the film's premiere. Thank you again for giving me the time of my life as a guest on your program and for everything. Best wishes, David Kagan."
 
-Now that's really something. I did make a couple of behind the scenes moves and I talked to Steven Seagal. But I didn't realize that this had coalesced. So there's a little peek at the future, folks.
+Now that's really something. I did make a couple of behind-the-scenes moves and I talked to Steven Seagal. But I didn't realize that this had coalesced. So there's a little peek at the future, folks.
 
 And by the way, I didn't really do much at all. I had David Kagan on as a guest. I talked briefly with Steven Seagal. I just put a couple of people together, and that's all. And I had no idea it coalesced into this, so I'm happy about that.
 
-Professor, speaking of sun strokes, there was some fairly recent news that suns, stars, if you will, just like ours, occasionally really go berserk for no discernible reason, and they flare out and destroy all the planets around them. I was a little worried about that, and that would be a sunstroke, all right. Could that happen to us?
+Professor, speaking of sunstrokes, there was some fairly recent news that suns, stars, if you will, just like ours, occasionally really go berserk for no discernible reason, and they flare out and destroy all the planets around them. I was a little worried about that, and that would be a sunstroke, all right. Could that happen to us?
 
 [02:21:11] Michio Kaku:  
 Possibly. Our sun is a rather ordinary yellow main sequence hydrogen burning star.
@@ -1556,7 +1556,7 @@ Right, that's right.
 All right, stay right where you are. We'll be right back. And in your market, if not, then from the high desert. Goodbye.
 
 [02:38:56] Ross Mitchell:  
-First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:39:25] Art Bell:  
 It is such sweet sorrow. Good morning, everybody. My guest is one of our nation's greatest theoretical physicists, Dr. Michio Kaku, from New York City, and we've got a link to his brand new website on ours. So I suggest you check it out for all the questions that we're not able to cover here. You just might find the answers there. And he has a wonderful, wonderful book called Visions. It's my favorite. Visions really is my favorite. Is one you've got to pick up and is available nationwide, Amazon.com, all the usual places. So pick it up, check it out, read it.
@@ -1786,7 +1786,7 @@ And they're dangerous. A loose nuke is is the worst thing possible. And there ha
 I didn't want to hear that, Doctor. Hold on, we're at the bottom of the hour. Several hundred incidents. Now, gee, I haven't read about that. Of you, Doctor Michio Kaku is here. I'm Art Bell. This is Coast to Coast AM.
 
 [02:58:30] Ross Mitchell:  
-And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:58:48] Art Bell:  
 You know, I thought maybe as the last piece, the piece of bumper music, the greatest piece ever sung.
@@ -1881,16 +1881,16 @@ That's right.
 And people often say that humanity is like a balloon looking for a needle. Right? It's just waiting to burst. Except the balloon says, "Nah, it can't happen." I mean, you know, I've been inflating for a long time. There's no needles out there, and the bubble could burst. It doesn't take much to deflate, you know, all our Pollyannaish optimism about maintaining nuclear weapons without an accident. I think sooner or later it may take a big accident with people dying, unfortunately, to shock the world to initiate the process of disarmament.
 
 [03:05:34] Art Bell:  
-That's quite a thing to think about. All right, west of the Rockies, you're on the air with Dr. Kaku. Good morning,
+That's quite a thing to think about. All right, west of the Rockies, you're on the air with Dr. Kaku. Good morning.
 
 [03:05:40] Caller 4 (Gabriella):  
-Dr. Kaku.
+Dr. Kaku?
 
 [03:05:41] Art Bell:  
-Yes,
+Yes?
 
 [03:05:42] Caller 4 (Gabriella):  
-This is Reverend Mother Gabriella from the island of Hawaii.
+This is Reverend Mother Gabriella from the Big Island of Hawaii.
 
 [03:05:46] Art Bell:  
 Mm-hmm.
@@ -1908,12 +1908,12 @@ Okay, thank you. Now my real question. I imagine you've read Immanuel Velikovsky
 That's right. I've perused his work.
 
 [03:06:24] Caller 4 (Gabriella):  
-And his theories about the that there were global catastrophes in historical times like 1500 to 1600 BC, 700 BC, and that these were caused by extraterrestrial agents. And he identifies them as Mars and Venus. And they seem this seems to dovetail into Dr. Tom Van Flandern's exploding planet hypothesis about Mars. Do you have any thoughts on that?
+And his theories about the- that there were global catastrophes in historical times like 1500 to 1600 BC, 700 BC, and that these were caused by extraterrestrial agents. And he identifies them as Mars and Venus. And they seem- this seems to dovetail into Dr. Tom Van Flandern's exploding planet hypothesis about Mars. Do you have any thoughts on that?
 
 [03:06:50] Michio Kaku:  
 Well, in that work, he thought that Venus was a comet that stabilized in its orbit around the sun. But a comet is nothing but a dirty snowball. They're only about 20 miles across. Venus is the size of the Earth. It's literally a twin of the Earth. By using computers, we can backtrack the motion of the planets for thousands of years. Newton's laws of motion are that accurate. And if you backtrack the motion of the planets for thousands of years, you don't find them bumping into each other. You don't find them causing Noah's flood. You don't find them causing the parting of the Red Sea and so on and so forth.
 
-Now, I think, however, the legacy of when worlds collide is interesting because we are now more receptive to asteroid impacts and devastations on geologic timescales, where asteroids we think did in fact kill off the dinosaurs and kill off the trilobites as well. So, I think one of the legacies of that work is that we're more accepting now of astronomical explanations for geologic catastrophes.
+Now, I think, however, the legacy of When Worlds Collide is interesting because we are now more receptive to asteroid impacts and devastations on geologic timescales, where asteroids we think did in fact kill off the dinosaurs and kill off the trilobites as well. So, I think one of the legacies of that work is that we're more accepting now of astronomical explanations for geologic catastrophes.
 
 [03:08:02] Art Bell:  
 Well, shouldn't we go to Mars, try and figure out what happened to Mars? It used to have water and air.
@@ -2013,13 +2013,13 @@ Okay, in fact there's a TV program called Sliders which talks about opening up w
 In H. G. Wells' famous novel The Invisible Man, the invisible man was blown in an explosion a few inches off our universe. So think of a tabletop with a man living just an inch off the surface. He would be invisible. The people on the tabletop could not see this invisible man floating just inches above the tabletop. He'd be floating in the fourth dimension, and that was the origin of invisibility in H.G. Wells' famous novel, The Invisible Man. That's why he was invisible.
 
 [03:16:13] Art Bell:  
-Well, Doctor, we're out of time, and I'm out of time, and it has been I cannot tell you over now the years actually having you on the program such a pleasure. You're such a treat. I want to thank you for being here tonight. Thank you for being part of my final program on the air.
+Well, Doctor, we're out of time, and I'm out of time, and it has been, I cannot tell you, over now the years actually having you on the program, such a pleasure. You're such a treat. I want to thank you for being here tonight. Thank you for being part of my final program on the air.
 
 [03:16:32] Michio Kaku:  
 Well, thank you, Art. It's been a wild ride and it's been a lot of fun, and that's what science is all about.
 
 [03:16:38] Art Bell:  
-That's right, Doctor. You take care, and I'm sure we will touch one another one way or another in the future.
+That's right. Doctor, you take care, and I'm sure we will touch one another one way or another in the future.
 
 [03:16:47] Michio Kaku:  
 That's right, we will.
@@ -2031,4 +2031,4 @@ Take care, my friend.
 Okay.
 
 [03:16:50] Art Bell:  
-Good night. All right. Well, listen, I told you all that I'm not good at goodbyes, and I'm not, and that is why I prevented callers from saying goodbye to me. I made that a condition of their getting on the air with Dr. Kaku that they don't break into goodbyes from me because I don't I don't know how to handle it, and I also don't know how in words to sum up the pleasure of such a long career on the air. I don't have words for that, and since I don't have words for it, I better not try, huh? In other words, there's nothing to say. There's literally nothing to say except goodbye. Thank you all for being here for all this time. I'm just I'm lousy at it. So goodbye.
+Good night. All right. Well, listen, I told you all that I'm not good at goodbyes, and I'm not, and that is why I prevented callers from saying goodbye to me. I made that a condition of their getting on the air with Dr. Kaku that they don't break into goodbyes from me because I don't know how to handle it, and I also don't know how in words to sum up the pleasure of such a long career on the air. I don't have words for that, and since I don't have words for it, I better not try, huh? In other words, there's nothing to say. There's literally nothing to say except goodbye. Thank you all for being here for all this time. I'm just- I'm lousy at it. So goodbye.
