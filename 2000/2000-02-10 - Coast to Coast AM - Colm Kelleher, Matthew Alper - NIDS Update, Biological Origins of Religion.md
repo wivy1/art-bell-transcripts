@@ -1173,22 +1173,19 @@ All right, and and also to to quote, you know, the the theus. Here's a quote by 
 Here's one to support you, and I asked, so I received. It says, " You were asked if there was any documentation of individuals who hit their head or whatever, and then perhaps became less religious." Well, I've got a friend in Ohio who was very religious. He went to church all the time, church events, prayed a lot, read religious books, wore religious T-shirts, went out evangelizing, you know, the whole works. He was a stagehand, and he was in Tennessee doing a gig, where he was 30 feet up on a scaffold. He fell that 30 feet down, and basically hit his head. He has not been the same since. he now does not go to church, does not pray, does not act the same, does not do the same religious things he did before. He now cusses, which is something he would never have done before. He's always telling everyone he is not the same person now as before. He even emailed the other day telling me he has doubts. He's even a Christian now. So, as your guest said, that's you. Perhaps there are cases out there, but they're just not reported. I know my friend Mark is not at all willing to come out and tell individuals about his new self, as he's somewhat, I think, ashamed of how he's acting now.
 
 [01:46:28] Matthew Alper:  
-Mm It's probably see the reason that I mean the majority of the science is because they haven't really speculated speculated on a god part of the brain and also because one of the battles that I have to contend with or that this science that I call bio theology has to contend with is the fact that what would have been most of its proponents the scientists are religious as well to a large degree just because one has a
+Mm. It's probably, see, the reason that, I mean, the majority of the science is because they haven't really speculated speculated on a God part of the brain, and also because one of the battles that I have to contend with, or that this science that I call bio-theology has to contend with, is the fact that what would have been most of its proponents, the scientists, are religious as well to a large degree. Just because one has a...
 
 [01:46:55] Art Bell:  
-Oh I don't know about that
+Oh, I don't know about that.
 
 [01:46:57] Matthew Alper:  
-Well
+Well...
 
 [01:46:57] Art Bell:  
-I interview a lot of scientists here on the air
-
-[01:47:00] Matthew Alper:  
-And
+I interview a lot of scientists here on the air.
 
 [01:47:00] Art Bell:  
-A lot of them when I pin them down and I do it all the time I say do you believe in in the god the god of the Bible long pause no so a lot of men have hard science
+And a lot of them, when I pin them down, and I do it all the time, I say, "Do you believe in in the God, the God of the Bible?" Long pause. "No." So a lot of men of hard science...
 
 [01:47:13] Matthew Alper:  
 But but if you but if you ask them, if you ask them if there's a creator and if they believe in a soul, a lot of them will. I think the majority of them will because they still possess a spiritual function. They might, because of their training and in logic, they might have, you know, abandoned the, you know, their their conventional religions. But most of them will still tell you if you ask people if you want to get to the heart of someone's beliefs, even if they deny a god. Say, do you believe that your conscious experience, that your actions are just the stirrings of an organic machine that you have no control over, or do you believe in free will? Do you believe that there's a force in you that gives you the, you know, the right and ability to make choices? most people will be very reluctant to forfeit their soul. To say, " Nope, I'm just a chance combination of atoms," you know, being thrust through the whirlwind of time. Consciousness is a hallucination that has no bearing on the infinite, eternal world, and I am not immortal.
