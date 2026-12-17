@@ -1925,25 +1925,16 @@ To use it. But be careful about calling Ted your friend. I mean, he said somethi
 Well, actually, I have new data. There's another data
 
 [02:51:06] Art Bell:  
-Point. All right, another data point. We shall get to shortly. If you would like Richard C. Hoagland's material, and a good starting point, I think would be the Monuments of Mars. or you would like a signed first edition? That is an autographed copy, first edition of my book, which is now only going to be available for a few more days. That's how fast it's, and the whole first printing is going to be gone. Either way, for Richard's materials or my new book, The Quickening, you can call 24 hours a day 1-800-864-7991. That's 1-800-864-7991. From the High Desert, this is CBC, the talk station, AM fifteen hundred
+Point. All right, another data point. We shall get to shortly. If you would like Richard C. Hoagland's material, and a good starting point, I think would be the Monuments of Mars. or you would like a signed first edition? That is an autographed copy, first edition of my book, which is now only going to be available for a few more days. That's how fast it's, and the whole first printing is going to be gone. Either way, for Richard's materials or my new book, The Quickening, you can call 24 hours a day 1-800-864-7991. That's 1-800-864-7991. From the High Desert, this is CBC.
 
-[02:52:12] Unknown Speaker 26:  
-KSTP.
+[02:52:05] Unknown Speaker 26:  
+The talk station, AM fifteen hundred KSTP.
 
-[02:52:29] Ross Mitchell:  
-702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here
-
-[02:53:10] Art Bell:  
-Again, Art
-
-[02:53:11] Ross Mitchell:  
-Bell.
+[02:52:46] Ross Mitchell:  
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:53:12] Art Bell:  
-Good morning, everybody. Richard C. Hoagland is my guest, and this morning's program has not been, as as you can tell, a caller-driven program. We may get to a few calls here. I don't know. I've got something that I think Richard is going to very much enjoy in a moment,
-
-[02:53:31] Unknown Speaker 27:  
-Or maybe not.
+Good morning, everybody. Richard C. Hoagland is my guest, and this morning's program has not been, as you can tell, a caller-driven program. We may get to a few calls here. I don't know. I've got something that I think Richard is going to very much enjoy in a moment, or maybe not.
 
 [02:53:32] Art Bell:  
 It is a fresh Associated Press report. Maybe he can explain it. I sure can. Nine six six zero six zero. All right. What I'm going to do is read an Associated Press story. Clear the wire at 3:09 a.m. Sent to me by Robert, my affiliate at K2MS. It's entitled "Physicist Theorizes Space Is Not the Same in All Directions." Far from a random jumble of galaxies in empty space, two physicists now say the universe may have an ordered structure. The Kansas and New York scientists say they studied scores of distant galaxies and they found that radio signals from one part of the heavens acted differently than those from other parts. Essentially, they say the universe has structure that extends billions of light years across space. The discovery, should it hold, could have any number of explanations, according to the researchers. Among them, that the Big Bang that many believe created the universe was not a uniform blast, but in effect bulged out in more than one direction, or it could mean there's some physical force that scientists have previously overlooked.
@@ -2241,7 +2232,7 @@ Yes.
 [03:08:08] Caller 5:  
 Okay. There's a super mall here. That has the Navy store here.
 
-[03:08:18] Unknown Speaker 28:  
+[03:08:18] Unknown Speaker 27:  
 Okay. Okay.
 
 [03:08:21] Caller 5:  
@@ -2265,7 +2256,7 @@ Exactly.
 [03:09:37] Caller 5:  
 You know what I'm talking about? Yeah. You know, and so it was just weird because I went in. She never looked up at me once, not even once. No eye contact. But I, I just decided to leave. But I, I said, well, can you tell me where the nearest bathroom is? Because I'm four months along, pregnant, you know, first I had to go to the bathroom at the wrong time. But she goes, yes. She goes, the closest one is right outside the doorway, down the hall, and to the right. So before, which is stupid, what I did is I did exactly what she said. But I went down this hallway in the mall, thinking you know it's just a hallway in the mall, never looking up to see what the hallway sign said above where I was going, right? I went down this hallway. I swear to you, this is a hundred percent true story. I have no reason to lie. I went down this hallway, which had cameras, you know, like cameras when you see in the malls, in the hallways. But then I took a left because then it did say down there that there was a bathroom, and I saw two huge rooms with cast iron like steel doors, and they said that there was there showers, shower rooms which I don't know why they have in the mall, but I'm just trying to everything I saw down there. Then I saw someone opening a door. I was a man dressed like she was, but it was a man. I mean he had this head set on too.
 
-[03:10:52] Unknown Speaker 28:  
+[03:10:52] Unknown Speaker 27:  
 Mm-hmm.
 
 [03:10:53] Caller 5:  
