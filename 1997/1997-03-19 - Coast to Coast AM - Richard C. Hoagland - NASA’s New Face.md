@@ -229,7 +229,7 @@ All right, hold that thought. We'll pick up right there when we come back. All r
 [00:23:05] Unknown Speaker 3:  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[00:23:28] KSTP Station ID:  
+[00:23:28] KSTP Station ID (recording):  
 AM fifteen hundred KSTP.
 
 [00:23:29] Ross Mitchell:  
@@ -2161,7 +2161,7 @@ Well, because as with all of the things human, what starts out with the noblest 
 [02:50:28] Art Bell:  
 All right, Richard, hold tight. We'll be back to you, and we are going to go to the phones next hour, aren't I? Managed to get to your website into the links concerning the frog and hail bomb. Yikes! The ramifications of levitation of biological beings are tremendous. I suggest you go up to the website and take a look too. This is CBC.
 
-[02:50:59] KSTP Station ID:  
+[02:50:59] KSTP Station ID (recording):  
 1500 KSTP.
 
 [02:51:31] Ross Mitchell:  
@@ -2452,7 +2452,7 @@ From the high desert, you're listening to the independent CBC Radio Network. A l
 [03:09:47] Unknown Speaker 5:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[03:09:56] KSTP Station ID:  
+[03:09:56] KSTP Station ID (recording):  
 The talk station AM 1500 KSTP.
 
 [03:10:06] Art Bell:  
