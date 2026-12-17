@@ -386,7 +386,7 @@ Well, we'll see what they say because no matter what they say, it'll be more con
 Yeah, of course. So it'll be interesting. All right, now look, I want to turn for a second to this major- the major, the glass tunnel of Mars revisited. Talk to me about what I'm seeing here, folks. Go to the website and take a look along with me here, because this is an astounding picture. This is not rocks. There's no way this is rocks. How, Richard? How long is this thing?
 
 [00:26:33] Richard C. Hoagland:  
-Okay, this is one of the questions that Arthur asked because you know Malin doesn't do a very good job of tabulating his data, but we put on the web. And if you go to you know the program area of Art's site tonight and go over to the glass image line and click on that, you'll see a whole series of images that I uploaded to Keith earlier this evening while Frasier was in the background. That's why I was watching Frasier. I wanted something in the background while I was doing this grunt work.
+Okay, this is one of the questions that Arthur asked because you know Malin doesn't do a very good job of tabulating his data, but we put on the web. And if you go to, you know, the program area of Art's site tonight and go over to the glass image line and click on that, you'll see a whole series of images that I uploaded to Keith earlier this evening while Frasier was in the background. That's why I was watching Frasier. I wanted something in the background while I was doing this grunt work.
 
 [00:26:58] Art Bell:  
 Well, it was odd that I saw it, did all the emails, and then called you, and you said I saw it. It was weird.
@@ -416,7 +416,7 @@ If you look at the left-hand side, that's the full MGS image.
 Yes.
 
 [00:27:42] Richard C. Hoagland:  
-Which is about oh three miles wide and maybe twelve miles long. So just take a ruler and measure it, and you can get the width. The tunnel, the feature we're focusing in on, and the close up on the right, is about 600 feet wide, and it's around 4,500 to 5,000 feet long. All right, at an image scale of 3 meters per pixel. So we're looking at a very large structure. Now, what makes it stand out in my mind as soon as I saw it, and I was going through this 60,000 images that Malin had dumped, and I didn't pick this image at random. I was actually beginning to do a survey around Cydonia.
+Which is about oh three miles wide and maybe twelve miles long. So just take a ruler and measure it, and you can get the width. The tunnel, the feature we're focusing in on in the close-up on the right, is about 600 feet wide, and it's around 4,500 to 5,000 feet long. All right, at an image scale of 3 meters per pixel. So we're looking at a very large structure. Now, what makes it stand out in my mind as soon as I saw it, and I was going through this 60,000 images that Malin had dumped, and I didn't pick this image at random. I was actually beginning to do a survey around Cydonia.
 
 [00:28:24] Art Bell:  
 Yes.
@@ -452,13 +452,13 @@ That back when Mars had oceans and atmosphere and was warm and wet, as the geolo
 Right?
 
 [00:30:02] Richard C. Hoagland:  
-So I'm looking at these images, and they're little tiny strips. You know, I mean, 12 miles by two miles is a very small area. So I'm looking at this and popping them up and enlarging them, and suddenly my eye falls on this crack at the bottom of one of these images, out to the northwest of Cydonia, and I enlarged it, and there was this whopping big. It looked like the Lincoln Tunnel.
+So I'm looking at these images, and they're little tiny strips. You know, I mean, 12 miles by two miles is a very small area. So I'm looking at this and popping them up and enlarging them, and suddenly my eye falls on this crack at the bottom of one of these images, out to the northwest of Cydonia, and I enlarged it, and there was this whopping big… it looked like the Lincoln Tunnel.
 
 [00:30:30] Art Bell:  
 Lincoln Tunnel.
 
 [00:30:31] Richard C. Hoagland:  
-It looked like a glass sheathed tube, sinuously coming down the picture in a crevasse, in a declivity in the surface where the sediments had blown away, and what made it really stunning was two features. One was the glass; you can clearly see there's a translucent substance in a tube-like geometry.
+It looked like a glass-sheathed tube, sinuously coming down the picture in a crevasse, in a declivity in the surface where the sediments had blown away, and what made it really stunning was two features. One was the glass; you can clearly see there's a translucent substance in a tube-like geometry.
 
 [00:30:55] Art Bell:  
 It does look that way, yes.
@@ -542,13 +542,13 @@ Well, but you have to come up with it.
 By water, by erosion, by whatever.
 
 [00:33:27] Richard C. Hoagland:  
-Well, you have to come up with a mechanism for making it. And Ron Nicks, who is, as you know, is one of our geologists. He's been on the show, has done a whole paper on this thing, which we're going to post probably tomorrow. And let me read you what he says. All right, here's a geologist working for a major geotectonic firm there in Las Vegas now.
+Well, you have to come up with a mechanism for making it. And Ron Nicks, who is, as you know, is one of our geologists, he's been on the show, has done a whole paper on this thing, which we're going to post probably tomorrow. And let me read you what he says. All right, here's a geologist working for a major geotectonic firm there in Las Vegas now.
 
 [00:33:45] Art Bell:  
 Sure. Sure. What does he say?
 
 [00:33:46] Richard C. Hoagland:  
-He says there is already a groundswell of evidence for engineered structures on the surface of Mars. The Cydonia region alone has produced some convincing evidence of past construction. Not to mention the many other images that show what we would be bewildering geology, but sound engineering. That seems to me to be the simplest, most rational explanation for the tunnel. We're looking at the exhumed remains of the Lincoln Tunnel. The only thing is, it just happens to be on another planet.
+He says there is already a groundswell of evidence for engineered structures on the surface of Mars. The Cydonia region alone has produced some convincing evidence of past construction, not to mention the many other images that show what would be bewildering geology, but sound engineering. That seems to me to be the simplest, most rational explanation for the tunnel. We're looking at the exhumed remains of the Lincoln Tunnel. The only thing is, it just happens to be on another planet.
 
 [00:34:18] Art Bell:  
 The Cydonia tunnel, it might be called.
