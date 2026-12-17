@@ -1888,10 +1888,10 @@ Right.
 Okay. Now here is a reversal that really I'm still scratching my head over. It appears to be totally incongruent with what he's saying forward, and I'm just going to run it and let people decipher themselves. Maybe Ed could even fax you and explain.
 
 [02:00:53] Ed Dames (recording):  
-Let me tell you what PSI TECH stands by. There is a in the Sidonia region. There is one specific feature that we have remote viewed time and time again. We were so astounded by it. And again, don't forget that these are very interesting to us. Okay, PSI TECH,
+Let me tell you what PSI TECH stands by. There is a in the Cydonia region. There is one specific feature that we have remote viewed time and time again. We were so astounded by it. And again, don't forget that these are very interesting to us. Okay, PSI TECH,
 
 [02:01:10] David John Oates:  
-What's next now? I'm sorry, he's talking about the remote viewing Sidonia.
+What's next now? I'm sorry, he's talking about the remote viewing Cydonia.
 
 [02:01:16] Art Bell:  
 Right.
