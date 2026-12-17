@@ -4,7 +4,7 @@
 **Guest:** Beverly Jaegers  
 **Topics:** Remote Viewing, Psychic Investigation  
 
-[00:00:39] Ross Mitchell:  
+[00:00:39] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:01:17] Art Bell:  
@@ -1008,7 +1008,7 @@ Have to know that. If when the case is over, yeah, If somebody wants to write it
 [00:56:21] Art Bell:  
 Does the police generally, rarely, at the end of a case when it's successfully solved, credit the sensitive? Ah, Beverly, hold on. We'll get right back to you. Bottom of the hour coming up, real quick. I'm Art Bell. This is Coast to Coast AM. PSI ability. Being a sensitive, you all have it to one degree or another. Do you want more?
 
-[00:57:47] Ross Mitchell:  
+[00:57:47] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295.
 
 [00:58:21] Art Bell:  
@@ -1323,7 +1323,7 @@ And we kind of worked for the same clients a time, they weren't really sure who 
 [01:16:39] Art Bell:  
 I understand fully. They'd be suspicious, even. Yes. Beverly, hold on. We're at the top of the hour. When we come back, we will open the lines and allow you to ask questions, if you wish. I'm Art Bell.
 
-[01:18:00] Ross Mitchell:  
+[01:18:00] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:18:34] Art Bell:  
@@ -1773,7 +1773,7 @@ I call it intuition, and I want to get rid of it.
 [01:36:25] Art Bell:  
 All right, good. Hold the line. Stay right where you are. That actually is a really, really good question, and we'll ask it when we get back.
 
-[01:38:10] Ross Mitchell:  
+[01:38:10] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:38:44] Art Bell:  
