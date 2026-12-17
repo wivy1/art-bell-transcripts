@@ -74,7 +74,7 @@ He has not said. But I have seen reports. I have not talked to him personally. I
 Well, Dan Aykroyd says he's got it. I'm betting he's got it.
 
 [00:07:39] Whitley Strieber:  
-Well, that would be my assumption. I think he's extremely straightforward, honest, and competent in this area. In fact, in every area, as far as I know, but certainly in this one. So, yeah, I would think he probably does have it. In any case, that's not the only thing. You know, I was the FAA immediately said that it was a weather phenomenon. However, the witnesses said that it was an that it made a hole through the clouds
+Well, that would be my assumption. I think he's extremely straightforward, honest, and competent in this area. In fact, in every area, as far as I know, but certainly in this one. So, yeah, I would think he probably does have it. In any case, that's not the only thing. You know, I was the FAA immediately said that it was a weather phenomenon. However, the witnesses said that it was an- that it made a hole through the clouds-
 
 [00:08:09] Art Bell:  
 When it shot up.
@@ -92,7 +92,7 @@ Yes,
 These are qualified airline workers; they know what they're looking at.
 
 [00:09:32] Whitley Strieber:  
-Well, exactly, they know what they're looking at, and
+Well, exactly, they know what they're looking at, and-
 
 [00:09:35] Art Bell:  
 So how are they so easily dismissed?
@@ -128,7 +128,7 @@ We're going to keep our mouths shut, and maybe the fact that they ignore it send
 It was.
 
 [00:13:28] Whitley Strieber:  
-Yeah, indeed, that we begin to do things that say no, we're ready to do something. We're not going to ignore this anymore, and I think we should build that, and we should do more of it because in the years, the eleven years I had of close encounters with the visitors, there was a lot of close encounters, a lot of them. I learned that they are very very adept at picking up thought. They do it as naturally as we pick up vocal sounds, just as easily.
+Yeah, indeed, that we begin to do things that say no, we're ready to do something. We're not going to ignore this anymore, and I think we should build that, and we should do more of it because in the years, the 11 years I had of close encounters with the visitors, there was a lot of close encounters, a lot of them. I learned that they are very very adept at picking up thought. They do it as naturally as we pick up vocal sounds, just as easily.
 
 [00:14:01] Art Bell:  
 Oh, Whitley, I've got to ask you now. On two occasions, I've had the opportunity to interview this fellow Jim Sparks, and I wonder if you heard the programs either one of them.
@@ -140,7 +140,7 @@ I heard the second of those programs, and I've also interviewed Jim Sparks. Or L
 Okay, and your impression?
 
 [00:14:25] Whitley Strieber:  
-You know, I can't come to rest on that one. I, it's his experience is so much more open and kind of easy to deal with mentally than my own was. I was in the eleven years of experience I had. It was an enormous struggle, beginning, middle, and end. A to overcome the fear, and B to even manage any kind of communication at all. And there were so few instances where it was absolutely straightforward physical face-to-face contact, and annoyingly enough, mostly that happened not to me, but to witnesses-people I drew to my cabin to witness it. They always had the straightforward contact, and then I would be left with the flashing lights and the weird experiences. So I don't know where to come out with Jim Sparks. I think a lot of what he says has a very authentic ring to it. I will certainly say that, and I would love to interview him. It's something I've got on my agenda for Dreamland.
+You know, I can't come to rest on that one. I, it's his experience is so much more open and kind of easy to deal with mentally than my own was. I was in the 11 years of experience I had. It was an enormous struggle, beginning, middle, and end. A to overcome the fear, and B to even manage any kind of communication at all. And there were so few instances where it was absolutely straightforward physical face-to-face contact, and annoyingly enough, mostly that happened not to me, but to witnesses-people I drew to my cabin to witness it. They always had the straightforward contact, and then I would be left with the flashing lights and the weird experiences. So I don't know where to come out with Jim Sparks. I think a lot of what he says has a very authentic ring to it. I will certainly say that, and I would love to interview him. It's something I've got on my agenda for Dreamland.
 
 [00:15:31] Art Bell:  
 Well, his memory is so intact about the whole thing. Exactly. He claims the reason for that is that he was so damn angry. He fought them and fought them and fought them, and he says that's why he has such a detailed memory. By the way, before we get away, you opened up with the meteorites, yeah. And I would like to say that you know, when something flashes across the sky, we cannot call it a flying saucer unless we have a flying saucer basically hovering right above or one that has landed.
@@ -218,10 +218,10 @@ And I was fascinated, of course. By that time, I had read the Berlitz book on Ro
 Did he describe the debris?
 
 [00:23:35] Whitley Strieber:  
-Well, he said, "Yeah." He said that the debris was badly mangled, and they couldn't do anything to it. In other words, it was all bent and broken, but they could not change the shape of it at all. There was nothing they could do to it, and it dovetailed with the descriptions of it that were that came from the. And I'm going to forget his name, unfortunately, The officer who remembered his father bringing it in as a boy, and he's Jesse
+Well, he said, "Yeah." He said that the debris was badly mangled, and they couldn't do anything to it. In other words, it was all bent and broken, but they could not change the shape of it at all. There was nothing they could do to it, and it dovetailed with the descriptions of it that were- that came from the officer. And I'm going to forget his name, unfortunately, the officer who remembered his father bringing it in as a boy, and he's-
 
 [00:24:07] Art Bell:  
-Marcel.
+Jesse Marcel.
 
 [00:24:07] Whitley Strieber:  
 I mean Jesse Marcel. Yeah, and in fact Jesse Marcel Senior's videotaped comments about it that it was as thin as a cigarette paper, but as the foil it used to be in cigarette packs in those days, but that you couldn't even shoot a bullet through it. And apparently Mickey had about the same experience with it. In any case, he introduced me to General Arthur Exon, saying that General Exon was his had been his commanding officer, and he knew a great deal more about this than Mickey did. I spent a whole couple hours in total on the telephone, two or three calls with General Exon, who gave a brief interview to Stanton Friedman that appeared in a book about Roswell, which confirms that he did say these things. But he said that everyone from Truman on down had known this thing was not of this world within 24 hours of their finding it. Now, to me, that confirmed it. And I wrote a whole novel called Majestic based on the things he told me about the reasons for the secrecy and why the CIA had gotten involved and on and on, all kinds of stuff, fascinating stuff. But the reason for this interest seemed to me to have to do with the presence of those bombs. Now, fast forward to February of 1954. Dwight D. Eisenhower disappears for an afternoon. A very strange event that UFO investigators like Stanton Friedman have investigated thoroughly and found such things as he allegedly went to the dentist. However, the dentist was never sent a letter of thanks from the White House, which was extremely unusual. And the dentist, when questioned, would never admit to having seen the president. General Exon intimated that the president had had a close encounter of the third kind at Muroc Air Force Base in at that time, and I think it had to do with nuclear weapons and the fact that there was a tripwire out there that if we were to detonate nuclear weapons in violence again, something very something would happen that would we would not like. That is too far to go.
@@ -317,7 +317,7 @@ I really hadn't thought about how they would react. That's interesting.
 Well, I don't know how they would react. I don't know what kind of people they are, what kind of culture they have. I know a fair amount about Iran because, while I certainly don't put their names up on our website, we do have correspondents in Iran from on Unknown Country who write us all the time, and they're very Western people. They're very oriented toward the West, and they're trapped because what happened after the Mullahs took over, they very intelligently took the existing intelligence service of the Shah and transformed it into something like the Stasi or the Gestapo or the KGB, and you can't even whisper in Iran now without it being heard all the way up to the top, if necessary. And the result is this is a country of people who don't really want it to be the way it is. Who've been captured. They're more like people behind the Iron Curtain were during the Cold War. We always think of the Iranians, oh, they all want this, but the actual truth is that the number of people who are fundamentalists and who are on Ahmadinejad's side are not. It's not large, and that's reflected in their elections.
 
 [00:38:07] Art Bell:  
-But hasn't it always been true of governments that would own the world? I mean, majority has not necessarily been with them, but a lot of got a lot of gone along to get along.
+But hasn't it always been true of governments that would own the world? I mean, a majority has not necessarily been with them, but a lot have gone along to get along.
 
 [00:38:17] Whitley Strieber:  
 Have been gone along to get along because they were forced to. Like the Nazis, never won a majority until they could control the elections, and they got in because Hindenburg basically got old and weak and let Hitler in. The and in the case of the Iranians, there was such a an explosion against the Shah. The intellectuals, middle class, the educated sort of pro Western middle class thought they could control what was happening, and it just ran totally away from them, totally.
@@ -349,7 +349,7 @@ Thank you very much, Art.
 [00:40:44] Art Bell:  
 Have a good night. We'll do it again soon. I'm Art Bell. This is Coast to Coast AM.
 
-Hey, everybody, coming up in a moment, Nick Pope. That's going to be very, very interesting. I want to address something very quickly. A shout out to everybody at `thefantasticforum.com`. Yo, pirates. Hey, that brings up the subject of the internet, and I want to register a formal complaint here. There is somebody on `MySpace.com` who is pretending to be me. I got an email about it several days ago, which reads: "There is a MySpace page, Art, where a user is listed as you, and annoyingly, the first thing he does is he's got a little thing at the top. 'Let me assure you, I really am Art Bell.'" Well, no, he isn't. No, he isn't. It's `www.myspace.com` forward slash Art Bell one, and that is not me, much as it may look like me. And there's nothing really objectionable on the page, except for the fact that the guy is assuring everybody that he's me and he's not. I've written to the abuse people at MySpace and received no answer at all, and it seems to me that's pretty big abuse when somebody is now. There's a million things that are not true that are written about me on the web every day. I'm used to it. That's part of the job, but to have an entire page devoted to claiming that it's you when it isn't is a little bit over the top. I would say so. If anybody at MySpace is listening, hey folks, do something about that. That's not me. That's a pretender, and a pretty boldface one at that. Saying, "Oh, I can assure you, I'm Art Bell," and he's collected a whole bunch of very nice people who think it's Art Bell. Well, it's not.
+Hey, everybody, coming up in a moment, Nick Pope. That's going to be very, very interesting. I want to address something very quickly. A shout out to everybody at `thefantasticforum.com`. Yo, pirates. Hey, that brings up the subject of the internet, and I want to register a formal complaint here. There is somebody on `myspace.com` who is pretending to be me. I got an email about it several days ago, which reads: "There is a MySpace page, Art, where a user is listed as you, and annoyingly, the first thing he does is he's got a little thing at the top. 'Let me assure you, I really am Art Bell.'" Well, no, he isn't. No, he isn't. It's `www.myspace.com` forward slash Art Bell one, and that is not me, much as it may look like me. And there's nothing really objectionable on the page, except for the fact that the guy is assuring everybody that he's me and he's not. I've written to the abuse people at MySpace and received no answer at all, and it seems to me that's pretty big abuse when somebody is now. There's a million things that are not true that are written about me on the web every day. I'm used to it. That's part of the job, but to have an entire page devoted to claiming that it's you when it isn't is a little bit over the top. I would say so. If anybody at MySpace is listening, hey folks, do something about that. That's not me. That's a pretender, and a pretty boldface one at that. Saying, "Oh, I can assure you, I'm Art Bell," and he's collected a whole bunch of very nice people who think it's Art Bell. Well, it's not.
 
 Nick Pope, coming up in a moment. Nick Pope used to run the British government's UFO project. That's no trivial matter. The British government's UFO project at the Ministry of Defence. Initially skeptical himself, his investigation of newly reported UFO incidents and access to government files on the whole subject soon convinced him that the phenomena raised important national security issues. Very important because the one thing governments have said specifically ours is whatever they are, they're not a threat to national security. Right? Important national security issues, especially when the witnesses were military pilots or where UFOs were tracked on radar, Nick also looked into other mysteries such as alien abductions and, of course, crop circles. He now continues his research in a private capacity and is recognized as a leading authority on UFOs and the unexplained. He's done work, extensive media work, lectured all around the world, and has acted as a consultant on several TV documentaries. In a moment, Nick Pope.
 
@@ -416,7 +416,7 @@ Yes, it almost certainly would have done, although because great efforts were ma
 I see.
 
 [00:56:05] Nick Pope:  
-Now that
+Now that-
 
 [00:56:05] Art Bell:  
 Well, maybe it started out saying something like, "I'm a relative of a British royal family member who has just passed away, leaving a giant fortune unattended," and you know, or something like that.
@@ -428,13 +428,13 @@ Sure,
 Joking.
 
 [00:56:20] Nick Pope:  
-Yeah, we. I mean, we don't know, but it's interesting. I think what will happen now is that, as has happened with other important releases under the Freedom of Information Act, other researchers will doubtless make further requests in relation to this document, and they'll chip away at the bits that have been blacked out, and they'll appeal the decision. And I suspect that over the next few months, we'll possibly get to know a little bit more about this, and it might shed some light on why they weren't able to attract any of the known remote viewers, and that, of course almost doomed the study. Before-
+Yeah, we. I mean, we don't know, but it's interesting. I think what will happen now is that, as has happened with other important releases under the Freedom of Information Act, other researchers will doubtless make further requests in relation to this document, and they'll chip away at the bits that have been blacked out, and they'll appeal the decision. And I suspect that over the next few months, we'll possibly get to know a little bit more about this, and it might shed some light on why they weren't able to attract any of the known remote viewers, and that, of course, almost doomed the study before it was-
 
 [00:57:05] Art Bell:  
 I was going to say, if they couldn't get hold of any of the real remote viewers, how did they do the study?
 
 [00:57:10] Nick Pope:  
-Well, what they did is they relied on novices, and they said to be fair, they were still obviously hoping to attract people with a track record in this. But there is a there a couple of quotes which are quite interesting on this. I mean, the first one is let me just read a couple of quotes if I may. Right at the bottom of page 107 of this document, and I'll perhaps I should mention that people can actually now obtain this document themselves. It's on, yeah, it's on the Ministry of Defence website, which is just mod.uk, and then from the A to Z menu, go to F for Freedom of Information, and once you hit that, this document is pretty much the top choice, and it will be readily apparent in the Freedom of Information section, and it's just called remote viewing.
+Well, what they did is they relied on novices, and they said to be fair, they were still obviously hoping to attract people with a track record in this. But there are a couple of quotes which are quite interesting on this. I mean, the first one is let me just read a couple of quotes if I may. Right at the bottom of page 107 of this document, and I'll perhaps I should mention that people can actually now obtain this document themselves. It's on, yeah, it's on the Ministry of Defence website, which is just `mod.uk`, and then from the A to Z menu, go to F for Freedom of Information, and once you hit that, this document is pretty much the top choice, and it will be readily apparent in the Freedom of Information section, and it's just called remote viewing.
 
 [00:58:23] Art Bell:  
 Excellent.
@@ -472,7 +472,7 @@ Well, the one possible answer to that is that I had actually written about it. I
 Nick, I've interviewed most of the known remote viewers. I'm impressed. I believe what they're doing is real. I think it has application. In fact, to the degree that I even believe that we're still doing it now, most every remote viewer will tell you no, they don't think so. But you know, they kind of speak out of both sides of their mouth because, on the other hand, they will assure you that remote viewing works, that it's real, and that the only reason that governments are not using it now is the embarrassment factor. And I just simply refuse to believe that. I mean, if you can pinpoint somebody's big bad bomb or whatever else, its location and the nature of it, you're going to use that, no matter how embarrassing it is. You might hide it real well, but you're damn well going to use it.
 
 [01:10:26] Nick Pope:  
-Well, that's absolutely spot on. I mean, you know, there's no such thing as a capability that's not used. If, as you say, if it works, it'll be used. I can't say too much about this, but again, if people go and look at this document in the Freedom of Information section of the Ministry of Defence website (mod.uk), you'll see, particularly if you read first the covering letter that certain parts of this report have been withheld, and it makes it very clear. It's interesting. Some of the exemptions relate to what it refers to our working relationship with another nation, and this so-called Section 27 international relations part, and it's perfectly clear that contact, as you would have expected, was made with certain other countries, and you know again one can speculate as to what those countries were.
+Well, that's absolutely spot on. I mean, you know, there's no such thing as a capability that's not used. If, as you say, if it works, it'll be used. I can't say too much about this, but again, if people go and look at this document in the Freedom of Information section of the Ministry of Defence website, `mod.uk`, you'll see, particularly if you read first the covering letter that certain parts of this report have been withheld, and it makes it very clear. It's interesting. Some of the exemptions relate to what it refers to our working relationship with another nation, and this so-called Section 27 international relations part, and it's perfectly clear that contact, as you would have expected, was made with certain other countries, and you know again one can speculate as to what those countries were.
 
 [01:11:42] Art Bell:  
 Nick, it sounds an awful lot like you know more than you're willing or able to say.
@@ -846,13 +846,13 @@ My goodness. Yes. I've had many reports of things which have seen been seen from
 He sure is. Tim in Wisconsin, you are on with Nick Pope. Hi.
 
 [02:12:49] Caller 4 (Tim):  
-Hi, Art. Thanks for taking my call. I wonder if you remember about eighteen months ago, or approximately, you had mentioned on the show, and I think Nick. By the way, I really appreciate you coming on here and expressing some of the information that you know. I think you guys both might remember what I'm talking about. About eighteen months to two years ago, Art, you had put on across the airwaves to go download this film of a UFO, very bright light that was entered British airspace with both film and audio of helicopters and possibly some-I believe they call it-RAF planes chasing a UFO through British airspace. It was going in a northeasterly direction, and after downloading it and watching it myself, it was very, very interesting. Do you remember what I'm talking about, Art?
+Hi, Art. Thanks for taking my call. I wonder if you remember about 18 months ago, or approximately, you had mentioned on the show, and I think Nick. By the way, I really appreciate you coming on here and expressing some of the information that you know. I think you guys both might remember what I'm talking about. About 18 months to 2 years ago, Art, you had put on across the airwaves to go download this film of a UFO, very bright light that was entered British airspace with both film and audio of helicopters and possibly some-I believe they call it-RAF planes chasing a UFO through British airspace. It was going in a northeasterly direction, and after downloading it and watching it myself, it was very, very interesting. Do you remember what I'm talking about, Art?
 
 [02:13:57] Art Bell:  
 No. Okay, sorry, Nick.
 
 [02:14:00] Nick Pope:  
-Yes, I believe I-I believe I know which case this is. Yes, and I.
+Yes, I believe I know which case this is. Yes, and I-
 
 [02:14:07] Art Bell:  
 Hold on a sec, caller. Hold on a sec, Nick.
@@ -930,7 +930,7 @@ Yes, sir. First of all, Nick, let me say that I admire your loyalty to your orga
 With respect, background. Caller, with respect to what specifically?
 
 [02:22:12] Caller 6 (Garrett):  
-Well, respect to this Planet X issue, respect to the solar system experiencing global warming as a whole, respect to you know.
+Well, with respect to this Planet X issue, with respect to the solar system experiencing global warming as a whole, in respect to, you know-
 
 [02:22:23] Art Bell:  
 Okay, all right. I think we've got it. There was a big deal about something called Planet X, which many have referred to, Nick, a planet, a rogue planet that every now and then makes a close pass by Earth and causes gigantic Earth changes and disruptions. Did you get any information on that sort of thing?
@@ -1026,7 +1026,7 @@ Yeah, I'm pretty sure I've got those witness statements up. If I haven't, they'r
 Okay, your books, Open Skies, Closed Minds, and The Uninvited. How old are these books now?
 
 [02:32:27] Nick Pope:  
-They're about ten years old. So, in fact, much has changed, including some of my own views since I wrote them. But they still, I hope, give a good overview of both the UFO phenomenon and the alien abduction mystery.
+They're about 10 years old. So, in fact, much has changed, including some of my own views since I wrote them. But they still, I hope, give a good overview of both the UFO phenomenon and the alien abduction mystery.
 
 [02:32:42] Art Bell:  
 What views? That's an interesting point to follow up on. What's really changed since those books in your thought process, Nick?
