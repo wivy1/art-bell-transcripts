@@ -539,10 +539,10 @@ Yeah, they sent her home today because they closed the whole town.
 Did they? Yeah, I understand they closed the Mercury test site.
 
 [00:40:03] Caller 9:  
-Yeah, they closed it all down. She runs the whole recreation area up there, and they sent all the kids home from school. And then out here in Vegas, there was a truck that turned over with a bunch of acid and a hazardous material in it, and they had to shut down the freeway. It was terrible out here. I've never seen anything like
+Yeah, they closed it all down. She runs the whole recreation area up there, and they sent all the kids home from school. And then out here in Vegas, there was a truck that turned over with a bunch of acid and a hazardous material in it, and they had to shut down the freeway. It was terrible out here. I've never seen anything like it.
 
 [00:40:23] Art Bell:  
-It. Yeah, it covered all. It was a first item out and long stories on all the local news. I really appreciate your call, sir.
+Yeah, it covered all. It was a first item out and long stories on all the local news. I really appreciate your call, sir.
 
 [00:40:30] Caller 9:  
 Thank you.
