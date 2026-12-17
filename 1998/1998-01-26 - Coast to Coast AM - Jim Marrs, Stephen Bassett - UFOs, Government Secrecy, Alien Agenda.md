@@ -1078,8 +1078,8 @@ There's a lot.
 [02:08:38] Art Bell:  
 Excuse me, ma'am, but he is the
 
-[02:08:39] Caller 15 (Carolyn):  
-Light over Phoenix.
+[02:08:39] Art Bell:  
+light over Phoenix.
 
 [02:08:41] Art Bell:  
 Who is?
