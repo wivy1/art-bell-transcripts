@@ -1380,10 +1380,16 @@ Thanks. Hello. Hello.
 Can you hear me? Yes.
 
 [02:48:20] Art Bell:  
-Turn your radio off. Okay. Yes, holding while you do
+Turn your radio off.
+
+[02:48:22] Caller 6 (Harry):  
+Okay. Hold it.
+
+[02:48:24] Art Bell:  
+Yes, holding while you do that.
 
 [02:48:28] Caller 6 (Harry):  
-That.
+Let me turn it off.
 
 [02:48:30] Art Bell:  
 Yes. Yes. Who's this? What's your best guess? Are
