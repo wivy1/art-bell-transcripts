@@ -1588,7 +1588,7 @@ Thank you for your patience. Go ahead.
 I want to know about Gunung Padang in West Java, Indonesia. If you could give us a quick update.
 
 [02:56:55] Graham Hancock:  
-Thanks for asking that. Gunung Padang is a 25,000-year-old pyramid in Indonesia, which has been explored and investigated as the result of the work of an extraordinary Indonesian geologist called Danny Hillman. And I have made three visits to Gunung Padang, extensive research visits. This is the most extraordinary site in the world today, and I cover it in depth in my book, Magicians of the Gods.
+Thanks for asking that. Gunung Padang is a 25,000-year-old pyramid in Indonesia, which has been explored and investigated as the result of the work of an extraordinary Indonesian geologist called Danny Hilman. And I have made three visits to Gunung Padang, extensive research visits. This is the most extraordinary site in the world today, and I cover it in depth in my book, Magicians of the Gods.
 
 [02:57:23] Art Bell:  
 All right. It is perhaps a little early. It's such a pleasure having you on the program, Graham. You've got to come back. You've absolutely got to come back.
