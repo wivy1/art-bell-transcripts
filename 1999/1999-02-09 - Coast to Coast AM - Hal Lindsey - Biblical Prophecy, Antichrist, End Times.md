@@ -2410,7 +2410,7 @@ Yeah.
 [02:17:26] Art Bell:  
 So that probably tells you what they would do. We'll be right back. From the high desert, this is Coast to Coast AM.
 
-[02:18:32] Ross Mitchell:  
+[02:18:32] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [02:18:53] Art Bell:  
