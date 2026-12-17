@@ -469,13 +469,13 @@ Yes, they've sent them to me. This thing is about 200 pages long, and it's full 
 Oh no! Let's hope for the best on that.
 
 [00:43:22] Art Bell:  
-Yeah, let's. Anyway, listen. Back to nose buckets. Oh my God! I- That draws a mental picture that really lasts for a while, you know.
+Yeah, let's. Anyway, listen. Back to nose buckets. Oh my God! I- That draws a mental picture that really lasts for a while, you know, too long.
 
 [00:43:32] Patrick Quirk:  
 Doesn't it? You know, and they can pierce the nostril, put a little ring in there, and then you have something to hang the nose buckets on.
 
 [00:43:37] Art Bell:  
-You really do need nose buckets.
+You really do mean nose buckets.
 
 [00:43:40] Patrick Quirk:  
 Well, you're okay, Art, until you have to get the siphon hose out.
@@ -610,7 +610,7 @@ Well, you know, it really doesn't matter if we're one of the one in 1,000 or not
 Oh yes.
 
 [00:52:03] Patrick Quirk:  
-But as we grow older, we tend to take a more beneficent look at ourselves and our accomplishments in life. And I'm not so sure if it's acquiescing to a matter of the exponential curve that we go through in life, or looking at all the experiences that we've gleaned through the years and years of practice. And sometimes, you know, practice it's the same thing over and over. But as much as it is realizing that our time is not finite. I mean, that is, it is finite. It is not infinite.
+But as we grow older, we tend to take a more beneficent look at ourselves and our accomplishments in life. And I'm not so sure if it's acquiescing to a matter of the exponential curve that we go through in life, or looking at all the experiences that we've gleaned through the years and years of practice. And sometimes, you know, practicing the same thing over and over. But as much as it is realizing that our time is not finite. I mean, that is, it is finite. It is not infinite.
 
 [00:52:34] Art Bell:  
 Oh, I'm certainly learning that. Listen, one question. We're at the bottom of the hour. How did you get the name Speaking Wind?
@@ -922,7 +922,7 @@ Hi, Art.
 Yes, sir.
 
 [01:05:20] Caller 4:  
-Yes, good. Thank you. And Speaking Wind, also, you've been sounding really good tonight. I love the messages coming out.
+Yes, good. Thank you. And Speaking Wind, also, you've been sounding really good tonight. I love the message that's coming out.
 
 [01:05:26] Patrick Quirk:  
 Thank you.
@@ -1440,7 +1440,7 @@ It's hard. It's difficult.
 It's not enough. It's - somehow it's not enough. I've- Look, I- Let me turn to this. A question for you. It says - it reads, "Dear Nose Buckets, please ask the following: Could you ask Speaking Wind about the meteor and that there are people who have talked about this meteor or bolide predicted to come in during the end of June or the beginning of July next year?" Bobby, listening in Sacramento.
 
 [01:39:29] Patrick Quirk:  
-Yes. It's not just one. There's actually going to be several. But if people had been astute and listened to a lot of the newscasts, they would have seen within the last year there have been hundreds and thousands of explosions deep in space, and there are, gosh, so many of the meteors coming this way. Now we do say that there'll be a time when the stars at night will fall onto the Earth. The meteor that's coming this way - it's virtually anybody's guess because of our tracking systems currently are so limited. What can we actually look at in the night sky, deep in space, less than one-tenth to 1% of the total sky?
+Yes. It's not just one. There's actually going to be several. But if people had been astute and listened to a lot of the newscasts, they would have seen within the last year there have been hundreds and thousands of explosions deep in space, and there are, gosh, so many of the meteors coming this way. Now we do say that there'll be a time when the stars at night will fall onto the Earth. The meteor that's coming this way - it's virtually anybody's guess because of our tracking systems currently are so limited. What can we actually look at in the night sky, deep in space? Less than one-tenth of 1% of the total sky?
 
 [01:40:18] Art Bell:  
 That's right. Nor have we categorized. Nor do we know, but about a tenth of those Earth-crossing rocks.
