@@ -26,7 +26,7 @@ Yeah, I was wanting to ask you if someone did go back in time 30 years.
 Yes.
 
 [00:27:11] Caller 1:  
-Wouldn't we already know about that through history books such? Or
+Wouldn't we already know about that through history books and such? Or
 
 [00:27:16] Art Bell:  
 I don't.
@@ -116,7 +116,7 @@ Well, I can't remember exactly where I was, which is odd in and of itself. But I
 Yes.
 
 [00:33:25] Caller 4:  
-But there were no people anywhere around, and there was kind of a dirigible looking. It looked almost like the Goodyear blimp, except for it didn't have any windows on it and no form of propulsion. It wasn't tied to the ground, but it didn't move. It was like hovering there, just inexplicably.
+But there were no people anywhere around, and there was kind of a dirigible-looking thing. It looked almost like the Goodyear blimp, except for it didn't have any windows on it and no form of propulsion. It wasn't tied to the ground, but it didn't move. It was like hovering there, just inexplicably.
 
 [00:33:42] Art Bell:  
 Well, maybe though, maybe it was exactly what you just suggested. It might be a dirigible. It might have been some sort of lighter-than-air craft, which would certainly account for the lack of apparent propulsion. It could have been an observation craft put there by the military. We're doing all kinds of things like that right now in our military. We've got all sorts of robot drones. As a matter of fact, we're going to be talking with Bart Kosko about a lot of that sort of thing tonight. New technology the military has that sort of thing. That might be in that category. East of the Rockies, you're on the air.
@@ -512,7 +512,7 @@ Yep.
 You have merely to wash them with no fear of a stain, or you don't, or it somehow repels it, or what?
 
 [01:02:50] Bart Kosko:  
-It does repel most. I wouldn't say no fear because there may be some residual luster, but I mean overall, it's like Teflon. So it basically runs off an equivalent of rubber pants, just without looking like rubber, feeling like rubber, and they feel just like because the cotton fiber is still.
+It does repel most. I wouldn't say no fear because there may be some residual mustard, but I mean overall, it's like Teflon. So it basically runs off an equivalent of rubber pants, just without looking like rubber, feeling like rubber, and they feel just like because the cotton fiber is still.
 
 [01:03:04] Art Bell:  
 And you can buy these now.
@@ -632,7 +632,7 @@ We're doing well, but the Europeans aren't stupid. They're very good scientists.
 Ah, and we're squarely at least right up there with the top contenders, with the Japanese?
 
 [01:14:16] Bart Kosko:  
-We lead in general with the university. This is largely university-driven work. Although there's lots of companies, I'm sure there won't be the same companies in existence. A larger number of them will be gone five years, being more coming out. But it still is largely an academic game, and we have-I know this is bias-USC, but we do have the best universities in the world. And but those universities and research centers depend heavily upon foreign talent, and everyone sees this. And some countries, like Japan, have invested quite heavily in nanotech. The other thing we have are that no other country really has. We have a venture capital system. I mean, you just don't have that sort of thing in Europe, let alone in other parts of the world.
+We lead in general with the university. This is largely university-driven work. Although there's lots of companies, I'm sure there won't be the same companies in existence. A larger number of them will be gone five years, being more coming out. But it still is largely an academic game, and we have-I know this is bias-USC, but we do have the best universities in the world. And but those universities and research centers depend heavily upon foreign talent, and everyone sees this. And some countries, like Japan, have invested quite heavily in nanotech. The other thing we have, Art, that no other country really has. We have a venture capital system. I mean, you just don't have that sort of thing in Europe, let alone in other parts of the world.
 
 [01:14:55] Art Bell:  
 Quite true.
@@ -953,7 +953,7 @@ Yes.
 And since we have things happening at nano speeds, in principle, this I don't think is likely, fortunately, but in principle, it could be not just a matter of hours, but days or something within certainly within your lifetime. It'd be a big problem. Now, maybe we can put some kind of nano fence around it. Who knows? But something that if we ever get close to it, I do think that that research will have to be prohibited. It's so big and the downside's so large that it warrants even prior restraint in publishing.
 
 [01:39:39] Art Bell:  
-Wow, that's a big. So you have your limits too.
+Wow, that's a big issue. So you have your limits too.
 
 [01:39:43] Bart Kosko:  
 Sure, I don't. I think you know. Government serves a purpose for certain kinds of public goods, like public safety here or national defense. And you're really talking about something like that at that point.
@@ -1112,7 +1112,7 @@ But at the same time, you know, that's a long process, an expensive process, isn
 But you're talking about such a profound change in the structure of our justice system that, well, frankly, it would be unconstitutional.
 
 [01:58:48] Bart Kosko:  
-I don't know; be unconstitutional. If you look,
+I don't know if it would be unconstitutional. If you look,
 
 [01:58:52] Art Bell:  
 Jury of peers. Jury of peers.
@@ -1196,7 +1196,7 @@ I think there's a sense of Platonism. The what is the number one? Does it exist 
 It would be something. What do you think that something might be, Professor?
 
 [02:06:29] Bart Kosko:  
-I don't know, but in the tradition of the old philosophers, Kant, I just can't believe it's something aren't tied to energy or matter, something that transient. It would have. I do think the Platonists are right about this. The mathematicians, you have to account for that. This is the belief all the way back to Pythagoras, who said that the world is number.
+I don't know, but in the tradition of the old philosophers, Kant, I just can't believe it's something, Art, tied to energy or matter, something that transient. It would have. I do think the Platonists are right about this. The mathematicians, you have to account for that. This is the belief all the way back to Pythagoras, who said that the world is number.
 
 [02:06:48] Art Bell:  
 So then, really, you're not all that different than anybody else. For you, it's just math.
@@ -1238,7 +1238,7 @@ You bet, Art. And in fact, I've in effect done it now. So have you. We're living
 Unreliable meat.
 
 [02:13:31] Bart Kosko:  
-Unreliable meat that will decay. As you know, I'm a cryonist and happy to be on the science advisory board of Alcor, the main cryonics outfit in Arizona. And I have signed up for whole-body suspension as a kind of backup because I may well not live long enough until computer technology has afforded this jump of uploading or downloading, especially the difficult technology of porting directly from the chip.
+Unreliable meat that will decay. As you know, I'm a cryonicist and happy to be on the science advisory board of Alcor, the main cryonics outfit in Arizona. And I have signed up for whole-body suspension as a kind of backup because I may well not live long enough until computer technology has afforded this jump of uploading or downloading, especially the difficult technology of porting directly from the chip.
 
 [02:13:55] Art Bell:  
 Yeah, the numbers are probably against you.
@@ -1478,7 +1478,7 @@ Considering this religion topic, let's just not look at that side. A long time a
 All right, you've just asked. All right, fine. That's a good test question. Whether it would be Father so and so of the Catholic Church, or at the other end of the spectrum, some devilish representative of God knows what evil something or another. Would you fear such person or laugh at such person?
 
 [02:37:09] Bart Kosko:  
-I don't think I would fear them hard. Most people are well behaved. You know, there's also evidence, as you know, hinted at here, if the Catholic order itself, they can misbehave when people aren't watching.
+I don't think I would fear them, Art. Most people are well behaved. You know, there's also evidence, as you know, hinted at here, if the Catholic order itself, they can misbehave when people aren't watching.
 
 [02:37:20] Art Bell:  
 No, they can. I mean, if a gypsy came to you and say liver disease and held her hand up, and she was an obvious gypsy, would you go home and worry about that, or would you go?
@@ -1589,7 +1589,7 @@ Also, parts and body parts and things like that.
 Well, let's see. Then you step over the cliff.
 
 [02:44:18] Bart Kosko:  
-Well, if you got your arm mangled, hurt in a car wreck, you might very well want to clone just that arm and have it, in effect, grown back. And well, most people would agree with that.
+Well, if you got your arm mangled, Art, in a car wreck, you might very well want to clone just that arm and have it, in effect, grown back. And well, most people would agree with that.
 
 [02:44:26] Art Bell:  
 Oh, most people agree with that. If you could grow an arm all by itself.
