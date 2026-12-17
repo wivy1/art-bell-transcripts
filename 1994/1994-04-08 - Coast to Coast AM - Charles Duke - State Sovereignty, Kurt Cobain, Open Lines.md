@@ -2862,7 +2862,7 @@ Well, it is everything I say it is.
 It is really
 
 [03:01:44] Art Bell:  
-Okay, sir. I appreciate the call. Thank you very much. Yes, he does exactly what he says he does. He sends out more flowers than anybody else in the business. Period. It's a great deal. The only place he advertises, I believe, is right here, certainly in the in the electronic media. That's Dexter Yards, absolutely fresh flowers. One eight hundred five six two six four three eight.
+Okay, sir. I appreciate the call. Thank you very much. Yes, he does exactly what he says he does. He sends out more flowers than anybody else in the business. Period. It's a great deal. The only place he advertises, I believe, is right here, certainly in the in the electronic media. That's Dexter Yards, absolutely fresh flowers. 1-800-562-6438.
 
 Hello there, on the Wildcard line. You're on the air.
 
