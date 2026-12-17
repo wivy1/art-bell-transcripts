@@ -58,13 +58,13 @@ Well, as a child, he was often doing the work of his father and not around tendi
 How well documented are the healings, the real miracles, the things that simply were obviously miracles?
 
 [00:11:32] Glenn Kimball:  
-They come to us from so many perspectives that once again, I think it's like hanging a picture on the wall. And if you use one nail, you can still turn the picture around in circles. But if you get them from a variety of different sources, then you begin to suspect that maybe you've got something real by the hand. We get these miracle reports from people like the great Muslim culture, the great Hindu culture, from the visitors to Jerusalem from the Roman Empire Senate records themselves, from people who you would never expect to vindicate Jesus under any circumstances, but in which did vindicate Jesus during his life and shortly after his life. That is what has converted me to being a Christian and being a believer.
+They come to us from so many perspectives that once again, I think it's like hanging a picture on the wall. And if you use one nail, you can still turn the picture around in circles. But if you get them from a variety of different sources, then you begin to suspect that maybe you've got something real by the hand. We get these miracle reports from people like the great Muslim culture, the great Hindu culture, from the visitors to Jerusalem from the Roman Empire Senate records themselves, from people who you would never expect to vindicate Jesus under any circumstances, but in which did vindicate Jesus during his life and shortly after his life. That is what has converted me to being a Christian and being a believer in that.
 
 [00:12:21] Art Bell:  
 Okay, then why-
 
 [00:12:21] Glenn Kimball:  
-That's a total atheist.
+As a total atheist.
 
 [00:12:23] Art Bell:  
 Then why are the Hindus not Christians?
@@ -618,7 +618,7 @@ I do indeed.
 Like Jesus criticized the Sadducees and the Sanhedrin for the knowledge that they had that they were given to share, and yet they kept it for themselves. They were chosen to disperse certain information, but they didn't, and that makes a distinction in that term chosen.
 
 [01:06:33] Glenn Kimball:  
-I agree 100 percent, and not only that, but we have to refer to the fact that the great Islamic community claims themselves to be chosen. The great Hindu community claims itself to be chosen. Every single culture in the world that had a dealing with Jesus claimed to be chosen. We just surfaced with the Christian version of it.
+I agree 100%, and not only that, but we have to refer to the fact that the great Islamic community claims themselves to be chosen. The great Hindu community claims itself to be chosen. Every single culture in the world that had a dealing with Jesus claimed to be chosen. We just surfaced with the Christian version of it.
 
 [01:06:51] Caller 2 (Karen):  
 Right, but when you are chosen to perform a certain task, that is different than saying that you are a chosen people above all others.
