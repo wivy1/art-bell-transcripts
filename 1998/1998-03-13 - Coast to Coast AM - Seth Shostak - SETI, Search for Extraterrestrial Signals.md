@@ -1748,10 +1748,13 @@ Oh my gosh! And you're estimating that to be what? About fifteen billion years.
 That's a good number. Yeah, somewhere between ten and fifteen billion years. So this is 95% of the way back to that.
 
 [02:05:32] Art Bell:  
-And if we could look past that Big Bang point, which someday I presume we'll be able to, I'll hold that one till we get back. Stay right there. I'm Art Bell, and this, of course, is Coast to Coast AM, the talk station.
+And if we could look past that Big Bang point, which someday I presume we'll be able to, I'll hold that one till we get back. Stay right there. I'm Art Bell, and this, of course, is Coast to Coast AM.
+
+[02:05:52] KSTP Announcer:  
+The talk station.
 
 [02:06:25] Ross Mitchell:  
-Coast to Coast AM with Art Bell. From east of the Rockies, call at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code seven zero two seven twelve twenty two, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:07:07] Art Bell:  
 Yes, indeed, my guest is Dr. Seth Shostak, and he's a scientist at SETI in Mountain View, California. The search for extraterrestrial intelligence is indeed a rare opportunity and very much of an honor for me to speak to him. And now you can speak to him. We've got the lines though they are utterly jammed. If you can get in, we'd love to hear from you, and we'll get right back to him.   If you are fascinated by what you are hearing, intrigued, then go on up to my website right now. Make it on up there. It's `www.artbell.com`. Scroll down the list until you get to the guest area. You will see the name Seth Shostak there. Click on it. Go ahead and click on it, and you will go whizzing over to SETI website, and there you can read about and learn much more about what SETI is doing. It is certainly a fascinating endeavor, and as I said earlier, if I wasn't doing this, I would-that would be my definitely would be my second choice. So you've got a good job, Seth. You said that we just looked back about 95% of lookback time. That means 95% of the way to about fifteen billion years, roughly. Yeah. If we were able to look back past the first or the excuse me, well, I guess the first object, last object that could be seen. What would be there?
