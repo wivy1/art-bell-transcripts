@@ -1358,7 +1358,7 @@ Yes, but yeah, you're absolutely right. I mean, you heard me with an earlier cal
 [01:26:55] Caller 18:  
 Well, that's vague. I mean, it is vague. No,
 
-[01:26:57] Unknown Speaker 5:  
+[01:26:57] Art Bell:  
 You're right.
 
 [01:26:58] Caller 18:  
@@ -1421,13 +1421,13 @@ Yes.
 [01:30:47] Art Bell:  
 Hello.
 
-[01:30:48] Unknown Speaker 6:  
+[01:30:48] Unknown Speaker 5:  
 Oh.
 
 [01:30:49] Art Bell:  
 Hello.
 
-[01:30:51] Unknown Speaker 7:  
+[01:30:51] Unknown Speaker 6:  
 Hello. Oh,
 
 [01:30:52] Caller 19:  
@@ -1738,7 +1738,7 @@ Yeah, I, you know, to be honest, I, I can't. I'm not an expert on clocks or or t
 
 You know, people say to say to me, well, you know, do we think the film is a hoax? And the only thing I can say is that when we first got this footage and first acquired it here in January of this year, you know we could have sold it a hundred times over, taken some money and walked away in January, and with no further commitment at all. The only reason that we still have the film and that we're working with the film is is just a show of of our confidence in the fact that it's genuine, and you know we will work with it because hopefully we will have something that will last a good few years and that will be of benefit to everyone.
 
-[01:53:42] Unknown Speaker 8:  
+[01:53:42] Unknown Speaker 7:  
 Well,
 
 [01:53:42] Ray Santilli:  
@@ -1750,7 +1750,7 @@ I would, listen, Ray. I also want to say to you that I don't blame you a bit. If
 [01:54:00] Ray Santilli:  
 No, I, you know, there are a couple of things. Firstly, you know, there are elements of the UFO community that are very upset that you know that we have the film because we're a commercial organisation. Well, you know, we haven't spent you know years in the library or you know going through various books and researching the subject, and you know, so I can understand that you know that us having the film is is probably not the ideal situation for them. But you know, if we hadn't been a commercial company, we wouldn't have found it in the first place.
 
-[01:54:27] Unknown Speaker 9:  
+[01:54:27] Unknown Speaker 8:  
 That's
 
 [01:54:28] Ray Santilli:  
@@ -1777,7 +1777,7 @@ And it doesn't help, you know, because what's been happening in in each instance
 [01:56:19] Art Bell:  
 Okay, okay, that's very important. Now I had not heard that before. Kodak has now come back and said the film was manufactured in 27, 47, or 60. Yeah,
 
-[01:56:28] Unknown Speaker 10:  
+[01:56:28] Unknown Speaker 9:  
 So
 
 [01:56:29] Ray Santilli:  
@@ -2638,7 +2638,7 @@ Well, all right,
 [02:40:45] Caller 36:  
 But I'm saying, you know, I remember what you said also the other day about them being hardworking people, and that's one thing I always talk about. You know, that that is well, that sir, because
 
-[02:40:56] Unknown Speaker 11:  
+[02:40:56] Unknown Speaker 10:  
 That's
 
 [02:40:56] Art Bell:  
