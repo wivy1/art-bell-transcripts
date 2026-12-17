@@ -1822,7 +1822,7 @@ Absolutely.
 But the way, but the way he was talking.
 
 [01:54:21] Art Bell:  
-Yeah. John, no, that's what I bought too. The facts I thought the first facts I got was very tentative. It showed the concern he would have for his legal position. I would too.
+Yeah. Yeah, I know. That's what I bought too. The facts I thought the first facts I got was very tentative. It showed the concern he would have for his legal position. I would too.
 
 [01:54:33] Caller 27 (Brett):  
 Sure.
@@ -2718,7 +2718,7 @@ Uh huh. Well, you may have me on that. Yeah, I tend to believe him. He sounds ve
 I I know where it happened, and I know where he is, but I I have given my word, so.
 
 [02:51:42] Caller 42 (Larry):  
-Yeah, that can't be revealed. The only other problem I have, and like I say, I tend to believe him, but there's always that element of suspicion. Of course. Twenty plus years, what seventy three? So that's what twenty six years, twenty three years. No, six now. Why did it wait this long to come out? Is that a viable question?
+Yeah, that can't be revealed. The only other problem I have, and like I say, I tend to believe him, but there's always that element of suspicion. Of course. 20-plus years, what, '73? So that's what, 26 years, 23 years. No, six now. Why did it wait this long to come out? Is that a viable question?
 
 [02:52:02] Art Bell:  
 Yeah. Well, it's a viable question, but it has a viable answer.
