@@ -1328,7 +1328,7 @@ Thank you very much.
 Thank you, and take care. The only problem with that is - and he's probably right. I mean, there will be some immense forward step with computer chips. You just know it's coming. And I'm somebody who, because of business and a home and all the rest of it, I have a very large number of computers. So you know, to see a giant jump occur is in some ways very worrisome, because everything you have will suddenly be old stuff. From the high desert, in the middle of predictions for 2005, I'm Art Bell.
 
 [01:05:58] Ross Mitchell:  
-To talk with Art, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:39] Art Bell:  
 You know, in a lot of ways, this is a terrific opportunity for a lot of you. I mean, if you make an incredible prediction that just happens to be right on the money, you could be suddenly recognized nationwide. I mean, these are recorded and broadcast as you actually make them. They're the only ones we're taking. Nothing by email. No other means is ever allowed. Only on-the-air predictions. So it really is an opportunity for you to get something right in front of a lot of people. Stay right where you are.
@@ -1977,7 +1977,7 @@ Thank you.
 These are rather negative predictions, aren't they? I guess you can't rule out what he said. God knows they've been blowing everything up they can in Baghdad, so I suppose it's a possible target. But you would think that the blowback from that would be pretty serious in the Arab world, and in some ways that could be the end of Al Qaeda as a - yeah, you wouldn't think they'd choose Baghdad anyway. Wildcard line, you're on the air. Hello.
 
 [01:40:18] Caller 36 (Fred):  
-Yes, my name is Fred, McKeesport, and listening on 1360 WPTT.
+Yes, my name is Fred from McKeesport, and listening on 1360 WPTT.
 
 [01:40:23] Art Bell:  
 Yes, sir.
@@ -3164,13 +3164,13 @@ Already. Well, I know, but if many people are having the same, you know, feeling
 Well, I was picturing a celebrity having triplets. So. They were announcing, you know, that they're going to have triplets.
 
 [02:41:14] Art Bell:  
-They were thinking political families, some national political family. All right. Oh, so your prediction, not the -
+They were thinking political families, some international political family. All right. Oh, so your prediction, not the -
 
 [02:41:20] Caller 56:  
 So that was, yeah. So the current prediction I want to give you is I see a celebrity having an accident with a tree again. For
 
 [02:41:29] Art Bell:  
-Celeb versus tree. With a tree, as in whether hitting it or falling out of it or what do you?
+Celeb versus tree. With a tree, as in whether hitting it or falling out of it or what do you think?
 
 [02:41:36] Caller 56:  
 Well, I'm thinking whether first I saw a tree and then I wondered who was by the tree. So I'm thinking either something's going to fall off the tree and hit this person, or the tree may tip over and go through a house and they're pinned by it or something like that.
@@ -3269,7 +3269,7 @@ Hi, Art, how you doing?
 Quite well, thank you.
 
 [02:44:51] Caller 59 (Don):  
-Don, Northern Kentucky. I listen to you on 55KRC.
+Don from Northern Kentucky. I listen to you on 55KRC.
 
 [02:44:53] Art Bell:  
 Yes, sir.
