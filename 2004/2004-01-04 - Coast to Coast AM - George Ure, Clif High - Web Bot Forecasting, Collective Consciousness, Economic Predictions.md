@@ -197,7 +197,7 @@ Okay, I have no clue. Just it just came to me. But let me explain this other thi
 Yes. All right.
 
 [00:16:12] Caller 2 (Russ):  
-All right. This all and and I did speak to some people about this, but listening to the show for the past year, I started to realize that everything that I knew started to was started to be validated. You know, this black energy talking about. I knew about this
+All right. This all and and I did speak to some people about this, but listening to the show for the past year, I started to realize that everything that I knew started to was started to be validated. You know, this black energy you're talking about, I knew about this
 
 [00:16:29] Art Bell:  
 Dark energy, yes.
@@ -581,7 +581,7 @@ I've got a couple comments, questions, and a complaint.
 All right, Max.
 
 [00:33:05] Caller 8 (Max):  
-Okay. You know, I was just going to say that show's been great. You know, I was listening to the callers. The one that was just calling that would actually be a great show to have somebody that does dream interpretation on.
+Okay. You know, I was just going to say that the show's been great. You know, I was listening to the callers. The one that was just calling that would actually be a great show to have somebody that does dream interpretation on.
 
 [00:33:19] Art Bell:  
 Well, you know, it would. I I have some reservations about the dream interpretation business, if it is one. I have some reservations about it. I I don't know if anybody can really interpret your dreams. I I know they say most times they mean opposite of what you think they mean and stuff like that. But I still don't know if that means I understand really what your dream was about, but yeah, well, I've done it. We'll do it again.
@@ -872,7 +872,7 @@ And and I have this website. A little background. In 1996, I needed a capstone p
 Yes.
 
 [00:46:46] George Ure:  
-And and you know they're called Kondratiev cycles. And I started corresponding with a number of readers of this website, and it sort of grew word of mouth advertising, I guess, among people who follow the stock market. And one thing led to another, and and suddenly in not quite suddenly, if if four years is suddenly, in 2001, I started corresponding with a fellow, who said there was some interesting technology he was using to forecast economic events.
+And and you know they're called Kondratiev cycles. And I started corresponding with a number of readers of this website, and it sort of grew word of mouth advertising, I guess, among people who follow the stock market. And one thing led to another, and and suddenly in, well, not quite suddenly, if if four years is suddenly, in 2001, I started corresponding with a fellow, who said there was some interesting technology he was using to forecast economic events.
 
 [00:47:22] Art Bell:  
 This would be Clif, I think.
@@ -923,7 +923,7 @@ Yeah, gotcha. I know. I know all about that.
 Well, we happen to run into some Chinese source code using our product here, and we've been sort of battling a Chinese project that's similar. And ever since we encountered them, they've been attempting to crack into my system to see just exactly where we are. My good, a ladder of supposition.
 
 [00:48:49] Art Bell:  
-Well, okay, Clif. Let's let's slow up a little bit. We'll get to all of that, but explain if you would what a web bot is.
+Well, okay, Clif. Let's let's slow up a little bit, and we'll get to all of that, but explain if you would what a web bot is.
 
 [00:48:58] Clif High:  
 Well, that's really George's name for it. I always thought of it as spiders and agents. These are intelligent agents written in a programming language called Prolog, which literally is a hyphenated version of programming and logic.
@@ -1037,7 +1037,7 @@ You have succeeded in doing so, and so.
 I'm not saying we've succeeded in doing it the best way possible or the only way possible. Just one of the ways that are possible.
 
 [00:56:42] George Ure:  
-And it sort of aren't like the early days of radio. Remember, little crystal receivers were not very selective.
+And it sort of, Art, like the early days of radio. Remember, little crystal receivers were not very selective.
 
 [00:56:50] Art Bell:  
 You bet, sure.
@@ -1151,7 +1151,7 @@ And they have an ability to have an arbitrary space. So I wanted something big, 
 A dumbbell,
 
 [01:10:32] Clif High:  
-Correct. They started narrowing in the middle, as though they were going to form that part of the area that your hand might grasp, and then there was a very definitive bulge at either end. And it's not as discreet as I make it sound because the dots have a lot of space between them, but nonetheless, it was still rather a startling thing to come up against.
+Correct. They started narrowing in the middle, as though they were going to form that part of the area that your hand might grasp, and then there was a very definitive bulge at either end. And it's not as discrete as I make it sound because the dots have a lot of space between them, but nonetheless, it was still rather a startling thing to come up against.
 
 [01:10:53] Art Bell:  
 And and how do you interpret the meaning of that?
@@ -1343,7 +1343,7 @@ Once upon a time, did one thousand times before?
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:24:36] Art Bell:  
-It is, and that's exactly where this program belongs. Right out on the edge of what's happening, that's barely discernible the most exciting field that mankind will ever plow a furrow, and that's the human mind. This is exactly where this program ought to be. My guests are George Ure and a gentleman who declines to call himself anything but Clif. Once again, George Ure and Clif, and I think it's very important for the audience to understand. Again, Clif is not giving his last name simply because of the sensitivity of the programs and the code that he's writing, and the fact that he's using it openly on the web, and he is subject to many a web attack, as you might imagine he would be. So, for that reason, he's not further identifying himself, and I identify with that problem. Believe me, Clif, I really do. So,
+It is, and that's exactly where this program belongs. Right out on the edge of what's happening, that's barely discernible in the most exciting field that mankind will ever plow a furrow, and that's the human mind. This is exactly where this program ought to be. My guests are George Ure and a gentleman who declines to call himself anything but Clif. Once again, George Ure and Clif, and I think it's very important for the audience to understand. Again, Clif is not giving his last name simply because of the sensitivity of the programs and the code that he's writing, and the fact that he's using it openly on the web, and he is subject to many a web attack, as you might imagine he would be. So, for that reason, he's not further identifying himself, and I identify with that problem. Believe me, Clif, I really do. So,
 
 [01:25:42] Clif High:  
 I'm sure you do.
@@ -2186,7 +2186,7 @@ Problem is, we would have to send a human along with it. Bear in mind that reall
 Well, I know, but all you'd need to send is a lesson in evaluating the results. You know, you sent a little videotape of that for twenty nine ninety five. See, I'm trying to help you guys. Sure,
 
 [02:29:39] Clif High:  
-Sure. I understand. I'm not really throwing up an objection so much as is countering with some of the complexities involved in the sense that I have often questioned whether any of the emotive values that I've assigned, while showing some level of meaningfulness, are really meaningful in the broad scheme of things. So just because I've signed a particular value to a particular word or group doesn't necessarily mean that someone else wouldn't would interpret it that same way. So what we have here at this stage is nine Prolog programs, some C programs, a big IntelliCAD situation that's run by an AutoLISP program, and then I sit down and drill into all of these words with this lexicon. Believe me, no one would ever want to run this as a recreational kind of a product.
+Sure. I understand. I'm not really throwing up an objection so much as is countering with some of the complexities involved in the sense that I have often questioned whether any of the emotive values that I've assigned, while showing some level of meaningfulness, are really meaningful in the broad scheme of things. So just because I've assigned a particular value to a particular word or group doesn't necessarily mean that someone else wouldn't would interpret it that same way. So what we have here at this stage is nine Prolog programs, some C programs, a big IntelliCAD situation that's run by an AutoLISP program, and then I sit down and drill into all of these words with this lexicon. Believe me, no one would ever want to run this as a recreational kind of a product.
 
 [02:30:27] Art Bell:  
 Well, see what you've got to do is wrap all that up into a program that'll run on Windows XP.
