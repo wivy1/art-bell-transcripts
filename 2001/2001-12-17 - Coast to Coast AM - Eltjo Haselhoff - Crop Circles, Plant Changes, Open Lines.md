@@ -908,7 +908,7 @@ Gee, you know, professor, you are I was hoping for some answers. You are asking 
 My guest is Dr. Eltjo Haselhoff, actually a relative of the Hasselhoff. He told me just before our time, the one on Baywatch, a theoretical physicist with a background longer than three arms. Holy mackerel! Well, listen, we'll get back to him in a moment. I just want to call your attention to something and probably crash my own website. But a fellow. Let's see, what is his name? Here we go, Toby Mac. Fellow named Toby Mac has made a flash animation to go with the song that Crystal Gayle sung, sang for me, "Midnight in the Desert," and this is the most beautiful flash animation you've ever seen in your whole life. "Midnight in the Desert," he calls it, and it does go with the song, and it's spectacular, and it's beautiful, and it's an 850k file, and so now calling your attention to it will probably cause the site to crash. If it does, go up there tomorrow and take a look, or the next day, but it really is beautiful. You can take a look at `artbell.com`. Go to `artbell.com` and go to What's New. It's the second item on What's New. Flash animation, Midnight in the Desert. You've got to see this really cool stuff. Dr. Haselhoff will be right back.
 
 [01:30:20] Art Bell:  
-And once again, Professor Haselhoff, and as I was saying as we were going out of the last hour, you know, you hope for answers. I understand that there are not answers to a lot of this, but you have raised so many really good questions, Professor. That how do you answer your own questions?
+And once again, Professor Haselhoff, and as I was saying as we were going out of the last hour, you know, you hope for answers. I understand that there are not answers to a lot of this, but you have raised so many really good questions, Professor, that... How do you answer your own questions?
 
 [01:30:54] Eltjo Haselhoff:  
 Well, sometimes I answer some of my questions, but typically when I answer one, I also invent three others. So it's sometimes a little bit frustrating. There are many questions, and interestingly, the crop circle phenomenon is very much underestimated in its complexity. If you read about it in the you know in newspapers and magazines and so on, then usually it's a pretty simple story, and you could easily dismiss it then by just assuming that some people make some every once in a while. It's not that simple. There are many characteristics about the crop circle phenomenon that nobody is really aware of.
@@ -1058,7 +1058,7 @@ Do you possess that photograph?
 I don't possess it, but I know the guy who has it, and there's actually a copy in Andy Thomas's book of this photograph. It's a very well known case.
 
 [01:58:24] Art Bell:  
-I sure would love to lay my hands on. I'm sure somebody will send me a copy of the photograph.
+I sure would love to lay my hands on that. I'm sure somebody will send me a copy of the photograph.
 
 [01:58:28] Eltjo Haselhoff:  
 I'll send you I'll tell you all about it. I will promise.
@@ -1142,7 +1142,7 @@ Oh, good. All right. In the meantime, you're listening to Professor Haselhoff al
 Actually, it's an appropriate piece of bumper music considering the part of the world we're speaking with. My guest is Dr. Eltjo Haselhoff from the Netherlands, all the way from the Netherlands. Even though it sounds kind of like he's right next door, doesn't it? I'm Art Bell, and we'll get right back to him. Stay right where you are.
 
 [02:13:58] Art Bell:  
-Once again, Professor Haselhoff, and we're going to the phone chair in a moment. Professor, when we began the interview, said it was eight o'clock or something like that in the morning, and the sun hadn't come up because of how far north you are. I wonder what time it is. What time does your sun come up there?
+Once again, Professor Haselhoff, and we're going to the phones here in a moment. Professor, when we began the interview, you said it was eight o'clock or something like that in the morning, and the sun hadn't come up because of how far north you are. I wonder what time it is. What time does your sun come up there?
 
 [02:14:13] Eltjo Haselhoff:  
 Around nine, basically, but it's still very dark because it's not very high up. It's light at now. It's quarter past ten, and it's light, but it's overcast, so it's dark anyway.
@@ -1181,10 +1181,10 @@ Well, there is actually one Dutch researcher who has a theory that connects quan
 Well, all right then. This would be a pretty good question, I guess. I guess it's no great mystery now that ecologically we're in some trouble in the world. There are some people who relate to the crop circle phenomena somehow to what's going on with ecologically with the world. Any thoughts on that?
 
 [02:16:51] Eltjo Haselhoff:  
-Well, I think yeah. If there is a message behind crop circles, and even if there isn't, I think the best way to interpret them is in fact to think about that, because you're right. Crop circles make you think. They make people think. They make me think. And if you're looking at the phenomena, you're looking at the symbols. You're seeing that something is happening on a worldwide scale. There's one appearing basically every day in the last 25 to 30 years. Then it makes you think about who we are, what we're doing here, and how are we doing it. It makes you reconsider the important things in life. So if there is a message, I wouldn't be surprised if it is in fact connected to that, and that would be a good thing because obviously we need to do something.
+Well, I think yeah. If there is a message behind crop circles, and even if there isn't, I think the best way to interpret them is in fact to think about that, because you're right. Crop circles make you think. They make people think. They make me think. And if you're looking at the phenomena, you're looking at the symbols. You're seeing that something is happening on a worldwide scale. There's one appearing basically every day in the last 25 to 30 years. Then it makes you think about who we are, what we're doing here, and how are we doing it. It makes you reconsider the important things in life. So if there is a message, I wouldn't be surprised if it is in fact connected to that, and that would be a good thing because obviously we need to do something, don't we?
 
 [02:17:40] Art Bell:  
-That we indeed need to do something. The wildcard line, you're on the air with Professor Haselhoff. Hello. Hello.
+We indeed need to do something. The wildcard line, you're on the air with Professor Haselhoff. Hello. Hello.
 
 [02:17:48] Caller 8 (David):  
 This is David. I'm calling from Green Bay, Wisconsin.
@@ -1346,7 +1346,7 @@ Really?
 Yeah, and it's another very hard thing to do. Actually, we're trying to photograph these light spheres because there are many photographs of these balls of light, and I think that in many cases there are simpler explanations. So, but if you can make a stereoscopic photograph and it appears in two separate photographs, and then you can actually not only conclude that the thing must have really been there, but you can also measure its size and its distance from the cameras and so on.
 
 [02:30:40] Art Bell:  
-Well, that one photograph that you mentioned, I truly would like to put that on my website for everybody to see. So my
+Well, that one photograph that you mentioned, I truly would like to put that on my website for everybody to see. So my...
 
 [02:30:46] Eltjo Haselhoff:  
 I can arrange that. I will take care of that.
