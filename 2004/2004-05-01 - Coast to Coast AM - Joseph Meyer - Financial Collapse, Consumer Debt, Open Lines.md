@@ -20,7 +20,7 @@ People were saying that one of the purposes for that program is probably weather
 Yes.
 
 [00:19:29] Caller 1:  
-Whereas other people who are more conspiratorial in mind, such as myself, were thinking, what if perhaps they're doing it to accelerate global warming? You know, if for example you take the theory of somebody like, say, David Icke, who has been on course that believe, who believe that the reptiles want to take over. Well, you know, the reptiles probably want a warmer climate, right?
+Whereas other people who are more conspiratorial in mind, such as myself, were thinking, what if perhaps they're doing it to accelerate global warming? You know, if for example you take the theory of somebody like, say, David Icke, who has been on course that believe, who believe that the reptiles want to take over. Well, you know, the reptiles would probably want a warmer climate, right?
 
 [00:19:49] Art Bell:  
 I suppose I don't know. I listen. I've never been a big. I guess I don't jump to conspiracies as the first probable answer to a you know a puzzling question. I'm not saying they don't exist, and I'm sure they do. People conspire to do things all the time, but I tend not to jump to it as the first probable answer. You know, the most likely one is what I jump on. And this picture I've got up here, I really would urge you to go check it out. This is just a typical day, maybe a busy day. I don't know. You know, centered on Atlanta, and yeah, there's a lot of air traffic, of course, in Atlanta. But my God, take a look at the contrails across the south southeastern U.S. That's absolutely nothing short of incredible. I'm Art Bell. This is Coast to Coast AM.
@@ -677,7 +677,7 @@ Huh. Huh. Those of you with mortgages need to think that one over really hard. N
 Yes.
 
 [00:57:40] Art Bell:  
-I have a lot of friends that are just sort of doing a dance because their homes are worth an unbelievable amount of money. I mean, some people got homes in L.A. and San Francisco. They're jumping up and down because the price of their homes is suddenly rising astronomically. It's just unbelievable. How a young couple with jobs can go out and even qualify to buy a home in a lot of areas of California escapes me totally. I don't know how they can do it, not with those prices.
+I have a lot of friends that are just sort of doing a dance because their homes are worth an unbelievable amount of money. I mean, some people have got homes in L.A. and San Francisco. They're jumping up and down because the price of their homes is suddenly rising astronomically. It's just unbelievable. How a young couple with jobs can go out and even qualify to buy a home in a lot of areas of California escapes me totally. I don't know how they can do it, not with those prices.
 
 [00:58:16] Joseph Meyer:  
 Well, I think the housing market in California, Art, is insane, and I think prices will probably work even higher. I think we're getting to the point now that even with a two-income household, it's almost impossible to be able to come ahead and service the debt along with making these large mortgage payments.
@@ -1592,13 +1592,13 @@ No, I absolutely did not know that. I thought that I actually saw it happen.
 You're right. You did see it.
 
 [02:08:16] Art Bell:  
-All right, hold on, Joseph. We're going to get calls here shortly. So if you have a question for Joseph Meyer, this will be a good time. He does have a website. He's not selling a book, but he's got a website. `www.meyerassociates.com`. Let me do that again. And we've got a link up there for you. It's `www.meyerassociates.com`. So if you want to take a look, that's the way to do it. From the high desert in the middle of the night, where the shadows and Art Bell roam, this is Coast to Coast AM.
+All right, hold on, Joseph. We're going to get to calls here shortly. So if you have a question for Joseph Meyer, this will be a good time. He does have a website. He's not selling a book, but he's got a website. `www.meyerassociates.com`. Let me do that again. And we've got a link up there for you. It's `www.meyerassociates.com`. So if you want to take a look, that's the way to do it. From the high desert in the middle of the night, where the shadows and Art Bell roam, this is Coast to Coast AM.
 
 [02:10:16] Ross Mitchell:  
 With Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:57] Art Bell:  
-And that's Sean Hogan. For those of you haven't heard it and don't know, he's singing about us folks and this program, and it's actually a really nice song. Anyway, we're talking with Joseph Meyer, and you know I've got a couple of detectors here, like a lot of you. One of them's a BS detector, and that goes off a lot. And then over here I've got a truth detector, and that goes off a lot too. And as I listen to Joseph Meyer, the truth detector is just really pegging out. I mean, what we're hearing here sounds like the truth. Now you may make your own assessment of that, but I certainly have, and I'm hearing a lot of truth in what's going on with our economy right now. He'll be right back, and we're going go to the phones. I don't know. There's just the ring of truth to it all. Once again, Joseph Meyer. Joseph, it's certainly nice to have you on this program. But as you mentioned, with what you have to say about what's going on with our economy, yes. Do you think that there will be a media position for you as sort of a I don't know. There's a lot of people on the air who have talk shows and things like that about our economy. But as you pointed out earlier, they're usually the types that are sort of cheerleaders. And I understand that. I understand why, for example, a president has to come out and say the basic underlying economy is sound. That's usually a required statement when it's not.
+And that's Sean Hogan. For those of you who haven't heard it and don't know, he's singing about us folks and this program, and it's actually a really nice song. Anyway, we're talking with Joseph Meyer, and you know I've got a couple of detectors here, like a lot of you. One of them's a BS detector, and that goes off a lot. And then over here I've got a truth detector, and that goes off a lot too. And as I listen to Joseph Meyer, the truth detector is just really pegging out. I mean, what we're hearing here sounds like the truth. Now you may make your own assessment of that, but I certainly have, and I'm hearing a lot of truth in what's going on with our economy right now. He'll be right back, and we're going to go to the phones. I don't know. There's just the ring of truth to it all. Once again, Joseph Meyer. Joseph, it's certainly nice to have you on this program. But as you mentioned, with what you have to say about what's going on with our economy, yes. Do you think that there will be a media position for you as sort of a I don't know. There's a lot of people on the air who have talk shows and things like that about our economy. But as you pointed out earlier, they're usually the types that are sort of cheerleaders. And I understand that. I understand why, for example, a president has to come out and say the basic underlying economy is sound. That's usually a required statement when it's not.
 
 [02:12:48] Joseph Meyer:  
 Yes.
@@ -1619,7 +1619,7 @@ Hello.
 Hello.
 
 [02:13:34] Caller 9:  
-Yeah, I had a question, but first a statement about what he was saying earlier about the oil. I think he's dead on there. I was listening to. I'm not sure if he's familiar with a Michael Parenti. He's one of those Yale professor types, and he has a book out called The Arrogance of Empire. And he was talking about how the you know this the need for this oil as it's running out comes through, and all these arguments we had for the war with you know weapons of mass destruction, and that wasn't enough. It was just that he was a bad guy. Well, we have you know Azerbaijan, where we have a joke of an election, and where they boil their political dissenters. Yet, how do we reward them? We give them $50 million for their pipeline, but I just think that was he brings out that point very strongly, and that even if it costs more than we get out of it, as long it's a certain set of people that are getting that money, so they'll spend as much of the taxpayers' money as they need to make their profit. I guess my question comes down to more of if he feels that with the disparity in wages between different countries, is it ultimately a point where we just have to get on equal, bring those other countries up to equal wages before you know we eventually see that, or is it just something that we're going to have to keep losing and taking these lower wages?
+Yeah, I had a question, but first a statement about what he was saying earlier about the oil. I think he's dead on there. I was listening to. I'm not sure if he's familiar with a Michael Parenti. He's one of those Yale professor types, and he has a book out called The Arrogance of Empire. And he was talking about how the you know this the need for this oil as it's running out comes through, and all these arguments we had for the war with you know weapons of mass destruction, and that wasn't enough. It was just that he was a bad guy. Well, we have you know Azerbaijan, where we have a joke of an election, and where they boil their political dissenters. Yet, how do we reward them? We give them $50 million for their pipeline, but I just think that was he brings out that point very strongly, and that even if it costs more than we get out of it, as long it's a certain set of people that are getting that money, so they'll spend as much of the taxpayers' money as they need to make their profit. I guess my question comes down to more of if he feels that with the disparity in wages between the different countries, is it ultimately a point where we just have to get on equal, bring those other countries up to equal wages before you know we eventually see that, or is it just something that we're going to have to keep losing and taking these lower wages?
 
 [02:14:50] Art Bell:  
 Yeah, that's a really good question. In other words, Joseph, does all this not become equal until they're making as much in Mexico and Beijing as they do in Detroit.
@@ -1643,7 +1643,7 @@ Even on the phone line, huh?
 Oh, absolutely. Well, you wouldn't think you would hear it as much there, but I could hear it quite clearly. So,
 
 [02:16:10] Caller 10:  
-Hi, Joseph. Glad to talk to you. I have a cold, so bear with me. I have a comment, a couple quick questions for the oil situation. There was a guest on another show. Art, I hope you'll have is him on. I can only say his first name. You don't want last names, right?
+Hi, Joseph. Glad to talk to you. I have a cold, so bear with me. I have a comment and a couple quick questions for the oil situation. There was a guest on another show. Art, I hope you'll have is him on. I can only say his first name. You don't want last names, right?
 
 [02:16:24] Art Bell:  
 Well, I don't. I don't know. Is it a public figure?
@@ -1772,7 +1772,7 @@ Yeah. No, I just I don't know. You heard what I said, Joe? But I've been going b
 No, it doesn't.
 
 [02:27:54] Caller 13:  
-There's no rhyme or reason in terms of looking at the numbers, and I've got the Fed stats right up front me here as I'm talking to you on the internet.
+There's no rhyme or reason in terms of looking at the numbers, and I've got the Fed stats right up in front of me here as I'm talking to you on the internet.
 
 [02:28:02] Joseph Meyer:  
 Yes.
@@ -1856,7 +1856,7 @@ Yes, I'm calling from Galveston, Texas, and I just wanted to say thank you for h
 You're very welcome.
 
 [02:34:11] Caller 14:  
-He has opened my eyes to a lot of things, and I've been very paranoid over the past six months or so about the economic situation of the United States and of myself, and all my friends just laugh at me go on buying their SUVs and their homes at their low interest rates, and I just want to say thank you for bringing this information out and let more people know about this.
+He has opened my eyes to a lot of things, and I've been very paranoid over the past six months or so about the economic situation of the United States and of myself, and all my friends just laugh at me and go on buying their SUVs and their homes at their low interest rates, and I just want to say thank you for bringing this information out and let more people know about this.
 
 [02:34:42] Art Bell:  
 You're very welcome, and take care. So just a big thank you, I guess, Joseph.
@@ -1970,7 +1970,7 @@ I wanted to ask Joseph about worldwide production of gold and silver. I ran acro
 Well, let's find out, Joseph. What about the production of gold and silver since they're going to be such hot commodities in the near future?
 
 [02:42:31] Joseph Meyer:  
-Well, I can tell you, going back in 1945, the U.S. had gold reserves of approximately 22,000 tons. We currently have about 8,000 tons. So we've sold a lot of gold. We came off the gold standard, as you know. Roosevelt basically came ahead in the '30s and he confiscated all gold at $20.70 an ounce. And once he confiscated it, he immediately pegged it at $35. And gold was pegged at $35 right through in 1971 when President Nixon took us off the gold standard.
+Well, I can tell you, going back in 1945, Art, the U.S. had gold reserves of approximately 22,000 tons. We currently have about 8,000 tons. So we've sold a lot of gold. We came off the gold standard, as you know. Roosevelt basically came ahead in the '30s and he confiscated all gold at $20.70 an ounce. And once he confiscated it, he immediately pegged it at $35. And gold was pegged at $35 right through in 1971 when President Nixon took us off the gold standard.
 
 [02:43:12] Art Bell:  
 Right.
@@ -2117,4 +2117,4 @@ All right, Joseph Meyer, thank you for being here.
 Thank you so much for having me. It's been a pleasure.
 
 [02:51:12] Art Bell:  
-And we will have you back. Depend on that, Joseph Meyer. Tomorrow night, the author of Adam's Curse. You're not going to miss that, believe me. From the high desert in the middle of the night, I'm Art Bell. Right in the middle of the weekend, you all have a good night. See you tomorrow.
+And we will have you back. Depend on that, Joseph Meyer. Tomorrow night, the author of Adam's Curse. You're not going to want to miss that, believe me. From the high desert in the middle of the night, I'm Art Bell. Right in the middle of the weekend, you all have a good night. See you tomorrow.
