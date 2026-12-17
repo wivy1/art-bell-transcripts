@@ -759,7 +759,7 @@ All right, good. Thank you. Stay- stand by, stay right there.
 
 And this is perhaps yet the best example of what I was telling you about. If this kind of thing scares you unreasonably, then my suggestion is to tune out because it sounds like it's well underway. This is Ghost to Ghost AM.
 
-[00:59:41] Ross Mitchell:  
+[00:59:41] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:59:48] Art Bell:  
@@ -1217,7 +1217,7 @@ Well, we moved. We, we got the heck out of there, but that trailer definitely ha
 [01:20:02] Art Bell:  
 I know they know. Sir, I've got to go. Thank you. Thank you very much for the call. Have a good morning. This is Ghost to Ghost AM.
 
-[01:20:36] Ross Mitchell:  
+[01:20:36] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
 [01:20:45] Art Bell:  
@@ -2472,7 +2472,7 @@ And what happens is my sister Nancy told my other sister that it was my mother t
 [02:43:59] Art Bell:  
 Wow. We're going to have to leave it there because I'm way out of time. But I'll tell you what I'll do. I'll split this in half, and that's easy because it is in two halves, and we'll do the other half right after the news at the top of the hour. This is Ghost to Ghost AM.
 
-[02:44:47] Ross Mitchell:  
+[02:44:47] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:44:54] Art Bell:  
