@@ -2308,25 +2308,25 @@ Does that help you, caller?
 Well, I I just we can want to humbly say that that there is that one infinite spirit of love that is inexhaustible. That's right. That's right. My but but the question that I had, you know, in my studying of metaphysics, and I try to, I I do, stay within, you know, the the matrix of of Christian principles. Yes, yes. I you know, but I come to realize that throughout Christendom that there is much phenomena to be studied. You know, from the Appalachian people who handle serpents and drink poison in the name of Christ and Gnosticalia and the church of the Demons and these exorcisms and apparitions and so
 
 [03:45:09] Art Bell:  
-Your question is
+Your question is?
 
 [03:45:10] Caller 9:  
-Well I just wanted him to comment on that and another question that I had was that yes is is not the revelation in your thinking a prophecy of mass exorcism
+Well, I just wanted him to comment on that. And another question that I had was that, yes, is, is not the revelation, in your thinking, a prophecy of mass exorcism?
 
 [03:45:27] Malachi Martin:  
-Mass exorcism I never heard of that I don't think it's possible too
+Mass exorcism? I never heard of that. I don't think it's possible.
 
 [03:45:33] Art Bell:  
-Bad
+Too bad.
 
 [03:45:33] Malachi Martin:  
-It's just not possible
+It's just not possible.
 
 [03:45:35] Art Bell:  
-Too bad because we could use one
+Too bad, because we could use one.
 
 [03:45:38] Malachi Martin:  
-What we could art we could but it this is one on one One on one.
+Well, we could, Art. We could, but it, this is one on one. One on one.
 
 [03:45:46] Art Bell:  
 It's always one on one, isn't it?
