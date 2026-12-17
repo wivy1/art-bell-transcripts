@@ -86,7 +86,7 @@ In the first tests. Which remember you were concerned about not cutting into or 
 Right.
 
 [00:11:14] Linda Moulton Howe:  
-Now what they do is they take a beam of electrons and expel them down to this small site that they've got in the electron microscope's target, and they bombard the metal at that point, and they knock out some of the electrons of this unknown piece that we've got. Starting with, we're talking now about these little squares. Those electrons give off a very specific X-ray wavelength, which a computer matches to specific elements. In the case of Art's parts, these unknown pieces, four of the pieces that they tested, which included one of the vents, included one of the squares, one of the circles, and the long thin ribbon-like piece.
+Now what they do is they take a beam of electrons and expel them down to this small site that they've got in the electron microscope's target, and they bombard the metal at that point, and they knock out some of the electrons of this unknown piece that we've got. Starting with, we're talking now about these little squares. Those electrons give off a very specific X-ray wavelength, which a computer matches to specific elements. In the case of Art's Parts, these unknown pieces, four of the pieces that they tested, which included one of the vents, included one of the squares, one of the circles, and the long thin ribbon-like piece.
 
 They found essentially that it was above ninety-nine percent aluminum, which is essentially a kind of pure aluminum. And it is stressed by scientists that the the best way to say it is above ninety-nine percent, because there could be traces of something from hands or from handling. But above ninety-nine percent is the active phrase here on these pieces.
 
