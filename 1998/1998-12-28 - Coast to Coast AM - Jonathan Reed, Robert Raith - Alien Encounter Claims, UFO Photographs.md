@@ -2665,10 +2665,10 @@ Yeah,
 That's why it's called obelisk.
 
 [02:05:10] Art Bell:  
-Yeah. All right. First time caller line. You're on the air with Doctor Jonathan Reed and Robert Raith. Hi,
+Yeah. All right. First time caller line. You're on the air with Doctor Jonathan Reed and Robert Raith.
 
 [02:05:18] Caller 23 (Ken):  
-Hi. This is Ken. I'm calling from Vancouver, listening on CFUN.
+Hi. Hi. This is Ken. I'm calling from Vancouver, listening on CFUN.
 
 [02:05:21] Art Bell:  
 Yes, sir.
