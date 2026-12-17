@@ -1122,29 +1122,35 @@ That's Marshall Barnes on a quest believes the Philadelphia experiment absolutel
 [01:23:27] Art Bell:  
 Once again, our 243 affiliate is KARN in Little Rock, Arkansas. Good to have you all with us. Now I'll review just a little bit of the. Well, I'll tell you what I'll do first. Actually, somebody sent me something today that I can't identify the person that sent it, but it's somebody up in Microsoft, that big company of bills up there. And as you know, I have been for some time a little reluctant to go to Windows 95, I'm a big computer buff, big computer fan. I've got a couple of Pentiums. I've got now a laptop and so forth and so on. So I'm thoroughly sunk. I'm thoroughly bitten by computers, and love them. But I've been hesitant to go to Windows 95, afraid of it. I've actually gone right up to the point where my finger hovered above. You know, I put in the CD and my finger hovered above the button, ready to go, make the change to Windows 95, and I just can't do it. I've heard so many stories. I've had so many faxes, people saying this and that about it. So I got kind of a kick out of it when somebody sent me this earlier today, from the inner circle, the very inner circle of Microsoft, comes the following production. Employees with too much time on their hands up there, I think.
 
-[01:24:55] Unknown Speaker 11:  
-The producers of Airport 75 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
+[01:24:55] Unknown Speaker 11 (recording):  
+From the producers of Airport 75 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
 
-[01:25:05] Unknown Speaker 12:  
-Product
+[01:25:05] Unknown Speaker 12 (recording):  
+Product support, how may I help you?
 
-[01:25:06] Unknown Speaker 13:  
-Support, how may I help you? Please, I can't save my document. I need your help. Damn, I'll have to duck you down. You see the save icon? You have to click it once. I I
+[01:25:06] Unknown Speaker 13 (recording):  
+Please, I can't save my document. I need your help.
 
-[01:25:18] Unknown Speaker 14:  
-Can't, I'm scared. Every woman just gotta try. Okay, okay,
+[01:25:11] Unknown Speaker 12 (recording):  
+Damn, I'll have to duck you down. You see the save icon? You have to click it once.
 
-[01:25:21] Unknown Speaker 13:  
-I'll click it twice. I mean once. Let me know. No, we're
+[01:25:18] Unknown Speaker 13 (recording):  
+I I can't, I'm scared.
 
-[01:25:23] Unknown Speaker 15:  
-Rebooting. We're gonna crash.
+[01:25:20] Unknown Speaker 12 (recording):  
+Damn it, woman! You've got to try.
 
-[01:25:32] Unknown Speaker 11:  
-And George Kennedy as billionaire Bill Gates. Windows 95, upgrading soon near you.
+[01:25:21] Unknown Speaker 13 (recording):  
+Okay, okay, I'll click it twice. I mean once. I mean no.
+
+[01:25:23] Unknown Speaker 14 (recording):  
+No, we're rebooting. We're gonna crash. It's so complicated.
+
+[01:25:32] Unknown Speaker 11 (recording):  
+Charlton Heston, Karen Black, and George Kennedy as billionaire Bill Gates. Windows 95, upgrading soon near you.
 
 [01:25:43] Art Bell:  
-That actually comes from the innards of Microsoft up there somewhere. The person who sent that to me begged me not to give their name, lest they lose their job immediately. But I've come that close, you know, finger just hovering above the mouse button to click one last time, twice. Anyway, the news of the day: Montana. The Freemans are described as euphoric. They think they've won a battle. The FBI has offered them a deal, and the deal is come out in the next 24 hours. In Montana, will drop all charges. State of Montana. This deal was carried in by Boogrites. They still want a common law grand jury. It said big problem for them though is the federal charges for the hot checks. They'll still have to face those. We'll have to wait and see. They've got 24 hours, or what's left of the 24 hours, to come out. So maybe this whole thing is going to be settled shortly. Maybe not. We'll have to wait and see. Justice Department investigating the higher gas prices. They're still up, staying up, not yet dropping. Even in the face of investigation, the prices have not come down. The big question is whether it is market forces that have forced the prices up, or whether it's illegal collusion. Now they'll examine that. This has happened many times in the past when gas prices have gone up. These investigations have never resulted, in my memory, in any reduction in in prices. Nobody has ever concluded there has been collusion. Nobody has ever come to be in trouble that I recall. So I don't know why they're bothering to do this, but they will, I guess, to make people who are unhappy happy. Thousands of Midwesterners who've been driven out of their homes by floods are now beginning to return home and assessing the damage. Floodwaters gradually receding after the record-breaking rainfall that swamped parts of Missouri, Ohio, Illinois, and Indiana. It's rough to lose your home. Unabomber suspect Kaczynski has taken his quest to avoid prosecution to the U.S. Supreme Court. He's saying, his attorneys are saying, the the case ought to be dropped because the whole thing has been leaked to the media, and it's crippled his chances of receiving a fair trial. Nowhere in America, he says, can he receive a fair trial. He's going to try that one out in front of the Supreme Court. Australia remains in mourning after the death of 35 people in the biggest massacre in this century. They say. Now that ignores wars and so forth, but in terms of somebody grabbing a rifle and just beginning to shoot, I think it certainly is that. Now we talked about a lot of this yesterday, and I'm afraid I've got an update. I'm sorry to have to give you this, but I'm going to do it. By the way, I want to send my audience to work on something for me. I want Gabriel's Horn, and I I've been unable to find a good rendition of it. Does anybody out there have, or can you send me, either in a computer wave file, which would be nice and immediate, or on audio tape, a really good Gabriel's Horn? I need one. Now I can't even reasonably duplicate it for you, but it kind of goes ooh, that kind of a, I'm not even sure what note Gabriel's horn should be playing, but I want a copy of Gabriel's horn playing for moments like this. Now brace yourself, this is unfortunately serious news. Art, I just heard on the news about a 16-year-old Michigan boy charged with murder for beheading a young man, and then get this, folks, making a video of himself mutilating the head. His father found the video, and called the police. He is to be tried as an adult. Another example of the quickening. Art, I wish I could say you were wrong about the state of mankind, and that followed by this. Art bringing you up to date on weird stuff here in Phoenix. So far, two men within days of each other self-mutilating themselves by emasculation. A woman who gave birth, bagged the newborn and threw it in the septic tank of a forest service toilet. A man who attacked his mother, while she was sleeping, biting off her nose, ear, finger, and biting through her cheeks. Finally, a woman who tried to commit suicide by immolation. She didn't succeed. Why? The fire department just happened to be driving by at the time. Truly, it seems to be the quickening, Mike and Phoenix. So that's what greeted me. I'd rather talk about the Philadelphia experiment, frankly. But this kind of stuff, this kind of stuff, is beginning to blow my mind, and there's more and more and more of it by the day. What's going on? Whatever it is, it's not good. Whatever it is, it is the quickening. So I need Gabriel's horn. So I'll have that to play. Somebody out there, I know somewhere, has Gabriel's horn. Send it to me. Not the horn, but the recording East of the Rockies, you're on the air.
+That actually comes from the innards of Microsoft up there somewhere. The person who sent that to me begged me not to give their name, lest they lose their job immediately. But I've come that close, you know, finger just hovering above the mouse button to click one last time, twice. Anyway, the news of the day: Montana. The Freemans are described as euphoric. They think they've won a battle. The FBI has offered them a deal, and the deal is come out in the next 24 hours. In Montana, will drop all charges. State of Montana. This deal was carried in by Boogrites. They still want a common law grand jury. It said big problem for them though is the federal charges for the hot checks. They'll still have to face those. We'll have to wait and see. They've got 24 hours, or what's left of the 24 hours, to come out. So maybe this whole thing is going to be settled shortly. Maybe not. We'll have to wait and see. Justice Department investigating the higher gas prices. They're still up, staying up, not yet dropping. Even in the face of investigation, the prices have not come down. The big question is whether it is market forces that have forced the prices up, or whether it's illegal collusion. Now they'll examine that. This has happened many times in the past when gas prices have gone up. These investigations have never resulted, in my memory, in any reduction in in prices. Nobody has ever concluded there has been collusion. Nobody has ever come to be in trouble that I recall. So I don't know why they're bothering to do this, but they will, I guess, to make people who are unhappy happy. Thousands of Midwesterners who've been driven out of their homes by floods are now beginning to return home and assessing the damage. Floodwaters gradually receding after the record-breaking rainfall that swamped parts of Missouri, Ohio, Illinois, and Indiana. It's rough to lose your home. Unabomber suspect Kaczynski has taken his quest to avoid prosecution to the U.S. Supreme Court. He's saying, his attorneys are saying, the the case ought to be dropped because the whole thing has been leaked to the media, and it's crippled his chances of receiving a fair trial. Nowhere in America, he says, can he receive a fair trial. He's going to try that one out in front of the Supreme Court. Australia remains in mourning after the death of 35 people in the biggest massacre in this century. They say. Now that ignores wars and so forth, but in terms of somebody grabbing a rifle and just beginning to shoot, I think it certainly is that. Now we talked about a lot of this yesterday, and I'm afraid I've got an update. I'm sorry to have to give you this, but I'm going to do it. By the way, I want to send my audience to work on something for me. I want Gabriel's Horn, and I I've been unable to find a good rendition of it. Does anybody out there have, or can you send me, either in a computer wave file, which would be nice and immediate, or on audio tape, a really good Gabriel's Horn? I need one. Now I can't even reasonably duplicate it for you, but it kind of goes ooh, that kind of a, I'm not even sure what note Gabriel's horn should be playing, but I want a copy of Gabriel's horn playing for moments like this. Now brace yourself, this is unfortunately serious news. Art, I just heard on the news about a 16-year-old Michigan boy charged with murder for beheading a young man, and then get this, folks, making a video of himself mutilating the head. His father found the video, and called the police. He is to be tried as an adult. Another example of the quickening. Art, I wish I could say you were wrong about the state of mankind, and that followed by this. Art bringing you up to date on weird stuff here in Phoenix. So far, two men within days of each other self-mutilating themselves by emasculation. A woman who gave birth, bagged the newborn and threw it in the septic tank of a forest service toilet. A man who attacked his mother, while she was sleeping, biting off her nose, ear, finger, and biting through her cheeks. Finally, a woman who tried to commit suicide by immolation. She didn't succeed. Why? The fire department just happened to be driving by at the time. Truly, it seems to be the quickening, Mike and Phoenix. So that's what greeted me. I'd rather talk about the Philadelphia experiment, frankly. But this kind of stuff, this kind of stuff, is beginning to blow my mind, and there's more and more and more of it by the day. What's going on? Whatever it is, it's not good. Whatever it is, it is the quickening. So I need Gabriel's horn. So I'll have that to play. Somebody out there, I know somewhere, has Gabriel's horn. Send it to me. Not the horn, but the recording. East of the Rockies, you're on the air.
 
 [01:31:52] Caller 14:  
 Yeah, hold on. Turn the radio down.
@@ -1785,26 +1791,35 @@ All right, stay on hold. I want to find out for one thing how that's not true. A
 [02:02:27] Art Bell:  
 Morning, everybody. This is Coast to Coast AM. Unscreened, uncharted talk radio, all night long, right here. Now, one more time, from the far north country, actually, Komal country.
 
-[02:02:49] Unknown Speaker 16:  
-The producers of Airport 75 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
+[02:02:49] Unknown Speaker 11 (recording):  
+From the producers of Airport 75 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
 
-[02:02:58] Unknown Speaker 17:  
+[02:02:58] Unknown Speaker 12 (recording):  
 Product support. How may I help you?
 
-[02:03:02] Unknown Speaker 13:  
+[02:03:02] Unknown Speaker 13 (recording):  
 Please, I can't save my document. I need your help.
 
-[02:03:05] Unknown Speaker 18:  
+[02:03:05] Unknown Speaker 12 (recording):  
 Damn, I'll have to duck you down. You see the save icon? You have to click it once.
 
-[02:03:12] Unknown Speaker 13:  
+[02:03:12] Unknown Speaker 13 (recording):  
 I can't. I'm scared.
 
-[02:03:14] Unknown Speaker 16:  
-Damn it, woman! You've got to try. Okay, okay, I'll click it twice. I mean once. I mean
+[02:03:14] Unknown Speaker 12 (recording):  
+Damn it, woman! You've got to try.
+
+[02:03:15] Unknown Speaker 13 (recording):  
+Okay, okay, I'll click it twice. I mean once. I mean no.
+
+[02:03:17] Unknown Speaker 14 (recording):  
+No, we're rebooting. We're gonna crash. It's so complicated.
+
+[02:03:26] Unknown Speaker 11 (recording):  
+Charlton Heston, Karen Black, and George Kennedy as billionaire Bill Gates. Windows 95, upgrading soon near you.
 
 [02:03:37] Art Bell:  
-No. No, we're rebooting. We're gonna crash. It's so complicated. Charlton Heston, Karen Black, and George Kennedy as billionaire Bill Gates. Windows ninety five upgrading soon near you. West of the Rockies, you're on the air. Hello. Yes,
+West of the Rockies, you're on the air. Hello. Yes,
 
 [02:03:41] Caller 27 (Paul):  
 Hello, Art. Hi. This is Paul from West Los Angeles.
@@ -1833,7 +1848,7 @@ Yes.
 [02:03:53] Caller 27 (Paul):  
 Yes. First of all, have you heard of a movie called The Horn Blows at Midnight?
 
-[02:03:58] Unknown Speaker 19:  
+[02:03:58] Art Bell:  
 No.
 
 [02:03:59] Caller 27 (Paul):  
@@ -1869,7 +1884,7 @@ By the way, I've got to tell you, this is not easy. I our network has a sound li
 [02:04:55] Caller 27 (Paul):  
 I think I could get you two. There, there, there. Two films that I recall have very good horn sounds by themselves, clear, ringing, exactly the kind of thing you're looking for. One of the films is Planet of the Apes. Really, the hunting sequences in Planet of the Apes, where the gorillas are hunting the human beings, they have these hunting horns that they blow, and it's a very chilling kind of sound.
 
-[02:05:16] Unknown Speaker 20:  
+[02:05:16] Unknown Speaker 15:  
 That's
 
 [02:05:18] Caller 27 (Paul):  
@@ -2259,14 +2274,11 @@ Probably not is the answer. I would agree with that. Probably not. However, when
 [02:20:47] Art Bell:  
 Point of interest, and they are so exciting. You gotta see them sometime. And they do. Morning, everybody. This is Coast to Coast AM, whatever that is.
 
-[02:21:06] Unknown Speaker 13:  
+[02:21:06] Unknown Speaker 16:  
 Oh,
 
 [02:21:09] Art Bell:  
-There's a little piece of piano in the middle of this. It drives me absolutely nuts. Art, I'm not sure if all dogs go to heaven, but I'm pretty sure all cats go to hell. Signed, a cat hater in Bellingham, Washington. How could anybody hate cats? How could they? God, I love this
-
-[02:21:38] Unknown Speaker 21:  
-Song.
+There's a little piece of piano in the middle of this. It drives me absolutely nuts. Art, I'm not sure if all dogs go to heaven, but I'm pretty sure all cats go to hell. Signed, a cat hater in Bellingham, Washington. How could anybody hate cats? How could they? God, I love this song.
 
 [02:21:44] Art Bell:  
 Hello, Mr. Bishop. Coming right up. Piece of piano work that goes down in the annals of all piano work, as far as I'm concerned. I know it's coming up. About now. Oh, that do something to your spine. Let's go lay down on the thing. Anyway, back to business. Talk radio it is on the first-time caller line. You're on the air. Hello.
@@ -2373,7 +2385,7 @@ Well.
 [02:25:54] Art Bell:  
 Anyway, Margot Kidder was abducted by aliens.
 
-[02:25:56] Unknown Speaker 22:  
+[02:25:56] Caller 37 (Jill):  
 Right.
 
 [02:25:57] Caller 37 (Jill):  
@@ -2679,7 +2691,7 @@ Anchorage, Alaska.
 [02:32:14] Caller 40:  
 Yeah.
 
-[02:32:15] Unknown Speaker 23:  
+[02:32:15] Caller 40:  
 This
 
 [02:32:18] Caller 40:  
