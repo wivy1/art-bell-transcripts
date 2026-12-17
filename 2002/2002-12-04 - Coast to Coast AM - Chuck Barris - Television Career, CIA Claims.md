@@ -1532,7 +1532,7 @@ Yeah.
 All right, Chuck. I stay right there. Hold on, Chuck Barris, Dating Game, Gong Show, and that other life. He's my guest right now, and you know this is this good bumper music. You think about it. You listen to it very carefully. It's all about people and why people do things, the kind of things they did on those shows. And I don't know what the answer is, but they do them.
 
 [01:41:09] Ross Mitchell:  
-From west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:41:42] Art Bell:  
 It is indeed. My guest is Chuck Barris. Dangerous mind. What do you think? You've had quite a chance to listen to it tonight. Do you detect in the edges of what Chuck is saying that does might be true? I do. What do you think? Well, first of all, you've seen the movie yourself, so give me your impressions of the movie. So that would be great.
