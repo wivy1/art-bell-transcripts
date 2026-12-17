@@ -1049,10 +1049,16 @@ And could that be, or would that be any indication in your prophecies as the twi
 You know, even even with Ed Dames and his remote viewing and commenting about Hale-Bopp splitting in two, you've got to sit back and wince a couple of times when you hear about the two tails. Now I don't. I don't know that that means that it is split at all. In fact, we don't even fully understand the nature of comets. It may be several orbiting objects. It may be one object. It may be many things. But one thing's for sure, you can look up yourself and discern it. It's got two distinct tails: one white, one blue. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
 [02:07:57] Caller 10:  
-Hello. Where are you? I am in Minnesota.
+Hello.
+
+[02:07:58] Art Bell:  
+Where are you?
+
+[02:07:59] Caller 10:  
+I am in Minnesota.
 
 [02:08:00] Art Bell:  
-Okay.
+Oh, okay.
 
 [02:08:01] Caller 10:  
 First, I'd like to say great show as always.
