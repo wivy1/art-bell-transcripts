@@ -364,7 +364,7 @@ Well, the reason I was calling you, maybe you could ask your guest tonight. I'm 
 Yes.
 
 [00:39:36] Caller 7:  
-And one of the direct correlations that they supposedly found through satellite imaging was that there was direct correlation between sunspots and hurricane activity on the on the Gulf Coast.
+And one of the direct correlations that they supposedly found through satellite imaging was that there was a direct correlation between sunspots and hurricane activity on the on the Gulf Coast.
 
 [00:39:48] Art Bell:  
 Yes,
@@ -490,7 +490,7 @@ A lot of people don't understand how global warming. In fact, they laugh at it, 
 Well, right. Well, it's one of the reasons I say that we should talk about climate change as opposed to global warming because there are many different effects associated with it. Warming is probably the main one, but we're also talking about cooling. Because we're talking about Europe changes to the Gulf Stream that will cause massive cooling in in Western Europe. But we're also talking about escalation in storms around the world, droughts, flooding, changes in in ice pack and and rain availability, river river levels. All these things will be changed by this phenomenon, and it's certainly major changes to animal and plant species.
 
 [00:49:31] Art Bell:  
-Jim, even the insurance companies are getting worried. First hour, I read a report from second-largest insurance company in the world in Switzerland, and they're saying a man-made catastrophe is on the way, and it may drive them out of business.
+Jim, even the insurance companies are getting worried. First hour, I read a report from the second-largest insurance company in the world in Switzerland, and they're saying a man-made catastrophe is on the way, and it may drive them out of business.
 
 [00:49:43] Jim Motavalli:  
 Well, I just visited there. That's Swiss Re.
@@ -1460,7 +1460,7 @@ And we receive press releases from many different sources, from varied as the BB
 Yeah, that's a pretty big undertaking.
 
 [02:03:41] Jim Motavalli:  
-Yeah, it was. So we did that and produced an article for E Magazine in 2000, and then it seemed to me that this was too big a topic. And of course, the reports continued after we'd done the article, and I began to think that we could turn it into a book. Also, I thought we really should illustrate this as much as possible.
+Yeah, it was. So we did that, and it produced an article for E Magazine in 2000, and then it seemed to me that this was too big a topic. And of course, the reports continued after we'd done the article, and I began to think that we could turn it into a book. Also, I thought we really should illustrate this as much as possible.
 
 [02:04:04] Art Bell:  
 All right, question for you: You mentioned a non-connection between different areas of science, for example, disease or the oceans' a dying off, or the phytoplankton going away, or storms, more frequent storms. In other words, all of this information that should be correlated and connected for some reason is not being connected, and and you say that's one of the reasons awareness hasn't dawned on the American people. How do we get them connected? How do we? Is it is it laziness on the part of the the media which doesn't understand enough of the problem to be connecting these or what?
@@ -1481,7 +1481,7 @@ Exactly.
 That doesn't tell anybody anything. I mean, heat waves are a normal part of human history.
 
 [02:05:07] Art Bell:  
-No, but but presumably somebody could write about what happened in France, the changing weather conditions, the situation with the ocean, air quality in China and most of Asia, and and begin to connect all of this into a. Here's what's happening. Look at all this different stuff, but they're not doing that.
+No, but but presumably somebody could write about what happened in France, the changing weather conditions, the situation with the ocean, the air quality in China and most of Asia, and and begin to connect all of this into a. Here's what's happening. Look at all this different stuff, but they're not doing that.
 
 [02:05:25] Jim Motavalli:  
 Well, we did it. That's what Feeling the Heat is.
@@ -1874,13 +1874,13 @@ Yes, Art. This is Tim from Los Angeles.
 Hello, Tim. What's up?
 
 [02:39:25] Caller 15 (Tim):  
-Hey, I got a couple things for you. I want to let you know something that's going on in Los Angeles, caused by global warming that probably even Jim's not aware of. I've been working the harbor for about 15 years now, and I've been watching the levels rise in the harbor, and at the highest got about five or six more feet until about half of the harbor complex is underwater, and it's something that's quite interesting that I don't think a lot of people are aware of.
+Hey, I got a couple things for you. I want to let you know something that's going on in Los Angeles, caused by global warming that probably even Jim's not aware of. I've been working the harbor for about 15 years now, and I've been watching the levels rise in the harbor, and at the highest tides, got about five or six more feet until about half of the harbor complex is underwater, and it's something that's quite interesting that I don't think a lot of people are aware of.
 
 [02:39:56] Art Bell:  
 They're not. They're not paying attention to it. Are you aware of that, Jim?
 
 [02:40:01] Jim Motavalli:  
-Well, I think this is the kind of thing people who work on the water and are out there every day
+Well, I think this is the kind of thing people who work on the water and who are out there every day
 
 [02:40:05] Art Bell:  
 They would be aware to notice
@@ -1991,10 +1991,10 @@ At the Yellowstone National Park, a large volcanic magma intrusion is raising th
 You're talking about an intriguing technology that I have a lot of interest in. I mentioned much earlier in the show that I was in Switzerland visiting Swiss Re, but I also visited some Swiss scientists that were tying into geothermal energy there. And you wouldn't think of a cold country like Switzerland being able to tap into geothermal energy, but it's pretty much below all of us. We all know that the Earth has a molten core, and countries like Iceland, for instance, get majority of their heating from geothermal. And I think this is one of the energy sources of the future. As to generating hydrogen from it, I'd like to know more about that. I have not seen that proposed, but it's definitely a potential technology.
 
 [02:45:50] Art Bell:  
-Did you you know it's really coincidental that you mentioned Switzerland because I read the story from Reuters about Switzerland and the way they feel right now about climate change and they're well I don't want to say scared to death, but basically they're worried that they could end up out of business as a result of what's about to come. And when the insurance companies worry, we should worry. And and it's strange that you would have visited them. This story was let's see Wednesday March third eleven forty p.m. Reuters.
+Did you you know it's really coincidental that you mentioned Swiss Re because I read the story from Reuters about Swiss Re and the way they feel right now about climate change and they're well I don't want to say scared to death, but basically they're worried that they could end up out of business as a result of what's about to come. And when the insurance companies worry, we should worry. And and it's strange that you would have visited them. This story was let's see Wednesday March third eleven forty p.m. Reuters.
 
 [02:46:21] Jim Motavalli:  
-Yeah, well I was in Switzerland a couple months ago, and that was one of the highlights of my tour. I would say visiting Switzerland.
+Yeah, well I was in Switzerland a couple months ago, and that was one of the highlights of my tour, I would say, visiting Swiss Re.
 
 [02:46:29] Art Bell:  
 Remarkable. First-time caller line. You're on the air with Jim Motavalli. Hello.
