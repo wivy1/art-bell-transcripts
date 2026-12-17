@@ -56,7 +56,7 @@ Couldn't see them with our own eyes. They're like interdimensional.
 But they showed up on film.
 
 [00:16:25] Caller 1 (Jennifer):  
-Well, they didn't really show up on film until you made the picture big, and my girlfriend actually noticed it. She, you know, she said that, " What is that?" Because I was showing her the.
+Well, they didn't really show up on film until you made the picture big, and my girlfriend actually noticed it. She, you know, she said that, "What is that?" Because I was showing her the picture.
 
 [00:16:35] Art Bell:  
 Well, how big did you make? I mean, there is such thing as pixel.
@@ -287,7 +287,7 @@ Hello.
 I have an interesting question for you.
 
 [00:28:07] Art Bell:  
-All right, you're going to have to yell at me because you're not too.
+All right, you're going to have to yell it at me because you're not too loud with it.
 
 [00:28:09] Caller 4:  
 This is kind of an opinion question for you.
@@ -413,7 +413,7 @@ Well, maybe time did take a skip or a hop, and that of course is one of my favor
 Hi, Art. This is Janie in Knoxville.
 
 [00:38:13] Art Bell:  
-And Janie in Knoxville. All right. Hey, hey there.
+And Janie in Knoxville. All right, Janie. Hey there.
 
 [00:38:16] Caller 7 (Janie):  
 I just started listening to Coast when you did your last few regular shows.
@@ -422,7 +422,7 @@ I just started listening to Coast when you did your last few regular shows.
 Yes.
 
 [00:38:23] Caller 7 (Janie):  
-And when George started doing his part full time. Yes. And I wondered why did you where did you live? Do you what do you do now? Oh. Did you move there after you retired?
+And when George started doing his part full time. Yes. And I wondered, why did you, where did you live? Do you live where you do now? Or did you move there after you retired?
 
 [00:38:35] Art Bell:  
 Oh no, I've lived here for perhaps thirteen years longer than you've been listening to me. So I've been here a long time, dear.
@@ -770,7 +770,7 @@ Ah, you know, I've thought about this, and I cannot see a downside. I can. I hav
 You can't shoot any holes at all into it.
 
 [01:11:04] Charles Shults III:  
-Well, imagine if your collectors, and we're not talking about using solar cells as collectors, which are fragile and have a limited lifespan, and oh,
+Well, imagine if your collectors, and we're not talking about using solar cells as collectors, which are fragile and have a limited lifespan and efficiency.
 
 [01:11:12] Art Bell:  
 What are you talking about?
