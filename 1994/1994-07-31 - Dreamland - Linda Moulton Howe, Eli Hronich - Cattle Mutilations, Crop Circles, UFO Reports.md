@@ -296,7 +296,7 @@ And he goes on to say they, they hover at extremely high altitude and they, they
 
 "From June 8, 1993, to the end of October 1993, I watched a mysterious round craft that came and went over the Antelope Valley above the Mojave Desert. I observed this craft in the daytime when clear and partly cloudy, and became very familiar, very familiar with what it could do. In the sense of aeronautics, it hovered at very high altitude most of the time between 1130 to 1300 hours. It wobbled away on one occasion, drifted on others, and on numerous occasions would accelerate to the speed of something like a shooting star, and actually would reverse direction at that speed from a forward motion to reverse."
 
-[00:36:51] Unknown Speaker 4:  
+[00:36:51] Linda Moulton Howe:  
 Mind-boggling, to say the least.
 
 [00:36:52] Linda Moulton Howe:  
@@ -337,7 +337,7 @@ The next generation comes. More young people are accepting the fact that there i
 [00:41:43] Art Bell:  
 All right, we've got to break away here. Okay. Stay right there. We'll be right back. This is the CBC Radio Network.
 
-[00:42:15] Unknown Speaker 5:  
+[00:42:15] Unknown Speaker 4:  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell.
 
 [00:42:18] Art Bell:  
@@ -714,7 +714,7 @@ Phoenix.
 [01:11:39] Caller 6:  
 Yes, sir. I have two questions. Have either of you seen the movie Overlords of the UFO?
 
-[01:11:45] Unknown Speaker 6:  
+[01:11:45] Unknown Speaker 5:  
 No. No.
 
 [01:11:46] Caller 6:  
@@ -746,7 +746,7 @@ Hi, Martin. We've talked lots of times.
 [01:15:13] Caller 7 (Martin):  
 I'm also a researcher in this subject, Linda, and am writing a book on extraterrestrial life, UFOs, from a theological perspective.
 
-[01:15:24] Unknown Speaker 7:  
+[01:15:24] Unknown Speaker 6:  
 Right.
 
 [01:15:24] Caller 7 (Martin):  
