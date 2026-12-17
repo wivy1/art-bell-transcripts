@@ -235,7 +235,7 @@ On Earth, in laboratory, including the one upstairs.
 [00:17:14] Art Bell:  
 Cool, cool. Break. Hold on, right there. Excuse me. The constant of gravity has changed on Earth. This one I've got to hear about. We'll be right back. This is Coast to Coast AM.
 
-[00:18:00] Ross Mitchell:  
+[00:18:00] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033, 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:18:36] Art Bell:  
@@ -871,7 +871,7 @@ Billions of years ago, are created by the scattering of energy in the local gala
 [01:03:14] Art Bell:  
 Richard, hold on. We'll be right back. I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
 
-[01:04:14] Ross Mitchell:  
+[01:04:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [01:04:47] Art Bell:  
@@ -1099,7 +1099,7 @@ Not say that. I don't think strongly suggesting that there's some overarching th
 [01:23:33] Art Bell:  
 Changing consciousness. Now that's interesting. All right, hold on. We are at the top of the hour. My guest is Richard C. Hoagland, and we're talking about why things are beginning to get strange down here. That really is what we're talking about. We'll be right back.
 
-[01:23:48] Ross Mitchell:  
+[01:23:48] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:24:39] Art Bell:  
@@ -1624,7 +1624,7 @@ No. My point is, we need democratizable energy. One of the things that people ar
 [02:02:13] Art Bell:  
 Well, that's for sure. All right. We're at the top of the hour. When we get back, we will open the phones. I promise. So we're moving all over the map this night, the hyper dimensional physics map. But a lot of it makes sense. However, bear in mind, everybody, that like conventional wisdom, it builds upon itself, and if you find a hole in one place, the whole thing could still come tumbling down. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:02:53] Ross Mitchell:  
+[02:02:53] Ross Mitchell (recording):  
 West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:03:14] Art Bell:  
@@ -1846,7 +1846,7 @@ Okay, well, on Saturday night, one night following Musgrave, we are going to hol
 [02:19:33] Art Bell:  
 All right, hold it right there. Bottom of the hour. We'll be right back. I'm Art Bell. This is Coast to Coast AM.
 
-[02:19:49] Ross Mitchell:  
+[02:19:49] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [02:20:40] Art Bell:  
