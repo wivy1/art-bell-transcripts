@@ -454,7 +454,7 @@ B-A-U-G-H. Right. Okay, because he had a book out too, I think.
 Ah, he has several.
 
 [00:34:28] Caller 6 (Jerry):  
-Oh, several. Yes. Okay, I can get him probably in the library. Then can't I?
+Oh, several. Yes. Okay, I can get them probably in the library then, can't I?
 
 [00:34:31] Art Bell:  
 Indeed.
@@ -630,10 +630,10 @@ It was from Addis Ababa to Newark, New Jersey.
 Oh man! You oh oh my! Oh my God! You could convert a man in a flight like that.
 
 [00:44:48] Hank Wesselman:  
-18 hours. 18
+18 hours.
 
 [00:44:49] Art Bell:  
-Hours. Yeah.
+18 hours. Yeah.
 
 [00:44:50] Hank Wesselman:  
 18 hours. You know, and.
@@ -885,10 +885,10 @@ Yes. In fact, later this year, probably maybe late 2002, early 2003, there will 
 Yes,
 
 [00:55:39] Hank Wesselman:  
-And this is one of the major major major discoveries of the century. This skeleton is about a million and a half years older than Lucy, and it really looks like something which is half ape, half human in many ways. Now I can't say too much more about it than that at this point because
+And this is one of the major major major discoveries of the century. This skeleton is about a million and a half years older than Lucy, and it really looks like something which is half ape, half human in many ways. Now I can't say too much more about it than that at this point because it hasn't been published yet.
 
 [00:55:55] Art Bell:  
-Are we ever published yet? Are we ever going? Yeah, I understand. I appreciate the the the heads up. But are we? Do you think we'll ever be able to scientifically nail down the entire transition from ape to man? Do you? Will we ever get there? Is there enough evidence in the ground or enough anthropologists to go find it, or archaeologists to dig it out. You know, will we ever prove it?
+Are we ever going- Yeah, I understand. I appreciate the the the heads up. But are we? Do you think we'll ever be able to scientifically nail down the entire transition from ape to man? Do you? Will we ever get there? Is there enough evidence in the ground or enough anthropologists to go find it, or archaeologists to dig it out. You know, will we ever prove it?
 
 [00:56:22] Hank Wesselman:  
 I think we will. I think we will, and I think this this particular fossil creature, which is called Ardipithecus, it's not called Australopithecus. It's the ancestor of Australopithecus. This is Ardipithecus ramidus. This thing is pretty damn close to what we would think of as being the missing link.
