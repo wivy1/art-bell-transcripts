@@ -858,10 +858,10 @@ Do you have that URL?
 It's the it's no no no no. It's girls without razors.
 
 [02:22:50] Art Bell:  
-Oh my God! All right, Terence, hold on. It's a great place to break while I try and catch my breath. Terence McKenna is my guest. You ought to see his website. I'm Art Bell. This is Coast to Coast AM. This is Art Bell inviting you to join me every weeknight for interesting and controversial talk from Area 51 in Nevada, UFOs, time travel, the paranormal. Look, if you're talking about it, possibly just even thinking about it, you can guarantee we'll be covering it. It's coast to coast with me, Art Bell. Take a flight into strange airspace. Explore a world of mystery and supernatural phenomena. Don't take a wrong turn, though; you might run into the monsters of your dreams. This week on Dreamland, Mark Smith, author of Auras: See Them in Only 60 Seconds. Hello, I'm Art Bell. Guide you safely through dreamland into the Kingdom of Nye.
+Oh my God! All right, Terence, hold on. It's a great place to break while I try and catch my breath. Terence McKenna is my guest. You ought to see his website. I'm Art Bell. This is Coast to Coast AM. This is Art Bell inviting you to join me every weeknight for interesting and controversial talk from Area 51 in Nevada, UFOs, time travel, the paranormal. Look, if you're talking about it, possibly just even thinking about it, you can guarantee we'll be covering it. It's coast to coast with me, Art Bell. Take a flight into strange airspace. Explore a world of mystery and supernatural phenomena. Don't take a wrong turn, though; you might run into the monsters of your dreams. This week on Dreamland, Mark Smith, author of Auras: See Them in Only 60 Seconds. Hello, I'm Art Bell. I'll guide you safely through Dreamland into the Kingdom of Nye.
 
 [02:29:35] Ross Mitchell:  
-For Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
+If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [02:29:55] Art Bell:  
 Okay, here again I am. My guest, of course, is Terence McKenna. And again, if you're enjoying this, you will certainly enjoy a trip-no pun intended-to his website, which is linked to ours. And mine, of course, is `www.artbell.com`. Just scroll down to the name Terence McKenna and trip on over.
