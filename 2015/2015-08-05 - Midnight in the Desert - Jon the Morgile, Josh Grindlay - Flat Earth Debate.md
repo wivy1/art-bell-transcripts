@@ -5,7 +5,7 @@
 **Topic:** Flat Earth Debate  
 
 [00:00:00] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon across the entire world, all its time zones. Welcome to Midnight in the Desert. I'm Art Bell, and this is going to be quite a program tonight. Just two rules for the program: no bad language, and only one call per show if you're able to get through. I would like to welcome KAWL  Radio 1370 AM in York, Nebraska. Welcome aboard, you guys. Any of you get hold of your local station, and I've got a little thing up on my Facebook page now telling them, or on `ArtBell.com`, how they can get hold of us to carry the program. Let's see. I do have a normal list of people to thank. Telos, of course, for the great sound. Thank you very much. Keith Rowland, my webmaster. My current producer, Heather Wade. And I do want to thank Dr. J. He's Dr. J Radio Live, and he's on Tuesday and Thursday between seven and nine p.m. or `www.drjradiolive.com`. You might take a listen on just before me. Now let me see. The BellGab website. People love Art Bell, M-I-D. That's Midnight in Desert, I guess. Chat site. StreamGuys, `LV.net` and Peter Eberhardt, our sales guy up in Alaska. Now, do I have everything done that I was supposed to do? I think so. Very quickly, then, on `ArtBell.com` there was a ghost photograph yesterday or the day before. No, it was the day before. And today, the people at `Anomalous.com` said they didn't like it; they thought it was fake. And they put one up of their own that they think is real. So I've got that one up. Take a look. See what you think of their picture, the one they think is real. A community center in Norwich is reported to be haunted, as are most buildings in England. But this time, says `Anomalous.com`, looks as if the Norfolk paranormal has managed to snap photographic evidence of one of the ghostly residents. There are several reasons we think the photo's the real deal, including the fact that the paranormal activity was witnessed by more than one person in an area the photo was taken. Most notably, the location is remaining mostly a secret. I don't know how that helps it with the owners swearing the investigators to secrecy. Well, maybe this particular ghost isn't being used to drum up publicity. Okay, well I'll go along with that. That unusual fact alone is almost impressive as the photo itself. See if you can pick out the ghost. We've got it at `artbell.com` right now. So, all right, here we go.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon across the entire world, all its time zones. Welcome to Midnight in the Desert. I'm Art Bell, and this is going to be quite a program tonight. Just two rules for the program: no bad language, and only one call per show if you're able to get through. I would like to welcome KAWL Radio 1370 AM in York, Nebraska. Welcome aboard, you guys. Any of you get hold of your local station, and I've got a little thing up on my Facebook page now telling them, or on `artbell.com`, how they can get hold of us to carry the program. Let's see. I do have a normal list of people to thank. Telos, of course, for the great sound. Thank you very much. Keith Rowland, my webmaster. My current producer, Heather Wade. And I do want to thank Dr. J. He's Dr. J Radio Live, and he's on Tuesday and Thursday between 7 and 9 p.m. or `www.drjradiolive.com`. You might take a listen on just before me. Now let me see. The BellGab website. People love Art Bell, M-I-D. That's Midnight in Desert, I guess. Chat site. StreamGuys, `lv.net` and Peter Eberhardt, our sales guy up in Alaska. Now, do I have everything done that I was supposed to do? I think so. Very quickly, then, on `artbell.com` there was a ghost photograph yesterday or the day before. No, it was the day before. And today, the people at `anomalous.com` said they didn't like it; they thought it was fake. And they put one up of their own that they think is real. So I've got that one up. Take a look. See what you think of their picture, the one they think is real. A community center in Norwich is reported to be haunted, as are most buildings in England. But this time, says `anomalous.com`, looks as if the Norfolk paranormal has managed to snap photographic evidence of one of the ghostly residents. There are several reasons we think the photo's the real deal, including the fact that the paranormal activity was witnessed by more than one person in an area the photo was taken. Most notably, the location is remaining mostly a secret. I don't know how that helps it with the owners swearing the investigators to secrecy. Well, maybe this particular ghost isn't being used to drum up publicity. Okay, well I'll go along with that. That unusual fact alone is almost impressive as the photo itself. See if you can pick out the ghost. We've got it at `artbell.com` right now. So, all right, here we go.
 
 What we're going to talk about tonight is whether or not the Earth is flat. Here comes somebody we're going to call Jon, and Jon prefers to remain anonymous. He believes the Earth is flat. He has several business clients who might not be ready to have a ball Earth skeptic as a strategic consultant. Jon is in no way ashamed to be a ball Earth skeptic. However, being a ball Earth skeptic does not pay the bills, says he. Morgile says his business clients do, and he hopes the listeners can accept this. I can. Other people in the world would only have a glimpse of who Jon is based on his videos, posts, and interviews. He says, "My statements speak for themselves." We'll see about that. And you get a full view of my take on the flat Earth slash infinite plane models on my YouTube channel, The Morgile. That's the Morgile, M-O-R-G-I-L-E. So he is to be met by somebody operating way, I think, below his pay grade. But we're very honored to have him here tonight. He is a professor actually, all right, Dr. Josh Grindlay. Now listen to a little bit of this if you don't think he's going to be operating below pay grade. Research interests: compact objects and binaries in globular clusters, and the origin and evolution of compact X-ray binaries. Good Lord, accretion into white dwarfs, neutron stars, and black holes. Development of a balloon-borne hard X-ray imaging telescope, and future space missions for hard X-ray observations of X-ray binaries and quasars. Good Lord, he's published over 500 papers. He definitely thinks the Earth is round, by the way, well or oval, whatever you know, but not flat. National service, numerous advisory committees for NASA, NRC, and NSF. Chair of Division of High Energy Astrophysics (holy moly!), American Astronomical Society; Division of Astrophysics, American Physical Society. Honors: a fellow. American P Sloan Foundation fellow. American Physical Society fellow. American Association for Advancement of Science fellow. Guggenheim Foundation and so forth. So he's a big heavyweight. So I want to welcome both of these gentlemen and hope they're there. Jon, are you here?
 
@@ -22,7 +22,7 @@ I'm here too.
 Excellent. Okay. I hear a little bit of hum or something. So somebody is turning something off or changing something. Don't do that. Leave it on. All right. So, Jon, Look, you gave us so many points that I'm gonna have. You're gonna have to work with me, Jon, and we're gonna have to sort of take these one at a time. I've got them boiled down a little bit. So, can we do that? Take them one at a time. Why you think the Earth is flat?
 
 [00:07:19] Jon the Morgile:  
-Sure. Yeah. If that's the way that you want to do, we can do it however you want to. Well, right. Your show. And first, I want to say I'm a big fan. Longtime listener, love your stuff.
+Sure. Yeah. If that's the way that you want to do it, we can do it however you want to. Well, right. Your show. And first, I want to say I'm a big fan. Longtime listener, love your stuff.
 
 [00:07:27] Art Bell:  
 Thank you. All right. So let us do that then, in the interest of time, because the doctor can only be with us. He's on the East Coast. We've got him at best a couple of hours. So if you both will hold on, what we'll do is we'll get our break out of the way, and then we'll come back and we'll dive directly into this, sort of point by point, if that'd be all right, Jon. That's kind of the way I want to do it, if you're in agreement.
@@ -79,7 +79,7 @@ All right, Jon. A response?
 Absolutely. And I think there may be some clarification needed on the term "scrutinized" or "skeptically reviewed" the globe model, because there are a lot of you know things that seem to you know make the Earth seem like a globe. But at the same time, isn't it possible that we were all sort of taught all of these quote unquote truths and known facts about the globe when we were just very small children? But
 
 [00:11:58] Art Bell:  
-But Jon, you're talking to two people, myself and the doctor, who have been around the world several times. You know, it's kind of like we have a. In fact, I went up in the Concorde on the way to Paris. You know, the supersonic plane when we had it, and at 67, 68,000 feet. I promise you, Jon, tain't flat.
+But Jon, you're talking to two people, myself and the doctor, who have been around the world several times. You know, it's kind of like we have a. In fact, I went up in the Concorde on the way to Paris. You know, the supersonic plane when we had it, and at 67,000, 68,000 feet. I promise you, Jon, tain't flat.
 
 [00:12:19] Josh Grindlay:  
 Well, Jon, you had a. There was a nice view of the curved horizon of the Earth about a year ago when that fellow jumped out of a balloon, 130,000 feet above New Mexico.
@@ -100,7 +100,7 @@ No, no, it wasn't a fisheye lens. No,
 Actually, it was. It was a GoPro fisheye lens, which makes all straight lines appear curved. And you're in the if you're in the Concorde, I'm sorry to interrupt, but if you're in the Concorde and you see the totally flat horizon, which is an equidistant circle all around you, as altitude is gained, the horizon level never drops. So if we did live on a globe, the higher and higher you went in altitude, and the further and further your field of vision goes, you know your angle of attack on the horizon is going to get wider and wider as altitude is gained. But if we did live on a sphere, then it should drop lower and lower the further away you can look. And actually, that's measurable, and we can measure that.
 
 [00:13:24] Josh Grindlay:  
-Jon, that's exactly what was observed by the Apollo astronauts in 1969 as they left Earth. They saw the globe get smaller and smaller, drop farther and farther way below them. Are you going to respond to that, Jon?
+Jon, that's exactly what was observed by the Apollo astronauts in 1969 as they left Earth. They saw the globe get smaller and smaller, drop farther and farther away below them. Are you going to respond to that, Jon?
 
 [00:13:37] Jon the Morgile:  
 The Apollo astronauts, I'm sorry to say, and you know, I was raised.
@@ -118,10 +118,10 @@ Well, it wasn't real. Is that it, Jon?
 What I'm telling you is, the Apollo missions were demonstrably false.
 
 [00:13:51] Josh Grindlay:  
-Oh, I see. Okay. All the rocks were clearly manufactured in some.
+Oh, I see. Okay. All of the rocks were clearly manufactured in some.
 
 [00:13:58] Jon the Morgile:  
-Well, no. I mean, even by standard science. Okay, so you have these radiation barriers about what a thousand or three thousand miles above the surface, called the Van Allen radiation belts.
+Well, no. I mean, even by standard science. Okay, so you have these radiation barriers about what 1,000 or 3,000 miles above the surface, called the Van Allen radiation belts.
 
 [00:14:12] Josh Grindlay:  
 Yes, I'm very familiar with those, Jon.
@@ -133,7 +133,7 @@ Okay. Yeah, they had just been discovered and they were still being sort of scru
 Okay, we're off on Apollo missions. Yeah, we're off on a tangent here a little bit.
 
 [00:14:35] Josh Grindlay:  
-We are. Yeah, but I think Jon is denying the physical evidence. Yeah, that's the trouble with his theory. Doesn't conform to fact.
+We are. Yeah, but I think Jon is denying the physical evidence. Yeah, that's the trouble with his theory. It doesn't conform to fact.
 
 [00:14:43] Art Bell:  
 No.
@@ -163,7 +163,7 @@ That's a good one. Oh, good one.
 That is a fallacy. We have
 
 [00:15:36] Josh Grindlay:  
-No, no, it's not. It's observed fact. Go out on a boat, and you'll see it for yourself.
+No, no, it's not. It's an observed fact. Go out on a boat, and you'll see it for yourself.
 
 [00:15:42] Art Bell:  
 Obviously, they're going to see the mast first, Jon. Of course they are.
@@ -184,7 +184,7 @@ I've seen this myself. It's obvious. Have you been out at sea on a boat? Flat, n
 I have, I have indeed, and you know when I've been out many times, and when I was young, I remember seeing, wow, you can see the curve of the earth out here on the ocean, but what you're seeing is an equidistant circle around you, because that's how perspective works. That's how the horizon.
 
 [00:16:45] Josh Grindlay:  
-I don't. I'm afraid you don't understand geometry. This is very simple spherical geometry, plane geometry, okay, understood by the Greeks two thousand years ago.
+I don't. I'm afraid you don't understand geometry. This is very simple spherical geometry, plane geometry, okay, understood by the Greeks 2,000 years ago.
 
 [00:16:55] Jon the Morgile:  
 We can get into spherical geometry if you want to do that.
@@ -193,7 +193,7 @@ We can get into spherical geometry if you want to do that.
 No, I don't want to. Happy to, but I think let's hear some more.
 
 [00:17:03] Art Bell:  
-Yeah, we've got so many points here. Let's do them one at a time. All right. For example, how can we see vertical, comma perpendicular buildings from over fifty miles away, they ought to be a quarter mile below the horizon.
+Yeah, we've got so many points here. Let's do them one at a time. All right. For example, how can we see vertical, comma perpendicular buildings from over 50 miles away, they ought to be a quarter mile below the horizon.
 
 [00:17:21] Josh Grindlay:  
 That's correct, and we don't see the bottom of those buildings 50 miles away.
@@ -208,13 +208,13 @@ We don't see the bottom of the buildings, Doctor, but that's because of the laws
 The laws? What? Perspective has nothing to do with it.
 
 [00:17:36] Jon the Morgile:  
-Doctor, with all due respect, perspective has everything to do with it. The curvature of the Earth-you can measure it simply by its eight inches times the mile squared-and that's how much drop should occur every mile away from the observer's eye. So it's eight inches per mile squared. So if it's one mile, it's simply an 8-inch drop, and if it's two miles, the mile squared, so it's four times eight inches, which is a 32-inch drop. At three miles, it's nine times eight, that's 72-inch drop. And when you get out to fifty miles, those buildings should be based a full quarter mile below the horizon, and they should be angled away from your perspective. But instead, we can see them perpendicular to the horizon, perfectly vertical, perfectly visible from well over fifty miles away.
+Doctor, with all due respect, perspective has everything to do with it. The curvature of the Earth-you can measure it simply by its eight inches times the mile squared-and that's how much drop should occur every mile away from the observer's eye. So it's eight inches per mile squared. So if it's one mile, it's simply an 8-inch drop, and if it's two miles, the mile squared, so it's four times eight inches, which is a 32-inch drop. At three miles, it's nine times eight, that's 72-inch drop. And when you get out to 50 miles, those buildings should be based a full quarter mile below the horizon, and they should be angled away from your perspective. But instead, we can see them perpendicular to the horizon, perfectly vertical, perfectly visible from well over 50 miles away.
 
 [00:18:28] Josh Grindlay:  
-Jon, that's because we have topography on the surface of the globe. We're not living on a you know on a ball bearing, case you haven't noticed.
+Jon, that's because we have topography on the surface of the globe. We're not living on a you know on a ball bearing, in case you haven't noticed.
 
 [00:18:37] Jon the Morgile:  
-So you're saying that you look out at a city fifty miles away.
+So you're saying that you look out at a city 50 miles away.
 
 [00:18:41] Josh Grindlay:  
 You're not, of course, you're not seeing the curvature of the earth. You're seeing the topography of the land.
@@ -259,10 +259,10 @@ With all due respect,
 Jon. Jon, with all due respect, we've got only so much time. Here's another point.
 
 [00:20:19] Josh Grindlay:  
-We're getting off the subject here.
+I think we're getting off the subject here.
 
 [00:20:20] Art Bell:  
-Yeah. How can a westbound flight, Jon says, from New York to Los Angeles have identical duration on a globe spinning about a thousand miles per hour east with its return flight?
+Yeah. How can a westbound flight, Jon says, from New York to Los Angeles have identical duration on a globe spinning about 1,000 miles per hour east with its return flight?
 
 [00:20:36] Josh Grindlay:  
 Jon, everybody on the globe is spinning together, including the airplane that's flying above the globe. So there's the answer to your question. Okay.
@@ -271,7 +271,7 @@ Jon, everybody on the globe is spinning together, including the airplane that's 
 We're not. We're not. We're not. So we're all okay. So we're all moving.
 
 [00:20:48] Josh Grindlay:  
-That's right. On the equator, we're all moving a thousand miles an hour. Isn't that remarkable?
+That's right. On the equator, we're all moving 1,000 miles an hour. Isn't that remarkable?
 
 [00:20:52] Jon the Morgile:  
 That is remarkable.
@@ -298,7 +298,7 @@ Jet stream too.
 Plane is flying over the Earth as a fixed frame of reference, which is indeed rotating, but so is the plane. So there's no relative motion relative to the spin of the Earth.
 
 [00:21:58] Jon the Morgile:  
-There's no relative motion relative to the spin of the Earth. So you're arguing that objects traveling in opposite directions don't have a higher relative difference in speed than objects.
+There's no relative motion relative to the spin of the Earth. So you're arguing that objects traveling in opposite directions don't have a higher relative difference in speed than objects traveling in the same direction?
 
 [00:22:08] Josh Grindlay:  
 No, because Jon, look, you're getting mixed up here. No, the plane takes off from New York. It is on a spinning platform, and whether it's going east or west, it always has that angular velocity that it had when it left the airport.
@@ -404,13 +404,13 @@ NASA has captured a beautiful, rare view of the moon passing in front of the sun
 There's a picture floating around social media. It states that at 12:30 on August 27th, you will see two moons in the sky, but only one will be the moon. The other will be Mars. It continues by saying it won't happen again until 2287, adding that no one alive today has ever witnessed this happening. The email and photo are perpetuating a hoax that rears its crazy head every summer since 2003, 12 years running. That's a long time for a hoax to run in our world of information. Mars can never appear as large as a full moon as seen from Earth. Mars isn't even visible in July 2015, and although it may come into view in the east before dawn by August 27th, 2015, it won't be anywhere near the July or August full moon. What's more, Mars is nowhere near its brightest or closest in July or August of 2015, or at any time this year. This year so far, Mars has been relatively inconspicuous in our sky. It's on the far side of the Sun from Earth. That'll continue to be the case throughout the rest of the year. So how did this rumor of Mars as big and bright as the Moon get started? It started with an actual event in 2003. On August 27th of that year, Earth and Mars came slightly closer than they'd been in 60,000 years. Our two worlds, center to center, were less than 35 million miles apart, just over three light minutes apart. The last people to come so close to Mars were Neanderthals. So was Mars as big and bright as the Moon even at its closest in 2003? Never, but the legend continues. I'm Leo Ashcraft for Dark Matter News.
 
 [00:33:12] Ross Mitchell:  
-While midnight sweeps across America, you found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
+While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:33:25] Art Bell:  
-Or an oasis for the mind, or you're pulling your hair out. Jon is here. He is not using his real name for business maintenance purposes, and he's debating Dr. Grindlay, a very bright, very bright guy that we've got to have back on a full show, and I think for many people, Jon probably just blew his case right clear off the flat Earth with the comment that the sun, for your model to be true, has to be. Did you say three thousand miles away, Jon?
+Or an oasis for the mind, or you're pulling your hair out. Jon is here. He is not using his real name for business maintenance purposes, and he's debating Dr. Grindlay, a very bright, very bright guy that we've got to have back on a full show, and I think for many people, Jon probably just blew his case right clear off the flat Earth with the comment that the sun, for your model to be true, has to be. Did you say 3,000 miles away, Jon?
 
 [00:34:03] Jon the Morgile:  
-Yeah, that's correct. That's about three thousand miles away. That's right. And we can prove this using Euclidean geometry. It's a fairly standard experiment where essentially you measure the angles of the shadow cast by the sun at high noon at multiple points with miles in between each point on the same meridian.
+Yeah, that's correct. That's about 3,000 miles away. That's right. And we can prove this using Euclidean geometry. It's a fairly standard experiment where essentially you measure the angles of the shadow cast by the sun at high noon at multiple points with miles in between each point on the same meridian.
 
 [00:34:28] Art Bell:  
 Jon, I was going to mention that our astronauts went to the moon, which is 250,000 miles away, but I'm sure you're going to come back with no, they didn't. It was fake, right?
@@ -434,7 +434,7 @@ Well, it's not that elaborate.
 Doctor, doctor, doctor. Let me ask Jon. Let me ask the doctor a question. Look, Jon is a bright guy.
 
 [00:35:16] Josh Grindlay:  
-I'm sure he is. Yeah, but that's why I'm really surprised that you can just get so far down the wrong track, Jon, in thinking about simple geometric concepts. Let's go back to the sun because I think this is fascinating what you're suggesting. If the sun were 3,000 miles away, have you worked out the power that the sun would have to have this magnetic anomaly? What produces light and something that is only 3,000 miles away to illuminate the whole Earth and produce our climate? I assume you're not questioning that the distance from New York to L.A. is 3,000 miles. So, so you've got the sun about as far away from you wherever you are right now. I don't know where you are. Doesn't matter as New York and L.A. are. So so.
+I'm sure he is. Yeah, but that's why I'm really surprised that you can just get so far down the wrong track, Jon, in thinking about simple geometric concepts. Let's go back to the sun because I think this is fascinating what you're suggesting. If the sun were 3,000 miles away, have you worked out the power that the sun would have to have this magnetic anomaly? What produces light and something that is only 3,000 miles away to illuminate the whole Earth and produce our climate? I assume you're not questioning that the distance from New York to L.A. is 3,000 miles. So, so you've got the sun about as far away from you wherever you are right now. I don't know where you are. It doesn't matter as New York and L.A. are. So so.
 
 [00:36:01] Art Bell:  
 Surely you can't believe that, Jon.
@@ -443,16 +443,16 @@ Surely you can't believe that, Jon.
 This is amazing. How do you?
 
 [00:36:04] Jon the Morgile:  
-No, it's actually. I mean, it's mathematically proved. I mean, if you would have let me finish, the standard experiment that's done by you know colleges all over the world, the default answer will always be three thousand miles away to the sun using that Euclidean geometry.
+No, it's actually. I mean, it's mathematically proved. I mean, if you would have let me finish, the standard experiment that's done by you know colleges all over the world, the default answer will always be 3,000 miles away to the sun using that Euclidean geometry.
 
 [00:36:19] Josh Grindlay:  
 Okay.
 
 [00:36:20] Jon the Morgile:  
-So only by adding a layer of complexity into the equation and assuming that we live on a sphere with a circumference of twenty five thousand miles, then do you get the nonsensical answer of ninety three million miles away?
+So only by adding a layer of complexity into the equation and assuming that we live on a sphere with a circumference of 25,000 miles, then do you get the nonsensical answer of 93 million miles away?
 
 [00:36:34] Josh Grindlay:  
-So, Jon, let's pursue the three thousand miles because this is really interesting. If it were three thousand miles, it has to be above us to cast light down onto us. How do I get you know daylight in Chicago and San Francisco and New York all at the same time? If the sun were only three thousand miles up, there would be a much larger diurnal effect.
+So, Jon, let's pursue the 3,000 miles because this is really interesting. If it were 3,000 miles, it has to be above us to cast light down onto us. How do I get you know daylight in Chicago and San Francisco and New York all at the same time? If the sun were only 3,000 miles up, there would be a much larger diurnal effect.
 
 [00:37:04] Art Bell:  
 That's a good point.
@@ -479,7 +479,7 @@ Oh, well, the maps still work because, like, okay, you can walk around.
 They're wrong, but they still work. Okay.
 
 [00:37:59] Jon the Morgile:  
-No, no. You well, you're twisting my words. The reason that the maps are inaccurate is because they're assuming that the Earth is a globe when taking the measurements and you know measuring the relative differences and sizes of the continents, but you can, you have to study the model. I mean, I wished you would at least study the flat Earth model before assuming that it's.
+No, no. You well, you're twisting my words. The reason that the maps are inaccurate is because they're assuming that the Earth is a globe when taking the measurements and you know measuring the relative differences in sizes of the continents, but you can, you have to study the model. I mean, I wished you would at least study the flat Earth model before assuming that it's.
 
 [00:38:21] Josh Grindlay:  
 I think it would be fascinating to study because I've already pointed out to you here, and I'm not sure you've been following what I'm saying. That what your model is suggesting is already, you know, self-contradictory. We can't have the same three-hour time difference between New York and L.A. if my light bulb, the sun, is only 3,000 miles above them on a flat plane.
@@ -494,13 +494,13 @@ That doesn't work, Jon.
 Well, no, that's how it works, and you have to understand it's when the light from the sun comes through the atmosphere. It does sort of have like a shotgun effect. So essentially, it roughly half of the Earth is lit at any time by the sun, and the further it gets away from your perspective, and it goes behind the horizon. It takes it. It goes a lot further, you know, to get behind the horizon because it's on a much higher plane.
 
 [00:39:07] Josh Grindlay:  
-Why is there a horizon? The sun is three thousand miles up, but it's a flat plane. So I can be ten thousand miles away in my flat plane. You haven't told me how big the plane is, but I can be ten thousand miles away, and the sun is not behind any horizon.
+Why is there a horizon? The sun is 3,000 miles up, but it's a flat plane. So I can be 10,000 miles away in my flat plane. You haven't told me how big the plane is, but I can be 10,000 miles away, and the sun is not behind any horizon.
 
 [00:39:21] Jon the Morgile:  
 So if you go and study weather balloon footage, I don't know if you've ever looked at all.
 
 [00:39:26] Josh Grindlay:  
-Oh, I know all about balloons, Jon. I launch them to forty miles up.
+Oh, I know all about balloons, Jon. I launch them to 40 miles up.
 
 [00:39:30] Jon the Morgile:  
 Every time, yeah. Every time you see the sun in those, in that. Every time you see the sun in the weather balloon footage, it'll just be a few degrees above the horizon. Which and there's a few other.
@@ -524,7 +524,7 @@ Well, yeah.
 But of course, I think Jon thinks that this is all a fake or you know contrived operation. You know, we put balloons 40 miles above the Earth, Jon, with telescopes on them. We do real astronomy, astrophysics, and so all the things you're talking about are simply not the case. I've I haven't been up in the balloon myself, but I've had my experiments and telescopes and detectors and images, just like the guy that jumped out of the balloon with that. You're accusing him with a fish-eye lens to somehow made it all a fake shot that the Earth was curved.
 
 [00:40:30] Jon the Morgile:  
-Appears as a curve from that distance without a fisheye lens, again, it's because it's an equidistant circle around you.
+If the horizon appears as a curve from that distance without a fisheye lens, again, it's because it's an equidistant circle around you.
 
 [00:40:36] Josh Grindlay:  
 Well, Jon, you know these were regular cameras that this guy used, and they weren't fisheye lenses. He wasn't trying to take the picture of the whole globe, so there was no distortion in those cameras.
@@ -653,7 +653,7 @@ A gazillion light years away, and
 That trumps the measurable fact that the Earth is flat and stationary. The pretty pictures.
 
 [00:44:05] Josh Grindlay:  
-Well, it doesn't trump anything, Jon. This is reality. This is the world we live in. It is the world that the Greeks understood two thousand years ago. You're just
+Well, it doesn't trump anything, Jon. This is reality. This is the world we live in. It is the world that the Greeks understood 2,000 years ago. You're just
 
 [00:44:14] Jon the Morgile:  
 Well, they theorized it.
@@ -686,7 +686,7 @@ Well, hang on a second, and I'll tell you. Six months ago, I would have agreed w
 Okay, do you have an accident? Did something happen?
 
 [00:45:24] Jon the Morgile:  
-Did something happen? Yes. I looked at the evidence and I scrutinized it in both models, and I found that the only one logical, correct answer is the infinite plane model. And I'm sorry, you know, it sounds crazy. You haven't given enough thought yet, but I'm telling you that it's the truth.
+Did something happen? Yes. I looked at the evidence and I scrutinized it in both models, and I found that the only one logical, correct answer is the infinite plane model. And I'm sorry, you know, it sounds crazy. You haven't given it enough thought yet, but I'm telling you that it's the truth.
 
 [00:45:41] Josh Grindlay:  
 No, no, it's fascinating, Jon, to hear your reasoning. But tell me, I'm really curious. What was it? I guess this is what Art was asking. How is it that all of a sudden, after how many years you've been, you know, aware of your everyday surroundings, which I'm sure you've always been, what was it that all of a sudden tipped the scales? And just six months ago, you gave up on this thing that was second nature to everyone that that we're on a globe and it became flat.
@@ -782,7 +782,7 @@ There is no-
 So can you, If you go out in an airplane and measure distances on your so-called flat plane, they won't be consistent with a flat plane because it's not a flat plane. It's a sphere, globe.
 
 [00:50:20] Art Bell:  
-Can I ask a question, please? I want to ask a question.
+Can I ask you a question, please? I want to ask a question.
 
 [00:50:23] Jon the Morgile:  
 Sure.
@@ -887,19 +887,19 @@ So you say that it's the magic of gravity that keeps the atmosphere.
 It's not magic. There's no magic of gravity at all. Isaac Newton taught us what gravity is, and we now understand it.
 
 [00:56:28] Jon the Morgile:  
-Isaac Newton's theory. Okay, hold on. Now, first of all, gravity was theorized in order to account for the fact that we're not flung from the spinning Earth at a thousand miles per hour towards the east near the equator. Okay, gravity is a theory to prove the globe model. Now you're also saying that.
+Isaac Newton's theory. Okay, hold on. Now, first of all, gravity was theorized in order to account for the fact that we're not flung from the spinning Earth at 1,000 miles per hour towards the east near the equator. Okay, gravity is a theory to prove the globe model. Now you're also saying that.
 
 [00:56:43] Josh Grindlay:  
 What do you suppose keeps you, you know, sitting in your chair instead of floating off if there's no gravity? I mean,
 
 [00:56:50] Jon the Morgile:  
-Well, there's no need. There's no need for gravity on the flat, stationary Earth that we dwell on because we're not spinning at a thousand miles per hour, so you don't have to account for that outward thrust generated by the spin.
+Well, there's no need. There's no need for gravity on the flat, stationary Earth that we dwell on because we're not spinning at 1,000 miles per hour, so you don't have to account for that outward thrust generated by the spin.
 
 [00:57:02] Josh Grindlay:  
 Okay, okay. Okay,
 
 [00:57:04] Jon the Morgile:  
-It's the simple laws of density or buoyancy that causes, you know, heavier, denser objects to find their way down and lighter, less dense objects to find their way up. It's the natural order of things, and there's no no need for gravity to explain the law of physics. What goes up must comes down, on the flat.
+It's the simple laws of density or buoyancy that causes, you know, heavier, denser objects to find their way down and lighter, less dense objects to find their way up. It's the natural order of things, and there's no no need for gravity to explain the law of physics. What goes up must come down, on the flat.
 
 [00:57:24] Josh Grindlay:  
 Oh, really? Well, then, I mean, why do things come down? If I throw a ball in the air, why does it have to come down? Something's pulling it down, Jon.
@@ -920,7 +920,7 @@ We're on the verge, Jon. If you don't like the proofs of gravity so far, in prob
 Yeah that have never been that have never ever been detected, even though
 
 [00:58:05] Josh Grindlay:  
-That's right. But there now is an enormous big telescope in state of Washington, and another one in Louisiana, and another one in Italy, and in Europe, and those gigantic gravitational wave telescopes are now almost sensitive enough to detect the gravitational wave sources that we have proven are out there.
+That's right. But there now is an enormous big telescope in the state of Washington, and another one in Louisiana, and another one in Italy, and in Europe, and those gigantic gravitational wave telescopes are now almost sensitive enough to detect the gravitational wave sources that we have proven are out there.
 
 [00:58:27] Jon the Morgile:  
 Gravity is a theoretical fantasy that was dreamed up by
@@ -941,7 +941,7 @@ Gravity was a. Sir, gravity was a theory designed or theorized to explain the gl
 No, no, that's not what gravity was designed to do at all. It was designed to explain the fact that objects fall. It has nothing to do with the globe model.
 
 [00:58:59] Jon the Morgile:  
-Okay, then what is keeping us? Then what is keeping us pinned to the earth while we're spinning a thousand miles per hour?
+Okay, then what is keeping us? Then what is keeping us pinned to the earth while we're spinning 1,000 miles per hour?
 
 [00:59:05] Josh Grindlay:  
 Mass.
@@ -983,7 +983,7 @@ No, I'm denying a theory that was dreamed up by proponents of the globe model th
 Again, the globe model had nothing to do with it. It really didn't. The globe model. It was a conceptualization that Newton may have used. He didn't have to. It's
 
 [01:01:16] Jon the Morgile:  
-Not. We don't need. The only reason you need gravity is to explain the fact that you're not flung from the Earth at a thousand miles per hour near the equator due to the outward thrust generated by the spin of the Earth. That's what gravity was theorized to defend the globe model, which is
+Not. We don't need. The only reason you need gravity is to explain the fact that you're not flung from the Earth at 1,000 miles per hour near the equator due to the outward thrust generated by the spin of the Earth. That's what gravity was theorized to defend the globe model, which is
 
 [01:01:30] Josh Grindlay:  
 No. That's not, Jon. I'm sorry, you're wrong. That's not what gravity was theorized to deal with.
@@ -1121,13 +1121,19 @@ No, lots of whole constellations, Jon.
 No, you don't understand. You should never see any of the same stars in the winter versus summer.
 
 [01:08:57] Josh Grindlay:  
-Well, it with your model, I guess that's
+Well, it- with your model, I guess that's what it is.
 
 [01:09:01] Jon the Morgile:  
-No in the false heliocentric model.
+No, in the false heliocentric model.
 
 [01:09:06] Josh Grindlay:  
-Look, look. Let's let. Do you know what the constellation Orion? Can I let's talk specific here. You know what Orion is? It's a beautiful constellation that's visible in the in November and December.
+Look, look. Let's let. Do you know what the constellation Orion? Can I let's talk specific here. Do you know what Orion is?
+
+[01:09:13] Jon the Morgile:  
+I know what Orion is.
+
+[01:09:14] Josh Grindlay:  
+It's a beautiful constellation that's visible in the in November and December.
 
 [01:09:17] Jon the Morgile:  
 Of course.
@@ -1157,7 +1163,7 @@ Uh huh. It's so
 That's pretty. That's a pretty perfect alignment, isn't it?
 
 [01:10:02] Josh Grindlay:  
-No, it's not perfect alignment. I already told you that five thousand years ago, it wasn't aligned over the North Pole at all. The Earth's spin axis is wobbling in space.
+No, it's not perfect alignment. I already told you that 5,000 years ago, it wasn't aligned over the North Pole at all. The Earth's spin axis is wobbling in space.
 
 [01:10:11] Jon the Morgile:  
 So you don't agree that for that thing to be so many hundreds of however billions of miles away, that there's not a very very nicely perfect alignment with our North Pole for it to stay directly above it all year long?
@@ -1184,7 +1190,7 @@ No, what you're talking about has to do with nothing to do with reality, sir.
 Oh, I see. Well, it's just because you are living in a you're back in the age of.
 
 [01:11:20] Jon the Morgile:  
-There's no way. There's no way that four thousand years ago our Polaris could maintain any alignment with our
+There's no way. There's no way that 4,000 years ago our Polaris could maintain any alignment with our
 
 [01:11:25] Josh Grindlay:  
 Yes there is Jon
@@ -1238,7 +1244,7 @@ I've learned all of that. I know all of the complicated machines.
 So, what I'm trying to convince you of is that the beauty of science, and that we have a really complete understanding of this, is a remarkable intellectual achievement. There's no fakery. NASA's not
 
 [01:13:54] Jon the Morgile:  
-Science. With all due respect, is not science. What you call science is looking at pretty pictures and trumping what is measurable and verifiable.
+What you call science, with all due respect, is not science. What you call science is looking at pretty pictures and trumping what is measurable and verifiable.
 
 [01:14:02] Josh Grindlay:  
 Pretty pictures are just a wonderful byproduct. What I call science is truth, and understanding reality. What you are doing is inventing a reality which goes back to, the as I keep saying the sort of Ptolemaic view wheels with wheels magnetic anomalies all of these things that are contrived realities to make things consistent.
@@ -1304,7 +1310,7 @@ No. I don't think everything has to be labeled fake. I think that we've all been
 Why do you? So, Jon, why do you suppose you know millions of people, scientifically educated people, many millions, hundreds of millions, really, could all be so completely trapped in this totally false view
 
 [01:18:03] Jon the Morgile:  
-Because it's all done since we've been very young. Since we've been very young, it's drilled into our paradigm and we never ever question it. That's why I'm telling.
+Because it's all done since we've been very young. Since we've been very young, it's drilled into our paradigm and we never ever question it. That's why I'm telling you.
 
 [01:18:12] Josh Grindlay:  
 Oh, this is what science is all about questioning, questioning.
@@ -1366,7 +1372,7 @@ Good night. Wouldn't have missed it for the world, flat or round. Open lines are
 [01:23:14] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. The man who was killed Wednesday by Nashville police after he allegedly went after moviegoers with a hatchet and pepper spray had been committed to a mental institution four times. Vincente David Montano was committed twice in 2004 and twice in 2007. Montano had been arrested in Murfreesboro, Tennessee in 2004 in a case of assault and resisting arrest. Police say they have no motive for Wednesday's attack. Montano had an air pistol with him that he aimed and fired at the police in the theater. Such a weapon looks just like a semi-automatic pistol but fires plastic or BB pellets. Montano's mother had filed a missing report with the Texas Rangers two days ago and they had notified the authorities in Tennessee. In the report, his mother Denise Pruett told authorities that Montano was diagnosed with paranoid schizophrenia in 2006.
 
-From ancient pyramids to military bunkers, there's not much conspiracy theorists haven't seen on Mars. Now in their latest bizarre sighting, alien hunters say they've spotted a mysterious facehugger crab on the red planet. Since the image was uploaded on Facebook, a number of people have said it looks like the facehugger monster shown in the 1979 film Alien. The crab can be seen in an image taken by the Mars rover Curiosity, which shows a formation that looks like a cave mouth on the red planet. The photo was taken by NASA in July, but recently appeared in a Facebook group who has the slogan "They will not tell the truth about Mars." You can take a look at the photo yourself by visiting `ArtBell.com` and let us know what you see.
+From ancient pyramids to military bunkers, there's not much conspiracy theorists haven't seen on Mars. Now in their latest bizarre sighting, alien hunters say they've spotted a mysterious facehugger crab on the red planet. Since the image was uploaded on Facebook, a number of people have said it looks like the facehugger monster shown in the 1979 film Alien. The crab can be seen in an image taken by the Mars rover Curiosity, which shows a formation that looks like a cave mouth on the red planet. The photo was taken by NASA in July, but recently appeared in a Facebook group who has the slogan "They will not tell the truth about Mars." You can take a look at the photo yourself by visiting `artbell.com` and let us know what you see.
 
 Of the 91 metals that we know to exist, only three are truly magnetic at room temperature: iron, cobalt, and nickel. This poses somewhat of a problem, as we have to rely heavily on these elements for anything for which we need magnetism, like MRI scanners, computer memory storage, and wind turbines. But what if we could make more of these 91 metals magnetic? That's exactly what a team of scientists led by the University of Leeds has been able to do, turning the non-magnetic materials manganese and copper magnetic. Although the effect was fairly weak, the research published in Natural Materials Science is hugely promising, and they think that the method could be applied to almost any metal. Future technologies such as quantum computers will require a new breed of magnetics with additional properties to increase storage and processing capabilities. This research is a step towards creating such magnetic metamaterials that can fulfill this need. The researchers will now try to enhance the effect in the hope that some of the numerous practical applications can be fulfilled. This is Dark Matter News.
 
@@ -1399,7 +1405,7 @@ Yeah. Yeah. Well, I got to ask you, is that guy actually for real?
 Oh, no doubt about it. I, you know, I just finished saying it. Jon was obviously a bright guy, who and something happened to him. I mean, like a science teacher smacked him with something hard, or I don't know what happened.
 
 [01:31:30] Caller 1 (Evan):  
-Open his mind too much, it fell out.
+Opened his mind too much, it fell out.
 
 [01:31:33] Art Bell:  
 I don't know. Yeah.
@@ -1417,7 +1423,7 @@ You know what I'm talking about. We in here, I live in Calgary, Alberta. In a pa
 Man, we're hearing all about it.
 
 [01:32:00] Caller 1 (Evan):  
-Yeah. No, but it's been. They're doing local research into it as well, actually. They put some research into it. If anyone wants to Google Ranchlands Calgary noise, there's a study they've been doing on it, and six years they still can't figure out what's causing it.
+Yeah. No, but it's been on. They're doing local research into it as well, actually. They put some research into it. If anyone wants to Google Ranchlands Calgary noise, there's a study they've been doing on it, and six years they still can't figure out what's causing it.
 
 [01:32:13] Art Bell:  
 No idea. No theories.
@@ -1471,7 +1477,7 @@ One direction, the other direction, and what I would do, I'd say for him a simpl
 Great kid question. I wonder how many people embrace. I mean, clearly Jon truly embraced it. Clearly, Jon was not a dunce. He was a pretty bright guy, so we you're only left wondering what happened to Jon.
 
 [01:39:55] Caller 2:  
-Well, you know, some of it might just be isolating yourself from other views because he was really I hate to say close-minded, but he immediately shut down anything about math, science, demonstrable measurements. Anything from NASA was all lie,
+Well, you know, some of it might just be isolating yourself from other views because he was really I hate to say close-minded, but he immediately shut down anything about math, science, demonstrable measurements. Anything from NASA was all a lie,
 
 [01:40:10] Art Bell:  
 All fakes.
@@ -1624,7 +1630,7 @@ You didn't like scratch it raw or anything, did you? Bleeding, possibly a head i
 No, no, no, no head injury.
 
 [01:45:44] Art Bell:  
-Look, look, look here. We're at a break point. I'm going to hold you over, all right? We've got to explore this. I've got to try to understand. There's got to be wait. Hold on. This is midnight. I'm Art Bell.
+Look, look, look here. We're at a break point. I'm going to hold you over, all right? We've got to explore this. I've got to try to understand. There's got to be a way to- Hold on. This is midnight. I'm Art Bell.
 
 [01:47:29] Ross Mitchell:  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer and call MITD 55. That's MITD 55.
@@ -1636,7 +1642,7 @@ Thank you, Ross. We're back, and as a matter of fact, the other side of the glob
 I don't know. I just, like I said before the break, I spent a lot of time outside at night, and yeah, just what I was seeing and staring at just didn't quite add up, and I just started looking for answers why, because the answers that we're told in school and stuff just didn't make sense to me.
 
 [01:48:23] Art Bell:  
-Do you actually think our sun is only three thousand miles above us?
+Do you actually think our sun is only 3,000 miles above us?
 
 [01:48:27] Caller 4 (Will):  
 I'm still undecided on how far the sun is away, but
@@ -1648,7 +1654,7 @@ I see it has to be.
 Yeah.
 
 [01:48:32] Art Bell:  
-I mean, to be really a flat earther, that sun has to be sitting out there three thousand miles, or it doesn't work.
+I mean, to be really a flat earther, that sun has to be sitting out there 3,000 miles, or it doesn't work.
 
 [01:48:39] Caller 4 (Will):  
 I yeah, I'm not a. I wouldn't go preaching on people's doorsteps about it, but it just made a lot more sense to me than the globe. Like the evidence they put forward is quite good.
@@ -1678,7 +1684,7 @@ And then there's that 93 million miles to the sun. So, I mean, think about it. W
 That's right. That's right. But just something to think about is when you're looking at a moon at not actually when the moon's still up in the day. So you've just say there's a full moon, but you can still see it in daylight, right? Just say 12 o'clock in the day, the sun's above the moon, the moon's below the sun, still a full moon, you can still see it in broad daylight, yet the sun should be off behind the moon, and we're still getting the same image of the moon, the same side lit up.
 
 [01:50:20] Art Bell:  
-But doesn't the moon block the sun, and we call that eclipse?
+But doesn't the moon block the sun, and we call that an eclipse?
 
 [01:50:25] Caller 4 (Will):  
 That's what I just can't work out. I can't justify in my head how it's our globe is the reason we have the moon changes. So you're it's like
@@ -1753,7 +1759,7 @@ I'm sorry. You know, you have you don't post where the
 Okay
 
 [01:53:48] Caller 6 (Ernest):  
-Where the call and information is. Can you give me the
+Where the call-in information is. Can you give me the
 
 [01:53:50] Art Bell:  
 It's at `artbell.com`.
@@ -1834,7 +1840,7 @@ Okay, if I give you an address, can you email that to me?
 Absolutely.
 
 [01:56:39] Art Bell:  
-All right, here it is: `artbell@artbell.com`. And this goes for everybody. That's my email address. If you want to get a photograph to me, then `artbell@artbell.com`. If you want to get somebody on the show, don't email me. Email my producer. That would be `producer@artbell.com`. And give these out so that I don't have to do it all the time. Otherwise, you know, I have to keep emailing people back who are suggesting people, and I appreciate that really, truly I do. Whenever you can suggest somebody for the show, happy to have them on. But please, by all means, send it to `producer@artbell.com`. And let's go to Joshua somewhere. Hi, Joshua.
+All right, here it is: `artbell@artbell.com`. And this goes for everybody. That's my email address. If you want to get a photograph to me, then `artbell@artbell.com`. If you want to get somebody on the show, don't email me. Email my producer. That would be `producer@artbell.com`. And I give these out so that I don't have to do it all the time. Otherwise, you know, I have to keep emailing people back who are suggesting people, and I appreciate that really, truly I do. Whenever you can suggest somebody for the show, happy to have them on. But please, by all means, send it to `producer@artbell.com`. And let's go to Joshua somewhere. Hi, Joshua.
 
 [01:57:24] Caller 8 (Joshua):  
 Hi, Israel.
@@ -1915,7 +1921,7 @@ You do, and like I said, I felt like I found a lost brother, and I want to thank
 Okay.
 
 [02:01:29] Caller 9 (Rex):  
-Our solar technology right now, even on the spacecraft that we, the most advanced solar technology, it's still not up in the upper percentage of efficiency, and especially the stuff you put on the roof of your house. But what if you could create a 100% efficient photoelectric cell that would actually produce a kilowatt of electricity over one square meter? The only way to do that, Art, is to embed or embody alpha or beta particle in the selenium to cause the photoelectrons being thrown off to do that at a faster rate. And if you could create a efficient photocell, then that could accompany your space flight. So even if you're out there, way even the Oort cloud, you're going to be able to power your spacecraft. Now there's a doctor that worked at Los Alamos, and I won't mention his name, but he's from Dallas. He's no longer with us. He's the one who came up with these calculations about this 100% efficient photocell, and if you could do that, and he also introduced an intriguing method of traveling through the universe.
+Our solar technology right now, even on the spacecraft that we, the most advanced solar technology, it's still not up in the upper percentage of efficiency, and especially the stuff you put on the roof of your house. But what if you could create a 100% efficient photoelectric cell that would actually produce a kilowatt of electricity over one square meter? The only way to do that, Art, is to embed or embody alpha or beta particle in the selenium to cause the photoelectrons being thrown off to do that at a faster rate. And if you could create a 100% efficient photocell, then that could accompany your space flight. So even if you're out there, way even in the Oort cloud, you're going to be able to power your spacecraft. Now there's a doctor that worked at Los Alamos, and I won't mention his name, but he's from Dallas. He's no longer with us. He's the one who came up with these calculations about this 100% efficient photocell, and if you could do that, and he also introduced an intriguing method of traveling through the universe.
 
 [02:02:54] Art Bell:  
 All right, one thing at a time. If you could produce such a solar device, you would be rich beyond belief. The Arabs would be after you. You'd be in all kinds of trouble with even the oil companies here. So, if you, yeah, I am right. So if you've got something like that, you know, buy a gun.
@@ -1930,7 +1936,7 @@ All right. Well, I'm sorry. We don't have time for the equations, but feel free 
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:05:27] Art Bell:  
-After I saw that thing, I moved in the darkness. All right. Bring back my last experience. Listen, everybody. If you want us on a radio station in your area, we're not adverse to it. Even though this show is designed to be an internet radio program, it plays just fine on radio stations, and we keep welcoming new ones. So, what you would do is call a station in your area, preferably one that doesn't carry, you know, the other one, that other show, and tell them you would like to get on and prove to them that they can actually be number one. Let us go to Michelle. I think it's Michelle's. Where are you, Michelle?
+After I saw that thing, I moved in the darkness. All right. Bring back my last experience. Listen, everybody. If you want us on a radio station in your area, we're not adverse to it. Even though this show is designed to be an internet radio program, it plays just fine on radio stations, and we keep welcoming new ones. So, what you would do is call a station in your area, preferably one that doesn't carry, you know, the other one, that other show, and tell them you would like to get on and prove to them that they can actually be number one. Let us go to Michelle. I think it's Michelle. Where are you, Michelle?
 
 [02:06:11] Caller 10 (Michelle):  
 I'm. Hi, Art. I'm in Japan.
@@ -2065,7 +2071,7 @@ We're both listening to you on this flat Earth thing tonight, and I just wanted 
 Yes.
 
 [02:10:17] Caller 11 (Don):  
-And what this really seems like to me, and to a few other people that agreed in comments, was this is a psyop thing. This is something designed to muddy the waters. Get people thinking in a certain way, I think.
+And what this really seems like to me, and to a few other people that agreed in comments, was this is a psyop thing. This is something designed to muddy the waters, to get people thinking in a certain way, I think.
 
 [02:10:34] Art Bell:  
 Toward what end?
@@ -2116,7 +2122,7 @@ Sure. You might be onto something there. A lot of creationists believe the Earth
 6,500 years or whatever.
 
 [02:11:40] Art Bell:  
-That's right. That's right. And that might fit in with the sun only being what three thousand miles away.
+That's right. That's right. And that might fit in with the sun only being what 3,000 miles away.
 
 [02:11:46] Caller 11 (Don):  
 Right. And they talk about if I think the other nine points that Jon didn't get to tonight. Some of those points were the idea of the firmament above being an ice dome above us. The idea of Antarctica being surrounding all of the continents, and that Admiral Byrd could never get past, you know, these certain points in Antarctica, and there's all these mysteries about Antarctica and what it is.
@@ -2149,7 +2155,7 @@ Oh, there was another point about like you couldn't fly a plane. You couldn't ge
 Right.
 
 [02:13:36] Caller 11 (Don):  
-All right. But just a few more things I thought of throwing there for a conversation.
+All right. But just a few more things I thought I'd throw in there for a conversation.
 
 [02:13:42] Art Bell:  
 No. Look, I appreciate it. I mean, what damage could you possibly do throwing anything in what we did tonight?
@@ -2192,7 +2198,7 @@ Hi, how you doing?
 I'm doing pretty well, Steve. Get good and close to where the microphone is on your computer, 'cause you sound like you're in a hollow room.
 
 [02:19:45] Caller 12 (Steve):  
-Okay, I'm calling from Germany. I'm ex-military. I was working, used to work on the Pershing missiles and stayed over here. Well, I've been listening to your program today. It was really great. This flat Earth thing, you know, I never ever thought the world could be flat, but I was I also was watching some of these YouTube videos about the flat Earth, and they got some pretty interesting facts that make you go Could it be so?
+Okay, I'm calling from Germany. I'm ex-military. I was working, used to work on the Pershing missiles and stayed over here. Well, I've been listening to your program today. It was really great. This flat Earth thing, you know, I never ever thought the world could be flat, but I was I also was watching some of these YouTube videos about the flat Earth, and they got some pretty interesting facts that make you go hmm. Could it be so?
 
 [02:20:19] Art Bell:  
 Well, of those, okay, you watched. I know there are YouTube videos. What is it that impressed you?
@@ -2225,7 +2231,7 @@ I have. Actually, I have. Yes, and a few of their arguments are kind of interest
 Right. Right.
 
 [02:21:39] Art Bell:  
-That still is grabbing me a little bit, but the amount of stuff that has to be fake and wrong, for it to be true. I mean, the sun three thousand miles away, really?
+That still is grabbing me a little bit, but the amount of stuff that has to be fake and wrong, for it to be true. I mean, the sun 3,000 miles away, really?
 
 [02:21:52] Caller 12 (Steve):  
 No, no, exactly. Yeah, yeah, I know it's not possible, but there's just some things that are really that you scratch your head. Yeah, it would be nice if you do an another show about this flat Earth thing, and it's good to hear you back on the air. I don't want to waste anybody's time with a more important call than mine.
@@ -2396,7 +2402,7 @@ Hello, it's Calvin.
 Charlottetown, is that it?
 
 [02:31:36] Caller 15 (Calvin):  
-Yeah, Charlottetown, Prince Edward Island,
+Yeah, it's Charlottetown, Prince Edward Island,
 
 [02:31:39] Art Bell:  
 Nova Scotia. Okay.
