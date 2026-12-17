@@ -14,7 +14,7 @@ Extra-
 Now here's Art.
 
 [00:01:47] Art Bell:  
-Terrestrial Radio. He says as he interrupts his own guy. How you doing, everybody? It's a brand new week. I'm Art Bell. Glad to be here. Going to be quite a ride tonight. Loyd Auerbach is going to be our guest. And it's going to be really interesting. But I've got a number of things that I want to do before we get to Loyd. Number one, you know me, I'm a geek, right? Incidentally, I've had everybody asking me, " Art, do you play your own music, or do they play it for you?" They actually, they this guy named Evan. In case you call and you get a guy who answers your call, that'd be Evan. And no, they Evan does not play my music. I play my music. In other words, not much has changed over the years. I've got my own board, all my own bumper music, my own announcer announcements, if you will. And so I control virtually everything here. Evan controls the phones back there and sends it from Washington D.C. to New York to the satellite or whatever. However it happens. But I am kind of a geek, and so I happen to notice that one of my computers, supplied by them, was hooked up to my board, and it's got a fader attached to it, meaning I can bring my PC up on the air from here. Now, we've got a really cool number, as you know, 855-REAL-UFO, but it's only good pretty much in America, and now thanks to the manipulation of Sirius XM Canada. So if you're in America or Canada, you can call that number. But if you're in the rest of the world somewhere listening, well, God knows how. I know it gets around. If you're somewhere else in the rest of the world, you have no way to get through until now, maybe. So I put Skype on this computer. I'm not making any promises at all. However, I do have a Skype account for the show. So if you're somewhere in the rest of the world other than America or Canada, you can call right now because I want to test somewhere. I don't care where you are in Asia, Europe, South America, whatever. Give it a try if you can hear my voice. I'm going to give you my Skype ID right now. It's also on the website. It is art.bell51. That's me. That's my Skype ID for the show art.bell51. And if so, if you're out there somewhere in the middle of wherever, you know, I've actually got a good friend in Bangkok, in Thailand. I'm going to have to tell him about this. Let me give it one more time, and you can try it now anytime. If you if it rings, I'll pick it up, and you have to guarantee me now. If you're in the U.S. and Canada, don't call it. This is just for overseas people. Although you never know, we might use it for something else occasionally. If it should happen to work, that's the big one. If it works, art.bell51. That's me. So if you're out there somewhere, give it a shot, and if I see it ringing, I'll pick it up.
+Terrestrial Radio. He says as he interrupts his own guy. How you doing, everybody? It's a brand new week. I'm Art Bell. Glad to be here. Going to be quite a ride tonight. Loyd Auerbach is going to be our guest. And it's going to be really interesting. But I've got a number of things that I want to do before we get to Loyd. Number one, you know me, I'm a geek, right? Incidentally, I've had everybody asking me, "Art, do you play your own music, or do they play it for you?" They actually, they this guy named Evan. In case you call and you get a guy who answers your call, that'd be Evan. And no, they Evan does not play my music. I play my music. In other words, not much has changed over the years. I've got my own board, all my own bumper music, my own announcer announcements, if you will. And so I control virtually everything here. Evan controls the phones back there and sends it from Washington D.C. to New York to the satellite or whatever. However it happens. But I am kind of a geek, and so I happen to notice that one of my computers, supplied by them, was hooked up to my board, and it's got a fader attached to it, meaning I can bring my PC up on the air from here. Now, we've got a really cool number, as you know, 855-REAL-UFO, but it's only good pretty much in America, and now thanks to the manipulation of Sirius XM Canada. So if you're in America or Canada, you can call that number. But if you're in the rest of the world somewhere listening, well, God knows how. I know it gets around. If you're somewhere else in the rest of the world, you have no way to get through until now, maybe. So I put Skype on this computer. I'm not making any promises at all. However, I do have a Skype account for the show. So if you're somewhere in the rest of the world other than America or Canada, you can call right now because I want to test somewhere. I don't care where you are in Asia, Europe, South America, whatever. Give it a try if you can hear my voice. I'm going to give you my Skype ID right now. It's also on the website. It is art.bell51. That's me. That's my Skype ID for the show art.bell51. And if so, if you're out there somewhere in the middle of wherever, you know, I've actually got a good friend in Bangkok, in Thailand. I'm going to have to tell him about this. Let me give it one more time, and you can try it now anytime. If you if it rings, I'll pick it up, and you have to guarantee me now. If you're in the U.S. and Canada, don't call it. This is just for overseas people. Although you never know, we might use it for something else occasionally. If it should happen to work, that's the big one. If it works, art.bell51. That's me. So if you're out there somewhere, give it a shot, and if I see it ringing, I'll pick it up.
 
 Okay, stuff. The ghost picture contest. It's beginning to get pretty wild out there, and we're getting a lot of ghost photos, and they're up at `artbell.com`. So I guess first and foremost, I would say go take a look at the ghost photos. A lot of them are probably lame, but some of them are pretty good. So take a look. Moreover, remember we've got a contest going on, right? A contest. So if you have a ghost photograph, you could potentially win a Sirius XM radio and a one-year subscription to Sirius XM. That's a really serious prize. And we're going to let the audience judge which one is the winner. Come on, Skype people. Art. A R T dot, as in period. Bell B E L L 51. art.bell51.
 
@@ -74,7 +74,7 @@ All right then, Andrew. Thank you, my friend. Thanks for the test. Now we know w
 No problem. Thank you very much.
 
 [00:11:22] Art Bell:  
-See you later. I control those from here. So that's pretty slick. That really is pretty slick. So I mean, if you've got Skype on your computer, now I would prefer you use a headphone, you know, and a mic, so it sounds like you're, you know, have good audio. But now we've got something to play with. I love playing with technical stuff. I really do. So now you've got a way to get in from anywhere in the world. So that word will certainly get around. All right, we've got a good show coming up. Let's for a second talk about how to boost your Wi-Fi signal. Now, a lot of people are having trouble with the stream, and sometimes it's not the fault of SiriusXM and their stream. Sometimes it's your fault because you have a weak Wi-Fi signal, or that-I mean-that's sort of one group of people that I'm talking to about this product. The other group is truckers. Oh, brother! If you're a trucker, you've got to have this Super USB Wi-Fi Antenna 3. It's kind of like the third generation of something that's already incredible. This is a Wi-Fi antenna that's I don't know about maybe eleven or twelve inches long, something like that. It's got a suction cup on each end. It's got a fifteen-foot wire, and then it's got a USB connector. So you order this from C. Crane. If you're a trucker, you suction cup it to your window, plug it USB into your whatever computer, and you will begin getting Wi-Fi signals. You know, I'm just ballparking here, seven or eight times further than you would with just a computer sitting on the seat. I mean, big time better, big time better. So if you're a trucker, you need this. If you're at home and have a lousy Wi-Fi signal. You need this. It's got it comes with a little software. You can put that in about a minute. Plug the USB in and you're a you're. Maybe you've got a computer that doesn't even have Wi-Fi. This will turn it into a computer that has Wi-Fi. I mean, it's just a cool way to go. Oh man, there's more people calling up. This is pretty interesting. I, it's the C. Crane Company is 1-800-522-8863, 1-800-522-8863. Now this antenna is just $99.95. 1-800- Call right now because operators are standing by. 1-800-522-8863. And hello there. You're on the air. I think. No, I guess you're not. Here's another one. I'll try this one. Hello there. You're on the air. Going once. I can hear you. Are you there? Going twice. And gone. Well, you know, I can always screen these calls too. That's people just calling to mess with me. Well, that's not going to work. Because I'll just wait to a break and do it.
+See you later. I control those from here. So that's pretty slick. That really is pretty slick. So I mean, if you've got Skype on your computer, now I would prefer you use a headphone, you know, and a mic, so it sounds like you're, you know, have good audio. But now we've got something to play with. I love playing with technical stuff. I really do. So now you've got a way to get in from anywhere in the world. So that word will certainly get around. All right, we've got a good show coming up. Let's for a second talk about how to boost your Wi-Fi signal. Now, a lot of people are having trouble with the stream, and sometimes it's not the fault of SiriusXM and their stream. Sometimes it's your fault because you have a weak Wi-Fi signal, or that-I mean-that's sort of one group of people that I'm talking to about this product. The other group is truckers. Oh, brother! If you're a trucker, you've got to have this Super USB Wi-Fi Antenna 3. It's kind of like the third generation of something that's already incredible. This is a Wi-Fi antenna that's I don't know about maybe 11 or 12 inches long, something like that. It's got a suction cup on each end. It's got a 15-foot wire, and then it's got a USB connector. So you order this from C. Crane. If you're a trucker, you suction cup it to your window, plug it USB into your whatever computer, and you will begin getting Wi-Fi signals. You know, I'm just ballparking here, seven or eight times further than you would with just a computer sitting on the seat. I mean, big time better, big time better. So if you're a trucker, you need this. If you're at home and have a lousy Wi-Fi signal. You need this. It's got it comes with a little software. You can put that in about a minute. Plug the USB in and you're a you're. Maybe you've got a computer that doesn't even have Wi-Fi. This will turn it into a computer that has Wi-Fi. I mean, it's just a cool way to go. Oh man, there's more people calling up. This is pretty interesting. I, it's the C. Crane Company is 1-800-522-8863, 1-800-522-8863. Now this antenna is just $99.95. 1-800- Call right now because operators are standing by. 1-800-522-8863. And hello there. You're on the air. I think. No, I guess you're not. Here's another one. I'll try this one. Hello there. You're on the air. Going once. I can hear you. Are you there? Going twice. And gone. Well, you know, I can always screen these calls too. That's people just calling to mess with me. Well, that's not going to work. Because I'll just wait to a break and do it.
 
 All right. So Loyd Auerbach is director of the Office of Paranormal Investigations. How's that for a title? And has been in the field for over 30 years, focusing on education and field investigation. He is the author of eight books, rather prolific, I would say. A professor at Atlantic University (so he's a professor) and JFK University, and teaches parapsychology at HCH Institute in California. Wow! President of the Forever Family Foundation. He's also on the board of the Rhine Research Center, and the advisory board of the Windbridge Institute. His media appearances on TV, radio, and in print number in the thousands, including ESPN SportsCenter, ABC's The View. He was on The View, Oprah, and Larry King Live. He is a professional mentalist, psychic entertainer, a public speaking coach, and a professor, a professional chocolatier. Now, that's the one my wife would be interested in. Now, I'm getting all these Skype calls. Just before we go to break, I'm going to try one more. You better be out of the country if you're calling me. Hello there, you're on the air. Going once.
 
@@ -181,7 +181,7 @@ Sure. You know, for a long time, parapsychologists have done psychokinesis resea
 Right.
 
 [00:21:16] Loyd Auerbach:  
-In simplest terms, and there are different forms of these things. It's a device that basically coin flips ones and zeros, and it does it very very quickly, thousands of times per second. And the idea would be that you have an output, something you can either visually see or a sound that you can hear, that you try to affect. So you try to affect the direction of the output, whether it's a light going around in circles in a certain direction or something going across the screen in a certain direction, as opposed to letting it go random, which is usually going to stay in the center and kind of bounce back and forth, up and down in a random pattern. And you try to affect it, so there's an intention to and a goal to try to affect things. But over time, in terms of doing that research, they found there was an unconscious situation too. We have a lot of unconscious PK that happens, mind over matter that happens, especially with machines with devices. And so the eggs, which stands or that stands for Electrogaiagram, are random event generators that are set up around the world, and they respond to people's unconscious output, you might say, instead of anything intentional.
+In simplest terms, and there are different forms of these things. It's a device that basically coin flips ones and zeros, and it does it very very quickly, thousands of times per second. And the idea would be that you have an output, something you can either visually see or a sound that you can hear, that you try to affect. So you try to affect the direction of the output, whether it's a light going around in circles in a certain direction or something going across the screen in a certain direction, as opposed to letting it go random, which is usually going to stay in the center and kind of bounce back and forth, up and down in a random pattern. And you try to affect it, so there's an intention to and a goal to try to affect things. But over time, in terms of doing that research, they found there was an unconscious situation too. We have a lot of unconscious PK that happens, mind over matter that happens, especially with machines with devices. And so the EGGs, which stands or that stands for ElectroGaiaGram, are random event generators that are set up around the world, and they respond to people's unconscious output, you might say, instead of anything intentional.
 
 [00:22:30] Art Bell:  
 So, in other words, these are actually computers issuing random numbers in various spots around the world.
@@ -325,7 +325,7 @@ Well, the verification comes without actually asking questions. You don't even h
 That'd be just as good.
 
 [00:36:51] Loyd Auerbach:  
-Yeah, and that's typically what that is what happened with the Ginsberg. That's what happened. That's what happens when I've talked to a few the mediums that I've worked with over the years too. And I and I've been you know I've worked with people who are very suspicious. I'm very suspicious of, and some of them have turned out to be really good, and some of them have turned out to be you know self deluded. They thought they were.
+Yeah, and that's typically what that is what happened with the Ginsberg. That's what happened. That's what happens when I've talked to a few the mediums that I've worked with over the years too. And I've been you know I've worked with people who are very suspicious. I'm very suspicious of, and some of them have turned out to be really good, and some of them have turned out to be you know self deluded. They thought they were.
 
 [00:37:11] Art Bell:  
 Yes.
@@ -409,7 +409,7 @@ Yeah, they are. You know, the Western culture, Western materialist science, empi
 Fascinating. All right, professor, hold it right there. We're going to take a break. You can relax for about five, and we'll be right back. This is Dark Matter. I'm Art Bell with Loyd Auerbach.
 
 [00:43:52] Ross Mitchell:  
-Input. Come to us before we are forced to come to you by quickly calling 855-REAL-UFO. That's 855-732-5836.
+The collective awaits your input. Come to us before we are forced to come to you by quickly calling 855-REAL-UFO. That's 855-732-5836.
 
 [00:44:02] Art Bell:  
 That is so good. Welcome back, everybody. Professor Loyd Auerbach is my guest, and a really, really interesting one at that. Professor, welcome back.
@@ -439,7 +439,7 @@ Yes, or they like to think that they're vetted. A lot of them.
 I see. When they get to you, they're very vetted. How about that?
 
 [00:48:10] Loyd Auerbach:  
-Some of them are, yeah. Certainly, I've met a number of the mediums through the Forever Family Foundation who have gone through a certification process, kind of a study process that they have there. And I met a few of the ones who have gone through Windbridge Institute's very intensive research medium certification. That and they have them up on their on both websites. Has a list of those folks. In fact, one of my friends, somebody who came to me as a student, and then at the end of the class, after seeing that I was okay, she decided to tell me that she was psychic, and we I started working with her to see how she was, and she was very good. And I recommended that she go through the certification program. She did a great job. I mean, she passed. She's one of the top there twenty research mediums. So,
+Some of them are, yeah. Certainly, I've met a number of the mediums through the Forever Family Foundation who have gone through a certification process, kind of a study process that they have there. And I met a few of the ones who have gone through Windbridge Institute's very intensive research medium certification. That and they have them up on their on both websites. Has a list of those folks. In fact, one of my friends, somebody who came to me as a student, and then at the end of the class, after seeing that I was okay, she decided to tell me that she was psychic, and we I started working with her to see how she was, and she was very good. And I recommended that she go through the certification program. She did a great job. I mean, she passed. She's one of their 20 research mediums. So,
 
 [00:48:54] Art Bell:  
 Okay. Can I please ask if somebody like that comes to you and they want to be vetted, they want the certification process, whatever it is, how's it done?
@@ -478,7 +478,7 @@ Appear pretty psychic. But there's a line between intuition and holy crap, it's 
 And that's names, dates and places. That's the fact stuff that they have to do research on you to find, and is you have to make sure that they didn't do that, or know that they didn't. You know, it's right now, given how much stuff people put on Facebook, if you're giving your name and credit card number to the psychic before you go see them, you're taking a shot that you know it's 50-50. Are they going to look you up, or are they not going to look you up? So it's really hard to know that.
 
 [00:52:15] Art Bell:  
-Yeah, they're going to look you up. So it must be more and more than difficult for somebody like yourself in this social media world to call out the chaff.
+Yeah, they're going to look you up. So it must be more and more than difficult for somebody like yourself in this social media world to cull out the chaff.
 
 [00:52:30] Loyd Auerbach:  
 It can be. I certainly don't work it off of readings for me. You know, reading me. But I will take them to locations where I know certain things about the location. I'll take them to haunted locations if that's what they want to do. Usually, the psychics come to me. These days, want to try being an investigative medium or go out investigative psychics. They want to go to a haunted location and see if they can do anything there. So I'll take them to places where I know things that they don't know and they couldn't find out. At least not very easily, and see how they do and see how they do just in general with the situation with the investigation.
@@ -547,7 +547,7 @@ Actually,
 You saying no, no?
 
 [00:57:38] Loyd Auerbach:  
-Yes and no. Yes, my colleague Ed May was the director, program director of that program for the last ten years, and of course, I know Russell Targ and Hal Puthoff, who started the program, and I'm the third author on a book about which is sitting with publishers right now. We're still waiting for the publishers to say whether they like it or not about the inside scoop, politically and otherwise, on the Stargate program as well as the Russian programs. We actually have contributions from several Russian generals about what was going on in the Soviet Union and Russia for the last twenty years. For that,
+Yes and no. Yes, my colleague Ed May was the director, program director of that program for the last 10 years, and of course, I know Russell Targ and Hal Puthoff, who started the program, and I'm the third author on a book about which is sitting with publishers right now. We're still waiting for the publishers to say whether they like it or not about the inside scoop, politically and otherwise, on the Stargate program as well as the Russian programs. We actually have contributions from several Russian generals about what was going on in the Soviet Union and Russia for the last 20 years. For that,
 
 [00:58:10] Art Bell:  
 What do you know? What do you know? What do you know about?
@@ -559,7 +559,7 @@ Actually not as much as people think it is. It's pretty interesting that when I 
 Wow!
 
 [00:58:39] Loyd Auerbach:  
-So they had people, and they and they've used psychics for law enforcement too, within the government and such. When you mention the CIA program, the CIA had the program for a very short period of time. It was a Defense Department program. It got shuffled over to the CIA. The CIA then did an assessment of whether they wanted to do anything with the program, and they decided no, so they shut the program down. But however, one of the things that Ed found out was that the CIA had asked for all the files and was going to do an assessment, but the CIA did only an assessment from the time that they took over the program going forward, which had very few actual remote viewing missions, they never even opened the boxes, according to someone in the CIA. They never actually even looked at the old files. So it was kind of a boondoggle to even give because they didn't want it. It was just a political hot potato at that point.
+So they had people, and they've used psychics for law enforcement too, within the government and such. When you mention the CIA program, the CIA had the program for a very short period of time. It was a Defense Department program. It got shuffled over to the CIA. The CIA then did an assessment of whether they wanted to do anything with the program, and they decided no, so they shut the program down. But however, one of the things that Ed found out was that the CIA had asked for all the files and was going to do an assessment, but the CIA did only an assessment from the time that they took over the program going forward, which had very few actual remote viewing missions, they never even opened the boxes, according to someone in the CIA. They never actually even looked at the old files. So it was kind of a boondoggle to even give because they didn't want it. It was just a political hot potato at that point.
 
 [00:59:34] Art Bell:  
 Okay, let's go back for a second to the Russians having remote viewers in tanks. Now that's really you would not have expected, or I wouldn't have expected they went to that extent.
@@ -631,7 +631,7 @@ Not necessarily an amplifier for psychic ability, but a power source that could 
 All right, define psychic weaponry. I'm trying to understand. I mean, I understand a guy sitting in a tank saying, "Go that away," but psychic.
 
 [01:03:20] Loyd Auerbach:  
-Well, you mentioned the word " amp." Missed the word " amp." Amplifier. Amplifier is one of the things they're trying to do. The other is that they were trying to make weapons of psychics. So the idea is that, and there was there were habit experiments where people have tried to stop the heart of a frog, or you know, we've seen science fiction movies where people have tried to kill someone psychically,
+Well, you mentioned the word "amp." Missed the word "amp." Amplifier. Amplifier is one of the things they're trying to do. The other is that they were trying to make weapons of psychics. So the idea is that, and there was there were habit experiments where people have tried to stop the heart of a frog, or you know, we've seen science fiction movies where people have tried to kill someone psychically,
 
 [01:03:42] Art Bell:  
 Right,
@@ -658,7 +658,7 @@ Wow.
 Now, does that really happen? Well, according to Guy Savelli, who is the person, and other martial artists, it's real. I mean, there are people who've said that it's real, and Guy had years ago sent me photographs of what happened. He had to show these army guys that he could do this, and so he sent me pictures of the gut, unfortunately, of an opened up goat that had messed up internal structure because he apparently did that, I've also seen video footage of some army guys he taught, special forces guys he taught, who basically slap a watermelon, they crack it open, it's completely mush inside, which is the same concept. Yeah,
 
 [01:05:29] Art Bell:  
-Shown that a slap in the head, you'd be mush.
+So if you were to get a slap in the head, you'd be mush.
 
 [01:05:32] Loyd Auerbach:  
 Theoretically, yeah.
@@ -679,7 +679,7 @@ Probably not. Yeah, not so much a frog or a goat. Yeah.
 Oh Lord, this is really, really, really fascinating. All right, Professor, stay right where you are. Another break this hour. This really is fascinating. A psychic slap. Dark Matter in the nighttime from the high desert. I'm Art Bell.
 
 [01:08:40] Ross Mitchell:  
-Sirius XM universe for intelligent dark matter conversation. Dial when the spirit moves. 855-REAL-UFO. That's 855-732-5836.
+104, a truly prime number in the Sirius XM universe for intelligent Dark Matter conversation. Dial when the spirit moves. 855-REAL-UFO. That's 855-732-5836.
 
 [01:08:51] Art Bell:  
 My guest is Professor Loyd Auerbach, and boy, is this fascinating stuff! Psychic weaponry. Of this was on the list to talk about, so I apologize for you know leading you off into other areas, but it's just too interesting not to do psychic weaponry. So it leads to another question. Let's assume we have somebody who's somewhat talented in causing a frog heart to stop, or something lesser even, but is you know definitely the real McCoy, Professor. Is it possible to more deeply train in a discipline like heart stopping with frogs or something like that? In other words, can you train and become more and more and more effective, kind of like Carrie did?
@@ -841,7 +841,7 @@ Well, I think we can look to religion in some respects.
 Oh yes,
 
 [01:18:55] Loyd Auerbach:  
-All the surveys of religion, of traditional religions, they're losing hold on people. People, it's the same reason that spirituality and spiritual practices have kind of grown over the last thirty years. People are looking outside rigidity and the traditional modes of connecting with each other and connecting with the universe. So I think that this is just one other way in general, and that's for a lot of people who watch the shows. And of course, there's that hardcore segment that are thrill seekers and they just want to follow along and you know be there with these guys and have their own TV show.
+All the surveys of religion, of traditional religions, they're losing hold on people. People, it's the same reason that spirituality and spiritual practices have kind of grown over the last 30 years. People are looking outside rigidity and the traditional modes of connecting with each other and connecting with the universe. So I think that this is just one other way in general, and that's for a lot of people who watch the shows. And of course, there's that hardcore segment that are thrill seekers and they just want to follow along and you know be there with these guys and have their own TV show.
 
 [01:19:29] Art Bell:  
 The number of people going to church in America has dropped drastically.
@@ -895,7 +895,7 @@ Psychic priest might not be a bad idea.
 Gee, okay, so now I want to come back to and finish on psychic weaponry because that's just so fascinating. Have you ever, professor, seen anybody affect something material, anything? I don't care. Take a pen or, in my case, a vapor a vaping cigarette and hold it and put it right there and knock it over. You know, in other words, have you ever seen anything, even at the lower levels of here's a feather, make it fly?
 
 [01:22:22] Loyd Auerbach:  
-Yeah, I absolutely have seen PK. I have actually trained people to do PK. I worked with a gent by the name of Martin Caidin many years ago who was a science fiction writer and science writer, he's the guy who created the Six Million Dollar Man TV show. And Marty was when I met him in '92. I was shocked to find that this guy, whose books I've been reading all along, was able to or said claim to be able to move objects, and then showed that he could do it. And I worked with him under very controlled conditions, and he was able to actually affect small targets. You know, not big
+Yeah, I absolutely have seen PK. I have actually trained people to do PK. I worked with a gent by the name of Martin Caidin many years ago who was a science fiction writer and science writer, he's the guy who created the Six Million Dollar Man TV show. And Marty was when I met him in '92. I was shocked to find out this guy, whose books I've been reading all along, was able to or claimed to be able to move objects, and then showed that he could do it. And I worked with him under very controlled conditions, and he was able to actually affect small targets. You know, not big
 
 [01:22:54] Art Bell:  
 What? Like what?
@@ -904,7 +904,7 @@ What? Like what?
 Mainly, I mean, most of what he did was turning something that almost sounds absurd, but turning little paper targets or metal targets balanced on spindles.
 
 [01:23:05] Art Bell:  
-It's fine. No, I'll buy into that. So, and he did. I stopped on you. You just had little paper targets or what?
+It's fine. No, I'll buy into that. I'm sorry, I stomped on you. You just had little paper targets or what?
 
 [01:23:12] Loyd Auerbach:  
 Or metal targets or other targets. They were balanced on spindles, and getting them to spin. But getting them to spin, you know, not out in the open. Getting them to spin behind, you know, in an enclosed space.
@@ -913,13 +913,13 @@ Or metal targets or other targets. They were balanced on spindles, and getting t
 I understand.
 
 [01:23:24] Loyd Auerbach:  
-And I'm pretty much on demand. In other words, we'd sit and watch behind a glass wall, a window, an enclosed space with a lot of targets. And I, he would tell me to tell him when to make the targets move, and I decide when to do that, and the targets would start moving.
+And I'm pretty much on demand. In other words, we'd sit and watch behind a glass wall, a window, an enclosed space with a lot of targets. And I, he would tell me to tell him when to make the targets move, and I'd decide when to do that, and then the targets would start moving.
 
 [01:23:42] Art Bell:  
 Professor, how do you actually watch something like that happening without a shiver going down your spine?
 
 [01:23:48] Loyd Auerbach:  
-Well, it's not a shiver for me. It's just a sense of cool. I, you know, again, it's hard to explain. But way back when I was a little kid, I'm a TV baby because my father was in television, and I watched all sorts of shows from very young age, like Topper and One Step Beyond and Twilight Zone and things like that. And I got into comic books and science fiction. And to me, growing up and being a little science geek because I was into astronomy and geology as a kid too, I looked at what was in the comic books, and then I saw this stuff on psychic people, and I thought, well, that's they're like real, like superheroes. And looking into that and finding out eventually when I was about thirteen that there was actually a science, parapsychology, and starting to read that, read the material, none of it made no sense to me. In other words, it made sense that people could do this for some reason. It didn't surprise me. So when I've been in situations where things have moved, either intentionally from someone like Martin Caidin, or in some of a couple of the Poltergeist cases where I've been in, where things have been moving around, or even a couple of the ghost cases where things have moved without any motive force, apparent motive force. You know, it's to me, it's just it's a sense of excitement that I get, not a sense of.
+Well, it's not a shiver for me. It's just a sense of cool. I, you know, again, it's hard to explain. But way back when I was a little kid, I'm a TV baby because my father was in television, and I watched all sorts of shows from very young age, like Topper and One Step Beyond and Twilight Zone and things like that. And I got into comic books and science fiction. And to me, growing up and being a little science geek because I was into astronomy and geology as a kid too, I looked at what was in the comic books, and then I saw this stuff on psychic people, and I thought, well, that's they're like real, like superheroes. And looking into that and finding out eventually when I was about 13 that there was actually a science, parapsychology, and starting to read that, read the material, none of it made no sense to me. In other words, it made sense that people could do this for some reason. It didn't surprise me. So when I've been in situations where things have moved, either intentionally from someone like Martin Caidin, or in some of a couple of the Poltergeist cases where I've been in, where things have been moving around, or even a couple of the ghost cases where things have moved without any motive force, apparent motive force. You know, it's to me, it's just it's a sense of excitement that I get, not a sense of.
 
 [01:25:03] Art Bell:  
 How about an academic paranormal shiver? In other words,
@@ -952,7 +952,7 @@ Voodoo, right?
 Well, well, voodoo is for the most voodoo for the most part is positive. It's not negative, but the voodoo bokor is the guys who do the negative stuff. There's as much poison as there is magic involved for a lot of that.
 
 [01:26:37] Art Bell:  
-You know what witches say about it? If you direct bad intention, it comes back on you many fold.
+You know what witches say about it? If you direct bad intention, it comes back on you manyfold.
 
 [01:26:45] Loyd Auerbach:  
 That's kind of a karmic idea, and I know the Wiccans believe that, and in certain other cultures they believe that as well. What's unfortunate is we certainly don't see that in practical application with some of the corporate people and the bankers and everybody else, do we?
@@ -994,13 +994,13 @@ The Grand Unified Field.
 Yeah, something connects us all. I mean, everything in the universe is connected. It's that sense of interconnectedness, which you know, it's kind of what entanglement's about. Quantum entanglement. Yes.
 
 [01:28:27] Art Bell:  
-Yes. Yes. Yes. It is. You have any thoughts? The whole concept of entanglement-I just-I can't wrap my mind around it. For two particles that are separated by the world, or you know, even up to the moon or out into space, doing the same thing at the same time without some form of communication just doesn't make sense to me. And yet, it's the truth.
+Yes. Yes. Yes. It is. Do you have any thoughts? The whole concept of entanglement-I just-I can't wrap my mind around it. For two particles that are separated by the world, or you know, even up to the moon or out into space, doing the same thing at the same time without some form of communication just doesn't make sense to me. And yet, it's the truth.
 
 [01:29:00] Loyd Auerbach:  
-Right. It doesn't make sense to us yet. You know, it may make sense to us down the road when physics is able to figure out how information transfers, if in fact there is a transfer of information, rather than just simply something else going on, but and I don't know what else could be going on.
+Right. It doesn't make sense to us yet. You know, it may make sense to us down the road when physics is able to figure out how information transfers, if in fact there is a transfer of information, rather than just simply something else going on, but and I don't know.
 
 [01:29:19] Art Bell:  
-There has to be.
+What else could be going on? There has to be.
 
 [01:29:20] Loyd Auerbach:  
 I don't know what that what else could be going on. You know, there is distance as far as we know the way space works, but maybe this is something outside of space, outside of space time that's happening.
@@ -1069,7 +1069,7 @@ And so it truly is mind over matter. And that's something that's got to get thro
 Of course.
 
 [01:33:16] Loyd Auerbach:  
-And the director and the bartender and the cameraman had their backs to the bar, and I'm facing them. And there's a bartender and the owner at one end of the bar with one of the regulars, and there's nobody behind the bar or in the kitchen. And an ashtray behind the director pops up into the air in full view of me and everybody else except for the camera and the director. It flips over and smacks down on the bar. It was glass; it didn't break though, but it smacked down the bar, made a real big thud. And of course, the camera caught the sound of that. The director said, "What was that?" And everybody started laughing. And the owner said, "Up, that's what he does."
+And the director and the bartender and the cameraman had their backs to the bar, and I'm facing them. And there's a bartender and the owner at one end of the bar with one of the regulars, and there's nobody behind the bar or in the kitchen. And an ashtray behind the director pops up into the air in full view of me and everybody else except for the camera and the director. It flips over and smacks down on the bar. It was glass; it didn't break though, but it smacked down on the bar, made a real big thud. And of course, the camera caught the sound of that. The director said, "What was that?" And everybody started laughing. And the owner said, "Oh, that's what he does."
 
 [01:33:49] Art Bell:  
 That's incredible, absolutely incredible. I would so love to see it. Is there a way to see it? Are there YouTubes of this kind of thing being done?
@@ -1081,19 +1081,19 @@ If they can catch them on TV on camera, sometimes you do see things. We had stuf
 Well, you mentioned the Russians; they did a lot of this sort of research, and
 
 [01:34:56] Loyd Auerbach:  
-Yeah, you know, there was talk about
+Yeah, you know, there was that.
 
 [01:34:58] Art Bell:  
-Why did they document it?
+We should talk about why. Did they document it?
 
 [01:35:00] Loyd Auerbach:  
-They did well. You know, you can find video footage or YouTube footage of Nina Kulagina, N I N A Kulagina, K U L I G A N A.
+They did. Well, you know, you can find video footage or YouTube footage of Nina Kulagina, N I N A Kulagina, K U L I G A N A.
 
 [01:35:11] Art Bell:  
 Really,
 
 [01:35:11] Loyd Auerbach:  
-And also she had two names. Nina Kulagina. I think her professional name was Nelya Mikhailova, but Kulagina is easier to find. And it's the very people have seen it. It's been used all the time. It's this black and white footage of this woman moving matches and a matchbox by moving her hands around, and people accused her of fraud with threads and such. And people were checking for that, and apparently couldn't find that. Although she was caught at fraud, my understanding through one of my colleagues, with a magnet in her bra at one point.
+And also she had two names. Nina Kulagina. I think her professional name was Nelya Mikhailova, but Kulagina is easier to find. And it's the very people have seen it. It's been used all the time. It's this black and white footage of this woman moving matches in a matchbox by moving her hands around, and people accused her of fraud with threads and such. And people were checking for that, and apparently couldn't find that. Although she was caught at fraud, my understanding through one of my colleagues, with a magnet in her bra at one point.
 
 [01:35:42] Art Bell:  
 Oh.
@@ -1102,13 +1102,13 @@ Oh.
 However, the Russians. One of the things that, as I was reading the Russian accounts, they knew about that with the Kulagina, and what was interesting was they said that for the nonferrous things, you know, the matches and things like that, she moved them by exuding and a hist almost like instead of sweat she had a histamine. They actually analyzed this on her hands. Her hands kind of sprayed a histamine from her body, and that was subject to electrostatic fields. And then her body generated electrostatic fields, which we all can generate, and then move the object. And one of my colleagues said, "Well, there you go, psychokinesis explained." He said, "Yeah, but how did her brain tell her body to exude a histamine and generate that at the right time?" That's still psychokinesis. Just gives an how that particular form of PK actually happened.
 
 [01:36:34] Art Bell:  
-And then she ruined it with magnetic tatas. I would like Keith to hear this name again, so we can go look on the web. Maybe we can get something on the
+And then she ruined it with magnetic tatas. I would like Keith to hear this name again, so we can go look on the web. Maybe we can get something on the website.
 
 [01:36:42] Loyd Auerbach:  
-Sure
+Sure.
 
 [01:36:43] Art Bell:  
-The website. The name again, please.
+The name again, please.
 
 [01:36:45] Loyd Auerbach:  
 Nina, N I N A, Kulagina, or Kulagina, K U L A, G I N A.
@@ -1117,10 +1117,10 @@ Nina, N I N A, Kulagina, or Kulagina, K U L A, G I N A.
 Okay, all right. We're going to break here, Keith. If you're able to find anything on the web, on YouTube or something, with something moving, I would love to see that. Absolutely love to see it. This is Dark Matter.
 
 [01:38:47] Ross Mitchell:  
-Disallows dark matter contact with emerging AM World lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
+The Prime Directive disallows Dark Matter contact with emerging AM World lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
 
 [01:38:59] Art Bell:  
-Emerging life forms. Listen, everybody. How do you get a smartphone or a tablet to sound good? Answer is you don't. They just don't sound good. I mean, they have little bitty speakers, and so they sound like they have little bitty speakers. But there is a way. It's called the Senta Ally Bluetooth speaker. What a really wonderful idea this is! And everybody who's bought one has been sending me email, and you're welcome to call me here on the show and tell me about it because it's that good. It's Bluetooth. So it attaches itself to your phone or to your tablet, and then it plays your music, and it sounds like it's in a you know Radio City Music Hall place, really romp and stomping good music. So I don't see how you cannot have one of these. We showed it to some people, and every time we did this, you know, demonstrated it, they immediately bought one. It's that kind of deal. It's that good. It's about nine inches. It's an oval. You can actually literally put it in your pocket. Well, pretty good sized jacket pocket, I guess. And it works by streaming audio wirelessly from your smartphone or your tablet, and you enjoy full stereo sound that is really incredible. I mean, you could get people out there dancing to it, right? It's that good. It comes with a built-in FM radio, rechargeable battery pack that'll hang in there for up to ten hours. This is really good stuff, folks. To order the Senta Ally Bluetooth speaker, and listen to this, it's only $69.95. Very very affordable. Call C. Crane right now at 800-522-8863. That's 800-522-8863. If you would like to see before you buy, you can go to the `ccrane.com` website. And by the way, they're also available at `Amazon.com`. I would much rather have you call Bob Crane and tell him that you heard it from Art Bell. Please 800-522-8863. Operators are there right now, probably sitting around waiting for calls. They never stand by. They just you know sit there. 1-800-522-8863. Professor Auerbach, welcome back.
+Emerging life forms. Listen, everybody. How do you get a smartphone or a tablet to sound good? Answer is you don't. They just don't sound good. I mean, they have little bitty speakers, and so they sound like they have little bitty speakers. But there is a way. It's called the Senta Ally Bluetooth speaker. What a really wonderful idea this is! And everybody who's bought one has been sending me an email, and you're welcome to call me here on the show and tell me about it because it's that good. It's Bluetooth. So it attaches itself to your phone or to your tablet, and then it plays your music, and it sounds like it's in a you know Radio City Music Hall place, really romping, stomping good music. So I don't see how you cannot have one of these. We showed it to some people, and every time we did this, you know, demonstrated it, they immediately bought one. It's that kind of deal. It's that good. It's about nine inches. It's an oval. You can actually literally put it in your pocket. Well, pretty good sized jacket pocket, I guess. And it works by streaming audio wirelessly from your smartphone or your tablet, and you enjoy full stereo sound that is really incredible. I mean, you could get people out there dancing to it, right? It's that good. It comes with a built-in FM radio, rechargeable battery pack that'll hang in there for up to 10 hours. This is really good stuff, folks. To order the Senta Ally Bluetooth speaker, and listen to this, it's only $69.95. Very very affordable. Call C. Crane right now at 800-522-8863. That's 800-522-8863. If you would like to see before you buy, you can go to the `ccrane.com` website. And by the way, they're also available at `amazon.com`. I would much rather have you call Bob Crane and tell him that you heard it from Art Bell. Please 800-522-8863. Operators are there right now, probably sitting around waiting for calls. They never stand by. They just you know sit there. 1-800-522-8863. Professor Auerbach, welcome back.
 
 [01:41:56] Loyd Auerbach:  
 Thank you.
@@ -1135,7 +1135,7 @@ Well, I mean, chocolate is probably the most sacred stuff on earth, of course. B
 Really.
 
 [01:42:30] Loyd Auerbach:  
-Yeah. So being in Northern California, you can't help but be interested in wine, and the winery started carrying some artisan chocolate from Scharffen Berger back in the late '90s. They were the first real American artisan chocolatier that was getting their stuff out there, and I hadn't had chocolate that good from the United States before, and it really kind of sent me on a path to learn to try different chocolates from the emerging chocolate, chocolatier and chocolate maker market, the artisans here in the United States, but also to learn about chocolate a little bit more about the food stuff and all of its properties and its history. It just was an interesting thing for me, and as it happened, one of my publishers was having conversation with a publisher for my book, A Paranormal Casebook, back in 2005, and I was in Dallas visiting her, and I brought with me several chocolate bars. We actually stopped and got some others at a nice store there, and I kind of told her all I've been picking up and learning. She said I ought to write a book, and the book would be about how to go from chocoholic to chocolate gourmet, and so I started thinking about that and started doing research on that, including doing guided chocolate tastings, kind of like a wine tasting for groups, and interviewing really well respected chocolate makers here in the states, and especially here we have a lot of really good chocolate makers here in the Bay Area. But I got some great advice from a chocolate maker named Joseph Schmidt, and that was that I should learn how to make chocolate if I really wanted to make the book good and figure it out. And I took a course, become professional chocolatier, and then came up with a product and really liked doing it. In fact, today what I was doing most of the day was making chocolate in a commercial kitchen nearby.
+Yeah. So being in Northern California, you can't help but be interested in wine, and the winery started carrying some artisan chocolate from Scharffen Berger back in the late '90s. They were the first real American artisan chocolatier that was getting their stuff out there, and I hadn't had chocolate that good from the United States before, and it really kind of sent me on a path to learn to try different chocolates from the emerging chocolate, chocolatier and chocolate maker market, the artisans here in the United States, but also to learn about chocolate a little bit more about the food stuff and all of its properties and its history. It just was an interesting thing for me, and as it happened, one of my publishers was having conversation with a publisher for my book, A Paranormal Casebook, back in 2005, and I was in Dallas visiting her, and I brought with me several chocolate bars. We actually stopped and got some others at a nice store there, and I kind of told her all I had been picking up and learning. She said I ought to write a book, and the book would be about how to go from chocoholic to chocolate gourmet, and so I started thinking about that and started doing research on that, including doing guided chocolate tastings, kind of like a wine tasting for groups, and interviewing really well respected chocolate makers here in the states, and especially here we have a lot of really good chocolate makers here in the Bay Area. But I got some great advice from a chocolate maker named Joseph Schmidt, and that was that I should learn how to make chocolate if I really wanted to make the book good and figure it out. And I took a course, become professional chocolatier, and then came up with a product and really liked doing it. In fact, today what I was doing most of the day was making chocolate in a commercial kitchen nearby.
 
 [01:44:09] Art Bell:  
 Wow! All right, it is my experience that we are told most things that we love that really, really taste good, delicious, and you crave them-they're not good for you.
@@ -1147,7 +1147,7 @@ Well, in chocolate's case, that is not true. Chocolate is the most craved substa
 I believe that. I believe it.
 
 [01:44:31] Loyd Auerbach:  
-And you know, maybe the sugar and it's not good for you. Although, if you have really dark chocolate, you don't get a lot of sugar to begin with. But the chocolate itself-every study that has been coming out of chocolate of cacao has shown positive benefits, health benefits for people. And where it's bad is if you eat too much of it, which is the same for anything, for that matter.
+And you know, maybe the sugar in it's not good for you. Although, if you have really dark chocolate, you don't get a lot of sugar to begin with. But the chocolate itself-every study that has been coming out of chocolate of cacao has shown positive benefits, health benefits for people. And where it's bad is if you eat too much of it, which is the same for anything, for that matter.
 
 [01:44:54] Art Bell:  
 But it's so easy to do.
@@ -1159,7 +1159,7 @@ You know, if you have really high quality, higher percentage cacao chocolate-it'
 Oh yes. Oh. And more importantly,
 
 [01:45:44] Loyd Auerbach:  
-Yes, was going to say that Dean Radin, a number of years, a few years ago, Dean Radin wrote *Entangled Minds*, and he did a study looking at whether chocolate with intention planted in it. This is a form of a psychokinesis experiment, but intentional chocolate. Whether that would be mood more mood enhancing and energizing than other chocolate? So they did a study, a double blind study, with four samples of chocolates from the same lot of chocolate produced by a chocolate maker in Hawaii with Hawaiian grown cacao. And one of the there was a control group, so there was one sub sample that went had nothing happen to it. One sample had Buddhist monks praying over it for six hours and putting an intention into it. They kept saying this chocolate will be more mood-enhancing and will be more energizing. They had a Mongolian shaman who did a ceremony to put the same intention into his sample of chocolate. They had an intention circuit. Bill Goff here in the Bay Area claims to have a device that can record intention, and they had a Buddhist monk praying into the intention circuit, and then they put the chocolate in an isolation, a Faraday cage, with the intention circuit for an hour, and then this was all distributed to. This was a pilot study, so it wasn't a huge group of people, but it was distributed to different people who did not know what sample they were getting. And those poor people had to have a half an ounce of chocolate at ten o'clock in the morning and a half an ounce of chocolate at three o'clock in the afternoon, and they had to fill out a mood survey before and after each sample that they had, and when Dean got the data back, he did not know which group was which. Three of the groups were 67% higher in mood enhancement than one of the groups, and the one group that was low was the control group.
+Yes, was going to say that Dean Radin, a number of years, a few years ago, Dean Radin wrote *Entangled Minds*, and he did a study looking at whether chocolate with intention planted in it. This is a form of a psychokinesis experiment, but intentional chocolate. Whether that would be mood more mood enhancing and energizing than other chocolate? So they did a study, a double blind study, with four samples of chocolates from the same lot of chocolate produced by a chocolate maker in Hawaii with Hawaiian grown cacao. And one of the there was a control group, so there was one sub sample that went had nothing happen to it. One sample had Buddhist monks praying over it for six hours and putting an intention into it. They kept saying this chocolate will be more mood-enhancing and will be more energizing. They had a Mongolian shaman who did a ceremony to put the same intention into his sample of chocolate. They had an intention circuit. Bill Goff here in the Bay Area claims to have a device that can record intention, and they had a Buddhist monk praying into the intention circuit, and then they put the chocolate in an isolation, a Faraday cage, with the intention circuit for an hour, and then this was all distributed to. This was a pilot study, so it wasn't a huge group of people, but it was distributed to different people who did not know what sample they were getting. And those poor people had to have a half an ounce of chocolate at 10 o'clock in the morning and a half an ounce of chocolate at 3 o'clock in the afternoon, and they had to fill out a mood survey before and after each sample that they had, and when Dean got the data back, he did not know which group was which. Three of the groups were 67% higher in mood enhancement than one of the groups, and the one group that was low was the control group.
 
 [01:47:30] Art Bell:  
 Well, I can tell you, just talking about chocolate makes me want it. In other words, as I listen to you discuss oh, dark chocolate, my mind went to work on that. I'm thinking, boy, would that be good right now?
@@ -1192,7 +1192,7 @@ Absolutely,
 Central question. You know, in fact, that's the question I was supposed to address in my lecture, my presentation at the end of everybody else's presentations. You know, I have an anthropology undergraduate, and I did a lot of cross cultural review of psychic experiences and such as part of that, and I continue to do that. And there are all sorts of afterlife beliefs, and you know, I'm kind of torn between the idea that we all create our own afterlife, kind of like what we saw in the movie *What Dreams May Come*, which was a much better book by the late Richard Matheson, that we kind of create our own.
 
 [01:49:33] Art Bell:  
-Book actually, great book.
+Great book, actually, great book.
 
 [01:49:35] Loyd Auerbach:  
 His stuff was he was probably the most knowledgeable horror and science fiction writer about the paranormal of anybody in history. Absolutely amazingly knowledgeable about the subject, but I think that I'm torn between that and just simply saying, and this is in all honesty and not being flip at all. Again, here that it just may be something we can't even envision because we won't be with bodies over there, so we don't even have a frame of reference for how cool it will be.
@@ -1231,7 +1231,7 @@ Right.
 So, but on getting very serious for a second, a person like yourself who has dealt with so many psychics probably has formed something of a picture of the environment of the other side.
 
 [01:50:57] Loyd Auerbach:  
-You know, most of the mediums and most communications that people have tend to favor, and I just don't know if this is the case. I mean, I'd like to think this is. They tend to favor a very pleasant, very similar to our world universe in another dimension that where people carry on with their lives, that they don't really age, and there's no illness, and it's kind of like an infinite world.
+You know, most of the mediums and most of the communications that people have tend to favor, and I just don't know if this is the case. I mean, I'd like to think this is. They tend to favor a very pleasant, very similar to our world universe in another dimension that where people carry on with their lives, but they don't really age, and there's no illness, and it's kind of like an infinite world.
 
 [01:51:27] Art Bell:  
 I mean, are we talking about well-groomed gated communities here, or what?
@@ -1276,10 +1276,10 @@ They have walls up there.
 If they have walls, yeah, but they probably have their own people that they're connecting with too. And that's to say that you know there's some people may get reincarnated too because that's one thing that we are we do research in this field, and it seems that some people do come back. So there may be that too.
 
 [01:53:21] Art Bell:  
-Let's go right there, reincarnation. Now I know that, for example, in Thailand, they very, very, very much believe in reincarnation, and there's frankly perhaps a pretty good case for reincarnation. I have heard that reincarnation at one time was in the Bible and got I don't know redacted. I think
+Let's go right there, reincarnation. Now I know that, for example, in Thailand, they very, very, very much believe in reincarnation, and there's frankly perhaps a pretty good case for reincarnation. I have heard that reincarnation at one time was in the Bible and got, I don't know, redacted.
 
 [01:53:47] Loyd Auerbach:  
-Redacted is a good word. Yeah, actually, the early versions of the New Testament, you know, of the Gospels, do have reincarnation as one of the teachings. It's one of the things that was excised. I don't recall which I've read a bit of the history. I think it was the same Catholic Congress that decided that Jesus was divine as opposed to just a prophet. You know that was decided by a pope,
+I think redacted is a good word. Yeah, actually, the early versions of the New Testament, you know, of the Gospels, do have reincarnation as one of the teachings. It's one of the things that was excised. I don't recall which I've read a bit of the history. I think it was the same Catholic Congress that decided that Jesus was divine as opposed to just a prophet. You know that was decided by a pope,
 
 [01:54:10] Art Bell:  
 Right? I think it was a Council of Nicaea, wasn't it?
@@ -1333,7 +1333,7 @@ There are different cultures that believe have variations of how this all happen
 Oh,
 
 [01:59:45] Loyd Auerbach:  
-And found was really interesting. Talking to one of my colleagues, Jim Matlock, actually described, and then there's another one, Antonia Mills, who both described how different groups have different attitudes about who gets reincarnated where. So you know, one group will believe that they can only be reincarnated in non-family members, and the other group believes that they can only be reincarnated in family members. You know, within the family, and that seems to be what's reported. And it could be a reporting artifact, but it actually could be what's actually going on in that vicinity.
+And found it was really interesting. Talking to one of my colleagues, Jim Matlock, actually described, and then there's another one, Antonia Mills, who both described how different groups have different attitudes about who gets reincarnated where. So you know, one group will believe that they can only be reincarnated in non-family members, and the other group believes that they can only be reincarnated in family members. You know, within the family, and that seems to be what's reported. And it could be a reporting artifact, but it actually could be what's actually going on in that vicinity.
 
 [02:00:17] Art Bell:  
 So, the idea, I believe, is to keep improving. As your soul comes back again and again, you're supposed to keep getting better, or at least that's the goal, right?
@@ -1351,7 +1351,7 @@ Yeah, I'm with you on that. That's one of the things that's always puzzled me ab
 Well, the whole concept is, you know, on the table as good as anybody else's, in my opinion. Listen, hold tight, Professor. Good stuff. Professor Auerbach is my guest, Loyd Auerbach, and we'll continue this evening, and we'll get to the phones pretty soon. So, if you have questions, we'll be there for you. And if you don't have questions, well, I've got to wonder about you a little bit.
 
 [02:03:40] Ross Mitchell:  
-Your thoughts to Art or his guest by pointing your browsing device to and jump into the wormhole if you dare.
+Transport your thoughts to Art or his guest by pointing your browsing device to `artbell.com` and jump into the wormhole if you dare.
 
 [02:03:51] Art Bell:  
 If you dare, indeed. Just got some kind of disturbing news on the wormhole. There's been a 7.1 earthquake, or perhaps 7.5, in the southern Philippines. That's where my wife's family is. Four dead reported so far, but that's pretty serious. 7.5 in Bohol, I understand. So certainly, that's not good news. Professor, welcome back to the program.
@@ -1393,16 +1393,16 @@ I have. Yeah, I have.
 On a personal basis, now.
 
 [02:06:07] Loyd Auerbach:  
-On a personal basis, yeah, yeah. I mean, and in a couple of ways. One has been, you know, just getting some clarity on things that are going on to help me more information to help me make some decisions, which I make myself. I don't go by what the you know the psychic may tell me what looks best, but I still have to weigh the information. If all I get is do this, not that, that doesn't tell me anything. I want to know why I would do this, not that. I need the background about that. And the other is I've been to mediums to check them out, and they have communicated with family members, my family members, or people that were was very close to who have passed on, and very
+On a personal basis, yeah, yeah. I mean, and in a couple of ways. One has been, you know, just getting some clarity on things that are going on to help me more information to help me make some decisions, which I make myself. I don't go by what the you know the psychic may tell me what looks best, but I still have to weigh the information. If all I get is do this, not that, that doesn't tell me anything. I want to know why I would do this, not that. I need the background about that. And the other is I've been to mediums to check them out, and they have communicated with family members, my family members, or people I was very close to who have passed on, and very
 
 [02:06:44] Art Bell:  
 And you felt it valid?
 
 [02:06:48] Loyd Auerbach:  
-Absolutely. And more importantly, it helped me quite a bit. I did that after my father died with a psychic I knew and had worked with for years, with Annette Martin. And she never met my father, but she picked up on very specific things about him. And you know, I got some. It wasn't resolution I was looking for because honestly, I was in the hospital when he passed, and I sensed him passing. I mean, I knew he was there. And in fact, we had something happen in the waiting room. Oh, yeah, we were. My mother, one of my brothers, and I were heading back to the waiting room after they kind of called it. He was in the ICU, and they basically took him off everything because his organs were failing. And I sensed him there, and I sensed him kind of moving away. And then we went to the waiting room to wait for my other brother to come up from Brooklyn to where we were in Westchester County. And as we walked, this is about five o'clock in the morning. We walked into the waiting room, and the TV came on, and it changed channel to a hockey game to a sports channel. And my father was a sports producer, and there was no one else in the waiting room, and it was not on a timer, and it wasn't exactly five o'clock. So, you know, I checked all those things out. So I was, I felt like it was him, but still, I just wanted to, you know, to still have a kind of a last goodbye kind of
+Absolutely. And more importantly, it helped me quite a bit. I did that after my father died with a psychic I knew and had worked with for years, with Annette Martin. And she never met my father, but she picked up on very specific things about him. And you know, I got some. It wasn't resolution I was looking for because honestly, I was in the hospital when he passed, and I sensed him passing. I mean, I knew he was there. And in fact, we had something happen in the waiting room. Oh, yeah, we were. My mother, one of my brothers, and I were heading back to the waiting room after they kind of called it. He was in the ICU, and they basically took him off everything because his organs were failing. And I sensed him there, and I sensed him kind of moving away. And then we went to the waiting room to wait for my other brother to come up from Brooklyn to where we were in Westchester County. And as we walked, this is about five o'clock in the morning. We walked into the waiting room, and the TV came on, and it changed channel to a hockey game to a sports channel. And my father was a sports producer, and there was no one else in the waiting room, and it was not on a timer, and it wasn't exactly five o'clock. So, you know, I checked all those things out. So I was, I felt like it was him, but still, I just wanted to, you know, to still have a kind of a last goodbye kind of thing
 
 [02:08:12] Art Bell:  
-Sure, sure
+Sure, sure.
 
 [02:08:12] Loyd Auerbach:  
 As well. And it felt good to do that.
@@ -1417,7 +1417,7 @@ Mm-hmm.
 Any validity to that? Do you think?
 
 [02:08:48] Loyd Auerbach:  
-Well, well, first, when people talk about ghosts or seeing a ghost or having an experience, 99.9 percent of all ghostly encounters happen when a relative, friend, or loved one has just passed,
+Well, well, first, when people talk about ghosts or seeing a ghost or having an experience, 99.9% of all ghostly encounters happen when a relative, friend, or loved one has just passed,
 
 [02:09:02] Art Bell:  
 Right,
@@ -1425,7 +1425,7 @@ Right,
 [02:09:02] Loyd Auerbach:  
 And either at the moment of death or within a few days, it's usually within 48 to 72 hours, but it can be for a week or so. They report seeing him, seeing her, smelling their perfume. They report an encounter, and it's really kind of a last goodbye kind of encounter. It's I'm stopping by to say goodbye. That's thousands and thousands and thousands of people over. I mean, over the last hundred and thirty years of my field, it's tens of thousands, if not millions, of people who have these who we've actually that we've heard about. So many people have these experiences around the world. So you know, I'm with you on that for sure. And it may depend on the person and how many people they need to say goodbye to. And it's probably up to them, How long they stay.
 
-My friend Martin Caidin, who had done the PK work that I work with, had always kidded me. He ended up with terminal cancer. He outlasted what the Mayo Clinic said he would live by over a year and a half. He was pissed off at them for telling him how long he had to live, and he had always he said, " I'm going to come back and haunt you." And I kind of wish he did. And so after he died, I kind of you know expected him to see him or have an experience in the first couple days, and nothing happened. Nothing happened for a week. Week and a half goes by. I was driving to the Oakland airport early in the morning to fly up to Portland, Oregon, for some business. And my new car was only a couple months old, still smelled like a new car, filled up with the smell of stinky cigar smoke, which I recognized as his, and I felt a presence sitting in the passenger seat. And I, you know, had a conversation. I knew it was him, and I had conversation, said my goodbyes, and it disappeared. This was at seven o'clock in the morning. I get up to Portland. I call one of Marty's pilot friends, who I knew pretty well, who's living in New Jersey. I'd met the guy a bunch of times in Florida when I visited Marty, and as I say, " Hey, Bob, it's Loyd Auerbach," and he says, " Loyd, you must be psychic." And of course, I said, " Yes, I am." Well, why do you think that, Bob? He says, " Because Caidin was with me this morning," and he proceeded to talk about flying his Cessna at around ten o'clock in the morning Eastern time, about 10:10. His cockpit filled up with a smell of stinky cigar smoke, and he described exactly the same experience I had ten minutes later than me. So it was 10:10 Eastern Time, which is 7:10 Pacific. And then he said he had spoken to another pilot friend of Marty's, who apparently at 10:20 Eastern Time had the exact same experience. And over the next couple weeks, Bob and I spoke to a number of other people. It's probably a couple dozen people had the exact experience, either in a car or in a plane.
+My friend Martin Caidin, who had done the PK work that I work with, had always kidded me. He ended up with terminal cancer. He outlasted what the Mayo Clinic said he would live by over a year and a half. He was pissed off at them for telling him how long he had to live, and he had always he said, "I'm going to come back and haunt you." And I kind of wish he did. And so after he died, I kind of you know expected him to see him or have an experience in the first couple days, and nothing happened. Nothing happened for a week. Week and a half goes by. I was driving to the Oakland airport early in the morning to fly up to Portland, Oregon, for some business. And my new car was only a couple months old, still smelled like a new car, filled up with the smell of stinky cigar smoke, which I recognized as his, and I felt a presence sitting in the passenger seat. And I, you know, had a conversation. I knew it was him, and I had conversation, said my goodbyes, and it disappeared. This was at seven o'clock in the morning. I get up to Portland. I call one of Marty's pilot friends, who I knew pretty well, who's living in New Jersey. I'd met the guy a bunch of times in Florida when I visited Marty, and as I say, "Hey, Bob, it's Loyd Auerbach," and he says, "Loyd, you must be psychic." And of course, I said, "Yes, I am." Well, why do you think that, Bob? He says, "Because Caidin was with me this morning," and he proceeded to talk about flying his Cessna at around ten o'clock in the morning Eastern time, about 10:10. His cockpit filled up with a smell of stinky cigar smoke, and he described exactly the same experience I had ten minutes later than me. So it was 10:10 Eastern Time, which is 7:10 Pacific. And then he said he had spoken to another pilot friend of Marty's, who apparently at 10:20 Eastern Time had the exact same experience. And over the next couple weeks, Bob and I spoke to a number of other people. It's probably a couple dozen people had the exact experience, either in a car or in a plane.
 
 [02:11:36] Art Bell:  
 Okay, I have a question for you. You said you had a conversation with him.
@@ -1482,10 +1482,10 @@ I've talked to him.
 Yeah, I mean they've had. You've probably talked to every single person they have had speak there.
 
 [02:14:32] Art Bell:  
-In fact, I think I probably have.
+In fact, I think I probably have, yes.
 
 [02:14:34] Loyd Auerbach:  
-Yeah, and the lectures are there and people can actually join in and it's a benefit of membership and this - these organizations have so little money. They're nonprofit. They want to do more research. They want to do more outreach. They want to do more education and it really is important for people to kind of put their money where their mouths are and you don't doesn't have to be very much at all for that matter. The Rhine Center offers classes, online classes. I'm involved with some of those beside my own classes, which I do for educational purposes, and Windbridge is another great organization that helps. They're looking at the place of mediumship in grieving, in the grieving process, as in the Forever Family Foundation. There are now studies that show that mediums have a positive impact on the grieving process. And considering the lack of grief therapy that's out there, there's very few people know anything about grief therapy other than that five steps of grief, which apparently has been disavowed by psychology these days. So, really, people looking for the organizations can start with places like my website, which is `mindreader.com`, or the Rhine website, which is Rhine, R-H-I-N-E dot org, or even the Parapsychological Association, which is the organization of scientists in the field, which people can support as well, and that's just simply `parapsych.org`. We have a lot of really great organizations out there that do some really interesting things, and it's a very small field, so we all know each other pretty well.
+Yeah, and the lectures are there and people can actually join in and it's a benefit of membership and this - these organizations have so little money. They're nonprofit. They want to do more research. They want to do more outreach. They want to do more education and it really is important for people to kind of put their money where their mouths are and you don't doesn't have to be very much at all for that matter. The Rhine Center offers classes, online classes. I'm involved with some of those beside my own classes, which I do for educational purposes, and Windbridge is another great organization that helps support. They're looking at the place of mediumship in grieving, in the grieving process, as in the Forever Family Foundation. There are now studies that show that mediums have a positive impact on the grieving process. And considering the lack of grief therapy that's out there, there's very few people who know anything about grief therapy other than that five steps of grief, which apparently has been disavowed by psychology these days. So, really, people looking for the organizations can start with places like my website, which is `mindreader.com`, or the Rhine website, which is Rhine, R-H-I-N-E dot org, or even the Parapsychological Association, which is the organization of scientists in the field, which people can support as well, and that's just simply `parapsych.org`. We have a lot of really great organizations out there that do some really interesting things, and it's a very small field, so we all know each other pretty well.
 
 [02:16:00] Art Bell:  
 I know this. I know that if you block it out, if you don't grieve, you're making a horrible mistake because trust me, it will come back and get you.
@@ -1503,7 +1503,7 @@ Absolutely, it really does. And whether it's one form of therapy or another, you
 Okay. Well, here's a practical question for you, and it really is a practical question. If somebody has recently lost someone and they want to go to a legitimate medium, how do they find a legitimate medium? Is there some sort of I don't know Annie's list?
 
 [02:17:32] Loyd Auerbach:  
-Kind of, there kind of is, and I think that I think you're asking the right question because that is an important question. And there is the Forever Family Foundation and the Windbridge Organization, `Windbridge.org`, both have lists of certified mediums, mediums they've vetted. These mediums will work by phone and by Skype.
+Kind of, there kind of is, and I think that I think you're asking the right question because that is an important question. And there is the Forever Family Foundation and the Windbridge Organization, `windbridge.org`, both have lists of certified mediums, mediums they've vetted. These mediums will work by phone and by Skype.
 
 [02:17:52] Art Bell:  
 Okay, and that is a legitimate. That's a legitimate way to
@@ -1566,10 +1566,10 @@ Why?
 Well, because there's so many other things impinging on us on our health, stress-wise, especially in the given work environment that most people have today.
 
 [02:22:09] Art Bell:  
-That's true. Boy, is that true? All right. By the way, from Keith Rowland, my website guy, he said first featured item on the homepage now is a Nina YouTube video. He may find a better one soon, but it's up there right now. So if you want to, we referenced it earlier. If you want to see one of them, I guess he's found one. He'll find more. There are tons of them,
+That's true. Boy, is that true? All right. By the way, from Keith Rowland, my website guy, he said first featured item on the homepage now is a Nina YouTube video. He may find a better one soon, but it's up there right now. So if you want to, we referenced it earlier. If you want to see one of them, I guess he's found one. He'll find more.
 
 [02:22:32] Loyd Auerbach:  
-Actually. Yeah.
+There are tons of them, actually. Yeah.
 
 [02:22:33] Art Bell:  
 Yeah, `artbell.com`, and he's going to get them up there. I want to see him myself. I you know seeing somebody actually physically move something under controlled circumstances, it seems to me, would change your life forever. Kind of like seeing a UFO in person. You're not going to be the same after you've seen this.
@@ -1623,7 +1623,7 @@ Sure, absolutely.
 All right, and I hope those would be good calls. So, folks, please be polite and try and ask. I don't know on the spot questions. Certainly, you've got a very wide field to choose from in terms of what you can ask. So, we're going to clear the lines right now and open them again. It's an easy number, a very easy number. 855-REAL-UFO. Or if you want the numbers, 855-732-5836. Professor Loyd Auerbach is my guest. What a show, huh? I'm Art Bell.
 
 [02:29:56] Ross Mitchell:  
-Serious dark matter to share, be not in fear as you dial 855-REAL-UFO, that's 855-732-5836.
+If you have a serious Dark Matter to share, be not in fear as you dial 855-REAL-UFO, that's 855-732-5836.
 
 [02:30:04] Art Bell:  
 Good evening, morning, whatever the case is where you are, Professor Loyd Auerbach is my guest. And if it gets any better than this, I'm not sure how that happens. You're welcome to call 855-REAL-UFO if you have a question. Somebody wrote on here, you know, music really sets the mood. You think, Professor? A couple of questions from my computer screen that are really good ones. This comes from Linda. My father died from Alzheimer's. Do you believe that when they leave the body, they have their mind back right away?
@@ -1638,7 +1638,7 @@ Yes, sir.
 So,
 
 [02:31:46] Art Bell:  
-All right. Now, this is Deepak, I guess, after Cobra. Please ask the professor about EVPs. Now, I have had some guests on my shows, and all the things that I've done that are, if you will, haunting and chilling to me, EVPs are. Boy, are they in that category? I it's been for years and years we've been doing shows on this, and I've got a group who really has been great up in Utah with EVPs, and is there something to this phenomenon?
+All right. Now, this is Deepak, I guess, after Chopra. Please ask the professor about EVPs. Now, I have had some guests on my shows, and all the things that I've done that are, if you will, haunting and chilling to me, EVPs are. Boy, are they in that category? I it's been for years and years we've been doing shows on this, and I've got a group who really has been great up in Utah with EVPs, and is there something to this phenomenon?
 
 [02:32:24] Loyd Auerbach:  
 Well, there is. The question is, what is happening?
@@ -1755,7 +1755,7 @@ I will do that. It is Prof as in Professor. Prof Paranormal, all one word, no do
 Okay.
 
 [02:40:54] Loyd Auerbach:  
-And then if they go to mindreader dot com, it's easy to find me that way too.
+And then if they go to `mindreader.com`, it's easy to find me that way too.
 
 [02:40:57] Art Bell:  
 `profparanormal@gmail.com`.
@@ -1791,7 +1791,7 @@ I've been listening to you since the '90s. I went through the Millennium Crisis 
 All right now. Now let me stop you for a second. Once somebody says Roswells or many Roswells or even mega Roswells, you probably ought to stop there because that says it all. Please proceed.
 
 [02:41:45] Caller 5 (Hal):  
-Yeah, I'm sitting here looking at years of birthday presents. I have a C. Crane Radio Plus. Have a C. Crane Wi-Fi.
+Yeah, I'm sitting here looking at years of birthday presents. I have a C. Crane Radio Plus. I have a C. Crane Wi-Fi.
 
 [02:41:53] Art Bell:  
 I'm not going to stop you, but.
@@ -1854,13 +1854,13 @@ Hey, mega Roswells to you, Art.
 Thank you.
 
 [02:46:18] Caller 6 (Bob):  
-And I was. I wonder if I could talk to ask the professor a question here.
+And I was wondering if I could talk to ask the professor a question here.
 
 [02:46:23] Art Bell:  
 Fire away.
 
 [02:46:24] Caller 6 (Bob):  
-Hey, I drive a truck, and when my father was alive, we bought a couple trucks and we used to haul air freight from San Francisco to L.A. L.A. San Francisco. And one day, you know, he always would try to show me. You know, I broke down one day, so he came over and he says, "Now watch this." But I was young at the time, and I wouldn't concentrate on what he was telling me. I was thinking about girls and different things, you know. And so he passed away, and then I'm going to L.A. and I decided to sell my truck and keep this for, you know, because I don't know, you know. He passed away. It was about a week later. I'm going down to L.A. and my truck breaks down, and I think was the same exact problem when I broke down earlier, you know, a few years ago, and I had a cab over, so I lifted up the cab and got it in there when I you know up on the same area, and I look up in the air and I says, "Pop man, help me out!" I had no idea, you know, I he tried teach me, but I couldn't remember anything, and all of a sudden something came over me, and Art, within minutes, I made the truck, I fixed the truck, in other words, but I had to get a part, but I could shut off the truck and I could start the truck, but the only way I could shut the truck off, and I remember him saying, you know, take the clutch off, and within minutes, I don't know what you know-felt kind of strange to me. But I fixed the truck, and I made it all the way down to L.A. You know, to LAX.
+Hey, I drive a truck, and when my father was alive, we bought a couple trucks and we used to haul air freight from San Francisco to L.A. L.A. San Francisco. And one day, you know, he always would try to show me. You know, I broke down one day, so he came over and he says, "Now watch this." But I was young at the time, and I wouldn't concentrate on what he was telling me. I was thinking about girls and different things, you know. And so he passed away, and then I'm going to L.A. and I decided to sell my truck and keep his for, you know, because I don't know, you know. He passed away. It was about a week later. I'm going down to L.A. and my truck breaks down, and I think it was the same exact problem when I broke down earlier, you know, a few years ago, and I had a cab over, so I lifted up the cab and got it in there when I you know up on the same area, and I look up in the air and I says, "Pop man, help me out!" I had no idea, you know, I he tried teach me, but I couldn't remember anything, and all of a sudden something came over me, and Art, within minutes, I made the truck, I fixed the truck, in other words, but I had to get a part, but I could shut off the truck and I could start the truck, but the only way I could shut the truck off, and I remember him saying, you know, take the clutch off, and within minutes, I don't know what you know-felt kind of strange to me. But I fixed the truck, and I made it all the way down to L.A. You know, to LAX.
 
 [02:48:12] Art Bell:  
 All right. So you think your dad instructed you?
@@ -1881,7 +1881,7 @@ You know, people have communications from deceased loved ones all the time. I ha
 Well, I know they do surveys on this kind of thing from time to time. Are surveys beginning to show that attitudes are changing?
 
 [02:49:26] Loyd Auerbach:  
-Well, you know, the surveys have always shown that people have had a belief in this subject, and it goes up and down. Depends on the population that they're actually surveying for the time. But college-educated people tend to believe more in ESP than non-educated people, and which is an interesting thing in and of itself, considering
+Well, you know, the surveys have always shown that people have had a belief in this subject, and it goes up and down. It depends on the population that they're actually surveying for the time. But college-educated people tend to believe more in ESP than non-educated people, and which is an interesting thing in and of itself, considering
 
 [02:49:47] Art Bell:  
 Yeah, yeah, that's wow, that's a definite wow. You would think
@@ -1983,10 +1983,10 @@ Right. Right.
 All right, hold it right there, professor. We're going to take a break. Whew, and I can use it too. I'm Art Bell. This is Dark Matter.
 
 [02:58:42] Ross Mitchell:  
-Motivate your container to turn to dark matter. No, it's not a trick. Just call 855-REAL-UFO. That's 855-732-5836.
+Please motivate your container to turn to Dark Matter. No, it's not a trick. Just call 855-REAL-UFO. That's 855-732-5836.
 
 [02:58:53] Art Bell:  
-Yes, it's not a trick. Just turn to dark matter. Hi, everybody. It's great to be with you. My guest is Professor Loyd Auerbach. What a show, huh? You're welcome to participate. Those are the numbers, and I think it's Teresa in Pennsylvania on the air with the professor right now. Hi. Hello.
+Yes, it's not a trick. Just turn to Dark Matter. Hi, everybody. It's great to be with you. My guest is Professor Loyd Auerbach. What a show, huh? You're welcome to participate. Those are the numbers, and I think it's Teresa in Pennsylvania on the air with the professor right now. Hi. Hello.
 
 [02:59:15] Caller 8 (Teresa):  
 Hello. First of all, I'd like to ask the professor Auerbach-is he in a relation to the Red Auerbach family?
@@ -1995,7 +1995,7 @@ Hello. First of all, I'd like to ask the professor Auerbach-is he in a relation 
 No, my dad knew Red Auerbach, but because they were both in sports.
 
 [02:59:28] Caller 8 (Teresa):  
-Right. Okay. Well, my dad came out of Brooklyn on a basketball scholarship. He turned down Murderers Incorporated, invited him to work for them, and he said, "No, I have a basketball scholarship to GW." And he met Red, and they were best friends for life, you know. But at any rate, I just wondered because the name-I've only related this story one other time. I have a couple of things I'd like to tell you, but this is the most dynamic. My mother passed away when I was 11, and I'm in bed one night, sound asleep, and something wakes me up. And there's my mother sitting on the side of the bed, and I could see her just as clear as could be. And I went to reach out to hug her, and she said, "No, you can't touch me." And for some reason, I understood. And she was talking to me and telling me that she was very sorry she had to leave. Blah blah blah blah. But I'm the strong one in the family, and I'm the one who has gifts, and I have to believe in myself. Blah blah blah. So after this conversation, which I can't remember all of it, I guess because I was 11, but she gets up to leave, and we were in a Cape. We had a Cape Town house, and she walked to the door and started to go down the steps. And oh, I forgot to tell you, when I first saw her, I saw me get up out of me and go across the room and stand in the corner.
+Right. Okay. Well, my dad came out of Brooklyn on a basketball scholarship. He turned down Murderers Incorporated, invited him to work for them, and he said, "No, I have a basketball scholarship to GW." And he met Red, and they were best friends for life, you know. But at any rate, I just wondered because the name-I've only related this story one other time. I have a couple of things I'd like to tell you, but this is the most dynamic. My mother passed away when I was 11, and I'm in bed one night, sound asleep, and something wakes me up. And there's my mother sitting on the side of the bed, and I could see her just as clear as could be. And I went to reach out to hug her, and she said, "No, you can't touch me." And for some reason, I understood. And she was talking to me and telling me that she was very sorry she had to leave. Blah blah blah blah. But I'm the strong one in the family, and I'm the one who has gifts, and I have to believe in myself. Blah blah blah. So after this conversation, which I can't remember all of it, I guess because I was 11, but she gets up to leave, and we were in a Cape. We had a Cape Cod house, and she walked to the door and started to go down the steps. And oh, I forgot to tell you, when I first saw her, I saw me get up out of me and go across the room and stand in the corner.
 
 [03:01:03] Art Bell:  
 Oh, that's important.
@@ -2055,7 +2055,7 @@ Art, and Roswells.
 Thank you.
 
 [03:04:03] Caller 9 (Robin):  
-And 51s from Belgrade.
+And 51s from BellGab.
 
 [03:04:06] Art Bell:  
 Thank you,
@@ -2091,7 +2091,7 @@ Every stage in theater has a ritual. We're working in the unimaginable, so we're
 All right, I'm going to almost have to call time on you here, hon. We don't have a lot of time.
 
 [03:07:15] Caller 9 (Robin):  
-Okay, so there were times where three or four performers did see a female ghost way along in the back of the ride while they were doing renovation as a part of the hotel, and I do believe it was probably a recording. I myself, in between a show, was standing next to a fellow actor. I got a whiff under my nose. It smelled like a dog, and I glanced quickly and saw that Alan and described the dog to her. And it was her dog that passed away that she grew up with. So I'm just curious, what components here I'm touching on? You know, that's participating in these experiences for us.
+Okay, so there were times where three or four performers did see a female ghost way along in the back of the ride while they were doing renovation as a part of the hotel, and I do believe it was probably a recording. I myself, in between a show, was standing next to a fellow actor. I got a whiff under my nose. It smelled like a dog, and I glanced quickly and saw the outline and described the dog to her. And it was her dog that passed away that she grew up with. So I'm just curious, what components here I'm touching on? You know, that's participating in these experiences for us.
 
 [03:07:59] Art Bell:  
 Okay.
@@ -2148,7 +2148,7 @@ That's one way of putting it. I mean, they are what we call this place memory th
 I want to go back for a second to OBEs. Have you researched out of body experiences? And if so, what do you feel? Is it the real McCoy? People really are leaving their bodies.
 
 [03:10:59] Loyd Auerbach:  
-You know, some part of people are leaving. I don't think they're completely leaving their bodies. I was involved a little bit in the research at the American Society for Psychical Research back in the early '80s. My first job in parapsychology was at the ASPR in New York, and they were doing a lot of OBE research with Dr. Karlis Osis and Alex Tanous and Donna McCormick, and in fact, on YouTube, on my YouTube channel, just pop my name into YouTube, you'll actually come to a video I put up of the ASPR OBE experiment from the early 1980s. We had some video that we put up there, and it seems that some part of you leaves your body. Almost Alex like to talk about it. It's almost like a space probe. You send part of yourself out. He never. Most of the people I've talked to who do OBE and who have been subjects in experiments have always said, if my entire spirit left my body while I'm alive, my body would die. That would be it. So they always thought of their consciousness as splitting off, of sending a different part, and sometimes they could even be in two places at once, where in Alex's case he could actually be the observer throughout his out-of-body presence's eyes, and even describe to the researchers where he was physically what was going on at the other location too. So it's something is going on where something seems to have a different positioning because it does come across as very different to the experience the person having the experience than remote viewing does. It comes across very very differently than just the process of remote viewing.
+You know, some part of people are leaving. I don't think they're completely leaving their bodies. I was involved a little bit in the research at the American Society for Psychical Research back in the early '80s. My first job in parapsychology was at the ASPR in New York, and they were doing a lot of OBE research with Dr. Karlis Osis and Alex Tanous and Donna McCormick, and in fact, on YouTube, on my YouTube channel, if you just pop my name into YouTube, you'll actually come to a video I put up of the ASPR OBE experiment from the early 1980s. We had some video that we put up there, and it seems that some part of you leaves your body. Almost Alex liked to talk about it. It's almost like a space probe. You send part of yourself out. He never. Most of the people I've talked to who do OBE and who have been subjects in experiments have always said, if my entire spirit left my body while I'm alive, my body would die. That would be it. So they always thought of their consciousness as splitting off, of sending a different part, and sometimes they could even be in two places at once, where in Alex's case he could actually be the observer through his out-of-body presence's eyes, and even describe to the researchers where he was physically what was going on at the other location too. So it's something is going on where something seems to have a different positioning because it does come across as very different to the experience the person having the experience than remote viewing does. It comes across very very differently than just the process of remote viewing.
 
 [03:12:30] Art Bell:  
 There was a movie about this, but my producer the other day mentioned to me that he had a dream within a dream, and I thought that was pretty unusual. And he came out of the dream, and then went back to the dream he wanted to go to. That's a lot of control of dreaming.
@@ -2166,7 +2166,7 @@ And that's something interestingly enough that a parapsychologist first talked a
 Yes, sir. All the way up to Canada, and it's Bob. Hi, Bob.
 
 [03:13:51] Caller 11 (Bob):  
-Hey, how you doing, Mega Roswells there, Art? And
+Hey, how are you doing, Mega Roswells there, Art? And
 
 [03:13:54] Art Bell:  
 Thank you.
@@ -2232,16 +2232,16 @@ Well, first of all, I have to say that I've taught a lot of people psychometry. 
 Yes, we unlearn so much. Yeah. Let's go to Michigan and Wes. Hi, Wes.
 
 [03:23:23] Caller 13 (Wes):  
-Hey, well, Art. How you doing?
+Hey, well, Art. How are you doing?
 
 [03:23:26] Art Bell:  
 Just fine, sir.
 
 [03:23:29] Caller 13 (Wes):  
-Okay. Being in a talk show, I just gotta throw this out to you. I have that same issue, I guess you'd call it, with the red eyes in the dark. So you're not
+Okay. Being that it's October, I just gotta throw this out to you. I have that same issue, I guess you'd call it, with the red eyes in the dark. So you're not
 
 [03:23:39] Art Bell:  
-Going on. I don't like red eyes. Oh, our phone connection is not so good. So, got to make it quick.
+Going on. I don't like red eyes. Oh, our phone connection is not so good. So, we've got to make it quick.
 
 [03:23:45] Caller 13 (Wes):  
 Okay. Yeah. Real quick, I want to ask your guest if he's had, if he has had any experience with the double slit experiment, and also if he's experimented with structured water, and I'll take my answer off the air.
@@ -2295,7 +2295,7 @@ Yeah, yeah.
 My mother and father passed within about three months of each other. My father was an ex-Marine, and he always said, "You suck it up and you go on, and you be a man about it." And so that's what I did. And about 18 months later, I found myself waking up about every night, feeling as if I was smothered. And I was in a room, and I had to get to a window and look out. And how it manifests. I just wanted to share with the viewers: if you don't grieve, it manifests.
 
 [03:26:11] Art Bell:  
-We have internet viewers. We have radio folks here listening. But I'll tell you something. I said it earlier. If it doesn't get you now, it's going to get you later, and that's basically what you're saying.
+We don't have viewers. We have radio folks here listening. But I'll tell you something. I said it earlier. If it doesn't get you now, it's going to get you later, and that's basically what you're saying.
 
 [03:26:23] Caller 14 (Mike):  
 Yes, and I had I've gone to the doctor. He sent me to a therapist, and the therapist sat me down and told me if you do not grieve, it's like putting potatoes in a boiling pot. Sooner or later, it's going to boil over.
@@ -2319,7 +2319,7 @@ Okay. Hi. Very nice to speak with you.
 Thank you.
 
 [03:27:04] Caller 15 (Marion):  
-Years and years and years ago, when I was about five, then I remember it like it was yesterday, and that's why I say years ago because I'm 65 now. But I was awakened. I was sleeping with my two and a half year old sister in the same bed. It was dark, and there was somebody standing at the foot of the bed, and I saw this person from about hips up. But all I saw it was like what you would say fiber optics. It was the outline of like a man's body. So I saw arms, shoulders, neck, head, but everything was totally dark. You just see right through it, and it just stood there, looking at me. I guess. I mean, the body was there, and at the top of the head, there were two little curved. I don't know what you'd call it, for lack of a better expression, horns that faced inward toward each other to the center of the head, and I just stood. Well, I was laying there. I pulled the covers up, you know, over my nose, and I was just looking, and I didn't say a word. I was frozen. But
+Years and years and years ago, when I was about five, then I remember it like it was yesterday, and that's why I say years ago because I'm 65 now. But I was awakened. I was sleeping with my two and a half year old sister in the same bed. It was dark, and there was somebody standing at the foot of the bed, and I saw this person from about hips up. But all I saw it was like what you would say fiber optics. It was the outline of like a man's body. So I saw arms, shoulders, neck, head, but everything was totally dark. You just see right through it, and it just stood there, looking at me. I guess. I mean, the body was there, and at the top of the head, there were two little curved. I don't know what you'd call it, for lack of a better expression, horns that faced inward toward each other to the center of the head, and I just stood. Well, I was laying there. I pulled the covers up, you know, over my nose, and I was just looking, and I didn't say a word. I was frozen. But after a while.
 
 [03:28:15] Art Bell:  
 Marion, we're out of time. I'm sorry to say it, but we're out of time, and I've got to leave it with a horn with horns. Geez, horns, Professor. It has been such a pleasure having you on the air.
