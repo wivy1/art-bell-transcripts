@@ -2184,7 +2184,7 @@ Okay. Okay. Yeah. Hey, all right. Hey, Art. I've been listening to you since the
 I thank you.
 
 [02:23:19] Caller 19 (David):  
-Put that out there, and Doctor, what a great show. I've never called before, and I built up the nerve to finally call. But I wanted to share two quick dreams. One, one I time traveled, where I hadn't even been born in this dream, but I was speaking to friends and told them I'm not alive. But write down this phone number. This phone number doesn't exist. Call this number in 30 years. I'm about to wake up.
+Put that out there, and Doctor, what a great show. I've never called before, and I built up the nerve to finally call. But I wanted to share two quick dreams. One, one I time traveled, where I hadn't even been born in this dream, but I was speaking to friends and told them, "I'm not alive. But write down this phone number. This phone number doesn't exist. Call this number in 30 years. I'm about to wake up."
 
 [02:23:48] Art Bell:  
 Oh my God!
@@ -2217,7 +2217,7 @@ Thank you, and let us do it again sometime. There's no doubt of that. I'm sure.
 All right. Take care.
 
 [02:24:22] Art Bell:  
-Take care, Doctor Gillian Holloway. Wow, that's hot stuff. All right. I've decided that we need a new good night for the world for all 25 time zones out there. We need my friend in a truck. And by the way, what are you listening to in that truck?
+Take care, Doctor Gillian Holloway. Wow, that's hot stuff. All right. I've decided that we need a new good night for the world. We're all 25 time zones out there. We need my friend in a truck. And by the way, what are you listening to in that truck?
 
 [02:24:42] Caller 19 (David):  
 What am I listening to? Oh, my iPhone.
