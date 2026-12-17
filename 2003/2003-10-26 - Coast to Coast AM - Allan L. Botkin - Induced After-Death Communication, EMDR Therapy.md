@@ -749,13 +749,13 @@ After their experience, 94 percent of them were absolutely convinced that they h
 Okay, here's something that bothers me. Since I think I'm a believer, and I think you are too, apparently. So, I read that scientists are able to produce in the human brain, with electrodes attached in the right way, dispensing the right amount of current to the right neurons. I really don't know about all of that, but they're able to produce in a human subject a near-death experience: the tunnel, the relative, the relatives there, the friends, the white, soothing, wonderful light, the whole ball of wax. They're able to induce that scientifically, and that makes me scratch my head a little. What about you?
 
 [00:57:46] Allan L. Botkin:  
-Right, and some of the people who make that argument about NDEs say that these brain mechanisms are triggered in a dying brain, right? And that's why people have this experience. Well,
+Right, and some of the people who make that argument about NDEs say that these brain mechanisms are triggered in a dying brain, right? And that's why people have this experience.
 
 [00:57:57] Art Bell:  
 Right.
 
 [00:57:57] Allan L. Botkin:  
-When I first started inducing these, and I didn't know what they were, they sounded to me like near death experiences because in these ADC experiences, people were often frequently went through tunnels and they very often saw people surrounded by white, beautiful lights and all this kind of stuff. And so at first I thought, you know, geez, this sounds like near death experiences that my patients are having.
+Well, when I first started inducing these, and I didn't know what they were, they sounded to me like near death experiences because in these ADC experiences, people were often frequently went through tunnels and they very often saw people surrounded by white, beautiful lights and all this kind of stuff. And so at first I thought, you know, geez, this sounds like near death experiences that my patients are having.
 
 [00:58:21] Art Bell:  
 Yes.
