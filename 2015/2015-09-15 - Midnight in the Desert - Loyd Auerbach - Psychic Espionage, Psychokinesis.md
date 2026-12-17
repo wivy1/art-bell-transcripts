@@ -1598,7 +1598,7 @@ I've got a couple of online courses coming up if people want to check those out 
 Oh, so online courses as well? Okay.
 
 [02:18:14] Loyd Auerbach:  
-Yeah, yeah. And those- If they go to the Rhine Center's site, which is `R-H-I-N-E.org`, they can click on education, the education center, and find out about the courses.
+Yeah, yeah. And those- If they go to the Rhine Center's site, which is R-H-I-N-E dot org, they can click on education, the education center, and find out about the courses.
 
 [02:18:23] Art Bell:  
 Well, it has been an astoundingly good show. Thank you, my friend.
