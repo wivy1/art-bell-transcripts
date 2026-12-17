@@ -250,28 +250,28 @@ Oh, hi, Art. How are you?
 Ah, I'm okay.
 
 [00:28:27] Caller 5:  
-Okay, that's good. I know you get a lot of mail. Probably what thousands a week. I sent some copies of some pictures that a friend of mine took up in Pennsylvania.
+Okay, that's good. I know you get a lot of mail, probably, what, thousands a week. I sent some copies of some pictures that a friend of mine took up in Pennsylvania.
 
 [00:28:41] Art Bell:  
 Pictures of what?
 
 [00:28:43] Caller 5:  
-Ah, that's a good question. Well, it is some sort of a entity or something disappearing into a wall. Actually, a mural that's on the wall.
+Ah, that's a good question. Well, it is some sort of an entity or something disappearing into a wall. Actually, a mural that's on the wall.
 
 [00:28:55] Art Bell:  
-Disappearing into a mural.
+Disappearing into a mural?
 
 [00:28:57] Caller 5:  
 Yeah, he sort of walked in on this thing.
 
 [00:29:02] Art Bell:  
-Now, listen. That kind of photograph, I guarantee you, I would remember. I don't think I've. When did you send this?
+Now, listen. That kind of photograph, I guarantee you, I would remember. I don't think I've- when did you send this?
 
 [00:29:11] Caller 5:  
 It's probably been about a couple of months now.
 
 [00:29:14] Art Bell:  
-Oh, something happened. I would have number one. I guarantee that one would have jumped out at me, and I would have scanned it because I've got a scanner here, and I put it up on the website right away. So
+Oh, something happened. I would have- number one, I guarantee you, that one would have jumped out at me, and I would have scanned it because I've got a scanner here, and I'd put it up on the website right away. So
 
 [00:29:22] Caller 5:  
 Well, I did send just color copies of it because I wanted to make sure if I sent the photographs that
@@ -298,7 +298,7 @@ Copies, copies.
 Yes,
 
 [00:30:03] Caller 5:  
-I mean they're really they're the clearest thing I've ever seen. It's you can distinctly see like probably about three or four different faces in this thing. It's like a dragon. If you look at it one way, it's kind of like a skull. It was taken by a friend of mine up in Pennsylvania. It was a house where I guess the man that had owned it or the family, the owner was. It was back with Prohibition, and he was.
+I mean, they're really- they're the clearest thing I've ever seen. It's- you can distinctly see, like, probably about three or four different faces in this thing. It's like a dragon. If you look at it one way, it's kind of like a skull. It was taken by a friend of mine up in Pennsylvania. It was a house where I guess the man that had owned it or the family, the owner was. It was back with Prohibition, and he was.
 
 [00:30:39] Art Bell:  
 That makes it even more valuable. So all I can say is, get me the photograph, and I promise you, if it's what you say it is, it will be instantly on the website. But I'm smart enough not to trust my mail, and I'm smart enough not to trust my email nor my telephones. I just assume everything is looked at, and you should assume the same thing. They have the ability to keep tabs on us. Period. They can process and profile faces, hundreds, even thousands at a time. Coming into something like the Super Bowl, they can monitor email. They can monitor phone calls. I'm not saying they are in every case, but in my case, well, you tell me. If you were a government guy, sort of monitoring what's going on out there, would you check out what I get? I'll leave it at that. West of the Rockies, you're on the air. Hello.
