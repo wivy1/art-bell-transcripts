@@ -1024,33 +1024,45 @@ Maybe just been a little too tolerant.
 Yeah. Now, I've kind of been keeping up on this Freeman thing because I'm close enough to it, and I just think that you know people, most people I talked to, just you know thought these guys were kooks from the beginning, and you know like many people say that I think they're glad the feds are here.
 
 [01:34:29] Art Bell:  
-Good. I appreciate the call, sir. Thank you. And I want to follow up. And one of the reasons I'm doing this is because I just got a fax from Texas here a little while ago, and they said, "Well, the militias down here in Texas are packing up and getting ready to go to Montana, to be damn sure that the Feds don't have - that we don't have another Waco or another Ruby Ridge." Don't do it. Before you raise the banner and start the march, you better sit down and listen to this talk program. You better listen to the people in Montana, because that aspect of the reporting seems correct thus far. There's not a lot of sympathy at all for what they're doing. In fact, there's a lot of fear up there, and the people of Montana seem damn glad to have the feds there, and finally something going on. And NBC said that these Freemen have been literally scaring the people, holding them in a state of terror in that particular area, issuing million-dollar bounties on people to be brought to the sovereign land of justice, J U S T U S, where they might be tried. That sort of thing. You be careful about the banners you pick up out there. You sit down and you listen before you move. Engage brain, please, before picking up gun. 
+Good. I appreciate the call, sir. Thank you. And I want to follow up. And one of the reasons I'm doing this is because I just got a fax from Texas here a little while ago, and they said, "Well, the militias down here in Texas are packing up and getting ready to go to Montana, to be damn sure that the Feds don't have - that we don't have another Waco or another Ruby Ridge." Don't do it. Before you raise the banner and start the march, you better sit down and listen to this talk program. You better listen to the people in Montana, because that aspect of the reporting seems correct thus far. There's not a lot of sympathy at all for what they're doing. In fact, there's a lot of fear up there, and the people of Montana seem damn glad to have the feds there, and finally something going on. And NBC said that these Freemen have been literally scaring the people, holding them in a state of terror in that particular area, issuing million-dollar bounties on people to be brought to the sovereign land of Justus, J-U-S-T-U-S, where they might be tried. That sort of thing. You be careful about the banners you pick up out there. You sit down and you listen before you move. Engage brain, please, before picking up gun. 
 
 Wildcard line. You're on the air. Hi.
 
 [01:36:03] Caller 10:  
-Yeah. All right. How you doing? Okay. Okay. I think it's kind of amusing that you and some of these federal sheep calling in federal sheep. Yeah, are perfectly willing to entertain a ridiculous idea like bug-eyed aliens shanghaying people out of their beds and carting them off to the mothership, but they totally dismiss the idea that the federal government is becoming ever more unconstitutional and tyrannical.
+Yeah, Art. How you doing?
+
+[01:36:04] Art Bell:  
+Okay.
+
+[01:36:05] Caller 10:  
+Okay. I think it's kind of amusing that you and some of these federal sheep calling in.
+
+[01:36:13] Art Bell:  
+Federal sheep?
+
+[01:36:14] Caller 10:  
+Yeah, are perfectly willing to entertain a ridiculous idea like bug-eyed aliens shanghaying people out of their beds and carting them off to the mothership, but they totally dismiss the idea that the federal government is becoming ever more unconstitutional and tyrannical.
 
 [01:36:31] Art Bell:  
-You think that that that this this attention being paid to the so-called freemen is the bug-eyed government tyrannically descending on poor innocent citizens? Is that about
+You think that this attention being paid to the so-called Freemen is the bug-eyed government tyrannically descending on poor innocent citizens? Is that about it?
 
 [01:36:45] Caller 10:  
-It? Well, the freemen specifically, I'm withholding judgment. I don't know that much about them. But the whole oh, thank you.
+Well, the Freemen specifically, I'm withholding judgment. I don't know that much about them. But the whole -
 
 [01:36:51] Art Bell:  
-That is kind of you.
+Oh, thank you. That is kind of you.
 
 [01:36:52] Caller 10:  
-The whole attitude that I'm getting the last couple of days is that a how dare you question the federal government and and and light and
+The whole attitude that I'm getting the last couple of days is that a "how dare you question the federal government" and light and
 
 [01:37:01] Art Bell:  
-And no no no no no no come on don't don't paint a picture that ain't there, sir. Oh
+And no, no, no, no, no, no, come on, don't paint a picture that ain't there, sir.
 
 [01:37:05] Caller 10:  
-Come on, you've
+Oh, come on, you've got -
 
 [01:37:05] Art Bell:  
-Got no no no that picture isn't there at all. Nobody's saying how dare you defy or question the federal government. Everybody questions the federal government. You keep your eye on the government if you've got half a brain, but but you don't grab a gun and and go defend people who are simply breaking the law, do you?
+No, no, no, that picture isn't there at all. Nobody's saying, "How dare you defy or question the federal government?" Everybody questions the federal government. You keep your eye on the government if you've got half a brain, but you don't grab a gun and go defend people who are simply breaking the law, do you?
 
 [01:37:24] Caller 10:  
 No, that would be crazy.
@@ -1059,55 +1071,40 @@ No, that would be crazy.
 Well, thank you.
 
 [01:37:26] Caller 10:  
-But let's let's let's look let's look at some items here. Item one: a hardworking farmer in California is threatened with being thrown in jail and his property and his farm taken away because he runs over a damned rat. We're
+But let's look at some items here. Item one: a hardworking farmer in California is threatened with being thrown in jail and his property and his farm taken away because he runs over a damned rat.
 
 [01:37:37] Art Bell:  
-Not talking about guy who ran over a rat, sir.
+We're not talking about a guy who ran over a rat, sir.
 
 [01:37:39] Caller 10:  
-We're not talking about that. What I'm trying to say: the whole picture is people are lulled into thinking that that there's there's there's nothing to worry about here. And and item after item, day after day, the federal government is is putting an increasingly tighter stranglehold upon its
+We're not talking about that. What I'm trying to say: the whole picture is people are lulled into thinking that there's nothing to worry about here. And item after item, day after day, the federal government is putting an increasingly tighter stranglehold upon its citizens.
 
 [01:37:53] Art Bell:  
-Citizens. Yeah, but yeah, but but, sir, the federal government is not always in the wrong either.
+Yeah, but yeah, but, sir, the federal government is not always in the wrong either.
 
 [01:37:59] Caller 10:  
-Well, no,
-
-[01:37:59] Art Bell:  
-It's
-
-[01:37:59] Caller 10:  
-Not always
+Well, no, it's not always in the wrong.
 
 [01:38:01] Art Bell:  
-In the wrong. The FBI is not always in the wrong. The BATF is not always in the wrong. I might take to differ on that. Well, you might beg to differ all you want, but they're not always in the wrong. They they protect a lot of us from a lot of bad things. Now, I'm not saying they're always in the right either, and I thought they were absolutely dead flat wrong in the way Waco was handled. But I'll tell you something: this ain't
+The FBI is not always in the wrong. The BATF is not always in the wrong. I might beg to differ on that. Well, you might beg to differ all you want, but they're not always in the wrong. They protect a lot of us from a lot of bad things. Now, I'm not saying they're always in the right either, and I thought they were absolutely dead flat wrong in the way Waco was handled. But I'll tell you something: this ain't Waco.
 
 [01:38:24] Caller 10:  
-Waco. Well, well, I know it's not. That's not Waco. But the whole attitude that that the idea of of a radical reorganization of government or a resistance to government is un-American is ridiculous. The founding fathers of this nation. Who said that? Who
+Well, well, I know it's not. That's not Waco. But the whole attitude that the idea of a radical reorganization of government or a resistance to government is un-American is ridiculous. The founding fathers of this nation.
 
 [01:38:41] Art Bell:  
-Said that? Who said that? We're firebrand. We have a constitution, sir. It allows us to reorganize the federal government every election.
+Who said that? Who said that? Who said that? We're firebrand. We have a constitution, sir. It allows us to reorganize the federal government every election.
 
 [01:38:47] Caller 10:  
 Well, why don't you tell the people in California that voted in Proposition 187 and then had a federal judge who wanted to indulge his whims throw it out, claiming it was based on constitutional law when it's just something he made up out of whole cloth.
 
-[01:39:03] Art Bell:  
-Well,
-
 [01:39:03] Caller 10:  
-Where's
-
-[01:39:04] Art Bell:  
-Your recourse
-
-[01:39:04] Caller 10:  
-To the law then? When you,
+Well, where's your recourse to the law then? When you -
 
 [01:39:05] Art Bell:  
 I'll tell you where the recourse is. It's in the U.S. Supreme Court. That's where the recourse is. That's what I'm trying to point out. There is always recourse.
 
 [01:39:14] Caller 10:  
-Okay,
+Okay.
 
 [01:39:14] Art Bell:  
 It's built into the system. That Constitution that you claim to hold so dear, read it.
@@ -1116,10 +1113,10 @@ It's built into the system. That Constitution that you claim to hold so dear, re
 Oh, I've read it quite well, and obviously you haven't.
 
 [01:39:23] Art Bell:  
-Oh, all right. Thanks for the call. See, that's a crock. That's that's the the typical hopeless. We can't do anything. Speech, bull, bull crap. That's just not true. And if a federal judge does something you don't like, then you take it to a higher court. know, I I think these people who wield the Constitution and lash the federal government with it themselves have not read it that carefully. You do have recourse. It's called the U.S. Supreme Court, highest court in the land. We'll be right back.
+Oh, all right. Thanks for the call. See, that's a crock. That's the typical hopeless "we can't do anything" speech. Bull. Bull crap. That's just not true. And if a federal judge does something you don't like, then you take it to a higher court. You know, I think these people who wield the Constitution and lash the federal government with it themselves have not read it that carefully. You do have recourse. It's called the U.S. Supreme Court, highest court in the land. We'll be right back.
 
 [01:41:56] Art Bell:  
-On the first time caller line, you're on the air.
+On the first-time caller line, you're on the air.
 
 [01:41:59] Caller 11:  
 All right, I am a I am the chairman of Tri-State Militias.
@@ -1131,22 +1128,22 @@ You're the chairman of Tri-State Militias. All right, and
 Absolutely the largest networking group in America.
 
 [01:42:10] Art Bell:  
-And where are you located? I'm in New Mexico. In New Mexico, and chairman of Tri-State Militias. All right. Yeah,
+And where are you located? I'm in New Mexico. In New Mexico, and chairman of Tri-State Militias. All right.
 
 [01:42:17] Caller 11:  
-You had John Parsons ahead of my CIC on during the big flare-up over the idiots going to the border to defend it.
+Yeah, you had John Parsons, the head of my CIC, on during the big flare-up over the idiots going to the border to defend it.
 
 [01:42:23] Art Bell:  
 I remember that well. Yes.
 
 [01:42:29] Caller 11:  
-Okay. Okay.
+Okay.
 
 [01:42:29] Art Bell:  
-All righty. I want to
+Okay. All righty.
 
 [01:42:31] Caller 11:  
-Want to hit this. Hit it. You know, because of work restrictions, I've had to listen intermittently tonight.
+I want to hit this. Hit it. You know, because of work restrictions, I've had to listen intermittently tonight.
 
 [01:42:38] Art Bell:  
 All right.
@@ -1155,10 +1152,10 @@ All right.
 But the one thing that has to be understood is this.
 
 [01:42:42] Art Bell:  
-All right. Look, I'm going to have to ask you, head of the tri-state militias or not, to turn your radio off, please. Okay, hold
+All right. Look, I'm going to have to ask you, head of the Tri-State Militias or not, to turn your radio off, please.
 
 [01:42:48] Caller 11:  
-On. It's outside, actually.
+Okay, hold on. It's outside, actually.
 
 [01:42:50] Art Bell:  
 I'll wait. Hold on. All right. So this should be worthwhile. This is the the head of the tri-state militias, and we're going to find out which three states constitute the tri-state militias, and then we'll go from there, and we'll try and ask him his view of what's going on up near a place called Justice. All
@@ -2040,7 +2037,7 @@ They set up a township.
 The majority-
 
 [02:36:55] Caller 19 (David):  
-They set up a township. They formed the government sitting right there. If you look at the signs that have been on TV, the signs say Justice Township, USA.
+They set up a township. They formed the government sitting right there. If you look at the signs that have been on TV, the signs say Justus Township, USA.
 
 [02:37:05] Caller 18 (Charlie Liberal):  
 Who the-
@@ -2052,13 +2049,13 @@ They don't say it's not [unclear] no, no different country.
 You're telling me that the majority of the people of the state of Montana-
 
 [02:37:08] Caller 19 (David):  
-They say Justice Township, USA.
+They say Justus Township, USA.
 
 [02:37:11] Caller 18 (Charlie Liberal):  
 You're telling me that the majority of the people of the state of Montana want to kill their public officials. Is that what you're telling me?
 
 [02:37:16] Caller 19 (David):  
-I'm telling you those people on Justice Township have said that these people are violating the Constitution.
+I'm telling you those people on Justus Township have said that these people are violating the Constitution.
 
 [02:37:17] Caller 18 (Charlie Liberal):  
 I don't think so.
