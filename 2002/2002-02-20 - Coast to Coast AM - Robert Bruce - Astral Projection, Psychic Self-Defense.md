@@ -473,7 +473,7 @@ Yeah. Hello.
 Hi.
 
 [00:40:51] Caller 9:  
-Yeah. Hi. I just wanted to let you know. This is a kind of a prediction. I'm KFYI Phoenix, 550 News Talk Radio.
+Yeah. Hi. I just wanted to let you know. This is kind of a prediction. KFYI, Phoenix, 550 News Talk Radio.
 
 [00:41:00] Art Bell:  
 Yes, sir.
@@ -1334,7 +1334,7 @@ G'day, mate. You got through.
 Unbelievably, I've tried calling your show, Art, so many thousands of times and never get through. And tonight, just after one try, it was like very great. Art, I just wanted to say hello and wanted to say hi. So many times, listened to you for years, and I think your show is the best.
 
 [02:14:05] Art Bell:  
-Well, thank you. You obviously know each other.
+Oh, thank you. You obviously know each other.
 
 [02:14:07] Caller 11 (Zuffo):  
 Well, I bought Robert's book. I started studying this a couple years ago, and I started to follow him online.
@@ -1370,7 +1370,7 @@ That's very interesting. So, can you do that technique prior to the beginning of
 Yes, you can use it to begin the process.
 
 [02:16:18] Art Bell:  
-Oh, I have this feeling that we just lost Robert. Are you there, Robert? We just lost Robert. Well, that's what happens, I guess. In the course of a four-hour conversation, you're bound to lose it once between here and Australia. That's not a bad deal. Let's see if I can redial and we'll kind of connection. We had to actually redial a couple of times prior to the show because we were getting very very poor quality connections, and we finally got one that worked for at least a few hours. So I'm going to redial. I'm doing that as I'm speaking to you right now. A lot of numbers to dial here. It's very interesting. Let's see. Let's see if we can do this. Here we go. Well, I said here we go. Let me see. Are we really there? No. You know what? It looks like. Really, looks like this is a dead line. This is very interesting. I wonder what has happened. Let me try this way. Now we have that. All right. Let me try it that way then. Let me just punch up the line. No, I better not do it that way. Let me take up the handset. I see why it didn't work. I think this around the world stuff is kind of crazy, but interesting. Well, I bet we get some good phone bills. Let's see. Okay, let's try this again. Okay, try for a. Here we go.
+Oh, I have this feeling that we just lost Robert. Are you there, Robert? We just lost Robert. Well, that's what happens, I guess. In the course of a four-hour conversation, you're bound to lose it once between here and Australia. That's not a bad deal. Let's see if I can redial and what kind of connection. We had to actually redial a couple of times prior to the show because we were getting very very poor quality connections, and we finally got one that worked for at least a few hours. So I'm going to redial. I'm doing that as I'm speaking to you right now. A lot of numbers to dial here. It's very interesting. Let's see. Let's see if we can do this. Here we go. Well, I said here we go. Let me see. Are we really there? No. You know what? It looks like. Really, looks like this is a dead line. This is very interesting. I wonder what has happened. Let me try this way. Now we have that. All right. Let me try it that way then. Let me just punch up the line. No, I better not do it that way. Let me take up the handset. I see why it didn't work. I think this around the world stuff is kind of crazy, but interesting. Well, I bet we get some good phone bills. Let's see. Okay, let's try this again. Okay, try for a. Here we go.
 
 [02:18:14] Robert Bruce:  
 Hello.
