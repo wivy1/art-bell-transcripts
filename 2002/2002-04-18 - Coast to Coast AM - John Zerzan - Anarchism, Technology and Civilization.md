@@ -164,7 +164,7 @@ Well, it's going to be an interesting time, my friend. Thank you.
 Take care.
 
 [00:37:22] Art Bell:  
-Take care. We should really be doing both. I think in the short term, because of the time required to get to a good alternative fuel source, we have no choice, and we should explore ANWR. Have to almost. But boy, if we don't get moving, if we don't get moving, the gas frustrations of the '70s will look like child's play, and I mean child's play. And I don't know how many of you are old enough to remember long, gigantic lines at gas stations. Remember that? People fight, breaking out into fistfights. It was horrible. What went on across the country? That can happen today. Boom! Just like that. Just like that. All they have to do is cut us off. There's already trouble, you know, in Venezuela and Iraq with regard to oil, and so prices are beginning to spike now. You may have noticed, and they're talking, rumoring, three dollar and fifty cent gas by summer. That would be a horrendous blow to the economy. Horrendous. East of the Rockies, you're on the air. Hello.
+Take care. We should really be doing both. I think in the short term, because of the time required to get to a good alternative fuel source, we have no choice, and we should explore ANWR. Have to almost. But boy, if we don't get moving, if we don't get moving, the gas frustrations of the '70s will look like child's play, and I mean child's play. And I don't know how many of you are old enough to remember long, gigantic lines at gas stations. Remember that? People fight, breaking out into fistfights. It was horrible. What went on across the country? That can happen today. Boom! Just like that. Just like that. All they have to do is cut us off. There's already trouble, you know, in Venezuela and Iraq with regard to oil, and so prices are beginning to spike now. You may have noticed, and they're talking, rumoring, $3.50 gas by summer. That would be a horrendous blow to the economy. Horrendous. East of the Rockies, you're on the air. Hello.
 
 [00:38:33] Caller 3 (John):  
 Hey, Art. Good morning.
@@ -293,7 +293,7 @@ Clampers. Clampers, and their motto is "E Clampus Vitus." I'm not. I'm not jokin
 Everybody has a website. Well, except my guest coming up.
 
 [00:44:45] Caller 4 (Andrea):  
-Oh, our guests don't have a website.
+Oh, anarchists don't have a website.
 
 [00:44:47] Art Bell:  
 No. Oh. They don't. No. This is a fellow who sympathizes with Ted Kaczynski.
@@ -602,7 +602,7 @@ Ted is probably listening to you right now.
 I don't know if he has that good shot.
 
 [01:13:06] Art Bell:  
-He does. I'd say he's listening. I get you wouldn't believe the correspondence I get from prisoners. So they listen to me. Uh huh. Good. Now you believe that civilization has been a failure, and that the system is fast collapsing. On some points we may agree. I don't know about civilization being do you believe that? What is it about our system that you would grade if you were a teacher as a failure?
+He does. I'd say he's listening. I get you wouldn't believe the correspondence I get from prisoners. So they listen to me. Uh huh. Good. Now you believe that civilization has been a failure, and that the system is fast collapsing. On some points we may agree. I don't know about civilization being a failure. Why do you believe that? What is it about our system that you would grade if you were a teacher as a failure?
 
 [01:13:38] John Zerzan:  
 Well, where can you look that to not see the failure in my view? In other words, let's take the biosphere, the most obvious. How many hundreds of scientists are telling us that there are just decades left to the physical environment because of the global warming? I mean, as we know about the extinction of species, which is accelerating in the rate at which species are going extinct. We know about the dead zones in the oceans. Two weeks ago, part of the Antarctic ice shelf, the size of Rhode Island, disintegrated.
@@ -1361,7 +1361,7 @@ London.
 I'm going to Greece and Italy next month. Actually.
 
 [02:19:11] Art Bell:  
-Are you really? I'll tell you a common theme that you'll find in most places. Perhaps not in parts of Greece, but generally in Europe. Oh, the cities are clean. That you don't find the graffiti all over there. Such as they are, they have a great deal of mass transport compared to us. They're very interesting, clean environments. Did you notice?
+Are you really? I'll tell you a common theme that you'll find in most places. Perhaps not in parts of Greece, but generally in Europe. Oh, the cities are clean. That you don't find the graffiti all over their transportation systems, such as they are. They have a great deal of mass transport compared to us. They're very interesting, clean environments. Did you notice?
 
 [02:19:45] John Zerzan:  
 Well, yeah, there's certainly some urban differences and
@@ -1559,7 +1559,7 @@ But I would agree with you.
 They do. That is the code of the social order, whatever social order you have. The law is its language, its code. In other words, you know, it wouldn't do any good to just get rid of government. I mean, that's the classic anarchist thing: smash the state. You just get rid of government, but of course, if you don't change the social system, then you're not really helping anything because it's still going to give you all these problems. That's what gives you the problems.
 
 [02:43:49] Art Bell:  
-Well, in places, you know, there are examples on Earth of where they have smashed governments, and they end up with all these warring feuds that spring up, these little kingdoms that people create at a macro level, building eventually to another government. In other words, it seems like an inevitable evolutionary process. Even if you smash government, it's going to come back, like it or not.
+Well, in places, you know, there are examples on Earth of where they have smashed governments, and they end up with all these warring fiefdoms that spring up, these little kingdoms that people create at a macro level, building eventually to another government. In other words, it seems like an inevitable evolutionary process. Even if you smash government, it's going to come back, like it or not.
 
 [02:44:18] John Zerzan:  
 It has come back. That's right. It's not a very promising picture, but it just seems like when maybe when the worst of it is coming into view, when people consider what kind of a world, what kind of a society their children are going to have in just say five years, and you've got all of these things coming to pass, the fullness of civilization, in other words, then maybe then it maybe the scales fall from people's eyes, and they have to get rid of the whole thing if they want to, if we want to you know, have a chance at some freedom and health, and I think that's what's going on. I mean, look at what kind of a society, for example, is it that virtually no one can get through the day without some kind of drug or drugs, legal, illegal, whatever? Where kids now, I mean, it's not enough to give kids Ritalin. Now, you know, kids as young as two are taking these heavy antidepressants. There's tens of millions of people on antidepressants, adults. That is, you know, the teenage suicide rate has tripled in the last thirty years.
