@@ -1018,7 +1018,7 @@ There is, and at the same time, may I point out? Because I'm a pretty positive w
 [01:04:47] Art Bell:  
 Hold on to the positive part. We'll get to that right after the break. Bigger the disaster, the better. Hoping for a 25. What a 25 earthquake would be? It would be. Well, there would be no America, Europe, Japan, the Orient, all gone. African continent, everything would go underwater. You wouldn't be watching anything on CNN. Nothing, because they wouldn't be there, because there'd be no Atlanta. George Carlin is here, and we'll be right back.
 
-[01:06:27] Ross Mitchell:  
+[01:06:27] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:06:58] Art Bell:  
@@ -2497,7 +2497,7 @@ All right. Well. All right. How about the rest of you? If if if it's really comi
 [02:33:15] Art Bell:  
 You know, I used to really love this song and I still do, but but now when I hear it, all I can think of is five cent telephone calls.
 
-[02:33:28] Ross Mitchell:  
+[02:33:28] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, use the wildcard line at 1-775-727-1295 to reach Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:34:05] Art Bell:  
