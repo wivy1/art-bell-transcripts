@@ -531,10 +531,10 @@ Yes. This
 Is a case where this was documented. A networked and independent researcher there. This is a case that I received a couple of calls from some reporters who said, "Doctor, we're going to get you on this one." And I said, "Fine, do your research." I never heard from them again, which means that they confirmed the research.
 
 [00:41:48] Art Bell:  
-Yeah, that's right. I'm sure that's right. Or you would have. I
+Yeah, that's right. I'm sure that's right. Or you would have.
 
 [00:41:51] Bruce Goldberg:  
-Would believe you. I would be on hard copy.
+I would believe you. I would be on hard copy.
 
 [00:41:52] Art Bell:  
 You'd have been. That's right. The target of a lot of stuff. Listen, let me ask you. You mentioned that they thought this young girl was possessed.
