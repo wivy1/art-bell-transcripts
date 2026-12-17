@@ -2009,7 +2009,7 @@ You know, we don't know what happened to what you know as far as a nuclear react
 [02:04:22] Art Bell:  
 That really is weird.
 
-[02:04:25] Unknown Speaker 7:  
+[02:04:25] Art Bell:  
 Yeah.
 
 [02:04:27] Art Bell:  
@@ -2252,7 +2252,7 @@ The cat. You mean? That poor cat. It's that second one that gets me.
 [02:20:13] Caller 27 (Mark):  
 I know,
 
-[02:20:14] Unknown Speaker 8:  
+[02:20:14] Unknown Speaker 7:  
 Huh?
 
 [02:20:14] Art Bell:  
@@ -2436,7 +2436,7 @@ All of that might be. But I mean, if you're coming at this from the direction, I
 [02:25:55] Caller 29 (Tony):  
 Well, I also think it's
 
-[02:25:56] Unknown Speaker 9:  
+[02:25:56] Unknown Speaker 8:  
 Right.
 
 [02:25:57] Caller 29 (Tony):  
@@ -2591,7 +2591,7 @@ Here it goes, people. Here it goes.
 [02:33:12] Art Bell:  
 Supposed to be hell. It's from a rock band, which. I hear the flame.
 
-[02:33:20] Unknown Speaker 10:  
+[02:33:20] Unknown Speaker 9:  
 Yeah.
 
 [02:33:22] Art Bell:  
@@ -2663,7 +2663,7 @@ Uh huh.
 [02:36:27] Caller 32 (Frank):  
 Those are true.
 
-[02:36:28] Unknown Speaker 11:  
+[02:36:28] Unknown Speaker 10:  
 Huh.
 
 [02:36:29] Caller 32 (Frank):  
