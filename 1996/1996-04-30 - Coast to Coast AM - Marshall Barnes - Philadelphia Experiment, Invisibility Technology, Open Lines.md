@@ -487,10 +487,10 @@ And rumor over here is they were making nuclear torpedoes, which they tested in 
 No, the closest thing to that that I've heard is that they there was some kind of a nuclear accident that happened in Philadelphia, but that happened after the Philadelphia experiment supposedly happened. But the other thing I want to mention is the fact that Einstein-he may have visited the base that you're at, but his real base of operation was Princeton. That's what he and he would go from like that area over to Philadelphia, but he may have also been at where you you are too. I don't know. It's funny you say that because he used to teach at Caltech, which is right down the street. Why? Well, he he was his actual base of operations was Princeton.
 
 [00:46:39] Art Bell:  
-All
+All right.
 
 [00:46:39] Marshall Barnes:  
-Right. He had gone to Caltech. I mean, I can say, I mean, because I'm, you know, I can see him going back and forth. But I do know that his his actual base of operations was was in Princeton.
+He had gone to Caltech. I mean, I can say, I mean, because I'm, you know, I can see him going back and forth. But I do know that his his actual base of operations was was in Princeton.
 
 [00:46:49] Art Bell:  
 All right. It was said that there were dire warnings given by Tesla as this experiment continued. Do you believe that to be true?
