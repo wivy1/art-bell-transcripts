@@ -2111,7 +2111,7 @@ Yes. In fact, like I said, I'm the one that originally invented it, so it's a re
 Well, I certainly want one, but I don't I just don't have any advice give you. Listen, all I can say is stay tuned.
 
 [01:38:37] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. That's the Kingdom of Nye, N-Y-E. That Nye.
+Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. That's the Kingdom of Nye, N-Y-E. That Nye.
 
 [01:39:24] Art Bell:  
 Good morning, everybody. We're talking about secret societies. And anything else you want to talk about this night? Or put another way, we're rocking into the night in totally uncharted waters. We will be right back. Okay, Illuminati, Masons, Eastern Star people, dragons, snakes, and I'm not going to add those others. We await your call on my secret society line. You're on the air.
