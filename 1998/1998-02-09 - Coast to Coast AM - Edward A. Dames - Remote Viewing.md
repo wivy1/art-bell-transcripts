@@ -4,7 +4,7 @@
 **Guest:** Edward A. Dames  
 **Topic:** Remote Viewing  
 
-[00:00:15] Ross Mitchell:  
+[00:00:15] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [00:00:37] Art Bell:  
@@ -130,8 +130,8 @@ Yes, I have channels to the vice president. I have channels to the department.
 [00:20:56] Art Bell:  
 I figured that. All right, Ed Dames, stay right where you are. We're going to take a break here at the bottom of the hour. PSI TECH's Ed Dames. At one time, he was Major Dames and did this whole thing for the U.S. government. Finally, the CIA, and now a commercial operation. It is a remarkable thing to hear, and there's lots to hear about. So stay right where you are.
 
-[00:21:20] Ross Mitchell:  
-This is the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
+[00:21:20] Ross Mitchell (recording):  
+Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:22:31] Art Bell:  
 It is good morning, everybody. Ed Dames is my guest, Major Ed Dames, PSI TECH's Ed Dames, and he'll be back in a moment. By the way, again, on our website right now are the most remarkable daylight photographs of a UFO you'll ever see. These were captured in Mexico, actually Mexico City, and you can see this saucer. What else to call it? Moving actually behind a high rise over Mexico City. It is remarkable. It's from video. They're sequenced shots. You've got to see them at `www.artbell.com`. Look when it arrives. Once again, here is Major Ed Dames. Major, I asked you if you could call somebody. Said, "Oh yes, the vice president's office, for example." Were you to make a call like that, would you be taken seriously?
