@@ -473,22 +473,22 @@ From the city of the angels, sir.
 How you doing, Ed? You're actually here on the mainland, huh?
 
 [00:46:55] Ed Dames:  
-I just I leave in the morning to go back to the islands in Polynesia. I just finished a TRV training course, a basic course, in Los Angeles.
+I just... I leave in the morning to go back to the islands in Polynesia. I just finished a TRV training course, a basic course, in Los Angeles.
 
 [00:47:07] Art Bell:  
 In Los Angeles. So in other words, you taught a class of people sitting in front of you like you would in a class, right?
 
 [00:47:14] Ed Dames:  
-Actually, I only teach two students at the time. It's a very intensive training course, and it is a skills. It's like learning how to either bake a cake or fly an airplane. Two good analogies. And one instructor, two students.
+Actually, I only teach two students at a time. It's a very intensive training course, and it is a skill. It's like learning how to either bake a cake or fly an airplane. Two good analogies. And one instructor, two students.
 
 [00:47:28] Art Bell:  
 In what way is it like baking a cake, Ed?
 
 [00:47:31] Ed Dames:  
-In the following way, there's about nominally, I'd say, 400 things to learn in the basic course. And so, if one had never gone into a kitchen before, and one had signed up to take a baking course, and you had never seen a stove, ingredients, oven, or recipe book, that's what it's like. At the end of the week, you would know how to bake.
+In the following way. There's about, nominally, I'd say, 400 things to learn in the basic course. And so, if one had never gone into a kitchen before, and one had signed up to take a baking course, and you had never seen a stove, ingredients, oven, or recipe book, that's what it's like. At the end of the week, you would know how to bake.
 
 [00:47:52] Art Bell:  
-So, in some ways, as easy as baking a cake.
+So, in some ways, as easy as baking a cake?
 
 [00:47:55] Ed Dames:  
 Yes. In some ways, yes. Way to know.
@@ -515,16 +515,16 @@ It pops up in the basic course and in basic training. And I'm the director, as y
 So you can do that completely.
 
 [00:50:40] Ed Dames:  
-Absolutely, we have to go out the door.
+Absolutely. We have to.
 
 [00:50:42] Art Bell:  
-Out the door, probably crushing a couple of innocent students on the way, huh?
+It's out the door. Probably crushing a couple of innocent students on the way, huh?
 
 [00:50:45] Ed Dames:  
 Oh, you bet. It's a very humbling experience.
 
 [00:50:49] Art Bell:  
-It is. I've never dispensed totally with my ego, and so I don't know what that would feel like. I guess it would be humbling is probably the right word, huh?
+It is. I've never dispensed totally with my ego, and so I don't know what that would feel like. I guess it would be... humbling is probably the right word, huh?
 
 [00:50:58] Ed Dames:  
 It is, but it's only for forty-five minutes, so it doesn't hurt too much.
