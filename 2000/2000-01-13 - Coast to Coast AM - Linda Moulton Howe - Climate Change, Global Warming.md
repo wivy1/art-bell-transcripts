@@ -1842,10 +1842,10 @@ It's called Small Faces, Itchycoo Park.
 Ah, let's see, Itchycoo Park.
 
 [02:35:53] Caller 20:  
-By the Small Faces. It's a rock. Yeah, I
+By the Small Faces. It's a rock.
 
 [02:35:55] Art Bell:  
-Remember it well.
+Yeah, I remember it well.
 
 [02:35:56] Caller 20:  
 It doesn't have any phasing in it, but it has this real interesting flare drum effect.
