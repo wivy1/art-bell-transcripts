@@ -492,7 +492,7 @@ And how long was it before some general called you back to explain exactly what 
 Well, that was 40 years ago, and I'm still waiting.
 
 [00:35:39] Art Bell:  
-Phone hasn't rung yet.
+The phone hasn't rung yet?
 
 [00:35:40] Gordon Cooper:  
 Phone hasn't rung yet.
@@ -837,7 +837,7 @@ No, not really ice crystals, but my choice on it would have been meteors.
 Meteors.
 
 [00:55:34] Gordon Cooper:  
-Meteors. Because I saw thousands of meteors, meteorites, on Gemini Five in August during the high meteor shower time, and those certainly looked like meteors to me.
+Meteors. Because I saw thousands of meteors, meteorites, on Gemini 5 in August during the high meteor shower time, and those certainly looked like meteors to me.
 
 [00:55:49] Art Bell:  
 Okay.
