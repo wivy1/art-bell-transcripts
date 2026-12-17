@@ -4,10 +4,10 @@
 **Topics:** Open Lines, Chupacabras, Cloning  
 
 [00:00:25] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening and good morning across all these many prolific time zones, stretching all the way from the Tierra and Hawaiian island chains in the west, across this great land to the Caribbean, in the U.S. Virgin Islands, south into South America, north to the pole, worldwide on the ever-growing internet. You know, it doubles the internet about every three or four months. I wonder what it's going to become. Don't you? Good morning, everybody. This is Coast to Coast AM, and I'm Art Bell, and we're going to do open lines all night long. Tomorrow night. Tomorrow night really is going to be interesting. Now, it took me a long time, and the help of friends like Michael Lindemann, to find an appropriate guest on cloning. I do believe that this cloning story, true, and I have no reason to believe it is not, is the biggest news since the splitting of the atom. That's a non-trivial statement. And but the problem was, who do you get to discuss it? You want a person involved, obviously, in genetics. But there are other aspects. In other words, once you learn how scientifically, physically, it is accomplished, and that it is appropriate to imagine that humans will be cloned scientifically, then you need to be able to talk about the other aspects of it. For example, religious and ethical. Lo and behold, I've located Dr. Kevin FitzGerald at Loyola University, near Chicago, who is at the same time a geneticist, a Jesuit priest, and a bioethicist. Now, that's a combination that you'd more easily hit the lottery than find that, but I did. And so he'll be here tomorrow night, and we will ask him about all aspects of cloning. You know, from every point of view, and he's uniquely qualified, I do believe, to discuss it. So he'll be getting back from New York from doing a TV show, I think, in New York, but we've encouraged him to stay up late, and we'll find out what we can about cloning from somebody who really ought to know. In the news, as they say,
+From the high desert and the great American Southwest, I bid you all good evening and good morning across all these many prolific time zones, stretching all the way from the Tahitian and Hawaiian island chains in the west, across this great land to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, worldwide on the ever-growing internet. You know, it doubles the internet about every three or four months. I wonder what it's going to become. Don't you? Good morning, everybody. This is Coast to Coast AM, and I'm Art Bell, and we're going to do open lines all night long. Tomorrow night. Tomorrow night really is going to be interesting. Now, it took me a long time, and the help of friends like Michael Lindemann, to find an appropriate guest on cloning. I do believe that this cloning story, true, and I have no reason to believe it is not, is the biggest news since the splitting of the atom. That's a non-trivial statement. And but the problem was, who do you get to discuss it? You want a person involved, obviously, in genetics. But there are other aspects. In other words, once you learn how scientifically, physically, it is accomplished, and that it is appropriate to imagine that humans will be cloned scientifically, then you need to be able to talk about the other aspects of it. For example, religious and ethical. Lo and behold, I've located Dr. Kevin FitzGerald at Loyola University, near Chicago, who is at the same time a geneticist, a Jesuit priest, and a bioethicist. Now, that's a combination that you'd more easily hit the lottery than find that, but I did. And so he'll be here tomorrow night, and we will ask him about all aspects of cloning. You know, from every point of view, and he's uniquely qualified, I do believe, to discuss it. So he'll be getting back from New York from doing a TV show, I think, in New York, but we've encouraged him to stay up late, and we'll find out what we can about cloning from somebody who really ought to know. In the news, as they say,
 
 [00:03:14] Art Bell:  
-General Schwarzkopf, Norman, Iraqi War, Schwarzkopf, says he doubts that U.S. troops, apparently any U.S. troops, were ever exposed to Iraqi war gas. He testified in front of the Senate yesterday. That's remarkable. And by the way, about two thirds of the the records that were supposed to be kept on on on this kind of exposure, well, they're missing. Two thirds of the records are missing. Where could they have gone? I thought Rose Mary Woods was doing something else these days, but they're just missing, misplaced. Probably turn up on a desk in the White House somewhere. Our Attorney General looks as though she will not appoint a a special prosecutor to look into wrongdoing during campaign fundraising times. What a surprise! The Clinton administration appears poised to approve Mexico. Get this: approve Mexico as a wonderful drug-fighting partner. This follows the arrest of the Mexican drug czar. By the way, I said the Mexican drug czar for helping and protecting drug dealers in Mexico. I said the Mexican drug czar. You know, their version of McCaffrey in the pokey for druggy stuff. But we're going to certify Mexico as big drug-helping partner. Now I guess I've got to deal with this because radio stations are beginning to receive it. I had a call this morning from a radio station, one of my affiliates, in Las Vegas. As a matter of fact, asking, " Oh my God, is Art dead?" No, I'm not. And that was followed. I have had a million emails like this. For example, here's one I got earlier today from Scott. Subject in the subject line for the email: Deceased? Question mark. Hi Art. Rumor has it that you are dead. Is this true? If I don't hear from you, I'll have to assume it is a tragic loss. If you're not dead, thanks for your reply. I didn't answer him. So, I'm not dead, damn it. Now I may have felt a little close to it a couple times, a week ago or so when I had the flu, but somebody decided to write my death notice and distribute it widely across the internet. These things go very quickly across the internet, and they are recycled and recycled and recycled. And now that I'm apparently alive, because people have noticed I do seem to be back on the radio, there are messages now circling, circling around that it is not me. That it's some sort of electronic talking voice that Art Bell actually died. So, even faced with the apparent fact that I am here, those people that wrote my death, a press release. It was very official looking, by the way. Are now suggesting that I really am dead. They refuse to accept the apparent reality of my presence. Well. I am not dead. All right, a follow up on yesterday. Now, later in the show, you might have missed it. You might have missed it. There was news that a chupacabra has been captured, caught near San Antonio, Texas. Now, in order that the TV station not get inundated with calls as it has been, while I read the fax I got, I've got a contact in the newsroom there. Very nice fellow named Derek. Ah, Lord, enjoyed talking with you earlier today. Yes, I talked to Derek, and Derek is going to send me some video of this chupacabra, and I will of course snap a a still from it and put it on the website for you, and that's on the way by next day. You know me. Anyway, he wrote the following: " Aren't the Chupa story caused such a stir that I frankly would appreciate it if you didn't mention it? Did not mention on the air what station it's from because our staff spent a whole day answering phones from radio stations all across the country. So when you get the photos, just use my name only, which I will, Derek. Anyway, here's more info. We talked with a rancher again today, who says the photos were taken last November on his land near Poteet That's P-O-T-E-E-T, which is south of San Antonio. He says his ranch hands discovered the beast in a coyote trap, with two others very much like it nearby, jumping up and down. The two that were free ran into the brush. The ranch hand tried to free the creature, but it was snapping at him with its claws. He says it had eyes on the top of its head that moved nearly 360 degrees and followed him as he tried to get close to it, and also had a horn-a horn, folks-protruding from its mouth. He also says the others could jump high in the air, almost flying. In quotes, the ranch hand says the creature let out a loud screech when he continued to try to free it. Well, rather than risk his limbs, he backed off and visited the location three days later. Then found it dead in the trap. The ranch hand says that he also found two feet in diameter holes and tunnels around the area, which looked like the creatures had burrowed underground, much like a prairie dog. I asked what happened to the body, and he said some men in suits took it away. And he claims it's either in Austin or Houston. You should get the tape on Saturday. Says call me tomorrow if you want. So, very nice guy, Derek. He is shipping off a tape to me, and I will snappy a still from that, and of course get it up on the website for you. But the word is, they've got the body of a chupacabra, and they've got video of it. And soon I will have video of it. So make of that what you will. I'm curious, very, very curious, what it looks like. I'm sure you are too. Neat story. All right. “Art, the six o'clock news here in Nashville, WTN, of course, in Nashville on the CBS channel, just showed a sheep with a complete leg growing out of the top of its head. Oh my God! That was somewhere in Spain. I didn't catch exactly where the leg had a joint, and it was just flopping around as the sheep ran around. Now I've got a picture of a sheep on my website with eight legs. Now I ask you, I ask you, this was in Spain, okay? Is it not possible that the scientists that were doing the cloning experiments before they got this sheep that they've been showing to the world, perhaps had a few experiments that did not work out, you know, quite the way they wanted them to? Could that be my eight-legged sheep? bad as that was, the photograph of the eight legs-yuck. The prospect of a sheep with a leg growing out of the middle of its head is really gross. Weather news. Aloha, Art. A few days ago, you heard from a guy on the Big Island of Hawaii talking about hundred-mile-an-hour winds, actually eighty, hitting Hilo and ripping off roofs. Well, guess what? It's all true. Here is the newspaper article from Hilo, Associated Press. Hawaii County Civil Defense Administrator Harry Kim says he wouldn't be surprised if damage from Monday's windstorm tops $1 million. Wind gusts at times exceeded 100 miles per hour, according to forecasters. So, 100 mile an hour winds. Now, short of a hurricane, I said this the other night. I'm saying it again. Short of a hurricane, what the hell would do this? Continuing with weather news today, in the southernmost town on the island, actually southernmost in the U.S., that's N A A L E H U, Hawaii. I will not pronounce that. They had a pounding hailstorm. Read it again, hailstorm. So I'm not sure what's going on in Hawaii, but nothing good weather-wise. And then also news today on the Weather Channel that the jet stream apparently is coming down to, quoting them, very low levels. The winds throughout Ohio, Pennsylvania, and part of Michigan have been absolutely incredible. That's Mike in Michigan. He says maybe Ed Dames was right. Now I'm going to read you the the follow. Oh, by the way, in the Yakima newspaper, there was an article on Mel's hole entitled " The Whole Truth?" Question mark. Printed in the Yakima Herald-Republic, they interviewed me for that. If you want to, if you want to read it, we naturally have a link on our website right now. So the Mel's hole story, or would that be the the story of the hole that Mel said he had? All of that in in the Yakima Herald-Republic, and you'll see it on my website right now. So, from all over the world, you can jump up there and read that article. It is `www.artbell.com`. I received the following today: Art, a quick note to confirm the existence of Mel Waters Hole. A while back, my father-in-law told me a story about when he used to ride motorcycles years ago in the sagebrush around Ellensburg. We were discussing off-road racing and how, when they suddenly came upon unexpected obstacles at high speed, told me about riding along and having to jump quickly over a hole that appeared in front of them, eight to ten feet wide, So deep he could not see the bottom. The bottom couldn't be found by throwing rocks and listening for them to hit. Our local newspaper reported the military had taken over and barricaded the hole. That's Lance in Yakima. So there you've got it, or maybe it's my own story feeding back to me. But this sounds like it's older, so I don't know. Maybe there was a Mel's hole. I just don't know. But the news certainly is weird. There's yet another fact about a sheep with a leg coming out of its head. that's horrible, isn't it? Absolutely horrible. And I, I, I wonder if that's just not a bit of the first few sheep they experimented upon that they didn't show us.
+General Schwarzkopf, Norman, Iraqi War, Schwarzkopf, says he doubts that U.S. troops, apparently any U.S. troops, were ever exposed to Iraqi war gas. He testified in front of the Senate yesterday. That's remarkable. And by the way, about two thirds of the the records that were supposed to be kept on on on this kind of exposure, well, they're missing. Two thirds of the records are missing. Where could they have gone? I thought Rose Mary Woods was doing something else these days, but they're just missing, misplaced. Probably turn up on a desk in the White House somewhere. Our Attorney General looks as though she will not appoint a a special prosecutor to look into wrongdoing during campaign fundraising times. What a surprise! The Clinton administration appears poised to approve Mexico. Get this: approve Mexico as a wonderful drug-fighting partner. This follows the arrest of the Mexican drug czar. By the way, I said the Mexican drug czar for helping and protecting drug dealers in Mexico. I said the Mexican drug czar. You know, their version of McCaffrey in the pokey for druggy stuff. But we're going to certify Mexico as big drug-helping partner. Now I guess I've got to deal with this because radio stations are beginning to receive it. I had a call this morning from a radio station, one of my affiliates, in Las Vegas. As a matter of fact, asking, "Oh my God, is Art dead?" No, I'm not. And that was followed. I have had a million emails like this. For example, here's one I got earlier today from Scott. Subject in the subject line for the email: Deceased? Question mark. Hi Art. Rumor has it that you are dead. Is this true? If I don't hear from you, I'll have to assume it is a tragic loss. If you're not dead, thanks for your reply. I didn't answer him. So, I'm not dead, damn it. Now I may have felt a little close to it a couple times, a week ago or so when I had the flu, but somebody decided to write my death notice and distribute it widely across the internet. These things go very quickly across the internet, and they are recycled and recycled and recycled. And now that I'm apparently alive, because people have noticed I do seem to be back on the radio, there are messages now circling, circling around that it is not me. That it's some sort of electronic talking voice that Art Bell actually died. So, even faced with the apparent fact that I am here, those people that wrote my death, a press release. It was very official looking, by the way. Are now suggesting that I really am dead. They refuse to accept the apparent reality of my presence. Well. I am not dead. All right, a follow up on yesterday. Now, later in the show, you might have missed it. You might have missed it. There was news that a chupacabra has been captured, caught near San Antonio, Texas. Now, in order that the TV station not get inundated with calls as it has been, well, I'll read the fax I got. I've got a contact in the newsroom there. Very nice fellow named Derek. "Hello, Art. Enjoyed talking with you earlier today." Yes, I talked to Derek, and Derek is going to send me some video of this chupacabra, and I will of course snap a still from it and put it on the website for you, and that's on the way by next day. You know me. Anyway, he wrote the following: "Art, the Chupa story caused such a stir that I frankly would appreciate it if you didn't mention it... did not mention on the air what station it's from because our staff spent a whole day answering phones from radio stations all across the country. So when you get the photos, just use my name only," which I will, Derek. "Anyway, here's more info. We talked with a rancher again today, who says the photos were taken last November on his land near Poteet. That's P-O-T-E-E-T, which is south of San Antonio. He says his ranch hands discovered the beast in a coyote trap, with two others very much like it nearby, jumping up and down. The two that were free ran into the brush. The ranch hand tried to free the creature, but it was snapping at him with its claws. He says it had eyes on the top of its head that moved nearly 360 degrees and followed him as he tried to get close to it, and also had a horn," a horn, folks, "protruding from its mouth. He also says the others could jump high in the air, 'almost flying,'" in quotes. "The ranch hand says the creature let out a loud screech when he continued to try to free it. Well, rather than risk his limbs, he backed off and visited the location three days later. Then found it dead in the trap. The ranch hand says that he also found two feet in diameter holes and tunnels around the area, which looked like the creatures had burrowed underground, much like a prairie dog. I asked what happened to the body, and he said some men in suits took it away. And he claims it's either in Austin or Houston. You should get the tape on Saturday." Says, "Call me tomorrow if you want." So, very nice guy, Derek. He is shipping off a tape to me, and I will snap a still from that, and of course get it up on the website for you. But the word is, they've got the body of a chupacabra, and they've got video of it. And soon I will have video of it. So make of that what you will. I'm curious, very, very curious, what it looks like. I'm sure you are too. Neat story. All right. “Art, the six o'clock news here in Nashville, WTN, of course, in Nashville on the CBS channel, just showed a sheep with a complete leg growing out of the top of its head. Oh my God! That was somewhere in Spain. I didn't catch exactly where the leg had a joint, and it was just flopping around as the sheep ran around. Now I've got a picture of a sheep on my website with eight legs. Now I ask you, I ask you, this was in Spain, okay? Is it not possible that the scientists that were doing the cloning experiments before they got this sheep that they've been showing to the world, perhaps had a few experiments that did not work out, you know, quite the way they wanted them to? Could that be my eight-legged sheep? bad as that was, the photograph of the eight legs-yuck. The prospect of a sheep with a leg growing out of the middle of its head is really gross. Weather news. Aloha, Art. A few days ago, you heard from a guy on the Big Island of Hawaii talking about hundred-mile-an-hour winds, actually eighty, hitting Hilo and ripping off roofs. Well, guess what? It's all true. Here is the newspaper article from Hilo, Associated Press. Hawaii County Civil Defense Administrator Harry Kim says he wouldn't be surprised if damage from Monday's windstorm tops $1 million. Wind gusts at times exceeded 100 miles per hour, according to forecasters. So, 100 mile an hour winds. Now, short of a hurricane, I said this the other night. I'm saying it again. Short of a hurricane, what the hell would do this? Continuing with weather news today, in the southernmost town on the island, actually southernmost in the U.S., that's N A A L E H U, Hawaii. I will not pronounce that. They had a pounding hailstorm. Read it again, hailstorm. So I'm not sure what's going on in Hawaii, but nothing good weather-wise. And then also news today on the Weather Channel that the jet stream apparently is coming down to, quoting them, very low levels. The winds throughout Ohio, Pennsylvania, and part of Michigan have been absolutely incredible. That's Mike in Michigan. He says maybe Ed Dames was right. Now I'm going to read you the the follow. Oh, by the way, in the Yakima newspaper, there was an article on Mel's Hole entitled "The Whole Truth?" Question mark. Printed in the Yakima Herald-Republic, they interviewed me for that. If you want to read it, we naturally have a link on our website right now. So the Mel's Hole story, or would that be the story of the hole that Mel said he had? All of that in the Yakima Herald-Republic, and you'll see it on my website right now. So, from all over the world, you can jump up there and read that article. It is `www.artbell.com`. I received the following today: "Art, a quick note to confirm the existence of Mel Waters' Hole. A while back, my father-in-law told me a story about when he used to ride motorcycles years ago in the sagebrush around Ellensburg. We were discussing off-road racing and how, when they suddenly came upon unexpected obstacles at high speed, told me about riding along and having to jump quickly over a hole that appeared in front of them, 8 to 10 feet wide, so deep he could not see the bottom. The bottom couldn't be found by throwing rocks and listening for them to hit. Our local newspaper reported the military had taken over and barricaded the hole." That's Lance in Yakima. So there you've got it, or maybe it's my own story feeding back to me. But this sounds like it's older, so I don't know. Maybe there was a Mel's Hole. I just don't know. But the news certainly is weird. There's yet another fact about a sheep with a leg coming out of its head. that's horrible, isn't it? Absolutely horrible. And I, I, I wonder if that's just not a bit of the first few sheep they experimented upon that they didn't show us.
 
 [00:21:00] Art Bell:  
 Is there a special woman in your life? If so, then she could sure use a bit of extra help around the house. I'm sure. Absolutely fresh clones is the answer. See your woman's eyes light up when she receives the Magunga shipment of fresh clones in a large triangular crate. More clones than she's ever seen. At Absolutely Fresh Clones, all they grow are clones. As far as the eye can see, they are a clone farm in Southern California. And when you call, they go out and harvest fresh clones. They place a huge selection of the best clones in a large triangular crate, which is then FedExed to you at the very next opportunity. all this for $399.95, which includes shipping and handling. Absolutely fresh clones guarantees their clones will be the freshest and largest shipment of clones that you can get. Their clones, the best workers money can buy. If their clones don't perform to your expectations, return them for a full refund, no questions asked. So, what are you waiting for? Get your special someone out there, out of the house, away from work, and give her clones. Smart guys know that when she has free time, they benefit. Call twenty four hours a day, one eight hundred two clone. That's one eight hundred two clones. Ha ha. We'll probably be right back. This is CBC.
@@ -16,14 +16,14 @@ Is there a special woman in your life? If so, then she could sure use a bit of e
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:23:14] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell
 
 [00:23:48] Art Bell:  
-Here from the grave. I am. Come on, Art. You promised us an update on the Kramer case. So where is it? Well, now here's somebody who's not been listening. I gave you the update, and you weren't listening, were you? I, I've got a show coming up March sixth that will clear it all up if you listen. Ed Dames sent a fax, and this gets pretty serious, saying that Kramer is dead, and I've already informed Kathy of that. The specifics are going to be given to Kathy here on the program. So, Ed Ames and Kathy Kramer together March sixth, and I'm looking forward to that. And then there's some more stuff that may occur that night that I think you find interesting, no doubt, we'll keep it on. Twist his arm and make him stay. I just got this article from the Washington Post, and I swear to you, this is true. Title of the article is: Scientists have a hunch. Let me do it straight. Scientists have a hunch. Intuition makes sense. Now let's think about that. Scientists have a hunch. Intuition makes sense. Sub headline: Gut feelings linked to wise decision making. Rob Stein, Washington Post, Friday, Feb 28, 1997.
+Here from the grave, I am. "Come on, Art. You promised us an update on the Kramer case. So where is it?" Well, now here's somebody who's not been listening. I gave you the update, and you weren't listening, were you? I've got a show coming up March 6th that will clear it all up if you listen. Ed Dames sent a fax, and this gets pretty serious, saying that Taylor Kramer is dead, and I've already informed Kathy of that. The specifics are going to be given to Kathy here on the program. So, Ed Dames and Kathy Kramer together March 6th, and I'm looking forward to that. And then there's some more stuff that may occur that night that I think you'll find interesting. No doubt we'll keep Ed on. Twist his arm and make him stay. I just got this article from the Washington Post, and I swear to you, this is true. Title of the article is: "Scientists Have a Hunch." Let me do it straight. "Scientists Have a Hunch: Intuition Makes Sense." Now let's think about that. "Scientists Have a Hunch: Intuition Makes Sense." Subheadline: "Gut Feelings Linked to Wise Decision Making." Rob Stein, Washington Post, Friday, Feb 28, 1997.
 
 Neuroscientists yesterday reported compelling new evidence that intuition plays a crucial role in helping people make sensible decisions and clues to how gut feelings work in our brain. An unusual experiment that compared normal people to those with a very specific type of brain damage, as they gambled with cards, identified apparently a part of the brain that appears necessary for intuition to work.
 
-Now, what does that mean? Does that mean that those people who don't have intuition are brain damaged? sounds that way. Anyway, it's a long article, and you can read it at the Washington Post website, or you know, get a copy of the Washington Post. But anyway, that's it. Scientists have a hunch. Intuition makes sense. I love that headline. West of the Rockies, you're on the air. Good morning. Hello there. No, I didn't push the right button. I'm sorry. East of the Rockies, you're on the air. Good morning.
+Now, what does that mean? Does that mean that those people who don't have intuition are brain damaged? Sounds that way. Anyway, it's a long article, and you can read it at the Washington Post website, or you know, get a copy of the Washington Post. But anyway, that's it. "Scientists Have a Hunch: Intuition Makes Sense." I love that headline. West of the Rockies, you're on the air. Good morning. Hello there. No, I didn't push the right button. I'm sorry. East of the Rockies, you're on the air. Good morning.
 
 [00:26:44] Caller 1 (Brenda):  
 Good morning. Hi, this is Brenda calling from Lexington.
@@ -32,7 +32,7 @@ Good morning. Hi, this is Brenda calling from Lexington.
 Lexington, Kentucky. Hi, Brenda.
 
 [00:26:49] Caller 1 (Brenda):  
-Hi. I was watching the asteroid deadly impact piece on Wednesday night on NBC.
+Hi. I was watching the Asteroids: Deadly Impact piece on Wednesday night on NBC.
 
 [00:26:57] Art Bell:  
 Yes.
@@ -47,13 +47,13 @@ Yes.
 And I'm not going to get radio.
 
 [00:27:04] Art Bell:  
-Been a couple of three and a half point earthquakes in the Mammoth area.
+Been a couple of 3.5-point earthquakes in the Mammoth area.
 
 [00:27:08] Caller 1 (Brenda):  
-Yes, this I heard, and they said some of four point five one on Monday. I wonder if you heard anything on that.
+Yes, this I heard, and they said some of 4.5 one on Monday. I wonder if you heard anything on that.
 
 [00:27:14] Art Bell:  
-Yeah, yeah, absolutely. it just keeps cooking along. One of these days, kaboom.
+Yeah, yeah, absolutely. It just keeps cooking along. One of these days, kaboom.
 
 [00:27:20] Caller 1 (Brenda):  
 Yes, that'll be it.
@@ -62,10 +62,10 @@ Yes, that'll be it.
 And we're going to have a volcano.
 
 [00:27:23] Caller 1 (Brenda):  
-Yeah, they're saying there was like showing signs of awakening and stuff, and so you know, I was like, Ooh, I just wouldn't want to be out there. I enjoy your show, longtime listener, first time caller, and that's all I have to say.
+Yeah, they're saying there was like showing signs of awakening and stuff, and so you know, I was like, "Ooh, I just wouldn't want to be out there." I enjoy your show, longtime listener, first-time caller, and that's all I have to say.
 
 [00:27:35] Art Bell:  
-I thank you for the call. Wouldn't it be something to live in an area where gases were coming up out of the earth near you, and the the earth was constantly shaking. That's mammoths. And one of these days, there's going to be. They know it. Everybody knows it. There's going to be the birth of a volcano there. Everybody would be real surprised. Wildcard line, you're on the air. Hello.
+I thank you for the call. Wouldn't it be something to live in an area where gases were coming up out of the earth near you, and the earth was constantly shaking? That's Mammoth Lakes. And one of these days, there's going to be. They know it. Everybody knows it. There's going to be the birth of a volcano there. Everybody would be real surprised. Wild card line, you're on the air. Hello.
 
 [00:28:07] Caller 2:  
 How you doing, Art?
@@ -95,28 +95,28 @@ I don't know.
 Well, you you never really know. But I mean, even if it was true, it would be kind of neat to go up there and kind of spy in the military with some like night vision goggles and and you know kind of you know do our own thing.
 
 [00:28:34] Art Bell:  
-Well, look if you're if you're into kicks like that, oh, you know you know where Area 51 is.
+Well, look, if you're into kicks like that, oh, you know where Area 51 is.
 
 [00:28:39] Caller 2:  
-Yeah, I I know.
+Yeah, I know.
 
 [00:28:41] Art Bell:  
-Well, you can really get kicks up there, and it's not Route Sixty Six either.
+Well, you can really get kicks up there, and it's not Route 66 either.
 
 [00:28:45] Caller 2:  
-I know, I know. It's pretty interesting. We we don't have to go that far. We
+I know, I know. It's pretty interesting. We don't have to go that far. We...
 
 [00:28:48] Art Bell:  
-Oh no, well no, but by all means, I mean take your night vision up there and let me know how you do. You know when you get out, give me a call. Sure. Let me know how the food was. I I understand the county jail anyway.
+Oh no, well no, but by all means, I mean take your night vision up there and let me know how you do. You know when you get out, give me a call. Sure. Let me know how the food was. I understand the county jail anyway.
 
 [00:29:00] Caller 2:  
-But also, you know, if if it was possible, if if Mel, well, he's already sold out, right?
+But also, you know, if it was possible, if Mel, well, he's already sold out, right?
 
 [00:29:08] Art Bell:  
-Well, sold out is a pretty harsh phrase. There are some who have used that phrase after his fax of yesterday, he has leased away his rights. Let's put it that way.
+Well, "sold out" is a pretty harsh phrase. There are some who have used that phrase after his fax of yesterday. He has leased away his rights. Let's put it that way.
 
 [00:29:22] Caller 2:  
-But I was going to say, if if it did turn out to be true, another thing, an idea I came up with was to maybe build some tunnels and you know intersect the the hole, so to speak, kind of like.
+But I was going to say, if it did turn out to be true, another thing, an idea I came up with was to maybe build some tunnels and you know intersect the hole, so to speak, kind of like...
 
 [00:29:38] Art Bell:  
 That's going to get you into the same place as your night vision stuff.
@@ -134,10 +134,7 @@ Hey, you have a good one, and keep up the good work.
 Yep, thank you. Take care. Sure. You know where you're going if you do that. You don't mess around with the government and their hole. East of the Rockies, you're on the air. Good morning.
 
 [00:29:58] Caller 3 (Sandy):  
-Hi, my name is Sandy,
-
-[00:30:00] Caller 3 (Sandy):  
-And I'm from Minnesota.
+Hi, my name is Sandy, and I'm from Minnesota.
 
 [00:30:01] Art Bell:  
 Minnesota, Sandy. Yes.
@@ -149,19 +146,19 @@ And I was just listening to you this evening, and I was, I've been concerned lis
 My safety?
 
 [00:30:15] Caller 3 (Sandy):  
-Your safety. And when I heard, I've heard you talking about the, the news going through the internet that that you had died, and
+Your safety. And when I heard, I've heard you talking about the news going through the internet that you had died, and...
 
 [00:30:22] Art Bell:  
 Yeah. Wishful. It was really wishful thinking on somebody's part.
 
 [00:30:27] Caller 3 (Sandy):  
-Well, I was concerned, and and I was hoping that, I was sitting here one night listening to you, and I thought when when this meltdown occurred, I thought I wonder if the fire phones are, are bugged in some way, and of course I.
+Well, I was concerned, and I was hoping that, I was sitting here one night listening to you, and I thought when this meltdown occurred, I thought I wonder if the fire phones are bugged in some way, and of course I...
 
 [00:30:40] Art Bell:  
 I assume they are. I assume they are. Who cares?
 
 [00:30:44] Caller 3 (Sandy):  
-Who Really. I just want you to be safe, and I hope you have, you know, I hope you have security and all these things to protect yourself.
+Who... really, I just want you to be safe, and I hope you have, you know, I hope you have security and all these things to protect yourself.
 
 [00:30:52] Art Bell:  
 I have lots of things to do that with.
@@ -173,19 +170,19 @@ Oh, good. Okay.
 Yes.
 
 [00:30:57] Art Bell:  
-I appreciate your concern, but I'm not going to leave
+I appreciate your concern, but I'm not going to leave...
 
 [00:30:59] Caller 3 (Sandy):  
-Because I it was it's something that's been crossing my mind, and and I mentioned to my son. I think I'll call Art and tell him my concern. Maybe he won't want to talk about it, but I.
+Because I... it was... it's something that's been crossing my mind, and I mentioned to my son, "I think I'll call Art and tell him my concern." Maybe he won't want to talk about it, but I...
 
 [00:31:09] Art Bell:  
 No, I don't mind. I don't mind. I'll talk about anything.
 
 [00:31:12] Caller 3 (Sandy):  
-I know, and I love you, program. I've done this thing for a long time, and and and I shall continue to do so, and perhaps I'll call you again.
+I know, and I love your program. I've been listening for a long time, and I shall continue to do so, and perhaps I'll call you again.
 
 [00:31:20] Art Bell:  
-All right,
+All right, dear.
 
 [00:31:20] Caller 3 (Sandy):  
 Thank you.
@@ -196,7 +193,7 @@ Thank you so much.
 Take care. But it's really it's hard fighting a rumor. Have you ever tried to fight a rumor? It's a damnedest thing. Once it gets started, it takes on a life of its own. And whoever did this, I guess it's like a chain letter or something, you know. Somebody gets it. Oh my God, Art Bell's dead, and they start faxing it and emailing it around and blah blah blah. I've still got the thing somewhere here. They wanted to read it to me earlier. KXNT called and they wanted to read it to me. I said, No, I know. I've seen it. I've seen it. Anyway, maybe I didn't save it. That's too bad. You should always save your own death notice. Yeah, doesn't look like I have it. Oh well. Anyway, it it was very specific, you know, written almost sadly and very professionally, outlining my survivors and all those sorts of stuff. But I mean, even a week after I've been back on the air, I was only sick for a total what three days or something.
 
 [00:32:41] Art Bell:  
-Oh, people with too much time on their hands. First time caller line, you're on the air. Hi.
+Oh, people with too much time on their hands. First-time caller line, you're on the air. Hi.
 
 [00:32:47] Caller 4 (Bill):  
 Hi, Art. This is Bill, and I'm calling from Seattle.
@@ -205,25 +202,25 @@ Hi, Art. This is Bill, and I'm calling from Seattle.
 Hi, Bill.
 
 [00:32:51] Caller 4 (Bill):  
-That Mammoth Lake thing really just-I was just sort of reading while I was listening to you. That just totally shot me up. I mean, that's so interesting.
+That Mammoth Lake thing really just... I was just sort of reading while I was listening to you. That just totally shot me up. I mean, that's so interesting.
 
 [00:32:59] Art Bell:  
 Ah, it is, and when it does occur, everybody is going to be so shocked.
 
 [00:33:05] Caller 4 (Bill):  
-Well, Art, I really believe you should have somebody on your show-a scientist or something that really considers that as area of expertise.
+Well, Art, I really believe you should have somebody on your show, a scientist or something that really considers that his area of expertise.
 
 [00:33:12] Art Bell:  
-I've had them on. I mean, there's
+I've had them on. I mean, there's...
 
 [00:33:14] Caller 4 (Bill):  
-You've already had them on.
+You've already had them on?
 
 [00:33:15] Art Bell:  
 Yeah, sure. Look, there's going to be one day a volcano there.
 
 [00:33:19] Caller 4 (Bill):  
-Well,
+Well...
 
 [00:33:20] Art Bell:  
 It's going to go kaboom. It's going to go kaboom.
@@ -235,33 +232,31 @@ Yeah. The other thing is Mount Rainier. You know, it's number one on the list of
 Everybody lives with risk.
 
 [00:33:40] Caller 4 (Bill):  
-It's, but it's not risk. It's, it's, it's excitement to me.
+It's... but it's not risk. It's excitement to me.
 
 [00:33:43] Art Bell:  
 Really?
 
 [00:33:44] Caller 4 (Bill):  
-Yeah, because I mean.
+Yeah, because I mean...
 
 [00:33:45] Art Bell:  
-Oh, would you would wait? Really, would you like to actually live right at Mammoth? I mean, think how much excitement you have here! Wake up at two o'clock in the morning, you know, and hear a giant hissing sound, and now wake up, honey!
-
-Wow, this is really fun. Check it out! We're about to be blown twenty-five thousand feet into the air.
+Oh, would you... would... wait. Really, would you like to actually live right at Mammoth? I mean, think how much excitement you have here! Wake up at 2 o'clock in the morning, you know, and hear a giant hissing sound, and now "Wake up, honey! Wow, this is really fun. Check it out! We're about to be blown 25,000 feet into the air."
 
 [00:34:07] Caller 4 (Bill):  
 That's why you study it and find a good vantage point, perhaps a nearby mountain peak, and watch it. It's totally interesting.
 
 [00:34:16] Art Bell:  
-There was a totally interesting movie about time travelers. I don't know if you ever saw it, but they were tourists to disaster. In other words, in other words, they were not allowed to affect anything, though they could. but all they did was travel into time. Into they'd come like a day or two ahead of some terrible disaster, and they would they would you know like tourists they would watch it occur and then go on to to something else.
+There was a totally interesting movie about time travelers. I don't know if you ever saw it, but they were tourists to disaster. In other words, they were not allowed to affect anything, though they could. But all they did was travel into time. Into... they'd come like a day or two ahead of some terrible disaster, and they would, you know, like tourists, they would watch it occur and then go on to something else.
 
 [00:34:43] Caller 4 (Bill):  
 What was the name of it?
 
 [00:34:47] Art Bell:  
-Thanks. Now I can't remember it
+Thanks. Now I can't remember it.
 
 [00:34:50] Caller 4 (Bill):  
-Because I want to see it now. I mean,
+Because I want to see it now. I mean...
 
 [00:34:51] Art Bell:  
 All right, we'll get the name of it. Someone will remember.
@@ -270,13 +265,13 @@ All right, we'll get the name of it. Someone will remember.
 All right, Art.
 
 [00:34:55] Art Bell:  
-All right, get
+All right.
 
 [00:34:55] Caller 4 (Bill):  
-Somebody on the air about Mount Rainier. I want to hear about it.
+Get somebody on the air about Mount Rainier. I want to hear about it.
 
 [00:34:58] Art Bell:  
-All right, all right. I mean, what is it you want to hear? That it's going to blow up and decimate Tacoma. No more Tacoma. These are risks we live with. California earthquakes, where I am, earthquakes, volcanoes, hailstorms, jet streams coming down on deck with hundred mile an hour plus winds. You know, life is full of risk. So what does your intuition tell you? You going to die in bed? Are you going to get blown twenty thousand feet into the air by a volcano? Interesting. East of the Rockies, you're on the air. Good morning.
+All right, all right. I mean, what is it you want to hear? That it's going to blow up and decimate Tacoma? No more Tacoma? These are risks we live with. California earthquakes, where I am, earthquakes, volcanoes, hailstorms, jet streams coming down on deck with 100-mile-an-hour-plus winds. You know, life is full of risk. So what does your intuition tell you? You going to die in bed? Are you going to get blown 20,000 feet into the air by a volcano? Interesting. East of the Rockies, you're on the air. Good morning.
 
 [00:35:41] Caller 5 (James):  
 Hey Art, this is James in Lafayette, Indiana.
@@ -291,7 +286,7 @@ Hey, pretty good. I love your show.
 Thank you.
 
 [00:35:46] Caller 5 (James):  
-I wanted to ask you a question. Are you going to have Chuck Roberts on anymore? I read his book, The Medusa File. And
+I wanted to ask you a question. Are you going to have Chuck Roberts on anymore? I read his book, The Medusa File. And...
 
 [00:35:53] Art Bell:  
 I don't think I've ever had him on.
@@ -306,7 +301,7 @@ When did I have Chuck on?
 Or Craig Roberts? I'm sorry.
 
 [00:36:00] Art Bell:  
-Ah, different story. Yeah. y'all, Craig would be fun to have back.
+Ah, different story. Yeah. Y'all, Craig would be fun to have back.
 
 [00:36:05] Caller 5 (James):  
 Yeah, because I read his book, you know, that The Medusa File. It was out.
@@ -318,7 +313,7 @@ Right.
 Right. That's an excellent book.
 
 [00:36:11] Art Bell:  
-Well, he's he's a good guest, so sure, you know.
+Well, he's a good guest, so sure, you know.
 
 [00:36:14] Caller 5 (James):  
 Yeah, I'd like to have him on again.
@@ -330,7 +325,7 @@ All right. Okay.
 Love your show.
 
 [00:36:19] Art Bell:  
-Thank you. Thank you. Bye. Wildcard line, you're on the air. Good morning.
+Thank you. Thank you. Bye. Wild card line, you're on the air. Good morning.
 
 [00:36:25] Caller 6 (Derek):  
 Hey, how you doing?
