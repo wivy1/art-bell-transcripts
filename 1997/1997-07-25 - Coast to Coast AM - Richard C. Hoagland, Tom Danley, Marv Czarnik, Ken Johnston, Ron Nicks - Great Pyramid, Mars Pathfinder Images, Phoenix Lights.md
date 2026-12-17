@@ -1901,7 +1901,7 @@ Okay, first thing, Peter Smith should stop playing head games with us, all right
 Well, all right.
 
 [02:42:46] Richard C. Hoagland:  
-A friend of mine in Los Angeles, Linda, sent me a fax. He says at Planet Fest ' 97 there was something of interest said during the live from Mars feed. I had not been recording or even completely paying attention, and switched the recorder on only after the fact. This is what I remember. Peter Smith was being interviewed. Remember, he's the chief imaging guy.
+A friend of mine in Los Angeles, Linda, sent me a fax. He says at Planet Fest '97 there was something of interest said during the live from Mars feed. I had not been recording or even completely paying attention, and switched the recorder on only after the fact. This is what I remember. Peter Smith was being interviewed. Remember, he's the chief imaging guy.
 
 [02:43:08] Art Bell:  
 Yes.

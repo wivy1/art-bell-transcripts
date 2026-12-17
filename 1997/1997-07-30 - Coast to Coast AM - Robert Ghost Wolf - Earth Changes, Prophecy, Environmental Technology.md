@@ -1526,7 +1526,7 @@ Minister Benjamin Netanyahu says he's prepared to send troops into Palestinian a
 Ambassador Richard Holbrooke, who brokered the agreement that ended the Bosnian Civil War, will return to the Balkans next week to stress the need for all parties to stick to the accord. USA's John Decker has more.
 
 [03:56:27] Unknown Speaker 19:  
-A State Department announcement said that Richard Holbrooke will be part of an interagency mission led by Robert Gelbard, the administration's point man for the Balkans. The mission will visit Bosnia, Serbia, and Croatia. Holbrooke left government service in February of ' 96, but the administration has become increasingly anxious about the slow progress of implementing the Dayton Peace Agreement since it was signed in December of ' 95 in Paris. John Decker, USA Radio News, Washington.
+A State Department announcement said that Richard Holbrooke will be part of an interagency mission led by Robert Gelbard, the administration's point man for the Balkans. The mission will visit Bosnia, Serbia, and Croatia. Holbrooke left government service in February of '96, but the administration has become increasingly anxious about the slow progress of implementing the Dayton Peace Agreement since it was signed in December of '95 in Paris. John Decker, USA Radio News, Washington.
 
 [03:56:54] Unknown Speaker 3:  
 The White House disclosed yesterday that an Asian tycoon who gave the Democratic Party hundreds of thousands of laundered dollars visited the White House at least ten times from 1994 to 96. Senator Fred Thompson has responded by suspending his policy of cooperating with the White House concerning campaign fundraising. USA News.

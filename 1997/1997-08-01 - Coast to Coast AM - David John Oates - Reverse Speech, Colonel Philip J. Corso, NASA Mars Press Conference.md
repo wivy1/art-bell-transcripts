@@ -173,7 +173,7 @@ You'll love this one. They would tell them, and then they wouldn't be able to de
 I hear that one just fine.
 
 [00:16:15] David John Oates:  
-And I'm flashing back. I'm remembering, you know. And there was another very embarrassing incident back in the mid ' 90s when I was doing some of my public lectures. I used to get people up the front.
+And I'm flashing back. I'm remembering, you know. And there was another very embarrassing incident back in the mid '90s when I was doing some of my public lectures. I used to get people up the front.
 
 [00:16:28] Art Bell:  
 Well, just one second, David. Got to find a way to tell us what she said about you.

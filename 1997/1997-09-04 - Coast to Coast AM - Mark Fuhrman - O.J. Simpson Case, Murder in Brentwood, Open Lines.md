@@ -263,7 +263,7 @@ Well, that
 Takes its toll.
 
 [00:28:55] Art Bell:  
-There's been a change when you first went in ' 75 and even earlier than that. You know, if a guy was gonna down on his luck or something, he was gonna go knock over a Seven Eleven or a little store. I tell this story a lot because it's true. He'd walk in, stick a gun in the guy's face, say, "Give me your cash." The guy'd give him the cash, shaking, and he'd back out of the store, get in a getaway car, and take off. Today, it doesn't happen quite that way. He goes in with a gun, points it at the guy, demands the cash, gets the cash, and as an afterthought, puts a bullet in the guy's head. Life has cheapened.
+There's been a change when you first went in '75 and even earlier than that. You know, if a guy was gonna down on his luck or something, he was gonna go knock over a Seven Eleven or a little store. I tell this story a lot because it's true. He'd walk in, stick a gun in the guy's face, say, "Give me your cash." The guy'd give him the cash, shaking, and he'd back out of the store, get in a getaway car, and take off. Today, it doesn't happen quite that way. He goes in with a gun, points it at the guy, demands the cash, gets the cash, and as an afterthought, puts a bullet in the guy's head. Life has cheapened.
 
 [00:29:31] Mark Fuhrman:  
 It has cheapened, and I'm not going to blame it on anything, but I'm going to tell you the one thing that that I see in 20 years on the police force, from 75 to 95, I think that I could safely say to date, I saw the biggest change in law enforcement, at least in the city of Los Angeles, and a lot of things contributed to that, and I think one is the media. You know, the movie The Wild Bunch. I think that came out in about seventy-five, seventy-six, seventy-seven.
@@ -2060,7 +2060,7 @@ Yeah, but I think if we all did like a concentrated thing, say like at the, you 
 It's worth a try.
 
 [03:42:28] Caller 14 (Jay):  
-Sure, and the third thing you keep saying about Scallion. I am positive, Art, that that he had said in his last show with you, it was the he had said that that if the three part scenario does not come true. Regardless, by the end of ' 96, that California is going to be devastated, and that the quakes are going to happen.
+Sure, and the third thing you keep saying about Scallion. I am positive, Art, that that he had said in his last show with you, it was the he had said that that if the three part scenario does not come true. Regardless, by the end of '96, that California is going to be devastated, and that the quakes are going to happen.
 
 [03:42:54] Art Bell:  
 Now, see, I don't remember that. I remember him saying that. No, again and again, he said the cycle has to complete.
@@ -2072,7 +2072,7 @@ No, he did.
 And we, at the time that I talked to him, we were two-thirds of the way through that cycle. Do you remember that?
 
 [03:43:09] Caller 14 (Jay):  
-Yes, but I'm telling you, Art, go go back and check the tape. He did say that. He said if it doesn't complete that, regardless by the end of ' 96, he had said that that you know the earthquakes are going to come in Southern California and the mass exodus is going to happen.
+Yes, but I'm telling you, Art, go go back and check the tape. He did say that. He said if it doesn't complete that, regardless by the end of '96, he had said that that you know the earthquakes are going to come in Southern California and the mass exodus is going to happen.
 
 [03:43:24] Art Bell:  
 Okay, I'm we're in disagreement, but that's the way it is. I'll see if I can get hold of a tape.

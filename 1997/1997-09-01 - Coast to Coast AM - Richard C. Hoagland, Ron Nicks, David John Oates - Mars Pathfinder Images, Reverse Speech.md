@@ -1187,7 +1187,7 @@ Yes.
 All right. So, well, TV is not a bad place to start, depending on which image you're looking at.
 
 [01:40:20] Richard C. Hoagland:  
-But you had to be there at the very beginning, the first night when NASA made the mistake, and we can talk about whether it was a mistake or it was carefully planned by some within the agency of basically trying to prove us wrong. Remember during Mars Observer how I made a huge fuss about the fact that after thirty some years of doing this, NASA was not going to in ' 93 give us live images.
+But you had to be there at the very beginning, the first night when NASA made the mistake, and we can talk about whether it was a mistake or it was carefully planned by some within the agency of basically trying to prove us wrong. Remember during Mars Observer how I made a huge fuss about the fact that after thirty some years of doing this, NASA was not going to in '93 give us live images.
 
 [01:40:44] Art Bell:  
 Yes.

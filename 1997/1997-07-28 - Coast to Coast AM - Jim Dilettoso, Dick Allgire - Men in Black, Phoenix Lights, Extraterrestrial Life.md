@@ -1931,7 +1931,7 @@ Yes. And he said, "You'll be contacted." And I said, "Well, you've got to be jok
 So you think you're dealing with the government?
 
 [02:00:02] Jim Dilettoso:  
-I think about that a lot. I deal with the government every day. I deal with DARPA. I deal with the Army. I deal with contractors of the government, such as TRW. Yep. And there are so many stratas and layers of the government, and when we would diagram those out, we would come to the conclusion that the octopus and the arm and the Council on Foreign Relations and the Trilateral Commission are themselves changing. At the same time, that all agencies of the government now have people who grew up in the ' 60s Who are in positions of authority?
+I think about that a lot. I deal with the government every day. I deal with DARPA. I deal with the Army. I deal with contractors of the government, such as TRW. Yep. And there are so many stratas and layers of the government, and when we would diagram those out, we would come to the conclusion that the octopus and the arm and the Council on Foreign Relations and the Trilateral Commission are themselves changing. At the same time, that all agencies of the government now have people who grew up in the '60s Who are in positions of authority?
 
 [02:00:48] Art Bell:  
 So you were dealing with somebody of a this group was representing some sort of official organization of some kind.
