@@ -1730,13 +1730,13 @@ Could be, but again, the easy answer is we're in a machine now. We seem to have 
 I think I mentioned to you that Seth Shostak from SETI said the most likely encounter we human beings will have, if we have one, if we are contacted, the most likely scenario is we will be contacted by machines.
 
 [01:43:45] Bart Kosko:  
-Correct. There's a real simple reason why information is the cheapest thing to transmit. Matter is very expensive, and so we'll likely find some information beam or something that encapsulate that can create that. The robot probe. We're already doing that ourselves on other planets. But if someone has a million year start on us, you would think that they'd be doing that to great extent.
+Correct. And there's a real simple reason why: information is the cheapest thing to transmit. Matter is very expensive. And so we'll likely find some information beam or something that encapsulates that and can create that, the robot probe. We're already doing that ourselves on other planets. But if someone has a million-year start on us, you would think that they'd be doing that to a great extent.
 
 [01:44:02] Art Bell:  
-Would it be the eventual societal evolution of any planet that manages to survive to essentially become machines from biological to move to the machine? You know,
+Would it be the eventual societal evolution of any planet that manages to survive to essentially become machines from biological to move to the machine?
 
 [01:44:15] Bart Kosko:  
-I think that's right. If you go back and read the book, 2001, not the movie, but the book, they try to.
+You know, I think that's right. If you go back and read the book *2001*, not the movie, but the book, they try to...
 
 [01:44:19] Art Bell:  
 Oh, wasn't that a great book?
@@ -1751,13 +1751,13 @@ Hold on, we'll pick up on that when we get back. We're at break time here. I'm A
 You know, there may be some rides that you may not want to take, or you may want to think about for a while. Not Professor Kosko; he's already decided he's going to be taking that trip. I'm Art Bell. We'll be right back. Professor, I believe you said something about 2001.
 
 [01:46:48] Bart Kosko:  
-Correct. You ask what's next in the biggest picture. If you think about the end of the book *2001*, not the movie… Stanley Kubrick tried to capture this with that wonderful display, psychedelic display of colors at the end. If you read the book, you see Arthur Clarke was talking about becoming information, becoming your own thought, really capturing the idea of that great German philosopher Arthur Schopenhauer, who said, "The world is my idea of it," and ultimately mingling with space and time itself, and to weave yourself into the very fabric of the universe. And there's a lot of reasons for that. There's a relationship, as we know, between matter and energy. We're also discovering relationships between energy and information.
+Correct. You ask what's next in the biggest picture. If you think about the end of the book *2001*, not the movie… Stanley Kubrick tried to capture this with that wonderful display, a psychedelic display of colors at the end. If you read the book, you see Arthur Clarke was talking about becoming information, becoming your own thought, really capturing the idea of that great German philosopher Arthur Schopenhauer, who said, "The world is my idea of it," and ultimately mingling with space and time itself, and to weave yourself into the very fabric of the universe. And there's a lot of reasons for that. There's a relationship, as we know, between matter and energy. We're also discovering relationships between energy and information.
 
 [01:47:25] Art Bell:  
 I rather fancied at the end of the book that he, in essence, became a god. I guess that'd be another way to put it.
 
 [01:47:33] Bart Kosko:  
-To, in terms of how we would define God, I think that's absolutely right.
+To... in terms of how we would define a god, I think that's absolutely right.
 
 [01:47:36] Art Bell:  
 Yes.
