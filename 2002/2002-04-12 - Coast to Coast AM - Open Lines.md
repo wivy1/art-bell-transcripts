@@ -2702,13 +2702,19 @@ He had to sell it. Okay. So anyway, the lady in the house, she had her two child
 Okay, what you're talking about is a living ghost, and there is increasing evidence of living ghosts of people who have become so attached to a physical place during their lifetime, even if it still is going on, that their essence remains in that house in a way that we might perceive as a ghost or an entity, even though they still live. Now, that throws kind of a big kink in a lot of, you know, what we the traditional thoughts about ghosts, and about life and death and the nature of life and consciousness itself. You know, this throws a whole lot of kinks into it. Interesting. First time caller line, you're on the air.
 
 [02:14:31] Caller 25 (Jimmy):  
-Hello, Art. Hello. This is Jimmy from Benton, Arkansas.
+Hello, Art.
+
+[02:14:32] Art Bell:  
+Hello.
+
+[02:14:32] Caller 25 (Jimmy):  
+This is Jimmy from Benton, Arkansas.
 
 [02:14:34] Art Bell:  
 Yes, Jimmy.
 
 [02:14:36] Caller 25 (Jimmy):  
-To you on KARN out of Little Rock.
+Listening to you on KARN out of Little Rock.
 
 [02:14:38] Art Bell:  
 Yes, sir.
