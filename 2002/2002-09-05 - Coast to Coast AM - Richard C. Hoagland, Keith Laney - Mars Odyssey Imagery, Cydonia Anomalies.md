@@ -218,7 +218,7 @@ According to, and this is going to really blow people's minds. According to an i
 Yes.
 
 [00:14:13] Richard C. Hoagland:  
-The device that is actually doing profile was up until the news from broke a few months ago, doing profiling around Mars.
+The device that is actually doing profile was up until the instrument broke a few months ago, doing profiling around Mars.
 
 [00:14:19] Art Bell:  
 Yes.
@@ -1007,7 +1007,7 @@ No, because let me tell you how we did this, and it's the steps, it's the proces
 A minute, yeah.
 
 [00:40:44] Richard C. Hoagland:  
-All right, we will say that from when we get Keith Laney on, who we're going to go to at the top of the hour, who is the guy who actually got this image, works with the Mars Orbit Program at NASA Ames, has become a real damn good friend in the last month because we have literally done this day and night by phone and email. We have never met. We have simply shared a love for the truth and what's really out there, and it's due to Mr. Laney and his persistence in learning how to work with this data, Art, because he prepared the data. All I'm doing is interpreting what we're seeing. It's Keith Laney's data you are looking at right now.
+All right, we will save that for when we get Keith Laney on, who we're going to go to at the top of the hour, who is the guy who actually got this image, works with the Mars Orbit Program at NASA Ames, has become a real damn good friend in the last month because we have literally done this day and night by phone and email. We have never met. We have simply shared a love for the truth and what's really out there, and it's due to Mr. Laney and his persistence in learning how to work with this data, Art, because he prepared the data. All I'm doing is interpreting what we're seeing. It's Keith Laney's data you are looking at right now.
 
 [00:41:21] Art Bell:  
 All right, hold on, Richard. Stay right there. That's exactly who we're going to bring up in the next hours. Keith Laney, and he's going to tell us about this photograph. He works, contracts for NASA, and we'll explain exactly who he is. Oh, this second photograph. Huh? This will put a chill down your spine. It absolutely will. It's like looking at the LA suburbs at night minus the lights on in the houses. That's how serious it is. I'm Art Bell from the High Desert. This is Coast to Coast AM.
@@ -1157,13 +1157,13 @@ On the right, you see another color version. If you look at the very top, you'll
 I see it. Yeah, I can see the overlay. Right.
 
 [00:49:08] Richard C. Hoagland:  
-And when you do that, L.A. pops out. That's all we did. That's make those buildings appear. Now let me go back to the number two image for a second.
+And when you do that, L.A. pops out. That's all we did to make those buildings appear. Now let me go back to the number two image for a second.
 
 [00:49:22] Art Bell:  
 All right.
 
 [00:49:23] Richard C. Hoagland:  
-The key question I've had from the beginning, in fact, I was the one that basically said at some point, guys, don't think we're looking at noise. I think we're looking at real structures down there. They all kicked in, screamed, said, "Oh, come on!"
+The key question I've had from the beginning, in fact, I was the one that basically said at some point, "Guys, I don't think we're looking at noise. I think we're looking at real structures down there." They all kicked in, screamed, said, "Oh, come on!"
 
 [00:49:36] Art Bell:  
 No, it doesn't look like noise, Richard.
@@ -3122,7 +3122,7 @@ Oh, sure. And Keith.
 Well, now there's the problem. The minute I start putting three people on, I get this weird echo. So I wanted to give Keith an opportunity to sort of round out between now and the bottom of the hour. Anything you want to say, Keith? I mean, you're in the middle of this, obviously, because the images came to you. And at what point did you contact Richard?
 
 [02:21:12] Keith Laney:  
-After I had processed a few of them and asked about the blocks, and not got not gotten a satisfactory explanation, and went and did a little bit of further, you know, review into it, I decided, well, let me send this to Richard and see what he thinks about it. And
+After I had processed a few of them and asked about the blocks, and not gotten a satisfactory explanation, and went and did a little bit of further, you know, review into it, I decided, well, let me send this to Richard and see what he thinks about it. And
 
 [02:21:27] Art Bell:  
 Had you been in communication with Richard prior?
