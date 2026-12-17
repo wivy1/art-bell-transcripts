@@ -4261,4 +4261,4 @@ We'll do that tomorrow night. First time caller line. You're on the air.
 Good night, America.
 
 [02:45:57] Art Bell:  
-Yep. All right. I guess that does it. He did it. Wherever he was from, he did it. And so I want to thank you all. It has been a sort of an enjoyable, fun evening. We'll be back tomorrow morning with you never know what. In fact, you never know what we're going to do here. So thank you all. Happy birthday, America, and good night, America from the high desert. Indeed, good night, America.
+Yep. All right. I guess that does it. He did it. Wherever he was from, he did it. And so I want to thank you all. It has been sort of an enjoyable, fun evening. We'll be back tomorrow morning with you never know what. In fact, you never know what we're going to do here. So thank you all. Happy birthday, America, and good night, America from the high desert. Indeed, good night, America.
