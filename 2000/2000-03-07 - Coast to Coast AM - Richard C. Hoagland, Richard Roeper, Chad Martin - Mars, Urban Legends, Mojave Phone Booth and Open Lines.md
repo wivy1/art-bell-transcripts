@@ -227,7 +227,7 @@ All right, but here's where it gets really, really, really weird, folks. David J
 Which has been seen by several people who have contacted me on Sci-Fi, on the Learning Channel, and a couple other places.
 
 [00:14:59] Art Bell:  
-All let me read this to the audience. Say it'll blow their mind. It's an email to Richard. It says Richard, here's the verbatim transcript of the new M2M trailer. In authoritative voiceover, “For 25 years, the government has concealed evidence of a life-like formation on Mars.” Then a wide shot of Mars, and a close-up of Cydonia. Then extreme close-up of face. And it goes on: “On March 10th, the conspiracy will be exposed.” Dialogue from film: “It's the face. It's real. Somebody put that thing there, and it's not us.” Then the voiceover continues, but some secrets should never be uncovered. A faithful rendering of that email?
+All right, let me read this to the audience. Say it'll blow their mind. It's an email to Richard. It says Richard, here's the verbatim transcript of the new M2M trailer. In authoritative voiceover, “For 25 years, the government has concealed evidence of a life-like formation on Mars.” Then a wide shot of Mars, and a close-up of Cydonia. Then extreme close-up of face. And it goes on: “On March 10th, the conspiracy will be exposed.” Dialogue from film: “It's the face. It's real. Somebody put that thing there, and it's not us.” Then the voiceover continues, but some secrets should never be uncovered. A faithful rendering of that email?
 
 [00:15:56] Richard C. Hoagland:  
 Precise. Now the key thing is here: the images that accompany this are not the made-up face that De Palma has in the film,
@@ -293,9 +293,9 @@ I have a request of my audience coming up in a moment. Stay right there, Richard
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
 
 [00:19:31] Art Bell:  
-Well, good morning, everybody. Richard C. Hoagland is here. We're talking about Mission to Mars now. Once again, I need your help, and here's how I need it. If any of you have this new Mission to Mars trailer on tape, videotape, or you can tape it, turn it into an MPEG-3 file and send it to me in email. You'll never know how much I would appreciate that. I'm Art Bell at `mindspring.com`, and I need a copy of this quickly. Consider, consider what's on on this trailer, in authoritative voiceover. Now, ask yourself as I read this: Would NASA approve this? “For 25 years, the government has concealed evidence of a life-like formation on Mars.” Script approval? Then wide shot of Mars, and then a close-up of the real face on Cydonia. Cydonia. Now you you think about it. You think they would have approved that one? You know the way NASA has been about face on Mars, right? So there are two trailers out there, and I need a copy of this trailer from somebody in the audience. As soon as in a moment, we'll discuss if true what this might mean.
+Well, good morning, everybody. Richard C. Hoagland is here. We're talking about Mission to Mars now. Once again, I need your help, and here's how I need it. If any of you have this new Mission to Mars trailer on tape, videotape, or you can tape it, turn it into an MPEG-3 file and send it to me in email. You'll never know how much I would appreciate that. I'm Art Bell at `mindspring.com`, and I need a copy of this quickly. Consider, consider what's on on this trailer, in authoritative voiceover. Now, ask yourself as I read this: Would NASA approve this? “For 25 years, the government has concealed evidence of a life-like formation on Mars.” Script approval? Then wide shot of Mars, and then a close-up of the real face on Cydonia. Cydonia. Now you you think about it. You think they would have approved that one? You know the way NASA has been about face on Mars, right? So there are two trailers out there, and I need a copy of this trailer from somebody in the audience. As soon as possible. In a moment, we'll discuss if true what this might mean.
 
-All right, now let's think about this. If this trailer is as stated, what might this mean to me? It might mean the following: Touchstone slash Disney is screwing with us all for promotional purposes, and myself and Richard, in particular. It could mean that. It could mean Mr. De Palma is screwing with NASA, which of course would mean that he would have burned his bridges forever with NASA, something you wouldn't think he would do. And that's all I can think it would mean. I mean, either there's some giant promotional brouhaha doing with this second trailer, and it's really aimed at stirring up controversy, which it sure is doing, or and and and ticking off Richard myself, or De Palma has tipped off, really tipped off NASA, and I've not heard any comment from NASA yet, but you just know if it's a real face at Cydonia, either in the trailer or the movie, they're going to be really really pissed. What what have I missed here, Richard?
+All right, now let's think about this. If this trailer is as stated, what might this mean to me? It might mean the following: Touchstone slash Disney is screwing with us all for promotional purposes, and myself and Richard, in particular. It could mean that. It could mean Mr. De Palma is screwing with NASA, which of course would mean that he would have burned his bridges forever with NASA, something you wouldn't think he would do. And that's all I can think it would mean. I mean, either there's some giant promotional brouhaha doing with this second trailer, and it's really aimed at stirring up controversy, which it sure is doing, or and and and ticking off Richard myself, or De Palma has ticked off, really ticked off NASA, and I've not heard any comment from NASA yet, but you just know if it's a real face at Cydonia, either in the trailer or the movie, they're going to be really really pissed. What what have I missed here, Richard?
 
 [00:22:19] Richard C. Hoagland:  
 Even more so because remember that line in the film says it sets up the conspiracy for 25 years. The government absolutely has kept you in the dark, and then it says on March 10th the conspiracy will be exposed.
@@ -376,7 +376,7 @@ This afternoon, this afternoon again, David got confirmation from Disney. This i
 Yeah, but Richard, Richard, that might be the reason for the second trailer. That might be the only reason for the second trailer.
 
 [00:25:12] Richard C. Hoagland:  
-Yeah, but you can't legally have an agency on board and then turn around and stab them in the back. There are relationships. There are actual contractual…
+Yeah, but you can't legally have an agency on board and then turn around and stab them in the back. There are relationships. There are actual contractual relationships.
 
 [00:25:23] Art Bell:  
 Oh, I understand.
@@ -487,7 +487,7 @@ This this trailer will have 25 years of government cover up. Got it.
 And it has the colorized versions of Cydonia, very close to what we have from Carlotto, in our on our website as part of our review of Mission to Mars, I mean this is pretty interesting to say the least.
 
 [00:29:24] Art Bell:  
-Well, I can imagine Richard, the people in the studio sitting there saying, “Look, let's get another trailer out there. Let's make this one a little different, and it's going to just drive them out of their minds. And as part of it, we'll have De Palma not say anything for a while, and the controversy will go nuts on the Art Bell show.” Because that's exactly what's happening. So what better way to get people into the theater?
+Well, I can imagine Richard, the people in the studio sitting there and saying, “Look, let's get another trailer out there. Let's make this one a little different, and it's going to just drive them out of their minds. And as part of it, we'll have De Palma not say anything for a while, and the controversy will go nuts on the Art Bell show.” Because that's exactly what's happening. So what better way to get people into the theater?
 
 [00:29:55] Richard C. Hoagland:  
 Given that we already know some of the interesting things that are touched on in the film, the story notwithstanding the characters and their reaction and all that, we know they deal with the Martians as the progenitors of humankind.
@@ -595,7 +595,7 @@ I don't know. The whole thing is really intriguing, which is probably exactly wh
 Well, you know, if ever the comment was appropriate, it's certainly now. Stay tuned.
 
 [00:35:46] Art Bell:  
-Stay tuned. Right, Richard. One last quick question. It's got to be quick. We got those rotten stinking pictures of the face on Mars that in no way resembled the pictures, the original Viking photos. Since then, we've had a zillion really good pictures of Mars taken,
+Stay tuned. Right, Richard. One last quick question, and it's got to be quick. We got those rotten stinking pictures of the face on Mars that in no way resembled the pictures, the original Viking photos. Since then, we've had a zillion really good pictures of Mars taken,
 
 [00:36:06] Richard C. Hoagland:  
 Stunning,
