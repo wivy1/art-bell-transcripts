@@ -1500,5 +1500,5 @@ Thank you, Mike.
 [01:47:15] Art Bell:  
 There he is, Don Berliner, aviation science writer, and yet another guest from the Bigelow Foundation and Area 2000. Good evening.
 
-[01:48:04] Unknown Speaker 1:  
+[01:48:04] Area 2000 closing sponsor credit:  
 The preceding program was sponsored by the Bigelow Foundation.
