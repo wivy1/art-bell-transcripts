@@ -952,10 +952,10 @@ Just can't win, yeah. Please guide me, oh why? Can I
 [01:06:35] Unknown Speaker 3:  
 Get healed? I got a
 
-[01:06:39] Unknown Speaker 2:  
+[01:06:39] The Flirtations (recording):  
 Lot of those heartaches. I
 
-[01:06:45] Unknown Speaker 4:  
+[01:06:45] The Flirtations (recording):  
 Got a lot of those tear
 
 [01:06:56] Ross Mitchell (recording):  
@@ -1672,7 +1672,7 @@ Totally. And so the next morning, Tehran's gone, and somebody says, "George, I'm
 [01:59:09] Art Bell:  
 Well, look, if it was Tehran that was vaporized, I absolutely guarantee you that George Bush would be blamed, and it would not matter if it was a rock from space.
 
-[01:59:19] Unknown Speaker 5:  
+[01:59:19] Unknown Speaker 4:  
 Yep,
 
 [01:59:20] Art Bell:  
@@ -2254,7 +2254,7 @@ They do, but volcanoes again-the heat flow from the Earth is pretty constant ove
 [02:30:23] Art Bell:  
 All right, hold it right there. Peter Ward is my guest. Fascinating stuff. I'm sure you have questions, judging from the way the phones are ringing. You obviously do. From the High Desert, in the nighttime where we do all our business, this is Coast to Coast AM. I'm Art Bell.
 
-[02:31:04] Unknown Speaker 6:  
+[02:31:04] Unknown Speaker 5:  
 Well,
 
 [02:32:49] Art Bell:  
@@ -2470,7 +2470,7 @@ Oh yes, and the reason we're not being hit is because of Jupiter. And one of the
 [02:48:02] Art Bell:  
 People may remember the how many objects hit Jupiter just not very long ago. It was what, 13 or something?
 
-[02:48:12] Unknown Speaker 7:  
+[02:48:12] Unknown Speaker 6:  
 Yeah,
 
 [02:48:12] Art Bell:  
