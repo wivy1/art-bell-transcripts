@@ -1583,7 +1583,7 @@ Okay, good enough. Let's say they are, okay, and they decide they trip on these 
 Right.
 
 [01:40:41] Seth Shostak:  
-Okay. So somebody, now where are these guys located? Are they in downtown San Juan? Are they in Washington?
+Okay. So somebody, now where are these guys located? Are they in downtown San Juan or are they in Washington?
 
 [01:40:47] Art Bell:  
 Oh, I think probably the Miami office could get somebody to you pretty quickly.
