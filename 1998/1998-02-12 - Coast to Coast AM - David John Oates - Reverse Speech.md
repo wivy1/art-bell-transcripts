@@ -958,7 +958,7 @@ Okay. Bury the law, gamble, well-fed. Bury the law, gamble, well-fed. Bury the l
 [00:57:00] Art Bell:  
 Believe me. I understand your feelings. All right, hold on, David. We're at the bottom of the hour. We're going to break here. David John Oates, Mr. Reverse Speech. Keep listening. If you're not a believer yet, you will be before this night ends. From the High Desert, this is Coast to Coast AM.
 
-[01:02:21] Ross Mitchell:  
+[01:02:21] Ross Mitchell (recording):  
 Now, from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:02:29] Art Bell:  
