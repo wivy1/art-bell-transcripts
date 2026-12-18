@@ -109,7 +109,7 @@ I totally agree, 100.
 [00:20:55] Art Bell:  
 Jaime, hold on. We'll be back to you in a moment. This will be quite an evening from the high desert, near Dreamland, this is Coast to Coast AM.
 
-[00:21:44] Ross Mitchell:  
+[00:21:44] Ross Mitchell (recording):  
 Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:22:06] Art Bell:  
@@ -229,7 +229,7 @@ We can do it and unwind it with him.
 [00:40:14] Art Bell:  
 All right, let's let us do that then. All right. Sure. For those of you who really want to know what happened at Roswell and did not buy what the Air Force said the other day, stay tuned. Over the next several nights, we are going to be doing things that I think will astound you. This night will be no exception. From the high desert, I'm Art Bell, and this is CBC.
 
-[00:40:42] Ross Mitchell:  
+[00:40:42] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:41:18] Art Bell:  
@@ -373,8 +373,8 @@ I didn't. I did not do that. I didn't. I was not there to test it anyway. I actu
 [00:59:54] Art Bell:  
 I understand. All right, Doctor. We're at the bottom of the hour. Right. So both of you stand by, and we will be right back. My guests are Jaime Shandera and Dr. J. Bond Johnson, who was in General Ramey's office with the materials that had allegedly just come from Roswell. Some of the materials. I'm Art Bell.
 
-[01:00:53] Ross Mitchell:  
-Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+[01:00:53] Ross Mitchell (recording):  
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:01:14] Art Bell:  
 Top of the morning, everybody. My name is Art Bell. My guest is Jaime Shandera, an investigative journalist for thirty years. He's been looking into Roswell for a long time. Also with us is Dr. Bond Johnson. Dr. Johnson, all those years ago, fifty years ago, coming up on that exact anniversary, was in General Ramey's office in Fort Worth, actually taking photographs of what was said to be the debris from Roswell, which actually arrived before he did at the general's office, and we'll pick it up at that point in a moment. Gee, I wish Colonel Haynes was here. Did you see the video of that waterspout churning in the water off Miami? Did you hear about all the damage in the Twin Cities last night? Are you aware of the weather changing? Well, whether it's bad weather or it's bad behavior, and I'll leave that one alone at that point. There are lots of good reasons to have stored food on hand. Lots of good reasons. Golden Eagle Enterprises supplies exactly that-a one-year supply of food. Now, these are not your grandfather's rations. They're canned grains and vegetables, tasty gourmet entrees, soups, fruits, all of them oxygen-absorbed and packed in strong enameled metal cans to ensure a decade-plus shelf life. Have it. You should too, and you should have it in a place where only you know where it is. So whether it's a weather emergency or otherwise, it just makes good common sense to have an emergency supply of food on hand. And by the way, this food is so good that just in case nothing happens, why of course you can eat your investment. The number to call to inquire is 1-800-447-7911. That's 1-800-447-7911. Tell him Art Bell said to call. All right, back now to Jaime Shandera and Dr. J. Bond Johnson, gentlemen. You're both back on the air again. Jaime, pick it up where you would like.
@@ -559,8 +559,8 @@ Sure.
 [01:22:17] Art Bell:  
 All right, done deal. Jaime Shandera and J. Bond Johnson, who actually was in General Ramey's office, talking with the general and taking of the material that had just been flown in from Roswell, again, in 1947, not 1953. The story will continue from the High Desert. I'm Art Bell, and this is CBC.
 
-[01:22:50] Ross Mitchell:  
-Art Bell is taking calls on the Wild Card 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+[01:22:50] Ross Mitchell (recording):  
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:23:36] Art Bell:  
 Good evening from the High Desert. I am here and I have two guests. Guest one is Jaime Shandera. He is a thirty year investigative journalist who's been looking into what occurred at Roswell. We have been weaving the story for you and will continue to do so. I have a second Bond Johnson, Doctor Johnson, who shortly after that people explosion, July second over Roswell, working for the Star Telegram, in Texas, went and was assigned to go take pictures of the debris that had just been flown in from Roswell, and in fact did that. Went to General Ramey's office, not a hangar, where all of this material was laid out on the floor. He took those photographs and then took them back to the Star Telegram and had them developed. And there was a machine waiting there, which then, of course, transmitted them immediately nationwide. I presume to all the newspapers for the story that was then front page news, just about every day. Air Force recovers crashed flying disc. We'll pick the story up with somebody who was really there in a moment. That's back in 1947, by the way, not 1953. Let me talk to you for a second about the World Wide Web. On my website, we have a very unique thing going called the live webcam, and you can actually see me sitting here doing the program. However, at the moment earlier today, by request, several people requested that I do it. My son was here, so I opened up the live cam this afternoon and took a you know quick snap with my son in the picture, and that's what's up there right now. And I'll leave it up there for about another half hour or hour, and then I will bring back the live cam. That's just one little piece of technology that is now on the web. The web is a growing, doubling every few months, resource of material that is so large, so comprehensive, that it puts any. Remember the old dictionary salesman come to your house trying to sell you This puts all of that to shame. The C. Crane Company. Back now to Jaime Shandera and to Doctor Bond Johnson. Are you both there?
@@ -781,8 +781,8 @@ Well, the story says that this is a it's confusing in one sense because they wer
 [01:41:29] Art Bell:  
 All right, we'll pick it up on that point after the bottom of the hour, and that's where we are right now. So what you're hearing is the story of what really did occur, or at least a portion of what really did occur in 1947, not 1953. I'm Art Bell. This is CBC.
 
-[01:43:29] Ross Mitchell:  
-Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+[01:43:29] Ross Mitchell (recording):  
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:44:07] Art Bell:  
 Tell me, do you think truth matters? Does it matter to you? Or more and more after fifty years. Jaime Shandera is my guest. He's a investigative journalist. Has been so for about thirty years, working very hard on Roswell. Also with me, Dr. J. Bond Johnson, who was the photographer then for the Fort Worth Star Telegram and took pictures of the materials that had been flown from Roswell to Fort Worth, and then I guess ultimately on to Wright Pat. I will get back to them in a moment. That's 1-800-232-5665. You've got nothing to lose but the pain. Tell them Art Bell sent you. Back to my guest now, and Jaime, are you there?
@@ -1006,7 +1006,7 @@ Yes, sir.
 [02:01:25] Art Bell:  
 When we get back, I would like, if I could, to open the phone lines and allow the audience to begin asking questions, because we are going to begin to we're going to begin to frankly move off into areas that now go way past what you have just heard and begin to talk about the actual crash of the craft, and that's where we're going to pick all this up when we continue with Jaime Shandera, and I hope I'm beginning to get that correct.
 
-[02:02:26] Ross Mitchell:  
+[02:02:26] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:03:22] Art Bell:  
@@ -1264,8 +1264,8 @@ And in all probability, this was piloted by Colonel Blanchard.
 [02:21:06] Art Bell:  
 Colonel Blanchard, absolutely. All right, Jaime, hold on. We'll be right back. We will get to the phone shortly, but we're also trying to get to the truth. And this is one of the principal investigators. He is Jaime Shandera. If you have questions, you're going to be able to come shortly. I'm Art Bell.
 
-[02:22:04] Ross Mitchell:  
-Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
+[02:22:04] Ross Mitchell (recording):  
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:22:24] Art Bell:  
 It is Jaime Shandera, an investigative journalist, who's done a very, very careful, exhaustive investigation of Roswell is my guest. He'll be back in a moment with your questions. All right, back now to my guest, Jaime Shandera. Jaime, I've got a notice of a press conference I would like to read you here. Very short. A press conference scheduled for nine o'clock a.m. July 4, 1997, at the Pearson Auditorium on the New Mexico Military Institute campus in Roswell, New Mexico, is going to present the results of scientific tests performed on crash debris found near Roswell, New Mexico, fifty years ago, that once and for all will prove the downed vehicle was not of Earth origin. A research scientist from a major university involved in testing is going to be on hand to discuss the methodology and the results of the isotopic radio ratio tests. Rather, I'll get that right one day. Of the Roswell debris, supporting conclusions and a battery of tests conducted by universities, big ones and national labs, will be provided that conclude the Roswell debris is this is important manufactured material of extraterrestrial origin. Jaime, if in fact they have this, they have the scientific reports, and you've got actual manufactured material. In other words, something functional that is made of materials, not of earth, that they can, with a chain of evidence, link to Roswell. That sounds like the smoking gun, doesn't it?
@@ -1489,7 +1489,7 @@ Right. And so, so here's what would happen. What would happen next is they would
 [02:42:11] Art Bell:  
 All right, hold tight, Jaime. We'll be right back to you. I'm Art Bell. This is CBC.
 
-[02:42:23] Ross Mitchell:  
+[02:42:23] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:43:11] Art Bell:  
@@ -1699,7 +1699,7 @@ No, exactly. I don't think anything happened immediately in those immediate year
 [02:59:58] Art Bell:  
 Well, we'll get back to that in a moment, Jaime. Hold on, we'll be right back. This is CBC.
 
-[03:00:42] Ross Mitchell:  
+[03:00:42] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
 
 [03:01:04] Art Bell:  
