@@ -4,7 +4,7 @@
 **Guest:** Stanton Friedman  
 **Topics:** UFO Research, Roswell, Government Secrecy  
 
-[00:00:00] Unknown Speaker 1 (recording):  
+[00:00:00] Area 2000 opening announcement (recording):  
 The following program is made possible by a grant from the Bigelow Foundation. Welcome to Area 2000. This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near-death and after-death experiences. To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:42] Art Bell:  
@@ -985,7 +985,7 @@ All right, we've got it. Good. Let's keep moving. Line three. Good evening. You'
 [01:34:26] Caller 7:  
 Good evening. I had a couple of questions concerning previous topics on the show: one UFO question, one physics. I'd like to ask your opinion of the Pope diary story and of Albie.
 
-[01:34:43] Unknown Speaker 2:  
+[01:34:43] Unknown Speaker 1:  
 I'm glad.
 
 [01:34:44] Art Bell:  
@@ -997,7 +997,7 @@ I sent, I faxed to you, Dan, the Pope's predictions for 2000.
 [01:34:55] Stanton Friedman:  
 Yeah, I read the story with interest, obviously, because if it's a legitimate story, it's very important. It's pretty dynamic stuff, to say the least, as you know.
 
-[01:35:05] Unknown Speaker 3:  
+[01:35:05] Unknown Speaker 2:  
 Yes. Yes.
 
 [01:35:06] Stanton Friedman:  
@@ -1137,7 +1137,7 @@ All right.
 [01:39:51] Caller 10:  
 I wanted to ask him about men in black.
 
-[01:39:55] Unknown Speaker 4:  
+[01:39:55] Unknown Speaker 3:  
 Yeah.
 
 [01:39:55] Caller 10:  
@@ -1267,7 +1267,7 @@ Listen to Al Bielek. I do not think he was reborn as a different person and that
 [01:46:00] Art Bell:  
 You don't buy it.
 
-[01:46:01] Unknown Speaker 5:  
+[01:46:01] Unknown Speaker 4:  
 Al, please.
 
 [01:46:02] Art Bell:  
@@ -1291,5 +1291,5 @@ Thank you.
 [01:46:35] Art Bell:  
 Good evening, and I'm afraid everybody, that is it. The clock is the clock. We've got to go. We'll be back once again next Sunday evening at 8 o'clock with more Area 2000, 8 to 10 o'clock, right here. I'm Art Bell. Good evening.
 
-[01:46:53] Unknown Speaker 6 (recording):  
+[01:46:53] Area 2000 closing announcement (recording):  
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000, a program that introduces our listeners to the scientific approach for discussion of two particular subjects: UFOs and near-death and after-death experiences. To contact the Bigelow Foundation, please call during the week between 9 a.m. and 5 p.m. Area code 702-456-1606. Ask for Angela Thompson. That's area code 702-456-1606. And be with us next Sunday evening at eight for another edition of Area 2000.
