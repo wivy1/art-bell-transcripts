@@ -32,7 +32,7 @@ Some people, you mean?
 
 Yes, some of the.
 
-[00:03:55] Unknown Speaker 1:  
+[00:03:55] Peter Gersten:  
 Yeah,
 
 [00:03:56] Peter Gersten:  
@@ -419,19 +419,19 @@ It.
 [00:27:25] Peter Davenport:  
 Here we go.
 
-[00:27:26] Unknown Speaker 2 (recording):  
+[00:27:26] Unknown Speaker 1 (recording):  
 I am in Fresno, California, northeast Fresno.
 
 [00:27:29] Peter Davenport (recording):  
 Okay.
 
-[00:27:29] Unknown Speaker 2 (recording):  
+[00:27:29] Unknown Speaker 1 (recording):  
 And I was looking north out my backyard.
 
 [00:27:31] Peter Davenport (recording):  
 Mm-hmm.
 
-[00:27:32] Unknown Speaker 2 (recording):  
+[00:27:32] Unknown Speaker 1 (recording):  
 And as I looked up, I saw two looked like two spotlights in a row coming towards me, and I thought it was a CHP helicopter. But I thought, why would there be two lights instead of one? and it wasn't shining down. It was shining straight in the sky. And as I watched it, I thought, well, I better watch this a little more because it's really strange. It was flying very low. It was flying low enough to where I could make out exactly the shape of it and what it looked like. I couldn't tell you the color, but I can tell you it was very clear. It was clearly a saucer. It was round like a saucer. I didn't see anything on top of it. I only saw the bottom as it flew over. As it flew over my house, the two spotlights turned off. There were a there was a ring of red lights, little tiny red lights underneath it that blinked around in a circle. It flew very slowly, and I could have taken a picture if I had a camera, but I didn't. I watched it going south, I believe, and I watched it until it was out of sight, till I could no longer see it. That's what happened.
 
 [00:28:47] Art Bell:  
@@ -460,7 +460,7 @@ And people reported something truly bizarre. I have no reason to believe at this
 
 Let me just play, if I may, a short one-minute cut of what was reported to us tonight, the second of February, from northeastern Seattle. Here we go.
 
-[00:31:18] Unknown Speaker 3 (recording):  
+[00:31:18] Unknown Speaker 2 (recording):  
 Point Way and 65th Street in Seattle. In Seattle, and I was in my living room and heard such a huge roaring noise, not a thumping, but a very huge roaring noise, so loud that I stepped out onto my deck. At which point I saw two craft flying south-south east. My deck also faces south-south east. These two craft were flying so low and so close together, and they were both identical-looking, cigar-shaped, with white flashing lights at the tip of the cigar shape, both tips, both ends of the cigar shape, and four or five lights in the center, also white but not flashing. And above the center of each craft, their red flashing lights above the center of each craft.
 
 [00:32:22] Peter Davenport:  
@@ -1269,7 +1269,7 @@ Within a year or two, if not sooner. From what I've been told, the mechanism is 
 [01:14:31] Art Bell:  
 All right, all right, Kathleen, hold it right there. We are at the top of an hour. Ever pulling out the proper bumper music. I'm Art Bell, and this is Coast to Coast AM. Kathleen Keating is my guest. She's talking about the Final Warning.
 
-[01:15:19] Unknown Speaker 4:  
+[01:15:19] Unknown Speaker 3:  
 [unclear: Kingdom]
 
 [01:15:45] Ross Mitchell (recording):  
@@ -2230,7 +2230,7 @@ Yeah,
 
 I usually get flip answers like, " Okay, well, it's party time then."
 
-[02:14:02] Unknown Speaker 5:  
+[02:14:02] Unknown Speaker 4:  
 Huh.
 
 [02:14:03] Art Bell:  
