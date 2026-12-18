@@ -251,7 +251,7 @@ Well, it goes to the heart of agenda, and that's what I meant. If we knew the tr
 [00:50:34] Art Bell:  
 Right. Okay. Well, I think in the next hour, and we're coming toward a break, we'll move on. But boy, this has been absolutely fascinating stuff. You never fail us, Linda. Never, never, never. I too, by the way, have had some things happen to me that I cannot, and in some cases, will not discuss. Things that probably I should discuss, but I can't bring myself to do it. You and I need to get together sometime, have a little chat about all of this. All right, Linda. Linda Moulton Howe is my guest. Yes, there are a few things that I just don't talk about. How about the rest of you? Afraid to talk about an experience? Not surprised. I'm Art Bell, and this is Midnight.
 
-[00:52:25] Ross Mitchell:  
+[00:52:25] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the Great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:52:45] Art Bell:  
@@ -329,7 +329,7 @@ That's all right. This is good. The first six months of 2014, the Swarm satellit
 [01:09:52] Art Bell:  
 So, in other words, we're way overdue, Linda. I'm also overdue for a break, so I have to do it. Stay right there for a moment. Way overdue for a pole flip, and the next question would be.
 
-[01:11:14] Ross Mitchell:  
+[01:11:14] Ross Mitchell (recording):  
 What's said in the dark stays in the dark. Call Midnight in the Desert at 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:11:27] Art Bell:  
@@ -376,7 +376,7 @@ Video of a handgun fired from a hovering drone into a wooded area has been poste
 
 The U.S. Geological Survey says the fault that produced a 4.0 magnitude earthquake in Fremont early Tuesday morning is expected to produce another major earthquake any day now, and the Bay Area residents should be prepared. The 2:41 a.m. earthquake on the border of Fremont and Union City occurred at the Hayward Fault at a depth of five miles. The quake caused some BART delays early Tuesday, but appears to have caused no major damage. At least 13 smaller quakes or aftershocks have been reported near the same location since 6:42 a.m. The largest of which was a 2.7 magnitude at 2:56 a.m. While damage from the quake was minimal, scientists warn that a much larger one is expected on the Hayward Fault, which extends from San Pablo Bay in the north to Fremont in the south and passes through the heavily populated areas including Berkeley, Oakland, Hayward, and Fremont. The last big earthquake on the fault, estimated to have a 6.8 magnitude, occurred in 1868. It killed about 30 people and caused extensive damage in the Bay Area, particularly in the city of Hayward, from which the fault derives its name. A research geophysicist with the United States Geological Survey says the population is now 100 times bigger in the East Bay, so we have many more people that may be impacted. The past five major earthquakes on the fault have been about 140 years apart, and now we're just at 147 years from the 1868 earthquake. The United States Geological Survey is urging residents to take steps to prepare for a major earthquake. I'm Leo Ashcraft for Dark Matter News.
 
-[01:24:13] Ross Mitchell:  
+[01:24:13] Ross Mitchell (recording):  
 Feel free to sniff our packets. Then, with a smile on your face, please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:24:27] Art Bell:  
