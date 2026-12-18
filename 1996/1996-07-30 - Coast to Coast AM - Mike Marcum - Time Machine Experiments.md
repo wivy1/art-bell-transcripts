@@ -4,7 +4,7 @@
 **Guest:** Mike Marcum  
 **Topic:** Time Machine Experiments  
 
-[00:00:01] Unknown Speaker 1:  
+[00:00:01] Unknown Speaker 1 (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. this is the CBC Radio Network.
 
 [00:01:24] Art Bell:  
@@ -1230,7 +1230,7 @@ Okay.
 [00:40:28] Art Bell:  
 My guest is Madman Marcum. His plans have increased exponentially. In fact, a lot of the work is done. We'll be back, maybe.
 
-[00:40:41] Unknown Speaker 1:  
+[00:40:41] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:42:06] Ross Mitchell (recording):  
@@ -2349,7 +2349,7 @@ See there? I take requests.
 [01:20:59] Art Bell:  
 Now, Michael, you listen to this. You're listening to the CBC Radio Network. Stay right there.
 
-[01:21:50] Unknown Speaker 4:  
+[01:21:50] Unknown Speaker 4 (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:22:31] Ross Mitchell (recording):  
