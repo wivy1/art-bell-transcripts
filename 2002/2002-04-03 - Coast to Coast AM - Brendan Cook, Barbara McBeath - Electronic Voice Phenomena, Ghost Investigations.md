@@ -92,7 +92,7 @@ I'm in Madera, California, which is about 20 miles north of Fresno.
 Okay. Now, how were you trying to be the winner? I mean, I, as it got down there, I couldn't even get in anymore. And then the next thing I looked, we were 8,000 over 100 million. Now we're 16,000 and counting over 100 million. Well, how in heaven's name, and what were you doing?
 
 [00:25:06] Caller 1 (Mark):  
-I was just, I was surfing, playing around, and I went up there because I listened to your radio at night, and I heard you talking about, and I heard you said it was like up high, real high. So I just went over there and clicked on, and I had to refresh a couple times, and next day I knew I was there.
+I was just, I was surfing, playing around, and I went up there because I listened to your radio at night, and I heard you talking about it, and I heard you said it was like up high, real high. So I just went over there and clicked on, and I had to refresh a couple times, and next day I knew I was there.
 
 [00:25:21] Art Bell:  
 Okay.
