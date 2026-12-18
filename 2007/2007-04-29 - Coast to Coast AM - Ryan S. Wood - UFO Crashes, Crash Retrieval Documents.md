@@ -152,7 +152,7 @@ Well, basically, I had a dream a while back ago about me kind of leaving my body
 It might not have been a dream. You might have left your body. You know about out of body, right?
 
 [00:27:38] Caller 4:  
-Yeah, yeah, I sure do. But the funny thing about it was that I kind of realized that the earth was a sentient being, to the fact that the core is like a molten, you know, core of metal, and with the huge pressures of its spinning in the solar system, it has like its own intelligence. Except it's like a very high level intelligence.
+Yeah, yeah, I sure do. But the funny thing about it was that I kind of realized that the earth was a sentient being, because of the fact that the core is like a molten, you know, core of metal, and with the huge pressures of its spinning in the solar system, it has like its own intelligence. Except it's like a very high level intelligence.
 
 [00:28:01] Art Bell:  
 I don't think that's an outrageous theory at all. The American natives, as you know, believe that the Earth is a living thing, and it does stand to reason that something of this mass may have a kind of intelligence that we don't know about, or maybe it's not an intelligence. Maybe it's what we call Mother Nature. And as I've said many times, Mother Nature doesn't get mad or angry; she simply gets even. So when something gets out of kilter on Earth, the forces of nature tend to take a corrective action. Now, there's no anger or emotion involved in that, as there would be with a living human being. There's simply a corrective balance that's sought. Now, that can have quite devastating results. Wildcard line, you're on the air.
@@ -238,7 +238,7 @@ Yes, yes.
 Can't nail it down.
 
 [00:38:16] Caller 7:  
-Yes, we just and then once we finally saw them, all three of us looked at each other, kind of like, "Did you see that?" And just to make sure that nobody was messing with the others, and to this day, we can all still recall that night. But it's been great honor talking to you, sir. And I'll continue on with it.
+Yes, we just and then once we finally saw them, all three of us looked at each other, kind of like, "Did you see that?" And just to make sure that nobody was messing with the others, and to this day, we can all still recall that night. But it's been a great honor talking to you, sir. And I'll continue on with it.
 
 [00:38:32] Art Bell:  
 All right, thank you very, very much for the call. You know, the fact that we found this planet 20.5 light years away from Earth that has Earth-like temperatures-that much they can definitely confirm. They can determine by the distance from the sun and all the rest of it what the temperatures on this Earth-like planet with atmosphere would be, and it's got billions, with a B, billions of years of potential evolution ahead of us. Now, you've seen what we've done in the last hundred years, haven't you? What do you suppose we're going to do in the next billion years, assuming we survive? So, if there are Earth-like planets, it's probable there is life. If there is life that's been around longer than we have, it's very probable that life has figured out a way to get here. It's also very probable, in my opinion, that we're being, at the very least, observed, and they may not like what they see. From the high desert in the Great American Southwest. I'm Art Bell. It is a beautiful, balmy night in the desert, nigh onto six minutes after eleven o'clock at night. Currently, 79.2 degrees outside. Very dry. Just absolutely beautiful. Coming up, Ryan Wood. He earned a Bachelor of Science degree in mathematics and computer science from California Polytechnic State University. He has worked for Intel, Digital Equipment, Toshiba, and two Silicon Valley startups. He has developed and executed advertising and promotion campaigns, direct mail programs, and telemarketing in both consumer businesses and industrial products. He currently manages the content of a website, which is `www.majesticdocuments.com`, and he has completed a documentary entitled "The Secret." Ryan has also published two books and a CD-ROM dealing with the Majestic Documents and their authenticity. As a UFO investigator with MUFON, he has chosen to specialize in the strategic problems of ufology, such as unquestionable proof and improved media acceptance. So, coming up in a moment, Ryan Wood. Ryan Wood, welcome back to Coast to Coast AM.
@@ -1262,7 +1262,7 @@ You know, carbon is one. There's a science fiction story about these pyramids ma
 Yes.
 
 [02:30:04] Caller 14 (Jim):  
-You know, and you would expect that if silicon was form life, it would move extremely slowly. You know, like one inch every hundred years or something like that.
+You know, and you would expect that if silicon was a form of life, it would move extremely slowly. You know, like one inch every hundred years or something like that.
 
 [02:30:12] Art Bell:  
 So you're thinking you might have actually observed a form of life.
