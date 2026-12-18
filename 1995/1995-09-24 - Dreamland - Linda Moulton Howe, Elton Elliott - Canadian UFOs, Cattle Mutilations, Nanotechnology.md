@@ -1143,7 +1143,7 @@ Hot talk, Talk 102.
 [01:24:51] Unknown Speaker 4:  
 Here's the Talk 102 forecast for Central Illinois. Clear and cooler tonight with a low near 50 degrees. Increasing cloudiness tomorrow and a high around 75. And Tuesday's outlook: occasional showers and thunderstorms likely with a high near 65 degrees. At seven seven twenty seven, it's 66 degrees. Keep listening. Dreamland continues on Talk 102.
 
-[01:26:09] Unknown Speaker 5:  
+[01:26:09] Unknown Speaker 5 (recording):  
 If you enjoy Dreamland's weekly news segments by Linda Moulton Howe, which features updates about mysterious phenomena. Then you might want to know more about her books and documentaries. Linda Moulton Howe is an Emmy award-winning television producer, writer, and researcher of Earth mysteries linked to non-human intelligences. Her books and videos provide scientific data and firsthand eyewitnesses. Linda Moulton Howe's two books, "An Alien Harvest" and " Glimpses of Other Realities," are acclaimed for their quality, depth, photographs, and drawings. If you are interested in learning more about the mysterious animal mutilations, crop circles, UFO sightings, the human abduction syndrome, and government knowledge about these worldwide phenomena, you will enjoy these books and videos available directly from LMH Productions. You can dial one eight hundred seven zero seven ninety nine ninety three to order. That's 1-800-707-9993.
 
 [01:27:16] Art Bell:  
