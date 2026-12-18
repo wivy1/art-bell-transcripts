@@ -492,7 +492,7 @@ I had mentioned a project by name?
 Yes, you have.
 
 [00:52:23] Michael Lindemann:  
-You've forgotten.
+You've stumped me.
 
 [00:52:25] Art Bell:  
 Are you writing something currently, or -
@@ -510,7 +510,7 @@ There we go. I'm sorry. You, you got me a little bit confused there. "Coming of 
 All right. Where are you going to be, and what is it all about?
 
 [00:52:52] Michael Lindemann:  
-Okay. I'm going to be - first of all, I'll be going to the MUFON - International MUFON conference, July 8, 9, and 10. For those people down in the Texas area that may want to go to the - that'll be at the Hyatt Regency in Austin, Texas, July 8, 9, and 10. I'll be speaking down there, and then I'll be speaking in Albuquerque, New Mexico, on the evening of Thursday, July 14, and I'll be speaking in Scottsdale, Arizona, right outside of Phoenix, on Saturday, July 16.
+Okay. I'm going to be - first of all, I'll be going to the MUFON - International MUFON conference, July 8, 9, and 10. For those people down in the Texas area, they may want to go to the - that'll be at the Hyatt Regency in Austin, Texas, July 8, 9, and 10. I'll be speaking down there, and then I'll be speaking in Albuquerque, New Mexico, on the evening of Thursday, July 14, and I'll be speaking in Scottsdale, Arizona, right outside of Phoenix, on Saturday, July 16.
 
 In both Albuquerque and Scottsdale, I'll be delivering a lecture with lots and lots of slides and illustrations called "Coming of Age in the Cosmic Neighborhood." And the, the catchy little punchline to that is, "We are not alone. We are finding out, and that changes everything."
 
@@ -1668,7 +1668,7 @@ Sorry about the what?
 The reptiles.
 
 [02:08:24] Michael Lindemann:  
-Oh, well, there are several kinds of aliens often described. The most commonly described in this country, of course, is the greys, the slightly built gray characters with the large black eyes. The humanoid type, the type that looks essentially like us, is the most - is the next most often reported, and the third most often reported are so-called reptilians, humanoid-type beings that have reptilian-type features. That is, perhaps scaly skin or skin of a greenish tone, a very muscular build, large claws in some cases, large teeth, odd facial features.
+Oh, well, there are several kinds of aliens often described. The most commonly described in this country, of course, is the greys, the slightly built gray characters with the large black eyes. The humanoid type, the type that looks essentially like us, is the most - is the next most often reported, and then the third most often reported are so-called reptilians, humanoid-type beings that have reptilian-type features. That is, perhaps scaly skin or skin of a greenish tone, a very muscular build, large claws in some cases, large teeth, odd facial features.
 
 Do these beings exist? Well, I would say the answer is I don't know. But the reports are very, very frequent. And so, if these people who are reporting them aren't crazy, then we have to assume it's possible that they could exist.
 
