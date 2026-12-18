@@ -127,7 +127,7 @@ Well, actually, what I have found with a lot of mainstream scientific and media 
 [00:20:17] Art Bell:  
 Well, most of them probably did not live through the Manhattan Project. Right. So they would not remember the era of not knowing, or that they might not have known. All right, we've got a lot of territory to cover. I'm staggered, really staggered, that there have been relatively unambiguous signals received at, for example, Harvard, and it does it should make every major newspaper in this country. All right, Doctor Steven Greer is my guest. He's head of CSETI. Can you imagine that? Major signals coming in that nobody can account for, and that you don't find out about until right now. I'm Art Bell, and this is CBC.
 
-[00:20:59] Ross Mitchell:  
+[00:20:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. Seven two seven one two two two. Now here again, Art Bell.
 
 [00:21:52] Art Bell:  
@@ -241,7 +241,7 @@ Right, doctor. Relax, we're at the top of the hour. Welcome back. This is incred
 [00:41:12] KSTP Station ID (recording):  
 KSTP.
 
-[00:41:33] Ross Mitchell:  
+[00:41:33] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:56] Art Bell:  
@@ -351,7 +351,7 @@ All right, Doctor, hold it right there. We're at the bottom of the hour. We've g
 [01:01:20] KSTP Station ID (recording):  
 AM 1500, KSTP.
 
-[01:01:35] Ross Mitchell:  
+[01:01:35] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:58] Art Bell:  
