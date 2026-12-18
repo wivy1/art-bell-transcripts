@@ -1307,13 +1307,13 @@ Admits that?
 He's actually, well, he doesn't say Project Blue Book was a debunking exercise. What he writes is, I'm a debunker, and all of the, this is how I dealt with all of the cases that were coming into me. It's a tremendously entertaining manuscript, and actually, we, it's published as an ebook on our website. But it, in Lieutenant Colonel Quintanilla's own words, he essentially really undermines the idea of objectivity with the Air Force Project Blue Book. It was written. This manuscript was written in 1975. It's never been published, and NIDS obtained a copy through the family who were interested in airing it. And it's a very very interesting compilation.
 
 [02:54:01] Art Bell:  
-That's amazing. I had no idea, and you actually have that on the website.
+That's amazing. I had no idea. And you actually have that on the website?
 
 [02:54:05] Colm Kelleher:  
-It went up on the website about a week ago, and it's free to download the entire book. It's like 130 pages. And it's
+It went up on the website about a week ago, and it's free to download the entire book. It's like 130 pages.
 
 [02:54:12] Art Bell:  
-Free?
+And it's free?
 
 [02:54:13] Colm Kelleher:  
 Yeah, it's free to download.
