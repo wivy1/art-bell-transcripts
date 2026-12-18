@@ -481,7 +481,7 @@ Mm-hmm.
 I thought the question was going to ask whether it's conceivable that prophecies are genuine, given that what we know, what we can see in the laboratory now. In which case, the answer is yes. We don't know how far in the future a prophecy can go, because in the lab we've generally been limited to matters of seconds or minutes so far. Right.
 
 [01:11:35] Art Bell:  
-But he noted that. I think, as a matter of faith, he assumes that the biblical prophecy is accurate. Let's see again. Please ask Dr. Radin comment on the notion that being stuck in time and spaces we are like flies on a coil of sticky tape could explain the graduated by time and space success of the experiments.
+But he noted that. I think, as a matter of faith, he assumes that the biblical prophecy is accurate. Let's see again. Please ask Dr. Radin to comment on the notion that being stuck in time and space, as we are, like flies on a coil of sticky tape could explain the graduated by time and space success of the experiments.
 
 [01:11:56] Dean Radin:  
 I'm not sure that I understand what that question is. How would you interpret that?
@@ -654,7 +654,7 @@ I'm sure it spread a big smile across your face to see that.
 It's, I believe, our future, and I sure would like to see more money and more effort being poured into this. You made a statement a little bit earlier that kind of blew me away. You said that Entangled communication, or communication using this method, is now mainstream. Well, I didn't know that, Dean. So, tell me more.
 
 [01:28:41] Dean Radin:  
-Well, I'm not an expert in the in quantum cryptography or in quantum computing, but I do know that certainly the U.S. government and most of the major computer manufacturers are very heavily investing in the next generation of computers, which are going to be quantum computers. And the reason why is because a quantum computer can operate at thousands to millions of times faster than current technologies. They compute not simply zeros and ones, but they and affect the. They compute the whole range of possible answers all at once, because they're working on wave-like structures rather than particle-like structures. So.
+Well, I'm not an expert in the in quantum cryptography or in quantum computing, but I do know that certainly the U.S. government and most of the major computer manufacturers are very heavily investing in the next generation of computers, which are going to be quantum computers. And the reason why is because a quantum computer can operate at thousands to millions of times faster than current technologies. They compute not simply zeros and ones, but in effect they compute the whole range of possible answers all at once, because they're working on wave-like structures rather than particle-like structures. So.
 
 [01:29:30] Art Bell:  
 So a quantum computer, then Dean, would be able to, for example, give me an idea of the difference in what a quantum computer would do versus the fastest we've got at the moment.
@@ -1197,7 +1197,7 @@ Well, I mean, there are other locations like the Institute of Transpersonal Psyc
 That is sad.
 
 [02:23:41] Dean Radin:  
-In England and Scotland, there are half a dozen universities with multiple faculty and multiple graduate students. I'm talking about the University of Edinburgh in particular, and also the University of Northampton in England.
+In England and Scotland, there are a half a dozen universities with multiple faculty and multiple graduate students. I'm talking about the University of Edinburgh in particular, and also the University of Northampton in England.
 
 [02:23:56] Art Bell:  
 So then, even as an inquiring student, you might have to end up going to Europe as the answer.
