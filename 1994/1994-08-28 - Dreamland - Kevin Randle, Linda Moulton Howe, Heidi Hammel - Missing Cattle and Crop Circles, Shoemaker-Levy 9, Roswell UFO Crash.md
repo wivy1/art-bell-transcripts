@@ -1366,7 +1366,7 @@ There was a case out of Cannon Air Force Base in New Mexico where two F-4s tried
 [01:40:50] Art Bell:  
 All right, hold it there, hold it there, Kevin. We'll be back. This is Dreamland.
 
-[01:41:02] Station identification (recording):  
+[01:41:02] WTAZ station ID (recording):  
 Station for Central Illinois. This is Talk Radio 102 FM.
 
 [01:41:18] Ross Mitchell (recording):  
