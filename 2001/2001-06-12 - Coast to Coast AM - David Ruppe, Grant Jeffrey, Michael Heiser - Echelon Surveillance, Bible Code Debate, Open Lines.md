@@ -727,7 +727,7 @@ Mike.
 Art, are you looking, by the way, at the?
 
 [01:40:37] Art Bell:  
-Yes, I have a question. Sure, Rick in Washington, Illinois. Please let the audience know the Hebrew is read from right to left.
+Yes, I have a question. Sure, Rick in Washington, Illinois. Please let the audience know that Hebrew is read from right to left.
 
 [01:40:44] Michael Heiser:  
 That is correct. Correct. Okay.
@@ -739,7 +739,7 @@ I just people who are going to the page, I think, should understand that.
 The same scribes who wrote the great- who copied the Great Isaiah Scroll used the same spelling conventions as the one who did Isaiah B, which is far less complete. Isaiah, the great Isaiah scroll, is the one that I took the example from, and that is within the Masoretic tradition. Well, is your contention that we're not talking about different text families? We're not talking about word disagreements between text families. We're talking about letter differences, which is crucial for the code. And I think that the Dead Sea Scrolls, particularly this example, is completely undermining the point.
 
 [01:41:26] Grant Jeffrey:  
-Is your contention that in the Torah that it's also that you've got hopeless degree of variance between the Dead Sea Scrolls and the Masoretic in the Torah?
+Is your contention that in the Torah that it's also that you've got a hopeless degree of variance between the Dead Sea Scrolls and the Masoretic in the Torah?
 
 [01:41:36] Michael Heiser:  
 Yeah, they use the same spelling conventions. It's not we're not talking about hopeless errors. Okay, we're talking about spelling. Again, color versus, you know, O-R versus O-U-R. It's just a fact. But the fact that the Bible code occurred. Hold on one second.
@@ -991,7 +991,7 @@ Well, I thought Grant did a good job answering that.
 So it was no single person?
 
 [02:05:55] Michael Heiser:  
-No, it's no single person. I can tell you the modern Scholarly view, which is a guess, is that around 450 B.C., roughly in the lifetime of Ezra the scribe, and a book of the Bible is named after him. He was a real historical person. Most rabbis would say that it was during Ezra's time that all the manuscript data was gathered. And when I say manuscript data, I mean the pages of the individual books. If I can use a modern term like page instead of scroll, and Ezra supervised the final editing and collation and getting it into a good readable form for posterity. So that you know, if you want to put somebody at the head of a process like that, that's what most
+No, it's no single person. I can tell you the modern Scholarly view, which is, I guess, is that around 450 B.C., roughly in the lifetime of Ezra the scribe, and a book of the Bible is named after him. He was a real historical person. Most rabbis would say that it was during Ezra's time that all the manuscript data was gathered. And when I say manuscript data, I mean the pages of the individual books. If I can use a modern term like page instead of scroll, and Ezra supervised the final editing and collation and getting it into a good readable form for posterity. So that you know, if you want to put somebody at the head of a process like that, that's what most
 
 [02:06:43] Art Bell:  
 And this was excuse me, 500 BC. 450 BC.
@@ -1245,7 +1245,7 @@ Well, I would reference your listeners to go up to the website and about the 41 
 Good for people with computers.
 
 [02:35:14] Michael Heiser:  
-Good for people with computers, but again, just so it's really there, so people know I'm not making it up. You can go visually look at it, or get the book. This is the kind of thing that's in the book. What Grant is describing is a whole lot different than ELS sequencing. Now you take the name of the list of names here, the 41. If you delete the ones that we would both consider accidental, the short ones, that you chop off 10, you're left with 31. Then you get to the problem of spelling of the names. And again, this is all cataloged up there. For instance, I think this might be a typo actually in Grant's book, but I do list here Herod. For some reason, he has the o vowel in the wrong place. But there's a problem with the spelling of Herod. There's a problem with the spelling of Caiaphas. Peter, he's using the Aramaic kefa. In Aramaic, that's actually spelled completely differently. Two letter differences. I go through every name, and once you weed out the spelling problems, you're left with 25. And then you get to what I call vocabulary problems, where, you know, sometimes it's biblical Hebrew vocabulary that's used for hit. Other times it's modern Hebrew, and I think you need to be consistent. There are words like for cross, halav, which does not even occur in the Hebrew Bible. It's a completely modern word. You delete those, and you're down to 20. And then you're left with a very short list, and you got half the list left. And if you look at all the words there, every one of those words except one has at two of the most common letters in the Hebrew alphabet, so I think it's far less spectacular than you know what is being conveyed here. I think you know you have to be consistent. You got to be upfront. What are we looking for? What language are we using? What spelling are we using? All that kind of thing.
+Good for people with computers, but again, just so it's really there, so people know I'm not making it up. You can go visually look at it, or get the book. This is the kind of thing that's in the book. What Grant is describing is a whole lot different than ELS sequencing. Now you take the name of the list of names here, the 41. If you delete the ones that we would both consider accidental, the short ones, that you chop off 10, you're left with 31. Then you get to the problem of spelling of the names. And again, this is all cataloged up there. For instance, I think this might be a typo actually in Grant's book, but I do list here Herod. For some reason, he has the o vowel in the wrong place. But there's a problem with the spelling of Herod. There's a problem with the spelling of Caiaphas. Peter, he's using the Aramaic kefa. In Aramaic, that's actually spelled completely differently. Two letter differences. I go through every name, and once you weed out the spelling problems, you're left with 25. And then you get to what I call vocabulary problems, where, you know, sometimes it's biblical Hebrew vocabulary that's used for hit. Other times it's modern Hebrew, and I think you need to be consistent. There are words like for cross, halav, which does not even occur in the Hebrew Bible. It's a completely modern word. You delete those, and you're down to 20. And then you're left with a very short list, and you got half the list left. And if you look at all the words there, every one of those words except one has at least two of the most common letters in the Hebrew alphabet, so I think it's far less spectacular than you know what is being conveyed here. I think you know you have to be consistent. You got to be upfront. What are we looking for? What language are we using? What spelling are we using? All that kind of thing.
 
 I guess if I could have one last question of Grant, why is Grant not using the text that is closest to the time of inspiration, the Dead Sea Scroll text? Because if you use that text, all the work that's been done in codes just I think is just obliterated because of these dramatic, very dramatic letter differences. And I haven't even gotten to the notes that the scribes left themselves.
 
@@ -1403,7 +1403,7 @@ That's the most difficult example.
 How does the Dead Sea Scroll Jeremiah manuscript compare with the Septuagint?
 
 [02:48:04] Michael Heiser:  
-Most of the time, this is a generalization. Now, most of the time, the Dead Sea Scroll material agrees with the Septuagint. Okay, you know, obviously, I just said most of the time. For instance, in Isaiah 53, though, I think the Masoretic text, where it disagrees with the Septuagint, I would, you know, go with the Masoretic readings on on just text critical study principles. But this is a generalization. Most of the time, the Septuagint will side with the Dead Sea Scroll material, and there are places in Samuel that were complete gibberish, you know, in the Masoretic text, and people had to guess, you know, what the meanings were, and then when the Dead Scrolls were found, they validated the Septuagint readings, and new and translators were able to, you know, put that in and produce better translations. And you know, I kidded a while ago about there being too many English translations. Actually, this is a worthwhile work because people are just struggling with this, and Bible believers are really trying to make the best effort possible to produce the most accurate text in terms of meaning that they possibly can. And these guys are committed. Some of them devote their whole lives to this.
+Most of the time, this is a generalization. Now, most of the time, the Dead Sea Scroll material agrees with the Septuagint. Okay, you know, obviously, I just said most of the time. For instance, in Isaiah 53, though, I think the Masoretic text, where it disagrees with the Septuagint, I would, you know, go with the Masoretic readings on on just text critical study principles. But this is a generalization. Most of the time, the Septuagint will side with the Dead Sea Scroll material, and there are places in Samuel that were complete gibberish, you know, in the Masoretic text, and people had to guess, you know, what the meanings were, and then when the Dead Sea Scrolls were found, they validated the Septuagint readings, and new and translators were able to, you know, put that in and produce better translations. And you know, I kidded a while ago about there being too many English translations. Actually, this is a worthwhile work because people are just struggling with this, and Bible believers are really trying to make the best effort possible to produce the most accurate text in terms of meaning that they possibly can. And these guys are committed. Some of them devote their whole lives to this.
 
 [02:49:14] Art Bell:  
 Gentlemen, I have a question, and that is as follows: You said that the Bible originates from the inspired word of God received by perhaps several many, right? Forty some guy. Yeah, forty. All right. Yeah. I you know I get letters in the mail all the time, and email that purports to be the inspired word of God. Laugh as you will.
@@ -1412,7 +1412,7 @@ Gentlemen, I have a question, and that is as follows: You said that the Bible or
 None of them have my name on it, Artie.
 
 [02:49:39] Art Bell:  
-Indeed, but why? Why shouldn't we wonder about the original inspiration? Why? Why should we even have faith? Then it's other than something that's very, very old and has been passed down. How do we know it's inspired by anything?
+Indeed, but why? Why shouldn't we wonder about the original inspiration? Why? Why should we even have faith that it's other than something that's very, very old and has been passed down. How do we know it's inspired by anything?
 
 [02:49:53] Grant Jeffrey:  
 Well, there's a number of answers to that. One of the ones that I would give, and gave in my book, Signature of God, is that if God, as a supernatural being, was the inspire and ultimate author of the Bible, you would expect that it would bear His signatures. There would be something about it that couldn't have been produced by normal human beings, right? And what I argue in the book is that there are a number of things. For example, there are hundreds of detailed prophecies made in the Bible that have come true centuries after they were made with absolute precision.
@@ -2443,7 +2443,7 @@ Okay, it's a end time series. It's a fictional portrayal of the Book of Revelati
 No, I'm not familiar with it, but it sounds pretty interesting. Okay,
 
 [04:20:56] Caller 17:  
-And I just thought I'd ask about and see how that was doing and your motorhome.
+And I just thought I'd ask you about that and see how that was doing and your motorhome.
 
 [04:21:04] Art Bell:  
 Yes.
@@ -2713,7 +2713,7 @@ Yeah, that's right. That's that's the reason.
 Irritating. You think they go more than? I mean, if somebody tries to call your number, there's no way. Well, I got through, but there's usually no way.
 
 [04:40:36] Art Bell:  
-Here's the way I let me tell you how I look at it. All right, believe it or not, even though this is not going to satisfy you, it's the truth. If you're out there dialing and dialing and dialing and trying to get through, your odds of making it through are just as good the way I do it as if I were, for example, have some call screener who took all the calls and put them on hold, and I just took one after another, and somebody was on hold for thirty or forty five minutes. Right. Your odds are exactly as good.
+Here's the way I let me tell you how I look at it. All right, believe it or not, even though this is not going to satisfy you, it's the truth. If you're out there dialing and dialing and dialing and trying to get through, your odds of making it through are just as good the way I do it as if I were to, for example, have some call screener who took all the calls and put them on hold, and I just took one after another, and somebody was on hold for thirty or forty five minutes. Right. Your odds are exactly as good.
 
 [04:41:05] Caller 23 (Dave):  
 Sure, sure, because I spent thirty five minutes at least trying to call you.
@@ -2848,7 +2848,7 @@ A couple of years ago, I read a book called Jesus the Man. Has anyone ever menti
 No.
 
 [04:46:04] Caller 24 (Ray):  
-Well, she is a theologian, a professor of theology to University of Sydney, or she was for twenty-one years.
+Well, she is a theologian, a professor of theology at the University of Sydney, or she was for twenty-one years.
 
 [04:46:10] Art Bell:  
 Right.
