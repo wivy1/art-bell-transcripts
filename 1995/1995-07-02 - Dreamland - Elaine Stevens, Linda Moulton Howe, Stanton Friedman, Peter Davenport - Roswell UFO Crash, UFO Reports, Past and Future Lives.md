@@ -1034,7 +1034,7 @@ You might not lose weight if you snack after exercising, but the act of exercisi
 
 Dr. Calles says in those who did not exercise, the amount of fat burn fell significantly, while expenditure of carbohydrates rose. Those who exercised burned more fat and their carbohydrate expenditure fell. This may help explain why some people seemed to be able to eat a lot without gaining weight. It also supports the idea that exercise alone can help people lose weight. To Your Health, brought to you by Proctor Hospital, proud to be one of Peoria's three fine hospitals. I'm Lyle Dean.
 
-[01:17:54] Unknown Speaker 1:  
+[01:17:54] WTAZ Station ID:  
 This is Talk 102, WTAZ, Morton-Peoria.
 
 [01:18:05] Jan Johnson:  
