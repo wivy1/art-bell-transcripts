@@ -745,10 +745,10 @@ Richard Daley runs as a Democrat.
 Mm-hmm.
 
 [00:45:15] Art Bell:  
-Okay. Again, do you have inside info here? No.
+Okay. Again, do you have inside info here?
 
 [00:45:19] Caller 15 (Steve):  
-In fact, I'm not even a Democrat.
+No. In fact, I'm not even a Democrat.
 
 [00:45:23] Art Bell:  
 Okay. Runs as what, VP?
