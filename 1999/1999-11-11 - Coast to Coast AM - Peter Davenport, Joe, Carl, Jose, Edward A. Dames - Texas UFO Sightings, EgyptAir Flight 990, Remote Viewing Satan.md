@@ -721,7 +721,7 @@ I would think so. Of course, Jose had the additional advantage of being able to 
 [00:57:29] Art Bell:  
 All right, gentlemen, if you would hold on for a moment, we're at the bottom of the hour. We'll take a brief break and come back and finish with you. I don't think you've ever heard this on the radio before. I'm Art Bell. This is Coast to Coast AM, and we're talking about something that happened in the skies over Texas on 26 October 99. It just happened. We'll be right back. Don't touch that dial.
 
-[00:58:47] Ross Mitchell:  
+[00:58:47] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:59:22] Art Bell:  
@@ -1364,7 +1364,7 @@ Even though many of us would go to church and mass on a Sunday, and at least you
 [01:57:47] Art Bell:  
 All right, Ed, hold on. When we get back, I've got something to ask you about something kind of dark that goes back to last Christmas. I have some very, very, very serious questions about that. We'll see what kind of answers we get. My guest is Major Ed Dames. PsiTech's Major Ed Dames. And by the way, if you're curious about technical remote viewing, we will we'll tell you how to get the tapes that will teach you to do what Ed can do. Any of you out there, virtually any of you, can do this if you want to. Whether or not you want to is something you need to give some fairly serious thought to. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
-[01:58:48] Ross Mitchell:  
+[01:58:48] Ross Mitchell (recording):  
 First time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is coast to coast AM with Art Bell.
 
 [01:59:23] Art Bell:  
@@ -1923,7 +1923,7 @@ Correct.
 [02:38:31] Art Bell:  
 All right, hold on. We'll do one more hour. My guest is Major Ed Dames, PsiTech's Major Ed Dames. I'm Art Bell, and this, of course, is the ever strange Coast to Coast AM. Touch not that dial.
 
-[02:40:28] Ross Mitchell:  
+[02:40:28] Ross Mitchell (recording):  
 From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:41:04] Art Bell:  
