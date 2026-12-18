@@ -1068,10 +1068,10 @@ Yeah. All right. We have a linkage on our website, which is just go to our Enter
 Okay.
 
 [01:15:41] Richard C. Hoagland:  
-I don't have. Well, if I go through my papers, all right. Well, maybe
+I don't have. Well, if I go through my papers,
 
 [01:15:45] Art Bell:  
-After the bottom of the hour,
+All right. Well, maybe after the bottom of the hour,
 
 [01:15:46] Richard C. Hoagland:  
 After the bottom of the hour, I will find it.
