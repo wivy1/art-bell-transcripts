@@ -66,7 +66,7 @@ Okay. The Dancing Wu Li Masters. Now he, I believe, is a professor. Was a profes
 [00:02:10] Art Bell:  
 All right. Well, I don't think there's been actual proof of it yet, and I think that the reference to other dimensions is generally made by people of the caliber of Dr. Michio Kaku. And yet you've got to remember, these are theoretical physicists, not that there is any specific proof, but that these are theories. And I'm not familiar with any absolute proof that there is such a thing as any dimension beyond the third. If you ask my personal point of view, I would have to say I believe there is. Well, for those of you who leave us at this hour, goodbye.
 
-[00:07:38] Ross Mitchell:  
+[00:07:38] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:08:16] Art Bell:  
@@ -473,7 +473,7 @@ Tragic is correct. I couldn't agree more. It really is tragic, and I agree with 
 [00:29:37] Art Bell:  
 Ah, you got to admit that is a voice.
 
-[00:35:32] Ross Mitchell:  
+[00:35:32] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye. From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first, dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:36:42] Art Bell:  
