@@ -260,7 +260,7 @@ So they know you're doing this, and they obviously haven't killed you to stop yo
 No, I don't think so. But it was really interesting.
 
 [00:29:35] Art Bell:  
-Well, you've got real cojones. I wouldn't, you know, if I thought somebody was crazy, and I saw big electrical apparatus and generators and an electromagnetic field, no doubt wound wire like crazy, and a big mechanism, and they say sit there, and you sat there.
+Well, you've got real cojones. I wouldn't, you know, if I thought somebody was crazy, and I saw a big electrical apparatus and generators and an electromagnetic field, no doubt wound wire like crazy, and a big mechanism, and they say sit there, and you sat there.
 
 [00:29:51] Caller 2:  
 It didn't look that bad. It- they did a test run.
@@ -1406,7 +1406,7 @@ That's correct.
 That just wouldn't do, would it?
 
 [01:58:40] Matthew Stein:  
-No. So now I have my keys stashed outside. I've got extra clothing and things stashed, you know, outside. Where, in the event that we're an earthquake country, I've got to consider that possibility. Plus, I mean, one day, a couple years ago, I was sitting working at my computer, plugging away, and these friends of my son drove up and came in the house, looked at me, and said, "Where's the fire?" And I said, "What fire?" They pointed out the window, and they said, "Oh my God! There's a 500-foot plume of smoke, 100 yards from my house, rising into the sky, and I could see flames through the woods." And there wasn't. I mean, no sirens, no, no, nothing, and I was just sitting there working at my computer, totally oblivious that if the winds were blowing the other direction, my house would be burning down within five, within two to three minutes. And that, luckily, the winds blew away from my house, and they were able to put it out. But if they were blowing the other way that day, it would have gone right through the subdivision, and my house would have been the first to go. You know, and I would have been there with nothing,
+No. So now I have my keys stashed outside. I've got extra clothing and things stashed, you know, outside. Where, in the event that we're an earthquake country, I've got to consider that possibility. Plus, I mean, one day, a couple years ago, I was sitting working at my computer, plugging away, and these friends of my son drove up and came in the house, looked at me, and said, "Where's the fire?" And I said, "What fire?" They pointed out the window, and I said, "Oh my God! There's a 500-foot plume of smoke, 100 yards from my house, rising into the sky, and I could see flames through the woods." And there wasn't. I mean, no sirens, no, no, nothing, and I was just sitting there working at my computer, totally oblivious that if the winds were blowing the other direction, my house would be burning down within five, within two to three minutes. And that, luckily, the winds blew away from my house, and they were able to put it out. But if they were blowing the other way that day, it would have gone right through the subdivision, and my house would have been the first to go. You know, and I would have been there with nothing,
 
 [01:59:43] Art Bell:  
 And it would have been very fast.
@@ -1748,7 +1748,7 @@ Greetings from the Mile High City in KHOW 630 AM, Denver.
 That's right.
 
 [02:16:42] Caller 12:  
-Yeah, I called you the first day you came to Denver. I remember a long time ago.
+Yeah, I called you the first day you came on to Denver. I remember a long time ago.
 
 [02:16:47] Art Bell:  
 Oh yes,
@@ -1832,7 +1832,7 @@ Oh, okay.
 I'm still in my home. I'm in the very same place. I've always done it. Why would they think that I would do anything else? I mean, if you could work from your house, would you? Would you give that up?
 
 [02:19:46] Caller 12:  
-No, that's what I was thinking. I think. Why is he going to a studio after he has it so cushy there, walking in the next room when he's at work?
+No, that's what I was thinking. I think. Why is he going to his studio now after he has it so cushy there, walking in the next room when he's at work?
 
 [02:19:54] Art Bell:  
 That's right. Not a chance, sir. Not a chance. This side of the moon. I appreciate your call. Denver newspaper is all wrong. Now I work at home. A lot of people, I guess, don't know that because I really don't talk about it all that much. I guess. But the fact of the matter is, yes, I work from home, and I wouldn't change that for anything. I'd be out of my mind. Not a chance. West of the Rockies, you're on the air.
