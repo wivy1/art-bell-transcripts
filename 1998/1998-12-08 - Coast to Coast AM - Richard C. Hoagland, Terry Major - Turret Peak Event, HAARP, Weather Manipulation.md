@@ -237,7 +237,7 @@ Well, we had a lot of folks, and I want to give some credit to people. There's, 
 [00:19:09] Art Bell:  
 All right, good. Hold it right there, Richard. And when we come back, indeed, you will hear from Terry Major, who made it to the very peak of Turret Mountain. Thank God, with cameras in hand. Now, are you beginning to see why I'm slightly blown away? See it all at `www.enterprisemission.com`.
 
-[00:19:30] Ross Mitchell:  
+[00:19:30] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [00:20:03] Art Bell:  
