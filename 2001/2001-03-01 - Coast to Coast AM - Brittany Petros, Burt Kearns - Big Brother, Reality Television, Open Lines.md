@@ -1404,7 +1404,7 @@ And the folks inside the house read it, and I remember Chicken George read the r
 Uh-huh. And he was ready to leave the show.
 
 [01:32:51] Burt Kearns:  
-Right. They had to bring in had to bring people in counselors in. They let him talk to his wife, I believe, to assure him that wasn't what happened.
+Right. They had to bring in, they had to bring people in, counselors in. They let him talk to his wife, I believe, to assure him that wasn't what happened.
 
 [01:32:58] Art Bell:  
 That's right.
