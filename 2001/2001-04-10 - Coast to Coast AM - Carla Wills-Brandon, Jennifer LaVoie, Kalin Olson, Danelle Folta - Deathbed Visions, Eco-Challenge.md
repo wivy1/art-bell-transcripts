@@ -1624,7 +1624,7 @@ You are?
 Six rolls of film.
 
 [02:09:05] Art Bell:  
-Oh yeah, and listen, that's some of them do more. Time magazine came out, they took more than that. They all there's a certain ego involved. We would never use a photograph taken by some other publication, no matter how great. New York Times doesn't matter. L.A. Times doesn't matter. They don't want it. They want their own. That's all right. That's the way it is, I guess.
+Oh yeah, and listen, that's some of them do more. Time magazine came out, and they took more than that. They all there's a certain ego involved. We would never use a photograph taken by some other publication, no matter how great. New York Times doesn't matter. L.A. Times doesn't matter. They don't want it. They want their own. That's all right. That's the way it is, I guess.
 
 [02:09:30] Carla Wills-Brandon:  
 No, I did find what we were looking for, by the way, real quick.
@@ -1990,7 +1990,7 @@ Oh yes.
 Is like one of those, and like the feel, you know, like everything's okay. Now my daughter, she's grown up too. She told me the next day she called me. She was grandma was here, and I go, what do you mean grandma was here? She was about two o'clock the morning. I felt someone kiss my forehead, and I just felt this sense of well-being, and everything's okay. Kind of weird, huh?
 
 [02:32:22] Carla Wills-Brandon:  
-That's very common when we have direct contact with deceased loved ones on the other side, and there is a sense of physical touch. There's always this overwhelming report of a sense of well-being. It's a wonderful feeling.
+That's very common when we have direct contact with deceased loved ones on the other side, and there is a sense of a physical touch. There's always this overwhelming report of a sense of well-being. It's a wonderful feeling.
 
 [02:32:40] Caller 5:  
 Yes, yes. Now I have kind of a comical, it is almost bordering on a comical ghost story because you got to remember I'm over here, and so the natives, of course, the Korean, a lot of them, they don't speak English. So my daughter, then she was a lot younger then, she was over here visiting me in Korea, so we stayed in this hotel. Can I say the name of the hotel?
@@ -1999,7 +1999,7 @@ Yes, yes. Now I have kind of a comical, it is almost bordering on a comical ghos
 Yeah, sure. I don't care.
 
 [02:33:02] Caller 5:  
-Okay, it's the Creole Hotel. All right. Okay. Anyways, they have a treat here, a Korean treat called yakimandu, which is basically a fried meat dumpling. It was like Friday night, and I told her, and we were on the sixth floor. And I told her, says, "Okay, I'll be right back. I'm gonna go down get some yakimandu, and I'll be back in a minute." So I went down the hallway, got to the elevator, and hear my daughter screaming. Right. I run back into the room, and we got to picture this. Like overseas, they got these like fans in the room that you like pull the cord, and the fan like rotates and blows and stuff like that. Right. And they had a TV with the old potentiometer type, not the push button, but like you had to like physically move it, and you feel the click, then the volume control.
+Okay, it's the Creole Hotel. All right. Okay. Anyways, they have a treat here, a Korean treat called yakimandu, which is basically a fried meat dumpling. It was like Friday night, and I told her, and we were on the sixth floor. And I told her, says, "Okay, I'll be right back. I'm gonna go down get some yakimandu, and I'll be back in a minute." So I went down the hallway, got to the elevator, and hear my daughter screaming. Right. I run back into the room, and you've got to picture this. Like overseas, they got these like fans in the room that you like pull the cord, and the fan like rotates and blows and stuff like that. Right. And they had a TV with the old potentiometer type, not the push button, but like you had to like physically move it, and you feel the click, then the volume control.
 
 [02:33:44] Art Bell:  
 There's a lot of them.
