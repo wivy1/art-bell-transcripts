@@ -187,7 +187,7 @@ All right. What I'd like to do is ask you and Peter to hold on for a moment. We'
 [00:18:42] Unknown Speaker 2:  
 All right, let's go. We'll be right back.
 
-[00:19:36] Ross Mitchell:  
+[00:19:36] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye,
 
 [00:20:34] Art Bell:  
@@ -439,7 +439,7 @@ They have a right to know, and the American government has a responsibility to s
 [00:37:27] Art Bell:  
 Well, that's why I asked Joe whether there was any official channel for him to go through his employer, the federal government, and report this, and there isn't, and that concerns me too. All right, Peter, hold it right there. We'll be back, and when we are, we're going to make radio history. Stay right there.
 
-[00:39:23] Ross Mitchell:  
+[00:39:23] Ross Mitchell (recording):  
 Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:39:56] Art Bell:  
@@ -945,7 +945,7 @@ Good night.
 [01:15:59] Art Bell:  
 Well, all right. We only have a couple of moments before the top of the hour, but as many of you know, most of you know, the U.S. government for twenty years conducted with twenty million dollars or more a secret experiment in the ability of the human mind to be able to detect things and objects at a great distance, the other side of the world, gas canisters in Iraq, what have you? It was called and is called remote viewing. And we're about to we're about to embark into the world of Major Ed Dames. And so I will warn you, as if the last couple of hours did not, that we're going to be dealing with topics that are pretty far out there. In fact, in some cases, really far out there. And so if you have children in the room, I suggest you dispatch them to something more comforting. If you, if even you yourself, are subject to being scared by a prediction, and I know that Ed would chafe at the at the word prediction. It's not prediction as far as Ed is concerned. It is simply what is seen, and we'll describe a little bit of that to you as we talk about remote viewing in general. But what we've got coming up for you is going to be nothing short of absolutely fascinating. For example, the two pilots that you just heard on the pilot and co-pilot of different major aircraft flying in the skies over Texas earlier today. I guess I should tell you I asked asked Ed to take a look at this situation for me, and he has done that. I presume he has also looked at Flight 990, EgyptAir Flight 990, now more of a mystery than ever. The more we find out about this, the more we realize we don't know. So coming up after the break, it's SciTech's Major Ed Dames, and we're going to cover all kinds of ground. So be warned, some pretty strange stuff lies directly ahead. In the meantime, I'm Art Bell, and this is Coast to Coast AM.
 
-[01:19:52] Ross Mitchell:  
+[01:19:52] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:20:30] Art Bell:  
@@ -1149,7 +1149,7 @@ We said with Eclipse Y2K, literally and figuratively.
 [01:36:05] Art Bell:  
 Hold it right there. We'll be right back. I'm Art Bell.
 
-[01:37:28] Ross Mitchell:  
+[01:37:28] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is coast to coast AM with Art Bell from the kingdom of Nye.
 
 [01:38:03] Art Bell:  
@@ -1621,7 +1621,7 @@ Yes.
 [02:16:23] Art Bell:  
 Well, I had to ask. All right, Ed. Hold on. When we come back, we're going to tell you before going back into what what lies ahead for us all, and we are going to do that. Believe me, we're going to tell you how you can get involved in TRV yourself if you want to.
 
-[02:18:30] Ross Mitchell:  
+[02:18:30] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
 
 [02:19:03] Art Bell:  
@@ -2123,7 +2123,7 @@ FBI, the FBI, the Department of Energy, the White House, the Defense Intelligenc
 [02:58:27] Art Bell:  
 Right, hold on, Ed. We'll be right back, and we'll try and get to the phones in this final segment coming up. I'm Art Bell.
 
-[03:00:14] Ross Mitchell:  
+[03:00:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:00:50] Art Bell:  
