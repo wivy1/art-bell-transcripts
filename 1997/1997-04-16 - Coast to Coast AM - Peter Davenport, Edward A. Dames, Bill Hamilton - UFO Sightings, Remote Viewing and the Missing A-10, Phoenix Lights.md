@@ -1570,7 +1570,7 @@ Okay.
 [01:58:29] Art Bell:  
 Take care. That's Bill Hamilton, folks, and Bill is the Assistant Mufon Director for the State of Arizona. So I guess the next feat is going to be asking you, and we're going to go to open lines here shortly. What the hell you think? I mean, with all that's going on, speculation is going to be rampant, and that's really all we can do. That's all I can do. I have no idea how to correlate all of this information. It's kind of like my book, the Quickening. This book I've written pulls together all kinds of information and condenses it into proof positive that what I say is in fact going on, and what you're hearing tonight is sure as hell part of it. Events are accelerating toward something, and this is part of it. It's a very important book. It's going to cause a lot of trouble when it gets out there. It is. I was informed earlier today by my publisher we're now three quarters of the way. I may have said half earlier if I did. I'm sorry, three quarters of the way through our first print run. Whoosh! They're gone.
 
-[01:59:52] Unknown Speaker 12:  
+[01:59:52] Art Bell:  
 We'll be right back with open lines.
 
 [02:00:28] Art Bell:  
@@ -1606,7 +1606,7 @@ Mary.
 [02:05:01] Art Bell:  
 Oh, it's not. It's not.
 
-[02:05:04] Unknown Speaker 13:  
+[02:05:04] Unknown Speaker 12:  
 Oh,
 
 [02:05:04] Caller 16 (Mary):  
@@ -1696,7 +1696,7 @@ We're getting those results right now.
 [02:07:37] Caller 17:  
 That's a good possibility.
 
-[02:07:38] Unknown Speaker 14:  
+[02:07:38] Unknown Speaker 13:  
 Well,
 
 [02:07:39] Art Bell:  
@@ -1825,7 +1825,7 @@ Yes, I am.
 [02:17:48] Caller 21 (Susan):  
 Hi, this is Susan calling from KGMI's 790, Bellingham, Washington.
 
-[02:17:52] Unknown Speaker 15:  
+[02:17:52] Unknown Speaker 14:  
 Now
 
 [02:17:52] Art Bell:  
@@ -2065,10 +2065,10 @@ Number two, on the opposite side, I think we need our horn, Art. After tonight, 
 [02:28:54] Art Bell:  
 Well, something is totally wrong with everything we heard tonight. Oh, it's askew. Yeah. That's the only thing I can think of to describe it. Is it, you know, askew? Well, that's another cute way of saying the quickening. Yeah, I think it works. I don't see how anybody could listen to this program, or for that matter, any other that gets into this kind of material without realizing, or even the mainstream news, without realizing that things are, as you put it, askew. And you know the most interesting thing is it's not one guest, it's everybody across the nation tonight.
 
-[02:29:36] Unknown Speaker 16:  
+[02:29:36] Unknown Speaker 15:  
 I know.
 
-[02:29:37] Unknown Speaker 17:  
+[02:29:37] Unknown Speaker 16:  
 That's what's really scary.
 
 [02:29:39] Art Bell:  
@@ -2263,7 +2263,7 @@ West. west of San Francisco, yes.
 [02:38:02] Caller 28 (Bill):  
 San Francisco. Okay. Do you think that could have been the detonated ICBM?
 
-[02:38:09] Unknown Speaker 18:  
+[02:38:09] Unknown Speaker 17:  
 I, sir.
 
 [02:38:10] Art Bell:  
