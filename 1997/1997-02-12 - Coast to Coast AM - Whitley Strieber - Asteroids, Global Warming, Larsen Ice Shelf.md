@@ -1376,7 +1376,7 @@ All right, first time caller line. You're on the air with Whitley Strieber and A
 This is Zeb of Minnesota.
 
 [02:14:48] Art Bell:  
-Zeb, you're going to have to speak right into your phone, good and loud. It's a little hard to hear, but go ahead.
+Zeb, you're going to have to speak right into your phone, good and loud. You're a little hard to hear, but go ahead.
 
 [02:14:52] Caller 10 (Zeb):  
 All right, this is Zeb of Minnesota. Hello, Art. Hello, Whitley.
@@ -1391,7 +1391,7 @@ I've got a couple of points to make about a caller earlier, the guy who had deal
 Oh, yes.
 
 [02:15:06] Caller 10 (Zeb):  
-I just wanted to say he mentioned that the devil doesn't want to know what he's doing, and I wanted to bring up the fact that also a lot of humankind will not be getting the messages that God will be sending. No matter how you view God, humanity on a whole will not be getting the message, and also that I I had before I went to my philosophy class today in college, I had this the cycles of the past on the Earth, and how I view them more as a cataclysmic birth instead of the eras ending in death.
+I just wanted to say he mentioned that the devil doesn't want to know what he's doing, and I wanted to bring up the fact that also a lot of humankind will not be getting the messages that God will be sending. No matter how you view God, humanity on a whole will not be getting the message, and also that I I had before I went to my philosophy class today in college, I had this thought about the cycles of the past on the Earth, and how I view them more as a cataclysmic birth instead of the eras ending in death.
 
 [02:16:05] Art Bell:  
 Well, you know, in other words, you can view the end not as an end but as a beginning, and I think that's fair. There probably have been, in my estimation, many ends and many beginnings, not of everything, but many cycles. So I'm sure that caller is exactly right. Wildcard line, you're on the air with Whitley Strieber and Art Bell. Good morning.
@@ -1544,7 +1544,7 @@ All right.
 We don't know the answer to that question anymore.
 
 [02:29:48] Art Bell:  
-The the it's constantly changing. It's a moving target. As the more science seems to find out, and astronomers find out, and as Hubble gets better photographs, the more convinced scientists seem to become that life is common, not uncommon.
+The the it's constantly changing. It's a moving target. The more science seems to find out, and astronomers find out, and as Hubble gets better photographs, the more convinced scientists seem to become that life is common, not uncommon.
 
 [02:30:03] Whitley Strieber:  
 Yes.
