@@ -1984,7 +1984,7 @@ There you are. Wildcard line, you're on the air with Dr. Ralph Merkle. Hi.
 Yes. Hi, Art. Hi, Art. Welcome back. Hi, Dr. Merkle. Dr. Merkle, I have a question about cryogenics in relation to religion. Because I am a non-believer like yourself, I am an atheist. I'm very much fearful of non-existence, which I feel is logically, rationally, what death is-non-existence. And I would like to continue existing a hundred years or a thousand years from now, if possible. So, my question to you specifically is: Could you give me, the whole audience, the name, address, and phone number of Alcor in detail, so me, as an atheist, once I die-I'm 51 now, by the way-once I die years from now, I can continue existing.
 
 [02:15:30] Art Bell:  
-All right. Well, of course, that's available on the web. But if you have the information, want to give it, go ahead.
+All right. Well, of course, that's available on the web. But if you have the information and want to give it, go ahead.
 
 [02:15:35] Ralph Merkle:  
 Well, Alcor is in Scottsdale, Arizona, and you can go on the web. They have a website: `www.alcor.org`, and you can get the information there off of the web, and you can also get information in Scottsdale.
