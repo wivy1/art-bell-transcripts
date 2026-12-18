@@ -29,7 +29,7 @@ The 27th of May.
 May 27th.
 
 [00:06:43] Richard C. Hoagland:  
-Yeah, PAX apparently had three weeks of other programming that normally they would rerun the two days following the broadcast, but they can't do it for three weeks. So on the 27th of May, the special will be rebroadcast on Mars. It's called "What Is Really on Mars?" We have a section of the website at the top of the Enterprise page. If you go to our main page, there's a link there to where people can actually get the tape. There's about four to six weeks for delivery, I understand. Even the PAX people are having trouble fulfilling orders. So just, you know. Now, a number of my friends, unlike you, did not see it. They slept through it. They marked it on the wrong date on the calendar. They were out walking the dog.
+Yeah, PAX apparently had three weeks of other programming that normally they would rerun the, rerun the two days following the broadcast, but they can't do it for three weeks. So on the 27th of May, the special will be rebroadcast on Mars. It's called "What Is Really on Mars?" We have a section of the website at the top of the Enterprise page. If you go to our main page, there's a link there to where people can actually get the tape. There's about four to six weeks for delivery, I understand. Even the PAX people are having trouble fulfilling orders. So just, you know. Now, a number of my friends, unlike you, did not see it. They slept through it. They marked it on the wrong date on the calendar. They were out walking the dog.
 
 [00:07:23] Art Bell:  
 Ah, boy.
@@ -215,7 +215,7 @@ He actually designed the trajectories for Mariner 4, which was the first America
 Sure.
 
 [00:17:06] Richard C. Hoagland:  
-And what's astonishing is to see how this American citizen, who has made his pile on Wall Street, he was very successful. He used his engineering analytical techniques to basically psych out how the market works and make money.
+And what's astonishing is to see how this American citizen, who has made his pile on Wall Street, he was very successful. He used his engineering and analytical techniques to basically psych out how the market works and make money.
 
 [00:17:19] Art Bell:  
 He had to go to the Russians to buy in.
@@ -2771,7 +2771,7 @@ Another thing, this business of the Granite Starship.
 Yes.
 
 [02:36:19] Caller 10 (Cap):  
-That was quite fascinating. Yes. That it overlapped with something that has been haunting me for a long time. Had to do with something that I kept coming up with time and time again, never worked on.
+That was quite fascinating. Yes. That it overlapped with something that has been haunting me for a long time. Had to do with something that I kept coming up with time and time and time again, never worked on.
 
 [02:36:35] Art Bell:  
 What's that?
@@ -2837,7 +2837,7 @@ Yes, and I've been starting to read his books. I have a question, though, or jus
 Sure.
 
 [02:38:29] Caller 11 (Connor):  
-I was sitting here with a friend the other night, and he had set something down on the table, and then he's frantically looking around my house for it. I'm like, "What are you doing?" And he sits down next to me, and he goes, "You have a ghost in your house." I'm like, "What?" And I have a friend on the phone that I'm talking to. He goes, "Oh yeah, you do." And I'm like, "Oh, you're telling me this now?" And he's like, "Yeah, I've seen it sitting on the end of your bed or in the doorway." And I'm like, "Great. Is it like malevolent or-" And they're like, "No, it seems to be guardian." And my father passed away when I was seven. He committed suicide, and which brings me back to Father Malachi and that topic. It was just a little, you know, pill kind of, you know, hard to swallow, you know, not to know where he's at, you know, during this time. But the ghost situation seems to be uncomfortable. I've been more com- I just got recently paralyzed. Actually, not recently, six years ago, I was in a car accident.
+I was sitting here with a friend the other night, and he had set something down on the table, and then he's frantically looking around my house for it, and I'm like, "What are you doing?" And he sits down next to me, and he goes, "You have a ghost in your house." I'm like, "What?" And I have a friend on the phone that I'm talking to. He goes, "Oh yeah, you do." And I'm like, "Oh, you're telling me this now?" And he's like, "Yeah, I've seen it sitting on the end of your bed or in the doorway." And I'm like, "Great. Is it like malevolent or-" And they're like, "No, it seems to be guardian." And my father passed away when I was seven. He committed suicide, and which brings me back to Father Malachi and that topic. It was just a little, you know, pill kind of, you know, hard to swallow, you know, not to know where he's at, you know, during this time. But the ghost situation seems to be uncomfortable. I've been more com- I just got recently paralyzed. Actually, not recently, six years ago, I was in a car accident.
 
 [02:39:41] Art Bell:  
 Sorry to hear that.
