@@ -44,7 +44,7 @@ So death has followed this piece, sort of all around, and-
 Indeed.
 
 [00:04:24] Roger Leir:  
-And not only death, but there's a little misfortune involved with it also because the first scientist who did a major portion of the work on this piece, Dr. Russell VernonClark, was with the University of California, San Diego, and was present at a press conference that we gave at the Roswell anniversary with about 300 members of the press and TV there. Unfortunately, the word didn't get out too well because it happened to be the same day as the Mars lander landed on Mars, so we got a back seat. But unfortunately, Dr. VernonClark went back to California to his job after the press conference. Within a few weeks, he had no job because they had pulled the funding from the entire department, which was the Department of Environmental Science. He was out of a job, no money, couldn't seem to find another job. Wound up in a severe divorce. He lost a tremendous amount of weight and has never been seen or heard from since.
+And not only death, but there's a little misfortune involved with it also because the first scientist who did a major portion of the work on this piece, Dr. Russell VernonClark, was with the University of California, San Diego, and was present at a press conference that we gave at the Roswell anniversary with about 300 members of the press and TV there. Unfortunately, the word didn't get out too well because it happened to be the same day as the Mars lander landed on Mars, so we got a back seat. But unfortunately, Dr. Vernon Clark went back to California to his job after the press conference. Within a few weeks, he had no job because they had pulled the funding from the entire department, which was the Department of Environmental Science. He was out of a job, no money, couldn't seem to find another job. Wound up in a severe divorce. He lost a tremendous amount of weight and has never been seen or heard from since.
 
 [00:05:34] Art Bell:  
 Oh my God! So death and misfortune follow this piece. How are you feeling, doctor?
@@ -152,7 +152,7 @@ You could dip it one end in there, and then the other end became so hot again. Y
 Oh, that's a really interesting piece. No question about it.
 
 [00:11:32] Roger Leir:  
-So the colors on it too, as I said, were very interesting. And you could see that the surface, one of the surfaces, looked like it was a lack of a better word. It looked like it was machined. Hal Puthoff, as you know, who was with NIDS for many years and is a double PhD, got very interested in the piece. And out of his own pocket, he paid to have some tests done on the piece. Unfortunately, when Bill Mallow died, his files-you know-we don't know what happened to him, and all the material that was done at Southwest Labs was sent to Jim Feuling, who died, and so far the surviving wife has not been able to find the file. But I have-
+So the colors on it too, as I said, were very interesting. And you could see that the surface, one of the surfaces, looked like it was, for lack of a better word, it looked like it was machined. Hal Puthoff, as you know, who was with NIDS for many years and is a double PhD, got very interested in the piece. And out of his own pocket, he paid to have some tests done on the piece. Unfortunately, when Bill Mallow died, his files-you know-we don't know what happened to him, and all the material that was done at Southwest Labs was sent to Jim Feuling, who died, and so far the surviving wife has not been able to find the file. But I have-
 
 [00:12:24] Whitley Strieber:  
 However, I almost hesitate to say this on the air.
@@ -284,7 +284,7 @@ There was something I believe that Whitley might remember. I talked to you at on
 Whitley?
 
 [00:19:09] Whitley Strieber:  
-Bill, yeah, he had been, and he was really circumspect about this with me because one of the things that what happened is that when Bill was having any kind of pressure put on him, we'd go to lunch at Marie Callender's near, not far from Southwest Research, and we'd have a lovely jovial lunch during which it would become clear that he was having some sort of trouble, but he was really very, very careful about it.
+Bill, yeah, he had been, and he was really circumspect about this with me because one of the things that would happen is that when Bill was having any kind of pressure put on him, we'd go to lunch at Marie Callender's near, not far from Southwest Research, and we'd have a lovely jovial lunch during which it would become clear that he was having some sort of trouble, but he was really very, very careful about it.
 
 [00:19:40] Art Bell:  
 Circumspect.
@@ -1336,7 +1336,7 @@ I know, but you know, you've got to note that these changes are global changes, 
 Right.
 
 [01:45:14] Art Bell:  
-To a you know lesser or greater degree, at some point they're going to occur here, and some degree they already are.
+To a you know lesser or greater degree, at some point they're going to occur here, and to some degree they already are.
 
 [01:45:21] James McCanney:  
 Right.
