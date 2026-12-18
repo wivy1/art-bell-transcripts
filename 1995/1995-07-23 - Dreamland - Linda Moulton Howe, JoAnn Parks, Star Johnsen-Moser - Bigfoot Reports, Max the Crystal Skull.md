@@ -7,7 +7,7 @@
 [00:00:01] Station announcer:  
 This hour of Art Bell is recorded for rebroadcast at this time. Please do not call.
 
-[00:00:13] Announcer:  
+[00:00:13] Announcer (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
 [00:00:34] Art Bell:  
