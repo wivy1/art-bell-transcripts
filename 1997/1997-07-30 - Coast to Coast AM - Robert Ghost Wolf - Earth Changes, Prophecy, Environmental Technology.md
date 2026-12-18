@@ -333,7 +333,7 @@ Union officials have been pressing for body armor to be supplied to their member
 [00:58:46] Unknown Speaker 7:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[01:00:07] Ross Mitchell:  
+[01:00:07] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:01:29] Art Bell:  
@@ -447,7 +447,7 @@ I mean, it seems like somehow the human animal has lost the ability to live in p
 [01:21:05] Art Bell:  
 I don't know. I enjoy them. Maybe it is our basic nature, and I've wondered about this frequently. We are a warrior people. Even your ancestors were warrior people, and maybe it's our basic nature, and maybe that isn't going to change, and maybe that is going to, in the end, dictate our future or lack of it. I don't know. Can you make that kind of profound change in people who are basically warriors? Listen, it's the bottom of the hour, and that's something to contemplate for a few minutes. So hold on. My guest is Robert Ghost Wolf. I would think that you'd want to sit down and listen very carefully. And yes, we will get phone lines open shortly. Robert is a Native American, but he's really no different than any of the rest of you. Oh, by the way, my book, which I have authored, called The Quickening, is available nationwide. Barnes and Noble, bookstores, and more. Go into a bookstore and ask for it. It's called The Quickening. My art book in all bookstores now nationwide.
 
-[01:27:44] Ross Mitchell:  
+[01:27:44] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell. Once again, here I am.
 
 [01:28:45] Art Bell:  
@@ -716,7 +716,7 @@ On Dreamland this weekend, Jim and Pat Free J, authors of Know Your Dreams, Know
 [02:23:32] Art Bell:  
 Wow! If you're as curious about this kind of stuff as I am, join me right here for Dreamland.
 
-[02:27:44] Ross Mitchell:  
+[02:27:44] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:28:40] Art Bell:  
