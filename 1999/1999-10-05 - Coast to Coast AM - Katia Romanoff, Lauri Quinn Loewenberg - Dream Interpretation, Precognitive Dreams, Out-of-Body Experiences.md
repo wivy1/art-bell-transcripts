@@ -76,7 +76,7 @@ It's a cellular phone.
 A digital.
 
 [00:28:49] Art Bell:  
-A digital cellular. Okay, well that answers all that.
+A digital cellular phone. Okay, well that answers all that.
 
 [00:28:52] Caller 1:  
 Well, let me finish this real quick.
@@ -93,7 +93,7 @@ All right. Well, clearly, I'd be happy to do that. I'd be more than happy to do 
 By the way, the phone system here-we are experiencing. You may hear it on our lines. I've been raising hell with my phone company locally. It's kind of a little crackly sound that goes on with somebody's voice. And of course, the Nevada Bell sent somebody out here, and he said, "Sounds good to me." You know how it is, and left. It's a pretty subtle problem that they're going to have to pay attention to so Nevada Bell. I hope you're listening because we really do have a problem. Kind of a crackly sound on many of our lines, not all, just some. First time caller line, you're on the air. Hello.
 
 [00:31:39] Caller 2:  
-Hey Art, how you doing? All right. First time caller. Listen to show all the time. I'm a truck driver.
+Hey Art, how you doing? All right. First time caller. I listen to your show all the time. I'm a truck driver.
 
 [00:31:47] Art Bell:  
 Yes, sir.
@@ -638,7 +638,7 @@ Okay. How many people by percentage have these kinds of dreams?
 It's very rare, and many researchers suggest that when you're having a propensity for precognition, you're always dreaming of things that are going to come true. It's not necessarily good. It's trying to point out to you that you are ignoring this side of life, the unseen side. So you're being sent these dreams to show you that yes, there are forces that we aren't aware of. There are paranormal, ESP-type forces. So we're gonna wake you up by showing you constantly in your dreams that there is an interface between you and the psychic realm. You know, we all have a psychic core deep within us. You know, each of us is psychic because the word psyche means the soul. That's sort of our connection to humanity's collective pool of you know brain power and power energy and all that good paranormal stuff. So,
 
 [01:12:37] Art Bell:  
-Well, I've had one precognitive experience, but it was while I was fully conscious. There was no question about it. It met all of the criteria that you just talked about in regard to a dream, but it didn't occur in a dream. It occurred wide awake. Yeah,
+Well, I've had one precognitive experience, but it was while I was fully conscious. There was no question about it. It met all of the criteria that you just talked about with regard to a dream, but it didn't occur in a dream. It occurred wide awake. Yeah,
 
 [01:12:53] Katia Romanoff:  
 That's that happens. What probably occurred there? You know, when you meditate, when a person meditates, or when a person's on LSD or other substances, the mind will reach the same brain waves, the same brain speed of dreaming.
@@ -737,7 +737,7 @@ But what I'm telling you is that this was no minor message. This was so overwhel
 Yeah, I like how you use the term waves.
 
 [01:19:30] Art Bell:  
-Yeah, well, that's the way it felt. It's stronger and strong, and the more I ignored it, the stronger it got. You know, I actually cursed a couple of times. In fact, both times when I got up.
+Yeah, well, that's the way it felt. It was stronger and stronger, and the more I ignored it, the stronger it got. You know, I actually cursed a couple of times. In fact, both times when I got up.
 
 [01:19:42] Katia Romanoff:  
 You were really fighting it.
@@ -779,10 +779,10 @@ And your boundaries are thin. What Ernest Hartmann, the great nightmare research
 Well, look, I think the American Psychiatric Association says that one in four people in this country and or in the world maybe suffer mental illness. You aware of that?
 
 [01:21:28] Katia Romanoff:  
-Yes, and what do they term illness? You know, mental illness may be a state that's preferred. You know, in ancient scriptures, we often hear that out of the mouth of the fool is the one with the wisdom. So you know.
+Yes, and what do they term illness? You know, mental illness may be a state that's preferred. You know, in ancient scriptures, we often hear that out of the mouth of the fool. The fool is the one with the wisdom. So you know.
 
 [01:21:45] Art Bell:  
-Yeah, yeah. Well, I haven't thought of it that way, but it may well be that the one in four are comforted by thinking it that way.
+Yeah, yeah. Well, I haven't thought of it that way, but it may well be that the one in four are comforted by thinking of it that way.
 
 [01:21:56] Katia Romanoff:  
 Yeah.
@@ -1058,7 +1058,7 @@ Hi, my name's Charles. I'm from Memphis.
 Hi, Charles.
 
 [01:38:41] Caller 5 (Charles):  
-Hi. I am interested in one of your guests. That she's an artist. I'm also an artist. And paint wildlife. And I have a recurring dream of a tiger that I would like you to interpret for me because I've had this several times. It's a larger than life tiger, like from the Pleistocene or something. A great, powerful beast, and it kills a lot of people in my dreams. But it only comes at me, and it like bats at me with its paw, and it won't ever hurt me.
+Hi. I am interested in one of your guests. That she's an artist. I'm also an artist. And I paint wildlife. And I have a recurring dream of a tiger that I would like you to interpret for me because I've had this several times. It's a larger than life tiger, like from the Pleistocene or something. A great, powerful beast, and it kills a lot of people in my dreams. But it only comes at me, and it like bats at me with its paw, and it won't ever hurt me.
 
 [01:39:15] Art Bell:  
 But it kills a whole bunch of other people.
@@ -1238,7 +1238,7 @@ You eat mice? Really?
 He's a raptor bird.
 
 [01:45:06] Art Bell:  
-Oh my! Yeah, raptor. Raptor. Uh huh. This is serious, sir.
+Oh my! Yeah, a raptor. You're a raptor. Uh huh. This is serious, sir.
 
 [01:45:14] Caller 6 (Eric):  
 This thing is. This thing is that every now and then it'll happen that I'm flying and then suddenly, it'll the realization will kick in that I'm not a bird, I'm a person, and I start falling towards the canopy. And then I start, then I realize again. Wait a minute! I'm not in the jungle. I'm in bed, and at this point, I usually wake up.
