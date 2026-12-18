@@ -578,7 +578,7 @@ All right, if you go back up at the top,
 Up at the top,
 
 [00:27:27] Richard C. Hoagland:  
-And up at the top, yes, the image number two. Notice how close it is. Notice it's also oriented with the far head toward the little reservation where the telescope and the labs are and all that.
+And up at the top, yes, the image number two. Notice how close it is. Notice it's also oriented with the forehead toward the little reservation where the telescope and the labs are and all that.
 
 [00:27:37] Art Bell:  
 Yes.
