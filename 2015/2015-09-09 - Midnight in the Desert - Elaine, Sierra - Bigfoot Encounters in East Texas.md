@@ -1228,7 +1228,7 @@ Yeah.
 [01:40:12] Art Bell:  
 Well, I hope your phone line lasts, because if depending on how smart it is, I suppose if it knew it you were talking about it, you know, it'd
 
-[01:40:22] Elaine:  
+[01:40:22] Art Bell:  
 Probably unplug it.
 
 [01:40:24] Art Bell:  
