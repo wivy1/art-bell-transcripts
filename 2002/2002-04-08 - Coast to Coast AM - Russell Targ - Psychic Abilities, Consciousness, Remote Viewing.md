@@ -1427,7 +1427,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 It is indeed. My guest is Doctor Russell Targ. He's a remote viewer. He was in the CIA remote viewing program for many years. And if you have questions for him, we're going to lay heavily into the phones in this final segment. Stay right where you are. Back now to Doctor Russell Targ. Doctor Targ, Joe in Cheney, Washington asks probably the impossible, but asks, Doctor, please define time. How do you measure time? What is the matrix of time? Is there any way you can explain what you believe time is in a way that people can understand?
 
 [02:27:17] Russell Targ:  
-Time in physics is the distance between two events that happen at the same place. So that if you have 42nd Street in Broadway and you look at it, and then you look at it again, the distance between those two looks is said to be the time between them. So there really is no device that measures time. There's no paddle wheel you can put into the river of time and watch it spin. That would be very nice.
+Time in physics is the distance between two events that happen at the same place. So that if you have 42nd Street and Broadway and you look at it, and then you look at it again, the distance between those two looks is said to be the time between them. So there really is no device that measures time. There's no paddle wheel you can put into the river of time and watch it spin. That would be very nice.
 
 [02:27:49] Art Bell:  
 It would, wouldn't it?
