@@ -542,7 +542,7 @@ The government, the cover up is so firmly in place now that it's not a threat to
 Doesn't matter.
 
 [01:17:48] John Lear:  
-I mean, who? How many people are we talking to? Doesn't matter. People listen to it and think it's interesting and go on their business.
+I mean, who? How many people are we talking to? It doesn't matter. People listen to it and think it's interesting and go on their business.
 
 [01:17:56] Art Bell:  
 Well, that's true.
@@ -1250,7 +1250,7 @@ Hi, Art.
 Hi.
 
 [02:23:42] Caller 7 (Mike):  
-This is Mike from Milwaukee. I just wanted to ask Mr. Lear a question.
+This is Mike from Milwaukee. I just want to ask Mr. Lear a question.
 
 [02:23:46] Art Bell:  
 Okay.
@@ -1364,13 +1364,13 @@ Hi, Mr. Bell.
 Hi, Mr. Caller.
 
 [02:32:55] Caller 9:  
-Gentlemen, it's an honor to be a part of such a an incredible program with you, Art Bell, and John Lear. First of all, you-I chuckled when you mentioned about the ant farms. I knew Milton Levine, Uncle Milton's ant farms. You remember?
+Gentlemen, it's an honor to be a part of such a an incredible program with you, Art Bell, and John Lear. First of all, you-I chuckled when you mentioned about the ant farms. I knew Milton Levine, Uncle Miltie's ant farms. You remember?
 
 [02:33:14] Art Bell:  
 Oh sure.
 
 [02:33:14] Caller 9:  
-He was in Hollywood. He'd send the people in the vans out in the desert. He'd pay him a penny a piece for every ant they brought back in. John, God bless you. I'm sitting here. I'm kind of choked up. I'm looking at a photo with your dad, Bill, and myself in his office at Stead at the airbase there.
+He was in Hollywood. He'd send the people in the vans out in the desert. He'd pay them a penny apiece for every ant they brought back in. John, God bless you. I'm sitting here. I'm kind of choked up. I'm looking at a photo with your dad, Bill, and myself in his office at Stead at the airbase there.
 
 [02:33:34] John Lear:  
 Yeah.
@@ -1394,7 +1394,7 @@ Also, with your mother, I offered to put up the money to make the movie about yo
 Yeah, yeah.
 
 [02:34:06] Caller 9:  
-And I, so much I'd like to talk to you about. I'd love to shake your hand. Love to shake Art's hand. I've listened Art since the beginning.
+And there's so much I'd like to talk to you about. I'd love to shake your hand. Love to shake Art's hand. I've listened to Art since the beginning.
 
 [02:34:14] Art Bell:  
 Yeah, it's been a long. It's been a long road. Thank you very much. I guess somebody you knew in the past, John, or ran into somewhere. Obviously, yeah.
@@ -1592,7 +1592,7 @@ Well, no, it's not that long.
 No, even a short poem. Thanks anyway, but we don't read poems on the program. Wildcard line, you're on the air with John Lear. Hello.
 
 [02:41:54] Caller 15 (John):  
-Hi, this is John from Dublin, California. How you doing tonight?
+Hi, this is John from Dublin, California. How are you doing tonight?
 
 [02:41:56] Art Bell:  
 All right, John. How are you?
