@@ -18,7 +18,7 @@ Last week we talked for a while about the first words an intelligent computer wo
 
 And also last week we talked toward the end of the week a little bit about micro broadcasting, or in other words, the ability of everybody out there to have their own little broadcast station without license and the requirements and all the rest of that. And I received the following from Adam: "Art, I heard some discussion on your show concerning micro broadcasting. I attempted to call in but couldn't get in. Wanted to mention a few things. One, the FCC has two primary arguments against micro broadcasting. They are interference, pirate signals bleed into other parts of the band." Well, that is a reasonable objection. And I think that micro broadcasting could not, could not, occur in the present broadcast bands. That is not what I am suggesting. I don't think it would work. Ah, two, lack of bandwidth. There's only so much space on the dial. Well, there is an area actually between the top of the broadcast band and say three megahertz, where you could set up a band, a small band, albeit, for micro broadcasting. Same deal in the VHF range for FM. Yes, it could be done. Ah, the FCC rejects micro broadcasting because it represents competition with already licensed broadcasters who don't want any more competition. Well, that's valid, but I don't know it's a reason not to do it. I don't worry about that. Things that are popular find their way to whatever medium distributes. Doesn't matter, computers, satellites, radio, television. If something is popular, it finds its way, you know, to a popular format and is heard by many people. And that would apply to micro broadcasting as well. If something became very popular, then it would be on commercial broadcasting very quickly, more popular, syndicated further beyond that, and so forth and so on. So it would be a breeding ground for new talent and people with new ideas. No, I'm. I think that I'm in favor of the concept of micro broadcasting. However, not in the present AM or FM bands. They're pretty full. It would be a zoo. Instead, assign a new band, maybe one in AM above the present AM band, and another one somewhere in VHF. In other words, FM, and allow people without license, without regulation, well, I guess there might have to be some, but basically without regulation, to broadcast a short distance, maybe you know a mile, two miles, three miles, five, whatever. I think it's a good idea, and I wonder how the rest of you feel about that. All right, I want to lay this out a little more. I'm beginning to get behind the idea of micro broadcasting, and what I'm talking to you about now could end up being a multi-billion-dollar industry. Here are my ideas: A new AM band, small. It would not have to be large because there would not be that many stations that would go that far. Somewhere between the top of the present broadcast band and say about three megahertz, cut out a piece somewhere there, and that would be the AM portion. In VHF, cut out a piece somewhere near the present FM band. I don't know. You could look just below or just above. It wouldn't matter. And allow the American civilian population to, in effect, start their own small broadcast station. You'd have to work things out. 50 watts, 100 watts, 20 watts - I don't know what the power level would be. Allow it to be commercial. In other words, if you could get enough listeners, you want to go out and sell commercials? Fine, go do it. But these would be very small radio stations. They would not interfere with the present broadcast bands (AM or FM). It would spur an entire new industry for companies to produce radios that would receive these bands, and you could pretty much allow them to go on with only the barest of regulation. In other words, no regulation regarding program content, whatsoever, beyond the seven deadly words, and to not allow legal defamation, that sort of thing. But beyond that, not regulate them, and then sell radios to the public. Imagine, imagine all of the industries that would profit: people who would make and sell the transmitters, the associated radio gear and antennas, and all the rest of it. The companies that would make the receivers that would receive it on AM and FM both. People who would learn about the art of broadcasting, the talent pool that would be created. Inevitably, stars would be found and would rise from micro broadcasting into commercial broadcasting, or into the second level of commercial broadcasting, kind of like a baseball's AAA league and then on to the majors. Whatever. In other words, it would, and then there's just one more little thing. It would be a tremendous community service, because inevitably these small, little, tiny micro broadcasters would deal very nearly with neighborhood-level issues, that kind of thing, or whatever they wanted to do. I don't know. I thought I would run the idea by you and see what you thought. So, a lot of people talk about micro broadcasting in the present bands. My idea is to get some new bands. What do you think? Less competition, less opposition, and boy, would it make a lot of people a lot of money. We will be right back.
 
-[00:20:14] Ross Mitchell:  
+[00:20:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:51] Art Bell:  
@@ -581,7 +581,7 @@ First travel to? I would say probably two years into the future.
 [00:40:12] Art Bell:  
 Two years into the future. Boy, I don't know. I'd be- See, we know what happened in the past, but we don't know what's coming, do we? I'd have to think about that one. This is CBC.
 
-[00:40:53] Ross Mitchell:  
+[00:40:53] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:13] Art Bell:  
@@ -1347,7 +1347,7 @@ Senate Foreign Relations Committee members are unanimously moving forward Albrig
 [01:27:05] Giles Hudson:  
 Just 13 days after being reelected Speaker of the House, Newt Gingrich stands to become the first sitting Speaker to face a reprimand. The House today expected to vote to reprimand Gingrich for violating House rules. Federal Reserve Board Chairman Alan Greenspan testifies today on the Hill. Financial markets eagerly awaiting any hint of a hike in interest rates. The Dow Industrials not worried about that. Yesterday they closed up 11 points, a new record high, 6,843. Giles Hudson on the USA Radio Network.
 
-[01:27:58] Ross Mitchell:  
+[01:27:58] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:28:20] Art Bell:  
@@ -2446,7 +2446,7 @@ Okay.
 [02:06:18] Art Bell:  
 The way they build in China, with bamboo and so forth, pretty flimsy structures. A high magnitude quake has big consequences, and that might be big enough to have consequences. So, we'll check into it. From the high desert, this is CBC.
 
-[02:07:12] Ross Mitchell:  
+[02:07:12] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:07:33] Art Bell:  
@@ -2868,7 +2868,7 @@ Okay.
 [02:25:13] Art Bell:  
 Thank you very much. But you've got to remember there was commercial editing. In other words, they prepared that for a commercial broadcast and it was presented in clips, so it was, in fact, edited. For what it's worth, the autopsy has never been absolutely proven by anybody or anything to be a fake. Yet nobody knows. This is CBC.
 
-[02:26:18] Ross Mitchell:  
+[02:26:18] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:26:42] Art Bell:  
@@ -3462,7 +3462,7 @@ Okay. Can you? Okay. Yes, I will.
 [02:47:35] Art Bell:  
 All right. Stay right there.
 
-[02:48:07] Ross Mitchell:  
+[02:48:07] Ross Mitchell (recording):  
 Call Art Bell, toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:48:29] Art Bell:  
