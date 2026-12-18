@@ -241,7 +241,7 @@ Listen to the cicada, which often is confused with the locust, but that's a whol
 How much do you like cicadas, sir?
 
 [00:32:12] Caller 6 (Maurice):  
-Well, I've kind of studied a little bit of research here and there, and I've kind of got attracted to them because of the fact that they come up every year in the in the the one year ones. And when the tsunami hit a few years ago, and this and of course it was mentioned on the news broadcast. I think was sixty minutes that they brought this kind of thing up, and I thought, wow, this could be, you know, a help. And I and I know there's been animal research, you know, done with dog, dogs and cats and birds and things and how they
+Well, I've kind of studied a little bit of research here and there, and I've kind of got attracted to them because of the fact that they come up every year in the in the the one year ones. And when the tsunami hit a few years ago, and this and of course it was mentioned on the news broadcast. I think it was sixty minutes that they brought this kind of thing up, and I thought, wow, this could be, you know, a help. And I and I know there's been animal research, you know, done with dog, dogs and cats and birds and things and how they
 
 [00:32:45] Art Bell:  
 They know about earthquakes that kind of things. So why not?
@@ -439,7 +439,7 @@ I said, "What?"
 Yeah.
 
 [00:45:41] T. Lee Baumann:  
-So so that was my first introduction into this you know paranormal realm of what perhaps might be going on. So many things we don't understand on the other side.
+So so that was my first introduction into this you know paranormal realm of what perhaps might be going on. So many things that we don't understand on the other side.
 
 [00:45:52] Art Bell:  
 Well. How could that? I'm curious about just that patient. How could that be? How how could you find no signs of life? You said you were extra careful.
@@ -594,7 +594,7 @@ And in the bed next to me, she screams, which honestly she does on occasion when
 Wow!
 
 [01:03:02] T. Lee Baumann:  
-And you know that has never recurred, and to this day, I don't know if it was just coincidence or it was a meaningful experience.
+And you know that has never recurred, and to this day, I don't know if it was just coincidence or if it was a meaningful experience.
 
 [01:03:13] Art Bell:  
 For something like that, once will do.
@@ -755,7 +755,7 @@ Well, actually, I personally have not. There is a physicist again by the name of
 That's a good point.
 
 [01:21:42] T. Lee Baumann:  
-And what Schroeder came to synthesize was the fact that with that being the case, that you couldn't base the days of Genesis upon just the typical Earth day. He developed what he calls universal days, and he he develops it based upon a mathematical premise, which is somewhat complex, and I don't honestly think your listeners would be very interested. But he but he has a mathematical and scientific rationale for defining his universal days, and when he does, it brings together the Genesis story and science completely. It is just an incredible melding
+And what Schroeder came to synthesize was the fact that with that being the case, that you couldn't base the days of Genesis upon just the typical Earth day. He developed what he calls universal days, and he he develops it based upon a mathematical premise, which is somewhat complex, and I don't honestly think your listeners would be very interested. But he but he has a mathematical and scientific rationale for defining his universal days, and when he does, it brings together the Genesis story and science completely. It is just an incredible melding of science.
 
 [01:22:30] Art Bell:  
 May I ask this? Were his universal days linear? Were they linear, or were they not linear? In other words, was each day of a was it of a specific time, or were there differing spans of what we would call time for each one of these days?
@@ -1024,7 +1024,7 @@ That makes sense from the work you've done. That that's a logical extension.
 Yes,
 
 [01:50:35] Art Bell:  
-And it gives you, of course, since you're writing science fiction, it gives you a little bit of latitude playing areas that you're not quite certain of.
+And it gives you, of course, since you're writing science fiction, it gives you a little bit of latitude to play in areas that you're not quite certain of.
 
 [01:50:43] T. Lee Baumann:  
 Oh, it does, and I find it so easy to write when you're writing science fiction because all of a sudden you don't have to give justification for anything. That's right. However, having said that, at the same time, I want my novel to be scientifically accurate, and I have actually had a couple of university professors-one physics and one biology-who have actually donated their time and and effort to be able to review some of the areas to make sure that they are scientifically factual. So it's been a whole new avenue for me, which I am just thoroughly enjoying.
@@ -1192,7 +1192,7 @@ Huh. Just let me promise myself is I believe that I'm a natural scientist, and t
 Okay, you have a question.
 
 [02:13:33] Caller 12 (Mark):  
-Well, my first comment is: is if if you if you consider what God considers as time, without being out of our space and time, consider a yardstick. Zero would be two thousand years ago. Eighteen inches would be today, and thirty-six inches would be two thousand years ahead of us. If you had God's perspective of time, outside of our time, we talk about a collective consciousness. In our mind, are right now you can feel your toe and you can feel your finger at the same time. All right, imagine if your toe was ten million light years out there, your finger was ten million light years in the other direction. In your own mind, in your consciousness, you can feel both of those places at the same time. And it could be that the consciousness of God can actually be in those same two places, like we can feel our finger and our toe at the same time. My question is relates to physics and Einstein. Einstein predicted black holes. He knew black holes exist. Theoretically, he worked out that stars would collapse and black holes would be created. Nearly seventy, sixty, seventy years after Einstein, man saw light bending around black holes. In fact, man discovered that light is sucked into black holes, and there's probably an energy change with the acceleration of light in a black hole. So my question really is: with our perceptions, with our known perception, what we know today, light is matter, and we can now prove that light matter is susceptible to gravitational pull, just like any other matter in the universe. Yes. So I wanted to know how, if Doctor Baumann had ever considered that, and it's saying that light is God, and I believe that light is just another creation of God, and that it's maybe a vehicle of communication by God, but light by itself, in in our perception, is still matter.
+Well, my first comment is: is if if you if you consider what God considers as time, without being out of our space and time, consider a yardstick. Zero would be two thousand years ago. Eighteen inches would be today, and thirty-six inches would be two thousand years ahead of us. If you had God's perspective of time, outside of our time, we talk about a collective consciousness. In our mind, are right now you can feel your toe and you can feel your finger at the same time. All right, imagine if your toe was ten million light years out there and your finger was ten million light years in the other direction. In your own mind, in your consciousness, you can feel both of those places at the same time. And it could be that the consciousness of God can actually be in those same two places, like we can feel our finger and our toe at the same time. My question is relates to physics and Einstein. Einstein predicted black holes. He knew black holes exist. Theoretically, he worked out that stars would collapse and black holes would be created. Nearly seventy, sixty, seventy years after Einstein, man saw light bending around black holes. In fact, man discovered that light is sucked into black holes, and there's probably an energy change with the acceleration of light in a black hole. So my question really is: with our perceptions, with our known perception, what we know today, light is matter, and we can now prove that light matter is susceptible to gravitational pull, just like any other matter in the universe. Yes. So I wanted to know how, if Doctor Baumann had ever considered that, and it's saying that light is God, and I believe that light is just another creation of God, and that it's maybe a vehicle of communication by God, but light by itself, in in our perception, is still matter.
 
 [02:16:05] Art Bell:  
 Okay. All right. Light as matter, Doctor.
