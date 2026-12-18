@@ -598,7 +598,7 @@ Well, no, not really. It's just an AC drive. Tom Hanks is invested in the compan
 Huh?
 
 [00:37:12] Caller 12:  
-They're going to put these scaled down version of these in the Scion cars.
+They're going to put a scaled-down version of these in the Scion cars.
 
 [00:37:19] Art Bell:  
 The I guess my only question about electric cars would be, it's interesting, but you still have to get the electricity from the grid to run the car.
@@ -610,7 +610,7 @@ It's about a penny per mile to run a small vehicle. Do you have no golf cart or 
 No, I have some small electric. Oh, I don't know what you'd call them. Scooters? Yeah, scooters. I guess
 
 [00:37:44] Caller 12:  
-Those things are like next to nothing. You have to realize a cart weighs under two thousand pounds is about a penny a mile to run. If you get a four thousand pound vehicle, it's about two cents per mile.
+Those things are like next to nothing. You have to realize a car weighs under two thousand pounds is about a penny a mile to run. If you get a four thousand pound vehicle, it's about two cents per mile.
 
 [00:37:54] Caller 12:  
 The RAV4. Are you familiar with the RAV4 EV?
@@ -625,7 +625,7 @@ It is as efficient as the Prius, maybe more so, and it weighs another thousand p
 It is amazing, isn't it?
 
 [00:38:06] Caller 12:  
-Oh yeah, it's just electrical things are just efficient. The thing's been around for a long time. Tesla did a good thing. Too bad, you the powers that be don't want that sort of stuff.
+Oh yeah, it's just electrical things are just efficient. The thing's been around for a long time. Tesla did a good thing. Too bad. You know, the powers that be don't want that sort of stuff.
 
 [00:38:18] Art Bell:  
 You know, too bad indeed. All right, thank you very much. No, I'll look into that. That's pretty interesting. All right, I'm fascinated by vehicles that get extremely good mileage and cost very little to operate. It seems hard to believe. I mean, the laws of physics indicate that, you know, to get so much motion, it's going to cost you so much in electricity. To get x number of miles, it's going to cost you so much. Now, maybe he's correct about that cost, but it seems out of line on the low side. Maybe not. First time caller line, you're on the air. Hi.
@@ -649,13 +649,13 @@ Hey, Art. I was watching pro football today, and I think you're right about the 
 I know. During it's funny, isn't it? I mean, if there's a questionable call, they can collect I don't know twenty, thirty thousand votes from the audience about which way it's going to go between the time that they decide it's questionable and the time the referee comes out from under the little thing, ready to make his judgment.
 
 [00:40:35] Caller 14:  
-Yeah, yeah, I'm still pulling for our own human wetware. You know, our 90 plus water bods more important than the hardware connections, aren't you?
+Yeah, yeah, I'm still pulling for our own human wetware. You know, our 90% plus water bods more important than the hardware connections, aren't you?
 
 [00:40:44] Art Bell:  
 Indeed.
 
 [00:40:45] Caller 14:  
-Yeah. Well, anyway, an old Raider fan. I had season tickets back in '70 when George Blanda there, so I had a little heartbreak there. But looking forward to hearing to Lynne McTaggart this half tonight. So thanks for your time.
+Yeah. Well, anyway, an old Raider fan. I had season tickets back in '70 when George Blanda there, so I had a little heartbreak there. But looking forward to hearing to Lynne McTaggart tonight. So thanks for your time.
 
 [00:40:55] Art Bell:  
 So am I. Thank you very much for your call. East of the Rockies, you're on the air. Hello.
@@ -745,7 +745,7 @@ Well, it comes from the zero point field, which was what I concluded was the thi
 It is, really. This energy that we're talking about, Lynne, I know it's speculated about, but has physics actually proven that it really exists?
 
 [00:47:48] Lynne McTaggart:  
-Oh yeah, it's been around for forty or fifty years. I mean, the frustrating thing is that scientists, anybody knowing about quantum physics, is known about the zero point field, but it messes up their scientific equations. It makes them not fit. So physicists, for many years, have subtracted it out. You know, it's a process called renormalizing. And in my mind, it's so important. It's you know, it's been like subtracting out God.
+Oh yeah, it's been around for forty or fifty years. I mean, the frustrating thing is that scientists, anybody knowing about quantum physics, has known about the zero point field, but it messes up their scientific equations. It makes them not fit. So physicists, for many years, have subtracted it out. You know, it's a process called renormalizing. And in my mind, it's so important. It's you know, it's been like subtracting out God.
 
 [00:48:18] Art Bell:  
 Renormalizing. Now, renormalizing. If it doesn't fit, we'll throw it out, and then everything will be normal again.
@@ -1228,7 +1228,7 @@ Make no mistake about it, you're all on this ride. Good morning from the high de
 Well, I think that that's you know that kind of story gets repeated all the time to me about people who, on their own little basis, try sending out in excuse me intentions in all regards and you know get a result. Now, a lot of people who work on this again, this isn't necessarily scientific, but a lot of people working and you know self-help type people who talk about it, and also gurus of a variety of Eastern type philosophies, say that when you send out an intention, send it out as this as though it's already happened. You know, I have a new cat kind of thing. I am getting a new cat. You know, instead of future tense, I would like a new cat, something like that. It's just my new cat is here, and it's like. And they also say send it out and then forget about it. And a lot of healers talk about this too. They send out their healing intent and then they go on to something else.
 
 [02:14:48] Art Bell:  
-Yes, well, be careful what you intend. Be more than that story. Now you know a lot of this thing, a lot of the what we call the paranormal, particularly as it involves precognition, for example, appears to be so random in nature. There's nothing consistent about the ability or the power, and it seems to come on even unbidden. It just happens, but it's so irregular that scientists can't get their hands wrapped around it because it's not that repeatable. And they just love repeatable things.
+Yes, well, be careful what you intend. Be more than that story. Now you know a lot of this thing, a lot of the what we call the paranormal, particularly as it involves precognition, for example, appears to be so random in nature. There's nothing consistent about the ability or the power, and it seems to come even unbidden. It just happens, but it's so irregular that scientists can't get their hands wrapped around it because it's not that repeatable. And they just love repeatable things.
 
 [02:15:22] Lynne McTaggart:  
 Well, I think this is why you know it comes back to the idea of us wanting to do experiments and to work on it. I mean, a lot of scientists just don't they don't believe it, so they don't look at it.
