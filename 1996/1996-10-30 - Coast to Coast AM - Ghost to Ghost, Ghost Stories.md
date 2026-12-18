@@ -1114,7 +1114,7 @@ We, you know, we looked around. We, you know, even for something, you know, a lo
 [01:02:41] Art Bell:  
 I'm sure it did. I'm sure it did, especially at sea, which is kind of an eerie thing anyway. Thank you very much for the call. It is a little eerie to be at sea. There's nothing around, or is there?
 
-[01:03:02] Ross Mitchell:  
+[01:03:02] Ross Mitchell (recording):  
 This is CBC.
 
 [01:03:04] Art Bell:  
@@ -1964,7 +1964,7 @@ And that's really all there is to it. He never, he never meant to hurt anybody. 
 [01:42:45] Art Bell:  
 Well, your idea of neat, I very much appreciate your call, sir. But I don't know that that's my idea of neat. That's more than a coincidence. I guess, if it happened to you and it didn't come to you in a frightening form, it would be, his word, neat. But I think I would have to experience that calm and that lack of concern and worry personally before I would regard it as neat. Burning is not a good way to go.
 
-[01:43:26] Ross Mitchell:  
+[01:43:26] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [01:43:28] Art Bell:  
@@ -2254,7 +2254,7 @@ And she was running a mile a minute you know back to the car and she had tears r
 [01:56:54] Art Bell:  
 Well, I too lived there many years, sir, at Kadena first Kadena Air Force Base, then Naha, and I can tell you, there were many bloody battles on that island. Many people died. Very violent deaths on that island. That's Okinawa, and it's a haunted island. We will be back.
 
-[01:57:44] Ross Mitchell:  
+[01:57:44] Ross Mitchell (recording):  
 1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:58:12] Art Bell:  
@@ -3546,7 +3546,7 @@ Thank you, Art.
 [02:56:30] Art Bell:  
 Take care. Familiar? Do you know what a familiar is? Maybe you don't want to.
 
-[02:56:45] Ross Mitchell:  
+[02:56:45] Ross Mitchell (recording):  
 This is CBC.
 
 [02:56:48] Art Bell:  
