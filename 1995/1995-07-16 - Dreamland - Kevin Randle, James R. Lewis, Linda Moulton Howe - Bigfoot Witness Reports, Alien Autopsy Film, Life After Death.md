@@ -798,7 +798,7 @@ Well, I, I don't. A lot of the the little accoutrements of of magic vary across 
 [00:58:22] Art Bell:  
 Okay, okay, we're we're at a break point. We've got a break here, and that's where we'll pick up because that provokes a wonderful question. We'll be back. This is Dreamland.
 
-[00:58:35] Unknown Speaker 3:  
+[00:58:35] Unknown Speaker 3 (recording):  
 Talk 102.
 
 [00:58:43] Jim:  
