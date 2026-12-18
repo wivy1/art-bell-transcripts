@@ -1402,7 +1402,7 @@ All right, hold it right there. We'll break here at the top of the hour. Incredi
 [02:07:29] Unknown Speaker 2:  
 Made
 
-[02:08:46] Ross Mitchell:  
+[02:08:46] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:09:22] Art Bell:  
