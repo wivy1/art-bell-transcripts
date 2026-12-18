@@ -490,7 +490,7 @@ Well, I think it's possible. But I was going to ask you, have you ever heard any
 Oh, of course. Michael Drosnin wrote the Bible Code.
 
 [00:31:26] Caller 7:  
-Right. Well, I came across that on the internet, and I flipped through it. I found it very interesting, and I was reading all the articles where they had found out that once they believed it to be true, and then they found out that that could happen with any text randomly, and they used Bill Gates as an example.
+Right. Well, I came across that on the internet, and I flipped through it, and I found it very interesting, and I was reading all the articles where they had found out that once they believed it to be true, and then they found out that that could happen with any text randomly, and they used Bill Gates as an example.
 
 [00:31:42] Art Bell:  
 A lot of people think Bill Gates is the antichrist.
@@ -568,13 +568,13 @@ No, the radio's down.
 Oh, that's your dog.
 
 [00:35:00] Caller 8:  
-That's our. Oh, that's our dog. Yes. All right. The reason why I called. Yes. Is that in 1983? I want to make this real quick. 1983. I checked out a book at Sarasota, Florida, from the library. It was called "Philadelphia Experiment."
+That's our. Oh, that's our dog. Yes. All right. The reason why I called. Yes. Is that in 1983? I want to make this real quick. In 1983, I checked out a book at Sarasota, Florida, from the library. It was called "Philadelphia Experiment."
 
 [00:35:14] Art Bell:  
 Oh, yes.
 
 [00:35:15] Caller 8:  
-Now a few years ago, in Fayetteville, North Carolina, I tried to check out this book again, but they did not have a copy of it, and they told me they could do a search nationwide to all the libraries and order borrow this copy for me.
+Now a few years ago, in Fayetteville, North Carolina, I tried to check out this book again, but they did not have a copy of it, and they told me they could do a search nationwide to all the libraries in order to borrow this copy for me.
 
 [00:35:28] Art Bell:  
 Yes.
@@ -589,7 +589,7 @@ No, it's called the Philadelphia Experiment.
 Well, I checked it out for two weeks out of the library in Florida back in 1983. Now I cannot find a copy of this book anywhere, and everybody.
 
 [00:35:59] Art Bell:  
-Well, all right. The best I can do for you, thank you for the call, and I'll do it, is to try and get hold of Al Bielek. It's been a while since I've talked to Al. Maybe too long. Oh, by the way, I've got some news. Now that I think about it, I'll hold it till after the top of the hour. But I have some important guest news for you. West of the Rockies, you're on the air. Hello. Hello.
+Well, all right. The best I can do for you, thank you for the call, and I'll do it, is to try and get hold of Al Bielek. It's been a while since I've talked to Al. Maybe too long. Oh, by the way, I've got some news for you. Now that I think about it, I'll hold it till after the top of the hour. But I have some important guest news for you. West of the Rockies, you're on the air. Hello. Hello.
 
 [00:36:28] Caller 9:  
 Hello.
@@ -919,7 +919,7 @@ Hi, George.
 Okay. Had a you had a call around before talking about Al Bielek, and you were wondering where he is?
 
 [00:54:56] Art Bell:  
-Well, not so much. I said I was going to try and contact him. You're going to have to talk real strong in your phone, yell at us.
+Well, not so much. I said I was going to try and contact him. You're going to have to talk real strong on your phone, yell at us.
 
 [00:55:01] Caller 13 (George):  
 All right.
@@ -1471,7 +1471,7 @@ Which may or may not be trustworthy. They're doing some experiments right now ov
 Hey, buddy.
 
 [01:17:38] Art Bell:  
-Hey there. Turn your radio on.
+Hey there. Turn your radio off.
 
 [01:17:39] Caller 19 (Carl):  
 This is Carl in Minneapolis. The radio's down.
@@ -1525,7 +1525,7 @@ That's right.
 How many hours is that?
 
 [01:18:57] Art Bell:  
-116 hours and 15 minutes, and it no longer is a record. Haven't been for quite a while. A guy in Denver broke it.
+116 hours and 15 minutes, and it no longer is a record. It hasn't been for quite a while. A guy in Denver broke it.
 
 [01:19:04] Caller 19 (Carl):  
 Okay. Well, check this out. I have a record that you did a lot of good, a lot better, a lot more good than that guy in Denver. I'm sure with your record and what you did, and let's do it again, Art. Let's save a bunch of kids. Let's help some kids out.
