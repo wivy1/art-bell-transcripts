@@ -121,7 +121,7 @@ It's kind of weird, yeah, but it's a real nice place out here.
 Oh, it's beautiful in Pahrump. And as a matter of fact, keep your eyes open out there.
 
 [00:17:28] George Knapp:  
-Oh, I know. I've heard some very prominent broadcast personalities and seen some interesting things out here.
+Oh, I know. I've heard some very prominent broadcast personalities have seen some interesting things out here.
 
 [00:17:33] Art Bell:  
 It's- so it has been reported. All right, where to start with you, George? I think since we've got you for a greater period of time, let's find out a little bit about your history. I know that you were a very traditional, and I guess still are, journalist. You worked for Las Vegas television. Give us a little idea of where your career has been.
@@ -763,7 +763,7 @@ So one of the first people I sought out was one of the primary leaders in the Ba
 Well, presumably though, if they are the ones who created us and God created them, that wouldn't be necessary.
 
 [01:15:51] George Knapp:  
-I guess that's true. I also spoke to some Mormon, some folks in the Mormon community here in Nevada. The Mormons are very conservative, as you know. The alien reality, they have no problem with it. In fact, much of their teaching suggests that we came from other planets. We were in essence seeded here. So, I think the idea that people would panic, that religions would crumble, is probably exaggerated. Just on the basis of those kinds of conversations.
+I guess that's true. I also spoke to some Mormon, some folks in the Mormon community here in Nevada. The Mormons are very conservative, as you know. The alien reality, they have no problem with it. In fact, much of their teaching suggests that we came from other planets. We were in essence seeded here. So, I think the idea that people would panic, that religions would crumble, is probably exaggerated. Just on the basis of those kinds of concepts.
 
 [01:16:17] Art Bell:  
 I know, but I'll tell you right now, George, if the saucer came down and they walked out and they weren't in front of the White House or some other relatively safe area, somebody would fill them full of lead.
@@ -782,7 +782,7 @@ I have never been approached to make a documentary on it. I did include a segmen
 
 I suspect it's like a lot of other UFO cases. Billy Meier might have been onto something, was getting some genuine information, had some genuine contact, started drawing attention, and drew the attention of intelligence agencies or others who wanted to discredit him.
 
-We heard over and over again the story about a a model that was found in a barn. I don't know that anyone has actually ever seen that model, but you hear that story over and over again.
+We heard over and over again the story about a a model that was found in a barn. I don't know that anyone has actually ever seen that model, but you heard that story over and over again.
 
 [01:17:45] Caller 6:  
 Well, both are the defectors from the group, and how can one man create all those four or five different variations of UFOs? Plus, he had in those days 8mm footage. I mean, the man is honest, of course. The nuts gonna fly into UFO researchers' space when the time comes because the million-dollar myth is not going to go away, and eventually a worldwide distribution of this information will come forward.
