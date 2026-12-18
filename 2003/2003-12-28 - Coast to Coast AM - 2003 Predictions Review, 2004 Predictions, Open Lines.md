@@ -3096,7 +3096,7 @@ Thank you.
 [02:30:21] Art Bell:  
 All right. Take care. Boy, that would be a monster if all the gold coins were fake.
 
-[02:30:40] Ross Mitchell:  
+[02:30:40] Ross Mitchell (recording):  
 Can't believe what you're hearing. Listen to it again when you sign up for Streamlink at `www.coasttocoastam.com`. It's only 15 cents a day. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:05] Art Bell:  
