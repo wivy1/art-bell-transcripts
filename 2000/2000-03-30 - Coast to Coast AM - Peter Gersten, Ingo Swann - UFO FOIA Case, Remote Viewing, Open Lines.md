@@ -599,7 +599,7 @@ The plant guy.
 Yes, of course.
 
 [00:46:51] Ingo Swann:  
-We were talking about the speed that these perceptions take place with. You know, they're really fast most of the time. And so he, I was saying, you know, who understands this kind of thing? And so he mentioned Dr. Harold Puthoff, whom I'd never heard of, who was interested, a physicist interested in tachyon theories. So I eventually wrote him a letter, and he called up right away and was interested because he had made a proposal to do to find new ways of looking at information transference among people and things, and I it just turned out that my letter sort of fell into that category, so that's how this began. And he was working at SRI, the Stanford Research Institute.
+We were talking about the speed that these perceptions take place with. You know, they're really fast most of the time. And so he, I was saying, you know, who understands this kind of thing? And so he mentioned Dr. Harold Puthoff, whom I'd never heard of, who was interested, a physicist interested in tachyon theories. So I eventually wrote him a letter, and he called up right away and was interested because he had made a proposal to do to find new ways of looking at information transference among people and things, and I it just turned out that my letter sort of fell into that category, so that's how this began. And he was working at SRI, that's Stanford Research Institute.
 
 [00:47:45] Art Bell:  
 Stanford. Mm-hmm.
@@ -671,7 +671,7 @@ Since then,
 But nevertheless, this instrument would be highly, highly sensitive, obviously.
 
 [00:52:14] Ingo Swann:  
-Well, I walked into the place and I said, " Well, where's the detector?" I wasn't told anything, you know, and so they looked at me. There were about nine people there, and they said, " You're standing on it," and I would look down at this cement floor and everything. So I said, " Well, gosh. So I drew it. I used my whatever you visualization and everything, and I said, well, I have to try and locate it down there somehow. So I did my little magic on locating it, and I started drawing it. And when I was in process of drawing it, it stopped dead in its tracks.
+Well, I walked into the place and I said, " Well, where's the detector?" I wasn't told anything, you know, and so they looked at me. There were about nine people there, and they said, " You're standing on it," and I would look down at this cement floor and everything. So I said, " Well, gosh. So I drew it. I used my whatever you want, visualization and everything, and I said, well, I have to try and locate it down there somehow. So I did my little magic on locating it, and I started drawing it. And when I was in process of drawing it, it stopped dead in its tracks.
 
 [00:52:51] Art Bell:  
 It stopped.
@@ -953,7 +953,7 @@ And it was especially after it got classified, which I encouraged it to be at th
 But one can imagine that easily. Yep. So, so you don't rule out the possibility that at some level it is still going on.
 
 [01:14:38] Ingo Swann:  
-Oh, I don't rule it out at all, especially with regards to Japan and China. Americans only respond to things; they very seldom take the initiative unless it involves money and territory. But interest in this is, I mean, a really big interest, big time interested in this has been going on in Japan and China for some time.
+Oh, I don't rule it out at all, especially with regards to Japan and China. Americans only respond to things; they very seldom take the initiative unless it involves money and territory. But interest in this is, I mean, a really big interest, big-time interest in this. It's been going on in Japan and China for some time.
 
 [01:15:04] Art Bell:  
 Well, the Chinese are not exactly, other than some trade, our best friends at the moment. So, if they're doing it, I would think that.
@@ -1034,7 +1034,7 @@ Well, I left SRI about five times.
 Five five times
 
 [01:21:31] Ingo Swann:  
-Over this issue, and I said, you know, I'd really rather go back to New York and write a novel and try to earn some money or something. I mean, you know, and there, you know, I'm an artist. Like I just as well take this time and paint.
+Over this issue, and I said, you know, I'd really rather go back to New York and write a novel and try to earn some money or something. I mean, you know, and there, you know, I'm an artist. I'd just as well take this time and paint.
 
 [01:21:46] Art Bell:  
 Well, I once got fired by a boss six times. So there you are. Ideas of your own, in other words, avenues of research that you wanted to pursue that they were not interested in. I would take it to mean that.
@@ -1106,7 +1106,7 @@ Oh, I don't know.
 Well, yes, you do.
 
 [01:26:37] Ingo Swann:  
-I don't really. I think that, you know, another book that I had self-published called Psychic Sexuality. I mean, people pick up sex vibes like mad from each other, and this has never been researched because it's it opens the door to the greater realm of psychoenergetics, you know, and it's just no. I mean, if as long as there are secrets and preferred information and power structure that where the power is collected at the top and not distributed very fairly down throughout the rest of it, these power structures don't want this because you know power is probably not has enough problems.
+I don't really. I think that, you know, another book that I had to self-publish called Psychic Sexuality. I mean, people pick up sex vibes like mad from each other, and this has never been researched because it's it opens the door to the greater realm of psychoenergetics, you know, and it's just no. I mean, if as long as there are secrets and preferred information and power structure that where the power is collected at the top and not distributed very fairly down throughout the rest of it, these power structures don't want this because you know power is probably not has enough problems.
 
 [01:27:27] Art Bell:  
 The whole
@@ -1166,10 +1166,10 @@ This is an issue, right?
 Well, it is, yes.
 
 [01:29:21] Ingo Swann:  
-People interpret reality from with their personal frames of reference, and if they don't have frames of reference that can incorporate this kind of thing, then that's how they function, you know. And if, for instance, you know, if they use the parapsychology frame of reference to try to understand these things, this is the wrong frame of reference. You have to use frames of reference that involve perception and receptors on the human body that receive different kinds of information and things like that. So this is a problem in perceptual information processing, and it has nothing to do with these few terms that have become popular, but actually don't mean anything because they're the wrong frames of reference. So people that say these things, I'm very appreciative of the American genius that occupies a great part of these chains of command. You know, I mean, there are really some really smart people that are around. There are a lot of idiots too, but there's lots of smart people working on these things. And I mean, you know, this is an area to be investigated. But the discoveries in it are so sensitive that the general public has to become convinced there's nothing to it,
+People interpret reality from with their personal frames of reference, and if they don't have frames of reference that can incorporate this kind of thing, then that's how they function, you know. And if, for instance, you know, if they use the parapsychology frame of reference to try to understand these things, this is the wrong frame of reference. You have to use frames of reference that involve perception and receptors on the human body that receive different kinds of information and things like that. So this is a problem in perceptual information processing, and it has nothing to do with these few terms that have become popular, but actually don't mean anything because they're the wrong frames of reference. So people that say these things, I'm very appreciative of the American genius that occupies a great part of these chains of command. You know, I mean, there are really some really smart people that are around. There are a lot of idiots too, but there's lots of smart people working on these things. And I mean, you know, this is an area to be investigated. But the discoveries in it are so sensitive that the general public has to become convinced that there's nothing to it,
 
 [01:30:48] Art Bell:  
-But it's the exact opposite, isn't it? I've got a lot of messages here saying, you know, I've really always wanted to know. I'm just not 100% convinced there is even such a phenomena as remote viewing. Is there any question whatsoever in your mind, but that remote viewing is an absolutely true discipline that it is real?
+But it's the exact opposite, isn't it? I've got a lot of messages here saying, you know, Art, I've really always wanted to know. I'm just not 100% convinced there is even such a phenomena as remote viewing. Is there any question whatsoever in your mind, but that remote viewing is an absolutely true discipline that it is real?
 
 [01:31:11] Ingo Swann:  
 Well, I mean that could be my personal opinion, but the evidence is that the SRI program was funded for 20 years, well, actually 18 years, and if there was no reality here, then that funding would have stopped the second year, right?
@@ -1898,7 +1898,7 @@ That's still in print.
 On Amazon. Opening to the infinite human multi-dimensional potential.
 
 [02:29:29] Ingo Swann:  
-You're talking about Your Nostradamus Factor.
+Are you talking about Your Nostradamus Factor?
 
 [02:29:33] Art Bell:  
 I'm talking about a book called Opening to the Infinite Human Multi-dimensional Potential. Now.
@@ -2198,7 +2198,7 @@ It's missing Learjet Tim from Cold Lake, Alberta, Canada.
 Yes, sir.
 
 [02:44:22] Caller 2 (Tim):  
-Heck of a compliment from Ingo Swann about being the number one interviewer. It was nice. After listening for five years, I have to concur with that.
+Heck of a compliment from Ingo Swann about being the number one interviewer. It was nice. After listening for five years, I'd have to concur with that.
 
 [02:44:31] Art Bell:  
 Oh, thank you.
