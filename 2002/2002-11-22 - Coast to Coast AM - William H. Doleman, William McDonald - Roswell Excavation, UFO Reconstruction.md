@@ -1061,7 +1061,7 @@ And aerial photography from 1954, and compared them.
 Yes.
 
 [01:19:59] William H. Doleman:  
-Thinking that if there was a gouge, it would show up on the 1954 photography, but not on the 1946 photography. And he did find a feature right smack about almost exactly where it should be on the photography, but it was also on the 1946 photography. After the project was over, and after they had done filming me looking at the weather balloon and the alternative furrow, I acquired that aerial photography from Mr. Hyndman and inspected it myself. And I did it using a mirror stereoscope, which the photographs are in pairs that overlap, so you can actually see the ground in three dimensions when you use the stereoscope. And it magnifies at the same time. And I looked on it, and sure enough, there was this feature with the same curvature on the 1954 photography.
+Thinking that if there was a gouge, it would show up on the 1954 photography, but not on the 1946 photography. And he did find a feature right smack about almost exactly where it should be on the 1954 photography, but it was also on the 1946 photography. After the project was over, and after they had done filming me looking at the weather balloon and the alternative furrow, I acquired that aerial photography from Mr. Hyndman and inspected it myself. And I did it using a mirror stereoscope, which the photographs are in pairs that overlap, so you can actually see the ground in three dimensions when you use the stereoscope. And it magnifies at the same time. And I looked on it, and sure enough, there was this feature with the same curvature on the 1954 photography.
 
 [01:20:50] Art Bell:  
 Huh.
