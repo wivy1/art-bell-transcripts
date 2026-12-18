@@ -1945,7 +1945,7 @@ Say goodbye, J.C. Say goodbye, America. Good night, America. Ah, he's gone. So, 
 [01:47:53] Richard Dolan (recording):  
 Hello, I'm Richard Dolan. Please join us at the Greater New England UFO Conference on Friday and Saturday, October 16th and 17th, at Leominster City Hall Auditorium in Leominster, Massachusetts. Other speakers: Marc D'Antonio, Rey Hernandez, Paul and Ben Eno, Jan Harzan, Roxie Zwicker, and more. Admission is $25 for adults, $10 for age 12 and under. Visit the website at `www.newenglandufo.com`.
 
-[01:49:20] Ross Mitchell:  
+[01:49:20] Ross Mitchell (recording):  
 From the Kingdom of Nye in the high desert, this is Midnight in the Desert with Art Bell. Please ring Art's Bell at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:49:33] Art Bell:  
