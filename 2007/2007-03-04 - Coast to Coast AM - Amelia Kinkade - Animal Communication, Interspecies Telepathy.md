@@ -531,7 +531,7 @@ Well, that's the beginning. The beginning is the unconditional love. Here's a cr
 [00:59:26] Art Bell:  
 All right, I'll tell you what, Amelia. We're already at a break point. Hold tight. No, when we come back, crash course is where we're going, and that's exactly what I want is a crash course. So Amelia Kinkade is our guest. She is able to know what animals feel. She's able to be inside of them. She's able to talk to them. We'll be right back.
 
-Well, all right. This is one of the best animal communicators in the United States, maybe in the world, top 100 psychic. But she aims it all at animals, and she's the first one that I've ever spoken to it can actually get inside of an animal. Be walking two feet above the ground, as an animal would see through its eyes, hear through its ears, smell through its nose-the heightened sense, the incredibly heightened sense of smell that a dog would have. And I've got quite a few stories for her. But in a moment, we're going to get a crash course on how we can do it.
+Well, all right. This is one of the best animal communicators in the United States, maybe in the world, a top 100 psychic. But she aims it all at animals, and she's the first one that I've ever spoken to that can actually get inside of an animal. Be walking two feet above the ground, as an animal would see through its eyes, hear through its ears, smell through its nose-the heightened sense, the incredibly heightened sense of smell that a dog would have. And I've got quite a few stories for her. But in a moment, we're going to get a crash course on how we can do it.
 
 Once again, Amelia Kinkade. Amelia, welcome back. I very much want to hear this crash course on how. And I think of myself as pretty sensitive, but I've never made it inside one of my cats. So yeah, a crash course. How can we begin? How does it work?
 
@@ -647,7 +647,7 @@ Into your heart.
 Yeah, into your heart.
 
 [01:14:45] Amelia Kinkade:  
-Getting and then silent, as quiet, as reverent as you possibly can. Then I reach out to God, Goddess, all that is, into the universe itself, with a sense of gratitude, knowing that we are all one, that the cells within the body of God should be able to communicate with each other, and they can. And then you reach out toward that animal, so it's heart, God, animal.
+Getting as silent, as quiet, as reverent as you possibly can. Then I reach out to God, Goddess, all that is, into the universe itself, with a sense of gratitude, knowing that we are all one, that the cells within the body of God should be able to communicate with each other, and they can. And then you reach out toward that animal, so it's heart, God, animal.
 
 [01:15:13] Art Bell:  
 So at the point that you get yourself isolated, as it were, and all of the world around you has gone away, you can then reach out only with intent to a specific animal.
@@ -767,7 +767,7 @@ So the quality of left field that it's so strange. You ask the dog his favorite 
 How do you delineate between what the cat's feeling, and same problem remote viewers have, and your own imagination.
 
 [01:30:08] Amelia Kinkade:  
-Because you check your instrument first. If you are a completely clear instrument, let's say that you don't have a bad knee, or let's say that you do, and you're aware of that, so you log that information. Then we ask the donkey on the stage. This really happened in London. Incredible story. I had 150 people in a room, and we had a donkey on the stage, and the owner said to me - the guardian, excuse me - "Is the donkey in any pain?" I look out and I ask the question. I look out into the audience, and dozens of people had one hand over their left jaw, and they were all kind of going ow. It was really obvious. Then I started walking around, and three people in the audience had drawn something that looked like a little lightning bolt. Now this is getting to the dun dun dun dun stage.
+Because you check your instrument first. If you are a completely clear instrument, let's say that you don't have a bad knee, or let's say that you do, and you're aware of that, so you log that information. Then we ask the donkey on the stage. This really happened in London. Incredible story. I had 150 people in a room, and we had a donkey on the stage, and the owner said to me - the guardian, excuse me - "Is the donkey in any pain?" I look out and I ask the question. I look out into the audience, and dozens of people had one hand over their left jaw, and they were all kind of going ow. It was really obvious. Then I started walking around, and three people in the audience had drawn something that looked like a little lightning bolt. Now this is getting to the dun dun dun dun dun stage.
 
 [01:31:04] Art Bell:  
 Yeah, yeah,
@@ -881,7 +881,7 @@ I have one story, and I think this is in The Language of Miracles, where I was t
 Okay, all right. Once you've realized all of this about living beings, all living beings, then it invokes a lot of questions about, for example, eating animals, performing experiments on animals for the benefit of human beings. All of that jumps out at you as you realize that they're as sacred as the next living thing. Now, how do you feel about that?
 
 [01:45:34] Amelia Kinkade:  
-I think that it's going to take a lot of time, and over the decades, things are gradually starting to evolve. If we're here long enough even have things evolve. I'm a big believer in free range food, and I think there's a big difference between having some animal that was factory farmed. There's a difference between death and torture. We're all going to die, and I'm not promoting the people out there that are going to live their life off steak. But the point being, if an animal is tortured every moment of its life, I'm more concerned about the quality of their life than the quantity of life.
+I think that it's going to take a lot of time, and over the decades, things are gradually starting to evolve. If we're here long enough to even have things evolve. I'm a big believer in free range food, and I think there's a big difference between having some animal that was factory farmed. There's a difference between death and torture. We're all going to die, and I'm not promoting the people out there that are going to live their life off steak. But the point being, if an animal is tortured every moment of its life, I'm more concerned about the quality of their life than the quantity of life.
 
 I think there's a big difference between a lamb that was standing by the side of the road, out in a beautiful field with its family under the stars in the rain in New Zealand, and a lamb that is in a factory farm, being tortured daily. I don't think we have the right to do that. I am 100% anti vivisection. That means I don't believe in laboratory animals at all, at all under any circumstances.
 
@@ -895,7 +895,7 @@ Yeah, I don't think we have the right to torture other animals, and so much of t
 Maybe you can answer this. Obviously, or at least you know, on the outside, some animals are clearly, from our perspective, more intelligent than other animals. Is that in fact true? And as you talk to these animals, is that apparent to you?
 
 [01:47:51] Amelia Kinkade:  
-I don't believe in that kind of hierarchy, and I think if we're judging it against human intelligence, if we're comparing it to, this fox as intelligent as a human? Well, it may be the most intelligent fox within the arena of what it means to be a fox, or to be a badger, or to be a sparrow. It's a completely different paradigm. Our idea of intelligence is a hierarchy that simply doesn't work. That's yesterday's science, and in so much cruelty has been rationalized in the name of that. That we're more intelligent than they are. No, we're not. Some of the most intelligent conversations I've ever had in my life were with rats.
+I don't believe in that kind of hierarchy, and I think if we're judging it against human intelligence, if we're comparing it to, is this fox as intelligent as a human? Well, it may be the most intelligent fox within the arena of what it means to be a fox, or to be a badger, or to be a sparrow. It's a completely different paradigm. Our idea of intelligence is a hierarchy that simply doesn't work. That's yesterday's science, and in so much cruelty has been rationalized in the name of that. That we're more intelligent than they are. No, we're not. Some of the most intelligent conversations I've ever had in my life were with rats.
 
 [01:48:40] Art Bell:  
 With rats.
@@ -931,7 +931,7 @@ Okay. Let me give you a thumbnail sketch of this. Let's say that we're looking a
 Okay. Well, this is obviously at the very next level. In other words, establishing some kind of communication in the way you described earlier in the crash course, and now what you're describing is going to be the next level of learning because you're talking about a sort of scanning and recognizing individual organs that are not vibrating at the right level.
 
 [01:51:48] Amelia Kinkade:  
-Mm-hmm. And you'll get little tinges of pain or discomfort or nausea in your own body. Now, the first level really is a mental ping pong. Where we do something very simple, like what color is the dog's food bowl? We may have 100 people in the room, and so many people say blue and white, blue and white, blue and white, blue and white. The exceptional student may say blue and white striped with a little brown bone in the center of this ceramic bowl, and they're spot on because they're able to go into that animal's mind just for a moment and envision that you're hungry. Look out the dog's eyes and see what color's the food bowl. We say, is the dog in love? What is his favorite other dog in the whole world look like? I can't tell you how many people within one room will say, oh, it's a little white Bichon, it's a little white scruffy poodle, it's a little white something. I mean, one of the ways that we know that this works is because there's so much uniformity. It's scientifically impossible.
+Mm-hmm. And you'll get little tinges of pain or discomfort or nausea in your own body. Now, the first level really is a mental ping pong. Where we do something very simple, like what color is the dog's food bowl? We may have 100 people in the room, and so many people say blue and white, blue and white, blue and white, blue and white. The exceptional student may say blue and white striped with a little brown bone in the center of this ceramic bowl, and they're spot on because they're able to go into that animal's mind just for a moment and envision that you're hungry. Look out the dog's eyes and see what color's the food bowl. We say, is the dog in love? What does his favorite other dog in the whole world look like? I can't tell you how many people within one room will say, oh, it's a little white Bichon, it's a little white scruffy poodle, it's a little white something. I mean, one of the ways that we know that this works is because there's so much uniformity. It's scientifically impossible.
 
 And then when they start yelling out names, it's shocking. When you've got a whole group of people saying, oh well, the owner's sister's name is Jessie, Jessie, Jessie, Jackie, Jackie. She's blonde. It's her sister. Blah blah blah. And then all those people are right. So we may start with very simple things like favorite food, favorite activity. What's your favorite toy look like? Where's the cat's favorite spot in the house? And I'll actually have people who can draw the entire house. And where is the couch? And where are the windows? And it's- and is oftentimes the most skeptical students. They'll come in saying, "Oh, I can't do it." They end up being spectacular.
 
@@ -1038,7 +1038,7 @@ They're brilliant cats. They're very smart.
 They're very, very special, magical.
 
 [02:02:00] Art Bell:  
-All right, I've got a lot of people want to talk to you, so let's see what we've got out there. Mike in Ohio, you're on with Amelia Kinkade. Hi.
+All right, I've got a lot of people who want to talk to you, so let's see what we've got out there. Mike in Ohio, you're on with Amelia Kinkade. Hi.
 
 [02:02:07] Caller 8 (Mike):  
 Good evening, Art and Amelia.
