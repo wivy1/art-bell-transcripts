@@ -2111,7 +2111,7 @@ Good. Where are you?
 [01:44:47] Caller 34:  
 I'm in
 
-[01:44:48] Art Bell:  
+[01:44:48] Caller 34:  
 Milwaukee.
 
 [01:44:49] Art Bell:  
