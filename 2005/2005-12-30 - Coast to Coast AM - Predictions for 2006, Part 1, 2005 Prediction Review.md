@@ -685,7 +685,7 @@ Oh, you moved as a result of it.
 Yes, I did.
 
 [00:41:29] Art Bell:  
-All right, there you have it, number 13. Usually an unlucky number, though not for me. She says a magnetic, a gigantic magnetic disturbance. Now this comes from Zeta Reticuli. The Zeta Reticulans, I guess. A magnetic disturbance, a gigantic one, affecting, in her case, the Midwest. No doubt, much more than that, but in her case, the Midwest part of our country, something that would turn the skies brown and the Northern Lights to the area. So some big magnetic. Well, we've had nothing. We've certainly had nothing, but interesting predictions so far. Some of these are really interesting and unusual and obviously thought out. Wildcard line, you're on the air. Hello.
+All right, there you have it, number 13. Usually an unlucky number, though not for me. She says a magnetic, a gigantic magnetic disturbance. Now this comes from Zeta Reticuli. The Zeta Reticulans, I guess. A magnetic disturbance, a gigantic one, affecting, in her case, the Midwest. No doubt, much more than that, but in her case, the Midwest part of our country, something that would turn the skies brown and bring the Northern Lights to the area. So some big magnetic. Well, we've had nothing. We've certainly had nothing, but interesting predictions so far. Some of these are really interesting and unusual and obviously thought out. Wildcard line, you're on the air. Hello.
 
 [00:42:17] Caller 14 (Robert):  
 Hello, Art. This is Robert from Los Angeles.
@@ -1474,7 +1474,7 @@ My name is Ken.
 Ken, and your prediction, Ken?
 
 [01:12:17] Caller 29 (Ken):  
-My prediction is that, and I'm a conservative Republican in the most Republican state. It's not wishful thinking. I just have this nine feeling that George Bush is going to resign under a cloud, facing impeachment.
+My prediction is that, and I'm a conservative Republican in the most Republican state. It's not wishful thinking. I just have this gnawing feeling that George Bush is going to resign under a cloud, facing impeachment.
 
 [01:12:34] Art Bell:  
 That sounds like wishful thinking.
@@ -2026,7 +2026,7 @@ Do you still have your Geo Metro? Isn't that what you used to have?
 I have two of them, sir.
 
 [01:31:36] Caller 38 (Rick):  
-Yeah, and you also had the Trans Am. Do you still have it?
+Yeah, and you also have the Trans Am. Do you still have it?
 
 [01:31:39] Art Bell:  
 Absolutely.
