@@ -1169,7 +1169,7 @@ You're not a great photographer.
 No, no, no. So I, you know, I get it developed, and I say, man, this is this is great. It's you know, it's centered. I give the and there's nothing on the photograph. It's just normal looking, you know, setting there.
 
 [01:35:48] Art Bell:  
-You mean these lights were?
+You mean these lights were in the middle?
 
 [01:35:49] Neal Sibley:  
 No, no, no, no. The lights are not on the photograph. So I give the negative back, and then you know, I have multiple copies made because I'm going to send them out to Hollywood with my, you know, synopsis or whatever. And this thing shows up on the second generation photographs. It's on all of them.
@@ -1304,7 +1304,7 @@ Yes. What happened? I'm going to backtrack here a little bit. But when I when th
 Yeah.
 
 [01:46:22] Neal Sibley:  
-But yet I was a little uncomfortable with it, as you can imagine. But I then, as I said, looked on the map and realized that I was born just a few miles from that farm. Then, of course, I moved when I was three. Now, I couldn't understand if this thing was true. Why had I never heard of it? So I called a friend in North Mississippi. Now, this is significant because it's the first person I called, and I knew he was a very well-read person. I wanted, I thought, if anybody knew about this, he might know. But I didn't really think he would. And he, when I called him, he's, I know out of balance. He said my best friend was the world's leading authority back in the seventies on this.
+But yet I was a little uncomfortable with it, as you can imagine. But I then, as I said, looked on the map and realized that I was born just a few miles from that farm. Then, of course, I moved when I was three. Now, I couldn't understand if this thing was true. Why had I never heard of it? So I called a friend in North Mississippi. Now, this is significant because it's the first person I called, and I knew he was a very well-read person. I wanted, I thought, if anybody knew about this, he might know. But I didn't really think he would. And he, when I called him, he said, "I know a lot about it." He said my best friend was the world's leading authority back in the seventies on this.
 
 [01:47:00] Art Bell:  
 Oh.
@@ -1742,7 +1742,7 @@ Yeah. So anyhow, at that point I knew this was all real. So I took that advice, 
 Lucille.
 
 [02:13:25] Neal Sibley:  
-Yeah. Then Lucille. Okay. And then it hung up. And thought, well, that was odd. I was so busy I didn't think much of it. It was just strange. But when I got ready to go to bed, that little voice, which I'm a, you know, the Holy Spirit just spoke to me and said, and it's just like somebody talking to you, just clear as a bell. Anyhow, said that voice was Lucifer.
+Yeah. Then Lucille. Okay. And then it hung up. And I thought, well, that was odd. I was so busy I didn't think much of it. It was just strange. But when I got ready to go to bed, that little voice, which I'm a, you know, the Holy Spirit just spoke to me and said, and it's just like somebody talking to you, just clear as a bell. Anyhow, said that voice was Lucifer.
 
 [02:13:50] Art Bell:  
 Oh.
@@ -1754,7 +1754,7 @@ So I'm thinking, yeah, that's what that's what that you know, you wouldn't expec
 Maybe the voice was really saying Lucifer isn't Lucifer. It's Lucille. It's the devil's a woman. Sorry. Go ahead.
 
 [02:14:13] Neal Sibley:  
-Anyhow, so. I thought. Well, it's just somebody in Hollywood at that time. I was sending out, you know, synopsis with the history and everything, basically the footage she would receive, and I just thought, well, somebody's having fun, and that's their cell phone. You know, the office they wouldn't call from the office, and they're just, you know, messing with me. I didn't think much about it.
+Anyhow, so. I thought. Well, it's just somebody in Hollywood at that time. I was sending out, you know, synopsis with the history and everything, basically the photo that she would receive, and I just thought, well, somebody's having fun, and that's their cell phone. You know, the office they wouldn't call from the office, and they're just, you know, messing with me. I didn't think much about it.
 
 [02:14:34] Art Bell:  
 Right.
