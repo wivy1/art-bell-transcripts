@@ -815,7 +815,7 @@ No, so I was a little upset about that. I called them on the phone and they said
 Okay.
 
 [00:54:51] George Green:  
-That's exactly what we did. And the young lady named Bruni answered the door, and I said, "I'm George Green. I put the money up for the movie, you know, the book that's being put out right now on you." And I said, "I put money into the movie that's being made about you right now, the Contact movie." And they said, "We never heard of you." And I said, "Well, that can I can understand that." And I says, "I'm really here because the information that has been given to me is so profound. I want to verify it myself, and if it's really true, then I'm going to assist you guys in getting the information out."
+That's exactly what we did. And the young lady named Bruni answered the door, and I said, "I'm George Green. I put the money up for the movie, you know, the book that's being put out right now on you." And I said, "I put money into the movie that's being made about you right now, the Contact movie." And they said, "We'd never heard of you." And I said, "Well, that can I can understand that." And I says, "I'm really here because the information that has been given to me is so profound. I want to verify it myself, and if it's really true, then I'm going to assist you guys in getting the information out."
 
 [00:55:26] Art Bell:  
 Okay, where did the information that you were talking about come from? I mean, did you get it firsthand?
@@ -1514,7 +1514,7 @@ There's a lot of energy, unusual energy for sure. I, yeah, I wouldn't have the s
 Wow, what an honor, Art. This is Eric in Cheyenne. Hi. So good to talk to you. I just, I guess, wanted to say about disclosure. It's too important a thing to edit. Not necessarily the. Sorry, I'm a little nervous. The guest you had on tonight, but you were concerned about John Lear and so forth.
 
 [01:33:49] Art Bell:  
-Regarding the guest I had on tonight, did you were you able to grasp coherency and what we were doing there?
+Regarding the guest I had on tonight, did you were you able to grasp coherency in what we were doing there?
 
 [01:33:59] Caller 11 (Eric):  
 No, not very well.
@@ -2600,7 +2600,7 @@ Absolutely, golf courses and greenery where it was not meant to be by Mother Nat
 Yeah, and you get a lot of these people on here that are trying to say there's all kinds of strange reasons for it. It might be just something as simple as arid land now being irrigated.
 
 [02:33:21] Art Bell:  
-Well, you absolutely can't rule it out. I've always been, you know, I live with my wife and I live in the desert, and we leave our we have desert landscape. In other words, we don't try and bring the greenery to a place where it doesn't belong, unless it's greenery that flourishes, you know, in this particular environment. In other words, meant to be here. I do think that too many people across the desert southwest are bringing Boston with them, bringing L.A. with them. Well, actually, L.A. is another poor example because minus the water from the dam, it too would be mostly desert. The minute you get in from the ocean, you're pretty much in the desert, were it not for artificial irrigation. So the man has a point. That could produce changes. Wildcard line, you're on the air. Hello.
+Well, you absolutely can't rule it out. I've always been, you know, I live - my wife and I live in the desert, and we leave our we have desert landscape. In other words, we don't try and bring the greenery to a place where it doesn't belong, unless it's greenery that flourishes, you know, in this particular environment. In other words, meant to be here. I do think that too many people across the desert southwest are bringing Boston with them, bringing L.A. with them. Well, actually, L.A. is another poor example because minus the water from the dam, it too would be mostly desert. The minute you get in from the ocean, you're pretty much in the desert, were it not for artificial irrigation. So the man has a point. That could produce changes. Wildcard line, you're on the air. Hello.
 
 [02:34:17] Caller 32 (Joe):  
 Good morning, Art. This is Joe, listening late in the night on KLBJ 590 AM, Austin, Texas.
@@ -2972,7 +2972,7 @@ And it's like well, first of all, what was it doing out at three o'clock in the 
 It's not remotely triangular.
 
 [02:49:26] Caller 39:  
-No, and you know it was the time of day that made it really suspicious. And also the speed. How this thing it lifted up, like you said, it wasn't nothing motorized on it, no sound. Lifted up to a certain point and just like disappeared.
+No, and you know there was a time of day that made it really suspicious. And also the speed. How this thing it lifted up, like you said, it wasn't nothing motorized on it, no sound. Lifted up to a certain point and just like disappeared.
 
 [02:49:43] Art Bell:  
 That's precisely. In our case, we just watched it float out across a valley. But you know, I mean, we've had millions and millions of these reports. We could take them ad nauseum on this program. Obviously, many many Americans have seen them, like yourself. I have seen one myself. My wife has seen one, so it's a fairly common experience. The only question is, what are they? Are they ours, or are they theirs? Is there really even a theirs out there? In other words, are we being watched? Are we being toyed with, played with? Are we undergoing a slow leak of information? That is to say, breaking finally, I suppose, one day into full-blown knowledge that we do have company on this planet. I don't know the answers to those things, but that's why we're here to explore them. This is Crystal Gayle to take us on out of here. Everybody have a grand week. George will be back tomorrow night. Good night.
