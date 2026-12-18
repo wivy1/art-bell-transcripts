@@ -245,7 +245,7 @@ Yeah, we can. You're allowed to buy radios, but it was completely capitalistic s
 Yeah, you had to buy the radios. They weren't.
 
 [00:35:49] Caller 4 (Jacob):  
-Oh yeah, we had to buy the radios. But I mean, in a normal state-run facility, there's a lot of opportunities for education. There's opportunities for just rehabilitation, counseling.
+Oh yeah, we had to buy the radios. But I mean, in a normal state-run facility, there's a lot of opportunities for education. There's opportunities for just rehabilitation, counseling, things like that.
 
 [00:36:00] Art Bell:  
 What did they have you doing?
@@ -734,7 +734,7 @@ And my, that's quite a feat because we don't know how to duplicate it today.
 That's true.
 
 [01:17:55] John Cogan:  
-And so anyway, naturally, yes, it would. Someone could take that slant. Now that's not the case because we do have.
+And so anyway, naturally, yes, it would. Someone could take that slant. Now that's not the case because we do have a lot of things.
 
 [01:18:03] Art Bell:  
 Well, I'm just suggesting. I mean, there are believe me creationists who cite who have science behind them. They claim on their side, and they do cite scientific facts. Now those facts could be certainly drawn from what you're suggesting about what happened to man and when man began to sort of recover. They could be drawing scientific facts from that time and concluding that man has only been here for 6,000 years.
@@ -1045,7 +1045,7 @@ Is that simple? Yeah. So they notice it first in a temperate climate like Los An
 I see.
 
 [01:41:33] Art Bell:  
-Yes. You're not. You're not going to get that kind of noticeable change that you are where you have ice that is in this thin little world where it lives and as ice.
+Yes. You're not. You're not going to get that kind of noticeable change that you are where you have ice that is in this thin little world where it lives and has ice.
 
 [01:41:42] John Cogan:  
 I see.
@@ -1531,7 +1531,7 @@ Well, again, the Chicxulub impactor supposedly came in at a 30-degree oblique an
 Yeah, but what about if it's water?
 
 [02:15:29] Caller 12:  
-Well, that'll probably have a definite effect, but then you'd see tsunami debris, which you definitely see in the Chicxulub impactor.
+Well, that'll probably have a definite effect, but then you'd see tsunami debris, which you definitely see in the Chicxulub impact structure.
 
 [02:15:38] Art Bell:  
 Okay, well then let's ask specifically about that tsunami debris, John.
