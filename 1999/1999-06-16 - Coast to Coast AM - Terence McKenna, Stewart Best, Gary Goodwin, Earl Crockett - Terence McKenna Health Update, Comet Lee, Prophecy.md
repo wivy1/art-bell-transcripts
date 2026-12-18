@@ -379,7 +379,7 @@ Good night.
 [00:38:50] Art Bell:  
 That's Terence McKenna, folks. That's Terence. Now, again, if you would like to donate to the Terence McKenna Research Foundation, you can do so by making out a check to that Terence McKenna Research Foundation, Box 3287, La Jolla, California, Zip Code 92038. The Terence McKenna Research Foundation, Box 3287, La Jolla, California, Zip Code 92038. So that's Terence. We're going to do something more about Terence. Keep listening. I'm Art Bell.
 
-[00:39:57] Unknown Speaker 1:  
+[00:39:57] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-8033. If you've never called Art before, you may use the first time caller line at 775-727-1222, and the wild card line is 775-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is Premiere Radio Network.
 
 [00:41:38] Ross Mitchell (recording):  
@@ -911,7 +911,7 @@ They've absolutely just left out spaces of several months in two different place
 [01:21:32] Art Bell:  
 Several months. Well, I can see then how that would lead to "We lost it." All right, everybody, hold on. We're going to break here at the top of the hour and then come back. I'm Art Bell. This is Coast to Coast AM. We're talking Comet Lee. If you want to know more, stick around.
 
-[01:22:12] Unknown Speaker 1:  
+[01:22:12] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-8033. If you've never called Art before, you may use the first-time caller line at 775-727-1222, and the wildcard line is 775-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is Premiere Radio Networks.
 
 [01:23:51] Ross Mitchell (recording):  
@@ -1349,7 +1349,7 @@ Sure.
 [02:03:21] Art Bell:  
 All right, stay right there. We'll second that one. Good morning, everybody. Stewart Best is here, and we are going to take calls following the break. Nostradamus said it, we interpret. You make up your own mind.
 
-[02:04:26] Unknown Speaker 1:  
+[02:04:26] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-8033. If you've never called Art before, you may use the first time caller line at 775-727-1222, and the wildcard line is 775-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is Premiere Radio Networks.
 
 [02:05:55] Ross Mitchell (recording):  
@@ -1869,7 +1869,7 @@ Whether it hits the earth or doesn't hit the earth, it's like a harbinger. It's 
 [02:44:04] Art Bell:  
 All right, hold it right- hold it right there. We're at the top of the hour, and we will be right back. You're listening to Coast to Coast AM. I'm Art Bell, and what you're listening to is prophecy. I want you to bear that in mind. Want to take a ride? Stay tuned.
 
-[02:45:14] Unknown Speaker 1:  
+[02:45:14] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies may call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-8033. If you've never called Art before, you may use the first time caller line at 775-727-1222, and the wild card line is 775-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is Premiere Radio Network.
 
 [02:46:26] Ross Mitchell (recording):  
