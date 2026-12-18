@@ -395,7 +395,7 @@ Which is pretty far out, but maybe they got the power. I don't know.
 Well, not if you were listening last night. It's not far out. In fact, if you were listening last night, the invasion's underway and has been for some time in modern times. "Not that long," said the good doctor. Not that long, but in modern times, it's been underway for a while now. Wildcard line, you're on the air. Hello.
 
 [00:30:33] Caller 6:  
-Well, thanks a lot. I'm calling here, Sequoia tonight. You know who is over there too, of son of a bush himself. All right. My question is, did you happen to have the opportunity because you do have that a busy schedule? See the last of the seven-year Star Trek: Voyager.
+Well, thanks, Art. I'm calling near Sequoia tonight. You know who is over there too, of son of a bush himself. Art, my question is, did you happen to have the opportunity, because you do have a busy schedule, to see the last of the seven-year Star Trek: Voyager?
 
 [00:30:55] Art Bell:  
 No,
@@ -404,7 +404,7 @@ No,
 Quite good.
 
 [00:30:56] Art Bell:  
-No, I sure didn't. You're right. I've got a terrible schedule, and that prevents me from seeing most television. Actually,
+No, I sure didn't. You're right. I've got a terrible schedule, and that prevents me from seeing most television, actually.
 
 [00:31:04] Caller 6:  
 Well, I guarantee you will find that interesting. Time travel and time paradoxes was portrayed, and
