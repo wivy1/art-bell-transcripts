@@ -1061,7 +1061,7 @@ I don't possess it, but I know the guy who has it, and there's actually a copy i
 I sure would love to lay my hands on that. I'm sure somebody will send me a copy of the photograph.
 
 [01:58:28] Eltjo Haselhoff:  
-I'll send you I'll tell you all about it. I will promise.
+I'll send you an email. I'll tell you all about it. I will promise.
 
 [01:58:31] Art Bell:  
 Please do: `artbell@mindspring.com`. All right, all right. Then this will be an easy jump for you. It says here you were senior clinical scientist at the in the magnetic resonance marketing department of a leading provider of medical imaging equipment, where you specialized in the use of MR in the battle against heart disease. Now, I have had all of these strange stories. I want to just give you a brief idea of what I've had, professor, of people who work in magnetic resonance clinics, and they have told me some on the air and some off the air, professor, that they have seen really weird things that they will not talk about with their bosses in and around MRI machines, very large MRI machines. They have seen entities. They have seen things that they refuse to talk about because they'll get fired. Does that surprise you?
