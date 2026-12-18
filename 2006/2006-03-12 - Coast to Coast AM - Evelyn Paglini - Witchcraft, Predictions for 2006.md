@@ -26,7 +26,7 @@ Yeah, back in May.
 In May, no kidding. Yeah. You know, I kind of remember.
 
 [00:09:03] Caller 1 (Michael):  
-Yeah, there was a Dutch station on. We were sequencing. You came in there. It was kind of cool.
+Yeah, there was a Dutch station on. We were CQing. You came in there. It was kind of cool.
 
 [00:09:07] Art Bell:  
 Yeah.
@@ -275,7 +275,7 @@ Thirteen years. Legend crap has got to stop.
 Thirteen years I've grown up with you. Thirteen years of listening to you and being fascinated by your side, fighting with you by your side, laughing with you by your side, crying with you by your side. Not at all. You've done it all.
 
 [00:20:38] Art Bell:  
-Well, I don't know. You're just trying. This is just called to make me feel old, isn't it?
+Well, I don't know. You're just trying. This is just a call to make me feel old, isn't it?
 
 [00:20:42] Caller 5:  
 Well, hey, that means I'm old too. So let's not go there.
