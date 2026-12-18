@@ -713,7 +713,7 @@ Cool.
 Yeah, too cool, too cool. And are we to believe that some hoaxster thought all of this up, giving all of this that much thought, and then had some incredibly precise team go out and do all of this in the middle of the night? I don't think so.
 
 [00:35:01] Richard C. Hoagland:  
-No, and if people can go and look on this page and slide up a couple of glyphs, you'll see we've got ground truth images of the crop lay in the Arecibo duplicate, and it's as intricate and as I really think non-hopeful, as the lay in the face glyph,
+No, and if people can go and look on this page and slide up a couple of glyphs, you'll see we've got ground truth images of the crop lay in the Arecibo duplicate, and it's as intricate and as, I really think, non-hoaxable as the lay in the face glyph,
 
 [00:35:19] Art Bell:  
 Right, right, and the 409 version, and the
