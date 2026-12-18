@@ -1265,7 +1265,7 @@ Actually, I would probably say that the sightings really took off after we explo
 Well, that's okay too. All right, so that's another two years, right? 1945. So, so we've had sixty years of this, a little more than sixty years. Add sixty years to 1492, right? So now we're talking about you know 1552, and start asking the North American natives, "Do you think you're being visited by Europeans?" You know, they probably wouldn't be sitting around debating it and arguing the merits of the case. They knew.
 
 [01:54:41] Art Bell:  
-No. Although, actually, you can go right back to the Stone Age, there were some interesting scrawlings, very interesting scrawlings in stone. So, these sightings may have been going on for as long as we're able to record them.
+No. Although, actually, you can go right back to the Stone Age, and there were some interesting scrawlings, very interesting scrawlings in stone. So, these sightings may have been going on for as long as we're able to record them.
 
 [01:54:56] Seth Shostak:  
 Yes, that's true. But there are other, of course. But there are other explanations that I'm, you know, there are. There you have a problem where the evidence is old and it's ambiguous. I guess what I'm would ask you is what I would ask the people who send me the emails about this sort of thing, and that is, give me your best case. You know what is the case that convinces you? Because having ten thousand sightings, that doesn't necessarily mean a thing.
@@ -1424,7 +1424,7 @@ Let's say from above the broadcast band up to 30 megahertz, and the what we do i
 Yep.
 
 [02:09:56] Art Bell:  
-Okay. If there was a extraterrestrial signal coming toward Earth, wouldn't the ionosphere on the other side virtually eliminate that signal or reflect that signal and prevent it for the most part from reaching Earth?
+Okay. If there was an extraterrestrial signal coming toward Earth, wouldn't the ionosphere on the other side virtually eliminate that signal or reflect that signal and prevent it for the most part from reaching Earth?
 
 [02:10:12] Seth Shostak:  
 Well, it would certainly be attenuated. I mean, that's true, and that's one of the reasons that SETI usually doesn't observe at those frequencies because of the problems with the ionosphere. Now, you know, you could argue several things. One, you could say, look, the fact that we have this problem with our ionosphere - that's a very temporary problem because as soon as we do what Jim suggested and we put the whole experiment on the backside of the moon, there is no ionosphere on the moon, and all these frequencies are good and there isn't any interference. And so what the heck? The aliens will assume that we've at least done that, because we will do that within 50 years or whatever. Okay, but there's another point here, and that is that the universe is actually pretty noisy at those frequencies. There's just this background static. When you when your television station goes off the air and you're just looking at the TV set, you see all this snow on the screen. Most of that's just noise in your receiver, but some of it, about 10 percent of it, is actual cosmic static. Because the at these low frequencies, I say low, they're low for SETI, the universe is pretty noisy, and ET will know that too. So, I think if they were really trying to get in touch, they'd probably crank up the dial a little higher.
@@ -1490,7 +1490,7 @@ It is. Yes.
 Yeah.
 
 [02:15:13] Seth Shostak:  
-It's true, and of course that's something that's also possibly relevant to SETI because you know the radio waves only go at the speed of light, and the same is true of gravity waves and just about anything else you might want to use. But what about you know quantum entanglement, which is kind of a buzzword these days, where you have a couple of a particle separated by who knows how many light years, and you shake this one and it immediately shakes the other one. You do something to this one, and its twin a thousand light years away immediately, not at the speed of light, but immediately, changes. Could you use that to communicate faster than the speed of light?
+It's true, and of course that's something that's also possibly relevant to SETI because you know the radio waves only go at the speed of light, and the same is true of gravity waves and just about anything else you might want to use. But what about you know quantum entanglement, which is kind of a buzzword these days, where you have a couple of particles separated by who knows how many light years, and you shake this one and it immediately shakes the other one. You do something to this one, and its twin a thousand light years away immediately, not at the speed of light, but immediately, changes. Could you use that to communicate faster than the speed of light?
 
 [02:15:51] Art Bell:  
 So far, they say no. That any communication attempts have always failed, but nevertheless, it occurs. And to the human mind, it can't occur without some kind of communication, right?
