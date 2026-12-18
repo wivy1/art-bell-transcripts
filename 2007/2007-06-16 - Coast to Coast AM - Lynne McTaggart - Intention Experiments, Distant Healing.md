@@ -632,7 +632,7 @@ Exactly, and our intention was to lower it to
 Lower it. In other words, to to calm the plants or people.
 
 [00:52:15] Lynne McTaggart:  
-Exactly, exactly. Now, I have to say, Popp was very, very, very skeptical that this was going to work. He kept saying, "Listen, Lynne, this is a little bit strange," and so we did our intention. And as I say, they didn't know when we were sending it. And afterward, when he did all his calculations, and remember, his equipment can count it photon by photon, he found that there was a significant effect on all four targets. And he was he was blown away. And in fact, one of his scientists, who's been studying the effect of a healer in a room doing healing, found that it was a very similar effect in what happened to the light. That the light had changed in these all of these living things very similarly to the light, the kind of change that occurs when a healer is sending healing.
+Exactly, exactly. Now, I have to say, Popp was very, very, very skeptical that this was going to work. He kept saying to me, "Listen, Lynne, this is a little bit strange," and so we did our intention. And as I say, they didn't know when we were sending it. And afterward, when he did all his calculations, and remember, his equipment can count it photon by photon, he found that there was a significant effect on all four targets. And he was he was blown away. And in fact, one of his scientists, who's been studying the effect of a healer in a room doing healing, found that it was a very similar effect in what happened to the light. That the light had changed in these all of these living things very similarly to the light, the kind of change that occurs when a healer is sending healing.
 
 [00:53:07] Art Bell:  
 Okay, may I ask how much change there was, and did it in fact coincide with your random ten-minute intervals?
@@ -1635,7 +1635,7 @@ First of all, Art, happy Father's Day.
 Thank you.
 
 [02:31:36] Caller 18 (Bob):  
-And I've got a date picked out for the experiment. If it works, I think it would be a magical date seven seven seven. And in regards to athletes, I had a coach tell me what he said to his team always worked. Winners make it happen. Losers let it happen. Lynne, you said something with the geo connection, and I connected real quick. When the full moon appears, the high tides, the earthquakes are prevalent. Babies deliver, and people have sleeping disorders. And one last thing, could we add hypnotists as a third group to try the experiment? And all in the call and listen off the air.
+And I've got a date picked out for the experiment. If it works, I think it would be a magical date seven seven seven. And in regards to athletes, I had a coach tell me what he said to his team always worked. Winners make it happen. Losers let it happen. Lynne, you said something with the geo connection, and I connected real quick. When the full moon appears, the high tides, the earthquakes are prevalent. Babies deliver, and people have sleeping disorders. And one last thing, could we add hypnotists as a third group to try the experiment? And I'll end the call and listen off the air.
 
 [02:32:07] Art Bell:  
 All right, thank you.
