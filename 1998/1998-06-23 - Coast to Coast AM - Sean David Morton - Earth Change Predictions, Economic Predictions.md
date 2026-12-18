@@ -461,7 +461,13 @@ Running all the way up through the Mississippi, through Memphis, Tennessee. Now,
 Which has been thought to be a fairly geologically stable area.
 
 [00:45:36] Sean David Morton:  
-You would think, but there have been a series of over the last few years a series of very substantial quakes in Pennsylvania, running along Pennsylvania and New York. Now, I don't see. Looking at it right now, up I hear music. Is that music? Are we at the bottom of the hour? That's music. Okay. Looking at it right now, and actually, when we come back, let me tell you exactly what I'm seeing for that particular area right along the New Madrid Fault, and also up through the northern parts of Colorado, and through Wyoming and Utah.
+You would think, but there have been a series of over the last few years a series of very substantial quakes in Pennsylvania, running along Pennsylvania and New York. Now, I don't see. Looking at it right now, up I hear music. Is that music? Are we at the bottom of the hour?
+
+[00:45:52] Art Bell:  
+That's music.
+
+[00:45:53] Sean David Morton:  
+Okay. Looking at it right now, and actually, when we come back, let me tell you exactly what I'm seeing for that particular area right along the New Madrid Fault, and also up through the northern parts of Colorado, and through Wyoming and Utah.
 
 [00:46:07] Art Bell:  
 All right, I'm sure you've got everybody's attention. Any anybody? Here's another one for you, Sean David Morton, the prophet with more hits than Vince and Larry, the crash test dummies. We'll be right.
