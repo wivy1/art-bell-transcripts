@@ -13,7 +13,7 @@ And by the way, we have announced on Facebook. I don't know if you received the 
 
 A couple of items in the news. Obama's power plant climate plan shifts to the courts. Of course, he wants to clamp down on power plants. You know, emissions. A new federal plan that, if successful, would attempt to slow down global warming by dramatically shifting the way Americans get and use electricity. Touting the plan at a White House ceremony, he described his unprecedented carbon dioxide limits as the biggest step ever taken on U.S. climate. On that point, at least his opponents agreed. They denounced it, of course, as an egregious federal overreach that would spend all kinds of money on things that we shouldn't spend it on and send power prices surging. And you know, if you look at Obamacare and what that did, you got to listen to this, I guess. Former President Jimmy Carter is okay, but he has undergone a liver operation to remove a little something in his liver that shouldn't be there. They're saying he'll be fine. It really was an elective kind of thing, but you know, when a president has something like this, it's certainly worth noting. This is from the Anomalist and a chupacabra apparently has hit a Russian village. Now this is interesting. Dozens of chickens were slaughtered. The carcasses and feathers strewn about after what definitely looks like a violent encounter, and no blood. This would be a Linda item. No blood. These attacks were fast and accurate, leaving behind only one live chicken who can tell no stories, unfortunately. But they're thinking this looks very much like a chupacabra type of attack. All right. There is a prominent scientist now who I'm going to look for, Dr. Lanza is his name, and he thinks that consciousness. And I so agree to this. He thinks that consciousness may be the answer to everything. Everything. Wouldn't that be something? So we will seek him out, get him on the air, and ask all about it. All right, we're going to take a very quick break, I think, and when we get back, we're going to attempt to get to Stephen Bassett. Now I'm not sure we're going to make it for some reason he hadn't been there. But Stephen, if this music doesn't wake you up. Nothing will, buddy. Stephen Bassett, we're looking for you, and we'll be right back. This is Midnight in the Desert.
 
-[00:10:40] Ross Mitchell:  
+[00:10:40] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight from the Kingdom of Nye. This is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:10:54] Art Bell:  
@@ -189,7 +189,7 @@ Maybe I can make a cameo appearance in a film when we get to California. I will 
 [00:31:08] Leo Ashcraft:  
 The robot bounced around the Boston area and was briefly taken to sea. One day it took in a Red Sox game, checking off one of the items on the bucket list created for it. But hitchBOT never made it off the East Coast. The creators were sent an image of the vandalized robot Saturday, but couldn't track its location because the battery was dead. They said they don't know who destroyed it or why. The robot was designed to be a talking travel companion and could toss out factoids and carry limited conversation. A GPS in the robot tracked its location and a camera randomly snapped photos about every 20 minutes to document its travels. During past travels, the robot attended a comic convention and a wedding, and it had its portrait painted in the Netherlands. It once spent a week with a heavy metal band. With the robot destroyed, Zeller said she was concerned about children who loved hitchBOT and followed it on social media. Her team doesn't plan to release the last photo of it to protect young fans who might be distraught. I'm Leo Ashcraft for Dark Matter News.
 
-[00:32:28] Ross Mitchell:  
+[00:32:28] Ross Mitchell (recording):  
 Feel free to sniff our packets. Then, with a smile on your face, please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:32:40] Art Bell:  
@@ -588,7 +588,7 @@ Okay, bye.
 [00:52:33] Art Bell:  
 I appreciate it. Take care. Well, whatever it was, it was real. That's the one thing I know. It was real. This is Midnight in the Desert.
 
-[00:54:17] Ross Mitchell:  
+[00:54:17] Ross Mitchell (recording):  
 Midnight in the Desert is a wild trip across the day's divider. Get your ticket to ride by calling 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:54:30] Art Bell:  
@@ -1159,7 +1159,7 @@ An ex-aerospace worker came forward and admitted that the chemtrail devices that
 
 Scientists have made the world's first white laser light. Since being invented in 1960, lasers have been put to use in all sorts of applications, from computers and printers to fiber optics and surgery. But for this entire period, there was one thing in particular that lasers simply could not do: produce white light. Now a team of researchers has finally announced that they've managed just that, creating a device that can emit in any color across the visible spectrum, a requirement for white lasers. Normally, lasers can only produce a single wavelength, meaning that they are restricted to one particular color of light. This color is dictated by the structure of the semiconductor, which is usually a solid chemical element or compound arranged into crystals, and is what produces the light when a voltage is applied to it. The team of researchers from Arizona State University have been able to create a semiconductor that has three different sections, which, when stimulated, emit red, green, and blue, and thus combine to form white. The milestone puts lasers closer to eventually becoming a mainstream light source, brighter and more energy efficient. They could replace LEDs and even be used to make more accurate and vivid colors on computer and television screens. In addition, technology is under development to create light-based wireless communication, known as LiFi, which could potentially be more than ten times faster than Wi-Fi. I'm Leo Ashcraft for Dark Matter News.
 
-[01:26:15] Ross Mitchell:  
+[01:26:15] Ross Mitchell (recording):  
 What's said in the dark stays in the dark. Call Midnight in the Desert at 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:26:27] Art Bell:  
@@ -1969,7 +1969,7 @@ So I go on Facebook, I find my boyfriend's Facebook account, and there's an upda
 [02:04:58] Art Bell:  
 Wow. Wow. All right, listen, I gotta go. But what a story! Thank you. You know, even law enforcement uses Facebook to find people now. So I'm not surprised. But what a story. This is Midnight in the Desert. I'm Art Bell. Stay right there.
 
-[02:06:47] Ross Mitchell:  
+[02:06:47] Ross Mitchell (recording):  
 Midnight in the Desert, exclusively on the Dark Matter Digital Network, with Art Bell, invites you to call now. 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:07:00] Art Bell:  
@@ -2210,7 +2210,7 @@ A new jaw-dropping up-close video displays the eruption of the Piton de la Fourn
 
 CNN has reported that worms can invade your brain if you eat this common food. Once you consume them, they can move throughout your body, your eyes, your tissues, and most commonly your brain. They leave doctors puzzled in their wake as they migrate and settle to feed on the body they're invading. A classic parasite, but this one can get into your head. A British man was found to have a tapeworm moving inside his brain in 2013. This form of tapeworm had never been seen before in the United Kingdom. The patient had recently visited China, which, along with South Korea, Japan, and Thailand, has more regular occurrences of the parasite known as Spirometra. Four years earlier, the man had first experienced symptoms such as headaches, which the team of doctors had treated as tuberculosis, but then it returned. This time he had new symptoms. The worm was now pushing on a new part of his brain, causing seizures and weakness in his legs. The condition associated with this infection was in fact sparganosis. There is no known drug to effectively treat the infection, meaning that upon diagnosis, doctors had to be quick to remove the worm surgically. The adult form of the Spirometra tapeworm only occurs in the intestines of cats and dogs, but as these animals shed the worm's eggs in their feces, the eggs can enter and contaminate water. The resulting juvenile form of tapeworm, known as larvae, can then stay in water within certain small crustaceans or end up in frogs and snakes. As larvae, they can invade humans through ingestion or direct contact with infected animals. I'm Leo Ashcraft for Dark Matter News.
 
-[02:19:04] Ross Mitchell:  
+[02:19:04] Ross Mitchell (recording):  
 While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART, that's 1-952-225-5278.
 
 [02:19:17] Art Bell:  
