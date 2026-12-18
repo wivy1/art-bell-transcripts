@@ -2268,10 +2268,10 @@ Well, I felt this. This is what I'm saying. I considered it, thought about it, a
 [01:40:51] Art Bell:  
 Okay, I appreciate the call. Thank you. That's scary stuff. The strain changes, and SARS becomes epidemic. That is scary. Captain Trips and all that. I'm Art Bell.
 
-[01:41:04] Ross Mitchell:  
+[01:41:04] Ross Mitchell (recording):  
 The After Dark Newsletter is $39.95. Subscribe now and get your free CD of Art Bell and Malachi Martin. Call now 1-888-727-5505.
 
-[01:42:54] Ross Mitchell:  
+[01:42:54] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with guest host Art Bell. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. And now sitting in for George Noory, here is Art Bell.
 
 [01:43:41] Art Bell:  
