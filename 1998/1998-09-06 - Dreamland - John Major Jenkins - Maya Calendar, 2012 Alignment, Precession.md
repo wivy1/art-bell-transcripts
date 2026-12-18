@@ -89,10 +89,10 @@ Well, it's a question of how long it takes to accurately calibrate the movement 
 If you were to guess, or perhaps you're not guessing, how sophisticated were they?
 
 [00:14:12] John Major Jenkins:  
-Well, I'm sort of conservative when it comes would say that their technologies were fairly well developed in terms of astronomy. I think they were very astute sky watchers. I don't believe that they had high technologies such as lasers and things like that. I believe they were very, very sophisticated in terms of their inner development, and that's what makes them so so inscrutable to us today. Because we live in a society that is very materialistically oriented.
+Well, I'm sort of conservative when it comes to that. I would say that their technologies were fairly well developed in terms of astronomy. I think they were very astute sky watchers. I don't believe that they had high technologies such as lasers and things like that. I believe they were very, very sophisticated in terms of their inner development, and that's what makes them so so inscrutable to us today. Because we live in a society that is very materialistically oriented.
 
 [00:14:52] Art Bell:  
-Well, even barely discovered or still undiscovered, and there are still many undiscovered tribes never touched wilderness down in Brazil and the rainforest and so forth. They seem to all either study or worship something in the sky. So it's not unusual. I mean, it for anybody to look at our sky and find some sort of reference or even something to worship in it.
+Well, even barely discovered or still undiscovered, and there are still many undiscovered tribes that have never touched wilderness down in Brazil and the rainforest and so forth. They seem to all either study or worship something in the sky. So it's not unusual. I mean, it for anybody to look at our sky and find some sort of reference or even something to worship in it.
 
 [00:15:23] John Major Jenkins:  
 Yeah.
@@ -143,16 +143,16 @@ Yeah, that's perfect. And I too try to emphasize that this isn't so much about s
 What do you see happening? We won't even get to 2012, but what do you see happening between now and 2012? That's a pretty short-term call.
 
 [00:19:21] John Major Jenkins:  
-I think in general those aspects of our civilization that are not aligned with, you might say the divine will sources of life are going to fall away or be torn away? It's kind of like you know the cycles of birth and death. You know, during the winter, the a tree you know basically dies on some level, and all the leaves are blown away. All those things that are not aligned and no longer serve the purposes of life have to be shed. So that applies, I think, to our civilization and certainly our many, many institutions and fundamental assumptions in our culture that have served us for decades or centuries. But now, because the nature of humanity is changing so rapidly, things need to
+I think in general those aspects of our civilization that are not aligned with, you might say the divine will or with the sources of life are going to fall away or be torn away? It's kind of like you know the cycles of birth and death. You know, during the winter, the a tree you know basically dies on some level, and all the leaves are blown away. All those things that are not aligned and no longer serve the purposes of life have to be shed. So that applies, I think, to our civilization and certainly our many, many institutions and fundamental assumptions in our culture that have served us for decades or centuries. But now, because the nature of humanity is changing so rapidly, things need to be reoriented.
 
 [00:20:17] Art Bell:  
 All right, let's think about it this way. We've got to, I guess, tiptoe around this a little bit. But if the tree, if we could think of this as a tree, and it's in full bloom right now, and there's six billion buds, but when the cycle changes, how many buds would you expect there to be?
 
 [00:20:42] John Major Jenkins:  
-As many buds as are healthy and vital.
+As many buds as are healthy and vital, I would say.
 
 [00:20:48] Art Bell:  
-I would. The good, careful answer. But the analogy you used was a tree in winter that has shed all of its leaves and lies dormant, awaiting birth in the spring. Right. So I'm gonna revisit this question now, with the six billion buds we have now. When our tree lies barren, I'll let you fill in there.
+The good, careful answer. But the analogy you used was a tree in winter that has shed all of its leaves and lies dormant, awaiting birth in the spring. Right. So I'm gonna revisit this question now, with the six billion buds we have now. When our tree lies barren, I'll let you fill in there.
 
 [00:21:17] John Major Jenkins:  
 Well, yeah, it's kind of like mixing metaphors. You could also look at this process as you know, humanity and consciousness. I believe, and I think the Maya were tuned into this understanding. Consciousness is something that the universe does, and so here we are approaching this blooming period, and when
@@ -242,7 +242,7 @@ Yeah,
 God.
 
 [00:30:04] John Major Jenkins:  
-Yeah, I would interpret it in terms of you know this solstice galaxy alignment. I think can be interpreted as an open door, such that energies or you know we're coming into a situation of resonance with the galactic center, and basically you know what I think this is about. It's about the most profound evolutionary event that the Earth experiences, and I think the Maya were tuned into that insight, and I think that you know in order to understand this, we need to look at what the Maya were saying about it in their mythology and
+Yeah, I would interpret it in terms of you know this solstice galaxy alignment. I think can be interpreted as an open door, such that energies or you know we're coming into a situation of resonance with the galactic center, and basically you know what I think this is about. It's about the most profound evolutionary event that the Earth experiences, and I think the Maya were tuned into that insight, and I think that you know in order to understand this, we need to look at what the Maya were saying about it in their mythology and in their cosmology.
 
 [00:30:44] Art Bell:  
 All right, is there a suggestion? Now there is much debate about evolution, whether it actually is an ongoing process, whether evolution large leaps in evolution ever occur. There is suggestion in our deep past that they do, and yet we don't see it occurring on Earth now at in large leaps and bounds. Now could it be that large leaps and bounds occur at this moment of convergence that you're speaking about?
@@ -260,7 +260,7 @@ I think there's an acceleration of intensity towards that date, and then there's
 Well, a I'm a talk show host now, and I've been so for 14 years running. And before that, I worked in a 911 center as a dispatcher, and I worked in hospitals in the Air Force as a medic. And in all of these areas, I don't care what scientist says what. I'm here to tell you right now that a full moon, absolutely beyond any doubt, causes people to react in a much more radical way in every aspect of life. Scientists say no, but I'm telling you it's true. I know it to be true as a fact. So
 
 [00:33:40] John Major Jenkins:  
-Yeah, my fiancée works in a hospital, and she says the same thing. There's definitely cycles to that, so I think that the thing that to address with that is that you know yeah we live in crazy times.
+Yeah, my fiancée works in a hospital, and she says the same thing. There's definitely cycles that relate to that, so I think that the thing that to address with that is that you know yeah we live in crazy times.
 
 [00:33:54] Art Bell:  
 That's right.
@@ -287,7 +287,7 @@ Then you are telling me. I'm trying to grasp this. That in 2012 we will be in th
 Yes. Yeah. Yeah. Imagine that there's an etheric wind blowing forth from the galactic center, and the door that opens us to that etheric wind, which can offer the opportunity for growth, is the solstice doorway. So when the December solstice sun comes into convergence with the galactic center, and the Maya, way, were observing this convergence happening in the sky two thousand years ago. They were observing the December solstice sun slowly moving towards the Milky Way, and they were projecting forward to the year we call 2012 and calling it a time of rare alignment.
 
 [00:35:34] Art Bell:  
-But all right, here's a clincher question, not clincher perhaps, but interesting. How the hell would the Maya know? I mean, their calendar is only what 100 100 years BC or something. Uh huh. All right, so we're talking about a 26,000 year cycle of which the Maya only had a very very small portion to observe cycles within but how would they know what would occur at the 26,000-year point, or how could they? Yeah. Even they weren't around twenty-six thousand. How could they even have mythology to deal with that?
+But all right, here's a clincher question, not clincher perhaps, but interesting. How the hell would the Maya know? I mean, their calendar is only what 100 100 years BC or something. Uh huh. All right, so we're talking about a 26,000 year cycle of which the Maya only had a very very small portion to observe, cycles within cycles. But how would they know what would occur at the 26,000-year point, or how could they? Yeah. Even they weren't around twenty-six thousand. How could they even have mythology to deal with that?
 
 [00:36:11] John Major Jenkins:  
 Well, they were challenged to interpret it, and I think the interpretation is is sort of straightforward. Like even if we don't know anything about it, if we know that the galactic center is the heart and source, the Maya called it the womb of the Great Mother.
@@ -308,7 +308,7 @@ I'm really not sure. It might have been very much intuition. I mean, the Maya cu
 What does mainstream science tell us about this conjunctive point in 2012? Anything at all?
 
 [00:38:09] John Major Jenkins:  
-Well, it's funny. Again, this is one of those strange things where you know back in '93 when I was determine if this was indeed what the Maya were intending with their end date, you know, you can get astronomy charts and look up the fact that the solstice meridian is conjuncting the galactic equator. That's how astronomers would term it, which basically means that the December solstice sun is conjuncting the Milky Way. But there's no interpretive efforts made by astronomers towards it. It's strangely a blind spot in scientific discourse today. I think that you know the implications are so profound that it's sort of one of those untouchable areas somehow.
+Well, it's funny. Again, this is one of those strange things where you know back in '93 when I was trying to determine if this was indeed what the Maya were intending with their end date, you know, you can get astronomy charts and look up the fact that the solstice meridian is conjuncting the galactic equator. That's how astronomers would term it, which basically means that the December solstice sun is conjuncting the Milky Way. But there's no interpretive efforts made by astronomers towards it. It's strangely a blind spot in scientific discourse today. I think that you know the implications are so profound that it's sort of one of those untouchable areas somehow.
 
 [00:38:55] Art Bell:  
 So when you go to an astronomer and you ask about this date and this alignment, they shrug or they say, "Yes, there could be something that would occur." In other words, scientists would tend to look at orbits and magnetic gravitational influences in these sorts of conjunctions, and they'd try and look at it scientifically, and they kind of, what, shrug their shoulders, and
@@ -320,7 +320,7 @@ Pretty much. That's what I'm trying to put on the table, you know, for scientist
 And oh yes
 
 [00:40:11] John Major Jenkins:  
-Definitely like our changing relationship to the larger galactic situation. I mean we're embedded in it, so it's reasonable to assume that you know our changing relationship to it has some effects for life on Earth. And I like to interpret it. I mean I'm a philosopher. I mean since I was small, I was interested in the big questions. You know, what are we doing here?
+Definitely like our changing relationship to the larger galactic situation. I mean we're embedded in it, so it's reasonable to assume that you know our changing relationship to it has some effects for life on Earth. And I like to interpret it. I mean I'm a philosopher. I mean, you know, ever since I was small, I was interested in the big questions. You know, what are we doing here?
 
 [00:40:36] Art Bell:  
 Oh, me too.
