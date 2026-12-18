@@ -60,7 +60,7 @@ Yep.
 All right. Huh. So here comes Mission to Mars and and the man behind it, De Palma.
 
 [00:06:12] Richard C. Hoagland:  
-Brian De Palma. Brian De Palma. Eminent director, you know, has done all kinds of extraordinary, award winning, great films of our time, a giant in the field, as they say, but has never done a quote science fiction film, and maybe he hasn't done one now.
+Brian De Palma. Brian De Palma. Eminent director, you know, who's done all kinds of extraordinary, award winning, great films of our time, a giant in the field, as they say, but has never done a quote science fiction film, and maybe he hasn't done one now.
 
 [00:06:28] Art Bell:  
 Well, but Mr. De Palma is now and has been refusing all interviews with regard to the movie, right?
@@ -153,7 +153,7 @@ $120 million is on the line.
 Exactly, but but for De Palma, it's not his money. It was the studio's money, but it's his reputation.
 
 [00:11:20] Art Bell:  
-Well, I know, but the studio would have every reason to have this guy in front of every camera and microphone they find over the next few days.
+Well, I know, but the studio would have every reason to have this guy in front of every camera and microphone they could find over the next few days.
 
 [00:11:27] Richard C. Hoagland:  
 One would think there'd be an incentive from De Palma himself to talk over the heads of a few press that didn't get the film.
@@ -227,7 +227,7 @@ All right, but here's where it gets really, really, really weird, folks. David J
 Which has been seen by several people who have contacted me on Sci-Fi, on the Learning Channel, and a couple other places.
 
 [00:14:59] Art Bell:  
-All let me read this to the audience. Say it'll blow their mind. It's an email to Richard. Says Richard, here's the verbatim transcript of the new M2M trailer. In authoritative voiceover, “For 25 years, the government has concealed evidence of a life-like formation on Mars.” Then a wide shot of Mars, and a close-up of Cydonia. Then extreme close-up of face. And it goes on: “On March 10th, the conspiracy will be exposed.” Dialogue from film: “It's the face. It's real. Somebody put that thing there, and it's not us.” Then the voiceover continues, but some secrets should never be uncovered. A faithful rendering of that email?
+All let me read this to the audience. Say it'll blow their mind. It's an email to Richard. It says Richard, here's the verbatim transcript of the new M2M trailer. In authoritative voiceover, “For 25 years, the government has concealed evidence of a life-like formation on Mars.” Then a wide shot of Mars, and a close-up of Cydonia. Then extreme close-up of face. And it goes on: “On March 10th, the conspiracy will be exposed.” Dialogue from film: “It's the face. It's real. Somebody put that thing there, and it's not us.” Then the voiceover continues, but some secrets should never be uncovered. A faithful rendering of that email?
 
 [00:15:56] Richard C. Hoagland:  
 Precise. Now the key thing is here: the images that accompany this are not the made-up face that De Palma has in the film,
@@ -263,13 +263,13 @@ Now,
 What favorite radio program for the last couple of weeks has been featuring the rest of the story?
 
 [00:17:43] Art Bell:  
-Right here, folks, and and *Mission to Mars* people that just been begging me to have somebody on up until two weeks ago, when we began to tell you the or the other. I don't know whether it's the rest of the story, the other side of the story, or just a bunch of hype to get a bunch of people to go to the movie, which certainly will succeed. In my case, I'll be right there.
+Right here, folks, and and *Mission to Mars* people that just been begging me to have somebody on up until two weeks ago, when we began to tell you the rest or the other. I don't know whether it's the rest of the story, the other side of the story, or just a bunch of hype to get a bunch of people to go to the movie, which certainly will succeed. In my case, I'll be right there.
 
 [00:18:07] Richard C. Hoagland:  
 Likewise.
 
 [00:18:08] Art Bell:  
-But we've got apparently our source, we named, has a videotape of this trailer.
+But we've got apparently our source, who we've named, has a videotape of this trailer.
 
 [00:18:14] Richard C. Hoagland:  
 Yes, he was able to tape it.
@@ -295,7 +295,7 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 [00:19:31] Art Bell:  
 Well, good morning, everybody. Richard C. Hoagland is here. We're talking about Mission to Mars now. Once again, I need your help, and here's how I need it. If any of you have this new Mission to Mars trailer on tape, videotape, or you can tape it, turn it into an MPEG-3 file and send it to me in email. You'll never know how much I would appreciate that. I'm Art Bell at `mindspring.com`, and I need a copy of this quickly. Consider, consider what's on on this trailer, in authoritative voiceover. Now, ask yourself as I read this: Would NASA approve this? “For 25 years, the government has concealed evidence of a life-like formation on Mars.” Script approval? Then wide shot of Mars, and then a close-up of the real face on Cydonia. Cydonia. Now you you think about it. You think they would have approved that one? You know the way NASA has been about face on Mars, right? So there are two trailers out there, and I need a copy of this trailer from somebody in the audience. As soon as in a moment, we'll discuss if true what this might mean.
 
-All right, now let's think about this. If this trailer is as stated, what might this mean to me? It might mean the following: Touchstone slash Disney is screwing with us all for promotional purposes, and myself and Richard, in particular, could mean that. It could mean Mr. De Palma is screwing with NASA, which of course would mean that he would have burned his bridges forever with NASA, something you wouldn't think he would do. And that's all I can think it would mean. I mean, either there's some giant promotional brouhaha doing with this second trailer, and it's really aimed at stirring up controversy, which it sure is doing, or and and and ticking off Richard myself, or De Palma has tipped off, really tipped off NASA, and I've not heard any comment from NASA yet, but you just know if it's a real face at Cydonia, either in the trailer or the movie, they're going to be really really pissed. What what have I missed here, Richard?
+All right, now let's think about this. If this trailer is as stated, what might this mean to me? It might mean the following: Touchstone slash Disney is screwing with us all for promotional purposes, and myself and Richard, in particular. It could mean that. It could mean Mr. De Palma is screwing with NASA, which of course would mean that he would have burned his bridges forever with NASA, something you wouldn't think he would do. And that's all I can think it would mean. I mean, either there's some giant promotional brouhaha doing with this second trailer, and it's really aimed at stirring up controversy, which it sure is doing, or and and and ticking off Richard myself, or De Palma has tipped off, really tipped off NASA, and I've not heard any comment from NASA yet, but you just know if it's a real face at Cydonia, either in the trailer or the movie, they're going to be really really pissed. What what have I missed here, Richard?
 
 [00:22:19] Richard C. Hoagland:  
 Even more so because remember that line in the film says it sets up the conspiracy for 25 years. The government absolutely has kept you in the dark, and then it says on March 10th the conspiracy will be exposed.
@@ -601,7 +601,7 @@ Stay tuned. Right, Richard. One last quick question. It's got to be quick. We go
 Stunning,
 
 [00:36:07] Art Bell:  
-Stunning, stunningly good in great detail. How come we can't get Cydonia again with with good photo this time? Why not?
+Stunning, stunningly good in great detail. How come we can't get Cydonia again with, with a good photo this time? Why not?
 
 [00:36:15] Richard C. Hoagland:  
 Well, I have a feeling that if enough people go to see this film and then you know tune into us as we discuss the contents and the and the various layerings of the real research embedded by De Palma in this,
@@ -619,7 +619,7 @@ Some more damn pictures, for heaven's sake!
 Absolutely, because when you compare the quality of what was taken a year ago in '98 in April, and the quality of what he's been taking Mal Malin taking all over now,
 
 [00:36:54] Art Bell:  
-What we could do now, right? There's no comparison.
+Look at what we could do now, right? There's no comparison.
 
 [00:36:58] Richard C. Hoagland:  
 There's no comparison. Somehow that camera works amazingly well, except when it's pointed at Cydonia.
