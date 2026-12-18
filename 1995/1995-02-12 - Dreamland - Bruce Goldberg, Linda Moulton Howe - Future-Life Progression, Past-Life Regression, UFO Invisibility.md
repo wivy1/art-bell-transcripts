@@ -747,7 +747,7 @@ She did, yes.
 [01:04:47] Bruce Goldberg:  
 Right now, most people will grow out of it. 
 
-However, some people have other remnants of that. For example, I used to date this young lady who would call me at three o'clock in the morning. Sometimes I was actually up, and she wouldn't have any idea what the call was about. She had no. She would talk and very intelligent. She was very bright. She very articulate, and she would say, "Listen, I'll see you tomorrow." And then I would say, "See, how come you called me three o'clock?" And she goes, "I didn't call you three o'clock. I swear I didn't." She would swear in a Bible that she didn't call me, and in fact she did. 
+However, some people have other remnants of that. For example, I used to date this young lady who would call me at three o'clock in the morning. Sometimes I was actually up, and she wouldn't have any idea what the call was about. She had no. She would talk and very intelligent. She was very bright. She very articulate, and she would say, "Listen, I'll see you tomorrow." And then I would say, "See, how come you called me at three o'clock?" And she goes, "I didn't call you at three o'clock. I swear I didn't call you." She would swear in a Bible that she didn't call me, and in fact she did. 
 
 So this is a form of an adult form of somnambulism, as they would call it. 
 
@@ -1368,7 +1368,7 @@ But you see, I think it's because society has been programmed for negativity. Yo
 Fine, but but the question is which drives which. I could do a one-hour program weekly on nothing but good news. It would have, according to the ratings, about two listeners. So in other words, we don't do things like that. We do. The media does what people want.
 
 [01:45:34] Bruce Goldberg:  
-Well, but but don't forget, you- Right now we're doing a talk show. This is Dreamland. The topic and the theme for the show tonight has been very, I think, uplifting. This hasn't been a negative. This hasn't been a gloom and doom show. If anything, I agree. I'm representing the opposite of the Scallions and the other predictors, I'm representing the opposite by saying that I will stake my reputation. I've stepped on national TV and radio before. That you're not going to have these gloom and doom predictions that people are starting to brainwash the public with.
+Well, but but don't forget, you- Right now we're doing a talk show. This is Dreamland. The topic and the theme for the show tonight has been very, I think, uplifting. This hasn't been a negative. This hasn't been a gloom and doom show. If anything, I agree. I'm representing the opposite of the Scallions and the other predictors, I'm representing the opposite by saying that I will stake my reputation. I've said on national TV and radio before that you're not going to have these gloom and doom predictions that people are starting to brainwash the public with.
 
 [01:45:56] Art Bell:  
 Well, yeah, but I mean, what do you have to lose if LA is obliterated? You're off the hook anyway.
