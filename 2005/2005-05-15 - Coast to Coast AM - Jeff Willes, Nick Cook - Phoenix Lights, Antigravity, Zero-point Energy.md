@@ -292,7 +292,7 @@ How you doing, Art?
 Ah, very well, thank you.
 
 [00:25:39] Caller 1:  
-I've been listening to your show for years, you and George. And actually, this first time I've called, and I've got right in.
+I've been listening to your show for years, you and George. And actually, this is the first time I've called, and I've got right in.
 
 [00:25:45] Art Bell:  
 Well, there you go. That's why we have a first-time caller line.
