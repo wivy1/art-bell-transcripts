@@ -664,7 +664,7 @@ It could have been like twice year, three times a year, something like that, and
 Okay, well, how's your recollection from the teen visits? You would think your recall of those would be much better.
 
 [00:57:24] Dick Criswell:  
-That's really interesting that you ask me that because it seems like the older I get, the more I remember about this, and you know it should be just the opposite. It just seems like I'll remember bits and pieces of little things that really to me don't mean anything, and I look for those things in abductees that I interview.
+That's really interesting that you asked me that because it seems like the older I get, the more I remember about this, and you know it should be just the opposite. It just seems like I'll remember bits and pieces of little things that really to me don't mean anything, and I look for those things in abductees that I interview.
 
 [00:57:49] Art Bell:  
 Well, Dick, there are many who say that abductees are given a kind of a screen memory, and it may well be that after a period of time, that begins to break down, and more and more of what you experience begins to get through. Do you think that's possible?
@@ -1423,7 +1423,7 @@ Right.
 Literally, then I'm like, what? What is? I'm staring at it. The hair stands up in the back of my neck. I look forward. I'm about to smash into the back of the vehicle in front of me, I slam on my brakes, stop just short of it. Look back up, and the silver disc again, affixed right there, is in the same spot. But now I'm experiencing seeing it literally for about three seconds of what I call the phase out, not the blast away at high speed, but literally looked like it was twinkling straight out of if you saw a Star Trek episode and overlaid in reality. I'm like, what? What? What? Look ahead again because I have to slam on my brakes again from you know having almost hit that car. Look up again, and it's gone. Again, heard the voice. Looked up, silver metallic, stuck in place, step-like pattern phases out. I mean, for a guy who's researched this stuff as long as I have, it was unbelievable. That was the only incident I ever had. I then dropped that. Why I then dropped that deal. Nobody ever did, and straight to this day, I challenge it. Nobody's ever done it. I challenge anyone to do such a thing.
 
 [01:48:07] Art Bell:  
-Well, I think people, thank you, would be very suspicious of a 900 line. That's a way to make money, of course, and so I think people would be naturally suspicious of that. In terms of your sighting, though, is a good one. I had a similar one. Just walking up my driveway one day, again with Ramona, and as we walked up the driveway, there it was-a silver disc in a contrail, or very near a contrail of a jet that was probably on its way to San Francisco, and this thing finally shot to the south in the classic takeoff kind of way, and so those are the two I've had. You know, the triangle and then that silver disc. A wild card line. You're on the air. Hello.
+Well, I think people, thank you, would be very suspicious of a 900 line. That's a way to make money, of course, and so I think people would be naturally suspicious of that. In terms of your sighting, though, it's a good one. I had a similar one. Just walking up my driveway one day, again with Ramona, and as we walked up the driveway, there it was-a silver disc in a contrail, or very near a contrail of a jet that was probably on its way to San Francisco, and this thing finally shot to the south in the classic takeoff kind of way, and so those are the two I've had. You know, the triangle and then that silver disc. A wild card line. You're on the air. Hello.
 
 [01:48:53] Caller 22 (Fred):  
 Yes, so Art, this is Fred Upoff. From- I'm sorry, Fred.
@@ -2086,7 +2086,7 @@ Hello, is this Art?
 It is.
 
 [02:30:31] Caller 36:  
-It is. Hey, I've been watching. I you've stole my thunder, but Fox Network has been showing that the cable side has been showing some footage of the UFOs you're talking about. So I just wanted to inform people you know they've got some actual footage out here on the TV.
+It is. Hey, I've been watching. I you've stole my thunder, but Fox Network has been showing that the cable side has been showing some footage of the UFOs you're talking about. So I just wanted to inform people that, you know, they've got some actual footage out here on the TV.
 
 [02:30:50] Art Bell:  
 I know I'm hearing about it all over now.
