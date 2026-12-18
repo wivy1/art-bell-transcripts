@@ -167,7 +167,7 @@ Uh huh.
 So I mean, this machine had. I mean, this machine. You really feel like this. You could travel in time with this thing. I I mean, there's a picture of my. I think there's a picture on your website that was put up of me in the machines, the early one in 1960, and then the current one. But there are a lot of interesting pictures of it, and it's a great design. It was Oliver Scholl, the production designer.
 
 [00:17:41] Art Bell:  
-I see you in it right now. You're right. Everybody, go to my website under a program tonight's guest info. The first link is Arnold sitting in the time. It is an excellent looking time machine, and I must tell you that from those people that I've had on that talk about how a time machine might operate. Many of the descriptions include a large spinning wheel and, of course, electromagnetics. But the spinning, the spinning part is integral to a lot of even modern ideas of what a time machine might be. I don't know if you knew that.
+I see you in it right now. You're right. Everybody, go to my website under a program tonight's guest info. The first link is Arnold sitting in the time machine. It is an excellent looking time machine, and I must tell you that from those people that I've had on that talk about how a time machine might operate. Many of the descriptions include a large spinning wheel and, of course, electromagnetics. But the spinning, the spinning part is integral to a lot of even modern ideas of what a time machine might be. I don't know if you knew that.
 
 [00:18:19] Arnold Leibovit:  
 No, and I think a lot of that is attributed to Oliver, who designed it, and he was the fellow that did Independence Day. He was production designer, and also the director Simon Wells, who was the great-grandson of H. G. Wells, who directed actually ended up directing the film, and they toyed with a lot of. One of the things I respect a lot, and why I think the film really deserves a lot of attention and accolade, is what you're talking about. They spent a lot of time trying to be accurate in ways that George Pal really wasn't, in terms of the mechanics of the machine, the time sphere that surrounds the machine when it travels.
@@ -224,7 +224,7 @@ Occasionally.
 Uh huh. Next time you happen to speak to Steven, it has been more or less lifelong dream of mine to interview Steven. So, drop my name. Would you?
 
 [00:22:27] Arnold Leibovit:  
-Probably already knows.
+He probably already knows.
 
 [00:22:28] Art Bell:  
 Well,
@@ -338,7 +338,7 @@ So it's not a subject that I'm just lightly taking.
 Well, spill as many beans, or have you now spilled as many beans as you're able to about it?
 
 [00:30:46] Arnold Leibovit:  
-Well, I'll tell you this, as much as I can say, because you know we're only talking to millions of people here.
+Well, I'll tell you this. This is as much as I can say, because you know we're only talking to millions of people here.
 
 [00:30:54] Art Bell:  
 Whisper it, whisper it in my ear.
@@ -1708,10 +1708,10 @@ It's just an incredible story. So the reason for saying the funny one and the mo
 Among us, a shared. Again on the non-locality aspect.
 
 [02:14:39] Paul Pearsall:  
-Here we go again, Art. I hate to keep coming back
+Here we go again, Art. I hate to keep coming back to that.
 
 [02:14:40] Art Bell:  
-Tonight. No, no, that's fine because that's what everything's coming back to. I want to run something by you. It's kind of away from what we're discussing right now and away, but yes and no. I have talked personally to a lot of people who have relatives who have not received a new heart, but they have gone through bypass surgery.
+No, no, that's fine because that's what everything's coming back to. I want to run something by you. It's kind of away from what we're discussing right now and away, but yes and no. I have talked personally to a lot of people who have relatives who have not received a new heart, but they have gone through bypass surgery.
 
 [02:15:01] Paul Pearsall:  
 Yes,
