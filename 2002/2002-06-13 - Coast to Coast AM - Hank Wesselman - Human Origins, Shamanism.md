@@ -316,7 +316,7 @@ Yes.
 Could you? Could you? Sometime it would be great to have people talk about your book, your books, who have read your books.
 
 [00:29:03] Art Bell:  
-Well, the whole concept. All right, sir. The whole concept of The Source is that there is one, or the source's conclusion is is that there is one single a thing that would actually and will eventually account for all things that are paranormal. One source of all of this, and and we're just seeing many variations of the same thing. I think that may be absolutely true. West of the Rockies, you're on the air. Hello.
+Well, the whole concept. All right, sir. The whole concept of The Source is that there is one, or the source's conclusion is is that there is one single thing that would actually and will eventually account for all things that are paranormal. One source of all of this, and and we're just seeing many variations of the same thing. I think that may be absolutely true. West of the Rockies, you're on the air. Hello.
 
 [00:29:39] Caller 4:  
 Hello.
