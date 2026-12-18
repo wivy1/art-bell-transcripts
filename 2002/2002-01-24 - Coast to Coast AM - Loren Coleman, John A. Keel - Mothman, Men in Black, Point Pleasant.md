@@ -350,7 +350,7 @@ Yeah, well, I think that John certainly, as the lightning rod for Mothman, has b
 I guess I'm asking your opinion. You know, there are a lot of religious folks out there, and they're going to think this is a demon. It sounds like a classic demon.
 
 [00:44:24] Loren Coleman:  
-It's funny. You can look at it as a demon. I've interviewed witnesses because, if you look at Mothman beyond the context of Point Pleasant, people have seen winged creatures all over the world and all over the United States. Some people describe these as angels. So you can look at it in two different perspectives. Some young kids that I've interviewed that've seen these things without any heads and with wings have talked about angels. Other people who are chased in the middle of the night by a huge red-eyed creature have a much more sinister feeling.
+It's funny. You can look at it as a demon. I've interviewed witnesses because, if you look at Mothman beyond the context of Point Pleasant, people have seen winged creatures all over the world and all over the United States. Some people describe these as angels. So you can look at it in two different perspectives. Some young kids that I've interviewed that've seen these things without any heads and with wings have talked about angels. Other people who are chased in the middle of the night by a huge red-eyed creature have a bit more sinister feeling.
 
 [00:44:58] Art Bell:  
 Well, my problem with this is that angels-the way I think of angels-they definitely don't have red eyes. They couldn't. Angels couldn't have red eyes.
@@ -479,7 +479,7 @@ Oh.
 And there were sightings in Ohio too, and there were curious sightings of what really looked like a really large bird, like say an ancient pterodactyl or something. So, meanwhile, the people in this town and all around it were having all kinds of paranormal manifestations, poltergeist activity, and that I happened to be there almost by accident. And I had been going. I had gone to Beckley, West Virginia, which is sort of a mining town. Then I don't know what it is now.
 
 [00:59:36] Art Bell:  
-What had taken you there? Why? Why were you going?
+What had taken you there? Why? Why were you going there?
 
 [00:59:38] John A. Keel:  
 Because there was a boy there who had found a cat with wings.
@@ -491,7 +491,7 @@ A cat with wings.
 Yes, and this cat was named. He named it Thomas, and it became a celebrity. And he charged ten cents to look at this cat. So all of the people in the area were paying ten cents to take a look at this winged cat.
 
 [00:59:59] Art Bell:  
-Well, I sure paid ten cents.
+Well, I'd sure pay ten cents.
 
 [01:00:01] John A. Keel:  
 Yeah. Well, I went there. I did a story for a magazine. I think it was a magazine called Coronet. You probably don't remember that.
@@ -698,7 +698,7 @@ You are on the air on the international line. Where are you calling from, please
 West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:12:52] Art Bell:  
-You know, like angels don't play this harp. Angels don't have red eyes. Anyway, we're going to talk more about the Mothman prophecies in a moment. That's a question in itself. Why? I wonder how why they derive the word prophecies. That implies that something was told about something that would happen, something prophetic. John A. Keel will be right back.
+You know, like angels don't play this harp. Angels don't have red eyes. Anyway, we're going to talk more about the Mothman prophecies in a moment. That's a question in itself. Why? I wonder how why they derived the word prophecies. That implies that something was told about something that would happen, something prophetic. John A. Keel will be right back.
 
 [01:15:44] Art Bell:  
 Well, it certainly cannot be a coincidence because I don't believe in coincidences like this. That John Keel is on the program tonight, and the movie just happens to be being released today. This is not a coincidence. Yeah, astounding. Now they've probably been running you around doing interviews all over the place, haven't they?
