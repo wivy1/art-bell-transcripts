@@ -4,7 +4,7 @@
 **Guest:** David John Oates  
 **Topic:** Reverse Speech  
 
-[00:00:09] Ross Mitchell:  
+[00:00:09] Ross Mitchell (recording):  
 From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:00:37] Art Bell:  
