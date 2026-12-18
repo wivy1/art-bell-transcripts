@@ -196,7 +196,7 @@ Sure.
 [00:18:19] Art Bell:  
 Stand by. We'll be right back from the High Desert. This is Coast to Coast AM. I'm Art Bell. Stay right where you are. Politics coming up again in a moment.
 
-[00:18:45] Ross Mitchell:  
+[00:18:45] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now here is Art.
 
 [00:19:30] Art Bell:  
