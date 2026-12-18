@@ -59,7 +59,7 @@ Right, Dale, hold on, we'll be right back to you. Bottom of the hour, Coast to C
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the USA, then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:23:31] Art Bell:  
-I would be the one. Dale Kaczmarek is my guest from Chicago. He heads a society that hunts for ghosts. We'll get back to him in a moment. By the way, I was errant. I'm supposed to be saying hello there to WLNI FM in Madison Heights, Virginia, actually serving the Lynchburg, Virginia area. So, as the march toward FM talk radio continues. You will find them at 105.9 on the FM dial all over the Lynchburg area. Welcome to the program. Glad to have you. As the network just keeps growing and growing and growing and growing. Just one quick comment. I'm getting a million faxes on this photograph. Here, Art. I've studied the photo of the ectoplasm. That's what he calls it. We'll ask about that. Seemingly emerging from your head. I've done it very carefully and thoroughly, disseminating and analyzing all of the many possibilities. And I have come to the only a logical conclusion, and it is you're a spook. Aloha, Bob from Hawaii. Thanks, Bob. Thanks. Maybe I've been dealing with this material too long. All right, back now to Chicago or the Chicago area, and Dale Kaczmarek. Dale, welcome back.
+I would be the one. Dale Kaczmarek is my guest from Chicago. He heads a society that hunts for ghosts. We'll get back to him in a moment. By the way, I was errant. I'm supposed to be saying hello there to WLNI FM in Madison Heights, Virginia, actually serving the Lynchburg, Virginia area. So, as the march toward FM talk radio continues. You will find them at 105.9 on the FM dial all over the Lynchburg area. Welcome to the program. Glad to have you. As the network just keeps growing and growing and growing and growing. Just one quick comment. I'm getting a million faxes on this photograph. Dear Art, I've studied the photo of the ectoplasm. That's what he calls it. We'll ask about that. Seemingly emerging from your head. I've done it very carefully and thoroughly, disseminating and analyzing all of the many possibilities. And I have come to the only a logical conclusion, and it is you're a spook. Aloha, Bob from Hawaii. Thanks, Bob. Thanks. Maybe I've been dealing with this material too long. All right, back now to Chicago or the Chicago area, and Dale Kaczmarek. Dale, welcome back.
 
 [00:25:10] Dale Kaczmarek:  
 Thank you.
@@ -74,7 +74,7 @@ Well, at first glance, and I've actually had a chance to get a copy off there an
 Yeah, I know.
 
 [00:25:56] Dale Kaczmarek:  
-Everything in front of your headset is just generally white, and there is some actually coming off the actual forehead into you know space here. Yeah. I have seen only maybe a handful of similar photographs. Be a lot of different things. At first glance, it looks to me like some form of energy, maybe some form of ectoplasm, some sort of living energy.
+Everything in front of your headset is just generally white, and there is some actually coming off the actual forehead into you know space here. Yeah. I have seen only maybe a handful of similar photographs. This could be a lot of different things. At first glance, it looks to me like some form of energy, maybe some form of ectoplasm, some sort of living energy.
 
 [00:26:28] Art Bell:  
 Okay, let me stop you right there. What in the heck is ectoplasm? Someone said that in a fax. Ectoplasm. What is it?
@@ -164,7 +164,7 @@ Well, basically, what this device is actually picking up and capturing is energy
 Right.
 
 [00:37:04] Dale Kaczmarek:  
-This can be used in cases such as poltergeist cases where there are movements of objects that simply fly around from place to place.
+This can be used in cases such as poltergeist cases where there are movements of objects, objects that simply fly around from place to place.
 
 [00:37:12] Art Bell:  
 Oh yes.
@@ -173,7 +173,7 @@ Oh yes.
 Oh yes. So that device is the most often used piece of device that we do use.
 
 [00:37:20] Art Bell:  
-Okay. That would indicate certainly in poltergeist activity where some physical thing is moving. I would understand that, but you would imagine sort of entity, like the one you might see in the picture of me there, would not set off anything unusual. In other words, I didn't see any substance. God, that's slightly wrong. There was some substance, but not in the same physical sense of your body and my body in front of a motion sensor. Now, I sure wish I had something to look at the electromagnetic state in here at that moment, but I didn't. What do you find in your investigations, electromagnetically? What? How frequently do you see electromagnetic deviations when there's something going on?
+Okay. That would indicate certainly in poltergeist activity where some physical thing is moving. I would understand that, but you would imagine that some sort of entity, like the one you might see in the picture of me there, would not set off anything unusual. In other words, I didn't see any substance. God, that's slightly wrong. There was some substance, but not in the same physical sense of your body and my body in front of a motion sensor. Now, I sure wish I had something to look at the electromagnetic state in here at that moment, but I didn't. What do you find in your investigations, electromagnetically? What? How frequently do you see electromagnetic deviations when there's something going on?
 
 [00:38:09] Dale Kaczmarek:  
 Usually, better than seventy or eighty percent of the time. If there's something particularly going on, as far as a haunting, whether it be movements of objects, strange noises, smells, visual apparitions, or some sort of paranormal occurrences going on, this device will normally kind of almost lead you right to where the site is, where the in this building may be. It's like using a watchdog or a bloodhound to pick up a trail of something. This device will basically lead you to wherever the deviation is strongest. Now that deviation may fluctuate from time to time. It may be a very high signal. It may be a low signal. It really depends on the conditions in the room and even the strength of the ghost, if you will, that's giving off this signal.
@@ -188,7 +188,7 @@ Yes. We go one step further than that. We actually have a what's called a Raytek
 What have you ever seen with that? How much of a differential have you ever seen in any given room?
 
 [00:40:26] Dale Kaczmarek:  
-To give you an example, I was doing some work an outdoor situation, which you would think would be the same temperature pretty much everywhere,
+To give you an example, I was doing some work in a cemetery, in an outdoor situation, which you would think would be the same temperature pretty much everywhere,
 
 [00:40:36] Art Bell:  
 Or at least in any given localized area, sure,
@@ -227,7 +227,7 @@ All right, Dale, hold tight. We will be right back. We're at the top of the hour
 To talk with Art Bell, from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now here again is Art Bell.
 
 [00:43:11] Art Bell:  
-Well, once again here I am, and glad to be here too, Dale. Now I'm going to get this right, or else Dale Kaczmarek, Kaczmarek, Kaczmarek, Kaczmarek, Kaczmarek is my guest. He has society actually gives tours in the Chicago area into haunted areas, and we're about to deal a deal him a question that I think is the biggie, and that is what is a ghost. So that coming up shortly. Now, all right, I'm going to leave that photograph up on the website now for about another hour and a half, something like that. And after that, I'll tell you what I'm going to do. I'm going to turn on the camera system, so you start getting live photographs. And I'm going to isolate it to the camera that took that particular picture. And I'm going to sit here with my watch and anything else I can think to do, and try to cause a reflection that might duplicate what I've got. That's a worthwhile do that maybe in an hour and a half. Right now and very quickly before going back to Dale Kaczmarek, Kaczmarek, oh Kaczmarek, I've got to get that down. A guest called a private number here, who was on the other night, and he was talking. You recall about the use of the frontal lobe area of our brain. We were discussing the fact that we don't use much more than about ten percent. And Dale, Neil Slade was telling us ways that we might switch on the frontal lobe portion of our brain and the areas of higher intuitive abilities psychic abilities, and he wanted to say a word very quickly about what this photograph might show. Neil, welcome to the program.
+Well, once again here I am, and glad to be here too, Dale. Now I'm going to get this right, or else Dale Kaczmarek, Kaczmarek, Kaczmarek, Kaczmarek, Kaczmarek is my guest. He has society actually gives tours in the Chicago area into haunted areas, and we're about to deal a deal him a question that I think is the biggie, and that is what is a ghost. So that coming up shortly. Now, all right, I'm going to leave that photograph up on the website now for about another hour and a half, something like that. And after that, I'll tell you what I'm going to do. I'm going to turn on the camera system, so you start getting live photographs. And I'm going to isolate it to the camera that took that particular picture. And I'm going to sit here with my watch and anything else I can think to do, and try to cause a reflection that might duplicate what I've got. That's a worthwhile experiment. I'll do that maybe in an hour and a half. Right now and very quickly before going back to Dale Kaczmarek, Kaczmarek, oh Kaczmarek, I've got to get that down. A guest called a private number here, who was on the other night, and he was talking. You recall about the use of the frontal lobe area of our brain. We were discussing the fact that we don't use much more than about ten percent. And Dale, Neil Slade was telling us ways that we might switch on the frontal lobe portion of our brain and the areas of higher intuitive abilities psychic abilities, and he wanted to say a word very quickly about what this photograph might show. Neil, welcome to the program.
 
 [00:45:08] Neil Slade:  
 Thank you very much.
@@ -308,13 +308,13 @@ I believe we do.
 All right. The eternally important question for me is whether some souls actually are trapped here on Earth, or whether what we are observing is this endless tape loop replay, which is sort of a weak echo of the life that was, but not really the soul that's trapped endlessly, hellishly repeating whatever horrible in sequence occurred to it. This is for me a very, very important question, and for everybody.
 
 [00:52:42] Dale Kaczmarek:  
-Well, that's why that's where the second category of the ghost comes in-the smart ghost. That's where you actually have interaction between the living and the person that has passed on, the deceased person. You may have a communication. You actually may be able to recognize that person as somebody you knew. In a while, he was he or she was alive. There may be some sort of interaction verbally, even sometimes in touching of the body. These I like to call in visitation apparitions because they sometimes seem to come back to locations where they had a good time or they had happy memories, and a lot of these locations might be homes, for instance, that they had many happy memories. That's why many people, many homes, experience this type haunting phenomenon. And I do believe that there are actual souls or spirits of these people that sometimes do not even wish to go to the next world because they're just frightened, or they just wish to hang on to physical life, or memories, emotions, things that have happened in the past, rather than go into something that's strange, unusual, and maybe frightening to them as well.
+Well, that's why that's where the second category of the ghost comes in-the smart ghost. That's where you actually have interaction between the living and the person that has passed on, the deceased person. You may have a communication. You actually may be able to recognize that person as somebody you knew. In a while, he was he or she was alive. There may be some sort of interaction verbally, even sometimes in touching of the body. These, I like to call them visitation apparitions because they sometimes seem to come back to locations where they had a good time or they had happy memories, and a lot of these locations might be homes, for instance, that they had many happy memories. That's why many people, many homes, experience this type haunting phenomenon. And I do believe that there are actual souls or spirits of these people that sometimes do not even wish to go to the next world because they're just frightened, or they just wish to hang on to physical life, or memories, emotions, things that have happened in the past, rather than go into something that's strange, unusual, and maybe frightening to them as well.
 
 [00:53:57] Art Bell:  
 Speaking of passed on, I may have destroyed my own website with the amount of traffic out there. I can't bring it up. We've done that a lot lately. I notice it wouldn't even come up right now. So, folks, if it's if we murdered the website again, I'm sorry. I don't know what to do. The radio program Dale is growing faster than the website bandwidth is, and we and we're in a good place too. Anyway, so it so your answer really is it could be it may be both.
 
 [00:54:30] Dale Kaczmarek:  
-Yes, it's very often the most often reported type of visual apparition is is simply the residual haunting, where there may be trace elements of this emotion or traumatic event that has sort of imprinted itself in the fabric of time and space, and for some reason we don't understand the conditions or the physics behind it that it simply replays itself over and over again, like winding a tape through a loop, a constant endless loop. There aren't that many, but there are some many many examples of where there may be actual interaction between spirits.
+Yes, it's very often the most often reported type of visual apparition is is simply the residual haunting, where there may be trace elements of this emotion or traumatic event that has sort of imprinted itself in the fabric of time and space, and for some reason we don't understand the conditions or the physics behind it that it simply replays itself over and over again, like winding a tape through a loop, a constant endless loop. There aren't that many, but there are some many many examples of where there may be actual interaction between spirits and living.
 
 [00:55:12] Art Bell:  
 And I have heard there is scientific research going on now, Dale, that says that windows, crystals, even inert things like wood, plastic, actually have memories. Have you been hearing about that?
@@ -341,7 +341,7 @@ No, he is a man who was struck by lightning. He was actually dead for twenty, I 
 Yes, there are some people who are actually born with their psychic ability that it doesn't seem to fade. It seems to actually get stronger as they get older. Sometimes they have to fine tune it a bit. Maybe going through, you know, developing classes of some kind to develop their psychic abilities, or attend classes in that manner. But there are people that are actually born with the gift of discernment, the gift of psychometry, clairvoyance, ESP, much more so than random chance would dictate.
 
 [00:58:11] Art Bell:  
-Do you have any hint what brings on this kind of person? Does it have to do, for example, with their parents? Is there any commonality in the lives of people who demonstrate this
+Do you have any hint what brings on this kind of person? Does it have to do, for example, with their parents? Is there any commonality in the lives of people who demonstrate this ability?
 
 [00:58:30] Dale Kaczmarek:  
 It does seem to have something to do with your ancestors. It may have something to do with heredity, because most often you do find entire families that are very psychic, while others don't tend to have the same experience. Whether it's in the genes, whether it's something in the chemical, biological, you know, the brain itself that it's passed on from one generation to the next through genes. I'm not sure, but it does seem to follow that pattern of being passed down from one generation to the next.
@@ -461,7 +461,7 @@ Yep.
 Get over there. It's just quiet because they got the person they wanted to get there, whether it be me or somebody else.
 
 [01:13:57] Art Bell:  
-All right. Another thing. Movie after movie after movie, Hollywood and ghosts. They get some of it right. Young teenage girls seem to produce a something around them. Maybe it's you know the they're going through. Maybe it's their incredible emotional state. Maybe it's I don't know what it is. You know I'm stabbing in the dark here, but for some reason young teenage girls seem to manifest a lot of activity around them, poltergeist activity, that kind of thing. How come?
+All right. Another thing. Movie after movie after movie, Hollywood and ghosts. They get some of it right. Young teenage girls seem to produce a something around them. Maybe it's, you know, the changes they're going through. Maybe it's their incredible emotional state. Maybe it's I don't know what it is. You know I'm stabbing in the dark here, but for some reason young teenage girls seem to manifest a lot of activity around them, poltergeist activity, that kind of thing. How come?
 
 [01:14:32] Dale Kaczmarek:  
 Well, we don't really know. There are a lot of possible explanations, and a lot of this goes back to the personality of the individual. If that person is very introverted, whether she be very self-centered, a lot of peer pressure, a very soft-spoken person takes a lot of stuff in, doesn't let a lot of stuff come back out. It's like overcharging a battery, just charging and charging and charging. Eventually, it's going to discharge, it's going to explode or something, and that's when you have the psychic explosion of poltergeist activity. Going back to that case I was talking about earlier, this all these things happened surrounding a fourteen-year-old girl.
@@ -533,7 +533,7 @@ Okay, but you saw this with your own eyes.
 Exactly.
 
 [01:20:13] Art Bell:  
-What? I mean, must. You stood there after you watched this thing swirl into the ground, and felt. What? I mean, what did you think you saw?
+What? I mean, you must have. You stood there after you watched this thing swirl into the ground, and felt what? I mean, what did you think you saw?
 
 [01:20:23] Dale Kaczmarek:  
 Well, I wasn't sure. It intrigued me and scared me both at the same time. I wanted to kind of have, kind of sit down, rationalize. I didn't want to jump to conclusions. I still don't know exactly what I saw. I guess, in the strictest sense of the term, I guess it could be called a ghost because it was an unrecognizable form. It wasn't no shape to it. It wasn't like an apparition. Didn't have a form. It was just a strange collection of cloudy gas.
