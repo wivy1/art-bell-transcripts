@@ -1399,7 +1399,7 @@ Somebody who can help.
 [01:50:34] Art Bell:  
 Father, stand by. We'll be right back. This is CBC.
 
-[01:51:12] Ross Mitchell:  
+[01:51:12] Ross Mitchell (recording):  
 Across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:51:24] Art Bell:  
