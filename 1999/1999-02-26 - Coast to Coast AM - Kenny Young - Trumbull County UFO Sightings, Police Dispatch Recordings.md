@@ -3397,7 +3397,7 @@ Sounds good.
 [02:18:00] Art Bell:  
 All right, stay right there, Kenny. Now, listen, everybody. For those of you who did not have an opportunity to tape it, poor you. To get a copy of this program, it's going to be a four-hour program. The number is 1-800-917-4278. I can well understand this is one you're going to want to archive. 1-800-917-4278. Now I'm getting already zillions of inquiries, and so please write the number down. It's good 24 hours a day, beginning right now. A four-hour program on Trumbull County. 1-800-917-4278. I'm not sure anybody else has ever done anything like this on the air, quite like this. So, in the next segment, the final segment, we'll take your calls.
 
-[02:20:46] Ross Mitchell:  
+[02:20:46] Ross Mitchell (recording):  
 Here again is Art.
 
 [02:20:48] Art Bell:  
