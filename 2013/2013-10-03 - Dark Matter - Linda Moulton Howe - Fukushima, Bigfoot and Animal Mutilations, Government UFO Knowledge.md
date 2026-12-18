@@ -4,7 +4,7 @@
 **Guest:** Linda Moulton Howe  
 **Topics:** Fukushima, Bigfoot and Animal Mutilations, Government UFO Knowledge  
 
-[00:01:30] Ross Mitchell:  
+[00:01:30] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the Great American Southwest exclusively on SiriusXM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:46] Art Bell:  
@@ -127,7 +127,7 @@ Running.
 [00:42:27] Art Bell:  
 Oh yes indeed, Linda, hold tight. We're going to take a break here. All right. We're absolutely packed with all kinds of different topics that Linda wants to talk about. I want to get her take on Sasquatch in general, how she feels about it, whether it's a done deal and the full body of evidence supports the existence of Sasquatch. And if so, how in the world is Bigfoot hiding? How's he doing that? This land is filled with man, although not necessarily. There's a lot of open land out there. We'll be right back.
 
-[00:44:14] Ross Mitchell:  
+[00:44:14] Ross Mitchell (recording):  
 Wanna take a ride? To initiate a dialogue sequence with Art Bell. Please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:45:10] Art Bell:  
@@ -289,7 +289,7 @@ Any soul spirit could have that many stitches up and down, in and out of bodies,
 [01:39:29] Art Bell:  
 Okay, Linda, can you hold? Can you hold tight for a moment? We've got to do a break, so stay right there, boy. When you start talking about souls, and particularly about containers, for me, it really echoes heavily as something from the past, something, something John Lear talked a lot about. I wonder how many of you remember that? How many of you have heard that echo?
 
-[01:42:20] Ross Mitchell:  
+[01:42:20] Ross Mitchell (recording):  
 To be part of Dark Matter this night, please direct your finger digits to dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:42:30] Art Bell:  
@@ -365,7 +365,7 @@ They say they have seen animals either rise in a beam of light on their ranch, o
 [02:06:53] Art Bell:  
 Oh, I know, I know, Linda. Listen, hold tight. That's a whole avenue we want to go down. So let me get the break taken care of here. A hard scientist is what you're listening to, Linda Moulton Howe, and she began as she described, and she ran into what she ran into. It sounds to me now as though she is reaching firm conclusions about that which she has investigated, and they're pretty out there. You've got to have guts to come forward with information like this, gotta have serious, really serious guts to do that. I'm Art Bell. This is Dark Matter.
 
-[02:09:39] Ross Mitchell:  
+[02:09:39] Ross Mitchell (recording):  
 Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:09:53] Art Bell:  
@@ -416,7 +416,7 @@ You're aware, aren't you, of the current rumors about Roswell photographs that a
 [02:28:31] Art Bell:  
 This is Dark Matter.
 
-[02:30:19] Ross Mitchell:  
+[02:30:19] Ross Mitchell (recording):  
 Dark Matter, much like Sirius XM, is all around you. To beam up with us, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:30:30] Art Bell:  
@@ -538,7 +538,7 @@ Well, it's a fair summary, and it doesn't mean that there is not a divine field.
 [02:49:46] Art Bell:  
 Well, I guess we're going to find out. Hold tight, right there. Boy, of all things to have happen in the middle of this-I mean, it's taking my breath away-and then JC comes and completely takes every breath away. I'm Art Bell, and this is Dark Matter. Stay right where you are.
 
-[02:51:44] Ross Mitchell:  
+[02:51:44] Ross Mitchell (recording):  
 Space, the new frontier for Art Bell's Dark Matter. To call the show, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:52:02] Art Bell:  
@@ -716,7 +716,7 @@ And then there is the Thomas Sees S E E S case in Pennsylvania. That was in the 
 [03:19:11] Art Bell:  
 Linda, I'm sorry to do this, but I've got to take a break here. So hold tight. Linda Moulton Howe is my guest. Wow, what a night! How did J. C. find me anyway? This is Dark Matter.
 
-[03:21:15] Ross Mitchell:  
+[03:21:15] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:21:26] Art Bell:  
