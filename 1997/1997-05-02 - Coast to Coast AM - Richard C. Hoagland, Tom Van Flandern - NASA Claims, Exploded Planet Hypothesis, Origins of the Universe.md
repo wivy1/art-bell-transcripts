@@ -1328,7 +1328,7 @@ Yes, and I can spend a whole program discussing what kind of life I really think
 [01:53:04] Art Bell:  
 All right, hold it there, Richard. We're at a break point. We'll be right back. This is CBC.
 
-[01:53:59] Ross Mitchell:  
+[01:53:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:54:36] Art Bell:  
