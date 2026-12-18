@@ -588,7 +588,7 @@ Yeah. Say that that gate hadn't been there in a couple years, and I don't really
 [00:43:33] Art Bell:  
 Well, it's yeah, it is. All right, thank you very much. It's a. I'm not sure what to call that story, but these odd things do happen. Yeah, and I understand. Sometimes you don't say it was a ghost. I kind of like my guess actually. They asked about a gate that hadn't been there in a long, long time in a very weird way, and I'm guessing they went back to whatever it was time wise when that gate was there. I could be wrong. It's just a guess. You're listening to Spooky Matter on Halloween. I'm Art Bell. Don't forget picture of my little Halloween girl, Asia Rayne Bell, on the website `artbell.com`.
 
-[00:46:07] Ross Mitchell:  
+[00:46:07] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:46:25] Art Bell:  
@@ -1811,7 +1811,7 @@ Right. Well, I eventually told my parents, and they thought I was losing my mind
 [02:25:21] Art Bell:  
 Oh God! Listen, guy, you're haunted. I mean, you are just thoroughly, completely followed and haunted. That's all there is to- You don't bother moving. Obviously, that thing will come with you. Good heavens to Betsy! We'll be right back on spooky matter. There are people like that. No matter what they do, they're haunted.
 
-[02:27:18] Ross Mitchell:  
+[02:27:18] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:27:32] Art Bell:  
