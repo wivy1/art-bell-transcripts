@@ -1831,7 +1831,7 @@ Cool.
 I mean, perfectly. I want to throw something at you real quick before I get into my story. What is it about you and your red eyes? Because I have a good story for you.
 
 [01:58:35] Art Bell:  
-Yeah, I don't really actually want to talk about.
+Yeah, I don't really actually want to talk about it.
 
 [01:58:40] Caller 26:  
 Okay, well maybe you don't want to hear my story.
