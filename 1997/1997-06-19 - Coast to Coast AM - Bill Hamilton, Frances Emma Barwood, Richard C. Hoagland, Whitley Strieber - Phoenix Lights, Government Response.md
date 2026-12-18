@@ -8,7 +8,7 @@
 I have been doing talk radio now for thirteen years in its present incarnation, and I have never seen a period of more high strangeness than you're about to hear recited to you this morning. Whatever is going on in Arizona, it's getting beyond belief. Councilwoman Frances Barwood, she's a councilwoman on the Phoenix City Council, at least for now, who requested an investigation of what Bill Hamilton documented, along with many others. Then that will be followed by Richard C. Hoagland, who called all this 24 hours before it occurred, and then Whitley Strieber, and there are things going on that are way beyond the pale. So we'll kind of try to let it, we'll try to let it unwind in some sort of chronological order, if we can. So what I would suggest is two things: one, buckle in; two, if you have a tape recorder, we love selling tapes, but I'm telling you right now, roll that sucker now.
 
 [00:05:25] Art Bell:  
-We are about to go to Bill Hamilton, who is a UFO investigator. He captured some of the strange footage that you're now seeing nationwide, strange as that may be. Suddenly, months after the event, like somebody threw a switch. Here's the quick chronology I've got: June 19th, 1997, about 12:45 p.m. this afternoon, Arizona Governor Fife Symington states he has ordered the Arizona Department of Public Safety to initiate a full investigation of the Phoenix Lights. That's in quotes. Event of March 13th, 1997. This event was captured on local TV. The governor's demeanor was dead serious. June 19th, 1997, at one o'clock this afternoon, Governor Symington returns to the federal courthouse to continue his trial on federal indictments, fraud, and misrepresentation. June 19th, 1997, about 5 p.m., Governor Symington calls an emergency press conference. Now this is four hours later, an emergency press conference, at which he announces there will be no investigation. In other words, he says the whole subject was just a big joke. The factor says I am not able to provide answers that would explain his behavior. I can, however, play connect the dots, Hoagland's game. The thing is, I don't like where the dots logically lead. Let us begin with Bill Hamilton. Bill, welcome to the program. For some reason, I don't seem. Oh, there you are.
+We are about to go to Bill Hamilton, who is a UFO investigator. He captured some of the strange footage that you're now seeing nationwide, strange as that may be. Suddenly, months after the event, like somebody threw a switch. Here's the quick chronology I've got: June 19th, 1997, about 12:45 p.m. this afternoon, Arizona Governor Fife Symington states he has ordered the Arizona Department of Public Safety to initiate a full investigation of the Phoenix Lights. That's in quotes. Event of March 13th, 1997. This event was captured on local TV. The governor's demeanor was dead serious. June 19th, 1997, at one o'clock this afternoon, Governor Symington returns to the federal courthouse to continue his trial on federal indictments, fraud, and misrepresentation. June 19th, 1997, about 5 p.m., Governor Symington calls an emergency press conference. Now this is four hours later, an emergency press conference, at which he announces there will be no investigation. In other words, he says the whole subject was just a big joke. The faxer says I am not able to provide answers that would explain his behavior. I can, however, play connect the dots, Hoagland's game. The thing is, I don't like where the dots logically lead. Let us begin with Bill Hamilton. Bill, welcome to the program. For some reason, I don't see... Oh, there you are.
 
 [00:07:26] Bill Hamilton:  
 Yes.
@@ -56,7 +56,7 @@ Okay, I want to ask you just as an investigator. This occurred back on March thi
 Yeah.
 
 [00:11:21] Art Bell:  
-And yesterday, prophetically, after the appearance of Richard C. Hoagland, and we're going to get to that. USA Today, ABC, NBC, MSNBC, and maybe even CBS. All suddenly, like somebody threw a switch, all went national with this story. Now that was March thirteenth. March, April, May, June. This is June. It seems beyond the realm of the wildest possibility. I mean, these were prepared pieces that these networks had. They weren't thrown together in seconds. Now, this indicates there is either great management of the news, which is what I'm beginning to believe, and I don't like to believe those kinds of things.
+And yesterday, prophetically, after the appearance of Richard C. Hoagland, and we're going to get to that. USA Today, ABC, NBC, MSNBC, and maybe even CBS. All suddenly, like somebody threw a switch, all went national with this story. Now that was March thirteenth. It was March, April, May, June. This is June. It seems beyond the realm of the wildest possibility. I mean, these were prepared pieces that these networks had. They weren't thrown together in seconds. Now, this indicates there is either great management of the news, which is what I'm beginning to believe, and I don't like to believe those kinds of things.
 
 [00:12:08] Bill Hamilton:  
 Well, what they were doing was they were they have local teams right here in Phoenix, and they gathered these witnesses together at various locations, either at Village Labs or like this morning we gathered together at Frances Barwood's house.
@@ -179,7 +179,7 @@ How are you?
 I'm confused.
 
 [00:25:06] Frances Barwood:  
-Well, we've got to stop meeting like this, don't we?
+Well, we've got to stop meeting like this, Art.
 
 [00:25:08] Art Bell:  
 I understand you were on CBS's morning program and also on ABC's Good Morning America. Is that right?
@@ -194,7 +194,7 @@ Hard Copy.
 But then some of the others have been on the other show, so it's been kind of this has been one of the most interesting days that I've had.
 
 [00:25:29] Art Bell:  
-Okay, let me read you yet another fact I've got that will set this up. At 12:30 this afternoon, the governor of Arizona called a press conference, said that he's going to call for an official investigation of the lights over Phoenix, said that he was going to get to the bottom of it since it's now making a stir in the media nationwide. At five o'clock, he called another conference. This time, he said it was all a joke, and that the press is taking all of this too seriously. At the conference, he had someone who was all dressed up as an alien, and the faxer simply says, "Frances, who in the hell got to him in that five-hour period?"
+Okay, let me read you yet another fax I've got that will set this up. At 12:30 this afternoon, the governor of Arizona called a press conference, said that he's going to call for an official investigation of the lights over Phoenix, said that he was going to get to the bottom of it since it's now making a stir in the media nationwide. At five o'clock, he called another conference. This time, he said it was all a joke, and that the press is taking all of this too seriously. At the conference, he had someone who was all dressed up as an alien, and the faxer simply says, "Frances, who in the hell got to him in that five-hour period?"
 
 [00:26:10] Frances Barwood:  
 Well, that's kind of an interesting question. I'll tell you, I started getting phone calls a little bit after the press conference, which was carried live on the TV stations, because apparently everybody thought that something had really occurred that he found out about. And the people that started calling me were very upset when they realized it was a joke.
@@ -203,7 +203,7 @@ Well, that's kind of an interesting question. I'll tell you, I started getting p
 And you're in politics, Frances. He's in politics, and you know Governor Symington's history probably better than the rest of us. How would you characterize this man? Is this a man who would do what he did today?
 
 [00:26:55] Frances Barwood:  
-This is really quite out of character for Fife. I've known him for a while, and he is just a kind of a common sense and logic type person. He is not a jokester, and he, you know, is somebody that you can sit down talk with and will be sincere about things.
+This is really quite out of character for Fife. I've known him for a while, and he is just a kind of a common sense and logic type person. He is not a jokester, and he, you know, is somebody that you can sit down and talk with and will be sincere about things.
 
 [00:27:17] Art Bell:  
 And unlike the mayor, who you would not characterize as your best friend, you have had a good relationship with the governor, right?
@@ -215,7 +215,7 @@ Yes, I have. It's this was really astonishing. Today has been kind of like going
 And I'm sure you felt the exhilaration of some vindication because here was the governor of the state calling for what you had simply called for and got so much trouble for.
 
 [00:28:15] Frances Barwood:  
-That's true, and it was you know one of the things that I said was you know well, I guess he's really a you know not afraid because it seems like everybody else is afraid to deal with this, and then this evening, as we were sitting down, grabbing a bite to eat, had the TV on, and they have this live press conference, and here he is, saying, you know, they've got this breakthrough, and they've, it was a hoax, and they caught the perpetrator, and out walks this, you know, alien person, and it was like my husband just turned around and goes, oh brother, it's a joke, and it's kind of the feeling, you know, it's like, how can you joke about something that so many people feel so serious about, and are so curious about whether they've seen it or didn't see it, they know that something happened that night.
+That's true, and it was you know one of the things that I said was you know well, I guess he's really a you know not afraid because it seems like everybody else is afraid to deal with this, and then this evening, as we were sitting down, grabbing a bite to eat, had the TV on, and they have this live press conference, and here he is, saying, you know, they've got this breakthrough, and they've, it was a hoax, and they caught the perpetrator, and out walks this, you know, alien person, and it was like my husband just turned around and he goes, oh brother, it's a joke, and it's kind of the feeling, you know, it's like, how can you joke about something that so many people feel so serious about, and are so curious about whether they've seen it or didn't see it, they know that something happened that night.
 
 [00:29:14] Art Bell:  
 Okay, I sat and I tried to imagine why the governor, assuming he's stable, would do such a thing. And the only thing I could come up with is he is in under federal indictment. Is that correct?
@@ -275,7 +275,7 @@ Right, and
 Right, so she would have known.
 
 [00:33:11] Frances Barwood:  
-I would have thought so, and she said to me, "I said you know I heard the announcement, and I am really proud of the governor for doing this." And I said, "Can I talk to him?" And she said, "Oh well, he's back in court this afternoon." And I said, "You know this is great, and you have him call me." And she said, "Well, he'll be out at around a little bit before five. I'll have him call you as soon as he's out of court."
+I would have thought so, and she said to me, "I said you know I heard the announcement, and I am really proud of the governor for doing this." And I said, "Can I talk to him?" And she said, "Oh well, he's back in court this afternoon." And I said, "You know, this is great. Can you have him call me?" And she said, "Well, he'll be out at around a little bit before five. I'll have him call you as soon as he's out of court."
 
 [00:33:38] Art Bell:  
 Okay.
