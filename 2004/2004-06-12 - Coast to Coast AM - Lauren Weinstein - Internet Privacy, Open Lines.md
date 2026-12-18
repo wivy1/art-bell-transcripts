@@ -425,7 +425,7 @@ And that it will screw up the shortwave bands all across the entire country. Yea
 
 However, let me say one more time, with regard to this whole secret shadow government. I don't know. There may be dark forces that work behind the scene. I don't. I'm not so foolish that I would say that doesn't occur because it does. Because people are secretive. People do make deals with each other, and all kinds of things go on. But I don't. I just don't buy into all of this ridiculous, asinine. That's what I said. Asinine. A propensity of late for some people to be suggesting that the United States destroyed its own buildings in New York, destroyed a portion of the Pentagon with airplanes. That the United States was, in any way whatsoever, complicit with those who knocked down those buildings and killed so many Americans. I think it's reprehensible that these kinds of things are spread around without any proof. Oh, I know. You can always say, well, then you know, I didn't see the right wreckage here or there, or jets could have gotten there, or whatever it is people are saying, but they're making these horrendous allegations, without a shred, not a shred of proof, and that bothers me, because this is my country too, you know, and I just don't happen to believe that our elected officials would choose to kill by thousands their own citizens. I may believe a lot of things, but that's not one of them.
 
-[00:44:20] Ross Mitchell:  
+[00:44:20] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:01] Art Bell:  
@@ -1477,7 +1477,7 @@ Yeah.
 [02:08:38] Art Bell:  
 Lauren, hold on. All right, we're going to go to the phone shortly, and I whoa this one's a tough one, really a tough one. Let's see what you all do with it. Lauren Weinstein is my guest, and of course, this is Coast to Coast AM.
 
-[02:09:10] Ross Mitchell:  
+[02:09:10] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:53] Art Bell:  
