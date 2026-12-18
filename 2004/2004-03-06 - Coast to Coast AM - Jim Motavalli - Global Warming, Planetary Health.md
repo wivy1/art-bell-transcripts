@@ -1802,7 +1802,7 @@ Yeah, pretty much.
 [02:31:16] Art Bell:  
 All right, Jim Jim Motavalli, my guest. His book is incredible. It's Feeling the Heat: Dispatches from the Front Lines of Climate Change. I'm Art Bell.
 
-[02:32:03] Unknown Speaker 3:  
+[02:32:03] It's a Beautiful Day (recording):  
 Just sits in the cage, rowing on.
 
 [02:32:49] Ross Mitchell (recording):  
