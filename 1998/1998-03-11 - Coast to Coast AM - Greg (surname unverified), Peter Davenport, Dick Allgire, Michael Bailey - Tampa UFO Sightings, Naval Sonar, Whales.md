@@ -4,7 +4,7 @@
 **Guests:** Greg (surname unverified), Peter Davenport, Dick Allgire, Michael Bailey  
 **Topics:** Tampa UFO Sightings, Naval Sonar, Whales  
 
-[00:00:42] Ross Mitchell:  
+[00:00:42] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [00:00:56] Art Bell:  
@@ -601,7 +601,7 @@ Very well.
 [00:58:37] Art Bell:  
 Peter Davenport from the UFO Reporting Center in Seattle. I'm Art Bell. This is Coast to Coast AM.
 
-[00:59:27] Ross Mitchell:  
+[00:59:27] Ross Mitchell (recording):  
 With Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:59:50] Art Bell:  
