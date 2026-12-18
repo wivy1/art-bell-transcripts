@@ -23,7 +23,7 @@ We have still on the line with us Rodger Skinner. Rodger has rulemaking in front
 There is one quick call I want to pick up. West of the Rockies, you are on the air. Good morning. Where are you? Wait a minute. Now you're on the air. I'm sorry.
 
 [00:04:24] Caller 1 (Dave):  
-Yeah, this Dave from Aurora, Colorado.
+Yeah, this is Dave from Aurora, Colorado.
 
 [00:04:25] Art Bell:  
 Hi, Dave. How are you?
@@ -80,10 +80,10 @@ We actually went about fifty miles radius from the base. Of course, you know Ama
 Yes, it is.
 
 [00:05:15] Art Bell:  
-You were born bald. Yeah, that's a fact. All right, my friend. Thank you.
+You were born bald. Yeah, that's a fact. All right, my friend.
 
 [00:05:21] Caller 1 (Dave):  
-Can I ask you one more question, please?
+Thank you so much. Can I ask you one more question, please?
 
 [00:05:23] Art Bell:  
 Sure, sure.
@@ -243,7 +243,7 @@ It does.
 [00:13:30] Rodger Skinner:  
 It does. Cool. Under web links on your website, there's one called Low Power FM, and if they click on that, it'll take them to my website, and so they can come over and see and read and even print out the full 25-page petition. Also on there is details on how to file formal comments at the FCC. You send an original letter and nine copies to the FCC, and the address is on there.
 
-To those people that don't, I understand a lot of people don't have the internet. I've said you know for a couple bucks to cover the cost of copying and postage. It's a dollar postage to send this out first class. I will go the trouble of making a copy and mailing it to people that would like to read it that don't have it.
+To those people that don't, I understand a lot of people don't have the internet. I've said you know for a couple bucks to cover the cost of copying and postage. It's a dollar postage to send this out first class. I will go to the trouble of making a copy and mailing it to people that would like to read it that don't have it.
 
 [00:14:16] Art Bell:  
 Let me ask you your position on the FCC. A lot of people think the FCC should not even exist. There should be no regulation of broadcasting, and anybody who wants to broadcast should be able to broadcast. You know, broadcast anarchy.
@@ -372,7 +372,7 @@ Thank you.
 [00:20:37] Art Bell:  
 Good night.
 
-All right, we're going to go back to Open Lines here. If you want to talk about pirate radio, fine. If you want to talk about something else, that's fine too. But I've wanted to do this broadcast now for a long, long time. And now we'll see how much trouble it gets me in. Good morning, everybody from the high deserts, where the rain has finally ended for this day, damn El Niño. We'll be right back.
+All right, we're going to go back to Open Lines here. If you want to talk about pirate radio, fine. If you want to talk about something else, that's fine too. But I've wanted to do this broadcast now for a long, long time. And now we'll see how much trouble it gets me in. Good morning, everybody from the high desert, where the rain has finally ended for this day, damn El Niño. We'll be right back.
 
 All right, here we go. Open lines. Anything you want to talk about? Want to continue with this? Fine. Want to do something else? Fine. Here we go. First time caller line. You're on the air. Hello.
 
@@ -747,13 +747,13 @@ On 439.25, which is would be channel 60 on you know cable in the ham band,
 Right?
 
 [00:34:15] Caller 4 (John):  
-Now we want to call it piracy because probably I very seldom would I identify because who's watching, you know? And we used to play gags. My friends and all of my friends, ham and non-ham, had antennas up for you know all miles around, all aimed at me. So I would be, you know, on the phone with them or whatever on the radio, and they'd be watching me.
+Now we want to call it piracy because probably I very seldom would I identify because who's watching, you know? And we used to play gags. My friends and I, all of my friends, ham and non-ham, had antennas up for you know all miles around, all aimed at me. So I would be, you know, on the phone with them or whatever on the radio, and they'd be watching me.
 
 [00:34:36] Art Bell:  
 Really?
 
 [00:34:37] Caller 4 (John):  
-Now we used to play gags with this, and I'll tell you. Now think of this going. Got to think of the time frame going back 1965 when people didn't even know what VCRs were. They were just coming out then, you know. And I would. It was a girl that I was interested in. Now I never like to ask girls out. I always like to sort of, you know, not you don't want rejection. You know what I mean?
+Now we used to play gags with this, and I'll tell you. Now think of this going. You've got to think of the time frame going back to 1965 when people didn't even know what VCRs were. They were just coming out then, you know. And I would. It was a girl that I was interested in. Now I never like to ask girls out. I always like to sort of, you know, not you don't want rejection. You know what I mean?
 
 [00:35:01] Art Bell:  
 Yes.
@@ -2385,7 +2385,7 @@ Pat, listen, we're at the top of the hour. Let's do this. We'll break for the to
 Sounds great.
 
 [01:55:48] Art Bell:  
-All right, stay right there. Pat Murphy is my guest, and we are talking about that which I'm not sure anybody has ever talked about on commercial radio, and that is pirate radio, TV, short wave, and we're going to cover more of it. And we'll get some other people on with Pat. And by the way, I would like Open Lines. Everybody else, hang up. All I want is pirates, people who have done pirate radio, TV, or whatever, want to hear from you.
+All right, stay right there. Pat Murphy is my guest, and we are talking about that which I'm not sure anybody has ever talked about on commercial radio, and that is pirate radio, TV, short wave, and we're going to cover more of it. And we'll get some other people on with Pat. And by the way, I would like to open the lines. Everybody else, hang up. All I want is pirates, people who have done pirate radio, TV, or whatever, want to hear from you.
 
 All right. Well, let's see if I can get myself in trouble. Pat, are you there?
 
@@ -2702,7 +2702,7 @@ All right, hold it right there, and we'll pick up at that point. We've got a bre
 All right, back now. First to Pat Murphy. Pat, I want to find out how long you can hang with us. I know you do a morning show.
 
 [02:14:05] Pat Murphy:  
-I can hang on till about four o'clock. At that, sorry.
+I can hang on till about four o'clock, if that's all right.
 
 [02:14:08] Art Bell:  
 Four o'clock. That's coming up in twenty-two minutes. In back east, right?
@@ -3134,7 +3134,7 @@ That's sort of a disclaimer.
 Have a good show this morning, Pat.
 
 [02:33:45] Pat Murphy:  
-Great, thanks. It's pleasure to be with you.
+Great, thanks. It's a pleasure to be with you.
 
 [02:33:46] Art Bell:  
 You take care, and we'll be right back.
