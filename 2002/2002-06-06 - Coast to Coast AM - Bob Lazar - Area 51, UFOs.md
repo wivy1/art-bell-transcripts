@@ -125,7 +125,7 @@ About eleven or twelve.
 I don't. I'm. Listen. Well, listen. Hold on, sir. All right. All right. All right. Hold on. I'm Art Bell. This is Coast.
 
 [00:23:37] Art Bell:  
-Well, all right, there. You just heard what Ramona saw. She was outside, and I didn't. I wasn't looking at the webcam at that time, so I don't know if it caught any of it. But look. We're going to continue for the next few minutes anyway to take calls only from people who are out there in the Kreskin area. We're with the Kreskin group. It's now said that it's over. Let me bring this caller back on. You're back on now. Hello.
+Well, all right, there. You just heard what Ramona saw. She was outside, and I didn't. I wasn't looking at the webcam at that time, so I don't know if it caught any of it. But look. We're going to continue for the next few minutes anyway to take calls only from people who are out there in the Kreskin area or were with the Kreskin group. It's now said that it's over. Let me bring this caller back on. You're back on now. Hello.
 
 [00:24:16] Caller 2 (Joel):  
 Hi. Hi. This is Joel in Vegas.
@@ -296,7 +296,7 @@ No.
 No.
 
 [00:28:25] Caller 4 (Tia):  
-But I was in the show. Yeah, I was in the hypn. They're saying the hypnosis thing.
+But I was in the show. Yeah, I was in the hypnosis. They're saying the hypnosis thing.
 
 [00:28:29] Art Bell:  
 Yeah.
