@@ -2114,7 +2114,7 @@ Yes.
 [02:04:22] Art Bell:  
 Uh huh. Right. All right. Well, listen, I got to go. Thank you. I'm Art Bell from the High Desert. We're talking a what if. It's all about Planet X, and soon, if it's true, there'll be photographs, folks.
 
-[02:05:10] Unknown Speaker 2:  
+[02:05:10] Unknown Speaker 2 (recording):  
 You went away, but I can't make
 
 [02:05:53] Ross Mitchell (recording):  
