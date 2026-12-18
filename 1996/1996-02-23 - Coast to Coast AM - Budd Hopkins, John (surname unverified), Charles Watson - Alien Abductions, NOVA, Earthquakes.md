@@ -116,7 +116,7 @@ Oh, there's no investigation done at all. And as John will explain, one of the m
 [00:19:57] Art Bell:  
 Hold it right there, Budd and John. And we'll come back and we will find out what John's story is. That's coming next. My guest is Budd Hopkins and John. Coming next.
 
-[00:20:15] Unknown Speaker 1:  
+[00:20:15] Unknown Speaker 1 (recording):  
 Here's Peoria's electronic town hall. Going strong for ten years. Oh, going strong for ten years. Peoria's talk radio. News Talk 102.3 WTAZ.
 
 [00:20:48] Art Bell:  
