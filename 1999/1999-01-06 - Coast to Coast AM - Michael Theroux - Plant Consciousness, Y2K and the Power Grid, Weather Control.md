@@ -1429,7 +1429,7 @@ Well, no, the ionosphere.
 [01:51:09] Art Bell:  
 Well, actually, radio waves travel. Of course, we have what we call ground wave or a line of sight, and then we have it travels in other ways as well. Hold on, we'll pick up right here when we come back. As I continue my little trip, my nostalgic trip here.
 
-[01:52:04] Ross Mitchell:  
+[01:52:04] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From East of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:52:40] Art Bell:  
@@ -1576,7 +1576,7 @@ Oh yes, I'm certainly up for that.
 [02:10:15] Art Bell:  
 All right. Well then, that's on the way. We will be right back.
 
-[02:10:29] Ross Mitchell:  
+[02:10:29] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A.
 
 [02:11:38] Art Bell:  
