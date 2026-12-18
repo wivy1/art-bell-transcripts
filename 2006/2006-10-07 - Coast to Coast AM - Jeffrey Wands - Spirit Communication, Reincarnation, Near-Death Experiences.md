@@ -744,7 +744,7 @@ And I had a really profound experience when I was down there. Actually, went out
 Sure.
 
 [01:11:23] Jeffrey Wands:  
-That's what it felt like. And I remember going and all of a sudden I got to a point, I got to a bright light, and they're like, you went too far. And then I remember after that Raymond coming back in the room, and you know, it was like a bounce back, but it was like a very profound feeling. But in my experiences with going through that and seeing what I deal with it in an everyday life, I think there's different levels of souls in the spirit world, and that's where we get the idea of ghosts. That's where we get the idea of good spirits, bad spirits, you know, spirits that are you know around that haven't really grown or haven't really let go, and that's where I think we get the whole good and evil experience.
+That's what it felt like. And I remember going and all of a sudden I got to a point, I got to a bright light, and they're like, you went too far. And then I remember after that Raymond coming back in the room, and you know, it was like I bounced back, but it was like a very profound feeling. But in my experiences with going through that and seeing what I deal with it in an everyday life, I think there's different levels of souls in the spirit world, and that's where we get the idea of ghosts. That's where we get the idea of good spirits, bad spirits, you know, spirits that are you know around that haven't really grown or haven't really let go, and that's where I think we get the whole good and evil experience.
 
 [01:11:59] Art Bell:  
 All right, let me try this question again. I'm really quite curious, and I know everybody is, what it's like on the other side. Have you had any hints, any discussions with those on the other side? Have they actually described to you the environment in which they're in?
@@ -1152,7 +1152,7 @@ Yes, I do.
 And I'm sure that alone makes people skeptical about what you do.
 
 [01:52:45] Jeffrey Wands:  
-Yes, but when I do the groups and I do the things that I'm doing from that standpoint, like I did this thing two weeks ago for breast cancer, I wasn't getting paid for it. I did a large group; we had 500 people. I mean, I'm big about giving back, so I can't say that all the things I do when I do the radio show. Even though I know you were talking about like not liking the idea of the readings and the whole bit. I mean, when I do the readings and stuff like that, I might get paid for the radio show. You know, I work. You know, I do it because I love radio.
+Yes, but when I do the groups and I do the things that I'm doing from that standpoint, like I did this thing two weeks ago for breast cancer, I wasn't getting paid for it. I did a large group; we had 500 people. I mean, I'm big about giving back, so I can't say that all the things I do when I do the radio show. Even though I know you were talking about like not liking the idea of the readings and the whole bit. I mean, when I do the readings and stuff like that, I'm not getting paid for the radio show. You know, I work. You know, I do it because I love radio.
 
 [01:53:17] Art Bell:  
 Oh, so do I. But again, as I mentioned, that is kind of a trap that you fall into.
