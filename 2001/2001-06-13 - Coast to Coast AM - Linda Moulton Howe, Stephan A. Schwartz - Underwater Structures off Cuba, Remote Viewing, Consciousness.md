@@ -1583,10 +1583,10 @@ The Seer. This is another cell phone, isn't it?
 Yes, I'm sorry. I'm a guard out in the middle of the field.
 
 [02:27:55] Art Bell:  
-In the middle of the field, huh? You're a guard. All right. Yes.
+In the middle of the field, huh? You're a guard. All right.
 
 [02:27:58] Caller 8:  
-I had to call you to see if you'd ever read the book called The Seer. It's very interesting about some of the ideas that they had about.
+Yes. I had to call you to see if you'd ever read the book called The Seer. It's very interesting about some of the ideas that they had about.
 
 [02:28:06] Art Bell:  
 You know, I've heard of the book, but I haven't read it.
