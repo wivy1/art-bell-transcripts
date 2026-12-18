@@ -5,7 +5,7 @@
 **Topics:** Earth Changes, Zero Point  
 
 [00:00:01] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, or whatever the case may be, in all these many prolific time zones stretching from the Hawaiian and Tahitian chains in the west eastward to the Caribbean and the U.S. Virgin Islands. A very special good morning in St. Thomas. Yes, we'll get out there to visit soon. South into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell tonight. We are going to be interviewing Gregg Braden, and he will be talking. Actually, Gregg has written a couple of books. One called Awakening to Zero Point, and the other Walking Between the Worlds. And we'll talk about both and many things, including Earth changes, including genetic changes, including all kinds of stuff that we talk about nightly on this program. So Gregg Braden is straight ahead, and I guess I'll have him tell you about himself. Gregg is a former Earth scientist, an aerospace engineer, having left Martin Marietta Aerospace in 1990 to complete a series of books regarding, get this, Earth changes based in frequency, ah, frequency, magnetics, their effects upon human DNA, emotions, sleep patterns, interpersonal relationships, and their relationship to our most sacred and ancient texts. Now there is a guy we want to talk to. I suspect his book, his first, called Awakening to Zero Point. And let's let Gregg tell you a little more about himself. Gregg, welcome to the program.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, or whatever the case may be, in all these many prolific time zones stretching from the Hawaiian and Tahitian island chains in the west eastward to the Caribbean and the U.S. Virgin Islands. A very special good morning in St. Thomas. Yes, we'll get out there to visit soon. South into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell tonight. We are going to be interviewing Gregg Braden, and he will be talking. Actually, Gregg has written a couple of books. One called Awakening to Zero Point, and the other Walking Between the Worlds. And we'll talk about both and many things, including Earth changes, including genetic changes, including all kinds of stuff that we talk about nightly on this program. So Gregg Braden is straight ahead, and I guess I'll have him tell you about himself. Gregg is a former Earth scientist, an aerospace engineer, having left Martin Marietta Aerospace in 1990 to complete a series of books regarding, get this, Earth changes based in frequency, ah, frequency, magnetics, their effects upon human DNA, emotions, sleep patterns, interpersonal relationships, and their relationship to our most sacred and ancient texts. Now there is a guy we want to talk to. I suspect his book, his first, called Awakening to Zero Point. And let's let Gregg tell you a little more about himself. Gregg, welcome to the program.
 
 [00:02:05] Gregg Braden:  
 Good evening, Art. It's a pleasure to be here.
@@ -158,7 +158,7 @@ Well, that's I didn't know that at the time.
 I didn't know you had two NDEs. This is why I don't do a lot of pre-interview. I want to discover these things on the air. Now, this is a shot out of the dark. Two NDEs during. Perhaps you could describe your NDEs, but I would ask you one question. During either one of them, did you observe any geometric shapes?
 
 [00:11:09] Gregg Braden:  
-Not in the sense the way that we would typically speak of geometric shapes today. For me, it was more of an opportunity to affirm life and to continue with life, or to choose other than life. And that I believe in both in July of 1959, by the way. And those experiences I believe have led me into a series of corporate experiences, academic experiences, that led me to sacred sites all over the world through the eyes of our own modern technology with a little bit different perspective. And it's from that perspective that I'll share this with you this evening.
+Not in the sense the way that we would typically speak of geometric shapes today. For me, it was more of an opportunity to affirm life and to continue with life, or to choose other than life. And that I believe in both in July of 1959, by the way. And those experiences I believe have led me into a series of corporate experiences, academic experiences, that have led me to sacred sites all over the world through the eyes of our own modern technology with a little bit different perspective. And it's from that perspective that I'll share this with you this evening.
 
 [00:11:58] Art Bell:  
 All right, if you would, if you wouldn't mind, can you tell us about your NDEs? Give us a brief description. I'm. Any time I run into somebody who's had one, Gregg, it's irresistible. What happened to you?
@@ -366,7 +366,7 @@ Is because that the again up until the early '90s there was a lot of discussion 
 Well, that's the best explanation I've heard today.
 
 [00:29:56] Gregg Braden:  
-Well, it's about to get better because what has just been validated now within. I worked with researchers through the early mid '90s, and it was just published here within the last two years. Is something that researchers have suspected, and they've only proven recently. And that is this: that not only does Earth rotate on its axis, but that the layers within the Earth, in other words, beneath the crust, there's the mantle, and beneath the mantle, there's the outer core,
+Well, it's about to get better because what has just been validated now within. I worked with researchers through the early and mid '90s, and it was just published here within the last two years. Is something that researchers have suspected, and they've only proven recently. And that is this: that not only does Earth rotate on its axis, but that the layers within the Earth, in other words, beneath the crust, there's the mantle, and beneath the mantle, there's the outer core,
 
 [00:30:24] Art Bell:  
 Right?
@@ -486,7 +486,7 @@ That's what it is. Every one second, Art, that we experience our lives, Earth pu
 Right.
 
 [00:38:10] Gregg Braden:  
-We believe that that was a constant because it didn't change for a long, long time, it didn't change all the way through the early 1900s. World War I, World War II came along. We believed it was so stable. We've built military communications on this. We built weapon systems based on it. During the IGY in 1958, International Geophysical Year, countries agreed not to discuss this pulse publicly, and you won't see much in the Western open literature.
+We believe that that was a constant because it didn't change for a long, long time, it didn't change all the way through the early 1900s. World War I, World War II came along. We believed it was so stable. We've built military communications on this. We built weapon systems based on it. During the IGY in 1958, the International Geophysical Year, countries agreed not to discuss this pulse publicly, and you won't see much in the Western open literature.
 
 [00:38:40] Art Bell:  
 Why?
@@ -1442,13 +1442,13 @@ Yes.
 In all probability, we're not going to be in our typical normal conscious waking state. We're going to be in a unified altered state of some kind. We're probably not going to be reaching for those computers or reaching for the channel clicker immediately, anyway. And it's during that time that we have the opportunity to feel ourselves, to know ourselves in the absence of those magnetics.
 
 [02:07:48] Art Bell:  
-Well, I still think your answer was mighty charitable, but all accepted. Stay right there, Gregg. We're at the top of the hour. Gregg Braden is my guest. I'm Art Bell. This is Coast to Coast AM.
+Well, I still think your answer was mighty charitable, but I'll accept it. Stay right there, Gregg. We're at the top of the hour. Gregg Braden is my guest. I'm Art Bell. This is Coast to Coast AM.
 
 [02:08:04] Ross Mitchell:  
 Now again, here is Art Bell.
 
 [02:08:07] Art Bell:  
-Here I am. Gregg Braden is my guest. He's a former earth scientist and aerospace engineer. Left Martin Marietta back in 1990. He is also a degree geologist. So I hope you're listening carefully. We're going to concentrate very heavily on the phones this hour. Gregg, welcome back.
+Here I am. Gregg Braden is my guest. He's a former earth scientist and aerospace engineer. Left Martin Marietta back in 1990. He is also a degreed geologist. So I hope you're listening carefully. We're going to concentrate very heavily on the phones this hour. Gregg, welcome back.
 
 [02:08:28] Gregg Braden:  
 Good to be here.
@@ -1529,7 +1529,7 @@ I wanted to ask your guest about the vortices in the magnetic field. Is it true?
 Well, that's out there a bit, but there have been a lot of talk about vortices, certainly.
 
 [02:13:55] Gregg Braden:  
-Two questions I heard there: there is a composite magnetic field of the Earth, and there are areas upon the Earth where the magnetic fields are high or low, and they have direct effects upon the way human populations function. And for example, right through the Middle East, right through the Gulf of Suez, Earth has zero a zero magnetic contour line. It runs right through there, and right off the coast of California is a zero magnetic contour. But as we come inland, the magnetics get higher. There are some beautiful maps that have been done and research into this. And to make a long story very brief, we can say is that where magnetics are very low, there's a tremendous opportunity for change. And how that change comes about is up to the people in those areas. And where the magnetics are high, such as in the Soviet Union and through the southeastern states of the U.S.
+There are two questions I heard there: there is a composite magnetic field of the Earth, and there are areas upon the Earth where the magnetic fields are high or low, and they have direct effects upon the way human populations function. And for example, right through the Middle East, right through the Gulf of Suez, Earth has zero a zero magnetic contour line. It runs right through there, and right off the coast of California is a zero magnetic contour. But as we come inland, the magnetics get higher. There are some beautiful maps that have been done and research into this. And to make a long story very brief, we can say is that where magnetics are very low, there's a tremendous opportunity for change. And how that change comes about is up to the people in those areas. And where the magnetics are high, such as in the Soviet Union and through the southeastern states of the U.S.
 
 [02:14:58] Art Bell:  
 Yes.
@@ -1721,10 +1721,10 @@ I'm in Las Vegas.
 Oh well, with all going around, you how can you be nervous?
 
 [02:27:58] Caller 8:  
-Well, well, it's kind of overwhelming being hooked into all these people at once, I guess. Anyway, what I would like to first of all say is that the actual what I believe the historical value of what's being said tonight in this broadcast is kind of a all I can say as well because I have personally been searching and researching and gone you know in books of science, quantum physics and religion and metaphysical and you know mazes everything, done a lot of different research, and this is the first time, in my experience, that I have I've heard such a articulate and precise explanation of really our choices at hand at any point in time. And I would just like to tell this gentleman thank you very much for being courageous in his search because he's a big help to a lot of people right now.
+Well, well, it's kind of overwhelming being hooked into all these people at once, I guess. Anyway, what I would like to first of all say is that the actual what I believe the historical value of what's being said tonight in this broadcast is kind of a all I can say as well because I have personally been searching and researching and gone you know in books of science, quantum physics and religion and metaphysical and you know mazes everything, done a lot of different research, and this is the first time, in my experience, that I have I've heard such an articulate and precise explanation of really our choices at hand at any point in time. And I would just like to tell this gentleman thank you very much for being courageous in his search because he's a big help to a lot of people right now.
 
 [02:28:54] Gregg Braden:  
-Well, thank you. It's certainly a challenge to do it in 15 or 20 minutes at a time. So thank if it's worked for you, thank you. I appreciate it.
+Well, thank you. It's certainly a challenge to do it in 15 or 20 minutes at a time. So thank you. If it's worked for you, thank you. I appreciate it.
 
 [02:29:00] Art Bell:  
 Yeah, I agree. A lot of your explanations have been elegant and have explained to me things that I've been trying to grasp and understand, particularly the analogy between the iron bar, the electromagnet, and how Earth's magnetic field is created and maintained, and may change. A sudden understanding has been imparted, and I appreciate that. Wildcard line, you're on the air with Gregg Braden. Hi. Hello.
