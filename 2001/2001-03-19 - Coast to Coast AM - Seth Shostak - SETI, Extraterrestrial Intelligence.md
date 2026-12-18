@@ -394,7 +394,7 @@ Oh, you did.
 Well, yes, it was in connection with a conference we had here in California, and we got him on the phone.
 
 [00:27:32] Art Bell:  
-Well, sir, Arthur has been making some incredible statements about what he calls large life on Mars. And now it's hard to know whether he means past or present, but it sounds like he means present. He's almost in a fight with NASA about it all, what's going on? Do you know anything about that?
+Well, Sir Arthur has been making some incredible statements about what he calls large life on Mars. And now it's hard to know whether he means past or present, but it sounds like he means present. He's almost in a fight with NASA about it all, what's going on? Do you know anything about that?
 
 [00:27:48] Seth Shostak:  
 I don't know any more than what you just said because he said the same to us. He said there's some very intriguing photos that look like large life. Yeah, we haven't been able to track down the photos or quite understand what it is that he's talking about there. And you know, brother,
@@ -1179,7 +1179,7 @@ Okay, I don't see it happening that way, and the reason maybe it's naivete, but 
 Right.
 
 [01:20:58] Seth Shostak:  
-This last run, I have to say that for you know 15 minutes there was a signal that got everybody in the control room excited, and happened to be a moment when there were a lot of visitors in the control room.
+This last run, I have to say that for you know 15 minutes there was a signal that got everybody in the control room excited, and it happened to be a moment when there were a lot of visitors in the control room.
 
 [01:21:09] Art Bell:  
 Really?
@@ -2328,7 +2328,7 @@ Why aren't they contacting us?
 Right? Yeah, I mean, you know.
 
 [02:27:20] Art Bell:  
-All right. Well, yeah, we'll take that argument up. No problem, Seth. A lot of people say this. They say, "Come on, look at all the sightings! Look at all the sightings! I mean, just incredible amounts of sightings, abduction cases, crop circles, evidence of aliens all around us." To which Seth says?
+All right. Well, yeah, we'll take that argument up. No problem. Seth, a lot of people say this. They say, "Come on, look at all the sightings! Look at all the sightings! I mean, just incredible amounts of sightings, abduction cases, crop circles, evidence of aliens all around us." To which Seth says?
 
 [02:27:41] Seth Shostak:  
 Yeah, I don't think it's evidence of aliens, but I think that there are lots of sightings, and there certainly are crop circles, but I don't think they're made by aliens. I think that's the answer to your question. I think it's a good question. If they really were here, why are they being so secretive? I mean, you know, when the Spaniards arrived in the New World, they didn't just sail their ships five miles off the shore and kind of tease the Indians.
