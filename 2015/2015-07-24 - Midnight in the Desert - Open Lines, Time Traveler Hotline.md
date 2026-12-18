@@ -12,7 +12,7 @@ Okay, so a couple of items I want to run by you. We'll do a break and then come 
 
 Now, oh, oh, there is one more thing. My Twitter account. In the second hour of this program, I may open a Periscope. How many of you know what Periscope is? If you go to Periscope and you're connected to my Twitter account, you'll get a notification that I've come up on Periscope. Now, what you're going to be able to see is probably not worth looking at. The back of my head, my equipment, the studio, as much as can be picked up by my iPhone 6 camera back there. So in the second hour of the show, I'm probably going to go up on Periscope for at least a little while now. So join me on Twitter. I am ArtBell51. That's Art Bell A-R-T-B-E-L-L 51. And if I come up then in the second hour or so of the show, you'll be able to see me doing the show. I have no idea of why it's any interest whatsoever, because you're not going to hear much. I guess you'll hear my voice. You'll see little meters moving and things ringing and dials going crazy and all of that. But that's about it. Nevertheless, gazillions of you have asked that they be able to see something, so it is Periscope I will use, and you that will view. Sorry, again, it's ArtBell51 A-R-T-B-E-L-L 5-1. Little significance there, huh? Okay, so what we're going to do is, I think I've got everything out that I wanted to. We're going to break now, and then when we come back, anything, anything goes. Isn't there a song by that band? And I mean anything. This is Midnight in the Desert. I'm Art Bell. Stay right where you are.
 
-[00:12:58] Ross Mitchell:  
+[00:12:58] Ross Mitchell (recording):  
 You're raging into the night with Midnight in the Desert. To be part of the show, please call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:13:09] Art Bell:  
@@ -243,7 +243,7 @@ You are listening to Dark Matter News on Midnight in the Desert. A southwestern 
 
 There are places in this world that seem unworldly in their ability to draw you in with the mystique and beauty that they conjure. One such particular place is called Suicide Forest. It is the second most popular in the world to take one's life. It happens to reside at the base of Mount Fuji, where the vastness of the dense forest can draw in people whose corpses are found in hundreds by volunteers who will annually search areas of the woods. Around 10 to 30 bodies will be found every month. In certain areas, ropes had been found hanging cut where the noose had been. Shoes of every color and style are set out from an array of travelers that either left the forest, deciding that life is worth living, and they go on, and the ones that decide to stay only add to the paranormal feel of entities calling in the lost that are weak and wander. The seclusion of the forest makes it the perfect place to commit suicide. People come to either simply enjoy the majestic views of Mount Fuji or those interested in tales of the macabre. Only when you see this forest firsthand do you understand just how apt the moniker "Suicide Forest" really is. Some visitors to the famed Suicide Forest are just curious, but others enter without any plan to ever leave the dark, creepy forest that looms in the shadows of Mount Fuji. I'm Leo Ashcraft for Dark Matter News.
 
-[00:32:55] Ross Mitchell:  
+[00:32:55] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:33:13] Art Bell:  
@@ -765,7 +765,7 @@ Goodbye.
 [00:52:34] Art Bell:  
 Hi. Left her for dead. Ay yi yi. Yeah. Red glowing eyes. No, thank you. This is Midnight in the Desert. I'm Art Bell. Open lines. Whatever you want to do. Bring it on.
 
-[00:53:44] Ross Mitchell:  
+[00:53:44] Ross Mitchell (recording):  
 Come on, men and women, Skype up. Call Midnight in the Desert at MITD51. That's MITD51.
 
 [00:53:52] Art Bell:  
@@ -2132,7 +2132,7 @@ Well, you know, you might have to talk to his leprechaun about that.
 [01:59:10] Art Bell:  
 All right. All right. Well, listen.
 
-[01:59:59] Ross Mitchell:  
+[01:59:59] Ross Mitchell (recording):  
 It's not radio, but it is what's next. To cast your ray of light into the darkness, please call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:00:11] Art Bell:  
@@ -2441,7 +2441,7 @@ Mayflies have taken over an eastern Iowa bridge. It took snow plows in July to c
 
 A new report says CT scans expose patients to at least 150 times the amount of radiation from a single chest X-ray. CT scans, also known as CAT scans, are cross-sectional X-rays commonly used to diagnose symptoms ranging from chest pains to digestive problems to bone issues, CT scans are useful because they allow doctors to get more detailed images of the body. But new research published in the Journal of American College of Cardiology has discovered a potentially scary side effect of CT scans: DNA damage. For their study, scientists at Stanford examined the cells of 67 patients who underwent a wide range of CT or computerized tomography scans. Researchers detected cellular damage from the scan in patients who received all but the lowest dose of radiation. But even at that lowest level of radiation, you are exposed to during one heart CT scan is the equivalent of 50 chest X-rays. But for those who experienced higher dosage, such as the radiation levels by full body and full chest scans, there was noticeable cell damage. Full body and chest CT scans exposed patients to at least 150 times the amount of radiation from a single chest X-ray. While this study in particular didn't look at what side effects of that cellular damage might be, the link between CT scans and cancer, which can be caused by cell damage, is nothing new. The researchers say they hope the findings will help doctors better understand the importance of using as lower radiation doses as possible when ordering a scan. I'm Leo Ashcraft for Dark Matter News.
 
-[02:17:56] Ross Mitchell:  
+[02:17:56] Ross Mitchell (recording):  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:18:09] Art Bell:  
