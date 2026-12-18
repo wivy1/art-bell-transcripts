@@ -566,7 +566,7 @@ We appear briefly for two seconds in the crowd in the trailer on this. There's a
 I guess being an extra, you don't get a sense of the larger story in the movie, do you?
 
 [00:27:56] Caller 3 (Eric):  
-Not really, except the assistant directors wander around saying, "Okay, people, remember the planet's undergoing wacky weather and everyone's dead, and you're trying to get south, so you know, look sad, look, freaked out." Hard because it's so funny, it's hilarious. You know, it was hard work, but it was a heck of a lot of fun.
+Not really, except the assistant directors wander around saying, "Okay, people, remember the planet's undergoing wacky weather and everyone's dead, and you're trying to get south, so you know, look sad, look, freaked out." It's hard because it's so funny, it's hilarious. You know, it's hard work, but it was a heck of a lot of fun.
 
 [00:28:13] Art Bell:  
 Yeah, television and the movies, they are hard work. There's no question about it.
@@ -644,7 +644,7 @@ I'm in Manassas.
 Okay. And you were coming home from a gig.
 
 [00:30:14] Caller 4:  
-From a gig, yes, playing music. And I was, I got out of my car and I'm coming into the house and it's a beautiful night. I love to look at the stars. I have telescope. You know, I listen to your show all the time. And so I glance up, beautiful clear sky, looking towards Orion. And as I glance up, I'm looking back down. I thought I saw like three or four falling stars at once. So I look back up, and they're still there and they're moving. And there's more than just three or four. There's like a whole column. These gray disc-looking or circular shapes moving across the sky,
+From a gig, yes, playing music. And I was, I got out of my car and I'm coming into the house and it's a beautiful night. I love to look at the stars. I have a telescope. You know, I listen to your show all the time. And so I glance up, beautiful clear sky, looking towards Orion. And as I glance up, I'm looking back down. I thought I saw like three or four falling stars at once. So I look back up, and they're still there and they're moving. And there's more than just three or four. There's like a whole column. These gray disc-looking or circular shapes moving across the sky,
 
 [00:30:50] Art Bell:  
 Right,
@@ -710,7 +710,7 @@ Yeah, well, here's a popular explanation for you. My name's Adam from Littleton,
 Yo, Adam.
 
 [00:33:29] Caller 5 (Adam):  
-Yes, swamp gas out there in the desert.
+You have swamp gas out there in the desert.
 
 [00:33:31] Art Bell:  
 You think that's swamp gas?
@@ -734,13 +734,13 @@ I understand. When you look at the way the government's treated us in regards to
 Okay, but you have seen the picture, honestly.
 
 [00:34:04] Caller 5 (Adam):  
-I haven't seen the pic.
+I haven't seen the picture.
 
 [00:34:05] Art Bell:  
 Oh.
 
 [00:34:06] Caller 5 (Adam):  
-Being you know sarcastic.
+I'm being, you know, sarcastic.
 
 [00:34:07] Art Bell:  
 Oh, you haven't seen the picture. Oh, jeez.
@@ -824,10 +824,10 @@ All right, let's not call it us and them.
 All right, turn your radio off first, and then I'll see. All right, okay. Turn the radio off. Thank you. So you think it's a collective we, huh?
 
 [00:36:44] Caller 7:  
-Pretty much. When I say collectively, I think more like. No, no.
+Pretty much. When I say collective we, I think more like-
 
 [00:36:48] Art Bell:  
-Turn your- hold it, hold it, turn your radio off.
+No, no, no. Turn your- hold it, hold it, turn your radio off.
 
 [00:36:50] Caller 7:  
 All right, granted.
@@ -836,7 +836,7 @@ All right, granted.
 A second chance.
 
 [00:36:52] Caller 7:  
-I've tried to turn it off to the best of my abilities.
+I've tried to turn it off to the best of my ability.
 
 [00:36:54] Art Bell:  
 All right, well, your ability is going to have to get better. Turn it all the way off.
