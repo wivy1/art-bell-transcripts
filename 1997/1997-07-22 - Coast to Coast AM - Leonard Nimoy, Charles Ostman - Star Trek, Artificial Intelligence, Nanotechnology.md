@@ -38,7 +38,7 @@ Well, that's right. How do you feel, by the way, about the role itself? You'll b
 No, I'm very comfortable with it. That's why the last book that I wrote, I Am Spock, is is titled the way it is. I've really come full circle with it. I'm totally comfortable.
 
 [00:04:48] Art Bell:  
-Do you think that Gene Roddenberry would approve of the repeat direction usage of original characters that have been now exhaustively repeated in you know so many other knockoffs?
+Do you think that Gene Roddenberry would approve of the repeat direction and usage of original characters that have been now exhaustively repeated in you know so many other knockoffs?
 
 [00:05:01] Leonard Nimoy:  
 Well, I don't think Gene had any problem with perpetuating Star Trek. I think he would always enjoy the idea of the success of the franchise. But I do think that that he would be at least interested in seeing that the thematic ideas were strong. That's what Star Trek really is about when it's at its best: is the thematic ideas. It should be great entertainment, great adventure, but it should be about something.
@@ -47,13 +47,13 @@ Well, I don't think Gene had any problem with perpetuating Star Trek. I think he
 Yes, and Star Trek always was. Is it moving away from that slowly? The knockoffs.
 
 [00:05:38] Leonard Nimoy:  
-Well, you know, I got to be honest with you. I don't watch enough of it to pass judgment. I feel very good about what we did. I feel very good about the TV shows and the movies that I was involved with. I've seen generations, and I've seen Contact, and I'm not really sure that that they are stories that that I would have set out to do as major motion pictures.
+Well, you know, I've got to be honest with you. I don't watch enough of it to pass judgment. I feel very good about what we did. I feel very good about the TV shows and the movies that I was involved with. I've seen generations, and I've seen Contact, and I'm not really sure that that they are stories that that I would have set out to do as major motion pictures.
 
 [00:06:00] Art Bell:  
 So your reaction to Contact was not?
 
 [00:06:02] Leonard Nimoy:  
-I think it's very well done, very well executed. I'm just not.
+I think it was very well done, very well executed. I'm just not.
 
 [00:06:06] Art Bell:  
 Where was the story?
@@ -89,7 +89,7 @@ Well, what an interesting question. I saw some a few episodes of Outer Limits th
 A very trivial question, but important to me nevertheless. In the early episodes, many years actually of Star Trek, the women, the ensigns, all had these wonderful uniforms that in later years changed to pants. Who did that?
 
 [00:08:01] Leonard Nimoy:  
-I don't know, but you know you're touching on a very interesting point. The science fiction for a long time was a sub genre. It was considered a distant cousin of important work, and in fact, when I started acting in science fiction, forty-five years ago, if you can believe it, in a Saturday afternoon serial called "Zombies of the Stratosphere," it was science fiction. Was a genre in which you saw monsters, you saw people in strange outfits who came from other worlds, and you saw ladies who was scantily dressed.
+I don't know, but you know you're touching on a very interesting point. The science fiction for a long time was a sub-sub-genre. It was considered a distant cousin of important work, and in fact, when I started acting in science fiction, forty-five years ago, if you can believe it, in a Saturday afternoon serial called "Zombies of the Stratosphere," it was science fiction. Was a genre in which you saw monsters, you saw people in strange outfits who came from other worlds, and you saw ladies who was scantily dressed.
 
 [00:08:42] Art Bell:  
 Yes,
@@ -113,7 +113,7 @@ We were doing an episode called, I believe, Dagger of the Mind, and there was an
 I remember clearly and I saw every single episode and every single movie and I remember when you died. I remember when your casket I thought flashed and burned in the atmosphere. Yeah, what was it like to be killed off?
 
 [00:10:35] Leonard Nimoy:  
-I had a tough time with it. I had a tough time with it. I took the job because, frankly, I believed that that might be the last Star Trek movie. And I thought, why not go out in a flash and a blaze of glory, saving the Enterprise and the crew, and dying in the process? I really thought this might be the last film. By the time we got around to shooting the final scene, the goodbye scene where I'm saying goodbye to Captain Kirk, I had the sense that the movie was going to work. And I thought, if this movie is as good as I think it is, there's going to be more. And I began to have second thoughts about what I had done. But the die was cast, and I was a little late. It was a little too late to do anything about it. Except on the day we were shooting that scene, Harve Bennett came down on the set and said, "Do you think that you could do something in this scene that would give us a thread to pick up if there is another movie?" And that's when I came up with this idea of doing a mind meld with DeForest Kelley and simply saying the word " remember."
+I had a tough time with it. I had a tough time with it. I took the job because, frankly, I believed that that might be the last Star Trek movie. And I thought, why not go out in a flash and a blaze of glory, saving the Enterprise and the crew, and dying in the process? I really thought this might be the last film. By the time we got around to shooting the final scene, the goodbye scene where I'm saying goodbye to Captain Kirk, I had the sense that the movie was going to work. And I thought, if this movie is as good as I think it is, there are going to be more. And I began to have second thoughts about what I had done. But the die was cast, and I was a little late. It was a little too late to do anything about it. Except on the day we were shooting that scene, Harve Bennett came down on the set and said, "Do you think that you could do something in this scene that would give us a thread to pick up if there is another movie?" And that's when I came up with this idea of doing a mind meld with DeForest Kelley and simply saying the word " remember."
 
 [00:11:43] Art Bell:  
 Yes,
@@ -131,7 +131,7 @@ Yeah, exactly. If there's another movie, if there's another movie, don't forget 
 Right. *In Search Of...* A lot of people wrote and asked me to ask you about *In Search Of...*, whether you ever might pick that up again.
 
 [00:12:05] Leonard Nimoy:  
-Well, I tell you, In Search of was a pleasant surprise to me. Again, I thought maybe two or three seasons would be the stretch of the show. We did seven years, and we did 144 episodes, and I think it became sort of the model and the granddaddy of a lot of the reality based searching shows that are on the air now. In fact, for the last couple of years, I've been narrating a show called Ancient Mysteries, which has its own similarities to In Search of. I haven't heard any word about In Search of being resurrected, but it's not a bad idea.
+Well, I'll tell you, In Search of was a pleasant surprise to me. Again, I thought maybe two or three seasons would be the stretch of the show. We did seven years, and we did 144 episodes, and I think it became sort of the model and the granddaddy of a lot of the reality based searching shows that are on the air now. In fact, for the last couple of years, I've been narrating a show called Ancient Mysteries, which has its own similarities to In Search of. I haven't heard any word about In Search of being resurrected, but it's not a bad idea.
 
 [00:12:40] Art Bell:  
 All right, it was Alan Keyes, a presidential candidate in the last election who said, "Star Trek, in many ways, more personifies the spirit of what NASA used to be than does the current NASA." Would you agree with that?
