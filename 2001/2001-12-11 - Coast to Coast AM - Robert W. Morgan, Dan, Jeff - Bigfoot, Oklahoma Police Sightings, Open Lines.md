@@ -548,7 +548,7 @@ All right, I want to ask you more about those tracks. So hold on. We're going to
 Good morning, everybody. Well, Matt Drudge has done it again. Breaking news. You know that American who had been part of the Al Qaeda. The headline is: Captured American Taliban warns U.S. intelligence of impending bio terror attack by Al Qaeda. That's a big headline on Drudge at this hour. Breaking news. I'm Art Bell. Robert Morgan is here, and in a moment, I've got a bit of a surprise for you. Stay right there.
 
 [01:07:33] Art Bell:  
-Into the night once again. Now, suppose I were to tell you, and I've got a couple of police. I've got a friend, a very good friend named Renee Barnett, who is a television segment producer. And she said, "Art, there's something going on with Bigfoot in Oklahoma." And she gave me the names of a couple of police officers in Oklahoma who apparently saw something. Now, I don't know a whole lot about the story beyond that, but there were, I guess, reports of. Well, rather than try and guess what it's all about, why don't I bring this officer on the air. He's going to talk to us. His name is Dan. We'll only call him Dan. He's a police officer in Oklahoma. Dan, you're on the air with Robert Morgan and Art Bell. Welcome to the program.
+Into the night once again. Now, suppose I were to tell you that I've got a couple of police- I've got a friend, a very good friend named Renee Barnett, who is a television segment producer. And she said, "Art, there's something going on with Bigfoot in Oklahoma." And she gave me the names of a couple of police officers in Oklahoma who apparently saw something. Now, I don't know a whole lot about the story beyond that, but there were, I guess, reports of. Well, rather than try and guess what it's all about, why don't I bring this officer on the air. He's going to talk to us. His name is Dan. We'll only call him Dan. He's a police officer in Oklahoma. Dan, you're on the air with Robert Morgan and Art Bell. Welcome to the program.
 
 [01:08:27] Dan:  
 Hey, thanks, guys. Nice to meet you, Robert.
@@ -1673,10 +1673,10 @@ I mean I was flooded, and of course Artist First just loved it, so they invited 
 Right.
 
 [02:36:39] Robert W. Morgan:  
-And so far, for whatever reason, each Tuesday night, and it's between nine and ten Eastern Time. I have had a marvelous audience. I'm not as charming as you are, nor am I as good looking, but I try hard.
+And so far, for whatever reason, each Tuesday night, and it's between nine and ten Eastern Time, I have had a marvelous audience. I'm not as charming as you are, nor am I as good looking, but I try hard.
 
 [02:36:56] Art Bell:  
-Not good looking. I don't go on television. So, so you do a show. I take it about Bigfoot.
+Not good looking. I don't go on television. So, so you do a show, I take it, about Bigfoot?
 
 [02:37:04] Robert W. Morgan:  
 Yeah. Well, more than that, we do `theartistfirst.com` as to how you can get onto it. But we're the American Anthropological Research Foundation, of which I'm president. We're involved in a lot of things. Institute for Neuroscience Awareness is one, which has to do with EEG neural feedback for brain trauma, curing brain trauma problems, and circumventing it. We also have the Institute for Children with Challenges.
