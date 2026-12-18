@@ -221,7 +221,7 @@ And that really is where the current cutting edge of research is going on in a v
 All right. Just as a matter of slightly humorous curiosity, if the theory of everything should begin to fall apart with some sort of new evidence, like the computer that you said would have smoke coming out of it and would curl up and die, what would happen to theoretical physicists like yourself?
 
 [00:20:26] Brian Greene:  
-Well, we'd have to throw the towel, retire, and find a new career. And for me, in particular, I don't know what that would be. But no, seriously, what it would-that's really how science progresses. You put forward a theory, you do your best to work it out and to vigorously test it to see if it makes sense. And if ultimately you find that there's something wrong with it, you use that as your new input to get a more accurate way of thinking about things.
+Well, we'd have to throw in the towel, retire, and find a new career. And for me, in particular, I don't know what that would be. But no, seriously, what it would-that's really how science progresses. You put forward a theory, you do your best to work it out and to vigorously test it to see if it makes sense. And if ultimately you find that there's something wrong with it, you use that as your new input to get a more accurate way of thinking about things.
 
 [00:20:52] Art Bell:  
 Or you go tilt and smoke comes out.
@@ -839,7 +839,7 @@ Yeah, you took the words out of my mouth, Art.
 So, Doctor?
 
 [01:15:28] Brian Greene:  
-Well, my feeling is this. Let me just reiterate that I don't think that anything we know rules out that what you're saying might be true, but I don't find it a compelling enough argument that merely because there are complex things in the universe, there had to be some external hand of some deity that guided things to that level of complexity, and let me just give you an example, which sort of I think helps bring that point home. There have been some computer scientists. I think John Conway is perhaps the forefront of this group of individuals who have written real interesting computer programs that are very simple. So the basic ingredients are so simple, like string theory, very simple basic starting point. But through a few simple rules, they're able on a computer to generate a very complex kind of civilization, so to speak, that exists within the computer.
+Well, my feeling is this. Let me just reiterate that I don't think that anything we know rules out that what you're saying might be true, but I don't find it a compelling enough argument that merely because there are complex things in the universe, there had to be some external hand of some deity that guided things to that level of complexity, and let me just give you an example, which sort of I think helps bring that point home. There have been some computer scientists. I think John Conway is perhaps at the forefront of this group of individuals who have written real interesting computer programs that are very simple. So the basic ingredients are so simple, like string theory, very simple basic starting point. But through a few simple rules, they're able on a computer to generate a very complex kind of civilization, so to speak, that exists within the computer.
 
 [01:16:18] Caller 1:  
 But they had to generate the rules.
@@ -1844,7 +1844,7 @@ That may be, but knowing the phone company, I kind of doubt it. The other commen
 Yes.
 
 [02:25:29] Caller 9 (George):  
-Considering what we've always been taught, that for every action there's an equal and opposite reaction, if it expands, does it not indeed at some point have to contract?
+Considering what we've always been taught, that for every action there's an equal and opposite reaction, if it expands, does it not indeed have to, at some point, have to contract?
 
 [02:25:41] Brian Greene:  
 No. So equal and opposite reaction is a little bit different. It says, for instance, if you push on the wall, the wall is actually pushing back on you. That's the equal and opposite reaction.
