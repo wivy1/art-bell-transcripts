@@ -188,7 +188,7 @@ To clean or not to clean? When it comes to preserving old buildings, that is the
 [00:19:13] Kate Burns Ottavino (recording):  
 When deciding whether or not to clean, you begin from just looking at-
 
-[00:19:31] Ross Mitchell:  
+[00:19:31] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:19:56] Art Bell:  
