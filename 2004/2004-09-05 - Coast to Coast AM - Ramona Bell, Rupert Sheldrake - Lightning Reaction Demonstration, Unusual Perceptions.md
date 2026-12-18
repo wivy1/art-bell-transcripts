@@ -424,7 +424,7 @@ And there's a very interesting case that I report in my book. A woman in the Uni
 So it can work either way. So we don't really then yet understand what kind of communication is going on here, apparently, Rupert, or if there's any communication, or if there's any transmission, or if this is just two atoms doing the same thing at the same time in this great non-locality that the remote viewers talk about.
 
 [00:51:46] Rupert Sheldrake:  
-Well, I think that's going too far. That's taking a sledgehammer to crack a peanut. The going right over to quantum nonlocality, I think, because what this thing is, first of all, it's quite local in the sense that usually if someone's staring at you, you can tell the direction. Usually, when people swing around because they're being watched, they swing around and usually meet the eyes pretty well straight away.
+Well, I think that's going too far. That's taking a sledgehammer to crack a peanut and going right over to quantum nonlocality, I think, because what this thing is, first of all, it's quite local in the sense that usually if someone's staring at you, you can tell the direction. Usually, when people swing around because they're being watched, they swing around and usually meet the eyes pretty well straight away.
 
 [00:52:08] Art Bell:  
 Right.
@@ -547,7 +547,7 @@ There's so many books out there. You know, quantum medicine, quantum physics,
 Yes,
 
 [01:01:54] Rupert Sheldrake:  
-Quantum cello playing, quantum beauty care, and stuff. I mean, there's quantum everything, and it's become a kind of rather empty catchword.
+Quantum cello playing, quantum beauty care, and stuff. I mean, there's quantum everything, and it's become a kind of rather empty catchword, I guess.
 
 [01:02:03] Art Bell:  
 All right. Is there any way to measure the size of these fields? Are they do they vary in size? Are they endless? Certainly, I'm not aware of somebody staring at me from some incredible distance, so there has to be a. I guess the field must be measurable, almost.
@@ -577,7 +577,7 @@ And then somebody in another room is looking at you on a TV monitor.
 And what has that proven?
 
 [01:03:50] Rupert Sheldrake:  
-And what that's proved, interesting enough, is that people can tell when someone's looking at their image on a TV screen in another room. And in those experiments, in my experiments, people just guess. It's very simple to do. These are more complicated and sophisticated. The closed circuit television experiments.
+And what that's proved, interestingly enough, is that people can tell when someone's looking at their image on a TV screen in another room. And in those experiments, in my experiments, people just guess. It's very simple to do. These are more complicated and sophisticated. The closed circuit television experiments.
 
 [01:04:09] Art Bell:  
 Oh, they certainly are. Hold on, we're here at the bottom of the hour, Rupert. So just hold tight for a moment. So it even works over a closed circuit type arrangement. I wonder what that tells us about the field and the whole thing. What does that tell us? That you don't have to be there physically. Fascinating.
@@ -601,7 +601,7 @@ No, they don't. And that was very, very clear in my debate with the skeptic, Pro
 Yes, well, Professor, on American television, and I can't remember the name of the program, but it was one of the magazine shows, the big ones, like Twenty Twenty or something like that. And they had they showed the experiments with these dogs, and they would they'd not they put a camera on the dog in the house, and the owner would be away at work, and they would start the owner coming home early, at an unexpected time, and I'll be damned! But every time that dog, every time the owner would start home, the dog would start agitating, jumping at the door. That dog knew the owner was coming home. Now, those are some of your experiments, aren't they?
 
 [01:10:35] Rupert Sheldrake:  
-They are. Yes. Yes, I've done a lot of work with animals, and one reason I've worked with animals a lot is because I think, in terms of things like telepathy, they're much better than people. They're more sensitive. They haven't been educated to believe it doesn't happen, and also you get quite repeatable results. When it comes to things like telepathy, a lot of the human research has been with rather boring tasks. The classic ones were guessing meaningless cards that someone else was looking at, and people get bored with those, and the scores fall off. But when it's a question of a dog knowing when its owner's coming home, luckily dogs never get bored with their owners coming home, so they go on anticipating it over and over again. So you can do really repeatable experiments that give extremely clear-cut,
+They are. Yes. Yes, I've done a lot of work with animals, and one reason I've worked with animals a lot is because I think, in terms of things like telepathy, they're much better than people. They're more sensitive. They haven't been educated to believe it doesn't happen, and also you get quite repeatable results. When it comes to things like telepathy, a lot of the human research has been with rather boring tasks. The classic ones were guessing meaningless cards that someone else was looking at, and people get bored with those, and the scores fall off. But when it's a question of a dog knowing when its owner's coming home, luckily dogs never get bored with their owners coming home, so they go on anticipating it over and over again. So you can do really repeatable experiments that give extremely clear-cut positive results.
 
 [01:11:22] Unknown Speaker 3:  
 Yeah,
@@ -787,7 +787,7 @@ And actually, they only do it just before one.
 Quite a good point.
 
 [01:31:47] Rupert Sheldrake:  
-So, I think there's a kind of blur, where in the immediate future, where these things, you know, where things are probabilities, where these things come from, but it's not, it doesn't sort of stretch out uniformly in all directions. So, I think also these experiments, some of the best things in modern parapsychology, I think, are these experiments on short-term pre-sentiment, picking up what's about to happen, just a few seconds ahead, and those are definitely limited in time. Those over a fairly short timescale, but it still. Do you know about those?
+So, I think there's a kind of blur, where in the immediate future, where these things, you know, where things are probabilities, where these things come from, but it's not, it doesn't sort of stretch out uniformly in all directions. So, I think also these experiments, some of the best things in modern parapsychology, I think, are these experiments on short-term presentiment, picking up what's about to happen, just a few seconds ahead, and those are definitely limited in time. Those over a fairly short timescale, but it still. Do you know about those?
 
 [01:32:24] Art Bell:  
 Not only do I know about them, Professor, but I had one happen to me, and just only once in my whole life. But it was shocking. I mean, Professor, just it affected my whole life. I'll never forget it for as long as I live. And God, I hate telling a story again because it's boring to the people that have heard it. But I lived in.
@@ -1135,7 +1135,7 @@ That could be possible. That's a possibility as well. But I think just the regul
 So your voice may be modulating them out of the sky right now.
 
 [02:20:47] Rupert Sheldrake:  
-Yes, it might indeed. The fact is, though, that they most migratory birds are still finding their way in spite of all this. I mean, here in England we still got swallows and swifts that migrate here from across the Sahara from Africa every year, and they're still arriving. So, although there have been some cases where they've gone astray, the vast majority of migrations are still going on perfectly normally, and the majority of homing pigeons are still finding their way home.
+Yes, it might indeed. The fact is, though, that they most migratory birds are still finding their way in spite of all this. I mean, here in England we've still got swallows and swifts that migrate here from across the Sahara from Africa every year, and they're still arriving. So, although there have been some cases where they've gone astray, the vast majority of migrations are still going on perfectly normally, and the majority of homing pigeons are still finding their way home.
 
 [02:21:15] Art Bell:  
 All right. I wish now to allow the audience to ask a couple of questions. So I'm going to pause for a second, and I'm going to remind all of you who are going to be calling to ask the professor a question. Hopefully, in the next moments, that he's in Great Britain and we are here. There is a natural satellite delay, so it's best when you get a line if you ask your question and then just stop, pause, and wait for an answer. Otherwise, people tend to overtalk each other. So, with that in mind, let's take a couple of calls here and see what we've got. On the first time caller line, you're on the air with Professor Rupert Sheldrake. Hello.
@@ -1162,7 +1162,7 @@ Ogden, Utah. All right. Welcome to the program. And if you have a question for t
 All right. Thanks. I just, I first of all, when we talk about the human psychic responses and things like that, I can't help but think about the human aura in general. And what my question was for your guest was the fields at the beginning of the program. He was speaking about. I was wondering if these might just be like your aura interacting with someone else's aura, who are observing from across the room, and in a sense, that's how you feel them staring you.
 
 [02:22:41] Art Bell:  
-All right, all right, that's all right, sir. Hold on, that's a very, very, very good question, professor. There are a lot of people who claim to be able to see an aura, something surrounding living things. Has been Kirlian photography of auras. Auras do see. It seems like they are something. Or in your research, do you think they are nothing?
+All right, all right, that's all right, sir. Hold on, that's a very, very, very good question, professor. There are a lot of people who claim to be able to see an aura, something surrounding living things. Has been Kirlian photography of auras. Auras do seem, it seems like they are something. Or in your research, do you think they are nothing?
 
 [02:23:05] Rupert Sheldrake:  
 Well, I think they're a name for something that one could call, which I would call a field. You see, I think that organisms have fields around them. I think we have fields around us, and most people don't see them. I don't see auras myself. There are some people who say they do see them, and I think what's happening is that they're somehow picking up on the fields around people or animals. So I think that the way what people see when they're seeing an aura is interpreting the field in their own way. I've done experiments on this with. I did some in Cambridge with oddly enough with John Cleese, the British actor and comedian. We got some psychics there who said they could see auras. There was a group of people there, and we sent them out of the room, and then we asked them in one by one to describe my aura and John Cleese's aura.
@@ -1249,7 +1249,7 @@ That kind of person is attracted to these militant sceptic movements, and they'r
 It's just they're so memorable.
 
 [02:29:40] Rupert Sheldrake:  
-They're so memorable. They make a lot of noise, and they're self-publicists. They like getting in the media. But I often give talks in scientific institutions or science departments in universities, and I would say that people like that are probably only 1% or 2% within the science community. A lot of the prominent media skeptics are conjurers, magicians, people who got actually no scientific qualifications.
+They're so memorable. They make a lot of noise, and they're self-publicists. They like getting in the media. But I often give talks in scientific institutions or science departments in universities, and I would say that people like that are probably only 1% or 2% within the science community. A lot of the prominent media skeptics are conjurers, magicians, people who've got actually no scientific qualifications.
 
 [02:30:06] Art Bell:  
 So you sometimes meet with these people on television shows and have challenges and that sort of thing.
