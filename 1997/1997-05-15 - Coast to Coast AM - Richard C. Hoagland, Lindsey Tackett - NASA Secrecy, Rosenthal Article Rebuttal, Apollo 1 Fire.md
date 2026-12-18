@@ -4,7 +4,7 @@
 **Guest:** Richard C. Hoagland  
 **Topics:** NASA Secrecy, Rosenthal Article Rebuttal, Apollo 1 Fire  
 
-[00:00:01] Unknown Speaker 1:  
+[00:00:01] Unknown Speaker 1 (recording):  
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:21] Art Bell:  
@@ -1813,5 +1813,5 @@ Our question is, which is it?
 [02:39:30] Art Bell:  
 Which is it, indeed? All right, Richard. Hold it right there, and we'll be right back. We're at the bottom of the hour. Clock says we must stop. This is CBC.
 
-[02:39:46] Unknown Speaker 4:  
+[02:39:46] Unknown Speaker 4 (recording):  
 The Talk Station, AM 1500, KSTP.
