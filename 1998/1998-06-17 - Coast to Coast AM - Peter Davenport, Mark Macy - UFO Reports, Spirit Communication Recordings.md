@@ -694,13 +694,13 @@ The top stories now from KOMO News Talk 1000. KOMO, Seattle's news, traffic and 
 [00:50:34] Jeff French:  
 Full stories. A Seattle attorney is steaming mad over Alaska Airlines' refusal to refund non-refundable tickets that are not used by passengers. Lem Howell says he got upset after his wife wasn't able to use a ticket and was denied a refund. He's now filed a class action lawsuit against the Seattle-based carrier.
 
-[00:50:53] Unknown Speaker 5:  
+[00:50:53] Lem Howell:  
 I guess it got to that line from Network. What is it? I'm mad as hell, and I'm not going to take this anymore.
 
 [00:51:03] Jeff French:  
 Travel analyst Steve Danischeck says he can understand Howell's frustrations, but says those non-refundable fares are available for a good reason.
 
-[00:51:11] Unknown Speaker 6:  
+[00:51:11] Steve Danishek:  
 I'd estimate the fares could go up 100 to 150 to make that refundable then on all tickets.
 
 [00:51:18] Jeff French:  
@@ -1297,19 +1297,19 @@ But could anybody do this? I mean, could they put together the same kind of elec
 [01:44:11] Eric Kirschner:  
 The Boeing Company continues to be scrutinized by the Federal Aviation Administration and was put on notice yesterday. The FAA could slap the company with a one hundred thirty thousand dollar fine because of misaligned fuel shutoff valves on some of its seven fifty sevens. The agency says the problem was discovered in seven five sevens built between April ninety two and May nineteen ninety six. No accidents have been linked to the faulty valves. Assault charges could be filed against a fifteen year old Tacoma boy after he accidentally shot a three year old cousin in the chest Wednesday. Police spokesman Jim Mathis says the incident happened when the girl was being babysat.
 
-[01:45:10] Unknown Speaker 7:  
+[01:45:10] Unknown Speaker 5:  
 Some adult members in the house took the clip out of the gun, unloaded the clip, but failed to check the chamber. Gun was set down. It appears that a 15-year-old in the house picked it up, pulled the trigger, and accidentally shot the three-year-old girl.
 
 [01:45:23] Eric Kirschner:  
 Has been upgraded to serious condition at Mary Bridge Children's Hospital in Tacoma. Mathis says the Immigration and Naturalization Service is also investigating because some of the family members could be illegal aliens. Search and rescue crews were busy once again on Mount Rainier yesterday and located a man who broke his ankle while making a climb Tuesday. Authorities say the 60-year-old Calgary man was injured at the 10,000-foot level and spent the night before rangers were able to reach him by helicopter yesterday morning. Seattle lawyer Lem Howell says he's fed up with airlines that don't provide refunds on non-refundable tickets. He filed a class action lawsuit against Alaskan Airlines.
 
-[01:45:58] Unknown Speaker 5:  
+[01:45:58] Lem Howell:  
 They struck me that that was unfair. It violates the Consumer Protection Act, and these airlines shouldn't get away with this.
 
 [01:46:06] Eric Kirschner:  
 Travel analyst Steve Danishek disagrees with Howell.
 
-[01:46:08] Unknown Speaker 6:  
+[01:46:08] Steve Danishek:  
 If you buy a ticket to the Paramount Theater for a show and can't go, do you go to the Paramount and say I want my money back?
 
 [01:46:14] Eric Kirschner:  
@@ -1483,7 +1483,7 @@ Okay,
 [02:05:44] Mark Macy:  
 For the benefit of the planet. So I'm all queued up now. If you want me to fire away, okay. This is a conversation between myself and Konstantin Raudive about a year ago on the telephone.
 
-[02:06:00] Unknown Speaker 8 (recording):  
+[02:06:00] Unknown Speaker 6 (recording):  
 The Progress here in Colorado is my group. How soon will people be able to expand into television contacts and computer contacts while we've been stuck with voice for quite a while? I'm thinking of incorporating several energy technologies into the system on my system. See you next time. Thank you, Bob. I got 40 years, and you both have to wait for the uh, thought you, um, you will have to wait for the, uh, thank you that, uh, you can tell me. Okay. Um, can you tell me about the equipment that you use to produce such a perfect, almost perfect, voice. I must take a lot of work on your side. Well, it depends on your... perception. Or, mainly, on your psyche perception. We intend to give plants power systems And to that, too, we also wanted to give a word from that as our work several important things were.
 
 [02:07:48] Mark Macy:  
@@ -1510,13 +1510,13 @@ The top story now from KOMO News Talk One Thousand KOMO, Seattle's news, traffic
 [02:10:30] Eric Kirschner:  
 Good morning. I'm Eric Kirschner. British au pair Louise Woodward has arrived in England. The woman convicted of killing eight-month-old Matthew Eappen in Massachusetts returned to her home country a short time ago. She's currently on her way to her hometown. She'll hold a news conference later on today. President Clinton expected to nominate United Nations Ambassador Bill Richardson to the post of Secretary of Energy Thursday. Clinton is also expected to name Bosnian peace broker Richard Holbrooke to take over as UN ambassador. The Wenatchee child sex ring lawsuit heard testimony from the plaintiffs Wednesday, asking the jury to award them up to $60 million in compensatory damages, plus an undetermined amount in punitive damages. Pastor Roby Roberson is one of the plaintiffs. He says the award would be put to good use.
 
-[02:11:12] Unknown Speaker 9:  
+[02:11:12] Unknown Speaker 7:  
 And I think that the Lord's going to put us in a position to work with other people, like the Innocence Project, and whatever we can come up with financially, we will be able to reinvest that into literally freeing people that are behind prison bars.
 
 [02:11:25] Eric Kirschner:  
 The defense presents the closing arguments later on this morning, with the jury expected to begin deliberations later on in the day. Washington's first lady, Mona Lee Locke, returned from a fact-finding mission to China yesterday. Governor Gary Locke's wife led a delegation of 50 people to explore and share ideas about early childhood education in both countries.
 
-[02:11:42] Unknown Speaker 10:  
+[02:11:42] Unknown Speaker 8:  
 Already, many of the delegates are talking about going back, maybe teaching English there, having delegations from China come back, forming sister schools.
 
 [02:11:52] Eric Kirschner:  
@@ -1759,7 +1759,7 @@ Very pleased to be home and back on English soil.
 [02:41:28] Joe Vaughn:  
 First though, then later after that news conference, she'll head home to her home in Elton, her hometown, where ABC's Linda Alban is waiting.
 
-[02:41:36] Unknown Speaker 11:  
+[02:41:36] Unknown Speaker 9:  
 A rainy homecoming for Louise Woodward, the British au pair, flying back first class from Boston with her father and a Massachusetts state trooper. She looked tired but composed upon her arrival at Heathrow Airport. Here in Elton, Woodward's hometown, there are yellow ribbons everywhere, and in some windows, posters that read "Justice for Louise."
 
 [02:41:55] Joe Vaughn:  
@@ -1768,7 +1768,7 @@ Tobacco legislation appears to be dead for this session of Congress. Republican 
 [02:42:01] Vic Ratner:  
 The legislation to reduce teen smoking never got a clear up or down Senate vote. It was buried in a parliamentary maneuver.
 
-[02:42:08] Unknown Speaker 12 (recording):  
+[02:42:08] Unknown Speaker 10 (recording):  
 Point of order is sustained, and the bill falls.
 
 [02:42:10] Vic Ratner:  
@@ -2044,13 +2044,13 @@ I hope that that my time as the coach is not going to be spent talking about how
 [03:09:53] Eric Kirschner:  
 Westphal led the Phoenix Suns to the 1993 NBA Finals, where they were defeated by the Chicago Bulls in six games. In three and a half seasons at the helm of the Suns, Westphal amassed a 191-88 record. A Seattle attorney is steaming mad over Alaska Airlines' refusal to refund non-refundable tickets that are not used by passengers. Lem Howell says he got upset after his wife wasn't able to use a ticket and was denied a refund. He filed a class action lawsuit against the Seattle-based carrier.
 
-[03:10:19] Unknown Speaker 5:  
+[03:10:19] Lem Howell:  
 I guess it got to that line from Network. What is it? I'm mad as hell, and I'm not going to take this anymore.
 
 [03:10:28] Eric Kirschner:  
 Travel analyst Steve Danishek says he can understand Howell's frustrations, but says those non-refundable fares are available for a reason.
 
-[03:10:35] Unknown Speaker 6:  
+[03:10:35] Steve Danishek:  
 I estimate the fares could go up $100 to $150 to make that refundable then on all tickets.
 
 [03:10:41] Eric Kirschner:  
@@ -2227,7 +2227,7 @@ All right. You said you had one more to play.
 [03:29:04] Mark Macy:  
 Yeah. This is as I mentioned earlier. It's very difficult for our spirit colleagues to contact us, especially if they've been away from the Earth for a while. They have to revert to old patterns of thinking and acting that were that they were used to on Earth that they've long forgotten. And with this is a contact from Scott Joplin. He was a ragtime composer. He composed the music for a movie that came out a few years ago called The Sting. And he's been in contact with us a little bit off and on for the past ten years. And this was his very first contact with Earth after he had died. It came in 1987. He called Maggy Harsch-Fischbach in Luxembourg, and you can tell the difficulty he had trying to just say the word hello at the beginning of the conversation. It took about four efforts before he could finally say hello. Okay, so you'll hear that now.
 
-[03:30:08] Unknown Speaker 13 (recording):  
+[03:30:08] Unknown Speaker 11 (recording):  
 Hello? Hello? Hello? Hello? Hello? Hello? I'm Mr. Chaplin. Tell me if you want to speak. Chaplin. Chaplin Scott. Hello? Chaplin. Yes, I can hear you. Okay. I'm Mr. Chaplin. I'm here with me. Hello, Mr. Chaplin. I'm here with me. Hello. Mr. Chaplin. Yes? We see...
 
 [03:30:32] Mark Macy:  
@@ -2308,7 +2308,7 @@ We'll have you back again. Thank you. Take care, Mark. Okay, that's Mark Macy fr
 [03:39:42] Joe Vaughn:  
 From ABC News. I'm Joe Vaughn. Louise Woodward is hoping to close the door behind her now and resume a normal life in England, the former au pair convicted in the U.S. for killing an eight-month-old boy in her care returned to her homeland during the night. ABC's Linda Alvin is here with us live now from the village of Elton, where Woodward finally has been reunited with her family. Linda.
 
-[03:40:00] Unknown Speaker 11:  
+[03:40:00] Unknown Speaker 9:  
 Joe, a rainy homecoming for Louise Woodward here in Elton. The van carrying Louise Woodward from the Manchester Airport has just turned into Marsh Lane. The street sign decorated with two yellow ribbons. Woodward driving up to the family's red brick home. In the window, there is a poster which says Justice for Louise. A few supporters standing outside the house, and Louise for the first time walking through her front door in nearly two years to be reunited with her sister Vicky. Joe.
 
 [03:40:28] Joe Vaughn:  
@@ -2329,7 +2329,7 @@ Bruce Reed was on ABC's Nightline. You're listening to ABC News.
 [03:41:40] Eric Kirschner:  
 KOMO News Time, 2:02. Good morning. I'm Eric Kirschner with this hour's top local stories. A standoff ended peacefully in West Seattle last night when a man surrendered to police. The man had been holed up in his home since about eight o'clock after officers attempted to serve him with two arrest warrants. The Boeing company continues to be scrutinized by the Federal Aviation Administration and was put on notice yesterday. The FAA could slap the company with a $130,000 fine because of misaligned fuel shutoff valves on some of its 757s. The agency says the problem was discovered in 757s built between April 1992 and May 96. No accidents have been linked to the faulty valves. Assault charges could be filed against a 15-year-old Tacoma boy after he accidentally shot his three-year-old cousin in the chest Wednesday. Police spokesman Jim Mathis says the incident happened when the little girl was being babysat.
 
-[03:42:28] Unknown Speaker 7:  
+[03:42:28] Unknown Speaker 5:  
 Some adult members in the house took the clip out of the gun, unloaded the clip, but failed to check the chamber. Gun was set down. It appears that a 15-year-old in the house picked it up, pulled the trigger, and accidentally shot the three-year-old.
 
 [03:42:41] Eric Kirschner:  
@@ -2344,7 +2344,7 @@ Jenkins says she believes Lott's comments won't have much of an effect in the lo
 [03:43:32] Eric Kirschner:  
 Search and rescue crews were busy once again on Mount Rainier yesterday and located a man who broke his ankle while making a climb Tuesday. Authorities say the 60-year-old Calgary man was injured at the 10,000-foot level and spent the night before with rangers searching for him. Seattle lawyer Lem Howell says he's fed up with airlines that don't provide refunds on non-refundable tickets.
 
-[03:43:51] Unknown Speaker 5:  
+[03:43:51] Lem Howell:  
 It struck me that that was unfair. It violates the Consumer Protection Act, and these airlines shouldn't get away with this.
 
 [03:43:58] Eric Kirschner:  
@@ -2845,13 +2845,13 @@ The news now from KOMO News Talk 1000, Seattle's news, traffic, and weather stat
 [04:07:51] Eric Kirschner:  
 Good morning. I'm Eric Kirschner. British au pair Louise Woodward has arrived in England. The woman convicted of killing an eight-month-old boy returned home to her home country a short time ago. She's currently on her way to her hometown. She says she'll hold a news conference later today. President Clinton is expected to nominate United Nations Ambassador Bill Richardson to the post of Secretary of Energy Thursday. Clinton is also expected to name Bosnian peacekeeper Richard Holbrooke to take over as UN ambassador. Strikes continue at two General Motors plants in Flint, Michigan. Negotiators for GM and the United Auto Workers have been meeting over the past few days, but have apparently made no progress. The Wenatchee child sex ring lawsuit heard testimony from the plaintiffs Wednesday, asking the jury to award them up to $60 million in compensatory damages, plus an undetermined amount in punitive damages. Pastor Roby Roberson is one of the plaintiffs. He says the award will be put to good use.
 
-[04:08:41] Unknown Speaker 9:  
+[04:08:41] Unknown Speaker 7:  
 And I think that the Lord's going to put us in a position to work with other people, like the Innocence Project, and whatever we can come up with financially, we will be able to reinvest that into literally freeing people that are behind prison bars.
 
 [04:08:54] Eric Kirschner:  
 The defense presents its closing arguments later on this morning, with the jury expected to begin deliberations later on in the day. Washington's first lady, Mona Lee Locke, returned from a fact-finding mission to China yesterday. Governor Gary Locke's wife led a delegation of 50 people to explore and share ideas about early childhood education in both countries.
 
-[04:09:12] Unknown Speaker 10:  
+[04:09:12] Unknown Speaker 8:  
 Already, many of the delegates are talking about going back, maybe teaching English there, having delegations from China come back, forming sister schools.
 
 [04:09:20] Eric Kirschner:  
