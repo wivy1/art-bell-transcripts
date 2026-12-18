@@ -233,7 +233,7 @@ Were you a religious youngster?
 [00:22:31] Katharina Wilson:  
 Not really. We went to church every Sunday, but I never really connected as a child or a teenager with the religious community.
 
-Although my mother, you know, made sure that all three of us went to Sunday school every Sunday, and we were confirmed to the Lutheran church. But as a child, and of course, you know, aliens don't exist. So the only other person that could float you outside and paralyze you and telepathically communicate with you was God.
+Although my mother, you know, made sure that all three of us went to Sunday school every Sunday, and we were confirmed through the Lutheran church. But as a child, and of course, you know, aliens don't exist. So the only other person that could float you outside and paralyze you and telepathically communicate with you was God.
 
 [00:23:02] Art Bell:  
 Yes.
@@ -271,7 +271,7 @@ All right, there's something I need to understand before we get to that portion,
 [00:26:11] Katharina Wilson:  
 Well, I was constantly-I don't know-I was constantly looking up, expecting to see a UFO.
 
-I'd had a sighting when I was 16. I had had a pre-clear sighting of three hamburger-shaped crafts. They were silver with yellow, red, and blue lights around the midsection. My mother, my brother, the man, the people I was babysitting for, and several of the children in my cul-de-sac that I lived-you know, the street I lived on-they were all outside, and it was very late, between midnight and 2:00 a.m. again, and we had the sighting. And the interesting part about that is, at the end of the sighting, I mean, to me, it lasted 45 minutes. I was the only one out there at the end. At the beginning, we were all out there together.
+I'd had a sighting when I was 16. I had had a pretty clear sighting of three hamburger-shaped crafts. They were silver with yellow, red, and blue lights around the midsection. My mother, my brother, the man, the people I was babysitting for, and several of the children in my cul-de-sac that I lived-you know, the street I lived on-they were all outside, and it was very late, between midnight and 2:00 a.m. again, and we had the sighting. And the interesting part about that is, at the end of the sighting, I mean, to me, it lasted 45 minutes. I was the only one out there at the end. At the beginning, we were all out there together.
 
 And my feeling when I saw them was a confirmation of familiarity. It was like I had always known about them. And at, you know, at 16, of course, I told my friends in high school, and they ridiculed me and laughed at me. And I learned not to talk about those kind of things. So I buried that for another decade.
 
@@ -834,7 +834,7 @@ Yeah.
 Yeah. I've always wondered: is it possible, if you haven't ever met any of these alien peoples or anything like that, is it possible for you, if you have a desire to get in contact with them, to to contact them without them contacting you?
 
 [01:11:06] Katharina Wilson:  
-Well, I certainly have had my moments where I wanted to relay information to them, and I I explain in my book, and I I know other abductees have explained that they can sense when the beings are nearby. Sometimes they don't get visited, but they know they're nearby, and there might be tuning into them, watching them, listening, or some kind of mental mental tuning into the abductee, like to maybe check on them.
+Well, I certainly have had my moments where I wanted to relay information to them, and I I explained in my book, and I I know other abductees have explained that they can sense when the beings are nearby. Sometimes they don't get visited, but they know they're nearby, and there might be tuning into them, watching them, listening, or some kind of mental mental tuning into the abductee, like to maybe check on them.
 
 So they're not physically abducted, but in those instances, when you sense that, or when I have sensed that, I have given them messages, and I tried to relay my thoughts or my you know what you know my message was or my information or my question.
 
