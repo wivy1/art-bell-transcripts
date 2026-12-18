@@ -4,7 +4,7 @@
 **Topics:** Listener Predictions for 1998, New Year's Eve  
 
 [00:00:06] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, or good morning, or a happy new year, as the case may be. And indeed, this night the case is very different. Where New York and now the Midwest, including Chicago, have just celebrated the New Year. Here, where I'm located in Cactus Country, it's still a couple of hours away. In Hawaii and the Tahitian Islands, where we serve to the west, it's many hours away. Alaska is as well, of course. And actually, that's an area we do serve. Out to the Hawaiian and Tahitian Island chains in the west, eastward to the Caribbean. Good morning in Saint Thomas, south into South America, north all the way to the pole. My, how we've spread our wings! What a year it has been. This is Coast to Coast AM. I'm Art Bell. Well, we'll cover a little news, and then we will return for a final night to taking your predictions for 1998. This is your last opportunity to get an officially recorded prediction, which will then be sealed to the Bell Family Vault until next year, when we drag it out and embarrass you with it, or credit you with it. And I've been getting some of them wrong. I've bonked some things I should not have bonked, and dinged a few things I shouldn't have dinged. But we will run through some more of what we got last year. In a moment, first a little bit of news. Of course, in New York, five hundred. I would like to hear from somebody in New York. In Times Square, they rang in the new year with twenty mile per hour winds and temperatures tumbling into the teens and wind chills of five degrees below zero in Times Square. So I want an. Well, I don't know about on the spot report. Hey, maybe there's somebody out there with a cellular telephone in Times Square, still hanging on. After the celebration a little more than an hour ago. Be really fun to get a. Wonder if we could get a cellular call from Times Square in New York City. Now that'd be pretty cool. Let me try that. Everybody on the east of the Rockies line, hang up. The only person I want to call that east of the Rockies line right now, should be somebody who either was just in or is presently in Times Square in New York City, so we can get an on-the-spot report about how it was. Because that's the big one in the Big Apple. The east of the Rockies number is 1-800-825-5033. Keep dialing till you get through. And everybody else east of the Rockies, just hold off, so I can get an on-the-spot, you know, report from Times Square, New York City. I think it'd be cool. They froze their butts off out there. Again, if that's where you are, 1-800-825-5033.
+From the high desert in the great American Southwest, I bid you all good evening, or good morning, or a happy new year, as the case may be. And indeed, this night the case is very different. Where New York and now the Midwest, including Chicago, have just celebrated the New Year. Here, where I'm located in Cactus Country, it's still a couple of hours away. In Hawaii and the Tahitian Islands, where we serve to the west, it's many hours away. Alaska is as well, of course. And actually, that's an area we do serve. Out to the Hawaiian and Tahitian Island chains in the west, eastward to the Caribbean. Good morning in Saint Thomas, south into South America, north all the way to the pole. My, how we've spread our wings! What a year it has been. This is Coast to Coast AM. I'm Art Bell. Well, we'll cover a little news, and then we will return for a final night to taking your predictions for 1998. This is your last opportunity to get an officially recorded prediction, which will then be sealed in the Bell Family Vault until next year, when we drag it out and embarrass you with it, or credit you with it. And I've been getting some of them wrong. I've bonked some things I should not have bonked, and dinged a few things I shouldn't have dinged. But we will run through some more of what we got last year. In a moment, first a little bit of news. Of course, in New York, five hundred. I would like to hear from somebody in New York. In Times Square, they rang in the new year with twenty mile per hour winds and temperatures tumbling into the teens and wind chills of five degrees below zero in Times Square. So I want an. Well, I don't know about on the spot report. Hey, maybe there's somebody out there with a cellular telephone in Times Square, still hanging on. After the celebration a little more than an hour ago. Be really fun to get a. Wonder if we could get a cellular call from Times Square in New York City. Now that'd be pretty cool. Let me try that. Everybody on the east of the Rockies line, hang up. The only person I want to call that east of the Rockies line right now, should be somebody who either was just in or is presently in Times Square in New York City, so we can get an on-the-spot report about how it was. Because that's the big one in the Big Apple. The east of the Rockies number is 1-800-825-5033. Keep dialing till you get through. And everybody else east of the Rockies, just hold off, so I can get an on-the-spot, you know, report from Times Square, New York City. I think it'd be cool. They froze their butts off out there. Again, if that's where you are, 1-800-825-5033.
 
 In other news, I'm sure you've heard by now, the 39-year-old son of the late Senator Robert F. Kennedy is dead. He was skiing, and apparently on a slope at Aspen, ran into a tree, which does tend to either maim or kill you, and he is dead, and the Kennedy curse continues. This family, no matter what you think of them, and of course any discussion of the Kennedys will evoke an awful lot of controversy, one way or the other. Whatever you think of them, they have been cursed with generations of tragedy, no question about it. So I'm sorry.
 
@@ -28,7 +28,7 @@ Yesterday we were talking about anti-gravity. Somebody called up and said that t
 From East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [00:18:24] Art Bell:  
-Once again, here I am. Good morning, and a good New Year to you. If you're in a time zone where it's already happened, the New Year is racing across this great nation of ours, and it'll be connecting with the Mountain States in about twenty-five minutes. Eastward, it's already a fact. Well, right. Here we go. Open lines, predictions, whatever you want to talk about. East of the Rockies, you're on the air. Good morning. Where are you, please?
+Once again, here I am. Good morning, and a good New Year to you. If you're in a time zone where it's already happened, the New Year is racing across this great nation of ours, and it'll be connecting with the Mountain States in about twenty-five minutes. Eastward, it's already a fact. Well, all right, here we go. Open lines, predictions, whatever you want to talk about. East of the Rockies, you're on the air. Good morning. Where are you, please?
 
 [00:18:52] Caller 1:  
 I'm talking gridlock in just by Times Square.
@@ -223,7 +223,7 @@ I'm very nervous.
 Are you? Are you? Well, I don't understand what's. Try and explain what's wrong. I mean, are you getting ready to go postal or what?
 
 [00:23:35] Caller 3:  
-Well, I'm worried about the seismic activity down south, which is a very strange thing. You know, we're not used to having seismic activity down here, but I'm very nervous about.
+Well, I'm worried about the seismic activity down south, which is a very strange thing. You know, we're not used to having seismic activity down here, but I'm very nervous about it.
 
 [00:23:46] Art Bell:  
 Well, if you're worried about seismic activity, then the wrong place to be would be the basement, because if you had a sudden earthquake, right, the house would fall on you.
@@ -253,7 +253,7 @@ Hi, Art Bell.
 Hello. Where are you?
 
 [00:25:05] Caller 4:  
-No, I'm on Art Bell. Hi, can I just put a tape in the tape deck so I can? Oh, hi, my prediction is.
+No, I'm on Art Bell. Hi, can I just put a tape in the tape deck so I can record? Oh, hi, my prediction is.
 
 [00:25:11] Art Bell:  
 Hold it! Hold it! Hold it! Hold it! Slow up! Slow up! Where are you?
@@ -376,7 +376,7 @@ Yeah. Okay. Number ten is wild weather in Canada and the USA.
 Okay. My prediction is Green Bay will win, and you'll get your autograph.
 
 [00:28:23] Art Bell:  
-Yeah. All right. Thank you. Green Bay will win, and I will get my autograph. I do. I want. I've got a big Packers fan, and I've got a Packers helmet, and I, in the very worst way, want Brett Favre to sign it. And I may, I may. You never know. I may get there, and I may not. It'll. It's a. It's going to be a long, interest. I'm telling you. It is my prediction. This is my own prediction, personal one. All right, that 1998 is going to be one of the most tumultuous years in recorded history. Now, how's that for a prediction? I finally decided what kind of prediction I would make, and it's going to be in nearly every area. Mark my words. This is going to be one of the wildest years that we have ever lived. We'll get back to it all in a moment.
+Yeah. All right. Thank you. Green Bay will win, and I will get my autograph. If I do, I want. I've got a- I'm a big Packers fan, and I've got a Packers helmet, and I, in the very worst way, want Brett Favre to sign it. And I may, I may. You never know. I may get there, and I may not. It'll. It's a. It's going to be a long, interest. I'm telling you. It is my prediction. This is my own prediction, personal one. All right, that 1998 is going to be one of the most tumultuous years in recorded history. Now, how's that for a prediction? I finally decided what kind of prediction I would make, and it's going to be in nearly every area. Mark my words. This is going to be one of the wildest years that we have ever lived. We'll get back to it all in a moment.
 
 [00:29:18] Caller 6:  
 Happy New Year's, Art.
@@ -568,7 +568,7 @@ And that's why people play the lottery.
 Yeah.
 
 [00:35:36] Art Bell:  
-Anyway, what's on your mind? You have a prediction?
+Anyway, what's on your mind? Do you have a prediction?
 
 [00:35:39] Caller 9:  
 Yeah, I do.
