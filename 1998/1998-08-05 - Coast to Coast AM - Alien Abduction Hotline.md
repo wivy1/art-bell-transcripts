@@ -2088,7 +2088,7 @@ Been a big boost for our tribe. It's about 75% to 80% of our revenues right now 
 [02:43:55] Eric Kirschner:  
 Washington State's gaming laws forbid the use of slot machines in Indian casinos. Firefighters in our state are scrambling to put out yet another wildfire. Flames and smoke can be seen coming from the south end of Lake Chelan in central Washington. Marty Ames with Wenatchee National Forest says Mother Nature is not helping the situation.
 
-[02:44:12] Unknown Speaker 8:  
+[02:44:12] Marti Ames (recording):  
 The threat of erratic winds came through. We have fairly erratic winds right now, and the fire behavior is extremely erratic. Whole trees are torching, and it's a dangerous situation.
 
 [02:44:22] Eric Kirschner:  
