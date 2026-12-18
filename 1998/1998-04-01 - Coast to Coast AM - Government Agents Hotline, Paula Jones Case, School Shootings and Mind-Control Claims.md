@@ -678,7 +678,7 @@ Thanks again, and hopefully we'll talk soon.
 [00:43:54] Art Bell:  
 Take care. I haven't told anybody how to get The Quickening in a long time. I'll try and get the number and actually get it on the air. It is true. Everything he said about the book and about what's occurring is true. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:46:08] Unknown Speaker 1:  
+[00:46:08] KOMO news intro:  
 The top stories now from KOMO News Talk 1000, KOMO Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [00:46:26] Joe Vaughn:  
@@ -1158,7 +1158,7 @@ Thank you.
 [01:13:58] Art Bell:  
 See you later. Too weird.
 
-[01:14:15] Unknown Speaker 1:  
+[01:14:15] KOMO news intro:  
 Now from KOMO News Talk One Thousand KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [01:14:41] Eric Kirschner:  
@@ -1593,7 +1593,7 @@ Yeah. Well, nuclear war stories aren't funny either. Glowing stories are not fun
 [01:41:30] Art Bell:  
 So, you're absolutely right. So, I thank you very much. I take these stories, and there have been a lot of nuclear war stories. As a matter of fact, I collect them. One of the best ones ever made was The Bedford Incident with Sidney Poitier. Anybody else see that one out there? Oh boy, was that a good movie! You ever get a chance to see it? You know, on one of the channels that shows older movies, you don't want to miss that. It's in black and white, and boy, is it worth seeing. It's called The Bedford Incident, the Sidney Poitier. Well, all right. Listen, I'm not sure if it's true, but you want to monitor UPN and Fox tomorrow night, eight nine o'clock in that area. It looks like there's some heavy stuff that's going to happen. If they show that Mexican footage, it'll be heavy, all right. This is Coast to Coast AM. I'm Art Bell.
 
-[01:44:33] Unknown Speaker 1:  
+[01:44:33] KOMO news intro:  
 Top stories now from KOMO, News Talk One Thousand KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [01:44:55] Joe Vaughn:  
