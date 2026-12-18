@@ -682,7 +682,7 @@ And the guy was describing. He was with his four friends, and they had helmets w
 Right.
 
 [00:56:36] Caller 11:  
-And they're dragging this net out in to the water, and they caught something. And they said whatever it was big. There's four guys with this net, and this thing was throwing them all around. And it finally tore loose of this net, which he described as a pretty thick net, and knocked them all into the water. They lose their hats.
+And they're dragging this net out in to the water, and they caught something. And they said whatever it was, it was big. There's four guys with this net, and this thing was throwing them all around. And it finally tore loose of this net, which he described as a pretty thick net, and knocked them all into the water. They lose their hats.
 
 [00:56:57] Art Bell:  
 Yes.
@@ -991,7 +991,7 @@ All right. Well, then I'm not going to write it down as prediction. Okay. What d
 Well, I think it's going to be a factor, and by 2006, I don't know, 30, 40 percent of the population of North America is going to have it.
 
 [01:13:18] Art Bell:  
-Brother. All right. Thank you very much. Thankfully, that's not a vision. And I've thought about many times. I have no idea what I would do if beef was not available to be eaten. If it was scary or impossible to eat beef, I'd be in terrible trouble. Terrible trouble. I mean, I just absolutely love beef. Give me a burger. Give me a beef sandwich. Give me a barbecue beef sandwich. Give me a French dip. Give me beef. Give me beef. Give me beef any way at all. I love beef. If beef were taken away, it would be a personal tragedy as well as a giant national tragedy. But personally, for me, it would be a gigantic, a big thick steak. I mean, give me beef. East of the Rockies, you're on the air. Hello.
+Brother. All right. Thank you very much. Thankfully, that's not a vision. And I've thought about it many times. I have no idea what I would do if beef was not available to be eaten. If it was scary or impossible to eat beef, I'd be in terrible trouble. Terrible trouble. I mean, I just absolutely love beef. Give me a burger. Give me a beef sandwich. Give me a barbecue beef sandwich. Give me a French dip. Give me beef. Give me beef. Give me beef any way at all. I love beef. If beef were taken away, it would be a personal tragedy as well as a giant national tragedy. But personally, for me, it would be a gigantic, a big thick steak. I mean, give me beef. East of the Rockies, you're on the air. Hello.
 
 [01:14:06] Caller 15 (Ed):  
 Hello, Art.
@@ -1522,7 +1522,7 @@ No, actually, I'm not really a sports fan. I really don't follow sports that muc
 Well, in that case, it's a pretty weird prediction.
 
 [01:42:51] Caller 22 (Ted):  
-Yeah, and it's just something that I seen, and when I saw it on TV today, I thought, "This is it. This is the start of it." This guy is going to create some type of an investigation. I'm sure there's going to be a complaint, and then they're going to investigate and find. And I think it's going to put tighter restrictions too on how they judge the different sports games.
+Yeah, and it's just something that I seen, and when I saw it on TV today, I thought, "This is it. This is the start of it." This guy is going to create some type of an investigation. I'm sure there's going to be a complaint, and then they're going to investigate and find out. And I think it's going to put tighter restrictions too on how they judge the different sports games.
 
 [01:43:15] Art Bell:  
 So the umpire is going to be- You think he's going to just in some way he's going to leave his position?
