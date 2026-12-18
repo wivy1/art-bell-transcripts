@@ -640,7 +640,7 @@ The Stay Puft Marshmallow Man.
 Well, I would hope that's all New York would have to fear, and I'm sure New York hopes that too.
 
 [00:54:25] Caller 10:  
-Well, I don't know. He's, he might be looked nice and fluffy, but he's a pretty nasty guy. What it looked like in the vision with, you know, people running around and whatnot, and cars getting stomped on, and you know, tanks getting kicked over.
+Well, I don't know. He's, he might be looking nice and fluffy, but he's a pretty nasty guy. What it looked like in the vision with, you know, people running around and whatnot, and cars getting stomped on, and you know, tanks getting kicked over.
 
 [00:54:36] Art Bell:  
 You've seen Ghostbusters too many times, right?
@@ -1870,7 +1870,7 @@ Uh-huh.
 Next few weeks, we can't handle it.
 
 [01:56:18] Art Bell:  
-All right, got it. Thank you very much, Mr. Nova Guy. Yeah, he's been calling the show for a long time, talking about the sun going supernova and all that stuff, and I guess claiming that he and others have been preventing this occurrence. It's kind of like that old bar joke about the elephants, right? You know that one guy turns to the other guy and says, he's just there going like this, you know, snapping his fingers. Guy finally turns to us and says, "What are you, what are you doing?" "Keeps the elephants away." I said, "What the heck? You're crazy." He says, "No, see, it's working." International line, you're on the air. Hello.
+All right, got it. Thank you very much, Mr. Nova Guy. Yeah, he's been calling the show for a long time, talking about the sun going supernova and all that stuff, and I guess claiming that he and others have been preventing this occurrence. It's kind of like that old bar joke about the elephants, right? You know that one guy turns to the other guy and says, he's just sitting there going like this, you know, snapping his fingers. Guy finally turns to us and says, "What are you, what are you doing?" "Keeps the elephants away." I said, "What the heck? You're crazy." He says, "No, see, it's working." International line, you're on the air. Hello.
 
 [01:57:00] Caller 29:  
 Hello.
