@@ -683,7 +683,7 @@ Okay, it's going to take a moment to load, but so wow, I right, I had no idea th
 Oh, absolutely. They learned how to live in space, and what the Russians did is once they developed something, they used it. They're still using the valves and the tanks they developed back in the '60s, and then they built on that knowledge.
 
 [00:55:37] Art Bell:  
-God, that's a lot of missions. You're absolutely right. Take a look at this schedule, folks. Holy mackerel! All right. So, where do you think our space program's going, James? We've got a president who's about to make a speech, apparently now postponed until the State of the Union, that will probably lay out some goal for the U.S. Like, I don't know, going back to the moon, or more probably, I would think to Mars. If it's going to be something everybody's going to jump up and down about, probably going to have to be Mars. I don't know how excited people get about going back to the moon. Well, that's another topic you and I have to cover. Going back to the moon.
+God, that's a lot of missions. You're absolutely right. Take a look at this schedule, folks. Holy mackerel! All right. So, where do you think our space program's going, James? We've got a president who's about to make a speech, apparently now postponed until the State of the Union, that will probably lay out some goal for the U.S. Like, I don't know, going back to the moon, or more probably, I would think to Mars. If it's going to be something everybody's going to jump up and down about, it's probably going to have to be Mars. I don't know how excited people get about going back to the moon. Well, that's another topic you and I have to cover. Going back to the moon.
 
 [00:56:22] James McCanney:  
 But to answer your immediate question, yes, a presidential directive is not going to cause anything major to happen in the U.S. space program.
@@ -785,7 +785,7 @@ And you believe ancient Earth-bound civilization sent probes to Mars, not the ot
 Well, I can't say who developed first, but I believe there was travel and quite a vibrant, advanced society that moved between the two planets. And the I have developed, of course, this propulsion system which I've talked about. And in the month of August, where Earth passes through in the month of our month of August, there's an electrical current sheet, and with an electromagnetic propulsion system, you can ride that current sheet out to Mars very easily, so it's basically a river of electrical current that you can ride out there with the proper propulsion system, and then transfer between the two planets. But be that as it may, let's get back to the point.
 
 [01:02:32] Art Bell:  
-You know, for a somebody who's considered to be a mainstream physicist, and certainly your credentials are pretty good ones. Some of this stuff is pretty far out to be believing.
+You know, for somebody who's considered to be a mainstream physicist, and certainly your credentials are pretty good ones. Some of this stuff is pretty far out to be believing.
 
 [01:02:42] James McCanney:  
 Well, I'm also an archaeologist.
