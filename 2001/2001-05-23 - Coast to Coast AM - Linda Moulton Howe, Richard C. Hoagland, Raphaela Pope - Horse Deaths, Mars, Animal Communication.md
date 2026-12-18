@@ -113,7 +113,7 @@ That in a month, think about that. It's a month. We're at May 23, and this was I
 Astounding, and that's only a 10 percent of it all. Linda, we're so short on time. We've got to switch gears very quickly. If you, I can't let you out of here without saying, what in God's name is going on off the coast of Cuba with that story? Everybody's hungering for information on that story, and you're the researcher. What are you doing?
 
 [00:16:44] Linda Moulton Howe:  
-I have been talking to a lot of people in the deep dive industry, and I can report this is a fact that Paulina Zelitsky is in the ocean off of Mexico on a boat working and testing some new gear.
+I have been talking to a lot of people in the deep dive industry, and I can report this as a fact, that Paulina Zelitsky is in the ocean off of Mexico on a boat working and testing some new gear.
 
 [00:17:01] Art Bell:  
 Where we can't talk to her?
