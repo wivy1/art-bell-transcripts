@@ -100,7 +100,7 @@ Well, thanks. You know what really struck me about last night, and I must admit 
 [00:22:14] Art Bell:  
 Well, we are going to tend to that tonight, caller and Richard. Hold tight. We're at the bottom of the hour. We really are going to get into this in great depth this morning because the implications go far beyond a hit piece, Richard, written about Richard. Richard C. Hoagland far beyond that, it goes to the very essence of what the American press is all about, yesterday and today. What does that mean for America? I'll leave that one
 
-[00:23:26] Ross Mitchell:  
+[00:23:26] Ross Mitchell (recording):  
 Calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:23:49] Art Bell:  
@@ -350,7 +350,7 @@ Well, it it may be. Now, are are you know fingerprints can be wiped off. Ah, so 
 [00:43:55] Unknown Speaker 2:  
 St. Paul, Minneapolis.
 
-[00:44:01] Ross Mitchell:  
+[00:44:01] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:44:27] Art Bell:  
@@ -602,7 +602,7 @@ Well, he said that that he couldn't see anything. You were just pointing out to 
 [01:03:26] Art Bell:  
 All right. On that note, both of you hold on a moment. We have reached the bottom of the hour. We have a man, Lindsey Tackett, who talked with Mr. Rosenthal earlier today. And some conversation it was indeed. I'm Art Bell, and this is CBC.
 
-[01:04:11] Ross Mitchell:  
+[01:04:11] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 seven two seven two seven one two two two. Now here again, Art Bell.
 
 [01:04:35] Art Bell:  
@@ -902,7 +902,7 @@ Well, thank you, the American public, and get out there and do something about t
 [01:24:31] Art Bell:  
 There you are, Richard. We'll be back to you shortly. Once again, Mr. Rosenthal's fax number: area code two o two seven seven six nine five zero, and we'll get that on the air. I've also got something from the Los Angeles Times about Betty Grissom. We'll talk about that when we come back.
 
-[01:25:04] Ross Mitchell:  
+[01:25:04] Ross Mitchell (recording):  
 Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:25:29] Art Bell:  
