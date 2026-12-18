@@ -247,7 +247,7 @@ Well, I've heard about it.
 [00:18:00] Art Bell:  
 All right. Well, I've got it here. So hang tight. Chris Ruddy is my guest, and now we have not one, but a second officer coming forward. This is an absolutely incredible story. And by the way, if you're in the press, please stand by because there is going to be a full-blown news conference later today in Washington D.C. That's why Chris Ruddy is there now. And so what you're about to hear is a precursor to that. You're going to hear it before the press hears it in the morning. It's the Ron Brown case, and it is becoming ever more complicated by the moment. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
 
-[00:18:44] Ross Mitchell:  
+[00:18:44] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
 
 [00:18:51] Art Bell:  
@@ -2251,7 +2251,7 @@ Okay, and it's backed by the desire. Let's say, for example, somebody was angry 
 [02:48:34] Art Bell:  
 So that proves two things: one, yes, there is something, and two, yes, it can be used negatively. I think that you have proven your point exquisitely well, thank you. The man is exactly right. How many times in your life have you thought you were alone, and yet had an intense, strong feeling that somebody was observing you, watching you, and you turn around, and sure enough, there they are. Now, what is that? Intuition, a lighter form of precognition. Exactly what Neil Slade was talking about. Its uses, I think, are many. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:49:20] Ross Mitchell:  
+[02:49:20] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell.
 
 [02:49:24] Art Bell:  
