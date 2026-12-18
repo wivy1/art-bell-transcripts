@@ -613,7 +613,7 @@ Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8
 [01:12:54] Art Bell:  
 That's who we are. Good morning. I have with me a whole array of people. It's Disclosure Two Thousand. Richard C. Hoagland is here. Stephen Bassett is here. Mr. Gersten is here, and we're just going to tell you about all kinds of things. Peter Gersten, as we go throughout the night, we're going to be touching on all kinds of things that relate to disclosure and how we can achieve it. And I've got a pretty encouraging fax here, which I'll read you in a moment.
 
-[01:13:29] Unknown Speaker 2:  
+[01:13:29] Art Bell:  
 At least half the people I see are dead. You mean that's not normal?
 
 [01:13:35] Art Bell:  
@@ -898,7 +898,7 @@ It disappears too.
 [01:37:55] Richard C. Hoagland:  
 No.
 
-[01:37:56] Unknown Speaker 3:  
+[01:37:56] Unknown Speaker 2:  
 All help.
 
 [01:37:57] Art Bell:  
