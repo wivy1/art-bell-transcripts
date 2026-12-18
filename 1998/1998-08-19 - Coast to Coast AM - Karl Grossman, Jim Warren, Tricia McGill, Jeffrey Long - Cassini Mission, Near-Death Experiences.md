@@ -157,7 +157,7 @@ And then even more important that the stuff stayed together as marble-sized pell
 [00:17:50] Art Bell:  
 We're coming to the bottom of the hour here. Dr. Michio Kaku agrees with you completely on these dangers, gentlemen. Hold on. We'll be right back. You haven't even heard the scary part yet. This is Coast to Coast AM.
 
-[00:18:30] Ross Mitchell:  
+[00:18:30] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:18:32] Art Bell:  
