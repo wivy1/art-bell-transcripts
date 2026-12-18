@@ -374,7 +374,7 @@ She really was.
 Yeah.
 
 [00:16:30] Bob White:  
-So I got the trunk open and I found one of these old brown work gloves, and it was all it was in there besides my little suitcase,
+So I got the trunk open and I found one of these old brown work gloves, and it was all that was in there besides my little suitcase,
 
 [00:16:38] Art Bell:  
 Right?
@@ -752,7 +752,7 @@ No.
 All right. How did it end up with Jan? I mean, you guys were on your way to Las Vegas, and you had this experience. After this experience, did you just continue on your way with this in the trunk, or how did it end up with Jan?
 
 [00:31:20] Bob White:  
-Well, I can't say. I can't malign someone else. Let's just say that we partied company the first night in Las Vegas, and I came back on the bus.
+Well, I can't say. I can't malign someone else. Let's just say that we parted company the first night in Las Vegas, and I came back on the bus.
 
 [00:31:35] Art Bell:  
 And you came back on the bus.
@@ -1001,7 +1001,7 @@ Otherwise, this piece of metal that we're looking at, Bob, it's aluminum and wha
 Yes. Things like gadolinium, strontium, europium, magnesium, manganese, aluminum, of course, but no tin. And they found two meteorites from Mars, and one, the guy that worked on it worked on the meteorites from Mars, and they knew they were meteorites from Mars, and they did a isotopes on strontium.
 
 [00:40:28] Art Bell:  
-Those are the ones that were in the news fairly recently, last few years. Yes.
+Those are the ones that were in the news fairly recently, the last few years. Yes.
 
 [00:40:32] Bob White:  
 Well, the same guy worked on the on my object, and my readings fall right in between the two from Antarctica and from India that are from Mars. But yet they deny the measurements. This guy denies the measurements. Said they're not accurate. He did the work on it for both of these things. He did he participated in it, and he's he did this for the. Oh, he trying to think of it.
@@ -1022,7 +1022,7 @@ I wouldn't leave it right in the same place.
 So you literally move this thing around every single day to a new location?
 
 [00:41:27] Bob White:  
-Well, there's five of us on the board of director, and nobody knows who's going to have it.
+Well, there's five of us on the board of directors, and nobody knows who's going to have it.
 
 [00:41:31] Art Bell:  
 So you're that concerned?
@@ -1073,7 +1073,7 @@ Right, I do affirm this for you. Once you've seen something, or make that twice 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:57] Art Bell:  
-Well, you just heard an hour long account by Bob White of an experience he had and an apparent artifact from that experience, and where it's and what it's done to his life, really, in a lot of ways. I told you tonight was UFO-related, and so it shall be. David Sereda's first aspiration in life-he's our guest coming up-was to become an astronaut. That's what he wanted. In 1968, though, David and a friend witnessed a UFO, along with hundreds of other witnesses. And once again, after this experience, David grew up. You might have imagined as a UFO enthusiast, never living in doubt of the phenomena that has swept the world since the Roswell incident in 1947. His interest in space, religion, philosophy, astronomy, science has led him on his career in related fields. He's worked deeply in high technology on environmental and humanitarian issues, and as a professional photographer, for over 20 years. He studied world religion, science, physics, and paranormal psychology for over 25 years. In a moment, David Sereda. It would be kind of, I guess, in keeping with what we've been discussing tonight. First of all, David, welcome to the program.
+Well, you just heard an hour long account by Bob White of an experience he had and an apparent artifact from that experience, and where it's and what it's done to his life, really, in a lot of ways. I told you tonight was UFO-related, and so it shall be. David Sereda's first aspiration in life-he's our guest coming up-was to become an astronaut. That's what he wanted. In 1968, though, David and a friend witnessed a UFO, along with hundreds of other witnesses. And once again, after this experience, David grew up, you might imagine, as a UFO enthusiast, never living in doubt of the phenomena that has swept the world since the Roswell incident in 1947. His interest in space, religion, philosophy, astronomy, science has led him on his career in related fields. He's worked deeply in high technology on environmental and humanitarian issues, and as a professional photographer, for over 20 years. He studied world religion, science, physics, and paranormal psychology for over 25 years. In a moment, David Sereda. It would be kind of, I guess, in keeping with what we've been discussing tonight. First of all, David, welcome to the program.
 
 [00:46:35] David B. Sereda:  
 Thank you, Art, for having me on again.
@@ -1112,7 +1112,7 @@ Yeah, for fun. For fun, yeah. I remember him getting so pissed off. I thought, o
 All right. So you grew up to be an adult researching UFOs, and you turned from wanting to be an astronaut. That was, I guess, very early, huh?
 
 [00:49:46] David B. Sereda:  
-Well, actually, at that time, my stepfather Dave Cooper was a science teacher, and I was collecting scrap missions of every Apollo mission that was, and just dreaming about going into space. And I really believed. In fact, I remember one day eating lunch at a restaurant in Vancouver, Canada, and this man just standing up out of the blue and tapping me on the shoulder. I've never seen before in my life, and he says, "Excuse me, sir, but I see you as an astronaut in your future." And then he went and sat back down. And I thought, oh my God, maybe I'm really going to make it, or I'm going to get abducted one day. I don't know what one of the two.
+Well, actually, at that time, my stepfather Dave Cooper was a science teacher, and I was collecting scrap missions of every Apollo mission there was, and just dreaming about going into space. And I really believed. In fact, I remember one day eating lunch at a restaurant in Vancouver, Canada, and this man just standing up out of the blue and tapping me on the shoulder. I've never seen before in my life, and he says, "Excuse me, sir, but I see you as an astronaut in your future." And then he went and sat back down. And I thought, oh my God, maybe I'm really going to make it, or I'm going to get abducted one day. I don't know what one of the two.
 
 [00:50:20] Art Bell:  
 All right. So now, as an adult, would you regard yourself as, I guess, a ufologist? Huh?
