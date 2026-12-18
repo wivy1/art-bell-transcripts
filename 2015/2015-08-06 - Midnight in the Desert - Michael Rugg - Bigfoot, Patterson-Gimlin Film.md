@@ -273,7 +273,7 @@ Thanks, John G, for that report. Such that it was. I'm Leo Ashcraft, and this is
 [00:31:22] Art Bell:  
 Shout out to Leo Ashcraft for that newscast. Absolutely incredible.
 
-[00:31:29] Ross Mitchell:  
+[00:31:29] Ross Mitchell (recording):  
 Take a ride from the high desert and the Great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:31:46] Art Bell:  
@@ -597,7 +597,7 @@ Well, you know, there's a lot of ways of looking at this. Yes, some would say th
 [00:50:42] Art Bell:  
 I totally get it, Mike. Of course they do. Of course they get ridiculed, and that keeps people, Mike, from not just not talking about Bigfoot, but not talking about all kinds of paranormal experiences that they have. They're afraid they're gonna. I mean, whether it's a business problem, you know, or they're worried about people coming to gently put on a little restraining white thing and take them away, one way or the other, they don't talk about it. Mike, hold tight, we'll be right back. Mike Rugg is my guest, co-founder of Bigfoot Discovery Project, curator of the Bigfoot Museum in the Santa Cruz Mountains, where I hear tell that Bigfoot's been seen. From the High Desert and the Great American Southwest. This is Midnight in the Desert, rocking the night away.
 
-[00:52:22] Ross Mitchell:  
+[00:52:22] Ross Mitchell (recording):  
 Wanna take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:52:33] Art Bell:  
@@ -984,7 +984,7 @@ Crime sentencing has long been based on the present crime and sometimes the defe
 
 Centuries after ravaging millions, the plague has come to modern day Colorado, leaving a devastated family behind after their loved ones succumbed to the disease. The Pueblo City County Health Department announced Wednesday that an adult had died from the plague, a disease that has a long and sordid history, albeit not one typically associated with modern times or developed countries like the United States. The agency said in a press release that the individual may have contracted the disease from fleas from a dead rodent or animal. It's the first such case of someone in Pueblo County contracting the plague since 2004. A dead prairie dog in the western part of Pueblo County is the only animal thus far confirmed to have the plague in the immediate area. The Centers for Disease Control and Prevention found in a report released April 30th that a pit bull was at the heart of a plague outbreak that sickened four people last year. That report was especially significant in that it suggested that there might be a human to human transmission. That hasn't happened in the United States since 1924. The dog to human transmission was unexpected, according to Colorado's Tri-County Health Department. The team that investigated the case said they could only find one other case of dog to human transmission in the medical literature. That was a 2009 case in China. The CDC says about seven people get the plague every year in the United States, over 80% of which has been in the bubonic form. While it can be life threatening, with modern medicine such as antibiotics and antimicrobials, it is usually not deadly, as it was in the Middle Ages when millions died. I'm Leo Ashcraft for Dark Matter News.
 
-[01:24:01] Ross Mitchell:  
+[01:24:01] Ross Mitchell (recording):  
 Wanna take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:24:13] Art Bell:  
@@ -1320,7 +1320,7 @@ Well, just it reminds me of that YouTube footage of those human tribes that are 
 [01:43:25] Art Bell:  
 All right, hold it right there. Thank you very much, caller. My guest is Michael Rugg, co-founder of the Bigfoot Discovery Project, and he knows a lot about this creature. He's our guy. This is Midnight in the Desert. I'm Art Bell.
 
-[01:44:59] Ross Mitchell:  
+[01:44:59] Ross Mitchell (recording):  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:45:13] Art Bell:  
@@ -1656,7 +1656,7 @@ In the car, it was invisible.
 [02:00:14] Art Bell:  
 All right, we've got a break here, Mike. So hold tight. Bigfoot is the subject. Michael Rugg is my guest. This, of course, is Midnight in the Desert in the Night.
 
-[02:01:48] Ross Mitchell:  
+[02:01:48] Ross Mitchell (recording):  
 Midnight in the Desert is a wild trip across the day's divisor. Get your ticket to ride by calling 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:02:01] Art Bell:  
@@ -1852,7 +1852,7 @@ Less than two months after SoftBank's Pepper robot went on sale in Japan, anothe
 
 Earth may have a hairy mane of dark matter flowing around it. Well, that's quite an image to imagine. Nearly 85% of the matter in the universe is thought to be so-called dark matter, stuff that has not yet been detected directly because it only interacts with normal matter via gravity. Rather than being distributed smoothly through galaxies, simulations show that dark matter particles should clump into features like halos, disks, and streams. Gary Prézeau at the Jet Propulsion Laboratory in California wondered what would happen if a stream of dark matter pierced a planet like Earth. He calculated that the planet's gravity would bend the particles' trajectories and focus them to a point. This lensing effect would concentrate dark matter along an axis passing through Earth's core, reaching these features hairs. The focus or root of one such hair would be about a million kilometers above Earth, just beyond the Moon. If you find where these hairs are, you can put a detector right in front of one of them. He says. I'm Leo Ashcraft for Dark Matter News.
 
-[02:16:57] Ross Mitchell:  
+[02:16:57] Ross Mitchell (recording):  
 Come on, men and women, Skype up! Call Midnight in the Desert at MITD51. That's MITD51.
 
 [02:17:06] Art Bell:  
