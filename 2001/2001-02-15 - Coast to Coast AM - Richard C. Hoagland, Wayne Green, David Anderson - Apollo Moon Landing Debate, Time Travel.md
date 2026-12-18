@@ -2368,10 +2368,10 @@ That's right. Well, let me plug it for you again. There's a new videotape, "Time
 The tape is $39.
 
 [02:40:45] Art Bell:  
-$39. That's not much money for a good grasp of an understanding of time and a glimpse into the lab where you're working. And you do get a glimpse in.
+$39. That's not much money for a good grasp of an understanding of time and a glimpse into the lab where you're working. And you do get a glimpse in?
 
 [02:40:55] David Anderson:  
-Absolutely, get a glimpse in a summary of our technology, overview of our performance, our system configuration, and many other details too. It's a complete exploration into the nature of time and time travel from 20,000 years ago to the latest groundbreaking technology.
+Absolutely. Get a glimpse and a summary of our technology, an overview of our performance, our system configuration, and many other details too. It's a complete exploration into the nature of time and time travel from 20,000 years ago to the latest groundbreaking technology.
 
 [02:41:14] Art Bell:  
 Doctor, I hope you can get a little sleep before your flight. Boy, has this been a good program.
