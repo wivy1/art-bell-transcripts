@@ -565,7 +565,7 @@ That we can do now.
 You use the word device.
 
 [01:03:06] Fred Alan Wolf:  
-Yeah, no. Now I'm talking. I, you see, I'm just like you. I'm excited about technology, and I although I'm very much into the spiritual idea of what time travel is all about, and I certainly will be happy to talk about The Yoga of Time Travel, which is my latest book, which is just
+Yeah, no. Now I'm talking. I, you see, I'm just like you. I'm excited about technology, and I although I'm very much into the spiritual idea of what time travel is all about, and I certainly will be happy to talk about The Yoga of Time Travel, which is my latest book, which is just great.
 
 [01:03:22] Art Bell:  
 We'll get to that. But you do believe a device-
@@ -889,7 +889,7 @@ Okay.
 So you have to see it as kind of like a you know like a building, which is the top floor and bottom floor. You have to think of it that way because there's no other way to make that makes any sense. Each floor is a different time.
 
 [01:23:50] Art Bell:  
-Got it. Okay. Then let's tackle the traditional old problems associated.
+Got it. Okay. Then let's tackle the traditional old problems associated with that.
 
 [01:23:57] Fred Alan Wolf:  
 Absolutely. That's what- that's where the fun comes in.
@@ -1102,7 +1102,7 @@ Well, I'm interested in for some bizarre reason to the just before the Nazis cam
 Which was?
 
 [01:39:17] Fred Alan Wolf:  
-Quantum physics and classical physics, determinism and indeterminism. It was a big split because quantum physics said the world's indeterminate, the classical physics says the way the world is absolutely determined, and what we had happening then is Nazi Germany coming into being with a almost a rampant you know desire to make everything absolutely determined.
+Quantum physics and classical physics, determinism and indeterminism. It was a big split because quantum physics said the world's indeterminate, and classical physics says the way the world is absolutely determined, and what we had happening then is Nazi Germany coming into being with a almost a rampant you know desire to make everything absolutely determined.
 
 [01:39:42] Art Bell:  
 That's true.
@@ -1414,7 +1414,7 @@ Yes.
 For me, I would want to go and see the birth, life, and crucifixion of Jesus. That would have been a moment of quite a bit of mixing it up, huh?
 
 [02:08:42] Fred Alan Wolf:  
-Well, I didn't say I wouldn't want to go there. I'm just saying, what I where would I want to go first? See, the point is, recent history interests me more from the point of view that as we go further back in time, we don't really the past is so fuzzy. You talk about the future being undetermined, believe me, the past is far more undetermined than the future is. We know more about what's going to happen in the future than we ever going to know what happened back there.
+Well, I didn't say I wouldn't want to go there. I'm just saying, what I where would I want to go first? See, the point is, recent history interests me more from the point of view that as we go further back in time, we don't really the past is so fuzzy. You talk about the future being undetermined, believe me, the past is far more undetermined than the future is. We know more about what's going to happen in the future than we're ever going to know what happened back there.
 
 [02:09:09] Art Bell:  
 If you could confirm the life and
@@ -1453,7 +1453,7 @@ Well, the producers and the director were, believe it or not, fans of mine. I've
 Oh yeah.
 
 [02:14:44] Fred Alan Wolf:  
-And they had heard me lecture several times in the Pacific Northwest. In fact, I was given a special invitation to speak before the Mystery School that was run by this woman who comes out as a guided spirit called Ramtha, a man, a warrior from the past. Whether that's real or not is debatable, but it's besides the point because the wisdom is there. And the producers were all students of Ramtha, and they heard me and my books at that time, Space-Time and Beyond, and Taking the Quantum Leap, and as my new books came out, were all being used by her students, and they contacted me, having been in her class several years later. Later, after Bill Arntz, the producer, had made some money in a computer business and decided to make this movie, and so I was one of the several that they first contact. In fact, several of the people that are in the movie were there because I recommended to them that they should get these other people.
+And they had heard me lecture several times in the Pacific Northwest. In fact, I was given a special invitation to speak before the Mystery School that was run by this woman who comes out as a guided spirit called Ramtha, a man, a warrior from the past. Whether that's real or not is debatable, but it's besides the point because the wisdom is there. And the producers were all students of Ramtha, and they heard me and my books at that time, Space-Time and Beyond, and Taking the Quantum Leap, and as my new books came out, were all being used by her students, and they contacted me, having been in her class several years later. Later, after Bill Arntz, the producer, had made some money in a computer business and decided to make this movie, and so I was one of the several that they first contacted. In fact, several of the people that are in the movie were there because I recommended to them that they should get these other people.
 
 [02:15:43] Art Bell:  
 Many times you have a concept of you know what a movie is going to be because perhaps- Well, I wrote a book that became the inspiration for a movie along with Whitley Strieber, so-
@@ -1549,7 +1549,7 @@ Yeah, yeah, that's it. Open the door, is somebody there? Because the whole idea 
 I mean, that'd be like Bill Gates stepping out of the capsule with, oh, I don't know, Service Pack 2 before the platform even comes out.
 
 [02:23:45] Fred Alan Wolf:  
-Kind of. Again, when we look at those paradoxes, I want to tell you that I don't care. You can think up as many as you want to. I guarantee that with parallel universes is a way to resolve even the most, like, the knowledge paradox we're hinting at right now, all these paradoxes are totally resolvable.
+Kind of. Again, when we look at those paradoxes, I want to tell you that I don't care. You can think up as many as you want to. I guarantee that with parallel universes, there's a way to resolve even the most, like, the knowledge paradox we're hinting at right now, all these paradoxes are totally resolvable.
 
 [02:24:05] Art Bell:  
 So then you really could have Bill Gates stepping out saying, "Okay, here's Service Pack 2." What the hell's that? Well, you're going to need it. Trust me, hold on to it.
@@ -1741,7 +1741,7 @@ That was horrible.
 Yeah, horrible as that was, though.
 
 [02:36:27] Fred Alan Wolf:  
-But to actually spend time with a spiritual master of any ilk at any time to me would be very heartening, and I don't care if he's alive today or not. I mean, spiritual masters are not that easy to come by, and so when you have time to spend with them, it's very well, very worth your while. I'm planning to go to India next year because it's one spiritual master that I'd like to spend some time with. And I've been in India four times. And when I have been in his temples, I felt a presence which I can only explain as being one of a high devoted spiritual master. And there are a lot of those guys in India, so that's the place to go.
+But to actually spend time with a spiritual master of any ilk at any time to me would be very heartening, and I don't care if he's alive today or not. I mean, spiritual masters are not that easy to come by, and so when you have time to spend with them, it's very well, very worth your while. I'm planning to go to India next year because there's one spiritual master that I'd like to spend some time with. And I've been in India four times. And when I have been in his temples, I felt a presence which I can only explain as being one of a high devoted spiritual master. And there are a lot of those guys in India, so that's the place to go.
 
 [02:37:11] Art Bell:  
 All right, Wildcard Line, you're on the air with Professor Wolf. Good morning.
