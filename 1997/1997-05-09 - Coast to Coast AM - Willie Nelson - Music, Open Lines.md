@@ -74,7 +74,7 @@ He's he's got you on, you know, and he's even got all your schedules, and he loo
 Sure.
 
 [00:05:48] Willie Nelson:  
-And so he got us all to listening to you, and now we're all big fans.
+And so he got us all to listen to you, and now we're all big fans.
 
 [00:05:56] Art Bell:  
 I I've got a email here I'd like to read. It says, "Art, it's early Friday morning, sitting in my office, listening to Highwaymen. The road goes on forever, and deep in reflection, ask Willie about playing at the Ferguson Unit, Texas Department of Corrections in 1974. Due to a bout with juvenile insanity, I remember that myself. I found myself there at at Christmas time that particular year. Willie and his sister Bobby played a concert there that made my situation tolerable. Many years later, I got the opportunity to thank Bobby, but never did get a chance to thank Willie, as he got off the stage quick in Mexia, Texas. Art, Willie has given a lot of his time and money just to brighten up those whose lives are, at least for the moment, somewhat less than positive. Thanks, Willie." From Tim. Do you remember doing that?
@@ -161,7 +161,7 @@ Well, that's my view. We may have already. I I don't like to seem real negative 
 Now we have what they call factory farms, where you'll have a hundred thousand hogs in in a small farm community, then you'll have a hundred thousand chickens laying a million eggs, and then you've got ten thousand cows. It's not the way nature intended it. Where you a farm, you have a two three hundred acre farm, and you have a little this, you have chickens, cows, hogs. That's the way it's supposed to be because that way the environment can handle it. But when you put that much hog manure running off of small areas into land and water and supplies around small communities, it's a horrible situation. We've I've gone to two three maybe now, different places in the country where farmers and people who live next to these factories have called me and told me how horrible it was. We go in there and we try to call attention to it. In a lot of instances, in a couple instances, we have got those factory farms closed, and in some instances, we have them being sued or moved. So it can be done, but it's a horrible way to treat the people first of all, and then the land itself, and then the animals themselves. That's an inhuman way to raise chickens, hogs, or cattle.
 
 [00:14:48] Art Bell:  
-Well, that's problem they're having down in North Carolina right now. Very severe problem in North
+Well, that's problem they're having down in North Carolina right now. Very severe problem in North Carolina.
 
 [00:14:54] Willie Nelson:  
 And Missouri and Nebraska. I mean, it's everywhere it's happening. But in North and South Carolina, it's the limelight now. The people down there are fighting it, and there's some great guys down there really working hard to keep it from happening. You know.
@@ -592,7 +592,7 @@ You pretty much paid him, didn't you?
 Paid him, yeah.
 
 [00:44:56] Art Bell:  
-Yeah. So there's your answer. Whoever you are out there, now ask Willie what is the brand and model of guitar he plays, and when and how did he get the extra hole in the top, and can he give a recommendation for someone who wants to graduate from a cheap guitar to a good one?
+Yeah. So there's your answer, wherever you are out there. Now, ask Willie what is the brand and model of guitar he plays, and when and how did he get the extra hole in the top, and can he give a recommendation for someone who wants to graduate from a cheap guitar to a good one?
 
 [00:45:15] Willie Nelson:  
 That guitar is a Martin classical guitar, and I've had it for about thirty-five years. And those guitars normally you're supposed to use a pick guard on those classical guitars, but this one-if you're going to use a pick, use a pick guard. But I didn't have a pick guard, so my my fingers just playing and playing. I guess " Whiskey River" too many times or wore a hole in that guitar, and it's just gotten bigger and bigger every year. I've had to go in there and reinforce it on the inside a couple of times, and but I don't think it affects the tone.
@@ -921,7 +921,7 @@ Thank you.
 But before we went in to see the show, you had like a life-size cutout poster of you standing in the lobby, and so I was taking a picture of my mother standing beside your poster. And some other lady came by and decided that I was you, and she wanted a picture of me with her. So my mother gladly took the camera and took a picture of me and her for her.
 
 [00:56:45] Art Bell:  
-You autographed it,
+Did you autograph it?
 
 [00:56:45] Caller 4 (Dave):  
 And yes, but I autographed it, David Mead. But I don't think she read it. She just closed the book and ran off with a happy smile on her face. And I guess she was happy when she got home and read the autograph. That's
@@ -1164,7 +1164,7 @@ All right. Would you give him a message for me? Get a hold of Brian in St. Paul.
 If I run across him,
 
 [01:05:44] Caller 6 (Brian):  
-Okay. I first-I first was introduced to you. I'm the youngest of eight, and my sister had the Redheaded Stranger album, and I just recently got that again on CD, I'd love for you to come to St. Paul for a concert, so you could sign that for me. And if you happen to come out here and bring Jeff with you, I throw a hell of a barbecue, and you're more than welcome to come on over.
+Okay. I first-I first was introduced to you. I'm the youngest of eight, and my sister had the Red Headed Stranger album, and I just recently got that again on CD, I'd love for you to come to St. Paul for a concert, so you could sign that for me. And if you happen to come out here and bring Jeff with you, I throw a hell of a barbecue, and you're more than welcome to come on over.
 
 [01:06:13] Willie Nelson:  
 Well, see, now you're just gonna use his initials. Now you used his name already.
@@ -1191,7 +1191,7 @@ I don't really know what that means.
 Well, it means, it means like you're a household word. Means like everybody knows knows Willie Nelson.
 
 [01:06:46] Willie Nelson:  
-Comode is a household word. Well,
+Commode is a household word. Well,
 
 [01:06:48] Art Bell:  
 Yeah, oh Willie.
@@ -1206,7 +1206,7 @@ How do you handle it mentally? Once, once you got to the point where I mean, the
 Well, I guess it is. You know, I I don't think about it. I really don't think about it. There's a. I know there's a responsibility to keep the music going. I know. have a responsibility to Faron Young and to Little Jimmy Dickens and to Hank Williams and and I take that very seriously.
 
 [01:07:41] Art Bell:  
-You gonna you gonna ever stop? You gonna ever go fishing, or you gonna keep singing till you drop?
+You gonna you gonna ever stop? You gonna ever go fishing, or are you gonna keep singing till you drop?
 
 [01:07:47] Willie Nelson:  
 All those things. I went fishing last Sunday for my birthday. Took my boys down to Galveston fishing. I'm not a big fisherman. I don't do that a lot, but it's it's.
@@ -2051,7 +2051,7 @@ Well, first of all, yeah, Steve Earl is is is a great writer and he's one of tho
 Well, I saw you guys do that on Austin City Limits with Billy Joe Shaver and Kimmy Rhodes, and she was kind of new to me, and I really liked her a lot.
 
 [01:44:20] Willie Nelson:  
-Well, yeah, she's a great writer, and she's there in Austin. She's an old friend. She'd be playing the picnic again this year too.
+Well, yeah, she's a great writer, and she's there in Austin. She's an old friend. She'll be playing the picnic again this year too.
 
 [01:44:26] Caller 19 (Gary):  
 But man, I'd love to go down that picnic.
@@ -2147,7 +2147,7 @@ No. Is this the law you're talking about?
 It is, I guess. I mean, what what what does the law or the proposed law say, or what effect would it have, Willie?
 
 [01:47:31] Willie Nelson:  
-Well, first of all, let me see if this is the one that John one is talking about.
+Well, first of all, let me see if this is the one this gentleman is talking about.
 
 [01:47:34] Art Bell:  
 Well, he's already gone. Oh,
@@ -2557,7 +2557,7 @@ I played that golf course.
 You have.
 
 [02:01:04] Willie Nelson:  
-I played that golf. In fact, the last time I played that golf course, Ben Inman rode around with
+I played that golf. In fact, the last time I played that golf course, Benny Binion rode around with
 
 [02:01:09] Art Bell:  
 Me. No kidding.
