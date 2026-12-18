@@ -379,7 +379,7 @@ Oh, I was going to do it.
 You're going to sail around the world. God, what an incredible dream.
 
 [00:47:30] Robert D. Miles:  
-Yeah, I think a lot of people out there and your listening audience probably have the same dream. Some of them have done it too, and there's a lot of incredible people out there.
+Yeah, I think a lot of people out there in your listening audience probably have the same dream. Some of them have done it too, and there's a lot of incredible people out there.
 
 [00:47:40] Art Bell:  
 How many? How many died trying?
@@ -441,7 +441,7 @@ So it was quite a feeling to make a landfall after making that voyage.
 Oh, I can only imagine. I mean, that's no normal life. Anybody who would do the kind of things that you've done. So you built ships and did what? Sold them or?
 
 [00:49:51] Robert D. Miles:  
-Well, yeah. As a matter of fact, I did sell sell my vessels, and part of my experience is connected to that. But just to say, after the boat in Hawaii, I later went on to build a very large. At the time, it was the world's largest catamaran, which three thousand square feet of living and working space.
+Well, yeah. As a matter of fact, I did sell sell my vessels, and part of my experience is connected to that. But just to say, after the boat in Hawaii, I later went on to build a very large. At the time, it was the world's largest catamaran, which had three thousand square feet of living and working space.
 
 [00:50:12] Art Bell:  
 No kidding.
