@@ -4,7 +4,7 @@
 **Guest:** Brad Steiger  
 **Topics:** Spirit Guides, Aliens  
 
-[00:00:14] Ross Mitchell:  
+[00:00:14] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:00:58] Art Bell:  
@@ -430,7 +430,7 @@ Well, I'm haunted by the encounter I had when I was five years old, and I saw, I
 [00:40:42] Art Bell:  
 Right. We will expand on that after the top of the hour. You've got a good break here, so relax and. These are the things that change our lives. Brad's experience, the one you're about to hear about, for me, for my wife, it was an extremely close encounter with a large triangular UFO directly above us. Could have thrown a rock at the damn thing, silently passing above us. I mean, once you have seen one of these things or something like this, there is nobody, nobody who can tell you it didn't happen because it did. I'm Art Bell.
 
-[00:41:42] Ross Mitchell:  
+[00:41:42] Ross Mitchell (recording):  
 From the Kingdom of Nye across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:42:09] Art Bell:  
@@ -552,7 +552,7 @@ Well, to me, as I said earlier, excuse me, having had the near death experience,
 [01:02:18] Art Bell:  
 So have I, Brad. And let me stop you right there.
 
-[01:03:44] Ross Mitchell:  
+[01:03:44] Ross Mitchell (recording):  
 Now from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:03:59] Art Bell:  
@@ -792,8 +792,8 @@ Yeah. Oh, Brad. For you, anything?
 [01:19:52] Art Bell:  
 Hold on, Brad. That's Brad Steiger. I'm Art Bell, and we'll be right back.
 
-[01:20:14] Ross Mitchell:  
-To Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. Now, here again is Art.
+[01:20:14] Ross Mitchell (recording):  
+Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222. Now, here again is Art.
 
 [01:21:00] Art Bell:  
 Morning, everybody. My guest is Brad Steiger, and we're going to phones with Brad in a moment. Tomorrow night, Gordon Michael Scallion. Tell your friends, Gordon Michael Scallion. Tomorrow night, and then Wednesday night, we're going to have Dean Morrow on, and the subject is going to be the Truster, invented by the Israelis, and I have a working model. This incredible device will tell you whether somebody you're talking to on the phone is telling you the truth or not, with an 85 percentile guaranteed success rate. It's going to change the world, and I'm not sure in a better for a better or worse way, I guess it depends on, like everything else, how it's used. Back now to Brad Steiger. Brad, before we just leave it completely, Flatliners was a really cool movie. But they, of course, it was Hollywood, and they had to have the awful thing from the attic. Right. And so they had the awful thing from the attic. But I, you know, the monsters. But I'll tell you, I really think that it would be possible to do such an experiment. And if it's not a judgmental, wrathful creator on the other side who's going to say, "Okay, fine, fellow, you're dead," but if it is whatever it is, then it should be possible to have that experience.
@@ -1328,8 +1328,8 @@ Mystery, another mystery.
 [01:58:11] Art Bell:  
 I know there is a we have a world full of mysteries, don't we? Well, listen, we're going to break here at the top of the hour. Brad Steiger is my guest, and you can see the range of subjects is all over the map, and we'll keep it that way for the final hour. I'm Art Bell from the High Desert, reminding you tell your friends night, this is
 
-[01:59:09] Ross Mitchell:  
-Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+[01:59:09] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:59:45] Art Bell:  
 Once again, here I am. Anybody out there listening to shortwave lately? And I'll tell you, the activity on the sun is absolutely incredible, and the shortwave bands are beginning to really open up big time. All right, back now to Brad Steiger. Brad, do you know the name Terence McKenna?
@@ -1499,7 +1499,7 @@ Okay, thank you.
 [02:15:46] Art Bell:  
 And we'll take this up after the bottom of the hour break, which is now rapidly approaching. From the high desert, where summer has still not yet arrived, such a weird weather year. This is Coast to Coast
 
-[02:16:29] Ross Mitchell:  
+[02:16:29] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:17:37] Art Bell:  
