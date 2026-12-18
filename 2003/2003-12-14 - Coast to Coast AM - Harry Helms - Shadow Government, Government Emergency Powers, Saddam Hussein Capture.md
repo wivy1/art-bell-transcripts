@@ -80,7 +80,7 @@ Semi-secretly, he was semi-public about it.
 I see.
 
 [00:08:42] Caller 2 (Michael):  
-And my information comes from somebody whom you have interviewed a lot, whom you're very familiar with, and that is Richard Hoagland.
+And my information comes from somebody whom you have interviewed a lot and whom you're very familiar with, and that is Richard Hoagland.
 
 [00:08:49] Art Bell:  
 Richard Hoagland.
@@ -1013,7 +1013,7 @@ I could see, for example, authorizing low power stations, say no more than 50 wa
 I've been- Harry, I've been an advocate of this for I don't know how long. Some low powered now. Now low power radio and low power television. Actually, low power radio and low power television were both proposed and to some degree were passed, but large lobbyists kind of squashed the low power radio business. So it's groups, you know, churches and that sort of thing, which is fine, but nothing for individuals, really, right?
 
 [00:57:02] Harry Helms:  
-That's true. The low power FM initiative a few years ago was indeed adopted by FCC, but the technical standards FCC imposed on these stations basically put just the administrative overhead of complying with the technical standards beyond the reach of the average person. It takes, as you said, some sort of church-based or community-based broadcaster to be able to afford a low power FM station.
+That's true. The low power FM initiative a few years ago was indeed adopted by FCC, but the technical standards the FCC imposed on these stations basically put just the administrative overhead of complying with the technical standards beyond the reach of the average person. It takes, as you said, some sort of church-based or community-based broadcaster to be able to afford a low power FM station.
 
 [00:57:29] Art Bell:  
 Do you think that the now, of course, go back, Harry, to when the Federal Communications Commission took the 11-meter band away from the hams and they gave it to the CBers? A gigantic, incredible, monstrous mistake in every way you can imagine. I mean, 27 megahertz is not a local communications frequency most of the time. It's skip. It's a mess. It's become just a sort of a bad land of people who are now encroaching on the 10-meter ham band. I mean, it's a disaster up there. And I've got CB because it'll save your butt on the road. But it was a disaster. It could have been put up in VHF or somewhere else. So, what do you think about that? I mean, you know, when you're proposing a little space above the broadcast band, is that going to turn into another CB band?
