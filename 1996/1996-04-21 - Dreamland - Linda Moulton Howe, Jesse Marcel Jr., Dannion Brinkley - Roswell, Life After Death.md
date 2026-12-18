@@ -56,7 +56,7 @@ Is more like a dull aluminum finish. It it wasn't really reflective, you know. I
 Okay. And when could you describe again? Were you looking or handling both pieces that appear to be torn, as well as those little tiny eye beams? And could you describe them again?
 
 [00:11:09] Jesse Marcel Jr.:  
-Well, you know, again, the the metal, the foil-like ribbon was just exactly that. It looked like pieces of of a type of metal foil, very thin and very light. I did not try to bend it, stress it like other people had all I'd heard later that people had, but I did not do that myself. And there's a lot of that all, a lot of that kind of debris. And of course the the eye beam, or what I would call a beam, you know, that's my memory now that it was an eye beam, but it was a beam that had some writing on the inside surface of it.
+Well, you know, again, the the metal, the foil-like ribbon was just exactly that. It looked like pieces of of a type of metal foil, very thin and very light. I did not try to bend it, stress it like other people had all I'd heard later that people had, but I did not do that myself. And there's a lot of that all, a lot of that kind of debris. And of course the the I-beam, or what I would call a I-beam, you know, that's my memory now that it was an I-beam, but it was a beam that had some writing on the inside surface of it.
 
 [00:11:42] Linda Moulton Howe:  
 And it was about how wide the beam?
@@ -79,10 +79,10 @@ Not coppery.
 [00:12:07] Linda Moulton Howe:  
 Okay.
 
-And so, from your memory of what your dad brought home that night, there was nothing that had a copper in silver mix.
+And so, from your memory of what your dad brought home that night, there was nothing that had a copper and silver mix.
 
 [00:12:17] Jesse Marcel Jr.:  
-Nothing I remember. Of course, it was under kitchen lights, and you know, just a regular incandescent light. But I don't recall any coppery type tones to it. In terms
+Not that I remember. Of course, it was under kitchen lights, and you know, just a regular incandescent light. But I don't recall any coppery type tones to it. In terms
 
 [00:12:27] Linda Moulton Howe:  
 Of your father, or you, or anybody having having secretly kept any part of that over all these years, with all these pieces emerging, would you be willing to say now if you if you or your father kept any?
@@ -94,7 +94,7 @@ No, I didn't. We definitely did not keep it because we kept. So when we finished
 In terms of remembering any discussion by your father about whether or not he learned of any laboratory results.
 
 [00:13:08] Jesse Marcel Jr.:  
-He never confided that with me. The one thing that we did do shortly before he died, maybe a couple years, year or two before he died, was to kind of compare our mental notes on this thing as to what it looked like, the color of writing in the eye beam or the beam, whatever, and the description of the metal foil. We notes with that, and we both recall the same.
+He never confided that with me. The one thing that we did do shortly before he died, maybe a couple years, year or two before he died, was to kind of compare our mental notes on this thing as to what it looked like, the color of writing in the eye beam or the beam, whatever, and the description of the metal foil. We compared notes with that, and we both recall the same.
 
 [00:13:34] Linda Moulton Howe:  
 Since there is now what appears to be, anyway, testimony emerging that would say that there were a number of crash sites in different localities, and even confusion now about whether there was a crash site between Corona and Roswell, or a crash site that was further toward the Capulin Mountain. Do you know if you're right now? Could you say whether your father ever defined the latitude and longitude where he was?
@@ -115,7 +115,7 @@ All right. Well, this will be very interesting, and depending upon his response,
 Yes, this could have been sent to me for any reason, Linda. You and I certainly know that it could be as false as a three dollar bill. I know that, or it could be the real thing. I mean, it's as Max down in New Mexico says: it's either trash or treasure.
 
 [00:15:39] Linda Moulton Howe:  
-Yep, and we got to keep trying to push with some facts to find out, and so we will see how this goes, and I will make sure I get the photographs to him on yours.
+Yep, and we got to keep trying to push with some facts to find out, and so we will see how this goes, and I will make sure I get the photograph to him on yours.
 
 [00:15:51] Art Bell:  
 And by the way, if you want information on Linda's materials, we'll tell you how to get that by phone. But she has a section on my web page now, and you'll see a shiny-faced, easy to look at Linda Moulton Howe standing right in the middle of a a field that has experienced that. That was. Can you tell us, by the way, what field was that? Was in England somewhere? Wasn't it?
@@ -124,7 +124,7 @@ And by the way, if you want information on Linda's materials, we'll tell you how
 Yes, and if people misunderstood last week, I meant that I was standing inside of, and I will be sending some photographs so people can see what this magnificent formation looked like from the air, also and on the ground. But I'm standing inside what to me is the most beautiful formation that I've ever seen at Churhill, which is not too far from Avebury, that many people have visited or have heard about. One of the oldest and most mysterious cities in that part of Wiltshire, and that particular formation is also where Doctor W. C. Levengood, the biologist in Michigan, found some very interesting effects in the plants, and has done a paper about a very odd magnetic glaze that was found on some other wheat, not in exactly that same crop circle, but about a mile or three quarters of a mile further away, at approximately that same time. So something very unusual happened in that Churchill area that summer of ninety three when I was there investigating.
 
 [00:17:20] Art Bell:  
-All right, I'm sure everybody would love to see the entire crop circle. So if you can get that photo, Keith will get it up on your page.
+All right, I'm sure everybody would love to see the entire crop circle. So if you can get that photo, Keith, we'll get it up on your page.
 
 [00:17:25] Linda Moulton Howe:  
 I will.
@@ -195,7 +195,7 @@ He covers a broad range of subjects, and he he's very conservative, very straigh
 Checks in the mail.
 
 [00:24:54] Dannion Brinkley:  
-Well, still true, Archie. Thank you. You're one of the best. But I'm just a typical everyday guy from South Carolina who, in 1975, spent the early part of his life as a basically as a complete jerk who had no interest in metaphysics or spiritual things, religion, or any of that kind of business. And then I never would have thought about it. To one afternoon in September, I was talking on the telephone, and just like anyone would talk on the telephone, I heard a little thunder, and I decided to get off of the phone. And all of a sudden, lightning struck the phone line. It came down the phone line. It hit me in the neck. It went down my spine. It welded nails to the heels of my shoes to the nails in the floor. Throws me in the air, suspends me in the air, and slams me back down.
+Well, it's still true, Art. Thank you. You're one of the best. But I'm just a typical everyday guy from South Carolina who, in 1975, spent the early part of his life as a basically as a complete jerk who had no interest in metaphysics or spiritual things, religion, or any of that kind of business. And then I never would have thought about it. To one afternoon in September, I was talking on the telephone, and just like anyone would talk on the telephone, I heard a little thunder, and I decided to get off of the phone. And all of a sudden, lightning struck the phone line. It came down the phone line. It hit me in the neck. It went down my spine. It welded nails to the heels of my shoes to the nails in the floor. Throws me in the air, suspends me in the air, and slams me back down.
 
 [00:25:36] Art Bell:  
 It welded your shoes to the floor.
@@ -337,7 +337,7 @@ Have you, Dannion? Have you ever heard from your old bosses? I'm sure they've he
 Yeah, well, you know, I never push it to the point where I expose something that you know I change things just slightly. Would would cause them discomfort?
 
 [00:36:27] Dannion Brinkley:  
-Yeah, absolutely. Because first you take oaths of silence, and second, the government works in very strange and mysterious ways when they want you not to talk. My problem is this: I'm never betraying anything. You know, I don't want to live in that world. The war I fight now is for the quality of the final days of who are leaving this world. The war I fight now is that that no one dies alone in this country, and I've recruited thousands and thousands of hospice volunteers, and I do lectures and seminars on that. And I believe that the war that I'm fighting now, that no one dies alone in this country, and the quality of lives that we have families that are able to commit closure, because we're caught up in a situation where everybody's so afraid of death because of institutions, governments, and religions just lying, that you become so frightened that you will do anything in the world to keep that loved one alive one more day. Whereas that you're doing such an injustice, and as all these years have passed, and all the people who've done research on the near death experience, they never seem to really commit to it really matters in the quality of life in the final days.
+Yeah, absolutely. Because first you take oaths of silence, and second, the government works in very strange and mysterious ways when they want you not to talk. My problem is this: I'm never betraying anything. You know, I don't want to live in that world. The war I fight now is for the quality of the final days of those people who are leaving this world. The war I fight now is that that no one dies alone in this country, and I've recruited thousands and thousands of hospice volunteers, and I do lectures and seminars on that. And I believe that the war that I'm fighting now, that no one dies alone in this country, and the quality of lives that we have families that are able to commit closure, because we're caught up in a situation where everybody's so afraid of death because of institutions, governments, and religions just lying, that you become so frightened that you will do anything in the world to keep that loved one alive one more day. Whereas that you're doing such an injustice, and as all these years have passed, and all the people who've done research on the near death experience, they never seem to really commit to it really matters in the quality of life in the final days.
 
 [00:37:34] Art Bell:  
 Quick, quick answer. Near death experience. You were there twice. Does a person or a soul or an entity or a light have a choice about coming back? Can you say I want to go back or forget that? Leave the body. I'm out of here. A
@@ -669,7 +669,7 @@ The American Native has had a long held belief that Earth is almost a living ent
 It is. Now that's panentology. You know, the next thing a bunch of fundamentalists will call you up and threaten you, but please give them my address when they do call you.
 
 [01:08:50] Art Bell:  
-Oh, oh, we better get back to that, Dannion. If they want an autograph, that's quite a. That's a real. I autograph books. I know how tough it is. That's quite an Of
+Oh, oh, we better get back to that, Dannion. If they want an autograph, that's quite a. That's a real. I autograph books. I know how tough it is. That's quite an offer.
 
 [01:09:00] Dannion Brinkley:  
 I have a chance to take the hardback and offer it like if you send me thirteen dollars and fifty cents, I'll pay the postage and I'll sign whoever you want me to sign to it and have a hardback copy, which they don't exist anymore. I got all the rest of them there were, and it was my way of trying to cut the price and give people a personal way to have the book and in a simple way, just as one guy. And my name's Damien Brinkley. That's Post Office Box nineteen nineteen Aiken, A I K E N, South Carolina.
@@ -735,7 +735,7 @@ There was Dannion. There was something called the Brookings Report. You know abo
 Oh yeah.
 
 [01:15:40] Art Bell:  
-Yes. Well, the Brookings Report suggested be horrible that if
+Yes. Well, the Brookings Report suggested that it would be horrible that if
 
 [01:15:47] Dannion Brinkley:  
 Religion would collapse, governments would collapse.
