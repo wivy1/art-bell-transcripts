@@ -145,7 +145,7 @@ Right. And the Air Force, but the next day, Secretary of Defense Perry announced
 [00:20:59] Art Bell:  
 Of course, the standard. Chris, hold on. We're at the bottom of the hour. We'll be right back. My guest is Chris Ruddy. The evidence, pictorial evidence, is on my website right now. `www.artbell.com`. Just scroll on down till you see Chris Ruddy's name and click on that. It is graphic. I warn you. Stay right there.
 
-[00:21:44] Ross Mitchell:  
+[00:21:44] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wild Card Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:22:37] Art Bell:  
