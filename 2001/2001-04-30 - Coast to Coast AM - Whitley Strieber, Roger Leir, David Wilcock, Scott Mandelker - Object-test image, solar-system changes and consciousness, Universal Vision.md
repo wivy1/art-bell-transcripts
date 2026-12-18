@@ -1493,7 +1493,7 @@ The quickening of form we see in this increased energetic phenomenon within the 
 But, Doctor, both of these things- the physical that David has talked about and the metaphysical that you're talking about- really, it's the same force.
 
 [01:48:34] Scott Mandelker:  
-Exactly, it's the same thing. Now, when we talk about dating, you asked David the question, you know, "Can we extrapolate a projected date to this great kind of transformation or any kind of singular discontinuous event?" When we look at prophecy and when we look at modern sources, in my awareness, there are not so many sources speaking of a date. The Mayans, however, did talk about the date or the Mayan calendar called the Tzolkin can be understood as projecting the end of this world cycle at the winter solstice of the year 2012. Now, which is very interesting.
+Exactly, it's the same thing. Now, when we talk about dating, you asked David the question, you know, "Can we extrapolate a projected date to this great kind of transformation or any kind of singular discontinuous event?" When we look at prophecy and when we look at modern sources, in my awareness, there are not so many sources speaking of a date. The Mayans, however, did talk about the date or the Mayan calendar called the Tzolk'in can be understood as projecting the end of this world cycle at the winter solstice of the year 2012. Now, which is very interesting.
 
 [01:49:21] Art Bell:  
 Yes, well, it's the end of the Mayan calendar, and-
