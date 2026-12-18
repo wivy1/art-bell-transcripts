@@ -363,7 +363,7 @@ And yeah, definitely. And like, that's one of the things. See, I thought it was 
 I would so love to do that, Albert. I really want to fly. I really want to fly, and if that's the only way I can fly, I'll take it.
 
 [00:25:43] Albert Taylor:  
-Desire is 90% of it, Art. It seems like you have one after I talk to you. So you never know what might happen tonight. If you get relaxed enough and the life is going really well for you, that's- that can open the door right there.
+Desire is 90% of it, Art. It seems like you have one after I talk to you. So you never know what might happen tonight. If you get relaxed enough and your life is going really well for you, that's- that can open the door right there.
 
 [00:25:59] Art Bell:  
 So there's and here's another thing that people don't understand. Just before we proceed, your background is in the hard sciences. What was your background before you did this?
