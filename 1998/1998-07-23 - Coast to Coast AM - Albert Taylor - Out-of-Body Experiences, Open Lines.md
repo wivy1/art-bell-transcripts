@@ -1219,7 +1219,7 @@ That may very well be too.
 [01:36:40] Art Bell:  
 Because when I had mine, I wasn't even. Oh my God, we're having lightning! Albert, hold on! We're at the bottom of the hour. Wild times tonight. I'm telling you, it's quite a show going on here in Nevada, Southern Nevada. I'm Art Bell, and this is Coast to Coast
 
-[01:37:36] Ross Mitchell:  
+[01:37:36] Ross Mitchell (recording):  
 Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. Now, here again is Art.
 
 [01:37:49] Art Bell:  
@@ -2713,7 +2713,7 @@ Great.
 [02:57:21] Art Bell:  
 All right. We'll see. Wait a minute. First of all, I don't know that God and the devil and so on are those numbers, so I wouldn't endeavor to know what would occupy the lower numbers. But we're probably zeros. You know, all of us walking around down here, zeros. We'll be right back. I know a couple of minuses too. I think I know a minus two and maybe a minus three and a one minus four.
 
-[02:58:36] Ross Mitchell:  
+[02:58:36] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:59:56] Art Bell:  
