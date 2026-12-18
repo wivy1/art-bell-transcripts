@@ -158,7 +158,7 @@ My email, `earthfiles@earthfiles.com`, and the website is `earthfiles.com`.
 And your fax number?
 
 [00:20:28] Linda Moulton Howe:  
-215-491-9842. And this new book, "Mysterious Lights in Crop Circles," the first printing pretty much sold out, and the second printing is to be out in the end of March. And it would be fun to do a long show with you to talk about it.
+215-491-9842. And this new book, "Mysterious Lights and Crop Circles," the first printing pretty much sold out, and the second printing is to be out in the end of March. And it would be fun to do a long show with you to talk about it.
 
 [00:20:47] Art Bell:  
 Linda, you just told me about it, and you're telling me it's already sold out.
@@ -1952,7 +1952,7 @@ Tell me about it. I, you know, when you get a moment, an opportunity, look at th
 Well, well, Art, I was gonna, I tried like heck to call you during your prediction night, and I just couldn't get through. The lines are jammed. Yes, but my prediction is that this is going to be the year of the big one in California. Okay, and it has to do with the alignment of the planets and astrology. It has to do with if you remember, Mount St. Helens went off in 1980, and then there was the big El Nino, and then there was after that there was the Vesuvius or at Mount Etna and the Pinatubo and all those other things. Yes, that was a seven planet alignment. In fact, in the seventies, there was a book written called "The Jupiter Effect," and the guys were scoffed at by the so-called scientific community because they were basing it on astrology.
 
 [03:22:45] Art Bell:  
-Okay, well, you're kind of drifting away from the topic we're on, sir.
+Okay, well, you're kind of drifting away from the topic we're on tonight.
 
 [03:22:47] Caller 15 (Chris):  
 Okay, the topic. Yeah, I'm just saying that based on that, there's we're in a nine planet alignment now, and it's probably going to be this year would be the year that California is going to be shaken up quite a bit. The reason I called though is not about that. Yeah, you're right. We've kind of drifted off, and you mentioned earthquakes and shaking and all that in the volcano. I've been MRI'd ten years ago, and you mentioned having been MRI'd yourself. Yes. Oh, I went into this thing, and it's extremely claustrophobic, as you know.
