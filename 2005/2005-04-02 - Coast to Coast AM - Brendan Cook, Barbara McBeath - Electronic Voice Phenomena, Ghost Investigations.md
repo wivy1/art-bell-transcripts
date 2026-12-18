@@ -1074,7 +1074,7 @@ All right, there you got it. My guests are Brendan Cook and Barbara McBeath, two
 [01:27:25] Fleetwood Mac (recording):  
 To the wind blow, watch the sunrise. Run in the shadows, damn your love, damn your lies. And if you
 
-[01:27:45] Unknown Speaker 7:  
+[01:27:45] Blue Öyster Cult (recording):  
 But now they're gone. Romeo and Juliet
 
 [01:28:59] Ross Mitchell (recording):  
@@ -1086,7 +1086,7 @@ This piece of bumper music fits in so well with so much of what I do, including 
 [01:30:24] Barbara McBeath (recording):  
 But he was by himself when he got that voice. He wasn't in that room.
 
-[01:30:32] Unknown Speaker 8 (recording):  
+[01:30:32] Unknown Speaker 7 (recording):  
 What's the witcher? What's the witcher? What's the witcher?
 
 [01:30:43] Art Bell:  
@@ -1236,7 +1236,7 @@ Can you tell what's being said?
 [01:37:23] Brendan Cook:  
 I cannot speak Gaelic whatsoever.
 
-[01:37:26] Unknown Speaker 9:  
+[01:37:26] Unknown Speaker 8:  
 Oh,
 
 [01:37:27] Barbara McBeath:  
@@ -1680,7 +1680,7 @@ Good morning, everybody. Some songs just have so much power in them, don't they?
 [02:14:41] Unknown Speaker 5:  
 Yeah,
 
-[02:14:42] Unknown Speaker 10:  
+[02:14:42] Unknown Speaker 9:  
 Yeah,
 
 [02:14:42] Art Bell:  
@@ -1866,7 +1866,7 @@ Please come and talk with us.
 [02:24:10] Unknown Speaker 5 (recording):  
 Be careful. Be careful. Be careful.
 
-[02:24:13] Unknown Speaker 11:  
+[02:24:13] Unknown Speaker 10:  
 Again.
 
 [02:24:19] Barbara McBeath (recording):  
@@ -2022,21 +2022,21 @@ Hello.
 [02:30:21] Brendan Cook (recording):  
 Okay.
 
-[02:30:21] Unknown Speaker 12 (recording):  
+[02:30:21] Unknown Speaker 11 (recording):  
 I'm working.
 
-[02:30:22] Unknown Speaker 12 (recording):  
+[02:30:22] Unknown Speaker 11 (recording):  
 Uh huh.
 
 [02:30:22] Brendan Cook (recording):  
 Thank you.
 
-[02:30:23] Unknown Speaker 12 (recording):  
+[02:30:23] Unknown Speaker 11 (recording):  
 Huh.
 
 I'm working.
 
-[02:30:25] Unknown Speaker 12 (recording):  
+[02:30:25] Unknown Speaker 11 (recording):  
 I'm working.
 
 [02:30:29] Art Bell:  
@@ -2063,7 +2063,7 @@ Hello.
 [02:30:42] Brendan Cook (recording):  
 Okay.
 
-[02:30:43] Unknown Speaker 12 (recording):  
+[02:30:43] Unknown Speaker 11 (recording):  
 I'm working.
 
 [02:30:46] Brendan Cook (recording):  
