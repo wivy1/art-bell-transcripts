@@ -463,7 +463,7 @@ Okay.
 [00:42:47] Art Bell:  
 All right, Sir Charles Shults is my guest, and he's a good guy. I think we'll keep him around a little bit, and we'll reread this bio when I get back. He's done a lot. We need to talk about some of it, so we will.
 
-[00:44:17] Ross Mitchell:  
+[00:44:17] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:22] Art Bell:  
