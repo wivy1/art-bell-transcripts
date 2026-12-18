@@ -190,7 +190,7 @@ The loss of my dog. I had had this dog for five years.
 [00:23:41] Art Bell:  
 Trust me, I know. I lost one the same way. Well, not the same way, but I lost one. Doctor, hold on. Doctor Jonathan Reed is here. He's the one you're listening to, along with Robert Raith, who is documenting all of this. And there is a lot of documentation for- beginning with the photographs on my website right now at `www.artbell.com`, rescanned, higher res. Go take a look, and in a moment I've got some audio from the videotape, and you're about to hear it.
 
-[00:24:23] Unknown Speaker 1:  
+[00:24:23] KOMO news intro:  
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station, and the home of the Huskies.
 
 [00:24:34] Jeff French:  
@@ -1348,7 +1348,7 @@ Yes, I have.
 [01:51:06] Art Bell:  
 All right, we're at the top of the hour, so everybody hold on. We'll come back. I definitely want to hear about that. Dr. Reed has been threatened. Well, as he said, we've only heard about a fifth of what actually occurred. You're listening to the account of Dr. Jonathan Reed and Robert Raith, who documented it and is writing a book about it. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:53:42] Unknown Speaker 1:  
+[01:53:42] KOMO news intro:  
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic and weather station, and the home of the Huskies.
 
 [01:53:50] Dorothy McIntyre:  
@@ -2341,7 +2341,7 @@ Now Coast to Coast with Art Bell on KOMO News Talk 1000.
 [02:59:20] Ross Mitchell:  
 Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
-[03:04:20] Unknown Speaker 1:  
+[03:04:20] KOMO news intro:  
 From KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station, and the home of the Huskies.
 
 [03:04:29] Dorothy McIntyre:  
@@ -3464,13 +3464,13 @@ Right, not the solar wind, the solar radiation pressure. Actually, the solar win
 [04:31:30] Art Bell:  
 All right, we're going to have to hold it right there, and we'll be right back. This is Coast to Coast AM. I'm Art Bell with Linda Moulton Howe. So she's not going to hit us.
 
-[04:31:42] Unknown Speaker 1:  
+[04:31:42] KOMO news intro:  
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station, and the home of the Huskies.
 
 [04:31:58] Tom Daniel:  
 KOMO News Time is 3:29. Good morning, Tom Daniel here with the top local stories. The Makah Tribe and the Sea Shepherd Society will meet today to try and bring some calm to the storm of acrimony that surrounds the tribe's upcoming whale hunt. They'll gather at the Neah Bay Coast Guard Station for a lunch meeting. The anti-whaling group withdrew at least one of the ships that's been at Neah Bay since the end of September, awaiting to harass tribal hunters. And a Washington State Patrol trooper was seriously injured late last night after a rollover accident at 277th North of Auburn. Trooper Anthony Whitney's car was the only one involved. Crews had to use the jaws of life and cutting tools to free him. Apparently, he was racing to help another officer when his when a vehicle failed to yield to his flashing lights. His car then went out of control and rolled over. And America Online and Netscape could be joining forces in the web war with Microsoft today. The companies might announce a plan a buyout rather by AOL that would see the online firm distributing Netscape's web browser instead of Microsoft's Explorer. And a secretive trade of whales was carried out this weekend by the Point Defiance Zoo and SeaWorld of San Diego. 16-year-old Sikku, a female beluga whale, was sent to San Diego for two juvenile males, Beethoven and Turner. It's all part of a breeding program for whales in which facilities around the country are participating. The secrecy was in effect to thwart animal rights protesters. Once again, this reminder: we've got that hydraulic fluid spill downtown. Avoid that area if at all you can. If you can at all, that's around Second Avenue downtown, around Madison. Currently, downtown Seattle is partly cloudy and 40 at KOMO News Talk 1000.
 
-[04:36:50] Unknown Speaker 1:  
+[04:36:50] KOMO station disclaimer:  
 The opinions expressed by the participants of this show do not constitute station editorials. They do not necessarily reflect the opinions of the staff, advertisers, management, or ownership of KOMO Radio. Nor are the views restricted in any way.
 
 [04:37:47] Ross Mitchell:  
