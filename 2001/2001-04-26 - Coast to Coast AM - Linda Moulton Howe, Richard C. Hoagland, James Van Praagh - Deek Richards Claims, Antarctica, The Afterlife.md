@@ -119,7 +119,7 @@ No sound, no nothing. It-
 How big do you think this was?
 
 [00:09:46] Sergio Arellano (recording):  
-Well, based on what we all decided that it was, it was about the average size of one of our barracks. Our barracks were five stories high and maybe about a couple of hundred feet long.
+Well, based on what we all decided that it was, it was about the average size of one of our barracks. Our barracks were five stories high and maybe about, maybe about a couple of hundred feet long.
 
 [00:10:05] Linda Moulton Howe (recording):  
 So this is pretty big.
@@ -191,7 +191,7 @@ Well, we were all sure that because the commander also witnessed it, we're sure 
 Meaning that it was just, quote-unquote, "space debris."
 
 [00:17:08] Sergio Arellano (recording):  
-Yes, that it was space debris, and that's the end of the story. And after that, nobody really mentioned it. You know, being in the military, you keep on harping on something, then, you know, all of a sudden doors start closing on you.
+Yes, that it was space debris, and that's the end of the story. And after that, nobody really mentioned it because, you know, being in the military, you keep on harping on something, then, you know, all of a sudden doors start closing on you.
 
 [00:17:22] Linda Moulton Howe (recording):  
 Well, you knew, all of you- and that's a lot of guys, that was at least 1,500, 1,600 right there at Mannheim- that this was some kind of a cover-up, right?
@@ -227,7 +227,7 @@ Good evening, Art.
 Good evening. So Kent again.
 
 [00:25:18] Richard C. Hoagland:  
-Ah, Kent again. Well, you know, Mr. Disinformation, this is a pattern. When there is something going on real, Kent pops up to try to lead us in the other direction. It's like what I used to call the Mockingbird Syndrome. Before I got into space and before I got into, you know, astrophysics and all that, I was interested in ornithology. So I know something about bird behavior, and mockingbirds and catbirds are two species that, when something threatens the nest, the mother mockingbird or catbird will throw itself on the lawn. Let's say it's a cat, right? And flutter and pretend that it's got a broken wing, and all this poor thing is just- and it's always just out of reach of the cat. And when it gets the cat far enough away from the nest, suddenly the wing is back, and it flies away, and the cat goes, "What? What happened?" And that's what Kent is. He's our mockingbird on the lawn.
+Ah, Kent again. Well, you know, Mr. Disinformation, this is a pattern. When there is something going on real, Kent pops up to try to lead us in the other direction. It's like what I used to call the Mockingbird Syndrome. Before I got into space and before I got into, you know, astrophysics and all that, I was interested in ornithology. So I know something about bird behavior, and mockingbirds and catbirds are two species that, when something threatens the nest, the mother mockingbird or catbird will throw itself on the lawn. Let's say it's a cat, right? And flutter and pretend that it's got a broken wing, and, oh, this poor thing is just- and it's always just out of reach of the cat. And when it gets the cat far enough away from the nest, suddenly the wing is back, and it flies away, and the cat goes, "What? What happened?" And that's what Kent is. He's our mockingbird on the lawn.
 
 [00:26:07] Art Bell:  
 Fluttering on the lawn. Yeah, very, very, very interesting. The way this came down was really interesting, and there's behind-the-scenes stuff that we can't talk about. Anyway, listen, on to the Antarctic.
