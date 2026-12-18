@@ -2344,7 +2344,7 @@ Yes.
 And he's told me this, and he has. Oh, I think it was before Perot, he was saying about jobs starting to leave. So actually, I voted for Perot.
 
 [02:20:04] Art Bell:  
-Well, don't you think it's going to be a campaign issue? I mean, you know, Kerry.
+Well, don't you think it's going to be a campaign issue? I mean, you know, Kerry's going to be aware of it.
 
 [02:20:07] Caller 34:  
 It is a campaign issue, but there's nobody going to work for it. Bush keeps signing NAFTA, and Kerry voted for NAFTA. Who is running to change the job market? And he also said that the then after this happens, then we can start working toward peace in the world.
