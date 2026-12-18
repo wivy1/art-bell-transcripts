@@ -3,7 +3,7 @@
 **Host:** Art Bell  
 **Topics:** Ghost to Ghost 1997, Ghost Stories  
 
-[00:00:00] Announcer:  
+[00:00:00] CBC call-in liner:  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:01:27] Art Bell:  
@@ -522,7 +522,7 @@ The babies will be delivered in one area, and will probably have their initial s
 [00:59:29] Heather Fraley:  
 Septuplets haven't been born in the United States for 12 years. Scientists have voted to keep saccharin on the list of substances likely to cause cancer. The subcommittee of the National Toxicology Program's Board of Scientific Counselors decided saccharin should remain on the government's list. The Calorie Control Council and Diet Group expressed disappointment in the decision. This is Heather Fraley on the USA Network.
 
-[01:00:00] Announcer:  
+[01:00:00] CBC call-in liner:  
 Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:01:27] Ross Mitchell (recording):  
@@ -1776,7 +1776,7 @@ The closeness of the vote indicated that this is not a clear-cut case. The evide
 [02:59:36] Heather Fraley:  
 The subcommittee of the National Toxicology Program's Board of Scientific Counselors voted four to three to keep saccharin on the government's list. Under fire for opposing a global landmine ban, the U.S. has announced a plan to raise up to a billion dollars annually to clear landmines. This is Heather Fraley on the USA Radio Network.
 
-[03:00:07] Announcer:  
+[03:00:07] CBC call-in liner:  
 To Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [03:01:27] Ross Mitchell (recording):  
@@ -2403,7 +2403,7 @@ U.S. District Judge Susan Webber Wright made the ruling, saying the publicity su
 [03:59:35] Heather Fraley:  
 The FBI is investigating the possible criminal violations by California law enforcement agents who smeared pepper spray into the eyes of environmental protesters. The protesters had chained themselves together to protest the possible destruction of an old growth stand of redwood trees. This is Heather Fraley on the USA Radio Network.
 
-[04:00:06] Announcer:  
+[04:00:06] CBC call-in liner:  
 To Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [04:01:34] Ross Mitchell (recording):  
