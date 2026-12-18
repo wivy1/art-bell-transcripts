@@ -193,7 +193,7 @@ Play in smaller tournaments. Keep track. Keep cranking at it. I mean, it took me
 Was there any light bulb that went on for you as you kept playing and playing and playing, even online? Was there some style or a moment you reached where you knew that you could do this?
 
 [00:18:45] Chris Moneymaker:  
-Funny is the time it hit the light bulb for me was actually I had never won a tournament. I was playing online. It was probably seven months before I went to the World Series. I was playing in a tournament, and me and my buddy have exactly different styles. He was so much more aggressive than I was at the table. I was more conservative, and I played half the tournament, built a pretty good, sizable chip lead in this one specific tournament, and then I got tired of playing. I let him come on and finish it on my account. And I watched him play, and he was just playing like a Gus Hansen type style, and he ended up winning the tournament. So I started using that style more later in the tournament, and I started winning some tournaments and finishing in the money a lot more often.
+What's funny is the time it hit the light bulb for me was actually I had never won a tournament. I was playing online. It was probably seven months before I went to the World Series. I was playing in a tournament, and me and my buddy have exactly different styles. He was so much more aggressive than I was at the table. I was more conservative, and I played half the tournament, built a pretty good, sizable chip lead in this one specific tournament, and then I got tired of playing. I let him come on and finish it on my account. And I watched him play, and he was just playing like a Gus Hansen type style, and he ended up winning the tournament. So I started using that style more later in the tournament, and I started winning some tournaments and finishing in the money a lot more often.
 
 [00:19:25] Art Bell:  
 Who do you admire the most? You've mentioned I mentioned Gus, and then you've mentioned him several times. You look at Gus and admire him?
@@ -319,7 +319,7 @@ Not really. My fiance and my father both watch me when I play, but they watch me
 All right. How do you feel about at a poker table? Sometimes there will be one person who will just talk your ear off. I mean, you're trying to concentrate and do whatever you do, mentally, and some guy is just rattling away, talking about everything that happens at the table and a lot that doesn't. How do you feel about that?
 
 [00:29:26] Chris Moneymaker:  
-It depends on the game. If it's a lower game or not such a serious game, I'll sit there and I'll ride back with them. I like talking to people anyway. So I enjoy the conversation. But if it's a really big tournament or you know a really big cash game, I'll usually just sort of tune them out and, just stare at, you know, trying to pick up my tells and play the game. And most of the time, they get the hint that you're watching the game, and you know they usually go quiet.
+It depends on the game. If it's a lower game or not such a serious game, I'll sit there and I'll rattle back with them. I like talking to people anyway. So I enjoy the conversation. But if it's a really big tournament or you know a really big cash game, I'll usually just sort of tune them out and, just stare at, you know, trying to pick up my tells and play the game. And most of the time, they get the hint that you're watching the game, and you know they usually go quiet.
 
 [00:29:51] Art Bell:  
 Yeah. Do you ever talk to guys to, you know, ruin their concentration?
