@@ -1530,7 +1530,7 @@ Thanks a lot.
 [02:16:26] Art Bell:  
 Thank you very much for calling and take care. Yeah, there's a lot of controversy about the Raelian announcement, of course. And I'm sure time will tell. They claim, by the way, they have more eggs ready to go. That was not the only clone. There will be, or could be more. We'll have-
 
-[02:16:49] Unknown Speaker 1 (recording):  
+[02:16:49] Call-in liner (recording):  
 Area code 775-727-1222.
 
 [02:16:53] Art Bell:  
@@ -1776,7 +1776,7 @@ Hello.
 [02:30:52] Art Bell:  
 Hi there. Where are you, dear?
 
-[02:30:55] Unknown Speaker 1 (recording):  
+[02:30:55] Call-in liner (recording):  
 First-time callers, area code 775-727-1222.
 
 [02:31:00] Art Bell:  
@@ -1875,7 +1875,7 @@ Yeah, it doesn't have very far to go to do that, sir. Thank you very much. That 
 [02:36:51] AT&T Message Delivery (recording):  
 This is AT&T Message Delivery with a prepaid message from someone who tried to call you but couldn't reach you. You will be able to hear the message.
 
-[02:36:59] Unknown Speaker 2 (recording):  
+[02:36:59] Call-in liner (recording):  
 Do the wild thing at 775-727-1295.
 
 [02:37:04] Caller 34 (recording):  
@@ -1926,7 +1926,7 @@ CQ CQ, Kingdom of Nye.
 [02:38:12] Art Bell:  
 Yes, sir.
 
-[02:38:14] Unknown Speaker 3 (recording):  
+[02:38:14] Call-in liner (recording):  
 West of the Rockies, call toll-free 1-800-618-8255.
 
 [02:38:20] Art Bell:  
