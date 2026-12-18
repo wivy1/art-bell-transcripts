@@ -391,7 +391,7 @@ But after all, they were obviously Roman Catholics, so they certainly understood
 [00:53:25] Art Bell:  
 Oh, that's quite a story. All right, Brad, hold tight. It's the bottom of the hour. My guest is Brad's explanation of that NDE, that near death experience. Please, such similar stories. Is it evidence that adds up to something? I think so. I really think so, and we will continue to pursue it for exactly that reason. From the high desert, I'm Art Bell, and this, of course, is Coast to
 
-[00:54:20] Ross Mitchell:  
+[00:54:20] Ross Mitchell (recording):  
 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages.
 
 [00:54:31] Art Bell:  
