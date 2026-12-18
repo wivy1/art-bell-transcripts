@@ -1910,7 +1910,7 @@ All right, this one was recorded in that same train station. In fact, I think it
 Oh.
 
 [01:43:48] Brendan Cook:  
-And it keeps appearing, and this another child's voice comes in, says, "Was you scared? Not scared, but scared."
+And it keeps appearing, and this another child's voice comes in and says, "Was you scared? Not scared, but scared."
 
 [01:43:56] Art Bell:  
 Was you scared? All right, let's see. Yep, I hear it clearly. I hear it too clearly. Was you scared? Skiered. All right, we've got one last, and then I want to go to the phone lines. What is the last one? 30.
