@@ -802,7 +802,7 @@ Listen, I know her well. She's a beautiful woman. But Dreamland Interactive can 
 Okay,
 
 [00:39:05] Robert O. Dean:  
-And Ernie Green will provide people access to this CD ROM. So the information is there, Art. I'm not the only one is trying to put it out. I feel this is the most important issue in human history, and I think that people not only have a right to know, they have a need to know. And if we can get them halfway educated and get them halfway prepared, this shock is not going to be that serious.
+And Ernie Green will provide people access to this CD ROM. So the information is there, Art. I'm not the only one who's trying to put it out. I feel this is the most important issue in human history, and I think that people not only have a right to know, they have a need to know. And if we can get them halfway educated and get them halfway prepared, this shock is not going to be that serious.
 
 [00:39:29] Art Bell:  
 Oh yes, it is.
@@ -1044,7 +1044,7 @@ That's a good question. I've got a few ideas of my own, but
 Well, let's hear them.
 
 [00:55:38] Robert O. Dean:  
-Well, whether you think it's legend or myth, I think there's a lot of truth to the Magi group, the Majestic Twelve group. That's not what they call themselves now. The It doesn't matter. Are that they've got another handle now.
+Well, whether you think it's legend or myth, I think there's a lot of truth to the Magi group, the Majestic Twelve group. That's not what they call themselves now. The chances are that they've got another handle now.
 
 [00:55:53] Art Bell:  
 Yeah, it doesn't. It doesn't matter what they're called.
@@ -1182,7 +1182,7 @@ Oh yeah, there are.
 Too many gaps. You know, I mean, my guest last night shot a lot of good holes into that. At times, there are gaps. There are things that we don't understand about how we got here.
 
 [01:03:11] Robert O. Dean:  
-You know, even Darwin himself never really applied the evolution concept to the human species, and that's something that very few people know. He said that there was not enough evidence that he could really apply that theory and philosophy to the human race, and I think that's a good point. Listen, I got to do this one more time if you don't mind. I got to give you that toll free line, if I may, because people are interested. I think in what I've been saying, and I think they're interested in what I've tried to do.
+You know, even Darwin himself never really applied the evolution concept to the human species, and that's something that very few people know. He said that there was not enough evidence that he could really apply that theory and philosophy to the human race, and I think that's a good point. Listen, I've got to do this one more time if you don't mind. I got to give you that toll free line, if I may, because people are interested. I think in what I've been saying, and I think they're interested in what I've tried to do.
 
 [01:03:48] Art Bell:  
 No, no, that's fine. You go right ahead.
@@ -1922,7 +1922,7 @@ Dick in Hawaii wants to ask you a question. Hello, Dick.
 I've seen your video and it's very good. I was very impressed, and there's a point that you make on that you have not made on the program tonight, and it's something that I've experienced personally because I'm I've been trained as a remote viewer. I have seen things at a distance that the only way I could do this is if there's something more to us than our physical bodies. And a point that you make in your video is that we are essentially spiritual beings, and I'd like you to talk about that.
 
 [01:50:59] Art Bell:  
-All right, and so we'll show when we get back. But Dick, do me a favor. You're a health reporter. Look, I'm inundated with a pandemic of faxes and emails about this flu thing. I don't know what to make of it, heads or tails. People are telling me that things are going on that are not being reported nationally.
+All right, and so I'll show you when we get back. But Dick, do me a favor. You're a health reporter. Look, I'm inundated with a pandemic of faxes and emails about this flu thing. I don't know what to make of it, heads or tails. People are telling me that things are going on that are not being reported nationally.
 
 [01:51:21] Caller 5 (Dick):  
 Well, I saw it on CNN that they're swamped in Southern California. This was a few days after it was reported on your show.
@@ -2208,7 +2208,7 @@ I've got to cut you off again. That's contact. That is what the last caller was 
 
 But I'm going to keep reading these until I get some action on it. Hi, Art. I am a security officer at a large retirement community in Charlotte, North Carolina. In the past few weeks, every time we've transported one of our residents via 911 for medical reasons, the ambulance has been rerouted because our hospitals are full of flu patients. This is quite a situation that concerns many. Jeff in Charlotte. I'm telling you, I'm being inundated. It's a pandemic of faxes now. Maybe this is something that we ought not worry about, but I, I'm telling you, the size of the response I'm getting to this tells me that there is a story here that is not being fully told. I really can't say any more about that. I don't know about names and secret documents or any of the rest of it. But sure as hell, there's something going on here, folks, and I don't think we're being told the all of it. Not to mention what Robert O. Dean is telling us.
 
-By the way, I talked to Keith, and he said, "Yeah, yeah, we'll put it up." There was kind of a catch and a hesitancy to his voice, but he'll put it up. One time, not very long ago, we had a April Fool's joke, and we did a. Keith had a. It was just a. A joke. It was a page we put up. That was a. A joke, and it had a fake FBI seal on there, and the FBI called us up and said, "Take it down, or else." So, of course, we took it down. But it was parody; it was just a parody. It was after the Heaven's Gate thing, but they weren't kidding. So, I mean, you know, there's risks in life, and I'm willing to take one. So's Keith, I guess. So, if you ever decide you want to dump that stuff, go ahead. We'll put it up. Robert.
+By the way, I talked to Keith, and he said, "Yeah, yeah, we'll put it up." There was kind of a catch and a hesitancy to his voice, but he'll put it up. One time, not very long ago, we had an April Fool's joke, and we did a. Keith had a. It was just a. A joke. It was a page we put up. That was a. A joke, and it had a fake FBI seal on there, and the FBI called us up and said, "Take it down, or else." So, of course, we took it down. But it was parody; it was just a parody. It was after the Heaven's Gate thing, but they weren't kidding. So, I mean, you know, there's risks in life, and I'm willing to take one. So's Keith, I guess. So, if you ever decide you want to dump that stuff, go ahead. We'll put it up. Robert.
 
 [02:07:57] Robert O. Dean:  
 Well, you're going to be on my mailing list now.
