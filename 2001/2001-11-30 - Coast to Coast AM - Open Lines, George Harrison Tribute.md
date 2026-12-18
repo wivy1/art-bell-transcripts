@@ -1642,13 +1642,13 @@ Well, anyway, I guess my point was to just enlighten you a little bit on what ex
 Right?
 
 [01:47:59] Caller 24 (Kurt):  
-But they only showed him do the levitation once, and that is from the shot of the that you see on the show.
+But they only showed him do the levitation once. And that is from the shot that you see on the show.
 
 [01:48:06] Art Bell:  
 Okay,
 
 [01:48:07] Caller 24 (Kurt):  
-What it is the actual levitation he's doing does not look like that in person. They did an enhanced, rigged shot for the purpose of the show, and to this day, everyone kind of wonders why he did that.
+What it is, is the actual levitation he's doing does not look like that in person. They did an enhanced, rigged shot for the purpose of the show, and to this day, everyone kind of wonders why he did that.
 
 [01:48:19] Art Bell:  
 Well, okay, the only well, here's what I'd offer up. I had a caller a little while ago who said he was there and saw this when it happened, and he was ten feet away from the guy's legs.
@@ -1663,7 +1663,7 @@ Do it.
 I will do it.
 
 [01:48:44] Art Bell:  
-And if it's good, I'll put it up.
+Do it. And if it's good, I'll put it up.
 
 [01:48:46] Caller 24 (Kurt):  
 And you'll be able to see what it actually looks like from.
