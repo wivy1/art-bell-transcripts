@@ -44,7 +44,7 @@ And here, in his own voice, is Mr. Branco now with his reaction to the hoax alle
 Here we go.
 
 [00:07:58] Felipe Castelo Branco (recording):  
-Cool. In the place he's never done research there. This area is very, is an area of very difficult access. It's about 100 kilometers from Campo Grande. It's in the middle of nowhere, and we formed a UFO research association with all the people that have been traveling there and doing research there. We're beginning to gather all those people. You know, we're about 1,000 plus members. So we, let's say, we build up facilities there so that we can go there and stay in a house, have running water, and all the minimum facilities to do all the research and all the work there. Because otherwise, it will be impossible. So when Mr. Gevaerd alleges that Urandir charges fortunes for people who come and visit, that's a ridiculous accusation. If you come and see it for yourself, you're going to see that we have a very basic, let's say, we have very basic facilities there, minimum to be able to stay there for a few days and perform the research. We perform it for six years.
+Cool. In the place he's never done research there. This area is very, is an area of very difficult access. It's about 100 kilometers from Campo Grande. It's in the middle of nowhere, and we formed a UFO research association with all the people that have been traveling there and doing research there. We're beginning to gather all those people. You know, we're about 1,000 plus members. So we, let's say, we build up facilities there so that we can go there and stay in a house, have running water, and all the minimum facilities to do all the research and all the work there. Because otherwise, it will be impossible. So when Mr. Gevaerd alleges that Urandir charges fortunes for people who come and visit, that's a ridiculous accusation. If you come and see it for yourself, you're going to see that we have a very basic, let's say, we have very basic facilities there, minimum to be able to stay there for a few days and perform the research we've been performing for six years.
 
 [00:09:08] Linda Moulton Howe (recording):  
 Does Mr. Oliveira speak English?
@@ -98,7 +98,7 @@ Yeah.
 What were you doing that evening, and where were you, and what exactly happened leading up to these dramatic photographs?
 
 [00:12:43] Felipe Castelo Branco (recording):  
-He was in. I was arriving in the compound five minutes before this happened. I was arriving there because I had come to Campo Grande for- I had to do some stuff here. Then I came back again, and then when I was coming back, there was I could see this stones coming down from the sky. Stones. I was amazed. I stopped the car. Look, what's going on? What's going on? All these people were coming, running there, there, there. They were showing. They were pointing upwards, and I could hear my car. I was like, my car. What's going on? When I looked, you could see this stones, you know, falling. It looked as if it was raining stones. I picked up many of them, and all the other people that were coming, the other 27, they were collecting them the stones as well. They could see them falling. There's light there, and they could see them falling on the roofs, you know, and making the noise, crazy noise. They were like, my God, they all screaming. They were like, they were afraid. They were like, my God, what's going on here? The stones fell for like a few seconds, ten seconds maybe, fifteen seconds. But it was prior to his abduction because he was in his house, and I was arriving with my car, and the stones was falling. And then I drove up the driveway of his house, and we arrived there. We tried to open his bedroom. It was locked, and we broke in. And when we came inside, there was this strange ozone smell and a sour type of smell, you know, very strange.
+He was in. I was arriving in the compound five minutes before this happened. I was arriving there because I had come to Campo Grande for- I had to do some stuff here. Then I came back again, and then when I was coming back, there was I could see these stones coming down from the sky. Stones. I was amazed. I stopped the car. Look, what's going on? What's going on? All these people were coming, running there, there, there. They were showing. They were pointing upwards, and I could hear my car. I was like, my car. What's going on? When I looked, you could see this stones, you know, falling. It looked as if it was raining stones. I picked up many of them, and all the other people that were coming, the other 27, they were collecting them the stones as well. They could see them falling. There's light there, and they could see them falling on the roofs, you know, and making the noise, crazy noise. They were like, my God, they all screaming. They were like, they were afraid. They were like, my God, what's going on here? The stones fell for like a few seconds, ten seconds maybe, fifteen seconds. But it was prior to his abduction because he was in his house, and I was arriving with my car, and the stones was falling. And then I drove up the driveway of his house, and we arrived there. We tried to open his bedroom. It was locked, and we broke in. And when we came inside, there was this strange ozone smell and a sour type of smell, you know, very strange.
 
 [00:14:17] Linda Moulton Howe (recording):  
 And you're saying sour like vinegar?
@@ -407,7 +407,7 @@ Almost rules. In other words, only so much intervention is possible. Preventing 
 Well, I tell you, I am going to miss you so much, and that voice that cracks the night with the thunder. And Art, thank you for the time with you, and I hope that I can keep doing reports on Coast and Dreamland Online.
 
 [00:40:46] Art Bell:  
-Well, I'll be back if they invite me. I'll be back from time to time to fill in. All right. So perhaps again we meet on the air. Linda, good night.
+Well, I'll be back from time. If they invite me, I'll be back from time to time to fill in. All right. So perhaps again we meet on the air. Linda, good night.
 
 [00:40:53] Linda Moulton Howe:  
 Thank you. Merry Christmas.
@@ -485,7 +485,7 @@ He started the Atheistic Society.
 Yes.
 
 [00:48:54] Art Bell:  
-Has he really? I'll be dogged. Amazing.
+Has he really? I'll be doggone. Amazing.
 
 [00:48:59] Sylvia Browne:  
 Yeah, he's amazing.
@@ -1142,7 +1142,7 @@ Well, because you see, this is hell. It very goes very much along with Genesis. 
 Yeah, bad camping trip. Most of us, except for these few who seem to be trapped. I don't know what other right word there is for it.
 
 [01:40:05] Sylvia Browne:  
-Yeah, they are trapped. You're absolutely right. They're trapped in their own time warp. But if you stop and think about it, from all the billions of people that have lived and died, we make such a big to do about the people that are not, because of course it makes news. Because there you go with the survival research. But think about it: all the billions of people that have gone that have made it, they make a big to do about this small number of people. The majority of people make it, and even those people that don't. There was a famous case, very documented, of the lady in Brown. She was probably the most photographed ghost in history in England. And every day at 2:30, she came down the steps, and everybody photographed her. Well, one day she didn't come down, and everybody called and said, "What the hell happened?" I said, "Somebody got her. Somebody finally grabbed her and said, ' Look, kid, get over here.'"
+Yeah, they are trapped. You're absolutely right. They're trapped in their own time warp. But if you stop and think about it, from all the billions of people that have lived and died, we make such a big to do about the people that are not, because of course it makes news. Because there you go with the survival research. But think about it: all the billions of people that have gone that have made it, they make a big to do about this small number of people. The majority of people make it, and even those people that don't. There was a famous case, very documented, of the lady in Brown. She was probably the most photographed ghost in the history of England. And every day at 2:30, she came down the steps, and everybody photographed her. Well, one day she didn't come down, and everybody called and said, "What the hell happened?" I said, "Somebody got her. Somebody finally grabbed her and said, ' Look, kid, get over here.'"
 
 [01:40:58] Art Bell:  
 You believe Atlantis is coming back, don't you?
