@@ -667,7 +667,7 @@ Well, there was the footsteps being heard upstairs when no one was up there, and
 Great. And how did they get onto you?
 
 [00:59:31] Brendan Cook:  
-I believe they had seen us on a local newscast that was aired in Utah, and they had just emailed, and you know, we put them through the interview process that we do, and decided that it was something we wanted to look into. So we went down there. Did we? I can't remember if we went once or twice.
+I believe they had seen us on a local newscast that aired in Utah, and they had just emailed, and you know, we put them through the interview process that we do, and decided that it was something we wanted to look into. So we went down there. Did we? I can't remember if we went once or twice.
 
 [00:59:49] Barbara McBeath:  
 We did a follow-up. We usually do a preliminary and then a follow-up.
