@@ -2193,16 +2193,16 @@ I'm proud to report the Americans are patient. That we're entering into a danger
 [02:15:25] Sherry Preston:  
 I'm Sherry Preston, ABC News.
 
-[02:15:28] Unknown Speaker 3:  
+[02:15:28] Unknown Speaker 3 (recording):  
 Steve Kass and Rush Limbaugh back to back on WPRO. Steve Kass takes your calls mornings, following Paul Harvey at 8:35.
 
-[02:15:36] Steve Kass:  
+[02:15:36] Steve Kass (recording):  
 Are they doing some profiling? Sure they are. Last time I checked, everybody who was a terrorist has been of Arabic descent.
 
-[02:15:42] Unknown Speaker 3:  
+[02:15:42] Unknown Speaker 3 (recording):  
 And at noon, it's Megaland of the Free Dittos with Rush Limbaugh.
 
-[02:15:46] Rush Limbaugh:  
+[02:15:46] Rush Limbaugh (recording):  
 What's the Senate doing? Well, turns out the work of the American people has ground to a near standstill.
 
 [02:15:52] Unknown Speaker 3 (recording):  
