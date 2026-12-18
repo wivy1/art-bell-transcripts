@@ -663,7 +663,7 @@ Okay, thank you.
 [01:23:02] Art Bell:  
 Thank you. I had a horrible bang on my door last night, right in the middle of the interview with Brad Steiger, right at going into a break. As I took my headphones off, as I told the earlier audience and last night, this tremendous crash on my studio door, and there was no mistaking what it was. I have no idea, not even a clue as to where it came from. But I can surely tell you, it was nothing alive in this house. It was nothing external to the house. It was not on the wall. I had taken off my headphones. My ears were clear to be able to hear it, and it was a crash. It wasn't a minor thing. It was a crash on my door, and I totally freaked out. Now, it may well be that when you talk about this kind of thing, which gives me a little bit of pause tonight, that you bring it on. I don't know, but I don't want to hear any crashes tonight. I like listening to ghost stories. I don't like living them. That's one thing. We all like to sort of vicariously be scared. But, and that's a subject unto itself. But when it happens to you, believe me, it's a horse of a different color. We'll be right
 
-[01:29:59] Ross Mitchell:  
+[01:29:59] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:31:09] Art Bell:  
