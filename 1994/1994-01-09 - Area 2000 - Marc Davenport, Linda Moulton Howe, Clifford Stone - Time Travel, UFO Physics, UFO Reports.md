@@ -263,7 +263,7 @@ All right, that's that's Linda Moulton Howe, and consistently fascinating report
 
 He is the author of several books, including *Visitors from Time* (which we will discuss extensively this morning): *The Secret of the UFOs*, which is the first in-depth analysis of evidence that UFOs warp space-time. His articles have appeared in several popular magazines, including Analog Science Fiction, Science Fact, UFO Universe, and UFO Magazine. He lectures on and debates the subject of UFOs and abductions, edits works by other ufologists, and has appeared on numerous radio and television programs. Editor and co-founder.
 
-[00:24:04] Unknown Speaker 2:  
+[00:24:04] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas. For the entire Western United States. This is the Talk of the West KDWN.
 
 [00:24:33] Art Bell:  
@@ -581,10 +581,10 @@ Thank you.
 [00:53:42] Art Bell:  
 Fabulous interview, Marc Davenport. We're talking about visitors from time, and we're talking about time. I'm Art Bell.
 
-[00:53:55] Unknown Speaker 2 (recording):  
+[00:53:55] KDWN Station ID (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas,
 
-[00:54:00] Unknown Speaker 3:  
+[00:54:00] Unknown Speaker 2:  
 AP Network.
 
 [00:54:05] Art Bell:  
@@ -832,7 +832,7 @@ Yeah, the lights go out. There is electricity flowing, but it's flowing very slu
 [01:19:18] Art Bell:  
 All right, hold that thought, Marc, for just a second while I ID the radio station.
 
-[01:19:27] Unknown Speaker 2 (recording):  
+[01:19:27] KDWN Station ID (recording):  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas
 
 [01:19:31] Art Bell:  
