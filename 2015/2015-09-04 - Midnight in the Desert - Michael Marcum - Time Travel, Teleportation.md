@@ -547,7 +547,7 @@ Dark Matter News. I'm Leo Ashcraft. Police are warning of Flaca zombies. They're
 [00:35:20] Leo Ashcraft:  
 Physicists at the Autonomous University of Barcelona have demonstrated for the first time a wormhole allowing two regions of space to be connected magnetically. The study published in Nature revealed that the experiment was conducted using two magnetic monopoles, which aren't observably evident in nature. The poles created a sort of warp in which an object appeared to traverse space outside of the normal three-dimensional realms into what can only be described as a fourth dimension. Researchers used a tri-layer model to sandwich superconducting material between two sheets of ferromagnetic material in the shape of a sphere to create the wormhole. According to one researcher, the device changes the topology of space, as if the inner region has been magnetically erased from space. Unlike prior models implemented by the team in 2014, this wormhole's magnetic field cannot be detected by diagnostic devices. Speculative applications for this model outside of gravitational applications in interstellar space could be applied in the future of magnetic resonance imaging in medicine, improving efficiency of MRIs and even perhaps allow for remote body scans of patients. You can check out this in-depth article put together by Haunted Skeptic at `DarkMatterNews.com`. I'm Leo Ashcraft, Dark Matter News.
 
-[00:39:29] Ross Mitchell:  
+[00:39:29] Ross Mitchell (recording):  
 While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:39:43] Art Bell:  
@@ -2126,7 +2126,7 @@ Yeah, that's well yeah I mean as far as that goes that's what basically well he 
 [02:16:22] Art Bell:  
 There are a few things that we do know for sure we know you did the experiment we know you ended up 800 miles away from the point of the experiment, and we know that two years disappeared. People are asking questions about the warehouse, but I kind of understand if everything was gone, you'd just kind of I don't know, throw up your hands in dismay, and you'd probably be a little disoriented. Hold tight. Madman Marcum is my guest. He is not a French fry yet, and he may do it again, or maybe not. Maybe he'll just write a book.
 
-[02:20:20] Ross Mitchell:  
+[02:20:20] Ross Mitchell (recording):  
 No call screening, no waiting on hold, no requirement to kiss Art's ring. Just good talk. Join Art by calling 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:20:34] Art Bell:  
