@@ -359,7 +359,7 @@ Patrick.
 [00:15:45] Art Bell:  
 Patrick. Okay, Patrick. Okay, you are going to get to listen to stories from people on Skype, along with the rest of the jury. I'm putting you on hold right now. None of the jurors should hang up. That would be some kind of terrible disqualification or something. I don't know. Again, these stories should come from real life, if possible. They should be compelling. You can make them up. You can lie your butt off if you want to. I don't care. Just do it well. Make them believe. The jury is waiting for you at Skype. MITD51 or MITD55. That was hard. Thanks, Skype. Thanks for all that. I appreciate it. I thought I could put a whole bunch of people on hold, but apparently not. All right, I'm no Judge Ito. I'm tough, so. You've got a story. We're here.
 
-[00:17:04] Ross Mitchell:  
+[00:17:04] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye. This is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:17:18] Art Bell:  
@@ -1202,7 +1202,7 @@ Ah.
 [00:46:42] Art Bell:  
 Not really. That's why I said no UFO sightings, no ghost sightings, because how is a jury going to know? Now, if you were abducted, taken by a spacecraft, we'll take that kind of story. Otherwise, real life stories. This is Midnight in the Desert.
 
-[00:47:25] Ross Mitchell:  
+[00:47:25] Ross Mitchell (recording):  
 It's not radio, but it is what's next, exclusively on the Dark Matter Digital Network. Midnight in the Desert with Art Bell. Now, here's Art.
 
 [00:47:34] Art Bell:  
@@ -1346,7 +1346,7 @@ I sure can.
 [00:50:16] Art Bell:  
 All right. We now have our. See here. We now have our four jurors. Sharon, Steve. I'm glad we finally got a female. Lewis and Ed. So the stories will be coming up in a moment. Right now, we're going to take the break so we get it out of the way. From the high desert in the great American Southwest. This is justice. Sort of. If you're coming in on Skype, you better have a good story.
 
-[00:51:10] Ross Mitchell:  
+[00:51:10] Ross Mitchell (recording):  
 From the Kingdom of Nye in the high desert, this is Midnight in the Desert with Art Bell. Please ring Art's Bell at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:51:23] Art Bell:  
@@ -2057,7 +2057,7 @@ This John is being truthful with you.
 [01:13:38] Art Bell:  
 Thank you very much. We'll be right back.
 
-[01:14:11] Ross Mitchell:  
+[01:14:11] Ross Mitchell (recording):  
 You're raging into the night with Midnight in the Desert. To be part of the show, please call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:14:22] Art Bell:  
@@ -2699,7 +2699,7 @@ So I'm there at the hotel, and my, you know, I'm underage, so my parents go gamb
 [01:33:54] Art Bell:  
 All right, that's where you've got to stop your story. I've got a break, which I have to do.
 
-[01:34:09] Ross Mitchell:  
+[01:34:09] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:34:24] Art Bell:  
@@ -3440,13 +3440,13 @@ I so I think so.
 [01:59:20] Art Bell:  
 All right, hold it right there. We will come back to you after the break. Okay? That's an amazing story. Don't hang up. Just stay there, Mark. This is Midnight in the Desert.
 
-[02:00:02] Ross Mitchell:  
+[02:00:02] Ross Mitchell (recording):  
 It's not radio, but it is -
 
 [02:00:09] Art Bell:  
 He didn't finish.
 
-[02:00:10] Ross Mitchell:  
+[02:00:10] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:00:21] Art Bell:  
