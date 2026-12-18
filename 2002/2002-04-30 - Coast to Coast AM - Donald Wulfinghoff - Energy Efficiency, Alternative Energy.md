@@ -86,7 +86,7 @@ Hello, Art. This is Jonathan calling from Missouri.
 Yes, sir.
 
 [00:29:09] Caller 3 (Jonathan):  
-I just wanted to add something, Art. But do you still have that song "Flowers on the Wall." He used to play that one a lot.
+I just wanted to add something, Art. But do you still have that song "Flowers on the Wall." You used to play that one a lot.
 
 [00:29:17] Art Bell:  
 Statler Brothers, yes, of course.
