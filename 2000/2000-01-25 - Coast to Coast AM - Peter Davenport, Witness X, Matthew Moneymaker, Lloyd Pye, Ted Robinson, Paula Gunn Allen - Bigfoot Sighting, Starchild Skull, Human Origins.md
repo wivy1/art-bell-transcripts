@@ -5,7 +5,7 @@
 **Topics:** Bigfoot Sighting, Starchild Skull, Human Origins  
 
 [00:00:27] Art Bell:  
-From the high desert of the great American Southwest, I bid you all good evening and or good morning wherever you may be across this great land of ours, from the Tahitian and Hawaiian Islands in the west eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole and all the way around the world on the internet. This is Coast to Coast AM, and I'm Art Bell. Good, good evening or good morning. We've got a lot to do, so I'm going to get right to it. Lloyd Pye in the next hour, along with some confirmation of what Mr. Pye has found. And this hour, what we're going to do this hour is going to relate to what happens next hour in a loose kind of way. But I think you'll see why we're doing what we're doing. In a moment comes Peter Davenport from the National UFO Reporting Center in Seattle, and we've got a witness who just saw Bigfoot. And this witness doesn't have a telephone, so we've had to make special arrangements, and this witness is outside right now. We're going to, are we going to hold up on his name? Because I don't think we want to use it, nor his location. And we'll get all that from Peter Davenport. In addition, we have an expert on Bigfoot lined up very quickly, Mr. Matthew Moneymaker. How's that for a name? Is trained as an attorney, currently working the field of internet e-commerce law. Founder and curator of the Bigfoot Field Researchers Organization, or B.F.R.O. So all of that's sitting on hold while we get done what we're going to do, and we'll be right back with it. So again, Bigfoot has been seen.
+From the high desert of the great American Southwest, I bid you all good evening and or good morning wherever you may be across this great land of ours, from the Tahitian and Hawaiian Islands in the west eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole and all the way around the world on the internet. This is Coast to Coast AM, and I'm Art Bell. Good, good evening or good morning. We've got a lot to do, so I'm going to get right to it. Lloyd Pye in the next hour, along with some confirmation of what Mr. Pye has found. And this hour, what we're going to do this hour is going to relate to what happens next hour in a loose kind of way. But I think you'll see why we're doing what we're doing. In a moment comes Peter Davenport from the National UFO Reporting Center in Seattle, and we've got a witness who just saw Bigfoot. And this witness doesn't have a telephone, so we've had to make special arrangements, and this witness is outside right now. We're going to, are we going to hold up on his name? Because I don't think we want to use it, nor his location. And we'll get all that from Peter Davenport. In addition, we have an expert on Bigfoot lined up very quickly, Mr. Matthew Moneymaker. How's that for a name? Is trained as an attorney, currently working in the field of internet e-commerce law. Founder and curator of the Bigfoot Field Researchers Organization, or B.F.R.O. So all of that's sitting on hold while we get done what we're going to do, and we'll be right back with it. So again, Bigfoot has been seen.
 
 [00:04:37] Art Bell:  
 Just one more quick thing before we dive in. We've got the most remarkable thing on my website. You remember the phone outage out here? You remember the Sprint report of the phone outage on the FCC page? Well, guess what? Sprint wrote a letter to the FCC asking them to remove the letter from their website, and we've got a copy of that Sprint letter. It's unbelievable. It's on my website right now. This will blow your mind. You've got to read it. You've just got to read it. You know, it gets deeper and deeper and deeper, and so we've got the Sprint letter up there. Oh my, what's going on? All right, we've got to get this going right away. Here from Washington State is Peter Davenport of the National UFO Reporting Center, and things are hopping. It's not always a UFO that gets reported. Sometimes it's something like Bigfoot. Hi, Peter.
@@ -44,7 +44,7 @@ Howdy. Do you want to give your first name or any name, or just just be Mr. X, o
 Yeah, that's fine. You can. I'll just be anonymous.
 
 [00:07:51] Art Bell:  
-Okay. Why don't we call you Mr. X so we call you something?
+Okay. Why don't we call you Mr. X so we can call you something?
 
 [00:07:54] Witness X:  
 Okay.
@@ -356,7 +356,7 @@ Oh yeah, it was right there beside me.
 I was just waiting for something to crash through the door or the window, you know.
 
 [00:19:25] Art Bell:  
-Yeah. Well, see, you did. I hate to say it, but exactly what I would have done. I would have panicked. I would not have confronted the animal. I might have thought about a camera, but I'm not so sure I'd had the guts to, you know, to to do it. So you you really did exactly what I would have done. I want to thank you for coming out in the middle of the night in the cold to tell this story. When I know you really didn't want to tell it at all in the first place anyway, did you?
+Yeah. Well, see, you did. I hate to say it, but exactly what I would have done. I would have panicked. I would not have confronted the animal. I might have thought about a camera, but I'm not so sure that I'd have had the guts to, you know, to to do it. So you you really did exactly what I would have done. I want to thank you for coming out in the middle of the night in the cold to tell this story. When I know you really didn't want to tell it at all in the first place anyway, did you?
 
 [00:19:53] Witness X:  
 No, Art, I I really didn't. I'm not going to be bragging about this to my friends and stuff. That's for sure.
@@ -587,7 +587,7 @@ No, I understand. That's trauma.
 And yeah, some kind, some kind of trauma. And it's interesting. The witnesses' comments about how, for years and years, he had told himself if he ever saw one of these things, by golly, he wouldn't run, et cetera, et cetera. That's exactly what I've told myself for years.
 
 [00:40:51] Art Bell:  
-Right. Well, we all have those plans, you know. If a UFO hovers, we're going to immediately run and get the camera. Well, doesn't work that way. You hang there with your mouth open.
+Right. Well, we all have those plans, you know. If a UFO hovers, we're going to immediately run and get the camera. Well, it doesn't work that way. You hang there with your mouth open.
 
 [00:40:59] Peter Davenport:  
 That's right. From this gentleman's description of what he saw yesterday morning, I would have been back through that door much, much faster than he was. And even yesterday afternoon, when I talked to him, when he was indoors in a warm area, as opposed to out of doors and freezing to death, that he was tonight. I could hear in his voice pauses and a certain tremolo that suggested to me that he was still experiencing perhaps a mild form of shock, which is one of the things you always look for in an investigation is telltale signs that the person is giving you other than just the verbal account of what he allegedly had seen.
@@ -1691,7 +1691,7 @@ Lloyd. You brought Dr. Allen on for an obvious reason this morning, and I don't 
 Well, the whole point of bringing her on was to show that these stories of aliens coming down to Earth and impregnating human females to produce hybrid offspring is endemic to all cultures in the world and all times that we're aware of, stretching way back into history. And she's a scholar of that body of knowledge who was willing to come forward and and express that to your audience so that they would understand that it's not just me saying that it's a true and well known phenomena. It's just well known within a tight group of scholars. It isn't it isn't common knowledge.
 
 [02:17:49] Art Bell:  
-It's not acknowledged certainly by the mainstream archaeologists in the world or or those who have any recorded paperwork of any kind. I mean, this is a this is sort of myth, but it's myth that's everywhere, and that's the inexplicable part of it. In other words, how can it be in Egypt, in Asia, in Europe, in Africa, in America? How how can we have the same myth? How could we possibly all have the same myth unless it was something to it?
+It's not acknowledged certainly by the mainstream archaeologists in the world or or those who have any recorded paperwork of any kind. I mean, this is a this is sort of myth, but it's myth that's everywhere, and that's the inexplicable part of it. In other words, how can it be in Egypt, in Asia, in Europe, in Africa, in America? How how can we have the same myth? How could we possibly all have the same myth unless there was something to it?
 
 [02:18:18] Lloyd Pye:  
 Right, and and having the reality of the myth emphasized in the way that we're trying to do it, I would think lends support to the idea that what we might have is actually the skull of one of of a true hybrid, of a hybrid of one of these unions that are talked about and talked about and talked about again throughout history in all cultures. And here we have the possibility of true, genuine evidence of that occurring.
@@ -2095,7 +2095,7 @@ Well, anyway, I saw something about this skull about a week ago or so on televis
 Maybe not so surprising. A lot of that ancient astronaut stuff was in South America,
 
 [02:44:57] Caller 2 (John):  
-Right? And there's one thing that came up that I've never heard about again. That I found most interesting, and there's one thing that I was-I'm surprised the woman from UCLA didn't bring up. That's about Quetzalcoatl. You know anything about Quetzalcoatl?
+Right? And there's one thing that came up that I've never heard about again. That I found most interesting, and there's one thing that I was-I'm surprised the woman from UCLA didn't bring up. That's about Quetzalcoatl. Do you know anything about Quetzalcoatl?
 
 [02:45:11] Art Bell:  
 Lloyd,
@@ -2107,10 +2107,10 @@ Well, that he was the the god of the Aztecs,
 And
 
 [02:45:17] Lloyd Pye:  
-As far as I know, it was it was the Aztecs, right? Or the I
+As far as I know, it was it was the Aztecs, right? Or the-
 
 [02:45:19] Caller 2 (John):  
-Believe it was Aztec.
+I believe it was Aztec.
 
 [02:45:20] Lloyd Pye:  
 Aztecs, white god, bearded, supposedly was stayed with the people for a certain length of time, taught them everything, left, said he'd come back, and so that when Cortés arrived, they assumed that was him, and so that's how that small band of men could come in and conquer that great nation because they assumed he was their god returning.
