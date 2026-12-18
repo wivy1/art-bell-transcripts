@@ -427,7 +427,7 @@ Got it.
 [00:52:08] Art Bell:  
 So excellent. Stand by, everybody. Robert, thank you for standing by while we unwind this story once again, and then we're going to take calls from all of you. So, if you have questions or observations, stand by because your calls are coming up. And by all means, get up on the web; you've got to see the rescanned photographs. They're absolutely incredible.
 
-[00:54:46] Unknown Speaker 1:  
+[00:54:46] KOMO news intro:  
 The top stories now from KOMO News Talk 1000, KOMO, Seattle's news, traffic and weather station.
 
 [00:54:57] Dorothy McIntyre:  
@@ -1738,7 +1738,7 @@ Thank you.
 [02:21:56] Art Bell:  
 All right, we'll be right back, and we'll ask about his girlfriend and neighbors by fax. I'm Art Bell. This is Coast to Coast AM.
 
-[02:22:16] Unknown Speaker 1:  
+[02:22:16] KOMO news intro:  
 The top stories now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station.
 
 [02:22:22] Eric Heintz:  
@@ -2296,7 +2296,7 @@ Okay. Thank you very much for the call. And gentlemen, hold on. We are at yet th
 [02:51:43] Unknown Speaker 2 (recording):  
 With the growing concern about the year 2000 computer crisis and its direct threat to our food supplies, more and more Americans have begun to buy large amounts of emergency food stocks. Frankly, there's beginning to be a run on emergency food supplies. Many dehydrated food companies are back ordered six to eight months. This is not so with PermaPak, the leader in emergency food preparedness for over 45 years. We have food in stock right now for you and your family. Call 1-800-664-4808. That's 1-800-664-4808, and arrange for your food allocation. Very soon, reserves may not be available, or the already high demands upon the emergency food industry may cause prices to skyrocket. Call 1-800-664-4808. That's PermaPak at 800-664-4808, or visit their website at `wellprepared.com`. That's `wellprepared.com`.
 
-[02:52:43] Unknown Speaker 1:  
+[02:52:43] KOMO Station ID:  
 First, fast, KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station.
 
 [02:52:56] Dorothy McIntyre:  
@@ -2805,7 +2805,7 @@ To be quite honest, the enemy didn't look like it was what I was in my freezer. 
 [03:32:11] Art Bell:  
 Yeah, and we'll talk about that in a moment too. The connection between those who we vote for and say they lead us, and those like the ones that or the one that Doctor Reed met up with in the woods in Washington. Okay, once again to get a copy of this program, if you didn't hear it all, this is the comprehensive program tonight. Call 1-800-917-4278. That's 1-800-917-4278. Don't touch that dial.
 
-[03:32:59] Unknown Speaker 1:  
+[03:32:59] KOMO news intro:  
 The top stories now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station.
 
 [03:33:03] Tom Daniel:  
@@ -3288,7 +3288,7 @@ Thank you.
 [04:00:13] Art Bell:  
 All right, there you have it, folks. Again, to get a copy of this program, call 1-800-917-4278. Indeed, a classic. 1-800-917-4278 from the High Desert. Good night.
 
-[04:02:50] Unknown Speaker 1:  
+[04:02:50] KOMO Station ID:  
 KOMO, News Talk 1000 KOMO, Seattle's news, traffic and weather station.
 
 [04:03:26] Doug Limerick:  
