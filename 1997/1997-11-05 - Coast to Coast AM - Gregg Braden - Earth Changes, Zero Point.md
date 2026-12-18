@@ -867,7 +867,7 @@ Well, here's what happened to them.
 [01:19:50] Art Bell:  
 All right, hold. We're at the bottom of the hour, so this is a good place to hang everybody up. Stay right there. Gregg Braden is my guest, and it should be obvious to you now what we are discussing. In about 30 minutes, I believe we'll start to take some calls. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[01:20:13] Ross Mitchell:  
+[01:20:13] Ross Mitchell (recording):  
 Now, here again is Art Bell.
 
 [01:20:15] Art Bell:  
