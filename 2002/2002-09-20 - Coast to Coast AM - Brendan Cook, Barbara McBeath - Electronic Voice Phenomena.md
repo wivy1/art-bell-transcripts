@@ -1004,7 +1004,7 @@ And I need to explain, as he's saying, "Go play in Derek's room." Derek is their
 In fact, there's some automated toys that, when the son hasn't been home, that'll start playing by themselves. They know that this little boy ghost is hanging out in the child's room.
 
 [01:09:16] Art Bell:  
-Ah, one more time. I have got to hear this one more time. You see, I don't hear these folks in purposely until the show. I don't want to hear them because I want to react the way I think the audience might be reacting. This one really grabs me.
+Ah, one more time. I have got to hear this one more time. You see, I don't hear these folks purposely until the show. I don't want to hear them because I want to react the way I think the audience might be reacting. This one really grabs me.
 
 [01:09:32] Funeral Director (recording):  
 You can go to play in Derek's room, okay? Go ahead, go play.
