@@ -145,7 +145,7 @@ Right. That's a lot easier to say than they took sperm from me or they took eggs
 [00:26:17] Art Bell:  
 All right, all right, hold on, doctor, hold on, we've got to take a break.
 
-[00:26:37] Ross Mitchell:  
+[00:26:37] Ross Mitchell (recording):  
 It's not radio, but it is what's next. To cast your ray of light into the darkness, please call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:26:50] Art Bell:  
@@ -285,7 +285,7 @@ They put her back on the other side of the Delaware River on the Philadelphia si
 [00:45:05] Art Bell:  
 All right, hold on, professor. Stay right there. We're at a break point. It's short one, two minutes. We'll be right back. It must be in our political and business structure very deeply now, right? Wonderful, just wonderful. This is Midnight in the Desert. I'm Art Bell.
 
-[00:45:44] Ross Mitchell:  
+[00:45:44] Ross Mitchell (recording):  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:45:59] Art Bell:  
