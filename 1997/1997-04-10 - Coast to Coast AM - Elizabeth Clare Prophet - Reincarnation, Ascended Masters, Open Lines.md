@@ -206,7 +206,7 @@ No, not really. If you take soul with a lower case s, you find out that the soul
 Can that? Can a Buddhist achieve that?
 
 [00:27:09] Elizabeth Clare Prophet:  
-Anyone can achieve union with God. Anyone can nurture the soul so that the soul then becomes a part of the reality of ourselves. Our highest reality is the I am that I am, the manifestation of God as Moses taught us, and then comes the mediator between that God and our lowest self, and that mediator is the Holy Christ self, and each one of us has the Holy Christ self, and sometimes we call that person our guardian angel, but the Holy Christ self is our mentor and teacher, and he stays with us lifetime after lifetime after lifetime, and when we walk and talk with him and commune with him, he teaches us profound truths. But if we're not listening, because we have too much noise all around ourselves,
+Anyone can achieve union with God. Anyone can nurture the soul so that the soul then becomes a part of the reality of ourselves. Our highest reality is the I am that I am, the manifestation of God as Moses taught us, and then comes the mediator between that God and our lower self, and that mediator is the Holy Christ self, and each one of us has the Holy Christ self, and sometimes we call that person our guardian angel, but the Holy Christ self is our mentor and teacher, and he stays with us lifetime after lifetime after lifetime, and when we walk and talk with him and commune with him, he teaches us profound truths. But if we're not listening, because we have too much noise all around ourselves,
 
 [00:27:59] Art Bell:  
 Yes,
@@ -650,7 +650,7 @@ I think it happens. You know, I I believe love on in love at first sight. I thin
 Exactly, I do too. I experience that. Could you explain to the audience just who Saint Germain is? Who is he? What is his role? That sort of thing.
 
 [01:05:42] Elizabeth Clare Prophet:  
-Each one of the ages, the the two thousand year periods that we're talking about, is ages. There is a ruling hierarchy of that age, who carries a specific flame, and the hierarchy of the age of Aquarius is Saint Germain, and there are angels and legions of light, all of whom serve him, on that seventh ray of Aquarius. So it is his time to rule the world for that two thousand year period. Saint Germain was embodied as Francis Bacon. He was embodied as the prophet Samuel. He had tremendous skills and ability in the French courts. He could change metals into gold. He was known as the wonder man of Europe. He made his ascension several hundred years ago, and he is the one who will guide us through this two thousand year period. And he is greatly beloved by his students throughout the world.
+Each one of the ages, the the two thousand year periods that we're talking about, is ages. There is a ruling hierarch of that age, who carries a specific flame, and the hierarch of the age of Aquarius is Saint Germain, and there are angels and legions of light, all of whom serve him, on that seventh ray of Aquarius. So it is his time to rule the world for that two thousand year period. Saint Germain was embodied as Francis Bacon. He was embodied as the prophet Samuel. He had tremendous skills and ability in the French courts. He could change metals into gold. He was known as the wonder man of Europe. He made his ascension several hundred years ago, and he is the one who will guide us through this two thousand year period. And he is greatly beloved by his students throughout the world.
 
 [01:06:41] Art Bell:  
 And has Saint Germain told you of, and I mean you, not your late husband only, but yourself as well. What what is just ahead for our world? This transition.
@@ -824,10 +824,10 @@ And your reason for being here is not so much to refute that. You've stopped doi
 That's right. I have a message for those who want it. I'm not pushing it on anyone. But I have a wonderful message of the Holy Spirit and the Violet Flame, and I want to shout it from the housetops.
 
 [01:18:18] Art Bell:  
-You don't. Your group does not kidnap people. Does not brainwash people. Does not lead them down the path as we hear of of cults like this one with Heaven's Gate and so forth. None of none of that goes on,
+You don't. Your group does not kidnap people. Does not brainwash people. Does not lead them down the path as we hear of of cults like this one with Heaven's Gate and so forth. None of none of that goes on, does it?
 
 [01:18:34] Elizabeth Clare Prophet:  
-Doesn't it? Nothing of the kind. You're free to come here, enjoy our teachings, read our books, decide you don't want to stay, be on your way with our blessing and love. Come see us again. You know, we just want to help people who want to be helped.
+Nothing of the kind. You're free to come here, enjoy our teachings, read our books, decide you don't want to stay, be on your way with our blessing and love. Come see us again. You know, we just want to help people who want to be helped.
 
 [01:18:50] Art Bell:  
 Fair enough. West of the Rockies, you're on the air with Elizabeth Clare Prophet. Hi. Hi. Hello. Where are you?
@@ -884,7 +884,7 @@ Yes.
 Well, I I have no desire to be angry with people whatsoever. I have no desire to argue with them.
 
 [01:22:51] Art Bell:  
-I can tell that. I I mean, when they come at you that way.
+I can tell that. I I meant when they come at you that way.
 
 [01:22:55] Elizabeth Clare Prophet:  
 When they come at me that way, I just listen to what they have to say, and I don't try to change their minds because most people come with a mindset. Yes. And only they can change their mindset. I I pray for them that through the Holy Spirit maybe they may become liberated, and and truly not have this burden where they feel they have to argue religion. I think it's a sin against Jesus Christ to argue religion.
@@ -1210,43 +1210,43 @@ I don't. I don't really see how how you can make a judgment of me simply because
 [01:47:01] Art Bell:  
 I'm sure there is. One thing that is clear to me, Elizabeth, after listening to you this morning, is that what the popular press has made you out to be is definitely not what you are at all. Whatever you are, you certainly are not what they say you are, and I hope that that's come clear to my listeners this morning. I suspect it has; those who have really listened. Wildcard line, you're on the air with Elizabeth Clare Prophet. Hi.
 
-[01:47:27] Caller 9 (Julia):  
+[01:47:27] Caller 9 (Julie):  
 Hi. Is it? I'm on the air.
 
 [01:47:29] Art Bell:  
 You are. Where?
 
-[01:47:30] Caller 9 (Julia):  
-My name is Julia. I'm calling from West LA.
+[01:47:30] Caller 9 (Julie):  
+My name is Julie. I'm calling from West LA.
 
 [01:47:32] Art Bell:  
 Hi, Julie.
 
-[01:47:33] Caller 9 (Julia):  
+[01:47:33] Caller 9 (Julie):  
 Hi, Elizabeth. I've just recently been exposed to your teachings, so it's really a joy to talk to you. My question is that it makes sense to me that we're all energy, and so by invoking a vibration or you know or a color to create change within ourselves or outside of ourselves with these kind of affirmations, that makes sense. When I'm you know looking at these decrees, I'm a little overwhelmed with the number of them, and some of the words are unfamiliar. And I I think it's important to come from the heart. How do you know when you're really, you know, when you're really there? And how long does it take, or what do you have to do to make sure that you're really coming from the place that's going to create that transformation in your life or in the lives of, you know, things that are important outside of ourselves?
 
 [01:48:12] Elizabeth Clare Prophet:  
 Well, you can go to the Minneapolis Teaching Center and get some booklets on just on decrees, like angel booklets on how to decree for certain things. How do you know when you've accomplished it? Because you feel the Holy Spirit upon you, because you feel that that that through your prayers and your communion with God, you've come to a new plane of of oneness with that Spirit. And I think you come to recognize it after you've decreed and given the type of science of the spoken word that we do. You get to recognize and you know when you have accomplished that goal,
 
-[01:48:47] Caller 9 (Julia):  
+[01:48:47] Caller 9 (Julie):  
 That self doubt melts away.
 
 [01:48:49] Elizabeth Clare Prophet:  
 It sure does.
 
-[01:48:50] Caller 9 (Julia):  
+[01:48:50] Caller 9 (Julie):  
 How long does that take?
 
 [01:48:52] Elizabeth Clare Prophet:  
 Just do it every day. Just get up in the morning and thank God that you don't have to have doubt and fear because He loves you, and He will give you the fearlessness flame. Call for the fearlessness flame. The
 
-[01:49:03] Caller 9 (Julia):  
+[01:49:03] Caller 9 (Julie):  
 Fearless.
 
 [01:49:04] Elizabeth Clare Prophet:  
 Call for the binding of all doubt and fear in your life.
 
-[01:49:07] Caller 9 (Julia):  
+[01:49:07] Caller 9 (Julie):  
 Thank you very much.
 
 [01:49:08] Elizabeth Clare Prophet:  
@@ -1274,7 +1274,7 @@ Oh, that's right. Any
 Barnes and Noble across the country.
 
 [01:49:30] Caller 10:  
-And my question has to do with one of. I come from a Catholic background, pretty much. They had to say, but true, I've pretty much turned my back on that. And if to say something to me, and the lines of what would you recommend for somebody to get back into a spiritual belief, not so much the Catholic belief.
+And my question has to do with one of. I come from a Catholic background, pretty much. Sad to say, but true, I've pretty much turned my back on that. And if to say something to me, and the lines of what would you recommend for somebody to get back into a spiritual belief, not so much the Catholic belief.
 
 [01:49:48] Art Bell:  
 Well, maybe you can answer your own question, sir. Why have you turned your back on Catholicism?
@@ -1391,7 +1391,7 @@ How many are there before me?
 Go right ahead. Ask a question.
 
 [01:54:02] Caller 12:  
-Oh, okay. first of all, I just wanted to say hi to Art, and that I it seems like I've known Art all this time only because I listen to his tapes. my my husband works day and night, and he he records them. Anyway, I just wanted to tell Elizabeth Clare Prophet that I am grateful that she was interviewed, and also that Art's wishes, you know, came true. Originally from South America, but I'm living here in Boise, and I just like to testify of the the Violet Flame. I found the teachings in 1977, and this is '97, so I think it's been 20 years. My children grew up over there, and you know I served on staff for almost 12 years, and I could really testify, you know, with the you know with the violet flames and Saint Germain, and I just wanted to share this with all the audience, which I consider my brothers and sisters out there listening, that they they should try to give it a try.
+Oh, okay. first of all, I just wanted to say hi to Art, and that I it seems like I've known Art all this time only because I listen to his tapes. my my husband works day and night, and he he records them. Anyway, I just wanted to tell Elizabeth Clare Prophet that I am grateful that she was interviewed, and also that Art's wishes, you know, came true. I'm originally from South America, but I'm living here in Boise, and I just like to testify of the the Violet Flame. I found the teachings in 1977, and this is '97, so I think it's been 20 years. My children grew up over there, and you know I served on staff for almost 12 years, and I could really testify, you know, with the you know with the violet flames and Saint Germain, and I just wanted to share this with all the audience, which I consider my brothers and sisters out there listening, that they they should try to give it a try.
 
 [01:55:12] Art Bell:  
 Well, at least hold an open mind and listen, and with an open mind, and when you do that, you're liable to actually hear something and learn something, and be surprised that what you thought was true perhaps is not. Wildcard line, you're on the air with Elizabeth Clare Prophet. Hi.
@@ -1697,7 +1697,7 @@ And you tell me if I'm wrong. I see it as I grew up Southern Baptist from South 
 Well, I thought I thought a key thing that she said, and you may have heard me ask her, a key thing she said was that there are many possible paths to the same answers, and not not not just hers. She does not hold hers out as the only true path, the only true answer,
 
 [02:19:32] Caller 19:  
-And what what a stress reliever that is when when you know I find the openness to people when when when you can see that connectedness and they say okay you know let's say they're Buddhist the connectedness I mean there's not a stress that you don't feel withdrawal from them because you know that you're a part of them.
+And what what a stress reliever that is when when you know I find the openness to people when when when you can see that connectedness and they say okay you know let's say they're Buddhist the connectedness I mean there's not a stress that you don't feel withdrawn from them because you know that you're a part of them.
 
 [02:19:49] Art Bell:  
 Well, I I appreciate that, sir. Thank you. You're right. I I'm leery of people and leaders who say I am the only way. I am the only path. You must follow me, and any other path is going to send you down to shovel and coal into the fire. If you follow me, I'm not so sure there's any single path. I think there are many paths For a person to become spiritual on their own, does that make sense to you? It does to me, and I know a lot of you are sitting out there saying blasphemy. There's only one true path. Well, I'm sorry, I'm not that sure. So burn me. Well, sure, we'd love to. West of the Rockies, you're on the air. Hello,
@@ -2078,7 +2078,7 @@ Well, that's a testament then to WLS's ability to plow through even a depleted i
 But I can only tell the people. I'm surprised nobody else called you. It was absolutely spectacular, Art.
 
 [02:47:06] Art Bell:  
-I appreciate the call, Sarah. Thank you.
+I appreciate the call, sir. Thank you.
 
 [02:47:08] Caller 26:  
 Thank you.
