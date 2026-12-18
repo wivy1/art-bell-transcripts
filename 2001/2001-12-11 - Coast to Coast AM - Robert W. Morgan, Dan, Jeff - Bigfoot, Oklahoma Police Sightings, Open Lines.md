@@ -1379,13 +1379,13 @@ Those are- boy, you would ask me that. I believe they're $25 for the set. Boy, I
 That's right. You did them all right. So these CDs, if you studied them, if you followed the advice given on the CDs, what are your odds of meeting a Bigfoot?
 
 [02:08:04] Robert W. Morgan:  
-If they are in your area, your odds are extremely high, extremely high. In fact, I hope those policemen. I wish that policeman, and I wish the Southern Bigfoot organization would contact, get a copy of these things, because this is a culmination of 30 years of experience. I have done it. I've been there, and this is how. And it starts from ground zero. How long did it take to start your own research?
+If they are in your area, your odds are extremely high, extremely high. In fact, I hope those policemen. I wish that policeman, and I wish the Southern Bigfoot organization would contact, get a copy of these things, because this is a culmination of 30 years of experience. I have done it. I've been there, and this is how. And it starts from ground zero, where to start your own research.
 
 [02:08:31] Art Bell:  
 How long did it take you to produce these?
 
 [02:08:34] Robert W. Morgan:  
-You want the CDs?
+What, the CDs?
 
 [02:08:35] Art Bell:  
 Yeah.
