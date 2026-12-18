@@ -5,7 +5,7 @@
 **Topics:** Gordon Lightfoot's Music, Russian UFOs, USOs  
 
 [00:00:26] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening or good morning in whatever time zone you may reside. Stretching from the Tahitian and Hawaiian Islands out west eastward to the Caribbean, the U.S. Virgin Islands. Good morning in the America, the American Virgin Islands, St. Thomas, actually, south into South America, north all the way to the pole, and worldwide on the internet. Thanks to `Broadcast.com` and Intel for their wonderful mathematics that allows the G2 program. It means you can go up to my website, download the free G2 program, come back to my website, and actually see the program in progress if you wish. It's all free. Gordon Lightfoot. As you know, I have played a lot of Gordon Lightfoot's music, and I mean a lot of his music. It is absolutely beautiful. You will recognize it immediately. He's recorded 19 albums now. 19 albums has five Grammy nominations. I see. I can't interrupt this. I'm going to have to do this later. It's too good. You don't talk over- Five Grammy nominations, 17 Juno Awards in his native Canada. 1970 in recognition of his contributions in furthering Canadian culture. He received the prestigious Order of Canada citation in November of 1997. Presented the Governor General's Award, the highest official Canadian honor, which is conferred on very few. Joni Mitchell is another for their international efforts in spreading Canadian culture. Well, it certainly has done that. Most recently, Gordon Lightfoot was honored as a charter member of Canada's Walk of Fame, and I assume that's probably much like our sidewalk in Hollywood with footprints of the famous. There are so many things you would recognize that he has done. Some not, perhaps. Early Morning Rain, Canadian Railroad Trilogy, Cotton Jenny, Sundown. Sundown was a was something really fooled me. We're going to ask about that. Shadows, If You Could Read My Mind, of course. My favorite, Carefree Highway, The Wreck of the Edmund Fitzgerald. So many asking about that. Beautiful, Alberta Bound and Ribbon of Darkness. He has, I'll tell you, he has interacted and recorded, had recorded his songs by people like Bob Dylan, Peter, Paul and Mary, Ian and Sylvia, Richie Havens, Glen Campbell, Anne Murray, Harry Belafonte, Elvis Presley, Barbra Streisand, and George Hamilton IV. And here is Gordon Lightfoot. Gordon, welcome to the program.
+From the high desert and the great American Southwest, I bid you all good evening or good morning in whatever time zone you may reside. Stretching from the Tahitian and Hawaiian Islands out west eastward to the Caribbean, the U.S. Virgin Islands. Good morning in the America, the American Virgin Islands, St. Thomas, actually, south into South America, north all the way to the pole, and worldwide on the internet. Thanks to `Broadcast.com` and Intel for their wonderful mathematics that allows the G2 program. It means you can go up to my website, download the free G2 program, come back to my website, and actually see the program in progress if you wish. It's all free. Gordon Lightfoot. As you know, I have played a lot of Gordon Lightfoot's music, and I mean a lot of his music. It is absolutely beautiful. You will recognize it immediately. He's recorded 19 albums now. 19 albums has five Grammy nominations. I see. I can't interrupt this. I'm going to have to do this later. It's too good. You don't talk over- Five Grammy nominations, 17 Juno Awards in his native Canada. 1970 in recognition of his contributions in furthering Canadian culture. He received the prestigious Order of Canada citation in November of 1997. Presented the Governor General's Award, the highest official Canadian honor, which is conferred on very few. Joni Mitchell is another for their international efforts in spreading Canadian culture. Well, it certainly has done that. Most recently, Gordon Lightfoot was honored as a charter member of Canada's Walk of Fame, and I assume that's probably much like our sidewalk in Hollywood with footprints of the famous. There are so many things you would recognize that he has done. Some not, perhaps. Early Morning Rain, Canadian Railroad Trilogy, Cotton Jenny, Sundown. Sundown was a, was something that really fooled me. We're going to ask about that. Shadows, If You Could Read My Mind, of course. My favorite, Carefree Highway, The Wreck of the Edmund Fitzgerald. So many asking about that. Beautiful, Alberta Bound and Ribbon of Darkness. He has, I'll tell you, he has interacted and recorded, had recorded his songs by people like Bob Dylan, Peter, Paul and Mary, Ian and Sylvia, Richie Havens, Glen Campbell, Anne Murray, Harry Belafonte, Elvis Presley, Barbra Streisand, and George Hamilton IV. And here is Gordon Lightfoot. Gordon, welcome to the program.
 
 [00:03:55] Gordon Lightfoot:  
 Thank you, Art. I'm very pleased to be with you this evening.
@@ -47,7 +47,7 @@ Some music just grabbed you and never, I guess, never let go.
 No, I really-I was-I was-I was wanting to make my living at it. I think by the time I was about ten, I'm sure of that.
 
 [00:05:31] Art Bell:  
-Your music to me-and I guess everybody judges it their own way-but has a definite sort of spiritual or mystical leaning to it, and that must obviously that has to come from your life.
+Your music to me-and I guess everybody judges it their own way, but it has a definite sort of spiritual or mystical leaning to it, and that must obviously that has to come from your life.
 
 [00:05:48] Gordon Lightfoot:  
 Well, those are pretty powerful words. Now, I don't-I don't know how mystical it is. It's just the way I do it, and try to make it flow.
@@ -152,7 +152,7 @@ Yeah. Oh, yeah.
 That's a great song.
 
 [00:14:07] Gordon Lightfoot:  
-I was really proud of that. I didn't realize it at the time, but I sure do now.
+I was really proud of that one. I didn't realize it at the time, but I sure do now.
 
 [00:14:14] Art Bell:  
 Does that happen to you? In other words, later on, even years later, you suddenly recognize.
@@ -188,7 +188,7 @@ It's a balancing act. I can assure you, as people can well understand, show busi
 How much of the year do you spend away from home?
 
 [00:15:47] Gordon Lightfoot:  
-Well, I mean, I only play say up to fifty times a year, and it's done in sort of in sections. So we're not like constantly on the road or anything like that. We're really happy to be able to have it organized in such a manner.
+Well, I mean, I only play say up to fifty times a year, and it's done in sort of in sections. So we're not like constantly on the road or anything like that. And we're really happy to be able to have it organized in such a manner.
 
 [00:16:03] Art Bell:  
 You were not that long ago in Las Vegas, weren't you?
@@ -311,7 +311,7 @@ But again, diligently for about ten years before anything really took place.
 Still, in all though, here you are today, top of the heap, and so when I say, you ever wonder where it comes from? I mean, the talent, the inherent ability, the God's gift, whatever it is you call it. You ever wonder?
 
 [00:26:14] Gordon Lightfoot:  
-The parental. It really was the parental support, without a doubt. In my case, finding out that I was able to carry a tune when I was very very small, and it was all a touch to get my mother motivated in that.
+The parental. It really was the parental support, without a doubt. In my case, finding out that I was able to carry a tune when I was very very small, and it was all it took to get my mother motivated in that.
 
 [00:26:30] Art Bell:  
 But Gordon, there's a lot of people that can carry a tune.
