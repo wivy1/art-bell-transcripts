@@ -432,7 +432,7 @@ Well, it's there somewhere.
 Well, I went to where it says it and clicked on, and I see a bunch of ghost pictures, just photos.
 
 [00:58:48] Art Bell:  
-Well, I guess you've got to keep going. Is what you got to do.
+Well, I guess you've got to keep going. That's what you've got to do.
 
 [00:58:52] Caller 9:  
 Keep going through all of them.
@@ -657,7 +657,7 @@ It is indeed Graham Hancock. Yeah, is author of the major international bestsell
 In a moment, coming up, Graham Hancock.
 
 [01:17:27] Art Bell:  
-Now here we are again. The law of unintended consequences. Two things. One, Graham appears to have been at a different number than the one I had. We'll find out about that in a moment. And check this out for cool. During the time I was reading Graham's biographical information here, I dropped a cigarette cherry squarely in my lap. Those some of you out there will know what that is. Trying to do an ear candle job on my privates or something. Now, did I remain fairly calm or what? Anybody want to check and see if there appears to be a large comet headed for Earth at the moment? These have been strange times. Hey Graham, got good to hear your voice again.
+Now here we are again. The law of unintended consequences. Two things. One, Graham appears to have been at a different number than the one I had. We'll find out about that in a moment. And check this out for cool. During the time I was reading Graham's biographical information here, I dropped a cigarette cherry squarely in my lap. Those some of you out there will know what that is. Trying to do an ear candle job on my privates or something. Now, did I remain fairly calm or what? Anybody want to check and see if there appears to be a large comet headed for Earth at the moment? These have been strange times. Hey Graham, God, good to hear your voice again.
 
 [01:18:12] Graham Hancock:  
 Nice to hear yours too, Art. It's been a while.
@@ -873,7 +873,7 @@ Oh, really? Okay, let's hold it right there. We're at the top of the hour. Graha
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:36:49] Art Bell:  
-Certainly is. Good morning. Graham Hancock from Great Britain is here, and we've had him switch phones trying to corral ourselves with a bit better connection. We might have done that. We'll see you here in a moment. In a moment, Graham, we'll be right back.
+Certainly is. Good morning. Graham Hancock from Great Britain is here, and we've had him switch phones trying to corral ourselves a little bit better connection. We might have done that. We'll see you here in a moment. In a moment, Graham, we'll be right back.
 
 [01:40:17] Art Bell:  
 Now back to Graham Hancock in Great Britain. Graham, you there?
@@ -1185,7 +1185,7 @@ Well, if all of this ice were to melt, that would be very bad news. And it-
 Well, if all of the ice in Antarctica were to melt, you would look at virtually well, you'd look at every coastal city in the world being submerged.
 
 [02:04:40] Art Bell:  
-Yes, indeed. And so, is it possible in your mind that thousands and thousands of years could pass after an event like this should it occur, and some future civilization would be digging down or diving down and finding these remarkable cities that once existed. Interesting thought. You're in San Francisco.
+Yes, indeed. And so, is it possible in your mind that thousands and thousands of years could pass after an event like this should it occur, and some future civilization would be digging down or diving down and finding these remarkable cities that once existed. Interesting thought. New York and San Francisco.
 
 [02:05:10] Graham Hancock:  
 I think that if you take our culture today, what's distinctive about it is its global spread. We are all over the world. I mean, the signature of modern industrial society is, is not quite everywhere. It's not yet in the Brazilian rainforest, fortunately, although it is in some ways. But you know, it's not. It's very very widely distributed, and therefore it would take more than global floods flooding millions of square miles of coastline to completely eliminate all traces of us. It would take something of the order of a of an asteroid or a comet strike, I think, to do that. But an earlier civilization that had confined itself to coastlines, that had chosen to live on the coast, which is a very sensible thing to do during an ice age, when the inland areas are extremely cold and unpleasant and almost inhabitable. That such a civilization would be selectively wiped out by flooding.
