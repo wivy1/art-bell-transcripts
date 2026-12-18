@@ -127,7 +127,7 @@ Okay.
 [00:18:51] Art Bell:  
 Doctor Michio Kaku is my guest. I still don't quite get it. The only force being exerted to cause the movement is the dancers on the stage. They're the ones exerting the force that is defying either the pull or the push of gravity. I've got to think about that a little bit, and I bet you do too. This is Coast to Coast AM.
 
-[00:19:36] Ross Mitchell:  
+[00:19:36] Ross Mitchell (recording):  
 Here again is Art.
 
 [00:19:37] Art Bell:  
