@@ -151,7 +151,7 @@ Certainly do. It's mainly her, told through her eyes. It's her story and her dis
 [00:16:01] Art Bell:  
 All right, stay right where you are, Rodney, and we'll be back to you. Rodney Barker and the Waters Turned Blood is my guest. Stand by, North Carolina.
 
-[00:16:24] Ross Mitchell:  
+[00:16:24] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [00:16:28] Art Bell:  
