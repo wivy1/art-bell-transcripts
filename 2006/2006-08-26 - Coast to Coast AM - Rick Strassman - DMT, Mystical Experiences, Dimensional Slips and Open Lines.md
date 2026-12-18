@@ -696,7 +696,7 @@ That's that sort of thing. Just stopped to get some water or whatever it was at 
 No, no, no, this absolutely qualifies. It's exactly what I was talking about. Do you recall the kind of dress people were in? Was it normal contemporary dress or what?
 
 [01:15:26] Caller 11 (Steve):  
-More, it seemed like longer coats. The men had on longer coats, and it was. But it was an American type of situation. These were, you know, I mean, these were. These people weren't aliens. They were like us, but you know, I'm just saying again. I couldn't believe it. You know, I've relayed the story to just a few people. A friend of mine who that was going to visit in Myrtle Creek, they, you know, I told her about it, and she said, "Well, you know, they couldn't see you. You know, you could just see them, and that's exactly what was going on."
+More, it seemed like longer coats. The men had on longer coats, and it was. But it was an American type of situation. These were, you know, I mean, these were. These people weren't aliens. They were like us, but you know, I'm just saying again. I couldn't believe it. You know, I've relayed the story to just a few people. A friend of mine who that I was going to visit in Myrtle Creek, they, you know, I told her about it, and she said, "Well, you know, they couldn't see you. You know, you could just see them, and that's exactly what was going on."
 
 [01:16:00] Art Bell:  
 All right, Steve. What about sense of time? Do you have any idea how long this little slip lasted?
@@ -732,7 +732,7 @@ No, I've never tried either of those. But I'd be very - I'm curious to know what
 Have you ever done any psychedelic?
 
 [01:18:45] Caller 12 (Rod):  
-I've done my fair share of some. I would say, yeah, I have, and it's. Okay, well, and I think they're really introspective, and there was a lot of things that your guest was talking about that just you know it opens something, and that's all you can say. That -
+I've done my fair share of some. I would say, yeah, I have, and it's. Okay, well, and I think they're really introspective, and there's a lot of things that your guest was talking about that just you know it opens something, and that's all you can say. That -
 
 [01:19:00] Art Bell:  
 Okay, well, try and describe to me what it opened.
