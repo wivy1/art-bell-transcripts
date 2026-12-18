@@ -1340,7 +1340,7 @@ I'm in Memphis, Tennessee.
 Memphis, all right.
 
 [02:38:23] Caller 29:  
-I had an experience when I was young, about six years old. I was in my bedroom playing with my toys, and down the hallway on my parents' room, and they were down there in their room discussing whatever. And I have a glass chandelier, you know, that lights up my bedroom. And this is honestly God truth. Somebody whispered something in my ear and told me to stop playing with my toys and walk to your parents' room. And I promise you to this day, as soon as you know just looked at my father, the glass chandelier fell and shattered. Right, it was and I was playing right up under it. So,
+I had an experience when I was young, about six years old. I was in my bedroom playing with my toys, and down the hallway on my parents' room, and they were down there in their room discussing whatever. And I have a glass chandelier, you know, that lights up my bedroom. And this is the honest-to-God truth. Somebody whispered something in my ear and told me to stop playing with my toys and walk to your parents' room. And I promise you to this day, as soon as you know just looked at my father, the glass chandelier fell and shattered. Right, it was and I was playing right up under it. So,
 
 [02:39:09] Art Bell:  
 Wow. So what do you think that was? Your best guess?
