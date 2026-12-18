@@ -541,7 +541,7 @@ Yes, even a waterbed. There are lots of places that you can tuck water into, on 
 [00:52:17] Art Bell:  
 Well, it's a good point, but I've got one possible hole in that idea. We'll be right back. Stan and Holly Deyo are my guests from Australia. Stay right where you are.
 
-[00:53:27] Ross Mitchell:  
+[00:53:27] Ross Mitchell (recording):  
 Weird stuff on the radio. Art Bell wrote the book. Actually, Art really did write the book. His bestseller, The Quickening. Art's also behind one of the hottest websites on the internet, `artbell.com`. It should come as no surprise to you that Art Bell has a radical newsletter as well. It's called After Dark. It's not the internet. It's not a newsstand. It's not to be missed. To subscribe, call 1-888-727-5505. After Dark is chock full of beautiful color photos, detailed articles on the very subjects that fascinate Art, and articles written by who else but Art. A one-year subscription is only $39.95 for twelve monthly issues. Call toll-free 1-888-727-5505. Weird never looked this good. Call right now 1-888-727-5505. It's called After Dark.
 
 [00:54:24] Art Bell:  
