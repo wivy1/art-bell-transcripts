@@ -1608,7 +1608,7 @@ We have two to three times as many robberies here as we do in other states with 
 [02:10:40] Eric Kirschner:  
 A SeaFirst bank branch was robbed in Shoreline. FBI agent Sean Johnson says the majority of robberies are drug-related.
 
-[02:10:46] Unknown Speaker 4:  
+[02:10:46] Shawn Johnson (recording):  
 In Seattle, most of our bank robbers tend to be drug addicts, predominantly heroin.
 
 [02:10:52] Eric Kirschner:  
@@ -2082,7 +2082,7 @@ It's pretty shocking. To say the truth, because that's the reason you put stuff 
 [02:43:23] Eric Kirschner:  
 Unless bank customers bought their own policies, the items taken in the burglary were not insured. Some leaders of Washington state's Indian tribes were in the nation's capital yesterday, explaining to federal regulators why they need slot machines at tribal casinos. The flap is over an order by the government for the Shoalwater Indian Tribe to remove several hundred of the gambling devices from its casino near the coastal town of Tokeland. Joseph McCruthers of the Toar Colville Tribe says the slots bring in much needed revenue.
 
-[02:43:48] Unknown Speaker 7:  
+[02:43:48] Unknown Speaker 7 (recording):  
 Been a big boost for our tribe. It's about 75% to 80% of our revenues right now is our machine gaming.
 
 [02:43:55] Eric Kirschner:  
