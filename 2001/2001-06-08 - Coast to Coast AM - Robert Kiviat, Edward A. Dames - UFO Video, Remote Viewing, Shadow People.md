@@ -47,7 +47,7 @@ They could be amazing visual spectacles, but the issue is going to be like in a 
 Sure.
 
 [00:11:04] Robert Kiviat:  
-But still, we in the media and especially journalists tend to look kind of down on noses at cases like these, and then we, you know, I'm not saying myself, by the way. I'm saying in general, I kind of tend to go the other direction, and my staff does as well.
+But still, we in the media and especially journalists tend to look kind of down our noses at cases like these, and then we, you know, I'm not saying myself, by the way. I'm saying in general, I kind of tend to go the other direction, and my staff does as well.
 
 [00:11:19] Art Bell:  
 Actually, I look down my nose at most. 99% of what's sent to me never sees my website. The only ones that I put up are the ones where, and still I don't know. It could be a total fake. But the ones where I go, oh my God, when I do that, I know it has to be a.
