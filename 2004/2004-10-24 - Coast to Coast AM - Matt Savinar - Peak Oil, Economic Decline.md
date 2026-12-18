@@ -158,7 +158,7 @@ Yeah. Two years ago, the Canadians were going to provide 62 can-do reactors to t
 Ask you a question, sir. If gasoline goes up into the $5-a-gallon range, what do you think it would do to this country?
 
 [00:27:08] Caller 2:  
-It would cause us to do what we needed to do for 30 years. In fact, you ought to put all of the factories in the United States on a 24/7 schedule, which would save a lot of energy, and put every house on fiber optics and the equivalent of co-generating rules. When there's a problem, you dump things.
+It would cause us to do what we've needed to do for 30 years. In fact, you ought to put all of the factories in the United States on a 24/7 schedule, which would save a lot of energy, and put every house on fiber optics and the equivalent of co-generating rules. When there's a problem, you dump things.
 
 [00:27:29] Art Bell:  
 Well, that's interesting. So, in other words, you'd be able to turn off everybody's power. Is what it comes down to. I'm not sure that I like that solution. Thank you very much. I understand that it's good to save energy, certainly, but rolling blackouts by computer design-no, there has got to be a better way. You know, oil determines our quality of life in this country. That-that's not an arguable point. It-it determines our econ-it's our economic livelihood. It oil greases the skids for everything that happens in America. So if the oil drop dries up, so do we. And if the price of gasoline goes to $5 or wherever it's headed from there, we also dry up, as in a immediate recession and a very quick depression, I would think. I mean, it's a very serious matter, and it's getting very serious right now. I'm looking forward to tonight's guest. West of the Rockies, you're on the air.
@@ -680,7 +680,7 @@ Yeah.
 That eliminates a lot of things I can say to you. For the average person who owns a car and commutes maybe an hour to work or 45 minutes to work, like down in the LA area? I'm trying to think myself, but at some $3, $4, $5, $6, $7 a gallon, somewhere in that range, there's a break point for them where they virtually can't afford to go to work.
 
 [00:55:49] Matt Savinar:  
-Yeah. Well, also, what people have to understand here, you'll get a lot of folks who will just in their mind they'll calculate, okay, well, if oil goes to $3 or $4 a gallon, how much more will I have to spend per month or per week, and can I afford that? And that's really only doing the actual situation is far worse because the higher the price of oil goes, it puts a drag on the entire economy. So if oil goes to $3 or $4 a gallon, it's not just a matter of the individual driver having to spend more; they may not have a job because whatever job they are driving to was probably in some way dependent on oil.
+Yeah. Well, also, what people have to understand here, you'll get a lot of folks who will just in their mind they'll calculate, okay, well, if oil goes to $3 or $4 a gallon, how much more will I have to spend per month or per week, and can I afford that? And that's really only doing the actual situation is far worse because the higher the price of oil goes, it puts a drag on the entire economy. So if oil goes to $3 or $4 a gallon, it's not just a matter of the individual driver having to spend more; they may not have a job because whatever job they are driving to is probably in some way dependent on oil.
 
 [00:56:20] Art Bell:  
 Well, and then a lot of things around us-the telephone over here-it's plastic. That's got oil in it, a petroleum product and stuff, right? So everything, and then the cost of transport of everything goes up. So the entire economy, right? Everything you pay for goes up.
@@ -728,7 +728,7 @@ Well, I mean, we're looking at just a complete meltdown of the modern economy, b
 A complete meltdown of our modern economy.
 
 [00:59:32] Matt Savinar:  
-We're looking at you know folks who are leaving college today. By the time they're middle age, we're going to be in a rapidly deindustrializing society.
+We're looking at you know folks who are leaving college today. By the time they're middle aged, we're going to be in a rapidly deindustrializing society.
 
 [00:59:41] Art Bell:  
 Deindustrializing.
@@ -746,7 +746,7 @@ We're going back to the Stone Age.
 The stone.
 
 [00:59:47] Matt Savinar:  
-Because the thing with the horse and buggy, what people forget is that for instance, all the resources that we use to create horse and buggies and all the things that we had in the 17 and 1800s.
+Because the thing with the horse and buggy, what people forget is that for instance, all the resources that we used to create horse and buggies and all the things that we had in the 17 and 1800s.
 
 [00:59:58] Art Bell:  
 Yes.
@@ -896,7 +896,7 @@ We're in the you know, if you look, we've got
 Economically feasible oil.
 
 [01:12:21] Matt Savinar:  
-Yeah, we've got about one generation of economically feasible oil. Now, we'll probably be somebody on the planet. We'll probably still be using oil in some capacity even 100 or 150 years from now, but it won't. You know, that will be a very a relatively small number of people who all have access to what we would consider modern energy.
+Yeah, we've got about one generation of economically feasible oil. Now, we'll probably be somebody on the planet. We'll probably still be using oil in some capacity even 100 or 150 years from now, but it won't. You know, that will be a very a relatively small number of people who will have access to what we would consider modern energy.
 
 [01:12:39] Art Bell:  
 All right, so that percentage of people are due to die unless something happens. All right. Let's talk about that for a second. There are alternatives now. There are some. There's solar, wind, hydrogen. They're talking that one up big in California and nationally. Biomass, ethanol, all these things that we're sort of toying with at the margins. What do you see there?
@@ -1214,7 +1214,7 @@ And also, the there's all sorts of other problems. We have hydrogen. It's the sm
 Oh.
 
 [01:40:03] Matt Savinar:  
-Okay. Hydrogen fuel cells require right now 20 grams of platinum per hydrogen fuel cell. Now, if we mass produce them, we might be able to get it down to 10 grams. The thing is, there's only 7 billion grams of platinum in the earth. Platinum is is already we already need that platinum for technological purposes because platinum is necessary for things like computers and cell phone, you know, all of our technology.
+Okay. Hydrogen fuel cells require right now 20 grams of platinum per hydrogen fuel cell. Now, if we mass produce them, we might be able to get it down to 10 grams. The thing is, there's only 7 billion grams of platinum in the earth. Platinum is is already we already need that platinum for technological purposes because platinum is necessary for things like computers and cell phones, you know, all of our technology.
 
 [01:40:23] Art Bell:  
 Right.
@@ -1466,7 +1466,7 @@ Right, well, it's hooked up to a generator. Is what I'm trying to say.
 Yes,
 
 [01:59:11] Matt Savinar:  
-I'm familiar. I know that there's a gentleman in Japan who supposedly has created such a device? I don't know specifically about the device that you're talking about. But what the point I have to get through people's minds is that these things are all wonderful and of themselves. Okay, and whoever's making this, I wish them all the luck in the world. If I had money, I'd give them money to try and you know support it and scale it up. But we're talking about the retrofitting of a $40 trillion international infrastructure.
+I'm familiar. I know that there's a gentleman in Japan who supposedly has created such a device? I don't know specifically about the device that you're talking about. But what the point I have to get through people's minds is that these things are all wonderful in and of themselves. Okay, and whoever's making this, I wish them all the luck in the world. If I had money, I'd give them money to try and you know support it and scale it up. But we're talking about the retrofitting of a $40 trillion international infrastructure.
 
 [01:59:39] Art Bell:  
 In other words, sir, even if this guy's motor is the real McCoy, you know, and we've got to have some doubt about that, right? But even if it is, he's saying it's not going to stop what he's just outlined is coming.
@@ -1838,7 +1838,7 @@ Well, right. Shale oil has been one of these things now for decades. Now, there'
 Well, I don't argue with your the inevitability of what you say. All I'm saying is this: this could definitely save it off and give us a chance to, number one, free ourselves from our dependence on foreign oil, and also give us a chance to develop the technology that would enable us to stave off the Stone Age scenario that you unfortunately laid out.
 
 [02:26:23] Matt Savinar:  
-Yeah, the problem is even if this is is viable, a we're not really dependent on foreign oil. We actually get a relatively small portion of our total oil consumption from foreign oil. It's a globally traded commodity, so even if we got off, we have about two million barrels a day from Saudi Arabia, for instance. Even if we got off Saudi Arabian oil and we only get in it, we somehow manage to produce an extra two million per day from our own soil because it's globally traded. It wouldn't make that big of a difference in the price. Now, if this oil is comes, let's say this oil comes online, it's introduced into the market and it staves, it puts off the collapse by five years or ten years or whatever. As long as oil prices remain semi reasonable, and $55 is still semi reasonable. We're not going to invest in alternatives, and so it's still essentially the same problem that we're in. It's a Catch-22. If we get more oil, then the market isn't going to give a signal to switch to alternatives. Then these are very modest alternatives that we have. And again, you know, I'd be thrilled if shale oil came online was producing millions of barrels a day because hey, it buy us a couple, you know, might buy us some extra time. But the ultimate end game is still the same. You know,
+Yeah, the problem is even if this is is viable, a we're not really dependent on foreign oil. We actually get a relatively small portion of our total oil consumption from foreign oil. It's a globally traded commodity, so even if we got off, we have about two million barrels a day from Saudi Arabia, for instance. Even if we got off Saudi Arabian oil and we only get in it, we somehow manage to produce an extra two million per day from our own soil because it's globally traded. It wouldn't make that big of a difference in the price. Now, if this oil is comes, let's say this oil comes online, it's introduced into the market and it staves, it puts off the collapse by five years or ten years or whatever. As long as oil prices remain semi reasonable, and $55 is still semi reasonable. We're not going to invest in alternatives, and so it's still essentially the same problem that we're in. It's a Catch-22. If we get more oil, then the market isn't going to give a signal to switch to alternatives. Then these are very modest alternatives that we have. And again, you know, I'd be thrilled if shale oil came online was producing millions of barrels a day because hey, it would buy us a couple, you know, might buy us some extra time. But the ultimate end game is still the same. You know,
 
 [02:27:33] Art Bell:  
 East of the Rockies, you're on the air with Matt Savinar. Hi.
