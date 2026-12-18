@@ -160,7 +160,7 @@ They do. So you know, I'm up against a very heavy political machine, and everybo
 [00:22:07] Art Bell:  
 That's exactly right. All right, stay right there. I would like to get a sense of how the news conference went. A lot of Arizona media, of course, were present for her announcement, and it's going to create much of a stir in Phoenix. Believe me. So here you've got it, Frances Emma Barwood running for Secretary of State of Arizona. This is Coast to Coast AM.
 
-[00:23:07] Ross Mitchell:  
+[00:23:07] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here again is
 
 [00:23:15] Art Bell:  
