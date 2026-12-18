@@ -272,7 +272,7 @@ It becomes a lot more practical at 300 miles an hour.
 All right. Going further, you are about to do a flight, I guess, for the press in the spring. This coming spring, is that correct?
 
 [00:35:06] Paul Moller:  
-That is our intention. Right. We actually we cannot start construction of the lake until April because of the erosion issues in the rainy season, but as soon as that's complete, and we figure that's like a month and a half, then we would be in a position to start test flying before the press. Prior to that, of course, we'll be flying privately.
+That is our intention. Right. We actually we cannot start construction of the lake until April because of the erosion issues in the rainy season, but as soon as that's complete, and we figure that's like a month, a month and a half, then we would be in a position to start test flying before the press. Prior to that, of course, we'll be flying privately.
 
 [00:35:27] Art Bell:  
 What do you well, sure. What do you anticipate they will see? I mean, what are you going to show them when they get there in spring?
@@ -524,7 +524,7 @@ Oh yes, I mean actually, we've seen it on Peter Jennings already. He showed one 
 All right. I guess I'd love to be involved in what you're doing. Are you having fun?
 
 [00:55:14] Paul Moller:  
-Oh yes, I'm having fun. Other than the fact I spend so much of my time raising the capital to make this whole thing happen. Yes. You know, I'm a technologist. I love nothing better than either designing or actually doing something with my hands, and I end up so much involved in the financial world of necessity because this is not as something that you can do like I started out in my garage. It's not really a hobby, but certainly something relatively inexpensive. Today, I have to have really superb people working with me. Great, you know, great people of electronics, software, and hardware to make this happen. I can't do it on my own any longer.
+Oh yes, I'm having fun. Other than the fact I spend so much of my time raising the capital to make this whole thing happen. Yes. You know, I'm a technologist. I love nothing better than either designing or actually doing something with my hands, and I end up so much involved in the financial world of necessity because this is not as something that you can do like I started out in my garage as not really a hobby, but certainly something relatively inexpensive. Today, I have to have really superb people working with me. Great, you know, great people of electronics, software, and hardware to make this happen. I can't do it on my own any longer.
 
 [00:55:55] Art Bell:  
 Sure, with an operational Skycar in controlled airspace, would it be? Do you envision it being possible for the person in the driver's seat to disengage the computers, or would that not be allowed?
@@ -602,7 +602,7 @@ Well, you know, the first for the first time when NASA went into space, they end
 You were in front of Congress. What did you tell them? And what did you tell them?
 
 [01:02:32] Paul Moller:  
-I was attempting, along with everybody else, to get them to provide money. I wasn't asking for money for myself. I was asking for money for NASA Langley in particular. And I was just simply saying that they needed to pay more attention to aeronautics because that's the transportation system, at least a good deal of the transportation system of the future. But most of them weren't listening. So we decided, as a group, that when they came along, when they could no longer drive on the highway, which we figures within the next ten years that they might start paying attention to us again.
+I was attempting, along with everybody else, to get them to provide money. I wasn't asking for money for myself. I was asking for money for NASA, NASA Langley in particular. And I was just simply saying that they needed to pay more attention to aeronautics because that's the transportation system, at least a good deal of the transportation system of the future. But most of them weren't listening. So we decided, as a group, that when they came along, when they could no longer drive on the highway, which we figures within the next ten years that they might start paying attention to us again.
 
 [01:03:08] Art Bell:  
 I, they weren't listening. I mean, they obviously, when you were testifying, weren't interested. I mean, could you really tell?
@@ -629,7 +629,7 @@ All right, doctor, hold on. Traffic comes to a standstill. Imagine, 300, 350 mil
 Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:05:50] Art Bell:  
-And what a ride it will be! Now, this is not a dream. It's not just a vision. It's the real McCoy. And if you want to see it, a picture of it on the website, `coasttocoastam.com`. Just click on our guest link right there, and there will be the M400 Skycar. It's real McCoy, folks, and it's really just around the corner. I say, why wait for the government to chase UFOs? Chase them yourself in the Skycar, Dr. Moller. Once again, Dr. Interesting question from the audience. How do you plan to deal with things that could be hazardous to flight, as they are now for flight, like thunderstorms, for example?
+And what a ride it will be! Now, this is not a dream. It's not just a vision. It's the real McCoy. And if you want to see it, there's a picture of it on the website, `coasttocoastam.com`. Just click on our guest link right there, and there will be the M400 Skycar. It's real McCoy, folks, and it's really just around the corner. I say, why wait for the government to chase UFOs? Chase them yourself in the Skycar, Dr. Moller. Once again, Dr. Interesting question from the audience. How do you plan to deal with things that could be hazardous to flight, as they are now for flight, like thunderstorms, for example?
 
 [01:06:47] Paul Moller:  
 Well, the vehicle itself is relatively stable, comparable to a you know the jet transport today, the large planes. But you still wouldn't want to fly through a thunderstorm. You're going to have to fly around that. There's not any. I mean, even commercial airliners today is as safe as they are. Don't dare venture into a thunderstorm. But you certainly have on board all of the information. Remember, you've got the central control. We have the kind of weather reporting accuracy that you would expect in the coming years with increasing computer capability. So we'll know where everything is, and it'll be programmed around that. The beauty of a virtual highway is the virtual highway can change. It doesn't. It's not concrete sitting on the ground, and there's no options. If you've got a thunderstorm, the virtual highway goes around the thunderstorm, and everybody follows in line, computerized around that same storm.
@@ -683,7 +683,7 @@ Well, that's right. You own the company, I guess, huh?
 Well, it's just the nature of stock investing. I cannot promote my company.
 
 [01:09:29] Art Bell:  
-All right. Well, then I do it for you.
+All right. Well, then I did it for you.
 
 [01:09:31] Paul Moller:  
 Okay,
@@ -848,7 +848,7 @@ And that may be confidential. Oh. Thank you. It should. It certainly should help
 But
 
 [01:24:37] Paul Moller:  
-But we've got some great coverage. We're also got a major programming coming out on TechTV, and also on Discovery Channel. So with that, perhaps it'll get the attention that we need.
+But we've got some great coverage. We've also got a major programming coming out on TechTV, and also on Discovery Channel. So with that, perhaps it'll get the attention that we need.
 
 [01:24:50] Art Bell:  
 Perhaps so. All right, coming in the next hour, I would, you know, people obviously have a lot of excitement and interest in questions about the Skycar. So if it's okay with you, I'll throw the lines open. We'll see what they have. Is that okay?
@@ -1100,7 +1100,7 @@ Hello, Art.
 Hello.
 
 [01:44:02] Caller 7 (Nick):  
-This is Nick from October.
+This is Nick from Oak Harbor.
 
 [01:44:04] Art Bell:  
 Hey there.
@@ -1202,7 +1202,7 @@ Oh yeah, I think it's pretty sporty right now. If you've had a chance,
 It certainly is. Wildcard line, you're on the air with Dr. Moller. Hi.
 
 [01:52:29] Caller 9:  
-Hey, howdy, y'all! Good to have you back. It's like Christmas every weekend.
+Hey, howdy, Art! Good to have you back. It's like Christmas every weekend.
 
 [01:52:32] Art Bell:  
 Oh, thank you.
@@ -1388,7 +1388,7 @@ Yeah, I just had a question. I have some major aesthetic concerns regarding thes
 Well, most of them, if they're as quiet as we intend them to be, would be you wouldn't even know they're there because most of them would be from 5,000 feet to 20,000 feet.
 
 [02:00:58] Caller 14 (Jim):  
-Well, what about the zone where they have to interact before getting up there? That's the big question. People are going to take off from the rooftops; they have to get up there somehow, and there is going to be all kinds of chaos. When you said they were unregulated up to the point they reach the highway, right?
+Well, what about the zone where they have to interact before getting up there? That seems like the big question. If people are going to take off from the rooftops; they have to get up there somehow, and there is going to be all kinds of chaos. When you said they were unregulated up to the point they reach the highway, right?
 
 [02:01:12] Paul Moller:  
 Well, they would go along since you are controlled at all times.
