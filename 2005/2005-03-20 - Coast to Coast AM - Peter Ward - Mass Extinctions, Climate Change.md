@@ -701,7 +701,7 @@ Come on, you've written about this.
 I do know something about it.
 
 [00:52:00] Peter Ward:  
-You do, and the last time I was on your show was right before the wonderful movie, The Day After Tomorrow, came out because I've gotten the script, and we had a wonderful three hours. Luckily, over that little deal.
+You do, and the last time I was on your show was right before the wonderful movie, The Day After Tomorrow, came out because I've gotten the script, and we had a wonderful three hours, went over that little deal.
 
 [00:52:10] Art Bell:  
 Yes, it really caused quite a stir, you know.
@@ -1187,7 +1187,7 @@ Well, the scariest point, as you well know, is that if it isn't gasoline that re
 That'd be right.
 
 [01:23:33] Peter Ward:  
-And the scary part I saw was that the San Joaquin Valley, for instance, is going to have a whole lot more salt injected into it, and that's kind of the California breadbasket. I saw one estimate that something like 20% to 30% of the Earth's crops are formed or at least grown in deltas, and the deltas of the world are going to suffer the most of sea level rise. So if we have even a couple of meters sea level rise, we're going to lose an awful lot of crop-growing area.
+And the scary part I saw was that the San Joaquin Valley, for instance, is going to have a whole lot more salt injected into it, and that's kind of the California breadbasket. I saw one estimate that something like 20% to 30% of the Earth's crops are formed or at least grown in deltas, and the deltas of the world are going to suffer the most from sea level rise. So if we have even a couple of meters sea level rise, we're going to lose an awful lot of crop-growing area.
 
 [01:24:01] Art Bell:  
 A lot of these dire predictions, Peter, come from computer modeling, right?
@@ -1430,7 +1430,7 @@ So it's probably in some areas even more. It's a gigantic problem, and I think i
 Including the Iraq War.
 
 [01:43:14] Peter Ward:  
-Well, including Iraq War, including how we deal with the Israeli Palestinian conflict, including how we deal with Tehran, including how we deal with Saudi Arabia. Our entire viewpoint is sort of immersed in the fact that that is the world center of oil.
+Well, including Iraq War, including how we deal with the Israeli Palestinian conflict, including how we deal with Tehran, including how we deal with Saudi Arabia. Our entire viewpoint is sort of immersed in the fact that that is the world's center of oil.
 
 [01:43:27] Art Bell:  
 All right, if we agree that oil is shaping our foreign policy, which is not then necessarily always the most, would it be the right word, ethical course to take. I mean, it probably makes us bend and do things we wouldn't otherwise do if it's that scale and that big. Then why aren't we doing these things, cutting back, using, you know, automobiles that get twice or three times the gas mileage, all the things that you say we could be doing. Why do you think we're not? You think why?
@@ -1805,7 +1805,7 @@ Yeah, there's going to be a pressure wave of some sort. You're right.
 A good job, perhaps, for a model, considering we model everything else. So why not model an air burst over water? It's more likely than land.
 
 [02:05:30] Peter Ward:  
-Yeah, I could find that out actually. About two days, I'll get back to you.
+Yeah, I could find that out actually in about two days. I'll get back to you.
 
 [02:05:33] Art Bell:  
 Really?
@@ -2192,7 +2192,7 @@ Okay. The second point is about three or four months ago, I read letters by two 
 Do you work for Exxon?
 
 [02:27:43] Caller 14 (Paul):  
-And one final thing I might throw in: the alignment of the planets.
+And one final thing I might throw in is the alignment of the planets.
 
 [02:27:46] Art Bell:  
 Whoa, whoa, whoa, hold on! That was a question. Okay. Do you work for Exxon?
@@ -2249,7 +2249,7 @@ Kind of. You know, there's been some alterations, and it's really related back t
 And volcanoes seem to have a lot to do with this process, don't they?
 
 [02:30:03] Peter Ward:  
-They do, but volcanoes again-the heat flow from the Earth is pretty constant over sort of million-year intervals. So we can almost, at least in terms of looking at the ice ages, it's pretty constant. You know, if you take it over year by year, say, "Hey, this year we have volcanoes, next year we don't," but taken over longer time cycles, heat flow is about the same.
+They do, but volcanoes again-the heat flow from the Earth is pretty constant over sort of million-year intervals. So we can almost, at least in terms of looking at the ice ages, it's pretty constant. You know, if you take it over year by year and say, "Hey, this year we have volcanoes, next year we don't," but taken over longer time cycles, heat flow is about the same.
 
 [02:30:23] Art Bell:  
 All right, hold it right there. Peter Ward is my guest. Fascinating stuff. I'm sure you have questions, judging from the way the phones are ringing. You obviously do. From the High Desert, in the nighttime where we do all our business, this is Coast to Coast AM. I'm Art Bell.
@@ -2465,7 +2465,7 @@ Oh yeah, it does an awful lot. Well, it certainly gives us the tides. Tides are 
 So, when everything was new, there were a lot of rogue things whisking about to hit us. But now we're a little bit older, and most of them have either hit or not. Is that fair to say?
 
 [02:47:39] Peter Ward:  
-Oh yes, and the reason we're not being hit is because of Jupiter. And one of the reasons that I think the Earth is so rare is that if you don't do not have a Jupiter-sized planet at the distance of our Jupiter, you're hit a whole lot more. So any planet that does not have a Jupiter in its system that it's the right distance gets blasted and blasted and blasted over and over and over.
+Oh yes, and the reason we're not being hit is because of Jupiter. And one of the reasons that I think the Earth is so rare is that if you don't do not have a Jupiter-sized planet at the distance of our Jupiter, you're hit a whole lot more. So any planet that does not have a Jupiter in its system that is the right distance gets blasted and blasted and blasted over and over and over.
 
 [02:48:02] Art Bell:  
 People may remember the how many objects hit Jupiter just not very long ago. It was what, 13 or something?
