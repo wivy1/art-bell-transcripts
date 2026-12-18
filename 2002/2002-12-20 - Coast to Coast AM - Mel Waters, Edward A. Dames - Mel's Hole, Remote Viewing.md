@@ -566,7 +566,7 @@ Goes down a thousand feet. Bring the sheep up. Sheep is dead. They cut into the 
 Yeah.
 
 [00:26:47] Mel Waters:  
-Like you know, like you see at the aquarium. You know, a pinniped, a baby seal. That's what it looks like. But the eyes are so odd. They we're all described the same thing. It looked like it had eyes of a human being, you know. You look at a seal picture of a seal; it's got these black eyes. Right, thing had like human-looking eyes.
+Like you know, like you see at the aquarium. You know, a pinniped, a baby seal. That's what it looks like. But the eyes are so odd. They we're all described the same thing. It looked like it had eyes of a human being, you know. You look at a seal, a picture of a seal; it's got these black eyes. Right, thing had like human-looking eyes.
 
 [00:27:07] Art Bell:  
 Oh man!
@@ -2431,7 +2431,7 @@ Hi, this is Clovis from St. Paul.
 Yes, sir.
 
 [02:39:13] Caller 10 (Clovis):  
-Art, first I want to say, man, I've been listening for like five, six, seven years. It's been really entertaining. You opened my eyes. Ed, too. I've been listening to you on Art Bell just as long. But Ed, I want to take you to task. I remember a while ago, maybe a year or so ago, you said you were going to find the wreckage of the Amelia Earhart airplane.
+Art, first I want to say, man, I've been listening to you for like five, six, seven years. It's been really entertaining. You opened my eyes. Ed, too. I've been listening to you on Art Bell just as long. But Ed, I want to take you to task. I remember a while ago, maybe a year or so ago, you said you were going to find the wreckage of the Amelia Earhart airplane.
 
 [02:39:36] Edward A. Dames:  
 Three years ago.
