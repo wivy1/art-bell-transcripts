@@ -859,7 +859,7 @@ Uh huh. Well, I'm just curious about it.
 And now I'll tell you this, sir. And I've got to go because we're about out of time. But if you travel to Europe or you travel to Asia and you convert your dollars and then you begin to spend them, you will realize how very little your money means because the dollar hardly goes anywhere. In fact, it's scary. Went to Tokyo, got two Cokes and a beer, and it was about 40 bucks. Can you imagine that?
 
 [00:39:16] Art Bell:  
-Good music, bumper music for the subject coming up. We're going to talk about Bigfoot. James McMullen is about to join us. And for about 23 years, James has been a full-time author, naturalist, and independent tracker of the endangered Florida panther in the swamplands. As an environmental education teacher and wildlife lecturer on the panther and the Everglades, he taught thousands of students state and nationwide. A matter of fact, he's got a New York Times bestseller, Cry of the Panther: Quest of a Species. Now, check this - going into its fourth printing. It's an account of his intense tracking experience in the Glades with the endangered big cat. "For all those years of tracking the panther, I also have had," he says, "unexplained encounters with physical evidence and unaccountable strange sightings of an unknown creature known as Bigfoot." So, we're going to talk to somebody who, you know, there's a bunch of Bigfoot hunters out there and Bigfoot enthusiasts, but here's a man who has tracked wildlife for all his adult life, virtually, and claims to have encountered evidence of what we know or we have been told is - we'll talk about what Bigfoot actually may be, what Bigfoot really is, and what Bigfoot is not. Whether Bigfoot is actually living today, a sort of a throwback to something from our very ancient times, indeed prior to the time when man walked on Earth, or is Bigfoot some sort of genetic mutation, or is Bigfoot some sort of dimensional breakthrough? All of these theories and many more have been forwarded. We'll find out what James McMullen thinks Bigfoot is. Coming up shortly. Well, all right. Coming up now, James McMullen. And for most of his adult life, the last 23 years, he's been tracking animals in Florida. And he did have one extremely unusual encounter that he's going to tell us about. But right now here is Jim. Jim, welcome.
+Good music, bumper music for the subject coming up. We're going to talk about Bigfoot. James McMullen is about to join us. And for about 23 years, James has been a full-time author, naturalist, and independent tracker of the endangered Florida panther in the swamplands. As an environmental education teacher and wildlife lecturer on the panther and the Everglades, he taught thousands of students state and nationwide. As a matter of fact, he's got a New York Times bestseller, Cry of the Panther: Quest of a Species. Now, check this - going into its fourth printing. It's an account of his intense tracking experience in the Glades with the endangered big cat. "For all those years of tracking the panther, I also have had," he says, "unexplained encounters with physical evidence and unaccountable strange sightings of an unknown creature known as Bigfoot." So, we're going to talk to somebody who, you know, there's a bunch of Bigfoot hunters out there and Bigfoot enthusiasts, but here's a man who has tracked wildlife for all his adult life, virtually, and claims to have encountered evidence of what we know or we have been told is - we'll talk about what Bigfoot actually may be, what Bigfoot really is, and what Bigfoot is not. Whether Bigfoot is actually living today, a sort of a throwback to something from our very ancient times, indeed prior to the time when man walked on Earth, or is Bigfoot some sort of genetic mutation, or is Bigfoot some sort of dimensional breakthrough? All of these theories and many more have been forwarded. We'll find out what James McMullen thinks Bigfoot is. Coming up shortly. Well, all right. Coming up now, James McMullen. And for most of his adult life, the last 23 years, he's been tracking animals in Florida. And he did have one extremely unusual encounter that he's going to tell us about. But right now here is Jim. Jim, welcome.
 
 [00:41:47] James McMullen:  
 Yes, happy to be here. And I'd like to thank you for that wonderful introduction.
@@ -976,7 +976,7 @@ Fantastic.
 That's just the way it is.
 
 [00:52:03] James McMullen:  
-A fantastic story.
+That's a fantastic story.
 
 [00:52:04] Art Bell:  
 That's a true story. Yeah. And so-
@@ -1288,7 +1288,7 @@ Oh, sure.
 Tonight, you would allow me to?
 
 [01:23:58] James McMullen:  
-Oh, absolutely, sure, sure. That would be very helpful to other trackers in key areas that may be tracking Bigfoot and you know that sort. It might help them out a little bit.
+Oh, absolutely, sure, sure. That would be very helpful to other trackers in key areas that may be tracking Bigfoot and you know, that sort of thing. It might help them out a little bit.
 
 [01:24:07] Art Bell:  
 This is very impressive, and so I'm going to do exactly that.
@@ -1495,13 +1495,13 @@ And it's one I go in great detail in the book about that.
 Go into some detail here, please. What did you find?
 
 [01:46:47] James McMullen:  
-Well, basically, what it is is an extremely remote area. In fact, I was tracking deer at the time, tracking deer to find panther tracks, and people know what I'm talking about. Deer is prey of the panther, so a lot of times you would track the prey to find the panther. In the process, I came on to a bush cave. It was huge tree overhang, very dense. You had to get down on your knees to go into it. I thought in the beginning that it may have been a black bear lair or a female setting up to have cubs, that sort of thing. So I was very cautious when I went into this bush cave, vegetal den. I had to crawl in. Interesting enough, when I was on all fours, the tree overhangs, the branches were roughly about three feet above me. Okay, so in I went, and when I went in there, I had a very good smell of the scent. People down here again call them skunk apes. So we're talking about basically a species smells like a skunk, but it looks like an ape. But I carry it much further than that. And what I smelled was a very thick, not skunky smell, but more sweat and like real wet leather and a very strong, like something that has been burnt.
+Well, basically, what it is is an extremely remote area. In fact, I was tracking deer at the time, tracking deer to find panther tracks, and people know what I'm talking about. Deer is prey of the panther, so a lot of times you would track the prey to find the panther. In the process, I came on to a bush cave. It was a huge tree overhang, very dense. You had to get down on your knees to go into it. I thought in the beginning that it may have been a black bear lair or a female setting up to have cubs, that sort of thing. So I was very cautious when I went into this bush cave, vegetal den. I had to crawl in. Interesting enough, when I was on all fours, the tree overhangs, the branches were roughly about three feet above me. Okay, so in I went, and when I went in there, I had a very good smell of the scent. People down here again call them skunk apes. So we're talking about basically a species smells like a skunk, but it looks like an ape. But I carry it much further than that. And what I smelled was a very thick, not skunky smell, but more sweat and like real wet leather and a very strong, like something that has been burnt.
 
 [01:48:32] Art Bell:  
 Oh my!
 
 [01:48:34] James McMullen:  
-And in I went, and I have to tell you that there were two impressions that if they were a laydown site, resting site, in the back part, and this thing was probably roughly about maybe 15 feet in diameter. So it wasn't a big one. And the only reason I went in there is because my eye caught this hole in the vegetation. There were two laydown sites, and if they were black bear laydown sites, that puts those bears enormous. Okay, and you could even see the impressions on the dead leaves of where the creature had laid out his long arm, and it weighed down into the leaves like he had his head down on his arm. Okay, I measured one of the resting sites, the laydown sites, and it appeared to be somewhere in the area of six and a half feet long. The reason that was, it wasn't six and a half feet; it was more like seven or over seven feet long. But appeared as though the knee, there was a knee indentation in the leaves itself, to where it looked like, let's assume it's Bigfoot, had brought its knees up a little bit.
+And in I went, and I have to tell you that there were two impressions that if they were a laydown site, a resting site, in the back part, and this thing was probably roughly about maybe 15 feet in diameter. So it wasn't a big one. And the only reason I went in there is because my eye caught this hole in the vegetation. There were two laydown sites, and if they were black bear laydown sites, that puts those bears enormous. Okay, and you could even see the impressions on the dead leaves of where the creature had laid out his long arm, and it weighed down into the leaves like he had his head down on his arm. Okay, I measured one of the resting sites, the laydown sites, and it appeared to be somewhere in the area of six and a half feet long. The reason that was, it wasn't six and a half feet; it was more like seven or over seven feet long. But appeared as though the knee, there was a knee indentation in the leaves itself, to where it looked like, let's assume it's Bigfoot, had brought its knees up a little bit.
 
 [01:50:03] Art Bell:  
 Okay.
@@ -1786,7 +1786,7 @@ How you doing, Art?
 All right.
 
 [02:11:54] Caller 17 (Eric):  
-I'm Eric from Iowa, and I was wondering. Now you said the climates and whatnot. Well, I have. I heard something really scary. I haven't really seen it, but down the backwoods, and I heard something like take off through the brush. And I do know what deer and whatnot sound like, you know. And this took very big steps, very long strides, and broke a lot of branches. And then it was just like silence. But of course, I turned tail and ran the other direction.
+I'm Eric from Iowa, and I was wondering. Now you said the climates and whatnot. Well, I have. I heard something really scary. I haven't really seen it, but I was down in the backwoods, and I heard something like take off through the brush. And I do know what deer and whatnot sound like, you know. And this took very big steps, very long strides, and broke a lot of branches. And then it was just like silence. But of course, I turned tail and ran the other direction.
 
 [02:12:20] Art Bell:  
 That would have been my move too.
@@ -2122,7 +2122,7 @@ And during the time when you had your first sighting, when you were in your van 
 To discount it?
 
 [02:36:32] Caller 22:  
-Yeah. If you had the interest, why would you want to?
+Yeah. If you had the interest, why would you want to discount it?
 
 [02:36:37] James McMullen:  
 Oh, why would I try and discount it?
@@ -2185,7 +2185,7 @@ Something getting closer and closer.
 Right.
 
 [02:42:12] Caller 23 (Kevin):  
-And I don't know. I thought it was people at first, but just kept getting closer and louder.
+And I don't know. I thought it was people at first, but it just kept getting closer and louder.
 
 [02:42:18] Art Bell:  
 Right.
