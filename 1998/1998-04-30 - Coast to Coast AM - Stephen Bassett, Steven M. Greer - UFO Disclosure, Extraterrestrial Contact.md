@@ -38,7 +38,7 @@ Yeah, it's really really heavy government regulations up here on what you can se
 So I guess I better not say anything bad about the Canadian government.
 
 [00:09:31] Caller 1:  
-Watch what you say, or they'll come down hard on you. I think they're going after Howard Stern right now. I don't know for sure. Unfortunately, I get you up on a Seattle station, but doesn't always come in. Depends what the weather's like outside.
+Watch what you say, or they'll come down hard on you. I think they're going after Howard Stern right now. I don't know for sure. Unfortunately, I get you up on a Seattle station, but it doesn't always come in. It depends what the weather's like outside.
 
 [00:09:42] Art Bell:  
 Yeah, KOMO in good condition should come roaring up there.
@@ -50,7 +50,7 @@ Absolutely, yeah. So I listen to KOMO. So my question is to you. I've been liste
 Ah, that's all right. Let your dog go crazy. I can handle it. What is your weird experience?
 
 [00:10:01] Caller 1:  
-Okay, well, Edmonton is, I guess, kind of the prairies. I don't know if you've ever been northern Canada. It's kind of the prairies. Lots of big river valleys and run a river valley here. And this was a couple years ago in the wintertime, and I was tobogganing with some friends, and it was I don't know, not very cold outside, maybe minus ten. I'm not sure Fahrenheit. Sorry, excuse my ignorance, but I only know Celsius. But we were tobogganing, and all of a sudden the sky just. This is about ten o'clock at night, and the sky just lit up, right? Right. Like brighter than daylight. This was insane, right? So we're in this river valley, and I can see as far as the eye can see, and it's so bright, and it's like time almost stopped. So for a second there, and for a second there, I thought, geez, what exploded, right? I thought maybe there was an explosion or something because on the top of the valley there's a oil refinery.
+Okay, well, Edmonton is, I guess, kind of the prairies. I don't know if you've ever been in northern Canada. It's kind of the prairies. Lots of big river valleys and run a river valley here. And this was a couple years ago in the wintertime, and I was out tobogganing with some friends, and it was I don't know, not very cold outside, maybe minus ten. I'm not sure Fahrenheit. Sorry, excuse my ignorance, but I only know Celsius. But we were out tobogganing, and all of a sudden the sky just. This is about ten o'clock at night, and the sky just lit up, right? Right. Like brighter than daylight. This was insane, right? So we're in this river valley, and I can see as far as the eye can see, and it's so bright, and it's like time almost stopped. So for a second there, and for a second there, I thought, geez, what exploded, right? I thought maybe there was an explosion or something because on the top of the valley there's a oil refinery.
 
 [00:10:47] Art Bell:  
 Right.
@@ -755,7 +755,7 @@ If every one of your listeners contributed a dollar, you'd have 10 million bucks
 It's absolutely doable. You know, this is what's very actually frustrating is that there's a Maserati there or Lamborghini that's been built that needs some fuel in the tank. And I think that you know the sad part of it is that meanwhile a lot of these top secret witnesses they're not getting any younger. Some are dying off. We feel that it needs to be moved forward as quickly as possible. I get a lot of extraordinarily naive suggestions from people who say, "Well, just hold a press conference and that'll be the end of it." Well, it won't be the end of it if it's not covered. So to strategically put everything in place so it'll be effective is not a simple matter. It is a huge global campaign, and for example, the to accomplish it so that it actually is heard and not just covered by a few minor local stations is something which would be tantamount to a global multimedia campaign on a subject which currently not on anyone's radar screen as being "quote real" and by "real" I mean important, newsworthy, policymaking, legislatively important, foreign policy important, et cetera.
 
 [01:27:58] Art Bell:  
-Well, you have alluded to some extremely hot stories, and as I said earlier, I have access. You know, to the major networks, I hear from them on a daily basis. And are you telling me, Doctor, that you have got the meat? You may not have $2 million right now, but if NBC, for example, came to Doctor Steven Greer and said, "Okay, lay it out. If you've really got the kind of documentary you're talking about, the kind of witnesses and proof you're talking about, the visual evidence, will do the program with you advising us all the way."
+Well, you have alluded to some extremely hot stories, and as I said earlier, I have access. You know, to the major networks, I hear from them on a daily basis. And are you telling me, Doctor, that you have got the meat? You may not have $2 million right now, but if NBC, for example, came to Doctor Steven Greer and said, "Okay, lay it out. If you've really got the kind of documentary you're talking about, the kind of witnesses and proof you're talking about, the visual evidence, we'll do the program with you advising us all the way."
 
 [01:28:34] Steven M. Greer:  
 Absolutely.
@@ -983,7 +983,7 @@ Yes, my name is Rick, and I'm from Cookeville, Tennessee.
 Hi, Rick. Fine.
 
 [02:04:52] Caller 3 (Rick):  
-Yes, Stephen. One of the last times you're on the program, I believe it was the same time Richard Hoagland was on.
+Yes, Stephen. One of the last times you were on the program, I believe it was the same time Richard Hoagland was on.
 
 [02:04:59] Stephen Bassett:  
 Possibly, yeah.
@@ -1079,7 +1079,7 @@ Yeah, we're way beyond that. I mean, we're way beyond.
 Yeah, I agree. Wildcard line, you're on the air with Stephen Bassett and Art Bell. Hi.
 
 [02:10:01] Caller 4 (John):  
-Yes, good morning, Art. Good morning, Stephen. This is John in Scottsdale. Good morning. I had the opportunity, actually the privilege, a few weeks ago, hosting a presentation given here in Phoenix, in which Mr. Dilettoso, along with Frances Emma Barwood, were featured speakers.
+Yes, good morning, Art. Good morning, Stephen. This is John in Scottsdale. Good morning. I had the opportunity, actually the privilege, a few weeks ago, of hosting a presentation given here in Phoenix, in which Mr. Dilettoso, along with Frances Emma Barwood, were featured speakers.
 
 [02:10:17] Art Bell:  
 Okay.
@@ -1457,7 +1457,7 @@ Hi, this is Ian from Calaveras County, California.
 Yes, sir.
 
 [02:31:09] Caller 8 (Ian):  
-I have one quick comment and then a question for Steve. I guess I have two. First of all, Art, it's been a pleasure listening to you for the last couple years. It's a great way to entertain myself instead of going to sleep at night. Second comment is it seems like there's often a lot of us out here that are interested in pursuing the truth, and in this case, I believe the truth is that they are out there. My question for Steve would be, jumping ahead as a potentialist in life, I was wondering what his thoughts are on where we go when we finally decide as a human race that that they are out there. What does he think we ought to be doing? Obviously, just a military posture seems like it's a little bit silly in this day and age. What would he do if all of a sudden everybody said, okay, they're out there?
+I have one quick comment and then a question for Steve. I guess I have two. First of all, Art, it's been a pleasure listening to you for the last couple years. It's a great way to entertain myself instead of going to sleep at night. Second comment is it seems like there's an awful lot of us out here that are interested in pursuing the truth, and in this case, I believe the truth is that they are out there. My question for Steve would be, jumping ahead as a potentialist in life, I was wondering what his thoughts are on where we go when we finally decide as a human race that that they are out there. What does he think we ought to be doing? Obviously, just a military posture seems like it's a little bit silly in this day and age. What would he do if all of a sudden everybody said, okay, they're out there?
 
 [02:31:57] Stephen Bassett:  
 Well, I'll tell you, my friend, if you weren't on the other end of a phone line and weren't of the same sex, I'd give you a big wet kiss. You just touch my major button here. The work that I do and my fundamental interests are not really disclosure. I mean, it's something that has to happen. My interest is the post paradigm world. This week we had some amazing guests on the Art Bell show: Barbara Marx Hubbard and Al Harrison.
@@ -1499,7 +1499,7 @@ Yeah, you know, you touched on a very important thing. The conspiratorial view o
 And the cost of an open one, a completely open one, could be high too. It's like if everybody was suddenly forced to tell the absolute truth, we'd have bodies littering the streets.
 
 [02:38:52] Stephen Bassett:  
-Yeah, but you see, Art, it's tautology, because one of the reasons that sudden truth would be damaging is because we're 50 years alive.
+Yeah, but you see, Art, that's a tautology, because one of the reasons that sudden truth would be damaging is because we're 50 years alive.
 
 [02:38:58] Art Bell:  
 You got it. That's but what I'm saying is, a sudden absolute truth might be also difficult.
