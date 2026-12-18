@@ -761,7 +761,7 @@ All right. Kynthia, you're going to have to hold on. We're at a break point here
 Well, that would be Art Bell and Richard C. Hoagland and Kynthia, all of us talking about the new image that NASA has provided, and a very good image it is, of the mesa slash face on Mars. However, you seem to think about it. We'll do one more segment, then we'll head toward open lines on a Friday night, Saturday morning.
 
 [01:02:08] Art Bell:  
-All right. Finally, I have managed to get the moving photo to work. Movie, a picture to work. Using my Internet Explorer, Richard.
+All right. Finally, I have managed to get the moving photo to work, the moving picture to work. Using my Internet Explorer, Richard.
 
 [01:02:21] Richard C. Hoagland:  
 Yes.
