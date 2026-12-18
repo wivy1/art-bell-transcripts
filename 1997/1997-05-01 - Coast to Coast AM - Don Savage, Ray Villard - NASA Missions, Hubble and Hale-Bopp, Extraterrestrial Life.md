@@ -4,7 +4,7 @@
 **Guests:** Don Savage, Ray Villard  
 **Topics:** NASA Missions, Hubble and Hale-Bopp, Extraterrestrial Life  
 
-[00:00:00] Unknown Speaker 1:  
+[00:00:00] Unknown Speaker 1 (recording):  
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:27] Art Bell:  
