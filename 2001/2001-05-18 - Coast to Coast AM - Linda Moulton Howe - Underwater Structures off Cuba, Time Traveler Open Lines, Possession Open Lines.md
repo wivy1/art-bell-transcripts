@@ -1805,13 +1805,13 @@ Yes, sir. It has the I got- I can't think of what you call them, but the. Oh wow
 Yes.
 
 [01:45:30] Caller 10 (Harvey):  
-They go from the floor almost to the ceiling, and there's one right after the other. It sees great big things bigger than the Univac thing used to be.
+They go from the floor almost to the ceiling, and there's one right after the other. It's these great big things, bigger than the UNIVAC thing used to be.
 
 [01:45:39] Art Bell:  
 Memory blobs.
 
 [01:45:41] Caller 10 (Harvey):  
-Memory, right? That's it. And what this computer does, it actually reassembles people in another time in another place?
+Memory, right, that's it. And what this computer does, it actually reassembles people in another time, in another place.
 
 [01:45:52] Art Bell:  
 Time travel.
@@ -1886,7 +1886,7 @@ All right, sir.
 I'll see you again. Bye bye.
 
 [01:46:53] Art Bell:  
-Take care. Oh, absolutely. That's my kind of movie. So, The Thirteenth Floor, huh? A gigantic computer on the thirteenth floor, capable of disassembling and reassembling you in another time.
+Take care. Oh, absolutely. That's my kind of movie. So, *The Thirteenth Floor*, huh? A gigantic computer on the 13th floor, capable of disassembling and reassembling you in another time.
 
 [01:49:05] Art Bell:  
 It's a Friday night, Saturday morning, and obviously the veil has lifted for a number of hours here, and we'll see how long it goes. Open lines, one exception there. The first-time caller line is canceled and devoted to possessed people. Now we've not had a plethora of possessed people, but a few, and of course time travelers and we've had so many of those that they're beginning to leak over onto the other lines. The veil is really up.
