@@ -1334,7 +1334,7 @@ Yeah, I mean, it's not impossible. It's highly unlikely, but it's not impossible
 I see.
 
 [02:05:23] Lawrence M. Krauss:  
-It's just because I mean, you have to have a change dramatically from one over to the next, and you could always imagine things get perturbed by something else, and then and that you don't know about, and their orbit changes dramatically, and suddenly they come a lot closer. And I mean, so so it's impossible to rule such things out. It's highly unlikely. It's much more likely that we'll get zapped by something smaller, which would still be pretty darn bad.
+It's just because I mean, you have to have it change dramatically from one over to the next, and you could always imagine things get perturbed by something else, and then and that you don't know about, and their orbit changes dramatically, and suddenly they come a lot closer. And I mean, so so it's impossible to rule such things out. It's highly unlikely. It's much more likely that we'll get zapped by something smaller, which would still be pretty darn bad.
 
 [02:05:47] Art Bell:  
 Oh, sure, something the size of what happened to the dinosaurs would do nicely. I'm sure. Are we prepared to stop something like that now if we saw it coming?
