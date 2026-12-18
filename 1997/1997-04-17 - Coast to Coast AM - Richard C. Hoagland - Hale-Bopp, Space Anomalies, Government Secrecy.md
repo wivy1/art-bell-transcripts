@@ -1846,7 +1846,7 @@ Well, actually, I have new data. There's another data point.
 [02:51:06] Art Bell:  
 All right, another data point we shall get to shortly. If you would like Richard C. Hoagland's material, and a good starting point, I think would be The Monuments of Mars, or you would like a signed first edition? That is an autographed copy, first edition of my book, which is now only going to be available for a few more days. That's how fast it's, and the whole first printing is going to be gone. Either way, for Richard's materials or my new book, The Quickening, you can call 24 hours a day 1-800-864-7991. That's 1-800-864-7991. From the High Desert, this is CBC.
 
-[02:52:05] Unknown Speaker 12:  
+[02:52:05] Unknown Speaker 12 (recording):  
 The talk station, AM 1500 KSTP.
 
 [02:52:46] Ross Mitchell (recording):  
