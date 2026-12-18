@@ -764,7 +764,10 @@ Any well, one of them is called the Triassic. That was the first big one, the Pe
 Now you're back to creationism.
 
 [01:20:04] Lloyd Pye:  
-Well, well, not necessarily. It could be that we're being managed. That we're, you know, we're like an aquarium. Well, I didn't say by whom.
+Well, well, not necessarily. It could be that we're being managed. That we're, you know, we're like an aquarium.
+
+[01:20:11] Art Bell:  
+Well, I didn't say by whom.
 
 [01:20:14] Art Bell:  
 Yeah, well, there you go.
