@@ -2248,8 +2248,11 @@ Well, I mean, have you been listening?
 [02:44:22] Caller 39 (Douglas):  
 Yeah, I mean, you know that the fact is that
 
-[02:44:25] Art Bell:  
-I'm here in the Seattle area. You're in Seattle. Do you have Windows 95?
+[02:44:25] Caller 39 (Douglas):  
+I'm here in the Seattle area.
+
+[02:44:26] Art Bell:  
+You're in Seattle. Do you have Windows 95?
 
 [02:44:29] Caller 39 (Douglas):  
 Yes, I have. I've worked worked with it for quite a long time.
