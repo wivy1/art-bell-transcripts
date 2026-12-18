@@ -441,7 +441,10 @@ Not big ones. They're just so weird that our moon is so large compared to the si
 Well, yeah, all right. But I'm not sure it makes the argument. In other words, from this point of view, and by the way, I guess I'm not scared that there is not life. I'd be sad if there wasn't other life out there. Sad is the right word. We sort of tend to sit here on Earth with what intelligence we have and say, "Look, everything is absolutely perfect, or we couldn't be here." I mean, like for example, the moon and any number of other things. I guess you could discuss the moon's an important one, and all the elements we have and it's just a miracle. It's amazing, but could it really be any other way, Professor? It has to be this way for us to be here as we are right now. So, it's not perhaps as amazing as you think. It's how it has to be for us to be having this conversation right now.
 
 [01:10:02] Peter Ward:  
-Yeah, I don't know. That's called the anthropic principle. I've never bought that thing. I don't like that. I kind of just feel that we are we've won some cosmic lottery. But you know, somebody wins a lottery every single day in this country. It's rare, but it's not impossible.
+Yeah, I don't know. That's called the anthropic principle. I've never bought that thing. I don't like that. I kind of just feel that we are we've won some cosmic lottery. But you know, somebody wins a lottery every single day in this country.
+
+[01:10:14] Art Bell:  
+It's rare, but it's not impossible.
 
 [01:10:16] Art Bell:  
 It's Occam's razor, like though. I mean, it's what it is.
