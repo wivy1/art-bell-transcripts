@@ -103,7 +103,7 @@ Yep.
 [00:22:34] Art Bell:  
 Thank you, and good night, Linda Moulton Howe. Have a safe trip.
 
-[00:27:59] Ross Mitchell:  
+[00:27:59] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:28:43] Art Bell:  
@@ -292,7 +292,7 @@ Analysts say attempts to cool off the economy by raising the cost of money may n
 [00:58:31] Russ Roth:  
 Agriculture Secretary Dan Glickman says he's sending a special SWAT team of investigators to Hudson Foods Incorporated in Columbus, Nebraska, in an effort to help find the source of E. coli bacteria in the company's frozen ground beef. Over one million pounds of the hamburger had to be recalled just last week. This is Russ Rossman on the USA Radio Network.
 
-[01:00:20] Ross Mitchell:  
+[01:00:20] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the Wild Card Line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [01:00:51] Art Bell:  
@@ -442,7 +442,7 @@ I want it. I want it. If I'm going to die, I want to die fighting for something 
 [01:22:36] Art Bell:  
 Hold it there. We're at the bottom of the hour. We'll be right back. Communicating with children might seem easy on the surface, but children have limited experiences and language skills. Adults must be aware and make special adjustments. Learn more in this month's topic of the month article by Myrna Oaks. To get your free copy, send a self-addressed, stamped envelope to Topic of the Month, PO Box 3755, Central Point, Oregon 97520. Communicating with children this month. Topic of the month.
 
-[01:27:44] Ross Mitchell:  
+[01:27:44] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wild card line at 702-727-1295. This is the CBC Radio Network.
 
 [01:28:44] Art Bell:  
@@ -643,7 +643,7 @@ In the past, we've normally just confiscated the pagers and returned them back i
 [01:58:36] Russ Roth:  
 Space shuttle Discovery preparing for its return to planet Earth Monday morning, wrapping up an eleven day mission in space. The shuttle is due to arrive at NASA's Kennedy Space Center at 7:14 a.m. Eastern Time Monday morning. Russ Rossman on the USA Radio Network.
 
-[01:59:57] Ross Mitchell:  
+[01:59:57] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, one eight hundred six one eight T A L K. First time callers, area code 702-727-1222, 702-727-1222, or the Wildcard line at area code 702-727-1295, seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [02:00:49] Art Bell:  
@@ -835,7 +835,7 @@ I'd like to get people before I take the next call, Art. There's something reall
 [02:22:10] Art Bell:  
 All right, we're at the bottom of the hour. So, Adam, just mark that down. When we come back, we'll get to that. In the meantime, if you want a book at half price, books he's held back, hardbacks. All right, it's At Peace in the Light. It's twelve bucks, including the shipping. P.O. Box 1919, Aiken, A I K E N, South Carolina, ZIP code 29802. From an area near Dreamland in the high desert, this is Dreamland. You may be paying too much for your life insurance. Most people are not aware that the premiums for the same level of coverage can be dramatically different from company to company. By shopping around, it's possible to save hundreds or even thousands of dollars. Most people don't have the time nor the expertise to do a proper job of shopping for life insurance, but the best quote organization will do the shopping for you for free. They compare rates from the country's highest rated life insurance companies, and when you call their toll free number, they'll send you a free, no obligation comparison of the policies that represent their best value for you. Listen to this. I'm 40 years old, and Best Quote found a two hundred and fifty thousand dollar term life policy for me for only eighteen dollars a month. The other rates I've been quoted didn't even come close. Find out how tens of thousands of others have saved up to seventy percent on their life insurance. Get your free comparison by calling Best Quote's twenty four hour toll free number now. Call at 1-800-407-4554. That's 1-800-407-4554. Coverage is available in most states.
 
-[02:27:57] Ross Mitchell:  
+[02:27:57] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. One eight hundred six one eight two five five. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [02:28:43] Art Bell:  
