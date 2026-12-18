@@ -168,7 +168,7 @@ It always worries me when this happens because I'm afraid that it might be too l
 Oh yes.
 
 [00:17:54] Whitley Strieber:  
-And some scientists at the University of Norway said that the Gulf Stream had slowed down, which is what had caused this winter situation. Now, this was the destruction of hundreds of millions of trees. It nearly blew over the steeple at Notre Dame Cathedral in Paris. Hundred and thirty mile an hour winds roaring across Europe.
+And some scientists at the University of Norway said that the Gulf Stream had slowed down, which is what had caused this winter situation. Now, this was the destruction of hundreds of millions of trees. It nearly blew over the steeple at Notre Dame Cathedral in Paris. 130-mile-an-hour winds roaring across Europe.
 
 [00:18:20] Art Bell:  
 I recall. I remember the reports. Yes, stunning.
@@ -180,7 +180,7 @@ And that was associated with just a slowing of the Gulf Stream.
 Right.
 
 [00:18:29] Whitley Strieber:  
-The energies that are involved in this are unimaginable. We think of the Earth as belonging to us, but nature' owner is much, much more powerful and much bigger than we are even now.
+The energies that are involved in this are unimaginable. We think of the Earth as belonging to us, but nature on Earth is much, much more powerful and much bigger than we are even now.
 
 [00:18:48] Art Bell:  
 Well, I think what we think is that because it's never changed in our lifetimes, it's hard for us to imagine nature, from our point of view, turning us turning against us in such a way. It's just hard to imagine. It's one of those stable things, like you say, standing on the earth. Nature just doesn't do that. There's weather ups and downs, but there's sort of a general average that's pleasing to humanity. Well, that may not always be so. Bottom of the hour, Whitley, and we'll be right back. I'm Art Bell.
