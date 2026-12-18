@@ -523,7 +523,7 @@ A message from this station and the American Cancer Society. If you keep up with
 [01:08:21] Danielle Lin (recording):  
 This is Danielle Lin, host of A Word on Health. On my program, I interview the leading health authorities in America and offer free sample products each and every week. Listen for A Word on Health Saturday and Sundays right here on many of these TRN radio affiliates.
 
-[01:08:37] Unknown Speaker 6 (recording):  
+[01:08:37] Talk Radio Network program promo (recording):  
 Every Saturday and Sunday morning at ten Pacific time, Danielle Lin will educate you on a variety of health topics. Listen in on Talk Radio Network.
 
 [01:09:00] Unknown Speaker 7:  
@@ -532,7 +532,7 @@ We all know it's fun to rock and roll and party, but if you're going to drink, p
 [01:09:17] Unknown Speaker 8:  
 Brought to you by this station and the National Association of Broadcasters.
 
-[01:09:23] Unknown Speaker 6 (recording):  
+[01:09:23] WTAZ station ID (recording):  
 You're listening to Coast to Coast AM here on Talk 102.
 
 [01:09:27] Unknown Speaker 9:  
