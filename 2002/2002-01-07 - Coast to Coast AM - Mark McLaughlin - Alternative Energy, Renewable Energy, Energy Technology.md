@@ -59,7 +59,7 @@ Yes, sir.
 I well, if I was the, you know, the devil. I think that I would deceive everybody by letting them know the truth about everything, and then they'd start thinking, and then the front part of their mind would start rationalizing, and their intuitive part would be come to get lost. And after the centuries, thoughts would become darker, and less light from creation would get through, and then he'd be able to surface closer to the surface. But can I add one to something else? I believe that hell is like in a black hole. That's the only way that you can have eternity and burn forever.
 
 [00:21:36] Art Bell:  
-It would be a black hole. Well, when you do cosmologists, there are plenty of black holes out there. So, so yeah, I mean it could be all right. Well, listen, I appreciate the call. I'm just, I'm sort of, you see what I'm talking about, right? I'm just sort of speculating on the sociological meaning of people responding this hard to that question. There may be a meaning there. There really may be a meaning there, an important one. First time caller line, you're on the air. Hello.
+It would be a black hole. Well, according to cosmologists, there are plenty of black holes out there. So, so yeah, I mean it could be all right. Well, listen, I appreciate the call. I'm just, I'm sort of, you see what I'm talking about, right? I'm just sort of speculating on the sociological meaning of people responding this hard to that question. There may be a meaning there. There really may be a meaning there, an important one. First time caller line, you're on the air. Hello.
 
 [00:22:11] Caller 3 (Lindsay):  
 Hi, Art.
@@ -86,7 +86,7 @@ No, it was like a. I think I thought maybe it was something like I had emailed y
 I don't know. I read some emails on the air. Maybe it was that.
 
 [00:22:47] Caller 3 (Lindsay):  
-Oh, okay. Well, I sent you some pictures of UFOs, but I don't know if maybe that was it or not. But.
+Oh, okay. Well, I'd sent you some pictures of UFOs, but I don't know if maybe that was it or not. But.
 
 [00:22:52] Art Bell:  
 Could be a lot of photographs that are really, really interesting. I pass on to my webmaster, and then we decide whether we're going to put them up. So.
@@ -242,7 +242,7 @@ Well, he's got his own think tank. He wrote a number of books over the years. Ma
 Yeah, this is. I mean, we're going to talk about this tonight, so you know, hang in there. I mean,
 
 [00:28:42] Caller 6 (Gary):  
-If we do a hydrogen show, though, you really should get Lovins. He, I believe, he got a he got one of those genius.
+If you ever do a hydrogen show, though, you really should get Lovins on. He, I believe, he got a he got one of those genius.
 
 [00:28:46] Art Bell:  
 All right, all right, fine. But sir, we'll do something on hydrogen, and we'll do it tonight. So maybe I'll investigate this guy. Send me some email with some contact information. Okay. Okay. Bye. A lot of people out there with energy things, and that's some of what we're going to talk about tonight. You know, I want to know too. I am so tired. I am bone weary. I mean, bone weary of the people with the energy claims, I'm sorry, but I've heard it. It's all talk. It's all hot air. I haven't seen one thing, even to the scale of a toy, and trust me, I would love to be challenged. Please challenge me on this and tell me I'm wrong and demonstrate to me, better yet, that I'm wrong. But I haven't seen so much as an over unity, or even unity, or slightly even just a hair less than unity kind of device brought forward. Not really. They all don't want to be examined. They all seem paranoid about the oil companies, and or something always falls apart, you know. There's some pretty big people in this country. That, Dr. Stephen Greer, for example, was obviously taken in by somebody who had a claim. I think he was anyway. Certainly never followed up on it, and I'm sure what happened. I'll bet what happened is that it just turned out to be a dead end road. So I really do want to separate a little reality, and tonight we're going to do that from fantasy in this question of energy. West of the Rockies, you're on the air.
@@ -542,7 +542,7 @@ Ultimately, yes. But the most important thing to think about is that we've been,
 Of course. A lot of. I was in Las Vegas earlier in the day, and in Las Vegas, it's a bowl. You know, it's a pollution pot. If the conditions are right, and they've got an inversion going on right now, an air inversion, and what's to be seen there is incredible. The air hanging over the city is seen from a distance is a dark brown cloud, and I mean dark brown. That's what I saw earlier today. So
 
 [00:45:33] Mark McLaughlin:  
-It was like that. So that Reno is frequently like that, and that's actually a situation. Climate and topography in the Intermountain West and in the West in general dictate stagnant air, and especially in the winter, where there's very little mixing. So any of the exhaust that's coming from your vehicles, because hey, let's face it, we all know Las Vegas is not an East Coast industrial city. You're looking at a lot of emissions from automobiles' exhaust.
+It was like that today. Reno is frequently like that, and that's actually a situation. Climate and topography in the Intermountain West and in the West in general dictate stagnant air, and especially in the winter, where there's very little mixing. So any of the exhaust that's coming from your vehicles, because hey, let's face it, we all know Las Vegas is not an East Coast industrial city. You're looking at a lot of emissions from automobiles' exhaust.
 
 [00:45:59] Art Bell:  
 Yeah, it's mostly cars.
@@ -854,7 +854,7 @@ Mm.
 Have you seen one, where you go, oh my God, here it is, the answer?
 
 [01:04:44] Mark McLaughlin:  
-No, no. You know, there's Randall Mills. He's an actually he's an MD, I should say, Doctor Randall Mills. He's got a company, and I think it's in Princeton, New Jersey. Guy was a whiz. Got his MD from Harvard. In the meantime, he was taking advanced physics courses at MIT in a spare time. You know, so no intellectual slacker at all. And he's got this thing, and I'm still trying to figure out if it's the real deal or not. He's got some money behind him. He's got a couple utilities put in twenty mil, that's small money for an for a utility.
+No, no. You know, there's Randall Mills. He's an actually he's an MD, I should say, Doctor Randall Mills. He's got a company, and I think it's in Princeton, New Jersey. Guy was a whiz. Got his MD from Harvard. In the meantime, he was taking advanced physics courses at MIT in his spare time. You know, so no intellectual slacker at all. And he's got this thing, and I'm still trying to figure out if it's the real deal or not. He's got some money behind him. He's got a couple utilities put in twenty mil, that's small money for an for a utility.
 
 [01:05:19] Art Bell:  
 What is the claim?
