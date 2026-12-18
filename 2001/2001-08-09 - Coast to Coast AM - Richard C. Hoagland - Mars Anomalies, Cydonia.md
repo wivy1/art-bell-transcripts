@@ -374,7 +374,7 @@ Oh, one of my cats.
 But they are.
 
 [00:18:42] Caller 5:  
-One of my cats can say a word in fine language, and he says tuna. And what he does? Tuna. I've taught him to raise his paw.
+One of my cats can say a word in sign language, and he says tuna. And what he does? Tuna. I've taught him to raise his paw.
 
 [00:18:54] Art Bell:  
 Yeah.
