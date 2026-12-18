@@ -1799,7 +1799,7 @@ Yeah, and that's it. All right, Professor, hold on. And you know, think what a k
 Professor Peter D. Ward, professor of geological sciences at the University of Washington, Seattle. We'll get back to him in a moment with your questions and one last segment.
 
 [02:34:33] Art Bell:  
-All right, I know two things. Sharon at the north side of our valley here in Pahrump saying she's getting blown away over there. Yes, we've had fierce winds here in the desert, really fierce, 40- to 50-mile-an-hour straight-line sustained winds all day long. It's been incredible, and I'm told now by the professor that's what I can expect in the future for our desert area. One very likely scenario. Welcome back, professor. Did your students know you were going to be doing the show tonight?
+All right, I know two things. Sharon at the north side of our valley here in Pahrump saying she's getting blown away over there. Yes, we've had fierce winds here in the desert, really fierce, 40- to 50-mile-an-hour straight-line sustained winds all day long. It's been incredible. And I'm told now by the professor that's what I can expect in the future for our desert area, one very likely scenario. Welcome back, professor. Did your students know you were going to be doing the show tonight?
 
 [02:35:01] Peter D. Ward:  
 Well, some did. I was off again in L.A. yesterday, but I may hear about this tomorrow, yes. Today, is it?
@@ -1814,7 +1814,7 @@ Hello. First-time caller, calling from Phoenix, KFYI, 550 AM.
 You bet.
 
 [02:35:38] Caller 11:  
-My question is, and this is kind of vague. I wish I had more details on this, but apparently there's another theory out there. Some scientists believe that somehow, I guess 300,000, 400,000 years ago, maybe longer, somehow the Earth went topsy-turvy. Somehow, like what we call North and South Pole now, used I guess to be more along the equator, and somehow there was like a shift in the planet. Have you heard anything about this kind of theory or anything? There apparently was a special about it on TV. I want to say four years ago. Like I said, I'm real vague about this. I'm sorry, I don't have more details.
+My question is- and this is kind of vague, I wish I had more details on this- but apparently there's another theory out there. Some scientists believe that somehow, I guess 300,000, 400,000 years ago, maybe longer, somehow the Earth went topsy-turvy. Somehow, like what we call North and South Pole now, used I guess to be more along the equator, and somehow there was like a shift in the planet. Have you heard anything about this kind of theory or anything? There apparently was a special about it on TV. I want to say four years ago. Like I said, I'm real vague about this. I'm sorry, I don't have more details.
 
 [02:36:20] Peter D. Ward:  
 It's a very legitimate question. We sit in this world we've been watching for some thousands of years with written language, and assume the way we see it now is the way it's always been. 300,000 or 400,000 years ago, perhaps obliquity changed, but I think the chances are pretty small. From what we know of the physics of the Earth-Moon system, it'd be extremely difficult for the Earth to shake out of its 23.5-degree obliquity that we now have. It's just physically, it'd be very tough to do. I have seen so many theories that seem crackpot turn out to be correct that I'm just not going to say it's impossible. I would just suspect improbable.
