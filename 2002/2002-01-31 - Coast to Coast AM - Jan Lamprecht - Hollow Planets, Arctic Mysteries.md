@@ -598,7 +598,7 @@ That was my kind of thinking.
 All right, moving back in the conversation a little bit, you're speculating on UFOs as possibly coming from the Earth itself. If that were true, Richard in Fairbanks, Alaska, and they're pretty well up there, asks, "Wouldn't we see a lot more UFOs by percentage here than people would see elsewhere?"
 
 [01:18:47] Jan Lamprecht:  
-That's actually an interesting point. The one thing I thought of that might relate to this. Did you hear about a scientist in the United States a year or two ago who made quite a lot of news when he spoke about icy comet striking the Earth?
+That's actually an interesting point. The one thing I thought of that might relate to this. Did you hear about a scientist in the United States a year or two ago who made quite a lot of news when he spoke about icy comets striking the Earth?
 
 [01:19:05] Art Bell:  
 Oh, absolutely.
