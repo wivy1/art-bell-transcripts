@@ -533,7 +533,7 @@ Yeah, I do.
 Gordon said all of these, roughly, Sylvia, these same things. To be honest with you, in fact, he has produced a map which depicts basically the changes that you're saying are going to happen.
 
 [00:50:39] Sylvia Browne:  
-Yeah, except for the fact that he, I think he has, if my memory serves me right, and at my age you don't always know, but he had it a little bit closer than I did. And if you really look back on what Edgar Cayce had, he had it even closer still. I mean, he was really pinpointing around 2002 to 2011. I think what happens is the closer we get. This is certainly no disparaging remark on anybody, but I think the closer we get, the more we can see. I mean, when I was on television maybe 20, 25 years ago, and I said we're in a polar tilt, everybody went, "Oh my God!" And then, as time went on, I began to have ecologists call me and said, "What did you say again? What were you saying? What does it mean?" And so apparently they didn't think it was that crazy, but 26 years certainly gives people enough. I know that seems like a short time, but it certainly gives us enough time to not panic and all run out and go jumping off into something.
+Yeah, except for the fact that he, I think he has, if my memory serves me right, and at my age you don't always know, but he had it a little bit closer than I did. And if you really look back on what Edgar Cayce had, he had it even closer still. I mean, he was really pinpointing around 2002 to 2011. I think what happens is the closer we get. This is certainly no disparaging remark on anybody, but I think the closer we get, the more we can see. I mean, when I was on television maybe 20, 25 years ago, and I said we're in a polar tilt, everybody went, "Oh my God!" And then, as time went on, I began to have ecologists call me and say, "What did you say again? What were you saying? What does it mean?" And so apparently they didn't think it was that crazy, but 26 years certainly gives people enough. I know that seems like a short time, but it certainly gives us enough time to not panic and all run out and go jumping off into something.
 
 [00:51:44] Art Bell:  
 It's true. Atlantis will begin to show itself by 2023.
@@ -650,7 +650,7 @@ Right.
 And so, for them to say anything at all, kind of shakes people up a little bit. And I guess they have a responsibility to try and see to it that all of this does not become a self-fulfilling prophecy. But it's a hard line to walk between saying prepare a little bit, but don't worry, it's not going to be a big deal.
 
 [01:02:27] Sylvia Browne:  
-Right. I think that's the same thing though that we do with earthquakes, don't we? We have earthquake drills and we have all kinds of things, and it's sort of like saying don't panic, but you know, get under a doorjamb. You know, so it's sort of an oxymoron situation. Talking to a lot of these agencies and people, I think a lot of this came out of the fact that there was so much media hype that what happened was, and you notice how all of a sudden it calmed down. This Y2K, I mean.
+Right. I think that's the same thing though that we do with earthquakes, don't we? We have earthquake drills and we have all kinds of things, and it's sort of like saying don't panic, but you know, get under a doorjamb. You know, so it's sort of an oxymoron situation. Talking to a lot of these agencies and people, I think a lot of this came out of the fact that there was so much media hype that what happened was, and you notice how all of a sudden it's calmed down. This Y2K, I mean.
 
 [01:02:59] Art Bell:  
 Well, what I noticed was that at the beginning of the year, it all went completely bonkers, and we had story after story after story. You couldn't get away from it, and then like somebody threw a switch, it stopped. And now I'm beginning to see stories on it again. I'm getting a lot of stories on it again, and it's like they're going to turn it on for the last part of the year here, or maybe they're not. I don't know. But I'm now beginning to see suddenly more stories on Y2K. So I don't know. The way things move is pretty strange and suspect to me at times, Sylvia. But maybe that's just the way life is.
@@ -725,13 +725,13 @@ I made the same trip. I know.
 I know. Wasn't it just unreal? But I knew I was going to do it no matter what.
 
 [01:11:20] Art Bell:  
-Sylvia, hold on. We're at the top of the hour. We'll hold this and pick up on this as soon as we get back. Remarkable stuff, Sylvia Browne. And we're going to go to the phone shortly. I'm Art Bell. This is Coast to Coast AM. All right, back now to Sylvia Browne, and great to have you. Are you hanging in there? Are you still awake, Sylvia?
+Sylvia, hold on. We're at the top of the hour, and we'll hold this and pick up on this as soon as we get back. Remarkable stuff, Sylvia Browne. And we're going to go to the phone shortly. I'm Art Bell. This is Coast to Coast AM. All right, back now to Sylvia Browne, and great to have you. Are you hanging in there? Are you still awake, Sylvia?
 
 [01:12:08] Sylvia Browne:  
 Oh, of course I am.
 
 [01:12:11] Art Bell:  
-All right, good. I'd like to go to the phones and see what the audience has for us. So, if you're ready for that, let's do it. First-time caller line, you are on the air with Sylvia Browne and Art Bell. Good morning.
+All right, good. I'd like to go to the phones and see what the audience has for us. All right. If you're ready for that, let's do it. First-time caller line, you are on the air with Sylvia Browne and Art Bell. Good morning.
 
 [01:12:22] Caller 1 (Kila):  
 Yes, sir. This is Kila in Kentucky.
@@ -764,7 +764,7 @@ I was born in '59, and-
 Yeah, but when you're talking about infinity or no time, then you really run into a problem.
 
 [01:14:15] Art Bell:  
-Yeah, you're trying to wrap your mind around some concept.
+Yeah, you're trying to wrap your mind around such a concept as...
 
 [01:14:18] Sylvia Browne:  
 Yeah, you're trying to wrap your mind around a time when we're so time bound here. But it yes, let's say it's a continuum of foreverness. If you want to put it that way, it yeah. If you want to put it that way, yes, it is linear. It's you're there, you're living. I don't even want to say day by day, but and I think that's where we fall into the pattern of people that have passed over. Do they miss us? No, they don't because even though we're going to live maybe to 80, 100 years to them, it's like you'll be there in a few days. I think that's where we get so time bound. We're so earth bound here.
@@ -947,7 +947,7 @@ Boy, I've got a pretty good memory. Well, anyway, welcome.
 Thank you. I have two questions. The first is, Sylvia, what role do you think that animals play in the progression of our Earth or psychic and spirituality connection?
 
 [01:25:13] Sylvia Browne:  
-Animals, I've always believed, and I said this on the last Montel show, are almost, and I'm convinced, not almost. They're like almost like spirit guides here on this Earth. I think they're like angels that are here, and what we've done to these animals is just horrific. In the phylum of human beings, we always call them less. I don't call them less. I call them more because in many ways, and that certainly doesn't mean that I don't love human beings because I spend my whole life trying to take care of them. But look at animals; they have no greed, they have no avarice, they have no horrible, insidious. And even animals that go amuck are usually because some man has either starved them or crucified them in some way.
+Animals, I've always believed, and I said this on the last Montel show, are almost, and I'm convinced, not almost. They're like almost like spirit guides here on this Earth. I think they're like angels that are here, and what we've done to these animals is just horrific. In the phylum of human beings, we always call them less. I don't call them less. I call them more because in many ways, and that certainly doesn't mean that I don't love human beings because I've spent my whole life trying to take care of them. But look at animals; they have no greed, they have no avarice, they have no horrible, insidious. And even animals that go amuck are usually because some man has either starved them or crucified them in some way.
 
 [01:25:59] Art Bell:  
 That's right.
@@ -1079,7 +1079,7 @@ Well, yeah, not to get terribly difficult, but you know what? And of course, I'm
 Wow.
 
 [01:33:08] Sylvia Browne:  
-I don't even know what they look like if I were to meet one. And yet the Bible in itself is full of prophecy.
+I don't even know what it would look like if I were to meet one. And yet the Bible in itself is full of prophecy.
 
 [01:33:14] Caller 5 (Jenny):  
 Right.
@@ -1130,7 +1130,7 @@ You know, because they teach you that things like this don't exist
 Well, there-
 
 [01:35:43] Caller 5 (Jenny):  
-It's not in a textbook.
+Because it's not in a textbook.
 
 [01:35:44] Art Bell:  
 That's right. In college, the pressure would be even greater to be very specifically focused narrowly on an academic acquisition of knowledge.
@@ -1511,7 +1511,7 @@ Okay, can you hear me now?
 Better.
 
 [01:54:47] Caller 11 (Jeremy):  
-Okay, I'm listening on Talk 790 WWKY.
+Okay, I'm listening to you on Talk 790 WWKY.
 
 [01:54:51] Art Bell:  
 Yes, sir.
