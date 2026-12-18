@@ -149,7 +149,7 @@ That's right.
 Then what?
 
 [00:14:58] Robert Monroe:  
-Then became a series of experiments and I took this research team that I had and turned them loose in trying to find information about this. And we found that quite quickly that there was what was an underground, as it were, and we're talking back in the '50s, '59, '59, which was the area where all the you'd find the trance people and all types of mystical things and call it Dreamland if you want. Well, anyway, after a long period of time, we found out the usual ones there, and I had meetings with the. I was right at the beginnings of parapsychology, and I went down and met with J. B. Rhine, for example. I don't know if you know the name or not.
+Then began a series of experiments and I took this research team that I had and turned them loose in trying to find information about this. And we found that quite quickly that there was what was an underground, as it were, and we're talking back in the '50s, '59, '59, which was the area where all the you'd find the trance people and all types of mystical things and call it Dreamland if you want. Well, anyway, after a long period of time, we found out the usual ones there, and I had meetings with the. I was right at the beginnings of parapsychology, and I went down and met with J. B. Rhine, for example. I don't know if you know the name or not.
 
 [00:16:00] Art Bell:  
 No, sir.
@@ -1101,7 +1101,7 @@ Yeah.
 And this took all about 15 minutes. Oh. But it was I was wide awake when I got back. I was just shaking, and my whole body was shaking.
 
 [01:25:31] Robert Monroe:  
-I can appreciate that. You see, that's the thing. I went through some very many different phases of that type of thing. That's why being very much two left brain, perhaps, I in turn have to get these into a form where we say, well, first experience it, and then after that, get your left brain in to analyze it and control it.
+I can appreciate that. You see, that's the thing. I went through some very many different phases of that type of thing. That's why being very much too left-brained, perhaps, I in turn have to get these into a form where we say, well, first experience it, and then after that, get your left brain in to analyze it and control it.
 
 [01:25:57] Art Bell:  
 Mr. Monroe, again referring for a second to the near death experience, there are so many parallels. There are a number of doctors now who say that the classic vision that people have, that is of a very bright light with surrounding darkness, is merely a product of the dying synapses of the brain. That the synapses will die from the out moving inward, and that that's what that white light is.
