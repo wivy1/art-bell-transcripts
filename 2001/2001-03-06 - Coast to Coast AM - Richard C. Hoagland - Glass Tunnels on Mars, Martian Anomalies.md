@@ -830,7 +830,7 @@ Yeah,
 Of delicate leaks leading up to the ultimate NASA announcement. Oh my God, Arthur, look at that down there that you found.
 
 [00:46:57] Art Bell:  
-There might be life on Mars. Do you now, Arthur, did not quantify what he meant by large life in the sense that is it current large life or is it an old ancient civilization large life?
+There might be life on Mars. Now, Arthur did not quantify what he meant by large life in the sense that, is it current large life, or is it an old ancient civilization large life?
 
 [00:47:12] Richard C. Hoagland:  
 And thereby hangs the $64 billion tale.
@@ -890,7 +890,7 @@ Okay.
 It's a graphic we prepared with the images in it. Huh? Find it?
 
 [00:49:07] Art Bell:  
-No. No. I see one that. Okay, one says shell edges.
+No. No. I see one that- okay, one says "shell edges."
 
 [00:49:14] Richard C. Hoagland:  
 Yeah, that's the one below it. It's the one above that.
@@ -905,13 +905,13 @@ Yep.
 Okay, I have click. Oh, okay. When you click on it, then you get "Clarke Confirms." All right, all right, I've got it.
 
 [00:49:26] Richard C. Hoagland:  
-Okay, we found this in a very large crater, very deep, ancient crater, massive thing, you know, a hundred miles across or more, and several miles deep, as part of our survey. And if you look at the object on the left, at the bottom of the graphic.
+Okay, we found this in a very large crater, very deep, ancient crater, massive thing, you know, a hundred miles across or more, and several miles deep, as part of our survey. And if you look at the object on the left, at the bottom of the graphic-
 
 [00:49:44] Art Bell:  
 Yes.
 
 [00:49:45] Richard C. Hoagland:  
-You see, it looks like kind of a teardrop shape with structure.
+You see it looks like kind of a teardrop shape with structure.
 
 [00:49:49] Art Bell:  
 Yes.
