@@ -1854,7 +1854,7 @@ Hey, I got a question for Gerald. What would the average American have to do to 
 That's a real good question.
 
 [02:23:21] Gerald Celente:  
-Well, one thing you know, and of course I'm not pumping the advertisers. We really do recommend owning gold, at least 10% of your assets. And the other things are get out of debt. You know, don't take any on any more debt, and try to embrace as much of this voluntary simplicity as possible. If you have the wherewithal to you know have one of the parents stay home, you know that's always a great thing too, because we also believe that. I mean, I don't know how I survive the education system, and I think you know home education today with computer technology is going to be more and more the wave of the future, and that you know programming these kids with this institutionalized education to me is brain deadening. So those are the kind of things I would do.
+Well, one thing you know, and of course I'm not pumping the advertisers. We really do recommend owning gold, at least 10% of your assets. And the other things are get out of debt. You know, don't take any on any more debt, and try to embrace as much of this voluntary simplicity as possible. If you have the wherewithal to you know have one of the parents stay home, you know that's always a great thing too, because we also believe that. I mean, I don't know how I survived the education system, and I think you know home education today with computer technology is going to be more and more the wave of the future, and that you know programming these kids with this institutionalized education to me is brain deadening. So those are the kind of things I would do.
 
 [02:24:17] Caller 18 (Chris):  
 So, so you recommend homeschooling?
