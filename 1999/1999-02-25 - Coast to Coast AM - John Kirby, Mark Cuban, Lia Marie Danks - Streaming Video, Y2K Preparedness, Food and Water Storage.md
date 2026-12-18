@@ -103,7 +103,7 @@ Okay, would you like to know the little story of why I wrote the book?
 Yes, I would.
 
 [00:11:06] Lia Marie Danks:  
-Okay, about three years ago, a professor at the college in the town that I live, whose opinion I respect, handed me a sheaf of papers, he said, "Please read this now." And something in his tone of voice caused me to go ahead and read it. And it was the computer printout of the early version of Ed Yourdon's book, Time Bomb 2000.
+Okay, about three years ago, a professor at the college in the town that I live, whose opinion I respect, handed me a sheaf of papers, and he said, "Please read this now." And something in his tone of voice caused me to go ahead and read it. And it was the computer printout of the early version of Ed Yourdon's book, Time Bomb 2000.
 
 [00:11:28] Art Bell:  
 Oh yes,
@@ -1288,7 +1288,7 @@ Well, I know, and I foresee the next few years as being a very interesting perio
 Prepare to help someone else. That really does make an awful lot of sense. What is the proper venue, do you think, for getting people alerted and doing some of the things you want them to do? Churches.
 
 [01:12:22] Lia Marie Danks:  
-Well, it seems to be a grassroots movement. I have met in my local area with a lot of various business and utility and banking officials, and they're sincere people and they're trying, but they will not and cannot give me the answers I want for many reasons. I mean, there's legal reasons and there's just plain practical.
+Well, it seems to be a grassroots movement. I have met in my local area with a lot of various business and utility and banking officials, and they're sincere people and they're trying, but they will not and cannot give me the answers I want for many reasons. I mean, there's legal reasons and there's just plain practical reasons.
 
 [01:12:44] Art Bell:  
 There's a lot of legal reasons. Yeah, and I'm sticking my neck way out on this one. And here it is, Lia. Are you going to go to the bank and withdraw extra cash before January 1st?
@@ -1480,7 +1480,7 @@ This is Chris from Northridge, California.
 Hi, Chris.
 
 [01:19:59] Caller 2 (Chris):  
-Hi. I was at the epicenter of the '94 Northridge earthquake, and we had catastrophic problems there. And what happened here is I'm a in a wheelchair, and we had a lot of problems as far as you know mobility, and we left the city and had to get.
+Hi. I was at the epicenter of the '94 Northridge earthquake, and we had catastrophic problems here. And what happened here is I'm a in a wheelchair, and we had a lot of problems as far as you know mobility, and we left the city and had to get.
 
 [01:20:25] Art Bell:  
 You left Northridge.
@@ -1498,7 +1498,7 @@ Help was really slow in coming, believe it or not.
 Oh, I believe you.
 
 [01:21:26] Caller 2 (Chris):  
-There was a run on food that was in four or five hours. There was nothing on the shelves, and it was a. But my main point is, when the Y2K rolls around, those of you that have friends and acquaintances that are disabled, will you know, or wheelchair bound, will not be able to use elevators, and that was a case here for quite some time. And you know, making sure that you know loved ones that are in a you know an apartment situation, they're going to be stuck there.
+There was a run on food that was in four or five hours. There was nothing on the shelves, and it was a. But my main point is, when the Y2K rolls around, those of you that have friends and acquaintances that are disabled, will you know, or wheelchair bound, will not be able to use elevators, and that was the case here for quite some time. And you know, making sure that you know loved ones that are in a you know an apartment situation, they're going to be stuck there.
 
 [01:22:07] Art Bell:  
 It's a very good point, Lia. What about people like that man, disabled? He points out some very important things. If you're in a wheelchair, and the power goes, you're not going to the elevator. You're not going downstairs,
@@ -1863,7 +1863,7 @@ Well, most of our government agencies are self-regulated.
 Good God.
 
 [01:40:57] Lia Marie Danks:  
-I know this is what. See, I'm nervous about a lot of this for these reasons. You start investigating, the more you find out, the more nervous you get. But here's another scenario I'm wondering about, and I don't have a good answer. If they have to take down 20% of our electric supplies in July, and most of the nuclear plants provide the large East and West Coast cities.
+I know this is what. See, I'm nervous about a lot of this for these reasons. You can start investigating, and the more you find out, the more nervous you get. But here's another scenario I'm wondering about, and I don't have a good answer. If they have to take down 20% of our electric supplies in July, and most of the nuclear plants provide the large East and West Coast cities.
 
 [01:41:20] Art Bell:  
 That's right.
@@ -1944,7 +1944,7 @@ What is a typical average temperature in January in Fairbanks?
 Well, about a couple weeks ago, we got down to about forty, forty-five degrees in town.
 
 [01:44:15] Art Bell:  
-Zero?
+Below zero?
 
 [01:44:16] Caller 6 (Tina):  
 Below zero.
@@ -2967,7 +2967,7 @@ In Toronto, Canada.
 Toronto. All right.
 
 [02:29:31] Caller 15:  
-Yes, and I want to mention about the. There's a terrible ice storm last year in Quebec. Maybe you remember about hearing about that. There were two months without power.
+Yes, and I wanted to mention about the. There's a terrible ice storm last year in Quebec. Maybe you remember about hearing about that. There were two months without power.
 
 [02:29:40] Art Bell:  
 Of course, I remember. Yes.
@@ -2976,7 +2976,7 @@ Of course, I remember. Yes.
 Yes, and you know it would be wonderful if people could call from that area because I heard some amazing stories about people's ingenuity, how they survived that period of two months without electricity.
 
 [02:29:54] Art Bell:  
-You know what? We will do an open lines show here shortly on Y2K, and when we do, we'll solicit people from that area because you're exactly right. They went a couple of months without power,
+You know what? We will do an open line show here shortly on Y2K, and when we do, we'll solicit people from that area because you're exactly right. They went a couple of months without power,
 
 [02:30:05] Caller 15:  
 And people were making like one girl said she made a piece of toast using a hanger and a candle, and she had like she had to wait a while for the toast to brown. But there was a way she developed to make poached eggs and toast using candle power, making a little poacher of some sort.
