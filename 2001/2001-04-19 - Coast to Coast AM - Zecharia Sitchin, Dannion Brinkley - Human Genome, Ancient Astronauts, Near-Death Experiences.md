@@ -481,13 +481,13 @@ Good night.
 [00:40:03] Art Bell:  
 Good night, Zecharia. Well, that was something. That was really something, folks. We invite you to do your own comparison with regard to what the New York Times did. As always, think for yourself. I'm Art Bell. This is Coast to Coast.
 
-[00:40:39] Ross Mitchell:  
+[00:40:39] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:40:44] Art Bell:  
 If for any reason at all you missed the last hour with Zecharia Sitchin, find a computer and go listen to it. That's all I can say about Zecharia Sitchin. It was an incredible hour, and we've got incredible hours coming up. You're about to speak with a man. Listen to a man who was dead. You talk about NDEs. Dannion Brinkley was dead for 20 minutes.
 
-[00:42:16] Ross Mitchell:  
+[00:42:16] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:21] Art Bell:  
@@ -853,7 +853,7 @@ I believe that pain. Well, you know, when you measure pain, it comes. You measur
 [01:01:33] Art Bell:  
 All right, hold, hold, hold that, and repeat it when we get back. We're going to a break here. It's the bottom of the hour. My guest is Dannion Brinkley. Most of the world knows Dan. If not, keep listening, and you will soon. Saved by the Light, a New York Times bestseller, and many books since. And he's got a lot of things going on now too. And we'll get to all of that. But first, I want you to get the rest of the story about what happened to Dannion. I'm Art Bell. This is Coast to Coast AM. Good morning.
 
-[01:03:11] Ross Mitchell:  
+[01:03:11] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:03:46] Art Bell:  
@@ -1105,7 +1105,7 @@ I'm here.
 [01:23:04] Art Bell:  
 It's a good place to pick up. I'm Art Bell.
 
-[01:24:51] Ross Mitchell:  
+[01:24:51] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:25:27] Art Bell:  
@@ -1411,7 +1411,7 @@ Well, it was like going through a hoop of flames. Flames. That's great, Art.
 [01:43:20] Art Bell:  
 Oh well, great. Dan, hold on. We're at the bottom of the hour. A crystal city, hoops of flames. That's where we are, and that's where we'll pick it up. I've got Dannion Brinkley on the line. It's been a long time, and he's in rare form. So stay right where you are. You'll hear details tonight I think you've never heard before.
 
-[01:44:41] Ross Mitchell:  
+[01:44:41] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:45:17] Art Bell:  
