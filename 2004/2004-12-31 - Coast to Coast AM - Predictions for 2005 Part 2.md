@@ -1059,7 +1059,7 @@ Oh yeah.
 See, well, there's no way, of course, that you can prove that to us. But-
 
 [01:00:12] Caller 15 (Alex):  
-Well, actually, that's the thing. I was racing around, looking around, because I knew we were going to come on. How I could actually prove it, and there's a file in my computer that it can't be altered. I could probably prove it that way, but it'll take a few weeks. But anyway, onto the prediction.
+Well, actually, that's the thing. I was racing around, looking around here, because I knew we were going to come on. How I could actually prove it, and there's a file in my computer that it can't be altered. I could probably prove it that way, but it'll take a few weeks. But anyway, onto the prediction.
 
 [01:00:24] Art Bell:  
 Okay.
@@ -2967,7 +2967,7 @@ Hi, Art.
 Hello.
 
 [02:38:40] Caller 47 (Fran):  
-I am Fran. I am in Las Vegas. I've been a longtime listener, but it's the first time I've gotten to talk to you.
+I am Fran. I am in Las Vegas. I've been a longtime listener, but this is the first time I've gotten to talk to you.
 
 [02:38:44] Art Bell:  
 Well, it's an honor to have you.
