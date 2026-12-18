@@ -320,7 +320,7 @@ And then you'll announce like tomorrow night what they say.
 Yeah, I'll give you a good, clean, honest percentage.
 
 [00:18:16] Richard C. Hoagland:  
-Oh, that's unquestioned. Come on.
+Oh, but that's unquestioned. Come on.
 
 [00:18:18] Art Bell:  
 Do you think these letters are some sort of conspiratorial nod of the head, saying, "Look, all of this we're doing right now is a hoax and crap, and so we're putting this in, so you're sure that's what it is," or do you think it really might be on Mars? And if- as- and you might add in your response, folks, which you think would be the bigger story? It's hard to imagine. Now, Richard, why did you hold on to this for three years?
@@ -386,7 +386,7 @@ Well, he called me up and he said, you know, we were talking about the cat box a
 See, he knows you. It's too bad. I mean, there's no way you're going to refuse with that kind of.
 
 [00:23:56] Richard C. Hoagland:  
-Of course not. When a friend comes to you and says, "I'll tell you something, but in confidence." I mean, look, I'm old school. I grew up in my press side of my career with Walter Cronkite.
+Of course not. When a friend comes to you and says, "I'll tell you something, but it's in confidence"- I mean, look, I'm old school. I grew up in my press side of my career with Walter Cronkite.
 
 [00:24:07] Art Bell:  
 All right, all right. What I want to know next is why did Tom not want it out?
