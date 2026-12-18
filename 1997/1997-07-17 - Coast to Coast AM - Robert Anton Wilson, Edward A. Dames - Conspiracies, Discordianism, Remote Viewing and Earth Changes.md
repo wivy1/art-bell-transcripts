@@ -181,7 +181,7 @@ Well, David Bohm, one of the great physicists, said maybe the laws of the univer
 [00:19:44] Art Bell:  
 Very good. Hold tight. We're at the bottom of the hour. We'll be right back. This is CBC.
 
-[00:20:31] Ross Mitchell:  
+[00:20:31] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:52] Art Bell:  
@@ -445,7 +445,7 @@ I can stay for a while. Yeah, yeah.
 [00:40:33] Art Bell:  
 Oh, good. All right, stay right where you are. Robert Anton Wilson is with us. This is CBC.
 
-[00:41:20] Ross Mitchell:  
+[00:41:20] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:41:44] Art Bell:  
@@ -802,7 +802,7 @@ Okay.
 [01:00:41] Art Bell:  
 All right. Robert Anton Wilson is my guest. I'm Art Bell from the High Desert, Cactus Country. This is CBC.
 
-[01:01:29] Ross Mitchell:  
+[01:01:29] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
 
 [01:01:55] Art Bell:  
@@ -1240,7 +1240,7 @@ Okay, but thanks. Thanks a lot.
 [01:20:54] Art Bell:  
 See you later. Yeah, take care. Bye. Robert Anton Wilson, and there's a lot we didn't get to, so we will have him back. Obviously, a lot of you wanted him on. You asked for it, you got it. Another person, I should tell you tomorrow night. By the way, Dannion Brinkley. Assuming he gets me his phone number, Dannion, you're supposed to be getting me that phone number. If you're out there, Dannion Brinkley will be here, and he's really something. And let me tell you, somebody I'm working on actually who wrote me a letter, and his name is Leonard Nimoy. So Leonard wrote me a letter that was interesting too, and he said, "Well, here's some stuff I've done, and love to be on the show, love to talk to you." And then he forgot to give me a phone number, so I finally tracked that phone number down, and we're going to be lining up Leonard Nimoy for you shortly. That should be very interesting as well. So, there's a full moon out there tonight. You know, have you seen it? There are always nights, good nights, to do open line talk radio. Robert Anton Wilson has set us up well. That's next from the High Desert.
 
-[01:22:39] Ross Mitchell:  
+[01:22:39] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:23:02] Art Bell:  
@@ -1500,7 +1500,7 @@ Okay, you're talking about. Oh, okay, all right. Thank you very much. You're tal
 
 And Doug Ruby believes that these simplistic crop circles are the beginning of an effort to establish communication, and it makes a very, very great deal of sense. And I am very much looking forward to Doug Ruby getting together with Linda Moulton Howe to see what comes of all of that. And I suspect it will, because it's one of those things that's very, very difficult to put into words. You're talking about a three-dimensional visualization, and you're trying to put it into words that will sink in on the radio. That's hard to do. In fact, very difficult to do. But somehow he managed. And I'm looking forward to the result of that meeting, which I anticipate to occur soon. Again, tomorrow night, if we get the number, Dannion Brinkley. Coming soon, Leonard Nimoy. Star Trek's Leonard Nimoy. Actually, he's done so very much more. But I guess to me and many of you, he will forever be Mr. Spock. I'm Art Bell from the High Desert. This is CBC.
 
-[01:40:09] Ross Mitchell:  
+[01:40:09] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255, east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:40:35] Art Bell:  
@@ -1878,7 +1878,7 @@ Any new news on Mir?
 [01:59:05] Art Bell:  
 I'll let you know.
 
-[01:59:14] Ross Mitchell:  
+[01:59:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [02:00:22] Art Bell:  
@@ -2280,7 +2280,7 @@ My pleasure, mine.
 [02:39:05] Art Bell:  
 Good morning. That's Psi Tech, Major Ed Dames. He's a remote viewer. In case you've never heard one before, now you have. And I hope you're still basically intact. But that's one view of what may lie dead ahead. Depends on what you believe. I'm Art Bell from the High Desert. This is CBC.
 
-[02:40:18] Ross Mitchell:  
+[02:40:18] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:40:56] Art Bell:  
@@ -2580,7 +2580,7 @@ Sure.
 [02:57:30] Art Bell:  
 All right. She's an anchor. She's holding on. I'm Art Bell. This is CBC.
 
-[02:58:26] Ross Mitchell:  
+[02:58:26] Ross Mitchell (recording):  
 Call Art Bell toll free West of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
 
 [02:58:48] Art Bell:  
