@@ -7,7 +7,7 @@
 [00:00:15] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's time zones. All covered like a blanket by this program, Midnight in the Desert. I'm Art Bell, and it's a joy to be here. I'm going to foray tonight that I'm not used to. We're going to talk about werewolves. I don't frequently talk about werewolves. Well, with one exception. All right. So anyway, werewolves coming up with with our guest Linda, actually Linda Godfrey, and I'm looking forward to that. The rules of the program are so simple: no bad language and only one call per show. A couple of news items and then a shock for you. Donald Trump signed the pledge. He pledges that no matter who the Republican nominee is, he will support him. So I guess he's to the point now where he figures he's so number one that he's going to be the nominee. So why not, right? Because there were threats looming if he didn't do that, and threats for the Republican Party too. Tom Brady also having a good day. He will start in the game because he beat the league. Roger Goodell. Roger Goodell will not be at the beginning of the game. Well, probably because he figures the crowd will boo him. So Trump signs. Brady plays, and that's about as good as the news gets. Oh well, there is sort of one different news story. This again comes from a website that I visit regularly. It gives a perfectly, I would say, rational and scientific explanation. It explains autoscopic phenomena. That means, like you know, out of body, right, or doppelganger encounters. These explanations discard the notion of an actual soul becoming temporarily separated from the human body, and instead insisting it's nothing more than powerful hallucination invented by the brain. Now this is such bunk. Anyway, let me read it. Frankly, the possibility that our brains are powerful enough to cause us to hallucinate, leaving our body, is even more unnerving than simply believing the soul can travel. Discussions on subjects like these lead to wondering how come some people can believe in the paranormal at all. Well, apparently the answer lies in the way some people process things. This really gets bad. Intuitive thinkers generally tend toward believing in things like UFOs and ghosts and other supernatural phenomena, which honestly sounds like a vaguely insulting way to say that intuitive thinkers are kind of dumb. That's absolutely awful and really, really, really untrue. Oh yeah, one more item. This is pretty freaky, actually. Scientists in Russia, actually in Kazakhstan, are puzzled because it seems 60,000 antelopes have died. It is a mass die-off, not of a species, but damn close, you know. In a way, can you imagine that 60,000 antelopes got sick and just keeled over. It is well, it is a die-off, and they have no idea why. But the story caught my eye because it made me wonder if there could be someday. I mean, how many die-offs have we seen, huh? Things from the sea beaching themselves, birds crashing to the ground for no reason that we can figure out, bees committing virtual suicide. I wonder if one day Mother Nature doesn't say, you know, we need a balance, and right now it's tipped toward Earth having problems with so many humans. Let's have a die-off. Now, how would that come? I don't know. Maybe you know just a little thing like a germ or a bacterium of some sort, or who knows. But I mean, if there can be these die-offs that we continually see in the animal world around us, then it seems to me that we should always be on lookout for all the little little things that at first don't seem a big problem. Anyway, this is oh, one more thing: the shock. If that all wasn't shocking enough, tomorrow night. Now some of you know, and some of you don't know, but a number of years ago, on another show in another galaxy, I interviewed the most amazing guy, whose name was Mike Marcum. Now I affectionately dubbed him, and it stuck-really stuck. Madman Marcum. I called him Madman because of, well, frankly, some of the things he did. Well, I'm talking with Madman, and he'll be here tomorrow night. Madman has agreed to come back on the radio. This is not a guy who likes the limelight. Not a guy who likes the limelight at all. And for a guy who doesn't like the limelight, it might be recalled he gave out on the air his phone number and address. He's not there anymore. So anyway, the ensuing four days, I think he got no sleep. He got a bunch of money in the mail. The world went nuts. Madman Marcum back on this program. No, on this program for the first time tomorrow night. And I know that news is going to quickly go far and wide. Madman has not been interviewed, and I might add, although I'm not going to give it away, Madman has big plans. He's got big works underway. He's done amazing things since we talked to him. So there you have it. Coming up, Fortean investigator and former teacher, newspaper journalist Linda S. Godfrey, is the author of 16 books on strange creatures, people, and places too, including The Beast of Bray Road. You got to love that name, The Beast of Bray Road. Weird Wisconsin, Weird Michigan, *Real Wolfmen: True Encounters in Modern America*, and her most recent, *American Monsters: A History of Monster Lore, Legends, and Sightings in America*. She has been a guest on many national television and radio shows. She's an amazing woman. I mean, first of all, when have you ever heard of a woman talking about werewolves? Lots of TV and radio. She is also a commercial and fine artist. She illustrates many of her own books. Lives in southeast Wisconsin, on the edge of the cryptid-packed, what is this, Kettle Moraine State Forest? I hope that's right, with her husband, dog, and youngest son. Her next book is forthcoming in 2016 from Tarcher Penguin Books, and will explore the even stranger side of strange creatures sightings. So, strange creature sightings, and there are plenty of those. So, coming up, Linda Godfrey, and we're going to talk werewolves. I know my wife has her ear plastered to the the phone at home, listening to this show, werewolves.
 
-[00:09:51] Ross Mitchell:  
+[00:09:51] Ross Mitchell (recording):  
 Wanna take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:10:00] Art Bell:  
@@ -178,7 +178,7 @@ And yep. And I know another guy who was a county official who, but to see this w
 [00:26:08] Art Bell:  
 There are many many county officials Linda that act like gorillas. We'll be back. Linda Godfrey is my guest. She knows about these creatures, for real, the real ones, the real beast types of Bray Road. This is Midnight in the Desert. I'm Art Bell.
 
-[00:26:34] Ross Mitchell:  
+[00:26:34] Ross Mitchell (recording):  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only. Use Skype with a headset mic if on a computer, and call MITD fifty-five. That's MITD fifty-five.
 
 [00:27:09] Art Bell:  
@@ -529,7 +529,7 @@ I do believe that it is wrong and crazy to go out and kill something that when y
 [01:07:33] Art Bell:  
 Well, maybe, maybe, maybe. That, that. Hold on, Linda. I've got a break. I get so interested in what I'm doing that I sometimes blow my breaks. But I need this one, so we'll be right back. We're talking about werewolves and much, much more.
 
-[01:07:56] Ross Mitchell:  
+[01:07:56] Ross Mitchell (recording):  
 From the part of the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. Now here's Art.
 
 [01:08:20] Art Bell:  
@@ -577,7 +577,7 @@ Thank you.
 [01:12:18] Art Bell:  
 I'm Art Bell. Calls when we come back.
 
-[01:12:49] Ross Mitchell:  
+[01:12:49] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:13:03] Art Bell:  
@@ -1069,7 +1069,7 @@ And it just looked at them and then leaped completely over a park bench and ran 
 [01:51:43] Art Bell:  
 Okay, for a lady who started out the show by saying werewolves aren't real, you know, it seems to me like you're pinning down werewolves as being real. If I saw a human transform into a wolf-like creature, particularly a really big one, big teeth, maybe red eyes, it's a werewolf. And if it isn't a werewolf, not sure I want to know what it is. Either way, I don't want to know. We'll be back.
 
-[01:52:40] Ross Mitchell:  
+[01:52:40] Ross Mitchell (recording):  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now here's Art.
 
 [01:52:43] Art Bell:  
