@@ -4,7 +4,7 @@
 **Guest:** Matthew Alper  
 **Topics:** Neurotheology, Atheism, Near-Death Experiences
 
-[00:01:33] Ross Mitchell:  
+[00:01:33] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the great American Southwest exclusively on SiriusXM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:47] Art Bell:  
@@ -310,7 +310,7 @@ No, no, I'll simplify it. I'll make it quite simple.
 [00:37:14] Art Bell:  
 No, no, no. Simplify it after the break. We're gonna take a quick break here. Actually, about five minutes. So relax and come back with your proof. All right. That's Matthew Alper, and I warned you. Remember, I warned you. On top of everything else, he's got a New York accent, so beware of the Alper. By the way, this is for you, Matthew.
 
-[00:39:11] Ross Mitchell:  
+[00:39:11] Ross Mitchell (recording):  
 Wanna take a ride? To initiate a dialogue sequence with Art Bell, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:39:23] Art Bell:  
@@ -640,7 +640,7 @@ Well, I mean, what I'm suggesting here essentially would invalidate anyone's bel
 [01:07:08] Art Bell:  
 Agree. It does them all in. I absolutely agree. Right. Yeah, I agree. All right, hold on. We're going to take a brief break here and think about all this. Think really hard about all this. When we come back, we'll talk about near-death experiences. That should be an interesting one. What do you think? Light? Do you see the light down end of the hall? There's a light.
 
-[01:09:35] Ross Mitchell:  
+[01:09:35] Ross Mitchell (recording):  
 You're listening to Dark Matter with Art Bell. For you to really matter, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:09:45] Art Bell:  
@@ -908,7 +908,7 @@ If God sits me on his lap, signs his autograph, and the members of the Supreme, 
 [01:33:48] Art Bell:  
 All right, all right, hold on, Matthew. After going there, I have no idea where I can go. The man just doesn't believe. And even if he were hit over the head by Grandma, and then hit the lottery with the numbers Grandma gave, he still wouldn't believe. He's a tough case, all right. I actually have a good love letter for him here too. We'll get to that when we get back from the high desert and the great American Southwest. This is Dark Matter.
 
-[01:36:08] Ross Mitchell:  
+[01:36:08] Ross Mitchell (recording):  
 To be part of Dark Matter this night, please direct your finger digits to dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:36:18] Art Bell:  
@@ -1925,7 +1925,7 @@ I'm making the quote signs over here.
 [02:53:46] Art Bell:  
 Hold on, Matthew Alper is my guest. His book is The God Part of the Brain. If you're curious, and you should be, should go pick it up and take a read. I'm Art Bell. This is Dark Matter.
 
-[02:55:54] Ross Mitchell:  
+[02:55:54] Ross Mitchell (recording):  
 Space, the new frontier for Art Bell's Dark Matter. To call the show, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:56:03] Art Bell:  
@@ -2245,7 +2245,7 @@ Yeah, but you're making the assumption that atheists can't be happy, that people
 [03:17:09] Art Bell:  
 Well, obviously, all right. We're going to take a break here. You're listening to Dark Matter, in the nighttime. I'm Art Bell.
 
-[03:18:57] Ross Mitchell:  
+[03:18:57] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:19:10] Art Bell:  
