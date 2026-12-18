@@ -4,7 +4,7 @@
 **Guest:** Michael Heiser  
 **Topics:** Ancient Astronaut Claims, MJ-12 Documents, UFOs  
 
-[00:01:33] Ross Mitchell:  
+[00:01:33] Ross Mitchell (recording):  
 Want to take a ride? From the high desert and the great American Southwest exclusively on SiriusXM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:46] Art Bell:  
@@ -13,7 +13,7 @@ You know what? Some things may change, but this is my new theme and I love it. I
 [00:06:12] Art Bell:  
 Glad the show is back and so forth and so on. Remember, if you want to say welcome back, folks, Roswells are the way to say it instead of saying it. So they're working on this four-hour timeout thing, and we might get it to four hours. Be really cool. If you didn't, because I was not here last Thursday, we got this really cool thing up. I wanted to tell you about last Thursday regarding Scotty's tower. Now he moved that through a house, you know, and we had the photographs of it up. But what Scotty did was he made a video. It's kind of like a I don't know video slideshow, and it's really really cool. You should go to `artbell.com` and take a look at it. It's hilarious, absolutely hilarious. `artbell.com`, Scotty's video. You'll have to dig for it a little bit. Now, I think we're just going to call it. Everybody's asking about this. Everybody, we're going to call it Dark Matter Halloween, and we are going to do nothing but ghost stories. Now, I have a couple of ideas about this, and we do it every year. We're going to do it this year. What I want you to do, if you can, is of course we're gonna take open lines, unscreened open lines. I think. And wait a minute, maybe we will screen a little bit to be sure you have a ghost story. But if you want to email me, you can do so. And if you're going to email me and you have a really good ghost story, include your phone number, and we may call you. So that's a way to get some of the really, really, really good ones in. So if you've got one, email me Art Bell at `artbell.com`. Include your phone number, and on Dark Matter Halloween, your phone may ring, and it may be us. Well, I checked about I don't know 15 minutes ago. Turned on CNN briefly. The countdown clock was still going. Are we launching to Mars? No, we're counting down to the close of the government. Again, it's interesting. I've noticed that Congress now has a 10% approval rating, higher actually than Satan himself. Oh, by the way, if they do close the government up. It's so sad, isn't it, that agencies like the IRS will close. Oh, but wait, they won't. The IRS, even though our state parks are gone. Trying to apply for a passport, forget it. But the IRS will stay open. Mm hmm. Essential to national security. Oh boy. It's been said that when you're one step ahead of the crowd, you're a genius. When you're two steps ahead, you're a crackpot. All right, Looking around the world very briefly, inspectors charged with the enormous task of overseeing the destruction of Syria's deadly chemical weapons stockpiles kicked off their mission Monday, racing to meet tight deadlines against the backdrop of civil war and probably also racing to catch up with the people who are trying to move the weapons around. I would think Syria says it is fighting rebels who eat human hearts. Serious about this, Syria's foreign minister claimed Monday that his government is fighting a war against Al Qaeda-linked militants who eat human hearts and dismember people while they're still alive, then send their limbs to family members. I thought that was an old Russian trick. Nearly three dozen migrants marched across the U.S.-Mexico border without papers on Monday. The latest group of younger generation brought to the U.S. illegally as children seeks to confront head-on immigration policies they consider unjust. Well, good luck with the government doing anything about that or anything else, including even continuing past midnight Eastern. Now listen, I've got just in case there is a last moment resurrection, and the government is going to stay open in case they vote the right way. Be sure and wormhole me right away, please. That just doesn't come out right, doesn't matter how you say it. Send me a wormhole message if they suddenly keep the government open. All right. This is a very, very interesting story. Credit to the Anomalist. Authentic alien images from Roswell finally found. Does that end in a question mark? Yes. The UFO iconoclast. These images exist as Kodachrome slides, and Anthony Bragalia, late of the Roswell Dream Team, hopes to set the record straight on the truth and what's a lie surrounding the leaked stories in the past week. There have been rumors everywhere of new, real Roswell photographs. Thing is, though, Anthony says they're not going to release them to the general public since the owners are put off by some unprofessional ufologists. Is it a shell game to maintain interest in Roswell by teasing all of us, or are the slides owners genuinely creeped out by the unwanted invasion of their privacy? Well, I'd go for the latter. This is fireball time, folks. I mean, serious fireball time. A huge fireball explosion created a power outage and a lot more in Yucatan, Mexico. That was Sunday evening last night. A weird sky phenomenon broke up the monotony of a small Maya town as a huge object, thought to be a fireball, and you can tell me what it is because you're going to be able to see it. It lit up the skies over the town of Iqmul in the southern Yucatan around 8:30 p.m. local time. Falling object was accompanied by a strong thundering noise, loud blast when it hit the ground, and it did hit the ground. Now, the crash-that's the word used here-was followed by flashing blue hazes, if you can imagine that, flashing blue hazes, and a power outage. The flames were observable until about 2 a.m. at the object's landing site. See, they used the word landing there. The sky phenomena was also observed in several other Mexican townships. What was it? We don't know. As you can imagine, people got totally freaked out by all this, and they found stuff. Now, you can see this thing or these things. I'll leave it up to you. You take a look. Of course, we've got photographs. Something pretty good size crashed in Yucatan. If you go to `artbell.com`, you can take a look see at it. Now, the police there were toying with some of the debris of whatever the hell this was. By the way, maybe one of you can name it for me. I have no idea what this thing is. It looks like number nine. Well, not really, but you get the idea, right? Pretty big. Whatever it was, it came down was pretty darn big. Space debris, maybe. And the police were playing around with some of the debris, and there is the picture of a human-like figure made of the debris. Now, whether the police did that or it came that way, I don't know. Other fireballs-I'll tell you tomorrow. We're out of time here. Other fireballs in Ohio, so it's like we're in Fireball City here, folks. I mean, lots and lots of fireballs. I'm not sure what's going on, but keep your eye on the sky, huh? All right. Well, I'm not going to take any more of Mike Heiser's time. He is our guest tonight, Mike Heiser, and he will be coming up in just a very few moments. Ah, the number one song actually of all time. You know that, right? From the high desert and the great American Southwest, this is Dark Matter raging in the nighttime.
 
-[00:17:46] Ross Mitchell:  
+[00:17:46] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:18:00] Art Bell:  
@@ -334,7 +334,7 @@ So what we have, and this is just the blunt reality, okay? I'm, this is realvill
 [01:07:45] Art Bell:  
 All right, hold it right there for a second, Mike. We're going to take a break, and we're going to be right back. Fascinating stuff. So we'll get to the pictures on the rocks, the runways, ancient astronauts. How it all just isn't right. I don't think he agrees with Zecharia.
 
-[01:09:44] Ross Mitchell:  
+[01:09:44] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:10:18] Art Bell:  
@@ -487,7 +487,7 @@ Oh no, I I think it'd be very interesting. Again, my my view of inspiration. Thi
 [01:36:20] Art Bell:  
 All right, hold tight right there. Mike Heiser is my guest, and my guess is that you have questions for him, and we'll be getting to that. Feel free to challenge away. That's what it's all about. It's interesting, isn't it? What he does not believe in, and what he does.
 
-[01:38:14] Ross Mitchell:  
+[01:38:14] Ross Mitchell (recording):  
 To be part of Dark Matter this night, please direct your finger digits to dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:38:35] Art Bell:  
@@ -1159,7 +1159,7 @@ Boy, that's probably your most loaded question of the night. Yeah, I mean it. It
 [02:53:10] Art Bell:  
 All right. Stay right where you are, and we'll be right back. This is Dark Matter, Mike Heiser is my guest. I'm Art Bell. Great to be with you this evening. What do you believe?
 
-[02:54:51] Ross Mitchell:  
+[02:54:51] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:55:06] Art Bell:  
@@ -1390,7 +1390,7 @@ That's where. Right. That's where it has to be.
 [03:14:33] Art Bell:  
 Hold tight. We're at a break point. Final break. Take it right here, and we'll be right back. Mike Heiser is my guest.
 
-[03:16:26] Ross Mitchell:  
+[03:16:26] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:16:38] Art Bell:  
