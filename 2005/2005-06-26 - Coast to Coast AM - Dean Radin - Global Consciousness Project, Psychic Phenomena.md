@@ -176,7 +176,7 @@ I don't blame you.
 Do not be sorry, for I will be out adventuring in a motorhome. I will be doing lots of fun things.
 
 [00:16:29] Caller 3 (Bill):  
-Well, I would. You deserve that, but I tell you, my friend, I look forward to the weekend so much. George is fine, but like he said, and I know it sounds a bit corny, pal, you are the master, and I almost - this sounds a little trite - I almost live, well, not quite, for a weekend so I can-
+Well, I would. You deserve that, but I'll tell you, my friend, I look forward to the weekend so much. George is fine, but like he said, and I know it sounds a bit corny, pal, you are the master, and I almost - this sounds a little trite - I almost live, well, not quite, for a weekend so I can-
 
 [00:16:48] Art Bell:  
 That's good, sir. It wouldn't be much of a life.
@@ -1016,7 +1016,7 @@ Bioentanglement is when we start seeing that in living systems. We'll first see 
 It doesn't mean it's not going on now.
 
 [01:09:46] Dean Radin:  
-Well, I think it is going on. See, this new book that I've written called *Entangled Minds*. The whole theme in the book is saying that if we follow this sequence of logic from classical to quantum physics and then entanglement and bioentanglement and so on, if we keep going in that, eventually going to end up with entanglement at the human level, in minds, entangled minds. What would that be like? Well, there are experiments that we've already done, been doing for decades, that suggest that two people can exchange information, both consciously and unconsciously, at a distance and well shielded and all the rest, and we never find any forces. We don't find any signals. We don't find any reduction of the ability at a distance. All of that doesn't make sense from a classical physics perspective. It makes a lot of sense from a quantum perspective.
+Well, I think it is going on. See, this new book that I've written called *Entangled Minds*. The whole theme in the book is saying that if we follow this sequence of logic from classical to quantum physics and then entanglement and bioentanglement and so on, if we keep going in that, eventually you're going to end up with entanglement at the human level, in minds, entangled minds. What would that be like? Well, there are experiments that we've already done, been doing for decades, that suggest that two people can exchange information, both consciously and unconsciously, at a distance and well shielded and all the rest, and we never find any forces. We don't find any signals. We don't find any reduction of the ability at a distance. All of that doesn't make sense from a classical physics perspective. It makes a lot of sense from a quantum perspective.
 
 [01:10:43] Art Bell:  
 When we hear about two or three or four inventors, virtually working on or inventing roughly the same thing and getting into patent fights and all the rest of it, as so frequently happens, are we seeing, do you think, some sort of entanglement that's occurring in human minds at the same exact instant?
@@ -1178,7 +1178,7 @@ And so we look for answers elsewhere. I don't think we'll ever, as humans anyway
 That's right.
 
 [01:17:58] Dean Radin:  
-And the universe is not ending. So I think it's a very exciting time where the rationality and precision of thinking in science is beginning to address issues which are very deep interest to a lot of people.
+And the universe is not ending. So I think it's a very exciting time where the rationality and precision of thinking in science is beginning to address issues which are of very deep interest to a lot of people.
 
 [01:18:12] Art Bell:  
 I wonder how many years away the day is when a scientist says, "We can now explain how somebody reads somebody else's mind. We can tell you how it happens or the way it happens." Maybe not so long, huh?
@@ -1286,7 +1286,7 @@ Yeah, I've heard something very similar just recently.
 You have?
 
 [01:26:06] Dean Radin:  
-I would guess that you're correct. That part of it is different language, different cultural history, and probably somewhat less of a taboo in the academic world, and so yes, so that at some point the Chinese may be well ahead of the rest of the world in understanding. Of course, the fear that arises is the one that you already mentioned, which is that knowledge is power. So, if someone gets a significant increase over somebody else in terms of understanding, then that probably can be used in some way.
+I would guess that you're correct. That part of it is a different language, different cultural history, and probably somewhat less of a taboo in the academic world, and so yes, so that at some point the Chinese may be well ahead of the rest of the world in understanding. Of course, the fear that arises is the one that you already mentioned, which is that knowledge is power. So, if someone gets a significant increase over somebody else in terms of understanding, then that probably can be used in some way.
 
 [01:26:48] Art Bell:  
 Used, Dean. There would be one school of thought in remote viewing, and it's certainly predominant that you might be able to look at something on the other side of the world, and describe it. You might be able to find something. You might be able to learn if somebody's alive or dead, or you might even be able to discern what their line of thinking is. But remote viewers are very careful to talk about remote influencing. That, but some of them do admit that indeed it may be possible, and that would be that an individual or a group of people intent with will on influencing the mind of another on the other side of the world might be able to do that. Is this something that your imagination says might be possible?
@@ -1430,7 +1430,7 @@ Well, part of the issue is looking at things like these impulse events. You know
 Yeah, that'd be good.
 
 [01:39:35] Dean Radin:  
-And that way, if we get an interesting effect in the first network, then we go back and look at the second one. And if we get the effect there as well, it begins to lessen possibility that it was that we created it somehow. This is the same reason why we look at even and odd seconds.
+And that way, if we get an interesting effect in the first network, then we go back and look at the second one. And if we get the effect there as well, it begins to lessen the possibility that it was that we created it somehow. This is the same reason why we look at even and odd seconds.
 
 [01:39:53] Art Bell:  
 Right.
