@@ -158,7 +158,7 @@ Yeah, that's what I had all right. David Weatherly, my guest.
 [00:22:10] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft.
 
-[00:22:13] Unknown Speaker 1:  
+[00:22:13] Trailer Narrator (recording):  
 And 1985 is not his year, but Doctor Brown is about to change all that.
 
 [00:22:20] Michael J. Fox (film clip, as Marty McFly):  
