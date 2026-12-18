@@ -1109,7 +1109,7 @@ Well, all right.
 Only comes back after he invents.
 
 [01:21:59] Art Bell:  
-Fine. Then when then movies where there is travel to the past prior to when any machine or anything has been invented use yeah they're baloney.
+Fine. Then when then movies where there is travel to the past prior to when any machine or anything has been invented to use, yeah, they're baloney.
 
 [01:22:11] J. Richard Gott III:  
 Yeah.
