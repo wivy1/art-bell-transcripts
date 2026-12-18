@@ -172,7 +172,7 @@ Hello, this is Tanya from Phoenix.
 Hello.
 
 [00:26:53] Caller 3 (Tanya):  
-I first had a question and I had a comment.
+I first had a question, then I had a comment.
 
 [00:26:56] Art Bell:  
 Sure.
@@ -454,7 +454,7 @@ There's no question. No question. It keeps coming true. I meet regularly with he
 Is there any relationship yet that's been discovered between the content of the literal text side of the Bible and the underlying codes? Is there a relationship, or are the underlying codes just completely contextually different?
 
 [00:51:51] Michael Drosnin:  
-It's a very interesting question, Art, and I don't have an answer for sure. The scientist to discover the code is not only a mathematical genius, but also a deeply religious man, and he believes that since the Bible itself comes from God, because he believes what the Bible itself says that God gave Moses the first five books in the Bible on Mount Sinai, that the code, since it's inherent in the text of the Bible, must also come from God. He is certain of it. I can't share his certainty because I'm not religious. I, in fact, don't even believe in God. I believe the code is real for the very simple reason that it keeps coming true. But there is-it's a reporter's reason. Okay, there's no leap of faith involved.
+It's a very interesting question, Art, and I don't have an answer for sure. The scientist who discovered the code is not only a mathematical genius, but also a deeply religious man, and he believes that since the Bible itself comes from God, because he believes what the Bible itself says that God gave Moses the first five books in the Bible on Mount Sinai, that the code, since it's inherent in the text of the Bible, must also come from God. He is certain of it. I can't share his certainty because I'm not religious. I, in fact, don't even believe in God. I believe the code is real for the very simple reason that it keeps coming true. But there is-it's a reporter's reason. Okay, there's no leap of faith involved.
 
 [00:52:55] Art Bell:  
 Do we know who wrote the Bible?
@@ -766,7 +766,7 @@ I'm absolutely certain of it. Indeed, I'm certain that the whole reason that the
 Otherwise, you're just telling the puppets they're puppets.
 
 [01:18:41] Michael Drosnin:  
-Exactly, and there is, in fact, very important insight into this in an ancient religious text called the Talmud, which every religious Jew takes as seriously as the Bible itself. It's a 2,000-year-old commentary on the Bible, and it says everything is foreseen, but freedom of action is granted. And for 2,000 years, great wise men have debated, in religious terms, the meaning of this apparent paradox: how can God see all and yet man have free will?
+Exactly, and there is, in fact, a very important insight into this in an ancient religious text called the Talmud, which every religious Jew takes as seriously as the Bible itself. It's a 2,000-year-old commentary on the Bible, and it says everything is foreseen, but freedom of action is granted. And for 2,000 years, great wise men have debated, in religious terms, the meaning of this apparent paradox: how can God see all and yet man have free will?
 
 [01:19:26] Art Bell:  
 Right.
@@ -787,7 +787,7 @@ I'm not very -
 We decide. Now, some people ask me when I tell them the dangers ahead. When I, they say, ask the question: Where is the good news? And I said, the good news is that some intelligence reached across time, cared enough about us to leave us the information that we would need in order to survive. But the Bible code is not like the Bible itself. It doesn't contain any threat of divine punishment or any promise of divine salvation. It is simply information, and it's up to us how we use it. And if we use it intelligently, then yes, of course we will survive. And I believe we will use it intelligently. I have, as I said, if not faith in God, that remains a mystery to me. Great faith in mankind, and I do believe we will survive.
 
 [01:22:13] Art Bell:  
-Michael, I'm like you. I'm not very religious, particularly not at all. And I don't know about God. I hope there's a God, but I'm sort of there, you know. I hope there's a God. I have to be able to lay my hands on things to believe them, and I guess that's kind of like a reporter in a way. Anyway, you mentioned prayer, and there are these studies going on at Princeton about human consciousness. There are these studies going on, these scientific studies, double-blind studies about prayer, where people, you know, prayed for seem to do better than the people who aren't prayed for. And so, I wonder if you've looked into that.
+Michael, I'm like you. I'm not very religious, particularly not at all. And I don't know about God. I hope there's a God, but I'm sort of there, you know. I hope there's a God. I have to be able to lay my hands on things to believe them, and I guess that's kind of like a reporter in a way. Anyway, you mentioned prayer, and there are these studies going on at Princeton about human consciousness. There are these studies going on, these scientific studies, double-blind studies about prayer, where people, you know, prayed for seem to do better than the people who aren't prayed for. And so, I wonder if you've looked into that at all.
 
 [01:22:50] Michael Drosnin:  
 I'm aware of it. I'm curious. Look. If you're a reporter, you're endlessly curious. And if I weren't curious, I wouldn't have gotten involved with the Bible Code in the first place. But -
