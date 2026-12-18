@@ -152,7 +152,7 @@ Yes.
 At what you receive, and as an editor, I'm sure that hits home with you.
 
 [00:20:36] Phillip H. Krapf:  
-Yeah, you're even seeing it. I think in the newspapers themselves. I think even the best writers. I think their writing skills are their language skills. I'd say are diminishing. I think what we have is. I grew up at a time when there was no television. I learned the language by reading. I think a lot of the reporters you see today, a lot of their language is a kind of an audio language. They pick the language up by listening to it on television, and I see a lot of that kind of stuff working its way into newspaper. Where it wasn't, I didn't see that you know ten years back when I was editing.
+Yeah, you're even seeing it. I think in the newspapers themselves. I think even the best writers. I think their writing skills are their language skills, let's say, are diminishing. I think what we have is. I grew up at a time when there was no television. I learned the language by reading. I think a lot of the reporters you see today, a lot of their language is a kind of an audio language. They pick the language up by listening to it on television, and I see a lot of that kind of stuff working its way into newspaper. Where it wasn't, I didn't see that you know ten years back when I was editing.
 
 [00:21:22] Art Bell:  
 Well, you were once a cub reporter. If you were to advise somebody lusting for a journalistic career today, having made it to the top yourself, what would you say to them?
@@ -206,7 +206,7 @@ No, I don't think so.
 I don't think so either. I don't think so. I don't think so either. All right, bye bye. By the way, do you, from time to time, go back and visit your colleagues at the times?
 
 [00:25:21] Phillip H. Krapf:  
-No, I haven't. I haven't. When I first retired, I did. I was. I felt like I had been kind of thrown out of the family. When you leave a when you leave a job like that, a place like that, you better know who you are, and because it's almost like a it's almost like a death in the family. All of a sudden, you find out you are no longer part of that family, and I admit I missed it, and I went back a couple of times, but I don't go back anymore. I haven't been back for all, see, probably almost four years.
+No, I haven't. I haven't. When I first retired, I did. I was. I felt like I had been kind of thrown out of the family. When you leave a when you leave a job like that, a place like that, you better know who you are, and because it's almost like a it's almost like a death in the family. All of a sudden, you find out you are no longer part of that family, and I admit I missed it, and I went back a couple of times, but I don't go back anymore. I haven't been back for, oh, let's see, probably almost four years.
 
 [00:25:50] Art Bell:  
 Phillip, a lot of times it is like a death in the family when people retire, particularly from that kind of a job. Right, it's they die. I mean, they just sort of roll over and die. Right, thankfully that has not happened to you, obviously.
@@ -218,7 +218,7 @@ Not yet.
 Okay, when we come back, we'll tell the audience the rest of the story. Phillip Krapf is my guest. I'm Art Bell, and this is Coast to Coast AM. Ghosts, goblins, aliens, little green guys, blah blah.
 
 [00:26:26] Phillip H. Krapf:  
-I don't know more than one or two people that I knew who believed in that kind of stuff. I know I did not believe in it.
+I don't know more than one or two people that I knew who believed in that kind of stuff. No, I did not believe in it.
 
 [00:26:37] Art Bell:  
 Not a believer?
@@ -290,7 +290,7 @@ I was in bed.
 You were in bed.
 
 [00:28:47] Phillip H. Krapf:  
-Woke up. There was a bluish white light filling the room. I just thought I had fallen asleep with the television set on. Grope for the remote control. Looked at the TV screen. It was dark. I thought, well, that's very weird.
+Woke up. There was a bluish white light filling the room. I just thought I had fallen asleep with the television set on. Groped for the remote control. Looked at the TV screen. It was dark. I thought, well, that's very weird.
 
 [00:29:00] Art Bell:  
 Where did the bluish white light appear to be coming from, or was it just sort of?
@@ -500,7 +500,7 @@ Yeah, they renamed it. The contact has begun, and under that a subhead: The True
 Well, you are a ufologist dream come true, because like a policeman, like a fireman, like other trained observers, particularly somebody with your extremely mainstream background, you're just going to be a dream for any ufologist. There are some pretty credible abduction stories as you go back through the Travis Walton story, for example. I interviewed Travis and his boss, which occurred down in Snowflake, Arizona, and I think you may have seen the movie, or maybe you haven't. It was called Fire in the Sky, and there was also a book by the same name.
 
 [00:39:51] Phillip H. Krapf:  
-Not familiar.
+I'm not familiar with it.
 
 [00:39:52] Art Bell:  
 Not familiar.
@@ -548,7 +548,7 @@ They're in. They're down in the San Diego area.
 Well, I have a publisher as well, and I wrote a book. And my experience was, publishers are really neat people, but they lay a lot of pressure on you to go out and do things like book signing, radio interviews, like the one you're doing now, television. It'll go on and on and on and on. And I take it that is what's occurring to you.
 
 [00:42:30] Phillip H. Krapf:  
-They are not putting. They're very good. Hay House is really very very good. They are not putting any pressure on me at all. I feel an obligation. I've taken on the I've taken on the chore. I feel I have an obligation to follow through, to you know as much as I can. There are some things that there's some things that I probably won't do. I've been so far invited to do some speaking. I've never given a speech before. Quite frankly, it scares me. I'd probably.
+They are not putting. They're very good. Hay House is really very very good. They are not putting any pressure on me at all. I feel an obligation. I've taken on the I've taken on the chore. I feel I have an obligation to follow through, to you know as much as I can. There are some things that there's some things that I probably won't do. I've been so far invited to do some speaking. I've never given a speech before, quite frankly. Quite frankly, it scares me. I'd probably.
 
 [00:43:10] Art Bell:  
 You know what? It scares me too. Scares the hell out of me. As a matter of fact, I'm in my little cubbyhole. I'm in my little world, and for as long as I'm able, you're the only one I'm talking to, Phillip.
@@ -572,7 +572,7 @@ Sure.
 But I'll tell you, when I walk into a room full of maybe a hundred or two hundred people. I freeze. I'm just. I people don't understand that. I talk to millions every night, but they don't understand that to do that, I put myself in a position where you're the Phillip is the only one out there.
 
 [00:43:45] Phillip H. Krapf:  
-Yeah, I have accepted actually one speaking invitation, and I felt that I have an obligation to them because I actually it's what's called an Art Bell chat club. The Art Bell chat club of the San Fernando Valley.
+Yeah, I have accepted actually one speaking invitation, and I felt that I have an obligation to them because I actually it's what they call an Art Bell chat club. The Art Bell chat club of the San Fernando Valley.
 
 [00:43:59] Art Bell:  
 No kidding.
@@ -806,7 +806,7 @@ No, no examination for you. And they. By the way, I appeared there in my underwe
 Oh, brother!
 
 [00:56:00] Phillip H. Krapf:  
-The these people were wearing these creatures were wearing kind of robes. I don't know, you know, men don't know much about style or fashion or anything like that. Whether it's a robe, a tunic, you know, a gown, something like that, though. It was something that you slip on over your head, and it was something that I would expect to see. What's his name, Charles Laughton? Is that his name?
+The these people were wearing these creatures were wearing kind of robes. I don't know, you know, men don't know much about style or fashion or anything like that. Whether it's a robe, a tunic, you know, a gown, whatever, something like that, though. It was something that you slip on over your head, and it was something that I would expect to see. What's his name, Charles Laughton? Is that his name?
 
 [00:56:22] Art Bell:  
 I think so.
@@ -1292,7 +1292,7 @@ I'm a lot. I'm getting some.
 Some. How long has this book been out now?
 
 [01:32:48] Phillip H. Krapf:  
-It just basically started hitting the bookshelves. I think the bookstores. I think early February. It just started that, but probably didn't get widely disseminated until well into February.
+It just basically started hitting the bookshelves. I think the bookstores. I think early February. It just started out, but probably didn't get widely disseminated until well into February.
 
 [01:33:03] Art Bell:  
 All right. The name of the book is "The Contact Has Begun." What an intriguing title! You may not have picked it, but it's a good one, and a lot of people are going to want to read it now. Available generally now in bookstores across America. Is there an eight hundred number people can order your book?
@@ -1526,7 +1526,7 @@ Of course. And but they said yes, sure. They've been observed on occasion. They 
 Well, when substantial contact begins, Phillip, do you have an idea of how it will occur?
 
 [01:46:42] Phillip H. Krapf:  
-According to their timetable, there is going to be a summit conference first, and the ambassadors will have inform government leaders, and government leaders will then converge on this spot for a period of week or so to get acquainted and things like that, and then the representatives will stay behind. The representatives of the government leaders, as the government leaders go back to their capitals, and the representatives will stay behind, and they will hammer out the details of the announcement, the formal entry into the federation. And this is going to be there's going to be a period of study,
+According to their timetable, there is going to be a summit conference first, and the ambassadors will have informed government leaders, and government leaders will then converge on this spot for a period of week or so to get acquainted and things like that, and then the representatives will stay behind. The representatives of the government leaders, as the government leaders go back to their capitals, and the representatives will stay behind, and they will hammer out the details of the announcement, the formal entry into the federation. And this is going to be there's going to be a period of study,
 
 [01:47:44] Art Bell:  
 And do you have any do you have any sense time wise of when that will occur, when the summit will occur?
