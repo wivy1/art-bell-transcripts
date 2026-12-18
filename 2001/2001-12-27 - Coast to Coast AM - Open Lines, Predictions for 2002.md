@@ -241,7 +241,7 @@ Well, yeah, but see what you're, what she's calling an angel, somebody else migh
 Well, this is true.
 
 [00:34:03] Art Bell:  
-Yeah. Okay. Well, no. Nevertheless, I buy your prediction 100%. Okay. More visible angels appear. I mean, more visible, everything is appearing, and that that is happening right now. And some might call that a ghost. It's all in a name, right? Angel, dead relative, ghost. However you want to think about it. The veil, the separation between there and here is clearly breaking down. Now you could say, "Well, aren't you doing this kind of a show?" And so you hear about this sort of thing. I know, but the percentage of people that are saying this now to me are-it's just dramatically up, very dramatically up. So I think, on top of what all my guests are saying, so I think there's a pretty good chance that really is happening. West of the Rockies, you're on the air.
+Yeah. Okay. Well, no. Nevertheless, I buy your prediction 100%. Okay. More visible angels appear. I mean, more visible, everything is appearing, and that that is happening right now. And some might call that a ghost. It's all in a name, right? Angel, dead relative, ghost. However you want to think about it. The veil, the separation between there and here is clearly breaking down. Now you could say, "Well, Art, you do this kind of a show, and so you hear about this sort of thing." I know, but the percentage of people that are saying this now to me are-it's just dramatically up, very dramatically up. So I think, on top of what all my guests are saying, so I think there's a pretty good chance that really is happening. West of the Rockies, you're on the air.
 
 [00:35:00] Caller 4 (Charlie):  
 Hi. Well.
@@ -772,7 +772,7 @@ Oh, I. My name is Ray. I'm calling from Ukiah, California.
 Okay, Ray, your prediction. If you're making one, number 22.
 
 [01:02:06] Caller 13 (Ray):  
-Okay, my prediction is that by July, I'm predicting a great, moderate, revival, like we've never seen before, and this is going to be greater than the Azusa Street Miracle.
+Okay, my prediction is that by July, I'm predicting a great modern revival, like we've never seen before, and this is going to be greater than the Azusa Street Miracle.
 
 [01:02:23] Art Bell:  
 A great what? Spiritual, religious revival?
