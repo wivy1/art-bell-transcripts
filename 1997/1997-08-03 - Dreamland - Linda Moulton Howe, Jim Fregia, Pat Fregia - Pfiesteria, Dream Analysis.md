@@ -109,7 +109,7 @@ Okay, thanks.
 [00:23:12] Art Bell:  
 All right, thank you very much. That's Linda Moulton Howe From Philadelphia, Pennsylvania. I want to remind everybody, my book is out. It's called The Quickening, and it deals with issues, well, very much like the one you just heard. You can find it in bookstores nationally. So just go to your local bookstore and ask for it. It is The Quickening by Art Bell. All right, coming up on the bottom of the hour, Dreamland will turn its attention in a moment to dreams.
 
-[00:29:25] Ross Mitchell:  
+[00:29:25] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:29:50] Art Bell:  
@@ -493,7 +493,7 @@ I never dreamed I would have this opportunity to the privilege of being here tod
 [00:59:45] Russ Rothman:  
 And the other two inductees, former Dodger manager Tommy Lasorda and knuckleball pitcher for the Braves, Yankees, Indians, and Blue Jays, Phil Niekro. This is Russ Rothman on the USA Radio Network.
 
-[01:02:19] Ross Mitchell:  
+[01:02:19] Ross Mitchell (recording):  
 Of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255, one eight hundred six one eight T A L K. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, seven two seven one two nine five, even the seven zero two area code. Now again, here's Art Bell.
 
 [01:02:50] Art Bell:  
@@ -679,7 +679,7 @@ And that happened during the same time we had just received all these dreams. No
 [01:23:53] Art Bell:  
 I absolutely agree. All right, you two, we are going to open the lines and allow you to interpret dreams for some of my listeners, our listeners, and so we'll do that when we come back. Maybe I'll ask a question or two about it. You know what anybody has seen with regard to Earth changes as well. There is a change. It's coming. You can feel it in the wind, can't you? I'm Art Bell, and from an area adjacent to Area 51, otherwise known as Dreamland, this is Dreamland. Pat and Jim Fregia are my guests. Dreams and obviously more. We'll be right back.
 
-[01:30:19] Ross Mitchell:  
+[01:30:19] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:30:43] Art Bell:  
@@ -994,7 +994,7 @@ Our membership is prepared and will be prepared as of twelve o' one to strike th
 [02:00:48] Russ Rothman:  
 This is Russ Rothman on the USA Radio Network.
 
-[02:02:18] Ross Mitchell:  
+[02:02:18] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [02:02:49] Art Bell:  
@@ -1285,7 +1285,7 @@ Well, he's predicting that the Great Lakes are going to empty through the Missis
 [02:24:11] Art Bell:  
 That would be a problem for Memphis. All right, you two hold tight. We're at the bottom of the hour. If you would like to get their book, Know Your Dreams, Know Yourself, or a videotape that has never been seen nationally, the number is 1-800-247-6553. That's 1-800-247-6553. The Dream Team will be back on Dreamland in a moment.
 
-[02:29:59] Ross Mitchell:  
+[02:29:59] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [02:30:43] Art Bell:  
