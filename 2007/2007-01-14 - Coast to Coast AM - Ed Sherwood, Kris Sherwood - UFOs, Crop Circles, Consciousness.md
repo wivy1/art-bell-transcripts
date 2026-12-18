@@ -223,7 +223,7 @@ What kind of explosion?
 Some type of small explosion on the moon, and I heard it over the radio. And I'm 100 percent sure I heard it, and. I'm thinking maybe it was possibly one of the batteries or something from the from one of the rovers on the one of the vehicles on the moon. You know, shorted out.
 
 [00:30:57] Art Bell:  
-Well, the the rovers are on Mars. It's possible that something hit the moon. After all, the moon is cratered, and that comes from a long history of things having hit it. All right, to David in San Diego, how you feeling down there, David?
+Well, the the rovers are on Mars. It's possible that something hit the moon. After all, the moon is cratered, and that comes from a long history of things having hit it. All right, to David in San Diego, how are you feeling down there, David?
 
 [00:31:17] Caller 6 (David):  
 Oh, it's brutally cold. It's 45 degrees.
@@ -385,13 +385,13 @@ The last time we were on coast to coast a few months ago. We actually mentioned 
 All right, you have in order to appear tonight on Coast, you've put up a number of photographs on the website, a whole bunch of them. In fact, I think you've got several pages of them, don't you?
 
 [00:43:24] Ed Sherwood:  
-That's right, one to four. And I know that we we won't have time necessarily go through all of these, but they're up there for people to see. A lot of the things we will be talking about can be looked at, give you an idea of what we are filming. Some of the stills, you know, were shot off our television. We we don't have access to high end equipment and studios to to give you the best of the best that could be extracted from our images. But what we've put up is the best that we can obtain, and it gives you an idea of what we're seeing.
+That's right, one to four. And I know that we we won't have time necessarily to go through all of these, but they're up there for people to see. A lot of the things we will be talking about can be looked at, give you an idea of what we are filming. Some of the stills, you know, were shot off our television. We we don't have access to high end equipment and studios to to give you the best of the best that could be extracted from our images. But what we've put up is the best that we can obtain, and it gives you an idea of what we're seeing.
 
 [00:44:02] Art Bell:  
 Okay, you're using Hi8 video equipment. Is that correct?
 
 [00:44:06] Ed Sherwood:  
-Yes, it's an old camera, but it's a very good one. We're told by people who are expert with these cameras has a very good zoom. some of these objects that we've filmed, even though they are close to us, i.e., less than quarter of a mile away, a thousand or a few thousand feet up, some of the objects have been at the limit of our camera's ability to to get them in detail. I think this is a symptom of of ufology. It
+Yes, it's an old camera, but it's a very good one. We're told by people who are expert with these cameras has a very good zoom. some of these objects that we've filmed, even though they are close to us, i.e., less than a quarter of a mile away, a thousand or a few thousand feet up, some of the objects have been at the limit of our camera's ability to to get them in detail. I think this is a symptom of of ufology. It
 
 [00:44:39] Art Bell:  
 Is, and and let me tell you, both. I've got a new video camera. Actually, I bought it about a year ago, so it's been out for a while now. It's a Sony high definition camera, and there is so much difference between high definition and standard video that for a ufologist, it's really, really worth the investment. It's a couple thousand dollars, but for high definition and it's real-the real McCoy, real high definition-I would sure recommend that to you as a dream to have.
@@ -643,7 +643,7 @@ Not surprised if that's true. There's a lot of evidence around the world of diff
 Do you think we're created? Do you think the two of you were created beings?
 
 [01:19:12] Ed Sherwood:  
-No. I do think, though. I've always felt that when someone says why why do ETS look like a lot of the ETS seen witnessed look like us, I think really the question should be why do we look like them, and and that they preceded us in their history and very likely seeded us. I do think though that the planet Earth has its own natural, you know, over time over millennia was able to produce a hominid form, and they just may have come here, seen that, or known about it beforehand, and tinkered with the DNA to accelerate its development.
+No. I do think, though. I've always felt that when someone says why why do ETS look like a lot of the ETS that I've seen and witnessed look like us, I think really the question should be why do we look like them, and and that they preceded us in their history and very likely seeded us. I do think though that the planet Earth has its own natural, you know, over time over millennia was able to produce a hominid form, and they just may have come here, seen that, or known about it beforehand, and tinkered with the DNA to accelerate its development.
 
 [01:20:07] Art Bell:  
 Okay, well, surely there is a time in evolution that was very very fast, a time they cannot account for, when an awful lot of fast things happened. That's probably what you're talking about.
@@ -1459,7 +1459,7 @@ Yes.
 Where are you?
 
 [02:26:57] Caller 22 (John):  
-I'm in Springfield. Oh, I'm middle of an ice storm in Springfield here.
+I'm in Springfield. Oh, I'm in the middle of an ice storm in Springfield here.
 
 [02:27:00] Art Bell:  
 Oh okay.
