@@ -13,8 +13,11 @@ We're really going to rock tonight, all right? We've got George Carlin here next
 [00:09:21] Caller 1 (Steve):  
 Yes, I'm. I'm here.
 
-[00:09:22] Art Bell:  
-Can you hear me now? Yeah, I've got you. Okay.
+[00:09:22] Caller 1 (Steve):  
+Can you hear me now?
+
+[00:09:23] Art Bell:  
+Yeah, I've got you. Okay.
 
 [00:09:23] Caller 1 (Steve):  
 I was thinking.
