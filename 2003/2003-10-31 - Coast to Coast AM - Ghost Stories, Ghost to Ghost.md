@@ -37,7 +37,7 @@ We'd been there a couple of days. We were staying in a beach house, and I decide
 I always did that.
 
 [00:04:48] Caller 1 (Virginia):  
-Uh huh. And the low tide was at midnight, so we walked down to the shore, and we just had one little regular flashlight. And the moon was about a quarter moon coming up in the east, and it was really sort of surreal, even at the beginning. We had walked east for a long ways, really finding anything. And you know how kids are. He was real jumpy, and you know, thought the crabs were going to bite his toes off or something.
+Uh huh. And the low, low tide was at midnight, so we walked down to the shore, and we just had one little regular flashlight. And the moon was about a quarter moon coming up in the east, and it was really sort of surreal, even at the beginning. We had walked east for a long ways, really finding anything. And you know how kids are. He was real jumpy, and you know, thought the crabs were going to bite his toes off or something.
 
 [00:05:24] Art Bell:  
 You know what I think, Virginia? I think when something is about to happen, you said it was surreal. It felt surreal.
@@ -109,7 +109,7 @@ And I thought, "What?" You know, I was like between him and my son, and like I s
 No, of course not. And so then, what did you do?
 
 [00:09:29] Caller 1 (Virginia):  
-Well, without breaking into a dead run, we went back to the beach house. I called 911. Right. Put my son on the couch. The fire truck went roaring by. I will say they have great response time. Patrol, city, county, everybody was there, and so I got my son situated, and I went back down there. Beach patrol told me that they hadn't even attempted CPR, and that I shouldn't feel bad about that at all. That I hadn't, you know, because they didn't try. He had been in the water too long, and yes, he was definitely dead. And they, you know, of course, took my entire life history. And we stood there and talked for a while, and a search and rescue guy and one of the other cops pulled the guy up out of the water, and you know, and laid him on the beach, and I went home. Well, nothing like this has ever happened to me, and you know there I was alone. And when I got back to the beach house, my son was sound asleep, and I made a couple of phone calls. I'm sure I sounded hysterical to these people.
+Well, without breaking into a dead run, we went back to the beach house. I called 911. Right. Put my son on the couch. The fire truck went roaring by. I will say they have great response time. Beach Patrol, city, county, everybody was there, and so I got my son situated, and I went back down there. Beach patrol told me that they hadn't even attempted CPR, and that I shouldn't feel bad about that at all. That I hadn't, you know, because they didn't try. He had been in the water too long, and yes, he was definitely dead. And they, you know, of course, took my entire life history. And we stood there and talked for a while, and a search and rescue guy and one of the other cops pulled the guy up out of the water, and you know, and laid him on the beach, and I went home. Well, nothing like this has ever happened to me, and you know there I was alone. And when I got back to the beach house, my son was sound asleep, and I made a couple of phone calls. I'm sure I sounded hysterical to these people.
 
 [00:10:46] Art Bell:  
 Sure.
@@ -388,7 +388,7 @@ Blood there.
 Yeah, and it was the same wall that you know my dog enjoyed splattering the mouse blood on, which I thought was something. And you know, I was curious at that point. I said, "Did the did they happen to own any pets?" And she said, "Yeah, they owned a small dog, small black dog." And of course, that kind of sent chills down my spine.
 
 [00:25:06] Art Bell:  
-I'm sure that'd be last time I obedient.
+I'm sure that'd be the last time I OB'd.
 
 [00:25:08] Caller 2 (Eric):  
 Yeah, it was a while after that, and I never did in that bedroom again.
@@ -1060,7 +1060,7 @@ Yeah, a lot of angelic ones that seem angelic when you meet them. Well, they tur
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:05:40] Art Bell:  
-Coast to Coast AM, actually, I am Art Bell, and we may expand this program to five hours tonight. I'm getting to like your stories a lot. You're doing very well. So that's all we're doing tonight. By the way, we're telling ghost stories. They're your stories. No official guest, just all of you. And in just a very short moment. We'll get back to it. Mike in San Diego, fast blast. Our time supposedly does not exist in the spirit world. So what the heck does the word eternity mean to a ghost? So if a person goes to hell for eternity, then what would that mean to a spirit that has gone to hell for committing suicide? I don't know, Mike. I just know what I'm hearing. And as you listen to these stories, an awful lot of them involve suicides and time. Well, it may mean nothing, but how could you have a punishment, a punishment for eternity without realization and understanding that you're in this for eternity? West of the Rockies, you're on the air. Hi.
+Coast to Coast AM, actually, I am Art Bell, and we may expand this program to five hours tonight. I'm getting to like your stories a lot. You're doing very well. So that's all we're doing tonight. By the way, we're telling ghost stories. They're your stories. No official guests, just all of you. And in just a very short moment. We'll get back to it. Mike in San Diego, fast blast. Our time supposedly does not exist in the spirit world. So what the heck does the word eternity mean to a ghost? So if a person goes to hell for eternity, then what would that mean to a spirit that has gone to hell for committing suicide? I don't know, Mike. I just know what I'm hearing. And as you listen to these stories, an awful lot of them involve suicides and time. Well, it may mean nothing, but how could you have a punishment, a punishment for eternity without realization and understanding that you're in this for eternity? West of the Rockies, you're on the air. Hi.
 
 [01:06:59] Caller 10 (Elizabeth):  
 Hi, Art.
@@ -1465,7 +1465,7 @@ Prison.
 Yeah, that's right. It's a prison. Yeah, I had to call an extension to get through to you. That's right.
 
 [01:28:52] Caller 14 (Bill):  
-We've had a busy night too. Interesting thing happened to me about 20 years ago at a nursing home when I was a night supervisor, like you, a night hawk. And nursing homes, for some reason, seem to attract this kind of activity. Maybe it's because there's internment places for folks who don't want to be there, and there's a lot of sad experiences.
+We've had a busy night too. Interesting thing happened to me about 20 years ago at a nursing home when I was a night supervisor, like you, I'm a night hawk. And nursing homes, for some reason, seem to attract this kind of activity. Maybe it's because there's internment places for folks who don't want to be there, and there's a lot of sad experiences.
 
 [01:29:12] Art Bell:  
 That's right.
@@ -1771,7 +1771,7 @@ I will hold.
 All right. Good. Stay right where you are. A seductive ghost, huh? Well, as they go, that might be all right. From the high desert, this is Ghost to Ghost AM, and of course I'm Art Bell. Stay right there.
 
 [01:47:27] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Ghost to Ghost AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:05] Art Bell:  
 A little thing called Ghost to Ghost AM, which will continue in just a moment. Obviously, not everybody has had an experience with an entity, but as you can clearly see as you listen this morning, enough people have in enough ways that it merits your attention. If purely from nothing more than an investigative point of view, it merits your listening because so many people have, and what it means. Good morning, on the first time caller line, you're on the air.
@@ -2335,7 +2335,7 @@ Yeah.
 Yeah. Okay. Well,
 
 [02:22:55] Caller 24 (Michael):  
-I thought it was my dream, and I was thinking I would come to this place. I'm walking through the orchard, it's a full moon, and all of a sudden I hear footsteps behind me. And I turn around just briefly to look, and there's nothing there. So I thought maybe it was a piece of fruit falling or something, so I walk into this open area, and I hear more footsteps. And then I look around and make sure, and there's nothing behind me. So I head up to the end of this valley, and I'm thinking, "Well, the stream- I'm going to come to it, and maybe these people that I'm seeing in the stream are going to be there, and I'll be safe." I get up to the top of the valley, and I realize something's wrong. And I go to turn around, and all of a sudden, this black net comes over top of me.
+I thought it was my dream, and I was thinking I would come to this place. I'm walking through the orchard, it's a full moon, and all of a sudden I hear footsteps behind me. And I turn around just briefly to look, and there's nothing there. So I thought maybe it was a piece of fruit falling or something, so I walk into this open area, and I hear more footsteps. And then I look around and make sure, and there's nothing behind me. So I head up to the end of this valley, and I'm thinking, "Well, this dream- I'm going to come to it, and maybe these people that I'm seeing in this dream are going to be there, and I'll be safe." I get up to the top of the valley, and I realize something's wrong. And I go to turn around, and all of a sudden, this black net comes over top of me.
 
 [02:23:48] Art Bell:  
 A black net.
@@ -2851,7 +2851,7 @@ Hi. This is Robin. I'm from Buffalo, New York. Well, actually, Kenmore is a subu
 Hey, Robin.
 
 [02:46:58] Caller 29 (Robin):  
-Hey, and great to hear on the air and stuff like that.
+Hey, and great to hear you on the air and stuff like that.
 
 [02:47:01] Art Bell:  
 Thank you.
