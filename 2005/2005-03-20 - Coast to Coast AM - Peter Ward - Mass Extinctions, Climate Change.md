@@ -1205,7 +1205,7 @@ Well, some of it's good and some of it's really bad. And the worst part about cl
 Right.
 
 [01:24:28] Peter Ward:  
-The hardest part is the uppermost atmosphere, the troposphere. The models they have for them just aren't good. I guess that's the best way to say it. They're certainly better than they were 10 years ago, but we have so little really hard information about what happens between space and the upper atmosphere, and what are the effect of clouds on temperature? It's very difficult to make a computer model and put clouds in it, and so those are the areas that that people still are scratching their heads. So that's why you get a wide variability in it, and that's why that a lot of people say, "Gee, we don't have to do anything because we can't really foresee the future."
+The hardest part is the uppermost atmosphere, the troposphere. The models they have for them just aren't good. I guess that's the best way to say it. They're certainly better than they were 10 years ago, but we have so little really hard information about what happens between space and the upper atmosphere, and what are the effects of clouds on temperatures? It's very difficult to make a computer model and put clouds in it, and so those are the areas that that people still are scratching their heads. So that's why you get a wide variability in it, and that's why that a lot of people say, "Gee, we don't have to do anything because we can't really foresee the future."
 
 [01:25:08] Art Bell:  
 Well, maybe we can't. I mean, look, they missed the Kilimanjaro thing by 15 years. That's not a minor matter. I mean, that's right on top of us-an event that's supposed to happen within 15 years. But oops, look, it happened now. That seems like a gigantic error. Yeah, well, in the very near term, much less trying to forecast the climate in 100 years. Yikes.
@@ -1412,7 +1412,7 @@ Proliferation? I just know what I read, which is just probably the same stuff yo
 Uh huh. We're pressuring North Korea right now to give it up. Doesn't seem likely they're going to do so. Iran is working very hard on a nuclear weapon. I don't know what stage they are, and who knows what other countries are doing it. Inevitable, almost.
 
 [01:41:50] Peter Ward:  
-I don't think so. I don't think it has to be inevitable. But I think again, the keystone of so much of our ills right now is this dependence upon foreign oil, and once again, I think if you get your own box in order energy wise, and again, I think this really deals with a lot of alternative ways of fueling our cars because our cars that eat up most of our oil, we can actually pursue Middle East policies radically differently. I don't quite yet understand why Bush or whoever is in office hasn't made it the single greatest energy policy as national security. You know, Carter said it was the moral equivalent of war when we had the last energy, and the American people just laughed at him. But I think that really has to be the point now. It is, in a sense, it is the ills that face us are energy related.
+I don't think so. I don't think it has to be inevitable. But I think again, the keystone of so much of our ills right now is this dependence upon foreign oil, and once again, I think if you get your own box in order energy wise, and again, I think this really deals with a lot of alternative ways of fueling our cars because it's our cars that eat up most of our oil, we can actually pursue Middle East policies radically differently. I don't quite yet understand why Bush or whoever is in office hasn't made it the single greatest energy policy as national security. You know, Carter said it was the moral equivalent of war when we had the last energy, and the American people just laughed at him. But I think that really has to be the point now. It is, in a sense, it is the ills that face us are energy related.
 
 [01:42:43] Art Bell:  
 Well, they are. I remember the last gas crisis? I went through that, and it was a little hiccup compared to what could happen. Well, we are how dependent on foreign oil are we now?
@@ -2048,7 +2048,7 @@ This is Lena, and I'm just northeast of the city of Winnipeg in Manitoba, Canada
 Okay.
 
 [02:18:42] Caller 13 (Lena):  
-And I have a question. There is this beautiful big sand gravel quarry pit across the road from my farm yard here, where I went away for 16 years and came back. And the sand and gravel quarry pit, which was absolutely pristine, they had had artesian spring wells, lots of birds and wildflowers and berries, and they filled this entire quarry pit with garbage, tons and tons of garbage over the years. It's like approximately three city block lengths long and about a block length wide. They exhumed about a third of it and piled it up on the surface of the other garbage. And it's I'm wanting to know from your guest if it's a concern about this methane that, like this garbage they dug up is the garbage that was buried fifty, sixty years ago.
+And I have a question. There is this beautiful big sand and gravel quarry pit across the road from my farm yard here, where I went away for 16 years and came back. And the sand and gravel quarry pit, which was absolutely pristine, they had had artesian spring wells, lots of birds and wildflowers and berries, and they filled this entire quarry pit with garbage, tons and tons of garbage over the years. It's like approximately three city block lengths long and about a block length wide. They exhumed about a third of it and piled it up on the surface of the other garbage. And it's I'm wanting to know from your guest if it's a concern about this methane that, like this garbage they dug up is the garbage that was buried fifty, sixty years ago.
 
 [02:19:32] Art Bell:  
 Now this is actually a pretty interesting question, Peter. Landfills all over the world filled with this garbage that no doubt is generating methane, isn't it?
@@ -2207,7 +2207,7 @@ Yeah.
 No, I'm retired. I design propellers for racing planes and electronic ignition for aircraft.
 
 [02:27:58] Art Bell:  
-I had to ask. That's right. Go ahead with point four.
+I had to ask. That's all right. Go ahead with point four.
 
 [02:28:01] Caller 14 (Paul):  
 Oh, in the alignment of the planets, I would expect that the mass center would be somewhat off center from the sun, and that might cause some kind of tidal effect.
@@ -2357,7 +2357,7 @@ Hi, Art. Thanks for taking my call.
 Sure.
 
 [02:42:02] Caller 17 (Mike):  
-This is Mike from Nashville. You know, when we was going to the moon, it was a competitive thing. It was a race to the moon. And on our energy, I'm thinking more in terms of the automobile industry and the trucking industry and all that that certainly put a lot of stuff into the atmosphere. And it has a great deal to do on our economy. And it looks to me like we're going to have to look for other things other than fossil fuels. But there's nobody else. There's not no race in this arena. And there's no reward for whether it be politically or whatever, and until somebody else, maybe China, we're selling them a lot of Buicks now. Saw them on 60 Minutes the other night. If they start doing that, Willie Nelson it was is been heading up a thing with burning soybean oil, and you know we can grow that, and it helps the farmer, and it helps the economy, and it also helps you know getting get away from fossil fuel.
+This is Mike from Nashville. You know, when we was going to the moon, it was a competitive thing. It was a race to the moon. And on our energy, I'm thinking more in terms of the automobile industry and the trucking industry and all that that certainly put a lot of stuff into the atmosphere. And it has a great deal to do on our economy. And it looks to me like we're going to have to look for other things other than fossil fuels. But there's nobody else. There's not no race in this arena. And there's no reward for whether it be politically or whatever, and until somebody else, maybe China, we're selling them a lot of Buicks now. Saw them on 60 Minutes the other night. If they start doing that, Willie Nelson has been heading up a thing with burning soybean oil, and you know we can grow that, and it helps the farmer, and it helps the economy, and it also helps you know getting get away from fossil fuel.
 
 [02:43:14] Art Bell:  
 I'm certainly very well aware of that, caller. As you know, I interviewed Willie Nelson the other night, Peter. It's true. Willie's talking about biodiesel, a couple of different forms really of biodiesel, but stuff that farmers can grow. How do you feel about that? As I don't know, a move in the right direction.
