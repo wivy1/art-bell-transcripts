@@ -508,7 +508,7 @@ Sure,
 [00:33:54] Richard C. Hoagland:  
 That if he has something really hot, he wants to look at
 
-[00:33:56] Art Bell:  
+[00:33:56] Richard C. Hoagland:  
 That he can press
 
 [00:33:57] Richard C. Hoagland:  
