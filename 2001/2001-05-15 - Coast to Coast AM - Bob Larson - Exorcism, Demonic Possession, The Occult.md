@@ -1703,7 +1703,7 @@ I'll tell you what. I don't have a lot of time here, so send me information, ema
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:27:08] Art Bell:  
-Morning, everybody. How you holding up, huh? Try and imagine in the depths of the ocean, almost a half a mile below Cuba. There's a city. Now, what do you think that might be, huh? We'll be right back. One more segment. All right. For those of you who would like to see it and read the entire article, let me give you a reference. All right. If you will be so kind as to go to my website, artbell, not real hard, `artbell.com`, `www.artbell.com`, and on the left-hand side you will see a section that says Library. Place your cursor above Library and go to News and Web Links. And the very first thing you'll run into over there is Explorers Comb Cuban Seas for Treasure, Comma Mysteries. My webmaster, up at the same hours that I'm up, poor fellow, has found the articles. Matter of fact, there's a Reuters photo that goes with the article, and you can read all about the lost city off western Cuba. Question mark. So be my guest. That's how you get to it. I wanted to back it up by allowing you to read the entire article if you wanted to. I know it sounds fantastic, but it's a legit news article by Reuters, and there it is for you to read. Be my guest. Library, and then to the links. West of the Rockies, you're on the air. Hello.
+Morning, everybody. How you holding up, huh? Try and imagine in the depths of the ocean, almost a half a mile below Cuba. There's a city. Now, what do you think that might be, huh? We'll be right back. One more segment. All right. For those of you who would like to see it and read the entire article, let me give you a reference. All right. If you will be so kind as to go to my website, `artbell.com`, not real hard, `artbell.com`, `www.artbell.com`, and on the left-hand side you will see a section that says Library. Place your cursor above Library and go to News and Web Links. And the very first thing you'll run into over there is Explorers Comb Cuban Seas for Treasure, Comma Mysteries. My webmaster, up at the same hours that I'm up, poor fellow, has found the articles. Matter of fact, there's a Reuters photo that goes with the article, and you can read all about the lost city off western Cuba. Question mark. So be my guest. That's how you get to it. I wanted to back it up by allowing you to read the entire article if you wanted to. I know it sounds fantastic, but it's a legit news article by Reuters, and there it is for you to read. Be my guest. Library, and then to the links. West of the Rockies, you're on the air. Hello.
 
 [02:29:00] Caller 11 (The Shadow):  
 Yeah, this is The Shadow from Sacramento, Art.
@@ -1718,7 +1718,7 @@ Yes, I called you last week. I called you in the past when you used to have. Rem
 Oh yes.
 
 [02:29:13] Caller 11 (The Shadow):  
-I've been around that long calling you, but I haven't- this is the second call I called since you've been back.
+I've been around that long calling you, but I haven't- this is the second call I've called you since you've been back.
 
 [02:29:17] Art Bell:  
 Getting a little long in the tooth, aren't you?
@@ -1880,7 +1880,7 @@ Hello, Mister Bell. How you doing?
 Okay, sir.
 
 [02:36:11] Caller 15:  
-Emailed you twice about situation that I had while I was in the Department of Defense and positions that I had there paranormal related.
+I emailed you twice about a situation that I had while I was in the Department of Defense and positions that I had there paranormal related.
 
 [02:36:19] Art Bell:  
 Oh! Why don't you give me some idea right now?
@@ -2048,7 +2048,7 @@ And the other is multiple personalities. I do seem to experience that. There see
 Are you speaking generally of women now, or of specific one?
 
 [02:43:31] Caller 16 (Ray):  
-Specific woman in particular, but I've seen a little of it in others. But mostly this one particular woman who's lived alone for years, and it's not really delusion, except it could be living in the past where there's a tremendous need to relive something in the past, or some extremely strong emotion like wanting to be right, all is right, and that's one part of it. The other half is that while they're like this, they say I looked for this purse on the table for hours, and it's only inches away from where that person looked, and the sensation just did not come in register in their brain, and it's almost like there's some. It's usually what I've read about multiple personalities is that it's more childlike, less developed, but so anyway.
+Specific woman in particular, but I've seen a little of it in others. But mostly this one particular woman who's lived alone for years, and it's not really delusion, except it could be living in the past where there's a tremendous need to relive something in the past, or some extremely strong emotion like wanting to be right, all is right, and that's one part of it. The other half is that while they're like this, they say I looked for this purse on the table for hours, and it's only inches away from where that person looked, and the sensation just did not come in and register in their brain, and it's almost like there's some. It's usually what I've read about multiple personalities is that it's more childlike, less developed, but so anyway.
 
 [02:44:18] Art Bell:  
 Bottom line, you think it's all psychological phenomena, not.
