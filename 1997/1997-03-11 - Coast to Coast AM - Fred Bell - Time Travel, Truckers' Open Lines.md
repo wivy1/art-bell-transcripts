@@ -5,7 +5,7 @@
 **Topics:** Time Travel, Truckers' Open Lines  
 
 [00:00:26] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, as the case may be, across all these many varied time zones, from the Tahitian and Hawaiian island chains eastward, across this great nation, to the Caribbean and the Virgin Islands, U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. And over on the other coast, we would like to welcome WFPG AM in Atlantic City, New Jersey, and they're fourteen fifty on the dial. Welcome, Atlantic City. Great to have you on board. I live about sixty-five miles over the hill from the other great gambling center in America, Las Vegas. So now we've got them both, and our affiliate there, KXNT. Well, all right. I have had a long, long, abiding interest. two things this audience would know. One is time travel, the possibility of time travel, and the other, of course, is a related incident, the Philadelphia experiments. And I've got somebody tonight who can speak on these items. His name is Dr. Fred Bell, and I'll tell you more about him shortly. I would like to note that in the window described by Jim Berkland, the geologist, last night. As you know, we are still in it, and I just heard an announcement of a major 7.0 earthquake near the Philippines. So I thought I would call that to your attention. Well, all right. Now, who is Dr. Fred Bell? We're about to find out. He is a former NASA engineer and physicist who is internationally known as an expert on preventative medicine, nutrition, and as a lecturer on extraterrestrial science. That is interesting. But what I would like to talk to him about tonight is, and we'll touch on the pyramids because I know he knows something about that. Matter of fact, his company is Pyradyne, Inc. And you know something about time travel, and something about that great experiment that was said to have taken place in Philadelphia during the Second World War to render a ship invisible. Here is Dr. Fred Bell, and Dr. Bell, where are you located?
+From the high desert and the great American Southwest, I bid you all good evening, good morning, as the case may be, across all these many varied time zones, from the Tahitian and Hawaiian island chains eastward, across this great nation, to the Caribbean and the Virgin Islands, U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. And over on the other coast, we would like to welcome WFPG AM in Atlantic City, New Jersey, and they're fourteen fifty on the dial. Welcome, Atlantic City. Great to have you on board. I live about sixty-five miles over the hill from the other great gambling center in America, Las Vegas. So now we've got them both, and our affiliate there, KXNT. Well, all right. I have had a long, long, abiding interest in two things this audience would know. One is time travel, the possibility of time travel, and the other, of course, is a related incident, the Philadelphia experiments. And I've got somebody tonight who can speak on these items. His name is Dr. Fred Bell, and I'll tell you more about him shortly. I would like to note that in the window described by Jim Berkland, the geologist, last night. As you know, we are still in it, and I just heard an announcement of a major 7.0 earthquake near the Philippines. So I thought I would call that to your attention. Well, all right. Now, who is Dr. Fred Bell? We're about to find out. He is a former NASA engineer and physicist who is internationally known as an expert on preventative medicine, nutrition, and as a lecturer on extraterrestrial science. That is interesting. But what I would like to talk to him about tonight is, and we'll touch on the pyramids because I know he knows something about that. Matter of fact, his company is Pyradyne, Inc. And you know something about time travel, and something about that great experiment that was said to have taken place in Philadelphia during the Second World War to render a ship invisible. Here is Dr. Fred Bell, and Dr. Bell, where are you located?
 
 [00:03:21] Fred Bell:  
 I am located in Laguna Beach, California.
@@ -95,7 +95,7 @@ All right. Why don't we try that?
 Okay. You have to put me on hold. So
 
 [00:07:45] Art Bell:  
-I. I will put you on hold. Indeed. Stand by. Doctor Fred Bell is my guest, and I want to be very sure that I hear this. Let me remind you of some of the things on the website that you can go and see right now. There are we have a new cat page, and there are some of the most remarkable photographs of cats in there. Be sure you see the 50-foot cat. You're not going to miss that one. You're definitely not going to want to miss it. We've got more stupid stories on the Darwin page. That is some human being that contributes mightily to the gene pool by doing away with themselves in some unique and usually rather comical way. There is an aura imaged with Kirlian photography that I am fascinated with, as you will be on the graphics page. There is a photograph from Kansas, alleging to be the Virgin Mary crying tears of blood. It's a good quality photograph. You decide. NASA's X series spacecrafts on our space page, and we have what we believe to be an artist conception or image of the aurora, if it is not one of these. So there's all kinds of meteor impact images on the space page, the Harp signal as it came through, the Las Vegas Sun article, and so much more at `www.artbell.com`. `www.artbell.com`. Let us see if Dr. Bell is there. Are you?
+I. I will put you on hold. Indeed. Stand by. Doctor Fred Bell is my guest, and I want to be very sure that I hear this. Let me remind you of some of the things on the website that you can go and see right now. There are we have a new cat page, and there are some of the most remarkable photographs of cats in there. Be sure you see the 50-foot cat. You're not going to miss that one. You're definitely not going to want to miss it. We've got more stupid stories on the Darwin page. That is some human being that contributes mightily to the gene pool by doing away with themselves in some unique and usually rather comical way. There is an aura imaged with Kirlian photography that I am fascinated with, as you will be on the graphics page. There is a photograph from Kansas, alleging to be the Virgin Mary crying tears of blood. It's a good quality photograph. You decide. NASA's X series spacecrafts on our space page, and we have what we believe to be an artist's conception or image of the aurora, if it is not one of these. So there's all kinds of meteor impact images on the space page, the Harp signal as it came through, the Las Vegas Sun article, and so much more at `www.artbell.com`. `www.artbell.com`. Let us see if Dr. Bell is there. Are you?
 
 [00:09:40] Fred Bell:  
 Yeah. Okay,
@@ -969,7 +969,7 @@ Was a commercial venture. They wanted that was called Site Six, and it was a com
 Right.
 
 [00:58:27] Fred Bell:  
-And then he bought all the land around it and created a site six became Havasu City, and that was C. B. Wood. And my dad's job was to do all the engineering and the design. And McCawley put the money up for the for the bridge itself, four hundred fifty thousand dollars. And he bought the wrong bridge. He thought he was buying the bridge in the song, but
+And then he bought all the land around it and created a site six became Havasu City, and that was C. V. Wood. And my dad's job was to do all the engineering and the design. And McCawley put the money up for the for the bridge itself, four hundred fifty thousand dollars. And he bought the wrong bridge. He thought he was buying the bridge in the song, but
 
 [00:58:44] Art Bell:  
 He bought the wrong bridge.
@@ -2092,7 +2092,7 @@ Never try to move anything. If I have, if you know, if your closet's cracked ope
 Oh yeah, well, likely tomorrow I'll come in, I'll find this giant heap of junk on the floor with some sort of squirming little astral spirit, a blob or something. A blob, an astral. That's right, an astral blob squirming at the bottom of all this stuff that has fallen on top of it.
 
 [02:02:10] Caller 13 (David):  
-Hey, well, I love your show. So I found out. Found out my aunt listens you too. She's up all night.
+Hey, well, I love your show. So I found out. Found out my aunt listens to you too. She's up all night.
 
 [02:02:16] Art Bell:  
 Your aunt? Yep. Where where is she?
@@ -3088,7 +3088,7 @@ Oh, Art.
 Hi.
 
 [02:36:50] Caller 34 (Nick):  
-Hi, from a fellow ham and a trucker. All right. I just want to let you know, me and a bunch of other trucker type hams, I'm in Loudon, Tennessee. Name is Nick, and I run Virginia and Carolina to Tennessee.
+Hi, from a fellow ham and a trucker. All right. I just want to let you know, me and a bunch of other trucker type hams, I'm in Loudon, Tennessee. My name is Nick, and I run Virginia and Carolina to Tennessee.
 
 [02:37:01] Art Bell:  
 Yes, sir.
@@ -3294,7 +3294,7 @@ How you doing, Art?
 I'm all right. Where are you?
 
 [02:42:11] Caller 41:  
-I'm almost in Charlotte, North Carolina. I got a deliver load this morning. Yeah. We, you know, I came from all the way from Seattle with this load, and I'm here in Charlotte, and I've listened to you every night, you know, the whole trip. And the the trucking shows that they're talking about.
+I'm almost in Charlotte, North Carolina. I got to deliver loads this morning. Yeah. We, you know, I came from all the way from Seattle with this load, and I'm here in Charlotte, and I've listened to you every night, you know, the whole trip. And the the trucking shows that they're talking about.
 
 [02:42:28] Art Bell:  
 Yes.
@@ -3498,7 +3498,7 @@ Hey Art.
 Yes. Yes.
 
 [02:56:07] Caller 46 (Kim):  
-Kim Dell here. I saw the Hail Bob first time.
+Kim Dell here. I saw the Hale-Bopp the first time.
 
 [02:56:12] Art Bell:  
 Oh, you did?
@@ -3510,7 +3510,7 @@ Oh, incredible! I know you've seen it a lot of times. I saw it and went out and 
 I know. I keep trying to talk people into going out.
 
 [02:56:25] Caller 46 (Kim):  
-I hope. I hope everyone goes out and looks at it because the close thing we're going to get to God around here in a long time.
+I hope. I hope everyone goes out and looks at it because it's the closest thing we're going to get to God around here in a long time.
 
 [02:56:31] Art Bell:  
 Yes, sir. I'll tell you what, folks. About an hour from now. About an hour from now. In fact, really, right now. But about an hour from now, she'll really be high, very high in the sky, about forty degrees. It seems like to me, and it's just blazing across cold space. And it's a sight you've got to see. It is. I keep telling people it is worth losing sleep over. See it. Wildcard line, you're on the air.
@@ -3546,7 +3546,7 @@ Have one of these psychic guys that can bring him back from the great beyond. Wh
 Thank you. West of the Rockies, you're on the air. Hello.
 
 [02:58:18] Caller 49 (Mike):  
-Yeah. Hi, Art. This Mike from Danville, California.
+Yeah. Hi, Art. This is Mike from Danville, California.
 
 [02:58:20] Art Bell:  
 Hi, Mike.
@@ -4244,7 +4244,7 @@ Yes, sir.
 Alz,
 
 [03:18:48] Caller 58 (Brian):  
-This is Brian, and listening to KCXX in San Bernardino, Riverside.
+This is Brian, and I'm listening to KCXX in San Bernardino, Riverside.
 
 [03:18:54] Art Bell:  
 Yes, sir. I think that those are cool calls. I always like KCXX.
