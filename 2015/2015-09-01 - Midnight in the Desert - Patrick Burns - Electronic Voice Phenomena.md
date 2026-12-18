@@ -193,7 +193,7 @@ Yes, yes, sir.
 [00:25:46] Art Bell:  
 Yes. I know. See, I knew there'd be a use for those things before it was all over, before the world ended, and you found one. Hold on, hold on. Patrick. It just figures, a BlackBerry. Where else? Midnight in the Desert. EVPs tonight. Prepare yourself.
 
-[00:26:36] Ross Mitchell:  
+[00:26:36] Ross Mitchell (recording):  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:26:44] Art Bell:  
@@ -454,7 +454,7 @@ Yes.
 [00:46:08] Art Bell:  
 Well, we'll pick this up after the break. So hold tight. Very angry EVPs, and the answer seems to come back. Well, angry on this side, angry on that side. As you are on Earth, you are there. This is Midnight.
 
-[00:46:56] Ross Mitchell:  
+[00:46:56] Ross Mitchell (recording):  
 It's not radio, but it is what's next, exclusively on the Dark Matter Digital Network. Midnight in the Desert with Art Bell. Now here's Art.
 
 [00:47:05] Art Bell:  
@@ -682,7 +682,7 @@ Be nice.
 [01:00:21] Art Bell:  
 That's really something. All right, my guest is an amazing guy, Patrick Burns. And that came so fast. Did you notice how quickly that came? It wasn't a response. It was a catch, but not a response. Nothing to do, I, in my opinion, with what he said. Boy, that came fast. Midnight in the Desert. I'm Art Bell.
 
-[01:01:19] Ross Mitchell:  
+[01:01:19] Ross Mitchell (recording):  
 No call screening. No waiting on hold. No requirement to kiss Art's ring. Just good talk. Join Art by calling 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:01:33] Art Bell:  
@@ -847,7 +847,7 @@ I'm not. But I'm not. I'm not saying there's nothing in there. I'm not saying th
 [01:11:11] Art Bell:  
 It almost sounds like Chuck E. or something like that. I can't quite put my finger on it, but more than Chuck, unless it's awfully short, there's something at the end of what sounds like the name Chuck. Now I could be all wet. We'll see what the people have to say who are listening to this. But right now we're going to take a break. You're listening to Midnight in the Desert. I'm Art Bell.
 
-[01:12:02] Ross Mitchell:  
+[01:12:02] Ross Mitchell (recording):  
 The clock strikes 12, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:12:19] Art Bell:  
@@ -1189,7 +1189,7 @@ I've gotten some really good responses in cemeteries. I know some people, you kn
 [01:31:40] Art Bell:  
 That's right. You know. All right, hold tight. We're going to break here. And when we come back, more EVPs and your questions as well.
 
-[01:32:16] Ross Mitchell:  
+[01:32:16] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the Great American Southwest, this is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:32:34] Art Bell:  
@@ -1387,7 +1387,7 @@ Yeah, we'll see what they think. Like I said, I this is the thing you know about
 [01:43:24] Art Bell:  
 Let's pause here. We're going to open the phone lines. So if you have questions about any of the past ones, you want them repeated? That's fine. If you have any comments, positive, negative, that's fine. Here are the phone numbers. The public line is area code 952-225-5278. Put a one in front of that, so it's 1-952-225-5278. If you're calling otherwise, of course, we are available on Skype. If you're in North America, MITD51, MITD51. Outside, rest of the world, MITD55. That's Midnight in the Desert, MITD55. Just go to the little plus sign in Skype, add us as a contact, and then you will find us in your contact list, and you can call us. So, all that said, let's take a break right here, and we'll come back with Patrick Burns and your questions, your observations, whatever it is you want to say. That's what we're here for. This is Midnight in the Desert, exploring some pretty unusual areas, some of them clearly beyond.
 
-[01:45:12] Ross Mitchell:  
+[01:45:12] Ross Mitchell (recording):  
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:45:25] Art Bell:  
@@ -1792,7 +1792,7 @@ I'm sitting outside in the dark. I live out in the country. It's pitch black out
 [01:57:30] Art Bell:  
 I gotta go, Abby. I gotta go.
 
-[01:57:58] Ross Mitchell:  
+[01:57:58] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:58:14] Art Bell:  
