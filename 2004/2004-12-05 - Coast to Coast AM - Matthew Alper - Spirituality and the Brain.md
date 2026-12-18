@@ -20,7 +20,7 @@ You're not going to like this story. I certainly didn't. The title is "Is Fair U
 [00:22:37] Art Bell:  
 Ah, we love you, baby, but please, when you dial, dial very carefully and listen carefully because the numbers are a little bit different on the weekend. Here they are. Numbers, please.
 
-[00:22:53] Ross Mitchell:  
+[00:22:53] Ross Mitchell (recording):  
 727-1295.
 
 [00:22:55] Art Bell:  
