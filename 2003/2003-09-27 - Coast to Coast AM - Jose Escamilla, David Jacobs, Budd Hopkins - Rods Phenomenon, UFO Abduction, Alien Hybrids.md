@@ -332,7 +332,7 @@ Well, we do believe that they do have a cycle in the water. They do have a life 
 Right.
 
 [00:29:55] Jose Escamilla:  
-He's been filming aviation videos, not even related to rods, and he captures some incredible rods flying past airplanes on the other side of these planes. I had some Bearcat footage that was going to send me, and I was going to put it on the website tonight, but I haven't received it yet. But you know, the thing is, our the bottom line is: look, ground already covered, and insects can emulate rods. And like I told you, damning you know, damning evidence. But you know,
+He's been filming aviation videos, not even related to rods, and he captures some incredible rods flying past airplanes on the other side of these planes. I had some Bearcat footage that he was going to send me, and I was going to put it on the website tonight, but I haven't received it yet. But you know, the thing is, our the bottom line is: look, ground already covered, and insects can emulate rods. And like I told you, damning you know, damning evidence. But you know,
 
 [00:30:22] Art Bell:  
 Well, emulate
