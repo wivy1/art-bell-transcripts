@@ -1839,7 +1839,7 @@ Has to pay all expenses, and the other person gets to come and go whenever they 
 [01:54:17] Art Bell:  
 Huh. I think he's had a bad experience. What do you folks think? This is CBC.
 
-[01:54:30] Unknown Speaker 2 (recording):  
+[01:54:30] TRN/CBC network ID (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:54:44] Ross Mitchell (recording):  
@@ -2836,7 +2836,7 @@ Sure.
 [02:35:08] Art Bell:  
 All right then, stay right there. Austin, Texas. Once again, boy, we're lighting up Austin. Good morning, everybody. This is CBC.
 
-[02:35:14] Unknown Speaker 3 (recording):  
+[02:35:14] TRN/CBC network ID (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:36:48] Ross Mitchell (recording):  
@@ -3079,7 +3079,7 @@ Not exactly.
 [02:45:26] Art Bell (recording):  
 Do the wild thing. It's 702-727-1295.
 
-[02:45:32] Unknown Speaker 4:  
+[02:45:32] Unknown Speaker 2:  
 Here.
 
 [02:45:32] Art Bell:  
@@ -3393,7 +3393,7 @@ Love you.
 [02:56:45] Art Bell:  
 See you later. That'll do it. At least for this hour, and for some of you altogether. So if you've got to go, goodbye. For the rest of you, we'll be back shortly from the High Desert. This is CBC.
 
-[02:56:59] Unknown Speaker 5 (recording):  
+[02:56:59] Unknown Speaker 3 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:58:29] Ross Mitchell (recording):  
@@ -3979,7 +3979,7 @@ All right, well I've got to run. Thank you, and I'll leave your name at the fron
 [03:17:38] Art Bell:  
 All right, we've got a break here at the bottom of the hour, and we'll be right back from the High Desert, where it's finally dry again. Did a lot of raining yesterday. This is the American CBC Radio Network.
 
-[03:18:08] Unknown Speaker 3 (recording):  
+[03:18:08] TRN/CBC network ID (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:18:44] Ross Mitchell (recording):  
