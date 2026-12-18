@@ -196,7 +196,7 @@ No, I mean, at one point when the feeling came over me, you know, I didn't have 
 Okay, so this was not sleep paralysis of any.
 
 [00:19:53] Caller 4 (Herbert):  
-Oh no, I was wide awake because I was wide awake running some things in my head because I was going up for advanced fit exam the next day.
+Oh no, I was wide awake because I was wide awake running some things in my head because I was going up for advancement exam the next day.
 
 [00:20:01] Art Bell:  
 Yes,
@@ -787,7 +787,7 @@ And my name is Cindy.
 Okay, Cindy.
 
 [01:06:23] Caller 16 (Cindy):  
-Hi. Yeah. I was. We were. My boyfriend, myself, and a friend decided to go ghost hunting, and we brought our digital recorders with us. And we were out in a graveyard down in Niagara on the Lake. I'm not sure if you're where, like, if you know where that area is or not. I do.
+Hi. Yeah. I was. We were. My boyfriend, myself, and a friend decided to go ghost hunting, and we brought our digital recorders with us. And we were out in a graveyard down in Niagara on the Lake. I'm not sure if you're aware, like, if you know where that area is or not. I do.
 
 [01:06:40] Art Bell:  
 I do. Yes.
