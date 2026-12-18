@@ -1534,7 +1534,7 @@ The Ohio Radio Commission has a device, as you can probably hear, which any time
 [01:43:14] Unknown Speaker 6:  
 Call,
 
-[01:43:16] Ross Mitchell:  
+[01:43:16] Ross Mitchell (recording):  
 We continue now with your calls to Dreamland with Art Bell from the Kingdom of Nye.
 
 [01:43:26] Art Bell:  
