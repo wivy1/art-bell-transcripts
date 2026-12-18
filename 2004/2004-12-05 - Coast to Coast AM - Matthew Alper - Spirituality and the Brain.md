@@ -297,7 +297,7 @@ Well, I don't want a plasma TV because I've heard about the burn-in and all this
 Well, also, just don't leave it on one thing.
 
 [00:33:27] Caller 2 (Stephen):  
-Well, you know, I have a home office, so I have to my sets on pretty much all day long.
+Well, you know, I have a home office, so I have my sets on pretty much all day long.
 
 [00:33:32] Art Bell:  
 But still, they'll produce a picture that'll knock your socks off.
@@ -324,7 +324,7 @@ Yep.
 Is it called also Blu-ray?
 
 [00:33:47] Art Bell:  
-Probably yes. It's as a matter of fact, I saw a cute little picture of a cute little Japanese girl holding a HD DVD in her hand.
+Probably yes. It's as a matter of fact, I saw a cute little picture of a cute little Japanese girl holding an HD DVD in her hand.
 
 [00:33:57] Caller 2 (Stephen):  
 Exactly.
@@ -336,7 +336,7 @@ Obviously came from Japan. So they're everything but out on the streets, sir. We
 Now, also, I've heard that next year, I'm sure we're getting 1080 vertical, but we're not getting the other in horizontal. Is that correct?
 
 [00:34:17] Art Bell:  
-No, you're getting full 1080 as the HD big standard. So yeah, I mean, there's other 720 and all the rest, but really, 1080 is where you want to be.
+No, you're getting full 1080 as the HD big standard. So yeah, I mean, there's others, 720 and all the rest, but really, 1080 is where you want to be.
 
 [00:34:26] Caller 2 (Stephen):  
 Okay, yeah, 1080 sure, but also that's horizontal though, correct, or is that vertical lines?
@@ -1385,7 +1385,7 @@ All right, hold tight, Matthew. We're at the bottom of the hour. Oh, that's all 
 [01:48:10] Ross Mitchell (recording):  
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.
 
-[01:50:10] Ross Mitchell:  
+[01:50:10] Ross Mitchell (recording):  
 To talk with Art Bell, call a wild card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:51] Art Bell:  
@@ -1634,7 +1634,7 @@ The very least that should have been in there is a reference to your work as a b
 [02:09:44] Ross Mitchell (recording):  
 Subscribe to the After Dark newsletter online at `www.coasttocoastam.com`. Just click through the orange type to the secure server.
 
-[02:11:51] Ross Mitchell:  
+[02:11:51] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:32] Art Bell:  
@@ -1710,7 +1710,7 @@ I know.
 With some people. Okay, well, all right then. First time caller line, you're on the air with Matthew Alper. Hello.
 
 [02:17:31] Caller 6:  
-Yeah, thank you, Art. Matthew, I can't see any flaw in somebody being mad at you. You seem like a pretty nice guy to me, but my question is for you. You're stuck in, to me, a cerebral science world. I know you've talked about. I was writing some notes. Do you consider other dimensions that are available? Theory.
+Yeah, thank you, Art. Matthew, I can't see any flaw in somebody being mad at you. You seem like a pretty nice guy to me, but my question is for you. You're stuck in, to me, a cerebral science world. I know you've talked about. I was writing some notes. Do you consider other dimensions that are available in theory?
 
 [02:17:57] Matthew Alper:  
 Do I believe that other dimensions exist? Do I believe we have access to entering other dimensions?
@@ -1787,7 +1787,7 @@ Yes. If we were to suggest that this God part of the brain, which I wish we coul
 Well, that kind of backs up what Matthew's been saying, right, Matthew?
 
 [02:24:54] Matthew Alper:  
-I'm not quite sure what the question.
+I'm not quite sure what the question is.
 
 [02:24:56] Art Bell:  
 Well, I don't know if it was exactly a question. He was just saying that in parallel work, it's been suggested that yes, thinking promulgates eventually understanding your own mortality, which then forces see.
@@ -1937,7 +1937,7 @@ Hi there.
 Howdy. Where are you?
 
 [02:30:17] Caller 10:  
-I don't know if we get enough time here.
+I don't know if we've got enough time here.
 
 [02:30:18] Art Bell:  
 I don't know if we do either. We can try. Where are you?
