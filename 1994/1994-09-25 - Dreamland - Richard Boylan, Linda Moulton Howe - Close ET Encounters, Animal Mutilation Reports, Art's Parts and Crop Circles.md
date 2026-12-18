@@ -1118,5 +1118,5 @@ Take care, Doctor Richard Boylan. Boy, time goes quickly, doesn't it? If you wou
 [01:55:40] Art Bell:  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
 
-[01:56:20] Unknown Speaker 5:  
+[01:56:20] WTAZ station ID:  
 WTAZ, Morton-Peoria.
