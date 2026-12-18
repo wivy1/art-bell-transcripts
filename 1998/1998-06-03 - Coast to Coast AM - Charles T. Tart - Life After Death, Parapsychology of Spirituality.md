@@ -182,7 +182,7 @@ And I am saying anybody who disagrees with me is being unreasonable.
 All right.
 
 [00:14:10] Charles T. Tart:  
-Okay, and this doesn't mean you can do them at will or every time you want it, but it happens enough that people can read minds. Yes, telepathy-that's one of the big five. Second is clairvoyance, knowing what the state of the physical world is. That happens sometimes. You know, the typical test for those two is the old-fashioned standard: if somebody's looking at a deck of cards and trying to send them, and you're getting correctly, telepathy. If nobody's looking at the deck of cards, the information isn't in anybody's mind, but you guess more than you should by chance. Now we've got clairvoyance.
+Okay, and this doesn't mean you can do them at will or every time you want it, but it happens enough that people can read minds. Yes, telepathy-that's one of the big five. Second is clairvoyance, knowing what the state of the physical world is. That happens sometimes. You know, the typical test for those, to use the old-fashioned standard, if somebody's looking at a deck of cards and trying to send them, and you're getting correctly, telepathy. If nobody's looking at the deck of cards, the information isn't in anybody's mind, but you guess more than you should by chance. Now we've got clairvoyance.
 
 [00:14:41] Art Bell:  
 Okay.
@@ -242,10 +242,10 @@ Yeah, I mean here you've got something. Let's say it flashes a green light and a
 Oh, I'll tell you about the one I've got in a minute. We're at the bottom of the hour, and we'll be right back. Dr. Charles Tart is my guest, and we are going to talk of many things that many people laugh at, but he doesn't. Telepathy, clairvoyance, precognition, psychokinesis-the ability to move things with your mind, affect things with your mind. Did you know we have those abilities? We do. I wonder if they're newly acquired or very old. This is Coast to Coast. Well, all right. Once again, here is Doctor Charles Tart. Doctor, I have something called Shape Changer. I imagine you know what it is. It's a software program.
 
 [00:17:45] Charles T. Tart:  
-No, I don't know that.
+No, I don't know that particular one.
 
 [00:17:46] Art Bell:  
-Don't know what? Oh, it's particularly interesting. Put together by a man who studied at Princeton in the research they did there, and it simply offers you at the top of the screen about one, two, three, four, five, six, seven, eight, eight separate photographs, and you can drag any two of them down that you wish into a position on the left and right. Drag one image here, drag the other image there. And one of them is white noise.
+Oh, it's particularly interesting. Put together by a man who studied at Princeton in the research they did there, and it simply offers you at the top of the screen about one, two, three, four, five, six, seven, eight, eight separate photographs, and you can drag any two of them down that you wish into a position on the left and right. Drag one image here, drag the other image there. And one of them is white noise.
 
 [00:18:15] Charles T. Tart:  
 Mm-hmm.
@@ -404,7 +404,7 @@ And so what it amounts to is in a sensory deprivation chamber. First off, it's c
 Right.
 
 [00:26:20] Charles T. Tart:  
-You get about seventy decibels of attenuation just by having your ears immersed. I mean, salty water, Art. For a little tub of water big enough to kind of float you in, that's six inches deep. They put something like seven or eight hundred pounds of Epsom salts in there to run the gravity up, so you'll float.
+You get about seventy decibels of attenuation just by having your ears immersed in it. I mean, salty water, Art. For a little tub of water big enough to kind of float you in, that's six inches deep. They put something like seven or eight hundred pounds of Epsom salts in there to run the gravity up, so you'll float.
 
 [00:26:36] Art Bell:  
 Right. So you- Wow.
@@ -434,7 +434,7 @@ Any time you move, you break the whole thing, because the interesting thing abou
 You bet.
 
 [00:27:24] Charles T. Tart:  
-In relation, right? You can think of these as negative feedback loops, as an analogy with transmitters that normally keep the circuit stable and constructing your state of consciousness. When you get rid of the feedback, then assuming your mind is not, you know, generating ordinary fantasy at such a tremendous rate to stabilize itself, you have the possibility of going into an altered state of consciousness. Well, the sensory deprivation tanks can be real powerful when used the right way.
+In relation, right? You can think of these as negative feedback loops, as an analogy with transmitters that normally keep the circuit stable in constructing your state of consciousness. So you get rid of the feedback. Then, assuming your mind is not, you know, generating ordinary fantasy at such a tremendous rate to stabilize itself, you have the possibility of going into an altered state of consciousness. Well, the sensory deprivation tanks can be real powerful when used the right way.
 
 [00:27:49] Art Bell:  
 Does it take somebody very long? First of all, I've got all kinds of questions about this. Like for example, of those who volunteer for these kinds of experiments, how many are screaming and yelling, "Get me the hell out of here"?
@@ -452,7 +452,7 @@ See, it's not just cutting down the sensory stimulation; it's the belief you tak
 Really? Yeah, I had no idea that was the original.
 
 [00:28:38] Charles T. Tart:  
-Oh yeah, that was the original idea. Particularly because situations where people were, well, people like you, DJs, who stayed up for long hours, started acting psychotic after five or six days. So people thought, you know, you can take ordinary people and under extreme enough conditions make them go psychotic. And since you know what they're like normally, maybe you could understand how psychosis develops better. So here, instead of you know keeping somebody up for five or six days, you took away all their sensory stimulation. But it turns out people go psychotic if they believe that's what's going to happen. So it's setting set in setting, right? A guy named Scheibe once did a beautiful experiment on this where he didn't actually put people in sensory deprivation. He just had them sit in a windowless room with the lights on for a couple of hours. You know, and it wasn't soundproof. You could hear the sound of people walking in the halls and all that sort of thing. But one set of people before they went in there, he met them dressed casually. He told them he was a graduate student and he had to have people sit in this room for a couple of hours and interview them afterwards as to what it was like.
+Oh yeah, that was the original idea. Particularly because situations where people were, well, people like you, DJs, who stayed up for long hours, started acting psychotic after five or six days. So people thought, you know, you can take ordinary people and under extreme enough conditions make them go psychotic. And since you know what they're like normally, maybe you could understand how psychosis develops better. So here, instead of you know keeping somebody up for five or six days, you took away all their sensory stimulation. But it turns out people go psychotic if they believe that's what's going to happen. So it's setting set and setting, right? A guy named Scheibe once did a beautiful experiment on this where he didn't actually put people in sensory deprivation. He just had them sit in a windowless room with the lights on for a couple of hours. You know, and it wasn't soundproof. You could hear the sound of people walking in the halls and all that sort of thing. But one set of people before they went in there, he met them dressed casually. He told them he was a graduate student and he had to have people sit in this room for a couple of hours and interview them afterwards as to what it was like.
 
 [00:29:42] Art Bell:  
 Right.
@@ -554,7 +554,7 @@ As little as I can. I usually don't waste my time talking with such people, righ
 Yes, but at most institutions of higher learning in this country, there's a lot of politics that goes on.
 
 [00:36:12] Charles T. Tart:  
-Oh, I know about it, Art. A couple of years of my career have been wasted dealing with crap like this.
+Oh, I know about it, Art. At least a couple of years of my career have been wasted dealing with crap like this.
 
 [00:36:18] Art Bell:  
 Yeah, precisely.
