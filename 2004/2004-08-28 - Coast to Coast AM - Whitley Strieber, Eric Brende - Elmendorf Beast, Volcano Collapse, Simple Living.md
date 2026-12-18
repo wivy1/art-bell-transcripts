@@ -679,7 +679,7 @@ But by a farm, she meant a three-acre suburban lot in Ayer, which is a suburb ab
 Yes.
 
 [01:08:33] Eric Brende:  
-The train did take a ride by Walden Pond, though. I guess that was her idea of simple living.
+The train did take her right by Walden Pond, though. I guess that was her idea of simple living.
 
 [01:08:39] Art Bell:  
 So you just made sure that she'd die for you before you popped it.
@@ -1065,7 +1065,7 @@ I was going to ask where they kept the evil instrument.
 Yeah.
 
 [01:41:51] Art Bell:  
-So they just sort of use payphones or neighbors' phones when they had to. Yes. There was no other choice.
+So they just sort of used payphones or neighbors' phones when they had to. Yes. There was no other choice.
 
 [01:41:56] Eric Brende:  
 Right, and that was a that created tension and there were discussions going on when I was there about whether it was a breach of a very closely held belief.
@@ -1188,7 +1188,7 @@ Well, yes, of course it is. But yes, of course it is. And I had no idea there wa
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:07] Art Bell:  
-It is indeed. I wonder if the Minimites had. I wonder if their ideas. I mean, after all, they're not exposed to television and radio and all these things that make us think about different things and expose us to ideas. So I wonder if they've minimized their own flow of not just information, that ideas, the flow from that information as well. So the whole topic is absolutely fascinating. Eric Brende is my guest. He lived that way for 18 months. He'll be right back.
+It is indeed. I wonder if the Minimites had. I wonder if their ideas. I mean, after all, they're not exposed to television and radio and all these things that make us think about different things and expose us to ideas. So I wonder if they've minimized their own flow of not just information, but ideas that flow from that information as well. So the whole topic is absolutely fascinating. Eric Brende is my guest. He lived that way for 18 months. He'll be right back.
 
 In modern society, I know my friends and I are constantly debating what's going on in the world. You know, we've got the presidential race and a lot of sharp differences and things to talk about. And I wonder if being a Minimite doesn't mean that, to some degree, you're minimized. Your worldview is all local and no global. In other words, the flow of ideas must be very minimal indeed. Eric, isn't it?
 
@@ -1217,7 +1217,7 @@ Yeah, I mean the news travels fast, and you had to be careful too, never to give
 Yes.
 
 [01:53:21] Eric Brende:  
-And she made a very serious mistake very early on in her stay. When a neighbor donated to her a jar of green beans that she canned.
+And she made a very serious mistake very early on in her stay when a neighbor donated to her a jar of green beans that she'd canned to tide her over until they could get their own stuff going.
 
 [01:53:32] Art Bell:  
 Yes.
@@ -1457,7 +1457,7 @@ Well, I wouldn't be surprised if it were over half. When I was for a couple year
 It certainly is.
 
 [02:07:22] Eric Brende:  
-And I did that because we decided we wanted to earn money, so we'd have enough money to pay off a mortgage, so we wouldn't carry a mortgage.
+And I did that because we decided we wanted to earn money, so we'd have enough money to pay off a mortgage, so we wouldn't have to carry a mortgage.
 
 [02:07:30] Art Bell:  
 Yes.
@@ -1763,7 +1763,7 @@ Can I ask another quick one?
 Sure.
 
 [02:28:00] Caller 3 (Sherry):  
-What about the outside people that emerge into that type of setting? Don't you feel that's kind of a regression? And I know I understand that every once in a while we need to step back and you know take a look at the big picture before we can move forward. You know, if we got a certain problem that we need to work through, but to me it almost seems like you're regressing. There a specific reason, or was there something that possibly you felt like you missed out on as a child that might have brought you to this curiosity?
+What about the outside people that emerge into that type of setting? Don't you feel that's kind of a regression? And I know I understand that every once in a while we need to step back and you know take a look at the big picture before we can move forward. You know, if we got a certain problem that we need to work through, but to me it almost seems like you're regressing. Is there a specific reason, or was there something that possibly you felt like you missed out on as a child that might have brought you to this curiosity?
 
 [02:28:44] Eric Brende:  
 Well, I missed out on a lot of things as a child because I was in such a televisionized environment growing up, and my father was so preoccupied with his technology and his profession that yes, I did crave to have real human contact and do something real with my body and not feel cut off. And for that very reason, for me, it was not a regression at all. It was a way to progress and recover things that had been that technology had deprived me of.
@@ -1796,7 +1796,7 @@ Ah, does it get any better than this song? It's the Minimites for sure. The Mini
 Well, I do think there is a natural compatibility between religion and living less technologically, because in both cases you're pursuing a goal that's intangible. And so there's a natural affinity. A person conceivably could go without a lot of technology for other reasons, you know, for humanitarian reasons or for ecological reasons. So it doesn't have to be, but there is a natural compatibility between the two things.
 
 [02:35:49] Art Bell:  
-All right, a lot of people want to speak to you, and I'm about to get that. But you did write this book, I suppose. Is that what you are now going to become, Eric? That you're back in the world. Are you going to become an author? Are you going to continue down this road, or?
+All right, a lot of people want to speak to you, and I'm about to get to that. But you did write this book, I suppose. Is that what you are now going to become, Eric? That you're back in the world. Are you going to become an author? Are you going to continue down this road, or?
 
 [02:36:07] Eric Brende:  
 I'm definitely going to continue the way I am, and writing is just one of several irons I have in the fire. I have the soap making, the rickshaw.
@@ -1892,7 +1892,7 @@ And he'll autograph it for you. And you'd send it to 2037 Allen Avenue. That's 2
 Right.
 
 [02:39:24] Art Bell:  
-Zip code 63104, and he'll send you an autographed copy. And I guess the book, Eric, is a kind of like a tour through your entire experience. Is that it?
+Zip code 63104, and he'll send you an autographed copy. And I guess the book, Eric, is it kind of like a tour through your entire experience? Is that it?
 
 [02:39:37] Eric Brende:  
 It starts out with some of my childhood, then moves on to MIT, and that's the launch pad for the experiment.
@@ -2030,7 +2030,7 @@ Yes, Bill.
 I'm struck by two things by your guest this evening. One is it's kind of a throwback to the ancient Greeks, where you had a wanting a blend of the physical and the mental to have a perfect kind of a person or a human. And also, I'm struck by the fact that if Professor Kaku and others are correct that as we connect more as a planet as a world of peoples through communication that to survive in such large numbers as we are as on the planet today, it simply cannot be that we go back to living in this kind of situation. That it simply, as the other earlier caller said, the lady talking about computers, that's a bell that cannot be unrun. Information simply is too vast.
 
 [02:48:23] Art Bell:  
-Well. All right. That's a pretty good point, Eric. That there are a lot of bells out there. The internet's one of them that cannot be unrun. And there will be many instances where it is a fait accompli, and you simply have to give in and become part of it.
+Well. All right. That's a pretty good point, Eric. That there are a lot of bells out there. The internet's one of them that cannot be unrung. And there will be many instances where it is a fait accompli, and you simply have to give in and become part of it.
 
 [02:48:47] Eric Brende:  
 I think there's always room for us to do less than the powers that be would have us do. I don't think that. I think that even if somebody has a job that they're locked into for one reason or another, I think that they can find ways to minimize the technology in their daily life without necessarily quitting their job. I think there's always room for that, and I think to the extent that we make intelligent choices like that, our economy will change, and in turn, the kinds of jobs we have will change. It's reciprocal. So I think we're the participants, and if we change our lifestyles, then everything else will change accordingly. Eventually,
