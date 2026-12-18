@@ -2199,7 +2199,7 @@ No, not at all. If you pick up a copy of my book, Song of the Deer, a Sundance J
 Oh, you don't. I haven't even asked. No, slow down. Hold on. The name of your book, I didn't even know you had one. I'm sorry. What is it?
 
 [02:16:56] Thunder Strikes:  
-Song of the Deer.
+It's Song of the Deer.
 
 [02:16:57] Art Bell:  
 Song of the Deer.
