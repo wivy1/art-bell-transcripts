@@ -73,7 +73,7 @@ Right.
 Other than the fulfillment of ancient prophecy, which states we are now standing at the end of time for life as we know it. While this is true, it is not as final as many would have you believe. Neither the Earth or life on it is going to end, but it's going to change, and it will change of such tremendous proportions it's going to seem as if we're about to become extinct. The world basically has been separated into four distinct time periods, each lasting approximately 10,000 years, and we've called them the four worlds. Before the first one began, life on this Earth was a virtual Garden of Eden. There was no pain, no sorrow, no want or desire. But there came a catastrophe that ended that and forced us out of the garden. That resulted in the four worlds, each of which held specific lessons for us to learn. However, a promise was made, which said, in the end, we will all return to the garden and live in peace for all time. And now that time is nearing.
 
 [00:07:18] Art Bell:  
-Well, the Christians, of course, would suggest that it was a great-looking young lady with an apple in her hand, saying, "Here, take a bite." And he did, and that was it, and we're out, everybody out of the pool.
+Well, the Christians, of course, would suggest that it was a great-looking young lady with an apple in her hand, saying, "Here, take a bite." And he did, and that was it, and we're out, and everybody out of the pool.
 
 [00:07:28] Patrick Quirk:  
 Metaphorically, it's true. The thing that took away this garden was a runaway planet that entered the solar system, believing that the night was the lady of the night, the lady that would take care of us and lay us down to sleep. The apple in her hand didn't come from an apple tree. Perhaps it came from the runaway planet. It literally created the asteroid belt.
@@ -178,7 +178,7 @@ Okay, but it's all, my perspective, all the same one, all the same source, and w
 Why, I wonder. Listen, we're at the bottom of the hour. Hold on, just one moment. Now I see why they dub him Spawn, a spawn of Satan, as they have me. We'll be right back.
 
 [00:15:11] Art Bell:  
-Used to tell television crews who would come out here, please don't photograph my house. Please, oh please, don't do that. You know, obviously, I don't want a lot of people coming out here. It's a private residence, not a tourist location. But it finally, it was on NBC. It was on just about every network you can imagine, and my house has been splashed across every newspaper and every- So I finally said, "Ah, the hell with this." And I went out and took a photograph myself of my own house, and put it up on my website. It's up there now at `www.artbell.com`. Finally, I threw my hands and I said, "That's it. I might as well post it myself. What the hell?" And so it's up there. And I got email from somebody today and said, "Hey, Art, I've got a much better picture of your house than you do." So I guess they're going to send it to me. If it's better, I'll post that. Also, one additional item, and that is when I was in Vancouver filming the episode of Millennium, I had the opportunity, of course, to spend a great deal of time with the director of Millennium, with the star of Millennium, Lance Henriksen, and Thomas Wright, the director, bless his patient heart. I'm sure that after he worked with me for a time, he would smile and say, "You're doing great," and go in the back room, probably bat his head up against the wall. And then Lance Henriksen, who's a star of Millennium, who's a great guy, really cheered me on. And I sat there and screwed up my lines, but there's photographs of all of that up on the website as well. `www.artbell.com`. Just thought I'd let you know that's all up there. Back now to Speaking Wind. You're back on the air again, my friend. Welcome back.
+Used to tell television crews who would come out here, please don't photograph my house. Please, oh please, don't do that. You know, obviously, I don't want a lot of people coming out here. It's a private residence, not a tourist location. But it finally, it was on NBC. It was on just about every network you can imagine, and my house has been splashed across every newspaper and every- So I finally said, "Ah, the hell with this." And I went out and took a photograph myself of my own house, and put it up on my website. It's up there now at `www.artbell.com`. Finally, I threw up my hands and I said, "That's it. I might as well post it myself. What the hell?" And so it's up there. And I got an email from somebody today and said, "Hey, Art, I've got a much better picture of your house than you do." So I guess they're going to send it to me. If it's better, I'll post that. Also, one additional item, and that is when I was in Vancouver filming the episode of Millennium, I had the opportunity, of course, to spend a great deal of time with the director of Millennium, with the star of Millennium, Lance Henriksen, and Thomas Wright, the director, bless his patient heart. I'm sure that after he worked with me for a time, he would smile and say, "You're doing great," and go in the back room, probably bat his head up against the wall. And then Lance Henriksen, who's the star of Millennium, who's a great guy, really cheered me on. And I sat there and screwed up my lines, but there's photographs of all of that up on the website as well. `www.artbell.com`. Just thought I'd let you know that's all up there. Back now to Speaking Wind. You're back on the air again, my friend. Welcome back.
 
 [00:17:11] Patrick Quirk:  
 Thank you, Art.
@@ -835,7 +835,7 @@ Good morning, John.
 Good morning. With no disrespect meant to your guest, Art, I think my question is more directed towards you, because Speaking Wind said that he hadn't heard your program prior to tonight.
 
 [01:02:56] Art Bell:  
-Right. And the reason I brought that up is because so much of what he said echoes, you know, so much of what we've heard from other guests on my show, that I felt I had to qualify that. Anyway, go ahead.
+Right. And the reason I brought that up is because so much of what he said echoes, you know, so much of what we've heard from other guests on my show, that I felt I had to qualify that. Anyway. Anyway, go ahead.
 
 [01:03:09] Caller 3 (John):  
 Well, my question is this, Art. A couple of nights ago, we're discussing Y2K, and the world's going to end on the January 1st of 2000.
@@ -1524,7 +1524,7 @@ Art, I just want to say something real quick. Your show scares me to death.
 My show scares me a lot of times, so-
 
 [01:46:52] Caller 9 (Mike):  
-Yes. And I went on night work so I can listen to it every night. Okay. Speaking Wind.
+Yes. And I went on night work so I can listen to you every night. Okay. Speaking Wind.
 
 [01:46:59] Patrick Quirk:  
 Yes.
@@ -2187,7 +2187,7 @@ Good morning.
 Hi there. Where-
 
 [02:26:20] Caller 17 (Two Bears):  
-I'm in Nashville, Tennessee, listening on WWTN.
+We're in Nashville, Tennessee, listening on WWTN.
 
 [02:26:24] Art Bell:  
 The 100,000-watt monster. Yes, sir.
@@ -2327,25 +2327,25 @@ I couldn't hardly make him out.
 [02:38:00] Art Bell:  
 Couldn't hear him. All right, well, Lord help us all. Wildcard line, you're on the air with Speaking Wind. Hello.
 
-[02:38:07] Caller 21 (Art):  
-Hello, Art. This is Art in Arvada, Colorado.
+[02:38:07] Caller 21 (Bart):  
+Hello, Art. This is Bart in Arvada, Colorado.
 
 [02:38:11] Art Bell:  
 Yes, sir.
 
-[02:38:14] Caller 21 (Art):  
-I had a question. I have a belief that I'm from the very contrary tribe. I'm learning about that now. My second son is contrary in his learning. My first son is the mad scientist.
+[02:38:14] Caller 21 (Bart):  
+I had a question. I have a belief that I'm from a very contrary tribe. I'm learning about that now. My second son is contrary in his learning. My first son is the mad scientist.
 
 [02:38:33] Art Bell:  
 I'm not sure what you mean by contrary in his learning. What do you mean?
 
-[02:38:38] Caller 21 (Art):  
+[02:38:38] Caller 21 (Bart):  
 Were there - there were backward tribes who actually learned everything backwards? I guess is my simple way of putting that. I had always heard my great-grandfather rather than my grandfather in my teachings or learnings. And I learn things usually backwards. I was thinking about, in a sense, with Art's, with Nose Buckets' cold. You know, part of that is the anger, and the other part is that if the HAARP or HAARP changed the emotions of the people, you know, recently, then it would make sense he's angry. I know. I don't know. I know. I come from a backwards way most of the time. I heard-
 
 [02:39:37] Art Bell:  
 Well, you said that you learn things backwards all the way.
 
-[02:39:40] Caller 21 (Art):  
+[02:39:40] Caller 21 (Bart):  
 Yes.
 
 [02:39:40] Art Bell:  
@@ -2354,7 +2354,7 @@ I'm not exactly sure how to respond to that. Do you know what he's talking about
 [02:39:45] Patrick Quirk:  
 Yes, you're referring to a contrary.
 
-[02:39:48] Caller 21 (Art):  
+[02:39:48] Caller 21 (Bart):  
 Yeah.
 
 [02:39:48] Patrick Quirk:  
@@ -2463,7 +2463,7 @@ Half over with?
 That's what I got from.
 
 [02:43:16] Art Bell:  
-You were seeing half the sky as red, correct?
+You were saying half the sky is red, correct?
 
 [02:43:18] Caller 22 (Diana):  
 Right.
