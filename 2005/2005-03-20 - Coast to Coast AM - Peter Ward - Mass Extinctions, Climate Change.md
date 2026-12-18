@@ -556,10 +556,10 @@ Yeah, that was on National Public Radio. Oh, I ran into Bob Dean at the Laughlin
 [00:42:33] Art Bell:  
 I don't know. Sounds like it might be a fun debate, though. That's for sure. And I'm all for going to Mars. In fact, I consider it suspicious. How's that for a word? Actually, I consider it suspicious that we have not been back to the moon. What do you think? Isn't it a little suspicious? Look at how long it's been. We haven't been back to the moon with a man. We haven't gone to Mars. We haven't done a damn thing since we got to Mars. It's almost suspicious. I mean, what did we find that we don't want to go back and have to deal with? How's that for a possible conspiracy theory? That we saw something or another up there that scared the lunar ambition right out of us. This is Coast to Coast AM. I'm Art Bell.
 
-[00:43:30] Unknown Speaker 2:  
+[00:43:30] Chris Isaak (recording):  
 Foolish people. I never dreamed that I'd meet somebody like you. And I never
 
-[00:43:46] Unknown Speaker 3:  
+[00:43:46] Chris Isaak (recording):  
 Dreamed that I.
 
 [00:43:57] Graeme Edge (Moody Blues recording):  
@@ -949,13 +949,13 @@ So are we a factor? Yes or no? Yeah. Oh yes, you said totally, huh? All right, h
 [01:06:27] Unknown Speaker 2:  
 Just can't win, yeah. Please guide me, oh why? Can I
 
-[01:06:35] Unknown Speaker 4:  
+[01:06:35] Unknown Speaker 3:  
 Get healed? I got a
 
 [01:06:39] Unknown Speaker 2:  
 Lot of those heartaches. I
 
-[01:06:45] Unknown Speaker 5:  
+[01:06:45] Unknown Speaker 4:  
 Got a lot of those tear
 
 [01:06:56] Ross Mitchell (recording):  
@@ -1672,7 +1672,7 @@ Totally. And so the next morning, Tehran's gone, and somebody says, "George, I'm
 [01:59:09] Art Bell:  
 Well, look, if it was Tehran that was vaporized, I absolutely guarantee you that George Bush would be blamed, and it would not matter if it was a rock from space.
 
-[01:59:19] Unknown Speaker 6:  
+[01:59:19] Unknown Speaker 5:  
 Yep,
 
 [01:59:20] Art Bell:  
@@ -2254,7 +2254,7 @@ They do, but volcanoes again-the heat flow from the Earth is pretty constant ove
 [02:30:23] Art Bell:  
 All right, hold it right there. Peter Ward is my guest. Fascinating stuff. I'm sure you have questions, judging from the way the phones are ringing. You obviously do. From the High Desert, in the nighttime where we do all our business, this is Coast to Coast AM. I'm Art Bell.
 
-[02:31:04] Unknown Speaker 7:  
+[02:31:04] Unknown Speaker 6:  
 Well,
 
 [02:32:49] Art Bell:  
@@ -2470,7 +2470,7 @@ Oh yes, and the reason we're not being hit is because of Jupiter. And one of the
 [02:48:02] Art Bell:  
 People may remember the how many objects hit Jupiter just not very long ago. It was what, 13 or something?
 
-[02:48:12] Unknown Speaker 8:  
+[02:48:12] Unknown Speaker 7:  
 Yeah,
 
 [02:48:12] Art Bell:  
