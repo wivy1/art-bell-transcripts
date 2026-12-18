@@ -1351,7 +1351,10 @@ Not yet.
 No. Okay. Then we'll have to settle for what we've got. It's been a pleasure having you on the air. And how about doing another show on false flags?
 
 [02:34:45] Richard Dolan:  
-Oh, I'd be very happy to do that, Art. It's been an honor. It really has.
+Oh, I'd be very happy to do that, Art.
+
+[02:34:47] Art Bell:  
+It's been an honor. It really has.
 
 [02:34:49] Art Bell:  
 You're a bright guy. Thank you, Richard. Thank you very much. Good night. And speaking of Richards, coming up next is RCH, Richard Hoagland, and he tells me he's going to be doing open lines tonight. That should really be something. From the High Desert, I'm Art Bell. Good night, all.
