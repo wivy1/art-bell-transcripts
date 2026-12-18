@@ -4,7 +4,7 @@
 **Guest:** Dan Sherman  
 **Topics:** Alien Contact, Government Secrecy, Project Preserve Destiny  
 
-[00:00:01] Unknown Speaker 1:  
+[00:00:01] KSTP Station ID:  
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:24] Art Bell:  
