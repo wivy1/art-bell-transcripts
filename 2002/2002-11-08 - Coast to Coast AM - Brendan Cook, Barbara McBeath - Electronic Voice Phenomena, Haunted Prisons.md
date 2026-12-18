@@ -122,7 +122,7 @@ I'm in Hollywood, Florida.
 Okay.
 
 [00:19:35] Caller 3:  
-I was listening to you the night before last.
+I was listening to your show the night before last.
 
 [00:19:38] Art Bell:  
 Yes.
@@ -236,7 +236,7 @@ Pleasure talking with you. This is George listening to you on WABC in New York.
 Hi, George.
 
 [00:30:04] Caller 5 (George):  
-Hi. I want to talk to you about EVP. I have a quick comment on that smell of space, which I may offer some insight.
+Hi. I wanted to talk to you about EVP. I have a quick comment on that smell of space, which I may offer some insight.
 
 [00:30:13] Art Bell:  
 Sure.
@@ -299,7 +299,7 @@ Well, I don't know how they could do that more than they're doing that now, and 
 Well, what I'm getting at is if they notice that
 
 [00:32:46] Art Bell:  
-I mean, listen to the voices; they're all different. You got children on there. Yes. You've got old men. You've got old women. You've got middle age people. You seem to have all ages represented from the other side, for whatever that's worth.
+I mean, listen to the voices; they're all different. You got children on there. Yes. You've got old men. You've got old women. You've got middle-aged people. You seem to have all ages represented from the other side, for whatever that's worth.
 
 [00:32:59] Caller 5 (George):  
 This is true, but maybe if they actually took the audio and put it through, you know, get waveform analysis out of it, understand maybe there's a characteristic to it.
@@ -440,7 +440,7 @@ No, unfortunately, we didn't.
 Yeah, okay. Well, that's life. I'm going to tell you a little bit of what was said, and before we get into these, and I know we've got quite a scary lineup tonight, but my wife, Ramona, doesn't listen to this show. When you all are on, she'll listen to a little bit of it, but it creeps her out, and not much creeps her out. Believe me, but it creeps her out so badly. It. She is of the view that listening to this and listening to these voices, ostensibly probably the voices of the dead, opens doors for you as you listen that you might not be able to close. Opens doors that might create an experience that might create an atmosphere that will cause an experience to occur to you. That's what she thinks. What do you think?
 
 [00:46:49] Barbara McBeath:  
-Well, I have heard that discussing it, even the subject matter, can open the a door or something.
+Well, I have heard that discussing it, even the subject matter, can open the a door or something for someone else.
 
 [00:47:05] Art Bell:  
 There you are. And so, what do we do on these shows? We not only discuss it, but we demonstrate voices coming from the other side. Or there is one other possibility. And that was suggested too in the first hour. And you know what that is?
@@ -854,7 +854,7 @@ And the thing is, we invite that. I mean, we have nothing at all to hide.
 Yeah.
 
 [01:09:37] Brendan Cook:  
-I mean, we want to show people this is a legitimate.
+I mean, we want to show people that this is a legitimate thing.
 
 [01:09:39] Art Bell:  
 So this was actually recorded while you were with this news team.
