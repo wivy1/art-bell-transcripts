@@ -307,7 +307,7 @@ Well, the hell does the media know?
 Well, obviously, look.
 
 [00:38:02] Art Bell:  
-You know what? I've got a couple of things to say about that. For example, the kind of thing you just said is an attitude that comes from people, you know, in the Northeast Corridor, for example, in New York City, in those kinds of areas, they may look down on the rural people as being somewhat less, but here in the rural area, sir, we're bigger than that. We tolerate people from New York. We tolerate people even from Brooklyn and find that they're good souls, and they need not have such feelings. But I guess living in the city under all that pressure does that to them.
+You know what? I've got a couple of things to say about that. For example, the kind of thing you just said is an attitude that comes from people, you know, in the Northeast Corridor, for example, in New York City, in those kinds of areas, they may look down on the rural people as being somewhat less, but here in the rural areas, sir, we're bigger than that. We tolerate people from New York. We tolerate people even from Brooklyn and find that they're good souls, and they need not have such feelings. But I guess living in the city under all that pressure does that to them.
 
 [00:38:37] Caller 9 (Courtney):  
 Yeah, that's true. I'm just happy to be from the Midwest and just like to thank you for your show and you're doing a great service, Art.
@@ -831,7 +831,7 @@ So we follow the news and we see what's going on, and so we naturally assume tha
 Well, perhaps so. But in the still in this modern day, as people approach death, surely the thoughts of whether it's really all over or whether something else. Oh,
 
 [01:46:30] Raymond Moody:  
-That part, yes. I mean, and that goes back to antiquity. You know, I remember in the very first few page or so of Plato's Republic, there's this same story that certainly, as people age, when they get into their 60s and so on, and they can, they begin to think, oh, you know, my dad. That it really does. Then they really start thinking about this in a very deep way.
+That part, yes. I mean, and that goes back to antiquity. You know, I remember in the very first few pages of Plato's Republic, there's this same story that certainly, as people age, when they get into their 60s and so on, and they can, they begin to think, oh, you know, my dad. That it really does. Then they really start thinking about this in a very deep way.
 
 [01:47:01] Art Bell:  
 Of course, more is gone than is to go. I mean, that's clear. So, do you have any advice for those of us who are now getting on in age and have to begin thinking about things like this?
