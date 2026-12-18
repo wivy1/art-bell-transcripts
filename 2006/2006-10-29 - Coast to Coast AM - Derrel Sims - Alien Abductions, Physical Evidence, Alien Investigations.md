@@ -150,7 +150,7 @@ Yes, I would like quickly. This is the first time I'm calling. All these years I
 That was it. After all those years, it boils down to that: people are hot. Some people are hot, some not. Let's go to Canada, west of the Rockies, to be sure. But in Canada, you're on the air, Jim.
 
 [00:31:13] Caller 5 (Jim):  
-Hi there, and good idea from the west coast out here. I just heard the repeat of your water show.
+Hi there, and good to hear you from the west coast out here. I just heard the repeat of your water show the other day.
 
 [00:31:18] Art Bell:  
 Ah, yes.
