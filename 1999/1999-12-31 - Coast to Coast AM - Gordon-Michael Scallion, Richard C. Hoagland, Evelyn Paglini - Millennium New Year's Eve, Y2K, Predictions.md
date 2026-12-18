@@ -181,7 +181,7 @@ I don't know. There were lines when I came back down the descending passageway. 
 [00:26:31] Art Bell:  
 Observatory. All right, hold it right there, Gordon. As a giant observatory. Now, where have I heard that before? Echoes of guests past. A giant observatory. Something with which to observe the stars. Something to launch spirits. Not a burial ground, indeed. I'm Art Bell. My guest is Gordon Michael Scallion, and we're here early on New Year's Eve as the new year races toward the Atlantic coast.
 
-[00:27:34] Unknown Speaker 6:  
+[00:27:34] KXNT Station ID:  
 AM 840 KXNT.
 
 [00:28:30] Ross Mitchell (recording):  
@@ -349,7 +349,7 @@ Are. And so, imagine a civilization that is advanced knows that there's great ch
 [00:49:05] Art Bell:  
 They nevertheless, however, didn't make it. I mean, they essentially became extinct, despite the the spiritual and high technological level they had achieved with all their power, Tesla technology, and all the rest of it. They're not around. So when when you get back, I want to ask Gordon whether there's information which many people believe in centers and in this library of knowledge yet to be uncovered, we think yet to be uncovered that would tell us how to save ourselves. How can we save ourselves if they were unable to save themselves?
 
-[00:49:59] Unknown Speaker 7:  
+[00:49:59] KXNT Station ID:  
 AM 840 KXNT.
 
 [00:50:01] Unknown Speaker 7:  
@@ -995,7 +995,7 @@ Well, although any time there's a hurricane, a flood, a cyclone, a natural disas
 [02:04:05] Art Bell:  
 Town if they need it. That's right, as is mine. A lot of hams are of course standing by tonight. All right, we're going to break here, and when we come back, I'm going to open up the phone lines for Gordon Michael Scallion. So if you have a question for our nation's premier intuitive, that's what we're going to do when we come back. Gordon Michael Scallion here tonight.
 
-[02:04:56] Unknown Speaker 1:  
+[02:04:56] KXNT Station ID:  
 AM 840 KXNT
 
 [02:05:22] Art Bell:  
@@ -1502,7 +1502,7 @@ Listeners know you know know your your stance on that. Know you had nothing to d
 [02:51:57] Art Bell:  
 All right, sir. I appreciate the call. Thank you. We've got to go. We'll be right back.
 
-[02:52:07] Unknown Speaker 1:  
+[02:52:07] KXNT Station ID:  
 AM 840 KXNT.
 
 [02:52:13] Unknown Speaker 18:  
@@ -5003,7 +5003,7 @@ You too.
 [05:09:27] Art Bell:  
 All right, take care. We'll be right back. It's the bottom of the hour. I'm Art Bell, and this is Coast to Coast AM. And even through 2000 and 2001, don't break that chain.
 
-[05:10:11] Unknown Speaker 21:  
+[05:10:11] KXNT Station ID:  
 AM 840 KXNT.
 
 [05:10:30] Ross Mitchell (recording):  
