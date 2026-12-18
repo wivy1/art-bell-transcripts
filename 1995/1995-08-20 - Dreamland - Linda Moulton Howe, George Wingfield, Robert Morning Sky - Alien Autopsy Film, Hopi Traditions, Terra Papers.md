@@ -408,7 +408,7 @@ Nor can I. Madness, kindness. You're right. All right, stay right there. My gues
 [00:57:55] Unknown Speaker 2:  
 Issues and ideals, conversation and controversy, you have it all on Talk One and Two.
 
-[00:59:01] Ross Mitchell:  
+[00:59:01] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:59:27] Art Bell:  
