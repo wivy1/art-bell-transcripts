@@ -373,7 +373,7 @@ He's a very famous Catholic priest who was a kind of a holistic generalist of th
 But how would you go about measuring the global mind?
 
 [00:58:58] Richard C. Hoagland:  
-That was the big, big MacGuffin, as Hitchcock used to say. What they finally decided to do, and apparently was based out of a project at Princeton, that Nelson was running, called PEAR, P-E-A-R, which is an acronym that stands for something which I don't remember at the moment.
+That was the big, big MacGuffin, as Hitchcock used to say. What they finally decided to do, and it apparently was based out of a project at Princeton, that Nelson was running, called PEAR, P-E-A-R, which is an acronym that stands for something which I don't remember at the moment.
 
 [00:59:13] Art Bell:  
 Oh, I have the PEAR software here, as you know, where you affect a random number generator on your PC.
