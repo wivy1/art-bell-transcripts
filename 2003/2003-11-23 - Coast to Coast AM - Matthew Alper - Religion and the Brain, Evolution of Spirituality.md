@@ -616,7 +616,7 @@ Okay, the next argument is the genetic, which in the last five years they've bee
 Very interesting. Now, bear in mind, everybody, these are twins at birth, separated, and then I suppose studied later as adults. And the object of the study was to find out, I guess, how specifically genetic things like belief systems and every aspect of life it would turn.
 
 [01:00:40] Matthew Alper:  
-Right. How musical is someone? How moral is someone? Every type of behavior they broke it down to like tastes and clothing and food etc.
+Right. How musical is someone? How moral is someone? Every type of behavior they broke it down, down to like tastes and clothing and food etc.
 
 [01:00:49] Art Bell:  
 And what were the results?
@@ -961,7 +961,7 @@ Right. Even if this is true, is it best for humans to know? Right. So it became,
 And so, what in your moral compass allowed you to put pen to paper?
 
 [01:36:26] Matthew Alper:  
-Okay. Well, and I explain this in the last chapter of my book, which is called "What If Anything Is to Be Gained from a Scientific Interpretation of Spirituality and God?"
+Okay. Well, and I explained this in the last chapter of my book, which is called "What If Anything Is to Be Gained from a Scientific Interpretation of Spirituality and God?"
 
 [01:36:38] Art Bell:  
 Yes.
@@ -1342,7 +1342,7 @@ But wait a minute, how does that form that question? So we can all get it. The m
 Well, the context of our brains generating words that other people across the country, around the world, simultaneously generate within their own brains. Like I could give an example. Oh. It would sound ludicrous, but I wouldn't be surprised to hear it tomorrow. But this phenomenon of communal jokes or thoughts or
 
 [02:13:29] Art Bell:  
-Okay, all right, I see what you're getting at. In other words, Matthew, the fact that many people think of the same thing at the same time. He's reaching out, trying to say, well, here's an indication of some common commonality of consciousness or something, you know, which is in the paranormal category.
+Okay, all right, I see what you're getting at. In other words, Matthew, the fact that many people think of the same thing at the same time. He's reaching out, trying to say, well, here's an indication of some common commonality of consciousness or something, you know, which is a paranormal category.
 
 [02:13:47] Matthew Alper:  
 Okay, my explanation would pretty much for something like that fall into just pure coincidence. I'm sure that right now, if there were a computer that could, you know, statistically generate figures on such things, that maybe there's 10,000 people right now saying the word cat in different languages. Maybe there's 20,000 saying some more, you know, curse word that I can't say here on public.
@@ -1375,7 +1375,7 @@ I'm sorry. My name is Wesley, and I live in the foothills of the Smoky Mountains
 Okay.
 
 [02:15:25] Caller 8 (Wesley):  
-I just like to pose three things, and I'll make them as concise and as feebly as possible. The first one being that the evolutionist would have me believe that we go from the simple to the complex, in violation of the second law of thermodynamics. He would have me believe that if I had a completely disassembled Rolex watch in a cigar box, and if I just put it in the right conditions with the right humidity and the right temperature, and came back 300 million years later, I'd have a completely assembled Rolex watch in perfect working order. The
+I just like to pose three things, and I'll make them as concise and as speedily as possible. The first one being that the evolutionist would have me believe that we go from the simple to the complex, in violation of the second law of thermodynamics. He would have me believe that if I had a completely disassembled Rolex watch in a cigar box, and if I just put it in the right conditions with the right humidity and the right temperature, and came back 300 million years later, I'd have a completely assembled Rolex watch in perfect working order. The
 
 [02:16:03] Art Bell:  
 Okay, but Matthew.
@@ -1411,7 +1411,7 @@ Howdy. Ben from Brookline.
 Brookline, Mass.
 
 [02:18:14] Caller 9 (Ben):  
-Right. All right. This is something that might reassure you because I want to extend. I agree completely with whatever Matthew has said, but I haven't read his book yet, so I might have some questions. I don't doubt it because I'm a very curious guy, and I always kind of upset everybody with my.
+Right. All right. This is something that might reassure you because I want to extend. I agree completely with whatever Matthew has said, but I haven't read his book yet, so I might have some questions. I don't doubt it because I'm a very curious guy, and I always kind of upset everybody with my questions.
 
 [02:18:30] Art Bell:  
 Well, take your best shot.
@@ -1603,7 +1603,7 @@ Well, see, you know what? It depends. Again, I'm a skeptic. I'd have to see how 
 But you're not.
 
 [02:33:47] Matthew Alper:  
-I spend many an hour sitting on my suit with my friends saying, "Pick a number."
+I spent many an hour sitting on my suit with my friends saying, "Pick a number."
 
 [02:33:51] Art Bell:  
 But you're not. It's between you know, being a skeptic is fine, but you're operating with blinders. It's like you've got your head in a different pile of sand, and you won't look over at some of these proofs that are pretty compelling. I mean, scientifically compelling, and I think that you should do that. But we should also go to the phones. East of the Rockies, you're on the air with Matthew Alper. Hi.
@@ -1759,7 +1759,7 @@ But just because things are here, I also don't make the presumption that there m
 But why don't you well, why don't you allow for the possibility, though, and go back one step from atheist to agnostic? West of the- wildcard line, I'm sorry, you're on the air with Matthew Alper.
 
 [02:44:14] Caller 15 (Rick):  
-Yes. Good evening, guys. Hi, Rick from Calgary, Mr. Alper. Well, you've kind of got me a little bit of a loss here because you use the words belief, believe, faith, proof, science rather extravagantly, and if you've only have your limited amount of field and you're to me, I'm not sure if you're actually an atheist or just a pure skeptic.
+Yes. Good evening, guys. Hi, Rick from Calgary, Mr. Alper. Well, you've kind of got me a little bit of a loss here because you use the words belief, belief, faith, proof, science rather extravagantly, and if you've only have your limited amount of field and you're to me, I'm not sure if you're actually an atheist or just a pure skeptic.
 
 [02:44:39] Art Bell:  
 No, he's an atheist.
@@ -1783,7 +1783,7 @@ Ah, but you use the word belief again. You're adopting. You're adapting. You're 
 I'm not sure what you're even saying. You're going from string theory to the word belief, and I'm not really sure even what the concept.
 
 [02:46:28] Art Bell:  
-Well, in a roundabout way, I think that he was saying essentially the same thing that I have been, and that is that you really have not come over for all the investigation you've done, and as sound as your theory seems to you speak more like a skeptic than you do, frankly, an atheist. And you haven't come over and investigated that which you really sort of say you have. I mean, that much I've got. You really haven't made an adequate investigation yet of the paranormal, and you need to do that, and you need to put that in your equation. And then once you've done that, if you want to reject it out of hand, then I, frankly, would respect that. But I don't think you've done that investigation anyway. Matthew, we're out of time.
+Well, in a roundabout way, I think that he was saying essentially the same thing that I have been, and that is that you really have not come over for all the investigation you've done, and as sound as your theory seems to you, you speak more like a skeptic than you do, frankly, an atheist. And you haven't come over and investigated that which you really sort of say you have. I mean, that much I've got. You really haven't made an adequate investigation yet of the paranormal, and you need to do that, and you need to put that in your equation. And then once you've done that, if you want to reject it out of hand, then I, frankly, would respect that. But I don't think you've done that investigation anyway. Matthew, we're out of time.
 
 [02:47:19] Matthew Alper:  
 Okay.
