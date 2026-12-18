@@ -2120,7 +2120,7 @@ Exactly.
 Got it.
 
 [01:38:43] Caller 17 (Dwayne):  
-Now I'm the one that listens to you and been listening to you since '96, and I'm in all this stuff, but he's not. Okay. Right. And he tells me that as he's standing there, staring in the mirror, letting everything go, what happened was, you know how you follow your, you move, your reflection moves. It just kind of follows you around.
+Now I'm the one that listens to you and been listening to you since '96, and I'm into all this stuff, but he's not. Okay. Right. And he tells me that as he's standing there, staring in the mirror, letting everything go, what happened was, you know how you follow your, you move, your reflection moves. It just kind of follows you around.
 
 [01:39:02] Art Bell:  
 Absolutely, seems to do that, yeah.
@@ -2372,7 +2372,7 @@ Hi, I'm calling from Kentucky.
 Kentucky, all the way from Kentucky. Welcome.
 
 [01:51:39] Caller 20:  
-Oh, thank you. I just called to find out about your cats. How they doing? I remember a long time ago, used to talk about Comet.
+Oh, thank you. I just called to find out about your cats. How they doing? I remember a long time ago, you used to talk about Comet.
 
 [01:51:47] Art Bell:  
 Oh, my wildcat! Yes.
