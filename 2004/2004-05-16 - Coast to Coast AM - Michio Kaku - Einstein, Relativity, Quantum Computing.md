@@ -977,7 +977,7 @@ Well, we have instances where clues. When I was writing Einstein's Cosmos, the m
 [01:46:41] Art Bell:  
 The magic years, all right. I think. Hold it right there. We're at the bottom of the hour. Let's pick up on that. The magic years. I wonder what happened to Albert Einstein during the magic years. What was the trigger? If it really was environmental and he wasn't born that way, then what environmental trigger turned Albert Einstein into the man he was? I guess that's the big question.
 
-[01:47:47] Ross Mitchell:  
+[01:47:47] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:09] Art Bell:  
