@@ -530,7 +530,7 @@ Well, you know I always love it when you have Richard C. Hoagland on.
 On
 
 [00:28:24] Caller 4 (Seamus):  
-This guy is so wonderful. You know to be able to come out and present the materials that he does, and one thing I was noticing, and I just read recently in the paper, were you know Earth is slowly losing its magnetic field.
+This guy is so wonderful. You know to be able to come out and present the materials that he does, and one thing I was noticing, and I just read recently in the paper, where, you know, Earth is slowly losing its magnetic field.
 
 [00:28:42] Art Bell:  
 That would seem to be the case, yes.
@@ -776,7 +776,7 @@ Well, what I found out from there later on from listening to radio transmissions
 So you don't know, but something they had, something
 
 [00:36:15] Caller 5:  
-They did have before and they own and they knew something about that's gone. And now if they don't find it, it's just a really horrible to them. I mean, no amount of money is going to stop them. You know what I'm saying? Well, we later found out that they were government workers, and the way we found that,
+They did have before and they owned it and they knew something about that's gone. And now if they don't find it, it's just a really horrible to them. I mean, no amount of money is going to stop them. You know what I'm saying? Well, we later found out that they were government workers, and the way we found that,
 
 [00:36:33] Art Bell:  
 Well, are you there? He just went away, or somebody made him go away. That was an interesting story, wasn't it? I wonder what they were looking for. I wonder why he was disconnected like that. Interesting. Wildcard line, you're on the air. Hi. Hello. Going once. Going twice. Gone. East of the Rockies, you're on the air. Hi.
