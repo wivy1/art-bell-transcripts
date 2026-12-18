@@ -188,7 +188,7 @@ To clean or not to clean? When it comes to preserving old buildings, that is the
 [00:19:13] Kate Burns Ottavino (recording):  
 When deciding whether or not to clean, you begin from just looking at-
 
-[00:19:31] Unknown Speaker 3:  
+[00:19:31] Ross Mitchell:  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:19:56] Art Bell:  
@@ -435,7 +435,7 @@ Right, Eden. And these types of little pieces of information are all over the pl
 [00:39:37] Art Bell:  
 All right, John, we've got a pause here at the top of the hour. Okay, we'll be back. Relax for a few moments. Eden. That's- boy, that's quite a jump, huh? A little emphasis, but big meaning. We'll be right back. As we can, reminding you, the East of the Rockies line is 1-800-825-50.
 
-[00:40:11] Unknown Speaker 4:  
+[00:40:11] Unknown Speaker 3:  
 Photo arrive in Geneva Monday for a last-ditch effort.
 
 [00:40:14] Art Bell:  
@@ -832,7 +832,7 @@ All right. East of the Rockies, you're on the air with John Rhodes. Hi.
 [01:11:11] Caller 2:  
 Good evening, gentlemen.
 
-[01:11:12] Unknown Speaker 5:  
+[01:11:12] Unknown Speaker 4:  
 Hi.
 
 [01:11:12] Caller 2:  
@@ -1177,12 +1177,12 @@ Thank you very much, Art.
 [01:34:15] Art Bell:  
 Take care. Remember, our bulletin board number is area code 702-727-1709. To get a tape of this or any other program, call 1-800-917-4278. From the high desert adjacent to Dreamland. Good night.
 
-[01:34:39] Unknown Speaker 6 (recording):  
+[01:34:39] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see.
 
 Please join us again next week at this time for Dreamland.
 
-[01:35:55] Unknown Speaker 6:  
+[01:35:55] Ross Mitchell:  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222. Or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:36:25] Art Bell:  
@@ -1557,5 +1557,5 @@ Well, yeah. I mean, she's more than welcome to contact me, as well as I invite a
 [02:12:13] Art Bell:  
 Here's a quick -
 
-[02:12:14] Unknown Speaker 7:  
+[02:12:14] Unknown Speaker 5:  
 This is Talk 102.
