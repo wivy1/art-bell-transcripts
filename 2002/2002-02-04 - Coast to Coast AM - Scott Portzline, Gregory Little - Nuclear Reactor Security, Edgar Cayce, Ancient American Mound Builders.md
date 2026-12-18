@@ -691,7 +691,7 @@ All right, hold tight. Actually, it would be interesting to understand what your
 West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:51:07] Art Bell:  
-Why should we be interested in all this? Well, because it's our history, your history, my history. If it's all true, it's our history, and I would say it's something we ought to know about. What do you think? Once again, Doctor Greg Little and Little, I should take a moment out and at least promo your book, which is called Mound Builders: Edgar Cayce's Forgotten History of Ancient America. And is the book available? I know it's available, obviously from A.R.E., and I've got a toll free number here, which is 1-800-723-1112. That's easy number 1-800-723-1112.
+Why should we be interested in all this? Well, because it's our history, your history, my history. If it's all true, it's our history, and I would say it's something we ought to know about. What do you think? Once again, Doctor Greg Little. And Dr. Little, I should take a moment out and at least promo your book, which is called Mound Builders: Edgar Cayce's Forgotten History of Ancient America. And is the book available? I know it's available, obviously from A.R.E., and I've got a toll free number here, which is 1-800-723-1112. That's easy number 1-800-723-1112.
 
 [00:52:13] Gregory Little:  
 I'd like to add there that they are only open during normal business hours.
