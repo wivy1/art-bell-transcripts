@@ -109,7 +109,7 @@ That's right, and that's matter producing matter. What these scientists at Princ
 [00:17:25] Art Bell:  
 Okay, hold it right there. We'll be right back.
 
-[00:17:34] Announcer:  
+[00:17:34] Announcer (recording):  
 This is Dreamland with Art Bell. Now here again is Art.
 
 [00:17:38] Art Bell:  
@@ -598,7 +598,7 @@ Not yet. Now he said we have to get through the worst. He calls this the time of
 [00:53:11] Art Bell:  
 The time of troubles. All right. Well, that's what's coming next, folks. After the break, here at the bottom of the hour. What do you think lies ahead? Do you want to know? If not, you should turn off your radio right now. If you want to know, that's coming up next. This is Dreamland.
 
-[00:53:31] Announcer:  
+[00:53:31] Announcer (recording):  
 This is Dreamland with Art Bell. Now again, here's Art.
 
 [00:53:36] Art Bell:  
@@ -844,7 +844,7 @@ I think we are because that's what he said. He said you've got to tell people wh
 [01:11:42] Art Bell:  
 All right, Dolores, hold it right there. When we come back, we'll go to the phones. This is Dreamland.
 
-[01:11:49] Announcer:  
+[01:11:49] Announcer (recording):  
 This is Dreamland with Art Bell. Now here again is Art.
 
 [01:11:52] Art Bell:  
@@ -1192,7 +1192,7 @@ Call the office later, and you can get through, and I'll give you the number.
 [01:29:38] Art Bell:  
 All right. Again, the operative numbers. The main number is 1-800-935-0045. You can call that now, or you might try 1-800-230-0312. I'm Art Bell, and from an area in the desert near Dreamland, this is Dreamland.
 
-[01:30:01] Announcer:  
+[01:30:01] Announcer (recording):  
 Now, more of your calls on Dreamland with Art Bell.
 
 [01:30:04] Art Bell:  
