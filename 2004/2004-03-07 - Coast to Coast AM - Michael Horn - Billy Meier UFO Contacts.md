@@ -992,7 +992,7 @@ There is, and we get to the unique thing here as we get to this message because 
 All right.
 
 [01:32:51] Michael Horn:  
-So what we're talking about here, we've come to something that's called the Enoch prophecies or Henoch prophecies, and they have now been. They're putting them in the new edition of the book for anybody that wants to sit and go through. There's pages of them. They are very very intense and they cover a lot of territory. And we're going to go into that now. But when people get the book, they'll be able to.
+So what we're talking about here, we've come to something that's called the Enoch prophecies or Henoch prophecies, and they have now been. They're putting them in the new edition of the book for anybody that wants to sit and go through. There's pages of them. They are very very intense and they cover a lot of territory. And we're going to go into that now. But when people get the book, they'll be able to go through.
 
 [01:33:12] Art Bell:  
 Let's hit the high points.
@@ -1134,7 +1134,7 @@ Will you ever win?
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:09] Art Bell:  
-You know, it's what Michael Horn is saying that came to Billy Meier. Really does sound anti-American. It makes us sound like a bunch of Nazis, like we're going to go take over the world. However, I suppose if you thought of it from the point of view of the people that we call terrorists, that would be the way they, exactly the way they probably look at it, right? So, I don't know. Interesting. Whole thing is very interesting, and I want to give you all of you an opportunity to ask Michael questions. That's why we're out of a little bit early here. If you'll stay right where you are, I'm sure they're going to be tough ones, and they're coming up. All right. Once again, Michael Horn, and again, Michael, you know, this stuff does sound as though it comes from the PR group on the other side.
+You know, it's what Michael Horn is saying that came to Billy Meier. Really does sound anti-American. It makes us sound like a bunch of Nazis, like we're going to go take over the world. However, I suppose if you thought of it from the point of view of the people that we call terrorists, that would be the way they, exactly the way they probably look at it, right? So, I don't know. Interesting. Whole thing is very interesting, and I want to give you all of you an opportunity to ask Michael questions. That's why we're out of a little bit early here. If you'll stay right where you are, I'm sure they're going to be tough ones, and they're coming up. I'm sure they're going to be tough ones. All right. Once again, Michael Horn, and again, Michael, you know, this stuff does sound as though it comes from the PR group on the other side.
 
 [01:51:14] Michael Horn:  
 Yes, and of course, as I said, I'm focusing on the stuff that pertains specifically to.
