@@ -1410,7 +1410,7 @@ Oh, please.
 Wasn't that a frightening story?
 
 [00:59:03] Vance Davis:  
-Well, you know, I found some facts out from University of Mexico. I have a bunch of professors up there. Do you know the Earth? About every 10,000 years, the magnetic pole switches.
+Well, you know, I found some facts out from the University of New Mexico. I have a bunch of professors up there. Do you know the Earth? About every 10,000 years, the magnetic pole switches.
 
 [00:59:12] Art Bell:  
 Yes.
@@ -3180,7 +3180,7 @@ Well, then, so can a conversation on a telephone. Come on, get real.
 You know, fax.
 
 [02:11:08] Art Bell:  
-All right, thanks. I've enough of that. That's ridiculous. It's absolutely ridiculous. You say a fax can be intercepted? You're calling a radio station on a national talk show, going all over the United States with what you're saying. You say take my call off the air, and you think that couldn't be heard if they wanted to hear it? That's ridiculous. Totally ridiculous.
+All right, thanks. I've had enough of that. That's ridiculous. It's absolutely ridiculous. You say a fax can be intercepted? You're calling a radio station on a national talk show, going all over the United States with what you're saying. You say take my call off the air, and you think that couldn't be heard if they wanted to hear it? That's ridiculous. Totally ridiculous.
 
 On the wild card line, you're on the air. Hello.
 
@@ -3770,7 +3770,7 @@ Right.
 So, no, not really.
 
 [02:37:37] Caller 31 (Dan):  
-Yeah. Okay. Well. All right. As usual, a good show and that's a good work.
+Yeah. Okay. Well. All right. As usual, a good show. All right, thanks for good work.
 
 [02:37:42] Art Bell:  
 Thank you very much for the call. All right. So what I recommend to you is get a tape of that program. That program with Richard C. Hoagland yesterday was in totality so important that and there was so much information in it that what I recommend to you is getting a copy of the program.
