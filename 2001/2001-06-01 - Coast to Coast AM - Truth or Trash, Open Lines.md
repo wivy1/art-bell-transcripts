@@ -3859,7 +3859,7 @@ I worked at a golf course in Reno.
 Yes.
 
 [02:26:22] Caller 83:  
-I was mowing the back nine one morning, right? Oh, three, four in the morning. As I get to the fifteenth green, the sun is just coming up.
+I was mowing the back nine one morning, right? Oh, 3, 4 in the morning. As I get to the 15th green, the sun is just coming up.
 
 [02:26:33] Art Bell:  
 Yeah.
@@ -3877,7 +3877,7 @@ A, you know, a residence home.
 Yes.
 
 [02:26:54] Caller 83:  
-And it backside of the residence home faced the green. So as I am mowing the green, I'm looking at the back door and all the deliveries coming and going.
+And the backside of the residence home faced the green. So as I am mowing the green, I'm looking at the back door and all the deliveries coming and going.
 
 [02:27:08] Art Bell:  
 Sure.
@@ -3889,7 +3889,7 @@ Almost through the entire green, I see a gurney wheeled out with three or four g
 Yeah.
 
 [02:27:18] Caller 83:  
-As the gurney gets to the edge of the dock, there's a railing, and I notice that there's a white. It's kind of like a white moving van, if you will.
+As the gurney gets to the edge of the dock, there's a railing, and I notice that there's a white... it's kind of like a white moving van, if you will.
 
 [02:27:31] Art Bell:  
 Yes.
@@ -3913,13 +3913,13 @@ It was like a wheelchair ramp.
 Yeah.
 
 [02:27:57] Caller 83:  
-Right out into the middle of Plumas Boulevard, Plumas, right up a main thoroughfare in Sarina.
+Right out into the middle of Plumas Boulevard. Plumas, right up a main thoroughfare in Reno.
 
 [02:28:04] Art Bell:  
-With a guy on it.
+With a guy on it?
 
 [02:28:06] Caller 83:  
-Right in the middle of traffic, and as I'm sitting there watching this surreal event happen, going back and forth, more in the green, there goes the gurney out in the middle of the traffic.
+Right in the middle of traffic. And as I'm sitting there watching this surreal event happen, going back and forth mowing the green, there goes the gurney out in the middle of the traffic.
 
 [02:28:19] Art Bell:  
 And.
@@ -3928,7 +3928,7 @@ And.
 It stopped right in the turn lane.
 
 [02:28:25] Art Bell:  
-And nothing hit it.
+And nothing hit it?
 
 [02:28:27] Caller 83:  
 Nothing hit it. And these guys turn around and run after it.
