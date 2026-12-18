@@ -314,7 +314,7 @@ Yeah, the Science Museum sent me the kind of background on it. We're in the midd
 Yes.
 
 [00:25:31] Caller 6:  
-When you get to Charlottesville, that more or less the foothills of Blue Ridge, and that's where they've had some earthquakes over the period since 1700s. So here we have in Richmond something in 1774, something in a hundred years later, and always with small magnitudes. Actually, all of them are fairly small, 4.5.
+When you get to Charlottesville, that's more or less the foothills of Blue Ridge, and that's where they've had some earthquakes over the period since 1700s. So here we have in Richmond something in 1774, something in a hundred years later, and always with small magnitudes. Actually, all of them are fairly small, 4.5.
 
 [00:25:54] Art Bell:  
 Yeah.
