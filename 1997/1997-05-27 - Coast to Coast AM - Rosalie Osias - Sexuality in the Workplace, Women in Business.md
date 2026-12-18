@@ -155,7 +155,7 @@ And you know, I've had women writing to me and writing to newspapers whenever I'
 So you're really saying that the whole femininity business, as it applies to the workplace, and even sexual harassment-that's something we'll cover-is a absolute bunch of baloney, and it's really backwards and wrong and unnatural. And what you're saying is the natural thing.
 
 [00:26:24] Rosalie Osias:  
-Yes, I mean, you know, women went into the workplace, and you know, for some reason, they thought they're supposed to leave their womanhood outside of the door. But it doesn't work. It really doesn't, because when you're in the real world and you're trying to get up there, and you have to be ambitious and aggressive and walk over a lot of dead bodies, because you know that's the way men make it. Also, you know, men don't just walk in the door and you know become president two weeks later. Men have to do the same thing. But men have something in there that women don't, and that's a friend. It's the brother sitting in the corporate office. He's going to network in the golf course. He's going to network with the boys at the disco. He's going to network with them at the urinal. He's going to network with them when he's cheating on the wife. Women don't have that. They don't have the friends at the workplace. They've got to make themselves known and make themselves known much quicker to whoever is important in that office and who can mentor them and help them and teach them and bring them along. That's the only way women are going to do it. They're not going to do it by working 20 hours a day, sitting at their desk in their corporate outfits.
+Yes, I mean, you know, women went into the workplace, and you know, for some reason, they thought they're supposed to leave their womanhood outside of the door. But it doesn't work. It really doesn't, because when you're in the real world and you're trying to get up there, and you have to be ambitious and aggressive and walk over a lot of dead bodies, because you know that's the way men make it. Also, you know, men don't just walk in the door and you know become president two weeks later. Men have to do the same thing. But men have something in there that women don't, and that's a friend. It's the brother sitting in the corporate office. He's going to network in the golf course. He's going to network with the boys at the disco. He's going to network with them at the urinal. He's going to network with them when he's cheating on the wife. Women don't have that. They don't have the friend at the workplace. They've got to make themselves known and make themselves known much quicker to whoever is important in that office and who can mentor them and help them and teach them and bring them along. That's the only way women are going to do it. They're not going to do it by working 20 hours a day, sitting at their desk in their corporate outfits.
 
 [00:27:41] Art Bell:  
 I know my audience has got to be sitting out there. Most of them, in their hearts, knowing you're exactly right, exactly right. I mean, most of the women probably know it, though they have been conditioned away from what you're saying. And I can tell you right now that most of the men know it too. Now there will be fundamentalist Christians who will come on here and just rake you over the coals, no doubt. And I'm sure you're used to that. However, had you not done what you did, you wouldn't be. You probably wouldn't be representing one banker right now, would you?
@@ -173,7 +173,7 @@ That's right. That's absolutely right. And you know, feminism has, you know, the
 All right, now refute this because the women's movement claims many gains. Glass ceilings are being broken. Women are rising to positions they never have before, and they're claiming gains. Of course, so is the American Cancer Society.
 
 [00:29:53] Rosalie Osias:  
-Well, I don't know what gains they're looking at. There were a number of studies, and their studies done by the month, a few months ago, there was a Harvard study done. They surveyed hundreds of law firms, and women were not partners. Women were still at the bottom, and you know, 50% of law schools are made up of women, and they go into the force, into the law firms, and 50% of those women that enter leave because they're so frustrated. They go back home and they have children and they stay there, and I mean, that's okay, but that wasn't their original intention. That wasn't why they went to law school. The idea was to become a lawyer and work at something they loved and become successful and have economic freedom of choice in what they did, and it didn't happen. And the women that have remained are making ends meet. You know, the women that look at, for instance, how many women organizations are behind Paula Jones? None. None. No one organization.
+Well, I don't know what gains they're looking at. There were a number of studies, and there are studies done by the month. A few months ago, there was a Harvard study done. They surveyed hundreds of law firms, and women were not partners. Women were still at the bottom, and you know, 50% of law schools are made up of women, and they go into the force, into the law firms, and 50% of those women that enter leave because they're so frustrated. They go back home and they have children and they stay there, and I mean, that's okay, but that wasn't the original intention. That wasn't why they went to law school. The idea was to become a lawyer and work at something they loved and become successful and have economic freedom of choice in what they did, and it didn't happen. And the women that have remained are making ends meet. You know, the women that look at, for instance, how many women organizations are behind Paula Jones? None. None. No one organization.
 
 [00:31:06] Art Bell:  
 Is there one?
@@ -241,7 +241,7 @@ Yes. She knows exactly what she's doing, and you know all the boys hate her beca
 Oh, she's left a lot of bodies in her wake, as has her husband.
 
 [00:39:30] Rosalie Osias:  
-Look, she really is Bill Clinton. I mean, you know, if she really took off, if they were you know together long enough, you'd realize she takes off her mask and he takes off his. You see who is Hillary and who is Bill.
+Look, she really is Bill Clinton. I mean, you know, if she really took off, if they were you know together long enough, you'd realize she takes off her mask and he takes off his. You'd see who is Hillary and who is Bill.
 
 [00:39:46] Art Bell:  
 Yeah, you may be right. One other thing. Now, I don't know how feminism began. I can remember a couple of very beautiful women involved in the beginning of feminism. In fact, one that I think got on the inside of was it Playboy?
@@ -442,7 +442,7 @@ Remember, you know, some young producers, female producers, got all hot and both
 What generally happens to women who bring sexual harassment charges? I mean, they whatever it might be, they bring the charges. There's a big brouhaha. They keep their job probably for a while, but what happens to them? Do they ever really break through the glass ceiling, or are they forever marked?
 
 [01:01:44] Rosalie Osias:  
-They don't break through the glass ceiling. That's for sure. You know, it's out in the paper. There's discussions of the tremendous case of the Smith Barney case. You know, with all those women yelling and screaming that they were harassed. Oh yes. I mean, I don't. You know, to me, I mean, I worked for large law firms before I opened up my own, and I don't ever remember working for a firm where men didn't look at me or men didn't ask me out, or a partner didn't put his arm around me. And you know, when I started at a law school, I also conformed to what I was told to do. You know, wear that conservative suit, look as ugly as possible, look like a man.
+They don't break through the glass ceiling. That's for sure. You know, it's out in the paper. There's discussions of the tremendous case of the Smith Barney case. You know, with all those women yelling and screaming that they were harassed. Oh yes. I mean, I don't. You know, to me, I mean, I worked for large law firms before I opened up my own, and I don't ever remember working for a firm where men didn't look at me or men didn't ask me out, or a partner didn't put his arm around me. And you know, when I started out of law school, I also conformed to what I was told to do. You know, wear that conservative suit, look as ugly as possible, look like a man.
 
 [01:02:32] Art Bell:  
 When did the light bulb go on suddenly?
@@ -454,7 +454,7 @@ When I wasn't getting any of the good work that my male counterparts were gettin
 All right, Rosalie, hold it right there. We're at the bottom of the hour, and let me tell the audience that on my website now, I've got one image of Rosalie already. We're looking for a better one, but if you want to see Rosalie, she's up there. Rosalie Osias on my website.
 
 [01:04:42] Art Bell:  
-Rosalie Osias is my guest. We've got one photograph of her on the website already. It was a quick scan. I'm going to try to get another. If anybody has one, send it to me. This woman is gorgeous, absolutely gorgeous. So I should have been working on photographs earlier, but I had a wild day today. Anyway, we'll get back to Rosalie. She's got quite a message. It's a very different message, and I will tell you more about it in a moment. And you know, as I sit here and I listen to music, here is yet another place where women's sexuality, their provocative natural nature, is glorified. It's all over music, isn't it? So, what happens to it when it gets into the workplace? And that's what Rosalie is asking. And you may have political disagreements with her, but in your heart, I bet you know she's right.
+Rosalie Osias is my guest. We've got one photograph of her on the website already. It was a quick scan. I'm going to try to get another. If anybody has one, send it to me. This woman is gorgeous, absolutely gorgeous. So I should have been working on photographs earlier, but I had a wild day today. Anyway, we'll get back to Rosalie. She's got quite a message. It's a very different message, and we'll tell you more about it in a moment. And you know, as I sit here and I listen to music, here is yet another place where women's sexuality, their provocative natural nature, is glorified. It's all over music, isn't it? So, what happens to it when it gets into the workplace? And that's what Rosalie is asking. And you may have political disagreements with her, but in your heart, I bet you know she's right.
 
 [01:06:37] Art Bell:  
 Back now to Rosalie Osias. Rosalie, are you there?
@@ -598,7 +598,7 @@ Oh well, I'm doing quite well. Turn your radio off. That's the first thing. Okay
 Hold on a sec.
 
 [01:15:15] Art Bell:  
-By the way, we're taking these calls unscreened, Rosalie. They come in as I punch them up. I don't even know who's coming up. Go on. Where are you, sir?
+By the way, we're taking these calls unscreened, Rosalie. They come in as I punch them up. I don't even know who's coming up. Go ahead. Where are you, sir?
 
 [01:15:24] Caller 4:  
 I'm in Grand Junction, Colorado.
@@ -640,7 +640,7 @@ Well, hi.
 Where are you?
 
 [01:17:47] Caller 5:  
-I'm in Paradise, California.
+I'm in Paradise, Paradise, California.
 
 [01:17:50] Art Bell:  
 All right.
@@ -898,7 +898,7 @@ I just wanted to say she's very right. Hello, Rosalie. Again, aloha. You're very
 Well, how many women can say they bought their first home at 20? Not many.
 
 [01:32:38] Caller 7 (Holly):  
-Exactly. And you know, I have homes here on the island, homes on the mainland. I work two days a week. You know, I love my work. Yeah. And I've never understood it. And the other thing I've never understood is the feminist position to me, which is very hypocritical of saying women should have the right to do what they want with their body when it comes to abortion, but when I want to make money with my body, it's degrading and it's putting women down. It sets them back a hundred years. When I feel like the ultimate feminist weapon, making money off exactly what just comes naturally to men, you know, I've just always felt that's very hypocritical to say that on their- that premise.
+Exactly. And you know, I have homes here on the islands, homes on the mainland. I work two days a week. You know, I love my work. Yeah. And I've never understood it. And the other thing I've never understood is the feminist position to me, which is very hypocritical of saying women should have the right to do what they want with their body when it comes to abortion, but when I want to make money with my body, it's degrading and it's putting women down. It sets them back a hundred years. When I feel like the ultimate feminist weapon, making money off exactly what just comes naturally to men, you know, I've just always felt that's very hypocritical to say that on their- that premise.
 
 [01:33:28] Rosalie Osias:  
 Well, you're not going to get an argument from me.
