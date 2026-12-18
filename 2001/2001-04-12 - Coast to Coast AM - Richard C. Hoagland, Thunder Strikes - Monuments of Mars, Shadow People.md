@@ -1057,7 +1057,7 @@ Yes.
 Due to refraction of light coming from both inside you at what's called your assemblage point, outside your luminosity, you'll pick it up through the third eye, which is or the fifth eye, which are both very, very tuned in and very sensitive to spiritual essence or presence of energies and entities and vibrations and spirits, both incarnate and disincarnate, that we normally do not see at what's called normal awareness. Therefore, the more we are in our dark side, the more we're dancing with the dark horse of evil. The more they're going to feed until they become strong enough to start appearing in our actual third dimensional world with straight-on vision,
 
 [01:25:25] Art Bell:  
-Straight-on vision. That's what we'll say. Now I want to read you something. This just came in by fax from- it's from Michael Harns. Let's see, Harsens Island, Michigan. Is it Harsens Island? I guess Michigan. "I had always thought, Art, I could see something moving past my peripheral vision at my parents' home. I thought it was lights from the road, some 600 feet behind the home. At times, I thought I was seeing a misty gray image of an elderly woman. But then one night, my lab, his dog, was laying at my side and began a slow, guttural growl, rising and moving toward the windows. I thought he was looking at himself, you know, as a reflection. His growl became louder and stronger as he would lunge forward and draw back. This went on for about three minutes, as I tried to stop him lunging forward. He got very loud and then made a final lunge and stopped instantly. After stopping, he then went up to the couch. It was to the left of the window, and with a very cautious step, smelled the seat cushion. This blew me away and gave me justification for the things I thought I saw time after time. I've never felt the feeling again. My dog also ceased that behavior. Haven't always had a dog. He was a stray I'd taken in. Most of my visions were pre-pet." So, my question, Thunder, is. Are these things that cats, dogs, other animals have been seeing for a long time?
+Straight-on vision. That's what we'll say. Now I want to read you something. This just came in by fax from- it's from Michael Harns. Let's see, Harsens Island, Michigan. Is it Harsens Island? I guess Michigan. "I had always thought, Art, I could see something moving past my peripheral vision at my parents' home. I thought it was lights from the road, some 600 feet behind the home. At times, I thought I was seeing a misty gray image of an elderly woman. But then one night, my lab, his dog, was laying at my side and began a slow, guttural growl, rising and moving toward the windows. I thought he was looking at himself, you know, as a reflection. His growl became louder and stronger as he would lunge forward and draw back. This went on for about three minutes, as I tried to stop him lunging forward. He got very loud and then made a final lunge and stopped instantly. After stopping, he then went up to the couch. It was to the left of the window, and with a very cautious step, smelled the seat cushion. This blew me away and gave me justification for the things I thought I saw time after time. I've never felt the feeling again. My dog also ceased that behavior. Haven't always had a dog. He was a stray I'd taken in. Most of my visions were pre-pet." So, my question, Thunder, is, are these things that cats, dogs, other animals have been seeing for a long time?
 
 [01:27:08] Thunder Strikes:  
 They have always been aware of their presence. And anyone that has a cat, they don't like cats. And so, generally, the cat will spot them. They don't want to be spotted. In consequence, the minute the cat tunes in, and if you've seen your cat walk across, and all of a sudden it's very obvious he's going on his little route. You know how nonchalant cats can be.
@@ -1069,34 +1069,34 @@ Oh yes.
 And they stop, and all of a sudden they very deliberately turn their head. You can bet your booty that they're focusing on an inorganic being.
 
 [01:27:37] Art Bell:  
-Well, I do bet on that because I just had a big incident with one of my cats. I have three, and I talk, and the veterinarian that was top notch veterinarian that we took this cat to, she said, cats have a very fast metabolism.
+Well, I do bet on that because I just had a big incident with one of my cats. I have three, and I talked... and the veterinarian that was top-notch veterinarian that we took this cat to, she said, "Cats have a very fast metabolism."
 
 [01:27:54] Thunder Strikes:  
 Totally fast.
 
 [01:27:54] Art Bell:  
-Cats have, in fact, their system is so different from other mammals on the earth that they're almost, it's almost like magic. These are the vet's words.
+Cats have... in fact, their system is so different from other mammals on the earth that they're almost... it's almost like magic. These are the vet's words.
 
 [01:28:04] Thunder Strikes:  
 They are magical.
 
 [01:28:06] Art Bell:  
-It's magical, and she said it's not so easy to treat them, and you just never know what's going to happen. They're really in a class all by themselves.
+It's magical. And she said, "It's not so easy to treat them, and you just never know what's going to happen." They're really in a class all by themselves.
 
 [01:28:15] Thunder Strikes:  
 Totally. And one of our teachings, Art, is that we're evolving to the human stage where our metabolism will start to speed up to the point of what you could almost call formlessness. If I said that Jesus's resurrection was really his virgin birth, and that was the moment that he turned formless, came back in an appearance that Simon Peter would recognize and say, "Touch me as you knew me. I am as you knew me." But the virgin birth, that's resurrection, that's formlessness, the ability to assemble into your luminous egg or cocoon the physical body that would normally appear through the birth cycle in your next incarnation. We have that kind of power, and I just took a little jump out there, maybe on a sidetrack, and I apologize for that. But cat and a cat-like mind and a cat-like body is where we're supposed to be.
 
 [01:29:07] Art Bell:  
-So it's where we're- you're saying it's where we're going?
+So it's where we're... you're saying it's where we're going?
 
 [01:29:09] Thunder Strikes:  
 Yes.
 
 [01:29:10] Art Bell:  
-So we might as well get used to it because we're going to be seeing more and more and more of these shadow people until what? One day they simply were all part of one reality.
+So we might as well get used to it because we're going to be seeing more and more and more of these shadow people until what? One day they simply were all part of one reality?
 
 [01:29:20] Thunder Strikes:  
-Yes, and we're going to be seeing other entities. Much of this UFO, the little gray people, and the lizard people, and so forth. Those they come from a dimensional planet that, if you want to look at it as the Great Spirit's grand design, was the experimental phase. I mean, you know, our people don't approach the symbolism of a god. We approach it as the everything, the universe, the sacred creation, the Great Spirit.
+Yes. And we're going to be seeing other entities. Much of this UFO, the little gray people, and the lizard people, and so forth. Those... they come from a dimensional planet that, if you want to look at it as the Great Spirit's grand design, was the experimental phase. I mean, you know, our people don't approach the symbolism of a god. We approach it as the everything, the universe, the sacred creation, the Great Spirit.
 
 [01:29:49] Art Bell:  
 Well, if the shadow people feed off negative energy, yes. Why are so many children that you wouldn't think would have that much negative energy?
