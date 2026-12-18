@@ -1829,13 +1829,13 @@ And they look over, and sure enough, the person is staring at them. So the quest
 Okay,
 
 [01:30:39] Marilyn Schlitz:  
-And so when he's staring at you, the idea is to get your attention. And in the control conditions, the idea is to do nothing and for you to be at your normal physiological level. In order to make sure that we didn't have some kind of artifact, we made sure that we had equal numbers of staring, non-staring periods at the beginning of the experiment as at the end of the experiment, and we used a random schedule all the way through and took many precautions. And the end of the day, actually, the end of many days, we found significant differences in the average amount of autonomic nervous system activity when the person is being stared at by a closed circuit television, as compared to the control conditions. Now, if you ask the person, this was my point. If you ask the person to guess when they're being stared at, they didn't do well. They weren't able to consciously discern when they were being stared at, but their unconscious nervous system told them right away.
+And so when he's staring at you, the idea is to get your attention. And in the control conditions, the idea is to do nothing and for you to be at your normal physiological level. In order to make sure that we didn't have some kind of artifact, we made sure that we had equal numbers of staring, non-staring periods at the beginning of the experiment as at the end of the experiment, and we used a random schedule all the way through and took many precautions. And at the end of the day, actually, the end of many days, we found significant differences in the average amount of autonomic nervous system activity when the person is being stared at by a closed circuit television, as compared to the control conditions. Now, if you ask the person, this was my point. If you ask the person to guess when they're being stared at, they didn't do well. They weren't able to consciously discern when they were being stared at, but their unconscious nervous system told them right away.
 
 [01:31:37] Art Bell:  
 So
 
 [01:31:38] Marilyn Schlitz:  
-It's interesting. And then there's just another follow-up to that set of experiments, and that is that I had a colleague who is a card-carrying member of the skeptical community, and he's also a professional magician as well as a PhD experimental psychologist. His name is Richard Wiseman, and he works in England. And he had done these same experiments, little different, but basically the same. And he found no significant differences. In other words, he was finding that there was no evidence for some kind of psi effect. So he and I decided to do an experiment together, and first we did a little pilot thing, and we found wildly different results in my experiments compared to his. Then we did a formal experiment. We set it up in his laboratory, under his protocol, with his subject population. Everything was identical. The same randomization. Everything was identical except for I worked with half the people, and he worked with half the people.
+It's interesting. And then there's just another follow-up to that set of experiments, and that is that I had a colleague who is a card-carrying member of the skeptical community, and he's also a professional magician as well as a PhD experimental psychologist. His name is Richard Wiseman, and he works in England. And he had done these same experiments, a little different, but basically the same. And he found no significant differences. In other words, he was finding that there was no evidence for some kind of psi effect. So he and I decided to do an experiment together, and first we did a little pilot thing, and we found wildly different results in my experiments compared to his. Then we did a formal experiment. We set it up in his laboratory, under his protocol, with his subject population. Everything was identical. The same randomization. Everything was identical except for I worked with half the people, and he worked with half the people.
 
 [01:32:41] Art Bell:  
 Mm-hmm.
@@ -1859,7 +1859,7 @@ Well, or it's something else.
 How about it being you?
 
 [01:33:01] Marilyn Schlitz:  
-Well, it could have something to do with me, but my guess is that it's not just about me. Or else, you know, a lot of the other people you've been talking to over the years wouldn't also have the same story to tell. You know what I mean?
+Well, it could have something to do with me, but my guess is that it's not just about me, or else, you know, a lot of the other people you've been talking to over the years wouldn't also have the same story to tell. You know what I mean?
 
 [01:33:12] Art Bell:  
 But you have to be at least one possibility.
