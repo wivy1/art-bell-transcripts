@@ -240,7 +240,7 @@ We've got two of them.
 [00:20:10] Art Bell:  
 Oh man! All right, Richard, hold on, hold on. We're at the bottom of the hour. As we continue to dig with Richard C. Hoagland, don't move.
 
-[00:21:19] Ross Mitchell:  
+[00:21:19] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:21:41] Art Bell:  
@@ -683,7 +683,7 @@ Yeah. Originally, we were booked into the Edward R. Murrow Room, which, for some
 [00:58:29] Art Bell:  
 All right, Richard, hang tight. I'll let you finish with your upload. He's getting photographs up for you on the website as we speak. All of what we're talking about is up there to be viewed. My website address is www.artbell.com. Get up there and take a look. You're listening to Richard C. Hoagland and the CBC Radio Network.
 
-[00:59:20] Ross Mitchell:  
+[00:59:20] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:59:42] Art Bell:  
