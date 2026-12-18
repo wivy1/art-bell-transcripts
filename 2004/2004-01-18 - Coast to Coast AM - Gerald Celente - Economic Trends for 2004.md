@@ -362,7 +362,7 @@ Hi. I'm. I'm not talking on the air right now, am I?
 Yes, you are. That's. We have, sir. I don't screen my calls.
 
 [00:37:44] Caller 5:  
-Okay, Art. What it was last night. You were had an open question about scientific things. I was wondering what or why Eisenhower said what he said. I would like to know the deep down reasons.
+Okay, Art. What it was, was last night you had an open question about scientific things. I was wondering what or why Eisenhower said what he said. I would like to know the deep down reasons.
 
 [00:38:04] Art Bell:  
 Beware of the military-industrial complex.
@@ -962,7 +962,7 @@ Look at the havoc it wrecked.
 Yes, it did.
 
 [01:18:50] Gerald Celente:  
-Look at the tourism industry in this country has not rebounded. Look what happened to the airline industry. This is serious stuff. In fact, the terrorists are winning in a lot of ways. Look what happens now during the holidays. Like the I don't want to go out on New Year's Eve. I don't. I'll stay home. The fear factor is running high, and its economic fear is well. And this is what people don't understand when they hear about anti-Americanism. We're in the we're in business. We're a business group over here. We're not trying to change the world. We tell our clients, listen, this anti-Americanism isn't about geopolitical stuff. They're not going to buy your product, man. They don't want anything to do with it. All these licensed products, the kids don't want them overseas. They don't want them in Europe. And Americans, by the way, only 12 percent of them have passports. They still think it's the end of World War II, and they're looking for nylon stockings and Hershey bars over there in Europe. They have no idea of the quality of life and the high standard of living.
+Look at the tourism industry in this country has not rebounded. Look what happened to the airline industry. This is serious stuff. In fact, the terrorists are winning in a lot of ways. Look what happens now during the holidays. Like the I don't want to go out on New Year's Eve. I don't. I'll stay home. The fear factor is running high, and it's economic fear as well. And this is what people don't understand when they hear about anti-Americanism. We're in the we're in business. We're a business group over here. We're not trying to change the world. We tell our clients, listen, this anti-Americanism isn't about geopolitical stuff. They're not going to buy your product, man. They don't want anything to do with it. All these licensed products, the kids don't want them overseas. They don't want them in Europe. And Americans, by the way, only 12 percent of them have passports. They still think it's the end of World War II, and they're looking for nylon stockings and Hershey bars over there in Europe. They have no idea of the quality of life and the high standard of living.
 
 [01:19:59] Art Bell:  
 It is quite shockingly good, actually.
@@ -1220,7 +1220,7 @@ Zizi's my-that's the Neapolitan dialect for auntie. She's my 88-year-old aunt.
 So you think this is what's going to be hot, obviously, because that's where you're putting your money.
 
 [01:38:30] Gerald Celente:  
-Right. So I'm putting together the Club Zizi band, and I'm opening a place called Zizi. And I really and I'm looking to take a piece of the music industry that they're not going for because I see what's going on. I look at the numbers. You know, who's buying most of the CDs? People over 35 years old. That's a fact. The younger people are pirating them. So okay, so now you know that the over 30 market are the ones that are buying CDs. They don't have the time to pirate. A lot of people don't have the technical skills to do so. So now you know you have a $30 billion marketplace there. Why not feed that marketplace with product? And that's what I talk about being an entrepreneur, looking at the trends and taking advantage of them.
+Right. So I'm putting together the Club Zizi band, and I'm opening a place called Zizi. And I really believe, and I'm looking to take a piece of the music industry that they're not going for because I see what's going on. I look at the numbers. You know, who's buying most of the CDs? People over 35 years old. That's a fact. The younger people are pirating them. So okay, so now you know that the over 30 market are the ones that are buying CDs. They don't have the time to pirate. A lot of people don't have the technical skills to do so. So now you know you have a $30 billion marketplace there. Why not feed that marketplace with product? And that's what I talk about being an entrepreneur, looking at the trends and taking advantage of them.
 
 [01:39:16] Art Bell:  
 What about TV? Where do you see that going?
@@ -2147,7 +2147,7 @@ Okay, Bill.
 Gerald, you were talking about gold. Yes. What do you think of silver? You know, I silver fan.
 
 [02:37:42] Gerald Celente:  
-Silver has more of an industrial use, and now, for instance, look what's happening. A lot of silver used to be used, you know, in the photographic industry, and now it's digital. And if things get, you know, I'm not saying silver isn't a good play, but I like gold because of what gold stands for. And gold isn't, you know, gold. Yeah, it's used for jewelry, and you know, it goes up in that aspect as well. But you know, things get really bad, and they might, and we think they're going to get worse rather than get better, you want to have something that's going to buy you. You hear the stories of World War II, you know these aren't fake things, and that's not ancient history. You know, a gold coin bought your way to freedom.
+Silver has more of an industrial use, and now, for instance, look what's happening. A lot of silver used to be used, you know, in the photographic industry, and now it's digital. And if things get, you know, I'm not saying silver isn't a good play, but I like gold because of what gold stands for. And gold isn't, you know, gold. Yeah, it's used for jewelry, and you know, it goes up in that aspect as well. But you know, if things get really bad, and they might, and we think they're going to get worse rather than get better, you want to have something that's going to buy you. You hear the stories of World War II, you know these aren't fake things, and that's not ancient history. You know, a gold coin bought your way to freedom.
 
 [02:38:26] Art Bell:  
 Yeah, well, no, he's right about that. Although silver, I think, has taken a almost well, not commensurate rise, but it's risen as well.
