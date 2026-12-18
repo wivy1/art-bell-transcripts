@@ -141,7 +141,7 @@ No, I don't. No, I don't think that's going to be viable as an explanation. I re
 But we just eliminated that cluster too. Could not.
 
 [00:15:14] Melvyn Goldstein (recording):  
-Yeah, cluster is almost impossible to see with naked eye. I mean, it's been seen with telescopes, but I would been very surprised if somebody actually had managed to see it with naked eye or even with binoculars.
+Yeah, cluster is almost impossible to see with the naked eye. I mean, it's been seen with telescopes, but I would been very surprised if somebody actually had managed to see it with naked eye or even with binoculars.
 
 [00:15:29] Art Bell:  
 Besides, Linda, they don't stop.
@@ -210,7 +210,7 @@ Well, you know, you've heard the Dover story now, John, and this comment from Bo
 [00:20:43] John Anthony West:  
 Well, in a manner of speaking, yes. There's a generally not, but there's one ancient prophecy. It's about 2,000 years old. That that's very dire. It seems to be promising the end of civilization and complete disruption on everything on Earth. Environmental disaster and so on, and there's one passage that says, "Then will the earth no longer stand unshaken, and the sea will bear no ships? Heaven will not support the stars in their orbits, nor will the stars pursue their constant course in heaven. All voices of the gods will of necessity be silenced and dumb. The fruits of the earth will rot, the soil will turn barren, etc., etc."
 
-Now, this could be fragments of imagination. It could be. I mean, this is a prophecy, so who knows what they mean? It could be a reference to a still earlier time when some kind of cosmic catastrophe occurred, and it looked as though the, you know, the earth might have been out of kilter, but it looked as though the stars were not pursuing their course.
+Now, this could be figments of imagination. It could be. I mean, this is a prophecy, so who knows what they mean? It could be a reference to a still earlier time when some kind of cosmic catastrophe occurred, and it looked as though the, you know, the earth might have been out of kilter, but it looked as though the stars were not pursuing their course.
 
 [00:21:41] Art Bell:  
 John, John-
@@ -624,7 +624,7 @@ I think so, and just in time, just in time too, because we need something to bre
 And John,
 
 [00:47:37] John Anthony West:  
-virtual-based civilizations existed in the past.
+spiritually based civilizations existed in the past.
 
 [00:47:40] Linda Moulton Howe:  
 In your virtual reality site, do you take people beyond the tombs and the pyramids to a place like Nabta, where the oldest sort of Stonehenge-like rock circle has been found, predating even Stonehenge, according to archaeologists?
@@ -1457,7 +1457,7 @@ Monster Profile, okay.
 [02:13:20] Peter von Puttkamer:  
 Cadborosaurus. And then it you just click once and leave the mouse cursor on there. It's a little awkward, but it stays up, and you should be able to see the picture of this creature.
 
-But I'll tell you in the meantime that you know this creature has been cited for centuries by Native Indians. It's integral. This is what makes it better to me than Loch Ness, is that you've got you know Native Indian people that I've talked to who've seen it to this day. But it's an integral part of their culture. I mean, it's on drums, it's on their whaling canoes, and it fits the description. Like their image of it fits the eyewitness descriptions that happen much much later of what people actually saw with a horse or camel like head, a kind of a mane and these humps, and this animal has been described as being anywhere from 25 feet to 80, 90, 100 feet in length.
+But I'll tell you in the meantime that you know this creature has been sighted for centuries by Native Indians. It's integral. This is what makes it better to me than Loch Ness, is that you've got you know Native Indian people that I've talked to who've seen it to this day. But it's an integral part of their culture. I mean, it's on drums, it's on their whaling canoes, and it fits the description. Like their image of it fits the eyewitness descriptions that happened much much later of what people actually saw with a horse or camel like head, a kind of a mane and these humps, and this animal has been described as being anywhere from 25 feet to 80, 90, 100 feet in length.
 
 [02:14:29] Art Bell:  
 Aye aye aye.
