@@ -121,7 +121,7 @@ And now from Fredericton, New Brunswick, Canada, all the way to Canada, we're go
 
 From 1970 to 1982, he lectured about and researched UFOs full time. Since 1982, he has combined lecturing, industrial consulting, and various research and communications activities.
 
-Overall, he has spoken at more than 600 colleges and to many dozens of professional groups in all 50 states, nine Canadian provinces, Germany, Finland, and England. He has appeared on hundreds of radio and TV shows across North America, to include Nightline, Sally Jesse Raphael, Unsolved Mysteries, A Closer Look, UFO Report, Sightings, Ron Reagan Jr., Canada AM, and many more. He's published more than 60 articles about UFOs and co-authored the August 1992 book Crash at Corona, now in its third printing. Here is Stanton Friedman. Mr. Friedman, good evening.
+Overall, he has spoken at more than 600 colleges and to many dozens of professional groups in all 50 states, nine Canadian provinces, Germany, Finland, and England. He has appeared on hundreds of radio and TV shows across North America, to include Nightline, Sally Jessy Raphael, Unsolved Mysteries, A Closer Look, UFO Report, Sightings, Ron Reagan Jr., Canada AM, and many more. He's published more than 60 articles about UFOs and co-authored the August 1992 book Crash at Corona, now in its third printing. Here is Stanton Friedman. Mr. Friedman, good evening.
 
 [00:14:30] Stanton Friedman:  
 It's a pleasure to be on.
@@ -182,7 +182,7 @@ So he doesn't belong any professional groups, as far as we can tell, and I've ch
 What I find intriguing, Mr. Friedman, is that you, as an obviously very thorough researcher, you've just documented that, and George Knapp, also a very thorough researcher, both come to separate conclusions on this. It's quite remarkable.
 
 [00:22:54] Stanton Friedman:  
-Well, the kicker here is that it's like I'm more accustomed, I guess, to dealing with people who misrepresent themselves than George is to some extent, because I go back a dozen years at finding fraudulent people whose claims included some truth. There was a guy who claimed to be an aerospace engineer and suddenly shows up with a degree in physics? And I checked his employer, I checked the school that he supposedly got it from, and, like a long story short, I found that he wasn't telling the truth.
+Well, the kicker here is that it's like I'm more accustomed, I guess, to dealing with people who misrepresent themselves than George is to some extent, because I go back a dozen years at finding fraudulent people whose claims included some truth. There was a guy who claimed to be an aerospace engineer and suddenly shows up with a degree in physics? And I checked his employer, I checked the school that he supposedly got it from, and, to make a long story short, I found that he wasn't telling the truth.
 
 [00:23:26] Art Bell:  
 But you at least have to hold out the possibility, I suppose, that his claim would be accurate and somehow was erased, virtually erased.
@@ -194,7 +194,7 @@ I don't see how they could erase him outside of the government archive. That the
 Sure. Do you hold out, Mr. Friedman, that the government is covering up the UFO reality?
 
 [00:23:54] Stanton Friedman:  
-Well, you see, there's no question about that, and in every lecture, and the one that I'll give there in Vegas on, what is it, October 2 at the West Charleston branch of the library, and I got- the tickets are all gone.
+Well, you see, there's no question about that, and in every lecture, and the one that I'll give there in Vegas on, what is it, October 2 at the West Charleston branch of the library, and I gather the tickets are all gone.
 
 [00:24:07] Art Bell:  
 All gone. Long gone.
