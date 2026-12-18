@@ -802,7 +802,7 @@ Well, all right. Can you know we're going to be in a courtroom and you're a witn
 Okay.
 
 [01:15:02] Art Bell:  
-And I'm going to be I'm going to cross examine you a little bit. So you had this thought prior to your partner on the roof slipping, but not falling all the way as you had and stated he might with the feeling you had. Is that correct?
+And I'm going to be I'm going to cross examine you a little bit. So you had this thought prior to your partner on the roof slipping, but not falling all the way as you had anticipated he might with the feeling you had. Is that correct?
 
 [01:15:17] Caller 8 (Dan):  
 It wasn't the feeling that he was going to necessarily fall off the roof. It was just the feeling that he was going to slip.
@@ -841,7 +841,7 @@ And so what I did was I concentrated on this guy who had nothing to do with me. 
 Well, so what did you want to happen?
 
 [01:18:29] Caller 9:  
-Well, what I did was I was in a club, and I'm being a musician. I was up on a bandstand, and he hit the front door, and the club was pretty crowded, and he had a beautiful gal with him, leaves her at the front door, through all these people, comes up and raises his hand up to shake my hand, while I was about as shocked as he was.
+Well, what I did was I was in a club, and I'm being a musician. I was up on a bandstand, and he hit the front door, and the club was pretty crowded, and he had a beautiful gal with him, leaves her at the front door, walks across through all these people, comes up and raises his hand up to shake my hand, while I was about as shocked as he was.
 
 [01:18:52] Art Bell:  
 Is that what you were concentrate on?
@@ -1873,7 +1873,7 @@ That's correct.
 And I think that's the key to it. Is just use the positive healing energy and let the nature or the universe work out the details.
 
 [02:24:36] Art Bell:  
-Well, it's yeah, it's a good theory, and essentially, certainly, that's what we were doing. Yep, that's a good theory. But everything about this right now, I mean, all of it is theories. We have not yet proven anything, not scientifically. Even though this graph will knock your socks off, and for those of you, as I said earlier, have been around for years and years, you're not going to need any more proof than this. You may not have needed proof before this, but this is something that will cause you to suck your breath in and go, yikes, or something equivalent. First time caller line, you're on the air. Hello.
+Well, it's yeah, it's a good theory, and essentially, certainly, that's what we were doing. Yep, that's a good theory. But everything about this right now, I mean, all of it is theories. We have not yet proven anything, not scientifically. Even though this graph will knock your socks off, and for those of you, as I said earlier, who have been around for years and years, you're not going to need any more proof than this. You may not have needed proof before this, but this is something that will cause you to suck your breath in and go, yikes, or something equivalent. First time caller line, you're on the air. Hello.
 
 [02:25:15] Caller 29:  
 Hi, Art. Yes. I've got a question.
@@ -2350,7 +2350,7 @@ Same here a little bit.
 But I'm also riveted and fascinated at the same time.
 
 [02:45:24] Caller 34 (Sunny):  
-Right. So I just-I throw that out there and see what you thought about that theory.
+Right. So I just thought I'd throw that out there and see what you thought about that theory.
 
 [02:45:28] Art Bell:  
 I-I appreciate it.
