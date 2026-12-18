@@ -1532,7 +1532,7 @@ Well, that's good. That's objective. Yep, that's objective. So that's I'm glad t
 That makes you feel better.
 
 [01:43:28] Art Bell:  
-It might make me feel better. All right, on to number twelve.
+Yeah, it might make me feel better. All right, on to number twelve.
 
 [01:43:33] Barbara McBeath:  
 However, this voice, I it would not apply to what you were just saying.
@@ -1622,7 +1622,7 @@ Oh, Barbara.
 Yeah.
 
 [01:45:45] Art Bell:  
-All right, let's see if we can nail this one. Oh, that is really odd. Let's do that again. That's obviously not Barbara. Oh my, my, my, my. Do you do all? Do you come to an agreement on what is said in these recordings?
+All right, let's see if we can nail this one. Oh, that is really odd. Let's do that again. That's obviously not Barbara. Oh my, my, my, my. Do you all- do you come to an agreement on what is said in these recordings?
 
 [01:46:16] Barbara McBeath:  
 Not all the time. This next one that we're going to be doing, we all heard different things, so we've just got question marks on it because we can't come to an agreement on what it says, and several times that happens, you know.
