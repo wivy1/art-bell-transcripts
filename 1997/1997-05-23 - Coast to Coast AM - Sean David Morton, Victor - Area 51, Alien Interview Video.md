@@ -121,8 +121,8 @@ No, but I've read Stan's material and I'm very familiar with him.
 [00:16:04] Art Bell:  
 Well, he is showing some remarkably scary blooming from these naval photographs, weather photographs. Pretty scary stuff, and it looks like there's something pretty weird ahead. So we'll talk about that too. Stay right there, Sean David Morton is my guest. Victor coming up.
 
-[00:16:53] Ross Mitchell:  
-Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255, east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+[00:16:53] Ross Mitchell (recording):  
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255, east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:17:14] Art Bell:  
 That's who we are. Top of morning, everybody. Sean David Morton is here. I'm Art Bell. Coming up in about 25 minutes, the mysterious Victor. Victor will be using a voice changer, and we're depending on him to call us. So I'm not guaranteeing anything. This is free flowing, a spontaneous talk radio, and I don't know what's going to happen tonight. All right, Sean. We will come back to Earth changes and such. Bye.
@@ -297,7 +297,7 @@ It is and it isn't because they're talking about Area 6413, which is up in White
 [00:37:25] Art Bell:  
 We've got photographs of those on the website. All right, Sean, hold on. We'll be right back. This is CBC.
 
-[00:37:31] Ross Mitchell:  
+[00:37:31] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:38:27] Art Bell:  
@@ -483,7 +483,7 @@ Yes.
 [00:55:17] Art Bell:  
 Hold on. We're at the bottom of the hour. We've got a break here. We'll be right back. This is CBC.
 
-[00:55:55] Ross Mitchell:  
+[00:55:55] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:56:17] Art Bell:  
@@ -702,7 +702,7 @@ Well, you caught me in the middle of my larger statement, I suppose. So I will h
 [01:16:58] Art Bell:  
 Very good. Stand by, Victor. Stand by, Sean David Morton. I'm Art Bell. This is CBC.
 
-[01:17:32] Ross Mitchell:  
+[01:17:32] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:17:58] Art Bell:  
@@ -942,7 +942,7 @@ And well. My feeling is that this is perhaps my last public statement.
 [01:37:31] Art Bell:  
 I understand. So we should make it a good one. Stay right there, my guests, Victor and Sean David Morton. I'm Art Bell.
 
-[01:38:11] Ross Mitchell:  
+[01:38:11] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:38:33] Art Bell:  
@@ -1158,7 +1158,7 @@ Yeah.
 [01:58:21] Art Bell:  
 I wish you a safe, healthy life. You've answered everything to the best of your ability, and we've asked just about everything we can. So be safe, my friend. Be safe. When we come back, Sean David Morton, and we got oh boy, did we get a lot more from that than I thought we were going to. You have good days and you have bad days, and this is a good day. We will continue in a moment from the High Desert. I'm Art Bell, and this is CBC.
 
-[01:59:30] Ross Mitchell:  
+[01:59:30] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:59:55] Art Bell:  
@@ -1276,7 +1276,7 @@ He's hosting the video. The rest of the video is sort of, I guess, you would cal
 [02:17:32] Art Bell:  
 I've heard that. And then there are other motivations with regard to our environment, and I want to talk about that when we get back, and a lot more. So stay put, Sean. Now you've heard Sean David Morton's reaction to the interview, as well as mine, and I am very interested in yours, and we will get to it. There are other matters I wish to cover with Sean David Morton. This program will be available as a five-hour tape. You can call now, beginning now at 1-800-917-4278. That's 1-800-917-4278.
 
-[02:18:43] Ross Mitchell:  
+[02:18:43] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:19:05] Art Bell:  
@@ -1360,7 +1360,7 @@ And I also think that the very bad news is that you're going to see a revitalize
 [02:36:16] Art Bell:  
 All right, Sean, I I'm going to stop you there for a second and take care of catch up a little bit. We are going to open up the phones after the top of the hour. Again, you're getting just a wealth of material tonight. If you want a copy of this program, you can get it by calling beginning now. It's a five hour program. You can call 1-800-917-4278. That's 1-800-917-4278. You remember the spiritual event that Ed Dames talked about around 2012? The one that he could not define because he could not properly see it. Do you remember Terence McKenna's Time Wave Zero, at about 2012, the one he could not look past, the one in which he says there is in essence a sort of a rebirth. And now what you're hearing from Sean David Morton. All right, we're going to take a break here, folks, and we'll be back and do an hour and lay heavily into the phones. My book, The Quickening, which I believe documents the process that's kicking all of this off, is now available for immediate shipment. Finally, second printing, autographed copy guaranteed, first edition. The number is 1-800-864-7991. I know I've been getting a lot of messages. I know you've been waiting. Here it is, The Quickening. 1-800-864-7991.
 
-[02:39:54] Ross Mitchell:  
+[02:39:54] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:40:18] Art Bell:  
@@ -1650,7 +1650,7 @@ Yes, and that's actually the last of the major predictions to happen. Is that th
 [02:58:03] Art Bell:  
 All right, hold it right there, the Beast. Good Lord. All right, again, for my own protection, a lot of people are trying to get hold of this tape. Try throughout the weekend. The number is 1-800-917-4278. That's 1-800-917-4278.
 
-[02:59:15] Ross Mitchell:  
+[02:59:15] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:59:37] Art Bell:  
