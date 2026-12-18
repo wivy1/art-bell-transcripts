@@ -1209,7 +1209,7 @@ Thank you.
 [01:42:15] Art Bell:  
 Take care. That's Nick Pope. I'm Art Bell, and this is Coast to Coast AM. Straight ahead, open lines.
 
-[01:42:58] Ross Mitchell:  
+[01:42:58] Ross Mitchell (recording):  
 To reach Art Bell on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. That's 800-893-0903.  This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:43:19] Art Bell:  
