@@ -4,7 +4,7 @@
 **Guest:** Timothy Good  
 **Topics:** ET and UFO Encounters, Open Lines  
 
-[00:00:00] Ross Mitchell:  
+[00:00:00] Ross Mitchell (recording):  
 Take a ride from the high desert and the great American Southwest, exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:00:13] Art Bell:  
