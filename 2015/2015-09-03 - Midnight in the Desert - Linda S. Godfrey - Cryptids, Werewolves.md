@@ -1171,7 +1171,7 @@ I grew up, Art, and Linda. Hello, too. It's a great show. It's great stuff. I gr
 [01:57:54] Art Bell:  
 All right, we have this real quick break we have to do. So what we'll do is do it, and we'll come back and we'll talk about the Jersey Devil a little bit. You know, it seems like everybody, or everywhere, I should say, has some kind of devil or monster connected to it.
 
-[01:58:29] Asia Bell:  
+[01:58:29] Asia Bell (recording):  
 Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you’re awake, so call my daddy because he's awake too. The number is 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:58:53] Art Bell:  
