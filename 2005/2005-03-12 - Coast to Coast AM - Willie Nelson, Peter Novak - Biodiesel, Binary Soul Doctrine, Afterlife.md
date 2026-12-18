@@ -790,7 +790,7 @@ Have I had a near death experience? Not to my knowledge. Although I am under the
 Well, I remember fevers as a youngster. Most young people go through that, 103, and I began to see things and imagine things. But gee, Peter, you know that seems to me if you're going to count that as an after-death experience, it to me it lessens the.
 
 [01:00:24] Peter Novak:  
-Well, well, no, I'm saying that they, I believe that it's possible for people to have near-death experiences that they don't remember consciously, but yet it's been noted by many researchers that near-death experiences tend to change a person's attitude, a person's behavior, a person's perspective on life, and even if I think there's a lot of people in culture, in our culture, that even though they don't recognize that they've had near-death experiences, you still seem to see the effects of them as if they had had them. So you have to question: maybe they didn't, don't remember it.
+Well, well, no, I'm saying that they, I believe that it's possible for people to have near-death experiences that they don't remember consciously, but yet it's been noted by many researchers that near-death experiences tend to change a person's attitude, a person's behavior, a person's perspective on life, and even if I think there's a lot of people in culture, in our culture, that even though they don't recognize that they've had near-death experiences, you still seem to see the effects of them as if they had had them. So you have to question: maybe they did and don't remember it.
 
 [01:01:04] Art Bell:  
 In other words, they straighten out their act; they become more a more moral person. More,
@@ -982,7 +982,7 @@ Right, right. If you thought there was an unending supply of lives to be had, th
 Yes, yes, that's quite true. But you know, it leads me back to my chief worry about all of this, Peter, and that is that it almost I don't know it almost sounds like you're preaching the importance of believing in an afterlife so that we all behave ourselves, and you're sort of tossing in a lot of things about the stories being the same and so forth. But it still sounds like you believe that we should have it for control.
 
 [01:23:09] Peter Novak:  
-No, I think that if we cannot believe, we're in a lot of trouble. But that's not why we should believe. We should believe because the evidence points in that direction. We are intelligent people. We have gotten to the point in our communications on this planet in the twenty first century that we're not going to accept some minute little belief system anymore. We have the whole world to look at and all the world's reports to consider. And if those reports don't come up with, if those reports don't convince us of life after death,
+No, I think that if we cannot believe, we're in a lot of trouble. But that's not why we should believe. We should believe because the evidence points in that direction. We are intelligent people. We have gotten to the point in our communications on this planet in the twenty first century that we're not going to accept some minute little belief system anymore. We have the whole world to look at and all of the world's reports to consider. And if those reports don't come up with, if those reports don't convince us of life after death,
 
 [01:23:57] Art Bell:  
 Yes.
@@ -1090,7 +1090,7 @@ You have to be nonphysical. It's only your non physical elements that can go thr
 I see. Okay, that makes sense.
 
 [01:32:43] Peter Novak:  
-Okay, so you have your two non physical elements going through the upper passageway, and then you find you come to a second fork in the road, and unlike the first fork in the road, both passageways are open, but like the first fork in the road, one passageway is something special about it, right? The upper passageway has a much higher ceiling. It's called I forget where it's called, but anyway, it's a real high ceiling, and it really encourages it visually encourages you to take the upper passageway. But there is a fork in the road, and I believe that actually it's okay. So there are two forks in this passageway. I think the first fork in the road represents the first death when the mental half of the person divides apart from the physical half.
+Okay, so you have your two non physical elements going through the upper passageway, and then you find you come to a second fork in the road, and unlike the first fork in the road, both passageways are open, but like the first fork in the road, one passageway is something special about it, right? The upper passageway has a much higher ceiling. It's called, I forget what it's called, but anyway, it's a real high ceiling, and it really encourages it visually encourages you to take the upper passageway. But there is a fork in the road, and I believe that actually it's okay. So there are two forks in this passageway. I think the first fork in the road represents the first death when the mental half of the person divides apart from the physical half.
 
 [01:33:41] Art Bell:  
 Yes.
@@ -1210,7 +1210,7 @@ Well -
 Is that-?
 
 [01:41:47] Peter Novak:  
-It can be understood as that. It can be understood as that. The other part, actually, what does is it descends into its own memories and its own emotions, and basically it creates dreams for itself out of its memories and emotions of its own life. It reviews its own life, you know, like the life review that you hear about from near death experiences. It reviews its life again and again and again, and the more it does that, and more, the more it starts to judge itself.
+It can be understood as that. It can be understood as that. The other part, actually, what it does is it descends into its own memories and its own emotions, and basically it creates dreams for itself out of its memories and emotions of its own life. It reviews its own life, you know, like the life review that you hear about from near death experiences. It reviews its life again and again and again, and the more it does that, and more, the more it starts to judge itself.
 
 [01:42:18] Art Bell:  
 I've got that, Peter. Let me be absolutely straight. The part that splits these two minds, the part that reincarnates, that must be the unconscious part.
@@ -1285,7 +1285,7 @@ That trick thing is going to bother me until I die, and then definitely afterwar
 Actually, there have been a few. I was actually surprised to discover that there were eyewitnesses to this in the modern age. When I had written my first book, I was going purely on circumstantial evidence. I didn't realize that there was actually eyewitness evidence supporting this. I have since discovered that there are a number of near death experience subjects have reported having their minds splitting apart after they die. Now, some of these subjects they say they will report that they saw themselves splitting in two. They saw another part of themselves separating, going off in another direction. But there are other reports of near death experiences where they would actually describe where when their minds divided apart that they would experience or subjectively being in both halves at the same time, but separating and looking at each other. Very strange.
 
 [01:55:24] Art Bell:  
-Well, again, the half of the mind that becomes reincarnated, the conscious half, seems of you know that's the place where I go. Well, so what? It doesn't mean anything to us since we're not going to remember it. Means nothing. So, but there's the other half of the mind, the subconscious carrying all the memories. Is that the one that gets to the fork in the road between the light and the darkness, or is that fork just fabrication?
+Well, again, the half of the mind that becomes reincarnated, the conscious half, seems of you know that's the place where I go. Well, so what? It doesn't mean anything to us since we're not going to remember it. It means nothing. So, but there's the other half of the mind, the subconscious carrying all the memories. Is that the one that gets to the fork in the road between the light and the darkness, or is that fork just fabrication?
 
 [01:55:50] Peter Novak:  
 I believe that there that fork in the road does occur.
@@ -1444,7 +1444,7 @@ See this ghost, and he's doing whatever it is he's doing. He's doing it again an
 Right.
 
 [02:04:55] Peter Novak:  
-Within his own mind, he could be experiencing that he's in hell. It's very interesting if you look at different reports of hell from near death experiences. There are two different kinds of reports about this. One in which people, during a near death experience, they discover, oh, I am in hell, or it feels like I'm in hell, and they would describe a scene of extreme agony and torture. You know, it's very, very horrible to even read these reports. But then you also hear different kind of reports about people who go to heaven and then they get to look into hell, and what they see there is a very different kind of thing. They see these creatures that are walking around and they're just kind of aimless and they're just kind of having internal surges of anxiety and distress.
+Within his own mind, he could be experiencing that he's in hell. It's very interesting if you look at different reports of hell from near death experiences. There are two different kinds of reports about this. One in which people, during a near death experience, they discover, oh, I am in hell, or it feels like I'm in hell, and they would describe a scene of extreme agony and torture. You know, it's very, very horrible to even read these reports. But then you also hear a different kind of reports about people who go to heaven and then they get to look into hell, and what they see there is a very different kind of thing. They see these creatures that are walking around and they're just kind of aimless and they're just kind of having internal surges of anxiety and distress.
 
 [02:05:46] Art Bell:  
 You're right.
@@ -1687,7 +1687,7 @@ You're talking about the Gospel of Mary, right?
 Mm-hmm.
 
 [02:20:42] Peter Novak:  
-Okay. It's very, very interesting. Yes, the Gospel of Mary does talk about. I think that the passage you're talking about this was a passage. This was a book that was discovered in among the Nag Hammadi scriptures in 1945, and the passage you're talking about, Mary asked Jesus. She says, "Okay, I just saw a vision, Lord." She says, "And when I saw the vision, did I see that vision with my soul or with my spirit?" And he said, "No, you did not see that vision with your soul or with your spirit. You saw that vision with the nous that exists between the soul and the spirit." And that's a very, very important passage in that book because that shows that when that book was written, that not only did it believe in the binary soul doctrine, it believed that you have two parts, but it also believed that there was a unity that was believed to exist between the two parts. That there was a wholeness, there was a completion, there was a actual self that existed, and there was that self. There was that mind. Nous means mind in Greek. That mind, that wholeness, that experience, that vision is what he was seeing.
+Okay. It's very, very interesting. Yes, the Gospel of Mary does talk about. I think that the passage you're talking about this was a passage. This was a book that was discovered in among the Nag Hammadi scriptures in 1945, and the passage you're talking about, Mary asked Jesus. She says, "Okay, I just saw a vision, Lord." She says, "And when I saw the vision, did I see that vision with my soul or with my spirit?" And he said, "No, you did not see that vision with your soul or with your spirit. You saw that vision with the nous that exists between the soul and the spirit." And that's a very, very important passage in that book because that shows that when that book was written, that not only did it believe in the binary soul doctrine, it believed that you have two parts, but it also believed that there was a unity that was believed to exist between the two parts. That there was a wholeness, there was a completion, there was an actual self that existed, and there was that self. There was that mind. Nous means mind in Greek. That mind, that wholeness, that experience, that vision is what he was seeing.
 
 [02:22:06] Art Bell:  
 Well, it also clearly shows that my listeners apparently do understand exactly what you're talking about.
@@ -1819,7 +1819,7 @@ Well, you know, I get the whole spectrum. There are a lot of I think that really
 So you do get some are receptive to what you're saying.
 
 [02:27:50] Peter Novak:  
-Yes, some are receptive, and some definitely are not. Some are very dyed in the wool. They have been taught what to believe, and I don't think they've ever actually consider things for themselves. They simply accepted what is they were taught by from generations past, and they've not tried to adapt that to any new information, any new data, such as we've seen in the last fifty years or so.
+Yes, some are receptive, and some definitely are not. Some are very dyed in the wool. They have been taught what to believe, and I don't think they've ever actually considered things for themselves. They simply accepted what is they were taught by from generations past, and they've not tried to adapt that to any new information, any new data, such as we've seen in the last fifty years or so.
 
 [02:28:22] Art Bell:  
 All right, Peter, what does the binary soul, the whole thing about the two, the division of the soul doctrine, tell us about American politics?
