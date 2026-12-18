@@ -182,7 +182,7 @@ Yeah.
 I don't know how you feel about that movie, but I must tell you, I believe in the concept of soulmates. Do you?
 
 [00:27:18] Jane Seymour (recording):  
-I absolutely do, and you know when we were making that movie, it was a magic that happened to everybody. It was an extraordinary movie. It only cost about $2 million to make.
+I absolutely do, and you know when we were making that movie, there was a magic that happened to everybody. It was an extraordinary movie. It only cost about $2 million to make.
 
 [00:27:28] Art Bell (recording):  
 Oh my!
@@ -203,7 +203,7 @@ And so much later. In other words, when it came out, it wasn't that big. And tod
 Ah.
 
 [00:28:49] Art Bell (recording):  
-And we were so moved by it, and were so in love that we're making the trip to the Grand Hotel, Mackinac. As a matter of fact, we're leaving in the morning on a jet plane.
+And we were so moved by it, and we're so in love that we're making the trip to the Grand Hotel, Mackinac. As a matter of fact, we're leaving in the morning on a jet plane.
 
 [00:28:59] Jane Seymour (recording):  
 So I'm so envious. You know, I was intending to go this year, and I had all the plans ready to go. And then, of course, at the last minute, I had to do a CBS movie, and of course they didn't want to wait till that Somewhere in Time weekend is over. They wanted it now.
@@ -242,7 +242,7 @@ I feel him there. I mean, he definitely inspired Dr. Quinn for me for seven year
 I would lay a wager with anybody that if Somewhere in Time were released today, it would be a smash hit, huge hit.
 
 [00:31:54] Jane Seymour (recording):  
-Well, you know, I went to Universal and I said, "Are you crazy? You're going to make some good money here." And I think they did their research and they found that they probably could. But what they wanted to do was to try and see if we could come up with a sequel. And I don't know how they can come up with a sequel. I think what they would do that would be much better would be to re-release the original and really do a campaign around it because it's never really been given the opportunity in this country of being shown as a feature.
+Well, you know what? I went to Universal and I said, "Are you crazy? You're going to make some good money here." And I think they did their research and they found that they probably could. But what they wanted to do was to try and see if we could come up with a sequel. And I don't know how they can come up with a sequel. I think what they would do that would be much better would be to re-release the original and really do a campaign around it because it's never really been given the opportunity in this country of being shown as a feature.
 
 [00:32:20] Art Bell (recording):  
 Oh, quite right. I keep telling people.
@@ -305,7 +305,7 @@ In his lifetime?
 Oh yeah, I mean they're starting this year. It's amazing. I mean the big push right now, he said, is it's a question of how much money they can raise. The more money they can raise, the sooner they can find a cure to this, because they have the scientists, they have the experiments, they have the people who are willing to be the guinea pigs, and you know they've proven it in laboratory testing with animals that it does work, and so now it's a question of doing it on human beings.
 
 [00:35:05] Art Bell (recording):  
-It's odd when I look at Christopher today. He doesn't look. He his face. He still looks like the same Christopher, and if he were to be back on his feet, I don't know that I'd see the difference.
+It's odd when I look at Christopher today. He doesn't look different. His face, he still looks like the same Christopher, and if he were to be back on his feet, I don't know that I'd see the difference.
 
 [00:35:20] Jane Seymour (recording):  
 No, I mean he looks amazing, and what's amazing about him, though, is he's just inspirational. And I had a conversation with him once about, you know, obviously no one would ever choose to have this horrible thing happen to him the way that it did. But of all the people in the world that I know, he is able now to do more with his life in a funny way than he would have done if this had never happened to him. I mean, he really is changing. He's changing history in terms of medical research, and because no one had ever considered it was possible to do anything for the spine, it was one area that they'd all given up on, and he is the one that's made that happen. He's changing the world for people who have disabilities, he's really fighting in government for rights for people, and he's become an extraordinary activist. And he really also, I think, has become an inspiration for everyone in the world. That when you think things are tough for you, you just you think about the fact that he not only is it tough for him just to survive moment by moment, but he is going out of his way with what energy he has to help other people, and it makes you realise that that really is probably the key to happiness. Is that when you can do something for someone else, it takes it away from, you know, from whatever you feel is not right about your life.
@@ -380,7 +380,7 @@ It's much harder and faster work than doing features. It's because you have to c
 That's right. I interviewed Chris Carter last night, and he said he went and started one of his own series. And when he went in, he said, "You know, I'm paying you all much too much." And when he left, he said, "I'm not paying you anywhere nearly enough."
 
 [00:41:20] Jane Seymour (recording):  
-Right. So amazing, amazing how hard the work is. We just James and I also just finished a wonderful movie that I think you and I think everyone who loved Somewhere in Time will love, and it's called Enslavement, the true life story of Fanny Kemble. And we just had a test screening for it in its very rough form on Monday, and it scored extraordinarily high. So I think there's a chance that it will be put out now as a feature film.
+Right. It's amazing, amazing how hard the work is. We just James and I also just finished a wonderful movie that I think you and I think everyone who loved Somewhere in Time will love, and it's called Enslavement, the true life story of Fanny Kemble. And we just had a test screening for it in its very rough form on Monday, and it scored extraordinarily high. So I think there's a chance that it will be put out now as a feature film.
 
 [00:41:44] Art Bell (recording):  
 I'll look for it when-
@@ -563,7 +563,7 @@ Now listen, hold on, Stuart. We're at the bottom of the hour. This is a shortene
 Stuart Wilde is here. He's written 20 books. One of them called The Quickening. So the world comes full circle, and I get to interview you, Stuart. Running with the night is what we're doing. Good morning, everybody. We'll get right back to.
 
 [01:09:21] Art Bell:  
-That horrid little story about this new flu strain, just breaking in the last few hours, is on my website as well, and you can read all about Stuart Wilde as well. We've got listings for I think the majority of his 20 books up there, so just scroll on down into the guest area, and you'll be able to hop over to `Amazon.com` and buy one or check one out or do whatever you want to do. Once again, ladies and gentlemen, Stuart Wilde, Stuart, welcome back. I'm going to take it back for a second. I just can't leave alone this gray thing. Not everybody, Stuart, has seen a gray. Now, was the gray that you saw one or several? I don't know. Were they, for example, like the photographs that we've seen from Whitley Strieber, of what or pictures of what a gray looks like? I mean, were they typical? Were they any different? Can you describe what you saw?
+That horrid little story about this new flu strain, just breaking in the last few hours, is on my website as well, and you can read all about Stuart Wilde as well. We've got listings for I think the majority of his 20 books up there, so just scroll on down into the guest area, and you'll be able to hop over to `Amazon.com` and buy one or check one out or do whatever you want to do. Once again, ladies and gentlemen, Stuart Wilde, Stuart, welcome back. I've got to take it back for a second. I just can't leave alone this gray thing. Not everybody, Stuart, has seen a gray. Now, was the gray that you saw one or several? I don't know. Were they, for example, like the photographs that we've seen from Whitley Strieber, of what or pictures of what a gray looks like? I mean, were they typical? Were they any different? Can you describe what you saw?
 
 [01:10:28] Stuart Wilde:  
 Yeah, I mean, very similar to that picture, except they were more diaphanous. You know, like you could sort of almost see through them. And on occasions, I've seen one. On occasions, I've seen several. And on occasions, I've felt them in the room, but I couldn't actually see them. So one night, I finished a recording session because I make records as well. And actually, it was in Bath, England, where your last guest Jane has a house, right?
@@ -1589,7 +1589,7 @@ Now, it's not so open there because you know first of all the talk shows there a
 What do you think would happen if this program were aired in Britain?
 
 [02:29:15] Stuart Wilde:  
-Well, I think you'd have a massive following, you know, because there's a starvation there because there are very few major major talk shows over there, and if they deal with this subject, they always deal with it in a very derogatory way. So they sort of say, look, we're going to interview this guy about psychic phenomena. He's really in that case, but he's going to entertain you for half an hour. That kind of vibe.
+Well, I think you'd have a massive following, you know, because there's a starvation there because there are very few major major talk shows over there, and if they deal with this subject, they always deal with it in a very derogatory way. So they sort of say, look, we're going to interview this guy about psychic phenomena. He's really a nutcase, but hey, he's going to entertain you for half an hour. That kind of vibe.
 
 [02:29:35] Art Bell:  
 Really?
@@ -1613,7 +1613,7 @@ Oh yeah, Art Bell.
 That's me.
 
 [02:30:35] Caller 5 (Nathan):  
-Good to talk to you. This is Nathan from Iowa.
+Good to talk to you. This is Nathan from Ottawa.
 
 [02:30:37] Art Bell:  
 Yes, Nathan.
@@ -1706,7 +1706,7 @@ First of all, I'd like to say good morning because it's almost daylight here.
 That's right.
 
 [02:38:04] Caller 6 (Megan):  
-I'm very interested in your topic tonight because I've had these kind of encounters with other entities my whole life. So, adventure, you could put it that way. I recently have started compiling these experiences into a manuscript, and I'm interested in what Stuart's advice might be in a couple of areas. First of all, I find it very difficult to record these experiences. I've seldom talked with anyone about them, and there's so many that the confronting the accumulated volume of experience is pretty overwhelming.
+I'm very interested in your topic tonight because I've had these kind of encounters with other entities my whole life. So it's been an adventure, you could put it that way. I recently have started compiling these experiences into a manuscript, and I'm interested in what Stuart's advice might be in a couple of areas. First of all, I find it very difficult to record these experiences. I've seldom talked with anyone about them, and there's so many that the confronting the accumulated volume of experience is pretty overwhelming.
 
 [02:38:52] Art Bell:  
 The other thing, formulate that into a question. In other words, how do you document them, or how do you collate them, or what?
