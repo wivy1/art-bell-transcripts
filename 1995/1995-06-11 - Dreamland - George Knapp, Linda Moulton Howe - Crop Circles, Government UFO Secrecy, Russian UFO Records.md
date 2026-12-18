@@ -388,7 +388,7 @@ You'd have all this media, different kinds of television shows. You see aliens i
 [00:34:04] Art Bell:  
 It's true. It's really true. All right, George, relax a few moments. We'll do some news here at the top of the hour and be right back. George Knapp, a journalist in Las Vegas, is our guest this evening, and there's a lot of interesting territory and your calls ahead. You're listening to Dreamland, which must mean it's Sunday. I'm Art Bell. We'll be right back.
 
-[00:34:35] Unknown Speaker 1:  
+[00:34:35] Unknown Speaker 1 (recording):  
 Talk 102.
 
 [00:35:38] Jim Metzner (recording):  
