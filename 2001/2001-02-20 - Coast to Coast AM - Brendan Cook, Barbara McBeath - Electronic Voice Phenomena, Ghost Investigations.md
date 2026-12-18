@@ -2003,10 +2003,10 @@ We do. I think it's in Tulsa, huh? Might be KTOK. I'm not sure. I'd have to chec
 Okay, I'm going to try KTOK when I get back home then. Well, thank you very much, Art.
 
 [01:50:40] Art Bell:  
-All right, and keep listening on the air. There, let's see if let's see while we're at it here, Oklahoma. Let's see Tulsa, Tulsa, Tulsa, Tulsa. Well, not finding it. All right, we'll keep looking and continue with the calls. Wildcard line, you're on the air.
+All right, and keep listening on the air there. Let's see if let's see while we're at it here, Oklahoma. Let's see Tulsa, Tulsa, Tulsa, Tulsa. Well, not finding it. All right, we'll keep looking and continue with the calls. Wildcard line, you're on the air. Hi.
 
 [01:50:59] Caller 2:  
-Hi. Hi. Good morning. It did sound like behind, by the way. Anyway, I was going to ask your guests: Have they traveled to like foreign countries and have gone through their cemeteries in different places, and or have they collaborated with anybody else in foreign countries to see if this phenomenon is true? The reason why I bring it up, I know they had that German clip, but I was just wondering: Are people picking this up in other countries in their native tongues?
+Hi. Good morning. It did sound like behind, by the way. Anyway, I was going to ask your guests: Have they traveled to like foreign countries and have gone through their cemeteries in different places, and or have they collaborated with anybody else in foreign countries to see if this phenomenon is true? The reason why I bring it up, I know they had that German clip, but I was just wondering: Are people picking this up in other countries in their native tongues?
 
 [01:51:25] Art Bell:  
 Very good question. Have you all ever traveled overseas and done this?
