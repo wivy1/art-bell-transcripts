@@ -2176,7 +2176,7 @@ Well, that's hard to predict. I mean, we certainly observed some unique properti
 [02:29:19] Art Bell:  
 Listen. Okay. All right. We're at the bottom of the hour. Hold on. This is really good stuff. Bob Lazar is my guest. But yeah, John Lear is on my mind. The test tomorrow night for Doctor Greer.
 
-[02:30:41] Ross Mitchell:  
+[02:30:41] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:21] Art Bell:  
