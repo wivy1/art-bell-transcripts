@@ -232,7 +232,7 @@ Right. I also just wanted to predict maybe the Lakers will win it in seven games
 I'm putting the Lakers in seven.
 
 [00:36:27] Caller 3 (Mark):  
-Seven games to win the seventh game by four points. I don't know, but I wanted to ask one really quick question. Are you accepting what they call snail mail still? I wanted to send you some music that reminds me of some of the really good music of the '60s.
+Seven games. They'll win the seventh game by four points. I don't know, but I wanted to ask one really quick question. Are you accepting what they call snail mail still? I wanted to send you some music that reminds me of some of the really good music of the '60s.
 
 [00:36:41] Art Bell:  
 No, not yet, sir. Oh, you know, I tell you what. What we're trying to figure out what to do, and we may route it through our Oregon office. But the more I think about that, the more I don't want to subject them to the same danger that I'm trying to avoid myself. So we just don't have it worked out yet. You know, all I can say is we live in damn dangerous times, and we don't have it figured out yet. I'm sorry.
@@ -586,7 +586,7 @@ I'll tell you something; it's an experience. I'm in the lower management. I'm th
 Okay.
 
 [00:52:45] Caller 6 (Bobo):  
-And I'm eye level management, and I want to tell you something. I've had some management experience before, but this is quite an experience.
+And I'm high-level management, and I want to tell you something. I've had some management experience before, but this is quite an experience.
 
 [00:52:55] Art Bell:  
 I'm sure it is.
@@ -1060,7 +1060,7 @@ That way. You know what? I thought maybe well, if I can go find it for them, may
 Well, let me ask you this, sir: What do you imagine in your wildest dreams that it is?
 
 [01:13:35] Caller 11 (Mark):  
-Myself, I think it's some kind of a fan on top of some building somewhere that's spinning and it's either got a bearing out of it or it's hitting something. It's probably on one of top the industrial plants, but
+Myself, I think it's some kind of a fan on top of some building somewhere that's spinning and it's either got a bearing out of it or it's hitting something. It's probably on one of the top of the industrial plants, but
 
 [01:13:54] Art Bell:  
 So you're suggesting the vibration is transmitted through the building into the earth.
@@ -1216,7 +1216,7 @@ Yeah, this was exactly when I thought back, I realized it looked exactly like a 
 Yes.
 
 [01:21:45] Caller 12:  
-I have a call, and I didn't find anything. I couldn't find anything in literature, art, literature, anywhere I looked, and I looked everywhere I could think of.
+Excuse me, I have a cold. And I didn't find anything. I couldn't find anything in literature, art, literature, anywhere I looked, and I looked everywhere I could think of.
 
 [01:21:57] Art Bell:  
 All right. Well, now you've tossed it to a bunch of millions of people, and we'll get more info and see if others have had that encounter.
@@ -1792,7 +1792,7 @@ Well, that's exactly what we did, and we were both looking, and all of a sudden,
 What was this a human creature or how much detail could you see of the?
 
 [01:55:50] Caller 18:  
-Okay, Art, we were standing probably about three feet from this being. I prefer not to say creature or monster, but I feel like this is the first time I put this story out. Actually, the person that was with me, I forced him not to tell anybody about it.
+Okay, Art, we were standing probably about three feet from this being. I prefer not to say creature or monster, but I feel like this is the first time I've put this story out. Actually, the person that was with me, I forced him not to tell anybody about it.
 
 [01:56:06] Art Bell:  
 So he saw too.
