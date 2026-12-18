@@ -68,7 +68,7 @@ And.
 Yeah, it was fun.
 
 [00:13:15] Caller 2 (Mike):  
-You've had a lot of great guests, and you guys are seems like you're coming to the same conclusions.
+You've had a lot of great guests, and you guys are- uh, seems like you're coming to the same conclusions.
 
 [00:13:23] Art Bell:  
 Yes.
@@ -98,7 +98,7 @@ I'm in my RV.
 Oh, you're in an RV. Might I suggest to you get a hold of the C. Crane Company and get one of the Wilson antennas, the Wilson cell antennas. I'm telling you, man, it's unbelievable. You know, you'll have like no lights at all, and you plug in the cell antenna to the bottom of your cell phone, you know, an external one, and it goes right up to four lights. It's unbelievable.
 
 [00:14:14] Caller 2 (Mike):  
-Yeah, I've been meaning to do that, and I guess I'm shopping around. Thanks for the, yeah.
+Yeah, I've been meaning to do that, and I guess I'm shopping around. Thanks for the- yeah.
 
 [00:14:22] Art Bell:  
 All right, I appreciate the calls. You're kind of breaking up there. Yeah, yeah, it's an amazing antenna, and it makes all the difference between being, you know, being heard and being heard really well. East of the Rockies, you're on the air. Good morning.
