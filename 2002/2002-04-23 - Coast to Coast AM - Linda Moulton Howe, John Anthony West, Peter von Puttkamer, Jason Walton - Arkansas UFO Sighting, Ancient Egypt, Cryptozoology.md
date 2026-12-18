@@ -766,7 +766,7 @@ Now, just out of general curiosity, Peter, how does a person get to be a monster
 Well, you know, it's very flattering of you to call me a monster hunter, but I, as a filmmaker, I really consider myself a hunter of monster hunters, because what we were really doing in our show was featuring people that you know have spent many, many years chasing after these elusive creatures, and there's some. There seems to be no limit to number of ways you can chase a monster, and the approaches you can take, and you know, people are coming from all walks of life doing this.
 
 [01:08:53] Art Bell:  
-Ah, so you decided? Okay, then I'll get with what seems to be a productive monster hunting group and bringing the camera along, something like that.
+Ah, so you decided? Okay, then I'll get with what seems to be a productive monster hunting group and bring the camera along, something like that.
 
 [01:09:02] Peter von Puttkamer:  
 Well, actually, I can tell you a little bit about, like, for me how this started, like how I got off on this whole tangent with monsters because my work had been in wildlife photography, wildlife filmmaking, and working with Native Americans, ethnographic films, and so on. And we got into doing a film called Sasquatch Odyssey: The Hunt for Bigfoot just two or three years ago, and we had a chance to follow the life of René Dahinden and Peter Byrne and John Green and Dr. Grover Krantz, who just passed away, and that became a profile of these men that had spent more than forty years searching for a creature, you know, that the rest of the world isn't too sure about, and that just, to me, it just opened up a whole world of amazing stories and just the determination of these people to go after something and with, you know, very little evidence, but with some very, very compelling eyewitness reports.
@@ -1857,7 +1857,7 @@ Yeah, there's some pretty nasty stories about you know finding sort of large ani
 And another thing that's very unusual and I guess a bit comical to some people is that these yowies leave these bite marks in trees, and it's because in Australia they have these beetle grubs, and there's a big debate on this. And we talked to scientists about, and they said it's black cockatoos that do this, and they rip the trees apart because they look like even canine marks on the trees. And as Dean said, this cockatoo, if it's a cockatoo, it better have a tape measure going along at six foot intervals. So it's very unusual, and I've seen examples of these bite marks that they leave behind.
 
 [02:43:23] Art Bell:  
-Huh. I'm curious if you were to get lucky enough to go out with a group, and there you are with your camera, and you actually get into the presence of one of these things. A professional as you are, do you really think you could keep the camera pointed, really stay on the job, or would you beat feet?
+Huh. I'm curious if you were to get lucky enough to go out with a group, and there you are with your camera, and you actually get into the presence of one of these things. A professional as you are, do you really think you could keep the camera pointed and really stay on the job, or would you beat feet?
 
 [02:43:49] Peter von Puttkamer:  
 Well,
