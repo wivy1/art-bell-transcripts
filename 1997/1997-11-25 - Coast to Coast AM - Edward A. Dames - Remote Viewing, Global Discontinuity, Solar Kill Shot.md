@@ -871,7 +871,7 @@ There wouldn't be a battle. In other words, we'd fight a ground war. We'd fight 
 [01:22:36] Art Bell:  
 All right, Major Ed Dames, PSI TECH's Ed Dames is my guest. When we come back, we're getting close to the discontinuity.
 
-[01:23:08] Ross Mitchell:  
+[01:23:08] Ross Mitchell (recording):  
 To talk with Art Bell from East of the Rockies, dial one eight hundred eight two zero three three. Now here again is Art Bell.
 
 [01:23:19] Art Bell:  
@@ -1249,7 +1249,7 @@ I think the precursor would. My best guess is that, and it's only a guess, is th
 [02:04:13] Art Bell:  
 All right, hold it right there. We're at the top of the hour. We'll break here, and when we come back, we'll try to get to the phone lines. My guest is PSI TECH's Major Ed Dames. One month, huh? I'm Art Bell, and this is Coast to Coast AM. Stay right where you are, don't touch that dial.
 
-[02:04:25] Ross Mitchell:  
+[02:04:25] Ross Mitchell (recording):  
 Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [02:05:43] Art Bell:  
@@ -1462,7 +1462,7 @@ Yes, or they can go to our website or mail us. Our website is `www.trv-psitech.c
 [02:25:51] Art Bell:  
 Okay, let me give out those numbers again. In the U.S., save Alaska. It's 1-800-556-0391. Canada and Alaska 1-888-878-0333. And when we come back, we're going to bear in on the lines on the phone calls. So stay right where you are. I'm Art Bell, and of course, this is Coast to Coast AM.
 
-[02:27:45] Ross Mitchell:  
+[02:27:45] Ross Mitchell (recording):  
 Taking your calls in the Kingdom of Nye from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:28:14] Art Bell:  
