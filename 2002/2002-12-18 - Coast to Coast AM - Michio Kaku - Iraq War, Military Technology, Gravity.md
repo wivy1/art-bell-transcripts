@@ -858,7 +858,7 @@ That's right. So in other words, the bedsheet is pushing on the marble, not that
 You guys always use ants, right?
 
 [01:30:05] Michio Kaku:  
-Well, that's because we think that we are the ants. Well, the ants would say that it's impossible to walk in a straight line on a crumpled sheet of paper because there are forces, invisible forces, pulling you to the left, pulling you to the right. Now we know there's no pull at all. It's just the crumpled sheet of paper that pushes the ant to the left, pushes the ant to the right. Now this crumpled sheet of paper is space. Space is invisible. That's why we can't see this force of gravity, but it's caused by the curvature of space-time. So believe it or not, the reason why you're sitting in your chair in your living room is not because gravity pulls you to the floor, but because the Earth has warped the space around you, and the space around you pushes you down to the floor. Okay.
+Well, that's because we think that we are the ants. Well, the ants would say that it's impossible to walk in a straight line on a crumpled sheet of paper because there are forces, invisible forces, pulling you to the left, pulling you to the right. Now we know there's no pull at all. It's just the crumpled sheet of paper that pushes, pushes the ant to the left, pushes the ant to the right. Now this crumpled sheet of paper is space. Space is invisible. That's why we can't see this force of gravity, but it's caused by the curvature of space-time. So believe it or not, the reason why you're sitting in your chair in your living room is not because gravity pulls you to the floor, but because the Earth has warped the space around you, and the space around you pushes you down to the floor. Okay.
 
 [01:30:51] Art Bell:  
 Are you sure about that?
@@ -972,7 +972,7 @@ Right. However, that's the trick, though. We've never seen it in the laboratory.
 Is there much evidence that there would be negative matter even in space? I suppose negative matter could be eternally traveling from one magnetic influence to another, or bouncing off them, whatever it is, it would do, right?
 
 [01:39:50] Michio Kaku:  
-Yes, conceivable. Again, no one's ever seen any, so we can't make any experiments. And negative matter, but by the way, would not fit into the so-called quark model of today. So we would have to modify the quark model. But it's a term that easily fits with the Einstein's equations.
+Yes, conceivable. Again, no one's ever seen any, so we can't make any experiments. And negative matter, but by the way, would not fit into the so-called quark model of today. So we would have to modify the quark model. But it's a term that easily fits within Einstein's equations.
 
 [01:40:07] Art Bell:  
 If negative matter were out there, let's say there was a ball of negative matter out there, and it was traveling along, would we observe anything about space or the space it was traversing that would give it away?
