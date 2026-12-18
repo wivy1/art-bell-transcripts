@@ -322,7 +322,7 @@ I was stationed at F.E. Warren Air Force Base the last few months I was in, and 
 That really is old.
 
 [00:27:51] Caller 6:  
-Yeah, quite a nice base. But as I was sitting there, must been about three in the morning. I had a Buffalo Soldier report in, and-
+Yeah, quite a nice base. But as I was sitting there, it must have been about three in the morning. I had a Buffalo Soldier report in, and-
 
 [00:28:01] Art Bell:  
 A Buffalo Soldier?
@@ -421,7 +421,7 @@ But if Jesus- does that really drive these things away, or is it just the comman
 Yeah, but before that, my husband had seen a big figure in our doorway of the bedroom. He just saw the form of it, and this was like probably a couple months before my experience. And then it went away. And then a couple nights later, he woke up and it was right in his face. And he goes, "What do you want?" And it says, "I want you." And he just laid there. He was just frozen. And then I woke up too, and he was just drenched in sweat.
 
 [00:32:51] Art Bell:  
-My God, you mean you both saw him, or you when you woke you saw him drenched in sweat, huh?
+My God, you mean you both saw him, or you when you woke up, you saw him drenched in sweat, huh?
 
 [00:32:58] Caller 7 (Anita):  
 Yeah, he was just and he was all freaked out and-
@@ -559,7 +559,7 @@ While all this was obviously going on, huh?
 Yes, and then she went around the front, unlocked it, and went in, and went back to that back door, and that door was unlocked, and no one was there, and I was looking out every window in that house to make sure that you know nobody came running out of there because it is a college town.
 
 [00:38:44] Art Bell:  
-I've got to go at that point. Thank you. This is Ghost to Ghost AM. Good morning, everybody. I'm Art Bell, and tonight we're telling only ghost stories. That's all we're doing- ghost stories. If you don't have a ghost story, don't call. And it better be a good one too. And we're only taking quality ghost photographs sent to my esteemed webmaster. If you have a ghost photograph that just won't quit- not smoke, not, you know, camera straps or anything like that- we want the real McCoy. Send it to webmaster at `artbell.com`, and we will post it tonight during the program. You can go look at them. By the way, I've got my own webcam. Remember when you were a kid? Well, wait till you see what the results are with me earlier tonight on my webcam, it says volumes about my mood. You know, I look at my own webcam picture and it scares me. I did that myself. I look at that and I go, "My God, what's in me?" You know, maybe that's a good question. What's in me? You take a look at that. Do I have my evil side? God, I look terrible, absolutely terrible. West of the Rockies, you're on the air. Hello.
+I've got to go at that point. Thank you. This is Ghost to Ghost AM. Good morning, everybody. I'm Art Bell, and tonight we're telling only ghost stories. That's all we're doing- ghost stories. If you don't have a ghost story, don't call. And it better be a good one too. And we're only taking quality ghost photographs sent to my esteemed webmaster. If you have a ghost photograph that just won't quit- not smoke, not, you know, camera straps or anything like that- we want the real McCoy. Send it to webmaster at `artbell.com`, and we will post it tonight during the program. You can go look at them. By the way, I've got my own webcam. Remember when you were a kid? Well, wait till you see what the results are with me earlier tonight on my webcam, it says volumes about my mood. You know, I look at my own webcam picture and it scares me. I did that myself. I look at that and I go, "Oh, my God, what's in me?" You know, maybe that's a good question. What's in me? You take a look at that. Do I have my evil side? God, I look terrible, absolutely terrible. West of the Rockies, you're on the air. Hello.
 
 [00:40:40] Caller 9 (Andrew):  
 Hello there.
@@ -622,7 +622,7 @@ Well, we got in there, and the whole downstairs was all marble. I think it had b
 Oh, even- yeah, even modern courtrooms are that way, and all through the South they stay that way. I mean, they're really old, as you point out, heavy wood, carved wood. You really have the feeling of old, sure.
 
 [00:43:40] Caller 9 (Andrew):  
-Oh yeah, it was beautiful, and in the downstairs there were safes. There were these enormous safes with brass and steel and iron, and they were just open, several of them. And so we filmed some footage down there, and this banging continued, and so then we, after having found out that no one was in the building, the banging persisted, and we started really getting nervous, and yet at the same time we were intrigued. We wanted to see something, almost you know, we wanted to go up and have some experience, I guess, at that age, and so we kind of sneaked up there and looked around, and there was again no one there, nothing there. The electricity was on, so we could work the lights, and we came back downstairs, and I noticed that all my papers, my script in my little folder, was not on the bench where I left it, and I was looking around for it. Maybe I left it over where the safes are or somewhere else, and so I searched for it, couldn't find it, and then went back upstairs carrying all the equipment with us, and I noticed that of all things, my camera strap was gone. Someone had actually taken the camera strap, unsnapped it off the camera, the movie camera, and it was missing.
+Oh yeah, it was beautiful, and in the downstairs there were safes. There were these enormous safes with brass and steel and iron, and they were just open, several of them. And so we filmed some footage down there, and this banging continued, and so then we, after having found out that no one was in the building, the banging persisted, and we started really getting nervous, and yet at the same time we were intrigued. We wanted to see something, almost you know, we wanted to go up and have some experience, I guess, at that age, and so we kind of sneaked up there and looked around, and there was again no one there, nothing there. The electricity was on, so we could work the lights, and we came back downstairs, and I noticed that all my papers, my script in my little folder, was not on the bench where I left it, and I was looking around for it. Maybe I left it over where the safes are or somewhere else, and so I searched for it, couldn't find it, and then went back upstairs carrying all the equipment with us, and I noticed that of all things, my camera strap was gone. Someone had actually taken the camera strap, unsnapped it off of the camera, the movie camera, and it was missing.
 
 [00:45:02] Art Bell:  
 Yes.
