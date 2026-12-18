@@ -315,7 +315,7 @@ Right, Kevin Randle, co-author of The Truth About the UFO Crash at Roswell. I'm 
 [00:18:26] Ross Mitchell:  
 Talk is cheap, so get your money's worth. We're Talk 102.
 
-[00:18:36] Ross Mitchell:  
+[00:18:36] Ross Mitchell (recording):  
 8255\. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio.
 
 [00:18:53] Art Bell:  
@@ -965,7 +965,7 @@ I think what I have seen in the among contemporary psychologists who give posses
 [01:10:49] Art Bell:  
 You know what? That might sell better than just say no. Doctor, stay right there. We'll be right back to you. You're listening to Dreamland. I'm Art Bell, North American.
 
-[01:11:00] Ross Mitchell:  
+[01:11:00] Ross Mitchell (recording):  
 727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:11:08] Art Bell:  
@@ -1067,7 +1067,7 @@ Good evening, and here's the Talk 102 forecast for Central Illinois tonight. A 3
 [01:18:24] Unknown Speaker 7:  
 This is Talk 102. Think of us as food for the mind.
 
-[01:18:45] Ross Mitchell:  
+[01:18:45] Ross Mitchell (recording):  
 From Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:19:09] Art Bell:  
