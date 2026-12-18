@@ -2417,7 +2417,7 @@ And they were having these offspring, Nephilim or nephelium.
 Yeah, we're talking the flood here. I mean, you know, God got angry, and then the flood, and then took them all out, right?
 
 [02:24:00] Caller 24:  
-Right, right. But what catches my eyes, it says they were also around thereafter. Meaning, where are they now? You know, and a lot of people actually believe that you know these offspring or maybe angels and demons are what we know as aliens. And I think that would explain a lot. You know, people who are abducted and have these horrid experiences where these aliens do terrible things to them, maybe those are demons.
+Right, right. But what catches my eye is, it says they were also around thereafter. Meaning, where are they now? You know, and a lot of people actually believe that you know these offspring or maybe angels and demons are what we know as aliens. And I think that would explain a lot. You know, people who are abducted and have these horrid experiences where these aliens do terrible things to them, maybe those are demons.
 
 [02:24:25] Art Bell:  
 I think these women are still around. Really?
