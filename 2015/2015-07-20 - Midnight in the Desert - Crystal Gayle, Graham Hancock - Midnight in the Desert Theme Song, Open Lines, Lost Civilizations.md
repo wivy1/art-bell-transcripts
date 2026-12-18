@@ -4,7 +4,7 @@
 **Guests:** Crystal Gayle, Graham Hancock  
 **Topics:** Midnight in the Desert Theme Song, Open Lines, Lost Civilizations  
 
-[00:00:00] Unknown Speaker 1:  
+[00:00:00] WTWW announcer:  
 That's "Venus," Shocking Blue on WTWW, ladies and gentlemen. The Art Bell Show debuts tonight. Coming up on WTWW. This is radio station WTWW Lebanon, Tennessee, coming to you from the United States of America.
 
 [00:02:47] Art Bell:  
