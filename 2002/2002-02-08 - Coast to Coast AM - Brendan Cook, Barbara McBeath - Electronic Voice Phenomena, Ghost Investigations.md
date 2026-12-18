@@ -2347,4 +2347,4 @@ Good night.
 Good night.
 
 [02:49:58] Art Bell:  
-That's the GIS, and their email, folks, is GIS at ghostpix. That's P-I-X, dot com. That's GIS at ghost, G-H-O-S-T-P-I-X for pix, dot com. For this week, that's about it. We'll be back on Monday. That's going to be quite a program. You don't want to miss Monday's program. For now, from the high deserts, in the dark, in the cold, I'm Art Bell. Tata.
+That's the GIS, and their email, folks, is GIS at ghostpix. That's P-I-X, dot com. That's GIS at ghost, G-H-O-S-T-P-I-X for pix, dot com. For this week, that's about it. We'll be back on Monday. That's going to be quite a program. You don't want to miss Monday's program. For now, from the High Desert, in the dark, in the cold, I'm Art Bell. Tata.
