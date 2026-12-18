@@ -575,7 +575,7 @@ All right. Look, would you be willing to answer questions from the audience?
 Yes, I would.
 
 [00:31:28] Art Bell:  
-You would. All right
+You would? All right, then.
 
 [00:31:29] Single Seven:  
 I need to get this out.
@@ -619,7 +619,7 @@ Hello.
 This is Jack in Rocklin, California.
 
 [00:33:13] Art Bell:  
-What's the question?
+Hello, Jack.
 
 [00:33:16] Caller 1 (Jack):  
 My question was, has all other avenues been exhausted in battling the MIM, or what we know as the Greys? Or does it just come down to just we got to burn them out?
@@ -1033,7 +1033,7 @@ Yeah, you know, I'm not really interested in that field. I tend not to believe i
 No, that's all right. I'll take the answers as they come. What about spiritualism or religion in your year? Does it continue? Does Christianity blossom? Does church going begin to wane? What is spiritualism like? Where you come from? When you come from?
 
 [00:53:49] Single Seven:  
-Christianity somewhat died in '38 when they found the Ark in Ethiopia. Had some sort of inscriptions on it that I don't know how to explain it. A lot of Greek mythology was turned into the Christianity type of religion.
+Christianity somewhat died in '38 when they found the Ark in Ethiopia. Had some sort of inscriptions on it that I don't know how to explain it. A lot of Greek mythology was turned into the Christianity type of religions.
 
 [00:54:17] Art Bell:  
 Wow!
@@ -1045,7 +1045,7 @@ It was dealt kind of a blow because of that. I know that there was some ancient 
 Why? Why would the finding of the Ark, wherever it would be found, diminish Christianity?
 
 [00:54:33] Single Seven:  
-Well, it was found and it had inscriptions, literal inscriptions on it that weren't like a modern day Bible, Oh, and what they could do then was trace them back to ancient myths, like the myth of Jesus was traced back to the myth of Hercules being part man, part god. Even his name, Jesus, was from the Zeus, part of his father's name.
+Well, it was found and it had inscriptions, literal inscriptions on it that weren't like a modern day Bible, a book. Oh, and what they could do then was trace them back to ancient myths, like the myth of Jesus was traced back to the myth of Hercules being part man, part god. Even his name, Jesus, was from the Zeus, part of his father's name.
 
 [00:55:12] Art Bell:  
 All right, east of the Rockies. That's a very. That was a. That was an answer that will get me a lot of mail. That's all right, though.
@@ -1063,7 +1063,7 @@ Hey, this is Kevin in Johnson, Nebraska.
 All right,
 
 [00:55:31] Caller 8 (Kevin):  
-I have a couple questions. One serious and one not so serious. Okay. One is right now in our time the big scare right now that everybody's talking about, they're in movies and stuff for asteroids and comets, and I was just wondering if in your time if we run into any problems with them. And second, my second question.
+I have a couple questions. One serious and one not so serious. Okay. One is right now in our time the big scare right now that everybody's talking about, they're in movies and stuff are asteroids and comets, and I was just wondering if in your time if we run into any problems with them. And second, my second question.
 
 [00:55:49] Art Bell:  
 Well, hold on, one at a time. Pause. Asteroids and comets are a concern. We have a lot of Earth-crossing asteroids, just big old nasty rocks out there. Should they impact the Earth, would take away a great deal of life and cause a.
@@ -1105,7 +1105,7 @@ Well, my second question is more of a pop culture question. I'm a big fan of roc
 Good question.
 
 [00:57:07] Single Seven:  
-Rock and roll? No, I'm sorry. No? No, there. I mean, I've listened to rock and roll as they play it on some of the nostalgic nets, but what we do for entertainment there is neural augmentation. It's I don't know how to explain it quite. Neural augmentation. Yes, it's like you have now is the internet. Just picture the internet. If you could take a plug, plug it into your mind, and here and communicate that way with the thoughts of others. It's very interesting for sex as well.
+Rock and roll? No, I'm sorry. No? No, there. I mean, I've listened to rock and roll as they play it on some of the nostalgic nets, but what we do for entertainment there is neuro-augmentation. It's I don't know how to explain it quite. Neural augmentation. Yes, it's like you have now is the internet. Just picture the internet. If you could take a plug, plug it into your mind, and here and communicate that way with the thoughts of others. It's very interesting for sex as well.
 
 [00:57:53] Art Bell:  
 Ah, indeed, it causes one's mind to wobble. West of the Rockies, you're-
@@ -1225,7 +1225,7 @@ I don't think it's all that different. I don't think human beings will ever chan
 So, pretty much the same.
 
 [01:03:23] Single Seven:  
-Yes, pretty much the same. Oh yes, the entertainments have changed, and morals. I don't know if they've changed all that much, to tell you the truth. Well, there are some people who say bad things about the neural augmentation, but.
+Yes, pretty much the same. Oh yes, the entertainments have changed, and morals. I don't know if they've changed all that much, to tell you the truth. Well, there are some people who say bad things about the neuro-augmentation, but.
 
 [01:03:47] Art Bell:  
 Would think in your time or any time, neural augmentation, as you know described it, would be extremely controversial because, in effect, that allows cyber sex with anybody. And
