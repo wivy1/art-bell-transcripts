@@ -255,7 +255,7 @@ And what did Dr. Levengood find?
 From my memory, and I'm really going on my memory, he did find differences in what he calls the redox ratio, which is a measurement that he uses to estimate the anine cation ratio in these plants compared with the controls that were found outside the formation. In other words, there was an effect. Now, I think he's interpreted that as being indicative of microwave radiation. But from my memory, he did find those effects in that in those plants.
 
 [00:25:44] Art Bell:  
-Well, you know, I just I don't know what to say about all this except that obviously we've turned a corner with this thing. Up until now, they've been mysterious. They've been beautiful. They've been a puzzle. Everybody's, you know, but all of a sudden you've got you turn a corner. I mean, you've got a face, and then you've got this incredible answer to Arecibo's message. Unambiguously, it's a it's turning a corner.
+Well, you know, I just I don't know what to say about all this except that obviously we've turned a corner with this thing. Up until now, they've been mysterious. They've been beautiful. They've been a puzzle. Everybody's, you know, but all of a sudden you've got- you turn a corner. I mean, you've got a face, and then you've got this incredible answer to Arecibo's message. Unambiguously, it's a it's turning a corner.
 
 [00:26:11] Colm Kelleher:  
 Yeah, I think it's definitely a new level of sophistication, and beginning with that Milk Hill formation with the 409 circles, I think that's quickly followed by the face, which in turn was quickly followed by these- the Arecibo glyph. I think yes, we have turned a corner in terms of sophistication. Prior to that, I did not see anything this summer that really raised any interest. Certainly, there was no discussion in our group on crop formations up till the appearance of the face, actually. And then we backtracked to talk about the Milk Hill formation, too.
@@ -264,7 +264,7 @@ Yeah, I think it's definitely a new level of sophistication, and beginning with 
 Any comments on the face itself, other than the technical aspects of how it might have been made? How does the face strike you?
 
 [00:27:00] Colm Kelleher:  
-Well, I've got a printout on my wall which I'm looking right at right now. I just printed it out from the Crop Circle Connector website, and to me, my interpretation is that it looks definitely human, and it looks like a almost like a teenager looking out through a very very small window. And I know there's been lots of interpretations about sure pre you know Neanderthal type features and this kind of thing, but as I'm looking at right across the room and I it's you know it's a superficial look. That's what I see. It's just a young boy just looking out a small window, with an expression that is not particularly happy.
+Well, I've got a printout on my wall which I'm looking right at right now. I just printed it out from the Crop Circle Connector website, and to me, my interpretation is that it looks definitely human, and it looks like a- almost like a teenager looking out through a very, very small window. And I know there's been lots of interpretations about sure pre you know Neanderthal type features and this kind of thing, but as I'm looking at right across the room and I it's you know it's a superficial look. That's what I see. It's just a young boy just looking out a small window, with an expression that is not particularly happy.
 
 [00:27:52] Art Bell:  
 What do you think the media ultimately is going to do? There is a warming up that's going on right now. I mean, it's been on Fox, you know, it's been on CNN.
@@ -273,7 +273,7 @@ What do you think the media ultimately is going to do? There is a warming up tha
 Yeah.
 
 [00:28:02] Art Bell:  
-So it's beginning to move from the fringes to the mainstream. Do you think it'll keep going? Do you think the night will come that soon? You know, Tom Brokaw, whoever is going to report on this.
+So it's beginning to move from the fringes to the mainstream. Do you think it'll keep going? Do you think the night will come that soon? You know, Tom Brokaw, whoever, is going to report on this?
 
 [00:32:34] Colm Kelleher:  
 I think there's a definite change in the tone of the media reporting in the last 12 months. It's pretty obvious to me. And yes, I think the trend is going to continue. I think the numbers of print articles and the number of TV coverages of the different UFO phenomena, as well as the crop formations,
