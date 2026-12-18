@@ -2528,7 +2528,7 @@ So I think you'd probably keep your camera in the right- in fact, I must say, yo
 Yes. Yeah. We had two landings. One lasted about 45 minutes, and the other one lasted probably about an hour and 15 minutes.
 
 [02:03:02] Art Bell:  
-And you tracked these on the ground as best you could as they moved all around the mountain from the tree line up to above the tree line and then down even toward the base of the mountain.
+And you tracked these on the ground as best you could as they moved all around the mountain, from the tree line up to above the tree line, and then down even toward the base of the mountain, right?
 
 [02:03:13] James Gilliland:  
 Right, exactly. One came actually over the top of the mountain, which would be impossible for any kind of a vehicle, and that's also a wilderness area. There are no vehicles allowed, not even a helicopter. No motorized vehicles can go up there, and the only way you could go up there if it was a life-and-death, like a rescue, and you have to have a note from the governor and the head of the wilderness department here.
