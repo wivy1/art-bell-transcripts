@@ -407,7 +407,7 @@ This is Maureen from San Diego.
 Mm-hmm.
 
 [00:35:59] Caller 4 (Maureen):  
-Hi again. I just like to know: Will the GIS Paranormal Global be on tomorrow night?
+Hi again. I just like to know: Will the GIS Paranormal group be on tomorrow night?
 
 [00:36:08] Art Bell:  
 Oh, the Voices from the Grave group.
