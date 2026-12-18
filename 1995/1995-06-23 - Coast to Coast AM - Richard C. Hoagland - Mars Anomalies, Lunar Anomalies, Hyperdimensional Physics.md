@@ -16,7 +16,7 @@ I'm here.
 Excellent.
 
 [00:03:49] Richard C. Hoagland:  
-Well, some static, but it went away.
+There's been some static, but it went away.
 
 [00:03:52] Art Bell:  
 Yes, it went away. First of all, wonderful to have you back on the program.
@@ -40,7 +40,7 @@ Last year, just about a year ago, a little over a year ago, we did a presentatio
 Right.
 
 [00:04:11] Richard C. Hoagland:  
-I did not go to Ohio State, but I wanted to get that in. But more important, it was the home, Art, of the first private SETI project, search for extraterrestrial intelligence. There's a radio astronomer there who's been running basically in a cow pasture now turning into a golf course, a radio antenna listening out up into the dark for radio signals from somebody who might be out there, and he's been doing it very quietly with a small amount of funds for almost thirty years. So it was fitting that last year we made our first presentation on our expanding investigation of the moon and possible artifacts there at Ohio State.
+I did not go to Ohio State, but I wanted to get that in. But more important, it was the home, Art, of the first private SETI project, the search for extraterrestrial intelligence. There's a radio astronomer there who's been running basically in a cow pasture now turning into a golf course, a radio antenna listening out up into the dark for radio signals from somebody who might be out there, and he's been doing it very quietly with a small amount of funds for almost thirty years. So it was fitting that last year we made our first presentation on our expanding investigation of the moon and possible artifacts there at Ohio State.
 
 [00:04:51] Art Bell:  
 Well, I should say so, and my recollection is the greeting was great. I
@@ -3389,7 +3389,7 @@ That's a long and complex answer that I would have to give because when you begi
 All right. Well, I I do want to go this way. Now you've got the Clementine stuff. You've got more proof. It seems to me you've got so much proof. It's beginning to get to be ridiculous for anybody to sit down and look at it all and not believe.
 
 [03:01:18] Richard C. Hoagland:  
-Let me let me take you the next step.
+Let me let me tell you the next step.
 
 [03:01:18] Art Bell:  
 Yeah. How do you get it out? Where
