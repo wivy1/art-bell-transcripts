@@ -791,7 +791,7 @@ The ending of the cycle. You know, I wish I didn't believe that. Somehow, I worr
 
 Robert, stand by. We're breaking here at the top of the hour. Robert Morning Sky, a Native American of the Hopi Nation, is our guest, and we are honored to have him, as we are you. This from the High Desert is Dreamland.
 
-[01:40:30] Ross Mitchell:  
+[01:40:30] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:40:54] Art Bell:  
