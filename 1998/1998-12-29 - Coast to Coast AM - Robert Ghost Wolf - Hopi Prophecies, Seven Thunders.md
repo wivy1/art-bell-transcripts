@@ -17,7 +17,7 @@ An Oregon man who lost his boots in deep mud while running away from the police 
 All right, this is in and kind of interesting. I have no idea what it means, but I do know Matt Drudge. He's a nice guy. I've had him on the show, I think, once. And I just got a message from Dave in San Jose who says, "Now I don't know if you've heard about this yet, but Drudge has said on WABC where he has a show, he will break the biggest story ever, which is big for Drudge. In two weeks, he says it will shake up the whole world. He's on record as saying it has nothing to do with politics. Used phrases like, quote, "After the dust settles, we will assess the impact." End quote. End quote. Shake up the whole world. End quote. Gotta make you wonder what Matt Drudge has. Maybe I should be making a call. What's got Matt? What do you have out there, Matt? You might give me a call and let me know, or I'll get on the phone and call you. That certainly is intriguing. The biggest story ever broken that has nothing to do with politics. After the dust settles. What do you think he could mean? All right. Anyway, to the phones. West of the Rockies, you're on the air. Hi. Going once. Going twice. Gone. East of the Rockies, you're on the air. Good morning.
 
 [00:12:16] Caller 1:  
-Hey, Mister Bell, thought you'd come to New York.
+Hey, Mister Bell, I thought you'd come to New York.
 
 [00:12:18] Art Bell:  
 Ha ha ha.
@@ -47,7 +47,7 @@ Well, you said that you might.
 I said I might, and I might. You never know. I might. I might do anything. But what I will do is, I'll come to New York.
 
 [00:12:46] Caller 1:  
-Cool. You know your prediction show you're gonna have.
+Cool. Do you know your prediction show you're gonna have?
 
 [00:12:48] Art Bell:  
 Yes.
@@ -119,7 +119,7 @@ That's difficult.
 Yeah, you know, out in the woods with the rocks and the sticks and stuff. I don't think so.
 
 [00:13:45] Caller 2:  
-You know, I grew up with one. I was thinking, you need some really, really narrow feet. Got to go.
+No, I grew up with one. I was thinking, you need some really, really narrow feet. Got to go.
 
 [00:13:51] Art Bell:  
 All right, you take care. I know. I was thinking the same thing. How would you? I guess if you wrapped and wrapped and wrapped and still though, it's going to tear right away. Wasn't the brightest move. And it must have been it must have made quite a- Too bad police when they actually whipped the door open, presuming they did, didn't get a picture of that. Would have been a good picture. East of the Rockies, you're on the air. Good morning.
@@ -155,7 +155,7 @@ It's four degrees, Art. It's freezing over here, buddy.
 You can have it. It's 40 degrees here.
 
 [00:14:37] Caller 3 (David):  
-I'll airmail you- or I'll airmail it to you. How's that? Hey, I got a couple things for you today. It's been a while since I called you. First of all, I think we should do that Satan hotline again. The one you did with the Antichrist hotline. It's been a while since you've done that.
+I'll email you- or I'll airmail it to you. How's that? Hey, I got a couple things for you today. It's been a while since I called you. First of all, I think we should do that Satan hotline again. The one you did with the Antichrist hotline. It's been a while since you've done that.
 
 [00:14:53] Art Bell:  
 You're quite correct, and I have it planned for the new year. We will, of course, do an Antichrist line.
@@ -179,7 +179,7 @@ We better watch out though because their forces might gang up against Art Bell f
 Hey, listen, they've been ganging up on us for a long time now.
 
 [00:15:25] Caller 3 (David):  
-A couple other things I'm going to let I'll let you go talk to other people. That guy calls about Curtis Sliwa. I'm getting sick of that guy. I hope you run Curtis Sliwa off the radio so we can listen to you everywhere and this guy won't call you anymore and bother you with that kind of stuff.
+Hey, a couple other things. I'm going to let- I'll let you go and talk to other people. That guy calls about Curtis Sliwa. I'm getting sick of that guy. I hope you run Curtis Sliwa off the radio so we can listen to you everywhere and this guy won't call you anymore and bother you with that kind of stuff.
 
 [00:15:36] Art Bell:  
 Well, Curtis apparently now. Of course, I don't hear WABC.
@@ -194,7 +194,7 @@ But my- the indicators are that Curtis has dedicated his life to me, and talking
 I hear you, buddy. Hey, you have a happy new year, and wish Ramona the same, and many good luck in the future.
 
 [00:16:06] Art Bell:  
-All right, take care, and by the way, oh yes, I put a photograph-I think a great photograph-during the holidays, we went down and visited Ramona's mom in California, and when I was there, I snagged a photograph of Ramona in her twenties, and last night I put it up on the website. So, if you want to see something, I think it's a very pretty picture. Myself, it's up on the website right now at `www.artbell` - that's A-R-T-B-E-L-L - dot com. And it is kind of an interesting picture of her in her twenties. And so there you have it, Ramona in her twenties on the website. West of the Rockies, you're on the air. Hi.
+All right, take care, and by the way, oh yes, I put a photograph-I think a great photograph-during the holidays, we went down and visited Ramona's mom in California, and when I was there, I snagged a photograph of Ramona in her twenties, and last night I put it up on the website. So, if you want to see something, I think it's a very pretty picture of myself. It's up on the website right now at `www.artbell` - that's A-R-T-B-E-L-L - dot com. And it is kind of an interesting picture of her in her twenties. And so there you have it, Ramona in her twenties on the website. West of the Rockies, you're on the air. Hi.
 
 [00:16:52] Caller 4 (Sulaiman):  
 Yeah, how are you doing? This is Sulaiman, Art, calling from Richmond, California, listening to you on 560 AM KSFO.
@@ -545,7 +545,7 @@ Yeah.
 Coming after me all the time.
 
 [00:37:56] Caller 10 (Alan):  
-Okay. My name is Alan. Out of the New York area, I guess I listen to you on 77 WABC.
+Okay. My name is Alan. I'm out of the New York area, I guess I listen to you on 77 WABC.
 
 [00:38:01] Art Bell:  
 And you're calling on a digital cellular phone.
@@ -758,7 +758,7 @@ Oh, I know.
 And we're dealing with the breaking up of families. We're dealing with the hopelessness and the malaise in children. We're seeing all of this in the world. We're seeing a situation where we go, yes, the waters are polluted. We have a problem, but industry has to go on. This is part of what we're talking about with the corruption. You see, it can be very subtle, or it can be very poignant and very blatant.
 
 [00:59:41] Art Bell:  
-The stories about our environment just go on and on and on and on. I literally stack them up here. On any given night, I could just yank one out and read it. But every day now, I'm getting more and more stories about condition of our environment and animals that are beginning to die, just plain die, and
+The stories about our environment just go on and on and on and on. I literally stack them up here. On any given night, I could just yank one out and read it. But every day now, I'm getting more and more stories about the condition of our environment and animals that are beginning to die, just plain die, and
 
 [01:00:06] Robert Ghost Wolf:  
 In large numbers.
@@ -835,7 +835,7 @@ They absolutely do. And before we go into this, because you and I are famous for
 All right,
 
 [01:12:46] Robert Ghost Wolf:  
-And we're putting out a newsletter so that because there's so much that the only way we could approach it was by putting a newsletter out every month and put up updates on everything that's happening, based on the prophecies and on scientific evidence that the prophecies are occurring. And we have an 800 line, 800-905-8367. That's 800-905-8367. If people are in Canada, they can call us in Washington at 509-465-1606.
+And we're putting out a newsletter so that because there's so much that the only way we could approach it was by putting a newsletter out every month to put up updates on everything that's happening, based on the prophecies and on scientific evidence that the prophecies are occurring. And we have an 800 line, 800-905-8367. That's 800-905-8367. If people are in Canada, they can call us in Washington at 509-465-1606.
 
 [01:13:17] Art Bell:  
 What's the name of the newsletter?
@@ -987,7 +987,7 @@ Well, they call it a comet. They also called it Mars because it had a reddish co
 All right. On that note and that tease, we've got the photographs on the website right now. You can go to Robert's website, of course, through ours, or see the photos on our website as well. So you might as well head up that way and take a look.
 
 [01:29:03] Art Bell:  
-I'm going to do something a little different right now. Before we go back to Robert Ghost Wolf, and when I say different, you know me, my affiliate, one of my affiliates, I guess I had to say, in Arizona, is KAAA, 1230 AM, and they're in Kingman, Arizona. Is that right? This is my board operator there, huh?
+I'm going to do something a little different right now. Before we go back to Robert Ghost Wolf, and when I say different, you know me, my affiliate, my affiliate, one of my affiliates, I guess I had to say, in Arizona, is KAAA, 1230 AM, and they're in Kingman, Arizona. Is that right? This is my board operator there, huh?
 
 [01:29:30] Caller 12 (Dan):  
 Hi, yeah.
@@ -1059,7 +1059,7 @@ Yeah, it was one of these deals. Anyway, I mean, you know, you got something goo
 So this is how you met this young lady.
 
 [01:34:26] Caller 12 (Dan):  
-Yeah, yeah, we met and we just, you know, became friends and got to be better friends and better friends and better friends, and now we're at the point where I'm calling you because I want to ask her something.
+Yeah, yeah, we met and we just, you know, became friends and got to be better friends and better friends and better friends, and now we're at the point where I'm calling you because I wanted to ask her something.
 
 [01:34:38] Art Bell:  
 All right, are you really certain you wish to do this on national radio?
