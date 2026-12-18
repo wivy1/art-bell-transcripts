@@ -165,7 +165,7 @@ Thank you.
 [00:18:25] Art Bell:  
 Take care. That is really really interesting. You know, I could sense I had a hardcore person of faith here, and isn't it interesting to listen to his answer? Did you listen very carefully? I mean, on the one hand, until he hears differently, everything in Genesis is an absolute fact, right? But you know, if the scientists come along and prove it's not a fact, then he would convert what he believes very quickly and easily, and he would say to himself, "Well, it just means we haven't read it and interpreted the whole thing correctly." And maybe that's how those of great religious faith will get by all of this, and maybe we'll get by all of this. I'm Art Bell. From the high desert, Pahrump, Nevada. This is Coast to Coast AM.
 
-[00:19:27] Ross Mitchell:  
+[00:19:27] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:20:32] Art Bell:  
@@ -936,7 +936,7 @@ I can duck that one real easy.
 [00:59:39] Art Bell:  
 Yeah, I hear that, doctor. Hold on, we're at the bottom of the hour, and we'll be right back. I think that's my definition of consciousness. What's yours?
 
-[00:59:59] Ross Mitchell:  
+[00:59:59] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:01:04] Art Bell:  
@@ -1458,7 +1458,7 @@ It would depend on the legal circumstances and on the conditions. Obviously, the
 [01:39:12] Art Bell:  
 Doctor, this is fascinating. We're at the bottom of the hour. We'll pick this up right on the other side. All right. Okay. Stay right there. I'm already thinking of him in a sort of a detached way. I'm Art Bell. This is Coast to Coast AM, and you can tell he is absolutely serious. Would you do it, coming back a thousand years in the future?
 
-[01:39:54] Ross Mitchell:  
+[01:39:54] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:40:30] Art Bell:  
@@ -1776,7 +1776,7 @@ That sounds great.
 [01:59:46] Art Bell:  
 Good. Stay right where you are. Dr. Ralph Merkle is my guest. I'm Art Bell. This is Coast to Coast AM.
 
-[01:59:58] Ross Mitchell:  
+[01:59:58] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:01:10] Art Bell:  
@@ -2025,7 +2025,7 @@ But okay, just an anecdote for your interest. I have my wife and I have two kids
 [02:17:30] Art Bell:  
 All right, sir, I appreciate the info. It's another show, and we've done lots of shows on that subject, and we will do others. But to imagine that anybody who's a believer in reincarnation would be involved in cryogenics is a real surprise. I'm sorry, cryonics. It's a real surprise to me. I would not have imagined they would consider it because they would, as you pointed out, imagine it would mess up the process. I would think we'll talk more about that in a moment. I'm Art Bell, Dr. Ralph Merkle is my guest. Nanotechnology, cryogenics-that's what we're talking about.
 
-[02:18:19] Ross Mitchell:  
+[02:18:19] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:19:37] Art Bell:  
