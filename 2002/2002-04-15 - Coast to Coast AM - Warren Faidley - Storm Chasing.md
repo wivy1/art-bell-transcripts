@@ -935,7 +935,7 @@ Giant power poles toppling over on apartment buildings. They had to evacuate apa
 Oh my gosh.
 
 [00:49:53] Caller 16 (Bill):  
-Because the bouncing.
+Because of the bouncing.
 
 [00:49:56] Art Bell:  
 Approximately about what time did it come through, sir?
@@ -1451,7 +1451,7 @@ Correct. Straight line winds are just one direction.
 Yeah.
 
 [01:46:44] Warren Faidley:  
-In other words, when, for example, when the air falls from a thunderstorm and hits the ground, it moves out laterally in one direction. With a tornado, you have circulation, so the damage would be in a different type of pattern. And whether our researchers or the people that go out and do damage surveys will look for this, they'll go and look weather data and see which way the wind was blowing and see if the if the damage relates to that. Of course, today there was no question; it was straight line winds.
+In other words, when, for example, when the air falls from a thunderstorm and hits the ground, it moves out laterally in one direction. With a tornado, you have circulation, so the damage would be in a different type of pattern. The weather researchers or the people that go out and do damage surveys will look for this, they'll go and look at the weather data and see which way the wind was blowing and see if the if the damage relates to that. Of course, today there was no question; it was straight line winds.
 
 [01:47:13] Art Bell:  
 All right. In the desert, we have these things called dust devils, and they always they look for all the world like miniature tornadoes. Now, what is the difference in the physics, if there is a difference, between a dust devil and a tornado that's formed as a result of a or you know comes from is mothered from a thunderstorm?
@@ -2075,7 +2075,7 @@ Well, I used to sleep in the vehicle, but fortunately, I don't do that anymore. 
 You have a crew that goes with you, or
 
 [02:47:59] Warren Faidley:  
-I have a volunteer crew. As a matter of fact, a lot of them live right there in Las Vegas. One of them lives up in my lead partner, and chasing lives up. Him and his wife live up in Ely.
+I have a volunteer chase crew. As a matter of fact, a lot of them live right there in Las Vegas. One of them lives up in my lead partner, and chasing lives up. Him and his wife live up in Ely.
 
 [02:48:11] Art Bell:  
 Ah, you've got a wonderful URL. I mean, it's a wonderful URL, and I understand somebody tried to hijack this from you recently. `stormchaser.com`. That's a hot URL.
@@ -2291,7 +2291,7 @@ You're much safer doing that. You're more you're much safer to be seeking shelte
 All right, I appreciate that information. I'll remember it too. First time caller line, you're on the air with Warren Faidley. Hi.
 
 [03:13:04] Caller 18:  
-Good evening, sir. Good morning. Actually, it'd be now. I'm here, not I was. Warren, I got a first time experience and a question for you. It was an evening many years back, driving from the Colorado River from Lake Havasu City down to Parker, and my dad and I decided to do a little storm chasing of our own. And we were driving through a monsoon storm that had been you know building up all day long, and was dissipating pretty good, we started following it, and it was heading you know along the river, and as we were going through it, my dad decided you know we better remove the coax off our two meter antenna, our radio off the pickup truck we were driving there.
+Good evening, sir. Good morning. Actually, it'd be now here in Iowa. Warren, I got a first time experience and a question for you. It was an evening many years back, driving from the Colorado River from Lake Havasu City down to Parker, and my dad and I decided to do a little storm chasing of our own. And we were driving through a monsoon storm that had been you know building up all day long, and was dissipating pretty good, we started following it, and it was heading you know along the river, and as we were going through it, my dad decided you know we better remove the coax off our two meter antenna, our radio off the pickup truck we were driving there.
 
 [03:13:44] Art Bell:  
 That's a that's a ham antenna, folks.
