@@ -312,7 +312,7 @@ Okay, thank you much.
 [00:18:11] Art Bell:  
 Right, Kevin Randle, co-author of The Truth About the UFO Crash at Roswell. I'm Art Bell. This is Dreamland. We'll be right back.
 
-[00:18:26] Ross Mitchell (recording):  
+[00:18:26] WTAZ station ID (recording):  
 Talk is cheap, so get your money's worth. We're Talk 102.
 
 [00:18:36] Ross Mitchell (recording):  
