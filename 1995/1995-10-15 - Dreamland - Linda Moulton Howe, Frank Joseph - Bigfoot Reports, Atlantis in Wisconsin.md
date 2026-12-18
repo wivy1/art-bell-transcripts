@@ -193,7 +193,7 @@ And he's different than Cayce in that he doesn't. He's not a trance medium to th
 [00:27:16] Art Bell:  
 All right, hold tight for just a second, Frank, and we'll be right back to you. I want to read this to my Dreamland audience because I believe I owe it to you. Gordon Michael Scallion was on my program, and I find, I of course invited him back, and I spoke with his office last week, and I got a fax from Gordon Michael Scallion, and I find it very chilling. I would like to simply read it to you, as it is, and you can make of it what you want. It's short. "Dear Art. As you might imagine, with all that's going on in the quote ring, end quote, I've been swamped. I did want to get back to you, and thank you for the offer to be on Coast to Coast again. At the present time, my guidance tells me wait. I realize how difficult it is with so much going on and so many people wanting to know what's next. However, following my guidance is what allows me to receive prophetic information, and I must trust my inner source. I have no new information to share at this time, and my prophecies for 1995 continue to stand as presented in the January issue of ECR and your program. Should I receive any updates that could save lives, I will notify all media sources who can reach those in areas that may be affected. Which, of course, would include your program. Blessings, Gordon Michael Scallion." In a moment,
 
-[00:28:59] Ross Mitchell:  
+[00:28:59] Ross Mitchell (recording):  
 Ben Nine Five in the 702 area code. Now again, here's Art Bell.
 
 [00:29:04] Art Bell:  
