@@ -924,7 +924,7 @@ Let's talk about code breaking after the hour.
 [01:26:31] Art Bell:  
 All right, good. That's the way to do a tease. Code breaking after the hour. The NSA, the no such agency, folks. I just, I don't know. Humor doesn't seem like the right word. Alerted, horrified, and many other words that I probably ought not use. All right, everybody. We'll take a break from the high desert, the high green desert. This is Coast to Coast AM, raging through the night this night with Russell Targ.
 
-[01:28:17] Ross Mitchell:  
+[01:28:17] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:58] Art Bell:  
