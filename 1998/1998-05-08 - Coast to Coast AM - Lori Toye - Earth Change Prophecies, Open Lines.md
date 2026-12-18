@@ -280,7 +280,7 @@ Uh-huh.
 [00:21:53] Art Bell:  
 And I know Gordon quite well, and I know Gordon is absolutely the real McCoy. I believe you to be as well. That's why I have had you back several times on the program. Hold on, we're at the bottom of the hour. We'll be right back. Lori Toye is my guest. Lori Toye is a prophet, and we will discuss some of what her map looks like when we get back. When you put it together with Gordon's, it really should scare the hell out of you.
 
-[00:23:26] Ross Mitchell:  
+[00:23:26] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:23:43] Art Bell:  
