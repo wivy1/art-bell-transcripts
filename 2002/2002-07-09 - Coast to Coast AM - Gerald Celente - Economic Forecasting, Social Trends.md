@@ -862,7 +862,7 @@ In the sense that stocks are still trading about 40 times P/E ratio when you kno
 Right.
 
 [01:06:49] Gerald Celente:  
-They're still way overvalued. You know, I remember these ads that they used to run when the market started unraveling. I don't want to mention the firm, but it's one of the big ones, and the guy would come out, you know, and they'd be like a town hall kind of meeting setting, and he would say, "Just relax, don't panic. Yeah, you know, the stocks will bounce back." Yeah, and it's a joke.
+They're still way overvalued. You know, I remember these ads that they used to run when the market started unraveling. I don't want to mention the firm, but it's one of the big ones, and the guy would come out, you know, and there'd be like a town hall kind of meeting setting, and he would say, "Just relax, don't panic. Yeah, you know, the stocks will bounce back." Yeah, and it's a joke.
 
 [01:07:17] Art Bell:  
 Well, that's what most brokers are saying to you know their customers.
