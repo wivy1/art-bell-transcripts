@@ -808,7 +808,7 @@ Absolutely, absolutely.
 [01:03:20] Art Bell:  
 Yeah, sure. Elton, hold on. We'll be right back to you. It's bottom of the hour break. Remember to order a copy of this or any other Dreamland program. Boy, I'll bet you'd like a copy of this one, wouldn't you? Call 1-800-917-4278 newsletter. Also at that number 1-800-917-4278. We'll be right back. changing.
 
-[01:03:55] Unknown Speaker 3:  
+[01:03:55] Unknown Speaker 3 (recording):  
 You're right where you should be. Talk 102.
 
 [01:04:01] Art Bell:  
@@ -1137,7 +1137,7 @@ And that would be the human mind.
 [01:24:08] Art Bell:  
 All right, that's a good hook. The human mind coming up next with Elton Elliott. Nanotechnology. If you want to send us a fax, it's area code seven zero two seven two seven eight four nine nine. Coming up shortly. Your calls. This is Dreamland.
 
-[01:24:35] Ross Mitchell:  
+[01:24:35] Ross Mitchell (recording):  
 Hot talk, Talk 102.
 
 [01:24:51] Unknown Speaker 4:  
