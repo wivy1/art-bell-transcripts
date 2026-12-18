@@ -934,7 +934,7 @@ It might not be, but there is a public discussion going on. So, if someone had a
 I guess you can. And then Jim, I get these questions on a computer as we go along with the program. Jim in Sandy, Utah, says somewhat flippantly, "When I daydream, a blue collar gets into trouble. When your guest daydreams, he gets paid big bucks. Have we actually gained anything from his or any other scientist's daydreaming?"
 
 [02:03:49] Sean Carroll:  
-I think the bucks are perhaps not as big as he's mentioning that they are. No one ever goes into theoretical cosmology and particle physics for the money. Let's put it that way. It's a lot of work. There's a lot of people who want to do this for a living who don't get to. And but but he raises a serious question. You know, what good is it? Is it is it worth the money that we put into it?
+I think the bucks are perhaps not as big as he's imagining that they are. No one ever goes into theoretical cosmology and particle physics for the money. Let's put it that way. It's a lot of work. There's a lot of people who want to do this for a living who don't get to. And but but he raises a serious question. You know, what good is it? Is it is it worth the money that we put into it?
 
 [02:04:14] Art Bell:  
 Yes.
@@ -1174,7 +1174,7 @@ So we took the reflector. Sorry, if we took the reflector out far enough, would 
 No, no, because the light that was emitted when those dinosaurs were there is moving away, and we can't ever catch up to it.
 
 [02:37:07] Art Bell:  
-That's right. It's far gone. So we would have to travel faster than light, and I suppose we could travel faster than light and get out to a point where, of course, would be too far away to look back. But if you could, yes, then you would see the dinosaurs. But that would require faster than light travel, which I guess
+That's right. It's far gone. So we would have to travel faster than light, and I suppose we could travel faster than light and get out to a point where, of course, it would be too far away to look back. But if you could, yes, then you would see the dinosaurs. But that would require faster than light travel, which I guess
 
 [02:37:26] Sean Carroll:  
 That's right. So if you had a wormhole lying around, you could do it, but I don't know of any such wormholes. So,
