@@ -716,7 +716,7 @@ Yeah, and it shot at a high shutter setting, which is unique in filming these th
 So you saw this in the yeah. You saw it in the viewfinder. Now, if you'd seen it in the finished video and had not noticed it in the viewfinder, you probably would have dismissed it, huh?
 
 [00:55:23] Jose Escamilla:  
-Yes. As a matter of fact, at first I said, "Well, yes, just insects." You know, until I slowed the action down and I saw an insect pass by, then I saw a bird pass by, and then saw one of these things pass by, and I go, wait a minute, that's not an insect; it's something else. And from there on, I started investigating, and I did camera tests to make sure I wasn't, you know, fooling myself before I released anything to the public. And sure enough, it's gotten us to where we are today. We've come up with some incredible footage that exists all over the world. These things are all over.
+Yes. As a matter of fact, at first I said, "Well, yes, just insects." You know, until I slowed the action down and I saw an insect pass by, then I saw a bird pass by, and then I saw one of these things pass by, and I go, wait a minute, that's not an insect; it's something else. And from there on, I started investigating, and I did camera tests to make sure I wasn't, you know, fooling myself before I released anything to the public. And sure enough, it's gotten us to where we are today. We've come up with some incredible footage that exists all over the world. These things are all over.
 
 [00:55:52] Art Bell:  
 I think that you have incontrovertible proof that they are there,
@@ -836,7 +836,7 @@ So far, we've encountered three.
 Three different kind of-
 
 [01:01:59] Jose Escamilla:  
-Three different styles. The ones that you're seeing on that, you know, the four pictures. Yeah, those are the typical rods that have the undulatory wave membranes along both sides of the torso.
+Three different styles. The ones that you're seeing on that, you know, the four pictures there, those are the typical rods that have the undulatory wave membranes along both sides of the torso.
 
 [01:02:09] Art Bell:  
 All right, hold it right there. He's right. Take a look at this. You'll see it on both sides of the torso, and you'll see how it moves, not why it moves, but definitely how it moves. These are creatures living among us right now. Go to my website, and you will believe. I'm Art Bell.
