@@ -1740,7 +1740,7 @@ No, it wasn't. The word I used was.
 No, well, maybe you shouldn't.
 
 [02:18:54] Michael Glickman:  
-No, I don't use it. I mean, it's a nonsense. I've known Simeon for many years, and in fact, Simeon has approached me and thanked me for being the person whose lecture brought him into the study of crop circles. And I have to say that I am deeply ashamed of it because he's trivialized, reduced, perverted the subject, the study of the subject. I mean, there is absolutely not an ounce of support for his nonsensical hypothesis,
+No, I don't use it. I mean, it's a nonsense. I've known Simeon for many years, and in fact, Simeon has approached me and thanked me for being the person whose lecture brought him into the study of crop circles. And I have to say that I am deeply ashamed of it because he's trivialized, traduced, perverted the subject, the study of the subject. I mean, there is absolutely not an ounce of support for his nonsensical hypothesis,
 
 [02:19:35] Art Bell:  
 Doctor Hein.
