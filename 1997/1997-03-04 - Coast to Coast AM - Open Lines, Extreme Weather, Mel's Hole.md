@@ -286,7 +286,7 @@ Yeah. I was thinking if you knew anybody that would trade like the meteor for li
 [00:19:23] Art Bell:  
 You want a Tickle Me Elmo? Yeah, that seems like that seems like a very cheap trade to me, sir. You're selling out cheap. I mean, NASA says if we find the big green meteorite, you get $5,000, and you could tickle yourself to death for five grand. So, I don't know. You decide. Tickle Me Elmo doll. From the high desert, this is CBC.
 
-[00:19:57] Unknown Speaker 2:  
+[00:19:57] Unknown Speaker 2 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:20:14] Ross Mitchell (recording):  
@@ -1268,7 +1268,7 @@ Yes, but the organization that that pulled the stats
 [01:00:00] Art Bell:  
 Yeah. Okay. I've already got you. I've got a a question for you, sir. Sure. Yes. And I'll let you consider it during the break if you can hold on. And that is, not so much arguing about the increase in drug use, but the why of it. Why people are driven today more than ever to use drugs. Think about that. We'll be right back to you. This is CBC.
 
-[01:00:32] Unknown Speaker 5:  
+[01:00:32] Unknown Speaker 5 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:00:44] Art Bell (recording):  
@@ -2047,7 +2047,7 @@ Order.
 [01:44:47] Art Bell:  
 Yes, I'm going to be part of the ruling class. Thank you. Oh my God. We'll be right back. This is CBC.
 
-[01:45:05] Unknown Speaker 7:  
+[01:45:05] Unknown Speaker 7 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:45:16] Ross Mitchell (recording):  
@@ -3262,7 +3262,7 @@ Please send me a copy of that. I think it's because there's so many cat lovers a
 [02:26:44] Art Bell:  
 That's true. Thank you very much for the call. And my cat Comet, by the way, Comet Report, is doing so well. Comet now spends 80% of his time out with the rest of us, as opposed to being under the bed, it used to be the other way around. You would only come out when people went to sleep. Now, Comet comes out and is becoming a social cat. I mean, not completely social, mind you. He has yet to intentionally come up and rub up against me, but that day is coming. That day is coming, and I can pick him up and I can cuddle him. It's a really weird thing. I can pick Comet up and cuddle him, but he doesn't like sitting on laps. But boy, if you cuddle him, he'll start to purr. Ooh, Comet is my wild cat, and when I say wild, we're talking 10 on a scale of 10. This cat was get me near a human, and I'm going to bite him and scratch him and die if I have to stay, you know, that kind of wild. So that's a long way. We've come a long way. It's been about what nine or ten months. Breaking here at the bottom of the hour. I'm your trilateral guy at CBC.
 
-[02:28:18] Unknown Speaker 9:  
+[02:28:18] Unknown Speaker 9 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:28:53] Ross Mitchell:  
@@ -4742,7 +4742,7 @@ But I've seen a drawing of it, and it looks sort of like the down you'd see on a
 [03:08:34] Art Bell:  
 Interesting. All right. Well, listen. I got a break at the bottom of the hour. Thank you very much. Take care. Just for everybody in Ohio. You people be careful out there. It's dangerous.
 
-[03:09:27] Unknown Speaker 13:  
+[03:09:27] Unknown Speaker 13 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:10:08] Ross Mitchell:  
