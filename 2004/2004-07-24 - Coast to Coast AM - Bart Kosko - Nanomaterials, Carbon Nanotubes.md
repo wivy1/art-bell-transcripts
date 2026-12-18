@@ -716,7 +716,7 @@ Not a chance. If he's willing to amend the Constitution to oppose gay marriage, 
 Well, I think he's willing to say he would amend the Constitution. I don't know of anybody who realistically believes that's actually going to occur.
 
 [01:20:38] Bart Kosko:  
-No, it got shot down the Senate, but they gave it a good faith try. The numbers didn't work out, and they knew that in advance.
+No, it got shot down in the Senate, but they gave it a good faith try. The numbers didn't work out, and they knew that in advance.
 
 [01:20:43] Art Bell:  
 Well, that's right. They knew damn well it wouldn't work out. So he's willing to say it, and that's sort of you know just I don't know cheering on the faithful a little, I guess. He sort of knew it wouldn't happen, so but he had to make the attempt.
@@ -1262,7 +1262,7 @@ That is it. There's absolutely no evidence, Art. I stress these two words: no ev
 And yet, one of your questions further down is, "What is the evidence for religious heaven?" If I were an attorney, I'd say, Judge, already asked and answered. Or is it?
 
 [02:15:31] Bart Kosko:  
-That's a good question. I mean, even the asking of that question is problematic. Alleged to be the soul, the kind of information compression algorithm you need to transition. We see, we don't see that, and all sorts of problems about the nature of a of material pleasure and an immaterial with an immaterial soul in that world. But no, there's no evidence of it. Certainly not up in the sky, whatever that would mean on this spherical planet. And I think, Art-
+That's a good question. I mean, even the asking of that question is problematic. It's alleged to be the soul, the kind of information compression algorithm you need to transition. We see, we don't see that, and all sorts of problems about the nature of a of material pleasure and an immaterial with an immaterial soul in that world. But no, there's no evidence of it. Certainly not up in the sky, whatever that would mean on this spherical planet. And I think, Art-
 
 [02:16:00] Art Bell:  
 Do you see any evidence of, or have any hope for any form of heaven at all, even one not necessarily as the Bible describes, but some?
