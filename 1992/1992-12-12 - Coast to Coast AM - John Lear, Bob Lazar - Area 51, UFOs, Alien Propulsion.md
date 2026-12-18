@@ -320,7 +320,7 @@ Well, for instance, you know, you talked about the October surprise and you made
 [00:42:14] Art Bell:  
 John, hold on. We'll come right back to this. Hold on. I want to talk about that. Stay right there.
 
-[00:42:19] Unknown Speaker 1:  
+[00:42:19] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:42:47] Art Bell:  
@@ -558,7 +558,7 @@ Well, they might be getting ready just to clean out the petri dish themselves an
 [00:59:21] Art Bell:  
 And just why? That's a good place to hold it, John. We're at a break. Stand by. I'm going to think that one over. Good morning, everybody. You're listening to the CBC and BRN radio networks. I'm Art Bell with John Lear.
 
-[00:59:43] Unknown Speaker 1:  
+[00:59:43] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:59:49] Art Bell:  
@@ -872,7 +872,7 @@ Just an aviator, a naval aviator's question because I want to answer that.
 [01:25:33] Art Bell:  
 All right, all right. We'll get back to that one too. You're listening to the CBC and BRN radio networks in the nighttime again with John Lear. Back in a moment.
 
-[01:25:56] Unknown Speaker 1:  
+[01:25:56] KDWN Station ID:  
 KDWN Las Vegas.
 
 [01:29:25] Art Bell:  
@@ -1244,7 +1244,7 @@ No, I didn't hear about that. Oh well, apparently when Bob was at the test site,
 [01:53:18] Art Bell:  
 All right, we've got to hold it there, caller John. We've got to hold it there. We'll be right back. Boy, do I want to ask you about this. Stay right where you are. You're listening to the CBC and BRN radio networks.
 
-[01:53:38] Unknown Speaker 1:  
+[01:53:38] KDWN Station ID:  
 KDWN Las Vegas.
 
 [01:57:08] Art Bell:  
@@ -1874,7 +1874,7 @@ Well, I, to be honest with you, I don't know a whole lot about the super collide
 [02:41:31] Art Bell:  
 All right, I'm right on top of another break, and gee whiz, there's just not enough time to say goodbye. So I guess you'll have to stay there for a minute. Stand by, both of you. That's known as the one of the tricks of the trade. You're listening to the CBC and BRN network. Right back.
 
-[02:45:15] Unknown Speaker 1:  
+[02:45:15] KDWN Station ID:  
 KDWN Las Vegas.
 
 [02:45:27] Art Bell:  
@@ -2256,7 +2256,7 @@ Oh, you had that one.
 
 Well darn. All right, think about it. Listen, folks. Bob, I'm only going to request that I have you for about seven more minutes if I can have you that long, and then we'll do the last hour with John. Bob, it's been such an honor. Both of you stand by for a second. And we'll do that, and we'll do this, and we'll get it all handled and be right back. You're listening to the CBC and BRN Radio Networks together in the nighttime from Las Vegas. I'm Art Bell with John Lear, Bob Lazar,
 
-[03:12:41] Unknown Speaker 1:  
+[03:12:41] KDWN Station ID:  
 KDWN Las Vegas.
 
 [03:14:01] Art Bell:  
@@ -2747,7 +2747,7 @@ I've heard of some of our helicopters that are very very quiet.
 [03:34:36] Art Bell:  
 All right, hold on right there, John. We're going to do another quick break. You're listening to the CBC and BRN radio networks in the nighttime.
 
-[03:34:55] Unknown Speaker 1:  
+[03:34:55] KDWN Station ID:  
 KDWN Las Vegas.
 
 [03:35:15] Art Bell:  
