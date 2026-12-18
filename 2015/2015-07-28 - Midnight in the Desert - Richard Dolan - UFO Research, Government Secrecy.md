@@ -15,7 +15,7 @@ So coming up tonight, we have, I think, the hottest thing in ufology right now. 
 
 His website is `richarddolanpress.com`. R-I-C-H-A-R-D D-O-L-A-N press dot com. And in a moment, he's going to be here. He's going to talk about ufology, perhaps in a way that you've never heard talked about before. Very straight stuff. And you know, the first question I'm going to ask is the one that was brought up last night by Grant, and that is, Grant absolutely is convinced that these are good guys. That no matter how many different types there may be out there, they're all good guys. So that's what's coming up. I'm Art Bell from the High Desert, which is beautiful at this time of night. 100 degrees earlier, but now it's gorgeous out there. This is Midnight in the Desert, raging into the night.
 
-[00:06:48] Ross Mitchell:  
+[00:06:48] Ross Mitchell (recording):  
 Come on, men and women, Skype up. Call Midnight in the Desert at MITD 51. That's MITD 51.
 
 [00:06:57] Art Bell:  
@@ -174,7 +174,7 @@ Only 12 people have walked on the Moon, and we haven't been back since 1972. But
 
 Science has a fetish for trying to amalgamate humanity with machine, and its latest endeavor in this pursuit has taken the form of an emergency brain implant technology that would render humans part flesh, part computer. Researchers from the University of California, Berkeley, have come up with a concept they've dubbed neural dust that they say can be implanted into people's brains for data collection purposes. The technology is reportedly so small that humans wouldn't even know it was inside their heads. Using a special wire apparatus, the neural dust can be dipped into a person's cerebral cortex, where it would remain embedded indefinitely. And since it's powered by special piezoelectric materials, this dust wouldn't require a recharge. Which means once it's there, it's there for good. This neural dust contains a complementary metal oxide semiconductor. This allows it to monitor and track a person's brain activity. After gathering data, the dust then transmits it to a special transmitter installed on a person's scalp. The team that came up with the idea claims neural dust could be used to treat chronic diseases and severe disabilities with greater ease. That's the good side of this. The bad side is microscopic cranial implants offer a way for nefarious entities to literally enter the minds of humans, perhaps undetected and track their thoughts and behaviors. Many say this is a much more likely scenario, a type of mark of the beast for one's brain that could allow governments to control people's minds. Consider the fact that the American military has openly admitted to funding brain computer projects capable of controlling people's thoughts and emotions. To the tune of $70 million, the U.S. military funded research into implantable electrodes that could be installed into people's brains to both read and control their emotions. And the reasoning was to help mentally ill people recover from their demons and addictions. How these new brain implants will be used in the future? Only time will tell. But our generation has truly outlived science fiction. For Dark Matter News, I'm Leo Ashcraft.
 
-[00:33:22] Ross Mitchell:  
+[00:33:22] Ross Mitchell (recording):  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:33:31] Art Bell:  
@@ -312,7 +312,7 @@ Yes, it was a mistake, but I think that's really what it is, and life goes on.
 [00:52:31] Art Bell:  
 All right, and indeed life goes on. And I might add, it costs some people a lot of money. That's for sure. Roswell slides. Okay, Richard Dolan is my guest. We're talking UFOs. We'll be right back.
 
-[00:54:08] Ross Mitchell:  
+[00:54:08] Ross Mitchell (recording):  
 Wanna take a ride? Exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:54:24] Art Bell:  
@@ -432,7 +432,7 @@ Yeah, I suppose of the people involved in the Roswell slides, only one of them i
 [01:08:41] Art Bell:  
 All right, all right, good enough. We're at another break point. So stand by, we'll be right back from the high desert, raging in the nighttime. This is Midnight in the Desert. I'm Art Bell.
 
-[01:10:40] Ross Mitchell:  
+[01:10:40] Ross Mitchell (recording):  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer and call MITD 55. That's MITD 55.
 
 [01:10:53] Art Bell:  
@@ -664,7 +664,7 @@ That's going to take them from point A to point B. It's going to be something be
 [01:44:28] Art Bell:  
 All right, all right, I've got to hold right there. Stand by. I'm sorry. I have these absolute deadlines. This is Midnight in the Desert.
 
-[01:45:42] Ross Mitchell:  
+[01:45:42] Ross Mitchell (recording):  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:45:56] Art Bell:  
@@ -932,7 +932,7 @@ The majestic documents that follow, I'm not as inclined to dismiss. I think some
 [02:04:10] Art Bell:  
 All right, hold tight. We'll be right back. So, bottom line, disinformation. This is Midnight in the Desert. I'm Art Bell.
 
-[02:05:51] Ross Mitchell:  
+[02:05:51] Ross Mitchell (recording):  
 Midnight in the Desert, exclusively on the Dark Matter Digital Network with Art Bell. Invite you to call now. 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:06:04] Art Bell:  
@@ -1032,7 +1032,7 @@ A new Android hack can take over your phone without any interaction from you, an
 
 Is the Jade Helm 15 exercise involving hundreds of U.S. Special Operations troops that began this month in the Southeast really an exercise involving the use of artificial intelligence? Analysts say it's possible, and that they believe Jade is an acronym for a Defense Advanced Research Projects Agency (DARPA) developed artificial intelligence quantum computing technology that is capable of producing holographic battlefield simulations. The technology they say is heading up the drill in order to master the human domain and learn to predict human responses. A YouTube user by the handle of Level Nine News has posted a 38-minute YouTube video explaining why she believes that Jade Helm is an alt-centric exercise. Under the headline Rise of the Machines, she wrote the Jade Helm is simply an artificial intelligence quantum computing technology that can produce the holographic battlefield simulations and in addition has the ability to use vast amounts of data being collected on the human domain to generate human terrain systems in geographic population-centric locations. All of this used as a means for identifying and eliminating targets, insurgents, rebels, or whatever labels that can be flagged as targets in a global information grid for network-centric warfare environments. In a possibly related story, Windows 10 to be released this month will be equipped with a virtual assistant called Cortana. This virtual assistant will automatically display the kind of thing you like based upon your interest. This means that the virtual assistant will be analyzing your behavior. Second and most importantly is the fact that this virtual assistant does not limit itself in replying to simple questions, but can interact with you and even send an email. She's incredibly smart because her intelligence is based in the cloud and she's scouring the internet, learning about everything. To listen to the complete and detailed report, visit `darkmatternews.com`. I'm Leo Ashcraft for Dark Matter News.
 
-[02:17:26] Ross Mitchell:  
+[02:17:26] Ross Mitchell (recording):  
 Midnight in the Desert, exclusively on the Dark Matter Digital Network with Art Bell. Invite you to call now 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:17:39] Art Bell:  
