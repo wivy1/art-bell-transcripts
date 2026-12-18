@@ -3455,7 +3455,7 @@ Well, good. This is Don from Hillsboro, Oregon.
 Yes, sir.
 
 [03:17:15] Caller 18 (Don):  
-And I've tried to get through, especially on your Ghost to Ghost, because it happens to be our favorite spot on your show. I'm not sure if what I have to say really qualifies as a ghost story per se. It's more like a Twilight Zone episode. When I was a kid, my brother and I and my parents, we were always going for the Sunday drive. You know, my dad had bought a brand-new '65 Buick Special convertible.
+And I've tried to get through, especially on your Ghost to Ghost, because it happens to be our favorite spot on your show. I'm not sure if what I have to say really qualifies as a ghost story per se. It's more like a Twilight Zone episode. When I was a kid, my brother and I and my parents, we would always go out for the Sunday drive. You know, my dad had bought a brand-new '65 Buick Special convertible.
 
 [03:17:39] Art Bell:  
 Sure.
