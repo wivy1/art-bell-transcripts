@@ -1895,7 +1895,7 @@ It's ringing a distant bell.
 A distant bell. Well, anyway,
 
 [01:59:02] Bart Kosko:  
-There's another Star Trek episode that does come to mind. And at the end of this, there's the fellow in the shiny suit, and the big revelatory moment when Bones and Spock say, "We can't figure this out, man in shiny suit. What seems to be here is an authentic manuscript of Johannes Brahms of music, and this seems to be a sculpture done by Michelangelo." He says, "Well, there's a reason for that because I am Brahms."
+There's another Star Trek episode that does come to mind. And at the end of this, there's the fellow in the shiny suit, and the big revelatory moment when Bones and Spock say, "We can't figure this out, man in the shiny suit. What seems to be here is an authentic manuscript of Johannes Brahms of music, and this seems to be a sculpture done by Michelangelo." He says, "Well, there's a reason for that because I am Brahms."
 
 [01:59:23] Art Bell:  
 That's right.
