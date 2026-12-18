@@ -50,7 +50,7 @@ Okay, you know, I came on your show in 1996. That's you broke the news on rods w
 Mm-hmm.
 
 [00:25:27] Jose Escamilla:  
-And at that time, I was discovering, I was you know, saying that they are cylindrical-shaped objects, anywhere from 50 to 100 feet long, and they're traveling at high velocities. And basically, the cylindrical-shaped objects that appear to be a living form of some kind, some kind of a life form, and basically, it's a creature that or a life form that can grow anywhere from four inches to a couple of feet long to hundreds of feet in length.
+And at that time, I was discovering, I was you know, saying that they are cylindrical-shaped objects, anywhere from 50 to 100 feet long, and they're traveling at high velocities. And basically, they're cylindrical-shaped objects that appear to be a living form of some kind, some kind of a life form, and basically, it's a creature that or a life form that can grow anywhere from four inches to a couple of feet long to hundreds of feet in length.
 
 [00:25:55] Art Bell:  
 All right. Why does a camera like the camera in Albany catch, so that we can actually look back and see this rod? Why are we able to see it on a video camera, and why don't we see these things every day?
@@ -311,7 +311,7 @@ And one of the most extraordinary things about it is that it's still not been po
 Have you been privileged to see these?
 
 [00:44:21] Graham Hancock:  
-Yeah, I've seen some of the images, and when I was researching *Underworld*, the new book, we talked to Paulina Zelitsky and we talked to other people around her and I've included some material and discussion of this in the new book. And what's amazing is that over the last few months, it really hasn't moved forward much. And this to me says where are our priorities in research and why do we get so focused on a particular idea of the past that when something new and intriguing comes like this, we don't have scientists rushing from all over the world to put in the necessary funding to provide the equipment to get down there and find out what's going on? I mean, at this stage, you have to say maybe, maybe not. I am more and more inclined to the view that we are looking at the remains of a great city underwater, but it has to be settled with research in the field. And the staggering thing is, although we've known about this for more than a year now, that it's not been possible to put in place the necessary equipment and personnel to do this research properly. I hope that it will come. The depth of the site is the most mysterious thing about it.
+Yeah, I have. I've seen some of the images, and when I was researching *Underworld*, the new book, we talked to Paulina Zelitsky and we talked to other people around her and I've included some material and discussion of this in the new book. And what's amazing is that over the last few months, it really hasn't moved forward much. And this to me says where are our priorities in research and why do we get so focused on a particular idea of the past that when something new and intriguing comes like this, we don't have scientists rushing from all over the world to put in the necessary funding to provide the equipment to get down there and find out what's going on? I mean, at this stage, you have to say maybe, maybe not. I am more and more inclined to the view that we are looking at the remains of a great city underwater, but it has to be settled with research in the field. And the staggering thing is, although we've known about this for more than a year now, that it's not been possible to put in place the necessary equipment and personnel to do this research properly. I hope that it will come. The depth of the site is the most mysterious thing about it.
 
 [00:45:36] Art Bell:  
 What do we know about that? In other words, in order for something to have gone below the surface that far, how old would that - In conventional thinking, how old would that make whatever is down there?
@@ -579,7 +579,7 @@ And after a series of dives on the stone circles at Kerama, Wolf Wichmann had to
 Yes. Did you say 1,200 feet high?
 
 [01:19:11] Graham Hancock:  
-No, 12. 12 feet. 12 feet. The uprights are 12 feet high. They're massive stone uprights arranged in a beautiful circle on the seabed with a clear path running between the stones around a central upright, and they are cut out of very very hard rock because we took samples and the work of cutting them in itself would have required an advanced culture.
+No, 12. 12 feet high. 12 feet high. The uprights are 12 feet high. They're massive stone uprights arranged in a beautiful circle on the seabed with a clear path running between the stones around a central upright, and they are cut out of very very hard rock because we took samples and the work of cutting them in itself would have required an advanced culture.
 
 [01:19:34] Art Bell:  
 And so you believe religious significance of some sort?
@@ -603,7 +603,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 A new religion that'll bring you to your knees. I wonder if that's what they're afraid of. Good morning everybody. My name is Art Bell. I've got Graham Hancock here, who's authored many, many, many books about what once was. His latest is Underworld. Check it out on my website. In the meantime, we'll be talking about it. Well, all right. Once again, here is Graham Hancock, a new religion that'll bring you to your knees. I, you know, I think we've already got enough religions, and I think one of the things that might be worried about, Graham, is that we would get exactly that. In other words, if we knew the whole truth, there'd be something new to, in essence, worship, and boy, that cuts across lots of laps out there. I mean,
 
 [01:23:10] Graham Hancock:  
-Yeah, it does. Although I remain convinced that the inquiry into the mystery of what we are and why we're here is first of all essentially a spiritual inquiry, and secondly it's something that the ancients or certain ancient cultures knew better than we do, and that's why I feel that we can only benefit from a revelation of what is hidden from us in our own past. It's just like a person with amnesia cannot experience the world properly. If we can recover what we've lost from the past, then I think we will understand ourselves better and why we're here better, and I can only believe that will lead to a better and not a worse life. The problem with religion, with the idea religion, that it's so often converted into this notion of mindless worship of just blind faith. But when I look at the ancient cultures, that's actually not what I see. I see a religion that stimulates and encourages personal inquiry, and that says you have a brain for a reason. Use it. Don't waste your life.
+Yeah, it does. Although I remain convinced that the inquiry into the mystery of what we are and why we're here is first of all essentially a spiritual inquiry, and secondly it's something that the ancients or certain ancient cultures knew better than we do, and that's why I feel that we can only benefit from a revelation of what is hidden from us in our own past. It's just like a person with amnesia cannot experience the world properly. If we can recover what we've lost from the past, then I think we will understand ourselves better and why we're here better, and I can only believe that that will lead to a better and not a worse life. The problem with religion, with the idea religion, that it's so often converted into this notion of mindless worship of just blind faith. But when I look at the ancient cultures, that's actually not what I see. I see a religion that stimulates and encourages personal inquiry, and that says you have a brain for a reason. Use it. Don't waste your life.
 
 [01:24:34] Art Bell:  
 How do you come up with that from what you've studied?
@@ -933,7 +933,7 @@ Unless he happens to be in a position of enormous power. And even then -
 Even then.
 
 [01:53:53] Graham Hancock:  
-Be very difficult to change the course of a nation.
+It would be very difficult to change the course of a nation.
 
 [01:53:56] Art Bell:  
 Yeah, even then he's pushed as is our president right now -
