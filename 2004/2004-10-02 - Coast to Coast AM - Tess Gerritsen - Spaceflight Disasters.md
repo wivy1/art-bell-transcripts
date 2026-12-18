@@ -333,7 +333,7 @@ Chemtrails.
 So-called chemtrails. Yes.
 
 [00:37:51] Caller 6 (David):  
-Right. Okay. Now you know how communications bounce off the ionosphere and back to Earth and back the ionosphere and back Earth to get a skip.
+Right. Okay. Now you know how communications bounce off the ionosphere and back to Earth and back the ionosphere and back to Earth to get a skip.
 
 [00:38:00] Art Bell:  
 I do.
@@ -405,7 +405,7 @@ Okay.
 That's right. I know. Yeah. You don't have to be one of the biggest psychics or sensitive in the world. Sensitives in the world to feel what's going on right now. You're exactly right. I think the average person with the average amount of intuitive ability can feel that something right now is very much askew, out of balance, and that something's about to happen. Right.
 
 [00:41:59] Caller 7:  
-Oh, you got that right. And now, you know, I just started learning about God and Jesus. Oh gosh, back in '97 or something. I wasn't raised with it. I just figured out on my own, you know. And the reason why I kind of feel like it's Jesus coming back, type of thing, is I don't know if you know much about CB radios, but if you get out here and you talk about, you know, God, Jesus, anything religious over the CB radio, these boys out here will crucify you. You're going to get a cussing like you never had before, right?
+Oh, you got that right. And now, you know, I just started learning about God and Jesus. Oh gosh, back in '97 or something. I wasn't raised with it. I just figured it out on my own, you know. And the reason why I kind of feel like it's Jesus coming back, type of thing, is I don't know if you know much about CB radios, but if you get out here and you talk about, you know, God, Jesus, anything religious over the CB radio, these boys out here will crucify you. You're going to get a cussing like you never had before, right?
 
 [00:42:34] Art Bell:  
 Huh.
