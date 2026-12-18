@@ -1408,7 +1408,7 @@ Yes, Taylor. That is correct.
 [02:03:33] Art Bell:  
 I was afraid for a second I might have had her confused with Albert Taylor, but I don't. They share the same last name, Dr. Barbie Taylor. All right, we're going to go into open lines for the next couple of hours. Anything you would like to talk about is fair game. I have this funny feeling that a lot of you are very interested in this OBE business. We've been in and out of that on the show now for quite some time. It is absolutely fascinating. The ability to leave your body and to go where, into what realm, for what reason. I'm not sure. I'm not convinced it is a good thing. And by the way, with regard to remote viewing, I'm not even convinced that's a good thing. Does that surprise me?
 
-[02:04:26] Unknown Speaker 2:  
+[02:04:26] Unknown Speaker 2 (recording):  
 This is CBC.
 
 [02:04:37] Art Bell:  
