@@ -712,7 +712,7 @@ He- yeah, this guy had bought a unit from me back in, I think it was '92 or '93,
 [00:35:23] Art Bell:  
 All right. Well, all right. Look, we will get to that. We're at the top of the hour. Relax. You've got several minutes. Grab a cup of coffee. We'll come back and continue with this time travel. This is a man who manufactures, has built, and now manufactures time machines, real physical time machines. His name is Steven Gibbs. I'm Art Bell, and this is CBC.
 
-[00:35:56] Unknown Speaker 3:  
+[00:35:56] Unknown Speaker 3 (recording):  
 This is the CBC Radio Network.
 
 [00:35:59] Art Bell:  
@@ -1451,7 +1451,7 @@ This is a crime. Forty million Americans rely on the cellular phone every day fo
 [01:13:30] Unknown Speaker 4:  
 That's New York Republican Bill Paxon. Others are calling for McDermott's resignation.
 
-[01:13:33] Unknown Speaker 3:  
+[01:13:33] Unknown Speaker 3 (recording):  
 This is the CBC Radio Network.
 
 [01:13:39] Art Bell:  
@@ -2277,7 +2277,7 @@ Sure. Sounds great.
 [01:48:38] Art Bell:  
 All right, Steven Gibbs. Thank you, and good night. This is CBC.
 
-[01:48:44] Unknown Speaker 3:  
+[01:48:44] Unknown Speaker 3 (recording):  
 The CBC Radio Network.
 
 [01:48:47] Art Bell:  
@@ -2755,7 +2755,7 @@ The Food and Drug Administration wants to take the popular allergy medicine Seld
 [02:28:30] Dr. Robert Temple (recording):  
 The question no longer became, should Seldane be available along with Claritin and along with the others? It's, should you continue to market Seldane when you can get 100% of the benefit from taking its active metabolite and reduce the risk to zero?
 
-[02:28:48] Unknown Speaker 3:  
+[02:28:48] Unknown Speaker 3 (recording):  
 This is the CBC Radio Network.
 
 [02:28:51] Art Bell:  
