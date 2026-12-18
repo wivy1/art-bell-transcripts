@@ -2062,7 +2062,7 @@ And my story's not really that scary. We've had some scary encounters, but it's 
 Oh.
 
 [01:48:16] Caller 23 (Patty):  
-And this was some time ago, but oh, maybe about a year after that happened, my kids and I were living at a isolated ranch in Colorado, and it was like an 800-acre ranch on the edge of a wilderness area. I mean, we were way out in the boonies, and we were 30 miles from the closest grocery store. And one night we were sleeping, but my oldest son was 15 at the time, and he was awake. And he said, "He hears this truck, this diesel, come up our driveway." And he thought maybe it was a hay truck or something that had gotten lost, looking for a ranch or something.
+And this was some time ago, but oh, maybe about a year after that happened, my kids and I were living at an isolated ranch in Colorado, and it was like an 800-acre ranch on the edge of a wilderness area. I mean, we were way out in the boonies, and we were 30 miles from the closest grocery store. And one night we were sleeping, but my oldest son was 15 at the time, and he was awake. And he said, "He hears this truck, this diesel, come up our driveway." And he thought maybe it was a hay truck or something that had gotten lost, looking for a ranch or something.
 
 [01:48:58] Art Bell:  
 Yeah, diesel is unmistakable.
@@ -2464,7 +2464,7 @@ Oh yeah. Well, it was about the size of a VW Beetle, except it wasn't quite as s
 Oh yeah, it's hey, it's a car, you know.
 
 [02:07:34] Caller 28 (Austin):  
-Yeah, well, it was a lot of fun. One night, buddy of mine and I were cruising around out in La Habra, California, near where we lived, and he said, "Oh, why don't we go out to Sleepy Hollow?" And I said, "What the hell is Sleepy Hollow?" He says, "Well, it's a place out in Brea." So the next thing you know, this is right around midnight. We're driving down Brea Canyon Boulevard. This is in the boonies in those days. It's probably all houses by now. Sure. But we're getting we're going down the road a couple of miles. He says, "Hey, it's that dirt road up ahead. Turn off to the right." So we I stop and I turn off onto this dirt road and we start going up into the hills. And there's just a few cabins there, and the road is so narrow that if another car had been coming down, there was we would have no way to pass because it's very, very narrow and very rocky, and it's just a dirt road. And you can see everything that's there-just a few houses scattered here and there. And there's only one road in, and that's the only road out. And finally, we get up to the top of the hill, and the road suddenly makes a jog to the left, and we empty into this open rectangular area that's about eighty feet square. And right there, in front of my headlights, is parked a 1939 Cadillac hearse. Well, I can't even imagine how that Cadillac hearse would have even gotten into such a small passageway. Right. But the hearse wasn't even when I was thinking about it that moment, because right there, dead centered in front of my headlights, is the Phantom of the Opera? That's the only way I can describe it. If you remember what the Phantom of the Opera looked like in the old movies,
+Yeah, well, it was a lot of fun. One night, buddy of mine and I were cruising around out in La Habra, California, near where we lived, and he said, "Oh, why don't we go out to Sleepy Hollow?" And I said, "What the hell is Sleepy Hollow?" He says, "Well, it's a place out in Brea." So the next thing you know, this is right around midnight. We're driving down Brea Canyon Boulevard. This is in the boonies in those days. It's probably all houses by now. Sure. But we're getting we're going down the road a couple of miles. He says, "Hey, it's that dirt road up ahead. Turn off to the right." So we I stop and I turn off onto this dirt road and we start going up into the hills. And there's just a few cabins there, and the road is so narrow that if another car had been coming down, there was we would have no way to pass because it's very, very narrow and very rocky, and it's just a dirt road. And you can see everything that's there-just a few houses scattered here and there. And there's only one road in, and that's the only road out. And finally, we get up to the top of the hill, and the road suddenly makes a jog to the left, and we empty into this open rectangular area that's about eighty feet square. And right there, in front of my headlights, is parked a 1939 Cadillac hearse. Well, I can't even imagine how that Cadillac hearse would have even gotten into such a small passageway. Right. But the hearse wasn't even what I was thinking about at that moment, because right there, dead centered in front of my headlights, is the Phantom of the Opera? That's the only way I can describe it. If you remember what the Phantom of the Opera looked like in the old movies,
 
 [02:09:06] Art Bell:  
 Oh sure.
@@ -2752,7 +2752,7 @@ I this story is kind of about my brother-in-law Don.
 Okay.
 
 [02:21:21] Caller 31 (Mary):  
-And we were having a birthday party, and it was kind of a premonition kind of thing. I decided to go out for burgers with a friend, and I had to wait because somebody had to move their car. And while I was out in front, we were living in the country by myself. I looked over, and there was this woman in like a 1800s shirtwaist and long skirt, but I couldn't see. I couldn't see past her. I couldn't see her feet.
+And we were having a birthday party, and it was kind of a premonition kind of thing. I decided to go out for burgers with a friend, and I had to wait because somebody had to move their car. And while I was out in front, we were living in the country by myself. I looked over, and there was this woman in like an 1800s shirtwaist and long skirt, but I couldn't see. I couldn't see past her. I couldn't see her feet.
 
 [02:21:55] Art Bell:  
 You couldn't see her feet. You, but you should have been able to see her feet.
@@ -2878,7 +2878,7 @@ Continually kept on asking me all these questions, and then he starts out. He sa
 All right.
 
 [02:29:22] Caller 32 (Roger):  
-So I just have enough in the hold up. I go back all the way back when I'm a private all the way up to master sergeant. And he's looking at me, kept looking at me. It got to be around nine o'clock at night, so that's four hours of intensive. And every word.
+So I just have enough in the hold up. I go back all the way back to when I'm a private all the way up to master sergeant. And he's looking at me, kept looking at me. It got to be around nine o'clock at night, so that's four hours of intensive. And every word.
 
 [02:29:38] Art Bell:  
 By now, your leg is ready to fall off.
