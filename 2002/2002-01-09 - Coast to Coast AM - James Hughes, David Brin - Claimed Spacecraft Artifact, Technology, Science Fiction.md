@@ -2211,10 +2211,10 @@ Steve Kass and Rush Limbaugh, back to back on AM six thirty WPRO.
 [02:17:58] Unknown Speaker 4 (recording):  
 This is coast to coast with Art Bell
 
-[02:18:01] Unknown Speaker 3 (recording):  
+[02:18:01] WPRO station promo (recording):  
 Afternoons at three. It's the Dan Yorke Show on WPRO. Give him a week and you'll be hooked on AM six thirty WPRO.
 
-[02:18:09] Unknown Speaker 4 (recording):  
+[02:18:09] Premiere network ID (recording):  
 This is coast to coast AM with Art Bell on the Premiere Radio Network.
 
 [02:18:35] Art Bell:  
