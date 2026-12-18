@@ -1421,7 +1421,7 @@ The new Super BayGen radio will give you.
 I can't afford it. Once a year, my wife and I, when income tax comes in, we make agreement on what we can buy and can't buy. And I got one of those a few years back, and then I got this one.
 
 [02:40:43] Art Bell:  
-Oh, a few years now. Well, there you are. You've got one of the very old models then. Yeah, the newer models.
+Oh, a few years back. Well, there you are. You've got one of the very old models then. Yeah, the newer models.
 
 [02:40:48] Red Elk:  
 I love one with that flashlight.
@@ -1442,7 +1442,7 @@ Oh, I know. I know.
 You've obviously been using it for years, so that tells people how long they last. That's amazing.
 
 [02:41:07] Red Elk:  
-Yeah, yeah, and then I got one of those that bring in all stations, and I'm living in a little eight by twenty six foot camp trailer. That's home, got a great big expensive stereo thing here, and I have to string wires across the ceiling. I still can't pick nothing up for the darn. But I turn on that other one, and Lord Almighty, I'm a third of the way across the United States.
+Yeah, yeah, and then I got one of those that bring in all stations, and I'm living in a little eight by twenty six foot camp trailer. That's home, got a great big expensive stereo thing here, and I have to string wires across the ceiling. I still can't pick nothing up worth a darn. But I turn on that other one, and Lord Almighty, I'm a third of the way across the United States.
 
 [02:41:31] Art Bell:  
 Well, this is two days in a row. I've had unsolicited testimonials from my guests.
@@ -1652,7 +1652,7 @@ Could you wait just a few short minutes?
 I'm in complete command. Yes, I can do whatever I want.
 
 [03:06:36] Red Elk:  
-Well, there are some things that I would like to put out to you. At first, sir, I finally got to the bottom of the December shows mail, where at least I could actually see the bottom of the last box. And dang, that you didn't play it again. And people are I still haven't got done with December mail, and people are wondering, and I'm getting some angry letters. And my guys, Almighty, we had to rent an outhouse because our little bathroom in this trailer is packed with mail. Both back seats are packed with mail. I pick up mail every day, sir. I started that because I wanted to make this postmaster, you know, get off his duff and do something. And oh boy, it worked. But talk about white man's revenge! It sure backfired on me.
+Well, there are some things that I would like to put out to you. At first, sir, I finally got to the bottom of the December shows mail, where at least I could actually see the bottom of the last box. And dang, that you didn't play it again. And people are I still haven't got done with December mail, and people are wondering, and I'm getting some angry letters. And my gosh almighty, we had to rent an outhouse because our little bathroom in this trailer is packed with mail. Both back seats are packed with mail. I pick up mail every day, sir. I started that because I wanted to make this postmaster, you know, get off his duff and do something. And oh boy, it worked. But talk about white man's revenge! It sure backfired on me.
 
 [03:07:36] Art Bell:  
 Well, you're saying, in other words, that a million people wrote to you.
@@ -2084,7 +2084,7 @@ Hi, Art. Love you and love your show.
 Thank you.
 
 [03:36:08] Caller 4:  
-It's a pleasure to talk to Red Elk. Anybody who believes in the creator of love is cooler with me. I was very much in agreement with Mr. Elk's message that we are presently in a very negative reality. I mean, we can figure this out just looking around us, and that this can be transformed into positive reality of peace and love through prayer. Art, you have a lot of guests on that have talked about parallel universes.
+It's a pleasure to talk to Red Elk. Anybody who believes in the creator of love is cool with me. I was very much in agreement with Mr. Elk's message that we are presently in a very negative reality. I mean, we can figure this out just looking around us, and that this can be transformed into positive reality of peace and love through prayer. Art, you have a lot of guests on that have talked about parallel universes.
 
 [03:36:34] Art Bell:  
 Oh yes.
@@ -2165,7 +2165,7 @@ I'm on my way to Oklahoma City. Hello, Mr. Red Elk.
 Hello, my friend.
 
 [03:42:13] Caller 5 (Levi):  
-I have a. I'm coming across a theory that I put together as I went down the highway, compiling a bunch of information that I've gathered up. One that we're all made out of the same stuff. The same stuff that's in the table in front of you is the same stuff that's in you.
+I have a. I've come across a theory that I put together as I went down the highway, compiling a bunch of information that I've gathered up. One that we're all made out of the same stuff. The same stuff that's in the table in front of you is the same stuff that's in you.
 
 [03:42:32] Red Elk:  
 And yes, it's all mind stuff. God's mind stuff. His brain.
