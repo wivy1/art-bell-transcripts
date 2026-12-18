@@ -1996,7 +1996,7 @@ Yes,
 [02:21:16] Richard C. Hoagland:  
 Could it be for lack of ethics, respect for natural law, science too concerned with profit, et cetera, et cetera, et cetera? In other words, the establishment wouldn't want you to know that we're not the best and the brightest because if they're doing dumb things now, and the previous guys were doing dumb things that led them to collapse and to you know us to lose their memory, maybe the current crowd wouldn't want you to know that
 
-[02:21:38] Art Bell:  
+[02:21:38] Richard C. Hoagland:  
 They want to keep doing their dumb things without
 
 [02:21:40] Richard C. Hoagland:  
