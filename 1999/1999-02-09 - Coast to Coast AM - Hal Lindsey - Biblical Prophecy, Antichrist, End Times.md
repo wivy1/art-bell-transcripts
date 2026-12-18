@@ -368,7 +368,7 @@ I believe that to be true. You know, you mentioned the seven star, or what it wa
 The Seventh Sign it was called a movie.
 
 [00:30:30] Hal Lindsey:  
-Sign. Yeah. Yes. It was very interesting because that whole series started as a result of one of my books called "Satan's Alive and Well on Planet Earth." That was my second book I wrote back way back there in the seventies.
+Sign. Yeah. Yes. It was very interesting because that whole series started as a result of one of my books called "Satan's Alive and Well on Planet Earth." That was my second book that I wrote back way back there in the seventies.
 
 [00:30:43] Art Bell:  
 And you think that inspired this?
@@ -818,7 +818,7 @@ Mm-hmm.
 It would remind you. It would scare an American. I mean, it would make our World War II preparations, when we cranked up industry, look like a slow moving motion picture. I mean, it was just it was frightening. And I came back and I told my audience, look, what's going on over there right now is so incredible that we're either going to join them, or they're going to go rolling over us like a steamroller or over an ant economically.
 
 [00:58:38] Hal Lindsey:  
-Oh, I agree. You know, Japan, which is pretty good indicator. Japan took a complete turnaround and began to invest heavily in China, and even did something that was unprecedented: had the emperor apologize to them for crimes in World War II.
+Oh, I agree. You know, Japan, which is a pretty good indicator. Japan took a complete turnaround and began to invest heavily in China, and even did something that was unprecedented: had the emperor apologize to them for crimes in World War II.
 
 [00:58:58] Art Bell:  
 I recall that. Yes,
@@ -833,7 +833,7 @@ They will be, assuming the world is still as we imagine it might be in the year 
 I rather doubt that it's going to be in the same form we know it now.
 
 [00:59:22] Art Bell:  
-Were it to continue, that that would be an absolute truth, though. All right, Hal Lindsey, hold on, we're at the bottom of the hour, and I am going to begin opening lines now. So many questions for Hal Lindsey, I know. So pick your line, folks, and join us from the high desert where the winds are howling this night. Indeed, they're howling. I'm Art Bell. This is Coast to Coast AM.
+Were it to continue, that that would be an absolute truth, though. All right, Hal Lindsey, hold on, we're at the bottom of the hour, and I am going to begin opening the lines now. So many questions for Hal Lindsey, I know. So pick your line, folks, and join us from the high desert where the winds are howling this night. Indeed, they're howling. I'm Art Bell. This is Coast to Coast AM.
 
 [01:00:45] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222 from east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
@@ -953,7 +953,7 @@ That's correct.
 I mean, I saw it firsthand.
 
 [01:06:32] Art Bell:  
-So you going to as the millennium approaches, you going to stay in L.A.?
+So you're going to, as the millennium approaches, you're going to stay in L.A.?
 
 [01:06:39] Hal Lindsey:  
 Probably yes.
@@ -1487,10 +1487,10 @@ May I throw out something here?
 Sure.
 
 [01:36:26] Hal Lindsey:  
-I know this is, we're saying a lot of things. I just imagine us stirring up a lot of curiosity out there. I we have a website called iib.`report.com`. I should say `iib-report.com`. I-I-B as in Baker, dash report dot com, and you know it has news flashes and things, but it is a way of contacting us if people have questions.
+I know this is, we're saying a lot of things. I just imagine it's stirring up a lot of curiosity out there. I we have a website called iib.`report.com`. I should say `iib-report.com`. I-I-B as in Baker, dash report dot com, and you know it has news flashes and things, but it is a way of contacting us if people have questions.
 
 [01:36:56] Art Bell:  
-In other words, there's an email capability; they can send you email and actually ask questions.
+In other words, there's an email capability; they can send you an email and actually ask questions?
 
 [01:37:03] Hal Lindsey:  
 Right.
@@ -1607,7 +1607,7 @@ I don't know. I don't. You know, I wouldn't think it would upset my faith if the
 Well, let me bring up a very interesting example. There is a scholar named Zecharia Sitchin. I assume you know that name. I have interviewed him any number of times. His basic contention, without going into the whole story, is that there was intervention in human evolution. That at some point beings from elsewhere intervened, bringing us the sudden jump to intelligence and self-awareness that we now have. You certainly would argue with that one. I thought so. West of the Rockies, you're on
 
 [01:45:44] Hal Lindsey:  
-But you know there are a lot of people are spinning out that kind of thing. I'm sorry,
+But you know there are a lot of people who are spinning out that kind of thing. I'm sorry,
 
 [01:45:48] Art Bell:  
 That's all right.
@@ -2639,7 +2639,7 @@ Well, but there were these two-legged human creatures that we can document reaso
 Yes, as well as the dinosaurs.
 
 [02:32:57] Hal Lindsey:  
-Well, I don't. I'm not one of those who thinks that the earth is six thousand years old, or that man is six thousand years old, but you know that that comes from taking the genealogies and thinking there were no gaps in them. There are probably some. You know, it just shows a general chain of people. It doesn't mean that's every person that was in the chain.
+Well, I don't. I'm not one of those who thinks that the earth is six thousand years old, or that man is six thousand years old, but you know that that comes from taking the genealogies and thinking there were no gaps in them. There are probably some. You know, it just shows a general chain of people. It doesn't mean that that's every person that was in the chain.
 
 [02:33:25] Art Bell:  
 And of course, evolution is far from perfect. There are gaps in it into which people like Zecharia Sitchin leap.
