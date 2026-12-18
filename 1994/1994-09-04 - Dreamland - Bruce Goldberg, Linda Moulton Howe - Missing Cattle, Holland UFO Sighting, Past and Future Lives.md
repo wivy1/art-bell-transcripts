@@ -916,7 +916,7 @@ That was a very good one. But I have something else to bring up too, just to sho
 Why don't we go and tell them? How do first of all? How do we get your book? How do we get your tapes?
 
 [01:31:34] Bruce Goldberg:  
-Okay. But the the older book, Past Lives, Future Lives, is a Ballantine book. It's available anywhere. And the the new book, The Search for Grace, is hot off the press, so it might not be in the stores or the malls for a few weeks yet. But they can always contact 1-800-KARMA-4-U or 1-800-527-6248. And if you call my number, and that number will even be open tomorrow, I'll be able to. I'll be happy to send you information about the various tapes, about the books. You can order the books directly from me if they're not in your bookstore, and you can get the autograph that way.
+Okay. But the the older book, Past Lives, Future Lives, is a Ballantine book. It's available anywhere. And the the new book, The Search for Grace, is hot off the press, so it might not be in the stores or the malls for a few weeks yet. But they can always contact 1-800-KARMA-4-U or 1-800-527-6248. And if you call my number, and that number will even be open tomorrow, I'll be able to. I'll be happy to send you information about the various tapes, about the books. You can order the books directly from me if they're not in your bookstore, and you can get them autographed that way.
 
 And you can also get some more information. I'll be doing on October 1 in Los Angeles. I'll be doing a workshop on taking people into future lives at the at Marina del Rey, and I'll be happy to send them specific information about that and upcoming an upcoming speaking engagement.
 
@@ -924,7 +924,7 @@ And you can also get some more information. I'll be doing on October 1 in Los An
 All right. By the way, thank you very much for the autographed book. I've got one here, Search for Grace. The number is 1-800-527-6248. Correct.
 
 [01:32:29] Bruce Goldberg:  
-Correct. And by the way, if you have a copy of the book in front of you, you notice there's two eyes looking at this woman from the early 1900s, who symbolize Grace. Those eyes are my baby blues from an old newspaper photo.
+Correct. And by the way, if you have a copy of the book in front of you, you notice there's two eyes looking at this woman from the early 1900s, who's supposed to symbolize Grace. Those eyes are my baby blues from an old newspaper photo.
 
 [01:32:39] Art Bell:  
 Those are your eyes.
