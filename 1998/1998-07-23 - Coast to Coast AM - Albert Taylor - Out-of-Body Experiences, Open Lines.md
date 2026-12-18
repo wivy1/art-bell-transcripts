@@ -86,7 +86,7 @@ Art Bell.
 That would be me.
 
 [00:20:15] Caller 3:  
-How you doing? Hey, the other night you were talking about the stimulated moon things, huh? The Russians?
+How you doing? Hey, the other night you were talking about the simulated moon things, huh? The Russians?
 
 [00:20:24] Art Bell:  
 Yes, the Russians are launching. Indeed, I got a message today from Linda Moulton Howe, and she confirms this is occurring. The November ninth date for the first test launch is up in the air. They don't know for sure that it will launch then, but within days.
@@ -584,7 +584,7 @@ Exactly.
 I don't know. Maybe they want to confuse the bars so they don't know when to open or close. I don't know.
 
 [00:44:15] Art Bell:  
-And the International Space Station, by the way, has once again been delayed. Financial reasons, I suppose. Sad to hear because it doesn't look like Mir is going to last very much longer.
+And the International Space Station, by the way, has once again been delayed for financial reasons, I suppose. Sad to hear because it doesn't look like Mir is going to last very much longer.
 
 [00:44:30] Albert Taylor:  
 Well, they spent three times the budget that was originally projected for the space station. It's gone through numerous redesigns. I think when I was there, we were in our fourth redesign, and that was because of Clinton coming into office. So I'm really saddened by that because the first element launch should have been off like last year or maybe a year ago. And as a taxpayer and a space enthusiast, it really that's very very saddening and disappointing.
@@ -632,7 +632,7 @@ Okay, but I've had plenty of flying dreams. I love flying, and I've had flying d
 Yeah.
 
 [00:50:04] Art Bell:  
-And so I immediately I woke up my wife. I woke up Ramona. I said, "My God, Ramona, you wouldn't believe what just happened." Yep. You're right, poor Ramona. Said, you wouldn't believe what just happened to me, and she's going, huh? You know, and I'm sort of laying this out for her, and even then, it was hard. I couldn't produce the words. I said, honey, it was so incredible, so amazing that I came right back to tell you, and I don't know what happened to me, Albert. I don't know what happened to me, but I know that it was no dream. It was no flying dream. I can assure you, this was something in a whole new realm.
+And so I immediately I woke up my wife. I woke up Ramona. I said, "My God, Ramona, you wouldn't believe what just happened." Yep. You're right, poor Ramona. I said, you wouldn't believe what just happened to me, and she's going, huh? You know, and I'm sort of laying this out for her, and even then, it was hard. I couldn't produce the words. I said, honey, it was so incredible, so amazing that I came right back to tell you, and I don't know what happened to me, Albert. I don't know what happened to me, but I know that it was no dream. It was no flying dream. I can assure you, this was something in a whole new realm.
 
 [00:50:49] Albert Taylor:  
 Right. It's what I've been talking about, Art. Yeah, but no very long.
@@ -710,7 +710,7 @@ Hey hey hey. Good morning everybody. Albert Taylor is here. His book, Soul Trave
 Right.
 
 [00:57:40] Art Bell:  
-I'm no longer under any of the pressures that I was under. And suddenly this incredible, astounding thing happens to me. The obvious question is, was it because I was in a different place? Was it because my life was suddenly topsy turvy? Was it because all the pressures were gone? Why would it happen?
+I'm no longer under any of the pressures that I was under. I'm on vacation, and suddenly this incredible, astounding thing happens to me. The obvious question is, was it because I was in a different place? Was it because my life was suddenly topsy turvy? Was it because all the pressures were gone? Why would it happen?
 
 [00:58:03] Albert Taylor:  
 It was because your sleep pattern was interrupted. It was different than it normally is. See, when you sleep a normal eight hours, you sleep generally sleep too heavy. That's why when I wrote in my book, when I discovered the what I call the interrupted sleep technique, I found that if I only slept for maybe four hours and I was up for a few hours and I went back to bed, which you may have done, kind of a similar thing in Paris.
@@ -896,7 +896,7 @@ Oh yeah, do a far more extensive program. So, so here you are, and I, you know, 
 To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222 from east of the Rockies. 1-800-825-5033 west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255 or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:17:44] Art Bell:  
-Well, good morning, everybody. What a morning it is in more ways than one. My guest is Al Taylor, Doctor Al Taylor. He has a book called Soul Traveler. Rest yourself. You can't get it right now. You'll be able to get it in August as he begins a, yeah, I don't know about a 15-city tour or so. And the reason I have Al on tonight is because it finally happened to me. I had a definite out-of-body experience. There was no warning. There was no humming. There was no paralysis. Is that a word? I wasn't paralyzed. None of that. Just Al and I went very short, very ecstatic, hard to describe, but the most joyful feeling I've ever felt in my whole life at a garden party. And I got hold of Al as soon as I could. So I'm going to take this next hour, and we're going to take calls for Al, and any of you who have any questions about this, I assure you, very real, probably phenomenon is not the right word. It's probably a very natural thing. How could it not be? But it seems like the phenomenon. Certainly, if you've never had it. Sally in Washington State writes the following: "Dear Art, now you know why people cultivate the OBE or out of body experience. That feeling accompanies each and every experience. Yes, the opportunity for exploration and growth is unlimited, but the feeling that's worth pursuing in and of itself." Albert, welcome back.
+Well, good morning, everybody. What a morning it is in more ways than one. My guest is Al Taylor, Doctor Al Taylor. He has a book called Soul Traveler. Rest yourself. You can't get it right now. You'll be able to get it in August as he begins a, yeah, I don't know about a 15-city tour or so. And the reason I have Al on tonight is because it finally happened to me. I had a definite out-of-body experience. There was no warning. There was no humming. There was no paralysis. Is that a word? I wasn't paralyzed. None of that. Just Al and I went very short, very ecstatic, hard to describe, but the most joyful feeling I've ever felt in my whole life. That occurred in Paris. And I got hold of Al as soon as I could. So I'm going to take this next hour, and we're going to take calls for Al, and any of you who have any questions about this, I assure you, very real, probably phenomenon is not the right word. It's probably a very natural thing. How could it not be? But it seems like the phenomenon. Certainly, if you've never had it. Sally in Washington State writes the following: "Dear Art, now you know why people cultivate the OBE or out of body experience. That feeling accompanies each and every experience. Yes, the opportunity for exploration and growth is unlimited, but the feeling that's worth pursuing in and of itself." Albert, welcome back.
 
 [01:19:30] Albert Taylor:  
 Thank you, Art.
@@ -1022,7 +1022,7 @@ But it was without the physical feeling of acceleration.
 Right, right. Art, and so what?
 
 [01:25:00] Art Bell:  
-That's impossible to describe. Acceleration without the physical...
+That's impossible to describe. Acceleration without the physical feeling.
 
 [01:25:05] Albert Taylor:  
 Without feeling the wind and the air and all that.
@@ -1067,7 +1067,7 @@ Well, what we're talking about here is perception, and you perceived it to be ev
 All right, West of the Rockies, you're on the air with Al Taylor and Art Bell. Hi.
 
 [01:28:20] Caller 13:  
-Hello, Doctor Taylor and Mister Bell. I have several questions. One is, can you in your out of body experience can you go and see somebody that you
+Hello, Doctor Taylor and Mister Bell. I have several questions. One is, can you in your out of body experience can you go and see somebody that you know?
 
 [01:28:30] Albert Taylor:  
 Yeah! Oh yeah! I did that a lot in the beginning.
@@ -1223,7 +1223,7 @@ Because when I had mine, I wasn't even. Oh my God, we're having lightning! Alber
 Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222. Now, here again is Art.
 
 [01:37:49] Art Bell:  
-Good morning, everybody from the high desert, where we've collected over a half inch of rain in the last thirty minutes. Pretty wild out there. All right, back now to Albert Taylor. Albert, there are going to be a gazillion people out there who are going to want to talk to you or ask you a question who cannot communicate with you because they can't get through on the phone. So, is there an email address?
+Good morning, everybody from the high desert, where we've collected over a half inch of rain in the last thirty minutes. It's pretty wild out there. All right, back now to Albert Taylor. Albert, there are going to be a gazillion people out there who are going to want to talk to you or ask you a question who cannot communicate with you because they can't get through on the phone. So, is there an email address?
 
 [01:38:30] Albert Taylor:  
 Yes. Oh yes. If they go to my website, they can email me, or if they can email me at S-O-L-T-R-A-V as in Victor L e r at aol dot com.
@@ -1706,7 +1706,7 @@ Right. Have a good one. Break at the bottom of the hour. We'll be right back.
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:18:52] Art Bell:  
-Good morning, everybody from Florida. Today, it seems the International Space Station is now going to be delayed once again. In addition to that, we were going to spend the U.S. was going to spend about $17.4 billion as our part of it. That cost has now gone to $21 billion, and of course the Russians' share has gone up as well. So they're not giving us a date, but the International Space Station is now delayed once again. Houston, bacteria tainted oysters from Galveston Bay have sickened about 368 people. Of the 368 made ill, 66 cases have been confirmed by lab. So they're having more trouble down in Texas. Other news: You recall I told you Etna was beginning to get active. Check this out: Ash belching out of Mount Etna forced officials to close their only airport Thursday in Sicily as the volcano sent up plumes of smoke six miles high. The airport was shut down late Wednesday, remain closed until Thursday afternoon, while workers cleared runways of a quarter-inch layer of ash that had made the tarmac slick. Ten flights were either canceled or delayed for hours, or diverted to the only other main airport in Palermo. So there you go, folks. In a moment, we'll be back and continue open lines through the balance of the show. Don't forget Gary North tomorrow night. Y2K. Now here's another interesting story. Just before we proceed, from Vancouver, British Columbia. Check this out. British Columbia residents may not always be able to see the hundreds of whales living in nearby waters, but thanks to a new radio station, they can hear them. Beginning this week, Vancouver Island residents can tune into Orca FM for the world's first 24-hour a day broadcast of whale sounds, picked up by a microphone placed on the seabed 120 miles northwest of Vancouver. The microphone is near Robson Bight, right off of Vancouver Island's northeastern coast, and can apparently pick up the sounds of whales within a nine-mile radius. Scientists say the area is home to about 750 killer whales in various groups. The station is broadcasting the whale sounds around Robson Bight. That's B-I-G-H-T, and the transmission is also being picked up from a landline at the Vancouver Aquarium and broadcast there. The aquarium says it hopes to eventually make the noises available on the internet. All right. Whale researcher John Ford organized the project. Says the whale sounds range from excited sounds indicating they're getting food, all the way to squeaks and squawks indicating they are either socializing or mating. Huh. West of the Rockies, you are on the air. Hello. No, I don't know what that was, but it was not discernible. East of, maybe it was a whale. East of the Rockies, you're on the air.
+Good morning, everybody from Florida. Today, it seems the International Space Station is now going to be delayed once again. In addition to that, we were going to spend the U.S. was going to spend about $17.4 billion as our part of it. That cost has now gone to $21 billion, and of course the Russians' share has gone up as well. So they're not giving us a date, but the International Space Station is now delayed once again. Houston, bacteria tainted oysters from Galveston Bay have sickened about 368 people. Of the 368 made ill, 66 cases have been confirmed by lab. So they're having more trouble down in Texas. Other news: You recall I told you Etna was beginning to get active. Check this out: Ash belching out of Mount Etna forced officials to close their only airport Thursday in Sicily as the volcano sent up plumes of smoke six miles high. The airport was shut down late Wednesday, remained closed until Thursday afternoon, while workers cleared runways of a quarter-inch layer of ash that had made the tarmac slick. Ten flights were either canceled or delayed for hours, or diverted to the only other main airport in Palermo. So there you go, folks. In a moment, we'll be back and continue open lines through the balance of the show. Don't forget Gary North tomorrow night. Y2K. Now here's another interesting story. Just before we proceed, from Vancouver, British Columbia. Check this out. British Columbia residents may not always be able to see the hundreds of whales living in nearby waters, but thanks to a new radio station, they can hear them. Beginning this week, Vancouver Island residents can tune into Orca FM for the world's first 24-hour a day broadcast of whale sounds, picked up by a microphone placed on the seabed 120 miles northwest of Vancouver. The microphone is near Robson Bight, right off of Vancouver Island's northeastern coast, and can apparently pick up the sounds of whales within a nine-mile radius. Scientists say the area is home to about 750 killer whales in various groups. The station is broadcasting the whale sounds around Robson Bight. That's B-I-G-H-T, and the transmission is also being picked up from a landline at the Vancouver Aquarium and broadcast there. The aquarium says it hopes to eventually make the noises available on the internet. All right. Whale researcher John Ford organized the project. Says the whale sounds range from excited sounds indicating they're getting food, all the way to squeaks and squawks indicating they are either socializing or mating. Huh. West of the Rockies, you are on the air. Hello. No, I don't know what that was, but it was not discernible. East of, maybe it was a whale. East of the Rockies, you're on the air.
 
 [02:22:39] Caller 24 (Tom):  
 Hi. Yeah, this is Tom. This is the Art Bell show?
@@ -2423,7 +2423,7 @@ Another twenty feet of water would probably ruin their day.
 Yeah, if you want to see Daytona Beach, you have to go scuba diving.
 
 [02:50:07] Art Bell:  
-I think. That's exactly.
+I think. That's exactly it.
 
 [02:50:08] Caller 33:  
 I just want to say you got a great show and keep up the good job.
