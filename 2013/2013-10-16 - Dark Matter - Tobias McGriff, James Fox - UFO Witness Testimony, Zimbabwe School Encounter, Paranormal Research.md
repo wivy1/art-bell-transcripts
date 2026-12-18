@@ -4,7 +4,7 @@
 **Guests:** Tobias McGriff, James Fox  
 **Topics:** UFO Witness Testimony, Zimbabwe School Encounter, Paranormal Research  
 
-[00:01:36] Ross Mitchell:  
+[00:01:36] Ross Mitchell (recording):  
 From the high desert and the great American Southwest, exclusively on SiriusXM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:47] Art Bell:  
