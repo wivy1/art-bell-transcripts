@@ -367,7 +367,7 @@ Well, yeah, okay.
 There is evidence for extraterrestrial contacts. There is evidence for some kind of supreme designing intelligence.
 
 [00:31:05] Art Bell:  
-Okay, Michael. Michael, let us say, let us say that it is so that our beginnings were extraterrestrial in origin, and that there is some part of evolution that's in play as well. In other words, they started this, but we are evolving or devolving, depending on how you look at it, and that's some sort of natural process. I'm not quite clear on the creator part of it. In other words, you feel there was some sort of creator even beyond our extraterrestrial heritage?
+Okay, Michael. Michael, let us say, let us say that it is so that our beginnings were extraterrestrial in origin, and that there is some part of evolution that's in play as well. In other words, they started us, but we are evolving or devolving, depending on how you look at it, and that's some sort of natural process. I'm not quite clear on the creator part of it. In other words, you feel there was some sort of creator even beyond our extraterrestrial heritage?
 
 [00:31:38] Michael Cremo:  
 In a higher spiritual dimension, starting the whole thing off, right? And this supreme intelligent being would be the source of what we would call a cosmic hierarchy of beings, which, if you look at what people have thought and taught down through history, they pretty much have this hierarchy where you have human beings on the terrestrial level, more powerful types of beings on a middle level, a celestial level, you might call it.
@@ -414,7 +414,7 @@ Oh, well, I think in the, in the Bible you definitely have the picture of this c
 Okay, so you find support for all of this then in the Bible.
 
 [00:35:52] Michael Cremo:  
-Oh, and not just in the Bible, as I said, if you look through the Jewish Kabbalah, you also find this cosmic hierarchy. You'll find it in the ancient Sanskrit writings of India. If you look at the Egyptians, the Aztecs, the American Indians, the Australian Aboriginals, you will see basically the same pattern.
+Oh, and not just in the Bible, as I said, if you look through the Jewish Kabbalah, you will also find this cosmic hierarchy. You'll find it in the ancient Sanskrit writings of India. If you look at the Egyptians, the Aztecs, the American Indians, the Australian Aboriginals, you will see basically the same pattern.
 
 And I think this is very significant that all of these people, in different times, in different places, talking about the same pattern, the same cosmic hierarchy. What that tends to suggest is that they are contemplating something real. They may be contemplating it from slightly different perspectives, but they're looking at the same thing. It would appear to me.
 
@@ -1393,7 +1393,7 @@ And through what means do they arrive here?
 [01:47:12] Michael Cremo:  
 By- sometimes by extraterrestrial means, sometimes by, you might call it, intradimensional means. It gets you into a whole area. We may not even be able to penetrate all the regions of of this Earth. That that is something that we've heard down through history.
 
-For example, the Hopi Indians say that they come up from four different levels below the Earth. In other words, there are some subterranean regions there that normally human beings and animals can't penetrate. So, so there may be dimensions even to this that we're not able to penetrate, and perhaps some of these creatures enter and leave the world of our experience from these nearby regions.
+For example, the Hopi Indians say that they come up from four different levels below the Earth. In other words, there are some subterranean regions there that normally human beings and animals can't penetrate. So, so there may be dimensions even to this Earth that we're not able to penetrate, and perhaps some of these creatures enter and leave the world of our experience from these nearby regions.
 
 [01:48:06] Art Bell:  
 Dimensional portals.
