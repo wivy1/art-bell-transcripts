@@ -2305,7 +2305,7 @@ Oh yeah, it is. It's wild stuff.
 [01:47:06] Art Bell:  
 All right, we're going to touch on that when we get back. William Buhlman is my guest. We're talking about OBEs, out-of-body experiences, and by the way, see, is it his book "Adventures Beyond the Body"? And I might add, "The Secret of the Soul." They're both available if you want to go take a look. I'm Art Bell.
 
-[01:48:43] Ross Mitchell:  
+[01:48:43] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:25] Art Bell:  
