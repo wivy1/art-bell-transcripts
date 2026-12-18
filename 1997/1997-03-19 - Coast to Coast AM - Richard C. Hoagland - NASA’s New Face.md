@@ -226,7 +226,7 @@ All right, hold that thought. We'll pick up right there when we come back. All r
 [00:22:54] Unknown Speaker 2:  
 1500 KSTP.
 
-[00:23:05] Unknown Speaker 3 (recording):  
+[00:23:05] TRN/CBC network ID (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:23:28] KSTP Station ID (recording):  
@@ -430,7 +430,7 @@ I think it is arriving from the fax machine even as we speak.
 [00:42:51] Art Bell:  
 Well, you better take a look at that during the break. I've got it here. This is the Ben Gay. This is. No,
 
-[00:42:58] Unknown Speaker 4:  
+[00:42:58] Unknown Speaker 3:  
 No,
 
 [00:42:58] Richard C. Hoagland:  
@@ -664,7 +664,7 @@ Well, but here's the point: what they've done is to put a comparison side by sid
 [01:05:20] Art Bell:  
 All right, hold that. Hold that thought because we're at the bottom of the hour. We will be right back. Richard C. Hoagland is my guest. We have many things to talk about. Stay right where you are. This is CBC.
 
-[01:05:43] Unknown Speaker 5 (recording):  
+[01:05:43] TRN/CBC network ID (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:05:52] Art Bell:  
@@ -994,7 +994,7 @@ Very little.
 [01:26:58] Richard C. Hoagland:  
 All right. We'll finish it after the break.
 
-[01:26:59] Unknown Speaker 6:  
+[01:26:59] Unknown Speaker 4:  
 The break.
 
 [01:27:00] Art Bell:  
@@ -1294,7 +1294,7 @@ All right, that's where we're going to hold it right now. We're at the bottom of
 [01:48:14] Art Bell:  
 They have a frog levitating. Now, how in God's name can magnetism levitate a biological organism? Well, if you want to see it, it's on my website now, under latest news and items. You go take a look. As they say in the article here, seeing is believing. And during the break, Richard can take a look himself. You're listening to the Independent CBC Radio Network.
 
-[01:48:44] Unknown Speaker 3 (recording):  
+[01:48:44] TRN/CBC network ID (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:49:20] Ross Mitchell (recording):  
@@ -1696,7 +1696,7 @@ To Earth, that's in a couple of days. So now, this week and next week, we should
 [02:09:38] Art Bell:  
 All right. On that note, we're going to have to end this hour, and I will take this time to say it's obviously going to be a five-hour program, so those of you who must leave, you can order tapes of this program by calling 1-800-917-4278. Let me give that to you again, please copy it down. 1-800-917-4278. This is CBC.
 
-[02:10:17] Unknown Speaker 7:  
+[02:10:17] Unknown Speaker 5:  
 Are you comfortable?
 
 [02:10:29] Ross Mitchell (recording):  
@@ -2449,7 +2449,7 @@ All right, hold it right there, Richard. When we come back, we are going to make
 [03:09:00] Art Bell:  
 From the high desert, you're listening to the independent CBC Radio Network. A little new bumper music for you.
 
-[03:09:47] Unknown Speaker 5 (recording):  
+[03:09:47] TRN/CBC network ID (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:09:56] KSTP Station ID (recording):  
@@ -2512,7 +2512,7 @@ Right.
 [03:11:07] Art Bell:  
 N-A-V-Y. All right. Hold on. Okay. We're... I'm going to try this.
 
-[03:11:13] Unknown Speaker 8 (recording):  
+[03:11:13] Unknown Speaker 6 (recording):  
 Thank you for calling Old Navy Clothing Company, and welcome to a whole new way of shopping for your family.
 
 [03:11:18] Art Bell:  
@@ -2521,19 +2521,19 @@ Is that the one, Richard?
 [03:11:19] Richard C. Hoagland:  
 Yep. Are you recording?
 
-[03:11:21] Unknown Speaker 8 (recording):  
+[03:11:21] Unknown Speaker 6 (recording):  
 Short-sleeved plaid shirts for men are the item of the week. Just $16.50, regularly $19.50. Limited to supply on hand through March 20th.
 
 [03:11:30] Art Bell:  
 I'm doing a commercial, Richard.
 
-[03:11:31] Unknown Speaker 9 (recording):  
+[03:11:31] Unknown Speaker 7 (recording):  
 For your nearest store locations and phone numbers, press one.
 
 [03:11:34] Art Bell:  
 Okay. That's it.
 
-[03:11:35] Unknown Speaker 9 (recording):  
+[03:11:35] Unknown Speaker 7 (recording):  
 For information about payment methods...
 
 [03:11:37] Art Bell:  
@@ -2698,7 +2698,7 @@ Planets have harmonic sounds. Actually, you can hear them in space. Is that true
 [03:19:23] Richard C. Hoagland:  
 No, there. Look, there is a metaphor between sound and harmonics at the hyperdimensional level of the physics, there is a wave function associated with this physics. So when you when in New Age metaphysics, a lot of times sound is supplemented, is substituted for real wave functions, which are at the level of the ether.
 
-[03:19:48] Unknown Speaker 10:  
+[03:19:48] Unknown Speaker 8:  
 Right, right.
 
 [03:19:49] Richard C. Hoagland:  
