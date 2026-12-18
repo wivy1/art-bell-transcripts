@@ -445,7 +445,7 @@ I think that first of all, I believe that there are there are many highly qualif
 [00:39:38] Art Bell:  
 All right, we've got to hold it there. We'll be right back. Gordon-Michael Scallion is my guest.
 
-[00:39:44] Ross Mitchell:  
+[00:39:44] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:40:39] Art Bell:  
