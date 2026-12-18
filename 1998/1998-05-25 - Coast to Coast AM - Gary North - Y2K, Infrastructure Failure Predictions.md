@@ -10,7 +10,7 @@ I'm Art Bell, and this is indeed another week of Coast to Coast AM underway. Com
 [00:03:26] Art Bell:  
 I'm sure you get the idea. It's called "Two Digits for a Date." It was done for us, as you probably know.
 
-[00:04:10] Ross Mitchell:  
+[00:04:10] Ross Mitchell (recording):  
 From the Kingdom of Nye, across the country, around the world, and throughout the universe. This is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:04:37] Art Bell:  
@@ -427,7 +427,7 @@ Yes, they are doing that. They generally do not discuss year two thousand as the
 [00:39:20] Art Bell:  
 Great. All right, Gary, hold on. We're at the top of the hour. You've got a good rest here. I know I need one after hearing all of this. And I thought I was the Doctor Doom of talk show hosts. My guest is Gary North. He knows about Y2K. I suspect by now we've got your attention. If not, keep listening. Well, actually, if we don't have your attention by now, probably you're not educable, so stay right where you are. We'll be back. This is Coast to Coast AM.
 
-[00:40:28] Ross Mitchell:  
+[00:40:28] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [00:40:44] Art Bell:  
