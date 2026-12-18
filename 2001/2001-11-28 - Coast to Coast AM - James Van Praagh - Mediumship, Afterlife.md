@@ -662,7 +662,7 @@ I would rather do that. People will survive, and if they have the tools, the kno
 And by percentage, as you consider the entire population of the U.S., how many people do you think, percentage-wise, would feel or do feel the way you do?
 
 [00:36:30] Caller 11:  
-Probably more than we think, because I just did a thumbnail. Would you be interested? And I tend to go for the so-called wacky things anyway. So I've gotten quite a few people when I broach the subject and we'd go, "Yeah, I'd like to do that." And you know, we already have some people doing similar things. Well, that doesn't matter.
+Probably more than we think, because I just did a thumbnail. Would you be interested? And I tend to go for the so-called wacky things anyway. So I've gotten quite a few people when I broach the subject who would go, "Yeah, I'd like to do that." And you know, we already have some people doing similar things. Well, that doesn't matter.
 
 [00:36:51] Art Bell:  
 That doesn't matter. Muzzle loaders. Well, it doesn't exactly put you in the mainstream. You classified yourself as pretty weird.
@@ -755,7 +755,7 @@ You know, I think the Bible is a wonderful, wonderful book of some tools of trut
 Yes.
 
 [00:43:18] James Van Praagh:  
-So I don't put a lot of credence in that. And also religions, I think they're the religions are very important because I think every single religion has bits of the truth, but not any one religion has all the truth, and I think religions have come about to the power of man.
+So I don't put a lot of credence in that. And also religions, I think they're the religions are very important because I think every single religion has bits of the truth, but not any one religion has all the truth, and I think religions have come about through the power of man.
 
 [00:43:33] Art Bell:  
 Can you remember, James, the very first time that you had a communication and realized what it was?
