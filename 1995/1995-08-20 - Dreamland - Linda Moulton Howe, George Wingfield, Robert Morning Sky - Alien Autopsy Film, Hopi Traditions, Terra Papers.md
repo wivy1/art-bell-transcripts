@@ -1165,7 +1165,7 @@ And perhaps at some point, the only way that we can understand peace or wisdom o
 [02:04:30] Art Bell:  
 Well, the taste is certainly strong in my mouth. Hold on, just one moment, Robert Morning Sky. We are honored to have him as a guest, a Native American of the Hopi Nation. We'll take more calls in a moment. Many…
 
-[02:04:46] Unknown Speaker 5:  
+[02:04:46] WTAZ weather announcer:  
 Here's the Talk 102 forecast for Central Illinois. Partly…
 
 [02:04:50] Art Bell:  
