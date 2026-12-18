@@ -927,7 +927,7 @@ Yes, but I was relating the possibility false memory syndrome into it or the inj
 [01:14:05] Unknown Speaker 6:  
 Radio that
 
-[01:14:09] Ross Mitchell:  
+[01:14:09] Ross Mitchell (recording):  
 Makes a difference. Talk radio. Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:14:45] Art Bell:  
