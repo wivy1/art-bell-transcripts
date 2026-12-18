@@ -13,7 +13,7 @@ From the high desert and the Great American Southwest, I bid you all good evenin
 [00:06:16] Don Savage:  
 Yeah. Good morning.
 
-[00:06:18] Unknown Speaker 1:  
+[00:06:18] Ray Villard:  
 Good morning.
 
 [00:06:19] Art Bell:  
@@ -94,7 +94,7 @@ All right, Tom Van Flandern, astronomer, has a model, a theory, which suggests t
 [00:11:18] Ray Villard:  
 Models I've heard about for the nucleus. Again, talk of it as sort of a flying rubble pile.
 
-[00:11:23] Unknown Speaker 2:  
+[00:11:23] Unknown Speaker 1:  
 Yes.
 
 [00:11:23] Ray Villard:  
@@ -816,7 +816,7 @@ Yeah, I've heard about that and some other proposals as well to to try to by doi
 [01:49:59] Art Bell:  
 Yes,
 
-[01:49:59] Unknown Speaker 2:  
+[01:49:59] Unknown Speaker 1:  
 Yes.
 
 [01:49:59] Don Savage:  
@@ -942,7 +942,7 @@ All right, to both of you, thank you, and we will look forward to doing it again
 [02:04:32] Don Savage:  
 Thank you, sir.
 
-[02:04:35] Unknown Speaker 3:  
+[02:04:35] Unknown Speaker 2:  
 Okay, thank you, Art. Take care.
 
 [02:04:35] Art Bell:  
