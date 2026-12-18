@@ -4,7 +4,7 @@
 **Guest:** Sean David Morton  
 **Topic:** Predictions  
 
-[00:00:53] Ross Mitchell:  
+[00:00:53] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:01:24] Art Bell:  
@@ -679,7 +679,7 @@ Well, we can also. I mean, I made the prediction as far back as '98 again when I
 [01:02:42] Art Bell:  
 All right, hold it right there. All right. Sean David Morton is my guest. He makes predictions, and he's doing that tonight. We'll find out about the Bush presidency, probably coming up in a moment from the High Desert. This is Coast to Coast AM.
 
-[01:04:06] Ross Mitchell:  
+[01:04:06] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:04:41] Art Bell:  
