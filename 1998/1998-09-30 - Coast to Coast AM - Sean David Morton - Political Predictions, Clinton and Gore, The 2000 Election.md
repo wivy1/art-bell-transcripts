@@ -28,7 +28,7 @@ Hot Talk 970 WMAY. I'm T.J. Hart. These are the stories we're following. Republi
 [00:06:27] Unknown Speaker 2:  
 970 WMAY Satellite Weather brought to you by Jim Xamis in Lincoln. Looking for a few good people? Call 732-2111. Windy and much cooler overnight. A low of 45. Cooler on Thursday with a high of just 62. Friday's high 65. Hot talk 970 WMAY.
 
-[00:06:43] Unknown Speaker 3:  
+[00:06:43] CBC network ID:  
 This is the CBC Radio Network.
 
 [00:07:24] Art Bell:  
