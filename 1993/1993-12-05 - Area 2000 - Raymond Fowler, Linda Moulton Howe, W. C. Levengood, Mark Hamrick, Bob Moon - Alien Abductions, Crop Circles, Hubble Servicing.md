@@ -459,7 +459,7 @@ Okay. They say you got a go for release.
 [00:54:40] Unknown Speaker 2:  
 Expect twenty pulses on the arm. Okay, no hands! Is going to be twenty pulses on the heart rate for a shut burn.
 
-[00:54:48] Unknown Speaker 2:  
+[00:54:48] Unknown Speaker 2 (recording):  
 Okay.
 
 [00:54:49] Bob Moon:  
