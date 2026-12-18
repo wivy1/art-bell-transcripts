@@ -1152,7 +1152,7 @@ We there is a well. It's a new it's a new type of techno scientific discipline w
 [01:37:43] Art Bell:  
 All right. All right, Charles. Hold on. We're at the bottom of the hour. It is tomorrow tomorrow's world today, and you've got to kind of get in this to understand what it is he's talking about. But what he's really saying is, it's all here now. It's just learning to use it. We'll be right back.
 
-[01:38:34] Ross Mitchell:  
+[01:38:34] Ross Mitchell (recording):  
 Toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the ZBC Radio
 
 [01:38:54] Art Bell:  
@@ -1563,7 +1563,7 @@ Oh, absolutely.
 [01:58:49] Art Bell:  
 All right. I don't know if I am, but we'll try. Monsters from me. In other words, once you can manipulate at the molecular level anything you want. Imagine our minds conceive of things sometimes that are not so good. Suppose one of those got built.
 
-[01:59:38] Ross Mitchell:  
+[01:59:38] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [02:00:00] Art Bell:  
