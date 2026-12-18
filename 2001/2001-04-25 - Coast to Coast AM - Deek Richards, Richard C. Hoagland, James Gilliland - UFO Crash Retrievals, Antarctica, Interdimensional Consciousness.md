@@ -2141,7 +2141,7 @@ We're not like NASA or SETI, but, you know, we've delivered. Actually, we've del
 Well, I noticed that at one point when you were filming one of the objects, it was particularly bright. You said, "I'm watching it with one eye through the viewfinder, and my other eye is seeing more than the camera is seeing." You were saying it was a gold color, and were you able to discern shape?
 
 [01:41:16] James Gilliland:  
-Well, that particular object, it morphed into as many as four balls, but in the naked eye it was gold color and it kept expanding out. It would morph into four like a long wing with four lights on it, but the camcorder could only pick up one light. Unfortunately, it's- if we just- if we had a real nice digital camera or something of that nature, we could probably pick up a lot more detail.
+Well, that particular object, it morphed into as many as four balls, but in the naked eye it was gold color and it kept expanding out, and it would morph into four like a long wing with four lights on it, but the camcorder could only pick up one light. Unfortunately, it's- if we just- if we had a real nice digital camera or something of that nature, we could probably pick up a lot more detail.
 
 [01:41:45] Art Bell:  
 All right, tell me what's available to be seen on your website.
