@@ -1867,7 +1867,7 @@ I'm trying to give back to the senior class of Strongsville.
 Less homework.
 
 [01:32:35] Caller 14 (Connor):  
-You know, give back to students. You know, there's some things that maybe they are not happy with at the school.
+You know, give back to the students. You know, there's some things that maybe they are not happy with at the school.
 
 [01:32:40] Art Bell:  
 It was called Election, by the way. The movie was simply called Election, so you're going to want to see that as soon as you can.
@@ -1903,7 +1903,7 @@ I don't even want to come up with a slogan. I mean, I just have-I have lots of f
 You've got to have slogans.
 
 [01:33:51] Caller 14 (Connor):  
-Well, I have a couple slogans. I put as jokes on campaign signs.
+Well, I have a couple slogans I put as jokes on campaign signs.
 
 [01:33:55] Art Bell:  
 Like what?
@@ -1957,7 +1957,7 @@ Absolutely.
 How does it? I'm curious. How does it play in the afternoon? In the middle of the day, you wouldn't think a program like this would play because it just belongs at night, but they're doing it with success, I guess, huh?
 
 [01:35:18] Caller 15:  
-Well, I've been listening. I did miss last night, so I caught it. A lot of it between 12 noon and 3.
+Well, I've been listening. I did miss last night, so I caught it, a lot of it, between 12 noon and 3.
 
 [01:35:27] Art Bell:  
 Well, listen. Do you obviously must claim? Yeah, you're the dog. You must claim to be the Antichrist.
