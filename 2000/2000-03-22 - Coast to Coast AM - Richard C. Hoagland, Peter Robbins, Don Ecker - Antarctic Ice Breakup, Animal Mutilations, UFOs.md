@@ -29,13 +29,13 @@ Boy, I'll say.
 From UPI, what is intriguing is the author of the headlines, because the author is none other than James Oberg, who I have personally clashed with over analysis, very different analyses of the famed STS-48 video.
 
 [00:01:07] Art Bell:  
-Listen, you and I are going to go for a long time on the Mars Lander thing. Just before we get into that, okay? I would like comments from you on a couple of other stories that I think are really important, like this biggest ever iceberg breaking off the Ross Ice Shelf, or about to. That's big, Richard. 183 miles by 22 in width.
+Listen, you and I are going to go for a long time on the Mars Lander thing. Just before we get into that, okay? I would like comments from you on a couple of other stories that I think are really important, like this biggest ever iceberg breaking off the Ross Ice Shelf, or about to. That's big, Richard. 183 miles by 22 miles in width.
 
 [00:01:30] Richard C. Hoagland:  
 Yeah, that's apparently we're monitoring this by satellite and seeing the fissures in the cracks, and it's only a matter of time. Well, this indicates that there is a global warming in progress, and the only question is, you know, per two authors that I know wrote a book on this, what's the cause of the warming? I mean, I must say, folks, I read Art and Whitley's book, and I highly recommend it. It's well written, it's exciting, it's also real. It's grounded in some very interesting data, particularly the ice core analyses, which show you can flip back and forth in these remarkable climatological extremes in a matter of incredibly brief periods of time, days or even less.
 
 [00:02:09] Art Bell:  
-Matter of fact, there was a story on that the other day, and people had been saying, no, no, no, no, these shifts do not occur that quickly, bullpucky. They sure do.
+As a matter of fact, there was a story on that the other day, and people had been saying, no, no, no, no, these shifts do not occur that quickly, bullpucky. They sure do.
 
 [00:02:18] Richard C. Hoagland:  
 They do.
@@ -44,7 +44,7 @@ They do.
 All right.
 
 [00:02:21] Richard C. Hoagland:  
-So, but you and Whitley have focused on the possibility that this is global warming mandated by too much carbon dioxide being put in the atmosphere from the burning of fossil fuels, or a natural cycle. Well, the natural cycle is what I'm voting on, and the hyperdimensional model predicts, as I said in the paper that I wrote a couple years ago, which is still there on the Enterprise website, that this in fact would be occurring, and it's interesting because the hyperdimensional model can absolutely make the climate turn on a dime with no apparent reason, and we have good previous historical data of both warming and cooling, dramatic coolings that take place in a chillingly brief period of time, to coin a phrase, and someday you and I are going to have to do a show where we bring all that stuff to the board, get a couple of good meteorologists or climatologists on, and discuss the correlations that go back centuries, if not millennia, because this is going to affect everybody and everything. And of course, what we're all worried about in terms of the Antarctic is that if you have the Ross Ice Shelf break off, then that means that more ice will come down from the interior.
+So, but you and Whitley have focused on the possibility that this is global warming mandated by too much carbon dioxide being put in the atmosphere from the burning of fossil fuels, or a natural cycle. Well, the natural cycle is what I'm voting on, and the hyperdimensional model predicts, as I said in the paper that I wrote a couple years ago, which is still there on the Enterprise website, that this in fact would be occurring, and it's interesting because the hyperdimensional model can absolutely make the climate turn on a dime with no apparent reason, and we have good previous historical data of both warming and cooling, dramatic coolings that take place in a chillingly brief period of time, to coin a phrase, and someday you and I are going to have to do a show where we bring all that stuff to the fore, get a couple of good meteorologists or climatologists on, and discuss the correlations that go back centuries, if not millennia, because this is going to affect everybody and everything. And of course, what we're all worried about in terms of the Antarctic is that if you have the Ross Ice Shelf break off, then that means that more ice will come down from the interior.
 
 [00:03:27] Art Bell:  
 That's right.
@@ -149,7 +149,7 @@ I mean, there's got to be a justification for it.
 I would imagine public safety. You know, general public welfare, which means it's a big story. It's a big thing they're trying to cover up. So I hope Linda is there, and I hope she's safe and I hope we can track her down and you have her on tomorrow night.
 
 [00:11:18] Art Bell:  
-No, no, I don't. No, the minute that listen, I'm telling you what happened. I sent her this story. I got it very early about Oregon, and she called me back and she said, "Art, there's a gag order." I talked to the gentleman up there named Lewis who is investigating all of this, and he said he can't talk about it. And then all of a sudden I can't yeah that's right and I can't get hold of I can't get a hold of him. Kimball Lewis. Kimball Lewis. Kimball Lewis, and I can't get a hold of him, and that was the last message I got from Linda. She hasn't been available by phone. I she's taken off to Oregon. I really do.
+No, no, I don't. No, the minute that listen, I'm telling you what happened. I sent her this story. I got it very early about Oregon, and she called me back and she said, "Art, there's a gag order." I talked to the gentleman up there named Lewis who is investigating all of this, and he said he can't talk about it. And then all of a sudden I can't yeah that's right and I can't get hold of I can't get a hold of him. Kimball Lewis. Kimball Lewis. Kimball Lewis, and I can't get a hold of him, and that was the last message I got from Linda. She hasn't been available by phone. I think she's taken off to Oregon. I really do.
 
 [00:12:02] Richard C. Hoagland:  
 Well, we know she's a curious person, and if I were her, I would probably do the same thing. I just hope she took her cell phone with her.
@@ -338,7 +338,7 @@ Well, maybe, but when you start wielding around X Files comments, it gets attent
 Yes, it does.
 
 [00:20:54] Art Bell:  
-All right. Well, listen. Bless your heart for coming on the air no notice with me, I can stay in touch with you on this, I sure would like to do so.
+All right. Well, listen. Bless your heart for coming on the air no notice with me. And if I can stay in touch with you on this, I sure would like to do so.
 
 [00:21:03] Caller 1 (Stephanie Nutt):  
 I would be more than happy to do so.
@@ -458,7 +458,7 @@ Now, on to something else. UPI, a NASA spokesperson has vigorously denied a Unit
 Yeah, this is a major accusation against the agency. And what's bizarre, as I said to you off the air, we were talking about this, it's coming not from UPI. I mean UPI is the other big you know wire service compared to AP, Associated Press, United Press International is what the UPI initials stand for. But the guy who actually wrote this is Jim Oberg, who, as I said earlier, we locked horns with. Jim Oberg was a former employee of NASA. In fact, he may still be an employee of NASA, based out of Houston, out of the Johnson Space Center. He is a propulsion engineer, and I think he actually works for a subcontractor, not directly for the agency, to clear that up. But the point is, he is very close to the Houston folks, and for him to do this story, basically nailing JPL.
 
 [00:26:10] Art Bell:  
-Well, now this is. Let me tell you something now. Well, yeah, by James space writer for UPI. Yep, yeah, you're right.
+Well, now this is. Let me tell you something now. Well, yeah, by James Oberg, space writer for UPI. Yep, yeah, you're right.
 
 [00:26:18] Richard C. Hoagland:  
 And I listened to his commentary on a BBC broadcast this afternoon. That unfortunately, because of copyright, we can't run. And what's really remarkable is this is one NASA center attacking another NASA center through the guise of Jim Oberg, and it's the Houston center, Johnson, that wants to go to Mars quickly with men and women, a la Mission to Mars.
@@ -535,7 +535,7 @@ Well, maybe it is leaking, and we just don't recognize the leaks yet.
 Well, I mean, it would leak big time. Somebody finally would stumble in front of a camera and say, "Look, I'm a NASA employee. Here's what I know. The world has a right to know this."
 
 [00:32:10] Richard C. Hoagland:  
-I hate to say it, but I don't agree. I'll tell you why. We've known about Cydonia for 25 years.
+I hate to say it, but I don't agree, and I'll tell you why. We've known about Cydonia for 25 years.
 
 [00:32:18] Art Bell:  
 Well, yes, as a debate.
