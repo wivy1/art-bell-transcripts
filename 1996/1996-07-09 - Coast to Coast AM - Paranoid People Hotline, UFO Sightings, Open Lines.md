@@ -56,7 +56,7 @@ Who are you talking about?
 [00:25:40] Caller 1 (Jim):  
 SMI. The guy used language, you know.
 
-[00:25:44] Unknown Speaker 1:  
+[00:25:44] Caller 1 (Jim):  
 SMI.
 
 [00:25:44] Art Bell:  
