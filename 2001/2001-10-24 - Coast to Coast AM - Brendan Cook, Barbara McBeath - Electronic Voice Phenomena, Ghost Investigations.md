@@ -728,7 +728,7 @@ Right.
 It wasn't moving, and it went on for about twenty minutes. Any ideas?
 
 [00:33:50] Art Bell:  
-Yeah, Venus. It sounds like.
+Yeah, Venus it sounds like.
 
 [00:33:51] Caller 11 (Kathy):  
 No, it really wasn't Venus because Venus rose later.
@@ -749,7 +749,7 @@ Yeah.
 And it appears to move up and down, back and forth. It sometimes it zigzags. It really, your eyes do strange things with Venus.
 
 [00:34:18] Caller 11 (Kathy):  
-I know what you're saying. It didn't move. It just flashed, and all the other stars were really bright, and you know the sky was totally clear, no clouds or anything. So it was very strange. I'd never seen anything like it.
+Yeah, I know what you're saying. It didn't move. It just flashed, and all the other stars were really bright, and you know the sky was totally clear, no clouds or anything. So it was very strange. I'd never seen anything like it.
 
 [00:34:30] Art Bell:  
 Well, in that case, maybe you have joined the many.
