@@ -8,7 +8,7 @@
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:26] Art Bell:  
-From the high desert and the Great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many prolific time zones. From the Tahitian and Hawaiian island chains in the west, eastward to the Caribbean and the U.S. Virgin Islands, south all the way into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. Good morning, I'm Art Bell. We are going to do two things this night. One is we are going to talk to a woman named Teresa Martino, or T. Martino. She wrote a book called The Wolf, the Woman, the Wilderness: A True Story of Returning Home. It's a born free kind of thing. I don't know if you've ever been around a wild animal or not. I have. As you know, I have my little wild animal Comet, but absolutely wild he was, and now a year later, and it's been about a year. He's about three quarters domesticated, and I'm not sure that last quarter will ever change. It may. I don't know. I watch him by the day, and I see little niches of change in my Comet. And he gets just a little closer to human beings, but we are still not his favorite things in all the world. But he's getting better. A wild animal is an incredible thing to behold, absolutely incredible. In the case of Teresa Martino, she lives, I believe, on an island off the state of Washington, and she has wolves. Lots. I guess she decided to take one back into the wilderness and teach it how to be a wolf again. At least I think that's what we're talking about here, and it should be quite a story. That'll be coming up here in a moment, and then later this morning, ah, we are going to do what I have been fearing in a way. Ah, we are going to have Richard C. Hoagland on with others who have just returned from Egypt, and we are going to absolutely blow the lid off what's going as you know, I'm going to Egypt in October, and there have been some people who have called up the travel service that they're booked with to come with us to Egypt, and they have said, "Does this mean we can't go into Egypt?" No, of course not. Does it mean I may not be able to go into Egypt? Yes, it may mean that I may have to stay on the ship after tonight's show. I don't know. There are things going on over there that I will not detail now. I will let Richard and his agent, and I say agent, somebody who went to Egypt for him and just literally returned today with goods, the evidence. The evidence. I will let them detail it for you. It's wild, really wild, and there is going to be a bit of an explosion politically in Egypt later today. So that's about all I can tell you or will tell you right now. That'll be coming up at midnight Pacific time in about an hour and fifty minutes. So we're going to find out about a woman who actually, for months, went into the wilderness with a wolf.  All right, here we go. Here is T for Teresa Martino. Teresa, welcome to the program.
+From the high desert and the Great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many prolific time zones. From the Tahitian and Hawaiian island chains in the west, eastward to the Caribbean and the U.S. Virgin Islands, south all the way into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. Good morning, I'm Art Bell. We are going to do two things this night. One is we are going to talk to a woman named Teresa Martino, or T. Martino. She wrote a book called The Wolf, the Woman, the Wilderness: A True Story of Returning Home. It's a born free kind of thing. I don't know if you've ever been around a wild animal or not. I have. As you know, I have my little wild animal Comet, but absolutely wild he was, and now a year later, and it's been about a year. He's about three quarters domesticated, and I'm not sure that last quarter will ever change. It may. I don't know. I watch him by the day, and I see little niches of change in my Comet. And he gets just a little closer to human beings, but we are still not his favorite things in all the world. But he's getting better. A wild animal is an incredible thing to behold, absolutely incredible. In the case of Teresa Martino, she lives, I believe, on an island off the state of Washington, and she has wolves. Lots of wolves. And I guess she decided to take one back into the wilderness and teach it how to be a wolf again. At least I think that's what we're talking about here, and it should be quite a story. That'll be coming up here in a moment, and then later this morning, ah, we are going to do what I have been fearing in a way. Ah, we are going to have Richard C. Hoagland on with others who have just returned from Egypt, and we are going to absolutely blow the lid off what's going as you know, I'm going to Egypt in October, and there have been some people who have called up the travel service that they're booked with to come with us to Egypt, and they have said, "Does this mean we can't go into Egypt?" No, of course not. Does it mean I may not be able to go into Egypt? Yes, it may mean that I may have to stay on the ship after tonight's show. I don't know. There are things going on over there that I will not detail now. I will let Richard and his agent, and I say agent, somebody who went to Egypt for him and just literally returned today with goods, the evidence. The evidence. I will let them detail it for you. It's wild, really wild, and there is going to be a bit of an explosion politically in Egypt later today. So that's about all I can tell you or will tell you right now. That'll be coming up at midnight Pacific time in about an hour and fifty minutes. So we're going to find out about a woman who actually, for months, went into the wilderness with a wolf.  All right, here we go. Here is T for Teresa Martino. Teresa, welcome to the program.
 
 [00:04:33] Teresa Martino:  
 Thanks, Art.
@@ -74,7 +74,7 @@ No,
 There. That's the sad part about doing the rescue work. Is people get them as pets and think they'll be able to make good pets, and they just don't. They don't belong in captivity. They belong wild. But the animals that are in captivity now, I just I can't stand to see them put down. So that's why I try and you know keep them and have a place for them.
 
 [00:06:31] Art Bell:  
-Teresa, what happens if you get a wolf from the moment it's born and treat it instead as a dog? Can it then be domestic, or is a wild wolf, from day one. No matter what you do,
+Teresa, what happens if you get a wolf from the moment it's born and treat it instead as a dog? Can it then be domestic, or is a wild wolf a wild wolf from day one, no matter what you do?
 
 [00:06:48] Teresa Martino:  
 It'll still be wild. That it will really bond to you. It'll bond to the people that it has known as a cub, really closely bond to them. And they're so intelligent and loyal. That's the thing that attracts people to them. And you know, just that bonding is incredible. But they won't. In fact, I have one purebred tundra here. But only the people that knew him when he was young. He was actually going to be in the movies as a movie animal. Oh. And the woman who was going to was the trainer for him got into a car accident, and so he came from one place to my rescue place. Right. And he will only let the people see him who knew him as a young animal. Anyone else, he hides.
@@ -98,7 +98,7 @@ Began running into walls until he bloodied himself.
 Ooh!
 
 [00:08:31] Art Bell:  
-Was as wild as any animal I have ever seen in my whole life. Either had no contact with humans or bad contact. But then Teresa, ah, he was so wild. I mean, so totally out of control that we had to. He lived in our bathroom for about a half a year. Didn't come out of the bathroom.
+Was as wild as any animal I have ever seen in my whole life. Either had no contact with humans or bad contact. But then Teresa, ah, he was so wild. I mean, so totally out of control that we had to. He lived in our bathroom for about a half a year. Couldn't come out of the bathroom.
 
 [00:08:55] Teresa Martino:  
 Whoa!
@@ -116,7 +116,7 @@ That's right. Then slowly he ventured out from there, and now his new home is be
 I couldn't have a water bed.
 
 [00:09:37] Art Bell:  
-Now this cat is bonded to me, Teresa. And when I say bonded to me, I really mean that. If anybody else comes in this house, anybody, like a shot, he's gone. Now I passed by the part where he bloodied my hand and sent me to the hospital. He doesn't do that anymore, and I can pick him up. And we have bonded. I have bonded with this animal. But anybody else, and he will be behind that bed, like an orange flash, and doesn't want anything to do with him. This is a wild barrel animal, but he has bonded with me, and I guess you're telling me that's what can occur with the wolf.
+Now this cat is bonded to me, Teresa. And when I say bonded to me, I really mean that. If anybody else comes in this house, anybody, like a shot, he's gone. Now I passed by the part where he bloodied my hand and sent me to the hospital. He doesn't do that anymore, and I can pick him up. And we have bonded. I have bonded with this animal. But anybody else, anybody else, and he will be behind that bed, like an orange flash, and doesn't want anything to do with him. This is a wild feral animal, but he has bonded with me, and I guess you're telling me that's what can occur with the wolf.
 
 [00:10:22] Teresa Martino:  
 That's what happens with the wolf. Yeah. And I have a wolf den under my house. I have a wolf den. A 15 foot wolf den. Yeah, the wolves dug a big tunnel and then a den at the end of it, and they go down in there. And I've crawled down in there too. It's really cool. Except one time it collapsed and I was standing over the top of it during after a really heavy rain, and I kind of went through the top of the wolf den into the kind of chamber wolf kind of room underneath.
@@ -260,7 +260,7 @@ I, of course, I'm in the desert. We have coyotes here. Can you tell me what the 
 And a wolf? Well, coyotes, number one, are smaller and more solitary. Though there has been some animals that have packed up actually in Yellowstone. Wolves are much more social, much more group orientated, and much shyer. And that is why I think the coyotes did okay when the wolves really didn't. You know, when the wolves got exterminated, well, coyotes were able to survive.
 
 [00:21:48] Art Bell:  
-The coyotes don't seem to want to have anything to do with humans at all. Out here, yeah, they take off. You know, every now and then I'll see one traipsing across the yard or nearby, but they take off. Now it is very bizarre. At night here, I will hear coyotes outside, very close. They get very close. Yip kind of sound. Yeah, and it's very eerie at times. When they're making that sound, is that have something to do with mating calls, or are they just talking to each other, or what are they doing?
+The coyotes don't seem to want to have anything to do with humans at all. Out here, yeah, they take off. You know, every now and then I'll see one traipsing across the yard or nearby, but they take off. Now it is very bizarre. At night here, I will hear coyotes outside, very close. They get very close. Yip, yip, yip, yip kind of sound. Yeah, and it's very eerie at times. When they're making that sound, is that have something to do with mating calls, or are they just talking to each other, or what are they doing?
 
 [00:22:23] Teresa Martino:  
 They're doing a coyote version of the I had to say that. Well, they're probably talking about a lot of different things. You know how the hunting is, what the wife's up to, where the kids are.
@@ -281,7 +281,7 @@ Yeah, I was really able to do that with Mackenzie, but and with the different ta
 Why are wolves in trouble?
 
 [00:23:47] Teresa Martino:  
-Well, the biggest it's we're in trouble too. Part of it is the fact that the wilderness is being so designated, and they require the top predators require a lot of space in order to survive. Need a lot of land, and that land is disappearing.
+Well, the biggest it's we're in trouble too. Part of it is the fact that the wilderness is being so decimated, and they require the top predators require a lot of space in order to survive. Need a lot of land, and that land is disappearing.
 
 [00:24:04] Art Bell:  
 How much territory does a wolf in the wild generally claim as its own?
@@ -524,7 +524,7 @@ Yeah. Whoa!
 There they go.
 
 [00:41:10] Art Bell:  
-Yeah, there they go. Now somebody writes and asks, aren't you please ask Teresa how a hybrid wolf dog is for a pet?
+Yeah, there they go. Now somebody writes and asks, Art, can you please ask Teresa how a hybrid wolf dog is for a pet?
 
 [00:41:21] Teresa Martino:  
 You know, I can't say that I really. I try not to be judgmental on anyone because life is too complex to do that. But to be honest with you, I have my hesitation about having them as pets.
@@ -910,37 +910,37 @@ I think it's something that we're missing in our hearts. I think we're missing t
 [01:07:37] Art Bell:  
 I agree. Oh, west of the Rockies, you're on the air with Teresa Martino.
 
-[01:07:43] Caller 4:  
+[01:07:43] Caller 4 (Colin):  
 Hi.
 
 [01:07:43] Teresa Martino:  
 Hi.
 
-[01:07:43] Caller 4:  
-I'd like to know. I'm calling from Washington.
+[01:07:43] Caller 4 (Colin):  
+I'd like to know. I'm Colin from Washington.
 
 [01:07:46] Art Bell:  
 Okay.
 
-[01:07:46] Caller 4:  
+[01:07:46] Caller 4 (Colin):  
 Huh? I'd like to know. Would they? I heard they're going to bring wolves in the national parks up here. I'd like to know if they would still bring them. They're still going to bring them up here?
 
 [01:07:56] Teresa Martino:  
 I think they are. Yeah. The Olympics, you mean?
 
-[01:07:59] Caller 4:  
+[01:07:59] Caller 4 (Colin):  
 Yeah. Yeah.
 
 [01:07:59] Teresa Martino:  
 I think they are. I think they decided to pass that.
 
-[01:08:02] Caller 4:  
+[01:08:02] Caller 4 (Colin):  
 You know when they're going to start bringing them?
 
 [01:08:04] Teresa Martino:  
 I don't know.
 
-[01:08:07] Caller 4:  
+[01:08:07] Caller 4 (Colin):  
 Oh. Well, I just want to say, how many wolves do you have? Because I've just been listening from eleven o'clock.
 
 [01:08:13] Teresa Martino:  
@@ -949,7 +949,7 @@ I have a half wolves. I have one that's a half-bred and two wolves.
 [01:08:17] Art Bell:  
 And she took one wolf back to the wilderness over a period of about a year. She reintroduced this wolf named Mackenzie back to the wilderness, and she actually went with this wolf day by day to reintroduce it to being a wolf.
 
-[01:08:38] Caller 4:  
+[01:08:38] Caller 4 (Colin):  
 Well, that would be kind of sad for me doing that.
 
 [01:08:41] Teresa Martino:  
