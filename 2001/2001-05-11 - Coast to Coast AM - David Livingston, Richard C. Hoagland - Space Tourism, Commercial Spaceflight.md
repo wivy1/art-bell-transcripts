@@ -833,7 +833,7 @@ Okay, and I think it's really important after I lay out this timeline, to show w
 Huh.
 
 [01:26:32] David Livingston:  
-Okay. In 20 in 30 years later, we made our first flight to the moon. So technology advanced us the first time 36 years to crossing the ocean, then another 30 years, and we're landing on the moon in on April 17, 1972.
+Okay. In 20- in 30 years later, we made our first flight to the moon. So technology advanced us the first time 36 years to crossing the ocean, then another 30 years, and we're landing on the moon in on April 17, 1972.
 
 [01:26:49] Art Bell:  
 That is amazing, all by itself.
@@ -863,7 +863,7 @@ Look at what's happened in genetics, medicine, medical equipment. We've brought 
 All right. Well, you've asked the question. What's the answer, Richard?
 
 [01:28:24] Richard C. Hoagland:  
-Well, the answer is a cover-up. The answer is, I think, specifically a plan to keep the human race tethered to the Earth, because you know this is my perspective now, and David does not have to share this necessarily. But we found stuff, and if you democratize space, Art, if you allow business and ordinary people and the Dennis Titos of the world to go out there and look with their own eyes, oh my God! At some point, they're going to see something they're not supposed to see. So what we have instead is this elite group of 145 astronauts who are being paid. What's the average salary per year, David, for an astronaut?
+Well, the answer is a cover-up. The answer is, I think, specifically a plan to keep the human race tethered to the Earth, because you know this is my perspective now, and David does not have to share this necessarily. But we found stuff, and if you democratize space, Art, if you allow business and ordinary people and the Dennis Titos of the world to go out there and look with their own eyes, oh my God! At some point, they're going to see something they're not supposed to see. So what we have instead is this elite group of 145 astronauts who are being paid money. What's the average salary per year, David, for an astronaut?
 
 [01:29:06] David Livingston:  
 I'm sorry, I can't tell you off the top of my head.
