@@ -1853,7 +1853,7 @@ A view?
 A moonscape view?
 
 [01:38:25] Richard C. Hoagland:  
-A room with a view? A room with a view? You know, choice real estate. We cannot apply conventional terrestrial late 20th century economics to this. If there's one thing I can say with absolute certainty, and I believe there's not very many things I can say with certainty other than this stuff is real, I can say this. We're talking about high-rise structures, right?
+A room with a view? A room with a view? You know, choice real estate. We cannot apply conventional terrestrial late 20th century economics to this. If there's one thing I can say with absolute certainty, believe me, there's not very many things I can say with certainty other than this stuff is real, I can say this. We're talking about high-rise structures, right?
 
 [01:38:47] Art Bell:  
 Right.
@@ -1869,7 +1869,7 @@ But it's interesting that the stuff we have found, and it's very tall, it would 
 It would be a room with a view, Richard, how many windows have you found? I or is that a silly question?
 
 [01:39:50] Richard C. Hoagland:  
-It's a silly question. It's too many to count. When you see the pictures, Art, you'll know why. This is-I mean, this is really kind of. The Constitution forbids people cruel and unusual punishment, and I am subjecting Art Bell to cruel and unusual punishment tonight.
+It's a silly question. There's too many to count. When you see the pictures, Art, you'll know why. This is-I mean, this is really kind of. The Constitution forbids people cruel and unusual punishment, and I am subjecting Art Bell to cruel and unusual punishment tonight.
 
 [01:40:02] Art Bell:  
 It is because I've not seen them, and I long to see them.
@@ -1887,7 +1887,7 @@ I'm even able to impress very very skeptical New York producers. That's how good
 So what do they come to you afterwards and say?
 
 [01:40:22] Richard C. Hoagland:  
-Well, they're boggled because, I frankly think they're more boggled by the political implications and by the technical because they don't really understand what it means to have discovered this much stuff, this vast and this old. We don't think normally in these timeframes. This is cosmic time. This is more the scale of my dear friend Arthur C. Clarke. That's why I opened my presentation at Ohio State with a reprise of 2001.
+Well, they're boggled because, I frankly think they're more boggled by the political implications than by the technical because they don't really understand what it means to have discovered this much stuff, this vast and this old. We don't think normally in these timeframes. This is cosmic time. This is more the scale of my dear friend Arthur C. Clarke. That's why I opened my presentation at Ohio State with a reprise of 2001.
 
 [01:40:49] Art Bell:  
 Yes, Ohio. 2001,
