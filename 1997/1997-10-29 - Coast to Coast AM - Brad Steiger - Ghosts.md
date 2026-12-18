@@ -4,7 +4,7 @@
 **Guest:** Brad Steiger  
 **Topic:** Ghosts  
 
-[00:00:02] Unknown Speaker 1:  
+[00:00:02] Unknown Speaker 1 (recording):  
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:18] Art Bell:  
