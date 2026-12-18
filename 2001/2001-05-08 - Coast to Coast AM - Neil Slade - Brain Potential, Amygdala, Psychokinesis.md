@@ -2060,7 +2060,7 @@ I mean, suppose, for example, just as an example, that we were to have millions 
 I think it would depend on what you're visualizing or what that key idea might be.
 
 [02:52:09] Art Bell:  
-Well, let's say that you're. Let's just for grins say that you're trying to cause a realization among all peoples that the environment is in trouble and that people have to take individual and collective action and get up their butts and do something about the environmental difficulties we have. I'm just this is all pure conjecture, and it's something I've been thinking about as a possible experiment.
+Well, let's say that you're. Let's just for grins say that you're trying to cause a realization among all peoples that the environment is in trouble and that people have to take individual and collective action and get off their butts and do something about the environmental difficulties we have. I'm just this is all pure conjecture, and it's something I've been thinking about as a possible experiment.
 
 [02:52:41] Neil Slade:  
 Yeah, the only problem I would see there would be how would you measure your results? You know, if you have a fairly if it's a
@@ -2171,7 +2171,7 @@ All right. Thank you very much. And Neil, hold on. We're at the bottom of the ho
 KCMO.
 
 [03:02:14] Art Bell:  
-Once again, back to Neil Slade. Neil, you're back on the air again. By the way, for all of Neil Slade's products, the Brain Books and CDs, all of it available at an 800 number, or technically 888-331-7589. That's triple eight 331-7589. And you recommend they begin with your first book if they are a beginner, right?
+Once again, back to Neil Slade. Neil, you're back on the air again. By the way, for all of Neil Slade's products, the Brain Books and the CDs, all of it available at an 800 number, or technically 888-331-7589. That's triple eight 331-7589. And you recommend they begin with your first book if they are a beginner, right?
 
 [03:02:43] Neil Slade:  
 If you haven't bought a Brain Book, definitely Frontal Lobes Supercharge is the book, and it's got all the stuff you need to know. And you can get any other books in addition to that. And like I said, there's a complete set that's like it's got eight hours of brain music, and it's got three or five books in it.
@@ -2339,7 +2339,7 @@ Yeah, I've heard of people like that.
 This was before the days of the LCDs. It would just he would just kill him.
 
 [03:12:42] Neil Slade:  
-I have I know a gentleman like that, and I met him at the bookstore. And he is a scientist, in fact, and he has friends who are electrical engineers. And one of his friends absolutely forbids him to walk to his laboratory workplace because once, when he does, all the equipment starts going haywire. And this is a scientist who is who has this problem. So I've heard of this before. Yep.
+I have I know a gentleman like that, and I met him at the bookstore. And he is a scientist, in fact, and he has friends who are electrical engineers. And one of his friends absolutely forbids him to walk into his laboratory workplace because once, when he does, all the equipment starts going haywire. And this is a scientist who is who has this problem. So I've heard of this before. Yep.
 
 [03:13:16] Caller 16 (Steve):  
 Okay. So have you heard of the song "Cloudbusting" by Kate Bush?
@@ -2384,7 +2384,7 @@ Las Vegas.
 Oh, Las Vegas, over the hill. All right.
 
 [03:16:37] Caller 17:  
-You know, it's funny you just talked about that because I was going to ask about how to kind of stop, you know, if you don't want it, it's or you know, you never even tried to have this stuff, you know, with your brain and everything. It comes as a surprise and it's something you're not used to. You kind of want to get rid of it, you know. I mean, if you don't know how to deal with it.
+You know, it's funny that you just talked about that because I was going to ask about how to kind of stop, you know, if you don't want it, it's or you know, you never even tried to have this stuff, you know, with your brain and everything. It comes as a surprise and it's something you're not used to. You kind of want to get rid of it, you know. I mean, if you don't know how to deal with it.
 
 [03:16:59] Art Bell:  
 Oh no, I agree with that completely.
