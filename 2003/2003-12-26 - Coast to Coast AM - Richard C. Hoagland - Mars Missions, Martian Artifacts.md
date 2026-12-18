@@ -1763,7 +1763,7 @@ Pretty interesting, but he hasn't changed his core views.
 When you talk to him, let's see what goes on.
 
 [01:44:53] Art Bell:  
-Fine. Fine, but I know that he hasn't changed his core views and I've interviewed Dr. Ross, and I just know that what he believes so passionately has not changed. And nor would that be the case with most religious fundamentalists. The average Catholic out there is going to write and say, hey, no problem, I don't have any problem with this kind of information. It doesn't conflict with what I believe, and that's quite correct. But that average Catholic needs to understand that there are fundamentalists in many faiths, not just Christianity, who would be extremely challenged by the information.
+Fine. Fine, but I know that he hasn't changed his core views and I've interviewed Dr. Ross, and I just know that what he believes so passionately has not changed. And nor would that be the case with most religious fundamentalists. The average Catholic out there is going to write in and say, hey, no problem, I don't have any problem with this kind of information. It doesn't conflict with what I believe, and that's quite correct. But that average Catholic needs to understand that there are fundamentalists in many faiths, not just Christianity, who would be extremely challenged by the information.
 
 [01:45:37] Richard C. Hoagland:  
 Well, life is a challenging experience, Art, and fortunately, most of us are, I think, up to the challenge, and that's why it's time now that we join this discussion and we confront the implications, because for instance, it says biblically that God created man in His image, right?
