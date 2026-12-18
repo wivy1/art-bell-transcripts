@@ -415,7 +415,7 @@ We're monitoring a difficult situation. Yes.
 [00:36:31] Art Bell:  
 So let's get to that when we get back. We're going to break here at the top of the hour. My guest is Major Ed Dames. PSI TECH's Major Ed Dames. The subject: remote viewing. Actually, that's the technique. The subject is our future. We'll be right back.
 
-[00:37:30] Ross Mitchell:  
+[00:37:30] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:38:06] Art Bell:  
