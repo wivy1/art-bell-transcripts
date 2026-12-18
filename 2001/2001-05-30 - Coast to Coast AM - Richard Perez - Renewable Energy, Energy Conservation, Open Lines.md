@@ -995,13 +995,13 @@ That's right.
 So it's a it's an essential item,
 
 [01:09:52] Art Bell:  
-And when it goes off, it's so shocking. For a while, you sit around in your house. I'm in a very rural area, and we used to have power failures here that would last two or three hours, and you sit around in this empty tomb of a place. It's really disconcerting, and most modern Americans aren't used to their power just going out. They're just not used to it, and it's a it really is a shocker when it happens. Anyway, the secondary reason certainly is bills. I mean, you know, power bills are getting pretty outrageous in California now, and rolling across the U.S. as well, heating bills, all the rest of it. So, aside from these bulbs, which we all know about, which could do so much, what other little things could people do around their homes to cut down a little?
+And when it goes off, it's so shocking. For a while, you sit around in your house. I'm in a very rural area, and we used to have power failures here that would last two or three hours, and you sit around in this empty tomb of a place. It's really disconcerting, and most modern Americans aren't used to their power just going out. They're just not used to it, and it's a it really is a shocker when it happens. Anyway, the secondary reason certainly is bills. I mean, you know, power bills are getting pretty outrageous in California now, and rolling across the U.S. as well, heating bills, all the rest of it. So, aside from these bulbs, which we all know about, which could do so much, what other little things could people do around their homes to cut down a little-
 
 [01:10:46] Richard Perez:  
 Oh,
 
 [01:10:46] Art Bell:  
-Without pain.
+Without pain?
 
 [01:10:48] Richard Perez:  
 Well, there's the obvious, all right, and that's shut it off if you're not using it.
