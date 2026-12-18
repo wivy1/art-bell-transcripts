@@ -2670,7 +2670,7 @@ Okay.
 [02:08:45] Art Bell:  
 Yep. Good night. We're doing predictions, folks, and don't-
 
-[02:09:01] Ross Mitchell:  
+[02:09:01] Ross Mitchell (recording):  
 Sign up for Streamlink at `www.coasttocoastam.com` and you can hear tonight's show over and over and over.
 
 [02:09:09] Art Bell:  
