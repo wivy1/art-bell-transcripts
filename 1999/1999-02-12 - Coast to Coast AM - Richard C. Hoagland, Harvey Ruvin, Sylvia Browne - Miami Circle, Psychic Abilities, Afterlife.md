@@ -1172,7 +1172,7 @@ Well, I believe with all my heart that if a person believes it's true, we do kno
 [01:50:45] Art Bell:  
 All right, that's one level. But then there are those who claim that power can be exerted whether or not the person, the target of that power, positive or negative, wishes for it to be so. Now that would mean that somebody is projecting some real power. Hold on, Sylvia. We'll be right back.
 
-[01:53:28] Unknown Speaker 1:  
+[01:53:28] KOMO news intro:  
 The top stories now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station.
 
 [01:53:37] Unknown Speaker 3:  
@@ -1199,7 +1199,7 @@ I see a pilot. I don't know. I feel sort of like scratching their eyes out.
 [01:55:16] Gil Fox:  
 It's estimated that 25 percent of American's pilots called in sick in their pay dispute with the company. For the first time in nearly 200 years, there is no law against sodomy in Louisiana. It was a felony that could have gotten someone five years in jail, but the law was struck down by a state appeals court this week in a three-to-nothing ruling. It said the government has no business in the bedroom of consenting adults. You're listening to ABC News.
 
-[01:55:38] Unknown Speaker 1:  
+[01:55:38] KOMO Station ID:  
 KOMO. This is Seattle's news, traffic and weather station. KOMO News Talk 1000.
 
 [01:55:46] Tom Daniel:  
@@ -1955,7 +1955,7 @@ Well, I think we have to always remember too that God still has the guardianship
 [02:49:19] Art Bell:  
 Some very pure motivation for doing something of that magnitude. All right, you too. Thank you very much, Sylvia. Hold on, we'll be right back from the High Desert. This is Coast to Coast AM with Sylvia C. Browne.
 
-[02:51:34] Unknown Speaker 1:  
+[02:51:34] KOMO Station ID:  
 First, fast, KOMO News Talk 1000, K O-M-O, Seattle's news, traffic, and weather station.
 
 [02:51:44] Unknown Speaker 3:  
