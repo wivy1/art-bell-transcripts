@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, happy to all. Good evenin
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wild Card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:21:55] Art Bell:  
-Oh, there is just one more little thing before we go to open lines here in a moment. Maybe it's not such a little thing. On my website tonight is another item that during the week, when people send me things during the week, I squirrel them away until Wednesday, and this was squirreled. There's a link to a website that has a picture that I feel absolutely compelled to tell you to go look at. It's the it's photograph of a shadow person. I mean, there's simply no question about it. This was taken with a webcam in a house where some anomalous things went on. If you want to see the whole thing under what's new, you'll see a photograph of a shadow person. Follow the link, and oh boy, does this look like a shadow person? Oh boy, does this look like a shadow person up near the ceiling of this room? That's right, suspended up above the bed, in only in sort of half form. And you will see the person disintegrate in the second photograph into a formless mass. I mean, but this is so. Okay, it's got to be The best photograph, as it were, other than the scary photograph we had of what appeared to be a shadow person over on top of this boy with its hands around a little boy's neck. You remember that one, right? Well, this one, just about as bad in its own way, or as good, depending on your point of view. It's very, very clear, frighteningly clear. By the way, this year, speaking of scary stuff, on Halloween, we will, as usual, I can assure you, do Ghost to Ghost. So, Ghost to Ghost is coming up on Halloween. I will do Halloween here, and we'll do Ghost to Ghost. On that mind, we go open lines in a moment. Stay right where you are. All right, here we go into the land of the unknown. Open lines. First time caller line, you're on the air. Good morning.
+Oh, there is just one more little thing before we go to open lines here in a moment. Maybe it's not such a little thing. On my website tonight is another item that during the week, when people send me things during the week, I squirrel them away until Wednesday, and this was squirreled. There's a link to a website that has a picture that I feel absolutely compelled to tell you to go look at. It's the it's photograph of a shadow person. I mean, there's simply no question about it. This was taken with a webcam in a house where some anomalous things went on. If you want to see the whole thing under what's new, you'll see a photograph of a shadow person. Follow the link, and oh boy, does this look like a shadow person? Oh boy, does this look like a shadow person up near the ceiling of this room? That's right, suspended up above the bed, in only in sort of half form. And you will see the person disintegrate in the second photograph into a formless mass. I mean, but this is so. Okay, it's got to be The best photograph, as it were, other than the scary photograph we had of what appeared to be a shadow person over on top of this boy with its hands around a little boy's neck. You remember that one, right? Well, this one, just about as bad in its own way, or as good, depending on your point of view. It's very, very clear, frighteningly clear. By the way, this year, speaking of scary stuff, on Halloween, we will, as usual, I can assure you, do Ghost to Ghost. So, Ghost to Ghost is coming up on Halloween. I will do Halloween here, and we'll do Ghost to Ghost. All that in mind, we go open lines in a moment. Stay right where you are. All right, here we go into the land of the unknown. Open lines. First time caller line, you're on the air. Good morning.
 
 [00:24:21] Caller 1:  
 Good morning, Art. How are you this morning?
@@ -317,7 +317,7 @@ Holy mackerel! You're really close. All right.
 Right. Yeah. They built in a residential neighborhood, and-
 
 [00:45:06] Art Bell:  
-Well, you better do well then. Come get you. All right. Hey, Whitley. Our book, The Coming- two things about The Coming Global Superstorm. One, I read an article, and they're coming out one after another after another.
+Well, you better do well then. They'll come get you. All right. Hey, Whitley. Our book, The Coming- two things about The Coming Global Superstorm. One, I read an article, and they're coming out one after another after another.
 
 [00:45:20] Whitley Strieber:  
 Yeah.
@@ -467,7 +467,7 @@ Why? Yeah, that's what I said. Either it's a fake or it is contact.
 It. I don't think it's a fake. I don't know who's making the crop circles, so I don't know. I mean, the genuine crop circles.
 
 [00:50:56] Art Bell:  
-Well, they go into some detail about this one on the Connector website, and I put that link up. And you know, Whitley, they say in there that this one, with regard to complexity, makes last year's look like a piker. And I just and nobody really understands how individuals, zillions of them, could sneak up on a hill doing something this precisely in a very short time. It just does none of it makes any sense.
+Well, they go into some detail about this one on the Connector website, and I've put that link up. And you know, Whitley, they say in there that this one, with regard to complexity, makes last year's look like a piker. And I just and nobody really understands how individuals, zillions of them, could sneak up on a hill doing something this precisely in a very short time. It just does none of it makes any sense.
 
 [00:51:23] Whitley Strieber:  
 It wasn't done by normal means. If it was done by human beings, whoever did it had to do it from above. And I think it is in effect contact. And there's something about it that I must say is creepy. It isn't-
@@ -494,7 +494,7 @@ It's like the Chilbolton crop circles last summer. That face and the one of the 
 I recall that, and the complexity of this is by magnitudes even greater.
 
 [00:52:59] Whitley Strieber:  
-Even greater, and it is not only that; it's even done in two different types of presentation, photographic reproduction, and television scan line. In other words, part of it is done like print reproduction, and part of it is done like a television image.
+Even greater, and it is not only that; it's even done in two different types of presentation, photographic reproduction, and television scan lines. In other words, part of it is done like print reproduction, and part of it is done like a television image.
 
 [00:53:19] Art Bell:  
 Yeah.
@@ -686,7 +686,7 @@ Not there. You've had your problems, and we've all had ours.
 Mm-hmm. Yeah, that's how the world works. All right, Doctor, you've got a story about Brazil. I don't know how I missed this one. I don't know when it happened or what was involved, but you apparently do. So, tell us about it.
 
 [01:04:44] Roger Leir:  
-Okay. Just at the side note, I was looking at the photos on your website of the crop formation.
+Okay. Just as a side note, I was looking at the photos on your website of the crop formation.
 
 [01:04:50] Art Bell:  
 Oh yes.
