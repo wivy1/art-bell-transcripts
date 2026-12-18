@@ -455,7 +455,7 @@ They just used it in a very different way.
 That's right. They believed they could communicate with the spirit world and God with these things, and I'm not going to say they could. There's a site, for example, in Portsmouth, Ohio. Actually, it's on the other side of the river. A circle and a it's a square with two long extensions, 2,100 feet going each way, and we believe that that is the entrance to heaven and a portal to hell.
 
 [00:30:14] Art Bell:  
-Boy, you want to be sure and catch the right tunnel direction in that one. We'll get back to Dr. Greg Little shortly. I've got some crystals. I don't think I have any Life Savers, though. Some of you might give that a try. Let me know how it works. I don't know if I'd like that. You know, if you've got cavities, you don't want to think about electrical sparks in there, very deeply. But I'd like to give that. Some of you out there trying, let me know. We'll be right back.
+Boy, you want to be sure and catch the right tunnel direction in that one. We'll get back to Dr. Greg Little shortly. I've got some crystals. I don't think I have any Life Savers, though. Some of you might give that a try. Let me know how it works. I don't know if I'd like that. You know, if you've got cavities, you don't want to think about electrical sparks in there, very deeply. But I'd like to give that. Some of you out there try and let me know. We'll be right back.
 
 [00:31:06] Ross Mitchell:  
 Of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -499,7 +499,7 @@ Yes,
 And rub them under there, and it will light up your entire bathroom as long as you are rubbing those crystals. It be, I don't know exactly what it is. It's refraction in the water or something, but it's phenomenal. The effect is just phenomenal.
 
 [00:34:23] Art Bell:  
-Well, again, there are in my mind, I saw two effects. I saw all kinds of sparks. I mean, not just a spark, but a lot of sparks. Number one, number ten, because I had a lot of rough edges. You know, it's a raw crystal. Number two, though, I saw another light that I'm not. I cannot so easily define that went with it. Now, it could have been because of the nature of crystal, a reflection within the crystal. I'm not sure.
+Well, again, there are in my mind, I saw two effects. I saw all kinds of sparks. I mean, not just a spark, but a lot of sparks. Number one, number ten, because I had a lot of rough edges. You know, these are raw crystals. Number two, though, I saw another light that I'm not. I cannot so easily define that went with it. Now, it could have been because of the nature of crystal, a reflection within the crystal. I'm not sure.
 
 [00:34:50] Gregory Little:  
 I understand what you're saying. Actually, technically, those are not sparks. You, the reason you think they're sparks is because you can smell some of the crystal fracturing, and you can see little pieces of it. But those are actually just electrons pinging off, and when the crystal fractures, when itty bitty little microscopic fractures occur, electrons pop out, and there are little balls of light that are literally plasmas, which is the a it's air that takes on the electromagnetic force of the electrons. It doesn't last very long with a small crystal, but those are actually little tiny plasmas, electrically charged balls of air.
@@ -568,7 +568,7 @@ That's right, and that within Atlantis, the split between these two groups, the 
 Well, again, then, as of now, nothing has changed. You know the old law of one folks and the other folks, and they destroy themselves. And I was referring to understanding our past as it relates to, you know, analyzing our present and our future. I wonder if there's any way our future can be changed, or if we are destined to become, I don't know if victim is the right word, but victims of history repeating itself endlessly.
 
 [00:40:19] Gregory Little:  
-Yeah. Yeah. In 9,000 years, people could talk about a great land called it America, and it could be a myth to everyone that's around at the time. History- I don't think history's determined. We can change it, but just like Plato said, several thousand years ago, many many lands have been destroyed over and over. The civilizations have come and they've gone. And
+Yeah. Yeah. In 9,000 years, people could talk about a great land, call it America, and it could be a myth to everyone that's around at the time. History- I don't think history's determined. We can change it, but just like Plato said, several thousand years ago, many many lands have been destroyed over and over. The civilizations have come and they've gone. And
 
 [00:40:42] Art Bell:  
 Is there any ever? Is there any indication? This might be way too specific. That any previous civilization has ever benefited from information held from another previous civilization.
