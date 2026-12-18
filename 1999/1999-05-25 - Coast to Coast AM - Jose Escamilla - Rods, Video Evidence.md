@@ -223,7 +223,10 @@ I mean, even Philip Klass. Okay, he did not even debunk us last year when we did
 Philip Klass, in fact, took notice and said, "Oh my, very interesting," didn't he?
 
 [00:16:12] Jose Escamilla:  
-Yeah, he said, "Look, it's definitely not a hoax." He said, "If it is a hoax, he definitely fooled me." You know, and you know, Mr. Klass, you know -
+Yeah, he said, "Look, it's definitely not a hoax." He said, "If it is a hoax, he definitely fooled me." You know,
+
+[00:16:19] Art Bell:  
+And you know, Mr. Klass, you know -
 
 [00:16:22] Art Bell:  
 For Phil Klass, that's like an endorsement. Believe me, it is. I know Phil.
