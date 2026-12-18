@@ -1121,7 +1121,7 @@ We went in at a time when the North Carolina team was out there from Duke, and I
 Right.
 
 [01:09:27] Mary Pascarella:  
-And yet we'll get in car and go. And when we arrived there, it was there was a team there, and we could not go in. And they went up and got pizza, and I stayed in the car. And then I walked out to the back of the house because I like to get feelings of things. And when I got into the back, I had heard water, and so I saw a pool. I thought, well, that's it. There's the pool. There's the water, and discharged that. But while I was in back there, I usually say some. I'm Catholic, and I usually say some prayers before I go into a house. So it was my quiet time, and I looked up into the window, in the back of the house, and I saw the face of a young girl looking back out.
+And yet we'll get in the car and go. And when we arrived there, it was there was a team there, and we could not go in. And they went up and got pizza, and I stayed in the car. And then I walked out to the back of the house because I like to get feelings of things. And when I got into the back, I had heard water, and so I saw a pool. I thought, well, that's it. There's the pool. There's the water, and discharged that. But while I was in back there, I usually say some. I'm Catholic, and I usually say some prayers before I go into a house. So it was my quiet time, and I looked up into the window, in the back of the house, and I saw the face of a young girl looking back out.
 
 [01:10:13] Art Bell:  
 A young girl.
@@ -1445,7 +1445,7 @@ Not the oozing out of the walls.
 Not the oozing out of the walls.
 
 [01:35:25] George Lutz:  
-That was it. It's one of those things that, in fact, is sometimes, in my mind, at least, stranger than fiction. What really happened that I think they tried to draw that from. What really happened in the house was that there were keyholes, old, old-style doors. This house was built in the '30s and it had old-style keyholes.
+That was it. It's one of those things that, in fact, is sometimes, in my mind, at least, stranger than fiction. What really happened that I think they tried to draw that from. What really happened in the house was that there were keyholes, old, old-style doors. This is a house that was built in the '30s and it had old-style keyholes.
 
 [01:35:48] Art Bell:  
 I remember them. Yes.
@@ -1934,7 +1934,7 @@ You got it.
 Okay. Sorry about this.
 
 [02:10:02] Art Bell:  
-That's all right. Maybe something is following us. Who knows? Wait a minute. I don't want to do that. I don't want to do that. Go away. There we go. Well, now isn't that strange? My phone is acting strange too. Try this again. All right. Let's give it a try. This is really weird. You never know. You never know. Sometimes just talking about these things seems to bring them on. I've been concerned about that for years. Let's give it a try here. George, are we back on the phone?
+That's all right. Maybe something is following us. Who knows? Wait a minute. I don't want to do that. I don't want to do that. Go away. There we go. Well, now isn't that strange? My phone is acting strange too. Let's try this again. All right. Let's give it a try. This is really weird. You never know. You never know. Sometimes just talking about these things seems to bring them on. I've been concerned about that for years. Let's give it a try here. George, are we back on the phone?
 
 [02:10:48] George Lutz:  
 Yes, I am.
@@ -1991,7 +1991,7 @@ No, absolutely not. Probably would not have left the house. Art would probably w
 Yeah, I know.
 
 [02:12:36] George Lutz:  
-Little thing like the 16-millimeter movies of my whole family. I had just gotten them from my mom so that I could put them together and make a family movie from the time we were little kids, all of that kind of stuff. I mean, it just goes on and on and on. The no, we were going to Kathy's mom's to stay there at Father Ray's direction suggestion, and that was the mission. Just get just leave the house with the boys, couple changes of clothes, and go get the dog and go. So that's what we did. It was the world became very small there. You didn't want to go out, and leaving the house was a problem. And so to venture someplace, you had to like form it in your mind. I didn't go to the office anywhere near as often as I had before this. I mean, before I'd go, you know, six days a week, sometimes seven. I'd be lucky to show up three times a week while I was living in that house.
+A little thing like the 16-millimeter movies of my whole family. I had just gotten them from my mom so that I could put them together and make a family movie from the time we were little kids, all of that kind of stuff. I mean, it just goes on and on and on. The no, we were going to Kathy's mom's to stay there at Father Ray's direction suggestion, and that was the mission. Just get just leave the house with the boys, couple changes of clothes, and go get the dog and go. So that's what we did. It was the world became very small there. You didn't want to go out, and leaving the house was a problem. And so to venture someplace, you had to like form it in your mind. I didn't go to the office anywhere near as often as I had before this. I mean, before I'd go, you know, six days a week, sometimes seven. I'd be lucky to show up three times a week while I was living in that house.
 
 [02:13:33] Art Bell:  
 Really, really. So it was having a profound psychological effect on you.
