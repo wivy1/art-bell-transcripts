@@ -2432,7 +2432,7 @@ Really.
 I sent to him a letter saying, you know, you could have been a hero, and he wrote back, "There are too many of those fellows in the world," and that's a quote.
 
 [02:13:24] Art Bell:  
-Yeah, many heroes. All right, hold on.
+Yeah, that's too many heroes. All right, hold on.
 
 [02:13:28] Art Bell:  
 Okay. Well, all right. Back once again to Glenn Kimball, and while we have the opportunity, Glenn, if there's anything you would like to promote, if you've got a current book out there or anything else you want to talk about-
