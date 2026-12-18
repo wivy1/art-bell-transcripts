@@ -4,7 +4,7 @@
 **Guest:** Jim Dilettoso  
 **Topics:** Phoenix Lights Image Analysis, Phoenix UFO Images  
 
-[00:00:00] Unknown Speaker 1:  
+[00:00:00] Unknown Speaker 1 (recording):  
 Geography scholars, Minnesota is east of the Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:21] Art Bell:  
