@@ -420,7 +420,7 @@ Yes.
 [01:00:04] Art Bell:  
 And a bunch of other players, and you know the big battles, political battles that are going on between Hawass and so many Egyptologists here, that's right,
 
-[01:00:17] Unknown Speaker 2:  
+[01:00:17] Art Bell:  
 Right,
 
 [01:00:17] Art Bell:  
@@ -837,13 +837,13 @@ Oh, absolutely, unequivocally, without any question. So, and when you look at th
 [01:42:37] Art Bell:  
 I believe it, caller.
 
-[01:42:39] Unknown Speaker 3:  
+[01:42:39] Unknown Speaker 2:  
 Okay.
 
 [01:42:39] Dannion Brinkley:  
 I'll tell you something else. On the Fox Television, they had what was called the Alien Autopsies, which you would think was a tabloid event.
 
-[01:42:47] Unknown Speaker 4:  
+[01:42:47] Unknown Speaker 3:  
 Yep.
 
 [01:42:48] Dannion Brinkley:  
@@ -1362,7 +1362,7 @@ And I got a letter. Now this is like a year ago, right? Eight months ago or some
 [02:07:20] Art Bell:  
 Sure.
 
-[02:07:20] Unknown Speaker 5:  
+[02:07:20] Unknown Speaker 4:  
 Sure.
 
 [02:07:20] Dannion Brinkley:  
@@ -1467,7 +1467,7 @@ Hi, Art. Hi, Dannion.
 [02:15:04] Caller 7 (Mitch):  
 Hey, I wanted to ask, who are you?
 
-[02:15:06] Unknown Speaker 6:  
+[02:15:06] Unknown Speaker 5:  
 I'm
 
 [02:15:08] Art Bell:  
@@ -1761,7 +1761,7 @@ Good question.
 [02:34:57] Dannion Brinkley:  
 Okay, the very last one was the Israeli-Palestinian Accord situation, and how dealing with that, the what happens in Israel, and the Israel becoming the center focus of the world again. At that point, we would begin to watch the what happens in Jerusalem, and that Jerusalem would become the key issue of the settlement or the war in the Middle East. That's what's happening now. Okay, I said that Jordan would disappear, and that there would be a new state created. That Jordan would disappear, and the Jordan, the West Bank, happens to be a part of Jordan for the last four thousand years, and that sixty-six percent of the population of Jordan is Palestinian, and they're creating a state. I also described that there would be a uniformed military army or police that would come about, and even to the uniforms they wear of the Palestinian Guard, that's come about. That the issues of dealing with how Hebron and how the city of Jerusalem is decided, the next thing that should happen. So that if that is true, then the next thing that should happen is is that we'll enter a place of in Jerusalem where it's almost war, where the Israeli government is seizing East Jerusalem and Arab territory as fast as they can, expanding the settlements. What will happen is that it will go to the point of war, and that one of the churches, either the Holy Roman Catholic Church or the Pope, or the Eastern Orthodox Church, would come in and help negotiate a settlement on the Jerusalem issue.
 
-[02:36:43] Unknown Speaker 7:  
+[02:36:43] Unknown Speaker 6:  
 Wow.
 
 [02:36:44] Dannion Brinkley:  
@@ -1965,7 +1965,7 @@ Yes, I think that all eyes have to look towards Jerusalem now because it will pr
 [02:55:25] Dannion Brinkley:  
 Well, it's the center of the perspective of the world. The capital of the world is in each of us's hearts. There's a lot of things in the books of Revelations, in the teachings of Nostradamus and Malachi and Malarkey, and a lot of the great prophets that say that. But the capital of the world is the heart and mind of each of us individually as spiritual beings, and our attitude toward these things. And the more we know about them, the more we can express our support, love, and prayers to protect or stop these events. But yes, you're right. I mean, most of the philosophies, or most of the philosophy of my life, is based around that when Jerusalem becomes the center of attention of the world, we have come to the place in this period of evolution of our spiritual, mental, and physical selves that we must take stock, we must count our blessings. We must become hopeful. We must become faithful, and we must become loving toward each other, so that we make it through this period of transition over the next six or seven years as the champions that we are.
 
-[02:56:30] Unknown Speaker 8:  
+[02:56:30] Unknown Speaker 7:  
 Right.
 
 [02:56:31] Art Bell:  
@@ -2277,7 +2277,7 @@ Well, I appreciate whatever you do that way.
 [03:18:52] Dannion Brinkley:  
 Well, listen, I get them good, but I am a part. I believe in working within the system to improve it.
 
-[03:19:02] Unknown Speaker 9:  
+[03:19:02] Unknown Speaker 8:  
 All right.
 
 [03:19:02] Dannion Brinkley:  
@@ -2586,7 +2586,7 @@ I think so too.
 [03:42:22] Dannion Brinkley:  
 When a doctor comes to the place that he has to choose between some general and some bureaucracy in Washington, and the quality of healthcare of his patient who's paying him, when he comes to there, if he sells out, we'll get rid of all of them.
 
-[03:42:39] Unknown Speaker 10:  
+[03:42:39] Unknown Speaker 9:  
 All right.
 
 [03:42:40] Dannion Brinkley:  
@@ -2646,7 +2646,7 @@ Hi. My question is regarding the hospice also. I have an ill grandmother. She's 
 [03:44:40] Dannion Brinkley:  
 Well, I have two really great books. One's called Saved by the Light. One's called *At Peace in the Light*. And I mean, they're available. We've been talking about it. There's other books that deal with it. There is On Death and Dying by Elisabeth Kübler-Ross. There is Life After Life by Raymond Moody. There's *Parting Visions* by Melvin Morse, and all of these books help people deal with it. This is all that I write about. I mean,
 
-[03:45:10] Unknown Speaker 5:  
+[03:45:10] Unknown Speaker 4:  
 Okay.
 
 [03:45:11] Dannion Brinkley:  
