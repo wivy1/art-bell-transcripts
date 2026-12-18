@@ -82,7 +82,7 @@ Yeah,
 Yeah, I just saw it recently, and I thought, you know, when I got it, I thought, oh, here's going to be a real B-class science fiction movie, but when I watched it, I went, "Wow, the science in this is pretty right on the mark." I thought. I mean, there were, you know, unobtainium and that kind of thing, but aside from that, the rest of the science I thought was pretty cool.
 
 [00:12:14] Ramon E. Lopez:  
-It was a goof. I enjoyed watching the movie, but I got to tell you, the science was all wrong. All wrong. All wrong. Well, the unobtainium. Part of my pleasure was sort of laughing at some of the stuff. I mean, it's kind of cool to have people talking about space weather and magnetospheres and such in science fiction movies, but unfortunately, they got the science all wrong. But there's a lot.
+It was a goof. I enjoyed watching the movie, but I've got to tell you, the science was all wrong. All wrong. All wrong. Well, the unobtainium. Part of my pleasure was sort of laughing at some of the stuff. I mean, it's kind of cool to have people talking about space weather and magnetospheres and such in science fiction movies, but unfortunately, they got the science all wrong. But there's a lot.
 
 [00:12:35] Art Bell:  
 Let's try a question then, based perhaps on a little bit of that. When, let's say, we have one of these mega flares and she's pointed right at Earth, and boom, it hits the Earth, and it hits the magnetic field. What does it when it hits the magnetic field? What does that do to the magnetic field when it really gets hit hard?
@@ -94,7 +94,7 @@ Well, it compresses the Earth's magnetic field, but that's not really. It's not 
 The polarization.
 
 [00:13:12] Ramon E. Lopez:  
-If the magnetic field is pointing southward in the solar wind, then it can interconnect with Earth's northward magnetic field, and you can transfer energy. And that's really it's this transfer of energy. It's sort of like a big electric dynamo out in space. That's what drives currents in Earth's upper atmosphere. That's what produces the aurora. It's a it's an indirect effect. And if you have a monster blast from the sun, then you will significantly compress the Earth's magnetic field, and you could, if the cloud's magnetic field is pointing in the right way, have a big storm. And this is exactly what happened in 1859. That the aurora was seen over Havana, Cuba, and Galveston, Texas, and off the coast of Nicaragua, in places where you never see the aurora. And it really scared the bejesus out of people.
+If the magnetic field is pointing southward in the solar wind, then it can interconnect with Earth's northward magnetic field, and you can transfer energy. And that's really it's this transfer of energy. It's sort of like a big electric dynamo out in space. That's what drives currents in Earth's upper atmosphere. That's what produces the aurora. It's a it's an indirect effect. And if you have a monster blast from the sun, then you will significantly compress the Earth's magnetic field, and you could, if the cloud's magnetic field is pointing in the right way, have a big storm. And this is exactly what happened in 1859. That the aurora was seen over Havana, Cuba, and Galveston, Texas, and off the coast of Nicaragua, and places where you never see the aurora. And it really scared the bejesus out of people.
 
 [00:14:01] Art Bell:  
 Oh, I bet it did. Yeah, but
@@ -220,7 +220,7 @@ That's true, but we can look back to the geologic records, and we don't see any 
 Yeah.
 
 [00:25:24] Ramon E. Lopez:  
-And actually, it is kind of interesting because you got to wonder what exactly is going on with the sun because the solar cycle does seem to have been intensifying over the past hundred years. There's evidence that the solar wind magnetic field has been getting stronger, in fact doubling over the past hundred years. And maybe this kind of activity at what we normally call solar minimum is just part of this a little bit more magnetically active sun, and that has direct implications for our technology because we depend on electricity and magnetism for everything.
+And actually, it is kind of interesting because you've got to wonder what exactly is going on with the sun because the solar cycle does seem to have been intensifying over the past hundred years. There's evidence that the solar wind magnetic field has been getting stronger, in fact doubling over the past hundred years. And maybe this kind of activity at what we normally call solar minimum is just part of this a little bit more magnetically active sun, and that has direct implications for our technology because we depend on electricity and magnetism for everything.
 
 [00:26:03] Art Bell:  
 And there are many people who believe that comets are to some degree responsible. And there are stories going around that comets are causing this a disturbance on the sun. Comets actually hitting the sun?
@@ -244,7 +244,7 @@ Yes, and knowing something about what space weather is doing and being able to w
 They got warned. Yeah.
 
 [00:27:09] Ramon E. Lopez:  
-But you know what's very interesting is the right at the time when all of this activity was going on, there was a hearing in the House of Representatives to review funding for the Space Environment Center, the place in Boulder, Colorado that does space weather prediction, because in the budget they're zeroed out, just wiped out of the budget.
+But you know what's very interesting is the right at the time when all of this activity was going on, there was a hearing in the House of Representatives to review funding for the Space Environment Center, the place in Boulder, Colorado that does space weather prediction, because in the budget they're zeroed out, they're wiped out of the budget.
 
 [00:27:30] Art Bell:  
 Now we should observe. So here's one for you: we can't look at the other side of the sun for the most part, right?
@@ -262,7 +262,7 @@ Oh, it's a great idea, and in fact, what we really need is like several of them 
 Now, there's also a great controversy, Professor, about whether the Sun and its activity affect weather on Earth. Now, I guess the jury is still out on this one. Or what are your thoughts?
 
 [00:28:59] Ramon E. Lopez:  
-Well, you have to distinguish between weather and climate. I mean, weather is short-term stuff, like is it going to rain today or not. Climate is long-term. I live in El Paso; it's a very dry climate. We're never going to get a lot of rain. There might be days that we have rain, but in general, we get a small amount of rain. And climate, there is evidence that the that solar activity does affect climate.
+Well, you have to distinguish between weather and climate. I mean, weather is short-term stuff, like is it going to rain today or not. Climate is long-term. I live in El Paso; it's a very dry climate. We're never going to get a lot of rain. There might be days that we have rain, but in general, we get a small amount of rain a year. And climate, there is evidence that the that solar activity does affect climate.
 
 [00:29:22] Art Bell:  
 Aha. Weather?
@@ -298,7 +298,7 @@ That people think that this works in high altitude clouds, so that when you've g
 Yes, there is, and there needs to be money made available. I mean, after all, we can ship $87 billion or whatever it is over to Iraq to rebuild that country and so forth and so on. So why aren't we spending money, you know, to look at our own very important environment? You said it yourself. I mean, we're filled with chips from end to end. They mean everything now in this country, and if we were to get hit really hard without warning, oh, that would be expensive, Professor. Very expensive.
 
 [00:31:39] Ramon E. Lopez:  
-It could be really bad. And so, actually, the sun did us a favor with these storms, you know, a couple of weeks ago, because those storms hit just at the time that Congress is talking about. Should we zero out the Space Environment Center?
+It could be really bad. And so, actually, the sun did us a favor with these storms, you know, a couple of weeks ago, because those storms hit just at the time that Congress was talking about. Should we zero out the Space Environment Center?
 
 [00:31:52] Art Bell:  
 You almost might call it a shot across the bow, huh?
@@ -358,7 +358,7 @@ That is false. The core is hotter than the atmosphere of the sun, but the atmosp
 Any anybody have any idea by how much?
 
 [00:35:53] Ramon E. Lopez:  
-Yeah, actually, I don't remember the number for exactly the temperature of the core. We've got surprisingly good idea of the overall basic structure of the sun. The sun is always quivering, like a big bowl of jello, and we can make observations of that shaking and use it to probe the inside of the sun in the same way that we use earthquakes to probe the inside of the earth because of the sound waves traveling through the earth.
+Yeah, actually, I don't remember the number for exactly the temperature of the core. We've got a surprisingly good idea of the overall basic structure of the sun. The sun is always quivering, like a big bowl of jello, and we can make observations of that shaking and use it to probe the inside of the sun in the same way that we use earthquakes to probe the inside of the earth because of the sound waves traveling through the earth.
 
 [00:36:21] Art Bell:  
 Right.
@@ -367,7 +367,7 @@ Right.
 And so there's a field called helioseismology, the seismology of the sun, and they've got pretty good evidence of the basic structure of the sun.
 
 [00:36:32] Art Bell:  
-That's really fascinating. What's the difference between a flare and this coronal mass ejection? Are they one in the same? How do we differentiate between the two?
+That's really fascinating. What's the difference between a flare and this coronal mass ejection? Are they one and the same? How do we differentiate between the two?
 
 [00:36:46] Ramon E. Lopez:  
 They're not exactly the same. They usually come together, but they don't always have to. A coronal mass ejection is a huge cloud of electrically conducting gas and magnetic field that lifts off from the sun and hurtles out into space. And when these things hit us, then sometimes we get magnetic storms. The flare is a sudden release of energy stored in the solar magnetic field near the surface of the sun, and it's like a big explosion. And sometimes the big explosion is associated with one of these big clouds that blows out into space. In fact, quite often they're associated, but they don't have to be. But these big flares that we saw all had big coronal mass ejections associated with them.
@@ -418,7 +418,7 @@ Well, they hadn't actually set an upper limit to the scale. What they had set is
 So what do you think they're recalibrating to right now?
 
 [00:39:50] Ramon E. Lopez:  
-Well, the instruments that are up there, the ones that are going to be up there for a while, so we won't have any other X ray instruments that have got that are able to record higher power levels, and I'll just do it the way that they do it now.
+Well, the instruments that are up there are the ones that are going to be up there for a while, so we won't have any other X ray instruments that have got that are able to record higher power levels, and they'll just do it the way that they do it now.
 
 [00:40:02] Art Bell:  
 Let me restructure my question. If we were to launch another satellite tomorrow, the instruments would be capable of recording how big a flare? Do you suppose?
