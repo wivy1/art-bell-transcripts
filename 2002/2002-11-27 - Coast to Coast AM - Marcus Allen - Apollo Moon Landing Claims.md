@@ -413,7 +413,7 @@ Oh, I know, but I didn't care much for him either then. But at least when you we
 But you got that in anyway, didn't you?
 
 [00:40:35] Caller 7 (Greg):  
-All right. I just wanted to ask you if you had taken a view of yourself of the picture I sent you of the clouds because I know you have them on your website.
+All right. I just wanted to ask you if you had taken a view yourself of the picture I sent you of the clouds because I know you have them on your website.
 
 [00:40:47] Art Bell:  
 Ah, now you've lost me.
