@@ -2117,7 +2117,7 @@ I've always thought the same thing that there would be or should be room for bot
 And I don't think it would just be us. I think you know this is a space programs or programs which cry out for international cooperation, and I don't see any reason why we can't have that too.
 
 [02:31:24] Art Bell:  
-Yes, although if you look at the space station, for example, cried out for international cooperation, and a lot of the international cooperation was pretty slow in coming, and we picked up a lot of the bill.
+Yes, although if you look at the space station, for example, it cried out for international cooperation, and a lot of the international cooperation was pretty slow in coming, and we picked up a lot of the bill.
 
 [02:31:39] William R. Alschuler:  
 We have, though. I would say the original biggest partner, which was former Soviet Union, was going through the wringer, and I think there's actually I'm feeling more optimistic about this now than I have in a long time. I think they're coming back, and that they will be significant partners in this, and that will be good.
