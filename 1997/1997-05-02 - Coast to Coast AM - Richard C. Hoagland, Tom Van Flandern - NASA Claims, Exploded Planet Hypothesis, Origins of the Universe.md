@@ -788,7 +788,7 @@ It and it it can be overridden. And what's interesting is apparently the night i
 [01:14:46] Art Bell:  
 All right, hold it right there. I was going to ask about that. If it was delayed, in other words, why did we ever get to see?
 
-[01:15:00] Ross Mitchell:  
+[01:15:00] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:15:30] Art Bell:  
@@ -2262,7 +2262,7 @@ This is the CBC Radio Network.
 [02:51:45] Unknown Speaker 3:  
 The Talk Station, AM 1500 KSTP. 002233 We'll be right back.
 
-[02:52:43] Ross Mitchell:  
+[02:52:43] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:53:05] Art Bell:  
