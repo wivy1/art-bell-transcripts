@@ -812,7 +812,7 @@ Of course, and not just the average person, but everyone does. It's hard. It's i
 Are there words you could give us that would attempt to describe how something the size of a baseball becomes all that is and can be seen?
 
 [01:16:06] Lawrence M. Krauss:  
-Well, I can. We can try and follow it back step by step and see what happens. I mean, the configurations you have to achieve are kind of amazing. For example, if you took the mass of our sun and compressed it down to say the size of Manhattan, okay, then you could show that just a teaspoonful of material will weigh about a hundred billion tons. Okay, and you might say that's just crazy. I can never imagine doing that, but nature does it all the time. When stars explode, the inside of a star, the size of our sun, collapses into an object the size of Manhattan in a period of a second, and we see it. When a star explodes and forms a supernova explosion, happens about once every hundred years per galaxy.
+Well, I can. We can try and follow it back step by step and see what happens. I mean, the configurations you have to achieve are kind of amazing. For example, if you took the mass of our sun and compressed it down to say the size of Manhattan, okay, then you could show that just a teaspoonful of material will weigh about a hundred billion tons. Okay, and you might say that's just crazy. I can never imagine doing that, but nature does it all the time. When stars explode, the inside of a star, the size of our sun, collapses into an object the size of Manhattan in a period of a second, and we see it. When a star explodes and forms a supernova explosion, it happens about once every hundred years per galaxy.
 
 [01:16:55] Art Bell:  
 Right.
