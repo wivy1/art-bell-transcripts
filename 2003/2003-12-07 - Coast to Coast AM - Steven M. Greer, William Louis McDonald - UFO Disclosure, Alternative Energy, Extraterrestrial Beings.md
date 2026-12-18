@@ -118,7 +118,7 @@ Wisdom.
 [00:20:58] Art Bell:  
 Hold it right there. We're at the bottom of the hour. We'll have a clean shot to the top of the hour. Stand by, and we'll get right back to you. Doctor Steven Greer is my guest from the High Desert. I'm Art Bell.
 
-[00:22:26] Ross Mitchell:  
+[00:22:26] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wild Card line at area code 775-727-1295, the first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
 
 [00:23:07] Art Bell:  
