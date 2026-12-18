@@ -142,7 +142,7 @@ So what you're hearing now is a digital audio revolution, in my opinion. The wor
 
 All right, so there is one other thing. When you there are many ways to call the show. We have a public number, which is area code 952-225-5278. That's 952-225-5278. All right, you can use Skype in North America. That means U.S. and Canada. You simply kind of make like you want to make me your friend on Skype, and you enter MITD51. That's MITD51, as in Midnight in the Desert, right? If you're overseas anywhere outside North America, it's MITD55. That's MITD55. Now, when you call, we prefer you use a headphone mic. If you can find a headphone mic, that would be glorious because then you'd sound good. If you've got one of those little cameras on your computer, pick it up when you call and talk into it, just like I'm talking into a microphone. What you don't do is stand five feet back from the computer and yell at the computer when I come on. That never works. Always sounds bad. No exceptions. Just doesn't work. Now, on your iPhone, you can add me, and then you can call me. It's that simple. From anywhere in the world. All right, all of that said, I think that I'll go into this break this way. This, of course, is the lady you just heard, Crystal Gayle. I'm Art Bell, and This is Midnight in the Desert.
 
-[00:20:46] Ross Mitchell:  
+[00:20:46] Ross Mitchell (recording):  
 Want to take a ride? From the high desert and the great American Southwest, this is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's one nine five two two two five fifty-two se-
 
 [00:21:04] Art Bell:  
@@ -369,7 +369,7 @@ Ham radio, it's not your granddaddy's radio anymore.
 [00:37:06] Leo Ashcraft:  
 A University of Alaska spokesman has advised in an email that control of the High Frequency Active Auroral Research Program, better known as HAARP, would be transferred from direct federal control to their institution in August. Currently, the Air Force Research Lab has control of the HAARP facility until August 11th. After that, the university will have access to the site under the terms of an agreement between the University of Alaska Fairbanks and the Air Force, the officially reported purpose of the HAARP installation was study of the ionosphere. The facility has a complex array of radio equipment meant to generate heat in the upper atmosphere from about 37 miles to 620 miles above the Earth's surface. But the mysterious nature of some of the experiments put the HAARP facility at the center of plenty of speculation. The troubling factor in this story is that although the Air Force is ostensibly transferring control to the civilian university, the bulk of the funding is still coming from the Pentagon. For Dark Matter News, I'm Leo Ashcraft.
 
-[00:41:05] Ross Mitchell:  
+[00:41:05] Ross Mitchell (recording):  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:41:19] Art Bell:  
@@ -471,7 +471,7 @@ Yeah, I think that what is being captured in some of these accounts, again, it c
 [00:59:42] Art Bell:  
 All right, hold it hold it right there. We're at a break point, and we'll be right back. Graham Hancock. I'm Art Bell.
 
-[01:03:33] Ross Mitchell:  
+[01:03:33] Ross Mitchell (recording):  
 To reach Midnight in the Desert via Skype worldwide. If on a computer, please be sure to use a headphone mic and call MITD51. That's MITD51.
 
 [01:03:45] Art Bell:  
@@ -601,7 +601,7 @@ Broadcasting from near the banks of the Upper Cumberland River. This is WTWW, Le
 [01:22:27] Art Bell:  
 That should jog a few memories, huh? What is that voice? Does it remind you of somebody? Sure. Oh yeah, Dreamland.
 
-[01:22:37] Ross Mitchell:  
+[01:22:37] Ross Mitchell (recording):  
 While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:22:50] Art Bell:  
@@ -930,7 +930,7 @@ At the moment you do that, you're lost.
 [01:59:22] Art Bell:  
 Right, hold it right there. Okay, Graham Hancock is my guest. Can you imagine that? If those people ever get their hands on Egypt in totality, this is midnight.
 
-[02:03:07] Ross Mitchell:  
+[02:03:07] Ross Mitchell (recording):  
 It's not radio, but it is what's next. To cast your ray of light into the darkness, please call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:03:19] Art Bell:  
@@ -1118,7 +1118,7 @@ Well, you have to, at least in token, join one of these churches. When I say chu
 [02:18:02] Art Bell:  
 Okay, hold it right there. We're gonna bypass. So in other words, praise the Lord. Pass the ayahuasca. All right, hold it right there. Graham Hancock is my guest. Good morning. Whatever it is, wherever you are, this is Midnight in the Desert.
 
-[02:21:49] Ross Mitchell:  
+[02:21:49] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:21:59] Art Bell:  
