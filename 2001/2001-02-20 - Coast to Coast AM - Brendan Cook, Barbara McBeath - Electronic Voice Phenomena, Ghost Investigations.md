@@ -1292,7 +1292,7 @@ I just don't know where it's going to be watering next. I just don't know where 
 Ah, y'all are out of your minds. Right.
 
 [01:16:15] Barbara McBeath:  
-Interesting thing is, it the whole time we were there, it never did water right there.
+The interesting thing is, it- the whole time we were there, it never did water right there.
 
 [01:16:19] Art Bell:  
 Really? Do you ever get warnings that do come true or messages that do manifest themselves in some way so that you know you were told something ahead of time?
@@ -1340,7 +1340,7 @@ Number 21. This one's kind of interesting. Roger, Barbara's husband was referrin
 Yes.
 
 [01:17:53] Brendan Cook:  
-And this voice comes in, says, "Marco Polo."
+And this voice comes in and says, "Marco Polo."
 
 [01:17:56] Barbara McBeath:  
 And I think he was joking around.
@@ -1358,7 +1358,7 @@ Oh yeah.
 Marco Polo. Marco Polo.
 
 [01:18:08] Art Bell:  
-Very clear, too clear. Marco Polo, and you think that was a joke?
+Very clear, too clear. "Marco Polo." And you think that was a joke?
 
 [01:18:13] Barbara McBeath:  
 Yeah, I think he was being sarcastic.
@@ -1388,7 +1388,7 @@ They begin to discover something that we wouldn't even relate to.
 Yeah,
 
 [01:19:15] Barbara McBeath:  
-We're so limited in our physical presence, you know, and it's hard for a lot of people to even think of not having a physical sense, you know, or it's more mind and you know mental.
+We're so limited in our physical presence, you know, and it's hard for a lot of people to even think of not having a physical sense, you know, where it's more mind and, you know, mental.
 
 [01:19:29] Art Bell:  
 You know how important this is to some people. I mean, so many people have lost relatives and lost loved ones, and they have an intense curiosity about what has become of them. That this means a very great deal to a lot of people. You know that.
