@@ -1058,7 +1058,7 @@ Good show tonight.
 Thank you.
 
 [02:11:38] Caller 8 (David):  
-Hey, in honor of Dr. Greer, maybe this is a great night for you to give up support of the Brookings Report. I keep thinking about that. You talk on it often.
+Hey, in honor of Dr. Greer, maybe this is a great night for you to give us support of the Brookings Report. I keep thinking about that. You talk on it often.
 
 [02:11:49] Art Bell:  
 Yes. I well, that's you know why I've got a lot real because I think that it is as true today as it was then. I know that a lot of people have argument with that, but I'm not one of them.
