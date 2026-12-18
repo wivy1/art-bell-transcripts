@@ -46,7 +46,7 @@ And that's great.
 Thank you. So, if you would, Jose, how did you stumble into what we call rods?
 
 [00:04:35] Jose Escamilla:  
-Okay, back in 1994, March 5th, 1994, I was in Roswell, New Mexico, visiting my mom and my sister, who still reside there. I originally grew up in Roswell, and I've lived in Los Angeles for 20 years, working the entertainment business as a film and video editor. And you know, after the Northridge earthquake, I went home to see my mom and my little sister. You know, and March 5th, 1994, I get a phone call from Midway, New Mexico, which is nine miles south of Roswell, and they tell me there's UFO activity out there. So I bring the video camera and I film 16 minutes of what I thought would be the only UFO experience I ever have. And you know, being a film and video editor, I can tell you that when - I mean, I saw the UFOs there in the first place, you know, with a naked eye.
+Okay, back in 1994, March 5th, 1994, I was in Roswell, New Mexico, visiting my mom and my sister, who still reside there. I originally grew up in Roswell, and I've lived in Los Angeles for 20 years, worked in the entertainment business as a film and video editor. And you know, after the Northridge earthquake, I went home to see my mom and my little sister. You know, and March 5th, 1994, I get a phone call from Midway, New Mexico, which is nine miles south of Roswell, and they tell me there's UFO activity out there. So I bring the video camera and I film 16 minutes of what I thought would be the only UFO experience I'd ever have. And you know, being a film and video editor, I can tell you that when - I mean, I saw the UFOs there in the first place, you know, with a naked eye.
 
 [00:05:18] Art Bell:  
 Right.
@@ -112,7 +112,7 @@ Well, what he said was even more direct than that. He said "Rods, Art, are a liv
 Yes.
 
 [00:08:42] Art Bell:  
-So I contacted you and I said, God, we got to do another show.
+So I contacted you and I said, God, we ought to do another show.
 
 [00:08:45] Jose Escamilla:  
 Yeah.
@@ -238,7 +238,7 @@ That's the first time that he's ever not debunked something. Instead, he said, "
 And look, we do too.
 
 [00:16:37] Art Bell:  
-Okay, well that's what we've got. Further evidence, and we're running it on streaming video right now. I'm going to continue to run it again and again so you can see it. All you need is a G2 player. Go to my website, click on streaming video, and sit there and experience the wonderment. Something is living with us, folks, and we have the evidence. Another life form is living with us, and we didn't even know it. This is Coast to Coast AM. I am going to ask - now we are running this video again and again on the streaming video. So when we begin to take calls, which is going to be a while yet, I'm going to ask only those that have seen the video or been able to go to Jose Escamilla's website and see the moving video there call in, because you are going to have comments that I think are going to be of great value to the rest of the audience. Seeing is believing, and when you see this video, I, again, I guarantee it'll blow your mind. So if you want to send me email or a fax and you've seen it in the streaming video, please by all means render your comments up. But when we do open the lines, we will restrict the lines to those who have seen the video, so that those of you who aren't - you know, the bulk of you - only a percentage with computers and so forth can really get a good look, the one that we're offering right now, but their input to this program is going to be of obvious great value because they will have seen with their own eyes. Otherwise, I would imagine this videotape or videotapes are available somehow. Jose, you make those available to the public, don't you?
+Okay, well that's what we've got. Further evidence, and we're running it on streaming video right now. I'm going to continue to run it again and again so you can see it. All you need is a G2 player. Go to my website, click on streaming video, and sit there and experience the wonderment. Something is living with us, folks, and we have the evidence. Another life form is living with us, and we didn't even know it. This is Coast to Coast AM. I am going to ask - now we are running this video again and again on the streaming video. So when we begin to take calls, which is going to be a while yet, I'm going to ask only those that have seen the video or been able to go to Jose Escamilla's website and see the moving video there call in, because you are going to have comments that I think are going to be of great value to the rest of the audience. Seeing is believing, and when you see this video, I, again, I guarantee it'll blow your mind. So if you want to send me email or a fax and you've seen it in the streaming video, please by all means render your comments up. But when we do open the lines, we will restrict the lines to those who have seen the video, so that those of you who aren't - you know, the bulk of you obviously can't see it. Only a percentage with computers and so forth can really get a good look, the one that we're offering right now, but their input to this program is going to be of obvious great value because they will have seen with their own eyes. Otherwise, I would imagine this videotape or videotapes are available somehow. Jose, you make those available to the public, don't you?
 
 [00:18:24] Jose Escamilla:  
 Yes, and you know the Smoking Gun video that I released last year is on hold right now because I'm now producing Rods Three. This is going to be the ultimate release on the video. I'm in production right now with it, and I'm working closely with Crayton and with Adrian, who have worked with John Bro. These guys have captured some incredible stuff over here in Reseda. I'm telling you, I was there April 4th, 1999, taping. You know, using the technique, which -
@@ -436,7 +436,7 @@ Where they're abundant.
 Abundant, and the cave in Mexico is a habitat for these things. We know they're there all the time.
 
 [00:29:10] Art Bell:  
-They live in that - live in the cave. Is that fair to say?
+They live in that cave. Live in the cave? Is that fair to say?
 
 [00:29:15] Jose Escamilla:  
 Yeah. Cave, for whatever reason it is, they're there all the time. I mean, we've had footage from the cave from five different video production crews that have been there the last five years.
@@ -556,7 +556,7 @@ Maybe they groove on that kind of thing, but that's not the case. What was happe
 Right.
 
 [00:41:51] Jose Escamilla:  
-And I told them, I said, "Look, you know, I can guarantee if you go home and watch videos that you've taken before, you'll probably catch rods in it." And the next day, because I had a two-day presentation, this one guy came up. He says, "Man, I was involved in this production of mariachis and charros at this one ranch, and there were these things all over the place." And let me tell you the strange thing about this: they had these halogen lights, real bright halogen lights.
+And I told them, I said, "Look, you know, I can guarantee you, if you go home and watch videos that you've taken before, you'll probably catch rods in it." And the next day, because I had a two-day presentation, the next day this one guy came up. He says, "Man, I was involved in this production of mariachis and charros at this one ranch, and there were these things all over the place." And let me tell you the strange thing about this: they had these halogen lights, real bright halogen lights.
 
 [00:42:15] Art Bell:  
 Right.
@@ -691,7 +691,7 @@ Well, I think what the person wants to know is, in other words, if we're seeing 
 Yeah, no, not as yet. We haven't seen the workings inside them per se, but they definitely are translucent. I mean, we've got a lot of shots of rods that you can see right through them. They just look like a dark streak, and you know. And this is where a lot of people, a lot of our critics, have said, "Why, it's just an insect that's streaking across the camera, real close to the lens, you know, and it's causing this artifact." But it's not an artifact. It's a real thing.
 
 [00:47:31] Art Bell:  
-Well, yeah, it is a real thing. Here's somebody who writes, "Hi, Art. This is William from Portland. The video of the rods is fantastic. You know, it's weird. Now that I see the tape of them, it brings up memories of seeing these things out of the corner of my eye. Since they must be intelligent, it makes me wonder if they have the ability to physically block us from seeing them in normal day-to-day lives, or is it just a - you - of the way their physical existence is that we don't see them?" It's in other words, if they're material things, then like insects, shouldn't we be able to see them normally? And we can't. So why not?
+Well, yeah, it is a real thing. Here's somebody who writes, "Hi, Art. This is William from Portland. The video of the rods is fantastic. You know, it's weird. Now that I see the tape of them, it brings up memories of seeing these things out of the corner of my eye. Since they must be intelligent, it makes me wonder if they have the ability to physically block us from seeing them in normal day-to-day lives, or is it just, you know, an artifact of the way their physical existence is that we don't see them?" It's in other words, if they're material things, then like insects, shouldn't we be able to see them normally? And we can't. So why not?
 
 [00:48:13] Jose Escamilla:  
 Well, you should. I mean, people. How many times have you looked for a bumblebee? I mean, you don't see them all the time. You know they exist. You know they're there. But you know, occasionally you'll see a bumblebee pass by or a June bug or something.
