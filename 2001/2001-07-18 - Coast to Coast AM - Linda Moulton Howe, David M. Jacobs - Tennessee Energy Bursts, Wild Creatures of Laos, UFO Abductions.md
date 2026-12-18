@@ -146,7 +146,7 @@ No. The laser beam can carry its energy, and it's the reason it's effective is t
 Is there anything about the witnesses' descriptions, both in the newspaper building and in the radio station, of hearing the what sounded like a power hum surge followed by the light, and then another power surge followed by light again?
 
 [00:11:58] Michael Kelley (recording):  
-Well, it sounds like to me in- that I've heard of, would be ball lightning. Not to look on as a plasma, but God knows how it's formed. It's a real mystery. And it, you know, it didn't sort of last around eerily, supporting itself by electromagnetic forces, I guess. It's a very mysterious thing to me, anyway. I wouldn't be at all surprised if that didn't make a sound.
+Well, it sounds like to me in- that I've heard of, would be ball lightning. Not to look on as a plasma, but God knows how it's formed. It's a real mystery. And it, you know, it can sort of waft around eerily, supporting itself by electromagnetic forces, I guess. It's a very mysterious thing to me, anyway. I wouldn't be at all surprised if that didn't make a sound.
 
 [00:12:29] Linda Moulton Howe (recording):  
 Would it cause a flash of light in the building? As that woman said, it was like seeing a block of light on the wall opposite to her.
