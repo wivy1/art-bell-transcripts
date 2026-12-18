@@ -1073,7 +1073,7 @@ Almost a god. They would have the power of the continuum, and we now believe tha
 Well, we're going to talk a lot about dark energy, but before humans who are listening to this get their heads too swelled, they should know. I've asked you in the past. We're Type Zero plus .001 or whatever it is way down on the scale right now, but the chances of our making it from zero to one are not exactly really hot, are they? In other words, most Type Zero civilizations probably blow themselves up.
 
 [01:21:19] Michio Kaku:  
-Yeah, I think you hit the nail on the head. When we scan outer space and we don't see much out there should be thousands of Type One civilizations out there communicating by radio, television, the internet, what have you. Right. Yes. We don't see anything out there.
+Yeah, I think you hit the nail on the head. When we scan outer space and we don't see much out there, there should be thousands of Type One civilizations out there communicating by radio, television, the internet, what have you. Right. Yes. We don't see anything out there.
 
 [01:21:35] Art Bell:  
 Worrisome. Yes.
@@ -1529,7 +1529,7 @@ No, I'm just intensely curious about it. I'm not. I don't have enough mathematic
 Well, that's two of us, sir. I'm also intensely curious, but I don't under- I understand what gravity does. I don't understand exactly how it does it. I think it relates to mass. Correct?
 
 [02:00:34] Michio Kaku:  
-That's right, and the bending of space around that mass, like putting marble or a rock on a bedsheet. The rock bends the bedsheet, and any marble that spins around the rock appears as if the rock has a force which grabs the marble, but it's actually the bending of the bedsheet. It's an illusion. Gravity, in some sense, is an optical illusion. It's caused by the bending of the fabric of the bedsheet, just like energy bends the fabric of space and time.
+That's right, and the bending of space around that mass, like putting a marble or a rock on a bedsheet. The rock bends the bedsheet, and any marble that spins around the rock appears as if the rock has a force which grabs the marble, but it's actually the bending of the bedsheet. It's an illusion. Gravity, in some sense, is an optical illusion. It's caused by the bending of the fabric of the bedsheet, just like energy bends the fabric of space and time.
 
 [02:01:04] Art Bell:  
 All right, you're kind of losing me. In other words, we walk around on Earth. We have weight. We are glued to where we are unless we jump or are launched. We have gravity. That's gravity. And what is it holding our feet to the Earth?
@@ -1754,7 +1754,7 @@ Oh well, yes, we've always hoped for fission.
 Yeah, but I mean, are they still researching into that?
 
 [02:22:47] Art Bell:  
-All right. Well, in other words, she's asking, Doctor, why we're not doing more positive science with regard to our own Earth. It's a really good question. You know, you talked about the Delaware-size icebergs breaking off and so forth.
+All right. Well, in other words, she's asking, Doctor, why we're not doing a more positive science with regard to our own Earth. It's a really good question. You know, you talked about the Delaware-size icebergs breaking off and so forth.
 
 [02:23:04] Michio Kaku:  
 Well, science simply observes, and it's up to the people and politicians to do something about it. And we scientists are sort of like you know canaries in the mine shaft. We sense presence of gas and we alert people, and that's why scientists now are alerting people that the South Pole is gradually beginning to break up much faster than previously thought. The polar ice cap of the North Pole is 50% thinner than it was just 40 years ago.
@@ -1982,7 +1982,7 @@ That's right. As Mars was bleeding its atmosphere, as Mars was aging, you know, 
 Juicy.
 
 [02:48:20] Michio Kaku:  
-So as Mars aged and got colder and its atmosphere evaporated, the Martians would have a choice: either flee into outer space or go underground. And if they flee into outer space, Earth would be a very good choice for it, much closer to the sun and with plenty of liquid water, which is the universal solvent, which is the, of course, the amniotic fluid of life is water.
+So as Mars aged and got colder and as its atmosphere evaporated, the Martians would have a choice: either flee into outer space or go underground. And if they flee into outer space, Earth would be a very good choice for it, much closer to the sun and with plenty of liquid water, which is the universal solvent, which is the, of course, the amniotic fluid of life is water.
 
 [02:48:41] Art Bell:  
 Mm-hmm. So what percentage of probability or possibility do you assign to that?
