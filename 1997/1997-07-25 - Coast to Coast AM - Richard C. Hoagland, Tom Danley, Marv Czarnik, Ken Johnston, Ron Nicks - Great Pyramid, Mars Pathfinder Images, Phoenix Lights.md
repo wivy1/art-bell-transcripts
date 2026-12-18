@@ -145,7 +145,7 @@ No, no. At the time, it was strictly rough hewn stone.
 [00:20:01] Art Bell:  
 All right. All right, Tom. Hold on, and Richard, hang tight. Richard is going to be changing to a better phone during this break, and we'll be back, and we'll find out what's going on in Egypt. It is interesting, isn't it? I'm Art Bell and this is CBC reminding you. By the way, my book, The Quickening, is now available just about everywhere in America. Barnes and Noble, bookstores everywhere, Borders, Waldenbooks, that sort of thing. The Quickening by Art Bell, available all
 
-[00:21:11] Ross Mitchell:  
+[00:21:11] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:21:35] Art Bell:  
@@ -409,7 +409,7 @@ Let's hold Tom for a few minutes after the news because I want to clear up a cou
 [00:41:25] Art Bell:  
 All right, good enough. Both of you hold on, Tom Danley and Richard C. Hoagland, presently our guests, and we are discussing what's going on in Egypt, trying to figure out what's really going on on the plateau. I'm Art Bell, and from the high desert, perhaps not quite as high as Richard's. This is the CBC Radio Network, the Talk Station, AM fifteen hundred KSTP. So you can listen. A personal 24-hour toll-free helpline and much more. I invite you to listen. In fact, I challenge some of you to listen to Dreamland Sunday nights at nine on AM fifteen hundred KSTP.
 
-[00:42:17] Ross Mitchell:  
+[00:42:17] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:43] Art Bell:  
@@ -601,7 +601,7 @@ Cloned. All right, gentlemen, hold on. We're at the bottom of the hour, and we w
 [01:01:01] KSTP Station ID (recording):  
 The talk station, AM 1500 KSTP.
 
-[01:01:28] Ross Mitchell:  
+[01:01:28] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:52] Art Bell:  
@@ -826,7 +826,7 @@ All right, Richard, I would think at this time those with computers ought to be 
 [01:22:13] KSTP Station ID (recording):  
 The talk station, AM 1500 KSTP.
 
-[01:22:43] Ross Mitchell:  
+[01:22:43] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:23:02] Art Bell:  
@@ -1030,7 +1030,7 @@ It's my pleasure. Glad to do it.
 [01:41:42] Art Bell:  
 Gentlemen, take care. Richard C. Hoagland, back in a moment, and we're going to try to get Ron Nicks on the line. And if you will look at the high resolution photograph, I must admit it is rather suspicious. What is that up there? I'm Art Bell, and this is CBC.
 
-[01:41:59] Ross Mitchell:  
+[01:41:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:43:01] Art Bell:  
@@ -1363,10 +1363,10 @@ The talk station, AM 1500 KSTP.
 [02:03:48] KSTP Station ID:  
 Live on AM 1500 KSTP.
 
-[02:03:54] Ross Mitchell:  
+[02:03:54] Ross Mitchell (recording):  
 You can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 1-800-825-5033. If you've never called Art before, you may use the first time caller line at 702-727-1222, and the wild card line is 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air.
 
-[02:05:04] Ross Mitchell:  
+[02:05:04] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:05:27] Art Bell:  
@@ -1630,7 +1630,7 @@ This isn't the devil that made them do it. It's Hoagland.
 [02:24:17] Art Bell:  
 Yeah, do you want to hold on, Ron? All right, hang tight. It really is a good question. The one great high resolution photograph that we've got up there, you can go take a look, and is on Mir Sight was pulled from the main site. Why in the world would they do that? And if you look carefully at it, it is rather anomalous. I'm Art Bell and this is CBC.
 
-[02:25:18] Ross Mitchell:  
+[02:25:18] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:25:41] Art Bell:  
@@ -1948,7 +1948,7 @@ Take care. Thanks, Ron. All right. Now, when we come back, Richard is going to t
 [02:45:04] KSTP Station ID (recording):  
 The talk station, AM 1500 KSTP.
 
-[02:45:18] Ross Mitchell:  
+[02:45:18] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:45:58] Art Bell:  
@@ -2278,7 +2278,7 @@ And there will be others. I guarantee you, when people of Ron's caliber look at 
 [03:02:35] Art Bell:  
 Okay, Richard, if we get more geologists backing up Mr. Nicks, then I would be happy to begin laying the pressure on the media to ask the right questions. No problem with that at all. We're at the bottom of the hour. We're going to take a break and we'll be right back.
 
-[03:03:57] Ross Mitchell:  
+[03:03:57] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:04:21] Art Bell:  
