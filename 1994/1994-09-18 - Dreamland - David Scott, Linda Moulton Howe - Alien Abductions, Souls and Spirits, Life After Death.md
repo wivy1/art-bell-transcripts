@@ -189,7 +189,7 @@ Wow. All right, David, we're at the bottom of the hour, so rest for a moment. We
 [00:21:53] Art Bell:  
 All right, David Scott is my guest from, I believe, probably well, I guess, up in the Salt Lake City area, and we're talking about life after death, what it's going to be like, what's up there, what we can expect.
 
-[00:22:36] Ross Mitchell:  
+[00:22:36] Ross Mitchell (recording):  
 You're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:23:00] Art Bell:  
