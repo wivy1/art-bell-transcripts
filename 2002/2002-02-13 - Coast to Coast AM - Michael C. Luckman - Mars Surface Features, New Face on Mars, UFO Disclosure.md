@@ -437,7 +437,7 @@ Yeah. Hey, what were you guys talking about? What was the topic? I just turned o
 Oh, you see, you don't even know what we're talking about.
 
 [00:34:15] Caller 7 (Bob):  
-Yeah, open mind. I was just listening again.
+Yeah, open mind. I was just listening to you guys.
 
 [00:34:16] Art Bell:  
 Really?
@@ -781,13 +781,13 @@ Yeah. Now the important new information I was just speaking to Tom Van Flandern 
 Right.
 
 [00:51:16] Michael C. Luckman:  
-The face, besides the face, the previous strips shows building like objects off to the edge, which greatly enhances the likelihood, of course, that the face is artificially constructed.
+The face, besides the face, the previous strip shows building like objects off to the edge, which greatly enhances the likelihood, of course, that the face is artificially constructed.
 
 [00:51:31] Art Bell:  
 Building like objects. What sort of building like objects?
 
 [00:51:35] Michael C. Luckman:  
-Well, I haven't seen that picture myself, but that was the description that the Tom Van Flandern gave me. You yes, and you know, I couldn't pin him down any more than that. I don't think he's you know given. Obviously, he's not given to hyperbole, so last person to be. So you know, that's as far as we can make it. But he feels as I do that this greatly enhances the likelihood that it's artificially constructed, meaning that it was actually built by somebody.
+Well, I haven't seen that picture myself, but that was the description that the Tom Van Flandern gave me. You yes, and you know, I couldn't pin him down any more than that. I don't think he's you know given. Obviously, he's not given to hyperbole, so last person to be. So you know, that's as far as we could make it. But he feels as I do that this greatly enhances the likelihood that it's artificially constructed, meaning that it was actually built by somebody.
 
 [00:52:07] Art Bell:  
 By somebody or by us? I mean, I don't know. By us? Well, all right. I'm just jumping ahead a little bit. There are a lot of people who think that we are Martians.
@@ -1063,7 +1063,7 @@ I was disinvited.
 Yes, you were disinvited.
 
 [01:12:07] Michael C. Luckman:  
-Yes, let me explain what essentially what happened was interesting. Joan, a friend called me and tell me that Joan was on her late night show talking about UFOs and wanting to talk about UFOs and asking callers to call in who knew anything about the subject.
+Yes, let me explain what essentially what happened was interesting. Joan, a friend called me and told me that Joan was on her late night show talking about UFOs and wanting to talk about UFOs and asking callers to call in who knew anything about the subject.
 
 [01:12:25] Art Bell:  
 Really?
@@ -1129,7 +1129,7 @@ Oh, why not?
 Because I, I'll tell you. You really want to know? I'll tell you. It's I'll consider it, but I don't think I'll do it because I've been doing these mind experiments, Michael. I don't know how much of a listener you've been in the past, but I've done a series of very very very serious mind experiments, some which have been measured on graphs by random number generators. I mean, serious stuff here, and I believe this is real. And I'm going to be very frank with you and the audience, Michael. If we did something like that, I'd say there's a fair chance we might get some actual response.
 
 [01:17:25] Michael C. Luckman:  
-And I can tell you that I did this on a local radio show here in New York some years ago.
+And I can tell you, Art, that I did this on a local radio show here in New York some years ago.
 
 [01:17:30] Art Bell:  
 Yes,
