@@ -283,7 +283,7 @@ Have I had an official on air?
 Yeah, like a government type official.
 
 [00:35:26] Art Bell:  
-All my guess is I probably had many.
+Oh, my guess is I've probably had many.
 
 [00:35:30] Caller 5 (JC):  
 Let me ask you something. Let me say something about the passing away of Ronald Reagan.
