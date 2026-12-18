@@ -4,7 +4,7 @@
 **Guests:** Ronnie Rennae Foster, Laura Lee Mistycah  
 **Topics:** Ghosts and Spirits, Demons, Elisa Lam Case  
 
-[00:01:33] Ross Mitchell:  
+[00:01:33] Ross Mitchell (recording):  
 From the high desert and the great American Southwest, exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:46] Art Bell:  
