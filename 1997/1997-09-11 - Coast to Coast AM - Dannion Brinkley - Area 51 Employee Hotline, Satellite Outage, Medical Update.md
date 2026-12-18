@@ -364,7 +364,7 @@ I shall, and Art, and everybody who's been there for me. You make me feel better
 [00:38:30] Art Bell:  
 Thanks, Dannie, and good night. This one's for you.
 
-[00:39:31] Ross Mitchell:  
+[00:39:31] Ross Mitchell (recording):  
 Hearing Coast to Coast AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [00:40:06] Art Bell:  
@@ -892,7 +892,7 @@ Well, thank you very much.
 [00:58:07] Art Bell:  
 You're welcome. And you take care. There's our first Area 51 call. The planet Lanulos or whatever it was. What do you think? They're in charge since '86. Reagan said a bunch of stuff about that. Remember? We're going to break here at the bottom of the hour. We'll be right back from the high desert. This is Coast to Coast AM. I'm Art Bell.
 
-[00:59:14] Ross Mitchell:  
+[00:59:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [00:59:41] Art Bell:  
@@ -2284,7 +2284,7 @@ And also, I wanted to know all this stuff about like Area 51. If it's like the g
 [01:56:34] Art Bell:  
 In other words, it's a big decoy. I see what you're saying. All right, thank you very much. Apparently, we are back on the air, and apparently, we'll be back after the news. I think.
 
-[01:56:59] Ross Mitchell:  
+[01:56:59] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [01:57:19] Art Bell:  
@@ -2842,7 +2842,7 @@ Yes, sir.
 [02:14:57] Art Bell:  
 You take care. I appreciate your call. Thank you. Thank you. Take care. Whidbey Island, huh? Anybody else know about the diggings under Whidbey Island? What do you suppose we might be doing? Well, operating on a backup system, but we are still here. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:16:01] Ross Mitchell:  
+[02:16:01] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:16:05] Art Bell:  
@@ -3394,7 +3394,7 @@ Okay. All right.
 [02:36:41] Art Bell:  
 All right. Thank you, sir. Take care. That's it. That is my website. And just during the outage, incredibly, what are the odds of that? It clicked over to five million, and I verified that too. Ooh, this is a very strange night on Coast to Coast AM.
 
-[02:37:45] Ross Mitchell:  
+[02:37:45] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell.
 
 [02:37:48] Art Bell:  
