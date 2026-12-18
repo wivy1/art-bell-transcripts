@@ -466,7 +466,7 @@ Steve Largent has been too slow and too small his whole life, and this is just o
 [00:58:19] Eric Heintz:  
 Dunn will no longer be a part of the Republican leadership group because she's decided not to seek re-election as Conference Vice Chair, the number five leadership position in the House. The National Weather Service is monitoring rather large Pacific storm, which is tracking toward the northwest. Heavy rain and strong winds are forecast for the Puget Sound area beginning this afternoon through Saturday. Winds of up to 50 miles an hour could hit the coast and the northwest interior, and flooding is once again a possibility on some western Washington rivers. We'll check on the news, or rather, we'll check on the traffic outlook and the weather right after this.
 
-[00:58:52] Unknown Speaker 2:  
+[00:58:52] Unknown Speaker 2 (recording):  
 With the growing concern about the year 2000 computer crisis and its direct threat to our food supplies, more and more Americans have begun to buy large amounts of emergency food stocks. Frankly, there's beginning to be a run on emergency food supplies. Many dehydrated food companies are backordered six to eight months. This is not so with PermaPak, the leader in emergency food preparedness for over 45 years. We have food in stock right now for you and your family. Call 1-800-664-4808. That's 1-800-664-4808, and arrange for your food allocation. Very soon, reserves may not be available, or the already high demands upon the emergency food industry may cause prices to skyrocket. Call 1-800-664-4808. That's PermaPak at 800-664-4808, or visit their website at `wellprepared.com`. That's `wellprepared.com`.
 
 [00:59:53] Eric Heintz:  
@@ -1390,7 +1390,7 @@ When you've done your time for your crime, we're not done with you yet. We're go
 [01:57:00] Eric Heintz:  
 Locke is asking for $15 million to reduce the caseloads of individual parole officers. Locke also wants to redeploy correction staff to neighborhoods where released offenders live and work, provide administrative hearings for violations of release conditions, pay for additional sanctions such as jail time, work release, and electronic monitoring, and provide drug treatment and job placement for indigent offenders required to use those services. Emergency rules have been imposed by the state of Washington on loggers in an effort to protect threatened salmon runs. The new rules require further environmental review before roads can be built into forest land and trees are cut within 200 feet of streams in sensitive spawning areas. We take a look at the KOMO forecast and a look at traffic right after this.
 
-[01:57:44] Unknown Speaker 2:  
+[01:57:44] Unknown Speaker 2 (recording):  
 With the growing concern about the year 2000 computer crisis and its direct threat to our food supplies, more and more Americans have begun to buy large amounts of emergency food stocks. Frankly, there's beginning to be a run on emergency food supplies. Many dehydrated food companies are back ordered six to eight months. This is not so with PermaPak, the leader in emergency food preparedness for over 45 years. We have food in stock right now for you and your family. Call 1-800-664-4808. That's 1-800-664-4808, and arrange for your food allocation. Very soon, reserves may not be available, or the already high demands upon the emergency food industry may cause prices to skyrocket. Call 1-800-664-4808. That's PermaPak at 800-664-4808, or visit their website at `wellprepared.com`. That's `wellprepared.com`.
 
 [01:58:42] Eric Heintz:  
@@ -2293,7 +2293,7 @@ Thank you.
 [02:49:24] Art Bell:  
 Okay. Thank you very much for the call. And gentlemen, hold on. We are at yet the top of another hour. We're going to do one more hour. Yeah, in many or most markets. And by the way, if you want a copy of this program, call 1-800-917-4278. 1-800-917-4278.
 
-[02:51:43] Unknown Speaker 2:  
+[02:51:43] Unknown Speaker 2 (recording):  
 With the growing concern about the year 2000 computer crisis and its direct threat to our food supplies, more and more Americans have begun to buy large amounts of emergency food stocks. Frankly, there's beginning to be a run on emergency food supplies. Many dehydrated food companies are back ordered six to eight months. This is not so with PermaPak, the leader in emergency food preparedness for over 45 years. We have food in stock right now for you and your family. Call 1-800-664-4808. That's 1-800-664-4808, and arrange for your food allocation. Very soon, reserves may not be available, or the already high demands upon the emergency food industry may cause prices to skyrocket. Call 1-800-664-4808. That's PermaPak at 800-664-4808, or visit their website at `wellprepared.com`. That's `wellprepared.com`.
 
 [02:52:43] Unknown Speaker 1:  
