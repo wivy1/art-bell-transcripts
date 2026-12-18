@@ -2004,7 +2004,7 @@ Well, I'm thinking of an example of where one was recording over a television se
 Yes.
 
 [02:27:22] Caller 1 (James):  
-She asked the question, "Do you pray to God?" And it was in English the question, and all of a sudden the French program-it's almost like it morphed into English, and the French in the background said, "Of course, I pray to God."
+She asked the question, "Do you pray to God?" And it was in English the question, and all of a sudden the French program-it got, almost like it morphed into English, and the French in the background said, "Of course, I pray to God."
 
 [02:27:37] Art Bell:  
 That's right. That is odd. That's an interesting question, one that several people ask. Do you get- of course, you might not recognize it, but do you get voices in other languages?
