@@ -4,7 +4,7 @@
 **Guest:** John Ronner  
 **Topics:** Guardian Angels, Angelic Encounters  
 
-[00:00:20] Dreamland announcer:  
+[00:00:20] Dreamland announcer (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
 [00:00:43] Art Bell:  
@@ -1353,5 +1353,5 @@ Don't forget our bulletin board service number, area code 702-727-1709, to get a
 
 From the High Desert, good night.
 
-[01:59:40] Dreamland announcer:  
+[01:59:40] Dreamland announcer (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
