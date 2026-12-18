@@ -308,7 +308,7 @@ How much trouble are you in with the church?
 Well, you see, this is the very interesting point about this, Art. I go, I visit Rome, I see the people I want to see, including John Paul II. Not as often as I used to, because the fact that this Pope's health is precarious, and besides, he is surrounded by people who not only dislike me but dislike him. One man whom I know sees the Pope professionally in the health field will tell me constantly, "Look, when I see the officials around him, there's more hate than affection for the Pope than respect for this man."
 
 [00:41:55] Art Bell:  
-All right, Father Martin, hold on a moment. We'll pick up on this when we get back. And I've got some very, very provocative questions to ask Father Martin. Then I'm going to turn him over to you, folks. We're going to get the lines earlier than we normally do with Father Martin because we haven't done the past. Don't touch that dial.
+All right, Father Martin, hold on a moment. We'll pick up on this when we get back. And I've got some very, very provocative questions to ask Father Martin. Then I'm going to turn him over to you, folks. We're going to get the lines earlier than we normally do with Father Martin because we haven't done it in the past. Don't touch that dial.
 
 [00:42:57] Ross Mitchell:  
 Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number USA, then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell
@@ -753,10 +753,10 @@ I have had over the years many, many guests on what is called an out of body exp
 Yeah.
 
 [01:30:43] Art Bell:  
-I have heard many descriptions of how this occurs. That frequently there is a feeling of being paralyzed and a large humming sound, and then people will find themselves outside their body. I was lying in a hotel room in Paris, and something happened to me, Father. It's there was no humming, there was no feeling of being paralyzed, but never in my life have I experienced this, and I have hard time finding words to describe. But I'll do the best I can. Suddenly, I, without question, accelerated at an indescribable speed up, straight up into a place that didn't have form and didn't have things that I saw, but it had indescribable joy. It had the most satisfying, incredible feeling I've ever felt. It was very short. I was very shocked, very surprised by it. It was brief, and I came. A shop. I came right back that fast, and I woke up my poor wife and sat there saying, "Honey, I don't know. This was you know I've had in my life flying dreams before, and when I wake up, I recognize that I have been dreaming. No, I did not dream. This is something that happened to me.
+I have heard many descriptions of how this occurs. That frequently there is a feeling of being paralyzed and a large humming sound, and then people will find themselves outside their body. I was lying in a hotel room in Paris, and something happened to me, Father. It's there was no humming, there was no feeling of being paralyzed, but never in my life have I experienced this, and I have a hard time finding words to describe. But I'll do the best I can. Suddenly, I, without question, accelerated at an indescribable speed up, straight up into a place that didn't have form and didn't have things that I saw, but it had indescribable joy. It had the most satisfying, incredible feeling I've ever felt. It was very short. I was very shocked, very surprised by it. It was brief, and I came. A shop. I came right back that fast, and I woke up my poor wife and sat there saying, "Honey, I don't know. This was you know I've had in my life flying dreams before, and when I wake up, I recognize that I have been dreaming. No, I did not dream. This is something that happened to me.
 
 [01:32:21] Malachi Martin:  
-No, no, that was an out-of-body experience in the technical sense of the word. Not that you left your body, but it does happen. Be very interesting. Sometime you must scribble on a bit of paper the name of the place you were sleeping in. And what part of Paris?
+No, no, that was an out-of-body experience in the technical sense of the word. Not that you left your body, but it does happen. It would be very interesting. Sometime you must scribble on a bit of paper the name of the place you were sleeping in. And what part of Paris?
 
 [01:32:39] Art Bell:  
 I didn't want to. I didn't. It was so amazing and so startling and so overwhelming that I wanted. I wanted to have it again right away. I didn't want to.
@@ -852,7 +852,7 @@ Well, good morning everybody. Father Malachi Martin is my guest, and we're about
 There is no preamble.
 
 [01:43:49] Art Bell:  
-Well, I'm not sure preamble was the right.
+Well, I'm not sure preamble was the right word.
 
 [01:43:51] Malachi Martin:  
 Yeah, there is no introductory statement in the actual secret. The text, actual text of the secret itself.
@@ -900,7 +900,7 @@ All right, hold on a moment. Well, listen, caller. If you're used to going to my
 That's right.
 
 [01:47:03] Caller 3 (Bob):  
-Okay, then. All right. Well, Father Martin, I have like a ton of questions I can ask you, but I got to be pretty selective here.
+Okay, then. All right. Well, Father Martin, I have like a ton of questions I can ask you, but I've got to be pretty selective here.
 
 [01:47:09] Malachi Martin:  
 Yeah, I think so.
@@ -939,7 +939,7 @@ I know that. By the way, it's a very rare animal nowadays. But find a good spiri
 Yeah.
 
 [01:48:52] Malachi Martin:  
-How about you? At a certain point, Bob, just finish it off. At a certain point, you just go round in circles unless you have a spiritual guide.
+How about you? At a certain point, Bob, just to finish it off, at a certain point, you just go round in circles unless you have a spiritual guide.
 
 [01:49:01] Caller 3 (Bob):  
 Yes. Okay. Can I just ask you one quick question?
@@ -1179,7 +1179,7 @@ P.O.B., Post Office Box 295, Lodi, L-O-D-I, Wisconsin, zip code 53555.
 And how much should they include when they order?
 
 [02:01:51] Malachi Martin:  
-I think the price is something like $24 or $25. I can't check that immediately. I wish I could. I should. Probably somewhere in the area of $24.95. It's in the area of that.
+I think the price is something like $24 or $25. I can't check that immediately. I wish I could. I should. Probably somewhere in the area of $24.95. It's in the area of that, I think.
 
 [02:02:05] Art Bell:  
 All right, Father Martin, stand by. We'll be right back to you top of the hour. I'm Art Bell. This is Coast to Coast AM.
@@ -1362,7 +1362,7 @@ But is there any positive step a believing person can do to help, perhaps reduce
 Yes, there is. There is, and there's a whole literature on that, John, which you can read, and it's published by various organizations. One is called the Blue Army, another is called Chief. We're escaping for some. There's several books and pamphlets and periodicals and magazines published that that explain how we camp. Yeah, there's lots of instruction on that.
 
 [02:11:31] Caller 7 (John):  
-The Blue Army is that something I would be able to find in a Christian bookstore, Catholic bookstore?
+The Blue Army is that something I would be able to find in a Christian bookstore, a Catholic bookstore?
 
 [02:11:36] Malachi Martin:  
 Yes, you should.
