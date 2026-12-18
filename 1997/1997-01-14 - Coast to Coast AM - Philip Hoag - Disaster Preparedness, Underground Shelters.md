@@ -160,10 +160,10 @@ Correct. You wouldn't want to contaminate landscape that you want to occupy.
 [00:17:05] Art Bell:  
 Now you said reformed Soviet Union. Maybe Russia is still a pretty strange place. I was there. China is not all that reformed economically. They're taking some pretty good steps. Politically, they have not budged. And then, of course, there's North Korea. Stay right where you are, Philip. We'll be right back to you. Philip Hoag is my guest. His book, No Such Thing as Doomsday. This is CBC.
 
-[00:17:46] Unknown Speaker 1:  
+[00:17:46] TRN/CBC network ID:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[00:17:57] Unknown Speaker 2:  
+[00:17:57] CBC network ID:  
 This is the CBC Radio Network.
 
 [00:18:00] Art Bell:  
@@ -582,7 +582,7 @@ Not only that, they borrowed money from Western banks and built blast-hardened f
 [00:56:11] Art Bell:  
 Philip, hold on. We're at the bottom of the hour. We'll be right back and talk about that. This is CBC.
 
-[00:56:16] Unknown Speaker 2:  
+[00:56:16] CBC network ID:  
 This is the CBC Radio Network.
 
 [00:56:27] Art Bell:  
@@ -798,7 +798,7 @@ Okay.
 [01:16:12] Art Bell:  
 All right. Philip Hoag is my guest, and by now you ought to know what we're talking about: shelters from whatever nuclear devastation, chemical, biological, civil disturbance. Think any of that could happen? Impossible, you say? Well, have you got a spare tire? Would you come knocking at his door? We'll be right back.
 
-[01:16:42] Unknown Speaker 3:  
+[01:16:42] Unknown Speaker 2:  
 President Clinton announced a plan Tuesday for the federal takeover of much of the District of Columbia. USA's Connie Lawn reports Washington, D.C., has relinquished its dream of home rule. President Clinton has proposed a partial federal takeover of the District of Columbia, and Mayor Marion Barry says it's an acceptable plan. Under the $3.9 billion five-year plan, the U.S. government would take over a variety of services. They include care of the prisons, courts, and roads. The city would have to relinquish some of the home rule it gained from the Congress 20 years ago. Connie Lawn, USA Radio News, Washington.
 
 [01:17:24] Art Bell:  
@@ -1092,7 +1092,7 @@ All I can say is I would be very careful of the people that paint a picture of t
 [01:36:36] Art Bell:  
 You know that's easily said, Philip. But most of the population lives on the coast. As a matter of fact, most of them live in the cities. Hold on, we'll be right back to you, and we will discuss that. That is where the population is in the cities on the coast. I'm Art Bell, and this is CBC.
 
-[01:37:03] Unknown Speaker 2:  
+[01:37:03] CBC network ID:  
 This is the CBC Radio Network.
 
 [01:37:05] Art Bell:  
@@ -1437,7 +1437,7 @@ Thanks. Nice talking with you, Art.
 [01:56:23] Art Bell:  
 Philip Hoag. Thank you from Montana. There you go, folks. Do you feel sheltered? I'm Art Bell, and this is the American CBC Radio Network.
 
-[01:56:36] Unknown Speaker 4:  
+[01:56:36] Unknown Speaker 3:  
 The Food and Drug Administration approved 139 new drugs and biological products in 1996. That's a record increase of 63% over the year before. And FDA spokesman Donald McLearn attributes that increase to the hiring of more reviewers and not lower standards.
 
 [01:57:06] Donald McLearn (recording):  
@@ -1849,7 +1849,7 @@ Of course there is. Of course there is. We'll be right back. This is CBC.
 [02:13:11] Art Bell:  
 By the way, we got to talk about signals. Will in one moment.
 
-[02:13:40] Unknown Speaker 2:  
+[02:13:40] CBC network ID:  
 This is the CBC Radio Network.
 
 [02:13:54] Art Bell:  
@@ -2348,16 +2348,16 @@ I was working in a restaurant that made hamburgers, and you could see all the ch
 [02:33:40] Art Bell:  
 Oh my God! All right, thank you very much for the call. Anybody who would fire somebody because a customer complained about the cook's skin deserves the biggest, fattest federal lawsuit that anybody can muster up. Unbelievable! This country is going to be torn apart by stupid, stupid, stupid prejudices. I'm Art Bell, and this is the American CBC Network.
 
-[02:34:11] Unknown Speaker 4:  
+[02:34:11] Unknown Speaker 3:  
 Groups of doctors and patients are suing Clinton administration officials for threatening a federal crackdown against doctors who recommend marijuana. At a conference Tuesday in Los Angeles, Dr. Marcus Conant says the government should not interfere with the doctor-patient.
 
 [02:34:25] Dr. Marcus Conant (recording):  
 When a patient comes to a physician and you close that door and you start talking about things that are important to that patient. There is no place for the intrusion of government.
 
-[02:34:39] Unknown Speaker 4:  
+[02:34:39] Unknown Speaker 3:  
 The Clinton administration announced last month the doctors who prescribe or recommend marijuana will face loss of their federal authority to prescribe any drugs.
 
-[02:34:47] Unknown Speaker 2:  
+[02:34:47] Unknown Speaker 1:  
 Now, here again, Art Bell.
 
 [02:34:49] Art Bell:  
@@ -2903,7 +2903,7 @@ Oh, okay.
 [02:51:54] Art Bell:  
 All right. Take care. That's a lot of work digging. Here in the desert, particularly where we have caliche, boy, I don't know. I might rather have to just go and die than have to dig through this caliche. It's probably going to be my fate. But I'm really one of those who would not generally make the shelter. Although it probably makes sense to do so. If you listen to my guest carefully, I think he made a very very good case. I'd be one of the ones out there knocking. Let me in. Let me in. Bottom of the hour. We'll be right back. This is the American CBC Radio Network.
 
-[02:52:35] Unknown Speaker 2:  
+[02:52:35] CBC network ID:  
 This is the CBC Radio Network.
 
 [02:52:43] Art Bell:  
