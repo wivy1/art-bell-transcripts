@@ -8,7 +8,7 @@
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [00:00:44] Art Bell:  
-Once again, here I am. Good morning, everybody. It's great to be here. We're about to enter the world of SETI, the search for extraterrestrial intelligence, with one of its scientists. And I'm going to have a terrible time with his name. He's Seth Shostak, I believe. Hope that's right. So I'm looking forward to that. That's coming up here in a moment. All right, Seth Shostak. I take a while, folks. Is the public program scientist at the SETI Institute in Mountain View? It's in California, of course. He has an undergraduate degree from Princeton University and a doctorate in astronomy from the California Institute of Technology. For much of his career, he conducted radio astronomy research on galaxies. Has published about fifty papers, which I guess you have to do in professional journals. During more than a decade, he worked at the Kapteyn Astronomical Institute in Groningen, the Netherlands, using the Westerbork Radio Synthesis Telescope, we'll have to ask what that is. He has also written several hundred popular articles on various topics in astronomy, technology, film, and television. For more than thirty years, Seth has been producing his own films, many of them popular science pieces used for TV. He founded and ran a computer animation firm in Holland that made leaders and short films for networks and other video producers. He now lectures on astronomy and other subjects at the California Academy of Sciences and elsewhere. He gives about fifty talks annually at both educational and corporate institutions, and is a distinguished speaker for the American Institute of Aeronautics and Astronautics. His book, yes, he has one, Sharing the Universe. It is a Berkeley Hills book. It appeared in February of 1998, so it's just out. Here is Seth Shostak. Is that close enough?
+Once again, here I am. Good morning, everybody. It's great to be here. We're about to enter the world of SETI, the search for extraterrestrial intelligence, with one of its scientists. And I'm going to have a terrible time with his name. He's Seth Shostak, I believe. I hope that's right. So I'm looking forward to that. That's coming up here in a moment. All right, Seth Shostak. I take a while, folks. Is the public program scientist at the SETI Institute in Mountain View? It's in California, of course. He has an undergraduate degree from Princeton University and a doctorate in astronomy from the California Institute of Technology. For much of his career, he conducted radio astronomy research on galaxies. Has published about fifty papers, which I guess you have to do in professional journals. During more than a decade, he worked at the Kapteyn Astronomical Institute in Groningen, the Netherlands, using the Westerbork Radio Synthesis Telescope, we'll have to ask what that is. He has also written several hundred popular articles on various topics in astronomy, technology, film, and television. For more than thirty years, Seth has been producing his own films, many of them popular science pieces used for TV. He founded and ran a computer animation firm in Holland that made leaders and short films for networks and other video producers. He now lectures on astronomy and other subjects at the California Academy of Sciences and elsewhere. He gives about fifty talks annually at both educational and corporate institutions, and is a distinguished speaker for the American Institute of Aeronautics and Astronautics. His book, yes, he has one, Sharing the Universe. It is a book, Berkeley Hills book. It appeared in February of 1998, so it's just out. Here is Seth Shostak. Is that close enough?
 
 [00:04:08] Seth Shostak:  
 That's better than I could do, Art.
@@ -35,7 +35,7 @@ Maybe that's the problem. But you know that was all sort of talked about, and th
 Well, all right, let me stop you right there. For years, people have said radio transmissions, all of them, television, radio, all of our electronic stuff, goes firing out into space and just keeps on going. Now, that's really only partially true, isn't it? In other words, parts of the spectrum indeed keep going, but parts are reflected, for the most part, by the ionosphere, reflected back to Earth, and don't really do a lot of space travel. Isn't that true?
 
 [00:06:43] Seth Shostak:  
-Well, that's certainly true. AM radio, for example, it's good for your listeners, of course, that it's refracted by the ionosphere and doesn't make it out into space because that means they can pick up an AM station at great distance.
+Well, that's certainly true. Unfortunately, AM radio, for example, it's good for your listeners, of course, that it's refracted by the ionosphere and doesn't make it out into space because that means they can pick up an AM station at great distances.
 
 [00:06:57] Art Bell:  
 That's right. I've got a lot of 50,000-watters. Believe me, that do a great job of getting us all around the country. But they do; they are reflected back to Earth. Thankfully, that of course, is for example, is not the case with a shorter wave. For example, in the FM band.
@@ -116,7 +116,7 @@ Then, what about light? In other words, if you look at the entire spectrum, once
 Well, that's a possibility. Ordinary light, the kind we see with our eyes, of course, it goes at the same speed, of course, as radio. Radio moves at the speed of light, right? So does light, of course. But the trouble with visible light is that you have the confusion from your own star. I mean, if you're trying to see a signal from the Earth, for example, from far away, and it was just somebody was flashing a big flashlight at you, you'd have the confusing light from our sun. But in the infrared, the sun and other stars are often much dimmer. So powerful infrared lasers could be used to signal across interstellar distances. That's a possibility, and maybe it's one we should be considering, and maybe it's something we will consider. It hasn't been looked at too hard up until now, primarily because if you make a big laser, for example, it tends to be very beamed, and you know if you're going to pick up somebody else's beam, the laser, then they have to have some reason to beam it at you. Otherwise, the chances that you're going to be in their beam are pretty small.
 
 [00:13:57] Art Bell:  
-All right, we are listening now. On how are we doing it these days? In other words, we have we're listening on discrete single frequencies, and many, many, many of them, maybe even millions. I think you've got some new technology you to listen to good zillions of frequencies at once. Is that correct?
+All right, we are listening now. On how are we doing it these days? In other words, we have we're listening on discrete single frequencies, and many, many, many of them, maybe even millions. I think you've got some new technology that allows you to listen to good zillions of frequencies at once. Is that correct?
 
 [00:14:19] Seth Shostak:  
 Well, except for the good zillions part.
@@ -215,7 +215,7 @@ Yes.
 Are they standing behind you solidly, or even today, or what do you expect? In other words, are you going to be able to continue?
 
 [00:17:58] Seth Shostak:  
-Well, we certainly hope to be able to continue, and that depends. To be quite honest, I mean, just be brutal about this. That depends on our success in getting people to continue to give money to this program.
+Well, we certainly hope to be able to continue, and that depends. To be quite honest, I mean, let's just be brutal about this. That depends on our success in getting people to continue to give money to this program.
 
 [00:18:10] Art Bell:  
 Some people would say if there is a signal that has been coming our way for a long time, that by now we should have heard it. How much of the sky has actually been surveyed thus far? Can you tell me that?
@@ -239,7 +239,7 @@ Listen, I understood it, and if I understood it, you know, anybody could have un
 So okay, so but again, the question: How much of the sky have you actually surveyed?
 
 [00:19:29] Seth Shostak:  
-Very small amount. We've in this particular project Phoenix, we have a list of a thousand star systems on our hit list, if you want to call it that. Okay.
+Very small amount. We've in this particular project, Project Phoenix, we have a list of a thousand star systems on our hit list, if you want to call it that. Okay.
 
 [00:19:40] Art Bell:  
 You better be careful with that word. Okay. Targets. Targets.
@@ -248,13 +248,13 @@ You better be careful with that word. Okay. Targets. Targets.
 That's the maybe that's a bad word too. But anyhow, that's the official candidates. Candidates.
 
 [00:19:49] Art Bell:  
-That's better.
+There you go. Candidates, that's better.
 
 [00:19:50] Seth Shostak:  
 Yeah, I'm not sure. Okay. Now candidates, and we've gone through about a third of the list. But even when you've gone through a thousand candidates, you know, a thousand nearby stars, they're on the order of a half trillion stars in our galaxy. Yes. Just our galaxy. So this has been likened to trying to find a needle in a haystack, and you know, we've taken maybe a teaspoonful of hay so far and not found the needle. And so it's kind of early days to say that maybe we should give up.
 
 [00:20:15] Art Bell:  
-You focus specifically on one star? I'm asking you a question about beam width now. In fact, in other words, can you be that narrow so that you're looking at one particular star or system?
+Can you focus specifically on one star? I'm asking you a question about beam width now, in effect. In other words, can you be that narrow so that you're looking at one particular star or system?
 
 [00:20:30] Seth Shostak:  
 Well, it's not really. See, these antennas, these are big antennas. I mean, these are your satellite dish on steroids. These are big guys.
