@@ -660,7 +660,7 @@ Okay. The first one I'll point to, which you just referred to, was the work done
 [01:03:31] Art Bell:  
 All right, hold that thought. We're at the bottom of the hour, Matthew. My guest is Matthew Alper. His book is The God Part of the Brain. And you get just that point. You pull the string. I'm Art Bell from the High Desert, Coast to Coast AM underway in the dark.
 
-[01:05:05] Ross Mitchell:  
+[01:05:05] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:05:43] Art Bell:  
@@ -1104,7 +1104,7 @@ Let me say what kind of world we'd have if that were if it were led by theocrats
 [01:46:02] Art Bell:  
 No problem. Hold on, we're at a break point, and this bumper is for you. From the high desert in the middle of the night, this is Coast to Coast AM. I'm Art Bell.
 
-[01:46:16] Ross Mitchell:  
+[01:46:16] Ross Mitchell (recording):  
 The After Dark newsletter. Subscribe now by calling toll free 1-888-727-5505. Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:48:46] Art Bell:  
@@ -1308,7 +1308,7 @@ Uh huh. Amazon, Barnes and Noble, all the usual stuff.
 [02:07:32] Art Bell:  
 All right, hold on. So there you go. You might want to get it. God part of the brain. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[02:07:40] Ross Mitchell:  
+[02:07:40] Ross Mitchell (recording):  
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`. Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:09:41] Art Bell:  
