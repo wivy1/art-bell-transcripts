@@ -166,7 +166,7 @@ Yeah.
 Well, yes, it does include UPS because there's nowhere to deliver to. Okay. So, yes, I'm afraid. You know, it's just it's ruined it, and I wonder when we are going to be all feeling safe enough, particularly public people, to accept mail. I don't know what the answer to that is, but I'll let you know.
 
 [00:23:07] Caller 5:  
-Well, you said you get quite a complete song list. How about if I tell you some of the titles, and these ones are picked out, they kind of fit with some of the themes on the show.
+Well, you said you've got quite a complete song list. How about if I tell you some of the titles, and these ones are picked out, they kind of fit with some of the themes on the show.
 
 [00:23:15] Art Bell:  
 Well, if you want to email it to me, that's a good idea.
@@ -1260,7 +1260,7 @@ I would think so.
 Have there been any little Wows in light yet?
 
 [01:22:21] William R. Alschuler:  
-Not that I'm aware of. I asked Horowitz this question about a year ago, and he had just started looking with one piece of equipment, was taking the telescope apart, and he'd said no, but he just started, so it's early days. Okay, quite early days. All right. There are others, by the way, who are doing this, and I thought I'd mention. I don't know if I'm sure that Mr. Shostak has also mentioned this, but there are amateur efforts connected to some of the professional ones.
+Not that I'm aware of. I asked Horowitz this question about a year ago, and he had just started looking with one piece of equipment and was taking the telescope apart, and he'd said no, but he just started, so it's early days. Okay, quite early days. All right. There are others, by the way, who are doing this, and I thought I'd mention. I don't know if I'm sure that Mr. Shostak has also mentioned this, but there are amateur efforts connected to some of the professional ones.
 
 [01:22:49] Art Bell:  
 Oh yes,
