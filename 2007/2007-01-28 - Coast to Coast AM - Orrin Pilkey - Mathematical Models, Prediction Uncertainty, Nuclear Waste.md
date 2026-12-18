@@ -904,8 +904,11 @@ I am so looking forward.
 [01:50:44] Orrin Pilkey:  
 Yeah, I can tell that.
 
-[01:50:45] Art Bell:  
-Yeah, I've heard that from several people. Anyway, I didn't know that your daughter was co-author. I had no idea. It's not written down here. So that's quite an accomplishment, Doctor.
+[01:50:45] Orrin Pilkey:  
+Yeah, I've heard that from several people.
+
+[01:50:48] Art Bell:  
+Anyway, I didn't know that your daughter was co-author. I had no idea. It's not written down here. So that's quite an accomplishment, Doctor.
 
 [01:50:56] Orrin Pilkey:  
 Yeah, her name is Linda Pilkey-Jarvis, and she is an expert on oil spills, and she but she did work in groundwater for a while, and she became convinced of she saw the problems with models in groundwater. Saw that they were you know that they really weren't predicting what they thought they were predicting. So we and we discussed that you know talked about it. We found a lot of common ground in that. It's a lot of fun to work together.
