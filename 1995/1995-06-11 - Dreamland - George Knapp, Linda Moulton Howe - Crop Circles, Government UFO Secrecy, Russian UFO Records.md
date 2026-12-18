@@ -243,7 +243,7 @@ That's true.
 And so you might want to start a little before that and kind of carry us through who you are and where you've been, because you know I've got a lot of new affiliates and they don't know you.
 
 [00:16:04] George Knapp:  
-Well, I was with KLAS-TV here in Las Vegas for ten years, general reporter, general assignment reporter, then investigative reporter, then anchorman. I left for three years to pursue the UFO stuff full time, producing documentaries, and recently returned to KLAS in March, and I'm back as an anchor in the one of our evening newscasts. I'm also doing investigative reporting and twice-weekly commentaries, but have always kept a hand in the UFO stuff on many fronts.
+Well, I was with KLAS-TV here in Las Vegas for ten years, general reporter, general assignment reporter, then investigative reporter, then anchorman. I left for three years to pursue the UFO stuff full time, producing documentaries, and recently returned to KLAS in March, and I'm back as an anchor in the one of our evening newscasts. I'm also doing investigative reporting and twice-weekly commentaries, but I've always kept a hand in the UFO stuff on many fronts.
 
 [00:16:36] Art Bell:  
 I'm - I'm curious, George. Since you've been such a mainline journalist for so many years, when you began to look into the UFO business, I know you you produced UFOs: The Best Evidence, which is one of the best things ever done on the subject. And how did how did Channel Eight react then when all of this was thought of in not quite the friendly light that it is today?
@@ -257,7 +257,7 @@ I know. I experience the very same thing since I do a regular weekday show, and 
 [00:17:48] George Knapp:  
 Oh, of course. And and a lot of it comes with the territory. You're in the public eye, so you can expect to take some shots. The the problem, the thing that bothers me about it is that most of the people taking the shots have never given done a a whit of research into the topic, they haven't even driven down the road to Area 51 to check out what might be going on there. They have no idea of the breadth and depth of information that's available in the field for anyone who wants to take the trouble to look at it.
 
-You know, I've been featured in a couple of editorial cartoons in the local newspaper here. One that showed some - showed me with a butterfly net chasing UFO. Another one that that showed me as - they had alien extraterrestrial hitmen coming to Earth to get me, and the the two ETs were trying to decide which gasoline pump was me. The media columnist here in town had some fun. He said people were rushing home to see my UFO reports nightly. Not that they were interested in aliens, but that they wanted to see if I would go bull goose loony right there on the set, my eyes bulging and and foam coming out of my mouth.
+You know, I've been featured in a couple of editorial cartoons in the local newspaper here. One that showed some - showed me with a butterfly net chasing UFO. Another one that that showed me as - they had alien extraterrestrial hitmen coming to Earth to get me, and the the two ETs were trying to decide which gasoline pump was me. The media columnist here in town had some fun. He said that people were rushing home to see my UFO reports nightly. Not that they were interested in aliens, but that they wanted to see if I would go bull goose loony right there on the set, my eyes bulging and and foam coming out of my mouth.
 
 [00:18:52] Art Bell:  
 Well, I could trade cartoons with you. I had one done of me that was really awful.
@@ -381,7 +381,7 @@ Even somebody like Linda or myself, who who do it almost on a full time basis, i
 Or if finally NBC one night comes on and there's a big story about a landing, you know, something really substantial. Maybe people won't even be all that- I mean, of course, it would be a big story, but not the story it once was. It's as though we're almost ready for it, isn't it?
 
 [00:33:22] George Knapp:  
-Well, a lot of people have said that over the years, speculated that there's some sort of a government program to condition us all for the alien reality, get us ready for the big announcement, and there were even studies done by the Brookings Institution back in 1960 for NASA that suggested that, you know, if you don't condition the public to deal with something like this, our social institutions would collapse. I've never seen any proof that there is an actual ongoing program. But I'll tell you, if there was one, this is exactly how things would be panning out.
+Well, a lot of people have said that over the years, speculated that there's some sort of a government program to condition us all for the alien reality, get us ready for the big announcements, and there were even studies done by the Brookings Institution back in 1960 for NASA that suggested that, you know, if you don't condition the public to deal with something like this, our social institutions would collapse. I've never seen any proof that there is an actual ongoing program. But I'll tell you, if there was one, this is exactly how things would be panning out.
 
 You'd have all this media, different kinds of television shows. You see aliens in commercials almost on a daily basis for all kinds of different products. Aliens selling cars, aliens selling hamburgers.
 
