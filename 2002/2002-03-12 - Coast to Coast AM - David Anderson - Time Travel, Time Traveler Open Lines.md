@@ -86,7 +86,7 @@ Makes me sick to listen to myself back then.
 Okay. Well, I was just trying to pose a question. And can I say something to some people here in Strongsville?
 
 [00:06:58] Art Bell:  
-The Strongsville?
+To Strongsville?
 
 [00:06:59] Caller 1 (Connor):  
 Yeah, it's my where I live.
@@ -715,7 +715,7 @@ Yeah, it is.
 And from what what is the dimension like that you are from?
 
 [00:29:29] Caller 5:  
-It's very similar, and that's one that's one problem that I had there was when I was sent. They give me this special card that I was supposed to when I come back.
+It's very similar, and that's one that's one problem that I had there was when I was sent. They gave me this special card that I was supposed to when I come back.
 
 [00:29:40] Art Bell:  
 You were sent, huh? You were sent.
@@ -826,7 +826,7 @@ They wouldn't. A lot of them wouldn't take it real well.
 Not really.
 
 [00:32:09] Art Bell:  
-Well, listen. I certainly appreciate you're calling me.
+Well, listen. I certainly appreciate your calling me.
 
 [00:32:12] Caller 5:  
 Okay.
@@ -919,7 +919,7 @@ Well, I think it was closer to eight or nine.
 Eight, eight or nine, whatever.
 
 [00:34:49] Caller 6 (Bob):  
-And I got it. I wish I could tell you some information. I wish I had given me a few hints of like like things that happen in the future that I could tell your audience.
+And I got it. I wish I could tell you some information. I wish I had given me a few hints of like like things that happened in the future that I could tell your audience.
 
 [00:34:59] Art Bell:  
 But most of the questions that you had, I mean, obviously I understand they'd be personal.
