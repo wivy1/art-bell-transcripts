@@ -4129,7 +4129,7 @@ The little kitty electric chair.
 [03:16:06] Caller 47:  
 No.
 
-[03:16:08] Unknown Speaker 4:  
+[03:16:08] Art Bell:  
 No,
 
 [03:16:09] Art Bell:  
