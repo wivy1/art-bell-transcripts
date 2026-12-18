@@ -2525,7 +2525,7 @@ Oh. Was I was
 [01:59:36] Art Bell:  
 I was celebrating my birthday.
 
-[01:59:38] Unknown Speaker 14:  
+[01:59:38] Caller 39 (Dan):  
 Oh
 
 [01:59:39] Caller 39 (Dan):  
@@ -3443,7 +3443,7 @@ Yeah, I got a Nader. I got a number here for you, Art.
 [02:30:56] Art Bell:  
 Well, you can't give it on the air, so you're. Well, I
 
-[02:30:58] Unknown Speaker 15:  
+[02:30:58] Unknown Speaker 14:  
 Give.
 
 [02:30:59] Caller 106:  
