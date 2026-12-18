@@ -941,7 +941,7 @@ Oh, you know, I kind of play it down. You know, you know, last week we were work
 [01:37:14] Art Bell:  
 Professor, hold on. I'm going to open the phone lines. So, call.
 
-[01:39:11] Ross Mitchell:  
+[01:39:11] Ross Mitchell (recording):  
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:39:24] Art Bell:  
