@@ -1014,7 +1014,7 @@ Our Minimite neighbors, actually.
 Yes.
 
 [01:38:38] Eric Brende:  
-This illustrates an important point. They thought we were going too much work to have to pump the water up from the outside, because most of them had indoor pumps, or they had water that flowed directly into their house from a spring, sometimes pumped by a what they called a ram pump, which is a non-motorized pump that converts the downward pressure of water into upward lift, so you can get
+This illustrates an important point. They thought we were going to too much work to have to pump the water up from the outside, because most of them had indoor pumps, or they had water that flowed directly into their house from a spring, sometimes pumped by a what they called a ram pump, which is a non-motorized pump that converts the downward pressure of water into upward lift, so you can get
 
 [01:39:06] Art Bell:  
 Right.
@@ -1113,7 +1113,7 @@ They don't want to get a big head, and they're afraid that publicity will make t
 Oh.
 
 [01:43:50] Eric Brende:  
-Oh. So I never even tell them when anything I've written anything about them. They don't know about this. I haven't told them about this book because they wouldn't want to know.
+Oh. So I never even tell them when anything I've written anything about them. They don't know about this book. I haven't told them about this book because they wouldn't want to know.
 
 [01:43:58] Art Bell:  
 And they sure as hell won't be hearing it on the radio. So no problem there, but I suppose somebody might tell them. I mean, word might make it back that my God, Eric's gone forth and he's written about us.
@@ -1173,7 +1173,7 @@ Yes.
 Okay.
 
 [01:45:53] Eric Brende:  
-But anyway, I find that I that the movies are more candid about what the future holds in technology than our modern scientists are. I really think that some of the what I've seen in the theaters give us a pretty good glimpse of the way things may happen in the future. I think they're only reporting, they're only projecting into the future the kinds of research that currently going on today. Say at MIT, people like Marvin Minsky and Ray Kurzweil are actively looking forward to the time when we can download our minds into hardware.
+But anyway, I find that I that the movies are more candid about what the future holds in technology than our modern scientists are. I really think that some of the what I've seen in the theaters give us a pretty good glimpse of the way things may happen in the future. I think they're only reporting, they're only projecting into the future the kinds of research that are, that's currently going on today. Say at MIT, people like Marvin Minsky and Ray Kurzweil are actively looking forward to the time when we can download our minds into hardware.
 
 [01:46:45] Art Bell:  
 I have interviewed many people about that coming technology, and gee, gee, Eric, I can only imagine how the Minimites think about that.
@@ -2039,7 +2039,7 @@ I think there's always room for us to do less than the powers that be would have
 What would happen to a Minimite who snuck out and went to a computer cafe and was seen by a neighbor going into a computer cafe?
 
 [02:49:53] Eric Brende:  
-Well, I don't even know if they have a rule against going into a computer cafe because it never happens. Well, but if there were a rule against that, and they had vigilant people watching around to make sure people were doing, then they would get reported and then get in trouble.
+Well, I don't even know if they have a rule against going into a computer cafe because it never happens. Well, but if there were a rule against that, and they had vigilant people watching around to make sure people weren't doing it, then they would get reported and then get in trouble.
 
 [02:50:13] Art Bell:  
 Do they have vigilant people watching?
