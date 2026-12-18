@@ -760,13 +760,13 @@ All right. You'll hear in this clip, you'll hear her. You'll hear her say, "I ha
 [01:12:13] Art Bell:  
 Oh, well, that's what a kid would say about a dog or a cat, right? Good idea. So let's see if we hear that. All right, here it comes.
 
-[01:12:19] EVP recording:  
+[01:12:19] Homeowner (recording):  
 My friend came in here one time and said she saw a dog in here.
 
 [01:12:25] Art Bell:  
 Okay, it was that was pretty hard to hear. Let's try.
 
-[01:12:27] EVP recording:  
+[01:12:27] Homeowner (recording):  
 My friend came in here one time and said she saw a dog in here.
 
 [01:12:37] Art Bell:  
@@ -778,7 +778,7 @@ Just sitting there.
 [01:12:53] Art Bell:  
 Wait a minute. Wait a minute. Wrong one.
 
-[01:12:55] EVP recording:  
+[01:12:55] Homeowner (recording):  
 My friend came in here one time and said she saw a dog in here.
 
 [01:13:06] Art Bell:  
@@ -898,13 +898,13 @@ It sounds like a child.
 [01:17:22] Art Bell:  
 All right. Well, let's see.
 
-[01:17:24] EVP recording:  
+[01:17:24] Homeowner (recording):  
 Like around one o'clock in the morning.
 
 [01:17:27] Art Bell:  
 Oh. Oh, that was easy. That was a. I agree, a child's, probably a child's voice. A whispered voice is what I would say. Now let's one more time. Listen very carefully. It's whispered, but it sounds like a child's whispered. I'm hearing these for the. By the way, for the first time, along with the rest.
 
-[01:17:51] EVP recording:  
+[01:17:51] Homeowner (recording):  
 Like around
 
 [01:17:59] Art Bell:  
