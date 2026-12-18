@@ -823,7 +823,7 @@ Run it backwards at three speeds. Listen very carefully and tell me what you hea
 [00:52:01] Art Bell:  
 All right.
 
-[00:52:06] Unknown Speaker 6 (reversed recording):  
+[00:52:06] Jaye (reversed recording):  
 Daddy loves. Daddy loves. Daddy loves.
 
 [00:52:13] David John Oates:  
@@ -880,7 +880,7 @@ All right, what have you got in good celebrities?
 [00:56:54] David John Oates:  
 Oh, goodly, I got some great ones. Let's go to Whoopi Goldberg first. Here she is. I'm just going to cue this one. Here she is talking about her latest movie, and she's asked why. Anyway, so let's play. This is just coming online now. Yeah, I tend not to get into celebrities and politicians all that much, quite frankly, because most of my work is spent in my practice, and I normally have the TV going in the background. And if some interesting sound clip comes on, I whack it on. So here's Whoopi Goldberg.
 
-[00:57:32] Unknown Speaker 7 (recording):  
+[00:57:32] Unknown Speaker 6 (recording):  
 How much fun was this film then to do?
 
 [00:57:35] Whoopi Goldberg (recording):  
@@ -1165,7 +1165,7 @@ That's quite clear.
 [01:15:55] David John Oates:  
 Yes, that one's quite clear. Now, okay. Now listen to what the reporter says. This is now the reporter hears that and then responds forward.
 
-[01:16:03] Unknown Speaker 8 (recording):  
+[01:16:03] Unknown Speaker 7 (recording):  
 If a Republican Congress sent you legislation cracking down on abortion, would you sign it?
 
 [01:16:08] David John Oates:  
@@ -1174,7 +1174,7 @@ And backwards he says, "I now see you will show them." So what he so what happen
 [01:16:31] Art Bell:  
 I've got you.
 
-[01:16:33] Unknown Speaker 8 (reversed recording):  
+[01:16:33] Unknown Speaker 7 (reversed recording):  
 And I'll see doing the showman. And I'll see doing the showman. And I'll see doing the showman.
 
 [01:16:41] Art Bell:  
@@ -1216,7 +1216,7 @@ Yeah.
 [01:18:24] David John Oates:  
 Here we are.
 
-[01:18:26] Unknown Speaker 9 (recording):  
+[01:18:26] Unknown Speaker 8 (recording):  
 What's your celebration plan?
 
 [01:18:28] Bob Hawke (recording):  
@@ -1723,7 +1723,7 @@ You poor thing, you.
 [01:56:24] Caller 5 (Alan):  
 Oh, it's great. In Honolulu.
 
-[01:56:25] Unknown Speaker 10:  
+[01:56:25] Unknown Speaker 9:  
 What is?
 
 [01:56:26] Art Bell:  
@@ -2800,7 +2800,7 @@ Yes, he did. Well, sometimes it is in metaphors. Sometimes it's quite clear, and
 [02:52:02] Caller 19 (Jane):  
 Yeah, that'd be fun.
 
-[02:52:03] Unknown Speaker 11:  
+[02:52:03] Unknown Speaker 10:  
 Okay,
 
 [02:52:04] Caller 19 (Jane):  
