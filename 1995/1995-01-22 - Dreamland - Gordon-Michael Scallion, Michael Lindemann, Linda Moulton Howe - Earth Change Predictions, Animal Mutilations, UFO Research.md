@@ -49,7 +49,7 @@ In, in the ’70s, I was living in Florida, and my, my real-world job at that ti
 You mean it just stopped?
 
 [00:04:26] Gordon-Michael Scallion:  
-Just stopped right in, right in the middle of a presentation that was about a quarter-of-a-million-dollar presentation.
+It just stopped right in, right in the middle of a presentation. It was about a quarter-of-a-million-dollar presentation.
 
 [00:04:32] Art Bell:  
 Oh my!
@@ -435,7 +435,7 @@ Gordon, I'm going to ask you a very selfish question. I'm located near Death Val
 [00:43:15] Gordon-Michael Scallion:  
 Your, your state will experience earthquakes this year, and in the in the short term, the area that you're in, based on my future map, would indicate that short term in the short term, here is the next couple of years. There wouldn't be a concern that I would say. '98 to 2001, my visions show show your area to be at high risk.
 
-So the things to watch for is to my future map shows things occurring in stages. I have insets that says this is the first thing that will happen, and the second thing, and the third thing. And so if the first thing does not happen, then you you simply forget everything I've said; it would not have any validity.
+So the things to watch for is to my future map shows things occurring in stages. I have an inset. It says this is the first thing that will happen, and the second thing, and the third thing. And so if the first thing does not happen, then you you simply forget everything I've said; it would not have any validity.
 
 [00:44:01] Art Bell:  
 All right.
