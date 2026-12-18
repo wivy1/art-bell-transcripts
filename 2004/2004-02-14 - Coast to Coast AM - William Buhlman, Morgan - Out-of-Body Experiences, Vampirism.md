@@ -1854,7 +1854,7 @@ Let's say that you learn how to do it competently and at will. Almost something 
 Oh, it's mind-boggling. There's the big thing is, you can obtain answers to the big questions: What are you? Where did you come from? Where are you going? What is your purpose? Those four big questions, I think, are number one.
 
 [01:15:12] Art Bell:  
-Those are pretty big questions.
+Those are pretty big questions, aren't they?
 
 [01:15:14] William Buhlman:  
 Yes, they are. I mean, in other words, one thing I learned very quickly is that I realized immediately that I had past lives as a German tank commander and that I had died in World War II. And it was very clear to me; it wasn't any theoretical hocus pocus. I knew for a fact that I was a German officer during World War II, and I died on the Russian front.
