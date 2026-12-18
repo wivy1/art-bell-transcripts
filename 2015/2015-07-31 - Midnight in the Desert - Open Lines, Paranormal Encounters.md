@@ -381,7 +381,7 @@ Other accounts of such apocalyptic theories are being shared online and are gain
 
 For now, NASA has addressed and contradicted their prediction of apocalypse by an impending comet strike in the month of September 2015. Let's hope they're right. For Dark Matter News, I'm Leo Ashcraft.
 
-[00:32:56] Ross Mitchell:  
+[00:32:56] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:33:19] Art Bell:  
@@ -1288,7 +1288,7 @@ Yeah.
 [01:11:41] Art Bell:  
 A lot of gray experience, you might say. For me. Can you tell? Can you tell I like thunder? Oh, it's so wrong.
 
-[01:12:28] Ross Mitchell:  
+[01:12:28] Ross Mitchell (recording):  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now, here's Art.
 
 [01:12:35] Art Bell:  
@@ -1537,7 +1537,7 @@ So no matter where you live, the best time to look for the Southern Delta Aquari
 
 Meanwhile, the best time to look for the blue moon is, well, any time tonight. It's up all night, and be sure to take your cell phone along with TuneIn and enjoy Art Bell's Midnight in the Desert and enjoy the blue moon, comets and aurora show this evening. I'm Leo Ashcraft for Dark Matter News.
 
-[01:25:10] Asia Bell:  
+[01:25:10] Asia Bell (recording):  
 Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you're awake, so call my daddy because he's awake too. The number is 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:25:29] Art Bell:  
@@ -2346,7 +2346,7 @@ Could be anything. All right, thank you very much. We've got to kind of pause ri
 [02:03:41] Art Bell:  
 The shores of Tripoli. Let me say-
 
-[02:03:44] Ross Mitchell:  
+[02:03:44] Ross Mitchell (recording):  
 Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:03:54] Art Bell:  
