@@ -1131,7 +1131,7 @@ All right, thanks.
 And yes, indeed, I know the area. Good morning on our. Oh, you would have been. Wildcard line three. Instead, you're on the air. Hello.
 
 [01:31:26] Caller 20 (Tom):  
-Hello, Art. I have a little story. goes back to, excuse me, about the early '70s.
+Hello, Art. I have a little story. This goes back to, excuse me, about the early '70s.
 
 [01:31:37] Art Bell:  
 Where are you?
@@ -1219,7 +1219,7 @@ Yeah. My name's John. I'm from Well, actually, I'm in Sparks. I've been listenin
 No, just actually turn it off all the way. Just extinguish it. There, it's out.
 
 [01:35:11] Caller 21 (John):  
-Right. And I got an interesting story. My wife used to, or my ex-wife used to, dabble with Ouija boards and what have you. And I understand exactly how you feel. I can hear it in your voice. But we were horsing around with it one night, and the following weekend, I'd gone out fishing with a friend of mine and came back later that evening. And we watched TV for a while, and we went to bed. I guess about eleven thirty, twelve o'clock at night. And the back door of the house and the front door of the house were in line with each other, and our bedroom was at the other end of the house.
+Right. And I got an interesting story. My wife used to, or my ex-wife used to, dabble with Ouija boards and what have you. And I understand exactly how you feel. I can hear it in your voice. But we were horsing around with it one night, and the following weekend, I'd gone out fishing with a friend of mine and came back later that evening. And we watched TV for a while, and then we went to bed. I guess about eleven thirty, twelve o'clock at night. And the back door of the house and the front door of the house were in line with each other, and our bedroom was at the other end of the house.
 
 And I was just dozing off, and I swore I heard the back door open, and somebody in heavy boots closed the door and walked through my kitchen. I went to my dresser drawer and I grabbed my nine millimeter and I took it out and I'm standing in the hallway thinking, God, I hope I don't have to do this. I got locked and loaded and I swung out into the hallway and there was just enough residual light in the living room where I could see the silhouette of this individual about six foot three, pretty stocky person. And I uttered some expletives deleted and told him to freeze right where he was or I was going to dump him. And you remember the old window shades where you take and you pull them down, you let them go and they just go up and spin around.
 
@@ -2409,7 +2409,7 @@ Okay, just want to let you know.
 Thank you, Mark. Okay, bye-bye. Bye. That's a board operator there in Bakersfield. Well, that unsettles me a little. Line two, you're on the air.
 
 [02:50:11] Caller 42:  
-Hey, Duanart.
+How are you doing, Art?
 
 [02:50:12] Art Bell:  
 Okay.
