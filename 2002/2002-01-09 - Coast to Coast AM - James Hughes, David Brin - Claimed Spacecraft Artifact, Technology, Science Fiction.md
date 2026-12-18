@@ -871,7 +871,7 @@ Only you can write it. You don't have to write it in in some sort of mysterious 
 I try to make my novels as accessible as possible, so people can enjoy them.
 
 [00:46:07] Art Bell:  
-So this this comes onto the category then of near future,
+So this this comes under the category then of near future,
 
 [00:46:11] David Brin:  
 Intermediate intermediate future, where there's where there's one big change in our world, and the big change is, well, look look at it this way. The last couple of generations, the last three generations, Americans have have made ancient dreams come true. Our ancestors dreamed of being able to go places fast and conveniently.
@@ -1431,7 +1431,7 @@ And he talks about many, many situations in which smart guys came up with a sche
 Yes,
 
 [01:26:37] David Brin:  
-I would be known today as Hazelwood. But because they looked for every excuse to try to stop my pipeline, they found an awful lot of my mistakes. And then civilization was wise enough to say, keep on criticizing, keep on criticizing, keep on criticizing. Okay, you're not coming up with anything new now. Go ahead and build your pipeline. And he said, "Now we have oil and caribou."
+I would have been known today as Hazelwood. But because they looked for every excuse to try to stop my pipeline, they found an awful lot of my mistakes. And then civilization was wise enough to say, keep on criticizing, keep on criticizing, keep on criticizing. Okay, you're not coming up with anything new now. Go ahead and build your pipeline. And he said, "Now we have oil and caribou."
 
 [01:27:06] Art Bell:  
 Well, you know that's a that's a pretty interesting point. I've got to say. Listen, you've written a lot about aliens, contact with aliens. Let's take you into the area that you suggest you can speak on easily, and not that you seem to have any difficulties speaking on any of these areas. But you've done a lot with aliens, right? So
@@ -1491,7 +1491,7 @@ Well, it's likely. It might look in my science fiction. I wear two hats when I t
 You don't believe that?
 
 [01:30:59] David Brin:  
-Well, no, I believe it's possible. I believe they may be out there, but the life forms that we're likely to bump into are the life forms that like Earth-like planets, and that think roughly the way we do. They make radios, that sort of thing. Look, this is a is a complicated subject, and I don't mean to say that just because the Earth doesn't seem to have ever been touched in two billion years that that means automatically that we're the first. But there are about forty or fifty explanations for the obvious fact that most of us aren't aware of being in contact right now. And I go through a bunch of them, and some I illustrate some with some short stories, very entertaining short stories. One of them, one of the short stories, is about a late night talk radio host who taunts UFO aliens on the air.
+Well, no, I believe it's possible. I believe they may be out there, but the life forms that we're likely to bump into are the life forms that like Earth-like planets, and that think roughly the way we do. They make radios, that sort of thing. Look, this is a is a complicated subject, and I don't mean to say that just because the Earth doesn't seem to have ever been touched in two billion years that that means automatically that we're the first. But there are about forty or fifty explanations for the obvious fact that most of us aren't aware of being in contact right now. And I go through a bunch of them, and some I illustrate some with some short stories, some very entertaining short stories. One of them, one of the short stories, is about a late night talk radio host who taunts UFO aliens on the air.
 
 [01:31:54] Art Bell:  
 Oh, taunts them?
@@ -1539,7 +1539,7 @@ So, if you'll forgive me, Art, I'm going to do a little riff here. I'm going to 
 Okay.
 
 [01:32:38] David Brin:  
-Yahoo, silver guys, it's me again. I know I'm the last guy you ever wanted to hear again, but I'm going to taunt you again. I'm going to tell you that this whole business of disemboweling cattle, twirling wheat, you know, grabbing farm guys out of their pickup trucks, you know, doing all sorts of probes on them, is really unimpressive. That there is not a single UFO sighting that anybody has talked about. That if it were true, represents the behavior of adults. The behavior portrayed in every single UFO reported UFO sighting is the behavior of nincompoops and really lousy visitors, very very rude people. So I'm going to tell you again, alien guys, call the Jet Propulsion Laboratory. My friend Dr. Michael Klein there will ask you to put some kind of proof on the moon the next day. That's to differentiate you from all the human jerks who will call after hearing my voice. And if you do something to the crater Aristarchus tomorrow night, he will be waiting for your call, and he'll arrange landing sites. He'll arrange visas of both kinds. He'll arrange Leno, Letterman, anything you want. You want to date Madonna? You got it. We'll throw a party like you've never seen. You write a list of things that will make you feel secure and safe, and we'll do it. And we will throw the biggest party you ever saw. That if you come to us openly, if you keep on doing what you have been, we're going to keep doing what we've been doing. We're going to snub you, and we're going to spend more money on the Air Force and hope they shoot you down. There you go, you silver guys.
+Yoo-hoo, silver guys, it's me again. I know I'm the last guy you ever wanted to hear again, but I'm going to taunt you again. I'm going to tell you that this whole business of disemboweling cattle, twirling wheat, you know, grabbing farm guys out of their pickup trucks, you know, doing all sorts of probes on them, is really unimpressive. That there is not a single UFO sighting that anybody has talked about. That if it were true, represents the behavior of adults. The behavior portrayed in every single UFO reported UFO sighting is the behavior of nincompoops and really lousy visitors, very very rude people. So I'm going to tell you again, alien guys, call the Jet Propulsion Laboratory. My friend Dr. Michael Klein there will ask you to put some kind of proof on the moon the next day. That's to differentiate you from all the human jerks who will call after hearing my voice. And if you do something to the crater Aristarchus tomorrow night, he will be waiting for your call, and he'll arrange landing sites. He'll arrange visas of both kinds. He'll arrange Leno, Letterman, anything you want. You want to date Madonna? You got it. We'll throw a party like you've never seen. You write a list of things that will make you feel secure and safe, and we'll do it. And we will throw the biggest party you ever saw. That if you come to us openly, if you keep on doing what you have been, we're going to keep doing what we've been doing. We're going to snub you, and we're going to spend more money on the Air Force and hope they shoot you down. There you go, you silver guys.
 
 [01:34:26] Art Bell:  
 So, a taunt.
