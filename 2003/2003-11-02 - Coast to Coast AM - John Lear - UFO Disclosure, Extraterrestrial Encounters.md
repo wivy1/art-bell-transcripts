@@ -796,7 +796,7 @@ Absolutely.
 [01:46:21] Art Bell:  
 All right, hold on, John. We're at the bottom of the hour. My guest is John Lear, and this is some pretty rough stuff tonight. But then again, that's what we do here, Coast to Coast AM. Good morning.
 
-[01:47:36] Ross Mitchell:  
+[01:47:36] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:11] Art Bell:  
@@ -1342,7 +1342,7 @@ I mean, there they are, working and building those tunnels and everything. And y
 [02:28:32] Art Bell:  
 There really wouldn't be any upside to it. As it was, John, my ant farms frequently expired overnight. I mean, I'd come the next morning and look for all the busy little work and all I'd see is little bodies. Hold on, John. We're at the bottom of the hour. We'll be right back.
 
-[02:28:59] Ross Mitchell:  
+[02:28:59] Ross Mitchell (recording):  
 Can't believe what you're hearing. Listen to it again. When you sign up for Streamlink at `www.coasttocoastam.com`, it's only 15 cents a day.
 
 [02:30:48] Ross Mitchell (recording):  
