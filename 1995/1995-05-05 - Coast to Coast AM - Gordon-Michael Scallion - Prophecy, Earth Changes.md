@@ -84,7 +84,7 @@ And in the process of a presentation, and the deal was a was well over a quarter
 And I and and so it's important that people understand. Here you were in right in the middle of something that would have made you a lot of money, put you back sailing where you wanted to be for a long time. So your motivation would have been to finish it big time.
 
 [00:04:51] Gordon-Michael Scallion:  
-Finish it and and then and then load up with load the sail, load up and just just head off to the Tortugas or somewhere in the island.
+Finish it and and then and then load up with load the sail, load up and just just head off to the Tortugas or somewhere in the islands.
 
 And in the middle of the presentation, just at the point where I was starting to get down to the final part of the presentation. And by the way, this was almost this was a shoo-in kind of a of a presentation. It was it was a foregone conclusion. I had solved the problems and it was just a formality. But in the middle of it, I lost my voice. It didn't crack. It didn't you know go erratic. It simply- It didn't get, it didn't get hoarse the way you do when you get a very bad cold or something like that. It truly actually stopped. It was like someone had removed my larynx from my throat.
 
@@ -1636,13 +1636,13 @@ We've been testing it. The things that we've been testing is kind of a beta test
 Yes, and
 
 [02:32:59] Gordon-Michael Scallion:  
-We only found two out of the hundred that that were able to to forecast an event. Part of the problem we had back then is that we didn't have a way of instantaneously having people would had to write in their forecast, and then then we would enter it into a computer. And we found that that time delay just didn't work because so much of this is impulsive things.
+We only found two out of the hundred that that were able to to forecast an event. Part of the problem we had back then is that we didn't have a way of instantaneously having people would have to write in their forecast, and then then we would enter it into a computer. And we found that that time delay just didn't work because so much of this is impulsive things.
 
 [02:33:19] Art Bell:  
 Sure.
 
 [02:33:19] Gordon-Michael Scallion:  
-And once going through the telephone, it makes easy the predictions that that did come in correlated very closely with predictions that that I had made for long term.
+And once going through the telephone, it makes it easy. The predictions that that did come in correlated very closely with predictions that that I had made for long term.
 
 [02:33:31] Art Bell:  
 That was the question. All right, look, I've already held you four hours, and I think for Gordon-Michael Scallion, that may be a record breaker. I've got one more hour of show, and in this next hour, I had planned to tell them. I assume you must go here at the top of the hour. Is that correct?
