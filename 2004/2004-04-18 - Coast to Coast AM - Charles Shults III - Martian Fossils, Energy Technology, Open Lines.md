@@ -395,7 +395,7 @@ But somehow or another, until Dan Rather says it, it just ain't so.
 Yeah, you're absolutely right. People, I suppose it's more or less that people, even when they can see a thing for themselves, wait until there's the blessing. Yes, you can believe it now, and that's something I don't really understand. And I've seen examples of it time and again. On the other hand, quite a few people have been very, very supportive of what I've found so far, and I think a lot of people are more worried about what people will think of them. Oh, you're one of those Mars life weirdos.
 
 [00:38:48] Art Bell:  
-Well, right, no, right. I mean, really, right. That's exactly, I guess, what I was getting at. That you know, you're going to be taking potshots at you, and I would think.
+Well, right, no, right. I mean, really, right. That's exactly, I guess, what I was getting at. That, you know, they're going to be taking potshots at you, and I would think.
 
 [00:38:59] Charles Shults III:  
 I'm not worried. I'm not worried in the least.
@@ -491,7 +491,7 @@ Mm-hmm. Okay, I'm going to ask that you be patient and listen to a brief story, 
 Right. Yes.
 
 [00:51:11] Art Bell:  
-All right. Right. And one night, I we started to have trouble. The network finally lost me altogether. And what was happening is the transmitted signal and the received signal that I get here suddenly began falling, just falling and falling and falling. The EB, it's called, and to the point where it went below the receiver's threshold at that time in Oregon to even pick up the signal, and it just kept on falling, literally to zero. Now I could have attributed that to equipment failure or a million other things, except sorry that you have to listen all this, but it's important. It's important the story. I get my internet here. There's about I don't know ten towers here in town, and a very nice company sends us internet at 2.4 gigahertz, and we get high-speed internet. That's how we get it in my little rural town. Well, they run these. They have feedback all the time, telemetry on the various radios that are transmitting the internet on in different parts of town here, and they actually graph the performance of the radios, and they could actually go back to the time when I lost my uplink. All of their receivers and transmitters at 2.4 went down. Every single one of the radios showed the same downward graph, and I could go on with some other anomalies. But what I'm telling you is, some kind of electromagnetic blanket came down on this valley. Now I live in Pahrump, Nevada, not all that far from Area 51, in a place where they do sort of strange experiments all the time. Do we-
+All right. Right. And one night, I we started to have trouble. The network finally lost me altogether. And what was happening is the transmitted signal and the received signal that I get here suddenly began falling, just falling and falling and falling. The EB, it's called, and to the point where it went below the receiver's threshold at that time in Oregon to even pick up the signal, and it just kept on falling, literally to zero. Now I could have attributed that to equipment failure or a million other things, except sorry that you have to listen to all this, but it's important. It's important to the story. I get my internet here. There's about I don't know ten towers here in town, and a very nice company sends us internet at 2.4 gigahertz, and we get high-speed internet. That's how we get it in my little rural town. Well, they run these. They have feedback all the time, telemetry on the various radios that are transmitting the internet on in different parts of town here, and they actually graph the performance of the radios, and they could actually go back to the time when I lost my uplink. All of their receivers and transmitters at 2.4 went down. Every single one of the radios showed the same downward graph, and I could go on with some other anomalies. But what I'm telling you is, some kind of electromagnetic blanket came down on this valley. Now I live in Pahrump, Nevada, not all that far from Area 51, in a place where they do sort of strange experiments all the time. Do we-
 
 [00:52:57] Charles Shults III:  
 It wouldn't be too surprising. I can tell you this: if you had a powerful microwave transmitter or something operating like a powerful microwave transmitter, it's very easy for it to blanket out a number of signals across a very large part of the spectrum.
@@ -1409,7 +1409,7 @@ Shults. Shults. S-H-U-L-T-Z.
 Right.
 
 [02:00:22] Art Bell:  
-And the piece creator. But as most importantly, the link is there now. So.
+And the piece creator. But most importantly, the link is there now. So.
 
 [02:00:26] Caller 4:  
 Okay. All right. Yeah, I wondered. I was going to ask you about Sunstroke book, but just quickly, if I could mention, when you were talking to Dr. Paul Moller, he had mentioned something about launching the Arrow car in spring, and I hadn't heard anything about it.
@@ -1922,7 +1922,7 @@ Yeah. Yeah. Maybe you might be able to answer this: Why we don't have a moon bas
 I don't know answers for any of that. Do you believe that we did not go to the moon?
 
 [02:26:46] Caller 11:  
-I don't have any definitive proof, but I just wonder why we aren't able to prove.
+I don't have any definitive proof, but I just wonder why we aren't able to prove that.
 
 [02:26:50] Art Bell:  
 Is that what you lean toward? Is that what you lean toward believing that we didn't go?
@@ -2168,7 +2168,7 @@ Hello, this is Jeff from Northern California. How you doing tonight, Art?
 All right, Jeff. What's up?
 
 [02:44:02] Caller 15 (Jeff):  
-Well, I just wanted to get on there and you know say that from a fellow ham and not just any ham, but you know one of crazy moon bouncer types, amateur astronomer, and all around science nut.
+Well, I just wanted to get on there and you know say that from a fellow ham and not just any ham, but you know one of the crazy moon bouncer types, amateur astronomer, and all around science nut.
 
 [02:44:17] Art Bell:  
 That's one of the things, by the way, folks. That hams can do. They can bounce signals off the moon. It takes quite an array and a lot of patience and a lot of technical ability, but you can sure bounce a signal off the moon. You've done that, huh?
@@ -2285,4 +2285,4 @@ Ah.
 Okay. And it was really the most bizarre thing. I knew that I was seeing an object, yet it was like I was looking into the sky, but looking at some sort of mirrored image of the sky. Very strange. Yeah. And it was over the Air Force Base out there in Fort Worth.
 
 [02:51:09] Art Bell:  
-Okay. Well, here's the answer I think to your question. The United States quite clearly right now, and I'm not giving away any secrets here because I don't know them to be reality, but I think without question, in my opinion, the United States is working really hard on optical invisibility. I think we've already pretty much achieved radar invisibility. That's a done deal, and I actually think we are now working on optical invisibility. And I think those planes are being tested. And I've had a lot of reports from people, email and otherwise, who have seen virtually what that man just said. You look at something. You actually, in some cases, could hear some sort of propulsion from some sort of aircraft, and you look above, and all you see is a sort of ripply kind of distortion, where normal sky should be. Well, it doesn't take you know a rock, or maybe it does take a rocket scientist. I don't know. Listen, we're out of time. I've got to go. And it's been a just a wonderful weekend. Thank you very much. Here is Crystal, always just the right words to take us on. Good night.
+Okay. Well, here's the answer I think to your question. The United States quite clearly right now, and I'm not giving away any secrets here because I don't know them to be reality, but I think without question, in my opinion, the United States is working really hard on optical invisibility. I think we've already pretty much achieved radar invisibility. That's a done deal, and I actually think we are now working on optical invisibility. And I think those planes are being tested. And I've had a lot of reports from people, email and otherwise, who have seen virtually what that man just said. You look at something. You actually, in some cases, could hear some sort of propulsion from some sort of aircraft, and you look above, and all you see is a sort of ripply kind of distortion, where normal sky should be. Well, it doesn't take you know a rock, or maybe it does take a rocket scientist. I don't know. Listen, we're out of time. I've got to go. And it's been a just a wonderful weekend. Thank you very much. Here is Crystal, always just the right words to take us home. Good night.
