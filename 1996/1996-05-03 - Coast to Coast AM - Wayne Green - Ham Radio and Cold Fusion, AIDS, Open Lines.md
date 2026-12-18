@@ -38,7 +38,7 @@ And it was very sharply felt up there.
 But fortunately, not strong enough to throw people out of bed.
 
 [00:13:43] Art Bell:  
-No, indeed, not. All right, Wayne. Let us begin at the beginning, because a lot of people don't know who you are. Never heard of Never Say Die. Probably aren't hams. Don't even know what ham radio really is, except sort of in an obscure way. You know, every time there's an emergency or hurricane, they've always got a ham on the screen communicating with the people that otherwise could not communicate. Other than that, a lot of people don't know a damn thing about ham radio.
+No, indeed, not. All right, Wayne. Let us begin at the beginning, because a lot of people don't know who you are. Never heard of Never Say Die. Probably aren't hams. Don't even know what ham radio really is, except sort of in an obscure way. You know, every time there's an emergency or a hurricane, they've always got a ham on the screen communicating with the people that otherwise could not communicate. Other than that, a lot of people don't know a damn thing about ham radio.
 
 [00:14:09] Wayne Green:  
 Well, I think maybe it's CB or something.
@@ -164,7 +164,7 @@ And
 I started publishing articles one after the other on how to set up these automatic relay stations for hams.
 
 [00:22:13] Art Bell:  
-Now, repeaters are on large buildings or on top of mountains, and they simply allow you with a little handheld, you know, small radio to communicate literally hundreds of miles in many cases.
+Now, repeaters are on large buildings or on top of mountains, and they simply allow you with a little handheld, you know, a small radio to communicate literally hundreds of miles in many cases.
 
 [00:22:23] Wayne Green:  
 That's right. And so I started publishing articles on how to build those and how to use them, and the readers of my magazine responded enthusiastically, saying, "We don't want to see any more articles on that, or we'll cancel our subscription." And I wrote my editorial. I said, "No, you're wrong." And I published a few hundred more articles.
@@ -1265,7 +1265,7 @@ All right, well, we'll talk about those things and get calls coming up after the
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:23:06] Art Bell:  
-Once again, here I am. My guest is Wayne Green, editor in chief of Seventy Three Magazine, to Ham Magazine, And we're very, very glad to have him here this morning. Talks about all kinds of wild stuff, but stuff that actually works. That's the thing. Listen, once again, I want to thank everybody in the audience for making this program so number one in so many places. More surveys coming in, folks. Number one at WHAM in Rochester, New York. Number one at KOMO, KVI, Seattle. Number one in Portland, Oregon, at KEX. Number one in Detroit, Michigan. Number one in Los Angeles. That's right. This program has now, in this time slot, displaced the ever number one KFI in Los Angeles and KABC. KABC is number one. So I'm going to be popping the cork on some champagne this weekend and celebrating. It's all very good news. Thank you all. Back now to Wayne Green. Wayne, a few fax questions to dispose of quickly, if we can. Art and Wayne, how about Ebola? Isn't that a virus? From Tamra in Los Angeles.
+Once again, here I am. My guest is Wayne Green, editor in chief of 73 Magazine, the ham magazine. And we're very, very glad to have him here this morning. Talks about all kinds of wild stuff, but stuff that actually works. That's the thing. Listen, once again, I want to thank everybody in the audience for making this program so number one in so many places. More surveys coming in, folks. Number one at WHAM in Rochester, New York. Number one at KOMO, KVI, Seattle. Number one in Portland, Oregon, at KEX. Number one in Detroit, Michigan. Number one in Los Angeles. That's right. This program has now, in this time slot, displaced the ever number one KFI in Los Angeles and KABC. KABC is number one. So I'm going to be popping the cork on some champagne this weekend and celebrating. It's all very good news. Thank you all. Back now to Wayne Green. Wayne, a few fax questions to dispose of quickly, if we can. Art and Wayne, how about Ebola? Isn't that a virus? From Tamra in Los Angeles.
 
 [01:24:34] Wayne Green:  
 Yes, it is. And Bob Beck feels that if they would go over there with this unit, that that would be able to be cleaned up very quickly.
@@ -1298,7 +1298,7 @@ Well, I've had it now for almost 60 years. So yeah, I guess so.
 60 years. Wow. Do you know I was once W2CKS, Wayne?
 
 [01:26:12] Wayne Green:  
-Oh, be darned. Well, I know you're now six O B B. That's right. Right.
+Oh, be darned. Well, I know you're now W6OBB. That's right. Right.
 
 [01:26:17] Art Bell:  
 All right. Look, I I have I've taken you all over the map here, Wayne. I want to give you a chance to light up any topic you would like. I know there are some things close to your heart. So
@@ -1966,7 +1966,7 @@ Was I just kind of dozed off listening to your show. I was wondering.
 Well, I don't blame you.
 
 [01:49:13] Caller 3:  
-I was wondering if you can repeat your address again. Way to contact you.
+I was wondering if you can repeat your address again. I'll be able to contact you.
 
 [01:49:18] Art Bell:  
 All right, sure. I'll give it. It's Wayne Green in Peterborough, New Hampshire, and the zip code is zero three four five eight. How do you spell Peterborough?
@@ -2536,7 +2536,7 @@ And
 Then I make money.
 
 [02:09:51] Art Bell:  
-Well, I've noticed that the money seems to come as byproduct of having fun.
+Well, I've noticed that the money seems to come as a byproduct of having fun.
 
 [02:09:56] Wayne Green:  
 Exactly. I haven't really worked in years, but I've been having an awful lot of fun.
@@ -2872,7 +2872,7 @@ And I'm gonna, I, I have tons of questions. I mean, I could talk to this guy for
 All right, I answer everything. All right, we'll go ahead and launch a question.
 
 [02:18:23] Caller 13:  
-Well, I'm gonna, I'm gonna send off for his things and everything. I've got his address, but I just wanted to tell you that this is the great, this program you've ever had. I'm just laughing. I love it.
+Well, I'm gonna, I'm gonna send off for his things and everything. I've got his address, but I just wanted to tell you that this is just the greatest program you've ever had. I'm just laughing. I love it.
 
 [02:18:34] Art Bell:  
 All right. Well, I'm, I'm glad you're enjoying high entertainment at very least, Wayne. All right, time for one more at the bottom of the hour here. You're on the air with Wayne Green on the first-time caller line. Where are you, please?
@@ -3069,10 +3069,10 @@ Pleasanton, California.
 All right, go ahead.
 
 [02:25:54] Caller 16:  
-Oh, okay, I got my radio going, so I'm. Well, turn it
+Oh, okay, I got my radio going, so I'm going to go.
 
 [02:25:57] Art Bell:  
-Off.
+Well, turn it off.
 
 [02:25:57] Caller 16:  
 Okay, it's off. God, I just I have the whole list of stuff in front of me, so I'm going to try to turn it down. So have I been listening to you forever? My first question is, I'm kind of like, why would the government want to perpetrate such a sham on us as as a phony moon landing, and forty
@@ -3138,7 +3138,7 @@ Boy, it's been a long time. Wayne Green. Yeah. I'm a sightless ham operator, and
 It's a good point, Wayne. It's not that hard to do.
 
 [02:28:55] Caller 18:  
-Right. We used to have that, and I think the service finally it didn't have enough customers, so they gave up on it. Have you ever considered going through something like the Library of Congress or the American Printing House for the Blind or something like that? Well, I don't know much about it. Okay. I would like to do that, and can I just get somebody send you a letter for me and get a list of all this stuff you have available. And you
+Right. We used to have that, and I think the service finally it didn't have enough customers, so they gave up on it. Have you ever considered going through something like the Library of Congress or the American Printing House for the Blind or something like that? Well, I don't know much about it. Okay. I would like to do that, and can I just get somebody to send you a letter for me and get a list of all this stuff you have available? And you
 
 [02:29:17] Wayne Green:  
 Bet, I've got a list available.
