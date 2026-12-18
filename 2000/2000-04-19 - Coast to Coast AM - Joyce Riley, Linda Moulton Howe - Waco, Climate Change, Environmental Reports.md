@@ -278,7 +278,7 @@ Cancer is a long process, and the studies like ours only look at a part of that 
 [00:52:08] Jason Walker:  
 Dr. Schatzkin also says a low-fat, high-fiber diet is still great for battling obesity and heart disease. On Wall Street Wednesday, the Dow lost 92 points. The Nasdaq was off 87 for the day. Jason Walker with News on the USA Radio Network.
 
-[00:54:56] Ross Mitchell:  
+[00:54:56] Ross Mitchell (recording):  
 Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:55:31] Art Bell:  
@@ -560,7 +560,7 @@ Search teams have now recovered the flight data recorder from that Air Philippin
 [01:53:12] Music:  
 I'm fresh and cold and young, and I've nailed this part of life. And I cannot drown myself alone in the warm blue of your world.
 
-[01:53:25] Ross Mitchell:  
+[01:53:25] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:54:03] Art Bell:  
@@ -779,7 +779,7 @@ Take care.
 [02:14:43] Art Bell:  
 Take care. Linda, hold on, we'll be right back and do another half hour. I'm Art Bell, and this is Coast to Coast AM. Stay right where you are.
 
-[02:20:59] Ross Mitchell:  
+[02:20:59] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wild Card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:22:00] Art Bell:  
