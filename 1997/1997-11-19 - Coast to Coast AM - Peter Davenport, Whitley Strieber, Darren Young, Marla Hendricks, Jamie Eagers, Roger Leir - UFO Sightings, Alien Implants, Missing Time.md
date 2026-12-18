@@ -1003,7 +1003,7 @@ Yes.
 [01:49:29] Art Bell:  
 So hang tight. Dr. Leir and Whitley Strieber are my guests coming up, and we're going to be discussing implants. You don't believe, huh? Suggest you stick around and listen. This is Coast to Coast AM.
 
-[01:50:14] Ross Mitchell:  
+[01:50:14] Ross Mitchell (recording):  
 1-800-825-5033. That's 1-800-825-5033. Now here again is Art Bell.
 
 [01:50:45] Art Bell:  
