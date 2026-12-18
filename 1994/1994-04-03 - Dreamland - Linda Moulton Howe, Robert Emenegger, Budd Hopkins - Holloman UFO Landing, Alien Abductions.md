@@ -791,7 +791,7 @@ Good.
 Have who am I speaking to?
 
 [01:04:19] Budd Hopkins:  
-As Budd Hopkins.
+This is Budd Hopkins.
 
 [01:04:20] Caller 5:  
 Oh, have you heard of the Sumerian story of how humans came to Earth?
@@ -1792,7 +1792,7 @@ I was just wondering if you noticed any significant trends in UFOs, like in the 
 [02:01:07] Budd Hopkins:  
 Trends, changes. Well, yes, in the sense that new things are coming to light all the time, and we don't know whether they're a new trend or whether they've been going on for a long time.
 
-This particular thing I'm going to mention, I think, has been going on a long time, and that is the UFO occupants seem very interested in how we form relationships, and I just dealt with a couple were about to get married, and they're in their 20s. And when they first met, exactly a year ago, they realized that they knew one another. They didn't know how, but they know a lot about each other, and there were some amazing connections. I mean, since one of them remembers that the other had a birthmark on his chest.
+This particular thing I'm going to mention, I think, has been going on a long time, and that is the UFO occupants seem very interested in how we form relationships, and I just dealt with a couple were about to get married, and they're in their 20s. And when they first met, exactly a year ago, they realized that they knew one another. They didn't know how, but they knew a lot about each other, and there were some amazing connections. I mean, for instance, one of them remembered that the other had a birthmark on his chest.
 
 [02:01:53] Art Bell:  
 Oh boy!
