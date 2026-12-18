@@ -328,7 +328,7 @@ Well, there are lots of reasons. Some of them just have to do with the whole cro
 So then you're saying then why in a wheat field?
 
 [00:18:18] Seth Shostak:  
-Well, why would you do it with really simple graphics? Why not just leave the Encyclopedia Galactica at the front door of the observatory or at the front door of the farmer himself?
+Well, why would you do it with really simple graphics? Why not just leave the Encyclopedia Galactica at the front door of the observatory or maybe the front door of the farmer himself?
 
 [00:18:28] Art Bell:  
 Oh, I see. You mean actually deliver it as opposed to putting it in wheat?
