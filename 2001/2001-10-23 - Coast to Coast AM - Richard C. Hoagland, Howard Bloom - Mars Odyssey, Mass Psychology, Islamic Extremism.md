@@ -616,10 +616,10 @@ Good night, Art.
 [00:46:54] Art Bell:  
 Good night, Richard C. Hoagland from the mountains of New Mexico, where they have humming phones. Coming up after the break is Howard Bloom from the high desert. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:47:36] KCMO Station ID:  
+[00:47:36] KCMO Station ID (recording):  
 Talk Radio 710 KCMO.
 
-[00:48:17] Ross Mitchell:  
+[00:48:17] Ross Mitchell (recording):  
 Kingdom of Nye, from west of the Rockies, at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:49:01] Art Bell:  
