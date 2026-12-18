@@ -1315,7 +1315,7 @@ So I probably electromagnetic and acoustic. Probably there's a variety of differ
 Yes.
 
 [01:30:24] Claude Swanson:  
-And he was very skeptical. "Oh no, you never can photograph a ghost. Nothing ever show up. All I get are these darn little balls of light flying around." And he has lots of good orb photographs.
+And he was very skeptical. "Oh no, you never can photograph a ghost. They never show up. All I get are these darn little balls of light flying around." And he has lots of good orb photographs.
 
 [01:30:35] Art Bell:  
 Darn little balls of light. Well, do you? How much do you think you know about the nature of these orbs? I mean, you're saying you believe them to be souls.
