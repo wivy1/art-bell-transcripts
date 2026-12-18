@@ -41,7 +41,7 @@ But in fact, of course, I know that that briefing isn't true, and so it's a moot
 Well, all right, let's talk about that. You're not on a speakerphone, are you? No. Okay. When you say the briefing is not true, how many aspects of it, or maybe it would be easier to ask you what aspects of that briefing do you believe are true? There were a lot of facts given there.
 
 [00:14:06] Steven M. Greer:  
-Well, in point of fact, I would say that you know I didn't count them all, but somewhere around 75 percent of the points were probably not correct. I'd have to look at it and analyze it. Was just listening to it. About quarter of it was true, and so. But of course, what I have found in dealing with people here in Washington, where I am tonight, is that these are exactly the problems that that that they face. Is that how do they sort through what part is mythology, what part of it is deliberate disinformation designed to cause a certain type of emotional reaction, and what part of it is real? And I think that is the hardest part of sifting through all of this. And I think it's one of the reasons why so many people decide they don't want to deal with it. It's easier not to deal with it.
+Well, in point of fact, I would say that you know I didn't count them all, but somewhere around 75 percent of the points were probably not correct. I'd have to look at it and analyze it. Was just listening to it. About a quarter of it was true, and so. But of course, what I have found in dealing with people here in Washington, where I am tonight, is that these are exactly the problems that that that they face. Is that how do they sort through what part is mythology, what part of it is deliberate disinformation designed to cause a certain type of emotional reaction, and what part of it is real? And I think that is the hardest part of sifting through all of this. And I think it's one of the reasons why so many people decide they don't want to deal with it. It's easier not to deal with it.
 
 [00:14:58] Art Bell:  
 All right, let me try this on you. Last night I interviewed Bob Lazar. I know that you know that name, and
@@ -461,7 +461,7 @@ In my opinion, they'd laugh. I laughed.
 Everybody laughs.
 
 [01:02:14] William Louis McDonald:  
-When have you met that doesn't laugh, other than say, what's his name, Philip? You know the gentleman from Popular Science.
+When have you met somebody that doesn't laugh, other than say, what's his name, Philip? You know the gentleman from Popular Science.
 
 [01:02:24] Art Bell:  
 No, actually, I don't know. Phil Klass. Oh, Phil Klass.
@@ -602,7 +602,7 @@ Yes, I can see there'd be a lot of articulation possible with what I see here, b
 Absolutely. But the most significant thing to me is the eyes. If you look at any organism on Earth, Art, whether it's a horse, one of your cats, or a whale out in the ocean, the eyes are generally the same size and comparable to the size of a human. In other words, with there's very little variance between the eye of a cat, the width of the orb, the diameter of the orb, of a human eye, an ape's eye, a cat's eye, a large cat's eye, the eye of a horse, the eye of a hippopotamus, or the eye of a whale. Eyes can be smaller, but you don't see eyes much with two exceptions. There's you don't see eyes getting bigger, and the reason why is eyes we have only two of them.
 
 [01:14:01] Art Bell:  
-Was Bette Davis?
+That was Bette Davis.
 
 [01:14:03] William Louis McDonald:  
 And yeah, and if you have only two of them and you're running around the environment and you poke them out on a twig, you're out.
@@ -1175,7 +1175,7 @@ Well, if it doesn't work on us, what makes you think it's going to work on a mac
 I can't even get. I can't even get.
 
 [02:14:21] William Louis McDonald:  
-I can't get my six-year-old or my two-year-old to do what I want most of the time. Can you imagine?
+I can't get my six-year-old or my two-year-old to do what I want most of the time. Can you imagine what?
 
 [02:14:28] Art Bell:  
 Not even my cat will come when I call it. All right. Well, look, to the phones we go. Let's see what's out there. All right. First-time caller line. You're on the air with Bill McDonald.
@@ -1307,10 +1307,10 @@ Were done with some sort of boring machines, coring machines.
 Yeah, Richard Sauder, who's been a guest of both you and George over the years, found patents for those things in various archives in Washington D.C., and that information is in his first book.
 
 [02:22:00] Art Bell:  
-That a wonderful, wonderful recent movie. I thought it was wonderful, called The Core, science fiction. I bet you've seen it.
+They had a wonderful, wonderful recent movie. I thought it was wonderful, called The Core, science fiction. I bet you've seen it.
 
 [02:22:05] William Louis McDonald:  
-No, but my wife bought it for me for Christmas, and I'm not allowed to see it until December twenty.
+No, but my wife bought it for me for Christmas, and I'm not allowed to see it, Art, until December twenty.
 
 [02:22:11] Art Bell:  
 Oh, for heaven's sakes!
@@ -1397,7 +1397,7 @@ All right, size not something Bill can answer.
 And I'd also know wondered if they're kept like at Area 51. If he knows that, and if he's been there.
 
 [02:25:02] Art Bell:  
-All right, all right, all right. That's hold it right there. So, size, they're all small, varying degrees of small. Right, Bill?
+All right, all right, all right. Let's hold it right there. So, size, they're all small, varying degrees of small. Right, Bill?
 
 [02:25:11] William Louis McDonald:  
 Most of them are. There are a few ones that are taller than us, such as the ancient arbiters, which look like big, giant, skinny, praying mantis.
@@ -1448,7 +1448,7 @@ Good morning, Art. Good morning, Bill. Hi. My name is Dan, and I'm calling from 
 Let's rock.
 
 [02:28:16] Caller 6 (Dan):  
-Let's do it. First of all, Bill, you and I know each other. Haven't talked to you for a while, but your ex girlfriend and my ex wife used to run UFO groups in Southern California. I think I know who you are.
+Let's do it. First of all, Bill, you and I know each other. I haven't talked to you for a while, but your ex girlfriend and my ex wife used to run UFO groups in Southern California. I think I know who you are.
 
 [02:28:29] William Louis McDonald:  
 Uh-huh.
