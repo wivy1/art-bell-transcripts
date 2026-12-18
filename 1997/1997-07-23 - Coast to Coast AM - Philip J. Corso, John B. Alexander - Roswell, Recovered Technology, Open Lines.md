@@ -100,7 +100,7 @@ Yeah. Okay. Well, what happened is I brought General Trudeau, what we called the
 [00:16:18] Art Bell:  
 All right, this is obviously going to get fairly complicated, and with all our phone troubles, we've made our way to the bottom of the hour. So this is exactly where I want to pick it up when we come back. So everybody just relax for a few moments, and back we will be. The story you are going to hear unfold is an absolutely amazing one. The background you're getting now is absolutely necessary to establish exactly who Colonel Corso is. By the way, his book debuts, no doubt, on the bestseller list at about number twelve. It's called The Day After Roswell. And what you're going to learn this evening is how we put our hands on technology from those crashes, and even more interestingly, what we did with it. All of that coming up next. I'm Art Bell.
 
-[00:17:40] Ross Mitchell:  
+[00:17:40] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:18:05] Art Bell:  
@@ -445,7 +445,7 @@ They would go in.
 [00:38:38] Art Bell:  
 Gentlemen, hold on. We're at a break point. We'll be right back. This is CBC.
 
-[00:39:21] Ross Mitchell:  
+[00:39:21] Ross Mitchell (recording):  
 Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:39:42] Art Bell:  
@@ -715,7 +715,7 @@ And the brain is affected too.
 [00:57:51] Art Bell:  
 As a matter of fact, there are some very interesting developments with regard to Mir and other space flights in which the crews have begun to get out of control, and I think we are not hearing all about Mir right now. This crew is not in control. They've been basically told, "Stop what you're doing. Just rest. We're going to get you out of there and get a new crew up there." So obviously, this crew is barely fit to be sitting where they're sitting inside Mir right now. So what you're saying does make sense. All right, both of you, hold on. We're at a break point. It's interesting to contemplate, isn't it, that even we, when we finally achieve long spaceflight, may have to create the kind of creatures, the colonel says, we dissected, and they may be the ones who may have to fly in space, because over a long period of time we can't. This is CBC.
 
-[00:59:21] Ross Mitchell:  
+[00:59:21] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:59:45] Art Bell:  
@@ -1351,7 +1351,7 @@ I don't know. Maybe I'm. Maybe I don't know any better. I don't know. I can't an
 [01:38:37] Art Bell:  
 All right, Colonel. Hold on. We'll be back to you in a moment. Doctor John Alexander and Colonel Philip J. Corso are my guests. Sit back, listen. You're hearing history. I'm Art Bell from the High Desert. This is CBC.
 
-[01:39:32] Ross Mitchell:  
+[01:39:32] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:39:56] Art Bell:  
@@ -1669,7 +1669,7 @@ One thing I want to tell you.
 [02:00:47] Art Bell:  
 All right, folks. Stand by. All right.
 
-[02:01:20] Ross Mitchell:  
+[02:01:20] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:01:42] Art Bell:  
@@ -1920,7 +1920,7 @@ But my caller took the time to make eye contact with Jimmy Carter, caused him to
 
 Anyway, reaction to the interview with Colonel Philip Corso, his book The Day After Roswell, probably should have been titled The Years After Roswell, because if you believe it, and I don't see how you cannot, then all of history, recent modern technological history, has got to be rewritten. And the lies, oh my, the lies. This is CBC.
 
-[02:21:52] Ross Mitchell:  
+[02:21:52] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:22:43] Art Bell:  
