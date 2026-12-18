@@ -365,7 +365,7 @@ Maybe with respect to this possible trial that we're talking about for the first
 Yeah, I mean, Danny Sheehan would know about that, and, you know, the whole mechanism of, you know, how to collect the money and how to get people involved in this. I mean, I don't know how- you know, this is the first time on your show that this subject has really come up publicly. So I think we're brainstorming.
 
 [01:00:26] Art Bell:  
-That's right. Oh, we are, and I think the audience will consider it as well. And who knows? Maybe we'll ask them to help out. Maybe there'll be a financial backer that will suddenly appear magically, and we can do all of this. And it's just in the formative stages, and I don't even know why we talked about it tonight.
+That's right. Oh, we are, and I think the audience will consider it as well. And who knows? Maybe we'll ask them to help out. Maybe there'll be a financial backer that will suddenly appear magically, and we can do all of this. And it's just in the formative stages, and I don't even know why I talked about it tonight.
 
 [01:00:44] John Mack:  
 Well, it might even be a kind of grassroots movement that, you know, people might contribute a little bit of- you know, a little bit of money from hundreds of thousands of people would be, you know, incredible, you know, [unclear] maybe.
