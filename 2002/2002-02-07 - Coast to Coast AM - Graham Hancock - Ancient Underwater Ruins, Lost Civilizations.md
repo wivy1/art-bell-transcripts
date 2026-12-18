@@ -1730,7 +1730,7 @@ Oh, hello, gentlemen.
 Yes, hi.
 
 [02:54:01] Caller 24 (Chris):  
-Hi, this is Chris from Chicago. The late Jacques Cousteau, when he was investigating the Bimini Wall, claimed that he had a lot of problems with magnetic compasses, and then they gave out and quit. And I was wondering if you had any such trouble in your investigation.
+Hi, this is Chris from Chicago. The late Jacques-Yves Cousteau, when he was investigating the Bimini Wall, claimed that he had a lot of problems with magnetic compasses, and then they gave out and quit. And I was wondering if you had any such trouble in your investigation.
 
 [02:54:18] Graham Hancock:  
 Well, I've dived at Bimini quite extensively. I've made two quite major expeditions there. I did not notice magnetic anomalies, although I've heard of these. But I do think that you know the Bimini Road, as it's called, was written off by scholars back in the 1970s. A bunch of geologists went over. They looked at it. They concluded that it's a natural formation made up of a thing called beach rock, which indeed does break up into blocky, regular formations. And but I think that the work was done on this in the '70s was way too limited to come to such a conclusion. And there's a great deal of contradiction in the evidence. And what none of the evidence takes into account at Bimini is that Bimini stood on the northwest end of an enormous island during the ice age. The whole of the Grand Bahama Bank was exposed 400 feet above sea level and would have been a much more attractive place to live than the continental United States at that time, which was frozen stiff. So I think when we assess the Bimini Road, we have to assess the ice age history of the area as well, and that so far hasn't been done. I've tried to do it in my new project.
@@ -1784,13 +1784,13 @@ I'm Georgia. I'm calling from Birmingham. We're listening to you on WERC.
 Yes, ma'am.
 
 [02:58:35] Caller 26 (Georgia):  
-And I was wondering, you've touched on the Atlantis theory a few times, but it always puzzled me that Atlantis could be one civilization in one spot, and I always wondered, civilization that advanced would have expanded itself. Well, if you look like now, that's what they're finding out.
+And I was wondering, you've touched on the Atlantis theory a few times, but it always puzzled me that Atlantis could be one civilization in one spot, and I always wondered, a civilization that advanced would have expanded itself. Well, if you look like now, that's what they're finding out.
 
 [02:58:52] Graham Hancock:  
 It is exactly what's being found out. And of course, if we take Atlantis back to the original, the oldest surviving source of the myth is in the work of Plato, and he does say that the Atlantis empire, as he called it, was widespread. That it was in the Mediterranean as well as in the Atlantic, and that the events that destroyed it took place in the Mediterranean as well as in the Atlantic, and that they took place around 11,500 years ago. There's only one thing that was happening then which fits the bill, and that is this cataclysmic rise in sea level. So, I think it is a much more widespread thing than just one civilization.
 
 [02:59:34] Caller 26 (Georgia):  
-Well, it always struck me that a civilization that advanced would have just stayed in one spot anyway.
+Well, it always struck me that the civilization that advanced would have just stayed in one spot anyway.
 
 [02:59:38] Graham Hancock:  
 No, it would not have stayed in one spot. It might have chosen to stay close to the sea. I think just as the world today has different levels of social development in it, that was probably the case in the past as well. And these may have been people who did not want to go far inland, particularly when the climate inland was very bad,
