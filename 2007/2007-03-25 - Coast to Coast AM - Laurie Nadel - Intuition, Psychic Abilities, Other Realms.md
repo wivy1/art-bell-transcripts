@@ -46,7 +46,7 @@ They look just like that, and they're if you put your hand out in front of you, 
 And they just they stay there just above the horizon, or do they move?
 
 [00:17:14] Caller 1 (Steve):  
-They move, but they don't really go any higher than about three fingers. If you put it out in front of you, and it's really strange. One pops up, then another one, then another one, and then another one. Probably about seven or eight of them. They kind of spread out across the sky, and then they move from west to east. Really, really weird. And the thing-
+They move, but they don't really go any higher than about three fingers. If you put your hand out in front of you, and it's really strange. One pops up, then another one, then another one, and then another one. Probably about seven or eight of them. They kind of spread out across the sky, and then they move from west to east. Really, really weird. And the thing-
 
 [00:17:39] Art Bell:  
 You've been seeing these lights for two years?
@@ -950,7 +950,7 @@ What is your take on this? I mean, I can't even sleep. I guess that's why I'm up
 Doctor, are those who have passed able to make use of electromagnetic media in the way she described?
 
 [02:07:42] Laurie Nadel:  
-Well, there are many reports, and I said there's this whole field of it's called instrumental trans T-R-A-N-S communication or ITC, in which there have been many reports of loved ones sending messages through the telephone lines or through computers or you know other forms of electronic communication. I'm not saying that it's common, but there certainly is a lot of there are a lot of anecdotal reports, and there are experiments being done in Luxembourg, in Europe, and here, the United States as well.
+Well, there are many reports, and I said there's this whole field of what's called instrumental trans T-R-A-N-S communication or ITC, in which there have been many reports of loved ones sending messages through the telephone lines or through computers or you know other forms of electronic communication. I'm not saying that it's common, but there certainly is a lot of there are a lot of anecdotal reports, and there are experiments being done in Luxembourg, in Europe, and here, the United States as well.
 
 [02:08:25] Art Bell:  
 That's interesting. Is there a place where some of these results, for example, from Luxembourg, are made public?
