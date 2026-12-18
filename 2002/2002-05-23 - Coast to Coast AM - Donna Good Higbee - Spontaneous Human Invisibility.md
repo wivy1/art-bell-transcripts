@@ -280,7 +280,7 @@ Hello, Mr. Bell.
 [00:36:44] Art Bell:  
 That would be me.
 
-[00:36:46] Ross Mitchell:  
+[00:36:46] Ross Mitchell (recording):  
 Do the wild thing at 775-727-1295.
 
 [00:36:51] Art Bell:  
