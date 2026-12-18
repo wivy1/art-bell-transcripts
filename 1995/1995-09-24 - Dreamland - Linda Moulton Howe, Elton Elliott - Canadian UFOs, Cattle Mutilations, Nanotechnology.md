@@ -269,7 +269,7 @@ Good to be speaking with you this evening. I wanted to congratulate you first on
 Oh, thank you. Thank you.
 
 [00:20:53] Elton Elliott:  
-And I have I many many many times driving long distances late at night. I have listened to your show.
+And I have I many many many a times driving long distances late at night. I have listened to your show.
 
 [00:21:02] Art Bell:  
 Yes, the keeper, the keeper of the night. I guess we are.
@@ -326,7 +326,7 @@ Yeah. The last time he had him on the air, he was he spent a lot of time discuss
 Well, we'll see what we can do. Whether he can bring it down to it's very difficult to bring it down a very complex subject to the level that a relative layman can understand. East of the Rockies, you're on the air. Hello.
 
 [00:24:44] Caller 2:  
-Yes, Oris. I was worried when Mr. Shell. You said you you're going to get him back on the air to interview him again after he talked to the photographer.
+Yes, sir. I was wondering when Mr. Shell. You said you you're going to get him back on the air to interview him again after he talked to the photographer.
 
 [00:24:53] Art Bell:  
 Ah, that is correct. Yes.
@@ -1357,7 +1357,7 @@ Sure.
 Elton, here's a fax. Art, I've always wondered how the aliens could make materials that could not be violated by any human means. Now I believe I know how they do it. Nanotechnology. Could we now be seeing the results of the Roswell recovery of alien saucer material? Can't believe that we have happened upon this technology without some outside help.
 
 [01:39:06] Elton Elliott:  
-Okay, I can. I I really think this is. I really think this is one that I can that I can answer authoritatively. Most of the people that that came up with the original notions of nanotechnology, most of it came from the. I mean, codifying all of these various notions came from the brain of one person, Eric Drexler. Okay, and and Eric Drexler, although I never met him in high school, he and I went to the same went went to went to high schools near each other in the mid Willamette Valley in Oregon. I mean, I know Eric Drexler. I've sat down. I've eaten with him. He's he's human. Okay, I mean, the people that came up with this. No, this is this is is not this is not something that that is reverse engineered alien technology or anything like that. No, this is this is human.
+Okay, I can. I I really think this is. I really think this is one that I can that I can answer authoritatively. Most of the people that that came up with the original notions of nanotechnology, most of it came from the. I mean, codifying all of these various notions came from the brain of one person, Eric Drexler. Okay, and and Eric Drexler, although I never met him in high school, he and I went to the same went went to went to high school near each other in the mid Willamette Valley in Oregon. I mean, I know Eric Drexler. I've sat down. I've eaten with him. He's he's human. Okay, I mean, the people that came up with this. No, this is this is is not this is not something that that is reverse engineered alien technology or anything like that. No, this is this is human.
 
 [01:39:55] Art Bell:  
 How can you know that?
