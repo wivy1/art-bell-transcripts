@@ -209,7 +209,7 @@ And I guess they had a real time with it. Even… a lot of cosmonauts and even o
 Yes, it's sad. I mean, that's my answer. I mean, I think it's sad that we've lost the spacecraft, but the new era, as I call it, begins. We have astronaut Tito hopefully going up to the International Space Station soon, though to the objections of the folks, some of the folks at NASA. Obviously, money is what helps provide that entrance or admittance to the park, so to speak. But I think it's a step in the right direction, and I think we're going to have lots of neat stuff. So I can just encourage all the listeners to always stay in touch with the program and how to find these objects in the nighttime sky, Art. Because there's a whole bunch of stuff coming up, and we've just begun.
 
 [00:19:49] Art Bell:  
-All right. Well, listen, Doctor Sky, we will use you again as needed. I guess I really appreciate your appearing on the program.
+All right. Well, listen, Doctor Sky, we will use you again as needed, I guess. I really appreciate your appearing on the program.
 
 [00:19:58] Steve Kates:  
 Well, thank you, Art. It's good to have you back on the air, and thank you so much for having me here.
