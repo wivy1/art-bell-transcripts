@@ -155,7 +155,7 @@ Well, you know, I've been out of touch now for a couple of weeks. With what of o
 No, he hasn't, to my knowledge. He may have, but I think that most of them are pretty much in the same position. We are sort of thinking, gee, if it's real, it's really a surprise and really strange, and sort of waiting for the other shoe to drop and for someone to say, come out and say, ha ha ha, it's all it's all based on our new movie, et cetera, and forth, you know, viral marketing or something. But so far, nobody's come forward.
 
 [00:18:04] Art Bell:  
-This is beginning to get to be a fairly serious mystery. I would think it would have almost gone on long enough for somebody, if it was, you know, promotion for a movie or something along those lines, they would have thrown in the towel by now.
+This is beginning to get to be a fairly serious mystery. I would think it would have almost gone on long enough for somebody, if it was, you know, a promotion for a movie or something along those lines, they would have thrown in the towel by now.
 
 [00:18:21] Whitley Strieber:  
 Said something that by now, yeah, because they would have, you know, the bloom will be off the rose soon. And one thing that hasn't happened that's kind of interesting is that there's no video of it, and there the fact that there is not yet any video is suggests it could be a hoax because video is much more difficult to do well if you are going to do it up in the sky with, you know, et cetera, and so forth. But in the statement that was on UFO Digest by the by Jana, the lady who is the photographer who accidentally took it, she describes a jumping motion. And to the one of the analysts that, or one of the gentlemen that I worked is not really an analyst, but he's just very he knows a lot about video. He's a videographer, I should say. Said that that's a bit suspicious, and the reason he said that is that it would be much easier to make a video of something that kind of jumps from place to place and then just disappears than it would be to make a video of something that moved very smoothly and then move slowly off into the distance, and so the statement could be a setup for a video that's a simple video to make.
@@ -164,7 +164,7 @@ Said something that by now, yeah, because they would have, you know, the bloom w
 Well, Whitley, there's nobody that wants it to be true more than myself, and I'm sure yourself as well. I want this mystery solved in our lifetime, Whitley.
 
 [00:19:56] Whitley Strieber:  
-I want the mystery solved, but I want to cut the cards, and I'm not so sure that I quite with you on the idea of having them suddenly land on the White House lawn or something. I'd like this to happen a little bit differently. It would be very nice, wouldn't it, if we could go to them first? But in any case, it's true.
+I want the mystery solved, but I want to cut the cards, and I'm not so sure that I'm quite with you on the idea of having them suddenly land on the White House lawn or something. I'd like this to happen a little bit differently. It would be very nice, wouldn't it, if we could go to them first? But in any case, it's true.
 
 [00:20:19] Art Bell:  
 All right, hold it right there. I want this mystery solved. I've been talking about it for years. I'm Art Bell. Here, indeed, I am. Whitley Strieber is with me this hour, and he's got a lot to say about a lot. And earlier in the week, I saw I saw a piece on CNN that just brought me straight up in my seat. And basically, it said that Greenland is beginning to melt, and Greenland is melting at a rate that nobody anticipated. And that's really serious, damn news because Greenland, unlike the North Pole, Greenland's ice sheet is above above the water, so it's not ice cubes. You know, it's not one of those who cares things because, you know, ice cubes in a glass of water they melt. Who cares? It's the same. Greenland melts, you get about twenty-three feet of sea level rise. So that one stood me straight. I picked up the phone, called Whitley. So we'll get to that in a moment. Let me solve one more puzzle. Mark in Anchorage, Alaska. Thank you, Mark. Says, "Hey, Art, Stan Friedman said on George's show that if the vehicle was real, he felt it was terrestrial. So I guess Stan and I agree on that one. I'm sure it's gone right into his gray box." Whitley Strieber, back in a moment. Well, there you go, Whitley. That's what Stanton thinks. Interesting. If it's real, terrestrial is what he said. Apparently.
@@ -341,7 +341,7 @@ No, second,
 But it's a first time with you.
 
 [00:41:34] Art Bell:  
-Okay. Well, the first question, suggested question, says your vision of the paranormal seems much deeper than most people's. How do you define the paranormal? What are some of the normal paranormal experiences we have every day and so forth? Well, I haven't talked to you yet, so I don't know that it's much deeper than most people, but it probably is since you've written five books on the subject. Anyway, we're sure going to find out. What got you interested, Paul, in this incredible subject?
+Okay. Well, the first question, suggested question, says your vision of the paranormal seems much deeper than most people's. How do you define the paranormal? What are some of the normal paranormal experiences we have every day and so forth? Well, I haven't talked to you yet, so I don't know that it's much deeper than most people's, but it probably is since you've written five books on the subject. Anyway, we're sure going to find out. What got you interested, Paul, in this incredible subject?
 
 [00:42:01] Paul F. Eno:  
 Well, actually, well, first of all, let me congratulate you on your new daughter.
@@ -350,7 +350,7 @@ Well, actually, well, first of all, let me congratulate you on your new daughter
 Thank you.
 
 [00:42:06] Paul F. Eno:  
-And it's a good thing you used to staying up all night.
+And it's a good thing you're used to staying up all night.
 
 [00:42:08] Art Bell:  
 You know, now that you've said that, she's she. That's when she wakes up at night. Now, Airyn and I used to spend. You know, we go to bed typically at four or five in the morning, and that's exactly how she's behaving. So it's good for us, I guess.
@@ -803,7 +803,7 @@ Yes, it's a very difficult concept.
 It really is.
 
 [01:38:27] Paul F. Eno:  
-We don't see it, you know. We make the mistake in our lives of thinking the things are what they appear to be, and that's one of the greatest mistakes we can make in life at all, in business even, or anything.
+We don't see it, you know. We make the mistake in our lives of thinking that things are what they appear to be, and that's one of the greatest mistakes we can make in life at all, in business even, or anything.
 
 [01:38:40] Art Bell:  
 I'm sure you're right about that.
@@ -1269,7 +1269,7 @@ Oh, hello. Hi. How's it going? Long time listener, first time caller. I was actu
 Shoot.
 
 [02:24:31] Caller 5 (Mike):  
-Was sorry. I think somebody's calling me on the other line. It's kind of become apparent to me. I a few areas, just kind of few different houses, and you know, the one thing that really kind of struck me was the places that really, you know, I felt really like out of place. You know, I said that eerie little essence to it, kind of always seemed to be like the houses that kind of had a lot of clutter to them or a lot of stuff. I was wondering if you've ever noticed anything like in connection to these parasites that you described. Have you ever noticed like a connection between the amount of stuff in the buildings and the parasites?
+Was sorry. I think somebody's calling me on the other line. It's kind of become apparent to me. I a few areas, just kind of a few different houses, and you know, the one thing that really kind of struck me was the places that really, you know, I felt really like out of place. You know, I said that eerie little essence to it, kind of always seemed to be like the houses that kind of had a lot of clutter to them or a lot of stuff. I was wondering if you've ever noticed anything like in connection to these parasites that you described. Have you ever noticed like a connection between the amount of stuff in the buildings and the parasites?
 
 [02:25:14] Art Bell:  
 Well, that's an interesting question. In other words, very cluttered houses, Paul.
@@ -1317,7 +1317,7 @@ Okay. Well, the, the, the people you mention are old friends of mine, okay? You 
 All right.
 
 [02:30:18] Paul F. Eno:  
-Let me. Okay. Well, I don't want to get into theological discussion here.
+Let me. Okay. Well, I don't want to get into a theological discussion here.
 
 [02:30:21] Art Bell:  
 Right. Okay, Michael in Tucson, you're on with Paul.
