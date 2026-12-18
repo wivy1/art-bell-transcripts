@@ -128,13 +128,13 @@ No, I haven't. So my last thought is, and then I'll hang up. Is that with a plan
 All right, or the collective consciousness of the planet. I don't know. It certainly was a really, really, really major event, wasn't it? So I'm not surprised that it created the spike it did in the graph on September 11th. Not surprised one bit. Okay, first time caller line, you are on the air now. Hello.
 
 [00:17:33] Caller 4 (Damian):  
-Oh yes, I got it. Hey, oh hold on, let me turn off my radio, okay?
+Hello. Oh yes, I got it. Hey, oh hold on, let me turn off my radio, okay?
 
 [00:17:36] Art Bell:  
 Oh, yeah, thanks. That's a must. Yes, first thing all callers should do: turn off radio. Okay, all right, that's all right. Where are you?
 
 [00:17:46] Caller 4 (Damian):  
-I'm in Pomona, California. My name's Damian. Dan. And I've been listening since boy, high school. I'm about 23 right now. Actually, 24. Just had my birthday. Well, anyway, Art, I wanted to mention something that on your website for about oh since earlier this year, remember you were having the timeline people calling up a time.
+I'm in Pomona, California. My name's Damian. Dan. And I've been listening since boy, high school. I'm about 23 right now. Actually, 24. I just had my birthday. Well, anyway, Art, I wanted to mention something that on your website for about oh since earlier this year, remember how you were having the timeline people calling up a time?
 
 [00:18:12] Art Bell:  
 Absolutely yes.
