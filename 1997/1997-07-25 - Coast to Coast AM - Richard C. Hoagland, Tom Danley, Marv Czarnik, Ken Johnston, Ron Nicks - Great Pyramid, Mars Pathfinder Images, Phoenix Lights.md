@@ -2669,7 +2669,13 @@ Well, they've given it now a ten-foot mission on its own, which I think is a pre
 All right, Richard. It has always been a pleasure, and now there will be some other geologists. I thought Ron Nicks was particularly credible this morning, and people can argue with you, and they will, because you bring that out in people, Richard. But I thought Ron Nicks's explanation demands some questions be answered, so I'm with you on this one.
 
 [03:23:00] Richard C. Hoagland:  
-Thanks, Art. Take care, my friend. And good night, America, from the high, high desert.
+Thanks, Art.
+
+[03:23:01] Art Bell:  
+Take care, my friend.
+
+[03:23:02] Richard C. Hoagland:  
+And good night, America, from the high, high desert.
 
 [03:23:07] Art Bell:  
 Richard, those in the mountains.
