@@ -283,7 +283,7 @@ Absolutely.
 Not me though, and not me. All right, hold on, Peter, Peter Davenport, and something's under that ice. Obviously, what would what would leave that ring that he talked about? That part just doesn't make any sense at all. None. Well, interesting evening already, wouldn't you say? I would. I'm Art Bell and this is Coast to Coast AM.
 
 [00:18:14] Art Bell:  
-This is a group, ABBA, that you know I love. There is news about ABBA tonight. You know, they just turned down $1 billion, $1 billion to get together and have a world tour, and I congratulate them. You know why? Because they're never, ever going to be this good. And maybe they, maybe just maybe they want to be remembered as this good. They were absolutely one of the best. So Abba turning down $1 billion to get together, proving I guess that money ain't everything. Not all the time, and not for everybody. How about that? 
+This is a group, ABBA, that you know I love. There is news about ABBA tonight. You know, they just turned down $1 billion, $1 billion to get together and have a world tour, and I congratulate them. You know why? Because they're never, ever going to be this good. And maybe they, maybe just maybe they want to be remembered as this good. And they were absolutely one of the best. So Abba turning down $1 billion to get together, proving I guess that money ain't everything. Not all the time, and not for everybody. How about that? 
 
 By the way, for those of you wanting in the press, wanting to contact Peter Gersten, I know there's going to be a lot of press activity about this. I use that same number, but between nine and five, please. That same phone number to get hold of Peter Gersten: 480, 480, 609, 9120. During business hours, please. So we're just breaking the ice all over the place. Sorry for the pun, but that's that's it. Peter Gersten with his foot through the door in the courtroom against the feds versus the feds, and now Peter Davenport with the ice in Missouri. That, well, we don't know. That's just it. We don't know. We don't know what happened. Peter, there's there's more. I got a report and I said I should fax this to you, and you already knew about it. You were a step ahead of me, but it looked like an important report to me. Something about a triangle and a couple little girls. You know anything about that?
 
@@ -857,7 +857,7 @@ But wouldn't the Church's position, Kathleen, be that a return of of God would n
 This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:57:13] Art Bell:  
-Maybe there is one who will stop the rain. Maybe that's who Kathleen is talking about. So we'll get back to all of this in a moment. She was a close confidante of Malachi Martin. She's got some books out, a one being Torn Sky, being actually under development as a major motion picture right now. But at the moment, we're talking about Final Warning, and we'll be right back. right. Once again, here is Kathleen. Welcome back, Kathleen.
+Maybe there is one who will stop the rain. Maybe that's who Kathleen is talking about. So we'll get back to all of this in a moment. She was a close confidante of Malachi Martin. She's got some books out, a one being Torn Sky, being actually under development as a major motion picture right now. But at the moment, we're talking about The Final Warning, and we'll be right back. right. Once again, here is Kathleen. Welcome back, Kathleen.
 
 [00:57:49] Kathleen A. Keating:  
 Thanks, Art.
@@ -1867,7 +1867,7 @@ Well, this must be really bringing out the best in some of you. I've got a fax h
 And it reads
 
 [01:53:14] Art Bell:  
-As follows. Recalling what Don Juan taught Carlos Castaneda, that we are energy, spiritual beings, that this physical universe is effectively a shared illusion that we learn and learned maintain from our lifetime of interaction with others, we grow into it. Therefore, we believe it to be the sum total of reality, never questioning it, never seeking beyond it. Yes, like in the Matrix, is it possible that what was unseen will become seen? It refers to our collective awakening to a new level of spiritual awareness. We won't see it until we believe it. Is it possible that an antichrist is the catalyst that shall bring about this new spirituality, and that it is according to God's plan-a very complex plan of which we can only perceive pieces. I find it very difficult to believe that the Creator is a poor chess player, but then I favor uncomplicated explanations. All right, back now to Kathleen. Did you hear that fax?
+As follows. Recalling what Don Juan taught Carlos Castaneda, that we are energy, spiritual beings, that this physical universe is effectively a shared illusion that we learn and learned maintain from our lifetime of interaction with others, we grow into it. Therefore, we believe it to be the sum total of reality, never questioning it, never seeking beyond it. Yes, like in the Matrix, is it possible that what was unseen will become seen? It refers to our collective awakening to a new level of spiritual awareness. We won't see it until we believe it. Is it possible that an antichrist is the catalyst that shall bring about this new spirituality, and that it is according to God's plan-a very complex plan of which we can only perceive pieces. I find it very difficult to believe that the Creator is a poor chess player, but then I favor uncomplicated explanations. All right, back now to Kathleen. Did you hear that fax, Kathleen?
 
 [01:54:33] Kathleen A. Keating:  
 Yes, I did. That was really something else, wasn't it?
@@ -1992,7 +1992,7 @@ Erc 960 AM.
 Yes, ma'am.
 
 [02:01:38] Caller 2:  
-And I appreciate Kathleen's fortitude and boldness, and I can feel that she doesn't. It doesn't matter what happens to her; she's going to do what she's got to do. Appreciate that in her.
+And I appreciate Kathleen's fortitude and boldness, and I can feel that she doesn't. It doesn't matter what happens to her; she's going to do what she's got to do. I appreciate that in her.
 
 [02:01:49] Kathleen A. Keating:  
 Well, thank you.
@@ -2175,7 +2175,7 @@ All right. Hold on, Kathleen. We'll be right back. I guess that would be a world
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:10:18] Art Bell:  
-The movie, of course, was The Rapture with Mimi Rogers, and I would recommend this movie to anyone. It has a very shocking beginning, and for that matter, a shocking ending, and a lot of people never get past the beginning, but I urge you to do so. The first minutes of the movie are liable to turn those off who ought not be turned off. It's not a movie for children, but go rent it. It's called The Rapture, and it's by with Mimi Rogers. And again, in the first minutes of the movie, there is some adult objectionable material. Get past that because that's not what it's about. Believe me. Maybe in a way it is. My guest is Kathleen Keating, and she'll be right back. Kathleen Keating's book is called The Final Warning. It's not out yet. When it is, it'll probably be priced about $25 or something like that. It's not available yet, but it will be available ultimately at `Amazon.com` and your bookstore and all that. But right now, because she's on the air with me, they've got a special deal going. You can get in a pre-order, I guess. You can order it for how much?
+The movie, of course, was The Rapture with Mimi Rogers, and I would recommend this movie to anyone. It has a very shocking beginning, and for that matter, a shocking ending, and a lot of people never get past the beginning, but I urge you to do so. The first minutes of the movie are liable to turn those off who ought not to be turned off. It's not a movie for children, but go rent it. It's called The Rapture, and it's by with Mimi Rogers. And again, in the first minutes of the movie, there is some adult objectionable material. Get past that because that's not what it's about. Believe me. Maybe in a way it is. My guest is Kathleen Keating, and she'll be right back. Kathleen Keating's book is called The Final Warning. It's not out yet. When it is, it'll probably be priced about $25 or something like that. It's not available yet, but it will be available ultimately at `Amazon.com` and your bookstore and all that. But right now, because she's on the air with me, they've got a special deal going. You can get in a pre-order, I guess. You can order it for how much?
 
 [02:11:32] Kathleen A. Keating:  
 $10.95.
@@ -3237,7 +3237,7 @@ And that that people will, for whatever reason, whether it be UFOs or whatever, 
 Mhm.
 
 [03:01:21] Caller 17 (Nancy):  
-And that the Antichrist will show himself three and a half years into the seven-year tribulation period. Do you know of scripture? support that because I'm not hearing scripture backed anything of scripture to back what you're saying about not believing in a pre-tribulation or post-tribulation
+And that the Antichrist will show himself three and a half years into the seven-year tribulation period. Do you know of scripture to support that? Because I'm not hearing scripture backed, anything in scripture to back what you're saying about not believing in a pre-tribulation or post-tribulation
 
 [03:01:42] Kathleen A. Keating:  
 Rapture. Well, I mentioned earlier, and perhaps you didn't hear this, or I didn't state it quite well enough. the The belief that I follow with the rapture is that it will start pre-tribulation, right after the warning, and that it will continue on through the three days of darkness. So technically, it's a pre- and post-tribulation. It's just going to be running all the time until the end when Jesus comes back.
