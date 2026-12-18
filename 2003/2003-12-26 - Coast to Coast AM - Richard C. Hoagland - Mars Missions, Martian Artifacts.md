@@ -1454,7 +1454,7 @@ Now, back in 1987, when I first published *Monuments*, and I was doing my initia
 Yes,
 
 [01:20:50] Richard C. Hoagland:  
-The book that I always forget to plug, which is the chronology of this independent investigation going back now twenty some years. Anyway, in that first edition in '87, I predicted that this structure, this incredible five-sided structure, was in fact an archeology, an enclosed artificial building of stupendous size, built on Mars because that was appropriate to the Mars environment. When whoever did this was there doing it has now taken till 2003 for Dr. Malin to release to us from Surveyor an image with enough resolution, as you can see here, to verify that in fact on this structure we see myriad replicating cell-like features, looking for all the world like the exposed interior of a multiple honeycombed like archeology on Mars.
+The book that I always forget to plug, which is the chronology of this independent investigation going back now twenty some years. Anyway, in that first edition in '87, I predicted that this structure, this incredible five-sided structure, was in fact an arcology, an enclosed artificial building of stupendous size, built on Mars because that was appropriate to the Mars environment. When whoever did this was there doing it has now taken till 2003 for Dr. Malin to release to us from Surveyor an image with enough resolution, as you can see here, to verify that in fact on this structure we see myriad replicating cell-like features, looking for all the world like the exposed interior of a multiple honeycombed like arcology on Mars.
 
 [01:21:51] Art Bell:  
 Okay.
