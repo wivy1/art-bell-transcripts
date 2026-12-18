@@ -173,7 +173,7 @@ On on that note, we're at the bottom of the hour. We're going to come back and t
 My guest is Graham Hancock, author of *The Message of the Sphinx*, the latest, *Fingerprints of the Gods*, new information, leaked information, nine chambers below the Sphinx, metallic objects detected. Yikes! By the way, I just got a fax from Stephen in Lemon Grove, California. "Hey Art, about the GE super radio. I'm not one to idly support anything. Got one. You'll have to pry it out of my cold, dead hands." We'll get back to Graham Hancock in a moment.
 
 [00:22:07] Art Bell:  
-You know I'm a big fan of cats. Somebody sent this one line to me that has stuck with me all day today. That I absolutely love. It simply says, "Hi, Art. Thousands of years ago, Egyptians worshipped cats as gods. Cats have never forgotten this." That's it. Is that true? By the way, did they worship cats as gods, Graham?
+You know I'm a big fan of cats. Somebody sent this one line to me that has stuck with me all day today. That I absolutely love. It simply says, "Hi, Art. Thousands of years ago, the Egyptians worshipped cats as gods. Cats have never forgotten this." That's it. Is that true? By the way, did they worship cats as gods, Graham?
 
 [00:22:36] Graham Hancock:  
 No. No. I think that there's a grave misunderstanding of the of the nature of Egyptian religion, and this has partly been spread by our Egyptologists who make it their business to try to trivialize as much as possible this extraordinary ancient civilization. Everything about ancient Egyptian religion is symbolic. It's symbolism, and they use symbolism at several different levels of meaning. And all the animal figures, the the animal masks, which we see in Egyptian reliefs, have symbolic functions, and often these symbolic functions at root are astronomical. The feline symbolism in Egypt is-we're quite sure-is associated with the constellation of Leo, the lion constellation, and represents that constellation and the way that that constellation marks a particular age or epoch. And we find that same symbolism expressed in the Great Sphinx, which is a lion-bodied monument.
@@ -296,7 +296,7 @@ I'm in the San Joaquin Valley of California.
 All right. Go ahead.
 
 [00:48:56] Caller 1:  
-Just two quick points. The first thing, as you notice on the back of the one dollar bill, the pyramid with the eye.
+Just two quick points. The first thing is, you notice on the back of the one dollar bill, the pyramid with the eye.
 
 [00:49:02] Graham Hancock:  
 Yes.
@@ -326,7 +326,7 @@ It's autographed to me, and in the book, it covers subjects about magnetic field
 Yes.
 
 [00:51:00] Caller 1:  
-How it affects the body. He he spent many days in the pyramids. Matter of fact, he slept in the pyramid. He recorded some of the dreams that he had. Incredible dreams.
+How it affects the body. He he spent many days in the pyramids. As a matter of fact, he slept in the pyramid. He recorded some of the dreams that he had. Incredible dreams.
 
 [00:51:10] Graham Hancock:  
 Yes, I can believe it.
@@ -851,7 +851,7 @@ Let me let me find artifacts, carvings, very old from the oldest strata that do 
 All right, well let me follow up. Mr. Hancock has set my mind on fire with his latest assertion of the pyramids being some sort of spiritual alarm clock. Please ask him about the Mayans and their pyramids. Could they be of the same design? Ever since I've been a child, I was fascinated by pyramids, but when I learned about the Mayan culture and civilization, became obsessed, reading everything I could, trying to understand about them, so it captures my imagination. Could could these be of the of the same genre?
 
 [01:37:38] Graham Hancock:  
-Yes, I think they are of the same genre. I go I go into this issue in depth in in my previous book, *Fingerprints of the Gods*, which is available in in paperback recently, by the way. I go in in *The Message of the Sphinx*. We concentrate entirely on on the mystery of Egypt and of the Great Sphinx and and the pyramids and and the spiritual implications of these monuments. But in *Fingerprints of the Gods*, I did comparisons around the world between many ancient civilizations, and I looked very closely at the comparisons between the pyramids of Egypt and the pyramids of Mexico, and yes, there there is undoubtedly, undoubtedly, a link and a connection between these monuments. And the connection, in my view, is not a direct influence of Egypt on Mexico, or of Mexico on Egypt, but it's an inherited, common influence, a remote and ancient influence that touched both of those places. And it's for me, it's particularly significant that the three most mysterious pyramids in Mexico, which are the the pyramids of Teotihuacan, the pyramid of the Moon, the pyramid of the Sun, and the smaller pyramid of Cuexalcorato, which along run alongside the so-called Way of the Dead in the city of Teotihuacan, just north of Mexico City. This is a Teotihuacan is a very mysterious place. That these pyramids have an enormous amount in common with the three great pyramids of Giza, and I went into that in depth in *Fingerprints of the Gods*. But one thing that they have in common, very important, is what Teotihuacan actually means. It means the place where men became gods. That there is an ancient tradition attaching to these extraordinary Mexican pyramids, which suggests that they were in some way involved in the spiritualization of mankind, in the recognition or the realization of the immortal part of our nature.
+Yes, I think they are of the same genre. I go I go into this issue in depth in in my previous book, *Fingerprints of the Gods*, which is available in in paperback recently, by the way. I go in in *The Message of the Sphinx*. We concentrate entirely on on the mystery of Egypt and of the Great Sphinx and and the pyramids and and the spiritual implications of these monuments. But in *Fingerprints of the Gods*, I did comparisons around the world between many ancient civilizations, and I looked very closely at the comparisons between the pyramids of Egypt and the pyramids of Mexico, and yes, there there is undoubtedly, undoubtedly, a link and a connection between these monuments. And the connection, in my view, is not a direct influence of Egypt on Mexico, or of Mexico on Egypt, but it's an inherited, common influence, a remote and ancient influence that touched both of those places. And it's for me, it's particularly significant that the three most mysterious pyramids in Mexico, which are the the pyramids of Teotihuacan, the pyramid of the Moon, the pyramid of the Sun, and the smaller pyramid of Quetzalcoatl, which along run alongside the so-called Way of the Dead in the city of Teotihuacan, just north of Mexico City. This is a Teotihuacan is a very mysterious place. That these pyramids have an enormous amount in common with the three great pyramids of Giza, and I went into that in depth in *Fingerprints of the Gods*. But one thing that they have in common, very important, is what Teotihuacan actually means. It means the place where men became gods. That there is an ancient tradition attaching to these extraordinary Mexican pyramids, which suggests that they were in some way involved in the spiritualization of mankind, in the recognition or the realization of the immortal part of our nature.
 
 [01:39:37] Art Bell:  
 Separate.
@@ -955,7 +955,7 @@ And he used to sit for on the on the air for hours and read from this book calle
 And a book which purported that the passages in the Great Pyramid were sort of like a calendar that sort of pre-recorded modern history. Could you expand on that?
 
 [01:50:16] Graham Hancock:  
-Well, I'm suspicious of of the of the notion which which has been expressed in some rather badly researched, in my view, that that specific modern events, such as, for example, the Great Depression and and other events in the 20th century, have in some way been prefigured by the angles of certain passages inside the Great Pyramid. I don't think the the geniuses who created the Great Pyramid, the spiritual geniuses who created that, were particularly were particularly interested in predicting the ups and downs of the modern economy. I think that I think that their focus was was spiritual. I think there is a sense in which Great Pyramid is a prophetic device, and which it is, and in which it is bringing to a focus today the energies of millions of people around the world. And I think that it was always designed to do that. But no, I don't think that it specifically predicts particular events. I think that, as a matter of fact, I don't I don't think that any destiny is carved in stone. I think we make our own destiny as we go along, and we always confront crossroads, and we always have to make choices. And the fundamental choice in the world today is the choice between good and evil. And all the ancient texts say that evil exists in the world, and that God could not prevent evil from existing in the world, but that mankind was created with the power of choice. That we have the power to choose between good and evil. We have the power to choose the destiny that will confront us. And for that, for that reason, I reject the notion that the Great Pyramid is specifically prophetic of particular events in our century.
+Well, I'm suspicious of of the of the notion which which has been expressed in some rather badly researched, in my view, that that specific modern events, such as, for example, the Great Depression and and other events in the 20th century, have in some way been prefigured by the angles of certain passages inside the Great Pyramid. I don't think the the geniuses who created the Great Pyramid, the spiritual geniuses who created that, were particularly were particularly interested in predicting the ups and downs of the modern economy. I think that I think that their focus was was spiritual. I think there is a sense in which the Great Pyramid is a prophetic device, and which it is, and in which it is bringing to a focus today the energies of millions of people around the world. And I think that it was always designed to do that. But no, I don't think that it specifically predicts particular events. I think that, as a matter of fact, I don't I don't think that any destiny is carved in stone. I think we make our own destiny as we go along, and we always confront crossroads, and we always have to make choices. And the fundamental choice in the world today is the choice between good and evil. And all the ancient texts say that evil exists in the world, and that God could not prevent evil from existing in the world, but that mankind was created with the power of choice. That we have the power to choose between good and evil. We have the power to choose the destiny that will confront us. And for that, for that reason, I reject the notion that the Great Pyramid is specifically prophetic of particular events in our century.
 
 [01:52:06] Art Bell:  
 Regarding current social behaviour, Graham, my hopes are are not met by my observation of current reality.
@@ -979,7 +979,7 @@ And I must say, in a world full of people who use fear to motivate, you are a tr
 Thank you.
 
 [01:54:00] Caller 12 (David):  
-And and for Graham, I've been to the to the pyramids in Chichen Itza, and I was about 15. I was 10 years ago, and my father took me and my sister. And regardless of how they were built or what their tolerances between stones are, you have to realize that it took a great passion from a great many people to want to build these things and want to put them there for some reason. And all I can say is that you have to look forward and you have to realize that that there is that there is a reason for for their their knowledge.
+And and for Graham, I've been to the to the pyramids in Chichen Itza, and I was about 15. That was 10 years ago, and my father took me and my sister. And regardless of how they were built or what their tolerances between stones are, you have to realize that it took a great passion from a great many people to want to build these things and want to put them there for some reason. And all I can say is that you have to look forward and you have to realize that that there is that there is a reason for for their their knowledge.
 
 [01:54:37] Art Bell:  
 Let me see.
@@ -991,7 +991,7 @@ No, you're absolutely you're absolutely correct. These when you go to these monu
 I have this horrible feeling, Graham, that when we and if we ever do learn the secrets held within the Sphinx, within the pyramids, we're going to discover that we've been doing it all the wrong way.
 
 [01:56:20] Graham Hancock:  
-I'm sure you're right. I really completely agree with you on this. I think we've been doing it all the wrong way for two thousand years. I think that we've gone down a side track in in the evolution of our consciousness. We've been held back. We've been delayed. We've been we've been prevented by by dark forces from moving along. And those dark forces are within ourselves. And it's up to us to overcome them. That we cannot hand over responsibility for this to any external force. It is up to us ourselves to realize the potential for beauty and truth that lies within us. And if we do not realise that potential, then we alone are responsible for it.
+I'm sure you're right, Art. I really completely agree with you on this. I think we've been doing it all the wrong way for two thousand years. I think that we've gone down a side track in in the evolution of our consciousness. We've been held back. We've been delayed. We've been we've been prevented by by dark forces from moving along. And those dark forces are within ourselves. And it's up to us to overcome them. That we cannot hand over responsibility for this to any external force. It is up to us ourselves to realize the potential for beauty and truth that lies within us. And if we do not realise that potential, then we alone are responsible for it.
 
 [01:57:05] Art Bell:  
 All right. First time caller line, you're on the air with Graham Hancock. Good morning.
@@ -1316,7 +1316,7 @@ Hello.
 I haven't heard you mention anything about this, and I'm just wondering about the the energy. No, there was ten, fifteen years ago. It was a big thing about pyramid energy, and I've experimented with it. I found it does have there is an energy to it. It's quite subtle, but it's there.
 
 [02:19:18] Art Bell:  
-I believe that to be so, and and perhaps magnified with the size of what you have at Giza.
+I believe that to be so, and and perhaps it's magnified with the size of what you have at Giza.
 
 [02:19:25] Caller 20:  
 Huh.
@@ -1494,7 +1494,7 @@ Yes, you can.
 There's a passage, I believe it's in Isaiah, that's rather interesting. It says, depending upon what translation you read, says there is a a pillar and a monument, or some of the others say an altar, to God Almighty in the center of and at the border of Egypt. Now, most people assume they're talking about a pillar on one border and a monument over in the center someplace. But interestingly enough, there's upper and lower Egypt, and the Great Pyramid of Giza sits right at the boundary between upper and lower Egypt. it also sits smack dab in the middle of both of them. So I think they're talking about one thing.
 
 [02:26:24] Art Bell:  
-One of the things that struck me during that whole interview was his belief in reincarnation, followed by his statement with regard to the way he feels about the Sphinx and the the whole Giza area, the pyramids, that it is in effect an alarm clock for mankind, that we are meant to be at about this time to to learn the knowledge that is within, but that when we do, it will reveal to us that we've been doing it all the wrong way.
+One of the things that struck me during that whole interview was his belief in reincarnation, followed by his statement with regard to the way he feels about the Sphinx and the the whole Giza area of the pyramids, that it is in effect an alarm clock for mankind, that we are meant to be at about this time to to learn the knowledge that is within, but that when we do, it will reveal to us that we've been doing it all the wrong way.
 
 [02:27:03] Caller 23 (Kansas Corn-servative):  
 Wouldn't wouldn't surprise me a bit.
@@ -2131,7 +2131,7 @@ I think it was his reaction to the questioning that followed it that probably go
 Okay.
 
 [02:46:30] Art Bell:  
-And that's that's Bob Dole's problem so far. In other words, not so much what he does, but how he does it, and and the manner in which he responds to questioning about it's like the way Couric went after him, or the way he went after Couric, more likely.
+And that's that's Bob Dole's problem so far. In other words, not so much what he does, but how he does it, and and the manner in which he responds to questioning about it. It's like the way Couric went after him, or the way he went after Couric, more likely.
 
 [02:46:45] Caller 31 (Mark):  
 Yes.
