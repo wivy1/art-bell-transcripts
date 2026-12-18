@@ -683,7 +683,7 @@ Yeah, you were.
 Yeah, and I thought you know the audience was going to create was really excited in the studio, and I thought that was it. I thought as long as they were excited, everything was fine. But studio audiences, you know, are not a barometer of what the show's doing.
 
 [00:40:46] Art Bell:  
-No, a good observation. Now hold on, Chuck Barris is my guest. We're talking about one of Chuck's lives right now, and we'll slide into another one of Chuck's lives from the High Desert. I'm Art Bell. This is Coast to Coast AM. That's it, Palisades Park. Indeed, that was one big monster record. That was one of the things that Chuck Barris had to do with. And you haven't heard the whole story yet. Stay right where you are. This is Coast to Coast AM.
+No, a good observation. Now hold on, Chuck. Chuck Barris is my guest. We're talking about one of Chuck's lives right now, and we'll slide into another one of Chuck's lives from the High Desert. I'm Art Bell. This is Coast to Coast AM. That's it, Palisades Park. Indeed, that was one big monster record. That was one of the things that Chuck Barris had to do with. And you haven't heard the whole story yet. Stay right where you are. This is Coast to Coast AM.
 
 [00:42:37] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
@@ -1112,7 +1112,7 @@ I'm a worrier, Art. I worry about everything.
 I do too. Total class type A personality, right?
 
 [01:11:30] Chuck Barris:  
-Yeah, all major. I mean, major. You know, I worry about my wife, which is whether she's dressed warmly enough. I worry about what's going to happen with the book. I worry about what's going to happen with the weather. Whether United Airlines, I'm going to be able to fly out there to California with him. I read somewhere that they taped a wing on with a piece of scotch tape. I don't know if any of that stuff is true, but I get plenty grounds to worry about.
+Yeah, all major. I mean, major. You know, I worry about my wife, which is whether she's dressed warmly enough. I worry about what's going to happen with the book. I worry about what's going to happen with the weather. Whether United Airlines, I'm going to be able to fly out there to California with him. I read somewhere that they taped a wing on with a piece of scotch tape. I don't know if any of that stuff is true, but I got plenty of grounds to worry about.
 
 [01:11:56] Art Bell:  
 Yeah.
@@ -1430,7 +1430,7 @@ I felt him drift away and drift away, and then he was gone. And about two second
 Have you ever thought about that, going back and doing it again? I mean, you could. Yeah. My God, you know, if I didn't know that you were in your seventies. To me, you sound like you're in your thirties or your forties. To me, now that's probably a trained voice staying with you. I don't know what it is, but you don't sound like you're your age.
 
 [01:30:56] Chuck Barris:  
-Well, I don't know if I look at either. I think that's all well and good, but going back and doing that stuff, I would never do television again. Really? I don't think there's anything that I would do again that I did except write, because writing at least you're by yourself, you're alone, you don't have any bosses telling you what's good and what's bad, you don't have any conflicts or stuff like that, and that I can deal with. But going back to you know, I tried it. I went back once, and everybody, all the people I spoke to about half my age. I looked like kids. They didn't know. I mean, I was kind of like some fossil. I was out of it, or as they said, I was out of the loop.
+Well, I don't know if I look at either. I think that's all well and good, but going back and doing that stuff, I would never do television again. Really? I don't think there's anything that I would do again that I did except write, because writing at least you're by yourself, you're alone, you don't have any bosses telling you what's good and what's bad, you don't have any conflicts or stuff like that, and that I can deal with. But going back to you know, I tried it. I went back once, and everybody, all the people I spoke to were about half my age. They looked like kids. They didn't know. I mean, I was kind of like some fossil. I was out of it, or as they said, I was out of the loop.
 
 [01:31:40] Art Bell:  
 Yep.
@@ -1484,7 +1484,7 @@ From hosting shows to whatever, whatever. It would scare you to death.
 I'm sure it would. Where were you when the whole thing with Dick Clark and the ABC scandals and the payola and all of that occurred?
 
 [01:34:46] Chuck Barris:  
-I was out of work and I was really unemployed. I was out of work for about six months. It was a long stretch for me to be you know out of work. And I got a job. I kept going around the networks because I had been in management training for with NBC and I went around. I had a kind of a background that I could try to sell, but I couldn't get a job. So I went to ABC one day and just when the scandals hit and they needed somebody to go down and bird-dog Dick, they needed ABC's solution to the problem of payola and all that. Was though Dick wasn't you know accused of anything? They just wanted to make sure he was protected, so that they could say they had done something. And I was the guy they hired to send down to him.
+I was out of work and I was really unemployed. I was out of work for about six months. It was a long stretch for me to be you know out of work. And I got a job. I kept going around the networks because I had been in a management training program at NBC and I went around. I had a kind of a background that I could try to sell, but I couldn't get a job. So I went to ABC one day and just when the scandals hit and they needed somebody to go down and bird-dog Dick, they needed ABC's solution to the problem of payola and all that. Was though Dick wasn't you know accused of anything? They just wanted to make sure he was protected, so that they could say they had done something. And I was the guy they hired to send down to him.
 
 [01:35:31] Art Bell:  
 What was your job? I mean,
