@@ -261,22 +261,22 @@ You did while you found it in the middle of the night or something.
 Yeah, I was actually we were on our bikes and there was one on my leg, and I just had one at the time, and it just scared me to death. I didn't know what to do. Get it off! Get it off! Yeah, and then you know a couple days later we're in the jungle and there are hundreds and thousands of them on every leaf, falling out of trees, and you just pretty much you just get used to seeing them crawling all over you, and but I don't think you ever really get used to it. It's yeah, it's probably the most. That was the best thing I've ever had.
 
 [00:17:12] Art Bell:  
-Was really. Is this something that somebody talked you guys, you girls, into, or did you actually sit down together and say we could do this? I mean, how did this happen?
+Was really. Is this something that somebody talked you guys, you girls, into, or did you actually sit down together and say, "We could do this"? I mean, how did this happen?
 
 [00:17:23] Jennifer LaVoie:  
-Well, Danelle was, Danelle and Kalin were actually scheduled to do it. I think six weeks prior to the race, which is, I mean, people train for this race for a year.
+Well, Danelle was, Danelle and Kalin were actually scheduled to do it, I think, six weeks prior to the race, which is, I mean, people train for this race for a year.
 
 [00:17:32] Art Bell:  
 Yes, I know.
 
 [00:17:33] Jennifer LaVoie:  
-They, you know, decided to do it six weeks prior, and they had another playmate that was supposed to do it, and at the last minute she canceled out, and Danelle had asked me to do it. Oh no, I had called Danelle because I wanted to do the Survivor show, and she's like, I can't believe you want to go and eat bugs, and you don't want to do the Eco-Challenge with us. And I said, well, she said, listen, you know, we're going to go to New York. We're pulling a 24-hour training. Come to New York, train with us. If you like it, you know, then you can tell me if you want to commit to the race.
+They, you know, decided to do it six weeks prior, and they had another playmate that was supposed to do it, and at the last minute she canceled out, and Danelle had asked me to do it. Oh no, I had called Danelle because I wanted to do the Survivor show, and she's like, "I can't believe you want to go and eat bugs, and you don't want to do the Eco-Challenge with us." And I said, well, she said, "Listen, you know, we're going to go to New York. We're pulling a 24-hour training. Come to New York, train with us. If you like it, you know, then you can tell me if you want to commit to the race."
 
 [00:18:05] Art Bell:  
 Everybody thinks Survivor is so bad. Survivor is it's a walk in the park compared to Eco-Challenge.
 
 [00:18:12] Jennifer LaVoie:  
-It is. So I went to New York and I you know I committed right you know right then and there I knew this is something that I wanted to do, and so I had a whopping three weeks to train for that.
+It is. So I went to New York and I, you know, I committed right, you know, right then and there. I knew this is something that I wanted to do, and so I had a whopping three weeks to train for that.
 
 [00:18:23] Art Bell:  
 Had you seen tapes of any of the previous Eco-Challenges before you made your decision?
@@ -375,7 +375,7 @@ So did I.
 And how in heaven's name did you patch that boat?
 
 [00:25:50] Kalin Olson:  
-You know when it happened so fast that I mean there was nothing, I mean literally there's nothing we could do. I mean Danelle and I, this is Kalin, we just weren't strong enough to keep the boat off of the rocks. And the first thing we did was to get it out of the water and get it up on land. And we just started looking at it, thinking, what are we going to do? What are we going to do? And neither one of us wanted to be out, and we were nervous for our teammates because they were, you know, trekking through the jungle. They had no idea what we were doing. We were all on our own, and we just had to put our heads together, and we just had to think fast, and you know, your survival instincts come out.
+You know when it happened so fast that I mean there was nothing, I mean literally there's nothing we could do. I mean Danelle and I, this is Kalin, we just weren't strong enough to keep the boat off of the rocks. And the first thing we did was to get it out of the water and get it up on land. And we just started looking at it, thinking, "What are we going to do? What are we going to do?" And neither one of us wanted to be out, and we were nervous for our teammates because they were, you know, trekking through the jungle. They had no idea what we were doing. We were all on our own, and we just had to put our heads together, and we just had to think fast, and you know, your survival instincts come out.
 
 [00:26:31] Art Bell:  
 How close was that to it's all over?
