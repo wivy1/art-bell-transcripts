@@ -653,7 +653,7 @@ Well, you know, at first he. At first we didn't know because fortunately the fol
 So you had to tell them this whole story and get them to believe you.
 
 [00:39:06] Mark Schwab:  
-Yeah, and they fortunately they believed us, and then we sent them a cassette of the hour on I was on with Mike and the Paranormal Girl, and that might have helped to convince them anyway. So they got us a new house, but it was up for a couple days. We didn't know what we were going to do. I spent two nights in a hotel, and you know my boss is like, well you just might have to keep using these smudge sticks every two, three days or have somebody come in and bless the house. I'm like, no, I am not staying.
+Yeah, and they- fortunately, they believed us, and then we sent them a cassette of the hour I was on with Mike and the Paranormal Girl, and that might have helped to convince them anyway. So they got us a new house, but it was up for a couple days. We didn't know what we were going to do. I spent two nights in a hotel, and you know my boss is like, well you just might have to keep using these smudge sticks every two, three days or have somebody come in and bless the house. I'm like, no, I am not staying.
 
 [00:39:31] Art Bell:  
 Enough is enough, right?
