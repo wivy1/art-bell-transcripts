@@ -614,7 +614,7 @@ Well, what it's telling us is that most of the energy of the universe is not wha
 By the way, what is gravity? Is gravity simply a function of mass?
 
 [00:52:04] Paul J. Steinhardt:  
-No, I mean that Newton's concept it was only a function of mass, and so he only considered the effects of gravity on slow moving massive objects. Einstein had to revise the theory of gravity in order to make it consistent with his new theory of space and time, what we call his special theory of relativity. And so that meant that in his theory, gravity doesn't just act on mass; it acts on all forms of energy, even forms of energy that don't have mass, like light, for example. Even light bends in the present; it has its path bent in the presence of gravity, according to Einstein's theory.
+No, I mean that Newton's concept it was only a function of mass, and so he only considered the effects of gravity on slow moving massive objects. Einstein had to revise the theory of gravity in order to make it consistent with his new theory of space and time, what we call his special theory of relativity. And so that meant that in his theory, gravity doesn't just act on mass; it acts on all forms of energy, even forms of energy that don't have mass, like light, for example. Even light bends in the presence; it has its path bent in the presence of gravity, according to Einstein's theory.
 
 [00:52:43] Art Bell:  
 Well, if it's not a function of mass, then what?
@@ -785,7 +785,7 @@ So far, so good. All right, stay right there, Professor. We'll be right back. Bo
 My guest is a definite heavyweight in the world of theoretical physics, the Albert Einstein Professor of Science at Princeton University, member of the faculty in both the Department of Physics and the Department of Astrophysical Sciences. Got his PhD in physics in '78 at Harvard University as a fellow of the American Physical Society, member of the National Academy of Sciences, an obvious heavyweight. I'm going to probably push him a little further than he wants to go as we move along here, but that's me.
 
 [01:07:19] Art Bell:  
-All right, once again, Professor Paul Steinhardt. Professor, look, I have a habit, and I will try probably push you to speculate more than you want to. So if you don't want to go somewhere I'm asking you go, just tell me get lost. Don't worry about it.
+All right, once again, Professor Paul Steinhardt. Professor, look, I have a habit, and I will try to probably push you to speculate more than you want to. So if you don't want to go somewhere I'm asking you go, just tell me get lost. Don't worry about it.
 
 [01:07:33] Paul J. Steinhardt:  
 Okay.
