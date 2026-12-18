@@ -1188,7 +1188,7 @@ I've been a listener since the Miami Circle days.
 Oh, quite a while ago.
 
 [01:27:45] Caller 30 (John):  
-Yeah, and I just want to say I like those two predictions about music. I wonder if they're going to be related. Those are fun.
+Yeah, and I just wanted to say I like those two predictions about music. I wonder if they're going to be related. Those are fun.
 
 [01:27:54] Art Bell:  
 I don't know, but you've got to admit the predictions on these two programs for 2007 really have been unique.
