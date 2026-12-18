@@ -913,7 +913,7 @@ Well, this is a story that happened to me several years ago, we had some very go
 Sure.
 
 [00:54:25] Caller 8 (Pat):  
-Okay, so it was raining that weekend, like it can rain in Houston in the coastal areas. You know, it just rains and rains, and our husbands went on and went hunting. But my friend had told me that I may not wanted to stay with her that night because weird things had been happening in her house, and I told her, "Oh, you know, nothing scares me. I was young then, and I welcomed the time to go spend with her and her daughter." So we ate supper, and it got dark, and we went to bed. Well, their house was a long contemporary ranch-style house with one big bedroom on one end, and the living room in the middle, and the kitchen on the other end with an attached garage. Well, we talked for a while, and then we went to sleep. And I woke up all of a sudden; both of our daughters were just screaming loudly. Oh! They were in a little nursery that was kind of attached on the side of the bedroom we were in.
+Okay, so it was raining that weekend, like it can rain in Houston in the coastal areas. You know, it just rains and rains, and our husbands went on and went hunting. But my friend had told me that I may not want to stay with her that night because weird things had been happening in her house, and I told her, "Oh, you know, nothing scares me. I was young then, and I welcomed the time to go spend with her and her daughter." So we ate supper, and it got dark, and we went to bed. Well, their house was a long contemporary ranch-style house with one big bedroom on one end, and the living room in the middle, and the kitchen on the other end with an attached garage. Well, we talked for a while, and then we went to sleep. And I woke up all of a sudden; both of our daughters were just screaming loudly. Oh! They were in a little nursery that was kind of attached on the side of the bedroom we were in.
 
 [00:55:22] Art Bell:  
 Yes.
@@ -2497,7 +2497,7 @@ Yeah, I'm an artist, and I used to travel to the big art shows.
 Oh.
 
 [02:33:26] Caller 26 (Dwayne):  
-And when I would take off and leave for two or three weeks, I had a neighbor that was in his seventies at the time. His name was Tony, and Tony would feed my cats, watch the house, and make sure everything was okay. Well, this went on for years and years, and one night I came back and sat down in my black chair and was just relaxing, playing with the cats. And the rocking chair next to me started to rock.
+And when I would take off and leave for two or three weeks, I had a neighbor that was in his seventies at the time. His name was Tony, and Tony would feed my cats and watch the house and make sure everything was okay. Well, this went on for years and years, and one night I came back and sat down in my black chair and was just relaxing, playing with the cats. And the rocking chair next to me started to rock.
 
 [02:33:59] Art Bell:  
 Tony.
