@@ -719,7 +719,7 @@ Brad, hold on. We're up at the top of the hour. Tails. The scientist says he can
 We're talking about giants. Some with horns, some with tails. Who may have been here very, very, very long ago. And when you say giants, there's something else that comes to mind, and we'll get to that in a moment. Once again, here is Brad Steiger. Brad, when you talk about giants, and you know, seven and eight feet tall giants, and I don't know about horns and tails, but giants certainly would come to mind. I mean, what are all these reports of Bigfoot? After all, if not either a relative of, a relic of, or in some way related to what we're talking about right now, what do you think?
 
 [01:27:20] Brad Steiger:  
-I think we have to think about that. That we were hoping the special would be ninety minutes long, but Discovery Learning Channel said an hour, and in the half hour you won't see. We didn't get to see the Bigfoot giant link.
+I think we have to think about that. That we were hoping the special would be ninety minutes long, but Discovery Learning Channel said an hour, and in the half hour you won't see. We did go into the Bigfoot giant link.
 
 [01:27:41] Art Bell:  
 So unfortunately, Bigfoot suffered on the cutting room floor when he had to go to an hour.
@@ -875,7 +875,7 @@ Well, but again, certainly the creationists, with their discovery of the giant t
 That's right, and here's all the evidence; it goes back.
 
 [01:40:10] Brad Steiger:  
-Right, right, right. And there again, a person has to make his choice. You know, can you see a compromise? Can you see a way of rectifying the physical evidence with your spiritual beliefs? Because that's what they would be. So you have the physical and the material, you have the spiritual and the non-material. Does it make a difference if you really destroys your faith, you know? Then goodness me, you know. From my perspective, it doesn't, and it never has.
+Right, right, right. And there again, a person has to make his choice. You know, can you see a compromise? Can you see a way of rectifying the physical evidence with your spiritual beliefs? Because that's what they would be. So you have the physical and the material, you have the spiritual and the non-material. Does it make a difference if it really destroys your faith, you know? Then goodness me, you know. From my perspective, it doesn't, and it never has.
 
 [01:40:49] Art Bell:  
 All right, Brad. There are in today's world really tall people, right? Usually basketball players, right? Seven feet. I mean, you know, like up around seven feet, right? We've got human beings on Earth right now, right? That big, right? Would these be more genetically close to what once was than are the rest of this, or what?
@@ -1295,7 +1295,7 @@ Brad. This is Dave from San Jose. I'm the guy that keeps calling you for over th
 Yes.
 
 [02:08:49] Caller 1 (Dave):  
-And tonight, when you were telling your story, I was thinking the same thing myself because over all those years, I couldn't get you to give me any information on these people, on these sort of beings, even though you had a survey going with I think 25,000
+And tonight, when you were telling your story, I was thinking the same thing myself because over all those years, I couldn't get you to give me any information on these people, on these hooded beings, even though you had a survey going with I think 25,000
 
 [02:09:03] Brad Steiger:  
 Yeah, yeah.
@@ -1367,7 +1367,7 @@ I'm in Indianapolis, and I've been listening a long time, but I had to call beca
 Yes. Yes.
 
 [02:11:19] Caller 2 (Lee):  
-Okay. About ten years ago, when I was living in Washington D.C., right on Sixteenth Street, about twenty-four blocks from the White House, I was, I had my back to the wall that divides the kitchen from the living area, and my neighbor from down the hall and my eighteen-year-old daughter, we were all standing there in like a little conversation circle. In the middle of the comp, we were talking about finding a bigger apartment, and all of a sudden, this ball at eye level, traveling, oh, I don't know, I guess you'd say about maybe ten miles an hour. It's kind of hard to judge that, but it's moving, right? It comes from the direction of the window. When we first spotted it, it was coming from that direction. I didn't see it actually come through that window because I didn't spot it till it was actually in the room. You see what I'm saying? Right. My back was to it. Right. Okay. It comes around, goes between us. My daughter and the neighbor lady were across from me in our conversation. We were only a few feet apart, and I'm on one side. It's like it circled around me and then went out the kitchen window. And as we were talking, we all just stopped talking, kind of looked at it, looked at each other, and followed it with our eyes as it went out the kitchen window and said, "What was that?" I mean, it was like, but it didn't give us fear or anything. I didn't notice anything bluish, and I didn't see any monkeys in it. I saw an energy of light, a ball of energy and light.
+Okay. About ten years ago, when I was living in Washington D.C., right on Sixteenth Street, about twenty-four blocks from the White House, I was, I had my back to the wall that divides the kitchen from the living area, and my neighbor from down the hall and my eighteen-year-old daughter, we were all standing there in like a little conversation circle. In the middle of the conversation, we were talking about finding a bigger apartment, and all of a sudden, this ball at eye level, traveling, oh, I don't know, I guess you'd say about maybe ten miles an hour. It's kind of hard to judge that, but it's moving, right? It comes from the direction of the window. When we first spotted it, it was coming from that direction. I didn't see it actually come through that window because I didn't spot it till it was actually in the room. You see what I'm saying? Right. My back was to it. Right. Okay. It comes around, goes between us. My daughter and the neighbor lady were across from me in our conversation. We were only a few feet apart, and I'm on one side. It's like it circled around me and then went out the kitchen window. And as we were talking, we all just stopped talking, kind of looked at it, looked at each other, and followed it with our eyes as it went out the kitchen window and said, "What was that?" I mean, it was like, but it didn't give us fear or anything. I didn't notice anything bluish, and I didn't see any monkeys in it. I saw an energy of light, a ball of energy and light.
 
 [02:13:00] Brad Steiger:  
 What color?
@@ -1508,7 +1508,7 @@ About the size, a little smaller than a stop sign, a little bigger than a basket
 How do you know that?
 
 [02:22:08] Caller 4 (Bob):  
-Because it started out in front of the car, and as soon as we turned the lights on, it went and it moved through the branches of the trees, maneuvered through the branches of the trees at a velocity you wouldn't believe. It was incredible.
+Because it darted out in front of the car, and as soon as we turned the lights on, it went and it moved through the branches of the trees, maneuvered through the branches of the trees at a velocity you wouldn't believe. It was incredible.
 
 [02:22:24] Brad Steiger:  
 Yeah. Again, I don't know what we're dealing with here, but I had an experience when I was a teenager. I'm a farm boy originally, small Iowa town, and I'm doing chores one night and I hear girls screaming at the end of our lane, and I can make out three girls and again you know small town so I could figure out who they were but I could not imagine why they were screaming.
