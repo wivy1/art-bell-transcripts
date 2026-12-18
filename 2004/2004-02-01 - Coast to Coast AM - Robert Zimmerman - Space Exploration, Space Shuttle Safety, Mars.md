@@ -2176,10 +2176,10 @@ You've noticed I'm not shy about telling what I think.
 [02:29:32] Art Bell:  
 No, you're not. You're not. No, and that's fine. Listen, hold it right there. We've got a break. This is an awful lot of fun. We've got lots of people who want to talk to Robert Zimmerman, so just hang in there and you'll get your chance. From the High Desert, I'm Art Bell, and this is Coast to Coast AM.
 
-[02:29:52] Ross Mitchell:  
+[02:29:52] Ross Mitchell (recording):  
 Subscribe to the After Dark newsletter and reserve your free CD of Art Bell and the late Father Malachi Martin. 888-727-5505.
 
-[02:31:24] Ross Mitchell:  
+[02:31:24] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:05] Art Bell:  
