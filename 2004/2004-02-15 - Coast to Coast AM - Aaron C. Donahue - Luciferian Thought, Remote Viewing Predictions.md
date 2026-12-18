@@ -45,7 +45,7 @@ Let her rip.
 A friend of mine, who I will simply call Miss Katie, works at a local Starbucks over here. And by the way, she loves Coast to Coast.
 
 [00:19:07] Art Bell:  
-Like a modern sort of a takes me back to Matt Dillon or Matt. Something like that. Not quite Miss Katie Starbucks, you know. Yes. So anyway.
+Like a modern sort of a takes me back to Matt Dillon or Matt Dillon. Something like that. Not quite Miss Katie Starbucks, you know. Yes. So anyway.
 
 [00:19:19] Caller 1 (Seamus):  
 Anyway, where she works, they have a drive-through window that has a motion sensor that, when somebody drives up, it will open up the window. And she was closing up the store, and she saw what appeared to be a shadow being leaning up against a window.
