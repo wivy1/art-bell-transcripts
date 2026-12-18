@@ -154,7 +154,7 @@ That's right. They're circulating it amongst themselves. This is going to break 
 [00:20:09] Art Bell:  
 Doctor, hold tight. Hold tight. We're at the bottom of the hour. We'll be right back. This is CBC.
 
-[00:20:22] Ross Mitchell:  
+[00:20:22] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [00:20:25] Art Bell:  
@@ -319,7 +319,7 @@ It's my pleasure, Art.
 [00:41:47] Art Bell:  
 Take care. This is CBC.
 
-[00:42:09] Ross Mitchell:  
+[00:42:09] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:42:33] Art Bell:  
@@ -625,7 +625,7 @@ It should be his decision to come forward.
 [01:02:12] Art Bell:  
 All right, Prudence. Hold on, we'll be right back to you, Prudence Calabrese is my guest now. And once again, I'll just issue a short warning. This is for some people very disturbing material. If it disturbs you, turn it off. I'm Art Bell and this is CBC.
 
-[01:02:47] Ross Mitchell:  
+[01:02:47] Ross Mitchell (recording):  
 Daytime continues with Art Bell.
 
 [01:03:08] Art Bell:  
@@ -898,7 +898,7 @@ That's great.
 [01:20:35] Art Bell:  
 All right. I would like to tell the audience that obviously many of you are going to want a copy of this program. You are going to want to archive this program. I don't blame you a bit. The program began with Courtney Brown from Emory University. It continues now with Prudence Calabrese, and will end up in the final two hours with Whitley Strieber. Right now, we are describing the hard information contained in the photographs, and what information we have about the signal received by a major radio telescope. It is first contact kind of information. If you want a copy of this program, it will run the entire five hours. Obviously, the number to call is 1-800-917-4278. Let me give that again. It's 1-800-917-4278. Now, when we come back, we will begin to take some questions for Prudence Calabrese from the audience, as we will when Whitley is here. We understand the gravity of the information you're receiving this morning, and we understand that you're going to want to ask some hard questions, and we're going to give you that opportunity. So, there you have it. And again, to get a copy of this program, to archive it, you can call 1-800-917-4278.
 
-[01:22:15] Ross Mitchell:  
+[01:22:15] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [01:22:41] Art Bell:  
@@ -1189,7 +1189,7 @@ There's a big mass reaction, and it seems to be overwhelmingly positive.
 [01:41:56] Art Bell:  
 All right, hold tight, Prudence. You're listening to the American CBC Radio Network.
 
-[01:42:00] Ross Mitchell:  
+[01:42:00] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [01:42:14] Art Bell:  
@@ -1611,7 +1611,7 @@ Well, it's very clear that there's been a lot of a lot of secrecy. That a whole 
 [02:21:14] Art Bell:  
 All right. On that note, hold up, relax for a minute, Whitley. We're going to take a break. It's the bottom of the hour. My guest is Whitley Strieber. And there will be more, on this momentous evening. I'm Art Bell, and you're listening to the American CBC Radio Network. Stay right where you are.
 
-[02:21:52] Ross Mitchell:  
+[02:21:52] Ross Mitchell (recording):  
 CBC.
 
 [02:21:57] Art Bell:  
