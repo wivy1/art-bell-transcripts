@@ -367,7 +367,7 @@ Remarkably, and again, I mean no disrespect, but when I saw that the announcemen
 [01:00:56] Art Bell:  
 Oh, we'll get to that. Hold on, we're at the bottom of the hour, so sit tight. We definitely must get to this crop circle business. It would be the key for those who are going to remain somehow, and I don't know, I don't know how. So we're going to ask. This is CBZ.
 
-[01:01:53] Ross Mitchell:  
+[01:01:53] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:02:18] Art Bell:  
@@ -955,7 +955,7 @@ Oh yes, sir. Thank you. I'm just enjoying myself. Thank you very much for the op
 [01:59:30] Art Bell:  
 Robert Morning Sky will be right back. I'm Art Bell, and you're listening to the Independent CBC Radio Network. Sorry, I can't resist that. We'll be right back.
 
-[02:00:44] Ross Mitchell:  
+[02:00:44] Ross Mitchell (recording):  
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:01:06] Art Bell:  
@@ -1180,7 +1180,7 @@ Yes,
 [02:18:28] Art Bell:  
 Thank you. Stay right where you are. We'll be right back. This is CBC.
 
-[02:19:10] Ross Mitchell:  
+[02:19:10] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:19:47] Art Bell:  
@@ -1860,7 +1860,7 @@ Yeah, but in blood plasma, I'm sure there's a rather large content of sodium chl
 [02:56:02] Art Bell:  
 Well, I just I I think it's really strange the levitation of biological organisms or nuts or flowers. Have they all got that much salt in them? Diamagnetic material? No, I don't know.
 
-[02:56:59] Ross Mitchell:  
+[02:56:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:57:46] Art Bell:  
