@@ -317,7 +317,7 @@ Sort of. Yeah, you are. I can tell from your voice. You're just telling me the t
 I don't know. It's weird because this thing was. See me as my brother ran across the street to the neighbors, ready to ring the doorbell. I was standing right outside my driver's side door, outside of my car, and I was just standing there, waiting for it to do something. And as I'm doing that, my brother's screaming, get rid of it, get rid of it! You know, my brother was younger at the time.
 
 [00:39:49] Art Bell:  
-Yeah, you seem you. I've got to scoot here because we're at the top of the hour. But it sounds very much to me as though you're absolutely telling the truth. Now, what you saw, what kind of encounter you had, and why it cooperated with your flashing light and followed you-I don't know. Be fun to talk to your brother, though. I'm Art Bell.
+Yeah, you seem you. I've got to scoot here because we're at the top of the hour. But it sounds very much to me as though you're absolutely telling the truth. Now, what you saw, what kind of encounter you had, and why it cooperated with your flashing light and followed you-I don't know. It'd be fun to talk to your brother, though. I'm Art Bell.
 
 Indeed, it would seem so. Hi, everybody. You know, I'm not going to dismiss these shadow person stories. Maybe we ought to get back into it when you get such a massive, uncalled for-that is to say, I didn't stir anything up-kind of response, and it just comes and comes and comes. It means something's going on. Now, some people get fed up with it, kind of like ghost stories. I've heard enough ghost stories. Well, when you get shadow person, shadow person, shadow person again and again and again, means something's happening, and it's you know it's well worth looking into. And if it's increasing, it means something's going on. So, there would be no other program, no other national program that would deal with this sort of thing. And if there's a lot of this going on, hello, something is going on. We'll look into it. I'll try and figure out how to dig deeper.
 
@@ -789,7 +789,7 @@ All right. Well, let's do something for the skeptics, and I get this all the tim
 You know, I would say dump the skepticism. You know, would be the first thing because you know that these beings are extremely telepathic, and they come and they scan the consciousness of the group, and then they determine how low they're going to come, because if people aren't ready for it, if there's a lot of fear and a lot of skepticism and negative energy, they'll just take the high road, and you'll see them up high, but they won't drop down. But if you get a good focused group that has pure intent, open mind, loving heart, and they put the intent out there that they just want to know, they want to know the truth, and these things drop right down in. And you know, the most powerful ones are the kids.
 
 [01:17:44] Art Bell:  
-All right. Well, here's an interest in the first hour. I had a fellow who said he had this what he called a yellow star. He was very anxious, wanted to contact it, so he started flashing his car lights, and this thing approached him as though it knew that it understood, he wanted contact, and so along it came.
+All right. Well, here's an interesting- In the first hour, I had a fellow who said he had this what he called a yellow star. He was very anxious, wanted to contact it, so he started flashing his car lights, and this thing approached him as though it knew that it understood, he wanted contact, and so along it came.
 
 [01:18:04] James Gilliland:  
 And he ran.
@@ -1158,7 +1158,7 @@ Found your show by accident about two weeks ago, and I haven't missed one since.
 Yes.
 
 [02:02:00] Caller 9 (Kent):  
-I was about eight, nine years old. This would have been back in about '77. But we were out in the backyard playing, and I seen what I believe was a UFO. It was like a blue and a red oval lights that were slowly spinning, and it just kind of hovered there, going real slow. And we saw for about 15 minutes or so, and then it just shot up and disappeared. Have you seen anything like that?
+I was about eight, nine years old. This would have been back in about '77. But we were out in the backyard playing, and I seen what I believe was a UFO. It was like a blue and a red oval lights that were slowly spinning, and it just kind of hovered there, going real slow. And we saw it for about 15 minutes or so, and then it just shot up and disappeared. Have you seen anything like that?
 
 [02:02:28] James Gilliland:  
 Ah, pretty much on a regular basis here, we see that quite often.
