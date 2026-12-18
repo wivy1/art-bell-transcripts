@@ -4,7 +4,7 @@
 **Guest:** Jim Sparks  
 **Topics:** Alien Abduction Claims, Time Travel, UFO Sightings  
 
-[00:01:35] Ross Mitchell:  
+[00:01:35] Ross Mitchell (recording):  
 Live from the high desert and the great American Southwest exclusively on SiriusXM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:48] Art Bell:  
