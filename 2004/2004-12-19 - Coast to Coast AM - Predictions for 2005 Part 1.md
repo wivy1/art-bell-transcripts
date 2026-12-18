@@ -2783,7 +2783,7 @@ I'm in Fort Saskatchewan, Alberta.
 Excellent. Welcome to the program.
 
 [02:25:19] Caller 50:  
-Ah, you were just talking about while I'm listening to the radio program here, it's sort of delayed, and I get the second half first, and then the first half.
+Ah, you were just talking about, well, I'm listening to the radio program here, it's sort of delayed, and I get the second half first, and then the first half.
 
 [02:25:27] Art Bell:  
 Right.
