@@ -680,7 +680,7 @@ And you've put one on the vertical axis, and you put an identical oval on the ho
 Wow. Okay.
 
 [00:56:11] Linda Moulton Howe:  
-And exactly that is a symbol in the Luwian Linear C language, a very very unusual Linear C is very rare, and apparently those people were antecedents in Minoan Crete. And you're going to hear a lot more about.
+And exactly that is a symbol in the Luwian Linear C language, a very very unusual Linear C is very rare, and apparently those people were antecedents in Minoan Crete. And you're going to hear a lot more about that.
 
 [00:56:32] Art Bell:  
 Okay, we don't know what it means, do we?
