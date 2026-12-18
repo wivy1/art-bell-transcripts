@@ -467,7 +467,7 @@ No, you can't. No, you absolutely cannot. No, if you know the truth about the be
 Well, the bees are dying.
 
 [00:34:34] Art Bell:  
-You're like a guy, an author who comes on and you know, ask him to talk about what's in his book, and he says, "Well, it's in the book." Don't tell me what it is. What you're like? Tell me what it is. What's the truth about the bees?
+You're like a guy, an author who comes on and you know, I ask him to talk about what's in his book, and he says, "Well, it's in the book." Don't tell me what it is. What you're like? Tell me what it is. What's the truth about the bees?
 
 [00:34:45] Caller 7:  
 Well, the plants are being genetically modified. The trees are being genetically modified, and they're carrying the bacteria of E. coli in the genetics of the trees. You understand what I'm saying?
@@ -701,7 +701,7 @@ Okay. Well, I presume you went on from algae.
 We went on from algae. I mean, we've gone up a step, and we. I decided to work with another lab. I mean, one of the things with our intention experiments is we don't want to just stay with one lab. We've got four or five scientists, you know. But besides Dr. Popp, Gary Schwartz, Dean Radin, Rupert Sheldrake, the biologist, Konstantin, Konstantin Korotkov, the physicist in Russia, and we're going to be using different labs and different targets, so that we, you know, we we get a sense that this is working and it's not just the anomalous results of one lab. But the next thing we started to do was I talked to Dr. Gary Schwartz, and he
 
 [00:59:33] Art Bell:  
-Tell you what, hold that, hold that. We're at the bottom of the hour already. By the way, I was very sorry to hear PEAR at Princeton closed doors, but I guess they did as much as they could do. Lynne McTaggart, hold tight. We're talking this night about intention, maybe one of the most powerful, if not the most powerful, force in the world. Here I am, Lynne McTaggart, all the way from London, England. Her book is The Intention Experiment: Using Your Thoughts to Change Your Life and the World. Maybe that is what can be done with intention, and maybe we better hope so. Her experiment was what did she say, three or four hundred miles away in Germany. I I don't think distance is a factor, but that's an awfully good question one will ask in a moment. Well, all right. Lynne was about to describe the next experiment, but before that, you mentioned three hundred miles. Lynne, is there any indication at all that the number of miles, the distance, makes any difference at all?
+Tell you what, hold that, hold that. We're at the bottom of the hour already. By the way, I was very sorry to hear PEAR at Princeton closed doors, but I guess they did as much as they could do. Lynne McTaggart, hold tight. We're talking this night about intention, maybe one of the most powerful, if not the most powerful, force in the world. Here I am, Lynne McTaggart, all the way from London, England. Her book is The Intention Experiment: Using Your Thoughts to Change Your Life and the World. Maybe that is what can be done with intention, and maybe we better hope so. Her experiment was what did she say, three or four hundred miles away in Germany. I I don't think distance is a factor, but that's an awfully good question one we'll ask in a moment. Well, all right. Lynne was about to describe the next experiment, but before that, you mentioned three hundred miles. Lynne, is there any indication at all that the number of miles, the distance, makes any difference at all?
 
 [01:00:32] Lynne McTaggart:  
 Absolutely not. Absolutely not. That's the interesting thing about some of these experiments so far. Not only does distance not matter; it doesn't matter whether people are the people doing the intention are all sitting in the same room, or whether they're scattered all around, and that's what we're looking at, and we'll be testing in all kinds of ways. But the experiments we've done so far certainly show that.
@@ -1497,7 +1497,7 @@ Hi. I'm sorry. Good evening to you both. My story is kind of complicated. I don'
 What? How did he affect you, or what happened?
 
 [02:21:31] Caller 14 (Josh):  
-Okay, now here's where he affected me. I'm sorry to be so long on this. Like I said, a month ago, my girlfriend is a she's from Ireland and she's pagan very heavily pagan, and she's an air sign. I'm a Scorpio born on November ninth, which is smack dab in middle, and I'm heavily water sign. And I talked to this guy, and he saw me, this friend that had cleansed his house, and he said that he not only saw the warrior in me, which I thought was obvious. You know, I was like, okay, yeah, whatever.
+Okay, now here's where he affected me. I'm sorry to be so long on this. Like I said, a month ago, my girlfriend is a she's from Ireland and she's pagan very heavily pagan, and she's an air sign. I'm a Scorpio born on November ninth, which is smack dab in the middle, and I'm heavily water sign. And I talked to this guy, and he saw me, this friend that had cleansed his house, and he said that he not only saw the warrior in me, which I thought was obvious. You know, I was like, okay, yeah, whatever.
 
 [02:22:05] Art Bell:  
 Okay, we're a real short on time caller, so you're gonna have to get to here.
