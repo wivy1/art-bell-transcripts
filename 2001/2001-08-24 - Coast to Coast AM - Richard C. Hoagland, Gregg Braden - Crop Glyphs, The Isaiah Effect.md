@@ -1097,16 +1097,16 @@ I hear the music, so we can pick it up after.
 That's right, and we'll pick it right up at the message. I'm Art Bell, and from the high desert in the middle of the night, this is Coast to Coast AM.
 
 [01:05:39] Art Bell:  
-Hey, I've got an idea. What if these crop glyphs, crop circles, these apparent answers to what we sent from Arecibo, are us? In other words, we're talking. We've been talking about the collective consciousness, right? What if it's a message from the collective id, from us, actually from inside all of us. I don't know. Just thought I'd toss that one into the mix.
+Hey, I've got an idea. What if these crop glyphs, crop circles, these apparent answers to what we sent from Arecibo, are us? In other words, we're talking... we've been talking about the collective consciousness, right? What if it's a message from the collective id? From us, actually from inside all of us? I don't know. Just thought I'd toss that one into the mix.
 
 [01:06:34] Art Bell:  
-Hey, you know what? At about 2:30 Saturday afternoon tomorrow, today or tomorrow, depending on your time zone, I'm going to do an interview with London Broadcasting Corporation about a ten-minute interview or something, prior to the first and perhaps only running, of the of an entire Coast to Coast AM program, on LBC London Broadcasting. You, if you can find your way to the website, you'd be able to hear that interview and then the broadcast itself. So for the first time, people in London are going to get exposed to this program. Now returning to my little thought, if you read the second item in The Isaiah Effect. The Isaiah Effect is Gregg Braden's new book. He says our DNA directly influences our physical world, through a form of energy that has been previously overlooked. Now, if that would be true, then my little idea might have some merit. In other words, I said, "What if it, in effect, is a message from the collective id produced through the energy emanating from our collective DNA?" Gregg.
+Hey, you know what? At about 2:30 Saturday afternoon, tomorrow... today or tomorrow, depending on your time zone, I'm going to do an interview with London Broadcasting Corporation, about a 10-minute interview or something, prior to the first and perhaps only running of the... of an entire Coast to Coast AM program on LBC, London Broadcasting. You... if you can find your way to the website, you'd be able to hear that interview and then the broadcast itself. So for the first time, people in London are going to get exposed to this program. Now returning to my little thought, if you read the second item in The Isaiah Effect. The Isaiah Effect is Gregg Braden's new book. He says our DNA directly influences our physical world, through a form of energy that has been previously overlooked. Now, if that would be true, then my little idea might have some merit. In other words, I said, "What if it, in effect, is a message from the collective id produced through the energy emanating from our collective DNA?" Gregg.
 
 [01:07:50] Gregg Braden:  
 Well, this is how the synchronicity works, right? You're about two station breaks ahead of me.
 
 [01:07:57] Art Bell:  
-Yeah. Well, sorry about that. It just came to me
+Yeah. Well, I'm sorry about that. It just came to me.
 
 [01:08:00] Gregg Braden:  
 Without even having defined some of the terms. I know we'll get into in just a little while, from the perspective of new physics, of quantum physics, the concept of what we call the quantum hologram, the whole concept of them and us starts to get a little fuzzy, and it becomes more we, because it says although we may be physically in one location, and our off planet family may be somewhere else, that we are all communicating through a matrix or a web of energy. The ancient Hopi called it the web of Spider Grandmother.
