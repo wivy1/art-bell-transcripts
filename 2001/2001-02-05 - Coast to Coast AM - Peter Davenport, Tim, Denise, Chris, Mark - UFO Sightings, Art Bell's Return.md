@@ -1673,7 +1673,7 @@ These sightings are being reported to us all the time. In fact, after the break 
 [02:45:11] Art Bell:  
 All right, hold that thought right there, Peter. We'll be right back to you. There's something I want to get in here, and that is that you are the ones that make possible the reports that you're hearing right now, and you do it by donations. The National UFO Reporting Center in Seattle is a nonprofit Washington organization. If you can make a donation of $10 or $20 to keep them going, it would be very welcome and very much used toward exactly what you're hearing tonight. So, make out a check for $10 or $20, if you would send it to the National UFO Reporting Center, P.O. Box 45623, University Station, Seattle, Washington 98145, and I'll give that to you again. It's the National UFO Reporting Center. That's what you would make the check out to, Post Office Box 45623, University Station, Seattle, Washington 98145. It's your donations that keep all this going, folks. So for me, for Peter, please drop a check in the mail if you're able to. And one other thing, if you have a UFO sighting, a current UFO sighting, there is a hotline number. That's what it's all about, and I'll give it to you. But this is for current sightings. It's area code 206-722-3000. 24 hours a day. Once again, the UFO hotline in Seattle is area code 206-722-3000. Peter Davenport. We'll be right back. I'm Art Bell, and I'll be back because we're a five-hour show again. Stay right where you are. This is Coast to Coast AM.
 
-[02:47:39] Ross Mitchell:  
+[02:47:39] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:48:16] Art Bell:  
@@ -1910,7 +1910,7 @@ We're a lot of them are.
 [03:08:39] Art Bell:  
 We're at a break point. So hold on, stay right there. Peter Davenport from the National UFO Reporting Center in Seattle is my guest. I'm Art Bell, and this, of course, is Coast to Coast AM back to five hours, folks.
 
-[03:08:56] Ross Mitchell:  
+[03:08:56] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [03:10:18] Art Bell:  
