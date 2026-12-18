@@ -1106,11 +1106,11 @@ Well, they started with religious fanatics,
 [01:06:21] Art Bell:  
 And they're
 
-[01:06:21] Unknown Speaker 4:  
-right-not
+[01:06:21] Art Bell:  
+right.
 
 [01:06:22] Richard C. Hoagland:  
-Truly religious people, but fanatic.
+Not truly religious people, but fanatic.
 
 [01:06:24] Art Bell:  
 They're right,
@@ -2494,7 +2494,7 @@ Oh yeah.
 [02:17:29] Art Bell:  
 Yeah. Yeah.
 
-[02:17:29] Unknown Speaker 5:  
+[02:17:29] Unknown Speaker 4:  
 And
 
 [02:17:30] Richard C. Hoagland:  
