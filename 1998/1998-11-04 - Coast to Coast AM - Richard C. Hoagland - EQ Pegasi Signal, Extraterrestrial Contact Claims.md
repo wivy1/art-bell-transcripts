@@ -18,7 +18,7 @@ Let me first read this. It comes from Science and Technology, the BBC News, Brit
 
 Anyway, one more item, and then it's off to Richard C. And you know what the C stands for, Hoagland. You know how our press treats- I've just got to read this again. You know how our press treats stories about ET or anything paranormal, right? They always treat it the same way: swamp gas, time compression, you name it. They're in denial. Well, here is a fact for you. When Orville and Wilbur Wright, a couple of bicycle repairmen, persisted in their efforts to fly machines that were heavier than air, they found themselves flying in the face of dogma. Their first successful flights at Kitty Hawk took place in December of 1903. But in January of 1906, the well-respected Scientific American published an editorial entitled, quote, "The Wright Aeroplane and Its Fabled Performance." Unquote. End quote. Said the editorial, quote, "If such sensational and tremendously important experiments are conducted in a not very remote part of the country on a subject which almost everybody feels is of a most profound interest, is it possible to believe that the enterprising American reporter, who it is well known comes down the chimney when the door is locked in his face, even if he has to scale a skyscraper to do so, would not have ascertained all about them and published it long ago?" End quote. Science, in fact, was ignoring the Wright brothers who had then been making public flights for more than two years. Scientific American hee-hawed at the whole thing and said there's no way this could be going on. No way, not with our American press, not in America. Come on, they'd have dug this up. It would have been front page headlines a long, you know, long ago. But in fact, it had been going on for two years. Just something to ponder.
 
-Now, a one-time consultant to Walter Cronkite and NASA, where he is now much revered, and a sort of a general science reporter for one who has won awards, has won a very prestigious award. As a matter of fact, the Angstrom. Here is Richard C. Hoagland. Richard, hi.
+Now, a one-time consultant to Walter Cronkite and NASA, where he is now much revered, and a sort of a general science reporter for us, one who has won awards, has won a very prestigious award. As a matter of fact, the Angstrom. Here is Richard C. Hoagland. Richard, hi.
 
 [00:09:55] Richard C. Hoagland:  
 Good morning, Art.
@@ -498,7 +498,7 @@ I understand the French also have a site up now. I sent this to you earlier.
 Yes, and I have gone into it, and it's all in French. It's all in French. I have sent it to one of our French experts, French, and I will get a read probably by tomorrow on what it really says. It looks to me like a compilation of the various stories.
 
 [00:32:46] Art Bell:  
-It may be. What we ought to do, Keith, if you're out there, and would you put this French site up? Because there's plenty people in my audience that speak French, so we can at least perhaps get a- you know, get some feedback on this. So Keith, if you would put that French site up, even though it's all in French, somebody will go over there and translate for us.
+It may be. What we ought to do, Keith, if you're out there, and would you put this French site up? Because there's plenty of people in my audience that speak French, so we can at least perhaps get a- you know, get some feedback on this. So Keith, if you would put that French site up, even though it's all in French, somebody will go over there and translate for us.
 
 [00:33:08] Richard C. Hoagland:  
 The thing we have to keep in mind, Art, is that a couple of months ago, you know, we were given a heads-up by sources that I know that have given us good information, corroborative information from the agencies that there was an imminent arrival of something and a landing. All right,
@@ -724,10 +724,10 @@ At an unlikely candidate.
 Oh, incredibly unlikely. I mean, it's kind of like the last place to look. It reminds me of that old joke about the drunk losing his car keys.
 
 [00:48:48] Art Bell:  
-It is true that Seth did say it was an unlikely candidate. So you're right. Why did he look?
+It is true that Seth did say it was an unlikely candidate. So you're right. Why did he look at it?
 
 [00:48:53] Richard C. Hoagland:  
-Given you've got limited time on the most extraordinary telescope in the world, and time is money, and time is time. Why would you look where there's no hope of finding it?
+Well, given you've got limited time on the most extraordinary telescope in the world, and time is money, and time is time. Why would you look where there's no hope of finding it?
 
 [00:49:00] Art Bell:  
 That's very good point, Richard.
@@ -2112,7 +2112,7 @@ Yes.
 And the pattern is fulfilled if you stand north of Phoenix on this- noon at- on December 7th.
 
 [02:11:13] Art Bell:  
-All right, we'll be right back. Hold-
+All right, we'll be right back. Hold on, everybody.
 
 [02:11:54] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the USA. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wild Card Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
@@ -2232,7 +2232,7 @@ And at the same time, the Australian facility, the ATCA, all six of their 22-met
 All of a sudden, that's right. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [02:24:11] Caller 14 (Wanda):  
-Good morning. This is Wanda, North Carolina.
+Good morning. This is Wanda in North Carolina.
 
 [02:24:13] Art Bell:  
 Hello, Wanda.
