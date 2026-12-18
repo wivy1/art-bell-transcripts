@@ -2015,7 +2015,7 @@ Well, that's certainly something to think about. And if that veil was ever remov
 [01:25:57] Ross Mitchell (recording):  
 Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.
 
-[01:26:49] Unknown Speaker 1:  
+[01:26:49] It's a Beautiful Day (recording):  
 Across the long black road to the darkened sky in its
 
 [01:27:28] Ross Mitchell (recording):  
