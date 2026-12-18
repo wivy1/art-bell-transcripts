@@ -547,10 +547,10 @@ So was was Ronald Reagan way too divisive for you? Oh,
 Comparing Ronald Reagan.
 
 [01:16:41] Art Bell:  
-No, no, no. I just asked, was Ronald Reagan too divisive for you? No,
+No, no, no. I just asked, was Ronald Reagan too divisive for you?
 
 [01:16:44] Caller 2 (Charlie Liberal):  
-Ronald Ronald Reagan. I think was. I put him in as being a conservative Republican, maybe very conservative, but nowhere near the extreme. But here's here's the thing. You've got all these nuts calling in saying, well, the liberals, the liberals are going to go after a Pat Buchanan. And actually, I just got through watching TV, and you know who you know who the people who are going after Pat Buchanan are.
+No, Ronald Ronald Reagan. I think was. I put him in as being a conservative Republican, maybe very conservative, but nowhere near the extreme. But here's here's the thing. You've got all these nuts calling in saying, well, the liberals, the liberals are going to go after a Pat Buchanan. And actually, I just got through watching TV, and you know who you know who the people who are going after Pat Buchanan are.
 
 [01:17:05] Art Bell:  
 Who?
