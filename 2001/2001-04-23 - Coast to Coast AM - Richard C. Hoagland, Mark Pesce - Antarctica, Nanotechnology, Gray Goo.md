@@ -2549,7 +2549,7 @@ Great show this evening or this morning, I should say.
 Yes, it is morning.
 
 [03:11:33] Caller 10:  
-A few questions. One for you. Have you ever considered a weekly television show, say like on Sci Fi Channel or something?
+A few questions. One for you: Have you ever considered a weekly television show, say, like on Sci Fi Channel or something?
 
 [03:11:40] Art Bell:  
 I've been offered that by the Sci Fi Channel and about a million others, and I've turned every one of them down. I'm not going to do TV.
@@ -2624,7 +2624,7 @@ Yes.
 Yes, yes, yes. Your turn. Where are you, sir?
 
 [03:18:26] Caller 12:  
-Bluefield, West Virginia. Okay. They don't carry your last hour, so I'm going to have to ask if you don't mind, after I ask my second question, if you can keep them on. It'll be a short answer, I'm sure. The first one, both of you can give me your opinion on. Have you read The Cat's Cradle by Kurt Vonnegut?
+Bluefield, West Virginia. Okay. They don't carry your last hour, so I'm going to have to ask if you don't mind, after I ask my second question, if you can keep them on. It'll be a short answer, I'm sure. The first one, both of you can give me your opinion on. Have you read the *Cat's Cradle* by Kurt Vonnegut?
 
 [03:18:45] Mark Pesce:  
 Oh, absolutely.
