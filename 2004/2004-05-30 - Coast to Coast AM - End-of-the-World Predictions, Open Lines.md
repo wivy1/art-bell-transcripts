@@ -250,7 +250,7 @@ Gotcha. All right. So we're asking tonight, you folks, how you think the world w
 Sign up for StreamLink at `www.coasttocoastam.com`, and you can hear tonight's show over and over and over. To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:09] Art Bell:  
-We're saved. Grow lights on the moon. You gotta see this photograph. I couldn't resist, so it's up on my webcam pic right now. `coasttocoastam.com`, and then upper left-hand side, you'll see Art's webcam. Click on that. What a precious picture! Once again, how do you think the world will end? We have presented you with so many scenarios here on Coast to Coast AM that surely one of them you most like. International line, you're on the air. Hi.
+We're saved. Grow lights on the moon. You gotta see this photograph. I couldn't resist, so it's up on my webcam pic right now. `coasttocoastam.com`, and then the upper left-hand side, you'll see Art's webcam. Click on that. What a precious picture! Once again, how do you think the world will end? We have presented you with so many scenarios here on Coast to Coast AM that surely one of them you must like. International line, you're on the air. Hi.
 
 [00:23:52] Caller 4 (Paul):  
 Hi, Art. Good evening. How's your back doing?
@@ -2005,7 +2005,7 @@ We can't do a damn thing.
 Nothing.
 
 [01:44:42] Caller 28:  
-Exactly. Except for you know, if you're the religious persuasion, you probably should have done something already about that. But that's just sort of my point. You know, we're putting so much energy into things that we really can't control, and I just hope that you know we're not really getting down about it because nothing you can do about it. So just enjoy life.
+Exactly. Except for you know, if you're the religious persuasion, you probably should have done something already about that. But that's just sort of my point. You know, we're putting so much energy into things that we really can't control, and I just hope that you know we're not really getting down about it because there's nothing you can do about it. So just enjoy life.
 
 [01:45:00] Art Bell:  
 Well, that's right. Everybody here is happy about it. They're suggesting we enjoy life right up until the rock boom smashes into the planet, destroys continents, pushes people.
@@ -2434,7 +2434,7 @@ That's right.
 Yeah.
 
 [01:59:54] Caller 32:  
-And it kind of leaves you with just a wow feeling. It was one of those movies that I think I would have to pay to go back and see a second time.
+And it kind of leaves you with just a wow, a wow feeling. It was one of those movies that I think I would have to pay to go back and see a second time.
 
 [02:00:04] Art Bell:  
 Yeah. Well, thank you. It's exciting that it is doing so well, and above all, I hope it. You know, I really hope it starts people thinking about our environment.
