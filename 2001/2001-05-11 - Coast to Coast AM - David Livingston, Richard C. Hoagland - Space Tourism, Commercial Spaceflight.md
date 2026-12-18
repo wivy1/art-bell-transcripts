@@ -1835,7 +1835,7 @@ And you have basically a car with fins and its rockets and its own propulsion sy
 Of course.
 
 [02:41:42] Richard C. Hoagland:  
-And remember the ship and it goes down the valley and up the and then it flies off the end of the railroad track.
+And remember the ship and it goes down the valley and up the sled and then it flies off the end of the railroad track.
 
 [02:41:48] Art Bell:  
 Yes.
