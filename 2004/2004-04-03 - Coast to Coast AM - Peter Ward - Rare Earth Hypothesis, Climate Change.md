@@ -1934,7 +1934,7 @@ Why is there no doubt in your mind?
 [02:48:12] Caller 18 (John):  
 Just a small percentage of the body of evidence out there would convince any jury in the world. I mean, just one of your former guests has collected documents that are freedom of.
 
-[02:48:23] Ross Mitchell:  
+[02:48:23] Ross Mitchell (recording):  
 West of the Rockies. Call toll free 1-800-618-8255.
 
 [02:48:29] Caller 18 (John):  
