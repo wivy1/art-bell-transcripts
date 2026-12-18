@@ -23,7 +23,7 @@ Let me try it. Hold on.
 You see what I'm saying, though, right?
 
 [00:10:34] KE7BBX (recording):  
-Yeah, it should follow me up. In other words, if I move up the band and then depress my key, I should hear kind of sound like Donald Duck, and then it should catch up with me, right?
+Yeah, it should follow me up. In other words, if I move up the band and then depress my key, I should hear it kind of sound like Donald Duck, and then it should catch up with me, right?
 
 [00:10:45] Second ham (recording):  
 Yeah, you should be able to sweep up the dial. You know, not very far, but far enough. Should just follow you up there. Should be an exact mirror image of what you do.
@@ -68,7 +68,7 @@ Yes.
 The structure there. If you get a chance, ask Sylvia Browne or Ed Dames, but my spiritual teacher says there's a civilization under there, and be real curious to see what they have to say about it.
 
 [00:24:53] Art Bell:  
-Well, all right. As a matter of fact, that would be just an absolutely wonderful assignment for Ed Dames and/or Sylvia, wouldn't it? I would love to know what's there. If anything, I would love to know if the rumors are true. It is a mysterious place, the Antarctic, very, very mysterious. And so, I don't know how you follow up on this kind of thing. I mean, it is so remote that we have to go on the word of those who have been there or who are there. Speaking of radio, I have talked to people down there, but I would love to go. I have this hankering to go to the Antarctic. My wife thinks I'm out of my mind, but I would love to do it, just to step on the continent. And I understand that a lot of people are doing that, by the way. Vacationers are going down and doing exactly that, sort of the edge of the continent. Anyway, east of the Rockies, you're on the air. Hi.
+Well, all right. As a matter of fact, that would be just an absolutely wonderful assignment for Ed Dames and/or Sylvia, wouldn't it? I would love to know what's there, if anything. I would love to know if the rumors are true. It is a mysterious place, the Antarctic, very, very mysterious. And so, I don't know how you follow up on this kind of thing. I mean, it is so remote that we have to go on the word of those who have been there or who are there. Speaking of radio, I have talked to people down there, but I would love to go. I have this hankering to go to the Antarctic. My wife thinks I'm out of my mind, but I would love to do it, just to step on the continent. And I understand that a lot of people are doing that, by the way. Vacationers are going down and doing exactly that, sort of the edge of the continent. Anyway, east of the Rockies, you're on the air. Hi.
 
 [00:25:49] Caller 2:  
 Hi, Arthur. I'd like to discuss space travel, time travel, and the speed of light.
@@ -995,7 +995,7 @@ And you know, I hear all kinds of things. One of the things I've done is an offs
 Right.
 
 [01:21:12] Roger Leir:  
-And '47 has absolutely nothing to do with Roswell. It just happened to be that the books that I was using were printed in 1947, and the next set of statistics wasn't available till '87. And these are worldwide, and we found, give you an example, things like when the child raises their head, when they can climb stairs, when they can stand, when they can talk, simple sentences. We found overall those statistics have been accelerated by 16, that's one-six, to 80 percent, and it don't make any difference whether it's in China or Israel or Russia or the U.S. or Brazil. And speaking of Brazil, there's a lot of stuff.
+And '47 has absolutely nothing to do with Roswell. It just happened to be that the books that I was using were printed in 1947, and the next set of statistics wasn't available till '87. And these are worldwide, and we found, I'll give you an example, things like when the child raises their head, when they can climb stairs, when they can stand, when they can talk, simple sentences. We found overall those statistics have been accelerated by 16, that's one-six, to 80 percent, and it don't make any difference whether it's in China or Israel or Russia or the U.S. or Brazil. And speaking of Brazil, there's a lot of stuff.
 
 [01:21:57] Art Bell:  
 Yeah, we're going to get Brazil, but are you're suggesting that we've got a brighter bunch on our hands?
