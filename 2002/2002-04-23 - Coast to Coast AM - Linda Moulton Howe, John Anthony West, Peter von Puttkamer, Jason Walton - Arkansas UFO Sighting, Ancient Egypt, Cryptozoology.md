@@ -402,7 +402,7 @@ This is Coast to Coast AM with Art Bell.
 [00:29:34] Art Bell:  
 By the way, those who missed Hal Lindsey last night, not to worry, he's rescheduled for this coming Monday.
 
-Right now, Linda Moulton Howe and John Anthony West are here. Do you suppose they've been watching us since we've been here? That could be. If the Egyptians knew of something, and of course you take that and mix it up with what Linda just saw, millions of others. I'm getting fast blasted about a lot of people have seen what Linda's so she might want to give out her email address to communicate with the other contactees. Well, that's a little bit of a stretch, but it's a kind of contact, isn't it? All of that coming right up. Stay right there. Wanna take a ride? You've already said that. Instead, let's do this. Stay right there.
+Right now, Linda Moulton Howe and John Anthony West are here. Do you suppose they've been watching us since we've been here? That could be. If the Egyptians knew of something, and of course you take that and mix it up with what Linda just saw and millions of others. I'm getting fast blasted about a lot of people have seen what Linda's so she might want to give out her email address to communicate with the other contactees. Well, that's a little bit of a stretch, but it's a kind of contact, isn't it? All of that coming right up. Stay right there. Wanna take a ride? You've already said that. Instead, let's do this. Stay right there.
 
 It's just what the doctor ordered. Well, all right, very quickly, I'm getting inundated, Linda with a fast blast from people who have seen exactly what your group just described. You better give out an email address. There's going to be a lot of confirmations for you from the audience.
 
