@@ -1351,7 +1351,7 @@ All right. Thank you very much. Maybe what happened is, you just sort of crossed
 
 We'll be back. There'll be more. This is Ghost to Ghost AM.
 
-[01:39:45] Ross Mitchell:  
+[01:39:45] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:40:17] Art Bell:  
