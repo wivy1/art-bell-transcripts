@@ -23,7 +23,7 @@ Hello, Sean.
 I appreciate it. I'm a mafia don now. I guess. Ah. I'd like to thank you for being on the show. It's a great honor that you accepted my offer, which you couldn't refuse.
 
 [00:12:49] Art Bell:  
-You're very welcome, and you'll find reason to do us a favor sometime in the future. You do it a lot better than I do, actually. Yeah, good to have you, Sean.
+You're very welcome, and you'll find a reason to do us a favor sometime in the future. You do it a lot better than I do, actually. Yeah, good to have you, Sean.
 
 [00:12:59] Sean David Morton:  
 Thank you, thank you. It's just it's so nice to be back. So I've got friends out there who are getting in trouble asking questions.
@@ -170,7 +170,7 @@ It's right between. It's right in the Bahamas, right between Cuba and Bimini. I'
 One of the things that Zelitsky said, Sean, was that they had several obvious large pyramid structures.
 
 [00:32:22] Sean David Morton:  
-Ah, well, the pyramid that's been seen, and this is like, for example, the reports of a gentleman named Ron Brown who claims that he has the crystal that he was diving and actually comes out of this pyramid. Let me give you an interesting theory. An interesting theory may be, and this directly links into the Bermuda Triangle, may explain some of the disappearances in the Bermuda Triangle, may explain the fact that in a lot of the research on the Bermuda Triangle that was done by people like by Alan Landsburg, who did the In Search of TV series, people seem to come. There's literally a wrinkle in time, space, in that entire area, and objects have literally fallen into that wrinkle, vanished for a few days, and then literally in the same space.
+Ah, well, the pyramid that's been seen, and this is like, for example, the reports of a gentleman named Ron Brown who claims that he has the crystal that he was diving and actually comes out of this pyramid. Let me give you an interesting theory. An interesting theory may be, and this directly links into the Bermuda Triangle, may explain some of the disappearances in the Bermuda Triangle, may explain the fact that in a lot of the research on the Bermuda Triangle that was done by people like by Alan Landsburg, who did the In Search of TV series, people seem to come. There's literally a wrinkle in time, space, in that entire area, and objects have literally fallen into that wrinkle, vanished for a few days, and then reappeared literally in the same space.
 
 [00:33:01] Art Bell:  
 I believe there is a similar area in the Pacific somewhere, just about opposite the Bermuda Triangle.
@@ -479,7 +479,7 @@ Oh, I'm sure it's coming. I mean, you know, I went to the Super Bowl this year, 
 And what's the possible purpose behind that?
 
 [01:31:04] Art Bell:  
-What could it be? To find terrorists? Well, it fits right in. I don't know. Listen, we're so short on time. We've got so much to cover. You know, I wrote a book with Whitley Strieber called Coming Superstorm. Now, there's a lot going on with this book, but there's a lot going on with the weather, and what we wrote then is now coming true. Even our nation's best meteorologist are beginning to say yes. There's a rapid climate change underway now, and that it's been going on for perhaps six years now. They're just continent onto it right now, but most of them are saying yes, it's underway, and they don't know how far it's going to go, but it's really cooking along right now, and the climate is definitely changing. What do you see ahead?
+What could it be? To find terrorists? Well, it fits right in. I don't know. Listen, we're so short on time. We've got so much to cover. You know, I wrote a book with Whitley Strieber called Coming Superstorm. Now, there's a lot going on with this book, but there's a lot going on with the weather, and what we wrote then is now coming true. Even our nation's best meteorologists are beginning to say yes. There's a rapid climate change underway now, and that it's been going on for perhaps six years now. They're just continent onto it right now, but most of them are saying yes, it's underway, and they don't know how far it's going to go, but it's really cooking along right now, and the climate is definitely changing. What do you see ahead?
 
 [01:31:54] Sean David Morton:  
 Well, the biggest change that I see this is all leading us up to 2012, and the 2012 date over and over and over again, even though it was a date that is marked by the Great Pyramid of Giza
@@ -599,7 +599,7 @@ And of course, and as this swings back and forth, it's going to affect the food 
 Well, that's right. I mean, we feed ourselves and we feed the world.
 
 [01:44:40] Sean David Morton:  
-Right. And you know, and I think, and this also goes back to investments again. The one thing that people are really looking for is that whole food stores, and used to be called Mrs. Gooch's, but Whole Foods and natural health food stores are going to proliferate because people are just rejecting out of hand the I think corporate grab to control the food supply using genetically engineered foods through Monsanto, who is they don't even call themselves Monsanto anymore. They got so much heat for their genetic engineering, they actually changed their name to Pharmacia or Pharma CIA, and some people call it literally changing their names to dodge the protest over all these genetically engineered foods.
+Right. And you know, and I think, and this also goes back to investments again. The one thing that people are really looking for is that whole food stores, and it used to be called Mrs. Gooch's, but Whole Foods and natural health food stores are going to proliferate because people are just rejecting out of hand the I think corporate grab to control the food supply using genetically engineered foods through Monsanto, who is they don't even call themselves Monsanto anymore. They got so much heat for their genetic engineering, they actually changed their name to Pharmacia or Pharma CIA, and some people call it literally changing their names to dodge the protest over all these genetically engineered foods.
 
 [01:45:25] Art Bell:  
 We may need them the way it's going.
