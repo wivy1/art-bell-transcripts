@@ -4,7 +4,7 @@
 **Guests:** Richard C. Hoagland, Harvey Ruvin, Sylvia Browne  
 **Topics:** Miami Circle, Psychic Abilities, Afterlife  
 
-[00:00:29] Unknown Speaker 1:  
+[00:00:29] KOMO Station ID:  
 This is KOMO. KOMO. KOMO. News Talk 1000.
 
 [00:00:33] Barbara Starr:  
@@ -280,7 +280,7 @@ So if you want to fax the Teamsters-
 [00:23:16] Art Bell:  
 8722\. All right, very, very good, Richard. Hold on the line with me for a moment, if you would please, and we're going to take a break here at the bottom of the hour. Come back and do about a half hour of open lines, and then Sylvia Browne, who I think is certainly the nation's leading, if not the world's leading, female psychic, and maybe the world's leading psychic. I don't know, but I know she's up in a rare class all by herself. She'll be here at the top of the hour, and I know many of you are looking forward to that. In the meantime, I'm Art Bell, and this is Coast to Coast AM.
 
-[00:27:32] Unknown Speaker 1:  
+[00:27:32] KOMO Station ID:  
 This is KOMO. KOMO. KOMO. News Talk 1000.
 
 [00:28:35] Jeff French:  
@@ -1571,7 +1571,7 @@ Two great emotions can't occupy the mind at the same time. If you have fear, you
 [02:20:49] Art Bell:  
 All right, good. Hold it right there. We'll be right back. We are at the half hour point. Sylvia Browne is my guest. If you wanted to know about Sylvia Browne tonight, you're finding out. I'm Art Bell. This is Coast to Coast AM.
 
-[02:21:04] Unknown Speaker 1:  
+[02:21:04] KOMO Station ID:  
 KOMO News Talk 1000.
 
 [02:25:37] Tom Daniel:  
