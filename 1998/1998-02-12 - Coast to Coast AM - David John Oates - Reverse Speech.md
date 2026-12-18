@@ -2161,13 +2161,13 @@ Yeah. Right. This is just incredible stuff. And actually, well, looking we're lo
 [01:59:37] Client (recording):  
 Don't laugh, but when you said that word, it reminded me of my first business.
 
-[01:59:40] David John Oates:  
+[01:59:40] David John Oates (recording):  
 Oh, really?
 
 [01:59:41] Client (recording):  
 I was about nine years old.
 
-[01:59:44] David John Oates:  
+[01:59:44] David John Oates (recording):  
 Doing what?
 
 [01:59:45] Client (recording):  
@@ -2197,7 +2197,7 @@ Oh really? It was wrong. It's reversal.
 [02:00:27] Client (recording):  
 I was about nine years old.
 
-[02:00:29] David John Oates:  
+[02:00:29] David John Oates (recording):  
 Doing what?
 
 [02:00:31] Client (recording):  
