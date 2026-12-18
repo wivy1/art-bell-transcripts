@@ -2122,25 +2122,25 @@ Yes sir. Well, I was wanting to talk to you and maybe let your listeners know a 
 Oh, okay.
 
 [02:14:56] Caller 33:  
-Yeah. Earlier, a lot of people may have missed it. They may have seen it. The moon occulted or passed in front of Saturn. It was earlier in the evening. This is going to happen again if those people get out there and if they don't already have a telescope from Hardin Optical, they get one for Christmas, December 28th. It will happen again.
+Yeah. Earlier, a lot of people may have missed it. They may have seen it. The Moon occulted, or passed in front of, Saturn. It was earlier in the evening. This is going to happen again. If those people get out there and if they don't already have a telescope from Hardin Optical, they get one for Christmas... December 28th, it will happen again.
 
 [02:15:13] Art Bell:  
 Oh, now that is fortunate timing. I mean, if one were to find a telescope under their Christmas tree, or perhaps in the case of the Hardin scope, supporting the Christmas tree, they would have three days later a rare opportunity, wouldn't they?
 
 [02:15:27] Caller 33:  
-Oh yes, and the moon won't quite be full, so Saturn will slip behind the moon rings first, and you watch it in a telescope. It's a spectacular sight because the rings just slowly disappear, then the planet, then the rest of the rings.
+Oh yes, and the Moon won't quite be full, so Saturn will slip behind the Moon, rings first. And you watch it in a telescope. It's a spectacular sight because the rings just slowly disappear, then the planet, then the rest of the rings.
 
 [02:15:44] Art Bell:  
 Yes,
 
 [02:15:45] Caller 33:  
-December 14th, of course. The night of the 13th, 14th is the Geminid meteor shower, which they're known for their fireballs. Not that many, you know, maybe thirty-five, forty. If you're out in a real dark area.
+December 14th, of course, the night of the 13th, 14th, is the Geminid meteor shower, which they're known for their fireballs. Not that many, you know, maybe 35, 40 if you're out in a real dark area.
 
 [02:15:56] Art Bell:  
 Yeah, but fireballs are really cool.
 
 [02:15:59] Caller 33:  
-Oh, they are. They are. And then on the evening, or towards sunset of the 14th, your listeners on the east coast is going to see a partial solar eclipse as the sun sets. Of course, the sun will be higher as you get west, but there will be a partial solar eclipse. Depending how far north you live, it'll be better further south. The listeners are
+Oh, they are. They are. And then on the evening, or towards sunset of the 14th, your listeners on the East Coast are going to see a partial solar eclipse as the sun sets. Of course, the sun will be higher as you get west, but there will be a partial solar eclipse. Depending on how far north you live, it'll be better the further south the listeners are.
 
 [02:16:23] Art Bell:  
 Up to about what percent? Do you know?
@@ -2167,10 +2167,10 @@ I'll tell you what I've always noticed about solar eclipses. You would think par
 Yes,
 
 [02:17:11] Art Bell:  
-That's the way. Only way I can describe it. Like it's not like sunset. It's like the air gets thin. It's really it's weird.
+That's the only way I can describe it. Like, it's not like sunset. It's like the air gets thin. It's really... it's weird.
 
 [02:17:18] Caller 33:  
-You will notice it if a person who's used to being out in the sunlight will notice that. Just like I think it's on well December 30th. Two weeks later, we're going to have a lunar eclipse, but it'll be what they call a penumbral, which means that the Earth is only going to be, the Moon is only going to be in the partial shadow of the Earth, and people who's not used to looking at the Moon will never notice it. It just dims a little.
+You will notice it if a person who's used to being out in the sunlight will notice that. Just like, I think it's on... well, December 30th, two weeks later, we're going to have a lunar eclipse, but it'll be what they call a penumbral, which means that the Earth is only going to be, the Moon is only going to be in the partial shadow of the Earth, and people who's not used to looking at the Moon will never notice it. It just dims a little.
 
 [02:17:43] Art Bell:  
 Did you hear about NASA's plan to move Earth?
