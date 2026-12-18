@@ -221,7 +221,7 @@ John Rhodes is a gentleman of about thirty-four years of age. When I was younger
 That's right.
 
 [00:22:18] John Rhodes:  
-And I had the opportunity as a child to live a lot of different places overseas, including Vietnam, as when I was six, seven, and eight, and over in the Middle East in Beirut, Lebanon. And then I came back to the United States. Here, of course, completed my education, and it wasn't until about five or six years ago I started getting interested in what was going on as far as the UFO field and unexplained phenomenon. Because I felt that there was just something that wasn't right as far as the reality in which we were living.
+And I had the opportunity as a child to live a lot of different places overseas, including Vietnam, as when I was six, seven, and eight, and over in the Middle East in Beirut, Lebanon. And then I came back to the United States. Here, of course, completed my education, and it wasn't until about five or six years ago I started getting interested in what was going on as far as the UFO field and unexplained phenomena. Because I felt that there was just something that wasn't right as far as the reality in which we were living.
 
 [00:22:55] Art Bell:  
 Well, you heard me say, I'm sure, a little while ago, I've had a lot of guest information lately from people who have been studying for some time the possibility that a civilization existed here on Earth long before we ever did, and that though there are artifacts, they are few, and most of the evidence of their existence has been erased. Does that fit in with what you believe?
@@ -746,7 +746,7 @@ Yes.
 [01:04:42] John Rhodes:  
 The Draco, and then the non-winged. One of the greatest winged reptilian religious symbols there has ever been, or deities, is that of Quetzalcoatl, and he was a very benevolent being that lived down in the Yucatán area and Mexico. 
 
-And you're going to love this. This has got to do with a lot of my research. I know you're just probably going to jump off your seat, but revelations. When I talk about revelations, it means to reveal what was once hidden.
+And you're going to love this. This has got to do with a lot of my research. I know you're just probably going to jump off your seat, but revelations. When they talk about revelations, it means to reveal what was once hidden.
 
 [01:05:10] Art Bell:  
 Yes.
