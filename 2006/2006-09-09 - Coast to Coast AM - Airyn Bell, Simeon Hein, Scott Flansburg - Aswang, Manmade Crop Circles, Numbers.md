@@ -1159,7 +1159,7 @@ I did indeed.
 Can I just throw something at you about that?
 
 [02:03:37] Art Bell:  
-Yeah, you may. Yes.
+Yeah, you may. Yes. Go ahead.
 
 [02:03:38] Scott Flansburg:  
 Well, just from a mathematical perspective or Christian perspective combined, whatever you want to call it, but predestination is a tough subject, and I'm not going to go too down that road because I know it's very controversial. But there's difference, I believe, between predestination and what is called prophecy. Prophecy doesn't mean a prediction. Prophecy is a fulfillment of something written down, and I really think that if there is a creator, that this creator would live outside of time, and humans have a time span, and just because the creator would know from the beginning to the end of that story doesn't mean that he predetermined it. He just or the creator just laid it out for us to sort of show us, I mean, it's a wake-up call. And if you do the math, the statistics of the prophecies that have been fulfilled in the Bible are mind-boggling. And there's not one that hasn't that failed. Not one.
