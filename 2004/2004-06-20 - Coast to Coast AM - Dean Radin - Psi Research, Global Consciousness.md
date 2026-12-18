@@ -1915,7 +1915,7 @@ And the statistics are pretty strong. At this point, it's about one in a thousan
 [02:08:25] Art Bell:  
 It's pretty good. Oh, that's no, that's very good. All right, Dean, hold tight. Dean Radin is my guest. You're going to want to check out his book. I just know it. It's called The Conscious Universe. Amazon.com, of course, and through our website and his website connected to ours. Dean Radin, Ph.D., my guest, and I'm Art Bell. This is Coast to Coast AM.
 
-[02:09:44] Ross Mitchell:  
+[02:09:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:04] Art Bell:  
