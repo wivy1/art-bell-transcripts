@@ -909,7 +909,7 @@ Well, in in the WalMart Colonial Heights, and all the time I see empty shopping 
 All right. So in other words, you're telling me you saw the exact exact same sequence occur twice.
 
 [01:22:34] Caller 5:  
-Exactly, and at first I thought that's strange. Then I really thought about it and thought, even if it was the same person walking out and then walking back in, why would they do that? And why would have seen them go out? Because unless they walked all the way up.
+Exactly, and at first I thought that's strange. Then I really thought about it and thought, even if it was the same person walking out and then walking back in, why would they do that? And why, I would have seen them go out. Because unless they walked all the way up.
 
 [01:22:48] Art Bell:  
 And you're telling me you saw like the stretch everything the same.
@@ -957,7 +957,7 @@ Hello. Hello. Oh hi. I'm calling from the high desert. I listen to KFI in Los An
 Oh, the mighty 640.
 
 [01:25:32] Caller 6:  
-Yeah, and I wanted to say, with reference to a previous caller and your comment, also, you don't need a machine, Art. And if you could fly, why would you want to use an airplane? In Tom Brown's books, and he has two series: the Nature Skill series and an autobiographical series. And he was taught by Stalking Wolf, a Lipan Apache who had been raised in the traditional way, completely isolated from white men. And this man was very gifted from youth; he was recognized as having wonderful gifts, and he was trained as a shaman and a scout. And Tom was trained by Stalking Wolf, a fulfillment of one of Stalking Wolf's visions. And for ten years, Tom and Stalking Wolf and Stalking Wolf's grandson spent every moment they could in the Pineys of New Jersey.
+Yeah, and I wanted to say, with reference to a previous caller and your comment, also, you don't need a machine, Art. And if you could fly, why would you want to use an airplane? In Tom Brown's books, and he has two series: the Nature Skills series and an autobiographical series. And he was taught by Stalking Wolf, a Lipan Apache who had been raised in the traditional way, completely isolated from white men. And this man was very gifted from youth; he was recognized as having wonderful gifts, and he was trained as a shaman and a scout. And Tom was trained by Stalking Wolf, a fulfillment of one of Stalking Wolf's visions. And for ten years, Tom and Stalking Wolf and Stalking Wolf's grandson spent every moment they could in the Pineys of New Jersey.
 
 [01:26:20] Art Bell:  
 You know, though.
@@ -1750,7 +1750,7 @@ Hello.
 Yes, hello.
 
 [02:05:42] Caller 16 (Debra):  
-Oh, hi! My goodness, thank you. This is Debra in Camp Washington.
+Oh, hi! My goodness, thank you. This is Debra in Kent, Washington.
 
 [02:05:46] Art Bell:  
 Yes.
