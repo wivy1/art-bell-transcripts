@@ -1082,7 +1082,7 @@ And the surface would be billions of years old, but it's an active surface, whic
 [01:14:00] Art Bell:  
 Yes, sir. This geology. A B C, just like that. You get what's the source of the heat, and I guess you could guess radiation possibly, or I really don't know. But
 
-[01:14:11] John Dvorak:  
+[01:14:11] Art Bell:  
 Everything which we would put in will not work.
 
 [01:14:16] Art Bell:  
