@@ -101,7 +101,7 @@ Yes.
 Arthur wrote this prophetic piece, nonfiction, projecting that someday huge, super tall communications towers would be built, towers in quotes, that they would be satellites orbiting 22,300 miles above the Earth. That at that altitude, they would orbit the Earth in the same period of time 24 hours, that the Earth would rotate underneath them.
 
 [00:10:43] Art Bell:  
-Meaning that they would be with relative to Earth stationary.
+Meaning that they would be, relative to Earth, stationary.
 
 [00:10:47] Richard C. Hoagland:  
 Stationary. That's right. And three such satellites, he envisioned space stations like a von Braun space station, not little electronic you know doodads that are up there now. Yes. But three could cover the globe.
