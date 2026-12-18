@@ -1795,7 +1795,7 @@ Okay, thank you.
 [02:00:14] Art Bell:  
 Thank you very much for the call. Ed, Hold on, we're at the top of another hour with one more to go. My guest is Major Ed Dames, PSI TECH's Major Ed Dames. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:01:14] Ross Mitchell:  
+[02:01:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:01:54] Art Bell:  
