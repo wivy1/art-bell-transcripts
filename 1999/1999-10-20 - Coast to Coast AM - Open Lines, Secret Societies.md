@@ -23,7 +23,7 @@ Somebody sent me the history of masonry, otherwise known as the doctors who wear
 Take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:20:55] Art Bell:  
-Good morning, everybody. It's basically open lines on the toll free line. That's how we're going to operate tonight for a little while. The first time caller line is reserved away for anybody in a secret society ready to blab. Now, yes, there are going to be a lot of strange people that are going to come along, and you're going to hear some strange stories that may in fact not be at all believable. But you've got to bear in mind that if you don't listen before this night is over, you may miss the real thing. Me too. All warm and fuzzy about doing this show. I bet they'll rip me off the air. Anyway, secret societies, and then on the wild card line. Let me first say, secret society members at area code 702-727-1222. Nothing but. Now on the wild card line, I'm taking. I realize I'm taking a shot in the dark here because Hurricane Jose is already over the Caribbean, ravaging across Antigua at the moment. But if you can hear us in St. Thomas, in the Caribbean, I would sure like a call from you. So I'll reserve that line away. Area code 702-727. Oh, I'm giving the wrong area code. Damn it! Anyway, they change our area code here, and so I sit here like Pavlov's dog, reading the old area code. Let me change that, all right? It's area code 775-727-1222. You know, I better fix this right now. It's ridiculous to be giving out a stupid old area code that only people in Las Vegas have. We have the exclusive 775. Look at here, 775. There. So, Joe, I guess I'm going to have to do this all over again, huh? Since I gave out the wrong damn number. So here it is: secret society members at area code 775-727-1222. Callers exclusively from the Caribbean area threatened by Jose may call, and we're holding the line open for you at area code 775-727-1295. 775-727-1295, and then the East and West of the Rockies line there for everybody else. Toll free, anything goes, open lines, talk radio. That is what is directly ahead.
+Good morning, everybody. It's basically open lines on the toll free line. That's how we're going to operate tonight for a little while. The first time caller line is reserved away for anybody in a secret society ready to blab. Now, yes, there are going to be a lot of strange people that are going to come along, and you're going to hear some strange stories that may in fact not be at all believable. But you've got to bear in mind that if you don't listen before this night is over, you may miss the real thing. Me too. All warm and fuzzy about doing this show. I bet they'll rip me off the air. Anyway, secret societies, and then on the wild card line. Let me first say, secret society members at area code 702-727-1222. Nothing but. Now on the wild card line, I'm taking. I realize I'm taking a shot in the dark here because Hurricane Jose is already over the Caribbean, ravaging across Antigua at the moment. But if you can hear us in St. Thomas, in the Caribbean, I would sure like a call from you. So I'll reserve that line away. Area code 702-727. Oh, I'm giving the wrong area code. Damn it! Anyway, they changed our area code here, and so I sit here like Pavlov's dog, reading the old area code. Let me change that, all right? It's area code 775-727-1222. You know, I better fix this right now. It's ridiculous to be giving out a stupid old area code that only people in Las Vegas have. We have the exclusive 775. Look at here, 775. There. So, Joe, I guess I'm going to have to do this all over again, huh? Since I gave out the wrong damn number. So here it is: secret society members at area code 775-727-1222. Callers exclusively from the Caribbean area threatened by Jose may call, and we're holding the line open for you at area code 775-727-1295. 775-727-1295, and then the East and West of the Rockies line there for everybody else. Toll free, anything goes, open lines, talk radio. That is what is directly ahead.
 
 Just one little item before we begin. This is the only time I'm ever going to say this, so you better listen closely. When I die, I am going to do what Houdini did not do. I am going to come back and supply you with proof of the afterlife. Now, the only question I have in my mind is what would be the most appropriate way to do this. That's right. That's what you heard what I said. When I die, I'm coming back in some form, in some way, to supply you all with proof of the afterlife, and/or my absence, of course. I guess suppose the opposite. That's what I'm going to do. I'm coming back. All I need is a few suggestions about where I should show my ghostly face to attempt to prove all this to you. All right, well, let's go to the Caribbean and to Saint Thomas in the U.S. Virgin Islands. That's where you are, huh?
 
@@ -154,7 +154,7 @@ Well, let's talk about that real quick. First of all, I want to tell you about a
 I don't know anything about Mason.
 
 [00:28:33] Caller 2:  
-Okay, I mean let me tell you about what people their levels, right?
+Okay, I mean let me tell you about what people consider levels, right?
 
 [00:28:37] Art Bell:  
 Yes, yes, yes.
@@ -220,7 +220,7 @@ Well, yeah, you could be.
 Why? But you couldn't pay your dues.
 
 [00:30:34] Caller 2:  
-Well, that's not always true because for people we find a lot of masons who are older don't have the money to do that, and the lodge go through and pay the dues for them, and that happens.
+Well, that's not always true because for people we find a lot of masons who are older don't have the money to do that, and the lodge will go through and pay the dues for them, and that happens.
 
 [00:30:49] Art Bell:  
 Well, there are some out there who would think that's being done so, you know, they won't talk.
@@ -232,10 +232,10 @@ No, no, nothing like that. In fact, most of the secrets of masonry, to the chagr
 All the secrets are all the secrets. No, no, no. You said no. Wait. Let's qualify it. You said you're a master mason. How does that compare to a thirty- There is a 33rd degree Mason, right?
 
 [00:31:19] Caller 2:  
-And actually, I let's before I get into that, let's go into the levels, okay? What people call levels, there really aren't levels. Well, there's, there is and there isn't. Okay, I'm a master
+And actually, I let's before I get into that, let's go into the levels, okay? What people call levels, there really aren't levels. Well, there's, there is and there isn't. Okay, I'm a master mason.
 
 [00:31:36] Art Bell:  
-Secret society answer.
+Typical secret society answer.
 
 [00:31:38] Caller 2:  
 Okay, I am a master mason, and being a master mason that allows me to join, say, the Scottish Rite, the York Rite, or the Sesostris or the Shrine. And a lot of people know about the Sesostris. They wear the funny fezzes. We're always in the parade.
@@ -352,7 +352,7 @@ How do I know that?
 Yes, because you've asked. You say.
 
 [00:34:20] Caller 2:  
-Well, let's look at this way. Okay, the three levels that I've gone through, right, to become a master mason.
+Well, let's look at it this way. Okay, the three levels that I've gone through, right, to become a master mason.
 
 [00:34:27] Art Bell:  
 Yeah.
@@ -418,7 +418,7 @@ Oh, I'm sure they do.
 Aha!
 
 [00:36:25] Caller 2:  
-But as for well, that's where how the ritual is done in Nebraska and how it's done Iowa, it can be different, and it is different.
+But as for well, that's where how the ritual is done in Nebraska and how it's done in Iowa, it can be different, and it is different.
 
 [00:36:34] Art Bell:  
 Yeah, but the basic tenets are roughly the same.
@@ -475,7 +475,7 @@ All right, well, listen. I've got to go. Am I in some doubt?
 Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from our Kingdom of Nye.
 
 [00:40:09] Art Bell:  
-Remember Mary Hill? A rich Mason, no doubt. Ah well. Good morning, everyone. We are doing several things at once here. We are reserving away one line. Let me give you that number for people in secret societies. Now, obviously, we're going to hear Masons, I know, and maybe the Illuminati. And but you know, what I'm really anxious to hear about are some of the secret societies that are so secret that we don't know about them. The secret order of that kind of thing. So, if you feel like you can talk about it and live through the experience, then call me on the special secret society line. Area code 775-727. Now the other line I'm holding open is for the Caribbean, people in St. Thomas and so forth, because Hurricane Jose is bearing down on you. My last caller in the Caribbean, the St. Thomas said it may pass, may pass, 40 miles north. It's got hundred mile per hour winds, so they're battening down the hatches in the Caribbean. So I'm sort of talking to people there. The toll-free lines are open for anything you want to talk about all night long. Open lines, with the exception, as I just mentioned, I do want to hear about secret societies. I just had a master mason on the air. I don't know. I don't know. He said, you know, he fed me the company line. No secrets. They're all out. They've been in books. Ah, they're on print. And I say, well, how would you know? And he said, well, because I asked. Well, if it's such a big secret, well, obviously he's not going to be told, is he? So we kind of went round and round a little bit. Anyway, more in a moment.
+Remember Mary Hill? A rich Mason, no doubt. Ah well. Good morning, everyone. We are doing several things at once here. We are reserving away one line. Let me give you that number for people in secret societies. Now, obviously, we're going to hear Masons, I know, and maybe the Illuminati. And but you know, what I'm really anxious to hear about are some of the secret societies that are so secret that we don't know about them. The secret order of that kind of thing. So, if you feel like you can talk about it and live through the experience, then call me on the special secret society line. Area code 775-727. Now the other line I'm holding open is for the Caribbean, people in St. Thomas and so forth, because Hurricane Jose is bearing down on you. My last caller in the Caribbean, the St. Thomas said it may pass, may pass, 40 miles north. It's got hundred mile per hour winds, so they're battening down the hatches in the Caribbean. So I'm sort of talking to people there. The toll-free lines are open for anything you want to talk about all night long. Open lines, with the exception, as I just mentioned, I do want to hear about secret societies. I just had a master mason on the air. I don't know. I don't know. He said, you know, he fed me the company line. No secrets. They're all out. They've been in books. Ah, they're all in print. And I say, well, how would you know? And he said, well, because I asked. Well, if it's such a big secret, well, obviously he's not going to be told, is he? So we kind of went round and round a little bit. Anyway, more in a moment.
 
 Well, you know, I said I wasn't going to say this more than once, but I really can't resist because I'm considering it, and I will consider all ideas. But I think I've got the answer. I said I'm coming back. When I die, I've decided I'm coming back. I'm going to do what Houdini has not yet done. Though time may not be a factor over there, and Houdini may yet get through, but I'm going to come back. I'm going to do it. I've decided. If it's possible, I'm going to do it. The only question was, how do I do it? Do I come back and confront the president of the United States? No, nobody believed me. His wife? No, she's already talking to Eleanor Roosevelt. So who do I? Who? Who? What sort of unpeachable source could report to you that I've returned? Doesn't seem like there is one. So my idea is to return to the airwaves. They're the one place you're used to hearing me anyway. So if you hear that I have expired, then you listen carefully. Search between the stations. Listen very carefully in the ether. Listen for a voice that you'd heard before, one that sounds like mine. That's the best source I can think of. All of you out there. Okie dokie. On my secret society line, you are on the air. Top of the morning.
 
@@ -570,7 +570,7 @@ No, absolutely not.
 See there, folks. See there, folks. I knew it. And would you buy his story that well? There are no more secrets. They're all known.
 
 [00:45:18] Caller 3:  
-And he asked, "Well, how do you know?" He said, "Well, I asked some 33rd degree Masons. Not, and they said, 'No, no, there's no more secrets. Not for a minute. No, absolutely not.' Now, tell you what. Yes, we do have secrets, and we do protect them. We have very few secrets, but we do have them.
+And he asked, "Well, how do you know?" He said, "Well, I asked some 33rd degree Masons. Not, and they said, 'No, no, there's no more secrets. Not for a minute. No, absolutely not.' Now, I'll tell you what. Yes, we do have secrets, and we do protect them. We have very few secrets, but we do have them.
 
 [00:45:37] Art Bell:  
 Well, I knew that.
@@ -807,7 +807,7 @@ One more point.
 Okay. I heard that on short wave they're going to getting ready to move all their short wave to sideband. Is that true? And why are they going to do that?
 
 [00:53:41] Art Bell:  
-No, I certainly have not heard that, and I wouldn't think that they would do that. There would be some short wave stations that might go to sideband. It would conserve band space. It would allow them to be heard at a far greater distance. But most of the casual short wave listeners don't have the ability to hear sideband, so it's hard for me to believe the majority of shortwave broadcasters would do that. As inefficient as AM is compared to sideband, it's still a lot more pleasant to listen to. A lot more pleasant. All right. Well, let's go back to our secret society line. You are on the air.
+No, I certainly have not heard that, and I wouldn't think that they would do that. There would be some short wave stations that might go to sideband. It would conserve band space. It would allow them to be heard at a far greater distance. But most of the casual short wave listeners don't have the ability to hear sideband, so it's hard for me to believe the majority of shortwave broadcasters would do that. But as inefficient as AM is compared to sideband, it's still a lot more pleasant to listen to. A lot more pleasant. All right. Well, let's go back to our secret society line. You are on the air.
 
 [00:54:25] Caller 6:  
 Hello, Art.
@@ -1082,7 +1082,7 @@ Well, you're asking these gentlemen to break their word.
 Well, no, no, I'm just giving them the opportunity. I'm giving, and that applies to you as well. I mean, if you want to blab away about the Eastern Star stuff, which you just told me is in the Library of Congress anyway, I'd love to hear it.
 
 [01:05:57] Caller 7:  
-And the gentleman has said there's a good deal of it of the secrets that have come out in books and that he's quite correct, inadvertent or advently, a lot of books have come out by people that have been disgruntled and have basically blown the whistle, if you will.
+And the gentleman has said there's a good deal of it of the secrets that have come out in books and that he's quite correct, inadvertent or advertently, a lot of books have come out by people that have been disgruntled and have basically blown the whistle, if you will.
 
 [01:06:17] Art Bell:  
 But is there anything? Let me ask you this. All right, here's something you can probably answer. Is there anything that, if we were aware of it, regarding the Masons or regarding the highest part of the order of the Eastern Star, it is that would worry us if we knew about it or concern us?
