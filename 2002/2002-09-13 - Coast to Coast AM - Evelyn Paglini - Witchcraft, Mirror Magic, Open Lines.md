@@ -419,7 +419,7 @@ We're about out of time. Okay. So what kind of regression was it?
 Well, it was more like hypnosis.
 
 [00:40:36] Art Bell:  
-Okay. Well, that's yes. You can be regressed hypnotically. Listen, I'm sorry. We've got to go. Evelyn Paglini, one more break, and that'll be very shortly. Stay right there.
+Okay. Well, that's yes. You can be regressed hypnotically. Listen, I'm sorry. We've got to go. Evelyn Paglini, when we're back, and that'll be very shortly. Stay right there.
 
 [00:42:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1025,7 +1025,7 @@ That it's all. Once you realize it's all real. I'll hold on, Evelyn. Yeah. Once 
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:26:44] Art Bell:  
-There's a message in the music. There always is for me, you know. Listen, everybody. If your Christian sensibilities have become offended, then you might want to tune out. Now we are talking about witchcraft. Call it natural magic, whatever else you want. It's witchcraft, and we've got a witch. She's Evelyn Paglini. So tune out if that's you. Once again, we return to Dr. Evelyn Paglini, who is a witch. Evelyn, welcome back.
+There's a message in the music. There always is for me, you know. Listen, everybody. If your Christian sensibilities have become offended, then you might want to tune out. Now we are talking about witchcraft. Call it natural magic, whatever else you want. It's witchcraft, and we've got a witch. She's Evelyn Paglini. So tune out if that's you. Thank you. Once again, we return to Dr. Evelyn Paglini, who is a witch. Evelyn, welcome back.
 
 [01:27:22] Evelyn Paglini:  
 Thank you, honey.
@@ -1493,7 +1493,7 @@ Nine three two.
 2995, 2995.
 
 [02:01:46] Art Bell:  
-What's the matter with me? Oh, I see. I didn't make a good clear five. 783-29-2995. Sounds like a price.
+What the hell's the matter with me? Oh, I see. I didn't make a good clear five. 783-29-2995. Sounds like a price.
 
 [02:01:55] Evelyn Paglini:  
 Yeah, I would like those people who are really going to get into the practice of magic to get a foundation, and I'm going to recommend meditation and visualization. If they want to have the basics of magic, then I would suggest the Day of Magic.
@@ -2057,7 +2057,7 @@ Also an honor, Evelyn.
 Thank you, Art. Thank you, Bill.
 
 [02:35:23] Caller 13 (Bill):  
-I have a question about mirrors that are common in. A lot of people have them as medicine cabinets in their bathroom mirrors, and they're the trifold kind. And I talked to a lot of people who have done the same thing, either as kids or they remember even doing it now. And that's where, if you fold the two outer trifold mirrors in, and you look inside, in between the two, you see something continuing on forever, as far as you can see, and I've talked to different people about what they see when they look at that. In some department stores, some older department stores, I'm seeing full-length, tri-fold mirrors like this. And kind of had a fascination with it, just because it's a space that seems to continue forever.
+I have a question about mirrors that are common in. A lot of people have them as medicine cabinets in their bathroom mirrors, and they're the trifold kind. And I talked to a lot of people who have done the same thing, either as kids or they remember even doing it now. And that's where, if you fold the two outer trifold mirrors in, and you look inside, in between the two, you see something continuing on forever, as far as you can see, and I've talked to different people about what they see when they look at that. In some department stores, some older department stores, I've seen folding tri-fold mirrors like this. And kind of had a fascination with it, just because it's a space that seems to continue forever.
 
 [02:36:22] Art Bell:  
 Yeah, it is infinity.
