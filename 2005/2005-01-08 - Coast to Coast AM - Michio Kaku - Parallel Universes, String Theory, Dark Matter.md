@@ -2015,7 +2015,7 @@ It's what I wanted to do with Michael Crichton's book, but I couldn't get it the
 Oh, but anyway, we physicists believe that there is a chance that there is a wormhole at the other end of a black hole. Because if you stuff stuff, throw stuff into a black hole, it has to go someplace, and it could in fact blow out in a white hole, and the white hole we think could be a big bang.
 
 [02:52:58] Art Bell:  
-It has been an honor to have you here. It always is, and as soon as you can come back, we'll have you back. What can I say? I hope they go out and buy your book. I hope you enjoy the book tour, and you're going to meet a lot of very nice people.
+It has been an honor to have you here. It always is, and as soon as you can come back, we'll have you back. What can I say? I hope they go out and buy your book. I hope you enjoy the book tour, and you're going to. You're going to meet a lot of very nice people.
 
 [02:53:13] Michio Kaku:  
 Okay, thank you so much. It's a real pleasure being on your show.
