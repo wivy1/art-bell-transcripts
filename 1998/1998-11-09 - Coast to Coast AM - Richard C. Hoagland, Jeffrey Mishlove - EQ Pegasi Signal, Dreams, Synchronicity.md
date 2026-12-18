@@ -36,7 +36,7 @@ And absolute investigation.
 Absolutely. All right. Look, the Pegasus story has everybody going, including Paul Dore, who emailed me something of a blast of an email, and I said I've emailed back, and I said you're welcome to, you know, airtime. It's already been well explained, Paul, that you are not the person who originated this. That somebody used your name, and so invited him on the air. He may or may not accept. I have no idea.
 
 [00:09:43] Richard C. Hoagland:  
-Well, it gets even more curious. I was sent a fax copy this afternoon. It was an email, which had gone back and forth between Mr. Dore and an unknown correspondent who was known to me.
+Well, it gets even more curious. I was sent a fax copy this afternoon of some email which had gone back and forth between Mr. Dore and an unknown correspondent who was known to me.
 
 [00:09:55] Art Bell:  
 Okay.
@@ -294,7 +294,7 @@ Yeah, but you're going to get the Snookered Candle. I mean, come on.
 I know, I know, and I'm going to cherish it, and I'm going to take pictures of it and put it up on the web and everything else, and I mean, really, it's quite an honor, Richard, when you think about it. When you consider, to use the old phrase, consider the source. Anyway,
 
 [00:20:30] Richard C. Hoagland:  
-Okay, where do you want to head in here? We've got two sets of news. We have political news, which is pretty intriguing. We have technical news. Let's start with the technical, okay?
+Okay, where do you want to head in here? We've got two sets of news. We have political news, which is pretty intriguing, and we have technical news. Let's start with the technical, okay?
 
 [00:20:38] Art Bell:  
 All right, let's begin with the technical.
@@ -501,7 +501,7 @@ Oh yes.
 Which has gone into such hyperbole as this whole thing has set SETI back 100 years.
 
 [00:27:23] Art Bell:  
-Oh, it's probably had SETI more. He's dead wrong, and he'll figure that out after a while. It's done SETI a lot of good. It's called SETI to the American people's attention.
+Oh, it's probably had SETI more attention. He's dead wrong, and he'll figure that out after a while. It's done SETI a lot of good. It's called SETI to the American people's attention.
 
 [00:27:33] Richard C. Hoagland:  
 I think he's already figured it out, and this is why. See, what bothers me, and the reason that I'm getting really kind of out there, and I don't give a damn what they say, is because the between the lines the chicanery, the lack of you know significant body parts, is getting pretty, pretty, you know, blatant. On the SETI League website, which took the lead in calling this whole thing from the beginning a hoax, remember that was the computer that the so-called Paul Dore broke into to put his screen dumps and ask basically for confirmation. Remember that?
@@ -537,7 +537,7 @@ I know all about it.
 All right. Well, why don't you then explain?
 
 [00:28:37] Art Bell:  
-Well, I've actually observed this phenomenon on 75 meters, which is a very low frequency in the shortwave spectrum, 3.5 megahertz, roughly above that, actually 3.8. And I'll be damned, Richard, if you know. I run a kilowatt, so it's fair amount of power. But I can say hello. This has happened to me on a good dozen occasions, and let go the mic, the pickle, as the CBers would say. Let go the mic, and I can actually hear my hello come back to me. Now, the physics of that. At 3.5 megahertz, you're not going around the world.
+Well, I've actually observed this phenomenon on 75 meters, which is a very low frequency in the shortwave spectrum, 3.5 megahertz, roughly above that, actually 3.8. And I'll be damned, Richard, if you know. I run a kilowatt, so it's a fair amount of power. But I can say hello. This has happened to me on a good dozen occasions, and let go of the mic, the pickle, as the CBers would say. Let go of the mic, and I can actually hear my hello come back to me. Now, the physics of that. At 3.5 megahertz, you're not going around the world.
 
 [00:29:18] Richard C. Hoagland:  
 No.
@@ -606,7 +606,7 @@ Well, there is this paper by a guy named Chris Boyce who has a whole website dev
 Well, that's quite a projection. I understand-
 
 [00:31:41] Richard C. Hoagland:  
-Technically checkable.
+It's technically checkable.
 
 [00:31:42] Art Bell:  
 I understand how you're coming up with it. That it presumes though that the same linear deceleration continues.
@@ -678,7 +678,7 @@ So I mean, yeah, I was, you know, we don't even have to walk across the street.
 That's right.
 
 [00:35:22] Richard C. Hoagland:  
-So I laughed and I said, "You got to be kidding." And I really didn't want to hear it because it was so trite, it was so cliché, it's so, you know, new world order stuff.
+So I laughed and I said, "You've got to be kidding." And I really didn't want to hear it because it was so trite, it was so cliché, it's so, you know, new world order stuff.
 
 [00:35:32] Art Bell:  
 Yeah, I know.
