@@ -1402,7 +1402,7 @@ So it'd be like a knock on the door, and be a government guy with a bag,
 Right? Which gold are you? If you have gold in your pocket, it'll be black market. It'll be illegal, but if you have your money put into gold assets, it will just be taken for pennies for a dollar.
 
 [01:28:57] Art Bell:  
-I know a lot of people investing in gold mines stuff like that, so that wouldn't be such a hot idea, I guess. All right, that's number twenty. The government takes the gold back, and I you know I'm not going to comment. I mean there was a time when a lot of this footage just seemed outrageous. In light of what's happened during 2008, I'm afraid it doesn't seem that outrageous, does it? Wildcard line, you're on the air. Good morning.
+I know a lot of people investing in gold mines stuff like that, so that wouldn't be such a hot idea, I guess. All right, that's number twenty. The government takes the gold back, and I you know I'm not going to comment. I mean there was a time when a lot of this would have just seemed outrageous. In light of what's happened during 2008, I'm afraid it doesn't seem that outrageous, does it? Wildcard line, you're on the air. Good morning.
 
 [01:29:29] Caller 26:  
 Good morning, Art. I predicted last year about the moon getting closer to the Earth or being more noticeable.
