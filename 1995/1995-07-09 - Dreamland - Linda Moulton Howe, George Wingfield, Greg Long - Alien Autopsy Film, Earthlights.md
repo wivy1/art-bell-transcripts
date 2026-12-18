@@ -714,7 +714,7 @@ Next week on Dreamland, Doctor James Lewis, author of the new *Encyclopedia of A
 
 Don't forget our bulletin board number, area code seven zero two seven two seven one seven zero nine. Twenty four hours a day.
 
-[01:19:57] Unknown Speaker 4:  
+[01:19:57] Unknown Speaker 4 (recording):  
 Talk is cheap, so get your money's worth. We're Talk 102.
 
 [Bumper music]
