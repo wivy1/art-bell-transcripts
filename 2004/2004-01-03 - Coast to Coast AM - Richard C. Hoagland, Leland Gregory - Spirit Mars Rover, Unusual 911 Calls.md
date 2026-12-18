@@ -437,7 +437,7 @@ Well, it's good to know we're still cranking out the new stuff, huh?
 Yes, sir. Well, a lot of people have seen it, and it's wonderful to be on your show, sir, and you have a good year.
 
 [00:24:01] Art Bell:  
-You have a good year or two. It is that, isn't it? Also, the beginning of a brand new year. But oh yes, the aurora has been rather visible to quite a few people lately. Quite a few trips out over the water and back. Wildcard line, you're on the air. Hello.
+You have a good year, too. It is that, isn't it? Also, the beginning of a brand new year. But oh yes, the aurora has been rather visible to quite a few people lately. Quite a few trips out over the water and back. Wildcard line, you're on the air. Hello.
 
 [00:24:21] Caller 2 (Kim):  
 Hi, this Kim from Utah.
@@ -1193,7 +1193,7 @@ It's like spell a c d c. Like,
 No, you know, it's not like it's a word.
 
 [00:54:19] Art Bell:  
-I'll tell you this. I don't know whether those were morning guys or not, but probably were. They sounded like bunch morning guys in Australia, but American morning guys, they would not have been that kind.
+I'll tell you this. I don't know whether those were morning guys or not, but probably were. They sounded like a bunch of morning guys in Australia, but American morning guys, they would not have been that kind.
 
 [00:54:29] Leland Gregory:  
 No, they would have given him a well.
@@ -2885,7 +2885,7 @@ Right,
 Their fellow citizens, and I mean this is a select group of your fellow citizens. Whether, whether of course if you listen to it from that point of view, you might be ashamed and not want to be human anymore. All right, so what's number thirteen here?
 
 [01:56:55] Leland Gregory:  
-Okay, now we could start on some technical calls from computer companies. get tons of calls from customers who are usually very upset.
+Okay, now we could start on some technical calls from computer companies. They get tons of calls from customers who are usually very upset.
 
 [01:57:05] Art Bell:  
 Yes.
