@@ -659,7 +659,7 @@ Not really. We don't run into that much of a problem because most of the time wh
 Well, I have certainly seen incredible demonstrations.
 
 [00:59:27] Ed Dames:  
-Well, you're not. You're about to see another one. Of there's a Fox special coming up. They were spent two weeks in my classroom, remote viewing and a remote viewing environment where the best of the institute will be shown to in prime time TV. You'll get to see remote viewing at its best.
+Well, you're not. You're about to see another one. Of there's a Fox special coming up. They spent two weeks in my classroom, remote viewing and a remote viewing environment where the best of the institute will be shown in prime time TV. You'll get to see remote viewing at its best.
 
 [00:59:48] Art Bell:  
 And well, I've already seen it, and now it may have been in one of your tapes. But the fact of the matter is, no, I've seen it on TV shows that you participated in, Ed, where they send a camera crew out to a unknown location, and by God, a remote viewer will sit there and sketch out beyond any question, to everybody's satisfaction, sufficiently close enough rendition of where it is in the world or what the setting is. I've seen it.
