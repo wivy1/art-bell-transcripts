@@ -140,7 +140,7 @@ And then I looked behind me, and there was Dr. Leir off to my right. Dr. Leir, o
 [00:17:35] Art Bell:  
 And on that note, hold it right there, Peter. We'll be right back. Peter Davenport and Dr. Roger Leir, who had an experience at the Experiencers' Conference.
 
-[00:18:04] Unknown Speaker 1:  
+[00:18:04] Unknown Speaker 1 (recording):  
 KNCO, Grass Valley, a service of Nevada County Broadcasters, in our twentieth year of broadcast excellence. KNCO News Talk 83-
 
 [00:18:13] Art Bell:  
