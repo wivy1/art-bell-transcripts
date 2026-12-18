@@ -4,7 +4,7 @@
 **Guests:** Richard C. Hoagland, Robert Ghost Wolf  
 **Topics:** Europa Mission, Native American Prophecy, Sacred Amulets  
 
-[00:00:00] Unknown Speaker 1 (recording):  
+[00:00:00] CBC call-in liner (recording):  
 You're listening to Coast to Coast AM with Art. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:00:44] Art Bell:  
@@ -604,7 +604,7 @@ It's a huge hot planet about the size of Jupiter, orbiting a star about 50 light
 [00:59:29] Dave Michaels:  
 Thousands of people remain out of their flooded homes along the Red River in Grand Forks, North Dakota, a city of 50,000 where most of the population was evacuated. Some residents returned briefly to their homes. Downtown floodwaters remain several feet deep. The rest of the school year has been canceled. Dave Michaels on the USA Radio Network.
 
-[01:00:02] Unknown Speaker 1 (recording):  
+[01:00:02] CBC call-in liner (recording):  
 Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:00:44] Ross Mitchell (recording):  
@@ -1035,7 +1035,7 @@ We, in March, did see sales down a little bit, but we think that could be more w
 [01:59:17] Dave Michaels:  
 Walter Molony is a spokesman for the National Association of Realtors. He says home sales are still relatively healthy and he expects them to continue at about this rate. Thousands of people remain out of their flooded homes along the Red River. Some of the residents of Grand Forks, North Dakota, did return to their homes on Friday. The rest of the school year in that city has been canceled because of the flooding. Dave Michaels with News on the USA Radio Network.
 
-[01:59:59] Unknown Speaker 1 (recording):  
+[01:59:59] CBC call-in liner (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:01:18] Ross Mitchell (recording):  
@@ -1044,7 +1044,7 @@ Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-12
 [02:01:43] Art Bell:  
 Good morning, my guest is Robert Ghost Wolf, and we'll get back to him in a moment. Fascinating discussion. You've got to get up to my website, take a look. There are a couple of stones up there that Robert was so kind as to post on our site. Ten thousand years old. You tell me what you're seeing. They came from a pyramid in the state of Illinois, and I've got a corroborating fax here from a pilot who actually gives the location of the pyramid, which I will not pass out. But in fact, it is true. Pyramids here, South America, Giza, in many parts of the world. Why? Why? Where was the connection all those thousands of years ago? The answer is there was none. At least we had none. So then, where the connection? Add that with the earlier announcement, the amazing, astounding announcement that NASA will not go to Europa, the one place most likely to harbor life, and they have made an absolute decision not to go to Europa. They don't very much want to look at the face on Mars and/or any other artifacts, does this begin to suggest a pattern to you that perhaps somebody was here before, long ago, that they know it and they don't want us to know it? Well, I know it sounds paranoid, but I must say I'm beginning to believe. I'm beginning to believe. We're going to be talking about the weather shortly, I'm sure, as we discover the the Native American view of Mother Earth, what what our Earth is. Touchy feely stuff, you think? You decide. You listen. The BayGen Freeplay AMFM radio, when the weather goes and power goes, it still works. It has a built-in crank which you turn for 30 seconds. In fact, you know, one one night I'm going to bring it in. I'm just going to demonstrate to you how it works. It's really neat. I really ought to do that, as a matter of fact. Anyway, you wind it for 30 seconds, and this radio will then play on AM, FM, and shortwave for 30 minutes. So while everybody else who doesn't have power is finding out they've got dead batteries in their radio, or either that or no radio with batteries, you have a radio guaranteed to work. I mean, folks, I'll tell you, when the lights go out, you're going to want candles. That you're going to want. That you're going to certainly want food and water, and light, maybe a flashlight, and information. And if you've got a beacon, you can be damn sure you'll have information. It's one nineteen ninety-five delivered to your door. Call Bob Crane in the morning, Saturday morning. He's open nine o'clock, nine to one on Saturdays, or Monday morning at 7:30 a.m. The number is 1-800-522-8863. That's 1-800-522-8863. You want to ask for the BayGen radio.
 
-[02:06:15] Unknown Speaker 2:  
+[02:06:15] Unknown Speaker 1:  
 You hear a lot of new and wild stuff listening to Art Bell. Now you can read about that stuff in After Dark, the official Art Bell newsletter. This color newsletter covers the juiciest and most delicious subjects that get talked about right here in the middle of the night, and it showcases the best of Art Bell's website. The newsletter captures the highlights from art shows and delivers them to your mailbox every month. After Dark contains color pictures, text from art's hot interviews, how to order taped copies of our hot interviews and much more. Subscribe today by calling toll free 1-800-917-4278. You'll get sixteen sizzling pages and twelve monthly issues for only thirty nine ninety five. Four and a little more. Call right now 1-800-917-4278 and start your collection of After Dark newsletters. Call toll free 1-800-917-4278. Call right now.
 
 [02:07:15] Art Bell:  
@@ -1303,7 +1303,7 @@ A federal judge has accepted a guilty plea from a Florida couple in exchange for
 
 In San Francisco, striking garbage collectors and managers reached a tentative agreement on Friday to end a two-day-old strike for higher wages. Radio Network.
 
-[02:59:59] Unknown Speaker 1 (recording):  
+[02:59:59] CBC call-in liner (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [03:01:15] Ross Mitchell (recording):  
@@ -1886,7 +1886,7 @@ But Medicare is something we we all agree on. I have to say that you know Democr
 [03:59:30] Dave Michaels:  
 That's Republican Congressman Dan Miller. In releasing the annual report, Health Secretary Donna Shalala said the financial prognosis for the program was marginally better due to a slowdown in home health care and other of the fast growing parts of Medicare. Dave Michaels with news on the USA Radio Network.
 
-[04:00:02] Unknown Speaker 1 (recording):  
+[04:00:02] CBC call-in liner (recording):  
 To Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [04:00:44] Ross Mitchell (recording):  
