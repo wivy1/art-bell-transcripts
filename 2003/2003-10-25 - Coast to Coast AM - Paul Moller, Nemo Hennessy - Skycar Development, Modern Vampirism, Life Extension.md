@@ -464,7 +464,7 @@ So you can imagine what's going to happen the next ten years. I mean, you can se
 You know, the audience is also reacting to the news of the day. That's what audiences always do, and there is a lot of news about car bombs and truck bombs, and people are saying, "Boy, what a nightmare!" As far as terrorism is concerned, now you've got bombs delivered from the air. Has that occurred to you in recent years?
 
 [00:51:32] Paul Moller:  
-Well, there's two sides of that coin. You know, one of the problems we have today is we don't really know a lot about who's out there and who's in these cars and where they're going. But when you're in this organized world in the sky, you're going to know who every individual and every car is, and where every car is going. So it'll be a totally different world in terms of being that everybody's going to be traveling is going to be identified, and that's a great improvement. So you know, there's certainly you can misuse anything, but it'll be a major change from the way we deal with traffic today.
+Well, there's two sides of that coin. You know, one of the problems we have today is we don't really know a lot about who's out there and who's in these cars and where they're going. But when you're in this organized world in the sky, you're going to know who every individual in every car is, and where every car is going. So it'll be a totally different world in terms of being that everybody's going to be traveling is going to be identified, and that's a great improvement. So you know, there's certainly you can misuse anything, but it'll be a major change from the way we deal with traffic today.
 
 [00:52:02] Art Bell:  
 Such a system, it seems to me, would have application, for example, in law enforcement.
@@ -704,7 +704,7 @@ Oh yeah, and I think one of the best ones that we can provide-one that you know 
 That's right.
 
 [01:11:07] Paul Moller:  
-But with us, we can nose right up to that building. We've got a model all laid out on the- We don't have it on the internet, but we have it in a form that people can see it. Where this vehicle just noses up to a building and people offload onto, and they're brought down to the ground four or five at a time, probably every minute. So we think it would be a great device for rescuing people from situations that they've always wanted to have something happen, but it hasn't been available.
+But with us, we can nose right up to that building. We've got a model all laid out on the- We don't have it on the internet, but we have it in a form that people can see it. Where this vehicle just noses up to a building and people offload onto it, and they're brought down to the ground four or five at a time, probably every minute. So we think it would be a great device for rescuing people from situations that they've always wanted to have something happen, but it hasn't been available.
 
 [01:11:36] Art Bell:  
 Well, the reason I wonder why this has not happened yet is in every good science fiction movie you see, it depicts exactly what you're talking about: an organized sky, computers in control, just get into the aircraft, punch her up, and away you go. I mean, that's in movie after movie after movie. It's not like it's nothing man has dreamed of. It's just that man isn't, except for you, working on it very hard.
