@@ -206,7 +206,7 @@ So you know, basically, I started lowering the stuff down there on a one pound l
 By the way, did you have any help, or were you doing this all by yourself?
 
 [00:09:15] Mel Waters:  
-Well, but no, the project was conducted by myself. I didn't have you know assistance or anything.
+Well, but no, the project was conducted by myself. I didn't have you know assistance or anything else.
 
 [00:09:23] Art Bell:  
 It was your own property anyway, right?
@@ -572,7 +572,7 @@ Oh oh yeah yeah. In fact that we will get into that because that leads to part t
 Oh yeah, I remember that.
 
 [00:26:42] Mel Waters:  
-I mean and you know monks working with herbs and stuff. I'm kind of a an itinerant jeweler as well, and I make things and. I you know I went back to Ellensburg and because I'd sold a number of these similar belt buckles at the farmers market and through little consignment jewelry stores in Ellensburg.
+I mean and you know amongst working with herbs and stuff. I'm kind of a an itinerant jeweler as well, and I make things and. I you know I went back to Ellensburg and because I'd sold a number of these similar belt buckles at the farmers market and through little consignment jewelry stores in Ellensburg.
 
 [00:27:05] Art Bell:  
 Right,
@@ -656,7 +656,7 @@ On New Year's.
 Yes, yes, yes.
 
 [00:29:19] Mel Waters:  
-And had ten of these dimes in it. So I got ten dimes. You know, I'm making you know these belt buckles. I put one in each one there. So we're examining this dime here with this fellow in Ellensburg, and it struck us at the same time. I mean, when I told you 1943 Roosevelt dime, you thought okay, okay, you know, it couldn't exist. We had a dime that there's no way it could exist.
+And it had ten of these dimes in it. So I got ten dimes. You know, I'm making you know these belt buckles. I put one in each one there. So we're examining this dime here with this fellow in Ellensburg, and it struck us at the same time. I mean, when I told you 1943 Roosevelt dime, you thought okay, okay, you know, it couldn't exist. We had a dime that there's no way it could exist.
 
 [00:29:48] Art Bell:  
 Right.
@@ -989,7 +989,7 @@ All right, you're going to have to hold on because we're at the top of the hour,
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:41:42] Art Bell:  
-Well, folks, for a short time it would appear as though we brought the entire TerraServer down. However, enough of you went and looked, and we believe we found the frame in question. Keith has it posted right now. It covers an area. It says five kilometers southwest of Ellensburg, Washington, and I'll be damned if there isn't a big white block missing from the center of this part of the TerraServer in the Manatash. I can never say that the Manatash Manat. But anyway, the area that he was talking about, we've got the link up there on my site right now. Go to `artbell.com`, go to Program Tonight's Guest Info, and you will see related link TerraServer image of Ellensburg, Washington, and there is a big missing area. Now whether this is it or not, I don't know. We'll ask Mel in a moment, but it's on my website right now. Thank you. Sorry about that TerraServer. Right, we've got one TerraServer image, which is says it's covering an area about five miles southwest of Ellensburg, Washington. Does that sound right?
+Well, folks, for a short time it would appear as though we brought the entire TerraServer down. However, enough of you went and looked, and we believe we found the frame in question. Keith has it posted right now. It covers an area. It says five kilometers southwest of Ellensburg, Washington, and I'll be damned if there isn't a big white block missing from the center of this part of the TerraServer in the Manatash area. I can never say that the Manatash Manat. But anyway, the area that he was talking about, we've got the link up there on my site right now. Go to `artbell.com`, go to Program Tonight's Guest Info, and you will see related link TerraServer image of Ellensburg, Washington, and there is a big missing area. Now whether this is it or not, I don't know. We'll ask Mel in a moment, but it's on my website right now. Thank you. Sorry about that TerraServer. Right, we've got one TerraServer image, which is says it's covering an area about five miles southwest of Ellensburg, Washington. Does that sound right?
 
 [00:42:58] Mel Waters:  
 That's about the neck of the woods we're talking about.
@@ -3404,7 +3404,7 @@ And he just dived in through the hole,
 Like a seal into the water.
 
 [02:33:07] Mel Waters:  
-Exactly. Yeah. Yeah. Precisely like that. And what I've been told is that the Basque have found a way of communicating with the seal because it comes up regularly now. It's like a regular visitor. And what they did, and I don't know how they decided to do this, but the seal speaks to them through one of their boom boxes. So here you got the seal is sitting there on the flange.
+Exactly. Yeah. Yeah. Precisely like that. And what I've been told is that the Basque have found a way of communicating with the seal because it comes up regularly now. It's like a regular visitor. And what they did, and I don't know how they decided to do this, but the seal speaks to them through one of their boom boxes. So here you've got the seal. It's sitting there on the flange.
 
 [02:33:33] Art Bell:  
 Mel, do you realize how crazy this sounds?
