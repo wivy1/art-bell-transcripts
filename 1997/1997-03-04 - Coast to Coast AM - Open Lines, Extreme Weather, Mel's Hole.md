@@ -289,7 +289,7 @@ You want a Tickle Me Elmo? Yeah, that seems like that seems like a very cheap tr
 [00:19:57] Unknown Speaker 2:  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[00:20:14] Ross Mitchell:  
+[00:20:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:59] Art Bell:  
@@ -1274,7 +1274,7 @@ This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, hom
 [01:00:44] Art Bell (recording):  
 This is Art Bell, host of Coast to Coast AM. We focus on unscreened callers and interview people covering areas most talk show hosts wouldn't touch with a forty-foot pole. So if you're ready for something very out of the ordinary, well then be here for Coast to Coast AM with me, Art Bell. It's the hottest show of its kind on radio. It examines two areas of human experience at the edge, two questions that demand a hearing: Is there life after death, and are we alone in the universe? I'm Art Bell. The program is Dreamland.
 
-[01:01:29] Ross Mitchell:  
+[01:01:29] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:02:35] Art Bell:  
