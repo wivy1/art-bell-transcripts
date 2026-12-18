@@ -346,7 +346,7 @@ Oh yes, we did an entire show on it this week.
 Wow, talk about somebody missing something here.
 
 [00:33:14] Art Bell:  
-Oh yeah, with Glenn Kimball, they have uncovered in caves under the ground in Illinois, on special location, what appear to be Egyptian artifacts, artifacts from Greece. In other words, if this is true, it changes everything we thought. It just throws away so much history. It means that everything we know is wrong. Oh, good lord! People were crossing oceans with transportation and all kinds of technology and what have you long, you know, back when we thought they were dragging women into caves by their hair.
+Oh yeah, with Glenn Kimball, they have uncovered in caves under the ground in Illinois, unspecified location, what appear to be Egyptian artifacts, artifacts from Greece. In other words, if this is true, it changes everything we thought. It just throws away so much history. It means that everything we know is wrong. Oh, good lord! People were crossing oceans with transportation and all kinds of technology and what have you long, you know, back when we thought they were dragging women into caves by their hair.
 
 [00:33:49] Caller 8 (Tim):  
 Now, back a couple of years ago, I tried to plan a trip to the Egypt site when they were going to put the capstone back on.
