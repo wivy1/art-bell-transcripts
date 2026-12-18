@@ -151,7 +151,7 @@ That was the official reason, but the sources who told this Israeli newspaper th
 [00:20:28] Art Bell:  
 Well, you know you wouldn't think they would act on just something that the Russians had said. Sticks and stones will break your bones, but nuclear bombs will rock your world every time.
 
-[00:22:44] Ross Mitchell:  
+[00:22:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:25] Art Bell:  
