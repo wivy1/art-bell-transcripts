@@ -1489,7 +1489,7 @@ I think they're very intelligent, and you're right. There is a raging debate. Th
 That's right.
 
 [02:15:26] Eugene Linden:  
-And so she started Diana started doing this on purpose. She'd occasionally throw in a tail with the fins still on it, and every time the dolphin would do that. And what the dolphin seemed to have done was this is when she was doing her PhD thesis, so this was never published. What the dolphin seemed to have done was appropriate Diana's own signaling system and adapted for her own purposes to give a message to Diana. That is the essence of language.
+And so she started Diana started doing this on purpose. She'd occasionally throw in a tail with the fins still on it, and every time the dolphin would do that. And what the dolphin seemed to have done was this is when she was doing her PhD thesis, so this was never published. What the dolphin seemed to have done was appropriate Diana's own signaling system and adapt it for her own purposes to give a message to Diana. That is the essence of language.
 
 [02:15:59] Art Bell:  
 God, this is such a big deal because if it's really what you're saying it is, or it may be, then society should stop its whaling, its fishing methods that get dolphins, which would be intelligent, sentient creatures, caught up and killed. I mean, it's a very serious thing to change if we decide suddenly to embrace dolphins as sentient.
