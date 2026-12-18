@@ -1990,16 +1990,16 @@ It's water coming off his flash evaporator. They, Carpenter discovered that in h
 That all sounds fancy and nice. Now, what do you think of Glenn's statement on Frasier? Do you think it was merely comical and unquantified?
 
 [02:40:44] James Oberg:  
-I think Glenn was making the script that he was given to read was making fun of people who thought that what he was saying might be true.
+I think Glenn was making- the script that he was given to read was making fun of people who thought that what he was saying might be true.
 
 [02:40:52] David B. Sereda:  
 Why would a senator appear on a Hollywood TV sitcom?
 
 [02:40:56] James Oberg:  
-I don't arrange his social schedules, and now you're talking different. But that the words he used, obviously he was reading a script, and the stuff he described about the space flight was stuff that someone that scripted didn't know about space flight.
+I don't arrange his social schedules. And now you're talking different. But the words he used, obviously he was reading a script. And the stuff he described about the space flight was stuff that someone that scripted didn't know about space flight.
 
 [02:41:07] Art Bell:  
-Well, obviously it was a script. I agree with you. Everything on television is very scripted, but he certainly would not have read words that he didn't want to read. Would he?
+Well, obviously it was a script. I agree with you. Everything on television is very scripted, but he certainly would not have read words that he didn't want to read, would he?
 
 [02:41:15] James Oberg:  
 He read the words because apparently he enjoyed being on the show, according to his interview. Well, and I think the I think his comments were interpreted by most people in the country who saw it as making fun of people who believe that kind of stuff.
@@ -2011,7 +2011,7 @@ Yeah, I didn't get that.
 Yeah, well, I mean, making fun of people.
 
 [02:41:33] Art Bell:  
-I didn't get that at all. At best, you could say, well, it was just comedy. But I don't see the ridicule angle to it.
+I didn't get that at all. At best, you could say, ‘Well, it was just comedy,’ but I don't see the ridicule angle to it.
 
 [02:41:42] James Oberg:  
 Well, it was a fun show.
