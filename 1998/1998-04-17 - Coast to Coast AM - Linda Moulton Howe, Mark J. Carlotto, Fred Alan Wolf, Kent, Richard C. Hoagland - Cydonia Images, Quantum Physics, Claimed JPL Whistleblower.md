@@ -106,8 +106,8 @@ Absolutely, and this story is going to ramify for a long time.
 [00:18:25] Art Bell:  
 I know. All right, Linda Moulton Howe, hold on. We'll break here at the bottom of the hour. Listen very carefully, folks, to what's coming. This is Coast to Coast AM.
 
-[00:18:44] Ross Mitchell:  
-Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
+[00:18:44] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:19:33] Art Bell:  
 Before this night is over, I think we're probably going to make some people angry. Linda Moulton Howe is my guest right now. She is in the middle of an interview with Dr. Mark Carlotto, and he'll be right back. Back now to Philadelphia and the Cliffhanger with Dr. Mark Carlotto. Here is Linda Moulton Howe. Linda.
@@ -1569,7 +1569,7 @@ Take care, Kent.
 [02:07:40] Kent:  
 Yes, sir.
 
-[02:12:04] Ross Mitchell:  
+[02:12:04] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222 702-727-1222. Now, here again is Art.
 
 [02:13:00] Art Bell:  
@@ -1962,7 +1962,7 @@ Not really, because I was you know I'm I was in the army, you know, and I took y
 [02:33:19] Art Bell (recording):  
 Kent, on that note, hold on, we'll come back to you after the break. My guest is Kent. I've got his last name, by the way, and a lot of other details, which at this moment I'm not giving out. We'll ask him if he wants to give them. At this point, he might as well, I suppose. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:33:44] Ross Mitchell:  
+[02:33:44] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [02:34:40] Art Bell (recording):  
