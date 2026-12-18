@@ -1188,13 +1188,13 @@ Well, much sooner than that. I mean, by the 2030s, I think, the non-biological p
 And you think it will be as valuable as intellectually and in every other way we can measure?
 
 [01:54:05] Ray Kurzweil:  
-Including emotionally. I mean that these are - we should really come up with a new word because these are not any kind of machine that we've ever met. But that's really the key message. We talk about that some extent in Fantastic Voyage in the Third Bridge. I mean that's what we're really trying to get to - to this era of nanotechnology and artificial intelligence, where we'll have these very powerful technologies. I mean, enabling us to radically extend our longevity is just one implication. We're also going to greatly be able to expand our experiences, for example, through full immersion virtual reality, and also expand our intelligence.
+Including emotionally. I mean that these are - we should really come up with a new word because these are not any kind of machine that we've ever met. But that's really the key message. We talk about that to some extent in Fantastic Voyage in the Third Bridge. I mean that's what we're really trying to get to - to this era of nanotechnology and artificial intelligence, where we'll have these very powerful technologies. I mean, enabling us to radically extend our longevity is just one implication. We're also going to greatly be able to expand our experiences, for example, through full immersion virtual reality, and also expand our intelligence.
 
 [01:54:45] Art Bell:  
 Well, again, Ray, how would we protect against a greater intelligence than ourselves deciding that we're indulging self-destructive behavior, and then changing that?
 
 [01:54:56] Ray Kurzweil:  
-Well, as I say, you know, I mean, right now our computer technology is not a world apart; it's very integrated into our civilization. We have conflicts within our civilization, but it's not a conflict between humans and machines. We probably will have conflicts between different factions within our civilization, as we do now. I don't think that conflict is going to go away necessarily, but it's not going to be conflict between humans and machines because humans and machines are actually getting closer and closer. In fact, you know, when I was a kid, machines were behind glass walls and were very remote. And then we had the personal computing revolution, and then we had notebook computers under our arms, and then now we have computers in our pockets. And in a few years, it'll be woven in our clothing, and it's going to make its way into our bodies and brains. I mean, that's the third bridge we talked about in Fantastic Voyage. We'll have computers, little robots, in our bloodstream. They will go inside our bloodstream and actually keep us healthy. They'll destroy pathogens, reverse atherosclerosis, kill cancer cells.
+Well, as I say, you know, I mean, right now our computer technology is not a world apart; it's very integrated into our civilization. We have conflicts within our civilization, but it's not a conflict between humans and machines. We probably will have conflicts between different factions within our civilization, as we do now. I don't think that conflict is going to go away necessarily, but it's not going to be a conflict between humans and machines because humans and machines are actually getting closer and closer. In fact, you know, when I was a kid, machines were behind glass walls and were very remote. And then we had the personal computing revolution, and then we had notebook computers under our arms, and then now we have computers in our pockets. And in a few years, it'll be woven in our clothing, and it's going to make its way into our bodies and brains. I mean, that's the third bridge we talked about in Fantastic Voyage. We'll have computers, little robots, in our bloodstream. They will go inside our bloodstream and actually keep us healthy. They'll destroy pathogens, reverse atherosclerosis, kill cancer cells.
 
 [01:56:01] Art Bell:  
 So I say we're part - We're part human. We're part machine. You would say no. We're just an evolved human.
@@ -1206,7 +1206,7 @@ That's right. I think it's the nature of our species. Our species seeks to impro
 Sure.
 
 [01:56:45] Ray Kurzweil:  
-A few hundred years ago was just you know, for 99% of the human population was extremely harsh. So we've liberated ourselves, you know, to some extent from that harshness. We've extended human longevity from 37 to now almost 80 in 200 years, and I think we're going to see human longevity, you know, take a huge, very rapid rise. You know, as we master the processes underlying biology, and we're developing the tools to actually change those processes to overcome disease and the processes underlying aging.
+A few hundred years ago was just you know, for 99% of the human population, it was extremely harsh. So we've liberated ourselves, you know, to some extent from that harshness. We've extended human longevity from 37 to now almost 80 in 200 years, and I think we're going to see human longevity, you know, take a huge, very rapid rise. You know, as we master the processes underlying biology, and we're developing the tools to actually change those processes to overcome disease and the processes underlying aging.
 
 [01:57:19] Art Bell:  
 Right, Ray. I'd like to go to the lines. We have a lot of people who want to ask something or contribute something. First-time caller line, you're on the air with Ray Kurzweil. Hello.
@@ -1473,7 +1473,7 @@ And also discusses how socialized automation shall fund socialized biochemistry,
 Ray, is that making sense to you?
 
 [02:17:59] Ray Kurzweil:  
-I'm not familiar with the book. I'm not sure what the question is.
+I'm not familiar with the book, but I'm not sure what the question is.
 
 [02:18:03] Art Bell:  
 I'm not either.
@@ -1689,7 +1689,7 @@ Well, you know, the argument for cryogenics is it's a good insurance policy.
 Is it?
 
 [02:38:07] Ray Kurzweil:  
-And that the alternative is - would be - is to have no hope if you die. You know, I find it hard enough to advance my interests when I'm, you know, alive and kicking, and find it fairly daunting to consider advancing my interests, you know, if I'm frozen somewhere, so I think that's a personal decision. I wouldn't try to influence people's decisions. Really, what Dr. Grossman and I advocate is that you do everything possible to achieve radical life extension. You know, not by being frozen, but by being healthy today, so that you, so that we can be healthy 10, 15 years from now.
+And that the alternative is - would be - is to have no hope if you die. You know, I find it hard enough to advance my interests when I'm, you know, alive and kicking, and I find it fairly daunting to consider advancing my interests, you know, if I'm frozen somewhere, so I think that's a personal decision. I wouldn't try to influence people's decisions. Really, what Dr. Grossman and I advocate is that you do everything possible to achieve radical life extension. You know, not by being frozen, but by being healthy today, so that you, so that we can be healthy 10, 15 years from now.
 
 [02:38:51] Art Bell:  
 Do you have -
