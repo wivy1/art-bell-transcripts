@@ -1407,7 +1407,7 @@ Yeah. Well, I've changed a lot, Art. I just had my 56th birthday last Sunday. I 
 [02:07:41] Art Bell:  
 Well, we're pretty far adrift here, but that's a very interesting statement, and I might be very interested in taking you on with regard to that a little bit, because I think there are crimes that justify the death penalty. I really do, and maybe some crimes that would shock you. But that issue aside, we'll get to the phones shortly with Peter Davenport. Now, what I want to do, I want to be very specific about what I want to do. I don't want to take report sightings. I want to talk about the general state of ufology and the knowledge that our government probably has, and how you feel about all of that now, instead of reports, that's what we're going to be looking for when we get back. Stay right where you are.
 
-[02:09:58] Ross Mitchell:  
+[02:09:58] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:03] Art Bell:  
