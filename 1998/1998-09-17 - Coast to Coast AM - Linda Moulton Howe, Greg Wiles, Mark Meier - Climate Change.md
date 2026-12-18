@@ -14,7 +14,7 @@ Yup.
 Dutch scientists at the Netherlands Institute for Marine Research have discovered man-made polybrominated chemical compounds in sperm whales that have washed up on beaches. Those whales feed at 3,000 feet down, so the implication is that man-made chemical pollution is getting into the Atlantic Ocean food chain that deeply.
 
 [00:00:36] Art Bell:  
-My God, 3,000 feet.
+My God, 3,000 feet down?
 
 [00:00:38] Linda Moulton Howe:  
 3,000 feet down is where the sperm whales feed, and they are finding that they've got these polybrominated chemical compounds in the fat, and that would be from what they're feeding on down there. Also, the oceans are slowly rising as the world's glaciers are melting. Ice deposits are disappearing in Europe, Africa, Russia, China, New Zealand, and the United States.
@@ -65,7 +65,7 @@ Well, part of the reason for this is global warming changes patterns of atmosphe
 Hmm.
 
 [00:03:12] Linda Moulton Howe:  
-Scientists now say that Alaska and other far northern regions should warm about twice as much as the rest of the Earth, and in the next 100 years, our planet is expected to warm globally another 2 to 6 degrees Fahrenheit. That means even higher temperatures and faster melt in Alaska. Now, when we come back from- We're close to a break.
+Scientists now say that Alaska and other far northern regions should warm about twice as much as the rest of the Earth, and in the next 100 years, our planet is expected to warm globally another 2 to 6 degrees Fahrenheit. That means even higher temperatures and faster melt in Alaska. Now, when we come back from- We're close to a break, I think.
 
 [00:03:37] Art Bell:  
 We are, but it also means bigger storms, doesn't it?
@@ -104,7 +104,7 @@ Linda, if the ice is melting, why is the water table going lower?
 Because you've got permafrost, frozen ground that, as it melts and the water seeps down, it goes lower down below the tree roots than it was when it was more in a permafrost condition.
 
 [00:05:59] Art Bell:  
-God, I've got to tell you, I saw some of that going on in Alaska when I was last there, and you know, they said that they thought it had something to do with the earthquake in Alaska, and there's thousands of dead trees.
+God, I've got to tell you, I saw some of that going on in Alaska when I was last there, and you know what? They said that they thought it had something to do with the earthquake in Alaska, and there's thousands of dead trees.
 
 [00:06:12] Linda Moulton Howe:  
 Oh, yes.
@@ -182,7 +182,7 @@ Yeah, 100 times. And some things are even more pronounced, like the saltwater we
 Wow.
 
 [00:11:28] Mark Meier (recording):  
-Furthermore, the retreat of a coastline of 150 feet will not only damage real estate, it will also pinch out coastal wetlands and have lots of other bad effects.
+Furthermore, the retreat of a coastline of 150 feet will not only damage real estate, it will also pinch out the coastal wetlands and have lots of other bad effects.
 
 [00:11:43] Linda Moulton Howe (recording):  
 So far, in Western civilizations or this industrial civilization, we have not been through a 100-year period with a projected global temperature rise of 2 to 6 degrees Fahrenheit before. Could there be surprises out there?
