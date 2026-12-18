@@ -27,7 +27,7 @@ Is there any indication with all of your research about what these beings want, 
 [00:04:13] John Mack:  
 The difficulty with that question is that, that what they - I mean, then you are dealing with sort of alien psychology. But what the, the pattern that, that tends to occur has to do with some kind - don't know what you would call it, but I guess reproductive, what, joining with us perhaps is the best way. You know, there's over and over and over again. There's a description of sperm being taken from men, ova, eggs from women, reimplantation of a fertilized egg with something done to it through the alien principle, whatever this is. Then the fetus removed from the woman later on. All of this again, and then then finally the abductee being taken to see these hybrid offspring in the craft. So there's some some kind of reproductive program here.
 
-Now, again, I don't take this quite as literally as some of my colleagues do. In other words, I don't know, again, in what reality this is occurring. No, there is not a documented case of an actual pregnancy that was tested for and then found mysteriously to be removed. There's no question. There's some physiological changes occur in women, and they experience a fetus being taken. No, no question about that. And it's not a - it's not simply their imagination. But, but I'm very leery about saying that any of these things occur literally in our reality. I mean that, as you said in the, in the - what do you call - the program notes for the beginning of your program, that even though things are strange and not necessarily in our reality, it doesn't make them any less real.
+Now, again, I don't take this quite as literally as some of my colleagues do. In other words, I don't know, again, in what reality this is occurring. No, there is not a documented case of an actual pregnancy that was tested for and then found mysteriously to be removed. There's no question. There's some physiological changes occur in women, and they experience a fetus being taken. No, no question about that. And it's not a - it's not simply their imagination. But, but I'm very leery about saying that any of these things occur literally in our reality. I mean that, as you said in the, in the - what do you call it - the program notes for the beginning of your program, that even though things are strange and not necessarily in our reality, it doesn't make them any less real.
 
 [00:06:14] Art Bell:  
 That's right.
@@ -53,7 +53,7 @@ And often the abductees, rather than saying this is directly from the creator, w
 Wow, I see. That almost stops me. Let me ask you this: What about children versus adults in the cases that you have studied? How many have involved children? They are particularly interesting, of course.
 
 [00:11:13] John Mack:  
-Yeah, I've seen about eight or ten children now who have this syndrome, two of them under three. Which, by the way, Art, is one of the reasons why it's very difficult to utilize any kind of fancy personality theory to explain the abduction story, because it would be difficult to apply such theories to children as young as two and a half. When a little boy, as a case in mind, says, "Mommy, the, the owls came," because, you know, the, the big eyes often make the children think of owls. "The owls came in the night," and, or, "Mommy, the, the little men came in the night and took me into the sky, and you didn't stop them." Yeah, say it with fear. It's hard to attribute that to some kind of, you know, deep-seated personality problem.
+Yeah, I've seen about eight or ten children now who have this syndrome, two of them under three. Which, by the way, Art, is one of the reasons why it's very difficult to utilize any kind of fancy personality theory to explain the abduction story, because it would be difficult to apply such theories to children as young as two and a half. When a little boy, as a case in mind, says, "Mommy, the, the owls came," because, you know, the, the big eyes often make the children think of owls. "The owls came in the night," and, or, "Mommy, the, the little men came in the night and took me into the sky, and you didn't stop them." They say it with fear. It's hard to attribute that to some kind of, you know, deep-seated personality problem.
 
 [00:12:09] Art Bell:  
 Sure is. They don't have one yet. Well, that's remarkable, and I would, I would guess it would take a very sensitive adult or parent to discern what's happened to this child versus just the usual, "You had a bad dream, dear."
@@ -119,13 +119,13 @@ Yes, it's a, there's a... One of the men in my book, Peter, talked about a lost 
 All right, we're about at the bottom of the hour, Doctor. But is that what you encourage when somebody wants to know how to handle it? Do you encourage them to move in that direction?
 
 [00:20:53] John Mack:  
-I don't encourage anything. What I do allow the person to do is to have their experience. In other words, to be with them, the energy with them, to allow the trauma to unfold, and to go with them wherever they're going to go.
+I don't encourage anything. What I do allow the person to do is to have their experience. In other words, to be with them, to hold the energy with them, to allow the trauma to unfold, and to go with them wherever they're going to go.
 
 [00:21:06] Art Bell:  
 All right,
 
 [00:21:06] John Mack:  
-I have been accused of influencing people, for instance, and woman that transcribed 2,200 pages of tapes of mine says there's not one sentence...
+I have been accused of influencing people, for instance, and a woman that transcribed 2,200 pages of tapes of mine says there's not one sentence...
 
 [00:21:16] Art Bell:  
 All right, doctor, we've...
