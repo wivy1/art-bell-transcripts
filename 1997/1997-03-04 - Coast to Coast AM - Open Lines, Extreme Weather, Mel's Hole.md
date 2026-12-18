@@ -3933,7 +3933,7 @@ Well, you're wonderful, Art, and thanks for your, your keeping me awake all nigh
 [02:47:32] Art Bell:  
 All right, my friend. Take care, and report immediately to the John Birch Society. All right. Well, we're going to pause here. And again, if you want proof of my power in my recent trilateral association, check out the Las Vegas Sun newspaper. I ordered them to print an article. You'll see it.
 
-[02:48:10] Unknown Speaker 4 (recording):  
+[02:48:10] CBC network ID (recording):  
 This is CBC.
 
 [02:48:30] CBC call-in liner (recording):  
@@ -4763,7 +4763,7 @@ She? You don't have to answer. There's no need
 [03:10:44] Art Bell:  
 To see. Coming to Boulder City
 
-[03:10:46] Unknown Speaker 5:  
+[03:10:46] Unknown Speaker 4:  
 Too. I'll see your belly dance, dancer, and you can be my.
 
 [03:10:53] Art Bell:  
