@@ -42,13 +42,13 @@ Right,
 [00:05:06] Art Bell:  
 Wow.
 
-[00:05:08] Unknown Speaker 1 (recording):  
+[00:05:08] Larry Gardea (recording):  
 And I went up into the mountain because I was hunting bears. I was walking through the through the canyon, and it's about oh, I'd say half a mile away from the from the house. And when I came upon that cow, when I saw it, it had that hole, and it kind of freaked me out. And it kept on getting closer. I saw another cow, but it didn't have a hole. It didn't didn't have the the mouth, you know, inlaid or anything. And I was just looking at it, and all of a sudden, I heard that noise.
 
 [00:05:44] Linda Moulton Howe (recording):  
 And can you describe? Can you describe the noises, Mr. Cam?
 
-[00:05:46] Unknown Speaker 1 (recording):  
+[00:05:46] Larry Gardea (recording):  
 The noise to me sounded I've heard it before, or you know, when a birdie bird came here in the middle of the day, about two o'clock in the evening, two or three. But it didn't freak me. You know, I didn't think about it, and I just ignored it. I looked out and I looked up toward the canyon, but it was the same area, like the opposite, and the area where I came out. And I I heard that noise, you know, when I really got here about a month or two months ago. And I didn't pay attention. I thought it was somebody working, a night welder or somebody working. And it sounds like a night weld sound, you know, or something like that. But it to me, it sounded like a night weld. And that was the first thing that came to my mind. And those two seconds, you know, it just came to my mind about that noise. And all at the same time, everything like happened so quick, you know. When I heard that noise, then all of a sudden I heard the cows that I had passed. I was up the canyon. I had passed those cows. There's quite a few cows, and I looked back, and I heard the running of the steps. And I turned around, and I saw them all running the opposite direction. So when I turned, both sides of I turned back and looked at the deer, you know, or looked towards the where that sound was coming from. And as soon as I saw that, I see this cow that was at the other side of the bench. And when I saw it, oh, it was on the other side of the bench, but it was being pulled right through the top of the brush, or right through the brush. And I see the cow at a good maybe 50 feet being dragged, and and I'm making a, oh, oh, it wasn't like it was like a an animal that was being tortured or or being a, how can I say? Explain it. It wasn't like a regular, you know, mooing of a cow, you know.
 
 [00:07:50] Linda Moulton Howe (recording):  
@@ -60,7 +60,7 @@ Yeah, it sounded like that. It was being hurt or or injured or like it was being
 [00:08:03] Linda Moulton Howe (recording):  
 And now, is it clear? When you say it's being dragged, do you mean that it's floating off the ground or it's being dragged on the ground?
 
-[00:08:15] Unknown Speaker 1 (recording):  
+[00:08:15] Larry Gardea (recording):  
 It was being dragged, not in the air, because the cow was able to touch the ground with its feet, but sideways. The cow was going sideways.
 
 [00:08:29] Linda Moulton Howe (recording):  
@@ -78,7 +78,7 @@ Yeah.
 [00:08:49] Linda Moulton Howe (recording):  
 Did you see tracks on the ground where that animal had been dragged?
 
-[00:08:54] Unknown Speaker 1 (recording):  
+[00:08:54] Larry Gardea (recording):  
 There were no tracks.
 
 [00:08:57] Linda Moulton Howe:  
@@ -1115,8 +1115,8 @@ I always enjoy it, Art, and thank you for wonderful hosting here.
 [01:55:08] Art Bell:  
 Take care, Doctor Richard Boylan. Boy, time goes quickly, doesn't it? If you would like a copy of this particular program, and I'll bet you do, you can get it by calling 1-800-917-4-ART beginning right now. That's this evening's Dreamland at 1-800-917-4-ART. I'm Art Bell from the High Desert. Good night.
 
-[01:55:40] Unknown Speaker 5:  
+[01:55:40] Art Bell:  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
 
-[01:56:20] Unknown Speaker 6:  
+[01:56:20] Unknown Speaker 5:  
 WTAZ, Morton-Peoria.
