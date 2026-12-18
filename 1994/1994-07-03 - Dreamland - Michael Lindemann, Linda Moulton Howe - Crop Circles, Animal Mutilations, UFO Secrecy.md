@@ -266,7 +266,7 @@ Hi, I'm Evelyn Franklin. I'm with the [unclear: Poodle] Promenaders Square Dance
 [00:25:55] Unknown Speaker 4:  
 What's up in Central Illinois? Just listen for Central Illinois Spotlight from Talk Radio 102 FM.
 
-[00:26:02] Unknown Speaker 5:  
+[00:26:02] Unknown Speaker 5 (recording):  
 The unexplained, the unusual, the unknown. This is Dreamland on Talk Radio 102 FM.
 
 [00:26:15] Ross Mitchell (recording):  
@@ -1489,7 +1489,7 @@ I would believe that because it certainly would fit the one sighting that I've h
 
 We will also give you the address again. Get a pencil for the Roswell Declaration when we come back. So get a pencil and a piece of paper and get ready. This is the CBC Radio Network and Dreamland.
 
-[01:55:49] Unknown Speaker 9:  
+[01:55:49] Unknown Speaker 9 (recording):  
 You're listening to Dreamland on Talk Radio 102 FM.
 
 [01:55:58] Ross Mitchell (recording):  
