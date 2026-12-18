@@ -97,13 +97,13 @@ Right, and at that time all diesel engines were mechanical. They weren't control
 [00:18:56] Art Bell:  
 No, they listen. The whole thing. Thank you. It was a very serious interview, a very serious interview. Now you can reject it, or you can embrace it. But as I reflected on it, I didn't find anything to have immediate conflict with. And it's like everything else. People will try and pick things apart. People have done a little picking on that, but not much. For the most part, people. In fact, that is now already, and you know we're not even how many hours away from it. It's already the most requested re-interview and replay. I, you know, that interview is not going to happen. It's not going to just happen. This man is on the run, so that's something that has to get set up ahead of time, and I'm not in control of that. Yes, I could conceivably, you know, schedule the man for an entire program if there was that much more to tell, and only he knows that. With the given time last night, we told the story. I thought in quite reasonable detail, but it may well be. It may be. I'm not saying it is, but it may be that there are little important details that he could yet add to that story that would give us more information to go. I don't know. Check the story out or whatever, but it was told. I thought, with credibility from just about every single point of view. Now it's always possible that he certainly believes it to be true at this point, because it sounded that way, didn't it? But even after that, it may not be. However, having listened, I give it the edge of, hey, you know what? That sounded pretty doggone real to me. From the high desert in the middle of the night, this is Coast to Coast AM. I'm Art Bell, right here in the darkness where I belong.
 
-[00:20:52] Ross Mitchell:  
+[00:20:52] Ross Mitchell (recording):  
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
 
 [00:22:31] Art Bell:  
 Right, listen very carefully. Here come the numbers.
 
-[00:22:34] Ross Mitchell:  
+[00:22:34] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:16] Art Bell:  
@@ -445,7 +445,7 @@ And well, that's usually a key to hey, we're in trouble there when you see the e
 [00:42:45] Art Bell:  
 Maybe one day, huh? Coming up in a moment, Major Ed Dames.
 
-[00:43:29] Ross Mitchell:  
+[00:43:29] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:35] Art Bell:  
@@ -697,7 +697,7 @@ Well, I'll talk about ghosts later on.
 [01:03:45] Art Bell:  
 Well, that would be one of them right there. All right, Ed, hold on. Major Ed Dames. And I, by the way, something I've noted about all the emails I get on the negative emails I get on Doctor Doom, that the people who hate Major Ed Dames are more than likely the people who would never miss one word that man ever says. They're here like glue when he's here. And I'm listening, and I know why. From the high desert, this is Coast to Coast AM.
 
-[01:05:20] Ross Mitchell:  
+[01:05:20] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:07] Art Bell:  
@@ -1363,7 +1363,7 @@ Yeah. The thing that I looked at on break was-
 [01:46:41] Art Bell:  
 Well, hold on. Yeah. Okay. Now you can hold on because we're at a break point here. Did I do that intentionally? Well, sort of. That's called the hook. Want to know what that thing is in the Martian sky? Well, you'll just have to hold on. From the high desert in the middle of the night, I'm Art Bell, and this is Coast to Coast AM. Nothing else in the airways even remotely like it.
 
-[01:48:39] Ross Mitchell:  
+[01:48:39] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:21] Art Bell:  
@@ -2092,7 +2092,7 @@ I think so. I- who wants to know that? I mean, I don't want to know that.
 [02:29:24] Art Bell:  
 Let it be a surprise, right? Yeah. Okay. Hold on, Ed. Bottom of the hour, coming right up. Can you tell I like this piece of music? Used on a television program called Dead Like Me, which is coming back pretty soon, I think in June, and you've got to catch it. It's on Showtime. I'm Art Bell.
 
-[02:31:05] Ross Mitchell:  
+[02:31:05] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:47] Art Bell:  
