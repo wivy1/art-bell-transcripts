@@ -1316,10 +1316,10 @@ Oh yes,
 Right on. Let's see it. Let's go. Yeah, I'm just curious because, like NASA, or you know, you don't hear anything. No, no, nobody has covered Hale-Bopp but you, and I'm they will part of chupacabra and wanting to hear about Hale-Bopp.
 
 [01:19:07] Art Bell:  
-Well, what do you want to know about Hale-Bopp? I mean, you know, it's gonna it's gonna smack right into Earth, right? You heard that? Yeah, I
+Well, what do you want to know about Hale-Bopp? I mean, you know, it's gonna it's gonna smack right into Earth, right? You heard that?
 
 [01:19:13] Caller 11 (Aaron):  
-Think it's heading for Central California, or is
+Yeah, I think it's heading for Central California, or is
 
 [01:19:16] Art Bell:  
 That
