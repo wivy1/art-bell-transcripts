@@ -787,7 +787,7 @@ All right. Yes.
 When are you going to have Nancy on?
 
 [01:12:59] Art Bell:  
-Oh, I don't know. I, you know, I had a message from her manager that she liked me on, and so we'll, you know, obviously send one back. Say we'd love to have you.
+Oh, I don't know. I, you know, I had a message from her manager that she'd like to be on, and so we'll, you know, obviously send one back, say, "We'd love to have you."
 
 [01:13:08] Caller 4:  
 And that'd be great.
@@ -796,10 +796,10 @@ And that'd be great.
 You know, it's like nothing ever happens between the Christmas and the New Year, and New Year's when everything the world comes to life again. Have you ever noticed?
 
 [01:13:17] Caller 4:  
-Yeah, sure, sure. And before I go here, I got to say that you know, when I was about nine or ten, and some bells that morning, I was assured that I was going to marry Nancy. So I hope to talk to her when she gets on.
+Yeah, sure, sure. And before I go here, I got to say that you know, when I was about nine or ten, and "Some Velvet Morning," I was just sure that I was going to marry Nancy. So I hope to talk to her when she gets on.
 
 [01:13:27] Art Bell:  
-All right. Well, all right. Maybe. Interesting song, and there are many interpretations of it, and some of them are rather controversial. "Some Velvet Morning" was made in the '60s. Lee Hazlewood is kind of an interesting guy, and what it's all about is, indeed, I think, very controversial. And one of the questions we'll ask Nancy Sinatra: Should we get her on? And by the way, Frank Junior. They wrote and said, "Oh, Frank Junior is a big fan of the show as well." So you never know. Maybe he would even be willing to come on. That'll be fun. It'll be interesting and very, very controversial. It was the '60s, you know, and are certain questions that I have, but I would hold them for the interview. East of the Rockies, you're on the air. Hello.
+All right. Well, all right. Maybe. That is an interesting song, and there are many interpretations of it, and some of them are rather controversial. "Some Velvet Morning" was made in the '60s. Lee Hazlewood is kind of an interesting guy, and what it's all about is, indeed, I think, very controversial. And one of the questions we'll ask Nancy Sinatra: Should we get her on? And by the way, Frank Junior. They wrote and said, "Oh, Frank Junior is a big fan of the show as well." So you never know. Maybe he would even be willing to come on. That'll be fun. It'll be interesting and very, very controversial. It was the '60s, you know, and are certain questions that I have, but I would hold them for the interview. East of the Rockies, you're on the air. Hello.
 
 [01:14:21] Caller 5:  
 Hi, Art.
