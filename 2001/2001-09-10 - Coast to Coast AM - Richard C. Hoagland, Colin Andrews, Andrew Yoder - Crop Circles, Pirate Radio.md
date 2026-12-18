@@ -1038,7 +1038,7 @@ Just when you thought it was safe, to stop by your shortwave radio. You are list
 [01:21:59] Art Bell:  
 Okay, so there was one pirate IDing sort of, sort of. I say, here's another.
 
-[01:22:06] Pirate Broadcast (Recording):  
+[01:22:06] WKZP (K-Zap) Announcer (recording):  
 You're tuned into WKZP, K-Zap, 7.415 on the shortwave band.
 
 [01:22:19] Art Bell:  
