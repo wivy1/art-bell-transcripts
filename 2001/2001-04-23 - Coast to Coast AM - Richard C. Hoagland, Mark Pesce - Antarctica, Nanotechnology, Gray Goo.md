@@ -2060,7 +2060,7 @@ Yeah, yeah.
 So you're literally- out of the cable is coming the instructions to redesign the environment that you're in the midst of, around whatever drama is going to take place there, and whether that's a drama that you sit and watch as a member of the audience or you participate in.
 
 [02:29:27] Art Bell:  
-Mark, you know, even with Turn Off Your TV Week underway right now, word is that we watch on average about four or five hours of television. You know, the old two-dimensional, yes, nice color, but two-dimensional TV. Now we watch five hours, Mark, in that future that you're describing, not all that far distant. How you going to ever- I mean, you know, once they've been to Paris and all that, how you ever going to get them back?
+Mark, you know, even with Turn Off Your TV Week underway right now, word is that we watch on average about four or five hours of television. You know, the old two-dimensional, yes, nice color, but two-dimensional TV now. We watch five hours, Mark. In that future that you're describing, not all that far distant, how you going to ever- I mean, you know, once they've been to Paris and all that, how you ever going to get them back?
 
 [02:30:04] Mark Pesce:  
 Well, let me give you another example. I don't know if you've heard of a new game that's coming out called Majestic.
