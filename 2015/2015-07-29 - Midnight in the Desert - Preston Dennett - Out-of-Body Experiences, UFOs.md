@@ -636,7 +636,7 @@ Oh, it's amazing! I can't ask people enough to just try this. You know, if you s
 [00:45:19] Art Bell:  
 Well, I know a lot of people who have medical problems take off to Bangkok in Thailand, get them taken care of, come home with extra money. That's one kind of travel for your health, and you're talking about an entirely different one, which is just so much harder for me. I can never get past that buzz. Just never get past it. Well, this is, of course, Midnight in the Desert. I'm Art Bell.
 
-[00:47:07] Ross Mitchell:  
+[00:47:07] Ross Mitchell (recording):  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now here's Art.
 
 [00:47:14] Art Bell:  
@@ -909,7 +909,7 @@ Yeah, actually, you're very convincing. It's the tone of your voice and the enth
 [01:02:15] Art Bell:  
 Imagine this for a moment: you pop out of your body, you pop out on the other side, and there's the screaming lady and a hundred of her clones.
 
-[01:02:25] Ross Mitchell:  
+[01:02:25] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:02:38] Art Bell:  
@@ -1104,7 +1104,7 @@ Right. If you did, I doubt I'd be interviewing you right now. Preston Dennett is
 [01:15:02] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. Debris found in the Western Indian Ocean on Wednesday appears to be part of a Boeing 777, the same model as Malaysia Airlines Flight 370 that disappeared in 2014. A source close to the investigation says there's a unique element to the Boeing 777's wing flap component that Boeing observers believe- -iking resemblance to Michael Jackson. She says it certainly is very spooky. The image is so clear. Sometimes you can see these things in photos. It's an image of something, but you're almost willing it to be something else. But you look at it and it's clearly a face, and it does look like Michael Jackson. A physicist is building a time machine to reconnect with his dead father. His scientific papers were published years ago, filled with equations wrought by the energies of a younger man. But at 69, theoretical physicist Ron Mallett still goes to work every day to build a time machine. Boyd Mallett died when Ron was 10. He vowed as a boy to sail back through time in a device to warn the older Mallett of the heart attack that would take his life on the night of his 11th wedding anniversary. A University of Connecticut research professor who for years taught in the classroom, Mallett immersed himself in the mysteries of time and space, crafting equations derived from the work of Albert Einstein. This year is a milestone for both his heroes: the 100th anniversary of Einstein's general theory of relativity, that made time travel a serious topic among today's theoreticians, and the 60th anniversary of his father's death. The number of lectures that Mallett gives has doubled because of the Einstein anniversary. Their current model is a series of stacked ring lasers, each glowing green ring circulating at its level around a glass tube. The whole stack theoretically twisting the space inside. The equation near the beginning of his story was published in 2000 in the first of Mallett's two breakthrough scientific papers. It begins with the Greek letter omega and describes how a neutron can be moved or dragged because the space it occupies is being twisted by laser light. Einstein connected space and time. If space can be twisted, so can time, twisted and bent back onto itself to form loops. No longer linear, time becomes a circular highway that can be traveled in both directions, to the past and future. He says, "Think of a cup of coffee. The coffee represents empty space. The spoon is the laser stirring that space. Drop a coffee bean, a neutron, into the cup, and it swirls and swirls in the coffee vortex, pulled around by a process known to scientists as frame dragging. Enough intense swirling, space twists and time twists and loops back onto itself." Will Mallett finally succeed in this lifelong dream of building a time machine? Only time will tell. I'm Leo Ashcraft for Dark Matter News.
 
-[01:19:07] Ross Mitchell:  
+[01:19:07] Ross Mitchell (recording):  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer and call MITD55. That's MITD55.
 
 [01:19:20] Art Bell:  
@@ -1599,7 +1599,7 @@ And so I jumped, and I fell all the way down three stories.
 [01:38:03] Art Bell:  
 And lived to be on a radio program and tell about it, right? All right, Preston, hold tight. Ah, this is Midnight in the Desert. I'm Art Bell.
 
-[01:39:44] Ross Mitchell:  
+[01:39:44] Ross Mitchell (recording):  
 Midnight Matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:39:57] Art Bell:  
@@ -1809,7 +1809,7 @@ And then we catch snippets of this as we you know grade go down in a gradation t
 [01:54:04] Art Bell:  
 Huh. So I guess it's pretty common stuff. Boy, we have got to take a break, so we're gonna do that. With Preston Dennett as a guest, we indeed are raging through the night from the high desert and the great American Southwest. It just keeps getting better and better.
 
-[01:56:12] Ross Mitchell:  
+[01:56:12] Ross Mitchell (recording):  
 It's not radio, but it is what's next. To cast your ray of light into the darkness, Please call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:56:24] Art Bell:  
@@ -2008,7 +2008,7 @@ A landmark discovery was announced by NASA this month: the possibility of a seco
 
 The city of Berkeley, California, passed a law that goes into effect next month, requiring cell phone stores to inform customers about safety recommendations. The move reopened a decades-old debate about whether mobile phones cause brain tumors. The ordinance, called the Right to Know Law, will start to require retailers to give customers a handout or display a sign in stores telling them about federal regulations on the amount of radiation that cell phones can emit and the instructions on safe phone use. The information will also go beyond the current regulations by stating that children and anyone carrying their phone in a pocket or bra could be at increased risk of radiation exposure. What the law does not require is that consumers be provided information about the specific health risks of being exposed to radiation. Researchers say that it is highly probable that long-term cell phone use can cause brain tumors. In 2011, the World Health Organization classified the kind of low-energy radiation that cell phones emit as possibly carcinogenic because of a link between cell phone use and a type of malignant brain tumor called glioma and a benign brain tumor called acoustic neuroma. Both types of brain tumors are rare. About five in 10,000 adults are diagnosed with glioma in the United States every year, whereas about 10 in a million people develop acoustic neuromas every year. And you know Art Bell, he's been saying don't call the show on your cell phone for years. So maybe he's some kind of prophet. I'm Leo Ashcraft for Dark Matter News.
 
-[02:11:30] Ross Mitchell:  
+[02:11:30] Ross Mitchell (recording):  
 Wanna take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:11:41] Art Bell:  
