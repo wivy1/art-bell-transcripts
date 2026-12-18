@@ -1261,7 +1261,7 @@ Yes, it's real, and it's the descriptions that are generally out there with curr
 [01:51:37] Art Bell:  
 Wow, Major, hold tight. This really is good stuff. Major Ed Dames is my guest. I'm Art Bell, and you're listening to the CBC Network, stand by.
 
-[01:52:12] Ross Mitchell:  
+[01:52:12] Ross Mitchell (recording):  
 This is CBC.
 
 [01:52:16] Art Bell:  
