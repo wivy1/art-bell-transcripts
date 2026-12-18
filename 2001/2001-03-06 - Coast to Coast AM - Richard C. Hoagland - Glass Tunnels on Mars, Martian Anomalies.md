@@ -238,7 +238,7 @@ There will be more, Art. A model is only as good as its predictions. So let me m
 Absolutely.
 
 [00:20:02] Richard C. Hoagland:  
-Even though, of course, we found this thing first, and you know, we're not going to argue about that. But what you have then is a politically plausible individual who's ostensibly not part of the organization, basically calling attention to extraordinary things to which the agency can then, at some point in the next week or two weeks or months or six months, respond by looking and say, you know Arthur, call our attention to all these amazing things. Damn it if there's not some bizarre stuff down there. We got to go to Mars, and a lot of people are in this society will buy it. Not everybody, but they don't want everybody.
+Even though, of course, we found this thing first, and you know, we're not going to argue about that. But what you have then is a politically plausible individual who's ostensibly not part of the organization, basically calling attention to extraordinary things to which the agency can then, at some point in the next week or two weeks or months or six months, respond by looking and say, you know Arthur called our attention to all these amazing things. Damn it if there's not some bizarre stuff down there. We got to go to Mars, and a lot of people are in this society will buy it. Not everybody, but they don't want everybody.
 
 [00:20:41] Art Bell:  
 I'll buy it. I'll buy it.
@@ -391,7 +391,7 @@ Yeah, of course. So it'll be interesting. All right, now look, I want to turn fo
 Okay, this is one of the questions that Arthur asked because you know Malin doesn't do a very good job of tabulating his data, but we put on the web. And if you go to, you know, the program area of Art's site tonight and go over to the glass image line and click on that, you'll see a whole series of images that I uploaded to Keith earlier this evening while Frasier was in the background. That's why I was watching Frasier. I wanted something in the background while I was doing this grunt work.
 
 [00:26:58] Art Bell:  
-Well, it was odd that I saw it, did all the emails, and then called you, and you said, "I saw it." It was weird.
+Well, it was odd that I saw it due to all the emails, and then called you, and you said, "I saw it." It was weird.
 
 [00:27:05] Richard C. Hoagland:  
 Well, I got to tell you something here. I actually do watch Frasier, and I watch a few other things to keep track of what's going on in the country. You can't talk to people unless you know what people are interested in. I just wish I had had a heads up that Glenn was going to be on. Anyway, if you go to this image, we call it the Glass Tunnels of Mars revisited because we published this on the 7th of June last year.
@@ -931,7 +931,7 @@ That teardrop shape is about two miles long, and that structure is absolutely no
 Right?
 
 [00:50:26] Richard C. Hoagland:  
-This damn thing looked like something I would never have imagined I would ever see on Mars. Certainly not on this scale, two miles long. It looked biological. So I'm looking at this, and Mike and I are discussing it, and you know, Robin looked at it, and you know, with her medical background, she instantly realized it looked much more biological.
+This damn thing looked like something that I would never have imagined I would ever see on Mars. Certainly not on this scale, two miles long. It looked biological. So I'm looking at this, and Mike and I are discussing it, and you know, Robin looked at it, and you know, with her medical background, she instantly realized it looked much more biological.
 
 [00:50:47] Art Bell:  
 It does kind of look that way, but I'm not sure I can make that jump.
@@ -1093,7 +1093,7 @@ Little guys.
 Yes.
 
 [01:02:27] Richard C. Hoagland:  
-Tiny guys. So in that context, when he says large forms of life, he means bigger than a microbe. Now, in order to be seen from orbit, even Malin's camera, you got to be a lot bigger than a microbe.
+Tiny guys. So in that context, when he says large forms of life, he means bigger than a microbe. Now, in order to be seen from orbit, even with Malin's camera, you got to be a lot bigger than a microbe.
 
 [01:02:41] Art Bell:  
 Oh, absolutely.
