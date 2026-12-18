@@ -326,7 +326,7 @@ If I can explain, in, in the Hopi world, there are figures that are called kachi
 [00:38:04] Art Bell:  
 All right, Robert. I am Robert. I've got to interrupt. When we come back, I am going to read you what you are going to consider to be an extremely egotistical fax, and I want you to respond to it. So relax a few moments. We'll be right back to you. My guest is Robert Morning Sky, a Native American of the Hopi Nation, and this from the High Desert is Dreamland.
 
-[00:38:35] Unknown Speaker 2:  
+[00:38:35] WTAZ Station ID:  
 This is Talk 102, WTAZ, Morton-Peoria.
 
 [00:38:41] Art Bell:  
