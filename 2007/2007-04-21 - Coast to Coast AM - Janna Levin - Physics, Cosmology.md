@@ -862,7 +862,7 @@ I doubt that.
 I was you know a slightly sort of intense teenager and I wasn't that bad. I really wasn't that bad. But around my seventeenth birthday, I think it was, I was just it was clear that something needed to happen. And I'm the third daughter in my family, and I think my parents were happy to find a constructive alternative to my entering you know a really crazy teenage phase. And I was also I was in a car accident when I was seventeen. It was crazy, and I just essentially I didn't go back to high school, and I applied to college, and I just did it on a whim. Somebody pulled me aside from my high school, literally grabbed me by the elbow, and told me you should do this. This is you'll be happier, you'll be calmer, you'll be more settled, and I did. I applied to Barnard College in New York. It was the only school actually I applied to because it was such an awkward time. It wasn't an appropriate time for me to be applying to college, and by some very lucky fluke, they accepted me. I mean, it was just a act of generosity on their part.
 
 [01:52:21] Art Bell:  
-Well, you say you were seventeen, so you must been on the verge of graduation or fairly close.
+Well, you say you were seventeen, so you must have been on the verge of graduation or fairly close.
 
 [01:52:26] Janna Levin:  
 It was I turned seventeen that summer, and two months later, I went to college. So I was a year short. I was a year short.
@@ -1005,7 +1005,7 @@ Well, wormholes don't necessarily induce time travel. They just connect two regi
 The event horizon of a black hole.
 
 [02:15:24] Janna Levin:  
-The event horizon of a black hole does not induce time travel. It does slow down time relative to an observer far away. So let's say some poor astronaut is falling in towards a black hole, and I'm safe distance away in a spaceship, and I'm watching them. It would look to me like it's taking an infinite amount of time for them to fall through the black hole. But the astronaut, as far as they're concerned, thinks they pass right through the event horizon and right through to the down the throat of the black hole. So our perceptions of time become extremely relative.
+The event horizon of a black hole does not induce time travel. It does slow down time relative to an observer far away. So let's say some poor astronaut is falling in towards a black hole, and I'm a safe distance away in a spaceship, and I'm watching them. It would look to me like it's taking an infinite amount of time for them to fall through the black hole. But the astronaut, as far as they're concerned, thinks they pass right through the event horizon and right through to the down the throat of the black hole. So our perceptions of time become extremely relative.
 
 [02:15:53] Art Bell:  
 Any danger in CERN? CERN's work-they they actually may produce a small black hole. Any concerns about that, doctor?
@@ -1038,7 +1038,7 @@ Before we destroy ourselves.
 That's right.
 
 [02:21:56] Art Bell:  
-Okay, off to just over the hill for me, Las Vegas, Kish, I believe it is. You're on the air with Doctor Levin.
+Okay, off to just over the hill from me, Las Vegas, Kish, I believe it is. You're on the air with Doctor Levin.
 
 [02:22:04] Caller 17 (Kish):  
 Hi, Art. Good evening, Doctor Levin. Good to hear you, Art. Before I say something, I just want to tell you I'm 42 years old, and I remember listening to you as a teenager on 720 AM My mom would have to come in and tell me to turn the radio off because I've been an insomniac ever since I was a child.
