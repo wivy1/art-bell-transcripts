@@ -101,10 +101,10 @@ Well, I don't know, but it was on the front page of the New York Times. Strangel
 Now, further, as more of the UFO files began to be revealed. For example, in Hungary, the Minister of Defense decided that he must go public with some of these because it's become so urgent. So he began opening the top secret UFO files, and the reports are really pretty stunning. In fact, he himself had seen a UFO, and it was one of the reasons he wanted to reveal some of these long-suppressed and very hard-to-believe details. But around the time that these aliens landed in Voronezh, there were UFOs swarming over Hungary, and they seemed to be on some kind of surveillance thing related to military installations. They went from one military installation to another, and they seemed to check out their vehicles, their MIGs, and everything else. And when the guards tried to get rid of them, they put beams on them that made them sick. And it was just oh, just went on and on. Then further more material began to come out. And one of the most fascinating things is that the cosmonauts are all beginning to talk. The Ministry of Security of the Russian Federation has opened some of its files, and they said they see there's a detachment of observers from other worlds traveling in near Earth orbit. And what they have been able to reveal has come through one of the foremost cosmonauts. In fact, one of the pioneer cosmonauts. His wife has now got the recordings and the photographs and all kinds of details, and she came to America some years ago. And she just stunned the people when she gave a press conference because she opened the material and she showed, for example, that the Martian probe that the Soviets had sent to the Moon Phobos, had actually photographed a, well a fifteen mile long UFO, and
 
 [00:09:33] Art Bell:  
-Look, there is no question about that one. I've got it. I've got that photograph. Yeah,
+Look, there is no question about that one. I've got it. I've got that photograph.
 
 [00:09:37] Lynn Schroeder:  
-Good. Her name, by the way, was Colonel Marina Popovich, and her husband Victor Popovich, who is a very famous cosmonaut, and she was a jet pilot herself, and she also has a lot of stories that she's revealed, documented reports from other jet pilots, but also from cosmonauts. She has tapes that they play, of cosmonauts talking to the ground, who were in the space stations, all that sort of stuff, all coming out.
+Yeah, you do. Good. Her name, by the way, was Colonel Marina Popovich, and her husband Victor Popovich, who is a very famous cosmonaut, and she was a jet pilot herself, and she also has a lot of stories that she's revealed, documented reports from other jet pilots, but also from cosmonauts. She has tapes that they play, of cosmonauts talking to the ground, who were in the space stations, all that sort of stuff, all coming out.
 
 [00:10:04] Art Bell:  
 I really would like to get my hands on some of that. Now, as you know, we've got a probe that's July 4th due to hit Mars, and I say hit Mars because it's going to go blasting in, and then go bouncing down on the Martian surface. Do you all think that probe is going to make it, or do you think something will go wrong?
@@ -209,7 +209,7 @@ Now Cooper has made a couple of interesting statements.
 Yeah, and so has O'Leary,
 
 [00:18:37] Art Bell:  
-Brian O'Leary. Oh yes, of course.
+Oh, Brian O'Leary. Oh yes, of course.
 
 [00:18:40] Sheila Ostrander:  
 Yes.
@@ -494,7 +494,7 @@ Hi, happy birthday, Art.
 Oh, thank you.
 
 [00:42:51] Caller 3:  
-Oh, happy birthday. Sheila, I had read a book that my grandmother had over 40 years called Psychic Discoveries Behind the Iron Curtain, and I just wondered why this sudden burst, because it told about experiments. This book is over 40 years old that they the Russians had done, such as taking a mother rabbit down in a submarine, 10,000 feet underground under the ocean, killing each baby each hour, and the mother would go nuts.
+Oh, happy birthday. You're welcome. Sheila, I had read a book that my grandmother had over 40 years called Psychic Discoveries Behind the Iron Curtain, and I just wondered why this sudden burst, because it told about experiments. This book is over 40 years old that they the Russians had done, such as taking a mother rabbit down in a submarine, 10,000 feet underground under the ocean, killing each baby each hour, and the mother would go nuts.
 
 [00:43:25] Art Bell:  
 Really?
@@ -578,7 +578,7 @@ I'm sure that's true, and I'm sure the individual Russians pretty much were good
 Yeah, I think that's why they funded it to such a great extent. And what's so wonderfully ironic about this is work that truly was funded, probably for not very nice reasons at all, has come up and proven a couple things: that we are, perhaps, we have a non-material aspect to ourselves. It's come up with things that are basically spiritual, because we've just sort of touched on a bunch of experiments. But what they seem to be showing is that we are all connected, rabbit to rabbit, person, grass, plants. There is a connection, and that is the basis of most religions: that we are there's no separation. We are one, and it's the basis of the golden rule and basis of what you do counts. That kind of thing, it's essentially a spiritual idea, and it's like out of bad came good because they, this is from the point of hard scientists and military people, and I think Lyn Buchanan with Stargate said something rather like that too. That with their training in remote viewing, they again came to the point of understanding that human beings have a non-material nature, and also that if you connect the conscious and unconscious, which all these studies are trying to do, you can transform people and possibly transform society.
 
 [00:49:20] Art Bell:  
-All right. Well, if I were put you on the spot as somebody who would be a very fundamentalist religious type person would, and I would say you had better tell me this power comes from God, or I'm going to tell you it comes from the devil. How do you react?
+All right. Well, if I were to put you on the spot as somebody who would be a very fundamentalist religious type person would, and I would say you had better tell me this power comes from God, or I'm going to tell you it comes from the devil. How do you react?
 
 [00:49:39] Lynn Schroeder:  
 Well, everything comes from God would be my initial reaction.
@@ -707,7 +707,7 @@ Have heard it, yes.
 Yeah, it's really it does hit the spot. All right. With respect to concentration on and then contact from beyond, a tap on the shoulder. What do you think?
 
 [00:56:49] Lynn Schroeder:  
-I don't know. It could be or it couldn't be. That's one of the problems with this. It's the person themselves. I think has to decide which way they want to go with this. But there is something new that more or less knew that we did not get from the Russians, but from some other people, which is electronic way to try to communicate with the dead. And this has been going on in Europe like crazy for. Electronic. Yes, it's called electronic voice phenomena. It's been going on in Europe for about twenty years. It's even on television over there.
+I don't know. It could be or it couldn't be. That's one of the problems with this. It's the person themselves. I think has to decide which way they want to go with this. But there is something new that more or less new that we did not get from the Russians, but from some other people, which is electronic way to try to communicate with the dead. And this has been going on in Europe like crazy for. Electronic. Yes, it's called electronic voice phenomena. It's been going on in Europe for about twenty years. It's even on television over there.
 
 [00:57:17] Art Bell:  
 Is this the business where you take a tape recorder?
@@ -731,7 +731,7 @@ Yeah, but you also what they were getting. A lot of this is written up, particul
 Yeah, but imagine if you ran a recorder, and a portion of this three-hour program were to appear, you'd probably be totally freaked out because you'd hear obscure little phrases like afterlife or psychic or remote viewing or dead grandfather or who knows what you'd hear, but it would freak you out.
 
 [00:58:36] Lynn Schroeder:  
-Well, it probably wouldn't talk to you, and they also do it for a very specific length of time. In other words, so I don't know. I'm not arguing. I'm just saying. I hear you. You're open-minded. Try it. All right. Do it yourself.
+Well, it probably wouldn't talk to you, and they also do it for a very specific length of time. In other words, so I don't know. I'm not arguing. I'm just saying, if you're open-minded, try it. All right. Do it yourself.
 
 [00:58:46] Art Bell:  
 East of the Rockies, you're on the air with Sheila Ostrander and Lynn Schroeder. Hi. Where are you?
