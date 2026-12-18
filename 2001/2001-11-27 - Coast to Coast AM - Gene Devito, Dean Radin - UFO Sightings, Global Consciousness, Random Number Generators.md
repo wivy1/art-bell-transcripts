@@ -2126,13 +2126,13 @@ Your present book, is it available, I don't know, in bookstores or on `amazon.co
 You can get it within a day or two from Amazon, or any bookstore can order it.
 
 [02:36:11] Art Bell:  
-Okay, okay. A lot of people are going to want to read what you have written, The Conscious Universe: The Scientific Truth of Psychic Phenomena, and you can get it at `Amazon.com` at a steep discount. No doubt. I don't know how they stay in business doing what they do, but.
+Okay, okay. A lot of people are going to want to read what you have written, The Conscious Universe: The Scientific Truth of Psychic Phenomena, and you can get it at `amazon.com` at a steep discount, no doubt. I don't know how they stay in business doing what they do, but-
 
 [02:36:26] Dean Radin:  
 Well, so you better buy it now.
 
 [02:36:27] Art Bell:  
-You better buy it now. I really, really, really want to thank you for being here tonight, and I hope that you will come back and do this with us again. I have great mixed feelings about what we've talked about tonight, and I suppose that's a healthy... I hope that's a healthy thing, Doctor. Thank you.
+So you better buy it now. I really, really, really want to thank you for being here tonight, and I hope that you will come back and do this with us again. I have great mixed feelings about what we've talked about tonight, and I suppose that's a healthy... I hope that's a healthy thing, Doctor. Thank you.
 
 [02:36:48] Dean Radin:  
 You're welcome.
