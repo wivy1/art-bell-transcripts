@@ -645,7 +645,7 @@ Excuse me, but you said it about a month ago, and I have called at least a half 
 [00:52:21] Art Bell:  
 Well, it's your only solution, my dear. So I suggest you keep at it, and if they can do it, they will. From the High Desert, this is Coast to Coast AM. Sylvia Browne next.
 
-[00:53:34] Unknown Speaker 1:  
+[00:53:34] KOMO news intro:  
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic and weather station, and the home of the Huskies.
 
 [00:54:44] Unknown Speaker 3:  
@@ -2890,7 +2890,7 @@ All right.
 [03:47:47] Art Bell:  
 All right. Stay right there, Sylvia Browne, who I think just about everybody knows is my guest, and she will be here. Therefore, this will be a four-hour program. I repeat, a four-hour program. To get a copy of this program, you may call 24 hours a day, 1-800-917-4278. That's 1-800-917-4278. This is Coast to Coast AM.
 
-[03:50:14] Unknown Speaker 1:  
+[03:50:14] KOMO news intro:  
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station, and the home of the Huskies.
 
 [03:50:38] Unknown Speaker 3:  
