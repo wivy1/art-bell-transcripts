@@ -1355,7 +1355,7 @@ Hello, Art. Hello. Yeah, this is Chuck in Fairbanks, Alaska.
 Hi, Chuck.
 
 [01:14:38] Caller 2 (Chuck):  
-Yeah, and I listen at night. I carve fossilized ivory and bone, and I also deal in fossils. Oh. And I had a customer who I sold a very, very rare fossil to as a bear, and it was a huge monster bear. And he last summer he called and he said, " Look, I got this film crew from England, and they're flying up, and they want to-they want to take pictures of where this bear is. And I showed them around a little bit, and we went to some mines. I took them in an underground mine where there's a mammoth skull. And just to make a long story short, it was real interesting. These are some premier videographers on documentaries and medical things. And they called me oh a few weeks later. They says, " Look, we're looking for," and I really didn't even know what this is all about. But they're looking-we're looking for some meat that is anywhere from a hundred to you know five hundred thousand years old. Now,
+Yeah, and I listen to you at night. I carve fossilized ivory and bone, and I also deal in fossils. Oh. And I had a customer who I sold a very, very rare fossil to. It was a bear, and it was a huge monster bear. And he last summer he called and he said, " Look, I got this film crew from England, and they're flying up, and they want to-they want to take pictures of where this bear is. And I showed them around a little bit, and we went to some mines. I took them in an underground mine where there's a mammoth skull. And just to make a long story short, it was real interesting. These are some premier videographers on documentaries and medical things. And they called me oh a few weeks later. They says, " Look, we're looking for," and I really didn't even know what this is all about. But they're looking-we're looking for some meat that is anywhere from a hundred to you know five hundred thousand years old. Now,
 
 [01:15:34] Art Bell:  
 Why would anybody want that?
@@ -1400,7 +1400,7 @@ Yeah, they're meatballs. These are chunks of walrus meat, and it's wrapped up in
 How are you able to tell the age? How do you determine?
 
 [01:18:08] Caller 2 (Chuck):  
-Well, the the way we can tell, and I got a video of all this. You know, I I took a video camera and I videoed the guy pulling this out of the hole. We went the village, like I say, is two thousand years old, and we went to the oldest. This came out of one of the oldest sites of the village where these people hadn't lived or anybody had anything to do with it for you know like five hundred years. And the ground is, as you know, appears permanently frozen.
+Well, the the way we can tell, and I got a video of all this. You know, I I took a video camera and I videoed the guy pulling this out of the hole. We went the village, like I say, is two thousand years old, and we went to the oldest. This came out of one of the oldest sites of the village where these people hadn't lived or anybody had anything to do with it for you know like five hundred years. And the ground is, as you know, up here is permanently frozen.
 
 [01:18:32] Art Bell:  
 Yes.
@@ -1993,7 +1993,7 @@ Hi, Art. My name's Doug. I live in Bozeman, Montana.
 Yes, sir.
 
 [01:43:53] Caller 7 (Doug):  
-Yeah, I have a. It's kind of crazy calling, and actually, just because I never-I always considered myself a fan of yours, but I never thought that anything strange would ever happen to me. My wife and I recently moved into a house. Oh, I'd say about a year ago, and and it has a lot of weird things that happen in it. Anywhere from late at night, I come home from work. I work the graveyard shift, and laying on the couch, kind of getting ready for bed.
+Yeah, I have a. It's kind of crazy calling in, actually, just because I never-I always considered myself a fan of yours, but I never thought that anything strange would ever happen to me. My wife and I recently moved into a house. Oh, I'd say about a year ago, and and it has a lot of weird things that happen in it. Anywhere from late at night, I come home from work. I work the graveyard shift, and laying on the couch, kind of getting ready for bed.
 
 [01:44:26] Art Bell:  
 Sure.
@@ -2594,7 +2594,7 @@ Just coming the other way. And I must have missed that thing by inches. I mean, 
 Yeah, I've been, I've been in the, I've gone right through that countryside actually.
 
 [02:19:43] Caller 12 (Dave):  
-You probably have passed our old house in. It's next to Tsujira. And
+You probably have passed our old house in. It's next to Tsuchiura. And
 
 [02:19:49] Art Bell:  
 Yeah, as you as you move out of Tokyo by train, you you do that. You pass right through rice paddies.
