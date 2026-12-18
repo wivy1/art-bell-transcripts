@@ -29,7 +29,7 @@ Awesome, me too. And awesome.
 And he says, "Well, you know those effects aren't even finished."
 
 [00:05:24] Art Bell:  
-Yeah, I gasped. I, you know, we watched the trailer. My wife and I, wow.
+Yeah, I gasped. I, you know, we watched the trailer, and my wife and I, wow.
 
 [00:05:28] Whitley Strieber:  
 Everybody in the theater gasped.
@@ -56,13 +56,13 @@ Maybe a musical. A musical. Well, they did that with Auntie Mame. I mean, there 
 I like it. Global Superstorm, the musical.
 
 [00:06:13] Whitley Strieber:  
-The most depressing musical. No, it's no, but the novel, the move, the script just read like a house of fire. It was awesome, and so I do know what it is. I mean, I've seen it, and I can't talk about it at all.
+The most depressing musical. No, it's no, but the novel, the move, the script just read like a house of fire. It was awesome, and so I do know what it is. I mean, I've seen it, but I can't talk about it at all.
 
 [00:06:28] Art Bell:  
 Yeah.
 
 [00:06:29] Whitley Strieber:  
-And I have promised not to, and they deserve that because they've spent a lot of money on this, and all I can assure you is, if you have one second of quiet time in that movie, I will be very surprised. It's a it's really going to be something else.
+I mean, I have promised not to, and they deserve that because they've spent a lot of money on this, and all I can assure you is, if you have one second of quiet time in that movie, I will be very surprised. It's a it's really going to be something else.
 
 [00:06:49] Art Bell:  
 And well, they better hurry up and get it out May 28th, right? Because you know the way the weather is going right now, we'll be there before. Theaters will be empty. It'll be all over.
@@ -242,7 +242,7 @@ I'm not ready to find that out. In any case, I've got a family in here, and this
 Uh huh.
 
 [00:25:05] Whitley Strieber:  
-I go into the house. I get back up into my bedroom. I sit on the side of the bed, and no sooner have I sat down than I felt someone come into that room. I did not see anybody. I couldn't see them there or whatever, but it was a palpable feeling. It scared the living daylights out of me. I, the next thing I knew, I was plunged into a reliving, and this is not a dream. It is not a memory. It was not a hallucination. It was a whole different ball wax type of experience, a reliving of the moment in babyhood with the furniture in my mother's room towering around me-a moment I had never remembered, never. It was in the amnesia babyhood. First walking. First walking.
+I go into the house. I get back up into my bedroom. I sit on the side of the bed, and no sooner have I sat down than I felt someone come into that room. I did not see anybody. I couldn't see them there or whatever, but it was a palpable feeling. It scared the living daylights out of me. I, the next thing I knew, I was plunged into a reliving, and this is not a dream. It is not a memory. It was not a hallucination. It was a whole different ball wax type of experience, a reliving of the moment in babyhood with the furniture in my mother's room towering around me-a moment I had never remembered, never. It was in the amnesia of babyhood. First walking. First walking.
 
 [00:25:58] Art Bell:  
 Yeah.
@@ -254,7 +254,7 @@ Now, Art, am I telling you a story about something evil, something good?
 I'm not sure.
 
 [00:26:06] Whitley Strieber:  
-Neither am I, or something we just do not even begin to understand. But here's a caveat: we have to look is what is there on the ground. People tell me, well, keep telling me, well, you've changed. You used to think this was really cool and fascinating.
+Neither am I, or something we just do not even begin to understand. But here's a caveat: we have to look at what is there on the ground. People tell me, well, keep telling me, well, you've changed. You used to think this was really cool and fascinating.
 
 [00:26:23] Art Bell:  
 Right
@@ -329,7 +329,7 @@ Thrive. Thrive. Okay, yeah.
 It is denying somebody their right to thrive.
 
 [00:32:03] Art Bell:  
-Thrive. Another word is to live. To and to live to not just live, but to live to the fullest. In other words,
+Thrive. In other words, to live. To and to live to not just live, but to live to the fullest. In other words,
 
 [00:32:13] Whitley Strieber:  
 Yeah. To thrive.
@@ -395,7 +395,7 @@ Yes.
 Because you know, people are saying, "Well, we need to arm ourselves," and I'm thinking to myself, "How? How? What do we do? If this is really bad, what do we do?"
 
 [00:36:33] Art Bell:  
-Well, people don't like bad news, Whitley. I know they do. They really don't. And if you tell them that the alien presence may well be negative, they react poorly to that, and they generally, as you found out, try and shoot the messenger.
+Well, people don't like bad news, Whitley. I know they don't. They really don't. And if you tell them that the alien presence may well be negative, they react poorly to that, and they generally, as you found out, try and shoot the messenger.
 
 [00:36:49] Whitley Strieber:  
 Right. Well, I've been shot as a messenger for a long time.
