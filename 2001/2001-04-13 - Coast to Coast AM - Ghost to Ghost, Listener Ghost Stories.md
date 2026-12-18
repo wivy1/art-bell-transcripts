@@ -1915,13 +1915,13 @@ I could have guessed.
 And oh, maybe a month or two later. Not the running or the chasing, but I'm laying in my bed, and yes, most people say, "Oh, you just fell asleep." Well, I'm staring at my door, and- excuse me, my closet door. Like you were saying, you don't like your open door closet, right? And I don't know if I was hallucinating. I wasn't drunk, wasn't doing drugs, but I'm going to sleep. I thought, and boom, there's the eyes, just like that.
 
 [02:01:04] Art Bell:  
-In the closet.
+In the closet?
 
 [02:01:05] Caller 26:  
 Coming out of the closet.
 
 [02:01:06] Art Bell:  
-Coming out of the closet.
+Coming out of the closet?
 
 [02:01:07] Caller 26:  
 No, no silhouette.
