@@ -1501,7 +1501,7 @@ I wish you good health, very much success in your new radio station, and your he
 Well, that's very nice of you, sir. Thank you.
 
 [01:06:07] Caller 24:  
-I want to predict that the Titans win a Super Bowl, but I'm scared too, because I'm from Nashville.
+I want to predict that the Titans win a Super Bowl, but I'm scared to because I'm from Nashville.
 
 [01:06:13] Art Bell:  
 Well, I just someone just did that before you.
@@ -1915,7 +1915,7 @@ Hi, Art.
 Hi.
 
 [01:26:38] Caller 29 (Jude):  
-How you doing?
+How are you doing?
 
 [01:26:39] Art Bell:  
 Okay.
@@ -2038,7 +2038,7 @@ Hi.
 Hi. Happy New Year.
 
 [01:32:18] Art Bell:  
-And you?
+And to you.
 
 [01:32:19] Caller 31:  
 My prediction probably isn't as dire as everybody else's, but
@@ -2119,7 +2119,7 @@ What?
 Go ahead.
 
 [01:34:49] Caller 32 (Michelle):  
-Okay. I'm starting on the west coast: Seattle, Portland, San Francisco, L.A., Chicago, Detroit, Houston, Dallas, New York City, Baltimore. And I kind of raised my eyebrows at that one. Why Baltimore? But Washington D.C. and Miami. And that ten out of twelve, it would actually happen. So. Just felt it was my, like you said, duty to call that in.
+Okay. I'm starting on the west coast: Seattle, Portland, San Francisco, L.A., Chicago, Detroit, Houston, Dallas, New York City, Baltimore. And I kind of raised my eyebrows at that one. Why Baltimore? But Washington D.C. and Miami. And that ten out of twelve, it would actually happen. So I just felt it was my, like you said, duty to call that in.
 
 [01:35:19] Art Bell:  
 Well, I do notice Las Vegas was not on your list.
@@ -2278,7 +2278,7 @@ From coast to coast and worldwide on the internet, this is Coast to Coast AM wit
 Time does seem absolutely inevitable, doesn't it? I wonder if in the end it'll turn out time is malleable. We're predicting for the year 2004, and we'll get right back to it. Once again, we plunge into the business of predicting for the year immediately ahead. Now that's a pretty serious matter, the year immediately ahead. Do you really think it will be marked by the kind of tragedy and boy, I tell you, this is one dark list we're making this year, really a dark list. And we're coming up on number 79 by my count. And so, number 79, the first-time caller line is on the air, and no doubt prepared to put something in that position. Hello there.
 
 [01:44:34] Caller 34 (Hannah):  
-Hello, Art. This is just wonderful. This is Hannah. I'm in Western Arkansas.
+Hello, Art. This is just wonderful. This is Hannah, and I'm in Western Arkansas.
 
 [01:44:39] Art Bell:  
 Hi, Hannah.
@@ -2470,7 +2470,7 @@ That's right.
 Okay. It's number 83: Art to write another book, huh?
 
 [01:53:43] Caller 38 (Max):  
-Yeah, I'm not sure the topic, but I feel that it may get a hint towards being possibly hit towards the movies.
+Yeah, I'm not sure of the topic, but I feel that it may get a hint towards being possibly hit towards the movies.
 
 [01:53:53] Art Bell:  
 Okay. All right. Well, we shall see. I've had another book in my head. Which is the beginning of the end. Usually, when it comes to books, it will haunt you until you sit down and do it. When you write books, that's the way it is.
@@ -2824,7 +2824,7 @@ Hi, my name is Joel from L.A.
 Okay, Joel. The mighty KFI, of course.
 
 [02:11:47] Caller 44 (Joel):  
-Yeah, there we go. Best station there. I wanted to give you my prediction. It's sort of something that has, you know, I've seen for quite a while. You know, but I feel that the American government already knows where Bin Laden is and weapons of mass destruction. I believe that later on this year, these things will be found. You know, and it's sort of like it makes me feel like this stuff is going to be found just before the election, and on both counts, on both those counts.
+Yeah, there we go. There we go. Best station there. I wanted to give you my prediction. It's sort of something that has, you know, I've seen for quite a while. You know, but I feel that the American government already knows where Bin Laden is and weapons of mass destruction. I believe that later on this year, these things will be found. You know, and it's sort of like it makes me feel like this stuff is going to be found just before the election, and on both counts, on both those counts.
 
 [02:12:33] Art Bell:  
 Well, both Bin Laden and weapons of mass destruction found that really would be something. But you do you honestly believe that the A know where Bin Laden is, know where the WMDs are, and will actually hold this information, and then have a sort of a pseudo discovery right before the election. You are that cynical.
