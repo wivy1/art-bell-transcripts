@@ -110,7 +110,7 @@ I know, but the thing is, my sister I slept on a top bunk and she slept on a low
 Okay, so you've got a witness.
 
 [00:24:51] Caller 2:  
-I have many witnesses. My sister from my other another bedroom saw bright light shining under the door from my room. So, and my sister who was deaf, I was trying to explain to my mother the following day that what had happened to me, and how I felt totally changed about I wasn't just a regular kid anymore. I was more global. I thought if this was I was a person in Africa, I would see it as a familiar form as a child in Africa, and I became very world you know conscious and actually did end up traveling as a national person's wife visit different countries, and then when I was in Hartford, I was going over to from Simsbury to have lunch with my husband, and I was like summoned to look up in the sky. And I looked up there, and there was a silver disc up there. As soon as I saw it, it dashed behind this only white cloud that was over the city.
+I have many witnesses. My sister from my other another bedroom saw bright light shining under the door from my room. So, and my sister who was deaf, I was trying to explain to my mother the following day that what had happened to me, and how I felt totally changed about I wasn't just a regular kid anymore. I was more global. I thought if this was I was a person in Africa, I would see it as a familiar form as a child in Africa, and I became very world you know conscious and actually did end up traveling as a national person's wife to visit different countries, and then when I was in Hartford, I was going over to from Simsbury to have lunch with my husband, and I was like summoned to look up in the sky. And I looked up there, and there was a silver disc up there. As soon as I saw it, it dashed behind this only white cloud that was over the city.
 
 [00:25:52] Art Bell:  
 When you said summoned to look into the sky, you mean you had some sort of mental pressure to look up?
@@ -338,7 +338,7 @@ There you have it.
 But not of ufology. I don't think. You know, the funny thing is, Art. When I started off a long time ago, I was young. Let's put it that way, in my twenties. And I used to remind J. Allen Hynek that he was the same age as my father, which he didn't much appreciate.
 
 [00:39:02] Art Bell:  
-I know. All right, I got a email from a listener that might be a good way to start. He says, "Mr. Friedman's website, of all the things it does say, doesn't address why he got into his line of work. In other words, proving UFOs are real must be incredibly frustrating to spend your life and your time that way. And I'm wondering, what kind of events got him going in that direction?"
+I know. All right, I got an email from a listener that might be a good way to start. He says, "Mr. Friedman's website, of all the things it does say, doesn't address why he got into his line of work. In other words, proving UFOs are real must be incredibly frustrating to spend your life and your time that way. And I'm wondering, what kind of events got him going in that direction?"
 
 [00:39:24] Stanton Friedman:  
 Well, it wasn't any event at all, except I was ordering books from a mail order discount book place in New York. I needed one more book so I wouldn't have to pay shipping, and there was The Report on Unidentified Flying Objects by Air Force Captain Edward Ruppelt. This was in 1958. I was working as a quite young nuclear physicist on nuclear airplanes, a big project, great fun, exciting. And I figured three things: one, it wasn't going to cost me anything. It was $2.95 marked down to a buck, which is what shipping would have been. Two, the guy who was involved, Edward Ruppelt, been head of Project Blue Book. He ought to know what he was talking about. He was head of it in the early '50s. And three, the Air Force was a co sponsor of our program with the Atomic Energy Commission. Between them, we were spending $100 million a year. This was not a small program. And so I figured if these things are real and if they use nuclear power, would certainly help our program. And so, I got the book. I read the book. Shared it with the neighbor, ten years older than I was. Charlie, an engineer, he was more impressed than I was. We both moved away. I moved to California. Had a good librarian. Read fifteen more books, some of which were absolute junk. And if I'd read them first, I probably would never have read another book. And then I made the great discovery of a privately published version of the largest study ever done on UFOs, Project Blue Book Special Report Number 14, largest unclassified study. Lord knows what the government has. And this shocked me because I'm a data hound, and there were 240 charts, tables, graphs, and maps. You know, I was in data heaven. But the guy included, Leon, Doctor Leon Davidson, had gotten a copy of this thing. Came out in '55, and this was much, it was a few years later, obviously. And he included the press release. The report itself was never distributed by the Air Force, but the press release was, and it was clear that they were lying through their teeth. That shocked me. I was working under security, so what?
@@ -704,7 +704,7 @@ Yeah, and they've had manned flights, and more. How many? Two people in this las
 Yes.
 
 [01:04:06] Stanton Friedman:  
-It's truly incredible, and I was very impressed. And some of the papers were technical, judging by the abstracts that I saw. And you know, there is some conspiracy theorists over there. Let me give you a strange example: people in Hong Kong who drive on the English side of the road, you know, thought that John Mack must have been assassinated. You know how could he get hit by a car?
+It's truly incredible, and I was very impressed. And some of the papers were technical, judging by the abstracts that I saw. And you know, there is some conspiracy theorists over there. Let me give you a strange example of people in Hong Kong who drive on the English side of the road, you know, thought that John Mack must have been assassinated. You know how could he get hit by a car?
 
 [01:04:32] Art Bell:  
 I know,
@@ -1090,7 +1090,7 @@ Maybe I'm doing exactly what they want.
 Yeah, same answer. In other words, so much so that somebody wants you to keep going in the direction you're going for whatever their reason.
 
 [01:31:12] Stanton Friedman:  
-They're certainly well aware of me. I've had Air Force colonel sitting next to me at lectures, dinner lectures, you know. And so, you know, when that first somebody sent you an email about you know, and why am I so must be terribly frustrating and stuff like that.
+They're certainly well aware of me. I've had Air Force colonel sitting next to me at lectures, dinner lectures, you know. And so, you know, when that first somebody sent you an email about you know, and why am I so frustrated, must be terribly frustrating and stuff like that.
 
 [01:31:29] Art Bell:  
 That's right.
@@ -1690,7 +1690,7 @@ So you think you believe they're here to quarantine us
 To keep us from taking our brand of friendship hostility out there. Now we do have reports of huge motherships between let's say 0.6 and 1.2 miles long. That's a big one, and you got a whole bunch of little Earth excursion modules, so they could be doing multiple purpose trips, if you will. But you see, unlike the SETI people, I think we're surrounded by civilizations.
 
 [02:09:08] Art Bell:  
-Well, one can point to the fact that we went to the moon, haven't done in a long time, Stanton. That our manned program is stopped. That we're unlikely to go to Mars, no matter what we say. That the whole space that someone back when essentially told us stop that, and we did, or something.
+Well, one can point to the fact that we went to the moon, haven't done it in a long time, Stanton. That our manned program is stopped. That we're unlikely to go to Mars, no matter what we say. That the whole space that someone back when essentially told us stop that, and we did, or something.
 
 [02:09:33] Stanton Friedman:  
 That's a possibility, and I have suggested that you know stay the heck. Why weren't Apollo 18 and 19 launched? They were built. The astronauts were selected.
