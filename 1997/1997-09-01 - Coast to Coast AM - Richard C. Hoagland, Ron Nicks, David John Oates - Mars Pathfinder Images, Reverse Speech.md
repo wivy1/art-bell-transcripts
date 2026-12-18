@@ -2294,8 +2294,11 @@ You don't think that someone's trying to tell us something between the lines, do
 [03:16:53] Art Bell:  
 I don't know. Maybe looking for the lost ark. I have no idea. But that is strange, Richard. I'll give you that.
 
-[03:17:01] Richard C. Hoagland:  
-Why Indiana Jones of all things? This is only the beginning of the story.
+[03:17:01] Art Bell:  
+Why Indiana Jones of all things?
+
+[03:17:04] Richard C. Hoagland:  
+This is only the beginning of the story.
 
 [03:17:06] Art Bell:  
 Are they taunting us?
