@@ -4,7 +4,7 @@
 **Guest:** Norio Hayakawa  
 **Topics:** Area 51 March, Lewinsky Scandal, Open Lines  
 
-[00:00:00] Ross Mitchell:  
+[00:00:00] Ross Mitchell (recording):  
 Nights at nine on AM 1500 KSTP. You're listening to Coast to Coast AM with Art Bell from the Kingdom of Nye. Now, here again is Art.
 
 [00:00:24] Art Bell:  
