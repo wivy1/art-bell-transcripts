@@ -246,7 +246,7 @@ This is Ty from the state of Tennessee.
 Hi, Ty.
 
 [00:32:03] Caller 6 (Ty):  
-I am. Oh, hello. I've been supporting Coast to Coast, and I love you guys for 16 years, and I'm glad to do it. But I have noticed recently a very disturbing trend in the direction of the show that Mister Noory is taking some weekdays, and it seems to be in a very limbo type direction of the direction of Jesus and political matters. And to me, that's just not the spirit of Coast to Coast.
+I am. Oh, hello. I've been supporting Coast to Coast, and I love you guys for 16 years, and I'm glad to do it. But I have noticed recently a very disturbing trend in the direction of the show that Mister Noory is taking some weekdays, and it seems to be in a very Limbaugh-type direction of the direction of Jesus and political matters. And to me, that's just not the spirit of Coast to Coast.
 
 [00:32:27] Art Bell:  
 Did you say in the direction of Jesus and political matters?
@@ -1370,7 +1370,7 @@ All right, Barbara, stand by, and we'll catch you on the flip side of this hourl
 Thank you for saying that.
 
 [01:57:36] Art Bell:  
-Well, it's just simply because I believe it. It's that simple. We should move quickly. We have a few to go here and some rough ones, from what I can see. Number fifteen.
+Well, it's just simply because I believe it. It's that simple. We should move quickly. We have a few to go here and some more rough ones, from what I can see. Number fifteen.
 
 [01:57:46] Barbara McBeath:  
 Okay, on this one, we had just put the laptop in a room and had left, and with the condenser mic, and had left the building. And so, when Brendan came across this, he was looking at a visual screen on the computer, going back over the you know for voices, and this thing had a spike in it, so there was nothing said before this clip. It was quiet, and also this voice is not looped like the other ones that we previously listened to. This little, it's a little child, and we're not sure either. Says he cut my face or he touched my face, but he goes on and on, and you can hear the stress in his voice.
@@ -1478,7 +1478,7 @@ Yeah.
 It's dead. It's dead.
 
 [02:03:43] Art Bell:  
-I wouldn't want to be in an 18-wheeler flying across somewhere in the middle of the country in the middle of the night, listening to this. God, yeah, it's dead. I guess it said it's dead.
+I wouldn't want to be in an 18-wheeler just flying across somewhere in the middle of the country in the middle of the night, listening to this. God, yeah, it's dead. I guess it said it's dead.
 
 [02:03:54] Barbara McBeath:  
 I hear he's dead, but
