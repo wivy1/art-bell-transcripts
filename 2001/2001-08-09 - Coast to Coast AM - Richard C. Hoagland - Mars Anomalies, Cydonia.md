@@ -1007,16 +1007,16 @@ So it is so simple. There are people, for instance, there is a guy in Boston who
 Well, it's following the space station, for example, which is very bright and very easy to see. It comes roaring over us here, and it's bright. It's as bright almost as Venus, and if you take a very strong pair of binoculars, you can even see the solar panels on it. You can see the shape, and so it's very exciting. My only problem, Richard, I mean my advantage is I've got this webcam. So if I can get something married, I can put the shots up on the web and just let it continue to scroll. So I'm all for that. Listen, back to Mars. Why is Mars a mystery?
 
 [00:45:27] Richard C. Hoagland:  
-Well, because when you start looking at it with the eye and then with a telescope, like for instance Percival Lowell did at the turn of the century, he thought he saw this faint webbing of artificial lines that indicated there was somebody home, somebody building something, somebody digging something.
+Well, because when you start out looking at it with the eye and then with a telescope, like, for instance, Percival Lowell did at the turn of the century, he thought he saw this faint webbing of artificial lines that indicated that there was somebody home, somebody building something, somebody digging something.
 
 [00:45:44] Art Bell:  
-The famous
+The famous-
 
 [00:45:46] Richard C. Hoagland:  
-Canals
+Canals.
 
 [00:45:46] Art Bell:  
-Canals, yeah
+Canals, yeah.
 
 [00:45:48] Richard C. Hoagland:  
 Yeah, which were actually discovered in 1877 by an Italian astronomer named Schiaparelli. Well, for 30, 40 years up until the first couple of decades of this century, a little longer, everybody was intensely debating the canals on Mars, like they have debated now Cydonia and the face and all that, because it looked as if, with the technology we had, pretty good telescopes, that somebody might be doing massive global engineering.
@@ -1031,7 +1031,7 @@ From the polar caps. Yeah, and the other half thought those first half were craz
 Right,
 
 [00:46:33] Richard C. Hoagland:  
-Which is kind of the way the whole Face on Mars thing is now divided. Half the folks think they're there, and you know somebody built them or built it, and there's an ancient civilization and ruins. And the other half thinks that us half, you know, because I obviously am in that camp, are totally out to lunch. Well, as this debate has evolved, we suddenly entered the space age. This was now in 1957, and in the early-mid '60s, in '65, we the United States, the world, because we represented the world at that time, because the Russians had not been able to achieve this, we sent our first unmanned spacecraft to Mars called Mariner 4.
+Which is kind of the way the whole Face on Mars thing is now divided. Half the folks think they're there, and you know somebody built them or built it, and there's an ancient civilization in ruins. And the other half thinks that us half, you know, because I obviously am in that camp, are totally out to lunch. Well, as this debate has evolved, we suddenly entered the space age. This was now in 1957, and in the early-mid '60s, in '65, we the United States, the world, because we represented the world at that time, because the Russians had not been able to achieve this, we sent our first unmanned spacecraft to Mars called Mariner 4.
 
 [00:47:13] Art Bell:  
 Right,
