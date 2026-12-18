@@ -631,7 +631,7 @@ Yeah, but I can't control a semi accident that comes out of happenstance and ser
 [00:43:15] Art Bell:  
 All right, we'll talk about that, David. We're at the top of the hour, so stand by. David Adair is my guest. This is Coast to Coast AM.
 
-[00:43:30] Ross Mitchell:  
+[00:43:30] Ross Mitchell (recording):  
 Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [00:44:35] Art Bell:  
@@ -973,7 +973,7 @@ I'll tell you about a mishap when we come back.
 [01:03:29] Art Bell:  
 All right, all right. David Adair is my guest, and just wait till you see where we're going with this. Eventually to an area adjacent to me right now. I'm out here in the desert near Area 51, otherwise known as Dreamland. This is Coast to Coast AM. I'm Art Bell, and we will be right back.
 
-[01:04:34] Ross Mitchell:  
+[01:04:34] Ross Mitchell (recording):  
 Talk with Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [01:04:48] Art Bell:  
@@ -1621,7 +1621,7 @@ Yeah, it had actually a core breach has occurred.
 [01:43:19] Art Bell:  
 All right, all right, hold your story. We're at the bottom of the hour. What do you think? He was about to examine folks. David T. Adair dreamed is my guest. I'm Art Bell, and this is Coast to Coast AM. We'll be right back.
 
-[01:44:14] Ross Mitchell:  
+[01:44:14] Ross Mitchell (recording):  
 You're hearing Coast to Coast AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [01:45:07] Art Bell:  
@@ -2212,7 +2212,7 @@ Right.
 [02:23:52] Art Bell:  
 All right, David, hold on. We're at the bottom of the hour. The clock rules, and I've got to break away from the High Desert. I'm Art Bell with David Adair. This is Coast to Coast AM.
 
-[02:24:01] Ross Mitchell:  
+[02:24:01] Ross Mitchell (recording):  
 To talk with Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now here again is Art Bell.
 
 [02:24:48] Art Bell:  
