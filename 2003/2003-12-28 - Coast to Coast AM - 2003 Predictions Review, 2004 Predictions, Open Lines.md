@@ -211,7 +211,7 @@ Well, let me just
 That would change things.
 
 [00:14:33] Caller 3 (Dave):  
-You know, I every you know time changes, everything changes from day to day. 24 hours, you know, a week from now, month from now, six months from now, and just give it some time. And I think well, a year from now we'll give it the year. You'll be full time, and I'll call back and I'll say, hey, what's prediction? What's prediction number? What number three?
+You know, I every you know time changes, everything changes from day to day. 24 hours, you know, a week from now, a month from now, six months from now, and just give it some time. And I think well, a year from now we'll give it the year. You'll be full time, and I'll come back and I'll say, hey, what's prediction? What's prediction number? What number three?
 
 [00:14:53] Art Bell:  
 Number three is
@@ -391,7 +391,7 @@ I think everyone is going to see a firework display of alien life form in the sk
 Really.
 
 [00:20:12] Caller 5 (Scott):  
-Just or just smaller ships all over the planet, just to let us know. Well, we're not alone.
+Just or just smaller ships all over the planet, just to let us know, well, that we're not alone.
 
 [00:20:20] Art Bell:  
 What do you think that would do? I mean, if there were that kind of a display in our skies, people would have heart attacks. They'd fall over dead. Other people would run and get shotguns and shoot at the thing.
@@ -430,7 +430,7 @@ Yep. You have a good night. We're doing predictions for 2004 from the High Deser
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:19] Art Bell:  
-Only predictions taken live on the air, so you've all heard them. Many tape recorders are running. You can be sure of that. So that's the only way we take them. No email predictions. Don't bother. No in-person predictions. No fax predictions. Nothing coming by carrier pigeon. Only those given here on the air are taken. And I want you to get a little bit thought. Let your mind go blank and come up with a good prediction of something major that's going to happen in 2004. Because I want a high hit rate. Well, thank goodness it wasn't made on the phone yet. But here's somebody inevitably. You know, I mean, I say no predictions, right? And I'm not going to take them from the computer, but they're making them like mad. Somebody, here it is. Here's a prediction. I believe that the proliferation of mad cow disease will become so great that humans will no longer be able to use cattle-related products. Thanks, from Dave in Alaska, I guess. Boy, Dave, I don't know. I might will myself. You know, I don't know if I could handle a world where there was no beef. I really don't. And those who know me would back me up on that. Burgers, beef in every form, I absolutely love it. It just couldn't happen. It just couldn't happen. Life would not be the same. I might will myself out of here if that happened. So no mad cow here. First time caller line, you're on the air. Hi. Now you're on the air. Hi.
+Only predictions taken live on the air, so you've all heard them. Many tape recorders are running. You can be sure of that. So that's the only way we take them. No email predictions. Don't bother. No in-person predictions. No fax predictions. Nothing coming by carrier pigeon. Only those given here on the air are taken. And I want you to give a little bit of thought. Let your mind go blank and come up with a good prediction of something major that's going to happen in 2004. Because I want a high hit rate. Well, thank goodness it wasn't made on the phone yet. But here's somebody inevitably. You know, I mean, I say no predictions, right? And I'm not going to take them from the computer, but they're making them like mad. Somebody, here it is. Here's a prediction. I believe that the proliferation of mad cow disease will become so great that humans will no longer be able to use cattle-related products. Thanks, from Dave in Alaska, I guess. Boy, Dave, I don't know. I might will myself. You know, I don't know if I could handle a world where there was no beef. I really don't. And those who know me would back me up on that. Burgers, beef in every form, I absolutely love it. It just couldn't happen. It just couldn't happen. Life would not be the same. I might will myself out of here if that happened. So no mad cow here. First time caller line, you're on the air. Hi. Now you're on the air. Hi.
 
 [00:25:01] Caller 6 (AJ):  
 From Canyon Lake, California.
@@ -1147,7 +1147,7 @@ Especially knowing now that we've been-it's been proven that we have a 25-hour c
 Yes, but I was-I was thinking of the yeah, but I was thinking of the biblical bite of the apple. You know that they're yeah, there we were in paradise, and just one little crunch, and boom-we're off Mars. It has no atmosphere. We're on Earth on our own.
 
 [00:58:26] Caller 15 (Kevin):  
-By the way, since Dames was off on this little fun thing, I think we're okay for a while.
+By the way, since Dames was off on this little sun thing, I think we're okay for a while.
 
 [00:58:31] Art Bell:  
 Think so?
@@ -1309,7 +1309,7 @@ You don't like channelers, right? I have this entity that I've been talking to f
 And Charlie said it was going to happen.
 
 [01:08:33] Caller 18 (Reverend Wolf):  
-Yep, Charlie got my he gets my attention. He says, "Hey, listen, I got to tell you something." I go, "Okay, what?" And he tells me, "I predicted the Kobe earthquake when it happened years ago, and I've done a couple other predictions that have come true. Some of them do, some of them don't."
+Yep, Charlie got my attention. He gets my attention. He says, "Hey, listen, I got to tell you something." I go, "Okay, what?" And he tells me, "I predicted the Kobe earthquake when it happened years ago, and I've done a couple other predictions that have come true. Some of them do, some of them don't."
 
 [01:08:50] Art Bell:  
 All right, Wolfhead is duly noted. It is prediction number seventeen.
@@ -2623,7 +2623,7 @@ My prediction is one of President Bush's daughters will become pregnant.
 It's not going to be Howard, is it?
 
 [02:07:35] Caller 37 (Judy):  
-I don't know which. But that thought just zinged in my head when you started talking about predictions.
+I don't know which one. But that thought just zinged in my head when you started talking about predictions.
 
 [02:07:44] Art Bell:  
 Oh well, they're frisky little things, aren't they?
