@@ -741,7 +741,7 @@ We have the New York Times for crying out loud mentioned the Roswell case on the
 [00:59:40] Art Bell:  
 Oh, that it would be so. I hope so, Kevin. Hold on, we're at the bottom of the hour. We'll be right back. You're listening to Dreamland on a Sunday evening. This is Kevin Randle. He's talking about The Truth About the UFO Crash at Roswell.
 
-[01:00:01] Unknown Speaker 4:  
+[01:00:01] Unknown Speaker 4 (recording):  
 The unknown. This is Dreamland on Talk Radio 102 FM.
 
 [01:00:20] Ross Mitchell (recording):  
@@ -1366,7 +1366,7 @@ There was a case out of Cannon Air Force Base in New Mexico where two F-4s tried
 [01:40:50] Art Bell:  
 All right, hold it there, hold it there, Kevin. We'll be back. This is Dreamland.
 
-[01:41:02] Station identification:  
+[01:41:02] Station identification (recording):  
 Station for Central Illinois. This is Talk Radio 102 FM.
 
 [01:41:18] Ross Mitchell (recording):  
