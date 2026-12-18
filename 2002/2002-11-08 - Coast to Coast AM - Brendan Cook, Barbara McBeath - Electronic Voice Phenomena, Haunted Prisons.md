@@ -1108,7 +1108,7 @@ Yes, we would like to do Alcatraz if we ever have the opportunity to get there, 
 [01:23:28] Art Bell:  
 I think probably you can do all of the above. What you'll get, that's another question. Hold on, we're at the top of the hour. We've got Barbara and Brendan. They're GIS members, two of five who go to cemeteries, prisons. We're in a prison right now, and they record the voices of the dead from the high desert. I'm Art Bell.
 
-[01:25:10] Ross Mitchell:  
+[01:25:10] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:25:45] Art Bell:  
