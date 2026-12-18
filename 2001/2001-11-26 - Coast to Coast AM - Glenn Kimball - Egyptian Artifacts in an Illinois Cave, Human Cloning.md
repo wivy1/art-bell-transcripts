@@ -1142,7 +1142,7 @@ Solid gold.
 And they are. A couple of the pieces are in our possession. A part. Some of them are not. Some of them are in the possession of the locals. I'm telling you, if you're going to manufacture artifacts, don't do it out of gold. It's very expensive.
 
 [01:22:22] Art Bell:  
-Oh yeah. So, you've got some of these. You're in physical possession of some of these, and some are in local hands in the area of this cave or in the town where
+Oh yeah. So, you've got some of these. You're in physical possession of some of these, and some are in local hands in the area of this cave or in the town where they're-
 
 [01:22:34] Glenn Kimball:  
 That's correct.
@@ -1151,10 +1151,10 @@ That's correct.
 Yeah, how far geographically around the town were these artifacts sold?
 
 [01:22:41] Glenn Kimball:  
-Two thousand miles.
+2,000 miles.
 
 [01:22:43] Art Bell:  
-Two thousand miles.
+2,000 miles?
 
 [01:22:44] Glenn Kimball:  
 Yes,
@@ -1217,7 +1217,7 @@ Wayne and Discovery Resources.
 Okay,
 
 [01:25:46] Glenn Kimball:  
-They did it inch by inch, foot by foot, very very carefully. To now, if you notice down in the lower left hand of that map,
+And they did it inch by inch, foot by foot, very, very carefully. To- now, if you notice down in the lower left hand of that map,
 
 [01:25:55] Art Bell:  
 Yes,
