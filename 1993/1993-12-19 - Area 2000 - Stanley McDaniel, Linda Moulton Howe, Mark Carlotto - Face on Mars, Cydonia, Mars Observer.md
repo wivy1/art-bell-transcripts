@@ -68,7 +68,7 @@ What the fractal analysis does is it, if you will, it ranks the image by its deg
 
 Fractals are, as they used to model a whole range of natural phenomena. In fact, if I've seen Star Trek II, Genesis, you must have seen this magnificent planet, all done with computer graphics and fractals.
 
-Well, the attention is going to fractal analysis is turning it around instead of using fractals to generate images, we're using fractals to analyze it. And when you do this, the face stands out like a sore thumb.
+But essentially what we're doing in fractal analysis is turning it around instead of using fractals to generate images, we're using fractals to analyze it. And when you do this, the face stands out like a sore thumb.
 
 [00:10:39] Linda Moulton Howe (recording):  
 As being totally anomalous?
@@ -241,7 +241,7 @@ But being scientists, we have to be cautious, and so I wouldn't want to give a d
 What about hard math in this area? And I don't want to get too technical because it's a general audience. But is there a way, Professor, to do some math and to put probabilities and to input all this to a computer and for it?
 
 [00:27:28] Stanley McDaniel:  
-Yes, actually, a professor of physics right now is in the process of trying to develop a statistical analysis of the data that's been developed by the other researchers, and I have hope that we'll have soon some actual result. I would say that in Richard Hoagland's book, he made- in *The Monuments of Mars*, he also made a move in that direction. There is a small discussion of that issue there too, and some formulas and mathematics.
+Yes, actually, a professor of physics right now is in the process of trying to develop a statistical analysis of the data that's been developed by the other researchers, and I have hope that we'll have soon some statistical results. I would say that in Richard Hoagland's book, he made- in *The Monuments of Mars*, he also made a move in that direction. There is a small discussion of that issue there too, and some formulas and mathematics.
 
 [00:27:59] Art Bell:  
 Yes. Well, he claims to have developed some new form of physics to apply to some of the equations he used. I didn't quite understand all of it.
@@ -274,10 +274,10 @@ It's a question that's often asked. It's hard to say until you're there. If the 
 If it was carved, say, in one huge piece by some means unknown and then weathered over a million years, then you'd have to talk about probabilities. I think because even though it may be severely weathered, there may be such detail in it, and in fact we already see detail that's quite remarkable, that there would be no way to conclude other than that it is artificial.
 
 [00:30:54] Art Bell:  
-Professor, what weather would there be on Mars? Storms.
+Professor, what weather would there be on Mars?
 
 [00:30:58] Stanley McDaniel:  
-Start with there are high winds. The dust storms are not common in the area of Cydonia, but from time to time there are planet-wide dust storms. So there is wind weathering. There has been water erosion on Mars, although I believe in the area that we're talking about, that is not likely to have been the case. There is, of course, heating and cooling that produces fractures of various sorts. Those kinds of things can produce changes.
+Dust storms, to start with. There are high winds. The dust storms are not common in the area of Cydonia, but from time to time there are planet-wide dust storms. So there is wind weathering. There has been water erosion on Mars, although I believe in the area that we're talking about, that is not likely to have been the case. There is, of course, heating and cooling that produces fractures of various sorts. Those kinds of things can produce changes.
 
 [00:31:30] Art Bell:  
 What is the atmosphere of Mars made up of?
