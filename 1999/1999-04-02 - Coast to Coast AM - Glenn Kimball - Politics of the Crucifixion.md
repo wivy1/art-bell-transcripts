@@ -7,7 +7,7 @@
 [00:00:19] Art Bell:  
 From the high desert and the Great American Southwest, I bid you all good evening or good morning, as the case may be, across this great land of ours, and it is a great land. It doesn't always do great things, but it's a great land indeed. From the Tahitian and Hawaiian Islands in the west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. Thanks to `Broadcast.com` and Intel. Don't forget, you can go to my website, get the G2 player, download it, go back to my website, and you can see me doing this program in almost TV, screaming video, I call it. All right. Well, the news of the day, the big news, of course, is that we are hitting downtown Belgrade now, dropping bombs on buildings, government-associated buildings in downtown Belgrade. It probably was the most dramatic attack in the 11 days of dropping bombs thus far. In the meantime, it doesn't really look like the air campaign is going to accomplish the goal. In fact, really the news is the Serbs are now about three or four days, or days at least, from accomplishing their goal, driving out the ethnic Albanians. Anyway, it's going to be Easter, so we will turn our attention to many other things. Good morning, everybody. And by the way, we've got some new bumpers from Ross. Glenn Kimball's coming up, and he sent me a fax way back when and said, "Hey, Art, want to take a ride for Easter?" And I thought, well, sure, why not? And then along came Ross with some new phone bumpers. Here's an example of the beginning of another one.
 
-[00:02:14] Ross Mitchell:  
+[00:02:14] Ross Mitchell (recording):  
 Wanna take a ride?
 
 [00:02:16] Art Bell:  
@@ -27,7 +27,7 @@ It's Doctor Kimball. I mean, you've got a Ph.D. here, Doctor Kimball. So, Doctor
 [00:05:35] Glenn Kimball:  
 I think that's a real important question. I think if we take the single perspective that comes biblically to us from history, we're looking at a very narrow perspective, not narrow in a too critical sort of way, but certainly in terms of perspective, it's a single perspective in history. And the historians in our day have quoted Josephus as being the only other voice of historical records from the time of Jesus, which is blatantly false. Josephus was the greatest traitor the world has ever known, and wrote his histories of the Jewish wars as an adopted son of the Caesars after having betrayed his own people, and won that adopted status for having betrayed his own people. And that's like trusting Hitler to write the history of the Second World War for him to say. And for anyone to think that Josephus was the only voice that evidences the existence of Jesus in the world at the time of Jesus is just simply not true. We can return, for example, in history to the great book written in 1782 by Gibbon called The Decline and Fall of the Roman Empire, which we all have on the tip of our tongues, most of us. Tiberius Caesar, in that book, is quoted as having gone to the Roman Senate just after the death of Jesus, after the crucifixion, and petitioned the Roman Senate to raise Jesus as a god, little g, for alongside Mars and Saturn and Jupiter in the house of Rome. Now, if that's not a voice evidencing that Jesus exists, I don't know what was. And there are hundreds and hundreds and hundreds of us.
 
-[00:07:25] Ross Mitchell:  
+[00:07:25] Ross Mitchell (recording):  
 Call us toll free at 1-800-618-825-
 
 [00:07:34] Art Bell:  
@@ -447,7 +447,7 @@ Right, but the other reason was remember that Pontius Pilate was educated at the
 [00:52:39] Art Bell:  
 So I'm told. Yes. Yep.
 
-[00:52:42] Ross Mitchell:  
+[00:52:42] Ross Mitchell (recording):  
 First-time callers, area 702-727-1222.
 
 [00:52:48] Art Bell:  
@@ -1187,7 +1187,7 @@ I want to ask if there's any evidence in his studies that found any kind of sign
 [01:46:41] Art Bell:  
 No, you can't though, because we don't have the time. So the question actually is somewhat of a duplicate of one we had just a little while ago. You want to comment again, Doctor?
 
-[01:46:51] Ross Mitchell:  
+[01:46:51] Ross Mitchell (recording):  
 Call toll-free 1-800-618-8255.
 
 [01:46:59] Art Bell:  
