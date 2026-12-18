@@ -852,7 +852,7 @@ And of those, now your second question is much harder. We don't really know of a
 They're bigger.
 
 [00:56:17] William R. Alschuler:  
-They're bigger, and they're presumed to be gas giants. That is, things made of hydrogen, helium, methane, maybe ammonia, and maybe with an ice or a rocky core. But really like Jupiter, though they are. They many of them are in because they're easier to observe. They're in very small orbits.
+They're bigger, and they're presumed to be gas giants. That is, things made of hydrogen, helium, methane, maybe ammonia, and maybe with an ice or a rocky core. But really like Jupiter, though they are. They many of them are in because they're easier to observe from Earth at first, they're in very small orbits.
 
 [00:56:39] Art Bell:  
 Yes, but if we can't see the smaller ones yet, the ones that more likely would have possibility of being like Earth, it's just because they're small that we can't see them.
@@ -870,7 +870,7 @@ I think it's reasonable. I don't know how to calculate the likelihood, though. I
 Well, given the number of visible stars, and you know what, we all talk about that. There's as many stars as there are grains of sand on the beach. I've always wondered how many stars can we see. Does anybody know?
 
 [00:57:29] William R. Alschuler:  
-Well, it depends what you're seeing with. With the naked eye, it's in the several thousand range. Yes. Very nice. If you count the number of stars in pictures of the Milky Way, you quickly get up into the millions.
+Well, it depends what you're seeing with. With the naked eye, it's in the several thousand range per night. If you count the number of stars in pictures of the Milky Way, you quickly get up into the millions.
 
 [00:57:42] Art Bell:  
 Millions.
