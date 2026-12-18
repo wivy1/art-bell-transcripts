@@ -107,7 +107,7 @@ All right, you've got my interest. Now, here's what you do: you immediately emai
 Okay, and do I email it to you at just a regular email from your website?
 
 [00:17:40] Art Bell:  
-Well, no, I'm about to give you the information. Email it to Art Bell, A-R-T-B-E-L-L, that's me, at `mindspring.com` or Art Bell, A-R-T-B-E-L-L, at `AOL.com`. Either one. Okay. You send it along to me, and if these are indeed three saucer-like craft, either picking something up or dropping something off, I can assure you, it'll be posted for all to see.
+Well, no, I'm about to give you the information. Email it to Art Bell, A-R-T-B-E-L-L, that's me, at `mindspring.com` or Art Bell, A-R-T-B-E-L-L, at `aol.com`. Either one. Okay. You send it along to me, and if these are indeed three saucer-like craft, either picking something up or dropping something off, I can assure you, it'll be posted for all to see.
 
 [00:18:05] Caller 1 (Jennifer):  
 Okay. Well, I'm also going to attach a little note. I don't want to speak about what my question was because I wanted to ask it privately on the air. But before all that goes down, I'm going to add that to the email before you post it.
@@ -1132,7 +1132,7 @@ Yes, I am.
 You feel that seriously about it?
 
 [01:45:01] Charles Shults III:  
-Absolutely, because we now have found liquid water on the surface of Mars, and we know that there was life in the past. And I absolutely doubt that everything died, and I do feel that there are still live organisms on the planet. After all, we know there's liquid water there now, and you can see the pictures of the geysers on my site as well. And this is the thing: anybody who's ever been to Yellowstone knows what a geyser, a fumarole, looks like. And you can look at the images, and you can see what is very clearly a wash area. I understand you live in the desert, right? And you've seen wash areas where it's rained and it's flashed over, and
+Absolutely, because we now have found liquid water on the surface of Mars, and we know that there was life in the past. And I absolutely doubt that everything died, and I do feel that there are still live organisms on the planet. After all, we know there's liquid water there now, and you can see the pictures of the geysers on my site as well. And this is the thing: anybody who's ever been to Yellowstone knows what a geyser or a fumarole looks like. And you can look at the images, and you can see what is very clearly a wash area. I understand you live in the desert, right? And you've seen wash areas where it's rained and it's flashed over, and
 
 [01:45:32] Art Bell:  
 Yes.
@@ -2016,7 +2016,7 @@ Well, actually, astronomers and cosmologists are very good places to start. They
 Well, again, the same question. You know, this technology seems to be ready. The knowledge seems to come right off the tip of your tongue, and yet we're not doing it. So, do you suppose there is that last bit of oil thing and using up all the and is there some logic to that? Do you understand using up what we've got before the next thing?
 
 [02:50:00] Charles Shults III:  
-No, because we need oil for other reasons. But I think that one of the problems is not that the technologies themselves are misunderstood because most all of this is very well known and characterized already. I think the big issue is integrating all of it into one whole package, and it takes multidisciplinary people to do that. And there are very few people who step very far out of their discipline or have two or three disciplines that they're very comfortable in. And so it makes difficult. It's like a committee designing a hat rack or something. You don't know what you're going to get.
+No, because we need oil for other reasons. But I think that one of the problems is not that the technologies themselves are misunderstood because most all of this is very well known and characterized already. I think the big issue is integrating all of it into one whole package, and it takes multidisciplinary people to do that. And there are very few people who step very far out of their discipline or have two or three disciplines that they're very comfortable in. And so it makes it difficult. It's like a committee designing a hat rack or something. You don't know what you're going to get.
 
 [02:50:32] Art Bell:  
 Well, where do you go from here with your research, Mars, for example, you have to. Do you have you recovered almost all you can from the rover missions, or?
