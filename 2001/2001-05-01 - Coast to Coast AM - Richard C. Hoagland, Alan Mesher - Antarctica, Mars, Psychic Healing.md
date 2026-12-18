@@ -1241,7 +1241,7 @@ It serves us very well because, as I said earlier, with all this energy pouring 
 Right.
 
 [01:20:30] Alan Mesher:  
-And it's something that she can never reach out and quite step into and claim. And the reason she can't is because she believes she does not deserve it. Now that is a definition, really, of shame, of toxic shame. She was shamed. She believes that there's some part of her that is bad that can never be reformed, that can never be fixed. And I call this the silent agony syndrome, and it really affects millions and millions of people in our country, all over the world.
+And it's something that she can never reach out and quite step into and claim. And the reason she can't is because she believes she does not deserve it. Now that is a definition, really, of shame, of toxic shame. She was shamed. She believes that there's some part of her that is bad that can never be reformed, that can never be fixed. And I call this the silent agony syndrome, and it really affects millions and millions and millions of people in our country, all over the world.
 
 [01:21:01] Art Bell:  
 So then, what kind of behavior does that result in?
