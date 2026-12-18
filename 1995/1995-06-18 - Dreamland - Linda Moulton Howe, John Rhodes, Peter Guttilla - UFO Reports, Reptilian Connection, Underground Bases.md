@@ -879,7 +879,7 @@ As far as Lemuria and Mu and Atlantis, I do believe that yes, I do believe that 
 [01:13:27] Art Bell:  
 All right, fascinating. Hold on, John. Remember to get a copy of this program, which I can understand you might want. Call 1-800-917-4278. 1-800-917-4278.
 
-[01:14:05] Ross Mitchell:  
+[01:14:05] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:14:29] Art Bell:  
