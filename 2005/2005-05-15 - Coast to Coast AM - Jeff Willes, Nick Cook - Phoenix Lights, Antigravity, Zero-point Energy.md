@@ -86,7 +86,7 @@ Well, at that moment, I was using my friend's video camera. We have several came
 Well, indeed, it's an extremely clear shot, extremely clear. And when you sent it to me, you said you had not yet sent it to anybody else. I, you know, I would think this video, in its own way, is so startling. You probably could have gone and sold it.
 
 [00:06:20] Jeff Willes:  
-Well, see, Art. The thing is, is only the researchers that I work with have a copy of the video. I emailed it to him earlier, and the thing is, is I don't want to sell my footage. Really, you know, if it's going to be on some big old documentary and they want to pay me for my footage, I don't have a problem with that because it's real UFO video.
+Well, see, Art. The thing is, is only the researchers that I work with have a copy of the video. I emailed it to them earlier, and the thing is, is I don't want to sell my footage. Really, you know, if it's going to be on some big old documentary and they want to pay me for my footage, I don't have a problem with that because it's real UFO video.
 
 [00:06:42] Art Bell:  
 It sure is.
@@ -104,7 +104,7 @@ And so it would be kind of a payback in a way because we, you know, we spend so 
 That's interesting. Also, now is Phoenix? Do you feel that Phoenix is a continue- obviously a continuing hotspot? I mean, what's going on in Phoenix?
 
 [00:07:15] Jeff Willes:  
-Yeah, Phoenix has always been a hotbed for UFOs, but it comes in waves and flaps. I noticed in different towns too. You know, like in 2001 through or 2000 through 2001, they had the red light sightings, over there in Gilbert, and you know, if you check, I'm sure you're familiar with obviously with Peter Davenport's site. But if you ever check Peter's site on the Arizona page, you'll notice the waves that they come in. Like Gilbert will get like a lot of sightings, and then Chandler, you know, it come in waves.
+Yeah, Phoenix has always been a hotbed for UFOs, but it comes in waves and flaps. I noticed in different towns too. You know, like in 2001 through or 2000 through 2001, they had the red light sightings, over there in Gilbert, and you know, if you check, I'm sure you're familiar with obviously with Peter Davenport's site. But if you ever check Peter's site on the Arizona page, you'll notice the waves that they come in. Like Gilbert will get like a lot of sightings, and then Chandler, you know, they come in waves.
 
 [00:07:49] Art Bell:  
 All right. Out of curiosity, after you filmed this, you quickly called Luke Air Force Base, right?
@@ -1723,7 +1723,7 @@ I do go into that in the book in some depth. It's a bit like the Philadelphia Ex
 I'm very interested in that. If you get a call from somebody, Nick, who says they've got the holy grail, and you become sufficiently, I don't know, convinced by evidence tossed at you by whatever means, email or however you're lured in. Do you actually get in an airplane, travel, and look at devices? And how many times have you done that?
 
 [02:50:22] Nick Cook:  
-Oh yeah, I mean I've done that, and I wouldn't dream of putting anything in the book or in the new book that I hadn't actually personally gone out and validated face to face myself. Of course, what you have to do is there's so much information out there, and so many people. Yeah, I'm delighted that so many people have got in touch with me, but of course I can't follow up every lead physically, so I employ the filter. I find out which inquiries are based on first of all theoretical advances, which are based on hardware, and it's really the hardware stuff that I'm interested in because anyone can talk up a theory. What we need to do is see hardware that works. And I think actually, Art, that what will happen is because this is so out there, it's so on the edge that people tend to be or seem to be developing, certainly in the zero-point energy generation side, hardware in advance of the theory. The theory is so sketchy that things that manifestations of these effects are being pulled from wherever. Let's call it the vacuum of space or the zero-point field. But there is no good fundamental theory underpinning where these effects are coming from.
+Oh yeah, I mean I've done that, and I wouldn't dream of putting anything in the book or in the new book that I haven't actually personally gone out and validated face to face myself. Of course, what you have to do is there's so much information out there, and so many people. Yeah, I'm delighted that so many people have got in touch with me, but of course I can't follow up every lead physically, so I employ the filter. I find out which inquiries are based on first of all theoretical advances, which are based on hardware, and it's really the hardware stuff that I'm interested in because anyone can talk up a theory. What we need to do is see hardware that works. And I think actually, Art, that what will happen is because this is so out there, it's so on the edge that people tend to be or seem to be developing, certainly in the zero-point energy generation side, hardware in advance of the theory. The theory is so sketchy that things that manifestations of these effects are being pulled from wherever. Let's call it the vacuum of space or the zero-point field. But there is no good fundamental theory underpinning where these effects are coming from.
 
 [02:51:35] Art Bell:  
 Right.
