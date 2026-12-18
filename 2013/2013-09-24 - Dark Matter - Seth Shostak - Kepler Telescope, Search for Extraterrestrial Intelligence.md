@@ -4,7 +4,7 @@
 **Guest:** Seth Shostak  
 **Topics:** Kepler Telescope, Search for Extraterrestrial Intelligence  
 
-[00:01:28] Ross Mitchell:  
+[00:01:28] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the Great American Southwest exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:46] Art Bell:  
@@ -22,7 +22,7 @@ All right. Now the C. Crane Company transmitter. This thing is so cool. It'll tr
 
 Now, coming up in a moment, Seth Shostak. Seth is the senior astronomer at the SETI Institute in Mountain View, California. He has an undergraduate degree in physics from Princeton University, and a doctorate in astronomy from the California Institute of Technology. For much of his career, Seth conducted radio astronomy research on galaxies. Has published about 60 papers in professional journals, has written more than 400 popular magazine, newspaper, and web articles on various topics in astronomy, technology, film, and television. That's a lot. He lectures on astronomy and other subjects at Stanford and other venues in the Bay Area, and for six years was a distinguished speaker for the American Institute of Aeronautics and Astronautics. He was chair of the International Academy of Astronautics' SETI Permanent Committee. That's interesting. I wonder what the permanent committee is. Every week he hosts the SETI Institute Science Radio Show, Big Picture Science. So he has to talk about this stuff every week. He's written and edited and contributed to a half dozen books. His most recent is *Confessions of an Alien Hunter* (that's what I want, confessions): *A Scientist's Search for Extraterrestrial Intelligence*. That was for National Geographic. So coming up in just a few moments is Seth Shostak. He's a great guy, and I've got some great questions for him. This is Dark Matter in the Nighttime.
 
-[00:17:45] Ross Mitchell:  
+[00:17:45] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:18:00] Art Bell:  
@@ -274,7 +274,7 @@ And you hear that there may be another tribe on the other side of the hill, and 
 [00:42:47] Art Bell:  
 No, you're absolutely right. All right, hold tight, Seth. Seth Shostak, SETI's chief astronomer, is my guest. Doesn't get any better than this in terms of somebody to ask about them. I'm Art Bell, and this is Dark Matter.
 
-[00:44:42] Ross Mitchell:  
+[00:44:42] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:44:54] Art Bell:  
@@ -538,7 +538,7 @@ Yeah, no, and you say sending a dead carrier, just you know, a constant tone or 
 [01:07:55] Art Bell:  
 Pictures would be good, as long as they're not too ugly. All right, hold tight, Seth. Seth Shostak, my guest. He's the chief astronomer at SETI. I'm Art Bell, and this is Dark Matter.
 
-[01:09:42] Ross Mitchell:  
+[01:09:42] Ross Mitchell (recording):  
 Dark Matter, much like Sirius XM, is all around you. To beam up with us, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:10:07] Art Bell:  
@@ -758,7 +758,7 @@ I want to talk to you about the super Wi-Fi antenna. If you're a trucker, I real
 
 And it's so reasonable; it's $99.95. This is a technological advance, a serious. It's the next big thing in Wi-Fi. They love to use that now, and on TV, I notice the next big thing. Well, this is the next big thing. Trust me, in Wi-Fi, $99.95 worth every penny. Call C. Crane right now. Operators are there waiting for you. You want to ask about the Super USB Wi-Fi antenna? Three, third generation. Call 1-800-522-8863. The number again. You can dial right now. 1-800-522-8863. Trust me. Trust me on this. You're gonna love it, and then everybody around you is gonna buy one. It's just that good. My guest is Seth Shostak, chief astronomer at SETI, and we're talking about the signal, Dark Matter in the night.
 
-[01:39:32] Ross Mitchell:  
+[01:39:32] Ross Mitchell (recording):  
 Want to take a ride? To initiate a dialogue sequence with Art Bell, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:39:44] Art Bell:  
@@ -980,7 +980,7 @@ Well, I think you know this is again sort of freshman physics. How big a rocket 
 [01:59:17] Art Bell:  
 Okay. All right. I have a break coming up, and what I want to release the phone lines right now, and allow people to begin calling. And I want to remind the audience that we will screen these calls only to the degree that we're sure that you have a relevant question for Seth Shostak, and we'll begin to take some calls. I've taken up a lot of his time, but he's a really, really, really interesting guy. He's got a lot to say, and so if you have a question for him, now would be the time. Our phone number is 855-REAL-UFO or 855-732-5836. Dark Matter raging through the nighttime. I'm Art Bell.
 
-[02:01:38] Ross Mitchell:  
+[02:01:38] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:01:50] Art Bell:  
@@ -1628,7 +1628,7 @@ Yeah,
 [02:55:12] Art Bell:  
 A lot of people are going to grab that one for sure. Shadow life equals shadow beings, right? Dark Matter in the nighttime. I'm Art Bell.
 
-[02:57:05] Ross Mitchell:  
+[02:57:05] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:57:19] Art Bell:  
@@ -1898,7 +1898,7 @@ Yeah, I just think we're using smoke signals anyway. Great show tonight, guys. T
 [03:17:14] Art Bell:  
 Thank you very much. I could have just turned the rest of the show right over to that caller. You'll get to take a break here. The last break, actually, boy, time does fly, doesn't it? From the high desert where the winds are blowing in the night. This is Dark Matter. I'm Art Bell, and oh, they are blowing out there, screaming across the desert.
 
-[03:18:57] Ross Mitchell:  
+[03:18:57] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:19:11] Art Bell:  
