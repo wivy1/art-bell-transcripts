@@ -188,7 +188,7 @@ The reason why I'm calling you is because every night before Coast to Coast come
 Thank you for saying that.
 
 [00:34:04] Caller 2 (Heather):  
-But George is great. We love George. Good. Before the show comes on, the news comes on, and they said that they had an earthquake, a three-point something in Washington.
+But George is great. We love George. But before the show comes on, the news comes on, and they said that they had an earthquake, a three-point something in Washington.
 
 [00:34:15] Art Bell:  
 Washington.
@@ -343,7 +343,7 @@ Yes, I will do it. Thank you.
 Thank you, sir.
 
 [00:41:35] Art Bell:  
-Take care. You send it to me. I'll look sure. And he's right. You know me and aviation. I had so much fun. I mean, that aerial photograph you see of the antenna is one that I took in a helicopter and was so cool. They took the door off the helicopter. I said, "Come on, let's rock," and I'm leaning out the door with my digital camera and just having a blast. I do absolutely. He said the helicopter pilot, Captain Vic said, "Aren't you afraid? Aren't you afraid of doing that?" I said, "No, not at all. Why should I be afraid? I've you know, hung out of helicopters before." He's over there shaking his head. No big deal. I do. I love. If I could fly, if God had given us wings, I don't think I'd ever be on the ground. Yes, indeed. The history of aviation. I'm Art Bell. Stand right where you are.
+Take care. You send it to me. I'll look sure. And he's right. You know me and aviation. I had so much fun. I mean, that aerial photograph you see of the antenna is one that I took in a helicopter and was so cool. They took the door off the helicopter. I said, "Come on, let's rock," and I'm leaning out the door with my digital camera and just having a blast. I do absolutely. He said the helicopter pilot, Captain Vic said, "Aren't you afraid? Aren't you afraid of doing that?" I said, "No, not at all. Why should I be afraid? I've you know, hung out of helicopters before." He's over there shaking his head. No big deal. I do. I love. If I could fly, if God had given us wings, I don't think I'd ever be on the ground. Yes, indeed. The history of aviation. I'm Art Bell. Stay right where you are.
 
 [00:43:56] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
@@ -424,7 +424,7 @@ Well, it's not popular, but it's popular among scientists. Einstein used it, and
 Well, then, an extension of all this would obviously be that mediocrity is a common thing, and so that all of those stars with now we know all of those planets going around those stars, there's almost got to be all kinds of mediocre occurrences that just spread life, mediocre as it may be, from here to there and everywhere you can see in the sky, just about.
 
 [00:52:34] Adair Butchins:  
-Yes, this is the whole point that makes it very difficult for the three monotheistic religions, the Judaism, Christianity, and Islam, because they were formulated before Copernicus decided that we went round the sun and the sun didn't go round us. When those religions were formulated, we were the centre of the universe, and man was the whole reason for the universe's existence.
+Yes, this is the whole point that makes it very difficult for the three monotheistic religions, the Judaism, Christianity, and Islam, because they were formulated before the age of, before Copernicus decided that we went round the sun and the sun didn't go round us. When those religions were formulated, we were the centre of the universe, and man was the whole reason for the universe's existence.
 
 [00:53:07] Art Bell:  
 Well, within those religions, that remains true.
@@ -544,7 +544,7 @@ Yes, and this is a very interesting point because the religions now, the sort of
 I've always rather lived with the thought that it could be both, that it was a natural process guided by the Lord's hand, and in that way I just get cherry pick and be happy. In other words, whether it was a lightning bolt hitting the muck that caused something that became us finally to crawl from it, or whether it's God, God's hand that pointed the lightning, you know, I can live with them together. Those possibilities.
 
 [01:01:39] Adair Butchins:  
-Yes, but the thing is that there are a big argument for the case of a God, a theism.
+Yes, but the thing is that there are a big argument for the case of a God, a deism.
 
 [01:01:52] Art Bell:  
 Yes.
@@ -637,7 +637,7 @@ They appear to be, don't they?
 Yes. And he said, if it was alleged that in some other world there operates an ethical code by which falsehood is preferable to truth, hatred to love, contempt for life to respect, etc., he would reject that allegation. So, and the best arguments for this are in George Ellis and Nancey Murphy's book, *The Moral Nature of the Universe*. So, this is the ethical argument for the existence of a deity.
 
 [01:12:45] Art Bell:  
-And fair enough, I guess. The argument is nothing but the same thing. Again, though, if the other side is right there, it's hanging right there. You go off the other side of the cliff just as easily.
+And fair enough, I guess. The argument is nothing but the same thing. Again, though, if the other side is right there, it's hanging right there. You can go off the other side of the cliff just as easily.
 
 [01:12:57] Adair Butchins:  
 Yes, because there's such a thing as sociobiology, which attempts to explain morality in evolutionary terms. It's an attempt to show that ethics can be entirely reduced to the biological level.
@@ -1261,7 +1261,7 @@ Time has a quantity called i in front of it, which is the square root of minus o
 Would you have imagined, Adair, that there was time prior to the Big Bang, or did in other words, there was space, but there was nothing in it? Then we had the Big Bang, and there were things, and you could measure momentum and movement, one object against another, and then calculate the passage or see the passage of time. But prior to any physical being, there could be no time as we understand it.
 
 [02:14:52] Adair Butchins:  
-No, I don't think there was any time before. But to go back to Hawking, he maintains that the quantum fluctuations right at the beginning of the universe, he has time going into imaginary quantity. It becomes multiplied by the square of the minus one. When you fit that into the Einstein equations of special relativity, you suddenly find that time, the four the three dimensions of space and one of time, become four dimensions of space and time vanishes. And so the universe wouldn't have any beginning. It would just be there. It would just exist. And then you get the fluctuation. Time would come in later on. This is basically Hawking's mathematical idea that there's no actual proof of it. There are certain things it can predict, which seems to work out. But this is one idea of time that the universe itself didn't actually have a beginning. It all it just existed. And now I realise this is rather a difficult sort of a concept to get over on the telephone. Well, am I being very obscure? I'm sorry.
+No, I don't think there was any time before. But to go back to Hawking, he maintains that the quantum fluctuations right at the beginning of the universe, he has time going into imaginary quantity. It becomes multiplied by the square root of minus one. When you fit that into the Einstein equations of special relativity, you suddenly find that time, the four the three dimensions of space and one of time, become four dimensions of space and time vanishes. And so the universe wouldn't have any beginning. It would just be there. It would just exist. And then you get the fluctuation. Time would come in later on. This is basically Hawking's mathematical idea that there's no actual proof of it. There are certain things it can predict, which seems to work out. But this is one idea of time that the universe itself didn't actually have a beginning. It all it just existed. And now I realise this is rather a difficult sort of a concept to get over on the telephone. Well, am I being very obscure? I'm sorry.
 
 [02:16:15] Art Bell:  
 No, concepts are made for this kind of ability to communicate, Adair. So don't worry about it. This is exactly what radio is for. So we can explore these concepts. Do you embrace that? Do you agree with Hawking?
@@ -1555,7 +1555,7 @@ Yeah, that's another way to look at it. Sure.
 By saying God, you said God doesn't intervene in man's affairs.
 
 [02:32:40] Art Bell:  
-What he said.
+That's what he said.
 
 [02:32:40] Caller 8:  
 How do you know he doesn't intervene? I mean. All right. Just because there is bad in the world, how do you know that? That he's not doing it as well as it
@@ -1710,7 +1710,7 @@ Let's get right down to a hard question, Adair. Yeah. What about the human soul?
 Well, so far there's been no. Generally, biologists don't believe it. Richard Dawkins certainly doesn't believe there's a human soul. But on the other hand, we have the mystery of consciousness and identity.
 
 [02:42:19] Adair Butchins:  
-No one understands that, or so people have had various ideas, but no one really understands that. Now, Stannard considered that the human soul developed evolutionary with the human being. Now, I couldn't think of any survival value for the human soul, but then I thought, well, free will, for instance, seems to have come from an evolutionary point of view. I mean, presumably insects don't have free will; they just react to various events. But as you go up the intelligence ladder with animals, you become more and more free will because free will becomes very useful both to the victim and the predator.
+No one understands that. Also, people have had various ideas, but no one really understands that. Now, Stannard considered that the human soul developed evolutionary with the human being. Now, I couldn't think of any survival value for the human soul, but then I thought, well, free will, for instance, seems to have come from an evolutionary point of view. I mean, presumably insects don't have free will; they just react to various events. But as you go up the intelligence ladder with animals, you become more and more free will because free will becomes very useful both to the victim and the predator.
 
 [02:43:09] Art Bell:  
 To the degree, actually, that in some mammals, particularly those that we keep as house pets, for example, there appears to be so much free will and identity that one might as easily assign the concept of a soul, if that's what it is, to an animal as one does to a human.
