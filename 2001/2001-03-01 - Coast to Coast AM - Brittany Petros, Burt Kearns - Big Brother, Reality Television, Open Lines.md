@@ -1188,7 +1188,7 @@ And the cat got loose.
 Oh boy, did it.
 
 [01:19:30] Burt Kearns:  
-Working on When Good Pets Go Bad 2, not even one. Producing the second episode was a real education for me as to where reality television was going. Tabloid television was gone by then. This was in 1999, and we had entered a new era of reality TV where reality was totally gone. Now these shows take videos that could be 20 years old. They add sound effects. They add a story. You may think that these tapes are new, but they've been around and circulating for years. And it's just you know reality used totally for entertainment.
+Working on When Good Pets Go Bad 2, not even one, producing the second episode, was a real education for me as to where reality television was going. Tabloid television was gone by then. This was in 1999, and we had entered a new era of reality TV where reality was totally gone now. These shows take videos that could be 20 years old. They add sound effects. They add a story. You may think that these tapes are new, but they've been around and circulating for years. And it's just you know reality used totally for entertainment.
 
 [01:20:07] Art Bell:  
 Well, you- when you speak about reality TV, you keep referring to it almost as in the past tense. It's really still going on.
@@ -1215,7 +1215,7 @@ Ah, Strange Universe. Yes, indeed.
 Which was another interesting show. And actually, as we- I joined it in its second season and was its executive producer in its second and final season. We treated it the same way we treated A Current Affair back in the late 1980s. What we did at A Current Affair back then was thumb through newspapers. In the days before the internet, we would have papers delivered to us, and we would read- I would read personally, you know, 200 small-town newspapers a day, and that's where we would get our stories from. They weren't gotten from the National Enquirer or the Weekly World News.
 
 [01:21:38] Art Bell:  
-I think you all listen to me too.
+And I think you all listen to me, too.
 
 [01:21:40] Burt Kearns:  
 Well, yes. Well, the Strange Universe. We would run parts of your show. I remember the bottomless pit was a wonderful show.
