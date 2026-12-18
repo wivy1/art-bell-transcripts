@@ -405,7 +405,7 @@ I I marvel here. I mean, I had not heard that story, and I think you're, you're 
 [00:56:55] Art Bell:  
 Nor can I. Madness, kindness. You're right. All right, stay right there. My guest is Robert Morning Sky, a Native American of the Hopi Nation. And when we come back, something I know you're going to want to hear. We're going to be talking about the newly discovered Hale-Bopp comet and the Blue Star Kachina. Somehow they just may go together. So if you've been waiting for that, a big question and I'm sure a big answer coming up next on Dreamland. To order a copy of this program, and I bet you want one, call 1-800-917-4278. This is CBC.
 
-[00:57:55] Unknown Speaker 2:  
+[00:57:55] Unknown Speaker 2 (recording):  
 Issues and ideals, conversation and controversy, you have it all on Talk One and Two.
 
 [00:59:01] Ross Mitchell (recording):  
