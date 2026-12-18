@@ -4,7 +4,7 @@
 **Guests:** Linda Moulton Howe, Albert Taylor  
 **Topics:** Out-of-Body Experiences, Sleep Paralysis, Unusual Animal Reports  
 
-[00:00:01] Unknown Speaker 1:  
+[00:00:01] Chuck Sivertsen:  
 Paris today wore white lab coats because they're doctors and med students trying to recharge a doctors' strike, protesting the French government's plans to reduce spending on state subsidized drugs. Seventeen hospital teaching centers are on strike. This is ABC News.
 
 [00:00:44] Chuck Sivertsen:  
@@ -519,7 +519,7 @@ A couple of sites where crews thought they may find the Air Force pilot and his 
 [00:57:35] Art Bell:  
 His meeting with not one but three presidents of Bosnia Herzegovina, a Muslim, a Serb, a Croat, and the Polish pope himself, a Slav, delivered a by now familiar message of reconciliation to this trio of former enemies. You are Southern Slavs," he said, united by background but now divided by history. So you must learn to forgive. There were handshakes and gifts, but as for forgiveness, after years of madness here, there's still precious little of that. Jim Upton, ABC News, Sarajevo.
 
-[00:58:10] Unknown Speaker 1:  
+[00:58:10] Chuck Sivertsen:  
 Another sign of the future: Kodak's introducing the first digital camera for under a thousand dollars. Sharp pictures are captured on a light-sensitive chip instead of film. This is ABC News.
 
 [00:58:49] Chuck Sivertsen:  
