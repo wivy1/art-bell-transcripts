@@ -689,7 +689,7 @@ But it might flush out other people.
 It might. You never know. But it is interesting that the president would suddenly be calling for more exploration of Mars.
 
 [00:40:09] Richard C. Hoagland:  
-Well, you know, I was looking at the not the State of the Union, but you know, the president's address to the joint session last week.
+Well, you know, I was looking at the... not the State of the Union, but, you know, the president's address to the joint session last week.
 
 [00:40:19] Art Bell:  
 Yes.
@@ -701,7 +701,7 @@ And obviously, all of us who have been laboring in these vineyards for all these
 Sure.
 
 [00:40:36] Richard C. Hoagland:  
-And the thing that struck me and has struck other observers is in his projected budget, the president has set aside something like a trillion dollars for contingencies. Now, what would you think a manned mission to Mars would fall under?
+And the thing that struck me and has struck other observers is, in his projected budget, the president has set aside something like a trillion dollars for contingencies. Now, what would you think a manned mission to Mars would fall under?
 
 [00:40:57] Art Bell:  
 Well, I don't know. I guess that might be a connection. At a time when they're actually cutting funds for earthquake assistance.
@@ -713,7 +713,7 @@ Yes, you notice in Seattle the whole FEMA program,
 Yeah,
 
 [00:41:05] Richard C. Hoagland:  
-Which saved a lot of people's lives, are slashing a measly $25 million, but they want us to reserve a trillion for contingencies and he's been very vague about what he means by that. If you were going to, as again, this time-release aspirin drip drip model that I keep coming back to, if there is a game plan here, a la Brookings, let's go to good old Brookings, okay?
+Which saved a lot of people's lives, are slashing a measly $25 million, but they want us to reserve a trillion for contingencies and he's been very vague about what he means by that. If you were going to... as again, this time-release aspirin drip-drip model that I keep coming back to... if there is a game plan here, à la Brookings, let's go to good old Brookings, okay?
 
 [00:41:30] Art Bell:  
 May I ask a question just before you go to Brookings? Because we talked about that. I want to talk about Brookings, but I have a question for you, Richard. If we made a decision, a Kennedy-esque type decision today to go to Mars,
@@ -725,19 +725,19 @@ Yes,
 What would we have to do? How much would it cost? How long would it take? What would we have to do?
 
 [00:41:50] Richard C. Hoagland:  
-Well, when the president's father, George Bush Senior, proposed this in 1989, and I don't know whether you're aware, but the CNN tracked me down in the middle of Yosemite that night to come on and do what's that show in the evening? Point Counterpoint,
+Well, when the president's father, George Bush Sr., proposed this in 1989... and I don't know whether you're aware, but the CNN tracked me down in the middle of Yosemite that night to come on and do... what's that show in the evening? *Point Counterpoint*?
 
 [00:42:11] Art Bell:  
-Crossfire,
+*Crossfire*?
 
 [00:42:12] Richard C. Hoagland:  
-Crossfire.
+*Crossfire*.
 
 [00:42:13] Art Bell:  
 Yes,
 
 [00:42:13] Richard C. Hoagland:  
-They wanted me to do Crossfire to represent the reasons for going to Mars. They didn't call NASA, didn't call somebody from the White House. They called Dick Hoagland, and Hoagland at that moment happened to be in the middle of Yosemite, about as far away from a television studio as you can possibly get. So I couldn't do the show. But the president wanted to initiate a Moon Mars program, and to within, you know, 10, 15 years get to Mars.
+They wanted me to do *Crossfire* to represent the reasons for going to Mars. They didn't call NASA. They didn't call somebody from the White House. They called Dick Hoagland, and Hoagland at that moment happened to be in the middle of Yosemite, about as far away from a television studio as you can possibly get. So I couldn't do the show. But the president wanted to initiate a Moon-Mars program and to, within, you know, 10, 15 years, get to Mars.
 
 [00:42:41] Art Bell:  
 If all our boosters are toast, our big boosters, the Saturns-they're all toast and rusted down.
