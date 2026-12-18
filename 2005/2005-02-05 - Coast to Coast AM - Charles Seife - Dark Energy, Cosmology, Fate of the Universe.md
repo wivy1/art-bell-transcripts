@@ -45,7 +45,7 @@ Well, I sent Art an email.
 I am Art.
 
 [00:18:29] Caller 1 (Bill Geddes):  
-Oh, okay. I saw a program on the Science Channel night, and it's going to re-air at one o'clock in the morning.
+Oh, okay. I saw a program on the Science Channel tonight, and it's going to re-air at one o'clock in the morning.
 
 [00:18:35] Art Bell:  
 Yes.
@@ -1317,7 +1317,7 @@ And David Deutsch thinks that by positing parallel universes, you can explain al
 Why doesn't this explain telepathy or something like that? In other words, a thought simultaneously occurring to two minds on opposite sides of the planet, just as an example.
 
 [01:44:35] Charles Seife:  
-Well, in fact, a number of people are trying to figure out whether entanglement is related to telepathy. There is a foundation in Switzerland made created by banker Marcel Odier, and the Odier Foundation funded a number of really good experiments, really good scientific experiments that went in peer-reviewed journals, having to do with teleportation and entanglement.
+Well, in fact, a number of people are trying to figure out whether entanglement is related to telepathy. There is a foundation in Switzerland made created by a banker Marcel Odier, and the Odier Foundation funded a number of really good experiments, really good scientific experiments that went in peer-reviewed journals, having to do with teleportation and entanglement.
 
 [01:45:00] Art Bell:  
 All right. Even more fascinating one might be that experiment. The experiments going on now at Princeton.
@@ -1407,7 +1407,7 @@ Oh, there's actually a weird effect that makes it beyond 15 billion years. But y
 Well, okay. So, can our telescopes have our telescopes broken the 15 billion year barrier? And if so, what seems to be past the beginning?
 
 [01:54:42] Charles Seife:  
-Well, actually, this cosmic background radiation, which comes from all parts of the universe, is like a cage of fire. It's really is the earliest light that we see from the era of the Big Bang.
+Well, actually, this cosmic background radiation, which comes from all parts of the universe, is like a cage of fire. It really is the earliest light that we see from the era of the Big Bang.
 
 [01:54:55] Art Bell:  
 So wait a minute. I need to understand this. You're saying there is something beyond that 15 billion year mark. There is radiation. There's -
@@ -1485,7 +1485,7 @@ Well, it's there's different levels of science. I mean, you mentioned the Antarc
 Yes.
 
 [02:00:23] Charles Seife:  
-That is science. That's environmental science, but it's not the fundamental way in the universe works. Scientists have been exploring this fundamental way the universe works since Newton, even before. And even though Einstein proved Newton wrong, and Einstein modified Newton's equations, Newton still holds under most circumstances. Einstein's equations, even though there were a great philosophical difference between Einstein and Newton, Einstein only is a slight change in certain conditions when things are moving very fast or things have a huge amount of mass. That's when Einstein's equations start to modify Newtonian gravity.
+That is science. That's environmental science, but it's not the fundamental way the universe works. Scientists have been exploring this fundamental way the universe works since Newton, even before. And even though Einstein proved Newton wrong, and Einstein modified Newton's equations, Newton still holds under most circumstances. Einstein's equations, even though there were a great philosophical difference between Einstein and Newton, Einstein only is a slight change in certain conditions when things are moving very fast or things have a huge amount of mass. That's when Einstein's equations start to modify Newtonian gravity.
 
 [02:01:05] Art Bell:  
 Why was Einstein so different than other scientists, and why are there no modern-day Einsteins, or are there? In other words, why did we have such a unique individual who came and went, and we've never seen anything like him?
