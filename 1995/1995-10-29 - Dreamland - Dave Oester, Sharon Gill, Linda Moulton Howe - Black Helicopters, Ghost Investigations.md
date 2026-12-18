@@ -157,7 +157,7 @@ Uh-huh. Take care. That's - that is probably the nation's foremost investigator 
 
 Now, coming up next, Dave Oester, Sharon Gill, co-writers of Twilight Visitors. It is very nearly, as you well know, Halloween, and it is the time for ghost stories. Now, as many of you who have listened through the years are aware, my attitude about ghosts is a serious one, because I do think they exist, and I think it is one avenue of exploration with regard to whether life after death exists. It's why we look into it. In a moment, Dave Oester and Sharon Gill.
 
-[00:14:59] Unknown Speaker 1:  
+[00:14:59] Art Bell:  
 You enjoy Dreamland's weekly news segments by Linda Moulton Howe, which features updates about mysterious phenomena, then you might want to know more about her books and documentaries. Linda Moulton Howe is an Emmy award-winning television producer, writer, and researcher of Earth mysteries linked to non-human intelligences. Her books and videos provide scientific data and firsthand eyewitnesses.
 
 Linda Moulton Howe's two books, “An Alien Harvest” and “Glimpses of Other Realities,” are acclaimed for their quality, depth, photographs, and drawings. If you are interested in learning more about the mysterious animal mutilations, crop circles, UFO sightings, the human abduction syndrome, and government knowledge about these worldwide phenomena. You will enjoy these books and videos available directly from LMH Productions. You can dial 1-800-707-9993 to order. That's 1-800-707-9993.
