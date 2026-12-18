@@ -3586,7 +3586,7 @@ All right, I know, I know. All right. Well, the last I heard with regard to Flig
 [03:03:16] Unknown Speaker 8:  
 TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[03:03:54] Ross Mitchell:  
+[03:03:54] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [03:04:15] Art Bell:  
