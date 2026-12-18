@@ -1071,7 +1071,7 @@ What's the picture? What's the picture? What's the picture?
 [01:26:53] Art Bell:  
 All right, there you got it. My guests are Brendan Cook and Barbara McBeath, two of the five members of the Ghost Investigator Society, the GIS, from the High Desert, middle of the night. I'm Art Bell. Good morning. Stay where you are, and be warned. It's going to get rough.
 
-[01:27:25] Unknown Speaker 5:  
+[01:27:25] Fleetwood Mac (recording):  
 To the wind blow, watch the sunrise. Run in the shadows, damn your love, damn your lies. And if you
 
 [01:27:45] Unknown Speaker 7:  
