@@ -99,7 +99,7 @@ I went out there and I walked through the junk cars and I looked. You know, I fi
 Yes. Light light sticks.
 
 [00:23:05] Caller 1:  
-Yeah, that's about what the light was. It wasn't real bright. It was like a light stick or something.
+Yeah, that's about what the light was. It wasn't real bright. It was like a light stick or something like that.
 
 [00:23:11] Art Bell:  
 How do you get from a light stick to a shadow person?
@@ -141,7 +141,7 @@ Yes, I mean it was like a girl was sitting in the passenger seat. She had like s
 All right,
 
 [00:24:52] Caller 1:  
-Wasn't really doing no movement at all.
+He wasn't really doing no movement at all.
 
 [00:24:54] Art Bell:  
 Well, all right. The way I'm going to rule this then is, and you've got to imagine. You say shadow people, maybe. You know, it's just a phrase. It's a word, and the paranormal encompasses so many things that he might have been seeing ghosts just as easily in a wreck yard. You'd have a lot of cars that were in accidents. You'd have you'd have a lot of people who would have died in those cars unexpectedly and with no notice whatsoever, who might not even know they're dead. So that that could as easily be what you saw, but either way, welcome to the club. You've had an experience that obviously you're not going to be able to explain. Wildcard line, you're on the air. Hello.
@@ -615,7 +615,7 @@ Yeah.
 And so he believed roughly that.
 
 [00:44:26] Hank Wesselman:  
-He believed roughly that. Must in some flight. We hadn't really fastened our seatbelts before he began to lay his trip on me. Big mistake.
+He believed roughly that. Must have been a mistake. We hadn't really fastened our seatbelts before he began to lay his trip on me. Big mistake.
 
 [00:44:35] Art Bell:  
 Well,
@@ -1510,7 +1510,7 @@ Yes. Well, here's an interesting question for you, Professor. Think about this. 
 That's a good question.
 
 [01:36:11] Art Bell:  
-I know. I asked why I asked it. What do you think?
+I know. That's why I asked it. What do you think?
 
 [01:36:15] Hank Wesselman:  
 Well, you know, recent surveys have shown that as ma- as many as one out of every two of us have had some kind of paranormal or anomalous experience at some time in our lives. I was at a conference last weekend, the Prophets Conference in Santa Fe, very very successful venue, and when the audience of four to five hundred people were asked how many people have had a paranormal anomalous experience, virtually everybody at that conference put up their hand.
