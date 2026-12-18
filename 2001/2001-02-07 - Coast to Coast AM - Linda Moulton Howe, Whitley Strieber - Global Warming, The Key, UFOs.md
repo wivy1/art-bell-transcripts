@@ -616,7 +616,7 @@ She said, "You couldn't write this."
 Yeah,
 
 [01:20:45] Whitley Strieber:  
-I mean the truth, but it's the act. It is the truth. I couldn't have written a lot of this. Like there's something he said in here about prayer that I've been first looking for as we go along. He said prayer is a lost science of communication. And he talks about, in other places, about the soul and everything being part of nature. What he's really saying is this: a higher science. We can communicate with God.
+I mean the truth, but it's the act. It is the truth. I couldn't have written a lot of this. Like there's something he said in here about prayer that I've been first looking for as we go along. He said prayer is a lost science of communication. And he talks about, in other places, about the soul and everything being part of nature. What he's really saying is with a higher science, we can communicate with God.
 
 [01:21:23] Art Bell:  
 Well, you know, there's one thing I know about prayer, and I really do know this, and that is that it works.
@@ -646,7 +646,7 @@ Well, no, it's not in the sense that it it's about a lot of new ideas. I would s
 Oh, yes, perhaps, but it's not. You know, I've read Conversations with God, and yeah, it's not the same thing at all. In fact, I think part of the mystery is the reader has got to decide who the conversation is with.
 
 [01:24:43] Whitley Strieber:  
-It is with. The book is, you know, Linda Howe and I were talking about the book earlier, and I think it was yesterday. And she was, she it made her very uneasy. She was saying it, you know, it's full of contradictions, and it forces you to ask questions. Yes, this is basically the reason that I don't think it's demonically inspired at all, because it's not trying to force you to believe anything. It is instead making you ask hard questions about yourself and the world around you, and that's what makes it different.
+It is with. The book is- the book, you know, Linda Howe and I were talking about the book earlier, and I think it was yesterday. And she was, she it made her very uneasy. She was saying it, you know, it's full of contradictions, and it forces you to ask questions. Yes, this is basically the reason that I don't think it's demonically inspired at all, because it's not trying to force you to believe anything. It is instead making you ask hard questions about yourself and the world around you, and that's what makes it different.
 
 [01:25:19] Art Bell:  
 All right, let's take some calls, Whitley. First-time caller line, you're on the air with Whitley Strieber.
