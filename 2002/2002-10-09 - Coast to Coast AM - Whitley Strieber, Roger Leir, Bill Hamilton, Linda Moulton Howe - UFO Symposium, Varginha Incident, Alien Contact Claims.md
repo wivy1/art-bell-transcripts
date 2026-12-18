@@ -215,7 +215,7 @@ Oh, they're still up there somewhere.
 Where I can't find them.
 
 [00:31:53] Art Bell:  
-I can't help you. Sorry. Because I'm not as I'm not anywhere near as good as you probably are locating stuff up there. I've got to have it brought forward for me. Right. There is a search engine on the site. Okay. Probably, if you go down there and enter helicopter, you might have a half decent chance of finding them.
+I can't help you. Sorry. Because I'm not as I'm not anywhere near as good as you probably are at locating stuff up there. I've got to have it brought forward for me. Right. There is a search engine on the site. Okay. Probably, if you go down there and enter helicopter, you might have a half decent chance of finding them.
 
 [00:32:10] Caller 3 (Kathy):  
 All right. Thank you.
