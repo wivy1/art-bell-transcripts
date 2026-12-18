@@ -1746,7 +1746,10 @@ Yeah. Well, have a good trip.
 Oh, I plan on it. Thank you very much. I've thought about this six ways from Sunday. And why do I want to see it? Why do I want to see Russia, particularly Moscow, particularly dangerous as it is right now? And I'm not sure what my answer is. I just know I want to experience it. I want to see it for myself. And I have no good answer beyond that. I know it's dangerous. I know it's wild. And I know this is a particularly difficult political time in Russia. So why do I want to go into the middle of that? I don't know. I just do because, as they said about the mountain, it is there.
 
 [01:40:58] Unknown Speaker 6:  
-Hillary, Hillary is at you. You will do as I say. You will take over the entire field of medicine. You will make it your own. You will socialize America.
+Hillary, Hillary is at you. You will do as I say. You will take over the entire field of medicine.
+
+[01:41:07] Art Bell:  
+You will make it your own. You will socialize America.
 
 [01:41:13] Art Bell:  
 So that's how it happened. You know I couldn't resist that. West of the Rockies, you're on the air. Hello.
