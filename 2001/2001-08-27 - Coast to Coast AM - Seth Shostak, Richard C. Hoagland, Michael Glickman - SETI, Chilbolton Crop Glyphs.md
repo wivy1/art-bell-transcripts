@@ -296,7 +296,7 @@ Yeah, and instead of just one, so that suggests that well maybe they've got more
 Who knows?
 
 [00:15:35] Seth Shostak:  
-Done a little bit of local colonization. And the third thing that strikes me is, whereas on the bottom of the Arecibo message you have a picture of the Arecibo antenna and little diagram of how it works. You have something here that I don't know what it is. It looked to me like some sort of spacecraft with solar panels or something like that, but I really don't know what it is. In any case,
+Done a little bit of local colonization. And the third thing that strikes me is, whereas on the bottom of the Arecibo message you have a picture of the Arecibo antenna and a little diagram of how it works. You have something here that I don't know what it is. It looked to me like some sort of spacecraft with solar panels or something like that, but I really don't know what it is. In any case,
 
 [00:15:56] Art Bell:  
 Something else, maybe some other intended mode of transmission or something
@@ -305,7 +305,7 @@ Something else, maybe some other intended mode of transmission or something
 One could imagine. Yeah, that's a bit of a mystery, but it's clearly changed.
 
 [00:16:05] Art Bell:  
-All right, all right, Seth, hold tight. We're at the bottom of the hour. I think we all now have a 101 on that signal that was sent out. I had no idea it was an effective radiated power of two trillion watts. Holy mackerel! That is one mother of a signal. Coming up in a few moments, more Seth and Richard C. Hoagland. Well, this incredible crop glyph. And by the way, those who think it was computer simulation, you're all wrong. It really is crop circle. That'll be verified again and again tonight. That's really not even in question. Although some people inevitably question and say, Oh, it's a computer thing. Well, no, it's not. It's a rendering of what exactly appeared in that wheat field. I might add near a Chilbolton Observatory.
+All right, all right, Seth, hold tight. We're at the bottom of the hour. I think we all now have a 101 on that signal that was sent out. I had no idea it was an effective radiated power of two trillion watts. Holy mackerel! That is one mother of a signal. Coming up in a few moments, more Seth and Richard C. Hoagland. Well, this incredible crop glyph. And by the way, those who think it was computer simulation, you're all wrong. It really is crop circle. That'll be verified again and again tonight. That's really not even in question. Although some people inevitably question it and say, Oh, it's a computer thing. Well, no, it's not. It's a rendering of what exactly appeared in that wheat field. I might add near a Chilbolton Observatory.
 
 Seth, welcome back. Just two fast things. Actually, three. One is it did appear, and we've got a photograph of it further down the page. This thing appeared right in front, not further down the page, up the page one, right in front of the- is it the Chilbolton Observatory?
 
@@ -613,7 +613,7 @@ Experiments was with JPL.
 They are part of the VLBI network. That's right. They study quasars, but they it's mostly for providing maps of the local weather that are shown on the television there in Britain.
 
 [00:35:37] Richard C. Hoagland:  
-My point was, it's a very important facility. It's a government facility, and you can't go anywhere in England these days without running into a security camera. That's one of the main complaints for the civil libertarians over there. But even in a country grocery store, you're put on video. So it would be nice to find out. We haven't been able to find out because they don't answer the phone. If they had security cameras, if they were running tape, and if anybody saw anything. In other words, why don't we proceed on this scientifically instead of making assumption after assumption after assumption?
+My point was, it's a very important facility. It's a government facility, and you can't go anywhere in England these days without running into a security camera. That's one of the main complaints for the civil libertarians over there. But even in a country grocery store, you're put on video. So it would be nice to find out, and we haven't been able to find out because they don't answer the phone. If they had security cameras, if they were running tape, and if anybody saw anything. In other words, why don't we proceed on this scientifically instead of making assumption after assumption after assumption?
 
 [00:36:05] Art Bell:  
 Okay, well maybe they saw this glyph and they all ran and it's unmanned now. Gentlemen, hold on. We're at the top of the hour and we'll be right back. We'll do another thirty minutes. Too important to leave this quickly.
