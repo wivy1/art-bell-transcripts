@@ -1000,7 +1000,7 @@ Yeah.
 What would happen politically? Would it be announced? Would you all tell before the president did, or would you go straight to the government, or would the government come straight to you, or what would happen?
 
 [01:15:37] Caller 17 (Joe):  
-Oh, there's a very, very well-established protocol for this. Now, it's been formulated over and in general, the data is sent to the Minor Planet Center each and every night that we're out there observing.
+Oh, there's a very, very well-established protocol for this. Now, it's been formulated over years, and in general, the data is sent to the Minor Planet Center each and every night that we're out there observing.
 
 [01:15:54] Art Bell:  
 Right.
@@ -1222,7 +1222,7 @@ I'm in Oklahoma City.
 Oklahoma City. All right. Do you have a prediction?
 
 [01:22:41] Caller 19:  
-Yes, I do. A fairly simple prediction. The whole doomsday, whatever everybody thinks that we're going to see something drastic and nasty. I don't believe that. A good friend of mine explained to me very well one time. He said that when you cook a frog, you don't throw him immediately into steaming hot water. You turn the fire up.
+Yes, I do. A fairly simple prediction. The whole doomsday, whatever everybody thinks that we're going to see something drastic and nasty. I don't believe that. A good friend of mine explained it to me very well one time. He said that when you cook a frog, you don't throw him immediately into steaming hot water. You turn the fire up.
 
 [01:23:00] Art Bell:  
 Well, not unless you know he'll jump out if you do that.
@@ -1813,7 +1813,7 @@ No, no. I mean, there's something about disaster that causes people to act like 
 Right.
 
 [02:01:54] Art Bell:  
-Safe bet. Your prediction is recorded, sir. Thank you. All right. Right. Babies. He's right, of course. People feel threatened, and when they feel threatened, they get closer together. And when they get closer together, well, they do what people do. And so, nine months from that time, there will be more babies born. I'm sure he's exactly correct. Probably a pretty safe prediction. Just about June, huh? I wonder if all the support companies for infants, you know, like formula makers, diaper producers, cradle makers. I mean, all the things that you need when you have a baby, and boy, you need a lot of stuff that you never even knew existed. You know, all these things you've got to get to boil, sterilize bottles and nipples, and goes on and on and on. I wonder if all of these companies, if their stock is up. Anybody give that a thought? It's like war after a war. Boy, all of a sudden, baby boom. That's why they call it the baby boom generation. But I wonder if they're all ratcheting up for June. West of the Rockies, You're on the air.
+Safe bet. Your prediction is recorded, sir. Thank you. All right. Right. Babies. He's right, of course. People feel threatened, and when they feel threatened, they get closer together. And when they get closer together, well, they do what people do. And so, nine months from that time, there will be more babies born. I'm sure he's exactly correct. Probably a pretty safe prediction. Just about June, huh? I wonder if all the support companies for infants, you know, like formula makers, diaper producers, cradle makers. I mean, all the things that you need when you have a baby, and boy, you need a lot of stuff that you never even knew existed. You know, all these things you've got to get to boil, sterilize bottles and nipples, and it goes on and on and on. I wonder if all of these companies, if their stock is up. Anybody give that a thought? It's like war after a war. Boy, all of a sudden, baby boom. That's why they call it the baby boom generation. But I wonder if they're all ratcheting up for June. West of the Rockies, You're on the air.
 
 [02:03:16] Caller 28 (Mark):  
 Hello. Hello, Art.
@@ -2566,7 +2566,7 @@ Right, right,
 All right, okay.
 
 [02:36:11] Caller 37 (Illy):  
-Anyway, my prediction is that well, one is going to come true. It's going to be a palindrome year, but my real prediction is that Cheney is going to have to leave office because of illness.
+Anyway, my prediction is that well, one of them is going to come true. It's going to be a palindrome year, but my real prediction is that Cheney is going to have to leave office because of illness.
 
 [02:36:26] Art Bell:  
 Well, he's been close to it already. It could certainly happen.
