@@ -884,7 +884,7 @@ I certainly have questions. It's not out of the question that some other race mi
 Would you agree that NASA is suspiciously slow to acknowledge what appear to be finds on Mars that are extremely suggestive of lots of things that most people don't believe to be true right now.
 
 [01:22:40] Charles Shults III:  
-Well, they are slow to make an acknowledgement in some cases, but you know they have themselves in a precarious sort of situation. If they were to declare that a thing were so and then found out later that it was not, they lose face and they lose funding. And if they were to declare that the thing were not so and later it was found out not to be what they said, once again they're going to lose face and funding. They find themselves really between a rock and a hard place in a lot of ways. On the other hand, a lot of the things that we have found lately, in particular the research I've been doing, it indicates clearly that the conditions on Mars, for instance, are very different from what we've been told all along, and I expected before now to have heard some sort of positive response. And the only response I've gotten basically has been from people who are not connected with NASA, and they have given me verifications right and left.
+Well, they are slow to make an acknowledgement in some cases, but you know they have themselves in a precarious sort of situation. If they were to declare that a thing were so and then found out later that it was not, they'd lose face and they'd lose funding. And if they were to declare that the thing were not so and later it was found out not to be what they said, once again they're going to lose face and funding. They find themselves really between a rock and a hard place in a lot of ways. On the other hand, a lot of the things that we have found lately, in particular the research I've been doing, it indicates clearly that the conditions on Mars, for instance, are very different from what we've been told all along, and I expected before now to have heard some sort of positive response. And the only response I've gotten basically has been from people who are not connected with NASA, and they have given me verifications right and left.
 
 [01:23:34] Art Bell:  
 Yeah, well, that's why I asked you the whole question because I figured by now you were running up against the Mars stone wall and perhaps beginning to get a little frustrated. And I can see it's starting to happen.
@@ -923,7 +923,7 @@ My guest is Sir Charles Shults III. He's got a lot of news coming up for you in 
 Absolutely.
 
 [01:29:16] Art Bell:  
-And it is, we've got it linked on our site, so you can go up there and visit away, or just go ahead and mention it. A lot of people always want to mention what is it?
+And it is, we've got it linked on our site, so you can go up there and visit away, or just go ahead and mention it. A lot of people always want to mention it. What is it?
 
 [01:29:27] Charles Shults III:  
 Okay, it's `www.xenotechresearch.com`, and that's X-E-N-O-T-E-C-H, R-E-S-E-A-R-C-H.
@@ -1428,7 +1428,7 @@ Once again, Sir Charles Shults III, welcome back.
 Thank you.
 
 [02:12:14] Art Bell:  
-This is that portion of the show where we begin, you know, turn to the audience and see where their interest lies with respect to all you've said. And boy, you've said a lot. You really have been in a lot of fields of study, haven't you?
+This is that portion of the show where we begin, you know, to turn to the audience and see where their interest lies with respect to all you've said. And boy, you've said a lot. You really have been in a lot of fields of study, haven't you?
 
 [02:12:29] Charles Shults III:  
 I've probably got enough material for four or five more shows. I haven't even scratched the surface yet.
@@ -1902,7 +1902,7 @@ Oh, it certainly could to the Earth. But understand that Jupiter acts as our shi
 Still, shouldn't there be a fair budget devoted to watching out for something like that?
 
 [02:42:48] Charles Shults III:  
-Yes, there should, and believe it or not, the budget that is devoted to a skywatch for asteroids is extremely tiny. I think it amounts to no more than about a million dollars worldwide, and in part it's because people don't really feel there's much we could do about it this time, and there are things we could do. There is a system that would allow us to deflect a meteor or an asteroid from striking the Earth, and it really is a very simple system. Imagine a solar collector shaped something like a parachute. You can change the collector's shape and therefore its focus, so it acts just like a magnifying glass. You would use it to collect sunlight, and you'd place it near an asteroid that's heading for the Earth, and you would focus the light on the asteroid to create effectively a rocket exhaust. You'd evaporate some of the material off of it. Now you've got a solar-powered rocket engine on your asteroid, and you can literally speed it up or slow it down or change its angle. And if you do this a couple of months in advance or a year in advance, then you've eliminated the danger of impact.
+Yes, there should, and believe it or not, the budget that is devoted to a skywatch for asteroids is extremely tiny. I think it amounts to no more than about a million dollars worldwide, and in part it's because people don't really feel there's much we could do about it at this time, and there are things we could do. There is a system that would allow us to deflect a meteor or an asteroid from striking the Earth, and it really is a very simple system. Imagine a solar collector shaped something like a parachute. You can change the collector's shape and therefore its focus, so it acts just like a magnifying glass. You would use it to collect sunlight, and you'd place it near an asteroid that's heading for the Earth, and you would focus the light on the asteroid to create effectively a rocket exhaust. You'd evaporate some of the material off of it. Now you've got a solar-powered rocket engine on your asteroid, and you can literally speed it up or slow it down or change its angle. And if you do this a couple of months in advance or a year in advance, then you've eliminated the danger of impact.
 
 [02:43:48] Art Bell:  
 Okay, well, your system could be used for anything, any sort of device. All right. Here's a question for you: How much notice are we likely to get of something big enough to be more or less a planet killer? How much notice would we have that something of that magnitude was headed at Earth? Any guesses?
