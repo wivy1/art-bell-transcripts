@@ -2265,7 +2265,19 @@ And if I can, I'll hunt you down.
 Oh boy, I better, you better get that investor's house now. Okay. Here's a, here's a fascinating reversal. It's not from a politician or anything. It just shows some of the just some of the interesting aspects of reverse speech. And the reversal is actually on me, and I'm with a client, and she's just telling me a couple of things about herself. And you'll hear me say two things. I say, oh really? And then I say, doing what?
 
 [02:42:24] Unknown Speaker 4 (recording):  
-Don't laugh, but when you said that word, reminds me of my first business. Oh really? I was about nine years old. Doing what? Well, back east they used coal in the winter time.
+Don't laugh, but when you said that word, reminds me of my first business.
+
+[02:42:27] David John Oates (recording):  
+Oh really?
+
+[02:42:29] Unknown Speaker 4 (recording):  
+I was about nine years old.
+
+[02:42:31] David John Oates (recording):  
+Doing what?
+
+[02:42:32] Unknown Speaker 4 (recording):  
+Well, back east they used coal in the winter time.
 
 [02:42:37] David John Oates:  
 And one of the things we see in reverse speech is often what we're saying forward is formulated in the unconscious mind before we actually say it, and it's very common to see people's statements appear backwards before it does forwards, and then reversal occurs on me when I say, Oh really? Oh really? And I run this back, and nothing. And have to tell you what this one says. Nothing wrong. You hear that one, okay?
