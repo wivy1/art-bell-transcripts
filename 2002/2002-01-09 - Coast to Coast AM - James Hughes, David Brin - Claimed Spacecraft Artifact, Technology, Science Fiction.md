@@ -2175,7 +2175,7 @@ News Talk Radio 630 WPRO Providence. Southern New England depends on
 [02:13:59] Reggie Luff:  
 WPRO's exclusive AccuWeather forecast. Partly cloudy overnight, low 34. Thursday, breezy and mild with clouds and sunshine, high 52. Thursday night, mostly cloudy, low 34. Friday, cloudy to partly sunny and cooler, high high forty four. With WPRO's exclusive AccuWeather, I'm Reggie Luff.
 
-[02:14:20] Unknown Speaker 2 (recording):  
+[02:14:20] WPRO station ID (recording):  
 You can depend on AccuWeather and News Talk Radio six thirty WPRO.
 
 [02:14:27] Sherry Preston:  
@@ -2193,7 +2193,7 @@ I'm proud to report the Americans are patient. That we're entering into a danger
 [02:15:25] Sherry Preston:  
 I'm Sherry Preston, ABC News.
 
-[02:15:28] Unknown Speaker 3 (recording):  
+[02:15:28] WPRO station promo (recording):  
 Steve Kass and Rush Limbaugh back to back on WPRO. Steve Kass takes your calls mornings, following Paul Harvey at 8:35.
 
 [02:15:36] Steve Kass (recording):  
@@ -2205,7 +2205,7 @@ And at noon, it's Megaland of the Free Dittos with Rush Limbaugh.
 [02:15:46] Rush Limbaugh (recording):  
 What's the Senate doing? Well, turns out the work of the American people has ground to a near standstill.
 
-[02:15:52] Unknown Speaker 3 (recording):  
+[02:15:52] WPRO station promo (recording):  
 Steve Kass and Rush Limbaugh, back to back on AM six thirty WPRO.
 
 [02:17:58] Unknown Speaker 4 (recording):  
