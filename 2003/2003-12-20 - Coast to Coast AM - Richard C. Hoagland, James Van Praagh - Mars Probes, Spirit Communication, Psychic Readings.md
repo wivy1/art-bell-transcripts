@@ -1331,37 +1331,37 @@ Oh sure
 Legitimate would be experiencing you know very much the same sort of thing.
 
 [01:19:30] James Van Praagh:  
-You have to remember that a medium, you know, is a human being as well, and that just because someone is a medium does not mean that they're spiritually evolved. They're also very physical. There are mediums out there right now, very popular mediums, who are out there who I know who are very on a low level of, if you will, doing the work, not doing the work for the right reason, doing it for other monetary gain or other things, no, notoriety. Oh sure, no, oh sure, and it's disgusting. But you know, there are those that are out there doing that, and I tell people all the time: just because someone's in the spotlight, just because they have a TV show, just because they're popular in the, you know, in the time, and does not mean that they have all the answers to the universe. I don't know everything. Every, you know, what person must do, they have to be discerning. They have to investigate. They've got to be skeptical to a degree. They've got to analyze. They got to understand. And I say to people, if what someone is telling you, or you're seeing on television, or in the movies, or whatever it is, in radio even, if it resonates with your truth, and it's for you, if it doesn't resonate with you, even if it's a book, if it doesn't resonate with you, throw it out. That's the way I would do it.
+You have to remember that a medium, you know, is a human being as well, and that just because someone is a medium does not mean that they're spiritually evolved. They're also very physical. There are mediums out there right now, very popular mediums, who are out there who I know who are very on a low level of, if you will, doing the work, not doing the work for the right reason, doing it for other monetary gain or other things, no, notoriety. Oh sure, no, oh sure, and it's disgusting. But you know, there are those that are out there doing that, and I tell people all the time: just because someone's in the spotlight, just because they have a TV show, just because they're popular in the, you know, in the time, and does not mean that they have all the answers to the universe. I don't know everything. Every, you know, what person must do, they have to be discerning. They have to investigate. They've got to be skeptical to a degree. They've got to analyze. They've got to understand. And I say to people, if what someone is telling you, or you're seeing on television, or in the movies, or whatever it is, in radio even, if it resonates with your truth, and it's for you, if it doesn't resonate with you, even with a book, if it doesn't resonate with you, throw it out. That's the way I would do it.
 
 [01:20:39] Art Bell:  
 Well, I think that's probably the way most people do it.
 
 [01:20:43] James Van Praagh:  
-Yeah, but I've seen people over the years, many years, just because they have ability, does not mean that they're very necessarily evolved spiritually. And people should always remember that.
+Yeah, but I've seen people over the years, many years, just because they have this ability, does not mean that they're very necessarily evolved spiritually. And people should always remember that.
 
 [01:20:54] Art Bell:  
 Well,
 
 [01:20:54] James Van Praagh:  
-I think the gurus and all that. I just, you know, anyone that puts me on a pedestal or says that better, I just jump right off that because I don't want to be there. That's not who I am. I'm here to learn too. I'm here to learn my lessons. It's just maybe a little more sensitive than most people. If I can share something or teach people, help people with what I do, then that's fine. But it doesn't necessarily mean that I'm more evolved than someone else. I listen more. I see more. Maybe. Right.
+I think the gurus and all that. I just, you know, anyone that puts me on a pedestal or says that better, I just jump right off that because I don't want to be there. That's not who I am. I'm here to learn too. I'm here to learn my lessons. It's just maybe a little more sensitive than most people. And if I can share something or teach people or help people with what I do, then that's fine. But it doesn't necessarily mean that I'm more evolved than someone else. I listen more. I see more. Maybe. Right.
 
 [01:21:22] Art Bell:  
 Do you think, without naming any names, that these other mediums that we just sort of spoke of really have the talent? And your accusation is that they just may not be using it in, oh, I don't know, the best way or most evolved way. Or do you think there's frauds?
 
 [01:21:43] James Van Praagh:  
-Oh, I think there are frauds in every single field, not only mediumship, but I think every field out there are frauds.
+Oh, I think there are frauds in every single field, not only mediumship, but I think every field out there, there are frauds.
 
 [01:21:48] Art Bell:  
 Well, in mediumship, what do you think the percentage of frauds might be?
 
 [01:21:52] James Van Praagh:  
-It's hard to say. I mean, the people that are out there with psychic stores, I really leery of all those. I really am. I'm sorry to say, but I'm very leery. Tarot card readers out there with the
+It's hard to say. I mean, the people that are out there with psychic stores, I really am leery of all those. I really am. I'm sorry to say, but I'm very leery. Tarot card readers out there with the
 
 [01:22:02] Art Bell:  
 Fully licensed psychic, guaranteed to know what the future holds.
 
 [01:22:06] James Van Praagh:  
-Yeah, yeah, yeah. I'm very leery, very skeptical. There are some people that you know. I'm not naming names. There are people out there that I know that are on television that are have an ability, but they don't have any bit of compassion with the work they do, or compassion for the people they're working for, and just that's the way they are. That's just the way.
+Yeah, yeah, yeah. I'm very leery, very skeptical. There are some people that you know. I'm not naming names. There are people out there that I know that are on television that are have an ability, but they don't have any bit of compassion with the work they do, or compassion for the people they're working for, and just that's the way they are. That's just the way they are.
 
 [01:22:28] Art Bell:  
 So then you admit there's a high percentage of people in the psychic world who perhaps what's wrong?
@@ -1427,7 +1427,7 @@ Oh yeah, I think they need some guidance and some help, and I think we've not be
 Okay, good. And again, your other book.
 
 [01:30:05] James Van Praagh:  
-Now the book is Meditations. It's just called Meditations by James Van Praagh, and it's about 200 meditations in all different experiences one goes through in life, and it's a wonderful book. Someone can just open up to any page and read what's there, and I have some one minute meditations to five minute meditations, and it's a really really great book. I mean, you can put your you know pants pocket, it fits in. It's a great great little book.
+My other book is Meditations. It's just called Meditations by James Van Praagh, and it's about 200 meditations and all different experiences one goes through in life, and it's a wonderful book. Someone can just open up to any page and read what's there, and I have some one minute meditations to five minute meditations, and it's a really really great book. I mean, you can put your you know pants pocket, it fits in. It's a great great little book.
 
 [01:30:27] Art Bell:  
 All right. Well, here is Leah in Vancouver, BC, who says, "Look, there's nothing wrong with making money selling psychic services, as long as one's real and doesn't charge outrageous prices. Everyone needs to make a living. These services are in demand. There's only so much one can do for charity." And you know that's true. I mean, if you are being a psychic full time, you've got to make a living like everybody else in the world. And so I guess selling books and then what, James? I mean, do you have a schedule of personal readings that you do charge for, or how do you, you know, scratch out a living beyond your books, which sometimes are not that great a living?
@@ -1457,7 +1457,7 @@ Well, somewhat. Well, just like on this earth is precognition, which is a knowle
 I've had it happen.
 
 [01:32:57] James Van Praagh:  
-Everyone has. Every single person has, because it's a part of who they are. That's what they're made up. Telepathic information. We all had it. Now, when that happens, telepathic information seems to happen at a higher frequency. It seems, and I've heard, you know what? It happens all the time to us. But most of the time, we walk around dull and so slow that we're not attuned to that higher frequency. So we don't pick up those telepathic.
+Everyone has. Every single person has, because it's a part of who they are. That's what they're made up. Telepathic information. We all have had it. Now, when that happens, telepathic information seems to happen at a higher frequency. It seems, and I've heard, you know what? It happens all the time to us. But most of the time, we walk around dull and so slow that we're not attuned to that higher frequency. So we don't pick up those telepathic.
 
 [01:33:23] Art Bell:  
 It's so weird, though, because precognition. With my experiences, I didn't know they were coming when they happened. It shocked, surprised, even scared me a little bit. And then it ended. And then I had one other time when it happened. That was it. But I had no control over it, coming or going or anything else. It just happen.
