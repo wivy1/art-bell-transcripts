@@ -893,7 +893,7 @@ Like we do on the shroud face.
 Right.
 
 [02:17:51] Gilbert Lavoie:  
-Right. And but the fascinating thing about this was that this was the same volunteer, but he wasn't lying down. He was actually in the upright position light coming from above,
+Right. And but the fascinating thing about this was that this was the same volunteer, but he wasn't lying down. He was actually in the upright position with light coming from above,
 
 [02:18:01] Art Bell:  
 Ah, as though somebody was, as in a crucifixion.
