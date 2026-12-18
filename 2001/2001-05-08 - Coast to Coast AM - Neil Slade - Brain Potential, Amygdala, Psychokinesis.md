@@ -686,7 +686,7 @@ That could be. That could do it.
 Anyway, it is amazing. I mean, what you're talking about is is simply amazing. All right, so fine. So it's so light up light bulbs.
 
 [01:09:01] Neil Slade:  
-So you know the camera crews and Lawrence who is doing some you know observing, and then there's a woman with a microphone. Everyone's going well. That you know that looks interesting, but you know we're kind of skeptical.
+So you know the camera crew and Lawrence who is doing some you know observing, and then there's a woman with a microphone. Everyone's going well. That you know that looks interesting, but you know we're kind of skeptical.
 
 [01:09:15] Art Bell:  
 Skeptical.
