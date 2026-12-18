@@ -16,7 +16,7 @@ The After Dark Newsletter. Subscribe now by calling toll free one eight eight ei
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:23:10] Art Bell:  
-Indeed, so can you tell? I like this song. It's really cool. It's done by a young lady who is African, French, and English. Well, actually, she sings in African, French, and English. Remarkable piece done by somebody called Métisse, a young lady called Métisse. Really cool stuff. It was used in one of the episodes of *Dead Like Me*, which Showtime was airing. Now they've aired the last for the season, so you may not be able to see it for a while. But when it comes back on, you got to check it out. It's called *Dead Like Me*. Pretty cool show. I'm here to tell you. We'll be right back. The following is such a non-trivial item that I really have to cover it. And you know how all of us have wondered, haven't we, about the shape of our own universe, and this this article is entitled "Shape of Universe Known Long Ago." Scientists now know the universe is not infinite, and that space is curved in on itself in the shape of basically a soccer ball. Interesting, the scientific name for this, but I'll call it a soccer ball. Interestingly enough, the ancient Greeks, including Plato, thought the universe was made up of this geometrical shape, and the artist Leonardo da Vinci, who was the recipient of much ancient knowledge, studied these shapes as well. Astronomers think that this shape is the best way to account for the newest satellite observations. David Whitehouse writes in the BBC News Online that though scientists now think the universe is finite, we can never reach the edge of it because this shape would keep pushing us back toward the center again. In other words, we think we're making progress about the universe, but we're really not. We're really just climbing over another edge, which is more or less like a faceted soccer ball, if you can imagine that. In fact, if we went out one side of it, we'd be pushed back into the other. Try and wrap your mind around that one. So, how are they figuring all this out? Cosmic background radiation is the echo of the Big Bang, and so reading the echo. I mean, after all, radar is nothing, and sonar is nothing but energy sent out, and you read the returning waves. And so, like the initial boom from the Big Bang, we read what's coming back, and from that we conclude that the universe itself is as described, like a sort of like a giant faceted soccer ball. And while you might think you're making progress toward the other end of it, you're not because there is no other end of it. It's finite. You'll get right back to where you began from. So the next time somebody asks you how high is the sky, you might have some kind of response for them. Now, here is a gentleman who faxed me. If I can find his name, yeah, here it is. He faxed me. I don't know. A few hours ago, I would say this is this is Brent, and Brent is somewhere I think up in Oregon. Brent,
+Indeed, so can you tell? I like this song. It's really cool. It's done by a young lady who is African, French, and English. Well, actually, she sings in African, French, and English. Remarkable piece done by somebody called Métisse, a young lady called Métisse. Really cool stuff. It was used in one of the episodes of *Dead Like Me*, which Showtime was airing. Now they've aired the last for the season, so you may not be able to see it for a while. But when it comes back on, you got to check it out. It's called *Dead Like Me*. Pretty cool show. I'm here to tell you. We'll be right back. The following is such a non-trivial item that I really have to cover it. And you know how all of us have wondered, haven't we, about the shape of our own universe, and this this article is entitled "Shape of Universe Known Long Ago." Scientists now know the universe is not infinite, and that space is curved in on itself in the shape of basically a soccer ball. Interesting, there's a scientific name for this, but I'll call it a soccer ball. Interestingly enough, the ancient Greeks, including Plato, thought the universe was made up of this geometrical shape, and the artist Leonardo da Vinci, who was the recipient of much ancient knowledge, studied these shapes as well. Astronomers think that this shape is the best way to account for the newest satellite observations. David Whitehouse writes in the BBC News Online that though scientists now think the universe is finite, we can never reach the edge of it because this shape would keep pushing us back toward the center again. In other words, we think we're making progress about the universe, but we're really not. We're really just climbing over another edge, which is more or less like a faceted soccer ball, if you can imagine that. In fact, if we went out one side of it, we'd be pushed back into the other. Try and wrap your mind around that one. So, how are they figuring all this out? Cosmic background radiation is the echo of the Big Bang, and so reading the echo. I mean, after all, radar is nothing, and sonar is nothing but energy sent out, and you read the returning waves. And so, like the initial boom from the Big Bang, we read what's coming back, and from that we conclude that the universe itself is as described, like a sort of like a giant faceted soccer ball. And while you might think you're making progress toward the other end of it, you're not because there is no other end of it. It's finite. You'll get right back to where you began from. So the next time somebody asks you how high is the sky, you might have some kind of response for them. Now, here is a gentleman who faxed me. If I can find his name, yeah, here it is. He faxed me. I don't know. A few hours ago, I would say this is this is Brent, and Brent is somewhere I think up in Oregon. Brent,
 
 [00:26:26] Caller 1 (Brent):  
 Yes. Uh huh.
@@ -406,7 +406,7 @@ There you go.
 We weren't experienced sailors, and and so we learned a lot. We we missed San Francisco completely. It blew us into Monterey, and then we went on down to San Diego, and then sailed over to Hawaii, and lived aboard the boat for a long period of time.
 
 [00:48:33] Art Bell:  
-Now that alone must been one hell of a cruise from from the coast all the way to Hawaii.
+Now that alone must have been one hell of a cruise from from the coast all the way to Hawaii.
 
 [00:48:39] Robert D. Miles:  
 Yeah, it sure was. It actually took us twenty four days, and we sat in the middle for seven days with no wind.
@@ -564,7 +564,7 @@ Lights and color. Lights and color.
 Lights, color, energy.
 
 [00:55:47] Art Bell:  
-Do you remember any shapes of any of these lights and color? That's really interesting. I've heard others with that a similar experience explain the same thing. Some have seen geometric shapes. Some have seen bright colors, as you describe. I mean, exactly what?
+Do you remember any shapes of any of these lights and color? That's really interesting. I've heard others who've had a similar experience explain the same thing. Some have seen geometric shapes. Some have seen bright colors, as you describe. I mean, exactly what?
 
 [00:56:05] Robert D. Miles:  
 Well, the colors, the colors were like a radiant spectrum of energy. They were not just colors of the rainbow, but violets and oranges, and just the most incredible shades of pink. And the entire stateroom was filled with this aura, this tingling, and my body just vibrated.
@@ -1011,7 +1011,7 @@ Oh. And and how much of the craft did the three of you, as passengers, occupy? I
 Probably, I I would think that the the craft in in actual size was maybe a hundred feet in diameter,
 
 [01:15:51] Art Bell:  
-And so it could probably hold how many?
+And so it could have probably held how many?
 
 [01:15:53] Robert D. Miles:  
 Oh, it probably could have the way it was seated probably twenty five thirty people quite comfortably, but it wasn't. It really was not. You know, it's not like your typical airplane.
@@ -1176,7 +1176,7 @@ They were like just moving.
 So then it may two to three minutes of of what you consider to be our time, linear time. A lot could have happened in that two to three minutes.
 
 [01:22:55] Robert D. Miles:  
-Absolutely, I think there's an exponential difference in time. There's there's a there's some kind of a time dilation or or warp. You know, I don't want to use the word warp, but I don't I don't know what else to use. It's definitely a compressed. a whole change in time thing that that we can talk about. We talk about how long the experience actually took.
+Absolutely, I think there's an experiential difference in time. There's there's a there's some kind of a time dilation or or warp. You know, I don't want to use the word warp, but I don't I don't know what else to use. It's definitely a compressed. There's a whole change in time thing that that we can talk about. We talk about how long the experience actually took.
 
 [01:23:22] Art Bell:  
 Right. What do do you know what the digital displays were indicating? Were they a measure of time, distance, speed? Do you have any idea at all what they meant?
@@ -2093,7 +2093,7 @@ Well, I think we all we all dream of a better world, and we all you know pray fo
 Yes.
 
 [02:32:33] Robert D. Miles:  
-And I don't think that there's easy answers or or you know easy solutions, but I think the answers and the solutions are out there, and we just as individuals have to be willing to look, and as a civilization we have to be.
+And I don't think that there's easy answers or or you know easy solutions, but I think the answers and the solutions are out there, and we just as individuals have to be willing to look, and as a civilization we have to be willing to look.
 
 [02:32:49] Art Bell:  
 You almost sound like Arnold Schwarzenegger.
@@ -2150,7 +2150,7 @@ Yeah, yeah, yeah. And none of that. All no, all of that. Just hold it right ther
 Well, there's certainly a valid position there, and and and I understand that. You know, sitting back here now after all these years, looking back on it. But what I would invite you to do is to have a similar experience, to be in the presence of this kind of energy and these kind of beings.
 
 [02:35:14] Art Bell:  
-And a fair answer. In other words, you're saying, but but see, you said that you were so fully conscious. Well, maybe in a way you were, but you had to have been, in order for you to not have the natural curiosity that he was talking about and I I talk about too, you'd have to be under the influence, which I guess you were in a way of this energy. So were you?
+That's a fair answer. In other words, you're saying, but but see, you said that you were so fully conscious. Well, maybe in a way you were, but you had to have been, in order for you to not have the natural curiosity that he was talking about and I I talk about too, you'd have to be under the influence, which I guess you were in a way of this energy. So were you?
 
 [02:35:38] Robert D. Miles:  
 Well, I would have to say I was almost in a rapture. I mean, the entire experience was was so beyond anything that I could imagine.
@@ -2183,7 +2183,7 @@ And you know, I was I was ready to listen.
 All right. Oh yeah, I clearly have that. Okay, good enough. Good answer. East of the Rockies, you're on the air with Robert. Hello.
 
 [02:36:05] Caller 8 (Leah):  
-Hello, I'm Leah from Parkside, Pennsylvania, and listening on WDEL.
+Hello, I'm Leah from Parkside, Pennsylvania. I'm listening on WDEL.
 
 [02:36:08] Art Bell:  
 Yes, ma'am.
@@ -2288,7 +2288,7 @@ Hello.
 1120 KPNW.
 
 [02:39:14] Art Bell:  
-Yes, are you in Oregon?
+Yes, sir. Eugene, Oregon.
 
 [02:39:16] Caller 9 (Chad):  
 Yeah, yeah. Hey, yeah, Robert. If I could, real fast, I had done some recently remote viewing under Major Ed Dames. I've been doing that about six and a half years, and I pick up a little bit on some different items as far as stuff coming up, and as far as what can you see as far as with your ships, supposedly. Is that anything that you know, as far as conventional that you see building them, or how will that work?
@@ -2539,7 +2539,7 @@ It is, and you should not have your radio on.
 Okay,
 
 [02:47:45] Art Bell:  
-You should turn it off. It'll confuse you. You believe you met him, and we don't a lot of time here, sir. So if you have questions, fire away.
+You should turn it off. It'll confuse you. You believe you met him, and we don't have a lot of time here, sir. So if you have questions, fire away.
 
 [02:47:51] Caller 13 (Bruce):  
 Okay, I met him 20 years ago, and I want to approach the issue about your cynicism about his oh socialism and well,
