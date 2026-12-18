@@ -893,7 +893,7 @@ I was just going. Well, this is just really ironic.
 Yeah, ironic. So, do you think the Sci Fi Channel should have said, "Okey doke, this looks like a real strong possibility." Let's put some camera time and talk time on this, at least because it's so doggone interesting. Along with you know what we already have done, would you have thought they should have done more with that?
 
 [01:14:33] William H. Doleman:  
-I probably spent and close to an hour being interviewed at that feature, and
+I probably spent close to an hour being interviewed at that feature, and
 
 [01:14:39] Art Bell:  
 It just didn't make the cut.
