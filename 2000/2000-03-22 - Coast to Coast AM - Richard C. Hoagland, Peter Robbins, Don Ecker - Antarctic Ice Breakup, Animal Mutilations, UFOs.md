@@ -193,7 +193,7 @@ I'm not saying it cannot be. I'm saying that there are two models on the table: 
 [00:13:49] Art Bell:  
 I know. I don't. I don't have the answer for that. Hold on, Richard. We'll be right back from the High Desert. This is Coast to Coast AM. A lot of news popping out there, and ice cracking.
 
-[00:14:03] KSTP Announcer:  
+[00:14:03] KSTP Announcer (recording):  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
 [00:14:59] Ross Mitchell (recording):  
