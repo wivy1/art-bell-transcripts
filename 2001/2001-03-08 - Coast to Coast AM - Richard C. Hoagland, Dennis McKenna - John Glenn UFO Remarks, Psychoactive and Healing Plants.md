@@ -71,7 +71,7 @@ Yeah.
 And it was made very clear they did not want to talk to him on the phone. They said write a letter, and he said forget it. However, in the process of the exchange with this official spokesperson, who he got the impression was really pissed at all the calls they were getting on this.
 
 [00:09:30] Art Bell:  
-I'm sure they are.
+Well, I'm sure they are.
 
 [00:09:31] Richard C. Hoagland:  
 He was told by this woman that Glenn had approached them.
@@ -86,7 +86,7 @@ John Glenn had called up the production company that produces Frasier and had su
 All right, folks.
 
 [00:09:45] Richard C. Hoagland:  
-Was not the other way around.
+It was not the other way around.
 
 [00:09:47] Art Bell:  
 Well, okay. Now, having said that, one of the clips that I've got on my website tonight linked to one of the clips is a clip of Senator John Glenn himself saying that the people at Frasier approached him.
