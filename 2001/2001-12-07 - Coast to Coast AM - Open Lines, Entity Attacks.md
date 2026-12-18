@@ -2266,7 +2266,7 @@ This is just too strange.
 Well, I, you know, I don't actually. Channeling is a reasonable thing to imagine. Certainly could occur. I just, you know, I've always... I've always been sort of hesitant about it because you can't, you know, you can't prove it.
 
 [01:55:46] Caller 21 (Tina):  
-Well, correct, right. But anyway, this particular crystal ball, this one was also on a radio, several radio channels regarding this crystal ball, and this crystal ball emits so much energy that it caused the radio channel to go dead, which you can imagine would be a scary thing. This
+Well, correct, right. But anyway, this particular crystal ball, this woman was also on a radio, several radio channels regarding this crystal ball, and this crystal ball emits so much energy that it caused the radio channel to go dead, which you can imagine would be a scary thing. This
 
 [01:56:06] Art Bell:  
 Crystal, you see, is a very interesting substance. I have a pure crystal ball that Bob Crane bought for me at some really exorbitant price in Indonesia. It's an absolutely pure crystal ball, and they do-they're very interesting to hold in your hand. A true crystal ball is really something.
