@@ -925,7 +925,7 @@ Yeah, we can miniaturize. These are called third generation hydrogen warheads. W
 [01:59:22] Art Bell:  
 All right, wonderful. Professor, hold tight just a moment. We'll take a break and we'll be right back. Professor Michio Kaku is my guest. I'm Art Bell. This is Dark Matter.
 
-[02:01:03] Ross Mitchell:  
+[02:01:03] Ross Mitchell (recording):  
 Space, the new frontier for Art Bell's Dark Matter. To call the show, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:01:13] Art Bell:  
