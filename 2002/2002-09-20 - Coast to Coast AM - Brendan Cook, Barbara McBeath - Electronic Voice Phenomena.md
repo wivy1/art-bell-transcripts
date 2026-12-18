@@ -683,7 +683,7 @@ Which in itself must get to be expensive. You must buy a lot of tape.
 We do. And we invite- we play the recorders also, which is important. We play it on regular speed. If you use a 60-minute tape, it should take 60 minutes to record.
 
 [00:50:30] Art Bell:  
-Oh, now we've never really talked about. So you don't, in order to conserve tape, you don't go to one-quarter speed. You keep it at regular speed.
+Oh, no, we've never really talked about it. So you don't, in order to conserve tape, you don't go to one-quarter speed. You keep it at regular speed.
 
 [00:50:38] Barbara McBeath:  
 Right. That's correct. That's clear. It records clear, and it helps the clarity of any EVP that you would record.
@@ -1370,7 +1370,7 @@ It would seem that way, but there's some voices where we don't hear anything fro
 Well, sure. Are you experimenting with that? And what we're talking about here, folks, is you could have a recorder where you'd have a record head, and then you'd have a playback head active, and you would actually hear in real time what was being said to you, rather than having to take the recorder or the hard drive back and play it back and pick all of this out hours later. You'd have the ability to be truly interactive with the entity because you'd hear the entity voice within a second or two or three or four of when it was said. So you could then respond and start to become interactive. That was the concept that I gave you all. Somebody provided you with some kind of machine, right?
 
 [01:31:18] Brendan Cook:  
-That's correct. A man named Christopher Helms has built us. Well, initially he built us two real-time recorders, and you know we played some voices from them on the last show we did with you, and there were a couple bugs that need to be worked out with tape delay and background hiss and things like that. We're actually working on our fifth model right now, and you know, just testing it. It is so much clearer than the previous models.
+That's correct. A man named Christopher Helms has built us. Well, initially he built us two real-time recorders, and you know we played some voices from them on the last show we did with you, and there were a couple bugs that needed to be worked out with tape delay and background hiss and things like that. We're actually working on our fifth model right now, and you know, just testing it. It is so much clearer than the previous models.
 
 [01:31:46] Art Bell:  
 This, of course, could also be done. It would require a little tricky electronics, but it could be done with a hard drive as well. By the way, let's proceed. Number 5. We're not going fast enough here. Number 5.
@@ -1865,7 +1865,7 @@ There's a lot of neat history behind the building.
 Okay. Okay. Okay.
 
 [01:55:02] Art Bell:  
-Now, when you get back, of course you don't hear that at the moment it's said, but when you get back to the GIS office, whatever that is, and you sit down and you have dredged this up, particularly in that tone of voice, do you make it a policy not to go back to that?
+Now, when you get back, of course you don't hear that at the moment it's said, but when you get back to the GIS office, wherever that is, and you sit down and you have dredged this up, particularly in that tone of voice, do you make it a policy not to go back to that?
 
 [01:55:33] Barbara McBeath:  
 No, if it's close by, we'll always go back.
@@ -2489,7 +2489,7 @@ It's clear to me that this digital format, this hard drive thing, is going to ta
 That's true. Quality wise, I mean, you just you can't compare it.
 
 [02:22:28] Art Bell:  
-So you guys are now like that commercial where the guys, you know, happily smiling, going home with the P5 computer, while the guy paces the P6 computer thing up on the sign, right?
+So you guys are now like that commercial where the guys, you know, happily smiling, going home with the P5 computer, while the guy pastes the P6 computer thing up on the sign, right?
 
 [02:22:38] Brendan Cook:  
 Yeah.
@@ -2732,7 +2732,7 @@ Yeah, but you know, though
 I just about flipped.
 
 [02:36:08] Art Bell:  
-Yeah, I know, but they, you know, what they screwed with their own records, and there's a lot of disc jockeys, and I think people involved in the music industry in the broadcast side of it who screwed with those records too. That's just an opinion. What are you guys saying?
+Yeah, I know, but they, you know, what they screwed with their own records, and there's a lot of disc jockeys, and I think people involved in the music industry in the broadcast side of it who screwed with those records too. That's just an opinion. What do you guys think?
 
 [02:36:29] Barbara McBeath:  
 Well, I can see disc jockey doing that.
