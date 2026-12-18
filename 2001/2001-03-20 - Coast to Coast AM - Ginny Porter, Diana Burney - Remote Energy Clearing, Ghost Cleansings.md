@@ -2678,7 +2678,7 @@ Thank you. So few have regard for the rules these days.
 Yeah. Well, I'm a fellow ham, and of course I enjoy that with you sometime when that might be feasible.
 
 [02:39:29] Art Bell:  
-Ten-meter FM, 29.6. Okay, where I go.
+Ten-meter FM, 29.6. Okay. That's where I go.
 
 [02:39:32] Caller 21 (Dave):  
 Very great. We'll try to work you sometime. Also, I'm a retired airline pilot.
