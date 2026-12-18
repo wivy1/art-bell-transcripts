@@ -874,7 +874,7 @@ Well, if we just talk about the Everglades, when I came down here in 1976, immed
 Sure.
 
 [00:42:27] James McMullen:  
-So I come to the Everglades and immediately was interested in endangered Florida panther. In those days, way back in 1976, nobody believed that there were any panthers left in the Everglades. So I quite literally set out to put together my tracking skills that I have learned over the years and step into the swamps of the Everglades specifically in the beginning to prove that they were out there, and that's what's been going on for 23 years.
+So I come to the Everglades and immediately was interested in the endangered Florida panther. In those days, way back in 1976, nobody believed that there were any panthers left in the Everglades. So I quite literally set out to put together my tracking skills that I have learned over the years and step into the swamps of the Everglades specifically in the beginning to prove that they were out there, and that's what's been going on for 23 years.
 
 [00:42:58] Art Bell:  
 Did you do that?
@@ -886,7 +886,7 @@ Yes, I did. I-
 In what way did you prove it? Did you take photographs? Did you capture one or what?
 
 [00:43:04] James McMullen:  
-No, I have what we term a naturalistic philosophy, and quite simply, what that means is that I will track the animal. I will gather information on his critical habitat and his behavior, and I want to study him out in natural habitat. I don't want to catch him and put him in a cage and maybe end up ruining him for life. But the trick there is that after learning all those different experiences with the cat over the years, I have shared it with the students and the general public through environmental education and public awareness, and I feel that that is one of the strong fibers, in fact, of saving the cat from the very beginning. And having worked at a nature center, I incorporated my tracking of the panther into the nature center work and environment education.
+No, I have what we term a naturalistic philosophy, and quite simply, what that means is that I will track the animal. I will gather information on his critical habitat and his behavior, and I'm going to study him out in natural habitat. I don't want to catch him and put him in a cage and maybe end up ruining him for life. But the trick there is that after learning all those different experiences with the cat over the years, I have shared it with the students and the general public through environmental education and public awareness, and I feel that that is one of the strong fibers, in fact, of saving the cat from the very beginning. And having worked at a nature center, I incorporated my tracking of the panther into the nature center work and environment education.
 
 [00:43:57] Art Bell:  
 All right. Well, um, don't call me Noah, but there would have to be more than just one if they are to continue. There would have to be quite a few, right?
@@ -1030,7 +1030,7 @@ He killed them both?
 Yep, killed them both. And when he got a good close-up look at them, he realized that their look was so close to human - a human appearance, but with all the hair and all the rest of the way we've seen Bigfoot in the Patterson film, he was so scared that he buried them. Now I had this man talked into leading us to the spot where he had buried them, but by the time the program was over, we had callers who would call in, and they said he's liable to be charged with murder, and he finally got so freaked out that he refused to talk any more about it. He closed down completely, and I guess I can understand that.
 
 [00:56:07] James McMullen:  
-Well, I'll tell you something interesting about that. My father was a lawyer for 60 years, and I got with a lawyer down here, and I asked him about a dead Bigfoot. After he got done chuckling a little bit, he realized that I was the one that came forward on the Florida panther and also the Bigfoot phenomena down here.
+Well, I'll tell you something interesting about that. My father was a lawyer for 60 years, and I got with a lawyer down here, and I asked him about a dead Bigfoot. After he got done chuckling a little bit, he realized that I was the one that came forward on the Florida panther and then also the Bigfoot phenomena down here.
 
 [00:56:28] Art Bell:  
 Right.
@@ -1105,13 +1105,13 @@ Well, I, well, the ultimate, obviously, is to come in with some super verified D
 All right, I'm not an expert on, you know, samples of footprints or whatever it is that a Bigfoot walks upon, but would that be easily hoaxed? In other words, could you walk around on a piece of wood made up to look like Bigfoot tracks and make tracks that would seem real, or would they be detectable?
 
 [01:04:50] James McMullen:  
-No, yeah. I say, in my opinion, if you really get down and study a particular track, there are some obvious telltale signs that a tracker will see in the track that will immediately tell him whether or not it's a fake track fabrication or there really is something to it.
+No, yeah. I'd say, in my opinion, if you really get down and study a particular track, there are some obvious telltale signs that a tracker will see in the track that will immediately tell him whether or not it's a fake track fabrication or there really is something to it.
 
 [01:05:12] Art Bell:  
 Like what?
 
 [01:05:13] James McMullen:  
-Well, obviously, the shape of the track to begin with, but more important, if you can find dermal ridges in the heel and hopefully up on the toes itself. The other thing is not only the shape of the track itself, but if you look very carefully at the track, you can see if Bigfoot was walking on the outer part of his foot or the inner part. Now, if someone were to - and you know, I'm with you on the idea of some people have fabricated tracks out in Pacific Northwest quite well, but even those were detected as being faked. If someone were to take a piece of wood, you know, and carve it out and sand it down. You know all the things he wouldn't be able to put the distinguishing characteristics in that footprint that Bigfoot would, and it takes, in my opinion, a great deal of time and experience to be able to detect that.
+Well, obviously, the shape of the track to begin with, but more important, if you can find dermal ridges in the heel and hopefully up on the toes itself. The other thing is not only the shape of the track itself, but if you look very carefully at the track, you can see if Bigfoot was walking on the outer part of his foot or the inner part. Now, if someone were to - and you know, I'm with you on the idea of some people have fabricated tracks out in the Pacific Northwest quite well, but even those were detected as being faked. If someone were to take a piece of wood, you know, and carve it out and sand it down. You know all the things he wouldn't be able to put the distinguishing characteristics in that footprint that Bigfoot would, and it takes, in my opinion, a great deal of time and experience to be able to detect that.
 
 [01:06:17] Art Bell:  
 All right, you had an encounter with a Bigfoot, didn't you?
@@ -1450,7 +1450,7 @@ I know, very close indeed. Those are the two Bigfoot sounds I have. I'm having p
 But out of curiosity, where do those sounds come from? I mean, what part of the, you know, what the world?
 
 [01:43:20] Art Bell:  
-The first one I played? I'm sorry, I don't recall now. Linda Moulton Howe originally supplied it to me, and this one has been played for various animal experts who all seemed to uniformly say they thought it was legit, the first one, not the second one.
+The first one I played? I'm sorry, I don't recall now. Linda Moulton Howe originally supplied it to me, and this one has been played for various animal experts who all seem to uniformly say they thought it was legit, the first one, not the second one.
 
 [01:43:38] James McMullen:  
 Oh, yeah.
@@ -1903,7 +1903,7 @@ Hi, it's Terry here. I used to live up in the wilderness and on the coast here i
 Sure.
 
 [02:17:18] Caller 18 (Terry):  
-And if you saw a Sasquatch up in those years, you wouldn't mention it. And I ran into one fellow. He was a prospector up there who saw one, and he said it took him five years before he admitted seeing it. And he said what had happened is he was driving down the road in his pickup, and he said they've got the ability to put some kind of spell on you. They become so still that you don't notice. He says he drove by something, and up it's very, very peaceful up there, and people's minds get very peaceful. And I guess he had gotten into a very sort of meditative state of mind, and he realized that he had driven by something, and he stopped. He says, "Hold it! No, there's something going on here," and he stopped, and he backed up, and he could see in his rearview mirror that there was a Sasquatch, and he says it was absolutely still. And he said it could put some kind of hoodoo on you so that you didn't notice it. And he came up, he backed up beside it, and it remained absolutely still. And he looked at it for a while, and then it turned and walked away. That's one story I've got for you. The other story is I used to spend time in logging camps, and I used to hang out with this Indian fellow who had been raised in an Indian village where, and he was an extremely peaceful type too. And he told me that his grandfather and his grandfather's friends used to tell him about seeing Sasquatches in the bush, and he said that the grandparents talked about the very wide and slow strides that these huge creatures took.
+And if you saw a Sasquatch up in those years, you wouldn't mention it. And I ran into one fellow. He was a prospector up there who saw one, and he said it took him five years before he admitted seeing it. And he said what had happened is he was driving down the road in his pickup, and he said they've got the ability to put some kind of spell on you. They become so still that you don't notice. He says he drove by something, and up it's very, very peaceful up there, and people's minds get very peaceful. And I guess he had gotten into a very sort of meditative state of mind, and he realized that he had driven by something, and he stopped. He says, "Hold it! No, there's something going on here," and he stopped, and he backed up, and he could see in his rearview mirror that there was this Sasquatch, and he says it was absolutely still. And he said it could put some kind of hoodoo on you so that you didn't notice it. And he came up, he backed up beside it, and it remained absolutely still. And he looked at it for a while, and then it turned and walked away. That's one story I've got for you. The other story is I used to spend time in logging camps, and I used to hang out with this Indian fellow who had been raised in an Indian village where, and he was an extremely peaceful type too. And he told me that his grandfather and his grandfather's friends used to tell him about seeing Sasquatches in the bush, and he said that the grandparents talked about the very wide and slow strides that these huge creatures took.
 
 [02:18:48] Art Bell:  
 Yes.
