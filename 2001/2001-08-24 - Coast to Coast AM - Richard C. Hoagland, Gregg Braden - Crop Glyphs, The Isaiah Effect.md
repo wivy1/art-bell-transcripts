@@ -770,7 +770,7 @@ Well,
 Because if he really looks at this and starts to compare, and we can get him over the it can't be real.
 
 [00:37:20] Art Bell:  
-Seth is skeptical. However, when he really sees this and he hears this explanation, and he is promised he will by the time he comes on the air Monday. We'll see.
+Seth is skeptical. However, when he really sees this and he hears this explanation- and he has promised he will by the time he comes on the air Monday- we'll see.
 
 [00:37:30] Richard C. Hoagland:  
 Well, we also then should read the Tides paper, because that provides the scientific background for missing planets, which this glyph seems to be duplicating.
@@ -881,7 +881,7 @@ Bay Area, what day?
 And you're going to be laying out all this new-
 
 [00:41:51] Richard C. Hoagland:  
-All this, and there's other little things that next time I come on, there's some new news regarding Enterprise and my dear old friend, no longer with us, Gene Roddenberry. I don't want to spoil it tonight because we got a cute little surprise there.
+All this, and there's other little things that next time I come on, there's some new news regarding Enterprise and my dear old friend, no longer with us, Gene Roddenberry. I don't want to spoil it tonight because we've got a cute little surprise there.
 
 [00:42:03] Art Bell:  
 Okay.
