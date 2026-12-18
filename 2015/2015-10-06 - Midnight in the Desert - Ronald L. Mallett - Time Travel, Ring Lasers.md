@@ -11,7 +11,7 @@ All right. Looking at the news briefly, the mother of a gunman who killed nine p
 
 Well, as I mentioned, it is my favorite topic of all time. So coming up, Professor Ronald L. Mallett received his B.S., M.S., and Ph.D. in physics from Penn State University. He worked for United Technologies from 1973 to '75, and in '75 joined the physics faculty at the University of Connecticut in Storrs, where he is currently a research professor of physics. Professor Mallett has published numerous papers on black holes and cosmology in professional journals. His breakthrough research on time travel has been featured extensively in media around the world, and his published memoir, Time Traveler, has been translated into several languages. Award-winning filmmaker Spike Lee has written a script for a feature film of the memoir. So, coming up in a moment, Professor Ronald Mallett and time travel from the high desert. I'm Art Bell, and this is Midnight in the Desert.
 
-[00:08:26] Ross Mitchell:  
+[00:08:26] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:08:40] Art Bell:  
