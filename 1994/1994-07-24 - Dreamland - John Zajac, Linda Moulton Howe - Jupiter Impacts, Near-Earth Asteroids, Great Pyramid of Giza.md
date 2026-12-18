@@ -99,7 +99,7 @@ The upper atmosphere. Yeah, from the tops of the clouds that we normally see to 
 If Jupiter had no water molecules in the atmosphere at all, therefore no oxygen, what would that say to you?
 
 [00:09:07] Andrew Ingersoll (recording):  
-Well, that would be just one of the most upsetting things to our current understanding of how the solar system formed. And of course, we, we all have open minds to that possibility that, that Jupiter just has no water, it has no oxygen. But it's probably the last thing we're going to give up, based with a lot of the latest data.
+Well, that would be just one of the most upsetting things to our current understanding of how the solar system formed. And of course, we, we all have open minds to that possibility that, that Jupiter just has no water, it has no oxygen. But it's probably the last thing we're going to give up, faced with a lot of the latest data.
 
 [00:09:31] Linda Moulton Howe:  
 So right now, the sum is they haven't been able to see the water and the oxygen that they had expected, especially if this was an icy comet that was breaking up in the upper atmosphere of Jupiter. This is truly one of the biggest mysteries so far from this impact.
@@ -155,7 +155,7 @@ Bye-bye.
 
 If you would like to reach Linda Moulton Howe, the way to do it is to write to her, and I've got her address here. And I might add that her documentary, her new documentary, "Strange Harvest 1993" is available now for $35. That's on videotape, and of course you can also get one of her publications, "Glimpses of Other Realities," the most recent, $45. And Linda Moulton Howe's address is Post Office Box 538, Huntingdon Valley, Pennsylvania. Once again, Post Office Box 538, Huntingdon, H-U-N-T-I-N-G-D-O-N, Valley, Pennsylvania, ZIP code 19006. So whether you want some of her materials and/or you would like to contact her regarding a sighting or anything else, that is the appropriate address.
 
-And in a moment, we'll be back with a physicist and author whose name is John Zajac, and I hope I'm getting that correct. First thing we'll ask them about.
+And in a moment, we'll be back with a physicist and author whose name is John Zajac, and I hope I'm getting that correct. It's the first thing we'll ask him about.
 
 Right back to John. Imagine- my, my listener suggests that we particularly ask John about the Great Pyramid. So many people, of course, think the Great Pyramid could only have been built using some sort of alien technology, and Dr. Zajac apparently feels very differently about it. And so we're going to explore why he thinks that's a bunch of rubbish. And so here he is, from somewhere in, I think, Central California. Is that right, John?
 
@@ -190,7 +190,7 @@ Zajac is correct. There is no Ph.D. associated with it.
 All right.
 
 [00:15:11] John Zajac:  
-My claim to fame is the ability to have a very diverse and wide background and view to be able to show commonality between seemingly unrelated fields of science, very often creating a whole new field of science in the process.
+My claim to fame is the ability to have a very diverse and wide background in view to be able to show commonality between seemingly unrelated fields of science, very often creating a whole new field of science in the process.
 
 [00:15:25] Art Bell:  
 All right. How did you come upon this talent for connecting these things?
