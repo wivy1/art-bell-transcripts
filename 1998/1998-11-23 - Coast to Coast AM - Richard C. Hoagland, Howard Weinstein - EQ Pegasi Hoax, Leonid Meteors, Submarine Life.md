@@ -134,7 +134,7 @@ Well, when something as reliable as celestial mechanics, on a cometary stream th
 It is odd.
 
 [00:07:27] Richard C. Hoagland:  
-Which was grabbed from the video. You know, I use Snappy too. It's an excellent toy. We grab four frames from the video that was recorded on the aircraft, one of the two aircraft that NASA was flying in a racetrack formation over Okinawa.
+Which was grabbed from the video. You know, I use Snappy too. It's an excellent toy. We grabbed four frames from the video that was recorded on the aircraft, one of the two aircraft that NASA was flying in a racetrack formation over Okinawa.
 
 [00:07:41] Art Bell:  
 Right.
@@ -188,7 +188,7 @@ Well, we've had a new -
 Strange developments. My - what's going on?
 
 [00:09:48] Richard C. Hoagland:  
-All right. Latest development is there's been no further confirmations of a signal. We had, as you know, someone who faxed you who was offering us a major antenna, and it turned out they got cold feet. Now, whether they, you know, got talked to, or whether they decided that they didn't want to get involved in controversy, or whether they were just, you know, pulling our leg, we don't know. In the interim, however, we've had two ground reports that are pretty intriguing. The Skywatch people, which is a UFO organization which Bill Hamilton and others are members, have a UK division, United Kingdom, Britain. Their director over the weekend put on the internet a report that they had a source in the Pentagon claiming that there is a hostile object coming from the direction of the constellation of Pegasus, due to arrive on December 6th.
+All right. Latest development is there's been no further confirmations of a signal. We had, as you know, someone who faxed you who was offering us a major antenna, and it turned out they got cold feet. Now, whether they, you know, got talked to, or whether they decided that they didn't want to get involved in controversy, or whether they were just, you know, pulling our leg, we don't know. In the interim, however, we've had two ground reports that are pretty intriguing. The Skywatch people, which is a UFO organization of which Bill Hamilton and others are members, have a UK division, United Kingdom, Britain. Their director over the weekend put on the internet a report that they had a source in the Pentagon claiming that there is a hostile object coming from the direction of the constellation of Pegasus, due to arrive on December 6th.
 
 [00:10:40] Art Bell:  
 A source inside the Pentagon.
@@ -366,7 +366,7 @@ Right.
 How could you not listen to my program, and yet come on here defending the giving of this award to me?
 
 [00:25:19] Caller 1:  
-I think. I mean, I think you did a really good job defending your show, but it was kind of a moot point when he really couldn't defend the award.
+I think. I mean, I think you did a really good job of defending your show, but it was kind of a moot point when he really couldn't defend the award.
 
 [00:25:30] Art Bell:  
 I have nothing to say. You're absolutely correct.
@@ -389,7 +389,7 @@ All right. Have a nice day.
 [00:26:08] Art Bell:  
 Thank you. Take care. The show is so easy to defend because it is no single thing, and I don't guarantee any of what you hear to be true. I allow people to do what other talk shows don't. I allow them to tell their stories, whatever they may be, and I assume that you are adults now. Not all of you are, and we all know what happens when you assume. But I nevertheless do it. I try not to do your thinking for you. I present whatever it is and allow you to digest it, ruminate about it, and decide for yourself. That is what this program is all about.
 
-By the way, there's going to be a lot of that going on this week. I told you. Let's let me run through it a little bit for you tonight. A man who was on the boat that had the captain, that was the tech advisor for Hunt for Red October. That should be rather interesting. Tomorrow night, in the first hour, Zecharia Sitchin is going to be here. You should know about Zecharia Sitchin. Think you do know about Zecharia Sitchin, don't you? That'll be followed with Benjamin Creme. Now Benjamin was here last time talking about Maitreya. This time he's got something to say about UFOs. Should be rather interesting. It may relate to Zecharia Sitchin. The following night, I have a very interesting program coming on. He bills himself as the world's most successful predictor, prophet, if you will, and somebody who actually teaches prophecy to others. Dr. Alan Vaughan, that's Dr. Alan Vaughan. Then let me see what else have I got coming up here. Let me continue to turn the pages for you, so you know what's going on. This is for people who are not on the net, because if you're on the net, you can go to my website and see the bookings up there. Oh yes, Thursday night, Friday morning, Father Charles L. Moore, and you know who suggested that I have Father Moore on, Catholic priest? None other than Zecharia Sitchin. Zecharia called me earlier today and said, "Art, you've got to talk to this priest. He's read my books and he teaches, he preaches, based to some degree on my books." And so we're going to have him on. That's hard to believe, but we'll find out. And then, by the way, next Friday night, Saturday morning, December 4th, Gary North is going to be here. It's been long enough. We are due more than due for an update. Do you know? I've been seeing messages saying the new, some of the new, 450-megahertz home computers are not Y2K compliant. That's amazing. The new 450s, really? Actually, it's not the chip, but the motherboard. That's very worrisome. I saw some messages about that tonight. Maybe not all of them, but some of them. Call toll free 1-800-618-8255.
+By the way, there's going to be a lot of that going on this week. I told you. Let's let me run through it a little bit for you tonight. A man who was on the boat that had the captain, that was the tech advisor for Hunt for Red October. That should be rather interesting. Tomorrow night, in the first hour, Zecharia Sitchin is going to be here. You should know about Zecharia Sitchin. I think you do know about Zecharia Sitchin, don't you? That'll be followed with Benjamin Creme. Now Benjamin was here last time talking about Maitreya. This time he's got something to say about UFOs. Should be rather interesting. It may relate to Zecharia Sitchin. The following night, I have a very interesting program coming on. He bills himself as the world's most successful predictor, prophet, if you will, and somebody who actually teaches prophecy to others. Dr. Alan Vaughan, that's Dr. Alan Vaughan. Then let me see what else have I got coming up here. Let me continue to turn the pages for you, so you know what's going on. This is for people who are not on the net, because if you're on the net, you can go to my website and see the bookings up there. Oh yes, Thursday night, Friday morning, Father Charles L. Moore, and you know who suggested that I have Father Moore on, Catholic priest? None other than Zecharia Sitchin. Zecharia called me earlier today and said, "Art, you've got to talk to this priest. He's read my books and he teaches, he preaches, based to some degree on my books." And so we're going to have him on. That's hard to believe, but we'll find out. And then, by the way, next Friday night, Saturday morning, December 4th, Gary North is going to be here. It's been long enough. We are due more than due for an update. Do you know? I've been seeing messages saying the new, some of the new, 450-megahertz home computers are not Y2K compliant. That's amazing. The new 450s, really? Actually, it's not the chip, but the motherboard. That's very worrisome. I saw some messages about that tonight. Maybe not all of them, but some of them. Call toll free 1-800-618-8255.
 
 [00:29:40] Caller 2 (Greg):  
 El Cajon, California.
@@ -638,7 +638,7 @@ I see. Well, I guess it wasn't. You know, I did. I just didn't know what exactly
 No, there is no big problem. I'm sure he'll get it out eventually. But I would venture to say it'll be months.
 
 [00:35:05] Caller 3 (Joe):  
-Okay. One other thing, I just like to let everybody know I did order the BayGen radio.
+Okay. One other thing, I'd just like to let everybody know I did order the BayGen radio.
 
 [00:35:11] Art Bell:  
 Oh yes.
