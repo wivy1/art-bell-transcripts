@@ -589,7 +589,7 @@ Not yet, nope.
 [00:43:39] Art Bell:  
 Wow, live and learn. All right, Seth, hold on. When we get back, we're going to talk about what hits they have had. This is Coast to Coast AM.
 
-[00:43:53] KSTP Announcer:  
+[00:43:53] KSTP Announcer (recording):  
 AM 1500 KSTP.
 
 [00:43:53] Ross Mitchell (recording):  
