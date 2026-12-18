@@ -202,19 +202,19 @@ Two FM.
 [00:19:40] Gemini 7 spacecraft (recording):  
 Gemini Seven here, Houston.
 
-[00:19:44] Houston (recording):  
+[00:19:44] Gemini 7 CAPCOM (recording):  
 Loud and clear. Seven, go ahead.
 
 [00:19:46] Frank Borman (recording):  
 A bogey at ten o'clock high.
 
-[00:19:50] Houston (recording):  
+[00:19:50] Gemini 7 CAPCOM (recording):  
 This is Houston. Say again, Seven?
 
 [00:19:53] Frank Borman (recording):  
 A bogey at ten o'clock high.
 
-[00:19:56] Houston (recording):  
+[00:19:56] Gemini 7 CAPCOM (recording):  
 Roger.
 
 [00:19:59] Gemini Control announcer (recording):  
