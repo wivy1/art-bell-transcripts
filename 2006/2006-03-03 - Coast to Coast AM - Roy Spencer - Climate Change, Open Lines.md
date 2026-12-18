@@ -470,7 +470,7 @@ Well, I've heard it say Mother Nature doesn't get angry; she gets even. And you 
 So well that's that's a that's a cute phrase. But I think, for the most part, the climate system is pretty darn resilient.
 
 [00:46:08] Art Bell:  
-Well, it kind of referred to what you said, though. It really means there's no actual intelligence saying, "Look, I've got to correct this." It's just a system, as you put it, a feedback that once something is out of balance in one way, I guess the climate finds a way to reverse that process.
+Well, it kind of referred to what you said, though. It really means there's no actual intelligence saying, "Look, I've got to correct this." It's just a system, as you put it, of feedback that once something is out of balance in one way, I guess the climate finds a way to reverse that process.
 
 [00:46:28] Roy Spencer:  
 Yes, right. That's that's my belief.
@@ -865,7 +865,7 @@ Thank you.
 [01:14:54] Art Bell:  
 There you have it, folks. Stories like the Boston Globe story entitled "Too Hot to Handle": Recent efforts to censor Jim Hansen, NASA's top climate scientist, are only the latest. As his message grows more urgent, we ignore him at our peril. That's the headline. Tomorrow night we'll get to the story. Or this from ABC News: Could global warming become a runaway train? A runaway train. Or from Science Daily: The Antarctic ice sheet is losing mass, very serious mass, very quickly.
 
-The World Meteorological Organization said it has seen unprecedented signs pointing to a looming La Niña. I didn't bring that up before. A phenomenon that originates off the western coast of South America and can disrupt weather patterns in many parts of the globe, and they say that this is the fastest developing in all of our record keeping. And then I've got something on the magma beneath Yellowstone. I've got all kinds of stories here for you, but in view of the time constraints, we'll go to open lines here in just a moment. One note: if you would like to email me, I would like to give you my email address. It is one of two: Art Bell at mindspring dot com. That's a r t b e l l at mindspring dot com or Art Bell at a o l dot com. The mindspring address is the primary, and then a o l is is secondary. But either way, Art Bell at `mindspring.com` or Art Bell at `aol.com`. Guarantee I will read your email. I cannot guarantee I will respond. Although these days I'm responding to many more. Open lines, coming up next. Well, all right. Let's. Oh, there is one thing, and that is that since we've done all this tonight, I had a question for you that I wanted to ask. I really wanted to ask tonight before I even knew I was going to have an opportunity to interview Dr. Spencer. And the question is simple. It's very simple question. With all that's happening out there right now, with the documented global warming that we have, with the the poles just dilapidating beneath us or at the poles, with the storms that we've had recently, with the ocean current problems that we're beginning to discover, with the new diseases that are popping up. In other words, you can go well beyond just the climate. With all of this going on, something I chose some years ago to call the quickening. My question to all of you is: Where do you think all this is leading, and when? Let me repeat that. Where do you think all of this is leading, and and particularly when? And then I also thought in the next couple of hours, should we get them? There is a very large body of a very large group of people out there who believe that we are being visited now by aliens. That we're being visited from, and it's a perfectly reasonable conjecture. I think with all that it is out there, all we know is out there. Surely we are being watched, and perhaps we're being watched from a very close point of view, not just in space or streaking across the atmosphere as we've seen so many vehicles do at speeds that we can't possibly obtain. So I think there's a pretty good chance they are here, a very good chance actually, and perhaps they walk among us. So any aliens who would like to take the opportunity to, I don't know, admit it and have a talk with us, you're going to certainly be welcome. So that sort of sets it up. That's where I want to go. West of the Rockies, you're the first to go wherever it is you're going. Hi,
+The World Meteorological Organization said it has seen unprecedented signs pointing to a looming La Niña. I didn't bring that up before. A phenomenon that originates off the western coast of South America and can disrupt weather patterns in many parts of the globe, and they say that this is the fastest developing in all of our record keeping. And then I've got something on the magma beneath Yellowstone. I've got all kinds of stories here for you, but in view of the time constraints, we'll go to open lines here in just a moment. One note: if you would like to email me, I would like to give you my email address. It is one of two: Art Bell at mindspring dot com. That's a r t b e l l at mindspring dot com or Art Bell at a o l dot com. The mindspring address is the primary, and then a o l is is secondary. But either way, Art Bell at `mindspring.com` or Art Bell at `aol.com`. Guarantee I will read your email. I cannot guarantee I will respond. Although these days I'm responding to many more. Open lines, coming up next. Well, all right. Let's. Oh, there is one thing, and that is that since we've done all this tonight, I had a question for you that I wanted to ask, really, I really wanted to ask tonight before I even knew I was going to have an opportunity to interview Dr. Spencer. And the question is simple. It's very simple question. With all that's happening out there right now, with the documented global warming that we have, with the the poles just dilapidating beneath us or at the poles, with the storms that we've had recently, with the ocean current problems that we're beginning to discover, with the new diseases that are popping up. In other words, you can go well beyond just the climate. With all of this going on, something I chose some years ago to call the quickening. My question to all of you is: Where do you think all this is leading, and when? Let me repeat that. Where do you think all of this is leading, and and particularly when? And then I also thought in the next couple of hours, should we get them? There is a very large body of a very large group of people out there who believe that we are being visited now by aliens. That we're being visited from, and it's a perfectly reasonable conjecture. I think with all that it is out there, all we know is out there. Surely we are being watched, and perhaps we're being watched from a very close point of view, not just in space or streaking across the atmosphere as we've seen so many vehicles do at speeds that we can't possibly obtain. So I think there's a pretty good chance they are here, a very good chance actually, and perhaps they walk among us. So any aliens who would like to take the opportunity to, I don't know, admit it and have a talk with us, you're going to certainly be welcome. So that sort of sets it up. That's where I want to go. West of the Rockies, you're the first to go wherever it is you're going. Hi,
 
 [01:19:14] Caller 1:  
 Hello, Art.
@@ -1000,7 +1000,7 @@ Exactly.
 You know, they're to some degree gagged. I I guess they can say the science unless their particular science points to something too dire, and then shouldn't talk about it.
 
 [01:27:57] Caller 3:  
-Exactly, and from what I can see, I've been looking at maps for many years on internet, and and I've looked at the I don't know if you've looked at the polar caps and looked how the white widening of the so called hole in ozone is widening. Okay.
+Exactly, and from what I can see, I've been looking at maps for many years on the internet, and and I've looked at the I don't know if you've looked at the polar caps and looked at how the white widening of the so called hole in ozone is widening. Okay.
 
 [01:28:12] Art Bell:  
 Yes.
@@ -1114,7 +1114,7 @@ Believe in the Indians.
 I wonder how they regard us.
 
 [01:33:19] Caller 5 (Laurie):  
-I don't know. I I think my belief is that we're just we're we're a insignificant part of this universe.
+I don't know. I I think my belief is that we're just we're we're an insignificant part of this universe.
 
 [01:33:29] Art Bell:  
 I agree with that. Listen to me when I say that I feel in every bone in my body. There's a profound change coming. That's no. I claim no psychic intuition. I don't claim any of that. I just. I'm very rarely wrong about these kinds of things when I feel them this strongly and for this long. Almost inevitably, I'm correct. Now, maybe it'll turn out, and I hope that I'm wrong. I really hope I'm wrong because I don't want the world shaken in a way that it, you know, perhaps can't recover from. I don't want that. I just feel it coming, and I guess the need to share it with you all. West of the Rockies, you're on the air. Good morning.
@@ -1354,7 +1354,7 @@ Their conclusion in the hockey stick effect. Oh, you're talking about the scient
 This
 
 [01:46:06] Caller 9 (Kalum):  
-Group had verbatim against it. Well, coincidentally, if you want to ever smell a bias policy going into control, where you would smell it is that the scientists that had verbatim that was antithesis to the documents being pushed were not even put in the paper. So that's a little heads up. Now, I just want to move on to what the bones thing is all about, because when I first started this documentary research, it just my mouth dropped several times. I can tell you during the research because I had to really summon up the bottom line academic of what this all means.
+Group had verbatim against it. Well, coincidentally, if you want to ever smell a biased policy going into control, where you would smell it is that the scientists that had verbatim that was antithesis to the documents being pushed were not even put in the paper. So that's a little heads up. Now, I just want to move on to what the bones thing is all about, because when I first started this documentary research, it just my mouth dropped several times. I can tell you during the research because I had to really summon up the bottom line academic of what this all means.
 
 [01:46:41] Art Bell:  
 Okay, we done a lot of times. So yeah,
@@ -1396,7 +1396,7 @@ Jeffrey from Nashville.
 Yes, sir.
 
 [01:48:29] Caller 10 (Jeffrey):  
-Wilson, I I'm an amateur meteorologist, and I've been studying a lot of lot of theories in the area, but I have to say that a portion of the global warming is from factories and automobiles and airplanes. Then another position of it is actually coming from natural Earth. We have gone through a standard warm cycle and we're getting warmer and warmer. As we get to a point, on the highest point of the warming cycle, like you put warm water in a ice tray in the freezer to cause it to freeze.
+Wilson, I I'm an amateur meteorologist, and I've been studying a lot of lot of theories in the area, but I have to say that a portion of the global warming is from factories and automobiles and airplanes. Then another position of it is actually coming from natural Earth. We have gone through a standard warm cycle and we're getting warmer and warmer. As we get to a point, on the highest point of the warming cycle, like you put warm water in an ice tray in the freezer to cause it to freeze.
 
 [01:49:10] Art Bell:  
 Yes.
@@ -2055,7 +2055,7 @@ No, no. I'm afraid I don't know what to say about my mom and dad and all those p
 What does she think you are?
 
 [02:16:36] Caller 21 (Justin):  
-Oh, just like the other guy said, he talking about his mother-in-law is just plain weird. She thinks I listen to your show. I'm just plain weird. Yeah,
+Oh, just like the other guy said, he's talking about his mother-in-law is just plain weird. She thinks I listen to your show. I'm just plain weird. Yeah,
 
 [02:16:44] Art Bell:  
 I guess some who listen are a little strange,
@@ -2319,7 +2319,7 @@ I took a picture there. They had a cross that was that this lady that owned the 
 And
 
 [02:27:22] Caller 26:  
-And when it when it come up on the screen when I downloaded it, in each corner in the the upper right, upper left, bottom left, bottom right of the cross, there were different things. In the bottom right, there was like a a anchor, a big ship anchor.
+And when it when it come up on the screen when I downloaded it, in each corner in the the upper right, upper left, bottom left, bottom right of the cross, there were different things. In the bottom right, there was like a, an anchor, a big ship anchor.
 
 [02:27:38] Art Bell:  
 Yes.
