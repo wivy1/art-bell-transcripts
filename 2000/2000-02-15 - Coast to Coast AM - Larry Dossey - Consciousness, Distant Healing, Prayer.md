@@ -39,13 +39,13 @@ That was your stress test, huh?
 Yeah, it was. It was a coyote. I'll be darned. And I have never been so scared in my whole life. My God, this thing made a screeching sound and jumped me and the fence.
 
 [00:06:25] Larry Dossey:  
-You know, a Native American lore, the coyote was the trickster. So it sounds like you may have had a confrontation with the trickster,
+You know, in Native American lore, the coyote was the trickster. So it sounds like you may have had a confrontation with the trickster,
 
 [00:06:32] Art Bell:  
 Right? Well, you know, I think I had a confrontation with something that heard me coming and hunkered down. You know, they can do that. I mean, coyotes, when you see them, a lot of times they're kind of sneaking around, and it was just waiting for me to go away, and when it didn't go away, well, all I can say is I would have had my heart attack then, so I must have a strong heart. Anyway, good to have you on the show. Now, you've got an awfully conventional background in medicine to be coming on the air and talking about the things you're going to talk about tonight.
 
 [00:07:01] Larry Dossey:  
-Well, I must say that I didn't develop these ideas overnight, and as a matter of fact, I sort of came into these considerations kicking and screaming. I didn't really want to have anything to do with these things, but sometimes your experiences can be so dramatic that you just can't back down from them. And if you if you also keep your mind open and you begin to look around at some of the interesting data in medicine on the nature of consciousness these you know what choice do you have? You can try to weanie out of these sorts of things and backpedal, or you can confront these issues. And so, it's it. I must say, it took me a long time to gather the courage to confront them. But eventually, I began to take a hard look at these things.
+Well, I must say that I didn't develop these ideas overnight, and as a matter of fact, I sort of came into these considerations kicking and screaming. I didn't really want to have anything to do with these things, but sometimes your experiences can be so dramatic that you just can't back down from them. And if you if you also keep your mind open and you begin to look around at some of the interesting data in medicine on the nature of consciousness these days, you know what choice do you have? You can try to weanie out of these sorts of things and backpedal, or you can confront these issues. And so, it's it. I must say, it took me a long time to gather the courage to confront them. But eventually, I began to take a hard look at these things.
 
 [00:07:47] Art Bell:  
 Did you, by any chance, catch the show I did last week with Matthew Alper? Or I?
@@ -120,7 +120,7 @@ Is that what he said?
 Yeah, this was in a moment of you know brazen honesty, and so Feynman told it like it was. This is a huge debate in in physics these days. You know there are these titanic arguments and struggles about what time is, and one of my favorite commentaries on this subject is the physicist Paul Davies, who writes books for lay people about the new physics. And Davies is quick to say in one of his books called Space and Time in the Modern Universe that there has never been an experiment in the entire history of modern science that shows that time flows. That's the fact of the matter, but yet we bring into these discussions of time all of these assumptions about time being linear and that just being the way it is. Well,
 
 [00:18:51] Art Bell:  
-Yet in Fort Collins, Colorado, we have an atomic clock that keeps a very, very accurate-I don't know-record, I guess, of how time, in fact, is passing in a very linear fashion, right down to the billions of a second. Right. They've got that. So I mean, there, there really is, there really is a linear time, and it's hard to imagine. Hold on, Doctor. We're at the bottom of the hour. We'll come right back to this. I'm Art Bell, and this is Coast to Coast AM with Doctor Larry Dossey.
+Yet in Fort Collins, Colorado, we have an atomic clock that keeps a very, very accurate-I don't know-record, I guess, of how time, in fact, is passing in a very linear fashion, right down to the billionths of a second. Right. They've got that. So I mean, there, there really is, there really is a linear time, and it's hard to imagine. Hold on, Doctor. We're at the bottom of the hour. We'll come right back to this. I'm Art Bell, and this is Coast to Coast AM with Doctor Larry Dossey.
 
 [00:20:46] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -357,7 +357,7 @@ You know, I I think that if we were to try to look at the implications of the st
 But isn't there a distinction between non-local, in other words, an artifact of an active living brain, and then what we talk about broadly when we talk about the other side. I mean, there there may be a kind of a leap there that you've got to make.
 
 [00:45:05] Larry Dossey:  
-Well, for me, I don't struggle with what the the other side looks like. For example, I'm not concerned about what the personality is carried over. That for me is irrelevant. I think that if there is a universal wisdom that can provide for continuation of consciousness in some form following death, I will leave it up to that wisdom to take care of the petty details. And so that's basically where my deliberation comes to a screeching halt.
+Well, for me, I don't struggle with what the the other side looks like. For example, I'm not concerned about whether the personality is carried over. That for me is irrelevant. I think that if there is a universal wisdom that can provide for continuation of consciousness in some form following death, I will leave it up to that wisdom to take care of the petty details. And so that's basically where my deliberation comes to a screeching halt.
 
 [00:45:37] Art Bell:  
 Gotcha.
@@ -643,7 +643,7 @@ It. If they don't
 Like it. Well, I, how where do you go from where you are now in the pursuit of this? Are there more tests, more Duke type studies ahead? What what's ahead?
 
 [01:10:56] Larry Dossey:  
-Yeah, there really are some interesting studies going on right now, which I think will just put some more nails in the coffin of this idea that the brain just stays that the mind just stays home in the brain. We're adding more data points to this art, you know, gradually, and what we're doing is, I think, getting close to the day where it becomes so obvious that we just got to recontextualize consciousness that the the paradigm will just flip, and then we'll look back on it and say something like, you know, well, what was the problem? That's where we are. We're doing more and more good studies. There's no turning back in this. I think there's already too much data. It's not going to go away. It's becoming more and more abundant, and it's a terribly exciting time because I think for the very first time in human history, we do have empirical evidence that consciousness extends beyond the brain and the body, and the implication being that it outlives the death of the body.
+Yeah, there really are some interesting studies going on right now, which I think will just put some more nails in the coffin of this idea that the brain just stays that the mind just stays home in the brain. We're adding more data points to this art, you know, gradually, and what we're doing is, I think, getting close to the day where it becomes so obvious that we've just got to reconceptualize consciousness that the the paradigm will just flip, and then we'll look back on it and say something like, you know, well, what was the problem? That's where we are. We're doing more and more good studies. There's no turning back in this. I think there's already too much data. It's not going to go away. It's becoming more and more abundant, and it's a terribly exciting time because I think for the very first time in human history, we do have empirical evidence that consciousness extends beyond the brain and the body, and the implication being that it outlives the death of the body.
 
 [01:11:54] Art Bell:  
 How much evidence is there that it eclipses? And we were talking about time earlier that that it eclipses not just the the physical manifestations we've talked about, but but time itself.
@@ -1226,7 +1226,7 @@ All right.
 Okay. Well, it has been really a pleasure having you on the program.
 
 [01:57:45] Larry Dossey:  
-Been a joy for me. I hope we can do it again sometime.
+Well, it's been a joy for me. I hope we can do it again sometime.
 
 [01:57:47] Art Bell:  
 We can do it again sometime, and you know, I think that people just-well, I guess people ought to go out and buy your book, is what they had to do.
@@ -1742,7 +1742,7 @@ Sure. From Reno.
 Yes, sir.
 
 [02:23:43] Caller 18 (Richard):  
-And I caught Willie's show last Friday or last Saturday.
+And I caught Whitley's show last Friday or last Saturday.
 
 [02:23:48] Art Bell:  
 Yes.
