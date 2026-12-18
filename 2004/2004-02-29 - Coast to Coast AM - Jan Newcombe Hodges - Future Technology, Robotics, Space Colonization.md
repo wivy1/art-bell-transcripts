@@ -2834,7 +2834,7 @@ What else goes behind that cell phone call you just made?
 [02:30:51] Art Bell:  
 All right, hold on. Jan Newcombe Hodges is my guest. His book is A Primer for Tomorrow. Tamashii: Primer for Tomorrow. That would be your soul.
 
-[02:32:05] Unknown Speaker 3:  
+[02:32:05] Maxine Nightingale (recording):  
 One could take your place. And if you get hurt, by the
 
 [02:32:36] Ross Mitchell (recording):  
@@ -3103,7 +3103,7 @@ Thank you.
 [02:46:54] Art Bell:  
 I'm in fact, I'm really with her in a way. This, I mean, if you consider the negative possibilities of this technology, should this all be true, it's horrifying, absolutely horrifying. Maybe even hell on earth.
 
-[02:47:13] Unknown Speaker 4:  
+[02:47:13] Unknown Speaker 3:  
 Yeah.
 
 [02:47:14] Art Bell:  
