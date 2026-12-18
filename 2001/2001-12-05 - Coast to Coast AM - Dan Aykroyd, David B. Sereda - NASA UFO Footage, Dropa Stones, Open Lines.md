@@ -862,7 +862,7 @@ And when again, when you I've cross-sectioned religious studies, many Hindu mast
 What do you believe, David?
 
 [01:13:48] Dan Aykroyd:  
-Well, I think Catholics you know believe at conception is when the you know when the being comes into and.
+Well, I think Catholics you know believe that conception is when the you know when the being comes into and.
 
 [01:13:56] David B. Sereda:  
 Yeah, at the moment of oh, you mean at the moment? Sorry, at the moment of conception.
