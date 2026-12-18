@@ -781,7 +781,7 @@ Well, yeah. My work schedule previous to even getting involved with the web page
 [00:58:57] Art Bell:  
 All right. When we come back from the bottom of the hour, I have one more thing that I want to address that will keep us from having consistent headaches, and that is real audio. In other words, the archived programs or the ability to listen to the show live on the internet. A lot of people think that we are the ones who are in control of that, and I would like to tell the story so they know what's going on. I'll explain that when we get back, and then we will take some calls for Keith Rowland. So if you have any questions for the master of the web, Keith Rowland, call now. I'm Art Bell, and from the High Desert, you're listening to CBC.
 
-[01:00:10] Ross Mitchell:  
+[01:00:10] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:00:34] Art Bell:  
