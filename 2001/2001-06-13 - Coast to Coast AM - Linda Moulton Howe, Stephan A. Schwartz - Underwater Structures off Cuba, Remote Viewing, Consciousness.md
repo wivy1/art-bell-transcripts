@@ -1062,13 +1062,13 @@ There is a phone number. It is 866-374-4782. And there's even a website. It's `w
 All right, we've got a link up to that, and I'll repeat that phone number here in a moment for everybody while they get a pencil and some paper. And let's us do a show, all right?
 
 [01:48:36] Stephan A. Schwartz:  
-Oh sure, absolutely. And also, I wanted to say that this all this material on Egypt. I'm going to cover this on Saturday, and it is also in my book.
+Oh sure, absolutely. And also, I wanted to say that this, all this material on Egypt, I'm going to cover this on Saturday, and it is also in my book.
 
 [01:48:46] Art Bell:  
 Done deal.
 
 [01:48:47] Stephan A. Schwartz:  
-We got to go. Alexandria Project and Mind Rover. And thank you very much, Art. You have a great night.
+We got to go. The Alexandria Project and Mind Rover. And thank you very much, Art. You have a great night.
 
 [01:48:51] Art Bell:  
 Good night.
