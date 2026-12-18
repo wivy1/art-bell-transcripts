@@ -2378,7 +2378,7 @@ And when you read about their experiences and their spiritual transformations an
 Maybe they don't want us to see the Earth that way.
 
 [03:14:14] David Livingston:  
-Absolutely don't, Bill Nelson, the congressman, said, "Damn it, everybody who's running for office should come up here on the space shuttle and see the Earth before they go into office."
+Absolutely don't. Bill Nelson, the congressman, said, "Damn it, everybody who's running for office should come up here on the space shuttle and see the Earth before they go into office."
 
 [03:14:22] Art Bell:  
 Right.
