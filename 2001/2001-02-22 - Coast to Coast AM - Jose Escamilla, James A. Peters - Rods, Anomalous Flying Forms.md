@@ -1700,7 +1700,7 @@ It is, and it wasn't until after that that I had my first eyewitness sighting of
 But obviously, James, you've come to Jose to add some scientific expertise to what he's done, and I understand how he got to where he got to with rods and why he got there. Right, but yours must be a rather frustrating job because you compile the scientific evidence, and then you no doubt try to go to legitimate scientists and present them to yeah yeah with it rather. And so, what kind of reception do you generally?
 
 [01:52:02] James A. Peters:  
-It's amazing. They'll sit there, nod their head yes, and they'll say, okay, that's unusual, that's unique, and it falls flat. I think what it is just more of a not so much on scientists themselves, but just the scientific community, and how they're funded and where they get their grants and who pays their bills and writes their paychecks for them.
+It's amazing. They'll sit there, nod their head yes, and they'll say, okay, that's unusual, that's unique, and it falls flat. I think what it is, it's just more of a not so much on scientists themselves, but just the scientific community, and how they're funded and where they get their grants and who pays their bills and writes their paychecks for them.
 
 [01:52:22] Art Bell:  
 They're afraid of it,
@@ -2015,7 +2015,7 @@ Yeah, it would have to be atypical. It seems to be unusual circumstance. Like yo
 Okay, well, I think it's sharks. They say always have to stay in motion or they die.
 
 [02:15:23] James A. Peters:  
-Yeah, I think it has to do with their nature, their method of propulsion. I think for a rod to hover would be a fairly difficult maneuver for it, and it would be an unusual circumstance for it. Another thing I think is that from the eyewitness reports that we've had is that the rods have more than one method of propulsion. I think they have the capability of gulping air into their body and kind of expelling it, you know, under pressure, as kind of a jet motion, like a jet, yeah, like a jet, or an octopus would in the water,
+Yeah, I think it has to do with their nature, their method of propulsion. I think for a rod to hover would be a fairly difficult maneuver for it, and it would be an unusual circumstance for it. Another thing I think is that from some of the eyewitness reports that we've had is that the rods have more than one method of propulsion. I think they have the capability of gulping air into their body and kind of expelling it, you know, under pressure, as kind of a jet motion, like a jet, yeah, like a jet, or an octopus would in the water,
 
 [02:15:52] Art Bell:  
 Right?
@@ -2051,7 +2051,7 @@ Right, taking it in on the front end. If you can tell which end what end of a ro
 By the way, is there any indication that there is a front and a rear to a rod? Is there any indication of in any of these photographs when you get really close up of anything that would appear to be-
 
 [02:17:13] James A. Peters:  
-On the on what's on the website with the closeup of the rod, the one that looks like has a corkscrew pattern to it.
+On the on what's on the website with the closeup of the rod, the one that looks like it has a corkscrew pattern to it.
 
 [02:17:20] Art Bell:  
 Which one should I be going to?
@@ -2186,7 +2186,7 @@ Hi, Rod Guys. How are you? Great. Hi. Hey, I heard you mention these rods, and y
 They were petroglyphs.
 
 [02:21:56] Caller 6:  
-Right. The rock carvings. I was wondering if you'd come across any written reports throughout history that had confirmed the existence of these rods, because when you said that these had been around for a while, it had sparked a memory of mine. And while reading a book called The Encyclopedia of Hell, I came across an interesting entry. Now, don't mistake the title. This is a book that compiled entries about evil and its various forms throughout history.
+Right. The rock carvings. I was wondering if you'd come across any written reports throughout history that had confirmed the existence of these rods, because when you said that these had been around for a while, it had sparked a memory of mine. And while reading a book called The Encyclopedia of Hell, I came across an interesting entry. Now, don't mistake the title. This is a book that compiled entries about evil in its various forms throughout history.
 
 [02:22:27] Art Bell:  
 Yeah. Yes.
@@ -2387,7 +2387,7 @@ Yeah, why not? For example, put together a little machine, Jose, inside a box. Y
 Sure, like a centrifuge, so to speak.
 
 [02:35:00] James A. Peters:  
-Yeah, the big the biggest thing what we're talking about here is equipment, and what you need to understand is that we've been funding our own research out of our own pockets. Yeah, and except for an investor that came in last year and bought us a camera that we're currently using for this, we've everything's been out of our own blood, sweat, and tears, and like I said, equipment equals money. And we've believe me, we've got a laundry list of equipment that we want, things that we want to try, ways that we can analyze this, things, different nets. Ken Swartz I mentioned before back in Denver has come up with different models of nets and stuff with us, and we've got the time, but right now just comes down to funding the research.
+Yeah, the big the biggest thing what we're talking about here is equipment, and what you need to understand is that we've been funding our own research out of our own pockets. Yeah, and except for an investor that came in last year and bought us a camera that we're currently using for this, we've everything's been out of our own blood, sweat, and tears, and like I said, equipment equals money. And we've believe me, we've got a laundry list of equipment that we want, things that we want to try, ways that we can analyze this, things, different nets. Ken Swartz I mentioned before back in Denver has come up with different models of nets and stuff with us, and we've got the time, but right now it just comes down to funding the research.
 
 [02:35:39] Art Bell:  
 What if you had endless amounts of money? Well, what would you do?
