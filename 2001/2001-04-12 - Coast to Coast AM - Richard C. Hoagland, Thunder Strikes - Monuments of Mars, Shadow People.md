@@ -1377,7 +1377,7 @@ Yes. Definitely moving. And sometimes I'll think I see an outline. I'll turn, bu
 That's as classic as it gets. What do you think, Thunder?
 
 [01:47:14] Thunder Strikes:  
-I think what she's seeing is that they're both incarnate and disincarnate spirits, which you might call ghosts, or, and then you're dealing with poltergeist, which are basically a phenomenon of, an interesting phenomenon of the projection of adolescence, just coming into the age of puberty. And I think what she's seeing is, let me ask you this: Melody was the name?
+I think what she's seeing is that they're both incarnate and disincarnate spirits, which you might call ghosts, or, and then you're dealing with poltergeists, which are basically a phenomenon of, an interesting phenomenon of the projection of adolescence, just coming into the age of puberty. And I think what she's seeing is, let me ask you this: Melody was the name?
 
 [01:47:36] Caller 1 (Sarah):  
 No, Sarah.
@@ -1668,7 +1668,7 @@ That's correct because it's one with the forest.
 Okay, and then second one I saw in the car, and it had an angular form. That was in 1992. It was somewhat human form, but it was like angular.
 
 [01:56:59] Thunder Strikes:  
-Yeah. Well, if you remember at the beginning of the show, I said, "Art, that frequently they take on this triangular type of shape."
+Yeah. Well, if you remember at the beginning of the show, I said to Art that frequently they take on this triangular type of shape.
 
 [01:57:07] Caller 3 (John):  
 Oh, I didn't hear that. I missed that.
@@ -2115,7 +2115,7 @@ So you really want to see these beings?
 No, no, not really. I'm just interested. Sounds really, I don't know, intriguing.
 
 [02:15:02] Thunder Strikes:  
-It's intriguing, huh? But don't be lured by it because really, they have not of any benefit to us.
+It's intriguing, huh? But don't be lured by it because really, they're not of any benefit to us.
 
 [02:15:07] Caller 7:  
 I know. I'd probably be scared.
