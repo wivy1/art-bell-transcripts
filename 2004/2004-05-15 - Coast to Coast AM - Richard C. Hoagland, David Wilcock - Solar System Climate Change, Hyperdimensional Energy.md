@@ -1588,7 +1588,7 @@ But my overall question is not being answered. Why would we want to block a tech
 We don't, Art. We are not in charge.
 
 [02:17:00] Art Bell:  
-Well, no, I'm not. I don't. I don't mean you, Richard. No, no, no. We, the collective-
+Well, no, I'm not. I don't. I don't mean you, Richard. No, no, no. I mean us collectively. We, the collective-
 
 [02:17:04] Richard C. Hoagland:  
 Body of Americans, yes, the collective body of citizens of Italy or France or Germany or Soviet Union. Yes. We're not in charge. Somebody else is, and they dictate our reality. They dictate the rules. They dictate the funding, and those who do not go along pay awful prices, up to and maybe including the ultimate price.
@@ -1720,7 +1720,7 @@ I think the first thing is. Well, I'd love to hear where you're going, and will 
 Well, I just wanted to point out that if anything of what he said is true, that an article that I wrote is one of only about two website links that he uses in his summaries. So, what that that kind of was a big event for me because I realized if this guy is for real, then the stuff that Richard and I are working on is cutting edge even for them. So the intel that you and the audience are hearing tonight is as hot, as cutting edge, as fresh as if you were in Area 51, sitting in a small little briefing room and had access to this compartmentalized information. They don't know that the physics can make a difference. The *Alternative 3*, the three alternatives that they had are ridiculous. We're talking about like blowing holes in the atmosphere to let the heat out. All you have to do in order to understand how this physics works is basically get down to what's really happening at the quantum level. How is matter created?
 
 [02:25:40] Art Bell:  
-Well, we're out here really dancing on the end. In my opinion,
+Well, we're out here really dancing on the edge. In my opinion,
 
 [02:25:44] Richard C. Hoagland:  
 According to Gene Mallove in that last conversation, and again, I'm thinking how incredibly prescient the things he said and the things I said in that last conversation, because where Gene was when he died is that current physics, including quantum mechanics, relativity, zero point, all of it is garbage. It's bunk, complete garbage, Art. And what replaces it is something akin to what David and I have been talking about tonight, and this was from Mallove himself. And the proof of this is in the experiments conducted by reputable, exquisitely genius-level people, who have actual equipment and technology that is available to be seen on videos or in person, and certainly funded for development. And cannot get a dime of funding. In fact, his entreatment to me in our conversation was, "Dick, if you know of anybody who has an extra $10,000 or $20,000 to put into our nonprofit foundation so we can fund some of these critical experiments and keep these people alive, please let them know." And I said to him, and this is incredibly ironic. I said, "Gene, you need to come back on Coast and tell the country yourself what you've got in that drawer." And he said, "I would love to." And of course, two days later, he can't do it.
