@@ -2104,7 +2104,7 @@ Well, I just I was sleeping one night, and I don't know. I just have a feeling t
 [01:47:17] Art Bell:  
 All right, sir. Thank you very much. So, you know, there are some urban myths about the Denver Airport. They involve oh, all kinds of things. It's sort of a, I guess, urban legend is the right phrase with regard to the Denver Airport. There's just something about it. I had the unusual opportunity to take a full tour of the Denver Airport. Now I'm telling you, ladies and gentlemen, that I went to places and my wife went to places in the Denver Airport the average person never gets to go to. We got to see the secret baggage handling system. It was monitored oh so carefully by electronic panels that were absolutely fascinating. Yes, we saw that. But that's all we saw. I'm Art Bell. This is Ghost to Ghost AM predictions.
 
-[01:50:41] Ross Mitchell:  
+[01:50:41] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033, from west of the Rockies. Call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:22] Art Bell:  
