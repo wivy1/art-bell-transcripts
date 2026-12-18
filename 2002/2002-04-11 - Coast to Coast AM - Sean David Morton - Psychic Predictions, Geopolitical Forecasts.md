@@ -1474,7 +1474,7 @@ Yes, through the floor actually goes through the roof and then goes through the 
 [02:13:55] Art Bell:  
 Hold it right there. We'll pick up on it after the break. I'm Art Bell. Good morning. This is Coast.
 
-[02:14:57] Ross Mitchell:  
+[02:14:57] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:15:31] Art Bell:  
