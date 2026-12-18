@@ -458,7 +458,7 @@ I am glad to talk to you again. I talked to you last in February 2000. Do you re
 I seem to remember your voice.
 
 [00:34:44] Caller 11:  
-Yes. Yes, I'm in New York. Right. You know, I tell that because one, your listeners to know. I like that call from the man who wants this country to repatriate illegals, and I like the commercial I heard about parents keeping their kids from using drugs.
+Yes. Yes, I'm in New York. Right. You know, I tell that because I want your listeners to know. I like that call from the man who wants this country to repatriate illegals, and I like the commercial I heard about parents keeping their kids from using drugs.
 
 [00:35:03] Art Bell:  
 Yes. Well, well, you know, again, we should have been deporting illegals all along. They're illegals.
@@ -1208,7 +1208,7 @@ Yeah, all right. Let's. I want to talk about the power a little bit.
 Let's do it
 
 [01:21:14] Art Bell:  
-Because this is where all the arguments come from. You know, all the people who are going to write me nasty emails and write you nasty emails are going to talk about where the power comes from, and that you know, I really did feel that. Anyway, they're going to talk about it being evil, or they're going to think that it's evil, and anything that doesn't come with verses from the Bible and or Christian song or prayer is evil, and they really they certainly believe that, and I don't know that they ought not believe that. I mean,
+Because this is where all the arguments come from. You know, all the people who are going to write me nasty emails and write you nasty emails are going to talk about where the power comes from, and that you know, I really did feel that. Anyway, they're going to talk about it being evil, or they're going to think that it's evil, and anything that doesn't come with verses from the Bible and or a Christian song or prayer is evil, and they really they certainly believe that, and I don't know that they ought not believe that. I mean,
 
 [01:21:54] Evelyn Paglini:  
 They're certainly entitled to that belief.
@@ -2036,7 +2036,7 @@ I sure will.
 All right, sir. Take care. West of the Rockies, you're on the air with Doctor Paglini. Hello. Hello. Oh, damn that button. West of the Rockies, you're on the air with Doctor Paglini. Hello.
 
 [02:03:25] Caller 21:  
-Oh, hello. Hi. Third time's a charm. Yes, Doctor Paglini. Yes. I've been raised in a Christian fundamental background, and I will say that the Bible stories, especially from the Old Testament, have in recent years taken on new meaning for me. And I think I don't know. It seems like there's a lot that they don't tell us in our basic fundamental faith. When you look back in the Old Testament about Joshua marching around Jericho and it falling, and Daniel in the lion's den, and different things, there are all these interventions that were done, and Christ even had, you know, in the New Testament had his miracles, and it does teach us many things that you've talked about, like we're in a battle against principalities and spirits, and teaches us how to tune more to pray together is good, and I've learned to pray to bind the enemy and use oil. Excellent. Excellent. And these are all, but these are kind of like almost some people in some of the fundamental groups kind of think of as heresy. And I, but I'm open-minded, and I don't I believe it all works together. My main question and my curiosity is why do you feel you have to use candles and certain oils? I mean, I believe in putting like olive oil around and things like that, but to go through the ritual of a candle with a certain color.
+Oh, hello. Hi. Third time's a charm. Yes, Doctor Paglini. Yes. I've been raised in a Christian fundamental background, and I will say that the Bible stories, especially from the Old Testament, have in recent years taken on new meaning for me. And I think I don't know. It just seems like there's a lot that they don't tell us in our basic fundamental faith. When you look back in the Old Testament about Joshua marching around Jericho and it falling, and Daniel in the lion's den, and different things, there are all these interventions that were done, and Christ even had, you know, in the New Testament had his miracles, and it does teach us many things that you've talked about, like we're in a battle against principalities and spirits, and teaches us how to tune more to pray together is good, and I've learned to pray to bind the enemy and use oil. Excellent. Excellent. And these are all, but these are kind of like almost some people in some of the fundamental groups kind of think of as heresy. And I, but I'm open-minded, and I don't I believe it all works together. My main question and my curiosity is why do you feel you have to use candles and certain oils? I mean, I believe in putting like olive oil around and things like that, but to go through the ritual of a candle with a certain color.
 
 [02:04:57] Art Bell:  
 It's a really good question. Yeah, why? What is the meaning of candles that are certain colors and the oils and all of the trappings that seem to go with this, Evelyn? What? What? Why do those help? Why do those? Why are those part of it?
@@ -2405,7 +2405,7 @@ This is Keith from Hamilton, Ontario.
 Okay.
 
 [02:24:04] Caller 28 (Keith):  
-To Evelyn, I've talked to her several times, and to you, Evelyn, actually about this once before. But constant, every day, Hall of Fame bad luck. I had to talk or ask because a previous caller that somebody mentioned synchronicity. Is there a link between synchronicity and bad luck? Because I'm noticing, like you say, a word and the television says the same word, or things like that happens to me every day.
+To Evelyn, I've talked to her several times, and to you, Evelyn, actually about this once before. But constant, every day, Hall of Fame bad luck. I had to talk or ask because of a previous caller that somebody mentioned synchronicity. Is there a link between synchronicity and bad luck? Because I'm noticing, like you say, a word and the television says the same word, or things like that happens to me every day.
 
 [02:24:31] Evelyn Paglini:  
 Yeah, there will be a synchronicity trying to give you a warning, letting you know that either you might be under attack, or that you have such a built-up negative cycle that it is now feeding upon itself, and your own intuition, your own gut feeling, is giving off alarms or sending up red flares, saying, "Let's do something about this."
