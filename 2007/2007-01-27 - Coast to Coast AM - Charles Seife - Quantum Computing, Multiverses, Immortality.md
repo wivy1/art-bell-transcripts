@@ -257,7 +257,7 @@ Yes, sir. Glad to talk with you. Hey, I got a question for you and then a commen
 Well, the question first.
 
 [00:33:39] Caller 6 (Dane):  
-Okay. First of all, I host a television show in this area, and I was looking. I sent you an email with my website. I didn't want to announce it on the air, but asking if someone in this area who would I could talk to take maybe a series of shows and take the subject seriously, not to make fun of them, not to poke fun at them, but to look at a objective look at it.
+Okay. First of all, I host a television show in this area, and I was looking. I sent you an email with my website. I didn't want to announce it on the air, but asking if someone in this area who would I could talk to take maybe a series of shows and take the subject seriously, not to make fun of them, not to poke fun at them, but to look at an objective look at it.
 
 [00:34:04] Art Bell:  
 Okay, I'm waiting for the question.
@@ -627,7 +627,7 @@ That's correct. That's correct. Energy can't be created or destroyed out of noth
 All right. I cannot recall who it was, but there are a number of scientists who believe that everything, like my desk, like the window. Windows are particularly good at it, and other inanimate, from our point of view, objects, actually collect information. Now that's pretty far out, but there are those working on this. That joke about if this bed could talk, right? Maybe one day the bed can talk. You imagine that could be true?
 
 [01:12:21] Charles Seife:  
-I think a literal sense it is true. I think that information is coming from everything and dissipating throughout the universe, and it strikes. I mean, information about our discussion is. I mean, is hitting my coffee table, and it is affecting the coffee table on some level. However, since nature likes to dissipate information, make it inaccessible. Just because it is affecting the coffee table, or the coffee table, in some theoretical manner, is containing all that information, or some of that information, doesn't mean that it's accessible to anybody. Of course, it on a greater level. If you think of a computer or a sentient object or a human as a information processing thing, something that takes and processes information, I think everything in the universe processes information on a very low level.
+I think a literal sense it is true. I think that information is coming from everything and dissipating throughout the universe, and it strikes. I mean, information about our discussion is. I mean, is hitting my coffee table, and it is affecting the coffee table on some level. However, since nature likes to dissipate information, make it inaccessible. Just because it is affecting the coffee table, or the coffee table, in some theoretical manner, is containing all that information, or some of that information, doesn't mean that it's accessible to anybody. Of course, it on a greater level. If you think of a computer or a sentient object or a human as an information processing thing, something that takes and processes information, I think everything in the universe processes information on a very low level.
 
 [01:13:22] Art Bell:  
 So, if we had a good enough collection device, it may be that at some level, everything that is exposed to information does, in some way, some very hard to define way, keep that information. It might be able to be retrieved someday.
@@ -767,7 +767,7 @@ If you look at the fluorescent light through the corner of your eye, you might s
 Any idea why? What is it about our peripheral vision that is a little more sensitive to seeing something like that?
 
 [01:28:15] Charles Seife:  
-This is a pure guess, but I would assume that it has to do with the fact that our cells at different parts of the retina have a different refresh rate. That it triggers and then refreshes and then triggers and then refreshes, and if the ones in the peripheral vision are faster than the ones central, and since peripheral vision doesn't give you much information other than motion, it makes sense to think that it would be a very fast reaction.
+This is a pure guess, but I would assume that it has to do with the fact that our cells at different parts of the retina have a different refresh rate. That it triggers and then refreshes and then triggers and then refreshes, and if the ones in the peripheral vision are faster than the ones centrally, and since peripheral vision doesn't give you much information other than motion, it makes sense to think that it would be a very fast reaction.
 
 [01:28:42] Art Bell:  
 Boy, is that a bingo? Yeah. So maybe it's just a oh I don't know what to call it. Maybe it's just some natural oddity associated with peripheral vision, or maybe we actually are seeing something occasionally with peripheral vision that really is there in some sense that we don't see directly. I don't know if I'm making sense, but I know that I've had a million reports of people seeing these things.
@@ -905,7 +905,7 @@ Yeah, and the issue is can people? I mean, the role of science is that you have 
 Well, I can see why it's not reproducible. In other words, it had never happened to me before. It's never happened since. I don't expect it will ever happen again, though. Who knows? But I can promise you, it was as real as a heart attack. Now, I didn't invite it. It wasn't. It's the damnedest thing, but it's absolutely real. So, with the assumption that it's real, that does turn everything on its head, and maybe we ought to be turning it on its head because if again, if you just assume that absolutely that happened, it means what? It means information can flow in any direction and through time without respect to time.
 
 [01:47:58] Charles Seife:  
-That's correct, and it is violating the laws of the universe that seem to prevent things from moving backwards in time with information. So yeah, absolutely, it would change everything. And let me say that there's stuff that is hard to replicate and has been on the fringes of physics and have been discovered to be real, like transient lunar phenomena, which little kind of flashes on the moon. We're kind of.
+That's correct, and it is violating the laws of the universe that seem to prevent things from moving backwards in time with information. So yeah, absolutely, it would change everything. And let me say that there's stuff that is hard to replicate and has been on the fringes of physics and have been discovered to be real, like transient lunar phenomena with little kind of flashes on the moon. We're kind of.
 
 [01:48:28] Art Bell:  
 Oh yes, yes, yes. I've been getting a lot of people emailing me about flashes on the moon. You know something about that?
@@ -1034,7 +1034,7 @@ Okay, well let them respond.
 And the slave species, it's the other way around. The ones that keep slaves, the queen wins.
 
 [02:01:26] Charles Seife:  
-Okay, that's really really interesting, and I was unaware of that actually, but I have to say that ants as you have different lifestyles for different sorts of ants and in any I mean the reason I used my version was actually obviously oversimplified and part of the reason I brought it up was to show that the individual the organism is not necessarily what you should expect to be competing and surviving. It's really the information.
+Okay, that's really really interesting, and I was unaware of that actually, but I have to say that ants as you have different lifestyles for different sorts of ants and in any I mean the reason I used it, my version was actually obviously oversimplified and part of the reason I brought it up was to show that the individual the organism is not necessarily what you should expect to be competing and surviving. It's really the information.
 
 [02:02:01] Caller 7 (Mike):  
 Your point is correct about their genes being parasites on the individual. Sometimes they're doing what's best for themselves at the expense and some of these are of retrovirus origin, and this is very true. So you're quite correct in-
@@ -1070,7 +1070,7 @@ Good evening.
 I have a kind of a religious question for you. Now, I understand, Charles, that you don't believe in God, so I'm going to ask this in the context of if God existed. And this goes to something that Art was saying earlier about the scary aspect of the alternate universes. And what I want to know is if God exists in an alternate universe, could God possibly be evil, or would God be exempt from the spooky action and always be a benevolent creator in all the universes?
 
 [02:06:49] Charles Seife:  
-Ah, that's a good question. It depends on whether you think the God is a creature of the universe or exists outside of it. If you see your God as embedded within the fabric of the universe that we're embedded in, every possible permutation of matter and energy. If God is created out of matter or energy or something like that, yes, there would have to be universes where God has different properties. If you see God as kind of sitting on top and external to this multiverse, and kind of sitting outside and watching it from afar, there's no reason why you'd have to have different gods with different properties.
+Ah, that's a good question. It depends on whether you think that God is a creature of the universe or exists outside of it. If you see your God as embedded within the fabric of the universe that we're embedded in, every possible permutation of matter and energy. If God is created out of matter or energy or something like that, yes, there would have to be universes where God has different properties. If you see God as kind of sitting on top and external to this multiverse, and kind of sitting outside and watching it from afar, there's no reason why you'd have to have different gods with different properties.
 
 [02:07:34] Art Bell:  
 I have a question for you - a what-if question like his - that I can ask, and that is, in our universe with our laws of physics, if there is a god, does there also have to be an evil force?
@@ -1082,7 +1082,7 @@ Well, it depends. I mean, the if you believe that there is an essence that is, I
 Well, it is, but would that be consistent with our physics? I guess is the question.
 
 [02:08:30] Charles Seife:  
-I would say if you have a infinite good, you'd have to have an infinite evil to cancel it out.
+I would say if you have an infinite good, you'd have to have an infinite evil to cancel it out.
 
 [02:08:37] Art Bell:  
 Thank you. Yeah, thank you. That answers it. International line, Toronto, Canada. Julia, you're on with Charles. Hi.
@@ -1217,7 +1217,7 @@ In a way, it's a really good point, and this is why I think that saying I believ
 Fair enough. You did say you're just leaning toward it. You didn't say you believe in it.
 
 [02:16:38] Charles Seife:  
-And even if I can say I believe it on some level, and it is not a scientific belief at this point. I think that it explains a lot, but it is something that without a quantum suicide experiment, I'd never be able to know. So it is a leap of faith. And if I were to say I think this is the way, it is. That is a leap of faith, and just you have to be able to say that this is a leap of faith, and this is not scientific.
+And even if I can say I believe in it on some level, and it is not a scientific belief at this point. I think that it explains a lot, but it is something that without a quantum suicide experiment, I'd never be able to know. So it is a leap of faith. And if I were to say I think this is the way, it is. That is a leap of faith, and just you have to be able to say that this is a leap of faith, and this is not scientific.
 
 [02:17:11] Art Bell:  
 One of my favorite movies was Contact. Is your mom still alive?
@@ -1271,7 +1271,7 @@ Yes. Yes, it's absolutely possible, and in fact, some scientists say that this i
 Alan in New York, you're on with Charles.
 
 [02:21:09] Caller 13 (Alan):  
-Oh, good evening, gentlemen. Charles, just have a couple things to run by real quick to augment some of the things that you mentioned earlier. When you were on, I think during the beginning of the interview, you were talking about some of the particle accelerator tests creating miniature black holes. Those kind of turning into other universes, and it kind of going on and on and on for you know almost into infinity. And I say almost into infinity because it actually can't go into infinity because if you try to take an electron and shrink and have this cascading effect of distances going down to infinity, and try to move that electron, you'd have to move information that goes into infinity, and the coordinates could never change because of this infinite distance. So there would be there's like an infinite spin that you can go and set up different standing waves, but I wouldn't say it's infinite. It's almost like you could like a fractal that has an end extending from some upper level to a finite point, but in very vast distance. Another thing would be when Art mentioned his story about his precognition, which I've heard many times, and I totally believe him. If you look at our consciousness based on matter using charges, charges are the basis of light. The physicist James Clerk Maxwell showed in the late 1800s is created by an electric field generating a magnetic field, which generates an electric or another electric field. This happens at the most efficient rate possible, which is the speed of light. And so, if our brain is operating on charges, there's a real possibility for some quantum effects to occur, and quantum uncertainty would necessitate not only energy or spatial coordinate improbabilities or probabilities, but also temporal ones. So,
+Oh, good evening, gentlemen. Charles, just have a couple of things to run by real quick to augment some of the things that you mentioned earlier. When you were on, I think during the beginning of the interview, you were talking about some of the particle accelerator tests creating miniature black holes. Those kind of turning into other universes, and it kind of going on and on and on for you know almost into infinity. And I say almost into infinity because it actually can't go into infinity because if you try to take an electron and shrink and have this cascading effect of distances going down to infinity, and try to move that electron, you'd have to move information that goes into infinity, and the coordinates could never change because of this infinite distance. So there would be there's like an infinite spin that you can go and set up different standing waves, but I wouldn't say it's infinite. It's almost like you could like a fractal that has an end extending from some upper level to a finite point, but in very vast distance. Another thing would be when Art mentioned his story about his precognition, which I've heard many times, and I totally believe him. If you look at our consciousness based on matter using charges, charges are the basis of light. The physicist James Clerk Maxwell showed in the late 1800s is created by an electric field generating a magnetic field, which generates an electric or another electric field. This happens at the most efficient rate possible, which is the speed of light. And so, if our brain is operating on charges, there's a real possibility for some quantum effects to occur, and quantum uncertainty would necessitate not only energy or spatial coordinate improbabilities or probabilities, but also temporal ones. So,
 
 [02:23:04] Art Bell:  
 Yeah, but that information would have had to have moved to me at faster than the speed of light to eclipse time, wouldn't it?
@@ -1358,7 +1358,7 @@ So there's lots of stuff we don't get. So I would say that you know I don't beli
 All right, listen, I don't want to let time get away, which it's going very quickly. Without promoting your books, anybody who's enjoyed now the second weekend of having you on the air has got to take a look at your books. Your latest book is which?
 
 [02:33:13] Charles Seife:  
-Decoding the Universe, and is about to come out in paperback.
+Decoding the Universe, and it's about to come out in paperback.
 
 [02:33:17] Art Bell:  
 About to come out in paperback. Okay, so it's hardback now. Paperback within
