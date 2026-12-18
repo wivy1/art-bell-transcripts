@@ -99,7 +99,7 @@ I believe it's hard to deny. You should replay the tape, the Siberian tape, wher
 Well, I hope that's not the other side or any part of it.
 
 [00:30:39] Caller 2 (Chris):  
-Yeah, you know, I hope so too. Hey, I just wanted to talk a little bit about karma, and I mean, this is a wild card line, so I figure I talk about whatever. But I seem to be one of the people that's in the right place at the right time. Pick up the phone at the right time, dial the number, and a lot of things have happened in my life, a lot of crazy things. But
+Yeah, you know, I hope so too. Hey, I just wanted to talk a little bit about karma, and I mean, this is a wild card line, so I figure I'd talk about whatever. But I seem to be one of the people that's in the right place at the right time. Pick up the phone at the right time, dial the number, and a lot of things have happened in my life, a lot of crazy things. But
 
 [00:30:54] Art Bell:  
 That's called synchronicity, actually.
@@ -1125,7 +1125,7 @@ Oh, yeah. Yeah.
 Rare.
 
 [01:29:56] Barbara McBeath:  
-We don't get it as often as we think we would, yeah, we do pick it up. You know, we're in an area where it's mostly English.
+We don't get it as often as we'd think we would, yeah, we do pick it up. You know, we're in an area where it's mostly English.
 
 [01:30:05] Art Bell:  
 Yes, yes, indeed. Would it make sense that if you went to Paris, for example, and went to an old cemetery in Paris, that your expectation would be that the great majority would be French?
@@ -1509,7 +1509,7 @@ No. You know, it really it wouldn't. And you know, in fact, I think, with the ex
 Okay. Why do you think that is? I mean, they're not following you but
 
 [01:54:45] Brendan Cook:  
-I don't know if it's maybe the number of investigations that we've done that at some point something is attached itself to each one of us, which it would make sense. And there's definitely a lot of reports and a lot of cases of that happening.
+I don't know if it's maybe the number of investigations that we've done that at some point something has attached itself to each one of us, which it would make sense. And there's definitely a lot of reports and a lot of cases of that happening.
 
 [01:55:03] Art Bell:  
 Isn't it a little like in the computer world, continuing to open attachments? Eventually, you're going to get a worm.
@@ -1977,7 +1977,7 @@ I really should repeat this because it bears repeating. Over the years of doing 
 Yes, and it's really kind of I think it's kind of neat when we've had people go out with us, and they are there. They know what's taking place, and when we are able to play a voice back to them, they were there at the time. They know what was being said by who, and to be able to let them hear a voice where they were that they did not hear, that's interacting with something they might be saying or doing is really kind of an exciting thing to me.
 
 [02:20:44] Art Bell:  
-Exciting for you, perhaps, because you've been doing it so long. But for somebody who just cracks out a recorder, you know, probably pretty skeptical. But they just, you know, say, okay, fine, it's within my means. It's easy. I'll give it a try, and then they get results. What thrills you just scares a you know what out of a lot of other people, and it's understandable, frankly.
+Exciting for you, perhaps, because you've been doing it so long. But for somebody who just cracks out a recorder, you know, probably pretty skeptical. But they just, you know, say, okay, fine, it's within my means. It's easy. I'll give it a try, and then they get results. What thrills you just scares the you-know-what out of a lot of other people, and it's understandable, frankly.
 
 [02:21:08] Barbara McBeath:  
 Well, yes, because we tend to be afraid of what we don't understand.
