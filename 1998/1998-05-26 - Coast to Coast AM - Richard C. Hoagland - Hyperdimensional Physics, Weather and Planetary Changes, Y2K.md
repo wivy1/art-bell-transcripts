@@ -83,7 +83,7 @@ I have a question.
 Yes.
 
 [00:07:59] Art Bell:  
-If they didn't have a visual event to pick apart optically, then how do they use the normal redshift method of determining where the hell it came from? How do they know where it came?
+If they didn't have a visual event to pick apart optically, then how do they use the normal redshift method of determining where the hell it came from? How do they know where it came from?
 
 [00:08:14] Richard C. Hoagland:  
 Excellent question. And until recently it was a mystery. Now, this kind of gets complicated on radio to describe without pictures.
@@ -317,7 +317,7 @@ Time's up.
 All right.
 
 [00:23:09] Art Bell:  
-You see, there is a constant in talk radio, and that is that Richard C. Hoagland cannot get through an explanation in one minute. There is no way.
+You see, there is a constant in talk radio, and that is that Richard C. Hoagland cannot get through such an explanation in one minute. There is no way.
 
 [00:23:18] Richard C. Hoagland:  
 Well, I actually almost did. The conclusion is that we were looking at the geometry of the physics. That somebody who'd done this stuff on Mars. I'm going to say very clearly tonight and emphatically. And I want to get to the Mars stuff in a few minutes. Yep. There is stuff on Mars, and there are folks that are hiding that stuff from you because of the physics we are discussing and the implications of that physics, which has not arisen in polite circles of discussion, science or otherwise, for about a hundred years. Because what we discovered was that this geometry, linked to this physics, was not brand new. It wasn't alien. It wasn't foreign. It wasn't you know hot off the presses. It was old. We humans had literally been walking down this path. Some of the giants of the founding of the science of physics a hundred years ago had begun the first baby steps down this path of hyperdimensional reality. And Kaku covers this very elegantly in his book.
@@ -425,7 +425,7 @@ All right. Well, no, you
 Didn't know the fine structure constant.
 
 [00:29:01] Art Bell:  
-He did not say he was a degree physicist.
+He did not say he was a degreed physicist.
 
 [00:29:05] Richard C. Hoagland:  
 He didn't know the fine structure constant.
@@ -617,7 +617,7 @@ Well, this is a very interesting man, and I think your listeners.
 Well, I'm not against it. I'm just I'm making some arguments here, or another one is that I normally make. The United Nations is about the most inefficient, ridiculous little organization that barely usually can't control little tiny third world nations at all. Much less take control of the world. Look, I'm not to go, but I'm glad to interview him. Send me some info on him, and we'll talk. I'm Art Bell.
 
 [00:43:30] Art Bell:  
-Richard C. Hoagland is here, and we're going to talk of many things tonight, including what's going on down in Mexico and Central America, because there are significant things happening there. So we'll get to that in a moment. We've been told what happened 50 years ago, but what's happened since the Roswell incident? Only the beginning. In UFOs, 50 years of denial. It's a new documentary from Quick Fox Productions. You'll trace the history of government UFO investigations from 1947 to present. There are interviews with Colonel Philip J. Corso, and I'm the try on the track, by the way, of doing another one with Command Sergeant Major Robert O. Dean and Apollo 14 astronaut Edgar Mitchell. This documentary takes a fast-paced, no-nonsense look at the 50-year trail of government contradictions, denials, and disinformation. The award-winning documentary features segments on Area 51, Majestic 12, theological implications involved in ET contact, and you can get it now. $19.95 plus four ninety-five shipping and handling. It is a limited time offer to order your copy. Call 1-888-434-4836. I'll give that again. You visit their website at `www.ufo50.com`. Once again, that number 1-888-434-4836. You can call it right now. Once again, I think this very interesting. It's from Laura Lee at Half Moon Bay. "Art, our local news, NBC, I believe, stated tonight at ten o'clock that seals off of Half Moon Bay coast are going into spasms." Interesting news, huh? And then somebody wrote earlier, and I just can't get this off my mind. Dear, after your show last week, which was devoted to children and the loss of self-preservation, what I call the law of self-preservation. They are obviously experiencing. I have been doing some thinking. This is Nancy in Boulder, Colorado, and she says the thought occurred to me that the situation is very little different from the whales and dolphins beaching themselves. And when you think about that a little bit, is it not interesting? Totally inexplicable behavior on a part of all these mammals. We are mammals, right? Whatever it is causing this aberrant behavior, a suicidal tendencies among whales and/or dolphins, an apparent suicidal tendencies among some people. I can't get rid of that thought in my mind. It's very provocative, and so is Richard C. Hoagland. And here he is once again, Richard. Hi there. We're going to test your sense of humor here. I want to read you something. It just loosely relates to Cydonia, perhaps. Okay. Okay. It is not from Professor Greenberg. Ah, it reads as follows: German scientists dug fifty meters underground, and they discovered small pieces of copper. After studying them for a long time, Germany announced that the ancient Germans twenty-five thousand years ago had a nationwide British government was not that easily impressed. They ordered their own scientists to dig deep, even deeper. They went down a hundred meters. They found small pieces of glass, and soon they announced the ancient Brits, thirty-five thousand years ago, already had a nationwide fiber network. American scientists, not to be outdone and outraged, dug two hundred meters underground, but they found absolutely nothing. They concluded that the ancient Americans, fifty-five thousand years ago, had used cellular phones.
+Richard C. Hoagland is here, and we're going to talk of many things tonight, including what's going on down in Mexico and Central America, because there are significant things happening there. So we'll get to that in a moment. We've been told what happened 50 years ago, but what's happened since the Roswell incident? Only the beginning. In UFOs, 50 years of denial. It's a new documentary from Quick Fox Productions. You'll trace the history of government UFO investigations from 1947 to present. There are interviews with Colonel Philip J. Corso, and I'm the try on the track, by the way, of doing another one with Command Sergeant Major Robert O. Dean and Apollo 14 astronaut Edgar Mitchell. This documentary takes a fast-paced, no-nonsense look at the 50-year trail of government contradictions, denials, and disinformation. The award-winning documentary features segments on Area 51, Majestic 12, theological implications involved in ET contact, and you can get it now. $19.95 plus four ninety-five shipping and handling. It is a limited time offer to order your copy. Call 1-888-434-4836. I'll give that again. You can visit their website at `www.ufo50.com`. Once again, that number 1-888-434-4836. You can call it right now. Once again, I think this is very interesting. It's from Laura Lee at Half Moon Bay. "Art, our local news, NBC, I believe, stated tonight at ten o'clock that seals off of Half Moon Bay coast are going into spasms." Interesting news, huh? And then somebody wrote earlier, and I just can't get this off my mind. Dear, after your show last week, which was devoted to children and the loss of self-preservation, what I call the law of self-preservation. They are obviously experiencing. I have been doing some thinking. This is Nancy in Boulder, Colorado, and she says the thought occurred to me that the situation is very little different from the whales and dolphins beaching themselves. And when you think about that a little bit, is it not interesting? Totally inexplicable behavior on a part of all these mammals. We are mammals, right? Whatever it is causing this aberrant behavior, a suicidal tendencies among whales and/or dolphins, an apparent suicidal tendencies among some people. I can't get rid of that thought in my mind. It's very provocative, and so is Richard C. Hoagland. And here he is once again, Richard. Hi there. We're going to test your sense of humor here. I want to read you something. It just loosely relates to Cydonia, perhaps. Okay. Okay. It is not from Professor Greenberg. Ah, it reads as follows: German scientists dug fifty meters underground, and they discovered small pieces of copper. After studying them for a long time, Germany announced that the ancient Germans twenty-five thousand years ago had a nationwide British government was not that easily impressed. They ordered their own scientists to dig deep, even deeper. They went down a hundred meters. They found small pieces of glass, and soon they announced the ancient Brits, thirty-five thousand years ago, already had a nationwide fiber network. American scientists, not to be outdone and outraged, dug two hundred meters underground, but they found absolutely nothing. They concluded that the ancient Americans, fifty-five thousand years ago, had used cellular phones.
 
 [00:47:57] Richard C. Hoagland:  
 This is a danger of theory outstripping observation. Now, let's get back to this lab data because we have, you know, three major labs with a fourth that has not weighed in yet. Los Alamos, which is just up the street for me. On a clear night, I can see the lights of Los Alamos.
@@ -1337,7 +1337,7 @@ I understand what it is you
 Control these forces, and the model predicts how we can do it,
 
 [01:39:28] Art Bell:  
-And how much time we got in the segment. Enough for me to ask you that question again, and the question is: at present rates of change, assuming that the curve continues for another say thousand years, yep. At what point in between now thousand years from now, will there be enough change that we will no longer be able to environmentally exist?
+And how much time have we got in this segment? Enough for me to ask you that question again, and the question is: at present rates of change, assuming that the curve continues for another say thousand years, yep. At what point in between now thousand years from now, will there be enough change that we will no longer be able to environmentally exist?
 
 [01:39:53] Richard C. Hoagland:  
 Unknown at the moment. I do believe that the change is specific. It's not planetary. In other words, everything is not bad all over. There are regions. What this will force is migrations from those regions where conditions are not conducive to normal existence to regions which are more stable. That's part of the planetary grid.
@@ -1778,7 +1778,7 @@ Why would he put it in the book when his conclusion always has been that they, i
 Maybe that wasn't his view. Maybe that was a political position. See, this problem is secrecy. We are bedeviled by secrecy at every turn. There is a current issue of Astronomy Magazine, which is out there. Just came out, which has a page on the current Surveyor photographs of Cydonia.
 
 [02:11:49] Art Bell:  
-I know somebody sent it to me earlier. I read it, and it's a complete dismissal of the whole.
+I know somebody sent it to me earlier. I read it, and it's a complete dismissal of the whole thing.
 
 [02:11:56] Richard C. Hoagland:  
 Oh my God! This is this letter. It's from Miles. Sorry, Milt Hayes Jr.
@@ -1853,7 +1853,7 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of t
 Well, all right, Richard, I've got a question for you. If I sometimes seem impatient, it's like my questions are going at forty five and your answers are coming at thirty three and a third. You know, but let me try this one out. Dear Richard, you seem to have encountered a dichotomy in your logic of hyperdimensional physics and its possible use to save the Earth. You depend on physics, a physics that, from what I can determine so far, you cannot produce a mathematical equation. Not, not, not even one that I've heard you mention. It is a reasonable question. Can you produce any mathematical, a set of numbers that prove hyperdimensional physics? It's a reasonable question.
 
 [02:21:28] Richard C. Hoagland:  
-Well, prove is you know I mean at what level is prove? One of the things I've learned in the last fifteen years of this whole debate about you know the artifacts of Cydonia is that some people look at this stuff and they say, oh my God, there's stuff down there. I knew. And other people look at it, and no matter what you it's nope, can't see it.
+Well, prove is you know I mean at what level is prove? One of the things I've learned in the last fifteen years of this whole debate about you know the artifacts of Cydonia is that some people look at this stuff and they say, oh my God, there's stuff down there. I knew. And other people look at it, and no matter what you show them, it's nope, can't see it.
 
 [02:21:45] Art Bell:  
 You know what, Richard? I don't think it's ever going to change, and I will cite as an example the island of Okinawa, where they half the people are saying they've got definitive, not natural objects a hundred feet down or about eighty feet down below the surface of the ocean.
@@ -2021,7 +2021,7 @@ Well, at that moment, but not for weeks prior, you know.
 Well, that's the story they had on India. And anyway, listen-we're way short on time, and I've got people waiting who've been waiting. Wildcard line, you're on the air with Richard C. Hoagland.
 
 [02:31:51] Caller 3 (Brad):  
-Ah, thank you, Art. Sure. Hi, this is Brad from Palosbo.
+Ah, thank you, Art. Sure. Hi, this is Brad from Poulsbo.
 
 [02:31:57] Art Bell:  
 Yes, Brad.
@@ -2129,7 +2129,7 @@ Yes, exactly. But if we look at pre some Sumerian times, if we look at the algor
 Yeah, it's basically a pattern match.
 
 [02:38:25] Caller 5:  
-Okay, but you can do it very qualitatively as a pattern match. I come from a school of thought where we buck the traditional system or academia and we scoff it simply because I don't have any need to qualit to be to qualify this or make it quantitative through physics, a model or an equation to justify what's going on.
+Okay, but you can do it very qualitatively as a pattern match. I come from a school of thought where we buck the traditional system or academia and we scoff at it simply because I don't have any need to qualit to be to qualify this or make it quantitative through physics, a model or an equation to justify what's going on.
 
 [02:38:49] Art Bell:  
 This sounds like a long argument, and there's the end of the show bumper music coming on here, guys.
