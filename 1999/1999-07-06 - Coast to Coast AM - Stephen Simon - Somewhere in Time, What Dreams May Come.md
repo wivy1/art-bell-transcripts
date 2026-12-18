@@ -37,7 +37,7 @@ I have never, Stephen, taken- done something because of a movie, but there's goi
 That's great. So are we.
 
 [00:07:35] Art Bell:  
-You told me on the phone that you can't really go home. You thought you really can't go home again, and so you've never gone to one of these reunions.
+You told me on the phone that you can't really go home, or you thought you really can't go home again, and so you've never gone to one of these reunions.
 
 [00:07:42] Stephen Simon:  
 No, I haven't. I haven't been back to the island since we actually premiered the film there in 1980.
@@ -70,7 +70,7 @@ In a few theaters in a few cities to mark the 20th anniversary, because as you m
 Why would you- Why do you think that was?
 
 [00:09:21] Stephen Simon:  
-Well, it was out of its time. You know, this was 1980. This was the beginning of the Reagan era. It was a time in which an old-fashioned romantic movie like Somewhere in Time was just not a part of the public consciousness. And we, I think, made a serious mistake with the way we distributed the film. It was opened in a thousand theaters at one time. It's the kind of film that probably needed to be opened in a few theaters and build word of mouth, and that was 19 years ago when you could actually still do that. It's a lot harder to do that today, and I think we made a mistake by doing that. I think it might have found its audience a little bit better, but at the same time, it probably just was before its time, and it really wasn't until two things happened. HBO started showing movies without commercial interruption, and Somewhere in Time was among the first batch, and they got an extraordinary response to it. So they started to show it a lot, and then this wonderful man who worked at Hughes Aviation for many, many years formed this fan club for Somewhere in Time, and it began this passionate attempt to get television stations around the country to play the movie, and people began to be aware of it on the basis of cable and of television, and that's how it caught on. And most people that you talk to did not see the movie in the theater. Very few people have seen it on the screen.
+Well, it was out of its time. You know, this was 1980. This was the beginning of the Reagan era. It was a time in which an old-fashioned romantic movie like Somewhere in Time was just not a part of the public consciousness. And we, I think, made a serious mistake with the way we distributed the film. It was opened in a thousand theaters at one time. It's the kind of film that probably needed to be opened in a few theaters and build word of mouth, and that was 19 years ago when you could actually still do that. It's a lot harder to do that today, and I think we made a mistake by doing that. I think it might have found its audience a little bit better, but at the same time, it probably just was before its time, and it really wasn't until two things happened. HBO started showing movies without commercial interruption, and Somewhere in Time was among the first batch, and they got an extraordinary response to it. So they started to show it a lot, and then this wonderful man who worked at Hughes Aviation for many, many years formed this fan club for Somewhere in Time, and it began this passionate attempt to get television stations around the country to play the movie, and people began to be aware of it on the basis of cable and of television, and that's how it caught on. And most people that you talked to did not see the movie in the theater. Very few people have seen it on the screen.
 
 [00:10:44] Art Bell:  
 Hear, hear. If Somewhere in Time had been released sometime in the last five years, I'll bet you it would have grossed the $100 million that you just grossed with What Dreams May Come, or better.
@@ -91,7 +91,7 @@ Bid Time Return.
 Written by a wonderful man named Richard Matheson, who most of your listeners are going to remember from being one of the key writers on the Twilight Zone. He and Rod Serling wrote most of the Twilight Zone episodes. He wrote The Incredible Shrinking Man. He wrote I Am Legend. He's really one of the great science fiction and fantasy writers that we have in the world. And he wrote two love stories. He wrote Somewhere in Time, and he wrote What Dreams May Come. And Somewhere in Time, which was then Bid Time Return, was written and I think originally published in 1975. And I had always had this tremendous passion to get into the movie business, but the timing wasn't right. And I went into a bookstore and a clerk said to me, "You know, I know the kind of books you read. You got to read this book." And I read that book and I put it down. I said, "Okay, that's it. I'm in the movie business. I got to get that book made as a film." And I begged my way into a job, literally begged my way into a job with Ray Stark as his assistant. And the first call I ever made when I got that job was to Richard Matheson's agent. We set up a lunch. I met him and I said, "Listen, Richard, I don't know what it's going to take, but I want to make this as a movie. Will you shake my hand? I promise I'll do it." And we shook hands. It took three years and we went off to make the film and the actual making of the film and how that happened is also a story, and I don't know how much detail you want to.
 
 [00:12:48] Art Bell:  
-Oh, we've got plenty of time for- By the way, did you know that the prop of Bid Time Return was- is up for auction on eBay? I shouldn't say it because I wanted to bid on it myself. That's how crazy I am about that.
+Oh, we've got plenty of time for it. By the way, did you know that the prop of Bid Time Return was- is up for auction on eBay? I shouldn't say it because I wanted to bid on it myself. That's how crazy I am about that.
 
 [00:13:01] Stephen Simon:  
 No, which prop?
@@ -211,7 +211,7 @@ Ha! All right, hold on. Stay right there. We'll be right back with you. Stephen 
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:20:25] Art Bell:  
-My guest is none other than Stephen Simon, responsible for actually two of my favorite movies of all time. Period. One of them is Somewhere in Time, and if you look on my website, on my- over on the left-hand side at `www.artbell.com`, I just took a webcam photograph of a photograph that I've got of Jane Seymour. It is the same photograph that was in the film, and it's not possible to look at that photograph without falling in love with it. Don't know. Just something about it, and the way she looks, and the way she radiated. It's all right there. Anyway, we'll get back to all of that in a moment.
+My guest is none other than Stephen Simon, responsible for actually two of my favorite movies of all time. Period. One of them is Somewhere in Time, and if you look on my website, on my- over on the left-hand side at `www.artbell.com`, I just took a webcam photograph of a photograph that I've got of Jane Seymour. It is the same photograph that was in the film, and it's not possible to look at that photograph without falling in love with it. I don't know. There's just something about it, and the way she looks, and the way she radiated. It's all right there. Anyway, we'll get back to all of that in a moment.
 
 [00:22:31] Art Bell:  
 Stephen Simon, and Stephen, what I've done is I've taken a photograph. I have this little webcam that takes a photograph about every minute or so of me, or less than a minute, thirty seconds perhaps. And I took a picture off my wall and took a photograph of it, so everybody can go up to my website and see it. It's the photograph with the frame that was in Somewhere in Time of Jane Seymour.
@@ -232,7 +232,7 @@ When I put it, you could not look at that face. It is about as classic. I'm tell
 Oh, we did. We looked at Chris and Jane and said, "That's it." It was just- and literally we stopped right there. It was like, "Okay, you got the part."
 
 [00:23:32] Art Bell:  
-And how does she- have you heard her reflections on it since then? And-
+And how does she- what are- have you heard her reflections on it since then? And-
 
 [00:23:41] Stephen Simon:  
 Oh yeah, well you know it's something that causes both- everyone involved in that film knew that we were involved in something very unique. It was a very, very magical time. We were on this beautiful island that does not allow motorized vehicles, so it was a big brouhaha to bring our truck on. The Grand Hotel had never allowed anything to be shot there, except for one brief thing for three days that they'd allowed in the '40s. They had steadfastly turned down everybody.
@@ -241,16 +241,16 @@ Oh yeah, well you know it's something that causes both- everyone involved in tha
 Really?
 
 [00:24:11] Stephen Simon:  
-And the owner of the hotel, I got the script to the owner of the hotel with a note saying, you know, please read this, and you'll see that your hotel is going to be one of the stars. And he called me and he said, yeah, we'll do this. And so it was a magical time for everybody. We all knew that it was very special. And Jane and Chris, when you when they've been interviewed over the years, have always had a very, very special place in their heart for this movie because we know the lives that it's affected. We know how many people have fallen in love through its spell, whose vows have been renewed through a spell.
+And the owner of the hotel, I got the script to the owner of the hotel with a note saying, you know, please read this, and you'll see that your hotel is going to be one of the stars. And he called me and he said, yeah, we'll do this. And so it was a magical time for everybody. We all knew that it was very special. And Jane and Chris, when you when they've been interviewed over the years, have always had a very, very special place in their heart for this movie because we know the lives that it's affected. We know how many people have fallen in love through its spell, whose vows have been renewed through its spell.
 
 [00:24:47] Art Bell:  
 That's right.
 
 [00:24:47] Stephen Simon:  
-Been brought into a sense of the eternity of love, the idea of soulmates, which began in a very, very smaller way in Somewhere in Time, and then was really the basis for the entire film What Dreams May Come, and that's why Richard wrote the two books as companions. But we'll get to that later. Jane and Chris have a great, great love for Somewhere in Time, and for all of the people who are so passionate about it.
+Who have been brought into a sense of the eternity of love, the idea of soulmates, which began in a very, very smaller way in Somewhere in Time, and then was really the basis for the entire film What Dreams May Come, and that's why Richard wrote the two books as companions. But we'll get to that later. Jane and Chris have a great, great love for Somewhere in Time, and for all of the people who are so passionate about it.
 
 [00:25:12] Art Bell:  
-Well, I also have a great passion for time travel, and so it hit me on both counts. I am married to my soulmate. There's no question about it. Boy, is she my soulmate! And when she saw, she had the precise reaction I did to it. And you're right; both of these films are all about soulmates, and of course, at the end of Somewhere in Time, if you're not crying, then you haven't been watching. And I don't go in for what usually what my wife dubs chick flicks. You know, and some people would say it's a chick. Well, it's not. It's an everybody flick. Somewhere in Time, and at the end, gee, the ending of that movie is it? Is it still? It seems like I saw it recently running. I don't know on HBO or Cinemax or Showtime or one of them.
+Well, I also have a great passion for time travel, and so it hit me on both counts. I am married to my soulmate. There's no question about it. Boy, is she my soulmate! And when she saw it, she had the precise reaction I did to it. And you're right; both of these films are all about soulmates, and of course, at the end of Somewhere in Time, if you're not crying, then you haven't been watching. And I don't go in for what usually what my wife dubs chick flicks. You know, and some people would say it's a chick. Well, it's not. It's an everybody flick. Somewhere in Time, and at the end, gee, the ending of that movie is it? Is it still? It seems like I saw it recently running. I don't know on HBO or Cinemax or Showtime or one of them.
 
 [00:26:04] Stephen Simon:  
 Well, they always from time to time will run it because they know it has such a passionate following. It still rents. You go into most any video store. It's still there. It still rents. The soundtrack, which was sadly one of the things that I think was under recognized about the movie because John Barry wrote such an amazing score, such an extraordinary score.
@@ -385,7 +385,7 @@ Oh, yeah. That's a really it's a wonderful story. We, the movie, we knew was goi
 Sure.
 
 [00:37:55] Stephen Simon:  
-Two days later, we get a phone call saying Robin wants to meet. And again, usually when you sit in those meetings, particularly with someone of Robin's stature, it's like, well, you know, I like the script, but I want you to change this, and if you'll do this, then maybe I'll think about it and I'll see in six months.
+Two days later, we get a phone call saying Robin wants to meet. And again, usually when you sit in those meetings, particularly with someone of Robin's stature, it's like, well, you know, I like the script, but I want you to change this, and if you'll do this, then maybe I'll think about it and I'll see you in six months.
 
 [00:38:08] Art Bell:  
 Uh-huh.
@@ -403,7 +403,7 @@ He was. He just jumped into it with both feet, and we were off to the races.
 So he bought the entire concept.
 
 [00:38:32] Stephen Simon:  
-Oh, he bought the whole thing and basically said, you know, I love this script. I love what you're doing. It's going to take a long time, and it did. It took us a year to prepare the movie. It's going to take a long time. I got a couple of movies to do in between, but I'll be there. And let's make the deal. And then we went about the process of casting the film, and we got Cuba right after he won the Academy Awards, which was very, very fortunate for us. And again, we had a search for the woman. There was a lot of talk about having a movie star play that role.
+Oh, he bought the whole thing and basically said, you know, I love this script. I love what you're doing. It's going to take a long time, and it did. It took us a year to prepare the movie. It's going to take a long time. I've got a couple of movies to do in between, but I'll be there. And let's make the deal. And then we went about the process of casting the film, and we got Cuba right after he won the Academy Awards, which was very, very fortunate for us. And again, we had a search for the woman. There was a lot of talk about having a movie star play that role.
 
 [00:39:01] Art Bell:  
 Right?
