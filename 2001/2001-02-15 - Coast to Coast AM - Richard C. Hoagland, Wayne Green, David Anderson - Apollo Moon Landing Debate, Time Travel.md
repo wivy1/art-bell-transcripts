@@ -1337,7 +1337,7 @@ Oh, actually, we that's a very accurate statement today, even without any knowle
 All right, here's the next question I want to ask you. We'll leave the field for a moment, and let me ask you: How do you prove that you have accelerated or decelerated time? How do you do that within this field?
 
 [01:30:25] David Anderson:  
-We've done it. We've done it with I'll say three ways, and we're underway with our fourth way right now. The first thing that we did in 1997 and 98 was to do a lot of work when we brought our first time warp field generator online. It was small, but it was enough to do the first experiments. We were able to demonstrate it with clocks. Let's just say reference clocks. Okay. One clock outside of the field, one clock inside of the field.
+We've done it. We've done it with I'll say three ways, and we're underway with our fourth way right now. The first thing that we did in 1997 and 98 was to do a lot of work when we brought our first time warp field generator online. It was small, but it was enough to do the first experiments. We were able to demonstrate it with clocks, or let's just say reference clocks. Okay. One clock outside of the field, one clock inside of the field.
 
 [01:30:52] Art Bell:  
 Right.
@@ -1400,7 +1400,7 @@ Oh my God, really? So in other words, at least visually, on occasion, the clock 
 That's correct. That's correct. Matter of fact, a lot of people. We started a project when we first started this. We called it Project Dark Star, and everybody thought it was a sinister weapon of mass destruction. The reason we called it Dark Star is that one of the first things that we learned when we put an object in the field and we changed the time rate in one direction, the actual visible light would be Doppler down as it passed through the field, so the colors would start changing, and then eventually the light signals, the color, the visual optical image of that object passing through the field would be Doppler down so far or up so far that it would actually disappear, and the field would become black.
 
 [01:34:16] Art Bell:  
-And how were you able to assure yourself? Because it must have been a really big question. Somebody standing there looking at this, went, "Oh my God, look at that!" And then the next thing would have been, you would want it immediately to know is the object still physically there? Your answer is yes. How did you find that out?
+And how were you able to assure yourself? Because it must have been a really big question. Somebody standing there looking at this, went, "Oh my God, look at that!" And then the next thing would have been, you would have wanted immediately to know is the object still physically there? Your answer is yes. How did you find that out?
 
 [01:34:36] David Anderson:  
 Well, well, I think we know it's physically there. The answer is yes. We're virtually certain. Okay, 99% certain that the object is still physically there. One of the most interesting examples we do we use a mechanical clock that involves a series of rolling and dropping metallic balls. And when we create that slowed time rate in the field just before the object becomes not visible, you can see the clock mechanical clock functioning at a lower speed, and you can see objects falling these metal balls falling in the clock actually slower and a noticeably slower than they would if you were holding them outside of the field, and again, it's due to the time rate, to the time rate divergence, and that's a real powerful. That's probably from a, from an experimental standpoint, it's the most worthless experiment. But from a emotional impact, when people see that experiment, they freak out, amazed.
@@ -2248,7 +2248,7 @@ No, we have not. We have not done it. We have not done it in a vacuum, and no, w
 One other thing is, do you create a large enough field to actually put a video camera camcorder and reproduce a field and then play it back and see what it sees?
 
 [02:31:14] David Anderson:  
-Yes, we actually in the current one that we've done, we've put target objects in with a small digital recorder, and we've pulled them out. We had some problems in certain areas because of the interference with the camera, but it showed that the object is there in the field, even though the boundary layer of the field is opaque, when that field goes opaque, is it really there? Is the camera and the object really there? Is the camera and the object really somewhere else? I guess I can't answer that.
+Yes, we actually in the current one that we've done, we've put target objects in with a small digital recorder, and we've pulled them out. We had some problems in certain areas because of the interference with the camera, but it showed that the object is there in the field, even though the boundary layer of the field is opaque, when that field goes opaque, is it really there? Is the camera and the object really there, or is the camera and the object really somewhere else? I guess I can't answer that.
 
 [02:31:39] Art Bell:  
 Have you well? Then you've taken an operating, say, video camera to the point where it begins to disappear.
@@ -2257,7 +2257,7 @@ Have you well? Then you've taken an operating, say, video camera to the point wh
 No, well, when the camera is inside, we put a very small digital camera and recorder inside the field with an object, a target object in front of the lens, and we showed that as we retarded the field or accelerated the field, and we saw the opaqueness from the outside. Is that the video was pretty much undisturbed except for some interference, minor interference. So the question was, was that camera still seeing the object inside the field when you retarded the field? The answer was yes. So they're still there somewhere.
 
 [02:32:18] Art Bell:  
-So what would you? What did when you prior to doing that experiment? What did you expect to see?
+So what would you? What did you, when you, prior to doing that experiment? What did you expect to see?
 
 [02:32:26] David Anderson:  
 Exactly that. This is really a all the results we've seen are like a general relativistic effect. And I don't mean to throw it out that way. Pretty much what we see is very predictable. The only thing that's not predictable is what happens in that thin boundary layer.
@@ -2287,7 +2287,7 @@ Yes.
 Well, actually, it's you know it's a good question. But remember, we're talking about and you mentioned gravity, and when I talk about general a general relativistic effect, this is a whole theory about how gravity can affect and dilate time. When if when you have a field like this, or let's take the simple example of the high-speed rocket ship, where you have somebody traveling out in the space, coming back ten years and the earth has passed a thousand years. Right. That individual and his biochemical structure and his perception of time and his life and his body and his living organism have not experienced anything different. His atoms have not been altered. His electrons, his subatomic structure is still the same. His evolution of himself as a living organism has not changed any differently than if he was on the earth for ten years, assuming that all the you know the gravitational issues and all that that are the same. So the answer is no. I don't. We don't expect, nor do we see or expect any changes in structure, cellular structure, atomic structure. In the boundary layers, it's a totally different story. All bets are off there.
 
 [02:36:12] Caller 7:  
-Yeah, Art. Yeah. Can I throw in a philosophical comment here? Yeah, I think it's appropriate. In thinking about the idea of parallel universes and time travel and a lot of the other stuff you see on your show, it makes me wonder if we and all of the created universes nothing but a complicated and intricate computer program slash hologram that exists inside the mind of God.
+Yeah, Art. Yeah. Can I throw in a philosophical comment here? Yeah, I think it's appropriate. In thinking about the idea of parallel universes and time travel and a lot of the other stuff you see on your show, it makes me wonder if we and all of the created universe is nothing but a complicated and intricate computer program slash hologram that exists inside the mind of God.
 
 [02:36:32] Art Bell:  
 Oh, let's just use the word matrix and everything. Matrix. All right. Like that word. All right. Thank you very much. I don't know. Maybe we'll all find out shockingly one day. West of the Rockies, You're on the air with Dr. David Anderson. Hello.
