@@ -361,7 +361,7 @@ Yeah, but I think that does. Does anybody out there know anything? I'd like to k
 [00:43:43] Art Bell:  
 Oh, safe bet. Yeah, absolutely, sir. I do agree with you. Safe bet. Some variation of that. I've heard a UFO or the drive system of a UFO described as a capacitor, and that one makes to me. All right, it is all right. Boys, one hour's gone. Up to the website if you want to see what we were doing in Alaska. `www.artbell.com`. We'll be right back.
 
-[00:44:52] Ross Mitchell:  
+[00:44:52] Ross Mitchell (recording):  
 Free West of the Rockies at 1-800-618-8255 East of the Rockies at 1-800-825-5033. This is the CBC Radio Network.
 
 [00:45:13] Art Bell:  
@@ -631,7 +631,7 @@ That's a good question. It's just some sort supernatural. I mean, you know, ston
 [01:02:31] Art Bell:  
 I mean, it's an important question. Thank you. In other words, what is when you're saying it's a pretty broad sweeping thing to say UFOs are poltergeists. They're the same thing, and both are supernatural. I think we're far from any such a simple conclusion. They may indeed be very separate things. One may be primarily our own craft, secondarily possibility of craft from elsewhere. Poltergeists may be souls that have not yet been released. That would be my inclination. I would be disinclined to lump them all together and say it's all the same thing. But you know we're dealing with opinions here, and there are as many of those as there are noses and other parts. Fat. All right. I want to remind everybody coming up at midnight tonight, or in about a little better than a half hour, Richard C. Hoagland, along with geologist Ron Nicks and possibly David Oates as well. It's going to be a very, very interesting program, and you're going to learn things about Mars that are going to absolutely amaze you. They've done all the research and they'll be talking about it tonight at midnight. Be here.
 
-[01:04:37] Ross Mitchell:  
+[01:04:37] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:05:40] Art Bell:  
@@ -1495,7 +1495,7 @@ And of course, you know me. I haven't put the best up. We're saving the best for
 [02:03:43] Art Bell:  
 Right. Let me tell everybody. Can get tickets, folks, by calling 818-952-4195. So that's where, of course, the best stuff will be. And then we'll, after that event, we'll get the reaction of the people who went to see it too. 818-952-4195 to get reservations or tickets or whatever. Coming up in a moment after the news with Richard C. Hoagland, David John Oates, who has done reversals on the very people who have been responsible for taking these photographs, the people at NASA. And he's got a couple of stunners. There's no question about it. So stay right where you are. That coming up after the news at the top of the hour. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:04:47] Ross Mitchell:  
+[02:04:47] Ross Mitchell (recording):  
 Toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network,
 
 [02:05:11] Art Bell:  
@@ -2002,7 +2002,7 @@ Well, thank you, Art. I appreciate it, and it was great to be on the program wit
 [02:45:13] Art Bell:  
 I thoroughly enjoyed it. All right, take care, and Richard, hold tight. We'll be back to you shortly. The event number is 818-952-4195. I'm Art Bell, and this is Coast to Coast AM. KSTP.
 
-[02:45:58] Ross Mitchell:  
+[02:45:58] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:46:28] Art Bell:  
