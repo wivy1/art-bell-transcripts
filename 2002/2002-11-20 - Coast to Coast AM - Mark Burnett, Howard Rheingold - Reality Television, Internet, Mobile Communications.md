@@ -1131,7 +1131,7 @@ What I think we have the technical means for individuals to protect their privac
 It certainly will. I mean, to have like a little personal transponder with you, and that's sort of what it is. And so anybody knows where anybody is at any given time.
 
 [01:45:31] Howard Rheingold:  
-You know, when we have the other element in the books is that I've put together the mobile devices, powerful computers connected by wireless technologies, reputation systems. There's another element, and that's that we're beginning to see chips with little radio circuits on it, embedded in products and places, so that these you know you see barcodes on everything already.
+You know, when we have the other element in the book is that I've put together the mobile devices, powerful computers connected by wireless technologies, reputation systems. There's another element, and that's that we're beginning to see chips with little radio circuits on it, embedded in products and places, so that these you know you see barcodes on everything already.
 
 [01:45:59] Art Bell:  
 Yes, indeed.
