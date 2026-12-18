@@ -983,7 +983,7 @@ Oh yeah, it took a long time for me to become who I am now.
 You had to actually learn to read again?
 
 [00:59:14] Caller 6 (Sarah) (recording):  
-Yes, I did. I couldn't. I couldn't read. I started with kids' book, like you know, "Go, Spot, Go," and I remember it being a big achievement for me when I could read People magazine. And then I went on from there because I had before the accident. I'd been and still am a very avid reader. I love to read, and the fact that that had been taken away from me was almost too much for me to bear.
+Yes, I did. I couldn't. I couldn't read. I started with kids' books, like you know, "Go, Spot, Go," and I remember it being a big achievement for me when I could read People magazine. And then I went on from there because I had before the accident. I'd been and still am a very avid reader. I love to read, and the fact that that had been taken away from me was almost too much for me to bear.
 
 [00:59:37] Art Bell (recording):  
 Did parts of your- I know we're jumping ahead here, but did parts of your previous life, the reading you did, the things you enjoyed, did they slowly begin to return to you?
@@ -1463,7 +1463,7 @@ No, I just felt a great deal of compassion for these people again because it see
 Were- other than that, those creatures which more than noticed you, came after you- did anybody in any one of these rooms, were they aware you were there, do you think?
 
 [01:30:43] Caller 6 (Sarah) (recording):  
-No, it was more like looking in aquarium, kind of like that idea.
+No, it was more like looking in an aquarium, kind of like that idea.
 
 [01:30:47] Art Bell (recording):  
 Got you.
@@ -1862,7 +1862,7 @@ Hi, and I'd like to tell a story that happened about 10 years ago, and I was liv
 What were they drawings of?
 
 [01:58:31] Caller 9 (Claudia):  
-It had, well, one was like of the Sphinx and the man opening up the Sphinx looking inside it. Another one would be, was alien ships.
+It had, well, one was like of the Sphinx and this man opening it up, the Sphinx, looking inside it. Another one would be, was alien ships.
 
 [01:58:46] Art Bell:  
 Really?
