@@ -542,7 +542,7 @@ I'm Sean. I'm listening to you on XM in Colorado.
 Ah, in Colorado, yes, sir.
 
 [00:33:08] Caller 9 (Sean):  
-Now, I don't know if you remember ever heard a few months ago, Paul Harvey, and as far as I'm concerned, Paul Harvey says it. It's gospel.
+Now, I don't know if you remember or ever heard a few months ago, Paul Harvey, and as far as I'm concerned, Paul Harvey says it. It's gospel.
 
 [00:33:17] Art Bell:  
 It's got to be true.
@@ -2384,7 +2384,7 @@ You know, if you are living in a high stress state and staying awake, it's diffe
 Describe the chamber to me.
 
 [02:06:27] James V. Hardt:  
-Okay, they are the kind of chambers you would use for a hearing test. Soundproof chambers. They have blue carpets on the floor, blue velvet on the walls, blue lamé on the ceiling. Speakers hang from the ceiling in tracks that can be brought up, you know, very close to your ears. So it's like having headphones on, but no weight, no tangle, and you're plugged in. You have electrodes on your head that are gathered into a headbox, hung on the wall behind you, and in front of you there's a table with a monitor and a keyboard. And as you make alpha waves, these beautiful musical tones fill the chamber. You hear flutes and oboes and organ music, and as you make more alpha, it's like the music of your mind. Some people, when they get really into it, they talk about it's like the symphony, so beautiful.
+Okay, they are the kind of chambers you would use for a hearing test. They're soundproof chambers. They have blue carpets on the floor, blue velvet on the walls, blue lamé on the ceiling. Speakers hang from the ceiling in tracks that can be brought up, you know, very close to your ears. So it's like having headphones on, but no weight, no tangle, and you're plugged in. You have electrodes on your head that are gathered into a headbox, hung on the wall behind you, and in front of you there's a table with a monitor and a keyboard. And as you make alpha waves, these beautiful musical tones fill the chamber. You hear flutes and oboes and organ music, and as you make more alpha, it's like the music of your mind. Some people, when they get really into it, they talk about it's like the symphony, so beautiful.
 
 [02:07:18] Art Bell:  
 And answering honestly, is there anybody that you've put into the chamber or allowed to go into the chamber, assuming they're doing it always willingly, and then absolutely did not like what happened. Was not able to achieve the state, additional alpha waves or anything else, and just wanted to get the hell out of there?
@@ -2711,7 +2711,7 @@ It does.
 I knew you'd say that.
 
 [02:28:24] James V. Hardt:  
-We can have our cake and eat it too. You can have your altered states and be more productive, more creative, higher IQ. You know, if you took a company and you trained everybody in the company, be an interesting experiment. I would welcome somebody who has a small company where we could do this study. Train everybody in the company with this process, and they have a 50% boost on average in creativity, a 12-point boost in IQ. They're going to be very effective in competition, particularly since their motivation, their ability to communicate with their customers, their suppliers, even their competition, is going to be enhanced.
+We can have our cake and eat it too. You can have your altered states and be more productive, more creative, higher IQ. You know, if you took a company and you trained everybody in the company, it'd be an interesting experiment. I would welcome somebody who has a small company where we could do this study. Train everybody in the company with this process, and they have a 50% boost on average in creativity, a 12-point boost in IQ. They're going to be very effective in competition, particularly since their motivation, their ability to communicate with their customers, their suppliers, even their competition, is going to be enhanced.
 
 [02:28:59] Art Bell:  
 If a company, if somebody, you know, who owned a company out there believed what you were saying right now and came to you, do you have the evidence to place in front of him to prove to him that you can achieve that with his workers?
