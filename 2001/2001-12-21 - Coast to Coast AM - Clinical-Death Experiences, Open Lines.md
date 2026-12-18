@@ -556,7 +556,7 @@ Tony.
 Detroit. Detroit. Okay. Anyway. Okay.
 
 [01:13:34] Caller 7 (Tony):  
-Anyway. Well, I got a sharp young story. Found in the news. Found in my friend that he said he was on riding his bike along a trail, and then a human or a black figure, like semi-human, semi, like animal, ran across the trail and jumped up on the fence and perched there, I guess. And so anyway, this found out interesting because he said made noise and normally they don't make noise. So what do you have to say about that?
+Anyway. Well, I got a sharp young story. Found in the news. Found in my friend that he said he was on riding his bike along a trail, and then a humanoid black figure, like semi-human, semi, like animal, ran across the trail and jumped up on the fence and perched there, I guess. And so anyway, this found out interesting because he said made noise and normally they don't make noise. So what do you have to say about that?
 
 [01:14:13] Art Bell:  
 Well, more importantly, what did your friend say, huh?
@@ -688,7 +688,7 @@ Well, I've had a near-death experience in my life. If that counts against the to
 Well, on this line, anything goes. So be my guest.
 
 [01:20:08] Caller 9 (Thomas):  
-Well, sir, it was about '92, maybe 1993. I was at home, asleep, or maybe mostly in my bed, and I could see darkness off in the distance, and the dome of light, like you know, maybe headlights coming off in the distance on horizon.
+Well, sir, it was about '92, maybe 1993. I was at home, asleep, or maybe mostly asleep in my bed, and I could see darkness off in the distance, and the dome of light, like you know, maybe headlights coming off in the distance on horizon.
 
 [01:20:25] Art Bell:  
 Yes.
