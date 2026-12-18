@@ -1165,13 +1165,13 @@ On this clip, you're going to hear the wife of the mortician. We had to ask them
 [01:44:52] Art Bell:  
 Let's see what we hear.
 
-[01:44:54] Unknown Speaker 5 (recording):  
+[01:44:54] Mortician's Wife (recording):  
 What's your mom and dad's name?
 
 [01:45:05] Art Bell:  
 Yeah, yeah, that's what I get out of it too. Is Oliver? Now, I, we always wonder whether we're hearing what you tell us we should be hearing, or you know, I do get people suggesting other things have been said, but it really does sound like Oliver. Let's see.
 
-[01:45:22] Unknown Speaker 5 (recording):  
+[01:45:22] Mortician's Wife (recording):  
 What's your mom and dad's name?
 
 [01:45:33] Art Bell:  
@@ -1225,16 +1225,16 @@ On this, when you're going to hear the mortician going on our cue of you know if
 [01:48:28] Art Bell:  
 Either way, all right, here it is.
 
-[01:48:30] Unknown Speaker 6 (recording):  
+[01:48:30] Unknown Speaker 5 (recording):  
 Hey, buddy.
 
-[01:48:34] Unknown Speaker 7 (recording):  
+[01:48:34] Unknown Speaker 6 (recording):  
 Okay. Okay.
 
 [01:48:37] Art Bell:  
 Oh, I hear good.
 
-[01:48:40] Unknown Speaker 7 (recording):  
+[01:48:40] Unknown Speaker 6 (recording):  
 Okay. Okay. Okay.
 
 [01:48:49] Art Bell:  
@@ -1252,10 +1252,10 @@ I hear K. Okay, you know, like it's saying okay, but K, K.
 [01:49:13] Art Bell:  
 I know that's not what I hear at all. Here we go.
 
-[01:49:16] Unknown Speaker 6 (recording):  
+[01:49:16] Unknown Speaker 5 (recording):  
 Hey, buddy.
 
-[01:49:24] Unknown Speaker 7 (recording):  
+[01:49:24] Unknown Speaker 6 (recording):  
 Okay. Okay. Okay. I. I. Okay. Okay.
 
 [01:49:37] Art Bell:  
@@ -1342,7 +1342,7 @@ And here it is again.
 [01:54:00] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[01:54:05] Unknown Speaker 8 (recording):  
+[01:54:05] Unknown Speaker 7 (recording):  
 Good luck. Good luck. Good luck.
 
 [01:54:12] Art Bell:  
@@ -1459,7 +1459,7 @@ Great. Here we go.
 [02:03:03] Brendan Cook (recording):  
 Okay, this is our second recording from the building. We are now getting ready to leave.
 
-[02:03:11] Unknown Speaker 9 (recording):  
+[02:03:11] Unknown Speaker 8 (recording):  
 It's dead. It's dead. It's dead.
 
 [02:03:21] Art Bell:  
@@ -1468,13 +1468,13 @@ It's dead. I think it's saying it's dead. One more time.
 [02:03:25] Brendan Cook (recording):  
 Okay, this is our second recording from the building. We are now getting ready to leave.
 
-[02:03:33] Unknown Speaker 9 (recording):  
+[02:03:33] Unknown Speaker 8 (recording):  
 It's dead.
 
 [02:03:34] Art Bell:  
 Yeah.
 
-[02:03:37] Unknown Speaker 9 (recording):  
+[02:03:37] Unknown Speaker 8 (recording):  
 It's dead. It's dead.
 
 [02:03:43] Art Bell:  
