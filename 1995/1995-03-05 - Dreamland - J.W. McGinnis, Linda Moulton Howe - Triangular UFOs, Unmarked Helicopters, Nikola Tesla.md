@@ -1073,7 +1073,7 @@ As well as we are on the forefront of publishing anything about it in our Extrao
 Okay, does that magazine come to you when you become a member of the Tesla Society, or can you get it without becoming a member?
 
 [01:21:55] J.W. McGinnis:  
-You can get it at Barnes & Noble bookstores and there at B. Dalton bookstores and Tower bookstores. But the best thing is to become a member. That way, it doesn't cost nearly as much. Our magazine sells for $8.95 on the rack, and this way here, you get four of them for 25 bucks, along with our newsletter, which is the hottest newsletter in science anywhere.
+You can get it at Barnes & Noble bookstores and they're at B. Dalton bookstores and Tower bookstores. But the best thing is to become a member. That way, it doesn't cost nearly as much. Our magazine sells for $8.95 on the rack, and this way here, you get four of them for 25 bucks, along with our newsletter, which is the hottest newsletter in science anywhere.
 
 [01:22:19] Art Bell:  
 Well, you've certainly given given me so far a better explanation of HAARP than I've had from any other source. A couple of questions, and we've got to get back to the phones. "Hi, Art, ask your guest about the man-made earthquake that took place on Long Island, New York." Does that have something to do?
