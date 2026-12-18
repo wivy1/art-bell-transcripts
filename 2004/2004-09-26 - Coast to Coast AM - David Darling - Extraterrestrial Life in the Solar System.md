@@ -487,7 +487,7 @@ And so what I did was I sent you an email, but you probably get so many you didn
 Unless it said something like Tesla box or something that would catch my attention. It's possible I missed it because I don't recall, and I was looking for it.
 
 [00:33:46] Caller 7 (Wanda):  
-Yeah, well, it didn't come that day. Came the next.
+Yeah, well, it didn't come that day. Came the next day.
 
 [00:33:49] Art Bell:  
 All right, well, let's forget about that. Tell me about the Tesla box.
