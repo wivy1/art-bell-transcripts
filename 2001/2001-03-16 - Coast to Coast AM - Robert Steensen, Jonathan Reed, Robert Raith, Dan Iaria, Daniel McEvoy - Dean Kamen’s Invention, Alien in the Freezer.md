@@ -659,13 +659,13 @@ They may. Yeah, they may.
 Are you going to take the video you have and sell that to one of them?
 
 [01:06:03] Robert Steensen:  
-I probably will do that. Yes, you'll probably see it on television.
+I probably will do that, yes. You'll probably see it on television.
 
 [01:06:08] Art Bell:  
 Shortly, I would imagine.
 
 [01:06:10] Robert Steensen:  
-Yeah, maybe a week or two or a few depends. You know how I feel. I usually try to get them scurrying.
+Yeah, maybe a week or two or a few. Depends, you know, how I feel. I usually try to get them scurrying.
 
 [01:06:16] Art Bell:  
 You mean bidding?
