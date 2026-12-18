@@ -1993,7 +1993,7 @@ I'm going to let you go. I appreciate.
 [02:30:21] Art Bell:  
 Okay. All right. I appreciate your call. Thank you very much. And that all sounds pretty dire. This is Coast to Coast AM doing what we do in the middle of the night. I will continue now, after the break, into the fifth hour. Good morning, everybody. I'm Art Bell. We're in our fifth hour of coverage, talking now with you on the telephone, and I'm asking that the first three lines, first-time caller line, the wild card line, and east of the Rockies be reserved for only people in the affected areas, and I mean the areas that are virtually in peril right now. People who have evacuated that sort of thing. The other lines, you're free to call for any other associated reason. Here are the numbers. Please listen very carefully
 
-[02:31:08] Ross Mitchell:  
+[02:31:08] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:49] Art Bell:  
