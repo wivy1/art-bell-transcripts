@@ -782,7 +782,7 @@ Yes, a small mummified body, which he claimed was the body of an alien.
 And are there photographs of this or any?
 
 [00:50:14] Joshua P. Warren:  
-Have seen a photograph of this, and strangely enough, after he died, someone or some entity supposedly came in with a bulldozer and wiped out his shop and wiped clean any trace he had ever been there, and no one seems to know what happened to this mummy. But I have seen a photograph of it, and in fact, I am in possession of a photograph, and I'd be happy to send it on to you.
+I have seen a photograph of this, and strangely enough, after he died, someone or some entity supposedly came in with a bulldozer and wiped out his shop and wiped clean any trace he had ever been there, and no one seems to know what happened to this mummy. But I have seen a photograph of it, and in fact, I am in possession of a photograph, and I'd be happy to send it on to you.
 
 [00:50:37] Art Bell:  
 Oh, are you really? Do you have it in handy computer form by any chance?
