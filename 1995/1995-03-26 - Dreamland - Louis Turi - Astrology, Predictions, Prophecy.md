@@ -7,7 +7,7 @@
 [00:00:00] Louis Turi:  
 My brother says, "There are people working here." He goes, "Louis, it's November. Grapes have been picked up. It's nobody's, nothing there." But I said, "Joe, I'm seeing some lights over there that I didn't see never before." He says, "Don't worry about it." See, my brother don't believe in God, devil, UFOs. He don't believe in anything. And I'm so happy, so happy that it happened with him. That was that was incredible.
 
-So anyway, we were driving, and those lights will keep coming to the point where it happened once in a million. Where you happen to have that thing on top of your car. Keep in mind, I did not know what it was. The only thing I could see was bright lights all over the entire area. Was light up. So the car died. First of all, my brother and I, we were both nose against the windshield, looking up at this incredible light coming down. What is this? And I've seen the side of my brother, which I never see before. Though he was a bit scared. You know, he was to be the tough guy, you know, the discotheque boss and everything else.
+So anyway, we were driving, and those lights will keep coming to the point where it happened once in a million. Where you happen to have that thing on top of your car. Keep in mind, I did not know what it was. The only thing I could see was bright lights all over the entire area. Was light up. So the car died. First of all, my brother and I, we were both nose against the windshield, looking up at this incredible light coming down. I said, "What is this?" And I've seen the side of my brother, which I never see before. Though he was a bit scared. You know, he was to be the tough guy, you know, the discotheque boss and everything else.
 
 [00:01:02] Art Bell:  
 Sure.
@@ -15,7 +15,7 @@ Sure.
 [00:01:02] Louis Turi:  
 Sure. So anyway, I managed to get away from his grip because he didn't want me to get out of the car. I managed to go out, and my gosh, incredible! I couldn't see again. Nothing, just those lights coming down. What is this? It was pretty hot. And then for some magical reason, these things or these people, this intelligence obviously knew that they were hurting my eyes because it was pretty hot and very bright indeed.
 
-They turned the lights under it off, and that very precise time, that it didn't take me too long to see the contour of the flying saucer. I saw the red shade around it, and I was running around the car, banging the front of the car, screaming, asking my brother to get out. You know, I says, "Look, Joe, look, a flying saucer!" I was faced out with the ultimate reality of ETs and UFOs. At least I had this spaceship less than thirty feet above my head. Wow! It was making no noise. There was no air movement. Nothing. I was just standing there, screaming. And then under it, you had different light, different colors, huge, huge light. That flying saucer stayed there for at least two minutes, if not more.
+They turned the lights under it off, and that very precise time, that it didn't take me too long to see the contour of the flying saucer. I saw that red shape around it, and I was running around the car, banging the front of the car, screaming, asking my brother to get out. You know, I says, "Look, Joe, look, a flying saucer!" I was faced out with the ultimate reality of ETs and UFOs. At least I had this spaceship less than thirty feet above my head. Wow! It was making no noise. There was no air movement. Nothing. I was just standing there, screaming. And then under it, you had different light, different colors, huge, huge light. That flying saucer stayed there for at least two minutes, if not more.
 
 [00:02:14] Art Bell:  
 Doctor, how big was it?
@@ -157,7 +157,7 @@ On these, on the same day?
 [00:11:39] Louis Turi:  
 Yes, including oil spill. It's all ahead. I see it very clearly. That's why I'm not afraid to put my signature on my prediction.
 
-Or you're going to realize the value of my work. As I said, thousands of people here in California and in Arizona have seen me on two TV and on the radio at the same time, giving the exact date of the Kobe, Japan, earthquake and the exact date for the second aftershock, including - I can't even remember, but it's all certified. Whoever does not believe me, I have the TV shows, I have the audio tape. My prediction of the Hurricane Andrew was certified, sent to George Bush. The, the Russian coup, name it. I can't even remember. Even the O. J. Simpson. Let me, let me just show you. When I was in San Diego and I was actually predicting O. J. Simpson. Listen to this, just a second.
+Are you going to realize the value of my work? As I said, thousands of people here in California and in Arizona have seen me on two TV and on the radio at the same time, giving the exact date of the Kobe, Japan, earthquake and the exact date for the second aftershock, including - I can't even remember, but it's all certified. Whoever does not believe me, I have the TV shows, I have the audio tape. My prediction of the Hurricane Andrew was certified, sent to George Bush. The, the Russian coup, name it. I can't even remember. Even the O. J. Simpson. Let me, let me just show you. When I was in San Diego and I was actually predicting O. J. Simpson. Listen to this, just a second.
 
 [00:12:28] Art Bell:  
 All right. Oh, we're going to get some audio.
