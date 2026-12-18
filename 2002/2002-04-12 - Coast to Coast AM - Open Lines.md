@@ -317,7 +317,7 @@ Okay.
 My mailbox is bigger there. Okay. All right.
 
 [00:33:44] Caller 4 (Desiree):  
-Thank you.
+Thank you very much.
 
 [00:33:45] Art Bell:  
 All right. Thank you, and we'll proceed from there. Somebody will look at these, whatever they are, and they'll be able to tell us, I'm sure, what they are. So you'll have to get a pretty good close up of them, I suppose. Get a close up of one, and then get all of them in the photo if you can. Wildcard. Here we go. Wildcard line. You're on the air.
@@ -2006,7 +2006,7 @@ And I coated it with that.
 So you were only trying to protect yourself from the sun, actually.
 
 [01:35:25] Caller 16 (John):  
-Right. So the newspaper people got a picture of me, and I got on the B section. It says, "Lifeguard's tool, the trade saves them from the scorching sun." So nobody gave me a hard time about it. I was wearing it, and I sort of became a beacon for unusual people to come visit me. One of the first people who came was Bob, an Egyptologist from NASA.
+Right. So the newspaper people got a picture of me, and I got on the B section. It says, "Lifeguard's tool of the trade saves them from the scorching sun." So nobody gave me a hard time about it. I was wearing it, and I sort of became a beacon for unusual people to come visit me. One of the first people who came was Bob, an Egyptologist from NASA.
 
 [01:35:49] Art Bell:  
 Oh, really? Because of your hat.
@@ -2246,7 +2246,7 @@ I'm Di. I'm calling from Toronto.
 It was nice. It was a short little one. You know, it wasn't nice when it was happening, mind you, but it was nice that it was short.
 
 [01:46:55] Caller 19 (Di):  
-So, you lying on the floor with your knees up on a bed or on a chair, something higher.
+Were you lying on the floor with your knees up on a bed or on a chair, something higher.
 
 [01:47:00] Art Bell:  
 Yeah, when that happens, I sympathize.
@@ -2393,7 +2393,7 @@ Oh man! I used to go in there. I'd put on this big overcoat and gloves, you know
 Yeah, I had a cat for a long time. She was sixteen when she passed away. She died back in September of 2000. But she gave me a lot of company over the years, and I just thank God for every day that I had her.
 
 [01:53:01] Art Bell:  
-Thank you. If I ever write another book, believe it or not, I'm going to write a book about. And I'm not saying I'm doing this. It's just that if I ever were to write another book, let me put it that way. This is not an announcement that I'm writing another book. But if I did, it would be about the incredible experience of taming this wild animal. The stories are incredible. Absolutely, this is one of the more incredible stories on the face of the globe. It's a microcosm of an incredible story, but it is nevertheless incredible. So I would write about that and how to do it. I know how to tame a wild animal, but I got my bruises learning. I'll tell you what. West of the Rockies, you're on the air. Hello.
+If I ever, thank you, if I ever write another book, believe it or not, I'm going to write a book about. And I'm not saying I'm doing this. It's just that if I ever were to write another book, let me put it that way. This is not an announcement that I'm writing another book. But if I did, it would be about the incredible experience of taming this wild animal. The stories are incredible. Absolutely, this is one of the more incredible stories on the face of the globe. It's a microcosm of an incredible story, but it is nevertheless incredible. So I would write about that and how to do it. I know how to tame a wild animal, but I got my bruises learning. I'll tell you what. West of the Rockies, you're on the air. Hello.
 
 [01:53:53] Caller 18 (Bill):  
 Hello, Art. This was Bill calling about the red mercury.
@@ -2510,7 +2510,7 @@ I'm sorry, ask your question again.
 I said during those instances that you just talked about, what did you do?
 
 [01:58:22] Caller 21 (Brian):  
-I was able to, you know, at least in my perception, manipulate objects. I was able example, one time I was pouring water, and I was able to splash water, you know, on the table. And of course, when the episode ended, you know, there was no splash water, though. So I'm wondering if any of the listeners have ever experienced anything like this. It's quite unnerving.
+I was able to, you know, at least in my perception, manipulate objects. I was able to, for example, one time I was pouring water, and I was able to splash water, you know, on the table. And of course, when the episode ended, you know, there was no splash water, though. So I'm wondering if any of the listeners have ever experienced anything like this. It's quite unnerving.
 
 [01:58:49] Art Bell:  
 Oh, it certainly would be. Anybody else out there able to stop time, to freeze time? There were a whole lot of really cool Twilight Zone episodes about that. I don't know if you ever saw any of them, but it was really cool. People found or suddenly came upon the ability to freeze everything and everybody, and they could literally move around a town, move around a city, move around the world, a world in which everybody but themselves was virtually frozen, stopped. And of course, when they would reanimate, they wouldn't even know they had been stopped. But in the meantime, you could move around among everybody else who's stopped because you had stopped time. Anybody else out there? Wildcard line, you're on the air. Good morning.
