@@ -218,7 +218,7 @@ Military weather control, the Indiana Hum, Planet X, Earth changes, underground 
 Five zero three three. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:29:43] Art Bell:  
-So let's let's give this a try. If anybody out there has any experience with invisibility, man, is that an interesting topic! Invisibility-there a lot of that going on out there. Actual invisibility. Let's see how many are out there, shall we? Things encountered under the ground in holes, deep holes, caves, whatever. Be very interested to any cavers out there of any stories. Just and of course mirrors and anybody with experience just like Sandy. What an experience with mirrors. We're going to hear more about that moment. Stay right where you are.
+So let's let's give this a try. If anybody out there has any experience with invisibility, man, is that an interesting topic! Invisibility-there a lot of that going on out there. Actual invisibility. Let's see how many are out there, shall we? Things encountered under the ground in holes, deep holes, caves, whatever. Be very interested to any cavers out there of any stories. Just and of course mirrors and anybody with experience just like Sandy. What an experience with mirrors. We're going to hear more about that in a moment. Stay right where you are.
 
 [00:32:29] Art Bell:  
 Now the more I hear from Sandy, the creepier. This really is creepy. I mean, can you imagine looking at yourself in the mirror and and and seeing yourself frozen? It's like you caught the mirror freezing you, and the moment that your mirror self realized that it wasn't mirroring you, it caught up with you. Which and that it sounds like that's exactly you were just sitting there admiring your extraordinary self, and that's what happened.
@@ -262,7 +262,7 @@ Yep.
 Okay. What's up?
 
 [00:34:07] Caller 5 (Eric):  
-I got a mirror story and a mirror story. A couple of plasma ball stories, if you want to hear those. But the mirror story is much better.
+All right, I got a mirror story and a mirror story. A couple of plasma ball stories, if you want to hear those. But the mirror story is much better.
 
 [00:34:13] Art Bell:  
 No, just give that to me.
@@ -442,7 +442,7 @@ No, I was sitting on the ground, and he walked right by me. I we lived on a farm
 And you believe that you willed it?
 
 [00:42:43] Caller 7 (Mary):  
-I believe I willed it because each time I was in my mind say I, I don't want him to see me.
+I believe I willed it because each time I would, in my mind, say I, I don't want him to see me.
 
 [00:42:51] Unknown Speaker 1:  
 God,
@@ -1129,7 +1129,7 @@ Right. Absolutely.
 Yeah. Certainly.
 
 [01:20:13] Caller 11 (Tom):  
-And in my own experiences with the mirrors, in my own house is haunted, and it is amazing how many times that you know I'll be getting ready, grooming myself, and I look in the mirror, and bam! Isn't there somebody standing right there? And you turn around, there's nobody there. I actually believe we're looking right.
+And in my own experiences with the mirrors, in my own house is haunted, and it is amazing how many times that you know I'll be getting ready, grooming myself, and I look in the mirror, and bam! Isn't there somebody standing right there? And you turn around, there's nobody there. I actually believe we're looking right there.
 
 [01:20:35] Art Bell:  
 You swear? You swear to me this is true?
@@ -1141,7 +1141,7 @@ Absolutely, absolutely. My wife has seen it. I have seen it. Her mother has seen
 Can you describe the image that you see or have seen?
 
 [01:21:00] Caller 11 (Tom):  
-A matter of fact, the image that we have seen many, many times is of my deceased father-in-law, and it's not a clear-cut image. It's more outlined.
+As a matter of fact, the image that we have seen many, many times is of my deceased father-in-law, and it's not a clear-cut image. It's more outlined.
 
 [01:21:13] Art Bell:  
 You know that to be true from photographs, or I don't know what.
