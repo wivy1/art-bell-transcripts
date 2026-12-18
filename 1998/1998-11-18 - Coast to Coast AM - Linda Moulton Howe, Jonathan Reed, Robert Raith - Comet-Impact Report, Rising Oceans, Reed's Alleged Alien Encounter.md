@@ -2374,10 +2374,10 @@ Oh, a futile effort and a waste of time.
 [03:08:09] Tom Daniel:  
 The Stevens Pass ski area didn't officially open until Tuesday. It doesn't officially open until Tuesday, that is, but that didn't stop some diehard snowboarders from hiking to the top.
 
-[03:08:17] Unknown Speaker 3:  
+[03:08:17] Unknown Speaker 3 (recording):  
 Only took about two and a half hours.
 
-[03:08:20] Unknown Speaker 4:  
+[03:08:20] Unknown Speaker 4 (recording):  
 So we finally made it. People get excited when there's new snow in the hills, you know.
 
 [03:08:24] Tom Daniel:  
@@ -3315,7 +3315,7 @@ ABC's Morton Dean in Baghdad. You're listening to ABC News.
 [04:05:33] Tom Daniel:  
 KOMO news time is 3:02. Good morning. I'm Tom Daniel with this hour's top local stories. Portland police say a man wanted in connection with a triple homicide in Michigan may be traveling in the Northwest. Michael Cleary is suspected of shooting three people to death in Michigan last year. Police believe Cleary had been working at a tree farm in Port Angeles using a false name. Police say that Cleary left Port Angeles after they inadvertently tipped off the man, coworkers knew as Jose Zargos, aka Michael Cleary, now police believe that Cleary has been spotted in Portland cashing a check. He is still at large. And a memorial service was held Saturday for a nine-year-old boy who was slashed to death in Oceanside, California. And Brandon Wilson, a 20-year-old transient from Wisconsin, has reportedly confessed to the killing. Law enforcement officials in Washington are looking at criminal records to determine if Wilson could be a suspect in unsolved cases here. Wilson passed through Washington and six other states besides California during the last two years. And a woman was rescued last night from the Cedar Valley- from the Cedar River near Renton. Sources say the woman lives near the river, which is off the Maple Valley Highway. Officials said that the woman's dog fell into the river. She apparently went in to save her pet. Unfortunately, or rather fortunately, she was able to hang on to some branches. She hung on to that spot for about a half an hour until rescuers got to her. The woman was taken to Valley Medical Center, treated for hypothermia. She's doing well, hospital officials say. And with the temperature dropping, forecasters agree we're in between storms. Light snow continues to fall in the Cascades as folks await the 1998-99 ski season opening. Meantime, those temperatures drop. The temperature drops rather, and whatever is slushy and wet is turning to ice. Saturday night, folks coming over Snoqualmie Pass were expecting the worst.
 
-[04:07:17] Unknown Speaker 6:  
+[04:07:17] Unknown Speaker 6 (recording):  
 A foot overnight. It stopped last night. We stayed here at the inn. Came up here for the day. Figured we better just stay the night.
 
 [04:07:23] Tom Daniel:  
