@@ -481,7 +481,7 @@ Every major manufacturer of radio equipment went out of business within two year
 Wonderful, great effect. And and if the intent was to increase ARRL membership, what what happened to the membership after this?
 
 [00:31:20] Wayne Green:  
-Oh, it it dropped. It dropped a lot because tens of thousands of people just gave up solar equipment and got out of the hobby.
+Oh, it it dropped. It dropped a lot because tens of thousands of people just gave up, sold their equipment, and got out of the hobby.
 
 [00:31:28] Art Bell:  
 Yep.
@@ -780,7 +780,7 @@ No, I do.
 But you can't. In other words, in America we do have Chrysler. We've got GM. We've got a lot of other very large companies that, even though they pay their dues to the government, they have private money that could be invested, and they've got entrepreneurs and they've got people who ought to be financing this kind of work and are not. So why not?
 
 [00:53:00] Wayne Green:  
-Well, of course, that comes down to the quarterly dividends. Yes, we have a lot of problems with large corporations. When I got into the music business, when the compact disc was invented, I said, " is so great that I believe that this is going to take over. And everybody said, " Oh no, come on! Everybody's got LP players; it'll never go anywhere."
+Well, of course, that comes down to the quarterly dividends. Yes, we have a lot of problems with large corporations. When I got into the music business, when the compact disc was invented, I said, "Hey, this is so great that I believe that this is going to take over. And everybody said, " Oh no, come on! Everybody's got LP players; it'll never go anywhere."
 
 [00:53:23] Art Bell:  
 Yes.
