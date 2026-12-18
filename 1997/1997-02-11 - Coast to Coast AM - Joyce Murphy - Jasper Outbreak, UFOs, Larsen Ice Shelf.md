@@ -1065,7 +1065,7 @@ And we saw a what we thought was a meteor heading north to south, and it seemed 
 [01:01:12] Art Bell:  
 All right, well that's kind of a long shot, but look, I appreciate the report, sir. And Joyce, hold on. We'll be right back. We're going to discuss a little more about some of the UFO work that Joyce does in conjunction with Beyond Boundaries. This is CBC.
 
-[01:01:42] Unknown Speaker 2:  
+[01:01:42] Unknown Speaker 2 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:01:53] Art Bell (recording):  
@@ -1842,10 +1842,10 @@ Okay, great. So I'll stay tuned.
 [01:42:15] Art Bell:  
 All right, stay tuned. All right. Well, I've learned not to scoff at that which I hear of this sort. People in Arizona, what do you know about this? Is there any truth to it? Should we expect to see these people, this crew, this disappeared crew, drop from the skies like a mid-'50s automobile? Maybe a decade from now. What the hell's going on out there, anyway? Anybody in Arizona know what this man was talking about? I've certainly heard of some sabotage being committed against rail lines and trains, but nothing about entire crews disappearing. What is going on out there? From the high desert, right in the middle of high weirdness, this is CBC.
 
-[01:43:15] Unknown Speaker 4:  
+[01:43:15] Unknown Speaker 4 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[01:44:03] Ross Mitchell:  
+[01:44:03] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:44:25] Art Bell:  
@@ -2825,10 +2825,10 @@ Well, I look. I don't. All right, thank you. I don't know for sure that the gove
 [02:24:34] Art Bell:  
 I am. We'll be right back.
 
-[02:24:46] Unknown Speaker 6:  
+[02:24:46] Unknown Speaker 6 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[02:25:31] Ross Mitchell:  
+[02:25:31] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:25:52] Art Bell:  
