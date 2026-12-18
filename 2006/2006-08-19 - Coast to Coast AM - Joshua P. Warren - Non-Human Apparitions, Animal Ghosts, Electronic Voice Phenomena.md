@@ -804,7 +804,7 @@ I'm ready.
 All right, here it comes. Wildcard line, you're on the air with Joshua and Art. Hello.
 
 [02:02:59] Caller 12:  
-Hi. I wanted to make a comment and share. I have a photo that I took in the Queen's Chamber, the Pyramid, that also has a serpent. Actually, there's two serpents in them. They're on each side of someone. I was taking a picture of the niche in the Queen's Chamber as this person stepped out, and it's very, very clear that there's serpents. And what I wanted to ask him is, the one that they filmed for that Discovery thing, was it blue? Did it have like a blue light?
+Hi. I wanted to make a comment and share. I have a photo that I took in the Queen's Chamber, the Pyramid, that also has a serpent. Actually, there's two serpents in them. They're on each side of someone. I was taking a picture of the niche in the Queen's Chamber as this person stepped out, and it's very, very clear that there's serpents. And what I wanted to ask him is, the one that they filmed for that Discovery thing, was it blue? Did it have like a blue light emanating from it?
 
 [02:03:36] Art Bell:  
 Joshua?
