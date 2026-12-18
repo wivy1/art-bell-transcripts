@@ -140,10 +140,10 @@ I know. If the government has a lot of excess money and they're arguing over wha
 Yep. Yep. Well, it's understandable. It's not desirable, but understandable.
 
 [00:11:01] Art Bell:  
-Well, I'm not sure it's forgivable. Anyway, listen. So you just how long were you down in Puerto Rico?
+Well, I'm not sure it's forgivable. Anyway, listen. So you just got—how long were you down in Puerto Rico?
 
 [00:11:08] Seth Shostak:  
-Well, I was there for just under two weeks. The experiment ran for a little longer. Ran for a little over three weeks. So I wasn't there for the entire period, but most of it.
+Well, I was there for just under two weeks. The experiment ran for a little longer. It ran for a little over three weeks. So I wasn't there for the entire period, but most of it.
 
 [00:11:18] Art Bell:  
 Did we find aliens?
@@ -167,7 +167,7 @@ No, we don't actually. I think that this the only speakers in the observing room
 How can you do that? I mean, to rely on computers completely. Normally, a human being, if you listen to a signal, for example, I can listen to a signal and I can tell you well, that's RTTY, or that's high speed data, or, you know, you can listen to a signal and pretty much know what you're hearing. So once you get a suspicious signal, why not take a listen?
 
 [00:13:24] Seth Shostak:  
-Well, you know, it sounds right, but it doesn't. In fact, sounds right if you do it, because when you're listening to your radio, your radio is able to respond to changes in the signal that are happening in you know less than a thousandth of a second. I mean that's what sounds all about. It's something that's changing thousands of times a second, right?
+Well, you know, it sounds right, but it doesn't, in fact, sound right if you do it, because when you're listening to your radio, your radio is able to respond to changes in the signal that are happening in you know less than a thousandth of a second. I mean that's what sounds all about. It's something that's changing thousands of times a second, right?
 
 [00:13:45] Art Bell:  
 Okay.
