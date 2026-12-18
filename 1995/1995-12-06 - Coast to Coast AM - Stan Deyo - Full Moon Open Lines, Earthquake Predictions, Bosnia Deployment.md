@@ -1810,10 +1810,10 @@ Sure.
 So, nevertheless,
 
 [02:09:04] Art Bell:  
-Stan. I'll
+Stan.
 
 [02:09:04] Stan Deyo:  
-Get that to you later.
+I'll get that to you later.
 
 [02:09:05] Art Bell:  
 Okay, I'd love to get that, Stan. I would like to ask, though. I know you watch the thermal imagery from satellite. So, what is it? What is it that you see? Tell everybody.
