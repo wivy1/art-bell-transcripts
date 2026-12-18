@@ -172,7 +172,7 @@ Amazing.
 Well, amazing is one word. Yes.
 
 [00:31:32] Caller 3 (Maurice):  
-And I wrote them an email, and I told them if they could come down to San Diego, and I'll be happy to show them the haunted sites here in San Diego, like the Whaley House and Hotel Del.
+And I wrote them an email, and I told them if they could come down to San Diego, and I'd be happy to show them the haunted sites here in San Diego, like the Whaley House and Hotel Del.
 
 [00:31:44] Art Bell:  
 Yeah, I'm sure that'd be good diggings for them.
@@ -1003,7 +1003,7 @@ Exactly.
 Our death gate.
 
 [01:21:10] Brendan Cook:  
-And when we listened to it, I mean, it was just so clear that's really what it was saying, and it sounds almost like it's from some B horror movie.
+And when we listened to it, I mean, it was just so clear that that's really what it was saying, and it sounds almost like it's from some B horror movie.
 
 [01:21:20] Art Bell:  
 All right, here we go, folks. Let's see what we've got. Oh God. Oh. Oh. It does sound like our death gate. This was in the mausoleum, and again, you can almost you can hear the effect of being in a mausoleum late at night in the cold in the dark, and it sounds like our death gate. Gee, that just really gets one looking forward to the other side. Listening to that, you know.
