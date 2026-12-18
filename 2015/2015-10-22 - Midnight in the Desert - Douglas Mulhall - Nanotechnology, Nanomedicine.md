@@ -349,7 +349,7 @@ That's right. And with impunity, and claiming that they were doing a good thing 
 [00:46:09] Art Bell:  
 Well, are you in dreamland when you say these drugs will be available to the masses and they'll be cheap? Hold the answer to that. We're at a break. We'll be right back. Yeah, I do think it's dreamland, but you know I hope I'm wrong. This is Midnight in the Desert. I'm Art Bell.
 
-[00:47:01] Ross Mitchell:  
+[00:47:01] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please direct your finger digits and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:47:12] Art Bell:  
@@ -1374,7 +1374,7 @@ Sorry, I'm not making fun. I mean, it's you know, it's
 [02:03:37] Art Bell:  
 It's just a joke from you is so rare that when you let one go, it takes me a second to realize that, well, it was a joke. Full of a lot of science, put it that way. In a moment, when we come back and we have one more break to go, I wonder if nanotech can be used to create this ever talked about quantum computer that will actually might put us in touch with somebody in a parallel universe or another universe or something. So hold on, we'll be back to all this in a moment. Douglas Mulhall is my guest. I am Art Bell.
 
-[02:04:55] Ross Mitchell:  
+[02:04:55] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:05:06] Art Bell:  
