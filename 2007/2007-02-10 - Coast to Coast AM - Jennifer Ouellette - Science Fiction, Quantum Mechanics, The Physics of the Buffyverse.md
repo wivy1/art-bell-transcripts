@@ -1975,7 +1975,7 @@ I can't remember the source.
 Yeah, I'm not familiar with that experiment.
 
 [02:27:21] Caller 17 (Keith):  
-Total theory, or is there any grounds to that?
+Is that a total theory, or is there any grounds to that?
 
 [02:27:24] Jennifer Ouellette:  
 I think we're getting back into the confusion of the you know what is anti gravity and what is floating because as I said, magnetic levitation is actually very real and very powerful, and you can actually do these things. But it is not anti gravity. I'm not familiar with the experiment you're describing at all. So without any idea where what your source is, I can't really respond to that.
