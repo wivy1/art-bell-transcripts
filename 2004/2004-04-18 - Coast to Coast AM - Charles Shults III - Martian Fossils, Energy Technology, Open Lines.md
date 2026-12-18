@@ -167,7 +167,7 @@ It comes from reading Genesis. I mean, Genesis is quite literal about how it all
 Well, that's true, but you have to understand that a lot of people think of God as creating just the Earth and just life on it. But to me, that would be a very limited view of a God. For me, a God would be capable of creating billions of planets with life.
 
 [00:18:44] Art Bell:  
-But, Sir Charles, you have a wide-ranging mind, obviously there, and but there are people who believe, and I'm not saying they're narrow, is just what they believe, and there are a lot more than you know. We're talking to them right now, Sir Charles, right all the way through the Bible Belt, and they take the Bible very literally, very literally. And I understand that. I understand that. So the fact that life was on Mars, that's going to be big news, no question about it, and that might be the chief reason. That might be the reason. What do you think?
+But, Sir Charles, you have a wide-ranging mind, obviously there, and but there are people who believe, and I'm not saying they're narrow. It's just what they believe, and there are a lot more than you know. We're talking to them right now, Sir Charles, right all the way through the Bible Belt, and they take the Bible very literally, very literally. And I understand that. I understand that. So the fact that life was on Mars, that's going to be big news, no question about it, and that might be the chief reason. That might be the reason. What do you think?
 
 [00:19:17] Charles Shults III:  
 You may have a very good point there, and I'm sure that has a bearing on the issue, but when you really come down to it, you can't use religion to hide the facts. I don't know if any religion that in any reasonable sense would say, "Well, what we're declaring is right. Pay no attention to those facts over there." And I know that it has happened in the past.
@@ -533,7 +533,7 @@ Okay, you worked. No, wait. One more question. While we're on the subject, I hav
 Okay.
 
 [00:55:33] Art Bell:  
-Perhaps one of the largest loop antennas of its type in the country. It's gigantic. It's on 13 towers and involves, I don't know, almost 4,000 feet of wire. It's big. It's great big thing, way up in the air. I have a consistent voltage on that antenna, which I have to protect my equipment against. That's around 300 volts.
+Perhaps one of the largest loop antennas of its type in the country. It's gigantic. It's on 13 towers and involves, I don't know, almost 4,000 feet of wire. It's a big, it's a great big thing, way up in the air. I have a consistent voltage on that antenna, which I have to protect my equipment against. That's around 300 volts.
 
 [00:55:57] Charles Shults III:  
 Ah, that's actually a real simple thing to explain. There's two things that can cause that easily.
@@ -551,7 +551,7 @@ On a totally still day, and I mean without so much as a wisp of wind moving. So 
 All right. And the other explanation is there's always a potential voltage difference between the Earth itself and the sky above it, and when that potential becomes very high, it arcs and we get lightning. But it can be at a lower level, not high enough to cause lightning, and there can be a very high standing DC voltage on something.
 
 [00:56:33] Art Bell:  
-There are also theories. I'm sorry, interrupt about lightning. Since you mentioned it, in other parts of the world, conducting through the atmosphere and producing a charge that is present between, you know, the air above and Earth.
+There are also theories. I'm sorry to interrupt, about lightning. Since you mentioned it, in other parts of the world, conducting through the atmosphere and producing a charge that is present between, you know, the air above and Earth.
 
 [00:56:49] Charles Shults III:  
 Right. Well, there's a very simple device that people can make called a charge mill, and it's basically a very lightweight static motor, and it runs on static electricity. And you run a wire up into a tree or up on a pole, and the voltage difference between the wire up in the air and the ground itself caused a little static mill or voltage mill to run, and it's an interesting demonstration device that sometimes physics classes build. But another thing that I've noticed is that if you work around a lot of tall towers, you often will have those towers on insulated pads, and they will run a ground wire, or they'll say when you step on this tower or when you climb it, don't touch the ground and the tower simultaneously. You need to leap over to it, and that's because of that voltage potential that builds up on those things. And so there are a number of very simple effects that can cause a voltage to build up.
