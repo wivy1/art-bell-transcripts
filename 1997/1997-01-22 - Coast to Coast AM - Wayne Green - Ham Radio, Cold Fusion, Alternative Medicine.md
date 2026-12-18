@@ -270,7 +270,7 @@ Me too.
 And so many of us, and it is, and or at least was, and still to some degree is a fraternity. Jobs are offered and found through ham radio. Social contacts, very important, old-boy networking.
 
 [00:18:44] Wayne Green:  
-That's a thing, true ham radio. Absolutely true. We stopped all that in 1965, 1964, when with one stroke, the ARRL stopped the growth of ham radio, went into a negative growth for several years, wiped out roughly 90% of the school radio clubs, wiped out 85% of all of the ham radio stores in the country, wiped out 95% of the manufacturers, all in two years.
+That's a thing, true ham radio. Absolutely true. But we stopped all that in 1965, 1964, when with one stroke, the ARRL stopped the growth of ham radio, went into a negative growth for several years, wiped out roughly 90% of the school radio clubs, wiped out 85% of all of the ham radio stores in the country, wiped out 95% of the manufacturers, all in two years.
 
 [00:19:18] Art Bell:  
 That's quite a stroke.
@@ -342,7 +342,7 @@ So me too.
 You're saying they're just not exposed.
 
 [00:22:56] Wayne Green:  
-That's right. I give lectures at colleges quite a lot on entrepreneurship, and every time I ask, and I'm usually talking to the seniors, and I ask, I said, "Well, now, how many of you are familiar with amateur radio?" And maybe two or three hands will go up out of a couple hundred people, and well, isn't it something like CB? They've never heard of it, and you know the idea of being able to sit down and just sit and talk with somebody, as we now can on internet, but been able to do this all my life, talk with people anywhere in the world, and of course it's led, as I said, to adventures. You know, I've operated from the King's Palace, sitting there with the King. I've operated from the embassy, American Embassy in Tehran, the famous one.
+That's right. I give lectures at colleges quite a lot on entrepreneurship, and every time I ask, and I'm usually talking to the seniors, and I ask, I said, "Well, now, how many of you are familiar with amateur radio?" And maybe two or three hands will go up out of a couple hundred people, and well, isn't it something like CB? They've never heard of it, and you know the idea of being able to sit down and just sit and talk with somebody, as we now can on the internet, but been able to do this all my life, talk with people anywhere in the world, and of course it's led, as I said, to adventures. You know, I've operated from the King's Palace, sitting there with the King. I've operated from the embassy, American Embassy in Tehran, the famous one.
 
 [00:23:49] Art Bell:  
 Oh yes.
@@ -453,7 +453,7 @@ And you said, "Gee, that takes a lot of money." I said, "Well, my golly, it's ea
 Wanting to know the secret.
 
 [00:28:40] Wayne Green:  
-Wanting to know the secret. How do you? So I sat down and wrote a booklet and said, "Okay, it's called Making Money: A Beginner's Guide," and very basically, it says this: If you're ever going to make much money, you're not going to do it working for someone else.
+Wanting to know the secret. How do you know? So I sat down and wrote a booklet and said, "Okay, it's called Making Money: A Beginner's Guide," and very basically, it says this: If you're ever going to make much money, you're not going to do it working for someone else.
 
 [00:28:57] Art Bell:  
 Right.
@@ -591,7 +591,7 @@ At any rate, this Sudbury Valley School, I'm going to get down there and talk wi
 How critical today is a college-level education to economic success in life?
 
 [00:38:29] Wayne Green:  
-I feel that it has no significance whatever. I think it's a waste of four years. If you are going to be a wage slave, if you're going to work for a job, then you need college for a larger company. A small company could care less, and the things that you learn in college are not going to be of much value to you for most work. Certainly, very little it has to do with being your own boss and having your own company - they don't teach you the skills that you need to be an entrepreneur.
+I feel that it has no significance whatever. I think it's a waste of four years. If you are going to be a wage slave, if you're going to work for a job, then you need college for a larger company. A small company could care less, and the things that you learn in college are not going to be of much value to you for most work. Certainly, very little that has to do with being your own boss and having your own company - they don't teach you the skills that you need to be an entrepreneur.
 
 [00:39:05] Art Bell:  
 No, they are teaching you how to work for somebody else, really.
@@ -1965,7 +1965,7 @@ There you go. All right, Wayne, hold on. We'll be right back to you. My guest is
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:03:19] Art Bell:  
-That's what it is. Good morning, everybody. Wayne Green is my guest. Always fascinating. Nearly any topic, technical or otherwise, he'll take it on. So, if you have questions, get on the phone. Back all the way to New Hampshire, where morning is closing in quickly, and Wayne Green, Wayne a fax here. This is Ron from Nashville, Tennessee. Tonight on the local news, they reported that we had 50 to 100 mile per hour winds during thunderstorms earlier this morning. They reported these winds were caused by two factors: one, the thunderstorm clouds collapsing on themselves downward, and two, the jet stream very near the ground. And I've had some people in the past predicting the jet stream literally coming down on deck. And there have been quite a number of reports, not just this one, but on the west coast as well, getting extraordinary winds, you hear the weather guy say the jet stream literally just about came down to the ground. Now the jet stream is - I don't know a whole lot about it, Wayne, but I know it's supposed to be up there, not on the ground.
+That's what it is. Good morning, everybody. Wayne Green is my guest. Always fascinating. Nearly any topic, technical or otherwise, he'll take it on. So, if you have questions, get on the phone. Back all the way to New Hampshire, where morning is closing in quickly, and Wayne Green, Wayne a fax here. This is Ron from Nashville, Tennessee. Tonight on the local news, they reported that we had 50 to 100 mile per hour winds during thunderstorms earlier this morning. They reported these winds were caused by two factors: one, the thunderstorm clouds collapsing on themselves downward, and two, the jet stream very near the ground. And I've had some people in the past predicting the jet stream literally coming down on deck. And there have been quite a number of reports, not just this one, but on the west coast as well, getting extraordinary winds. And you hear the weather guy say the jet stream literally just about came down to the ground. Now the jet stream is - I don't know a whole lot about it, Wayne, but I know it's supposed to be up there, not on the ground.
 
 [02:04:44] Wayne Green:  
 Yeah, this is exactly what Dr. Hamaker was predicting in his 1982 book. He predicted this was going to be happening and explained why. So at any rate, so it's happening just on schedule.
