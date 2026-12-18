@@ -542,13 +542,13 @@ No, never.
 [00:49:03] Linda Moulton Howe:  
 A Bureau of Mines, which is like an expert in in bismuth material, and they may be able to help you. I don't know. And I wondered if you could even tell me who works with bismuth in one to two micron film.
 
-[00:49:18] Unknown Speaker 5:  
+[00:49:18] James Payne:  
 I've never heard of anything like that.
 
 [00:49:25] Linda Moulton Howe:  
 Do you know what this is?
 
-[00:49:28] Unknown Speaker 5:  
+[00:49:28] James Payne:  
 I I'll tell you. I haven't the slightest idea.
 
 I would-that was found in New Mexico,
@@ -556,16 +556,16 @@ I would-that was found in New Mexico,
 [00:49:33] Linda Moulton Howe:  
 Right?
 
-[00:49:34] Unknown Speaker 5:  
+[00:49:34] James Payne:  
 In the desert,
 
 [00:49:35] Linda Moulton Howe:  
 Right.
 
-[00:49:36] Unknown Speaker 5:  
+[00:49:36] James Payne:  
 It's news to me. I, I frankly would would see if you can get in touch with the metallurgist at Sandia National Laboratories. And you're asking if I know what this is?
 
-[00:49:46] Unknown Speaker 5:  
+[00:49:46] James Payne:  
 Yeah. I have no idea.
 
 [00:49:49] James Payne:  
@@ -1745,7 +1745,7 @@ Yeah. Well, have a good trip.
 [01:39:27] Art Bell:  
 Oh, I plan on it. Thank you very much. I've thought about this six ways from Sunday. And why do I want to see it? Why do I want to see Russia, particularly Moscow, particularly dangerous as it is right now? And I'm not sure what my answer is. I just know I want to experience it. I want to see it for myself. And I have no good answer beyond that. I know it's dangerous. I know it's wild. And I know this is a particularly difficult political time in Russia. So why do I want to go into the middle of that? I don't know. I just do because, as they said about the mountain, it is there.
 
-[01:40:58] Unknown Speaker 6:  
+[01:40:58] Unknown Speaker 5:  
 Hillary, Hillary is at you. You will do as I say. You will take over the entire field of medicine.
 
 [01:41:07] Art Bell:  
@@ -1998,10 +1998,10 @@ I'm fully prepared to admit that the drug war is and has been an abject failure.
 
 West of the Rockies, you're on the air. Hello.
 
-[01:49:20] Unknown Speaker 7:  
+[01:49:20] Unknown Speaker 6:  
 Hello.
 
-[01:49:21] Unknown Speaker 8:  
+[01:49:21] Unknown Speaker 7:  
 Hello.
 
 [01:49:22] Art Bell:  
@@ -2162,7 +2162,7 @@ Yes.
 [01:56:18] Caller 37:  
 Okay. And something else that I was that I was wondering too. if if you look at all the major events that we had, like the earthquakes we had in Hong Kong a couple years back, here and stuff like that. every time, for some reason, every time something like that happens, there's always been sightings in the sky of a cluster of approximately ten lights. They keep showing up.
 
-[01:56:39] Unknown Speaker 9:  
+[01:56:39] Unknown Speaker 8:  
 Yeah. And
 
 [01:56:40] Caller 37:  
@@ -2753,7 +2753,7 @@ Wrong garage.
 [02:17:25] Caller 50:  
 Probably. Anyways, I'd like to say that marijuana it is addictive, because I used to be addicted to it psychologically.
 
-[02:17:34] Unknown Speaker 10:  
+[02:17:34] Unknown Speaker 9:  
 Huh.
 
 [02:17:34] Caller 50:  
@@ -2873,7 +2873,7 @@ Is that it?
 [02:20:13] Caller 51:  
 That's it.
 
-[02:20:14] Unknown Speaker 11:  
+[02:20:14] Unknown Speaker 10:  
 And
 
 [02:20:14] Art Bell:  
@@ -3489,7 +3489,7 @@ Hello, Eddie.
 [02:40:33] Caller 62 (Eddie):  
 Hi. I just wanted to say thank you for all the informative stuff that I get to listen to. Get a little nervous there, but I just wanted to mention that and hope everything gets to be okay. With the more information you turn out to give to us,
 
-[02:40:55] Unknown Speaker 12:  
+[02:40:55] Unknown Speaker 11:  
 So
 
 [02:40:55] Art Bell:  
