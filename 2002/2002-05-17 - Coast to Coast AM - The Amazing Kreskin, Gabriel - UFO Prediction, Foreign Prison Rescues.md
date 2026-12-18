@@ -77,7 +77,7 @@ Yes, you can teach. Now I'm not saying everybody, but you know the light. You kn
 You're talking about something the magnitude of the Phoenix Lights.
 
 [00:10:30] The Amazing Kreskin:  
-Yeah, and yes, and I don't, and I think it will take place. Now, they've asked me just three hours ago, been interviewed by people, reporters in Ireland and England, are saying, well, we got the map in front of us. Can you point to them, Jesus? I'm not. Forgive me, I didn't mean to put it that way, but I'm not. I don't have contact with any. Okay, just get it straight.
+Yeah, and yes, and I don't, and I think it will take place. Now, they've asked me just three hours ago, I've been interviewed by people, reporters in Ireland and England, are saying, well, we got the map in front of us. Can you point to them, Jesus? I'm not. Forgive me, I didn't mean to put it that way, but I'm not. I don't have contact with any. Okay, just get it straight.
 
 [00:10:49] Art Bell:  
 It was Nevada, right?
@@ -173,7 +173,7 @@ I've got to. You're alive. The airlines are in great trouble today.
 Yes,
 
 [00:16:48] The Amazing Kreskin:  
-I know. Flights are filled because there's not as many flights. And folks listening in, I don't care what anybody says. This is the safest time to fly. You can't go on a plane with a pair of tweezers. I'm sick and tired of news broadcasts is sensationalizing the exceptions. There's always exceptions in life. This is a wonderful. I will tell you, and I said this on CNN New Year's Day, why four airlines will go out of business, and already two have. And this well, American was brought in by TWA, and a Canadian company's already gone. Sadly enough, it's not going to be the vacationers. It's going to be the businessman who flies from Newark to Pittsburgh every day and flies home. He cannot every day go through the two hour security before the flight and the two hour coming home every day. So, like the replacement of the saddle with the car, the replacement of airlines will be video conferencing in offices. It's very sad because this is one of the great industries of our history, airline industry. But this is going to be the price.
+I know. Flights are filled because there's not as many flights. And folks listening in, I don't care what anybody says. This is the safest time to fly. You can't go on a plane with a pair of tweezers. I'm sick and tired of news broadcasts sensationalizing the exceptions. There's always exceptions in life. This is a wonderful. I will tell you, and I said this on CNN New Year's Day, why four airlines will go out of business, and already two have. And this well, American was brought in by TWA, and a Canadian company's already gone. Sadly enough, it's not going to be the vacationers. It's going to be the businessman who flies from Newark to Pittsburgh every day and flies home. He cannot every day go through the two hour security before the flight and the two hour coming home every day. So, like the replacement of the saddle with the car, the replacement of airlines will be video conferencing in offices. It's very sad because this is one of the great industries of our history, airline industry. But this is going to be the price.
 
 [00:17:45] Art Bell:  
 Yeah, I feel sorry for the airlines, Kreskin, and I feel sorry for the post office too. Yes.
