@@ -213,7 +213,7 @@ Thank you, Art.
 [00:20:46] Art Bell:  
 Right. Take care. You think President Bush really said this? Our enemies are innovative and resourceful, and so are we. They never stop thinking about new ways to harm our country and our people, and neither do we. I bet he didn't really say that. Or if he did, it certainly would be worth having a tape of. A lot of things get said during the stress of a campaign that, of course, they you know the candidates don't mean to say. They just sort of come rolling out. From the high desert in the middle of the night. I'm Art Bell, and this is Coast-
 
-[00:22:53] Ross Mitchell:  
+[00:22:53] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:35] Art Bell:  
