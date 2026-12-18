@@ -629,7 +629,7 @@ Sure.
 Okay. Not fret. Open lines coming up directly after this segment with Dr. Spencer. Just way too good an opportunity not to take advantage of. And by the way, Dr. Spencer, you have a website, don't you?
 
 [00:56:58] Roy Spencer:  
-Ah, yeah, I've got a few. I guess the two that that I enjoy the most these days, one is called `ecoenquirer.com`, which is sort of an environmental satire website. All the stories there-they're-they're faux news stories on environmental topics, and it's up to the people reading them to see whether they're true or not. I'll give you a hint: I made them all up, but people can't tell half the time which ones are made up. And then also `weatherstreet.com` is a nice forecasting site that me and another guy put together. It doesn't have all those flash and ads and stuff that bug you so much on the big weather websites. So those are the two, `ecoenquirer.com` and `weatherstreet.com`.
+Ah, yeah, I've got a few. I guess the two that that I enjoy the most these days, one is called `ecoenquirer.com`, which is sort of an environmental satire website. All the stories there-they're-they're faux news stories on environmental topics, and it's up to the people reading them to see whether they're true or not. I'll give you a hint: I made them all up, but people can't tell half the time which ones are made up. And then also `weatherstreet.com` is a nice forecasting site that me and another guy put together. It doesn't have all those flashing ads and stuff that bug you so much on the big weather websites. So those are the two, `ecoenquirer.com` and `weatherstreet.com`.
 
 [00:57:47] Art Bell:  
 `weatherstreet.com`. Well, they'll take a lot of hits now, so I hope you're ready.
@@ -701,7 +701,7 @@ Yeah, I mean, so in a sense, I guess I'm agreeing with you.
 All right. On the the culture, the climate at NASA, you know,
 
 [01:03:34] Roy Spencer:  
-The most part, NASA is a very open organization. Okay they they want to foster knowledge. They want to fund you know, the finding, the discovery of knowledge. Yes, they're probably a little more in the direction of we need to save the earth, but at the same time we need to save our jobs. So let's keep doing climate research. But for the most part, you know, they're very open, and I I never had any overt pressure when I was at NASA about what I couldn't couldn't do. About the most it went was when I would testify in Congress. They would just remind me that I'm there to give my expert testimony and what I'm expert in. Because when you testify in Congress on global warming, inevitably a congressman or a senator is going to ask you, "What would you do if you were me about policy change?" You know, because they're you know they don't know what to do, and I don't blame. I'm glad I'm not in their position and trying to decide what to do.
+The most part, NASA is a very open organization. Okay they they want to foster knowledge. They want to fund you know, the finding, the discovery of knowledge. Yes, they're probably a little more in the direction of we need to save the earth, but at the same time we need to save our jobs. So let's keep doing climate research. But for the most part, you know, they're very open, and I I never had any overt pressure when I was at NASA about what I could and couldn't do. About the most it went was when I would testify in Congress. They would just remind me that I'm there to give my expert testimony and what I'm expert in. Because when you testify in Congress on global warming, inevitably a congressman or a senator is going to ask you, "What would you do if you were me about policy change?" You know, because they're you know they don't know what to do, and I don't blame them. I'm glad I'm not in their position and trying to decide what to do.
 
 [01:04:43] Art Bell:  
 And so NASA would advise you to say, "I'm sorry, Senator, policy is not my field."
@@ -1030,7 +1030,7 @@ You've talked to Richard Hoagland, Ed Dames, people like that over the past to e
 It's not just Richard. It's not just Richard and Ed, sir, but almost every psychic, almost every intuitive, almost everybody agrees that something really, really major is coming, and it's all-it's damn near universal.
 
 [01:29:41] Caller 4 (Rick):  
-I'll answer your question you posted us quickly, then I'll pose one to you if I could. I work, live in Kennebunk, and I worked here for many years. And when I first moved to town in 1988, or a coastal town, high tide was so far back that there was still dune grass growing in certain areas on the beach, and you could go there and you know play in the dune grass.
+I'll answer your question you posed to us quickly, then I'll pose one to you if I could. I work, live in Kennebunk, and I worked here for many years. And when I first moved to town in 1988, or a coastal town, high tide was so far back that there was still dune grass growing in certain areas on the beach, and you could go there and you know play in the dune grass.
 
 [01:29:58] Art Bell:  
 Yes, sir.
@@ -2307,7 +2307,7 @@ Well, I I walked into a eighteen ninety eighteen fifty to eighteen ninety house.
 Yes, sir.
 
 [02:26:43] Caller 26:  
-And I was walking through and taking some pictures of my daughter and taking pictures of the house because it was really nice. And I when I brought them home and downloaded it on my computer, I found some pretty astonishing things, and really nice, and I'll try to send them to you guys later.
+And I was walking through and taking some pictures of my daughter and taking pictures of the house because it was really nice. And I when I brought them home and downloaded it on my computer, I found some pretty astonishing things, and they're really nice, and I'll try to send them to you guys later.
 
 [02:27:03] Art Bell:  
 One like what?
