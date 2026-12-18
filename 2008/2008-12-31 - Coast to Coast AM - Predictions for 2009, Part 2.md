@@ -3125,7 +3125,7 @@ Well, it, you know, I this, I was trying to think of a prediction for this year,
 So, fascinating, absolutely fascinating. Actually, you don't have any specific knowledge about this?
 
 [02:26:42] Caller 54 (Catherine):  
-I don't, and I don't have any details about it. And in fact, don't laugh. The closest thing I can come to is how all the people, all the young people, maybe five or six years ago, were all joining Facebook and MySpace. But I don't think it has anything to do with technology. I think it's more of a person-to-person type.
+No, I don't. I don't, and I don't have any details about it. And in fact, don't laugh. The closest thing I can come to is how all the people, all the young people, maybe five or six years ago, were all joining Facebook and MySpace. But I don't think it has anything to do with technology. I think it's more of a person-to-person type.
 
 [02:27:06] Art Bell:  
 Catherine.
