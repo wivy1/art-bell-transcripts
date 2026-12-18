@@ -664,10 +664,10 @@ This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home
 [01:01:53] Art Bell:  
 Hi, I'm Art Bell. Survey says people love it, and I think you will too. We don't do your cookie cutter style talk radio. We don't sit here and bash for hours on end. Instead, we explore interesting, intriguing, strange, even bizarre topics. I'll tell you what, it's a lot of fun. It's different, and it's right here in the middle of the night.
 
-[01:02:24] Ross Mitchell:  
+[01:02:24] Ross Mitchell (recording):  
 Art Bell interviews Dr. John Haaland, president of PEAR Incorporated, on psychokinesis. That's this weekend on Dreamland.
 
-[01:02:32] Art Bell:  
+[01:02:32] Art Bell (recording):  
 This is Art Bell. If human beings only use a small portion of our brains, what makes us think we know it all? Just because we can't prove it yet does not mean it may not be so. Dreamland.
 
 [01:03:22] Ross Mitchell (recording):  
