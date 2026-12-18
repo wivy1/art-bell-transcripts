@@ -7,7 +7,7 @@
 And they've got the eye on the shore radar, and it is awesome. My God, that's a big eye. The feeder bands are beginning to pound northeast Florida pretty hard right now, and it is moving northwest. The latest information on Hurricane Floyd is it is 125 miles now, very much closer to the Cape. 125 miles, actually east southeast of Cape Canaveral, moving northwest at 13. Pressure at 935 millibars, and thus far no weakening in the storm. I see Titusville, Daytona Beach, down to Vero Beach and Fort Pierce are feeling the feeder waves of this hurricane-it is a monster. 2.6 million people are being evacuated-the largest evacuation in U.S. history. Where's it coming ashore? Perhaps Wilmington. Their best guess right now, Wilmington, North Carolina. But that changes with just about every report. But I see them circling Wilmington right now as the most likely area. We'll see. We're talking about the storm, and we're into open lines. Anything you want to talk about is fair game. Was off of Titusville, Florida, recording 45-foot storm surges. Holy moly! Wonder if that's true. 45-foot storm. Holy smokes! And he asks, "Question: What happens to anyone caught in their cars on these jammed highways?" Well, if they've made it far enough west, hopefully, all they have to do is sit it out. But again, I would say to those of you getting ready to go, you're going to encounter jammed highways. Number one, number two, gas may be difficult. Number three, I would take whatever supplies you're able to cram in. You know, if you've got sleeping bags, camping equipment, something to eat, you know, all that sort of thing, you'd want to get that in the car if possible. If you are evacuating, if you're trying to get out of the way of this monster, we are in open lines and we will stay that way. East of the Rockies, you're on the air. Hello.
 
 [00:02:24] Caller 1 (Ryan):  
-How you doing?
+How are you doing?
 
 [00:02:25] Art Bell:  
 I'm doing.
@@ -61,10 +61,10 @@ So I thought it'd be kind of interesting if you got like tomorrow morning,
 I mean, you can watch. You can watch the crowds going to work in downtown Stockholm if you want to.
 
 [00:03:06] Caller 1 (Ryan):  
-Well, when I get home in the morning, I tell you what I'm going to do is get on the webcams and see if I can get something in Georgia or Florida.
+Well, when I get home in the morning, I'll tell you what I'm going to do is get on the webcams and see if I can get something in Georgia or Florida.
 
 [00:03:15] Art Bell:  
-Yeah, well, assuming the power is still on, you know, webcams all right, but you know, right now that CNN is waiting to see exactly where the storm is going to come in, and they're going to send their guy right to where the eye is going to go. I'm still. I asked, and I'm waiting to see if they're going to email me anybody at CNN or the Weather Channel. I would really like to know how you guys pick out who you're going to send down to stand in the eye.
+Yeah, well, assuming the power is still on, you know, a webcam's all right, but you know, right now that CNN is waiting to see exactly where the storm is going to come in, and they're going to send their guy right to where the eye is going to go. I'm still. I asked, and I'm waiting to see if they're going to email me anybody at CNN or the Weather Channel. I would really like to know how you guys pick out who you're going to send down to stand in the eye.
 
 [00:03:44] Caller 1 (Ryan):  
 Sounds like it'd be a lot of fun, you know, for me, anyways.
@@ -136,7 +136,7 @@ And how do you know?
 Well, some of them that I gave you six, eight months, a year before anybody else even brought up the subject. You gave credit to other people to your various prophets.
 
 [00:06:25] Art Bell:  
-Well, now come on, you know that I get a million predictions.
+Oh, now, come on, you know that I get a million, million predictions.
 
 [00:06:30] Caller 2:  
 So I assume that you either forgot them. You know, by that point, you had forgotten entirely that I had given you predictions.
@@ -190,13 +190,13 @@ In other words, you're an optimist.
 Yeah, I guess you could put it that way. I did.
 
 [00:08:15] Art Bell:  
-All right, thank you very much for the call. Now I'm sorry, but yes, obviously, if I have a guest on the air who's made a specific prediction, then that is memorable as well as being memorialized. If you have just sent me a letter and said I am a prophet of God or something or another, and I make the following predictions, it may slip through the cracks. I'm sorry, that is the kind of volume of mail and communication I get from all of you out there, and I try to pay as the best attention I can to it, but some of it does slip through my fingers. East of the Rockies, you're on the air. Hello.
+All right, thank you very much for the call. Now I'm sorry, but yes, obviously, if I have a guest on the air who's made a specific prediction, then that is memorable as well as being memorialized. If you have just sent me a letter and said I am a prophet of God or something or another, and I make the following predictions, it may slip through the cracks. I'm sorry, that is the kind of volume of mail and communication I get from all of you out there, and I try to pay as the best attention I can to it, but some of it does slip through my fingers. East of the Rockies, you're on the air. Tally-ho. Hello.
 
 [00:08:55] Caller 3:  
-Hello, hi.
+Hello.
 
 [00:08:56] Art Bell:  
-Turn your radio off. Turn the radio off. That's good.
+Hi. Turn your radio off. Turn the radio off. That's good.
 
 [00:09:00] Caller 3:  
 Who are we talking to?
@@ -523,7 +523,7 @@ Well, never. Never. Absolutely not.
 What kind of flying is that?
 
 [00:16:22] Caller 5:  
-Hell, what kind would you think if you were a passenger? You know, could have control of it. I'm just saying is on takeoff. It's a three minutes sterilization in the cockpit. Yes, eight minutes on the landing, and we try to do everything we can to make a safe journey for everyone. And that's all I wanted to say.
+Hell, what kind would you think if you were a passenger? You know, could have control of it. I'm just saying is on takeoff. It's a three minutes sterilization in the cockpit. Yes, eight minutes on the landing, and we try to do everything we can to make a safe journey for everyone. And that's all I wanted to say. Thank you.
 
 [00:16:44] Art Bell:  
 All right, sir. I appreciate your saying. Well, the first officer who called a while ago did burst some balloons for me. No stewardesses ever in the cockpit ever. So I guess they have to go back and get their own coffee, huh? Wonder how the coffee gets. Maybe it comes in a little chute or something. And then this sterilized business. In other words, you're not allowed to talk about anything-the wife, the kids, nothing. Just the duty at hand, which is flying. And I suppose from the flying public's point of view, these are all good things. But it does seem like it, you know, takes a lot of the romance out of the way it used to be. But on the other hand, maybe we have fewer crashes, so yes, it's all right. We're watching the hurricane with you through the night tonight, and probably tomorrow too. We will have Whitley here for a short time tomorrow night, talking about the weather.
@@ -678,43 +678,43 @@ I notice that most of your guests have got computers or websites or that sort of
 [00:25:36] Art Bell:  
 That would be so cool, wouldn't it? Let me explain to you on the air what that would take, though, and why we can't do it right now. In order to have the streaming video that, for example, I have right now that you can see and hear, it requires a very special line to be installed by the phone company. It's a frame relay. It's called a frame relay line. And in this case, it goes straight from here to Dallas, where `Broadcast.com` is, and delivers a very fast stream to `Broadcast.com`. And then, of course, I've got cameras and I've got lighting and all of that to contend with, so trying to set that up for each and every guest that we would have on the program would be logistically absolutely, completely, utterly impossible. Now, if a guest had a camera already set up, try to think about this. I don't think that we could get streaming video, but we might be able to get the webcam that I've got, so you would see a photograph of the guest if they already had a computer and the right program and a camera. But even that is kind of difficult logistically. So I don't know. East of the Rockies, you're on the air. Good morning. Hi.
 
-[00:26:56] Caller 8 (Antoinette):  
+[00:26:56] Caller 8 (Angela):  
 Hi. Calling for Art.
 
 [00:26:57] Art Bell:  
 That would be me. Turn your radio off.
 
-[00:27:01] Caller 8 (Antoinette):  
+[00:27:01] Caller 8 (Angela):  
 Okay.
 
 [00:27:02] Art Bell:  
 Well, wait while you do that.
 
-[00:27:03] Caller 8 (Antoinette):  
-My name is Antoinette. I'm calling from Cape Coral, Florida.
+[00:27:03] Caller 8 (Angela):  
+My name is Angela. I'm calling from Cape Coral, Florida.
 
 [00:27:06] Art Bell:  
 Cape Coral, Florida, huh?
 
-[00:27:08] Caller 8 (Antoinette):  
+[00:27:08] Caller 8 (Angela):  
 Yes. I was calling to say that this is a huge storm, and we are over in the west, in the Gulf of Mexico, and we are getting some rain bands and some wind. It's not a lot, but it is affecting us over here in the Gulf. And I was worried about Cape Canaveral and the space shuttles. Was wondering.
 
 [00:27:30] Art Bell:  
 They've got a skeleton crew only. Everybody else who works at the Cape took off, so they've got I don't know, maybe 100 and 125 people there. Everybody else took off, and all the Disney stuff in Florida is closed. It's amazing.
 
-[00:27:45] Caller 8 (Antoinette):  
+[00:27:45] Caller 8 (Angela):  
 I know that all of our hotels and things are booked up, and you know people.
 
 [00:27:51] Art Bell:  
 In other words, people coming from the east out toward you.
 
-[00:27:54] Caller 8 (Antoinette):  
+[00:27:54] Caller 8 (Angela):  
 Mm-hmm. Yeah, they're not finding any place to go, so I don't know. And I've heard a comparison that if you imagine Floyd as being a dime, or rather a half a dollar, and a dime as being Andrew, that sort of would give you a comparison of the storm size.
 
 [00:28:13] Art Bell:  
 God, it's a monster.
 
-[00:28:14] Caller 8 (Antoinette):  
+[00:28:14] Caller 8 (Angela):  
 So.
 
 [00:28:15] Art Bell:  
