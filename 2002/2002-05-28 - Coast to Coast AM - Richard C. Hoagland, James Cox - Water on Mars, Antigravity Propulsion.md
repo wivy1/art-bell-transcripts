@@ -113,7 +113,7 @@ Yep. Yep. Yep.
 That's really interesting.
 
 [00:03:25] Richard C. Hoagland:  
-Very very low concentration of hydrogen. Remember, we're presuming they're presuming the hydrogen is linked to water, except when they get to the equator. There's this huge splotch in the middle of the map.
+Very, very, very low concentration of hydrogen. Remember, we're presuming they're presuming the hydrogen is linked to water, except when they get to the equator. There's this huge splotch in the middle of the map.
 
 [00:03:35] Art Bell:  
 Yeah.
@@ -296,7 +296,7 @@ Hey, you're absolutely- Richard, hold on. We're at the bottom of the hour. Yeah,
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:12:36] Art Bell:  
-It sure is headline. BBC headline is Mars ice could flood planet, and I sent that off to Keith. Yeah, the sun. And there have been other articles, but I mean it's totally being underplayed. This is awesome. Take a look at the photograph. Go to my website, `artbell.com`, then go to tonight's guest inform. Look at the first image, and it's water world. That's the actual satellite imagery. The blue representing probable water to greater and lesser degrees. The top, the bottom. Oh, I don't know. Bottom fifth of the entire planet of Mars is nothing but it's water everywhere. This is a gigantic story. You don't have to wait for the politics to get excited. If you would like, I certainly am not. I find this incredibly exciting, and I don't wait for NASA to get their marching orders, I just think it's really exciting.
+It sure is. The headline, BBC headline is Mars ice could flood planet, and I sent that off to Keith. Yeah, the sun. And there have been other articles, but I mean it's totally being underplayed. This is awesome. Take a look at the photograph. Go to my website, `artbell.com`, then go to tonight's guest inform. Look at the first image, and it's water world. That's the actual satellite imagery. The blue representing probable water to greater and lesser degrees. The top, the bottom. Oh, I don't know. Bottom fifth of the entire planet of Mars is nothing but it's water everywhere. This is a gigantic story. You don't have to wait for the politics to get excited. If you would like, I certainly am not. I find this incredibly exciting, and I don't wait for NASA to get their marching orders, I just think it's really exciting.
 
 [00:13:33] Richard C. Hoagland:  
 Well, let me tell you why NASA is being very coy with this one.
@@ -341,7 +341,7 @@ So they are flatly, I think, all those people all around town, except of course 
 Yes,
 
 [00:14:21] Richard C. Hoagland:  
-They talk about this is now spurring discussion of a manned Mars mission. Of course, they could care less what George does or does not want, but the guys at NASA so want a manned Mars mission that they're downplaying this so that nobody like us will sit on the radio and speculate about this as a next announcement.
+They talk about this as now spurring discussion of a manned Mars mission. Of course, they could care less what George does or does not want, but the guys at NASA so want a manned Mars mission that they're downplaying this so that nobody like us will sit on the radio and speculate about this as a next announcement.
 
 [00:14:38] Art Bell:  
 Well, they knew we would.
@@ -509,10 +509,10 @@ And knocked down all the skyscrapers. The foundations would all accumulate the s
 Right.
 
 [00:20:50] Richard C. Hoagland:  
-Then, as the erosion progressed, as you had wind and waves and rain and you know normal Earth atmosphere, you would get erosion, and eventually those foundations would peak up above the surface because the waters would be flowing out to sea, carrying the sediment.
+Then, as the erosion progressed, as you had wind and waves and rain and you know normal Earth's atmosphere, you would get erosion, and eventually those foundations would peak up above the surface because the waters would be flowing out to sea, carrying the sediment.
 
 [00:21:04] Art Bell:  
-And you believe that's what we're seeing here.
+And you believe that's what we're seeing here?
 
 [00:21:06] Richard C. Hoagland:  
 That's we think what we're seeing, which of course makes so achingly appropriate the announcement tonight that Mars was a huge amount of water, a water planet as you just called it, because without all that water, this scenario would not work. Now, this scenario is the only one that makes sense. And when Roger Gibbs, who was the Odyssey project manager, gave his recent two-night lectures at JPL and Pasadena City College a couple weeks ago in LA in Pasadena, he showed this photograph and he admitted in front of both audiences that they haven't a clue as to what this really means. He couldn't understand why the dust is on top while the spaces between these so-called mesas are clear of dust where you'd expect it to accumulate, but if in fact these are the foundations of incredible massive architecture, and you get erosion by wind of the drying muds over millennia,
