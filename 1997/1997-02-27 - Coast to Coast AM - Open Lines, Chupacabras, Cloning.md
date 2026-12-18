@@ -1260,7 +1260,7 @@ And that sheriff said the worst thing they can do to these people, they might be
 [01:31:40] Art Bell:  
 Well, I said it earlier, and I really mean it. I'd be in jail, or I'd be up for murder, because if I caught somebody doing something like that, I'd probably-and I know it's irrational-but I'd probably on the spot take their life and go to jail, and then be charged with murder. I, the sick, sick, sick, sick. Those are really sick people, and I think they ought not be walking around. And if it was me they met up with when they were doing one of these deeds, they wouldn't be walking around anymore. All right, we're going to break here at the top of the hour, and welcome back and do more of whatever it is you want to do, it's called open lines. This is the American CBC network.
 
-[01:32:38] Unknown Speaker 1:  
+[01:32:38] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:33:54] Ross Mitchell (recording):  
@@ -3393,7 +3393,7 @@ Love you.
 [02:56:45] Art Bell:  
 See you later. That'll do it. At least for this hour, and for some of you altogether. So if you've got to go, goodbye. For the rest of you, we'll be back shortly from the High Desert. This is CBC.
 
-[02:56:59] Unknown Speaker 5:  
+[02:56:59] Unknown Speaker 5 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:58:29] Ross Mitchell (recording):  
