@@ -2001,7 +2001,7 @@ I do. I have a camper trailer that I'd like to use some of your systems on when 
 Yeah, see that gets your attention.
 
 [02:22:25] Caller 14 (Linda):  
-It's got my attention because I can't afford both houses and help him out with the electric bills because I'm a widow, and I just I've got so many questions. I don't even.
+It's got my attention because I can't afford both houses and help him out with the electric bills because I'm a widow, and I just I've got so many questions. I don't even know what to do with that.
 
 [02:22:35] Art Bell:  
 Okay, well even all right. Well, get a copy of the program is what I would recommend to you first. Now, with respect to the camping question, that's a pretty good one, Richard. What can people with little campers and that kind of thing do?
