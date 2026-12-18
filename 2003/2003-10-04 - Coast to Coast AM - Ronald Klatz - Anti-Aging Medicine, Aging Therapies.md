@@ -623,7 +623,7 @@ Sure, sure, but I mean, what? right. Well, hold on. We'll we'll get back to this
 [01:04:04] Ross Mitchell (recording):  
 Subscribe to After Dark. Call toll free 1-888-727-5505.
 
-[01:04:13] Unknown Speaker 1:  
+[01:04:13] Unknown Speaker 1 (recording):  
 Electricity so fine. Look and dry your eyes.
 
 [01:05:12] Ross Mitchell (recording):  
