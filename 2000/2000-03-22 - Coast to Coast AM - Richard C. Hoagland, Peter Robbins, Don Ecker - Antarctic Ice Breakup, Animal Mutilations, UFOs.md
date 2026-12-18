@@ -196,7 +196,7 @@ I know. I don't. I don't have the answer for that. Hold on, Richard. We'll be ri
 [00:14:03] KSTP Announcer:  
 You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 
-[00:14:59] Ross Mitchell:  
+[00:14:59] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:16:15] Art Bell:  
