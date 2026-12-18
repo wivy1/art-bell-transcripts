@@ -1193,7 +1193,7 @@ All right.
 All right. Fine. And if you get a feedback that it was really valuable, maybe we'll do it again. Did you like it?
 
 [01:24:41] Art Bell:  
-Yeah. Yeah, I told you we just let you say what you wanted, you said what you wanted, didn't you?
+Yeah. Yeah, I told you we'd just let you say what you wanted, and you said what you wanted, didn't you?
 
 [01:24:47] Patch Adams:  
 I did. Thank you.
