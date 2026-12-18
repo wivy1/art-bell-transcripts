@@ -1931,7 +1931,7 @@ But that's a fascinating, fascinating study.
 Well, I guess my question is this: Are you suggesting that manipulation of events ultimately is not really possible?
 
 [02:35:33] David Wilcock:  
-It is, and it isn't, and I'll explain why. I have to answer that question wishy-washy like that.
+It is, and it isn't. And I'll explain why I have to answer that question wishy-washy like that.
 
 [02:35:40] Art Bell:  
 Well, I don't know if I can. You can answer it that way if you want. I don't know if I can accept it. What I'm ultimately wanting to ask here is, you're talking about a time of global shift that's getting very close. If we wanted to change the outcome of that shift, time travel and manipulation might be one way of doing it. If, on the other hand, time is a rubbery sort of resilient thing that is not going to really, in the long run, allow change, then I give up on my question.
