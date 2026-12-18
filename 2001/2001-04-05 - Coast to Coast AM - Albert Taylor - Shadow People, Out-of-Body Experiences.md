@@ -264,7 +264,7 @@ Well, even when I had mine, it still scared the you-know-what out of me.
 Although, at least he had been to ground school.
 
 [00:18:37] Art Bell:  
-You know, I'm sorry, Albert, but you know what, I had done an interview with you, and when it happened to me, it didn't help me a bit. No, it didn't help me a bit. I'm serious. I mean, when it happened in Paris, and I'll tell briefly. Here it is again. My wife and I were on vacation in Paris. I was out of my normal routine. When I eat, when I sleep, time zones, blah blah blah. On vacation in Paris, and I all of a sudden lying in bed, boom! I was above the city of Paris. I could actually look down on the city of Paris. In fact, I did in my peripheral vision, as it were. But that was not the center of what was happening to me. What was happening to me was an ecstasy that is indescribable.
+You know, I'm sorry, Albert, but you know what, I had done an interview with you, and when it happened to me, it didn't help me a bit. No, it didn't help me a bit. I'm serious. I mean, when it happened in Paris, and I'll tell briefly. Here it is again. My wife and I were on vacation in Paris. I was out of my normal routine: when I eat, when I sleep, time zones, blah blah blah. On vacation in Paris, and I, all of a sudden, lying in bed, boom! I was above the city of Paris. I could actually look down on the city of Paris. In fact, I did in my peripheral vision, as it were. But that was not the center of what was happening to me. What was happening to me was an ecstasy that is indescribable.
 
 [00:19:25] Albert Taylor:  
 Right.
@@ -276,7 +276,7 @@ It really, really it is, and-
 Extremely memorable.
 
 [00:19:28] Art Bell:  
-And oh, indelibly imprinted on my memory, and then, boom, like that. I was back in my body, waking up my wife, annoying her, telling her what had just happened to me. I was so you know I had adrenaline going like crazy, but I was so surprised and shocked by it that I instantly went back to my body. There is no question; I was out of my body, but I didn't know it was coming on. I didn't wish for it. I didn't try for it. I didn't know how to control it. In fact, none of that went through my mind. I just freaked out, and I was back in my body that fast. And that's been the extent of my travels.
+And oh, indelibly imprinted on my memory, and then, boom, like that. I was back in my body, waking up my wife, annoying her, telling her what had just happened to me. I was so- you know, I had adrenaline going like crazy, but I was so surprised and shocked by it that I instantly went back to my body. There is no question I was out of my body, but I didn't know it was coming on. I didn't wish for it. I didn't try for it. I didn't know how to control it. In fact, none of that went through my mind. I just freaked out, and I was back in my body that fast. And that's been the extent of my travels.
 
 [00:20:04] Albert Taylor:  
 Well, you remember the way my book begins? Is- it's- all it is is a diary of me having these experiences, which went from the age five, age five, I would have them once a week, and then suddenly, for whatever reason, at age 35, they increased from once a week to several times a week, and then several times a night.
