@@ -29,7 +29,7 @@ And it's late.
 Yeah, it's after four o'clock in the morning in Fort Lauderdale. Would you fill us in, please, first on your background? You have a doctorate in what?
 
 [00:03:00] Lee Shargel:  
-I have a doctorate in material science and also in robotics. That's primarily what I worked in. I worked for NASA and the Department of Defense for over twenty years until I left to become a full-time author and lecturer. And when I formed the Galactic Observer Foundation, as the more or less frontman scientists for a group of other scientists that are still employed by those various agencies.
+I have a doctorate in materials science and also in robotics. That's primarily what I worked in. I worked for NASA and the Department of Defense for over twenty years until I left to become a full-time author and lecturer. And when I formed the Galactic Observer Foundation, as the more or less frontman scientists for a group of other scientists that are still employed by those various agencies.
 
 [00:03:30] Art Bell:  
 And where where are your doctorates from?
@@ -364,13 +364,13 @@ Interestingly, the the Ku band is exactly where the satellite dish outside my ho
 Well, you might just get another signal. Only problem is, all you're going to hear is just a bunch of beeps and squeal.
 
 [00:18:15] Art Bell:  
-All right, look. You have to be able to translate it. I want you to be able to take some calls, some questions from the audience. You willing to do that?
+All right, look. You have to be able to translate it. I want you to be able to take some calls, some questions from the audience. Are you willing to do that?
 
 [00:18:22] Lee Shargel:  
 Yes, I am. But I also wanted to mention that this information is all contained in my book.
 
 [00:18:28] Art Bell:  
-All right, we'll get to your book after the break here and tell people how to get hold of it. Stand by, Lee Shargel, Doctor is my guest, and he'll be back in a moment. I don't know. What do you make out of all this, folks? How many sources do you have to hear from, bringing roughly the same message? Before you begin to wonder, well, gee, could it possibly be true? I'm Art Bell, and this is C2C.
+All right, we'll get to your book after the break here and tell people how to get a hold of it. Stand by, Lee Shargel, Doctor is my guest, and he'll be back in a moment. I don't know. What do you make out of all this, folks? How many sources do you have to hear from, bringing roughly the same message? Before you begin to wonder, well, gee, could it possibly be true? I'm Art Bell, and this is C2C.
 
 [00:19:28] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
@@ -436,7 +436,7 @@ Hi. Hi, Doctor. I would like to know from the descriptions we've had up to this 
 You're going to have to speak up, hon. It's kind of hard to hear you. Just go ahead and ask your question.
 
 [00:26:05] Caller 1:  
-Oh yes, I'd like to know if this what do you call anomaly or the twin or the
+Oh yes, I'd like to know if this, what do you call it, anomaly or the twin or the
 
 [00:26:12] Art Bell:  
 Companion or anomaly, whatever.
@@ -487,7 +487,7 @@ Good morning, Art Carl in Minneapolis.
 Hi, Carl.
 
 [00:27:46] Caller 3 (Carl):  
-I first like to thank you. You do a great service, and I just like to thank you. Thank you, sir. As far as the anomaly, do you think it could be like a rudder? I understand that. I know that the lady asked that, but you know, it could be, or maybe riding along with the coattails of the thing, like as you said, with the ripple effect of the gravity going through space. It could be coming with the comet, and that's why it's coming.
+I first like to thank you. You do a great service, and I'd just like to thank you. Thank you, sir. As far as the anomaly, do you think it could be like a rudder? I understand that. I know that the lady asked you that, but you know, it could be, or maybe riding along with the coattails of the thing, like as you said, with the ripple effect of the gravity going through space. It could be coming with the comet, and that's why it's coming.
 
 [00:28:11] Lee Shargel:  
 No, this is definitely an object that has been built by an intelligence.
@@ -649,7 +649,7 @@ Well, in a way, it is very good analogy on a mission of protection, right, Docto
 Absolutely.
 
 [00:35:11] Art Bell:  
-I guess I can only say to my audience, look, would you do if you were in my position, getting all this information, all these different sources? Would you not report on it? Would you keep it under your hat? East of the Rockies, you're on the air with Doctor Shargel. Hi.
+I guess I can only say to my audience, look, what would you do if you were in my position, getting all this information, all these different sources? Would you not report on it? Would you keep it under your hat? East of the Rockies, you're on the air with Doctor Shargel. Hi.
 
 [00:35:25] Caller 7 (Will):  
 Hi, I'm calling from Duluth, Minnesota, listening to W.
