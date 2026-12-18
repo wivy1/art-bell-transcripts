@@ -168,7 +168,7 @@ Well, Carl Sagan, who in in a former life was was a friend of mine. I mean, we d
 I can't see that.
 
 [00:14:32] Richard C. Hoagland:  
-They kept trying to call him over to look at the pictures. Sagan tried to get Friedman to look at the pictures, and and Friedman refused. At the end of this rather remarkable session on Capitol Hill, which had been occasioned by Senator Spartacus Matsunaga from Hawaii calling a congressional hearing on the concept of a joint U.S.-Soviet manned expedition to Mars. Remember, this was before the Cold War was ended, and Sagan was championing to everybody's stunned amazement, a joint U.S.-Soviet manned mission as a way of bringing East and West together and creating a geopolitical, you know, cooperative cooperative venture that would surmount the the Cold War and and perhaps serve to diffuse the threat of a World War Three nuclear war. During during the height of this this hearing, he was looking at these Cydonian images, and the most amazing thing, which I report in in monuments in my book on this, which has been attested to recently again by Dr. Webb, is that is that Sagan called Webb to one side as the political representative of the administration of the Reagan administration, and he said that under no circumstances at that time would he ever admit that that meeting had ever taken place, that he had ever intensively looked at the Cydonia photography or found any of it interesting. So that was a situation that obtained circa 1984-85, when Billy Cox, who was the reporter for Florida Today, who Ed Mitchell a few weeks ago asked to be interviewed by, as I'm sure you will come up on the show tomorrow night, when Billy Cox got on the story in the late 80s, 88 or 89, and called Sagan on this issue because I'd mentioned it in *Monuments*. Sagan absolutely categorically denied that the meeting had ever taken place or he'd ever taken Webb aside and claimed he would deny the meeting had ever taken place. Webb, when Cox reached him for comment, said Dr. Sagan is mistaken. The meeting did take place. He did say the things he said, and I will stand by my statement that Hoagland is correct. He claimed that he would deny that that meeting ever took place. That he ever had actually examined those photographs, and in fact he did. So now we have last Thursday afternoon, Thursday morning, I guess, a week ago, we have Carl Sagan plugging his latest book, which is called "The Demon-Haunted World: Science as a Candle in the Dark."
+They kept trying to call him over to look at the pictures. Sagan tried to get Friedman to look at the pictures, and and Friedman refused. At the end of this rather remarkable session on Capitol Hill, which had been occasioned by Senator Spartacus Matsunaga from Hawaii calling a congressional hearing on the concept of a joint U.S.-Soviet manned expedition to Mars. Remember, this was before the Cold War was ended, and Sagan was championing to everybody's stunned amazement, a joint U.S.-Soviet manned mission as a way of bringing East and West together and creating a geopolitical, you know, cooperative cooperative venture that would surmount the the Cold War and and perhaps serve to diffuse the threat of a World War Three nuclear war. During during the height of this this hearing, he was looking at these Cydonian images, and the most amazing thing, which I report in in monuments in my book on this, which has been attested to recently again by Dr. Webb, is that is that Sagan called Webb to one side as the political representative of the administration of the Reagan administration, and he said that under no circumstances at that time would he ever admit that that meeting had ever taken place, that he had ever intensively looked at the Cydonia photography or found any of it interesting. So that was a situation that obtained circa 1984-85, when Billy Cox, who was the reporter for Florida Today, who Ed Mitchell a few weeks ago asked to be interviewed by, as I'm sure you will come up on the show tomorrow night, when Billy Cox got on the story in the late 80s, 88 or 89, and called Sagan on this issue because I'd mentioned it in *Monuments*. Sagan absolutely categorically denied that the meeting had ever taken place or he'd ever taken Webb aside and claimed he would deny the meeting had ever taken place. Webb, when Cox reached him for comment, said Dr. Sagan is mistaken. The meeting did take place. He did say the things he said, and I will stand by my statement that Hoagland is correct. He claimed that he would deny that that meeting ever took place. That he ever had actually examined those photographs, and in fact he did. So now we have last Thursday afternoon, or Thursday morning, I guess, a week ago, we have Carl Sagan plugging his latest book, which is called "The Demon-Haunted World: Science as a Candle in the Dark."
 
 [00:17:08] Art Bell:  
 Yes,
@@ -286,7 +286,7 @@ No, well, it's up for explanation though, because a lot of people are frankly no
 [00:32:06] Richard C. Hoagland:  
 Now that's a different a different tale because you're right. A lot of people don't know what they're seeing. The reason a lot of people don't know what they're seeing is because a lot of people don't know what they're seeing about everything. We have bequeathed our birthright, our our destiny, to experts in most areas of human activities. We do not make our own decisions. We wait for someone to tell us what reality is. One of the interesting process problems of this investigation has been we're laying information out before people who do not have even a modicum of expertise to know how to look at pictures and make decisions. They have to go through a learning experience.
 
-And what I've seen, which is on the beneficial side, is a lot of people because they care, they want to know the answer. They're doing their homework to learn what pixels are, to learn what gamma curves are, to learn what contrast enhancements are what high pass filters are. You know the reason that we we have the gallery opening here in New York and the photographs are still up is that I wanted to show two photographers, professional photographers. Remember our conversation tonight about how half of New York is made up of photographers.
+And what I've seen, which is on the beneficial side, is a lot of people because they care, they want to know the answer. They're doing their homework to learn what pixels are, to learn what gamma curves are, to learn what contrast enhancements are what high pass filters are. You know the reason that we we have the gallery opening here in New York and the photographs are still up is that I wanted to show to photographers, professional photographers. Remember our conversation tonight about how half of New York is made up of photographers.
 
 [00:33:15] Art Bell:  
 Sure.
@@ -612,7 +612,7 @@ Anyway, I don't think I'm going to tell you after that.
 Fine.
 
 [00:53:00] Richard C. Hoagland:  
-Anyway, I'm old enough to have been Walter Cronkite's science advisor. Think about that. Anyway, so we were talking back and forth, and and we have reached an agreement where Myron and Keith will operate and maintain Enterprise Mission website, and it is officially launched tonight.
+Anyway, I'm old enough to have been Walter Cronkite's science advisor. Think about that. Anyway, so we were talking back and forth, and and we have reached an agreement where Myron and Keith will operate and maintain the Enterprise Mission website. And it is officially launched tonight.
 
 [00:53:22] Art Bell:  
 Tonight
@@ -783,7 +783,7 @@ That's right. Now, what happens in school is that instead of continuing this abs
 Right.
 
 [01:02:53] Richard C. Hoagland:  
-That biology on Earth creates parallel vertical structures that are, you know, either growing in forests or are phone poles, which were far as once removed. All right. In other words, when people ask me why isn't it clear, why isn't it sharp, why doesn't it look like McDonald's, it's because they don't understand how to look at the way light falls on something. They don't understand basic geometry. They don't understand about gravity. They don't understand about a vacuum. That there should be nothing sticking up above that horizon, absolutely nothing. And that when people claim, as the Washington Post claimed, that we're you know showing people scratches, that is to absolutely insult the intelligence of the eight other scientists who were on that panel, as if anybody in their right mind would stand up in front of the world and willingly be laughed at for something that any five-year-old kid before other factors set in, can use simple reasoning to realize that you don't see things standing above an airless horizon on a planet where there's nothing, unless somebody built something and it's a physical structure that's very, very ancient and very old.
+That biology on Earth creates parallel vertical structures that are, you know, either growing in forests or are phone poles, which are forests once removed. All right. In other words, when people ask me why isn't it clear, why isn't it sharp, why doesn't it look like McDonald's, it's because they don't understand how to look at the way light falls on something. They don't understand basic geometry. They don't understand about gravity. They don't understand about a vacuum. That there should be nothing sticking up above that horizon, absolutely nothing. And that when people claim, as the Washington Post claimed, that we're you know showing people scratches, that is to absolutely insult the intelligence of the eight other scientists who were on that panel, as if anybody in their right mind would stand up in front of the world and willingly be laughed at for something that any five-year-old kid before other factors set in, can use simple reasoning to realize that you don't see things standing above an airless horizon on a planet where there's nothing, unless somebody built something and it's a physical structure that's very, very ancient and very old.
 
 [01:03:59] Art Bell:  
 All right. Try this one out. “Art, the face and the pyramids in the Cydonia region of Mars have obvious terrestrial analogs. In other words, the Sphinx and the pyramids at the Giza plateau, which are strongly suggestive of a possible ancient connection between Earth and Mars. Could you please ask Richard if he has uncovered anything on the Moon indicative of a similar possible connection with Earth?”
@@ -831,7 +831,7 @@ Yes. That's how big this is. That's how stunning this is. That's why NASA blinke
 You need to correct. You need to correct that on your web page.
 
 [01:05:48] Richard C. Hoagland:  
-Well, I didn't put it on our web page, but we will. We will make all the correction. Dannion Brinkley on your show claimed it was Neil Armstrong.
+Well, I didn't put it on our web page, but we will. We will make all the corrections. Dannion Brinkley on your show claimed it was Neil Armstrong.
 
 [01:05:54] Art Bell:  
 That's right. He had that wrong.
@@ -1427,7 +1427,7 @@ And
 Mr.
 
 [01:37:49] Richard C. Hoagland:  
-It was a week ago to this morning. All right, it was last Thursday morning.
+It was a week ago this morning. All right, it was last Thursday morning.
 
 [01:37:53] Caller 3 (Aaron):  
 Correct.
@@ -2122,7 +2122,7 @@ The state of Florida, northern Florida.
 All right.
 
 [02:23:03] Caller 5:  
-Yeah, accolades and tremendous thanks to the excuse me, both of you for putting together such a tremendous, well, array of knowledge, shall we say, to make a quick quote of the Bible. Matter of fact, I can't hear you right now, only on the phone. The local affiliate is went to some other morning show program. Yeah, and it oh, the frustration! My gosh, I should have got the put together a short way some time ago. There's everyone of your new listeners is that one that's been sort of studying the sciences for well.
+Yeah, accolades and tremendous thanks to the excuse me, both of you for putting together such a tremendous, well, array of knowledge, shall we say, to make a quick quote of the Bible. Matter of fact, I can't hear you right now, only on the phone. The local affiliate is went to some other morning show program. Yeah, and it's, oh, what a frustration! My gosh, I should have got the put together a short way some time ago. There's everyone of your new listeners is that one that's been sort of studying the sciences for well.
 
 [02:23:42] Richard C. Hoagland:  
 Well, art just needs more affiliates.
