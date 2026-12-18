@@ -356,7 +356,7 @@ We have to almost reduce everything to science to begin to even get a grasp on i
 I think so, and we're getting I'm getting to why I think it's highly likely. But the Indians also said that they believe that these creatures had the power to make themselves invisible to a human observer, and John Green, and you can go back and check the some of the original Bigfoot research that came out in the '60s, and some of the classic Bigfoot books, and a number of the different research teams reported being in Bigfoot country, actually hearing them, and in some cases, actually hearing them walking around in their vicinity and not able not being able to see them.
 
 [00:29:47] Art Bell:  
-See now, to me, that would be different than being in another dimension. If it was just invisibility or somebody walking out, you could think they're going to another dimension. Obviously, to us, they are suddenly invisible. But you're suggesting.
+See now, to me, that would be different than being in another dimension. If it was just invisibility or somebody winking out, you could think they're going to another dimension. Obviously, to us, they are suddenly invisible. But you're suggesting.
 
 [00:30:01] Rob Riggs:  
 Well, they may have.
@@ -929,7 +929,7 @@ Well, yes,
 This is like a different culture, not only different culture, a completely different worldview, but that we as human beings also have latent within us the very powers that these creatures have.
 
 [01:00:14] Art Bell:  
-That may well be, but by thousands of years we have lost touch with how.
+That may well be, but by thousands of years we have lost touch with how to be.
 
 [01:00:19] Rob Riggs:  
 We have lost touch with it. Yes.
@@ -962,7 +962,7 @@ And you know if you've ever read you know like John Michell and John Keel a numb
 Yes.
 
 [01:01:26] Rob Riggs:  
-Wrote a very famous book called *The Dragon and the Disc*. Apparently, one of the functions of these lines was to connect power points and to facilitate the flow of energy on these lines that they call the serpent power and so on.
+Wrote a very famous book called *The Dragon and the Disc*. Apparently, one of the functions of these lines was to connect power points and to facilitate the flow of energy on these lines that they called the serpent power and so on.
 
 [01:01:45] Art Bell:  
 There's an interesting thought.
@@ -1277,7 +1277,7 @@ Well, that's a good question. Huh.
 Yes, it is.
 
 [01:20:46] Rob Riggs:  
-Yes, I guess I'd have to. I just have to let that situation arise.
+Yes, I guess I'd have to. I'd just have to let that situation arise.
 
 [01:20:53] Art Bell:  
 Is it something that you've discussed with Linda?
