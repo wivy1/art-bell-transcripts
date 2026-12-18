@@ -500,7 +500,7 @@ Yes, I'm a cop in the Air Force.
 Uh huh. Were you going to follow that career when you get out?
 
 [00:41:47] Caller 5 (Chris):  
-I don't know. I got a tantalizing job offer with a telecommunications company, and think I might pursue that. The pay is a little better. That and getting shot isn't an option there.
+I don't know. I got a tantalizing job offer with a telecommunications company, and I think I might pursue that. The pay is a little better. That and getting shot isn't an option there.
 
 [00:41:59] Art Bell:  
 Getting probably won't get shot that way. Yeah, I can hear the radio going in the background, which I just covered up. Well, listen, it's great to have you on board. I too was, I was Air Force, and the time. How happy are you in the military right now?
