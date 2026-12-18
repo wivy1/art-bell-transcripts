@@ -2654,7 +2654,7 @@ Enough certainly to support a manned base on Mars. No question about that. All r
 Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:01:45] Art Bell:  
-Learning a little bit more about Mars. You know, you really want to take a look at the photograph that Richard has up there. The last one, real photograph of Mars as it is today. I think you'd be very surprised to see the blue, the atmosphere. Looks like our blue sky. It's a real photograph, recent photograph taken of Mars. It's really cool. A lot of blue up there, more blue than anybody would have expected. All right, once again back to Richard C. Hoagland in New Mexico, and Richard, I think you've made a pretty convincing case that the water is under those two areas. What I guess I want to know is, what does that really mean for us? Does that mean that a manned base on Mars is feasible?
+Learning a little bit more about Mars. You know, you really want to take a look at the photograph that Richard has up there. The last one. Real photograph of Mars as it is today. I think you'd be very surprised to see the blue, the atmosphere. Looks like our blue sky. It's a real photograph, recent photograph taken of Mars. It's really cool. A lot of blue up there. More blue than anybody would have expected. All right, once again back to Richard C. Hoagland in New Mexico, and Richard, I think you've made a pretty convincing case that the water is under those two areas. What I guess I want to know is, what does that really mean for us? Does that mean that a manned base on Mars is feasible?
 
 [02:02:34] Richard C. Hoagland:  
 Oh, trivial, trivial. Because if there's that much water, we're talking a lot of water, residual water.
@@ -2669,13 +2669,13 @@ Then everything that Robert Zubrin and the others that want to go Mars Direct an
 Yes.
 
 [02:03:05] Richard C. Hoagland:  
-Ah, the better this gets, and for those people who can't download on PDF files, I've been getting a few faxes like, "What the hell do you mean putting the PDF up there?" We're doing that because that's what we're submitting to the journals.
+Ah, the better this gets, and for those people who can't download PDF files, I've been getting a few faxes like, "What the hell do you mean putting that PDF up there?" We're doing that because that's what we're submitting to the journals.
 
 [02:03:17] Art Bell:  
 Right.
 
 [02:03:18] Richard C. Hoagland:  
-Tomorrow, next day, sometime we will have an HTML version on the web, web friendly for all the WebTV.
+Tomorrow, next day, sometime, we will have an HTML version on the web, web-friendly for all the WebTV.
 
 [02:03:24] Art Bell:  
 So they can just read it directly.
@@ -2687,13 +2687,13 @@ So they can read it direct. Sure.
 Okay.
 
 [02:03:27] Richard C. Hoagland:  
-The reason this is such a powerful model and so amazing, and I want everybody in the planetary community out there, all the anomalous, all the people following the Cydonia, you know, up and down, back and forth, to basically think about this because if we are right, this is not only the keys to the kingdom of putting man, on and women on Mars now, cheap, cheap, cheap, cheap, George, are you listening? But it's the key to solving what happened to Mars in the past and whether there was anybody home, and that's the thing I'm so excited about because this now allows me in Heritage to lay out to preview tonight, but to lay out in detail the past history of Mars and what happened there to parallel what happened here.
+The reason this is such a powerful model and so amazing, and I want everybody in the planetary community out there, all the anomalous, all the people following the Cydonia, you know, up and down, back and forth, to basically think about this because if we are right, this is not only the keys to the kingdom of putting man on... and women on Mars now, cheap, cheap, cheap, cheap. George, are you listening? But it's the key to solving what happened to Mars in the past and whether there was anybody home, and that's the thing I'm so excited about because this now allows me in Heritage to lay out to preview tonight, but to lay out in detail the past history of Mars and what happened there that paralleled what happened here.
 
 [02:04:12] Art Bell:  
 Why do you think Arthur C. Clarke is suggesting there may be now large life still on Mars?
 
 [02:04:18] Richard C. Hoagland:  
-Falls out of the model. Get this, okay? If Tom is right, and you know how Tom Van Flandern created the idea of a possible other set of planets out there, Mars's satellite.
+It falls out of the model. Get this, okay? If Tom is right, and you know how Tom Van Flandern created the idea of a possible other set of planets out there, Mars's satellite.
 
 [02:04:31] Art Bell:  
 Yes.
