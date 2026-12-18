@@ -134,7 +134,7 @@ Good evening, Art. How are you doing?
 Just fine, sir.
 
 [00:18:58] Caller 3 (Bill):  
-My name is Bill. I'm in Payson, Arizona, and we used to call you when we lived up in Reno, my wife and I, a little six months ago. And I wanted to tell you, down here in Payson, they have a fan club. It's called the Art Bell Discussion Group. It meets once a month from two to four at the public library.
+My name is Bill. I'm in Payson, Arizona, and we used to call you when we lived up in Reno, my wife and I, about six months ago. And I wanted to tell you, down here in Payson, they have a fan club. It's called the Art Bell Discussion Group. It meets once a month from two to four at the public library.
 
 [00:19:17] Art Bell:  
 And what pray tell do you talk about?
@@ -541,7 +541,7 @@ You know you talk so much about homosexuality, J.C., that frankly I wonder a lit
 Well, how dare you? You are insinuating all forms of insultation, Mr. Bell.
 
 [00:38:48] Art Bell:  
-No, it just seems to me. I mean, your calls are just packed full of this.
+No, it just seems to me. I mean, your calls are just absolutely packed full of this.
 
 [00:38:51] Caller 8 (J.C. Webster III):  
 Excuse me.
