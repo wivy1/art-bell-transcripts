@@ -314,7 +314,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 To Kevin Ryerson, who is one of our nation's great intuitives, and you may remember Kevin from Shirley MacLaine days. You know, Kevin, what is Shirley doing these days?
 
 [00:41:56] Kevin Ryerson:  
-Well, actually, she's doing quite a bit. I was just with her on her birthday, and a couple of days ago, she is just finishing up a film about a young boy who, against all odds and belief in angels, and in it he goes through a great deal of what I think is very relevant to the issues that we're looking at in our schools now. If you will, he has like an inner emotional courage and a spiritual belief in the intervention of angels that leads him to, in his world, the equivalent of sort of like a personal triumph, per se. She's been working on that, and now in post-production, she is looking for her next project at this very moment in time, and she is continuing on with exploring who Shirley is as a human being.
+Well, actually, she's doing quite a bit. I was just with her on her birthday, and a couple of days ago, she is just finishing up a film. It's about a young boy who, against all odds and belief in angels, and in it he goes through a great deal of what I think is very relevant to the issues that we're looking at in our schools now. If you will, he has like an inner emotional courage and a spiritual belief in the intervention of angels that leads him to, in his world, the equivalent of sort of like a personal triumph, per se. She's been working on that. It's now in post-production. She is looking for her next project at this very moment in time, and she is continuing on with exploring who Shirley is as a human being.
 
 [00:42:54] Art Bell:  
 Good, as I think I mentioned to you the last time I had you on, it would really be fun to have her on one of these days. We share a lot of, I think, common beliefs.
@@ -437,7 +437,7 @@ Well, I've done meditations in the middle of some of those crop circles, and it'
 That's true.
 
 [01:01:59] Kevin Ryerson:  
-And have you ever seen, you know, frost on a cold window, and the static electricity forms the pattern? I have a tendency to note the pattern of the crop circles form around sites like, say, Stonehenge, for instance, and it's my belief that when there is increased extraterrestrial activities, there's these extra sightings that occur. There's almost energy that is released from almost what you might consider acupuncture points on the planet, and then as that goes out into the wheat field, it forms these highly complicated geometrical patterns. Now, I also believe that there's some extraterrestrial phenomena because when they start putting some of these patterns together, they make very interesting either chemical compositions or patterns upon which certain elements are based, et cetera, et cetera. So there could actually be a language that is emerging as we collect the crop circles, and there could be a you know a message in it, you know whether it's just a cosmic sort of “Eat at Joe's,” who knows? But I think the tsunami is a way of focusing our consciousness once again, you know, on the idea of a consciousness that is just greater than what our society is produced at this point in time, and that it raises consciousness to look into these kinds of issues.
+And have you ever seen, you know, frost on a cold window, and the static electricity forms the pattern? I have a tendency to note the pattern of the crop circles form around sites like, say, Stonehenge, for instance, and it's my belief that when there is increased extraterrestrial activities, there's these extra sightings that occur. There's almost energy that is released from almost what you might consider acupuncture points on the planet, and then as that goes out into the wheat field, it forms these highly complicated geometrical patterns. Now, I also believe that there's some extraterrestrial phenomena because when they start putting some of these patterns together, they make very interesting either chemical compositions or patterns upon which certain elements are based, et cetera, et cetera. So there could actually be a language that is emerging as we collect the crop circles, and there could be a you know a message in it, you know whether it's just a cosmic sort of “Eat at Joe's,” who knows? But I think the phenomena is a way of focusing our consciousness once again, you know, on the idea of a consciousness that is just greater than what our society has produced at this point in time, and that it raises consciousness to look into these kinds of issues.
 
 [01:03:23] Art Bell:  
 So in other words, you lean toward there really is something to it.
@@ -791,7 +791,7 @@ Yes.
 Now, Kevin, have you ever heard of a guy named Tim LaHaye?
 
 [01:14:16] Kevin Ryerson:  
-Tim LaHaye? Boy, you might have him there. I'm not certain.
+Tim LaHaye? Boy, you might have me there. I'm not certain.
 
 [01:14:19] Caller 4:  
 When I was going to church, there's this guy named Tim LaHaye, and he came up with something called the four temperament types. In the church, the conservative church, it stretches back to Jung with the melancholy type. The-
@@ -1046,7 +1046,7 @@ Hello.
 I heard somebody say once, the universe created us, so it can become aware of itself.
 
 [01:35:35] Kevin Ryerson:  
-You know, I like that. It's called the anthropomorphic concept of the universe. It's one of those principles in science where it says that there's no, if there's no one to, if you can't observe it or have an observer, it doesn't exist, and that that's one of those paradoxes that Schrödinger and the Heisenberg uncertainty principle are based on per se. So it's the idea that the universe developed the process of evolution, so scientists could come in existence to see it, so it could exist.
+You know, I like that. It's called the anthropomorphic concept of the universe. It's one of those principles in science where it says that there's no, if there's no one to, if you can't observe it or haven't observed it, it doesn't exist, and that that's one of those paradoxes that Schrödinger and the Heisenberg uncertainty principle are based on per se. So it's the idea that the universe developed the process of evolution, so scientists could come in existence to see it, so it could exist.
 
 [01:36:09] Caller 7:  
 Are you familiar with the works of Carlos Castaneda?
