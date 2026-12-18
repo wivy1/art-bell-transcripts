@@ -1384,7 +1384,7 @@ Hey, Betsy.
 Hey, I can be a testimony to the radio. My husband's got one.
 
 [01:30:42] Art Bell:  
-The CC radio? Yeah. Oh, he ordered it.
+The CC radio? Yeah. Oh, you ordered it.
 
 [01:30:45] Caller 18 (Betsy):  
 Yeah, there's nothing like it. Best part is I know where his hands are every 30 minutes.
@@ -1495,7 +1495,7 @@ And they have really interfered in our civilization too. I mean, they've given u
 Oh, we all kill in the name of our gods, huh?
 
 [01:35:17] Caller 19 (John):  
-And thirdly, they haven't warned us effectively about the coming earth changes, and but I don't see them as really good and evil. I think we need new metaphors. I mean, The Key kind of uses the jailers is one metaphor, and maybe the competitors is another metaphor, and I think they may be forcing us into becoming shamans in order to survive, possibly.
+And thirdly, they haven't warned us effectively about the coming earth changes, and but I don't see them as really good and evil. I think we need new metaphors. I mean, The Key kind of uses the jailers as one metaphor, and maybe the competitors is another metaphor, and I think they may be forcing us into becoming shamans in order to survive, possibly.
 
 [01:35:36] Art Bell:  
 Well, I said the other night, you may have heard me say that, in my estimation, there may really be a prime directive, a non-interference kind of prime directive, if there's any sort of galactic federation out there. I'm sure that exists. It makes sense, but that doesn't mean that somebody's not watching us and that somebody's not waiting for some prime real estate to become available.
@@ -1783,13 +1783,13 @@ Well, I understand what those are, but this wasn't a waking dream because I gues
 Lucid. I think they call them lucid dreams. Yes.
 
 [01:44:54] Caller 22:  
-Oh well, what happened with me was I was sleeping. We have a guest bedroom, and just we're all a guest sleep. And I was sleeping in there, and I had the door closed. And then I woke up, and like, well, first I had a dream. It was a dream where I was being chased by something, and then all of a sudden I see this like this. All of a sudden, everything goes black, and there's like this face appears, and I start hearing this really deep tone.
+Oh well, what happened with me was I was sleeping. We have a guest bedroom, and just where all our guests sleep. And I was sleeping in there, and I had the door closed. And then I woke up, and like, well, first I had a dream. It was a dream where I was being chased by something, and then all of a sudden I see this like this. All of a sudden, everything goes black, and there's like this face appears, and I start hearing this really deep tone.
 
 [01:45:24] Art Bell:  
 Really.
 
 [01:45:24] Caller 22:  
-And then I wake up, and I can't move, and I can't talk, and I can't. I'm just like, I'm like, I'm awake, fully awake, and I see this like black mist thing over me, like a very dark cloud.
+And then I wake up, and I can't move, and I can't talk, and I can't. I'm just like, I'm like, I'm awake, fully awake, and I see this like black mist hanging over me, like a very dark cloud.
 
 [01:45:40] Art Bell:  
 Mm-hmm.
