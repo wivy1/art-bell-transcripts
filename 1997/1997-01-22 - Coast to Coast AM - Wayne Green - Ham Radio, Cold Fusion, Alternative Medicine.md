@@ -925,7 +925,7 @@ Well, I did the same thing with computers.
 [01:01:40] Art Bell:  
 I know, and we'll talk about that in a moment. Stay right there.
 
-[01:01:53] Unknown Speaker 3:  
+[01:01:53] Unknown Speaker 3 (recording):  
 This is CBC.
 
 [01:02:15] Ross Mitchell (recording):  
