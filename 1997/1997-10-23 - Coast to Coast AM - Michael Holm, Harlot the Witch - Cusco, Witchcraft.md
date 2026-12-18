@@ -877,7 +877,7 @@ Mr. Bell. In front of your audience, the millions, whatever are listening. Chris
 [01:38:51] Art Bell:  
 All right, Harlot, hold on. We'll be back to you at the bottom of the hour. I'll begin taking calls after this break, because believe it or not, I'm almost at a loss for words. Absolutely incredible. From the high desert, this is Coast to Coast AM. I'm Art Bell.
 
-[01:40:04] Ross Mitchell:  
+[01:40:04] Ross Mitchell (recording):  
 To talk with Art Bell from West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [01:40:21] Art Bell:  
@@ -1192,8 +1192,8 @@ In human nature, for years, you know, I can almost understand this: love one ano
 [02:00:12] Art Bell:  
 All right, I've got to ask you both to hold it right there. Interesting. We're going to break here at the top of the hour, and we'll be right back with Patsy, with Harlot. I'm Art Bell.
 
-[02:01:33] Ross Mitchell:  
-Taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
+[02:01:33] Ross Mitchell (recording):  
+Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:02:10] Art Bell:  
 All right, back now to Patsy or Harlot, your choice. Here she is. Patsy, two faxes, two very different reactions.
@@ -1426,7 +1426,7 @@ And sir, with no, let me tell you, won't happen now. I mean, it will not happen 
 [02:19:03] Art Bell:  
 All right, we're going to have to hold it right there, Patsy or Harlot. Hold on. There will be more. From the high desert, I bet you haven't heard anything like this before, have you? Because I sure haven't. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:20:08] Ross Mitchell:  
+[02:20:08] Ross Mitchell (recording):  
 You're hearing Coast to Coast AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [02:20:43] Art Bell:  
@@ -2047,7 +2047,7 @@ Days. Well, Art, I'll let you know.
 [02:58:04] Art Bell:  
 Let me know. All right, Harlot, hold on. We'll be right back. I'm not sure somebody who's already asking for that needs Harlot's help. I think when you once you ask, the old line "You should be careful what you ask for" is probably fully enforced. From the High Desert, this is Coast to Coast AM.
 
-[02:58:29] Ross Mitchell:  
+[02:58:29] Ross Mitchell (recording):  
 Taking your calls on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [02:59:12] Art Bell:  
