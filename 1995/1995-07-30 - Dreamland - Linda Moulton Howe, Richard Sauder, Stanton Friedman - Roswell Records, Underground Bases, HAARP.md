@@ -140,7 +140,7 @@ I want to remind everybody if you want copies of the Roswell five photographs, w
 
 For now, a break at the bottom of the hour, and Dreamland will be right back.
 
-[00:17:36] Unknown Speaker 1:  
+[00:17:36] Unknown Speaker 1 (recording):  
 We're Talk One Hundred and Two, Central Illinois Talk Radio.
 
 [00:20:08] Lyle Dean:  
