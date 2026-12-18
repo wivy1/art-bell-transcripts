@@ -754,10 +754,10 @@ Yes, and at times helping to get religions going that soon went very far astray.
 [00:58:37] Art Bell:  
 Gee, what what scoundrels! All right, professor, hold on just a moment. We'll be right back to you. Professor Emeritus Jim Deardorff is my guest, and I'm sure this is going to be a fun remainder of the program. You should really enjoy this. I know I, I'm going to. You're listening to Dreamland, coming to you on a Sunday evening. This is a program that examines alternative theories. We're squarely into one this evening. We'll be right back.
 
-[00:59:14] Ross Mitchell:  
+[00:59:14] Ross Mitchell (recording):  
 From the Kingdom of Nye,
 
-[00:59:34] Ross Mitchell:  
+[00:59:34] Ross Mitchell (recording):  
 Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222, or the wild card line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:00:01] Art Bell:  
