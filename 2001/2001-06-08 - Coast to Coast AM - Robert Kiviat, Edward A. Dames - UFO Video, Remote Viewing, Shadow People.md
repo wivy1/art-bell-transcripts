@@ -182,19 +182,19 @@ Well, it's a good question. Our understanding is that she actually was watching 
 I see.
 
 [00:23:37] Robert Kiviat:  
-It's rather incredible because again, and provenance isn't always the best. And one of the things I aired on NBC back in '93, and I mentioned at the introduction was this video that's known as the Guardian video. Here's a videotape that was disseminated rather nicely. It was given to two top UFO researchers, one in England, one in the USA. Luckily, we had just had on our show. Now It Can Be Told with Geraldo Rivera, the guy that when I was there in New York, and as I was moving over to Unsolved Mysteries, I had this story that I just broke in of a UFO appearing to land in a Canadian field, and it was sent in by the Guardian with a fingerprint, and no one knows who this guy is. So here we are, probably what now almost ten years later, you know, with a mystery that no one knows where the video came from.
+It's rather incredible because again, and provenance isn't always the best. And one of the things I aired on NBC back in '93, and you mentioned at the introduction, was this video that's known as the Guardian video. Here's a videotape that was disseminated rather nicely. It was given to two top UFO researchers, one in England, one in the USA. Luckily, we had just had on our show, *Now It Can Be Told* with Geraldo Rivera, the guy that- when I was there in New York, and as I was moving over to *Unsolved Mysteries*, I had this story that had just broken of a UFO appearing to land in a Canadian field, and it was sent in by the Guardian with a fingerprint, and no one knows who this guy is. So here we are, probably what now almost ten years later, you know, with a mystery that no one knows where the video came from.
 
 [00:24:24] Art Bell:  
 So the Guardian provided his presumably his fingerprint.
 
 [00:24:28] Robert Kiviat:  
-It's a fingerprint, Art. It looks like someone printed, not a real kind of fingerprint that police would take off of an object, but a printed fingerprint, and it looked like maybe it could be a real fingerprint, and the UFO researcher looked into it, and they couldn't figure out what it was. No, no organization of official dome could figure out who the fingerprint belonged to.
+It's a fingerprint, Art. It looks like someone printed, not a real kind of fingerprint that police would take off of an object, but a printed fingerprint, and it looked like maybe it could be a real fingerprint, and the UFO researcher looked into it, and they couldn't figure out what it was. No, no organization of officialdom could figure out who the fingerprint belonged to.
 
 [00:24:51] Art Bell:  
-I was figuring maybe the Guardian be back shortly for his residuals with his fingerprint.
+I was figuring maybe the Guardian would be back shortly for his residuals with his fingerprint.
 
 [00:24:55] Robert Kiviat:  
-You know, it's one of the most amazing videos to date, and I don't think there's been like an ounce of research that found any closure who this person is. And there are people, and I will mention on the radio tonight who are studying it very heavily. And the guy who broke it, a guy named Bob Oechsler, and to some degree a guy named Timothy Good, they were the ones who got this video tape sent to them. And they, Bob Oechsler for sure, has been studying it to this day. Again, almost ten years later. All right.
+You know, it's one of the most amazing videos to date, and I don't think there's been like an ounce of research that found any closure who this person is. And there are people, and I will mention on the radio tonight who are studying it very heavily. And the guy who broke it, a guy named Bob Oechsler, and to some degree a guy named Timothy Good, they were the ones who got this video tape sent to them. And they, Bob Oechsler for sure, has been studying it to this day. Again, almost ten years later, Art.
 
 [00:25:24] Art Bell:  
 Well, there you are. See, that's what happens to me, Bob. These things are like the one I've got up there tonight. They're dropped in my lap, you know, and no providence. Here it is, Bud.
