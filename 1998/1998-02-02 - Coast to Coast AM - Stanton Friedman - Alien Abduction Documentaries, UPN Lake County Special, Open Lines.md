@@ -1309,7 +1309,7 @@ Don't know. Didn't see it. Would hate to venture a guess. And you know, people h
 [02:06:28] Art Bell:  
 Actually, I heard recently they gave it up. Stan, hold on a moment. We're at the top of the hour. If you would like more information on all you're hearing, send a number ten envelope to Stan Friedman, P.O. Box 958 in Houlton, Maine, zip code 04730-0958, and you will get a lot of free material in return, including some radio specials. I'm Art Bell. This is Coast to Coast AM.
 
-[02:08:28] Ross Mitchell:  
+[02:08:28] Ross Mitchell (recording):  
 We talk with Art Bell in the Kingdom of Nye from outside the U.S. First, dial your access number to the U.S.A. Then 800-893-0903. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is coast to coast AM from the Kingdom of Nye.
 
 [02:09:07] Art Bell:  
