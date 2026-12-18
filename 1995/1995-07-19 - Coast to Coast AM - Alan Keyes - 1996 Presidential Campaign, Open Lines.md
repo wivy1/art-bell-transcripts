@@ -866,7 +866,7 @@ California. All right, thank you. You know, he's got an awfully good point. I me
 East of the Rockies, you're on the air. Hi.
 
 [01:22:53] Caller 7 (Bryce):  
-Hi, Art. How you doing? It's Bryce in Wichita.
+Hi, Art. How you doing? This is Bryce in Wichita.
 
 [01:22:56] Art Bell:  
 Hi, Bryce.
@@ -2084,13 +2084,13 @@ There is no one world order. It's all bunk. In fact, I think that all the conspi
 Wildcard line, you're on the air.
 
 [02:35:02] Caller 23:  
-Morning, Art.
+Good morning, Art.
 
 [02:35:02] Art Bell:  
 Hello.
 
 [02:35:03] Caller 23:  
-From Reno.
+Greetings from Reno.
 
 [02:35:04] Art Bell:  
 Reno.
@@ -2148,7 +2148,7 @@ Good morning, Art.
 Hello.
 
 [02:37:20] Caller 24:  
-I've been trying to get a hold of you for two weeks. It's finally paid off, and I know you just got through. I just got through. Hear you saying you didn't want any suggestions for your book, but I've been
+I've been trying to get a hold of you for two weeks. Patience finally paid off, and I know you just got through. I just got through. Hear you saying you didn't want any suggestions for your book, but I've been
 
 [02:37:32] Art Bell:  
 Well. It's like, see, now you started on the air, and you can't get it stopped.
