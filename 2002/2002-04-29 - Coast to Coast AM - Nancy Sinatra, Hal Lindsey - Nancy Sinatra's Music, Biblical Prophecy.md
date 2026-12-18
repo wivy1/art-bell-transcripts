@@ -152,7 +152,7 @@ So California Girl is just released, right?
 It's coming out tomorrow. Tomorrow. Yeah.
 
 [00:13:07] Art Bell:  
-Tomorrow. How are things in California, San Fernando Valley, 99 miles from L.A.? California Girls, Hello L.A., Bye-Bye Birmingham, California dreaming, all California dreaming.
+Tomorrow. How are things in California, San Fernando Valley, 99 miles from L.A.? California Girls, Hello L.A., Bye-Bye Birmingham, California Dreamin'. Oh, California Dreamin'.
 
 [00:13:18] Nancy Sinatra:  
 Now that's a good one. That's also a Billy Strange arrangement. Super pretty arrangement.
