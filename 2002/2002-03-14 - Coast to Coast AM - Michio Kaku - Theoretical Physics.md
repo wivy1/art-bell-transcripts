@@ -625,7 +625,7 @@ These are called emergent phenomena, phenomena that just by themselves spring in
 Right.
 
 [00:40:54] Michio Kaku:  
-And if you look at the world, the whole world is based on emergent phenomena, as the stars collapse, condense, they form planets, and as planets condense, they form DNA, and DNA forms people, and so on and so forth. So the question is, if you have enough neurons, eventually will they become conscious? Now, if you look at the brain, the brain has 100 billion neurons, but we only have maybe 50,000 genes. So how is it possible that 50,000 genes, a very small number, can code for the location of 100 billion neurons? And the conclusion is rather staggering. It means that a lot of the architecture of the brain is random. A lot of the brain is randomly slopped together.
+And if you look at the world, the whole world is based on emergent phenomena, as the stars collapse and condense, they form planets, and as planets condense, they form DNA, and DNA forms people, and so on and so forth. So the question is, if you have enough neurons, eventually will they become conscious? Now, if you look at the brain, the brain has 100 billion neurons, but we only have maybe 50,000 genes. So how is it possible that 50,000 genes, a very small number, can code for the location of 100 billion neurons? And the conclusion is rather staggering. It means that a lot of the architecture of the brain is random. A lot of the brain is randomly slopped together.
 
 [00:41:34] Art Bell:  
 Really?
@@ -1111,7 +1111,7 @@ That's one way. The other way, which I prefer, is that the river of time forks, 
 Right.
 
 [01:12:37] Michio Kaku:  
-This means that a quantum universe opens up, just the way the quantum universe is open up for atoms all the time. You A quantum universe opens up, so that when you shoot your parents before you're born, you've actually shot somebody else's parents, who are genetically identical to your parents. They look just like your parents. They have the memories of your parents. They have the genes of your parents, but they're really not your parents. A parallel universe opens up.
+This means that a quantum universe opens up, just the way that quantum universes open up for atoms all the time. You A quantum universe opens up, so that when you shoot your parents before you're born, you've actually shot somebody else's parents, who are genetically identical to your parents. They look just like your parents. They have the memories of your parents. They have the genes of your parents, but they're really not your parents. A parallel universe opens up.
 
 [01:13:04] Art Bell:  
 So, boom, we have just with that shot created another universe.
