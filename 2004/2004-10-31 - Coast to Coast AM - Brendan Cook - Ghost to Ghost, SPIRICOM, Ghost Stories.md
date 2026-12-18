@@ -1769,7 +1769,7 @@ Okay. One time I was visiting. I was with friends with Beijing in Beijing, China
 Yes.
 
 [02:42:43] Caller 27 (Richard):  
-And I was in my hotel room, the Hua Bay Hotel to be exact, and Marv was in there. And he's taking a shower. The AC was on inside the place, very low, but you could see some steam in the shower. But what happened was a knock on my door inside the shower, well, on the outside the bathroom. The door pushed open, and a and it got super cold in the bathroom. And I'm sitting, standing in the hot water of the shower, and a gigantic plume comes into the bathroom, blows open the shower curtain. I knew right there what it was. I knew definitely was an entity, and it felt like it maybe even might have been a warrior, an old Chinese warrior from way back, and that that and then I put a whole bunch of those red Chinese dream catchers around my room. It went away after
+And I was in my hotel room, the Hua Bay Hotel to be exact, and Marv was in there. And he's taking a shower. The AC was on inside the place, very low, but you could see some steam in the shower. But what happened was there was a knock on my door inside the shower, well, on the outside the bathroom. The door pushed open, and a and it got super cold in the bathroom. And I'm sitting, standing in the hot water of the shower, and a gigantic plume comes into the bathroom, blows open the shower curtain. I knew right there what it was. I knew definitely was an entity, and it felt like it maybe even might have been a warrior, an old Chinese warrior from way back, and that that and then I put a whole bunch of those red Chinese dream catchers around my room. It went away after
 
 [02:43:38] Art Bell:  
 That. Yeah, I think I would have too. I utilize dream catchers as well.
