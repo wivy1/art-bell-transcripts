@@ -10,7 +10,7 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 [00:01:29] Art Bell:  
 Art Bell, who's lucky he's not glowing in the dark. I don't think I am yet, anyway. The whole story of the outage, the bizarre circumstances surrounding the outage last night, if that's what you want to call it. I call it an electromagnetic attack. And I don't raise the level of verbiage frequently that high. Electromagnetic attack on this valley last night. That's what happened. We've got the proof on my website right now. Go sift through it for yourself. Terrestrial microwave, satellite microwave frequencies separated by many gigahertz, all deader than a doornail as something descended on this valley. That story on the website.
 
-The story of the ice circles is on the website right now, along with photographs, so you can actually see them for yourselves. One remote viewer in Hawaii last hour thought it was human, human stuff. Might be, don't know. That's pretty thin ice, though. More ways than one.
+The story of the ice circles is on the website right now, along with the photographs, so you can actually see them for yourselves. One remote viewer in Hawaii last hour thought it was human, human stuff. Might be, don't know. That's pretty thin ice, though. More ways than one.
 
 Coming up in a moment, Mysteries of the Sacred Universe is the book. That sounds pretty good, huh? Mysteries of the Sacred Universe. Dr. Thompson is going to be my guest. I think Dr. Richard L. Thompson, in fact, is a mathematician who received his PhD in probability theory and statistical mechanics from Cornell University in 1974. He has written over 25 academic papers, scripts for several video productions and several books on science and philosophy, including Vedic Cosmography and Astronomy, Alien Identities, Mechanistic and Nonmechanistic Science. With Michael Cremo, Forbidden Archeology, he was co-author, and The Hidden History of the Human Race. He also has a number of published works in the field of mathematical biology. But in a moment, for the most part, we're going to talk about Mysteries of the Sacred Universe. Coming up next.
 
@@ -1927,7 +1927,7 @@ And basically, what that did was, through the refraction of the sunlight, gave a
 Yes, it would do that.
 
 [02:31:43] Caller 13:  
-And basically, the theory is that it just seems to be getting some bearing being true through some of the geological surveys being done. And-
+And basically, the theory is that it just seems to be getting some bearing and being true through some of the geological surveys being done. And-
 
 [02:31:53] Art Bell:  
 Well, maybe we're headed right back there.
