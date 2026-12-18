@@ -89,7 +89,7 @@ It may indeed, and what a surprise that would be for the scientists. But then ag
 Thank you, Art.
 
 [00:20:45] Art Bell:  
-Right, leaning up against something-something you would think without a form, something that would only be a shadow-and here, by virtue of trawling through another universe or dimensional portal, just wouldn't lean up against anything. Wouldn't open a window, do any of the rest of that. All right, we're gonna break here at the bottom of the hour, and when we come back, 30 minutes of solid open lines. So ask yourself.
+Right, leaning up against something-something you would think without a form, something that would only be a shadow-and here, by virtue of crawling through another universe or dimensional portal, just wouldn't lean up against anything. Wouldn't open a window, do any of the rest of that. All right, we're gonna break here at the bottom of the hour, and when we come back, 30 minutes of solid open lines. So ask yourself.
 
 [00:22:43] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
