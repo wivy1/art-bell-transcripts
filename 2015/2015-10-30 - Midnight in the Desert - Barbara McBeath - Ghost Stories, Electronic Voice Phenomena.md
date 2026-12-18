@@ -673,7 +673,7 @@ Yes, sir. Yes, that's what it was, and that freaked me out. That was that's why 
 [00:46:05] Art Bell:  
 Okay. All right. Thank you very very much for your story. This, of course, is Dead Air. What's going to happen tonight? Well, I don't really know, frankly. Does fear excite you?
 
-[00:46:20] Ross Mitchell:  
+[00:46:20] Ross Mitchell (recording):  
 Welcome to Dead Air. Worldwide on the internet, this is Midnight in the Desert with your host Art Bell. To call the show resolutely dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:46:39] Art Bell:  
@@ -1221,7 +1221,7 @@ Dark Matter Network News. This is Amy Martin. Every Halloween, skeptics from aro
 
 The Allen County Public Library in Fort Wayne, Indiana, hosts a portion of the Lincoln Financial Foundation collection, including many photos of the Lincoln family. But it's also home to a few macabre keepsakes, including an original print of Lincoln's wife, Mary Todd, by the infamous spirit photographer William H. Mumler. The photograph was alleged to show the president's ghost standing behind the former first lady with his hands on her shoulders, lovingly watching over her. The photograph was taken approximately seven years after the president's assassination. At the time, spiritualism in America was very much a religion practiced by many who had lost loved ones in the Civil War and to disease. Mary herself had lost two sons and a husband. As her health declined, she found much comfort in the photograph and the idea that she could peek behind the veil of death and communicate with her loved ones. But critics claimed that the photographer was a fraud, and he was ultimately brought to trial. Photography was still new in those days, and Mumler's technique, possibly a double exposure, wasn't able to be proved. He was acquitted, but his career was ruined. Mary Todd didn't fare any better. She behaved erratically, walking about town with $56,000 in government bonds sewn to her petticoats. She sent telegrams to her remaining son's business partner after dreaming Robert Lincoln was on his deathbed. When she rushed back from her vacation in Florida, she found a perfectly healthy, albeit confused, Robert Lincoln. Some say this story could have been the inspiration for Civil War era Gothic horror stories by American literary legends like Ambrose Bierce. You can view the entire Lincoln collection on Allen County Library's website at acpl.lib.in.us. Have a strange story or a news tip? Email `Amy@artbell.com`. Happy Halloween! This has been Amy Martin for Dark Matter Network News.
 
-[01:18:11] Ross Mitchell:  
+[01:18:11] Ross Mitchell (recording):  
 Welcome to Dead Air. To reach Midnight in the Desert via Skype worldwide, if on a computer, please be sure to use a headphone mic and call MITD51. That's MITD51.
 
 [01:18:26] Art Bell:  
@@ -1586,7 +1586,7 @@ Okay,
 [01:37:15] Art Bell:  
 Other side of the other side. You know, break the other side. This is Dead Air.
 
-[01:37:27] Ross Mitchell:  
+[01:37:27] Ross Mitchell (recording):  
 Welcome to Dead Air. Midnight sweeps across America. You've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:37:45] Art Bell:  
@@ -2050,7 +2050,7 @@ Dark Matter Network News. This is Amy Martin. China is set to amend the infamous
 
 The most modern Salem witch trial in history has ended. A judge granted a protective order against a warlock on Wednesday, spelling relief for a Salem witch who accused him of harassment. The two squared off in court before a Salem district judge who granted the protective order to the witch priestess Lori Sforza. She had accused self-proclaimed warlock Christian Day of harassing her over the phone and on social media over the past three years. During testimony that at times became heated, Sforza accused Day of making incessant phone calls at night and humiliating her on Facebook. Day's lawyer countered that the dispute stems from a one-time business partnership that fell apart years ago. Before 2012, Day reportedly let Sforza perform psychic readings rent-free at one of his occult shops in Salem. Their relationship reportedly fell apart when Sforza revealed plans to start her own witchcraft shop nearby. Day told the Associated Press, "This is a business dispute gone wrong. That's all it was. They don't want me to make snide remarks on Facebook. I won't make snide remarks on Facebook." Happy Halloween. This has been Amy Martin for Dark Matter Network News.
 
-[02:09:14] Ross Mitchell:  
+[02:09:14] Ross Mitchell (recording):  
 Welcome to Dead Air. Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:09:34] Art Bell:  
