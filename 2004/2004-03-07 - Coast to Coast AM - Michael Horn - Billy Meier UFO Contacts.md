@@ -723,7 +723,7 @@ Well, that's just the beginning of it. May I just one one little thought over th
 You're having a lot of trouble bringing things up.
 
 [01:09:19] Michael Horn:  
-Yeah, you know, because I've got so much stuff in front of me with all this. I want to make sure that I do.
+Yeah, you know, it's because I've got so much stuff in front of me with all this. I want to make sure that I do.
 
 [01:09:23] Art Bell:  
 That you get it right.
