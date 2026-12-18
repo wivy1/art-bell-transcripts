@@ -1634,7 +1634,7 @@ Huh. And so you remember that as sort of a general great joy.
 Yes.
 
 [02:03:11] Art Bell:  
-Yes. Well, is there anything else, Vicki, that we should know from your experience, either how it's affected you since or still does now? It certainly seems awfully clear in your mind.
+Yes. Well, is there anything else, Vicki, that we should know from your experience, either how it's affected you since or it still does now? It certainly seems awfully clear in your mind.
 
 [02:03:26] Vicki Noratuk:  
 Oh yes. And another thing that's happened is that I have gotten impressions about people when they are in distress or have needed something that I was to make contact with them, and every single time it's been a major, major thing.
@@ -1670,7 +1670,7 @@ Yes, I sure can, Art. On our website, we actually have near-death experiences po
 Good,
 
 [02:04:47] Jeffrey Long:  
-And we're interacting with people of both Western and non-Western civilizations, and we're getting people to share the near-death experiences and related experience that they've had from all around the world. So it's interesting. You know, the question is, what happens to people that are in a non-Western civilization? And we actually have a portion of our website in Arabic. Drives our webmaster nuts, Art. The Arabic language actually is written from the right to the left.
+And we're interacting with people of both Western and non-Western civilizations, and we're getting people to share the near-death experiences and related experience that they've had from all around the world. So it's interesting. You know, the question is, what happens to people that are in a non-Western civilization? And we actually have a portion of our website in Arabic. It drives our webmaster nuts, Art. The Arabic language actually is written from the right to the left.
 
 [02:05:13] Art Bell:  
 Yeah,
@@ -1760,7 +1760,7 @@ Are any just devoid of? I mean, are they devoid completely of it?
 Well, of course, you know we're getting it occasionally. We see the hellish near death experience, which is very opposite in terms of the feelings and the sights and that sort of anti love sensation that classic near death experiences have. So that's sort of the polar opposite of these kind of things. But others just have the tunnel or a bright light and encounter deceased relatives.
 
 [02:13:40] Art Bell:  
-Well, that's still kind of religion. Is just the opposite, but it's still confirmation of the religious aspect of it.
+Well, that's still kind of religion. It's just the opposite, but it's still confirmation of the religious aspect of it.
 
 [02:13:46] Jeffrey Long:  
 Yeah, I think it is. I mean, it certainly has convinced me there's something going on. I mean, if you know, for a near death experiences to essentially always encounter people only people that deceased on the other side, essentially never living people, like you would with a dream or hallucination. But for that to always happen and for them to universally be the prime of their health, happy, delightful. I mean, it's just part of the chain of evidence that is absolutely convinced me that near death experiences are for real.
