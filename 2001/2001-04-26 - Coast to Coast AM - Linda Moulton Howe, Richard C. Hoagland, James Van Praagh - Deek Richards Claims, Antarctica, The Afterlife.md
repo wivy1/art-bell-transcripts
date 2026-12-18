@@ -185,7 +185,7 @@ No, no, they hit it at different places. They came in at three separate angles o
 Did any of your superior officers talk with any of you privately, off the record, about having any other knowledge about what these unidentified- or this unidentified craft might be? And was the term "extraterrestrial" ever used?
 
 [00:16:36] Sergio Arellano (recording):  
-Well, we were all sure that because the commander also witnessed it, we're sure that it was something we have never seen, and it was a craft of some type or an object of some type that was being self-propelled. But no, nobody ever asked about it. Nobody ever mentioned it, and the word was that that was that, and that was the end of the story.
+Well, we were all sure that because the commander also witnessed it, we're sure that it was something we had never seen, and it was a craft of some type or an object of some type that was being self-propelled. But no, nobody ever asked about it. Nobody ever mentioned it, and the word was that that was that, and that was the end of the story.
 
 [00:17:03] Linda Moulton Howe (recording):  
 Meaning that it was just, quote-unquote, "space debris."
