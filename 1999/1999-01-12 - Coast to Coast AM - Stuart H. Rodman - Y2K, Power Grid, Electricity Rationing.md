@@ -195,7 +195,7 @@ I love your guests. Take care.
 [00:17:54] Art Bell:  
 All right. Well, yes. Joe Firmage is. I joked around. I called him a gazillionaire who is stepping down as CEO of a major corporation, so that they might not experience publicity that would be negative. And of course, print media has it. And any time anything out of their little box, you know, regular news is reported, they cannot resist approaching the story with an agenda. Their agenda, a certain way they want to tell the story. It's like when they write about me, they have a certain way they want to tell it. You know, the king of the millennium or whatever. So I'm kind of learned about them, and I just I'm going to just have fun with the media, and I guess that's what Joe's going to have to do too. But we are going to have him back on the program.
 
-[00:19:00] Unknown Speaker 1:  
+[00:19:00] Unknown Speaker 1 (recording):  
 KNCO Grass Valley, a service of Nevada County Broadcasters, in our twentieth year of broadcast excellence. KNCO News Talk 83.
 
 [00:19:18] Art Bell:  
