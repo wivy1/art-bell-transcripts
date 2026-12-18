@@ -156,7 +156,7 @@ What you are reporting is that there are or were others.
 [00:16:03] Zecharia Sitchin:  
 That is it. What I'm telling people is that all the ancient evidence shows that we are not alone in our own solar system. In other words, the search for so-called intelligent life should not be conducted out there, you know, five and six and ten light years away from us, where even if there it exists, existed, communication or contact would be impossible, or not a practical reality.
 
-But there are others like us on a planet which is a member of our own solar system that comes to our vicinity every 3,600 years, and it is stated there were comings and goings between that planet and our planet going back to at least about 450,000 years ago. So this is what we are talking about, and not just about one more planet.
+But there are others like us on a planet which is a member of our own solar system that comes to our vicinity every 3,600 years, and it is stated there were comings and goings between their planet and our planet going back to at least about 450,000 years ago. So this is what we are talking about, and not just about one more planet.
 
 [00:17:04] Art Bell:  
 So you are convinced, based on Sumerian translation, that all of this, that this ancient civilization that had this science, absolutely did exist, and you are convinced of this beyond any shadow of a doubt.
@@ -235,7 +235,7 @@ All right, this is a philosophical question. But if the ancients that you talk o
 [00:26:49] Zecharia Sitchin:  
 Well, that is a very you know usually the one being questioned says it's a very good question if he doesn't intend to answer it, but it's not just a good question.
 
-It's a very serious question, and I think it really goes to the core of the issue because to each one of us who is born and eventually goes to life till the end of our days and struggles and raises a family and pays taxes and looks at the heavens and wonder what's next. Will there be wars? Will there be calamities? Will there be more? Will Earth- will be hit by some of those comets? Will there be more earthquakes, etc. The- this- the question you ask really goes to the core of it because once they are back, and I believe that their emissaries are already back, and this explains the UFO sightings, etc.
+It's a very serious question, and I think it really goes to the core of the issue because to each one of us who is born and eventually goes through life till the end of our days and struggles and raises a family and pays taxes and looks at the heavens and wonder what's next. Will there be wars? Will there be calamities? Will there be more? Will Earth- will be hit by some of those comets? Will there be more earthquakes, etc. The- this- the question you ask really goes to the core of it because once they are back, and I believe that their emissaries are already back, and this explains the UFO sightings, etc.
 
 [00:27:56] Art Bell:  
 You keep answering questions I'm about to ask. I wanted to ask you about that. You believe then this UFO phenomenon is real and represents some sort of monitoring of us.
@@ -315,7 +315,7 @@ Ah, all right. One more question. In your book, The 12th Planet, you address rou
 [00:35:29] Zecharia Sitchin:  
 Well, it influenced me to the point that after spending almost thirty years researching my subject, which the research started when I was a schoolboy, I thought to myself, well, here somebody comes and explains in his way what happened and talks about ancient astronauts, etc. So what's the point in my writing in my book? And that was almost my decision not to write my book, but then I decided that there's really no point in all these books, including the books that you mentioned, just to speculate. Like say, look at the pyramids of Giza. Now, who could have built them? You know, all these millions of stone blocks, etc., etc. And when you, the reader or the listener, shrugs your shoulders and says, I don't know, you say, well, only somebody from somewhere else could do it. Next, extraterrestrial ancient astronaut.
 
-Now, I felt that to be serious, and I'm a serious researcher, and nobody challenged my facts, don't disagree with my conclusions or my understanding of the ancient texts. But nobody says there's no such thing. I think that unless you say, if Earth was visited, number one, by whom? Not just to say ancient astronauts. By whom?
+Now, I felt that to be serious, and I'm a serious researcher, and nobody challenged my facts. Some disagree with my conclusions or my understanding of the ancient texts. But nobody says there's no such thing. I think that unless you say, if Earth was visited, number one, by whom? Not just to say ancient astronauts. By whom?
 
 [00:36:57] Art Bell:  
 Yes.
