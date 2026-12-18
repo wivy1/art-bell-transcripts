@@ -391,7 +391,7 @@ Yes, it was. I remember that and I cherish that to the day. I'll take that to th
 [00:42:19] Art Bell:  
 She's quite a lady. She really is quite a lady. All right, listen, buddy. I got to go. We're at the top of the hour. A theoretical physicist by the name of Dr. Anthony Rizzi is coming up next. If you all just stay right where you are.
 
-[00:43:59] Ross Mitchell:  
+[00:43:59] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:40] Art Bell:  
