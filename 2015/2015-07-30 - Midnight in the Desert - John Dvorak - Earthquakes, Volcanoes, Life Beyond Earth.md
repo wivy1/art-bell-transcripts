@@ -410,7 +410,7 @@ Police say they were called to the scene, but since it's not illegal to perform 
 
 Well, you know how it is: you're swinging a hammer around, having heaps of fun, and you stumble across your very own personal bat cave, except it's not a bat cave. It's an entire city. While redoing his house in 1963, a man in Nevşehir province of Turkey, in an area known as Cappadocia, knocked down a wall. Behind that wall was a tunnel, and behind that tunnel there was an underground city. What he had stumbled across was one of the many hidden entrances to the ancient underground city of Derinkuyu. This was an entire city carved into the stone below Cappadocia, reaching some 60 meters below. It had 18 levels. It had it all: residences, churches, food storage, wineries, and even a school. It was designed to house some 20,000 people as well as livestock. It features vents to the surface and several discreet entrances. This all suggests that the city was built as a precaution to protect the people during times of war or natural disaster. Cities like these were used during times of Christian persecution, so religious items would be placed on the lowest levels for protection. The city was also used as a refuge from the Mongolian invasion in the 1300s, and up through the 20th century for Christian people fleeing persecution. It was finally abandoned for good in 1923. After its rediscovery, the city opened it to tourists in 1969. Today, about half the city is available to the public. I'm Leo Ashcraft for Dark Matter News.
 
-[00:33:07] Ross Mitchell:  
+[00:33:07] Ross Mitchell (recording):  
 Midnight in the Desert is a wild trip across the days' divider. Get your ticket to ride by calling 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:33:20] Art Bell:  
@@ -734,7 +734,7 @@ Oh, she said, "Well, what did you do?" I said, "Well, I had dinner and then we a
 [00:52:25] Art Bell:  
 All right, we're at a break point. That break point I told you about. We'll be right back.
 
-[00:53:32] Ross Mitchell:  
+[00:53:32] Ross Mitchell (recording):  
 Come on, men and women, Sky-
 
 [00:53:36] Art Bell:  
@@ -1211,7 +1211,7 @@ All right, hold it right there, doctor. We'll be right back. This is Midnight in
 [01:20:29] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft. A minor earthquake has struck off the northern tip of Vancouver Island. Natural Resources Canada says a 4.7 magnitude quake hit around 5:30 on Wednesday evening. The shock originated about 175 kilometers west of Port Hardy, British Columbia. Natural Resources Canada said there were no reports of damage and that none would have been expected. The ministry said the quake was not felt. According to a new study, Washington D.C. is slowly seeping into the earth, and it could sink another six inches in the next century due to subsurface land movement under the Chesapeake Bay. The research confirms twin hypotheses, both of which are worrying. The first is that tide gauges show sea level rises in the Chesapeake region are twice the global average, and that levels are rising faster than elsewhere in the East Coast. The second is that the prehistoric ice sheets in the north, which pushed up the land around D.C. are now melting, and the land in the Chesapeake region is settling back down as a result. Researchers at the University of Vermont said the sinking land under the nation's capital would exacerbate the effects of flooding caused by climate change and rising ocean waters. This would in turn threaten the region's roads, monuments, wildlife refuges, and military installations. There are numerous reports of people who saw a different-looking aircraft in the sky last night. Many from the Denver, Colorado area say they saw a stealth bomber flying over Dick's Sporting Goods in Commerce City. This was just ahead of the MLS All-Star game, and that's the aircraft they saw, which means it wasn't so stealth. It made an appearance right after the national anthem, around 7:15 that evening. Quite a few local area residents caught the stealth bomber on video and photographs. You can take a look at them at `darkmatternews.com`. A mystery over a group picture. Everyone was having a good time until they noticed that they were being photobombed by a ghost. Nothing out of the ordinary seemed to be going on when the photos were taken, but when they took a closer look, that's when they said they noticed a shadowy figure peering out at them from the second-story window. Natasha Oliver and her friends were hanging out in her hometown of Wem in Shropshire, U.K. Oliver told ABC News that she truly believes there is a ghost woman and her baby in that window. She and her friends freaked out after they saw the photo on her digital camera back in 2010, taken when they were hanging out on the front lawn of the unfinished home still being built at the time. Oliver said, "When we saw the ghostly figure, the boys climbed up the scaffolding to see what was up there, thinking maybe someone was watching. But there was nothing up there. There were no floorboards or anything." Though the photo was taken almost five years ago, Oliver said it recently got widespread attention after she commented on a Facebook post about a fake ghost picture. Though some on social media believe Oliver's photo could be photoshopped, she insisted it wasn't, and added she hopes to get in touch with professional photo analysts and paranormal experts to solve the mystery of the ghost in the window. The town of Wem, where the picture was taken, previously made headlines about reported paranormal activity in 1995 when a photographer claimed he captured an image of a little girl's ghost at the ruins of the town hall that was ravaged by a fire in 1677. Oliver concludes by saying, "I didn't believe in ghosts before, but I do now. Actually, I've converted." Fake or real? Take a look at the photos yourself and let us know what you think. `DarkMatterNews.com`. And with that, I'm Leo Ashcraft for Dark Matter News.
 
-[01:25:36] Ross Mitchell:  
+[01:25:36] Ross Mitchell (recording):  
 Midnight in the Desert, exclusively on the Dark Matter Digital Network with Art Bell. Invite you to call now. 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:25:48] Art Bell:  
@@ -1493,7 +1493,7 @@ Well, that used to be what was said, maybe some 10, 20 years ago, but that's not
 [01:44:45] Art Bell:  
 Huh. All right, stay right there, doctor. We'll be right back. Doctor Dvorak is my guest. Earthquakes, volcanoes, quantum theory. We're all over the place. Public number is 952-225-5278. Lines are definitely open now. 952-225-5278.
 
-[01:46:12] Ross Mitchell:  
+[01:46:12] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:46:23] Art Bell:  
@@ -1724,7 +1724,7 @@ Well, thank you very much, Doctor, for the answer. And all good luck in your new
 [02:01:10] Art Bell:  
 Well, thank you. It's very enjoyable to do. We're going to take a real quick break here and get back with Doctor Dvorak. Questions all over the map. Anything you've got, we'll handle it. Pick up the phone and give us a try. This is Midnight in the Desert, raging in the night.
 
-[02:03:13] Ross Mitchell:  
+[02:03:13] Ross Mitchell (recording):  
 Wanna take a ride? Exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:03:29] Art Bell:  
@@ -1930,7 +1930,7 @@ All the sounds of Earth. We Earthlings listen to them all the time. A baby cries
 
 A mystery over a group picture. Everyone was having a good time until they noticed that they were being photobombed by a ghost. Nothing out of the ordinary seemed to be going on when the photos were taken, but when they took a closer look, that's when they said they noticed a shadowy figure peering out at them from the second-story window. Natasha Oliver and her friends were hanging out in her hometown of Wem in Shropshire, U.K. Oliver told ABC News that she truly believes there is a ghost woman and her baby in that window. She and her friends freaked out after they saw the photo on her digital camera back in 2010, taken when they were hanging out on the front lawn of the unfinished home still being built at the time. Oliver said, "When we saw the ghostly figure, the boys climbed up the scaffolding to see what was up there, thinking maybe someone was watching, but there was nothing up there. There were no floorboards or anything." Though the photo was taken almost five years ago, Oliver said it recently got widespread attention after she commented on a Facebook post about a fake ghost picture. Though some on social media believe Oliver's photo could be photoshopped, she insisted it wasn't, and added she hopes to get in touch with professional photo analysts and paranormal experts to solve the mystery of the ghost in the window. The town of Wem, where the picture was taken, previously made headlines about reported paranormal activity in 1995 when a photographer claimed he captured an image of a little girl's ghost at the ruins of the town hall that was ravaged by a fire in 1677. Oliver concludes by saying, I didn't believe in ghosts before, but I do now. Actually, I've converted. Fake or real? Take a look at the photos yourself and let us know what you think. `Darkmatternews.com`.
 
-[02:18:00] Ross Mitchell:  
+[02:18:00] Ross Mitchell (recording):  
 It's not radio, but it is what's next. To cast your ray of light into the darkness. Please call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:18:12] Art Bell:  
