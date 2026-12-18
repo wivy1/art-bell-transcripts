@@ -735,7 +735,7 @@ That was pretty freaky.
 What were your impressions of Mark Burnett? He seems such a sweetheart on the regular Survivor, you know. But even on Eco-Challenge, he seems like a nice guy. But my God, the torture he directs!
 
 [00:40:40] Jennifer LaVoie:  
-I think he's a great guy. You know, he gets a bad rap sometimes, but he's a great guy. He's a smart, you know. I mean, God, he's a great marketer. And he loves the sport. I mean, you know, that guy greeted every single winning team that crossed the finish line. So no matter what time of day, what time of night you went through.
+I think he's a great guy. You know, he gets a bad rap sometimes, but he's a great guy. He's a smart, you know. I mean, God, he's a great marketer. And he loves the sport. I mean, you know, that guy greeted every single team that crossed the finish line. So no matter what time of day, what time of night you went through.
 
 [00:41:00] Art Bell:  
 So even all the way through the race, girls, you always had sweet thoughts about Mark Burnett every mile you went, right?
