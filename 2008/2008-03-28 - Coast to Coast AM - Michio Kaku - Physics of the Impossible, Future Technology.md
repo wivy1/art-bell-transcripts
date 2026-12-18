@@ -253,7 +253,7 @@ Hi, this is Nick from Rock Rapids.
 Hey, Nick.
 
 [00:30:42] Caller 6 (Nick):  
-I had a kind of a comment, a question, you know. Everybody's looking at how this housing market really affected the economy, and I wondered why none of George or your guests has ever mentioned the fact that with the subsidies they got on grain, you know, corn and whatnot.
+I had a kind of a comment, a question, you know. Everybody's looking at how this housing market really affected the economy, and I wondered why none of George or your guests has ever mentioned the fact that with the subsidies that they got on grain, you know, corn and whatnot.
 
 [00:31:00] Art Bell:  
 Yes.
@@ -769,7 +769,7 @@ Microsoft is beginning to look very seriously now at parallel processing because
 I'm sick of buying computers anyway.
 
 [01:07:01] Michio Kaku:  
-And also, by the way, this is actually, I think, a blessing in disguise, because if computing power just kept on exponentially growing, eventually we would have robots, perhaps smarter than us, and perhaps they would put us behind bars, make us dance, and throw peanuts at us as we dance for our robot masters. So maybe it's a good thing that computer power will gradually begin to sputter and perhaps seal off, level off at around 2020 or so. Otherwise, robots would become as smart as us.
+And also, by the way, this is actually, I think, a blessing in disguise, because if computing power just kept on exponentially growing, eventually we would have robots, perhaps smarter than us, and perhaps they would put us behind bars, make us dance, and throw peanuts at us as we dance for our robot masters. So maybe it's a good thing that computer power will gradually begin to sputter and perhaps seal off, level off at around 2020 or so. Otherwise, robots would become as smart as us at 2020.
 
 [01:07:34] Art Bell:  
 Professor, let's just stick with that for a second. Do you think that robots or machines, if they achieve that level, would inevitably see the illogic actions and thinking of the human of biological human being and take action?
@@ -1270,7 +1270,7 @@ And that's going to focus the SETI project. You know, once we identify which pla
 Oh yes.
 
 [01:59:45] Michio Kaku:  
-We thought the Wow signal was real, but other people have looked at it and says, "Well, it could be static." You know, so we're going to have to make sure that this is not static, rather than a real signal, not just static. But I think the big story is that we're going to be able to focus our attention on a handful of stars, and have a battery of radio telescopes, to eavesdrop on conversations with these aliens. And when that happens, by the way, I think we should not try to make contact with them. We don't know their intentions, right? And I think we should just listen rather than trying to send things to them and say, "Here we are, here we are," when we don't know what their intentions are.
+We thought the Wow signal was real, but other people have looked at it and said, "Well, it could be static." You know, so we're going to have to make sure that this is not static, rather than a real signal, not just static. But I think the big story is that we're going to be able to focus our attention on a handful of stars, and have a battery of radio telescopes, to eavesdrop on conversations with these aliens. And when that happens, by the way, I think we should not try to make contact with them. We don't know their intentions, right? And I think we should just listen rather than trying to send things to them and say, "Here we are, here we are," when we don't know what their intentions are.
 
 [02:00:26] Art Bell:  
 Is it your feeling that life is probably common?
@@ -1315,7 +1315,7 @@ Yeah, that's for a Type II civilization.
 Okay, could that actually happen, where you would encapsulate an entire galaxy into a sphere?
 
 [02:02:28] Michio Kaku:  
-Well, a Type I civilization harnesses the power of an entire planet. You know, they control the weather, they control volcanoes. We're about a hundred years from being Type I. You mentioned Type II, that is stellar, like the Federation of planets with the Enterprise. Yeah, that's a typical Type II civilization. Type III civilization would be galactic, like the Empire of Star Wars or the Borg of Star Trek. Galactic civilizations would be Type III. The Dyson sphere is a sphere that surrounds a star, allows you to use all the energy of a star, and that would be a Type II civilization because they can manipulate stars. They are immortal, by the way. Nothing known to science can destroy a Type II civilization. Comets can be deflected, ice ages can be delayed, even the death of their mother star is not catastrophic for Type II. They can either reignite their star, or move their planet, or simply leave.
+Well, a Type I civilization harnesses the power of an entire planet. You know, they control the weather, they control volcanoes. We're about a hundred years from being Type I. You mentioned Type II, that is stellar, like the Federation of planets with the Enterprise. Yeah, that's a typical Type II civilization. Type III civilization would be galactic, like the Empire of Star Wars or the Borg of Star Trek. Galactic civilizations would be Type III. The Dyson sphere is a sphere that surrounds a star that allows you to use all the energy of a star, and that would be a Type II civilization because they can manipulate stars. They are immortal, by the way. Nothing known to science can destroy a Type II civilization. Comets can be deflected, ice ages can be delayed, even the death of their mother star is not catastrophic for Type II. They can either reignite their star, or move their planet, or simply leave.
 
 [02:03:26] Caller 10:  
 Okay,
