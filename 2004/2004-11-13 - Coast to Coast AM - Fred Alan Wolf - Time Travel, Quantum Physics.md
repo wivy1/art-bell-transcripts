@@ -583,7 +583,7 @@ I have no doubt about it. In fact, I can't. It's on the drawing boards already.
 It is?
 
 [01:03:32] Fred Alan Wolf:  
-Yes, people are thinking about already. There's one famous physicist who is you might call the father figure of quantum computers. His name is David Deutsch, and in order for him to build quantum computers, he is already positing and writing the groundwork papers, the seminal papers right now on how time travel is an integral part of how these computers are going to operate. Another physicist is doing work in the lab trying to create artificial gravitational fields that are strong enough that they would squelch and distort time, slowing it down. So there's a number of real efforts going on here.
+Yes, people are thinking about it already. There's one famous physicist who is you might call the father figure of quantum computers. His name is David Deutsch, and in order for him to build quantum computers, he is already positing and writing the groundwork papers, the seminal papers right now on how time travel is an integral part of how these computers are going to operate. Another physicist is doing work in the lab trying to create artificial gravitational fields that are strong enough that they would squelch and distort time, slowing it down. So there's a number of real efforts going on here.
 
 [01:04:11] Art Bell:  
 Do you believe that a device will be created that would allow- Within the next hundred years?
@@ -625,7 +625,7 @@ Actually not. And that this is what's very surprising. You see, people who know 
 Yes,
 
 [01:10:27] Fred Alan Wolf:  
-That's the classical ways. And you know, I would say, sure, that's right, pre-quantum physics. But once you start grasping what quantum physics is telling us and how it operates, you begin to see another way of doing it. And two Israeli, a couple of Israeli physicists, one of them being the master physicist Yakir Aharonov, has come up with a way in which we can use a device in which you just have many, many little shifts of time, not big ones, little mini ones. But if you can add up a whole bunch of mini ones and get them all in like ducks in a row, you can get a huge time shift. Even though the device which is doing the shifting is putting little positive time shifts, slowing them down by a small positive amount. This computer, that you- quantum computer that you hook up to it, can put the device in a state in which you can shift backwards or forwards through time. Now, what gets shifted is also very interesting. It's a shift of the person inside the time machine, not the people outside. The world outside is going on, but the guy inside is actually getting younger or getting older.
+That's the classical ways. And you know, I would say, sure, that's right, pre-quantum physics. But once you start grasping what quantum physics is telling us and how it operates, you begin to see another way of doing it. And two Israeli physicists, a couple of Israeli physicists, one of them being the master physicist Yakir Aharonov, has come up with a way in which we can use a device in which you just have many, many little shifts of time, not big ones, little mini ones. But if you can add up a whole bunch of mini ones and get them all in like ducks in a row, you can get a huge time shift. Even though the device which is doing the shifting is putting little positive time shifts, slowing them down by a small positive amount. This computer, that you- quantum computer that you hook up to it, can put the device in a state in which you can shift backwards or forwards through time. Now, what gets shifted is also very interesting. It's a shift of the person inside the time machine, not the people outside. The world outside is going on, but the guy inside is actually getting younger or getting older.
 
 [01:11:48] Art Bell:  
 Oh, oh yes, really. So, in other words, you would not go back through time and remain at your current physiological age?
@@ -916,7 +916,7 @@ Grandfather paradox.
 Disappear.
 
 [01:24:39] Fred Alan Wolf:  
-How do you do that? How do you do that? Well, this guy David Deutsch came up with the solution that was so ingenious, and he published it, by the way, in several- first in the Physical Review, which is a prestigious journal, and he also published it in Scientific American. And if you, by the way, all these references are in my latest book.
+How do you do that? How do you do that? Well, this guy David Deutsch came up with the solution that was so ingenious, and he published it, by the way, in several places. First in the Physical Review, which is a prestigious journal, and he also published it in Scientific American. And if you, by the way, all these references are in my latest book.
 
 [01:24:58] Art Bell:  
 Okay.
@@ -1360,7 +1360,7 @@ Oh boy! And yes, is not only is it complicated, but there's no way that you can 
 And sure enough, everybody you ask about that one second before the Big Bang, well, they just sit there mostly, right?
 
 [02:04:56] Fred Alan Wolf:  
-Right. Well, there's nothing you can say, and I'm going to say that nothing. And you know, people may want to argue about it. That's good. We get people thinking about what's going on before the Big Bang. We're now beginning to look at things from a timeless, spaceless, unoriginated, unformed, unborn form, which is the place that I believe consciousness really resides.
+Right. Well, there's nothing you can say, and I'm going to say that nothing. And you know, people may want to argue about it. That's good. We can get people thinking about what's going on before the Big Bang. We're now beginning to look at things from a timeless, spaceless, unoriginated, unformed, unborn form, which is the place that I believe consciousness really resides.
 
 [02:05:20] Art Bell:  
 Anyway,
