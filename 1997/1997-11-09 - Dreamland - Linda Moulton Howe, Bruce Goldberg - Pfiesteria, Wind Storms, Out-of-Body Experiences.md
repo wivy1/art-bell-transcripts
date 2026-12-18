@@ -94,7 +94,7 @@ I think we are in a very serious time of damage everywhere we look, and that sci
 [00:15:25] Art Bell:  
 All right. Well, it's the $64 trillion question, and even that might underrate it. All right. It is the bottom of the hour. My guest this hour, with an expanded report, really, is Linda Moulton Howe from Philadelphia. Coming up at the top of the hour, after the top of the hour, it's Dr. Bruce Goldberg, and we will travel dimensionally. I'm Art Bell. This is Dreamland.
 
-[00:15:54] Announcer:  
+[00:15:54] Announcer (recording):  
 This is Dreamland with Art Bell. Now again, here's Art.
 
 [00:15:59] Art Bell:  
@@ -232,7 +232,7 @@ Thank you, Art.
 [00:36:11] Art Bell:  
 That's Linda Moulton Howe, and we'll be back with Dr. Bruce Goldberg in a moment.
 
-[00:36:18] Announcer:  
+[00:36:18] Announcer (recording):  
 This is Dreamland with Art Bell. Now here again is Art.
 
 [00:36:22] Art Bell:  
@@ -574,7 +574,7 @@ Yes, he does. I think he also controls the computer software in the museum too. 
 [01:17:01] Art Bell:  
 All right, we're at the top of the hour, and when we get back, I want to ask you about altered states, which of course is what we're talking about here, and how to reach them, and whether, or many other ways can be used to achieve them as well. Various chants. I'm sure you're hearing that. I could name many others, or one you might even make up that would enable you to enter an altered state and begin to travel into these various, well, universes. I guess universes, right? From an area near Dreamland, Area 51. This is Dreamland.
 
-[01:17:48] Announcer:  
+[01:17:48] Announcer (recording):  
 This is Dreamland with Art Bell. Now here again is Art.
 
 [01:17:53] Art Bell:  
@@ -829,7 +829,7 @@ Free of charge. If they send, if they just call my 1-800-KARMA-4-U number or 1-8
 [01:39:35] Art Bell:  
 And all right, well that's an irresistible offer actually. All right, Doctor, hold on. That's 1-800-KARMA-4-U. 800-KARMA-4-U. It's free. Can't go wrong. I'm Art Bell. My guest is Dr. Bruce Goldberg from an area near Dreamland. This is Dreamland.
 
-[01:40:01] Announcer:  
+[01:40:01] Announcer (recording):  
 This is Dreamland with Art Bell. Now here again is Art.
 
 [01:40:05] Art Bell:  
