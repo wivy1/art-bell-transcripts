@@ -42,10 +42,10 @@ All right, and so they would send it care of the publisher.
 Correct.
 
 [00:03:45] Art Bell:  
-All right, off we go to a land you mentioned, someplace in Louisiana. Hello there. You're on the air. Where are you coming from, actually?
+All right, off we go to a land you mentioned, someplace in Louisiana. Hello there. You're on the air. Where are you calling from, actually?
 
 [00:03:53] Caller 1:  
-I'm coming from Chalmette, Louisiana.
+I'm calling from Chalmette, Louisiana.
 
 [00:03:55] Art Bell:  
 All right.
@@ -63,7 +63,7 @@ Okay. All right. I just first of all, let me say I really enjoy your program.
 Thank you.
 
 [00:04:03] Caller 1:  
-And listen to you every Sunday night. Well, which station would pick you up in Laurel, Mississippi? Do you know offhand?
+And I listen to you every Sunday night. Well, which station would pick you up in Laurel, Mississippi? Do you know offhand?
 
 [00:04:10] Art Bell:  
 I don't even know where that is in Mississippi.
