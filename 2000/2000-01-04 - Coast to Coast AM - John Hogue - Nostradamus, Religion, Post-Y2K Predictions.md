@@ -538,7 +538,7 @@ Yes, we were talking about my newest book, Messiahs: The Visions and Prophecies 
 Yep. Okay. Before we launch into what we're going to do tonight about terrorism, and I certainly want to talk about that, I got a fax here from somebody named Brian. Brian says, Hey, Art, you've got to ask John Hogue about religion. He said on Dreamland, you can confirm or deny this, that people who need religion are quote weak and need to grow up end quote.
 
 [00:58:30] John Hogue:  
-Didn't say that.
+No, I didn't say that.
 
 [00:58:31] Art Bell:  
 You did say that.
@@ -580,7 +580,7 @@ It is in the context of what Whitley and I were talking about. We were looking a
 Huh?
 
 [01:00:25] John Hogue:  
-And the thing that usually happens is if you look in the past and see what people have done in the past expecting their messiahs, they usually have a lot of expectations, which over sometimes centuries have been garnished and changed and made even stronger. And people are waiting for certain kind of person to appear, and historically speaking, the person who actually does appear, who later with hindsight seems to be the one that was foreseen, like a Jesus, like a Buddha, ends up. Most vast majority of people miss it. Just look back two thousand years ago.
+And the thing that's usually happened there is if you look in the past and see what people have done in the past expecting their messiahs, they usually have a lot of expectations, which over sometimes centuries have been garnished and changed and made even stronger. And people are waiting for a certain kind of person to appear, and historically speaking, the person who actually does appear, who later with hindsight seems to be the one that was foreseen, like a Jesus, like a Buddha, ends up. The vast majority of people miss it. Just look back two thousand years ago.
 
 [01:01:02] Art Bell:  
 The vast majority of the people of the world miss Jesus.
@@ -643,7 +643,7 @@ Yes.
 The less I know, the more I experience. The less I know.
 
 [01:03:57] Art Bell:  
-Well, I've found the same thing. Hold on, John. We'll be right back after the break. Here at the bottom of the hour, a lot more time. It's going to be pretty controversial, I can already tell. Can't you? Do you feel your blood beginning to boil? I bet.
+Well, I've not found the same thing. Hold on, John. We'll be right back after the break. Here at the bottom of the hour, a lot more time. It's going to be pretty controversial, I can already tell. Can't you? Do you feel your blood beginning to boil? I bet.
 
 [01:05:15] Art Bell:  
 Actually, I never got to read this whole text by Brian, though John says he didn't quite say that. It says, "All right, ask John Hogue about religion." He said on Dreamland, "The people who need religion are quote weak and need to grow up." I wouldn't give a guy like that that time of day. He should not be a guest on your show, Brian. Well, he didn't say that precisely, although I would say that you got close in a way.
@@ -751,7 +751,7 @@ We take these things for granted, and that is the one thing a prophet scholar ha
 Can be explained.
 
 [01:16:18] John Hogue:  
-Will eventually be explained. We'll be able to measure. As I showed in 1000 for 2000, there were prophecies where we will be able to measure human thought. We will be able perhaps even to measure what we consider people who have departed. There, you know, why should our ability to get finer and finer tuned instruments end with the new millennium? It'll just continue. And so, with that, we, the thing that will also happen is as the old miracles become familiar, there will always be new miracles who take their place. And I think that will be an eternal experience.
+Will eventually be explained. We'll be able to measure. As I showed in 1000 for 2000, there were prophecies where we will be able to measure human thought. We will be able perhaps even to measure what we consider people who have departed. There, you know, why should our ability to get finer and finer tuned instruments end with the new millennium? It'll just continue. And so, with that, we, the thing that will also happen is as the old miracles become familiar, there will always be new miracles to take their place. And I think that will be an eternal experience.
 
 [01:16:55] Art Bell:  
 Can you name something that today we regard as a miracle?
@@ -811,7 +811,7 @@ So, so even in the very fundamental of where people pray to for so many centurie
 Oh, I understand.
 
 [01:18:55] John Hogue:  
-I am afraid my book, Messiahs, will probably get banned by every organized religion in the world because I tried to be equal opportunity even to the native peoples and to just to look at this very.
+I am afraid my book, Messiahs, will probably get banned by every organized religion in the world because I've tried to be an equal opportunity even to the native peoples and to just to look at this very.
 
 [01:19:08] Art Bell:  
 Would you say an equal opportunity skeptic or an equal opportunity debunker?
@@ -853,7 +853,7 @@ All I can say is, if you make me a martyr, you make my book sell even more. So t
 But if you're not around to collect the royalties, what's the diff?
 
 [01:20:05] John Hogue:  
-Well, that's a whole issue of that could cover a whole show. You know, it is. All I can say is that I'm aware of, very much aware that this is hurting a lot of people's feelings, but I am content that those feelings are borrowed. That we need, if we're going to make this new millennium a great millennium, we need to stop borrowing the last generation's thoughts, feelings, and borrowing them without investigating on our own. Unless that is broken, the cycle of misery that prophecy is cannot be broken. I'm anti-prophetic. I work on prophecies, but basically the point is that I see after 30 years of this that people, every generation is born to take on borrowed knowledge, identities, and dogmas, and it dooms them to repeat the miseries and the wars of the past in the future, and we could get away with that till this new century. We are too many of us, and it's too much a globally interconnected society for this fossilized tradition and habit to continue.
+Well, that's a whole issue of that could cover a whole show. You know, it is. All I can say is that I'm aware of, very much aware that this is hurting a lot of people's feelings, but I contend that those feelings are borrowed. That we need, if we're going to make this new millennium a great millennium, we need to stop borrowing the last generation's thoughts, feelings, and borrowing them without investigating on our own. Unless that is broken, the cycle of misery that prophecy is cannot be broken. I'm anti-prophetic. I work on prophecies, but basically the point is that I see after 30 years of this that people, every generation is born to take on borrowed knowledge, identities, and dogmas, and it dooms them to repeat the miseries and the wars of the past in the future, and we could get away with that till this new century. We are too many of us, and it's too much a globally interconnected society for this fossilized tradition and habit to continue.
 
 [01:21:11] Art Bell:  
 Let's try this out on you. You are one of the world's acknowledged experts, if not the best, on Nostradamus.
