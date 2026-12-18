@@ -2,7 +2,7 @@
 **Date:** 2000-02-17  
 **Host:** Art Bell  
 **Guests:** Lawrence Notts, Sonny Nestor, Katia Romanoff, Lauri Quinn Loewenberg  
-**Topics:** West Virginia Haunting, Dream Analysis, Spirits  
+**Topics:** West Virginia Haunting, Dream Analysis, Spirits
 
 [00:00:31] Art Bell:  
 From the High Desert and the Great American Southwest. Good evening or good morning, wherever you may be across this great land of ours, stretching from the Hawaiian and Tahitian island chains out west eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. And in a moment, we're going to tell you a ghost story. There are two gentlemen in West Virginia who are going to tell you what's going on back there right now. Not something that happened in the past. Something going on right now. So all of that directly ahead, and then we'll talk about dreams a little bit later. Because as you know, I've been having some pretty weird ones. We've got a lot to do tonight. So in a moment, we get underway in West Virginia.
@@ -155,10 +155,7 @@ I didn't strike nothing with my right hand.
 Was the pressure still on your left hand?
 
 [00:06:13] Lawrence Notts:  
-It it it released when I grabbed it. It released off my left hand.
-
-[00:06:18] Lawrence Notts:  
-My left wrist.
+It it it released when I grabbed it. It released off my left hand. My left wrist.
 
 [00:06:20] Art Bell:  
 All right. It was kind of then. Hello there. I'm here.
@@ -170,10 +167,7 @@ Yeah.
 Something like that.
 
 [00:06:27] Lawrence Notts:  
-It didn't speak at that time. It didn't make no noises at that time. But I I got up, went through the house, and checked everything, and and everything was peaceful and quiet, as it should have been.
-
-[00:06:39] Lawrence Notts:  
-I went back to bed, decided, well, I'll throw the other arm out on the other side of the bed and see what happened.
+It didn't speak at that time. It didn't make no noises at that time. But I I got up, went through the house, and checked everything, and and everything was peaceful and quiet, as it should have been. I went back to bed, decided, well, I'll throw the other arm out on the other side of the bed and see what happened.
 
 [00:06:46] Art Bell:  
 Oh, did you now? See, now I wouldn't have done that. I'd have been scared, you know what? This, and so I wouldn't have done that. But you did that. You put the other arm out.
@@ -215,10 +209,7 @@ Yeah.
 Yeah. All right. So then what? I mean, what what next? And where did where did this go? We're three years is a long time.
 
 [00:07:52] Lawrence Notts:  
-Yeah. Well, I asked it. I thought maybe it was good. I said, if you're good, touch my hand and grab me by the arm.
-
-[00:08:03] Lawrence Notts:  
-I said, I said, if you're good, touch my hand and grab me by the arm again. Grabbed it. Slid right down to my wrist and stopped. I said, well, if you're definitely bad, hit me on the hand. He hit me on the hand three times.
+Yeah. Well, I asked it. I thought maybe it was good. I said, if you're good, touch my hand and grab me by the arm. I said, I said, if you're good, touch my hand and grab me by the arm again. Grabbed it. Slid right down to my wrist and stopped. I said, well, if you're definitely bad, hit me on the hand. He hit me on the hand three times.
 
 [00:08:18] Art Bell:  
 He hit you on the hand.
@@ -316,7 +307,7 @@ Well, he was probably videotaping himself in bed.
 [00:12:53] Sonny Nestor:  
 Yes, he was.
 
-[00:12:55] Art Bell:  
+[00:12:53] Art Bell:  
 It was very boring to watch that.
 
 [00:12:55] Sonny Nestor:  
@@ -734,10 +725,7 @@ Every night. Well, recently, I think last week it skipped one night, and and may
 Probably doesn't make much difference to you because you've got to assume it's there if it's if it's there every other night.
 
 [00:37:27] Lawrence Notts:  
-Yeah.
-
-[00:37:28] Lawrence Notts:  
-So even even when don't get to shake in the bed, that thing can actually read your thoughts. Now the Bible says, guard well your thoughts, because even your thoughts are heard in heaven. So I thought that was a little bit extreme, but that thing I can think of. If I'm laying in the bed and I want to know if it's around, my first lay down or something, but still there. All I have to do is just think, monkey. Don't you shake the bed, and that bed will start up and down. I don't have to say nothing. All I have to do is just think it, and that thing can hear your thoughts just like if they was just as if he was talking out loud.
+Yeah. So even even when don't get to shake in the bed, that thing can actually read your thoughts. Now the Bible says, guard well your thoughts, because even your thoughts are heard in heaven. So I thought that was a little bit extreme, but that thing I can think of. If I'm laying in the bed and I want to know if it's around, my first lay down or something, but still there. All I have to do is just think, monkey. Don't you shake the bed, and that bed will start up and down. I don't have to say nothing. All I have to do is just think it, and that thing can hear your thoughts just like if they was just as if he was talking out loud.
 
 [00:38:07] Art Bell:  
 Lawrence, this is an important question. Have you given any consideration to whether this entity might just. I'm just asking this, Lawrence. Might be you.
@@ -1112,10 +1100,7 @@ That's fine. I can. Your friend said it was mostly boring until it happened. So.
 Yeah.
 
 [00:59:14] Art Bell:  
-Yeah,
-
-[00:59:16] Art Bell:  
-Yeah. You kind of outlined for me where on the videotape to look for it. All right. Okay. Okay, Lawrence. We'll be in touch, and we're gonna have someone call you. Thanks.
+Yeah, Yeah. You kind of outlined for me where on the videotape to look for it. All right. Okay. Okay, Lawrence. We'll be in touch, and we're gonna have someone call you. Thanks.
 
 [00:59:27] Lawrence Notts:  
 Okay then.
@@ -1208,10 +1193,7 @@ He would say they're demons. Now, what do you really think they are? Demons? Act
 Native Americans who have passed on have been disturbed and have unfinished business, and so they have not been stirred up into the ether, the gene pool mixed in and reborn. They are still a cluster of their original life form, their thoughts, their their whole spirit. That almost as though we're still living in the flesh, but it isn't. It's not a demon. Demons and angels are terms that we assign through the centuries as we grapple with these unseen entities, these clusters of of living people that are still left behind, even though they die. They have unfinished business.
 
 [01:09:36] Art Bell:  
-All right. So they're not going to fade away.
-
-[01:09:38] Art Bell:  
-All right. This man said, compasses would follow them around the room. The dog would chase them, the room would get cold. These things would lift his bed off the off the floor, bouncing it back and forth, grab him, gouge his eyes.
+All right. So they're not going to fade away. All right. This man said, compasses would follow them around the room. The dog would chase them, the room would get cold. These things would lift his bed off the off the floor, bouncing it back and forth, grab him, gouge his eyes.
 
 [01:09:56] Katia Romanoff:  
 Right. See, these are all like electromagnetic disturbances. They they can be measured, just like the radio waves are invisible, but they're in your room right now, helping you listen to the program.
@@ -1261,11 +1243,8 @@ Right,
 [01:11:32] Lauri Quinn Loewenberg:  
 And she just continued to build and build and build this house with stairs that led nowhere, doorways that would open into nothing for the rest of her life.
 
-[01:11:39] Art Bell:  
-What was the idea?
-
-[01:11:41] Art Bell:  
-What was the idea? Why was she do why doorways and to nowhere halls to nowhere?
+[01:11:40] Art Bell:  
+What was the idea? What was the idea? Why was she do why doorways and to nowhere halls to nowhere?
 
 [01:11:47] Lauri Quinn Loewenberg:  
 Confuse the spirits. She was trying to this house, and and she was hoping this would confuse the spirits.
@@ -1535,10 +1514,7 @@ Oh, great.
 As the fortune teller told you, you're entering this new phase, and you the barriers are coming down in your mind. All the doors come open when we sleep in our mind, and you're able to cross over to the other side. you've learned your lessons with with regular, typical dreams. You've accomplished what needed to be accomplished, and now the dream weaver is throwing this at you, saying, "Hey, how about this?" It wants to get your attention, to alert you to the other side again. In your profession, you deal with the paranormal every night.
 
 [01:33:19] Art Bell:  
-I'm not happy about this.
-
-[01:33:22] Art Bell:  
-I'm serious. I'm not happy about this.
+I'm not happy about this. I'm serious. I'm not happy about this.
 
 [01:33:24] Katia Romanoff:  
 You're not happy?
@@ -1637,10 +1613,7 @@ Yes. The reason for that is because it was so shocking to me that, of course, I 
 Right. It's always good to discuss a dream with someone. If you if you're not keeping a dream journal, it's good to discuss even not non paranormal dreams. Your normal, run of the mill dreams aren't run of the mill. Every dream has a message. But in your case, you're dealing with past lives here, the whole reincarnation issue. Have you whatever your spiritual tradition is, Art? Have you believed in reincarnation, or are you a disbeliever? So now perhaps these dreams are coming to you to say, "Hey, this is true." I mean, how personally? You know, I told you personally. I I really struggle with reincarnation.
 
 [01:37:29] Art Bell:  
-You're asking me a really, really hard question because I, I, I lean to answer it as best I can. I lean toward the concept of reincarnation. It seems logical to me that a person would. I'll come back to put it simply again and again until they get it right. You know the old schoolhouse earth thing. All of that seems like it's more logical than not to me. But I don't have conclusive enough evidence to say Art Bell believes in reincarnation.
-
-[01:38:07] Art Bell:  
-I think it's logical.
+You're asking me a really, really hard question because I, I, I lean to answer it as best I can. I lean toward the concept of reincarnation. It seems logical to me that a person would. I'll come back to put it simply again and again until they get it right. You know the old schoolhouse earth thing. All of that seems like it's more logical than not to me. But I don't have conclusive enough evidence to say Art Bell believes in reincarnation. I think it's logical.
 
 [01:38:10] Katia Romanoff:  
 It is. It's very, very logical.
@@ -1790,10 +1763,7 @@ Are they still going on?
 Yes. May I ask you how many instances of what I have just described to you you've heard of before? Is it is it rare or common or what?
 
 [01:49:05] Katia Romanoff:  
-It's neither rare nor common. Somewhere in in the middle there. I I hear say several cases of this per year. But now we've got many listeners, and it will be fun to to see how many have experienced it. Just two weeks ago, I I had a similar report. Really? Yeah. And I thought,
-
-[01:49:28] Katia Romanoff:  
-Wow.
+It's neither rare nor common. Somewhere in in the middle there. I I hear say several cases of this per year. But now we've got many listeners, and it will be fun to to see how many have experienced it. Just two weeks ago, I I had a similar report. Really? Yeah. And I thought, Wow.
 
 [01:49:28] Art Bell:  
 Now, now I'm not a dream researcher, but I have never heard of this before. You know, until it happened to me, I'd not heard of it or any reports of it, or I'd never had anything about it on my show either. With people saying this was happening to them, I've never had that.
@@ -1817,10 +1787,7 @@ Mhm. Oh, right. Definitely.
 Or at least it sure seems that way.
 
 [01:50:30] Katia Romanoff:  
-Uh huh. And that's why nightmares in the middle of the night will propel you into the waking state, so that you will remember them. A nightmare, above all, wants to be remembered, because it has the most powerful message for you.
-
-[01:50:43] Katia Romanoff:  
-These were positive ones, so don't be afraid.
+Uh huh. And that's why nightmares in the middle of the night will propel you into the waking state, so that you will remember them. A nightmare, above all, wants to be remembered, because it has the most powerful message for you. These were positive ones, so don't be afraid.
 
 [01:50:45] Art Bell:  
 Let me tell you this: these were not. Much as I say, I'm not real happy about this happening. These weren't nightmares.
@@ -1949,10 +1916,7 @@ Like the
 Sleeping pattern of a soldier.
 
 [01:55:51] Art Bell:  
-Yeah, maybe seven thirty, in the evening, from five to seven thirty or eight o'clock, even on if I'm lucky. And so that's my sleep schedule for the day, and so then I must pass through these various stages of sleep.
-
-[01:56:08] Art Bell:  
-A whole bunch of times.
+Yeah, maybe seven thirty, in the evening, from five to seven thirty or eight o'clock, even on if I'm lucky. And so that's my sleep schedule for the day, and so then I must pass through these various stages of sleep. A whole bunch of times.
 
 [01:56:09] Katia Romanoff:  
 Yes. Yes. That's going to bring you more psychic dreams too. Nap time when when when a person takes a nap in the afternoon, even if it's only for thirty minutes, some of the most psychic dreams. And when I say psychic, I mean of the soul. I don't mean the connotation that the word psychic has come to mean. I mean psychological. The most powerfully potent dreams will come during nap time. So you're kind of getting that. You're getting these naps. You're not deep getting into the deep layers of sleep where there's total dreamlessness.
@@ -2038,677 +2002,1325 @@ It would be nice if you could remember the dream, and and deal with it. But it's
 [02:00:03] Art Bell:  
 Gotcha. All right. Well, anyway, the heck with me. That's enough. I wanted to get that out, because I guess I wanted to see if other people were experiencing it. I wanted to run it by the two of you. What I want to do next is allow the audience to get in here and say what they want to say. And so that's what we'll do. As he grabs some more dream bummer music, irresistible.
 
-[02:02:20] Art Bell:  
-Good morning, everybody. We're headed toward open lines in a moment, and I've got some pretty interesting stuff for you. Well, you know, to me that sax has always been like a bit of soul, so I always let it go. Anyway, I do have some interesting items for you, and then open lines directly ahead. Stay right there. All right, I've got a number of comments, and then we're going to open the lines here, and here they come. Number one, I have not, for a long time, paid attention to the political world, and I still don't very much, for a lot of reasons. I used to be a registered. At one time, I was a registered Republican, and I get fed up with them, and so I became something else. I became libertarian, and that's to me the sign of a free thinker, and so it doesn't mean. Some people seem to think it means that I would go out and always vote for the Libertarian candidate. Well, that's bunk. And if that's what the Libertarians think, then they enlisted the wrong guy, or the wrong guy enlisted. Depending on how you want to look at it, my vote will go for the person that I think I have a chance of believing, and that that could be anybody, any party. And as I look at the landscape right now, I like Senator McCain. George Bush W gives me the creepies when I look at him. I get the creeps. I really like McCain. McCain's like a real guy to me. I guess he was a POW, as most of you know. And I don't know. When I listen to him, I just it sounds like the real thing to me. And when I listen to George W., it sounds like his dad to me. And sketchy as that is, those are my feelings about the political situation going on right now. Of course, McCain had a surprise and very big victory in New Hampshire, and now they're really scrapping down in South Carolina. So that's going to be the news through the weekend. Primary coming on Saturday, and it's going to be big news. It'd be interesting to see what occurs. I just wanted to say to those who know that I'm libertarian, if you think that means that I automatically vote that way, you're crazy, and I don't think that's really true of any party affiliation. You know, at least not for me. For some people, I guess when they join a party, they automatically pull the ballot for, you know, the person in that party. That that's not me. Never has been. Never will be. Now, check this out. Associated Press, tonight. Flaw found in Mars lander's design. Pasadena. A flaw in the design of NASA's Mars Polar Lander could have caused its engines cut off prematurely, while the 165 million dollar spacecraft was descending to the surface, said the engineers on Thursday. The glitch is the latest of several possibilities under investigation into why the spacecraft was not made has not made contact since December third. It was supposed to have gently landed. You'll recall to begin a 90 day mission to study Mars climate history. Other scenarios include the possibility that the spacecraft landed on some steep side of a canyon and toppled over, or the radios broke down. You know they don't know. But the late news is that the signals they thought they were getting from the lander have now been apparently ruled out by NASA as lander signals, and it was kind of interesting because you may recall Ed Dames said the lander burned up in the atmosphere, and even on the day that the story came in where they thought they had signals from the lander, Ed Dames said no, no. Remember what I said? It burned up in the atmosphere. Well, guess what? Now it looks like that's an equal possibility at the very least that it may have fallen into a canyon and can't get up. Although that would not account for the lack, of course, of the UHF signals. So the highest likelihood it seems to me now is that it did in fact burn up in the atmosphere. Now, the following is from is just hours old. You may have heard the reference Dr. Katia and Lauri made to our sun. The following is from Space Science News, February 18th. So you can check it out yourself. Subject: A coronal mass ejection heads for Earth. Space Science News for February 18th, 2000. Here comes the sun. A full halo-that's in quotes-full halo coronal mass ejection left the sun yesterday. apparently headed directly for Earth. When the leading edge of the disturbance reaches our planet, February 19th or 20th, it may trigger aurora and other geomagnetic activity. And then they go on to point to the full story. We'll try and get this up for you on the website. I'll pass this link on to Keith here shortly, and we'll get it up on the website. But if true, that certainly is very interesting. So is this, and I talked to Richard Hoagland about this earlier in the day. Reuters News: Sinking water levels have apparently revealed a granite sarcophagus of the ancient Egyptian god Osiris in a 30-meter deep tomb at the Giza pyramids. That, folks, is a quote from Zahi Hawass himself. Osiris, of course, one of the most important gods of ancient Egypt, who, according to mythology, was murdered by his wicked brother Seth. He was buried by Isis, his sister wife, and brought back to life as judge of the dead and ruler of the underworld. Dr. Hawass said the sarcophagus, which he dated 500 B.C. in the New Kingdom was surrounded by the remains of four pillars built in the shape of a hieroglyph called the House of Osiris. The excavation unearthed 3,000-year-old bones and pottery found in the underground water, he said. He said, quote, "I never excavated this shaft because it was always full of water. But when the water went down about a year ago, we began the adventure," he told Reuters. After dirt and most of the remaining water was cleared from the shaft located between the Sphinx and the pyramid, archaeologists found three underground levels with the submerged Osiris sarcophagus at the lowest. "Many people believed there were tunnels going to the Sphinx and another leading to the Great Pyramid, but only when we sent (get this, folks) a young boy into a tunnel in the west wall of the tomb shaft did we find this exciting discovery," according to Dr. Zahi Hawass. And then here's one more item that I really had to get on the air this morning. This is dated February 16th, Auckland, New Zealand, and you can find it if you want on Yahoo News. The headline is, "Global Sea Level Rise to Flood Parts of Tuvalu This Weekend." That's Tuvalu, T-U-V-A-L-U. Check this out. Global warming and the associated sea level rise will threaten residents of Tuvalu this weekend with tides. These are tides now, folks. Forecast to be higher than most of the islands they live on, according to a climate expert Wednesday. Homes, offices, the airport there, all expected to be flooded, underwater. So, what they're saying, scientists are saying, spring tides have been getting steadily higher, causing serious problems. But this month, they will get the highest ever. The island, home to about eleven thousand, the groundwater already has become undrinkable thanks to seawater intrusion. But according to one resident who says it's very hard to live here right now, shortly it apparently is going to be impossible to live there. Now, if global warming had any validity, depending on whether you want to believe in global warming or reject it and just believe in big cycles, when islands begin to disappear under the water, inhabited islands begin to disappear under the water. Then you've got to imagine something real is going on. Has nothing to do with storms or anything else. Simply consistently raising higher and higher tides. Now I will leave it to you because obviously the scientists have no clue, except they feel global warming. That's what they say, and I know a lot of you, for political reasons or reasons of whatever belief, reject the whole concept, which is fine. But you're going to have to make up a good reason for islands beginning to disappear. People who are going to have to begin evacuating islands because they're going to be gone under the water. Just something for you to ponder. First-time caller line, you're on the air. Hi.
+[02:02:38] Art Bell:  
+Writes the following about the first hour and a half: The man from West Virginia, this is Darrell, sounds absolutely genuine. I thought he was remarkably calm given the circumstances. There is no projection here; projection does not move beds and distort video images. My advice to him: If he can't get the hell out, I'd get the hell out, liquidate the property, and get a nice little condo in Wheeling. No demons or devils in this one; just good old-fashioned spirits of Indian origin, and they are not happy. And there may be a more complicated way around it. These are my words, but otherwise I agree with Darrell. Oh, here's a neat little capper from Dale in Vancouver, who reminds me of something that I had almost forgotten, but not quite. Dale writes, "Hey, Art, I recall a few months ago, one of your callers was going to conduct an experiment wherein he was going to send you some type of sign in your dreams. Could this be it?" And you know, Dale's right. I remember that call. It was short and sweet, and the guy said, "I'm going to conduct an experiment. You're going to find out in your dreams." I remember that. I do remember that. So, he says, "Forgive me for being vague on details. Perhaps one of your other listeners can provide more detail." You know what? I can do better than that. I can go back in the archives of my programs. Maybe one of you will do it and send me the sound file of that particular call. We don't have the archives up right now. Bad idea. We can go in the network if we can figure out when it was and get a tape of it. So, there you are. And then just one more item as we go back to the ladies. This from Doug in Phoenix. And the ladies are going to just love this. Ladies, have you been seeing the coverage of the tornadoes that have been hitting Georgia and ravaging the southeast in general?
 
-[02:13:47] Caller 1:  
-Oh, is this Art Bell?
+[02:05:08] Unknown Speaker 5:  
+Yeah, yeah.
 
-[02:13:48] Art Bell:  
-It is. Yes.
+[02:05:09] Art Bell:  
+Tornadoes don't generally occur in January and February; they don't happen. They happen in the spring, and they happen to a slightly lesser degree in the fall. But they're happening now because there's too damn much hot air coming up from the south, too much hot air, and so we're having this horrid, horrendous, violent weather. I guess more on the way now. We're having thunderstorms here in Nevada in February, something we never have. We had a light show that would rival the best, and winds and thunder and lightning and oh man, it just came roaring across here. And Doug in Phoenix sent me the following facts. I'll read all of it to you. It says, " Hi, Art, thanks for having the guy on from West Virginia. Now, I'm going to have to try to sleep with all the lights on. Thanks a bunch." He goes on though, could you do me a favor and ask your guests about a dream of mine that's becoming more and more frequent? I'm dreaming of tornadoes. I see these things coming, and I'm yelling at people to take cover. It always hits, and I can feel the winds and see the debris flying around me. What does it mean? And why are the dreams becoming more frequent? Thanks so much, and I've still got the lights on. Doug in Phoenix.
 
-[02:13:49] Caller 1:  
-Hi. I have an answer for the guy who has the force on the on the land of the burial ground.
+[02:06:31] Lauri Quinn Loewenberg:  
+Very well written. Tornadoes in dreams are symbols of mental torment. Something is tormenting him. Some situation, a relationship, something is causing him considerable discomfort in life. And notice in the dream that he feels that no one is listening to him. He's trying to warn others of danger.
 
-[02:13:56] Art Bell:  
-Native American.
-
-[02:13:57] Caller 1:  
+[02:06:53] Art Bell:  
 Yes.
 
-[02:13:57] Caller 1:  
-Yes, I'm Native American, and I think has something to do with it. Is on the burial ground, and he needs to contact a shaman for sure. He should get off of it, and there's something to call it like a sage.
+[02:06:54] Lauri Quinn Loewenberg:  
+And no one's listening. So he feels like someone in his life, part of this relationship, or someone involved in the same situation, is not listening to him. Yeah, that's
 
-[02:14:10] Art Bell:  
-So you would say, you know, he was warned that his life could be in danger, you agree with that?
+[02:07:04] Art Bell:  
+what I would expect to hear in standard dream interpretation. But you know, one of the dreams that you've listed here as at least a possibility is a precognitive dream. Can you rule that out?
 
-[02:14:17] Caller 1:  
-Yes, I think
+[02:07:18] Lauri Quinn Loewenberg:  
+No, but the requirement for a precognitive dream, of course, is that it occurs. So we have to then have it occur similar. It has to be almost exactly like the dream that he's having. He would have to see the same images, not just any tornado anywhere. It would have to be very similar to his dream situation. And of course, the other criteria is that he will have written this dream down, which he did, and dated it, and told someone else. And then it needs to occur. For instance, if he sees a tornado striking a certain town and the buildings, he needs to describe them. And then, if it, and then if it does hit that town, he sees the news coverage and it matches up. Then we have a nice, cut and dry case of a precognitive dream. Otherwise, it's not.
 
-[02:14:18] Art Bell:  
-You do.
+[02:08:09] Art Bell:  
+Well, I just hope it doesn't relate to these changing climate, climactic conditions that we're seeing.
 
-[02:14:18] Caller 1:  
-So, I really believe so. And it's amazing it hasn't happened before. You know, I think maybe it has, but no one's ever believed it.
+[02:08:15] Lauri Quinn Loewenberg:  
+I've heard, read something this morning about the solar flares causing it. There's all these new sunspots just appeared this morning, February seventeenth.
 
-[02:14:27] Art Bell:  
-Well, you know, it's really easy to advise somebody to get the heck out, and I understand that. But when when the land is generational, it's been passed on down to you. When you're disabled, when you've built your own house, when you've lived there all your life, then maybe it's not so easy. It's easier for us to say than it would be for him to.
-
-[02:14:48] Caller 1:  
-Also, with Indians, I mean, think about what they've been through. They've lived there for generations themselves. You know.
-
-[02:14:54] Art Bell:  
-Yeah, you're right. You know, you're right. Maybe
-
-[02:14:58] Caller 1:  
-That sage might help.
-
-[02:15:00] Art Bell:  
-Sage advice or sage sage.
-
-[02:15:02] Caller 1:  
-No sage as far as
-
-[02:15:05] Art Bell:  
-Sage plant. Sage plant, huh?
-
-[02:15:05] Caller 1:  
-Yes.
-
-[02:15:06] Art Bell:  
-All right.
-
-[02:15:07] Caller 1:  
-Well, that does help.
-
-[02:15:08] Art Bell:  
-Let's consider that. Pass on then. I think sage wisdom is a good idea too, and the wisdom might be to get the hell out. It is really easy advice to dispense, as you know. We dispassionately, to some degree at least, sit here and we're not in his shoes, in his house, on his land. And so it's easy to say, and for him, understandably, I mean, after all, his mother left, his fiance left, and he's lost a lot of the people, friends that he knew, who will not come round anymore. So I don't know. People make their choices, I guess. You know, wild card line. You're on the air. Hi.
-
-[02:15:51] Caller 2 (Missing Learjet Tim):  
-Hey, Art. It’s I'm Missing Learjet Tim from Cold Lake, Alberta, Canada.
-
-[02:15:54] Art Bell:  
-Yes, sir. I'm fine.
-
-[02:15:56] Caller 2 (Missing Learjet Tim):  
-You know, I should give you an update on the astronauts, but maybe I'll do that another time. Is there's an interesting story that happened up here in the second group? But
-
-[02:16:06] Art Bell:  
-Second group. What do you mean?
-
-[02:16:08] Caller 2 (Missing Learjet Tim):  
-Second, there. We've had two groups of astronauts up here training for cold.
-
-[02:16:11] Art Bell:  
-Oh, that's right. Up in Canada, training. Yes.
-
-[02:16:14] Caller 2 (Missing Learjet Tim):  
-Yeah. Up here on the just off of our base.
-
-[02:16:16] Art Bell:  
-Right. Right.
-
-[02:16:17] Caller 2 (Missing Learjet Tim):  
-First group had a had a very easy goal. It was plus just below zero during the day. But second group, it was minus up to 37 at night.
-
-[02:16:29] Art Bell:  
-Well, they got more severe training.
-
-[02:16:31] Caller 2 (Missing Learjet Tim):  
-Yeah, yeah. This third group comes in in March, and by then it should be maybe the grass will be growing. Who knows? But you know, your favorite movie, one of one of your best movies, is the Seventh Sign with Demi Moore.
-
-[02:16:42] Art Bell:  
-That's right.
-
-[02:16:43] Caller 2 (Missing Learjet Tim):  
-And I was just thinking about something earlier tonight. Remember when the signs is when all the fish started dying and showing up on the shores? And you know what happened in Europe? The Danube, the rivers leading into it.
-
-[02:16:57] Art Bell:  
-I sure do. The
-
-[02:16:58] Caller 2 (Missing Learjet Tim):  
-Fish destruction.
-
-[02:16:59] Art Bell:  
-I know. Did
-
-[02:16:59] Caller 2 (Missing Learjet Tim):  
-Anybody mention this or even thought of
-
-[02:17:02] Art Bell:  
-That? You know what? It's far beyond that. It's cyanide, but now it's heavy metal, and they say the heavy metal released is actually in the long run far more dangerous. The rivers could have been brought back. The cyanide would have eventually dissipated, but the metals will keep it dead, down to the microbial level, for actually years and years and years. They have no idea, perhaps even permanently, from our point of view as mortals. Can you imagine killing that?
-
-[02:17:33] Caller 2 (Missing Learjet Tim):  
-That's that's never happened before. I don't think to that level, anyways.
-
-[02:17:38] Art Bell:  
-Well, there was Chernobyl. That was a pretty permanent disaster.
-
-[02:17:42] Caller 2 (Missing Learjet Tim):  
-Yeah, and they're reaping the benefits of that in Europe still because of that.
-
-[02:17:45] Art Bell:  
+[02:08:23] Art Bell:  
 I know.
 
-[02:17:46] Caller 2 (Missing Learjet Tim):  
-You know, from Chernobyl.
+[02:08:25] Lauri Quinn Loewenberg:  
+Bizarre.
 
-[02:17:47] Art Bell:  
-And then the sarcophagus they built over that is crumbling, and there are there thoughts that it is not not safe, and there could be an explosion at Chernobyl. They don't know what's going to happen, so we're making some really big, bad, permanent mistakes, and permanent at least from our mortal point of view. In the long run, cosmically everything will be all right.
+[02:08:25] Art Bell:  
+I know, and there you can't rule out the fact that the sun has a grand effect on our weather, and the sun is doing backflips right now.
 
-[02:18:11] Caller 2 (Missing Learjet Tim):  
-Hey, funny story. Funny story. The astronauts. You want to hear this one, Art?
-
-[02:18:15] Art Bell:  
-Yeah, sure.
-
-[02:18:16] Caller 2 (Missing Learjet Tim):  
-Okay, this is kind of inside information. So if the NASA people are listening, just sit back and relax, okay? But the first group of people that came in, they were payload specialists and whatnot, like nuclear scientists, the whole nine yards.
-
-[02:18:31] Art Bell:  
-Yeah.
-
-[02:18:31] Caller 2 (Missing Learjet Tim):  
-Anyways, it was a beautiful summer's day in the middle of the winter, and they had an easy goal. And the guy in charge of the camp decided that it was time to move the camp because it's all about working together and doing what you're told.
-
-[02:18:47] Unknown Speaker 5:  
-Yeah.
-
-[02:18:48] Caller 2 (Missing Learjet Tim):  
-So, anyways, he said it was two o'clock in the afternoon. He said, " Beautiful day. It was just above zero. Okay, we're moving the camp." Yeah. And I guess the rest of the people didn't want to do it, and they got together and they came back to the guy in charge, who was a sergeant major retired from the Canadian Forces, the old British sergeant major. Yeah. And they said, " Well, this is the way it works. Not speaking for NASA, but as a group, we're on the shuttle. If we want to do something, we get together, we have a discussion, and if we decide that we're not going to do it as a group, we make the decision, and that's the way it works. So we're not moving camp. So he just let it ride, and he waited till two o'clock that morning.
-
-[02:19:26] Art Bell:  
+[02:08:33] Unknown Speaker 6:  
 Yes.
 
-[02:19:27] Caller 2 (Missing Learjet Tim):  
-And he did a complete bug out. You're ex Air Force. You know what a bug out
+[02:08:34] Art Bell:  
+I know that's all true. We're at a solar maximum. No question about it. We're going into a strange time. I always thought the time between January and April, or May, you know, May 5th, we get this alignment of the planets and all that. I thought it was going to be a very interesting time, and so far, it's not at all disappointing me. It's a very, very interesting time. It's
 
-[02:19:30] Art Bell:  
-Oh yeah.
+[02:08:59] Lauri Quinn Loewenberg:  
+a rocky time of transition for the planet. What exactly is happening?
 
-[02:19:30] Caller 2 (Missing Learjet Tim):  
-Yeah, they did a bugout.
+[02:09:04] Art Bell:  
+Exactly. All right.
 
-[02:19:32] Art Bell:  
-Not only that, but I'm an ex Air Force medic, so I really know what it is.
+[02:09:05] Lauri Quinn Loewenberg:  
+All the cosmic influences are influencing our website, and I need to mention that because we are getting a ton of emails right now from your listeners, and yes, our website is having some glitches, but they are being worked on as we speak this very moment.
 
-[02:19:35] Caller 2 (Missing Learjet Tim):  
-Yeah, that's right, big time. So two o'clock in the morning at minus twenty five to move the camp. So the repercussions of that hit hit big time. Hit Texas, and the head of NASA training for the astronauts flew up the next day.
+[02:09:25] Art Bell:  
+Well, if you give out your website address, it's linked, of course, from our website, and that's why you're getting the traffic. But if you give it out, good luck. Go right ahead. Be my guest. But
 
-[02:19:50] Art Bell:  
-Yeah.
+[02:09:38] Lauri Quinn Loewenberg:  
+thedreamzone.com, and we are not getting a lot of the information that you people are sending in through the submit your dream page and the gift zone page. We are not getting that information. So please bookmark the site and keep checking back. We're very proud of it. We're just having a few minor
 
-[02:19:50] Caller 2 (Missing Learjet Tim):  
-Read the riot act to the guys, and said, "Listen, if you're told to do something, you will do it."
+[02:10:01] Art Bell:  
+glitches.
 
-[02:19:55] Art Bell:  
-Yeah.
-
-[02:19:56] Caller 2 (Missing Learjet Tim):  
-And since that, things are really on track now, and they've got another course coming down.
-
-[02:20:01] Art Bell:  
-All right, well, listen, I've got to go because we're at a break point here. I appreciate it, and particularly your description of a zero day is beautiful.
-
-[02:20:20] Art Bell:  
-Wonder what they do on the radio up there in the morning, you know? It's zero out there and it's beautiful. Welcome to the day they say on their morning shows. Question mark.
-
-[02:22:52] Art Bell:  
-We have now confirmed the link, and if you'll go to my website, the story that I read you earlier is available for your perusal. We've got a link up right now, and if Keith would be kind enough, because of the importance of this, to please put a link in the latest news so you see it right away when you go on the web page. You know what I mean, right, Keith? The headline reads, "Here comes the sun." This is for space science news for February 18, 2000. In other words, a few hours ago, and it's called "Here comes the sun." A full halo coronal mass ejection left the sun yesterday. Apparently headed directly for Earth. When the leading edge of the disturbance reaches our planet on February 19th or 20th, it could trigger aurora and other geomagnetic activity. And we're going to take you to the full story. Now, there are other associated problems with such a big blast from the sun, which could include disruption, obviously, of telecommunications. It could even in a very severe form, knock out satellites and do all kinds of things. So if you'll check my website, post haste, I'm sure you'll find the full story, which begins as I just suggested. Here comes the sun.
-
-[02:24:44] Art Bell:  
-Well, all right. Yes, indeed. I'm on the page myself right now. It's on the links page. I would have to check back, but when you get on the left-hand side, you'll see related links, and you can click on that. Keith, I'm sure is about to get it under the latest news items, so that you can just easily do it from the front page for a while here. But they have this really neat picture of this incredible halo, a full 360 degree halo, leaving the sun and blasting in literally all directions. Pretty neat stuff on my website right now. It says website links mentioned on air are posted here. Just click on that. It takes you to the links. When you get to the links, just go down to something called "Here Comes the Sun," and take a look. And the effects of this apparently will arrive here on Earth on the 20th. So if you begin to see aurora, you'll know why. In the meantime, go up to my website and take a look. This is wild. On the international line, you're on the air. Hello,
-
-[02:25:51] Caller 3 (Wolfe):  
-Mr. Bell.
-
-[02:25:51] Art Bell:  
-Yes. Hi.
-
-[02:25:53] Caller 3 (Wolfe):  
-Name's Wolfe from Winnipeg, Manitoba, Canada.
-
-[02:25:56] Art Bell:  
-Welcome.
-
-[02:25:57] Caller 3 (Wolfe):  
-Hi. Got a story at reality. I was hoping you can help me. Is it sort of like your Paris trip you had years ago? Yes. But it was a conscious thing. I was going along one time with a buddy of mine hunting, And you-you
-
-[02:26:16] Art Bell:  
-Going to tell me you had an out-of-body experience while you were hunting?
-
-[02:26:20] Caller 3 (Wolfe):  
-Well, no, we were going to the hunting lodge there. Yeah. Driving down the road in the pickup truck, I was a passenger. That's good. I was going along, and we were basically having a, you know, an Art Bell discussion, you know, UFOs, hunting, and such. So there may
-
-[02:26:42] Art Bell:  
-There may be your basic problem right there.
-
-[02:26:44] Caller 3 (Wolfe):  
-Well, and he thinks of himself as a bit of an armchair, I guess, psychiatrist or whatever. Anyways, he he said, "Will you ever try astral projection?" And I go, "Well, what's that? How do you do it?" So he described, you know, what you do. You know, you leave your body. I go, well, okay. He says, basically, he says, you concentrate, you build a television set in your mind, and you fill in the television screen with what you see in front of you, and then you push yourself into it.
-
-[02:27:20] Art Bell:  
-Really? And so you riding along, thought, ah, what the heck, and tried it.
-
-[02:27:25] Caller 3 (Wolfe):  
-Exactly. I do the old Canadian thing. I put the old toque over my head. I concentrate better over my eyes. And I build, you know, the screen of the this old, you know, dash on the truck there.
-
-[02:27:37] Art Bell:  
+[02:10:01] Lauri Quinn Loewenberg:  
 Yes.
 
-[02:27:38] Caller 3 (Wolfe):  
-And the road and everything. And I go, okay, I'm all set.
+[02:10:03] Art Bell:  
+Not Y2K related, though.
 
-[02:27:43] Caller 3 (Wolfe):  
-And then he says, okay, yourself into it." So I pushed. I pushed in. Push forward. It's not working, right? Obviously. So I go, " Okay, well, I'll try pushing back." So next thing you know, what? Pow! I'm out of my body. I'm in the back of the bed of the truck. I go.
+[02:10:05] Lauri Quinn Loewenberg:  
+No. No. Probably sunspot related. Sunspot related, you know, it's one of those X flares.
 
-[02:28:03] Caller 3 (Wolfe):  
-Okay. All right.
+[02:10:12] Art Bell:  
+Yeah, yeah, I know. We're having X flares. I'll take a look here in a minute. All right, I promised the audience some time with you, so here we go. First-time caller line, you are on the air with Doctor Katia and Lauri. Hi.
 
-[02:28:06] Art Bell:  
-I wouldn't go. Okay. All right. I'd go. Yeah.
+[02:10:25] Caller 1 (Denise):  
+Hi, this is Denise.
 
-[02:28:09] Caller 3 (Wolfe):  
-Well, yeah. Holy. You know.
+[02:10:26] Art Bell:  
+Hi, Denise. You're going to have to be good and loud. Talk right into that phone.
 
-[02:28:12] Art Bell:  
-Something.
+[02:10:30] Caller 1 (Denise):  
+Great. I had kind of a question for the man that had cut down the timber.
 
-[02:28:13] Caller 3 (Wolfe):  
-Yeah, going through my mind at the time. I go, "Okay." You know, wind's blowing through my hair, but I don't feel any temperature. So, like, you know, you can feel the wind and everything, but in stars are out and everything, and I'm sitting in the back of the bed of this truck. So I bend down there and I look inside the back of the, because it has the big window in the back, and I look, I look inside, and there's me.
+[02:10:35] Art Bell:  
+Well, he's not here right now.
 
-[02:28:34] Art Bell:  
-There's the back of your own head.
+[02:10:37] Caller 1 (Denise):  
+Well, you know, I am listening through the internet, so I'm having to hang up every time I need to call. Oh. I may have missed something. I was just wondering if he had talked to the ghost that he was seeing.
 
-[02:28:36] Caller 3 (Wolfe):  
-No, no, I'm in the back of the truck, like sitting, you know, in the bed of the truck.
+[02:10:51] Art Bell:  
+I asked him that very question, and he said the entities were communicating in a language that he could not understand. He thought it might be Native American or foreign in some manner. He couldn't make out. He said he would hear voices as if they were in the other room, and when you go to that room, then it's as in, like the room you came from. Okay.
 
-[02:28:40] Art Bell:  
-Yeah, yeah. Oh yes. I no, I understand, but you look into the truck, and you.
+[02:11:16] Caller 1 (Denise):  
+Right. I, you know, because I was given some very pertinent information when I was having a similar, you know, not not exactly the same, but when I was having an entity that was visiting me, I was given the information that if you speak directly and ask them who they are and what they want, they either have to answer you or leave.
 
-[02:28:44] Caller 3 (Wolfe):  
-Yeah, so I bend down and I look inside the truck. Hey, like you know, there's my buddy driving, and there's me looking straight ahead.
+[02:11:40] Art Bell:  
+You know what? In normal circumstances, I would say you're probably right. But if you have cut down timber on a Native American graveyard and people have dug up the graves, you may be in more serious paranormal trouble.
 
-[02:28:51] Art Bell:  
-And so you're seeing the back of your head, aren't you?
+[02:11:58] Caller 1 (Denise):  
+Well, I definitely agreed in listening to what Doctor Daryl had to say.
 
-[02:28:53] Caller 3 (Wolfe):  
-Right. Yeah, with my tooth gun and everything. Hey.
+[02:12:04] Art Bell:  
+Oh yes. Getting the hell out of there, getting a nice little condo.
 
-[02:28:55] Art Bell:  
-Oh.
+[02:12:08] Caller 1 (Denise):  
+Either that, or you know, the person that said the shaman that was a definite a definite good thing to say. You know, a little sage is definitely helpful.
 
-[02:28:55] Caller 3 (Wolfe):  
-He's looking over at me and he's driving. He's looking over me. So. Okay. I'm going. All right.
+[02:12:20] Art Bell:  
+Wasn't that you, Doctor Katia?
 
-[02:29:01] Art Bell:  
-Only Canadians take things like this. Okay. So there I was sitting. Yeah.
+[02:12:22] Caller 1:  
+Pardon?
 
-[02:29:06] Caller 3 (Wolfe):  
-So I, I figure, okay, I'll try that pushing forward thing that way.
+[02:12:23] Art Bell:  
+Wasn't that you that mentioned the shaman?
 
-[02:29:09] Art Bell:  
-Good.
+[02:12:25] Katia Romanoff:  
+Yes, yes. Shaman would would help make a cultural bridge.
 
-[02:29:10] Caller 3 (Wolfe):  
-I see. You know, my feet come up and I'm floating up over the back of the bed of the truck. Hey.
+[02:12:31] Art Bell:  
+Okay. Well, listen. Thank you, dear.
 
-[02:29:14] Art Bell:  
-Oops.
+[02:12:33] Caller 1 (Denise):  
+Thank you very much, and enjoy your dreams.
 
-[02:29:15] Caller 3 (Wolfe):  
-All right. Okay. So.
+[02:12:36] Art Bell:  
+You too. All right. You too, indeed. East of the Rockies. You're on the air with Doctor Katia and Lauri. Hi. Hello.
 
-[02:29:17] Art Bell:  
-Aren't you beginning to get concerned a little? Yeah.
+[02:12:44] Caller 2:  
+East of the Rockies.
 
-[02:29:20] Caller 3 (Wolfe):  
-Exactly. I, yeah, I've wanted to tell somebody for some time there. Anyways, so I, I go along, and I push a little bit further, a little further, and I'm like right over the the lights now, eh, of the front of the truck, eh, and you know,
+[02:12:45] Art Bell:  
+That's you. Yes. Yell at us, sir. You're not too loud either.
 
-[02:29:37] Art Bell:  
-Any any further than that, and the truck is going to go thumping over you.
+[02:12:49] Caller 2:  
+Well, first, I wanted to say how much I love your show.
 
-[02:29:41] Caller 3 (Wolfe):  
-Well, no, I'm not sure.
+[02:12:52] Art Bell:  
+Thank you.
 
-[02:29:41] Art Bell:  
-Your astral body, that is.
+[02:12:52] Caller 2:  
+Because it so closely relates to my life and my experiences, like paranormal and psychic and everything. But I had one quick comment for the man from West Virginia, which was, it might have to do with the trees, because you're familiar with the term "knock on wood."
 
-[02:29:41] Caller 3 (Wolfe):  
-Yeah, but I'm up over the truck, eh? Well, okay. So I, I look down and there's the mist and there's the you know the lines on the road and everything. Okay. That's when I kind of freaked out a little bit, eh? So I go at the back of the in the bed of the truck again, eh? okay, so I get a little more nerve up, and I try it again. I get up, floating again. I go past the the lights. I just figure, well, I'll just follow the road, eh? So I take basically a mental note of all the traffic that I see as long as I'm going along the way. Way off in the distance, I see these transport, or it turns out to be a transport. These lights turn out to be a transport track, and then a motorcycle, and then this, and then that, and you know, taking mental note of the traffic,
+[02:13:14] Art Bell:  
+Knock on wood, yes.
 
-[02:30:29] Art Bell:  
-Right?
+[02:13:16] Caller 2:  
+Yeah, well, it comes from Indian tradition.
 
-[02:30:30] Caller 3 (Wolfe):  
-So I'm going along, going along. I might have gone maybe you know 10, 15 miles. Suddenly, everything disappeared. There was nothing. There was no stars. There was no road. There was no nothing. It was just blackness. I think. Okay, what did I do?
+[02:13:20] Art Bell:  
+Oh, does it?
 
-[02:30:48] Art Bell:  
-What did you do?
+[02:13:21] Caller 2:  
+They believed that evil spirits resided in the trees.
 
-[02:30:49] Caller 3 (Wolfe):  
-I just waited, basically. I I waited. It seemed like I waited for you know just a few minutes, maybe five minutes, and then everything came back into focus again.
+[02:13:27] Art Bell:  
+Oh, really?
 
-[02:30:58] Art Bell:  
-In your body?
+[02:13:28] Caller 2:  
+Yes. And by knocking on the wood, you were acknowledging their existence. So, by selling these trees, he was essentially selling their homes.
 
-[02:30:59] Caller 3 (Wolfe):  
-No, no, no, no. Like I'm going down the road, and I'm just sitting out there in the middle of nowhere. I'm just like there's nothing. There's suddenly I. Well, what did I do? Go out of the universe? I.
+[02:13:38] Art Bell:  
+I had no idea that was the origin of that phrase.
 
-[02:31:08] Art Bell:  
-Yeah, exactly. All right, so.
+[02:13:42] Katia Romanoff:  
+Well, there's also a Druid and Celtic tradition of the knock on wood. Exactly what he's saying. You would knock on the trees to pay tribute to them. They weren't necessarily evil spirits. Although some later did attribute a negative connotation to the trees. But remember, trees were worshipped by the Celtic people. That's why we have Christmas trees in our houses for a very un-Pagan holiday. We bring in this pagan symbol of the northern religions that the tree does have a spirit, the living thing.
 
-[02:31:09] Caller 3 (Wolfe):  
-I you know I don't have anybody to talk to. I'm just by myself here alone.
+[02:14:16] Art Bell:  
+So, in other words, somebody going in there with a chainsaw and willy-nilly cutting these things to the ground to stumps was a not like knocking on wood.
 
-[02:31:13] Art Bell:  
-I got you. So you're
+[02:14:30] Caller 2:  
+Exactly. But about dreams, I wanted to ask. I forgot the doctor's name and Lauri. Doctor
 
-[02:31:14] Caller 3 (Wolfe):  
-So I wait and I wait, and like I said, everything came back into focus. It was sort of like if you can imagine a good analogy, be like coming out of hyperspace in Star Wars.
+[02:14:41] Art Bell:  
+Katia and Lauri.
 
-[02:31:26] Art Bell:  
-I hear you.
+[02:14:43] Caller 2:  
+Doctor Katia. about like psychic dreams. Like I find that I get them frequently, but uncontrollably. And one of the dreams I had was seemed in real time, like actual time. I fell asleep in class.
 
-[02:31:27] Caller 3 (Wolfe):  
-Suddenly, you know what I mean?
+[02:15:03] Unknown Speaker 7:  
+Huh.
 
-[02:31:28] Art Bell:  
-Yes.
+[02:15:04] Caller 2:  
+And everything that went on in the class was going on in my dream. Up until the point when the teacher walked over to my desk, raised his hand, and proceeded to bring it down. And like about six inches away from the desk, the dream ended. I heard a slam, and I jumped up.
 
-[02:31:30] Art Bell:  
-So how did you get back to your body?
+[02:15:30] Art Bell:  
+Yeah, I.
 
-[02:31:32] Caller 3 (Wolfe):  
-Well, I figure, okay, everything's cool. All right. Oh, I went down the road a few more miles, and I figure, okay, well, maybe I should start hitting back. So I call it, I call it relaxing. Is that what you do? What that's right?
+[02:15:31] Katia Romanoff:  
+Okay, caller.
 
-[02:31:47] Art Bell:  
-Is that what you call it?
+[02:15:32] Art Bell:  
+Actually, caller, you're lucky. My teacher, my Latin teacher, used to rap my knuckles.
 
-[02:31:49] Caller 3 (Wolfe):  
-Yeah, I call it just relaxing. Like I just sort of like shrugged my shoulders, relaxed, and I was at the back of the truck again.
+[02:15:37] Caller 2:  
+I'm not allowed to do that anymore.
 
-[02:31:54] Art Bell:  
-Maybe after the thirty-fifth time you've done it, but this experience to me, as a first experience, sounds flat terrifying.
+[02:15:40] Art Bell:  
+Yeah, I guess not. Doctor?
 
-[02:32:03] Caller 3 (Wolfe):  
-That's probably why I've never tried it since. But that was one of the questions I was going to get to you there eventually. So okay, I relax some more, and I'm at the back of the truck, right? Yep. Or and I relax some more, and then I'm back in myself.
+[02:15:43] Katia Romanoff:  
+Part of your brain was asleep, and part of it was awake. Believe it or not, that does happen. So part of you, you were like in a trance state. It's a very very powerful state to be in. Lots of good things can happen, but in that case, you were just frozen in a trance-like state because part of the brain was awakened, part was asleep.
 
-[02:32:16] Art Bell:  
-Back in yourself, right?
+[02:16:04] Lauri Quinn Loewenberg:  
+The part of your brain that senses outside influences had not shut down yet. You probably had not gone deep enough into sleep for that to happen, so you were still aware of the teacher approaching.
 
-[02:32:18] Caller 3 (Wolfe):  
-Back back in my body.
+[02:16:17] Katia Romanoff:  
+And a good thing too; you would have fallen off your chair.
 
-[02:32:19] Art Bell:  
-Yes.
+[02:16:21] Caller 2:  
+What I was wondering is how could I like see everything that was going on in my dream? That's what really puzzled me. I could see what he was writing on the board.
 
-[02:32:19] Caller 3 (Wolfe):  
-So I relate this whole story to my buddy, and I tell him all the traffic I saw and the farmhouses and you know.
+[02:16:34] Art Bell:  
+In other words, you were let's see, you were actually asleep, no question about it.
 
-[02:32:26] Art Bell:  
-Can I make a Can I make a guess?
+[02:16:38] Caller 2:  
+No question about it.
 
-[02:32:28] Caller 3 (Wolfe):  
-Shoot.
+[02:16:39] Art Bell:  
+But you were dreaming the literal reality and the literal timeline that was going on in the classroom at the time. That's pretty weird.
 
-[02:32:28] Art Bell:  
-You guys get to your destination, and your friend refuses to give you a gun.
+[02:16:49] Caller 2:  
+Yeah, it
 
-[02:32:35] Caller 3 (Wolfe):  
-Oh no! Well, should have. It gets worse. So I I just finished relating this whole story to him, right?
+[02:16:49] Art Bell:  
+is. You're
 
-[02:32:42] Art Bell:  
-Yes.
+[02:16:50] Lauri Quinn Loewenberg:  
+probably hearing everything going on, and it's registering in your brain, and your dreaming mind is filling in.
 
-[02:32:43] Caller 3 (Wolfe):  
-And way off in the distance, there's that transport truck, and then the motorcycle and then the farmhouse.
+[02:16:59] Katia Romanoff:  
+Exactly.
 
-[02:32:49] Art Bell:  
-Oh man! So here comes everything you saw.
+[02:16:59] Lauri Quinn Loewenberg:  
+Filling in very logically.
 
-[02:32:51] Caller 3 (Wolfe):  
-Right. So I I one of the questions I was going to ask you was that is that like okay like when you did that Paris trip, would you say that's sort of like when you're at?
+[02:17:01] Katia Romanoff:  
+Your five senses were still operating; they were bringing in information to you, and your brain was grappling with this half-asleep, half-awake state by filling in the blanks and making it seem like a perfectly logical picture.
 
-[02:33:02] Art Bell:  
-No, no. There, there. Between what occurred to me and what you have just described occurred to you, there is no relationship.
-
-[02:33:11] Caller 3 (Wolfe):  
-Well, yeah, okay, but I mean, just the whole idea about mapping the future, so to speak, like you go down the road, you map.
-
-[02:33:18] Art Bell:  
-Yeah, yeah, I get the spirit of every everything you said. Yeah,
-
-[02:33:21] Caller 3 (Wolfe):  
-Is an out of body experience, or can it be actually traveling the future also, or would you call it that?
-
-[02:33:29] Art Bell:  
-Here's what I would say: that everybody that I have spoken with regarding out of body astral travel, whatever you want to call it, says that there is not linear time. nor space, as we know it in within the dimensions that we now live, so that when you're out of that, seeing the future, seeing time as depicted with this wonderful analogy of the road and what's down the road, would be entirely possible. That's all I can tell you, and that's all I know. And it was not at all like what happened to me. And only a Canadian can be laid back enough to tell a story the way he told it. And so, you know, I pushed back, and there I was in the back, and then I pushed up, and I was up on top, and then I was on the front near the headlights, and you know, sort of matter-of-factly, if you will. Canadians are so laid back about things. Me, I would have totally freaked out, completely freaked out if that happened to me. I never could have described it that way. A, first time caller line, you're on the air.
-
-[02:34:47] Caller 4:  
-Oh, good evening. Make sure my radio off.
-
-[02:34:49] Art Bell:  
-Good.
-
-[02:34:51] Caller 4:  
-Getting back to the dream subjects. Yes. I've had a life of sensitives around me, and it's been about 45 years of different dreams. And even I was able to interpret one that saved my ex-husband's life. Anyway, the gentleman that was talking about tornado dream with no one listening.
-
-[02:35:16] Art Bell:  
-Yes.
-
-[02:35:16] Caller 4:  
-Reoccurring dreams are very important. They're like the Lord is telling you because you're so busy that sometimes the only way he can get through to you is through your dreams.
-
-[02:35:27] Art Bell:  
-Well, that's why I pressed the ladies a little bit about the possibility of it being precognition.
-
-[02:35:34] Caller 4:  
-Well, sure, Buddy Holly, who dreamt of being an airplane and crashing into a schoolyard over and over and over until it finally happened, and I, everything is symbolic. My daughter had a tornado dream for years until she was in one, and then she didn't have them anymore. And the very fact that he is having this dream now, part of it's already materialized because no one is listening. They sure sure weren't, and they're very personal. Dreams are very personalized.
-
-[02:36:06] Art Bell:  
-Well, what's going on? What's going on right now? Here's why it bothered me. All right, I'll just lay it straight out for you. You've obviously seen it, unless you've had your head in the sand. What's been going on in Georgia in the South in January and February, which never ever should be, and our weather is going bonkers now. If somebody in Phoenix is dreaming about tornadoes,
-
-[02:36:34] Caller 4:  
-Really,
-
-[02:36:35] Art Bell:  
-You know, I'd like to say I'm surprised and that's silly because they don't have tornadoes in Phoenix. To which I would now add, usually.
-
-[02:36:46] Art Bell:  
-Huh. I I appreciate I appreciate the call. I mean, what else can you say? Hi there, Wildcard Line. You're on the air.
-
-[02:36:52] Caller 5:  
-Oh, let me turn my radio down.
-
-[02:36:53] Art Bell:  
+[02:17:15] Caller 2:  
 Okay.
 
-[02:36:54] Caller 5:  
-Okay. Hey, you mentioned about the that event on the sun. I'm not by my computer now. I was there earlier in the evening. You're saying this occurred on the 17th?
+[02:17:18] Katia Romanoff:  
+Good job. That's that's a rare occurrence. That's that's not run of the mill.
 
-[02:37:02] Art Bell:  
-The 18th.
+[02:17:23] Art Bell:  
+All right.
 
-[02:37:04] Caller 5:  
-Okay. Okay. That's why, because I was at nine o'clock Pacific time. I was on the checking all the charts. I didn't see anything. Any X-ray flux. So you must be seeing it, because I know on your website you have that little solar watch panel.
+[02:17:23] Caller 2:  
+Well, one last thing, Art.
 
-[02:37:17] Art Bell:  
-Yeah, it's not on that. Although it may be, I don't know. I I can only read you what in fact is reported in Space Science News for February 18th.
+[02:17:24] Art Bell:  
+Sure.
 
-[02:37:28] Caller 5:  
-Right, because that obviously, when that thing occurred, that X-ray flux, which is obviously the first, you know, thing the
+[02:17:25] Caller 2:  
+Could I get your email address? Because I would really like to be able to get in contact with you, and it's hard to throw it on the show.
 
-[02:37:35] Art Bell:  
-First blast, yeah,
+[02:17:31] Art Bell:  
+Sure. It's Art Bell, A R T B E L L at mindspring dot com.
 
-[02:37:36] Caller 5:  
-Yeah, that thing must have just jumped. You know, you do you remember when the you had that article you were discussing about in May when the solar wind went to minus like 98%? It dropped.
+[02:17:36] Caller 2:  
+Mindspring.
 
-[02:37:47] Art Bell:  
-It almost stopped cold, actually.
+[02:17:37] Art Bell:  
+Yep. Okay. Thank you. All right. Thank you. Have a good night. Yeah. You too. West of the Rockies, you're on the air with Lauri and Dr. Katia. Hello. Hello. Hello. Oh, I didn't punch the button. Let me try it again. West of the Rockies. Still didn't go. What's the matter with that button? Listen. Now I'll do it. West of the Rockies, you're on the air now, finally, with Lauri and Dr. Katia. Hi.
 
-[02:37:49] Caller 5:  
-I remember seeing that; that was phenomenal. You had a caller the very next day at the top of the hour, unfortunately, and he was saying that that if that did in fact occur, because he never saw the article, he was saying that all those particles that are normally supposed to be flowing out of the sun, if they got trapped in the you know in the sun due to some gravitational anomaly, that that those particles would be cooking and cooking until some major event would release it, and then he was right at the top of the hour. He was going to go into the.
+[02:18:00] Caller 3:  
+Oh, Art.
 
-[02:38:19] Art Bell:  
-Yeah, we're really off in conjecture territory. You know, the scientists really don't understand all of this. And
-
-[02:38:24] Caller 5:  
-Right, but that's kind of huge-a full a halo.
-
-[02:38:27] Art Bell:  
-Yeah, you can actually see they've got them. You know, if you take several GIF photographs,
-
-[02:38:33] Caller 5:  
-Right,
-
-[02:38:33] Art Bell:  
-Which they've got up there, and you put them in sequence, right, you can actually see the motion, and you can see this halo blasting away from the sun. So when you get near your computer, yeah, you got to see this one.
-
-[02:38:45] Caller 5:  
-And I'll tell you too, and watch the events now the next couple days. Because remember when there was that big huge spike in our magnetic field? I think.
-
-[02:38:52] Art Bell:  
-I sure do.
-
-[02:38:53] Caller 5:  
-Yeah, and then just just watch a couple days.
-
-[02:38:54] Art Bell:  
-It actually went straight off scale. They couldn't even measure it.
-
-[02:38:57] Caller 5:  
-Exactly, and you'll see all of a sudden there'll be either a run of six-point earthquakes or more, or you'll see the last solar storm we had. Then there was there were the tornadoes in Georgia, and I, you know, it doesn't really take a rocket scientist to figure out the connection here.
-
-[02:39:14] Art Bell:  
-Yeah, that there is. I have thought for years and years and years. I've been connecting solar activities with earthquakes.
-
-[02:39:21] Caller 5:  
-Well,
-
-[02:39:21] Art Bell:  
-That's my own little pet thing that I've been following for years.
-
-[02:39:24] Caller 5:  
-Yeah, you and me both. Because of the fact is that just through the common sense, where if you're if you're taking on this type of energy, where is that energy going to go?
-
-[02:39:32] Art Bell:  
-Yeah, I talked. You know, I talked to Jim Berkland about this, and he went, Yeah, right. So it'll it'll be interesting to watch the next few days in more ways than one.
-
-[02:39:43] Caller 5:  
-Yes, sir. Great show, Art.
-
-[02:39:45] Art Bell:  
-Right, thanks for the call. East of the Rockies, you're on the air. Good morning,
-
-[02:39:48] Caller 6:  
-Art.
-
-[02:39:49] Art Bell:  
+[02:18:00] Art Bell:  
 Yes.
 
-[02:39:50] Caller 6:  
-Listen, what's your experience? Is it bleed through from somebody else's dream, somebody else's subconscious?
+[02:18:01] Caller 3:  
+Hi. First of all, I want to thank you for. In my opinion, you're the most unbiased reporter on the supernatural. Seems to me you welcome all possibilities in your radio show, and that's noteworthy.
 
-[02:39:55] Art Bell:  
-You think so?
+[02:18:12] Art Bell:  
+You know, I'm not so sure how unbiased I am anymore.
 
-[02:39:55] Caller 6:  
-Yeah, it's probably another member of your soul group, and what's happening is your psyche's reaching out to them for additional psychic energy. So, if it's a contemporary process, you should try to seek that person out so you can pull your psychic energy. In fact, the process is actually called dream sharing, and a lot of the indigenous peoples engage in that.
+[02:18:16] Caller 3:  
+Okay. I have a comment, then I have a question for Dr. Katia and Lauri. My comment is that I feel reincarnation does not necessarily conflict with the Bible. The Bible that I read today just doesn't talk about it, and that's why I don't spend much energy on the subject.
 
-[02:40:13] Art Bell:  
-There are so many details that checking this out, I mean, really checking it out. If necessary, getting on a plane and going to check it out would be something I could do, now I haven't decided it's something I'm gonna do.
+[02:18:37] Art Bell:  
+All right, our caller and you two ladies, hold on a moment, please. We're going to break here at the bottom of the hour, and then we will continue. We'll get more of the comment, and then I guess the question. So everybody, hold on.
 
-[02:40:26] Caller 6:  
-Uh huh. Well, I would just follow, you know, your feeling about it, your intuition, and if it feels like something you think you should do, it may be happening for a person here. I mean, a purpose. You've got a lot of things going on in your life. You've got a lot of pressures and all, and
+[02:21:13] Art Bell:  
+Harlot. The name Harlot. A lot of you will remember. Some of you may not ever have heard the program. It's going to re-air Saturday night this coming weekend, and it's a program with a devil worshipper. And somebody asked about that earlier, and it was a very, very, very scary show, and it is. It just so happens I was talking to the network earlier. Going to re-air Saturday, so you know if you dare, you might want to take a listen to the show. There was an event captured on my studio camera that was involved with that program, and I really don't want to get into the whole thing right now. We've had the picture on the website a number of times for you to go and see, and maybe Keith will put it if he thinks about it. Will are you thinking about it, Keith? We'll put that photograph up for the weekend, so those who hear that show will have a reference. They'll be able to go see it. In the meantime, now back to our guests, and they are Lauri, Dr. Katia, and a caller. And caller, continue, please.
 
-[02:40:40] Art Bell:  
-I do, yes.
+[02:22:26] Caller 3:  
+Hi, Art, Dr. Katia, Lauri. What I was saying is that I don't feel that reincarnation conflicts with the Bible. What I was saying is that the Bible I read today just doesn't talk about it. And I know your guest talked about that it used to be there and now it's not. And I don't know much about that, but what I do know is that I don't spend much energy on it because in my faith, me being a Christian, God tells me that I only have to dwell on those things that'll save my salvation. You know what that'll save me, and that's why I don't dwell on much. The question I have for your guest is: I'm really interested if these two ladies have ever met Christians that were not shaken their faith by the subject of reincarnation.
 
-[02:40:41] Caller 6:  
-Maybe this extra psychic energy is there to help you. I hope so. You're my hero, man. The truth is out there.
+[02:23:08] Art Bell:  
+All right, yeah, it is interesting. If you if you discuss reincarnation with people of the Christian faith, does it always when you when you tell them what you know, ladies, about its once being what we knew to be true and then in essence voted out by human beings, taken out by human beings, does that shake Christians in every case almost?
 
-[02:40:47] Art Bell:  
-I'll put in a vote for that one too.
+[02:23:36] Katia Romanoff:  
+No, absolutely not. Many Christians are working on their religious beliefs now, evolving them to fit the modern world. We have Christo pagans, we have Judeo Christians. There are Wiccan Christians. Many people are bringing the earth-based traditions and the traditions of ancient Judaism and merging them with their Christianity. And if that and Buddhism, a lot of people are merging that with Christianity because we need a new modern faith. We need a new myth, as they say.
 
-[02:40:50] Caller 6:  
-You're my hero. The truth is out there. If anybody finds it, it's going to be you.
+[02:24:09] Lauri Quinn Loewenberg:  
+Well, you know what I get living here in the deep south. Where
 
-[02:40:53] Art Bell:  
-Thanks.
+[02:24:13] Art Bell:  
+Where are you, by the way?
 
-[02:40:54] Caller 6:  
-Good luck, buddy.
+[02:24:15] Lauri Quinn Loewenberg:  
+I'm in Nashville, Tennessee.
 
-[02:40:54] Art Bell:  
-Later. West of the Rockies, you're on the air. Hi.
+[02:24:16] Art Bell:  
+Nashville, all right.
 
-[02:40:57] Caller 7 (Mike):  
-Hey, Art. I made it through.
+[02:24:17] Lauri Quinn Loewenberg:  
+Yeah, I get comments like, "Well, the Bible says that once your soul leaves your body, you never have contact with the earth again, and that's it. Period."
 
-[02:40:59] Art Bell:  
-Just barely. I mean, we're almost out of time here.
+[02:24:28] Katia Romanoff:  
+Right.
 
-[02:41:01] Caller 7 (Mike):  
-And this is Mike in Puyallup, Washington.
+[02:24:29] Lauri Quinn Loewenberg:  
+"I don't want to hear it. This is what the Bible says." So they cut you off and they have nothing more to say about it.
 
-[02:41:03] Art Bell:  
-Yes, sir.
+[02:24:38] Katia Romanoff:  
+Yes, yeah, that's the standard Protestant fundamentalist response, and it's sad, but fortunately, there's a whole wave of people who are evolving and moving into the open-minded modern world. But yes, many many Christians will have their faith shaken by by some of these new, but really aren't new; they're ancient beliefs, and many will cry, "That's of the devil." It's so easy to point out things as being of the devil.
 
-[02:41:04] Art Bell:  
-Yes, sir.
+[02:25:12] Art Bell:  
+Sure, that's that's a lot. I'm not so sure about needing a new religion. You know, some great mixture of the world's current religions, why do we need a new one? The old ones are still causing lots of trouble.
 
-[02:41:04] Caller 7 (Mike):  
-Hey, I just wanted to say on those black triangles.
+[02:25:27] Katia Romanoff:  
+Very good point.
 
-[02:41:08] Art Bell:  
-Oh, yes.
+[02:25:31] Art Bell:  
+All right. Well, just a random thought. First-time caller line, you're on the air with Doctor Katia and Lauri. Hi. Hello.
 
-[02:41:09] Caller 7 (Mike):  
-I saw one in 1982.
+[02:25:37] Caller 4 (Lisa):  
+Hello. Hi.
 
-[02:41:11] Art Bell:  
-Well, then you are a constituent of Peter Gersten’s and causes.
+[02:25:38] Art Bell:  
+Hi. You're going to have to yell at us, hon.
 
-[02:41:16] Caller 7 (Mike):  
-This was strange. It was at a carnival, on a golf course in New York State. As
+[02:25:40] Caller 4 (Lisa):  
+This is Lisa calling from San Francisco.
 
-[02:41:22] Art Bell:  
-Good a place as any, I guess.
+[02:25:42] Art Bell:  
+Hello, Lisa.
 
-[02:41:24] Caller 7 (Mike):  
-Yeah, it came over a. Well, it kind of like hovered, over a patch of trees, and it stopped right above me and three other people. We just looked up at it for I don't know how long, but. Yep.
+[02:25:42] Caller 4 (Lisa):  
+Good morning. I have a quick question about dreams. I've always been curious about people who've never seen before, blind people. I know we dream in imagery, colors. I'm wondering if there's been any studies, or if you've heard of any studies done on blind people who've never seen before, how they dream. Definitely, there have been many studies done on this.
 
-[02:41:39] Caller 7 (Mike):  
-It just, I mean, kind of grew small.
+[02:26:04] Lauri Quinn Loewenberg:  
+Blind people do not see in their dreams unless they were stricken with blindness after after having been sighted. It's sad. Would be so nifty if they would.
 
-[02:41:42] Art Bell:  
-Oh, you you heard probably Peter Gersten, didn't you?
+[02:26:16] Katia Romanoff:  
+We had a blind lady call in on the last show we did, who was blind since birth, and said that she did see.
 
-[02:41:46] Caller 7 (Mike):  
-Earlier, yes.
+[02:26:23] Art Bell:  
+See, but you're saying, ladies, that as a general rule, blind people do not dream as we do, if they're blind from birth.
 
-[02:41:48] Art Bell:  
-You know the guy going to court about the black triangles.
+[02:26:32] Lauri Quinn Loewenberg:  
+Oh, definitely not. They're dreaming like we dream. They're still spending the same amount of time in REM sleep, but they're just not seeing colors and images. They have no point of reference.
 
-[02:41:50] Caller 7 (Mike):  
+[02:26:43] Art Bell:  
+Okay, but the implication of that is yanks you right back to reality. In other words, that consciousness is local only.
+
+[02:26:51] Caller 4 (Lisa):  
+Right, right. No networking there. Or if anything has been proven about someone who had never seen before and has suddenly been dreaming of imagery, image dreams, maybe some sort of reincarnation proof.
+
+[02:27:06] Art Bell:  
+All right, all right. Well, it would be.
+
+[02:27:07] Katia Romanoff:  
+Exactly, that would be great.
+
+[02:27:08] Art Bell:  
+It certainly would be. But you're saying that's really not the case. So
+
+[02:27:11] Katia Romanoff:  
+no, nothing has ever been reported like that in my knowledge.
+
+[02:27:14] Art Bell:  
+Well, then doesn't that drive a stake through the heart of non-local consciousness?
+
+[02:27:20] Lauri Quinn Loewenberg:  
+No, because seeing those images and seeing those pictures again-that's taking in information from your senses, your five senses, which you cannot trust or rely on. The blind person is still dreaming. They're feeling things. They're hearing things just like their waking life. Yes. Because our dream weaver only has our waking life experiences to work with. Because it's trying to communicate with us. So it's going to communicate with us in symbols that it knows.
+
+[02:27:48] Art Bell:  
+Young. Boy, did we just have a bunch of static here? Yeah, but there's something here that I'm not properly grasping as we as we discuss this, and that is. Are you girls hearing? Are you ladies hearing that static?
+
+[02:28:07] Lauri Quinn Loewenberg:  
+Yeah, I hear that.
+
+[02:28:08] Art Bell:  
+You do.
+
+[02:28:08] Lauri Quinn Loewenberg:  
+Uh huh.
+
+[02:28:08] Art Bell:  
+It may be on one of your phone lines. It's hard to tell. Wow. That's really bad.
+
+[02:28:16] Lauri Quinn Loewenberg:  
+Yeah, I hear that. It's those solar flares again.
+
+[02:28:19] Art Bell:  
+I don't think so, but I-that's
+
+[02:28:21] Lauri Quinn Loewenberg:  
+an M class.
+
+[02:28:22] Art Bell:  
+That I tell you what you're hearing right now is weird. I have no idea where it's coming from. I'm sitting here moving wires, trying to see if. boy, that is bizarre stuff. What I'm trying to say, and I'm going to approach it again, if consciousness, on some occasions at least, was non-local, meaning you leave your body, you have the kind of dream that I had in somebody else's life. Here it comes again.
+
+[02:28:50] Lauri Quinn Loewenberg:  
+Right then, what you're trying to say is then that blind people should be able to reach out and touch those other minds too. But remember, not just everyone is having these touching other lives experiences. You waited till you were what 54 years old when it started hitting you.
+
+[02:29:04] Art Bell:  
+Yes.
+
+[02:29:05] Lauri Quinn Loewenberg:  
+So it just hasn't hit a blind person or frightening of thoughts. It doesn't. It isn't possible. It isn't real.
+
+[02:29:12] Art Bell:  
+Then you do understand then what I mean by the stake through the heart. All right. Maybe we need a bigger database before we make any declarations.
+
+[02:29:21] Lauri Quinn Loewenberg:  
+Right. Right.
+
+[02:29:22] Katia Romanoff:  
+You don't.
+
+[02:29:22] Lauri Quinn Loewenberg:  
+We have to remember that dreaming is a biological function first.
+
+[02:29:29] Katia Romanoff:  
+Yes. It is a function of the brain. Mm-hmm. Before it is our connection to the divine and the all spiritual realms. Good point.
+
+[02:29:39] Art Bell:  
+All right. East of the Rockies, you're on the air with Dr. Katia and Lauri and Art Bell. Hello.
+
+[02:29:43] Caller 5:  
+Oh, hello, Art.
+
+[02:29:45] Art Bell:  
+Hi.
+
+[02:29:45] Caller 5:  
+Yeah, I have a couple couple statements I'd like to make. One on the man in West Virginia. didn't ask permission before he went and cut down the trees and did all the you know desecrating of the graves and everything like that.
+
+[02:30:03] Art Bell:  
+Right.
+
+[02:30:04] Caller 5:  
+They have to ask permission before and then thank the spirits afterwards. Because I've been doing a lot of reading on shamanism and you know Native American ways, and they always have to ask permission. He didn't ask permission.
+
+[02:30:19] Art Bell:  
+Oh no, he did not.
+
+[02:30:20] Caller 5:  
+Decided he was going to do it on his own.
+
+[02:30:22] Art Bell:  
+No, he said he signed a contract to have the land cleared.
+
+[02:30:25] Caller 5:  
 Yeah.
 
-[02:41:51] Art Bell:  
+[02:30:26] Art Bell:  
+And that's when it began, which is about a week prior to the actual beginning of the clearing of the land.
+
+[02:30:30] Caller 5:  
+But he had to ask the spirits for permission.
+
+[02:30:32] Art Bell:  
+No, he didn't ask anybody. He just signed a contract.
+
+[02:30:35] Caller 5:  
+So, that was one of the things I wanted to say on that point was that he basically is getting what he deserves, according to what the spirits believe in. You
+
+[02:30:45] Art Bell:  
+know,
+
+[02:30:46] Katia Romanoff:  
+too bad. Too bad those who destroy the rainforest, as we speak, you know, a football field every second of the rainforest is getting.
+
+[02:30:53] Art Bell:  
+What they deserve?
+
+[02:30:54] Katia Romanoff:  
+Yeah. Too bad. They're.
+
+[02:30:55] Art Bell:  
+You know, I think in the case of this man, that's a little unfair because at the time that he signed the contract to have the land cleared, he didn't know what had been there.
+
+[02:31:03] Katia Romanoff:  
+Right.
+
+[02:31:05] Caller 5:  
+Well, I don't know. I don't know exactly as far as whether he knew or not. But if he found out later and then you know just kept going at whatever he was doing, maybe that's what really aggravated them.
+
+[02:31:19] Art Bell:  
+Actually, you do raise a fair point. I'm not sure I specifically asked him about that. Huh? I will ask him about that, sir.
+
+[02:31:30] Caller 5:  
+But as far as dreams go.
+
+[02:31:32] Art Bell:  
+So, from your point of view, if he knew about it beforehand, he's getting what he deserved, anyway.
+
+[02:31:35] Caller 5:  
+Yeah.
+
+[02:31:36] Art Bell:  
+All right.
+
+[02:31:36] Caller 5:  
+Basically, what I want to say about that.
+
+[02:31:38] Art Bell:  
+All right, on dreams.
+
+[02:31:39] Caller 5:  
+On the dreams, when I was a child, I used to always get these geometric light patterns every time I would close my eyes, and it got to the point where they were really-I couldn't sleep because they were-they would come to me, and I had to try to block them out just so I could sleep. And I was wondering if they had any kind of information on things that.
+
+[02:32:03] Art Bell:  
+I bet they do, and if they don't, I've got plenty for you on that, ladies. Geometric forms.
+
+[02:32:09] Katia Romanoff:  
+Seeing the lights, we have many, many cases reported of seeing those lights. They're considered to be highly spiritual, especially in the meditation circles of Vedanta and Hinduism. Those lights, so often misunderstood, are considered to be a direct connection to the divine. You're supposed to explore them and throw yourself into the geometric patterns. Very unique.
+
+[02:32:36] Art Bell:  
+I would be willing to bet that you gals have heard the name Gordon Michael Scallion, huh?
+
+[02:32:40] Katia Romanoff:  
+Yes.
+
+[02:32:42] Art Bell:  
+I've interviewed Gordon in great detail, maybe on radio more than anybody else. He makes a lot of television appearances. One of the premier intuitives in this country, and
+
+[02:32:57] Katia Romanoff:  
+definitely,
+
+[02:32:57] Art Bell:  
+he had an experience where he lost his voice, went to the hospital, was awakened in the middle of the night, and began to see these geometric forms, and it progressed from there. And there's a whole story to tell that I'm not going to pass that, but it began for Gordon Michael Scallion with seeing these incredible geometric forms. He could barely form words to describe them to the audience, but that's how it began for him. So that would be my offering. But you're saying it happens to others?
+
+[02:33:33] Katia Romanoff:  
+Yes, and it's very common for it to start in childhood, and we think of sacred geometry, we think of color as being fragments of the light spectrum, of the light. We often hear talk of gods of light, gods of darkness. So we know that light and geometry play a part in the sacred mythos of people. So it's very, very neat. It's like an interface going on there. His, he was plugged in.
+
+[02:34:04] Art Bell:  
+All right, west of the Rockies. You're on the air with Dr. Katia and Lauri. Hi.
+
+[02:34:09] Caller 6 (Phil):  
+Hi, Art. This is Phil calling from Marysville, Northern California.
+
+[02:34:13] Art Bell:  
+Hi, Phil.
+
+[02:34:14] Caller 6 (Phil):  
+And hello to Dr. Katia and Lauri.
+
+[02:34:17] Katia Romanoff:  
+Hi there.
+
+[02:34:17] Caller 6 (Phil):  
+I just wanted to share this dream briefly, and then to get your impression of it, I had the dream some number of years ago. I was on a large body of water, and I was standing on this large steel tower. I dove into the water and hit the water, and I felt some force pulling me down deep under the water. And I found myself in a dark area, and just enough light inside to see that I was in a cave. And this all came into my vision as you would spray water like from a hose on a window, and how the water would run down. And I saw this, and then realized where I was in the cave. And then I looked over to my left, and I saw an even darker opening. It was perfectly round in the side of the cave, and I thought, well, surely this must be the way to get out. And at that moment, as I took the step towards that dark opening, this triangular beam of light shot out of the opening and just flooded me with this intense, bright light. And I woke up, sat up in bed, and it felt like I had just been in a science fiction movie or something. It just blew my mind. And I had that dream some number of years ago, and it just seems still so lucid and vivid in my memory. And I was just wondering what your impressions were.
+
+[02:35:57] Lauri Quinn Loewenberg:  
+Would you say that your feeling afterwards was euphoric?
+
+[02:36:02] Caller 6 (Phil):  
+It was just-I wouldn't say euphoric, just very mysterious. And I was just so bewildered by it. I just, you know, I had never had a dream of that, you know, magnitude.
+
+[02:36:16] Lauri Quinn Loewenberg:  
+Well, it sounds like what you were doing was diving deep into your subconscious, and deep in there, you found your inner light, your own connection to the divine.
+
+[02:36:33] Caller 6 (Phil):  
+I see.
+
+[02:36:34] Katia Romanoff:  
+And when you realize that the darkness, that dark opening, it is not to be feared. That the depths, the depths of your soul. When you realize that it's not to be feared, that is a way out, a path. Then the light came, as though you had suddenly seen the light. Because we shouldn't fear darkness. We need darkness, or we wouldn't have light.
+
+[02:36:59] Art Bell:  
+That's true. I never thought of it.
+
+[02:37:00] Katia Romanoff:  
+So that's a nice combination.
+
+[02:37:01] Art Bell:  
+Without the reference, we wouldn't know, would we?
+
+[02:37:03] Lauri Quinn Loewenberg:  
+No. And something else that's interesting about your dream is you said you jumped off of a tower.
+
+[02:37:09] Caller 6 (Phil):  
+Right.
+
+[02:37:10] Lauri Quinn Loewenberg:  
+That would represent something in your life or in your personality which you have built, and this has enabled you to go into those inner depths of your soul,
+
+[02:37:23] Katia Romanoff:  
+and he was up high on this man-made device. This steel, man-made, definitely doesn't occur in nature. He was up high and dove into the waters of the subconscious or the soul. A large body of water also shows your mental state. Any body of water in a dream-if it's a muddy puddle-what does that tell you? If it's the awesome ocean with its power, that's a comment on your mental state or your life itself. Water is always fun in dreams. It can mean so many things, but they're usually cosmic and powerful.
+
+[02:37:55] Caller 6 (Phil):  
+I see.
+
+[02:37:56] Lauri Quinn Loewenberg:  
+Write that one down. It's a good one.
+
+[02:37:58] Caller 6 (Phil):  
+The keeper. Well, it's so it's so indelibly imprinted in my mind. I could never forget it. And I just always wondered about the triangular beam of light that always seems so mysterious to me.
+
+[02:38:10] Katia Romanoff:  
+Again, that's that's sacred geometry. We were just talking about that a minute ago.
+
+[02:38:14] Art Bell:  
+Back to the geometry.
+
+[02:38:15] Katia Romanoff:  
+Yeah, the triangle with its three sides. If you take a triangle pointing up and you take a triangle pointing down, you overlap them. You get a cosmic symbol. Some people call it the Seal of Solomon, the Star of David, but it's also used in Hinduism as the symbol of Shiva and Shakti, the unification of the masculine and the feminine archetypes. Triangles are cool.
+
+[02:38:38] Art Bell:  
+All right. Could be
+
+[02:38:39] Lauri Quinn Loewenberg:  
+the Trinity if you're a Christian.
+
+[02:38:41] Art Bell:  
+Listen, ladies, I am going to. We're going to do another show very shortly. I want to get one hour of open lines in, so I'm going to end it in this hour, and I'm going to thank the two of you so much, and I want you to be able to plug. I know you've got a website called the Dream Zone, right? www.thedreamzone.com.
+
+[02:39:00] Lauri Quinn Loewenberg:  
+Yeah.
+
+[02:39:00] Art Bell:  
+And everybody's got to be patient because you're having a few troubles with it. Yeah,
+
+[02:39:06] Lauri Quinn Loewenberg:  
+there's some glitches going on there, and some images aren't aren't coming up, and the.
+
+[02:39:10] Art Bell:  
+Is there any other way? Email or address that people can get hold of you?
+
+[02:39:15] Lauri Quinn Loewenberg:  
+There is on the About Us page. You can email us any questions you have, but it looks like it's going to be up really soon.
+
+[02:39:24] Art Bell:  
+All right.
+
+[02:39:24] Lauri Quinn Loewenberg:  
+They're telling us the things are looking good in there.
+
+[02:39:26] Katia Romanoff:  
+We just told you we did the website. It is brand new and so cool and exciting. You guys have got to look at the intro.
+
+[02:39:31] Art Bell:  
+All right. So as the weekend wears on, probably even in the next few hours, you'll have it cooking, right?
+
+[02:39:36] Unknown Speaker 8:  
+Yes,
+
+[02:39:37] Unknown Speaker 9:  
+yes, yes. It is.
+
+[02:39:38] Art Bell:  
+All right, I'm going to have the two of you on again soon, and I really, really, really thank you for coming on tonight.
+
+[02:39:43] Unknown Speaker 9:  
+Oh, we enjoyed it.
+
+[02:39:44] Unknown Speaker 8:  
+Thank you. It was a lot of fun.
+
+[02:39:46] Art Bell:  
+All right, you guys are great. Thanks.
+
+[02:39:48] Lauri Quinn Loewenberg:  
+Okay, bye
+
+[02:39:49] Art Bell:  
+bye. Good night. We will be back with one hour of open lines and some various things that I do want to get in before my week ends. I'm Art Bell, and this
+
+[02:41:39] Art Bell:  
+Good morning, everybody. We're headed toward open lines in a moment, and I've got some pretty interesting stuff for you. Well, you know, to me that sax has always been like a bit of soul, so I always let it go. Anyway, I do have some interesting items for you, and then open lines directly ahead. Stay right there. All right, I've got a number of comments, and then we're going to open the lines here, and here they come. Number one, I have not, for a long time, paid attention to the political world, and I still don't very much, for a lot of reasons. I used to be a registered. At one time, I was a registered Republican, and I get fed up with them, and so I became something else. I became libertarian, and that's to me the sign of a free thinker, and so it doesn't mean. Some people seem to think it means that I would go out and always vote for the Libertarian candidate. Well, that's bunk. And if that's what the Libertarians think, then they enlisted the wrong guy, or the wrong guy enlisted. Depending on how you want to look at it, my vote will go for the person that I think I have a chance of believing, and that that could be anybody, any party. And as I look at the landscape right now, I like Senator McCain. George Bush W gives me the creepies when I look at him. I get the creeps. I really like McCain. McCain's like a real guy to me. I guess he was a POW, as most of you know. And I don't know. When I listen to him, I just it sounds like the real thing to me. And when I listen to George W., it sounds like his dad to me. And sketchy as that is, those are my feelings about the political situation going on right now. Of course, McCain had a surprise and very big victory in New Hampshire, and now they're really scrapping down in South Carolina. So that's going to be the news through the weekend. Primary coming on Saturday, and it's going to be big news. It'd be interesting to see what occurs. I just wanted to say to those who know that I'm libertarian, if you think that means that I automatically vote that way, you're crazy, and I don't think that's really true of any party affiliation. You know, at least not for me. For some people, I guess when they join a party, they automatically pull the ballot for, you know, the person in that party. That that's not me. Never has been. Never will be. Now, check this out. Associated Press, tonight. Flaw found in Mars lander's design. Pasadena. A flaw in the design of NASA's Mars Polar Lander could have caused its engines cut off prematurely, while the 165 million dollar spacecraft was descending to the surface, said the engineers on Thursday. The glitch is the latest of several possibilities under investigation into why the spacecraft was not made has not made contact since December third. It was supposed to have gently landed. You'll recall to begin a 90 day mission to study Mars climate history. Other scenarios include the possibility that the spacecraft landed on some steep side of a canyon and toppled over, or the radios broke down. You know they don't know. But the late news is that the signals they thought they were getting from the lander have now been apparently ruled out by NASA as lander signals, and it was kind of interesting because you may recall Ed Dames said the lander burned up in the atmosphere, and even on the day that the story came in where they thought they had signals from the lander, Ed Dames said no, no. Remember what I said? It burned up in the atmosphere. Well, guess what? Now it looks like that's an equal possibility at the very least that it may have fallen into a canyon and can't get up. Although that would not account for the lack, of course, of the UHF signals. So the highest likelihood it seems to me now is that it did in fact burn up in the atmosphere. Now, the following is from is just hours old. You may have heard the reference Dr. Katia and Lauri made to our sun. The following is from Space Science News, February 18th. So you can check it out yourself. Subject: A coronal mass ejection heads for Earth. Space Science News for February 18th, 2000. Here comes the sun. A full halo-that's in quotes-full halo coronal mass ejection left the sun yesterday. apparently headed directly for Earth. When the leading edge of the disturbance reaches our planet, February 19th or 20th, it may trigger aurora and other geomagnetic activity. And then they go on to point to the full story. We'll try and get this up for you on the website. I'll pass this link on to Keith here shortly, and we'll get it up on the website. But if true, that certainly is very interesting. So is this, and I talked to Richard Hoagland about this earlier in the day. Reuters News: Sinking water levels have apparently revealed a granite sarcophagus of the ancient Egyptian god Osiris in a 30-meter deep tomb at the Giza pyramids. That, folks, is a quote from Zahi Hawass himself. Osiris, of course, one of the most important gods of ancient Egypt, who, according to mythology, was murdered by his wicked brother Seth. He was buried by Isis, his sister wife, and brought back to life as judge of the dead and ruler of the underworld. Dr. Hawass said the sarcophagus, which he dated 500 B.C. in the New Kingdom was surrounded by the remains of four pillars built in the shape of a hieroglyph called the House of Osiris. The excavation unearthed 3,000-year-old bones and pottery found in the underground water, he said. He said, quote, "I never excavated this shaft because it was always full of water. But when the water went down about a year ago, we began the adventure," he told Reuters. After dirt and most of the remaining water was cleared from the shaft located between the Sphinx and the pyramid, archaeologists found three underground levels with the submerged Osiris sarcophagus at the lowest. "Many people believed there were tunnels going to the Sphinx and another leading to the Great Pyramid, but only when we sent (get this, folks) a young boy into a tunnel in the west wall of the tomb shaft did we find this exciting discovery," according to Dr. Zahi Hawass. And then here's one more item that I really had to get on the air this morning. This is dated February 16th, Auckland, New Zealand, and you can find it if you want on Yahoo News. The headline is, "Global Sea Level Rise to Flood Parts of Tuvalu This Weekend." That's Tuvalu, T-U-V-A-L-U. Check this out. Global warming and the associated sea level rise will threaten residents of Tuvalu this weekend with tides. These are tides now, folks. Forecast to be higher than most of the islands they live on, according to a climate expert Wednesday. Homes, offices, the airport there, all expected to be flooded, underwater. So, what they're saying, scientists are saying, spring tides have been getting steadily higher, causing serious problems. But this month, they will get the highest ever. The island, home to about eleven thousand, the groundwater already has become undrinkable thanks to seawater intrusion. But according to one resident who says it's very hard to live here right now, shortly it apparently is going to be impossible to live there. Now, if global warming had any validity, depending on whether you want to believe in global warming or reject it and just believe in big cycles, when islands begin to disappear under the water, inhabited islands begin to disappear under the water. Then you've got to imagine something real is going on. Has nothing to do with storms or anything else. Simply consistently raising higher and higher tides. Now I will leave it to you because obviously the scientists have no clue, except they feel global warming. That's what they say, and I know a lot of you, for political reasons or reasons of whatever belief, reject the whole concept, which is fine. But you're going to have to make up a good reason for islands beginning to disappear. People who are going to have to begin evacuating islands because they're going to be gone under the water. Just something for you to ponder. First-time caller line, you're on the air. Hi.
+
+[02:53:06] Caller 7:  
+Oh, is this Art Bell?
+
+[02:53:07] Art Bell:  
+It is. Yes.
+
+[02:53:08] Caller 7:  
+Hi. I have an answer for the guy who has the force on the on the land of the burial ground.
+
+[02:53:15] Art Bell:  
+Native American. Yes.
+
+[02:53:16] Caller 7:  
+Yes, I'm Native American, and I think has something to do with it. Is on the burial ground, and he needs to contact a shaman for sure. He should get off of it, and there's something to call it like a sage.
+
+[02:53:29] Art Bell:  
+So you would say, you know, he was warned that his life could be in danger, you agree with that?
+
+[02:53:36] Caller 7:  
+Yes, I think
+
+[02:53:37] Art Bell:  
+You do.
+
+[02:53:37] Caller 7:  
+So, I really believe so. And it's amazing it hasn't happened before. You know, I think maybe it has, but no one's ever believed it.
+
+[02:53:46] Art Bell:  
+Well, you know, it's really easy to advise somebody to get the heck out, and I understand that. But when when the land is generational, it's been passed on down to you. When you're disabled, when you've built your own house, when you've lived there all your life, then maybe it's not so easy. It's easier for us to say than it would be for him to.
+
+[02:54:07] Caller 7:  
+Also, with Indians, I mean, think about what they've been through. They've lived there for generations themselves. You know.
+
+[02:54:13] Art Bell:  
+Yeah, you're right. You know, you're right. Maybe
+
+[02:54:17] Caller 7:  
+That sage might help.
+
+[02:54:19] Art Bell:  
+Sage advice or sage sage.
+
+[02:54:21] Caller 7:  
+No sage as far as
+
+[02:54:24] Art Bell:  
+Sage plant. Sage plant, huh?
+
+[02:54:24] Caller 7:  
+Yes.
+
+[02:54:25] Art Bell:  
+All right.
+
+[02:54:26] Caller 7:  
+Well, that does help.
+
+[02:54:27] Art Bell:  
+Let's consider that. Pass on then. I think sage wisdom is a good idea too, and the wisdom might be to get the hell out. It is really easy advice to dispense, as you know. We dispassionately, to some degree at least, sit here and we're not in his shoes, in his house, on his land. And so it's easy to say, and for him, understandably, I mean, after all, his mother left, his fiance left, and he's lost a lot of the people, friends that he knew, who will not come round anymore. So I don't know. People make their choices, I guess. You know, wild card line. You're on the air. Hi.
+
+[02:55:10] Caller 8 (Missing Learjet Tim):  
+Hey, Art. It’s I'm Missing Learjet Tim from Cold Lake, Alberta, Canada.
+
+[02:55:13] Art Bell:  
+Yes, sir. I'm fine.
+
+[02:55:15] Caller 8 (Missing Learjet Tim):  
+You know, I should give you an update on the astronauts, but maybe I'll do that another time. Is there's an interesting story that happened up here in the second group? But
+
+[02:55:25] Art Bell:  
+Second group. What do you mean?
+
+[02:55:27] Caller 8 (Missing Learjet Tim):  
+Second, there. We've had two groups of astronauts up here training for cold.
+
+[02:55:30] Art Bell:  
+Oh, that's right. Up in Canada, training. Yes.
+
+[02:55:33] Caller 8 (Missing Learjet Tim):  
+Yeah. Up here on the just off of our base.
+
+[02:55:35] Art Bell:  
+Right. Right.
+
+[02:55:36] Caller 8 (Missing Learjet Tim):  
+First group had a had a very easy goal. It was plus just below zero during the day. But second group, it was minus up to 37 at night.
+
+[02:55:48] Art Bell:  
+Well, they got more severe training.
+
+[02:55:50] Caller 8 (Missing Learjet Tim):  
+Yeah, yeah. This third group comes in in March, and by then it should be maybe the grass will be growing. Who knows? But you know, your favorite movie, one of one of your best movies, is the Seventh Sign with Demi Moore.
+
+[02:56:01] Art Bell:  
+That's right.
+
+[02:56:02] Caller 8 (Missing Learjet Tim):  
+And I was just thinking about something earlier tonight. Remember when the signs is when all the fish started dying and showing up on the shores? And you know what happened in Europe? The Danube, the rivers leading into it.
+
+[02:56:16] Art Bell:  
+I sure do. The
+
+[02:56:17] Caller 8 (Missing Learjet Tim):  
+Fish destruction.
+
+[02:56:18] Art Bell:  
+I know. Did
+
+[02:56:18] Caller 8 (Missing Learjet Tim):  
+Anybody mention this or even thought of
+
+[02:56:21] Art Bell:  
+That? You know what? It's far beyond that. It's cyanide, but now it's heavy metal, and they say the heavy metal released is actually in the long run far more dangerous. The rivers could have been brought back. The cyanide would have eventually dissipated, but the metals will keep it dead, down to the microbial level, for actually years and years and years. They have no idea, perhaps even permanently, from our point of view as mortals. Can you imagine killing that?
+
+[02:56:52] Caller 8 (Missing Learjet Tim):  
+That's that's never happened before. I don't think to that level, anyways.
+
+[02:56:57] Art Bell:  
+Well, there was Chernobyl. That was a pretty permanent disaster.
+
+[02:57:01] Caller 8 (Missing Learjet Tim):  
+Yeah, and they're reaping the benefits of that in Europe still because of that.
+
+[02:57:04] Art Bell:  
+I know.
+
+[02:57:05] Caller 8 (Missing Learjet Tim):  
+You know, from Chernobyl.
+
+[02:57:06] Art Bell:  
+And then the sarcophagus they built over that is crumbling, and there are there thoughts that it is not not safe, and there could be an explosion at Chernobyl. They don't know what's going to happen, so we're making some really big, bad, permanent mistakes, and permanent at least from our mortal point of view. In the long run, cosmically everything will be all right.
+
+[02:57:30] Caller 8 (Missing Learjet Tim):  
+Hey, funny story. Funny story. The astronauts. You want to hear this one, Art?
+
+[02:57:34] Art Bell:  
+Yeah, sure.
+
+[02:57:35] Caller 8 (Missing Learjet Tim):  
+Okay, this is kind of inside information. So if the NASA people are listening, just sit back and relax, okay? But the first group of people that came in, they were payload specialists and whatnot, like nuclear scientists, the whole nine yards.
+
+[02:57:50] Art Bell:  
+Yeah.
+
+[02:57:50] Caller 8 (Missing Learjet Tim):  
+Anyways, it was a beautiful summer's day in the middle of the winter, and they had an easy goal. And the guy in charge of the camp decided that it was time to move the camp because it's all about working together and doing what you're told.
+
+[02:58:06] Unknown Speaker 10:  
+Yeah.
+
+[02:58:07] Caller 8 (Missing Learjet Tim):  
+So, anyways, he said it was two o'clock in the afternoon. He said, " Beautiful day. It was just above zero. Okay, we're moving the camp." Yeah. And I guess the rest of the people didn't want to do it, and they got together and they came back to the guy in charge, who was a sergeant major retired from the Canadian Forces, the old British sergeant major. Yeah. And they said, " Well, this is the way it works. Not speaking for NASA, but as a group, we're on the shuttle. If we want to do something, we get together, we have a discussion, and if we decide that we're not going to do it as a group, we make the decision, and that's the way it works. So we're not moving camp. So he just let it ride, and he waited till two o'clock that morning.
+
+[02:58:45] Art Bell:  
+Yes.
+
+[02:58:46] Caller 8 (Missing Learjet Tim):  
+And he did a complete bug out. You're ex Air Force. You know what a bug out
+
+[02:58:49] Art Bell:  
+Oh yeah.
+
+[02:58:49] Caller 8 (Missing Learjet Tim):  
+Yeah, they did a bugout.
+
+[02:58:51] Art Bell:  
+Not only that, but I'm an ex Air Force medic, so I really know what it is.
+
+[02:58:54] Caller 8 (Missing Learjet Tim):  
+Yeah, that's right, big time. So two o'clock in the morning at minus twenty five to move the camp. So the repercussions of that hit hit big time. Hit Texas, and the head of NASA training for the astronauts flew up the next day.
+
+[02:59:09] Art Bell:  
+Yeah.
+
+[02:59:09] Caller 8 (Missing Learjet Tim):  
+Read the riot act to the guys, and said, "Listen, if you're told to do something, you will do it."
+
+[02:59:14] Art Bell:  
+Yeah.
+
+[02:59:15] Caller 8 (Missing Learjet Tim):  
+And since that, things are really on track now, and they've got another course coming down.
+
+[02:59:20] Art Bell:  
+All right, well, listen, I've got to go because we're at a break point here. I appreciate it, and particularly your description of a zero day is beautiful.
+
+[02:59:39] Art Bell:  
+Wonder what they do on the radio up there in the morning, you know? It's zero out there and it's beautiful. Welcome to the day they say on their morning shows. Question mark.
+
+[03:02:11] Art Bell:  
+We have now confirmed the link, and if you'll go to my website, the story that I read you earlier is available for your perusal. We've got a link up right now, and if Keith would be kind enough, because of the importance of this, to please put a link in the latest news so you see it right away when you go on the web page. You know what I mean, right, Keith? The headline reads, "Here comes the sun." This is for space science news for February 18, 2000. In other words, a few hours ago, and it's called "Here comes the sun." A full halo coronal mass ejection left the sun yesterday. Apparently headed directly for Earth. When the leading edge of the disturbance reaches our planet on February 19th or 20th, it could trigger aurora and other geomagnetic activity. And we're going to take you to the full story. Now, there are other associated problems with such a big blast from the sun, which could include disruption, obviously, of telecommunications. It could even in a very severe form, knock out satellites and do all kinds of things. So if you'll check my website, post haste, I'm sure you'll find the full story, which begins as I just suggested. Here comes the sun.
+
+[03:04:03] Art Bell:  
+Well, all right. Yes, indeed. I'm on the page myself right now. It's on the links page. I would have to check back, but when you get on the left-hand side, you'll see related links, and you can click on that. Keith, I'm sure is about to get it under the latest news items, so that you can just easily do it from the front page for a while here. But they have this really neat picture of this incredible halo, a full 360 degree halo, leaving the sun and blasting in literally all directions. Pretty neat stuff on my website right now. It says website links mentioned on air are posted here. Just click on that. It takes you to the links. When you get to the links, just go down to something called "Here Comes the Sun," and take a look. And the effects of this apparently will arrive here on Earth on the 20th. So if you begin to see aurora, you'll know why. In the meantime, go up to my website and take a look. This is wild. On the international line, you're on the air. Hello,
+
+[03:05:10] Caller 9 (Wolfe):  
+Mr. Bell.
+
+[03:05:10] Art Bell:  
+Yes. Hi.
+
+[03:05:12] Caller 9 (Wolfe):  
+Name's Wolfe from Winnipeg, Manitoba, Canada.
+
+[03:05:15] Art Bell:  
+Welcome.
+
+[03:05:16] Caller 9 (Wolfe):  
+Hi. Got a story at reality. I was hoping you can help me. Is it sort of like your Paris trip you had years ago? Yes. But it was a conscious thing. I was going along one time with a buddy of mine hunting, And you-you
+
+[03:05:35] Art Bell:  
+Going to tell me you had an out-of-body experience while you were hunting?
+
+[03:05:39] Caller 9 (Wolfe):  
+Well, no, we were going to the hunting lodge there. Yeah. Driving down the road in the pickup truck, I was a passenger. That's good. I was going along, and we were basically having a, you know, an Art Bell discussion, you know, UFOs, hunting, and such. So there may
+
+[03:06:01] Art Bell:  
+There may be your basic problem right there.
+
+[03:06:03] Caller 9 (Wolfe):  
+Well, and he thinks of himself as a bit of an armchair, I guess, psychiatrist or whatever. Anyways, he he said, "Will you ever try astral projection?" And I go, "Well, what's that? How do you do it?" So he described, you know, what you do. You know, you leave your body. I go, well, okay. He says, basically, he says, you concentrate, you build a television set in your mind, and you fill in the television screen with what you see in front of you, and then you push yourself into it.
+
+[03:06:39] Art Bell:  
+Really? And so you riding along, thought, ah, what the heck, and tried it.
+
+[03:06:44] Caller 9 (Wolfe):  
+Exactly. I do the old Canadian thing. I put the old toque over my head. I concentrate better over my eyes. And I build, you know, the screen of the this old, you know, dash on the truck there.
+
+[03:06:56] Art Bell:  
+Yes.
+
+[03:06:57] Caller 9 (Wolfe):  
+And the road and everything. And I go, okay, I'm all set. And then he says, okay, yourself into it." So I pushed. I pushed in. Push forward. It's not working, right? Obviously. So I go, " Okay, well, I'll try pushing back." So next thing you know, what? Pow! I'm out of my body. I'm in the back of the bed of the truck. I go. Okay. All right.
+
+[03:07:25] Art Bell:  
+I wouldn't go. Okay. All right. I'd go. Yeah.
+
+[03:07:28] Caller 9 (Wolfe):  
+Well, yeah. Holy. You know.
+
+[03:07:31] Art Bell:  
+Something.
+
+[03:07:32] Caller 9 (Wolfe):  
+Yeah, going through my mind at the time. I go, "Okay." You know, wind's blowing through my hair, but I don't feel any temperature. So, like, you know, you can feel the wind and everything, but in stars are out and everything, and I'm sitting in the back of the bed of this truck. So I bend down there and I look inside the back of the, because it has the big window in the back, and I look, I look inside, and there's me.
+
+[03:07:53] Art Bell:  
+There's the back of your own head.
+
+[03:07:55] Caller 9 (Wolfe):  
+No, no, I'm in the back of the truck, like sitting, you know, in the bed of the truck.
+
+[03:07:59] Art Bell:  
+Yeah, yeah. Oh yes. I no, I understand, but you look into the truck, and you.
+
+[03:08:03] Caller 9 (Wolfe):  
+Yeah, so I bend down and I look inside the truck. Hey, like you know, there's my buddy driving, and there's me looking straight ahead.
+
+[03:08:10] Art Bell:  
+And so you're seeing the back of your head, aren't you?
+
+[03:08:12] Caller 9 (Wolfe):  
+Right. Yeah, with my tooth gun and everything. Hey.
+
+[03:08:14] Art Bell:  
+Oh.
+
+[03:08:14] Caller 9 (Wolfe):  
+He's looking over at me and he's driving. He's looking over me. So. Okay. I'm going. All right.
+
+[03:08:20] Art Bell:  
+Only Canadians take things like this. Okay. So there I was sitting. Yeah.
+
+[03:08:25] Caller 9 (Wolfe):  
+So I, I figure, okay, I'll try that pushing forward thing that way.
+
+[03:08:28] Art Bell:  
+Good.
+
+[03:08:29] Caller 9 (Wolfe):  
+I see. You know, my feet come up and I'm floating up over the back of the bed of the truck. Hey.
+
+[03:08:33] Art Bell:  
+Oops.
+
+[03:08:34] Caller 9 (Wolfe):  
+All right. Okay. So.
+
+[03:08:36] Art Bell:  
+Aren't you beginning to get concerned a little? Yeah.
+
+[03:08:39] Caller 9 (Wolfe):  
+Exactly. I, yeah, I've wanted to tell somebody for some time there. Anyways, so I, I go along, and I push a little bit further, a little further, and I'm like right over the the lights now, eh, of the front of the truck, eh, and you know,
+
+[03:08:56] Art Bell:  
+Any any further than that, and the truck is going to go thumping over you.
+
+[03:09:00] Caller 9 (Wolfe):  
+Well, no, I'm not sure.
+
+[03:09:00] Art Bell:  
+Your astral body, that is.
+
+[03:09:02] Caller 9 (Wolfe):  
+Yeah, but I'm up over the truck, eh? Well, okay. So I, I look down and there's the mist and there's the you know the lines on the road and everything. Okay. That's when I kind of freaked out a little bit, eh? So I go at the back of the in the bed of the truck again, eh? okay, so I get a little more nerve up, and I try it again. I get up, floating again. I go past the the lights. I just figure, well, I'll just follow the road, eh? So I take basically a mental note of all the traffic that I see as long as I'm going along the way. Way off in the distance, I see these transport, or it turns out to be a transport. These lights turn out to be a transport track, and then a motorcycle, and then this, and then that, and you know, taking mental note of the traffic,
+
+[03:09:48] Art Bell:  
+Right?
+
+[03:09:49] Caller 9 (Wolfe):  
+So I'm going along, going along. I might have gone maybe you know 10, 15 miles. Suddenly, everything disappeared. There was nothing. There was no stars. There was no road. There was no nothing. It was just blackness. I think. Okay, what did I do?
+
+[03:10:07] Art Bell:  
+What did you do?
+
+[03:10:08] Caller 9 (Wolfe):  
+I just waited, basically. I I waited. It seemed like I waited for you know just a few minutes, maybe five minutes, and then everything came back into focus again.
+
+[03:10:17] Art Bell:  
+In your body?
+
+[03:10:18] Caller 9 (Wolfe):  
+No, no, no, no. Like I'm going down the road, and I'm just sitting out there in the middle of nowhere. I'm just like there's nothing. There's suddenly I. Well, what did I do? Go out of the universe? I.
+
+[03:10:27] Art Bell:  
+Yeah, exactly. All right, so.
+
+[03:10:28] Caller 9 (Wolfe):  
+I you know I don't have anybody to talk to. I'm just by myself here alone.
+
+[03:10:32] Art Bell:  
+I got you. So you're
+
+[03:10:33] Caller 9 (Wolfe):  
+So I wait and I wait, and like I said, everything came back into focus. It was sort of like if you can imagine a good analogy, be like coming out of hyperspace in Star Wars.
+
+[03:10:45] Art Bell:  
+I hear you.
+
+[03:10:46] Caller 9 (Wolfe):  
+Suddenly, you know what I mean?
+
+[03:10:47] Art Bell:  
+Yes. So how did you get back to your body?
+
+[03:10:51] Caller 9 (Wolfe):  
+Well, I figure, okay, everything's cool. All right. Oh, I went down the road a few more miles, and I figure, okay, well, maybe I should start hitting back. So I call it, I call it relaxing. Is that what you do? What that's right?
+
+[03:11:06] Art Bell:  
+Is that what you call it?
+
+[03:11:08] Caller 9 (Wolfe):  
+Yeah, I call it just relaxing. Like I just sort of like shrugged my shoulders, relaxed, and I was at the back of the truck again.
+
+[03:11:13] Art Bell:  
+Maybe after the thirty-fifth time you've done it, but this experience to me, as a first experience, sounds flat terrifying.
+
+[03:11:22] Caller 9 (Wolfe):  
+That's probably why I've never tried it since. But that was one of the questions I was going to get to you there eventually. So okay, I relax some more, and I'm at the back of the truck, right? Yep. Or and I relax some more, and then I'm back in myself.
+
+[03:11:35] Art Bell:  
+Back in yourself, right?
+
+[03:11:37] Caller 9 (Wolfe):  
+Back back in my body.
+
+[03:11:38] Art Bell:  
+Yes.
+
+[03:11:38] Caller 9 (Wolfe):  
+So I relate this whole story to my buddy, and I tell him all the traffic I saw and the farmhouses and you know.
+
+[03:11:45] Art Bell:  
+Can I make a Can I make a guess?
+
+[03:11:47] Caller 9 (Wolfe):  
+Shoot.
+
+[03:11:47] Art Bell:  
+You guys get to your destination, and your friend refuses to give you a gun.
+
+[03:11:54] Caller 9 (Wolfe):  
+Oh no! Well, should have. It gets worse. So I I just finished relating this whole story to him, right?
+
+[03:12:01] Art Bell:  
+Yes.
+
+[03:12:02] Caller 9 (Wolfe):  
+And way off in the distance, there's that transport truck, and then the motorcycle and then the farmhouse.
+
+[03:12:08] Art Bell:  
+Oh man! So here comes everything you saw.
+
+[03:12:10] Caller 9 (Wolfe):  
+Right. So I I one of the questions I was going to ask you was that is that like okay like when you did that Paris trip, would you say that's sort of like when you're at?
+
+[03:12:21] Art Bell:  
+No, no. There, there. Between what occurred to me and what you have just described occurred to you, there is no relationship.
+
+[03:12:30] Caller 9 (Wolfe):  
+Well, yeah, okay, but I mean, just the whole idea about mapping the future, so to speak, like you go down the road, you map.
+
+[03:12:37] Art Bell:  
+Yeah, yeah, I get the spirit of every everything you said. Yeah,
+
+[03:12:40] Caller 9 (Wolfe):  
+Is an out of body experience, or can it be actually traveling the future also, or would you call it that?
+
+[03:12:48] Art Bell:  
+Here's what I would say: that everybody that I have spoken with regarding out of body astral travel, whatever you want to call it, says that there is not linear time. nor space, as we know it in within the dimensions that we now live, so that when you're out of that, seeing the future, seeing time as depicted with this wonderful analogy of the road and what's down the road, would be entirely possible. That's all I can tell you, and that's all I know. And it was not at all like what happened to me. And only a Canadian can be laid back enough to tell a story the way he told it. And so, you know, I pushed back, and there I was in the back, and then I pushed up, and I was up on top, and then I was on the front near the headlights, and you know, sort of matter-of-factly, if you will. Canadians are so laid back about things. Me, I would have totally freaked out, completely freaked out if that happened to me. I never could have described it that way. A, first time caller line, you're on the air.
+
+[03:14:06] Caller 10:  
+Oh, good evening. Make sure my radio off.
+
+[03:14:08] Art Bell:  
+Good.
+
+[03:14:10] Caller 10:  
+Getting back to the dream subjects. Yes. I've had a life of sensitives around me, and it's been about 45 years of different dreams. And even I was able to interpret one that saved my ex-husband's life. Anyway, the gentleman that was talking about tornado dream with no one listening.
+
+[03:14:35] Art Bell:  
+Yes.
+
+[03:14:35] Caller 10:  
+Reoccurring dreams are very important. They're like the Lord is telling you because you're so busy that sometimes the only way he can get through to you is through your dreams.
+
+[03:14:46] Art Bell:  
+Well, that's why I pressed the ladies a little bit about the possibility of it being precognition.
+
+[03:14:53] Caller 10:  
+Well, sure, Buddy Holly, who dreamt of being an airplane and crashing into a schoolyard over and over and over until it finally happened, and I, everything is symbolic. My daughter had a tornado dream for years until she was in one, and then she didn't have them anymore. And the very fact that he is having this dream now, part of it's already materialized because no one is listening. They sure sure weren't, and they're very personal. Dreams are very personalized.
+
+[03:15:25] Art Bell:  
+Well, what's going on? What's going on right now? Here's why it bothered me. All right, I'll just lay it straight out for you. You've obviously seen it, unless you've had your head in the sand. What's been going on in Georgia in the South in January and February, which never ever should be, and our weather is going bonkers now. If somebody in Phoenix is dreaming about tornadoes,
+
+[03:15:53] Caller 10:  
+Really,
+
+[03:15:54] Art Bell:  
+You know, I'd like to say I'm surprised and that's silly because they don't have tornadoes in Phoenix. To which I would now add, usually. Huh. I I appreciate I appreciate the call. I mean, what else can you say? Hi there, Wildcard Line. You're on the air.
+
+[03:16:11] Caller 11:  
+Oh, let me turn my radio down.
+
+[03:16:12] Art Bell:  
+Okay.
+
+[03:16:13] Caller 11:  
+Okay. Hey, you mentioned about the that event on the sun. I'm not by my computer now. I was there earlier in the evening. You're saying this occurred on the 17th?
+
+[03:16:21] Art Bell:  
+The 18th.
+
+[03:16:23] Caller 11:  
+Okay. Okay. That's why, because I was at nine o'clock Pacific time. I was on the checking all the charts. I didn't see anything. Any X-ray flux. So you must be seeing it, because I know on your website you have that little solar watch panel.
+
+[03:16:36] Art Bell:  
+Yeah, it's not on that. Although it may be, I don't know. I I can only read you what in fact is reported in Space Science News for February 18th.
+
+[03:16:47] Caller 11:  
+Right, because that obviously, when that thing occurred, that X-ray flux, which is obviously the first, you know, thing the
+
+[03:16:54] Art Bell:  
+First blast, yeah,
+
+[03:16:55] Caller 11:  
+Yeah, that thing must have just jumped. You know, you do you remember when the you had that article you were discussing about in May when the solar wind went to minus like 98%? It dropped.
+
+[03:17:06] Art Bell:  
+It almost stopped cold, actually.
+
+[03:17:08] Caller 11:  
+I remember seeing that; that was phenomenal. You had a caller the very next day at the top of the hour, unfortunately, and he was saying that that if that did in fact occur, because he never saw the article, he was saying that all those particles that are normally supposed to be flowing out of the sun, if they got trapped in the you know in the sun due to some gravitational anomaly, that that those particles would be cooking and cooking until some major event would release it, and then he was right at the top of the hour. He was going to go into the.
+
+[03:17:38] Art Bell:  
+Yeah, we're really off in conjecture territory. You know, the scientists really don't understand all of this. And
+
+[03:17:43] Caller 11:  
+Right, but that's kind of huge-a full a halo.
+
+[03:17:46] Art Bell:  
+Yeah, you can actually see they've got them. You know, if you take several GIF photographs,
+
+[03:17:52] Caller 11:  
+Right,
+
+[03:17:52] Art Bell:  
+Which they've got up there, and you put them in sequence, right, you can actually see the motion, and you can see this halo blasting away from the sun. So when you get near your computer, yeah, you got to see this one.
+
+[03:18:04] Caller 11:  
+And I'll tell you too, and watch the events now the next couple days. Because remember when there was that big huge spike in our magnetic field? I think.
+
+[03:18:11] Art Bell:  
+I sure do.
+
+[03:18:12] Caller 11:  
+Yeah, and then just just watch a couple days.
+
+[03:18:13] Art Bell:  
+It actually went straight off scale. They couldn't even measure it.
+
+[03:18:16] Caller 11:  
+Exactly, and you'll see all of a sudden there'll be either a run of six-point earthquakes or more, or you'll see the last solar storm we had. Then there was there were the tornadoes in Georgia, and I, you know, it doesn't really take a rocket scientist to figure out the connection here.
+
+[03:18:33] Art Bell:  
+Yeah, that there is. I have thought for years and years and years. I've been connecting solar activities with earthquakes.
+
+[03:18:40] Caller 11:  
+Well,
+
+[03:18:40] Art Bell:  
+That's my own little pet thing that I've been following for years.
+
+[03:18:43] Caller 11:  
+Yeah, you and me both. Because of the fact is that just through the common sense, where if you're if you're taking on this type of energy, where is that energy going to go?
+
+[03:18:51] Art Bell:  
+Yeah, I talked. You know, I talked to Jim Berkland about this, and he went, Yeah, right. So it'll it'll be interesting to watch the next few days in more ways than one.
+
+[03:19:02] Caller 11:  
+Yes, sir. Great show, Art.
+
+[03:19:04] Art Bell:  
+Right, thanks for the call. East of the Rockies, you're on the air. Good morning,
+
+[03:19:07] Caller 12:  
+Art.
+
+[03:19:08] Art Bell:  
+Yes.
+
+[03:19:09] Caller 12:  
+Listen, what's your experience? Is it bleed through from somebody else's dream, somebody else's subconscious?
+
+[03:19:14] Art Bell:  
+You think so?
+
+[03:19:14] Caller 12:  
+Yeah, it's probably another member of your soul group, and what's happening is your psyche's reaching out to them for additional psychic energy. So, if it's a contemporary process, you should try to seek that person out so you can pull your psychic energy. In fact, the process is actually called dream sharing, and a lot of the indigenous peoples engage in that.
+
+[03:19:32] Art Bell:  
+There are so many details that checking this out, I mean, really checking it out. If necessary, getting on a plane and going to check it out would be something I could do, now I haven't decided it's something I'm gonna do.
+
+[03:19:45] Caller 12:  
+Uh huh. Well, I would just follow, you know, your feeling about it, your intuition, and if it feels like something you think you should do, it may be happening for a person here. I mean, a purpose. You've got a lot of things going on in your life. You've got a lot of pressures and all, and
+
+[03:19:59] Art Bell:  
+I do, yes.
+
+[03:20:00] Caller 12:  
+Maybe this extra psychic energy is there to help you. I hope so. You're my hero, man. The truth is out there.
+
+[03:20:06] Art Bell:  
+I'll put in a vote for that one too.
+
+[03:20:09] Caller 12:  
+You're my hero. The truth is out there. If anybody finds it, it's going to be you.
+
+[03:20:12] Art Bell:  
+Thanks.
+
+[03:20:13] Caller 12:  
+Good luck, buddy.
+
+[03:20:13] Art Bell:  
+Later. West of the Rockies, you're on the air. Hi.
+
+[03:20:16] Caller 13 (Mike):  
+Hey, Art. I made it through.
+
+[03:20:18] Art Bell:  
+Just barely. I mean, we're almost out of time here.
+
+[03:20:20] Caller 13 (Mike):  
+And this is Mike in Puyallup, Washington.
+
+[03:20:22] Art Bell:  
+Yes, sir. Yes, sir.
+
+[03:20:23] Caller 13 (Mike):  
+Hey, I just wanted to say on those black triangles.
+
+[03:20:27] Art Bell:  
+Oh, yes.
+
+[03:20:28] Caller 13 (Mike):  
+I saw one in 1982.
+
+[03:20:30] Art Bell:  
+Well, then you are a constituent of Peter Gersten’s and causes.
+
+[03:20:35] Caller 13 (Mike):  
+This was strange. It was at a carnival, on a golf course in New York State. As
+
+[03:20:41] Art Bell:  
+Good a place as any, I guess.
+
+[03:20:43] Caller 13 (Mike):  
+Yeah, it came over a. Well, it kind of like hovered, over a patch of trees, and it stopped right above me and three other people. We just looked up at it for I don't know how long, but. Yep. It just, I mean, kind of grew small.
+
+[03:21:01] Art Bell:  
+Oh, you you heard probably Peter Gersten, didn't you?
+
+[03:21:05] Caller 13 (Mike):  
+Earlier, yes.
+
+[03:21:07] Art Bell:  
+You know the guy going to court about the black triangles.
+
+[03:21:09] Caller 13 (Mike):  
+Yeah.
+
+[03:21:10] Art Bell:  
 When the government comes back, and they have to lay all this evidence on the table of the search they did in the emails and all the stuff the judge wants.
 
-[02:41:58] Caller 7 (Mike):  
+[03:21:17] Caller 13 (Mike):  
 Mm-hmm.
 
-[02:41:59] Art Bell:  
+[03:21:18] Art Bell:  
 What do you think they'll have in their hot little palms?
 
-[02:42:02] Caller 7 (Mike):  
+[03:21:21] Caller 13 (Mike):  
 No, I think maybe just. Oh, there had to been thousands and thousands and thousands of people that see these things, you know, and and if it's our military crap, and obviously we we got the power to go to the stars, because I saw that thing take off.
 
-[02:42:18] Art Bell:  
+[03:21:37] Art Bell:  
 I don't disagree with one word you're saying, but what what I'm asking though again, is what you think the government will come back with?
 
-[02:42:26] Caller 7 (Mike):  
-I think they might come back with some, you know, people filing reports, and that's about it. You know what I mean?
+[03:21:45] Caller 13 (Mike):  
+I think they might come back with some, you know, people filing reports, and that's about it. You know what I mean? Yes, I
 
-[02:42:36] Caller 7 (Mike):  
-Yes, I
-
-[02:42:36] Art Bell:  
+[03:21:55] Art Bell:  
 Of course I know what you mean.
 
-[02:42:37] Caller 7 (Mike):  
+[03:21:56] Caller 13 (Mike):  
 And nothing else.
 
-[02:42:38] Art Bell:  
+[03:21:57] Art Bell:  
 Listen, file this report for me right now. Tell everybody good night.
 
-[02:42:42] Caller 7 (Mike):  
-Yeah, good night, America, and the rest of the world.
+[03:22:01] Caller 13 (Mike):  
+Yeah, good night, America, and the rest of the world. Watch out for those blacked out stars.
 
-[02:42:45] Caller 7 (Mike):  
-Watch out for those blacked out stars.
-
-[02:42:49] Art Bell:  
+[03:22:08] Art Bell:  
 Indeed, watch out. All right, folks, for me for this week, that's it. I'm Art Bell from the High Desert, where it's been raining and will again soon, and the sun's coming. Good night.

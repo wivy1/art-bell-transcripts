@@ -2,7 +2,7 @@
 **Date:** 2002-11-27  
 **Host:** Art Bell  
 **Guest:** Marcus Allen  
-**Topic:** Apollo Moon Landing Claims  
+**Topic:** Apollo Moon Landing Claims
 
 [00:00:31] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you all good evening, good morning, good afternoon, as the case may be, wherever you are right now, anywhere out there. I'm Art Bell. This is Coast to Coast AM. Art Bell filling in for George. Let's take a look in a moment at the news. First, let me tell you tonight's going to be an extremely, extremely interesting program. We've done this before. We've talked to people before about whether or not we went to the moon, but we've never talked to Marcus Allen, not the football Marcus Allen that we'd be likely to know, but the publisher of Nexus in Great Britain. Now he doesn't think that, but that's not quite true. He doesn't say we didn't go to the moon. What he says, I think, is man didn't go to the moon. He doesn't necessarily deny that machines may have made it. He believes they did, but whether or not man made it to the moon, that's a different question. So we'll talk about that in the next hour, and it's going to be very interesting, I think.
@@ -457,7 +457,6 @@ No, I didn't hear that, and I would be happy to look into that. Believe me, I'm 
 [00:44:48] Art Bell:  
 Question is more like, did we take a ride, huh? Or were we on their ride, which wasn't to the moon? Who could be talking about that? I've got this very interesting article, and then the one man mentioned in here, Marcus Allen. I've got him from Great Britain. Marcus Allen actually is the British distributor and publisher of the UK edition of Nexus Magazine. Nexus, you probably all know about it, originates from Australia, deals with news and information overlooked, unreported, or even ignored by the mainstream media. Gee, would they do that? Things like hidden history, future science, alternative health issues, conspiracies, and of course UFOs. Marcus has been involved with Nexus in the UK for the past eight years, and Nexus is widely available throughout the USA and Canada. Like so many others, Marcus watched the Apollo moon landings live on TV, and at the time, applauded the apparent success of those missions. It was seven years later, after he had attended a lecture in which he questioned, in which rather, I guess, during the lecture, the whole question was questioned. The question was questioned: validity of the moon landings. Did we or did we not? He decided to carry out his own research and find out. Having worked as a photographer in London in the 1960s, Marcus was able to examine the well-known photographs issued from NASA from a professional viewpoint. He's also researched many other aspects of Apollo, as well as giving public presentations on the subject. Of which he always asks for someone to prove him wrong. To date, he says no one has. He's reluctantly come to the conclusion that it is beyond reasonable doubt some manipulation of the Apollo record, indeed, has taken place.
 
-[00:47:01] Art Bell:  
 Well, all right. I read it to you earlier, but once again from the London Telegraph, that's what got Marcus Allen here tonight. From the London Telegraph, we've got this story, which I think is very, very good. It indicates that a very large telescope in Chile is going to point itself toward the moon, and they're going to actually look for the artifacts that man is said to have left when he quested on the moon, courtesy of NASA. If that really happened, if it really happened as they say, as we saw, I too saw on television man step on the moon. I saw that the way everybody else did. Marcus Allen, not the football guy. Welcome.
 
 [00:47:48] Marcus Allen:  
@@ -571,7 +570,7 @@ Now, right now in this generation, we know, for example, it would be nothing to 
 [00:52:26] Marcus Allen:  
 Well, in fact, Hollywood have done exactly that.
 
-[00:52:29] Art Bell:  
+[00:52:28] Art Bell:  
 They could make it look better.
 
 [00:52:30] Marcus Allen:  
@@ -1330,6 +1329,9 @@ Exactly. So if you say, okay, maybe they dodged the raindrops. Maybe they were a
 [01:26:03] Art Bell:  
 Why not? But it still doesn't get past your. They got 900 rems and they're still alive. Revelation. Hold on, Marcus. We're here at the top of the hour. I'm Art Bell. Did we or did we not send men to the moon?
 
+[01:27:59] Art Bell:  
+Oh, but Mama, what about the Van Allen radiation belt? 900 rems with a class M flare? Baby, it should have been black, absolutely black. But instead we got those sparkling pictures.
+
 [01:28:50] Art Bell:  
 Marcus Allen from Great Britain, British Isles, is my guest tonight. We're talking about whether or not man went to the moon, and we just got a lesson in rems and how many you can take, how many can't, where you can take them, where you can't, how film will do, and how it won't do. At 900 rems, film would be jet black, actually. So I don't know. There's some pretty good arguments. Maybe we didn't go.
 
@@ -1641,7 +1643,7 @@ Grams.
 [01:45:13] Marcus Allen:  
 Crushed rock. Yes.
 
-[01:45:16] Art Bell:  
+[01:45:14] Art Bell:  
 Grams of crushed rock. Now wait a minute. I remember seeing the astronauts picking up objects and putting them in little carriers. You remember that in the video?
 
 [01:45:26] Marcus Allen:  
@@ -1818,7 +1820,7 @@ As an Earth rock.
 [01:57:14] Marcus Allen:  
 Then you go back to the ancient moon.
 
-[01:57:15] Art Bell:  
+[01:57:16] Art Bell:  
 I always wondered. I always wondered about that, Marcus, and that's the only difference they could find?
 
 [01:57:21] Marcus Allen:  

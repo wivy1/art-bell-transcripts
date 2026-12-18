@@ -2,7 +2,7 @@
 **Date:** 2002-02-27  
 **Host:** Art Bell  
 **Guest:** William Thomas  
-**Topics:** Chemtrails, Weather Modification, HAARP  
+**Topics:** Chemtrails, Weather Modification, HAARP
 
 [00:00:23] Art Bell:  
 From the high desert and the Great American Southwest. Actually, a small high desert town named Pahrump. Pahrump, about how's that for a name? This is Coast to Coast AM, and I'm Art Bell, covering all 24 time zones surrounding the world, it's great to be here, and it's going to be a very interesting night tonight. Chemtrails, the subject, the man who began the investigation into chemtrails, what we now call chemtrails, and who continues to be the only serious investigator on the ground and chemically, the only one doing the investigation that I know of actively. William Thomas is going to be my guest. He broke the story on this program nationwide, and he's back tonight with more. That's coming up next hour.
@@ -15,7 +15,6 @@ Now, with reference to last night's program, I've, you know, I've got a lot of e
 
 Now, whether it has anything to do with chemtrails or any other environmental, whatever, I'm absolutely burdened right now with thousands of emails from people talking about or claiming to have this rash that everybody's talking about. Stuff like this. Dear Art, I also have an unexplained itching and irritation all around my thighs, inner and outer. I live in Toronto, and my girlfriend also had a similar ailment, and she's in Newfoundland. Several of my friends have complained of it as well. Unifying factor is that none of us have (a) changed soaps, (b) altered diets, or (c) spent any time in the sun. This is Canada, after all. This is bizarre. And then he makes some comments on the show. Very nice comments. Thank you. It's Patrick, Canada. And then I got this today. Hello, Art. I do not have good news, and do not want to scare anybody without facts. But here goes. I'm a health insurance agent in Bakersfield, California. This time, not a client, but an acquaintance has died after a two-week hospital stay. He had the following symptoms: first, a red rash appeared on his stomach, then spread to his back. Ran a fever topping out at 103. Soon developed tremors only in his hands. He did not have a cough or any other symptoms associated with cold or flu. The doctor could not find any reason for the fever and the tremors, so he admitted the man to the hospital. While he was in the hospital, the red rash on his back began to bleed, small drops of blood. While in the hospital, the doctor had him on four different kinds of antibiotics. None of them had any effect on the symptoms. The man died in the hospital after a two-week period. Cause of death was slated as renal failure. However, four weeks later, they're still working on the autopsy results, trying to determine any exact cause of death. I'm aware of one other person with a red rash condition. They are thus far okay. Do you think it could be radiation from HAARP, radium poisoning from chemtrails, or I don't know? Good luck to all. Nora, and I will not give you Nora's last name for obvious reasons. More in a moment.
 
-[00:12:24] Art Bell:  
 Another email. A lot of interesting emails tonight, Art. I live in the mountain approaches to the Sierra Nevada in Northern California, east of Stockton, small town of Calaveras. Oh, that's where the frogs are, right? Calaveras County. We've had today, Wednesday, extensive chemtrail activity. Jets being seen weaving in patterns back and forth, has been happening since about 1998, with lulls from time to time. Being a professional artist, I pay attention to the quality of light striking the landscape, and I've noticed a yellowish tinge to the sunlight, and at times an oily rainbow quality to the chem or contrails above my home. We are constantly hearing a dull roar of jet traffic as we live near a very high traffic airport or military base, neither of which exists for about 100 miles. In the morning, we wake up to chemtrail X-ing in the sky, the early morning sun shining through, and live with hazy days. From then on, yeah, that's right. That's what it does. It gets hazy. My guess is the atmospheric warming prevention attempt, but that's just a guess. Many people I talk to seem not to even notice the extensive patterns in the sky, but I see them on even television commercials, inadvertently videoed in television news reports. I hope someday we find out what it really is. Well, you're going to want to listen to tonight's program. That's for sure. We've got the man who broke the story years ago on this program, and he will update you with the late, late, absolute latest tonight.
 
 The hands of our Doomsday Clock, which for 55 years has been a symbol of nuclear danger, were moved not one but two minutes closer to midnight on Wednesday, reflecting the possibility of terrorism, relations between India and Pakistan, and other threats. The symbolic clock kept by the Bulletin of the Atomic Scientists had been set at 11:51 since 1998. Now it's up to 11:53. George A. Lopez, the publication's chairman of the board, said it has never been moved in response to a single event. Still, he said, the attacks of September 11, combined with evidence that terrorists were attempting to obtain the materials for a crude nuclear weapon, should have served as a wake-up call to the world. He said, "The world has focused on short-term security rather than solving long-term problems." The international community, said Lopez, simply hit the snooze button rather than raising the general alarm. Huh? He said factors like concern about security of nuclear weapons, materials stockpiled around the world, and the crisis between the nuclear powers, India and Pakistan, figured into their decision to move it ahead, along with September 11th. Two minutes.
@@ -1914,542 +1913,542 @@ Well, again, let me go back to the severe skeptics and critics and what they say
 [02:13:46] William Thomas:  
 Mostly the big corporate critics with a stake in the status quo. But the delusion does not extend certainly to the far north of this country, where the Inuit, who've been there for some 12,000 years, are looking for words, Art, for mosquito and robin, which have shown up in the far north. They've never seen them before. The poles are melting. As we've just said, we've had the warmest temperatures ever recorded in modern times since the 1800s.
 
-[02:14:15] Art Bell:  
-There's a mysterious rash that's appearing on people, students, and now regular adults, geographically scattered all around the country. Medical science thus far has no explanation for it at all. Again, I suppose people will say it's mass hysteria of some sort. You know, the reports are generating more of it, and people are psychologically producing this rash. That's what they're going to say. But you know, there are others out there who think there might be some sort of connection to the kind of thing you're talking about tonight. Have you heard those reports?
+[02:14:14] Art Bell:  
+That is all true, and there's also one other little thing that I'm watching very carefully. May have no relation to all of this at all, none. But there is this big story breaking all across the country right now, William, about this rash. There's a mysterious rash that's appearing on people, students, and now regular adults, geographically scattered all around the country. Medical science thus far has no explanation for it at all. Again, I suppose people will say it's mass hysteria of some sort. You know, the reports are generating more of it, and people are psychologically producing this rash. That's what they're going to say. But you know, there are others out there who think there might be some sort of connection to the kind of thing you're talking about tonight. Have you heard those reports?
 
-[02:14:54] William Thomas:  
+[02:15:09] William Thomas:  
 I wasn't aware. Sounds like an epidemic. I was aware of the schools.
 
-[02:14:58] Art Bell:  
+[02:15:13] Art Bell:  
 Yes.
 
-[02:14:58] William Thomas:  
+[02:15:13] William Thomas:  
 Not the extent of it.
 
-[02:14:59] Art Bell:  
+[02:15:14] Art Bell:  
 Oh, trust me.
 
-[02:15:01] William Thomas:  
+[02:15:16] William Thomas:  
 Oh, I do. Off the top, I would guess. Sounds like some kind of fungal infection. I would link it to these ultra warm temperatures. Certainly, rashes have been connected with chemtrails, but this time I would not lay this to chemtrails. I would look more toward the warming temperatures.
 
-[02:15:21] Art Bell:  
+[02:15:36] Art Bell:  
 It could be. It could be anything. I have no idea whether it's connected. I'm just tracking it as a story. All right, I want to go to the phone lines and let some people ask questions. Wildcard line, you're on the air with William Thomas. Hi.
 
-[02:15:33] Caller 8:  
+[02:15:48] Caller 8:  
 Hello.
 
-[02:15:33] Art Bell:  
+[02:15:48] Art Bell:  
 Hello, sir.
 
-[02:15:34] Caller 8:  
+[02:15:49] Caller 8:  
 I was curious. Do you think there's a connection between HAARP and what you're describing as like a floating radiogenic grid used and created by these chemicals? The big HAARP can be used to charge this grid.
 
-[02:15:51] William Thomas:  
+[02:16:06] William Thomas:  
 I'm, oh, I'm not quite sure what you mean by.
 
-[02:15:54] Art Bell:  
+[02:16:09] Art Bell:  
 Well, he's just asking. In other words, could HAARP be interactive with these floating chemicals? That's really the question. He's saying, could HAARP be used to, in some way, activate these chemicals once they're placed?
 
-[02:16:08] William Thomas:  
+[02:16:23] William Thomas:  
 Oh, absolutely. And I would emphasize, we've been talking for some three years now. I think about the laws of unintended effects. HAARP is bad enough, but quickly now we have the biggest. You want to win a bar bet? Ask someone what is the biggest single pollutant on planet Earth, and the answer is electromagnetic pollution on this planet. Now we have electronic smog over all of our cities and most of our communities.
 
-[02:16:38] Art Bell:  
+[02:16:53] Art Bell:  
 If you could see it, you'd know.
 
-[02:16:39] William Thomas:  
+[02:16:54] William Thomas:  
 Yes, and I can only say that the chemtrails over the same cities and communities must be interacting with the electronic smog from all of our transmitters and radars and microwaves and cell phone towers in ways, again, not intended by the designers of any of these systems, and in ways that are very detrimental to human health. Now, add HAARP to that, add military weaponry we don't even know about to that, and we have a very serious situation. Again, unintended.
 
-[02:17:14] Art Bell:  
+[02:17:29] Art Bell:  
 Well, when you're talking about complex systems, our weather is the one of the most complex system you can imagine. Just sort of defines chaos theory more or less, doesn't it?
 
-[02:17:28] William Thomas:  
+[02:17:43] William Thomas:  
 Absolutely.
 
-[02:17:29] Art Bell:  
+[02:17:44] Art Bell:  
 So when you begin applying specific technologies to attempting to control it or change it, you really are you're just you're rolling the dice for all this, right?
 
-[02:17:42] William Thomas:  
+[02:17:57] William Thomas:  
 Absolutely rolling the dice, and to the threshold of chaotic effects where things spin out of control, as the chaos people tell us, and you have unpredictable effects, a cascade of effects through the entire system.
 
-[02:17:57] Art Bell:  
+[02:18:12] Art Bell:  
 So I can only figure that for those who might be doing this, if it's all real and we're not all delusional, the bet on the table to cause these dice to be rolled must be monstrous.
 
-[02:18:09] William Thomas:  
+[02:18:24] William Thomas:  
 I concur, and that is the reason for the silence.
 
-[02:18:13] Art Bell:  
+[02:18:28] Art Bell:  
 East of the Rockies, you're on the air with William Thomas. Good morning.
 
-[02:18:16] Caller 9:  
+[02:18:31] Caller 9:  
 Morning, gentlemen.
 
-[02:18:17] Art Bell:  
+[02:18:32] Art Bell:  
 Hi.
 
-[02:18:17] Caller 9:  
+[02:18:32] Caller 9:  
 This is a pleasure. I'm calling from Fort Wayne, Indiana. WOWO.
 
-[02:18:21] Art Bell:  
+[02:18:36] Art Bell:  
 Yes, sir.
-
-[02:18:23] Caller 9:  
-Yes, this these aren't sweet little lies, Art. I believe they're huge lies.
-
-[02:18:28] Art Bell:  
-Yeah, they may be.
-
-[02:18:29] Caller 9:  
-It takes me back to Vietnam when they were dropping Agent Orange. I was a crew chief on a Huey.
-
-[02:18:37] Art Bell:  
-Oh, you were.
 
 [02:18:38] Caller 9:  
+Yes, this these aren't sweet little lies, Art. I believe they're huge lies.
+
+[02:18:43] Art Bell:  
+Yeah, they may be.
+
+[02:18:44] Caller 9:  
+It takes me back to Vietnam when they were dropping Agent Orange. I was a crew chief on a Huey.
+
+[02:18:52] Art Bell:  
+Oh, you were.
+
+[02:18:53] Caller 9:  
 Yes, and at briefings every morning, they would let us know the area we were flying in if it was, you know, Agent Orange was being dropped, they would tell us to take our gas mask. It was supposed to be harmless, but they didn't want us breathing it. And I remember the oily feeling and stuff like that. And
 
-[02:18:58] Art Bell:  
+[02:19:13] Art Bell:  
 Well, when somebody tells you it's harmless, but yo, here's this gas mask, wear it right away. You should be alerted.
 
-[02:19:08] Caller 9:  
+[02:19:23] Caller 9:  
 Exactly, but you know, the military, you do what you're told.
 
-[02:19:11] Art Bell:  
+[02:19:26] Art Bell:  
 That's right.
 
-[02:19:12] Caller 9:  
+[02:19:27] Caller 9:  
 And then now, years, you know, it was years, you know, until they proved that the Agent Orange, you know, did cause like you know, numerous problems, and like a rash was one of the first things.
 
-[02:19:28] Art Bell:  
+[02:19:43] Art Bell:  
 Yeah, I have no way of obviously of connecting these stories yet, sir. I just simply pointed it out, but.
 
-[02:19:35] Caller 9:  
+[02:19:50] Caller 9:  
 Oh yeah, but you know, like I'm saying, you know, you mentioned that from the chemtrails, people, you know, around the world are having they're, you know, the first signs are rashes and it's I just think it's you know a huge lie, and the government knows exactly what's going on.
 
-[02:19:54] Art Bell:  
+[02:20:09] Art Bell:  
 Well, all right, that's an opinion, and I guess you share that, Will, don't you?
 
-[02:19:59] William Thomas:  
+[02:20:14] William Thomas:  
 Oh, one more lie among many, and we can look to September 11th for a whole pack of lies. All right, I think it's all going to be coming out very soon. I'm very optimistic that this whole everything is about to fall down. All of these lies around September 11th, around the chemtrails. Ken Caldeira, by the way, Art, says himself that he believes he says there's rumors going around the scientific community that the U.S. government will come out this spring, this spring with an admission on chemtrails.
 
-[02:20:28] Art Bell:  
+[02:20:43] Art Bell:  
 Really,
 
-[02:20:28] William Thomas:  
+[02:20:43] William Thomas:  
 And Caldeira calls that political suicide. But the pressure is building.
 
-[02:20:34] Art Bell:  
+[02:20:49] Art Bell:  
 Well, it would. I guess it would depend on the explanation. Again, if we're going to roll these dice, it must be a giant bet, which means something really, really, really big, and concerning. Is you know, if it was that big, I mean, just like with UFOs and with all sorts of things, that there's a general feeling that the general population couldn't really stand, nor could our economy a giant blow of really bad news, you know, about the weather or about the ionosphere or about the ozone layer or something gigantic. We're just not ready for another blow. I mean, look what happened was September 11th. It slammed our economy into the ground.
 
-[02:21:20] William Thomas:  
+[02:21:35] William Thomas:  
 It did that, Art. It also gave us an incredible reality check, and at least some of us are starting to examine our attitudes and our actions around the world, and that's a good thing at a terrible price. And better to get the reality check from the news, absorb the blow, and have a little bit of time left to do something about it than to get the reality check from Mother Nature herself with no time left.
 
-[02:21:44] Art Bell:  
+[02:21:59] Art Bell:  
 I'm with you there. West of the Rockies, you're on the air with William Thomas. Hello.
 
-[02:21:49] Caller 10 (Lee):  
+[02:22:04] Caller 10 (Lee):  
 Hi.
 
-[02:21:49] Art Bell:  
+[02:22:04] Art Bell:  
 Hi.
 
-[02:21:50] Caller 10 (Lee):  
+[02:22:05] Caller 10 (Lee):  
 This is Lee in Phoenix.
 
-[02:21:52] Art Bell:  
+[02:22:07] Art Bell:  
 Yes.
 
-[02:21:53] Caller 10 (Lee):  
+[02:22:08] Caller 10 (Lee):  
 And I wanted to give you my opinion of what our government is doing to us.
 
-[02:21:57] Art Bell:  
+[02:22:12] Art Bell:  
 Okay.
 
-[02:21:57] Caller 10 (Lee):  
+[02:22:12] Caller 10 (Lee):  
 I have noticed the chemtrail spraying in Phoenix for the last three years always occurs on the days that we have this forecast for our high pollution days. So I figured, okay, it's a government experiment. They're trying to do something to cut down on the air pollution, and I think that it's an experiment that's gone wrong. And what they have created here, at least in Arizona, we're having a drought. We've had a drought for three years. Flagstaff, which is supposed to have snow and they have ski resorts, those people are going broke, and I think that their consequences is they've destroyed our natural weather patterns. And I think, if the truth be known, I think people could probably sue over this. At least the people are losing their businesses because there's no longer any snow in Flagstaff.
 
-[02:22:50] William Thomas:  
+[02:23:05] William Thomas:  
 Ma'am, you're right on the mark. You're right on the mark there. The National Center for Atmospheric Research in Boulder, Colorado, reminds us that if you put a little bit of particulate, such as the silver iodide that's been used in cloud seeding since the '40s, into the air, the available moisture will accrete around it, and you will have rain. No mystery there. But they said if you pour tons and tons and megatons of particulates into the atmosphere, and these tankers hold 150,000 to 300,000 pounds of material per aircraft. They said if you put that kind of material into the air, it will attract all the moisture and take it out of the air, and you will have drought.
 
-[02:23:33] Caller 10 (Lee):  
+[02:23:48] Caller 10 (Lee):  
 Well, that's what we have here in Arizona. I don't know about the other states.
 
-[02:23:37] Art Bell:  
+[02:23:52] Art Bell:  
 Well, you're in a very similar climate to that which I am here. You're probably 10 degrees on average above us in Phoenix, but, ma'am, confirm what I'm saying. Normally here in the desert, it's very warm even in the winter. Certainly most of the months of the year, very warm during the day. But then, of course, in the city, and if you're really in the middle of Phoenix, it might not cool down as much at night because of the amount of concrete. But out here where I am, with radiational cooling, you get oh my gosh, thirty, forty, fifty degrees difference between many days and many many nights, right?
 
-[02:24:13] Caller 10 (Lee):  
+[02:24:28] Caller 10 (Lee):  
 Well, it has been cooling down here lately in Phoenix. It's been warm in the evening.
 
-[02:24:17] Art Bell:  
+[02:24:32] Art Bell:  
 I know, but what I'm saying is that would be the normal condition with a lot of radiational cooling at night, right?
 
-[02:24:22] Caller 10 (Lee):  
+[02:24:37] Caller 10 (Lee):  
 Right.
 
-[02:24:22] Art Bell:  
+[02:24:37] Art Bell:  
 And if you don't get that radiational cooling at night, then the weather patterns that are generated over your area and my area, the whole southwest part of the country, are going to be radically altered. You know, if there's a lot of cloud cover or a smoggy, dirty atmosphere, you're just not going to get that much radiational cooling, and therefore the weather patterns that are generated over our area and then move east are going to be radically altered. Yes.
 
-[02:24:48] Caller 10 (Lee):  
+[02:25:03] Caller 10 (Lee):  
 Yes, and that-that's what's happened. Their experiment has failed. They were trying to destroy air pollution, and they've destroyed our natural weather pattern, and they're causing droughts.
 
-[02:25:02] William Thomas:  
+[02:25:17] William Thomas:  
 Well, I'm not certain of the air pollution angle. For this reason, the International Panel on Climate Change, which looked at Teller's program, looked at this Sky Shield and said, "Yeah, I guess it could work if you go all the way." And all the way is 10 million tons of particulates sprayed into the atmosphere. And by any definition I know of, that is air pollution on a scale that's off the scale.
 
-[02:25:26] Art Bell:  
+[02:25:41] Art Bell:  
 Wildcard line, you're on the air with William Thomas. Good morning.
 
-[02:25:30] Caller 11 (Bob):  
+[02:25:45] Caller 11 (Bob):  
 Good morning, and hello, William.
 
-[02:25:32] William Thomas:  
+[02:25:47] William Thomas:  
 Hello.
 
-[02:25:33] Caller 11 (Bob):  
+[02:25:48] Caller 11 (Bob):  
 Hi, this is Bob from Los Angeles. Yes, I'm quite aware of the military. I used to do some contract work for the military a while back, and I know that the things that they're using, such as Dyn-O-Gel. You know that
 
-[02:25:45] William Thomas:  
+[02:26:00] William Thomas:  
 I am.
 
-[02:25:46] Art Bell:  
+[02:26:01] Art Bell:  
 I'm not.
 
-[02:25:47] William Thomas:  
+[02:26:02] William Thomas:  
 Oh, it wipes out storms.
 
-[02:25:50] Art Bell:  
+[02:26:05] Art Bell:  
 Dyn-O-Gel.
 
-[02:25:51] Caller 11 (Bob):  
+[02:26:06] Caller 11 (Bob):  
 Dyn-O-Gel.
 
-[02:25:53] Art Bell:  
+[02:26:08] Art Bell:  
 How do you spell that? How do you spell that?
 
-[02:25:55] Caller 11 (Bob):  
+[02:26:10] Caller 11 (Bob):  
 D-Y-N-O Gel. You can put it on the internet.
 
-[02:25:59] Art Bell:  
+[02:26:14] Art Bell:  
 All right. Oh, you'll find it on the internet.
 
-[02:26:01] Caller 11 (Bob):  
+[02:26:16] Caller 11 (Bob):  
 Yes. Well, what they do is they it's for cloud busting, for looking through clouds to see when they're looking Afghanistan, looking with the image satellites to an area in those clouds.
 
-[02:26:10] Art Bell:  
+[02:26:25] Art Bell:  
 Were you actually involved in dispersment of that material?
 
-[02:26:14] Caller 11 (Bob):  
+[02:26:29] Caller 11 (Bob):  
 No, I've known pilots that use this stuff. What it does is it breaks up clouds and it turns it into a gel form and it falls down to the ground.
 
-[02:26:21] Art Bell:  
+[02:26:36] Art Bell:  
 All right. Hold on. Listen. Hold on through the bottom of the hour. I want to hold you over. All right. Yes. Okay. All right. Stay right where you are, and for William Thomas, stay where you are. We'll be right back.
 
-[02:29:17] Art Bell:  
+[02:29:32] Art Bell:  
 Good morning, William Thomas is my guest, and we're talking about chemtrails. Getting the latest on chemtrails, he says as many as twelve major city air traffic controllers are getting close to the point where they're ready to come forward. That would break this whole thing totally wide open.
 
-[02:30:04] Art Bell:  
+[02:30:19] Art Bell:  
 Once again, way up north we go to William Thomas. Can't tell you how I appreciate your being here tonight, William.
 
-[02:30:12] William Thomas:  
+[02:30:27] William Thomas:  
 Thank you, Art.
 
-[02:30:12] Art Bell:  
+[02:30:27] Art Bell:  
 All right, lots of people obviously want to speak to you. Is there a way to contact you, William? Do you have website information, email information, what have you?
 
-[02:30:23] William Thomas:  
+[02:30:38] William Thomas:  
 Yes, thank you. The quickest way, of course, people can link to me through your website. They can also go to Lifeboat News, one word, `LifeboatNews.com`, and link to me that way. They will find my email address throughout my website. It is, I'll take a deep breath.
 
-[02:30:43] Art Bell:  
+[02:30:58] Art Bell:  
 Sure.
 
-[02:30:44] William Thomas:  
+[02:30:59] William Thomas:  
 Will Thomas. W-I-L-L-T-H-O-M-A-S at Telus. That's our phone company, T-E-L-U-S dot net. And for people without internet access who would like to order my book on chemtrails, if you permit me, Art, or September 11th, my new book, All Fall Down. That toll-free number, 1-866-839-8273.
 
-[02:31:13] Art Bell:  
+[02:31:28] Art Bell:  
 839-8273.
 
-[02:31:16] William Thomas:  
+[02:31:31] William Thomas:  
 Correct, and please West Coast business hours for that number.
 
-[02:31:19] Art Bell:  
+[02:31:34] Art Bell:  
 Yeah, okay, that's 1-866-839-8273.
 
-[02:31:26] William Thomas:  
+[02:31:41] William Thomas:  
 That is correct.
 
-[02:31:27] Art Bell:  
+[02:31:42] Art Bell:  
 Normal West Coast biz hours, huh?
 
-[02:31:29] William Thomas:  
+[02:31:44] William Thomas:  
 Yeah.
 
-[02:31:29] Art Bell:  
+[02:31:44] Art Bell:  
 Nine five.
 
-[02:31:30] William Thomas:  
+[02:31:45] William Thomas:  
 Got some good people who are standing by that number. They're not getting paid for it, so they say please business hours. Both September 11th and the Chemtrails books are brand new. They're February books, both of them.
 
-[02:31:42] Art Bell:  
+[02:31:57] Art Bell:  
 All right, I want to bring the caller back on. Caller, you're back on with Will Thomas. Hi.
 
-[02:31:46] Caller 11 (Bob):  
+[02:32:01] Caller 11 (Bob):  
 Ah, how you doing? On the bright card, did you look at Dyn-O-Gel on the internet?
 
-[02:31:49] Art Bell:  
+[02:32:04] Art Bell:  
 Ah, no, but I got about a million people fast blasting me. I've got that up on the computer right now with the URL, so I'll be looking at it. What? So tell me about it, Dyn-O-Gel.
 
-[02:32:01] Caller 11 (Bob):  
+[02:32:16] Caller 11 (Bob):  
 Well, basically, what it's used is, like I said, to disperse clouds because our imaging capabilities aren't good enough to penetrate clouds to give high resolution. We have things that go through the clouds. It's the gamma ray frequency that only shows an outline of the object.
 
-[02:32:13] Art Bell:  
+[02:32:28] Art Bell:  
 Yes.
 
-[02:32:14] Caller 11 (Bob):  
+[02:32:29] Caller 11 (Bob):  
 But the best ways are optical systems. When we blow it, when we use Dyn-O-Gel in the clouds, what it does it eliminates the clouds from the sky, and it what happens it falls to the ground. There's been experiments here in the U.S. with the chemical. You've seen it on some news channels. They say there's like gelatin on the ground, looks like green Jell-O.
 
-[02:32:34] Art Bell:  
+[02:32:49] Art Bell:  
 Oh yes, lots and lots of reports like that. Yes.
 
-[02:32:37] Caller 11 (Bob):  
+[02:32:52] Caller 11 (Bob):  
 Yeah, that's Dyn-O-Gel testing, and what they do it totally eliminates the clouds, so our optical sensors and orbiting 22,300 miles up could actually see identify a tank that's not an inflatable tank rather than a solid object.
 
-[02:32:52] Art Bell:  
+[02:33:07] Art Bell:  
 My my my, we really are toying with Mother Nature. All right, caller, thank you. You were aware of this, William?
 
-[02:32:58] William Thomas:  
+[02:33:13] William Thomas:  
 Yes, and I'm struck here by the ability to make cloud cover on a blue sky day-a process the Air Force calls aerial obscuration-or eliminate clouds. This is hubris on a scale that just leaves me flabbergasted.
 
-[02:33:13] Art Bell:  
+[02:33:28] Art Bell:  
 Well, with all the laws of unintended consequences and the you know the chaos theory that would apply to our weather to toy with that is just really nutty, nutty. It's a big bet. East of the Rockies, you're on the air with William Thomas. Hello.
 
-[02:33:28] Caller 12 (Flip):  
+[02:33:43] Caller 12 (Flip):  
 Good evening, Art, Mr. Thomas.
 
-[02:33:31] Art Bell:  
+[02:33:46] Art Bell:  
 You're going to have to speak up a little, sir. Where are you?
 
-[02:33:33] Caller 12 (Flip):  
+[02:33:48] Caller 12 (Flip):  
 This is Flip in Jacksonville, 690
 
-[02:33:37] Art Bell:  
+[02:33:52] Art Bell:  
 WOKV.
 
-[02:33:38] Caller 12 (Flip):  
+[02:33:53] Caller 12 (Flip):  
 Okay. Real quick question. I was wondering, what did the if any, did the chemtrails have to do with the problems that the oh the gentleman the weather forecaster up in Salt Lake City?
 
-[02:33:57] Art Bell:  
+[02:34:12] Art Bell:  
 Oh yes, thank you for mentioning that.
 
-[02:34:00] Caller 12 (Flip):  
+[02:34:15] Caller 12 (Flip):  
 Yeah, the weather forecaster have to do with the bounce back on the weather forecaster have with
 
-[02:34:06] Art Bell:  
+[02:34:21] Art Bell:  
 Yeah. Let me bring that up to Will. I don't know if you know about that story or not, Will. But
 
-[02:34:13] William Thomas:  
+[02:34:28] William Thomas:  
 No, Art. I was just marveling at the exquisite television shots of the chemtrails over the ski jumps and the snowboarding hills.
 
-[02:34:19] Art Bell:  
+[02:34:34] Art Bell:  
 Yes, but let me tell you, there was a weather forecaster on television in Salt Lake City. Now this was occurring during the Olympics, of course, and he was saying that he was getting all kinds of returns on his radar that he could not explain. He attributed it, of course, to military activity, probably some sort of security measure being taken by the military. But really, you know, he would point at it, entire areas just returning like it was something almost solid. They're not quite solid, but he was puzzling at it. And this was just, you know, during the Olympics, last few days. And you might want to contact some people in Salt Lake City and make some inquiries about that.
 
-[02:35:05] William Thomas:  
+[02:35:20] William Thomas:  
 Absolutely. Thank you for that. I wasn't aware of that.
 
-[02:35:07] Art Bell:  
+[02:35:22] Art Bell:  
 Yeah. Yeah. It was fairly big story. West of the Rockies. You're on the air with William Thomas. Hi.
 
-[02:35:12] Caller 13 (Ethan):  
+[02:35:27] Caller 13 (Ethan):  
 Hi. This is Ethan in Salt Lake City.
 
-[02:35:13] Art Bell:  
-Yes, sir.
-
-[02:35:14] Caller 13 (Ethan):  
-I know we got blanketed with something.
-
-[02:35:16] Art Bell:  
-Okay, did you happen to see any of the weather forecaster guys?
-
-[02:35:21] Caller 13 (Ethan):  
-That it was really bizarre because our five-day outlook-he did this whole thing to project it all the way out to the closing ceremonies.
-
 [02:35:28] Art Bell:  
-You're right.
+Yes, sir.
 
 [02:35:29] Caller 13 (Ethan):  
+I know we got blanketed with something.
+
+[02:35:31] Art Bell:  
+Okay, did you happen to see any of the weather forecaster guys?
+
+[02:35:36] Caller 13 (Ethan):  
+That it was really bizarre because our five-day outlook-he did this whole thing to project it all the way out to the closing ceremonies.
+
+[02:35:43] Art Bell:  
+You're right.
+
+[02:35:44] Caller 13 (Ethan):  
 And nothing but blue skies. Then last two days, out of nowhere, this like small storm comes out. And the really bizarre part is it only hit certain parts of the valley.
 
-[02:35:40] Art Bell:  
+[02:35:55] Art Bell:  
 Well, it wasn't so small. I tell you, I saw some of the events with snow so thick you couldn't see the people.
 
-[02:35:46] Caller 13 (Ethan):  
+[02:36:01] Caller 13 (Ethan):  
 Hit a lot of the venues, but as for the valley itself, it was not really that substantial. But it was really interesting to see him miffed over it.
 
-[02:35:56] Art Bell:  
+[02:36:11] Art Bell:  
 He was-he was very puzzled, wasn't he? About the-
 
-[02:35:59] Caller 13 (Ethan):  
+[02:36:14] Caller 13 (Ethan):  
 Have either of you read the book *The Stand*?
 
-[02:36:01] Art Bell:  
+[02:36:16] Art Bell:  
 Oh yes, oh yes.
 
-[02:36:03] Caller 13 (Ethan):  
+[02:36:18] Caller 13 (Ethan):  
 I just remember in that book how they had that oh oh, and the government kept saying, you know, oh we have nothing to do with it. I think that sooner or later this oh oh that they're doing is going to come out. I happen to have family that works at the airport here in Salt Lake.
 
-[02:36:18] Art Bell:  
+[02:36:33] Art Bell:  
 Oh.
 
-[02:36:19] Caller 13 (Ethan):  
+[02:36:34] Caller 13 (Ethan):  
 And they've come down with all sorts of different stuff, you know, colds that they can't get rid of for months. Their coworkers are getting sick. Just a lot of illness going around people who work at the airport, and I'm just one question is there a rise in maybe cancer or some other diseases in airport or people who work with airplanes? And second, after they make this snow, we have to drink the water. You know the snow that they just made. That's going to go into our reservoirs. We're going to drink it. What's going to happen to us when they do that?
 
-[02:36:55] Art Bell:  
+[02:37:10] Art Bell:  
 He raises a really good point. In other words, if there is a chemical that's causing precipitation or precipitating precipitation, that would be hard to say even once, much less three times precipitating precipitation. Then indeed, it comes down with it, and as this caller points out, enters the water sources. Right.
 
-[02:37:18] William Thomas:  
+[02:37:33] William Thomas:  
 Yes. Now I've checked into this somewhat, Art, and the scientists and medical people tell me that aluminum oxide is inert. It's like sand. It's not toxic in itself. If it hit your water supply, they tell me it would sink to the bottom anyway, and really not affect anything that's not toxic. To which I respond, yes, but it is 10 microns, according to the patent, which the EPA calls extremely hazardous to human lungs and tissue. And then, of course, we have barium, which is toxic at fairly low concentrations. And I don't know if that settles out or just where the barium goes. And then, of course, we have quote unknown substances in these various experiments. And I'm getting red flags listening to your callers. I'm recalling now, a couple of years ago, now about a year and a half ago, there were publicly announced studies over Salt Lake City, spreading aerosols through the air. They said to check the wind patterns because they're very, I guess they're trapped over the city. Often there are inversions, and they wanted to see if bad people could spread bad things over that city. And they conducted experiments. The point being, Art, the they, the military knows exactly the atmospheric and air conditions over Salt Lake City. They mapped it out a year and a half ago.
 
-[02:38:38] Art Bell:  
+[02:38:53] Art Bell:  
 How close might we be to having as many as a dozen air traffic controllers coming forward?
 
-[02:38:47] William Thomas:  
+[02:39:02] William Thomas:  
 I'm not certain. I'm working with S. T. Brendt at this time, and our consensus together is that if they all come together, they will not all get fired. And again, they could come out legitimately and say, you know, as technicians as air traffic controllers, we don't know anything about chemtrails. We are not making any allegations. We are not attacking the government. We are simply concerned in doing our jobs that we need to know, you know, what is going on. And I agree with you. It's a long shot in the sense of what they have to lose, and we are being very careful of their identities. But instead of one now, we have ten to a dozen, and probably more coming on board as this circulates. And I'm hoping that they'll find courage together and step forward, and that would be instant national news.
 
-[02:39:40] Art Bell:  
+[02:39:55] Art Bell:  
 It certainly would. First time caller line, you're on the air with William Thomas. Hello.
 
-[02:39:46] Caller 14:  
+[02:40:01] Caller 14:  
 Hello.
 
-[02:39:46] Art Bell:  
+[02:40:01] Art Bell:  
 Yes, sir.
 
-[02:39:47] Caller 14:  
+[02:40:02] Caller 14:  
 Yeah, Mr. Bell and Mr. Thomas, fascinating show. I'm calling from Rapid City, South Dakota, home of Mount Rushmore. Yes, I was a former Nevadan. Mr. Thomas, let me ask you a question. Here in the state of South Dakota, we are really going through a terrible drought in the last two or three years. Wildfires spreading in the Black Hills.
 
-[02:40:06] William Thomas:  
+[02:40:21] William Thomas:  
 Yes,
 
-[02:40:07] Caller 14:  
+[02:40:22] Caller 14:  
 And we've had some severe drought even in the agriculture. You know, the Midwest part of the state.
 
-[02:40:12] William Thomas:  
+[02:40:27] William Thomas:  
 Yes,
 
-[02:40:13] Caller 14:  
+[02:40:28] Caller 14:  
 I was going to ask you a 360 degree question. I hope it don't sound ridiculous, but could chemtrails be beneficial? Let's say down the line there was a severe drought. Could they use that, like, if like for cloud seeding? And I'll just hang up and listen to your response.
 
-[02:40:29] Art Bell:  
+[02:40:44] Art Bell:  
 All right,
 
-[02:40:29] William Thomas:  
+[02:40:44] William Thomas:  
 It's a good question. Cloud seeding itself may be helpful in certain conditions. All at least 48 states in the union have cloud seeding programs. They are licensed. They've been ongoing for years. In fact, it's done around the world. It's a big business to fill reservoirs. Again, we're talking silver iodide, relatively very small amounts in specific locations. Seems to work very well if the atmospheric conditions are right. Chemtrails, on the other hand, overwhelm the existing moisture in the atmosphere, according to atmospheric scientists, and they will actually absorb it. Think of a sponge, and chemtrails will create or exacerbate existing drought conditions. The last thing you want in a drought condition is to spray chemtrails.
 
-[02:41:20] Art Bell:  
+[02:41:35] Art Bell:  
 All right, Wildcard Line, you're on the air with William Thomas. Hello.
 
-[02:41:24] Caller 15 (Gary):  
+[02:41:39] Caller 15 (Gary):  
 Thanks, Art. This is Gary from San Diego, part of the Half Ten Research Foundation. I've been listening to you here on KOGO 600 AM. And last time I think I spoke to you is when you had Robert Morning Sky on when he was going to do that fancy dance on the pyramid.
 
-[02:41:40] Art Bell:  
+[02:41:55] Art Bell:  
 Well, you need to call a little more frequently than that.
 
-[02:41:42] Caller 15 (Gary):  
+[02:41:57] Caller 15 (Gary):  
 Sure. But I've been listening to you ever since. Evening, Will. Interesting. Maybe you might want to consider getting together with Mr. Lear and the Disclosure Project with this. Oh, Dr. Steven Greer.
 
-[02:41:59] William Thomas:  
+[02:42:14] William Thomas:  
 Yes, I spent a fascinating day with Dr. Greer in Vancouver not too long ago. Looked at his material, his videotape, and in turn briefed him on chemtrails. We had a very good exchange, and I was fascinated as a journalist by the impeccable research he has done and the military witnesses who have come forward.
 
-[02:42:21] Art Bell:  
+[02:42:36] Art Bell:  
 Well, then you both might want to know that as of today, earlier today, I received a request for airtime from Dr. Greer on the show. In fact, two slots of airtime. He's got some news coming up.
 
-[02:42:35] Caller 15 (Gary):  
+[02:42:50] Caller 15 (Gary):  
 Maybe we could get both of them on the air at the same time, Art.
 
-[02:42:38] Art Bell:  
+[02:42:53] Art Bell:  
 Well, that could be.
 
-[02:42:38] Caller 15 (Gary):  
+[02:42:53] Caller 15 (Gary):  
 And also, why isn't the EPA getting involved?
 
-[02:42:42] William Thomas:  
+[02:42:57] William Thomas:  
 The EPA?
 
-[02:42:43] Caller 15 (Gary):  
+[02:42:58] Caller 15 (Gary):  
 Yes.
 
-[02:42:43] William Thomas:  
+[02:42:58] William Thomas:  
 Oh, they've ducked this at every opportunity. They have been sent samples, registered mail. I believe that was Clifford Carnicom down in Santa Fe, the Sky Watchers, registered mail samples. Give us the results. No reply. The EPA says talk to the FAA. The FAA says talk to the Air Force. The Air Force says talk to the EPA, and around we go.
 
-[02:43:05] Caller 15 (Gary):  
+[02:43:20] Caller 15 (Gary):  
 This is what I've been hearing from Bill Hamilton. He's also a research associate of mine, and it's an interesting thing that they're just keeping a lid on all this stuff. I mean, I've sent photographs, including recordings from your program, Art, about on this subject, and taken it, marched it right into the studios at KFMB, Channel 8 here in San Diego.
 
-[02:43:27] Art Bell:  
+[02:43:42] Art Bell:  
 Right,
 
-[02:43:27] Caller 15 (Gary):  
+[02:43:42] Caller 15 (Gary):  
 And I'm sure I'm not the only one, and yet people sit there and say there's no conspiracy. You know the media doesn't have.
 
-[02:43:35] Art Bell:  
+[02:43:50] Art Bell:  
 I know.
 
-[02:43:36] Caller 15 (Gary):  
+[02:43:51] Caller 15 (Gary):  
 You know. I know there's good people in the media that are trying to do something about it, like yourself and others.
 
-[02:43:41] Art Bell:  
+[02:43:56] Art Bell:  
 Listen, listen to me, sir. There are cracks beginning to form. Fox News apparently is just beginning to report on chemtrails. There are cracks that are beginning to form, so don't give up the ship. East of the Rockies, you're on the air with William Thomas. Hello.
 
-[02:43:55] Caller 16 (Sherry):  
+[02:44:10] Caller 16 (Sherry):  
 Hello. This is Sherry from Southfield, Michigan. Art, many times I tried to get through. I had so many things I had to talk to you about in the future. And your guest, I'd like to know if you've ever heard of a book called *The Taking of America, 1-2-3*. The author, Richard Sprague, says that when George Bush, the president, was in office a long time ago, you put 25 CIA representatives at the head of the media, and that they would be controlling what we find out. And this, Richard Sprague, was working with Jimmy Carter when he was president. Now he wasn't just a fly-by-night person. I've never heard of him since. I don't know if he died or if they tried to get rid of him. But I think we need to know more about this because I think this is why we get things only certain things at a time. Like we were focusing so much about O.J. and Monica Lewinsky, and we didn't find out about all these important things that are going on. Do you agree?
 
-[02:44:48] William Thomas:  
+[02:45:03] William Thomas:  
 You're right on the mark. In my latest book, *All Fall Down: The Politics of Terror and Mass Persuasion*, emphasize the mass persuasion. I go into the media. I've been in media for 30 years now. I talk about the CIA in the media. I name names and I give full references. You are absolutely on the mark, and of course now, Art, we have this disinformation agency that's been in the news recently. Yeah, we are going to lie to the American. But no, we're not going to lie. Actually, they admit it.
 
-[02:45:16] Art Bell:  
+[02:45:31] Art Bell:  
 Finally, they really admit it. This is disinformation.
 
-[02:45:20] William Thomas:  
+[02:45:35] William Thomas:  
 Yeah, but check out that book for the actual names of the people in these news organizations. It's absolutely true what you're saying.
 
-[02:45:27] Art Bell:  
+[02:45:42] Art Bell:  
 Okay, west of the Rockies, you're on the air with William Thomas. Good morning.
 
-[02:45:32] Caller 17:  
+[02:45:47] Caller 17:  
 Good morning.
 
-[02:45:32] Art Bell:  
+[02:45:47] Art Bell:  
 Yes, sir.
 
-[02:45:33] Caller 17:  
+[02:45:48] Caller 17:  
 Gentlemen, this is a great subject because I look in the sky too. I see everything you're talking about. Many questions, but I'll just ask one.
 
-[02:45:44] Art Bell:  
+[02:45:59] Art Bell:  
 Okay.
 
-[02:45:44] Caller 17:  
+[02:45:59] Caller 17:  
 I can recall, Art, when you had Joyce Riley on, as courageous as she is about the Gulf War syndrome. Just the other day in the newspaper, I noticed that this fellow came forward along with others. They said that they now prove over 600,000 people suffer from the Gulf War syndrome, and you have reported this to people for a long time. It finally comes to the press, and what you're talking about tonight, I have no idea what that's what health hazards are potentially there for us. Why is it America all of a sudden, with its government, reminds us of Nazi Germany?
 
-[02:46:35] Art Bell:  
+[02:46:50] Art Bell:  
 All right, sir. I don't know if it reminds me of Nazi Germany, William.
 
-[02:46:41] William Thomas:  
+[02:46:56] William Thomas:  
 I'm afraid I do agree in that. I have heard people who lived through the Holocaust and the rise of Hitler. I'm using their words now, Art, to say this reminds them exactly. We're talking, of course, the anti-terror legislation, the drastic curtailment of human rights and freedoms in the United States. And you know, we were talking earlier, Art, about you know maybe this is a good thing after all.
 
-[02:47:05] Art Bell:  
+[02:47:20] Art Bell:  
 And well, we just don't know because we don't know what the stakes are, William. We're out of show. We're out of time. You've given your email address. People can go to your website through mine. You're going to get a million hits, a ton of information to deal with. I'm sure you're going to be on the air again soon with me. I've got something briefly. I need to get on the air in the last minute of the show, so I'm going to say, brother, thank you so much.
 
-[02:47:28] William Thomas:  
+[02:47:43] William Thomas:  
 Art, it's been a real pleasure. Thank you very much for staying with this story.
 
-[02:47:32] Art Bell:  
+[02:47:47] Art Bell:  
 I will continue to stay with it, and the minute I have to be with it again, you know how to get hold of me instantly, right?
 
-[02:47:40] William Thomas:  
+[02:47:55] William Thomas:  
 Absolutely.
 
-[02:47:41] Art Bell:  
+[02:47:56] Art Bell:  
 Take care.
 
-[02:47:42] William Thomas:  
+[02:47:57] William Thomas:  
 You bet.
 
-[02:47:42] Art Bell:  
+[02:47:57] Art Bell:  
 All right. I was just handed a note by my wife. Now this is pretty weird stuff, folks. She tells me that there is what she believes to be a hot air balloon flying over our house, my house, our house, right now. Now here on the west coast, it's coming up on two o'clock in the morning, and I can't imagine in my wildest dreams why there would be a hot air balloon flying over our house. But what I would ask is the following: I know that many of you are listening here in from on KNYE 95.1 on your FM dial. So I'm not sure of the direction of this balloon. Just she informs me it's flying over our house right now. So I'm obviously going to run out and check out the situation at the moment. What some of the rest of you here in from take a look see too? Why would a hot air balloon at low altitude be flying over our house at two o'clock in the morning here in Pahrump, Nevada. That's one for the books. Yes, they are. I'm gonna go out and take a look. From the high desert. I'm Art Bell. Thank you, Will Thomas. To all of you, ta-ta.

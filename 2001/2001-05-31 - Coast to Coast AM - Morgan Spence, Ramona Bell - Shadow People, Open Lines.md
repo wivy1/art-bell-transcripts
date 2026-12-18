@@ -2,7 +2,7 @@
 **Date:** 2001-05-31  
 **Host:** Art Bell  
 **Guests:** Morgan Spence, Ramona Bell  
-**Topics:** Shadow People, Open Lines  
+**Topics:** Shadow People, Open Lines
 
 [00:00:31] Art Bell:  
 From the high desert and the Great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be across this great land of ours and well beyond. Commercially, from the island of Guam in the Pacific, the Rock, eastward to the Caribbean and the U.S. Virgin Islands, and our rocks south into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast to Coast to Coast to Coast AM. Hi there, everybody. Welcoming yet another new affiliate tonight. That would be KTXX in Salinas, California, 1460 on the dial in Salinas. I know that area well, and I'd like to say hello to Jeff Wilson, who's the general manager there, and Cory Mikhals. Both of these people are really nice guys. So there you have it. Yet another new one getting that close to 500 affiliates. KTXX Salinas 1460. So if you're in the area, check them out. Just wait till you hear what you've got in store for you. Even I don't know. Oh, first of all, new on the website tonight. Something pretty cool. I don't know whether you knew this or not, but I'm kind of friends with Billy Gibbons from ZZ Top, and Billy wrote me a letter. Wrote actually wrote Ramona and I a letter, and with it sent a photograph that is so cool. I had no idea Billy was doing this. Billy went up in the Vomit Comet and experienced weightlessness. God, I would love to do that. I wonder how much it costs to go up in that thing. Anyway, we've got a copy of the letter that he sent to us, to Ramona and myself, and that we've got a photograph of Billy in the vomit comet. And then, if you keep going down a little bit, you're going to see a wonderful article. But in the middle, between the letter and the photograph, you will see Vomit Comet video, 800K MPEG, and in that you will see Billy Gibbons floating in the air with his guitar floating above his head. Pretty cool stuff. So, all right for you, Billy. Billy, let me know, will you, what it costs to do that? That's something I'd really, really, really love to do. If even, you know, just once, get up there and explain. What do you suppose weightlessness is really like? I have no idea. The closest thing that we, I guess, can experience on Earth to weightlessness, obviously, is diving in a pool or in the ocean or in water, right? Weightless, sort of, but not quite the same thing as just floating in air. Just floating in the air. Can you imagine that? Well, Billy did it. So we've got the letter, we've got the photograph, and we've got the video, courtesy of ZZ Top's Billy Gibbons. Now, McVeigh, I see, indeed, today asked a judge to delay his execution, which is strange. I don't get it. He wanted to die, right? And then the FBI came along and said, " Well, we've got these documents, but they don't bear on guilt." And now he wants to delay his own execution. So I don't know. Maybe as he got closer to meeting with whoever he's going to meet when that time comes, he decided he'd rather put it off for a while. Senator James Jeffords, who last week left the Republican Party, has decided to give all his money back to those who supported him when he ran for office, an honorable thing to do, I guess. And that might be a lot of money. It costs a lot of money to run for the Senate, millions and millions of dollars. President Bush would like a military spending increase. In 2002, in addition to the $5.6 billion hike he is planning for the current Pentagon budget, it would seem that he wants even more. So, he might add even more to his originally proposed $310 billion budget. And so I, you know, I don't know. What are we doing? Who is it we are protecting against? The Chinese, sure to some degree, I guess. But it seems to me, with the Soviet bloc gone, and they really are gone. I mean, they are just absolutely clueless, moneyless, without any clear political direction. They're just gone. Yes, the nukes are still there, of course. But it seems to me a time that we would not necessarily be increasing our military budget, maybe holding steady. But I don't know about increasing. But that's what they're going to do. We are going to do a program tonight on the shadow people, and there is a lady who contacted me, a doctor, Dr. Morgan Spence, who said she has been researching the shadow people for 11 years. She has a new website up; it just went up last few days, called `shadowbeings.com`. We've got a link on our site to it. She'll be here next hour, but I thought I would read you the following letter. And this is just plucked out among thousands and thousands and thousands of letters. Art, I would like to start off by respectfully requesting that my name, location, and company be withheld, should you choose to air any of my theory as to the cause of the increased sightings of shadow people. And he goes on to explain where he works. He is a very technical person. Let me tell you, I'm withholding the information. Very technical person, he says his job requires him to report accurately and technically. When I first heard about shadow people, I said, " Okay, mass hysteria or simple minds at work." I understand some people have seen shadow people for many years, and I have a theory of why sightings may be increasing. I'd never seen one or anything else paranormal till this weekend. Two reasons I feel might have caused this and possibly be the cause of more prevalent sightings of this phenomenon. This weekend at work, we were testing a laser scanning display that we manufacture for military aircraft. For many hours, I was looking at this display, which rapidly flashes patterns generated by the laser assembly, which simulates generating 3D images of ground targets. I guess you can begin guessing where he works, huh? The system is mounted in an aircraft, and it scans objects with a laser. The computer then takes the length of each beam pulse and returns to generate an image similar to how a sonar works. Anyway, I was also just happening- I happened to purchase a DVD player this weekend. I was quite impressed with the quality and sharpness of the picture, but I noticed that my eyes felt different while I was watching a rather long movie about D-Day. Nothing uncomfortable or bothersome, just different. When I returned to work and began working with the laser again, I noticed this feeling increasing. It felt as if my vision was speeding up, kind of like I was looking at things in slightly fast forward. At first, I thought it was from fatigue, but I noticed the edges of my vision becoming pixelated, not blurry, but the image was a collage of small flashing blocks, kind of like looking through some really small block glass. I guess you've all done that, right? Only being able to focus clearly on a central cone directly in front of me. I knew the laser had something to do with it, so I took a break, rubbed my eyes, went to get some coffee. As I was pouring my cup, that's when I saw it. My vision was still in the pixelated state, but I noticed a quick dark blur out of the corner of my left eye. When I turned, well, let's just say I was glad to have used the restroom earlier. There, in the corner of the office, was what looked like a small child wearing a dark robe of smoke, huddled in the corner. I could not make out the face or any details, but I could tell that as I stood there staring at it was turning its head to look at me. When its head was in alignment, so it was in quotes looking at me. It stood to about four feet tall, quickly sprinted along the wall and just vanished, not into anything, but like it began moving fast enough, like going into warp speed or something, so I couldn't quite see it anymore. It just stopped existing in front of me as it sped along the wall. Art, I know what I saw. I just stood there frozen with fear because I had no idea what in the hell I was seeing. We remained looking at each other for at least 20 seconds before it sped off. I was wondering how many people who report seeing shadow people own and frequently use equipment that produces rapidly moving digital images, DVDs, PCs, digital camcorders, and cameras that are displayed at different or possibly higher or lower frame rates than our eyes are normally used to seeing. Is a light going on there, folks? Anyway, he goes on. I'm sure looking at the laser display for hours could only have accelerated these effects. I'm telling you, Art, I don't believe in ghosts or spirits. I was an army ranger before entering my current field. I've seen plenty of things out in the woods at night. It'll get your heart pounding and freeze you for a second. Those things go away when you look right at them, and we were trained to look at things with the edge of your vision, using the cones in your eyes to prevent night illusions and images, mirages. The damn thing just became more visible and pronounced when I looked directly at it, and I have no idea what it was. Thank you for your time, and he signs it along with the company he works for that you would know and respect. That, my friend, is a shadow being. Thought you might want to hear that.
@@ -29,10 +29,7 @@ I'm in St. Louis, Missouri.
 Ah, St. Louis. All right.
 
 [00:26:47] Caller 1:  
-Yes, sir.
-
-[00:26:48] Caller 1:  
-Well, I want to start off with the first two shadow people occurrences that I've had.
+Yes, sir. Well, I want to start off with the first two shadow people occurrences that I've had.
 
 [00:26:53] Art Bell:  
 You've had them.
@@ -1705,7 +1702,6 @@ Got you. I had a college professor the other night saying what they're doing is 
 [02:34:32] Art Bell:  
 Good morning. We're talking about shadow people and time and the nature of time and all kinds of related stuff. But basically about shadow people. And by the way, she's got a brand new website up. They're writing a book called Shadow Beings: Reality Unveiled. I say they. Of course, that would be my guest, Dr. Morgan Spence, and Dr. C. A. Reed, her partner in. Don't want to say crime. It's not a crime to write a book. It's a good thing about shadow beings. They've got a website up too, and we've got a link to it on my website. Check it out. It's a brand new website. We'll ask about it in a moment. For now, where you are. There is more to come.
 
-[02:35:27] Art Bell:  
 Back into the night we go with my guest, Dr. Morgan Spence, and welcome back, Doctor.
 
 [02:35:52] Morgan Spence:  
@@ -2053,8 +2049,869 @@ I hope very soon.
 [02:54:24] Art Bell:  
 All right. Thank you, and good night.
 
-[02:54:27] Morgan Spence:  
+[02:54:26] Morgan Spence:  
 Thank you.
 
-[02:54:28] Art Bell:  
-All right, look, we're out of time. I'm sorry about that, everybody. Boy, what an hour, huh? In fact, what a night. Tomorrow night we'll be back with- I'm not sure what. Open lines, and I'm open to suggestions. From the High Desert, I'm Art Bell.
+[02:54:35] Art Bell:  
+All right, folks. We're going to do an hour of open lines, and I'm going to celebrate my international line. I want some international calls. So, if you're outside the USA and Canada, go get the AT&T operator, or check the code out on our website and find a way to dial us up at 800-893-0903. Anywhere outside the U.S. and Canada, 800-893-0903. We pay for the call.
+
+[02:56:54] Art Bell:  
+That would be me, all right, a creature of the night. For so many years of my adult life that I don't think I could ever do it any other way. So even if I do someday retire again, I think I'm going to be destined to be a creature of the night forever. We'll be right back.
+
+[02:57:18] Art Bell:  
+All right, into an hour, a full hour of open lines, we plunge with emphasis this hour, as I said, on the international line, which is where we're going right now. And you are on the air on the international line. Where are you calling from, please?
+
+[02:57:29] Caller 14:  
+Renfrew, Scotland.
+
+[02:57:30] Art Bell:  
+Where in Scotland?
+
+[02:57:32] Caller 14:  
+Renfrew. It's a suburb of Glasgow. It's just down the Clyde, about six miles on the left-hand side.
+
+[02:57:40] Art Bell:  
+Do you realize you are the first? You are the first caller ever from Scotland.
+
+[02:57:45] Caller 14:  
+Well, I'm not actually from Scotland. As you can tell by my accent, I'm actually from the United States.
+
+[02:57:50] Art Bell:  
+Oh no, I understand that. But you are the first person who has ever called the program from Scotland.
+
+[02:57:55] Caller 14:  
+Ah, well, I'm glad to be here. Sure, I'm glad that you're here, Art, because I get you over the internet, obviously.
+
+[02:58:03] Art Bell:  
+Sure.
+
+[02:58:03] Caller 14:  
+And you and your radio program were a large part of my life for years and years and years while I was in the states. Moved over here about five, six years ago. Got married. Moved over.
+
+[02:58:18] Art Bell:  
+Well,
+
+[02:58:18] Caller 14:  
+married a Scottish lady.
+
+[02:58:19] Art Bell:  
+Wow. What's it like living in Scotland?
+
+[02:58:22] Caller 14:  
+It's like living in a socialist republic.
+
+[02:58:25] Art Bell:  
+Well, it's not like that. It is.
+
+[02:58:27] Caller 14:  
+The Brits are and the Scots especially are very. They were. They think the government can do it better, and so the holes in the streets are big enough to put Range Rovers in, and it's everybody lives, and it's very. I get the impression it's very Eastern European. Large tower blocks full of people, you know, warehoused homes. Everybody has a, you know, it's guaranteed. If you don't make, if you don't want to work, they'll give you a place to live. But it.
+
+[02:59:09] Art Bell:  
+What does that do to the people that do work and produce and are successful? I suppose they're drained, as Count Vlad would drain them.
+
+[02:59:19] Caller 14:  
+As as as. Well, I honestly think that all the you see the Scots have a stereotype of being entrepreneurial and inventor-type people, and I think all of those folks left. They went either to America, or Hong Kong, or somewhere where they can make a buck without having it taxed out of them.
+
+[02:59:45] Art Bell:  
+Well, it sounds like love keeps you in Scotland.
+
+[02:59:49] Caller 14:  
+Well, love, and well, mostly love.
+
+[02:59:54] Art Bell:  
+Well, one thing about it, though, I have heard it is absolutely a beautiful country.
+
+[02:59:59] Caller 14:  
+It's a beautiful country when it stops raining.
+
+[03:00:02] Art Bell:  
+Rains a lot, huh?
+
+[03:00:03] Caller 14:  
+It rains a lot. We—the rain’s about four degrees warmer in the summertime, and it comes in sideways during the winter time, quite often. I'm a merchant seaman by trade, so I'm I come back to Scotland from other places in the world, and it's very beautiful when I first get here.
+
+[03:00:27] Art Bell:  
+Well, you get serious points as my first caller ever from Scotland. That's well,
+
+[03:00:31] Caller 14:  
+Art Bell, you get serious points with me for being the best guy on the internet and the radio when I am back in the—
+
+[03:00:38] Art Bell:  
+Ah, thank you. Tell me something. How were you able to get through? What hoops did you have to jump through to call? Okay,
+
+[03:00:43] Caller 14:  
+I did the AT&T thing.
+
+[03:00:46] Art Bell:  
+You call the AT&T operator.
+
+[03:00:48] Caller 14:  
+AT&T operator read off the number straight off your web page. It rang two or three times. You picked it up and says, " You know, wait a minute. I'll talk to you after the break."
+
+[03:00:57] Art Bell:  
+All right. All right.
+
+[03:00:58] Caller 14:  
+So it was it was smooth as butter.
+
+[03:01:00] Art Bell:  
+All right. Do it again, then. And you have something else.
+
+[03:01:04] Caller 14:  
+Yeah. One more thing, just to let you know how we're right in the middle of a an election over here right now. Next week they'll elect a new prime minister. Right. British. First of all, to watch television in this country, you get to pay a television tax.
+
+[03:01:22] Art Bell:  
+Yes.
+
+[03:01:23] Caller 14:  
+No, they hit you with about $150 a year.
+
+[03:01:26] Art Bell:  
+I know. I paid TV tax in Japan.
+
+[03:01:29] Caller 14:  
+So anyway, but who runs the television? The government.
+
+[03:01:34] Art Bell:  
+Uh huh.
+
+[03:01:35] Caller 14:  
+Well, the people that are in power basically tell the BBC how to reflect their political party as opposed to the other guy's political party.
+
+[03:01:49] Art Bell:  
+I know.
+
+[03:01:50] Caller 14:  
+Now we have three political parties here, and
+
+[03:01:52] Art Bell:  
+you must really
+
+[03:01:53] Caller 14:  
+guarantee you. I guarantee you, Tony Blair and Labour are going to walk away with this election.
+
+[03:01:57] Art Bell:  
+You must really be in love.
+
+[03:02:00] Caller 14:  
+Well, there's extenuating circumstances.
+
+[03:02:04] Art Bell:  
+Goodbye, sir, and thank you.
+
+[03:02:05] Caller 14:  
+No, my sister-in-law lives with us, and she's mentally handicapped.
+
+[03:02:09] Art Bell:  
+Oh well.
+
+[03:02:10] Caller 14:  
+There's no way that I could bring her back to the States and afford it.
+
+[03:02:13] Art Bell:  
+Gotcha.
+
+[03:02:14] Caller 14:  
+They do have socialized medicine here, and that is the one good thing I've been able to find with it.
+
+[03:02:20] Art Bell:  
+Well, well, so you sort of defeated a little of your earlier argument.
+
+[03:02:26] Caller 14:  
+Well, the care she gets is not great. Okay.
+
+[03:02:33] Art Bell:  
+Well, socialism.
+
+[03:02:33] Caller 14:  
+But it's more than I could afford in the states. She's been this way since birth. She's in her fifties.
+
+[03:02:38] Art Bell:  
+I've got you.
+
+[03:02:39] Caller 14:  
+To bring her out of this environment to put her into a new environment would be horrible for her.
+
+[03:02:44] Art Bell:  
+I understand and expensive for you. No, I understand completely. Listen, thank you for the call.
+
+[03:02:50] Caller 14:  
+Thank you, sir.
+
+[03:02:51] Art Bell:  
+And take.
+
+[03:02:51] Caller 14:  
+I'll try and call you again sometime.
+
+[03:02:52] Art Bell:  
+All right. Take care. There you have it. There is how you do it. You can go to my website, which has the codes for the various countries around the world where people listen. And I tell you, I get emails from these places that I know could get through if they tried. In Africa, really exotic places that listen to the program, Give it a shot. Go up to my website, wherever you are in the world. And where in the heck is it? You go. Let me see. Ah, boy, I'm going to have to look myself. Let's see. Our program. Program. Let's see. I think it's program. You go to program. Go to artbell.com. And then I think you go to program, and then go to call in numbers, and there will be all the normal U.S. and Canadian numbers there, and then international instructions. That's how easy it is. And get the number. And go call the AT&T operator and rattle it all off and see if you get through on the international line. You are on the air. Where are you, please?
+
+[03:03:58] Caller 15:  
+I'm in Madrid, Spain.
+
+[03:04:00] Art Bell:  
+In Madrid, Spain?
+
+[03:04:01] Caller 15:  
+Yes, I am.
+
+[03:04:03] Art Bell:  
+Wow. That's that's excellent. And you sound just like you're next door, too.
+
+[03:04:08] Caller 15:  
+I know. That's what my family always says.
+
+[03:04:10] Art Bell:  
+What are you doing in Madrid?
+
+[03:04:12] Caller 15:  
+Well, my husband is Spanish. We met in Drake University in Iowa, and I ended up moving here.
+
+[03:04:19] Art Bell:  
+And how did you glom on to the fact this program was on?
+
+[03:04:22] Caller 15:  
+Oh, my mother is a big fan. Big fan. She's listening for many years. She's in West Des Moines, Iowa.
+
+[03:04:27] Art Bell:  
+Oh well, well she's listening. So say hi.
+
+[03:04:30] Caller 15:  
+Hello, mother. And I just have I had a new computer set up, and now I can listen, and it's just so exciting.
+
+[03:04:38] Art Bell:  
+Isn't it excellent?
+
+[03:04:39] Caller 15:  
+It is. It's great, and I hear just it's crystal clear.
+
+[03:04:42] Art Bell:  
+Well, how is Madrid to live in?
+
+[03:04:46] Caller 15:  
+Very nice. It's actually very nice. It's a beautiful city. Beautiful city.
+
+[03:04:51] Art Bell:  
+You're an American woman married to a Spanish man, living in a Spanish, in a total Spanish environment. How much of a culture shock was that for you?
+
+[03:05:01] Caller 15:  
+Very, very much a shock. And I still have certain days. It'll just be like, oh, I need to get back to the states. But in general, I think I'm pretty much accustomed to, to you know, the language, the hours. It's a different lifestyle.
+
+[03:05:19] Art Bell:  
+Are women are women treated any differently than they are here?
+
+[03:05:25] Caller 15:  
+I think women get more respect here.
+
+[03:05:27] Art Bell:  
+Really?
+
+[03:05:28] Caller 15:  
+Yes, I do. There apparently, I believe there are more women in government positions, higher government positions.
+
+[03:05:35] Art Bell:  
+Oh.
+
+[03:05:36] Caller 15:  
+And I really think the women here control the household. I mean, they wear the pants in the house, essentially.
+
+[03:05:45] Art Bell:  
+Really?
+
+[03:05:47] Caller 15:  
+Yes.
+
+[03:05:47] Art Bell:  
+Somehow, I don't know why I imagined it to be the other way around.
+
+[03:05:51] Caller 15:  
+That's what most people think that, like Latino, that the men are, you know, muy suave, that type of.
+
+[03:05:57] Art Bell:  
+That's right.
+
+[03:05:57] Caller 15:  
+Attitude, but no, no,
+
+[03:05:59] Art Bell:  
+huh? No, huh?
+
+[03:06:00] Caller 15:  
+Not from what I've seen from my husband's friends.
+
+[03:06:03] Art Bell:  
+Well, how about your own situation? Do you rule your roost there?
+
+[03:06:09] Caller 15:  
+I'd say it's pretty equal, but I don't know.
+
+[03:06:13] Art Bell:  
+Know. Well, listen. I guess you have learned Spanish, obviously.
+
+[03:06:19] Caller 15:  
+Yes.
+
+[03:06:20] Art Bell:  
+Yeah. But you cling to the internet and to programs like this for a little taste of home, huh?
+
+[03:06:29] Caller 15:  
+Yes, I do. I do. Most of the stuff I look for on the internet is well, of course, English based, but yeah, I just I yeah, I do. I and I love the show. I love the show. It's great for me because it's hours in the morning.
+
+[03:06:47] Art Bell:  
+What do you think of this whole shadow being thing?
+
+[03:06:54] Caller 15:  
+Sometimes I have a hard time with some of the callers,
+
+[03:06:58] Art Bell:  
+yeah.
+
+[03:06:58] Caller 15:  
+Some of the experiences, but no, I believe in a lot of the things that are on the show, to a point. I think there are so many things out there that you just can't explain.
+
+[03:07:10] Art Bell:  
+Maybe you can tell me this: in the Spanish culture, is there as much interest and discussion of the paranormal?
+
+[03:07:23] Caller 15:  
+I think there is, but you don't hear so much about it. There is one show here; it's called well, it's a TV channel, it's a cable channel. It's called Calle 13, which is like 13th Street.
+
+[03:07:35] Art Bell:  
+Yes.
+
+[03:07:35] Caller 15:  
+And they recently had a priest on. It was talking about cults, and it really surprised me. So that there are a tenet cult in Spain. There's like forty thousand members, and he said, like in Italy, there are like forty thousand different types of cults, or something like that. Just this huge amount. I was like, what? And I couldn't believe it. And he said that they really don't have the church doesn't have like the power really against them to do anything. And I was really surprised. I thought Spain, being it's like ninety nine percent Catholic, that there would be, and you don't hear about like things like strange killings or anything. But the man went on to talk about certain things that have happened, but you just don't read about them. So I don't know if it's you know what can you say if it's true if it's not true, but I'm sure it's there. It's everywhere.
+
+[03:08:29] Art Bell:  
+Well, we've had a number of people, including the late Father Malachi Martin, who had a lot of things to say about the Catholic Church that were pretty shocking, involving what's what's going on, and so it really doesn't surprise me. It really doesn't surprise me. But I'm glad to hear you say it.
+
+[03:08:48] Caller 15:  
+Yeah. No, it's. I guess it's one of the things I just rather not think about. It's interesting to hear about it, but I don't go much further than just I don't look for information. I just like if you talk about it, I listen, but it just kind of gives me the
+
+[03:09:08] Art Bell:  
+the willies.
+
+[03:09:09] Caller 15:  
+Yes, you can say that.
+
+[03:09:11] Art Bell:  
+Well, listen, I just can't tell you how I appreciate your calling all the way from.
+
+[03:09:16] Caller 15:  
+Oh, I'm so happy I got through. This is so exciting.
+
+[03:09:18] Art Bell:  
+You are our first caller from Spain.
+
+[03:09:21] Caller 15:  
+Wow.
+
+[03:09:22] Art Bell:  
+So we've got we've got two in a row here, firsts.
+
+[03:09:26] Caller 15:  
+That's great.
+
+[03:09:28] Art Bell:  
+Okay.
+
+[03:09:28] Caller 15:  
+Well, keep up the good work. I love the show, and I'm so glad I can get it here.
+
+[03:09:33] Art Bell:  
+Okay.
+
+[03:09:33] Caller 15:  
+It's just amazing.
+
+[03:09:34] Art Bell:  
+Thank you, and good night.
+
+[03:09:35] Caller 15:  
+Thank you. Good night.
+
+[03:09:36] Art Bell:  
+Or good morning, or afternoon. What is it in Spain? Have to think about. I should have asked. All right. Well, there. You see, all we have to do is encourage it a little bit on the international line. You're on the air. Hello.
+
+[03:09:54] Caller 16 (Marius):  
+Hello, Art. Marius from South Africa, Cape Town.
+
+[03:09:58] Art Bell:  
+Cape Town. Oh, oh, South Africa, Cape Town. Do you know? Do you know? I was there, and I was on your radio station in Cape Town.
+
+[03:10:08] Caller 16 (Marius):  
+Yes, I know. I followed you via your show on the internet while you were in South Africa. We kept hearing some news about you, and I hope you enjoyed our beautiful country.
+
+[03:10:21] Art Bell:  
+Oh God, did I have fun! Your your country was so incredible for me. As you know, I went up up into up into East Africa.
+
+[03:10:32] Caller 16 (Marius):  
+Up to Kruger.
+
+[03:10:33] Art Bell:  
+Yes, uh, yes, indeed, to Kruger, and I saw everything that everybody always wants to see when they come to Africa. But Cape Town was an amazing place, and I wonder, I wonder if Cape Town has changed a lot since I've been there.
+
+[03:10:48] Caller 16 (Marius):  
+I think it's the infrastructure is getting better. You know, although in African terms, the infrastructure in Cape Town is awesome. It's you know almost Western. But yeah, there's a lot of sort of new influences that's that's starting to happen here. Like there's a lot of casinos happening and things like that, which is not necessarily a good thing. But you know, you've got to live with it.
+
+[03:11:17] Art Bell:  
+When I was there, there was really a terrible amount of crime. That's what I remember very well about certainly Johannesburg and to a lesser extent Cape Town, and I remember people in the streets. You know, the street people would hold up signs saying, " I don't do crime." Is that still going on?
+
+[03:11:36] Caller 16 (Marius):  
+It's a lot better now, I think. You know, we are. I was listening to a local television show last night, and a lot of the reporters were were saying that you know we tend to sort of shoot ourselves in the foot. There, we tend to make more of what's really of how serious our situation is because we've just lately got new statistics, and our situation's really not that bad if you look at it in a world situation. Cape Town and even Johannesburg is crime-wise not as bad as it as it was made out to be a while back, we knew a year. But yes, there's a big groundswell of people that's looking to work against crime, looking to work towards a peaceful coexistence. I'm a businessman, and I'm a white South African. I'm what they call an Afrikaner, which is sort of you know the people that were in charge a while back. But we, you know, we are Africans. We live here. We I don't I don't have any people that I can go to overseas. This is my country. This is where I live, and we're all working together. There's very little racial conflict. You do get it on a certain sort of intellectual level, if you want to call it that. But yes, South Africa has become a very, very nice country.
+
+[03:13:11] Art Bell:  
+When I was there, I had the opportunity to go to the only at that time talk radio station in South Africa and do a bit of a show. And I did it on the topics that I still talk about today. The topics that were then hot. And one interesting thing was that a lot of people in South Africa, because they were newly free, seemed afraid to call in and speak out. Has that changed?
+
+[03:13:37] Caller 16 (Marius):  
+Yes, I think it has. I think you know, we—I don't want to compare it to the Russian situation, but I think that there was, for a very long time, a situation where we were being taught not to speak out, not to discuss what's going on around you.
+
+[03:13:59] Art Bell:  
+Yes.
+
+[03:14:00] Caller 16 (Marius):  
+Even you know, even even as schoolchildren, we didn't understand what we were being taught. But this is the way things happened in this country. Whether you were black or white, you just shut your mouth because things, you know, could be dangerous.
+
+[03:14:13] Art Bell:  
+Yes.
+
+[03:14:14] Caller 16 (Marius):  
+Things have changed radically. South Africa is basically the main idea about South Africa is that if you have a thought, you speak it. It's a lot like like America. You are totally allowed to say what you want, as long as you're not going to go right into someone's face and you know tell lies about him or something like that. You are totally free to say what you what you wish. Also, a very interesting thing that I think you should you know maybe look at at some stage, Art, is to look at all the stories that's been coming out of Africa, especially from the old people, the blacks. There's a lot of stories about weird creatures, about
+
+[03:14:55] Art Bell:  
+I know
+
+[03:14:56] Caller 16 (Marius):  
+little people, about all these sort of very very interesting things, which which which seems sort of connected to me to the topic that we often discuss on your show.
+
+[03:15:10] Art Bell:  
+Well, I can tell you this: I sure would like to get a satellite that would get us to South Africa. It's not impossible, and actually get the show on the South African station there and get regular regular callers. Wouldn't that be great?
+
+[03:15:23] Caller 16 (Marius):  
+That'll be great. The problem though is that it's eleven thirty in the morning here.
+
+[03:15:28] Art Bell:  
+True,
+
+[03:15:28] Caller 16 (Marius):  
+it's almost midday, so it's not going to be all night show.
+
+[03:15:33] Art Bell:  
+No, that's true. Although I suppose they could tape it and then people could respond live on the internet. That would be one way to do it.
+
+[03:15:41] Caller 16 (Marius):  
+It'll be great because there's a huge interest in the topics that we talk about on this show. You know, I follow you. I've been following your show for years, and I followed in the internet ever since it's basically started.
+
+[03:15:53] Art Bell:  
+Well, listen, my friend, I must go.
+
+[03:15:56] Caller 16 (Marius):  
+When I speak to people, there's a huge interest in this topic.
+
+[03:15:59] Art Bell:  
+All right, uh, listen, we're gonna do what we can to do exactly that. I must go. We're out of time here at the bottom of the hour.
+
+[03:16:05] Caller 16 (Marius):  
+Nice, nice speaking to you. Keep well.
+
+[03:16:07] Art Bell:  
+Oh, you too, sir. Thank you. All the way from South Africa. Oh, that's excellent. I'm Art Bell, and this is Coast to Coast AM.
+
+[03:18:09] Art Bell:  
+Indeed, we're having the international hour. This has really been cool. Ask and you shall receive, I guess, huh? I mean that's absolutely excellent when you think about it. Really excellent so far. Scotland, Madrid, Spain, Cape Town, South Africa. Yikes! So wherever you are, here's in fact here's a fast blast from Saudi Arabia. Label in Saudi Arabia says, " Dear Art, greetings from Jeddah, Saudi Arabia." Many expatriates here would appreciate you having Stan Johnson back on so we can talk about vortex sites, including a major one here at Wabba Crater. That's W-A-B-B-A Crater. If you can get through. From Saudi Arabia, call me, and that goes for the Far East too, and wherever all else out there, wherever you are, go to my website, get the code number. You can try it that way, and then call the AT&T operator, and have her call us. It's a free call, no matter where you are in the world. Have her call 800-893-0903, and I'll jump right on it. That's 800-893-0903. The AT&T operator can get you connected. You might need the code on my website. Gee, I forgot to ask the fellow in South Africa how he did it. When you when you finally do get through to me, you might tell me how you managed to do it, and that will then of course help others. Just been kind of cool tooling around the world. We'll be right back. All right, one more time with feeling. Wherever you are in the world, this is your hour. We're doing the international hour, so call us. Get hold of that code. Get hold, or just the number, the phone number. I guess 800-893-0903. It is a toll-free, international number. I don't care where you are. I remember, I lived on Okinawa for about ten years, for about a decade. The island of. It would sure be nice to hear from Okinawa. I wonder if anybody on Okinawa is listening. Anyway, I lived there for about ten years, and that was before the internet. And when I lived there, the only way to get a taste of home, really, was ham radio. And of course, I would talk to hams back in the U.S. But for the average expatriate, there was not much you could do. There wasn't a whole lot you could do. There wasn't much of a taste of America. There was no internet, so I guess wherever you are in the world now, it's kind of neat that you can kind of keep in touch with the internet. Is that neat? Okay. Anyway, we will pay instant attention to the international line when it rings, wherever you're calling from. And the sort of neat thing is that even though it's the middle of the night here, it's the middle of the day in a lot of other places, or at least a sensible part of the day when people can listen. And that even that's true even in the far east. So wherever you are, first-time caller line, you're on the air. Hello.
+
+[03:21:26] Caller 17 (Lisa):  
+Hi.
+
+[03:21:26] Art Bell:  
+Hi.
+
+[03:21:27] Caller 17 (Lisa):  
+My name is Lisa. I'm calling from Oregon.
+
+[03:21:29] Art Bell:  
+Hi, Lisa.
+
+[03:21:30] Caller 17 (Lisa):  
+We are cruising tonight, Art. Let me tell you, I feel it's happening. Anyway, it's funny. Before you broke, you were talking about from Saudi Arabia the vortex.
+
+[03:21:41] Art Bell:  
+Yes.
+
+[03:21:42] Caller 17 (Lisa):  
+And that was, I don't know. I have. I'm not necessarily probably looking for answers. Maybe more direction as far as I'm really thankful for your homepage because in my cross referencing and what I've been following through with has really helped me out a lot. And as far as the UFO activity up here and a lot of other things that been going on.
+
+[03:22:08] Art Bell:  
+Well, isn't it a little odd to listen to people. Oh, I don't know, in Spain, listen to people in South Africa talking about exactly the same things that we're talking about here. It's really an eye opener for me.
+
+[03:22:21] Caller 17 (Lisa):  
+And especially with the gentleman from South Africa, I was really interested in that when he was talking about these little people and weird creatures.
+
+[03:22:31] Art Bell:  
+Exactly.
+
+[03:22:31] Caller 17 (Lisa):  
+You know, I mean, because I don't know. I mean, I guess it was the guest that you had on previous to the call-ins talking about that she felt she needed to come forward, even though she was kind of shunned from society.
+
+[03:22:46] Art Bell:  
+Yeah, she was
+
+[03:22:47] Caller 17 (Lisa):  
+kind of made like you know the jester or whatever.
+
+[03:22:50] Art Bell:  
+Yeah, she was really something, wasn't she?
+
+[03:22:52] Caller 17 (Lisa):  
+Yeah, and I feel kind of in that same position with myself and my plight. And like I say, that's why I feel you know your homepage’s helped me out a lot with a lot of the cross referencing. I've been trying to get down to the bottom of what's been going on around me and what I have been seeing. Have you ever done a show or anybody talked about rainbow people? Have you ever heard anything? I don't know what to call it. What I'm seeing.
+
+[03:23:16] Art Bell:  
+I've heard of them. I've heard of that. What is it?
+
+[03:23:22] Caller 17 (Lisa):  
+Well, I don't know how to explain it. I mean, it's not of a form like us.
+
+[03:23:27] Art Bell:  
+I mean, other than than members of Jesse Jackson's coalition.
+
+[03:23:32] Caller 17 (Lisa):  
+It's to me, it's like a like a like how you'd play hangman with the stick figure.
+
+[03:23:39] Art Bell:  
+Yes.
+
+[03:23:41] Caller 17 (Lisa):  
+Why are you chuckling?
+
+[03:23:43] Art Bell:  
+Well, because I played hangman a lot.
+
+[03:23:44] Caller 17 (Lisa):  
+Okay. But only they're like a prism color rainbow—
+
+[03:23:49] Art Bell:  
+Yes.
+
+[03:23:49] Caller 17 (Lisa):  
+—thing.
+
+[03:23:50] Art Bell:  
+Right.
+
+[03:23:52] Caller 17 (Lisa):  
+So have you heard of people talk about this or?
+
+[03:23:54] Art Bell:  
+I've yeah I all I've only heard of it. I've never even heard it described as far as you're talking about it. Kind of like, seeing them through a prism. Pretty interesting.
+
+[03:24:05] Caller 17 (Lisa):  
+Well, not through a prism. It's just that's how brilliant their color is.
+
+[03:24:09] Art Bell:  
+Their colors, right?
+
+[03:24:10] Caller 17 (Lisa):  
+Yeah, I don't know what else to call them, but the rainbow people. And there's giants and there's regular size ones too because I've been watching a lot of activity, here. And I don't know what having to do with the harvest, the type of wheat that was just harvested out of the field behind me here. I don't know if that has anything to do with what I was watching.
+
+[03:24:29] Art Bell:  
+I have no idea.
+
+[03:24:30] Caller 17 (Lisa):  
+Spiritual warfare-has anybody talked about or seen? I know this is really like flipped-out type talk, but I'm just curious. I'm trying to understand what I'm seeing. You understand what I'm saying? What I mean?
+
+[03:24:42] Art Bell:  
+We are the home of flipped-out talk, so
+
+[03:24:44] Caller 17 (Lisa):  
+I know.
+
+[03:24:45] Art Bell:  
+Not to worry. Well, I hope that I hope you can figure out what you're seeing. I hope we can all figure out what we're beginning to see. But one thing's for sure: there's a big change underway.
+
+[03:24:56] Caller 17 (Lisa):  
+But this vortex thing-if you could really do some stuff on that, because like my research and my cross-referencing and everything-that's the one area I haven't really dabbled in, and I was just getting to hit to that. I just
+
+[03:25:11] Art Bell:  
+well, it makes sense. Listen on the air. It makes sense. Vortices make sense. We live in a planet that where where magnetism and gravity are basic effects, like the wind and the rain. You know the elements. These are part of what we live with on Earth, and there are areas of anomalous behavior. And these areas of anomalous behavior, I think, like like the Bermuda Triangle, for example. These areas are not a surprise to me. It would be a surprise if we didn't have them. There are a lot of magnetically anomalous areas on the globe, and strange things do happen in these areas. On the international line, you're on the air. Where are you, please?
+
+[03:26:09] Caller 18 (George):  
+Well, fabulous. This is George calling from Oslo, Norway.
+
+[03:26:12] Art Bell:  
+Oslo, Norway.
+
+[03:26:14] Caller 18 (George):  
+Oh yeah.
+
+[03:26:14] Art Bell:  
+No kidding.
+
+[03:26:16] Caller 18 (George):  
+Yeah, I've been listening to you for years. I used to live in Vancouver, and you know, you ruin my sleep. So now it's great because I get to listen to you during the most intense morning time here at the university.
+
+[03:26:29] Art Bell:  
+You're at the university in Oslo.
+
+[03:26:31] Caller 18 (George):  
+Yes, that's correct. Yes.
+
+[03:26:33] Art Bell:  
+That would account for your really good internet access, then.
+
+[03:26:36] Caller 18 (George):  
+Oh yeah, it's fabulous. I've got every plug that I have for RealAudio. I've got plugged in, and where I don't have it, I picked up a small excuse me, I'm kind of nervous.
+
+[03:26:48] Art Bell:  
+Ah, relax.
+
+[03:26:49] Caller 18 (George):  
+Oh, uh, a mini transmitter, so I can go through a couple other rooms where we don't have any access.
+
+[03:26:55] Art Bell:  
+Oh, that's going to be the next big step for a lot of people with the internet. They're coming out with these small FM transmitters that, as you point out, you attach it, and then you're just free. You can take your portable radio with you anywhere around the house.
+
+[03:27:06] Caller 18 (George):  
+Absolutely, my Norwegian colleagues think I'm a little bit crazy, but well, for those of us that have an interest in the paranormal, that goes with the territory, I think.
+
+[03:27:19] Art Bell:  
+Are you studying anything like that in Oslo? And what can you tell me about the culture in Norway?
+
+[03:27:25] Caller 18 (George):  
+Well, Norway's in many respects is much like Canada, which is where I'm originally from. As other people mentioned about Europe, the taxes tend to be a bit high, but they're not particularly crippling. As far as paranormal is concerned, it's practically dead around here.
+
+[03:27:44] Art Bell:  
+Really?
+
+[03:27:44] Caller 18 (George):  
+Yeah, it's amazing when I talk to people. It's there seems to be almost no interest in the subject, and I find that amazing, especially after listening to some of you know the people who are have been on your program and have mentioned the sort of thing that goes on up either here or in Germany, for example.
+
+[03:28:06] Art Bell:  
+Well, it's certainly not true generally. For example, the man from South Africa that was on a little while ago, I thought seemed to indicate there's a lot going on in Africa.
+
+[03:28:16] Caller 18 (George):  
+Yeah, I think that perhaps they're a little more open-minded down there. It's a very conservative country, and I don't mean that politically; is more socially conservative. And if you mention that you saw something unusual when you were a child, then you're pretty well written off as some sort of a dope-smoking West Coaster.
+
+[03:28:40] Art Bell:  
+Well, that would account for it then. That'll suppress anybody. May I ask how you got through? What hoops did you have to jump through to get through?
+
+[03:28:49] Caller 18 (George):  
+Actually, it was it was for me it was extremely easy because for our university phone line. We just have to dial an external number, and then I dialed the AT&T, or sorry, the AT&T access code, which is strictly the eight hundred number, and then the eight hundred number that you have the 893-0903, and bang, I was there. It was. It was a dream come true. Really, it was great. Well,
+
+[03:29:16] Art Bell:  
+you sound like you're next door.
+
+[03:29:18] Caller 18 (George):  
+Well, are you sound like like I'm talking to somebody just down the hall? It's just fabulous.
+
+[03:29:23] Art Bell:  
+Precisely. I get calls that are much much worse than this in quality that come from twenty five miles away.
+
+[03:29:30] Caller 18 (George):  
+Mm No, it's isn't technology wonderful?
+
+[03:29:34] Art Bell:  
+How long are you going to be in Oslo?
+
+[03:29:36] Caller 18 (George):  
+Well, probably for the rest of our lives, we're kind of lucky, though, because even though, as I mentioned, taxes are high, income is extremely high too. So, for us, flights back to Canada and the U.S. is for we feel like it's half price. So we go back to Canada and to visit friends in the States. Yeah, probably every six months and stay for two, three weeks.
+
+[03:30:05] Art Bell:  
+Oh, that's great!
+
+[03:30:06] Caller 18 (George):  
+So it's not really a sentence to purgatory being here. It's a delightful place.
+
+[03:30:12] Art Bell:  
+It certainly is a beautiful place. I've been to Oslo and it's absolutely beautiful.
+
+[03:30:16] Caller 18 (George):  
+Yeah, we're enjoying ourselves. So, but I think probably as we get a little bit older, we'll probably want to retire back in you know where we grew up. Maybe, or
+
+[03:30:28] Art Bell:  
+I tell you though, it almost happened to me on the island of Oahu, and that is that if you stay past a certain point, and you'll know when that point is coming, you're not coming back.
+
+[03:30:40] Caller 18 (George):  
+Yeah. Well, my wife's has Norwegian ancestry, and I think we've almost reached that point. And well, I don't have any say in the matter, so.
+
+[03:30:53] Art Bell:  
+All right. Listen, my friend. Thank you so much for calling, and please call again.
+
+[03:30:56] Caller 18 (George):  
+Oh, I sure will. And Art, thanks for the great work and keeping me sane around here. I just love listening to program every day. It's on.
+
+[03:31:04] Art Bell:  
+Good morning to you.
+
+[03:31:06] Caller 18 (George):  
+Yes. Thank you very much.
+
+[03:31:06] Art Bell:  
+Take care from Oslo, Norway. Wow, what an hour, huh? And all I had to declare it was open. The international hour is now open, and they've been coming from all over the world. Nothing from Asia yet tonight, but we've had an awful lot from Asia, Korea, Japan, China, the Philippines. I'm trying to think of all the. I should really construct a list of all the places that we've heard from internationally one time. But just every now and then, it's kind of fun to lay back and see what the rest of the world thinks. Fascinating. Wildcard line, you're on the air. Hello.
+
+[03:31:50] Caller 19 (Ken):  
+Hello, Art. This is Ken from San Diego, California.
+
+[03:31:53] Art Bell:  
+Yes, sir.
+
+[03:31:54] Caller 19 (Ken):  
+And I'd like to share a shadow person story that I have.
+
+[03:31:56] Art Bell:  
+Fire away.
+
+[03:31:57] Caller 19 (Ken):  
+Okay, I was checking out your website, and you have those two pages of shadow person drawings.
+
+[03:32:03] Art Bell:  
+That's right.
+
+[03:32:04] Caller 19 (Ken):  
+And I was looking at the second page up at the top, and someone has a shadow person with red eyes.
+
+[03:32:10] Art Bell:  
+That's right.
+
+[03:32:11] Caller 19 (Ken):  
+This reminded me of an experience, a reoccurring experience that I had back in my preteen years, about almost two decades ago. And how this happened was, as I was getting ready to go to sleep, I would have a sense of sleep paralysis, like sucking me into the bed to where I couldn't move.
+
+[03:32:31] Art Bell:  
+That's right.
+
+[03:32:33] Caller 19 (Ken):  
+Till I didn't have control. Now I sometimes tried to fight it by wiggling a toe or doing something and try to get out of it, so I would not be caught up in this experience, but when I didn't have that opportunity of waking myself up or preventing the paralysis from happening, the next step was I was floating down the hall, and then eventually outside of the house.
+
+[03:32:54] Art Bell:  
+That's right.
+
+[03:32:54] Caller 19 (Ken):  
+Once I was outside of the house, piercing red eyes, shadowy figure would come towards me, and then like take me away. The next thing I know, I was waking up the following morning.
+
+[03:33:08] Art Bell:  
+Oh no, no, you know something. Every OBE expert I talk to, and I talk to a few because it's a fascinating topic. They all say, “Oh no, that can't happen. That doesn't happen. If anything at all that upset you or made you feel uncomfortable occurred, you'd go slamming back to your body, like crazy.” And I've always questioned that. And people like yourself tell me one thing, and OBE experts tell me another.
+
+[03:33:35] Caller 19 (Ken):  
+Well, I'm back in my body, but you know, I would have thought that would have been a nightmare for one time. But the problem is, I had that same experience about a dozen times over a course of a couple years in my youth, and I haven't had it in any of my adult years. But when I heard it mentioned once on the radio show, and then saw that picture, it just brought back all those memories. I also have another theory about déjà vu.
+
+[03:34:03] Art Bell:  
+Sure.
+
+[03:34:04] Caller 19 (Ken):  
+Okay. The theory that I've heard is that we have two eyes, and they're receiving this visual data. Every once in a while, the optical nerves as they go to the brain might have a little bit of a misconnection. Instead of receiving the data at the same time, there might be a very minute delay, and your brain interprets the visual data as if you had seen it twice.
+
+[03:34:29] Art Bell:  
+Oh, that's that's really interesting.
+
+[03:34:31] Caller 19 (Ken):  
+Yeah.
+
+[03:34:32] Art Bell:  
+Ah, and that's a that's a good logical possibility. And I will ask the next scientist I can get on about that. How about that?
+
+[03:34:40] Caller 19 (Ken):  
+Sounds great. I got one last thing, and then I'll let you go
+
+[03:34:42] Art Bell:  
+very quickly.
+
+[03:34:43] Caller 19 (Ken):  
+Very big part of my family, and I just realized that my children have listened to you prenatally, and every night that they've been on this earth, Art Bell's been on the radio. So I wish you a good night.
+
+[03:34:52] Art Bell:  
+Good night, and thank you, my friend. And on the international line, you are on the air. Where are you calling from, please?
+
+[03:34:58] Caller 20 (Pete):  
+Calling from City of York in England.
+
+[03:35:01] Art Bell:  
+York, England. Yeah. Absolutely excellent. Glad to have you.
+
+[03:35:05] Caller 20 (Pete):  
+Nice, nice to be here. My name's Pete. I just had a couple of questions for you. I tend to listen to your program on a weekend via the internet.
+
+[03:35:11] Art Bell:  
+Yes, sir.
+
+[03:35:12] Caller 20 (Pete):  
+Here it's 11 in the morning at the moment, so it's been out of bed for a few hours. With regard to some of the topics that get quite hot that you've had in the past, and they seem to get left alone. Have you heard any more of this project by Dean Kamen, the It's Ginger thing?
+
+[03:35:29] Art Bell:  
+Well, no. That's a big secret, as you know. Right now, I think that when we find out what it is, it's going to be some variation of what we thought it was, what one man came and said it was, which was this. Have you seen the picture of the wheelchair that can go up steps and can lean forward? I think that technology is going to be incorporated into whatever it is, but that's just my guess.
+
+[03:35:56] Caller 20 (Pete):  
+Yeah. Another one I wanted to ask you about. I think remember there was a program you did called Granite Spaceship, and the guy offered
+
+[03:36:06] Art Bell:  
+yes
+
+[03:36:07] Caller 20 (Pete):  
+the possibility of you going up to see this guy working in his shed.
+
+[03:36:11] Art Bell:  
+That's right.
+
+[03:36:12] Caller 20 (Pete):  
+Did you get chance to go?
+
+[03:36:13] Art Bell:  
+No, but I don't get to go anywhere. You know, I have to be here every single night, five nights a week, so it limits my travel.
+
+[03:36:21] Caller 20 (Pete):  
+All right.
+
+[03:36:23] Art Bell:  
+You never.
+
+[03:36:23] Caller 20 (Pete):  
+That's just what I wanted to ask. Guy, it's been nice talking to you. Surprised to get through, actually.
+
+[03:36:27] Art Bell:  
+Well, how's the weather in Jolly Old?
+
+[03:36:30] Caller 20 (Pete):  
+Well, at the moment it's quite sunny. It's a little bit cloudy at the moment. We've got lots of jets flying outside. I live on an air force base, and there's a bunch of guys are graduating today to go on to fly fast jets. They've just finished their training, so there's a bit of a parade going on.
+
+[03:36:46] Art Bell:  
+Well, I'll tell you what we're doing. We're working very hard right now, and knock on even pressed wood. We may be on the air in London pretty soon.
+
+[03:36:56] Caller 20 (Pete):  
+Really?
+
+[03:36:57] Art Bell:  
+Yes.
+
+[03:36:58] Caller 20 (Pete):  
+Excellent.
+
+[03:36:59] Art Bell:  
+Yes, we're working on that. I cannot give the details. They're super secret, but we're working on actually getting on the air with a big signal right there in London.
+
+[03:37:09] Caller 20 (Pete):  
+Right.
+
+[03:37:10] Art Bell:  
+All right, my friend.
+
+[03:37:10] Caller 20 (Pete):  
+Yeah, before I go. Are you going to press Linda Moulton Howe on this Atlantis thing?
+
+[03:37:16] Art Bell:  
+Oh.
+
+[03:37:17] Caller 20 (Pete):  
+She’s still trying to dig into that?
+
+[03:37:19] Art Bell:  
+As hard as I can, there is no story I would say right now that I'm more interested in than that one.
+
+[03:37:25] Caller 20 (Pete):  
+Absolutely, that could really blow the lid on history.
+
+[03:37:28] Art Bell:  
+It certainly could.
+
+[03:37:29] Caller 20 (Pete):  
+Thanks, Art.
+
+[03:37:30] Art Bell:  
+Thank you very much. Imagine that a city, 2,200 feet below sea level. Anybody who's a little bit into science knows what that means. That means millions of years. Maybe, maybe that means Atlantis. So I'm, I'm so after this story. You can't believe it. All right, look, we're out of time. I'm sorry about that, everybody. Boy, what an hour, huh? In fact, what a night. Tomorrow night we'll be back with- I'm not sure what. Open lines, and I'm open to suggestions. From the High Desert, I'm Art Bell.

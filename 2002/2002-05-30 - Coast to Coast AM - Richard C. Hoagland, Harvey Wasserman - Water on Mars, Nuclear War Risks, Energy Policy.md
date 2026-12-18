@@ -2,7 +2,7 @@
 **Date:** 2002-05-30  
 **Host:** Art Bell  
 **Guests:** Richard C. Hoagland, Harvey Wasserman  
-**Topics:** Water on Mars, Nuclear War Risks, Energy Policy  
+**Topics:** Water on Mars, Nuclear War Risks, Energy Policy
 
 [00:00:29] Art Bell:  
 From the high desert of the Great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be on Earth. All, all the Earths, you know there's more than 24 time zones, so all of them were covered all around the world. This is Coast to Coast AM, and I'm Art Bell, and it's a heavy news night. One programming note for you: Major Ed Dames is rescheduled for tomorrow night. If you didn't have it, catch that. Sorry about last night. I had a last-minute fever spike. This, you know, this whatever this is. So did my wife. We both did big-time fever spike yesterday, and so you know, this whatever is just not totally, utterly gone. Appears to be going slower than I would have it. It's like it comes. It's one of those weird things. It comes back to you. Anyway, it's heavy news night. It'll be on tomorrow night. the The news is pretty dire. It it really looks as though India and Pakistan might be headed to nuclear war. President Bush took a tough line today toward a major ally in the war on terrorism and demanded that President Musharraf of Pakistan live up to his word and crack down on extremist cross-border attacks that could lead to war with India. While the State Department said it still had no assessment whether Musharraf was making good on his promise last winter to deny Pakistani territory to terrorists, Bush took the initiative as India and Pakistan teetered on the brink of a conflict. Now, what kind of conflict would that be? Well, it would be nuclear in all probability. An American intelligence report, and I picked this off the Drudge site, and he got it from the London Telegraph, the internet, right? An American intelligence report says a nuclear exchange between India and Pakistan could kill up to 12 million people and injure 7 million more. The disclosure came as Pakistani nuclear experts bitterly criticized the armies of both countries for trivializing nuclear war and failing to educate the people about the consequences. The U.S. assessment said a limited nuclear exchange would have cataclysmic results, overwhelming hospitals across Asia and the Middle East, requiring vast foreign assistance, particularly from America, us, which would be forced to go in and clean up the radioactive mess. Millions of people would die of starvation, disease, and radiation. Most of the bombs would explode on the ground, spreading radioactive debris over a large area and destroying agriculture there for years. So, between nine and twelve million people would die. Another two to seven million would be injured. Now, add to that story another one floating around tonight, and that is that the United States is considering the emergency evacuation of eleven hundred U.S. troops from both countries. Now, this has ground the war on terrorism to a halt. In other words, with what's going on in Kashmir and the fact that these rats are hiding in Kashmir, is virtually ground to a halt our assault against the terrorists, and we're considering evacuating troops and dependents, American citizens, from those countries. And not that you can ever find anything humorous in any situation, but Rumsfeld's trip, you know, this India-Pakistan peace trip, so-called. AP Network News quoted Rumsfeld as telling reporters not to attach too much importance to the trip. No, it, it, of course, it isn't funny. I mean, here we have two countries about to go to nuclear war. It's just Washington speak, you know. To me, it means more like prepare for the end of the world. Don't come on, folks. I mean, we're about to evacuate. They're going to have a nuclear war. Millions are going to die. Our our people out, military and civilian, if they can get them out in time. And don't attach too much importance to the trip. I I I. How is it the trips get more important than that? I was wondering. All right, so now we've got more really big news, really big news. Oh, what's going on with Mars? You just you can't believe what's going on with Mars, and you probably won't till you hear from Richard C. Hoagland coming up in just a second. This was like a must-do update, a must-do update. They they canceled the press conference about the water on Mars. They canceled it, and and and the question is why? Richard C. Hoagland, one-time advisor to Walter C. Cronkite to to NASA certainly, and then well, he's been my friend and on this program now for more years than I care to probably remember.
@@ -676,10 +676,7 @@ Well, that is a lot of money.
 Mainly, America was first to land on the moon.
 
 [00:36:27] Art Bell:  
-That's a lot of money. What are they saying?
-
-[00:36:29] Art Bell:  
-They're telling
+That's a lot of money. What are they saying? They're telling
 
 [00:36:30] Richard C. Hoagland:  
 Us what George is going to do.
@@ -840,7 +837,6 @@ You sure you got it right, Art?
 [00:44:12] Art Bell:  
 Yeah. Okay. All right. Good. We've got an awful lot to talk about, Harvey. But before we get into the things that I know you and I probably are going to chat about for the lion's share of the evening, we have a situation where India and Pakistan are on the verge of nuclear war, in all probability, war, and it would certainly go nuclear very quickly. I think everybody knows that. Americans are being we're planning to evacuate Americans if necessary from Pakistan, Afghanistan, the or to Afghanistan perhaps from Pakistan. Who knows? Or even further away, maybe even home, because there might be a nuclear exchange. We've got Rumsfeld on the way over to try and broker. I'm sure some kind of let's not do this kind of deal. And and you know when he made a comment to reporters that not to attach too much importance to this trip, which I thought was really well, don't go.
 
-[00:45:16] Art Bell:  
 So I I wondered if you had any comments. They're saying let's see, twelve between nine and twelve million people would die, another two to seven million would be injured, and and then we would have to go in the U.S. We would have to go in and clean up the nuclear mess after after they were done.
 
 [00:45:34] Harvey Wasserman:  
@@ -1039,10 +1035,7 @@ You would kill them first.
 I would I would kill them first. It is it is an absolute crime against humanity. And once that cat is out the bag, people will die all over the planet, including my children. And you know, it's one thing, Slobodan Milosevic. You you know you can put him on trial. Idi Amin, all these other guys who committed crimes against humanity, they need to go on trial. But they did not use nuclear weapons. Nuclear weapons are a crime against all of humanity, not just the hundreds of thousands they may have killed in their own backyard. And it's an it's on another level, and it's got to be stopped. And that's why you know, as we'll get to it, I'm so opposed to nuclear power plants because their operation is equally irresponsible in many ways. There you go, Art. And what do you want? What do I really think, right?
 
 [00:59:50] Art Bell:  
-Yeah. What do you really think? Okay, well that's just fine. I cannot say as I disagree with you. I I have looked at the present war on terror, and by the way, most of these rats are hiding in Kashmir. It's now thought the exact area they'd be fighting over.
-
-[01:00:08] Art Bell:  
-Huh. And of course we we've had this has virtually stopped. By the way, the war on terrorism over there. In other words, we're not even we we don't even have people in the field at the moment hunting for Al Qaeda because of the threat of what's going on. I mean, that's how serious it is.
+Yeah. What do you really think? Okay, well that's just fine. I cannot say as I disagree with you. I I have looked at the present war on terror, and by the way, most of these rats are hiding in Kashmir. It's now thought the exact area they'd be fighting over. Huh. And of course we we've had this has virtually stopped. By the way, the war on terrorism over there. In other words, we're not even we we don't even have people in the field at the moment hunting for Al Qaeda because of the threat of what's going on. I mean, that's how serious it is.
 
 [01:00:23] Harvey Wasserman:  
 Yeah.
@@ -1063,10 +1056,7 @@ Suicidal, yeah. But Harvey, but
 There's no reason to use a tactical nuclear weapon.
 
 [01:03:48] Art Bell:  
-Well, there might be if if we're attacked and millions of people die in a biological attack, Harvey. Who's going to attack us with that?
-
-[01:03:54] Art Bell:  
-Who all? Are you serious? To
+Well, there might be if if we're attacked and millions of people die in a biological attack, Harvey. Who's going to attack us with that? Who all? Are you serious? To
 
 [01:03:56] Harvey Wasserman:  
 Be a terrorist group,
@@ -1504,10 +1494,7 @@ Could it be that constant supply? Have there been studies done that would show h
 Oh yeah, I mean, ironically or happily, the windmills use in a farming situation, and of course, it's going to be smaller and smaller areas as the windmills get bigger and bigger. But with current technology, you know, on your average farm in the Great Plains, the wind power that's available would use up about five percent of the land. I mean, the cows-if you're raising cattle or or buffaloes or whatever-can go right up to the towers. You really lose very little. Where you lose actually is in the service roads, not on the windmills themselves, which take up a minuscule amount of land. And as the windmills themselves get bigger, as they are doing, they take up less and less land. There's really no tangible loss of land with wind power in the Great Plains. East of the Mississippi, you've got you know you've got scenic areas, but in New York and Pennsylvania now, there's very substantial wind power going up east of the Mississippi. We even looked at in Ohio. There's some south of the Mason Dixon line. You got to go to solar. Really, there's not that much wind.
 
 [01:35:12] Art Bell:  
-All right. I mean, if all of this is so completely obvious, Harvey. Then why isn't the administration that A is real worried about terrorism right now, and a B? Well, actually, A will do. But that's a good start.
-
-[01:35:30] Art Bell:  
-You know, I mean, they're very concerned about that, and ultimately about the energy situation, all the rest of it. Why aren't they pressing this? They're certainly not. They're just sitting on it, and the nuclear plants continue. I mean, what's going on politically?
+All right. I mean, if all of this is so completely obvious, Harvey. Then why isn't the administration that A is real worried about terrorism right now, and a B? Well, actually, A will do. But that's a good start. You know, I mean, they're very concerned about that, and ultimately about the energy situation, all the rest of it. Why aren't they pressing this? They're certainly not. They're just sitting on it, and the nuclear plants continue. I mean, what's going on politically?
 
 [01:35:44] Harvey Wasserman:  
 Because we don't have the kind of financial clout in the wind power business that we do in oil. You know, you got oil. Cheney and Bush, no way has to repeat our oil men, and they take a lot of money from the nuclear power industry and from the coal industry, by the way. And we don't have the clout in the solar power business that we will, but in ten years, I'm in the middle of writing a book now called Trillion Dollar Sun, which is going to, when it's done, will lay out the huge amounts of money, and we'll certainly want to advertise on the Art Bell show that people can make by investing in solar power. This is the growth business of the future. There will be more money invested in solar power, including wind and and fuel cells and hydrogen, in the next twenty years.
@@ -1855,734 +1842,737 @@ Well, yes and no. Well, yes. Most of yes. The fuel cells are pretty much designe
 By the way, the vote the vote is down on ANWR, isn't it?
 
 [01:59:11] Harvey Wasserman:  
-So far, I mean, yeah. So far, we've held our ground on ANWR, but you know I love how. By the way, I love how the Bushes suddenly have bought all these big oil leases off of Florida. You know, here they're telling us we need the oil, we need the fuel, but when it comes to protecting Jeb Bush's backyard, suddenly the money is found to buy up these leases to keep the fossil fuels in the ground. Now I'm all favor in favor of that, but there's a little bit of hypocrisy here. You know, we can drill in ANWR, but we're not going to touch Jeb Bush's backyard because it might cost him the governorship. I like that. Maybe I wish there was a Bush. Maybe Neil Bush, if he would move to Alaska, you know, would maybe we could save ANWR there that way.
+So far, I mean, yeah. So far, we've held our ground on ANWR, but you know I love how. By the way, I love how the Bushes suddenly have bought all these big oil leases off of Florida. You know, here they're telling us we need the oil, we need the fuel, but when it comes to protecting Jeb Bush's backyard, suddenly the money is found to buy up these leases to keep the fossil fuels in the ground. Now I'm all favor- in favor of that, but there's a little bit of hypocrisy here. You know, we can drill in ANWR, but we're not going to touch Jeb Bush's backyard because it might cost him the governorship. I like that. Maybe I wish there was a Bush. Maybe Neil Bush, if he would move to Alaska, you know, would maybe we could save ANWR there that way.
 
 [01:59:53] Art Bell:  
 All right, look, we're at the top of the hour. I want to open this to the audience. It should be extremely lively. Harvey Wasserman, senior advisor to Greenpeace, is my guest, and we've touched on all kinds of subjects. If you want to chime in, then open the lines. Coming up next,
 
-[02:00:52] Art Bell:  
+[02:01:28] Art Bell:  
+Who loves you, baby? ARCO, Texaco.
+
+[02:01:37] Art Bell:  
 Good morning, my guest is Harvey Wasserman. He's the senior advisor to Greenpeace. Now it should be very, very interesting to see what awaits Harvey out there.
 
-[02:01:23] Harvey Wasserman:  
+[02:02:36] Harvey Wasserman:  
 I'm looking forward to it.
 
-[02:01:24] Art Bell:  
+[02:02:37] Art Bell:  
 Are you?
 
-[02:01:25] Harvey Wasserman:  
+[02:02:38] Harvey Wasserman:  
 Absolutely, I love hearing from the vox populi here.
 
-[02:01:27] Art Bell:  
+[02:02:40] Art Bell:  
 All right, well, I'll tell you, no telling what awaits here. So here we go. First time caller line, you're on the air with Harvey Wasserman.
 
-[02:01:35] Caller 1 (Brian):  
+[02:02:48] Caller 1 (Brian):  
 Hi. Hi. How you doing, Art? My name is Brian. I'm a PhD student in nuclear engineering down here in Texas, and I have to counter some of the statements that were made by your guest in the first part of the show.
 
-[02:01:48] Art Bell:  
+[02:03:01] Art Bell:  
 Yeah, go for it.
 
-[02:01:49] Caller 1 (Brian):  
+[02:03:02] Caller 1 (Brian):  
 Well, it sounds to me like the so the incidence of cancer and escalated health risk as a result of a nuclear war in India and Pakistan. All of those that would not be a desirable end. However, it is not the doomsday that he is talking about. This is an old trick that's been used by Greenpeace for a lot of for a long time that says that any amount of radiation that's in the environment is going to cause cancer in somebody if it if they are either ingested or they are exposed to it.
 
-[02:02:19] Art Bell:  
+[02:03:32] Art Bell:  
 And you're saying that is not true. You're saying it's not true.
 
-[02:02:21] Caller 1 (Brian):  
+[02:03:34] Caller 1 (Brian):  
 That is right.
 
-[02:02:22] Art Bell:  
+[02:03:35] Art Bell:  
 It's
 
-[02:02:22] Caller 1 (Brian):  
+[02:03:35] Caller 1 (Brian):  
 Something that's
 
-[02:02:22] Harvey Wasserman:  
+[02:03:35] Harvey Wasserman:  
 So what I mean you know if not all the radiation and doesn't harm all the people, some of the radiation harms some of the people some of the time and that's enough. All right, you're
 
-[02:02:32] Caller 1 (Brian):  
+[02:03:45] Caller 1 (Brian):  
 Not arguing
 
-[02:02:33] Harvey Wasserman:  
+[02:03:46] Harvey Wasserman:  
 For the introduction of more radiation into our atmosphere, are you?
 
-[02:02:36] Caller 1 (Brian):  
+[02:03:49] Caller 1 (Brian):  
 I'm not saying that we should just go out and do it, but as we have fall if we get into the circumstances where we do have fallout, it is not going to be worldwide deaths.
 
-[02:02:45] Harvey Wasserman:  
+[02:03:58] Harvey Wasserman:  
 Yes, it is.
 
-[02:02:46] Caller 1 (Brian):  
+[02:03:59] Caller 1 (Brian):  
 No, that is not true. The whole planet not die. Categorically not true. Okay, it's the same thing like when the Cassini satellite went up and Greenpeace was claiming that the battery blew up over New York, all New York would die. That is not true.
 
-[02:02:58] Unknown Speaker 5:  
+[02:04:11] Unknown Speaker 5:  
 Well,
 
-[02:02:58] Caller 1 (Brian):  
+[02:04:11] Caller 1 (Brian):  
 First of all, that wasn't the claim. to the analogy of you know if you have a hundred people take one aspirin nothing happens but if you if you get give one person a hundred aspirins you know then then something's going to happen to him well then those two equivalent cesars are the same
 
-[02:03:14] Harvey Wasserman:  
+[02:04:27] Harvey Wasserman:  
 Well but the bottom line is there's never been shown to be a safe dose of radiation and
 
-[02:03:19] Caller 1 (Brian):  
+[02:04:32] Caller 1 (Brian):  
 We don't we
 
-[02:03:19] Harvey Wasserman:  
+[02:04:32] Harvey Wasserman:  
 Don't we don't want to add to it you
 
-[02:03:21] Caller 1 (Brian):  
+[02:04:34] Caller 1 (Brian):  
 Cannot quantify a safe dose of radiation there's not a safe dose of radiation that is not true you're wrong there is plenty of evidence to show that
 
-[02:03:29] Harvey Wasserman:  
+[02:04:42] Harvey Wasserman:  
 No I'm sorry the encyclopedia Britannica written by Charles E Morgan the founder of the health physics profession has put forward that there is no dose of radiation that can proven to be safe for any and all human beings and the reason for this by the way is the unborn. There is no dose of radiation that cannot help but affect an embryo in the uterus, and you'll never find. That's why pregnant women cannot be X-rayed even once. And and so certainly no, the whole planet will not die as a result of a nuclear exchange between India and Pakistan. But on the other hand, the radiation will go everywhere, and some of it will affect some of the people all the way from Chicago and Texas to New York and California. Yes, but I mean, what you're
 
-[02:04:13] Caller 1 (Brian):  
+[02:05:26] Caller 1 (Brian):  
 Saying, what you're saying is that if if one particulate, you know, if one nucleus, strontium ninety shows up in Chicago, you are claiming that that's going to lead to someone's death.
 
-[02:04:21] Harvey Wasserman:  
+[02:05:34] Harvey Wasserman:  
 Well, it's not going to be one. It's going to be more than one, and there will be enough to go into people's lives. But how much? We saw that with Chernobyl. Do you mean you totally
 
-[02:04:31] Caller 1 (Brian):  
+[02:05:44] Caller 1 (Brian):  
 Different things. No,
 
-[02:04:32] Harvey Wasserman:  
+[02:05:45] Harvey Wasserman:  
 It's not because you have to understand, as you well know, that a nuclear exchange anywhere on this planet is going to put more radiation into the atmosphere than was put into the in by Chernobyl.
 
-[02:04:43] Art Bell:  
+[02:05:56] Art Bell:  
 Caller, I'm not an expert in this area by any means, but if indeed India and Pakistan were to exchange nuclear weapons and you know throw whatever they've got, and they were ground bursts, there'd be a hell of a lot of radiation.
 
-[02:04:55] Harvey Wasserman:  
+[02:06:08] Harvey Wasserman:  
 You got to remember also that India has nuclear power plants, and God forbid the Pakistanis would hit one of those nuclear power plants, and then you've really got hell to pay.
 
-[02:05:04] Caller 1 (Brian):  
+[02:06:17] Caller 1 (Brian):  
 Well, in terms of yes, there's going to be fallout as a result of these bombs, depending on what their design is and so forth. However, it is not the doomsday that you're saying. I mean,
 
-[02:05:14] Harvey Wasserman:  
+[02:06:27] Harvey Wasserman:  
 Well, it is if you're one of the people who gets cancer.
 
-[02:05:16] Caller 1 (Brian):  
+[02:06:29] Caller 1 (Brian):  
 That's well, that you
 
-[02:05:18] Harvey Wasserman:  
+[02:06:31] Harvey Wasserman:  
 Know. I mean, and I'm not saying that the whole world is going to die, but there will be additional radiation put into the atmosphere. And we went through this debate in the 1950s with atomic testing. Well,
 
-[02:05:27] Caller 1 (Brian):  
+[02:06:40] Caller 1 (Brian):  
 I'm following and believing the science has has improved greatly over the last 50 years. Yes, but I would like to
 
-[02:05:33] Art Bell:  
+[02:06:46] Art Bell:  
 Understand it.
 
-[02:05:34] Harvey Wasserman:  
+[02:06:47] Harvey Wasserman:  
 The human resistance to radiation hasn't improved.
 
-[02:05:36] Art Bell:  
+[02:06:49] Art Bell:  
 No problem. See, that's what I was trying to get at at the beginning of the program. I would like to understand the scale that we're talking about here. I know they have relatively dirty bombs, and I know that they have perhaps a hundred or more between them, and so I don't fully understand the scale of truly how serious it would be for somebody say in Chicago or on the West Coast, how potentially serious it would be. Do we really know? No, we don't.
 
-[02:06:01] Caller 1 (Brian):  
+[02:07:14] Caller 1 (Brian):  
 We really don't. We do have data from from old testing in the 1950s, which had to had to account for the. Let's see. Well, you know that we all receive a natural background radiation. Of
 
-[02:06:14] Harvey Wasserman:  
+[02:07:27] Harvey Wasserman:  
 Course,
 
-[02:06:14] Art Bell:  
+[02:07:27] Art Bell:  
 Yeah,
 
-[02:06:14] Caller 1 (Brian):  
+[02:07:27] Caller 1 (Brian):  
 Yeah. And anywhere on the planet,
 
-[02:06:16] Harvey Wasserman:  
+[02:07:29] Harvey Wasserman:  
 So-called natural has somehow crept up.
 
-[02:06:18] Caller 1 (Brian):  
+[02:07:31] Caller 1 (Brian):  
 No, that is not somehow. There is natural radioactivity that's coming from from the universe, from cosmic rays,
 
-[02:06:24] Harvey Wasserman:  
+[02:07:37] Harvey Wasserman:  
 And from the ground-
 
-[02:06:24] Caller 1 (Brian):  
+[02:07:37] Caller 1 (Brian):  
 You have radio- radioactive emitters like uranium and plutonium.
 
-[02:06:27] Harvey Wasserman:  
+[02:07:40] Harvey Wasserman:  
 That's right. But we have added tremendously to the amount of radiation in the atmosphere.
 
-[02:06:30] Caller 1 (Brian):  
+[02:07:43] Caller 1 (Brian):  
 What's this?
 
-[02:06:31] Harvey Wasserman:  
+[02:07:44] Harvey Wasserman:  
 We have added tremendously to the amount of radiation in the atmosphere, starting with Hiroshima and Nagasaki, going through the nuclear tests of the 50s and early 60s, and now with commercial atomic power and the accidents there.
 
-[02:06:43] Caller 1 (Brian):  
+[02:07:56] Caller 1 (Brian):  
 All right, you tell me then. You tell me, of the 300 millirem that we get on average anywhere on the planet. What what portion of that 300 millirems comes from old weapons testing material?
 
-[02:06:53] Harvey Wasserman:  
+[02:08:06] Harvey Wasserman:  
 No one knows, and
 
-[02:06:54] Caller 1 (Brian):  
+[02:08:07] Caller 1 (Brian):  
 That is not true. We most certainly do know. It is less than one percent of
 
-[02:06:59] Harvey Wasserman:  
+[02:08:12] Harvey Wasserman:  
 That. No, that's that's no, that's very much.
 
-[02:07:00] Caller 1 (Brian):  
+[02:08:13] Caller 1 (Brian):  
 No, that is true. I'm sorry. No, I'm sorry. That
 
-[02:07:03] Harvey Wasserman:  
+[02:08:16] Harvey Wasserman:  
 Is those numbers are fungible, and the the you know the industry likes to downplay its its contribution to background radiation. But the fact is that nobody knows, and nobody can answer your question really of the impact.
 
-[02:07:17] Art Bell:  
+[02:08:30] Art Bell:  
 Caller, hold on.
 
-[02:07:18] Caller 1 (Brian):  
+[02:08:31] Caller 1 (Brian):  
 Caller, hold
 
-[02:07:19] Harvey Wasserman:  
+[02:08:32] Harvey Wasserman:  
 On. Oh,
 
-[02:07:20] Art Bell:  
+[02:08:33] Art Bell:  
 Caller,
 
-[02:07:20] Caller 1 (Brian):  
+[02:08:33] Caller 1 (Brian):  
 Hold on. See, this is what's typical of Greenpeace. Okay, caller. We do have information. You know that's people that represent the people that know something about nuclear energy. Then Greenpeace says you're lying. Yeah, of course you're going to lie. You need a job.
 
-[02:07:32] Art Bell:  
+[02:08:45] Art Bell:  
 Caller, hold on. Well,
 
-[02:07:34] Harvey Wasserman:  
+[02:08:47] Harvey Wasserman:  
 First of all, I get a dollar a year, so it ain't much of a job. And second of all, you know I've been with this for thirty years.
 
-[02:07:38] Caller 1 (Brian):  
+[02:08:51] Caller 1 (Brian):  
 I'm talking about my job.
 
-[02:07:40] Harvey Wasserman:  
+[02:08:53] Harvey Wasserman:  
 Oh well, you're in the wrong field, man. You got to get in the wind power. As you want to, you want to have a future. Forget about nuclear power. It's over. It's obsolete. That's not true. Why don't you go into? You ought
 
-[02:07:49] Art Bell:  
+[02:09:02] Art Bell:  
 To
 
-[02:07:49] Harvey Wasserman:  
+[02:09:02] Harvey Wasserman:  
 Go into the horse and buggy industry before you go into
 
-[02:07:53] Caller 1 (Brian):  
+[02:09:06] Caller 1 (Brian):  
 Nuclear
 
-[02:07:53] Harvey Wasserman:  
+[02:09:06] Harvey Wasserman:  
 Power. Nuclear power.
 
-[02:07:54] Caller 1 (Brian):  
+[02:09:07] Caller 1 (Brian):  
 No rational power producer thinks that biomass, solar, or wind power are going to replace fossil fuels and nuclear. Well,
 
-[02:08:03] Harvey Wasserman:  
+[02:09:16] Harvey Wasserman:  
 You're just wrong about that. And nuclear, nuclear will be the first to go. Nuclear is is gone. It's obsolete. It's out of the question. No one, and I will, and I'll tell you, I'll go on a limb on this, and people in the anti-nuclear movement hate it when I say this, but I'm going to tell you right now: there will never be another nuclear plant built in this country. Nuclear power is finished. It is as dead as the horse and buggy. And what's going to happen is wind power, solar power, fuel cells. Forget about nukes. Find yourself another profession.
 
-[02:08:31] Caller 1 (Brian):  
+[02:09:44] Caller 1 (Brian):  
 See now, here's one thing. Here's one thing where you're going to be
 
-[02:08:33] Art Bell:  
+[02:09:46] Art Bell:  
 Caller. Caller, he's probably right about that. In other words, I I'll bet too that you don't see another nuclear plant built.
 
-[02:08:41] Caller 1 (Brian):  
+[02:09:54] Caller 1 (Brian):  
 Well, why do you think so much money is being put into into plant life extensions? Well, that's why.
 
-[02:08:47] Harvey Wasserman:  
+[02:10:00] Harvey Wasserman:  
 That's because they know no one's going to build any new ones.
 
-[02:08:49] Caller 1 (Brian):  
+[02:10:02] Caller 1 (Brian):  
 Yeah, and it's cheaper. And when you claim that plant is too expensive, when you claim nuclear is too expensive, it's because people like you have made us jump through ridiculous hoops.
 
-[02:08:58] Art Bell:  
+[02:10:11] Art Bell:  
 No, all all right, all right, all right. Caller, hold on.
 
-[02:09:01] Harvey Wasserman:  
+[02:10:14] Harvey Wasserman:  
 The technology never worked, man.
 
-[02:09:03] Art Bell:  
+[02:10:16] Art Bell:  
 Look, let's let's back up on that argument a little bit, and let's face the current argument. We face terrorism. There's no question about it. Caller, you know we do. So there are the nuclear plants. They are obvious targets. That's pretty overwhelming argument against making more targets.
 
-[02:09:22] Caller 1 (Brian):  
+[02:10:35] Caller 1 (Brian):  
 Well, it's like you said. I mean, the containment buildings that we have, you know, you are not going to have this massive release of radioactive material if something were to collide into one of these containment
 
-[02:09:35] Harvey Wasserman:  
+[02:10:48] Harvey Wasserman:  
 Buildings.
 
-[02:09:35] Caller 1 (Brian):  
+[02:10:48] Caller 1 (Brian):  
 You're wrong. The
 
-[02:09:36] Harvey Wasserman:  
+[02:10:49] Harvey Wasserman:  
 Industry has conceded. No, that not one reactor in this country can withstand the crash of the jet that hit the World Trade Center on September 11th. Not one. Every reactor in this country that's operating now, lies 102 since Davis-Besse went down, was designed prior to 1974. There were no commercial jets. You know, B-52s, but there were no commercial jets of the size that crashed into the World Trade Center. And the idea that a jet would crash into a nuclear plant was not considered a credible event, and therefore the containment domes were not required to be built to withstand the crash of a commercial jetliner when they were designed prior to 1974. When the jets, the size of the one that hit the World Trade Center, did not exist. There is not a single containment dome in the United States at 102 operating reactors that could withstand what happened on September 11th.
 
-[02:10:31] Art Bell:  
+[02:11:44] Art Bell:  
 Well, I think the answer to a conflict between India and Pakistan is somewhere in between what you're suggesting and what he was saying. It seems to me it would be catastrophic in many ways, not not the end of the world. And well, be
 
-[02:10:47] Harvey Wasserman:  
+[02:12:00] Harvey Wasserman:  
 The end of the world for some people. Let me tell
 
-[02:10:48] Art Bell:  
+[02:12:01] Art Bell:  
 You. For some people, it certainly would. Yes,
 
-[02:10:50] Harvey Wasserman:  
+[02:12:03] Harvey Wasserman:  
 And let me say one thing. We went through this debate in 1950s and 60s when when the U.S. and USSR were testing weapons in the atmosphere. There was a tremendous movement that came up in the scientific community, actually among the people who designed the atomic bombs, in particular, Linus Pauling in the United States and Andre Sakharov in the Soviet Union, and they led a scientific movement that turned into a popular movement that demanded that nuclear weapons testing be put underground.
 
-[02:11:21] Art Bell:  
+[02:12:34] Art Bell:  
 That's right.
 
-[02:11:22] Harvey Wasserman:  
+[02:12:35] Harvey Wasserman:  
 And that happened in 1963. Finally, thank God. And prior to that, Sakharov and others like him estimated that millions of people were dying as a result of the testing of nuclear weapons that are much smaller than the ones that even India and Pakistan have today, and much cleaner. And so, you know, we have a problem.
 
-[02:11:43] Art Bell:  
+[02:12:56] Art Bell:  
 Well, nobody seems to be able to answer the question of what a war between them really would mean. But again, I suspect the answer is somewhere, perhaps in the middle. Wildcard line. Pretty and pretty. No, of course it's not. Wildcard line. You're on the air with Harvey Wasserman.
 
-[02:11:58] Caller 2:  
+[02:13:11] Caller 2:  
 Hi. Hi. Well, before I get to my point, the CDC and the National Cancer Institute-I think just this year, a few months ago-and these are establishment institutions-said that they estimate at least fifteen thousand people died from those fifties and sixties radiation from the fallout of those at that time, and that was just a partial number.
 
-[02:12:18] Art Bell:  
+[02:13:31] Art Bell:  
 That's right. Looking at the population in that part of Nevada and Utah,
 
-[02:12:22] Caller 2:  
+[02:13:35] Caller 2:  
 And downwind,
 
-[02:12:23] Art Bell:  
+[02:13:36] Art Bell:  
 Yes, yeah, yeah.
 
-[02:12:24] Caller 2:  
+[02:13:37] Caller 2:  
 And beyond that, I would say even more certainly what was discussed earlier about the Hiroshima and Nagasaki bombs. Doctor Michael Parenti, Carl Perlwitz, even Supreme Commander General Eisenhower. Are you there?
 
-[02:12:40] Art Bell:  
+[02:13:53] Art Bell:  
 Yeah, yeah.
 
-[02:12:41] Caller 2:  
+[02:13:54] Caller 2:  
 General Eisenhower and the World War II Joint Chief of Staff Chairman all said not only was it morally barbaric but militarily unnecessary and was really, according to many of these people, an attempt to terrorize the Soviet Union, the rest of the world, in a plan for U.S. being the dominant power in the world. But
 
-[02:13:02] Art Bell:  
+[02:14:15] Art Bell:  
 I'm sure there was some of that.
 
-[02:13:04] Caller 2:  
+[02:14:17] Caller 2:  
 And and so what I'm getting at is that when you were talking about the overflight of the Indian Point reactors, a minute away from the trade towers, as barbaric as the 2,800 people that were killed by this gang of terrorists, they in a way seem to have a greater moral compunction in bypassing this apocalyptic Indian Point reactors than some within our media and the top levels of our government, who call for I think an even more sociopathic, indiscriminate nuclear attack against nuclear and non-nuclear countries, even under the conditions quote if there's any surprising military developments unquote. So with these loudly declared what I consider nuclear terrorist threats by the Bush administration against specific countries, I think we've got to look at the moral authority of this government and lecturing and talking to other people. And in effect, we're perpetrating and proposing and have perpetrated thousands of trade tower bombings, two of them every month against Iraq. Six thousand children die by starvation and preventable disease as a result of the sanctions. The millions in in in Vietnam, you consider you know
 
-[02:14:17] Art Bell:  
+[02:15:30] Art Bell:  
 All these. But sir, Iraq is presently building as fast as they are able biological and nuclear weapons to be used against us, and that that's fact. Harvey, how do you deal with that? How do you deal with a country that is building weapons of mass destruction, which are to be used on us, and that is what they're doing?
 
-[02:14:40] Harvey Wasserman:  
+[02:15:53] Harvey Wasserman:  
 It's a really devastating question, and you know, we at the top of the hour, I talked about talking about taking measures, and it's very very difficult, and you know, nuclear and chemical and biological warfare on a whole other level, and there has to be an international authority that can bring these people to justice, and you know one one thing that really bothers me: what the Bush administration has done is
 
-[02:15:05] Art Bell:  
+[02:16:18] Art Bell:  
 We're the international authority. Even if the UN gets involved, who does the heavy lifting? It's the U.S.
 
-[02:15:10] Harvey Wasserman:  
+[02:16:23] Harvey Wasserman:  
 Well, but the U.S. has turned its back on the World Court, and I think that's a terrible decision because there has to be a higher authority to try these people. I'm very much in favor of these war crimes tribunals against Milosevic and and other people who are involved.
 
-[02:15:25] Art Bell:  
+[02:16:38] Art Bell:  
 Yeah, but you just don't go in and handcuff Saddam Hussein and drag him off to the World Court. Isn't the way it works?
 
-[02:15:31] Harvey Wasserman:  
+[02:16:44] Harvey Wasserman:  
 It's true, and it's a it's a it's a situation that we have not yet encountered in in human history, and it's except since Nuremberg, and Nuremberg was a good precedent, and we have to have international authority, but it can't be just the United States because, as the caller has said, the United States is also toying with the use of nuclear weapons, and we have to be subject to the same moral authority that the rest of the world is, and we have to subject ourselves to that same moral authority. Now, one thing he mentioned, which is important, that you know, saying that they were less barbaric because they didn't hit Indian Point, you know, it ain't over yet, unfortunately. And clearly, in the first round of attacks, these people were interested in symbolic destruction. But God knows what's going to come next, and that's why I'm so infuriated that this government continues to allow these nuclear plants to operate because who knows what they're going to do now? And to allow these ticking time bombs to continue to to churn out radioactive danger and material is just unconscionable. If we could spend a hundred billion dollars additional on a three hundred billion dollar military budget, why couldn't we use that money to give ourselves the alternatives in renewable energy to shut the reactors and at least remove that weapon from the terrorist arsenal? It's just unbelievable.
 
-[02:16:51] Art Bell:  
+[02:18:04] Art Bell:  
 All right, east of the Rockies, you're on the air with Harvey Wasserman. Hello.
 
-[02:16:54] Caller 3:  
+[02:18:07] Caller 3:  
 Good morning, gentlemen.
 
-[02:16:55] Art Bell:  
+[02:18:08] Art Bell:  
 Morning.
 
-[02:16:56] Caller 3:  
+[02:18:09] Caller 3:  
 I am calling from a couple of miles from Three Mile Island.
 
-[02:16:59] Art Bell:  
+[02:18:12] Art Bell:  
 Oh, really, really?
 
-[02:17:00] Caller 3:  
+[02:18:13] Caller 3:  
 Okay. And with all due respect to the gentleman, you had a strong argument with a couple callers ago. He ought to try and come here to Middletown, Pennsylvania, and talk to the people around here, who I've seen a number of people between the ages of thirty and fifty who have died from cancer because, God knows how long that damn plant was leaking before they actually even told us. Okay, for one, my mother had contracted a mass of cancer in her neck from it. Another relative of mine had lymph node cancer from it. Of course, it can't be proven, but the doctor knows better.
 
-[02:17:34] Harvey Wasserman:  
+[02:18:47] Harvey Wasserman:  
 Well, let me let me say something real quick, and I want to support you in this. One of the biggest lies ever told in the United States is that no one died at Three Mile Island, and they continue to say this in the media. In fact, the New York Times magazine article this past week on nuclear terrorism again repeated this lie that no one was killed at Three Mile Island. The reality is, I spent a lot of time there after the accident, and there are twenty four hundred people from central Pennsylvania who have been suing on behalf of themselves and their families against the owners of Three Mile Island in federal court, trying to get a jury trial to decide whether or not people were harmed by radiation escaped from Three Mile Island. And do you know that this accident occurred in 1979? It's now 2002, and these people have been unable to get a hearing in federal court in all these years. And this caller has it exactly right. We do not know how much radiation was was released at Three Mile Island. We do not know where it went, but we do know that at least 2,400 families in Central Pennsylvania believe they were harmed, and yet they cannot get a hearing in federal court. It's a terrible travesty.
 
-[02:18:40] Art Bell:  
+[02:19:53] Art Bell:  
 Caller, how old are you?
 
-[02:18:43] Caller 3:  
+[02:19:56] Caller 3:  
 I'm 34.
 
-[02:18:44] Art Bell:  
+[02:19:57] Art Bell:  
 34\. Okay. Well, I'm. Well, I'm old enough. I lived at Blue Ridge Summit, Pennsylvania.
 
-[02:18:49] Caller 3:  
+[02:20:02] Caller 3:  
 Okay.
 
-[02:18:50] Art Bell:  
+[02:20:03] Art Bell:  
 Pennsylvania, Maryland border when Three Mile Island happened, and what I do remember is that the local news media, and I guess national, but I can tell you for sure local because I was there at the beginning of Three Mile Island. They they lied their asses off.
 
-[02:19:02] Harvey Wasserman:  
+[02:20:15] Harvey Wasserman:  
 Oh God! Yes. Most definitely.
 
-[02:19:04] Caller 3:  
+[02:20:17] Caller 3:  
 Yes.
 
-[02:19:04] Harvey Wasserman:  
+[02:20:17] Harvey Wasserman:  
 Well, they said there was no meltdown. They said there was no melting of fuel. They said it a time and time again. And then nine years later, when the cameras went into the core, they found that virtually all the fuel melted.
 
-[02:19:14] Art Bell:  
+[02:20:27] Art Bell:  
 Yeah.
 
-[02:19:14] Harvey Wasserman:  
+[02:20:27] Harvey Wasserman:  
 And to this day, they don't know why the plant didn't blow.
 
-[02:19:17] Art Bell:  
+[02:20:30] Art Bell:  
 All right. Listen, both of you, hold on. I'll bring this caller back in a moment from the High Desert. I'm Art Bell. Harvey Wasserman, chief advisor, technical advisor, advisor period to Greenpeace, is my guest. This is Coast. This is Premiere Networks.
 
-[02:20:18] Art Bell:  
+[02:21:31] Art Bell:  
 My guest is the Senior Advisor to Greenpeace, Harvey Wasserman. We're talking about energy and things nuclear, both the plants we have cooking across the country right now, and world tensions and the possibility of war. And it's a strange world we live in today, isn't it? Well, Harvey, I suppose you run into a lot of this, but somebody fast blast me here. Patrick says, "Tell Mister Greenpeace that spotted owls make great fossil fuel." You run into that a lot, do you?
 
-[02:21:08] Harvey Wasserman:  
+[02:22:21] Harvey Wasserman:  
 That's nice.
 
-[02:21:09] Unknown Speaker 6:  
+[02:22:22] Unknown Speaker 6:  
 Well,
 
-[02:21:09] Harvey Wasserman:  
+[02:22:22] Harvey Wasserman:  
 You know, tell him that tax paper makes good rolling paper.
 
-[02:21:12] Art Bell:  
+[02:22:25] Art Bell:  
 Caller, you're on the line with Harvey. Hello.
 
-[02:21:15] Caller 3:  
+[02:22:28] Caller 3:  
 Hello. Yes, Mister Wasserman. I was wondering if you could tell me. I'm sure you remember since when TMI leaked in '79.
 
-[02:21:25] Unknown Speaker 7:  
+[02:22:38] Unknown Speaker 7:  
 Right.
 
-[02:21:25] Caller 3:  
+[02:22:38] Caller 3:  
 It was March 28th. Right, and I was just curious. How long do you think it would have taken for the radiation to affect someone within a 50 mile radius? How many years until they see? Well,
 
-[02:21:37] Harvey Wasserman:  
+[02:22:50] Harvey Wasserman:  
 See, that's the. I'm glad you asked it because that's the problem of calculating the impact of radiation. Now, if a child is in, if you have an embryo, and the mother ingests some radiation or is exposed to rays or gamma or X rays, the effect can be instantaneous, leading to spontaneous abortion, stillbirth, and so on. If the person is good in good health and they get a small dose, they may never be affected. If they're in vulnerable health and get a substantial dose, and depending on what you know, strontium will go one place, cesium another, iodine another. You know, there's tremendous random effects that are unpredictable. You can have well, leukemia is notorious for coming up quickly, and within a year or two, you can have leukemia surfaced. Hard tumors generally take longer. And you know, but there's so much we don't know about the effects of radiation and the health, but it really has a lot to do with age, a lot to do with your state of health, and exactly what hits you when and where. But like I say, in an adult, even leukemia can come in a year or two, and the heart can take twenty.
 
-[02:22:47] Art Bell:  
+[02:24:00] Art Bell:  
 Yeah, it's pretty quick. You know, Harvey, it's a funny thing, but I'm-I'll be fifty-eight next month, and when I was in school, you know, it was duck and cover time, and we all contemplated the possibility of nuclear exchange with Russia and Armageddon, the real end of the world, nuclear winter, and all the rest of it. We thought about that a lot because it was a real possibility, and then it went away for a while, and now it's back again.
 
-[02:23:15] Harvey Wasserman:  
+[02:24:28] Harvey Wasserman:  
 Well, it's different, but there is stuff that's back.
 
-[02:23:17] Art Bell:  
+[02:24:30] Art Bell:  
 Not really different. Not not too different. I mean, we're still worried. I mean, here we've got a couple countries ready to throw nuclear weapons at each other. So right, it's back in a way.
 
-[02:23:27] Harvey Wasserman:  
+[02:24:40] Harvey Wasserman:  
 Yeah, sure. I mean, what we don't have is two, you know, lunatic superpowers ready to shoot off missiles aimed at each other's cities.
 
-[02:23:35] Art Bell:  
+[02:24:48] Art Bell:  
 Right.
 
-[02:23:35] Harvey Wasserman:  
+[02:24:48] Harvey Wasserman:  
 But what we do have is something somewhat well. It is more insidious in a way because they really weren't lunatics in some ways. I mean, they were crazy. The U.S. and the USSR in that era were crazy to have all these weapons. On the other hand, there was a rational government at the head of each one of them, and they weren't used. I mean, you know, you wouldn't have known that at the time, but they were never used.
 
-[02:23:57] Unknown Speaker 8:  
+[02:25:10] Unknown Speaker 8:  
 Well,
 
-[02:23:57] Harvey Wasserman:  
+[02:25:10] Harvey Wasserman:  
 Correct. And so, but now we have you know people flying airplanes into into buildings, and two countries, India and Pakistan, that have seem to have no sense whatsoever. And and and you're framing it very
 
-[02:24:10] Art Bell:  
+[02:25:23] Art Bell:  
 Well, yes. So that's what I mean. In a way, it's back.
 
-[02:24:12] Harvey Wasserman:  
+[02:25:25] Harvey Wasserman:  
 It is back in in a way. I mean, we we're not going to have the ICBMs flying against New York and Moscow, but we're having another form of insanity that is seems to be more likely to happen. I mean, I personally never believed that there would be a nuclear war, and many other people didn't believe it either. But now, because I believed ultimately that the U.S. and the Soviet Union would be rational, but we don't have that luxury anymore. We don't have rational people out there playing these games and making these threats, and so it becomes a more, in many ways, a more stable situation.
 
-[02:24:43] Art Bell:  
+[02:25:56] Art Bell:  
 Well, and also the difference is that in those days, as you point out, wrong as we thought they were, they were rational and not suicidal in the Soviet Union, and that carried us through. But now we've got again. Let me come back to it. People like Saddam Hussein, and we all know the UN inspectors were kicked out, so they could, as quickly as possible, build biological and nuclear weapons to kill us, Harvey. That's going on in Iraq right now. We all know damn well it's going on. Yeah,
 
-[02:25:16] Harvey Wasserman:  
+[02:26:29] Harvey Wasserman:  
 And I don't know what I don't know what we can do about it, frankly. And you know, I don't think that you know, in a situation like this, getting Saddam Hussein, what does it mean? There's going to be somebody else. I mean, it's a very, very difficult situation.
 
-[02:25:28] Art Bell:  
+[02:26:41] Art Bell:  
 Yeah, I know. But you get down, Harvey, you get down to the point where it's like, do we absorb everything?
 
-[02:25:33] Harvey Wasserman:  
+[02:26:46] Harvey Wasserman:  
 No, we're not going to. I have no. I don't have an answer, and there are no easy answers. But I will say that using nuclear weapons by us is not going to make the situation better, and not not even close. There's no use for these things, and what we have to do is find, God knows how, some way to defuse this situation.
 
-[02:25:53] Art Bell:  
+[02:27:06] Art Bell:  
 Uh huh. All right, let's move on. West of the Rockies, you're on the air with Harvey Wasserman. Hello.
 
-[02:25:59] Caller 4:  
+[02:27:12] Caller 4:  
 Yeah. Hello. God bless Harvey Wasserman, and God bless Art Bell too. Thank you. Hey,
 
-[02:26:04] Harvey Wasserman:  
+[02:27:17] Harvey Wasserman:  
 We'll both thank you.
 
-[02:26:07] Caller 4:  
+[02:27:20] Caller 4:  
 From Northern Cal. Yeah. What's the deal with using neutron bombs? I heard that neutron bombs didn't have any radioactive fallout. Is that true, Harvey?
 
-[02:26:19] Harvey Wasserman:  
+[02:27:32] Harvey Wasserman:  
 You know, I don't really know. I there's all this rumor. Well, there was a time I think when Carter was in that they were going to have these neutron bombs that were going to they were going to explode and they were not going to destroy buildings, but the neutrons would kill all the people.
 
-[02:26:33] Art Bell:  
+[02:27:46] Art Bell:  
 That's
 
-[02:26:34] Harvey Wasserman:  
+[02:27:47] Harvey Wasserman:  
 Right. But they would not have the radioactive fallout cloud,
 
-[02:26:36] Art Bell:  
+[02:27:49] Art Bell:  
 Leaving the oil wells in place. All
 
-[02:26:38] Harvey Wasserman:  
+[02:27:51] Harvey Wasserman:  
 Right, neutralized, but neutronized, but nonetheless, I don't know what happened to all that, and I don't think that the people that were concerned about now are going to worry about the niceties of using neutron bombs. You know, and you know what I'm concerned about is question
 
-[02:26:56] Art Bell:  
+[02:28:09] Art Bell:  
 About
 
-[02:26:57] Harvey Wasserman:  
+[02:28:10] Harvey Wasserman:  
 It. Right, what I'm concerned about, and I'm still far less concerned. Well, when it came Pakistan, are concerned. I'm worried about nuclear weapons, but with terrorists, I'm far less concerned with nuclear weapons than I am with them attacking our nuclear power. Okay,
 
-[02:27:08] Art Bell:  
+[02:28:21] Art Bell:  
 But the answer is you don't know about the neutron bomb. Right. Whether they went ahead and built them and have them stored somewhere, or said, oh, this is going to make it too possible to have war. We're not going to make these.
 
-[02:27:20] Harvey Wasserman:  
+[02:28:33] Harvey Wasserman:  
 Right, and that's what worries me about tactical nuclear weapons, because somehow they're falling under the radar screen and have become acceptable, and it's just not right.
 
-[02:27:28] Art Bell:  
+[02:28:41] Art Bell:  
 That'd be the best way of sending them in, Harvey. Under the radar.
 
-[02:27:32] Harvey Wasserman:  
+[02:28:45] Harvey Wasserman:  
 Yeah, right. Well, the problem is the the fallout goes over the radar and
 
-[02:27:36] Art Bell:  
+[02:28:49] Art Bell:  
 Comes everywhere. All right. Anything else, caller?
 
-[02:27:39] Caller 4:  
+[02:28:52] Caller 4:  
 I guess that's it. Thank you very much.
 
-[02:27:41] Harvey Wasserman:  
+[02:28:54] Harvey Wasserman:  
 Hey, well, thanks for the blessing.
 
-[02:27:42] Art Bell:  
+[02:28:55] Art Bell:  
 Yeah, we can always use those. Yeah, we can. First time caller line, you're on the air with Harvey Wasserman. Hello.
 
-[02:27:47] Caller 5:  
+[02:29:00] Caller 5:  
 Yes, hi Art. Pleasure to speak to you.
 
-[02:27:50] Art Bell:  
+[02:29:03] Art Bell:  
 Hey, our first woman of the night.
 
 Where are you calling from?
 
-[02:27:52] Caller 5:  
+[02:29:05] Caller 5:  
 Unfortunately, Harrisburg, Pennsylvania.
 
-[02:27:54] Art Bell:  
+[02:29:07] Art Bell:  
 Harrisburg?
 
-[02:27:55] Caller 5:  
+[02:29:08] Caller 5:  
 Yeah, TMI land. Unfortunately, two questions relating to the plants, and I share your concerns. And I appreciate all the expertise shared tonight. Am I correct that Congress has shielded the nuclear plant industry from any liability in the event of anything? And could you explain that because it means that market forces really don't apply to these things being shut down?
 
-[02:28:15] Harvey Wasserman:  
+[02:29:28] Harvey Wasserman:  
 Well, you're right about that. In 1957, when the when the Congress wanted private utilities to build nuclear plants, and the private utilities said we're not going to do it because they're too dangerous, Congress passed the Price-Anderson Act, which said, which strictly limited, severely limited their liability. Even though at the time we knew that billions of dollars of damage would be done, they limited to 540 million. And but the act was only supposed to be in place for 10 years because they figured that 10 years out, that nuclear power would be so safe that they wouldn't have to insure it with the government, and that private insurers would come forward. That was in 1957. In 2002, we see that the Congress has again passed the Price Anderson Act, shielding any new nuclear construction from any liability. And they've got a pool of about nine billion dollars, which is supposed to compensate the public in case there's a nuclear accident.
 
-[02:29:08] Art Bell:  
+[02:30:21] Art Bell:  
 So there you go, Harvey. In a way, you're arguing against yourself. In other words, you're making crushingly important points that argue against the plausibility of what you suggest should occur.
 
-[02:29:24] Harvey Wasserman:  
+[02:30:37] Harvey Wasserman:  
 Of what? Shutting down a reactor? Shutting down reactors? Well, the point is that they they've you know assembled a nine billion dollar fund to insure against an accident that we now know could cost trillions of dollars. I mean, nine billion dollars would be a drop in the bucket. Nobody, there is no private insurance.
 
-[02:29:40] Art Bell:  
+[02:30:53] Art Bell:  
 I know, but the movement of government and legislation is to do the exact opposite of what you're suggesting ought to be done.
 
-[02:29:46] Harvey Wasserman:  
+[02:30:59] Harvey Wasserman:  
 Well, what they've done is they said, "You here's nine billion dollars, and then beyond that, you're on your own." And so, you know, say a say a nuclear accident occurs or a terrorist hits, God forbid, a nuclear plant and does a trillion dollars worth of damage, then everybody who loses their home, loses their house, loses their children, can stand in line for the pennies that will come from the nine billion against the trillion dollars worth of damage. And they are so confident in nuclear power that they have made they have absolved the next generation of nuclear plants. And that's what the caller is talking about because this year Congress has re-upped the Price-Anderson Act to apply to any new nuclear power.
 
-[02:30:24] Art Bell:  
+[02:31:37] Art Bell:  
 Yes, I understand all that. But what I'm pointing out here is that the movement of the government and the policies and the politics argue against the direction that Harvey Harvey, when he dreams at night, would want to see happen.
 
-[02:30:35] Harvey Wasserman:  
+[02:31:48] Harvey Wasserman:  
 Well, we don't need the government ultimately for renewables. That's the point. Renewable energy, solar, wind, tidal, geothermal, fuel cells could be helped by the government.
 
-[02:30:44] Art Bell:  
+[02:31:57] Art Bell:  
 It's a good thing, Harvey, because it doesn't look like we're getting their help.
 
-[02:30:48] Harvey Wasserman:  
+[02:32:01] Harvey Wasserman:  
 Well, we're not yet, but things will change, and sooner or later, the big money-and it will be sooner-the big money is going to be with the natural energy and not the nukes.
 
-[02:30:59] Art Bell:  
+[02:32:12] Art Bell:  
 Okay, Wildcard Line, you're on the air with Harvey Wasserman. Good morning.
 
-[02:31:02] Caller 6:  
+[02:32:15] Caller 6:  
 Yeah, Harvey, you know it's fun to dream about this idealistic and perfect world, but we have to get realistic. I mean, there are so many rogue elements out there in the world, and there are so many weapons of mass destruction that it's inevitable that we will just have to slug it out with these creeps and pick up the pieces later. And there's no alternative. The genie is out of the bottle. See,
 
-[02:31:25] Art Bell:  
+[02:32:38] Art Bell:  
 He could be right, Harvey.
 
-[02:31:26] Harvey Wasserman:  
+[02:32:39] Harvey Wasserman:  
 Yeah, but who's gonna? Who? How do we slug it out with guys? We can't even find Osama bin Laden.
 
-[02:31:31] Caller 6:  
+[02:32:44] Caller 6:  
 Hey, Harvey, wars escalate, and if we end up having to take out Baghdad and Damascus, that's what it's going to come down to. And if billions of people around the world have to die, that's the way it's going to be. That's realistic. That's reality, Harvey.
 
-[02:31:44] Art Bell:  
+[02:32:57] Art Bell:  
 Well, but the problem I find, and I'm not, you know, I'm not a military guy, and this is actually kind of out of my realm. But the problem is that, you know, what do you do about suicide bombers? You take out Baghdad, you still got suicide bombers. I mean, Harvey, these are wars being waged by individuals. We got no, we have no recourse, no traditional recourse here.
 
-[02:32:03] Caller 6:  
+[02:33:16] Caller 6:  
 Harvey, the same way that the mob had a clean house every thirty, forty years, the world is getting ready for its first house clean.
 
-[02:32:09] Art Bell:  
+[02:33:22] Art Bell:  
 Well, I tried to make this case a little earlier. Suicide bombers, yeah, you respond conventionally, and that's what Israel has been doing. And they're saying now that homicide bombers, really, are coming to this country. And I'm sure that we will respond conventionally. But if Harvey, if somebody attacks us with a biological weapon that kills millions of Americans, I promise you, there will be no choice.
 
-[02:32:36] Harvey Wasserman:  
+[02:33:49] Harvey Wasserman:  
 Well, who's going to do it? I mean, this again is is not my realm. But who is going to do this attack, and how are we going to get back at them? I mean, the problem is that the whole matrix of warfare has changed.
 
-[02:32:49] Art Bell:  
+[02:34:02] Art Bell:  
 Well, they've already said it, Harvey. They've already said it that if we find, for example, that a biological weapon has been put in the hands of terrorists who use it in this country, and it came from say, Baghdad. Then, in my estimation, Baghdad would soon cease to exist, and that is reality. I think.
 
-[02:33:08] Caller 6:  
+[02:34:21] Caller 6:  
 Well, Harvey, you know, all I can say is if you value your children, stick them in a bunker somewhere because that's what it's coming to, and all your efforts are not going to work. The genie is out of the bottle, and the last chance this planet had to probably save itself was back in the '60s, and we missed. And so now,
 
-[02:33:24] Harvey Wasserman:  
+[02:34:37] Harvey Wasserman:  
 All. Well, I'm not quite so pessimistic, and that's why I argue for renewables and for removing the genie. The genie may be out of the bottle, but we can we can make sure there aren't so many out there that are about to be attacked.
 
-[02:33:37] Caller 6:  
+[02:34:50] Caller 6:  
 Yeah, but that's the idealistic point of view.
 
-[02:33:38] Harvey Wasserman:  
+[02:34:51] Harvey Wasserman:  
 No, it's not reality. We can shut these reactors. It's not reality,
 
-[02:33:42] Caller 6:  
+[02:34:55] Caller 6:  
 Harvey. You know better. You know it's not going to happen
 
-[02:33:45] Harvey Wasserman:  
+[02:34:58] Harvey Wasserman:  
 Eighty nine and ninety two, we said shut six reactors in this
 
-[02:33:48] Caller 6:  
+[02:35:01] Caller 6:  
 Country. Well, you keep holding your breath, and you hope that those rogue elements out there don't come after us, because they will. People just better get ready for it. That's all I can say.
 
-[02:33:55] Harvey Wasserman:  
+[02:35:08] Harvey Wasserman:  
 All right. My way of getting my way of getting ready for it is to shut the nuclear power plants. That's that's what I work for. That's what I'm arguing for, and that is clearly the sane and rational thing to do. And it's a good start.
 
-[02:34:08] Art Bell:  
+[02:35:21] Art Bell:  
 But it could also be true, Harvey, that the sane, rational response to a mass attack on on this country would be a mass attack on whoever attacks us.
 
-[02:34:22] Harvey Wasserman:  
+[02:35:35] Harvey Wasserman:  
 Well, but I don't think it's going to work that way, Art. I mean, that's a twentieth century model. The attacks that are going to come on us, and I don't think, are going to come from nations that we can easily re-attack or counter-attack. I mean, they're coming from these small groups, and God knows what to do with them. I don't have an answer. All I all I can say is remove some of the targets and shut the reactors and get rid of some of the other places that can.
 
-[02:34:46] Art Bell:  
+[02:35:59] Art Bell:  
 Yeah, that idea has has merit certainly with regard to the reactors. East of the Rockies, East of the Rockies. You're on the air with Harvey Wasserman. Hello.
 
-[02:34:53] Caller 7:  
+[02:36:06] Caller 7:  
 Hi, Art Harvey.
 
-[02:34:54] Harvey Wasserman:  
+[02:36:07] Harvey Wasserman:  
 Hi, how are we going?
 
-[02:34:55] Art Bell:  
+[02:36:08] Art Bell:  
 Okay,
 
-[02:34:55] Caller 7:  
+[02:36:08] Caller 7:  
 Great.
 
 Yeah, first I should tell you guys I'm from Minnesota. Minneapolis.
 
-[02:34:59] Art Bell:  
+[02:36:12] Art Bell:  
 Yes, sir.
 
-[02:35:00] Caller 7:  
+[02:36:13] Caller 7:  
 And I'm wondering what I can do, like in terms of like legislature and stuff like that. I saw an article in the paper that said like six percent of our power is used by wind. Is that correct?
 
-[02:35:10] Harvey Wasserman:  
+[02:36:23] Harvey Wasserman:  
 Well, it's getting up there. You know, we had a big fight in Minnesota in '94, and prior to that, trying although it's ongoing to shut the Prairie Island nuclear plants, 35 miles south of Minnesota, Minneapolis, and the Monticello one that's north there, and as a compromise was worked out, and Northern States Power, which is now Exelon, I think, and somebody's got to tell me why all these utilities have unacquainted names. I mean, it has something to do with that, but nonetheless, we we had a battle, and they were forced to build 400 megawatts of wind power, and now the Minnesota Public Utilities Commission has said that they got to build 400 more because it's the least cost alternative, and so what you can do is continue to push the legislature and the PUC to to keep on building these wind power machines because Minnesota is actually the best state in the country right now for wind because it has tax subsidies both from the federal and the state government, and it also has a great wind mapping program. You know, Art, the biggest barrier to building windmills in this country is that we don't have the wind maps. We don't we don't know exactly where the best wind is. I think what we ought to do is take all the cell towers and put anemometers on them for a year. We could. It would be very easy. Actually, it's actually a very practical suggestion. You know, wind measuring devices, and we will because I've been working with some farmers trying to figure out where to put windmills, and the number one stumbling block is you have to have verifiable, tested wind capacity. And once we get that data, which Minnesota has taken the lead in doing, we we know where to build windmills, and they can be built very rapidly. And what we
 
-[02:36:44] Art Bell:  
+[02:37:57] Art Bell:  
 Don't really need, do we? Thank you, caller from Minnesota. We don't really need to put any measuring devices on cell towers. We know where the wind is.
 
-[02:36:55] Harvey Wasserman:  
+[02:38:08] Harvey Wasserman:  
 No, actually, Richard, we we do in general. But when a farmer wants to build a wind project, and many, many of them do now, we're getting a lot of phone calls.
 
-[02:37:03] Art Bell:  
+[02:38:16] Art Bell:  
 Well, that's because farmers are having a hard time making it growing food, so wind looks pretty attractive.
 
-[02:37:09] Harvey Wasserman:  
+[02:38:22] Harvey Wasserman:  
 But it is attractive. I mean, it's a realistic alternative or additional source of income, especially west of the Mississippi. And so, if a farmer wants to build a wind wind machine or have a wind machine built on his land, he has to either go to a big corporation or he has to find that self finance the testing of the wind in order to get you know the loans from the banks that he'll need to build the windmill.
 
-[02:37:31] Art Bell:  
+[02:38:44] Art Bell:  
 Listen, Harvey, I'm going to get a lot of email fallout from this program. How would you like some?
 
-[02:37:36] Harvey Wasserman:  
+[02:38:49] Harvey Wasserman:  
 Yes, I'd love some. People can write me at Solar Business at `AOL.com`. S O L A R B U S I N E S S. At Solar Business at `AOL.com`. It's an email address. I don't have a website yet, but I will. Next time you have me on, Art, I promise I'll have a website.
 
-[02:37:53] Art Bell:  
+[02:39:06] Art Bell:  
 Oh, that's right.
 
 This this will do Solar Business at `AOL.com`.
 
-[02:37:57] Harvey Wasserman:  
+[02:39:10] Harvey Wasserman:  
 And I will send you back my article, and I'll tell you how to get my little book, The Last Energy War, and we'll have a conversation.
 
-[02:38:04] Art Bell:  
+[02:39:17] Art Bell:  
 Well, tell me now how to get your book. Well,
 
-[02:38:06] Harvey Wasserman:  
+[02:39:19] Harvey Wasserman:  
 Actually, they should write people who want my book, The Last Energy War. It's only six bucks. It's about utility deregulation. Can write me at Solar Business at dot com, and I will I'll tell you how I'll write you back, and if you got a credit card or want to send me a check, that'd be great. And it's only six bucks, and it's a good little book on.
 
-[02:38:24] Art Bell:  
+[02:39:37] Art Bell:  
 So you're distributing this yourself?
 
-[02:38:26] Harvey Wasserman:  
+[02:39:39] Harvey Wasserman:  
 Well, it's actually available also through Seven Stories Press, and they have their website.
 
-[02:38:32] Art Bell:  
+[02:39:45] Art Bell:  
 They do have a seven stories.
 
 How about Amazon?
 
-[02:38:36] Harvey Wasserman:  
+[02:39:49] Harvey Wasserman:  
 Amazon, it's available as well.
 
-[02:38:38] Art Bell:  
+[02:39:51] Art Bell:  
 Oh, okay.
 
-[02:38:39] Harvey Wasserman:  
+[02:39:52] Harvey Wasserman:  
 So there you go.
 
 Lot of options. If you want, you want to contact me directly. Solar Business at AOL dot com is great way to do it.
 
-[02:38:45] Art Bell:  
+[02:39:58] Art Bell:  
 All right, let's squeeze one more in west of the Rockies. You're on there with Harvey Wasserman. Not a lot of time. Hello.
 
-[02:38:50] Caller 8:  
+[02:40:03] Caller 8:  
 Yeah, I was just I was just wondering if he thought that the Unocal Oil Corporation got away easy with the Avila Beach cleanup.
 
-[02:38:58] Harvey Wasserman:  
+[02:40:11] Harvey Wasserman:  
 Yeah, we did, and you know I, I was actually arrested near Avila Beach because that's where the Diablo Canyon Nuclear Plant is.
 
-[02:39:04] Art Bell:  
+[02:40:17] Art Bell:  
 You were arrested there for doing what, Harvey?
 
-[02:39:07] Harvey Wasserman:  
+[02:40:20] Harvey Wasserman:  
 One of my four. Well, for sitting in the in the, the driveway of the nuclear plant. They didn't quite appreciate that, and I spent three lovely evenings in the in the San Luis Obispo County Jail.
 
-[02:39:18] Art Bell:  
+[02:40:31] Art Bell:  
 Really?
 
-[02:39:19] Harvey Wasserman:  
+[02:40:32] Harvey Wasserman:  
 Very very civilized. It was a lot of fun, and You know, sometimes you gotta take a stand in a nonviolent way.
 
-[02:39:26] Art Bell:  
+[02:40:39] Art Bell:  
 It was fun.
 
-[02:39:27] Harvey Wasserman:  
+[02:40:40] Harvey Wasserman:  
 It was fun. So we had a great group of people, and I was lucky enough. They held there was overflow in the jail, so I was held in the exercise room outdoors. It was cold at night, but in the daytime it was fine.
 
-[02:39:38] Art Bell:  
+[02:40:51] Art Bell:  
 In other words, there were so many of you. That's right. Got how how many were arrested with
 
-[02:39:43] Harvey Wasserman:  
+[02:40:56] Harvey Wasserman:  
 You? A couple hundred, I think, and that was at the kind of the end. You know, there were over three thousand people arrested at the Diablo Canyon, which, by the way, is only two and a half miles from a major earthquake fault. We may not need terrorists to cause a disaster, though. But at any rate, Art, you know, as we say, you will soon be having advertisements for the the booming solar power industry. It's a trillion dollar industry. I
 
-[02:40:06] Art Bell:  
+[02:41:19] Art Bell:  
 Would really, I would really like that, Harvey.
 
-[02:40:08] Harvey Wasserman:  
+[02:41:21] Harvey Wasserman:  
 Oh, it's going to happen, and you and I will live to see the day.
 
-[02:40:11] Art Bell:  
+[02:41:24] Art Bell:  
 I'm a big proponent. I've got it myself. You know, Harvey, thank you.
 
-[02:40:15] Harvey Wasserman:  
+[02:41:28] Harvey Wasserman:  
 Hey, anytime, Art. It's really an honor and a pleasure. Good night, my friend.
 
-[02:40:17] Art Bell:  
+[02:41:30] Art Bell:  
 It was definitely a wild one. Definitely a wild one, but that's what we're here for. Tomorrow night, we've moved Ed Dames to tomorrow night, so that's what happens at into the second hour of the program tomorrow night, Ed Dames will be here. I'm Art Bell. Oh, and Kreskin wants about five minutes of airtime tomorrow night. He's got some kind of announcement. Good night.

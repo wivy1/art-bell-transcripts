@@ -2,15 +2,15 @@
 **Date:** 1997-07-23  
 **Host:** Art Bell  
 **Guests:** Philip J. Corso, John B. Alexander  
-**Topics:** Roswell, Recovered Technology, Open Lines  
+**Topics:** Roswell, Recovered Technology, Open Lines
 
 [00:00:25] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, across all these time zones, stretching from the Hawaiian and Tahitian island chains all the way east to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. Matter of fact, worldwide on the old internet, this is Coast to Coast AM. Top of the morning. I'm Art Bell. It should be a fascinating program this morning. Shortly, Doctor John Alexander in Las Vegas and Colonel Philip J. Corso, also in Las Vegas, and both of them, in their own right, are going to contribute much to your knowledge this morning. If you think that you understand what occurred at Roswell, or as a result of what occurred at Roswell, or a crash, or recovered materials in New Mexico, maybe I better put it that way because there really have been, we believe, several crashes in New Mexico, two, possibly even three, And Colonel Corso is a man who took ultimately technology gleaned from those crashes or that crash, depending on what you believe, and infused it into American industry. And we'll try and develop this story for you. The Colonel is at a hotel where his telephone connection, unfortunately, is not very good. We're working on that, and so all of that coming up. Hopefully, technical details on our side in a few moments. Would like to welcome WRFC AM Radio in Athens, Georgia, to the network. They're 960 on the dial in Athens, Georgia. Top of the morning to you. All right. First of all, Dr. John B. Alexander. A little bit of background on him. Educationally, the University of Nebraska at Omaha, BGS in Sociology, 1971. Pepperdine University in 1975, an MA in Education there. Walden University, a PhD in Education in 1980. University of California, Los Angeles, School of Engineering and Applied Science, Engineering Management Program in 1990. Massachusetts Institute of Technology, Sloan School of Management Executive Program in Management of Complex Organizations in 1991, and Harvard University John F. Kennedy School of Government Program for Senior Executives in National and International Security, 1993. Dr. Alexander has been an investigator of and a developer of non-lethal warfare systems. He is an absolutely fascinating person, and I trust that we have him on the line, Dr. Alexander.
 
-[00:03:34] John B. Alexander:  
+[00:03:33] John B. Alexander:  
 Right.
 
-[00:03:35] Art Bell:  
+[00:03:34] Art Bell:  
 Good. We've got you. I. You know what I think, Dr. I think I should allow you to introduce Colonel Corso, if you would, and tell this audience. Now we had the Colonel, of course, on Dreamland, but this audience is larger. Many people will not know who Colonel Corso is. They might know he's got a book called *The Day After Roswell*, and that might be about all they know. What would you say of Colonel Corso beyond that?
 
 [00:04:05] John B. Alexander:  
@@ -19,7 +19,7 @@ Well, I first met Colonel Corso about a year ago, and he came to us with a very 
 [00:06:12] Art Bell:  
 So it would be fair to say the colonel is a former army intelligence officer.
 
-[00:06:17] John B. Alexander:  
+[00:06:16] John B. Alexander:  
 That's true.
 
 [00:06:18] Art Bell:  
@@ -31,10 +31,10 @@ He worked in with a heavy background research and development.
 [00:06:22] Art Bell:  
 All right. Let's see if we can bring him on, Colonel. Are you there? Oh, I fear that we have lost the colonel, and I suspect, Doctor, that what they're doing is changing his phone out as we requested they do, and it may be we're trying to get a better connection. Anyway, I've got a little bit more on the colonel, and I'd like to read it. Former intelligence officer, yes. Part of the Allied occupation forces in Rome from 1944 through 47. At the end of World War II, Operation Paperclip, which brought German rocket scientists to the United States during the Korean War, he served under General MacArthur, and from 1953 through 57 as a member of the National Security Council under President Eisenhower. All of this, by the way, once again, ladies and gentlemen, has been very, very carefully checked out. It was in 1961 that Colonel Corso was appointed chief of the Army's Foreign Technology Division by Lieutenant General Arthur Trudeau. You just heard about that. There, he worked in research and development (R&D), translating classified weapons design plans into defense contracts. It was then, on a certain fateful day, as the colonel tells it, that a file cabinet was wheeled into his office, the contents of which he was asked to examine by Trudeau. Corso was advised the contents were not " quote run-of-the-mill foreign stuff," unquote, and was suggestively told to research the Roswell file before writing up his summary. Among the items in the cabinet, the colonel says he found a mysterious shoebox of tangled wires, a dull grayish silvery foil-like swatch of cloth that he was unable to fold, bend over, tear, or wad up, but that bounced right back into its original shape without any crease. I wonder if any of you recall from the movie that exact description visually. You saw that material in the movie Roswell, and though it was a dramatic reenactment, that was obviously very much like is we have described here. And that is just the beginning. So there are many, many questions. We're going to take an additional break here because we're going to try to get the colonel back on the line again and see if the hotel has his telephone situation worked out. So we'll do that, and with fingers crossed, Colonel Corso, when we return. All right. I think that we may have accomplished our goal. I certainly hope so. I believe now in Las Vegas. Here is Colonel Corso. Are you there, Colonel? He says now we've lost him again. I do not understand that. All right. Let's hold on. Dr. Alexander, are you still there? So we've lost Doctor Alexander as well. Well, well, well. I wonder what's going on here with our telephone system. Doctor, are you there? We may be having difficulties, folks, with our phone system. We're going to try all of this one more time and take one more break and try and get this done. Let's try this one more time, Colonel Corso. Are you there?
 
-[00:10:18] Philip J. Corso:  
+[00:10:17] Philip J. Corso:  
 I'm here.
 
-[00:10:19] Art Bell:  
+[00:10:18] Art Bell:  
 Okay. We don't yet have Doctor Alexander back, but we definitely have you. And what I'd like you to do, if you'd be willing, is to add to what Doctor Alexander said, and tell us about your own background.
 
 [00:10:35] Philip J. Corso:  
@@ -49,13 +49,13 @@ It was in combat at the time because we were fighting the war in North Africa, S
 [00:13:17] Art Bell:  
 So you had a very very long military career before you met General Trudeau.
 
-[00:13:22] Philip J. Corso:  
+[00:13:21] Philip J. Corso:  
 Yeah, well I met him when he was chief of Army Intelligence, and he sent me to the White House.
 
 [00:13:29] Art Bell:  
 Okay, but at all this prior military service, Colonel, you never laid hands on any sort of extraterrestrial anything or even had a hint of it. Everything you did was
 
-[00:13:41] Philip J. Corso:  
+[00:13:40] Philip J. Corso:  
 No, I didn't. Not until I got to Fort Riley, Kansas,
 
 [00:13:44] Art Bell:  
@@ -70,7 +70,7 @@ And that's where I guess with General Trudeau. In what year?
 [00:13:55] Philip J. Corso:  
 I joined him first. I was in Army Intelligence, and he sent me to the White House. So I stayed there for four years, and then I came back to the United States in 1960, and I really joined him in research and development.
 
-[00:14:09] Art Bell:  
+[00:14:08] Art Bell:  
 What did you do at the White House, Colonel?
 
 [00:14:12] Philip J. Corso:  
@@ -94,10 +94,10 @@ I was involved in that, and I can fill in the background if I guess John wants t
 [00:16:04] John B. Alexander:  
 Go, you got a better feel than I, Phil.
 
-[00:16:06] Philip J. Corso:  
+[00:16:05] Philip J. Corso:  
 Yeah. Okay. Well, what happened is I brought General Trudeau, what we called the National Intelligence Estimates. These were the basis for U.S. policy, and they were made by CIA.
 
-[00:16:18] Art Bell:  
+[00:16:17] Art Bell:  
 All right, this is obviously going to get fairly complicated, and with all our phone troubles, we've made our way to the bottom of the hour. So this is exactly where I want to pick it up when we come back. So everybody just relax for a few moments, and back we will be. The story you are going to hear unfold is an absolutely amazing one. The background you're getting now is absolutely necessary to establish exactly who Colonel Corso is. By the way, his book debuts, no doubt, on the bestseller list at about number twelve. It's called The Day After Roswell. And what you're going to learn this evening is how we put our hands on technology from those crashes, and even more interestingly, what we did with it. All of that coming up next. I'm Art Bell.
 
 [00:17:40] Ross Mitchell (recording):  
@@ -1351,925 +1351,1564 @@ I don't know. Maybe I'm. Maybe I don't know any better. I don't know. I can't an
 [01:38:37] Art Bell:  
 All right, Colonel. Hold on. We'll be back to you in a moment. Doctor John Alexander and Colonel Philip J. Corso are my guests. Sit back, listen. You're hearing history. I'm Art Bell from the High Desert. This is CBC.
 
-[01:39:32] Ross Mitchell (recording):  
+[01:39:33] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
-[01:39:56] Art Bell:  
+[01:39:57] Art Bell:  
 Once again, here I am, Philip J. Corso, retired Colonel, and Dr. John Alexander are my guests. Listen closely. What you're hearing, you may not have another opportunity to hear. At any rate, back to our guests in a moment. Back down to my guests, Colonel Corso. What you have said, what you're saying in your book and here on the air, is so incredible, so fantastic that you would have to imagine that there would be elements within the government and out of it that are aware of your information, and there must be some kind of battle going on between the people who know about whether it should become public or not. I mean, this affects all of our recent history, Colonel. Is there a battle going on? Will there be others? Are you the last? What do you think?
 
-[01:40:55] Philip J. Corso:  
+[01:40:56] Philip J. Corso:  
 No, I've had calls from some of them. They'll come forward in time, but I can't expose their names without their permission. Now, also another thing, Art, I really don't think that this is going to cause any panic, because I think from what I saw at Roswell, one of the families brought their children up to meet me. They're accepting this. They want to know, and they're accepting it, and they're going to go right along with it and live with it. I don't think there's going to be any great explosion or any panic. I think they're accepting it as a thing of the future, and I think it'll end up that way. And that's the way I hope it ends up. It is part of history. It's written now. The young ones accept it, and mostly I want the young ones accepted because we won't be here that long, but they will still be around. And I think that's what's going to happen to the book. It's going to be accepted. It's what they wanted to hear.
 
-[01:41:49] John B. Alexander:  
+[01:41:50] John B. Alexander:  
 Art.
 
-[01:41:50] Art Bell:  
+[01:41:51] Art Bell:  
 Yes, John.
 
-[01:41:50] John B. Alexander:  
+[01:41:51] John B. Alexander:  
 May I interject a kind of an administrative thing? Having had a chance to talk, I might mention. You know, I thought said that Phil is high energy, and I think we can see that. But he's now in 17 hours today.
 
-[01:42:02] Art Bell:  
+[01:42:03] Art Bell:  
 I understand,
 
-[01:42:03] John B. Alexander:  
+[01:42:04] John B. Alexander:  
 But that might structure the kinds of questions you want to answer in this segment.
 
-[01:42:08] Art Bell:  
+[01:42:09] Art Bell:  
 All right, there's news breaking tonight. This may seem funny, but it's not. They have constructed the world's tiniest guitar. It's about the size of a single blood cell, 20 times thinner than a human hair. It has six strings that can be plucked, but they are actually too small to be heard. Is this kind of actually scientists at Cornell University carved the guitar out of crystalline silicon to demonstrate the possibilities of building devices at the microscopic level? Could this be technology derived from this same group of artifacts, Colonel.
 
-[01:42:48] Philip J. Corso:  
+[01:42:49] Philip J. Corso:  
 It could be because some of the things in there make a little sense, you know, that that you just said. And the first transistor I saw was almost out with microscopic little wires in it that came from the flying saucer.
 
-[01:43:06] Art Bell:  
+[01:43:07] Art Bell:  
 What happened to all of those materials? The ones that were not turned over to industry? What happened to those materials?
 
-[01:43:12] Philip J. Corso:  
+[01:43:13] Philip J. Corso:  
 I really don't know. I left my files there with all my papers when I retired because after all, it belonged to the army and it wasn't mine.
 
-[01:43:21] Art Bell:  
+[01:43:22] Art Bell:  
 You were a good soldier. You didn't take anything you're not supposed to take.
 
-[01:43:24] Philip J. Corso:  
+[01:43:25] Philip J. Corso:  
 I was supposed to be the man who would stop people from taking things like that. I was one of those, and I couldn't betray the trust that the general had in me. You know, and also I never had any intention of writing any books or doing anything like this. It never in my head in those days.
 
-[01:43:42] Art Bell:  
+[01:43:43] Art Bell:  
 Well, how did you come then to write the book? I mean, did you struggle with it? Did you?
 
-[01:43:47] Philip J. Corso:  
+[01:43:48] Philip J. Corso:  
 No, not so much. When I decided to do it after the general died, and the children, my grandchildren, asked me what I did during the war, I not only wrote this, but I wrote my experiences in Italy, and like I said, and I wrote about other investigations that I worked on, and I wrote all this as a legacy for the children, for my grandchildren, and then this book here. That's now it started to develop from those writings. I figured I might as well discuss this too. General Trudeau's been involved. You see, so I started to put it on paper, and when I got it all done, it was actually Simon & Schuster already asked me if I'm interested in getting my notes that this book was taken from published, because the notes is a different type of people, you know, that will be looking at that, and not people that want to hear the story.
 
-[01:44:36] Art Bell:  
+[01:44:37] Art Bell:  
 All right, Colonel, I asked you this on Dreamland, but I think it has to be asked again on Dateline. I think it was Dateline at the very end of the interview. You said something that people used to discredit your story. You said you would tell them sometime about a time machine, or something about a time machine.
 
-[01:44:54] Philip J. Corso:  
+[01:44:55] Philip J. Corso:  
 Yeah.
 
-[01:44:55] Art Bell:  
+[01:44:56] Art Bell:  
 Can you clear that up?
 
-[01:44:56] Philip J. Corso:  
+[01:44:57] Philip J. Corso:  
 Well, I discussed that with Hermann Oberth, the German. I think it's in a book, and that in time I think will be clarified, because there's other countries are working on things of that type. But at the moment, I think I'll just leave it the way it is. The book that those were discussions with Hermann Oberth at the time.
 
-[01:45:15] Art Bell:  
+[01:45:16] Art Bell:  
 All right. If you had items from a crashed UFO in your office, did you at any time consider the possibility that there was potential danger, radiation, whatever else, on handling these materials?
 
-[01:45:29] Philip J. Corso:  
+[01:45:30] Philip J. Corso:  
 Well, we considered that on the chip and an integrated circuit, like I told you, that we might be unleashing something on the world which we didn't understand. You see, Art, I'm not. I tell a lot of people, don't think that we were so intelligent that we knew what we were doing all the time. We didn't know what these things would do and how they would end up. Even fiber optics, we never knew how that would work. We didn't even know if it was wires at the time.
 
-[01:45:53] Art Bell:  
+[01:45:54] Art Bell:  
 Yes, sir.
 
-[01:45:54] Philip J. Corso:  
+[01:45:55] Philip J. Corso:  
 But gradually, it evolved and developed.
 
-[01:45:57] Art Bell:  
+[01:45:58] Art Bell:  
 All right. If our military, since 1947, has had the only physical evidence, or at least some physical evidence, of the existence of alien ET spacecraft, which would be considered certainly a reasonable threat to national security, why has the military shown no interest in civilian UFO reports?
 
-[01:46:17] Philip J. Corso:  
+[01:46:18] Philip J. Corso:  
 Well, you there's another thing. Would you have to split the military up? Which part of the military doesn't want to see and which part does want to see it?
 
-[01:46:26] Art Bell:  
+[01:46:27] Art Bell:  
 That's a good point.
 
-[01:46:27] Philip J. Corso:  
+[01:46:28] Philip J. Corso:  
 Because we were the opinion, we were military. We wanted it out, and we gave it out. Some of the Air Force people the same way. Other factions in there don't want to put it out because they're afraid of being labeled kooks and so forth. But I think that gradually some of the new developments I've seen, I think refer back. Now that wing that B two flies, there must be something on anti gravity in there that I know about. But I'm not sure that because I haven't seen it myself. See, and I never bothered. If it's classified, I'm not cleared any longer. I can't go and find out about it. But sometimes I hear from friends of mine.
 
-[01:47:11] Art Bell:  
+[01:47:12] Art Bell:  
 You know, when you were given this file cabinet, how long did it take for you to realize what you had on your hands?
 
-[01:47:19] Philip J. Corso:  
+[01:47:20] Philip J. Corso:  
 Oh, I'd say that I gave General Trudeau the entire plan within a couple months. That to start development, how we should start development, and then gradually, as I looked at the things and conferred with scientists and other people, I began to see which courses to take, and I'd recommend those to the general, and then the decision would be made. Of course, the general made all these final decisions. I didn't.
 
-[01:47:48] Art Bell:  
+[01:47:49] Art Bell:  
 Doctor Alexander, I've asked many questions, and if there are any critical questions that you would like to ask the Colonel, you should.
 
-[01:47:56] John B. Alexander:  
+[01:47:57] John B. Alexander:  
 Well, of course, I've had quite a bit of time to do that.
 
-[01:48:01] Art Bell:  
+[01:48:02] Art Bell:  
 Yes, you have.
 
-[01:48:02] John B. Alexander:  
+[01:48:03] John B. Alexander:  
 Before we checked him out, I guess a couple of things I would say. You know, one of the questions that comes up is, is this guy crazy? And we, frankly, I don't know if he knows this, but had somebody qualified to do that interact with him and came back and said, you know, we may not agree with him, but he's not crazy.
 
-[01:48:24] Philip J. Corso:  
+[01:48:25] Philip J. Corso:  
 Sometimes I question that myself, John. I look back at these things, I have to question that.
 
-[01:48:33] Art Bell:  
+[01:48:34] Art Bell:  
 What is it like for you now, Colonel? Are you getting a lot of criticism?
 
-[01:48:38] Philip J. Corso:  
+[01:48:39] Philip J. Corso:  
 No, no, very little criticism.
 
-[01:48:41] Art Bell:  
+[01:48:42] Art Bell:  
 Very little.
 
-[01:48:41] Philip J. Corso:  
+[01:48:42] Philip J. Corso:  
 In fact, already some my debunkers and skeptics have come up to shake hands with me. So there is very little criticism. In fact, I tell you, I had some misgivings on how I received out there. People meet me in restaurants at the airport,
 
-[01:48:59] Art Bell:  
+[01:49:00] Art Bell:  
 Right?
 
-[01:49:00] Philip J. Corso:  
+[01:49:01] Philip J. Corso:  
 Because I've never lived this type of life. I've always been sort of in the shadows, you know.
 
-[01:49:04] Art Bell:  
+[01:49:05] Art Bell:  
 Sure.
 
-[01:49:05] Philip J. Corso:  
+[01:49:06] Philip J. Corso:  
 And I had misgivings. In fact, I made the statement out there a few times, and Michael Letterman caught this when I told him. I told you know when I see all this, I figure, what am I doing here? I should be home in my easy chair. Because really, I told Simon & Schuster when they wanted me to go on tour, I told, I have to tell you the truth, gentlemen, I have some misgivings about this. I never, never been in this arena before.
 
-[01:49:28] Art Bell:  
+[01:49:29] Art Bell:  
 Mm-hmm.
 
-[01:49:30] Philip J. Corso:  
+[01:49:31] Philip J. Corso:  
 But now I'm thrown in it, and I guess I've got to make the best of it.
 
-[01:49:36] Art Bell:  
+[01:49:37] Art Bell:  
 To your knowledge, since those early crashes and retrievals and the technology and the bodies and all the rest of it, in the years between then and now, do you have any knowledge of additional crashes?
 
-[01:49:48] Philip J. Corso:  
+[01:49:49] Philip J. Corso:  
 Yes, I had knowledge that.
 
-[01:49:50] Art Bell:  
+[01:49:51] Art Bell:  
 Oh.
 
-[01:49:50] Philip J. Corso:  
+[01:49:51] Philip J. Corso:  
 The Germans confirmed it. Wilbert Smith, the great Canadian genius, confirmed it to me in person, right in the Pentagon. He came to visit us. I had a good session with him. Then the general came back from his meeting, and he told Wilbert Smith. He said, " You and the colonel have a lot to talk about. I'm going to send him up to your laboratory. I was supposed to go up to Mayboro, his laboratory in Lake Ontario area. Of course, I put it off. And when they did call the Grouper, they told me Wilbur Smith in 1962, when I was growing up, he had died of cancer. So that was a great loss. Then the general got a hold, and I told the general that he said, " Sit right down to the table, and you write down everything that you discussed with Mr. Smith, because he's gone now."
 
-[01:50:34] Art Bell:  
+[01:50:35] Art Bell:  
 Well, Colonel, you're getting up in age, 82. There are no doubt contemporaries of yours out there, probably around the same age. A lot of them may be listening to you right now. What do you want them to do?
 
-[01:50:48] Philip J. Corso:  
+[01:50:49] Philip J. Corso:  
 Well, at the right time, let them come out, because this information should be told to the younger people. And I'd like to see them come out and do like I did. Tell the young people this. They're the ones that are going to be around. We won't be around here. But let them know what you know. And I think, and I know some of these men. If they're still alive, I think they will do it. They were tough men. They were good men.
 
-[01:51:19] Art Bell:  
+[01:51:20] Art Bell:  
 Your information is so very serious that I would imagine a congressional committee or a Senate hearing would like to sit you down and make this public. If you were summoned to Washington to tell this story, to get it out in a public forum, would you go?
 
-[01:51:39] Philip J. Corso:  
+[01:51:40] Philip J. Corso:  
 I've appeared in front of six congressional committees. Public? I have nothing to hide. If they're serious in what they want to do.
 
-[01:51:47] Art Bell:  
+[01:51:48] Art Bell:  
 Public, Colonel.
 
-[01:51:48] Philip J. Corso:  
+[01:51:49] Philip J. Corso:  
 Public. Yeah, they were public. No, one wasn't. The one that I, that 1962 was still classified top secret. That's the one I discussed with Attorney General Robert Kennedy. And no, that's still secret. But the others are unclassified. You see, congressional committees a lot of times are not serious in what they're doing; it's done for publicity. And I know I was on Capitol Hill. If it's publicity, I won't do it. If it's to inform the people, yes, I'll be glad to go in front of a congressional committee.
 
-[01:52:19] Art Bell:  
+[01:52:20] Art Bell:  
 Doctor Alexander, do you think there's any likelihood that, in light of this information becoming so public, such a hearing might be held?
 
-[01:52:29] John B. Alexander:  
+[01:52:30] John B. Alexander:  
 I would not be terribly hopeful, frankly, and I've been checking some sources. I know a number of people on the Hill and staffers and people who work it. Face it, the political downside for a politician to get actively involved is much higher than the benefits to be gained, as long as the media reports these things the way they do.
 
-[01:52:54] Art Bell:  
+[01:52:55] Art Bell:  
 Well, that might be true, certainly, of UFO reports or people asking questions about lights over Phoenix or all the rest of it. But when you've got somebody the stature of Colonel Corso, with what he has said and where we confirm he has been saying the things he's saying, it seems to me it demands an investigation, and that any senator or congressman could not be too heavily criticized for wanting to hear from Colonel Corso.
 
-[01:53:21] Philip J. Corso:  
+[01:53:22] Philip J. Corso:  
 Well, here's the thing, Art. I can explain. My last testimony was in front of Congressman Dornan's committee on the missing prisoners of war.
 
-[01:53:28] Art Bell:  
+[01:53:29] Art Bell:  
 Right.
 
-[01:53:29] Philip J. Corso:  
+[01:53:30] Philip J. Corso:  
 They had a Czech general there, and the Czech general had been his life had been threatened three times because he said his experiments come. And so Dornan asked me if I would appear and run interference for the general, appear before him and sit alongside of him, because I would add credibility to the general they were trying to smear, because he was Czechoslovakian.
 
-[01:53:51] Art Bell:  
+[01:53:52] Art Bell:  
 Yes.
 
-[01:53:51] Philip J. Corso:  
+[01:53:52] Philip J. Corso:  
 And the man told a true story, and I confirmed what he said. It was true because I knew about those hospitals. I knew about those experiments. Now, it took a man like Dornan who had the nerve to get up there and hold a committee, and the families were there that day too. They were waiting for me outside in the hallway when I came.
 
-[01:54:11] Art Bell:  
+[01:54:12] Art Bell:  
 Yeah, there's one thing Dornan has. It's that kind of tenacity.
 
-[01:54:15] Philip J. Corso:  
+[01:54:16] Philip J. Corso:  
 Yeah, and so it needs that kind of tenacity and somebody that will take it in spite of criticism, because it's very simple. A newspaper reporter will say, "Well, this congressman is getting into kooky subject." All right, some people maybe in his area where he gets votes will believe that. So why should they take the chance? I wish they would, but I doubt it. I know nothing.
 
-[01:54:37] John B. Alexander:  
+[01:54:38] John B. Alexander:  
 Remember, Art, there's a huge political downside. While Phil says he has not had lot of overt criticism. That's because the book, I think, is fairly new, and people aren't not directly threatened. If you elevate this to congressional hearings, you're now a direct threat. You know,
 
-[01:55:00] Art Bell:  
+[01:55:01] Art Bell:  
 Well that's what I was hoping for, John. Some sort of direct threat to a lie by omission. I mean, it's about time. If what the colonel says is true, then he's our best connection to what really has occurred. And here's an interesting question for you, Colonel. If all of the technology that was gleaned from Roswell and any other crashes that have occurred, alien technology, had not been interwoven with American industry, where would we be today?
 
-[01:55:33] Philip J. Corso:  
+[01:55:34] Philip J. Corso:  
 Well, I'll give you a little example. I had a file in one of my files. It was in second drawer, which was called Project Rainbow.
 
-[01:55:43] Art Bell:  
+[01:55:44] Art Bell:  
 Yes, sir.
 
-[01:55:43] Philip J. Corso:  
+[01:55:44] Philip J. Corso:  
 This was von Neumann's. You remember John von Neumann?
 
-[01:55:48] Art Bell:  
+[01:55:49] Art Bell:  
 Yes.
 
-[01:55:49] Philip J. Corso:  
+[01:55:50] Philip J. Corso:  
 It was his project on artificial life. Now, I went through that file two or three times. I'd always put it away when I could have started an operation on that
 
-[01:56:00] Art Bell:  
+[01:56:01] Art Bell:  
 Artificial. When you say artificial life, what do you mean?
 
-[01:56:02] Philip J. Corso:  
+[01:56:03] Philip J. Corso:  
 By computer, they're starting to work on that.
 
-[01:56:05] Art Bell:  
+[01:56:06] Art Bell:  
 You're talking about artificial intelligence.
 
-[01:56:07] Philip J. Corso:  
+[01:56:08] Philip J. Corso:  
 Artificial intelligence.
 
-[01:56:09] Art Bell:  
+[01:56:10] Art Bell:  
 That's right. You bet they're working.
 
-[01:56:09] Philip J. Corso:  
+[01:56:10] Philip J. Corso:  
 Artificial intelligence. The wrong word I gave you. Now, von Neumann, I didn't start that project, and a lot of people told me, well, it wasn't time because there were no supercomputers in. Now they can work on that, and they're working on it. Artificial intelligence, because a supercomputer is available now, which wasn't available back then. So I think this is some of the developments that are coming up out of this. That new things can be taken, can be new developments, maybe taken from that craft. Maybe they can work in now. What I said that the being itself was part of the propulsion system, part of the UFO itself.
 
-[01:56:49] Art Bell:  
+[01:56:50] Art Bell:  
 Well, that also is interesting because Dr. Alexander, I'm sure you can confirm, we are beginning to work very seriously now on integration of pilots with our aircraft, they tell us, or I'm told, that there may come a time soon when a pilot will simply think commands for the aircraft. Is that ongoing research?
 
-[01:57:13] John B. Alexander:  
+[01:57:14] John B. Alexander:  
 No, Firefox is certainly ongoing. I think, however, the next step is to take the pilot out of the aircraft
 
-[01:57:21] Art Bell:  
+[01:57:22] Art Bell:  
 And have it be completely robotic.
 
-[01:57:25] John B. Alexander:  
+[01:57:26] John B. Alexander:  
 Correct. What they're calling unmanned aerial vehicles or unmanned, unoccupied combat vehicles.
 
-[01:57:32] Philip J. Corso:  
+[01:57:33] Philip J. Corso:  
 Well, that's really what the superintelligence did. They took what they were, or their people, out and put a robot or humanoid in there.
 
-[01:57:42] Art Bell:  
+[01:57:43] Art Bell:  
 Sounds more like a humanoid. In other words, half machine, half biological entity.
 
-[01:57:49] Philip J. Corso:  
+[01:57:50] Philip J. Corso:  
 One day I was walking down the hall with General Trudeau, and I told him, General, I think that son of mine is a little bit crazy. He says the engines talk to him. The general stopped. He said, Don't say that, Phil, because people, some people, have certain relationships with engine and solid matter which we don't understand yet. Now this was actually General Trudeau's words to me when I approached him on that subject. So a racing driver, at times he says he feels like he's part of the racer of the engine of the car he's driving.
 
-[01:58:22] Art Bell:  
+[01:58:23] Art Bell:  
 Right.
 
-[01:58:24] Philip J. Corso:  
+[01:58:25] Philip J. Corso:  
 You see, these things we don't know too well yet. We haven't, and I think that in the book where I say that the UFO was an electromagnetic thing, and the EBE or the extraterrestrial was part of that aircraft, of that UFO,
 
-[01:58:41] Art Bell:  
+[01:58:42] Art Bell:  
 An integral part of it.
 
-[01:58:42] Philip J. Corso:  
+[01:58:43] Philip J. Corso:  
 He was a propulsion system, an integral part of it. This is what we're talking about now.
 
-[01:58:48] Art Bell:  
+[01:58:49] Art Bell:  
 Do you think those bodies are still at Wright Patterson?
 
-[01:58:50] Philip J. Corso:  
+[01:58:51] Philip J. Corso:  
 No, because the labs said that they faded very fast. Their composition, I think, we didn't study it enough. Really, we should have, and that was partially I blame myself for because I could have carried that on and I didn't do it.
 
-[01:59:06] Art Bell:  
+[01:59:07] Art Bell:  
 In other words, the disposition of the bodies that was in your hands, Colonel.
 
-[01:59:12] Philip J. Corso:  
+[01:59:13] Philip J. Corso:  
 Well, I could at the time
 
-[01:59:14] Art Bell:  
+[01:59:15] Art Bell:  
 You could have followed up.
 
-[01:59:15] Philip J. Corso:  
+[01:59:16] Philip J. Corso:  
 I could have followed it up and done something and made them study more with what they had before the things all deteriorated to the point where we couldn't work on them anymore. Look at them.
 
-[01:59:24] Art Bell:  
+[01:59:25] Art Bell:  
 The Air Force recently, of course, at the 50th anniversary of Roswell, just prior to it, had a big news conference and they disclaimed the whole thing once again. How did you react when you saw that, Colonel?
 
-[01:59:38] Philip J. Corso:  
+[01:59:39] Philip J. Corso:  
 Well, sadness. I can't conceive what they're thinking. I can't conceive why they're doing that. It's beyond me. And like I told most newsmen, I wouldn't criticize the sister service. I fought with them in Korea. A lot of friends in the Air Force, and I won't criticize them. And I told them, please, gentlemen. Don't ask me to criticize, but their superiors, I can't even conceive, or why they did something like this. And I made the statement: if I had done something like that, I think General Trudeau would have thrown me out of the top window of the Pentagon.
 
-[02:00:13] Art Bell:  
+[02:00:14] Art Bell:  
 All right, gentlemen.
 
-[02:00:14] Philip J. Corso:  
+[02:00:15] Philip J. Corso:  
 I can understand that, Art.
 
-[02:00:16] Art Bell:  
+[02:00:17] Art Bell:  
 We are at the top of the hour. I have more time. If you can stay, fine. If you feel like you've got to get to bed, fine. It's up to you.
 
-[02:00:23] John B. Alexander:  
+[02:00:24] John B. Alexander:  
 I think we have a Phil has a plane in the morning.
 
-[02:00:26] Art Bell:  
+[02:00:27] Art Bell:  
 Oh, well then, Colonel Corso, I want to thank you for being here. As I told you when you were on Dreamland, you're a very patriotic person, and you've given us a lot to think about, Colonel. Thank you, John Alexander, Doctor. Thank you,
 
-[02:00:39] Philip J. Corso:  
+[02:00:40] Philip J. Corso:  
 Art. You might want to hear this. When I was at
 
-[02:00:42] Art Bell:  
+[02:00:43] Art Bell:  
 Well, if there's more, you're going to have to hold on a few minutes. All right. All right. Stand by.
 
-[02:00:47] Philip J. Corso:  
+[02:00:48] Philip J. Corso:  
 One thing I want to tell you.
 
-[02:00:47] Art Bell:  
+[02:00:48] Art Bell:  
 All right, folks. Stand by. All right.
 
-[02:01:20] Ross Mitchell (recording):  
+[02:01:23] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
-[02:01:42] Art Bell:  
+[02:01:45] Art Bell:  
 The American CBC Radio Network. My guests are Doctor John Alexander and Colonel Philip J Corso retired. Back to them in a moment. All right, we thought we were done, but Colonel Corso said, "Gotta tell you about Albuquerque."
 
-[02:02:05] Philip J. Corso:  
+[02:02:08] Philip J. Corso:  
 All right, this concerns you.
 
-[02:02:07] Art Bell:  
+[02:02:10] Art Bell:  
 Are oh, it me? Okay.
 
-[02:02:08] Philip J. Corso:  
+[02:02:11] Philip J. Corso:  
 I went in the bookstore, and there was three hundred people there, and they set up a microphone. I had to talk to him, and at least a dozen women came up to me and said they'd heard your show, and they said, and Art, well, he sounded happy, real happy and pleased. I thought, well, I'm going to let him know that. And then an elder woman came up to me. She was on, not in the line, and she had heard your show, and she said she was in her sick bed, and got up out of her sick bed to come over and shake hands with me. And when she told me she got out of sick bed, she was leaning over and I was sitting down, and I reached up and hugged her, and she kissed me in the cheek and started to cry. So I figured it was all worthwhile right there.
 
-[02:02:52] Art Bell:  
+[02:02:55] Art Bell:  
 Colonel, I understand.
 
-[02:02:53] Philip J. Corso:  
+[02:02:56] Philip J. Corso:  
 And she heard your show too, and they praised you, Art. So I want you to know that, Colonel. I even at Albuquerque at the bookstore.
 
-[02:03:01] Art Bell:  
+[02:03:04] Art Bell:  
 Well, thank you. Where do you go from here?
 
-[02:03:03] Philip J. Corso:  
+[02:03:06] Philip J. Corso:  
 I'm going home tomorrow.
 
-[02:03:05] Art Bell:  
+[02:03:08] Art Bell:  
 Going home, sitting in my easy chair for a while. Well, it's an incredible thing that you have done, sir, for us, for our country, for the history books, and I personally want to thank you.
 
-[02:03:20] Philip J. Corso:  
+[02:03:23] Philip J. Corso:  
 Well, thanks, and I think you're-you know-we're all part of it. So are you, Art. And I hope it works out, and I hope we keep making improvements and stay a great country. Some of the things we did there I haven't told you about that should be done that they stopped us from doing, and sometime we'll talk about those too.
 
-[02:03:38] Art Bell:  
+[02:03:41] Art Bell:  
 All right, Colonel.
 
-[02:03:39] Philip J. Corso:  
+[02:03:42] Philip J. Corso:  
 Yes. Well, thank you, Art.
 
-[02:03:40] Art Bell:  
+[02:03:43] Art Bell:  
 Thank you so much, and Dr. Alexander, thank you.
 
-[02:03:43] Philip J. Corso:  
+[02:03:46] Philip J. Corso:  
 Okay.
 
-[02:03:43] John B. Alexander:  
+[02:03:46] John B. Alexander:  
 Good night, now.
 
-[02:03:44] Art Bell:  
+[02:03:47] Art Bell:  
 Good night. Good night, gentlemen. There you have it, and I'm going to leave it up to you, ladies and gentlemen, to digest what you have just heard. Colonel Corso is an 82 year old man. We have confirmed. Doctor Alexander has confirmed, and believe me, he has the resources to do that. That the colonel was exactly where he said he was, in the position he said he was in, and you've heard his story. What do you think? We're going to move into open lines now, and I think that after you've heard something like this, reaction is an obvious thing to seek, so we'll seek reaction from you, all of you. We've got open lines.
 
 CNN is confirming the Cunanan body. Cunanan apparently is dead, having committed suicide on discovery at a houseboat, Miami. So that story looks like it's just about a wrap, and we're never going to hear, obviously, from him about why he did what he did. I have a report of a 120 mile per hour microburst of wind just a few hours ago at Minot, North Dakota, and I would like some confirmation of that. So there's lots to talk about, and I've got lots more here, but I think at this point, it's very hard to turn to anything that would seem more urgent, more important, of greater gravity than what you just heard.
 
 And what you just heard, if you listened carefully, was an honorable, simple man who worked with, acquired, and worked with alien artifacts, saw himself alien bodies, and is saying exactly, in my opinion, what he believes to be true. And what he saw. You heard a real witness, maybe one of the last available for that period of time. What do you think? East of the Rockies, you're on the air. Good morning.
 
-[02:06:11] Caller 1:  
+[02:06:14] Caller 1:  
 Yeah, good morning. I just want to say, first off, I've been listening to you since before you were on KFYI in Phoenix. You're on another radio station, so it goes back towards 1993 or 1992 area.
 
-[02:06:20] Art Bell:  
+[02:06:23] Art Bell:  
 Yeah, it goes back a ways.
 
-[02:06:21] Caller 1:  
+[02:06:24] Caller 1:  
 Tonight's show, I've heard him on Dreamland also. Tonight's show should be repeated, no question. I put in a request on Saturday night. I'm sure tomorrow's show will be incredible with the man in black situation.
 
-[02:06:35] Art Bell:  
+[02:06:38] Art Bell:  
 Yes. But
 
-[02:06:36] Caller 1:  
+[02:06:39] Caller 1:  
 This show definitely deserves a Saturday repeat, if not, you know, it needs to be heard.
 
-[02:06:42] Art Bell:  
+[02:06:45] Art Bell:  
 Well, look, as I just said, after the gentleman probably wouldn't hit the pillow, when you heard all of this, how do you react? I mean, do you believe what you heard?
 
-[02:06:57] Caller 1:  
+[02:07:00] Caller 1:  
 Oh, I definitely do. I mean, after hearing the Dreamland show, I've been telling you how I just I feel emotional. I don't know which emotions they are. I don't know if I'm. You know, how do you react to something like this?
 
-[02:07:07] Art Bell:  
+[02:07:10] Art Bell:  
 I don't know.
 
-[02:07:07] Caller 1:  
+[02:07:10] Caller 1:  
 And that's what you're. I know that's what you're asking me now. But I'm. My point is that's why I want to. You know, tomorrow's show is going to be incredible because I know they all are. But this deserves a Saturday repeat because everybody has to hear this again and again.
 
-[02:07:18] Art Bell:  
+[02:07:21] Art Bell:  
 All right, I'll see to it. Thanks, sir. Thank you very much for the call. Yeah, maybe it's not fair that I ask you to react because I'm not sure how to react myself. What we were just told is that a very great deal of what we utilize now, our current technology, computer technology, fiber optics, night vision, and certain fabrics, much of our current technology has been derived not through our own specific ingenuity. Although I suppose you can give credit where credit is due, they had to figure out what they had in their hands. But this technology came from elsewhere, and you've got to kind of let that settle in on you a little bit before you can react. So maybe I'm asking for reaction too quickly. First-time caller line, you're on the air. Hi.
 
-[02:08:19] Caller 2 (Jack):  
+[02:08:22] Caller 2 (Jack):  
 Hello, Art. Hello. This is Jack from Seattle. Turn my radio.
 
-[02:08:23] Art Bell:  
+[02:08:26] Art Bell:  
 Okay, Jack. Thank you. That's important to do. Have it close by, folks, so you can just turn that sucker off. Otherwise, it's very confusing.
 
-[02:08:31] Caller 2 (Jack):  
+[02:08:34] Caller 2 (Jack):  
 Yes.
 
-[02:08:31] Art Bell:  
+[02:08:34] Art Bell:  
 All right, my friend.
 
-[02:08:33] Caller 2 (Jack):  
+[02:08:36] Caller 2 (Jack):  
 Well, I was enjoying your show. I didn't get a chance to hear it all, but I think you had a actual eyewitness to what took place.
 
-[02:08:43] Art Bell:  
+[02:08:46] Art Bell:  
 Well, we had more than that. We yes, an eyewitness, of course, but beyond that, we have a man who was in position to go to various industries with this technology, give it to them, and give them budgets at the same time to develop it. I mean, you've either got to accept, I guess, what he said, and sit back and imagine the implications of it all, or figure it's a lie. And I don't think it's a lie.
 
-[02:09:12] Caller 2 (Jack):  
+[02:09:15] Caller 2 (Jack):  
 Well, I don't. I don't think it was either. I mean, a man of 82 years old, I wouldn't. You know, a person wouldn't think that he would be motivated to lie.
 
-[02:09:24] Art Bell:  
+[02:09:27] Art Bell:  
 No.
 
-[02:09:25] Caller 2 (Jack):  
+[02:09:28] Caller 2 (Jack):  
 And I just, you know, I'm a little nervous. You'll have to forgive me.
 
-[02:09:30] Art Bell:  
+[02:09:33] Art Bell:  
 That's quite all right. No, listen. In a way, I am too, because I don't. I don't know how to react to this. On the one hand, if you believe it changes everything that we thought we knew.
 
-[02:09:42] Caller 2 (Jack):  
+[02:09:45] Caller 2 (Jack):  
 Well, yes, it does.
 
-[02:09:43] Art Bell:  
+[02:09:46] Art Bell:  
 Ah, or else you've got to believe that it's a total fabrication, and I don't believe that.
 
-[02:09:48] Caller 2 (Jack):  
+[02:09:51] Caller 2 (Jack):  
 And the question becomes, why would we have been kept in the dark? I lived not too far from Roswell as a kid, isn't it, young kid?
 
-[02:09:56] Art Bell:  
+[02:09:59] Art Bell:  
 Yes, sir.
 
-[02:09:56] Caller 2 (Jack):  
+[02:09:59] Caller 2 (Jack):  
 A little town in West Texas, which is, I think, is a hundred miles from Roswell. And during that period of time when this took place, they there was a number of reports after the Roswell incident where people were finding these balloons, these weather balloons, in their fields.
 
-[02:10:18] Art Bell:  
+[02:10:21] Art Bell:  
 That's right.
 
-[02:10:19] Caller 2 (Jack):  
+[02:10:22] Caller 2 (Jack):  
 And everybody, you know, because of the report in the paper, assumed that these were experimental balloons that they had let go somewhere, you know, the government. But I, in retrospect, I think what they had done is after they put up that story about it being a weather balloon, that they released a number of these things so that people would actually see them. Because I saw one up in myself as a seven-year-old, and you know, it was just a big weather balloon that kind of deflated and came down into the field.
 
-[02:10:59] Art Bell:  
+[02:11:02] Art Bell:  
 Well, I appreciate that. Thank you. And I guess you can look at it that way. In other words, you're suggesting that after the initial incident, they began launching balloons on a regular basis as a cover. That can be imagined, but again, after listening to Colonel Corso, and by the way, I have a great deal of respect for Dr. Alexander, who has done a very careful investigation of the Colonel's background. You've got to come to one of two conclusions: either you have just heard information that completely changes and rewrites history, and what we know of ourselves and our technology and our advancements, and our current state of advancement, and perhaps what we're even doing now with regard to miniaturization, nanotechnology and all the rest of it, still being fed from elsewhere. You either believe that and believe the colonel and his story, or I suppose you could believe he's crazy. Dr. Alexander suggests that has already been looked at and is certainly not the case. Nor does he sound that way. He sounds like a simple, honest, old soldier who's a patriot and who is telling us the truth. And if he is, then everything we believe is all wrong. Wildcard line, you're on the air. Hello.
 
-[02:12:47] Caller 3 (Fritz):  
+[02:12:50] Caller 3 (Fritz):  
 Hello there, Art. Good morning.
 
-[02:12:49] Art Bell:  
+[02:12:52] Art Bell:  
 Hi, it's Fritz in Phoenix.
 
-[02:12:51] Caller 3 (Fritz):  
+[02:12:54] Caller 3 (Fritz):  
 How can anybody go to sleep after this session? It's unbelievable. I'm so hyper. I can't. I can't go to sleep. Anyhow, one thing is for sure, Art. The Defense Intelligence Agency and the National Security Agencies have been listening tonight.
 
-[02:13:04] Art Bell:  
+[02:13:07] Art Bell:  
 Oh, I'm sure.
 
-[02:13:05] Caller 3 (Fritz):  
+[02:13:08] Caller 3 (Fritz):  
 And the cat is out of the bag. I mean, the ins and out of our intelligence system, and the gravity of information that's just coming through. I mean, it's the truth. There's no other way. Like we said, history in the making.
 
-[02:13:18] Art Bell:  
+[02:13:21] Art Bell:  
 You've got to believe one thing or the other, Fritz. Either he's telling the truth, and I believe him to be.
 
-[02:13:25] Caller 3 (Fritz):  
+[02:13:28] Caller 3 (Fritz):  
 And Art, you're part of history because this is going down, and someday people will look back and listen to the programs and say how hard we had to fight to get information out. You're doing a fantastic job.
 
-[02:13:37] Art Bell:  
+[02:13:40] Art Bell:  
 Thank you, Fritz. By the way, I guess I had to say, if you want a copy of this program, you can get it by calling 1-800-917-4278. It would come out to be a three-hour program. By the time they deleted some of the phone difficulties we had in the beginning, and oh, it was a close call, I'll tell you. The colonel was in a hotel room and had a phone that was not serviceable, airable, and so we had the hotel staff racing up there at the very last moment to replace the phone, which they did, and I want to thank them. And I will let you know at some future point what hotel that was. I don't want to give it away tonight because he's there. But it was close. So when you delete the phone difficulties and the commercial content, it's going to come out to be a three-hour program that probably should be archived by everybody. The number again, beginning now, I guess, is 1-800-917-4278 1-800-917-4278. On my international line, you're on the air.
 
-[02:14:54] Caller 4 (Julia):  
+[02:14:57] Caller 4 (Julia):  
 Oh hi, yeah, it's Julia. Julia from Western Australia.
 
-[02:14:57] Art Bell:  
+[02:15:00] Art Bell:  
 Ah, Western Australia, yes, sir.
 
-[02:14:59] Caller 4 (Julia):  
+[02:15:02] Caller 4 (Julia):  
 Yeah, I'm ringing up, but you got Major Ed Dames on tonight, haven't you?
 
-[02:15:07] Art Bell:  
+[02:15:10] Art Bell:  
 No, I do not. I had Colonel Corso on tonight, along with Doctor John Alexander.
 
-[02:15:14] Caller 4 (Julia):  
+[02:15:17] Caller 4 (Julia):  
 Well, you've got to forgive me. I'm actually ringing from somewhere I don't have access to. Might not have access to a radio, and two, I can't receive the station over here anyway. But
 
-[02:15:24] Art Bell:  
+[02:15:27] Art Bell:  
 Interesting. You should mention Dames, though, because I've got a fax in front of me from Major Dames and Colonel Corso, an eyewitness to the alien bodies and to the alien technology, said on this program this evening that the bodies of these aliens Deteriorated very rapidly, and Ed Dames, who has commented in the past on Roswell, just faxed me and said the bodies are deteriorated in quotes to the point where they disappeared. And Ed Dames has said in the past that he believes that Roswell was in effect covered up with time travel.
 
-[02:16:08] Caller 4 (Julia):  
+[02:16:11] Caller 4 (Julia):  
 Yeah, yeah, I find it quite interesting. Actually, it's a bit scary, though, isn't it? Interesting and scary.
 
-[02:16:19] Art Bell:  
+[02:16:22] Art Bell:  
 Yes, I think that's about right. Is there anything else we can do for you?
 
-[02:16:22] Caller 4 (Julia):  
+[02:16:25] Caller 4 (Julia):  
 Yeah, basically, I was ringing up because I saw the photo on your website.
 
-[02:16:28] Art Bell:  
+[02:16:31] Art Bell:  
 Oh, which one?
 
-[02:16:29] Caller 4 (Julia):  
+[02:16:32] Caller 4 (Julia):  
 The alien. I've actually seen an alien like that, but it was actually in a dream, and I saw it before the actual photo ended up on the website.
 
-[02:16:42] Art Bell:  
+[02:16:45] Art Bell:  
 Well, if I were you, I would seek out a clinical hypnotist and try and find out whether you actually dreamt that, or whether perhaps you had an experience that can only be accounted for through regressive hypnosis, sir. Thank you. That's from Western Australia, and I guess I had to give that number. I always forget to do it, don't I? You can reach us internationally, toll-free. The number is 800-893-0903. That's 800-893-0903. East of the Rockies, you're on the air.
 
-[02:17:26] Caller 5:  
+[02:17:29] Caller 5:  
 Yes, KARN nine two zero Arkansas.
 
-[02:17:30] Art Bell:  
+[02:17:33] Art Bell:  
 Yes, sir.
 
-[02:17:30] Caller 5:  
+[02:17:33] Caller 5:  
 Didn't Philip Corso say John McClellan was one of the senators?
 
-[02:17:36] Art Bell:  
+[02:17:39] Art Bell:  
 Ah, didn't he what?
 
-[02:17:38] Caller 5:  
+[02:17:41] Caller 5:  
 John McClellan of Arkansas was one of the senators.
 
-[02:17:41] Art Bell:  
+[02:17:44] Art Bell:  
 He mentioned him, yes.
 
-[02:17:42] Caller 5:  
+[02:17:45] Caller 5:  
 I thought he did. He later said John McCawley, but John McClellan was on the un-American committee.
 
-[02:17:50] Art Bell:  
+[02:17:53] Art Bell:  
 Yes, un-American activities.
 
-[02:17:52] Caller 5:  
+[02:17:55] Caller 5:  
 All right. And I think one of the emotions might be anger. You know, we got some of the things. How many things were kept secret?
 
-[02:18:03] Art Bell:  
+[02:18:06] Art Bell:  
 How many still are kept secret? I don't know.
 
-[02:18:06] Caller 5:  
+[02:18:09] Caller 5:  
 And John McClellan.
 
-[02:18:07] Art Bell:  
+[02:18:10] Art Bell:  
 What I do know though is that I believe Colonel Corso.
 
-[02:18:10] Caller 5:  
+[02:18:13] Caller 5:  
 Yes, I do too, because John McClellan's best thing for me, because when Jimmy Carter ran, he actually apologized.
 
-[02:18:18] Art Bell:  
+[02:18:21] Art Bell:  
 I know.
 
-[02:18:19] Caller 5:  
+[02:18:22] Caller 5:  
 To the Arkansas people for having to vote for him, for party loyalty.
 
-[02:18:24] Art Bell:  
+[02:18:27] Art Bell:  
 Well, Jimmy Carter made some other apologies too. Thank you. Jimmy Carter, I believe, was well aware of much of what the Colonel just said tonight, and more, no doubt more. And Jimmy Carter, as you know, when he ran for office, said that he would reveal to the American public, as a campaign promise, what he found out about extraterrestrial life, about UFOs. He saw one himself, and I am not ever going to forget a call I got from a listener, which I regarded as absolutely genuine, not long ago, in which a caller said he had gone to a book signing of Jimmy Carter's, and Jimmy Carter, and I can relate this fairly accurately, I believe. Jimmy Carter was sitting there, as you do when you're at a book signing, hours on end, kind of not looking up or hardly making eye contact with whoever is in front of you because you're signing one after another, and that's what Jimmy Carter was doing, signing very quickly.
 
 But my caller took the time to make eye contact with Jimmy Carter, caused him to make eye contact, and asked him specifically about his campaign promise. And Jimmy Carter, according to the caller, stopped cold, and tears formed in his eyes, and he never really said anything about it, and that was the end of the encounter. But that's it says a lot, doesn't it? Because whatever you may or may not think, or I may or may not think of the effectiveness of Jimmy Carter as president. One thing he was an honest man, still is an honest man. And what is it they could have told Jimmy Carter that would have prevented him from keeping his campaign promise? What single thing could have been so profound that to this very day Jimmy Carter has such an internal struggle because he's such an honest man, and he is, no matter what else you think of him, that it would bring him to tears to not be able to tell the truth. That's worth a little thought. What could be so profound that you could tell a president that would cause him to break that promise? I don't know. I've been thinking about that one for a long time.
 
 Anyway, reaction to the interview with Colonel Philip Corso, his book The Day After Roswell, probably should have been titled The Years After Roswell, because if you believe it, and I don't see how you cannot, then all of history, recent modern technological history, has got to be rewritten. And the lies, oh my, the lies. This is CBC.
 
-[02:21:52] Ross Mitchell (recording):  
+[02:21:55] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
-[02:22:43] Art Bell:  
+[02:22:46] Art Bell:  
 Good morning, everybody. Well, we'll be in open lines from now through the end of the program, and you heard from Colonel Corso tonight, and I'm seeking reaction, and I'm sure I'm going to get it. I've got a very interesting fact here, and we will explore it in a moment. All right, listen to this, dear Art. You once said that no one has shown any evidence yet to prove the alien autopsy film to be a fake. Tonight, your guest said that the recovered bodies from the Roswell crash had no sex organs. The autopsy film clearly showed female genitalia. So, which is true? One has to be a hoax. Barry in Arizona. Well, Barry, I would observe the following: if you listen to the colonel carefully, he suggested number one, not only was there no sex organ, but there were no there was no eyes, there was no mouth. There was very little relationship in what he described to what was shown in the alien autopsy. However, to take your point, in what I saw in the alien autopsy, there was no sex. I think that what you did see in the alien autopsy did not clearly show a female sex organ. It showed a lack of anything, or at least that's my recollection. It showed a lack of really anything. So again, that's my recollection. But beyond question, what the colonel described and what was in the alien autopsy are clearly entirely different things. West of the Rockies, you're on the air. Hello.
 
-[02:24:43] Caller 6 (Donna):  
+[02:24:46] Caller 6 (Donna):  
 Hi, Art. This is Donna from Anchorage. I just want to make one quick comment about tonight's show. Sure. Sure. I found it very interesting and not sure how to react to the whole situation of what we heard tonight on the radio. But I think it's a good idea to that if you could get a tape of the show to your friend who does the reverse speech stuff, that might be interesting to listen to also.
 
-[02:25:08] Art Bell:  
+[02:25:11] Art Bell:  
 I would imagine that could be arranged.
 
-[02:25:11] Caller 6 (Donna):  
+[02:25:14] Caller 6 (Donna):  
 Yeah, I think.
 
-[02:25:11] Art Bell:  
+[02:25:14] Art Bell:  
 And I would bet you, I would be willing to bet you a substantial amount of money that you would find the Colonel was congruent.
 
-[02:25:19] Caller 6 (Donna):  
+[02:25:22] Caller 6 (Donna):  
 Oh, I would probably say so, but I would think it would be very very interesting to hear what has to be said in the reverse speech.
 
-[02:25:26] Art Bell:  
+[02:25:29] Art Bell:  
 I mean, I've thought of this a million different ways. What possible reason? Would an 82-year-old man, who hobnobbed with presidents, was in the exact position he said he was in, doing exactly what he said he was doing? Why would such a man concoct a great fish story like this? I don't buy it.
 
-[02:25:49] Caller 6 (Donna):  
+[02:25:52] Caller 6 (Donna):  
 I don't. I don't think it's even feasible that he would even think about concocting the story. It just. That's right. It's a pretty amazing thing to have heard and to think about.
 
-[02:25:58] Art Bell:  
+[02:26:01] Art Bell:  
 Yes, and so if you believe it, then our history is a lie.
 
-[02:26:02] Caller 6 (Donna):  
+[02:26:05] Caller 6 (Donna):  
 It's very true. Very true.
 
-[02:26:05] Art Bell:  
+[02:26:08] Art Bell:  
 But your suggestion is a valuable one, and I will pursue it.
 
-[02:26:09] Caller 6 (Donna):  
+[02:26:12] Caller 6 (Donna):  
 Thank you, Art. We love your show.
 
-[02:26:11] Art Bell:  
+[02:26:14] Art Bell:  
 Thank you. Take care. Why not? And I'll bet you. I'll bet you anything it comes out congruent. Anybody want to lay a little bet on that one? I guess we're not supposed to do that kind of thing, huh? But I bet. I bet all the time on things. I've got a couple of bets going right now that I really can't tell you about. First time caller line, you're on the air. Hello. Hello there.
 
-[02:26:40] Caller 7 (Matt):  
+[02:26:43] Caller 7 (Matt):  
 Hi.
-
-[02:26:40] Art Bell:  
-Hi.
-
-[02:26:42] Caller 7 (Matt):  
-I have a question.
 
 [02:26:43] Art Bell:  
-Good. Where are you?
-
-[02:26:46] Caller 7 (Matt):  
-I'm in Phoenix, Arizona.
-
-[02:26:47] Art Bell:  
-Phoenix. All right. What is your first name?
-
-[02:26:50] Caller 7 (Matt):  
-I'm Matt.
-
-[02:26:51] Art Bell:  
-All right. Is your radio off?
-
-[02:26:52] Caller 7 (Matt):  
-No.
-
-[02:26:53] Art Bell:  
-Turn it off. All right. Going to be very confusing for you otherwise.
-
-[02:26:59] Caller 7 (Matt):  
-Okay. We go.
-
-[02:27:00] Art Bell:  
-Okay, go ahead.
-
-[02:27:01] Caller 7 (Matt):  
-All right, I just had a question. I'm here in Phoenix, as I said. Your guest Richard Hoagland.
-
-[02:27:09] Art Bell:  
-Yes.
-
-[02:27:10] Caller 7 (Matt):  
-Said something was supposed to happen.
-
-[02:27:12] Art Bell:  
-Between the 20th and the 26th.
-
-[02:27:14] Caller 7 (Matt):  
-Yeah.
-
-[02:27:15] Art Bell:  
-Richard Hoagland will be here Friday night, Saturday morning, the 26th.
-
-[02:27:21] Caller 7 (Matt):  
-Okay. Well, I'm just sitting here looking at the sky, and I don't see anything.
-
-[02:27:25] Art Bell:  
-Well, keep your eyes on the sky, and maybe when you're looking at the sky, it's something that will occur elsewhere. So, don't be too confident you're looking in the right direction.
-
-[02:27:35] Caller 7 (Matt):  
-Okay.
-
-[02:27:35] Art Bell:  
-All right.
-
-[02:27:37] Caller 7 (Matt):  
-All right.
-
-[02:27:37] Art Bell:  
-Thank you for the call. Richard is going to be here Friday night, Saturday morning, and tomorrow night. Tomorrow night. I think you're going to find to be fascinating. Tomorrow night, we're going to discuss a very, very unusual topic that I have never heard discussed on the radio for real. My guest is Jim Keith tomorrow night. He wrote a book called "Casebook: Men in Black," a casebook, actual cases of the Men in Black. In my mind, I think that I probably placed the Men in Black business pretty much with the Black Helicopter business. However, it is reasonable to conclude, if you believe what the Colonel had to say over the last several hours, and I do, that on occasions when evidence manifested itself that would have blown all this wide open, those who would keep it secret would send their agents to confiscate or discredit witnesses, and those would be what we know as the men in black. So, if what Colonel Corso said is true, then the men in black may be true, or perhaps there is a germ of truth that has grown into a myth that we now know as the men in black. West of the Rockies, you're on the
-
-[02:29:15] Caller 8:  
-Yes, I had a comment about tonight's show. Okay. Yes, I didn't hear all of it, but I'd heard the previous interview on Dreamland with Colonel Corso. Right, which was essentially it was a little different than tonight, but essentially the same information. Yes, and I haven't read the book. I'd be very interested in doing so. But I've got to say, firstly, I'm a big fan of your show, but I'm very skeptical about this, and I think that people shouldn't get too excited too quickly. There are a number of things that concern me here. You know, firstly, if you think about the technology involved in fiber optics, integrated circuits, and such, this is really most of this was a logical extension of existing technology, not
-
-[02:30:05] Art Bell:  
-Well. You're going to have to lay down some foundation for that one because I don't see it.
-
-[02:30:11] Caller 8:  
-Well, just as the transistor represented early experimentation with solid state technology, and that was an extension of vacuum tubes and such. The integrated circuit.
-
-[02:30:21] Art Bell:  
-A transistor. Wait a minute. One at a time here. All right.
-
-[02:30:25] Caller 8:  
-All right.
-
-[02:30:26] Art Bell:  
-A transistor is not a logical extension of a vacuum tube.
-
-[02:30:30] Caller 8:  
-In the sense that both involve amplification.
-
-[02:30:35] Art Bell:  
-Oh, you know, well, yeah, it is.
-
-[02:30:38] Caller 8:  
-Obviously, one involves solid state, and the other is is a completely different form of technology. But what you know, what I'm really alluding to is the advance of technology over time, the progression of technology over time, and I think that that when Corso's book first came out, didn't somebody look at and actually interview some of the major companies that held patents or whose employees had actually patented?
-
-[02:31:04] Art Bell:  
-Did you not hear Colonel Corso say that they were encouraged to file patents on this technology that was developed with budget money that he supplied?
-
-[02:31:14] Caller 8:  
-Well, I find that interesting too because I have worked on a number of major government research programs. I'm familiar with government contracts, and a couple of them were so-called black programs, classified programs, and that would be a very unusual way to proceed. In fact, the government normally would only provide that kind of data in the course of a government contract-a contract for the development of some product or some technology.
-
-[02:31:40] Art Bell:  
-That's exactly what he said he did.
-
-[02:31:42] Caller 8:  
-Well, again, you know, so you have to forgive me. I didn't hear all of the show earlier, and I may have missed that part of it. But normally, until very recently, the government would retain patent rights for itself and not grant those kind of rights to the contractor. Now, this may have been a very unusual case, but I also don't know here what criteria the government used.
-
-[02:32:04] Art Bell:  
-Okay. Well, you're first of all, you're quite correct. You missed all of that foundation that was laid at the beginning of the program. So, where are you located?
-
-[02:32:12] Caller 8:  
-Glendale, California.
-
-[02:32:13] Art Bell:  
-Glendale. All right. I'm not sure if you get the repeat Saturday night in Glendale on KABC. You might not.
-
-[02:32:19] Caller 8:  
-I don't think we do.
-
-[02:32:21] Art Bell:  
-So you might have missed it, and you might be out of luck because we laid all of that foundation at the beginning of the program. I appreciate your call, sir, but I disagree with you that it was a natural progression from vacuum tube technology to solid state. There's no natural progression there at all. Yes, both devices produce amplification, but the method there is no natural progression you could cite with regard to the methods. And as far as fiber optics is concerned, that technology offers us more than we can even contemplate today, as it's laid out. So no, I buy what the colonel had to say. What about you? First-time caller line, you're on the air.
-
-[02:33:24] Caller 9 (Pat):  
-Thank you very much for taking my phone call, Art. My name is Pat from San Pedro, which is in the southern California area.
-
-[02:33:29] Art Bell:  
-Yes, sir.
-
-[02:33:30] Caller 9 (Pat):  
-Art, earlier you asked your guest, the lieutenant, whether or not the Congress should
-
-[02:33:38] Art Bell:  
-Lieutenant colonel
-
-[02:33:39] Caller 9 (Pat):  
-Excuse me, lieutenant colonel, yes, should have a open somewhat of a public hearing on the claims that he's been making, which I think was very wise of you. And what I would like to do, as one of your many millions of listeners, is ask you to possibly have maybe your, I sorry, I forgot his name, the reversal person,
-
-[02:34:01] Art Bell:  
-David Oates,
-
-[02:34:02] Caller 9 (Pat):  
-David Oates, to do some reversals on what he's been saying, and that way we can start from the beginning, which would be with the Art Bell show, have the reversals done, and then we can confirm the colonel's sayings. Can we not do that, Art?
-
-[02:34:22] Art Bell:  
-Yes, and I told a caller from Anchorage, Alaska, a few minutes ago that we will do that.
-
-[02:34:27] Caller 9 (Pat):  
-That's beautiful. Now, excuse me for not hearing that. And if I may ask one more question, John Alexander was talking about how he's been developing or is involved in a non-lethal
-
-[02:34:40] Art Bell:  
-Weapons technology.
-
-[02:34:41] Caller 9 (Pat):  
-Weapons. What is that? What kind of non-lethal weapons we talking about? Squirt guns? I mean, what is it that he's involved in? What type of non-lethal? I mean, well, that would talk about war.
-
-[02:34:53] Art Bell:  
-Yeah, that would take a show to do with John Alexander, which by the way I have done and we will do another. It would take too much time right now. But weapons, sir, when they're talking about non-lethal weapons and you're talking about war, it is more desirable to, for example, take your enemy to cripple your enemy to hurt your enemy as opposed to killing. Now, if you and I are having a war and I've got a hundred guys and you've got a hundred guys,
-
-[02:35:23] Caller 9 (Pat):  
-Right?
-
-[02:35:23] Art Bell:  
-And we're shooting at each other, I'm better off wounding one of your guys because when I do, it's going to take one or two more of your guys to take him behind the lines. And in other words, you take out not just one but two or three.
-
-[02:35:42] Caller 9 (Pat):  
-Yeah, I hear what you're saying, Art, but I've heard so many other times also that there's no rules to war and you just go in and just annihilate them.
-
-[02:35:49] Art Bell:  
-And well, since when, sir? Since when?
-
-[02:35:52] Caller 9 (Pat):  
-Well,
-
-[02:35:53] Art Bell:  
-Since the Second World War, since we dropped the atomic bomb, maybe. Absolutely. But Vietnam, did we in that war to win it? We could have won it. Did we though? No.
-
-[02:36:03] Caller 9 (Pat):  
-Unfortunately, not. You know why?
-
-[02:36:04] Art Bell:  
-Go back to Korea. Did we? We could have won that war. We had the bomb. We could have dropped it. Did we?
-
-[02:36:10] Caller 9 (Pat):  
-You know the reason why we didn't win those wars, Art?
-
-[02:36:13] Art Bell:  
-Because we didn't have the will.
-
-[02:36:15] Caller 9 (Pat):  
-And why didn't we have the will?
-
-[02:36:19] Art Bell:  
-You tell me.
-
-[02:36:20] Caller 9 (Pat):  
-I think it's because we didn't know what we were fighting about, and there really wasn't any particular direction to go into. And it was a governmental type of set up war, unfortunately. You know, it was like a war. It seems to me. Now, I wasn't there.
-
-[02:36:35] Art Bell:  
-Well, you gave me a definition of what war was, and I gave you two wars that were not that at all. So, if thank you very much for the call. If you're asking about why develop non-lethal technology, why develop non-lethal weapons, I gave you the answer. The very nature of modern warfare is not as you suggested. In a perfect world, it would be. In other words, once you're going to literally go to war with another country and you are going to commit the lives, the flesh, the blood of your countrymen, you don't fight a partial war. I know about that. I know about Vietnam, and I'll tell you something. If I could have put my hands around Lyndon Johnson's neck, I would have strangled him until there was no life left. That man committed hundreds of thousands of Americans to a war, which he fought in a half-assed way from the White House, and he didn't know what he was doing, and he was killing people. I have a lot of very strong feelings about that. So if you want to talk about the nature of war, we can do that. West of the Rockies, you're on the air. Hello,
-
-[02:38:00] Caller 10:  
-Hello, Art Bell.
-
-[02:38:01] Art Bell:  
-Turn your radio off.
-
-[02:38:02] Caller 10:  
-Yeah, I am.
-
-[02:38:03] Art Bell:  
-Okay. Turn it off, please. I'm going to have I'm going to have to leave the line if you don't turn it off.
-
-[02:38:11] Caller 10:  
-I'm lined.
-
-[02:38:13] Art Bell:  
-All right, goodbye. East of the Rockies, you're on the air. Hello.
-
-[02:38:16] Caller 11:  
 Hi.
 
-[02:38:17] Art Bell:  
-Hi. Turn your radio off, please.
+[02:26:45] Caller 7 (Matt):  
+I have a question.
 
-[02:38:19] Caller 11:  
-Radio, turn off.
+[02:26:46] Art Bell:  
+Good. Where are you?
 
-[02:38:20] Art Bell:  
-Thank you. Hi,
+[02:26:49] Caller 7 (Matt):  
+I'm in Phoenix, Arizona.
 
-[02:38:20] Caller 11:  
-I'm calling from New Brunswick, Canada.
+[02:26:50] Art Bell:  
+Phoenix. All right. What is your first name?
 
-[02:38:22] Art Bell:  
-Yes, sir.
+[02:26:53] Caller 7 (Matt):  
+I'm Matt.
 
-[02:38:23] Caller 11:  
-I just like to make a comment about tonight's information from the Colonel there.
+[02:26:54] Art Bell:  
+All right. Is your radio off?
 
-[02:38:27] Art Bell:  
-Sure.
-
-[02:38:28] Caller 11:  
-I think the information, if the governments choose to give it out, would more or less unite everybody to a common cause. If you understand what I'm getting at.
-
-[02:38:39] Art Bell:  
-And that common cause would be?
-
-[02:38:41] Caller 11:  
-Well, it would be like we our humanity itself would not be alone out there. We could like unite ourselves for the one common goal of reaching out into the stars. You know what I'm saying?
-
-[02:38:53] Art Bell:  
-Well, according to the Colonel, these are not necessarily our friends.
-
-[02:38:57] Caller 11:  
-Well, that's true, but it would that would unite us against one common enemy. Then, so I'm thinking if.
-
-[02:39:06] Art Bell:  
-Well, one reason we might not know about it is if our government is, as the colonel suggests, fully aware.
-
-[02:39:12] Caller 11:  
-Yeah.
-
-[02:39:12] Art Bell:  
-And they have no control. They still haven't figured out all of the technology.
-
-[02:39:16] Caller 11:  
-Yeah.
-
-[02:39:17] Art Bell:  
-And they can't control what flies in our skies, then they're not going to admit it's there, because they can't do a damn thing about it.
-
-[02:39:27] Caller 11:  
-Yeah. So I think then the government's going. I think that they're going at a wrong angle. I think that if they told us we'd all be much happier and more stable because we'd have a common foe to unite against. If you were talking about World War II, while all of us, all allies, went against a common foe, and for a while there, we're all united, even with Russia.
-
-[02:39:52] Art Bell:  
-How old are you?
-
-[02:39:52] Caller 11:  
-I am twenty years old.
-
-[02:39:54] Art Bell:  
-Twenty. So you really don't remember a lot of the Reagan administration, do you?
-
-[02:39:58] Caller 11:  
+[02:26:55] Caller 7 (Matt):  
 No.
 
-[02:39:59] Art Bell:  
-There were many times when Ronald Reagan made reference to exactly what you're suggesting. He said, "If there are others, then we would unite as a world to fight them." Ronald Reagan said that again and again, at least four or five times during his presidency.
+[02:26:56] Art Bell:  
+Turn it off. All right. Going to be very confusing for you otherwise.
 
-[02:40:15] Caller 11:  
+[02:27:02] Caller 7 (Matt):  
+Okay. We go.
+
+[02:27:03] Art Bell:  
+Okay, go ahead.
+
+[02:27:04] Caller 7 (Matt):  
+All right, I just had a question. I'm here in Phoenix, as I said. Your guest Richard Hoagland.
+
+[02:27:12] Art Bell:  
+Yes.
+
+[02:27:13] Caller 7 (Matt):  
+Said something was supposed to happen.
+
+[02:27:15] Art Bell:  
+Between the 20th and the 26th.
+
+[02:27:17] Caller 7 (Matt):  
+Yeah.
+
+[02:27:18] Art Bell:  
+Richard Hoagland will be here Friday night, Saturday morning, the 26th.
+
+[02:27:24] Caller 7 (Matt):  
+Okay. Well, I'm just sitting here looking at the sky, and I don't see anything.
+
+[02:27:28] Art Bell:  
+Well, keep your eyes on the sky, and maybe when you're looking at the sky, it's something that will occur elsewhere. So, don't be too confident you're looking in the right direction.
+
+[02:27:38] Caller 7 (Matt):  
 Okay.
 
-[02:40:15] Art Bell:  
-Why would you think he'd say something like that?
+[02:27:38] Art Bell:  
+All right.
+
+[02:27:40] Caller 7 (Matt):  
+All right.
+
+[02:27:40] Art Bell:  
+Thank you for the call. Richard is going to be here Friday night, Saturday morning, and tomorrow night. Tomorrow night. I think you're going to find to be fascinating. Tomorrow night, we're going to discuss a very, very unusual topic that I have never heard discussed on the radio for real. My guest is Jim Keith tomorrow night. He wrote a book called "Casebook: Men in Black," a casebook, actual cases of the Men in Black. In my mind, I think that I probably placed the Men in Black business pretty much with the Black Helicopter business. However, it is reasonable to conclude, if you believe what the Colonel had to say over the last several hours, and I do, that on occasions when evidence manifested itself that would have blown all this wide open, those who would keep it secret would send their agents to confiscate or discredit witnesses, and those would be what we know as the men in black. So, if what Colonel Corso said is true, then the men in black may be true, or perhaps there is a germ of truth that has grown into a myth that we now know as the men in black. West of the Rockies, you're on the
+
+[02:29:18] Caller 8:  
+Yes, I had a comment about tonight's show. Okay. Yes, I didn't hear all of it, but I'd heard the previous interview on Dreamland with Colonel Corso. Right, which was essentially it was a little different than tonight, but essentially the same information. Yes, and I haven't read the book. I'd be very interested in doing so. But I've got to say, firstly, I'm a big fan of your show, but I'm very skeptical about this, and I think that people shouldn't get too excited too quickly. There are a number of things that concern me here. You know, firstly, if you think about the technology involved in fiber optics, integrated circuits, and such, this is really most of this was a logical extension of existing technology, not
+
+[02:30:08] Art Bell:  
+Well. You're going to have to lay down some foundation for that one because I don't see it.
+
+[02:30:14] Caller 8:  
+Well, just as the transistor represented early experimentation with solid state technology, and that was an extension of vacuum tubes and such. The integrated circuit.
+
+[02:30:24] Art Bell:  
+A transistor. Wait a minute. One at a time here. All right.
+
+[02:30:28] Caller 8:  
+All right.
+
+[02:30:29] Art Bell:  
+A transistor is not a logical extension of a vacuum tube.
+
+[02:30:33] Caller 8:  
+In the sense that both involve amplification.
+
+[02:30:38] Art Bell:  
+Oh, you know, well, yeah, it is.
+
+[02:30:41] Caller 8:  
+Obviously, one involves solid state, and the other is is a completely different form of technology. But what you know, what I'm really alluding to is the advance of technology over time, the progression of technology over time, and I think that that when Corso's book first came out, didn't somebody look at and actually interview some of the major companies that held patents or whose employees had actually patented?
+
+[02:31:07] Art Bell:  
+Did you not hear Colonel Corso say that they were encouraged to file patents on this technology that was developed with budget money that he supplied?
+
+[02:31:17] Caller 8:  
+Well, I find that interesting too because I have worked on a number of major government research programs. I'm familiar with government contracts, and a couple of them were so-called black programs, classified programs, and that would be a very unusual way to proceed. In fact, the government normally would only provide that kind of data in the course of a government contract-a contract for the development of some product or some technology.
+
+[02:31:43] Art Bell:  
+That's exactly what he said he did.
+
+[02:31:45] Caller 8:  
+Well, again, you know, so you have to forgive me. I didn't hear all of the show earlier, and I may have missed that part of it. But normally, until very recently, the government would retain patent rights for itself and not grant those kind of rights to the contractor. Now, this may have been a very unusual case, but I also don't know here what criteria the government used.
+
+[02:32:07] Art Bell:  
+Okay. Well, you're first of all, you're quite correct. You missed all of that foundation that was laid at the beginning of the program. So, where are you located?
+
+[02:32:15] Caller 8:  
+Glendale, California.
+
+[02:32:16] Art Bell:  
+Glendale. All right. I'm not sure if you get the repeat Saturday night in Glendale on KABC. You might not.
+
+[02:32:22] Caller 8:  
+I don't think we do.
+
+[02:32:24] Art Bell:  
+So you might have missed it, and you might be out of luck because we laid all of that foundation at the beginning of the program. I appreciate your call, sir, but I disagree with you that it was a natural progression from vacuum tube technology to solid state. There's no natural progression there at all. Yes, both devices produce amplification, but the method there is no natural progression you could cite with regard to the methods. And as far as fiber optics is concerned, that technology offers us more than we can even contemplate today, as it's laid out. So no, I buy what the colonel had to say. What about you? First-time caller line, you're on the air.
+
+[02:33:27] Caller 9 (Pat):  
+Thank you very much for taking my phone call, Art. My name is Pat from San Pedro, which is in the southern California area.
+
+[02:33:32] Art Bell:  
+Yes, sir.
+
+[02:33:33] Caller 9 (Pat):  
+Art, earlier you asked your guest, the lieutenant, whether or not the Congress should
+
+[02:33:41] Art Bell:  
+Lieutenant colonel
+
+[02:33:42] Caller 9 (Pat):  
+Excuse me, lieutenant colonel, yes, should have a open somewhat of a public hearing on the claims that he's been making, which I think was very wise of you. And what I would like to do, as one of your many millions of listeners, is ask you to possibly have maybe your, I sorry, I forgot his name, the reversal person,
+
+[02:34:04] Art Bell:  
+David Oates,
+
+[02:34:05] Caller 9 (Pat):  
+David Oates, to do some reversals on what he's been saying, and that way we can start from the beginning, which would be with the Art Bell show, have the reversals done, and then we can confirm the colonel's sayings. Can we not do that, Art?
+
+[02:34:25] Art Bell:  
+Yes, and I told a caller from Anchorage, Alaska, a few minutes ago that we will do that.
+
+[02:34:30] Caller 9 (Pat):  
+That's beautiful. Now, excuse me for not hearing that. And if I may ask one more question, John Alexander was talking about how he's been developing or is involved in a non-lethal
+
+[02:34:43] Art Bell:  
+Weapons technology.
+
+[02:34:44] Caller 9 (Pat):  
+Weapons. What is that? What kind of non-lethal weapons we talking about? Squirt guns? I mean, what is it that he's involved in? What type of non-lethal? I mean, well, that would talk about war.
+
+[02:34:56] Art Bell:  
+Yeah, that would take a show to do with John Alexander, which by the way I have done and we will do another. It would take too much time right now. But weapons, sir, when they're talking about non-lethal weapons and you're talking about war, it is more desirable to, for example, take your enemy to cripple your enemy to hurt your enemy as opposed to killing. Now, if you and I are having a war and I've got a hundred guys and you've got a hundred guys,
+
+[02:35:26] Caller 9 (Pat):  
+Right?
+
+[02:35:26] Art Bell:  
+And we're shooting at each other, I'm better off wounding one of your guys because when I do, it's going to take one or two more of your guys to take him behind the lines. And in other words, you take out not just one but two or three.
+
+[02:35:45] Caller 9 (Pat):  
+Yeah, I hear what you're saying, Art, but I've heard so many other times also that there's no rules to war and you just go in and just annihilate them.
+
+[02:35:52] Art Bell:  
+And well, since when, sir? Since when?
+
+[02:35:55] Caller 9 (Pat):  
+Well,
+
+[02:35:56] Art Bell:  
+Since the Second World War, since we dropped the atomic bomb, maybe. Absolutely. But Vietnam, did we in that war to win it? We could have won it. Did we though? No.
+
+[02:36:06] Caller 9 (Pat):  
+Unfortunately, not. You know why?
+
+[02:36:07] Art Bell:  
+Go back to Korea. Did we? We could have won that war. We had the bomb. We could have dropped it. Did we?
+
+[02:36:13] Caller 9 (Pat):  
+You know the reason why we didn't win those wars, Art?
+
+[02:36:16] Art Bell:  
+Because we didn't have the will.
+
+[02:36:18] Caller 9 (Pat):  
+And why didn't we have the will?
+
+[02:36:22] Art Bell:  
+You tell me.
+
+[02:36:23] Caller 9 (Pat):  
+I think it's because we didn't know what we were fighting about, and there really wasn't any particular direction to go into. And it was a governmental type of set up war, unfortunately. You know, it was like a war. It seems to me. Now, I wasn't there.
+
+[02:36:38] Art Bell:  
+Well, you gave me a definition of what war was, and I gave you two wars that were not that at all. So, if thank you very much for the call. If you're asking about why develop non-lethal technology, why develop non-lethal weapons, I gave you the answer. The very nature of modern warfare is not as you suggested. In a perfect world, it would be. In other words, once you're going to literally go to war with another country and you are going to commit the lives, the flesh, the blood of your countrymen, you don't fight a partial war. I know about that. I know about Vietnam, and I'll tell you something. If I could have put my hands around Lyndon Johnson's neck, I would have strangled him until there was no life left. That man committed hundreds of thousands of Americans to a war, which he fought in a half-assed way from the White House, and he didn't know what he was doing, and he was killing people. I have a lot of very strong feelings about that. So if you want to talk about the nature of war, we can do that. West of the Rockies, you're on the air. Hello,
+
+[02:38:03] Caller 10:  
+Hello, Art Bell.
+
+[02:38:04] Art Bell:  
+Turn your radio off.
+
+[02:38:05] Caller 10:  
+Yeah, I am.
+
+[02:38:06] Art Bell:  
+Okay. Turn it off, please. I'm going to have I'm going to have to leave the line if you don't turn it off.
+
+[02:38:14] Caller 10:  
+I'm lined.
+
+[02:38:16] Art Bell:  
+All right, goodbye. East of the Rockies, you're on the air. Hello.
+
+[02:38:19] Caller 11:  
+Hi.
+
+[02:38:20] Art Bell:  
+Hi. Turn your radio off, please.
+
+[02:38:22] Caller 11:  
+Radio, turn off.
+
+[02:38:23] Art Bell:  
+Thank you. Hi,
+
+[02:38:23] Caller 11:  
+I'm calling from New Brunswick, Canada.
+
+[02:38:25] Art Bell:  
+Yes, sir.
+
+[02:38:26] Caller 11:  
+I just like to make a comment about tonight's information from the Colonel there.
+
+[02:38:30] Art Bell:  
+Sure.
+
+[02:38:31] Caller 11:  
+I think the information, if the governments choose to give it out, would more or less unite everybody to a common cause. If you understand what I'm getting at.
+
+[02:38:42] Art Bell:  
+And that common cause would be?
+
+[02:38:44] Caller 11:  
+Well, it would be like we our humanity itself would not be alone out there. We could like unite ourselves for the one common goal of reaching out into the stars. You know what I'm saying?
+
+[02:38:56] Art Bell:  
+Well, according to the Colonel, these are not necessarily our friends.
+
+[02:39:00] Caller 11:  
+Well, that's true, but it would that would unite us against one common enemy. Then, so I'm thinking if.
+
+[02:39:09] Art Bell:  
+Well, one reason we might not know about it is if our government is, as the colonel suggests, fully aware.
+
+[02:39:15] Caller 11:  
+Yeah.
+
+[02:39:15] Art Bell:  
+And they have no control. They still haven't figured out all of the technology.
+
+[02:39:19] Caller 11:  
+Yeah.
+
+[02:39:20] Art Bell:  
+And they can't control what flies in our skies, then they're not going to admit it's there, because they can't do a damn thing about it.
+
+[02:39:30] Caller 11:  
+Yeah. So I think then the government's going. I think that they're going at a wrong angle. I think that if they told us we'd all be much happier and more stable because we'd have a common foe to unite against. If you were talking about World War II, while all of us, all allies, went against a common foe, and for a while there, we're all united, even with Russia.
+
+[02:39:55] Art Bell:  
+How old are you?
+
+[02:39:55] Caller 11:  
+I am twenty years old.
+
+[02:39:57] Art Bell:  
+Twenty. So you really don't remember a lot of the Reagan administration, do you?
+
+[02:40:01] Caller 11:  
+No.
+
+[02:40:02] Art Bell:  
+There were many times when Ronald Reagan made reference to exactly what you're suggesting. He said, "If there are others, then we would unite as a world to fight them." Ronald Reagan said that again and again, at least four or five times during his presidency.
 
 [02:40:18] Caller 11:  
+Okay.
+
+[02:40:18] Art Bell:  
+Why would you think he'd say something like that?
+
+[02:40:21] Caller 11:  
 I really don't know. I guess to prepare to par- to par- excuse me, to prepare ourselves, or I'm not exactly sure why he would say that. But
 
-[02:40:29] Art Bell:  
+[02:40:32] Art Bell:  
 Well, maybe he knew something that he wanted us to think about.
 
-[02:40:32] Caller 11:  
+[02:40:35] Caller 11:  
 Oh, I think Mr. Reagan knew a lot more than he probably told us about a lot of things too.
 
-[02:40:37] Art Bell:  
+[02:40:40] Art Bell:  
 You bet. If any president knew, sir, I think probably President Reagan would have known. I want to read you something very quickly. This is from Tim Cannon, who is the president of the Art Bell chat clubs that are growing up all over the place. Art, the Art Bell chat clubs are going strong. I, however, am not. I've broken my jaw, and am now having complications from the injury. I've lost most of the feeling on the left side of my face, and will be visiting a specialist in oral surgery. But things have been taken care of by Dan Ketler, Rose North, and James Fagan, who are filling in for me till such time as I can return. They are working with each other and with me to make sure things are handled. The new chat club voicemail number is. Do you have your pencils, folks? Area code 303-571-9301. I'll give that again, and he signs it as always. Thanks for your time, Tim Cannon, Art Bell Chat Club president. So, Tim is down-not down for the count, but down. I'm so sorry to hear it, Tim. The Art Bell chat clubs, however, continue, and there is a new number. So, if you are wanting to form one or wanting to be in contact with headquarters, the number is area code 303-571-9301. One more time, because this is important. Area code 303-571-9301. By the way, my book, The Quickening, is now available in bookstores across America. Just about any bookstore you care to go in-I've got a list here-but but you should be able to go into any bookstore and say I'd like to get a copy of the Quickening by Art Bell and get it. I am Art Bell and this is CBC.
+
+[02:44:05] Art Bell:  
+Well, good morning, everybody. Great to be here. What a show, huh? I'm sure a lot of you are deep in thought about what you've heard and questioning a lot of what you think you know. You should be all right. From my network, I got a fax. Gee, they could have called me, but they faxed me. From Will at the network, Art from the network, we recorded a separate tape for David Oates, and will be sending it to him later today. So there you go, those of you who have asked for that. Then I would imagine, depending on David's workload, that we'll have him on the show this coming week with the results. Dear Art, good show. The transistor is not developed directly from the vacuum tube; it is a direct descendant from the relay. This is from the Bell Telephone Labs, trying to develop a non-mechanical replacement for rooms full of relays as switching equipment. Interest note is that the transistor was developed in the late forties, just after Roswell. And then my earlier faxer Barry, and he may be well correct about this. Says, dear Art, you must have seen the version of the alien autopsy they showed on Fox Network on TV. Yes, I did. On that version, the genitalia was smudged out. On the VCR tape version rented from any video store, it clearly shows female genitalia. Well, okay, fine, Barry. You may be correct, and you're right. That is what I saw. The Fox version. Ah, but even so, Barry, ah, if you compare the descriptions of the creature that the Colonel told us about tonight, and the other features that were apparent in the alien autopsy, there was no relationship whatsoever. None. A sort of a loose relationship in with regard to the concept of an EBE or something that was designed specifically for space travel. Otherwise, the physical descriptions did not match. Or this from Los Angeles Art, I'd put ten thousand dollars in an escrow account payable to the first person or persons that can prove Philip Corso is lying. I would go higher, but some people can get pretty creative if the funding is incorporated in the prize. On behalf of all those who want the truth, thanks for having the courage to let us hear it. Well, I must tell you, and I don't frequently make judgments myself about, you know, what I've heard from guests. It's not my way, but I believe that what we heard was the truth. That you can put a period, I guess. After that, I don't really have any more to say. I think what we heard was the truth. East of the Rockies, you're on the air.
+
+[02:47:25] Caller 12 (Vince):  
+Yeah, Art. It's Vince from Chicago.
+
+[02:47:27] Art Bell:  
+Hi, Vince.
+
+[02:47:28] Caller 12 (Vince):  
+Yeah, a pretty stunning program tonight. I'm not sure what quite to make of it all.
+
+[02:47:33] Art Bell:  
+I understand how you feel because it it to believe it. You've got to stop. You've got to start disbelieving so much else.
+
+[02:47:44] Caller 12 (Vince):  
+It kind of you got to question just about anything you believe nowadays. Seems. Yeah. The whole thing is very stunning. You know, Art. I was wondering if you've talked to Stan Deyo recently from Australia.
+
+[02:47:56] Art Bell:  
+You know, somebody asked me that yesterday. His website has not updated for a while. I have not heard from him. I put out a call yesterday and said, "Stan, call my international line."
+
+[02:48:06] Caller 12 (Vince):  
+You know, I'm starting to be a little worried about Stan because I know I spoke to you about a month ago, and I mentioned Stan's name that I had heard a report on the short wave that Stan a Standale from Australia, and I don't know if it's the same Standale, but he was saying some. This Standale was making some very alarming statements about things that were going on in Australia, and that might transpire in America soon. And I don't want to get too specific.
+
+[02:48:37] Art Bell:  
+Well, I haven't heard from him at all, so I can't comment.
+
+[02:48:41] Caller 12 (Vince):  
+Right, and what I'm saying, Art, is that I'm a little worried about Stan Deyo. Is he all right?
+
+[02:48:47] Art Bell:  
+I don't know. Again, I you know I now with your call I will say the same thing, Stan. If you're out there, you know my international number. You know how to get hold of me, Stan. So call now. Just in case you've forgotten the number, Stan. I know Stan listens in Australia, just about on a nightly basis. He was moving though. The international number is 800-893-0903. That's 800-893-0903. Call me, Stan, and let's get an update. What did this fellow mean? There is one thing that I want to do very quickly here. I want to wish Tim Cannon, who began the Art Bell Chat Clubs, well. And I guess I want to confirm that this number is the right one. So I'm going to dial it: 1-303-571-9301. Let's see if I can get this on the air. Let me try and get this on the air. Let's see. Think I can do it.
+
+[02:49:59] Dan (recording):  
+Welcome to the Art Bell Chat Club International. This is Dan in Denver. Apply to become a coordinator and start a chat club in your area. You may check our list of chat clubs at our website using a link from the first page of the Art Bell site. Use the search function and enter Chat Club. If you don't have Web TV or a computer, visit your local library and access www.artbell.com. Leave your email address at the end of this message, and we will send you all necessary information. Please speak slowly. If you do not have email access, we will mail you the information. Please speak slowly at the tone and give us your name and address. Out-of-town phone messages will be returned collect, as we are a volunteer organization. Our next meeting of the Denver Art Bell Chat Club will be July 26 at 5 p.m. at the Rising Phoenix, at 5368 Sheridan Boulevard.
+
+[02:51:08] Recorded voice:  
+You may start your message now.
+
+[02:51:10] Art Bell:  
+Well, there it is. That's what you get. And again, I want to wish Tim well. It sounds like he's kind of down and out for the moment-a broken jaw and complications. So get well, Tim. Thanks for all your work. And again, I support these chat clubs wholeheartedly. And the reason I support them is because they're not fan clubs, and I don't want fan clubs. So, in case anybody out there is contemplating one, please don't. I don't want a fan club. But these are organizations that get together people who listen to the program and frequently they have guests. People that have appeared on this program will go and talk to these clubs. So, they're information points. They're information gathering points, and I support that wholeheartedly. So, whether you want to form one or find out what's going on, the new Art Bell Chat Club number is area code 303-571-9301. And let's try and go to my international line. You're on the air. Hello.
+
+[02:52:20] Caller 13 (Tim):  
+Hi, Art.
+
+[02:52:21] Art Bell:  
+Hello there.
+
+[02:52:22] Caller 13 (Tim):  
+It's Tim from Calgary, Alberta.
+
+[02:52:24] Art Bell:  
+Welcome to the program.
+
+[02:52:26] Caller 13 (Tim):  
+How you doing?
+
+[02:52:27] Art Bell:  
+I'm doing.
+
+[02:52:30] Caller 13 (Tim):  
+Just a couple of things. I'd heard a caller last night who had made some comments about a flag burning incident in Vancouver.
+
+[02:52:37] Art Bell:  
+Yes,
+
+[02:52:38] Caller 13 (Tim):  
+I just wanted to clarify part of that. The gentleman who did burn the flag was an American citizen with—
+
+[02:52:45] Art Bell:  
+That's what—
+
+[02:52:45] Caller 13 (Tim):  
+holds a dual citizenship.
+
+[02:52:45] Art Bell:  
+That's what I've heard, and I've also heard that that he has apologized.
+
+[02:52:51] Caller 13 (Tim):  
+Yeah, he did. He issued a formal apology on Monday to both Canada for embarrassing us and to the United States for doing something to his own country like that. And so I just wanted to make sure that everybody understood that because Canadians do a better class in that, despite the issues we may have, the odd time.
+
+[02:53:10] Art Bell:  
+Right. Well, look, it's like good neighbors. Even in any neighborhood, occasionally there come disputes.
+
+[02:53:17] Caller 13 (Tim):  
+That's right.
+
+[02:53:18] Art Bell:  
+But we have, and forever will be, despite a lot of jokes I have about the Canadian invasion plan. We're always going to be very, very close friends.
+
+[02:53:27] Caller 13 (Tim):  
+And the other thing I wanted to mention too is the caller from Edmonton mentioned a couple of light sightings a month ago that were caught on tape.
+
+[02:53:36] Art Bell:  
+Yes, sir.
+
+[02:53:37] Caller 13 (Tim):  
+I have witnesses here in Calgary that did see that incident because it was seen all over the place. And I have an aunt who lives in a place where it's owned by a family that's Mayan related, and their son goes to Mexico every every year for two months, and they do a lot of sky watching with a powerful telescope. And they told her one day, you know, we see these things all the time, and she's very skeptical. And she said, "Well, next time you see it, doesn't matter what time of the day it is, just come and get me." And so it was a month ago. It was about 1:30 in the morning when it occurred. They pulled her outside, and they showed her a clear area of the sky, just where she could see a normal star constellation. And so she saw that, and then they flipped it over, and they said, "Watch the object." And she said, "What? What she described it as was a bright star." They got closer and closer and closer, and then it stopped and broke off into three sections. And I just asked her, "I said, what did you see?" And she said, "The objects were the top part was spinning opposite from the bottom piece, so it was like watching a top in the middle of sky.
+
+[02:54:52] Art Bell:  
+Well, lights in between. That's particularly interesting. There is a videotape, and thank you. As that other caller said, that videotape is on the way to me. When it gets here, be sure that I will get still photographs taken from it and get the video up for you in the form of some sort of motion file. You can be sure I will do that. East of the Rockies, you're on the air. Hello.
+
+[02:55:22] Caller 14:  
+Do you realize you could be harming the national security of the United States? Do you realize you could cause people their death?
+
+[02:55:35] Art Bell:  
+Well, I don't know whether you intended that for me or for the colonel. But what he said, though he was being flippant, obviously has some value for consideration. Yes, I realize that. Yes, I know what the stakes are, with regard to the kind of information we just received. Sure, I know. I think that if people were going to be killed over the information the colonel wrote in his book, that that would have occurred, or may still, as a result of the book. I don't think the broadcast is either going to add to or detract from that. It simply is making the information that is already available in book form available here, broadcasted. So, with regard to national security, I don't know. I like to think of myself as a seeker of truth, and faced with a a decision to broadcast this or not, it was not a hard decision to make. The decision to broadcast was clear. National security? I don't know. I'll think about that, but I think that it is several notches below the need for truth. First-time caller line, you're on the air.
+
+[02:57:19] Caller 15 (Jim):  
+All right.
+
+[02:57:20] Art Bell:  
+Yes.
+
+[02:57:20] Caller 15 (Jim):  
+This is Jim, southeast of Little Rock, Arkansas.
+
+[02:57:23] Art Bell:  
+Yes, sir. Welcome.
+
+[02:57:23] Caller 15 (Jim):  
+KARN.
+
+[02:57:24] Art Bell:  
+Yes, sir.
+
+[02:57:25] Caller 15 (Jim):  
+It's a very interesting show with the Colonel coming on.
+
+[02:57:29] Art Bell:  
+Yes.
+
+[02:57:29] Caller 15 (Jim):  
+And he raised a lot of things when he mentioned engines. It brought up something, and an acquaintance of mine just attended an air show in Mississippi, and they were told to the hour and minute that a B two bomber was going to be doing a flyover with the air show. They were told to the hour and minute that it would appear, and to the very minute he said it, there was something strange coming flying to say. He said he doesn't see yet how that thing flies. You know, it just astounded him, and he said it circled, it it did a low a low pass, did a right bank, turned around, came back, and did a low pass, and then it was gone.
+
+[02:58:13] Art Bell:  
+I've heard this.
+
+[02:58:14] Caller 15 (Jim):  
+He said it was no noise.
+
+[02:58:15] Art Bell:  
+Yeah, I've heard this from a number of people.
+
+[02:58:17] Caller 15 (Jim):  
+No noise,
+
+[02:58:18] Art Bell:  
+right?
+
+[02:58:19] Caller 15 (Jim):  
+And I was hoping I could get through in time to ask the colonel about this. You know, because you know, anytime if you've been around any military aircraft at all, let alone private aircraft,
+
+[02:58:32] Art Bell:  
+sure,
+
+[02:58:32] Caller 15 (Jim):  
+when they go into a bank and do turns,
+
+[02:58:35] Art Bell:  
+rattle your teeth.
+
+[02:58:36] Caller 15 (Jim):  
+You're going to hear it.
+
+[02:58:37] Art Bell:  
+Yeah.
+
+[02:58:38] Caller 15 (Jim):  
+Because they have to use some thrust.
+
+[02:58:41] Art Bell:  
+Well, they may be using some new sort of noise cancellation technology. Who knows?
+
+[02:58:47] Caller 15 (Jim):  
+Exactly. But I was hoping I would be able to get through to raise that, and I didn't catch how to get a hold of the Colonel's book.
+
+[02:58:55] Art Bell:  
+Any bookstore.
+
+[02:58:56] Caller 15 (Jim):  
+Any bookstore should carry it. got the title and the author
+
+[02:58:57] Art Bell:  
+Sure, sure. It's it. It's called The Day After Roswell.
+
+[02:59:02] Caller 15 (Jim):  
+Right.
+
+[02:59:02] Art Bell:  
+By Colonel Philip J. Corso.
+
+[02:59:05] Caller 15 (Jim):  
+And Doctor John Alexander is he the co-author?
+
+[02:59:08] Art Bell:  
+No, he is not.
+
+[02:59:08] Caller 15 (Jim):  
+Oh, okay. It's just going to be authors. Just going to be the Colonel himself.
+
+[02:59:11] Art Bell:  
+Right.
+
+[02:59:12] Caller 15 (Jim):  
+Art, I appreciate you and appreciate you bringing information to us. But it got me wide awake and I'm eating breakfast.
+
+[02:59:19] Art Bell:  
+All right, thank you very much. Now I understand that reaction. I mean, you can only end up after listening to that believing one of two things: either the colonel is exactly what he appears and sounds to be, which is what I believe, or that he is a liar. And I don't believe that. I simply flat don't believe that. I believe he's telling the truth, and when you when that settles in on you and you realize what it means, for our history, for what we believe about ourselves. And our current technology and where we're going and our future. And the fact that there are others, then yeah, you wake up, and you have a cup of coffee or eat breakfast or do something, but your mind goes for a while. Wildcard line, you're on the air. Hi.
+
+[03:00:21] Caller 16 (Richard):  
+Hello, Art. this Richard in Kelso, Washington. I was just. Well, first of all, it's a great program. for one, believe Colonel Corso, and I was wondering if anyone had called or faxed you about the guest that Laura Lee had on her program Saturday night.
+
+[03:00:40] Art Bell:  
+No.
+
+[03:00:41] Caller 16 (Richard):  
+Her name was Patty. I can't remember the last name. Was like McEwen or something, and she told a fascinating story about in 1962, her father sat her down with her five daughters and told her that he had he had been a doctor in the Navy, and he had been friends with the base commander at Roswell, and he was a urologist and he had treated this base commander and they'd become friends, and he said one day in 1947, this base commander said, "I got something to show you," and he took him out to a hangar and they opened a freezer, and here were two bodies of what he obviously recognized as aliens, and he described them as very small and frail and had large heads and big round dark eyes.
+
+[03:01:35] Art Bell:  
+Well, that sounds very much like what the the colonel just described. The only difference, though, is there are many witnesses surrounding Roswell that have said the kind of thing that you just heard. Nobody of the colonel's stature has ever come forward before, ever, and we know, and we have researched very carefully where the colonel has been, and he was, folks, just where he said he was.
+
+[03:03:19] Art Bell:  
+Art Bell. Once again, here I am. All right, Art. First of all, I've heard the Colonel on 20/20, and on your program now. I found that this evidence that he brings to the table is probably the most credible since Jesse Marcel's own account of the '47 craft. Although we are forced to take his word on most of what he says, there is one thing that sticks out in his story. If he were to make up a story like this, he could tell us incredible stories of things that would be impossible to imagine. But instead, he explains why we have a lot of the technical advances of everyday life. The most credible part of his witness, in my opinion, is the fact that he is in his eighties and led, as you have stated so properly, an honorable and heroic life. I myself am in my mid-thirties, grew up without a grandfather, and being raised in a rural environment in central Kansas, less than eighty miles from Fort Riley. I've made it a point in my life to get to know the elders in my community, and I'm sure you can attest that most of them are by far a cut above the rest of us when it comes to values, morality, just plain old honorable character. For most of them have lived hardships of war, depression, civil rights movements, many things, many other things that, because of their strength and integrity, to make this country what it is today, we have not had to endure these painful events. Bottom line: I have no problem taking his word on what he has told us. The only concern I have now is that I hope whoever has replaced him in his position of putting this technology to good use, will use the same wise and honorable judgments the colonel did. Shane in Kansas City. Fascinating show tonight, Art. Here's another one, as usual. I believe the lieutenant colonel. From about 1900 to 1960, we structured along with crystals and vacuum tubes, for communications. Then transistors came on scene. Then integrated circuits. Now artificial intelligence in computers. The quantum leap, in just 37 years, is phenomenal, and would seem to back up what the lieutenant colonel claims—that our own communication industries had outside assistance in these almost miraculous discoveries, inventions, and developments. That's Frank from Marysville. Maryville—is it Mary? I believe it's Maryville, California. East of the Rockies, you're on the air. Hi. Hello.
+
+[03:06:19] Caller 17:  
+Hello.
+
+[03:06:19] Art Bell:  
+Yes, turn your radio off, please.
+
+[03:06:21] Caller 17:  
+Yes, I did. Thank you. I'm sorry. That light scared me there. I've been dialing all night. I didn't think I'd get through.
+
+[03:06:27] Art Bell:  
+Well, here you are.
+
+[03:06:28] Caller 17:  
+I believe. I wish I could have gotten through earlier, but I believe I have a cooperation on the colonel's information.
+
+[03:06:38] Art Bell:  
+All right. It's
+
+[03:06:39] Caller 17:  
+rather a strange story, but my stepfather was an aircraft worker. Nothing special. He was a machinist.
+
+[03:06:47] Art Bell:  
+Right.
+
+[03:06:49] Caller 17:  
+But one of the things that he began doing before he retired, he was so good at his job that they set him up in a little shop off by himself, and he would do mockups or make models of things that engineers wanted back before computers and after World War II. And they would ask him to fabricate something, and then they would take what he made to fit into an aircraft And make the blueprints up from it. In other words, once they figured out it would work, then they would do the design work and put it onto the line.
+
+[03:07:30] Art Bell:  
+That makes sense.
+
+[03:07:32] Caller 17:  
+But he told me of a piece of technology that they were working on that, at the time, I found completely unbelievable. And it's unfortunate that he's passed on now. But I'm almost certain that if I ask a few questions of Colonel, that this would tie in. At the time, they were working on a surveillance aircraft, and they put some technology in there with that my stepfather told me would photograph something the day before. In other words, if an aircraft would fly over, the pictures would indicate what was going on in that area the day before the aircraft had flown over.
+
+[03:08:16] Art Bell:  
+Oh my!
+
+[03:08:17] Caller 17:  
+Okay, and you have to know this gentleman. He was a truck driver and soldier in World War One. Drove a truck. He told me many stories about his youth and fishing, and growing up with his father and grandfather, and stories about when he was in the army. And everything, absolutely everything, he ever told me was credible. I mean, I never suspected for one moment that this gentleman would exaggerate, let alone fabricate something.
+
+[03:08:49] Art Bell:  
+Well, that's exactly the way I feel about the colonel. know, when you listen to him, I mean, you just know, you know.
+
+[03:08:57] Caller 17:  
+But if you have him on again, it might be interesting to ask him if he had given to the North American Aircraft Corporation some information on infrared technology.
+
+[03:09:11] Art Bell:  
+Well, if that was true, then he should have called the book "The Day Before Roswell." I'll ask him when we have him on again. If we do,
+
+[03:09:19] Caller 17:  
+you know, it hit me during your program. I recalled that, and I'm pretty sure what he was trying to describe was some infrared photography that was actually the way he described it. It flew over a factory that was on a Sunday, and the photograph showed how many cars were in the parking lot the day before. they flew over a shed out in the desert and showed that a gentleman had been sitting in a rocking chair reading a newspaper the day before.
+
+[03:09:47] Art Bell:  
+Oh boy!
+
+[03:09:48] Caller 17:  
+And as the colonel was speaking, it hit me that probably what my stepfather had been talking about and didn't realize was an infrared technology was picking up these latent images.
+
+[03:09:58] Art Bell:  
+Sure.
+
+[03:10:00] Caller 17:  
+And I'm pretty sure that.
+
+[03:10:02] Art Bell:  
+All right. Listen. If I have him on again, I promise I will. I will ask for you. All right.
+
+[03:10:07] Caller 17:  
+Very good. Thank you.
+
+[03:10:08] Art Bell:  
+Thank you very much for the call. Entirely possible latent images. A lot of very interesting work being done quietly now with regard to objects and memory imprinted on objects, and it is being suggested that glass, crystal, and other substances actually may harbor memory of events that occurred around, near, or in their presence. We're talking about inanimate objects now. That they believe they may be able to draw voices or images from glass. I know it sounds totally whacked out, but believe me, they're working on it. West of the Rockies, you're on the air. Hello. Hello there.
+
+[03:11:00] Caller 18 (Rob):  
+Hello.
+
+[03:11:00] Art Bell:  
+Yes, turn your radio off, please.
+
+[03:11:04] Caller 18 (Rob):  
+How are you?
+
+[03:11:05] Art Bell:  
+Fine.
+
+[03:11:07] Caller 18 (Rob):  
+This is Rob from Nampa, Idaho. K-I-D, K-I-D-O country.
+
+[03:11:12] Art Bell:  
+Yes, sir. Welcome.
+
+[03:11:14] Caller 18 (Rob):  
+A little bit nervous here. I didn't hear all of the program tonight, but I have a friend that tapes it, so I'll get caught up on it.
+
+[03:11:22] Art Bell:  
+All right.
+
+[03:11:23] Caller 18 (Rob):  
+Off the subject a little bit. The A10 incident, the missing A10.
+
+[03:11:29] Art Bell:  
+Yes.
+
+[03:11:30] Caller 18 (Rob):  
+Ed Dames, I believe the remote view that is crashing somewhere quite far away from where it crashed. Have you ever had a chance to talk to him about that?
+
+[03:11:41] Art Bell:  
+About two days ago.
+
+[03:11:44] Caller 18 (Rob):  
+Well, I missed that one too. I guess you
+
+[03:11:46] Art Bell:  
+sure did. He said two things about the A10. He said the pilot was dead, and he said that he believed that it crashed in Arizona.
+
+[03:11:54] Caller 18 (Rob):  
+Yeah.
+
+[03:11:54] Art Bell:  
+But he also said that he was not all that sure about the location. If you recall.
+
+[03:12:01] Caller 18 (Rob):  
+Okay. And what about the gal in California whose brother was supposedly buried along a creek somewhere in Montana?
+
+[03:12:10] Art Bell:  
+Yes, I don't. There's been no resolution to that. That's in the hands of the police, sir, and I don't have any information yet. Okay.
+
+[03:12:18] Caller 18 (Rob):  
+All righty. Well, thank you.
+
+[03:12:20] Art Bell:  
+All right. Take care. East of the Rockies, you're on the air. Hello. Hello there. All righty. Well. No, we've got another radio on the line. Wildcard line, you're on the air. Hi.
+
+[03:12:31] Caller 19:  
+Art, fantastic show tonight.
+
+[03:12:33] Art Bell:  
+Thank you.
+
+[03:12:34] Caller 19:  
+One little thing that might connect with something that Colonel Corso said. Was do you remember anything about the microscopic spider that's laid out in the petroglyphs there in South America?
+
+[03:12:50] Art Bell:  
+No.
+
+[03:12:51] Caller 19:  
+Well, there's a spider down there, along with the monkey and the bird and some of the other things. But the spider is a microscopic spider, and the only reason they detected it was because of the organs, the sex organs that it had on its leg. But in relation to the spider web that he was saying that they could possibly clone.
+
+[03:13:14] Art Bell:  
+Yes.
+
+[03:13:15] Caller 19:  
+For this material,
+
+[03:13:16] Art Bell:  
+I think he was talking about cloning the spider to get
+
+[03:13:18] Caller 19:  
+right, right. But why? You know, these things are are only readily visible from the air.
+
+[03:13:28] Art Bell:  
+What what's readily visible from the air?
+
+[03:13:30] Caller 19:  
+Well, the petroglyphs down there. Oh,
+
+[03:13:32] Art Bell:  
+oh, I see, I see, I see, I see.
+
+[03:13:33] Caller 19:  
+So there would be kind of a correlation. You know, they've they've tried to relate that to a spaceport and numerous other things.
+
+[03:13:38] Art Bell:  
+Yes, I know.
+
+[03:13:40] Caller 19:  
+But that that kind of hit a little button. And the other thing that kind of fascinated me was the fact that the alien spacecraft, when the alien became part of the craft, if that did happen to fall into someone's hands, it would be very hard to operate that craft.
+
+[03:13:59] Art Bell:  
+Impossible.
+
+[03:14:00] Caller 19:  
+Right, right. So their protection for their technology.
+
+[03:14:03] Art Bell:  
+No, there. It's impossible not to listen to the colonel. and come away. Well, for me, come away believing him.
+
+[03:14:15] Caller 19:  
+Absolutely, a tremendous enlightening.
+
+[03:14:18] Art Bell:  
+I appreciate the call, sir. Thank you.
+
+[03:14:19] Caller 19:  
+Very good show. Thanks, Art. Bye.
+
+[03:14:21] Art Bell:  
+Take care. First-time caller line, you're on the air. Hi. Would have been. East of the Rockies, you're on the air. Good morning.
+
+[03:14:28] Caller 20:  
+Hey, Art. I'm from Pennsylvania.
+
+[03:14:31] Art Bell:  
+Okay.
+
+[03:14:32] Caller 20:  
+Hey, it's interesting. I just wanted to note a few things. One thing was when you talked about getting images and sounds from glass.
+
+[03:14:40] Art Bell:  
+Oh yes.
+
+[03:14:40] Caller 20:  
+Well, pottery that's been found, whole pots.
+
+[03:14:44] Art Bell:  
+Yes.
+
+[03:14:44] Caller 20:  
+From way back, we're talking several thousand years ago.
+
+[03:14:48] Art Bell:  
+I know.
+
+[03:14:48] Caller 20:  
+Actually recorded the the goings on in the room.
+
+[03:14:52] Art Bell:  
+That's what I'm hearing. They're they're working on that now.
+
+[03:14:56] Caller 20:  
+Yeah, that's that's that's been around for a little while, actually. What I wanted to say about the the alien thing is that everything he said tonight is I don't even think it's an issue. I mean, I think what he's the stuff he's saying is is a given.
+
+[03:15:15] Art Bell:  
+Yeah, I know that's how everybody's reacting. I just but how do we break this out? How do we?
+
+[03:15:21] Caller 20:  
+Well, I the one the difference the thing that goes beyond that is that there's this is all technology and a consortium of people and groups that have been very cohesive for about fifty hundred years, and their higher, the deeper inner sanctum of the intelligentsia of that group, will let things trickle down in strange ways. Well, but they'll but they'll take their secrets to the grave with them, which is why I think he is he as much as he knows and as much as he's seen and as much as he is accurate, I believe he is still not as close to the source as we might hope. And I do believe that these
+
+[03:16:13] Art Bell:  
+that's probably that's probably right. I'm sure he would say so himself.
+
+[03:16:16] Caller 20:  
+But these are not extraterrestrials.
+
+[03:16:18] Art Bell:  
+Many years have have gone under the river since know what he did.
+
+[03:16:23] Caller 20:  
+Yeah, well, I don't think these are extraterrestrials.
+
+[03:16:26] Art Bell:  
+Well,
+
+[03:16:27] Caller 20:  
+I do believe that they probably are engineered cybernetic type biological combinations.
+
+[03:16:35] Art Bell:  
+Well, then you would have to believe we had that technology in the mid-’40s.
+
+[03:16:39] Caller 20:  
+Well, okay, when was titanium discovered? Last century, right?
+
+[03:16:43] Art Bell:  
+I guess.
+
+[03:16:44] Caller 20:  
+Okay, and the technology it requires to fuse that to smelt that stuff is extreme pressure and extreme temperature, and certain gases you need to infuse into it so that it can it'll do what you want it to do as a metal.
+
+[03:16:57] Art Bell:  
+But today, sir, we today we
+
+[03:16:59] Caller 20:  
+don't. Yet we've had, but we had titanium technology.
+
+[03:17:01] Art Bell:  
+Wait, wait, wait! Stop, stop, slow. Forget titanium. We don't. We didn't have, and don't have now, the ability, as far as I know, to engineer biological entities.
+
+[03:17:13] Caller 20:  
+Well, we well we're getting awful close to it, and that's because some of that is being allowed to trickle down to us.
+
+[03:17:18] Art Bell:  
+Even if we're getting close, you're trying to suggest we had that in the 40s.
+
+[03:17:24] Caller 20:  
+It's already been done several thousand years ago.
+
+[03:17:28] Art Bell:  
+Well, all right. I appreciate the call, and I have no way of agreeing or disagreeing with you with regard to several thousand years ago. But what the colonel described was a ship with creatures, and I'm take some freedom here and call them creatures, biological entities that were engineered. Thousands of years ago, I don't know about that, but in the mid-’40s, I don't think so. West of the Rockies, you're on the air. Hello.
+
+[03:18:06] Caller 21:  
+Hey, Art Bell. This is Jet, 1190 KEX.
+
+[03:18:09] Art Bell:  
+Yes, sir.
+
+[03:18:10] Caller 21:  
+I just wouldn't believe everything the Colonel's saying there. I don't really believe a lot of the stuff. We've had that stuff for a lot of years. Everything from yesterday, from today, is from yesterday's technology. That's all I want to say.
+
+[03:18:24] Art Bell:  
+All right. Appreciate the call. East of the Rockies, you're on the air.
+
+[03:18:29] Caller 22:  
+Hello. I've noticed you were talking, or he was talking about that they were going to put military bases on the moon back in the ’50s.
+
+[03:18:38] Art Bell:  
+Got the plan on paper. They've got that. Yes.
+
+[03:18:42] Caller 22:  
+So I was wondering if he thought and the other man thought that in ’69 we actually went to the moon because there was a debate about whether we went
+
+[03:18:52] Art Bell:  
+to the moon. Yeah, NASA Moon, Moon America, that sort of thing. I don't know. He did not say that plan was executed. He said that there was a plan on paper to put a base on the moon. And in fact, John Dr. Alexander confirms that they've got that. That's not up for dispute. First time caller line, you're on the air. Hi. Hello there. Wildcard line, you're on the air. Good morning.
+
+[03:19:23] Caller 23:  
+Good morning, Art. I just wanted to give you one movie. You talked yesterday about the computer that came to life. If you should see the movie Colossus.
+
+[03:19:31] Art Bell:  
+Oh, I've seen it. I read the book too.
+
+[03:19:33] Caller 23:  
+Yeah, I thought that was a nice correlation to what they were talking about yesterday.
+
+[03:19:37] Art Bell:  
+Exactly. It was a precise correlation, actually.
+
+[03:19:41] Caller 23:  
+Because I only cut the tail end of the show and didn't get to hear the repeats. I didn't know if you had talked in that part or not.
+
+[03:19:46] Art Bell:  
+It's going to be really hard to pick what shows to repeat this weekend. Very difficult indeed. I
+
+[03:19:51] Caller 23:  
+bet it will be.
+
+[03:19:52] Art Bell:  
+All right. Thank you.
+
+[03:19:53] Caller 23:  
+You're welcome.
+
+[03:19:54] Art Bell:  
+Take care. West of the Rockies. You're on the air. Good morning.
+
+[03:19:58] Caller 24 (Richard):  
+Good morning, Art Bell. Richard from San Jose.
+
+[03:20:00] Art Bell:  
+Yes, sir.
+
+[03:20:01] Caller 24 (Richard):  
+How you doing tonight?
+
+[03:20:02] Art Bell:  
+I'm fine.
+
+[03:20:03] Caller 24 (Richard):  
+I love your show.
+
+[03:20:03] Art Bell:  
+Thank you.
+
+[03:20:04] Caller 24 (Richard):  
+I love all your shows, actually. Hey, I was wondering, did you get my picture that I sent you?
+
+[03:20:09] Art Bell:  
+Of
+
+[03:20:09] Caller 24 (Richard):  
+I sent you pictures of the Hubble and one of the San Jose astronaut.
+
+[03:20:15] Art Bell:  
+Ah,
+
+[03:20:15] Caller 24 (Richard):  
+and a birthday card
+
+[03:20:17] Art Bell:  
+by by mail. You mean
+
+[03:20:19] Caller 24 (Richard):  
+right? Yeah, a long time ago though. It's been about a month.
+
+[03:20:22] Art Bell:  
+I must have it.
+
+[03:20:23] Caller 24 (Richard):  
+Priority mail. Yeah. Anyway, want to say good morning to you and enjoy all your shows and
+
+[03:20:30] Art Bell:  
+Thank you. What what you're actually going to get to do is what we call the honors.
+
+[03:20:34] Caller 24 (Richard):  
+I get the honors tonight.
+
+[03:20:35] Art Bell:  
+You get the honors.
+
+[03:20:36] Caller 24 (Richard):  
+How about that?
+
+[03:20:36] Art Bell:  
+Do it.
+
+[03:20:37] Caller 24 (Richard):  
+Okay. Good night, America.
+
+[03:20:40] Art Bell:  
+Well, what about everybody else?
+
+[03:20:41] Caller 24 (Richard):  
+Good night, America, and everybody else.
+
+[03:20:44] Art Bell:  
+Okay. Good night. That's it for tonight. I've got a lot of thinking to do, as I'm sure you do. From the High Desert. Good night.

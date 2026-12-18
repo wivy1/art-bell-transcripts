@@ -1,7 +1,7 @@
 **Program:** Coast to Coast AM  
 **Date:** 1996-04-16  
 **Host:** Art Bell  
-**Topics:** Open Lines, Bigfoot, Bizarre Stories  
+**Topics:** Open Lines, Bigfoot, Bizarre Stories
 
 [00:00:26] Art Bell:  
 From the high desert in the Great American Southwest, I bid you all good evening, good morning, as the case may be across all these time zones, just flashing across from the Hawaiian and Tahitian islands in the west, east to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, worldwide on the internet, and soon short wave. This is coast to coast AM. I bid you good day. We can go just about anywhere you want to go tonight. Ebola, the subject last night. Officials in southern Texas near Alice held a quickly assembled news conference at about 8:30 a.m. Pacific time to tell all of us there's nothing to fear from the Ebola outbreak in the quarantine facility there. The official word: humans can't catch it. Now they add to that we're not 100% sure, and we're watching very carefully. Eight of 35 workers who were exposed, they found three more infected monkeys today, and they're now saying they may have to kill all of them. And they're considering a new law that would ban imports of any monkeys from the Philippines. So they got out front on this one quickly and said, "No sweat, this is not the human form this time." Now there are two things to consider about this: one, that they are correct in all likelihood, and it is not the human form, but it keeps coming back again and again and again. And one of these days, it is going to be, as you may have seen in that 60 Minutes piece, he said there was just this little tiny difference in the DNA molecule, or in this virus, one little tiny difference that made human beings not be affected by it. And the other, of course, is whether you believe them. In other words, under any circumstances, they would try to control it. And I think under no circumstances would they tell us. I know that's cynical, sounds cynical, but I just don't believe they would tell us. And most of the audience last night seemed to agree with that. So, hopefully, it is an accurate statement, hopefully, and hopefully we're being told the truth. I don't know. I guess I'm getting cynical, huh? Ted Kaczynski's cabin in Montana, according to the FBI, is and it was a small cabin, but just packed with evidence. Try six hundred pieces of evidence, things that the FBI sources tell NBC and others. time, Mr. Kaczynski, to the eighteen years of death and terror known as the Unabomber. The press is. I'm rather astounded at the way a lot of the press Has been covering this. I saw a talk show. I think it was on CNN, one of the talkbacks or something. Asking is Ted Kaczynski a Robin Hood? What? A Robin Hood? Can you see any aspect of this, what he did over all these years, that you would describe as heroic? Why is the American public so fascinated by this case? I mean, there has been program after program after program. The only defense mustered up so far. I saw Jerry Spence again going at it for Mr. Kaczynski. Would seem to be what Jerry Spence argues is a lethal legal blitz, in other words, an intentional campaign to leak evidence to the press against Kaczynski to indict him, in effect, in the press. That, of course, has been occurring, and there have been a lot of leaks. So it's kind of strange. From a fellow named Mike, Art. My name is Mike, and I'll eliminate the last name. And I listen to your show on 960 KZIM in Cape Girardeau, Missouri. That's Rush's home. My idea is doing a show about people's greatest fears. You could have the standard open line, but one of the topics could be people's fears. I'd love to hear of some of the fears people have, and see if I could draw any parallels to my own. In other words, for me, a fear of spiders. Anybody have a particular fear? Your greatest fear? What is your greatest fear? A dear art on last night's show. That wonderful lady from Alberta, Canada, almost reduced me to tears. Never have I heard a more beautiful word picture of the American patriot. Her language, her tones, her assessment of the typical American's attitude toward his or her country absolutely were correct. But she was dead wrong in her repraisal of the Canadian patriot during World War II, I served in the finest military organization in the world, the Royal Canadian Air Force. As an American in the RCAF, I can attest to Canadian courage and love of country. They may not be as vocal about it, or that would be a butted. But their record in World War One. Oh well, listen, you don't even have to go into this. I'll skip the rest of it. There's no question about the courage displayed by Canadians. I think it was more a discussion of temperament, the differences in temperament between Canadians and Americans. Americans are simply more vocally passionate about everything. Frankly, we love to fight. By the way, we need to begin talking about this a little bit. April 19th, three years ago, Waco. One year ago, Oklahoma City. April 19th, folks, is Friday. The government installing metal detectors, more security cameras, bomb detection, at all kinds of federal buildings. And I've got a tip for anybody: if you're planning a trip, Friday would be a good day not to visit a federal building. It's just common sense. Friday be a good day not to go and go down to the Social Security counter, unemployment, or go report something to the FBI or whatever. How many of you expect a spot of trouble on the 19th? Just ask you straight out. Terrorists, like so many others, observe anniversaries, and this is one that seems to suddenly be observed. I imagine something will occur. I'm not sure what it is. Have no way of knowing. Hope it doesn't, but I, I think, frankly, I do expect something. An attempt is going to be made. You might want to make note of this to launch a Delta II launch vehicle on Friday, that's right, April 19th at 5:27 in the morning Pacific time. So if you're on the West Coast, don't miss this. The payload will be a ballistic missile defense organization's MSX satellite, whatever that is. If this launch occurs on time and the weather is clear, this ought to be a spectacular sight. The sky will be dark, but the missile will be illuminated by sunlight when it gets to the upper atmosphere. The missile will be launched on a north-south trajectory. So if you have an opportunity, that really should be something at that particular time of the morning, and I'm sure without that information, we would have a rash of UFO sightings on Friday. Now, sticking for a moment with space, did anybody see it? New images from space, courtesy of the Hubble, and they are of something called the Helix Nebula, from the constellation Aquarius. And they are amazing, amazing. Thousands of knots of gas, kind of nubules, nubules of gas, are racing away from what appears to be a dead and dying star, like comets. All of these, almost look like, from of course, this distance, they look like sperm. They literally look like sperm tadpoles. But what are they really? We don't know. They look like comets, or if you can imagine that, sort of a fiery tadpole. But to give you some concept of the scale of these thousands of little space sperm, for lack of a better word, phrase, each one of these is at least twice the size of our entire solar system. Now, I want you to think about that a little bit. Each one, twice the size of our entire solar system. And when you look at things on this scale, you've really got to wonder how creation could be limited to this little globe, this little tiny speck in the larger scheme of things. And we are that, aren't we? Just a tiny speck, one of these little space sperms. Sorry, that's how I think of them when I look at them. Is twice the size of our entire solar system. And when you begin to imagine things and know the scale, it's just impossible to me that the process of creation would be limited to this planet. I know that collides with a lot of belief systems out there, but that's my thought or my thinking when I see something like that. Now, completely turning the corner, somebody sent me this, and I think you'll enjoy it. The top 10 signs that you're about to get fired. 10. The collection envelope going around the office for a wife and kids has your name on This is there's a lot of job insecurity in the U.S. So this will no doubt help. Nine coworkers suddenly asking to try out your chair. Eight paycheck seems to be signed in pencil. Seven your boss asks you not including today. How long have you worked here? Six birthday gift from gang in office. Resume preparation kit. Five elevator guy says yeah sure when you say see you tomorrow. Office picture of wife and family replaced by Brady Bunch publicity still. Three, you're no longer allowed to join in reindeer games. Two, you work for Apple. And one, the number one reason, you know, you're about to get fired. Your boss is standing over you right now, saying, "Go ahead, smart guy, finish that top ten list." I wonder if that's how he wound it up. There, there is an interesting court martial going on, and I've got news here reported by the Honolulu Star, but it ran on NBC and a lot of others have run it as well. It involve involves two Marines, who are refusing to yield up DNA samples. Now, all of the military services are requiring people to give DNA, ostensibly to be able to identify their remains. It is the modern-day dog tag. Right now, we can diagnose certain illnesses, Alzheimer's and such, by DNA. Soon, heart trouble, cancer, all kinds of things will be able to be forecast just by looking at your DNA. Soon, they say, or eventually, they will be able to tell if you're likely to be an aggressive or violent person. They're going to be able to tell a very great deal about you. Now, maybe they won't. Maybe they won't look into these things. But you and I both know they will. So, a couple of GIs have refused to give DNA. They say they don't know who those records ultimately will be shared with. The implications are gigantic. In other words, insurance companies. Who's going to insure you if some little hunk of DNA says you're going to get cancer? The answer is obvious, and these things have already begun to occur. One lady could not get insured, I think, because of a genetic tendency toward Hodgkin's disease. Now the GIs are being court-martialed for refusing to obey a lawful order, and I imagine they're probably going to swing on that one. I mean, you get ordered to do something in the military, you had better do it. But for us out here, the larger question: Would you give up a sample of your DNA to go into somebody's master file? mean, who knows what they'll be able to tell eventually from that DNA? If they found a tendency to violence, then obviously they are going to keep a master computer file of those with that genetic propensity. In other words, your name could end up on somebody's better watch them carefully list. And these are pretty tense times, aren't they? So, how do you feel about the coming DNA revolution? I'm curious. So there you go. Listen, anything you want to talk about. As an update, the fellow with the Bigfoot has not yet come back to me. There is, of course, a great probability that he only listens on Sunday, so we'll try then. We'll see. In the meantime, the fellow who sent me the fax about Bigfoot, if you're out there, get back to me, and we will proceed. Otherwise, I will presume, if not hearing from him tonight, that he only gets to listen on Sunday, and we will do it then. See what happens. All right. Having said all that, we'll be right back.
@@ -220,10 +220,7 @@ Well, I've done a number of interviews on it. A lot of them with the precise tec
 Where could I get more information about that?
 
 [00:27:08] Art Bell:  
-Well, I would say order the Al Bielek program that we did. Yes, Al Bielek was part of the Philadelphia experiment.
-
-[00:27:19] Art Bell:  
-That's what I would say.
+Well, I would say order the Al Bielek program that we did. Yes, Al Bielek was part of the Philadelphia experiment. That's what I would say.
 
 [00:27:21] Caller 3:  
 Okay. And do you have any information on what happened to that tether thing we sent up in space?
@@ -313,10 +310,7 @@ I
 Was thinking the following: if they can determine, for example, a predisposition to aggressive tendencies and violence, out here in the civilian world, that would be considered a negative. But in the military, why you might find people with a predisposition to being violent would be promoted faster than others.
 
 [00:29:52] Caller 5:  
-Yeah.
-
-[00:29:54] Caller 5:  
-Hey, I had another question about something. All right. The other night, I think you mentioned something about a girl sent you a fax in regards to that comet hitting one of Mars's moons.
+Yeah. Hey, I had another question about something. All right. The other night, I think you mentioned something about a girl sent you a fax in regards to that comet hitting one of Mars's moons.
 
 [00:30:06] Art Bell:  
 Phobos, yes.
@@ -1304,10 +1298,7 @@ Yeah, I did.
 Good. I'm glad.
 
 [01:18:57] Caller 18:  
-Oh.
-
-[01:19:00] Caller 18:  
-It's the new. It's the new Mother Nature. She's taken over.
+Oh. It's the new. It's the new Mother Nature. She's taken over.
 
 [01:19:04] Art Bell:  
 What's the new Mother Nature?
@@ -1318,7 +1309,7 @@ The one that's going to get us all.
 [01:19:08] Art Bell:  
 Going to get us all? Yeah. Doomsday.
 
-[01:19:13] Caller 18:  
+[01:19:11] Caller 18:  
 We've got a long time for that.
 
 [01:19:14] Art Bell:  
@@ -1548,1228 +1539,1854 @@ No, I didn't get a chance to hear.
 [01:34:58] Art Bell:  
 Yeah, that's really a shame. All right. Well, what we may do is we'll pull that we'll pull that half hour in the morning after the program, and prep it and perhaps repeat it for you tomorrow night. somewhere in this hour, so I can be sure that everybody has heard it. I think that what you heard was a significant occurrence. That's my take on it. And if I were a betting man, and I wouldn't-I don't think I would put money on this one way or the other. But if I did, I would bet it was a real thing, and I would bet this man could lead us to those graves. That's what I think. You know, that's just-it's just a-a feeling. I mean, I listened to his story, and I-I thought I was impressed by it. I thought it was real. As I thought the fax was real, I think the rendition we got on the air was added to my impression that what we're hearing is real. West of the Rockies, you're on the air. Hello, hello there. I guess we missed him. First time caller line. You're on the air. Hello.
 
-[01:36:10] Caller 24 (Herb):  
-Yeah, this is Herb from Nelchina, Alaska.
+[01:36:03] Art Bell:  
+Good evening, everybody. Good morning. Well, maybe the final act on this story is unfolding. I've got a final communication here from Bugs. I guess after he came on the air, he stayed up all night, and I can't say that I blame him. I know this is from him because of certain things on the fax that I recognize and I know for sure. Having said that, let me read it to you: “Art, after having listened to the rest of your program tonight, I've decided that I will not reveal where they're buried. However, if you wish to come out here, I will take and show you where we shot them, where they're buried. I'm afraid that I'm going to go to jail. I can't take that chance. Please do not replay the interview tomorrow night. I should have never sent you the first fax. Please, I'm scared. Thanks, Bugs.” That's it. I'm not surprised, frankly. I'm not surprised. With regard to replay of the interview, I'm not sure that makes any difference at this point. So I'll consider that, Bugs. That's already aired. It's, you know, public domain at this point. And whether you go ahead with anything further or not, that part of it’s public domain, and I doubt that the replay of it would have any impact on you if you decide to go no further with this. If you don't, frankly, I do understand. Having sat here and listened to myself, I hate to say it, but I guess I understand. Here's a fax that came in right behind it from Las Vegas. “Art, I hope you receive this fax before your broadcast is over this evening. My name is Mike, and I live in Las Vegas. The question my partner and I on patrol ask is this: We both believe that the Bigfoot story is True, and with this probably does the government. The government listens to you nightly for just something like this to happen. The caller Bugs gave too much information about himself, and I'd bet my paycheck that as he spoke, and while I'm typing this, the government people are zeroing in on him. Once found, we will never know the truth about his story. Do you agree or disagree?” Mike in Sin City. Well, I'll tell you what, Mike. I think the story is real. A. I think you're probably right. I don't know whether it'll go any farther than this. I made promises which I will keep. regard to the playback, I will think about it between now and tomorrow night. That's all I can say. I'll think about it. His reaction in this last fax, I do understand. It would scare me too. So, Bugs, you think about it, and I will too. First-time caller line, you're on the air. Hello.
 
-[01:36:13] Art Bell:  
-Boy, all of a sudden Alaska is in here, hot and heavy. Yes, sir.
+[01:39:26] Caller 24:  
+Yeah. Hey, Art.
 
-[01:36:16] Caller 24 (Herb):  
-Well, you know, I've been listening to this thing on Bigfoot all night, and it's really intriguing. And I'm a retired big game hunting guide, and lived in Alaska a long time. And I find a few things wrong with with Bugs' story as he as he as you related it over the the air tonight, but I think that the passage of time, you know, a hassling over these different bullet weights and everything. Well, I
-
-[01:36:52] Art Bell:  
-Thought that was
-
-[01:36:54] Caller 24 (Herb):  
-You know anybody in twenty years can can get turned around on that, especially if they're not real experts at reloading and things that. My only question with the whole deal is that, you know, over the past thirty years or so thirty thirty five years, there's been a number of sightings and a lot of publicity on these Bigfoot and Abominable Snowman and all this other thing. I think that it's ironic that the fact that Bugs went into details about the calibers and everything, he didn't mention The smell or the stench of these animals, and that's the only question I have in the old in the whole thing. Because one, I do believe there are such critters, whatever they may be, in existence. Because there's just been too many sightings, and yeah, there's something to it, obvious, sure. But the key to the thing, and I and I just heard where Bugs re-faxed him; he's withdrawing.
-
-[01:37:56] Art Bell:  
-I don't blame him.
-
-[01:37:57] Caller 24 (Herb):  
-Well, you know, here's the deal. Not not entirely.
-
-[01:38:01] Art Bell:  
-I mean, he offered me the opportunity to go out there if I wanted to.
-
-[01:38:05] Caller 24 (Herb):  
-Yeah, but see, that's not going to get the job done. This if this actually happened, and and I have reason to believe that maybe it did.
-
-[01:38:13] Art Bell:  
-Yeah,
-
-[01:38:14] Caller 24 (Herb):  
-This would be such a contribution to the scientific community.
-
-[01:38:19] Art Bell:  
-If yeah, but if it turns out that way, see, if you put yourself in his shoes, a lot of things could happen. They could dig up the remains of this thing. They could run genetic tests,
-
-[01:38:30] Caller 24 (Herb):  
-Sure,
-
-[01:38:30] Art Bell:  
-And maybe they couldn't discern between a human and whatever this was. And if that was the case, he could end up getting charged.
-
-[01:38:38] Caller 24 (Herb):  
-Well, the thing of it is, you know, there's been some folks this evening that said that well, it was unethical to hunt at night. Well, predator hunting at night under light is legal in a lot of states. It's an accepted method of hunting predators, but and you know he he indicated that when they hit it with the light, you know, it stood up.
-
-[01:39:02] Art Bell:  
-Yep.
-
-[01:39:02] Caller 24 (Herb):  
-Well, all the years that our family and myself we've guided, you know, at night, even with a half a million candle power, a critter like that stand up. And you notice I use the term critter could look an awful lot like a bear.
-
-[01:39:19] Art Bell:  
-Yep.
-
-[01:39:20] Caller 24 (Herb):  
-And maybe that's why they had a three hundred Weatherby there. You know what I mean? Now.
-
-[01:39:24] Art Bell:  
-Yeah, I mean everybody's tearing this whole thing apart in minutia.
-
-[01:39:29] Caller 24 (Herb):  
-Right.
-
-[01:39:30] Art Bell:  
-To me, it's not. I
-
-[01:39:31] Caller 24 (Herb):  
-Think he has a defense, and I think that one that as as legal counsel enters into this thing or legal advice, I think one of the salient points that should be considered is that one if if he is afforded, him and his two buddies are afforded immunity, and I think that this is possible because one, I don't think it would be offered.
-
-[01:39:58] Art Bell:  
-I I appreciate your call, sir, but look, if a charge could be leveled like manslaughter, a lesser charge than murder, I'm sure it would be. But it could be there could be a manslaughter charge. Easily, they would not with a possible crime. What the hell did the police know? For all they know, he cooked up this story to cover what was a murder. The police are going to be open to all possibilities, and they're not going to offer that kind of immunity-not for that kind of crime. They're just not going to do it. So, frankly, I understand this fear, and I'm not surprised by it. In fact, if anything, it adds more weight to the whole thing, as far as I'm concerned. I'd be afraid too. Plus, you got to remember that he's out there on his own, and I can tell you that before he went on the air, he said, "I don't want to go on the air. I want-I want to be able to contact the other two guys." So that too makes sense. So he's probably afraid he's too far out on a limb, and he is pretty far out on a limb. Frankly, I believe the story.
-
-[01:42:42] Art Bell:  
-East of the Rockies, you're on the air.
-
-[01:42:45] Caller 25 (Tillman):  
-Yeah, I had a question about. This is Tillman in Nashville, by the way.
-
-[01:42:49] Art Bell:  
-Yes, sir.
-
-[01:42:50] Caller 25 (Tillman):  
-I believe the guy's story about about the bigfoot.
-
-[01:42:54] Art Bell:  
-I did too.
-
-[01:42:55] Caller 25 (Tillman):  
-But wouldn't the bodies have decayed by now? It was like
-
-[01:42:58] Art Bell:  
-Yes, yes, of course they would have. but decayed beyond identification? No. I mean, you can probably exhum since it was buried and wasn't there for scavengers. You could probably exhum and do genetic testing and other type of testing.
-
-[01:43:17] Caller 25 (Tillman):  
-So, so you think they could find some of the remains?
-
-[01:43:20] Art Bell:  
-Sure.
-
-[01:43:22] Caller 25 (Tillman):  
-Okay, and not to get off the subject. Well, I guess it would be beyond any subject you want. the guy that wanted to know people's fears.
-
-[01:43:31] Art Bell:  
-Yes,
-
-[01:43:32] Caller 25 (Tillman):  
-I I work for the post office, and I and I have a big fear
-
-[01:43:37] Art Bell:  
-That you you sir are people's fears.
-
-[01:43:39] Caller 25 (Tillman):  
-Well, I have fear of some of the people I work with.
-
-[01:43:43] Art Bell:  
-Yeah, that's what I meant. All right, thank you very much, a postal employee. Did any of you see Naked Gun thirty three and a third? What a dumb movie! But the beginning of that movie was a riot. It was an absolute riot with babies bouncing down the the stairs and in in baby carriages. This wave after wave of evil people with bombs strapped on from the Middle East. postal employees with machine guns. It was a riot. The scenes in the beginning of that movie were a riot. West of the Rockies, you're on the air. Hello.
-
-[01:44:25] Caller 26 (Ron):  
-Hi, Art.
-
-[01:44:26] Art Bell:  
+[01:39:27] Art Bell:  
 Hello.
 
-[01:44:26] Caller 26 (Ron):  
-This is Ron.
+[01:39:29] Caller 24:  
+Yeah. Hey. I'm calling that Sasquatch thing.
 
-[01:44:27] Art Bell:  
-Okay, turn your radio off, Ron.
+[01:39:32] Art Bell:  
+Yeah. Where are you?
 
-[01:44:29] Caller 26 (Ron):  
-It's right right right now. I am.
+[01:39:33] Caller 24:  
+Wasilla, Alaska.
 
-[01:44:30] Art Bell:  
-Yes, that's good. Get get the radio off, or we'll have to leave the line.
+[01:39:34] Art Bell:  
+Okay.
 
-[01:44:34] Caller 26 (Ron):  
-It's off now.
+[01:39:36] Caller 24:  
+And I've seen that thing three times or more in my life.
 
-[01:44:34] Art Bell:  
-That's good.
+[01:39:42] Art Bell:  
+Well, you're in good company. A lot of people have seen it. We've had a million calls.
 
-[01:44:35] Caller 26 (Ron):  
-Okay, calling about the gentleman. They called in about the Bigfoot.
+[01:39:46] Caller 24:  
+Yeah. Okay. I don't know. I just called because I believe that that thing that that guy shot was real. Yeah,
 
-[01:44:39] Art Bell:  
-Yes.
+[01:39:54] Art Bell:  
+I do too. I don't. I don't. I don't blame him. I understand his reaction now. You know, he went on the air for thirty minutes. He was very. I had to talk to him very hard and talk him into going on the air, and I did, and now he's regretting it. And had he you know sat up and listened to the show, which is logical, he would do. He probably wasn't able to get sleep. I can understand. He's getting cold feet here.
 
-[01:44:40] Caller 26 (Ron):  
-First of all, I want to say that I totally believe that these things could be possible. The problem with his story is, if I may, is that, but going from the end forward, he described this thicket as 150 feet by 50 feet. Did he not?
+[01:40:19] Caller 24:  
+Yeah. I've got tempted to shoot that thing a couple times, but I mean, I'd get in trouble up here, you know. Get in trouble for anything for shooting a moose off. You know, you just shoot a moose, you get in a little trouble. So he never hurt me, so I just left it alone.
 
-[01:44:58] Art Bell:  
-Well, he said he was fifty feet into it, and that it was only what four or five feet tall, something like that.
+[01:40:38] Art Bell:  
+All right, thank you very much. Yeah, I mean, I thoroughly understand the reaction, and I've just I've got to sit down now and think about this whole thing. I think that well, my promises to him with regard to his anonymity, have to be kept. I'm not sure about the replay.
 
-[01:45:05] Caller 26 (Ron):  
-Well, I think he described the side in it being about 150 feet long, 50 feet.
+[01:41:13] Art Bell:  
+West of the Rockies, you're on the air.
 
-[01:45:10] Art Bell:  
-In totality, yes, but he he only went 50 feet in.
+[01:41:16] Caller 25:  
+Yeah, hi, Art.
 
-[01:45:14] Caller 26 (Ron):  
-Okay, well, he must have been crawling in.
+[01:41:16] Art Bell:  
+Hello.
 
-[01:45:16] Art Bell:  
-That's what he said. Yeah.
+[01:41:17] Caller 25:  
+Calling from California here.
 
-[01:45:17] Caller 26 (Ron):  
-Okay, from but not crosswise, see, vertically, the long ways, because otherwise he'd be out the other side. Now, one thing that hunters would do.
-
-[01:45:24] Art Bell:  
-No, no, no, no. You wouldn't be out the other side of something 150 feet long if you were 50 feet in.
-
-[01:45:30] Caller 26 (Ron):  
-No, but it was 150 feet long, 50 feet wide. What am I incorrect in what I heard?
-
-[01:45:36] Art Bell:  
-Well, look, he went in. We're going to have to play the thing again tomorrow night. Oh,
-
-[01:45:42] Caller 26 (Ron):  
-Okay. Well, this just just just quickly though, if he. basically, when you're doing this, and I understand why he was, and I have nothing against it. I mean, well, I do morally about hunting at night and so forth. But logically, it seems like they would have walked together around the perimeter of this to check it out. I mean, it only would make sense. That would be my first instinct. Is let's all walk together in a group, obviously very close together, so in case anything happened, all the fire would go the same direction. Okay, that's one thing. The second thing is is when backing up in the beginning of the story, is when he's when they sight this thing. It seems logical that this animal being of that nature to hear a motor and and the headlights coming when it's dark, Art. You can see headlights miles away out there.
-
-[01:46:31] Art Bell:  
-Well, he said he had a. They had a very very bright light. They were doing professional hunting.
-
-[01:46:35] Caller 26 (Ron):  
-Oh no! But they they hit that when they when they spotted with the headlights.
-
-[01:46:39] Art Bell:  
-Well, they spotted it with that big particular bright light they had, is what he said.
-
-[01:46:44] Caller 26 (Ron):  
-Right.
-
-[01:46:45] Art Bell:  
-And and that is the way a lot of people have hunted for a long time.
-
-[01:46:49] Caller 26 (Ron):  
-No, no, I understand. Proper, but yeah. But anyway, those are my two main concerns. I mean, that far away, of course, you know, and then having the time. And one thing he did say that lent to to his to give it the positive side was he said once they he said they spotted it in the scope. Yes. It was not a doubt. He knew what it was. You remember that part?
-
-[01:47:11] Art Bell:  
-Well, or at least that it didn't appear human. Now that was that was my question. If you have something standing on two feet, which he said it wasn't, it was down on all fours or crouched, he said.
-
-[01:47:20] Caller 26 (Ron):  
-Correct.
-
-[01:47:21] Art Bell:  
-And then it came up.
-
-[01:47:22] Caller 26 (Ron):  
-Right.
-
-[01:47:23] Art Bell:  
-And it was the whole thing was hairy. Now, and not dressed. I mean, that is not, to a hunter, a human.
-
-[01:47:30] Caller 26 (Ron):  
-No, that's I agree. But but at that point, see, I mean, I'm just talking about things going really fast when this happens here. You put this, you see this thing crouch, and obviously you see when you're doing that. Usually the eyes give away the animal first thing. That's what's going to reflect. Okay, they see that they put the light on it, they bring the they bring the the rifles right up to scope, and probably at that very instant the animal stands up in the scope so they can see it see through the scope, and that's when he said that he had no doubt of what it was.
-
-[01:48:02] Art Bell:  
-Tell me something.
-
-[01:48:03] Caller 26 (Ron):  
-Yes.
-
-[01:48:03] Art Bell:  
-What would you advise him to do now-to come forward, or to let sleeping Yeti lay, as it were?
-
-[01:48:10] Caller 26 (Ron):  
-Well, first of all, I'm on the sixty forty other side, and I don't believe it.
-
-[01:48:16] Art Bell:  
-Yeah, but that wasn't the question.
-
-[01:48:19] Caller 26 (Ron):  
-I can't advise somebody else on what to do. All I can say is what I would do.
-
-[01:48:26] Art Bell:  
-What would you do?
-
-[01:48:28] Caller 26 (Ron):  
-I-I would have to-to walk somebody right to it. Forget the pictures. Let's go do it. Let's go find them. Of course, you know, get your get yourself covered first legally.
-
-[01:48:41] Art Bell:  
-All right. I don't know how you do that. I-I don't know how you cover yourself legally. And I understand his reluctance. No, I would say don't forget the pictures. The pictures are of the creatures as they were when they were shot. So I wouldn't say forget the pictures. I would say that would be a good place to begin. Frankly, very good place to begin.
-
-[01:50:09] Art Bell:  
-Well, all right. The reaction continues to pour in, and guess what? I've got one more communication here from Bugs. and here it is. We knew what we were shooting at using two five hundred thousand candlepower quartz spotlights. Excuse me, quartz spotlights. We always knew what we were shooting at. These spotlights would light up the area for three hundred yards to see with. We used Weaver nine to fifteen by fifty power scopes. If we could not identify what we were looking at, we would not shoot. There were a lot of cattle in this part of the country, and you sure didn't want to shoot a cow. We were sportsmen in the true sense. We lost a lot of money by not shooting. The weapons we were using were were a Remington 700 BDL 243 caliber 125 grain bullet, a Weatherby 300 Magnum 280 grain bullet, the pistol I used was a Ruger 44 Magnum Blackhawk 240 grain bullet. The reason we hunted was that coyotes were bringing from fifty to a hundred dollars each, bobcats seven hundred and fifty dollars or more on good nights. You could make four or five hundred dollars, and I can't read you the rest of this. So there you are for whatever it's worth, and I of course have a flood of faxes here. Now what I intend to do is take the the half hour that we we had and replay it tomorrow night, probably in this hour, so I can be sure that everybody by then has heard it. I'm just getting flooded with faxes. The Bigfoot story, the tone of it, Art. I've hunted a lot. I've been around a lot of good old boys like this guy and his buddies. I know a lot about firearms. Everything he said sounded right on. The whole tone of his story sounded authentic, and I tend to believe it. It rings sincere. I sure hope he and his buddies agree to reveal the photos and the location of the graves. His description of the eyes reflecting light tends to make me think these things are more animal than human. Human eyes don't reflect light. They sound like the giants who roamed Earth, described in the Old Testament of the Bible. Could they behold over us? Or this? No doubt, the bug's account was real. To listen to him speak about how, after the incident, he gave up weapons, was a very telling modulation in his voice during this time. When you get the tape of it, listen closely. It was certain to me that he feels deeply about the experience and is wanting absolution before his own death. Mark in Honolulu. About bugs and the Bigfoot, another one from Riverside. By the way, hunting deer at night with a light is called jack lighting, and to my knowledge, has been illegal in the states for quite some time. Yes, I believe that's true. So the moral questions aside, the legal questions looming. I personally judge it to be a real story, and I don't know exactly where it's going to take me, but I think it's real. And if we ever want to settle this whole thing, this whole damn thing, with regard to Bigfoot, here is an opportunity, one that I can't let pass. So we'll see where it goes. East of the Rockies, you're on the air. Good morning.
-
-[01:53:44] Caller 27 (Brett):  
-Hi, Art. This is Brett calling from Chicago.
-
-[01:53:46] Art Bell:  
-Hi, Brett.
-
-[01:53:47] Caller 27 (Brett):  
-Hi. I'd be inclined to believe the guy about the Bigfoot story.
-
-[01:53:51] Art Bell:  
-Yeah, I was too.
-
-[01:53:51] Caller 27 (Brett):  
-And I'll tell you why. My father was a Marine sniper recon division in Vietnam, and they have the same way of talking about death as a lot of Marines do, and the way he was talking about the way they came upon the thing and hunted it.
-
-[01:54:09] Art Bell:  
-Yeah.
-
-[01:54:09] Caller 27 (Brett):  
-It sounds a lot like a sniper. I'd be inclined to believe the fellow. You know, pictures would be more proof, or a map, or something like that.
-
-[01:54:19] Art Bell:  
-Absolutely.
-
-[01:54:20] Caller 27 (Brett):  
-But the way, but the way he was talking.
-
-[01:54:21] Art Bell:  
-Yeah. Yeah, I know. That's what I bought too. The fax, I thought, the first fax I got was very tentative. It showed the concern he would have for his legal position. I would too.
-
-[01:54:33] Caller 27 (Brett):  
-Sure.
-
-[01:54:33] Art Bell:  
-And I, I just think there's a better than even chance.
-
-[01:54:39] Caller 27 (Brett):  
-Sure.
-
-[01:54:40] Art Bell:  
-That it's a true story, and it's an opportunity to finally find out.
-
-[01:54:43] Caller 27 (Brett):  
-You know, people who face death in such a way like that don't tend to lie about it,
-
-[01:54:49] Art Bell:  
-You know.
-
-[01:54:50] Art Bell:  
-Yeah, yeah. I mean, you know, you can never tell. I mean, people might make up a story, but you could almost feel it. You almost had. I just, you know, it's hard. Maybe I'm just too naive. Some lady called yesterday said I'm real.
-
-[01:55:04] Caller 27 (Brett):  
-Yeah, but he had a believability in his voice.
-
-[01:55:07] Art Bell:  
-Yeah. Thank you very much. I thought so too. And this is something that I would like to finally see settled. Wouldn't you? Or is it better not to know? I think there's very little choice now, legally and otherwise. I think this has to be followed on. But I will keep my word. Oh my! Problems we make for ourselves, eh? Incredible. So we will be in follow-up contact with the this Bigfoot organization in Oregon, one that has serious resources. They've got helicopters. They've got financing. They're very serious about what they do, and they've communicated with me now two or three times since the fax, and now no doubt up in Oregon. In fact, I would like to get through to them. I'd like to talk to this Bigfoot organization now, maybe even on the air. And the person who heads it knows my private number. If he wants to contact me here at the top of the hour, we'll get your reaction to it. And I don't even know if he's awake at this hour. I would hope that he would have been. Boy, I'll tell you. In the years I've done talk radio, there have been a number of times like this when I just I sort of walk into something and kaboom! All of a sudden, you've got a sort of a situation on your hands. East of the Rockies, you're on the air. Hello.
-
-[01:56:52] Caller 28 (Fred):  
-Art.
-
-[01:56:52] Art Bell:  
-Yes.
-
-[01:56:53] Caller 28 (Fred):  
-An honor to talk to you.
-
-[01:56:54] Art Bell:  
-And you, sir. Welcome.
-
-[01:56:55] Caller 28 (Fred):  
-Okay. My name is Fred. I'm from Kansas.
-
-[01:56:57] Art Bell:  
-Hi, Fred.
-
-[01:56:58] Caller 28 (Fred):  
-I'm calling about your Bigfoot story.
-
-[01:56:59] Art Bell:  
-Yeah.
-
-[01:57:00] Caller 28 (Fred):  
-Okay, I need to qualify myself. I'm a police officer. I've also hunted extensively. I've shot everything from desert javelina to moose in Canada.
-
-[01:57:10] Art Bell:  
+[01:41:18] Art Bell:  
 Yes, sir.
 
-[01:57:11] Caller 28 (Fred):  
-Okay, I'm also involved in a tactical team, long range shooting, and I've got a lot of experience in ballistics and different calibers. You had a caller that was a former Army sniper a while ago.
+[01:41:19] Caller 25:  
+I called to kind of put in my two cents here about Bigfoot.
 
-[01:57:22] Art Bell:  
+[01:41:23] Art Bell:  
+Okay.
+
+[01:41:23] Caller 25:  
+Suggest that perhaps you don't replay the interview. Occasionally, you and I think a lot on think alike on things, but you know, I really think Bugs is telling the truth. I think he went out on a limb.
+
+[01:41:34] Art Bell:  
+Yeah, me too.
+
+[01:41:35] Caller 25:  
+I don't think he has anything to gain by telling a lie. And this guy, I have a cousin who's next Marine from Vietnam, and if I didn't know any better, I'd say they're the two same guys. You know, they this frank, very just sort of very frank, honest.
+
+[01:41:50] Art Bell:  
+Yeah.
+
+[01:41:52] Caller 25:  
+He's not bragging to us, Art. No. It's not like he's saying I did a great thing.
+
+[01:41:56] Art Bell:  
+I know. I know.
+
+[01:41:57] Caller 25:  
+And the other thing is, well, two other quick things about it is that on bullet sizes, this guy says he hasn't owned a gun now for since he did the shooting, almost 25 years, and these know-it-alls who say, " Oh, he's off by five grains," well, but that's in what the quadratic equation is. They probably got exposed to that back in high school. Do they remember it? Haven't seen it for 25 years. I
+
+[01:42:19] Art Bell:  
+know.
+
+[01:42:20] Caller 25:  
+You know, so that's not fair. And then finally, the thing on the identification-if we find some bones,
+
+[01:42:25] Art Bell:  
+they pull some DNA out.
+
+[01:42:28] Caller 25:  
+Yep. You were right about that. You know, the chimp DNA and human DNA only differs by about 0.1 percent.
+
+[01:42:33] Art Bell:  
+That's right.
+
+[01:42:35] Caller 25:  
+The
+
+[01:42:35] Art Bell:  
+and it's like a roll of the dice. I mean, if the DNA comes back as human, then you've got inevitably an investigation and at least a manslaughter charge, I bet.
+
+[01:42:44] Caller 25:  
+Yeah, so I would, I would, I understand what Bugs says with all the incredulity in your audience, and you know, if I were Bugs, I might pull out too. And if I were you, I don't, I think I might respect his request to hold off on replaying the interview. And
+
+[01:42:58] Art Bell:  
+well, I've got to respect what I promised on a professional level, and that that I will. Now, with regard to the replay of the interview, once it's public domain, I, I, I don't know, but he's made a request, and so I've got to think about that, and I will.
+
+[01:43:14] Caller 25:  
+Tough call. Okay, thanks a lot.
+
+[01:43:15] Art Bell:  
+Yep, thank you very much for the call. Have a good morning. First time caller line, you're on the air. Hello.
+
+[01:43:20] Caller 26 (Sean):  
+Yeah, this is Sean from Copperopolis, California.
+
+[01:43:23] Art Bell:  
+Hi, Sean.
+
+[01:43:23] Caller 26 (Sean):  
+This is for Bugs. You know, I, I, I kind of think that if they were you know, find these and dig them up or whatever, that all hair would still wouldn't that still be there?
+
+[01:43:38] Art Bell:  
+Not necessarily. Now I'm not an expert in how things decompose, but 23 years is a long time.
+
+[01:43:45] Caller 26 (Sean):  
+Yeah, that's true. Okay, I just would like Bugs to reconsider, and because if they're seven feet tall, it's hard to find a male and a female that's that big. As far as humans go, I think that they could prove that it was a bigfoot, and I'd love to hear the interview. I didn't get to hear the interview, so I'd love to hear you play it.
+
+[01:44:01] Art Bell:  
+Well, I'll think. I'll think about that part of it. Thank you very much. I I really have some thinking I've got to do about that. I mean, I've got a request, sincere request, not to replay it. So maybe I shouldn't. I don't know. I'll I'll think that one over. That that part of it. West of the Rockies. You're on the air. Hello. Hello there.
+
+[01:44:24] Art Bell:  
+I guess we missed him. First time caller line. You're on the air. Hello.
+
+[01:44:24] Caller 27:  
+Yeah, Art. How you doing?
+
+[01:44:25] Art Bell:  
+Okay.
+
+[01:44:26] Caller 27:  
+I listened very carefully to this story, and it's got so many holes in it that it just doesn't stand up.
+
+[01:44:33] Art Bell:  
+Well, shoot those holes, sir.
+
+[01:44:35] Caller 27:  
+Okay, I will. No, I'm sure you know. Pun intended. Well, unlike a lot of these people calling, I was an actual army sniper, and for three snipers to be in one place hunting at the same time is pretty unusual, since there's not a whole lot of them. He claims they're using a. 243.
+
+[01:44:54] Art Bell:  
+No, wait a minute. One thing at a time. These guys were in Vietnam together. They were friends.
+
+[01:44:59] Caller 27:  
+Okay.
+
+[01:45:00] Art Bell:  
+I mean, now didn't you listen to the story?
+
+[01:45:02] Caller 27:  
+Yes, I did, but his facts are all wrong to be such a liar.
+
+[01:45:05] Art Bell:  
+Well, I mean, we can only take them one at a time. Now there were three friends from who did Vietnam service. That's not a big surprise, anyway. Well,
+
+[01:45:12] Caller 27:  
+no, but for all of them to be snipers is. But for one thing, he was very detailed on a three. He said a three hundred Weatherby, a two forty three. He was shooting a two hundred eighty grain bullet out of the Weatherby and a one hundred twenty five grain bullet out of the two forty three. There are no such bullets.
+
+[01:45:28] Art Bell:  
+Well, you can load them that way, I suppose.
+
+[01:45:29] Caller 27:  
+No, the heaviest bullet available for the two forty three is a one hundred seven grain Sierra Match King.
+
+[01:45:36] Art Bell:  
+I know, but if you're if you're loading your own,
+
+[01:45:38] Caller 27:  
+no, you can't make your own bullets. You have to buy them. You can vary the powder charge. You can't vary the weight of the bullet.
+
+[01:45:44] Art Bell:  
+Well, the grains-that is the power, the charge, right?
+
+[01:45:47] Caller 27:  
+No, grains is the avoirdupois scale of weight. A grain does not mean an individual grain of powder. Grains is a measure of weight.
+
+[01:45:55] Art Bell:  
+Right.
+
+[01:45:56] Caller 27:  
+But
+
+[01:45:57] Art Bell:  
+right. But what I'm saying is, you could you could by putting as the appropriate amount of powder in create a bullet with that. No,
+
+[01:46:05] Caller 27:  
+no. The weight of the bullet is the copper and lead projectile itself, and it's impossible for 243 to shoot a bullet that heavy because it will not catch it will not catch the rifling and fire. Another point was a when he was climbing through the brush. This is one of the old wives' tales that all semi knowledgeable gun people hear is he fired a 44 Magnum at this thing and knocked it back four feet.
+
+[01:46:27] Art Bell:  
+Yeah. In other words, the creature may have reacted in that manner when it was hit. Is that not possible?
+
+[01:46:31] Caller 27:  
+It's possible. It would have jerked back or recoiled. But he said, you know, it literally knocked it back three or four feet.
+
+[01:46:37] Art Bell:  
+Well, to the perceptions of the shooter, I'm I'm sorry. I don't see the difference. In other words, if you shoot and the creature or whatever it is appears to be thrown back or is in fact thrown back, you may be right about the physics of it that it would not, as a result of the actual hit, be thrown back in that way. That it was thrown back or that its reaction was being thrown back to the shooter would seem an effect from his shot, and he would describe it in that manner. I I do believe.
+
+[01:47:14] Art Bell:  
+West of the Rockies. Hello. Hello.
+
+[01:47:17] Caller 28 (Herb):  
+Yeah, Art?
+
+[01:47:18] Art Bell:  
+Yes.
+
+[01:47:19] Caller 28 (Herb):  
+Yeah, this is Herb from Nelchina, Alaska.
+
+[01:47:21] Art Bell:  
+Boy, all of a sudden Alaska is in here, hot and heavy. Yes, sir.
+
+[01:47:24] Caller 28 (Herb):  
+Well, you know, I've been listening to this thing on Bigfoot all night, and it's really intriguing. And I'm a retired big game hunting guide, and lived in Alaska a long time. And I find a few things wrong with with Bugs' story as he as he as you related it over the the air tonight, but I think that the passage of time, you know, a hassling over these different bullet weights and everything. Well, I
+
+[01:48:00] Art Bell:  
+Thought that was
+
+[01:48:02] Caller 28 (Herb):  
+You know anybody in twenty years can can get turned around on that, especially if they're not real experts at reloading and things that. My only question with the whole deal is that, you know, over the past thirty years or so thirty thirty five years, there's been a number of sightings and a lot of publicity on these Bigfoot and Abominable Snowman and all this other thing. I think that it's ironic that the fact that Bugs went into details about the calibers and everything, he didn't mention The smell or the stench of these animals, and that's the only question I have in the old in the whole thing. Because one, I do believe there are such critters, whatever they may be, in existence. Because there's just been too many sightings, and yeah, there's something to it, obvious, sure. But the key to the thing, and I and I just heard where Bugs re-faxed him; he's withdrawing.
+
+[01:49:04] Art Bell:  
+I don't blame him.
+
+[01:49:05] Caller 28 (Herb):  
+Well, you know, here's the deal. Not not entirely.
+
+[01:49:09] Art Bell:  
+I mean, he offered me the opportunity to go out there if I wanted to.
+
+[01:49:13] Caller 28 (Herb):  
+Yeah, but see, that's not going to get the job done. This if this actually happened, and and I have reason to believe that maybe it did.
+
+[01:49:21] Art Bell:  
+Yeah,
+
+[01:49:22] Caller 28 (Herb):  
+This would be such a contribution to the scientific community.
+
+[01:49:27] Art Bell:  
+If yeah, but if it turns out that way, see, if you put yourself in his shoes, a lot of things could happen. They could dig up the remains of this thing. They could run genetic tests,
+
+[01:49:38] Caller 28 (Herb):  
+Sure,
+
+[01:49:38] Art Bell:  
+And maybe they couldn't discern between a human and whatever this was. And if that was the case, he could end up getting charged.
+
+[01:49:46] Caller 28 (Herb):  
+Well, the thing of it is, you know, there's been some folks this evening that said that well, it was unethical to hunt at night. Well, predator hunting at night under light is legal in a lot of states. It's an accepted method of hunting predators, but and you know he he indicated that when they hit it with the light, you know, it stood up.
+
+[01:50:10] Art Bell:  
 Yep.
 
-[01:57:23] Caller 28 (Fred):  
+[01:50:10] Caller 28 (Herb):  
+Well, all the years that our family and myself we've guided, you know, at night, even with a half a million candle power, a critter like that stand up. And you notice I use the term critter could look an awful lot like a bear.
+
+[01:50:27] Art Bell:  
+Yep.
+
+[01:50:28] Caller 28 (Herb):  
+And maybe that's why they had a three hundred Weatherby there. You know what I mean? Now.
+
+[01:50:32] Art Bell:  
+Yeah, I mean everybody's tearing this whole thing apart in minutia.
+
+[01:50:37] Caller 28 (Herb):  
+Right.
+
+[01:50:38] Art Bell:  
+To me, it's not. I
+
+[01:50:39] Caller 28 (Herb):  
+Think he has a defense, and I think that one that as as legal counsel enters into this thing or legal advice, I think one of the salient points that should be considered is that one if if he is afforded, him and his two buddies are afforded immunity, and I think that this is possible because one, I don't think it would be offered.
+
+[01:51:06] Art Bell:  
+I I appreciate your call, sir, but look, if a charge could be leveled like manslaughter, a lesser charge than murder, I'm sure it would be. But it could be there could be a manslaughter charge. Easily, they would not with a possible crime. What the hell did the police know? For all they know, he cooked up this story to cover what was a murder. The police are going to be open to all possibilities, and they're not going to offer that kind of immunity-not for that kind of crime. They're just not going to do it. So, frankly, I understand this fear, and I'm not surprised by it. In fact, if anything, it adds more weight to the whole thing, as far as I'm concerned. I'd be afraid too. Plus, you got to remember that he's out there on his own, and I can tell you that before he went on the air, he said, "I don't want to go on the air. I want-I want to be able to contact the other two guys." So that too makes sense. So he's probably afraid he's too far out on a limb, and he is pretty far out on a limb. Frankly, I believe the story.
+
+[01:53:51] Art Bell:  
+East of the Rockies, you're on the air. Good morning. No, you're not. West of the Rockies, you're on the air. Hello.
+
+[01:53:58] Caller 29 (Rick):  
+Hey, I made it, huh?
+
+[01:53:59] Art Bell:  
+It would seem so. Yes.
+
+[01:54:01] Caller 29 (Rick):  
+Great. This is Rick in Portland.
+
+[01:54:03] Art Bell:  
+Yes, Rick.
+
+[01:54:04] Caller 29 (Rick):  
+I believe the call. I think he sounded legitimate.
+
+[01:54:07] Art Bell:  
+Yep.
+
+[01:54:08] Caller 29 (Rick):  
+If he didn't, he'd make a real good president. I'd go a step further. I'd be.
+
+[01:54:13] Art Bell:  
+That's pretty cold.
+
+[01:54:16] Caller 29 (Rick):  
+I'd be willing to donate $25 to his
+
+[01:54:19] Art Bell:  
+defense fund.
+
+[01:54:20] Caller 29 (Rick):  
+Defense fund, you betcha.
+
+[01:54:21] Art Bell:  
+Well, I think that's what he's afraid of-that he would need one.
+
+[01:54:24] Caller 29 (Rick):  
+Well, whatever the case, I'd be willing to donate to it.
+
+[01:54:28] Art Bell:  
+Well,
+
+[01:54:29] Caller 29 (Rick):  
+I don't know how many of your callers feel that way, but
+
+[01:54:32] Art Bell:  
+they feel every way from Sunday. If you've been listening, you already know that. All night. Yeah, so there you are. Interesting. interesting problem for me in this, and I've got some thinking to do about it.
+
+[01:54:44] Caller 29 (Rick):  
+Oh yeah, I can see that.
+
+[01:54:47] Art Bell:  
+I appreciate your call, thank you. I just I don't know what I'm going to do with this now. Damn it! I'm I believe the story. I'm not surprised at the reaction, and now I have placed myself in exactly a place I don't want to be in. First time caller line, you're on the air. Hello.
+
+[01:55:15] Caller 30 (John):  
+Hello, Art.
+
+[01:55:16] Art Bell:  
+Hi.
+
+[01:55:17] Caller 30 (John):  
+How you doing there, uh? This is John from San Francisco area.
+
+[01:55:20] Art Bell:  
+Yes, John.
+
+[01:55:21] Caller 30 (John):  
+I tend to believe Bugs’ story there, and what I was thinking about, you know, we've been, you have been kicking this thing around for quite a while now. Can you imagine him calling his two buddies tomorrow morning and said, "Hey, I'm going to turn this whole thing over to Art and his audience."
+
+[01:55:41] Art Bell:  
+I don't imagine
+
+[01:55:42] Caller 30 (John):  
+we've sat on this story now for 23 years, but I'm going to tell the whole thing. I think he said he wouldn't let it go unless they they give him the go ahead.
+
+[01:55:50] Art Bell:  
+He said that, yes.
+
+[01:55:51] Caller 30 (John):  
+Yeah. So I I suspect that. Well, how would you feel if you were one of the buddies?
+
+[01:55:58] Art Bell:  
+Scared.
+
+[01:55:59] Caller 30 (John):  
+I would be too. I don't say I'd say forget it. We sit on it this long, but
+
+[01:56:04] Art Bell:  
+yeah, I think that he's come full circle after listening, and I'm not I'm not surprised by that. I probably would too.
+
+[01:56:10] Caller 30 (John):  
+Yeah, right. I believe. I'm. I agree with what you said about the age. As you get older, I'm one of those older guys, and
+
+[01:56:16] Art Bell:  
+sure,
+
+[01:56:17] Caller 30 (John):  
+you sure want to clear up the slate after a while.
+
+[01:56:19] Art Bell:  
+You do.
+
+[01:56:20] Caller 30 (John):  
+Thanks a lot, Art.
+
+[01:56:20] Art Bell:  
+Yes, but you bet. But not at the expense of the rest of your life behind bars, or even without that, your family being disrupted horribly, and all the things that come along with the kind of attention this would bring. So I, you know, I have to consider his request now. I don't know that I'm obligated not to replay what he, the phone call that he did make. I don't think I'm morally obligated to adhere to that, but I'm thinking about it. I am morally obligated to keep the rest of it to myself. Ethically obligated. First time caller line, you're on the air. Hello.
+
+[01:57:10] Caller 31 (Joseph):  
+Yeah, my name's Joseph. I have a question.
+
+[01:57:13] Art Bell:  
+Where are you, Joseph?
+
+[01:57:16] Caller 31 (Joseph):  
+Eugene, Oregon.
+
+[01:57:17] Art Bell:  
+Okay.
+
+[01:57:17] Caller 31 (Joseph):  
+The question is, and a movie recommendation on video to see. My question is, is what's that piece of music you do? You haven't done it in a while, but it's kind of like a really loud sound, and then you hear the key get hit, a low key, really hard, and then you hear like some harmonica music or maybe fiddle music. Do you know the one?
+
+[01:57:43] Art Bell:  
+No.
+
+[01:57:44] Caller 31 (Joseph):  
+I'm thinking of you. Play it sometimes when somebody says something really serious.
+
+[01:57:51] Art Bell:  
+No, I, I, I can't say that I can pluck the name of that based on your description out of the air. No.
+
+[01:57:56] Caller 31 (Joseph):  
+Oh, okay. The movie recommendation, by the way, it's a pleasure speaking you for the first time. Is a movie called Jacob's Ladder. You'd really like that.
+
+[01:58:08] Art Bell:  
+Oh, I've seen it.
+
+[01:58:10] Caller 31 (Joseph):  
+Oh yeah, it's a
+
+[01:58:11] Art Bell:  
+Wonder—yes, you're exactly right. Wonderful movie.
+
+[01:58:14] Caller 31 (Joseph):  
+Okay, see ya.
+
+[01:58:15] Art Bell:  
+Thank you. Take care. I'm really into movies. I've been into movies all my life. I collect movies. Why? I don't know, because I rarely watch a movie more than once, but I still feel the need. Isn't that strange? To to capture it, capture it on tape. East of the Rockies, you're on the air. Hello.
+
+[01:58:42] Art Bell:  
+Goodbye.
+
+[01:58:42] Art Bell:  
+East of the Rockies, you're on the air.
+
+[01:58:45] Caller 32 (Tillman):  
+Yeah, I had a question about. This is Tillman in Nashville, by the way.
+
+[01:58:49] Art Bell:  
+Yes, sir.
+
+[01:58:50] Caller 32 (Tillman):  
+I believe the guy's story about about the bigfoot.
+
+[01:58:54] Art Bell:  
+I did too.
+
+[01:58:55] Caller 32 (Tillman):  
+But wouldn't the bodies have decayed by now? It was like
+
+[01:58:58] Art Bell:  
+Yes, yes, of course they would have. but decayed beyond identification? No. I mean, you can probably exhum since it was buried and wasn't there for scavengers. You could probably exhum and do genetic testing and other type of testing.
+
+[01:59:17] Caller 32 (Tillman):  
+So, so you think they could find some of the remains?
+
+[01:59:20] Art Bell:  
+Sure.
+
+[01:59:22] Caller 32 (Tillman):  
+Okay, and not to get off the subject. Well, I guess it would be beyond any subject you want. the guy that wanted to know people's fears.
+
+[01:59:31] Art Bell:  
+Yes,
+
+[01:59:32] Caller 32 (Tillman):  
+I I work for the post office, and I and I have a big fear
+
+[01:59:37] Art Bell:  
+That you you sir are people's fears.
+
+[01:59:39] Caller 32 (Tillman):  
+Well, I have fear of some of the people I work with.
+
+[01:59:43] Art Bell:  
+Yeah, that's what I meant. All right, thank you very much, a postal employee. Did any of you see Naked Gun thirty three and a third? What a dumb movie! But the beginning of that movie was a riot. It was an absolute riot with babies bouncing down the the stairs and in in baby carriages. This wave after wave of evil people with bombs strapped on from the Middle East. postal employees with machine guns. It was a riot. The scenes in the beginning of that movie were a riot. West of the Rockies, you're on the air. Hello.
+
+[02:00:25] Caller 33 (Ron):  
+Hi, Art.
+
+[02:00:26] Art Bell:  
+Hello.
+
+[02:00:26] Caller 33 (Ron):  
+This is Ron.
+
+[02:00:27] Art Bell:  
+Okay, turn your radio off, Ron.
+
+[02:00:29] Caller 33 (Ron):  
+It's right right right now. I am.
+
+[02:00:30] Art Bell:  
+Yes, that's good. Get get the radio off, or we'll have to leave the line.
+
+[02:00:34] Caller 33 (Ron):  
+It's off now.
+
+[02:00:34] Art Bell:  
+That's good.
+
+[02:00:35] Caller 33 (Ron):  
+Okay, calling about the gentleman. They called in about the Bigfoot.
+
+[02:00:39] Art Bell:  
+Yes.
+
+[02:00:40] Caller 33 (Ron):  
+First of all, I want to say that I totally believe that these things could be possible. The problem with his story is, if I may, is that, but going from the end forward, he described this thicket as 150 feet by 50 feet. Did he not?
+
+[02:00:58] Art Bell:  
+Well, he said he was fifty feet into it, and that it was only what four or five feet tall, something like that.
+
+[02:01:05] Caller 33 (Ron):  
+Well, I think he described the side in it being about 150 feet long, 50 feet.
+
+[02:01:10] Art Bell:  
+In totality, yes, but he he only went 50 feet in.
+
+[02:01:14] Caller 33 (Ron):  
+Okay, well, he must have been crawling in.
+
+[02:01:16] Art Bell:  
+That's what he said. Yeah.
+
+[02:01:17] Caller 33 (Ron):  
+Okay, from but not crosswise, see, vertically, the long ways, because otherwise he'd be out the other side. Now, one thing that hunters would do.
+
+[02:01:24] Art Bell:  
+No, no, no, no. You wouldn't be out the other side of something 150 feet long if you were 50 feet in.
+
+[02:01:30] Caller 33 (Ron):  
+No, but it was 150 feet long, 50 feet wide. What am I incorrect in what I heard?
+
+[02:01:36] Art Bell:  
+Well, look, he went in. We're going to have to play the thing again tomorrow night. Oh,
+
+[02:01:42] Caller 33 (Ron):  
+Okay. Well, this just just just quickly though, if he. basically, when you're doing this, and I understand why he was, and I have nothing against it. I mean, well, I do morally about hunting at night and so forth. But logically, it seems like they would have walked together around the perimeter of this to check it out. I mean, it only would make sense. That would be my first instinct. Is let's all walk together in a group, obviously very close together, so in case anything happened, all the fire would go the same direction. Okay, that's one thing. The second thing is is when backing up in the beginning of the story, is when he's when they sight this thing. It seems logical that this animal being of that nature to hear a motor and and the headlights coming when it's dark, Art. You can see headlights miles away out there.
+
+[02:02:31] Art Bell:  
+Well, he said he had a. They had a very very bright light. They were doing professional hunting.
+
+[02:02:35] Caller 33 (Ron):  
+Oh no! But they they hit that when they when they spotted with the headlights.
+
+[02:02:39] Art Bell:  
+Well, they spotted it with that big particular bright light they had, is what he said.
+
+[02:02:44] Caller 33 (Ron):  
+Right.
+
+[02:02:45] Art Bell:  
+And and that is the way a lot of people have hunted for a long time.
+
+[02:02:49] Caller 33 (Ron):  
+No, no, I understand. Proper, but yeah. But anyway, those are my two main concerns. I mean, that far away, of course, you know, and then having the time. And one thing he did say that lent to to his to give it the positive side was he said once they he said they spotted it in the scope. Yes. It was not a doubt. He knew what it was. You remember that part?
+
+[02:03:11] Art Bell:  
+Well, or at least that it didn't appear human. Now that was that was my question. If you have something standing on two feet, which he said it wasn't, it was down on all fours or crouched, he said.
+
+[02:03:20] Caller 33 (Ron):  
+Correct.
+
+[02:03:21] Art Bell:  
+And then it came up.
+
+[02:03:22] Caller 33 (Ron):  
+Right.
+
+[02:03:23] Art Bell:  
+And it was the whole thing was hairy. Now, and not dressed. I mean, that is not, to a hunter, a human.
+
+[02:03:30] Caller 33 (Ron):  
+No, that's I agree. But but at that point, see, I mean, I'm just talking about things going really fast when this happens here. You put this, you see this thing crouch, and obviously you see when you're doing that. Usually the eyes give away the animal first thing. That's what's going to reflect. Okay, they see that they put the light on it, they bring the they bring the the rifles right up to scope, and probably at that very instant the animal stands up in the scope so they can see it see through the scope, and that's when he said that he had no doubt of what it was.
+
+[02:04:02] Art Bell:  
+Tell me something.
+
+[02:04:03] Caller 33 (Ron):  
+Yes.
+
+[02:04:03] Art Bell:  
+What would you advise him to do now-to come forward, or to let sleeping Yeti lay, as it were?
+
+[02:04:10] Caller 33 (Ron):  
+Well, first of all, I'm on the sixty forty other side, and I don't believe it.
+
+[02:04:16] Art Bell:  
+Yeah, but that wasn't the question.
+
+[02:04:19] Caller 33 (Ron):  
+I can't advise somebody else on what to do. All I can say is what I would do.
+
+[02:04:26] Art Bell:  
+What would you do?
+
+[02:04:28] Caller 33 (Ron):  
+I-I would have to-to walk somebody right to it. Forget the pictures. Let's go do it. Let's go find them. Of course, you know, get your get yourself covered first legally.
+
+[02:04:41] Art Bell:  
+All right. I don't know how you do that. I-I don't know how you cover yourself legally. And I understand his reluctance. No, I would say don't forget the pictures. The pictures are of the creatures as they were when they were shot. So I wouldn't say forget the pictures. I would say that would be a good place to begin. Frankly, very good place to begin.
+
+[02:06:09] Art Bell:  
+Well, all right. The reaction continues to pour in, and guess what? I've got one more communication here from Bugs. and here it is. We knew what we were shooting at using two five hundred thousand candlepower quartz spotlights. Excuse me, quartz spotlights. We always knew what we were shooting at. These spotlights would light up the area for three hundred yards to see with. We used Weaver nine to fifteen by fifty power scopes. If we could not identify what we were looking at, we would not shoot. There were a lot of cattle in this part of the country, and you sure didn't want to shoot a cow. We were sportsmen in the true sense. We lost a lot of money by not shooting. The weapons we were using were were a Remington 700 BDL 243 caliber 125 grain bullet, a Weatherby 300 Magnum 280 grain bullet, the pistol I used was a Ruger 44 Magnum Blackhawk 240 grain bullet. The reason we hunted was that coyotes were bringing from fifty to a hundred dollars each, bobcats seven hundred and fifty dollars or more on good nights. You could make four or five hundred dollars, and I can't read you the rest of this. So there you are for whatever it's worth, and I of course have a flood of faxes here. Now what I intend to do is take the the half hour that we we had and replay it tomorrow night, probably in this hour, so I can be sure that everybody by then has heard it. I'm just getting flooded with faxes. The Bigfoot story, the tone of it, Art. I've hunted a lot. I've been around a lot of good old boys like this guy and his buddies. I know a lot about firearms. Everything he said sounded right on. The whole tone of his story sounded authentic, and I tend to believe it. It rings sincere. I sure hope he and his buddies agree to reveal the photos and the location of the graves. His description of the eyes reflecting light tends to make me think these things are more animal than human. Human eyes don't reflect light. They sound like the giants who roamed Earth, described in the Old Testament of the Bible. Could they behold over us? Or this? No doubt, the bug's account was real. To listen to him speak about how, after the incident, he gave up weapons, was a very telling modulation in his voice during this time. When you get the tape of it, listen closely. It was certain to me that he feels deeply about the experience and is wanting absolution before his own death. Mark in Honolulu. About bugs and the Bigfoot, another one from Riverside. By the way, hunting deer at night with a light is called jack lighting, and to my knowledge, has been illegal in the states for quite some time. Yes, I believe that's true. So the moral questions aside, the legal questions looming. I personally judge it to be a real story, and I don't know exactly where it's going to take me, but I think it's real. And if we ever want to settle this whole thing, this whole damn thing, with regard to Bigfoot, here is an opportunity, one that I can't let pass. So we'll see where it goes. East of the Rockies, you're on the air. Good morning.
+
+[02:09:44] Caller 34 (Brett):  
+Hi, Art. This is Brett calling from Chicago.
+
+[02:09:46] Art Bell:  
+Hi, Brett.
+
+[02:09:47] Caller 34 (Brett):  
+Hi. I'd be inclined to believe the guy about the Bigfoot story.
+
+[02:09:51] Art Bell:  
+Yeah, I was too.
+
+[02:09:51] Caller 34 (Brett):  
+And I'll tell you why. My father was a Marine sniper recon division in Vietnam, and they have the same way of talking about death as a lot of Marines do, and the way he was talking about the way they came upon the thing and hunted it.
+
+[02:10:09] Art Bell:  
+Yeah.
+
+[02:10:09] Caller 34 (Brett):  
+It sounds a lot like a sniper. I'd be inclined to believe the fellow. You know, pictures would be more proof, or a map, or something like that.
+
+[02:10:19] Art Bell:  
+Absolutely.
+
+[02:10:20] Caller 34 (Brett):  
+But the way, but the way he was talking.
+
+[02:10:21] Art Bell:  
+Yeah. Yeah, I know. That's what I bought too. The fax, I thought, the first fax I got was very tentative. It showed the concern he would have for his legal position. I would too.
+
+[02:10:33] Caller 34 (Brett):  
+Sure.
+
+[02:10:33] Art Bell:  
+And I, I just think there's a better than even chance.
+
+[02:10:39] Caller 34 (Brett):  
+Sure.
+
+[02:10:40] Art Bell:  
+That it's a true story, and it's an opportunity to finally find out.
+
+[02:10:43] Caller 34 (Brett):  
+You know, people who face death in such a way like that don't tend to lie about it,
+
+[02:10:49] Art Bell:  
+You know. Yeah, yeah. I mean, you know, you can never tell. I mean, people might make up a story, but you could almost feel it. You almost had. I just, you know, it's hard. Maybe I'm just too naive. Some lady called yesterday said I'm real.
+
+[02:11:04] Caller 34 (Brett):  
+Yeah, but he had a believability in his voice.
+
+[02:11:07] Art Bell:  
+Yeah. Thank you very much. I thought so too. And this is something that I would like to finally see settled. Wouldn't you? Or is it better not to know? I think there's very little choice now, legally and otherwise. I think this has to be followed on. But I will keep my word. Oh my! Problems we make for ourselves, eh? Incredible. So we will be in follow-up contact with the this Bigfoot organization in Oregon, one that has serious resources. They've got helicopters. They've got financing. They're very serious about what they do, and they've communicated with me now two or three times since the fax, and now no doubt up in Oregon. In fact, I would like to get through to them. I'd like to talk to this Bigfoot organization now, maybe even on the air. And the person who heads it knows my private number. If he wants to contact me here at the top of the hour, we'll get your reaction to it. And I don't even know if he's awake at this hour. I would hope that he would have been. Boy, I'll tell you. In the years I've done talk radio, there have been a number of times like this when I just I sort of walk into something and kaboom! All of a sudden, you've got a sort of a situation on your hands. East of the Rockies, you're on the air. Hello.
+
+[02:12:52] Caller 35 (Fred):  
+Art.
+
+[02:12:52] Art Bell:  
+Yes.
+
+[02:12:53] Caller 35 (Fred):  
+An honor to talk to you.
+
+[02:12:54] Art Bell:  
+And you, sir. Welcome.
+
+[02:12:55] Caller 35 (Fred):  
+Okay. My name is Fred. I'm from Kansas.
+
+[02:12:57] Art Bell:  
+Hi, Fred.
+
+[02:12:58] Caller 35 (Fred):  
+I'm calling about your Bigfoot story.
+
+[02:12:59] Art Bell:  
+Yeah.
+
+[02:13:00] Caller 35 (Fred):  
+Okay, I need to qualify myself. I'm a police officer. I've also hunted extensively. I've shot everything from desert javelina to moose in Canada.
+
+[02:13:10] Art Bell:  
+Yes, sir.
+
+[02:13:11] Caller 35 (Fred):  
+Okay, I'm also involved in a tactical team, long range shooting, and I've got a lot of experience in ballistics and different calibers. You had a caller that was a former Army sniper a while ago.
+
+[02:13:22] Art Bell:  
+Yep.
+
+[02:13:23] Caller 35 (Fred):  
 And started talking about loads available for the particular rifles that Bugs was talking about.
 
 I have to agree with him. He's right.
 
-[01:57:32] Art Bell:  
+[02:13:32] Art Bell:  
 Did you first? Let me ask you. Did you hear Bugs?
 
-[01:57:35] Caller 28 (Fred):  
+[02:13:35] Caller 35 (Fred):  
 Yes, I did.
 
-[01:57:36] Art Bell:  
+[02:13:36] Art Bell:  
 You did.
 
 Okay.
 
-[01:57:37] Caller 28 (Fred):  
+[02:13:37] Caller 35 (Fred):  
 The the overall story itself was fairly believable the way it was told. Yes, he would have been able to identify it very easily at night with that type of light and with a good quality rifle scope. I'm not aware of a nine by fifteen by fifty millimeter Weaver scope being produced, but he may have been, you know, close anyway. But the cartridges are not available in the bullet weights he was talking about, not from the factory. Would they even be able to shoot those bullet weights if they were available from a custom loader?
 
-[01:58:15] Caller 28 (Fred):  
 That's what really threw me on it immediately. I picked up on that, and then of course, as the army sniper was talking about Newton's law, you can't get around that.
 
-[01:58:26] Art Bell:  
+[02:14:26] Art Bell:  
 No, no, you can't get around that. However, however, the animal-I mean, to the shooter-it may have. In fact, the animal may have done that in reaction to being hit that way. Now, that doesn't mean that the bullet, the physics - I understand what you're saying about the physics of it - but the animal may have reacted in that manner when it was hit.
 
-[01:58:46] Caller 28 (Fred):  
+[02:14:46] Caller 35 (Fred):  
 Possibly, but according to Bugs, the animal was charging toward him. He's talking about a 300-pound animal.
 
-[01:58:51] Art Bell:  
+[02:14:51] Art Bell:  
 Mm-hmm.
 
-[01:58:51] Caller 28 (Fred):  
+[02:14:51] Caller 35 (Fred):  
 And whether you want to talk about a .44 Magnum being able to stop something in its tracks or knock it backwards, you still have the momentum of the animal. It's charging toward him, and to throw it back three or four feet is, you know, virtually impossible.
 
-[01:59:06] Art Bell:  
+[02:15:06] Art Bell:  
 Let me ask you a question. You are a police officer.
 
-[01:59:09] Caller 28 (Fred):  
+[02:15:09] Caller 35 (Fred):  
 Yes, I am.
 
-[01:59:10] Art Bell:  
+[02:15:10] Art Bell:  
 If somebody came to you and they sat down in in the police station, and they told you the story, and they said, "Look, I want to lead you to the bodies. I want to clear this up. It's been on my conscience all these years." What what would your inclination be?
 
-[01:59:28] Caller 28 (Fred):  
+[02:15:28] Caller 35 (Fred):  
 Well, absolutely, we're going to check this out, and not necessarily the possible homicide, but you know, we get calls, people see lights in the sky, you know, all kinds of things, and you know, sometimes it's easily explainable.
 
-[01:59:41] Art Bell:  
+[02:15:41] Art Bell:  
 Sometimes it is, but when you have shot something and buried it and know where you buried it and took photographs of it, then it seems to me you've got something that somebody in your position would at least follow up on.
 
-[01:59:54] Caller 28 (Fred):  
+[02:15:54] Caller 35 (Fred):  
 Absolutely, there's no doubt about it. I would check this out, and and please understand, I believe in Bigfoot too. I, you know, my sister lived in Vancouver, Washington, for a long period of time, and I was in the area. And you know, in that country, you can walk past something three feet away and you wouldn't see it. It's unbelievable the rainforest, and there's, I'd say, there's real strong possibility Bigfoot exists. I don't have a problem with that. I have a little problem with Bug's story.
 
-[02:00:30] Art Bell:  
+[02:16:30] Art Bell:  
 All right, I appreciate your input. Thank you very much. And there is some more input now. Whenever anybody is told a story on this program or any other, any story that you hear from anybody, it will be picked apart six ways from Sunday. I would say, based on the faxes that I've received, I probably got about a hundred faxes here, and about eighty or ninety percent of them seem to believe the story. About that percentage, so there you go. West of the Rockies, you're on the air. Hi.
 
-[02:01:09] Caller 29 (Lone Eagle):  
+[02:17:09] Caller 36 (Lone Eagle):  
 Yes. Good evening, Art.
 
-[02:01:10] Art Bell:  
+[02:17:10] Art Bell:  
 Hi.
 
-[02:01:10] Caller 29 (Lone Eagle):  
+[02:17:10] Caller 36 (Lone Eagle):  
 Lone Eagle.
 
-[02:01:11] Art Bell:  
-Yes, sir.
+[02:17:11] Art Bell:  
+Yes, sir. Turn your radio off, there, Lone Eagle.
 
-[02:01:12] Art Bell:  
-Turn your radio off, there, Lone Eagle.
-
-[02:01:15] Caller 29 (Lone Eagle):  
+[02:17:15] Caller 36 (Lone Eagle):  
 Let me let me get to the tele. Okay, got it.
 
-[02:01:17] Art Bell:  
+[02:17:17] Art Bell:  
 All right, good.
 
-[02:01:18] Caller 29 (Lone Eagle):  
+[02:17:18] Caller 36 (Lone Eagle):  
 Well, I I tend to agree with the army sniper and the policeman from Kansas that you've got trash. However, the gentleman has a
 
-[02:01:30] Art Bell:  
+[02:17:30] Art Bell:  
 Sir. I'm not sure that's what they said.
 
-[02:01:33] Caller 29 (Lone Eagle):  
+[02:17:33] Caller 36 (Lone Eagle):  
 Well, they what they did was
 
-[02:01:36] Art Bell:  
+[02:17:36] Art Bell:  
 They had some doubts about it. They didn't say trash. No,
 
-[02:01:37] Caller 29 (Lone Eagle):  
+[02:17:37] Caller 36 (Lone Eagle):  
 They didn't. They said that some of the things he said just couldn't be true. the other thing is that I want Bugs to know that based on what he's already said, he's not going to be that hard to to track. And if he has in fact done what he said he's done, based on his age, he was in his thirties when he did this.
 
-[02:02:01] Art Bell:  
+[02:18:01] Art Bell:  
 Yeah,
 
-[02:02:01] Caller 29 (Lone Eagle):  
+[02:18:01] Caller 36 (Lone Eagle):  
 He should have known better. Not only is he a blight to hunters, but he's also a blight to Vietnam veterans. He he casts the image: the Vietnam veterans are killers, and that's what he did. Oh, for heaven's
 
-[02:02:16] Art Bell:  
+[02:18:16] Art Bell:  
 Sakes! All right, enough. Thank you. I was in Vietnam. That's a bunch of crap. He did not. He did not cast some sort of shadow of all Vietnam vets as killers. That's ridiculous. Look, I'm not a hunter. I don't kill things. But that statement is just asinine, and that kind of makes me angry. If you want to know the truth, look. Whatever else you may think of the story, I can easily understand that somebody may have regrets over this. Can't you understand that? Don't you think that you might, if you did such a thing, have regrets about what you did? And the approach that you just came on with that kind of made me angry. I I didn't get that out of it at at all. And now I think that your objection to the story is more of one based on some sort of moral judgment that you've made, or perhaps some some guilt that you feel yourself that that tweaked in you. First time caller line, you're on the air. Hello.
 
-[02:03:32] Caller 30:  
+[02:19:32] Caller 37:  
 Hi, Art.
 
-[02:03:33] Art Bell:  
+[02:19:33] Art Bell:  
 Hello.
 
-[02:03:34] Caller 30:  
+[02:19:34] Caller 37:  
 I hate to sound like a parrot, but you are one hard guy to get hold of.
 
-[02:03:39] Art Bell:  
+[02:19:39] Art Bell:  
 Well, I'm glad you made it. Where where are you?
 
-[02:03:41] Caller 30:  
+[02:19:41] Caller 37:  
 I'm in Cheyenne, Wyoming.
 
-[02:03:43] Art Bell:  
+[02:19:43] Art Bell:  
 Yes, sir. K R A E.
 
-[02:03:44] Caller 30:  
+[02:19:44] Caller 37:  
 Yes, sir. I am listening to KRAE. I know just a little while ago you guys got hooked up in Laramie too.
 
-[02:03:54] Art Bell:  
+[02:19:54] Art Bell:  
 That's right.
 
 But
 
-[02:03:56] Caller 30:  
+[02:19:56] Caller 37:  
 I'm originally from Minnesota, northern Minnesota.
 
-[02:04:00] Art Bell:  
+[02:20:00] Art Bell:  
 Yes, sir.
 
-[02:04:00] Caller 30:  
+[02:20:00] Caller 37:  
 I'm not. I'm talking about the Bigfoot thing. I'm not. I don't. I'm not sure whether he's right or, or you know, if the story is legitimate or not. That's not really why I was calling. I was just trying to put in a little bit of my input on. I used to shine a lot, also myself. I don't know if you know what I mean by shining, but using lights at night to hunt animals.
 
-[02:04:29] Art Bell:  
+[02:20:29] Art Bell:  
 I know. I mean, people look. We all know that it's done, has been done. People have done it for years. We know it is against the law, and I'm not out to render, you know, some sort of moral judgment on on what he did. I'm not trying to look at the story from that point of view. I mean, that's a certainly a, you know, talk we could have. We could have a discussion about the morality of what he did, but it was a long time ago. It's a done deal. I think now, if we believe the story is true, then we should be looking at trying to get to the graves, trying to get the photographs, trying to find out if it's all real.
 
-[02:05:11] Caller 30:  
+[02:21:11] Caller 37:  
 Yeah, but I don't. I don't know. I don't actually think he'll come out, and it'd be pretty hard for him to come out and actually do something like that. And the reason why I'm saying that is, like, I wouldn't even-I am not even willing to give you my name, my personal over the telephone. I understand. I understand.
 
-[02:05:32] Art Bell:  
+[02:21:32] Art Bell:  
 I know, sir, sir, sir. How old are you?
 
-[02:05:33] Caller 30:  
+[02:21:33] Caller 37:  
 How old am I? Yeah, I'm 32.
 
-[02:05:36] Art Bell:  
+[02:21:36] Art Bell:  
 32\. Let me tell you something about age. As you get add another 20 years, you'll begin to reflect on things that you've done in your life. And as you get older, in your 30s, this might not seem apparent, but as you enter the latter half of your life, let's say, you begin to reflect and think about things you've done earlier in your life in a way that you would not when you're 30. I'll just simply tell you that is true.
 
-[02:06:09] Caller 30:  
+[02:22:09] Caller 37:  
 Oh yeah, I can understand that and I can relate to it. My father went through the same thing. He can't even shoot an animal anymore, but he used to do the same things before.
 
-[02:06:18] Art Bell:  
+[02:22:18] Art Bell:  
 Yeah.
 
-[02:06:19] Caller 30:  
+[02:22:19] Caller 37:  
 But it just it's a hard thing to come out and you know make it make it public to people and you know whether he'd have a lawyer or not, he would still be faced with them kinds of charges. I don't I don't I find it hard to believe he'd get off on that.
 
-[02:06:39] Art Bell:  
+[02:22:39] Art Bell:  
 Well, there is no statute of limitations on murder. Thank thank you very much for the call. There is no statute of limitations. However, again, I can tell you. I mean, this is personal experience. As you get older, you begin to reflect on things that you've done, and we have all done things that we are sorry for, things that we carry guilt about. You heard it from a caller here a little while ago. I kind of got angry about that, but we all carry things. You know, we're imperfect beings, and I'm certainly an imperfect being. Don't mind telling you that. And I've had moments of serious reflection about things I've done in my life that I'm not proud of. So, I understand why somebody would want this off their chest or want it cleared up in their life. Don't you? Maybe in your twenties or your thirties, you can't consider that. But I, but I assure you, as you get older, you do have moments of reflection about this kind of thing. We'll be right back.
 
-[02:08:40] Art Bell:  
+[02:24:40] Art Bell:  
 Okay, we're going to have to start all over again.
 
-[02:08:42] Caller 31 (Mark):  
+[02:24:42] Caller 38 (Mark):  
 I'm sorry about that, Art.
 
-[02:08:44] Art Bell:  
+[02:24:44] Art Bell:  
 Everybody should know the only thing we're allowed to take is first names only on the air. So this is Mark, and also from Cheyenne.
 
-[02:08:53] Caller 31 (Mark):  
+[02:24:53] Caller 38 (Mark):  
 Yeah.
 
-[02:08:53] Art Bell:  
+[02:24:53] Art Bell:  
 Yes.
 
-[02:08:53] Caller 31 (Mark):  
+[02:24:53] Caller 38 (Mark):  
 I do apologize for that, Art.
 
-[02:08:54] Art Bell:  
+[02:24:54] Art Bell:  
 Ah, it's all right.
 
-[02:08:55] Caller 31 (Mark):  
+[02:24:55] Caller 38 (Mark):  
 Hey, I'll tell you, I had a couple problems with with what Bugs was saying.
 
-[02:09:00] Art Bell:  
+[02:25:00] Art Bell:  
 Yes,
 
-[02:09:00] Caller 31 (Mark):  
+[02:25:00] Caller 38 (Mark):  
 And just qualify myself. I've done hunting all throughout North America and in Southern Africa, and done quite a bit of competitive shooting along with that.
 
-[02:09:09] Art Bell:  
+[02:25:09] Art Bell:  
 Okay,
 
-[02:09:09] Caller 31 (Mark):  
+[02:25:09] Caller 38 (Mark):  
 The one thing he did say they were out there. The reason they were hunting in the '70s was fur trade. What he said, hides were worth so much money.
 
-[02:09:17] Art Bell:  
+[02:25:17] Art Bell:  
 Yeah,
 
-[02:09:18] Caller 31 (Mark):  
+[02:25:18] Caller 38 (Mark):  
 I guess like you said on the fax, why would anyone be using a 300 Weatherby to begin with when when you're hunting furs? I've done some of that quite a bit, and you got a gun like that, and you lose a lot of accuracy. The recoil on a 300 Weatherby is extremely violent.
 
-[02:09:34] Art Bell:  
+[02:25:34] Art Bell:  
 Well, they had a lighter caliber gun as well, didn't
 
-[02:09:38] Caller 31 (Mark):  
+[02:25:38] Caller 38 (Mark):  
 They? Yeah, they did have a 243, and that's that's very much believable.
 
-[02:09:41] Art Bell:  
+[02:25:41] Art Bell:  
 So so maybe you know if there was three of them, maybe they had different weapons for different possible applications. I don't know. I'm not a hunter, so I
 
-[02:09:49] Caller 31 (Mark):  
-Don't.
+[02:25:49] Caller 38 (Mark):  
+Don't. Yeah, well, and and that that may very well be. I don't really know why they'd have a 300 with him, but in any event, and also like that policeman was saying, the bullet weights. I did a little looking while I was listening to that, and it it didn't. It just sounded bogus, and I tell you, I couldn't find anything anything as big as what they were saying for either caliber.
 
-[02:09:50] Caller 31 (Mark):  
-Yeah, well, and and that that may very well be. I don't really know why they'd have a 300 with him, but in any event, and also like that policeman was saying, the bullet weights. I did a little looking while I was listening to that, and it it didn't. It just sounded bogus, and I tell you, I couldn't find anything anything as big as what they were saying for either caliber.
-
-[02:10:09] Art Bell:  
+[02:26:09] Art Bell:  
 Well, he could have more easily, in the thread of his story, just told us the caliber he was using without telling us that he had loaded them to a certain to this degree. In other words, he didn't have to add that to the story. He could have left it at we use the following following calibers, right?
 
-[02:10:30] Caller 31 (Mark):  
+[02:26:30] Caller 38 (Mark):  
 Yeah, if he'd have done that. And then that's like I say, that, you know, there might be... There's a lot of obscure bullet manufacturing companies.
 
-[02:10:38] Art Bell:  
+[02:26:38] Art Bell:  
 Yes.
 
-[02:10:38] Caller 31 (Mark):  
+[02:26:38] Caller 38 (Mark):  
 If this fella reloaded, who knows? They might make...
 
-[02:10:40] Art Bell:  
+[02:26:40] Art Bell:  
 Especially for hunters, or they might have done reloads. I know. All right.
 
-[02:10:43] Caller 31 (Mark):  
+[02:26:43] Caller 38 (Mark):  
 Yeah.
-
-[02:10:43] Art Bell:  
-Listen, I...
-
-[02:10:44] Caller 31 (Mark):  
-One more thing.
-
-[02:10:45] Art Bell:  
-Well, one more thing. I've got a newscast coming up. Do you want to hold?
-
-[02:10:48] Caller 31 (Mark):  
-Yeah, if you'd let me.
-
-[02:10:49] Art Bell:  
-I'll let
-
-[02:10:50] Caller 31 (Mark):  
-You.
-
-[02:10:50] Art Bell:  
-All right, stay right where you are.
-
-[02:11:14] Unknown Speaker 2:  
-What's going on?
-
-[02:12:17] Art Bell:  
-Good morning, everybody. What a night it has been! Another one to mark down in the annals of strange talk radio. Anyway, it's good to be here, and we've got another hour to go. I'll tell you a funny story. I'm not big game hunter. I'm concerned more about my little game, my little wild feral cat, and he has been venturing forth in the middle of the night, and I just went out there during this break, and my big 17 pounder, my lump of love, my big 17 pound cat, Abby, came over, and sat on my lap. Not an unusual thing for him to do, and promptly began to purr and beg, getting petted. Well, out comes our little scared, scaredy cat friend, feral cat. He's looking at this, and he's watching. You know, this big cat is his buddy. I mean, he wants to be buddies with my big cat, and so he came strolling out of the bedroom cautiously, tentatively, and he'll back up, and then he'll come forward a little, and back up. You know, scaredy cat. And he looked at the big 17 pounder sitting on my lap, and he had the doggonest expression on his face, like, "Are you out of your mind? You're sitting on a human lap." It was like, really, look at what he's doing. He's sitting on that human's lap as he lost his cat mind. And well, maybe I could do well, but I better not. But gee, it looks like it's okay. He's not getting shredded. And so let me get a little closer. And he got so close to me. This cat is coming around slowly but surely. He's coming around. My big seventeen pounder is helping, showing him that humans do not shred little cats that get near humans. He just had a natural inbred fear of human beings, but that's slowly beginning to seep away. And he gets closer and stays out longer. But if you could have seen the expression on this cat's face, it was like, "Have you lost your cat mind? You're actually on a human being. What's matter with you?"
-
-[02:14:50] Art Bell:  
-All right, the last communication from Bugs is as follows: Artie Bullet Green could have been seventy five. I don't remember. I know that I use a Sierra boat tail bullet, whatever that is, I don't know. But he says, "I know I use a Sierra boat tail bullet." I have not shot a weapon since that time. I sold all my rifles, all my pistols. I'll write the entire story in detail to you tomorrow and fax it to you. Then my fax machine is just absolutely burning up with people. It's sort of come down to people arguing with people, callers arguing with callers here, and it's beginning to remind me of the Kennedy assassination discussions that have gone. In other words, we're getting away from the original story that Bugs told, and we're getting into sort of an argument about the the minutia, the detail, and I'm not sure that that is that important as you try to judge the story. Don in Escondido writes out of the Midway reloading catalog, Barnes rifle bullets, 243 caliber, goes to 150 grain, 300 Weatherby magazine, 30 caliber bullet weights up to 250 grain. Also Speer bullets, whatever those are, to 105 grain in 243 caliber, page 36. Sierra bullets go up to 107 grains in 243 caliber, page 37. So, who knows? Aren't the solution to your Bigfoot problem is easy? Bug should return to the burial site and mark it with spray paint. He should then mail you a detailed map so that you can remail it to the Bigfoot organization. This will keep bugs completely anonymous. Nothing would reveal his identity: no name, no mailing point, no nothing but a map. Dave in Independence, Missouri. I suppose that's possible, but the sense, and I'm just going to give you the sense that I get from this man, is that he wants it settled in his life. I guess he doesn't want to, at least ultimately, anonymously talk about this. He wants to get it behind him. At least that's the sense that I have of it. Then this art. Now, see, there's more of it. Listen to this art. The guy on now, referring to a caller he heard, I guess, is full of it. You can buy 125 grain bullets from Sierra. Why meat hunters or varmint hunters would carry a 300 Weatherby, I guess, is in question. But indeed, you could you could get such a gun. I don't know if you're going to be out, honey. I would assume that you'd have a variety of calibers with you. Or this. Good morning, Art. I'm just giving you a sense of some of what's coming in. I couldn't possibly read all of them. I've hunted since I was nine years old. I'm 48 now. I've been around firearms all my life and have hunted many North American big game animals. The phone conversation with Bugs sounds very real. I shoot a Winchester 300 mag, which is very close to the 300 Weatherby mag. Even with a hard impact of a high-velocity, heavy-grain bullet, animals can still run for some distance. The ideal shot most hunters try for is a long shot, if possible, unless the bullet impacts the backbone, which would immobilize the animal immediately. An animal can run a long distance. Usually, after the impact of the first bullet, the animal's adrenaline kicks in, and in the following shots, unless bones are hit, seem to have very little effect. With reference to the caller that stated that the impact of a bullet would not knock the animal back three or four feet, I have a video of 200-pound deer actually being lifted off their feet and knocked back at least three feet. Gentleman may have been a sniper, but apparently he's not shot any live animals? Bug story sounds very credible. He's either done his homework well, or it really happened. Wade in Idaho. Art heard the story about the Bigfoot. Quite impressive. Just a couple of questions. Why did it take him 23 years to come forward with this incredible information? Why didn't they anonymously notify the authorities? Well, first of all, they are not involved in this at that point. At this point, if you listen to his story, the other two are not part of what he has had to say so far, and in fact, he needs to check with them before he goes very much further with this. And as far as why come forward after all these years, well, there's been a lot of that lately, hasn't there? People coming forward after a lot of years, and you always say why, and there's there really is an answer to it. It's the one I gave last hour, and I'll give you again now. As you get older, you begin to review your life. It is a very natural process, and when you're 20 or 30, you don't think so, but I can assure you, as you reach the midway point, you will begin to review what you've done in your life. Things weigh upon you. You're not alone. It will happen to all of us, or nearly all of us. And so I understand it personally. or this finally, and I'll hold it at that. Art the Bigfoot story was told sincerely. Forty-four mag hitting a three hundred and fifty-pound object is like me throwing you a bowling ball. The law of physics says you will be moved backward a few feet. So it just goes on and on. You know we're going to argue over the minutia of this, and I'm not sure that the grain weights and all the rest of it, or how he recalled it, were that important. And he said that, in essence, himself in this last communication, could have been. He said, "This is a guy who, over two decades ago, stopped using guns, sold his guns." You're back on the air again. Thank you for waiting.
-
-[02:21:06] Caller 31 (Mark):  
-Hey, thanks, Art. With with regard to the the 44, hey, I believe that, and I really think this guy's story is credible. But you know, the data I have on on a 220 grain, and he says he's the 280 grain bullet with that 300 Weatherby.
-
-[02:21:23] Art Bell:  
-Yeah.
-
-[02:21:24] Caller 31 (Mark):  
-You're dealing with almost 3,200 pounds, foot-pounds of energy at 100 yards.
-
-[02:21:29] Art Bell:  
-Yeah.
-
-[02:21:30] Caller 31 (Mark):  
-Which is, I mean, that's a lot of energy.
-
-[02:21:31] Art Bell:  
-Yep.
-
-[02:21:32] Caller 31 (Mark):  
-He's talking that they each shot him four times. They shot the Bigfoot four times.
-
-[02:21:36] Art Bell:  
-Yep.
-
-[02:21:38] Caller 31 (Mark):  
-I just well, it would. The problem I have.
-
-[02:21:40] Art Bell:  
-It would depend, like the fax I just got through. It would depend on where hits were made.
-
-[02:21:46] Caller 31 (Mark):  
-Well, and that's. I'm assuming he qualified himself as an army sniper, so I would assume he's a pretty decent shot. I got to believe he's that they're hitting most of these shots in pretty vital areas.
-
-[02:21:58] Art Bell:  
-Yeah. Again, we're sitting here picking somebody's story apart in minutia here and saying, well, this or that can't happen, or this can't happen, or why didn't this happen? I thank you for the call, but I again, we're getting a thousand. There's a thousand different stories and thoughts in the big city about this. I thought overall the story sounded. I thought it was credible. But I've been fooled before. You know who am I? I'm not a hunter. I don't know about all these things. I just know that I thought it sounded credible, and now I really do feel in the middle of this morally. So, in that sense, Bugs has managed to shift some of the weight, perhaps. But but it's like I understand that you would want to do that. There are certain things that you just don't want to die with the weight of. That is a really normal human reaction. East of the Rockies, you're on the air.
-
-[02:23:14] Caller 32 (Randy):  
-Yes. Good morning, Art. This is Randy in Tampa, Florida.
-
-[02:23:17] Art Bell:  
-Hi, Randy.
-
-[02:23:18] Caller 32 (Randy):  
-All right. You know, I missed the first hour of your program this morning. Yes, sir. Been picking up on the rest of it. You know, it seems like to me bugs could bury a handheld GPS and go out on that spot and take the longitude and latitude and send it to these people in Oregon with the helicopters.
-
-[02:23:35] Art Bell:  
-Yeah, you could do any of that. Yeah. I think though that if you listened to him, that the object of what he's trying to do right now is to get straight with it. You know, not just to tell somebody where to go dig.
-
-[02:23:50] Caller 32 (Randy):  
-Right.
-
-[02:23:50] Art Bell:  
-But he wants to get personally straight with it.
-
-[02:23:52] Caller 32 (Randy):  
-Right. Well, he could come forth later after they found that if they did in fact find any remains out there, because only he would have those numbers, and he could prove his prove who he was with his numbers later, you know. Because
-
-[02:24:07] Art Bell:  
-Yeah, there's there's no doubt about it. But I think he intends more than that, and I and I understand that.
-
-[02:24:12] Caller 32 (Randy):  
-Yeah, I possibly so. Yeah. I'd real like to see that thing resolved because I've been keeping up with it now for thirty years.
-
-[02:24:18] Art Bell:  
-Well, this is one of the look. If you class leads, no matter what you think of the story, this is one of the better ones I've heard, and I I've been in the middle of this kind of information for years too. So maybe it goes nowhere. Maybe it goes somewhere. But it's a good lead.
-
-[02:24:34] Caller 32 (Randy):  
-Right. You going to replay it again tomorrow night?
-
-[02:24:36] Art Bell:  
-I am.
-
-[02:24:37] Caller 32 (Randy):  
-Yeah. Well, I'll be sure to catch that.
-
-[02:24:38] Art Bell:  
-All right, sir. Okay. Right. Take care. Yes, the answer to that is yes, and I hope that some of you will crank out recorders. I know that you didn't expect it tonight. I didn't, so you weren't prepared for it. Tomorrow night, get out your recorders. Fine, record it, tear it apart, listen to it. At least that way, you'll have the facts, or you'll have them as they were given. And so we don't have to try to remember what he said. We'll hear again what he said, and you'll be able to record it. And if you wish, transcribe it and tear it apart. East of the Rockies, you're on the air.
-
-[02:25:20] Caller 33:  
-Yes, I'm calling about the the Bigfoot story.
-
-[02:25:25] Art Bell:  
-Yes, sir.
-
-[02:25:26] Caller 33:  
-I believe him. I mean, just listen to his voice That's the main thing about it. His voice sounded real genuine, and
-
-[02:25:35] Art Bell:  
-All right. You've got your radio on, don't you?
-
-[02:25:37] Caller 33:  
-Hey, I'm on the air.
-
-[02:25:37] Art Bell:  
-Yeah, thank you. Look, I I don't want to have to tell people to do that. When you get on the air, turn it down, turn it off automatically. All right, go ahead, sir.
-
-[02:25:45] Caller 33:  
-He just seemed real genuine, and his voice almost trembled.
-
-[02:25:49] Art Bell:  
-Yeah.
-
-[02:25:49] Caller 33:  
-When he spoke about it.
-
-[02:25:50] Art Bell:  
-I know. I know. I I make the same judgment, and I we got into this argument, this argument, minutia argument about how many grains of this or that.
-
-[02:26:02] Caller 33:  
-Eh, none of that matters.
-
-[02:26:03] Art Bell:  
-But I sat and I listened to the story as a whole, and it clicked.
-
-[02:26:09] Caller 33:  
-It did. I mean, you can't make up a story like that and sound that genuine.
-
-[02:26:13] Art Bell:  
-Well, you might. You You could. You might. I. I don't look. It could be baloney, but I just lean toward thinking it was true. That's all.
-
-[02:26:22] Caller 33:  
-I do too.
-
-[02:26:22] Art Bell:  
-Anyway, we'll find out, won't we?
-
-[02:26:24] Caller 33:  
-Yes, we will.
-
-[02:26:26] Art Bell:  
-Appreciate the call.
-
-[02:26:27] Caller 33:  
-Have a good night.
-
-[02:26:27] Art Bell:  
-You too. West of the Rockies, you're on the air. Hello. Going once. Going twice. Gone. East of the Rockies, you're on the air.
-
-[02:26:36] Art Bell:  
-Hi.
-
-[02:26:37] Caller 34 (Lucky):  
-Hi. This is Lucky.
-
-[02:26:39] Art Bell:  
-Lucky? Huh?
-
-[02:26:41] Caller 34 (Lucky):  
-Yeah, in Ohio.
 
 [02:26:43] Art Bell:  
-Ohio, Lucky. Okay.
+Listen, I...
 
-[02:26:44] Caller 34 (Lucky):  
-Yeah. I was wondering last week you said something about what would happen after the creation, or after a a disaster? I mean.
+[02:26:44] Caller 38 (Mark):  
+One more thing.
 
-[02:26:56] Art Bell:  
-Yes. in other words, what would rise from the ashes of any major disaster, whatever it would be. Yes.
+[02:26:45] Art Bell:  
+Well, one more thing. I've got a newscast coming up. Do you want to hold?
 
-[02:27:03] Caller 34 (Lucky):  
-Anyways, it got me thinking about the last time that there was a disaster, and I know you don't like to talk about the Bible, but
+[02:26:48] Caller 38 (Mark):  
+Yeah, if you'd let me.
 
-[02:27:14] Art Bell:  
-No, we talk about the Bible all the time. I just don't like people quoting from the Bible directly. We don't read scripture on the air here.
+[02:26:49] Art Bell:  
+I'll let
 
-[02:27:21] Caller 34 (Lucky):  
-I understand.
+[02:26:50] Caller 38 (Mark):  
+You.
 
-[02:27:22] Art Bell:  
-Good.
+[02:26:50] Art Bell:  
+All right, stay right where you are.
 
-[02:27:22] Caller 34 (Lucky):  
-Well, in the story of Adam and Eve, when Cain slew Abel, and then he was banished from the garden, and went into a fireland, and there he knew his wife. So she must have been on Earth at least as old as he was. Doesn't that make sense?
+[02:27:14] Unknown Speaker 3:  
+What's going on?
 
-[02:27:46] Art Bell:  
-All right, sir. I guess that is not the spirit, though, of my question. The spirit of my question would relate to a more modern disaster-economic, social-who knows? Comet slamming in, Ebola decimation, whatever might occur to a industrialized, advanced society like ours-that would set it back. The way I'm sure the Unabomber wished it would be set back. What would what would be on the other side? In other words, would society form with a distaste for technological things, technological, kind of like the revolution in China, the Mao revolution, where people who wore glasses were getting slaughtered, that kind of deal. So, what would come out on the other side? What kind of society would come out on the other side? Would that society begin immediately rebuilding its technological base? East of the Rockies, you're on the air.
+[02:28:17] Art Bell:  
+Good morning, everybody. What a night it has been! Another one to mark down in the annals of strange talk radio. Anyway, it's good to be here, and we've got another hour to go. I'll tell you a funny story. I'm not big game hunter. I'm concerned more about my little game, my little wild feral cat, and he has been venturing forth in the middle of the night, and I just went out there during this break, and my big 17 pounder, my lump of love, my big 17 pound cat, Abby, came over, and sat on my lap. Not an unusual thing for him to do, and promptly began to purr and beg, getting petted. Well, out comes our little scared, scaredy cat friend, feral cat. He's looking at this, and he's watching. You know, this big cat is his buddy. I mean, he wants to be buddies with my big cat, and so he came strolling out of the bedroom cautiously, tentatively, and he'll back up, and then he'll come forward a little, and back up. You know, scaredy cat. And he looked at the big 17 pounder sitting on my lap, and he had the doggonest expression on his face, like, "Are you out of your mind? You're sitting on a human lap." It was like, really, look at what he's doing. He's sitting on that human's lap as he lost his cat mind. And well, maybe I could do well, but I better not. But gee, it looks like it's okay. He's not getting shredded. And so let me get a little closer. And he got so close to me. This cat is coming around slowly but surely. He's coming around. My big seventeen pounder is helping, showing him that humans do not shred little cats that get near humans. He just had a natural inbred fear of human beings, but that's slowly beginning to seep away. And he gets closer and stays out longer. But if you could have seen the expression on this cat's face, it was like, "Have you lost your cat mind? You're actually on a human being. What's matter with you?"
 
-[02:28:53] Caller 35:  
-Yes, Mister Bell.
+[02:30:25] Art Bell:  
+West of the Rockies, you're on the air. Hello.
 
-[02:28:54] Art Bell:  
-Mister Caller.
+[02:30:27] Caller 39:  
+Hi, Art.
 
-[02:28:55] Caller 35:  
-Oh, how are you doing today?
-
-[02:28:57] Art Bell:  
-I'm all right.
-
-[02:28:58] Caller 35:  
-The thing about that Bigfoot thing,
-
-[02:29:03] Art Bell:  
-Yes,
-
-[02:29:03] Caller 35:  
-Yeah, the Bigfoot thing is that the only way he can really prove it is to come up with the facts.
-
-[02:29:12] Art Bell:  
-That's what he's offering.
-
-[02:29:14] Caller 35:  
-And that's all I can say about that. Prove it. Thank you, Mr. Bell.
-
-[02:29:20] Art Bell:  
-You're welcome, Mr. Caller. Have a good morning. That's what it sounded like to me. He's hoping to do, but I am not surprised that he would be concerned about the legal implications of it for himself. I would. So you'd be you'd be sitting there weighing the the need to get this off your chest against the possible legal and real world effect that it would have on you and your family. Wouldn't you? Wildcard line, you're on the air. Hello.
-
-[02:29:57] Caller 36 (Robert):  
-Yes, Mr. Bell. This is Robert from Lincoln, Nebraska.
-
-[02:30:01] Art Bell:  
-Hi, Robert.
-
-[02:30:03] Caller 36 (Robert):  
-I called you. I talked to you just last week about the remote control, and I was listening to your Sunday show, and when you played the Bigfoot tape, I've heard those noises before.
-
-[02:30:21] Art Bell:  
-Where?
-
-[02:30:23] Caller 36 (Robert):  
-In my childhood, I lived in a small little town in Washington called Maple Valley, and Bigfoot or Big Feet used to go down by the river, about two miles away from our home, and fish in there during the night.
-
-[02:30:47] Art Bell:  
-And you've heard those sounds made then?
-
-[02:30:50] Caller 36 (Robert):  
-At various times.
-
-[02:30:52] Art Bell:  
-Well, I'll tell you. I can only tell you this: if I heard that sound, I would be gone, gone, gone. I, I don't have the apparent, what would be the word, guts of a lot of hunters. You know, to stand there with this high caliber gun and plug away at something, it would just scare the, you know, what out of me. Very simply, that sound is just-it's one of the most horrible sounds. Let me see if I've got that one queued up. Yeah, listen to this. My guest Sunday said yes, that that he believes is the absolute legitimate sound of a Bigfoot. For what it's worth, first time caller line, you're on the air. Hi.
-
-[02:31:53] Caller 37 (Pam):  
-Good morning.
-
-[02:31:54] Caller 37 (Pam):  
-Good morning.
-
-[02:31:55] Art Bell:  
-Good morning.
-
-Hi.
-
-[02:31:56] Caller 37 (Pam):  
-Hi, Art. This is Pam calling from Central Point.
-
-[02:31:58] Art Bell:  
-Yes.
-
-[02:31:59] Caller 37 (Pam):  
-And I have done some hunting here in Oregon. Believe it or not, my father was a coon hunter in the '70s.
-
-[02:32:05] Art Bell:  
-I see.
-
-[02:32:06] Caller 37 (Pam):  
-And you do a lot of hunting at night, hunting for the smaller varmints with lights.
-
-[02:32:13] Art Bell:  
-Yes.
-
-[02:32:14] Caller 37 (Pam):  
-It's a it's a done thing. My mother was also raised in Northern California, and she's a woman who I think has great conviction and is a very honest person.
-
-[02:32:27] Art Bell:  
-Yes.
-
-[02:32:28] Caller 37 (Pam):  
-And she can tell you stories about going to the river to see Bigfoot tracks.
-
-[02:32:34] Art Bell:  
-Oh, listen. Can you hold on? I've got a break here.
-
-[02:32:38] Caller 37 (Pam):  
-Sure.
-
-[02:32:38] Art Bell:  
-All right. I I don't doubt. I've heard so many stories now that I don't doubt there is something to this. I don't know what, and I don't even know if Bug's story is true. I just know that there are so many reports. There's obviously something to it. We'll be right back.
-
-[02:33:58] Art Bell:  
-Sure is off into some pretty strange territory once again this morning, as usual. We've got a caller on the line. Let's go back. Thank you for waiting, hon. You're back on the air.
-
-[02:34:09] Caller 37 (Pam):  
-Thank you, Art. Something else I'd like to say is I do believe his story. When you know, when you're young, you do things that you regret, and I've seen people do some pretty stupid stuff, and you know, hunting, killing things that they shouldn't.
-
-[02:34:23] Art Bell:  
-Sure.
-
-[02:34:24] Caller 37 (Pam):  
-But you know, and he was a young person, and I can see why he's been reluctant to come forward because of tonight. All of the, you know, what was he do? You know, what were they doing hunting in the middle night? Well, I have to tell you, I've done it.
-
-[02:34:37] Art Bell:  
-You know, a lot of people, a lot of people have done.
-
-[02:34:40] Caller 37 (Pam):  
-Right. You know, we're from small towns here in Oregon, where you know, from logging communities, and hey, you know, we've all poached deer, you know, to feed families, and you know, in the seventies, fur there was a lot of money in it, and I've hung out with the guys enough hunting that I can see where the adrenaline rush would definitely get you chasing something like that.
-
-[02:35:02] Art Bell:  
-Yep, I've got a fax here, and it's somebody else who believes it, and says, "Look, the guy who suggested they were hunting for fur really should go back and recall what was being hunted: hunted-coyotes, bobcats, etc. Hardly for fur animals. They were hunted for bounty. In some cattle, sheep country, the bounties can go very high." And I think that's right. There were some pretty serious bounties. I recall talk of that when I was younger, but I was never a hunter. I look-I appreciate your comment and everybody else's, but I kind of, you know, naive me. Remember that lady yesterday? I sort of believed the story. I don't know about the minutia, the arguments about grains of this and grains of that. I just listened to the story as a whole, and I listened to him tell it, and I thought it was-I thought it was real. Guy's not asking for any money for the story. He's not trying to squeeze money out of this somehow or another. The only thing he mentioned was legal counsel, and that I can understand. In fact, here is a fax that is worth considering. "If the story is true," this is from somebody named Dan, "and he revealed the photos and location of the graves, what do you suppose the legal ramifications would be? Would this creature be considered human or animal? Perhaps somebody in the audience with some expertise in the law could shed light on all this." Well, right, a couple of things. The photos certainly would help in that determination, but if, and I listened carefully to his story, if he was shooting at something that was covered with fur, that wasn't dressed in any human clothes, covered with fur, then I would think there would be no jury in the land that would convict them of murder. I mean, they maybe of poaching, maybe of illegally hunting with a light. Again, I'm not a hunter, so I don't. I don't. I don't know all about this, but but with regard to his legal position, I wouldn't think it would be considered murder. I know there are some people in the audience who would say, "Look, you you shot some sort of intelligent creature, and that is murder," but I would define murder as an intentional, a pre a preconsidered action. Murder involves knowing you're killing a human being, or even an intelligent life form, and that you plan to do it. Isn't that how we define murder? In degrees, there are degrees of murder. But premeditation is one very very important aspect to any of those charges of murder, manslaughter. Well, I'm not sure there there could be, I suppose, some legal ramifications to this. The fears. What would I be afraid of if I project myself into this man's position, they would dig up something. They would dig up some graves. They would do genetic testing, and what guarantees are there if there wasn't much left, but yet enough genetic material to make to do a test, and it was close enough to human genetic material, then the law might follow on with, with some sort of charge. Definitely might. Now again, I might be wrong, but I believe that with respect to the gorilla, for example, there is only one tiny part of one percentage of genetic difference measurable. It's a definite difference, but it's very very small, and so something in between a human being and and or some link might come up genetically, looking about the way we do. So I would have concerns. East of the Rockies, you're on the air. Hello.
-
-[02:39:14] Caller 38:  
-Yes, sir.
-
-[02:39:15] Art Bell:  
+[02:30:28] Art Bell:  
 Hello.
 
-[02:39:15] Caller 38:  
-About your Bigfoot story.
+[02:30:29] Caller 39:  
+I enjoyed your book a while back, but there's one thing that I was disappointed in.
 
-[02:39:17] Art Bell:  
-Not mine.
+[02:30:33] Art Bell:  
+Oh.
 
-[02:39:18] Caller 38:  
-Oh, whoever.
+[02:30:34] Caller 39:  
+And I was expecting to see a big spider web microphone there on springs.
 
-[02:39:19] Art Bell:  
-Yes.
+[02:30:40] Art Bell:  
+Ah. Well, I'll tell you what. I used an RCA ribbon mic for many, many years, but now I use a headset mic, and I do that because it allows me freedom of movement.
 
-[02:39:19] Caller 38:  
-The only thing that bothers me about the deal is they say they were there hunting for vermins for money, and I mean that would pay pretty good, I would think, a Bigfoot. So you know, that kind of about the only thing I think about it.
+[02:30:54] Caller 39:  
+It also protects you from the mic when the earthquakes swing the microphone too.
 
-[02:39:35] Art Bell:  
-Well, it would depend on how you thought about it. In other words, that was not a creature for which bounty was offered.
+[02:30:59] Art Bell:  
+That's that's a fact, natural fact. Yes, yes, it does.
 
-[02:39:42] Caller 38:  
-Well, but still, I mean, he said in his in his letter, he said that
+[02:31:02] Caller 39:  
+I appreciate your strong but almost silent pro-life stance in the book.
 
-[02:39:48] Art Bell:  
-Let's see, coyotes were bringing fifty to a hundred dollars each, bobcats seven hundred and fifty or more. On good nights, you could average four or five hundred dollars. So that's a significant earning for a night.
+[02:31:13] Art Bell:  
+Oh well, that's me. I was just the truth.
 
-[02:40:04] Caller 38:  
-But I would think that a a bigfoot would bring a lot more with that, with the publicity and you know, I mean, it'd be like a a big game deal. You know, it almost
+[02:31:16] Caller 39:  
+Well, the picture of your mother being pregnant with you-you did not say with a fetus, or you did not say, you know-that's
 
-[02:40:12] Art Bell:  
-Well. If you listen to what
+[02:31:26] Art Bell:  
+right. It was me.
 
-[02:40:13] Caller 38:  
-Yes,
+[02:31:27] Caller 39:  
+It was you. Yes,
 
-[02:40:14] Art Bell:  
-Yes, but if you listen to what he said, he was not entirely sure he had not shot a human.
+[02:31:28] Art Bell:  
+no doubt about it. It's what I turned out to be. I was not a tadpole. I was not a frog. I am me.
 
-[02:40:22] Caller 38:  
-Well, again, you know, humans don't have aren't covered with hair and
+[02:31:34] Caller 39:  
+Aha! Did you realize you were saying that at the time?
 
-[02:40:25] Art Bell:  
-Humans don't bring bounties; they bring charges.
+[02:31:38] Art Bell:  
+Of course.
 
-[02:40:28] Caller 38:  
-Right, but he clearly stated that it wasn't human.
+[02:31:38] Caller 39:  
+Of course. Okay. You have a nice evening.
 
-[02:40:32] Art Bell:  
-Well, he didn't clearly state it. If you listen carefully, he said the face looked like a cross between a human and some other animal, but that the the organs, the sexual organs, the other organs were the same as human is what he said.
+[02:31:42] Art Bell:  
+Thank you. You too, sir. Yes, there is a photograph of my mom in a bathing suit. In a bathing suit. Nine months pregnant in my book. By the way, I suppose I might as well plug it out. Those of you who'd like a copy of my book, it does kind of, I think, describe reasonably what makes me tick. It shocked a few people, but you know that's all right. I mean, what is is. If you would like to order my book, it comes in two forms. Somebody wrote me a very very nice long letter tonight, who really dug the audio book. I did the voice on the audio book. That was really a job to convince me to do that. Having a book is like having a baby. I real I'm not kidding you. It's like having a baby. And I when I was done, I thought, oh, I'm done. you know, with the book, and it was such a great relief. And then they began to talk to me about doing the audio book, and I thought, Oh my God, I'm going to have to relive this all over again. And that is what I had to do. The audio book is four and a half hours long. The book book is in hardback form, beautifully done. It is beautifully done, and you can order either one or both by calling 1-800-864-7991. That's 1-800-864-7991. It's called The Art of Talk. Cutesy title, huh? West of the Rockies, you're on the air.
 
-[02:40:48] Caller 38:  
-I think I'd have skinned it and mounted the head on my wall myself.
+[02:33:25] Caller 40 (Dee):  
+Oh, I'm on. Hi, Art.
 
-[02:40:51] Art Bell:  
-All right. Well, thanks for that wisdom. I'd have skinned it and mounted the head on my wall. Boy, a lot of big game hunters out there we're talking to this morning. Such wisdom. Gonna put the head on my wall. West of the Rockies, you're on the air. Hello. Going once, going twice. A wild card line. You are on the air. Hi.
-
-[02:41:22] Caller 39 (Charlie Liberal):  
-Charlie, liberal in California.
-
-[02:41:25] Art Bell:  
-Well, then again, there are some heads that would look all right on the wall. Yes, Charles.
-
-[02:41:28] Caller 39 (Charlie Liberal):  
-First of all, I hate hunters. I think they're animals, vicious Neanderthals, very, very backward people. Someone who could get enjoyment out of shooting an innocent creature, I think is absolutely disgusting, perverse. Anyway, hey, personal question for you. We were talking about this this virus, you know, that infected the the primates.
-
-[02:41:53] Art Bell:  
-There are now three more that have come down with it, and they are saying they may have to eliminate the entire population.
-
-[02:41:59] Caller 39 (Charlie Liberal):  
-Let me ask you. Let me ask you a question. If there were a virus that that struck in the United States that it that we could you know judge down to a certain area, certain geographic area, would you be in favor of cutting those people off, installing the military, and perhaps say eliminating this group of people in order to keep the virus from spreading? Or would you consider that to be communistic? Or what would be your feelings on dealing with that?
-
-[02:42:30] Art Bell:  
-Now you're describing the scenario and outbreak.
-
-[02:42:32] Caller 39 (Charlie Liberal):  
-Exactly.
-
-[02:42:35] Art Bell:  
-What are your feelings? It would depend on what I suppose what the scientists were telling me, Charles. But the bottom line, of course, would be if there was a near sure Result that the general population would be infected, that 90% would die, then you would be weighing the rights of the many versus the rights of the few, and I think that gives you your answer. But it would be very hard, Charles.
-
-[02:42:57] Caller 39 (Charlie Liberal):  
-Well, yeah, I would agree with that to an extent, and I think unfortunately there are there are people out there who do not who do not understand that people in the government, sometimes, including the president on down, sometimes have to make decisions between two evils: one being one being terribly evil, the other one being not as evil. And sometimes you have to sometimes you have to make that decision. It's not a good decision.
-
-[02:43:25] Art Bell:  
-Well, some some sometimes, Charles, people in the government view as evil things that you, well, I, for example, might not.
-
-[02:43:34] Caller 39 (Charlie Liberal):  
-Exactly, and sometimes they make mistakes like that. But I don't think they're made out of maliciousness. I think that sometimes people with good intent, good intentions, make terrible mistakes. But this is a, you know, this is a situation.
-
-[02:43:48] Art Bell:  
-Do you think they asked Janet Reno this the other day on Meet the Press on Sunday? If you could go back and do it again, would you do it differently? Let me ask you that about Waco. I've heard you spout off on Waco a million times, but if you could go back and act in a different way from the government's point of view, would you?
-
-[02:44:07] Caller 39 (Charlie Liberal):  
-The only, you want to know something? The only mistake the government made, in my opinion, was using the military vehicles to take down the building, and I think they I think they should have done better investigative type work and maybe try to get him outside. But once those people took over that building, my belief is that they waited. They waited fifty something days, which is the which is showing extreme patience. So I don't know. I I think that you know you wait you wait long as long as you can, but then you have to take some type of action. I think fifty something days is very very long to wait. So my my analysis of it is that the the military vehicles were wrong, but I do not I I can't blame the government. I don't think they they were completely wrong in this.
-
-[02:44:57] Art Bell:  
-Do you think that there will?
-
-[02:44:58] Caller 39 (Charlie Liberal):  
-I think they were very patient.
-
-[02:44:59] Art Bell:  
-Do you think just your best guess? Do you think there'll be repercussions this April nineteenth, this Friday?
-
-[02:45:06] Caller 39 (Charlie Liberal):  
-Yes, and I think I think some people are going to blame. I don't think you'll have anything as big as as what happened in Oklahoma, but I think you'll have some small incidents, and I think it's terrible how how people blame that on the government. I'll tell you this though: if you have another Oklahoma, you are going to have a semi civil war in this country, and who you know who you have to blame it on? Blame it on the extremists because it's not the government's fault.
-
-[02:45:31] Art Bell:  
-All right, I I agree with that last part. Another Oklahoma-sized incident, God help us, would bring about. He said a semi civil war. I don't know what it would bring. It would bring something awful. It would bring something awful. Is it possible? Yes. Oh, yeah. Is it probable? I don't know that I'd go that far. Possible, definitely. It's got to stop. The collision that I've been warning and talking about for so long is inevitable if we don't if we don't change our direction. I just see it coming, and I've described it as two freight trains coming at each other with unstoppable motion and inertia. And I've not yet seen anything that's going to get in the way or prevent the collision if we continue on this course.
-
-[02:46:38] Art Bell:  
-Now back to the phones. First time caller line, you're on the air. Hi.
-
-[02:46:54] Caller 40:  
-Yes, sir.
-
-[02:46:55] Art Bell:  
-Hi.
-
-[02:46:56] Caller 40:  
-Over in L.A.
-
-[02:46:57] Art Bell:  
-Yes, sir.
-
-[02:46:58] Caller 40:  
-Last night you were using on the support that Clinton is evoking from the female population. It's about a twenty seven point difference between Clinton and Dole as far as females are concerned.
-
-[02:47:11] Art Bell:  
-Yes. Uh huh.
-
-[02:47:11] Caller 40:  
-During the one of the campaign debates, the CNN CNN people set up a set of people, female on one side and male on the other. I guess.
-
-[02:47:22] Art Bell:  
-I remember that. Yes, and they all had little buttons they could press.
-
-[02:47:26] Caller 40:  
-Right. When they did that in the campaign discussion, somebody you know was putting up a point about education.
-
-[02:47:34] Art Bell:  
-Yes.
-
-[02:47:35] Caller 40:  
-You could always see the female line head upward. Yep. You know, depending on what was being said. Right. And it seems to me that if you look at the photo ops that the president and the first lady have put out for the last six or seven months, being in classroom settings or having children in the Oval Office behind the president when he's signing something or other.
-
-[02:47:57] Art Bell:  
-Yes.
-
-[02:47:58] Caller 40:  
-He's sending out messages to the female population, and it seems to me that that's reaping benefits for for him.
-
-[02:48:07] Art Bell:  
-Well, that's that just shows that he knows what he's doing as being a politician. Now, I remember, and I know you do too, Ronald Reagan, George Bush, other Republican presidents, who have at various times during signings of bills lined up police officers behind them, and other groups that they thought would be favorable, favorably receive. Right.
-
-[02:48:29] Caller 40:  
-Exactly. That's why I'm.
-
-[02:48:32] Art Bell:  
-No, it's a good it's a good observation. Thank you very much. And I would rather believe that that is the message that's resonating so heavily with females, as opposed to the difference in appearance between the two men, but I continue to suspect that that is also a factor. First-time caller line, you're on the air. Hi.
-
-[02:48:55] Caller 41:  
-Good morning, sir.
-
-[02:48:56] Art Bell:  
-Hello, where are you?
-
-[02:48:57] Caller 41:  
-This is down in Flint, Michigan.
-
-[02:48:59] Art Bell:  
-Where? Oh, in Flint, Michigan. All right.
-
-[02:49:01] Caller 41:  
-Yeah. I'm shocked that I'm through. Honestly, I've been trying so long.
-
-[02:49:07] Art Bell:  
-Well, you're in.
-
-[02:49:08] Caller 41:  
-Great. Have you have you got any information regarding the decoding of the Beacon Stone artifact?
-
-[02:49:13] Art Bell:  
-The what?
-
-[02:49:14] Caller 41:  
-It's called the Beacon Stone.
-
-[02:49:17] Art Bell:  
-No, never heard of it.
-
-[02:49:18] Caller 41:  
-Crystal Rock.
-
-[02:49:19] Art Bell:  
-Never heard of it.
-
-[02:49:21] Caller 41:  
-There's a guy in Seattle decoding it on his computer. Getting images from it.
-
-[02:49:31] Art Bell:  
-Oh no! Now I've certainly heard a lot of stories about objects, particularly crystal and glass, that they speculate are able to retain a sort of a memory, an image, possibly even sounds or pictures. I know that sounds odd to a lot of people, but there's there is a lot of work being done in this area, and crystal would have particular properties in in that in that vein.
-
-[02:50:01] Caller 41:  
-Yeah, that's what's coming out of it.
-
-[02:50:02] Art Bell:  
-Yeah,
-
-[02:50:04] Caller 41:  
-Pictures.
-
-[02:50:05] Art Bell:  
-Well, that's very interesting. I'll see what I can find out about it and follow up on it. But yes, there is quite a bit of legitimate research now being done into the retention of memories or sounds or visual images with regard to material objects, it's a really weird science. But believe me, they're doing a lot of research. So I'll check into that one. East of the Rockies, you're on the air. Hello.
-
-[02:50:31] Caller 42 (Larry):  
-Hey, Art?
-
-[02:50:32] Art Bell:  
+[02:33:27] Art Bell:  
 Hello.
 
-[02:50:33] Caller 42 (Larry):  
-This is Larry, Mobile.
+[02:33:27] Caller 40 (Dee):  
+Just a second. We'll get the radio turned down.
 
-[02:50:34] Art Bell:  
-Hello, Larry. Mobile, Alabama.
+[02:33:29] Art Bell:  
+That's good.
 
-[02:50:36] Caller 42 (Larry):  
-Yes, sir. Are we still on the air?
+[02:33:31] Caller 40 (Dee):  
+Okay. I was calling because I've heard your caller talk about why that guy has such a big gun.
 
-[02:50:37] Art Bell:  
-I hope so.
-
-[02:50:38] Caller 42 (Larry):  
-Yeah, I can't get you here. They change. They take you off at 4 a.m.
-
-[02:50:42] Art Bell:  
-Well, that's because they go to a morning show.
-
-[02:50:44] Caller 42 (Larry):  
-I guess so. About the Bigfoot thing.
-
-[02:50:48] Art Bell:  
-Yes.
-
-[02:50:48] Caller 42 (Larry):  
-I dabble in photography, and it just seems like he mentioned Polaroid pictures. The only problem there is they could be doctored up slightly.
-
-[02:50:58] Art Bell:  
-Well, I thought that Polaroids were generally, particularly then, if you could date them, very, very difficult to doctor. Well, Polaroids particularly difficult to doctor.
-
-[02:51:10] Caller 42 (Larry):  
-You may be right there. You may have me on that.
-
-[02:51:12] Art Bell:  
-In other words, if they're able to date photographs,
-
-[02:51:15] Caller 42 (Larry):  
-Yeah,
-
-[02:51:15] Art Bell:  
-To the time period that he talked about,
-
-[02:51:17] Art Bell:  
-Huh. I think then, and and I recall pretty well, Polaroids were regarded as as legitimate then.
-
-[02:51:25] Caller 42 (Larry):  
-Uh huh. Well, you may have me on that. Yeah, I tend to believe him. He sounds very real. Is there? Did he indicate where this happened? The state, or was could that even be talked about?
-
-[02:51:35] Art Bell:  
-I I know where it happened, and I know where he is, but I I have given my word, so.
-
-[02:51:42] Caller 42 (Larry):  
-Yeah, that can't be revealed. The only other problem I have, and like I say, I tend to believe him, but there's always that element of suspicion. Of course. 20-plus years, what, '73? So that's what, 26 years, 23 years. No, six now. Why did it wait this long to come out? Is that a viable question?
-
-[02:52:02] Art Bell:  
-Yeah. Well, it's a viable question, but it has a viable answer.
-
-[02:52:07] Art Bell:  
-Huh. And for me, that would be. I know that at my age, I'm fifty.
-
-[02:52:10] Caller 42 (Larry):  
-Sure.
-
-[02:52:11] Art Bell:  
-I'll be fifty one in June.
-
-[02:52:13] Caller 42 (Larry):  
-I just turned forty.
-
-[02:52:14] Art Bell:  
-Yeah. Well, there you are. Another ten years. During the next ten years, you'll begin to think more and more about what you've done in your life.
-
-[02:52:22] Caller 42 (Larry):  
+[02:33:39] Art Bell:  
 Yeah.
 
-[02:52:23] Art Bell:  
-And people do that, and so you know, we've had a lot of things like that lately in the news. If you recall, people who did things or memories that were old that come flooding back, and each time people ask the same question: Why would they come forward after all this time? And the answer is: Things weigh on people as they get older.
+[02:33:39] Caller 40 (Dee):  
+Well, we've hunted all through Missouri and North, South Carolina, and Arkansas, and they have bears up there, and it's good to have a big gun.
 
-[02:52:42] Caller 42 (Larry):  
-The old conscience gets to you.
+[02:33:52] Art Bell:  
+Yeah. Well, you never know what you're going to run into. I mean, you might be out hunting for things that would fetch a bounty that don't require that big a gun, but you would likely, if you're smart, I suppose, have something with you just in case.
 
-[02:52:44] Art Bell:  
-Well, yeah, sure.
+[02:34:04] Caller 40 (Dee):  
+Oh, by the way, I'm Dee out here in the Wyoming desert, and we love to listen to your show. We listen to it all the time, and
 
-[02:52:46] Caller 42 (Larry):  
-Well, it's mighty interesting. I tell you, this big thing's been around for all these God knows how many years.
+[02:34:15] Art Bell:  
+Well, it's different, isn't it?
 
-[02:52:50] Art Bell:  
+[02:34:15] Caller 40 (Dee):  
+Yes, it sure is, and it's really great. And oh, I have a comment for Charlie the Liberal. Well, for one thing, I'm when I first heard about Waco on television, and shortly after it was over, the first thing I thought about was violation of the First Amendment, and in a lot of ways, the First Amendment is one of our most important because
+
+[02:34:50] Art Bell:  
+violation of the First in what respect?
+
+[02:34:53] Caller 40 (Dee):  
+Well, freedom of religion, right to privacy. They didn't have any proof that they were making drugs in there, or they had illegal weapons in there. And those people had a right to live their own life, whether we agree with how they were living or not.
+
+[02:35:14] Art Bell:  
+Yes, but they didn't have a look. There were law officers shot.
+
+[02:35:18] Caller 40 (Dee):  
+Yes, but we saw the early, the very first films, Art, and we—
+
+[02:35:22] Art Bell:  
+That will be forever, and ever, and ever controversial. Well,
+
+[02:35:26] Caller 40 (Dee):  
+the very first films that came out, and they were later subdued, was they showed them going climbing up onto the second floor.
+
+[02:35:37] Art Bell:  
 Yep.
 
-[02:52:51] Caller 42 (Larry):  
+[02:35:37] Caller 40 (Dee):  
+And trying to get into the window, they did not have a warrant at that time.
+
+[02:35:41] Art Bell:  
+Oh, but dear, that was long, long after there had already been people killed, officers killed, and people in the compound killed as well. I appreciate your call, but that was long after that, and I'm not in any way justifying what the government did because they made a lot of mistakes. You know, there's no question about it. The echoes of that are going to go on in American history for as long as you and I and our children are alive. What occurred at Waco may, in fact, be thought of one day as the unraveling of civility in America. Let me tell you something. If something really serious and really bad occurs this Friday, and it becomes a yearly ritual, we're in big trouble. We're in really, really big trouble. Charlie was not exaggerating when he said it could be the beginning of a something less than perhaps a, or equal to a civil war. How do you think the government is going to react if there's another major incident like Oklahoma City, if somebody or many people's are blown up, or a government building or a government something or another is brought under siege on the 19th? Well, the government's going to react with force. I can tell you right now. If there's a target they can discern, if it's not a terrorist action that's going to require months of unraveling or years, they're going to react with force. And even though the government made mistakes, serious ones, with Waco, you couldn't really expect them to react in any other way, could you? They're going to go after somebody who would, or a group that would perpetrate such an action. And that is going to, unfortunately, like flipping a switch, is going to activate a lot of other people who are very Anti-government right now. So I mean, you sit and think about it a little bit, and you tell me what that adds up to in your mind. In my mind, it adds up to the possibility of virtually a civil war, with a lot of people ending up getting hurt. So, let's all hope it doesn't happen, huh? Now back to the phones. First-time caller line, you're on the air. Hi.
+
+[02:38:25] Caller 41:  
+Hello?
+
+[02:38:25] Art Bell:  
+Hello!
+
+[02:38:26] Caller 41:  
+Is this Mr. Bell?
+
+[02:38:27] Art Bell:  
+It is Mr. Bell. Yes.
+
+[02:38:30] Caller 41:  
+Yeah. Are we on the radio right now?
+
+[02:38:32] Art Bell:  
+I presume so. Yes.
+
+[02:38:34] Caller 41:  
+Well, I just wanted to say something about. Sorry, first-time caller, so I'm a little nervous. Just Matt up in Alaska.
+
+[02:38:42] Art Bell:  
+In Alaska, where in Alaska are you?
+
+[02:38:44] Caller 41:  
+Anchorage.
+
+[02:38:45] Art Bell:  
+Anchorage, KENI.
+
+[02:38:47] Caller 41:  
+Right. And I was just calling up on the Bigfoot story.
+
+[02:38:50] Art Bell:  
+Yes, sir.
+
+[02:38:51] Caller 41:  
+I was just wondering if you've ever seen that little segment whenever there's a show on about Bigfoot or the Sasquatch or the Abominable Snowman, where there's a creature running through the clearing.
+
+[02:39:04] Art Bell:  
+Yes, I've seen that many times.
+
+[02:39:05] Caller 41:  
+You ever ask him if if these creatures look something like that?
+
+[02:39:10] Art Bell:  
+I didn't ask him in the interview, but I'm now presuming we'll have an opportunity to do a follow up interview, and I will ask.
+
+[02:39:17] Caller 41:  
+Yeah.
+
+[02:39:18] Art Bell:  
+All right. He did describe. I take it you did not hear the interview.
+
+[02:39:22] Caller 41:  
+No, I didn't.
+
+[02:39:22] Art Bell:  
+All right. What I recommend to you is listening tomorrow night in the one o'clock Pacific hour. I'm going to repeat that interview. All right. Because already, just a few hours out of that interview, people heard a million different things that they're now arguing about. Thank you very much. And now it's it's kind of it's it's kind of like one person whispering a secret to another. And a lot of people heard things slightly incorrectly or whatever. So we will replay the interview in an hour where everybody can hear it. How's that? East of the Rockies, you're on the air.
+
+[02:39:59] Caller 42:  
+Good morning, Art.
+
+[02:40:00] Art Bell:  
+Good morning, sir.
+
+[02:40:00] Caller 42:  
+Calling you from St. Louis.
+
+[02:40:01] Art Bell:  
+Yes.
+
+[02:40:02] Caller 42:  
+KSD-AM territory.
+
+[02:40:03] Art Bell:  
+KSD, the Mighty 550, right?
+
+[02:40:07] Caller 42:  
+Speaking of mighty, yes. Yes. I just got the eight one eight C
+
+[02:40:10] Art Bell:  
+Oh,
+
+[02:40:11] Caller 42:  
+cool little feature on here that you've never mentioned on the air. It's got a, a, what is it? The bands or picks the a meter button where you can automatically go to a variety of meter bands.
+
+[02:40:22] Art Bell:  
+That's correct. Yes.
+
+[02:40:23] Caller 42:  
+For different times of the day. This way you don't have to remember that the 25 meter band is whatever frequency it is.
+
+[02:40:28] Art Bell:  
+Hey, listen, there's so many features, sir, on that radio.
+
+[02:40:30] Caller 42:  
+So many bells and whistles. It's unbelievable.
+
+[02:40:32] Art Bell:  
+I know. I just there's not enough time to go into everything that it offers.
+
+[02:40:36] Caller 42:  
+Cool, fantastic show. Did you hear that there was a? I just tuned in a little while ago. Did you hear that there was a quake? I heard on shortwave 6.1 or 6.7. It was underwater, and I tuned in the middle of the report, and I didn't get where the heck it was.
+
+[02:40:50] Art Bell:  
+No, I'm sorry, I don't have a report of it yet.
+
+[02:40:52] Caller 42:  
+I think it was Japan or China, but I'm not really sure. As I said, I tuned in the middle, but they said 6.1 or 6.7. Nobody was hurt, and I think it was underwater.
+
+[02:41:02] Art Bell:  
+All right, we'll see what we can find out. Thank you. I'll get a report later today. Charles Watson is my earthquake guy up in the Reno area, and he will inevitably send a report. But he generally tries not to do it until he's got some firm information. Sometimes we get a preliminary report, which is usually at a fixed depth of about 33 kilometers. Actually, that's a default depth. So when you see that, don't be fooled by it. It's just what they put out when they don't know the depth. They put out 33 kilometers, and then later you get the updated information that shows the real depth.
+
+[02:42:07] Art Bell:  
+All right, the last communication from Bugs is as follows: Artie Bullet Green could have been seventy five. I don't remember. I know that I use a Sierra boat tail bullet, whatever that is, I don't know. But he says, "I know I use a Sierra boat tail bullet." I have not shot a weapon since that time. I sold all my rifles, all my pistols. I'll write the entire story in detail to you tomorrow and fax it to you. Then my fax machine is just absolutely burning up with people. It's sort of come down to people arguing with people, callers arguing with callers here, and it's beginning to remind me of the Kennedy assassination discussions that have gone. In other words, we're getting away from the original story that Bugs told, and we're getting into sort of an argument about the the minutia, the detail, and I'm not sure that that is that important as you try to judge the story. Don in Escondido writes out of the Midway reloading catalog, Barnes rifle bullets, 243 caliber, goes to 150 grain, 300 Weatherby magazine, 30 caliber bullet weights up to 250 grain. Also Speer bullets, whatever those are, to 105 grain in 243 caliber, page 36. Sierra bullets go up to 107 grains in 243 caliber, page 37. So, who knows? Aren't the solution to your Bigfoot problem is easy? Bug should return to the burial site and mark it with spray paint. He should then mail you a detailed map so that you can remail it to the Bigfoot organization. This will keep bugs completely anonymous. Nothing would reveal his identity: no name, no mailing point, no nothing but a map. Dave in Independence, Missouri. I suppose that's possible, but the sense, and I'm just going to give you the sense that I get from this man, is that he wants it settled in his life. I guess he doesn't want to, at least ultimately, anonymously talk about this. He wants to get it behind him. At least that's the sense that I have of it. Then this art. Now, see, there's more of it. Listen to this art. The guy on now, referring to a caller he heard, I guess, is full of it. You can buy 125 grain bullets from Sierra. Why meat hunters or varmint hunters would carry a 300 Weatherby, I guess, is in question. But indeed, you could you could get such a gun. I don't know if you're going to be out, honey. I would assume that you'd have a variety of calibers with you. Or this. Good morning, Art. I'm just giving you a sense of some of what's coming in. I couldn't possibly read all of them. I've hunted since I was nine years old. I'm 48 now. I've been around firearms all my life and have hunted many North American big game animals. The phone conversation with Bugs sounds very real. I shoot a Winchester 300 mag, which is very close to the 300 Weatherby mag. Even with a hard impact of a high-velocity, heavy-grain bullet, animals can still run for some distance. The ideal shot most hunters try for is a long shot, if possible, unless the bullet impacts the backbone, which would immobilize the animal immediately. An animal can run a long distance. Usually, after the impact of the first bullet, the animal's adrenaline kicks in, and in the following shots, unless bones are hit, seem to have very little effect. With reference to the caller that stated that the impact of a bullet would not knock the animal back three or four feet, I have a video of 200-pound deer actually being lifted off their feet and knocked back at least three feet. Gentleman may have been a sniper, but apparently he's not shot any live animals? Bug story sounds very credible. He's either done his homework well, or it really happened. Wade in Idaho. Art heard the story about the Bigfoot. Quite impressive. Just a couple of questions. Why did it take him 23 years to come forward with this incredible information? Why didn't they anonymously notify the authorities? Well, first of all, they are not involved in this at that point. At this point, if you listen to his story, the other two are not part of what he has had to say so far, and in fact, he needs to check with them before he goes very much further with this. And as far as why come forward after all these years, well, there's been a lot of that lately, hasn't there? People coming forward after a lot of years, and you always say why, and there's there really is an answer to it. It's the one I gave last hour, and I'll give you again now. As you get older, you begin to review your life. It is a very natural process, and when you're 20 or 30, you don't think so, but I can assure you, as you reach the midway point, you will begin to review what you've done in your life. Things weigh upon you. You're not alone. It will happen to all of us, or nearly all of us. And so I understand it personally. or this finally, and I'll hold it at that. Art the Bigfoot story was told sincerely. Forty-four mag hitting a three hundred and fifty-pound object is like me throwing you a bowling ball. The law of physics says you will be moved backward a few feet. So it just goes on and on. You know we're going to argue over the minutia of this, and I'm not sure that the grain weights and all the rest of it, or how he recalled it, were that important. And he said that, in essence, himself in this last communication, could have been. He said, "This is a guy who, over two decades ago, stopped using guns, sold his guns." You're back on the air again. Thank you for waiting.
+
+[02:48:23] Caller 38 (Mark):  
+Hey, thanks, Art. With with regard to the the 44, hey, I believe that, and I really think this guy's story is credible. But you know, the data I have on on a 220 grain, and he says he's the 280 grain bullet with that 300 Weatherby.
+
+[02:48:40] Art Bell:  
+Yeah.
+
+[02:48:41] Caller 38 (Mark):  
+You're dealing with almost 3,200 pounds, foot-pounds of energy at 100 yards.
+
+[02:48:46] Art Bell:  
+Yeah.
+
+[02:48:47] Caller 38 (Mark):  
+Which is, I mean, that's a lot of energy.
+
+[02:48:48] Art Bell:  
+Yep.
+
+[02:48:49] Caller 38 (Mark):  
+He's talking that they each shot him four times. They shot the Bigfoot four times.
+
+[02:48:53] Art Bell:  
+Yep.
+
+[02:48:55] Caller 38 (Mark):  
+I just well, it would. The problem I have.
+
+[02:48:57] Art Bell:  
+It would depend, like the fax I just got through. It would depend on where hits were made.
+
+[02:49:03] Caller 38 (Mark):  
+Well, and that's. I'm assuming he qualified himself as an army sniper, so I would assume he's a pretty decent shot. I got to believe he's that they're hitting most of these shots in pretty vital areas.
+
+[02:49:15] Art Bell:  
+Yeah. Again, we're sitting here picking somebody's story apart in minutia here and saying, well, this or that can't happen, or this can't happen, or why didn't this happen? I thank you for the call, but I again, we're getting a thousand. There's a thousand different stories and thoughts in the big city about this. I thought overall the story sounded. I thought it was credible. But I've been fooled before. You know who am I? I'm not a hunter. I don't know about all these things. I just know that I thought it sounded credible, and now I really do feel in the middle of this morally. So, in that sense, Bugs has managed to shift some of the weight, perhaps. But but it's like I understand that you would want to do that. There are certain things that you just don't want to die with the weight of. That is a really normal human reaction. East of the Rockies, you're on the air.
+
+[02:50:31] Caller 43 (Randy):  
+Yes. Good morning, Art. This is Randy in Tampa, Florida.
+
+[02:50:34] Art Bell:  
+Hi, Randy.
+
+[02:50:35] Caller 43 (Randy):  
+All right. You know, I missed the first hour of your program this morning. Yes, sir. Been picking up on the rest of it. You know, it seems like to me bugs could bury a handheld GPS and go out on that spot and take the longitude and latitude and send it to these people in Oregon with the helicopters.
+
+[02:50:52] Art Bell:  
+Yeah, you could do any of that. Yeah. I think though that if you listened to him, that the object of what he's trying to do right now is to get straight with it. You know, not just to tell somebody where to go dig.
+
+[02:51:07] Caller 43 (Randy):  
+Right.
+
+[02:51:07] Art Bell:  
+But he wants to get personally straight with it.
+
+[02:51:09] Caller 43 (Randy):  
+Right. Well, he could come forth later after they found that if they did in fact find any remains out there, because only he would have those numbers, and he could prove his prove who he was with his numbers later, you know. Because
+
+[02:51:24] Art Bell:  
+Yeah, there's there's no doubt about it. But I think he intends more than that, and I and I understand that.
+
+[02:51:29] Caller 43 (Randy):  
+Yeah, I possibly so. Yeah. I'd real like to see that thing resolved because I've been keeping up with it now for thirty years.
+
+[02:51:35] Art Bell:  
+Well, this is one of the look. If you class leads, no matter what you think of the story, this is one of the better ones I've heard, and I I've been in the middle of this kind of information for years too. So maybe it goes nowhere. Maybe it goes somewhere. But it's a good lead.
+
+[02:51:51] Caller 43 (Randy):  
+Right. You going to replay it again tomorrow night?
+
+[02:51:53] Art Bell:  
+I am.
+
+[02:51:54] Caller 43 (Randy):  
+Yeah. Well, I'll be sure to catch that.
+
+[02:51:55] Art Bell:  
+All right, sir. Okay. Right. Take care. Yes, the answer to that is yes, and I hope that some of you will crank out recorders. I know that you didn't expect it tonight. I didn't, so you weren't prepared for it. Tomorrow night, get out your recorders. Fine, record it, tear it apart, listen to it. At least that way, you'll have the facts, or you'll have them as they were given. And so we don't have to try to remember what he said. We'll hear again what he said, and you'll be able to record it. And if you wish, transcribe it and tear it apart. East of the Rockies, you're on the air.
+
+[02:52:37] Caller 44:  
+Yes, I'm calling about the the Bigfoot story.
+
+[02:52:42] Art Bell:  
+Yes, sir.
+
+[02:52:43] Caller 44:  
+I believe him. I mean, just listen to his voice That's the main thing about it. His voice sounded real genuine, and
+
+[02:52:52] Art Bell:  
+All right. You've got your radio on, don't you?
+
+[02:52:54] Caller 44:  
+Hey, I'm on the air.
+
+[02:52:54] Art Bell:  
+Yeah, thank you. Look, I I don't want to have to tell people to do that. When you get on the air, turn it down, turn it off automatically. All right, go ahead, sir.
+
+[02:53:02] Caller 44:  
+He just seemed real genuine, and his voice almost trembled.
+
+[02:53:06] Art Bell:  
+Yeah.
+
+[02:53:06] Caller 44:  
+When he spoke about it.
+
+[02:53:07] Art Bell:  
+I know. I know. I I make the same judgment, and I we got into this argument, this argument, minutia argument about how many grains of this or that.
+
+[02:53:19] Caller 44:  
+Eh, none of that matters.
+
+[02:53:20] Art Bell:  
+But I sat and I listened to the story as a whole, and it clicked.
+
+[02:53:26] Caller 44:  
+It did. I mean, you can't make up a story like that and sound that genuine.
+
+[02:53:30] Art Bell:  
+Well, you might. You You could. You might. I. I don't look. It could be baloney, but I just lean toward thinking it was true. That's all.
+
+[02:53:39] Caller 44:  
+I do too.
+
+[02:53:39] Art Bell:  
+Anyway, we'll find out, won't we?
+
+[02:53:41] Caller 44:  
+Yes, we will.
+
+[02:53:43] Art Bell:  
+Appreciate the call.
+
+[02:53:44] Caller 44:  
+Have a good night.
+
+[02:53:44] Art Bell:  
+You too. West of the Rockies, you're on the air. Hello. Going once. Going twice. Gone. East of the Rockies, you're on the air.
+
+[02:53:53] Art Bell:  
+Hi.
+
+[02:53:54] Caller 45 (Lucky):  
+Hi. This is Lucky.
+
+[02:53:56] Art Bell:  
+Lucky? Huh?
+
+[02:53:58] Caller 45 (Lucky):  
+Yeah, in Ohio.
+
+[02:54:00] Art Bell:  
+Ohio, Lucky. Okay.
+
+[02:54:01] Caller 45 (Lucky):  
+Yeah. I was wondering last week you said something about what would happen after the creation, or after a a disaster? I mean.
+
+[02:54:13] Art Bell:  
+Yes. in other words, what would rise from the ashes of any major disaster, whatever it would be. Yes.
+
+[02:54:20] Caller 45 (Lucky):  
+Anyways, it got me thinking about the last time that there was a disaster, and I know you don't like to talk about the Bible, but
+
+[02:54:31] Art Bell:  
+No, we talk about the Bible all the time. I just don't like people quoting from the Bible directly. We don't read scripture on the air here.
+
+[02:54:38] Caller 45 (Lucky):  
+I understand.
+
+[02:54:39] Art Bell:  
+Good.
+
+[02:54:39] Caller 45 (Lucky):  
+Well, in the story of Adam and Eve, when Cain slew Abel, and then he was banished from the garden, and went into a fireland, and there he knew his wife. So she must have been on Earth at least as old as he was. Doesn't that make sense?
+
+[02:55:03] Art Bell:  
+All right, sir. I guess that is not the spirit, though, of my question. The spirit of my question would relate to a more modern disaster-economic, social-who knows? Comet slamming in, Ebola decimation, whatever might occur to a industrialized, advanced society like ours-that would set it back. The way I'm sure the Unabomber wished it would be set back. What would what would be on the other side? In other words, would society form with a distaste for technological things, technological, kind of like the revolution in China, the Mao revolution, where people who wore glasses were getting slaughtered, that kind of deal. So, what would come out on the other side? What kind of society would come out on the other side? Would that society begin immediately rebuilding its technological base? East of the Rockies, you're on the air.
+
+[02:56:10] Caller 46:  
+Yes, Mister Bell.
+
+[02:56:11] Art Bell:  
+Mister Caller.
+
+[02:56:12] Caller 46:  
+Oh, how are you doing today?
+
+[02:56:14] Art Bell:  
+I'm all right.
+
+[02:56:15] Caller 46:  
+The thing about that Bigfoot thing,
+
+[02:56:20] Art Bell:  
+Yes,
+
+[02:56:20] Caller 46:  
+Yeah, the Bigfoot thing is that the only way he can really prove it is to come up with the facts.
+
+[02:56:29] Art Bell:  
+That's what he's offering.
+
+[02:56:31] Caller 46:  
+And that's all I can say about that. Prove it. Thank you, Mr. Bell.
+
+[02:56:37] Art Bell:  
+You're welcome, Mr. Caller. Have a good morning. That's what it sounded like to me. He's hoping to do, but I am not surprised that he would be concerned about the legal implications of it for himself. I would. So you'd be you'd be sitting there weighing the the need to get this off your chest against the possible legal and real world effect that it would have on you and your family. Wouldn't you? Wildcard line, you're on the air. Hello.
+
+[02:57:14] Caller 47 (Robert):  
+Yes, Mr. Bell. This is Robert from Lincoln, Nebraska.
+
+[02:57:18] Art Bell:  
+Hi, Robert.
+
+[02:57:20] Caller 47 (Robert):  
+I called you. I talked to you just last week about the remote control, and I was listening to your Sunday show, and when you played the Bigfoot tape, I've heard those noises before.
+
+[02:57:38] Art Bell:  
+Where?
+
+[02:57:40] Caller 47 (Robert):  
+In my childhood, I lived in a small little town in Washington called Maple Valley, and Bigfoot or Big Feet used to go down by the river, about two miles away from our home, and fish in there during the night.
+
+[02:58:04] Art Bell:  
+And you've heard those sounds made then?
+
+[02:58:07] Caller 47 (Robert):  
+At various times.
+
+[02:58:09] Art Bell:  
+Well, I'll tell you. I can only tell you this: if I heard that sound, I would be gone, gone, gone. I, I don't have the apparent, what would be the word, guts of a lot of hunters. You know, to stand there with this high caliber gun and plug away at something, it would just scare the, you know, what out of me. Very simply, that sound is just-it's one of the most horrible sounds. Let me see if I've got that one queued up. Yeah, listen to this. My guest Sunday said yes, that that he believes is the absolute legitimate sound of a Bigfoot. For what it's worth, first time caller line, you're on the air. Hi.
+
+[02:59:10] Caller 48 (Pam):  
+Good morning.
+
+[02:59:11] Caller 48 (Pam):  
+Good morning.
+
+[02:59:12] Art Bell:  
+Good morning.
+
+Hi.
+
+[02:59:13] Caller 48 (Pam):  
+Hi, Art. This is Pam calling from Central Point.
+
+[02:59:15] Art Bell:  
+Yes.
+
+[02:59:16] Caller 48 (Pam):  
+And I have done some hunting here in Oregon. Believe it or not, my father was a coon hunter in the '70s.
+
+[02:59:22] Art Bell:  
+I see.
+
+[02:59:23] Caller 48 (Pam):  
+And you do a lot of hunting at night, hunting for the smaller varmints with lights.
+
+[02:59:30] Art Bell:  
+Yes.
+
+[02:59:31] Caller 48 (Pam):  
+It's a it's a done thing. My mother was also raised in Northern California, and she's a woman who I think has great conviction and is a very honest person.
+
+[02:59:44] Art Bell:  
+Yes.
+
+[02:59:45] Caller 48 (Pam):  
+And she can tell you stories about going to the river to see Bigfoot tracks.
+
+[02:59:51] Art Bell:  
+Oh, listen. Can you hold on? I've got a break here.
+
+[02:59:55] Caller 48 (Pam):  
+Sure.
+
+[02:59:55] Art Bell:  
+All right. I I don't doubt. I've heard so many stories now that I don't doubt there is something to this. I don't know what, and I don't even know if Bug's story is true. I just know that there are so many reports. There's obviously something to it. We'll be right back.
+
+[03:01:15] Art Bell:  
+Sure is off into some pretty strange territory once again this morning, as usual. We've got a caller on the line. Let's go back. Thank you for waiting, hon. You're back on the air.
+
+[03:01:26] Caller 48 (Pam):  
+Thank you, Art. Something else I'd like to say is I do believe his story. When you know, when you're young, you do things that you regret, and I've seen people do some pretty stupid stuff, and you know, hunting, killing things that they shouldn't.
+
+[03:01:40] Art Bell:  
+Sure.
+
+[03:01:41] Caller 48 (Pam):  
+But you know, and he was a young person, and I can see why he's been reluctant to come forward because of tonight. All of the, you know, what was he do? You know, what were they doing hunting in the middle night? Well, I have to tell you, I've done it.
+
+[03:01:54] Art Bell:  
+You know, a lot of people, a lot of people have done.
+
+[03:01:57] Caller 48 (Pam):  
+Right. You know, we're from small towns here in Oregon, where you know, from logging communities, and hey, you know, we've all poached deer, you know, to feed families, and you know, in the seventies, fur there was a lot of money in it, and I've hung out with the guys enough hunting that I can see where the adrenaline rush would definitely get you chasing something like that.
+
+[03:02:19] Art Bell:  
+Yep, I've got a fax here, and it's somebody else who believes it, and says, "Look, the guy who suggested they were hunting for fur really should go back and recall what was being hunted: hunted-coyotes, bobcats, etc. Hardly for fur animals. They were hunted for bounty. In some cattle, sheep country, the bounties can go very high." And I think that's right. There were some pretty serious bounties. I recall talk of that when I was younger, but I was never a hunter. I look-I appreciate your comment and everybody else's, but I kind of, you know, naive me. Remember that lady yesterday? I sort of believed the story. I don't know about the minutia, the arguments about grains of this and grains of that. I just listened to the story as a whole, and I listened to him tell it, and I thought it was-I thought it was real. Guy's not asking for any money for the story. He's not trying to squeeze money out of this somehow or another. The only thing he mentioned was legal counsel, and that I can understand. In fact, here is a fax that is worth considering. "If the story is true," this is from somebody named Dan, "and he revealed the photos and location of the graves, what do you suppose the legal ramifications would be? Would this creature be considered human or animal? Perhaps somebody in the audience with some expertise in the law could shed light on all this." Well, right, a couple of things. The photos certainly would help in that determination, but if, and I listened carefully to his story, if he was shooting at something that was covered with fur, that wasn't dressed in any human clothes, covered with fur, then I would think there would be no jury in the land that would convict them of murder. I mean, they maybe of poaching, maybe of illegally hunting with a light. Again, I'm not a hunter, so I don't. I don't. I don't know all about this, but but with regard to his legal position, I wouldn't think it would be considered murder. I know there are some people in the audience who would say, "Look, you you shot some sort of intelligent creature, and that is murder," but I would define murder as an intentional, a pre a preconsidered action. Murder involves knowing you're killing a human being, or even an intelligent life form, and that you plan to do it. Isn't that how we define murder? In degrees, there are degrees of murder. But premeditation is one very very important aspect to any of those charges of murder, manslaughter. Well, I'm not sure there there could be, I suppose, some legal ramifications to this. The fears. What would I be afraid of if I project myself into this man's position, they would dig up something. They would dig up some graves. They would do genetic testing, and what guarantees are there if there wasn't much left, but yet enough genetic material to make to do a test, and it was close enough to human genetic material, then the law might follow on with, with some sort of charge. Definitely might. Now again, I might be wrong, but I believe that with respect to the gorilla, for example, there is only one tiny part of one percentage of genetic difference measurable. It's a definite difference, but it's very very small, and so something in between a human being and and or some link might come up genetically, looking about the way we do. So I would have concerns. East of the Rockies, you're on the air. Hello.
+
+[03:06:31] Caller 49:  
+Yes, sir.
+
+[03:06:32] Art Bell:  
+Hello.
+
+[03:06:32] Caller 49:  
+About your Bigfoot story.
+
+[03:06:34] Art Bell:  
+Not mine.
+
+[03:06:35] Caller 49:  
+Oh, whoever.
+
+[03:06:36] Art Bell:  
+Yes.
+
+[03:06:36] Caller 49:  
+The only thing that bothers me about the deal is they say they were there hunting for vermins for money, and I mean that would pay pretty good, I would think, a Bigfoot. So you know, that kind of about the only thing I think about it.
+
+[03:06:52] Art Bell:  
+Well, it would depend on how you thought about it. In other words, that was not a creature for which bounty was offered.
+
+[03:06:59] Caller 49:  
+Well, but still, I mean, he said in his in his letter, he said that
+
+[03:07:05] Art Bell:  
+Let's see, coyotes were bringing fifty to a hundred dollars each, bobcats seven hundred and fifty or more. On good nights, you could average four or five hundred dollars. So that's a significant earning for a night.
+
+[03:07:21] Caller 49:  
+But I would think that a a bigfoot would bring a lot more with that, with the publicity and you know, I mean, it'd be like a a big game deal. You know, it almost
+
+[03:07:29] Art Bell:  
+Well. If you listen to what
+
+[03:07:30] Caller 49:  
+Yes,
+
+[03:07:31] Art Bell:  
+Yes, but if you listen to what he said, he was not entirely sure he had not shot a human.
+
+[03:07:39] Caller 49:  
+Well, again, you know, humans don't have aren't covered with hair and
+
+[03:07:42] Art Bell:  
+Humans don't bring bounties; they bring charges.
+
+[03:07:45] Caller 49:  
+Right, but he clearly stated that it wasn't human.
+
+[03:07:49] Art Bell:  
+Well, he didn't clearly state it. If you listen carefully, he said the face looked like a cross between a human and some other animal, but that the the organs, the sexual organs, the other organs were the same as human is what he said.
+
+[03:08:05] Caller 49:  
+I think I'd have skinned it and mounted the head on my wall myself.
+
+[03:08:08] Art Bell:  
+All right. Well, thanks for that wisdom. I'd have skinned it and mounted the head on my wall. Boy, a lot of big game hunters out there we're talking to this morning. Such wisdom. Gonna put the head on my wall. West of the Rockies, you're on the air. Hello. Going once, going twice. A wild card line. You are on the air. Hi.
+
+[03:08:39] Caller 50 (Charlie Liberal):  
+Charlie, liberal in California.
+
+[03:08:42] Art Bell:  
+Well, then again, there are some heads that would look all right on the wall. Yes, Charles.
+
+[03:08:45] Caller 50 (Charlie Liberal):  
+First of all, I hate hunters. I think they're animals, vicious Neanderthals, very, very backward people. Someone who could get enjoyment out of shooting an innocent creature, I think is absolutely disgusting, perverse. Anyway, hey, personal question for you. We were talking about this this virus, you know, that infected the the primates.
+
+[03:09:10] Art Bell:  
+There are now three more that have come down with it, and they are saying they may have to eliminate the entire population.
+
+[03:09:16] Caller 50 (Charlie Liberal):  
+Let me ask you. Let me ask you a question. If there were a virus that that struck in the United States that it that we could you know judge down to a certain area, certain geographic area, would you be in favor of cutting those people off, installing the military, and perhaps say eliminating this group of people in order to keep the virus from spreading? Or would you consider that to be communistic? Or what would be your feelings on dealing with that?
+
+[03:09:47] Art Bell:  
+Now you're describing the scenario and outbreak.
+
+[03:09:49] Caller 50 (Charlie Liberal):  
+Exactly.
+
+[03:09:52] Art Bell:  
+What are your feelings? It would depend on what I suppose what the scientists were telling me, Charles. But the bottom line, of course, would be if there was a near sure Result that the general population would be infected, that 90% would die, then you would be weighing the rights of the many versus the rights of the few, and I think that gives you your answer. But it would be very hard, Charles.
+
+[03:10:14] Caller 50 (Charlie Liberal):  
+Well, yeah, I would agree with that to an extent, and I think unfortunately there are there are people out there who do not who do not understand that people in the government, sometimes, including the president on down, sometimes have to make decisions between two evils: one being one being terribly evil, the other one being not as evil. And sometimes you have to sometimes you have to make that decision. It's not a good decision.
+
+[03:10:42] Art Bell:  
+Well, some some sometimes, Charles, people in the government view as evil things that you, well, I, for example, might not.
+
+[03:10:51] Caller 50 (Charlie Liberal):  
+Exactly, and sometimes they make mistakes like that. But I don't think they're made out of maliciousness. I think that sometimes people with good intent, good intentions, make terrible mistakes. But this is a, you know, this is a situation.
+
+[03:11:05] Art Bell:  
+Do you think they asked Janet Reno this the other day on Meet the Press on Sunday? If you could go back and do it again, would you do it differently? Let me ask you that about Waco. I've heard you spout off on Waco a million times, but if you could go back and act in a different way from the government's point of view, would you?
+
+[03:11:24] Caller 50 (Charlie Liberal):  
+The only, you want to know something? The only mistake the government made, in my opinion, was using the military vehicles to take down the building, and I think they I think they should have done better investigative type work and maybe try to get him outside. But once those people took over that building, my belief is that they waited. They waited fifty something days, which is the which is showing extreme patience. So I don't know. I I think that you know you wait you wait long as long as you can, but then you have to take some type of action. I think fifty something days is very very long to wait. So my my analysis of it is that the the military vehicles were wrong, but I do not I I can't blame the government. I don't think they they were completely wrong in this.
+
+[03:12:14] Art Bell:  
+Do you think that there will?
+
+[03:12:15] Caller 50 (Charlie Liberal):  
+I think they were very patient.
+
+[03:12:16] Art Bell:  
+Do you think just your best guess? Do you think there'll be repercussions this April nineteenth, this Friday?
+
+[03:12:23] Caller 50 (Charlie Liberal):  
+Yes, and I think I think some people are going to blame. I don't think you'll have anything as big as as what happened in Oklahoma, but I think you'll have some small incidents, and I think it's terrible how how people blame that on the government. I'll tell you this though: if you have another Oklahoma, you are going to have a semi civil war in this country, and who you know who you have to blame it on? Blame it on the extremists because it's not the government's fault.
+
+[03:12:48] Art Bell:  
+All right, I I agree with that last part. Another Oklahoma-sized incident, God help us, would bring about. He said a semi civil war. I don't know what it would bring. It would bring something awful. It would bring something awful. Is it possible? Yes. Oh, yeah. Is it probable? I don't know that I'd go that far. Possible, definitely. It's got to stop. The collision that I've been warning and talking about for so long is inevitable if we don't if we don't change our direction. I just see it coming, and I've described it as two freight trains coming at each other with unstoppable motion and inertia. And I've not yet seen anything that's going to get in the way or prevent the collision if we continue on this course.
+
+[03:13:55] Art Bell:  
+Now back to the phones. First time caller line, you're on the air. Hi.
+
+[03:14:11] Caller 51:  
+Yes, sir.
+
+[03:14:12] Art Bell:  
+Hi.
+
+[03:14:13] Caller 51:  
+Over in L.A.
+
+[03:14:14] Art Bell:  
+Yes, sir.
+
+[03:14:15] Caller 51:  
+Last night you were using on the support that Clinton is evoking from the female population. It's about a twenty seven point difference between Clinton and Dole as far as females are concerned.
+
+[03:14:28] Art Bell:  
+Yes. Uh huh.
+
+[03:14:28] Caller 51:  
+During the one of the campaign debates, the CNN CNN people set up a set of people, female on one side and male on the other. I guess.
+
+[03:14:39] Art Bell:  
+I remember that. Yes, and they all had little buttons they could press.
+
+[03:14:43] Caller 51:  
+Right. When they did that in the campaign discussion, somebody you know was putting up a point about education.
+
+[03:14:51] Art Bell:  
+Yes.
+
+[03:14:52] Caller 51:  
+You could always see the female line head upward. Yep. You know, depending on what was being said. Right. And it seems to me that if you look at the photo ops that the president and the first lady have put out for the last six or seven months, being in classroom settings or having children in the Oval Office behind the president when he's signing something or other.
+
+[03:15:14] Art Bell:  
+Yes.
+
+[03:15:15] Caller 51:  
+He's sending out messages to the female population, and it seems to me that that's reaping benefits for for him.
+
+[03:15:24] Art Bell:  
+Well, that's that just shows that he knows what he's doing as being a politician. Now, I remember, and I know you do too, Ronald Reagan, George Bush, other Republican presidents, who have at various times during signings of bills lined up police officers behind them, and other groups that they thought would be favorable, favorably receive. Right.
+
+[03:15:46] Caller 51:  
+Exactly. That's why I'm.
+
+[03:15:49] Art Bell:  
+No, it's a good it's a good observation. Thank you very much. And I would rather believe that that is the message that's resonating so heavily with females, as opposed to the difference in appearance between the two men, but I continue to suspect that that is also a factor. First-time caller line, you're on the air. Hi.
+
+[03:16:12] Caller 52:  
+Good morning, sir.
+
+[03:16:13] Art Bell:  
+Hello, where are you?
+
+[03:16:14] Caller 52:  
+This is down in Flint, Michigan.
+
+[03:16:16] Art Bell:  
+Where? Oh, in Flint, Michigan. All right.
+
+[03:16:18] Caller 52:  
+Yeah. I'm shocked that I'm through. Honestly, I've been trying so long.
+
+[03:16:24] Art Bell:  
+Well, you're in.
+
+[03:16:25] Caller 52:  
+Great. Have you have you got any information regarding the decoding of the Beacon Stone artifact?
+
+[03:16:30] Art Bell:  
+The what?
+
+[03:16:31] Caller 52:  
+It's called the Beacon Stone.
+
+[03:16:34] Art Bell:  
+No, never heard of it.
+
+[03:16:35] Caller 52:  
+Crystal Rock.
+
+[03:16:36] Art Bell:  
+Never heard of it.
+
+[03:16:38] Caller 52:  
+There's a guy in Seattle decoding it on his computer. Getting images from it.
+
+[03:16:48] Art Bell:  
+Oh no! Now I've certainly heard a lot of stories about objects, particularly crystal and glass, that they speculate are able to retain a sort of a memory, an image, possibly even sounds or pictures. I know that sounds odd to a lot of people, but there's there is a lot of work being done in this area, and crystal would have particular properties in in that in that vein.
+
+[03:17:18] Caller 52:  
+Yeah, that's what's coming out of it.
+
+[03:17:19] Art Bell:  
+Yeah,
+
+[03:17:21] Caller 52:  
+Pictures.
+
+[03:17:22] Art Bell:  
+Well, that's very interesting. I'll see what I can find out about it and follow up on it. But yes, there is quite a bit of legitimate research now being done into the retention of memories or sounds or visual images with regard to material objects, it's a really weird science. But believe me, they're doing a lot of research. So I'll check into that one. East of the Rockies, you're on the air. Hello.
+
+[03:17:48] Caller 53 (Larry):  
+Hey, Art?
+
+[03:17:49] Art Bell:  
+Hello.
+
+[03:17:50] Caller 53 (Larry):  
+This is Larry, Mobile.
+
+[03:17:51] Art Bell:  
+Hello, Larry. Mobile, Alabama.
+
+[03:17:53] Caller 53 (Larry):  
+Yes, sir. Are we still on the air?
+
+[03:17:54] Art Bell:  
+I hope so.
+
+[03:17:55] Caller 53 (Larry):  
+Yeah, I can't get you here. They change. They take you off at 4 a.m.
+
+[03:17:59] Art Bell:  
+Well, that's because they go to a morning show.
+
+[03:18:01] Caller 53 (Larry):  
+I guess so. About the Bigfoot thing.
+
+[03:18:05] Art Bell:  
+Yes.
+
+[03:18:05] Caller 53 (Larry):  
+I dabble in photography, and it just seems like he mentioned Polaroid pictures. The only problem there is they could be doctored up slightly.
+
+[03:18:15] Art Bell:  
+Well, I thought that Polaroids were generally, particularly then, if you could date them, very, very difficult to doctor. Well, Polaroids particularly difficult to doctor.
+
+[03:18:27] Caller 53 (Larry):  
+You may be right there. You may have me on that.
+
+[03:18:29] Art Bell:  
+In other words, if they're able to date photographs,
+
+[03:18:32] Caller 53 (Larry):  
+Yeah,
+
+[03:18:32] Art Bell:  
+To the time period that he talked about, Huh. I think then, and and I recall pretty well, Polaroids were regarded as as legitimate then.
+
+[03:18:42] Caller 53 (Larry):  
+Uh huh. Well, you may have me on that. Yeah, I tend to believe him. He sounds very real. Is there? Did he indicate where this happened? The state, or was could that even be talked about?
+
+[03:18:52] Art Bell:  
+I I know where it happened, and I know where he is, but I I have given my word, so.
+
+[03:18:59] Caller 53 (Larry):  
+Yeah, that can't be revealed. The only other problem I have, and like I say, I tend to believe him, but there's always that element of suspicion. Of course. 20-plus years, what, '73? So that's what, 26 years, 23 years. No, six now. Why did it wait this long to come out? Is that a viable question?
+
+[03:19:19] Art Bell:  
+Yeah. Well, it's a viable question, but it has a viable answer. Huh. And for me, that would be. I know that at my age, I'm fifty.
+
+[03:19:27] Caller 53 (Larry):  
+Sure.
+
+[03:19:28] Art Bell:  
+I'll be fifty one in June.
+
+[03:19:30] Caller 53 (Larry):  
+I just turned forty.
+
+[03:19:31] Art Bell:  
+Yeah. Well, there you are. Another ten years. During the next ten years, you'll begin to think more and more about what you've done in your life.
+
+[03:19:39] Caller 53 (Larry):  
+Yeah.
+
+[03:19:40] Art Bell:  
+And people do that, and so you know, we've had a lot of things like that lately in the news. If you recall, people who did things or memories that were old that come flooding back, and each time people ask the same question: Why would they come forward after all this time? And the answer is: Things weigh on people as they get older.
+
+[03:19:59] Caller 53 (Larry):  
+The old conscience gets to you.
+
+[03:20:01] Art Bell:  
+Well, yeah, sure.
+
+[03:20:03] Caller 53 (Larry):  
+Well, it's mighty interesting. I tell you, this big thing's been around for all these God knows how many years.
+
+[03:20:07] Art Bell:  
+Yep.
+
+[03:20:08] Caller 53 (Larry):  
 It's like the UFO thing. If anything could come out, if this could be 90% solved, it would be worth all the effort.
 
-[02:52:57] Art Bell:  
-I I couldn't agree more. Thank you. Even if we got the photographs, and they went to the gravesites and got DNA evidence that was not that could not be explained, I would imagine they'd get much more than that after all these years. But as long as it was buried, not available to scavengers, I would think there would be that much. Even if all they found was bones, they'd get DNA. I think. I mean, they can close to getting dinosaur DNA, right? So something just 20 years ago, I would think, would yield DNA. It would be nice to see something settled about it. I quite agree. I mean, this is a story that stands out because it offers proof, or the possibility of proof. So naturally, it does stand out a little bit. Very interesting. And you're talking to somebody who sat here and listened to a lot of truth or trash stories over the years. But I've been fooled. I've been fooled. I can be fooled. I'm naive. You heard that, lady. I just long to have this kind of thing settled. I feel for him. No, Bill Clinton. I'm not going to say I feel his pain, but I feel and understand the fact that he wants to get this settled in his life. Wouldn't that make sense to you? It does to me. I think, after having listened to this tonight, I'd probably have the same reaction, Bugs. Frankly, listening to the people, I probably would have the same reaction. Now, good night.
+[03:20:14] Art Bell:  
+I I couldn't agree more. Thank you. Even if we got the photographs, and they went to the gravesites and got DNA evidence that was not that could not be explained, I would imagine they'd get much more than that after all these years. But as long as it was buried, not available to scavengers, I would think there would be that much. Even if all they found was bones, they'd get DNA. I think. I mean, they can close to getting dinosaur DNA, right? So something just 20 years ago, I would think, would yield DNA. It would be nice to see something settled about it. I quite agree. I mean, this is a story that stands out because it offers proof, or the possibility of proof. So naturally, it does stand out a little bit. Very interesting. And you're talking to somebody who sat here and listened to a lot of truth or trash stories over the years. But I've been fooled. I've been fooled. I can be fooled. I'm naive. You heard that, lady. I just long to have this kind of thing settled. I feel for him. No, Bill Clinton. I'm not going to say I feel his pain, but I feel and understand the fact that he wants to get this settled in his life. Wouldn't that make sense to you? It does to me. I think, after having listened to this tonight, I'd probably have the same reaction, Bugs. Frankly, listening to the people, I probably would have the same reaction.
+
+[03:21:55] Art Bell:  
+West of the Rockies, you're on the air. Hello.
+
+[03:21:57] Caller 54 (Bill):  
+Good morning, Art.
+
+[03:21:57] Art Bell:  
+Morning.
+
+[03:21:58] Caller 54 (Bill):  
+This is Bill in Portland, Oregon.
+
+[03:22:00] Art Bell:  
+Hi, Bill.
+
+[03:22:00] Caller 54 (Bill):  
+And I was listening to this Bigfoot quandary all night long, and after having listened to you for years, I know you're going to weigh everything very carefully. But if there was any way that you could anonymously put this gentleman in touch with the research group,
+
+[03:22:21] Art Bell:  
+well, I offered to do that.
+
+[03:22:22] Caller 54 (Bill):  
+Well, hopefully he'll he'll look at it from that direction, and maybe he can stay anonymous.
+
+[03:22:29] Art Bell:  
+Well, I can give him the information. Yeah, I can certainly give him that number and leave that choice with him. That much I can do, and will do.
+
+[03:22:39] Caller 54 (Bill):  
+Tough, tough questions for you to answer tonight.
+
+[03:22:41] Art Bell:  
+Yeah, that's right. Listen, the show is over. Perhaps thankfully so. I'm beginning to be pained here. So you get the honors. Do it.
+
+[03:22:50] Caller 54 (Bill):  
+Well, thank you, sir. Good night, America.
+
+[03:22:52] Art Bell:  
+And from the high desert to you all, thank you very much. Now, good night.

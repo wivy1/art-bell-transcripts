@@ -2,7 +2,7 @@
 **Date:** 2001-08-01  
 **Host:** Art Bell  
 **Guests:** Steven M. Greer, Sylvia Browne  
-**Topics:** UFO Disclosure, Psychic Abilities, Open Lines  
+**Topics:** UFO Disclosure, Psychic Abilities, Open Lines
 
 [00:00:31] Art Bell:  
 From the High Desert and the Great American Southwest. Did you? Good evening, good morning, good afternoon, wherever you may be across this great land of ours and well beyond. I'm Art Bell, back with my back, sort of, and I'll tell you all about that as time goes on. We've got a lot of business to take care of, so let's get it on. KMZC FM in Winfield, Texas, 94.3 on the FM dial. Welcome, that's KMZC in Winfield, Texas. Good to have you aboard. KOKP in Perry, Oklahoma, 1220 on. Make that 1020 on the dial. 1020 in Perry, Oklahoma, and KRLN in Canon City, Colorado, 1400 on the dial. Welcome to the program as well. That's three more as we head so rapidly now. We're that far away from 500 affiliates, a mark I've been wanting to achieve for a long, long time. All right, tonight we have business. The campaign for disclosure man, Dr. Steven Greer, is here and will be with us shortly, and he'll update us on what's been going on. And that's a lot. He had the press conference. You recall the National Press Club in Washington D.C. We'll follow that in the next hour by a couple of hours of Sylvia Browne, and then we'll do some open lines and I'll tell you everything that's going on. In the meantime, here I sit with an ice pack on my back, and we'll see how it goes tonight. Hopefully, okay. It's been quite an odyssey. At any rate, coming up in a moment, Dr. Steven Greer.
@@ -613,1644 +613,1653 @@ Sylvia, hold on. We're at the bottom of the hour. All right, and we'll be right 
 [01:05:26] Art Bell:  
 Sylvia Browne is my guest. Do you wonder what it would be like to have a lot of psychic talent? I mean, more than just average, just almost burdened with psychic talent. That's Sylvia Browne, and she'll be right back.
 
-[01:06:06] Art Bell:  
+[01:05:38] Art Bell:  
 Once again, Sylvia Browne. I'm Art Bell on Coast to Coast AM. Sylvia, welcome back.
 
-[01:06:11] Sylvia Browne:  
+[01:05:43] Sylvia Browne:  
 Oh, it's good to be back.
 
-[01:06:12] Art Bell:  
-Sylvia, do you... This is hard to put into words. Do you receive this just in the normal process of thinking? I mean, we all have imaginations, and we can let our minds wander, and various things will occur to us. Is... does it occur to you in that manner?
+[01:05:45] Art Bell:  
+Sylvia, do you... This is hard to put into words. Do you receive this just in the normal process of thinking? I mean, we all have imaginations, and we can let our minds wander, and various things will occur to us. Is... does it occur to you in that manner? When you get - when you do a reading on somebody, or you get information on that person,
 
-[01:06:33] Sylvia Browne:  
+[01:05:51] Sylvia Browne:  
+right?
+
+[01:05:51] Art Bell:  
+Specifically, how does it come to you?
+
+[01:05:55] Sylvia Browne:  
+You know, Art, that has been probably the most validly asked question over all of my life, and it's the hardest for me to answer because I don't know how to answer it because it's just me. It just comes through my head. I mean, I just open my mouth. I don't even have to think. It just comes. It's almost as if I were a tube.
+
+[01:06:22] Art Bell:  
+Huh.
+
+[01:06:45] Sylvia Browne:  
 Yeah, but it's almost instantaneous. And over the years, I've learned how to discern, you know, what is Sylvia's thoughts aside from what's going on with Art. You see what I mean?
 
-[01:06:44] Art Bell:  
+[01:06:56] Art Bell:  
 I see exactly what you're saying, yes.
 
-[01:06:46] Sylvia Browne:  
+[01:06:58] Sylvia Browne:  
 I know how to differentiate. I've gone into the reading room or done lectures or been writing my books or whatever, and I can be having a temperature or what, and that seems to operate independently of me.
 
-[01:07:04] Art Bell:  
+[01:07:16] Art Bell:  
 Independently of you. So, in other words, it doesn't really matter your physical or emotional.
 
-[01:07:09] Sylvia Browne:  
+[01:07:21] Sylvia Browne:  
 That's right. So, we might have our own issues, as we all have, but that in itself, you know, my staff often says it, not to be you know macabre, but when Sylvia dies, we could put her head on the desk and her mouth would move. You know, I mean,
 
-[01:07:25] Art Bell:  
+[01:07:37] Art Bell:  
 Yes.
 
-[01:07:26] Sylvia Browne:  
+[01:07:38] Sylvia Browne:  
 It's just you know Sylvia can have her own issues about her life, her personal life, her family, but when I'm dealing with a client, that seems to be up apart. I had one, excuse me, a doctor tell me that he thought. In fact, this is Doctor Renick, who now works for the Justice Department, said that he really was convinced. He's a psychiatrist. He believed that I was using the limbic brain, which is the old brain. He said I'm convinced that that's the part of the brain that you're probably using. That people used to use, let's say that's what kept them from or saving them, knowing that there was a saber tooth tiger out there or whatever it was.
 
-[01:08:09] Art Bell:  
+[01:08:21] Art Bell:  
 Sure.
 
-[01:08:10] Sylvia Browne:  
+[01:08:22] Sylvia Browne:  
 He said, and probably you kept that limbic brain alive, or your family did, or there's some component part that kept the limbic brain alive.
 
-[01:08:21] Art Bell:  
+[01:08:33] Art Bell:  
 But as I understand that aspect of the brain, it was a fight or flight kind of instinctual animal instinctual thing. That, for example, you knew you were in danger.
 
-[01:08:31] Sylvia Browne:  
+[01:08:43] Sylvia Browne:  
 Absolutely.
 
-[01:08:32] Art Bell:  
+[01:08:44] Art Bell:  
 But I wonder how you make the jump from that.
 
-[01:08:34] Sylvia Browne:  
+[01:08:46] Sylvia Browne:  
 Well, I think culturally, and the way society moves, God only knows we need flight and fright now. Although it's in a different way, it's whether it's economy or
 
-[01:08:46] Art Bell:  
+[01:08:58] Art Bell:  
 Yes.
 
-[01:08:46] Sylvia Browne:  
+[01:08:58] Sylvia Browne:  
 Whether it has to do with panic, anxiety attacks, or illnesses, or you know where you're going to move. It's not well. It's different, but it's still that survival mechanism that's operating.
 
-[01:08:59] Art Bell:  
+[01:09:11] Art Bell:  
 But how does it cross over to be able to receive information about others, and where do you think that information is actually? I Sylvia, have you ever heard a remote viewer describe how they do what they do?
 
-[01:09:16] Sylvia Browne:  
+[01:09:28] Sylvia Browne:  
 Absolutely, we've done it.
 
-[01:09:17] Art Bell:  
+[01:09:29] Art Bell:  
 So then, I'm not so sure there's a great difference between what you do.
 
-[01:09:22] Sylvia Browne:  
+[01:09:34] Sylvia Browne:  
 Absolutely, I think you're absolutely right.
 
-[01:09:24] Art Bell:  
+[01:09:36] Art Bell:  
 Really,
 
-[01:09:25] Sylvia Browne:  
+[01:09:37] Sylvia Browne:  
 I think you're absolutely right on target.
 
-[01:09:28] Art Bell:  
+[01:09:40] Art Bell:  
 Because they also have to differentiate, crush the personal ego, so that their own imaginations don't interfere.
 
-[01:09:35] Sylvia Browne:  
+[01:09:47] Sylvia Browne:  
 That I know that you're sitting in a chair, holding on. That I see your things around you. That know the clock. I mean, I have to know that. You see what I'm saying? I don't know if that's any different. The only thing that I do do is take it a step further. Because look, all time I'm convinced goes in a circle, and all I do is just push the circle a little farther. Okay, now he's in the chair. Now he's reclining. Then he'll get up. Then he'll go to bed. You see what I mean? I have to keep going.
 
-[01:10:13] Art Bell:  
+[01:10:25] Art Bell:  
 Time is a circle.
 
-[01:10:15] Sylvia Browne:  
+[01:10:27] Sylvia Browne:  
 Yes.
 
-[01:10:17] Art Bell:  
+[01:10:29] Art Bell:  
 A circle. That's an interesting concept. What do you mean by a circle? A circle implies that you're coming back to where you were, or could come back to where you are.
 
-[01:10:24] Sylvia Browne:  
+[01:10:36] Sylvia Browne:  
 I think you've all. I think we've always thought of time as linear.
 
-[01:10:28] Art Bell:  
+[01:10:40] Art Bell:  
 Yes.
 
-[01:10:29] Sylvia Browne:  
+[01:10:41] Sylvia Browne:  
 But I don't think that that's true. I mean, you know, we say things like history repeats itself, and you know, what goes around comes around. We have all those wonderful sayings, but I found that life repeats its patterns.
 
-[01:10:42] Art Bell:  
+[01:10:54] Art Bell:  
 We do have a lot of circle sayings, don't we?
 
-[01:10:44] Sylvia Browne:  
+[01:10:56] Sylvia Browne:  
 Oh, sure, we do.
 
-[01:10:46] Art Bell:  
+[01:10:58] Art Bell:  
 You're right.
 
-[01:10:47] Sylvia Browne:  
+[01:10:59] Sylvia Browne:  
 You know, and we keep doing the same dumb circles. We all do. But I have always thought that I think God now is in circular form, and I think that's very hard for us to understand unless we step out of the circle, then we can see it. But everything is circular, I think, for God. Everything is going on the same record at the same time.
 
-[01:11:10] Art Bell:  
+[01:11:22] Art Bell:  
 Huh? Does that mean personally? Does that mean as a?
 
-[01:11:16] Sylvia Browne:  
+[01:11:28] Sylvia Browne:  
 I think it's personally and universally
 
-[01:11:18] Art Bell:  
+[01:11:30] Art Bell:  
 And universally and it's all circles.
 
-[01:11:21] Sylvia Browne:  
+[01:11:33] Sylvia Browne:  
 Absolutely.
 
-[01:11:23] Art Bell:  
+[01:11:35] Art Bell:  
 Oh, that's fascinating. All right, then. In effect, would you not be afraid to say that what you're doing is really, in effect, remote viewing? Oh, are they interchangeable?
 
-[01:11:39] Sylvia Browne:  
+[01:11:51] Sylvia Browne:  
 Absolutely. I think that that yes, and I think it's remote viewing of your chart. Even see, would it matter if remote viewing were that you're at a fountain now and I'm on a hill, but I know that you're at the fountain? Or would I then take it further and say he's going to come down off the mountain and go into the chalet. It is a remote viewing.
 
-[01:12:03] Art Bell:  
+[01:12:15] Art Bell:  
 Well, then is all knowledge, Sylvia, in the psychic records?
 
-[01:12:09] Sylvia Browne:  
+[01:12:21] Sylvia Browne:  
 It is everything that man does. Everything that man does is accessible, because God already knows what man and woman is going to do. It's just our learning process that feeds data back. We're the experiencing part of God, that is not only learning, let's say our lessons, but I think we're feeding back the information for a God that is intellectual. And let's say, for lack of a better way to put it, we're the emotional side of God, experiencing for God. You see, everything is in duplications, in duality. We know we have a left and right brain. Let's say hypothetically God is left brain, we're right brain. So we're the emotional side of God, feeding data back.
 
-[01:13:02] Art Bell:  
+[01:13:14] Art Bell:  
 Why did you decide to do with your talent what you have done? I mean, you're all over the media. I see you even on pay per view. Gee, you're everywhere now. What made you take the career path you have taken?
 
-[01:13:14] Sylvia Browne:  
+[01:13:26] Sylvia Browne:  
 Well, I think I'm 65 for one thing, and I think that after 48 years of research and constantly, I think it's like a scientist when you keep seeing something reproduced constantly, whether it's death and dying or like my new book, Past Lives, Future Healing, and you keep seeing that there's cures that are constantly being our people are constantly being cured and helped by past life knowledge. I said to myself, I don't care how much flack I get if this is going to help one person, ten people, which has helped I can't even tell you. Why not put it out there?
 
-[01:13:53] Art Bell:  
+[01:14:05] Art Bell:  
 So then, your view is that truly, then the circle applies here as well.
 
-[01:14:00] Sylvia Browne:  
+[01:14:12] Sylvia Browne:  
 Oh, certainly. We go round and round. We are reincarnated. You know, when people say and you know, you and I are not that much different. When people say, "What do you think of your detractors?" Well, who doesn't have a detractor?
 
-[01:14:13] Art Bell:  
+[01:14:25] Art Bell:  
 That's right.
 
-[01:14:15] Sylvia Browne:  
+[01:14:27] Sylvia Browne:  
 You really believe it, and it hurts people, I mean, it helps people, but it hurts them. Like I said, if I swear to God to you, or if you were helped by a purple spotted giraffe, and I could get a hold of one, I'd bring it in. I don't care what it is, as long as it helps you.
 
-[01:14:35] Art Bell:  
+[01:14:47] Art Bell:  
 Is it possible? I mean, take my situation for example. As you know, I've been off with a bad back. Here I am back. My back continues to be bad. It's not well, and I don't want to fool people into thinking that. And the doctors say it's not going to get better. So I'm faced with an interesting situation here. I'm avoiding surgery like the plague until I can't walk. I'm not going to get surgery. I'm just not.
 
-[01:14:59] Sylvia Browne:  
+[01:15:11] Sylvia Browne:  
 And I don't blame you for that. And I work with 350 actual MDs, and most of them, especially the orthopedic men, are the really good ones. Are the first ones to say that's the last thing you want to do.
 
-[01:15:13] Art Bell:  
+[01:15:25] Art Bell:  
 Yeah, well, it is last thing I want to do. Anyway, is it possible to psychically heal?
 
-[01:15:19] Sylvia Browne:  
+[01:15:31] Sylvia Browne:  
 Absolutely, it is. And it also, even if you don't believe it, to say when you go to bed at night, if there's anything that I'm carrying over from this life or a past life, and even if you don't believe in that, say I want it to be released in the white light of the Holy Spirit, or whatever your belief may be: Buddha, God, Spirit, consciousness, white light of love. I'm telling you the truth. It begins to, you know, go away. I know what happened to you, whether you believe it or not. You were run over by a cart, and you were crippled in a past life. You got to a certain part in your life, and your cell memory said, "Oh, well, he did it once. Let's fix him again." Now I don't mean psychosomatically, because the cells have memory.
 
-[01:16:16] Art Bell:  
+[01:16:28] Art Bell:  
 Well, then I don't see what can be done about that. In other words,
 
-[01:16:22] Sylvia Browne:  
+[01:16:34] Sylvia Browne:  
 Because if you speak to your cells and they release it, see, I never believed until I started doing this some 25 years ago, that cells actually are sentient. I never, if somebody would have said that to me, I would have said, "Yeah, you know. And ladybugs talk to you." I didn't realize that every cell in your body was sentient.
 
-[01:16:45] Art Bell:  
+[01:16:57] Art Bell:  
 Well, I didn't either. I know that there is certainly a cellular memory. There's enough proof on the table.
 
-[01:16:50] Sylvia Browne:  
+[01:17:02] Sylvia Browne:  
 Absolutely.
 
-[01:16:51] Art Bell:  
+[01:17:03] Art Bell:  
 With regard to that, and somehow or another, organs that were in one person impart memories in another person.
 
-[01:16:57] Sylvia Browne:  
+[01:17:09] Sylvia Browne:  
 Oh yeah, and I can tell you about a woman who came out of surgery with a heart implant and wanted a beer and a cigarette, and never in her life smoked or drank, and the man that she'd gotten heart from did.
 
-[01:17:10] Art Bell:  
+[01:17:22] Art Bell:  
 I know.
 
-[01:17:10] Sylvia Browne:  
+[01:17:22] Sylvia Browne:  
 I mean, there's case after case, but
 
-[01:17:13] Art Bell:  
+[01:17:25] Art Bell:  
 I know. So, so then our cells must have cell memory. Well, is it cell memory or are they part of the overall process? You know, I'm told Sylvia, you can remove a half of a person's brain, and they're still functional. There are people walking around like that. So, could other parts of our body or our body as a whole have some sort of memory? I guess the answer is obviously yes.
 
-[01:17:41] Sylvia Browne:  
+[01:17:53] Sylvia Browne:  
 Yeah, and you know that old corny expression that, as corny as it sounds, is so true. It's probably one of the greatest truisms: is mind over matter. Because you see, we just use the mind, but the soul also has memory. Whether you want to call it the ka, the atman, the oversoul, has the memory and the ability to rejuvenate itself. It really is the mind, soul, or the soul mind taking charge and saying, "Look, I might have had something happen to me in a past life. I'm certainly going to do physical therapy. I'm going to take some oil to help me lubricate. Because you're honestly, you need you really need like an oil and lube job. You're stiff as a board.
 
-[01:18:25] Art Bell:  
+[01:18:37] Art Bell:  
 I know that's what I need an oil lube job. Oh, that's funny. So you're saying I got run over in a past life, huh?
 
-[01:18:36] Sylvia Browne:  
+[01:18:48] Sylvia Browne:  
 You did with a cart. I mean, you didn't die from it, but you were paralyzed. Now, let me tell you this, and this is not to make you feel good, but you're not going to be paralyzed with this. You're not gonna be in a walker, wheelchair, whatever.
 
-[01:18:50] Art Bell:  
+[01:19:02] Art Bell:  
 I was using a walker here in the house during the worst of this. A wheelie walker my wife got for me. It's the only way I could get around.
 
-[01:18:57] Sylvia Browne:  
+[01:19:09] Sylvia Browne:  
 I know. And see, people don't realize unless they've had their back go out. If you sneeze, if you cough, if you laugh, I mean, people do not realize what a part of the back. I mean, what it does to you. And he said, please don't make me laugh. Don't make me cough. Don't make me do anything.
 
-[01:19:14] Art Bell:  
+[01:19:26] Art Bell:  
 No, listen. No, I could go on and on. No turning over. Uh-huh. No moving around. No quick moves. No. And even sometimes, if you don't do anything at all, and you're in the best position you've been able to find, it would still go.
 
-[01:19:28] Sylvia Browne:  
+[01:19:40] Sylvia Browne:  
 Yeah.
 
-[01:19:29] Art Bell:  
+[01:19:41] Art Bell:  
 Oh yeah. Yeah.
 
-[01:19:31] Sylvia Browne:  
+[01:19:43] Sylvia Browne:  
 Yeah. Yeah.
 
-[01:19:32] Art Bell:  
+[01:19:44] Art Bell:  
 So that's interesting. A past life, then.
 
-[01:19:35] Sylvia Browne:  
+[01:19:47] Sylvia Browne:  
 Yes, and even you see, I say to people, it doesn't matter if you don't believe it. I've had enough detractors who say, I say, okay, but what do you have to lose? Just try it. You know, I mean, if you try it, what you know, what have you lost? What three minutes a night? You go to bed and you surround yourself with a white light and you say, look, what? Because God knows we take in enough negativity in a day time. In one day, what about all the lives we build up?
 
-[01:20:05] Art Bell:  
+[01:20:17] Art Bell:  
 That's true. We do. We take in a lot of negativity during one day. Yeah, absolutely, a lot of it. Sure, life is full of it. You know, it's full of challenges and negativity, and it's your challenge to get through it.
 
-[01:20:18] Sylvia Browne:  
+[01:20:30] Sylvia Browne:  
 And you could be the happiest person in the world, and walk around as a sponge and absorb it from somebody else, and you don't even know you've got it.
 
-[01:20:28] Art Bell:  
+[01:20:40] Art Bell:  
 And past lives, or something about past lives, you're able to discern that about somebody in a reading.
 
-[01:20:34] Sylvia Browne:  
+[01:20:46] Sylvia Browne:  
 Yeah, when I did the Showtime the pay per view,
 
-[01:20:40] Art Bell:  
+[01:20:52] Art Bell:  
 Yes,
 
-[01:20:40] Sylvia Browne:  
+[01:20:52] Sylvia Browne:  
 This man who was literally 12 years, and I have this phobic, I really phobic reaction of please don't ever let me know who the person is. So the producer just picked somebody and sent him up to my apartment, and the guy sat down, and I said, "You have this thing about breathing, and you have asthma, and you feel like you're choking, and you haven't gotten out of your house for 12 years, and nodding yes, yes, yes, yes. And I said, I don't care if you believe me. I said you were in the civil, not civil war. You were in the French Revolutionary War. You weren't part of the bourgeoisie. They shipped you, they shoved you because of their fanaticism. They shoved you on a cart. They put you up on the scaffolding. You didn't get your head cut off, which probably would have been better, have been faster. They strung you up. They put a rope around your neck and they let you dangle. They didn't even have a trap door. Whereas I've got biggest saucers and I could. It's not that I could read minds, but he was like, this is a good story, and I think she's probably a nice lady, but so what? And I said, okay, you don't have to believe me, Ken. I said, but from this moment on, you will not be afraid to fly. You will be able to come to Vegas where I am. And I said, just put the white light around you. Well, damn if he didn't show up in Vegas. And he said to everybody, I'm cured. I don't know what she did, but he said it just released it.
 
 Now detractors will say this is a healing story for the mind. I heard them all. I know it isn't, but let's say hypothetically, for sake of argument, it is. Who the hell cares? If I give you a sugar pill and cures you, are you going to call me up and scream at me? Although I know it's valid because the soul knows if you're lying to it. It really knows. There's a truth alarm that goes off.
 
-[01:22:35] Art Bell:  
+[01:22:47] Art Bell:  
 Well, that's really interesting. So this information about another's past life comes to you, I would think, as easily as
 
-[01:22:47] Sylvia Browne:  
+[01:22:59] Sylvia Browne:  
 The future,
 
-[01:22:48] Art Bell:  
+[01:23:00] Art Bell:  
 As the future.
 
-[01:22:49] Sylvia Browne:  
+[01:23:01] Sylvia Browne:  
 Because see, there is circular.
 
-[01:22:51] Art Bell:  
+[01:23:03] Art Bell:  
 Right. Got that? That's fascinating. And it really is so close to remote viewing. If you just change the names, I mean, they say the same thing that present conditions travel into the past, travel into the future is all you know. Equally possible.
 
-[01:23:10] Sylvia Browne:  
+[01:23:22] Sylvia Browne:  
 With Stanley Krippner, you know, he did a lot of that remote viewing many years ago. So he was way ahead of his time, and everybody said, "Oh, pooh."
 
-[01:23:21] Art Bell:  
+[01:23:33] Art Bell:  
 What about Edgar Cayce? What was he doing? Same thing.
 
-[01:23:24] Sylvia Browne:  
+[01:23:36] Sylvia Browne:  
 Oh yeah, absolutely. You notice how he always said, "We have the body here, we have the person." How in the world could they have the person miles and miles away unless, let's say, he was, they were, in concert, remote viewing.
 
-[01:23:44] Art Bell:  
+[01:23:56] Art Bell:  
 So I think. Well, then I guess you're right. This whatever this is, it's not new. It's very old.
 
-[01:23:49] Sylvia Browne:  
+[01:24:01] Sylvia Browne:  
 Oh, it's ancient. Look at the Oracle. I mean, it goes back far beyond any actually any religion. You know, they that, you know, prostitution or motherhood or whatever is a soldier's profession.
 
-[01:24:04] Art Bell:  
+[01:24:16] Art Bell:  
 Yeah.
 
-[01:24:04] Sylvia Browne:  
+[01:24:16] Sylvia Browne:  
 But let me tell you something. Prophecy has been around forever, forever. Whether you want to go back to the ancient Sumerians, whether they did the astrology, doesn't matter. Or the ancient Babylonians, it's always been there.
 
-[01:24:20] Art Bell:  
+[01:24:32] Art Bell:  
 All right, Sylvia, hold on. We'll get right back to you. It's the top of the hour. Take a good deep breath. So, from a lynching to asthma. You believe all this? Well, I do because I know that it's true. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:27:17] Art Bell:  
+[01:27:29] Art Bell:  
 Good morning, everybody. Sylvia Browne is here, and she'll be right back one more hour ahead.
 
-[01:27:47] Art Bell:  
+[01:27:59] Art Bell:  
 Once again, Sylvia Browne, the internationally renowned Sylvia Browne. Sylvia, welcome back.
 
-[01:27:53] Sylvia Browne:  
+[01:28:05] Sylvia Browne:  
 Thank you.
 
-[01:27:54] Art Bell:  
+[01:28:06] Art Bell:  
 Sylvia, I think that remote viewers talk about the possibility, and in very hushed tones too, the possibility of remote, what's called remote influencing. I'm sure you know what that is. The ability to influence perhaps another mind on the other side of the world somewhere, or wherever it might be, wouldn't matter in space on the moon, wherever another human mind to actually influence it in some way. Do your psychic abilities approach anything that begins to skirt in that area?
 
-[01:28:32] Sylvia Browne:  
+[01:28:44] Sylvia Browne:  
 Never, never. No, because you see, I believe that all of us are before we ever came in have a chart that was that we let's say contractually made with God, and that chart is going to be lived out whether we like it or not. And the idea of trying to influence, I think the Russians really had that. They thought they had that down pat.
 
-[01:28:59] Art Bell:  
+[01:29:11] Art Bell:  
 Oh yes, they did indeed.
 
-[01:29:01] Sylvia Browne:  
+[01:29:13] Sylvia Browne:  
 You know, the mind reading, the mind manipulation. Of, I think that even if I could do it, which I can't, I wouldn't. I mean, I think you'd be interfering then with the whole charted learning process for God. I think then you start playing God. Then I think you almost then get into that occultism thing. You know, in other words, I'm going to manipulate your mind.
 
-[01:29:25] Art Bell:  
+[01:29:37] Art Bell:  
 Yes, yes. Ah, one could imagine. You believe remote healing to be possible? Now you described several things already where you told people, for example, about a past life in which something has occurred that's affecting their present life. Okay. Mm-hmm. I can certainly buy that. What about the jump from that psychological effect you might have on somebody by helping them to understand what happened to them, but jumping to actual remote healing? Other words, psychically healing at a distance, directly healing.
 
-[01:30:04] Sylvia Browne:  
+[01:30:16] Sylvia Browne:  
 Absolutely, and I think energy is energy, and I know that a great deal of my ministers do an awful lot of this work. In other words, energy is energy, and there, what to say? And we've seen this. I mean, what is prayer but energy sent out?
 
-[01:30:20] Art Bell:  
+[01:30:32] Art Bell:  
 Yes,
 
-[01:30:21] Sylvia Browne:  
+[01:30:33] Sylvia Browne:  
 Is that we will sit around in you know in our groups and say, you know, Martha, whatever is having problems. Okay, let's all focus on her and send her, as you would like to say, which I think is a marvelous way of putting it, remote healing, and send that energy. And you'd be surprised at how many people, even at my lectures, when I say, let's all concentrate.
 
-[01:30:47] Art Bell:  
+[01:30:59] Art Bell:  
 Oh no, I wouldn't be surprised at all. Sylvia,
 
-[01:30:49] Sylvia Browne:  
+[01:31:01] Sylvia Browne:  
 You know, and say, you know, like, let's think of ourselves as golden puppet beads strung together, and push your energy to the right of the person. Well, eventually that energy goes around the room and then hits you. You know, I mean, energy's energy, and it can be sent out. It's almost like, doesn't God know where the energy's supposed to go? Of course God does. So let's send it.
 
-[01:31:12] Art Bell:  
+[01:31:24] Art Bell:  
 I've seen it work. I know it works, Sylvia. No question about that. Would you agree that many minds focusing? Oh, I don't know, a healing energy.
 
-[01:31:23] Sylvia Browne:  
+[01:31:35] Sylvia Browne:  
 Oh.
 
-[01:31:24] Art Bell:  
+[01:31:36] Art Bell:  
 On somebody in the form of prayer or whatever we want to call it.
 
-[01:31:28] Sylvia Browne:  
+[01:31:40] Sylvia Browne:  
 Absolutely.
 
-[01:31:29] Art Bell:  
+[01:31:41] Art Bell:  
 That is an increased or a bigger effect or power.
 
-[01:31:32] Sylvia Browne:  
+[01:31:44] Sylvia Browne:  
 Oh, sure, because you see, what you're doing is you're lending your energy to that person's energy, and you're upping that person's energy. And in doing that, whether it heats the body, who knows? Who cares what it does? But I've seen it. Prayer is the miracle by which that energy is transmitted and elevate, and the person doesn't even have to know it's happening.
 
-[01:31:58] Art Bell:  
+[01:32:10] Art Bell:  
 That really has been proven, hasn't it?
 
-[01:32:00] Sylvia Browne:  
+[01:32:12] Sylvia Browne:  
 Oh, absolutely, it has.
 
-[01:32:01] Art Bell:  
+[01:32:13] Art Bell:  
 They've done a lot of double blind tests. I know.
 
-[01:32:04] Sylvia Browne:  
+[01:32:16] Sylvia Browne:  
 Absolutely, they have.
 
-[01:32:05] Art Bell:  
+[01:32:17] Art Bell:  
 And the people who were prayed for recovered much faster.
 
-[01:32:09] Sylvia Browne:  
+[01:32:21] Sylvia Browne:  
 Well, you know, we're even getting doctors now. You know, it used to be, and there's almost I couldn't believe it. I was in Pennsylvania, and even in the airport, there was a chapel. You know, more and more people in churches. There's, I mean, in hospitals, there's chapels. There's prayer groups. We never used to see that years ago. So, people are beginning to realize, hey, we might not know what it is, and it doesn't matter if they don't know what it is. They just know it works.
 
-[01:32:39] Art Bell:  
+[01:32:51] Art Bell:  
 Then it might be said then, if that's really true, that while mankind is doing a lot of things that are considered awfully negative,
 
-[01:32:48] Sylvia Browne:  
+[01:33:00] Sylvia Browne:  
 There is an awful, awful lot of positive things.
 
-[01:32:52] Art Bell:  
+[01:33:04] Art Bell:  
 Awful lot of positive things occurring too. Chapels in hospitals.
 
-[01:32:55] Sylvia Browne:  
+[01:33:07] Sylvia Browne:  
 Absolutely.
 
-[01:32:55] Art Bell:  
+[01:33:07] Art Bell:  
 People realizing the power of prayer. That sort of thing.
 
-[01:32:58] Sylvia Browne:  
+[01:33:10] Sylvia Browne:  
 And see, you know, you asked me a question earlier. Why, at this point of your life, I guess more than anything, I wanted to show people that all that we've talked about is possible. Also, that there is another side. Also, that God is all love, all goodness, all caring, all perfection. See, I never have understood logically. Let's not even go on faith. Logically, how do we all say God is omnipotent, perfect, all loving, all knowing, and yet God's mean, hateful, nasty? See, something logically begins to break down there. I mean, we've either got to have one or the other.
 
-[01:33:38] Art Bell:  
+[01:33:50] Art Bell:  
 Well, one of the ways that it breaks down is when a father sees his young daughter get hit and killed by a car, or something of that magnitude. It's almost impossible to understand how that man would feel if he were a godly person. He might be awfully tempted to say, "God, where were you?"
 
-[01:34:00] Sylvia Browne:  
+[01:34:12] Sylvia Browne:  
 Exactly.
 
-[01:34:00] Art Bell:  
+[01:34:12] Art Bell:  
 And how could a God, an all-caring God, let this happen?
 
-[01:34:04] Sylvia Browne:  
+[01:34:16] Sylvia Browne:  
 Absolutely. And even with as much as I know, when I had nine people die in three months, I want to tell you something. I had some really ferocious talks with God. Even knowing everything that I know, there is that human factor that says, "Okay, I wanted rain, but I sure as hell didn't want a flood either. What the hell's going on up there?" But then you readjust yourself and realize this is such a trend. If I could just make people realize that this is just a bad camping trip, you know that this is just a very, very temporary visiting place, and that we all end up at home. And we make so much to do about this place, you know. Not that I don't believe that you shouldn't live in a nice house or drive a nice car or have a good back and all those other things that we want to have. But it still is a tough place to be. It's a rough neighborhood here. And if it weren't a rough neighborhood, like I said to so many people, well, I expected it to be so much more perfect. I said, well, then you shouldn't have come here because this is where hell is.
 
-[01:35:12] Art Bell:  
+[01:35:24] Art Bell:  
 This is where hell is.
 
-[01:35:14] Sylvia Browne:  
+[01:35:26] Sylvia Browne:  
 Yes.
 
-[01:35:15] Art Bell:  
+[01:35:27] Art Bell:  
 I surely do agree with that. I mean, you know, it's just got to get better because you wouldn't think it could get worse.
 
-[01:35:22] Sylvia Browne:  
+[01:35:34] Sylvia Browne:  
 Exactly. And you know this thing about a pit and a somebody in a red suit and a horn. You know, I've said in my lectures, I wish to God they did have a red suit. At least we'd pick them out and we wouldn't marry them or have them as family. I mean, at least we'd know who they are.
 
-[01:35:38] Art Bell:  
+[01:35:50] Art Bell:  
 Yes.
 
-[01:35:38] Sylvia Browne:  
+[01:35:50] Sylvia Browne:  
 No, they can live next door to you. You can marry them. You can have them in your family. You can run into them. I mean, we don't have to worry about demons and devils. We have enough mean, nasty, hateful people running around.
 
-[01:35:50] Art Bell:  
+[01:36:02] Art Bell:  
 We do indeed. Is it your view that there is a traditional heaven and hell, or do you think, as you just sort of suggested, that we're already there. We have only up to we can only go up from here.
 
-[01:36:04] Sylvia Browne:  
+[01:36:16] Sylvia Browne:  
 Oh, absolutely. And I think Milton had it right too when he said, "Within every man there is heaven and hell." I think it's here we go with circles within circles. I think that that's part of it. Man does create his own heaven and hell here. But nevertheless, even at that, it's a bad camping trip. Like I said, but the only place to go, as you just correctly said, is up from here. This is as bad as it gets.
 
-[01:36:32] Art Bell:  
+[01:36:44] Art Bell:  
 So we are the absolute bottom rung on the ladder.
 
-[01:36:35] Sylvia Browne:  
+[01:36:47] Sylvia Browne:  
 Absolutely, but I think there's a reason for that because if there was a negativity,
 
-[01:36:40] Art Bell:  
+[01:36:52] Art Bell:  
 Oh no, I think that's a very hopeful thing. I mean, we're here.
 
-[01:36:43] Sylvia Browne:  
+[01:36:55] Sylvia Browne:  
 What can we do about? Yeah, how would we know how to bounce off of that? You know, I mean, there has to be a negative side for us to say. But for the grace of God, there go I.
 
-[01:36:55] Art Bell:  
+[01:37:07] Art Bell:  
 And maybe in the next life, there you go.
 
-[01:36:57] Sylvia Browne:  
+[01:37:09] Sylvia Browne:  
 Yes.
 
-[01:36:57] Art Bell:  
+[01:37:09] Art Bell:  
 How many lives do you suppose we lead? Is it endless, or is there some sort of graduation?
 
-[01:37:05] Sylvia Browne:  
+[01:37:17] Sylvia Browne:  
 That's right. No, you know, it's strange. In the last ten years, somebody mentioned to me the other day that that in the last maybe ten twelve years, I have seen more people. Maybe it's because they're coming to me more. I don't know, but I've seen more people on their last lives than I did when I was much younger. I think people are coming to the end of things. They're just tired and worn out, and say, "Look, I just want to graduate and go home. I think that hole that we walk around with, that sense of longing, is nothing more than a homesickness. We've never been able to identify it. It's a place where no Porsche fills up, no mansion fills up, no diamond fills up. It's just that man yearns to go back to his original home.
 
-[01:37:55] Art Bell:  
+[01:38:07] Art Bell:  
 And that is
 
-[01:37:57] Sylvia Browne:  
+[01:38:09] Sylvia Browne:  
 That is the other side. That's the other side. We're with our loved ones, our animals, our friends. You know, it's like, hey, I have to go down to shoot, and I have to go through this really rough school, and then I'll be back. And when I come back, I will have learned a lot, and I will have accelerated my soul in learning for God.
 
-[01:38:23] Art Bell:  
+[01:38:35] Art Bell:  
 What can you tell me, if anything, Sylvia, about the nature of the other side?
 
-[01:38:30] Sylvia Browne:  
+[01:38:42] Sylvia Browne:  
 Well, you know, it's three feet up off the ground. Now, why is it three feet up off the ground? I don't have a clue, but I do know that it goes at a higher vibration. Now, that's not just my. One day I got up and decided I was going to say this. I mean, this was from years and years of doing, listening to people that were Islamic or Muslim, rather Presbyterian, Episcopalian, Buddhist, and everyone, whether they were in death and dying mode, whether they were in regressive therapy mode, whether they were in astral projection mode or in dream mode, everyone began to see the same and report to me the same topography, the Hall of Wisdom, the Hall of Records, where we go, where we check in, the work that we do, the research that we do, the animal husbandry, the gardening. It's a beautiful place. See, it's just exactly like, and I think Plato said it better than anyone. He said we're nothing more than the shadows on the wall of the cave. We're the world. We are the world of antimatter. That's the world of true matter.
 
-[01:39:40] Art Bell:  
+[01:39:52] Art Bell:  
 And it's three feet above the ground.
 
-[01:39:43] Sylvia Browne:  
+[01:39:55] Sylvia Browne:  
 Now, what's interesting, if you've ever heard anybody talk about ghosts, they've always said, "Why do they seem to be floating?" Well, they're not. They're walking on their own ground level. For God's sake, it's three feet up off the ground.
 
-[01:39:57] Art Bell:  
+[01:40:09] Art Bell:  
 Oh, what a good point! Others, theoretical physicists, really brilliant minds, have described other dimensions, which is another way of saying another vibratory level. You said vibration, right? So
 
-[01:40:13] Sylvia Browne:  
+[01:40:25] Sylvia Browne:  
 Absolutely, vibration that goes. My spirit guide says that you, us, me, us. She said you're at a very, very dense, thick fog-like, you know, density. We go at a much lighter vibrational, and you know, and it really threw me for a loop as a young girl in Kansas City, Missouri. When she said, you know, we're just as real as you are, and I thought, now, you know, that sounds crazy because, I mean, you feel your skin, you know, you're here. She said, no, no, you're very, very, you know. In fact, she actually said you're ghosts in our world, which I
 
-[01:40:59] Art Bell:  
+[01:41:11] Art Bell:  
 You're ghosts in our world.
 
-[01:41:00] Sylvia Browne:  
+[01:41:12] Sylvia Browne:  
 She said you are ghosts in our world. And as I get older, I'm going to tell you something, Art. The way the molecular structures go, and I can see how we're loosely hung.
 
-[01:41:13] Art Bell:  
+[01:41:25] Art Bell:  
 But that's intriguing. In other words, if we see these apparitions from time to time,
 
-[01:41:19] Sylvia Browne:  
+[01:41:31] Sylvia Browne:  
 Right,
 
-[01:41:20] Art Bell:  
+[01:41:32] Art Bell:  
 Whatever they are, then why wouldn't the reverse be true, perhaps as well, or the likelihood is that it would be.
 
-[01:41:27] Sylvia Browne:  
+[01:41:39] Sylvia Browne:  
 Right, right. And you know, because they see, like people have always saying to me, I hope my daughter, my son, you know, knows that I love them. I said, and like you so aptly put it, a man who loses his child in accident, I didn't get a chance to say goodbye. I hear that all the time. I said, then say it now. They're all around us. They populate us. They move within our dimension. We just can't see them all the time because they go to higher vibration. But they're certainly all around us.
 
-[01:41:59] Art Bell:  
+[01:42:11] Art Bell:  
 All right, here's one for you. Earlier in the program, you told me Art you had a past vehicle car accident. You were run over. You were crippled, but you're not going to be crippled now. Now, suppose it had not been that that you saw at all, or that what you saw was that I did have an accident, and indeed in this life I am going to be crippled. When you get information like that, that would be devastating to anybody. What do you do with it? Do you without comment pass it on to the person you've read, or what do you do with it?
 
-[01:42:34] Sylvia Browne:  
+[01:42:46] Sylvia Browne:  
 Well, you see, because I do care about you, I want to give you that. I don't usually volunteer that, but if you were to ask me, Sylvia, just right up front. Sylvia, what about my back?
 
-[01:42:48] Art Bell:  
+[01:43:00] Art Bell:  
 Right.
 
-[01:42:49] Sylvia Browne:  
+[01:43:01] Sylvia Browne:  
 And I saw you in a wheelchair. I would say, okay, this is what's going to happen, Art, but this is what you're going to do with it. Then I'd look further, and maybe you'd write. Maybe you would show someone else what to. You see, there's always a escape hatch for this.
 
-[01:43:06] Art Bell:  
+[01:43:18] Art Bell:  
 So in other words, you try and provide the person who's getting the bad word with the upside of their situation.
 
-[01:43:13] Sylvia Browne:  
+[01:43:25] Sylvia Browne:  
 Absolutely.
 
-[01:43:15] Art Bell:  
+[01:43:27] Art Bell:  
 But you don't hold it back.
 
-[01:43:17] Sylvia Browne:  
+[01:43:29] Sylvia Browne:  
 Oh, never. No, no, no, no.
 
-[01:43:19] Art Bell:  
+[01:43:31] Art Bell:  
 Well, I mean, if you look at life in general, Sylvia, lots of good things happen, as you've noted, and lots of bad things happen too. And so your delivery of information is going to be kind of an even good and bad scenario for the average person, right?
 
-[01:43:36] Sylvia Browne:  
+[01:43:48] Sylvia Browne:  
 Yeah, it's just like let me give you an example. At a lecture in Cleveland, a woman came up to the microphone and she said to me, Sylvia, I want to know how long I'm going to live. And everybody in the audience went. And I said six years. Well, the woman danced back to her seat. She knew that I knew that she knew. It sounds like you know who's on third. That the doctors had only given her maybe seven months. The audience felt bad, but I wasn't about to ethically or morally say this woman is so happy because I've given her an extension that she never thought she had.
 
-[01:44:19] Art Bell:  
+[01:44:31] Art Bell:  
 Do you get that question often?
 
-[01:44:22] Sylvia Browne:  
+[01:44:34] Sylvia Browne:  
 Yes, I do.
 
-[01:44:24] Art Bell:  
+[01:44:36] Art Bell:  
 Do you always answer it?
 
-[01:44:26] Sylvia Browne:  
+[01:44:38] Sylvia Browne:  
 Always.
 
-[01:44:28] Art Bell:  
+[01:44:40] Art Bell:  
 I mean, occasionally you must run into the person who's going to have a heart attack next Sunday.
 
-[01:44:35] Sylvia Browne:  
+[01:44:47] Sylvia Browne:  
 Yeah, not that. Yes, I have, but not that often. And I also believe that a psychic is supposed to be. See, we've always looked at psychic, and I'm beginning to hate that word, to tell you the truth. But as the ace of spades or whatever the hell they use falls, and you don't have any control over it, I do believe whether it's Sophie Glutz or Sylvia Browne, or that wasn't I supposed to be written into your life to tell Kent Herkinraf, which I did. Do not under any circumstances take that plane out of Chicago in April. And he said I walked around the airport cursing you, and the airplane crashed. I think also psychics, true psychics, are supposed to be protectorate.
 
-[01:45:26] Art Bell:  
+[01:45:38] Art Bell:  
 But isn't that very close to what you were talking about earlier when you go over the line and begin to play God?
 
-[01:45:32] Sylvia Browne:  
+[01:45:44] Sylvia Browne:  
 No, because I think I was written into your chart. See, like I said, whether
 
-[01:45:37] Art Bell:  
+[01:45:49] Art Bell:  
 So you were supposed to be there at that time.
 
-[01:45:39] Sylvia Browne:  
+[01:45:51] Sylvia Browne:  
 Absolutely, whether I was like I said, Sylvia Glutz or Bill Smith,
 
-[01:45:42] Art Bell:  
+[01:45:54] Art Bell:  
 Which means he was not. It was not his car that came up at all, really.
 
-[01:45:48] Sylvia Browne:  
+[01:46:00] Sylvia Browne:  
 Right. Now, could he have had free will choice and said, "The hell with her, I'm going to get on the plane"? Of course he could have. And he was furious that he thought he was superstitious that he didn't do it. But he said, and I never will forget, on my answering machine was just these few words, Sylvia, thank you for my life. That was all he said, and that was enough for me.
 
-[01:46:13] Art Bell:  
+[01:46:25] Art Bell:  
 Oh my! All right, Sylvia, hold it right there. We're at the bottom of the hour. How about you? If Sylvia or somebody like her told you, "Don't get on that plane, it's going to crash," as she just described, occurred. Would you do? Honestly, you'd walk around the airport. You'd see the next plane was hours and hours, if not a day away. What would you do? Would you get on that plane?
 
-[01:49:08] Art Bell:  
+[01:49:20] Art Bell:  
 Good morning, everybody. I'm Art Bell. Sylvia Browne is here, internationally famous, certainly as one of the top psychics, a word she's not too fond of. I understand that. In the world, it's an ability, it's talent, it's inherited, it's all of that and a lot more. But it's real. She's one of the real ones, folks. And with a lot of the real ones, I've heard the same complaint. We'll ask whether she's had this problem or not in a moment. Stay right where you are.
 
-[01:50:05] Art Bell:  
+[01:50:17] Art Bell:  
 Once again, Sylvia Browne. Sylvia, a very, very good friend of mine, who had something happen to him and then acquired a very great deal of psychic ability. Following or in the beginning of this psychic ability, found that he couldn't take it. He couldn't sit in rooms of people. He couldn't go into crowded places because the din of information that was flowing to him from all the minds around him was absolutely unbearable. Have you gone through that?
 
-[01:50:37] Sylvia Browne:  
+[01:50:49] Sylvia Browne:  
 Yes, when I was nineteen. But my grandmother, who had died a year before that, said, "You will get to that point, but she said you'll eventually know how to turn down the light because I can sympathize, empathize with this person totally because I know who had an ulcer, who was getting divorced? Who was going to die? I mean, it just got to be horrifying, you know. And you almost become agoraphobic at that point.
 
-[01:51:09] Art Bell:  
+[01:51:21] Art Bell:  
 Exactly. In other words, anybody's life is full of enough hell on earth as it is without getting everybody else bombarded by it. Right. So what? What in the world do you do?
 
-[01:51:21] Sylvia Browne:  
+[01:51:33] Sylvia Browne:  
 I just I don't know how to explain it to you, but I just I never can turn it off totally, but I turn it down. I turn the light down, and then when somebody asks me the question, it seems like the light comes on. Then,
 
-[01:51:34] Art Bell:  
+[01:51:46] Art Bell:  
 Huh?
 
-[01:51:35] Sylvia Browne:  
+[01:51:47] Sylvia Browne:  
 I think it's a trained response. It's like you just learn how to deal with it.
 
-[01:51:41] Art Bell:  
+[01:51:53] Art Bell:  
 That must be exactly right. That you just learn how to deal with it.
 
-[01:51:45] Sylvia Browne:  
+[01:51:57] Sylvia Browne:  
 Because if you didn't, I think you would be out collecting tinfoil and strings.
 
-[01:51:53] Art Bell:  
+[01:52:05] Art Bell:  
 Well, you've come such a long way, and now you. When did you make the decision to become public? I mean, I'm sure there are people who may have your ability who are extremely, extremely private about it, but instead you went into the media.
 
-[01:52:13] Sylvia Browne:  
+[01:52:25] Sylvia Browne:  
 Yeah, and that was a big choice to make. I mean, it's one thing to be known. I guess if you want to sort of crazy to your, you know, your college friends, your people that I used to teach because I taught school for 18 years and all, you know, and I used to do readings for the AAUW and all that.
 
-[01:52:34] Art Bell:  
+[01:52:46] Art Bell:  
 Really, what did you teach?
 
-[01:52:35] Sylvia Browne:  
+[01:52:47] Sylvia Browne:  
 I taught Catholic school for eighteen years.
 
-[01:52:38] Art Bell:  
+[01:52:50] Art Bell:  
 Oh, I'll be darned.
 
-[01:52:39] Sylvia Browne:  
+[01:52:51] Sylvia Browne:  
 And I used to do readings for all the nuns and priests, which is a book in itself. But that's another story. But I decided, everybody knew that I was, and to hang that shingle out, I am not ashamed to tell you, it took a great deal of courage because, you know, there's- I've always said I'm probably the most unlikely person to have the gift because I'm very practical, down to earth. I love my family. I love to cook and sew and do all those things that you know. So I never was airy-fairy. I never wore a pyramid hat and burned sage. Not that I mind that, by the way. But yeah, and I just decided no. That I think that not only do I want to show people that I'm psychic, my biggest message was the spiritual message that comes out in all my books is that you really this is really like you and I have discussed that this really is the trial. This is really the Golgotha, you know, of the world. And once you get through that, your Gethsemane, then you get to go. You graduate and you go to the other side.
 
-[01:53:53] Art Bell:  
+[01:54:05] Art Bell:  
 And stay.
 
-[01:53:54] Sylvia Browne:  
+[01:54:06] Sylvia Browne:  
 And stay.
 
-[01:53:58] Art Bell:  
+[01:54:10] Art Bell:  
 How much do we really know again about the nature of the other side when you finally get to go and stay, or is that information scarce and hard to get?
 
-[01:54:07] Sylvia Browne:  
+[01:54:19] Sylvia Browne:  
 No, it's not. It's and that's why I said that's why I began to write the book. That's in fact that's why I wrote the newest book, Past Lives, Future Healing, was because of all the people that I began to do regressions on and also readings began to be cured. And I said, hey, there's you know and then you know like I said, it's scientists who keeps. I'm sure that Salk, when he kept doing it and doing it and said, my God, this is something that's going to cure polio. Eventually, you start saying to yourself, why should you keep this secret? Why shouldn't you let people know, regardless of the criticism of their detractors? Who cares if people are healed by this? Who cares?
 
-[01:54:54] Art Bell:  
+[01:55:06] Art Bell:  
 Yeah, that's right. Who cares? Yeah. There are some out there, as you well know. You will never convert if that's even the right word.
 
-[01:55:03] Sylvia Browne:  
+[01:55:15] Sylvia Browne:  
 Oh, and you know, Art, and that's fine because you know, wouldn't it be scary if everybody believed in everything that one person said? I think that would be horrifying. I think everyone, whether they're Christians, Buddhists, Shinto, follow their own way, and I think that's. I'm very ecumenical. All I say to people is, if you're going to do it, be a good one. You know, do it right. Because I don't think God is going to stand at a game thing. Now wait a minute, Art. Were you Presbyterian or Methodist? If you're Methodist, you can't come in. I mean, how stupid is that?
 
-[01:55:40] Art Bell:  
+[01:55:52] Art Bell:  
 Is there time, as we understand time, that elapses between lives?
 
-[01:55:46] Sylvia Browne:  
+[01:55:58] Sylvia Browne:  
 Yeah, people are always concerned, and I know that that's a human thing. Is that when I get over there, will I see my dad, my mother, my? Yeah, the ninety-nine and nine-tenths percent of the chance that you will, because people don't incarnate that fast, and even if they did, hypothetically, to you they would be gone. Honestly, like a day and a half. See, there's no time over there. So you come from a time place, this time warp that we're in, to a place that's timeless. So you know, I always liken it to the few times that I've been in Vegas. There's no time there. I mean, you don't know if it's day or night.
 
-[01:56:28] Art Bell:  
+[01:56:40] Art Bell:  
 Yeah, we they don't put up clocks in Las Vegas. No, for a good reason. That brings up another question. People will say detractors and even supporters alike, I suppose. Why not use the talent you have to come to that little city over the hill here and take a shot at a casino or two? And why you wouldn't need to be on pay per view on Showtime or anything else, right?
 
-[01:56:57] Sylvia Browne:  
+[01:57:09] Sylvia Browne:  
 Yeah, to support all my people. Well, see, because I'm learning the same way as everybody else. I mean anybody who's read my biography, I've fallen in the same dumb traps, the same stupid marriage the first time, and it takes two to tango. I don't want to just blame the other person. But no, I always liken it to: can a surgeon operate on themselves? No, they can't. I said to people, look, if I could win the lotto, I would have done it.
 
-[01:57:31] Art Bell:  
+[01:57:43] Art Bell:  
 You would have won.
 
-[01:57:31] Sylvia Browne:  
+[01:57:43] Sylvia Browne:  
 Yeah, but it's never been for me. I'm so blind when it comes to me. In fact, the closer you get to me, the more I love you, the less effective I am.
 
-[01:57:44] Art Bell:  
+[01:57:56] Art Bell:  
 Well, that's interesting.
 
-[01:57:44] Sylvia Browne:  
+[01:57:56] Sylvia Browne:  
 Because I'm now emotionally involved, you see, I'm saying.
 
-[01:57:48] Art Bell:  
+[01:58:00] Art Bell:  
 So the best you could do would be perhaps to help a stranger get rich.
 
-[01:57:53] Sylvia Browne:  
+[01:58:05] Sylvia Browne:  
 It probably well, I never will forget the time that I did, and one of the few times I helped this woman win $75,000, and it was really a fluke because I it just all of a sudden numbers came up for me, and I said, okay, for whatever this means, it must mean something. And I gave her the numbers, and she sent me in the mail a $5 bill. Now, this is this was the irony of it. I would so much rather she had sent me a thank you. I didn't want any money.
 
-[01:58:25] Art Bell:  
+[01:58:37] Art Bell:  
 Wait, wait a minute. She won seventy grand, and then sent you a fiver,
 
-[01:58:30] Sylvia Browne:  
+[01:58:42] Sylvia Browne:  
 A $5 bill, which I would have so much preferred. She just said thank you very much.
 
-[01:58:36] Art Bell:  
+[01:58:48] Art Bell:  
 Well, I'm not sure that's wholly equitable anyway. I mean, you tip somebody who deals your cards more than that. Anyway, that issue aside, you did do that then.
 
-[01:58:49] Sylvia Browne:  
+[01:59:01] Sylvia Browne:  
 Oh yeah, but that was only once. You know, people say, you know, could you give me lottery numbers? I said I wish I could. Then we'd split it. You know, I mean, whatever it would be. But you know that you know you see in these tabloids once in a while. I'll link to them in the because you can't believe half of what they say anyway. Meg, you know, Madame, whatever will give you numbers.
 
-[01:59:13] Art Bell:  
+[01:59:25] Art Bell:  
 Yes.
 
-[01:59:13] Sylvia Browne:  
+[01:59:25] Sylvia Browne:  
 And then why doesn't Madame Zorro do it? You know, no. I've never known. Truly, it doesn't mean that I'm poverty stricken, but I've never known a true psychic that was ever that wealthy. We're just not. We just don't know how to do it.
 
-[01:59:30] Art Bell:  
+[01:59:42] Art Bell:  
 That is one of the things that probably has the detractors jumping up and down, because they think psychics ought to be wealthy. So what they don't understand then is that a psychic cannot do for oneself.
 
-[01:59:43] Sylvia Browne:  
+[01:59:55] Sylvia Browne:  
 That's right. They can't. No, because if that were the case, then what would we be down here learning? We learn just like I say to people. When I lecture, I said, "Look, I may be talking to you, but when I leave here, I'm walking the same way you are. I may be facing you tonight, but when I leave here, I'm walking the same way. I fall in the same potholes and everything else.
 
-[02:00:04] Art Bell:  
+[02:00:16] Art Bell:  
 Well, if you're Sylvia, about to get on an airplane that's going to crash, do you think that because you are a psychic, that you just stroll right on and sit down in the hot seat and be plummeting 30,000 feet an hour later?
 
-[02:00:21] Sylvia Browne:  
+[02:00:33] Sylvia Browne:  
 Oh, maybe not, because I really have been blessed with the same, not the psychic, but the same intuition that other people have had. I mean, I haven't gone on certain trips because I knew they were dangerous. I canceled three, four years ago, a trip to Egypt. It was very strange, and at that point, I don't know if you remember, but sixty-five tourists were killed.
 
-[02:00:50] Art Bell:  
+[02:01:02] Art Bell:  
 Oh, I was over there at about the same time, so I remember it exceptionally well.
 
-[02:00:54] Sylvia Browne:  
+[02:01:06] Sylvia Browne:  
 Absolutely. Now, since then, I have gone three times because I knew it was safe. But that one time, I simply called the touring company and said, "We are not going. That I have a really bad feeling about this."
 
-[02:01:11] Art Bell:  
+[02:01:23] Art Bell:  
 You know what, Sylvia? I've had after the flight of eight hundred that blew up. Literally a week later, I was taking off from the same airport on the same route, and I did it white knuckle big time. I, you know, I've flown all over the world, and I, to be honest with you, I've had forebodings about a lot of my trips that I have ignored.
 
-[02:01:35] Sylvia Browne:  
+[02:01:47] Sylvia Browne:  
 Right,
 
-[02:01:35] Art Bell:  
+[02:01:47] Art Bell:  
 I just counted up to you know stupid background noise and nerves and ignored it. So I wonder how you'd know how you'd discern.
 
-[02:01:45] Sylvia Browne:  
+[02:01:57] Sylvia Browne:  
 I don't know. It's a different feeling. It's almost a I don't know what it is. It's called like a silent alarm. I know the difference between anxieties that I might be having to that sort of dead calm, hollow knowing. Yes, knowing. But I don't see you by the way ever crashing and burning anywhere.
 
-[02:02:15] Art Bell:  
+[02:02:27] Art Bell:  
 Well, that's good to hear, and I'll remember that for sure on my next airplane flight.
 
-[02:02:19] Sylvia Browne:  
+[02:02:31] Sylvia Browne:  
 Now let me ask you this, and this is certainly not to validate myself, but as we've been talking, because I have talked about remote viewing, I have sent you massive, massive amount of energy in your back. Please, if nothing else, you don't have to write me, call me, validate, but see in a few days if you don't, because see, I have so many ministers and study groups listening tonight, and they'll know what I'm saying that they're going to send you energy.
 
-[02:02:50] Art Bell:  
+[02:03:02] Art Bell:  
 Well, I'm sitting here on a pack of ice.
 
-[02:02:52] Sylvia Browne:  
+[02:03:04] Sylvia Browne:  
 Yeah,
 
-[02:02:53] Art Bell:  
+[02:03:05] Art Bell:  
 And that's actually, I my whole back is numb. It's so cold. That's the only thing I found that really seems to help is freezing my back.
 
-[02:03:03] Sylvia Browne:  
+[02:03:15] Sylvia Browne:  
 And I also want you to think about something when you go to bed tonight. I want you to think about all the people and all the things you've been carrying on your back for the last five years. You know that's a real cell memory too.
 
-[02:03:17] Art Bell:  
+[02:03:29] Art Bell:  
 Yeah, my cells remember a lot. It's been an interesting few years, to be sure.
 
-[02:03:22] Sylvia Browne:  
+[02:03:34] Sylvia Browne:  
 I know it has been.
 
-[02:03:24] Art Bell:  
+[02:03:36] Art Bell:  
 So think about all that, huh?
 
-[02:03:26] Sylvia Browne:  
+[02:03:38] Sylvia Browne:  
 Ruminate on it. Yeah, and say I don't choose to carry all this on my back anymore because you do. You did come in with this tremendous humanitarian rescue theme that you have, and that sounds very altruistic. But it's a bitch of a theme because I have one of your themes. I'm not the rescuer, but I'm the humanitarian. And boy, do we load up.
 
-[02:03:50] Art Bell:  
+[02:04:02] Art Bell:  
 So, are you going to keep doing this? You said yourself, you're 65 now, right? Are you going to continue to do what you're doing?
 
-[02:03:57] Sylvia Browne:  
+[02:04:09] Sylvia Browne:  
 Absolutely. My I come from a family that my dad used to say, my wonderful Jewish father used to say, that you know we don't die easily. Somebody has to come and hit us over the head. I come from both sides of the family longevity. My grandmother worked as a working psychic till she was 88. So I don't ever intend to retire. I think retirement sounds just disgusting.
 
-[02:04:20] Art Bell:  
+[02:04:32] Art Bell:  
 It is. It's also boring.
 
-[02:04:23] Sylvia Browne:  
+[02:04:35] Sylvia Browne:  
 Well, not only that, but in the middle of the word is the word tire.
 
-[02:04:27] Art Bell:  
+[02:04:39] Art Bell:  
 Mm-hmm. Yes. Well, it's tiresome, so I'm not surprised.
 
-[02:04:32] Sylvia Browne:  
+[02:04:44] Sylvia Browne:  
 Not only that, but if you look at statistically, if a person retires, I mean, and they don't have something to do, I mean, like a wonderful hobby or something, they usually die within five years. It's amazing how you can almost chart that.
 
-[02:04:49] Art Bell:  
+[02:05:01] Art Bell:  
 Well, what is it? It is true, of course, if that does occur. I mean, all kinds of things occur. Mates die within years of their mate dying.
 
-[02:04:56] Sylvia Browne:  
+[02:05:08] Sylvia Browne:  
 Absolutely.
 
-[02:04:58] Art Bell:  
-People die within years of retirement. That's certainly true.
+[02:05:10] Art Bell:  
+People die within years of retirement. That's certainly true. All of that is true.
 
-[02:05:02] Art Bell:  
-All of that is true.
-
-[02:05:03] Sylvia Browne:  
+[02:05:15] Sylvia Browne:  
 Take the passion away from a human being, and there's nothing left. See, if we lose our passion, and that doesn't mean we always have to be, but the passion of what our belief system is, or the passion of getting something across, or a message, or a mission, or I don't care if you're a ferocious underwater basket weaver. I don't care what it is, if you're ferocious about it. If we lose our passion, we lose our life.
 
-[02:05:30] Art Bell:  
+[02:05:42] Art Bell:  
 So onward you will go.
 
-[02:05:32] Sylvia Browne:  
+[02:05:44] Sylvia Browne:  
 Yes, I will.
 
-[02:05:33] Art Bell:  
+[02:05:45] Art Bell:  
 That's wonderful. So you will continue to appear on television and do specials and.
 
-[02:05:39] Sylvia Browne:  
-Yes.
-
-[02:05:39] Art Bell:  
-What do you like doing the most? I mean, you write books. Oh, I haven't even plugged your books. Jeez, let me just plug your books. Let's see, you've got all kinds of books. Past Lives, Future Healing. That's-
-
 [02:05:51] Sylvia Browne:  
-That's the newest.
+Yes.
 
 [02:05:51] Art Bell:  
+What do you like doing the most? I mean, you write books. Oh, I haven't even plugged your books. Jeez, let me just plug your books. Let's see, you've got all kinds of books. Past Lives, Future Healing. That's-
+
+[02:06:03] Sylvia Browne:  
+That's the newest.
+
+[02:06:03] Art Bell:  
 That's the new one, right?
 
-[02:05:52] Sylvia Browne:  
+[02:06:04] Sylvia Browne:  
 Yes.
 
-[02:05:53] Art Bell:  
+[02:06:05] Art Bell:  
 And The Nature of Good and Evil too is. I've heard so many marvelous things about that one, The Nature of Good and Evil.
 
-[02:06:02] Sylvia Browne:  
+[02:06:14] Sylvia Browne:  
 Mm-hmm.
 
-[02:06:04] Art Bell:  
+[02:06:16] Art Bell:  
 Is there any real evil? Capital E.
 
-[02:06:11] Sylvia Browne:  
+[02:06:23] Sylvia Browne:  
 Oh yeah, in people.
 
-[02:06:12] Art Bell:  
+[02:06:24] Art Bell:  
 In yeah, in people, but not external.
 
-[02:06:15] Sylvia Browne:  
+[02:06:27] Sylvia Browne:  
 No, there's nobody like I said running around with a legion of horns. I mean, you know, that was honestly not to offend anybody, but my God, that certainly built big cathedrals, scaring the hell out of everybody.
 
-[02:06:28] Art Bell:  
+[02:06:40] Art Bell:  
 But Sylvia, if there's a God, a real God,
 
-[02:06:33] Sylvia Browne:  
+[02:06:45] Sylvia Browne:  
 Yes,
 
-[02:06:34] Art Bell:  
+[02:06:46] Art Bell:  
 Then like I mean, everything else in the world that we know has a counterbalance, a yin and a yang, a positive and a negative.
 
-[02:06:44] Sylvia Browne:  
+[02:06:56] Sylvia Browne:  
 Yeah, that rather than just Lucifer and his band of happy or miserable men, why can't we say that in the free will choice of when we were created, which of course we always were, but we have to say that because you know you can say you always were, but it's hard to say we always. I mean, we always will be, but it's hard to say we always were. But in the very beginning, let's say, and that's sort of an oxymoron, but in the very beginning, there were people who, in free will choice on the other side, decided that they would separate from the light.
 
-[02:07:14] Art Bell:  
+[02:07:26] Art Bell:  
 Or, or, or put another way, we are the horny ones.
 
-[02:07:17] Sylvia Browne:  
+[02:07:29] Sylvia Browne:  
 Exactly. Exactly. Sometimes more ways than one.
 
-[02:07:22] Art Bell:  
+[02:07:34] Art Bell:  
 Yeah, I know, I know. But, but, but the devil is within us, and God is indeed a real entity.
 
-[02:07:30] Sylvia Browne:  
+[02:07:42] Sylvia Browne:  
 Absolutely, God's a real entity and a loving, omnipotent entity. Entity that has is full of forgiveness and love. And that's what our Lord tried to teach. See, that's what's so sad about that.
 
-[02:07:46] Art Bell:  
+[02:07:58] Art Bell:  
 So how did we get? How did we get such a misimpression that if there's a God, then there's the devil too?
 
-[02:07:56] Sylvia Browne:  
+[02:08:08] Sylvia Browne:  
 Because it made for business.
 
-[02:07:57] Art Bell:  
+[02:08:09] Art Bell:  
 Because we want to blame it on somebody else, maybe.
 
-[02:07:59] Sylvia Browne:  
+[02:08:11] Sylvia Browne:  
 Sure, and it made for big business, and it was ignorance in many ways. We can't explain. It's like the ancient Indian cultures. You know, they didn't know what caused illness, so they said it was the demons of God. That's what made people bleed. People. It was the bad humor. It was the ignorance of the time that said, "Well, it's got to be something outside force." And then, of course, came along the devil with the horns.
 
-[02:08:26] Art Bell:  
+[02:08:38] Art Bell:  
 Sure. All right, Sylvia. What a sweetheart you are to come on my first night. Back, back, back, back, back.
 
-[02:08:33] Sylvia Browne:  
+[02:08:45] Sylvia Browne:  
 And take care of yourself, all right? Because the world needs you too.
 
-[02:08:37] Art Bell:  
+[02:08:49] Art Bell:  
 And the world definitely needs you, Sylvia. Thank you.
 
-[02:08:40] Sylvia Browne:  
+[02:08:52] Sylvia Browne:  
 All right, and God bless, honey.
 
-[02:08:41] Art Bell:  
+[02:08:53] Art Bell:  
 Good night.
 
-[02:08:42] Sylvia Browne:  
+[02:08:54] Sylvia Browne:  
 Good night.
 
-[02:08:44] Art Bell:  
+[02:08:56] Art Bell:  
 This kind of fits in, I think. Listen to the words. I'm Art Bell.
 
-[02:11:03] Art Bell:  
+[02:11:15] Art Bell:  
 Good morning. From the High Desert, this is Coast to Coast AM. Let's do some open lines, shall we? Anything you want to talk about is fair game. I've got just a few things for you in a moment, and then this hour we'll do open lines. Tonight will be a four-hour program, as I test my back's ability to hang in there. So we'll begin repeating the first hour after the next hour, if that makes any sense at all to you.
 
-[02:11:56] Art Bell:  
+[02:12:08] Art Bell:  
 All right, here's the skinny on my back, folks. Really in pretty bad condition. My back had me bent over and unable to move basically for weeks, and now I'm, I would say, walking ninety percent, eighty or ninety percent straight. I'm still bent over. Don't get me wrong; I'm still bent over and cannot straighten up all the way. I have a hard time sitting for long periods of time. I had an MRI, as you know, which was an interesting experience, by the way. And the results of that, both by my doctor and another doctor now, are that they say it is not going to get better. That's the advice I've been rendered to date. That it is not going to get better, and you know it might get a little better given some time, but basically it's not one of those things that's going to fix itself, which is too bad. And the options that I've been served up to date include surgery and/or prednisone shots. Prednisone is a very, very strong drug that remains with you even after it has its limited effect. And those options don't interest me, so I'm rolling the dice, like usual, and I'm going to just hope to get better. And toward that end, I am putting ice packs on my back, the small of my back. You can actually slip them in your shorts and freeze your back to death, and that helps a little bit. It's the only thing I found out quickly that heat does not help. I would sit in the shower and I have one of those shower massage things and let the hot water beat on my back, and I quickly found out that was a really, really, really bad idea because whatever swelling is increased, and that's really bad, really, really bad. And so I had some of my worst days when I was in that mode. Then I decided ice was the way to go, and it's been kind of slowly getting better since then. So I'm rolling the dice, and I'm not going to let him cut me, and I'm not going to let him inject me, and I'm going to just see what happens because I just I don't want to go that route. When I had when I was younger, I had surgery on my back on my shoulder blade, and they took a this was when I was 20 years old, long time ago, and they took a benign tumor out, and you are never the same after surgery. You will always know you have been operated on, even if it works out at its very best. The odds with back surgery are really crummy, really lousy. And so, once again, I'm choosing to try to just hang in there, and that's what's going on now.
 
 Now, on my website tonight, just put up a little while ago, I sent Keith a photograph, a very- what I thought was a really interesting photograph. It's a photograph from Iowa. Somebody sent it in from Iowa, and it is an angel in the sky. And if this is not an angel, this is the closest thing. This is an angel. Now, in this modern day of digital photography, of course we have no way of knowing if this is an authentic picture or not. But if it is authentic, then the odds, it seems to me, of this, I suppose, given all the cloud formations in all of the world and all across this country, occasionally you're going to get one that looks really like something. But this looks so much like an angel that it just- I mean, there's even a halo. I mean, we're talking serious angel here. So if you want to see it, it's on my website now at `artbell.com`. It's an angel from Iowa, well, more accurately in the airspace above Iowa, actually. So that's up there tonight. There's more of a reason to go to my website. Also, somebody sent me this photograph of a water park in Tokyo, and whenever you think you've got it bad, you might want to go take a look at this picture. Let me read you the caption to the picture. It says, "This is the Tokyo Water Park, where their slogan reads, 'Welcome to the breathtaking Tokyo Water Park, where you can wash away the pressure and stress of the overcrowded city, and relax with your friends in the soothing enjoyment of sun, fun, and splashing.'" Ha ha ha! If you are trying to decrease some stress in your life, this is not a place that Americans would go. It looks like it's taken obviously from an upper level or even up in the air, it's hard to say. But I'm telling you folks, they look like ants down there. And oh, when you look at this photograph, you've got to wonder about the water. You've got to really wonder about the water. The water is ostensibly from this distance blue. However, there are so many people and so many kids in this water park pool that to get in there and not wonder anyway, you take a look and see if this would relieve your stress. So, gotta see it. It's under What's New. It's called "Relax in Tokyo Water Park." And of course, I did get a photograph up there of this Bushnell telescope that I dearly love. This thing is incredible. They're a new sponsor, and so I put a picture of mine up. And I really caught a kind of a cute picture. I don't know if you've seen it yet, but I got Yeti, our newest addition, you know, our newest cat, looking up at the Bushnell telescope, kind of like he was staring into the sky or something. It was really a fortuitous photograph, and that's up there. So all of that's up there on the website right now at `ArtBell.com`. Looking around the world to see what's going on. Oh yeah, one more thing. I was mentioning to you that these ice packs are the only thing that works. And just in case there's anybody else out there with a really bad back the way I have it, try this. You know, everybody has a back cure for you. I've received millions of them in the email, in email and elseways. Thank you all very much. But if you do have back trouble, consider what I'm doing. My wife obtained for me these lunch pack ice packs, and all they are is you know a plastic bottle filled with water, and you put them in your freezer and you freeze them, and then you can take them and they're just the right size. You can put them in the small of your back and kind of move them around and freeze your back. And I'm not saying that's good for everybody. It's just what's working for me. But I do have a on the webcam tonight. I just took a photograph of the little ice pack that I use. I've got rotating ice packs actually, so I can never be without one. Finish with one, put it in the freezer, get ready for the next one. Now, around the world, House approves Arctic drilling. The House voted late Wednesday to allow oil and gas drilling in the Arctic National Wildlife Refuge in Alaska, rejecting claims the development would devastate a cathedral of nature in need of protection. Well, that may well be, but we definitely need the gas and we need the oil. And while I'm a pretty staunch environmentalist, I'm sure you know, I do think that we need alternative sources of oil and gas until we can get off the dime, which we damn well better do. If I were in Congress, I would be lobbying. I'd say, sure, go ahead and drill because we need it, our economy is based on that. Any fool out there who doesn't think that can only look back to the last gas shortage we had in the '70s. It's obvious, right? We have to have it, but we had better start putting ourselves in a position where we don't have to have it, or pretty soon it's going to be all over. And it'll be all over when we run out of it, or when it gets so short and so expensive that we can't buy it anymore, and then our economy will go in the tubes promptly. 102 killed in Colombia fighting. Colombian troops and rebels this week, killed 87 guerrillas and 15 soldiers. So they're having some pretty serious battles in the Colombian mountains. Not a place I'd guess you'd want to visit right now. Code Red, the virus-like Code Red worm, apparently infected computers around the world Wednesday on time. Although the outbreak was not as severe as predicted, about 150,000 internet-connected computers were infected by Code Red, according to the Sands Institute ( SANS), a computer security think tank working with the government. So if you've noticed the internet slowing down a little bit, there you've got it. Code Red did, as predicted, break out on Wednesday once again and is causing havoc. And then there's another virus going, a worm going around out there. I don't know if you've had the message yet? My God, I've had hundreds of them. It will say something like, "I send this to you for your advice," and it could have any one of a million different titles. And it usually has an attachment with it. Don't open the attachment. If you see something that says something like that, "I send this to you for your advice," I don't care what the hell it is. Don't open it. If you do, you're going to get a worm. Microsoft Outlook based, basically, but you don't want it. Believe me, and it's all over the internet. I must get. I bet I get thirty or forty of them in each email download that I do. All right, to the phones. West of the Rockies, you are on the air. Cheerio. Hello.
 
-[02:21:48] Caller 1:  
+[02:22:00] Caller 1:  
 Hello.
 
-[02:21:49] Art Bell:  
+[02:22:01] Art Bell:  
 Yes, hello. Turn your radio off.
 
-[02:21:51] Caller 1:  
+[02:22:03] Caller 1:  
 I don't believe that I'm on the air.
 
-[02:21:52] Art Bell:  
+[02:22:04] Art Bell:  
 I know you don't, but turn it off anyway.
 
-[02:21:54] Caller 1:  
+[02:22:06] Caller 1:  
 This is great. Okay, I got to turn the TV down too.
 
-[02:21:57] Art Bell:  
+[02:22:09] Art Bell:  
 Not too. Yes. Okay. Things down. Yes, it is. Where are you coming from, sir?
 
-[02:22:02] Caller 1:  
+[02:22:14] Caller 1:  
 I'm calling from California. Okay. Yeah. This is about your back.
 
-[02:22:07] Art Bell:  
+[02:22:19] Art Bell:  
 Mm.
 
-[02:22:09] Caller 1:  
+[02:22:21] Caller 1:  
 And I have some advice for you.
 
-[02:22:11] Art Bell:  
+[02:22:23] Art Bell:  
 Everybody does. But go ahead.
 
-[02:22:13] Caller 1:  
+[02:22:25] Caller 1:  
 That's a good thing, isn't it?
 
-[02:22:16] Art Bell:  
+[02:22:28] Art Bell:  
 Yeah. Although if I did it all by now, I wouldn't be walking.
 
-[02:22:19] Caller 1:  
+[02:22:31] Caller 1:  
 No, no, no, no. If you don't think it's good, then hey.
 
-[02:22:22] Art Bell:  
+[02:22:34] Art Bell:  
 I'm listening.
 
-[02:22:24] Caller 1:  
+[02:22:36] Caller 1:  
 Okay. The lady that was just on, Sylvia.
 
-[02:22:26] Art Bell:  
+[02:22:38] Art Bell:  
 Yes. Right. Yes.
 
-[02:22:30] Caller 1:  
+[02:22:42] Caller 1:  
 Thing she... the reason I'm calling is the thing she said about the past life thing.
 
-[02:22:35] Art Bell:  
+[02:22:47] Art Bell:  
 Yes.
 
-[02:22:36] Caller 1:  
+[02:22:48] Caller 1:  
 Okay. It's real simple. All you have to do is have her take you back to the beginning of the incident.
 
-[02:22:46] Art Bell:  
+[02:22:58] Art Bell:  
 I wonder what kind of car hit me.
 
-[02:22:49] Caller 1:  
+[02:23:01] Caller 1:  
 Well, okay, okay, okay. See, I got you. You're that's good.
 
-[02:22:55] Art Bell:  
+[02:23:07] Art Bell:  
 Probably a Geo Metro.
 
-[02:22:56] Caller 1:  
+[02:23:08] Caller 1:  
 Okay. Well, I
 
-[02:22:57] Art Bell:  
+[02:23:09] Art Bell:  
 Went right over my middle. Thump.
 
-[02:22:57] Caller 1:  
+[02:23:09] Caller 1:  
 You need to want to know. That's very important.
 
-[02:23:00] Art Bell:  
+[02:23:12] Art Bell:  
 Okay.
 
-[02:23:00] Caller 1:  
+[02:23:12] Caller 1:  
 Because the if what she is saying is true.
 
-[02:23:05] Art Bell:  
+[02:23:17] Art Bell:  
 Maybe it was a mighty Dodge.
 
-[02:23:06] Caller 1:  
+[02:23:18] Caller 1:  
 Okay. Listen.
 
-[02:23:07] Art Bell:  
+[02:23:19] Art Bell:  
 I'm listening. Yeah. Go ahead.
 
-[02:23:10] Caller 1:  
+[02:23:22] Caller 1:  
 All right. If she is, if what she is saying is true, the way for you to get rid of it is to go back and relive it.
 
-[02:23:21] Art Bell:  
+[02:23:33] Art Bell:  
 Relive it.
 
-[02:23:21] Caller 1:  
+[02:23:33] Caller 1:  
 You have to go back. See, physically you cannot go back in time, but spiritually.
 
-[02:23:27] Art Bell:  
+[02:23:39] Art Bell:  
 No, but I could go lay down on the road and let my wife.
 
-[02:23:29] Caller 1:  
+[02:23:41] Caller 1:  
 Okay, okay, okay.
 
-[02:23:30] Art Bell:  
+[02:23:42] Art Bell:  
 Thump over me in the Geo.
 
-[02:23:32] Caller 1:  
+[02:23:44] Caller 1:  
 Spiritually, you can return to the moment.
 
-[02:23:36] Art Bell:  
+[02:23:48] Art Bell:  
 Spiritually.
 
-[02:23:38] Caller 1:  
+[02:23:50] Caller 1:  
 Yeah. Past lives. You're a spirit. Go back and look.
 
-[02:23:44] Art Bell:  
+[02:23:56] Art Bell:  
 All right, sir.
 
-[02:23:45] Caller 1:  
+[02:23:57] Caller 1:  
 Have her regress you. She talks about regression, right?
 
-[02:23:48] Art Bell:  
+[02:24:00] Art Bell:  
 That's right. Okay. Well, she's already in a way. Thank you. She already put that in my mind. Now I know I was hit by a car. Hit by a car. Man, I bet that hurt. I just, I wonder what kind of car it was. Was I tossed into the air like a rag doll, or was I thumped right over? Well, think about it. See if it helps. First time caller line, you're on the air. Hello.
 
-[02:24:18] Caller 2:  
+[02:24:30] Caller 2:  
 How's it going?
 
-[02:24:18] Art Bell:  
+[02:24:30] Art Bell:  
 Well, hey, you doing all right?
 
-[02:24:21] Caller 2:  
+[02:24:33] Caller 2:  
 Life is life, right?
 
-[02:24:22] Art Bell:  
+[02:24:34] Art Bell:  
 Life is life. Yep, absolutely. Where are you, sir?
 
-[02:24:25] Caller 2:  
+[02:24:37] Caller 2:  
 I'm in San Diego.
 
-[02:24:26] Art Bell:  
+[02:24:38] Art Bell:  
 Okay.
 
-[02:24:27] Caller 2:  
+[02:24:39] Caller 2:  
 And I actually, I used to live in Taos, New Mexico. And my condolences to you about your back and everything.
 
-[02:24:33] Art Bell:  
+[02:24:45] Art Bell:  
 Oh, thank you.
 
-[02:24:33] Caller 2:  
+[02:24:45] Caller 2:  
 Hope you feel better. I just, the reason I was calling is I just wanted to lay it out. I had some really great information when I lived in Taos, New Mexico, about how to tell the difference between the government spacecrafts that they've made and real spacecraft.
 
-[02:24:45] Art Bell:  
+[02:24:57] Art Bell:  
 Now that would be valuable information indeed.
 
-[02:24:48] Caller 2:  
+[02:25:00] Caller 2:  
 Would you like to hear about that?
 
-[02:24:49] Art Bell:  
+[02:25:01] Art Bell:  
 Absolutely would. Yes.
 
-[02:24:50] Caller 2:  
+[02:25:02] Caller 2:  
 Okay. Now, the way to tell, according to my buddy, and he kind of put it out to me, is you know the government spacecrafts are the ones that you can always see as the lights, you know, and they make patterns and they do different things, and they're the ones that most people perceive as the crazy lights and all that. He says, and what I saw, and I didn't believe him until I saw it myself, is that the real spaceships and the real aliens appear to us in this matrix as clouds. And I said, okay, whatever.
 
-[02:25:15] Art Bell:  
+[02:25:27] Art Bell:  
 Oh come on.
 
-[02:25:16] Caller 2:  
+[02:25:28] Caller 2:  
 I know. I said, okay, whatever. And one day I went back to his house, and we were there, and he said, look, there it is, and there was this big, you know, spaceship-like cloud. And I said, okay, whatever, you know, no big deal. But then I watched over the next two hours as this giant spaceship-shaped cloud opened up in the back, and there was a lever in the back, and I swear to you, I loved them.
 
-[02:25:37] Art Bell:  
+[02:25:49] Art Bell:  
 A lever
 
-[02:25:38] Caller 2:  
+[02:25:50] Caller 2:  
 On it was like an opening in the back, like a hatch. And I watched over the next three hours as these little circular, you know, disc-like pieces of cloud came out, and it was so slow. And if you weren't paying attention, you'd have never noticed.
 
-[02:25:52] Art Bell:  
+[02:26:04] Art Bell:  
 All right, fine. So three hours you watched this, right?
 
-[02:25:55] Caller 2:  
+[02:26:07] Caller 2:  
 Three hours.
 
-[02:25:56] Art Bell:  
+[02:26:08] Art Bell:  
 So why didn't you grab a camera?
 
-[02:25:58] Caller 2:  
+[02:26:10] Caller 2:  
 Because I was out in the middle of the desert, New Mexico. And if you've ever been out to the Mesa, New Mexico, outside of Taos, you know that no one has cameras, no one has TVs. People are absolutely outside of any kind of you know technological you know holdings. You know, they really are just trying to get to the roots of existence.
 
-[02:26:16] Art Bell:  
+[02:26:28] Art Bell:  
 Now I've got a photograph on my website tonight that just went up hours ago, a couple hours ago, an hour ago, of an angel in the clouds. You know, I mean, I'll be doggone if this is not an angel. It is right down to almost the last detail. Obviously, an angel. Well, if you can have angels, you can have spaceships.
 
-[02:26:36] Caller 2:  
+[02:26:48] Caller 2:  
 Definitely. I hear that. Now, now this is the crazy part. I mean, I was watching for a while, and I still was doubting everything. But I watched as all these little spaceship clouds came out, right, and it was all vibrating over the Sangre de Cristo Mountains there.
 
-[02:26:50] Art Bell:  
+[02:27:02] Art Bell:  
 Yes.
 
-[02:26:51] Caller 2:  
+[02:27:03] Caller 2:  
 And this was the craziest part, Art. I know it's going to sound nuts, but
 
-[02:26:55] Art Bell:  
+[02:27:07] Art Bell:  
 That's all right. Lay it on me. Used to it.
 
-[02:26:58] Caller 2:  
+[02:27:10] Caller 2:  
 We heard so clearly that there is no good or evil. That all our religions have been holding us hostage through these concepts of good and evil, and that nothing exists but this moment.
 
-[02:27:09] Art Bell:  
+[02:27:21] Art Bell:  
 Now, where did this come from?
 
-[02:27:10] Caller 2:  
+[02:27:22] Caller 2:  
 Now, this was just like just the energy in the air. It was like voices so clearly heard. And I asked him what he heard, and he told me I didn't even spit it out. He told me everything that I had heard, and we both reiterated the same thing.
 
-[02:27:21] Art Bell:  
+[02:27:33] Art Bell:  
 So you both heard this.
 
-[02:27:22] Caller 2:  
+[02:27:34] Caller 2:  
 That there is no good or evil. That there is only this moment, and good and evil is a way to keep us fighting ourselves. And while we fight ourselves, they're going to sell us mindless, spineless consumerism. And that was what we heard clear as day. And that
 
-[02:27:35] Art Bell:  
+[02:27:47] Art Bell:  
 Yeah, you know that sounds like an anti-capitalist message.
 
-[02:27:38] Caller 2:  
+[02:27:50] Caller 2:  
 Well, it's not even that.
 
-[02:27:39] Art Bell:  
+[02:27:51] Art Bell:  
 It's not even that? An anti-capitalist cloud message.
 
-[02:27:41] Caller 2:  
+[02:27:53] Caller 2:  
 No, it was just you know. And since then, I've been living on that, and I watch every night as Peter Jennings, Tom Brokaw, sells us lies of good and evil. Walt Disney, you know, sells us lies of good and evil, and it's everywhere. I mean, from the moment we're out here, and that message came so clear to me. And since then, I've been living in such peace that you know, every day, every day I thank those cloud aliens for bringing me that truth that there really is no good or evil, and that's the way we fight ourselves is by separating the existence into two separate parts.
 
-[02:28:09] Art Bell:  
+[02:28:21] Art Bell:  
 All right.
 
-[02:28:09] Caller 2:  
+[02:28:21] Caller 2:  
 Whole.
 
-[02:28:10] Art Bell:  
+[02:28:22] Art Bell:  
 I think I've got it.
 
-[02:28:11] Caller 2:  
+[02:28:23] Caller 2:  
 You're perfect and free in your entirety, Art.
 
-[02:28:12] Art Bell:  
+[02:28:24] Art Bell:  
 All right, thanks.
 
-[02:28:13] Caller 2:  
+[02:28:25] Caller 2:  
 Have a good one.
 
-[02:28:14] Art Bell:  
+[02:28:26] Art Bell:  
 Yep, take care. Cloud aliens, along with a cloud message that sounded suspiciously anti-capitalistic to me. A wildcard line. You're on the air. Cheerio.
 
-[02:28:25] Caller 3:  
+[02:28:37] Caller 3:  
 Oh hi, Art. Yeah, thanks.
 
-[02:28:26] Art Bell:  
+[02:28:38] Art Bell:  
 You're welcome. Extinguish your radio for us.
 
-[02:28:28] Caller 3:  
+[02:28:40] Caller 3:  
 I will indeed.
 
-[02:28:29] Art Bell:  
+[02:28:41] Art Bell:  
 And your TV and your CD player and whatever else you've got.
 
-[02:28:33] Caller 3:  
+[02:28:45] Caller 3:  
 All right, I'd like to talk about the Disclosure book.
 
-[02:28:36] Art Bell:  
+[02:28:48] Art Bell:  
 All right,
 
-[02:28:36] Caller 3:  
+[02:28:48] Caller 3:  
 I think Steven Greer kind of underplayed that, and it's not only got you know the flying saucer stuff, but in the last couple chapters, of course, there's the one big chapter on top secret testimony of government insiders, and then there's the you know the free technology chapter and all that.
 
-[02:28:51] Art Bell:  
+[02:29:03] Art Bell:  
 Yes.
 
-[02:28:52] Caller 3:  
+[02:29:04] Caller 3:  
 But it's really worth, I think, the price of the book just for the small, short, hard copy of Monsignor Balducci's statement from the Vatican.
 
-[02:29:00] Art Bell:  
+[02:29:12] Art Bell:  
 Oh yes.
-
-[02:29:01] Caller 3:  
-Because boy, I mean it.
-
-[02:29:02] Art Bell:  
-I know. We've got an echo here. Hello, hello, hello.
-
-[02:29:06] Caller 3:  
-Oh.
-
-[02:29:07] Art Bell:  
-An echo. Anyway, you're absolutely right. Balducci's statement was incredible, wasn't it?
 
 [02:29:13] Caller 3:  
+Because boy, I mean it.
+
+[02:29:14] Art Bell:  
+I know. We've got an echo here. Hello, hello, hello.
+
+[02:29:18] Caller 3:  
+Oh.
+
+[02:29:19] Art Bell:  
+An echo. Anyway, you're absolutely right. Balducci's statement was incredible, wasn't it?
+
+[02:29:25] Caller 3:  
 It just talks about very theologically confident. It says they're not devils, they're not angels. You know, I mean, we human beings are probably the worst creations there can be anyway. They're probably closer to God than we are, so we should probably take them seriously.
 
-[02:29:28] Art Bell:  
+[02:29:40] Art Bell:  
 And again, no devils, no angels.
 
-[02:29:31] Caller 3:  
+[02:29:43] Caller 3:  
 Right. There's even something in there in that book about for you, Art, too. I noticed in page 402 on the testimony of A.H. talks about Operation Looking Glass, which talks about alien technology that the government has that can look into the future and go back in time and see what's going to be happening. So it's something to think about. I know you're interested in that.
 
-[02:29:54] Art Bell:  
+[02:30:06] Art Bell:  
 There's a lot to think about, sir. I've got to run. We're at the bottom of the hour. Thank you very much. Goodbye. Goodbye. Goodbye, goodbye, goodbye. Every now and then we get an echo. I don't know where that comes from. I'm Art Bell. This is Coast to Coast AM.
 
-[02:32:39] Art Bell:  
+[02:32:51] Art Bell:  
 Morning, everybody. Some people are saying on Fast Blast that they thought Sylvia said I was hit by a cart, C-A-R-T, not a car. Maybe. But if you're hit by a cart, doesn't that mean we were first trampled by a horse? Either way, huh? Either way. Okay. We'll get right back to all this. Open lines. Anything you want to talk about directly ahead.
 
-[02:33:33] Art Bell:  
+[02:33:45] Art Bell:  
 By the way, anybody out there notice we got rid of the? I got rid of the garbage cans. The heck with them. We'll crash in and crash out instead. A wildcard line. You're on the air. Hello.
 
-[02:33:45] Caller 4:  
+[02:33:57] Caller 4:  
 Yes, sir. How you doing tonight?
 
-[02:33:46] Art Bell:  
+[02:33:58] Art Bell:  
 I'm doing, sir.
 
-[02:33:48] Caller 4:  
+[02:34:00] Caller 4:  
 Yes, and by the way, my prayers go out to the bad back. Having one before, I know that I can feel your pain.
 
-[02:33:53] Art Bell:  
+[02:34:05] Art Bell:  
 Thank you.
 
-[02:33:54] Caller 4:  
+[02:34:06] Caller 4:  
 Yes, sir. Actually, I'm the gentleman I'd called you a couple times before. I'm the one that was seeking clarity, and ironically, it was through talk shows like this and things like this. Today, I attended my first city council meeting here in Hillsborough, in Tampa, Florida.
 
-[02:34:05] Art Bell:  
+[02:34:17] Art Bell:  
 Did you get any clarity there?
 
-[02:34:07] Caller 4:  
+[02:34:19] Caller 4:  
 Well, sir, I did because actually, what's ironic is that we have a public access station down here called Tampa Bay Community Network, and I'm one of those people. As you can tell, I tend to call, and I called one of these shows, and they can know I'm putting on my own show down here. But yet, I also find myself the more I talk about it, the more I look at stories and every day in the newspapers and things like that. It's it really makes you want to get involved, and your local government makes you want to get involved. Just what's going on? Because you really, if you and then just shows like yourself sir like the drilling in ANWR. In fact, today I was actually in an office where I was starting to work on a campaign regarding offshore drilling.
 
-[02:34:39] Art Bell:  
+[02:34:51] Art Bell:  
 Boy, if you can stay in this for a number of years and not get cynical, then my vote goes for you for sure.
 
-[02:34:45] Caller 4:  
+[02:34:57] Caller 4:  
 Well, what's ironic, sir, is when I tell my friends about this and tell you know talk to other folks about it, it's amazing how desensitized we are as a society because it's literally like every day we get a new story that replaces the next story, and it seems like we've almost got a cry wolf theory where we almost feel like we can't do it. But yet last year's election and calling from Florida, as you know, one person can make the difference. And I appreciate the time, sir, and have a good night.
 
-[02:35:05] Art Bell:  
+[02:35:17] Art Bell:  
 Yeah, all right, you too. Usually, when people get involved in local government, they start out as they do really at all levels of government, wanting to do a lot of good, but they start running into the reality of politics, whether it's local or national. There's not a hell of a lot of difference, frankly. And to be in politics, it is my opinion that you have to compromise your personal principles. And I don't know how you avoid that. And the higher you go in office, the more personal principles you've got to compromise. I've thought about this for a long time, and so people who begin to brush up against that with the best intentions usually come away pretty cynical. East of the Rockies, you're on the air. Good morning.
 
-[02:35:50] Caller 5 (Reggie):  
+[02:36:02] Caller 5 (Reggie):  
 Good morning, Art. So good to hear your voice again.
 
-[02:35:53] Art Bell:  
+[02:36:05] Art Bell:  
 Thank you.
 
-[02:35:54] Caller 5 (Reggie):  
+[02:36:06] Caller 5 (Reggie):  
 Pray for a speedy recovery for you.
 
-[02:35:58] Art Bell:  
+[02:36:10] Art Bell:  
 Thank you.
 
-[02:35:58] Caller 5 (Reggie):  
+[02:36:10] Caller 5 (Reggie):  
 Two items. I'm hoping someone else could call in to expound further upon what I'm about to say. But there was an item in the news here in New Haven area, New Haven, Connecticut. By the way, my name is Reggie. I'm calling from West Haven, Connecticut.
 
-[02:36:17] Art Bell:  
+[02:36:29] Art Bell:  
 Okay, Reggie.
 
-[02:36:18] Caller 5 (Reggie):  
+[02:36:30] Caller 5 (Reggie):  
 And the item was this little boy was having an MRI, and someone walked into the
 
-[02:36:26] Art Bell:  
+[02:36:38] Art Bell:  
 With an oxygen bottle.
 
-[02:36:27] Caller 5 (Reggie):  
+[02:36:39] Caller 5 (Reggie):  
 Exactly.
 
-[02:36:28] Art Bell:  
+[02:36:40] Art Bell:  
 I know, and it took off into the air, went into the machine, and crushed his skull, and he died.
 
-[02:36:32] Caller 5 (Reggie):  
+[02:36:44] Caller 5 (Reggie):  
 Yes.
 
-[02:36:33] Art Bell:  
+[02:36:45] Art Bell:  
 Yeah, I know all about it.
 
-[02:36:34] Caller 5 (Reggie):  
+[02:36:46] Caller 5 (Reggie):  
 Tragic. But I was surprised to hear you had a repeat of a doctor that was on, and you questioned him about the magnetic energy or field.
 
-[02:36:49] Art Bell:  
+[02:37:01] Art Bell:  
 Yes.
 
-[02:36:49] Caller 5 (Reggie):  
+[02:37:01] Caller 5 (Reggie):  
 And he said he didn't know about it, and the reports that I heard here.
 
-[02:36:54] Art Bell:  
+[02:37:06] Art Bell:  
 Yes, I recall. Well, let me tell you, I just had an MRI, as I think you're aware. And I intentionally closed my eyes and almost went into a, even despite the noise of the MRI machine, I almost went into a meditative state, because I wanted to really see if I could see an effect, and I did. I surely did. I closed my eyes and clouds began to form, light clouds, very light, bright clouds, and they would quickly move out of my apparent field of vision, and another one would form and move out of my field of vision, and so the electromagnets in that thing were obviously having an effect on my brain, and that's the only effect I felt. No ghosties, no goblins, nothing like that.
 
-[02:37:43] Caller 5 (Reggie):  
+[02:37:55] Caller 5 (Reggie):  
 Right.
 
-[02:37:43] Art Bell:  
+[02:37:55] Art Bell:  
 But I surely did see that, no question about it.
 
-[02:37:47] Caller 5 (Reggie):  
+[02:37:59] Caller 5 (Reggie):  
 Right. And the other item I wanted to touch on was listening to your guest tonight. I was wondering why, and it probably would be inappropriate, but I was wondering why the Chandra Levy case wasn't brought up.
 
-[02:38:04] Art Bell:  
+[02:38:16] Art Bell:  
 I'm going to ask Ed Dames about Chandra Levy on Friday.
 
-[02:38:08] Caller 5 (Reggie):  
+[02:38:20] Caller 5 (Reggie):  
 Oh, good.
 
-[02:38:09] Art Bell:  
+[02:38:21] Art Bell:  
 All right. We've had him working on Chandra Levy, so you'll get your answer then.
 
-[02:38:13] Caller 5 (Reggie):  
+[02:38:25] Caller 5 (Reggie):  
 Okay.
 
-[02:38:13] Art Bell:  
+[02:38:25] Art Bell:  
 Okay.
 
-[02:38:14] Caller 5 (Reggie):  
+[02:38:26] Caller 5 (Reggie):  
 Thank you so much, Art.
 
-[02:38:15] Art Bell:  
+[02:38:27] Art Bell:  
 Thank you, hon. Take care. I kind of kept it general. I probably should have asked her about Chandra Levy, actually. At any rate, Ed Dames is going to have an answer for us, and we shall see. Another thing, I thought Ed Dames had just about a hit on Amelia Earhart, if that story turns out to be true, because it was just about as he said, or so close to the area, it's not even funny. And what apparently was spotted the wreckage that was spotted from satellite, whether if it does turn into the real thing, will be awfully close to what Ed said, virtually not hidden, not deep down in the ocean, but very shallow. West of the Rockies, you are now on the air. Hello there.
 
-[02:39:04] Caller 6:  
+[02:39:16] Caller 6:  
 Hi, how you doing?
 
-[02:39:05] Art Bell:  
+[02:39:17] Art Bell:  
 I'm doing okay, sir. Where are you?
 
-[02:39:06] Caller 6:  
+[02:39:18] Caller 6:  
 San Diego.
 
-[02:39:07] Art Bell:  
+[02:39:19] Art Bell:  
 All right.
 
-[02:39:08] Caller 6:  
+[02:39:20] Caller 6:  
 Yeah, first I want to say hello to Dean. I heard Dean on tonight. Me and Dean, man, we go way back with Mike Siegel, you know.
 
-[02:39:14] Art Bell:  
+[02:39:26] Art Bell:  
 Hey, Dean.
 
-[02:39:15] Caller 6:  
+[02:39:27] Caller 6:  
 I think Dean should be married by now. I think he was going to get married in May. So if he did, congratulations. And basically what I wanted to say is you know I say this politely, but everything Sylvia Browne is that who she was Sylvia Browne.
 
-[02:39:33] Art Bell:  
+[02:39:45] Art Bell:  
 Yes, she was Sylvia Browne. Yes.
 
-[02:39:34] Caller 6:  
+[02:39:46] Caller 6:  
 Everything she said basically was demonic to the core. You know, I mean.
 
-[02:39:39] Art Bell:  
+[02:39:51] Art Bell:  
 Well, I understand that real religious conservatives would absolutely believe that demonic to the core.
 
-[02:39:50] Caller 6:  
+[02:40:02] Caller 6:  
 Well, it's not religious conservatives; it's what scripture says.
 
-[02:39:53] Art Bell:  
+[02:40:05] Art Bell:  
 Right. Well, that's a religious conservative, sir. Somebody who abides literally by the scripture would pick out parts of it that would support that. Now, I think she did bring up one pretty good point, and that is that there is scripture, and there is scripture, and there is some scripture that seems to support people who were seers.
 
-[02:40:14] Caller 6:  
+[02:40:26] Caller 6:  
 Well, prophets, yeah, but all the world of like divination.
 
-[02:40:18] Art Bell:  
+[02:40:30] Art Bell:  
 Yeah, but at one point it says, anybody who would tell you the future is a false prophet. But at another point in the Bible, it seems to support prophecy by humans. So, how do you reconcile that?
 
-[02:40:31] Caller 6:  
+[02:40:43] Caller 6:  
 Well, God does give prophets, but the use of like through you know trying to see the future through means of divination, whether past, present, or future, that is strictly condemned. That's divination. That's quayzom in Hebrew, and nehash, neaz, anan. In that's in the Old Testament Hebrew and mantheon and numapiston.
 
-[02:40:54] Art Bell:  
+[02:41:06] Art Bell:  
 No, I understand. There are many, many, many people who feel as you do.
 
-[02:40:57] Caller 6:  
+[02:41:09] Caller 6:  
 It's divination, and that's condemned. But being prophet, that's a special gift from God, and a true prophet would never claim that they are a prophet for the sake of humility. You know.
 
-[02:41:05] Art Bell:  
+[02:41:17] Art Bell:  
 Well, how do you know there couldn't be egotistical prophets?
 
-[02:41:09] Caller 6:  
+[02:41:21] Caller 6:  
 Well, then they're false prophets. True prophets.
 
-[02:41:11] Art Bell:  
+[02:41:23] Art Bell:  
 Edgar Cayce was a false prophet?
 
-[02:41:13] Caller 6:  
+[02:41:25] Caller 6:  
 He was.
 
-[02:41:14] Art Bell:  
+[02:41:26] Art Bell:  
 Was he?
 
-[02:41:14] Caller 6:  
+[02:41:26] Caller 6:  
 Yeah, he. True prophets say thus.
 
-[02:41:17] Art Bell:  
+[02:41:29] Art Bell:  
 Are there any modern day claimed prophets or people in the modern day that you would say are true prophets?
 
-[02:41:24] Caller 6:  
+[02:41:36] Caller 6:  
 There are holy elders in Greece that are clairvoyant elders that are Christian monastics, but they're not equivalent to say the Old Testament prophets.
 
-[02:41:35] Art Bell:  
+[02:41:47] Art Bell:  
 Nobody's name that you could rattle off that we would know though.
 
-[02:41:38] Caller 6:  
+[02:41:50] Caller 6:  
 Living today.
 
-[02:41:39] Art Bell:  
+[02:41:51] Art Bell:  
 Yeah.
 
-[02:41:40] Caller 6:  
+[02:41:52] Caller 6:  
 You wouldn't know them.
 
-[02:41:42] Art Bell:  
+[02:41:54] Art Bell:  
 Okay. Well, I listen. I appreciate the call. You may well be right. Who knows? You may be correct. Who knows? On the other hand, there are people like Sylvia Browne and others that I know personally that absolutely have that talent, have that ability. Now, I suppose you can say that they're sourced evilly if you wish, and believe that if you wish. But I don't think you can argue that their ability is not valid. I've seen it too many times, and I'm not easy to convince. And I never believed in this sort of thing, but I've seen it personally, up close, and so that I know that it's real. Now, is it demonically sourced? I don't know. If you believe in the devil. East of the Rockies, you're on the air. Top of the morning. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Hi.
 
-[02:42:44] Caller 7:  
+[02:42:56] Caller 7:  
 Hi.
 
-[02:42:44] Art Bell:  
+[02:42:56] Art Bell:  
 Hello.
 
-[02:42:46] Caller 7:  
+[02:42:58] Caller 7:  
 Yeah, is this Art?
 
-[02:42:47] Art Bell:  
+[02:42:59] Art Bell:  
 Yes, it is.
 
-[02:42:49] Caller 7:  
+[02:43:01] Caller 7:  
 Yeah, I just wanted to bring up something with your back.
 
-[02:42:52] Art Bell:  
+[02:43:04] Art Bell:  
 Yes.
 
-[02:42:54] Caller 7:  
+[02:43:06] Caller 7:  
 I had to go to a class not too long ago on lifting.
 
-[02:43:00] Art Bell:  
+[02:43:12] Art Bell:  
 Oh yes, lift with the legs.
 
-[02:43:03] Caller 7:  
+[02:43:15] Caller 7:  
 And a couple instructors both had back problems.
 
-[02:43:06] Art Bell:  
+[02:43:18] Art Bell:  
 Well, what kind of confidence does that give you?
 
-[02:43:10] Caller 7:  
+[02:43:22] Caller 7:  
 Well, one had surgery, the other went through another therapy. I thought you might want to think about.
 
-[02:43:14] Art Bell:  
+[02:43:26] Art Bell:  
 Yes. Okay, go ahead.
 
-[02:43:17] Caller 7:  
+[02:43:29] Caller 7:  
 He had something with a mixed with chiropractor and therapy all in one.
 
-[02:43:24] Art Bell:  
+[02:43:36] Art Bell:  
 Let me tell you what my experience with chiropractors is, and it's very limited. But I've been to the chiropractor a few times. A lot of people suggest that, and they make me feel better for a little while. I get off the table, and I'm going, "Wow, man, that's great!" But it lasts a couple hours, few hours, and then it's back to where it was. Now that may not be the case. I mean, everybody's an individual. Nobody's condition is the same, and that makes advice very difficult. But that's been my experience with chiropractors. I've tried it and tried it, and it works for me for a little while, and then the same old thing comes back again. First time caller line, you're on the air. Hello. Hello. Yes, hello.
 
-[02:44:03] Caller 8:  
+[02:44:15] Caller 8:  
 Hello, is this?
 
-[02:44:04] Art Bell:  
+[02:44:16] Art Bell:  
 Yes, turn off your radio.
 
-[02:44:07] Caller 8:  
+[02:44:19] Caller 8:  
 I just did.
 
-[02:44:07] Art Bell:  
+[02:44:19] Art Bell:  
 Thank you.
 
-[02:44:10] Caller 8:  
+[02:44:22] Caller 8:  
 I know everybody's been calling about your back.
 
-[02:44:12] Art Bell:  
+[02:44:24] Art Bell:  
 Yes.
-
-[02:44:14] Caller 8:  
-I'm a board-certified hypnotherapist, and I have done many past life regressions.
-
-[02:44:21] Art Bell:  
-Yes,
-
-[02:44:22] Caller 8:  
-And I suggest.
-
-[02:44:23] Art Bell:  
-Did she say I was hit by a cart or a car?
 
 [02:44:26] Caller 8:  
-Cart.
-
-[02:44:26] Art Bell:  
-A cart. Well, that like I said, then that probably means I was trampled by a horse first.
-
-[02:44:31] Caller 8:  
-But not necessarily.
+I'm a board-certified hypnotherapist, and I have done many past life regressions.
 
 [02:44:33] Art Bell:  
-No.
+Yes,
 
 [02:44:34] Caller 8:  
-But I suggest that you work with Sylvia if.
+And I suggest.
 
-[02:44:37] Art Bell:  
-Might have been a golf cart.
+[02:44:35] Art Bell:  
+Did she say I was hit by a cart or a car?
 
-[02:44:39] Caller 8:  
-Are you interested in what I'm saying?
+[02:44:38] Caller 8:  
+Cart.
 
-[02:44:41] Art Bell:  
-Yes.
+[02:44:38] Art Bell:  
+A cart. Well, that like I said, then that probably means I was trampled by a horse first.
 
-[02:44:42] Caller 8:  
-All right.
+[02:44:43] Caller 8:  
+But not necessarily.
 
-[02:44:43] Art Bell:  
-You said you should work with Sylvia.
+[02:44:45] Art Bell:  
+No.
 
 [02:44:46] Caller 8:  
-If you work with yes, because the purpose of a past life regression, and going back to the initiating cause, is not the incident in itself, but the emotions that may related to it.
+But I suggest that you work with Sylvia if.
 
-[02:45:01] Art Bell:  
-I understand,
+[02:44:49] Art Bell:  
+Might have been a golf cart.
 
-[02:45:02] Caller 8:  
-And I suggest you work with her, because she also has healing potential, and that's also very important.
+[02:44:51] Caller 8:  
+Are you interested in what I'm saying?
 
-[02:45:10] Art Bell:  
-Well, as I understood it, if I heard her say it properly, the healing is the psychological aspect of having you come to terms with what happened to you in a prior life, right?
-
-[02:45:21] Caller 8:  
-In many many cases, yes, but also in many cases, there's sometimes a residue that needs to be finished off with it with some healing.
-
-[02:45:30] Art Bell:  
-You mean?
-
-[02:45:30] Caller 8:  
-At least that's been my experience.
-
-[02:45:31] Art Bell:  
-You mean, as in personal or hands-on type healing?
-
-[02:45:35] Caller 8:  
-Exactly.
-
-[02:45:35] Art Bell:  
-Uh-huh. Well, I don't know that she does that. We didn't get into that aspect of it really.
-
-[02:45:42] Caller 8:  
-Well, I'm. I wish I could. I mean, I could help you long distance.
-
-[02:45:47] Art Bell:  
-Well, I.
-
-[02:45:48] Caller 8:  
-I mean, I've done quite a number of long distance healings successfully.
-
-[02:45:53] Art Bell:  
-Well, anything you think you can do, I would appreciate.
-
-[02:45:56] Caller 8:  
-Okay, what number would I call during the day?
-
-[02:45:58] Art Bell:  
-Oh well, I'm not. I can't give that out.
-
-[02:46:00] Caller 8:  
-No, no. I mean, no. I'm. I know you're not interested in that.
-
-[02:46:02] Art Bell:  
-You could call. I tell you what you could do. You could call my network at area code 541-664-8829.
-
-[02:46:12] Caller 8:  
-Okay.
-
-[02:46:12] Art Bell:  
-How's that?
-
-[02:46:13] Caller 8:  
-That's fine.
-
-[02:46:13] Art Bell:  
-All right. Leave your name and number.
-
-[02:46:15] Caller 8:  
-Fine. I'll do that.
-
-[02:46:16] Art Bell:  
-Okay. Thank you. And you know, thank you all. It's just that everybody you know has a method, a little thing. Anybody you talk to about a back problem has a relative or themselves, and they've all had back problems, and they're all kind of distinct, and no single cure works for everybody. So it's just one of those things. A cart, huh? A cart. I don't know. I can. I can feel there's probably hoofprint back there somewhere. That's what I think I can feel. Big old U-shaped hoofprint. Wildcard line, you're on the air.
-
-[02:46:49] Caller 9 (Keith):  
-Yes, hello. It's Keith from Hamilton.
-
-[02:46:51] Art Bell:  
-Hi, Keith. How you doing?
-
-[02:46:53] Caller 9 (Keith):  
-I wanted to give you my backstory if I could, very quickly.
-
-[02:46:57] Art Bell:  
-All right. This is the last night we're doing backstories, folks.
-
-[02:47:00] Caller 9 (Keith):  
-Okay, that's no problem. I used to always talk to you about my constant everyday bad luck, and I have a bad luck backstory.
-
-[02:47:07] Art Bell:  
-Oh, bad luck, bad luck. Well, they're all bad luck.
-
-[02:47:09] Caller 9 (Keith):  
-Yes. When I was 18, I worked at a supermarket, and I had to clean up the tops of the shelves of overstock.
-
-[02:47:16] Art Bell:  
-Ah yes.
-
-[02:47:16] Caller 9 (Keith):  
-And there was a grating up there, and my shoelace got tangled in the grating. I completely tripped and was about to fall backwards. Now, as I did, here's the second part to it. You know those carts to pull, like you know, stock to the aisles and stuff.
-
-[02:47:32] Art Bell:  
-Oh yes.
-
-[02:47:34] Caller 9 (Keith):  
-I landed on that.
-
-[02:47:35] Art Bell:  
-Aye.
-
-[02:47:35] Caller 9 (Keith):  
-First. Yeah. It tipped over. I landed on my back the second time. To this day, I have two slipped discs, and I still feel the pain. Yep. Does not go away, Art.
-
-[02:47:47] Art Bell:  
-Yeah, I know. That's what the doctors told me. It will not go away. It won't get better by itself. They said.
-
-[02:47:51] Caller 9 (Keith):  
-I wish you luck with your back, Art.
-
-[02:47:53] Art Bell:  
-Well, we march forward in time. We'll see what happens.
-
-[02:47:57] Caller 9 (Keith):  
+[02:44:53] Art Bell:  
 Yes.
 
-[02:47:57] Art Bell:  
-I'll call Sylvia. Thank you. Right, east of the Rockies, you're on the air. Hello. Hello. Hello. Turn your radio off, please. Hello. Turn your radio off.
-
-[02:48:12] Caller 10:  
-It is off.
-
-[02:48:12] Art Bell:  
-All right. Where are you?
-
-[02:48:14] Caller 10:  
-I'm in Chippewa Falls, Wisconsin.
-
-[02:48:16] Art Bell:  
-Okay. Proceed.
-
-[02:48:18] Caller 10:  
-What?
-
-[02:48:18] Art Bell:  
-Proceed.
-
-[02:48:20] Caller 10:  
+[02:44:54] Caller 8:  
 All right.
 
-[02:48:20] Art Bell:  
+[02:44:55] Art Bell:  
+You said you should work with Sylvia.
+
+[02:44:58] Caller 8:  
+If you work with yes, because the purpose of a past life regression, and going back to the initiating cause, is not the incident in itself, but the emotions that may related to it.
+
+[02:45:13] Art Bell:  
+I understand,
+
+[02:45:14] Caller 8:  
+And I suggest you work with her, because she also has healing potential, and that's also very important.
+
+[02:45:22] Art Bell:  
+Well, as I understood it, if I heard her say it properly, the healing is the psychological aspect of having you come to terms with what happened to you in a prior life, right?
+
+[02:45:33] Caller 8:  
+In many many cases, yes, but also in many cases, there's sometimes a residue that needs to be finished off with it with some healing.
+
+[02:45:42] Art Bell:  
+You mean?
+
+[02:45:42] Caller 8:  
+At least that's been my experience.
+
+[02:45:43] Art Bell:  
+You mean, as in personal or hands-on type healing?
+
+[02:45:47] Caller 8:  
+Exactly.
+
+[02:45:47] Art Bell:  
+Uh-huh. Well, I don't know that she does that. We didn't get into that aspect of it really.
+
+[02:45:54] Caller 8:  
+Well, I'm. I wish I could. I mean, I could help you long distance.
+
+[02:45:59] Art Bell:  
+Well, I.
+
+[02:46:00] Caller 8:  
+I mean, I've done quite a number of long distance healings successfully.
+
+[02:46:05] Art Bell:  
+Well, anything you think you can do, I would appreciate.
+
+[02:46:08] Caller 8:  
+Okay, what number would I call during the day?
+
+[02:46:10] Art Bell:  
+Oh well, I'm not. I can't give that out.
+
+[02:46:12] Caller 8:  
+No, no. I mean, no. I'm. I know you're not interested in that.
+
+[02:46:14] Art Bell:  
+You could call. I tell you what you could do. You could call my network at area code 541-664-8829.
+
+[02:46:24] Caller 8:  
+Okay.
+
+[02:46:24] Art Bell:  
+How's that?
+
+[02:46:25] Caller 8:  
+That's fine.
+
+[02:46:25] Art Bell:  
+All right. Leave your name and number.
+
+[02:46:27] Caller 8:  
+Fine. I'll do that.
+
+[02:46:28] Art Bell:  
+Okay. Thank you. And you know, thank you all. It's just that everybody you know has a method, a little thing. Anybody you talk to about a back problem has a relative or themselves, and they've all had back problems, and they're all kind of distinct, and no single cure works for everybody. So it's just one of those things. A cart, huh? A cart. I don't know. I can. I can feel there's probably hoofprint back there somewhere. That's what I think I can feel. Big old U-shaped hoofprint. Wildcard line, you're on the air.
+
+[02:47:01] Caller 9 (Keith):  
+Yes, hello. It's Keith from Hamilton.
+
+[02:47:03] Art Bell:  
+Hi, Keith. How you doing?
+
+[02:47:05] Caller 9 (Keith):  
+I wanted to give you my backstory if I could, very quickly.
+
+[02:47:09] Art Bell:  
+All right. This is the last night we're doing backstories, folks.
+
+[02:47:12] Caller 9 (Keith):  
+Okay, that's no problem. I used to always talk to you about my constant everyday bad luck, and I have a bad luck backstory.
+
+[02:47:19] Art Bell:  
+Oh, bad luck, bad luck. Well, they're all bad luck.
+
+[02:47:21] Caller 9 (Keith):  
+Yes. When I was 18, I worked at a supermarket, and I had to clean up the tops of the shelves of overstock.
+
+[02:47:28] Art Bell:  
+Ah yes.
+
+[02:47:28] Caller 9 (Keith):  
+And there was a grating up there, and my shoelace got tangled in the grating. I completely tripped and was about to fall backwards. Now, as I did, here's the second part to it. You know those carts to pull, like you know, stock to the aisles and stuff.
+
+[02:47:44] Art Bell:  
+Oh yes.
+
+[02:47:46] Caller 9 (Keith):  
+I landed on that.
+
+[02:47:47] Art Bell:  
+Aye.
+
+[02:47:47] Caller 9 (Keith):  
+First. Yeah. It tipped over. I landed on my back the second time. To this day, I have two slipped discs, and I still feel the pain. Yep. Does not go away, Art.
+
+[02:47:59] Art Bell:  
+Yeah, I know. That's what the doctors told me. It will not go away. It won't get better by itself. They said.
+
+[02:48:03] Caller 9 (Keith):  
+I wish you luck with your back, Art.
+
+[02:48:05] Art Bell:  
+Well, we march forward in time. We'll see what happens.
+
+[02:48:09] Caller 9 (Keith):  
+Yes.
+
+[02:48:09] Art Bell:  
+I'll call Sylvia. Thank you. Right, east of the Rockies, you're on the air. Hello. Hello. Hello. Turn your radio off, please. Hello. Turn your radio off.
+
+[02:48:24] Caller 10:  
+It is off.
+
+[02:48:24] Art Bell:  
+All right. Where are you?
+
+[02:48:26] Caller 10:  
+I'm in Chippewa Falls, Wisconsin.
+
+[02:48:28] Art Bell:  
+Okay. Proceed.
+
+[02:48:30] Caller 10:  
+What?
+
+[02:48:30] Art Bell:  
+Proceed.
+
+[02:48:32] Caller 10:  
+All right.
+
+[02:48:32] Art Bell:  
 Speak. Now you're turning your radio on again, sir. Turn it off, please, or I'll have to leave. All right. All right. Go ahead.
 
-[02:48:28] Caller 10:  
+[02:48:40] Caller 10:  
 I'm just wondering about you know the global warming thing you had on like a month ago, just before you went on vacation.
 
-[02:48:36] Art Bell:  
+[02:48:48] Art Bell:  
 Yes.
-
-[02:48:38] Caller 10:  
-I just think it's a really bad idea to have people, you know, like the scientists that think they can probably move the Earth.
-
-[02:48:45] Art Bell:  
-Oh, you mean NASA's idea to move the Earth farther away from the Sun?
 
 [02:48:50] Caller 10:  
+I just think it's a really bad idea to have people, you know, like the scientists that think they can probably move the Earth.
+
+[02:48:57] Art Bell:  
+Oh, you mean NASA's idea to move the Earth farther away from the Sun?
+
+[02:49:02] Caller 10:  
 Yes.
 
-[02:48:51] Art Bell:  
+[02:49:03] Art Bell:  
 Yeah, that didn't strike me as Plan A, or what ought to be Plan A, anyway.
 
-[02:48:59] Caller 10:  
+[02:49:11] Caller 10:  
 Yeah. Yeah, how did you say that they thought they were going to do it? Try bringing asteroids or comets by the Earth to move it?
 
-[02:49:08] Art Bell:  
+[02:49:20] Art Bell:  
 Well, the way they were going to do it is, they said that an asteroid, which would be diverted from some orbit it's in now, a big one now, a real big one, I mean bigger than the one that even killed the dinosaurs, would be diverted so that it would pass, literally skipping almost through the Earth's atmosphere. It would pass so close that it would throw the Earth out of its present orbit, and begin to move us out into space farther away from the sun. Now, I don't think you have to be a NASA rocket scientist to decide this might not be a good idea. That several things could go wrong. For example, the big rock could hit us by mistake, come into the atmosphere. Just little error in their movement of that rock and we'd be toast. And then of course others might imagine that we would be successful, but the Earth would go spinning further out than the scientists thought. I mean, after all, they do occasionally get things wrong. You've all heard the stories. I'm Art Bell. This is Coast to Coast AM.

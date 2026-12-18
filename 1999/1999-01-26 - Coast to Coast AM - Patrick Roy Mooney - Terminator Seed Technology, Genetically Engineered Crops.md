@@ -2,7 +2,7 @@
 **Date:** 1999-01-26  
 **Host:** Art Bell  
 **Guest:** Patrick Roy Mooney  
-**Topics:** Terminator Seed Technology, Genetically Engineered Crops  
+**Topics:** Terminator Seed Technology, Genetically Engineered Crops
 
 [00:00:31] Art Bell:  
 From the High Desert in the Great American Southwest, I bid you all good evening or good morning, as the case may be, and welcome to another edition of the weird. Sometimes I just call it that. Sometimes, in fact, it really is. This is strange talk radio, indeed. It's called Coast to Coast AM, and it's heard from the - well toward the west, the Hawaiian and Tahitian island chains, eastward into the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the internet. Thanks to `broadcast.com`. Thank you, `broadcast.com`. That's us. All right. We are going to talk tonight about something that caught my attention really, really, really hard, and it may well be that I don't understand properly what I should understand. But it's called Terminator Seed Technology, and if I understand it correctly, it would put plant diversity-in fact, the world's food supply-at risk. Basically, it is this, I guess. Right now, in some parts of the world, not necessarily where we are, but in some parts of the world, farmers who don't have money to go buy fresh seed every year do, as farmers have done since the beginning of time, and get their seeds from the crop that they harvest. That's the way it used to be done. I understand that a lot of seed companies have contracts with farmers. Contracts the farmers have to sign to get seed, which basically promise they will not use the seed from the crop for next year's crop. Whatever. Why in the hell that even makes sense? I don't know. But the Terminator seed, or seed technology, I guess you would properly term it, would make the contract moot. They wouldn't need to sign anything because the seeds would be sterile. Sterile, sterile seeds. Seeds that could never be used for anything again. They wouldn't grow a thing, and of course, that's an enforceable contract. Now, maybe that's all right for large corporations and American farmers, but it sure isn't for the rest of the world, where they need those seeds. And then just one more thing: Why would you want to begin to sterilize the seeds, the basic seeds of life? You know, the wheat, the barley, the corn, all those basics. Why would you want to do that? If you had half a brain in your head, I mean, can't you imagine something going wrong? It's like the marijuana business.
@@ -863,1830 +863,2418 @@ Ah, here is an anonymous fax. It says, "Dear Art, Terminator seeds are nothing m
 [01:19:19] Patrick Roy Mooney:  
 Well, it would be irresponsible to suggest that it won't, or to guarantee that it won't. We don't know. It really, I don't want to sound alarmist about this. I think the only the bottom line is
 
-[01:19:29] Art Bell:  
+[01:19:30] Art Bell:  
 Canadians. Canadians are never alarmist about anything. You guys are the most laid-back group of people I know. However, even in your laid-back style, your case is awfully strong, and your case really is: look, it might be worth taking a chance if some, if there was some huge benefit to mankind, you know, would suddenly be rid of cancer or some terrible plague upon us would be lifted, then you might take a chance with something that could harm all of humanity. You might, but in the case of the Terminator seed technology, where is for humanity, not Monsanto, not companies, but humanity. Where is the upside?
 
-[01:20:18] Patrick Roy Mooney:  
+[01:20:19] Patrick Roy Mooney:  
 Exactly.
 
-[01:20:20] Art Bell:  
+[01:20:21] Art Bell:  
 That's it, huh?
 
-[01:20:21] Patrick Roy Mooney:  
+[01:20:22] Patrick Roy Mooney:  
 That's it. I mean, it's a kind of technology that just doesn't give us any benefits. It does just activate the greed gene, as we said, in the companies. And why go that way?
 
-[01:20:37] Art Bell:  
+[01:20:38] Art Bell:  
 How can you get something like this stopped?
 
-[01:20:43] Patrick Roy Mooney:  
+[01:20:44] Patrick Roy Mooney:  
 Well, there is a way. In fact, first of all, the main patent that's been granted, which is the one that's shared between the U.S. Department of Agriculture and Monsanto.
 
-[01:20:52] Art Bell:  
+[01:20:53] Art Bell:  
 Yes.
 
-[01:20:54] Patrick Roy Mooney:  
+[01:20:55] Patrick Roy Mooney:  
 The two bodies have to negotiate with each other over that. They've got to sort out the actual final ownership of the patent. We're saying that the U.S. Department of Agriculture should not let go of the patent to Monsanto. In fact, they should mothball the technology, and that's up to the U.S. government to decide that over the next few weeks. In fact, we're asking people to write letters to Dan Glickman, the Secretary of Agriculture, and tell him mothball technology. And if people want more information on exactly how that works, and they are on to the internet, they can go to our homepage at `www.rafi.org`, and there's a sample letter there, and you can actually just write your own letter and click it straight.
 
-[01:21:35] Art Bell:  
+[01:21:36] Art Bell:  
 All right, we've got a link, folks, to that website on our website. I've got a lot of people who are used to going to my website. They just scroll down to your name.
 
-[01:21:44] Patrick Roy Mooney:  
+[01:21:45] Patrick Roy Mooney:  
 All right,
 
-[01:21:44] Art Bell:  
+[01:21:45] Art Bell:  
 Pat Mooney, and they can click. I hope you can stand. I hope you've got a lot of bandwidth up there.
 
-[01:21:51] Patrick Roy Mooney:  
+[01:21:52] Patrick Roy Mooney:  
 Fair bit. We've had in the last few months, we've had about 4,000 letters go to Dan Glickman, and we know that they're responding to it. Beyond that, the Terminator is actually pending as a patent in about 87 countries around the world.
 
-[01:22:03] Art Bell:  
+[01:22:04] Art Bell:  
 Oh, really? Oh, great.
 
-[01:22:04] Patrick Roy Mooney:  
+[01:22:05] Patrick Roy Mooney:  
 Right, it's going everywhere. Those governments can actually reject the Terminator by simply refusing to accept the patent. There is a clause in patent laws around the world that's called ordre public or public morality. On the grounds of public morality, a government has the right to simply say no to a certain patent. For example, recently the UK government in London rejected landmine patents because they were they decided to support the landmine treaty, they rejected the patents for that as a matter of public morality.
 
-[01:22:34] Art Bell:  
+[01:22:35] Art Bell:  
 In other words, somebody wanted to patent a landmine, a new type of landmine, or something that would more efficiently blow a leg off, whatever.
 
-[01:22:41] Patrick Roy Mooney:  
+[01:22:42] Patrick Roy Mooney:  
 Yeah,
 
-[01:22:41] Art Bell:  
+[01:22:42] Art Bell:  
 I see.
 
-[01:22:42] Patrick Roy Mooney:  
+[01:22:43] Patrick Roy Mooney:  
 I think this is rather similar to sort of blows off our food security. So,
 
-[01:22:47] Art Bell:  
+[01:22:48] Art Bell:  
 I mean, the possibility of this going wrong, particularly if there are, if it's not just the U.S. or Canada involved, but if it's 20 different countries, doesn't that raise the odds of something going wrong and this thing being beginning to spread? Somebody making one mistake,
 
-[01:23:10] Patrick Roy Mooney:  
+[01:23:11] Patrick Roy Mooney:  
 It certainly does. We estimate this past year around the world, there were something like 28 million hectares, or about 75 million acres of land, that were sown to transgenic seeds around the world. These are seeds, again, that have a foreign gene put into them that wouldn't be there otherwise. All of that land will be turned over to Terminator technology the moment that this technology gets into the marketplace. Every company that develops transgenic crops will be developing it with the Terminator platform attached to it, and that's spreading like wildfire. I mean, the estimates are that about 80 percent of all commercial seed will be Terminator seed by about the year 2010.
 
-[01:23:52] Art Bell:  
+[01:23:53] Art Bell:  
 Wow,
 
-[01:23:53] Patrick Roy Mooney:  
+[01:23:54] Patrick Roy Mooney:  
 That's worldwide. So the chances then of that actually causing problems or something happening, whether it's in India or Zimbabwe or Brazil, the chances increase enormously.
 
-[01:24:11] Art Bell:  
+[01:24:12] Art Bell:  
 So, this is a sort of a joint thing between the U.S. Department of Agriculture and Monsanto and many other companies and similar departments. Or I don't know, up in Canada you don't have departments; you have something
 
-[01:24:30] Patrick Roy Mooney:  
+[01:24:31] Patrick Roy Mooney:  
 Ministries.
 
-[01:24:31] Art Bell:  
+[01:24:32] Art Bell:  
 Yes. What about Canada?
 
-[01:24:34] Patrick Roy Mooney:  
+[01:24:35] Patrick Roy Mooney:  
 Well, no, the only government that we know that's been directly involved in developing the Terminator has been the U.S. government.
 
-[01:24:38] Art Bell:  
+[01:24:39] Art Bell:  
 Oh, that figures.
 
-[01:24:40] Patrick Roy Mooney:  
+[01:24:41] Patrick Roy Mooney:  
 And to his own surprise, though I must say, we were told by senior officials in the Department of Agriculture in Washington, that the first time they ever heard of the Terminator and knew that was being developed was when they read our news releases about it.
 
-[01:24:51] Art Bell:  
+[01:24:52] Art Bell:  
 In Canada?
 
-[01:24:54] Patrick Roy Mooney:  
+[01:24:55] Patrick Roy Mooney:  
 Yeah. They actually were not aware themselves that some of their scientists were doing this work.
 
-[01:24:59] Art Bell:  
+[01:25:00] Art Bell:  
 Why? Why is it that I have got to go all the way to where you are in Canada? Not that I mind to get somebody to come on the air and talk about Terminator technology?
 
-[01:25:11] Patrick Roy Mooney:  
+[01:25:12] Patrick Roy Mooney:  
 I'm not sure. I know the companies certainly aren't anxious to talk about it. They've been fairly happy until now that they've been able to let Monsanto take the heat for it with the U.S. government, while they themselves have been going quietly about the business of developing their own versions of it and gaining their own patents.
 
-[01:25:25] Art Bell:  
+[01:25:26] Art Bell:  
 All right. I would like to allow some of my audience to ask you questions. So when we come back, we'll do that. Now, bear in mind, folks, that 1.4 billion people on Earth right now depend on saved seed to eat. 1.4 billion. That's about one in four of us worldwide. And here comes the Terminator seed technology. And the big question is why. Now maybe Monsanto has arguments that we haven't heard. But the upside would seem to be for the corporation. The downside would seem to be for humanity. Now, wherever I'm wrong here, you call and correct us. This is Coast to Coast AM.
 
-[01:28:34] Art Bell:  
+[01:28:35] Art Bell:  
 Tonight's secret numbers are 5, 17, and 33. I have another announcement. My webmaster Keith Rowland, has now completed his collection of evil eyes, and we have them on the website. There are precisely 33 evil eyes. Why 33? Huh? You better damn well believe there's a specific reason for that, and you know if I told you I'd have to kill you. So if you want to see the evil eye collection, it's there right now. 33 very, very evil eyes. And by the way, we did give credit to those who sent them in. Thank you. They are the 33 evil eyes of Bell.
 
-[01:32:06] Art Bell:  
+[01:32:07] Art Bell:  
 Hey, somebody wrote an article about me called "Saved by the Art Bell," and I'm just reading myself by Jim Stiles, and I have no idea. Maybe I'll read some of this to you later. It's on my website right now. I'm just reading it for the first time. Keith just got it up. It looks like a pretty interesting article about my program. All right. For now, it's back up to all the way up to Canada, Manitoba. I think I wrote that down somewhere. Manitoba. No, Winnipeg, Manitoba. And I'm going to have to get used to Canadian geography. I'm learning, but it's a slow, long process. It's an amazing thing, you know, Pat. We live in adjacent countries with so much in common, and a lot of Americans don't know a damn thing about Canada? I mean,
 
-[01:33:01] Patrick Roy Mooney:  
+[01:33:02] Patrick Roy Mooney:  
 Noticed that, yeah.
 
-[01:33:02] Art Bell:  
+[01:33:03] Art Bell:  
 Yeah, I mean, here you are, right next to us, and we know so very little about you, and yet it's my understanding that our culture, as well as our Terminator seeds, may well infect your nation, your culture. Is that what's happening up there?
 
-[01:33:20] Patrick Roy Mooney:  
+[01:33:21] Patrick Roy Mooney:  
 Yeah, we can take your culture. We'd rather you kept your seeds.
 
-[01:33:24] Art Bell:  
+[01:33:25] Art Bell:  
 All right, we've got people who would like to talk to you, so let us go to the phones. First time caller line, you're on the air with Pat Mooney. Hi.
 
-[01:33:33] Caller 7 (Bob):  
-Hello.
-
-[01:33:33] Art Bell:  
-Hello.
-
 [01:33:34] Caller 7 (Bob):  
+Hello.
+
+[01:33:34] Art Bell:  
+Hello.
+
+[01:33:35] Caller 7 (Bob):  
 This is Bob from St. Louis.
 
-[01:33:35] Art Bell:  
+[01:33:36] Art Bell:  
 Hi, Bob.
 
-[01:33:37] Caller 7 (Bob):  
+[01:33:38] Caller 7 (Bob):  
 KTRS, I believe.
 
-[01:33:39] Art Bell:  
+[01:33:40] Art Bell:  
 Uh-huh.
 
-[01:33:39] Caller 7 (Bob):  
+[01:33:40] Caller 7 (Bob):  
 Home of Monsanto.
 
-[01:33:41] Art Bell:  
+[01:33:42] Art Bell:  
 Is that where Monsanto is based?
 
-[01:33:43] Caller 7 (Bob):  
+[01:33:44] Caller 7 (Bob):  
 That's yes, and their motto is hope, health, and science. By the way,
 
-[01:33:47] Art Bell:  
+[01:33:48] Art Bell:  
 Hope, health, and science.
 
-[01:33:50] Caller 7 (Bob):  
+[01:33:51] Caller 7 (Bob):  
 Monsanto.
 
-[01:33:51] Art Bell:  
+[01:33:52] Art Bell:  
 Hopefully, but they don't say what they're hoping for, though.
 
-[01:33:52] Caller 7 (Bob):  
+[01:33:53] Caller 7 (Bob):  
 Right. It was reported ten years ago by Greenpeace: Monsanto was putting toxins into the Mississippi, and it wasn't reported very heavily.
 
-[01:34:02] Art Bell:  
+[01:34:03] Art Bell:  
 Well, that may or may not be true.
 
-[01:34:05] Caller 7 (Bob):  
+[01:34:06] Caller 7 (Bob):  
 They made you know that's chemical warfare. If they did that, in a sense, they made Agent Orange. That was exposed.
 
-[01:34:12] Art Bell:  
+[01:34:13] Art Bell:  
 No,
 
-[01:34:12] Caller 7 (Bob):  
+[01:34:13] Caller 7 (Bob):  
 To our people and the Vietnamese.
 
-[01:34:14] Art Bell:  
+[01:34:15] Art Bell:  
 Yes, well, of course they did that in the war effort. They say, but let's go back for a second to the toxins in the Mississippi. Why would they do that?
 
-[01:34:24] Caller 7 (Bob):  
+[01:34:25] Caller 7 (Bob):  
 Well, because they can. Same reason they're making.
 
-[01:34:27] Art Bell:  
+[01:34:28] Art Bell:  
 That's like why did you climb the mountain? Because it was there?
 
-[01:34:29] Caller 7 (Bob):  
+[01:34:30] Caller 7 (Bob):  
 They have to put their waste somewhere, and it was probably easiest for them to do it that way.
 
-[01:34:36] Art Bell:  
+[01:34:37] Art Bell:  
 I see. So that's an allegation by Greenpeace, then.
 
-[01:34:39] Caller 7 (Bob):  
+[01:34:40] Caller 7 (Bob):  
 Well, I saw a Greenpeace map ten years ago that reported all the.
 
-[01:34:44] Art Bell:  
+[01:34:45] Art Bell:  
 Yeah, but because Greenpeace says it so doesn't mean it's so. I mean, they're not flawless either.
 
-[01:34:49] Caller 7 (Bob):  
+[01:34:50] Caller 7 (Bob):  
 Okay.
 
-[01:34:50] Art Bell:  
+[01:34:51] Art Bell:  
 So let's leave that one in the gray basket, as my friend Stanton would say, and move on to Agent Orange.
 
-[01:34:58] Caller 7 (Bob):  
+[01:34:59] Caller 7 (Bob):  
 Okay, you got Agent Orange. They exposed that to our soldiers and the Vietnamese. That's chemical warfare.
 
-[01:35:07] Art Bell:  
+[01:35:08] Art Bell:  
 It is yes,
 
-[01:35:08] Caller 7 (Bob):  
+[01:35:09] Caller 7 (Bob):  
 And I heard that they made a were working on or they did make a larger tomato as if they can improve on nature.
 
-[01:35:17] Art Bell:  
+[01:35:18] Art Bell:  
 Well, actually, that isn't that what they're trying to do here, Pat? Improve on nature, supposedly.
 
-[01:35:25] Patrick Roy Mooney:  
+[01:35:26] Patrick Roy Mooney:  
 Yeah, the tomato example is an interesting one because, in fact, they bought the company that was developing what is often called the Flavr Savr tomato. F L A V R dash S A V R.
 
-[01:35:39] Art Bell:  
+[01:35:40] Art Bell:  
 In Canada, that'd be O U R, wouldn't it?
 
-[01:35:41] Patrick Roy Mooney:  
+[01:35:42] Patrick Roy Mooney:  
 Yeah. Well, sorry. This is a company that doesn't seem to know its vowels because none of the vowels are there. But that is one of their products. It's a tomato which its biggest advantage is that it can almost live forever. It's got a shelf life that's probably outlive its patent.
 
-[01:35:59] Art Bell:  
+[01:36:00] Art Bell:  
 Really.
 
-[01:36:00] Patrick Roy Mooney:  
+[01:36:01] Patrick Roy Mooney:  
 It's very durable, sturdy tomato, and so it makes it easy for shipping. I'm not sure it's that good for eating, but
 
-[01:36:06] Art Bell:  
+[01:36:07] Art Bell:  
 You know, I should have probably contacted, and I still can, somebody from Monsanto. Will they come on and debate you, or do they refuse?
 
-[01:36:15] Patrick Roy Mooney:  
+[01:36:16] Patrick Roy Mooney:  
 Well, no, they have debated us. I've debated Monsanto in Italy and in Zimbabwe in the last few months.
 
-[01:36:21] Art Bell:  
+[01:36:22] Art Bell:  
 I know, but that doesn't exactly hit New York and L.A. and Chicago, you know.
 
-[01:36:26] Patrick Roy Mooney:  
+[01:36:27] Patrick Roy Mooney:  
 Well, I would encourage you to try because I know they've been pulling in their horns most recently, and they issued us a press statement a couple of days ago, in fact, saying that they weren't going to pursue actively this particular patent that they have with U.S. government. But of course, we found that one of the reasons why they may not pursue that patent, which has got a lot of attention, is because they have other patents in the pipeline to do exactly the same thing.
 
-[01:36:49] Art Bell:  
+[01:36:50] Art Bell:  
 Great, just great. All right, Wildcard Line, you're on the air with Pat Mooney. Hello.
 
-[01:36:54] Caller 8 (Greg):  
+[01:36:55] Caller 8 (Greg):  
 Hey, Art, it's Greg in El Cajon, California.
 
-[01:36:55] Art Bell:  
+[01:36:56] Art Bell:  
 Hello, Greg.
 
-[01:36:56] Caller 8 (Greg):  
+[01:36:57] Caller 8 (Greg):  
 Hey, how you doing tonight?
 
-[01:36:57] Art Bell:  
+[01:36:58] Art Bell:  
 Fine.
 
-[01:36:58] Caller 8 (Greg):  
+[01:36:59] Caller 8 (Greg):  
 Good. Hi, Patrick.
 
-[01:36:59] Patrick Roy Mooney:  
+[01:37:00] Patrick Roy Mooney:  
 Hi.
 
-[01:37:00] Caller 8 (Greg):  
+[01:37:01] Caller 8 (Greg):  
 Hey, I have two quick questions for you, and I'll ask one at a time. Let's say some, or let's hope not very many of the countries go the way of the Terminator seed. I think it'd be a terrible mistake, as I'm sure you do. But obviously, stated the person before that, the person that controls the food, of course, is the king. He sits on top of the world. A country, let's say, that doesn't agree to go with the seed, could a type of pollen be planted in these countries, forcing them to comply, or perish as a worst-case scenario?
 
-[01:37:38] Patrick Roy Mooney:  
+[01:37:39] Patrick Roy Mooney:  
 Well, yeah, biological warfare exactly is that that can happen with or without the Terminator. There's an awful lot of trade pressures being applied to different countries around the world because of the World Trade Agreement, and so that that I'm not sure the Terminator is a deciding factor in all of that. One of the concerns about Terminator is that the latest generation of the technology is one in which the seed, the suicide sequence, can be activated sort of long distance, be activated by the use of different herbicides or even fertilizers, and that really worries us because the companies have moved from having a cost themselves of sort of soaking the seed in the antibiotic tetracycline,
 
-[01:38:17] Art Bell:  
+[01:38:18] Art Bell:  
 Right?
 
-[01:38:17] Patrick Roy Mooney:  
+[01:38:18] Patrick Roy Mooney:  
 You know, have the farmers sort of carry in the field by spraying the seed with herbicides and causing a suicide sequence.
 
-[01:38:26] Art Bell:  
+[01:38:27] Art Bell:  
 One very- suicide sequence. God, that's a great phrase. Now, one dumb talk show host question: Are they sure the suicide sequence, as you call it, will be initiated the same way? Have they tested it against every known thing that might be dropped on it?
 
-[01:38:45] Patrick Roy Mooney:  
+[01:38:46] Patrick Roy Mooney:  
 No, of course not. And there's a real worry about that.
 
-[01:38:48] Art Bell:  
+[01:38:49] Art Bell:  
 Yeah, yeah. Okay, not so dumb a question then.
 
-[01:38:52] Caller 8 (Greg):  
+[01:38:53] Caller 8 (Greg):  
 How mysterious. Also, Patrick, taking it to me, this would seem like more of a more subtle form of biological warfare. Couldn't an idiot like Saddam Hussein use this to wreak havoc on some of his weaker neighbors? There's somebody like him if he in case got a hold of this seed. And as you had said, there's a lot of countries in this world that couldn't afford. Farmers couldn't afford to purchase the seed each year.
 
-[01:39:21] Art Bell:  
+[01:39:23] Art Bell:  
 What he actually said was quite specific: that 1.4 billion people on the planet-that would be about one in four-rely on saved seed. Period.
 
-[01:39:31] Patrick Roy Mooney:  
+[01:39:33] Patrick Roy Mooney:  
 But the ability to use this to cause deliberate havoc is there for sure. Because I mean, even look at the other way around. Look at it: if the United States has an enemy and it exports food aid shipments to Iraq, which are allowed, and the food aid shipments contain the Terminator seed. And farmers often will take food aid shipments, and because it's grain, a grain is seed, and if they're short of seed, they'll actually plant the food aid shipment in their fields.
 
-[01:40:00] Art Bell:  
+[01:40:02] Art Bell:  
 Really?
 
-[01:40:01] Patrick Roy Mooney:  
+[01:40:03] Patrick Roy Mooney:  
 Sure. And if that happened, and of course the seed is sterile, then the farmers would be waiting for a crop to come up, and it wouldn't come up.
 
-[01:40:07] Caller 8 (Greg):  
+[01:40:09] Caller 8 (Greg):  
 Interesting. Well, thank you, gentlemen.
 
-[01:40:08] Art Bell:  
+[01:40:10] Art Bell:  
 Holy smokes. All right, thank you very much. East of the Rockies, you're on the air with Pat Mooney, way up in Canada.
 
-[01:40:15] Caller 9 (Lyda):  
+[01:40:17] Caller 9 (Lyda):  
 Hi, Art.
 
-[01:40:16] Art Bell:  
+[01:40:18] Art Bell:  
 Hello. You're going to have to yell at us a little bit.
 
-[01:40:19] Caller 9 (Lyda):  
+[01:40:21] Caller 9 (Lyda):  
 Okay, this is Lyda in Oklahoma.
 
-[01:40:21] Art Bell:  
+[01:40:23] Art Bell:  
 Yes.
 
-[01:40:22] Caller 9 (Lyda):  
+[01:40:24] Caller 9 (Lyda):  
 I have a problem or a question with using the antibiotic tetracycline.
 
-[01:40:28] Art Bell:  
+[01:40:30] Art Bell:  
 Oh.
 
-[01:40:29] Caller 9 (Lyda):  
+[01:40:31] Caller 9 (Lyda):  
 Are there not a lot of people allergic to that?
 
-[01:40:31] Art Bell:  
+[01:40:33] Art Bell:  
 Oh yes, indeed.
 
-[01:40:35] Caller 9 (Lyda):  
+[01:40:37] Caller 9 (Lyda):  
 Would you not be ingesting it if you ate wheat, etc.? That was.
 
-[01:40:40] Art Bell:  
+[01:40:42] Art Bell:  
 I don't know. There's an awfully good question. She is right about the allergy to tetracycline specifically.
 
-[01:40:48] Caller 9 (Lyda):  
+[01:40:50] Caller 9 (Lyda):  
 If you don't use tetracycline and cheese together, there are a lot of things that that tetracycline causes all kinds of problems if you eat certain foods with them. But the animals would be ingesting the tetracycline, and we would. If you have a dairy and you have to treat a cow with antibiotics, you're not allowed to put that milk in with the milk that you're going to sell.
 
-[01:41:14] Patrick Roy Mooney:  
+[01:41:16] Patrick Roy Mooney:  
 You're also sterilizing the soil when you, if you're putting a lot of tetracycline soaked seed in the soil, that's a problem.
 
-[01:41:21] Art Bell:  
+[01:41:23] Art Bell:  
 God, I hadn't even thought of that one.
 
-[01:41:22] Caller 9 (Lyda):  
+[01:41:24] Caller 9 (Lyda):  
 That was my first thought. We've got this antibiotic overload already, and a lot of people can't be cured of things because they want an antibiotic every time something happens.
 
-[01:41:38] Art Bell:  
+[01:41:40] Art Bell:  
 The lady makes an incredibly good point, and doctors dispense at the drop of a hat, virtually at request. They dispense antibiotics.
 
-[01:41:49] Patrick Roy Mooney:  
+[01:41:51] Patrick Roy Mooney:  
 Well, there's good news and bad news to that, though. The good news is that really tetracycline was probably used by most of the companies in developing their patents because it's a very well known chemical, so it's easy to work with in the laboratory rather than to use it in the field. They probably won't really want to use it very extensively in the field, if at all. The bad news is that what they really want you to do is, for example, in case of Roundup, as the herbicide that Monsanto has, is Monsanto wants you wants the whole suicide sequence to be activated by Roundup spray. And so instead of worrying about tetracycline, what you've got to worry about is derivatives of Agent Orange in the field or something like that.
 
-[01:42:29] Art Bell:  
+[01:42:31] Art Bell:  
 Oh my God! And there's even the possibility that the soil itself could be sterilized
 
-[01:42:36] Patrick Roy Mooney:  
+[01:42:38] Patrick Roy Mooney:  
 With the tetracycline. That would be a danger.
 
-[01:42:38] Art Bell:  
+[01:42:40] Art Bell:  
 Yeah, yeah.
 
-[01:42:38] Patrick Roy Mooney:  
+[01:42:40] Patrick Roy Mooney:  
 But again, I don't think we really improve the situation a whole lot by encouraging increased use of herbicides or insecticides as the conveyor of the sort of suicide promoter.
 
-[01:42:51] Art Bell:  
+[01:42:53] Art Bell:  
 Pat, a lot of people listening this morning are going to be absolutely horrified. Why is it that Art Bell has to have Pat Mooney on from Canada to tell the American people about something that's going on right under their noses?
 
-[01:43:07] Patrick Roy Mooney:  
+[01:43:09] Patrick Roy Mooney:  
 Yeah. Well, again, when the first patent was granted, the press release that came from the U.S. government was that this was aimed at protecting U.S. export markets overseas. That the target for the technology was really farmers in third world countries who would otherwise save seed and would steal U.S. technology because they saved seed. That was how it was presented, and so I guess the whole focus.
 
-[01:43:34] Art Bell:  
+[01:43:36] Art Bell:  
 No, no, no, wait a minute! Wait a minute! We have these giant programs where we give immense amounts of money away and food to feed people in the third world who are starving to death now.
 
-[01:43:50] Patrick Roy Mooney:  
+[01:43:52] Patrick Roy Mooney:  
 Yep, it just creates an additional problem for them. Well, it's commerce, I guess.
 
-[01:43:58] Art Bell:  
+[01:44:00] Art Bell:  
 Commerce, commerce. West of the Rockies, you're on the air with Pat Mooney. Hello.
 
-[01:44:04] Caller 10 (Connie):  
+[01:44:06] Caller 10 (Connie):  
 This is Connie from Clarkston.
 
-[01:44:05] Art Bell:  
+[01:44:07] Art Bell:  
 Hello, Connie.
 
-[01:44:07] Caller 10 (Connie):  
+[01:44:09] Caller 10 (Connie):  
 Yes. Well, I guess my question's already been answered. I'm allergic to tetracycline, and that sounds kind of scary.
 
-[01:44:15] Patrick Roy Mooney:  
+[01:44:17] Patrick Roy Mooney:  
 Yeah. Well, again, I think it's not likely. The cost is so high for the companies to use tetracycline. It's a cost that they have to bear and then pass on to the farmer. They really want to move the farmer on from that to using their herbicides and activating the sequence that way.
 
-[01:44:33] Art Bell:  
+[01:44:35] Art Bell:  
 So then, what? Let's say they didn't use tetracycline, though that's in patent. What would they likely use instead?
 
-[01:44:41] Patrick Roy Mooney:  
+[01:44:43] Patrick Roy Mooney:  
 Well, again, a herbicide. If it's Monsanto, they have a patented herbicide called Roundup. If they can attach the sort of promoter that the sort of you know the trigger for the suicide sequence to Roundup herbicide, they'd rather do that. They make more money that way. They transfer the cost to the farmer rather than having it at their cost, and they can encourage farmers to use more of the herbicide that way. And every other company that's involved in this is approaching it from the same angle, kind of. But in some of the work that's been done, they're claiming that they can almost decide that anything will trigger the anything they want to will trigger the suicide sequence. So it could be a bright sunny day, it could be rain, it could be atmospheric conditions of some kind.
 
-[01:45:28] Art Bell:  
+[01:45:30] Art Bell:  
 Oh my God!
 
-[01:45:28] Patrick Roy Mooney:  
+[01:45:30] Patrick Roy Mooney:  
 Or it could be something as benign as flower spray or something.
 
-[01:45:35] Art Bell:  
+[01:45:37] Art Bell:  
 I think we're that humanity is in a suicide sequence. I'm beginning to get come to that conclusion. Ma'am, thank you.
 
-[01:45:44] Caller 10 (Connie):  
+[01:45:46] Caller 10 (Connie):  
 Yes, thank you.
 
-[01:45:45] Art Bell:  
+[01:45:47] Art Bell:  
 Yeah, take care. First time caller line, you're on the air with Pat Mooney, way up in Canada. Hello.
 
-[01:45:52] Caller 11:  
+[01:45:54] Caller 11:  
 Oh, is this the Art Bell show?
 
-[01:45:53] Art Bell:  
+[01:45:55] Art Bell:  
 Yes, it is.
 
-[01:45:57] Caller 11:  
+[01:45:59] Caller 11:  
 Hi. I want to talk to you about this tetracycline.
 
-[01:46:01] Art Bell:  
+[01:46:03] Art Bell:  
 Yes.
 
-[01:46:03] Caller 11:  
+[01:46:05] Caller 11:  
 I don't know if I'm on the air, but I've been reading up on this subject for.
 
-[01:46:08] Art Bell:  
+[01:46:10] Art Bell:  
 When I answer the phone and say hi, first time caller line, you're on the air. That means you're on the air.
 
-[01:46:15] Caller 11:  
+[01:46:17] Caller 11:  
 Oh, of course. I've been reading up on the subject, you know, for on the hemp for the past 21 years with this tetracycline, and I've been reading through magazines, through hemp books, growing hemp books, and also through Norm. N O R-
 
-[01:46:33] Art Bell:  
+[01:46:35] Art Bell:  
 Yes. NORML, actually. NORML, actually.
 
-[01:46:37] Caller 11:  
+[01:46:39] Caller 11:  
 Right. They've been using this for the past 21 years, from my gatherings in Mexico, Central America, and southern.
 
-[01:46:49] Art Bell:  
+[01:46:51] Art Bell:  
 Well, they used. You may recall, sir, something called paraquat, and I'm not sure what paraquat is. Do you know what it is, Pat?
 
-[01:46:57] Patrick Roy Mooney:  
+[01:46:59] Patrick Roy Mooney:  
 Well, it's again, it's one. It's a pesticide that's used fairly commonly in a number of crops.
 
-[01:47:03] Art Bell:  
+[01:47:05] Art Bell:  
 So it's not just marijuana that be sprayed.
 
-[01:47:06] Patrick Roy Mooney:  
+[01:47:08] Patrick Roy Mooney:  
 No, no, no, no. They use it on fruits as well, but I'm not an expert on paraquat.
 
-[01:47:11] Art Bell:  
+[01:47:13] Art Bell:  
 Nevertheless, it seemed to poison the plant, so that people who would smoke it would get sick. At least that's what a lot of people said. And of course, it destroyed apparently a lot of crops in Mexico. I guess. Well, all right, Pat, hold on. We'll do another segment. At least we're learning what this Terminator seed technology is all about. And though we have Pat on, who represents one side of the argument, I have yet to discern the other side of the argument, other than corporate profit, perhaps at the expense of 1.4 billion people who rely on saved seed, and that's if everything goes okay. If everything goes wrong, sterile earth, sterile plants, goodbye weeds, goodbye trees, goodbye green stuff. From the high desert. This is Coast to Coast AM.
 
-[01:50:32] Art Bell:  
+[01:50:34] Art Bell:  
 The U.S. government, bigger than even Mother Nature. Pat Mooney will be right back.
 
-[01:52:15] Art Bell:  
+[01:52:17] Art Bell:  
 Back now to Pat Mooney in Canada. Pat, welcome back.
 
-[01:52:20] Patrick Roy Mooney:  
+[01:52:22] Patrick Roy Mooney:  
 Hi.
 
-[01:52:21] Art Bell:  
+[01:52:23] Art Bell:  
 Lots of people want to talk to you, so here we go. First time caller line, you are on the air with Art Bell and Pat Mooney. How are you doing?
 
-[01:52:27] Caller 12 (Saul):  
+[01:52:29] Caller 12 (Saul):  
 I'm fine, Art. Well, no, I'm not. I'm just. I mean, this is Saul in the San Francisco Bay Area.
 
-[01:52:32] Art Bell:  
+[01:52:34] Art Bell:  
 Yes.
 
-[01:52:33] Caller 12 (Saul):  
+[01:52:35] Caller 12 (Saul):  
 Hey Pat, are these seeds now? Are they going to be chemically treated or are they crossbred hybrids? I'm not clear on that.
 
-[01:52:39] Art Bell:  
+[01:52:41] Art Bell:  
 Okay.
 
-[01:52:40] Patrick Roy Mooney:  
+[01:52:42] Patrick Roy Mooney:  
 They're not hybrids, although some of the patents that have been developed by Pioneer Hi-Bred, for example, one of the major seed companies, in fact, linked the Terminator to a hybrid. But no, they're seed. The Terminator has to be activated by an external chemical.
 
-[01:52:57] Caller 12 (Saul):  
+[01:52:59] Caller 12 (Saul):  
 Okay, so they're going to have warning labels on these packets when you buy them.
 
-[01:53:01] Patrick Roy Mooney:  
+[01:53:03] Patrick Roy Mooney:  
 Well, we're way down the you know a long way from that sort of stage of the discussion, frankly. They estimate they won't get the seeds into the commercial marketplace until any sooner than 2003. So we've got.
 
-[01:53:12] Caller 12 (Saul):  
+[01:53:14] Caller 12 (Saul):  
 Well, that's really around the corner.
 
-[01:53:14] Patrick Roy Mooney:  
+[01:53:16] Patrick Roy Mooney:  
 Oh yeah, it's not long.
 
-[01:53:15] Caller 12 (Saul):  
+[01:53:17] Caller 12 (Saul):  
 No, because you know you plant a garden and you plant in your backyard your little you know your little plot. You know not to grow your zucchini next to your pumpkins because you're going to get some weird tasting fruit. So now what are we going to be able to trust?
 
-[01:53:30] Patrick Roy Mooney:  
+[01:53:32] Patrick Roy Mooney:  
 Yeah, no, there are a lot of concerns. Frankly, we think that the seeds should be if they're sold at all, we hope they won't be. They should be labeled as being damaged goods because they don't do what seeds normally do, which is
 
-[01:53:41] Art Bell:  
+[01:53:43] Art Bell:  
 Reproduce.
 
-[01:53:43] Caller 12 (Saul):  
+[01:53:45] Caller 12 (Saul):  
 So okay, now
 
-[01:53:44] Patrick Roy Mooney:  
+[01:53:46] Patrick Roy Mooney:  
 They shouldn't really be called seeds. They should be called something else, but not seeds.
 
-[01:53:48] Caller 12 (Saul):  
+[01:53:50] Caller 12 (Saul):  
 Okay, so there's nothing really we can do.
 
-[01:53:51] Patrick Roy Mooney:  
+[01:53:53] Patrick Roy Mooney:  
 Sure, I think you can, and I'd certainly send a message to the to your own federal representatives. I guess your congressman and senator in the states and the secretary of agriculture.
 
-[01:54:02] Caller 12 (Saul):  
+[01:54:04] Caller 12 (Saul):  
 Well, are you familiar with California? We have this chemical in our gas called MTBE. It's poisoning everybody. We've been screaming about it for three years up here in the Bay Area. We can't do anything here.
 
-[01:54:11] Patrick Roy Mooney:  
+[01:54:13] Patrick Roy Mooney:  
 Yeah, no, and in fact, you guys have pushed it on to us in Canada too through the North American Free Trade Agreement. We're being forced to accept it, even though we don't want it.
 
-[01:54:20] Caller 12 (Saul):  
+[01:54:22] Caller 12 (Saul):  
 The MTBE?
 
-[01:54:21] Patrick Roy Mooney:  
+[01:54:23] Patrick Roy Mooney:  
 Yeah.
 
-[01:54:22] Caller 12 (Saul):  
+[01:54:24] Caller 12 (Saul):  
 Well, they banned it in two states, I believe, in the states here.
 
-[01:54:25] Patrick Roy Mooney:  
+[01:54:27] Patrick Roy Mooney:  
 Yeah.
 
-[01:54:25] Caller 12 (Saul):  
+[01:54:27] Caller 12 (Saul):  
 But I mean, is there going to be some kind of a civil action or some kind of a legal thing? Group of people to protest this? I mean, I don't think the Sierra Club's going to go that far.
 
-[01:54:35] Patrick Roy Mooney:  
+[01:54:37] Patrick Roy Mooney:  
 Well, they might. There's certainly growing opposition to it. I've been amazed. I've been in this kind of work for about thirty years, and I've never seen a stronger reaction to something against something than I have to the Terminator, including from the U.S. government itself. I must say that we've had overtures from very senior officials in the Department of Agriculture, very close to the secretary, who've asked us to come to meetings now to talk about it.
 
-[01:54:59] Art Bell:  
+[01:55:01] Art Bell:  
 And you know why? Because there actually are some good people in government, even though you tend to think when you look at the headlines every day that they're all a bunch of thieves and crooks.
 
-[01:55:16] Caller 12 (Saul):  
+[01:55:18] Caller 12 (Saul):  
 They weren't in Congress today, though.
 
-[01:55:18] Art Bell:  
+[01:55:20] Art Bell:  
 Well, don't get me started on it.
 
-[01:55:20] Caller 12 (Saul):  
+[01:55:22] Caller 12 (Saul):  
 I know I should start doing that, but I'll tell you, I've never been so kind of angry at this because you know every I have my children growing these little gardens every year, but I could see that this is going to trickle down to the regular, good old schmuck that plants a little garden every year. Pretty soon they're going to have a little label on there. I think Jay Stevens is going to have to go into storable seeds besides storable food. Pretty soon,
 
-[01:55:44] Art Bell:  
+[01:55:46] Art Bell:  
 You're right.
 
-[01:55:45] Caller 12 (Saul):  
+[01:55:47] Caller 12 (Saul):  
 Well, Art, thank you for having Pat on there. I'm going to hit his website and find out what the
 
-[01:55:49] Art Bell:  
+[01:55:51] Art Bell:  
 Exactly right. And for those of you who would like to read about the Terminator seed technology, Pat Mooney's website is the place you can get to it through mine right now. If you wish, you can also see the 33 evil eyes while you're there. Anyway, just go on my website, scroll down to Pat Mooney's name, click on the website connection, and do some reading. You may be moved to, you know, I'm kind of against letters, form letters, Pat, because they tend to have not too much effect. So my advice to my audience would be take your letter and modify it a bit and send it.
 
-[01:56:28] Patrick Roy Mooney:  
+[01:56:30] Patrick Roy Mooney:  
 Exactly, that and we encourage that in fact, and people should do that. They shouldn't just take what we suggest.
 
-[01:56:33] Art Bell:  
+[01:56:35] Art Bell:  
 All right, good. All right, wildcard line, you're on the air with Pat Mooney. Hi.
 
-[01:56:38] Caller 13:  
-Hey.
-
-[01:56:38] Art Bell:  
-Hey.
-
-[01:56:39] Caller 13:  
-Hey.
-
-[01:56:39] Art Bell:  
-Hey, hey!
-
 [01:56:40] Caller 13:  
-Art!
+Hey.
 
-[01:56:41] Art Bell:  
-Yes. Yes.
+[01:56:40] Art Bell:  
+Hey.
 
 [01:56:41] Caller 13:  
-Hey, what's up? Got a question for him.
+Hey.
+
+[01:56:41] Art Bell:  
+Hey, hey!
+
+[01:56:42] Caller 13:  
+Art!
 
 [01:56:43] Art Bell:  
+Yes. Yes.
+
+[01:56:43] Caller 13:  
+Hey, what's up? Got a question for him.
+
+[01:56:45] Art Bell:  
 Yes.
 
-[01:56:45] Caller 13:  
+[01:56:47] Caller 13:  
 Yeah. Why would they come up with this to kill food seeds but not weeds? And if you want to make everything great, kill the cockleburs, kill the cyanur grass or whatever else, but why do they kill food?
 
-[01:57:07] Art Bell:  
+[01:57:10] Art Bell:  
 All right. Well, yeah. I think your question is clear. Now he's saying, kill the you know the crops that turn into heroin or into cocaine or naturally grow up like pot plants or whatever. Why go after food first?
 
-[01:57:29] Patrick Roy Mooney:  
+[01:57:32] Patrick Roy Mooney:  
 Yeah. Well, I guess it's a good point. But it's a I mean they can go after everything. The companies that have got patents on this are not exclusive in what they say they will go after. But of course, it's easier to talk about developing this as a humanity, in one way or another, for rice or wheat or major crops like that, soybeans.
 
-[01:57:50] Art Bell:  
+[01:57:53] Art Bell:  
 Yeah, unless you're some poor little guy in Bangladesh trying to knock out a little crop and feed a few people.
 
-[01:57:56] Patrick Roy Mooney:  
+[01:57:59] Patrick Roy Mooney:  
 Exactly.
 
-[01:57:57] Art Bell:  
+[01:58:00] Art Bell:  
 Yeah. East of the Rockies, you're on the air with Pat Mooney. Hello.
 
-[01:58:01] Caller 14 (Mark):  
+[01:58:04] Caller 14 (Mark):  
 Hello.
-
-[01:58:01] Art Bell:  
-Hello.
-
-[01:58:02] Caller 14 (Mark):  
-Yes. Yeah. This is Mark in Nashville, Tennessee.
 
 [01:58:04] Art Bell:  
-Hi, Mark.
+Hello.
 
 [01:58:05] Caller 14 (Mark):  
+Yes. Yeah. This is Mark in Nashville, Tennessee.
+
+[01:58:07] Art Bell:  
+Hi, Mark.
+
+[01:58:08] Caller 14 (Mark):  
 I had a couple comments here. One, I'm kind of going back to the call that was threatening war from Canada. I mean, hemp to destroy our oranges and fruit areas.
 
-[01:58:16] Art Bell:  
+[01:58:19] Art Bell:  
 Right. Right.
 
-[01:58:17] Caller 14 (Mark):  
+[01:58:20] Caller 14 (Mark):  
 Uh huh. Kind of made me think. A lot of countries use hemp around the world, including China, which would probably be more equipped to maybe start a war. You know, that kind of gives you a little thought to think about there. They use quite a bit of hemp over there for different things, you know, clothes and ink and paper and things.
 
-[01:58:34] Art Bell:  
+[01:58:37] Art Bell:  
 Yes,
 
-[01:58:34] Caller 14 (Mark):  
+[01:58:37] Caller 14 (Mark):  
 But the main thing, the concern about this terminator thing, with the you know, with getting seeds from a few limited sources, you know, I mean, I'm sure they're going to control, you know, they have to have a plant that grows a seed that will repopulate itself, so they can you know keep their sources.
 
-[01:58:53] Patrick Roy Mooney:  
+[01:58:56] Patrick Roy Mooney:  
 Yeah.
 
-[01:58:54] Caller 14 (Mark):  
+[01:58:57] Caller 14 (Mark):  
 You know, what's going to happen if a disease hits that a really resistant disease and or a mutation that alters the seed, you know, to make it maybe you know dangerous or poisonous or you know that could be even a terrorist attack. I mean, since you know,
 
-[01:59:07] Art Bell:  
+[01:59:10] Art Bell:  
 Sure, absolutely,
 
-[01:59:08] Caller 14 (Mark):  
+[01:59:11] Caller 14 (Mark):  
 Anybody in the world, you know, out there
 
-[01:59:10] Art Bell:  
+[01:59:13] Art Bell:  
 Is that right?
 
-[01:59:11] Caller 14 (Mark):  
+[01:59:14] Caller 14 (Mark):  
 Could cook something up.
 
-[01:59:12] Art Bell:  
+[01:59:15] Art Bell:  
 Is this caller correct?
 
-[01:59:14] Patrick Roy Mooney:  
+[01:59:17] Patrick Roy Mooney:  
 Well, yes, sure. I mean, the companies have to multiply the seed themselves before they can sell it to people, and so there has to be some seed that's being grown. And these days, a lot of that seed is grown, in fact, in quite remote parts of the world, in places like Chile or Tanzania or New Zealand or Mexico, sometimes you know, opposite sort of regions from the north, kind of where there's an alternative growing season compared to ours, and they ship that seed up here. If something happened to the crop down there, diseases affected there, then our food supply is even more threatened. The seed is the first link in the food chain. If you control the seed, you control the food chain.
 
-[01:59:55] Art Bell:  
+[01:59:58] Art Bell:  
 Canadians certainly understate things. I mean, it comes out so simply, but has such big meaning. Control the seed, you control the food chain, you control the world. That's the way I'd put it. All right, caller, anything else?
 
-[02:00:09] Caller 14 (Mark):  
+[02:00:12] Caller 14 (Mark):  
 Yes. Well, I was just kind of like talking about the gentleman before. I really urge everybody to make some effort to you know speak out about this and you know kind of stop it in its tracks as much as possible. Because I mean, I can you know what happens if you know say this would happen a few years ago and Y2K hits and government collapses and
 
-[02:00:26] Art Bell:  
+[02:00:29] Art Bell:  
 And we don't have an
 
-[02:00:27] Caller 14 (Mark):  
+[02:00:30] Caller 14 (Mark):  
 Economy and then who's going to give us a seed?
 
-[02:00:29] Art Bell:  
+[02:00:32] Art Bell:  
 I know.
 
-[02:00:30] Caller 14 (Mark):  
+[02:00:33] Caller 14 (Mark):  
 You know, I mean that's scary.
 
-[02:00:32] Art Bell:  
+[02:00:35] Art Bell:  
 I'm actually getting tired of being the one that has to break all of this news.
 
-[02:00:36] Caller 14 (Mark):  
+[02:00:39] Caller 14 (Mark):  
 Yeah, I mean, I wouldn't know what was going on in the world if I didn't listen to you.
 
-[02:00:39] Art Bell:  
+[02:00:42] Art Bell:  
 I appreciate your call, sir.
 
-[02:00:40] Caller 14 (Mark):  
+[02:00:43] Caller 14 (Mark):  
 Thank you very much.
 
-[02:00:40] Art Bell:  
+[02:00:43] Art Bell:  
 Take care. West of the Rockies, you're on the air with Pat Mooney and Art Bell. Hi.
 
-[02:00:45] Caller 15 (Lady of Knik):  
+[02:00:48] Caller 15 (Lady of Knik):  
 Really missed you, Art. This is Lady of Knik, Kenai, home of Dick Lobdell. Where he's not on in the mornings, like drinking decaffeinated coffee.
 
-[02:00:53] Art Bell:  
+[02:00:56] Art Bell:  
 Well, I take it that means that you are now happily ensconced back in the west of the Rockies line.
 
-[02:01:00] Caller 15 (Lady of Knik):  
+[02:01:03] Caller 15 (Lady of Knik):  
 Yeah, but I signed up for long distance service today too to call you on that wild card line to see what was going on.
 
-[02:01:06] Art Bell:  
+[02:01:09] Art Bell:  
 Oh, really?
 
-[02:01:07] Caller 15 (Lady of Knik):  
+[02:01:10] Caller 15 (Lady of Knik):  
 You costed me. I got a phone because of you, and now this.
 
-[02:01:10] Art Bell:  
+[02:01:13] Art Bell:  
 I'm sorry.
 
-[02:01:11] Caller 15 (Lady of Knik):  
+[02:01:14] Caller 15 (Lady of Knik):  
 Oh, that's all right. I sat through Millennium to see what you look like.
 
-[02:01:14] Art Bell:  
+[02:01:17] Art Bell:  
 Yes.
 
-[02:01:15] Caller 15 (Lady of Knik):  
+[02:01:18] Caller 15 (Lady of Knik):  
 And that one scene with that poor girl on that table.
 
-[02:01:18] Art Bell:  
+[02:01:21] Art Bell:  
 Yes.
 
-[02:01:19] Caller 15 (Lady of Knik):  
+[02:01:22] Caller 15 (Lady of Knik):  
 It gave me really bad flashbacks to my last visit to the gynecologist. I mean, it was really hard sitting through it.
 
-[02:01:24] Art Bell:  
+[02:01:27] Art Bell:  
 Let's not go there.
 
-[02:01:26] Caller 15 (Lady of Knik):  
+[02:01:29] Caller 15 (Lady of Knik):  
 I know it's horrible. What I want to tell you is what y'all's talking about right now is kind of like where it's written about two cents for a grain of barley and spare the oil and the wine. And when it comes to this weather, it seems like even Mother Nature is answering to Father God. And that,
 
-[02:01:44] Art Bell:  
+[02:01:47] Art Bell:  
 I'm with you.
 
-[02:01:45] Caller 15 (Lady of Knik):  
+[02:01:48] Caller 15 (Lady of Knik):  
 And that little statue that they gave you, your melted cam candle,
 
-[02:01:50] Art Bell:  
+[02:01:53] Art Bell:  
 Snuff candle. Actually,
 
-[02:01:51] Caller 15 (Lady of Knik):  
+[02:01:54] Caller 15 (Lady of Knik):  
 Your snuff candle. Well, what I was thinking, maybe you could do the first annual Kingdom of Nye Ostrich Award, and you have this ostrich with his head going in the ground, and have his neck coming up with his head embedded in his tail feathers as the ultimate of one keeping themselves in the dark. Love you, Art.
 
-[02:02:10] Art Bell:  
+[02:02:13] Art Bell:  
 Excellent idea. Take care. Well, she's she may be exactly right. I mean, Pat, what are we doing to ourselves, and why are we doing it to ourselves? Is it all in the name of the dollar? Is that what it's? I mean, is that the bottom true? The true bottom line?
 
-[02:02:29] Patrick Roy Mooney:  
+[02:02:32] Patrick Roy Mooney:  
 Yeah, it is. I mean, I have to say that there are some scientists that are involved in this who I think genuinely believe that this is given the kind of world we live in, Paradise Lost, that this is the best way to get new technologies to farmers. And I really regret that they even can imagine that that's the way it is. But I think there's a genuineness in their feeling in that. So I'm not going to condemn everybody for this. But this is basically this is dollar driven. And frankly, you know, we said this is the first link in the food chain. You know, I think every culture in the world has something to the fact of saying that the Lord's Prayer kind of thing of "Give us this day our daily bread." Well, you know that should not be a prayer to Monsanto. That should not be a prayer to a multinational corporation for our food supply.
 
-[02:03:14] Art Bell:  
+[02:03:17] Art Bell:  
 First-time caller line, you're on the air with Pat Mooney in Canada.
 
-[02:03:18] Caller 16:  
+[02:03:21] Caller 16:  
 Well, yes. Good evening. I early. Good morning. I should say. Thanks for taking my call. I heard Dr. Vandana Shiva speak up in Canada, and she said that the Monsanto. She's a national, I mean international, known physicist, and she said that Monsanto wanted to own the essence of life, and that and that's what this was about. And she had urged people who live in cities and every place to start collecting seeds, and one of the things that she said was that even though people were dying with the famine, they always saved the seeds because the seeds was the essence of life.
 
-[02:03:54] Art Bell:  
+[02:03:57] Art Bell:  
 Of course.
 
-[02:03:55] Caller 16:  
+[02:03:58] Caller 16:  
 And sometimes we talk about the antichrist being all these other places. I mean, I think that we need to look closer to home sometime and to be reeling. I'm gonna. I'm one of the things I'm gonna do tomorrow is that I'm gonna activate a phone tree that I have here in Seattle. I actually am calling from Seattle, and see if we can get some movement on this because democracy only works when we make it work, and that's it. And right now, we've been so stuck on the sex scandal in America is that they're slipping all of these things through. The sex scandal is a smokescreen. What's happening in America and people need to wake up and understand that this is a market. That if you really want to be in a free society, then you must be a participant in the government, and that we need to stop this.
 
-[02:04:44] Art Bell:  
+[02:04:47] Art Bell:  
 Right on, lady. Thank you.
 
-[02:04:45] Patrick Roy Mooney:  
+[02:04:48] Patrick Roy Mooney:  
 Can I add something to that because there's, I mean, in the United States, you've got two or three major organizations that can do something about this. In fact, that are saving seed and are sort of providing long-term protection for seed diversity in the United States. One of them is in Decorah, Iowa. It's called the Seed Savers Exchange. It's got a long quarter-century history, in fact, and it's a remarkably effective voluntary organization, a network of about 10,000 farmers and backyard gardeners who keep maintaining seeds of traditional varieties and keeping them alive and exchanging them, and I'd really recommend that people who are concerned about this go to the Seed Savers Exchange and help them to save those traditional varieties.
 
-[02:05:29] Art Bell:  
+[02:05:32] Art Bell:  
 All right, Pat. Not everybody, by a long shot, in my audience has a computer. Not everybody can go to your website. Can you give us any contact information for yourself or your organization? Telephone numbers, addresses, whatever.
 
-[02:05:44] Patrick Roy Mooney:  
+[02:05:47] Patrick Roy Mooney:  
 Sure. The boy, you know, I should find my own fax number here, but I give you our phone number, and that's area code 204.
 
-[02:05:53] Art Bell:  
+[02:05:56] Art Bell:  
 Wait a minute, because you're going to get a lot of press calls here as a result of this. So it's area code 204.
 
-[02:05:59] Patrick Roy Mooney:  
+[02:06:02] Patrick Roy Mooney:  
 Yeah. 284,
 
-[02:06:02] Art Bell:  
+[02:06:05] Art Bell:  
 284,
 
-[02:06:03] Patrick Roy Mooney:  
+[02:06:06] Patrick Roy Mooney:  
 2217,
 
-[02:06:05] Art Bell:  
+[02:06:08] Art Bell:  
 2217\. That is your organization's phone number.
 
-[02:06:09] Patrick Roy Mooney:  
+[02:06:12] Patrick Roy Mooney:  
 Yes.
 
-[02:06:09] Art Bell:  
+[02:06:12] Art Bell:  
 And is there any time when people should call? I mean, during the day or 24 hours or what?
 
-[02:06:14] Patrick Roy Mooney:  
+[02:06:17] Patrick Roy Mooney:  
 Well, they can call at any time. Of course, we have an answering machine for night times, but we'll get back to them.
 
-[02:06:20] Art Bell:  
+[02:06:23] Art Bell:  
 Okay, so that's 204-284-2217, and I would urge anybody in the press who has the proper body parts to print a story about this to do some inquiring quickly. 204-284-2217. How about an address?
 
-[02:06:38] Patrick Roy Mooney:  
+[02:06:41] Patrick Roy Mooney:  
 Yes, you can write to Suite one. Suite 202. Pardon me. Suite 202, 110 Osborne Street, and that's O S B O R N E Osborne Street, Winnipeg, Manitoba. And the postal code is R3L 1J4.
 
-[02:06:57] Art Bell:  
+[02:07:00] Art Bell:  
 What kind of postal code is that?
 
-[02:07:01] Patrick Roy Mooney:  
+[02:07:04] Patrick Roy Mooney:  
 Canadian one.
 
-[02:07:02] Art Bell:  
+[02:07:05] Art Bell:  
 R3L I J4?
 
-[02:07:06] Patrick Roy Mooney:  
+[02:07:09] Patrick Roy Mooney:  
 1J4.
 
-[02:07:07] Art Bell:  
+[02:07:10] Art Bell:  
 1J4.
 
-[02:07:08] Patrick Roy Mooney:  
+[02:07:11] Patrick Roy Mooney:  
 1J4. Run three laps. I'll jog four.
 
-[02:07:11] Art Bell:  
+[02:07:14] Art Bell:  
 Ha ha ha! That's great. All right, that's R A F I, right?
 
-[02:07:17] Patrick Roy Mooney:  
+[02:07:20] Patrick Roy Mooney:  
 Yeah.
 
-[02:07:18] Art Bell:  
+[02:07:21] Art Bell:  
 That's your organization, R A F I, Suite 202, 110 Osborne Street, Winnipeg, Manitoba, Canada. And your, it can't be. It's not a zip code. It's a you call it.
 
-[02:07:31] Patrick Roy Mooney:  
+[02:07:34] Patrick Roy Mooney:  
 Call it a postal code.
 
-[02:07:32] Art Bell:  
+[02:07:35] Art Bell:  
 Postal code
 
-[02:07:33] Patrick Roy Mooney:  
+[02:07:36] Patrick Roy Mooney:  
 Does the same kind of thing, but it's obviously different. It's R3L, run three laps, 1J4. I'll jog four.
 
-[02:07:42] Art Bell:  
+[02:07:45] Art Bell:  
 All right. Time for one more. I think West. No wild card line. You're on the air. Hello.
 
-[02:07:47] Caller 17 (Becky):  
+[02:07:50] Caller 17 (Becky):  
 This - is this me?
 
-[02:07:49] Art Bell:  
+[02:07:52] Art Bell:  
 That well, only you know that for certain. But it sounds to me like it's you.
 
-[02:07:54] Caller 17 (Becky):  
+[02:07:57] Caller 17 (Becky):  
 Well, this is Becky. I'm in Indiana, and I'm thinking about. I'm hearing about this Terminator seed, and how one of the worst things that could happen is, or that it could make all the plants commit suicide.
 
-[02:08:11] Art Bell:  
+[02:08:14] Art Bell:  
 Yes.
 
-[02:08:12] Caller 17 (Becky):  
+[02:08:15] Caller 17 (Becky):  
 And I'm making a kind of a scary association in my mind. Do you remember a show you had sometime last year? I don't remember when. The lady's last name was Ocean, and she was talking about dolphins.
 
-[02:08:24] Art Bell:  
+[02:08:27] Art Bell:  
 That's right.
 
-[02:08:28] Caller 17 (Becky):  
+[02:08:31] Caller 17 (Becky):  
 She said something about they emitted a sound or a vibration that, when she was swimming with them, seemed to take her.
 
-[02:08:35] Art Bell:  
+[02:08:38] Art Bell:  
 That is correct.
 
-[02:08:36] Caller 17 (Becky):  
+[02:08:39] Caller 17 (Becky):  
 In time to the future.
 
-[02:08:39] Art Bell:  
+[02:08:42] Art Bell:  
 Yes.
 
-[02:08:39] Caller 17 (Becky):  
+[02:08:42] Caller 17 (Becky):  
 When the world, I guess she said it was devoid of plants, and people were talking about trying to figure out how to grow food underground.
 
-[02:08:48] Art Bell:  
+[02:08:51] Art Bell:  
 That's right.
 
-[02:08:49] Caller 17 (Becky):  
+[02:08:52] Caller 17 (Becky):  
 And I'm just making that association, and it's kind of scary.
 
-[02:08:56] Art Bell:  
+[02:08:59] Art Bell:  
 The association is one to be concerned about. It's a good one. I'm glad you made it. That is what she said. She's not the only one to have said such a thing, and of course that is the worst case scenario. But again, I'm trying to figure out how to balance this in my mind. Maybe there's something good for mankind in all of this, but I don't see it. And
 
-[02:09:19] Caller 17 (Becky):  
+[02:09:22] Caller 17 (Becky):  
 Well, I can't imagine how anything could be so good that it could be worth such a drastic risk.
 
-[02:09:27] Art Bell:  
+[02:09:30] Art Bell:  
 I guess that summed it up pretty well, didn't it, Pat?
 
-[02:09:31] Patrick Roy Mooney:  
+[02:09:34] Patrick Roy Mooney:  
 Yeah, it does.
 
-[02:09:33] Art Bell:  
+[02:09:36] Art Bell:  
 Well, listen, you're going to get a lot of action on the phone, and I hope you enjoy the interviews you're about to do. And if the press has any ethical gene left in their body, they'll get on this quick. Pat, thank you.
 
-[02:09:47] Patrick Roy Mooney:  
+[02:09:50] Patrick Roy Mooney:  
 Thank you.
 
-[02:09:48] Art Bell:  
+[02:09:51] Art Bell:  
 Take care, my friend. That's Pat Mooney, and now you know about the Terminator seed. Time after time, we don't learn. We just don't learn. We'll be right back.
 
-[02:12:15] Art Bell:  
+[02:12:31] Art Bell:  
+Oh, brother! Do we have a neon god? That'll probably be next. All right, listen. There is an article on my website right now. Just got up there. Was written by the editor-publisher of the Canyon Country Zephyr in Moab, Utah. It's entitled "Saved by the (Art) Bell." Art is in parentheses here. It's by Jim Stiles, who is the editor-publisher, and I'm going to just read you a little bit of it, which I kind of thought was cute. You can read the entire thing on my website. I'm just going to read a little segment here. Ah, Jim writes, “I had reached a crossroads in my life, and I wasn't sure what to believe anymore. Dissatisfied, confused, overwhelmed, a certain weariness had come over me. The world was a mess. I was overloading on the 90s. Life itself had lost relevance. Much of my sluggish anxiety came from the television. The G.D.T.V. He spells it out. One of the most insidious monstrosities ever devised by man. Day after day, I propped myself on the couch, my love seat. If you believe that, and I watched it. The news. It was the news more than anything else that was killing me. I had long ago walked away proudly from situation comedies and nighttime soaps, but I had somehow convinced myself that watching the news was a worthy effort. It's important to be informed, and I rationalized. And so I tuned in every day to the latest news. I would watch literally anything. But it wasn't news. It was crap. NBC News, CNN, Inside Edition, Hard Copy. It was all the same. It was crap. Finally, I quit. I disconnected my converter. I pulled the coaxial cable from the back of the TV and hauled the tangle of wires and electronic hardware to the cable company. For out-of-town readers, if you don't have a cable, if you don't have cable in Moab, you don't have TV. There is zero reception in the Moab Valley. The cable people looked at me with worried concern. Are you sure that you want to do this? I nodded shakily and went home to contemplate my good deed. I felt lost for about nine hours. That night, I was saved by Art Bell. I still remember the day. It was a bit after midnight on the 13th of March of ’97. Couldn't sleep. And desperate for some human contact, I turned the radio on to the AM band. I spun the dial past the endless gibberish of sports talk radio, hate talk radio, top 40 country music. I considered slashing my wrists. And then I heard something strange and different, drifting in and out between the white hiss and electronic buzz of distant radio signals. In quotes, going live now to Peter Davenport. Strange things are happening in the skies above Phoenix tonight, Peter. We're getting reports. This object is a mile wide and moving right over the downtown area, Peter. Now that's right, Art. We're tracking these lights all across the state. It's incredible. We've had sightings in Prescott, in Wickenburg. Obviously, this UFO is moving from the northwest to the southeast at an incredible rate of speed.” And I'll stop there. It's a long article, but I thought you might enjoy it. It's up on my website now, along with. Well, this goes back to the other day and a caller who called me and gave me a hard time about Masonic things. Being a Mason, asked me if I was a Mason. Everybody asks me if I'm a Mason, and I'm fed up to here with being asked about being a Mason. You understand right up to here, and he bitched about the evil eye. He said I had an evil eye on my website. Now I don't know whether I had an evil eye up there or not. Might have. It's a big website. Even I can't get to all of it, so there could have been an evil eye. But in final frustration, I decided. You want evil eyes, bud? I'll give you evil eyes. So we had the audience, the talented portion of our audience, begin designing beautiful graphic, evil glowing red, eyes, and they are now on the website for your perusal. You can see all of them. Simply click on the contributor's name, and their particular evil eye will come up and be displayed for your pleasure, or worry, or concern, or paranoia. But we've got some great evil eyes. To be specific, we have thirty-three evil eyes, not thirty-four, not thirty-two, but thirty-three evil eyes. They await your perusal on my website now. At www.artbell — that’s A-R-T-B-E-L-L, lowercase — dot com. Thirty-three evil, very very evil eyes. West of the Rockies, you are on the air. Open lines on the way. Hello.
+
+[02:18:25] Caller 18 (Annie):  
+Hello.
+
+[02:18:26] Art Bell:  
+Turn your radio off, please.
+
+[02:18:28] Caller 18 (Annie):  
+This is Annie in Wyoming. It's good to talk to you.
+
+[02:18:31] Art Bell:  
+Hi, hi, Annie.
+
+[02:18:32] Caller 18 (Annie):  
+I enjoyed your guest tonight, but this unfortunately is not the first time I've heard about the Terminator.
+
+[02:18:38] Art Bell:  
+I see.
+
+[02:18:39] Caller 18 (Annie):  
+Maybe the other side of this story could well be the fact that the information I'm finding out is the USDA for the first time ever is going to get a five percent royalty on all worldwide seeds sold.
+
+[02:18:56] Art Bell:  
+No. You mean the government would derive revenue from seed sales?
+
+[02:19:03] Caller 18 (Annie):  
+The USDA. i.e., Dan Glickman.
+
+[02:19:07] Art Bell:  
+I see.
+
+[02:19:08] Caller 18 (Annie):  
+I had hoped to get into your guest. I think maybe he was too gracious to bring that up.
+
+[02:19:14] Art Bell:  
+Well, he's a Canadian. Canadians are very gracious. They're very calm. Oh yeah. They carry big messages sometimes, like Pat has. I mean, this is a monstrous thing, and it's enough to cause me to start screaming and yelling from rooftops. But you know, Canadians are calm, and so they deliver their bombshells very calmly.
+
+[02:19:32] Caller 18 (Annie):  
+Well, I don't know which is worse: the seed, the fact that they never thought it through, or five percent royalty for the USDA in conjunction with Monsanto. But I mean, hey, we don't need to eat, do we?
+
+[02:19:49] Art Bell:  
+Have a good morning, y'all. He who controls the seed controls the food. Controls the world. Right? I mean that really is correct, isn't it? All right. By the way, since we're in open lines now, let me give out my international number. You can reach us worldwide, and I-I don't do this enough. At least I think you can. You know, we've been trying to get the phone companies straightened out. I apologize to those of you. And by the way, if you-if you can't get us, send me some email, and say, look, from here I am west of the Rockies and I can't get in. Here I am east of the Rockies. Give us your location. I can't get in. But worldwide, you can get us. I think. You try it anyway. Be fun to hear from some exotic places. The international number. Well, what you do is you call call up and get the AT&T operator. You've got to ask for the AT&T operator, and then have her call eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero three, and we'll grab it. And on that international line, you're on the air. Hello.
+
+[02:21:07] Caller 19 (Arnie):  
+Yes. Good morning, Art. Just a note on the international line.
+
+[02:21:11] Art Bell:  
+Yes.
+
+[02:21:12] Caller 19 (Arnie):  
+To get my access code here, like I've been fortunate to have gotten through a couple of times, but it was quite a time to get that access code, and so I encourage everyone to keep trying. And especially countries like New Zealand and Australia, it'd be interesting to hear more often from them.
+
+[02:21:31] Art Bell:  
+So you've got to you've got to call, the operator, and she'll get the access code for you before you can. Or actually, though, you can call the operator. I think request an AT&T operator.
+
+[02:21:42] Caller 19 (Arnie):  
+Yeah, and I eventually got this access code, so now I can just dial it straight through to get to your international line, and then I dial.
+
+[02:21:51] Art Bell:  
+And I presume you’re in Canada, right?
+
+[02:21:53] Caller 19 (Arnie):  
+Yeah, it's Arnie in Manitoba, Canada.
+
+[02:21:55] Art Bell:  
+Manitoba,
+
+[02:21:56] Caller 19 (Arnie):  
+and I have some additional information on problems they're having with genetically altered seeds that ties in with the Terminator seeds.
+
+[02:22:05] Art Bell:  
+Yes,
+
+[02:22:05] Caller 19 (Arnie):  
+and these are problems that they're having right now. For example, they brought out a seed several years ago that a farmer plants in his field, and then when it grows, the weeds, of course, grow with it. And they genetically engineered this plant so that the farmer could spray the field, and the spray would kill all the weeds but leave the crop. Now that sounds like a good thing to have happen. And now they're having problems. And I'll take you through a brief farming sequence so you understand. Now, when the farmer harvests this crop, the threshing machine, the combine, will always throw a small percentage of the seed back out in the straw and that sort of thing. It's just bound to happen. Now, what happens the next year? The farmer grows, plants a different type of crop in his crop rotation. But you know what grows up on a volunteer basis is this seed that grows in his new crop. Now, when he sprays that crop, he can't kill it because it's been genetically altered to resist the spraying. So you see, they're they're already having problems with that genetically altered seed. Now, one of their solutions that scares me is that they want to bring this suicide seed, this terminator seed, in, so that the seed does not grow again the next year on a volunteer basis.
+
+[02:23:10] Art Bell:  
+Mm. Mm-hmm.
+
+[02:23:30] Art Bell:  
+That's, that's correct, yeah.
+
+[02:23:31] Caller 19 (Arnie):  
+And then, of course, what problems will that create? And that worries me even more. We've already have problems here in Canada with your guest earlier referred to cross pollination. One farmer's field next to another one, and the cross pollination going back and forth. And right there, that worries me. That you know, this thing could spread on its own. And if they're chemically resistant plants, how can we kill them other than plowing them down, and plowing the crop down with it?
+
+[02:24:03] Art Bell:  
+Well, I think that the as I told Pat, thank you, sir. The whole human race has begun a suicide sequence. Now, somebody writes to me, Art. The neon god in Simon and Garfunkel's song refers to television. The Eye, the Neon God, is that TV? First time caller line, you're on the air. Good morning. No, you're not. Wildcard line, you're on the air. Good morning.
+
+[02:24:35] Caller 20 (Eric):  
+Hello. Let me just kill the radio.
+
+[02:24:37] Art Bell:  
+All right.
+
+[02:24:38] Caller 20 (Eric):  
+This is Eric from Houston.
+
+[02:24:40] Art Bell:  
+Yes, sir.
+
+[02:24:41] Caller 20 (Eric):  
+Listening to you at 740 AM, KTRH.
+
+[02:24:43] Art Bell:  
+Yes, sir.
+
+[02:24:44] Caller 20 (Eric):  
+And boy, Art, two grand slams in a row this tonight and last night. Just incredible. And by the way, if everybody's on a tear about the Freemasonry and evil eyes, when are they going to get on the case of the Columbia Broadcasting System?
+
+[02:25:01] Art Bell:  
+CBS.
+
+[02:25:02] Caller 20 (Eric):  
+Yeah.
+
+[02:25:02] Art Bell:  
+Why? Oh, the Eye. Oh my God, the
+
+[02:25:05] Caller 20 (Eric):  
+Eye. Yeah, that creepy eye, as David Letterman used to call it.
+
+[02:25:09] Art Bell:  
+The creepy eye. You're absolutely right. Why? Why are they bothering me when they could be bothering CBS?
+
+[02:25:17] Caller 20 (Eric):  
+Good question. Good question. Another thing, I, I, you know, I couldn't help but thinking when I was listening last night about the cobwebs, the cobwebs. I kept on thinking, damn, you know, that sounds a lot like angel hair.
+
+[02:25:31] Art Bell:  
+That's right.
+
+[02:25:32] Caller 20 (Eric):  
+Which frequently accompanies UFO sightings.
+
+[02:25:35] Art Bell:  
+That's correct again.
+
+[02:25:37] Caller 20 (Eric):  
+So that that raises two interesting questions. Is this stuff that's being done a spinoff of that UFO research that the government has not been engaged in ever since it closed down Blue Book, or are the craft maybe only seeming like they're terrestrial? Just wanted to throw that out.
+
+[02:25:59] Art Bell:  
+That's a very good point as well.
+
+[02:26:03] Caller 20 (Eric):  
+So anyway, just something to maybe pass on to your guest or whatnot, and just throw it out there for to kick it around.
+
+[02:26:11] Art Bell:  
+I'm sure he's still listening.
+
+[02:26:13] Caller 20 (Eric):  
+All right.
+
+[02:26:13] Art Bell:  
+All right. Thank you very much, and take care. Yeah, I, I, you know, we're just we're in a sort of a, I guess we're in a sort of a period of time when the human race is continually challenging its own existence. Oh, look at this! Are we scared yet? It's a newspaper article from the Iowa City, Iowa Press Citizen. Are we scared yet? The Iowa Army and Air National Guard are going to be ready to help local law enforcement at the beginning of the next year, just in case something might go wrong with all of our computers. Our ten thousand guardsmen will be on standby alert December thirty-first. It's the Y2K thing, you know. Computers can't read and blah blah. You know about all of that. What does it all mean? No one really knows. Answers range from no big deal to doomsday. So Iowa, I guess you have now joined the club of National Guard units being put on alert for what? West of the Rockies, you're on the air. Hi.
+
+[02:27:33] Caller 21 (Mark):  
+Yeah, hello, Art. This is Mark in Portland, Oregon.
+
+[02:27:36] Art Bell:  
+Yes, sir.
+
+[02:27:37] Caller 21 (Mark):  
+I was listening to discussion tonight, and it occurred to me that what a great way to control a country's politics without having to go to war.
+
+[02:27:46] Art Bell:  
+Boy, I'll say.
+
+[02:27:46] Caller 21 (Mark):  
+Country.
+
+[02:27:47] Art Bell:  
+I'll say.
+
+[02:27:48] Caller 21 (Mark):  
+And secondly, you can also deplete world population that way too, because you are what you eat. And if you're eating sterilized grain over a period of time, I should imagine that people themselves would become sterilized, or at least to some degree, they lose their potency and ability to reproduce.
+
+[02:28:06] Art Bell:  
+Well, let's see. Who would that please?
+
+[02:28:10] Caller 21 (Mark):  
+Are you talking about the people who are in favor of trimming back the world population?
+
+[02:28:16] Art Bell:  
+Yes, sir, I am. Yeah. I just thought I'd let you say it.
+
+[02:28:19] Caller 21 (Mark):  
+Yeah.
+
+[02:28:20] Art Bell:  
+Be sure to go see my thirty-three evil eyes, even if you have to go to a computer somewhere, a library or something. All right, thank you very much. Thirty-three evil eyes. I've just got to do this every now and then because it sort of lifts my spirits. I don't know what it is about this, but I'm back in love with it again. No question about it. You know, of course, that’s Frankie Valli, right? Don’t touch that dial.
+
+[02:30:49] Art Bell:  
+I rarely do this. It’s a rule I have on the program. Doesn’t mean you can do it. I’m breaking the rule right now. “Art, the Creator has an opinion too. Genesis 1:11. And God said, ‘Let the earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit after its kind, whose seed is in itself upon the earth,’ and it was so. Genesis 1:12, ‘and the earth brought forth grass and herb yielding seed after his kind, and the tree yielding fruit whose seed was in itself after his kind, and God saw that it was good.’” I don't know. Have we lost our minds? I think so. Just wait until the mainstream press gets a load of my thirty-three evil eyes, ah, they're gonna have fun with that. And now, back to the unexpected. Oh, don't forget. Oh, in fact, I guess I should tell you tomorrow night, Whitley Strieber is going to be here. It's gonna be a hell of a program. I'm telling you. We'll have John Greenwald here as well. He's got the Black Vault website, and if you want to know what the latest is from Whitley Strieber, you know, from out there, he'll be talking about his Confirmation special, and also something that's out there now. I guess you know about the SOHO satellite, right? The SOHO comes and goes. It seems every time SOHO takes a photograph of something that seems anomalous, it goes. But we have some indication that SOHO's output is not being made available on a regular basis. That it is, in fact, flowing on a regular basis, but not being made available on a regular basis, perhaps for a very interesting reason. Ladies and gentlemen, there may be a new object orbiting our sun, and it may well be they don't want you to know about it tomorrow night. Whitley Strieber, and as I said a moment ago, another guest is going to be with us talking about exactly that. So you're going to want to be here, and then Thursday night, Friday morning, we are going to have. We are going to once again open the Antichrist line because the Reverend Jerry Falwell has said the Antichrist is alive today, and if Falwell says it, it must be true. And so this has it has given me inspiration. The Reverend Falwell has inspired me to open the Antichrist line once again. And we may catch this evil character. Maybe. East of the Rockies, you're on the air. Good morning.
+
+[02:34:21] Caller 22 (John):  
+Yeah, hi. This is John in Houston.
+
+[02:34:24] Art Bell:  
+Hi, John.
+
+[02:34:25] Caller 22 (John):  
+Hi. First of all, I think I figured out why there's 33 evil eyes.
+
+[02:34:31] Art Bell:  
+Why?
+
+[02:34:31] Caller 22 (John):  
+33rd-degree Mason.
+
+[02:34:33] Art Bell:  
+I can't. I can't respond to that.
+
+[02:34:36] Caller 22 (John):  
+Okay. All right. About the seeds, I bet Willie Nelson's going to be pretty mad about that, huh? You know, because he's.
+
+[02:34:43] Art Bell:  
+Yeah, I'd like. You know, I'd like to talk to Willie about that.
+
+[02:34:46] Caller 22 (John):  
+I listened to the show back in ’97, in the summer.
+
+[02:34:47] Art Bell:  
+Did you? I should have Willie back on. As a matter of fact, there's a whole raft of people that I need to have back on. To be honest,
+
+[02:34:53] Caller 22 (John):  
+that was really interesting. Back, I remember summer ’97. I had a security guard job, so I wasn't able to call in. I was sitting in my car, but that was pretty neat.
+
+[02:35:01] Art Bell:  
+Yeah, it's like we got to just lay back for five hours and
+
+[02:35:05] Caller 22 (John):  
+yeah,
+
+[02:35:05] Art Bell:  
+you know, his life story unfolded and it was really cool.
+
+[02:35:08] Caller 22 (John):  
+Yeah, he was on the tour bus talking to you.
+
+[02:35:10] Art Bell:  
+That's right. That's right. Yeah. In fact, that's where he spent most of his life. Actually.
+
+[02:35:14] Caller 22 (John):  
+Huh. Speaking of ’97, also,
+
+[02:35:16] Art Bell:  
+yes,
+
+[02:35:16] Caller 22 (John):  
+wondering about a guy that called in, and he said he was a professional scuba diver. He said he found a bottomless body of water not far from your property, or you know, out there in desert by Pahrump.
+
+[02:35:28] Art Bell:  
+It is out here. They have no idea how deep it is. It just goes down. It's clear, utterly clear.
+
+[02:35:34] Caller 22 (John):  
+Uh-huh.
+
+[02:35:35] Art Bell:  
+And it goes. Nobody knows how deep it is.
+
+[02:35:41] Caller 22 (John):  
+Yeah, he said he might take videotape, and I was wondering if that ever came through.
+
+[02:35:45] Art Bell:  
+It's not like Art's hole. As a matter of fact, no, he has not. But I had a million independent verifications that it is out there, and I really don't want to see say where because everybody's going to tromp up to it and look. So I think I will not say where it is. Anybody out there figure out Art's hole yet? International line, you're on the air. Hello.
+
+[02:36:12] Caller 23 (Eric):  
+Hi, Art. It's Eric. I'm calling from Winnipeg, Manitoba.
+
+[02:36:15] Art Bell:  
+Okay, let me get rid of the echo. I don't know why we've got all that echo. All right, Winnipeg, Manitoba. Yes, sir.
+
+[02:36:21] Caller 23 (Eric):  
+Yes. In response to your guest today, I wanted to call, but I couldn't get through. And I wanted to mention him that you know it's quite interesting the point that in nature the kind of thing that you find in the Terminator just doesn't exist in nature because nature always tries to produce a situation where it'll it'll propagate its own genetic material even more. So
+
+[02:36:42] Art Bell:  
+that's right.
+
+[02:36:42] Caller 23 (Eric):  
+So the kind of thing you find in the Terminator would have been weeded out a long time ago, and it probably does not exist out there.
+
+[02:36:49] Art Bell:  
+No, it doesn't.
+
+[02:36:51] Caller 23 (Eric):  
+So my thinking is that we really have no working experience with the side effects or consequences.
+
+[02:36:56] Art Bell:  
+Well, apparently, apparently we're about to get some.
+
+[02:36:59] Caller 23 (Eric):  
+Yeah, good dose of it. But another comment too. I remember I mentioned you before about the show called Red Lies" about the Russians doing their research on biological warfare weaponry.
+
+[02:37:09] Art Bell:  
+Yes,
+
+[02:37:10] Caller 23 (Eric):  
+and they mentioned that the in the show that the researchers had developed a technique for encasing the spores of the anthrax with a plastic, a polymer, in order to keep it. Great. To enable it to
+
+[02:37:25] Art Bell:  
+live for longer period.
+
+[02:37:26] Caller 23 (Eric):  
+To have longer survivability, but also to keep it more airborne for aerial dispersal. And the same polymer might be the fellow that developed it. Is now in the states. He defected to Britain, and then they transferred him to states. So now the U.S. military has that technology, and maybe this filament stuff you're talking about on the show last night might be that same technology because the guy is living somewhere in the states. I know that for a fact. He was on the show. They interviewed him personally in person. So they got all the details about that.
+
+[02:37:57] Art Bell:  
+I don't know what to tell you. I just don't know what to tell you. I don't know. Go look at my thirty three evil eyes. It'll all become clear.
+
+[02:38:06] Caller 23 (Eric):  
+But they could be using. They could be using the same technology to encase the. I think fungus would be using spores to disperse its own material. So I would think they would use that same technology for the fungus they're going to use to attack the hemp or whatever else they might want to attack with this kind of weaponry, and that might be that same fungus because I know molds will cause you all kinds of bronchial trouble, like stachy, librarian's lung, they call it, and you know asthma and all kinds of strange bronchial-type problems. A lot of callers were calling in last night. Were commenting.
+
+[02:38:41] Art Bell:  
+I know you're dead on the money. Now I thank you. I get accused, you know, of breaking of a lot of things that simply aren't true that I put on the air. Well, maybe some aren't, but more than not, they are true. And here is some email that says it pretty well. “Given all the preposterous things I hear on Art Bell, which then turn up as actual news reports in media several months later. In other words, landing jet streams and plant fungi. I've come to the unmistakable conclusion that life imitates Art.” Line, you're on the air. Hello.
+
+[02:39:22] Caller 24 (Jennifer):  
+Oh, hi, Art.
+
+[02:39:23] Art Bell:  
+Hi there.
+
+[02:39:24] Caller 24 (Jennifer):  
+This is Jennifer calling from Citrus Heights, California.
+
+[02:39:26] Art Bell:  
+Yes.
+
+[02:39:27] Caller 24 (Jennifer):  
+Hi. I was going to mention. I think that it's important that people stock up on open-pollinating seeds. That way, they can grow their own things in their own gardens and not have to worry about contamination in their food. And I think, you know, that's a good example of why we should do that.
+
+[02:39:52] Art Bell:  
+Well, you know, though, if you see today, the world is fed. We're talking about coming on six billion people in the world, and while it's admirable to advise people to keep their own private gardens growing and all the rest of it. The fact of the matter is that if the world's main supply of seeds got wiped out, or if plant plants got wiped out, green things, I'm not sure that we could recover from that based on little gardens.
+
+[02:40:26] Caller 24 (Jennifer):  
+Well, that's probably true. However, when you grow all one type of thing, one.
+
+[02:40:31] Art Bell:  
+In other words, let me let me further qualify that. In other words, quickly enough to prevent the starvation of literally billions of people.
+
+[02:40:40] Caller 24 (Jennifer):  
+Mm-hmm.
+
+[02:40:41] Art Bell:  
+That's pretty non-trivial.
+
+[02:40:43] Caller 24 (Jennifer):  
+And then you get into the problem too of, like, the potato famine, when you grow all one type of vegetable, you know, instead of having a variety.
+
+[02:40:58] Art Bell:  
+Yes.
+
+[02:40:59] Caller 24 (Jennifer):  
+And also I was going to mention, I spoke with a nurse today.
+
+[02:41:04] Art Bell:  
+Yes.
+
+[02:41:05] Caller 24 (Jennifer):  
+And she said that she has been noticing that people's blood pressure on an average has been going up because of people being worried about Y2K.
+
+[02:41:15] Art Bell:  
+Oh, oh. How is she able to connect it to Y2K?
+
+[02:41:20] Caller 24 (Jennifer):  
+Well, she notices, like, people’s blood pressure in the community goes up, like, around holidays and—
+
+[02:41:27] Art Bell:  
+Now, I’ll tell you what might be interesting. What you would do is you would you'd have a patient in the little room, like where you wait for the doctor. When you go to the doctor, you know you got to sit there on that stupid thing and wait, right? So we could do a test, and we could have the person waiting, which normally elevates your blood pressure a little bit anyway, because you know you're going to the doctor and you're a little scared. He's going to say, " I'm sorry, you only have three months or something," and so you're scared. So you're sitting there, and your blood pressure is high anyway. But now, what we could do to test this theory would be to take the last program I did with Gary North, and while the patient is sitting there for an hour waiting for the doctor, play one hour of Gary North, and then check their blood pressure.
+
+[02:42:12] Caller 24 (Jennifer):  
+Oh, yeah, right.
+
+[02:42:14] Art Bell:  
+What do you think?
+
+[02:42:15] Caller 24 (Jennifer):  
+Oh, yeah, I think that would be excellent. And then also, I was going to ask you: Do you still have your pirate flag?
+
+[02:42:22] Art Bell:  
+I would never be without a pirate flag, my dear. Never, yes, of course I have it. I fly it proudly every day.
+
+[02:42:29] Caller 24 (Jennifer):  
+Good.
+
+[02:42:29] Art Bell:  
+I have spare pirate flags in case in case my pirate flag, of course, if it should be shredded, you've got to then dispose of it properly. Uh huh. But so I have spare ones.
+
+[02:42:41] Caller 24 (Jennifer):  
+Oh, wonderful!
+
+[02:42:42] Art Bell:  
+You know where I bought them?
+
+[02:42:44] Caller 24 (Jennifer):  
+Where?
+
+[02:42:44] Art Bell:  
+South Africa.
+
+[02:42:46] Caller 24 (Jennifer):  
+Oh, isn't that interesting?
+
+[02:42:48] Art Bell:  
+I yeah, it is. Thank you very much. I had to go all the way to South Africa to find a pirate flag. First time caller line, you are on the air. Hello. Hello. Yes, turn your radio off, please. Very important. She's struggling to get to it. Here, someone says, " No earth, no barley, no beer." The choice is yours. That's probably true, huh? No barley, no beer. Beer drinkers take note. All right, are you there?
+
+[02:43:17] Caller 25:  
+I'm here.
+
+[02:43:18] Art Bell:  
+All right.
+
+[02:43:18] Caller 25:  
+How you doing, Art?
+
+[02:43:19] Art Bell:  
+Gee, I thought you were a she. I'm sorry.
+
+[02:43:21] Caller 25:  
+Oh, that's no. I had somebody dial the number for me.
+
+[02:43:25] Art Bell:  
+You had a secretary doing it?
+
+[02:43:27] Caller 25:  
+No, not exactly. I wish I did, though. No, it's my girlfriend.
+
+[02:43:31] Art Bell:  
+Well, let's let's not go there.
+
+[02:43:32] Caller 25:  
+I was using the restroom. She was dialing the phone for me. Yeah, but I have a couple comments for you, and also a question.
+
+[02:43:40] Art Bell:  
+So you're like fresh off the pot?
+
+[02:43:42] Caller 25:  
+Well, well, okay, we can say that.
+
+[02:43:45] Art Bell:  
+Okay.
+
+[02:43:46] Caller 25:  
+Number one, have you heard about the government marijuana crops growing in Mississippi?
+
+[02:43:53] Art Bell:  
+No.
+
+[02:43:54] Caller 25:  
+Well, they're supposedly. I'm not. I know for a fact they're there, but I'm not exactly sure where, what part of Mississippi they are.
+
+[02:44:01] Art Bell:  
+Why would they be doing that?
+
+[02:44:02] Caller 25:  
+For medicinal uses.
+
+[02:44:04] Art Bell:  
+But they. But wait a minute. No, no, no. That can't be true because I appreciate your calls here, but that can't be true. Well, I guess I shouldn't say because it'll turn out I'm wrong. But my present understanding is that several states, including, by the way, Nevada, have voted to decriminalize marijuana. California's done it, and several other states have even gone beyond that. And the federal government has fought that all the way, maintaining all the way that you know it's a, it's a it's a dangerous, horrible drug, and it needs to be eradicated to the point where they're designing fungus to kill it. As a matter of fact, so what would the government be doing, growing it for medicinal purposes? They're opposing those state, you know, the voters of a state say we want to do something, and the courts nullify it every time. The federal courts. “Hey, Art, or whoever might read this, the idea of a fungus wiping out an entire species worldwide is not all that far-fetched. Amphibians have been way on the decline over the last 20 years. Populations are now reaching all-time lows. Some frog species are now either extinct or extremely rare, they're attributed they're attributing part of this decline to pollution, and other human factors, and part of this decline to a fungus that attaches to their legs. They breathe partially in that manner through their skin, so this fungus basically slowly actually chokes them to death. They found the fungus in Australia and other places all over the world on amphibians. So, yeah, the threat of a fungus created to destroy something could spread worldwide. You bet. Problem is, will it mutate further? You address this to some degree on tonight's or last night's show, actually both.” On my international line, you're on the air. Hello.
+
+[02:46:09] Caller 26 (Chris):  
+Yes, hi Art.
+
+[02:46:11] Art Bell:  
+Hi.
+
+[02:46:11] Caller 26 (Chris):  
+Second time caller, Edmonton, Alberta.
+
+[02:46:13] Art Bell:  
+Yes, sir.
+
+[02:46:15] Caller 26 (Chris):  
+My name's Chris.
+
+[02:46:15] Art Bell:  
+Alberta, how are you doing?
+
+[02:46:16] Caller 26 (Chris):  
+Just fine. I called during the crop circle a few days ago.
+
+[02:46:18] Art Bell:  
+Yes.
+
+[02:46:19] Caller 26 (Chris):  
+All right. First thing, I'd like to confirm with the previous caller, international line, on Winnipeg, that a good way for perhaps Canada or other countries is to by getting access for AT&T is call 1-800-CALL-ATT.
+
+[02:46:37] Art Bell:  
+Huh.
+
+[02:46:37] Caller 26 (Chris):  
+And then you just listen to the instructions, and then you dial your 1-800-893-0903 number. And I've been getting through all the time. Here, just that my rings run out. So.
+
+[02:46:48] Art Bell:  
+Well, you're you're You Canadians are are many. I mean, actually, by percentage, you are fewer. But I think by percentage, you're getting through a disproportionate amount of the time.
+
+[02:47:01] Caller 26 (Chris):  
+Yeah, California has more people than we do.
+
+[02:47:03] Art Bell:  
+I know. I know. And so, when you think about it a little bit, it is amazing that we're getting this many Canadian calls. Now, that may be because you can come in on the international line.
+
+[02:47:15] Caller 26 (Chris):  
+Perhaps.
+
+[02:47:16] Art Bell:  
+Yeah.
+
+[02:47:19] Caller 26 (Chris):  
+Incredible streak here. These last two days, Canadian guests, I presume. Yesterday and today, there's there's a person here in Edmonton, of course, subject to your criteria, who I'd love to have as a guest for you, but it talks about certain matters that pertain to your show in regards to high finance and other ulterior motives.
+
+[02:47:40] Art Bell:  
+There's a lot of people in Canada. I'd be glad to consider your guest who seem to love this program. And then there's some guy out in Western Canada who writes for a newspaper that really hates my guts. And he keeps writing these columns, just lambasting me.
+
+[02:47:59] Caller 26 (Chris):  
+You can't drop names, eh?
+
+[02:48:00] Art Bell:  
+I could if I could think of the guy's name. I wouldn't hesitate to give it.
+
+[02:48:06] Caller 26 (Chris):  
+Okay.
+
+[02:48:07] Art Bell:  
+In fact, I have a recommendation for him. I found it.
+
+[02:48:10] Announcer (recording):  
+Don’t wear that fat. Whack it with Fat Whacker!
+
+[02:48:15] Art Bell:  
+And I found it. See.
+
+[02:48:17] Caller 26 (Chris):  
+Ah. could get him on, only on this one basis: Super Bowl prediction. Okay.
+
+[02:48:25] Art Bell:  
+I predict. I predict.
+
+[02:48:28] Caller 26 (Chris):  
+Well, I have
+
+[02:48:29] Art Bell:  
+no. I want to predict. First of all, let me take your prediction.
+
+[02:48:34] Caller 26 (Chris):  
+Okay, it'll for the first time ever go into overtime.
+
+[02:48:37] Art Bell:  
+An over an overtime an overtimes. Oh man, that would be excellent.
+
+[02:48:42] Caller 26 (Chris):  
+It'll be the first time ever.
+
+[02:48:43] Art Bell:  
+Yes.
+
+[02:48:44] Caller 26 (Chris):  
+And it'll be well. It'll probably go over on the over under for those in the Vegas line.
+
+[02:48:49] Art Bell:  
+Oh, that's even more exciting. So it's going to be a it's going to be a real offense game.
+
+[02:48:53] Caller 26 (Chris):  
+Going to overtime 31-31, field goal for Atlanta.
+
+[02:48:58] Art Bell:  
+So Atlanta by three.
+
+[02:49:00] Caller 26 (Chris):  
+Yeah, it'll be like a replay of the field goal beating Minnesota.
+
+[02:49:03] Art Bell:  
+That would be the Super Bowl of all time.
+
+[02:49:07] Caller 26 (Chris):  
+Yeah, it's like Yogi Berra, déjà vu all over again.
+
+[02:49:11] Art Bell:  
+All right, my friend. Thank you.
+
+[02:49:12] Caller 26 (Chris):  
+Thank you.
+
+[02:49:13] Art Bell:  
+And take care. I was about to predict myself, Atlanta. I don't know why I think that. Because there is Elway. There is the fact that Elway wants one more win. He wants to go out on top, and I can't say as I blame him. And I, I have all the respect in the world for John Elway. In fact, I'd love to have an Elway signed helmet. God, I would love that. I've got Brett Favre. I'd love to have Elway. But there's something about the spirit of Atlanta. The spirit of Atlanta this year that I think he is. Can you imagine a game going like that, right down to the wire in overtime. A field goal. Atlanta, the underdog by three. Wouldn't that be incredible? Think about it. It's coming up this Sunday. Could it be that good?
+
+[02:50:26] Art Bell:  
+This is about reincarnation, you know.
+
+[02:53:58] Art Bell:  
 I actually have a little story that I think I can tell you that goes along with this song, and it's a true story, by the way. So here it comes. When I got out of the Air Force, I did briefly come across the country to see my family before returning to the Far East. I spent a long time in the Far East, and when I got home, I went. I went actually was with my dad at that time in New Jersey, and we lived in Newark, New Jersey. Newark, New Jersey, some time ago was not exactly the ideal place to live. And I worked in Nutley, New Jersey, for ITT. You know, ITT International Telephone and Telegraph, and I was doing microwave work for them. We were building in a. It was a wonderful cost plus communication van being designed for NATO, and we were. I was doing a lot of microwave work.
 
 Anyway, I. This was. I didn't have a car yet, so I had to take a bus every day from Newark to Nutley, and I will never ever forget for as long as I live. It was a cold winter day, a very, very, very, very cold winter day, as a matter of fact. And I was in a rotten mood, and I was on my way to work, and I was in a phone booth, and I was in the phone booth because it was so damn cold outside. The snow was driving. Now, no offense, because a lot of you I know live in snow country and love it, but I hate snow. I hate it. I don't like sloshing through it. I don't like it falling. I don't like driving through it. I don't like snow, and it was cold, and here I was shivering in this phone booth, and I had a little transistor radio with me. This is a true story. And what should come on the radio? But this. And I've got to tell you, that was the exact instant I said, "Screw this," and I quit. And I went to California, and then I went back to the Far East. And that's a true story. That day, I quit, and this song inspired me to do it. I said, "I'm out of here. I can't handle it no more. That's it. I quit." And I really did that day. I never went into work. I went home. I packed, and I left for California.
 
 Now, as you know, we have 33 evil eyes on my website now, and here's a grandmother from St. Louis who writes, "Art, I thought number 10 was bad until I saw number 25. 28 is really cool." So there you are. That's from Easy Grandma in St. Louis, home of the Cardinals, Blues, and tonight the Pope. Wonder if he's listening. Wonder if he's considering the new rules that have come from the Vatican about exorcism and the reasons for exorcism, because he is, after all, going to meet with our president, right? First time caller line, you're on the air. Hello.
 
-[02:15:46] Unknown Speaker 1 (recording):  
+[02:57:29] Unknown Speaker 1 (recording):  
 Call the wildcard lines area 702-727-1295.
 
-[02:15:52] Art Bell:  
+[02:57:35] Art Bell:  
 I'm going to have to beep that out. You-
 
-[02:15:54] Caller 18 (Matt):  
+[02:57:37] Caller 27 (Matt):  
 Oh.
 
-[02:15:54] Art Bell:  
+[02:57:37] Art Bell:  
 Our little cardinal rule is no last names on the air,
 
-[02:15:58] Caller 18 (Matt):  
+[02:57:41] Caller 27 (Matt):  
 Oh, I'm sorry.
 
-[02:15:58] Art Bell:  
+[02:57:41] Art Bell:  
 Except when I'm on Millennium. Now-
 
-[02:16:01] Caller 18 (Matt):  
+[02:57:44] Caller 27 (Matt):  
 Okay.
 
-[02:16:01] Art Bell:  
+[02:57:44] Art Bell:  
 So turn your radio off, and we'll try it again. You're Matt, and you're calling from where?
 
-[02:16:06] Caller 18 (Matt):  
+[02:57:49] Caller 27 (Matt):  
 Port. I'm actually in Eugene, Oregon. Sorry.
 
-[02:16:09] Art Bell:  
+[02:57:52] Art Bell:  
 Turn that radio off now.
 
-[02:16:10] Caller 18 (Matt):  
+[02:57:53] Caller 27 (Matt):  
 Okay, radio's off.
 
-[02:16:12] Art Bell:  
+[02:57:55] Art Bell:  
 Good. All right. Then you're on.
 
-[02:16:14] Caller 18 (Matt):  
+[02:57:57] Caller 27 (Matt):  
 Okay, I'd like to talk to you about the tree sitters down here.
 
-[02:16:22] Art Bell:  
+[02:58:05] Art Bell:  
 Oh yes, people who sit in trees.
 
-[02:16:24] Caller 18 (Matt):  
+[02:58:07] Caller 27 (Matt):  
 Yeah.
 
-[02:16:25] Art Bell:  
+[02:58:08] Art Bell:  
 Why do they sit in the trees?
 
-[02:16:26] Caller 18 (Matt):  
+[02:58:09] Caller 27 (Matt):  
 They are saving the old growth forest.
 
-[02:16:29] Art Bell:  
+[02:58:12] Art Bell:  
 Old growth forest. So they sit in trees, figuring that nobody in their right mind would come along and cut down a tree, possibly injuring or killing them.
 
-[02:16:38] Caller 18 (Matt):  
+[02:58:21] Caller 27 (Matt):  
 Right. Do you know the story about Julia Butterfly or any of the situations that's in Northern California?
 
-[02:16:46] Art Bell:  
+[02:58:29] Art Bell:  
 Yeah, I've been seeing some of the stories about all of this. Yes.
 
-[02:16:50] Caller 18 (Matt):  
+[02:58:33] Caller 27 (Matt):  
 I'm just wondering if you would possibly considering having an interview with one of these people.
 
-[02:16:56] Art Bell:  
+[02:58:39] Art Bell:  
 I would. Yes, I would interview a person in a tree.
 
-[02:16:59] Caller 18 (Matt):  
+[02:58:42] Caller 27 (Matt):  
 Okay.
 
-[02:17:00] Art Bell:  
+[02:58:43] Art Bell:  
 You know, I would. Would you like to arrange it for me?
 
-[02:17:02] Caller 18 (Matt):  
+[02:58:45] Caller 27 (Matt):  
 Yeah, I would.
 
-[02:17:03] Art Bell:  
+[02:58:46] Art Bell:  
 How high in the tree do they generally sit?
 
-[02:17:05] Caller 18 (Matt):  
+[02:58:48] Caller 27 (Matt):  
 Well, I have a friend that's 202 feet.
 
-[02:17:09] Art Bell:  
+[02:58:52] Art Bell:  
 Oh my God.
 
-[02:17:10] Caller 18 (Matt):  
+[02:58:53] Caller 27 (Matt):  
 In an old growth tree.
 
-[02:17:12] Art Bell:  
+[02:58:55] Art Bell:  
 Are you 202 feet in the air?
 
-[02:17:15] Caller 18 (Matt):  
+[02:58:58] Caller 27 (Matt):  
 Seriously.
 
-[02:17:16] Art Bell:  
+[02:58:59] Art Bell:  
 You really mean that?
 
-[02:17:17] Caller 18 (Matt):  
+[02:59:00] Caller 27 (Matt):  
 Yeah, and he's lived there for a while. I fully support him.
 
-[02:17:23] Art Bell:  
+[02:59:06] Art Bell:  
 Wow.
 
-[02:17:24] Caller 18 (Matt):  
+[02:59:07] Caller 27 (Matt):  
 Do the laundry?
 
-[02:17:25] Art Bell:  
+[02:59:08] Art Bell:  
 Can you
 
-[02:17:25] Caller 18 (Matt):  
+[02:59:08] Caller 27 (Matt):  
 Feed him?
 
-[02:17:26] Art Bell:  
+[02:59:09] Art Bell:  
 What? Well, at 202 feet, he ought to be able to hit a cell site real well or something. Actually, he could almost broadcast direct to me.
 
-[02:17:35] Caller 18 (Matt):  
+[02:59:18] Caller 27 (Matt):  
 He does. He has a cell phone.
 
-[02:17:36] Art Bell:  
+[02:59:19] Art Bell:  
 He could almost broadcast direct to me.
 
-[02:17:38] Caller 18 (Matt):  
+[02:59:21] Caller 27 (Matt):  
 Yeah, he could. I can give you his number.
 
-[02:17:39] Art Bell:  
+[02:59:22] Art Bell:  
 You're kidding?
 
-[02:17:40] Caller 18 (Matt):  
+[02:59:23] Caller 27 (Matt):  
 Name is Frodo.
 
-[02:17:41] Art Bell:  
+[02:59:24] Art Bell:  
 I could call this person in a tree.
 
-[02:17:44] Caller 18 (Matt):  
+[02:59:27] Caller 27 (Matt):  
 Seriously.
 
-[02:17:45] Art Bell:  
+[02:59:28] Art Bell:  
 You really mean that?
 
-[02:17:45] Caller 18 (Matt):  
+[02:59:28] Caller 27 (Matt):  
 I really mean that. I'm not kidding.
 
-[02:17:50] Art Bell:  
+[02:59:33] Art Bell:  
 You're not. You're not yanking my chain.
 
-[02:17:52] Caller 18 (Matt):  
+[02:59:35] Caller 27 (Matt):  
 No, not at all.
 
-[02:17:53] Art Bell:  
+[02:59:36] Art Bell:  
 At what times is this person available for interviews? I mean, what if I were to call him right now?
 
-[02:18:02] Caller 18 (Matt):  
+[02:59:45] Caller 27 (Matt):  
 Possibly. Possibly. I don't. It's probably like two or three in the morning here now.
 
-[02:18:09] Art Bell:  
+[02:59:52] Art Bell:  
 Yeah. Well, does he leave his cell phone on all the time?
 
-[02:18:12] Caller 18 (Matt):  
+[02:59:55] Caller 27 (Matt):  
 Well, well, he has a voicemail, and he's with Red Cloud Thunder. Is the name of the group that are tree sitters.
 
-[02:18:22] Art Bell:  
+[03:00:05] Art Bell:  
 I would love to talk to somebody here, 202 feet in the air. I'll tell you what you do. Either email me.
 
-[02:18:31] Caller 18 (Matt):  
+[03:00:14] Caller 27 (Matt):  
 I can't do that because I don't own a computer.
 
-[02:18:33] Art Bell:  
+[03:00:16] Art Bell:  
 All right, then. How about a fax machine?
 
-[02:18:35] Caller 18 (Matt):  
+[03:00:18] Caller 27 (Matt):  
 No. Well, I could do that through other sources. I mean, I can get to a fax machine. That's not a problem,
 
-[02:18:42] Art Bell:  
+[03:00:25] Art Bell:  
 Boy.
 
-[02:18:43] Caller 18 (Matt):  
+[03:00:26] Caller 27 (Matt):  
 But I would love to give you his number.
 
-[02:18:45] Art Bell:  
+[03:00:28] Art Bell:  
 Hold on a minute. I want the number, so I'm going to arrange something to get the number here. All right?
 
-[02:18:50] Caller 18 (Matt):  
+[03:00:33] Caller 27 (Matt):  
 Okay.
 
-[02:18:50] Art Bell:  
+[03:00:33] Art Bell:  
 So hold on a second here.
 
-[02:18:52] Caller 18 (Matt):  
+[03:00:35] Caller 27 (Matt):  
 Not a problem.
 
-[02:18:53] Art Bell:  
+[03:00:36] Art Bell:  
 See, I'm the only person here. It's not like I have a big operation. So
 
-[02:18:56] Caller 18 (Matt):  
+[03:00:39] Caller 27 (Matt):  
 Yeah, I understand that. I just recently-
 
-[02:18:59] Art Bell:  
+[03:00:42] Art Bell:  
 Play it- Hold on, hold on, hold on. I understand. Hold on, we'll be right back.
 
-[02:23:01] Art Bell:  
+[03:04:44] Art Bell:  
 All right, this guy's name is Frodo. Frodo lives 202 feet in the air in a tree. I mean, this is the story I'm getting. Now, I bet you Frodo is not awake at this hour, and probably doesn't have his cell phone on, but I am going to. I'm gonna. I think I'm going to try and call Frodo and see what we get. I hope I don't wake somebody up in the middle of the night or something.
 
-[02:23:26] Unknown Speaker 2:  
+[03:05:09] Unknown Speaker 2:  
 The defense of Fall Creek continues. Please leave a detailed message for Frodo, any of the trolls or Ewoks, or for the ancient old growth trees here at Fall Creek. Peace.
 
-[02:23:37] Art Bell:  
+[03:05:20] Art Bell:  
 Peace, peace, brother. Hey, listen, this is Art Bell, and I'm trying to get an interview with Frodo, who's 202 feet up in the air in a tree. So, would you do me a favor and would you fax me a good time to go? Can Frodo be up in the middle of the night? Is a question. And if you would send me a fax, yeah, they probably don't send faxes because of the paper from the wood. Do they? If you'll get hold of me by email, how about that? `ArtBell@aol.com`, or you can fax me and let me know if Frodo can make himself available in the middle of the night to talk to me, and I will call Frodo. So there is the message. Thank you very much. Beep, and we'll disconnect. East of the Rockies, you're on the air. Hello.
 
-[02:24:23] Caller 19 (Dave):  
+[03:06:06] Caller 28 (Dave):  
 Yeah. Good morning, Art.
 
-[02:24:25] Art Bell:  
+[03:06:08] Art Bell:  
 Good morning.
 
-[02:24:25] Caller 19 (Dave):  
+[03:06:08] Caller 28 (Dave):  
 This is Dave down by Brownsville, Texas.
 
-[02:24:28] Art Bell:  
+[03:06:11] Art Bell:  
 Brownsville, way down there.
 
-[02:24:30] Caller 19 (Dave):  
+[03:06:13] Caller 28 (Dave):  
 Yeah, way down here. We have about 80-degree heat in the summer time or in the daytime.
 
-[02:24:36] Art Bell:  
+[03:06:19] Art Bell:  
 I know Brownsville,
 
-[02:24:38] Caller 19 (Dave):  
+[03:06:21] Caller 28 (Dave):  
 But one reason I want to call you is tell you about what Archer Daniels Midland does down here in this part of the country?
 
-[02:24:50] Art Bell:  
+[03:06:33] Art Bell:  
 What?
 
-[02:24:50] Caller 19 (Dave):  
+[03:06:33] Caller 28 (Dave):  
 Yeah, Pinkerton detectives. They go out and check these fields, and there's been about five farmers that got fined like $30,000, $40,000.
 
-[02:25:02] Art Bell:  
+[03:06:45] Art Bell:  
 Well, that's probably
 
-[02:25:04] Caller 19 (Dave):  
+[03:06:47] Caller 28 (Dave):  
 For seed piracy.
 
-[02:25:05] Art Bell:  
+[03:06:48] Art Bell:  
 Yeah, seed piracy. There you go. In other words, see that the problem is they had signed a contract saying they would not reuse the seeds. They bought them conditionally, and it was a civil contract. So if they signed it, then that's their problem.
 
-[02:25:21] Caller 19 (Dave):  
+[03:07:04] Caller 28 (Dave):  
 Yeah. Also, I wanted to tell you about the spraying. This last summer, I was up in Nebraska, Iowa,
 
-[02:25:29] Art Bell:  
+[03:07:12] Art Bell:  
 Yes.
 
-[02:25:30] Caller 19 (Dave):  
+[03:07:13] Caller 28 (Dave):  
 Oklahoma,
 
-[02:25:31] Art Bell:  
+[03:07:14] Art Bell:  
 Were you sprayed?
 
-[02:25:32] Caller 19 (Dave):  
+[03:07:15] Caller 28 (Dave):  
 Yes, I was.
 
-[02:25:34] Art Bell:  
+[03:07:17] Art Bell:  
 And what happened?
 
-[02:25:35] Caller 19 (Dave):  
+[03:07:19] Caller 28 (Dave):  
 Well, in April, I went in for a physical because I was supposed to renew my medical and my pilot's license. Well, my heart's enlarged now, and I'm dying.
 
-[02:25:51] Art Bell:  
+[03:07:34] Art Bell:  
 You're dying.
 
-[02:25:51] Caller 19 (Dave):  
+[03:07:34] Caller 28 (Dave):  
 Yes, I am.
 
-[02:25:53] Art Bell:  
+[03:07:36] Art Bell:  
 A doctor actually told you you're dying.
 
-[02:25:55] Caller 19 (Dave):  
+[03:07:39] Caller 28 (Dave):  
 Yes.
 
-[02:25:56] Art Bell:  
+[03:07:39] Art Bell:  
 What did he say?
 
-[02:25:57] Caller 19 (Dave):  
+[03:07:41] Caller 28 (Dave):  
 He said you're dying.
 
-[02:25:59] Art Bell:  
+[03:07:43] Art Bell:  
 I mean, but he must have not. They don't quite. They're not that blunt about it, are they?
 
-[02:26:03] Caller 19 (Dave):  
+[03:07:47] Caller 28 (Dave):  
 Well, he told me that since April, I've got congestive heart failure. I have blood pressure, enlarged heart, and it's the same. And I've watched these planes, especially over in eastern Oklahoma, from Oklahoma City east to the Missouri line. You see these 747s come over, and I seen one one morning about ten o'clock in the morning, and he was really putting the stuff out, and there was actually a rainbow behind him, so he was flying east into the sun.
 
-[02:26:40] Art Bell:  
+[03:08:24] Art Bell:  
 Okay, but see that doesn't automatically mean he was spraying. It could have been a contrail.
 
-[02:26:44] Caller 19 (Dave):  
+[03:08:28] Caller 28 (Dave):  
 Well, it could have been. Now you were in the Air Force. You know what a contrail.
 
-[02:26:49] Art Bell:  
+[03:08:33] Art Bell:  
 Yeah, I do.
 
-[02:26:50] Caller 19 (Dave):  
+[03:08:34] Caller 28 (Dave):  
 What happens to a contrail when it after the plane gets by?
 
-[02:26:52] Art Bell:  
+[03:08:36] Art Bell:  
 I do, I do, I do.
 
-[02:26:53] Caller 19 (Dave):  
+[03:08:37] Caller 28 (Dave):  
 It dissipates.
 
-[02:26:54] Art Bell:  
+[03:08:38] Art Bell:  
 That's right. Yes.
 
-[02:26:55] Caller 19 (Dave):  
+[03:08:39] Caller 28 (Dave):  
 Okay, these don't dissipate. They spread out.
 
-[02:26:57] Art Bell:  
+[03:08:41] Art Bell:  
 That's what I'm hearing.
 
-[02:26:58] Caller 19 (Dave):  
+[03:08:42] Caller 28 (Dave):  
 It looks like rain coming down.
 
-[02:26:59] Art Bell:  
+[03:08:43] Art Bell:  
 That's what I'm hearing.
 
-[02:27:00] Caller 19 (Dave):  
+[03:08:44] Caller 28 (Dave):  
 Yeah.
 
-[02:27:01] Art Bell:  
+[03:08:45] Art Bell:  
 Well, I don't know what to tell you. Well, how long do they give you?
 
-[02:27:08] Caller 19 (Dave):  
+[03:08:52] Caller 28 (Dave):  
 I got two or three more months, if I'm lucky.
 
-[02:27:11] Art Bell:  
+[03:08:55] Art Bell:  
 Two or three months.
 
-[02:27:12] Caller 19 (Dave):  
+[03:08:56] Caller 28 (Dave):  
 Yeah, it's all I can do to climb two sets of steps to get to my room. So, but I wanted to let people know out there just how rotten.
 
-[02:27:25] Art Bell:  
+[03:09:09] Art Bell:  
 You know, I you know, just discussing your mortality for a second.
 
-[02:27:28] Caller 19 (Dave):  
+[03:09:12] Caller 28 (Dave):  
 Yeah.
 
-[02:27:29] Art Bell:  
+[03:09:13] Art Bell:  
 I had a friend the other day who dropped dead instantly. In a way, you're luckier, you know, because in a way you have you can make peace, you can say goodbye to the people that you need to say goodbye to.
 
-[02:27:43] Caller 19 (Dave):  
+[03:09:27] Caller 28 (Dave):  
 Right.
 
-[02:27:44] Art Bell:  
+[03:09:28] Art Bell:  
 You can make peace with your maker and yourself. You can settle your affairs. You've got time to do all that.
 
-[02:27:51] Caller 19 (Dave):  
+[03:09:35] Caller 28 (Dave):  
 Right.
 
-[02:27:52] Art Bell:  
+[03:09:36] Art Bell:  
 So, in some ways, I guess, you know, we're all going where you're going, partner.
 
-[02:27:59] Caller 19 (Dave):  
+[03:09:43] Caller 28 (Dave):  
 Well, I'll tell you, Art. I'm 61 years old. I've had a full life, and I'm not scared of death.
 
-[02:28:05] Art Bell:  
+[03:09:49] Art Bell:  
 God bless you.
 
-[02:28:06] Caller 19 (Dave):  
+[03:09:50] Caller 28 (Dave):  
 And, but I wanted to let you and the people around the country know just what is going on. And as far as the Air Force is concerned, I consider them cold-blooded murderers because they're murdering me.
 
-[02:28:20] Art Bell:  
+[03:10:04] Art Bell:  
 I appreciate your call, sir. I, you know, proving that kind of thing, it's like trying to prove the Gulf Syndrome. I don't know. You know, my guest last night said that. How are we going to prove it? If they really have come up with this stuff that comes down and then dissipates, so you can't even get a sample of the damn stuff, what are you going to do? I don't know. You can bet we're going to have him on again soon. On the international, whoops, we missed you. Just missed you. West of the Rockies, you're on the air.
 
-[02:28:51] Caller 20:  
+[03:10:35] Caller 29:  
 Hi. Yeah, I got a question for you. Why are we all sitting here discussing the cover story and the seed problem instead of what's really going on? Federal government. Federal government gives out seed and food all over the world, doesn't it?
 
-[02:29:03] Art Bell:  
+[03:10:47] Art Bell:  
 Our government does. Yes.
 
-[02:29:04] Caller 20:  
+[03:10:48] Caller 29:  
 Yes, and they're sitting there and they're turning around and they're saying this poor country had a flood and they don't have any food to feed their people.
 
-[02:29:10] Art Bell:  
+[03:10:54] Art Bell:  
 But food, you know, is control.
 
-[02:29:13] Caller 20:  
+[03:10:57] Caller 29:  
 So they're going to start sending this seed over there where they can't siphon any off to grow their own food next year.
 
-[02:29:18] Art Bell:  
+[03:11:02] Art Bell:  
 You got it.
 
-[02:29:19] Caller 20:  
+[03:11:03] Caller 29:  
 Which means we're politically forcing them into our way of thinking.
 
-[02:29:22] Art Bell:  
+[03:11:06] Art Bell:  
 That's correct, and then we will be the good guys who will hand them food if they conform.
 
-[02:29:29] Caller 20:  
+[03:11:13] Caller 29:  
 And if they don't, we're using food as a weapon, which is against our bylaws of our country.
 
-[02:29:35] Art Bell:  
+[03:11:19] Art Bell:  
 Well, actually, it should you would think if you could conclude that it's being used as a weapon, it would be against international treaties. But they're not going to they're not going to characterize it as a weapon, even though I think you're right.
 
-[02:29:50] Caller 20:  
+[03:11:34] Caller 29:  
 Also, on this pornography bill on the internet.
 
-[02:29:53] Art Bell:  
+[03:11:37] Art Bell:  
 Oh, here we go.
 
-[02:29:55] Caller 20:  
+[03:11:39] Caller 29:  
 I sent you a letter concerning Kidnet.
 
-[02:29:58] Art Bell:  
+[03:11:42] Art Bell:  
 Kidnet.
 
-[02:30:00] Caller 20:  
+[03:11:44] Caller 29:  
 A network with a new handle for Kid, where it's strictly PG-13. Anyone who signs up for it volunteers to be regulated, so the rest of the net doesn't have to be censored, and it's given out to companies who want to deal with kids.
 
-[02:30:14] Art Bell:  
+[03:11:58] Art Bell:  
 But how does it prevent a kid from going someplace where a kid ought not go?
 
-[02:30:20] Caller 20:  
+[03:12:04] Caller 29:  
 Because you create browsers that only deal with Kidnet, and you set up a system where they voluntarily only go to other Kidnet locations and no others. The Nike, for instance.
 
-[02:30:32] Art Bell:  
+[03:12:16] Art Bell:  
 Well, that's a kind of an okay idea, but you know,
 
-[02:30:34] Caller 20:  
+[03:12:18] Caller 29:  
 Say Nike Kid will only have other hypertext locations that are only other Kid locations.
 
-[02:30:42] Art Bell:  
+[03:12:26] Art Bell:  
 Okay, but I'm going to tell you what I think is wrong with that idea. Here's what I think is wrong. I think it's well intentioned, but the internet is the world's greatest single resource. Remember the old days when there were encyclopedia salesmen. I don't even know if we still got encyclopedia salesmen in the world. I haven't seen one knock on my door in years. Of course, I got a big fence now, but they used to knock on your door, you know. And the world of knowledge. Well, right now, the world of knowledge is actually on the internet, along with a bunch of bad stuff. But there's a world of knowledge out there, so I don't know that you would want to restrict a kid to a kid's net per se, because you would be in effect locking out that world of knowledge if you would only send them to kid sites. So, you know it's well intentioned, but I don't think that's the right approach. That's my opinion. Good idea, bad way to go about it. What a world today, huh? Strange world.
 
-[02:33:46] Art Bell:  
+[03:15:30] Art Bell:  
 Art Bell has 33 evil eyes on his website. This calls for immediate notification of Joe Nickell, Bill Cooper, and Jerry Falwell. Immediate. Good morning, everybody. I'm Art Bell, and that, of course, is the Moody Blues, and they're singing about this day. Not the right time of day, but certainly about this day.
 
-[02:34:58] Art Bell:  
+[03:16:42] Art Bell:  
 It has been pointed out to me that in addition to my 33 evil eyes, now information that when the Pope dies, who is now in Saint Louis, there will be a committee of, guess what, 33 people to vote on who the new pope will be. This is not to mention the 33-cent stamp, the 33rd Super Bowl, and of course I can't relate any information at all about the Masons. Hello there, on the wild card line, you're on the air.
 
-[02:35:38] Caller 21:  
+[03:17:22] Caller 30:  
 Hello, Art.
 
-[02:35:39] Art Bell:  
+[03:17:23] Art Bell:  
 Hi.
 
-[02:35:40] Caller 21:  
+[03:17:24] Caller 30:  
 Wanted to talk to you about your triple X idea.
 
-[02:35:43] Art Bell:  
+[03:17:27] Art Bell:  
 Yes.
 
-[02:35:44] Caller 21:  
+[03:17:28] Caller 30:  
 Well, it's a good idea.
 
-[02:35:46] Art Bell:  
+[03:17:30] Art Bell:  
 It's actually not mine. It's Keith Rowland's. I just I aired it.
 
-[02:35:50] Caller 21:  
+[03:17:34] Caller 30:  
 You mentioned that it's a good idea, but it's too logical. It'll never fly.
 
-[02:35:54] Art Bell:  
+[03:17:38] Art Bell:  
 Yeah, I mean it is so logical, isn't it?
 
-[02:35:56] Caller 21:  
+[03:17:40] Caller 30:  
 Yeah, it is. I mean it just it's like in Unix or DOS speak, it's like a wildcard, right? It just filters out anything that ends with triple X.
 
-[02:36:05] Art Bell:  
+[03:17:49] Art Bell:  
 Yeah, yeah, yeah. That's it. And boy, do we have an echo! Woo! Hello, hello,
 
-[02:36:08] Caller 21:  
+[03:17:52] Caller 30:  
 I'm here.
 
-[02:36:10] Art Bell:  
+[03:17:54] Art Bell:  
 That's cool. Hello, is like yelling across a canyon.
 
-[02:36:14] Caller 21:  
+[03:17:58] Caller 30:  
 Sorry about that. Congress would have to pass a law, right? And of course, they'd have to hang a bunch of spending bills on it, and then they'd have to accept porn, right? Which would legitimize it, so to speak. That would deprive the far left and the far right wing from well, they'd miss an opportunity to control free speech, and so Keith's idea is it's a great idea, but it'll never fly.
 
-[02:36:44] Art Bell:  
+[03:18:28] Art Bell:  
 Well, I appreciate your call, sir, and I think it ought to fly. And you all you did was really point out why it ought to fly. We have com now .com, which indicates a commercial site. Which, by the way, mine is. You'll see advertising on it. And then there's .org, o r g org, and that means it's a non-commercial site. .gov, g o v, government. So why not have a .xxx? Why not? It's a brilliant idea, actually. And then anything could be easily configured by a parent to disallow in the browser any triple X site. Do R ratings, and then you'd have to have a triple R. No, I guess we'd better not complicate it, huh? Don't forget Thursday night, Friday morning, because of what Jerry Falwell has said. I once again will open my Antichrist line, and believe me, you will hear. Well, you will hear some people that are obviously not the Antichrist, though they think they are. You will hear, perhaps, if he's out there. Well, you know, east of the Rockies, you're on the air.
 
-[02:38:00] Caller 22 (Ethan):  
+[03:19:44] Caller 31 (Ethan):  
 Hey, Art Bell.
 
-[02:38:01] Art Bell:  
+[03:19:45] Art Bell:  
 Hey.
 
-[02:38:01] Caller 22 (Ethan):  
+[03:19:45] Caller 31 (Ethan):  
 This is Ethan from St. Charles.
 
-[02:38:04] Art Bell:  
+[03:19:48] Art Bell:  
 Ethan, how you doing?
 
-[02:38:05] Caller 22 (Ethan):  
+[03:19:49] Caller 31 (Ethan):  
 I'm doing all right. How about you, sir?
 
-[02:38:06] Art Bell:  
+[03:19:50] Art Bell:  
 Reasonably well.
 
-[02:38:08] Caller 22 (Ethan):  
+[03:19:52] Caller 31 (Ethan):  
 Well, I heard you say those two verses from the Bible earlier.
 
-[02:38:14] Art Bell:  
+[03:19:58] Art Bell:  
 They seemed relevant.
 
-[02:38:15] Caller 22 (Ethan):  
+[03:19:59] Caller 31 (Ethan):  
 Well,
 
-[02:38:16] Art Bell:  
+[03:20:00] Art Bell:  
 But I'm not letting you read one.
 
-[02:38:17] Caller 22 (Ethan):  
+[03:20:01] Caller 31 (Ethan):  
 I'm not going to. But there's also another one on that page that says similar things among forty so others in that book. There's a book that I'd like you to check out.
 
-[02:38:33] Art Bell:  
+[03:20:17] Art Bell:  
 Like what? What is it?
 
-[02:38:34] Caller 22 (Ethan):  
+[03:20:18] Caller 31 (Ethan):  
 It's called Hemp Horizons. I can't remember the author.
 
-[02:38:37] Art Bell:  
+[03:20:21] Art Bell:  
 Hemp Horizons.
 
-[02:38:39] Caller 22 (Ethan):  
+[03:20:23] Caller 31 (Ethan):  
 Yeah.
 
-[02:38:39] Art Bell:  
+[03:20:23] Art Bell:  
 Really? Hemp Horizons.
 
-[02:38:41] Caller 22 (Ethan):  
+[03:20:25] Caller 31 (Ethan):  
 Hemp Horizons.
 
-[02:38:44] Art Bell:  
+[03:20:28] Art Bell:  
 Huh.
 
-[02:38:44] Caller 22 (Ethan):  
+[03:20:28] Caller 31 (Ethan):  
 It's very relevant, and it actually has a picture of a house totally made of hemp. It also has a chair totally made out of hemp, and it basically it explains everything.
 
-[02:38:59] Art Bell:  
+[03:20:43] Art Bell:  
 Is it? Is this Hemp Horizon book made out of hemp?
 
-[02:39:03] Caller 22 (Ethan):  
+[03:20:47] Caller 31 (Ethan):  
 Actually, yeah, I do believe so.
 
-[02:39:04] Art Bell:  
+[03:20:48] Art Bell:  
 All right, well then it would make sense. Thank you. Here's another Art's Hole hint. All right, one of the most important features of life in our modern era is presently easy communications over very long distances. As a matter of fact, we take it for granted the ability to pick up the phone. Right, I do it all the time, or log on to the internet, communicate with anyone, anywhere, anytime. Unfortunately, this essential ability to communicate freely with others is in grave danger because of the Y2K bug. The telephone network, the internet, and all other means of communication that we normally rely upon to communicate with people in distant locations at grave risk due to their dependence, whether direct or indirect, on the power grid, as well as their internal vulnerabilities to the Y2K bug itself. However, there is one means of communication over long distances that is not dependent on any outside services like the power grid or the telephone system. Can be operated by individuals without going through any other intermediaries. The amateur radio service. What amateur radio is in the United States? The FCC grants licenses at no charge to qualified individuals who wish to make use of certain portions of the radio spectrum for their own personal use. Most other countries have authorities that do the same for their citizens and residents. So, most of this discussion obviously is applicable to you, even if you live in a country other than the U.S. Although the details do vary. That's another hint with regard to Art's Hole. Wild card line, you're on the air. Hello.
 
-[02:40:58] Caller 23 (Gina):  
+[03:22:42] Caller 32 (Gina):  
 Good morning, Art.
 
-[02:40:59] Art Bell:  
+[03:22:43] Art Bell:  
 Good morning to you,
 
-[02:41:00] Caller 23 (Gina):  
+[03:22:44] Caller 32 (Gina):  
 Gina. I'm calling from Pasadena, California.
 
-[02:41:02] Art Bell:  
+[03:22:46] Art Bell:  
 Hi, Gina.
 
-[02:41:04] Caller 23 (Gina):  
+[03:22:48] Caller 32 (Gina):  
 790 KABC, where it all comes to talk.
 
-[02:41:06] Art Bell:  
+[03:22:50] Art Bell:  
 That's it. That's the place.
 
-[02:41:07] Caller 23 (Gina):  
+[03:22:51] Caller 32 (Gina):  
 Greetings and salutations from the fiefdom of California to the crown prince of the Kingdom of Nye. I have several things for you. I have-I don't know if you. I'm sure you do, but if you do or don't, have you seen this week's Time magazine, February 1st issue?
 
-[02:41:25] Art Bell:  
+[03:23:09] Art Bell:  
 No. What's what? What is it?
 
-[02:41:27] Caller 23 (Gina):  
+[03:23:11] Caller 32 (Gina):  
 It's well, the cover is Mr. Bill, but it's got several amusing things and a couple of synchronicities for you. And there's a little numbers section. It says a number of times the Clinton State of the Union address was interrupted by applause, 98. Number of people who stood up to applaud after he vowed to fight the Y2K problem, one. They've got a little thing on the page 21. It's 60-second symposium, and it says that we were alarmed to hear that Pluto might be demoted from planet to trans-Neptunian object by the International Astronomical Union
 
-[02:42:05] Art Bell:  
+[03:23:49] Art Bell:  
 Is true. They're actually talking about taking its status away, a planet losing its status.
 
-[02:42:11] Caller 23 (Gina):  
+[03:23:55] Caller 32 (Gina):  
 Well, they got a little thing there with astrologers,
 
-[02:42:13] Art Bell:  
+[03:23:57] Art Bell:  
 Right up there with a Terminator seed.
 
-[02:42:15] Caller 23 (Gina):  
+[03:23:59] Caller 32 (Gina):  
 Well, I've got well here's the synchronicity. If you're ready for this,
 
-[02:42:19] Art Bell:  
+[03:24:03] Art Bell:  
 I don't know.
 
-[02:42:20] Caller 23 (Gina):  
+[03:24:04] Caller 32 (Gina):  
 This is very very bizarre. There's an article here, a little short article about your friend Joe Firmage.
 
-[02:42:28] Art Bell:  
+[03:24:12] Art Bell:  
 Oh yes.
 
-[02:42:29] Caller 23 (Gina):  
+[03:24:13] Caller 32 (Gina):  
 Yes. And you know you are mentioned, of course. You know, it says he's giving interviews to everyone from CNN to UFO-friendly radio host Art Bell.
 
-[02:42:38] Art Bell:  
+[03:24:22] Art Bell:  
 Mm-hmm.
 
-[02:42:39] Caller 23 (Gina):  
+[03:24:23] Caller 32 (Gina):  
 That's on page 43.
 
-[02:42:41] Art Bell:  
+[03:24:25] Art Bell:  
 Yes.
 
-[02:42:41] Caller 23 (Gina):  
+[03:24:25] Caller 32 (Gina):  
 You immediately turn to 44.
 
-[02:42:43] Art Bell:  
+[03:24:27] Art Bell:  
 Yeah.
 
-[02:42:44] Caller 23 (Gina):  
+[03:24:28] Caller 32 (Gina):  
 The article is called "The Suicide Seeds."
 
-[02:42:47] Art Bell:  
+[03:24:31] Art Bell:  
 Really?
 
-[02:42:48] Caller 23 (Gina):  
+[03:24:32] Caller 32 (Gina):  
 The Terminator talking about the Terminator genes. I was listening to you. I've been listening, you know, last night and tonight, and just going, "It's time to bend over, put your head between your legs, and kiss your butt goodbye."
 
-[02:43:00] Art Bell:  
+[03:24:44] Art Bell:  
 Yeah, it really does sound like that, doesn't it?
 
-[02:43:02] Caller 23 (Gina):  
+[03:24:46] Caller 32 (Gina):  
 But I said, you know, you talk about the synchronicity that just, you know, blew me away, was to have him on one page and the suicide seeds on the next on the very night that you're talking about it.
 
-[02:43:13] Art Bell:  
+[03:24:57] Art Bell:  
 That is rather synchronistic, I must say.
 
-[02:43:16] Caller 23 (Gina):  
+[03:25:00] Caller 32 (Gina):  
 Well, good night.
 
-[02:43:18] Art Bell:  
+[03:25:02] Art Bell:  
 Just keep thinking.
 
-[02:43:19] Caller 23 (Gina):  
+[03:25:03] Caller 32 (Gina):  
 And try to keep a smile.
 
-[02:43:21] Art Bell:  
+[03:25:05] Art Bell:  
 All right, I do. I really do. Thank you. I try to keep smiling through all of this. Don't forget, Friday night, Saturday morning, Ed Dames is going to be here. On my international line, you are on the air. Hello.
 
-[02:43:33] Caller 24 (Jonathan):  
+[03:25:17] Caller 33 (Jonathan):  
 Hi, Art Bell.
 
-[02:43:35] Art Bell:  
+[03:25:19] Art Bell:  
 Yes.
 
-[02:43:36] Caller 24 (Jonathan):  
+[03:25:20] Caller 33 (Jonathan):  
 Yeah, this is Jonathan from Estevan, Saskatchewan, Canada.
 
-[02:43:39] Art Bell:  
+[03:25:23] Art Bell:  
 Yes, sir.
 
-[02:43:40] Caller 24 (Jonathan):  
+[03:25:24] Caller 33 (Jonathan):  
 I'm just listening to your program here, and since there's so many Canadians calling in, I just wanted to comment on. We have a new satire program here on our CBC channel.
 
-[02:43:50] Art Bell:  
+[03:25:34] Art Bell:  
 Yes.
 
-[02:43:51] Caller 24 (Jonathan):  
+[03:25:35] Caller 33 (Jonathan):  
 Called This Hour Has 22 Minutes.
 
-[02:43:53] Art Bell:  
+[03:25:37] Art Bell:  
 Yes,
 
-[02:43:53] Caller 24 (Jonathan):  
+[03:25:37] Caller 33 (Jonathan):  
 And they
 
-[02:43:54] Art Bell:  
+[03:25:38] Art Bell:  
 Are they making fun of me?
 
-[02:43:56] Caller 24 (Jonathan):  
+[03:25:40] Caller 33 (Jonathan):  
 No, no, not making fun of you. Just Americans in general.
 
-[02:43:59] Art Bell:  
+[03:25:43] Art Bell:  
 Oh, really? What do they say about Americans?
 
-[02:44:01] Caller 24 (Jonathan):  
+[03:25:45] Caller 33 (Jonathan):  
 Well, they're at they have a segment called "Talking to Americans."
 
-[02:44:05] Art Bell:  
+[03:25:49] Art Bell:  
 Yes.
 
-[02:44:06] Caller 24 (Jonathan):  
+[03:25:50] Caller 33 (Jonathan):  
 And they're in Harvard talking to some students on campus.
 
-[02:44:10] Art Bell:  
+[03:25:54] Art Bell:  
 Yes.
 
-[02:44:11] Caller 24 (Jonathan):  
+[03:25:55] Caller 33 (Jonathan):  
 Asking them if they were what they felt about Canada opening up the seal hunt in the ice floes of Saskatchewan.
 
-[02:44:19] Art Bell:  
+[03:26:03] Art Bell:  
 Yes,
 
-[02:44:20] Caller 24 (Jonathan):  
+[03:26:04] Caller 33 (Jonathan):  
 And most of the people disagreed with the opening of the seal hunt in the ice floes of Saskatchewan.
 
-[02:44:29] Art Bell:  
+[03:26:13] Art Bell:  
 Well, I guess we're not really loved up there a whole lot, huh?
 
-[02:44:32] Caller 24 (Jonathan):  
+[03:26:16] Caller 33 (Jonathan):  
 Oh no, you guys are liked. It's just that it seems that like all of us Canadians know tons of stuff about America, yet most Americans don't.
 
-[02:44:42] Art Bell:  
+[03:26:26] Art Bell:  
 Why do you think that is, anyway?
 
-[02:44:44] Caller 24 (Jonathan):  
+[03:26:28] Caller 33 (Jonathan):  
 I don't know.
 
-[02:44:46] Art Bell:  
+[03:26:30] Art Bell:  
 I guess I really have. I've given that a considerable amount of thought, even though your nation is not as nearly as populated as ours. In fact, but you still have what about 40 million people, something like that, at least, right?
 
-[02:44:58] Caller 24 (Jonathan):  
+[03:26:42] Caller 33 (Jonathan):  
 Yeah,
 
-[02:44:59] Art Bell:  
+[03:26:43] Art Bell:  
 And that's about the size of California, and that's big because California's always said we could be our own nation. Well, yeah. And so there's a bunch of you up there. There's no question about it. But I, there was a guy who called in the first hour of my show this morning who threatened us with retaliation for the fungus with regard to the pot plant. Said he was going to kill all our oranges in Florida.
 
-[02:45:23] Caller 24 (Jonathan):  
+[03:27:07] Caller 33 (Jonathan):  
 Must be from BC.
 
-[02:45:25] Art Bell:  
+[03:27:09] Art Bell:  
 Yeah, yeah. As a matter of fact, I think he was. All right, sir. I appreciate the call. Thank you very much. Canadians, yes. On the serious side, I don't know what to expect this coming Friday night. All right. I spoke with Ed Dames' wife, and she was somewhat concerned. Ed Dames has been remote viewing Satan by himself in the wilds of the Hawaiian Islands. I can't say where, but in the wilds, remote viewing Satan. And when I spoke briefly to Ed, and he sounded affected, is the word I would say affected. So I'm really, really curious about what it's going to be like Friday night. Really curious. East of the Rockies, you are on the air. Good morning.
 
-[02:46:30] Caller 25 (Dan):  
+[03:28:15] Caller 34 (Dan):  
 Hi there. This is Dan calling from Spring Valley, Illinois. Listening to you on Cleveland's own WTAM 1100.
 
-[02:46:36] Art Bell:  
+[03:28:21] Art Bell:  
 That is a way to do a promo.
 
-[02:46:38] Caller 25 (Dan):  
+[03:28:23] Caller 34 (Dan):  
 Thank you. All right. I had a question and a comment. First of all, whatever happened with that time traveler?
 
-[02:46:44] Art Bell:  
+[03:28:29] Art Bell:  
 Which one?
 
-[02:46:46] Caller 25 (Dan):  
+[03:28:31] Caller 34 (Dan):  
 Yeah, the one that sent you a couple letters saying how I believe he said.
 
-[02:46:50] Art Bell:  
+[03:28:35] Art Bell:  
 Oh, the one that was published on the website. Yes. We believe he is dead.
 
-[02:46:57] Caller 25 (Dan):  
+[03:28:42] Caller 34 (Dan):  
 Oh. Was that his friend that told you that?
 
-[02:46:59] Art Bell:  
+[03:28:44] Art Bell:  
 Yes.
 
-[02:46:59] Caller 25 (Dan):  
+[03:28:44] Caller 34 (Dan):  
 Oh.
 
-[02:47:00] Art Bell:  
+[03:28:45] Art Bell:  
 His friend believes he is dead. He would have been back to us by now.
 
-[02:47:04] Caller 25 (Dan):  
+[03:28:49] Caller 34 (Dan):  
 Well, that's unfortunate. Also, I think I know what your hole is-the art hole or whatever.
 
-[02:47:13] Art Bell:  
+[03:28:58] Art Bell:  
 Don't say it on the air.
 
-[02:47:14] Caller 25 (Dan):  
+[03:28:59] Caller 34 (Dan):  
 Oh,
 
-[02:47:15] Art Bell:  
+[03:29:00] Art Bell:  
 No! Don't say it on the air.
 
-[02:47:15] Caller 25 (Dan):  
+[03:29:00] Caller 34 (Dan):  
 Oh, okay. I've got a pretty good idea, nevertheless.
 
-[02:47:21] Art Bell:  
+[03:29:06] Art Bell:  
 All right. Well, email it to me.
 
-[02:47:23] Caller 25 (Dan):  
+[03:29:08] Caller 34 (Dan):  
 Okay, I'll do that.
 
-[02:47:24] Art Bell:  
+[03:29:09] Art Bell:  
 Right. I mean, I want to hold the suspense until the last possible moment.
 
-[02:47:28] Caller 25 (Dan):  
+[03:29:13] Caller 34 (Dan):  
 Well, it's pretty odd looking.
 
-[02:47:30] Art Bell:  
+[03:29:15] Art Bell:  
 I know. All right. Thank you very much. Ah. See, I've got a letter here from Stan and Holly down in Australia, and I guess I better hold this and read it myself before I. He's talking about five-day warnings, likely regions for significant seismic activity due to my OTIS predictive charts, volcanoes, solar flares, and CME forecast, along with other comments of topical value of the day. All right, so all of that must be on his website now. It does sound as though could be talking to Stan again. Okay, we'll see what we can do. It sounds like it's about time to get Stan on again. I didn't want to read this on the air because there might have been parts of it I shouldn't read on the. West of the Rockies, you are on the air.
 
-[02:48:31] Caller 26 (John):  
+[03:30:16] Caller 35 (John):  
 Hello. Well, this is John from Lakeview, Oregon, and I just want to say hi, Art.
 
-[02:48:36] Art Bell:  
+[03:30:21] Art Bell:  
 Hi, John.
 
-[02:48:37] Caller 26 (John):  
+[03:30:22] Caller 35 (John):  
 Basically, I just wanted to tell you about the show last night. Show.
 
-[02:48:42] Art Bell:  
+[03:30:27] Art Bell:  
 Yes.
 
-[02:48:42] Caller 26 (John):  
+[03:30:27] Caller 35 (John):  
 About the there was the thing on the sicknesses and stuff, and I've my mom and stuff has got a cold and stuff. But it, you know, and you know a lot of people been getting sick around the country, and I wonder, have you had any reports? Is what's the symptoms of this cold? Because I was listening closely, but I didn't.
 
-[02:49:12] Art Bell:  
+[03:30:57] Art Bell:  
 All right. Well, the symptoms are very thank you non-specific. There seems to be a lot of nasal congestion and chest congestion, very disproportionate levels going on right now, and I think that was generally what was said. And of course, something more. What would be the right word to nail down that probably has something to do with the immune system in general? Wildcard line, you're on the air. Hi.
 
-[02:49:43] Caller 27 (Greg):  
+[03:31:28] Caller 36 (Greg):  
 Art. How you doing? Greg in Utah, listening to 570 K-News.
 
-[02:49:46] Art Bell:  
+[03:31:31] Art Bell:  
 Yes, sir.
 
-[02:49:47] Caller 27 (Greg):  
+[03:31:32] Caller 36 (Greg):  
 How are you?
 
-[02:49:47] Art Bell:  
+[03:31:32] Art Bell:  
 I am just fine.
 
-[02:49:49] Caller 27 (Greg):  
+[03:31:34] Caller 36 (Greg):  
 Good. Hey, I just caught the last part of one of your callers earlier talking about the government growing marijuana.
 
-[02:49:56] Art Bell:  
+[03:31:41] Art Bell:  
 That's right.
 
-[02:49:56] Caller 27 (Greg):  
+[03:31:41] Caller 36 (Greg):  
 The government does grow marijuana, you know.
 
-[02:49:58] Art Bell:  
+[03:31:43] Art Bell:  
 In Mississippi?
 
-[02:49:59] Caller 27 (Greg):  
+[03:31:44] Caller 36 (Greg):  
 I don't know if it grows marijuana, Mississippi, but I knew they do.
 
-[02:50:02] Art Bell:  
+[03:31:47] Art Bell:  
 What do they grow now? What do they grow it for?
 
-[02:50:04] Caller 27 (Greg):  
+[03:31:49] Caller 36 (Greg):  
 For medicinal use.
 
-[02:50:05] Art Bell:  
+[03:31:50] Art Bell:  
 By who?
 
-[02:50:07] Caller 27 (Greg):  
+[03:31:52] Caller 36 (Greg):  
 By
 
-[02:50:07] Art Bell:  
+[03:31:52] Art Bell:  
 Because they stop the medicinal use program.
 
-[02:50:10] Caller 27 (Greg):  
+[03:31:55] Caller 36 (Greg):  
 Okay, but they got they do make - there is a marijuana derivative that they do use for Marinol.
 
-[02:50:21] Art Bell:  
+[03:32:06] Art Bell:  
 That may well be, but I think I appreciate your calls, sir. But I think you're wrong. They at one time did grow marijuana for medicinal use, but I believe that they have stopped that and that they are now making the case that there is no reasonable medicinal use for marijuana, and therefore how could they grow it? And at the same time oppose states where the majority of the people in the state have voted medicinal use of marijuana for anybody who needs it, and they have taken the vote away from these people. Federal judges have ruled these votes invalid. What kind of democracy is that? It thinks you know the people of a state vote something, whatever it is, assisted suicide in Oregon. Whether you like it or hate it, it was the people who voted it, or the decriminalization or more of marijuana. If the majority of the people in a state voted, how can it be in a federal judge's jurisdiction to overrule such a democratic occurrence? Beats the hell out of me. East of the Rockies, you're on the air. Hello.
 
-[02:51:35] Caller 28:  
+[03:33:20] Caller 37:  
 Yes. Good morning, Art. Let me get my radio.
 
-[02:51:37] Art Bell:  
+[03:33:22] Art Bell:  
 Yes, sir.
 
-[02:51:38] Caller 28:  
+[03:33:23] Caller 37:  
 I just called to say, Past couple nights have been a great show, real informative, and say 33s to you.
 
-[02:51:49] Art Bell:  
+[03:33:34] Art Bell:  
 33s, yeah, that's good. I like that, sir.
 
-[02:51:52] Caller 28:  
+[03:33:37] Caller 37:  
 Yeah, I think you're right. It's a shame that the stuff has to come out on your show, although it has to come out anywhere. Hey, I'm glad it's yours.
 
-[02:52:00] Art Bell:  
+[03:33:45] Art Bell:  
 Well, it's just a shame that there has to be only one single place where this kind of information is made available. Now, yes, many, many, many times after it's here, two or three months later, then it's elsewhere. But for two or three months, people think I'm nutty as a fruitcake, and I might be. But an awful lot of it turns out that way. Two or three months later, it's in the headlines, and people are calling me and saying, "Gee whiz, you were right! How about that?" First time caller line, you're on the air. Hi.
 
-[02:52:31] Caller 29:  
+[03:34:16] Caller 38:  
 Hi.
 
-[02:52:31] Art Bell:  
+[03:34:16] Art Bell:  
 Hello.
 
-[02:52:32] Caller 29:  
+[03:34:17] Caller 38:  
 Wow, I can't believe it.
 
-[02:52:33] Art Bell:  
+[03:34:18] Art Bell:  
 A lot of people say that.
 
-[02:52:35] Caller 29:  
+[03:34:20] Caller 38:  
 I can't believe it. There were other things that I wanted to say, but in regards to your comment on the growing of the marijuana, that sounds naive for you to say that because there's a lot of things that they tell us they don't do, but they are.
 
-[02:52:52] Art Bell:  
+[03:34:37] Art Bell:  
 Well, that's true.
 
-[02:52:52] Caller 29:  
+[03:34:37] Caller 38:  
 Maybe they're going to charge a five percent.
 
-[02:52:54] Art Bell:  
+[03:34:39] Art Bell:  
 That's true.
 
-[02:52:55] Caller 29:  
+[03:34:40] Caller 38:  
 You know.
 
-[02:52:56] Art Bell:  
+[03:34:41] Art Bell:  
 Yeah.
 
-[02:52:56] Caller 29:  
+[03:34:41] Caller 38:  
 Anyway, I wanted to tell you something, Art. On January 5th, I flew down to Phoenix, Arizona, to drive my mother back up to Northern California.
 
-[02:53:07] Art Bell:  
+[03:34:52] Art Bell:  
 Yes.
 
-[02:53:08] Caller 29:  
+[03:34:53] Caller 38:  
 Twenty minutes out of Phoenix, we were listening to a radio station, and they broke in to say that there was something falling out of airplanes all over people's cars and yards and bodies, and it was determined that it was fuel, kerosene.
 
-[02:53:27] Art Bell:  
+[03:35:12] Art Bell:  
 Yes, jet fuel.
 
-[02:53:28] Caller 29:  
+[03:35:13] Caller 38:  
 Do you remember hearing that?
 
-[02:53:30] Art Bell:  
+[03:35:15] Art Bell:  
 Well, certainly, jets do dump fuel in emergency situations. For example, they do it over land. They don't like to, but it can happen. So it might have been that, or on the other hand, it might have been something else entirely.
 
-[02:53:45] Caller 29:  
+[03:35:30] Caller 38:  
 Yeah, because people were calling in and they were livid because they were saying, "We are not this stupid that we could not differentiate the difference between." And this is, I was very surprised last night because this is what they were describing.
 
-[02:53:59] Art Bell:  
+[03:35:44] Art Bell:  
 Jet fuel. Could have been alien poop. Listen, my program is over. Tell everybody good night.
 
-[02:54:05] Caller 29:  
+[03:35:50] Caller 38:  
 Good night, everybody.
 
-[02:54:06] Art Bell:  
+[03:35:51] Art Bell:  
 I'm afraid that's got to be it. Good night, all.

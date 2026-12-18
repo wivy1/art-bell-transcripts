@@ -2,7 +2,7 @@
 **Date:** 1999-12-29  
 **Host:** Art Bell  
 **Guest:** Jack Anderson  
-**Topics:** Investigative Reporting, Political Corruption, J. Edgar Hoover  
+**Topics:** Investigative Reporting, Political Corruption, J. Edgar Hoover
 
 [00:00:21] Art Bell:  
 From the High Desert and the Great American Southwest, I bid you all good evening or good morning wherever you may be across this great land of ours, and there's a lot of it to be across from the Tahitian and Hawaiian island chains out west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, and north all the way to the pole. This is Coast to Coast AM, and I'm Art Bell. Great to be here. It's going to be a very, very interesting night. An American legend is going to be here in the next hour. Columnist Jack Anderson, and I'm really, really, really looking forward to that interview. His new book, Peace, War, and Politics, is going to be a winner. I'm going to read a little bit of the introduction to it just before he comes on, and that'll give you some idea of the magnitude of the interview you're about to hear. He had really big fights with J. Edgar Hoover and people in the Nixon administration, and those were some pretty wild times. So, Jack Anderson, Next hour. Boy, do I have a lot of news for you, and most of it not being reported by any of the major media. That's not wholly true, but this story has been buried. We'll get to that in a moment about Great Britain. But first, kind of an extension of what we did last night: the Sprint report that we found on a government website. The Sprint report outlining the failure in telephone communications in my community, and according to what we have here, not just here, but a little part of Las Vegas apparently, and military base Area 51. It says it right on the form. And people were calling me last night saying, " Ah, it's got to be a hoax." Wrong. It's on a U.S. government site. We've got a link to it on my website. If you want to go check it out yourself, it's in PDF format on the government site. And if you can decode from PDF, then you will have it. Otherwise, for the rest of you, we have put the report up in a legible form. But earlier today, I called Sprint, one of the listed numbers, and I spoke to an apparently high-level technical official there, and I asked him, " I said, you know," said cause of incident. Circuit breaker was turned off. Now it doesn't say tripped. It says turned off, and that caught my attention first, you know, right away. And he said, well, whoever made out the report here must have misspoken, and he meant tripped because turned off, or that's an intentional human action, right? A circuit breaker, as you know, trips into a middle position. That's tripped. Turned off is all the way down, as in off, you know, off, off, off. But this one was, it says turned off, and the gentleman I spoke to suggested that that was simply a Slip o' the lip. Then we get to the geographic area affected, and I said Las Vegas, from a military base Area 51. And I said, Why did he write that on there? He said, I think we had no idea this was going to end up on a government site. He said we've been taking an awful lot of calls on this, and I chose not to further identify myself at that point. He probably wasn't real happy with me, but damnedest thing, there it is on a government site, military base Area 51, the one the government officially says doesn't even exist. It's on one of their own sites. Now that shows you how our government does things, huh? Anyway, my phones, I guess, are tied up with those phones at Area 51. Now that's something to contemplate, and I've been contemplating that. Very, very, very, very interesting. This whole story, and it's still on the government site. They didn't bring it down today. I kind of thought there would be a redacted version, but I guess you know it's so public now they can't do it. It was so cool we caught that. All right, now this is not being reported. Essentially, I haven't seen. I've been watching CNN and CNN Headline News. I don't know what the networks did. We have a news section on our website. Oh, I guess I ought to tell you about that-a new section on my website, and it's going to have something to do with Y2K failures, as they are reported. We are going to put the reports of them, what ones we get, on the website, and I'll tell you about it as soon as the page gets to load here. The headline of this one is Y2K bug triggers credit card snafu. Now this was reported early. I talked to a good friend of mine at the Intel Corporation earlier today. He said, " Hey, hey, Art, did you hear that all the ATM machines in Britain failed today, and I said, " What?" He said, " Yeah, yeah, I heard it on CBS News." He said, " Radio news." All right, now I can look. Let's take a quick look here. It's in the newest site additions, and it's simply going to be titled, entitled to. Well, now wait a minute. Maybe it isn't there. Oh no, here it is. Ongoing activities just below that, entitled " Y2K Problems and News Reports." We will keep a running list of news reports of Y2K related glitches on our related links page. Check the above link to view them. So as we get these, we're going to put them up for you. And the first candidate just arrived. You know, one one person hearing a report and passing it on is not enough. So I began calling friends. I've got friends who even live in used to live in Britain, and they did some checking. They said, " No, I've been listening to the BBC, and there hasn't been a thing." You know, he listened to a whole newscast on BBC and wasn't there, but here it is. My wife found it on the computer for me just before airtime. Thank you, hon. It is the Associated Press by Caroline Byrne, and it says in part:
@@ -300,10 +300,7 @@ I listen to the build up with grateful embarrassment, but I've heard just as ter
 Thank you. Thank you. Yes, it's a strange thing being in the public light with things that are said about you and people that come after you and stuff like that. It yeah.
 
 [00:44:00] Jack Anderson:  
-Really, you step on the toes of a man like J. Edgar Hoover.
-
-[00:44:05] Jack Anderson:  
-Yes. And at the time that I trampled on his toes, he was God. He was deity.
+Really, you step on the toes of a man like J. Edgar Hoover. Yes. And at the time that I trampled on his toes, he was God. He was deity.
 
 [00:44:12] Art Bell:  
 He was. So I heard.
@@ -575,7 +572,7 @@ They were following me two blocks behind wherever I went. I mean, literally foll
 [01:06:16] Art Bell:  
 Nixon used the IRS?
 
-[01:06:21] Jack Anderson:  
+[01:06:18] Jack Anderson:  
 Did they use the IRS? Let me tell you the sad story. They cracked down on my income tax returns. My accountant said, "Don't worry about it. They will determine in 48 hours that your returns are clear. They're very simple. I've taken good care of them. Don't worry." Six years later, they were still investigating me. They were looking for dirt, and believe this or not, Art, they forged a tax return in my name. I cannot prove that this was done by the top people. It may have been done by anybody inside the IRS. They forged a phony tax return and used that to crack down on my bank accounts, to start closing my bank accounts, to start putting me out of business. Fortunately, I had a source inside of Internal Revenue. He came up with the forged return, and I waved this under the noses of the Internal Revenue people, and they dropped their investigation.
 
 [01:07:29] Art Bell:  
@@ -755,1070 +752,1730 @@ Yeah, yeah. They at these press conferences, they try to impress one another.
 [01:19:02] Art Bell:  
 Hold on, Jack. We're going to take a break here. We'll be right back. Jack Anderson is my guest, and he's telling it like it is. So you might want to listen.
 
-[01:21:38] Art Bell:  
-And we're about to open the phone lines for Jack Anderson, an absolute American legend. Good morning. Stay right where you are. There is more to come. Okay. Once again, here is Jack Anderson. You holding up, all right, Jack?
+[01:21:10] Art Bell:  
+Not even an argument about that, but do we have our flaws? Oh my, yes, maybe more than you thought or ever dreamed about. But unless you've walked in Mr. Anderson's shoes or shoes like them, you wouldn't know. There are really big feet that can come down and crush you like a bug. It can happen, even here in America. We'll be right back.
 
-[01:21:57] Jack Anderson:  
-Yeah, sure. I'm enjoying this. I probably, I'll probably sleep the next two days. This is great.
+[01:21:42] Art Bell:  
+All right. Once again, he is a legend, surely in his own time. He's Jack Anderson, and he's here tonight. Jack, you're back on the air again. Welcome back. Hello, Jack.
 
-[01:22:07] Art Bell:  
-Before we leave, Winchell. Winchell got into like a blood feud with Hearst.
+[01:21:53] Jack Anderson:  
+Oh, hi.
 
-[01:22:11] Jack Anderson:  
+[01:21:53] Art Bell:  
+Oh, you are there. All right. Good.
+
+[01:21:55] Jack Anderson:  
 Yeah.
 
-[01:22:12] Art Bell:  
-And I wonder if you have any comments on that. It essentially, Hearst then sort of went broke, and it was.
+[01:21:55] Art Bell:  
+Good. Good. You're a night person, generally.
 
-[01:22:22] Jack Anderson:  
-I don't know much about it, Art, except listening to Winchell, and Winchell had such a massive ego that it. I was struck by his concepts were not realistic. He didn't talk reality. He talked Winchell-ality.
+[01:22:00] Jack Anderson:  
+Unavoidably, my wife is a night person, and she has made me an unwilling night person.
 
-[01:22:50] Art Bell:  
-Winchell-ality. Well, he did take off after the Nazis early.
+[01:22:06] Art Bell:  
+Well, we do what we have to do. There are some powers you can't ignore. Well, listen. I guess earlier I was asking you. You gave me one name, but the kind of reporting that you do is it really blossoming? Will there be many people to carry it? It doesn't seem to me there will be. I mean, we've got the networks and the network anchors, and they're not doing what you did, and CNN even CNN isn't doing what you did, and so who is other than your current partner? Where's the next generation?
 
-[01:22:55] Jack Anderson:  
-He did that, and Drew joined him. They worked together on that project. They actually worked together to help build up J. Edgar Hoover during those days. They Drew finally turned against Hoover, not openly so much as I did, but after Drew died, and Winchell stuck by Hoover to the end. He praised Hoover to the end. But during the Nazi during World War II, and the two of them joined in promoting Hoover and building him up and supporting him, and they were right in doing it. I agreed with what they did.
+[01:22:45] Jack Anderson:  
+I'm not sure that anybody's doing it. Nobody's taking the risks that I took. I hate to be self-serving and saying that, but it's true, and it's discouraging. One of the problems, Art, is that lawyers pounce on everything you write.
 
-[01:23:41] Art Bell:  
-Okay. How did this begin for you? I should have really asked that, you know, way back at the beginning of the interview. I mean, how did you get to be doing what you did?
-
-[01:23:50] Jack Anderson:  
-Oh, I got started when I was 12 years old writing for... I grew up in Utah. And the Deseret News, which is a Salt Lake City paper, started a Boy Scout page. I became the editor of it at age 12. Then I went to work during the summer for a weekly newspaper south of Salt Lake City in a place called Murray, Utah. I wrote for the Murray Eagle. I was 12 years old. I had learned through the Boy Scouts at the Deseret News how to write a story, and I pedaled around on my bicycle, covering police and fire and other events in Murray, Utah. And one day, near on the road, Far Down Avenue was called the road I lived on. A narrow bridge, and a buddy of mine riding his bicycle hit the bridge at the same time that an automobile did. There wasn't room for both of them. He was knocked over into the creek, badly injured, and I wrote an indignant, scalding piece denouncing this bridge. And I got a letter from the county commissioner saying, "Dear Mr. Anderson, I was 12 years old. That impressed me." And he said in the letter, "Thank you for calling to our attention this hazardous bridge. We will take care of it immediately." They came and they enlarged the bridge, and I decided this is the work for me.
-
-[01:25:29] Art Bell:  
-All right, that's under. I began about twelve two with radio, very early. I knew exactly what I wanted to do, and you obviously did as well.
-
-[01:25:39] Jack Anderson:  
-What kind of radio did you do?
-
-[01:25:42] Art Bell:  
-You know, if you start out talking, it's really funny that you should bring that up because what started me in radio is something you took a shot at one time.
-
-[01:25:51] Jack Anderson:  
-Uh huh.
-
-[01:25:52] Art Bell:  
-Yeah, that's right. At twelve, I became a ham operator.
-
-[01:25:55] Jack Anderson:  
-I took a shot at a ham operator.
-
-[01:25:57] Art Bell:  
-No, you took a shot at ham radio generally.
-
-[01:26:00] Jack Anderson:  
-Ah.
-
-[01:26:00] Art Bell:  
-Long time ago, you said that the hams were hogging the airwaves, had too much airspace, and that the CBers ought to get some of it. Do you remember that?
-
-[01:26:11] Jack Anderson:  
-I don't, and the reason I don't is that I have reporters. And the reporters would have done that if I had done the story. I would remember it. I don't remember that story. One of my reporters did it, but I take I accept responsibility for it. Go ahead.
-
-[01:26:28] Art Bell:  
-That was, as a matter of fact, that was in 1977.
-
-[01:26:31] Jack Anderson:  
-So you started as a ham.
-
-[01:26:33] Art Bell:  
-Yeah, and then I started hanging around broadcast stations, waiting for somebody to get sick, and they did.
-
-[01:26:40] Jack Anderson:  
-How did you get your own network? You are big stuff across the country.
-
-[01:26:45] Art Bell:  
-Yeah. Well, that happened. I don't know how that happened. I mean, one guy who didn't know much about radio came along, said, "I really like a show. Let's syndicate it." Okay, that limped along for a year or two, and then somebody who really knew what they were doing bought it, and the rest is history. You know, it just sort of blossomed. I have no idea how it happened. It just-it was a natural thing, probably the same way it was for you.
-
-[01:27:09] Jack Anderson:  
-Well, let me say that I have enjoyed getting acquainted with you. I have a feeling that you and I share a lot of feelings, and I'm glad that there's somebody out there who agrees with me.
-
-[01:27:28] Jack Anderson:  
-There's a lot of people that agree with you.
-
-[01:27:30] Art Bell:  
-A lot of people. I want to take a few calls and let a few people ask you questions.
-
-[01:27:34] Jack Anderson:  
-Oh, please.
-
-[01:27:36] Art Bell:  
-All right, good. Let's do it. East of the Rockies, you're on the air with Jack Anderson. Howdy.
-
-[01:27:40] Caller 4:  
-Bless your heart.
-
-[01:27:41] Art Bell:  
-Where were you calling from, hon?
-
-[01:27:43] Caller 4:  
-Nebraska.
-
-[01:27:44] Art Bell:  
-Nebraska. Okay.
-
-[01:27:45] Caller 4:  
-Jack, you don't know how many people agree with you.
-
-[01:27:48] Jack Anderson:  
-Oh, bless your heart.
-
-[01:27:50] Caller 4:  
-And we have not forgotten you.
-
-[01:27:51] Jack Anderson:  
-Oh, how nice of you.
-
-[01:27:54] Caller 4:  
-And, Jack, if I may call you that.
-
-[01:27:57] Jack Anderson:  
-I wish you would.
-
-[01:28:01] Caller 4:  
-Okay. Was the sitcom All's Fair? All's Fair, I believe. That's what it was with Richard Crenna and the red-haired person. What was Jet? What? I heard rumors that that was about you.
-
-[01:28:22] Art Bell:  
-All's Fair.
-
-[01:28:23] Caller 4:  
-Yeah.
-
-[01:28:23] Art Bell:  
-A comedy that ran on one of the networks.
-
-[01:28:25] Caller 4:  
-Oh, Bernadette Peters and Richard Crenna.
-
-[01:28:28] Art Bell:  
-And that was based on Jack Anderson's life, right?
-
-[01:28:31] Caller 4:  
-And Jack, I remember you doing a cameo here and there.
-
-[01:28:38] Jack Anderson:  
-I tell you, I don't think that it was. I've had all kinds of Hollywood people wanting to build a TV show around our operation. We had a unique operation. I'll tell you that. The best way to understand our operation would be to you've seen the movie, the TV show, M\*A\*S\*H.
-
-[01:29:06] Art Bell:  
-Oh yes, sure.
-
-[01:29:07] Jack Anderson:  
-TV series. We were sort of a Washington M\*A\*S\*H, an irreverent group of reporters who.
-
-[01:29:16] Caller 4:  
-Why I'm asking because that sitcom was very, very blunt.
-
-[01:29:20] Art Bell:  
-Yeah. Well, all right. If there is a movie done on your life, inevitably, you know, just like Winchell, they'll do one on your life. They may. Would you? Can you imagine what kind of movie that would be?
-
-[01:29:35] Jack Anderson:  
-Well, it depends on who does it. We had a great operation.
-
-[01:29:44] Art Bell:  
-Who would you like to have play you if there was a movie?
-
-[01:29:47] Jack Anderson:  
-I hadn't really thought about it. Somebody handsome.
-
-[01:29:53] Art Bell:  
-Your picture's in the book, so
-
-[01:29:55] Jack Anderson:  
-I don't want. Yeah, I want. I don't want think that I'm as ugly as I am. I've gotten the Alfred Hitchcock profile. I would like to be remembered as a little more slim and a little more handsome than I am today. And I'm going to insist upon a lead character that
-
-[01:30:28] Art Bell:  
-Portrays that.
-
-[01:30:29] Jack Anderson:  
-Portrays that.
-
-[01:30:31] Art Bell:  
-Well, that's why I'm on radio, Jack. I'm not so handsome either. So you know, it's a theater of the mind here on radio for the most part.
-
-[01:30:39] Jack Anderson:  
-I think you're going to get a movie about you before I get one about me.
-
-[01:30:44] Art Bell:  
-Oh, I don't think so. West of the Rockies, you're on the air with Jack Anderson. Hello there, where are you, please?
-
-[01:30:48] Caller 5 (Lone Gunman):  
-Hi, Art. This is the Lone Gunman from your affiliate in Boise News Radio, 630 KIDO. How you doing?
-
-[01:30:55] Art Bell:  
-Boise, Idaho. Yes, sir.
-
-[01:30:56] Jack Anderson:  
-Boise, Idaho. I grew up in Salt Lake City, so I you're from my end of the country.
-
-[01:31:05] Art Bell:  
-Are you a Mormon, Jack?
-
-[01:31:07] Jack Anderson:  
-Yeah, I am.
-
-[01:31:08] Art Bell:  
-Okay.
-
-[01:31:09] Caller 5 (Lone Gunman):  
-Well, I'm not. So, anyways, Jack, I saw a report on Dateline NBC tonight that I never thought I would see on NBC. We all remember the bombing of the Sudanese supposed chemical weapons plant in the wake of the Monica scandal. I don't know a lot about it, but I remember it well. Dateline, I guess they launched an investigation into this, and what they found was basically the only evidence that the United States had against the Sudan factory was a soil sample, which was taken about eight months ago outside the plant, and this was when the plant was under different ownership, and they basically bombed the embassy on the strength of that, and the allegation that Dateline was making was really, you know, that Clinton did this.
-
-[01:32:03] Art Bell:  
-I'll tell you what. Let's just ask Jack straight on, Jack. What he's really asking is, would an American president, this one perhaps, in order to mask domestic difficulties, send our U.S. military to do something that would grab the news. That's the bottom line here.
-
-[01:32:21] Jack Anderson:  
-That's the bottom line, and the answer is Bill Clinton would do it, has done it, and will do it again.
-
-[01:32:31] Art Bell:  
-Is that blunt enough for you, sir?
-
-[01:32:33] Caller 5 (Lone Gunman):  
-It is, and you know, I cross sort of cross-referenced it in my mind with. Well, you did a repeat show the other night with the guest. I can't remember what his name, but he was talking about Clinton's changing his stance on the nuclear policy, where we would absorb a strike before retaliating.
-
-[01:32:49] Art Bell:  
-That's right.
-
-[01:32:50] Caller 5 (Lone Gunman):  
-Well, right. I can't imagine that we would prefer to take a nuclear attack before we retaliate it, but we would attack a small chemical plant in Sudan, and also they've never made any reparations for this. And Clinton was more than happy to make reparations to the Chinese embassy in Yugoslavia that we bombed. So it kind of shows you where the man's ties are.
-
-[01:33:15] Jack Anderson:  
-Well, I've never known a more political person
-
-[01:33:19] Art Bell:  
-Than Bill Clinton.
-
-[01:33:20] Jack Anderson:  
-Than Bill Clinton.
-
-[01:33:20] Art Bell:  
-You've got it. You've got it though. When you stand back, I do. I look at the way he operates, and I have some twisted admiration for the way he's able to manipulate public opinion. He is an absolute master at it. It cannot be denied. Whatever else you think of him, he can get in front of the camera, and he can just he can mesmerize people.
-
-[01:33:46] Jack Anderson:  
-Oh yeah, telling him. And on a personal level, he is
-
-[01:33:52] Art Bell:  
-Probably okay.
-
-[01:33:53] Jack Anderson:  
-Oh, he is a very likable guy. I live on the congressional golf course, Art, and my grandkids hit the ground running. They're on a perpetual Easter egg hunt for golf balls, and they sell them back to the golfers for 50 cents. One day, not terribly long ago, Bill Clinton was golfing. My grandkids recognized him and waved to him. He came over. He is gregarious.
-
-[01:34:28] Art Bell:  
-Absolutely.
-
-[01:34:28] Jack Anderson:  
-Came over. He visited with my grandkids.
-
-[01:34:31] Art Bell:  
-Absolutely.
-
-[01:34:31] Jack Anderson:  
-My 12-year-old Chris gave him a golf ball and said, "Mr. President, would you accept this?" He didn't charge him 50 cents. He figured this is the president. I'm not going to charge him 50 cents. And so Clinton took the golf ball and said, "Yes, I'll take it. If you'll accept these from me," and he gave him two back. Typical Democrat, I should add. But he gave him two golf balls. This is also Clinton. Yeah. This is. I have talked to Republicans who were who hated the very sight of Bill Clinton, who have gone to the White House and met him, and been completely charmed. He's a charmer.
-
-[01:35:23] Art Bell:  
-Well, do you really think that in America today we could elect a president who was bluntly honest, told the truth? Would such a person be electable, or is lying a prerequisite to becoming president of the United States?
-
-[01:35:45] Jack Anderson:  
-I hope, Art. I hope that that we could elect somebody who told the truth, and that it would be so refreshing that he would be reelected, and everybody after that would decide that they had to tell the truth, but I'm not as confident as I'd like to be.
-
-[01:36:06] Art Bell:  
-Yeah, I'm not either. I'm not.
-
-[01:36:08] Jack Anderson:  
-We have developed in this country a politically elite, and this is in this classless society of ours, we have a political elite high in their ivory towers that have set new political standards that threaten to change the character of our country. They have defined what is politically correct, even though it may not be factually correct, even though it may not be morally correct. They have given new meanings to old words. They place new standards in old packages.
-
-[01:36:48] Art Bell:  
-Well, Jack, if you were thirty years old today, what would you be doing?
-
-[01:36:54] Jack Anderson:  
-Boy, that's. I would like to think I would do again what I did when I was thirty years old, but I'm not too sure I could get away with it.
-
-[01:37:07] Art Bell:  
-And live through it?
-
-[01:37:09] Jack Anderson:  
-I'm not too sure I could survive it. But I would like to believe that I would do it all over again, and that the Constitution would keep me alive. I do not regret. Oh, of course you. There are some things you regret. I made some mistakes. I regret every mistake I ever made. I regret every. You sometimes harm the wrong people. You know, politicians, in particular, have big egos, and when you rip into them, it hurts them. I can tell you that Bill Clinton suffers inwardly. I talk to people who are close to him. He suffers from these attacks on him. Hillary suffers from these attacks. All politicians suffer. It's a cruel thing that I do, and I tell my reporters, if you enjoy this too much, I'm not too sure I'm going to like you. Political office is a public- and our job is to report on political abuse, and that's what we got to do. But be sure you're right, because if you're wrong, some of these people would rather lose an arm and a leg than their.
-
-[01:38:33] Art Bell:  
-Maybe your arm and your leg.
-
-[01:38:35] Jack Anderson:  
-Yeah,
-
-[01:38:36] Art Bell:  
-I've pondered a lot of times, Jack, that I have far too much power. I have far too much power. Yeah, I'm not elected to a damn thing. I'm nothing but a talk show host.
-
-[01:38:48] Jack Anderson:  
-Yeah, you and I, yeah, we, you and I need to commiserate on this because this is what I feel too.
-
-[01:38:55] Art Bell:  
-And the media in general, I mean, boy, I'll tell you, when Dan Rather or Brokaw or whatever, When they speak, it's like the word.
-
-[01:39:06] Jack Anderson:  
-Yeah, but they don't have the editorial flexibility that you do and that I do.
-
-[01:39:16] Art Bell:  
-That's absolutely correct.
-
-[01:39:17] Jack Anderson:  
-They don't they are not as effective as we are because they can tell it like it is. They have to tell it like CBS and NBC tell the truth.
-
-[01:39:26] Art Bell:  
-That's absolutely right. All right, listen. Let's do one more segment. Okay, hold on. Stay right where you are, and we'll be right back. All right. All right. We'll talk a little bit about responsibility. Jack Anderson is my guest. Have you ever heard him before? Well, tonight's your chance if you haven't.
-
-[01:41:18] Art Bell:  
-Good morning, everybody. Jack Anderson is my guest, and in a moment he'll be back. And I've got two pretty big questions, as one of those CNN shows says they always have big questions coming up. Isn't that pretty sax? I love that. All right, back to Jack Anderson. Let's stay with the " If Only I Was Thirty Again" thing for just a second. Jack, recently in our history, and now the reason for a lot of domestic terrorism are two things that people consider, many people consider to be atrocities, and they wave the flag when they commit some terrible act like blowing up a building or something.
-
-[01:42:15] Jack Anderson:  
-Yeah.
-
-[01:42:16] Art Bell:  
-Waco and Ruby Ridge.
-
-[01:42:18] Jack Anderson:  
-Yeah.
-
-[01:42:18] Art Bell:  
-Now, had you been 30 when these things occurred, what do you think you'd have done? Would you have gone after the attorney general? Would you have gone after the FBI? Would you have? What would you have done?
-
-[01:42:31] Jack Anderson:  
-We can't have insurrection. You have to have law and order. But I am concerned about the abuse by government. We've got to. We are the sovereigns. The American people are the sovereigns, and we've got to make the government conform to our will. But we have to have order; that comes first. The first duty of government is to protect the citizens. They're not doing it well enough. I can't condone these militant groups. I really can't.
-
-[01:43:11] Art Bell:  
-So you think that what was done at Waco ultimately?
-
-[01:43:16] Jack Anderson:  
-Oh, I think they handled it. Don't misunderstand me. I'm saying that when groups resist, as they're all throughout the country, certain groups, like the one at Waco, like the one at Ruby Ridge, that are divorcing themselves from the government, declaring that they no longer are part of it, no longer going to take orders from it. I don't think our government has deteriorated that badly. I don't think we've reached that point. I think that that time could come, and when it comes, we'll have Revolutionary War II.
-
-[01:44:04] Art Bell:  
-Maybe they're just aberrations, and as you point out, they certainly weren't handled correctly.
-
-[01:44:11] Jack Anderson:  
-They were not handled correctly. They were aberrations. The great danger, as I keep saying, is the bureaucracy. The bureaucracy has become so inefficient that it's bogged down. It cannot perform. It spends too much of our money. Do you realize, and I'm sure you do, that half of your money, half of your earnings, now go to the government in some form or other.
-
-[01:44:47] Art Bell:  
-I well know, yes.
-
-[01:44:48] Jack Anderson:  
-That we fought the Revolutionary War over a one percent tax. Now it's fifty percent, and we are taking it. We're accepting it. I find it incredible that we.
-
-[01:45:06] Art Bell:  
-Well, it's a trade-off. It's comfort. People are trading their comfort for it.
-
-[01:45:12] Jack Anderson:  
-Yeah.
-
-[01:45:12] Art Bell:  
-That's what they're doing.
-
-[01:45:14] Jack Anderson:  
-You were asking about the millennium.
-
-[01:45:19] Art Bell:  
-Yeah. I mean, we're two days away. Yeah.
-
-[01:45:23] Jack Anderson:  
-What I do? You feel that this is going to bring significant change?
-
-[01:45:33] Art Bell:  
-I've wavered back and forth on what I think. With regard to Y2K, even with some of the stories I'm getting now about Great Britain, which I told you about earlier. Yeah, I still think it's going to be more of a people problem than it's going to be a machine problem.
-
-[01:45:52] Jack Anderson:  
-I think you're right. And are you prepared?
-
-[01:45:55] Art Bell:  
-Oh yes.
-
-[01:45:56] Jack Anderson:  
-Yeah, same here. I got 72 hours though. That's all the preparation I thought I needed.
-
-[01:46:01] Art Bell:  
-Is that all? The trip to the grocery store.
-
-[01:46:04] Jack Anderson:  
-I got water. I got groceries. I got medicine. I'm ready for 72-hour disruption. I don't expect any more than that here. I would expect more than that in some countries in Africa.
-
-[01:46:19] Art Bell:  
-Now, now, if there was to be a terrorist action, Jack, bluntly, it probably would occur either in New York or Washington. They'd be prime candidates, I would think.
-
-[01:46:29] Jack Anderson:  
-Yeah, they're on guard for it, and they expect something like this might happen. We've been lucky so far. I'll tell you what I think is going to happen in the new millennium. I think that we're going to get closer with our neighbors in outer space.
-
-[01:46:55] Art Bell:  
-You just threw in a big one for me there.
-
-[01:46:57] Jack Anderson:  
-Oh, do you agree?
-
-[01:46:58] Art Bell:  
-Our neighbors in outer space. You want to clarify that?
-
-[01:47:02] Jack Anderson:  
-Well, let me. I doubt that you would agree with me on this, but let me try you out.
-
-[01:47:11] Art Bell:  
-Okay.
-
-[01:47:13] Jack Anderson:  
-I have seen some scripture. It's not sanctified scripture. It's scripture by ancient prophets that's been found in the past thirty, forty years in the Holy Land. Enoch is one of them. Some other prophets, and I put together bits and pieces from their writings, and it begins to make sense. They believed that populated planets, without number, are linked in a vast celestial society, complete with interplanetary communications, transportation, and operations. But the reason that we here on Earth feel so alone, as we do on this little pinprick of the Earth, this pinprick of greenery.
-
-[01:48:11] Art Bell:  
-It's what we are.
-
-[01:48:13] Jack Anderson:  
-Is that we've been isolated. We've been shut off from the interplanetary system.
-
-[01:48:18] Art Bell:  
-We are even spacewise isolated. If you look at the Earth and its position with reference to the galaxy, we're in the suburbs here.
-
-[01:48:25] Jack Anderson:  
-Yeah, we've been left alone to twist. The Earth has been left alone to twist on its axis. What these ancients believed was that we are under quarantine. That we are being isolated from the populated planets.
-
-[01:48:45] Art Bell:  
-Perhaps with good cause.
-
-[01:48:47] Jack Anderson:  
-Well, they believe. Did you know about this?
-
-[01:48:53] Art Bell:  
-Yes, Jack. And I say again, perhaps with good cause. In other words, we've not yet really earned a right to join such an organization.
-
-[01:49:00] Jack Anderson:  
-Well, they believed that dormant physical forces are activated by an all-powerful spiritual force. This latent force, they believed, was the key to the universe. That the intelligent beings, well, let me. They believe that active planets are quite different from one another. Each has its own unique plant and animal life. Yet, they believe that intelligent beings who inhabit these far-flung worlds are celestial cousins. The ones that that they have the same basic human characteristics. Though some civilizations are more advanced than others, and they believe that that the dormant physical forces are activated, as I said, by a spiritual force, and that it's with this spiritual force that they create through spiritual control. They allies from different planets form joint ventures in interplanetary construction. They are the planet makers. Believe that you have to keep the spiritual force pure. That wickedness and violence are contaminants.
-
-[01:50:23] Art Bell:  
-Well, then we are at present contaminants.
-
-[01:50:27] Jack Anderson:  
-Yeah, they that's why we're under quarantine. This isn't my idea. I am fascinated by it. I got it from these ancient scriptures. And you may not believe in ancient scriptures.
-
-[01:50:44] Art Bell:  
-Oh, I do.
-
-[01:50:45] Jack Anderson:  
-But it makes some sense.
-
-[01:50:47] Art Bell:  
-It makes a whole lot of sense, Jack. What doesn't make sense? You know, the old Occam's razor thing. The most likely scenario is probably the right one. And when you look up in the night sky, all those pinpricks of light-they're all suns, and they-they have planets going around them. We now know, and so there's life out there. And I wouldn't think that we've yet earned our way into the club. I have Michio, Doctor Michio Kaku, one of the best theoretical physicists in our nation, on the air, and he says if we make it past the discovery of element 92 without destroying ourselves, then we will progress.
-
-[01:51:33] Jack Anderson:  
-Well, I add to that the what these ancient scriptures say: the wickedness and violence are spiritual pollutions can foul the delicate mechanisms that cause the universe to run so precisely as it does, and this may be the reason that the earth has been isolated.
-
-[01:51:57] Art Bell:  
-Do you think, Jack, that we are moving toward a more spiritual understanding and an eventual union, or do you think, at present anyway, we're going the other way?
-
-[01:52:08] Jack Anderson:  
-I think that we have gone about as far as we're probably going to go because I have a sense that we're swinging back. But we have been going the other way, but I have a sense that we are swinging back. That moral pollution on Earth. The ancients believed that moral pollution could generate earthquakes, tidal waves.
-
-[01:52:32] Art Bell:  
-That's right,
-
-[01:52:33] Jack Anderson:  
-And other disasters. That this spiritual contamination could cause, when the spiritual controls go berserk, that you're going to have catastrophes. There have been more earthquakes. Maybe it's just that we're measuring them better.
-
-[01:52:55] Art Bell:  
-No,
-
-[01:52:56] Jack Anderson:  
-We've certainly recorded more earthquakes.
-
-[01:52:58] Art Bell:  
-Yes, Jack, we have recorded more six plus earthquakes. I could go on and on. You know, the ice at the Arctic is melting. About forty percent of it gone. The Antarctic ice shelf is breaking off. The planet is definitely the weather is undergoing a change. Europe just got smashed with two storms. The meteorologists can't even begin to explain. There's some pretty Venezuela. There's some pretty bad stuff going on right now.
-
-[01:53:23] Jack Anderson:  
-Well, this is you. You asked about the millennium. I think this is the millennium where all this is going to iron out. We're either going to have to take control of this planet and get rid of the spiritual pollution,
-
-[01:53:42] Art Bell:  
-Or it will lose us,
-
-[01:53:44] Jack Anderson:  
-Or we're going to lose. What do you think about the UFOs?
-
-[01:53:53] Art Bell:  
-Well, Jack, I've seen two of them, and
-
-[01:53:57] Jack Anderson:  
-That you have actually seen them? I've never seen any.
-
-[01:54:00] Art Bell:  
-Directly above my head, Jack. I live out here in the desert, about actually 20 miles from Death Valley, and near Area 51.
-
-[01:54:09] Jack Anderson:  
-Oh, that in that kind of area, you are more likely to see them.
-
-[01:54:14] Art Bell:  
-I had one come right over my head, Jack. So that
-
-[01:54:16] Jack Anderson:  
-How did you know that it was what you believe it was to be? How was this? Just did you get a good look?
-
-[01:54:25] Art Bell:  
-I got a real good look. It was about 150 feet above my head. It was a triangle. It was moving. Prob. It wasn't flying. It was floating, and I could have thrown a rock at the damn thing. It was gigantic, maybe 150 feet from one point of the triangle to the other. My wife was with me. It came over us without sound. I could hear cricket a quarter mile away, as it came over my head, and we stood and watched it for five minutes go across the valley. So,
-
-[01:54:53] Jack Anderson:  
-Well, do you know what I think?
-
-[01:54:54] Art Bell:  
-When you've seen something like that, what do you think? Well, you know.
-
-[01:54:58] Jack Anderson:  
-Well, you have to believe your eyes, and I know your reputation, and I think that I've gotten to know you well enough to believe you completely. And you know what I think is happening. I think that we're under quarantine, and visitors from outer space, out of curiosity, are coming through to see what's going on here. I think they're curiosity seekers. I don't think that they're spying on us. I don't think they're going to do us any damage. I think that they are just curious because we have been shut off from the interplanetary system that the ancient prophets wrote about, believed in.
-
-[01:55:45] Art Bell:  
-Have you ever told anybody else you believe this?
-
-[01:55:48] Jack Anderson:  
-No, I don't think so. I, you brought it up when you brought up the millennium. I just, it's just the time of year that the time in our universe when things are going to happen. I believe.
-
-[01:56:09] Art Bell:  
-Why do I agree with you? East of the Rockies, you're on the air with Jack Anderson and Art Bell. Hi. Hello. Hello. That's you. Yes. Where are you? Where are you calling from?
-
-[01:56:20] Caller 6 (Paul):  
-Art, I'm calling from Oklahoma City.
-
-[01:56:22] Art Bell:  
-Okay.
-
-[01:56:22] Caller 6 (Paul):  
-This is Paul. And I told you one question, but could I ask him a question about the Murrah building and the Murrah building bombing?
-
-[01:56:30] Art Bell:  
-Yes.
-
-[01:56:30] Caller 6 (Paul):  
-I'd like to also ask him something about that.
-
-[01:56:34] Art Bell:  
-Go ahead.
-
-[01:56:34] Caller 6 (Paul):  
-I lived just a few blocks from there where it blew up, and I was wondering what he thought about the investigation on that.
-
-[01:56:44] Jack Anderson:  
-Well, I think that they had some lucky breaks. I wasn't following it closely enough to be an authority on it, but I thought that they had some lucky breaks and that those lucky breaks were correct and that they nailed the correct people.
-
-[01:56:59] Art Bell:  
-Don't you? You think they nailed all the correct people?
-
-[01:57:02] Jack Anderson:  
-No, no. I think that there were many people involved. Not many, a few people involved.
-
-[01:57:08] Art Bell:  
-A few.
-
-[01:57:08] Jack Anderson:  
-And I think that they were.
-
-[01:57:11] Art Bell:  
-And some of them, you think, are still on the loose.
-
-[01:57:13] Jack Anderson:  
-Some of them, I think, are on the loose. And I don't think it was just two of them involved.
-
-[01:57:18] Art Bell:  
-Yeah, I don't either.
-
-[01:57:19] Jack Anderson:  
-I just don't believe it.
-
-[01:57:21] Art Bell:  
-What about the Kennedy assassination? I'm sure.
-
-[01:57:23] Jack Anderson:  
-Well, the Kennedy assassination, I know a lot about. I spent twenty years investigating that. And. And. It's hard to sum up in two minutes, but let me try.
-
-[01:57:36] Art Bell:  
-Okay.
-
-[01:57:40] Jack Anderson:  
-The United States, the CIA, was attempting to kill Fidel Castro, attempting to knock him off.
-
-[01:57:49] Art Bell:  
-Right.
-
-[01:57:50] Jack Anderson:  
-Fidel Castro, on September 7, 1963, called a press conference and said and accused the CIA of doing what it was doing. And he went on to say, " Two can play at this game. If you continue to try to kill Cuban leaders, then American leaders will not be safe." It was his warning. It was ignored by the press in Washington. It appeared below the fold on page seven or something like that because it was considered to be just more mouthings from Fidel Castro, but the CIA regarded this as a direct warning. And when Kennedy was killed, John McCone, Robert Kennedy, had been placed in charge of the CIA by Jack Kennedy. He didn't have a formal title, but he was in charge. Right after his brother was killed, John McCone came directly to Bob Kennedy's home, spent three hours with him. Kennedy's pastor was turned away. I called McCone and said, " What were you doing there?" He said, " Routine CIA business. Do you believe that everybody in the world was talking had only one subject on their mind-the killing of John F. Kennedy-and you can't convince me that the head of the CIA went to see Bob Kennedy to discuss routine business right after that killing. The next day, John McCone, the head of the CIA, went to the White House. Only three people were there: Lyndon Johnson, John McCone, and George Bundy, the National Security Advisor. I was not there. I cannot tell you what was said, but I can tell you what John McCone told others that he said. He told Lyndon Johnson. So he said, and I had sources that got this directly from McCone. He told Lyndon Johnson that the Bay of- the Cuban Missile Crisis had happened just nine months earlier, and we had forced Khrushchev to take his pants down in public. We had humiliated him. He had backed down. He was in great trouble. In fact, he was ousted not long afterward. He was in great trouble in the Kremlin, and McCone warned the president, " If you pin this on Fidel Castro, and it was Fidel Castro using the mafia. If you pin this on Fidel Castro, the Russians, Khrushchev, is reckless. He's impulsive.
-
-[02:01:03] Art Bell:  
-Final straw.
-
-[02:01:05] Jack Anderson:  
-It's final straw. He may push the button, and they could cost. We could. We could have a holocaust that would cost us 40 million lives.
-
-[02:01:15] Art Bell:  
-Wow. Jack, we're coming up in the final hour here. I have one more hour of program, and I always give my guests a choice to stay on or go to sleep.
-
-[02:01:26] Jack Anderson:  
-Oh, I'm having a good time.
-
-[02:01:27] Art Bell:  
-All right, then let's have some more good time because
-
-[02:01:30] Jack Anderson:  
-I don't want to.
-
-[02:01:32] Art Bell:  
-No, no, no.
-
-[02:01:33] Jack Anderson:  
-Take over if you got nothing.
-
-[02:01:35] Art Bell:  
-You stay right where you are. Okay, stay right there.
-
-[02:01:37] Jack Anderson:  
-With me.
-
-[02:01:38] Art Bell:  
-All right, good. Really good. We'll be right back.
-
-[02:02:35] Art Bell:  
-Good morning, everybody. I've got some very sad, breaking news. Very troubling breaking news about George Harrison and his wife. We'll get that on and get right back to Jack Anderson in a moment.
-
-[02:03:02] Art Bell:  
-Well, the bad news is, former Beatle George Harrison and his wife are in the hospital right now, suffering from stab wounds. Apparently, an intruder we believe broke into his house, stabbed him in the chest, stabbed his wife. Both are alive at this point, in stable condition, in the hospital. Again, George Harrison and his wife have been stabbed. Nothing about the crime, no motive, probably isn't one, other than stabbing George Harrison and his wife, John Lennon, and now George Harrison. We'll be right back. We have Jack Anderson here. It's a great honor to have him on the program this morning, and particularly to have him with us this long. He's on the East Coast, by the way, so it's after five in the morning there. Jack, sorry to be laying this news on you. You mentioned something to me during the break about John Lennon. You had helped him get into the country, is that right?
-
-[02:04:06] Jack Anderson:  
-As a matter of fact, actually he came in on his own, but they were going to deport him. Strom Thurmond was leading the battle to deport him because he had been arrested once for possession, possessing marijuana less than an ounce.
-
-[02:04:29] Art Bell:  
-That's right.
-
-[02:04:29] Jack Anderson:  
-Just a little bit of marijuana.
-
-[02:04:31] Art Bell:  
-I know.
-
-[02:04:32] Jack Anderson:  
-And they were going to arrest him, and I intervened. I wrote a story about it. Raised. He wrote me a letter. His wife, actually, the Japanese girl,
-
-[02:04:43] Art Bell:  
-Yoko.
-
-[02:04:43] Jack Anderson:  
-Yeah, wrote me a letter thanking me for preventing them from being thrown out of the country. The reason that Strom Thurmond was wanting to do this was because he regarded the Beatles and John Lennon as subversive.
-
-[02:05:02] Art Bell:  
-Mm-hmm.
-
-[02:05:04] Jack Anderson:  
-Ironically, at the same time in Prague, John Lennon was the hero of the anti-communist movement there. They had Prague. They had what they call the John Lennon Wall. I've been there, and this wall was used by the anti-communists to run Beatles songs, words from the Beatles that they used to inspire them against the communists. Can you imagine the irony here? The same John Lennon, whose Lennon Wall was the inspiration for the anti-communists, was being ousted, or they wanted to oust him. Strom Thurmond wanted to oust him because they considered him to be pro-communist and subversive.
-
-[02:05:59] Art Bell:  
-Now in modern America, for some reason, Jack, maybe it's always been true. I don't know, but fame is a real big two-edged sword, and now in America, you can just be killed because you're famous because somebody wants to make a name for themselves and be remembered as being, I guess, just be remembered, and even if it's for killing somebody without motivation.
-
-[02:06:30] Jack Anderson:  
-It's a shocker. It's yeah, I agree. I feel badly for them. Anderson, I didn't like their song. I didn't like their music much. I think you probably would disagree with me on that because you're younger.
-
-[02:06:50] Art Bell:  
-Yeah, I well listen. I listen to today's music and I can't handle it at all. I just plain can't handle it, and I'm sure you're just a one one tick away from that,
-
-[02:07:01] Jack Anderson:  
-And that would have been the Beatles. I'm a big band. I'm a big band character.
-
-[02:07:05] Art Bell:  
-Uh huh.
-
-[02:07:05] Jack Anderson:  
-I come from World War II and the big bands, and so to me, everything they sang sounds like yeah, yeah, yeah.
-
-[02:07:15] Art Bell:  
-I know. Well, you know, I have a theory about that, Jack, and my theory is that this is the way God planned it. In other words, as you get older, as you get older, you finally get so disgusted with everything that's going on in the world, including the music, that by the time you're you know the age where you're kind of ready to go, you're ready to say, "Take me, Lord, get me out of here."
-
-[02:07:37] Jack Anderson:  
-I'm tired of listening to this stuff.
-
-[02:07:42] Art Bell:  
-Yeah. Now, now going back to the Kennedy assassination, you said that Castro and the mob had Kennedy killed, and that it couldn't be revealed because that would push the Soviet Union over the line.
-
-[02:07:58] Jack Anderson:  
-That is what John McCone, the head of the CIA, told Lyndon Johnson. According, I wasn't at the meeting.
-
-[02:08:07] Art Bell:  
-Is that what we're going to find out after the fifty-year seal? There's a fifty-year seal on all of this stuff. Is that what we're going to find out after fifty years.
-
-[02:08:15] Jack Anderson:  
-I don't think so. I don't think that that's in the record. I think Lyndon Johnson kept it out of the record. The next day, after he was told this that this could lead to World War III, could lead to 40 million American casualties, Lyndon Johnson called J. Edgar Hoover. I did not listen to their conversation. I, but I know both. I knew both men. They lived across the street from each other. They were good friends. They had spent 30 years living across the street from each other, and I know them. I can almost guess what was said. Lyndon Johnson said, " Edgar, I want you to save your country. Hoover would have clicked his heels at the other end of the phone and said, " Yes, sir, Mr. President. What is it you want me to do?" And Lyndon Johnson would have said, " We, if we involved Castro in the Kennedy assassination, it could lead to World War III and could cost us 40 million American lives. I want you to keep that out of the investigation." And Hoover would have agreed, and he did agree. I know that he did keep it out. I know that Lyndon Johnson formed the Warren Commission, but the Warren Commission never did its own investigation. The FBI did the investigation, and I know that Hoover and the FBI knew about Castro and his threat to retaliate against the CIA for trying to kill him. And I know that Hoover kept that out. I know Lyndon Johnson. He would always have an ace up his sleeve. The ace up his sleeve was the sixth man on the Warren Commission, and the sixth man on the Warren Commission was Allen Dulles, the former head of the CIA who had planned the plot to kill Castro, who knew all about it, and the transcripts of the Warren Commission reveal that it was Allen Dulles who told his fellow members, " Oh, these things have always been the work of one man," and I know this too, that when Lyndon Johnson, who approved, who said a number of times, dozens of times, that he concurred with the Warren Commission report, he was interviewed by- remember the fellow that had kind of a bad eye, who was a ABC anchor.
-
-[02:11:25] Art Bell:  
-Yes.
-
-[02:11:29] Jack Anderson:  
-Well, Smith was his name. He told me that he was interviewing Lyndon Johnson, and that among other things, he asked him about the Kennedy assassination. Lyndon Johnson blurted out, " Well, Kennedy tried to kill Castro, but Castro responded and got Kennedy first. Smith almost fell out of his chair.
-
-[02:12:05] Art Bell:  
-I bet.
-
-[02:12:06] Jack Anderson:  
-He told me that he started. He said, "What do you mean by this?" And Lyndon Johnson acted as if he didn't realize he'd said it out loud. He tried to retract it.
-
-[02:12:21] Art Bell:  
-But it was said.
-
-[02:12:22] Jack Anderson:  
-Yeah, but it was said. And I got my information about what happened from some of the mafia dons who were involved in the plot to kill Castro. Let me tell you, one of them was John Johnny Roselli. Johnny Roselli was directly involved in that plot.
-
-[02:12:41] Art Bell:  
-Was he?
-
-[02:12:42] Jack Anderson:  
-Johnny Roselli. Five years to get him to talk to me. When I finally got him to talk to me, he began to trust me. And before he was executed, because he was executed by the mob, he told me all that he knew. When he, I got a call from his, I think his brother-in-law. His brother-in-law called me from Florida and said Johnny is missing. I said that sounds ominous. I'm sorry to hear it, but in effect, I asked him why he's calling me. He says, well, because we believe that he was, he may have been killed for talking to you. His body turned up in a metal barrel, wrapped in chains, and washed up on this cape. I got a call from.
-
-[02:13:49] Art Bell:  
-Have you revealed publicly, Jack, all he told you?
-
-[02:13:53] Jack Anderson:  
-Pretty much. I got a call from two, two Miami detectives. They said, "Can we come see him?" I said, "Sure." Mm-hmm. They did. They told me the same thing. They said we hear from mob mafia sources that Johnny was killed, executed by the mob for talking to you. I don't know whether that's true or not, Art. I know that's what the that that the brother-in-law said. I know that's what the two detectives said. And I don't think if he was killed for talking to me, I don't think he was killed for lying to me. I don't think they would have minded his telling me lies. I think he was killed for telling me the truth. Truth. And he told me that the mafia was involved in Fidel Castro's behest in the killing of John F. Kennedy. Johnny told me that. Others told me that the their testimony wouldn't be accepted in the court of law.
-
-[02:15:07] Art Bell:  
-Let's ask you about. You know, I live just over the hill from Las Vegas.
-
-[02:15:13] Jack Anderson:  
-Yeah.
-
-[02:15:14] Art Bell:  
-Well, the founding father of Las Vegas was Bugsy Siegel.
-
-[02:15:19] Jack Anderson:  
+[01:23:09] Art Bell:  
 Oh yeah.
 
-[02:15:20] Art Bell:  
-And I mean, he stopped in Desert and said here, and he built it, and they came, and they're still coming. And now, when you look at Las Vegas, you don't exactly see the mob anymore. What you see is multinational corporations and billion-dollar casinos and all the rest of this sort of thing. Is the mob still there, Jack?
+[01:23:10] Jack Anderson:  
+I have never lost a lawsuit, but the last time I went to court, it cost me one million two hundred thousand dollars to win.
 
-[02:15:43] Jack Anderson:  
-I don't think that they have. Well, they certainly don't have the kind of control that they used to have. I suspect that they are present in the same way. What happened is that some of the younger the children of the mob leaders went to Harvard and other schools, and they learned how to do it the American way, and they're doing it the American way. But they do not openly control anything in Las Vegas today that I know of.
+[01:23:23] Art Bell:  
+Yup.
 
-[02:16:19] Art Bell:  
-Uh huh. Well, a lot of people in Las Vegas over the hill will be very happy. Whoever old boat daylits. All right, listen. Back to the phones here. East of the Rockies, you're on the air with Jack Anderson and Art Bell. Good morning.
+[01:23:23] Jack Anderson:  
+Yup. I can't afford to win.
 
-[02:16:32] Caller 7:  
-Yes.
+[01:23:26] Art Bell:  
+Yup.
 
-[02:16:33] Art Bell:  
-Where are you, sir?
+[01:23:27] Jack Anderson:  
+I can't afford to have a lawsuit.
 
-[02:16:34] Caller 7:  
-I'm in Cleveland, Ohio.
+[01:23:30] Art Bell:  
+No, I listen. I understand that better than you know.
 
-[02:16:36] Art Bell:  
-All right.
+[01:23:35] Jack Anderson:  
+That restricts our ability to do our job.
 
-[02:16:37] Caller 7:  
-There's some, I think, genuine muckrakers like Noam Chomsky and Michael Parenti, and some former CIA officers around the magazine CovertAction magazine. Who are these? Are real muckrakers, and I don't think they'd ever be on your program. But they consider Jack Anderson to be an absolute fraud and a kind of a sewer disinformation pipeline for some of the most vicious slanders of the shadow government, the CIA. Whether he's been on one faction or another for his own advantage, or jumping ship from one to another, overall he has represented through out his career, some of the worst slanders of everyone who's been on the military-industrial complex (CIA) shadow government hit list, and just and brainwashing American public for hostilities or attacks against whether it's Castro, whether it's the Soviet Union, Nicaragua, or whatever. And I think one of the most vicious lies was his lie about the Kennedy assassination. The book Unreliable Sources points out that he was working in a kind of a COINTELPRO way for J. Edgar Hoover before he decided to apparently jump ship on a secret mission to interview Jim Garrison about the assassination to find out what he knew. He came back and reported to Hoover that Garrison made a very strong case that the CIA, not Castro, did it. But in all of his public appearances, he said exactly the opposite, exactly the CIA line, exactly the FBI line, and this whole attempt, I think, to frame up Castro was right in line with that. The mob was working for the Central Intelligence Agency. They hated Castro's guts. Kennedy was making moves towards normalizing relations with Castro weeks before, or months before he was assassinated. The Central Intelligence Agency, he said, he was going to destroy and cast to the wind in ten thousand pieces. He was going to get out of Vietnam. This is the reason that he was assassinated. And any you know.
+[01:23:40] Art Bell:  
+There's there's only justice really if you can afford it. I mean that's somewhat sad, but ultimately, in many cases, true.
 
-[02:18:39] Art Bell:  
-All right. Well, slow down.
+[01:23:49] Jack Anderson:  
+I can't afford a million dollars to win the lawsuit. I don't have that kind of money. I'm just an individual, and let me tell you something: the big papers, they can't afford it. They don't like to lose a million bucks either.
 
-[02:18:40] Caller 7:  
-Any chance?
+[01:24:04] Art Bell:  
+That's right. Yeah, and they you know they have insurance, but their insurance rates go up.
 
-[02:18:41] Art Bell:  
-Slow down.
+[01:24:10] Jack Anderson:  
+Oh, I can't afford insurance. The insurance is based upon your readership, and unfortunately, I have a great readership and a small bank account.
 
-[02:18:42] Jack Anderson:  
-I can only conclude that there. Yeah. One of my problems is that there are so darn many Jack Andersons. He's got somebody else because the things that he is saying have nothing to do with me. I have not done the things that he says that I have done. I did go see Garrison during my investigation of the Kennedy assassination.
+[01:24:21] Art Bell:  
+Not even Lloyd's of London will take you on, huh? Or at a reasonable.
 
-[02:19:07] Art Bell:  
-And your conclusion?
+[01:24:25] Jack Anderson:  
+Oh, they'll take me on if I could pay for it. Cheaper for me to finance my own lawsuits, and what I do is try to avoid them.
 
-[02:19:10] Jack Anderson:  
-I was met at the airport by two big strapping guys. I did not know who they were. They took me to Garrison's office, and Garrison finally said, "Why did these two guys?" I guess he got worried that I might know who they were. He said, "Why did two Carlos Marcello's thugs bring you into my office?" I said, "They met me at the airport, and you're the only one who knew I was coming." He was tied in with Carlos Marcello. There was no question that he was tied in with Carlos Marcello. He ran his investigation in order to divert attention from Marcello. You see, Marcello was the Godfather of New Orleans, but Dallas was under his jurisdiction, and the mob has their own protocol, and they had to deal with Carlos Marcello, and believe me, I have spent 20 years investigating this. The closest that any official group has come was by the House Assassination Committee. They went into it much deeper than anyone else. The guy who ran the investigation told me privately that he agreed with me, but that members of Congress would not go along with it.
+[01:24:37] Art Bell:  
+Yeah,
 
-[02:20:46] Art Bell:  
-Jack, you don't do through your life what you've done without making lots and lots of serious enemies. And how many times have you felt nervous about the possibility of your own assassination?
+[01:24:38] Jack Anderson:  
+I cannot write the same stories I used to write because of
 
-[02:21:03] Jack Anderson:  
-Well, I have been threatened a number of times, including by Moe Dalitz. Moe Dalitz used to own the outright own the Desert Inn there in Las Vegas, where you're from. I got a message that he didn't like what I was writing, and he was going to do me in. I don't mean to sound bravado, because I knew that the mafia was worried about going after newsmen for fear that the newsmen would cause them more trouble than what they could solve.
+[01:24:44] Art Bell:  
+lawsuits.
 
-[02:21:43] Art Bell:  
-Still, though, you got to take it somewhat seriously.
+[01:24:45] Jack Anderson:  
+Lawsuits. We, our government is increasingly becoming a government of the lawyers, by the lawyers, and for the lawyers. We have more lawyers than all the rest of the world combined.
 
-[02:21:46] Jack Anderson:  
-But when I came to Las Vegas, I drove out with my wife and my kids in the station wagon, and I suddenly said to my wife, "You wait here. I'm going over to the Desert Inn." I went over to the Desert Inn. I asked for Moe Dalitz. He came down the lobby. He met me. I said, "I got your message. I thought that I would try to make it easier for you. What are you going to do about it?"
+[01:24:57] Art Bell:  
+Yeah, I know.
 
-[02:22:14] Art Bell:  
-What message? What message? What message?
+[01:24:58] Jack Anderson:  
+They’ve got us bogged down in litigation.
 
-[02:22:17] Jack Anderson:  
-I said. I told him what message. I told him who had delivered it, and he said, " No, I didn't write that. I didn't send you any message." He said, " Err, stay in my hotel. The show. Be my guest. I said no thanks, and I walked out. You have to confront them now. If I really thought he was going to shoot me, I would not have gone there, of course. But
+[01:25:00] Art Bell:  
+I always kind of figured, Jack, that if they keep taking a third of all settlements, eventually they will own everything. Probably.
 
-[02:22:43] Art Bell:  
-Well, well, you couldn't be sure. You couldn't be absolutely sure. There's no way. I mean, when you walked in there, you had to be at least a little concerned that he might have been listening.
+[01:25:10] Jack Anderson:  
+Oh yeah, I have been tangling with the lawyers for some time, and my son is a lawyer.
 
-[02:22:54] Jack Anderson:  
-This guy that talked to us a moment ago, it sounded to me like he has been listening to.
+[01:25:21] Art Bell:  
+Oh, he is.
 
-[02:23:03] Art Bell:  
-Well, you make enemies, Jack. I said you make enemies. Hold on, we'll be right back. George Harrison and his wife are in the hospital. They've been stabbed. You'll be getting many more details on this as the day progresses. I'm Art Bell. This is Coast to Coast AM with Jack Anderson.
+[01:25:22] Jack Anderson:  
+I was called upon to speak to the American Bar Association in New Orleans. This was two or three years ago.
 
-[02:25:00] Art Bell:  
-Jack Anderson is my guest. A very rare treat indeed. Get right back to him. A dreamer, a spiritual person, or a socialist? I don't know. You tell me. What a rough ride it's been, huh? Good morning, everybody. We'll get right back to Jack Anderson. Listen, I have a fax here, unverified, of course, from a fellow ham in the Midwest, who supplies me with his call letters and telephone number and ICQ number and so forth, and I'll just read it to you, and you can absorb it for what it's worth. Art, today at about 7:15 p.m. on 6.96 megahertz lower sideband, I overheard a conversation between Arecibo, that's in Puerto Rico, the big telescope radio telescope in Arecibo, and an unknown station. They were discussing the reception of a signal from two light years out. The signal consisted of low order numbers. The repeat of a signal previously sent to space by Arecibo. The unknown station said they had verified the signal with other sites. It was not from a military satellite. They repeated numerous times that it was not a test. If necessary, I can be contacted, and he gives me the information here. I'll follow up on it for you. It may be nothing, or it may be really something. Who knows? Jack, welcome back.
+[01:25:31] Art Bell:  
+They probably didn't want to hear what you had to say.
 
-[02:26:36] Jack Anderson:  
-Hi, SETI has picked up some a couple of messages that sounded like they were intelligent messages, but they went away too fast.
+[01:25:33] Jack Anderson:  
+They not only didn't want to hear; they printed one of the lawyers printed a circular claiming that I was trying to put the trial lawyers out of business. And this was circulated before I arrived, and when I arrived, they had to show it to me. So when I got up to speak, I pulled out the circular, and there was kind of a titter, nervous titter went through the crowd, and I read to him the part that said that I was trying to put the trial lawyers out of business. And I said, "This not true. My own son is a trial lawyer. So there's one exception."
 
-[02:26:46] Art Bell:  
+[01:26:15] Art Bell:  
+Yeah, but your what do you say to your son about this? I mean, he's doing what you consider to be I don't know what is it like a necessary evil, I guess, for society.
+
+[01:26:25] Jack Anderson:  
+I don't. I don't. I don't think it's necessary.
+
+[01:26:28] Art Bell:  
+How? Yeah, but how are you going to settle something otherwise?
+
+[01:26:31] Jack Anderson:  
+You settle it by requiring the loser to pay the costs of the winner, and
+
+[01:26:38] Art Bell:  
+I agree with that.
+
+[01:26:39] Jack Anderson:  
+That, that would dock out— That's what every other country in the world does. That's the reason they don't have so many lawyers. We are the only country foolish enough to stick the winners with the high cost of litigation. The winners I had to pay a million two hundred thousand bucks for my last major lawsuit, and I won. I won. We went all the way to the Supreme Court, and I won in the Supreme Court. And
+
+[01:27:13] Art Bell:  
+lost a million dollars.
+
+[01:27:15] Jack Anderson:  
+It costs. All we have to do is what every other government in the world does, what every other country in the world does, and that is require the loser pay the costs of the winner, and you will find a lot fewer people filing lawsuits.
+
+[01:27:36] Art Bell:  
+That makes absolute sense.
+
+[01:27:37] Jack Anderson:  
+And or if they can't, if the litigants can't afford it, make the lawyers pay.
+
+[01:27:45] Art Bell:  
+The losing lawyers.
+
+[01:27:49] Jack Anderson:  
+Oh, you're gonna, you, a, I'm glad you agree with me, but you're going to be hearing from lawyers now.
+
+[01:27:56] Art Bell:  
+Oh, I hear from lawyers all the time. I've been involved in plenty of litigation myself. Thank you, so I know exactly what you're talking about.
+
+[01:28:04] Jack Anderson:  
+I'm sure you have.
+
+[01:28:05] Art Bell:  
+You win, and it costs you money. That's all there is to it. But the trouble is, if your name is at stake, if your good name is at stake, you have no choice. As a man, you have sometimes no choice. You have to do what you have to do. Period. If you don't, you can't live with yourself.
+
+[01:28:24] Jack Anderson:  
+Oh, that's that's true.
+
+[01:28:27] Art Bell:  
+So, I don't know. It's like—
+
+[01:28:29] Jack Anderson:  
+The real, the real tyrant in Washington is a benevolent tyrant, all right. The real tyrant is the bureaucrat. The bureaucrat in Washington is taking over. Increasingly, Americans have come to feel powerless and removed from the political process.
+
+[01:28:58] Art Bell:  
+That's right. That's because they are.
+
+[01:29:00] Jack Anderson:  
+They’re caught in the benevolent toils, and I say benevolent toils of government, because they're grappling with an octopus. The bureaucracy is an octopus, or many octopuses, or octopuses, whatever.
+
+[01:29:18] Art Bell:  
+Octopuses, I don’t know.
+
+[01:29:20] Jack Anderson:  
+They become entangled in its tender embrace. And I watched the fall of the Soviet Union, and the cause of the fall of the Soviet Union was not communism, though communism was oppressive, and communism contributed to it, but the real cause was the bureaucracy. Their bureaucracy got so top-heavy. Their bureaucracy, it, like a glacier, it froze, and it froze the government machinery, so the government could hardly operate. And we have a benign. They had a malignant bureaucracy. We have a benign bureaucracy, but the same thing is happening here. It is.
+
+[01:30:13] Art Bell:  
+You know, Jack, I was in Russia a couple of years ago.
+
+[01:30:17] Jack Anderson:  
+Yeah.
+
+[01:30:17] Art Bell:  
+Even had lunch in the Kremlin. Really neat. But what you just said about Russia, it hasn't changed, Jack, since the wall came down and all the rest of it. Russia is still a bureaucracy, totally top-heavy.
+
+[01:30:31] Jack Anderson:  
+Oh yeah, but now the mafia is gaining control of it.
+
+[01:30:34] Art Bell:  
+Yeah, yeah, that's right. That's right, but that's just another kind of bureaucracy.
+
+[01:30:40] Jack Anderson:  
+I know, I know about that. I got to know Yeltsin, and you were telling me privately on the phone the other day that our mutual friend Ronald Reagan is deteriorating, and I found that to be very sad news.
+
+[01:31:03] Art Bell:  
+That is sad news. I know it to be true. I talked to Mike Reagan about a week ago, and
+
+[01:31:08] Jack Anderson:  
+Art, history has got to report because it's true that Ronald Reagan ended World War III without firing a shot.
+
+[01:31:26] Art Bell:  
+Now I believe that
+
+[01:31:27] Jack Anderson:  
+that has got to be the biggest event in human history. They ended he ended the 45-year Cold War, which was really World War III, and he did it without firing a shot. And I know about it because I worked with him. He founded, at my suggestion, the Young Astronauts. We got about two million young astronauts around the world, and he told me that he had deliberately. Any time I wanted to get information, I would just tell him. He loved the young astronauts, and I'd tell him I had young astronaut business, and I'd get into the White House, and we'd chat. And he told me that he had. You of course know about Star Wars. Well, the purpose of Star Wars, the real purpose of Star Wars, was not to build a missile that could shoot down missiles, though they hoped to do that. But that was not the real purpose. No. The real purpose was to bankrupt the Soviet Union.
+
+[01:32:36] Art Bell:  
+And it did.
+
+[01:32:37] Jack Anderson:  
+And it did, and it brought the Soviet Union down. And as this was happening, I was visiting him in behalf of the young astronauts once, and he said, "I'm I'm concerned. The Soviet Union is cracking. It's going to fall, and I'm afraid they may do something reckless."
+
+[01:33:00] Art Bell:  
+Sure.
+
+[01:33:00] Jack Anderson:  
+I said, "Mr. President, why don't we start with the children? Let's send some. Let's invite them to form young cosmonauts. We'll meet with our young astronauts and start with the kids, because we're we're all on the same spaceship called Earth, and any damage to the spaceship is going to damage injure all the passengers."
+
+[01:33:25] Art Bell:  
 That's right.
 
-[02:26:46] Jack Anderson:  
-They couldn't settle.
+[01:33:25] Jack Anderson:  
+And he said, "That's a great idea. Why don't you write a letter to Chernenko?" He was then the chairman in the Kremlin. I said, "He's never paying attention to me. You've got to write the letter." He says, "No, I called them an evil empire. They don't like me." He said, "I tell you, he said I'll tell you I tell you, I said they're not going to pay attention to my letter." He said, "Well, you can say in your letter. You write the letter to Chernenko. You say in your letter that you're doing this under White House supervision," and that's what I did. And I sent my daughter Tanya to deliver the letter. When she got to Moscow.
 
-[02:26:47] Art Bell:  
-That's right. I've interviewed the head of SETI several times, and they've had a few things that they're unable to explain. But as you point out, they've always gone away too quickly.
+[01:34:09] Art Bell:  
+Good Russian name too.
 
-[02:26:58] Jack Anderson:  
+[01:34:11] Jack Anderson:  
+Yeah, that was one of the reasons I chose her.
+
+[01:34:13] Art Bell:  
+I see.
+
+[01:34:13] Jack Anderson:  
+They, when she got to Moscow, they took her immediately to Chernenko's office. His top aide said Chernenko is ill, and we later found out that was true. Otherwise, he would meet you in person. And they took that letter proposing the exchange, the proposing the cosmonauts, and she went. About two weeks after she got back, I got this call from the Soviet embassy, deep Russian voice. We have your response to your letter from Chairman Chernenko. I said, "What's his response?" His response is positive.
+
+[01:35:00] Art Bell:  
+Yeah, those are the Russians, all right.
+
+[01:35:02] Jack Anderson:  
+I said, "I'm pleased to hear that." What do we do next? We talked a bit about it, and then he said, "Did Tanya enjoy visit to Soviet Union?" I said, "She had a glorious time. She came back very impressed with your government." "Too bad she doesn't write column." Let me tell you, it worked. And Ronald Reagan, the maligned Ronald Reagan, the Ronald Reagan you and I know. responsible for ending World War II without a—
+
+[01:35:43] Art Bell:  
+Three.
+
+[01:35:43] Jack Anderson:  
+Firing … shot.
+
+[01:35:45] Art Bell:  
+I, yeah, I, listen, Jack. I he is, and in my short life, and I'm 54, almost 55. By far, my favorite president. I really loved Ronald Reagan.
+
+[01:35:55] Jack Anderson:  
+And he was a real guy.
+
+[01:35:56] Art Bell:  
+And he did exactly what you said he did.
+
+[01:35:59] Jack Anderson:  
+And he was. He was not. He's been portrayed by the political elite here in Washington as as not being too bright.
+
+[01:36:08] Art Bell:  
+Yeah, I know.
+
+[01:36:09] Jack Anderson:  
+He was bright. He had a good story. He had. I saw him frequently, and I never ever found him to be lacking in brains. He had brains. He was he was on the he was on the bridge. He was running the ship of state. He didn't pay as much attention, maybe as he should, to what was going on in the engine room. But he was improvement over Jimmy Carter, who spent four years in the engine room tinkering with the water pump. He was never on the bridge.
+
+[01:36:46] Art Bell:  
+I know details. Details. He immersed himself in details.
+
+[01:36:50] Jack Anderson:  
 Yeah.
 
-[02:26:59] Art Bell:  
-All right. Here we go. East of the Rockies, you're on the air with Jack Anderson. Where are you, please?
+[01:36:51] Art Bell:  
+To the detriment of the larger picture. No, you're absolutely right about Ronald Reagan. However, let me ask you this, Jack.
 
-[02:27:03] Caller 8:  
-Yes, I'm calling from Westchester County, New York.
-
-[02:27:05] Art Bell:  
-All right.
-
-[02:27:06] Caller 8:  
-It's been a very long and a very interesting night, Mr. Anderson. You are aware of the former CIA agent Victor Marchetti, who wrote a book back in the early 1970s about what he referred to as the MKUltra program within the federal government?
-
-[02:27:20] Jack Anderson:  
-Yes, I am.
-
-[02:27:22] Caller 8:  
-Very, very. Certain allegations regarding mind control, the use of LSD to influence people, and this segues into my question about John Lennon's assassin or alleged assassin, Mark Chapman. A lot of people have been talking within the alternative media for years that Chapman was a victim of government mind control when he was in Hawaii. Do you have any information which might support that conclusion?
-
-[02:27:47] Jack Anderson:  
-I don't have. I'm sorry to say, I don't have any information to dispute it either. But I don't know.
-
-[02:27:55] Art Bell:  
-One of the things that did shock me-I used to not be a believer in these conspiracy theories that people have cherished so long-but you know, when Hazel O'Leary, the Energy Secretary, walked in front of the country and said that that we had fed plutonium to children and pregnant women and stuff like that, I lost something. It's like I couldn't believe it. I just-I couldn't believe it. When I grew up, Jack, and I'm younger than you are by 20 years at least, and when the FBI would come out and they'd have a press conference, you know, about the latest person they've caught or whatever. I mean, you could take that to the bank; it was like solid gold. Now, in modern America, when the FBI comes out and has press conference, people almost automatically just believe them.
-
-[02:28:42] Jack Anderson:  
-Yeah, Uncle Sam's word. When I first came to Washington, Uncle Sam's word was good as his gold. Today, he is not believed, and for good reason, because he tells lies.
-
-[02:28:57] Art Bell:  
-Yeah, well, did he always tell lies? I mean, were we were simply naive virgins back then? And
-
-[02:29:05] Jack Anderson:  
-No, World War II was a different era, a different kind of war. Yes, they had security. They use censorship, but it was propaganda. It was considered to be in the national interest to do so. What happened after the war is that they had gotten used to the military had gotten used to having the right to classify whatever they wanted to classify. They didn't have any censorship stamps in Washington, but they had a lot of secret stamps in Washington. So when they had something they wanted to censor, they stamped it secret, top secret, and instead that still goes on. And I don't recognize the secrecy stamp anymore. I have I'm the worst security violator in Washington because if it's something that the American people are entitled to know, I don't care what stamp is on it because the proper stamp should be censored. They censor the news by stamping the news secret, and then that way they manage the news. We talked earlier about managing the news.
-
-[02:30:24] Art Bell:  
-That's how
-
-[02:30:25] Jack Anderson:  
-They manage the news.
-
-[02:30:26] Art Bell:  
-Well, I think a lot of news Jack is managed by omission. If you know if you listen to shortwave stations around the world, you will hear things that absolutely ought to be big news here, and they are not. They're not even mentioned. That doesn't mean that didn't happen. It just means for some reason the press here decided, in their pack way, not to report it.
-
-[02:30:49] Jack Anderson:  
-Let me give you. Let me make a confession. I have a reputation for digging up hot stories that nobody else gets.
-
-[02:30:58] Art Bell:  
-Right.
-
-[02:30:59] Jack Anderson:  
-That's because the press is covering only twenty percent of the news. That leaves eighty percent for me to dig up. I got it's easy. You can get the. You can dig up these stories because the press is only covering twenty percent. Eighty percent is out there for you and me, and people like us, if we would only do it.
-
-[02:31:24] Art Bell:  
-What do you think about the newest guy on the block, the internet guy, Matt Drudge?
-
-[02:31:31] Jack Anderson:  
-Well, he started out as gossip columnist, sort of Walter Winchell type.
-
-[02:31:40] Art Bell:  
-Style, yeah, you bet.
-
-[02:31:41] Jack Anderson:  
-But he is settling down now. He is checking his facts a little more carefully. I'm opposed to tabloid journalists, and he started out as a tabloid journalist. A tabloid journalist operates the way a lawyer operates. A lawyer can take either side and go into court and prove it. A tabloid journalist decides what the story is before he writes it.
-
-[02:32:11] Art Bell:  
+[01:36:58] Jack Anderson:  
 Yeah.
 
-[02:32:11] Jack Anderson:  
-And he can prove anything, and I tell my reporters that we don't know what the story is until all the facts are in.
+[01:36:58] Art Bell:  
+The former Soviet Union.
 
-[02:32:23] Art Bell:  
-Well, and then try tackling this one. I mean, we went round and round about this stupid Monica Lewinsky thing for I don't know how long. It absorbed our national attention, but there was a day when presidents did this kind of stuff. They just didn't get reported on. That's all.
+[01:37:01] Jack Anderson:  
+Yeah.
 
-[02:32:38] Jack Anderson:  
-I have a rule that that a politician's government officials private life is his own business unless it interferes with his public performance. And by that token, I left these things alone. I still do. I didn't break the Lewinsky story,
+[01:37:02] Art Bell:  
+It's a mess. I mean, Russia's a mess. Civil war. They teeter on civil war.
 
-[02:33:01] Art Bell:  
-And you would not have.
+[01:37:07] Jack Anderson:  
+Yeah.
 
-[02:33:02] Jack Anderson:  
-I had I sent two reporters when Bill Clinton became candidate for president. I sent two reporters into Wisconsin and Arkansas, and they came back with stories that shocked me. I didn't believe them. They were. I thought that they had gotten mixed up with some Clinton haters. I didn't think that they could be as bad as they were, and everything they brought back turned out to be true.
+[01:37:07] Art Bell:  
+The danger is not over, is it?
 
-[02:33:36] Art Bell:  
-There's a kind of an interesting thing going on now, of course, with Hillary in New York considering a Senate run or about to make a Senate run. She is going to be living in New York to a large degree, occasionally coming back to Washington. Do you?
+[01:37:10] Jack Anderson:  
+Oh, far from over. They have nuclear weapons.
 
-[02:33:53] Jack Anderson:  
-Well, at least during the campaign.
+[01:37:14] Art Bell:  
+Yeah.
 
-[02:33:55] Art Bell:  
-Well, at least during the campaign, they say. Now, do you think that the Clinton marriage will survive the end of the Clinton presidency?
+[01:37:15] Jack Anderson:  
+They
 
-[02:34:06] Jack Anderson:  
-Well, to be truthful, there's only there are only two people who really know, and that's Hillary.
+[01:37:16] Art Bell:  
+thousands of them.
 
-[02:34:13] Art Bell:  
+[01:37:17] Jack Anderson:  
+I talked to Yeltsin before he came to power. He was he he was in grave danger. He and I shared that feeling, except he was playing with much tougher people than I was. The KGB was after him because he had dared to defy Gorbachev. Gorbachev had tried to isolate him, and Yeltsin had run instead for had taken advantage of Perestroika, which was the reform that Gorbachev adopted. He also had taken advantage of it and had run against the communist deputy for the Supreme Soviet. They were just allowing a few people to do this. He wasn't supposed to do it. He won ninety percent of the vote, and they were after him. And he was afraid that he wasn't going to survive. And I said to him, "Why don't you come to America?" He had never been to America. He didn't speak English, and he he felt that inhibited him. And I said, "Come to America, and establish a relationship with the political leaders there. It'll make it more difficult for the KGB to act against you." He kept me for two hours. At the end of the two hours, as he walked me to the elevator, he said the only made the only statement in English that he's made during the entire two hours. "I go to America," and he came to America, and he told audiences he came and delivered some speeches. He told audiences that he had come at my suggestion, and he after he came to power, he sent his ministers to see me for oh about the first two years. Every minister who came to Washington from the Soviet Union had orders to call upon me, and they did.
+
+[01:39:30] Art Bell:  
+Well, that's because you gave him advice that probably—
+
+[01:39:33] Jack Anderson:  
+That’s because I gave him advice.
+
+[01:39:34] Art Bell:  
+Saved his life. Hold on, Jack. We're then,
+
+[01:39:36] Jack Anderson:  
+then, then I haven't heard from him since.
+
+[01:39:39] Art Bell:  
+Well, it's sometimes that way with friends, isn't it? We'll be right back. I'm Art Bell. My guest is Jack Anderson.
+
+[01:41:05] Art Bell:  
+Good morning. Jack Anderson is here. Columnist Jack Anderson. If you don't know who he is, keep listening, you will. But I suspect you do. I'm Art Bell, and this Coast to Coast. Anderson is here, and this the hard question. And Jack is right, and I agree with him. Ronald Reagan ended the Cold War. He bankrupted the Soviets. There's no question about that. However, now we have the Russian mafia largely in control of what's going on there. Americans can be killed for their passports. They'll kill you for your passport over there. Some circumstances. I mean, it's really dangerous. They're in a rebellious, trying to put down a rebellion in Chechnya. They're facing the possibility of civil war. The communists trying to get back in power. Yeltsin's in danger. He looks like he's sick. In a lot of ways, there are people who would say that the possibility of a nuclear exchange now is greater than it was during the Cold War. What do you think, Jack?
+
+[01:42:18] Jack Anderson:  
+I'm. I'm afraid that we are living in a more dangerous world. I don't think that Yeltsin, as long as he's in charge, is going to pull anything like that.
+
+[01:42:31] Art Bell:  
+I don't, I don't either, but that might not—
+
+[01:42:32] Jack Anderson:  
+He's been talking tough.
+
+[01:42:34] Art Bell:  
+No.
+
+[01:42:34] Jack Anderson:  
+But I don't think he means it. I, the head of the young cosmonauts. I'm still in touch with him. He's located in the Kremlin. He sees Yeltsin every day. I persuaded him to come to Washington about three or four months ago. He did. He showed up. Showed up. His name is Serebrov. He's a cosmonaut. Holds the record for walks in outer space. He says he told me frankly that Yeltsin is his face is swollen. He doesn't. He isn't the old Yeltsin.
+
+[01:43:16] Art Bell:  
+Yep.
+
+[01:43:17] Jack Anderson:  
+He's groping around like he's in a daze.
+
+[01:43:21] Art Bell:  
+Yep.
+
+[01:43:22] Jack Anderson:  
+He doesn't know what he's doing. The mafia, as you say, is in control. This a dangerous time, but the greatest danger I fear is from terrorists. Terrorists who can carry suitcase bombs.
+
+[01:43:43] Art Bell:  
+There is a story out there that there are 100 suitcase bombs missing. You believe that to be true?
+
+[01:43:51] Jack Anderson:  
+I believe that there are some, and I believe that they have gotten they've they've gone in and taken nuclear material from the Soviet Union.
+
+[01:44:06] Art Bell:  
 That's right.
 
-[02:34:14] Jack Anderson:  
-I have talked to people who are close to them, and the people who are close to them tell me that Hillary has is outraged at her husband's conduct, that she had a showdown with him after he got the nomination for president, and said to him, "And this is secondhand because I didn't get it from Hillary. I got it from one of Hillary's friends."
+[01:44:07] Jack Anderson:  
+But I'm more worried about the gases, the nerve gases. I'm more worried about the biological concoctions and carry those in suitcases and release them. I can tell you, here in Washington, Art, what's happening. We can't, we can't fight them through overt methods. We are relying on covert military action. We are, we are infiltrating the terrorists.
 
-[02:34:41] Art Bell:  
-It's fine.
+[01:44:45] Art Bell:  
+Jack, do we have the proper infrastructure right now in our intelligence community to be doing an effective job? Because it's a big job you're talking about there.
 
-[02:34:43] Jack Anderson:  
-And he, she quoted Hillary as telling Bill, "You have embarrassed me for the last time. If you do it again, I'm going to leave you, and you're going to lose your wife and your daughter." And he loves Chelsea.
+[01:44:53] Jack Anderson:  
+It's an impossible job, and I don't think that we do have.
 
-[02:35:01] Art Bell:  
-I know. I wonder if that's what's underway right now.
+[01:44:56] Art Bell:  
+Yeah, I didn't. That
 
-[02:35:04] Jack Anderson:  
-And she said, "I'm going to leave her. I'm going to leave you." And he straightened up for a while, but I'm told that on a trip, a Secret Service agent alerted, tipped off the First Lady that he had a bimbo on board. She went rushing out to the Andrews Air Force Field, Andrews Field, and met the plane when it arrived, and caught him in the getting dressed after, afterwards, and she came back and said to one of her friends, "That bastard! If he, I'm going to divorce him and run against him in 1996." And of course, she didn't do but this is what she threatened to do. This was the period where even some of the rest of the press got pieces of the story told about her throwing a lamp at him or something like that.
+[01:44:57] Jack Anderson:  
+they are moving in the right direction, I can tell you that they're they're doing the right thing. They we have some pretty good super secret groups, and I worry about them because they can work against the people of this country if they get too powerful. And yet we've got to have them because these super secret operators are infiltrating the terrorists. They're finding out what terrorists are coming here. They're keeping book on them. We have dozens, not dozens, hundreds.
 
-[02:36:13] Art Bell:  
-Pottering, various things. Yeah, I've heard all those stories.
+[01:45:39] Art Bell:  
+I'd like to say so far so good, but you know that
 
-[02:36:20] Jack Anderson:  
-She not too long ago during the Lewinsky affair, a very good source of mine told me that she was visiting with Hillary in Hillary's office, and the president came in and started saying, "How's my favorite lady? How's my girlfriend? How's my sweetheart?" And she let the glasses slide down the end of her nose, looked up at him, and said, "Is there something I can do for you?" Very coldly. So things are not well between them.
+[01:45:42] Jack Anderson:  
+we got hundreds of terrorists already here.
 
-[02:36:56] Art Bell:  
-Well, I sense that, and so I was kind of curious whether this New York thing might be-I guess not the beginning of the end, but near the end of the.
+[01:45:44] Art Bell:  
+Yeah,
 
-[02:37:04] Jack Anderson:  
-Let me hesitate. Let me hasten to say, Art, that none of this was confirmed directly with Bill or Hillary, and it all comes secondhand. And you got to be careful with stories that come second.
+[01:45:45] Jack Anderson:  
+the FBI keeps a reasonably good account of them.
 
-[02:37:20] Art Bell:  
-It does, however, sound somewhat human and logical.
+[01:45:49] Art Bell:  
+They seem to do their best.
 
-[02:37:23] Jack Anderson:  
-Yeah.
+[01:45:50] Jack Anderson:  
+These super secret groups do, but that's our bigger danger, and that's more dangerous than the nuclear weapons.
 
-[02:37:24] Art Bell:  
-All right, West of the Rockies. You're on the air with Jack Anderson. Hello.
+[01:45:56] Art Bell:  
+Has the Clinton administration, in your view, been disassembling or doing some harm to our ability to infiltrate in the way you're talking about?
 
-[02:37:26] Caller 9 (William):  
-Yes, hello, Art. This is William from Portland.
+[01:46:10] Jack Anderson:  
+The Clinton administration dis-, disassembles by habit. They are incapable of telling a straight story. They're incapable of telling the truth. I have never been more depressed in my 52 years in Washington, never been more depressed than I am now with the people who are in control. I don't know how you feel about him, but this guy lies when it would be to his advantage to tell the truth. He.
 
-[02:37:29] Art Bell:  
-Hi there.
+[01:46:46] Art Bell:  
+But that's how you get to be president now in America.
 
-[02:37:30] Caller 9 (William):  
-Good evening, Jack.
+[01:46:49] Jack Anderson:  
+Well, I hate to say it, but that is the way it works today, and it is depressing. They there are still some square shooters. John McCain is one.
 
-[02:37:30] Jack Anderson:  
-Good evening.
+[01:47:04] Art Bell:  
+Yep.
 
-[02:37:31] Caller 9 (William):  
-It's an honor to talk with you, sir.
+[01:47:04] Jack Anderson:  
+John McCain is my kind of guy.
 
-[02:37:33] Jack Anderson:  
-Thank you.
+[01:47:06] Art Bell:  
+Yep.
 
-[02:37:33] Caller 9 (William):  
-I was just wondering, because of your unique perspective and knowledge of Washington politics, do you think there is any practical and workable plan to get soft money out of politics and possibly develop some kind of public financing of our candidates in Congress so we can get some honesty and real legislating out of them?
+[01:47:07] Jack Anderson:  
+He and I are both mavericks. We both said, "Tell it like it is."
 
-[02:37:53] Jack Anderson:  
-Well, the worst scandal in Washington is the way we finance politics.
+[01:47:12] Art Bell:  
+You know, he's pulling ahead of Bush up in New Hampshire. You hear that?
 
-[02:38:02] Art Bell:  
-Yeah.
+[01:47:16] Jack Anderson:  
+Good for him. I knew that he was catching up. I didn't know he pulled ahead. He pulled ahead
 
-[02:38:03] Jack Anderson:  
-We've got to do something, but I don't see them doing it.
+[01:47:21] Art Bell:  
+In New Hampshire, yes. In the latest poll.
 
-[02:38:09] Art Bell:  
-I don't either.
+[01:47:24] Jack Anderson:  
+I'd like to interview you for a minute, if I can.
 
-[02:38:10] Jack Anderson:  
-As I said to you a little earlier, been so turned off on politics that they don't turn out? This has caused a vicious circle that I described. That people are turning away from government from politics, and the politicians are yes turning more and more to the special interests that are willing to finance their campaigns. And they and the people who finance their campaigns want to return on their investment.
-
-[02:38:46] Art Bell:  
-So there is no answer. They're never going to get rid of it.
-
-[02:38:50] Jack Anderson:  
-I don't. I don't see it. McCain is trying to do something about it. If he became president, I think he could get something passed. But a lone member of the Senate, he doesn't stand a prayer. And even if he became president, he would have a tough time doing it.
-
-[02:39:09] Art Bell:  
-Well, I think presidents, when they run, have one thing they believe, and you know, a lot of them start out very well, and then, you know, kind of like all politicians, once they're in the White House, there are certain realities. Somebody probably sits them down and lays out certain realities, and I guess I believe that.
-
-[02:39:28] Jack Anderson:  
-Oh yeah, that that that happens to each one. There's no question about that. That that does happen, and they are led to believe that politics as usual is a reality. I contend that it is not. I contend that the American people are the sovereigns. The government belongs to them. And
-
-[02:39:54] Art Bell:  
-I hope so.
-
-[02:39:54] Jack Anderson:  
-And I think that you and I, we may be one of the few left. But finding where the Constitution gives us freedom of the press, ours is the only profession mentioned in the Constitution. There's nothing in the Constitution about freedom to practice law. There's nothing in the Constitution about freedom to practice medicine. There's nothing in the Constitution about freedom to engage in commerce. There is something in the Constitution about freedom of the press. And I take that seriously because the government needs a watchdog.
-
-[02:40:32] Art Bell:  
-How do you feel about this great growing thing called the internet, which the government actually began and now, to some degree, is its nemesis?
-
-[02:40:43] Jack Anderson:  
-Oh yeah. Oh yeah. They're scared to death of it because the internet is going to make it possible for people to vote, and I'm a little afraid of it. One of the well, one of the realities are is that our founding fathers were trying to protect the minority from the abuse of the majority, and the ultimate minority is the individual, and the individual is going to be swamped by a lot of people who don't know what they're doing, who will vote without knowing who the candidates really are and what they really stand for.
-
-[02:41:24] Art Bell:  
-That's right.
-
-[02:41:26] Jack Anderson:  
-And I'm a little worried about the uneducated, the uninformed voting. I'm afraid to say that I'm going to be denounced for it. That that's going to be a problem.
-
-[02:41:39] Art Bell:  
-That is a problem, Jack. You're at the end of your career pretty nearly.
-
-[02:41:45] Jack Anderson:  
-Yeah.
-
-[02:41:46] Art Bell:  
-So how do you wish to be remembered? How do you wish the American people to remember you?
-
-[02:41:53] Jack Anderson:  
-Well, I've never put on. I've always stayed down in the lowlands. I never got up on Mount Olympus with my colleagues. I don't travel with the pack. I am a loner. I would like to be remembered as the voice of the voiceless, the oppressor of the oppressed, the oppressor of the oppressor of the oppressed. I think that's what I'd like to be remembered as.
-
-[02:42:30] Art Bell:  
-Well, it's been a long, interesting, fascinating life that you've had, and aside from some regrets which we all have, I'd wager you wouldn't take very much of it back.
-
-[02:42:43] Jack Anderson:  
-Oh no, I said that earlier on your show that if I had to do it over again, I would do it the same way. I incidentally, can I invite people to send to my office for an autographed copy of this book?
-
-[02:43:05] Art Bell:  
-You sure can. How do they do that?
-
-[02:43:08] Jack Anderson:  
-Well, I'll give them an autographed copy. I got. I just remembered. I got a lot of them stacked up there. I got to get rid of some of them.
-
-[02:43:17] Art Bell:  
-Peace, War, and Politics. Name of the book. It's a great book. And if you want an autographed copy, how do you get one?
-
-[02:43:22] Jack Anderson:  
-Just call my office during the Eastern office hours.
-
-[02:43:26] Art Bell:  
-I'm sure cherishing my copy, I appreciate the personal note you wrote, Jack.
-
-[02:43:36] Jack Anderson:  
-Well, I appreciate spending this time with you.
-
-[02:43:40] Art Bell:  
-Well, Jack, thank you. It's you'll never know how much of an honor it has been for me to have you on the program, for you to consent to come on the program.
-
-[02:43:52] Jack Anderson:  
-Well, any time. Let's do it again sometime.
-
-[02:43:53] Art Bell:  
-Let's, Jack.
-
-[02:43:55] Jack Anderson:  
+[01:47:29] Art Bell:  
 Okay.
 
-[02:43:55] Art Bell:  
+[01:47:29] Jack Anderson:  
+Who are you for? Are you willing to say?
+
+[01:47:32] Art Bell:  
+Yeah, yeah. I'm. I. I'll tell you about two years ago or three years ago, Jack, I've been a Republican all my life, registered Republican up and up until two or three years ago, and I got so damn angry at the way politics was going at the end of the Bush administration, the beginning of the Clinton administration, I decided to leave the party, which I did, and I became a Libertarian, because I stopped seeing any difference in the way they govern. I looked at the two parties, and they talked a big difference, but they didn't govern a big difference. Toward the end of the Bush administration, beginning of Clinton, I just gave up.
+
+[01:48:11] Jack Anderson:  
+Well, you're right, but there is a difference. There's a difference in personality, if not in the method, in their approach.
+
+[01:48:23] Art Bell:  
+Well, I look—
+
+[01:48:24] Jack Anderson:  
+Bush was a reasonably honorable man.
+
+[01:48:26] Art Bell:  
+Yes, he was.
+
+[01:48:28] Jack Anderson:  
+Bill Clinton is not. I hate to say this about a U.S. president, but he's not.
+
+[01:48:34] Art Bell:  
+But the thing about him is, he's had this really booming economy, and I hate to say it, Jack, but I bet you agree that's what most Americans care about today. They look at their pocketbook, and that's how they vote.
+
+[01:48:47] Jack Anderson:  
+That that is true, but I would also say that the same ones who answer the polls that they think he's doing a good job do not like him. The same ones answer other questions in the polls that say they don't trust him.
+
+[01:49:05] Art Bell:  
+Sure.
+
+[01:49:05] Jack Anderson:  
+Don't,
+
+[01:49:06] Art Bell:  
+but they vote for him.
+
+[01:49:07] Jack Anderson:  
+But they vote for him because they're turned off on politics. This the danger. They are turned off, and because they're turned off, they don't turn out. And because they don't turn out, the political leaders cannot count on them to vote on election day, and so they go to the special interests where they're supported, and that further alienates the people, and it's a vicious circle. It's getting worse and worse, and we're in trouble. We're in serious trouble, and we ought to try. I hope you'll use your influence in this coming election year to try to get the American people to accept their responsibility as the owners of the government. The government belongs to we, the people, and we're going to lose it.
+
+[01:50:07] Art Bell:  
+I’ll lay it to you straight, the way I feel. If it turns out to be a Bush-Gore race, I'm opting out. I can't vote for either one of those men, Jack.
+
+[01:50:17] Jack Anderson:  
+Well, there's not a lot of, there's not a lot of difference between—
+
+[01:50:20] Art Bell:  
+Was—yeah, that's what I mean.
+
+[01:50:22] Jack Anderson:  
+Gore, Gore at least is not as bad as Clinton. But in either case, you're right. They're the they have government solutions and everything. Hillary Rodham Clinton says it takes a village. Let's take a good look at Hillary's village. It's not a village at all, but a but a granite and sandstone compound populated with government bureaucrats. By village she means government, and both Gore and Bush are usually talking about government when they talk about solutions. Yep. In the name of in the name of social equality, they seek to level and control the masses. They don't see themselves as being controlled, of course, but as doing the controlling. They've lowered standards. They've shoved back achievers. They've de-emphasized excellence. This I told you earlier that the real tyrant in Washington is the government octopus, the bureaucracy?
+
+[01:51:40] Art Bell:  
+Remember when President Bush said, "Read my lips: no new taxes." Right?
+
+[01:51:44] Jack Anderson:  
+Yeah.
+
+[01:51:44] Art Bell:  
+That did it for me, like a lot of other Americans. It was downhill from that point on with me and George Bush.
+
+[01:51:50] Jack Anderson:  
+Would you go for McCain?
+
+[01:51:52] Art Bell:  
+Yeah.
+
+[01:51:53] Jack Anderson:  
+Bless you.
+
+[01:51:54] Art Bell:  
+Yeah, sure I would.
+
+[01:51:55] Jack Anderson:  
+Yeah, McCain.
+
+[01:51:56] Art Bell:  
+You know, they say
+
+[01:51:57] Jack Anderson:  
+McCain's a real guy.
+
+[01:51:58] Art Bell:  
+You know, the rap on McCain is he's got a temper. To which I've always said, "Who the hell cares?" I could, I'd like a president with a little bit of temper.
+
+[01:52:06] Jack Anderson:  
+He ought to have a temper. There are a lot of things to get angry about. I got a temper. There are a lot of things to get angry about here in Washington.
+
+[01:52:14] Art Bell:  
+Yeah, what's the matter with a president with a temper?
+
+[01:52:23] Jack Anderson:  
+Nothing at all.
+
+[01:52:25] Art Bell:  
+Yeah, nothing at all. That's right. I mean, there's plenty of things worth being angry about if he's got an honest temper. So the hell what? And that's the big rap. They're saying he can't be president. He's got a temper.
+
+[01:52:34] Jack Anderson:  
+Well, they're trying to make it appear that during his time in prison that he that
+
+[01:52:42] Art Bell:  
+as a prisoner of war.
+
+[01:52:43] Jack Anderson:  
+As a prisoner of war, that he was somehow mentally damaged. He was mentally toughened. He wasn't mentally damaged. This guy survived that.
+
+[01:52:54] Art Bell:  
+That's right.
+
+[01:52:54] Jack Anderson:  
+Ordeal. He came out stronger. He came out better, and he came out more compassionate.
+
+[01:53:03] Art Bell:  
+Yeah, but we live in a we live in a day and age where you can't have any extreme in America. You know, it's like the Chinese thing, but the nail that sticks out is the one that gets pounded down, and they're pounding on him. You know.
+
+[01:53:15] Jack Anderson:  
+Yeah, true. Well, what do you think of Bradley?
+
+[01:53:20] Art Bell:  
+More than Gore, and less than McCain.
+
+[01:53:22] Jack Anderson:  
+Yeah, yeah, that's where I would put him. He's a he's a good guy personally, but he still believes in government solutions, and I don't know whether you know this or not, but I am chairman of the old Grace Commission. You know, J. Peter Grace.
+
+[01:53:42] Art Bell:  
+Oh, I know about the Grace Commission. Yes. Oh yeah,
+
+[01:53:44] Jack Anderson:  
+J. Peter Grace.
+
+[01:53:45] Art Bell:  
+And the Great Grace ignored report.
+
+[01:53:49] Jack Anderson:  
+But let me tell you something. We have saved five billion nine hundred million dollars.
+
+[01:53:59] Art Bell:  
+And could have saved a lot more too.
+
+[01:54:01] Jack Anderson:  
+Oh yeah, I'll tell you how we did it. How we saved as much as we did. Peter came to me and said, "You're here in Washington. You understand Washington. Will you help me?" And I agreed to. And he made me co-chair, but it was his baby, so I stayed in the background. Except now he died on me, so I'm the only chairman left. But what we did, I said, Peter, how much can we can the president save by signing simply with his signature? Right. He said, I don't know, but we'll find out. And we he prepared a whole list of things that Ronald Reagan could save by signing his name. We called on Ronald Reagan. We said, Were you serious when you formed this commission to find waste in government? Absolutely, he said. Well, here is a list of savings that you can make just by signing your name. He hemmed and hawed a little bit. He said, "Well, I'm going to have to look, study them a little." He said, "Study them and then sign." Well, he signed. Art, he signed 73 percent of all the papers that we asked him to sign, and that was our biggest savings. We can't get we get we get about 10 percent out of Congress, but we got 73 percent out of Ronald Reagan, and he saved the American taxpayers a bundle.
+
+[01:55:46] Art Bell:  
+They still ignored, though, a lot of that report.
+
+[01:55:49] Jack Anderson:  
+Oh yeah, the worst way to accomplish anything is to let the federal government do it.
+
+[01:55:57] Art Bell:  
+Did you during your career, and I haven't even realized how you got started, Jack? Did you? I just saw the HBO movie on Walter Winchell. You know, people people have accused you of dirt dishing all your life, and I was wondering if your career at any point ran parallel with, or did you know Walter at all?
+
+[01:56:18] Jack Anderson:  
+Yeah, I, I knew Walter. What happened is that he and Drew worked together quite often, and that put me when I worked for Drew Pearson.
+
+[01:56:29] Art Bell:  
+Right.
+
+[01:56:30] Jack Anderson:  
+Before I took over the column, that put me in touch with Walter. I rode around in a taxi with him in New York once. I visited with him in Washington and in New York on some occasions. He wasn't a reporter. He really wasn't a reporter, right?
+
+[01:56:50] Art Bell:  
+No, but he was manic about what he did.
+
+[01:56:52] Jack Anderson:  
+Yeah, he he. He didn't report. He got information from tipsters.
+
+[01:57:00] Art Bell:  
+Yeah.
+
+[01:57:00] Jack Anderson:  
+And he would discipline the tipsters if they gave him bad information. He would punish them, and so that was his idea of newspaper reporting.
+
+[01:57:10] Art Bell:  
+But it sold
+
+[01:57:11] Jack Anderson:  
+newspaper reporting.
+
+[01:57:12] Art Bell:  
+Yeah, but it sold.
+
+[01:57:14] Jack Anderson:  
+Oh yeah, it sold, but Drew, look, Drew, Drew would alter my story. I shouldn't tell you this, but I'm going to. Drew would alter my stories sometimes to make them come out more liberal, because he wanted he wanted the stories to conform with his belief. And he'd alter the facts. And I had battle after battle with Drew over that.
+
+[01:57:46] Art Bell:  
+And it was all political slant.
+
+[01:57:48] Jack Anderson:  
+He would put a political slant in, but he believed in his political slant. Other than other than putting his political slant in, he was a reporter. He dug deeply. He taught me how to find my way around the back rooms of Washington, and I owe him for that. But when Drew died, I called the shots as I saw them. I did not lean. I got in trouble with both sides.
+
+[01:58:19] Art Bell:  
+Well, really, though you did lean. How could you help but lean? You have you've just talked to me. You have strong political beliefs. How can they not affect what you write?
+
+[01:58:30] Jack Anderson:  
+Well, they do. Except my strong political beliefs are in the middle. I am neither the Republicans. Well, let me put it this way: George Bernard Shaw was once regarded as the most brilliant man in England, and a showgirl named Ellen Terry was considered the most beautiful woman. She wrote a letter to George Bernard Shaw proposing marriage, saying, "With my looks and your brains, what marvelous children we would have." He wrote back, turned her down, saying, "What if they have my looks and your brains?" That's the position I find myself in here in Washington. Art, the Republicans think I'm a Democrat. The Democrats think I'm a Republican. I'm in trouble with everybody.
+
+[01:59:23] Art Bell:  
+Well, you don't really think the Clinton administration, if they were to comment on you right now, would think you're in the middle, do you?
+
+[01:59:29] Jack Anderson:  
+Oh no, they think I'm an arch-Republican.
+
+[01:59:33] Art Bell:  
+Yep,
+
+[01:59:33] Jack Anderson:  
+and the Republican leadership on Capitol Hill — they think I'm a Democrat.
+
+[01:59:41] Art Bell:  
+I'm sure that's true. Hold it right there, Jack. Jack Anderson is my guest, and we'll be back right after the news and whatever follows that. I'm Art Bell.
+
+[02:01:37] Art Bell:  
+And we're about to open the phone lines for Jack Anderson, an absolute American legend. Good morning. Stay right where you are. There is more to come. Okay. Once again, here is Jack Anderson. You holding up, all right, Jack?
+
+[02:01:56] Jack Anderson:  
+Yeah, sure. I'm enjoying this. I probably, I'll probably sleep the next two days. This is great.
+
+[02:02:06] Art Bell:  
+Before we leave, Winchell. Winchell got into like a blood feud with Hearst.
+
+[02:02:10] Jack Anderson:  
+Yeah.
+
+[02:02:11] Art Bell:  
+And I wonder if you have any comments on that. It essentially, Hearst then sort of went broke, and it was.
+
+[02:02:21] Jack Anderson:  
+I don't know much about it, Art, except listening to Winchell, and Winchell had such a massive ego that it. I was struck by his concepts were not realistic. He didn't talk reality. He talked Winchell-ality.
+
+[02:02:49] Art Bell:  
+Winchell-ality. Well, he did take off after the Nazis early.
+
+[02:02:54] Jack Anderson:  
+He did that, and Drew joined him. They worked together on that project. They actually worked together to help build up J. Edgar Hoover during those days. They Drew finally turned against Hoover, not openly so much as I did, but after Drew died, and Winchell stuck by Hoover to the end. He praised Hoover to the end. But during the Nazi during World War II, and the two of them joined in promoting Hoover and building him up and supporting him, and they were right in doing it. I agreed with what they did.
+
+[02:03:40] Art Bell:  
+Okay. How did this begin for you? I should have really asked that, you know, way back at the beginning of the interview. I mean, how did you get to be doing what you did?
+
+[02:03:49] Jack Anderson:  
+Oh, I got started when I was 12 years old writing for... I grew up in Utah. And the Deseret News, which is a Salt Lake City paper, started a Boy Scout page. I became the editor of it at age 12. Then I went to work during the summer for a weekly newspaper south of Salt Lake City in a place called Murray, Utah. I wrote for the Murray Eagle. I was 12 years old. I had learned through the Boy Scouts at the Deseret News how to write a story, and I pedaled around on my bicycle, covering police and fire and other events in Murray, Utah. And one day, near on the road, Far Down Avenue was called the road I lived on. A narrow bridge, and a buddy of mine riding his bicycle hit the bridge at the same time that an automobile did. There wasn't room for both of them. He was knocked over into the creek, badly injured, and I wrote an indignant, scalding piece denouncing this bridge. And I got a letter from the county commissioner saying, "Dear Mr. Anderson, I was 12 years old. That impressed me." And he said in the letter, "Thank you for calling to our attention this hazardous bridge. We will take care of it immediately." They came and they enlarged the bridge, and I decided this is the work for me.
+
+[02:05:28] Art Bell:  
+All right, that's under. I began about twelve two with radio, very early. I knew exactly what I wanted to do, and you obviously did as well.
+
+[02:05:38] Jack Anderson:  
+What kind of radio did you do?
+
+[02:05:41] Art Bell:  
+You know, if you start out talking, it's really funny that you should bring that up because what started me in radio is something you took a shot at one time.
+
+[02:05:50] Jack Anderson:  
+Uh huh.
+
+[02:05:51] Art Bell:  
+Yeah, that's right. At twelve, I became a ham operator.
+
+[02:05:54] Jack Anderson:  
+I took a shot at a ham operator.
+
+[02:05:56] Art Bell:  
+No, you took a shot at ham radio generally.
+
+[02:05:59] Jack Anderson:  
+Ah.
+
+[02:05:59] Art Bell:  
+Long time ago, you said that the hams were hogging the airwaves, had too much airspace, and that the CBers ought to get some of it. Do you remember that?
+
+[02:06:10] Jack Anderson:  
+I don't, and the reason I don't is that I have reporters. And the reporters would have done that if I had done the story. I would remember it. I don't remember that story. One of my reporters did it, but I take I accept responsibility for it. Go ahead.
+
+[02:06:27] Art Bell:  
+That was, as a matter of fact, that was in 1977.
+
+[02:06:30] Jack Anderson:  
+So you started as a ham.
+
+[02:06:32] Art Bell:  
+Yeah, and then I started hanging around broadcast stations, waiting for somebody to get sick, and they did.
+
+[02:06:39] Jack Anderson:  
+How did you get your own network? You are big stuff across the country.
+
+[02:06:44] Art Bell:  
+Yeah. Well, that happened. I don't know how that happened. I mean, one guy who didn't know much about radio came along, said, "I really like a show. Let's syndicate it." Okay, that limped along for a year or two, and then somebody who really knew what they were doing bought it, and the rest is history. You know, it just sort of blossomed. I have no idea how it happened. It just-it was a natural thing, probably the same way it was for you.
+
+[02:07:08] Jack Anderson:  
+Well, let me say that I have enjoyed getting acquainted with you. I have a feeling that you and I share a lot of feelings, and I'm glad that there's somebody out there who agrees with me. There's a lot of people that agree with you.
+
+[02:07:29] Art Bell:  
+A lot of people. I want to take a few calls and let a few people ask you questions.
+
+[02:07:33] Jack Anderson:  
+Oh, please.
+
+[02:07:35] Art Bell:  
+All right, good. Let's do it. East of the Rockies, you're on the air with Jack Anderson. Howdy.
+
+[02:07:39] Caller 4:  
+Bless your heart.
+
+[02:07:40] Art Bell:  
+Where were you calling from, hon?
+
+[02:07:42] Caller 4:  
+Nebraska.
+
+[02:07:43] Art Bell:  
+Nebraska. Okay.
+
+[02:07:44] Caller 4:  
+Jack, you don't know how many people agree with you.
+
+[02:07:47] Jack Anderson:  
+Oh, bless your heart.
+
+[02:07:49] Caller 4:  
+And we have not forgotten you.
+
+[02:07:50] Jack Anderson:  
+Oh, how nice of you.
+
+[02:07:53] Caller 4:  
+And, Jack, if I may call you that.
+
+[02:07:56] Jack Anderson:  
+I wish you would.
+
+[02:08:00] Caller 4:  
+Okay. Was the sitcom All's Fair? All's Fair, I believe. That's what it was with Richard Crenna and the red-haired person. What was Jet? What? I heard rumors that that was about you.
+
+[02:08:21] Art Bell:  
+All's Fair.
+
+[02:08:22] Caller 4:  
+Yeah.
+
+[02:08:22] Art Bell:  
+A comedy that ran on one of the networks.
+
+[02:08:24] Caller 4:  
+Oh, Bernadette Peters and Richard Crenna.
+
+[02:08:27] Art Bell:  
+And that was based on Jack Anderson's life, right?
+
+[02:08:30] Caller 4:  
+And Jack, I remember you doing a cameo here and there.
+
+[02:08:37] Jack Anderson:  
+I tell you, I don't think that it was. I've had all kinds of Hollywood people wanting to build a TV show around our operation. We had a unique operation. I'll tell you that. The best way to understand our operation would be to you've seen the movie, the TV show, M\*A\*S\*H.
+
+[02:09:05] Art Bell:  
+Oh yes, sure.
+
+[02:09:06] Jack Anderson:  
+TV series. We were sort of a Washington M\*A\*S\*H, an irreverent group of reporters who.
+
+[02:09:15] Caller 4:  
+Why I'm asking because that sitcom was very, very blunt.
+
+[02:09:19] Art Bell:  
+Yeah. Well, all right. If there is a movie done on your life, inevitably, you know, just like Winchell, they'll do one on your life. They may. Would you? Can you imagine what kind of movie that would be?
+
+[02:09:34] Jack Anderson:  
+Well, it depends on who does it. We had a great operation.
+
+[02:09:43] Art Bell:  
+Who would you like to have play you if there was a movie?
+
+[02:09:46] Jack Anderson:  
+I hadn't really thought about it. Somebody handsome.
+
+[02:09:52] Art Bell:  
+Your picture's in the book, so
+
+[02:09:54] Jack Anderson:  
+I don't want. Yeah, I want. I don't want think that I'm as ugly as I am. I've gotten the Alfred Hitchcock profile. I would like to be remembered as a little more slim and a little more handsome than I am today. And I'm going to insist upon a lead character that
+
+[02:10:27] Art Bell:  
+Portrays that.
+
+[02:10:28] Jack Anderson:  
+Portrays that.
+
+[02:10:30] Art Bell:  
+Well, that's why I'm on radio, Jack. I'm not so handsome either. So you know, it's a theater of the mind here on radio for the most part.
+
+[02:10:38] Jack Anderson:  
+I think you're going to get a movie about you before I get one about me.
+
+[02:10:43] Art Bell:  
+Oh, I don't think so. West of the Rockies, you're on the air with Jack Anderson. Hello there, where are you, please?
+
+[02:10:47] Caller 5 (Lone Gunman):  
+Hi, Art. This is the Lone Gunman from your affiliate in Boise News Radio, 630 KIDO. How you doing?
+
+[02:10:54] Art Bell:  
+Boise, Idaho. Yes, sir.
+
+[02:10:55] Jack Anderson:  
+Boise, Idaho. I grew up in Salt Lake City, so I you're from my end of the country.
+
+[02:11:04] Art Bell:  
+Are you a Mormon, Jack?
+
+[02:11:06] Jack Anderson:  
+Yeah, I am.
+
+[02:11:07] Art Bell:  
+Okay.
+
+[02:11:08] Caller 5 (Lone Gunman):  
+Well, I'm not. So, anyways, Jack, I saw a report on Dateline NBC tonight that I never thought I would see on NBC. We all remember the bombing of the Sudanese supposed chemical weapons plant in the wake of the Monica scandal. I don't know a lot about it, but I remember it well. Dateline, I guess they launched an investigation into this, and what they found was basically the only evidence that the United States had against the Sudan factory was a soil sample, which was taken about eight months ago outside the plant, and this was when the plant was under different ownership, and they basically bombed the embassy on the strength of that, and the allegation that Dateline was making was really, you know, that Clinton did this.
+
+[02:12:02] Art Bell:  
+I'll tell you what. Let's just ask Jack straight on, Jack. What he's really asking is, would an American president, this one perhaps, in order to mask domestic difficulties, send our U.S. military to do something that would grab the news. That's the bottom line here.
+
+[02:12:20] Jack Anderson:  
+That's the bottom line, and the answer is Bill Clinton would do it, has done it, and will do it again.
+
+[02:12:30] Art Bell:  
+Is that blunt enough for you, sir?
+
+[02:12:32] Caller 5 (Lone Gunman):  
+It is, and you know, I cross sort of cross-referenced it in my mind with. Well, you did a repeat show the other night with the guest. I can't remember what his name, but he was talking about Clinton's changing his stance on the nuclear policy, where we would absorb a strike before retaliating.
+
+[02:12:48] Art Bell:  
+That's right.
+
+[02:12:49] Caller 5 (Lone Gunman):  
+Well, right. I can't imagine that we would prefer to take a nuclear attack before we retaliate it, but we would attack a small chemical plant in Sudan, and also they've never made any reparations for this. And Clinton was more than happy to make reparations to the Chinese embassy in Yugoslavia that we bombed. So it kind of shows you where the man's ties are.
+
+[02:13:14] Jack Anderson:  
+Well, I've never known a more political person
+
+[02:13:18] Art Bell:  
+Than Bill Clinton.
+
+[02:13:19] Jack Anderson:  
+Than Bill Clinton.
+
+[02:13:19] Art Bell:  
+You've got it. You've got it though. When you stand back, I do. I look at the way he operates, and I have some twisted admiration for the way he's able to manipulate public opinion. He is an absolute master at it. It cannot be denied. Whatever else you think of him, he can get in front of the camera, and he can just he can mesmerize people.
+
+[02:13:45] Jack Anderson:  
+Oh yeah, telling him. And on a personal level, he is
+
+[02:13:51] Art Bell:  
+Probably okay.
+
+[02:13:52] Jack Anderson:  
+Oh, he is a very likable guy. I live on the congressional golf course, Art, and my grandkids hit the ground running. They're on a perpetual Easter egg hunt for golf balls, and they sell them back to the golfers for 50 cents. One day, not terribly long ago, Bill Clinton was golfing. My grandkids recognized him and waved to him. He came over. He is gregarious.
+
+[02:14:27] Art Bell:  
+Absolutely.
+
+[02:14:27] Jack Anderson:  
+Came over. He visited with my grandkids.
+
+[02:14:30] Art Bell:  
+Absolutely.
+
+[02:14:30] Jack Anderson:  
+My 12-year-old Chris gave him a golf ball and said, "Mr. President, would you accept this?" He didn't charge him 50 cents. He figured this is the president. I'm not going to charge him 50 cents. And so Clinton took the golf ball and said, "Yes, I'll take it. If you'll accept these from me," and he gave him two back. Typical Democrat, I should add. But he gave him two golf balls. This is also Clinton. Yeah. This is. I have talked to Republicans who were who hated the very sight of Bill Clinton, who have gone to the White House and met him, and been completely charmed. He's a charmer.
+
+[02:15:22] Art Bell:  
+Well, do you really think that in America today we could elect a president who was bluntly honest, told the truth? Would such a person be electable, or is lying a prerequisite to becoming president of the United States?
+
+[02:15:44] Jack Anderson:  
+I hope, Art. I hope that that we could elect somebody who told the truth, and that it would be so refreshing that he would be reelected, and everybody after that would decide that they had to tell the truth, but I'm not as confident as I'd like to be.
+
+[02:16:05] Art Bell:  
+Yeah, I'm not either. I'm not.
+
+[02:16:07] Jack Anderson:  
+We have developed in this country a politically elite, and this is in this classless society of ours, we have a political elite high in their ivory towers that have set new political standards that threaten to change the character of our country. They have defined what is politically correct, even though it may not be factually correct, even though it may not be morally correct. They have given new meanings to old words. They place new standards in old packages.
+
+[02:16:47] Art Bell:  
+Well, Jack, if you were thirty years old today, what would you be doing?
+
+[02:16:53] Jack Anderson:  
+Boy, that's. I would like to think I would do again what I did when I was thirty years old, but I'm not too sure I could get away with it.
+
+[02:17:06] Art Bell:  
+And live through it?
+
+[02:17:08] Jack Anderson:  
+I'm not too sure I could survive it. But I would like to believe that I would do it all over again, and that the Constitution would keep me alive. I do not regret. Oh, of course you. There are some things you regret. I made some mistakes. I regret every mistake I ever made. I regret every. You sometimes harm the wrong people. You know, politicians, in particular, have big egos, and when you rip into them, it hurts them. I can tell you that Bill Clinton suffers inwardly. I talk to people who are close to him. He suffers from these attacks on him. Hillary suffers from these attacks. All politicians suffer. It's a cruel thing that I do, and I tell my reporters, if you enjoy this too much, I'm not too sure I'm going to like you. Political office is a public- and our job is to report on political abuse, and that's what we got to do. But be sure you're right, because if you're wrong, some of these people would rather lose an arm and a leg than their.
+
+[02:18:32] Art Bell:  
+Maybe your arm and your leg.
+
+[02:18:34] Jack Anderson:  
+Yeah,
+
+[02:18:35] Art Bell:  
+I've pondered a lot of times, Jack, that I have far too much power. I have far too much power. Yeah, I'm not elected to a damn thing. I'm nothing but a talk show host.
+
+[02:18:47] Jack Anderson:  
+Yeah, you and I, yeah, we, you and I need to commiserate on this because this is what I feel too.
+
+[02:18:54] Art Bell:  
+And the media in general, I mean, boy, I'll tell you, when Dan Rather or Brokaw or whatever, When they speak, it's like the word.
+
+[02:19:05] Jack Anderson:  
+Yeah, but they don't have the editorial flexibility that you do and that I do.
+
+[02:19:15] Art Bell:  
+That's absolutely correct.
+
+[02:19:16] Jack Anderson:  
+They don't they are not as effective as we are because they can tell it like it is. They have to tell it like CBS and NBC tell the truth.
+
+[02:19:25] Art Bell:  
+That's absolutely right. All right, listen. Let's do one more segment. Okay, hold on. Stay right where you are, and we'll be right back. All right. All right. We'll talk a little bit about responsibility. Jack Anderson is my guest. Have you ever heard him before? Well, tonight's your chance if you haven't.
+
+[02:21:17] Art Bell:  
+Good morning, everybody. Jack Anderson is my guest, and in a moment he'll be back. And I've got two pretty big questions, as one of those CNN shows says they always have big questions coming up. Isn't that pretty sax? I love that. All right, back to Jack Anderson. Let's stay with the " If Only I Was Thirty Again" thing for just a second. Jack, recently in our history, and now the reason for a lot of domestic terrorism are two things that people consider, many people consider to be atrocities, and they wave the flag when they commit some terrible act like blowing up a building or something.
+
+[02:22:14] Jack Anderson:  
+Yeah.
+
+[02:22:15] Art Bell:  
+Waco and Ruby Ridge.
+
+[02:22:17] Jack Anderson:  
+Yeah.
+
+[02:22:17] Art Bell:  
+Now, had you been 30 when these things occurred, what do you think you'd have done? Would you have gone after the attorney general? Would you have gone after the FBI? Would you have? What would you have done?
+
+[02:22:30] Jack Anderson:  
+We can't have insurrection. You have to have law and order. But I am concerned about the abuse by government. We've got to. We are the sovereigns. The American people are the sovereigns, and we've got to make the government conform to our will. But we have to have order; that comes first. The first duty of government is to protect the citizens. They're not doing it well enough. I can't condone these militant groups. I really can't.
+
+[02:23:10] Art Bell:  
+So you think that what was done at Waco ultimately?
+
+[02:23:15] Jack Anderson:  
+Oh, I think they handled it. Don't misunderstand me. I'm saying that when groups resist, as they're all throughout the country, certain groups, like the one at Waco, like the one at Ruby Ridge, that are divorcing themselves from the government, declaring that they no longer are part of it, no longer going to take orders from it. I don't think our government has deteriorated that badly. I don't think we've reached that point. I think that that time could come, and when it comes, we'll have Revolutionary War II.
+
+[02:24:03] Art Bell:  
+Maybe they're just aberrations, and as you point out, they certainly weren't handled correctly.
+
+[02:24:10] Jack Anderson:  
+They were not handled correctly. They were aberrations. The great danger, as I keep saying, is the bureaucracy. The bureaucracy has become so inefficient that it's bogged down. It cannot perform. It spends too much of our money. Do you realize, and I'm sure you do, that half of your money, half of your earnings, now go to the government in some form or other.
+
+[02:24:46] Art Bell:  
+I well know, yes.
+
+[02:24:47] Jack Anderson:  
+That we fought the Revolutionary War over a one percent tax. Now it's fifty percent, and we are taking it. We're accepting it. I find it incredible that we.
+
+[02:25:05] Art Bell:  
+Well, it's a trade-off. It's comfort. People are trading their comfort for it.
+
+[02:25:11] Jack Anderson:  
+Yeah.
+
+[02:25:11] Art Bell:  
+That's what they're doing.
+
+[02:25:13] Jack Anderson:  
+You were asking about the millennium.
+
+[02:25:18] Art Bell:  
+Yeah. I mean, we're two days away. Yeah.
+
+[02:25:22] Jack Anderson:  
+What I do? You feel that this is going to bring significant change?
+
+[02:25:32] Art Bell:  
+I've wavered back and forth on what I think. With regard to Y2K, even with some of the stories I'm getting now about Great Britain, which I told you about earlier. Yeah, I still think it's going to be more of a people problem than it's going to be a machine problem.
+
+[02:25:51] Jack Anderson:  
+I think you're right. And are you prepared?
+
+[02:25:54] Art Bell:  
+Oh yes.
+
+[02:25:55] Jack Anderson:  
+Yeah, same here. I got 72 hours though. That's all the preparation I thought I needed.
+
+[02:26:00] Art Bell:  
+Is that all? The trip to the grocery store.
+
+[02:26:03] Jack Anderson:  
+I got water. I got groceries. I got medicine. I'm ready for 72-hour disruption. I don't expect any more than that here. I would expect more than that in some countries in Africa.
+
+[02:26:18] Art Bell:  
+Now, now, if there was to be a terrorist action, Jack, bluntly, it probably would occur either in New York or Washington. They'd be prime candidates, I would think.
+
+[02:26:28] Jack Anderson:  
+Yeah, they're on guard for it, and they expect something like this might happen. We've been lucky so far. I'll tell you what I think is going to happen in the new millennium. I think that we're going to get closer with our neighbors in outer space.
+
+[02:26:54] Art Bell:  
+You just threw in a big one for me there.
+
+[02:26:56] Jack Anderson:  
+Oh, do you agree?
+
+[02:26:57] Art Bell:  
+Our neighbors in outer space. You want to clarify that?
+
+[02:27:01] Jack Anderson:  
+Well, let me. I doubt that you would agree with me on this, but let me try you out.
+
+[02:27:10] Art Bell:  
+Okay.
+
+[02:27:12] Jack Anderson:  
+I have seen some scripture. It's not sanctified scripture. It's scripture by ancient prophets that's been found in the past thirty, forty years in the Holy Land. Enoch is one of them. Some other prophets, and I put together bits and pieces from their writings, and it begins to make sense. They believed that populated planets, without number, are linked in a vast celestial society, complete with interplanetary communications, transportation, and operations. But the reason that we here on Earth feel so alone, as we do on this little pinprick of the Earth, this pinprick of greenery.
+
+[02:28:10] Art Bell:  
+It's what we are.
+
+[02:28:12] Jack Anderson:  
+Is that we've been isolated. We've been shut off from the interplanetary system.
+
+[02:28:17] Art Bell:  
+We are even spacewise isolated. If you look at the Earth and its position with reference to the galaxy, we're in the suburbs here.
+
+[02:28:24] Jack Anderson:  
+Yeah, we've been left alone to twist. The Earth has been left alone to twist on its axis. What these ancients believed was that we are under quarantine. That we are being isolated from the populated planets.
+
+[02:28:44] Art Bell:  
+Perhaps with good cause.
+
+[02:28:46] Jack Anderson:  
+Well, they believe. Did you know about this?
+
+[02:28:52] Art Bell:  
+Yes, Jack. And I say again, perhaps with good cause. In other words, we've not yet really earned a right to join such an organization.
+
+[02:28:59] Jack Anderson:  
+Well, they believed that dormant physical forces are activated by an all-powerful spiritual force. This latent force, they believed, was the key to the universe. That the intelligent beings, well, let me. They believe that active planets are quite different from one another. Each has its own unique plant and animal life. Yet, they believe that intelligent beings who inhabit these far-flung worlds are celestial cousins. The ones that that they have the same basic human characteristics. Though some civilizations are more advanced than others, and they believe that that the dormant physical forces are activated, as I said, by a spiritual force, and that it's with this spiritual force that they create through spiritual control. They allies from different planets form joint ventures in interplanetary construction. They are the planet makers. Believe that you have to keep the spiritual force pure. That wickedness and violence are contaminants.
+
+[02:30:22] Art Bell:  
+Well, then we are at present contaminants.
+
+[02:30:26] Jack Anderson:  
+Yeah, they that's why we're under quarantine. This isn't my idea. I am fascinated by it. I got it from these ancient scriptures. And you may not believe in ancient scriptures.
+
+[02:30:43] Art Bell:  
+Oh, I do.
+
+[02:30:44] Jack Anderson:  
+But it makes some sense.
+
+[02:30:46] Art Bell:  
+It makes a whole lot of sense, Jack. What doesn't make sense? You know, the old Occam's razor thing. The most likely scenario is probably the right one. And when you look up in the night sky, all those pinpricks of light-they're all suns, and they-they have planets going around them. We now know, and so there's life out there. And I wouldn't think that we've yet earned our way into the club. I have Michio, Doctor Michio Kaku, one of the best theoretical physicists in our nation, on the air, and he says if we make it past the discovery of element 92 without destroying ourselves, then we will progress.
+
+[02:31:32] Jack Anderson:  
+Well, I add to that the what these ancient scriptures say: the wickedness and violence are spiritual pollutions can foul the delicate mechanisms that cause the universe to run so precisely as it does, and this may be the reason that the earth has been isolated.
+
+[02:31:56] Art Bell:  
+Do you think, Jack, that we are moving toward a more spiritual understanding and an eventual union, or do you think, at present anyway, we're going the other way?
+
+[02:32:07] Jack Anderson:  
+I think that we have gone about as far as we're probably going to go because I have a sense that we're swinging back. But we have been going the other way, but I have a sense that we are swinging back. That moral pollution on Earth. The ancients believed that moral pollution could generate earthquakes, tidal waves.
+
+[02:32:31] Art Bell:  
+That's right,
+
+[02:32:32] Jack Anderson:  
+And other disasters. That this spiritual contamination could cause, when the spiritual controls go berserk, that you're going to have catastrophes. There have been more earthquakes. Maybe it's just that we're measuring them better.
+
+[02:32:54] Art Bell:  
+No,
+
+[02:32:55] Jack Anderson:  
+We've certainly recorded more earthquakes.
+
+[02:32:57] Art Bell:  
+Yes, Jack, we have recorded more six plus earthquakes. I could go on and on. You know, the ice at the Arctic is melting. About forty percent of it gone. The Antarctic ice shelf is breaking off. The planet is definitely the weather is undergoing a change. Europe just got smashed with two storms. The meteorologists can't even begin to explain. There's some pretty Venezuela. There's some pretty bad stuff going on right now.
+
+[02:33:22] Jack Anderson:  
+Well, this is you. You asked about the millennium. I think this is the millennium where all this is going to iron out. We're either going to have to take control of this planet and get rid of the spiritual pollution,
+
+[02:33:41] Art Bell:  
+Or it will lose us,
+
+[02:33:43] Jack Anderson:  
+Or we're going to lose. What do you think about the UFOs?
+
+[02:33:52] Art Bell:  
+Well, Jack, I've seen two of them, and
+
+[02:33:56] Jack Anderson:  
+That you have actually seen them? I've never seen any.
+
+[02:33:59] Art Bell:  
+Directly above my head, Jack. I live out here in the desert, about actually 20 miles from Death Valley, and near Area 51.
+
+[02:34:08] Jack Anderson:  
+Oh, that in that kind of area, you are more likely to see them.
+
+[02:34:13] Art Bell:  
+I had one come right over my head, Jack. So that
+
+[02:34:15] Jack Anderson:  
+How did you know that it was what you believe it was to be? How was this? Just did you get a good look?
+
+[02:34:24] Art Bell:  
+I got a real good look. It was about 150 feet above my head. It was a triangle. It was moving. Prob. It wasn't flying. It was floating, and I could have thrown a rock at the damn thing. It was gigantic, maybe 150 feet from one point of the triangle to the other. My wife was with me. It came over us without sound. I could hear cricket a quarter mile away, as it came over my head, and we stood and watched it for five minutes go across the valley. So,
+
+[02:34:52] Jack Anderson:  
+Well, do you know what I think?
+
+[02:34:53] Art Bell:  
+When you've seen something like that, what do you think? Well, you know.
+
+[02:34:57] Jack Anderson:  
+Well, you have to believe your eyes, and I know your reputation, and I think that I've gotten to know you well enough to believe you completely. And you know what I think is happening. I think that we're under quarantine, and visitors from outer space, out of curiosity, are coming through to see what's going on here. I think they're curiosity seekers. I don't think that they're spying on us. I don't think they're going to do us any damage. I think that they are just curious because we have been shut off from the interplanetary system that the ancient prophets wrote about, believed in.
+
+[02:35:44] Art Bell:  
+Have you ever told anybody else you believe this?
+
+[02:35:47] Jack Anderson:  
+No, I don't think so. I, you brought it up when you brought up the millennium. I just, it's just the time of year that the time in our universe when things are going to happen. I believe.
+
+[02:36:08] Art Bell:  
+Why do I agree with you? East of the Rockies, you're on the air with Jack Anderson and Art Bell. Hi. Hello. Hello. That's you. Yes. Where are you? Where are you calling from?
+
+[02:36:19] Caller 6 (Paul):  
+Art, I'm calling from Oklahoma City.
+
+[02:36:21] Art Bell:  
+Okay.
+
+[02:36:21] Caller 6 (Paul):  
+This is Paul. And I told you one question, but could I ask him a question about the Murrah building and the Murrah building bombing?
+
+[02:36:29] Art Bell:  
+Yes.
+
+[02:36:29] Caller 6 (Paul):  
+I'd like to also ask him something about that.
+
+[02:36:33] Art Bell:  
+Go ahead.
+
+[02:36:33] Caller 6 (Paul):  
+I lived just a few blocks from there where it blew up, and I was wondering what he thought about the investigation on that.
+
+[02:36:43] Jack Anderson:  
+Well, I think that they had some lucky breaks. I wasn't following it closely enough to be an authority on it, but I thought that they had some lucky breaks and that those lucky breaks were correct and that they nailed the correct people.
+
+[02:36:58] Art Bell:  
+Don't you? You think they nailed all the correct people?
+
+[02:37:01] Jack Anderson:  
+No, no. I think that there were many people involved. Not many, a few people involved.
+
+[02:37:07] Art Bell:  
+A few.
+
+[02:37:07] Jack Anderson:  
+And I think that they were.
+
+[02:37:10] Art Bell:  
+And some of them, you think, are still on the loose.
+
+[02:37:12] Jack Anderson:  
+Some of them, I think, are on the loose. And I don't think it was just two of them involved.
+
+[02:37:17] Art Bell:  
+Yeah, I don't either.
+
+[02:37:18] Jack Anderson:  
+I just don't believe it.
+
+[02:37:20] Art Bell:  
+What about the Kennedy assassination? I'm sure.
+
+[02:37:22] Jack Anderson:  
+Well, the Kennedy assassination, I know a lot about. I spent twenty years investigating that. And. And. It's hard to sum up in two minutes, but let me try.
+
+[02:37:35] Art Bell:  
+Okay.
+
+[02:37:39] Jack Anderson:  
+The United States, the CIA, was attempting to kill Fidel Castro, attempting to knock him off.
+
+[02:37:48] Art Bell:  
+Right.
+
+[02:37:49] Jack Anderson:  
+Fidel Castro, on September 7, 1963, called a press conference and said and accused the CIA of doing what it was doing. And he went on to say, " Two can play at this game. If you continue to try to kill Cuban leaders, then American leaders will not be safe." It was his warning. It was ignored by the press in Washington. It appeared below the fold on page seven or something like that because it was considered to be just more mouthings from Fidel Castro, but the CIA regarded this as a direct warning. And when Kennedy was killed, John McCone, Robert Kennedy, had been placed in charge of the CIA by Jack Kennedy. He didn't have a formal title, but he was in charge. Right after his brother was killed, John McCone came directly to Bob Kennedy's home, spent three hours with him. Kennedy's pastor was turned away. I called McCone and said, " What were you doing there?" He said, " Routine CIA business. Do you believe that everybody in the world was talking had only one subject on their mind-the killing of John F. Kennedy-and you can't convince me that the head of the CIA went to see Bob Kennedy to discuss routine business right after that killing. The next day, John McCone, the head of the CIA, went to the White House. Only three people were there: Lyndon Johnson, John McCone, and George Bundy, the National Security Advisor. I was not there. I cannot tell you what was said, but I can tell you what John McCone told others that he said. He told Lyndon Johnson. So he said, and I had sources that got this directly from McCone. He told Lyndon Johnson that the Bay of- the Cuban Missile Crisis had happened just nine months earlier, and we had forced Khrushchev to take his pants down in public. We had humiliated him. He had backed down. He was in great trouble. In fact, he was ousted not long afterward. He was in great trouble in the Kremlin, and McCone warned the president, " If you pin this on Fidel Castro, and it was Fidel Castro using the mafia. If you pin this on Fidel Castro, the Russians, Khrushchev, is reckless. He's impulsive.
+
+[02:41:02] Art Bell:  
+Final straw.
+
+[02:41:04] Jack Anderson:  
+It's final straw. He may push the button, and they could cost. We could. We could have a holocaust that would cost us 40 million lives.
+
+[02:41:14] Art Bell:  
+Wow. Jack, we're coming up in the final hour here. I have one more hour of program, and I always give my guests a choice to stay on or go to sleep.
+
+[02:41:25] Jack Anderson:  
+Oh, I'm having a good time.
+
+[02:41:26] Art Bell:  
+All right, then let's have some more good time because
+
+[02:41:29] Jack Anderson:  
+I don't want to.
+
+[02:41:31] Art Bell:  
+No, no, no.
+
+[02:41:32] Jack Anderson:  
+Take over if you got nothing.
+
+[02:41:34] Art Bell:  
+You stay right where you are. Okay, stay right there.
+
+[02:41:36] Jack Anderson:  
+With me.
+
+[02:41:37] Art Bell:  
+All right, good. Really good. We'll be right back.
+
+[02:42:34] Art Bell:  
+Good morning, everybody. I've got some very sad, breaking news. Very troubling breaking news about George Harrison and his wife. We'll get that on and get right back to Jack Anderson in a moment.
+
+[02:43:01] Art Bell:  
+Well, the bad news is, former Beatle George Harrison and his wife are in the hospital right now, suffering from stab wounds. Apparently, an intruder we believe broke into his house, stabbed him in the chest, stabbed his wife. Both are alive at this point, in stable condition, in the hospital. Again, George Harrison and his wife have been stabbed. Nothing about the crime, no motive, probably isn't one, other than stabbing George Harrison and his wife, John Lennon, and now George Harrison. We'll be right back. We have Jack Anderson here. It's a great honor to have him on the program this morning, and particularly to have him with us this long. He's on the East Coast, by the way, so it's after five in the morning there. Jack, sorry to be laying this news on you. You mentioned something to me during the break about John Lennon. You had helped him get into the country, is that right?
+
+[02:44:05] Jack Anderson:  
+As a matter of fact, actually he came in on his own, but they were going to deport him. Strom Thurmond was leading the battle to deport him because he had been arrested once for possession, possessing marijuana less than an ounce.
+
+[02:44:28] Art Bell:  
+That's right.
+
+[02:44:28] Jack Anderson:  
+Just a little bit of marijuana.
+
+[02:44:30] Art Bell:  
+I know.
+
+[02:44:31] Jack Anderson:  
+And they were going to arrest him, and I intervened. I wrote a story about it. Raised. He wrote me a letter. His wife, actually, the Japanese girl,
+
+[02:44:42] Art Bell:  
+Yoko.
+
+[02:44:42] Jack Anderson:  
+Yeah, wrote me a letter thanking me for preventing them from being thrown out of the country. The reason that Strom Thurmond was wanting to do this was because he regarded the Beatles and John Lennon as subversive.
+
+[02:45:01] Art Bell:  
+Mm-hmm.
+
+[02:45:03] Jack Anderson:  
+Ironically, at the same time in Prague, John Lennon was the hero of the anti-communist movement there. They had Prague. They had what they call the John Lennon Wall. I've been there, and this wall was used by the anti-communists to run Beatles songs, words from the Beatles that they used to inspire them against the communists. Can you imagine the irony here? The same John Lennon, whose Lennon Wall was the inspiration for the anti-communists, was being ousted, or they wanted to oust him. Strom Thurmond wanted to oust him because they considered him to be pro-communist and subversive.
+
+[02:45:58] Art Bell:  
+Now in modern America, for some reason, Jack, maybe it's always been true. I don't know, but fame is a real big two-edged sword, and now in America, you can just be killed because you're famous because somebody wants to make a name for themselves and be remembered as being, I guess, just be remembered, and even if it's for killing somebody without motivation.
+
+[02:46:29] Jack Anderson:  
+It's a shocker. It's yeah, I agree. I feel badly for them. Anderson, I didn't like their song. I didn't like their music much. I think you probably would disagree with me on that because you're younger.
+
+[02:46:49] Art Bell:  
+Yeah, I well listen. I listen to today's music and I can't handle it at all. I just plain can't handle it, and I'm sure you're just a one one tick away from that,
+
+[02:47:00] Jack Anderson:  
+And that would have been the Beatles. I'm a big band. I'm a big band character.
+
+[02:47:04] Art Bell:  
+Uh huh.
+
+[02:47:04] Jack Anderson:  
+I come from World War II and the big bands, and so to me, everything they sang sounds like yeah, yeah, yeah.
+
+[02:47:14] Art Bell:  
+I know. Well, you know, I have a theory about that, Jack, and my theory is that this is the way God planned it. In other words, as you get older, as you get older, you finally get so disgusted with everything that's going on in the world, including the music, that by the time you're you know the age where you're kind of ready to go, you're ready to say, "Take me, Lord, get me out of here."
+
+[02:47:36] Jack Anderson:  
+I'm tired of listening to this stuff.
+
+[02:47:41] Art Bell:  
+Yeah. Now, now going back to the Kennedy assassination, you said that Castro and the mob had Kennedy killed, and that it couldn't be revealed because that would push the Soviet Union over the line.
+
+[02:47:57] Jack Anderson:  
+That is what John McCone, the head of the CIA, told Lyndon Johnson. According, I wasn't at the meeting.
+
+[02:48:06] Art Bell:  
+Is that what we're going to find out after the fifty-year seal? There's a fifty-year seal on all of this stuff. Is that what we're going to find out after fifty years.
+
+[02:48:14] Jack Anderson:  
+I don't think so. I don't think that that's in the record. I think Lyndon Johnson kept it out of the record. The next day, after he was told this that this could lead to World War III, could lead to 40 million American casualties, Lyndon Johnson called J. Edgar Hoover. I did not listen to their conversation. I, but I know both. I knew both men. They lived across the street from each other. They were good friends. They had spent 30 years living across the street from each other, and I know them. I can almost guess what was said. Lyndon Johnson said, " Edgar, I want you to save your country. Hoover would have clicked his heels at the other end of the phone and said, " Yes, sir, Mr. President. What is it you want me to do?" And Lyndon Johnson would have said, " We, if we involved Castro in the Kennedy assassination, it could lead to World War III and could cost us 40 million American lives. I want you to keep that out of the investigation." And Hoover would have agreed, and he did agree. I know that he did keep it out. I know that Lyndon Johnson formed the Warren Commission, but the Warren Commission never did its own investigation. The FBI did the investigation, and I know that Hoover and the FBI knew about Castro and his threat to retaliate against the CIA for trying to kill him. And I know that Hoover kept that out. I know Lyndon Johnson. He would always have an ace up his sleeve. The ace up his sleeve was the sixth man on the Warren Commission, and the sixth man on the Warren Commission was Allen Dulles, the former head of the CIA who had planned the plot to kill Castro, who knew all about it, and the transcripts of the Warren Commission reveal that it was Allen Dulles who told his fellow members, " Oh, these things have always been the work of one man," and I know this too, that when Lyndon Johnson, who approved, who said a number of times, dozens of times, that he concurred with the Warren Commission report, he was interviewed by- remember the fellow that had kind of a bad eye, who was a ABC anchor.
+
+[02:51:24] Art Bell:  
+Yes.
+
+[02:51:28] Jack Anderson:  
+Well, Smith was his name. He told me that he was interviewing Lyndon Johnson, and that among other things, he asked him about the Kennedy assassination. Lyndon Johnson blurted out, " Well, Kennedy tried to kill Castro, but Castro responded and got Kennedy first. Smith almost fell out of his chair.
+
+[02:52:04] Art Bell:  
+I bet.
+
+[02:52:05] Jack Anderson:  
+He told me that he started. He said, "What do you mean by this?" And Lyndon Johnson acted as if he didn't realize he'd said it out loud. He tried to retract it.
+
+[02:52:20] Art Bell:  
+But it was said.
+
+[02:52:21] Jack Anderson:  
+Yeah, but it was said. And I got my information about what happened from some of the mafia dons who were involved in the plot to kill Castro. Let me tell you, one of them was John Johnny Roselli. Johnny Roselli was directly involved in that plot.
+
+[02:52:40] Art Bell:  
+Was he?
+
+[02:52:41] Jack Anderson:  
+Johnny Roselli. Five years to get him to talk to me. When I finally got him to talk to me, he began to trust me. And before he was executed, because he was executed by the mob, he told me all that he knew. When he, I got a call from his, I think his brother-in-law. His brother-in-law called me from Florida and said Johnny is missing. I said that sounds ominous. I'm sorry to hear it, but in effect, I asked him why he's calling me. He says, well, because we believe that he was, he may have been killed for talking to you. His body turned up in a metal barrel, wrapped in chains, and washed up on this cape. I got a call from.
+
+[02:53:48] Art Bell:  
+Have you revealed publicly, Jack, all he told you?
+
+[02:53:52] Jack Anderson:  
+Pretty much. I got a call from two, two Miami detectives. They said, "Can we come see him?" I said, "Sure." Mm-hmm. They did. They told me the same thing. They said we hear from mob mafia sources that Johnny was killed, executed by the mob for talking to you. I don't know whether that's true or not, Art. I know that's what the that that the brother-in-law said. I know that's what the two detectives said. And I don't think if he was killed for talking to me, I don't think he was killed for lying to me. I don't think they would have minded his telling me lies. I think he was killed for telling me the truth. Truth. And he told me that the mafia was involved in Fidel Castro's behest in the killing of John F. Kennedy. Johnny told me that. Others told me that the their testimony wouldn't be accepted in the court of law.
+
+[02:55:06] Art Bell:  
+Let's ask you about. You know, I live just over the hill from Las Vegas.
+
+[02:55:12] Jack Anderson:  
+Yeah.
+
+[02:55:13] Art Bell:  
+Well, the founding father of Las Vegas was Bugsy Siegel.
+
+[02:55:18] Jack Anderson:  
+Oh yeah.
+
+[02:55:19] Art Bell:  
+And I mean, he stopped in Desert and said here, and he built it, and they came, and they're still coming. And now, when you look at Las Vegas, you don't exactly see the mob anymore. What you see is multinational corporations and billion-dollar casinos and all the rest of this sort of thing. Is the mob still there, Jack?
+
+[02:55:42] Jack Anderson:  
+I don't think that they have. Well, they certainly don't have the kind of control that they used to have. I suspect that they are present in the same way. What happened is that some of the younger the children of the mob leaders went to Harvard and other schools, and they learned how to do it the American way, and they're doing it the American way. But they do not openly control anything in Las Vegas today that I know of.
+
+[02:56:18] Art Bell:  
+Uh huh. Well, a lot of people in Las Vegas over the hill will be very happy. Whoever old boat daylits. All right, listen. Back to the phones here. East of the Rockies, you're on the air with Jack Anderson and Art Bell. Good morning.
+
+[02:56:31] Caller 7:  
+Yes.
+
+[02:56:32] Art Bell:  
+Where are you, sir?
+
+[02:56:33] Caller 7:  
+I'm in Cleveland, Ohio.
+
+[02:56:35] Art Bell:  
+All right.
+
+[02:56:36] Caller 7:  
+There's some, I think, genuine muckrakers like Noam Chomsky and Michael Parenti, and some former CIA officers around the magazine CovertAction magazine. Who are these? Are real muckrakers, and I don't think they'd ever be on your program. But they consider Jack Anderson to be an absolute fraud and a kind of a sewer disinformation pipeline for some of the most vicious slanders of the shadow government, the CIA. Whether he's been on one faction or another for his own advantage, or jumping ship from one to another, overall he has represented through out his career, some of the worst slanders of everyone who's been on the military-industrial complex (CIA) shadow government hit list, and just and brainwashing American public for hostilities or attacks against whether it's Castro, whether it's the Soviet Union, Nicaragua, or whatever. And I think one of the most vicious lies was his lie about the Kennedy assassination. The book Unreliable Sources points out that he was working in a kind of a COINTELPRO way for J. Edgar Hoover before he decided to apparently jump ship on a secret mission to interview Jim Garrison about the assassination to find out what he knew. He came back and reported to Hoover that Garrison made a very strong case that the CIA, not Castro, did it. But in all of his public appearances, he said exactly the opposite, exactly the CIA line, exactly the FBI line, and this whole attempt, I think, to frame up Castro was right in line with that. The mob was working for the Central Intelligence Agency. They hated Castro's guts. Kennedy was making moves towards normalizing relations with Castro weeks before, or months before he was assassinated. The Central Intelligence Agency, he said, he was going to destroy and cast to the wind in ten thousand pieces. He was going to get out of Vietnam. This is the reason that he was assassinated. And any you know.
+
+[02:58:38] Art Bell:  
+All right. Well, slow down.
+
+[02:58:39] Caller 7:  
+Any chance?
+
+[02:58:40] Art Bell:  
+Slow down.
+
+[02:58:41] Jack Anderson:  
+I can only conclude that there. Yeah. One of my problems is that there are so darn many Jack Andersons. He's got somebody else because the things that he is saying have nothing to do with me. I have not done the things that he says that I have done. I did go see Garrison during my investigation of the Kennedy assassination.
+
+[02:59:06] Art Bell:  
+And your conclusion?
+
+[02:59:09] Jack Anderson:  
+I was met at the airport by two big strapping guys. I did not know who they were. They took me to Garrison's office, and Garrison finally said, "Why did these two guys?" I guess he got worried that I might know who they were. He said, "Why did two Carlos Marcello's thugs bring you into my office?" I said, "They met me at the airport, and you're the only one who knew I was coming." He was tied in with Carlos Marcello. There was no question that he was tied in with Carlos Marcello. He ran his investigation in order to divert attention from Marcello. You see, Marcello was the Godfather of New Orleans, but Dallas was under his jurisdiction, and the mob has their own protocol, and they had to deal with Carlos Marcello, and believe me, I have spent 20 years investigating this. The closest that any official group has come was by the House Assassination Committee. They went into it much deeper than anyone else. The guy who ran the investigation told me privately that he agreed with me, but that members of Congress would not go along with it.
+
+[03:00:45] Art Bell:  
+Jack, you don't do through your life what you've done without making lots and lots of serious enemies. And how many times have you felt nervous about the possibility of your own assassination?
+
+[03:01:02] Jack Anderson:  
+Well, I have been threatened a number of times, including by Moe Dalitz. Moe Dalitz used to own the outright own the Desert Inn there in Las Vegas, where you're from. I got a message that he didn't like what I was writing, and he was going to do me in. I don't mean to sound bravado, because I knew that the mafia was worried about going after newsmen for fear that the newsmen would cause them more trouble than what they could solve.
+
+[03:01:42] Art Bell:  
+Still, though, you got to take it somewhat seriously.
+
+[03:01:45] Jack Anderson:  
+But when I came to Las Vegas, I drove out with my wife and my kids in the station wagon, and I suddenly said to my wife, "You wait here. I'm going over to the Desert Inn." I went over to the Desert Inn. I asked for Moe Dalitz. He came down the lobby. He met me. I said, "I got your message. I thought that I would try to make it easier for you. What are you going to do about it?"
+
+[03:02:13] Art Bell:  
+What message? What message? What message?
+
+[03:02:16] Jack Anderson:  
+I said. I told him what message. I told him who had delivered it, and he said, " No, I didn't write that. I didn't send you any message." He said, " Err, stay in my hotel. The show. Be my guest. I said no thanks, and I walked out. You have to confront them now. If I really thought he was going to shoot me, I would not have gone there, of course. But
+
+[03:02:42] Art Bell:  
+Well, well, you couldn't be sure. You couldn't be absolutely sure. There's no way. I mean, when you walked in there, you had to be at least a little concerned that he might have been listening.
+
+[03:02:53] Jack Anderson:  
+This guy that talked to us a moment ago, it sounded to me like he has been listening to.
+
+[03:03:02] Art Bell:  
+Well, you make enemies, Jack. I said you make enemies. Hold on, we'll be right back. George Harrison and his wife are in the hospital. They've been stabbed. You'll be getting many more details on this as the day progresses. I'm Art Bell. This is Coast to Coast AM with Jack Anderson.
+
+[03:04:33] Art Bell:  
+Everybody thought John Lennon was a socialist. Maybe he was just a very spiritual person. Has that occurred to you?
+
+[03:04:59] Art Bell:  
+Jack Anderson is my guest. A very rare treat indeed. Get right back to him. A dreamer, a spiritual person, or a socialist? I don't know. You tell me. What a rough ride it's been, huh? Good morning, everybody. We'll get right back to Jack Anderson. Listen, I have a fax here, unverified, of course, from a fellow ham in the Midwest, who supplies me with his call letters and telephone number and ICQ number and so forth, and I'll just read it to you, and you can absorb it for what it's worth. Art, today at about 7:15 p.m. on 6.96 megahertz lower sideband, I overheard a conversation between Arecibo, that's in Puerto Rico, the big telescope radio telescope in Arecibo, and an unknown station. They were discussing the reception of a signal from two light years out. The signal consisted of low order numbers. The repeat of a signal previously sent to space by Arecibo. The unknown station said they had verified the signal with other sites. It was not from a military satellite. They repeated numerous times that it was not a test. If necessary, I can be contacted, and he gives me the information here. I'll follow up on it for you. It may be nothing, or it may be really something. Who knows? Jack, welcome back.
+
+[03:06:35] Jack Anderson:  
+Hi, SETI has picked up some a couple of messages that sounded like they were intelligent messages, but they went away too fast.
+
+[03:06:45] Art Bell:  
+That's right.
+
+[03:06:45] Jack Anderson:  
+They couldn't settle.
+
+[03:06:46] Art Bell:  
+That's right. I've interviewed the head of SETI several times, and they've had a few things that they're unable to explain. But as you point out, they've always gone away too quickly.
+
+[03:06:57] Jack Anderson:  
+Yeah.
+
+[03:06:58] Art Bell:  
+All right. Here we go. East of the Rockies, you're on the air with Jack Anderson. Where are you, please?
+
+[03:07:02] Caller 8:  
+Yes, I'm calling from Westchester County, New York.
+
+[03:07:04] Art Bell:  
+All right.
+
+[03:07:05] Caller 8:  
+It's been a very long and a very interesting night, Mr. Anderson. You are aware of the former CIA agent Victor Marchetti, who wrote a book back in the early 1970s about what he referred to as the MKUltra program within the federal government?
+
+[03:07:19] Jack Anderson:  
+Yes, I am.
+
+[03:07:21] Caller 8:  
+Very, very. Certain allegations regarding mind control, the use of LSD to influence people, and this segues into my question about John Lennon's assassin or alleged assassin, Mark Chapman. A lot of people have been talking within the alternative media for years that Chapman was a victim of government mind control when he was in Hawaii. Do you have any information which might support that conclusion?
+
+[03:07:46] Jack Anderson:  
+I don't have. I'm sorry to say, I don't have any information to dispute it either. But I don't know.
+
+[03:07:54] Art Bell:  
+One of the things that did shock me-I used to not be a believer in these conspiracy theories that people have cherished so long-but you know, when Hazel O'Leary, the Energy Secretary, walked in front of the country and said that that we had fed plutonium to children and pregnant women and stuff like that, I lost something. It's like I couldn't believe it. I just-I couldn't believe it. When I grew up, Jack, and I'm younger than you are by 20 years at least, and when the FBI would come out and they'd have a press conference, you know, about the latest person they've caught or whatever. I mean, you could take that to the bank; it was like solid gold. Now, in modern America, when the FBI comes out and has press conference, people almost automatically just believe them.
+
+[03:08:41] Jack Anderson:  
+Yeah, Uncle Sam's word. When I first came to Washington, Uncle Sam's word was good as his gold. Today, he is not believed, and for good reason, because he tells lies.
+
+[03:08:56] Art Bell:  
+Yeah, well, did he always tell lies? I mean, were we were simply naive virgins back then? And
+
+[03:09:04] Jack Anderson:  
+No, World War II was a different era, a different kind of war. Yes, they had security. They use censorship, but it was propaganda. It was considered to be in the national interest to do so. What happened after the war is that they had gotten used to the military had gotten used to having the right to classify whatever they wanted to classify. They didn't have any censorship stamps in Washington, but they had a lot of secret stamps in Washington. So when they had something they wanted to censor, they stamped it secret, top secret, and instead that still goes on. And I don't recognize the secrecy stamp anymore. I have I'm the worst security violator in Washington because if it's something that the American people are entitled to know, I don't care what stamp is on it because the proper stamp should be censored. They censor the news by stamping the news secret, and then that way they manage the news. We talked earlier about managing the news.
+
+[03:10:23] Art Bell:  
+That's how
+
+[03:10:24] Jack Anderson:  
+They manage the news.
+
+[03:10:25] Art Bell:  
+Well, I think a lot of news Jack is managed by omission. If you know if you listen to shortwave stations around the world, you will hear things that absolutely ought to be big news here, and they are not. They're not even mentioned. That doesn't mean that didn't happen. It just means for some reason the press here decided, in their pack way, not to report it.
+
+[03:10:48] Jack Anderson:  
+Let me give you. Let me make a confession. I have a reputation for digging up hot stories that nobody else gets.
+
+[03:10:57] Art Bell:  
+Right.
+
+[03:10:58] Jack Anderson:  
+That's because the press is covering only twenty percent of the news. That leaves eighty percent for me to dig up. I got it's easy. You can get the. You can dig up these stories because the press is only covering twenty percent. Eighty percent is out there for you and me, and people like us, if we would only do it.
+
+[03:11:23] Art Bell:  
+What do you think about the newest guy on the block, the internet guy, Matt Drudge?
+
+[03:11:30] Jack Anderson:  
+Well, he started out as gossip columnist, sort of Walter Winchell type.
+
+[03:11:39] Art Bell:  
+Style, yeah, you bet.
+
+[03:11:40] Jack Anderson:  
+But he is settling down now. He is checking his facts a little more carefully. I'm opposed to tabloid journalists, and he started out as a tabloid journalist. A tabloid journalist operates the way a lawyer operates. A lawyer can take either side and go into court and prove it. A tabloid journalist decides what the story is before he writes it.
+
+[03:12:10] Art Bell:  
+Yeah.
+
+[03:12:10] Jack Anderson:  
+And he can prove anything, and I tell my reporters that we don't know what the story is until all the facts are in.
+
+[03:12:22] Art Bell:  
+Well, and then try tackling this one. I mean, we went round and round about this stupid Monica Lewinsky thing for I don't know how long. It absorbed our national attention, but there was a day when presidents did this kind of stuff. They just didn't get reported on. That's all.
+
+[03:12:37] Jack Anderson:  
+I have a rule that that a politician's government officials private life is his own business unless it interferes with his public performance. And by that token, I left these things alone. I still do. I didn't break the Lewinsky story,
+
+[03:13:00] Art Bell:  
+And you would not have.
+
+[03:13:01] Jack Anderson:  
+I had I sent two reporters when Bill Clinton became candidate for president. I sent two reporters into Wisconsin and Arkansas, and they came back with stories that shocked me. I didn't believe them. They were. I thought that they had gotten mixed up with some Clinton haters. I didn't think that they could be as bad as they were, and everything they brought back turned out to be true.
+
+[03:13:35] Art Bell:  
+There's a kind of an interesting thing going on now, of course, with Hillary in New York considering a Senate run or about to make a Senate run. She is going to be living in New York to a large degree, occasionally coming back to Washington. Do you?
+
+[03:13:52] Jack Anderson:  
+Well, at least during the campaign.
+
+[03:13:54] Art Bell:  
+Well, at least during the campaign, they say. Now, do you think that the Clinton marriage will survive the end of the Clinton presidency?
+
+[03:14:05] Jack Anderson:  
+Well, to be truthful, there's only there are only two people who really know, and that's Hillary.
+
+[03:14:12] Art Bell:  
+That's right.
+
+[03:14:13] Jack Anderson:  
+I have talked to people who are close to them, and the people who are close to them tell me that Hillary has is outraged at her husband's conduct, that she had a showdown with him after he got the nomination for president, and said to him, "And this is secondhand because I didn't get it from Hillary. I got it from one of Hillary's friends."
+
+[03:14:40] Art Bell:  
+It's fine.
+
+[03:14:42] Jack Anderson:  
+And he, she quoted Hillary as telling Bill, "You have embarrassed me for the last time. If you do it again, I'm going to leave you, and you're going to lose your wife and your daughter." And he loves Chelsea.
+
+[03:15:00] Art Bell:  
+I know. I wonder if that's what's underway right now.
+
+[03:15:03] Jack Anderson:  
+And she said, "I'm going to leave her. I'm going to leave you." And he straightened up for a while, but I'm told that on a trip, a Secret Service agent alerted, tipped off the First Lady that he had a bimbo on board. She went rushing out to the Andrews Air Force Field, Andrews Field, and met the plane when it arrived, and caught him in the getting dressed after, afterwards, and she came back and said to one of her friends, "That bastard! If he, I'm going to divorce him and run against him in 1996." And of course, she didn't do but this is what she threatened to do. This was the period where even some of the rest of the press got pieces of the story told about her throwing a lamp at him or something like that.
+
+[03:16:12] Art Bell:  
+Pottering, various things. Yeah, I've heard all those stories.
+
+[03:16:19] Jack Anderson:  
+She not too long ago during the Lewinsky affair, a very good source of mine told me that she was visiting with Hillary in Hillary's office, and the president came in and started saying, "How's my favorite lady? How's my girlfriend? How's my sweetheart?" And she let the glasses slide down the end of her nose, looked up at him, and said, "Is there something I can do for you?" Very coldly. So things are not well between them.
+
+[03:16:55] Art Bell:  
+Well, I sense that, and so I was kind of curious whether this New York thing might be-I guess not the beginning of the end, but near the end of the.
+
+[03:17:03] Jack Anderson:  
+Let me hesitate. Let me hasten to say, Art, that none of this was confirmed directly with Bill or Hillary, and it all comes secondhand. And you got to be careful with stories that come second.
+
+[03:17:19] Art Bell:  
+It does, however, sound somewhat human and logical.
+
+[03:17:22] Jack Anderson:  
+Yeah.
+
+[03:17:23] Art Bell:  
+All right, West of the Rockies. You're on the air with Jack Anderson. Hello.
+
+[03:17:25] Caller 9 (William):  
+Yes, hello, Art. This is William from Portland.
+
+[03:17:28] Art Bell:  
+Hi there.
+
+[03:17:29] Caller 9 (William):  
+Good evening, Jack.
+
+[03:17:29] Jack Anderson:  
+Good evening.
+
+[03:17:30] Caller 9 (William):  
+It's an honor to talk with you, sir.
+
+[03:17:32] Jack Anderson:  
+Thank you.
+
+[03:17:32] Caller 9 (William):  
+I was just wondering, because of your unique perspective and knowledge of Washington politics, do you think there is any practical and workable plan to get soft money out of politics and possibly develop some kind of public financing of our candidates in Congress so we can get some honesty and real legislating out of them?
+
+[03:17:52] Jack Anderson:  
+Well, the worst scandal in Washington is the way we finance politics.
+
+[03:18:01] Art Bell:  
+Yeah.
+
+[03:18:02] Jack Anderson:  
+We've got to do something, but I don't see them doing it.
+
+[03:18:08] Art Bell:  
+I don't either.
+
+[03:18:09] Jack Anderson:  
+As I said to you a little earlier, been so turned off on politics that they don't turn out? This has caused a vicious circle that I described. That people are turning away from government from politics, and the politicians are yes turning more and more to the special interests that are willing to finance their campaigns. And they and the people who finance their campaigns want to return on their investment.
+
+[03:18:45] Art Bell:  
+So there is no answer. They're never going to get rid of it.
+
+[03:18:49] Jack Anderson:  
+I don't. I don't see it. McCain is trying to do something about it. If he became president, I think he could get something passed. But a lone member of the Senate, he doesn't stand a prayer. And even if he became president, he would have a tough time doing it.
+
+[03:19:08] Art Bell:  
+Well, I think presidents, when they run, have one thing they believe, and you know, a lot of them start out very well, and then, you know, kind of like all politicians, once they're in the White House, there are certain realities. Somebody probably sits them down and lays out certain realities, and I guess I believe that.
+
+[03:19:27] Jack Anderson:  
+Oh yeah, that that that happens to each one. There's no question about that. That that does happen, and they are led to believe that politics as usual is a reality. I contend that it is not. I contend that the American people are the sovereigns. The government belongs to them. And
+
+[03:19:53] Art Bell:  
+I hope so.
+
+[03:19:53] Jack Anderson:  
+And I think that you and I, we may be one of the few left. But finding where the Constitution gives us freedom of the press, ours is the only profession mentioned in the Constitution. There's nothing in the Constitution about freedom to practice law. There's nothing in the Constitution about freedom to practice medicine. There's nothing in the Constitution about freedom to engage in commerce. There is something in the Constitution about freedom of the press. And I take that seriously because the government needs a watchdog.
+
+[03:20:31] Art Bell:  
+How do you feel about this great growing thing called the internet, which the government actually began and now, to some degree, is its nemesis?
+
+[03:20:42] Jack Anderson:  
+Oh yeah. Oh yeah. They're scared to death of it because the internet is going to make it possible for people to vote, and I'm a little afraid of it. One of the well, one of the realities are is that our founding fathers were trying to protect the minority from the abuse of the majority, and the ultimate minority is the individual, and the individual is going to be swamped by a lot of people who don't know what they're doing, who will vote without knowing who the candidates really are and what they really stand for.
+
+[03:21:23] Art Bell:  
+That's right.
+
+[03:21:25] Jack Anderson:  
+And I'm a little worried about the uneducated, the uninformed voting. I'm afraid to say that I'm going to be denounced for it. That that's going to be a problem.
+
+[03:21:38] Art Bell:  
+That is a problem, Jack. You're at the end of your career pretty nearly.
+
+[03:21:44] Jack Anderson:  
+Yeah.
+
+[03:21:45] Art Bell:  
+So how do you wish to be remembered? How do you wish the American people to remember you?
+
+[03:21:52] Jack Anderson:  
+Well, I've never put on. I've always stayed down in the lowlands. I never got up on Mount Olympus with my colleagues. I don't travel with the pack. I am a loner. I would like to be remembered as the voice of the voiceless, the oppressor of the oppressed, the oppressor of the oppressor of the oppressed. I think that's what I'd like to be remembered as.
+
+[03:22:29] Art Bell:  
+Well, it's been a long, interesting, fascinating life that you've had, and aside from some regrets which we all have, I'd wager you wouldn't take very much of it back.
+
+[03:22:42] Jack Anderson:  
+Oh no, I said that earlier on your show that if I had to do it over again, I would do it the same way. I incidentally, can I invite people to send to my office for an autographed copy of this book?
+
+[03:23:04] Art Bell:  
+You sure can. How do they do that?
+
+[03:23:07] Jack Anderson:  
+Well, I'll give them an autographed copy. I got. I just remembered. I got a lot of them stacked up there. I got to get rid of some of them.
+
+[03:23:16] Art Bell:  
+Peace, War, and Politics. Name of the book. It's a great book. And if you want an autographed copy, how do you get one?
+
+[03:23:21] Jack Anderson:  
+Just call my office during the Eastern office hours. It's 703.
+
+[03:23:25] Art Bell:  
+I'm sure cherishing my copy, I appreciate the personal note you wrote, Jack. 703.
+
+[03:23:30] Jack Anderson:  
+821.
+
+[03:23:32] Art Bell:  
+821.
+
+[03:23:33] Jack Anderson:  
+3434.
+
+[03:23:35] Art Bell:  
+3434. That's easy. 703-821-3434.
+
+[03:23:37] Jack Anderson:  
+If you don’t mind, I get rid of some of these books.
+
+[03:23:40] Art Bell:  
+343— Oh, I don’t mind.
+
+[03:23:51] Jack Anderson:  
+Well, I appreciate spending this time with you.
+
+[03:23:55] Art Bell:  
+Well, Jack, thank you. It's- you'll never know how much of an honor it has been for me to have you on the program, for you to consent to come on the program.
+
+[03:24:07] Jack Anderson:  
+Well, any time. Let's do it again sometime.
+
+[03:24:08] Art Bell:  
+Let's, Jack.
+
+[03:24:10] Jack Anderson:  
+Okay.
+
+[03:24:10] Art Bell:  
 Thank you and good night.
 
-[02:43:56] Jack Anderson:  
+[03:24:11] Jack Anderson:  
 Good night.
 
-[02:43:57] Art Bell:  
-Folks, that's Jack Anderson. From the High Desert, I'm Art Bell. Good night.
+[03:24:12] Art Bell:  
+Folks, that's Jack Anderson. And if you want a copy of his book, an autographed copy, and if I were you, I’d grab this one. It’s area code 703-821-3434. Peace, War, and Politics in the life of a wild man, Jack Anderson.
+
+[03:24:38] Art Bell:  
+From the High Desert, I'm Art Bell. Good night.
