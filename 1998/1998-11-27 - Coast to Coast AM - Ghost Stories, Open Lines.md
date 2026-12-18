@@ -292,7 +292,7 @@ Obviously.
 Her appearance was not as foreboding as this particular situation, and I started. That's when I started thinking, "My God, is there a portal or something else that followed?"
 
 [00:27:10] Art Bell:  
-That's exactly where I was about to go. We've got to wrap this up, but that's exactly where I was going. Is there a close line to this, or is that essentially? Did you get out of there, or what?
+That's exactly where I was about to go. We've got to wrap this up, but that's exactly where I was going. Is there a close line to this, or is that essentially it? Did you get out of there, or what?
 
 [00:27:21] Caller 2 (Greg):  
 Well, at that point, those things were starting to happen at the end of the summer. There were stumping noises on the wall. Many occasions at the noon hour, almost on certain days, frequently the phone would ring. There would never be anybody there. And the one thing that I would like to say, Art, is probably of some interest to you. I often wonder at this point if the intrusion, taking that nothing but an appearance by my mother-in-law in the last few recent days to my wife has appeared, and there hasn't been anything since we moved to our new home.
@@ -853,7 +853,7 @@ Not mine, I presume.
 Oh, I'm not exactly sure where you live. No, my wife says I talk loud, and I didn't want to wake the kids up.
 
 [00:57:51] Art Bell:  
-Oh, I see. So you're outside. We're getting a little bit of wind tonight, and it looks like we're going to get some rain, huh?
+Oh, I see. So you're outside, and we're getting a little bit of wind tonight, and it looks like we're going to get some rain, huh?
 
 [00:57:56] Caller 8 (Alan):  
 It sprinkled a little bit and chased me in earlier.
@@ -2137,7 +2137,7 @@ Would be released. Yes.
 Would be released, and he explained to us that those were a couple bodies, and there are a couple other spirits and other houses out there, in Village de L'Est, that are haunted. You know, and-
 
 [02:19:35] Art Bell:  
-As I said earlier, even at the best of times, sir, in your city, it's a haunted kind of place. Now, I think that the book that I read that kind of parallels what he just said - actually, it comes pretty close to it - is called Speaker for the Dead. You ever get a chance to read Speaker for the Dead? Definitely do it. In fact, I've been meaning to interview the author of that book for some time, and I almost I had it lined up, and I don't know what I did. Must have slipped by me. I'll get on that again. Good morning. You're on the air in what we call Ghost to Ghost AM. Where are you, please?
+As I said earlier, even at the best of times, sir, in your city, it's a haunted kind of place. Now, I think that the book that I read that kind of parallels what he just said - actually, it comes pretty close to it - is called Speaker for the Dead. If you ever get a chance to read Speaker for the Dead, definitely do it. In fact, I've been meaning to interview the author of that book for some time, and I almost I had it lined up, and I don't know what I did. It must have slipped by me. I'll get on that again. Good morning. You're on the air in what we call Ghost to Ghost AM. Where are you, please?
 
 [02:20:18] Caller 21 (Kelly):  
 Hi. This is Kelly in Soda Springs, Idaho.
@@ -2179,7 +2179,7 @@ I mean, I can hear you, but it's like something's-
 Let me shut off my computer. Maybe that's what it is.
 
 [02:20:48] Art Bell:  
-Let's see if that's it. Could be your computer. It is now safe to turn your computer off.
+Let's see if that's it. Could it be your computer? It is now safe to turn your computer off.
 
 [02:20:57] Caller 21 (Kelly):  
 Okay.
@@ -2266,7 +2266,7 @@ Yes, and eighth grade, junior high. My junior high has a theater, a big, an old,
 Mm-hmm.
 
 [02:25:27] Caller 22 (Heidi):  
-And I was doing a play there. It was my first play. I had the lead role, and all throughout the play, well, there was been plays before about speculation that the theater is haunted, because all the time the house lights, brand new house lights, would go on and off and on and off and on and off. The whole audience saw it, and the stagehands backstage could see the light switch going up and down and up and down.
+And I was doing a play there. It was my first play. I had the lead role, and all throughout the play, well, there has been plays before about speculation that the theater is haunted, because all the time the house lights, brand new house lights, would go on and off and on and off and on and off. The whole audience saw it, and the stagehands backstage could see the light switch going up and down and up and down.
 
 [02:25:52] Art Bell:  
 Your name's not Carrie, is it?
@@ -2308,7 +2308,7 @@ Uh huh. It was pretty scary. And the pounding on the top part, the catwalk on th
 Yes.
 
 [02:26:40] Caller 22 (Heidi):  
-And then the side entrances going to backstage, the curtains were flapping back and forth like somebody was pushing them around. And well, while all this was happening, I was the lead of the play, so I was getting the costumes and stuff, and I knew something wrong was going on, but nobody was really, I really wasn't following, but I was really nervous because it was the first play that I was ever doing, and I was the lead.
+And then the side entrances going to backstage, the curtains were flapping back and forth like somebody was pushing them around. And well, while all this was happening, I was the lead of the play, so I was getting into costumes and stuff, and I knew something wrong was going on, but nobody was really, I really wasn't following, but I was really nervous because it was the first play that I was ever doing, and I was the lead.
 
 [02:27:07] Art Bell:  
 Sure.
