@@ -1013,7 +1013,7 @@ Okay, I used to live back in London, Ontario. I'm in British Columbia now, and m
 Okay.
 
 [01:10:02] Caller 9:  
-So anyway, I ended up moving out west. I was out here for a few years, and one night I have this dream, and the dog's in a hallway or tunnel, and at the end of the hallway there's a door, and I'm in the hallway with the dog, going, "Well, where's Dennis?" Because, like, Dennis was the dog's owner, and the dog was kind of looking up at the door for me to open the door. So that's all I remembered. So I wake up and I phone back to Ontario, and I said, "Dennis," I said, "I had this really weird dream about your dog." He goes, "Well, you should be dreaming about chicks, not dreaming about my dog," right? So I go, I said, "Well, it was just weird. I thought I'd phone to see."
+So anyway, I ended up moving out west. I was out here for a few years, and one night I have this dream, and the dog's in a hallway or a tunnel, and at the end of the hallway there's a door, and I'm in the hallway with the dog, going, "Well, where's Dennis?" Because, like, Dennis was the dog's owner, and the dog was kind of looking up at the door for me to open the door. So that's all I remembered. So I wake up and I phone back to Ontario, and I said, "Dennis," I said, "I had this really weird dream about your dog." He goes, "Well, you should be dreaming about chicks, not dreaming about my dog," right? So I go, I said, "Well, it was just weird. I thought I'd phone to see."
 
 [01:10:51] Art Bell:  
 Oh, that's a good response.
@@ -2150,7 +2150,7 @@ No power supply or nothing.
 Make turns more possible than they were. This is a technology I've never heard of.
 
 [02:04:42] Caller 18 (Dale):  
-I grabbed the ends and tried to twirl. The faster you try to twirl it, the harder it was to make it.
+I grabbed the ends and tried to twirl it. The faster you try to twirl it, the harder it was to make it.
 
 [02:04:46] Art Bell:  
 Yeah, I get the picture.
