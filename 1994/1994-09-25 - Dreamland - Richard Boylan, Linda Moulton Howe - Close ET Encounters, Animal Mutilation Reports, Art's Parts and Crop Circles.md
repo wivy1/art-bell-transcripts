@@ -154,7 +154,7 @@ In every case studied, persons who exhibited severe trauma related to UFO events
 In a moment, we'll connect with Doctor Boylan taking an exam. Doctor Boylan, are you there?
 
 [00:18:05] Richard Boylan:  
-Oh, yes, our tie and hello to all our listeners out there.
+Oh, yes, Art. Hi, and hello to all our listeners out there.
 
 [00:18:08] Art Bell:  
 It's, it's good to have you back. We interviewed you, I think, long ago, didn't we, in Area 2000? We're doing that program.
@@ -166,7 +166,7 @@ I think that may- yeah. Well, it happened. We're certainly happy to be back and 
 All right, very briefly because we've got about a minute. Give us a little bit of your background, Doctor.
 
 [00:18:32] Richard Boylan:  
-Well, I'm a clinical psychologist and I also do research and some consulting. I've got master's in education and master's in social work, an PhD in psychology. These degrees are from Fordham and UC Berkeley and UC Davis. I've been a former county mental health director. I've been a psychotherapist for 23 years.
+Well, I'm a clinical psychologist and I also do research and some consulting. I've got a master's in education, a master's in social work, and a PhD in psychology. These degrees are from Fordham and UC Berkeley and UC Davis. I've been a former county mental health director. I've been a psychotherapist for 23 years.
 
 My interest in UFOs stems from 1947 as a little tyke, eight years old, when Kenneth Arnold saw his disk over over Mount Rainier, Washington State, and and then the Roswell crash made the papers. Satisfied a little tyke when the papers came out the next day and say it was instead of was a weather balloon.
 
@@ -450,7 +450,7 @@ Yeah.
 Wow. I'm sure that you looked carefully at these two. Yeah. How did you judge their credibility to be?
 
 [00:56:10] Richard Boylan:  
-Excellent. This this fellow is highly respected international businessman, interestingly enough, has been over to Europe and and particularly Russia and is helping them make the transition to democracy and setting up a a free enterprise as opposed to a communist form of economic structure. Since he has some background in that, has seen his destiny as helping Russia. It's sort of like his mission to bring the world community together. His little contribution and and he feels very distinctly that this is a direct spinoff of his extraterrestrial encounters and the sense of mission that those
+Excellent. This this fellow is a highly respected international businessman, interestingly enough, has been over to Europe and and particularly Russia and is helping them make the transition to democracy and setting up a a free enterprise as opposed to a communist form of economic structure. Since he has some background in that, has seen his destiny as helping Russia. It's sort of like his mission to bring the world community together. His little contribution and and he feels very distinctly that this is a direct spinoff of his extraterrestrial encounters and the sense of mission that those
 
 [00:57:03] Art Bell:  
 That the aliens seem to give, gave in this in the case of both brothers, seem to be almost godlike. That is to say, addressing us as a race, telling us what lies ahead, what troubles there may be, what Earth needs to do. It's very godlike, isn't it?
