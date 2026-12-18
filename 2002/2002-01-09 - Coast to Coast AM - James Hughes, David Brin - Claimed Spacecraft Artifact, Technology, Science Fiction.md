@@ -2169,7 +2169,7 @@ All right. See if you can find any guns. There are no guns. Humans are just usin
 [02:13:32] Art Bell:  
 Hold it right there, David Brin is my guest. I'm Art Bell. This, of course, is Coast to Coast AM, raging through the nighttime, racing with the shadows.
 
-[02:13:39] Unknown Speaker 2:  
+[02:13:39] WPRO station ID:  
 News Talk Radio 630 WPRO Providence. Southern New England depends on
 
 [02:13:59] Reggie Luff:  
@@ -2199,7 +2199,7 @@ Steve Kass and Rush Limbaugh back to back on WPRO. Steve Kass takes your calls m
 [02:15:36] Steve Kass (recording):  
 Are they doing some profiling? Sure they are. Last time I checked, everybody who was a terrorist has been of Arabic descent.
 
-[02:15:42] Unknown Speaker 3 (recording):  
+[02:15:42] WPRO station promo (recording):  
 And at noon, it's Megaland of the Free Dittos with Rush Limbaugh.
 
 [02:15:46] Rush Limbaugh (recording):  
@@ -2208,7 +2208,7 @@ What's the Senate doing? Well, turns out the work of the American people has gro
 [02:15:52] WPRO station promo (recording):  
 Steve Kass and Rush Limbaugh, back to back on AM six thirty WPRO.
 
-[02:17:58] Unknown Speaker 4 (recording):  
+[02:17:58] Unknown Speaker 2 (recording):  
 This is coast to coast with Art Bell
 
 [02:18:01] WPRO station promo (recording):  
@@ -2220,7 +2220,7 @@ This is coast to coast AM with Art Bell on the Premiere Radio Network.
 [02:18:35] Art Bell:  
 It certainly is. We're taking calls for David Brin. Very, very interesting program in so many ways. Stimulating. Should make you all think out there, and I'm sure you're doing that, aren't you? So stay right where you are. There's much more ahead. Would you like to feel ten years younger in ten weeks? Now there's proof. The effects of aging can be slowed down and even reversed with HGH, human growth hormone. For some time now, you've heard me talk about the incredible age-reversing benefits of HGH. Well, according to thousands of articles, higher HGH levels can help you look and feel younger. That's why I take Ultimate HGH, a natural formula to help boost my body's own production of HGH. If your goal is to help improve energy, stamina, lose unwanted fat, diminish wrinkles, enhance memory, immune function, and vision, then ultimate HGH is for you too. Why let Mother Nature get the best of you? Call today and order Ultimate HGH. And when you order two bottles of Ultimate HGH, you get the third absolutely free. About thirty three dollars a month. Now that's a tremendous savings off the typical one hundred dollars a month for comparable products. Plus, with your order, you'll receive a free book on HGH, a twenty dollar value, absolutely free. So, call my good friends at Great American Products and order Ultimate HGH today at 1-800-557-4627. That's 1-800-557-4627. 1-800-557-4627.
 
-[02:20:13] Unknown Speaker 5:  
+[02:20:13] Unknown Speaker 3:  
 I know, my child, my daughter, my son. She's just like me. He knows exactly when to leave his girlfriends to beat curfew. He tells his friends he gets to see when he knows he gets an A. She thinks her thighs are too big. He sits in that same pizza place every day after school with the same guys. No, my daughter. His chemistry teacher gets when she's hot. She breaks her neck for every grade she gets. I know he hates me sometimes. She knows kids. He knows punks who take drugs and it scares me to death. But I know she doesn't do them. How do I know? I know because I ask every day. Kids with involved parents are less likely to try drugs. So ask them who, what, where, when. Every day. It's not festering. It's parenting. Questions. They're the anti-drug. Call 1-800-788-2800 for more information. Sponsored by the Office of National Drug Control Policy and the Partnership for a Drug-Free America.
 
 [02:21:49] Art Bell:  
@@ -2397,7 +2397,7 @@ Caller, anything else?
 [02:31:50] Caller 5 (Steve):  
 Well, yes. If I may ask one more question, it's regarding the I believe the mummy's name was Harvey. Oh, the
 
-[02:31:58] Unknown Speaker 6:  
+[02:31:58] Unknown Speaker 4:  
 Herbie.
 
 [02:31:59] David Brin:  
