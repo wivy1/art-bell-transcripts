@@ -1698,7 +1698,7 @@ Raymond Moody with Dianne.
 Oh ho! You worked with Raymond Moody and Dianne. That's right. Oh, you travel in big circles, Dianne. Okay, go ahead, caller.
 
 [02:09:43] Caller 1 (Pat):  
-Had after experience that has been verified by the police and detective bureau that I thought you might be very interested in for another upcoming book.
+Had an afterlife experience that has been verified by the police and detective bureau that I thought you might be very interested in for another upcoming book.
 
 [02:09:55] Dianne Arcangel:  
 Oh, of course.
