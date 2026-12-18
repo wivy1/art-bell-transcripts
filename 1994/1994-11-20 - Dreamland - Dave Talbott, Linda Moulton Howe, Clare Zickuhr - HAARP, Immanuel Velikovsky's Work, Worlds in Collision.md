@@ -150,7 +150,7 @@ In addition to the well-publicized claims of Worlds in Collision, Velikovsky had
 
 In just a moment, we'll bring on Dave Talbott, and he'll talk about old myths, or is it old reality? Velikovsky and Worlds in Collision. Next on Dreamland.
 
-[00:16:08] Ross Mitchell:  
+[00:16:08] Ross Mitchell (recording):  
 You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:16:30] Art Bell:  
@@ -996,7 +996,7 @@ All right, Dave. On that note, we've got a pause here at the bottom of the hour.
 
 Two- less than two and a half, or just about two and a half hours now to order the newsletter. The inaugural edition. After that, the chance gone. The number is 1-800-917-4278. Visa, Mastercard only. Visa, Mastercard only. $29.95 a year at 1-800-917-4278.
 
-[01:35:21] Ross Mitchell:  
+[01:35:21] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:35:45] Art Bell:  
