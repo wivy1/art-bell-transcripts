@@ -140,7 +140,7 @@ The expanding on this theme, there are not only the Christian millennial timekee
 Could it be the end of time? Is that is that anybody's prediction?
 
 [00:16:48] John Hogue:  
-Well, it is in the book. The- I have a chapter called "Crossroads at the End of Time," where the bottom of the page runs a timeline of all fulfilled prophecies that are dated in the 20th century, and then it goes off into the future millennia. That is one of the hardest disciplines to be good at. It's only a handful of prophets in history who can say on this day, on this year, this will happen. You know, and say it's centuries before it happened. This is one of things Nostradamus was very good at, and so I've listed them, and they're quite dense in the in the timeline for the first few pages as we go through the 20th century.
+Well, it is in the book. The- I have a chapter called "Crossroads at the End of Time," where the bottom of the page runs a timeline of all fulfilled prophecies that are dated in the 20th century, and then it goes off into the future millennia. That is one of the hardest disciplines to be good at. There's only a handful of prophets in history who can say on this day, on this year, this will happen. You know, and say it's centuries before it happened. This is one of things Nostradamus was very good at, and so I've listed them, and they're quite dense in the in the timeline for the first few pages as we go through the 20th century.
 
 But after the 20-, year 2000, they start to dwindle, and then by 2012 they almost vanish, and then you only have from the same group, control group of prophets, maybe three or four dated predictions for the next eight or nine millennia. Now-
 
@@ -246,7 +246,7 @@ A lot of the prophets that I've had on this program, John, have talked about inc
 [00:36:41] John Hogue:  
 Well, in my opinion, after studying this, one of the areas that suffers from the most exaggeration in interpretation is probably Earth changes, and I I do feel that we're definitely going to get some massive earthquakes and seismic activity in the next ten years, particularly around the spring of 2000. But I think a lot of those maps, like the Scallion map and others, are are actually quite quite overexaggerated, and I I doubt very much that we will see that kind of a shift of of lands.
 
-I give you an example. One one prediction showed England sinking, southwestern England sinking into the into the Atlantic, seven years before the end of the world. Now, if one loosely attributes that to the year 2000, as many people point to, then it should have sank around 1992-93. What did happen at that time, objectively speaking, is that the south southwestern England experienced its heaviest rains in history.
+I'll give you an example. One one prediction showed England sinking, southwestern England sinking into the into the Atlantic, seven years before the end of the world. Now, if one loosely attributes that to the year 2000, as many people point to, then it should have sank around 1992-93. What did happen at that time, objectively speaking, is that the south southwestern England experienced its heaviest rains in history.
 
 [00:37:54] Art Bell:  
 I recall that. Yes.
@@ -537,7 +537,7 @@ Oh, I know all about- I interviewed Robert.
 Yes, great work what he does. So, I mean, I I know that there are definitely a lot more people around than than we can see just with the physical eyes. Some of them nice, some of them not so nice. Some of them quite evolved, and it could be very easily attributed angel- angelic projections onto those people.
 
 [01:19:17] Art Bell:  
-And you attributed instead to what Mr. Monroe suggests occurs with the soul.
+And you attribute it instead to what Mr. Monroe suggests occurs with the soul?
 
 [01:19:24] John Hogue:  
 With the soul.
