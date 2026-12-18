@@ -446,7 +446,7 @@ Maybe we did. I mean, from Mars, we must be a big blue inviting ball.
 I think so, especially with the situation. I mean, we're talking maybe hundreds of millions of years ago, but I think it might be a possibility.
 
 [00:33:47] Art Bell:  
-Well, it's going to be kind of fun tonight, as you know. My guest is going to be talking about the fact that he has concluded that we were designed, that everything for us was designed by superintelligent being or beings. Now, this is going to be fun.
+Well, it's going to be kind of fun tonight, as you know. My guest is going to be talking about the fact that he has concluded that we were designed, that everything for us was designed by a superintelligent being or beings. Now, this is going to be fun.
 
 [00:34:06] Caller 9 (Derek):  
 Yes, I'm looking forward to it. By the way,
@@ -488,7 +488,7 @@ Yes, and your overall point being?
 Well, I think that by President Bush sending our troops into Iraq, that if you can think, the number of people we have over there, the number of United Nations people that we have over there, and the tens of thousands of journalists that we have over there, and international eyes watching the table, drastically reduces these countries' ability to cheat. And if, in any way, shape, or form, us being over there would somehow improve their oil production, I think it would do nothing of the sort. It would just reverse it, if anything.
 
 [00:37:14] Art Bell:  
-All right, all right. Thank you very much. I appreciate it. I don't know. They do cheat, of course. They, you know, they say we will hold production to the following figures, and then they always overproduce. You know, looking for as he said, the dollars or the euros or whatever. If what was said last weekend about oil and the party being over is accurate, then you can pretty much imagine the prices are going to go up and they're going to keep going up, and it's going to eventually precipitate in a crisis that is going to result in what? Well, the answer to that question will depend on what we do between right now and when that moment arrives. We had better start looking into alternative fuels, and we better do it quick. East of the Rockies, you're on the air. Hi.
+All right, all right. Thank you very much. I appreciate it. I don't know. They do cheat, of course. They, you know, they say we will hold production to the following figures, and then they always overproduce. You know, looking for as he said, the dollars or the euros or whatever. If what was said last weekend about oil and the party being over is accurate, then you can pretty much imagine that prices are going to go up and they're going to keep going up, and it's going to eventually precipitate in a crisis that is going to result in what? Well, the answer to that question will depend on what we do between right now and when that moment arrives. We had better start looking into alternative fuels, and we better do it quick. East of the Rockies, you're on the air. Hi.
 
 [00:38:06] Caller 11 (Douglas):  
 Hello.
@@ -1010,7 +1010,7 @@ I think that's largely correct. Though I think you know I think of the great stu
 Well, okay. There is some of it, but truly on a global scale, I'm afraid a pessimist right now, at least in my opinion, has a much better argument. I'm not happy about that. I just see it that way.
 
 [01:21:28] James Gardner:  
-Well, you know, it's again getting back to that the point that we were discussing a little bit earlier about how important the Judeo-Christian tradition was for the birth of science. In some ways, you have to make progress. You have to have an irrational faith in the possibility of progress.
+Well, you know, it's again getting back to that the point that we were discussing a little bit earlier about how important the Judeo-Christian tradition was for the birth of science. In some ways, you have to, to make progress, you have to have an irrational faith in the possibility of progress.
 
 [01:21:49] Art Bell:  
 So you admit it's an irrational faith.
@@ -1289,7 +1289,7 @@ Imagine a new religion for me.
 Yep.
 
 [01:43:39] Art Bell:  
-Can you do that? Can you imagine how on what a new religion might be based? Just a stab in the dark. You know, as what you're imagining would occur with it would come a new religion. What might it be based on?
+Can you do that? Can you imagine how on what a new religion might be based? Just a stab in the dark. You know, as what you're imagining would occur, would occur, with it would come a new religion. What might it be based on?
 
 [01:43:55] James Gardner:  
 It might be based on a sense that we're responsible for our future.
@@ -1298,7 +1298,7 @@ It might be based on a sense that we're responsible for our future.
 And how do you think? What do you think would happen to all the old concepts of an afterlife or heaven and hell and all of the rest of that?
 
 [01:44:15] James Gardner:  
-Based on you know, kind of the way that, at least under, for my limited study of the subject, I think those concepts tend to get reinterpreted and reincorporated one way or another in a kind of new version of a religion. They tend to get recycled. For instance, we were talking about the Ten Commandments earlier.
+Based on you know, kind of the way that, at least under, from my limited study of the subject, I think those concepts tend to get reinterpreted and reincorporated one way or another in a kind of new version of a religion. They tend to get recycled. For instance, we were talking about the Ten Commandments earlier.
 
 [01:44:42] Art Bell:  
 Yes.
@@ -1919,7 +1919,7 @@ Calling from Syracuse, New York.
 Okay.
 
 [02:33:10] Caller 22 (Mike):  
-My friends call me Alien Mike because every time they have a questions about aliens or paranoia, they come and ask me, and I tell them there's no such thing as aliens, and they say, "Why?" I said, "Just neighbors."
+My friends call me Alien Mike because every time they have a question about aliens or paranoia, they come and ask me, and I tell them there's no such thing as aliens, and they say, "Why?" I said, "Just neighbors."
 
 [02:33:20] Art Bell:  
 There you go.
@@ -2159,7 +2159,7 @@ Got it. Caller, your question.
 Thank you, Art. I believe I wanted to ask him. I believe that when you try to look at things intellectually, sometimes, and I'm not saying that you think this way, but I feel that some people who are not certain about the existence of God are concerned about thinking there may be something greater than themselves, and so they want to just have scientific achievements to become greater without thinking there may be a being greater than themselves. And I don't have a problem with thinking there's a being greater than myself. So I just wonder how you feel about that.
 
 [02:41:50] James Gardner:  
-I think that there is certainly intelligence and a intelligence that will emerge that's vastly greater than our own, and that kind of intelligence existed in the very distant past, in a prior cosmic cycle. I
+I think that there is certainly intelligence and an intelligence that will emerge that's vastly greater than our own, and that that kind of intelligence existed in the very distant past, in a prior cosmic cycle. I
 
 [02:42:11] Art Bell:  
 But you only apparently believe that that intelligence will spring from our own loins.
