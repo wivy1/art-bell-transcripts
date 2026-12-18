@@ -43,7 +43,7 @@ Well, thank you, sir.
 [00:06:08] Art Bell:  
 And keep the cells growing. Okay, you take care, Tim Cannon. As you can readily hear, these are clubs. These are not fan clubs, which would be the last thing I would ever want. These instead are places where people can gather and listen, obviously, to the same kind of guests that we have here on the program. In fact, the very same. In fact, I'm amazed at the guests they're getting. A dozen states reportedly plan to block Microsoft from making its June shipment of Windows 98. The much-awaited update to the company's Windows 95 operating system. The states plan to act within two weeks to halt shipments until they can hold hearings on Microsoft's alleged anti-competitive practices, according to ZDNet, a high-tech online news service owned by Ziff Davis Publishing Company. Why don't they leave Bill Gates alone? My God, doesn't he already have enough trouble? Windows 98 crashed in its initial demonstration with Bill Gates right up there on stage. The poor guy. What is all this anyway? Why man not allowed to be as successful as he can be? I think it's a bunch of fertilizer myself. I think that'll leave Bill Gates alone. I've said this for some time. Even having said that, however, I certainly will not try out Windows 98 anyway right away. I have learned through a long string of hard won wisdom that it is not necessarily a good thing to be the first one to try something, and that especially goes for new operating systems. First, you've got to listen. You've got to run a tape recorder and listen for the screams from hell of those who have first tried. And if you don't hear the screams, or once you hear them beginning to fade, then and only then should a cautious computer user load any new operating system into their computer. And even then, they should do it at the beginning of a weekend when they have lots of time to find out why flames shot out of the top of their computer upon loading the first new operating system. It's usually my experience anyway. All right, it is coming up on the bottom of the hour. The new Mars Cydonia photographs are in. Whether or not we get them on the site in time is question. I'd be betting on yes, but we'll see. In a moment, we'll connect with Richard C. Hoagland and see what he has to say about the new, enhanced images from Cydonia. I understand they're a real shocker. We'll be right back.
 
-[00:09:25] KSTP Station ID:  
+[00:09:25] KSTP Station ID (recording):  
 The talk station, AM 1500 KSTP.
 
 [00:09:44] Ross Mitchell:  
@@ -844,7 +844,7 @@ Because there's a lot of talent out there that beats even what we had access to 
 [01:35:46] Art Bell:  
 All right, hold tight. We're at the bottom of the hour. Major Ed Dames is my guest. This, of course, is Coast to Coast AM.
 
-[01:35:59] KSTP Station ID:  
+[01:35:59] KSTP Station ID (recording):  
 Listening Broadcasting to 20 states and 5 Canadian provinces with 50,000 watts of wind in each radio. You're listening to AM1500 KSTP, St. Paul, Minneapolis. AM1500 KSTP
 
 [01:36:44] Ross Mitchell:  
@@ -1051,7 +1051,7 @@ Yes, we did.
 [01:55:16] Art Bell:  
 All right. I want to know about that and a couple of other items, and then we'll go to the phone. So, hold on, Ed. You've got a good long break here. Take a breather, and we'll be right back. Pretty heady stuff, huh, folks? My guest Ed Dames. He's a remote viewer. Somehow, a little fetuses on Mars being cared for by robots, beginning to wake up. Great. And the locusts are on the way. It'd be quite a weekend. This is Coast to Coast AM. I'm Art Bell, and we'll be right back.
 
-[01:56:11] KSTP Station ID:  
+[01:56:11] KSTP Station ID (recording):  
 The talk station, AM 1500 KSTP. 1500 KSTP.
 
 [01:56:36] Ross Mitchell:  
@@ -1459,7 +1459,7 @@ No, it was the remote viewing protocols that we use. We could not describe the t
 [02:35:02] Art Bell:  
 All right, good answer. Hold on, Ed. You've got a good long break through the top of this hour. I want to do two things very quickly. I want to tell all of you, no matter what else you do, before this weekend ends, I'm telling you, I'm telling you, go to my website `www.artbell.com`. Scroll down to the guest area. You'll see the name Richard C. Hoagland. Take a look at the brand new Mars photographs. They will blow your mind for the first time. Art Bell says he sees it. If I see it, you'll see it. If that's not an artificial object, then I don't know what would be declared to be one. That's all I've got to say on that subject. On the subject of Major Ed Dames, if you would like, and I'm already getting a lot of inquiries, if you would like a copy of this program, you can get it by calling one eight. It's going to be a four hour program. 1-800-917-4278. That's 1-800-917-4278. And I would imagine now we're going to be needing to schedule something on these Mars artifacts come Monday. This is going to blow everybody away. `www.artbell.com`. Get up there before the weekend ends.
 
-[02:36:25] KSTP Station ID:  
+[02:36:25] KSTP Station ID (recording):  
 The talk station, AM fifteen hundred KSTP. To Dreamland, Sunday nights at nine on AM fifteen hundred KSTP.
 
 [02:36:45] Ross Mitchell:  
