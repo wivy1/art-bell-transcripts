@@ -16,7 +16,7 @@ And now a little bit of news that you're not going to hear anywhere else, or hav
 
 Now, those of you who have Web TV might go up to my website and notice a number of things tonight. Linda Moulton Howe, we bugged her for a long time. She is a reporter on Dreamland. I was once we discovered one day Miss Idaho in the Miss USA beauty pageant, and so for weeks I bugged her, and finally she came through with photographs, sent them to me, and so I scanned them, and they're up there on the net right now. So if you want to see Linda Moulton Howe in her younger days, what a beauty she was, and still is, by the way. Those are on the website, or you might go up to my website and click on the studio cams. We have five, not five. Three cameras taking photographs of me as I do the program. I think you will particularly enjoy the shirt I'm wearing. One that every U.S. citizen should wear in any confrontation with the government anywhere. You know how they always have those jackets and shirts that say whatever they are. B.A.T.F. F.B.I. D.E.A. Somebody has sent me a T-shirt that I think says it all. It's designed to keep you alive in any domestic difficulty whatsoever. It is a black T-shirt with bright orange lettering that simply says "Civilian." And so you can see me sitting here doing the program. Also, the photographs from Egypt of the secret dig going on between the King and Queen's Chamber have now been annotated by Richard Hoagland. So now you will know what you are looking at. K R C. That's eight eight eight G O L D K R C.
 
-[00:20:43] Ross Mitchell:  
+[00:20:43] Ross Mitchell (recording):  
 Call toll free west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. This is the CBC Radio Network.
 
 [00:21:13] Art Bell:  
