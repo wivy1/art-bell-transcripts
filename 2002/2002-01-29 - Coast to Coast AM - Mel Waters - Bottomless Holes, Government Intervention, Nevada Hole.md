@@ -725,7 +725,7 @@ And we talked to truckers on CB. You know, that's real handy when you're on the 
 I haven't had any problem with it. I you know it's interesting. I guess a lot of the truckers that are listening to you aren't seeing you on your website, or so I guess they have no mental picture of you at all. So I think
 
 [00:47:38] Art Bell:  
-Well, I mean even on the radio though on CB, we were just talking on CB.
+Well, I mean even on the radio though on CB, we were just talking to them on CB.
 
 [00:47:42] Mel Waters:  
 Oh, so they heard your voice.
@@ -752,7 +752,7 @@ Well, what happened with the property?
 Well, yeah, I mean,
 
 [00:49:03] Mel Waters:  
-Okay, we'll give you the nickel tour.
+Okay, we'll give you the nickel tour, as it were.
 
 [00:49:06] Art Bell:  
 Thank you, thank you, good.
@@ -896,7 +896,7 @@ So you know, basically, I started lowering the stuff down there on a one-pound l
 By the way, did you have any help, or were you doing this all by yourself?
 
 [00:53:31] Mel Waters:  
-Well, but no, the project was conducted by myself. I didn't have, you know, assistance or anything.
+Well, but no, the project was conducted by myself. I didn't have, you know, assistance or anything else.
 
 [00:53:39] Art Bell:  
 Yeah, it was your own property anyway, right?
@@ -1409,7 +1409,7 @@ No, I was actually digging around there, you know, because I, you know, turned a
 And you know, I think about this, and nothing explains it. I mean, time travel would not explain it.
 
 [01:17:35] Mel Waters:  
-The only, you know, the only thing that I, you know, I even began to think about, you know, it's like over the years I didn't pay attention to it, but it was like, I don't know if I've noticed this, but in the middle of every intersection, you know, on the road,
+The only, you know, the only thing that I, you know, I even began to think about, you know, it's like over the years I didn't pay attention to it, but it was like, I don't know if you've ever noticed this, but in the middle of every intersection, you know, on the road,
 
 [01:17:50] Art Bell:  
 Yes,
@@ -1649,7 +1649,7 @@ That's about the neck of the woods we're talking about.
 Well, in this neck of the woods, there is one great big white blotted out area, where I presume, were I to be able to see it, and it does look like a very interesting area. Actually, there would be Mel's Hole somewhere there, huh?
 
 [01:27:51] Mel Waters:  
-Yeah, that I think that blot over there covers like a four mile by eight mile area.
+Yeah, that I think that blotch over there covers like a four mile by eight mile area.
 
 [01:27:58] Art Bell:  
 My goodness! But what a blotch!
@@ -2081,7 +2081,7 @@ It's the diameter, and apparently it is lined with that same metal, as far as yo
 You're kidding.
 
 [01:41:28] Mel Waters:  
-It is. It is solidly lined as far as you can-
+It is. It is solidly lined as far as you can see.
 
 [01:41:32] Art Bell:  
 This is not a natural hole by any stretch.
