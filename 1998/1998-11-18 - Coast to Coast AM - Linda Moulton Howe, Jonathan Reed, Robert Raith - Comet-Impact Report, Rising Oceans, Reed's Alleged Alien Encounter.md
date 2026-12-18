@@ -2823,7 +2823,7 @@ This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 [03:39:27] Art Bell:  
 The information you're hearing tonight, or any night for that matter, is presented for your consideration, and I understand that many of you feel violently one way or the other about it. That's understandable. It's very controversial material, but this is the place where you can hear it. I don't know where else you can. I'm Art Bell, and it's called Coast to Coast AM. Glad to have you along. In a moment, my guests will be right back.
 
-[03:40:16] Unknown Speaker 5:  
+[03:40:16] Unknown Speaker 5 (recording):  
 What could be more cutting edge than Art's unique guests or his phenomenal website? The answer, you. Now you, the listener, can help decide the content of the Art Bell After Dark newsletter. Send in your stories, photos, artwork, strange experiences, even news clippings. The best submissions will be published in the After Dark newsletter. You'll continue to get photos from Art's website and Art's articles, as well as stories and pictures you send in. You won't want to miss a single issue. To subscribe, call 1-800-917-4278, or send $39.95, foreign a little more, to P.O. Box 3130, Central Point, Oregon 97502. Send your submissions to the same address. Articles must be typed. Do not send originals of photo or art as submissions become property of CBC. Subscribe now. Call 1-800-917-4278. 1-800-917-4278.
 
 [03:41:13] Art Bell:  
