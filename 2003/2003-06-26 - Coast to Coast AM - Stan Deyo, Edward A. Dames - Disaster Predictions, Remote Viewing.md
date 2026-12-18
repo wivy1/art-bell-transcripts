@@ -106,7 +106,7 @@ Yes, even the Hopi have been warning about the sun causing great damage here.
 [00:20:27] Art Bell:  
 That's right. That's right. All right, all right. We're obviously up to a break point here, so hold on, Stan. We'll be right back. And what this man in the bookstore had to say beyond the wind chart thing is extremely worrisome. It's one of those scary kind of things. So get ready. That's what's coming next. Stan Deyo is my guest. A little later, Major Ed Dames from the High Desert. I'm Art Bell.
 
-[00:22:20] Ross Mitchell:  
+[00:22:20] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, Call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:23:05] Art Bell:  
@@ -378,7 +378,7 @@ You too. Bye bye.
 [00:42:35] Art Bell:  
 Stan Deyo. Coming up in a moment. The glasses get a little rosier. Major Ed Dames. I'm Art Bell.
 
-[00:43:55] Ross Mitchell:  
+[00:43:55] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:44:40] Art Bell:  
@@ -570,7 +570,7 @@ I did.
 [01:03:21] Art Bell:  
 You did. His appearance and now yours are sort of meant for each other. It's a very good segue. I mean, an awful lot of what he had to say, I should sit down and talk to you right now tonight about, and that is massive Earth changes, the kind that will take millions of lives and you know send us back to the Stone Age or something close to it. I may be you know, exaggerating a little bit here, but not too much. Ed, hold on, we're at a break point. We'll be right back with Major Ed Dames from the High Desert. I'm Art Bell.
 
-[01:05:39] Ross Mitchell:  
+[01:05:39] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:06:24] Art Bell:  
@@ -1110,7 +1110,7 @@ In other words, all the discipline, the military, and still, hold on, Ed, we're 
 [01:47:52] Art Bell:  
 Good morning, everybody. Major Ed Dames is here, and I have a bigger way to get this in. “Year of the Cat.” Love this song, and I absolutely love saxophone. And there is a piece of this that, for me, just sort of sets the brain cells all lined up together and working in perfect unison. It's just perfect saxophone, and it's right here. Gotta admit, it's kind of nice.
 
-[01:48:36] Ross Mitchell:  
+[01:48:36] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet. This is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:49:21] Art Bell:  
@@ -1389,7 +1389,7 @@ Well, we're not talking planet wide now because we don't know the zones of inund
 [02:07:49] Art Bell:  
 Well, that's another topic and one we should cover here in a moment. Those who will rape, plunder, and pillage. Major Dames is here. Good morning. I'm Art Bell.
 
-[02:09:49] Ross Mitchell:  
+[02:09:49] Ross Mitchell (recording):  
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [02:09:59] Art Bell:  
@@ -1791,7 +1791,7 @@ There, there is our progenitors. Yes, appear to be doing that.
 [02:29:39] Art Bell:  
 All right, we'll be right back.
 
-[02:31:14] Ross Mitchell:  
+[02:31:14] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033. And west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:31:59] Art Bell:  
