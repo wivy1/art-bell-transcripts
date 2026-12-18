@@ -1474,10 +1474,10 @@ I'm sure. I appreciate the plug, sir. Thank you.
 Yes, sir.
 
 [01:38:15] Art Bell:  
-Take care. I mean, I'd say there's a good chance that'll happen. They're almost sold out. First-time caller line. You're on the air. Hi.
+Bye. Take care. I mean, I'd say there's a good chance that'll happen. They're almost sold out. First-time caller line. You're on the air.
 
 [01:38:24] Caller 15:  
-Am I on?
+Hi. Am I on?
 
 [01:38:25] Art Bell:  
 Yes, sir.
