@@ -2187,8 +2187,11 @@ From Dawson Creek, British Columbia. My name is Earl.
 [02:24:57] Art Bell:  
 Whoa, all the way
 
+[02:24:58] Art Bell:  
+Up in Dawson Creek?
+
 [02:24:58] Caller 44 (Earl):  
-Up in Dawson Creek? You betcha.
+You betcha.
 
 [02:25:00] Art Bell:  
 Man, I went through Dawson Creek several times when I drove the Alcan.
