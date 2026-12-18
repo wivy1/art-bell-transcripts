@@ -702,7 +702,7 @@ Sure. So you can really see that this is distorted, and what's remarkable, and w
 [00:57:52] Art Bell:  
 All right, hold it right there, Richard. We'll be right back to you, my guest, of course, Richard C. Hoagland, and he'll be right back, and so will I.
 
-[00:58:08] Unknown Speaker 1:  
+[00:58:08] Unknown Speaker 1 (recording):  
 This is CBC.
 
 [00:58:42] Ross Mitchell (recording):  
