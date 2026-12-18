@@ -56,7 +56,7 @@ Uh huh. Thank you. Montana telephone.
 Yes. No, my telephone turned upside down. There are no three-way exit signs within 130 miles from here.
 
 [00:18:49] Art Bell:  
-About traffic lights.
+How about traffic lights?
 
 [00:18:50] Caller 1 (Mike):  
 Oh yeah, we have a few of those.
@@ -83,7 +83,7 @@ Well, on the other side, we only have one.
 We have one traffic light.
 
 [00:19:06] Caller 1 (Mike):  
-Well, must be a different Montana. There's a couple out here, but I let me tell you, I love it. It is it is great. One thing I used to listen to in an optical lab for a major wholesale company in Seattle. And there's a number of us probably still working over there now that are listening to us.
+Well, must be a different Montana. There's a couple out here, but I let me tell you, I love it. It is it is great. One thing I used to listen to you in an optical lab for a major wholesale company in Seattle. And there's a number of us probably still working over there now that are listening to us.
 
 [00:19:23] Art Bell:  
 So say hello.
@@ -573,7 +573,7 @@ I'm not kidding. Hey, it sounds good.
 Your your connection is excellent.
 
 [00:41:24] Caller 6 (Joe):  
-No, I'm not using it now, but I'd say for local.
+No, I'm not using it now, but I'd say for local long distance.
 
 [00:41:27] Art Bell:  
 Oh, you're not using it now?
@@ -722,7 +722,7 @@ And so basically, I arranged for a medical meeting back at Harvard, so that I co
 Right.
 
 [00:58:55] Walter Semkiw:  
-And I went to historical societies and the the genealogic societies, and I found a lot of information actually, and there were a lot of portraits available. And as it turned out, people do incarnate in groups, you know, based on shared karma, emotional attachments, and common goals. Well, the thing that that made so many portraits available was that, to the people in my group, were portrait painters, and so a lot of the people that I was around during that time had their portraits done. And you know, not only did I recognize myself, you know, but I started to recognize people around me in this lifetime, back in that lifetime.
+And I went to historical societies and the the genealogic societies, and I found a lot of information actually, and there were a lot of portraits available. And as it turned out, people do incarnate in groups, you know, based on shared karma, emotional attachments, and common goals. Well, the thing that that made so many portraits available was that two of the people in my group were portrait painters, and so a lot of the people that I was around during that time had their portraits done. And you know, not only did I recognize myself, you know, but I started to recognize people around me in this lifetime, back in that lifetime.
 
 [00:59:39] Art Bell:  
 You know, how how shocking was it? In other words, when you saw the portrait of yourself, how really close was it?
@@ -1228,7 +1228,7 @@ This was like one of the biggest meetings in a hundred years. It was one of the 
 Hardly. Let's hold this story. We're at the bottom of the hour. This one is for you, Doctor, and Nadia as well. Really couldn't resist. I'm Art Bell. This is Coast to Coast AM.
 
 [01:49:18] Art Bell:  
-Maybe we sing about these karmic things. notice that? You listen to the words of these songs.
+Maybe we sing about these karmic things. You ever notice that? You listen to the words of these songs.
 
 [01:49:41] Art Bell:  
 Isn't that what we're talking about? Karma. My guest is Doctor Walter Semkiw, and he says he doesn't think; he knows we reincarnate. He doesn't venture into speculation in areas beyond that. That is to say, the proof he has. I'm Art Bell.
@@ -1303,7 +1303,7 @@ So that is the answer.
 Yeah,
 
 [01:56:07] Art Bell:  
-That is the answer. That's why we don't remember. If we remember, then we would we would avoid our karmic lessons.
+That is the answer. That's why we don't remember. If we remembered, then we would we would avoid our karmic lessons.
 
 [01:56:15] Walter Semkiw:  
 Right.
@@ -1395,7 +1395,7 @@ Yes. What about what about ghosts? What about spirits? What about people who tal
 Well, I mean that stuff is real, and if you ever doubt that there's life after death, go see James Van Praagh in action. I mean, he's very amazing.
 
 [02:05:01] Art Bell:  
-Always been on the show three or four times now. Yeah, he is amazing. Yes,
+Oh, he's been on the show three or four times now. Yeah, he is amazing. Yes,
 
 [02:05:04] Walter Semkiw:  
 I mean he basically can communicate messages from deceased relatives to living relatives, and it's obvious the messages have such impact on the the living relatives that you know what he's you know communicating
@@ -1485,7 +1485,7 @@ No way he could have known this,
 Right? And and
 
 [02:09:41] Art Bell:  
-The doctor, hold on, we'll come right back to that after the break, and maybe phone calls as well. I'm Art Bell. What do you think, folks? Interesting.
+The doctor, hold on, we'll come right back to that after the break, and maybe do some phone calls as well. I'm Art Bell. What do you think, folks? Interesting.
 
 [02:09:53] Art Bell:  
 I think so.
@@ -1914,7 +1914,7 @@ Good morning, Art. Hi. Also surprised. I'm on Radio CC Radio. We're on a commerc
 There is.
 
 [02:37:56] Caller 13 (Robert):  
-Oh, anyhow, I was sort of thinking that that there's quite a bit of a possibility. First, on Robert from North Hollywood, California.
+Oh, anyhow, I was sort of thinking that that there's quite a bit of a possibility. First of all, I'm Robert from North Hollywood, California.
 
 [02:38:03] Art Bell:  
 Yes, sir.
