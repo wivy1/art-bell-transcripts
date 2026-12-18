@@ -397,7 +397,7 @@ Well, we live in a- You tell them out there. We live in a pretty strange place h
 Most certainly do. Absolutely, strange and wonderful.
 
 [00:31:34] Art Bell:  
-All right. Well, thanks for giving the station a plug and have a good morning. You're welcome. Take care. All right. As a KNYE listener, that's 95.1 here in Pahrump. Wildcard line, you're on the air. Hello.
+All right. Well, thanks for giving the station a plug and have a good morning. You're welcome. Take care. All right. That's a KNYE listener. That's 95.1 here in Pahrump. Wildcard line, you're on the air. Hello.
 
 [00:31:46] Caller 5 (Tim):  
 Yeah. Good evening, Art. It's your Learjet Tim from up here in Cold Lake, Alberta.
@@ -454,7 +454,7 @@ You got it. First of all, I just want to say I listen to you as much as I can ev
 Really?
 
 [00:34:19] Caller 6:  
-Yeah, yeah. It's a lot of fun. It's nice way for me to get away from my business and just drive and just listening to all the cool things that are going on.
+Yeah, yeah. It's a lot of fun. It's nice way for me to get away from my business and just drive and just listen to all the cool things that are going on.
 
 [00:34:27] Art Bell:  
 I understand that. Night driving is my favorite in all the world. I would rather drive at night than during the day, any day.
@@ -559,7 +559,7 @@ Yes. Well, that's because people who investigate the unusual and are open minded
 This is true.
 
 [00:37:21] Art Bell:  
-Ah, so you know I can't make any promises, but you know I get all kinds of guests here, so you never know. You never know. I'm reminding you again. Tomorrow night is Ghost to Ghost. Now listen to me closely. We only take the best, scariest ghost stories. And there's so much, so such a plethora of ghost stories available that we can afford to be choosy. So if you only have a mediocre ghost story, don't call. If you have a premium ghost story, then call. That'll be tomorrow night, Ghost to Ghost, all the way. If you have encountered, you don't want to say the living dead because you know they're not really living, not in the physical sense. But if you have encountered that which was alive in the physical sense at one point. Then tomorrow night is your night. First-time caller line, you are on the air. Hello.
+Ah, so you know I can't make any promises, but you know I get all kinds of guesses here, so you never know. You never know. I'm reminding you again. Tomorrow night is Ghost to Ghost. Now listen to me closely. We only take the best, scariest ghost stories. And there's so much, so such a plethora of ghost stories available that we can afford to be choosy. So if you only have a mediocre ghost story, don't call. If you have a premium ghost story, then call. That'll be tomorrow night, Ghost to Ghost, all the way. If you have encountered, you don't want to say the living dead because you know they're not really living, not in the physical sense. But if you have encountered that which was alive in the physical sense at one point. Then tomorrow night is your night. First-time caller line, you are on the air. Hello.
 
 [00:38:24] Caller 8 (Mark):  
 Hi. Hi. Hi. My name is Mark, and I'm actually a pretty new listener to your show.
