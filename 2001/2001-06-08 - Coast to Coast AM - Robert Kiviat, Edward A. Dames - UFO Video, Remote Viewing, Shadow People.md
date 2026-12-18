@@ -1393,7 +1393,7 @@ I think you would, Ed. We got to go. We will be back. We'll talk a little bit ab
 Major Ed Dames is here. We've talked about several critical things already and a whole lot of surprises already. Coming up, we're going to have a little talk about our weather. They know all about Houston, where our affiliate has broken away from normally carrying this program to carry information on what's happening around Houston, where they're just more or less going underwater from a system that's more or less just sitting right over them and has been and went virtually undetected till it happened. As our weather continues to get stranger and stranger, even U.S. News and World Report, February 5th edition, said it well on the cover. It just simply said scary weather. All right, here we go. We're about to take on the sound, the weather. I just want to ask about it, Ed, because it's really getting bad. The weather extremes in this country right now are as they have never been before. The concern about global warming in all scientific reports I'm now reading. In fact, I read earlier today the president is now prepared to get on the global warming bandwagon. President Bush, of all people, Mister Coal and Oil, now says he's going to get on it. Way he read the last presidential approval ratings, and in the environmental areas he didn't do too well. So anyway, he's on board. He says now, and it appears to be pretty scary and pretty real. And I know you've done some work on our weather, Ed. Seems to be changing awfully fast now, Ed. What does that mean?
 
 [02:10:35] Ed Dames:  
-In the short term, in terms of technical remote viewing survey, geophysical survey of what's going on otherwise, over the last eight or nine years of work, we've seen that there's a tremendous the linkage between the sun, Earth's sun,
+In the short term, in terms of technical remote viewing survey, geophysical survey of what's going on weatherwise, over the last eight or nine years of work, we've seen that there's a tremendous the linkage between the sun, Earth's sun,
 
 [02:10:52] Art Bell:  
 Right.
@@ -1513,7 +1513,7 @@ Yes, years ago, my remote viewer, my remote viewing team was contracted by him t
 Now you know the scientists said are saying that the ozone layer will replenish itself when we stop putting CFCs by the tonful into the atmosphere. Why there would be a period of time, the scientists said, and then the ozone would begin to replenish itself. Well, the holes are getting bigger and bigger still. Nobody's seen any replenishment yet, and you're saying they're not.
 
 [02:18:07] Ed Dames:  
-I stand by that. Negative. That's not. It's not going to happen. We are not going to be able to repair the damage in the ozone layer. It does not appear to be just a natural periodic, cyclic thing in terms of geophysics. It appears that the damage, that if it is a cycle, that is the ebb and the flow of the ozone hole, we have aggravated it. Us humans have aggravated to the point where it cannot and will not, according to remote viewing over the horizon work, will not reestablish equilibrium. Earth will not reestablish homeostasis, and the ozone layer will decay and degraded to the point where tremendous damage will be done, and that damage will be primarily the greatest amount of damage will be to the upper few feet of the ocean phytoplankton, the very bottom of the food chain for the world, and that will start the very serious chain of events. Now, right now, you've seen over the years. I've been jumping up and down about frogs' eggs.
+I stand by that. Negative. That's not. It's not going to happen. We are not going to be able to repair the damage in the ozone layer. It does not appear to be just a natural periodic, cyclic thing in terms of geophysics. It appears that the damage, that if it is a cycle, that is the ebb and the flow of the ozone hole, we have aggravated it. Us humans have aggravated it to the point where it cannot and will not, according to remote viewing over the horizon work, will not reestablish equilibrium. Earth will not reestablish homeostasis, and the ozone layer will decay and degraded to the point where tremendous damage will be done, and that damage will be primarily the greatest amount of damage will be to the upper few feet of the ocean phytoplankton, the very bottom of the food chain for the world, and that will start the very serious chain of events. Now, right now, you've seen over the years. I've been jumping up and down about frogs' eggs.
 
 [02:19:10] Art Bell:  
 Yes.
@@ -1606,7 +1606,7 @@ Yeah.
 Let's not kid ourselves here.
 
 [02:23:54] Art Bell:  
-I guess I haven't. Well, in a way, I have. I'm like everybody else. Even as in my face, as it always is, you know, day-to-day life goes on, and there are other things that you've got to tend to in life,
+I guess I haven't. Well, in a way, I have. I'm like everybody else. Even as in my face, as it always is, you know, day-to-day life, Ed, goes on, and there are other things that you've got to tend to in life,
 
 [02:24:07] Ed Dames:  
 And there's something worse.
