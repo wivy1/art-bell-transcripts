@@ -350,7 +350,7 @@ And you know, another interesting thing in terms of physical evidence, I would p
 Creating these impressions.
 
 [00:34:39] Linda Moulton Howe:  
-And making these impressions in the stone. And if so, that would involve some kind of frequency or heat. And to make that link, I would think may be difficult, but nevertheless, these photographs are quite interesting. They're very circular, and he said there's many of these depressions in this one particular area where this flat top mesa is above the valley where all this phenomena has occurred.
+And making these impressions in the stone. And if so, that would involve some kind of frequency or heat. And to make that link, I would think it may be difficult, but nevertheless, these photographs are quite interesting. They're very circular, and he said there's many of these depressions in this one particular area where this flat top mesa is above the valley where all this phenomena has occurred.
 
 [00:35:05] Art Bell:  
 One wonders why these hot spots develop. The ranch, you know about that. That's right. You know, Billy Meier. If there's anything to all of that, and these other various places around the globe all of a sudden get really hot, and you've got to ask yourself why.
@@ -788,7 +788,7 @@ I think there will be a time when they're going to make themselves known. I real
 You believe they're here now?
 
 [01:11:51] Sylvia Browne:  
-Oh, I do. I really do, and I don't think they walk around with just great big eyes and skinny bodies and funny looking. You know, I mean, I think they-it's like the Mothman prophecies. If you've ever read that, you know, I mean, they had that show up with Richard Gere that didn't even come close to what the book was. But I think that there is some that are short and tall, and you know, fat and thin, and they have to look like us, otherwise we'd say, "There's one," you know. I mean, come on.
+Oh, I do. I really do, and I don't think they walk around with just great big eyes and skinny bodies and funny looking. You know, I mean, I think they-it's like the Mothman prophecies. If you've ever read that, you know, I mean, they had that show with Richard Gere that didn't even come close to what the book was. But I think that there is some that are short and tall, and you know, fat and thin, and they have to look like us, otherwise we'd say, "There's one," you know. I mean, come on.
 
 [01:12:23] Art Bell:  
 Do you believe? Do you believe that evil is a that there's really a devil? I mean, instead of asking you whether I think there's God, I guess you obviously do. You mentioned it earlier. Do you think there's really a devil?
