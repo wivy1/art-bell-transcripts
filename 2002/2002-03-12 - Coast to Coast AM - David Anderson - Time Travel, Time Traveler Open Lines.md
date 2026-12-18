@@ -173,7 +173,7 @@ Because it's a rough tumble to deal with, but I'm running and staying strong in 
 What makes you want to get involved in politics? That really is what it is. It's politics, you know.
 
 [00:08:54] Caller 1 (Connor):  
-Well, the main reason I want to get involved in politics is because I basically care for people in my school. That's not just a crap answer. I mean,
+Well, the main reason I want to get involved in politics is because I basically care for the people in my school. That's not just a crap answer. I mean,
 
 [00:09:02] Art Bell:  
 Yeah, but it sounds like a crap answer. You've got to come up with a new way to say it. I think Clinton had what? I feel your pain.
