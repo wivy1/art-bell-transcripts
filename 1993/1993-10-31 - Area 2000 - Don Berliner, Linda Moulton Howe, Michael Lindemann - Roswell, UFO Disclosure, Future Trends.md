@@ -259,7 +259,7 @@ Right. Well, thanks, and I know that Don Berliner also has deep knowledge about 
 [00:25:42] Art Bell:  
 All right, Linda, thank you. This is one hour, and at just one moment, Don Berliner.
 
-[00:26:03] Unknown Speaker 2:  
+[00:26:03] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:26:03] Art Bell:  
@@ -565,7 +565,7 @@ I haven't. No, I don't see any particular evidence of evil intent. And there aga
 [00:53:26] Art Bell:  
 All right, Don, I'm going to ask you to rest, to sit down and rest for five minutes, and we'll do a newscast and come back and open the telephones and let some people talk with you. How's that? Don Berliner is my guest. Stay right there, Don. We'll be back. You're listening to Area 2000, an occurrence on Sunday evening each, beginning at eight o'clock, eight till ten o'clock each Sunday. I'm Art Bell. There's more with Don Berliner in a moment.
 
-[00:54:03] Unknown Speaker 2:  
+[00:54:03] KDWN Station ID:  
 Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:54:11] Art Bell:  
@@ -912,7 +912,7 @@ But there's such a wide variety of designs and crop formations that you could fi
 [01:18:45] Art Bell:  
 Crop formation. That's a good question, Don. Hang on just one second while I ID the station here. Don Berliner is my guest. This is Area 2000
 
-[01:18:58] Unknown Speaker 2:  
+[01:18:58] KDWN Station ID:  
 From Jackie Gaughan's Plaza Downtown. This is KDWN Las Vegas.
 
 [01:19:02] Art Bell:  
