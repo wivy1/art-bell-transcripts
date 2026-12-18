@@ -185,7 +185,7 @@ I'd like to see it myself. I've got some of the other missions that Hamilton's f
 I understand. I'm holding this right now. With respect for Richard Hoagland, I would love to make an AVI file of it and upload it. And if he gives me permission, I will.
 
 [00:14:56] Caller 3 (John):  
-Yeah, I understand. Tom King's Otney Chapter House has got four minutes it on his homepage. Oh, does he? Yes, because when I sent the copy to Bill,
+Yeah, I understand. Tom King's Otney Chapter House has got four minutes of it on his homepage. Oh, does he? Yes, because when I sent the copy to Bill,
 
 [00:15:06] Art Bell:  
 Is it of what I'm talking about?
@@ -341,10 +341,10 @@ Hi. Art Bell.
 Yes.
 
 [00:23:12] Caller 5 (Bob):  
-Oh, this is Bob, Tacoma,
+Oh, this is Bob from Tacoma, Washington.
 
 [00:23:14] Art Bell:  
-How are you?
+Hello, Bob. How are you?
 
 [00:23:15] Caller 5 (Bob):  
 Okay. Enjoy your show. Thank you. The guy that was on tonight was really kind of interesting in so much as you know he just didn't display any ego whatsoever. I thought that was kind of unique. But the reason I'm calling we're about the same age. Do you remember a show called You
@@ -380,7 +380,7 @@ Nobody's ever brought this up. I vaguely recall something about objects over Rai
 Well, I think if somebody would try to get back in the archives of that show, you know, you'd have something there that you're looking for.
 
 [00:24:34] Art Bell:  
-All right. I appreciate the call. Thank you. Sure. I remember You Asked for It. Me. I am 52 that show well. I watched it faithfully every week, as we all did, with a lot of other shows. Wildcard line, you're on the air.
+All right. I appreciate the call. Thank you. Sure. I remember You Asked for It. Me. I am 52 years old, and I recall that show well. I watched it faithfully every week, as we all did, with a lot of other shows. Wildcard line, you're on the air.
 
 [00:24:52] Caller 6:  
 Hi. KQMS, Redding, California. Morning. I'm sorry I called you pointy headed yesterday.
@@ -491,7 +491,7 @@ Hi, Art. This is Kent from Ankeny, Iowa. I was just wondering. Any more informat
 Not particularly. And people ask me that all the time. Strange Universe reran the show on it here the other day. Yeah. And no, as far as I know, Mel is sipping martinis somewhere in Australia. Oh, I'll be having fun. Probably.
 
 [00:29:37] Caller 7 (Kent):  
-Well, I mean, I have no idea if you know it's true or not, but certainly it's possible. And the reason I say that is there's a town in Pennsylvania called Centralia, and back in '87, my grandfather died. Into our family, we went to Centralia, which was his boyhood hometown, and they had a sinkhole where they had dropped. I don't remember the exact number. I think it was two. This sinkhole.
+Well, I mean, I have no idea if you know it's true or not, but certainly it's possible. And the reason I say that is there's a town in Pennsylvania called Centralia, and back in '87, my grandfather died. Into our family, we went to Centralia, which was his boyhood hometown, and they had a sinkhole where they had dropped. I don't remember the exact number. I think it was two boxcars into the sinkhole.
 
 [00:30:03] Art Bell:  
 Really?
@@ -593,7 +593,7 @@ Well, we did it before.
 Yeah. So we're going to do it again, maybe. Okay. All right.
 
 [00:35:30] Art Bell:  
-All right. Thank you. Now, there's a lot that can go wrong. And now we have word again. I'll read the headline without going through the whole story. Dust storm menaces Mars probe landing site. This is an unusual, never before seen at this time of year, massive dust storm that could turn into a global event on Mars. Is not going to see much if it is enveloped in a dust storm, is it? First time caller line, you're on the air.
+All right. Thank you. Now, there's a lot that can go wrong. And now we have word again. I'll read the headline without going through the whole story. Dust storm menaces Mars probe landing site. This is an unusual, never before seen at this time of year, massive dust storm that could turn into a global event on Mars. Now, Pathfinder is not going to see much if it is enveloped in a dust storm, is it? First time caller line, you're on the air.
 
 [00:36:10] Caller 10 (David):  
 Hi, Mr. Bell.
@@ -638,7 +638,7 @@ Exactly, Trey. Is that right? And one other question: Have you heard anything ab
 Well, I was going to ask you. I'm. You're there.
 
 [00:37:24] Caller 10 (David):  
-Haven't heard a thing. Nothing in the papers. And I have a cousin who lives in Russellville, which is an hour and a half south, and it was never anything in the newspapers up there about it. Never, nothing, and they couldn't get any information.
+Haven't heard a thing. Nothing in the papers. And I have a cousin who lives in Russellville, which is an hour and a half south, and there was never anything in the newspapers up there about it. Never, nothing, and they couldn't get any information.
 
 [00:37:40] Art Bell:  
 Well, no, it's interesting that you would bring it up again. I have nothing to tell you, and as I said, I was hoping you would tell me.
@@ -665,7 +665,7 @@ All right. Take care. As you know, Mir has more trouble. The oxygen generator, t
 Toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:40:20] Art Bell:  
-Actually, events generally lately have been taking my breath away, and I have this funny feeling that we're really in for an interesting month or two ahead. A really interesting month or two ahead. Sometimes that's the way events come on, almost like they're in slow motion. Top of the morning, everybody.  Well, this is an interesting fax that I've got here. Hi, I just wanted to tell you what a great show you have tonight with regard to the STS-80 video and the anomalous object caught on the storm chasers video. Wanted to let you know I'm an ex NASA contractor. STS-80 was the last mission I worked. I worked in Johnson TV control room as a television engineering technician at Johnson Space Center here in Houston. I worked a lot of missions and have watched hundreds of hours of live downlink video from the orbiter. I did digital color correction on the video as it came down before it was disseminated to NASA TV and over to Mission Control. We made duplication of all the downlinked video and audio onto broadcast quality masters for various NASA customers and archival purposes. I got reduction of force in January, and I will check and see if I have any additional footage on that mission. If you have any questions about NASA and its handling of video, feel free to contact me. I was with the Television Systems Service Contract at Johnson Space Center since 1990, and I worked a lot of missions. Would you please withhold my name if you mention my facts? Yes, I will. He supplies me with telephone numbers and all the pertinent data to get hold of him. So, you bet I will, my friend. Thank you, and we will follow up on my you are on the air. Good morning.
+Actually, events generally lately have been taking my breath away, and I have this funny feeling that we're really in for an interesting month or two ahead. A really interesting month or two ahead. Sometimes that's the way events come on, almost like they're in slow motion. Top of the morning, everybody.  Well, this is an interesting fax that I've got here. Hi, I just wanted to tell you what a great show you have tonight with regard to the STS-80 video and the anomalous object caught on the storm chasers video. Wanted to let you know I'm an ex NASA contractor. STS-80 was the last mission I worked. I worked in Johnson TV control room as a television engineering technician at Johnson Space Center here in Houston. I worked a lot of missions and have watched hundreds of hours of live downlink video from the orbiter. I did digital color correction on the video as it came down before it was disseminated to NASA TV and over to Mission Control. We made duplication of all the downlinked video and audio onto broadcast quality masters for various NASA customers and archival purposes. I got reduction of force in January, and I will check and see if I have any additional footage on that mission. If you have any questions about NASA and its handling of video, feel free to contact me. I was with the Television Systems Service Contract at Johnson Space Center since 1990, and I worked a lot of missions. Would you please withhold my name if you mention my facts? Yes, I will. He supplies me with telephone numbers and all the pertinent data to get hold of him. So, you bet I will, my friend. Thank you, and we will follow up. On my international line, you are on the air. Good morning.
 
 [00:42:48] Caller 11 (Scott):  
 Good morning, Art. My name is Scott, and I'm calling from Coquitlam, British Columbia. I'm just trying to get away from my wife's bedroom so I don't wake her up.
@@ -757,7 +757,7 @@ Well, I, sir, I certainly could have, but I promised Mel that I would not do tha
 Well, since he's no longer to be seen or heard from, it wouldn't be kind of after the fact anyway.
 
 [00:52:08] Art Bell:  
-Would it? How could it hurt him? Well, what would? Well, yes, it could hurt him because if they had the phone number, they could at least find out who had that phone number then and identify him. And he didn't want to be identified. So I mean, it's like a promise is a promise. I, you know, a lot of times when you deal who've got strange or unusual stories-they don't want the exposure of the press rushing in. They don't want that. In fact, frankly, Mel came on my program with incredible hesitation. If you recall.
+Would it? How could it hurt him? Well, what would? Well, yes, it could hurt him because if they had the phone number, they could at least find out who had that phone number then and identify him. And he didn't want to be identified. So I mean, it's like a promise is a promise. I, you know, a lot of times when you deal with people who've got strange or unusual stories-they don't want the exposure of the press rushing in. They don't want that. In fact, frankly, Mel came on my program with incredible hesitation. If you recall.
 
 [00:52:43] Caller 13 (Arnie):  
 Well, at least he made it sound that way.
@@ -805,7 +805,7 @@ Doubt that. Ah, that wouldn't be my first guess.
 Okay. The other question, maybe you could ask Richard Hoagland. This is, what is directly, like 108 and 80 degrees, you know, on the other side of Earth, underneath the pyramids.
 
 [00:54:24] Art Bell:  
-The pyramids. All right. Well, Richard could answer that, I suppose. In other words, on the exact opposite side of the Earth. You know, I always thought it'd be cool if you could actually drill a hole through the Earth. Wouldn't that be neat? And have a trans-Earth, China or wherever. Wonder if anybody has ever contemplated such a thing. Just begin digging, keep digging. I am told the pressure would collapse the hole, and it couldn't be done. And I suppose that's true. But interesting concept, huh? The Earth, in circumference is a very great distance. But if you could actually bore straight through it, well, you get the idea. West of the Rockies, you're on the air. Hi. Going once, going twice, gone. East of the Rockies, you're on the air.
+The pyramids. All right. Well, Richard could answer that, I suppose. In other words, on the exact opposite side of the Earth. You know, I always thought it'd be cool if you could actually drill a hole through the Earth. Wouldn't that be neat? And have a trans-Earth, China or wherever. Wonder if anybody has ever contemplated such a thing. Just begin digging, keep digging. I am told the pressure would collapse the hole, and it couldn't be done. And I suppose that's true. But it's an interesting concept, huh? The Earth, in circumference is a very great distance. But if you could actually bore straight through it, well, you get the idea. West of the Rockies, you're on the air. Hi. Going once, going twice, gone. East of the Rockies, you're on the air.
 
 [00:55:25] Caller 15:  
 Yeah, how you doing, Art?
