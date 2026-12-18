@@ -50,7 +50,7 @@ Sure.
 At the last minute. Listen, this- Tomorrow night at the Pickwick Center, at 1001 Riverside Drive in Burbank, I'm going to be presenting Rods, the Mysterious Object, and showing some of the latest stuff we got. I mean, I got some footage from Fox TV that was shot at the cave this last April.
 
 [00:17:49] Art Bell:  
-The Cape.
+The cave?
 
 [00:17:50] Jose Escamilla:  
 It's the most incredible footage ever. I mean, the high-velocity rods like you've never seen. I'm going to send a dub off to you tomorrow.
@@ -310,10 +310,10 @@ Well, all right, back now to Albert Taylor, and Albert, I'm going to say this po
 Right.
 
 [00:47:06] Art Bell:  
-Or what may be there, and so they think some of what you said is a bunch of crap.
+Or what may be there, and so they think some of what you've said is a bunch of crap.
 
 [00:47:13] Albert Taylor:  
-Right. Yeah. I know, I have no reason to steer it in either direction. Just having worked there for so long, and I'm a space enthusiast, and that's where I'm coming from. I'm someone- I love spacecraft, I love exploration, and all of that. And I got to see the political machine from within, and I remember the layoffs, I remember the redesign. I was part of that, and I remember how we were all running around saying, but it won't be able to do this. I remember how people were being fired and walked off the compound because their part of the space station no longer existed. And so it's not just- I don't- I'm not talking about the- from a media standpoint. I'm talking about actually hands on, and I was there working on the hardware.
+Right. Yeah. I, you know, I have no reason to steer it in either direction. Just having worked there for so long, and I'm a space enthusiast, and that's where I'm coming from. I'm someone- I love spacecraft, I love exploration, and all of that. And I got to see the political machine from within, and I remember the layoffs, I remember the redesign. I was part of that, and I remember how we were all running around saying, but it won't be able to do this. I remember how people were being fired and walked off the compound because their part of the space station no longer existed. And so it's not just- I don't- I'm not talking about the- from a media standpoint. I'm talking about actually hands on, and I was there working on the hardware.
 
 [00:47:59] Art Bell:  
 I hear you. When I-
@@ -376,7 +376,7 @@ I'm open-minded about all of this.
 I can't say for sure what happened and what Neil and Michael Collins and Buzz and everybody else actually know that they haven't shared with the public. But I can tell you this: I was- I have had a secret clearance since I was 17 years old. I'm 43 now. I have worked on things that probably no one will even talk about, and if they do, you won't see it for another 20 to 30 years.
 
 [00:50:56] Art Bell:  
-Let me lay this on you. I've got a friend in Hawaii who is a television reporter, and though it's not for me, God bless TV. I have nothing against television except where I'm part of it. But he went and covered a speech, a discussion with Buzz Aldrin, and at the end of the presentation, Buzz Aldrin unveiled a big picture of a gray alien, you know, typical gray. And his final comment to the audience was, "They are out there." And there was a sort of nervous little chuckle that went through the audience, and nobody, because it was the end, nobody got to really ask him what he meant by that or whether it was supposed to be some kind of joke, or-
+Let me lay this on you. I've got a friend in Hawaii who is a television reporter, and though it's not for me, God bless TV. I have nothing against television except where I'm part of it. But he went and covered a speech, a discussion with Buzz Aldrin, and at the end of the presentation, Buzz Aldrin unveiled a big picture of a gray, a gray alien, you know, typical gray. And his final comment to the audience was, "They are out there." And there was this sort of nervous little chuckle that went through the audience, and nobody, because it was the end, nobody got to really ask him what he meant by that or whether it was supposed to be some kind of joke, or-
 
 [00:51:46] Albert Taylor:  
 Ah.
@@ -409,7 +409,7 @@ Right. And he was stonewalled. I mean, so I don't think- I think the only way th
 Let me tell you something. NIDS, which is financed by Bob Bigelow, recently did a study and asked the high-end percentage of the public, a big survey with a very small error margin. They asked people in the survey, "If there is extraterrestrial life out there, do you think the government would hide it?"
 
 [00:54:22] Albert Taylor:  
-Okay. Okay.
+Oh, definitely.
 
 [00:54:23] Art Bell:  
 The answer came back: eight out of ten said absolutely.
