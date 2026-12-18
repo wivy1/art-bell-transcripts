@@ -973,7 +973,7 @@ Definitely, we're in a realization now of timeless awareness. We're in the reali
 Well, I'm not saying that American natives, for example, are remote-viewed. However, American natives relate what they know or what they think is going to happen, not by times, but by events. When you see this, then you can expect so and so to follow. That's the way they relate how they understand Earth changes will unfold as well. Isn't that right?
 
 [02:08:35] J. J. Hurtak:  
-Yes, it's basically seen time like a great river coming through the cosmos, not looking much at the points, but seeing the whole area of what is happening with the collective.
+Yes, it's basically seeing time like a great river coming through the cosmos, not looking much at the points, but seeing the whole area of what is happening with the collective.
 
 [02:08:48] Art Bell:  
 Exactly. So all of these different disciplines and different people of different cultures may be doing the same thing, going ultimately to the same place, in different ways. Is that fair?
@@ -1203,7 +1203,7 @@ Right. Now, mind you, we've had composers and musicians. Some of them are very r
 Understood, caller. Anything else?
 
 [02:29:31] Caller 2:  
-I was, yeah. I guess there's a follow-up to what I had asked: if there are parts of the government that are supportive of this kind of work, or for that matter, parts of the government that are specifically unsupportive.
+I was, yeah. I guess there's a follow-up to what I had asked: if there are parts of the government that are supportive of this kind of work, or for that matter, any other parts of the government that are specifically unsupportive.
 
 [02:29:44] Art Bell:  
 Yes, that's very a very good question. Are there very supportive portions, and conversely, very unsupportive ones?
