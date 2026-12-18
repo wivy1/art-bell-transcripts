@@ -2175,7 +2175,7 @@ Well, this man is a Hawaiian. That's not surprising, since I was living in Hawai
 Oh yes.
 
 [02:24:49] Hank Wesselman:  
-And California is covered with rainforest. This man is essentially living on the coast of the last excuse me, the last continent of America. Now, you know, when I think of my scientific reputation going down the drain, you know, you know, how would I make such wild claims? Well, in fact, my books are a very careful investigation of a very bizarre ongoing psychic phenomenon, which still goes on for me to this day. In my third book, *Visionseeker*, there's a chapter called "The Gateway to Transcendent Experience," in which the universe dropped something absolutely extraordinary into my lap-the scientific validation of these altered state experiences. In 1996, after my first book was published, I got a large envelope from the University of Illinois at Chicago School of Public Health.
+And California is covered with rainforest. This man is essentially living on the coast of the lost, excuse me, the lost continent of America. Now, you know, when I think of my scientific reputation going down the drain, you know, you know, how would I make such wild claims? Well, in fact, my books are a very careful investigation of a very bizarre ongoing psychic phenomenon, which still goes on for me to this day. In my third book, *Visionseeker*, there's a chapter called "The Gateway to Transcendent Experience," in which the universe dropped something absolutely extraordinary into my lap-the scientific validation of these altered state experiences. In 1996, after my first book was published, I got a large envelope from the University of Illinois at Chicago School of Public Health.
 
 [02:25:45] Art Bell:  
 Yes,
