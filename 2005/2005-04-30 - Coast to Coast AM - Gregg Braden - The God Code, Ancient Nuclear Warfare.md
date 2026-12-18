@@ -161,7 +161,7 @@ I just wanted to say wow on the ham radio.
 Oh, you could hear the difference. I see. I wasn't sure whether it would come through the radio or not.
 
 [00:28:46] Caller 3 (Mark):  
-Well, it leaps through the AM radio.
+Well, at least through the AM radio.
 
 [00:28:48] Art Bell:  
 So you could tell the difference.
