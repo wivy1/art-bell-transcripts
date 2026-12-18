@@ -4,7 +4,7 @@
 **Topics:** Ghost Stories, Ghost to Ghost  
 
 [00:00:26] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning. In the darkness of a Halloween night, thank you for being here, everybody. This is the 2003 annual edition of Ghost to Ghost AM, always on Halloween night. I want to thank George and Premiere, of course, for the opportunity to host the annual Ghost to Ghost program. And I want to remind the rest of the audience that I'm also here on Saturday and Sunday nights. Now, I don't know if you knew that or not, but I am here on Saturday and Sunday nights. Matter of fact, tomorrow night is going to be Whitley Strieber, and then Sunday night is going to be John Lear. John Lear has not done a radio interview in many years. John Lear is the son of Bill Lear, who invented actually the Learjet. Of course, John has many hours in commercial jet aircraft, and boy, does he have a lot to say. So that's going to occur well Saturday, Whitley, and he's going to be talking about the sun and an awful lot of things that happened to him early in his life that he's just discovered. Very, very interesting stuff. And then Sunday, John Lear. So, if your radio station doesn't get Saturday, Sunday version of Coast, call them up and say, "What's up?" You know, get a Saturday and Sunday. Now, Ghost to Ghost, there will be no guest tonight. This program is entirely caller-driven. Either I will call you because you have sent me a ghost story and your phone number, or you will call me. Either way, the subject is only one, and that's ghosts. Are they an important subject? Yes, not just tonight, but 365 days a year, because you know it may answer the question, the biggest question really in our life, and that is, do we have eternal souls which survive our physical death, inevitable and crawling up minute by minute for all of us? Is there something that comes after this? It's the biggest question in the world. So, is it an important subject? Yes. And those stories that I want from you are the very best, nothing but the best, the scariest, the most frightening of all the stories that might be told, because I know they've well. How do I know so many have happened? Because I have received thousands, thousands of emails and ghost stories. I've selected a few, and we will take, of course, from the phone some number tonight. But is it an important question? Is there any more important question in this life than whether we have, whether that's it, whether it's the worms in and out, or whether there's actually something that comes after this? Well, the stories are going to roll tonight. In a moment, we begin Ghost to Ghost. If you have big orange Halloween cojones, you might want to turn the lights off and sort of provide a setting for what's to come, because that's part of it. And people do enjoy being scared. I enjoy being scared, and so I turn out lights. And this program generally scares the hell out of me. Shall we begin? First time caller line, you're on the air. Hi there.
+From the high desert and the great American Southwest, I bid you all good evening, good morning. In the darkness of a Halloween night, thank you for being here, everybody. This is the 2003 annual edition of Ghost to Ghost AM, always on Halloween night. I want to thank George and Premiere, of course, for the opportunity to host the annual Ghost to Ghost program. And I want to remind the rest of the audience that I'm also here on Saturday and Sunday nights. Now, I don't know if you knew that or not, but I am here on Saturday and Sunday nights. Matter of fact, tomorrow night is going to be Whitley Strieber, and then Sunday night is going to be John Lear. John Lear has not done a radio interview in many years. John Lear is the son of Bill Lear, who invented actually the Learjet. Of course, John has many hours in commercial jet aircraft, and boy, does he have a lot to say. So that's going to occur well Saturday, Whitley, and he's going to be talking about the sun and an awful lot of things that happened to him early in his life that he's just discovered. Very, very interesting stuff. And then Sunday, John Lear. So, if your radio station doesn't get Saturday, Sunday version of Coast, call them up and say, "What's up?" You know, get a Saturday and Sunday. Now, Ghost to Ghost, there will be no guest tonight. This program is entirely caller-driven. Either I will call you because you have sent me a ghost story and your phone number, or you will call me. Either way, the subject is only one, and that's ghosts. Are they an important subject? Yes, not just tonight, but 365 days a year, because you know it may answer the question, the biggest question really in our life, and that is, do we have eternal souls which survive our physical death, inevitable and crawling up minute by minute for all of us? Is there something that comes after this? It's the biggest question in the world. So, is it an important subject? Yes. And those stories that I want from you are the very best, nothing but the best, the scariest, the most frightening of all the stories that might be told, because I know they've happened. Well, how do I know so many have happened? Because I have received thousands, thousands of emails and ghost stories. I've selected a few, and we will take, of course, from the phone some number tonight. But is it an important question? Is there any more important question in this life than whether we have, whether that's it, whether it's the worms in and out, or whether there's actually something that comes after this? Well, the stories are going to roll tonight. In a moment, we begin Ghost to Ghost. If you have big orange Halloween cojones, you might want to turn the lights off and sort of provide a setting for what's to come, because that's part of it. And people do enjoy being scared. I enjoy being scared, and so I turn out lights. And this program generally scares the hell out of me. Shall we begin? First time caller line, you're on the air. Hi there.
 
 [00:04:08] Caller 1 (Virginia):  
 Hi.
@@ -745,7 +745,7 @@ And on like hot dog packages, they have the little Wienermobile on. If you ever 
 Yes.
 
 [00:45:59] Caller 6 (Cindy):  
-And she said, ' If that isn't a message from Dad, you know, I don't know what is because we didn't get to say goodbye to him. And so I said, ' Well, that is really strange because most people in their lifetime will never see this car that drives around with the big hot dog on top. And so that kind of tweaked her out, but she felt it was a message. Well, I'm a school teacher, and after the funeral, I came back to Dallas, and my first day back at school, I'm a high school art teacher. One of my students was looking through a big box of old magazines for an idea for an art project, and just this was my first day back from the funeral. Out of the blue, the student says to me, "I don't know why, but I just found a picture in an old magazine of a Wienermobile."
+And she said, ' If that isn't a message from Dad, you know, I don't know what is because we didn't get to say goodbye to him. And so I said, ' Well, that is really strange because most people in their lifetime will never see this car that drives around with a big hot dog on top. And so that kind of tweaked her out, but she felt it was a message. Well, I'm a school teacher, and after the funeral, I came back to Dallas, and my first day back at school, I'm a high school art teacher. One of my students was looking through a big box of old magazines for an idea for an art project, and just this was my first day back from the funeral. Out of the blue, the student says to me, "I don't know why, but I just found a picture in an old magazine of a Wienermobile."
 
 [00:46:41] Art Bell:  
 I know that might do it for me.
@@ -781,7 +781,7 @@ Now it gets a little more strange. I'm almost finished. Okay. I decide I'm going
 Mm-hmm.
 
 [00:47:32] Caller 6 (Cindy):  
-And so I have it in my hands, and I come home, and my mother watched my daughter, who is about seven at the time. And so my little girl comes running up to me as I have this picture of a Wienermobile in my hand, and she was like, "Mommy, mommy, look what Grandma found and Grandma gave me today." And I said, "What's that?" And she opened her hand, and she had the little red weenie whistle in her hand.
+And so I have it in my hands, and I come home, and my mother watched my daughter, who was about seven at the time. And so my little girl comes running up to me as I have this picture of a Wienermobile in my hand, and she was like, "Mommy, mommy, look what Grandma found and Grandma gave me today." And I said, "What's that?" And she opened her hand, and she had the little red weenie whistle in her hand.
 
 [00:47:55] Art Bell:  
 Ha ha ha.
@@ -811,7 +811,7 @@ And just a quick and brief note: how weird this is. Last night I was watching TV
 And
 
 [00:48:38] Caller 6 (Cindy):  
-When I saw it last night, I just knew. I said, "I'll be on your show tonight telling the story."
+When I saw it last night, I just knew. I said, "I'll be on your show tonight telling this story."
 
 [00:48:43] Art Bell:  
 And so you have been. Thank you.
@@ -937,7 +937,7 @@ Yes. And so it left, and I got up to see what the girls were doing, and they wer
 You're like every lady who dies in any horror flick I've ever seen. Yeah, sure. Let's go to the basement. Well, let's go open the door. Oh, let's see who's out there with the kitchen knife. Yeah, right. That's right. That's right. So you go to the door, huh?
 
 [00:56:43] Caller 8 (Pat):  
-Right. So I go. I'm headed for the kitchen to go to the garage door because that's where the pounding was. Well, then the pounding stops there, and I look over to my right, and those there were big patio doors looking out at their big backyard, and there was huge, just pounding, just frantic pounding, pounding like the glass would almost break. Yeah. But when I looked, there was nobody there. So by this time, I was really kind of afraid, and my friend was going.
+Right. So I go. I'm headed for the kitchen to go to the garage door because that's where the pounding was. Well, then the pounding stopped there, and I looked over to my right, and those there were big patio doors looking out at their big backyard, and there was huge, just pounding, just frantic pounding, pounding like the glass would almost break. Yeah. But when I looked, there was nobody there. So by this time, I was really kind of afraid, and my friend was going.
 
 [00:57:12] Art Bell:  
 Well, it's about time.
@@ -949,7 +949,7 @@ Just come back, you know, don't go. But I did. I called the police. I called 911
 Yes.
 
 [00:58:05] Caller 8 (Pat):  
-They could not even wedge that door open. My friends had not unpacked all their boxes, and the garage was just stuffed the rafters with packing boxes, so bad that the police could not even wedge the door open.
+They could not even wedge that door open. My friends had not unpacked all their boxes, and the garage was just stuffed to the rafters with packing boxes, so bad that the police could not even wedge the door open.
 
 [00:58:17] Art Bell:  
 Right.
@@ -1315,7 +1315,7 @@ Brad.
 Hey, Brad.
 
 [01:17:05] Caller 12 (Brad):  
-And listening to you here in Phoenix on my Streamlink.
+And listening to you here in Phoenix on Mighty Streamlink.
 
 [01:17:09] Art Bell:  
 Oh, yes.
