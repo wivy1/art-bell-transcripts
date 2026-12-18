@@ -632,7 +632,7 @@ You know, I was in my late thirties.
 Late thirties. Yeah. So yeah, you would have been right at the height of your career.
 
 [00:57:31] Joyce Hawkes:  
-I was, as I said, traveling internationally, giving papers. I was co-chairing symposia in the field that I was in, publishing a lot. Our lab was just cranking it out. We were having a great time.
+I was. I was, as I said, traveling internationally, giving papers. I was co-chairing symposia in the field that I was in, publishing a lot. Our lab was just cranking it out. We were having a great time.
 
 [00:57:47] Art Bell:  
 Have you followed your field? Even though you're not technically still working in the field, have you followed the incredible stuff going on right now?
@@ -689,7 +689,7 @@ Yeah, yeah, exactly.
 You know, so there's so many different points of view, depending on which side of the laboratory bench you're sitting on.
 
 [01:01:13] Art Bell:  
-Doctor, hold on, we'll be right back. Bottom of the hour, we have only just begun.
+Doctor, hold on, we'll be right back. It's the bottom of the hour, we have only just begun.
 
 [01:02:48] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1589,7 +1589,7 @@ I want to ask you a little bit about- I notice you, I don't see a book you've wr
 I'm working on a book and I've been working on it for about four or five years.
 
 [02:01:47] Art Bell:  
-For five years?
+Four or five years?
 
 [02:01:48] Joyce Hawkes:  
 And I keep sending it out and it keeps getting rejected and it's really frustrating. And I am still writing and it's better now than it was before, and I'm right in the middle of that process. I'm trying again to put this together so that it's useful to people.
@@ -2138,7 +2138,7 @@ Allopathic system much more so than here.
 Right. It's just our Western values. East of the Rockies, you're on the air with Dr. Joyce Hawkes. Hello.
 
 [02:39:52] Caller 9 (Adam):  
-Hi, this is Adam. I'm calling from Peoria, Illinois.
+Hi, Art. This is Adam. I'm calling from Peoria, Illinois.
 
 [02:39:54] Art Bell:  
 Yes, sir.
