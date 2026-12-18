@@ -1079,10 +1079,10 @@ Right.
 Computers, fax machines, airplanes.
 
 [01:18:32] Art Bell:  
-Maybe it was like that guy I called a little while ago could literally lay his hands on stuff, especially computers, and just cause it to work.
+Maybe it was like that guy who called a little while ago could literally lay his hands on stuff, especially computers, and just cause it to work.
 
 [01:18:39] Caller 4 (Tony):  
-Well, that's how this guy is, 'cause I he told me you know start the car in first gear, and then just bring it over here, drive it, you know, like second gear across town, and we'll take a look at it. So I did, and I tried it before I went up to the house, who's my friend's dad, and he says, "Well, did you try adjusting it?" "Yes." "Did you try this?" "Yes." Well, we went through, and he said, "Get in the car, put your foot on the clutch, start it up," and it worked again. I mean, I had been tinkering with it for a day and a half. He looked at it. He never even touched it. Oh well. Looked at it for about thirty seconds, and it never gave me another problem. And I had that car for about three years after that.
+Well, that's how this guy is, 'cause I he told me you know start the car in first gear, and then just bring it over here, drive it, you know, like second gear across town, and we'll take a look at it. So I did, and I tried it before I went up to the house. It was my friend's dad, and he says, "Well, did you try adjusting it?" "Yes." "Did you try this?" "Yes." Well, we went through, and he said, "Get in the car, put your foot on the clutch, start it up," and it worked again. I mean, I had been tinkering with it for a day and a half. He looked at it. He never even touched it. Oh well. Looked at it for about thirty seconds, and it never gave me another problem. And I had that car for about three years after that.
 
 [01:19:18] Art Bell:  
 Well, listen, thank you so very much for your call. Maybe, maybe there are people like that. Now, I'm not one of them. I cannot lay hands upon something and cause it to begin to work. In fact, quite almost to the opposite, laying hands on it is sort of dangerous. Usually preceded by a little shuffle across the you know the room, and then a slight spark as you touch whatever it is, followed by whatever it is, memory locking up totally. In other words, a computer crash of the sort, and then total non-functional, a totally non-functional until you do a reset, and even then you have sometimes killed it altogether. So there really may be, you know, there are people who claim they can lay on hands and cure physical ailments around the world, and I suppose there are people who have the same magic touch with things electronic, and the Midas touch we might call it, and then things other people that on the other hand have the exact opposite. They bring disaster to whatever they get near. And I've had a lot of calls from people like that. People say, I touch somebody's computer, it's on. Any kind of electronics I get near it, kaput, bang, they're gone. I cannot have people in my life like that. I can hear about them on the phone at a distance, but I can't have them anywhere near any of my stuff. I'm Art Bell, and I'll be right back.
@@ -1404,7 +1404,7 @@ You've talked to me a few times.
 I bet I comment on your name every time.
 
 [01:35:29] Caller 8 (Damien):  
-Every single time, and you forget me every single time too. That's okay. I expected. Actually, I was going to ask you about that. Do you realize how many times Dan in Idaho Falls has called you?
+Every single time, and you forget me every single time too. That's okay. I expect it. Actually, I was going to ask you about that. Do you realize how many times Dan in Idaho Falls has called you?
 
 [01:35:40] Art Bell:  
 No.
@@ -1782,7 +1782,7 @@ I'm 34.
 34\. Plenty of time yet, sir.
 
 [01:55:57] Caller 13:  
-I most certainly owe. So I hope to call you back someday and seeing, you know, tell you I've seen something at least.
+I most certainly hope. So I hope to call you back someday and seeing, you know, tell you I've seen something at least.
 
 [01:56:05] Art Bell:  
 All right. Where are you roughly?
@@ -1812,7 +1812,7 @@ Up in the mountains.
 Let me see what I can do for you.
 
 [01:56:19] Caller 13:  
-All right. I've heard a few stories up here since I started working up here about you know certain people that you know they've seen it's more of an older minor town and they've seen some pretty strange things.
+All right. I've heard a few stories up here since I started working up here about you know certain people that you know they've seen it's more of an older miner town and they've seen some pretty strange things.
 
 [01:56:32] Art Bell:  
 You keep your eyes on the skies and we'll see what we can do.
