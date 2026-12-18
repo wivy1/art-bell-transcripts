@@ -2927,7 +2927,7 @@ No, I thank you very much, both of you.
 Amazing, right? Thank you. Do you still follow up? Does this doctor stay in touch with you at all?
 
 [02:23:20] Pamela Reynolds:  
-Well, yes, I do see him. I just saw him last time I saw him. Let's see, was a year ago, November.
+Well, yes, I do see him. I just saw him last time I saw him. Let's see, it was a year ago, November.
 
 [02:23:26] Art Bell:  
 Well, do me a favor. The next time you see him, tell him I would like to speak with him. Would you?
@@ -3209,7 +3209,7 @@ Pam, I must congratulate you. I think you have tremendous strength and courage, 
 Thank you, Gary.
 
 [02:38:04] Caller 17 (Gary):  
-I'm impressed by the fact you mentioned the year 2012, and as Art knows, late great Terence McKenna thought there would be a change of consciousness. I'm wondering what else you can tell us about how you arrived at that date? What else you think mankind should do to prepare for what's coming, and how we might survive it, and what this consciousness change might mean for us?
+I'm impressed by the fact you mentioned the year 2012, and as Art knows, the late great Terence McKenna thought there would be a change of consciousness. I'm wondering what else you can tell us about how you arrived at that date? What else you think mankind should do to prepare for what's coming, and how we might survive it, and what this consciousness change might mean for us?
 
 [02:38:23] Pamela Reynolds:  
 I you know I can't tell you reasonably how I arrived at that date. It's just something that's in me that I know, as if it were engraved in stone, and I read it.
@@ -3269,7 +3269,7 @@ Hello, Art.
 Hello.
 
 [02:40:32] Caller 18:  
-Hello, Pam. Thanks for taking my call. I've got a couple questions here for you, Pam, and they're real quick. I'll go ahead and ask them, then hang up and listen. That's okay. You said that you weren't afraid before you went in the operation. You weren't afraid to die, but what you were afraid of was leaving your children behind.
+Hello, Pam. Thanks for taking my call. I've got a couple questions here for you, Pam, and they're real quick. I'll go ahead and ask them and then hang up and listen. That's okay. You said that you weren't afraid before you went in the operation. You weren't afraid to die, but what you were afraid of was leaving your children behind.
 
 [02:40:49] Pamela Reynolds:  
 Yes.
@@ -3392,7 +3392,7 @@ Yes.
 And it's our responsibility to fill that thing that we were here for, and it's not God didn't take a cookie cutter when he made us, and there's got to be a reason for that. There has to be.
 
 [02:45:10] Art Bell:  
-That's pretty comforting. This whole thing, this entire program, has been really comforting to do it with you, Pam. And I have a feeling a lot of other people will feel the same way when your book comes out. You know, most people won't come on the air with this sort of thing until they actually are in the business of promoting their book. So when your book does come out, you be really sure and call me, get hold of me, and I will have you back on the air. Would you do that?
+That's pretty comforting. This whole thing, this entire program, has been really comforting to do it with you, Pam. And I have a feeling a lot of other people will feel the same way when your book comes out. You know, most people won't come on the air with this sort of thing until they actually are in the business of promoting their book. So when your book does come out, you be really sure and call me, get a hold of me, and I will have you back on the air. Would you do that?
 
 [02:45:40] Pamela Reynolds:  
 Yes, sir. We would love to do that.
@@ -3401,7 +3401,7 @@ Yes, sir. We would love to do that.
 All right. Well, it's been most incredible interview of its type that I've ever done, Pam. And
 
 [02:45:49] Pamela Reynolds:  
-It's been nothing but pleasure for us as well, Art. Thanks so much for having us.
+It's been nothing but a pleasure for us as well, Art. Thanks so much for having us.
 
 [02:45:53] Art Bell:  
 Thank you, and good night.
