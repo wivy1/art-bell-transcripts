@@ -562,7 +562,7 @@ You're welcome, and I'm glad to hear that you're back on the show. And I'm curio
 [00:42:14] Art Bell:  
 Barbara will be here filling in on Thanksgiving, and is retained to continue to fill in for George and myself. So there you have it. Coming up in a moment, we'll talk to somebody who can help you talk to a dead relative. This is Coast to Coast AM.
 
-[00:43:52] Ross Mitchell:  
+[00:43:52] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call out on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:29] Art Bell:  
