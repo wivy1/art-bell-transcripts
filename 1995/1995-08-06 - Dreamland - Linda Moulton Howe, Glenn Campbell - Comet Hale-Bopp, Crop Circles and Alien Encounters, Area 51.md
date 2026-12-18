@@ -923,7 +923,7 @@ That's right, but a cult leader can only can only work if there there are willin
 [01:14:30] Art Bell:  
 All right, Glenn, stay right there. We'll be right back to you. I have seen one. Of that, I I know it. It gives me no sort of faith in anything, but I do know what I saw. We'll be back with more from the High Desert in a moment. This is CBC.
 
-[01:15:00] Ross Mitchell:  
+[01:15:00] Ross Mitchell (recording):  
 ... the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [01:15:31] Art Bell:  
