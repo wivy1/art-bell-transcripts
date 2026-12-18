@@ -947,7 +947,7 @@ Well, so you hear him? Well, you know, when we named Mark, we weren't thinking a
 Well, that's about it. I mean, everybody's named Bill or John or Mark. In school, always had another one of the same name.
 
 [01:02:27] Art Bell:  
-But Phaedra, that's awesome. Yeah, that shows what you're talking about here. You know, it would be so easy to dismiss, and a lot of people do. They say, "Oh, you know, utter baloney." The problem I have with easily dismissing this is that we keep finding these ruins, like off the coast of Cuba, buildings, highways, pyramidal shapes. Now, off the coast of India, all over the world, we're beginning to find these things that would indicate that they were here and then gone, and unfortunately, the timelines work out just about right for it being something that comes round about every this often.
+But Phaedra, that's awesome. Yeah, that's what you're talking about here. You know, it would be so easy to dismiss, and a lot of people do. They say, "Oh, you know, utter baloney." The problem I have with easily dismissing this is that we keep finding these ruins, like off the coast of Cuba, buildings, highways, pyramidal shapes. Now, off the coast of India, all over the world, we're beginning to find these things that would indicate that they were here and then gone, and unfortunately, the timelines work out just about right for it being something that comes round about every this often.
 
 [01:03:14] Mark Hazlewood:  
 Yeah, there's plenty of ecological, archaeological
@@ -1448,7 +1448,7 @@ Okay. From the best of my understanding, and this is from you know hard scientif
 Are you aware of Hopi prophecy?
 
 [01:46:58] Mark Hazlewood:  
-Oh, absolutely. I reference Hopi prophecy in my book. I mean, I it's not one of my intuitives, but towards the end I couldn't help it because you know I've read when the Phoenix Rising, I believe, is the name of the book or something, and a couple others certainly are very worth. Yeah, Phoenix Rising, it's right here. Mary Summer Rain. I have several shelves of books that are all about this subject.
+Oh, absolutely. I reference Hopi prophecy in my book. I mean, I it's not one of my intuitives, but towards the end I couldn't help it because you know I've read when the Phoenix Rising, I believe, is the name of the book or something, and a couple others. Certainly, I'm very aware of it. Yeah, Phoenix Rising, it's right here. Mary Summer Rain. I have several shelves of books that are all about this subject.
 
 [01:47:23] Art Bell:  
 Yeah, but I've interviewed Hopi elders here.
@@ -1532,7 +1532,7 @@ Yeah, I wish I would have had a chance to reread the article before I called, bu
 Yeah, a central sun. That's what that's my understanding.
 
 [01:50:50] Caller 4:  
-No, no, our sun is in orbit around
+No, no, our sun is in orbit around something.
 
 [01:50:55] Art Bell:  
 All of this is actually in orbit around something else. Yes.
@@ -1622,7 +1622,7 @@ Hello. Hello. My name is Michael from Portland, Oregon, and I've waited 40 years
 Really?
 
 [01:57:27] Caller 6 (Michael):  
-Yeah, waited 40 years. I way back in college began to read the works of Immanuel Velikovsky and Worlds in Collision, and became very interested in it. And he was dealing with the mass amnesia in mankind. I mean, people will not accept the fact that there is something coming that has occurred before periodically. I went into that line. I began to examine everything I could. I began to travel around the world. I began to study the Aboriginal people, archaeology, and so forth. And I began to study all the books, including the Bible. And as far as I'm concerned, like I say, I waited 40 years for the mass conscious to break to this point where we can wake up and realize if we don't straighten up our act, we're going out. And
+Yeah, I've waited 40 years. I way back in college began to read the works of Immanuel Velikovsky and Worlds in Collision, and became very interested in it. And he was dealing with the mass amnesia in mankind. I mean, people will not accept the fact that there is something coming that has occurred before periodically. I went into that line. I began to examine everything I could. I began to travel around the world. I began to study the Aboriginal people, archaeology, and so forth. And I began to study all the books, including the Bible. And as far as I'm concerned, like I say, I waited 40 years for the mass conscious to break to this point where we can wake up and realize if we don't straighten up our act, we're going out. And
 
 [01:58:16] Art Bell:  
 Well, now wait a minute. I now see that's kind of a you took off right at the very end into sort of a different territory. But what do you mean if we don't straighten up? The way I'm hearing this, this is on the way. It is, and whether we straighten up or we don't straighten up, it's toast time.
