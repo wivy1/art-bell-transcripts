@@ -177,7 +177,7 @@ Balancing the budget. Exactly. I mean, the whole issues of what makes this a bet
 [00:22:19] Art Bell:  
 There's no question about it, Dannion. Hold on, we're at the bottom of the hour. We'll be right back. My guest is Dannion Brinkley, and this should be an interesting evening. As I mentioned, Dannion just got back from Egypt. We'll find out what he was doing there and what he saw, and what he thinks is coming. You're listening to CBC.
 
-[00:23:08] Ross Mitchell:  
+[00:23:08] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:23:33] Art Bell:  
@@ -510,7 +510,7 @@ And I came home from there.
 [01:09:05] Art Bell:  
 I really, really want to ask you about that. So stay right there. As you know, I'm going to Egypt with many of you next October 1st. And so in a moment we'll get Dannion's impressions as he did-
 
-[01:09:53] Ross Mitchell:  
+[01:09:53] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:10:16] Art Bell:  
@@ -1197,7 +1197,7 @@ I'm afraid of failing myself. That makes sense. There's nothing else that you wo
 [01:55:46] Art Bell:  
 I've got you. All right, Dannion, hold on. We're at the bottom of the hour, and we will be right back. I'm Art Bell, and you're listening to the American CBC Radio Network.
 
-[01:56:41] Ross Mitchell:  
+[01:56:41] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:57:05] Art Bell:  
@@ -1830,7 +1830,7 @@ Well, no. I mean, Hinduism. What I was describing was is that as each person dea
 [02:42:21] Art Bell:  
 I'm not sure it needs a name, Dannion. Hold on just a moment. There's a spirit up there. I think we all know that. Something up there. I'm not sure a name is required. Now that'll get me in trouble. I'm Art Bell and this is CBC.
 
-[02:42:44] Ross Mitchell:  
+[02:42:44] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:43:43] Art Bell:  
@@ -2433,7 +2433,7 @@ All right, but my way of saying, hey, everybody, this is me. We're up together. 
 [03:29:09] Art Bell:  
 I'll tell you what. When we come back, I'm going to ask you exactly what you think it is. I understand you don't know for sure. Ancients? Is it us? Aliens? What? Who was here before we were here, or was it us? We'll ask when we come back.
 
-[03:29:59] Ross Mitchell:  
+[03:29:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:30:44] Art Bell:  
