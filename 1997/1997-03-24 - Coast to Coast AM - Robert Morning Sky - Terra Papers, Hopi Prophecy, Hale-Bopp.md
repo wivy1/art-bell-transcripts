@@ -97,7 +97,7 @@ I can only suggest to him that if it is just a comet, then I would, I would find
 [00:21:09] Art Bell:  
 Well, listen, I can tell you what Dr. Hale would say. He would say, "You're getting a white tail and a blue tail because it's burning two different substances as it, you know, as it nears the sun." Hold on a moment, Robert. Robert Morning Sky, Hopi Apache, nobody. He'll be back with us. He is not nobody. This is CBC.
 
-[00:22:11] Ross Mitchell:  
+[00:22:11] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:22:35] Art Bell:  
@@ -223,7 +223,7 @@ You got it.
 [00:41:32] Art Bell:  
 And that's a good one. So hold it right there. That's the purpose of the crop circles. Ooh, how interesting! All right, we'll pick it up at the top of the hour from the high desert, where Hale-Bopp blazes. This is Coast to Coast AM.
 
-[00:42:16] Ross Mitchell:  
+[00:42:16] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:37] Art Bell:  
