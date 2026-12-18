@@ -279,7 +279,7 @@ Well, do the best you can for us. What was this being? What did it look like?
 [00:20:57] Brad Steiger:  
 Well, I grew up on a farm. I'm a country boy. I've lived all over the world: New York, the West Coast, Arizona. But I'm still a country boy. I love it here in Iowa, in the Midwest. So I'm used to seeing at that time at age five, Art. I was used to seeing my father in his coverall. So I was awakened. I wasn't awakened because I could. I'm a night person now. You see, your producer said better take a nap. You up to be midnight. I said I don't go to bed till 4:30. You know. All right, good. So I'm a night person. Excellent. And even as a child, as my mother said, I just could not sleep. I mean, it's just not part of my reality, I guess.
 
-So I would sit on the edge of my bed, and in those days we didn't have electric lights yet. We didn't have radio. We didn't have TV, of course. So, but I would sit on the edge of my bed, and our L-shaped house, I could look in the kitchen window at my parents, and I could just kind of hear them. So it's kind of like an early form of television. And I'm sitting on the edge of my bed, looking at my parents. It's an October night, and I hear the wash tub from the well. As I said, we did not yet have running water.
+So I would sit on the edge of my bed, and in those days we didn't have electric lights yet. We didn't have radio. We didn't have TV, of course. So, but I would sit on the edge of my bed, and our L-shaped house, I could look in the kitchen window at my parents, and I could just kind of hear them. So it's kind of like an early form of television. And I'm sitting on the edge of my bed, listening to my parents. It's an October night, and I hear the wash tub from the well. As I said, we did not yet have running water.
 
 [00:22:05] Art Bell:  
 Right.
@@ -325,7 +325,7 @@ Oh my God!
 [00:26:08] Brad Steiger:  
 So again, this was on my parents' wedding anniversary. We were hurrying to get the chores and the work finished so we could go out to eat that night and so celebrate their anniversary, and this is how they ended up celebrating.
 
-So they decided to make a run, and again I was in and out of the body. I went up to first a beautiful light, and then I realized that I was dying. And again the classic, I'm too young to die. I'm 11 years old. And then I thought of my mother. You know my mother. How's my mother going to see this? And I was instantly beside her. I thought of my friends, and I was instantly beside each one of them. I was free of the limitations of time and space.
+So they decided to make a run, and again I was in and out of the body. I went up to first a beautiful light, and then I realized that I was dying. And again the classic, I'm too young to die. I'm 11 years old. And then I thought of my mother. You know my mother. How's my mother going to receive this? And I was instantly beside her. I thought of my friends, and I was instantly beside each one of them. I was free of the limitations of time and space.
 
 [00:26:53] Art Bell:  
 In pain?
@@ -349,7 +349,7 @@ I've let - I've lectured, and sometimes people in the audience will, of course, 
 Do you remember those things, kaleidoscopes, when you were a kid and you would turn them? Was it that kind of effect?
 
 [00:28:08] Brad Steiger:  
-No, no. The closest I've seen, my wife Sherry, does a healing seminar using fractal geometry, and the fractals that she projects, and she has marvelous results in the audience with people being spontaneously healed with this, are the closest that I've seen to these designs. At any rate, then I was told or given to understand that I was to go back on the body, into the body. I came back into the body just as they were about to operate, and I was a very husky eleven-year-old boy. And I remember sitting up, pushing two interns against the wall, and it was a Roman Catholic hospital. And one of the nurses then began to speak to me in a very soothing voice. And I've always, I guess, related to the feminine principle. And she's managed to calm me. And then I went to a beautiful place where they did the surgery, a beautiful valley filled with marvelous people and so kind of kept me company until I returned to the body this time, this day.
+No, no. The closest I've seen, my wife Sherry, does a healing seminar using fractal geometry, and the fractals that she projects, and she has marvelous results in the audience with people being spontaneously healed with this, are the closest that I've seen to these designs. At any rate, then I was told or given to understand that I was to go back on the body, into the body. I came back into the body just as they were about to operate, and I was a very husky eleven-year-old boy. And I remember sitting up, pushing two interns against the wall, and it was a Roman Catholic hospital. And one of the nurses then began to speak to me in a very soothing voice. And I've always, I guess, related to the feminine principle. And she's managed to calm me. And then I went to a beautiful place where they did the surgery, a beautiful valley filled with marvelous people and so forth who kind of kept me company until I returned to the body this time, this day.
 
 [00:29:19] Art Bell:  
 So you once again left. In other words, you came back. You actually became conscious.
