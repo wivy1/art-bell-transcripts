@@ -1338,5 +1338,5 @@ Michael Lindemann, thank you, and I want to remind everybody: call tomorrow morn
 
 Remember to get Dreamland in your hometown. Contact your radio station, whatever your local radio station is, even here in Las Vegas, and tell them you want them to carry Dreamland. Take care till next week, everybody.
 
-[01:46:37] Unknown Speaker 1:  
+[01:46:37] Unknown Speaker 1 (recording):  
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000. Approve.
