@@ -646,7 +646,7 @@ There is a plume of lava.
 Yes.
 
 [01:07:36] Richard C. Hoagland:  
-Because we're on Earth, we can actually we got ground truth. We can measure this.
+Because we're on Earth, we can actually, we've got ground truth. We can measure this.
 
 [01:07:40] Art Bell:  
 What about 19.5? Everybody knows about Hawaii. As you continue around the world, are there more remarkable?
@@ -1714,7 +1714,7 @@ Yes, but I followed that trail, David, and I'm not at all satisfied with the gen
 You got to hear where I was going.
 
 [02:24:14] Art Bell:  
-I think the first thing is. Well, I'd love to hear where you're going, and will in a second, I'm just telling you that I interviewed some people who were supposedly in communication with this man, and I did not find reliable or test-worthy any of what was said to me. But having said that, and I really wanted to say it, go ahead and say what you're going to say.
+I think the first thing is. Well, I'd love to hear where you're going, and will in a second, I'm just telling you that I interviewed some people who were supposedly in communication with this man, and I did not find reliable or test-worthy any of what was said to me. But having said that, and I really wanted to say it, go ahead and say what you were going to say.
 
 [02:24:37] David Wilcock:  
 Well, I just wanted to point out that if anything of what he said is true, that an article that I wrote is one of only about two website links that he uses in his summaries. So, what that that kind of was a big event for me because I realized if this guy is for real, then the stuff that Richard and I are working on is cutting edge even for them. So the intel that you and the audience are hearing tonight is as hot, as cutting edge, as fresh as if you were in Area 51, sitting in a small little briefing room and had access to this compartmentalized information. They don't know that the physics can make a difference. The *Alternative 3*, the three alternatives that they had are ridiculous. We're talking about like blowing holes in the atmosphere to let the heat out. All you have to do in order to understand how this physics works is basically get down to what's really happening at the quantum level. How is matter created?
