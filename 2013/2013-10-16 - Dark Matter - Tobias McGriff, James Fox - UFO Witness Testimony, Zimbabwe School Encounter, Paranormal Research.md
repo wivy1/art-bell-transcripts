@@ -238,7 +238,7 @@ I'm in Georgia. Yeah, I'm in Savannah.
 [00:43:22] Art Bell:  
 Okay, okay, Tobias. We're going to take a brief break, and this one's for you. Evil stuff down there. Look out, everybody!
 
-[00:45:25] Ross Mitchell:  
+[00:45:25] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:45:39] Art Bell:  
