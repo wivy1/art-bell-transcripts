@@ -4,7 +4,7 @@
 **Guests:** Linda Moulton Howe, Michael Lindemann  
 **Topics:** UFO Investigations, UFO Disclosure, Infrared Satellite Imagery  
 
-[00:00:00] Unknown Speaker 1:  
+[00:00:00] Unknown Speaker 1 (recording):  
 To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:21] Art Bell:  
