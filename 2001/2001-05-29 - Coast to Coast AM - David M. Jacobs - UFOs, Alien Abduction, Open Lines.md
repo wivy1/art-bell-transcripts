@@ -341,10 +341,10 @@ This is you realize, of course, when you talk about this, and it's been a long t
 Right. Well, let me just say, in terms of the statistics, I said before was that we don't really know how many people are actually abductees. All we can say is how many of them are had experiences similar to those who are abductees. So we can't really know that, but we do know that that that it is going on all around us because people all around us are reporting it all the time, and on my website I have a little questionnaire for people to fill out, which I unfortunately can't answer every one. But I get I've gotten questionnaires from all around the world, people who obviously had very unusual experiences that relate to abductions, from what I can tell. Although one can never know that, obviously, without investigation. But and we know that that this has happened. And I work with people who are born in Asia and Africa, and of course Europe and Latin America, and just everywhere. And it's this is a global phenomenon, and that of course that is consistent with what we've been talking about before the ultimate purposes of this.
 
 [00:45:43] Art Bell:  
-Would it be your guess that it's uniformly globally, or that there are hotspots, or just hot reporting spots.
+Would it be your guess that it's uniformly global, or that there are hotspots, or just hot reporting spots?
 
 [00:45:51] David M. Jacobs:  
-That's an excellent question. I don't know whether it's uniformly global because I don't know what's happening in Nepal, for example, or that, or whatever.
+That's an excellent question. I don't know whether it's uniformly global because I don't know what's happening in Nepal, for example, or Tibet, or whatever.
 
 [00:46:00] Art Bell:  
 Right. Right.
@@ -1232,7 +1232,7 @@ Good night, my friend.
 Bye.
 
 [02:07:22] Art Bell:  
-That's Professor David M. Jacobs, and you can see, can't you, how this kind of work would indeed burn you out. We've got a link to his website and books, and they're on `amazon.com`. And if you want to know more of about the subject, `artbell.com` is the place to go right now. I am Art Bell, not dot com, the Art Bell.
+That's Professor David M. Jacobs, and you can see, can't you, how this kind of work would indeed burn you out? We've got a link to his website and books, and they're on `amazon.com`. And if you want to know more of about the subject, `artbell.com` is the place to go right now. I am Art Bell, not dot com, the Art Bell.
 
 [02:09:50] Art Bell:  
 You know maybe we ought to keep doing abductions tonight. We're going into open lines now, and I guess we'll sort of lead it that way. We will leave it in open lines, but you know I think if you're an abductee and you want to tell us what happened or is happening, I guess is more like it. Then my inclination is to go with that and to kind of stay with that. So if you're an abductee, try real hard to get through, and let's see if we can't get you on the air. Talk about it a little bit. Can you imagine what if everything he said is true? What if the entire planet is being assaulted? What if the idea is that eventually we all are going to join a hive, and that's our future as a species. We're going to become the hive. Pretty freaky. Into this night we're thrown. Here we go again. West of the Rockies. You're on the air. Good morning.
