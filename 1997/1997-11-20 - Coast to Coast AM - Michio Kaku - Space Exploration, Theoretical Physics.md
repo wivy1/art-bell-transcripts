@@ -4,7 +4,7 @@
 **Guest:** Michio Kaku  
 **Topics:** Space Exploration, Theoretical Physics  
 
-[00:00:00] Announcer:  
+[00:00:00] Announcer (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio
 
 [00:01:27] Art Bell:  
@@ -334,7 +334,7 @@ Mm-hmm. That's right, and you're in free fall. Right, and that's how they made t
 [00:38:01] Art Bell:  
 All right, hold it right there, and you've got a good long break. Relax, and I'm going to think about that during the break, and I think ask you about it again. I'm getting a lot of emails. If you want to call the number on the Egypt cruise, it Egypt, Alaska, it may be all booked up or maybe not. I'm not sure yet. You can try them. The nationwide number is 1-800-888-5509. Or in California, it's area code 310-568-0138. Going to be some Dr. Zahi Hawass, Dannion Brinkley, Graham Hancock, Robert Bauval, Doctor Ed Krupp, and I'll be Monterey. This is Coast to Coast.
 
-[00:39:03] Announcer:  
+[00:39:03] Announcer (recording):  
 Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:40:21] Ross Mitchell (recording):  
@@ -763,7 +763,7 @@ That's right. And canaries are very sensitive to methane gas, and they're the fi
 [01:21:18] Art Bell:  
 Doctor, hold tight. We're at the top of the hour. Take a break, and we'll be right back. Michio Kaku is my guest. We'll be right back.
 
-[01:21:36] Announcer:  
+[01:21:36] Announcer (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:22:29] Ross Mitchell (recording):  
@@ -1084,7 +1084,7 @@ Eventually, I think it will be. It'll have silicon consciousness. It's not going
 [02:02:45] Art Bell:  
 All right. Well, I have after the break here. I have a critical question for you, and I sure I'm sure you can see it coming. And that question involves if we have that computer today or get it 30 years from now, and it looks at us logically, dispassionately, without the emotions. What would it likely decide with regard to our fates? We might contemplate that one. Top of the hour break. I'm Art Bell, and my guest is Professor Michio Kaku. We'll be right back.
 
-[02:03:43] Announcer:  
+[02:03:43] Announcer (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:04:29] Ross Mitchell (recording):  
@@ -1453,7 +1453,7 @@ I'm awake.
 [02:42:18] Art Bell:  
 You're awake. All right. We've got another hour to go then. So stand by. Take a break. And we'll be back. And I promise, I promise, I promise, we'll be deeper into the phones in this final hour. In what markets get this final hour? My guest is Professor Michio Kaku, a theoretical physicist. And if this isn't fascinating, then you cannot be fascinated. His book is Visions, and by now you ought to be ready to go tomorrow to a bookstore and demand it be put on the shelf.
 
-[02:42:53] Announcer:  
+[02:42:53] Announcer (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:44:05] Ross Mitchell (recording):  
