@@ -1239,7 +1239,7 @@ Yes.
 [01:46:32] Art Bell:  
 All right. New York City and Houston, Texas. Interesting mix. All right. The subject is gay marriage. Let's see what you two can do.
 
-[01:46:39] Unknown Speaker 5:  
+[01:46:39] Caller 18 (Max):  
 Well,
 
 [01:46:41] Caller 18 (Max):  
@@ -2505,7 +2505,7 @@ That could be cured.
 [03:09:06] Art Bell:  
 Well, look, you know, I can change you drastically by giving you a lobotomy too. You know,
 
-[03:09:13] Unknown Speaker 6:  
+[03:09:13] Unknown Speaker 5:  
 Yeah.
 
 [03:09:14] Art Bell:  
