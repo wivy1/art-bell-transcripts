@@ -979,7 +979,7 @@ Well, all I can say is this: if whatever is inside those things look anything li
 Yeah, we ought to put that creature on the U.S. Olympic team and send them down to Australia. Leave them down there. He fit right in with the strange creatures they have on that island.
 
 [00:46:45] Art Bell:  
-Well, I guarantee, if whatever it is that finally lands and we find out about looks like that, I'm going to fully understand why nothing was ever said to anybody ever.
+Well, I guarantee, if whatever it is that finally lands and we find out about it looks like that, I'm going to fully understand why nothing was ever said to anybody ever.
 
 [00:46:55] Peter Davenport:  
 Reminds me a little of my last blind date.
@@ -1132,7 +1132,7 @@ Yes, of the fort. The tunnel-like entranceway on the southwest side with a possi
 With funny looking grooves on the bottom spaced very regularly.
 
 [00:58:37] Art Bell:  
-That's right, Professor. So that everybody understands, so I understand. I'm not an expert on Cydonia. I followed it over the years, but I guess it's important for the audience to understand how important are these photographs that sat in his desk that just for some god-forbid reason got released. What 24 hours ago? Yes, yes, yes, 24 hours ago. How important when you look at other pictures of Mars in terms of wow, look at this, isn't this unusual or maybe even not natural? I mean, is it that important?
+That's right, Professor. So that everybody understands, so I understand. I'm not an expert on Cydonia. I've followed it over the years, but I guess it's important for the audience to understand how important are these photographs that sat in his desk that just for some godforsaken reason got released. What 24 hours ago? Yes, yes, yes, 24 hours ago. How important when you look at other pictures of Mars in terms of wow, look at this, isn't this unusual or maybe even not natural? I mean, is it that important?
 
 [00:59:15] Tom Van Flandern:  
 Yes, I'd say it's of considerable importance. This fills out our picture quite a bit.
@@ -1261,7 +1261,7 @@ That's what I said. It missed it.
 No, it had to stop taking the picture. In other words,
 
 [01:04:21] Art Bell:  
-No, no, no. What I'm saying, Richard, is it went right overhead and it would have taken a picture, but didn't take a picture.
+No, no, no. What I'm saying, Richard, is it went right overhead and it would have taken a picture, but it didn't take a picture.
 
 [01:04:27] Richard C. Hoagland:  
 But he claims that it doesn't exist because the spacecraft had a hiccup at the wrong time. Of all the situations.
@@ -1318,7 +1318,7 @@ And it takes off on something that you reported earlier in your show.
 Yeah, which one?
 
 [01:10:20] Neil Slade:  
-It had to, well, one of the things. Yeah, I mean, there's so many things you cover. It's great. There was the mysterious sound, the large-
+It had to, well, one of the things. Yeah, I mean, there's so many things you've covered. That's great. There was the mysterious sound, the large-
 
 [01:10:29] Art Bell:  
 Described as a wall of sound.
@@ -1348,7 +1348,7 @@ Yes, absolutely. Amygdala being the switch that is, it's like the light switch o
 Okay. Yes.
 
 [01:11:21] Neil Slade:  
-Now I'll ask you and your listeners this: Have you ever heard a sound inside your head that sounded real, but you knew was inside your own head?
+Now I'll ask you and your listeners this: Have you ever heard a sound inside your head that sounded real, but you knew it was inside your own head?
 
 [01:11:31] Art Bell:  
 Yes.
@@ -1426,7 +1426,7 @@ Yeah, these are human attributes. But if you look at your dog or cat, you know I
 Oh, I know about my cat.
 
 [01:15:04] Neil Slade:  
-Okay, so you can be just a lower mammal and have these emotions. You don't have to necessarily be able to put them into English words, but you do have these basic types of emotions as a mammal does, as a dog or cat does.
+Okay, so you can be just a lower mammal and have these emotions. You don't have to necessarily be able to put them into English words, but you do have these basic types of emotions as a mammal does, as a dog or a cat does.
 
 [01:15:20] Art Bell:  
 I let my cat out on the porch. When I tell him it's time to go in, he gets pissed and he goes. Yeah. And he hisses at me, and he goes inside and he sulks for a while.
@@ -1444,7 +1444,7 @@ Absolutely, absolutely. That's kind of the next step up in brain evolution is to
 Fight or flight.
 
 [01:15:53] Neil Slade:  
-Fight or flight. Right. That's reptilian, but that's not emotion. Emotions are much more complex type of thinking and behavior. It's more subtle kinds of things. All right. Okay. So about well, there's some discussion as when this happened, but between 100,000 and 50,000 years ago, or I'm sorry, as far back as a million years ago, some believe the early upright walking primates evolved, and with this, they added on even more brain tissue to this mammal brain. So then we have three layers, kind of like the juicy part of an apple and the skin of the apple, and this is the big wrinkly part that you think of when you see like a brain in a jar, for example. Okay, you're actually looking at this developed primate brain. Yes. Okay. Now, if you grab on to your forehead with one hand, and your audience can do this, describe it. Just hold on to your whole forehead. Okay. Now, everything underneath your hand is the most advanced part of the brain called the frontal lobes, and that's where you compute all the things that we associate only with humans: abstract thought, concepts of time, planning, imagination, those very advanced types of thinking and behavior.
+Fight or flight. Right. That's reptilian, but that's not emotion. Emotions are a much more complex type of thinking and behavior. It's more subtle kinds of things. All right. Okay. So about well, there's some discussion as when this happened, but between 100,000 and 50,000 years ago, or I'm sorry, as far back as a million years ago, some believe the early upright walking primates evolved, and with this, they added on even more brain tissue to this mammal brain. So then we have three layers, kind of like the juicy part of an apple and the skin of the apple, and this is the big wrinkly part that you think of when you see like a brain in a jar, for example. Okay, you're actually looking at this developed primate brain. Yes. Okay. Now, if you grab on to your forehead with one hand, and your audience can do this, describe it. Just hold on to your whole forehead. Okay. Now, everything underneath your hand is the most advanced part of the brain called the frontal lobes, and that's where you compute all the things that we associate only with humans: abstract thought, concepts of time, planning, imagination, those very advanced types of thinking and behavior.
 
 [01:17:13] Art Bell:  
 I have a question for you then.
