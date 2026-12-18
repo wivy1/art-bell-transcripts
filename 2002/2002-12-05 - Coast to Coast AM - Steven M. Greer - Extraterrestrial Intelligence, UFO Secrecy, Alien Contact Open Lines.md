@@ -33,7 +33,7 @@ How do you know that's where he was from?
 Well, that's where he said he was from, and I know he wasn't from here.
 
 [00:10:49] Art Bell:  
-All right, let's. That's also pretty important. What? How do you know he wasn't from here? I mean, what about?
+All right, let's. That's also a pretty important question. How do you know he wasn't from here? I mean, what about?
 
 [00:10:55] Caller 1 (Ronald):  
 Well, I'll put it this way: he appeared out of thin air alongside of me when I was working on my car, and the gravel was loose three-quarter-inch minus gravel. You couldn't walk on it without it being heard, and he could walk across the lawn in the morning, when the heavy dew was on the grass, and he wouldn't disturb the dew,
@@ -120,7 +120,7 @@ I know, I know it for a fact.
 Well, it certainly makes sense. I mean, anybody with the technology to get here could do that.
 
 [00:14:30] Caller 1 (Ronald):  
-I know what he told me. He says, for an example, in our large ship, the one that he's officer on, he says we can travel to the farthest most star that you have ever seen with your most powerful telescopes in 15 minutes of your time after we leave your gravity field.
+I know what he told me. He says, for an example, in our large ship, the one that he's officer on, he says we can travel to the farthest most star that you have ever seen with your most powerful telescope in 15 minutes of your time after we leave your gravity field.
 
 [00:15:01] Art Bell:  
 All right. Well, listen. I appreciate your call. That would be about 15 billion light years. Fifteen. That's how far our telescopes can see. They can see to the beginning of time. You know, if all of this about the Big Bang is true, kaboom! Right. Everything began to move outward. Well, the outwardmost object now that we can see is at about the beginning or the you know or the first little item that went kaboom, and that'd be 15.5 billion light years. That would be, of course, you know, the distance that you could travel if you were traveling actually at the speed of light. No trivial matter. In one year, so that's a 15.5 billion light years, unimaginable. East of the Rockies, you're on the air. Hello.
@@ -648,7 +648,7 @@ Absolutely not.
 Okay.
 
 [00:41:02] Caller 7 (Lorraine):  
-No, I remember this real quick. At some point, I woke up after that, and I remember as part of this experience, I tried to wake up my whole family, and it was very strange, as I remember trying to wake up my mother and my father, and it was like they were in some kind of a trance or something. I just couldn't. No matter what I did, I couldn't wake them up.
+No, I remember this real quick. At some point, I woke up after that, and I remember as part of this experience, I tried to wake up my whole family, and what was very strange is I remember trying to wake up my mother and my father, and it was like they were in some kind of a trance or something. I just couldn't. No matter what I did, I couldn't wake them up.
 
 [00:41:26] Art Bell:  
 Right.
@@ -714,7 +714,7 @@ Yes, and I think that's a common myth, and these medical science would not suppo
 Cutting the chase, it would serve the interests of the military-industrial complex that which Eisenhower warned us about, right?
 
 [00:52:30] Steven M. Greer:  
-It would very much subserve that, but it would also do a couple other things. It would be preparatory to what Wernher von Braun and a number of other well placed top secret witnesses that I've met with have told me, and that's this sort of an agenda to eventually present to the world a threat that we could unite against, and instead of fighting each other, we could look out into the space and say, "Hey, we got someone else to fight," and like the movie Independence Day, let's go kick alien butt, as they said. So, I think there's a lot of manipulation that can take place through fear, and this is why I try to, you know, I'm equally suspicious of people who want to say, "Oh, these are all, you know, these are people that some like angel creatures that we should be worshiping."" I think we should view them as intelligent life forms with whom we need to engage in a deliberate dialogue, and I think that when I formed the Center for the Study of Extraterrestrial Intelligence in 1990, 12 years ago now, it was for the purpose explicitly of doing just that. And I think that society needs to do more of what I call going out there and attempting contact, and less of the kind of speculation and fear mongering that goes.
+It would very much subserve that, but it would also do a couple other things. It would be preparatory to what Wernher von Braun and a number of other well placed top secret witnesses that I've met with have told me, and that's this sort of an agenda to eventually present to the world a threat that we could unite against, and instead of fighting each other, we could look out into the space and say, "Hey, we got someone else to fight," and like the movie Independence Day, let's go kick alien butt, as they said. So, I think there's a lot of manipulation that can take place through fear, and this is why I try to, you know, I'm equally suspicious of people who want to say, "Oh, these are all, you know, these are people that's like angel creatures that we should be worshiping."" I think we should view them as intelligent life forms with whom we need to engage in a deliberate dialogue, and I think that when I formed the Center for the Study of Extraterrestrial Intelligence in 1990, 12 years ago now, it was for the purpose explicitly of doing just that. And I think that society needs to do more of what I call going out there and attempting contact, and less of the kind of speculation and fear mongering that goes.
 
 [00:53:39] Art Bell:  
 Well, I'm a big fan of talking before shooting, but you have suggested that you have proof that in fact we've been shooting at alien craft or on unidentified craft that streaked through our atmosphere or above it. We've been shooting at them.
