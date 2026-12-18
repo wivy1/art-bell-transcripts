@@ -200,7 +200,7 @@ Yeah, I could Art. I could talk to you probably for an hour or two about climate
 From time to time. Yeah,
 
 [00:26:46] Caller 5 (Mark):  
-There was a truck driver that called in. Excuse me. There was a truck driver that called in his show. Oh gosh, back in June or something. Yeah. Right.
+There was a truck driver that called in. Excuse me. There was a truck driver that called into his show. Oh gosh, back in June or something. Yeah. Right.
 
 [00:26:56] Art Bell:  
 Yeah.
@@ -281,7 +281,7 @@ Auburn, Washington, KVI AM five seventy.
 Yes, sir.
 
 [00:29:56] Caller 7 (Mike):  
-And you read a fast blast of mine last Halloween doing your Ghost to Ghost episode.
+And you read a fast blast of mine last Halloween during your Ghost to Ghost episode.
 
 [00:30:01] Art Bell:  
 Oh, really?
