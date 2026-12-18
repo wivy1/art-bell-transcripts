@@ -640,7 +640,7 @@ Well, you know.
 I mean, after all this, you're turning off the lights. All right, all right, go ahead.
 
 [00:46:12] Caller 9 (Andrew):  
-Okay, so we go back upstairs, and the light in the one courtroom is on. Now I didn't think anything of it because who knows? My friend could have gone back up there, turned it on, whatever.
+Okay, so we go back upstairs, and the light in the one courtroom is on. Now I didn't think anything of it because, who knows, my friend could have gone back up there, turned it on, whatever.
 
 [00:46:24] Art Bell:  
 Sure.
@@ -1723,7 +1723,7 @@ She was seeing something.
 And when she was about two, we'd watch the movie FairyTale. We have an older daughter, and we watched it. And she saw the fairies. And after she saw that movie, when she'd look up and look around and watch things moving around, she'd say, "Fairies, fairies," and she'd point at the fairies. And she was sure she could see fairies. And we'd just say, "Oh, neat, neat." And she just kind of- It was just very unusual. Children. Yeah, children are very. Yeah,
 
 [01:51:28] Art Bell:  
-You do yourself a favor and you go look at that photograph.
+Now, you do yourself a favor and you go look at that photograph.
 
 [01:51:32] Caller 24 (Marie):  
 I will. I will.
