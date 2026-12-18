@@ -155,7 +155,7 @@ Is it?
 Well, no, because the roots are gone. You know, I think the roots have to be in there. But people are gravitating to. I mean, my 16-year-old son, Art, listens to country music because there is a message in the song, and it's not you know go out and kill somebody or take your life or be mad or you know do something stupid. It's you know, and I'm seeing a lot of young kids turning to the country because they just don't like that crap.
 
 [00:10:44] Art Bell:  
-Moreover, I can't understand that crap, and it's - and moreover, it's not even to me. It's not even music. I mean, music had certain - a certain criterion had to live up to, like I don't know, having a melody, you know, for starters, some kind of melody anyway.
+Moreover, I can't understand that crap, and it's - and moreover, it's not even to me. It's not even music. I mean, music had certain - a certain criterion it had to live up to, like I don't know, having a melody, you know, for starters, some kind of melody anyway.
 
 [00:11:01] Mark Farner:  
 Yeah.
@@ -458,7 +458,7 @@ Oh, it was huge, because it was only a hundred yards away from us. I mean, it wa
 Yes.
 
 [00:32:28] Mark Farner:  
-Stayed in the shape of a smoke ring. It was like a haze ring, but it was a billowing. It was just kept rolling and rolling and rolling.
+Stayed in the shape of a smoke ring. It was like a haze ring, but it was a billowing. It just kept rolling and rolling and rolling.
 
 [00:32:38] Art Bell:  
 That also makes sense, though. I can see it just blasted up through it, so it would have left like a smoke ring.
