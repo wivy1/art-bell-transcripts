@@ -195,7 +195,7 @@ First time callers, area code 702-727-1222 702-727-1222 or the wild card line at
 Now again, here I am, and into the land of crystal skulls in just a moment. Should be an interesting one. JoAnn, you are gonna tell us. We got a couple of minutes here. The scientists, what have they found out?
 
 [00:20:42] JoAnn Parks:  
-Sure. Clyde C. Snow, who's a forensic anthropologist, and Max within the State Coroner's Office here in Oklahoma City, they have studied it. Betty Pat Gatliff, who pioneered putting faces on skulls, they have she has studied it, and they said whatever carved this had such a high technology of just what the human skull was that it's just almost impossible to duplicate. This one's 18 pounds and two ounces, and it's anatomically correct from one side to the next. It's carved with 28 teeth, with wisdom teeth carved in.
+Sure. Clyde C. Snow, who's a forensic anthropologist, and Max was in the State Coroner's Office here in Oklahoma City, they have studied it. Betty Pat Gatliff, who pioneered putting faces on skulls, they have she has studied it, and they said whatever carved this had such a high technology of just what the human skull was that it's just almost impossible to duplicate. This one's 18 pounds and two ounces, and it's anatomically correct from one side to the next. It's carved with 28 teeth, with wisdom teeth carved in.
 
 [00:21:10] Art Bell:  
 Wow.
@@ -583,7 +583,7 @@ The mansion worlds. Yes, of the higher multidimensional levels that are the prom
 As described, for example, by Robert Monroe, that sort of ascension.
 
 [00:44:09] Star Johnsen-Moser:  
-Yes. Yes, I believe that we are. It's like moving up on a pyramid and coming into, and greater levels of oneness.
+Yes. Yes, I believe that we are. It's like moving up on a pyramid and coming into greater and greater levels of oneness.
 
 [00:44:18] Art Bell:  
 Most people who look ahead see many possible futures, not all of them necessarily pleasant. You either avoid hearing or listening or thinking about that, or
@@ -822,7 +822,7 @@ It has that energy.
 I must admit, I would like to get next to Max myself for a little while. What of the people that approach Max? Not the psychics, not the sensitives, but normal people. And you tell them this story, I'm sure, because it's sitting there in the Max box, and everybody can see it. So they come over to the house, and what do they get out of it? Are there people who come over and say?
 
 [00:56:01] JoAnn Parks:  
-Yes, they just sit there and they think nothing's going to happen, and then all of a sudden they approach it and they start touching it and they start feeling this energy field coming off of it. And then some people feel absolutely nothing, and they write me weeks. It's a delayed reaction. me weeks and months later, saying, "Well, I didn't think anything was going to happen, but all of a sudden it hit me like a bomb." He appeared to them and told them something. Sometimes they don't remember what it is, but we feel, I feel, that Max is like calling in his loose fragments, if that makes any sense. That he's calling to people, and all of these people who come into contact with him and come into his presence, they're all little loose fragments around here that he's calling back into presence to tell them something, whether they remember it consciously or unconsciously. It's like a shepherd calling in his sheep. He's for some reason calling in these loose fragments.
+Yes, they just sit there and they think nothing's going to happen, and then all of a sudden they approach it and they start touching it and they start feeling this energy field coming off of it. And then some people feel absolutely nothing, and they write me weeks. It's a delayed reaction. They write me weeks and months later, saying, "Well, I didn't think anything was going to happen, but all of a sudden it hit me like a bomb." He appeared to them and told them something. Sometimes they don't remember what it is, but we feel, I feel, that Max is like calling in his loose fragments, if that makes any sense. That he's calling to people, and all of these people who come into contact with him and come into his presence, they're all little loose fragments around here that he's calling back into presence to tell them something, whether they remember it consciously or unconsciously. It's like a shepherd calling in his sheep. He's for some reason calling in these loose fragments.
 
 [00:56:51] Art Bell:  
 I admit there is some sort of drawing, or you feel drawn. I've got an extremely good photograph, the one I'm going to put on the bulletin board or publish, and you feel it's the divaest thing. You feel drawn to it. First time-
