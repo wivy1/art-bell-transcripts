@@ -1884,7 +1884,7 @@ And here you have a swallow that goes from zero miles per hour from its nest, fl
 [01:51:05] Art Bell:  
 Yeah, it is true. It is. It is. You can see a swallow chasing a rod. It's just amazing, folks. And again, please excuse me for screwing it up. Jose Escamilla's email address is skyfish at pacbell. That's P A C B E L L dot net. I'm Art Bell. This is Coast to Coast AM.
 
-[01:53:42] Unknown Speaker 1:  
+[01:53:42] Unknown Speaker 1 (recording):  
 Your pacemaker. Hot Talk 105.1. KVBC-FM, Las Vegas.
 
 [01:53:48] Jason Walker:  
