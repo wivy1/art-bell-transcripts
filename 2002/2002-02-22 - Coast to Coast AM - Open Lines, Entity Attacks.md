@@ -340,7 +340,7 @@ No, you're on the line. You know what? I got a feeling this guy can't hear me. C
 Hello, there.
 
 [00:42:11] Art Bell:  
-Are you there? I'll see. They're coming. Hello, can you hear me? Can you hear me? You can't hear me, can you? No, he can't hear me. Ah, I can hear them, but they can't hear me. This is just not going to work. I have no idea what is causing, what's going on right now. All I can try doing is, actually, there's nothing I can do. How can you do a talk show without someone to talk to? Possible. All right. Tell you what we're gonna do. We're gonna probably prepare up there at the network to roll a tape very quickly, and then we're going to try and fix whatever it is that's causing this massive dysfunction. The law of unintended consequences, folks. That's what it is. Nothing changed. I mean, this like happened. Just boom. It just happened. So, not knowing what the situation is, however, knowing clearly, I cannot get anybody on the air. What we're gonna do is roll tape for a few minutes, and I'm gonna try and get this fixed. Assuming I can get it working again, I will be back shortly. I will now begin to kick things harder than I would kick them for you here on the air. So if you're prepared at the network, please at this time, roll tape, folks.
+Are you there? I'll see. They're coming. Hello, can you hear me? Can you hear me? You can't hear me, can you? No, you can't hear me. Ah, I can hear them, but they can't hear me. This is just not going to work. I have no idea what is causing, what's going on right now. All I can try doing is, actually, there's nothing I can do. How can you do a talk show without someone to talk to? Impossible. All right. Tell you what we're gonna do. We're gonna probably prepare up there at the network to roll a tape very quickly, and then we're going to try and fix whatever it is that's causing this massive dysfunction. The law of unintended consequences, folks. That's what it is. Nothing changed. I mean, this like happened. Just boom. It just happened. So, not knowing what the situation is, however, knowing clearly, I cannot get anybody on the air. What we're gonna do is roll tape for a few minutes, and I'm gonna try and get this fixed. Assuming I can get it working again, I will be back shortly. I will now begin to kick things harder than I would kick them for you here on the air. So if you're prepared at the network, please at this time, roll tape, folks.
 
 [00:43:47] Art Bell (recording):  
 Carefully, everybody. Now in Germany and South America, which will attempt?
@@ -523,7 +523,7 @@ So throw that out there for the people, then they won't all be convinced that Ad
 That's incredible. To replenish. Are you sure?
 
 [00:53:52] Caller 9:  
-Yeah, read it. That's what it says. Says replenish. Says replenish. You can't replenish something that wasn't plenished to begin with. That wasn't plenished.
+Yeah, read it. That's what it says. It says replenish. It says replenish. You can't replenish something that wasn't plenished to begin with. That wasn't plenished.
 
 [00:54:00] Art Bell:  
 All right, a point well taken, sir. Proceed.
@@ -682,7 +682,7 @@ But you're compelled to listen, aren't you, J.C.? Oh yes, you are compelled to l
 Mr. Bell, you listen to me and you listen good because I'm going to tell you one more time. Probably someone's got to keep tabs on you and pray against you and work against you, just like I work against the pornographers.
 
 [01:04:00] Art Bell:  
-You can't. You can't do that without listening, though, can you, J.C. To work properly against me, you've got to listen. You've got to hear every.
+You can't. You can't do that without listening, though, can you, J.C. To work properly against me, you've got to listen. You've got to hear every single thing.
 
 [01:04:08] Caller 11 (J.C.):  
 That's right. I hear everything you do every night.
