@@ -149,7 +149,7 @@ I'm not talking about something you can see in the light, Brian. I'm not talking
 Then what's it all about, Elaine?
 
 [00:27:44] Elaine (radio drama recording):  
-The darkness, I saw something that can't be seen in a lighted area, and I've seen it several times before.
+In darkness, I saw something that can't be seen in a lighted area, and I've seen it several times before.
 
 [00:27:52] Brian (radio drama recording):  
 You sure you're not imagining this, Elaine?
@@ -161,7 +161,7 @@ Oh, I don't have that good an imagination, Brian.
 How long have you seen this thing, Elaine?
 
 [00:27:58] Elaine (radio drama recording):  
-Well, it started about six weeks ago. You were in Detroit on business, Brian. Mom and Dad were on vacation. I was in the house by myself in the library. There was only one light on. I sat in the chair beneath it reading. Several times I thought that something was watching me. I felt there was someone in the room with me, standing right in back of me. Every so often I glanced back over my shoulder, but there seemed to be nothing there. And then, then I thought I heard someone whispering. I wasn't sure, but when I heard it again, I got up and I looked all over the house. Oh, I'm not easily frightened, you know that. But, but out in the hallway, it was almost entirely black. Luckily, I was near a light switch. I looked back over my shoulder, and I saw this huge, hulking shape for the first time. And I heard a voice, or rather the whisper of a voice. I couldn't distinguish the words, but that dark shape seemed to be moving towards me. My hand was on the light switch, and I turned it on. In a minute the light flooded the hallway. The shape was gone. There was nothing there. I was alone again. As long as there's light, I know it can't hurt me. I know it can't reach me.
+Well, it started about six weeks ago. You were in Detroit on business, Brian. Mom and Dad were on vacation. I was in the house by myself in the library. There was only one light on. I sat in the chair beneath it reading. Several times I thought that something was watching me. I felt there was someone in the room with me, standing right in back of me. Every so often I'd glance back over my shoulder, but there seemed to be nothing there. And then, then I thought I heard someone whispering. I wasn't sure, but when I heard it again, I got up and I looked all over the house. Oh, I'm not easily frightened, you know that. But, but out in the hallway, it was almost entirely black. Luckily, I was near a light switch. I looked back over my shoulder, and I saw this huge, hulking shape for the first time. And I heard a voice, or rather the whisper of a voice. I couldn't distinguish the words, but that dark shape seemed to be moving towards me. My hand was on the light switch, and I turned it on. And the minute the light flooded the hallway, the shape was gone. There was nothing there. I was alone again. As long as there's light, I know it can't hurt me. I know it can't reach me.
 
 [00:29:35] Brian (radio drama recording):  
 You might have imagined it, you know.
