@@ -338,7 +338,7 @@ Yeah.
 So -
 
 [00:22:13] Mark Farner:  
-Yeah, and I don't do you know the contemporary Christian albums that I made. Actually, there was three of them. One was like a compilation that was on a contemporary Christian label. But when I would go to churches and when I would you know, play at these religious functions and tell people that you know God didn't need their money and stuff. I mean, I wasn't welcome back to a lot. See, I believe in an unconditional love, and that's the way I read it, and that's the way it works for me. It's the unconditional love of God shown to all people from the beginning to the end of time, and He loves us all the same, and we're all in, and any of this other crap don't apply.
+Yeah, and I don't do you know the contemporary Christian albums that I made. Actually, there was three of them. One was like a compilation that was on a contemporary Christian label. But when I would go to churches and when I would you know, play at these religious functions and tell people that you know God didn't need their money and stuff. I mean, I wasn't welcome back to a whole lot of things. See, I believe in an unconditional love, and that's the way I read it, and that's the way it works for me. It's the unconditional love of God shown to all people from the beginning to the end of time, and He loves us all the same, and we're all in, and any of this other crap don't apply.
 
 [00:22:55] Art Bell:  
 So you got religion or always had it?
@@ -362,7 +362,7 @@ Okay. Well, let me tell you about it. It was the first one I saw, which was the 
 You could make out the solid shape of a disc?
 
 [00:26:00] Mark Farner:  
-Yes, yes. And I dove through the window on my way back into the house, hollering to the top of my lungs, "Get out of bed!" And I ran in, and my mom and stepdad were like trying to you know rub it off. What's going on? I said, get out on the porch out front now, and I and saw all my brothers and sisters, my mom and stepdad, get out on the front porch and here this thing is still sitting there, not making a sound, not making or you know a motion or anything, just and it was almost like dang, is this thing real? Is that being projected into the atmosphere? What is this, you know? And we are all in awe, standing there, you know, and I didn't think of you know taking a picture or whatever. I'm just thinking, what the hell is going on here, you know?
+Yes, yes. And I dove through the window on my way back into the house, hollering to the top of my lungs, "Get out of bed! Get out of there!" And I ran in, and my mom and stepdad were like trying to you know rub it off. What's going on? I said, get out on the porch out front now, and so all my brothers and sisters, my mom and stepdad, get out on the front porch and here this thing is still sitting there, not making a sound, not making or you know a motion or anything, just and it was almost like dang, is this thing real? Is that being projected into the atmosphere? What is this, you know? And we are all in awe, standing there, you know, and I didn't think of you know taking a picture or whatever. I'm just thinking, what the hell is going on here, you know?
 
 [00:26:47] Art Bell:  
 Yes, of course.
