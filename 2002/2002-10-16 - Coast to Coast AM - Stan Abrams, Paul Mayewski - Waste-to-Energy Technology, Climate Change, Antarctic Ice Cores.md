@@ -263,7 +263,7 @@ Well, they probably did come up with it.
 Look at our workers, little parasites with those lights on and using and the factory and probably their homes nearby. Bunch of parasites.
 
 [00:20:09] Stan Abrams:  
-There you go. But the grid will buy this and aren't in Nevada, your state of Nevada, which I want to call our state too because we're going to have a major investment there, is got a green power law, and they give special credits to people that produce green power. And this is considered green power on the basis that we're taking a waste stream and making it into energy.
+There you go. But the grid will buy this. And Art, in Nevada, your state of Nevada, which I want to call our state too because we're going to have a major investment there, is got a green power law, and they give special credits to people that produce green power. And this is considered green power on the basis that we're taking a waste stream and making it into energy.
 
 [00:20:30] Art Bell:  
 Oh, there's no-it's very, very, very, very green.
@@ -722,7 +722,7 @@ Have you made any determination yet? What do you think?
 Well, it's obviously it's not a simple answer. It's not a short story. Although to put it in as brief a nutshell as possible, and hopefully talk about it for a while longer after that. Natural climate variability has great extremes. We can look back in the record, and this is something we've discovered from our work in Greenland. At times when the temperatures in Greenland may have shifted 20 degrees centigrade, many degrees Fahrenheit, in very short periods of time. Those eras of very extreme change in climate or abrupt climate change events came in moderately regular patterns, approximately every 1,500 years, and they were largest during a time when ice sheets in the northern hemisphere were large, and when I say large, I mean much of Canada, all of Canada was covered by ice. The ice sheets extended down to southern Ohio. Places in even coastal New England were covered by 1,000 to 1,500 feet of ice. And the extent of that ice in the last glacial cycle, which is about a 100,000-year cycle, got to its maximum roughly 18,000 or 20,000 years ago. And then, within a period of about 2,000 to 3,000 years, the ice disintegrated very rapidly, leaving us with conditions in the northern hemisphere that look much more similar to what we have today. The last of the big masses of ice that were going to leave, left about 7,000 or 8,000 years ago, leaving basically just Greenland.
 
 [00:59:21] Art Bell:  
-All right, all right. Question for you: Assuming that occurred, and I'm certain that's fact. What drove that? In other words, there was no hand of man there to make the ice suddenly magically leave Ohio and Canada, the real ice sheets, and move way north. There was no hand of man. So, what do you think drove that then?
+All right, all right. Question for you: Assuming that occurred, now I'm certain that's a fact, what drove that? In other words, there was no hand of man there to make the ice suddenly magically leave Ohio and Canada, the real ice sheets, and move way north. There was no hand of man. So, what do you think drove that then?
 
 [00:59:45] Paul Mayewski:  
 It's part of a repeating cycle of 100,000-year buildup of large ice sheets and then rapid decay and conditions more like what we have now. Those rapid disintegrations are a consequence of many things that happen in the climate system, probably the most important of those is the where we are within our position relative to the sun, and that changes over time. It changes on 100,000-year cycles, 40,000-year cycles, 20,000-year cycles. The amount of energy that comes from the sun varies as a consequence of where we are in the gravitational field of the sun, being pulled around by the sun and other planets.
@@ -1265,7 +1265,7 @@ That's certainly no doubt one of the most important underpinnings for that discu
 And all right, doctor, hold on. We're at the top of the hour. We'll be right back. And when we get back, we're going to the phones.
 
 [02:13:09] Art Bell:  
-My guest is Dr. Paul Mayewski. Let me get that right, Mayewski, actually. And we're about to go to the phone. So if you have questions that relate to climate, climate change, its effect on us, it's a pretty big area. And you know where the phone numbers are. We're going to go to phones in just a moment. Stay right there.
+My guest is Dr. Paul Mayewski. Let me get that right, Mayewski, actually. And we're about to go to the phone. So if you have questions that relate to climate, climate change, its effect on us, it's a pretty big area. And you know what the phone numbers are. We're going to go to the phones in just a moment. Stay right there.
 
 [02:15:21] Art Bell:  
 Now, once again, Doctor Paul Mayewski, and glad to have you back, Doctor. I'd like to subject you to some of what's out there, the average person, and see what they think, and see what kind of questions they come up with. Somebody for somebody like yourself, you deal in really interesting stuff, as far as I'm concerned, even fascinating stuff. What happened, what likely will happen, and it's not all that hard, really, is it? With the exception of this, what kind of effect mankind is having right now? Other than that, it's not real hard to project what may happen based on the ice cores you get, right?
