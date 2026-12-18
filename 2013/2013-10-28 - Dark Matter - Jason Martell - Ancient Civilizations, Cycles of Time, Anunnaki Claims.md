@@ -705,7 +705,13 @@ And if it made a fairly close pass, the impact on Earth.
 Well, you know, in the past, as I mentioned, the Sumerians give a very elongated tale that explain how, in the past, when Nibiru passed by, it actually caused gravitational pull on our ice sheets, our tectonic ice sheets up at the top, and just like a ice cube being dropped into a glass of water, one of our ice sheets at the top of the Earth just kind of cracked off into the ocean and instantly raised the water 300 feet or more. So you know, that's kind of a little disconcerting to think about. You know that it has had this effect in the past, but really, where I focused my attention with the whole idea of Planet X and Nibiru, isn't on the you know the catastrophe potential. It's more on the potential of reuniting with ancestors that are off planet. I mean, if Nibiru does exist, it's very possible that we actually have ancestors that live on that planet.
 
 [01:41:44] Art Bell:  
-Well, yeah, it's pretty heavy. I don't know that we'd be happy to see them again, or would they be happy to see us and what we've become? Jason, if you do the math, and I know that you're doing the math, when might we expect? Let's assume it's absolutely true for a moment. Planet X. When would we expect a close pass again?
+Well, yeah, it's pretty heavy. I don't know that we'd be happy to see them again.
+
+[01:41:51] Jason Martell:  
+Or would they be happy to see us and what we've become?
+
+[01:41:53] Art Bell:  
+Jason, if you do the math, and I know that you're doing the math, when might we expect? Let's assume it's absolutely true for a moment. Planet X. When would we expect a close pass again?
 
 [01:42:10] Jason Martell:  
 Well, you know, Zecharia Sitchin had a specific date that's, you know, a few hundred years from now. It's really something that's going to be difficult to pinpoint until our telescopes and science can actually confirm where this planet is. Now, since the early '80s, Zecharia Sitchin met with the lead astronomer for the Naval Observatory, Dr. Robert Harrington, and compared the Nibiru model with the Naval Observatory model, which concluded Dr. Robert Harrington had a model that showed by just including one extra solar planet, it explains all the anomalies we see in our current solar system. Why Uranus is tilted on its side? Why Jupiter? Excuse me. Why Pluto and Neptune could be possibly dislodged moons of Saturn? Various things that we see at the time when he was doing his calculations again in the '80s. Dr. Harrington said all of the planets are suffering from something called perturbations. All of the planets are being pulled in a certain direction within space, but there's nothing there. There should be a large planet, but there's nothing there.
