@@ -248,7 +248,7 @@ Well, in terms of what I have read, because during this time that I was doing th
 I do.
 
 [00:29:09] Barbie Taylor:  
-And he is, I- he was actually the person that Mr. Bigelow was most interested in having me connect with, and when that connection finally came, it was at Dr. Raymond Moody's home in Alabama, that he did a reading for the small group that was there, and picked up information about my father. He did not know me at all. He knew nothing about me. He picked up information about my father that was so accurate in a communication, and then even tied it in with my grandfather, where he even came up with a name. And then fairly recently, I had a interview with a medium here in Las Vegas. Her name is Margaret Dent. She's from Australia, and in the same way, he was tuning into my father, picking up information again. I'd never met her. She knew nothing about me. And in the same way that that had happened with George Anderson, she says, "Oh, by the way, George says hello." And that was my grandfather's name. And both she and George Anderson picked up that name. And it was very much the same kind of thing. "Oh, by the way, George is here, and he says hello."
+And he is, I- he was actually the person that Mr. Bigelow was most interested in having me connect with, and when that connection finally came, it was at Dr. Raymond Moody's home in Alabama, that he did a reading for the small group that was there, and picked up information about my father. He did not know me at all. He knew nothing about me. He picked up information about my father that was so accurate in a communication, and then even tied it in with my grandfather, where he even came up with a name. And then fairly recently, I had an interview with a medium here in Las Vegas. Her name is Margaret Dent. She's from Australia, and in the same way, he was tuning into my father, picking up information again. I'd never met her. She knew nothing about me. And in the same way that that had happened with George Anderson, she says, "Oh, by the way, George says hello." And that was my grandfather's name. And both she and George Anderson picked up that name. And it was very much the same kind of thing. "Oh, by the way, George is here, and he says hello."
 
 [00:30:25] Art Bell:  
 Huh. You know that implies such a conscious remembrance of life, and that's very, very interesting to me. In other words, whatever is on the other side would seem to be a continuation of the present consciousness we have now without a great deal of change. I mean, for somebody to be able to say, "And oh, by the way, so and so says hello." It's kind of like there's a big neighborhood over there.
@@ -572,7 +572,7 @@ It kind of went south after a while.
 It was intriguing.
 
 [00:55:42] Caller 3 (Jake):  
-Because I just really liked that show and I kind of missed it. I used to sit up all night and weep until I found your show. And now I sit up all night and listen to your show. But I really just like that show. It's just kind of too bad that they got rid of it.
+Because I just really liked that show and I kind of missed it. I used to sit up all night and weep until I found your show. And now I sit up all night and listen to your show. I really used to like that show. It's just kind of too bad that they got rid of it.
 
 [00:55:53] Art Bell:  
 Well, it was a great departure from anything else that has ever been done. I was not a big *Twin Peaks* fan. I watched it once or twice, and I don't know. It was all right. It was certainly a departure, but it did not catch on with me. East of the Rockies, you're on the air. Hi.
@@ -1187,7 +1187,7 @@ Well, I listened to a show from Al Taylor, and I compared some of my experiences
 Sure.
 
 [01:51:03] Caller 10 (Matt):  
-And I couldn't really control it, and I was kind of going sideways, head first into the floor. And I remember trying. I was very relaxed. I remembered. I haven't got Al Taylor's book yet. I want it really bad. I can't get it. The bookstore keeps calling, saying they're trying to get it. So I haven't even done this. I think my subconscious was working for me. That if this ever, if I do ever get this opportunity, I'm going to relax. I did, and I was kind of going head first down here on the floor next to the bed, and then I wanted to see if I could see my body, and I did. And all right, I got to tell you, it's so great. I remember after waking up, I did not want to wake up, and I did. I started moving my fingers really slow, and I woke up, and it wasn't a very exciting OBE because it only lasted about 30 seconds, as far as I know. And like Al Taylor was saying, you kind of float around your room a little bit. Well, and that's what I was doing, and it was scary. I remember your response, and it was scary. I was relaxed, and I think I did okay for a first time. But it's so great to share that with you because that was my first thought when I became- when I woke up and started moving around.
+And I couldn't really control it, and I was kind of going sideways, head first into the floor. And I remember trying. I was very relaxed. I remembered. I haven't got Al Taylor's book yet. I want it really bad. I can't get it. The bookstore keeps calling and saying they're trying to get it. So I haven't even done this. I think my subconscious was working for me. That if this ever, if I do ever get this opportunity, I'm going to relax. I did, and I was kind of going head first down here on the floor next to the bed, and then I wanted to see if I could see my body, and I did. And all right, I got to tell you, it's so great. I remember after waking up, I did not want to wake up, and I did. I started moving my fingers really slow, and I woke up, and it wasn't a very exciting OBE because it only lasted about 30 seconds, as far as I know. And like Al Taylor was saying, you kind of float around your room a little bit. Well, and that's what I was doing, and it was scary. I remember your response, and it was scary. I was relaxed, and I think I did okay for a first time. But it's so great to share that with you because that was my first thought when I became- when I woke up and started moving around.
 
 [01:52:10] Art Bell:  
 All right. Well, thank you for sharing that, and let's ask Doctor Barbie about this. Doctor, OBEs, how much looking into that have you done?
@@ -1469,7 +1469,7 @@ And so of course I recognize him. And this is in the middle of the day, so there
 Uh huh.
 
 [02:06:05] Caller 15 (PJ):  
-And I say, "Hey, I love your show." And he introduced himself. And he said, "Oh, yeah, well, that's good." And I say, "I think your character is pretty interesting." And so we had a little conversation. Well, when I got into the locker room before that, I had my combo lock, and my combo lock is one that I program. Okay, so I set the numbers for it.
+And I say, "Hey, I love your show." And I introduced myself. And he said, "Oh, yeah, well, that's good." And I say, "I think your character is pretty interesting." And so we had a little conversation. Well, when I got into the locker room before that, I had my combo lock, and my combo lock is one that I program. Okay, so I set the numbers for it.
 
 [02:06:29] Art Bell:  
 Right.
@@ -2774,7 +2774,7 @@ Art, I have a question. I have a nephew out in Ventura County, in you know, nort
 Yes.
 
 [02:58:34] Caller 40 (Ginny):  
-And he can't get good reception to you. Do you have an FM station around there, Ventura, Thousand Oaks, or maybe Santa Barbara?
+And he can't get good reception to you. Do you have an FM station around there, Ventura or Thousand Oaks, or maybe Santa Barbara?
 
 [02:58:41] Art Bell:  
 We have a station right in Ventura, KVEN, I think.
