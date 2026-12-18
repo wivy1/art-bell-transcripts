@@ -353,7 +353,7 @@ Report issued almost immediately. The summer of '89, they had their conclusion. 
 [00:57:55] Art Bell:  
 Doctor, hold on. We're at the bottom of the hour. We'll be right back. Doctor Mallove is my guest. I'm Art Bell. This is CBC.
 
-[00:58:41] Ross Mitchell:  
+[00:58:41] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:59:16] Art Bell:  
@@ -854,7 +854,7 @@ Right, right.
 [01:35:16] Art Bell:  
 All right, doctor. Hold on, we'll get right back to you. Doctor Eugene Mallove is my guest. I'm Art Bell, and you are listening to the Independent American CBC Radio Network.
 
-[01:35:27] Ross Mitchell:  
+[01:35:27] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:36:21] Art Bell:  
@@ -1259,7 +1259,7 @@ It doesn't really. But there are, I must tell you, in addition to the main quest
 [02:12:51] Art Bell:  
 Oh, you bet. Once lied to, twice shy or something or another. Anyway, this is pretty heavy stuff. We're discussing the future of our planet and people on it, no less. And also that nasty waste that we're getting ready to store right next to me. I have great interest in that. We'll be right back. This is CBC.
 
-[02:14:08] Ross Mitchell:  
+[02:14:08] Ross Mitchell (recording):  
 Call Art Bell toll free West of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:14:38] Art Bell:  
@@ -1508,7 +1508,7 @@ Thank you so much, Art.
 [02:33:41] Art Bell:  
 Good night. That's Doctor Eugene Mallove, editor in chief of Infinite Energy Magazine. They are not minor stakes, are they? Well, I thank you all. And in some markets, we will be back with more in a moment. In other markets, it's good night. I'm Art Bell, and this is CBC.
 
-[02:34:59] Ross Mitchell:  
+[02:34:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:35:33] Art Bell:  
@@ -1898,7 +1898,7 @@ With everything coming in, we have not got one single space object, outer space 
 [02:52:20] Art Bell:  
 Well, how do you know we don't? You say that on display, we don't. That's true in public. Does somebody have them? Does the government have them? That's a different question.
 
-[02:53:02] Ross Mitchell:  
+[02:53:02] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:53:24] Art Bell:  
