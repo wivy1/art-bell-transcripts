@@ -118,7 +118,7 @@ And thank you. Merry Christmas and happy new year.
 [00:25:10] Art Bell:  
 Take care. Thank you, Linda. That's Linda Moulton Howe with a glimpse into another reality. Actually, the reality that we're going to be exploring in just a moment with Chad Deetken. This is Area 2000.
 
-[00:25:29] Unknown Speaker 2:  
+[00:25:29] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [00:25:33] Art Bell:  
@@ -372,7 +372,7 @@ Okay.
 [00:53:29] Art Bell:  
 All right, stay right where you are. Chad Deetken is my guest. The subject: crop circles. A lot more to it than I thought, and we'll be talking more about it in a moment. This is Area 2000.
 
-[00:53:44] Unknown Speaker 2:  
+[00:53:44] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:53:55] Art Bell:  
@@ -696,7 +696,7 @@ And every time he aimed it back at the crops formation down below, it jammed on 
 [01:18:34] Art Bell:  
 Well, that would certainly indicate the presence of some sort of energy. Chad, stand by one second while I ID the radio station here. So.
 
-[01:18:47] Unknown Speaker 2:  
+[01:18:47] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [01:18:52] Art Bell:  
