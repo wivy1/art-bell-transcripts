@@ -1213,5 +1213,5 @@ I've enjoyed it all. Thank you very much.
 [01:57:58] Art Bell:  
 Take care, Steven Jacobson, folks. Mind control. And I assume that for most of you who were listening, the same light bulb began to go off. Well, with radio we do have a lot of time, so we'll do it again with Steven. I'm Art Bell from the High Desert, an area near Dreamland. Good night.
 
-[01:58:24] Art Bell:  
+[01:58:24] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
