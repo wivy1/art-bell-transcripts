@@ -1041,7 +1041,7 @@ And now you have experienced these kind of anomalous electrostatic charges in yo
 Absolutely correct.
 
 [01:19:38] Simeon Hein:  
-Right. Well, when I heard that show, I think it was about a year ago. My ears perked up because we had been measuring these crop circles with our static electricity meter, and we thought we had a litmus test for distinguishing the so-called real ones from the man-made ones. Because the first three man-made ones that we knew were man-made that had been done on public and filmed, there was no energy charge in the meter. They were like statically flat across the whole circle, and other ones, the meter would jump around like a couple hundred volts as soon as you went into the circle.
+Right. Well, when I heard that show, I think it was about a year ago. My ears perked up because we had been measuring these crop circles with our static electricity meter, and we thought we had a litmus test for distinguishing the so-called real ones from the man-made ones. Because the first three man-made ones that we knew were man-made that had been done in public and filmed, there was no energy charge in the meter. They were like statically flat across the whole circle, and other ones, the meter would jump around like a couple hundred volts as soon as you went into the circle.
 
 [01:20:06] Art Bell:  
 That's a lot.
