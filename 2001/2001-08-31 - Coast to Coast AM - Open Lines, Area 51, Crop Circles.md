@@ -2488,7 +2488,7 @@ Have a wonderful night.
 Thank you. Now you remember when I said one in ten? I think that was probably one of those. That's a pretty good one. There is no way to tell. I mean, some calls obviously you can go. Oh, come on! Look at the moon. Other calls, you just can't do that. And with that call, you just can't do that. That sounded legit to me. A wild card line. You're on the air. Hello.
 
 [02:01:15] Caller 36:  
-Oh yes, Art. See, I just want to comment on the fact that with regard to the crop circle glyphs, I saw a blurb on CNN. It was about Bob for only five seconds, and I was watching it, and it was like kind of a blurb to let us know this is what we're going to be looking at. It was on CNN News, I think, just right after it happened. And I was waiting and waiting for them to start talking about it, and they didn't talk about it. No one talked about it. I wrote CNN, I emailed them, I got no response.
+Oh yes, Art. See, I just want to comment on the fact that with regard to the crop circle glyphs, I saw a blurb on CNN. It was about- for only five seconds, and I was watching it, and it was like kind of a blurb to let us know this is what we're going to be looking at. It was on CNN News, I think, just right after it happened. And I was waiting and waiting for them to start talking about it, and they didn't talk about it. No one talked about it. I wrote CNN, I emailed them, I got no response.
 
 [02:01:50] Art Bell:  
 Well, let me tell you, sir. I was watching CNN, and I saw almost this was regular CNN, and I saw almost a 10-minute piece they did on the 409 circle in crops that appeared over there, and they did about 10 minutes on it when it first occurred. I did see that.
