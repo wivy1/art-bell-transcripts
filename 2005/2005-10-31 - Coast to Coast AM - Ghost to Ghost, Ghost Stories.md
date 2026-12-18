@@ -1216,7 +1216,7 @@ Especially out of six other brothers and sisters.
 That's right. That's like winning the lottery.
 
 [01:08:32] Caller 13 (Kela):  
-That was it. Well, anyway, everybody that would come over, you know, cousins and friends, and you know, just whoever, they would go upstairs, and you know, you get hungry, and I'd run down and get something. All of them, all of my nieces, all of my nephews, all of my cousins and friends, hated going upstairs. They would, they didn't want to go up there. They kept telling me things would happen to them. Well, nothing ever happened to me, so it didn't bother me. You know. I wasn't afraid of any, so I'd laugh because it would keep everybody out of my room. I didn't have to hide my stuff, right?
+That was it. Well, anyway, everybody that would come over, you know, cousins and friends, and you know, just whoever, they would go upstairs, and you know, you get hungry, and I'd run down and get something. All of them, all of my nieces, all of my nephews, all of my cousins and friends, hated going upstairs. They would, they didn't want to go up there because they kept telling me things would happen to them. Well, nothing ever happened to me, so it didn't bother me. You know. I wasn't afraid of any, so I'd laugh because it would keep everybody out of my room. I didn't have to hide my stuff, right?
 
 [01:09:07] Art Bell:  
 All right.
@@ -1282,7 +1282,7 @@ And this actually happened when I was living in Southern California. I was a. I 
 That's right.
 
 [01:14:47] Caller 14 (Eric):  
-And so I asked him. I said, "Why would you go back and investigate?" And he said, "Heck no!" I started hitting that call button to make that elevator come up quicker, and he had the heck out of Dodge. Not a real scary story, sir, but just sort of an odd one.
+And so I asked him. I said, "Well, did you go back and investigate?" And he said, "Heck no!" I started hitting that call button to make that elevator come up quicker, and he had the heck out of Dodge. Not a real scary story, sir, but just sort of an odd one.
 
 [01:14:59] Art Bell:  
 No, probably would have done it for me. Thank you, but I guess I do scare a bit easily. Who was it? Tess Gerritsen, I believe. Tess Gerritsen, Doctor Gerritsen, who told us the story about how they used to put bells with ropes inside of coffins, so that if you were to awaken in your coffin, you'd be able to yank real hard, no doubt, on this cord, and you know, let everybody know you're still alive, but you're trapped in your coffin. Most of you have good hearts. That's one good part of all this. I mean, so much of this is virtually heart stopping. That the majority of you calling, who have been through these experiences, you've just got to have good hearts, right? Good, strong hearts. Because here you are telling your story, east of the Rockies. Your turn to tell your story. Good morning.
