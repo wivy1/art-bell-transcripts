@@ -355,7 +355,7 @@ I will, Art. And you take care and say hello to your lovely wife.
 [00:42:31] Art Bell:  
 I certainly will. Thank you, Chris, and good night. That's Chris Ruddy. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:42:44] Ross Mitchell:  
+[00:42:44] Ross Mitchell (recording):  
 Fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [00:43:35] Art Bell:  
@@ -451,7 +451,7 @@ When they began doing that in September, everything went well for several weeks,
 [01:02:59] Art Bell:  
 Technical snag. Technical snag. All right, hold that thought, and we'll be right back to you, Richard. Technical snag. Now what could it be? To find out, you've got to hang on. That's the cliffhanger. I'm Art Bell from the High Desert, where it's soon to be wet. This is Coast to Coast AM.
 
-[01:03:44] Ross Mitchell:  
+[01:03:44] Ross Mitchell (recording):  
 To Coast AM from outside the U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell,
 
 [01:04:13] Art Bell:  
@@ -621,7 +621,7 @@ It came from Earth. That we're looking at some interesting epoch in previous ter
 [01:25:40] Art Bell:  
 At our own stuff. Hang tight, Richard. We'll be right back. Richard C. Hoagland from the mountains near Albuquerque is my guest. More to come. This is Coast to Coast AM.
 
-[01:25:57] Ross Mitchell:  
+[01:25:57] Ross Mitchell (recording):  
 To talk with Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [01:26:15] Art Bell:  
@@ -771,7 +771,7 @@ We can't. If it's classified or it's privileged, you know, information, the agen
 [01:45:51] Art Bell:  
 Well, Richard, one thing's for sure: you can't revise history until you destroy the evidence of the real thing. Precisely. And so on that note, hold on. When we come back, Steve Bassett will be here. I'm Art Bell, and this is Coast to Coast AM. If you're not staying up to listen really don't know what you're missing. This is Art Bell, and our all night coast to coast program is an experience. It's talk radio with no safety net. You never know who's going to call in next, what they're going to say, and how I'm going to handle it. Weeknights, it's coast to coast with me, Art Bell. Dreamland is an area in Nevada. Dreamland is also a radio show which comes from Nevada. I know because I'm Art Bell, host of Dreamland, the radio show. Not the place. On Dreamland, we talk about strange and unusual things. Some might even call them weird. Join me here for Dreamland.
 
-[01:47:18] Ross Mitchell:  
+[01:47:18] Ross Mitchell (recording):  
 Dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [01:47:29] Art Bell:  
@@ -885,13 +885,13 @@ But the point I'm making, Richard, is beyond the issue of whether we get our way
 [02:06:48] Art Bell:  
 All right, gentlemen, we've got to hold it right there. Relax, we'll be back after the top of the hour. And again, I'm reminded of I don't know who it was the other day who told me, you know, here we are destroying records from 50 years ago, critically important records documenting how we did what we did technically, and we can still go back and read stone tablets that were inscribed prior to the time of Christ. Who had it right?
 
-[02:07:39] Ross Mitchell:  
+[02:07:39] Ross Mitchell (recording):  
 Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:07:56] Art Bell:  
 The Kingdom of Nye.
 
-[02:07:56] Ross Mitchell:  
+[02:07:56] Ross Mitchell (recording):  
 Again, here's Art.
 
 [02:07:57] Art Bell:  
@@ -1035,7 +1035,7 @@ As always, Art.
 [02:27:01] Art Bell:  
 Take care, my friend. Richard, hold on. Good night, Steve. Good night, Steve. Indeed. This is Coast to Coast AM.
 
-[02:27:42] Ross Mitchell:  
+[02:27:42] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard Line at code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:27:57] Art Bell:  
@@ -1218,7 +1218,7 @@ All right, gentlemen, hold on. We will do in some markets a final hour. My guest
 [02:47:50] Art Bell (recording):  
 For the Twin Cities and beyond, I'm Art Bell, live on AM 1500 KSTP.
 
-[02:48:25] Ross Mitchell:  
+[02:48:25] Ross Mitchell (recording):  
 Fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [02:48:43] Art Bell:  
@@ -1368,7 +1368,7 @@ The other reason is political, and for people who've been listening to this enti
 [03:07:39] Art Bell:  
 All right, Richard, we will. I know where you're going, and we'll go there right after the break. We're up against clock here. Stay right there, Richard C. Hoagland is my guest. This is Coast to Coast AM.
 
-[03:08:15] Ross Mitchell:  
+[03:08:15] Ross Mitchell (recording):  
 Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [03:08:56] Art Bell:  
