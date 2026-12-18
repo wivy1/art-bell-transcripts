@@ -1435,7 +1435,7 @@ The Soviets just had fits because they hadn't touched a button.
 [01:32:36] Art Bell:  
 They tore the entire control panel apart, finding absolutely nothing. Robert, stand by. It is the top of the hour, but when we come back, I've got to retrace this one in North Dakota just a little bit. That is absolutely astounding. Can you imagine? Can you imagine? The core warhead melted. Believe me, we'll ask more about that. Now, what kind of message do you suppose they were trying to send? If it happened here, and on the other side as well, one would have to conclude there was a message. Anybody out there get it? I'm Art Bell. My guest is Robert O. Dean, and this is Coast to Coast AM.
 
-[01:33:45] Ross Mitchell:  
+[01:33:45] Ross Mitchell (recording):  
 To talk with Art in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:34:55] Art Bell:  
