@@ -162,7 +162,7 @@ This is Jeff from South Central Kansas, where it's balmy and windy.
 Yeah, South Central Kansas. How close are you to some of the disaster?
 
 [00:24:56] Caller 4 (Jeff):  
-Well, some of us come in right by our door. Fortunately, we've just had some heavier rain and some wind, but we're about ninety miles east, a little bit north of Greensburg, Kansas, where I have some relatives that used to live there.
+Well, some of it's coming right by our door. Fortunately, we've just had some heavier rain and some wind, but we're about ninety miles east, a little bit north of Greensburg, Kansas, where I have some relatives that used to live there.
 
 [00:25:09] Art Bell:  
 My God, that place was! I saw the pictures on CNN. Virtually gone.
@@ -189,7 +189,7 @@ A wedge tornado. Okay.
 Very wide.
 
 [00:26:36] Art Bell:  
-Yeah, very wide, about a mile, as I said. That's incredible. All right, thank you very, very much for the call. Yeah, it's horrible. What's going on in the middle part of the country is absolutely horrible, and it's not over yet. My understanding is that it will continue to some degree, or less or a greater degree tomorrow. So I guess I'm glad I'm not there. I really used to enjoy that sort of thing when I was younger, but at a distance, you can actually reasonably safely chase thunderstorm lines and systems that probably are going to produce tornadoes if you know what you're doing. Now, I was with somebody who knew what he was doing, but there were a few times that we got too close for comfort, and you can easily make a mistake. Wildcard line, you're on the air.
+Yeah, very wide, about a mile, as I said. That's incredible. All right, thank you very, very much for the call. Yeah, it's horrible. What's going on in the middle part of the country is absolutely horrible, and it's not over yet. My understanding is that it will continue to some degree, or lesser or greater degree tomorrow. So I guess I'm glad I'm not there. I really used to enjoy that sort of thing when I was younger, but at a distance, you can actually reasonably safely chase thunderstorm lines and systems that probably are going to produce tornadoes if you know what you're doing. Now, I was with somebody who knew what he was doing, but there were a few times that we got too close for comfort, and you can easily make a mistake. Wildcard line, you're on the air.
 
 [00:27:30] Caller 5 (Bob):  
 Yeah, Art. Yes, this is Bob. I'm calling from Kentucky, but I'm from Iowa.
