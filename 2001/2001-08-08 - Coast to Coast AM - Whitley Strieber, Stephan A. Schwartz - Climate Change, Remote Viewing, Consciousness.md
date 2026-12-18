@@ -1267,7 +1267,7 @@ Hello, John.
 Stephan, I'd like to ask about one, context, and two, dynamic. It seems to me that the most important context, it would be helpful for us to realize, is that we originated in some sense from Mars, as some remote viewers have suggested, and perhaps destroyed Mars, as the Kia has said, and we're heading perhaps towards the destruction of the Earth if we don't turn things around. Not the least important of this being at least to be able to face our own death in a larger context. But in terms of dynamic within this, it seems to me that the most important choice we have is: do we release free energy to all the systems of the world, to all the people of the world, these free energy systems that seem to be bottled up, or do we face the destruction of the planet? And it seems to me that's a very threatening thing to say. Think about releasing free energy to China and Iran and Iraq, and wonder if you could maybe, I think it would be okay myself, and I wonder if you could maybe help us through that,
 
 [02:17:15] Stephan A. Schwartz:  
-Let me see if I- let me first of all reframe your question. See if I got what you're trying to ask me. You're asking me whether I think that the development of and release general distribution of free energy would be a good thing.
+Let me see if I- let me first of all reframe your question and see if I got what you're trying to ask me. You're asking me whether I think that the development of and release general distribution of free energy would be a good thing.
 
 [02:17:31] Caller 1 (John):  
 Yes, I think yes. Would it be seems to me it'd be very threatening to say for us to release it to the rest of the world.
