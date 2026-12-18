@@ -440,7 +440,7 @@ Yeah, it's like radar in the sense that it's like microwave radiation. The Big B
 Yes.
 
 [00:50:45] Michio Kaku:  
-And it gives us the temperature of outer space. You know, people often say the temperature of outer space is three degrees above absolute zero. Well, that is the temperature of the Big Bang today. The Big Bang has cooled down. Its shock waves are reverberating throughout the universe, and the afterglow of that Big Bang, is now about three degrees or 2.7 degrees above absolute zero, and that's the microwave range, and that's too small to be picked up by the human eye, but it can be picked up by satellites, and so our latest satellite data from the WMAP satellite has given us gorgeous photographs of this afterglow of the Big Bang, the shock wave of the Big Bang itself that is still echoing throughout the universe and still can be photographed.
+And it gives us the temperature of outer space. You know, people often say the temperature of outer space is three degrees above absolute zero. Well, that is the temperature of the Big Bang today. The Big Bang has cooled down. Its shock waves are reverberating throughout the universe, and the afterglow, the afterglow of that Big Bang, is now about three degrees or 2.7 degrees above absolute zero, and that's the microwave range, and that's too small to be picked up by the human eye, but it can be picked up by satellites, and so our latest satellite data from the WMAP satellite has given us gorgeous photographs of this afterglow of the Big Bang, the shock wave of the Big Bang itself that is still echoing throughout the universe and still can be photographed.
 
 [00:51:30] Art Bell:  
 And it really gives that clearer a picture.
@@ -512,7 +512,7 @@ And Einstein comes out right on top. We can now verify his theories to within 99
 Give us that in a nutshell. I mean, what is the proper perspective from today of Einstein?
 
 [00:58:43] Michio Kaku:  
-Well, the proper perspective is as follows: there are two great pillars of the universe. One is the quantum theory, and the other is relativity. Everything we know about the universe comes from two theories. First of all, Einstein founded relativity all by himself. He was the godfather of the quantum theory. He was the one who invented the photon. The photon is his creation. In fact, he got the Nobel Prize for the photon. So he was the godfather of the quantum theory. But what he wanted was a grand synthesis. This grand synthesis of both theories, both relativity and the quantum theory, both a theory of the Big Bang and black holes, as well as a theory of electrons and protons. He wanted this grand synthesis in an equation, perhaps no more than one inch long, that would allow him to quote, "read the mind of God." That was the goal: to read God's thoughts. And he wrote about this toward the latter part of his life, and he never got there. But he set the path. He set the trail, and today we physicists are following in his footsteps. And so I think that all the biographies of Einstein, who skipped the last 30 years of his life as an embarrassment, that he was over the hill, senile, didn't know what he was talking about. All those biographies of Einstein, I think, are wrong. And then from a modern perspective, we now realize that he was quite prophetic in pointing the arrow in a new direction. That is toward the unification of everything, and that's the biggest game in town right now. That people think that's where the next series of Nobel prizes will lie is in the theory of everything.
+Well, the proper perspective is as follows: there are two great pillars of the universe. One is the quantum theory, and the other is relativity. Everything we know about the universe comes from two theories. First of all, Einstein founded relativity all by himself. He was the godfather of the quantum theory. He was the one who invented the photon. The photon is his creation. In fact, he got the Nobel Prize for the photon. So he was the godfather of the quantum theory. But what he wanted was a grand synthesis. This grand synthesis of both theories, both relativity and the quantum theory, both a theory of the Big Bang and black holes, as well as a theory of electrons and protons. He wanted this grand synthesis in an equation, perhaps no more than one inch long, that would allow him to quote, "read the mind of God." That was the goal: to read God's thoughts. And he wrote about this toward the latter part of his life, and he never got there. But he set the path. He set the trail, and today we physicists are following in his footsteps. And so I think that all the biographies of Einstein, who skipped the last 30 years of his life as an embarrassment, that he was over the hill, senile, didn't know what he was talking about. All those biographies of Einstein, I think, are wrong. And then from a modern perspective, we now realize that he was quite prophetic, quite prophetic in pointing the arrow in a new direction. That is toward the unification of everything, and that's the biggest game in town right now. That people think that's where the next series of Nobel prizes will lie is in the theory of everything.
 
 [01:00:19] Art Bell:  
 Let's say you got your one-inch equation, and we got there. We got the theory of everything. What would that, if you translate that to what it would mean for society, what it would mean for the world, and for everybody who lives on the planet right now, what would it mean?
@@ -557,7 +557,7 @@ Yes.
 And it'll hit a big freeze. That's another result of the WMAP satellite. We're headed for a big freeze.
 
 [01:03:33] Art Bell:  
-A big freeze. That's a good place. But hold up, hold it right there, professor. We're at the bottom of the hour. The big freeze. That's a really worrisome thing to talk about, big freeze, but we will. My guest is Dr. Michio Kaku, and this is Coast to Coast AM.
+A big freeze. That's a good place to hold up. Hold it right there, professor. We're at the bottom of the hour. The big freeze. That's a really worrisome, really worrisome thing to talk about, big freeze, but we will. My guest is Dr. Michio Kaku, and this is Coast to Coast AM.
 
 [01:04:29] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -566,7 +566,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, 
 Professor Michio Kaku is here, and we're about to talk about the big freeze. Or maybe you could make a little more dramatic, grab that old movie title and call it the Big Chill. But the implications are chilling, indeed. We'll talk about it in a second. You know, I think it was the last program we did together, and the theory had just been proffered, which I asked the professor about, that everything was actually moving away from everything, and that one day we would look out, and other than the close-in planets and maybe our own star, everything else in the distant future would be virtually gone. We would be alone, more alone and frozen than ever. Is that what we're talking about?
 
 [01:06:36] Michio Kaku:  
-Yeah, in principle, the WMAP satellite has shown us that the rate of expansion of the universe is accelerating. This dark energy, which makes up 73% of the matter-energy content of the universe, is anti-gravity. It's pushing the galaxies apart. So we have the gravity of Newton, but then we have the anti-gravity of Einstein, which is pushing the galaxies apart and creating an accelerating universe. So the universe is getting bigger and bigger, faster and faster. And at some point, it could be quite lonely. At some point, all the galaxies will be so far away we won't be able to see them, and our galaxy and our neighboring galaxies could be perhaps alone in the universe. And it'd be quite cold there too. The universe will be much colder than it is today. The stars will gradually blink out. The universe will be quite dark. The stars will exhaust their nuclear fuels. Even black holes will gradually evaporate most of their energy. And of course, this is trillions of years in the future.
+Yeah, in principle, the WMAP satellite has shown us that the rate of expansion of the universe is accelerating. This dark energy, which makes up 73% of the matter-energy content of the universe, is anti-gravity. It's pushing the galaxies apart. So we have the gravity of Newton, but then we have the anti-gravity of Einstein, which is pushing the galaxies apart and creating an accelerating universe. So the universe is getting bigger and bigger, faster and faster. And at some point, it could be quite lonely. At some point, all the galaxies will be so far away we won't be able to see them, and our galaxy and our neighboring galaxies could be perhaps alone in the universe. And it'd be quite cold then too. The universe will be much colder than it is today. The stars will gradually blink out. The universe will be quite dark. The stars will exhaust their nuclear fuels. Even black holes will gradually evaporate most of their energy. And of course, this is trillions of years in the future.
 
 [01:07:41] Art Bell:  
 Yes.
@@ -764,7 +764,7 @@ Well, we used to think that an ordinary supernova, a garden variety supernova th
 And should it explode?
 
 [01:19:15] Michio Kaku:  
-And should it explode? Unfortunately, it is so far away that all it will do is outshine the moon. In fact, it will actually make the night sky rather look like daytime.
+And should it explode? Fortunately, it is so far away that all it will do is outshine the moon. In fact, it will actually make the night sky rather look like daytime.
 
 [01:19:27] Art Bell:  
 Really?
@@ -968,7 +968,7 @@ Right, but even among the Q, this Q is a renegade, and most people within the co
 Well, yes, but how many godlike renegades does one need? I mean, it could be awful. And now you're suggesting that we would mature and with wisdom there'd be peace everywhere and everything by the time we could get to that kind of knowledge and manipulation of forces.
 
 [01:35:10] Michio Kaku:  
-Yeah, well, there's always a possibility of aberration. There's always a possibility of malevolence sneaking in there, and there's always a possibility of a throwback to a more primitive state, whereby we are more rapacious and more aggressive and selfish.
+Yeah, well, there's always a possibility of aberration. There's always a possibility of malevolence sneaking in there, and there's always a possibility of a throwback, a throwback to a more primitive state, whereby we are more rapacious and more aggressive and selfish.
 
 [01:35:29] Art Bell:  
 I mean, like a year like this one, right?
@@ -1025,7 +1025,7 @@ What is it really?
 That's right. This is potentially the next big thing in outer space, and we are talking about a 15-year horizon.
 
 [01:38:28] Art Bell:  
-Yes. Can you explain how this would be built and how it would work? Because it seems so impossible in elevated space. Come on.
+Yes. Can you explain how this would be built and how it would work? Because it seems so impossible. An elevator to space, come on.
 
 [01:38:37] Michio Kaku:  
 Right. The way the key ingredient that has changed everyone's mind about this are carbon nanotubes. Now, carbon atoms have four bonds, and you can make soccer balls (the periphery of a soccer ball) out of individual carbon atoms, and you can also make tubes consisting of individual carbon atoms connected to other carbon atoms, and these carbon nanotubes are molecular in size, but they are the strongest substance known to science. They are much stronger than steel, and fibers of these carbon nanotubes can be made maybe like a few feet long. However, one day we'll be able to make these carbon nanotube fibers perhaps thousands of miles long by wrapping them together, and they would create a cable strong enough to resist all the tension that would rip a cable apart. Now, when this was proposed back in the '50s, people laughed at it because you could calculate the tension on this cable to heaven,
