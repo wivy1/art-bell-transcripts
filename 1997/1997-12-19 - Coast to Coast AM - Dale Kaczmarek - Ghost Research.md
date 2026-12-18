@@ -361,7 +361,7 @@ That strong. This home was only a few years old at the time. It was a brand new 
 [01:01:50] Art Bell:  
 All right, we are at the bottom there, and we'll pick this up as we come back. Well, the web page revived itself, so you can go up there and take a look at that photograph now. It is back. I was about a half hour there. I just couldn't get in. Probably net traffic. It's `www.artbell.com`, and it's the studio cam shot you're going to want to look. Any analysis, opinion is welcome. I'm Art Bell, and this is
 
-[01:02:59] Ross Mitchell:  
+[01:02:59] Ross Mitchell (recording):  
 New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [01:03:21] Art Bell:  
