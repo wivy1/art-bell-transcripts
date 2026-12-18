@@ -1724,13 +1724,13 @@ Indeed, it looks as if the whole planet were covered by water at some point.
 The whole planet.
 
 [01:07:19] Charles Shults III:  
-It must have undergone ice ages as well as our world, and so at this point, the areas that the two rovers are looking at presently, Gusev Crater and Meridiani Planum, were both estimated to be at least a meter deep in water. They're about the same elevation, and Mars doesn't have its continents moving around. There's no tectonic activity, so we know the altitudes of those areas must have remained constant for many millions of years, possibly billions. So, the sedimentary rocks, and they have admitted they are sedimentary rocks, were formed by water. So minerals were being eroded in the weather and deposited in this water. And now, as you look at those areas, you see all of these huge polygons, and all these spirals. The water was lost because of its weaker gravity and thin atmosphere. But there's still water underground, and there's still water.
+It must have undergone ice ages as well as our world, and so at this point, the areas that the two rovers are looking at presently, Gusev Crater and Meridiani Planum, were both estimated to be at least a meter deep in water. They're about the same elevation, and Mars doesn't have its continents moving around. There's no tectonic activity, so we know the altitudes of those areas must have remained constant for many millions of years, possibly billions. So, the sedimentary rocks, and they have admitted they are sedimentary rocks, were formed by water. So minerals were being eroded in the weather and deposited in this water. And now, as you look at those areas, you see all of these huge polygons, and all these spherules. The water was lost because of its weaker gravity and thin atmosphere. But there's still water underground, and there's still water.
 
 [01:08:10] Art Bell:  
 But wait, if there was at once water on Mars, then something must have changed. You said its gravity, its atmosphere. At one time they were sufficient to hold the water. So what happened?
 
 [01:08:23] Charles Shults III:  
-Well, we both started out. Earth, Mars, and in fact Venus as well, started out with very thick atmospheres. Venus still has a great deal of it. Earth had an atmosphere about 250 times as dense as the atmosphere we have today, and its gravity wasn't sufficient to hold it, and it bled off. Fortunately, over the many billions of years, Mars started with roughly the same amount of atmosphere by all accounts that we can tell, and the chemistry and the materials it was from.
+Well, we both started out. Earth, Mars, and in fact Venus as well, started out with very thick atmospheres. Venus still has a great deal of it. Earth had an atmosphere about 250 times as dense as the atmosphere we have today, and its gravity wasn't sufficient to hold it, and it bled off. Fortunately, over the many billions of years, Mars started with roughly the same amount of atmosphere by all accounts that we can tell from the chemistry and the materials it was from.
 
 [01:08:48] Art Bell:  
 Yes.
@@ -1964,7 +1964,7 @@ You know, that's a prickly question.
 Yes, yes, I ask those.
 
 [01:19:52] Charles Shults III:  
-Well, that's fine. You know, that's what I'm here for. And you know, when I look at it, I realize that most of the people who work with NASA are just like anybody else. They're just in there doing their job with the best of their abilities. But clearly, whoever's in charge of the flow of information really doesn't want to share. They tend to be very tight-lipped about things, and it's things that you don't imagine would have any direct influence. I don't understand why anybody would be unhappy about revealing the fact that there are fossils on Mars, and I know you've seen them, and many other people have seen them. And I talk to people in NASA and the Jet Propulsion Lab quite often, and every one of them has given me at least some confirmation that my findings are correct. And some have said, "Yes, what you found is exactly right."
+Well, that's fine. You know, that's what I'm here for. And you know, when I look at it, I realize that most of the people who work with NASA are just like anybody else. They're just in there doing their job to the best of their abilities. But clearly, whoever's in charge of the flow of information really doesn't want to share. They tend to be very tight-lipped about things, and it's things that you don't imagine would have any direct influence. I don't understand why anybody would be unhappy about revealing the fact that there are fossils on Mars, and I know you've seen them, and many other people have seen them. And I talk to people in NASA and the Jet Propulsion Lab quite often, and every one of them has given me at least some confirmation that my findings are correct. And some have said, "Yes, what you found is exactly right."
 
 [01:20:39] Art Bell:  
 Oh, incidentally, I think that we have some examples of some of your recent finds on the website, don't we?
@@ -2900,7 +2900,7 @@ And neutron detectors aren't really plentiful right now, but there is a big push
 All right, international line, you're on the air with Sir Charles. Hi. When I push the button. Hi there. You're on the air now.
 
 [02:15:31] Caller 14 (Robin):  
-Can you hear me?
+Hi. Can you hear me?
 
 [02:15:32] Art Bell:  
 Yes, I hear you.
