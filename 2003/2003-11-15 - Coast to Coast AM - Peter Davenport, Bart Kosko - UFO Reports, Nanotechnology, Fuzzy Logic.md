@@ -1211,7 +1211,7 @@ He had a little time, more than Peter did, to think about it. What, on what poin
 Well, when we criticize anybody, we like to take their strongest point and their weakest point and try to find a happy medium in there to judge them. But the weakest point in the briefing comes down to the point of making a statement that there is no God, as the public perceives God to be. That's a negative. Anyone trained in formal logic would understand that it would be impossible to prove that. And just from a standpoint of a non well trained person, who do you believe?
 
 [02:33:52] Art Bell:  
-Well, look, the whole contention was that you believe everything that was in that briefing, and based on that, would you or would you not make it public? That was it. So, I mean, on what point of a logic did I still don't understand where the professor failed? There was a very great deal of information in that briefing.
+Well, look, the whole contention was that you believe everything that was in that briefing, and based on that, would you or would you not make it public? That was it. So, I mean, on what point of logic did... I still don't understand where the professor failed? There was a very great deal of information in that briefing.
 
 [02:34:14] Caller 3 (Michael):  
 Well, the first thing, what group could come to you and say that they had no firsthand information of who our creators are, no contact with them, but our only contact has been with robots that they have created, and this is the information we have derived from those robots. It doesn't make sense to take that position, and then take the position of saying there is no God. You would have to know all there is.
