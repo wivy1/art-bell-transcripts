@@ -155,7 +155,7 @@ Right? So the Templar Knights, and and again, there is documented evidence, ther
 All right, so this script was sent to you to
 
 [00:18:10] Robert Morning Sky:  
-Decipher, to translate, to decipher. Exactly. I I had already done some research on these individuals and had sent this gentleman some information on them in the past, and he said, "Look, I have some new information. Take a look at it." And I did, and by going through a linguistic analysis and and tying it in with some of the pieces that we had here, I I was I was extremely excited. I was I was beyond myself because one of the things that had always plagued me about these Templar Knights was it very curious, this very mysterious head that they were supposed to possess? It was a bearded head, according to Mose, and it had always bothered me. You know, it's one of those puzzles that sticks with you and you just won't let go, and it won't let go. And I had known about this for many years, and this new information allowed me to linguistically break down, in French, in Latin, and in the Egyptian, the identity of this mysterious head.
+Decipher, to translate, to decipher. Exactly. I I had already done some research on these individuals and had sent this gentleman some information on them in the past, and he said, "Look, I have some new information. Take a look at it." And I did, and by going through a linguistic analysis and and tying it in with some of the pieces that we had here, I I was I was extremely excited. I was I was beyond myself because one of the things that had always plagued me about these Templar Knights was it very curious, this very mysterious head that they were supposed to possess? It was a bearded head, according to most, and it had always bothered me. You know, it's one of those puzzles that sticks with you and you just won't let go, and it won't let go. And I had known about this for many years, and this new information allowed me to linguistically break down, in French, in Latin, and in the Egyptian, the identity of this mysterious head.
 
 [00:19:12] Art Bell:  
 All right, hold it, hold it right there, Robert. We're at the top of the hour. Relax. We'll be back to you. My guest is Robert Morning Sky. Back now to Robert Morning Sky. Robert, all right. We are we've been talking about the Templar Knights, which I understand has some connection, loose or otherwise, some say to the Freemasons. Is that correct?
@@ -230,10 +230,10 @@ Arrive. All right. Let's talk for a second about Hale Bob and and what sort of h
 That is that about right? Yes. My understanding is April the first of 1997. It'll be in its brightest and most dramatic point. And my my understanding is that the estimation is from one third to one half of the sky that it will cover, and it should.
 
 [00:30:48] Art Bell:  
-I've heard that much. That's right. I've heard that much too. It's going to be a magnificent event. What do you believe it to be? What is Hale Bopp? Is Hale Bopp? I've heard it called the Blue Cetina. Is
+I've heard that much. That's right. I've heard that much too. It's going to be a magnificent event. What do you believe it to be? What is Hale Bopp? Is Hale Bopp? I've heard it called the Blue Kachina. Is
 
 [00:30:58] Robert Morning Sky:  
-It? I. Yes, I. I'm the one who originally started calling an old old Cetina figure the Blue Star. It's known as Nangosu, who in according to Hopi prophecy, and again, I've got to go on record. And please excuse me, but I've got to tell people out there, I am not a Hopi elder. I'm not a spokesperson for anyone other than myself. Okay,
+It? I. Yes, I. I'm the one who originally started calling an old old kachina figure the Blue Star. It's known as Nangosu, who in according to Hopi prophecy, and again, I've got to go on record. And please excuse me, but I've got to tell people out there, I am not a Hopi elder. I'm not a spokesperson for anyone other than myself. Okay,
 
 [00:31:22] Art Bell:  
 Having said that, I've got to stop you right there because one of the messages that I've received from many people, and I'm going to ask you about it, Robert. Is and you can just shut your mouth or tell me you can't talk about it, but it's being said everywhere that you are in possession of the final four Hopi prophecies.
@@ -394,7 +394,7 @@ How did I do that, sir?
 Well, I mean, your your very words have told me that that you embrace what it is that you are telling us. You have researched that you believe it. In other words, and that is that's I guess a faith, isn't it? Or am I am I wrong?
 
 [00:49:25] Robert Morning Sky:  
-Not sure that I that I understand what I'm expressing as my faith. Well,
+I'm not sure that I that I understand what I'm expressing as my faith. Well,
 
 [00:49:30] Art Bell:  
 I think you are. In other words, let me try again.
@@ -940,7 +940,7 @@ Thank you, thank this gentleman very very much. I don't want to take his faith a
 I I am Robert. I am shocked, actually shocked and surprised at the phone response, the fax response so far. I'm really shocked. First time caller line, you're on the air with Robert Morning Sky. Hello.
 
 [01:25:38] Caller 12:  
-Yes, I'd like to ask Robert Morning Sky if he's referring to the Merovingian dynasty of France, and if Jesus was supposedly not crucified on the cross, escaped and went to France, and the dynasty was from Charlemagne on, and if that has something to do with it. Sounds about right.
+Yes, I'd like to ask Robert Morning Sky if he's referring to the Merovingian dynasty of France, and if Jesus was supposedly not crucified on the cross, escaped and went to France, and the dynasty was from Charlemagne on, and does that have something to do with it? Sounds about right.
 
 [01:25:58] Art Bell:  
 Is that it?
@@ -1020,7 +1020,7 @@ All right. Well, back to the Inquisition. Art, how come your guest has not menti
 Well, the question that was posed, you know, why didn't we address that? Number one, simply the time constraints and the need to focus on on essentially one topic. I will not exclude so many organizations that throughout our history have been, you know, labeled as either secret societies or or cultic societies. The time is is part of the restraint. Some of these groups get rather radical, and I know it may sound strange coming from me, but I do try to be very skeptical and and and deal with information that we can verify from several sources. And so, while the individual who sent the fact is probably correct in that these societies do influence and continue to influence, our topic as we began this evening was with the Knights Templar, and time and focus simply don't permit.
 
 [01:35:53] Art Bell:  
-All right, that's that's a fair answer. And then this art, those so-called religious persons who would censor or obliterate? There's a word for you, as close to liquidate, I guess. Obliterate your guess are really betraying the weakness of their own faith. Real faith can stand firm in the winds of deception. Doesn't need to try to silence them. Your guesswork is not correct, but neither is Christendom. The truth is a little of both. There really was a Christ, a real person, but the one presented by Christendom has has been so watered down, effeminated, and politically corrected that he no longer represents the true Son of God. If you want to know what the real Christ was and is like, he's right there in the Bible, not in the churches. That's from Elhambra. I take it you disagree with that.
+All right, that's that's a fair answer. And then this art, those so-called religious persons who would censor or obliterate? There's a word for you, as close to liquidate, I guess. Obliterate your guess are really betraying the weakness of their own faith. Real faith can stand firm in the winds of deception. Doesn't need to try to silence them. Your guesswork is not correct, but neither is Christendom. The truth is a little of both. There really was a Christ, a real person, but the one presented by Christendom has has been so watered down, effeminated, and politically corrected that he no longer represents the true Son of God. If you want to know what the real Christ was and is like, he's right there in the Bible, not in the churches. That's from Alhambra. I take it you disagree with that.
 
 [01:36:49] Robert Morning Sky:  
 I don't disagree that the true image of the the teacher that appeared at that time has been completely distorted. I don't disagree with that at all. again, you know, I I I simply offer my my research and, you know, I think you need to sit down with the radical writings of Morning Sky, the Bible, the Koran, and and all of these books, and and every individual has to to weigh them for themselves.
@@ -1149,7 +1149,7 @@ Our research has suggested that the planet Nebiru, in fact, is not a planet as p
 I I interviewed him, and that is exactly what he said.
 
 [01:43:35] Robert Morning Sky:  
-Yes, and he this this is a harbinger of Nibiru, and and my understanding, and unfortunately, I wish I I had more contact with the gentleman. I I am not sure when he suggests the return of Nibiru occurs, but in a book that we we published a few months ago called Prophecy, in it we link the Blue Star Kachina, the Mesopotamian goddess, the the sun disk of the Egyptians, and Nibiru. We have an entire linguistic study on Nibiru and how, in fact, the term Nibiru is what gave birth to the term Methylin, which is obviously a biblical term referring to to the the sons of the gods of long ago, and so I hesitate almost to mention it in in the very very brief time. But Nibiru I suggest is linked with the Halebop comet, which is linked with Hopi prophecies, which ties in dramatically well with Mister Sitchin's work. I do not disagree with virtually anything he says. What we do disagree on are just minor interpretations of some old words.
+Yes, and he this this is a harbinger of Nibiru, and and my understanding, and unfortunately, I wish I I had more contact with the gentleman. I I am not sure when he suggests the return of Nibiru occurs, but in a book that we we published a few months ago called Prophecy, in it we link the Blue Star Kachina, the Mesopotamian goddess, the the sun disk of the Egyptians, and Nibiru. We have an entire linguistic study on Nibiru and how, in fact, the term Nibiru is what gave birth to the term Nephilim, which is obviously a biblical term referring to to the the sons of the gods of long ago, and so I hesitate almost to mention it in in the very very brief time. But Nibiru I suggest is linked with the Halebop comet, which is linked with Hopi prophecies, which ties in dramatically well with Mister Sitchin's work. I do not disagree with virtually anything he says. What we do disagree on are just minor interpretations of some old words.
 
 [01:44:40] Art Bell:  
 All right, first time caller line, you're on the air with Robert Morning Sky. Good morning.
@@ -1308,7 +1308,7 @@ I'm in Las Vegas. My name is Morning Star.
 Oh, it is.
 
 [01:58:28] Caller 23 (Morning Star):  
-Yes, it It's tribal, and I would like to ask Robert Morning Sky what his opinion is of Paul of Tiana, the gentleman from Tiana. Yeah, if he has any opinion on it, and also to thank him from the bottom of my heart for all of his wonderful work.
+Yes, it It's tribal, and I would like to ask Robert Morning Sky what his opinion is of Paul of Tyana, the gentleman from Tyana. Yeah, if he has any opinion on it, and also to thank him from the bottom of my heart for all of his wonderful work.
 
 [01:58:57] Art Bell:  
 Can you respond?
@@ -1451,7 +1451,7 @@ But but there's there's a lot of importance in details. I mean, we we may gloss 
 [02:07:37] Robert Morning Sky:  
 The difference is that I I do not believe that he died on the cross. I believe that he survived it, and this gentleman is saying that he was resurrected and came back in full physical life. And so, perhaps, but actually non-trivial details.
 
-Yeah, perhaps I've demeaned it by saying it's a detail when in fact it it could be very vital to you know the belief system and what we're pretending.
+Yeah, perhaps I've demeaned it by saying it's a detail when in fact it it could be very vital to you know the belief system and what we're presenting.
 
 [02:08:01] Art Bell:  
 All right, look, Robert, let's stick. There's only one hour of the show left. I don't feel like doing an hour after this, so stick around for one more, and you will have done it. All right. One more hour, Robert. One more. Yes. Okay, Art. You got it. We'll be right back. Now to Robert Morning Sky. Robert again, thank you for staying on because the last hour after this incredible four hours plus now, I would have just been answering questions that you should have been answering, and I'd be sitting here saying, "Well, that's a question you should be asking, Mister Morning Sky."
@@ -1535,7 +1535,7 @@ I'm familiar with the the. I'm familiar with the video. I have not seen it. The 
 All right, all right. East of the Rockies, you're on the air with Robert Morning Sky. Where are you calling from, please?
 
 [02:16:01] Caller 29 (Bob):  
-This is Bob in exclusive.
+This is Bob in Tuscaloosa.
 
 [02:16:02] Art Bell:  
 Hi, Bob.
@@ -1831,7 +1831,7 @@ Yeah.
 Well, that is actually a good direct question.
 
 [02:32:41] Robert Morning Sky:  
-Well, that's that's a good question in the sense that I suppose some people could personify them as that, and some people I think have tried. But I find nothing to suggest that that they're and satanic. I am assuming is either devil worship or reverence or practices of satanic ritual. I there is no evidence that that we have found that indicates that there's the Titanic at all.
+Well, that's that's a good question in the sense that I suppose some people could personify them as that, and some people I think have tried. But I find nothing to suggest that that they're and satanic. I am assuming is either devil worship or reverence or practices of satanic ritual. I there is no evidence that that we have found that indicates that they're satanic at all.
 
 [02:33:03] Art Bell:  
 All right. East of the Rockies, you're on the air with Robert Morning Sky. Hi.
