@@ -413,7 +413,7 @@ Well, I was down in Venezuela doing a few years ago a show on these big spiders.
 Yes.
 
 [01:06:21] Peter von Puttkamer:  
-We're going to build this fire. We're going to say a little prayer of thanks that these spiders are available to us, and then they cook them up. And you know, it's like a crab roast in Maine or Pacific Northwest. And once the hair's singed off, you could almost believe they're land crabs.
+We're going to build this fire. We're going to say a little prayer of thanks that these spiders are available to us, and then they cook them up. And you know, it's like a crab roast in Maine or in the Pacific Northwest. And once the hair's singed off, you could almost believe they're land crabs.
 
 [01:06:43] Art Bell:  
 Oh, yummy land crabs, and then so you you actually filmed all this?
@@ -476,7 +476,7 @@ Some kind of dinosaurs.
 Yeah. And so, what I wanted to do on this trip, and I would say my grandest adventure yet, is take a team that ended up being twenty cast and crew, fifty porters to get us to the top, three cameras, helicopters at some point to shoot some of this, and a big crane. And we made, you know, we filmed this entire trip on high definition video. It's going to be on Discovery HD on the fourteenth.
 
 [01:16:26] Art Bell:  
-Good for you! I love high definition. It's I'm missing terribly over here. High definition is a absolute new world into whatever is being shot. It's just wonderful.
+Good for you! I love high definition. It's one thing I'm missing terribly over here. High definition is a absolute new world into whatever is being shot. It's just wonderful.
 
 [01:16:39] Peter von Puttkamer:  
 Oh, it's phenomenal. I mean, we we're going to be premiering the show on a big screen here in Los Angeles tomorrow night, actually, and it it's just fabulous. Even like forty, thirty, forty feet across, it still looks amazing. And no,
@@ -515,7 +515,7 @@ Well, all told, with our with our five team members and then our film crew and s
 Wow!
 
 [01:21:39] Peter von Puttkamer:  
-And then we needed about close to fifty porters to get us up the mountain with our gear, and so it was a real expedition. It was full, I would say, two weeks of hiking, camping, trekking, and caving as part of this. And now all the while, I mean, yes, we're there to explore legends of dinosaurs and ape men, and there is the cryptozoology component. There's also the animal component, which kind of intersects because, for example, the anaconda. We actually went into a swamp and pulled eighteen twenty foot anaconda out of a pool of water as a part of our expedition,
+And then we needed about close to fifty porters to get us up the mountain with our gear, and so it was a real expedition. It was a full, I would say, two weeks of hiking, camping, trekking, and caving as part of this. And now all the while, I mean, yes, we're there to explore legends of dinosaurs and ape men, and there is the cryptozoology component. There's also the animal component, which kind of intersects because, for example, the anaconda. We actually went into a swamp and pulled eighteen twenty foot anaconda out of a pool of water as a part of our expedition,
 
 [01:22:32] Art Bell:  
 Really,
@@ -763,7 +763,7 @@ No, that's weird.
 Growing,
 
 [01:46:01] Art Bell:  
-In other words, these appear to be or seem to be solid in in the sense of well, I don't know, like something that was. I don't even know what you're talking. In other words, I can imagine what you're talking about, but I can't imagine how a spider web turns into that and then gets.
+In other words, these appear to be or seem to be solid in in the sense of well, I don't know, like something that was. I don't even know what you're talking about. In other words, I can imagine what you're talking about, but I can't imagine how a spider web turns into that and then gets.
 
 [01:46:23] Peter von Puttkamer:  
 What you're seeing are giant, elongated, what look like sugar-coated formations hanging from the walls, and they they they get referred to as carrots too because they can kind of resemble that. But they're they're organic. I mean, they're they're. So the question was, are these microbes eating the spider webs? Is that what we're seeing? Are we seeing microbiology at work here? And as the spider webs are abandoned over time, that these colonies of micro macro life, as it were, microbiology starts growing down the spider web. So Hazel basically, you know, studied it and was actually quite blown away because what she's figured out, and and this is what she's going back to find out more about, is that these are basically microbes that are eating the the glass walls that is silica walls of the caves, and what we're seeing
