@@ -451,7 +451,7 @@ One must be cautious with what you're presented. That's right. And the crop circ
 [01:20:13] Art Bell:  
 Hold tight on that point. We'll be right back. This, ladies and gentlemen, is CBC, the Independent CBC Radio Network. I'm Art Bell. don't touch that dial. We'll be right back with your questions for Robert Morning Sky.
 
-[01:21:40] Ross Mitchell:  
+[01:21:40] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network. It
 
 [01:22:03] Art Bell:  
@@ -652,7 +652,7 @@ All right. Well, that certainly coincides with what everybody seems to be saying
 [01:39:44] Art Bell:  
 We're at the bottom of the hour, and we will be right back with Robert Morning Sky.
 
-[01:40:25] Ross Mitchell:  
+[01:40:25] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:40:49] Art Bell:  
@@ -1422,7 +1422,7 @@ Thank you.
 [02:36:29] Art Bell:  
 Take care. And that, my friend, is Robert. Friends is Robert Morning Sky, and yes, that is going to be a lot of fun. And I thought it might be an appropriate time or night to make the announcement about what's going to happen at Window Rock. right in the middle of the Navajo Nation, it is unprecedented. It is KTNN, and they are a fifty thousand watt radio station on six sixty on the dial, six six zero, and we will be on there beginning on the thirty first. Can you remember that, the thirty first? So I'm very much looking forward to that. And again, I would like to remind you, if I might, that if you would like a copy of tonight's program, and I realize that you certainly might, you can get it by calling the following number: 1-800-917-4278. That's 1-800-917-4278. Now that number is good twenty four hours a day, and I do that in my own defense because we've had a great big series of hot shows, and I spend all my time giving out those numbers. So let me give it to you one more time, please. That's 1-800-917-4278. And I think that what Robert Morning Sky had to say was exactly right. In the end, if you don't want to be oven scrapers, What it probably all comes down to is love, pure love. Have you ever wondered about that? What really moves the universe out there? I think it's love, don't you? Anyway, from the high desert, we'll be back with open line shortly. Don't forget, I'm ensconced in a chat room right now, and if you'd like to join us, we're on America Online, enter keyword Art Bell, and then come on in to the Grassy Knoll chat room. We'll be right back.
 
-[02:39:27] Ross Mitchell:  
+[02:39:27] Ross Mitchell (recording):  
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:39:49] Art Bell:  
