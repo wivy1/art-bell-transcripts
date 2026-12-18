@@ -404,7 +404,7 @@ That is, it's and it's a small i equals zero, and I woke up on the anniversary. 
 It might. Scott, here's another one for you. With really, really brilliant people like Einstein and some modern theoretical physicists, they have their most brilliant years very early, and then past a certain point, I don't know, maybe in their twenties or at early thirties at the latest, they begin to go downhill. And so, if they're going to really make a giant discovery, it's going to be in those early years.
 
 [00:30:33] Scott Flansburg:  
-Well, mine was 36, where my calendar and the nine theory and the matrix. I discovered what's called the math matrix, and people can see that. The site that you have is connected to, and it's a grid that goes 0 through 99, and I woke up with that one night, and that's going to be in every classroom in the country within the next year. It's called the Math Matrix, and it's just a grid that 0 through 99, and it reveals nine patterns in numbers that nobody ever noticed. And I introduced it at the National Math Convention, Art, where there were 500 math teachers that teach teachers math and write curriculum standards, and I showed them that every number in the universe goes down to nine. And I turned around and I said, "How many of you knew that before you walked in the room today?" And not one teacher raised their hand, and so that just blew my mind. And then I was the keynote speaker in Amsterdam at the National Math Convention there, and I went to the World Mental Math Championships in Germany last year and met the top seventeen human calculators in the world. It was the funnest four days of my life. It was amazing to talk to guys that think like I do. And yeah.
+Well, mine was 36, where my calendar and the nine theory and the matrix. I discovered what's called the math matrix, and people can see that. The site that you have is connected to, and it's a grid that goes 0 through 99, and I woke up with that one night, and that's going to be in every classroom in the country within the next year. It's called the Math Matrix, and it's just a grid that's 0 through 99, and it reveals nine patterns in numbers that nobody ever noticed. And I introduced it at the National Math Convention, Art, where there were 500 math teachers that teach teachers math and write curriculum standards, and I showed them that every number in the universe goes down to nine. And I turned around and I said, "How many of you knew that before you walked in the room today?" And not one teacher raised their hand, and so that just blew my mind. And then I was the keynote speaker in Amsterdam at the National Math Convention there, and I went to the World Mental Math Championships in Germany last year and met the top seventeen human calculators in the world. It was the funnest four days of my life. It was amazing to talk to guys that think like I do. And yeah.
 
 [00:31:37] Art Bell:  
 What was that like? I mean, you meet another person who can do it. And by the way, was it all guys?
@@ -949,7 +949,7 @@ Yes, I yes, but you know what? I'm still kind of I don't know. I'm kind of skept
 Right.
 
 [01:05:51] Art Bell:  
-But yes, when this thing happens to you, here's what I'm skeptical about, Albert. It look, it's a living human brain, and I'm not saying that I'm. Here's what I'm saying: maybe my brain, in that unusual condition, I was in Paris, France, away from home, sleeping habits different, long plane trip, all the rest of it. Maybe my brain did something that made me think that happened to me. Our brains are just capable of so much,
+But yes, when this thing happens to you, here's what I'm skeptical about, Albert. It look, it's a living human brain, and I'm not saying that I'm not. Here's what I'm saying: maybe my brain, in that unusual condition, I was in Paris, France, away from home, sleeping habits different, long plane trip, all the rest of it. Maybe my brain did something that made me think that happened to me. Our brains are just capable of so much,
 
 [01:06:22] Albert Taylor:  
 Yeah.
@@ -1576,7 +1576,7 @@ Even hundreds.
 Okay, hundreds. One thing that stands out is that the personalities that come through on these EVPs don't seem to be particularly angelic at all. Many times it's scary. Many times it's as we mentioned, children, or you know, if a person's personality is more to the negative, you get a lot of negative stuff. In fact, actually, Albert, though we can't play it on the air, you get a lot of bad language.
 
 [01:38:52] Albert Taylor:  
-Well, you know, think about this, Art. Just think about them being the same way they were in life and moving on, and a population the same where they were in life, and then moving on to a non-physical existence.
+Well, you know, think about this, Art. Just think about them being the same way they were in life and moving on, and a population the same way they were in life, and then moving on to a non-physical existence.
 
 [01:39:04] Art Bell:  
 Yes.
@@ -2434,7 +2434,7 @@ And it really, yeah, it really hit me emotionally. It was one of the most despai
 All right, we'll have to hold it there. But what he said, Albert, about traveling virtually into his wife's body next to him - that's fascinating.
 
 [02:14:29] Albert Taylor:  
-Right. Yeah. And you, and when you do that, you should have been able to. I don't know if she was conscious, and I guess she was asleep, but you should be able to feel her emotions too. So that's definitely possible. Now, the other thing that you mentioned-you got to really be careful when you're in that state of consciousness, because any wayward thoughts, any kind of thing, can be created out of the substance that surrounds you. But it doesn't mean that it's real. Even something that appears to be an entity can be created. So the haggard, ugly-looking person that you saw may have been that something that you created, and because it was so intense, that's what I was mentioning before. The fear emotion is multiplied tenfold, so it would be so intense it would actually convince you it's real. You just have to be an observer, and it takes practice. But like I said, I've been doing this a long time. I continue to do it. My mother's 83 years old, and she does it, and she doesn't have any negative experiences.
+Right. Yeah. And you, and when you do that, you should have been able to. I don't know if she was conscious or not, I guess she was asleep, but you should be able to feel her emotions too. So that's definitely possible. Now, the other thing that you mentioned-you got to really be careful when you're in that state of consciousness, because any wayward thoughts, any kind of thing, can be created out of the substance that surrounds you. But it doesn't mean that it's real. Even something that appears to be an entity can be created. So the haggard, ugly-looking person that you saw may have been that something that you created, and because it was so intense, that's what I was mentioning before. The fear emotion is multiplied tenfold, so it would be so intense it would actually convince you it's real. You just have to be an observer, and it takes practice. But like I said, I've been doing this a long time. I continue to do it. My mother's 83 years old, and she does it, and she doesn't have any negative experiences.
 
 [02:15:27] Art Bell:  
 But again, I think you sympathize perhaps a little less with people who are early on and really afraid of this because you're so damn good at it.
@@ -2617,7 +2617,7 @@ I'm a regular projector, a conscious and willing projector. And I haven't read y
 Awesome.
 
 [02:24:34] Caller 9:  
-Awesome. My question was, do you think that anything, or have you experienced anything in your adventure so far that kind of, rise to maybe a thought about a change in human consciousness. Have you seen anything about us? You know, we obviously we've hit a low point in society right now with you know all the terrorism and everything that's going on. And so, have you seen anything in your adventures that shows you that we're going to have a change in human consciousness and that this astral projection is going to be kind of a part of that?
+Awesome. My question was, do you think that anything, or have you experienced anything in your adventure so far that kind of give rise to maybe a thought about a change in human consciousness. Have you seen anything about us? You know, we obviously we've hit a low point in society right now with you know all the terrorism and everything that's going on. And so, have you seen anything in your adventures that shows you that we're going to have a change in human consciousness and that this astral projection is going to be kind of a part of that?
 
 [02:25:07] Art Bell:  
 That's a very good question.
