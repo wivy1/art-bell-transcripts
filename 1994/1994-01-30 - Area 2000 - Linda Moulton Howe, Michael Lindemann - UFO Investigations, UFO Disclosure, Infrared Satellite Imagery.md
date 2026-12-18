@@ -317,7 +317,7 @@ He is. Hold hold that thought for just one moment. Let me ID the radio station. 
 [00:26:38] Linda Moulton Howe:  
 Right.
 
-[00:26:40] Unknown Speaker 2:  
+[00:26:40] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:26:45] Art Bell:  
@@ -629,7 +629,7 @@ That is the pronouncement you hear time and time again. But I do not wish to ass
 [00:53:28] Art Bell:  
 All right, hang tough. We've got news at the top of the hour. We'll be right back. My guest is Michael Lindemann. There's more coming. Stay right where you are.
 
-[00:53:41] Unknown Speaker 2:  
+[00:53:41] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:53:47] Art Bell:  
@@ -927,7 +927,7 @@ Truth is, it's a it's a toss up. All my indicators are that it is that it is abs
 [01:18:36] Art Bell:  
 Going to be a close one. All right, Michael Lindemann, hold on for a moment while we ID. Be right back to you.
 
-[01:18:47] Unknown Speaker 2 (recording):  
+[01:18:47] KDWN Station ID (recording):  
 Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 
 [01:18:54] Art Bell:  
