@@ -184,7 +184,7 @@ Ba is right. Good morning, everybody. I'm Art Bell. This is Coast to Coast AM.
 [00:21:46] Métisse (recording):  
 Know that behind all this warmth lies a deep desire? I'm in love.
 
-[00:22:15] Unknown Speaker 2:  
+[00:22:15] Unknown Speaker 2 (recording):  
 La la la la. Valentine is
 
 [00:23:09] Art Bell:  
