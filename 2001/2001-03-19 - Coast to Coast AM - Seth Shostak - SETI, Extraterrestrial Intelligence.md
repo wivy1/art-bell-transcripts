@@ -245,7 +245,7 @@ And you know, two nights in a row at, you know, 1,425 megahertz on the dial, you
 Yeah, I don't know this analogy works though because I can listen, and I can pretty much tell you what it is I'm hearing. As I mentioned earlier, I can tell you it's packet or it's some form of data or whatever. I can identify that because I'm listening to it.
 
 [00:17:45] Seth Shostak:  
-Right. Yeah. Well, but again, we don't listen to it. All we know is that it's a spot on the dial, and that's just about all we know. We, in fact, that's really all that we know.
+Right. Yeah. Well, but again, we don't listen to it. All we know is that it's at this spot on the dial, and that's just about all we know. We, in fact, that's really all that we know.
 
 [00:17:55] Art Bell:  
 Well, then how do you nail it down as a satellite?
@@ -739,7 +739,7 @@ Well, you have to figure out how many stars have actually been exposed to this. 
 Right.
 
 [00:45:57] Seth Shostak:  
-And the total number of stars that have been reached by all this trashy noise, as you call it, is it's you know it's on the order of 1,000 stars and maybe 2,000 stars, and you know that's actually not such a big number.
+And the total number of stars that have been reached by all this trashy noise, as you call it, is it's you know it's on the order of 1,000 stars or maybe 2,000 stars, and you know that's actually not such a big number.
 
 [00:46:11] Art Bell:  
 No.
