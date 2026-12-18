@@ -338,7 +338,7 @@ Hello, Art. Hi. Yes, I was just finishing up telling you something about persona
 I remember when I was young, Moira. I'm 50 now, so I grew up through the Cold War. My little sister used to cry at night. She was convinced there was going to be a nuclear holocaust and that she would never grow up. So she was one of them.
 
 [00:41:13] Moira Timms:  
-Yes, and so I think a lot of children feel that way. It's a very insecure place and very confusing for children these days with so much stimulation, you see. So this is all part of what I do at this time in history. And so I do think we have to form groups of good, close, loving friends, so that we have a buffer for when those feelings come up for us, because they're a natural part of living, but they're just exaggerated right now with the state of the world. So in my book, I do end the whole thing with these twelve steps, so it's a place for people to start, so that they can do what they feel they can, and know that it's not going to change the world taking one action or one step. But when you have everybody thinking that way, then you know you create a whole groundswell that does become a very potent force in the world for change and for good and for transformation. So you get what I'm saying.
+Yes, and so I think a lot of children feel that way. It's a very insecure place and very confusing for children these days. There's so much stimulation, you see. So this is all part of what I do at this time in history. And so I do think we have to form groups of good, close, loving friends, so that we have a buffer for when those feelings come up for us, because they're a natural part of living, but they're just exaggerated right now with the state of the world. So in my book, I do end the whole thing with these twelve steps, so it's a place for people to start, so that they can do what they feel they can, and know that it's not going to change the world taking one action or one step. But when you have everybody thinking that way, then you know you create a whole groundswell that does become a very potent force in the world for change and for good and for transformation. So you get what I'm saying.
 
 [00:42:09] Art Bell:  
 I get what you're saying, but your conclusions seem to be contrary to that sort of little bit of light at the end of the tunnel. In other words, your conclusions, as you've studied the various prophecy, seems to all point in the same direction. I don't. I hate to use the word irreversibly, but irreversibly.
@@ -476,10 +476,10 @@ Let's preserve the secrets to keep the system going.
 Yes,
 
 [00:52:46] Moira Timms:  
-Of course. These new leaps of consciousness that are taking us into, very clearly now, you know, transpersonal realms. I don't know. I don't. You don't have any trouble talking about virtual reality and the global brain being the internet. We seem to have a little trouble talking about another or a deeper sense of reality or a transpersonal reality, and you know, personal. Slow
+Of course. These new leaps of consciousness that are taking us into, very clearly now, you know, transpersonal realms. I don't know. I don't. You don't have any trouble talking about virtual reality and the global brain being the internet. We seem to have a little trouble talking about another or a deeper sense of reality or a transpersonal reality, and you know, personal reality.
 
 [00:53:13] Art Bell:  
-Down, slow down, slow down, Moira. What does transpersonal reality mean?
+Slow down, slow down, slow down, Moira. What does transpersonal reality mean?
 
 [00:53:18] Moira Timms:  
 Well, it just means real, so real that it seems like fiction. You know, truth can be stranger than
@@ -827,7 +827,7 @@ I'd like to add a little something to that. Thank you, caller.
 Sure.
 
 [01:23:20] Moira Timms:  
-I would just add, it is very clear that what was being prophesied, because they said it would happen within the lifetime of disciples, was the destruction of Jerusalem in seventy A.D. But because this is an archetypal prophecy, it is good for all times, for all people, and it repeats itself in different ways. So it wouldn't invalidate it in any way. The fact that something that was a fulfillment of that prophecy happened in seventy A.D. The same prophecy is still valid now, just on a larger scale, you see?
+I would just add, it is very clear that what was being prophesied, because they said it would happen within the lifetime of disciples, was the destruction of Jerusalem in seventy A.D. But because this is an archetypal prophecy, it is good for all time, for all people, and it repeats itself in different ways. So it wouldn't invalidate it in any way. The fact that something that was a fulfillment of that prophecy happened in seventy A.D. The same prophecy is still valid now, just on a larger scale, you see?
 
 [01:23:51] Art Bell:  
 Okay, Moira, what is your view, your personal take on Gordon Michael Scallion?
