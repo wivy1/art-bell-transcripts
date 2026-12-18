@@ -5,7 +5,7 @@
 **Topics:** UFO Prediction, Remote Viewing, Chandra Levy Case  
 
 [00:00:00] Art Bell:  
-From the high desert and the Great American Southwest, I bid you good evening, good morning, good afternoon in all of Earth's time zones, worldwide coverage, and the program is called Coast to Coast AM. I'm Art Bell. It's great to be here. In a moment, we're going to hear from the Amazing Kreskin. Now he has asked for five minutes of air time, so that's what we're going to give him, and it's going to be interesting to see what he has to say. I I assume. No, I don't know what he's going to say. So I assume it's going to have something to do with his prediction, but maybe not. He says, " quote I'm convinced that in May or June of this year, we are then May, right? The largest sighting to date, that's UFO sighting, will take place in the Nevada desert. Probably, he says, the largest sighting in the past century. And he is so convinced of the accuracy of that prediction that he's put up fifty grand to an as yet unnamed charity. If it does not happen, so in a moment, for whatever reason, we're going to have the Amazing Kreskin. He's got an announcement, and I'm every bit as curious as you. night, Saturday morning. In a second, Kreskin. In the next hour, Ed Dames. First item up on the agenda is the Levy case, Chandra Levy. So we'll ask him about that, of course, and then we will move on from there. But any night that has Major Dames included in it is going to be a wild night of talk radio. That would be this night, believe me. Let's let's now see with the man who's got fifty thousand dollars out on the hook, virtually suggesting, saying that a gigantic UFO, perhaps largest ever sighted in the century, will or perhaps may appear above my very head here from I think the Silverton in Las Vegas where he's performing is Kreskin.
+From the high desert and the Great American Southwest, I bid you good evening, good morning, good afternoon in all of Earth's time zones, worldwide coverage, and the program is called Coast to Coast AM. I'm Art Bell. It's great to be here. In a moment, we're going to hear from the Amazing Kreskin. Now he has asked for five minutes of air time, so that's what we're going to give him, and it's going to be interesting to see what he has to say. I I assume. No, I don't know what he's going to say. So I assume it's going to have something to do with his prediction, but maybe not. He says, " quote I'm convinced that in May or June of this year, we are then May, right? The largest sighting to date, that's UFO sighting, will take place in the Nevada desert. Probably, he says, the largest sighting in the past century. And he is so convinced of the accuracy of that prediction that he's put up fifty grand to an as yet unnamed charity. If it does not happen, so in a moment, for whatever reason, we're going to have the Amazing Kreskin. He's got an announcement, and I'm every bit as curious as you. night, Saturday morning. In a second, Kreskin. In the next hour, Ed Dames. First item up on the agenda is the Levy case, Chandra Levy. So we'll ask him about that, of course, and then we will move on from there. But any night that has Major Dames included in it is going to be a wild night of talk radio. That would be this night, believe me. Let's let's now see what the man who's got fifty thousand dollars out on the hook, virtually suggesting, saying that a gigantic UFO, perhaps largest ever sighted in the century, will or perhaps may appear above my very head here from I think the Silverton in Las Vegas where he's performing is Kreskin.
 
 [00:02:18] The Amazing Kreskin:  
 Art, how are you? And and my regards too from a writer who I guess is going to be with you, tomorrow, Dannion Brinkley, who came to the show.
@@ -14,7 +14,7 @@ Art, how are you? And and my regards too from a writer who I guess is going to b
 Dannion Brinkley, yeah.
 
 [00:02:29] The Amazing Kreskin:  
-I've got it, and I appreciate the time because you've been an important guest. And sometime in the future, I'd like to share with you my comments on the Levy case because this goes back to when it first broke. But that's a whole other story. Okay. Our reason I'm calling you is first of all, the thousands of people who called, officers at my office and everywhere else. I I owe this to you. I can't I can't talk to all of you folks. I understand how you feel and the tremendous curiosity and the interest and so forth. So I made a decision because I cannot address three three hundred three thousand some calls. You have to understand this, and this is what I decided to do, first of all.
+I've got it, and I appreciate the time because you've been an important guest. And sometime in the future, I'd like to share with you my comments on the Levy case because this goes back to when it first broke. But that's a whole other story. Okay. Our reason I'm calling you is first of all, the thousands of people who've called my office and everywhere else. I I owe this to you. I can't I can't talk to all of you folks. I understand how you feel and the tremendous curiosity and the interest and so forth. So I made a decision because I cannot address three three hundred three thousand some calls. You have to understand this, and this is what I decided to do, first of all.
 
 [00:03:06] Art Bell:  
 So we generated a few calls for you.
@@ -26,7 +26,7 @@ You sure have calls from Ireland, from I would go on and on. Yes, yes. But I owe
 You don't worry about my listeners. They can handle this.
 
 [00:04:16] The Amazing Kreskin:  
-No, no, but but at the same time, people can't be running about with press to interview them and understand, you know how, you know what has happened. So I'm going to have a meeting at 7:30 Monday here, and those who are really serious, I will explain to them exactly where we pick the site where people can gather with relative safety. I mean, this is not these places are not lit. You're going to get to get.
+No, no, but but at the same time, people can't be running about with press to interview them and understand, you know how, you know what has happened. So I'm going to have a meeting at 7:30 Monday here, and those who are really serious, I will explain to them exactly where we've picked the site where people can gather with relative safety. I mean, this is not these places are not lit. You're going to get to get.
 
 [00:04:41] Art Bell:  
 In other words, so you're going to nail it right down to the exact time, the day and time.
@@ -131,7 +131,7 @@ I'm doing. Get close to that phone and yell at us. You're not too loud, so you'r
 I'm not too loud.
 
 [00:19:49] Art Bell:  
-I'm going to yell at us. So where are you?
+You're going to have to yell at us. So where are you?
 
 [00:19:51] Caller 1:  
 I have to turn. I'm in Winnipeg.
@@ -221,7 +221,7 @@ I had Kreskin on.
 Yeah, you had him on.
 
 [00:21:27] Art Bell:  
-Yeah. Now he's going to name. Now he's going to name the date and the and the time.
+Yeah. Now he's going to name the date. Now he's going to name the date and the and the time.
 
 [00:21:33] Caller 1:  
 Yeah. Well, what day did he say? Like four days?
