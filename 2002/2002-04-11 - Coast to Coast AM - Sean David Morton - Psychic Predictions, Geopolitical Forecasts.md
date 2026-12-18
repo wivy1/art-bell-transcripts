@@ -65,7 +65,7 @@ Okay.
 Yeah, that's WGY 810. I told you I wanted to talk about the flip flop here, the polarities.
 
 [00:27:32] Art Bell:  
-Oh, you mean the pole? Boy, that's some story. That yeah,
+Oh, you mean the pole? Boy, that's some story, that story.
 
 [00:27:36] Caller 2:  
 This is serious. It's out of our hands. Not much we can do, but I know.
@@ -320,7 +320,7 @@ Actually, I'm in St. Louis. I just moved here.
 I can barely hear you. You're kind of on a cell phone kind of connection, right?
 
 [00:39:39] Caller 5 (John):  
-It's crappy.
+That's crappy.
 
 [00:39:40] Art Bell:  
 Yeah. Damn cell phones.
@@ -380,7 +380,7 @@ Who do you think it might be?
 I don't know.
 
 [00:43:39] Art Bell:  
-Let's try it differently. So let's try a different approach. Who were you trying to reach?
+Let's try it differently. So let's try a different approach. Who are you trying to reach?
 
 [00:43:44] Caller 7:  
 Art Bell.
@@ -944,7 +944,7 @@ You did
 At the same time. If you remember, I was dating a girl up in the a girl named Julia up in Studio City, and I was actually tearing down the freeway on the 405, and this policeman pulled me over, and the guy took looked at my license and said, "Are you the Sean David Morton?" I said, "Yeah," and he goes, "You know Art Bell's looking for you right now. You got me out you got me out of a ticket coming down the 405."
 
 [01:29:03] Art Bell:  
-Oh, you let you go?
+Oh, he let you go, huh?
 
 [01:29:04] Sean David Morton:  
 Yeah, because he said, "You know Art Bell's looking for you," and I listened to him, and ah, here's Jerry's voicemail. You go home and call Art Bell. Yeah, you know I got back in and I called you on the phone at that time.
