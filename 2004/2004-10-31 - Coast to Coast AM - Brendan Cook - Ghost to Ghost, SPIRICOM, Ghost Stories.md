@@ -256,7 +256,7 @@ I appreciate your calls here. Thank you, and good night. This is Ghost to Ghost 
 [01:05:48] Graeme Edge (Moody Blues recording):  
 Grass sing, to have all these things in our memories, or to use them to help
 
-[01:06:30] Ross Mitchell:  
+[01:06:30] Ross Mitchell (recording):  
 Want to take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies. Call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:11] Art Bell:  
@@ -1582,7 +1582,7 @@ What makes the story even more bizarre is the fact when he was telling the story
 [02:30:56] Art Bell:  
 Yeah. Well, a lot of this activity seems to circle around those who died. How should I put it? Unexpectedly. I guess we all, most of us, die unexpectedly, but in a violent way. Suicides seem to linger. There's more to this world, this world we live in, than is apparent on the surface. And if tonight's program doesn't prove that, I don't know what does. From the high desert in the darkness, this is Coast to Coast AM on Halloween, or is it now the day of the dead?
 
-[02:32:56] Ross Mitchell:  
+[02:32:56] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:39] Art Bell:  
