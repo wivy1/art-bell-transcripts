@@ -468,7 +468,7 @@ Yes, hi Art.
 Hi.
 
 [00:34:32] Caller 5:  
-There was three things real quick I want to. You had just mentioned something about this Shell Oil company. This what this gentleman was saying.
+There was three things real quick I want to tell you. You had just mentioned something about this Shell Oil company. This what this gentleman was saying.
 
 [00:34:39] Art Bell:  
 The chairman of Shell. Yeah,
@@ -1812,7 +1812,7 @@ Right, but they also don't want ideas that challenge our deeply held beliefs.
 That too,
 
 [02:03:57] Dean Radin:  
-And so they go hand in hand. So you have a lot of people with a lot invested in theories about the way that the world is, and also about our own capabilities. And something comes along saying, well, you know, maybe what you thought isn't all there is. Maybe humans have some other capacity. And we're not talking about religious beliefs. We're talking about empirical demonstrable facts. Then there can be a big reaction against it, which tends to suppress those abilities.
+And so they go hand in hand. So you have a lot of people with a lot invested in theories about the way that the world is, and also about our own capabilities. And if something comes along saying, well, you know, maybe what you thought isn't all there is. Maybe humans have some other capacity. And we're not talking about religious beliefs. We're talking about empirical demonstrable facts. Then there can be a big reaction against it, which tends to suppress those abilities.
 
 [02:04:27] Art Bell:  
 Where does prayer, you know, you say forget the religion. Where does prayer fit into this? And it really does, doesn't it?
@@ -2156,7 +2156,7 @@ Yeah. It's in other words, I don't think it's as simple as give the person a spe
 Huh.
 
 [02:27:13] Dean Radin:  
-It's it doesn't seem to work that way, and in partial with it doesn't seem to work that way because we're dealing with something like with not simply my mind jumping out into the world and describing things, but we're jumping out into something which is not just an objective world. You know, it's that intermediary world. It's an intersubjective world that you are looking into, and in fact, a case can be made that that is really the true nature of the world is intersubjective. It's not just merely objective or subjective. It's some blurring between the two, and that means that when I go out and remote view something, what other people are thinking and doing and believing and so on is mixing into what I see. So I mean, it's quite different than simply taking a snapshot.
+It's it doesn't seem to work that way, and partially it doesn't seem to work that way because we're dealing with something like with not simply my mind jumping out into the world and describing things, but we're jumping out into something which is not just an objective world. You know, it's that intermediary world. It's an intersubjective world that you are looking into, and in fact, a case can be made that that is really the true nature of the world is intersubjective. It's not just merely objective or subjective. It's some blurring between the two, and that means that when I go out and remote view something, what other people are thinking and doing and believing and so on is mixing into what I see. So I mean, it's quite different than simply taking a snapshot.
 
 [02:28:03] Art Bell:  
 Unless it's true that intent can cut through that noise, can it?
@@ -2215,7 +2215,7 @@ To talk with Art Bell, call the wildcard line at area code 775-727-1295. The fir
 [02:32:14] Art Bell:  
 Who and you know what? If I don't tell you that I'm not going to be here next weekend, I'll be in lots of trouble. So, I almost let the show go before saying that I will not be here next weekend. And the honest and real reason that I'm not going to be here, I'm going to tell you about right now.
 
-Okay, the broadcasting industry has eggs out there too. They're called surveys, and they go on almost all year long. There's I don't know four or five surveys a year or something. You know, it's very important thing. Radio surveys, right? You're number one. You're number two. You're non-existent. Whatever. So the radio survey only has a very brief period of time when they're not taking a survey. One of those periods of time is coming up in the next week or so, and so during that period of time, they like you to take vacation. So they have indeed suggested to me since this is one of those rare times, then go on vacation.
+Okay, the broadcasting industry has eggs out there too. They're called surveys, and they go on almost all year long. There's I don't know four or five surveys a year or something. You know, it's a very important thing. Radio surveys, right? You're number one. You're number two. You're non-existent. Whatever. So the radio survey only has a very brief period of time when they're not taking a survey. One of those periods of time is coming up in the next week or so, and so during that period of time, they like you to take vacation. So they have indeed suggested to me since this is one of those rare times, then go on vacation.
 
 So I said all right. So next weekend I will not be here. Where I will be, I don't know, but I may get in the RV with Ramona and take off to some, who knows. Anyway, that's the reason. So I will. I have not been abducted, nor has anything untoward happened to me because I'm not here next weekend. It has simply been suggested to me that during this magic week, I take a couple of days off. So there, you know, a little inside secret, as it were. Now you know, it's not a random event that so many people in the broadcasting industry go on vacation at roughly the same time. There's nothing at all random about it.
 
