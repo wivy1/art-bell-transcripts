@@ -1854,13 +1854,13 @@ Well, they don't use those terms, but what what? And this is my editorial on it.
 [02:30:24] Art Bell:  
 I don't know. It's worth considering, Michael. No question about that. All right, hold tight, right where you are. These are hard questions. A lot of them come down as sounding really anti-American. But every now and then, I suppose, as Americans, we should examine how we're thought of and perceived in the rest of the world, right? That's a reasonable thing to do. What a wild night of radio, under that big full moon up there. But then again, that's what we're here for. From the high desert in the middle of the night, this is Coast to Coast AM.
 
-[02:31:01] Unknown Speaker 1:  
+[02:31:01] Laura Branigan (recording):  
 Another night, another day goes by. I never stop as it
 
-[02:32:08] Unknown Speaker 3:  
+[02:32:08] Laura Branigan (recording):  
 Would seem.
 
-[02:32:09] Unknown Speaker 1:  
+[02:32:09] Laura Branigan (recording):  
 I must believe in something, so I'll make myself believe it. This night will never go.
 
 [02:32:25] Ross Mitchell (recording):  
