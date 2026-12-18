@@ -223,7 +223,7 @@ Hold and unscreened from mutations.
 [00:22:19] Art Bell:  
 All right, hold that thought. We'll pick up right there when we come back. All right, everybody, we're going to break here at the bottom of the hour. My guest is Richard C. Hoagland, advisor to NASA, science advisor to Walter Walter Cronkite, Daddy, and the winner of the Ingström Science Award. And tonight we will discuss many, many things. Stay right where you are.
 
-[00:22:54] Unknown Speaker 2:  
+[00:22:54] KSTP Station ID:  
 1500 KSTP.
 
 [00:23:05] TRN/CBC network ID (recording):  
@@ -430,7 +430,7 @@ I think it is arriving from the fax machine even as we speak.
 [00:42:51] Art Bell:  
 Well, you better take a look at that during the break. I've got it here. This is the Ben Gay. This is. No,
 
-[00:42:58] Unknown Speaker 3:  
+[00:42:58] Unknown Speaker 2:  
 No,
 
 [00:42:58] Richard C. Hoagland:  
@@ -994,7 +994,7 @@ Very little.
 [01:26:58] Richard C. Hoagland:  
 All right. We'll finish it after the break.
 
-[01:26:59] Unknown Speaker 4:  
+[01:26:59] Unknown Speaker 3:  
 The break.
 
 [01:27:00] Art Bell:  
@@ -1696,7 +1696,7 @@ To Earth, that's in a couple of days. So now, this week and next week, we should
 [02:09:38] Art Bell:  
 All right. On that note, we're going to have to end this hour, and I will take this time to say it's obviously going to be a five-hour program, so those of you who must leave, you can order tapes of this program by calling 1-800-917-4278. Let me give that to you again, please copy it down. 1-800-917-4278. This is CBC.
 
-[02:10:17] Unknown Speaker 5:  
+[02:10:17] Unknown Speaker 4:  
 Are you comfortable?
 
 [02:10:29] Ross Mitchell (recording):  
@@ -2512,7 +2512,7 @@ Right.
 [03:11:07] Art Bell:  
 N-A-V-Y. All right. Hold on. Okay. We're... I'm going to try this.
 
-[03:11:13] Unknown Speaker 6 (recording):  
+[03:11:13] Unknown Speaker 5 (recording):  
 Thank you for calling Old Navy Clothing Company, and welcome to a whole new way of shopping for your family.
 
 [03:11:18] Art Bell:  
@@ -2521,19 +2521,19 @@ Is that the one, Richard?
 [03:11:19] Richard C. Hoagland:  
 Yep. Are you recording?
 
-[03:11:21] Unknown Speaker 6 (recording):  
+[03:11:21] Unknown Speaker 5 (recording):  
 Short-sleeved plaid shirts for men are the item of the week. Just $16.50, regularly $19.50. Limited to supply on hand through March 20th.
 
 [03:11:30] Art Bell:  
 I'm doing a commercial, Richard.
 
-[03:11:31] Unknown Speaker 7 (recording):  
+[03:11:31] Unknown Speaker 6 (recording):  
 For your nearest store locations and phone numbers, press one.
 
 [03:11:34] Art Bell:  
 Okay. That's it.
 
-[03:11:35] Unknown Speaker 7 (recording):  
+[03:11:35] Unknown Speaker 6 (recording):  
 For information about payment methods...
 
 [03:11:37] Art Bell:  
@@ -2698,7 +2698,7 @@ Planets have harmonic sounds. Actually, you can hear them in space. Is that true
 [03:19:23] Richard C. Hoagland:  
 No, there. Look, there is a metaphor between sound and harmonics at the hyperdimensional level of the physics, there is a wave function associated with this physics. So when you when in New Age metaphysics, a lot of times sound is supplemented, is substituted for real wave functions, which are at the level of the ether.
 
-[03:19:48] Unknown Speaker 8:  
+[03:19:48] Unknown Speaker 7:  
 Right, right.
 
 [03:19:49] Richard C. Hoagland:  
