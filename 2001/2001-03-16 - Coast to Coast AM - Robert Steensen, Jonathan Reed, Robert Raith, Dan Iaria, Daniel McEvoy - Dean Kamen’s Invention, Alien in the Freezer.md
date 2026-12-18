@@ -2141,7 +2141,7 @@ Dan, we don't know too much about you. What is your background?
 My background is in mechanical engineering. I graduated from Purdue University with my bachelor's degree in 1986. A couple years later, I started my own engineering company. Had that for about eight years, and then sold that to a publicly held company.
 
 [02:55:41] Art Bell:  
-All right. Well, we look. You've been a lot closer to this than any of the rest of us, so you've done a lot more investigation. Obviously, you've got documentation on the website, which we're getting a link to right now. Should be up there by now. And I just don't know how to thank you. Is there anything else, Dan, that you'd like to add?
+All right. Well, look, you've been a lot closer to this than any of the rest of us, so you've done a lot more investigation. Obviously, you've got documentation on the website, which we're getting a link to right now. It should be up there by now. And I just don't know how to thank you. Is there anything else, Dan, that you'd like to add?
 
 [02:56:00] Dan Iaria:  
 Yes. The information that you were talking about with the email verification earlier in the show that somebody had emailed you with. Yes, I have that up on my website as well, so they can step down through that and take a look at how the process behind it. Art, yes, Jonathan just called me on my cell phone and said for you to try calling him again.
