@@ -4,7 +4,7 @@
 **Guest:** Steven Greer  
 **Topics:** UFO Disclosure, New Energy  
 
-[00:01:34] Ross Mitchell:  
+[00:01:34] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the great American Southwest exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:47] Art Bell:  
@@ -160,7 +160,7 @@ Sure.
 [00:43:19] Art Bell:  
 Boy, talk about a guest that you just sort of have to point at, and they take off and go. This is one of them. But listen very closely, because what this man is telling you is the complete truth, beginning to end. So if you, I don't know, were agnostic about it or a non-believer, then listen carefully because some of what he's going to tell you is going to definitely blow your mind.          This is Dark Matter.
 
-[00:47:15] Ross Mitchell:  
+[00:47:15] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:47:27] Art Bell:  
@@ -462,7 +462,7 @@ Right.
 [01:36:51] Art Bell:  
 I can't imagine a soft landing. He's talking about an economic soft landing. In other words, if something came out that essentially was free energy, zero point, whatever you want to call it, and it was, it got out, and you could have a little black box. This is just sort of my imagination. A little black box in the back of your home, and it would take care of all your energy needs. There's no way that I see a soft landing there, and if there is, when we get back, we'll let the doctor describe it to us. But I just can't. That's a hard landing.        I'll listen to this bumper music. I've heard this. I know I've heard this. Anyway, we'll be back in a moment.
 
-[01:40:15] Ross Mitchell:  
+[01:40:15] Ross Mitchell (recording):  
 Want to take a ride? To initiate a dialogue sequence with Art Bell, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:40:29] Art Bell:  
@@ -614,7 +614,7 @@ Well, you know I've heard of these, and a few of them we've looked into, and the
 [02:00:53] Art Bell:  
 Living to see tomorrow-that's good. All right, hold it right there. Here's where we're going to take a break for a moment and a deep breath. Free energy. How would you do it, folks, so that it was a soft landing? You know that the economy didn't do what it did back in '06 or whatever. So we'd all live happily.
 
-[02:03:02] Ross Mitchell:  
+[02:03:02] Ross Mitchell (recording):  
 You're listening to Dark Matter with Art Bell. For you to really matter, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:03:13] Art Bell:  
@@ -798,7 +798,7 @@ All right, thank you.
 [02:35:41] Art Bell:  
 Take care. All right, that's Dr. Steven Greer. Really, a point and click kind of guest, huh? Yeah, you almost wonder where he takes a breath, but he's got an awful lot of information. This is Dark Matter, and we are going to, for the balance of the program, go to open lines, and what that means is anything you want to talk about is fair game. No screened calls. So if you're ready for that, buckle in.
 
-[02:37:45] Ross Mitchell:  
+[02:37:45] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:37:59] Art Bell:  
@@ -1044,7 +1044,7 @@ Well, the doctor laid it out. It's one way or the other. If we have global warmi
 [02:51:09] Art Bell:  
 Okay, well, thank you, and that's a good, intelligent call. I kept asking Dr. Greer about a soft landing, and I'm not sure that I got the answer or an answer that I understood or agreed with. A soft landing. If it was suddenly announced that energy was essentially free, I honestly don't know, folks. I really don't know. I don't think there would be a soft landing. I think there would be a hard crash. Actually. All right, we'll break here. We'll continue in the hour with open lines and anything you want to talk about. It's all fair game. No screening of calls. Whatever comes, comes. And that last call was a good one. What do the rest of you think? Soft landing possible?
 
-[02:53:28] Ross Mitchell:  
+[02:53:28] Ross Mitchell (recording):  
 To be part of Dark Matter this night, please direct your finger digits to dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:53:37] Art Bell:  
@@ -1476,7 +1476,7 @@ Yeah, yeah. I guess you'd have to say, I have to think of my family over my stuf
 [03:20:28] Art Bell:  
 All right, sir. All right, I've got to go. You answered the question. Thank you.
 
-[03:21:42] Ross Mitchell:  
+[03:21:42] Ross Mitchell (recording):  
 Wanna take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS Very Large Signal. Please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:21:56] Art Bell:  
