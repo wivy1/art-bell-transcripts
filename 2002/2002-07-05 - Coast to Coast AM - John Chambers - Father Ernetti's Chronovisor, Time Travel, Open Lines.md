@@ -1768,7 +1768,7 @@ And another one comes down, which is a black one. And as we're standing there, m
 Oh, jeez.
 
 [02:06:15] Caller 16 (Debra):  
-They're not coming. You know, and it went on for fifteen, twenty minutes. And we are looking at like over the top of the building, trying to see if they might be drifting down over that way.
+They're not coming. You know, and it went on for fifteen, twenty minutes. And we are looking out like over the top of the building, trying to see if they might be drifting down over that way.
 
 [02:06:25] Unknown Speaker 2:  
 Yeah.
@@ -1870,7 +1870,7 @@ Well, I usually got home around 6:30, and I usually did the same thing. When I w
 Yeah.
 
 [02:12:23] Caller 17 (Don):  
-She said, You were here thirty minutes ago. Oh. Okay. Oh, really? The thing with is, she heard me come through the door and she heard the count the the lunch container hit the counter. Right. And she waited a while and I didn't show up in the bedroom, so she walked around the house looking for me and calling my name, and it frightened her because I wasn't there. Of course,
+She said, You were here thirty minutes ago. Oh. Okay. Oh, really? The thing with it is, she heard me come through the door and she heard the count the the lunch container hit the counter. Right. And she waited a while and I didn't show up in the bedroom, so she walked around the house looking for me and calling my name, and it frightened her because I wasn't there. Of course,
 
 [02:12:46] Art Bell:  
 And then you're telling me 30 minutes later you came home. You came home for what you considered to be the first time, right? And she's totally freaked out behind the door.
