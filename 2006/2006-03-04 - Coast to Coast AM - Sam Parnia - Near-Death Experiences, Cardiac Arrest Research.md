@@ -512,7 +512,7 @@ Well, there were a number of things really that came together in my life. The fi
 Oh.
 
 [00:41:35] Sam Parnia:  
-And that his heart had now stopped, and that the that you know people were trying to get him back to life. And unfortunately, he didn't make it, despite all the efforts that the team made on that day. And I remember one point just watching him as he slowly progressed, and he died, and thinking to myself, I wonder what's happening to this conscious, thinking being that was here with us half an hour ago, who I company I enjoyed so much. I wonder what's left of him.
+And that his heart had now stopped, and that the that you know people were trying to get him back to life. And unfortunately, he didn't make it, despite all the efforts that the team made on that day. And I remember one point just watching him as he slowly progressed, and he died, and thinking to myself, I wonder what's happening to this conscious, thinking being that was here with us half an hour ago, whose company I enjoyed so much. I wonder what's left of him.
 
 [00:41:58] Art Bell:  
 Yes.
