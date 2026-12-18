@@ -207,7 +207,7 @@ Need to know.
 [00:17:50] Art Bell:  
 Oh yes. Oh I agree. All right. Stand by, Richard. Richard C. Hoagland and Dr. Tom Van Flandern are my guests. So I think the answer was that both in nature and unnaturally planets can blow up. I think I just got that. We'll be right back.
 
-[00:19:08] Ross Mitchell:  
+[00:19:08] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:19:29] Art Bell:  
@@ -379,7 +379,7 @@ The more, well, I'm talking about the nitty gritty details. The more I'm scourin
 [00:37:25] Art Bell:  
 So, in your estimation, whatever the risk was, you thought it was fairly minimal compared to the possible rewards of taking a five minute look in Earth's shadow of helping at the risk, in your opinion. And here now we have an agency refusing to take those kind of risks. A good assessment. That's right. All right, gentlemen, stand by. We'll be right back. Top of the hour. This is the CBC Radio Network.
 
-[00:38:01] Ross Mitchell:  
+[00:38:01] Ross Mitchell (recording):  
 First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again.
 
 [00:38:11] Art Bell:  
@@ -1889,7 +1889,7 @@ And we will definitely do it again. Take care, sir. Okay. Good night. All right.
 [02:32:59] Art Bell:  
 I'm Art Bell, live on AM 1500 KSTP.
 
-[02:33:12] Ross Mitchell:  
+[02:33:12] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:33:37] Art Bell:  
