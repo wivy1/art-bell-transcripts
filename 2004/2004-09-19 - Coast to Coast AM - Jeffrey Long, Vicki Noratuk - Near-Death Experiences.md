@@ -1676,7 +1676,7 @@ And we're interacting with people of both Western and non-Western civilizations,
 Yeah,
 
 [02:05:13] Jeffrey Long:  
-You have to work with the software.
+You have to work with the software to get that.
 
 [02:05:15] Art Bell:  
 All right. Well, hit me with some answers. In other words, I want to know what people of other faiths and religions experience when they have an experience like Vicki's. Do they report meeting entities they would describe as their own gods, those they worship?
