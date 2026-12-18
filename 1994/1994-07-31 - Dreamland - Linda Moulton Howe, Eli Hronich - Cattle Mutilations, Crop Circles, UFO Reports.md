@@ -337,7 +337,7 @@ The next generation comes. More young people are accepting the fact that there i
 [00:41:43] Art Bell:  
 All right, we've got to break away here. Okay. Stay right there. We'll be right back. This is the CBC Radio Network.
 
-[00:42:15] Unknown Speaker 4:  
+[00:42:15] Ross Mitchell:  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell.
 
 [00:42:18] Art Bell:  
@@ -714,7 +714,7 @@ Phoenix.
 [01:11:39] Caller 6:  
 Yes, sir. I have two questions. Have either of you seen the movie Overlords of the UFO?
 
-[01:11:45] Unknown Speaker 5:  
+[01:11:45] Unknown Speaker 4:  
 No. No.
 
 [01:11:46] Caller 6:  
@@ -746,7 +746,7 @@ Hi, Martin. We've talked lots of times.
 [01:15:13] Caller 7 (Martin):  
 I'm also a researcher in this subject, Linda, and am writing a book on extraterrestrial life, UFOs, from a theological perspective.
 
-[01:15:24] Unknown Speaker 6:  
+[01:15:24] Unknown Speaker 5:  
 Right.
 
 [01:15:24] Caller 7 (Martin):  
