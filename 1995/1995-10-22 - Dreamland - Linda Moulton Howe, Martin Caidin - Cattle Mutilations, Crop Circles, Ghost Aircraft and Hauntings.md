@@ -411,7 +411,7 @@ But I will tell you one thing on this, Art. Jay Barbree from NBC News is a frien
 [00:42:11] Art Bell:  
 All right, Martin, hold on. We'll do our news break here at the top of the hour and be right back. The man knows how to tell a story, doesn't he? Martin Caidin, "Ghosts in the Air." More coming up.
 
-[00:42:29] Unknown Speaker 3:  
+[00:42:29] Unknown Speaker 3 (recording):  
 Attention, BQ fans. BQ has moved. Well, sort of anyway. You'll still be able to hear her from two to four afternoons here on Talk 102. But her show is actually on from 11 to 1. Confused? Anyway, if you want to call BQ, use your number from 11 to 1 and listen from two to four. The number is eight hundred five ten talk. So dial from eleven to one and listen from two to four at a regular time. It's the all new BQ View, sort of, on Central Illinois Talk Radio, Talk 102.
 
 [00:42:58] Bob Hirshon (recording):  
