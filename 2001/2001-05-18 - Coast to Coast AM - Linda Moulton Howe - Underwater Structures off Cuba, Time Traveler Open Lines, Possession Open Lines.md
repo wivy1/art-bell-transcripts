@@ -524,7 +524,7 @@ Trying to know what was going on. I'm looking around. Holy mackerel! At least wh
 Yes.
 
 [00:59:07] Caller 3 (Chuck):  
-So it took me a day, about a day, I guess, to figure out what's going on, and then so I started figuring. Well, I got to find something going on. So I started. I can't walk in circles. So I followed east where the sun comes up. So I traveled for about three weeks, I guess, walking through the woods. Three weeks. Three weeks, roughly two and a half, three weeks.
+So it took me a day, about a day, I guess, to figure out what's going on, and then so I started figuring out I've got to find something going on. So I started. I can't walk in circles. So I followed east where the sun comes up. So I traveled for about three weeks, I guess, walking through the woods. Three weeks. Three weeks, roughly two and a half, three weeks.
 
 [00:59:31] Art Bell:  
 That's like Survivor. How did you stay alive? I mean, what do you have with you?
@@ -536,7 +536,7 @@ Nothing.
 Absolutely nothing.
 
 [00:59:37] Caller 3 (Chuck):  
-So I was wondering when I went into the.
+So I was wondering when I went into the booth.
 
 [00:59:39] Art Bell:  
 Okay, fine, fine, fine. What did you eat?
