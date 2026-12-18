@@ -1382,7 +1382,7 @@ Oh, absolutely.
 Okay, absolutely. All right. Then can we ask you, you know, Edgar Cayce? Did he ever mention any details that you're aware of about the Atlantean sky vehicles? There was something about that, wasn't there?
 
 [02:18:23] Paul Moller:  
-Oh yes, yes. There was a definite reference to vehicles of some sort that were powered by some ground microwave. You know, again, you're trying to interpret things that don't translate very well because they're expressed in terminology that's it's a little biblical in many ways, it there was certainly many references to the fact that there were airborne vehicles. If in fact Atlantis was a reality, and certainly Cayce seems to believe, to what he's his information source, that it did exist.
+Oh yes, yes. There was a definite reference to vehicles of some sort that were powered by some ground microwave. You know, again, you're trying to interpret things that don't translate very well because they're expressed in terminology that's it's a little biblical in many ways. But there were certainly many references to the fact that there were airborne vehicles. If in fact Atlantis was a reality, and certainly Cayce seems to believe, to what he's his information source, that it did exist.
 
 [02:19:00] Art Bell:  
 So this would be like part of Atlantis Rising, wouldn't it?
