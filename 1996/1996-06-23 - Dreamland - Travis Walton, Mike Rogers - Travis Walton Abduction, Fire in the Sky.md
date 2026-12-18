@@ -302,7 +302,7 @@ Yeah, but weren't you guys weren't you guys advisors to the film in some? Travis
 Was. Well, you know, in the early going, that was the case, and and the script was already a script in its earliest form. It was much more accurate, and then as time went on, as more and more people bought the script and it changed hands and was sold to another person, another studio, and another producer. More and more people started pulling it this way and that way.
 
 [00:17:59] Art Bell:  
-I see. All right. So anyway, there you were on the truck. You got back to the scene. You knew where Travis, roughly where his body, where you had last seen it. So obviously you rushed over there.
+I see. All right. So anyway, there you were all in the truck. You got back to the scene. You knew where Travis, roughly where his body, where you had last seen it. So obviously you rushed over there.
 
 [00:18:10] Mike Rogers:  
 Yeah, there was there was a little concern right at first as we're driving back into the into it exactly which little clearing it was because there was like three in a row and it turned out to be the very last one or the first one we'd come into from the other direction, and and what ascertained the exact location was the fact that with the flashlight I was able to find Travis's tracks, his heel print there on the side of the road where he jumped out and I could see them intermittently through the sticky pine needles laying on the ground there.
@@ -317,7 +317,7 @@ So from that I knew I was in the right place.
 Sure.
 
 [00:18:41] Mike Rogers:  
-And from there on we started looking for footprints and any other thing we could, and eventually I pulled the truck up into the opening, and the discussion ensued where we didn't know whether we wanted to get out the truck yet or not. Finally, we did. Once me and Ken got out of the truck, everybody else got out of the truck, and we met like in the headlights in front of the truck and formed a little huddle there, and then shoulder to shoulder conducted about a half hour long search up and down and along the ridge there. And the only footprints that were ever found were just those initial footprints where Travis got out of the truck. There wasn't any sign of him. There wasn't any footprints leading out. And and once you know putting the whole thing together, by the time we concluded the search, the best search we did right there in the immediate area, I concluded personally from that, as well as the other guys there, that Travis did not leave there on foot.
+And from there on we started looking for footprints and any other thing we could, and eventually I pulled the truck up into the opening, and the discussion ensued where we didn't know whether we wanted to get out the truck yet or not. Finally, we did. Once me and Ken got out of the truck, everybody else got out of the truck, and we met like in the headlights in front of the truck and formed a little huddle there, and then shoulder to shoulder conducted about a half hour long search up and down and along the ridge there. And the only footprints that were ever found were just those initial footprints where Travis got out of the truck. There wasn't any sign of him. There wasn't any footprints leading out. And and once you know putting the whole thing together, by the time we had concluded the search, the best search we could right there in the immediate area, I concluded personally from that, as well as the other guys there, that Travis did not leave there on foot.
 
 [00:19:27] Art Bell:  
 In other words, there were no footprints going either back toward the road or in any other.
@@ -392,22 +392,22 @@ All except Allen Dalis passed with flying colors. That's that's the real truth o
 How many days into all this was that? Three or four days.
 
 [00:29:38] Mike Rogers:  
-It was the fifth day after Travis disappeared.
+It was the fifth day after Travis had disappeared.
 
 [00:29:41] Art Bell:  
-Fifth day, all right. And so at that point, really, you had passed the lie detector test with the exception of one that was inconclusive. So did they at that point begin to leave you alone?
+The fifth day, all right. And so at that point, really, you had passed the lie detector test with the exception of one that was inconclusive. So did they at that point begin to leave you alone?
 
 [00:29:54] Mike Rogers:  
 Well, they they the polygraph examiner told them that these guys have not committed murder. They have none of these people have done anything. Not even Allen Dalis. None of these people have hurt Travis Walton or killed him. And the the sheriff didn't know what to think. Then they were beginning to believe that maybe the UFO story was true. And the sheriff very much, in fact, did lean that direction. Even though he straddled the fence later on, you know, in public, you know, publicly, but privately he admitted that he pretty much believed it. He leaned that direction.
 
 [00:30:27] Art Bell:  
-What about the rest of the town? Was it sort of torn one way and the other?
+What about the rest of the town? Was it sort of torn one way or the other?
 
 [00:30:31] Mike Rogers:  
 Travis has an interesting story to tell about that concerning the local.
 
 [00:30:35] Travis Walton:  
-Oh yeah, you know, you know, it would have. It was portrayed in the movie as you know everybody's down on this whole thing, but you know it was worse than that. You know, it was fifty-fifty. You know, in parts of the town, were against each other. The the town deputy, he sort of, you know, believed it, but his wife didn't. But his brother, who was the town marshal, didn't believe it, but his wife did. So, you know, there was all these people, you know, even along close lines that were divided in their opinions,
+Oh yeah, you know, you know, it would have. It was portrayed in the movie as you know everybody's down on this whole thing, but you know it was worse than that. You know, it was fifty-fifty. You know, and parts of the town were against each other. The the town deputy, he sort of, you know, believed it, but his wife didn't. But his brother, who was the town marshal, didn't believe it, but his wife did. So, you know, there was all these people, you know, even along close lines that were divided in their opinions,
 
 [00:31:10] Art Bell:  
 Right down the middle.
@@ -419,7 +419,7 @@ Yeah.
 All right. Well, that's a small. How big was the town? How many people?
 
 [00:31:17] Mike Rogers:  
-About that time, about three thousand, I think.
+At that time, about three thousand, I think.
 
 [00:31:19] Art Bell:  
 Three less.
@@ -809,7 +809,7 @@ Jerry Black is one of Philip Klass's associates, so to speak. at least he used t
 Well, Phil Klass is probably one of the biggest debunkers around. There's no question about it. So he was in the Klass camp.
 
 [00:57:36] Travis Walton:  
-Yeah, he certainly was, and that's the way he approached the makers of the film. But it didn't take him very long after talking to to Tracy, and then finally me and Travis, and and eventually Jerry Black set off about conducting his his own investigation. Yeah, he found out that you know he'd been handed a bill of goods that Klass had told him a bunch of things that just simply weren't true. Nevertheless, because he went back to the same people and spoke to the sheriff, he spoke to the the forensics, the polygraph operators, and all this, and found out, hey, this stuff was baloney.
+Yeah, he certainly was, and that's the way he approached the makers of the film. But it didn't take him very long after talking to to Tracy, and then finally me and Travis, and and eventually Jerry Black set off about conducting his his own investigation. Yeah, he found out that you know he'd been handed a bill of goods that Klass had told him a bunch of things that just simply weren't true. Nevertheless, because he went back to the same people and spoke to the sheriff, he spoke to the the Forest Service, the polygraph operators, and all this, and found out, hey, this stuff was baloney.
 
 [00:58:11] Art Bell:  
 Ah, so well, this is very interesting. So he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
@@ -965,7 +965,7 @@ Yeah,
 Sure.
 
 [01:07:30] Travis Walton:  
-And I was able to recall, you know, for them basically everything, you know, relate to them and detail everything that I had been able to recall. But they came to a point in in trying to to dig deeper, trying to trying to find out if there was more memory here. See, this this is just a short period of time. What happened in all this other time?
+And I was able to recall, you know, for them basically everything, you know, relate to them in detail everything that I had been able to recall. But they came to a point in in trying to to dig deeper, trying to trying to find out if there was more memory here. See, this this is just a short period of time. What happened in all this other time?
 
 [01:07:49] Art Bell:  
 You bet.
@@ -1361,7 +1361,7 @@ Yeah, you know, even now, I wish that they would redo certain parts of it and te
 Do you find there are many people, for example, in America now, after having seen JFK, the movie, who are absolutely convinced because it was in the movie that's the way it happened?
 
 [01:33:14] Travis Walton:  
-Well, you know, because of of having a movie made about my own story, I paid a little more attention to these things, and I've discovered that most movies about real life stories are more fictionalized than mine was. You very rarely get something that's going to you know make any attempt at that kind of accuracy. And you know, one thing I'd like to stress is that I had no legal power to enforce my will. Right. Once I agreed to do this, you know, it was it was entirely their game.
+Well, you know, because of of having a movie made about my own story, I've paid a little more attention to these things, and I've discovered that most movies about real life stories are more fictionalized than mine was. You very rarely get something that's going to you know make any attempt at that kind of accuracy. And you know, one thing I'd like to stress is that I had no legal power to enforce my will. Right. Once I agreed to do this, you know, it was it was entirely their game.
 
 [01:33:45] Mike Rogers:  
 You do have to give the movie credit for one thing. Above all, it did allow the audience, the viewing audience, to live what we lived. Even though there were some departures, that it allowed the people to live what we lived through.
@@ -1376,7 +1376,7 @@ And it created an effect that was very much for the positive. In in our own comm
 Sure
 
 [01:34:15] Mike Rogers:  
-You know in and around them.
+You know in and around us.
 
 [01:34:16] Travis Walton:  
 A willingness to to question the old version of things, the misinformation that was out, and to take a fresh look at the facts. And you know that's that's the number one thing I ask for with this book.
