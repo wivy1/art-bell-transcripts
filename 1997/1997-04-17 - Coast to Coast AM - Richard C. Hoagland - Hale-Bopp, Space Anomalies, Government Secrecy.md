@@ -112,10 +112,10 @@ Boy, I wonder what they're worried about. Richard, hold on. We're at the bottom 
 [00:15:14] Art Bell:  
 I'm Art Bell, and this is CBC.
 
-[00:15:22] Ross Mitchell:  
+[00:15:22] Ross Mitchell (recording):  
 727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
-[00:15:39] Ross Mitchell:  
+[00:15:39] Ross Mitchell (recording):  
 Now here again, Art Bell.
 
 [00:15:42] Art Bell:  
@@ -280,7 +280,7 @@ What I'm trying to do is to gather information. One of the third pieces of infor
 [00:35:18] Art Bell:  
 Well, you're going to have to hold that till the top of the hour here. Can you do that? All right, and then we'll try and find out what this is all about. The Old Navy stores. That was one of the strangest events on this program in all of its history. The Old Navy stores. Well, I could tell you stories about people who went in, absolutely incredible. My guest is Richard C. Hoagland. It's going to be a very, very interesting evening. So strap in, stay put, and it'll just keep coming. You know it will. With Richard, this is CBC.
 
-[00:36:01] Ross Mitchell:  
+[00:36:01] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:36:23] Art Bell:  
@@ -400,7 +400,7 @@ The reason I'm saying that is because I have grave suspicions that these people 
 [00:55:12] Art Bell:  
 Oh, my God! All right, well that's yet another twist. Hold on, we'll come back and pick up on that point. Did not commit suicide. Well, and yet another can of worms is opened in the early morning. Good morning, everybody. I'm Art Bell, and from the High Desert, this
 
-[00:56:10] Ross Mitchell:  
+[00:56:10] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:56:31] Art Bell:  
@@ -592,10 +592,10 @@ And and you believe on purpose, Richard. Hold tight. We're at the top of the hou
 [01:15:30] Unknown Speaker 2:  
 Hi, this is Joe Garri.
 
-[01:15:31] Ross Mitchell:  
+[01:15:31] Ross Mitchell (recording):  
 Toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033.
 
-[01:15:49] Ross Mitchell:  
+[01:15:49] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [01:15:52] Art Bell:  
@@ -1171,7 +1171,7 @@ Okay, hold tight. We'll pick this up after the top of the hour. All right. Let m
 [01:54:22] Art Bell:  
 Right now. We'll be right back.
 
-[01:54:49] Ross Mitchell:  
+[01:54:49] Ross Mitchell (recording):  
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:55:11] Art Bell:  
@@ -1390,7 +1390,7 @@ All right, hold it right there. To get Richard's materials or to get my book, Th
 [02:13:53] Unknown Speaker 6:  
 Parents.
 
-[02:14:15] Ross Mitchell:  
+[02:14:15] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:14:39] Art Bell:  
@@ -1849,7 +1849,7 @@ All right, another data point we shall get to shortly. If you would like Richard
 [02:52:05] Unknown Speaker 12:  
 The talk station, AM 1500 KSTP.
 
-[02:52:46] Ross Mitchell:  
+[02:52:46] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:53:12] Art Bell:  
