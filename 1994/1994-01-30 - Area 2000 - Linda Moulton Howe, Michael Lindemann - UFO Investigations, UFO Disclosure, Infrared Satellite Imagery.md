@@ -447,7 +447,7 @@ You're not a happy camper.
 [00:36:19] Michael Lindemann:  
 Everybody gets freaked out, and it's really very serious.
 
-Now, this kind of thing doesn't happen very often, but Thomas Kuhn, in this brilliant little book which has become an absolute classic, it's not a very big book. Heck, I think you can read it about two hours. It's brilliant little book called The Structure of Scientific Revolutions.
+Now, this kind of thing doesn't happen very often, but Thomas Kuhn, in this brilliant little book which has become an absolute classic, it's not a very big book. Heck, I think you can read it in about two hours. It's brilliant little book called The Structure of Scientific Revolutions.
 
 He wrote it back in the fifties, and basically what he said was, when this happens, most the job of the established authorities is to resist it with all their might. They resist it with all their might, and it is almost as if they are genetically wired to defend the consensus against the hordes of heathen who are going to overturn everything we call real.
 
@@ -592,7 +592,7 @@ I think the genetic the genetic connection or the possibility that we are actual
 That'd bring the house down.
 
 [00:50:54] Michael Lindemann:  
-Well, yeah, and it's of course that, as you've already pointed out, is a far cry from the possibility that one little saucer crashed in 1947. I think that the people who are the true custodian of this UFO information may very well know or strongly suspect that that was the bottom line.
+Well, yeah, and it's of course that, as you've already pointed out, is a far cry from the possibility that one little saucer crashed in 1947. I think that the people who are the true custodians of this UFO information may very well know or strongly suspect that that was the bottom line.
 
 Bottom line is that we have a long-standing relationship, maybe even be genetically, but maybe but very likely culturally related to them in some way. And it is, it's a minefield.
 
@@ -1279,7 +1279,7 @@ Yeah.
 Is it not possible that this story could unwind much the same way, and the foot in the door, the break in the building, in effect, is Roswell?
 
 [01:42:34] Michael Lindemann:  
-Yes, that is just possible. If there were any one case that could do it, Roswell would be it, no question. And I, I have great hope. Roswell could do it.
+Yes, that is just possible. If there were any one case that could do it, Roswell would be it, no question. And I, I have great hope that Roswell could do it.
 
 [01:42:45] Art Bell:  
 Oh, by the way, I don't want to let this one get away. There were connections and stories about Bobby Ray Inman, who was appointed nominee to be the defense secretary, and comments he had made about flying saucers. And I'm curious how you view his very strange, very strange press conference dropping out.
