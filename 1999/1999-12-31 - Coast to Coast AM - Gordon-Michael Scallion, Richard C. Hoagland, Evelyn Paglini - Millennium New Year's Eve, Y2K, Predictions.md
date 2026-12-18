@@ -1192,7 +1192,7 @@ Bye bye. Bye bye. That's Gordon Michael Scallion, folks. Ramona Bell's right her
 [02:26:24] Art Bell:  
 Central time. Central time, that's right. All right, folks. Get ready to celebrate in the middle part of the country because the millennium's about to cross over your head, and it is more than just a date. You can feel it. You can really feel it when you're watching the coverage. I'm Art Bell, and this is Coast to Coast AM Extended Version.
 
-[02:26:50] Unknown Speaker 1:  
+[02:26:50] KXNT Station ID:  
 AM 840 KXNT.
 
 [02:26:56] Unknown Speaker 15:  
@@ -1828,7 +1828,7 @@ There's a storm on it though.
 [03:15:05] Art Bell:  
 All right, folks. We'll be right back. From the high desert to the world, this is Coast to Coast AM, and you know it don't come easy.
 
-[03:15:23] Unknown Speaker 21:  
+[03:15:23] KXNT Station ID:  
 AM 840 KXNT.
 
 [03:15:28] Ross Mitchell:  
@@ -3675,7 +3675,7 @@ You would have guessed that? Is that your final answer, Damien?
 [04:27:18] Caller 29 (Damien):  
 Goodbye
 
-[04:27:43] Unknown Speaker 1:  
+[04:27:43] KXNT Station ID:  
 AM 840 KXNT.
 
 [04:27:46] Unknown Speaker 39:  
@@ -4583,7 +4583,7 @@ We're going to be running up on the year 2000 in Anchorage, Fairbanks...
 [04:48:49] Art Bell:  
 Anchorage, Fairbanks? Are you sure? I thought they were two hours. They're just one hour? All right. Well, if that's really right, you're about to greet the millennium in Alaska. I thought it was two hours, but at this time of year, it may not be. We'll see.
 
-[04:49:24] Unknown Speaker 1:  
+[04:49:24] KXNT Station ID:  
 AM 840 KXNT.
 
 [04:49:25] Unknown Speaker 43:  
@@ -5734,7 +5734,7 @@ And all right, sir, I've got a scoot. As a matter of fact, I didn't do a break, 
 [05:55:31] Art Bell:  
 You know that reminds me. We just had a commercial by Larry King, the first one I've ever had. I was on Larry's show, and he promised me he would come on my program. A promise he has not kept yet. So any of you with connections to Larry King, email him, write him, remind him he promised to come on my program, and he's been back trying to get me back on his program again. And I sent a message back to the producer, now a new person, and said Larry promised to come on mine. So if you have any sway with Larry, remind him he promised to come on my program, and I promised to play this record. So here it is. Couldn't let the night go without it. I'm Art Bell.
 
-[05:57:06] Unknown Speaker 49:  
+[05:57:06] KXNT Station ID:  
 AM 840 KXNT.
 
 [05:58:06] Ross Mitchell (recording):  
@@ -5743,7 +5743,7 @@ Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. E
 [05:58:44] Art Bell:  
 Well, this absolutely marks my longest show. It's going to be an eight-hour show in about twenty-four and a half minutes, and it will be the new year in Samoa, which is the last time zone at the top of this coming hour, and we will have gone all the way around.
 
-[05:59:03] Unknown Speaker 50:  
+[05:59:03] Unknown Speaker 49:  
 I know your daddies are so petty.
 
 [05:59:05] Art Bell:  
