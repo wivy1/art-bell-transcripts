@@ -433,7 +433,7 @@ Yeah, but that's happening now. That's not different.
 No, but being God, I intervene wherever I can to help try to keep everybody from going where they deserve to go. So, if I would do something differently, you would. Everybody would really be in bad shape.
 
 [00:32:45] Art Bell:  
-I see. Well, yeah, I was thinking about that one earlier. In other words, you finally pass away and you arrive at the pearly gates, and oh, to your surprise, you know what you've done in your life, and you get up there and ask for forgiveness, and they, you know, forgiveness? No, there's no forgiveness. What a shock! Wildcard line, you're on the air. Hello.
+I see. Well, yeah, I was thinking about that one earlier. In other words, you finally pass away and you arrive at the pearly gates, and oh, to your surprise, you know what you've done in your life, and you get up there and ask for forgiveness, and they say, you know, forgiveness? No, there's no forgiveness. What a shock! Wildcard line, you're on the air. Hello.
 
 [00:33:17] Caller 9:  
 Yeah. Hi.
@@ -691,7 +691,7 @@ A sort of a heavenly music, actually. Okay, what kind of music would you impose 
 Probably instrumental, or maybe, perhaps, if people could learn to sort of manifest their, you know, our psychological abilities, we could perhaps create it ourselves.
 
 [00:45:36] Art Bell:  
-Don't you think, though, that well as intentioned as that idea might be, there would be people who would hate it. They would hold their ears, and they would go, "God, stop!"
+Don't you think, though, that well-intentioned as that idea might be, there would be people who would hate it. They would hold their ears, and they would go, "God, stop!"
 
 [00:45:48] Caller 13:  
 Well, anybody who really hates music probably isn't a very good person to begin with.
