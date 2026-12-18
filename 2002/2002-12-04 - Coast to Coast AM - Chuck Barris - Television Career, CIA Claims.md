@@ -1460,7 +1460,7 @@ Yeah.
 How did you do with that?
 
 [01:32:29] Chuck Barris:  
-Well, that's not easy. I mean, it can put you through moods. Yeah. I, you know, the good parts, that's great. You get a big kick out of doing that. The bad parts, it's tough. It's tough. And sometimes, you know, it's a masochistic thing. I think writing in general is masochistic. I think that anybody wants to go live that kind of life is should you know you should let them go because don't try talking to him because it's a ridiculous thing. You're alone. Life is going by outside your window while you're sitting there writing these books, and these books seldom get read. I mean, you know, you're dealing in television, dealing in 20 million people in the audience. You're dealing in books. You're dealing with 30,000 books. It's like it's almost ridiculous after two years. And sometimes you don't even get them published. But the point is that you're reliving, you're creating a life that's not yours, and you're living it vicariously through your book, and that's kind of odd.
+Well, that's not easy. I mean, it can put you through moods. Yeah. I, you know, the good parts, that's great. You get a big kick out of doing that. The bad parts, it's tough. It's tough. And sometimes, you know, it's a masochistic thing. I think writing in general is masochistic. I think that anybody wants to go live that kind of life is should you know you should let them go because don't try talking to him because it's a ridiculous thing. You're alone. Life is going by outside your window while you're sitting there writing these books, and these books seldom get read. I mean, you know, you're dealing in television, you're dealing with 20 million people in the audience. You're dealing in books. You're dealing with 30,000 books. It's like it's almost ridiculous after two years. And sometimes you don't even get them published. But the point is that you're reliving, you're creating a life that's not yours, and you're living it vicariously through your book, and that's kind of odd.
 
 [01:33:32] Art Bell:  
 Now, again, do you think that if that which you will not talk about tonight had truth in it that writing a book and getting it published would put you in a safer place once it got published, once it was out there, once it was public, once it was all laid out, sort of that it would be safer for you.
@@ -1649,7 +1649,7 @@ Well, it's not that far away, then, is it?
 That they're doing autopsies in England. I mean, they're doing a show in which somebody performs an autopsy. Now, how far away is that from that horrendous idea I had, you know, years ago?
 
 [01:47:09] Art Bell:  
-Maybe we're like the Romans. Maybe American television is like you know the Coliseum days in Rome.
+Maybe we're like the Romans. Maybe American television is like you know the Colosseum days in Rome.
 
 [01:47:15] Chuck Barris:  
 Well, I don't think it's just American television. I think most of these ideas of these reality shows came from Europe.
@@ -2135,7 +2135,7 @@ Just me listening to trash without this. Well, haven't heard anything about Chuc
 Oh, you know, you're right about that. I suppose we should have done that right at the very beginning of the show. Chuck, he's right.
 
 [02:14:53] Chuck Barris:  
-It's a quickie. I just was brought up Philadelphia, born and bred, raised there from you know zero about eighteen when I finished high. When I finished college, and I just left college and I went to work as a trainee at NBC, and I figured that's where the action was going to be in television. That was back in the '50s, and that was pretty true. And I just rose from there. You know, I just worked my way up from there. It was really simple. I had a great, great childhood. I mean, I was out in the suburbs, Bala Cynwyd, Pennsylvania.
+It's a quickie. I just was brought up in Philadelphia, born and bred, raised there from you know zero about eighteen when I finished high. When I finished college, and I just left college and I went to work as a trainee at NBC, and I figured that's where the action was going to be in television. That was back in the '50s, and that was pretty true. And I just rose from there. You know, I just worked my way up from there. It was really simple. I had a great, great childhood. I mean, I was out in the suburbs, Bala Cynwyd, Pennsylvania.
 
 [02:15:27] Art Bell:  
 Is there anything though that is in was in your childhood? I mean, there usually is that launched you to do what you did.
