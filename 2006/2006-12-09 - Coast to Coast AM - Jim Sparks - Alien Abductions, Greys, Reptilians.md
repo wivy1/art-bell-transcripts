@@ -208,7 +208,7 @@ You know, that's true.
 You know, why wouldn't we think we went went to Mars already? You know what I mean?
 
 [00:32:05] Art Bell:  
-Well, none that claim that we actually did it. Right. Exactly. We've seen plenty of science fiction, and we've been to Mars and well beyond, sir. But you know, I'm sorry, I don't. How old are you?
+Well, none that claimed that we actually did it. Right. Exactly. We've seen plenty of science fiction, and we've been to Mars and well beyond, sir. But you know, I'm sorry, I don't. How old are you?
 
 [00:32:16] Caller 3 (Melvin):  
 I'm 35.
@@ -276,7 +276,7 @@ I got 22\.
 We have 22.
 
 [00:34:57] Caller 5 (Charlie):  
-22 cats. And they're all they're all fixed. They're all neutered, and they're just a loving little family here.
+22 cats. And they're all they're all fixed. They're all neutered, and they're just a lovely little family here.
 
 [00:35:05] Art Bell:  
 Yeah. My question is, with 22, you better neuter them because let's see, you could probably have about 110 in just no time at all. Turn your back, and there'd be 110.
