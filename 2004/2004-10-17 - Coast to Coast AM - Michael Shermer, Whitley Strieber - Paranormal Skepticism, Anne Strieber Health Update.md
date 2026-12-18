@@ -847,7 +847,7 @@ Well, voices on machines. The few I've heard, they always sound kind of unclear.
 [01:04:15] Art Bell:  
 All right, there's a good place to stop. It's the bottom of the hour. Hold it right there. What exactly are we hearing? I agree with that. The voices of the dead or a hoax?
 
-[01:05:54] Ross Mitchell:  
+[01:05:54] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
 
 [01:06:32] Art Bell:  
@@ -1122,7 +1122,7 @@ Oh yeah. That's the value of separating church and state. It's much better for r
 [01:25:58] Art Bell:  
 Well, heaven knows that keeps up. Pretty soon we'll have rap in church. You'll go to Sunday church service and they'll rap it to you. Maybe that's the future. Dr. Michael Shermer is here.
 
-[01:27:57] Ross Mitchell:  
+[01:27:57] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at 775-727-1295. The first time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:28:39] Art Bell:  
