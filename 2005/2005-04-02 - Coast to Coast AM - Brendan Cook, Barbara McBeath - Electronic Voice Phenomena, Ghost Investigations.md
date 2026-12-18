@@ -2099,10 +2099,10 @@ The website is `ghostpix.com`.
 [02:32:16] Art Bell:  
 `ghostpix.com`. So that would be a place to continue your investigation if you have been intrigued. In the meantime, your calls coming up. From the high desert, maybe the highest mountain. This is Coast to Coast AM. I'm Art Bell.
 
-[02:33:26] Unknown Speaker 13:  
+[02:33:26] The Babys (recording):  
 Falling in love was the last thing I
 
-[02:33:34] Unknown Speaker 5:  
+[02:33:34] The Babys (recording):  
 Had on my mind. Holding you is the warmth that I've Falling
 
 [02:34:53] Ross Mitchell (recording):  
