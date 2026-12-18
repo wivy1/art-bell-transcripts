@@ -1361,7 +1361,7 @@ Now you remember the last show we did. I have watched. You know, I'm a cat guy. 
 Right.
 
 [01:31:49] Art Bell:  
-And cats, of course, are constantly chasing things that are unseen. Now, a lot of people think that cats make these things up in their mind. That they concoct these invisible playmates to go pounce on and to run after suddenly and pounce on the rug or to, you know, sometimes they'll jump up on a out a window or something. There's no bird out there. They're just after something that their little cat brain thinks is there. Well, what if it is there? And what if cats do see? You know, cats' a system that they run 102 degrees. They run much faster than we do,
+And cats, of course, are constantly chasing things that are unseen. Now, a lot of people think that cats make these things up in their mind. That they concoct these invisible playmates to go pounce on and to run after suddenly and pounce on the rug or to, you know, sometimes they'll jump up at a window or something. There's no bird out there. They're just after something that their little cat brain thinks is there. Well, what if it is there? And what if cats do see? You know, cats' a system that they run 102 degrees. They run much faster than we do,
 
 [01:32:30] Jose Escamilla:  
 And their visual acuity is a lot more sensitive than ours.
