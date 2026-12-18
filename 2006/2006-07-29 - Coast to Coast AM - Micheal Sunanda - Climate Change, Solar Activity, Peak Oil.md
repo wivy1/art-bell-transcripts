@@ -845,7 +845,7 @@ Because I like them and I trust them somewhat. But I've been doing that for twen
 Okay, Wildcard Line, you're on the air with Micheal Sunanda.
 
 [01:51:46] Caller 12:  
-Hi, Art. Mike. Mike, I kind of agree with you on the oil deal that oil's not running out. One of the reasons is if most Christians kind of pass this up. In the Bible and Revelation, it talks about the four horsemen, and one of them is famine and all, but they're also admonished not to touch the oil or the wine. So I don't believe that there is really an oil shortage.
+Hi, Art. Mike. Mike, I kind of agree with you on the oil deal that oil's not running out. One of the reasons is if most Christians kind of pass this up. In the Bible, in Revelation, it talks about the four horsemen, and one of them is famine and all, but they're also admonished not to touch the oil or the wine. So I don't believe that there is really an oil shortage.
 
 [01:52:13] Art Bell:  
 All right, that's a faith-based statement, Michael. Does any of your belief regarding oil come from religious conviction?
@@ -1014,7 +1014,7 @@ Hi, Art. How are you?
 I'm just spiffy.
 
 [02:09:58] Caller 18:  
-Hey, I wanted to talk to you about the current fuel prices and who has purchased our gas stations in the last 10 or 15 years. Okay. I was kind of wondering what was going on with the transition. And after 9/11, a friend of mine owned a station, and he was kind of miffed by the prices raised in Tallinn. He didn't raise his prices because he said they raised the price off of supply and what it costs to replace what's in the tank. Right. And who's changing the prices on the signs? The people that bought the gas stations over the last 10 or 15 years. I wonder if it's time to get our stations back.
+Hey, I wanted to talk to you about the current fuel prices and who has purchased our gas stations in the last 10 or 15 years. Okay. I was kind of wondering what was going on with the transition. And after 9/11, a friend of mine owned a station, and he was kind of miffed by the prices raised in town when he didn't raise his prices because he said they raised the price off of supply and what it costs to replace what's in the tank. Right. And who's changing the prices on the signs? The people that bought the gas stations over the last 10 or 15 years. I wonder if it's time to get our stations back.
 
 [02:10:34] Art Bell:  
 I that might be a very good question. I always also thought that the prices were raised per tank. What you know, whatever a tank of gas in the ground costs them, and then would
@@ -1026,7 +1026,7 @@ Right, exactly, and -
 Yeah, and then the next one would come along, and they'd raise the price or lower it depending on what the cost was. Right?
 
 [02:10:53] Caller 18:  
-Exactly. And it seemed like after nine eleven, that the people that purchased the stations over the last time fifteen years just seemed to increase the prices over any little political whim that comes along. And I kind of wonder if that's not what's going on, who's changing the prices on the signs.
+Exactly. And it seemed like after nine eleven, that the people that purchased the stations over the last 10, 15 years just seemed to increase the prices over any little political whim that comes along. And I kind of wonder if that's not what's going on, who's changing the prices on the signs.
 
 [02:11:11] Art Bell:  
 The screen tells me you're in Wisconsin. Is that correct?
