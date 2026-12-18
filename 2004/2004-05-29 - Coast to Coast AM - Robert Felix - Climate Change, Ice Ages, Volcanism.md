@@ -391,7 +391,7 @@ Oh, I'm sorry. Well, there was a part in there where people were just, you know,
 [00:41:27] Art Bell:  
 Well, I certainly understand why they applauded and laughed, and I'm not going to give it away, sir. You know, you look okay. Thank you for the call, but and I realize the urge of those of you who have seen the movie to talk about some of the really incredible parts of it. That's what he was about to do. Maybe when most or the majority of you have seen the movie, then we can talk about parts like that. But until then, really, to give away parts of a really cool movie that you have not yet seen, just is a really big, big no-no. And yet, I do understand the urge. Believe me, I do. The storm, the movie, The Day After Tomorrow. It's playing right now. The Day After Tomorrow is today. But with regard to the storm, the overall storm, ladies and gentlemen, we're all on board for this ride. Get your tickets. The conductor is waving, and we're about to take off. And the surfboard is planet Earth from the high desert in the middle of the night. I'm Art Bell.
 
-[00:44:24] Ross Mitchell:  
+[00:44:24] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:05] Art Bell:  
@@ -829,10 +829,10 @@ This would have 10,000 times the explosive force of Mount St. Helens.
 [01:25:26] Art Bell:  
 And with that, we'll take a break, Robert. Top of the hour coming up from the high desert, middle of the night, which is where we talk about things like this. I'm Art Bell, and this, of course, is Coast to Coast AM.
 
-[01:25:39] Ross Mitchell:  
+[01:25:39] Ross Mitchell (recording):  
 The After Dark newsletter. Subscribe now by calling toll free 1-888-727-5505.
 
-[01:27:01] Ross Mitchell:  
+[01:27:01] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:42] Art Bell:  
@@ -1420,7 +1420,7 @@ E-S-K-E-R. Those are the moraines that were dropped there by the glaciers.
 [02:08:22] Art Bell:  
 All right, we're going to have a chance for them to do that and for others to do it too, because we're about to go to open lines with Robert Felix. So if you have a question for Robert, now would be the time to dial.
 
-[02:10:13] Ross Mitchell:  
+[02:10:13] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:55] Art Bell:  
