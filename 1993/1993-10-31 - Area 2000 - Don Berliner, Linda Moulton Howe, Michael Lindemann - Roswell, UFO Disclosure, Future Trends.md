@@ -242,7 +242,7 @@ All right, I will. I will see to it that we get that information to you. And her
 All right, thank you, Michael. Linda.
 
 [00:24:23] Linda Moulton Howe:  
-All right.
+Hi.
 
 [00:24:23] Art Bell:  
 Hi, Linda. Boy, he'd make a great guest.
@@ -427,7 +427,7 @@ All right, I promised you this story. This cleared the wire literally a couple o
 The finding does not mean these people actually spotted a UFO or space alien. Cross thinks many misrepresented unfamiliar sights or experiences, and were influenced by a prior belief in visits by space aliens, but she says the findings contradict the idea that these people have wild imaginations and are easily swayed into believing the unbelievable. Fascinating.
 
 [00:42:13] Don Berliner:  
-Well, we're done. Maybe you could fax that a copy that to me.
+Well, we're done. Maybe you could fax that, a copy of that to me.
 
 [00:42:18] Art Bell:  
 I would be glad to do. I don't know if I have your fax number here or not. I don't think so.
@@ -626,7 +626,7 @@ Well, I don't think there are any. I think all this stuff is outside our theorie
 All right, and finally, what in the world is the round room? I've never heard of that.
 
 [00:59:26] Don Berliner:  
-At least two of us.
+That makes two of us.
 
 [00:59:27] Art Bell:  
 Oh, I don't. I don't know what that is. All right, very good. Line one. Good evening. You're on the air with Don Berliner.
