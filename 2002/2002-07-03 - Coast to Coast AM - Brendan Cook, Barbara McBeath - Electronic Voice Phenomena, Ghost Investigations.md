@@ -176,7 +176,7 @@ No, no, no, no, no. What do you mean? How do I? I play them. In other words, my 
 Does that mean you're recording it at KNYE for later?
 
 [00:29:16] Art Bell:  
-No, no, not we're not. We're just playing it live. It comes down from satellite in a flash, and we just air it live, sir.
+No, no, not we're not. We're just playing it live. It comes down from satellite in a flash, and we just air it live, sir. That's all.
 
 [00:29:24] Caller 3 (Joe):  
 Oh, I thought you were archiving it for your own.
@@ -296,7 +296,7 @@ Huh. Well, yes, you can imagine. Gee whiz, we'd have lots of questions.
 Oh yeah, big time.
 
 [00:34:20] Art Bell:  
-So, an interesting thing has happened in Miami, and I didn't think it possible. And I thought I, since you're calling, I thought I'd say it. I'm so proud of it. In the last survey we did, you know, they do these Arbitron surveys, right? And as you well know, a lot of Miami is non-English speaking.
+So, an interesting thing has happened in Miami, and I didn't think it possible. And I thought I'd, since you're calling, I thought I'd say it. I'm so proud of it. In the last survey we did, you know, they do these Arbitron surveys, right? And as you well know, a lot of Miami is non-English speaking.
 
 [00:34:38] Caller 6 (Laura):  
 Right.
@@ -821,7 +821,7 @@ It's warm.
 Okay. She was referring to a mosquito that had just flown into one of the members' ears.
 
 [01:02:37] Art Bell:  
-Oh, that's interesting. Side note: referring to a mosquito that flew into an ear. All right, here we go.
+Oh, that's an interesting side note. Referring to a mosquito that flew into an ear. All right, here we go.
 
 [01:02:44] Jenny (recording):  
 Says, "Let me live in there. It's warm in there."
@@ -1805,7 +1805,7 @@ It is actually a good question, and that's something we were going to bring up e
 Like, there's DSP, for example.
 
 [01:52:26] Caller 9:  
-Yeah. Well, I mean, there's there's a lot of technology out there, but the cheapest available is like well, really it may sound stupid, but they're karaoke machines which you can put your tape in and erase the voice, and what he uses is a notch filter to do it.
+Yeah. Well, I mean, there's there's a lot of technology out there, but the cheapest available is like well, really it may sound stupid, but there are karaoke machines which you can put your tape in and erase the voice, and what he uses is a notch filter to do it.
 
 [01:52:41] Art Bell:  
 Yep,
@@ -2024,7 +2024,7 @@ No, other than just maybe the attitude of that entity at the time, whatever mood
 And I can imagine a lot of the prisoners probably pass their time singing.
 
 [02:00:23] Art Bell:  
-Yeah, so can I actually? West of the Rockies, you're on the air with the the EVP Kings and Queens. Hello. Now push the button, Arthur. Now you're on the air. Sorry about that, caller.
+Yeah, so can I actually? West of the Rockies, you're on the air with the the EVP Kings and Queens. Hello. No, push the button, Arthur. Now you're on the air. Sorry about that, caller.
 
 [02:00:37] Caller 12 (Anthony):  
 Hello, this is Anthony in Fairbanks,
