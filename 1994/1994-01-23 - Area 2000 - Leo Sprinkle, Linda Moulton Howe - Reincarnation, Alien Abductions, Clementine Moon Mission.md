@@ -185,7 +185,7 @@ Well, for example, a young man asked me if I could help him figure out why he wa
 Sure.
 
 [00:18:21] Leo Sprinkle:  
-And when I gave a suggestion to go back to various events earlier, and nothing was was found, and so I became somewhat impatient, and I gave him the suggestion go back to the earliest time having to do with your fear of dogs, and he went back to what seemed to be a experience as a medieval woodman in Europe who was being chased by wolves, pulled down and eaten alive, and he was groaning and moaning. He was obviously in great discomfort, and I suggested he come back to the normal estate. He said, " No, no, leave me alone."
+And when I gave a suggestion to go back to various events earlier, and nothing was was found, and so I became somewhat impatient, and I gave him the suggestion go back to the earliest time having to do with your fear of dogs, and he went back to what seemed to be a experience as a medieval woodman in Europe who was being chased by wolves, pulled down and eaten alive, and he was groaning and moaning. He was obviously in great discomfort, and I suggested he come back to the normal state. He said, " No, no, leave me alone."
 
 And he worked it through, and afterwards said, " Thank you very much." Shook my hands, walked out of the office, saying he now understood why he was afraid of dogs.
 
@@ -345,7 +345,7 @@ So I think that in the next few years, as more UFO information comes out, as mor
 Well, I guess you heard Linda's report, and indeed she was absolutely right on the money. There is going to be a new investigation by the GAO about the Roswell incident.
 
 [00:36:05] Leo Sprinkle:  
-Yes, Linda's so so capable, and she's done so much good work over the years. It's impressive to see how she keeps tabs on what's currently happening.
+Yes, Linda's so so capable, and she's done so much good work over the years. It's been impressive to see how she keeps tabs on what's currently happening.
 
 [00:36:17] Art Bell:  
 Well, do you suppose something like this could break it all open, Doctor? Have you given any thought to that? That the government, kind of like they decided with the horrendous nuclear testing that we've now found out they've done, that they may decide at some point just to let this go.
@@ -658,7 +658,7 @@ Wow, that's really something.
 [01:01:19] Leo Sprinkle:  
 I know one time when I was at a New York TV program during the break, one science writer noticed that I was rather sympathetic toward the Betty and Barney Hill, and he accosted me in the hall. Very tall, imposing man, and he said, " You're a psychologist." And whenever I hear that, I know I'm going to get another lesson. You're a psychologist, as you know that people see what they want to see. And I said, " Yes, I think you're right. People do see what they wish to see."
 
-And he smiled, and I said, " But I also think that people don't see what they don't wish to see." And then he glared at me because he realized that I was saying the other side of the coin, and both sides seem to exist.
+And he smiled, and I said, " But I also think that people don't see what they don't wish to see." And then he glared at me because he realized that I was saying the other side of the coin, and both sides seemed to exist.
 
 [01:01:56] Art Bell:  
 A lot of people, a lot of researchers now in these fields, tell me that they have turned to abduction research as the most meaningful way to proceed with whatever turns out to be the next step, or they think it's going to be the most productive of the areas, and I wonder what you have looked into with regard to abductions.
