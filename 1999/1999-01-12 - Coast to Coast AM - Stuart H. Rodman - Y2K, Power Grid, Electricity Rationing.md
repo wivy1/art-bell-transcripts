@@ -2662,7 +2662,7 @@ KNCO Grass Valley, a service of Nevada County Broadcasters, in our 20th year of 
 [02:31:57] Art Bell:  
 Many of the things you hear me talk about on both my shows, Coast to Coast and Dreamland, and in each issue, I put some of my more poignant thoughts on paper for your perusal. By the way, After Dark is not one of these little photocopy deals. You know, three or four sheets of white paper and a staple in the upper left-hand corner? No, no, no. This is a full-blown magazine format on slick paper with lots of color throughout. If you like my radio program, I know you're going to love After Dark. To order, call toll-free 1-800-917-4278. That's 1-800-917-4278. After Dark. It's the definitive chronicle of nighttime radio.
 
-[02:32:48] Ross Mitchell:  
+[02:32:48] Ross Mitchell (recording):  
 ...dom of Nye. This is Coast to Coast AM with Art Bell from east of the Rockies. Call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. And you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:33:27] Art Bell:  
