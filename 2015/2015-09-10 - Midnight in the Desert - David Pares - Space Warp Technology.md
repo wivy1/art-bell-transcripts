@@ -11,7 +11,7 @@ Okay, have you ever had something that just really gnaws at your soul? And I don
 
 Okay, coming up in a moment. This is going to be, I guarantee, a very interesting evening. Professor David Pares is president of Space Warp Dynamics LLC. This is a newly formed company that is conducting research and development of the first functional space warp motor. That's right. I said space warp. David also teaches as an adjunct professor at the University of Nebraska at Omaha. He teaches astronomy, meteorology, geography, and geology. He has also taught college physics for over six years. So, oh, I want to see something very quickly. Somebody on my Facebook said that I talk about audio for must be 40 minutes every hour. So I'm going to time myself right now. If you want to sound better, here's how you do it. If you have an iPhone or whatever you've got, doesn't matter. Download Skype. It is free, absolutely free. When you get Skype, go to add a contact. It's a little plus sign, and you can call us for free on Skype from anywhere in the world. North America, you would simply put MITD51 in, and then we'll appear on your contact list, and you can call us MITD five one. If you're outside the U.S. anywhere else, MITD five five. All right, let me stop this. Okay, so sound talk was thirty three point six five seconds. So the person who wrote that I spend forty minutes an hour talking about that is dead wrong. Now, if you'll just stay where you are in just a moment, we'll come back with Professor David Pares, and we're going to be talking warp drive. So, Scotty, prepare to move the levers forward.
 
-[00:11:17] Ross Mitchell:  
+[00:11:17] Ross Mitchell (recording):  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:11:33] Art Bell:  
@@ -275,7 +275,7 @@ They're they're tremendous. But his aircraft was an A36 Beech Bonanza.
 [00:27:20] Art Bell:  
 All right, hold it, hold it right there. That's what we call a hook, and actually a perfectly timed hook at that. The clouds are circling the aircraft. The cloud tops are at 65,000 feet, and when we come back, we'll find out what happened.
 
-[00:29:25] Ross Mitchell:  
+[00:29:25] Ross Mitchell (recording):  
 While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:29:39] Art Bell:  
@@ -449,7 +449,7 @@ You've got this stuff as the they call it as the introduction of this plasma, th
 [00:48:37] Art Bell:  
 Got it, Professor. I'm sorry, I've got a break in. We've got a quick break here. Two minutes. We'll be right back, Professor David Pares.
 
-[00:49:35] Ross Mitchell:  
+[00:49:35] Ross Mitchell (recording):  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now, here's Art.
 
 [00:49:42] Art Bell:  
@@ -647,7 +647,7 @@ Yeah, we need to get it down to $1.50, less than $10 a pound, to get it to space
 [01:06:16] Art Bell:  
 Professor, a quick question: is there is there a way to slow down the speed? In other words, every everything we've talked about is like a very fast instantaneous transfer. Would there be a way to essentially damn near hover using the same technology? And before you answer that, this is where we have to break. So consider that answer. The craft you saw was, I think you said, doing 20, 25 miles an hour. All the previous instances of this kind of thing have been very fast and very instantaneous. So how would you modulate that? I wonder. We'll be right back.
 
-[01:08:14] Ross Mitchell:  
+[01:08:14] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:08:25] Art Bell:  
@@ -1070,7 +1070,7 @@ That's that's what our push is.
 [01:54:59] Art Bell:  
 Hold it right there. A professor, David Pares, is my guest, and if you're following this, you're very, very excited. Even if you're not, and you're you're kind of following it, you understand the implications. I'm sure of what you're being told. We'll be right back.
 
-[01:56:42] Ross Mitchell:  
+[01:56:42] Ross Mitchell (recording):  
 Midnight in the desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:56:57] Art Bell:  
@@ -1244,7 +1244,7 @@ Yeah.
 [02:05:28] Art Bell:  
 Stand by. We're at a break point. There's never going to be enough time in this show. I'm Art Bell, and this is amazing stuff.
 
-[02:06:38] Ross Mitchell:  
+[02:06:38] Ross Mitchell (recording):  
 Want to take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:06:49] Art Bell:  
