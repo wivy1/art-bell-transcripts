@@ -181,7 +181,7 @@ Okay, in the movie, and again, it's, you know, I'll tell you what the movie did,
 Did they get that right, or how would you describe what you saw?
 
 [00:07:14] Travis Walton:  
-What- what we saw was a very distinct, as, as a mechanical object with, you know, hard, angular edges. It didn't have the shape that they gave it in the movie.
+What- what we saw was very distinct, as, as a mechanical object with, you know, hard, angular edges. It didn't have the shape that they gave it in the movie.
 
 Now the guys described it as looking to be the color of molten metal coming out of a blast furnace, but, you know, they're talking about white hot, golden hot, you know.
 
@@ -484,7 +484,7 @@ Okay, Mike. So here you are, I guess, headed back up the hill with everybody in 
 [00:22:21] Mike Rogers:  
 A lot slower. Yeah, we, we headed back up there and very, very slowly, very cautiously. We were still in a mild state of panic. I mean, wouldn't have taken much to cause us to turn around and run, but we were headed that way, and and we did get back to the site where, where this had happened.
 
-Upon doing so, since the thing was gone and there was no trace of it, it took a little bit of time to actually make certain that we had the the right clearing. But once we had done that and were certain we had the the right place, and we're sure that we were in the right spot, we took a flashlight out of the glove box and shone it around there while we were still in the truck, not seeing anything, shone the flashlight into the clearing where Travis had fallen, and he wasn't there either.
+Upon doing so, since the thing was gone and there was no trace of it, it took a little bit of time to actually make certain that we had the the right clearing. But once we had done that and were certain we had the the right place, and were sure that we were in the right spot, we took a flashlight out of the glove box and shone it around there while we were still in the truck, not seeing anything, shone the flashlight into the clearing where Travis had fallen, and he wasn't there either.
 
 [00:23:20] Art Bell:  
 No depression in the ground, like in the cartoons? You know, a Travis Walton depression in the ground.
@@ -1672,7 +1672,7 @@ Yeah.
 The movie did a lot for it too.
 
 [01:25:05] Travis Walton:  
-And it's partly a personal thing. You know, a lot of people that I meet very often remarked that, you know, they, they're skeptical, but after meeting me, it changes them. I mean, all of the actors in in the movie, you know, said the same sorts of things.
+And it's partly a personal thing. You know, a lot of people that I meet very often remark that, you know, they, they're skeptical, but after meeting me, it changes them. I mean, all of the actors in in the movie, you know, said the same sorts of things.
 
 [01:25:21] Art Bell:  
 Well, it seems to me as though the real story, as you two have told it tonight, is to me a lot more convincing and a lot less trying to throw doubt in the mind of the audience than the movie. I mean, they threw doubt at several places with the the tabloid newspaper that never happened, all the rest of it.
