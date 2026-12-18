@@ -1151,10 +1151,10 @@ What would happen?
 Well, scientists who deal with working on these time travel solutions in general relativity, they have to deal with this paradox, and there's two answers to the grandmother paradox, and they're they both solve the grandmother paradox, but they're different answers. The conservative notion is that the time travelers don't change the past; they were always part of it. So, if there were time travelers, if someone had built a time machine in 1900, you know, so you could go back to the Titanic. If there were time travelers that went back to the Titanic in this picture, they may have warned the captain about the iceberg, but he didn't pay attention to the warning because the ship actually sank. And so, it's one four-dimensional thing, and you may have a world line or a path through space and time that your world line may loop back and visit the same event twice.
 
 [01:23:58] Art Bell:  
-You're just saying you can't change the past.
+So you're just saying you can't change the past.
 
 [01:24:01] J. Richard Gott III:  
-Can't change the past. That's the conservative view. The other view is that there's the idea of the many worlds theory of quantum mechanics, and that is that there are many worlds existing in parallel.
+You can't change the past. That's the conservative view. The other view is that there's the idea of the many-worlds theory of quantum mechanics, and that is that there are many worlds existing in parallel.
 
 [01:24:14] Art Bell:  
 Now here we go. Well, now you're going down the Professor Kaku path.
@@ -1178,7 +1178,7 @@ That's right. That's right.
 To which theory do you prefer to subscribe?
 
 [01:24:36] J. Richard Gott III:  
-Well, I would say that I tend to be on the conservative side there, and I like the idea that one has one self-consistent picture because Kip Thorne and his associates did a lot of experiments with imagining trying to produce paradoxes billiard balls going back in the past and hit each other knocking each other out of the way of wormhole and they were always able to find a self-consistent solution so that that didn't have any paradoxes in it. However, I would say that this is an unsettled question and that many of the people who are at the forefront of looking at the understanding quantum mechanics do take the many worlds theory of quantum mechanics quite seriously. So I would not come down hard.
+Well, I would say that I tend to be on the conservative side there, and I like the idea that one has one self-consistent picture because Kip Thorne and his associates did a lot of experiments with imagining, trying to produce paradoxes, billiard balls going back in the past and hitting each other, knocking each other out of the way of wormholes. And they were always able to find a self-consistent solution so that that didn't have any paradoxes in it. However, I would say that this is an unsettled question and that many of the people who are at the forefront of looking at the understanding quantum mechanics do take the many worlds theory of quantum mechanics quite seriously. So I would not come down hard.
 
 [01:25:31] Art Bell:  
 It is a growing theory in acceptance, isn't it?
