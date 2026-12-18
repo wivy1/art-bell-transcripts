@@ -550,7 +550,7 @@ Yeah, yeah. I can comment on that. William Sullivan's book was looking at the an
 [01:03:21] Art Bell:  
 Yes, yes. I've interviewed recently Hopi elders. All right. When we come back, we'll take up this sugar-coating accusation because I think in some cases it has some merit. We talk of birth and spiritual growth and all the rest of it, but what comes before may not be so spiffy. We'll be right back.
 
-[01:03:45] Ross Mitchell:  
+[01:03:45] Ross Mitchell (recording):  
 To talk with Art Bell on Dreamland from the Kingdom of Nye.
 
 [01:03:51] Art Bell:  
