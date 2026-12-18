@@ -4,7 +4,7 @@
 **Guest:** Albert Taylor  
 **Topics:** Out-of-Body Experiences, Paranormal Investigation Robots  
 
-[00:01:30] Ross Mitchell:  
+[00:01:30] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the great American Southwest, exclusively on SiriusXM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:47] Art Bell:  
@@ -19,7 +19,7 @@ You know, half asleep, and I so I turned over, and between my wife and myself, t
 [00:07:00] Art Bell:  
 But here she is, next to me in the little space between my pillow and my wife's, with her head up. In other words, she's sleeping on her back. And I swear to God, folks, this is the truth. Every word of it. She's got the covers going around her little neck, and her head is facing up, as in sleeping on her back. How she got under there, managed to cover herself up, and then stick her head out so she was imitating us. I don't know, but there she was, and she was there all night long. I guess I woke up at six, and she was kind of snoring and dreaming. I think it was a dream. You know, cats have dreams, and sometimes they're moving around or making a little noise. And I guess she had a dream, but it was hilarious. If I could have had a picture of it, it would have been the billion dollar picture of the year. So I can only describe it to you, but it was hilarious, absolutely hilarious, to turn over and see a cat on its back, covered up to its neck, and snoring somewhat peacefully. I swear to you, it's true. Anyway, all right. Now on to the real reason for you to go to `artbell.com`. We have had so many emails, so many communications from people saying, "Art, what about Dark Matter stuff? You know, T-shirts, coffee cups. Dark matter is a you know pretty cool thing to have printed on whatever." And we've been getting those now since the show began. So okay, we've got them. Now we now have a store on the website. It's called Art's Parts. Not a bad name, Art's Parts, and in Art's Parts you can choose from T-shirts, coffee mugs, hats-you know that kind of stuff-and it's the only official, you know. That we live in the day and age of piracy. I mean, big piracy. You know, I have no illusions about it. Television shows are pirated, movies are pirated, my program is pirated, everything's pirated. It's just the age we live in, and so you know, there's out there's people out there pirating my image and the name of the show and selling stuff. Well, let me tell you, it's not the real stuff. Now, how will you know that what you get is the real thing? Well, I have signed it. That's how you'll know. If you see a supposed Art's Parts item, and it doesn't have my signature on it, that means it's bootleg stuff. It also means that if they've copied my signature, they're going to have legal cement shoes shortly. So there you have it. If you want to go to `artbell.com`, those of you who have been asking about it, we have quite an assortment of cool stuff coming up. In it, wait, I'm not done. am I? Government still closed. NASA's testing cell phone tracking. Oh, wonderful. NSA rather is testing cell phone tracking, probably with the help of NASA. Here's somebody, a subscriber from the United Kingdom, says, "Art, it was a little tricky to become one here in the UK, but I did it as you said. I need a U.S. address and U.S. credit card. So, congratulations and hi over there." Let's see. Oh yes. This is somebody who writes about Whitley's statement of, "If you die." You know, I'm going to be asking our guests tonight about this. This goes way back to John Lear days, who quoted he said, Whitley Strieber, and that is if you die. The traditional thing is you go to the light, right? There's a bright, shiny light. Your relatives are supposed to be there, along with friends who passed away, and probably Tom Clancy to say welcome. So you go to the light, but no, no, I've been told otherwise by some wise people. John Lear and Whitley confirmed it last night. Don't go to the light, they say. Go to the darkness. The light is a trick. Nothing has ever bugged me after I heard it more than that. I still think if I were to pass on right now, I saw the light and I saw the darkness. I'd be going to the light, but according to some knowledgeable people, I would be tricked and I'd walk right into, I suppose, the flames or whatever was waiting. So doesn't that bug you to hear that? People saying it's a trick. Don't go to the light. Go to the darkness. See now, I've put it on you. You'll always think about it now. Military magazine highlights Iranian Air Force encounters with UFOs. Combat Aircraft Monthly makes a startling claim: F-14s from the Islamic Republic of the Iran Air Force have been chasing something for 20 years. Now, when I first read this, I thought, " Sure, drones, ours." But no, the mysterious unidentified craft displayed astonishing flight characteristics, including, for example, the ability to fly outside the atmosphere. Ta-da! Attain a maximum cruise speed of Mach 10 and a minimum speed of zero, with the ability to hover over any target they want. Now, if we have drones like that, maybe we do. I mean, who knows? Maybe we do. All right. Well, I'm going to halt it all there. Art's Parts up at `artbell.com`. Take a look. Pick out what you like. Los Angeles Times best-selling author, paranormal researcher, and former engineer scientist. Get this on the International Space Station. Dr. Albert Taylor has been involved in numerous top-secret programs. One of which is the F-117A Stealth Fighter. He was also the design team on the design team of the former President Reagan's Strategic Defense Initiative (SDI) or Star Wars. Boy, we could ask him lots of questions, huh? Taylor is currently an internationally known lecturer, speaker, and paranormal researcher, robot design builder, and programmer. He's an active supporter of the International Association of Near Death Studies, so we'll ask him about this going to the darkness thing and the Monroe, the well-respected Monroe Institute. So, there you have it, ladies and gentlemen. It's going to be a very interesting night. What I suggest is that you stay right where you are and prepare yourself for, dare I say it, quite a ride. Yes, we're gonna blow it all sky high. This is Dark Matter. I'm Art Bell, and we're gonna rage through the nighttime. Stay right where you are.
 
-[00:17:06] Ross Mitchell:  
+[00:17:06] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:17:20] Art Bell:  
@@ -139,7 +139,7 @@ Well, that's another part of what has been happening to me all my life. Is I rem
 [00:41:09] Art Bell:  
 So, right, but that's a big big difference. Hold tight, we're going to do a break here, and we'll be right back. No matter where you live, don't care where you are. Eventually, there's going to be a power failure. It's going to go off. Now, listening to satellite radio is great stuff, but it does depend on a lot of equipment operating correctly, including maybe a computer or whatever to keep it all running. And that's where regular AM/FM radio comes in. C. Crane's CC Solar Observer Emergency Radio will give you everything you need: the news, the information, what's going on with the power failure. I mean, that's the first thing you do when the power goes out. You run, especially at night. You run for something that'll tell you why. Well, this radio comes with AM, FM, and NOAA band weather. It is powered. Get this, folks, with an easy-to-use crank handle. In other words, you can crank it, and it'll come on and run and run and run. Or you can take it out in the sun. It's got a flip-up solar panel. No need to have batteries at all, although it will take them. It's got outstanding reception. It's got great audio. It comes with a built-in flashlight. That's the other thing you definitely want when power goes out, right? Flashlight and information. This gives you both. It has the ability to charge a cell phone. Can you imagine that? It'll charge a cell phone. I just saw World War Z, and boy, they could have used that. Weighs about one pound. Comes with a nice handle for easy carrying. The CC Solar Observer is the one electronic device that's going to give you what you need when it goes, and I mean the power, and it will. To order the CC Solar Observer for only $49.95, not $59.95, but $49.95. Give C. Crane a call right now. Their number is 1-800-522-8863. That's 800-522-8863. You want to ask the Solar Observer. I wonder if one day Bob Crane is going to create a crank radio that gets XM. Think of it, a crank radio that receives satellite broadcast. Think about it, Bob. But in the meantime, if the power goes, this is what you want.
 
-[00:45:04] Ross Mitchell:  
+[00:45:04] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:45:16] Art Bell:  
@@ -322,7 +322,7 @@ And it has everything that an investigator would walk around with. It has that, 
 [01:08:56] Art Bell:  
 Yep, that is so cool. Hold on, doctor. We've got to take a break here. That is so cool. Listen, I have received a lot of comments now. Finally, about the C. Crane FM transmitter, I've been telling you about it, and finally, I'm beginning to see people going, "Wow, I bought one of these, and it's really cool. It really works." The FM transmitter is good for well, it's a transmitter first of all. So, you know, if you wanted to have your own little show, I guess you could do that. But beyond that, you hook things up to it. You know, MP3 player, for example, internet radio, XM Sirius radio, whatever you want. A lot of people don't want to be stuck in one place? For example, this is a long-form talk radio show, right? And you're interested in the material, but you have to sit near the computer. Wrong. You get the C. Crane FM transmitter. Just hook it up to the computer's audio output. You know, plug a little plug in, and then you can go around your house, and you can listen to it on any radio, including one that you'd carry around with you, portable. Now it's too cool not to get. Now I want to remind everybody that you should not hook up a 36-inch wire to it to increase the coverage, you're not supposed to do that. It operates from 88.3 to 107 megahertz. In other words, the whole FM band. You can put it wherever you want. It's got a little LCD readout on it. I mean, this thing is absolutely trick. It's small enough; it'll fit into the palm of your hand, but it'll broadcast your whole house. It's got an adjustable input lever for near broadcast quality audio stereo. In fact, it's rated up to 45 feet line of sight. But you know, if you have that extra wire on there, and if you do a little research on the internet about it, well, trust me, to order the FM transmitter for just-it's the FM Transmitter 2, by the way-for just $49.95, call the C. Crane Company right now. Get started. The number is 800-522-8863. And then you can give me a review. In fact, you're welcome to call up and give me a review here on the air. That's 800-522-8863. The FM transmitter by C. Crane-you're going to love it. And I love what I'm hearing: autonomous robots made from you know stuff at home, old VCRs. Who knows? You could make an army of robots. There's so many old VCRs out there, right? I'm Art Bell and this is Dark Matter.
 
-[01:13:57] Ross Mitchell:  
+[01:13:57] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:14:14] Art Bell:  
@@ -622,7 +622,7 @@ Right, the one that the Condor that I'm holding, it has an auto gyro inside of i
 [01:57:04] Art Bell:  
 No, I can clearly see that. All right, hold tight, Doctor Taylor. Doctor Albert Taylor is my guest from NASA to defense work, the space station, to soul traveling, and now helicopters and robots.
 
-[01:58:29] Ross Mitchell:  
+[01:58:29] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:59:12] Art Bell:  
@@ -865,7 +865,7 @@ And the thing about he said he you're having trouble processing it. One of the t
 [02:26:17] Art Bell:  
 All right, we're going to take a break here. I think it would change your life so profoundly to have such an experience, and your life from that moment on. Once you had seen the other side, once you really knew that the other side was real, there would be such a profound change in the way you would live your life, the way you'd look at your own mortality, the way you'd look at the world. All of it would change. This is Dark Matter. I'm Art Bell.
 
-[02:28:30] Ross Mitchell:  
+[02:28:30] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:28:50] Art Bell:  
@@ -1096,7 +1096,7 @@ The death throes of my robotic experience.
 [02:50:54] Art Bell:  
 Yeah. All right, hold tight, Doctor. We're going to take a break here. Just a couple of breaks an hour. Actually, if you break it down, Dark Matter serves up in a four-hour program about three and a half hours of program. The math is pretty good for it, really is. Dark Matter, exclusively on Sirius XM.
 
-[02:52:51] Ross Mitchell:  
+[02:52:51] Ross Mitchell (recording):  
 You're listening to Dark Matter with Art Bell. For you to really matter, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:53:02] Art Bell:  
@@ -1411,7 +1411,7 @@ I'm sure, with your lifestyle, you would have that.
 [03:17:56] Art Bell:  
 Probably would. Hold on, Doctor Taylor. We're at a break point here. Every now and then we do have them. You're listening to Dark Matter in the night time, and I'm Art Bell.
 
-[03:19:29] Ross Mitchell:  
+[03:19:29] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:19:56] Art Bell:  
