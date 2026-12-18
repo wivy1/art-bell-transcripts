@@ -23,7 +23,7 @@ So it's the afternoon of Thursday at about what time?
 Oh, it's about looks 5 after 3 p.m.
 
 [00:01:38] Art Bell:  
-Late afternoon. Well, Bob. Yeah. Okay, we've got a little bit of a delay here, so we're going to have to kind of work with that. It's really really good to hear your voice and hear that you are safe. What is going on in Taiwan?
+Late afternoon. Well, Bob. Yeah. Okay, we've got a little bit of a delay here, so we're going to have to kind of work with that. It's really really good to hear your voice and to hear that you are safe. What is going on in Taiwan?
 
 [00:01:51] Bob Crane:  
 Well, right now, I think there's a general sense of relief. China has really their move at the military actions really backfired on them. The President Lee, who got elected, was they had four candidates and he took a 54% margin, which is could be that's only could be considered a landslide victory, and a mandate that China is going to have to back down on their tactics and treat Taiwan a little bit different. So it's, I think everybody here is quite happy about that. It's a very complex situation, which is not over and will be fodder for the news for a long time to come.
@@ -53,7 +53,7 @@ All right, are you managing to party in between factory tours?
 Well, we've been partying. It's quite interesting to talk to the owner, Sonny, and Kevin followed us over here from Sangean America, too. So they've been treating us to some wonderful. We went to a wonderful temple today. That was literally hand carved. The whole piece was and Mongolian barbecues, some really different things. We haven't had snake yet. They promised me we'll have snake.
 
 [00:04:54] Art Bell:  
-Snake. Oh well, after Bangkok, I wouldn't be surprised, but you would eat a snake. We never did. We never did quite figure out what you ate in Bangkok.
+Snake. Oh well, after Bangkok, I wouldn't be surprised that you would eat a snake. We never did. We never did quite figure out what you ate in Bangkok.
 
 [00:05:03] Bob Crane:  
 Well, I think I did, but I don't want to talk about it.
@@ -1553,7 +1553,7 @@ Oh, I don't know. It's been raining for three days here, so we haven't seen any 
 Well, that ought to be something to see.
 
 [02:08:14] Caller 14:  
-Yeah, and those guys up in Montana ought to get out and look at the night skies and calm down. Rest of the country ought to do it too.
+Yeah, and those guys up in Montana ought to get out and look at the night skies and calm down. The rest of the country ought to do it too.
 
 [02:08:22] Art Bell:  
 Well, they've got big skies out there. They've got good clear skies, but boy, there's nothing calm about what's going on.
@@ -1613,7 +1613,7 @@ You have a good night.
 Take care, Oklahoma, center of the country, kind of like Peoria. Maybe I'd invite Peoria. If it makes sense in Peoria, or plays, excuse me, that's playing that you do in Peoria, right? Then it ought to play just about anywhere. Anyhow, that's what we're talking about. There are other stories I'm following, and I'll try and update those for you after the news.
 
 [02:11:54] Art Bell:  
-You're listening to the largest live overnight talk radio program in America and actually, in the world, that's the truth. And I'm glad to be here. My name's Art Bell. It's been a little bit like a war zone this morning, but interesting. West of the Rockies, you're on the air. Hi. I guess not. Wildcard line, you're on the air. Hello.
+You're listening to the largest live overnight talk radio program in America and beyond. Actually, in the world, that's the truth. And I'm glad to be here. My name's Art Bell. It's been a little bit like a war zone this morning, but interesting. West of the Rockies, you're on the air. Hi. I guess not. Wildcard line, you're on the air. Hello.
 
 [02:12:19] Caller 15:  
 Yes, calling from Anchorage.
@@ -2414,7 +2414,7 @@ Hi, Art. I want to congratulate you on a very well-written book, and also I want
 No, but I've had a couple of calls about it, and I hear it was very interesting. And there was one point where a lady astronaut looked over and said something like, "Oh my God," or something.
 
 [02:52:54] Caller 24:  
-Yeah, it was the Russian astronaut, yeah, or cosmonaut or whatever. Right. And everything goes blank. It's right up Richard Hoagland's alley.
+Yeah, it was the Russian astronaut, yeah, or a cosmonaut or whatever. Right. And everything goes blank. It's right up Richard Hoagland's alley.
 
 [02:53:02] Art Bell:  
 Yeah, I know. I had several calls about that before the program. I missed the movie. I'm sorry, I did. Maybe somebody will send it to me.
