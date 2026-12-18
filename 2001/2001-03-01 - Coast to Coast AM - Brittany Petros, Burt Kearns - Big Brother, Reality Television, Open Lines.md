@@ -876,7 +876,7 @@ One thing that Big Brother did show is that reality is often boring. It's not a 
 Well, as you considered possibly producing that TV show, what were your thoughts about how you would have produced it? Would it have been different than what we saw on TV?
 
 [00:54:12] Burt Kearns:  
-Were I producing Big Brother, first of all, I would have begged them not to put it on every night. I think would also depend on which characters you're following every day. They tried to split it up a lot, as far as you know who they were following and what kind of action was going on. Right. The worst thing about the show, and not that it was a bad show, was that the TV audience was allowed to vote every week. So I found that the most compelling characters were getting thrown off the show.
+Were I producing Big Brother, first of all, I would have begged them not to put it on every night. I think it would also depend on which characters you're following every day. They tried to split it up a lot, as far as you know who they were following and what kind of action was going on. Right. The worst thing about the show, and not that it was a bad show, was that the TV audience was allowed to vote every week. So I found that the most compelling characters were getting thrown off the show.
 
 [00:54:41] Art Bell:  
 That's right.
