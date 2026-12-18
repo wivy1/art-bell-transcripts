@@ -771,7 +771,7 @@ What was in people's water? Oh, great.
 And it was insulting, and the kids didn't want to talk about it. They all were in school at the time, and no one wanted to talk about it. You know, they were embarrassed because they're like, "Well, do we tell anyone we saw it?" You know, because all of a sudden it became kind of a joke. But I did not. It wasn't even majorly covered. I mean, I never saw it nationally covered till months later, from what I remember.
 
 [01:01:38] Art Bell:  
-Well, actually, you're exactly right. Months later, that's the odd. That's one of the oddest part of this whole story. But I'm telling you, my I get these computer messages. My computer went nuts. Email went nuts. Telephones went nuts. And I'm sure for Peter, things went nuts up there, right, Peter?
+Well, actually, you're exactly right. Months later, that's the odd. That's one of the oddest parts of this whole story. But I'm telling you, my I get these computer messages. My computer went nuts. Email went nuts. Telephones went nuts. And I'm sure for Peter, things went nuts up there, right, Peter?
 
 [01:01:56] Peter Davenport:  
 It was like mayhem, Art.
@@ -1882,7 +1882,7 @@ Hi, Art. Hi, Peter.
 Good evening.
 
 [02:41:41] Caller 8:  
-In regards, well, I'm still thinking about it. To the very first caller you had tonight, it was asking about how does you know religion and ufology go together. The History Channel just ran it this week. This past week, they've got three hours of stuff relating UFOs and probably visitors from other worlds or other dimensions, and it relates it all to the Bible. The Bible is one of the best UFO documentaries that there ever was. If you look into, to especially the Book of Ezekiel.
+In regards, well, I'm still thinking about it. To the very first caller you had tonight that was asking about how does you know religion and ufology go together. The History Channel just ran it this week. This past week, they've got three hours of stuff relating UFOs and probably visitors from other worlds or other dimensions, and it relates it all to the Bible. The Bible is one of the best UFO documentaries that there ever was. If you look into, to especially the Book of Ezekiel.
 
 [02:42:14] Peter Davenport:  
 Yeah.
