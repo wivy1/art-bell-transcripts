@@ -88,7 +88,7 @@ And then you begin to realize that you are not alone. I mean, you can really and
 Oh,
 
 [00:28:50] Caller 1 (Brian):  
-Exactly. And so at this point, I began talking, and very quietly and apologetically, saying, "Look, I just wanted to understand. It was not frivolous. I, if you were here and you saw me, you understood. I started at one level of cells and went to the other, and I just, I wanted to know. And I still don't understand. But please understand. You know what I'm saying here. That there was nothing disrespectful about this," and just a lot.
+Exactly. And so at this point, I began talking, and very quietly and apologetically, saying, "Look, I just wanted to understand. It was not frivolous. I, if you were here and you saw me, you understood. I started at one level of cells and went to the other, and I just, I wanted to know. And I still don't understand. But please understand. You know what I'm saying here. That there was nothing disrespectful about this," and just a lot of people.
 
 [00:29:18] Art Bell:  
 Any tour guide worth their salt is going to stop somewhere along the line and count. Hopefully, yours did.
