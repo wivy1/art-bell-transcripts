@@ -460,7 +460,7 @@ I could sense every day. I can sense this flower unfolding, and I it was really 
 [00:37:42] Art Bell:  
 Okay, okay, I think I'm with you. Stand by, Dan. You've got a good long break. Yeah, I think I'm with him. All right. So far, so good. I can understand, can't you, how they would train a mind, and that's exactly what they were doing. Obviously, was training a mind to learn to communicate intuitively in a way that he had never done before. All right, that makes sense. Would our government want a way continue to communicate, even if electromagnetic communications had failed because of some sort of pulse? The answer to that is a firm yes. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:39:59] Ross Mitchell:  
+[00:39:59] Ross Mitchell (recording):  
 727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:40:07] Art Bell:  
@@ -682,8 +682,8 @@ Twelve, a little over twelve, twelve and a half years.
 [01:00:13] Art Bell:  
 Twelve and a half years. All right, hold on, Dan. Dan Sherman is my guest. He was a facilitator, a communicator, an intuitive receiver. For who? This is Coast to Coast AM.
 
-[01:00:44] Ross Mitchell:  
-Fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
+[01:00:44] Ross Mitchell (recording):  
+To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [01:01:24] Art Bell:  
 You know, I test radios as a hobby. I should enter the weird people contest for Strange Universe or something, huh? I really do that. It is a great hobby of mine and has been for years. So it makes it very very easy for me to tell you precisely what I know to be true about the Sangean ATS-909. It is simply the best radio you can buy for the money. That's right. All right. Twelve and a half years is a very odd time to get out of the military. I was in the Air Force and I faced a decision as everybody does at the four year mark. Do you stay in or do you get out? And I made the decision to get out went back overseas again as a civilian. Dan, on the other hand, was in for twelve and one half years. Now, normally, somebody with that much time invested is going to stay in for twenty, try and get their twenty years. But you did not do that. You got out after twelve and a half. How come?
@@ -874,7 +874,7 @@ I wasn't familiar with that, but yeah, there's so many scenarios that people hav
 [01:19:51] Art Bell:  
 All right, Dan, hold it right there. When we come back, we're going to take calls. I'm Art Bell. This is Coast to Coast AM.
 
-[01:20:08] Ross Mitchell:  
+[01:20:08] Ross Mitchell (recording):  
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:20:33] Art Bell:  
@@ -1114,7 +1114,7 @@ Now, see the thing is, well, first off, Project Preserve Destiny is a relatively
 [01:38:50] Art Bell:  
 Well, that makes sense with regard to your age and when you went into the military. On, Dan. We'll pick up on this when we come back. Dan Sherman is my guest. And there's a couple ways of looking at this story. One is that it's absolutely true, and he's just telling it the way it was, and that's why we don't have all the details. And the other is that he's weaving a great tale. If he is, it's a good one. This is Coast to Coast AM.
 
-[01:41:51] Ross Mitchell:  
+[01:41:51] Ross Mitchell (recording):  
 From east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:42:25] Art Bell:  
@@ -1381,7 +1381,7 @@ No, no, no. Asked obviously, but they just said that it wasn't important for me 
 [02:01:50] Art Bell:  
 All right, hold on, Dan. This is just so very interesting. And as Dan relaxes, we're learning more and more. Took pills. Here, son, take these. Well, what are they? Don't worry about it. Just take them. That would be the military. All right, Coast to Coast AM is what this is. I'm Art Bell, and we'll be right
 
-[02:02:15] Ross Mitchell:  
+[02:02:15] Ross Mitchell (recording):  
 Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [02:02:51] Art Bell:  
@@ -1540,8 +1540,8 @@ Well, I tried that during the time that I was taking that. So.
 [02:23:00] Art Bell:  
 Oh, oh, oh. Okay, I'm glad you told us that. All right. Well, this gets more interesting as we go. Dan Sherman is my guest. His book is Above Black, and we'll tell you how to get that again shortly. This is Coast to
 
-[02:23:52] Ross Mitchell:  
-Of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now here again is Art Bell.
+[02:23:52] Ross Mitchell (recording):  
+To talk with Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now here again is Art Bell.
 
 [02:24:07] Art Bell:  
 Here I am. Good morning. Very very very interesting interview. Dan Sherman is my guest. He participated in a program that caused him to eventually write a book called Above Black, and we're going to ask about that book again here in a moment. It was called Project Preserve Destiny, and it involved his mother being abducted in or about 1961, and then his use as a conduit-that's my word-in the military for communications, and he has not yet been duplicate that, nor does he have the big picture. But he does have a lot of details about what he actually did.
@@ -1861,7 +1861,7 @@ Sure.
 [02:41:27] Art Bell:  
 All right, then consider it done. Stay right there. Dan Sherman is my guest, and it's really funny. I have come full circle with respect to how I feel about what Dan has said. I really have come full circle. At the beginning, I had high doubt, and as we've gone along in the interview, I've come to have more and more confidence that what I'm hearing is the truth. It never-it never ceases to surprise even me, what I do in talk radio, and it just-it never ceases to surprise me. I rarely do requests, but here it is. This is my wife's favorite song. She says it describes her. A lot of you out there want to hear it, I guess. So here it is. Listen carefully. Does it describe you, my dear?
 
-[02:43:10] Ross Mitchell:  
+[02:43:10] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art this morning.
 
 [02:43:49] Art Bell:  
