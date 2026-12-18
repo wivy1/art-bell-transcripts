@@ -971,7 +971,7 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 Gordon-Michael Scallion is my guest, one of our nation's most respected intuitives. Many, many people follow what he says, and for a very good reason. I think I've always said, and I'll say again, from my point of view, this man is the real McCoy. We'll get right back to you. Once again, from New Hampshire, here is Gordon-Michael Scallion. Gordon, after a vision of the sort you just had, people will want to know several things immediately. So I'll ask for them. One is they're going to want to know, "What does this mean for me?" That's just the way people are. We've already covered the fact that the crustal plates would be moving, resulting in, at the very least, perhaps up to 300-mile-per-hour winds for a sustained period of time. Obviously, a lot of people are not going to make it through to the other side of that change. In the old days, we used to do estimates, I think, of the percent dead in nuclear war. Military did that all the time. They played those kind of games. If you were to apply that same sort of logic to the kind of catastrophic event you're talking about, what kind of figures do you think we'd get?
 
 [01:46:40] Gordon-Michael Scallion:  
-I really don't know. I know one thing, and maybe this is an indirect answer. Somebody can figure it out. In the past, when we look at ancient civilizations, such as the recent discovery in Alexandria, where they found that the whole city very abruptly went underwater,
+I really don't know. I know one thing, and maybe this is an indirect answer. Somebody can figure it out. In the past, when we look at ancient civilizations, such as the recent discovery in Alexandria, where they found that the whole city very abruptly went underwater...
 
 [01:47:04] Art Bell:  
 Right?
@@ -983,7 +983,7 @@ And it was because back then most of the civilization was on coastal areas. And 
 In coastal areas.
 
 [01:47:19] Gordon-Michael Scallion:  
-We're in coastal areas, so that anytime we have anything from a hurricane to an offshore quake to anything going on that would change anything weather-wise or tectonic-wise, the coasts are going to be the hardest hit.
+We're in coastal areas. So that anytime we have anything from a hurricane to an offshore quake to anything going on that would change anything, weather-wise or tectonic-wise, the coasts are going to be the hardest hit.
 
 [01:47:37] Art Bell:  
 Right.
@@ -995,19 +995,19 @@ So they're the most vulnerable. I don't know the percentage, but if somebody tol
 That's right. And Antarctica as well.
 
 [01:48:06] Gordon-Michael Scallion:  
-Yeah, and- but if we were watching the water levels coming up, I mean, the first thing we would do as our current civilization is we would try to stop it. You know, we would try to build dams or if we had the time, we would try to do those things. If something happens very quickly, we won't have the time.
+Yeah, and... but if we were watching the water levels coming up, I mean, the first thing we would do as our current civilization is we would try to stop it. You know, we would try to build dams, or... if we had the time, we would try to do those things. If something happens very quickly, we won't have the time.
 
 [01:48:23] Art Bell:  
 Right.
 
 [01:48:24] Gordon-Michael Scallion:  
-So coastal areas are always at risk. We've seen it in the past decade of the damage from hurricanes, weather-related stuff on coastal areas has been unprecedented. So we're gonna, you know, people who are in the coastal areas are at the highest risk. And if something happened abruptly and you move large bodies of water, then you can't displace that kind of water in the planet without affecting everything on the planet, obviously. So you know that might be an indirect answer. I don't know what the population figures are on the coast, but I would say they are at the greatest risk, and very rapidly. You know, we're talking here. You know, within hours.
+So coastal areas are always at risk. We've seen it in the past decade, of the damage from hurricanes, weather-related stuff on coastal areas. It's been unprecedented. So we're gonna... you know, people who are in the coastal areas are at the highest risk. And if something happened abruptly and you move large bodies of water, then you can't displace that kind of water in the planet without affecting everything on the planet, obviously. So you know that might be an indirect answer. I don't know what the population figures are on the coast, but I would say they are at the greatest risk, and very rapidly. You know, we're talking here. You know, within hours.
 
 [01:49:08] Art Bell:  
 Profound. I mean, profound risk. If it occurred within hours, as you have suggested it might, it would be profound indeed. I can't imagine many people living through that on the coast at all.
 
 [01:49:20] Gordon-Michael Scallion:  
-It's, you know, the civilization. You know, one of the things that- there's a lot of books out now and articles about the end of the world. We saw a lot of it just before the millennium, where, you know, some prophecy was going to predict the end of civilization. I don't see the end of civilization at all. You know, I see us continuing on and continuing on, and in fact, an emerging at an incredible new civilization. But there will be loss, and the loss will probably be great, as will the species on the planet be great. The loss of complete gene pools of species, both animal and flora, will just go away.
+It's, you know, the civilization. You know, one of the things that- there's a lot of books out now and articles about the end of the world. We saw a lot of it just before the millennium, where, you know, some prophecy was going to predict the end of civilization. I don't see the end of civilization at all. You know, I see us continuing on and continuing on, and in fact, and emerging as an incredible new civilization. But there will be loss, and the loss will probably be great, as will the species on the planet be great. The loss of complete gene pools of species, both animal and flora, will just go away.
 
 [01:50:09] Art Bell:  
 But you do see the human race coming out the other side.
