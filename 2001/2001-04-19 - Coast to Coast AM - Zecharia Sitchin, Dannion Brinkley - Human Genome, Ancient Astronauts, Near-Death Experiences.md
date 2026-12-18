@@ -563,7 +563,7 @@ All right. So anyway, growing up, you grew up in South Carolina.
 Yep.
 
 [00:46:50] Art Bell:  
-And they, by the way, folks, they did a movie. If you can ever get hold of the movie they did on Dan, you really got to watch it. Who played you?
+And they- by the way, folks, they did a movie. If you could ever get hold of the movie they did on Dan, you've really got to watch it. Who played you?
 
 [00:47:00] Dannion Brinkley:  
 Eric Roberts.
