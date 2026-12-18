@@ -131,10 +131,10 @@ That's right. But also during this time, on the 26th of August, Swirled News com
 September 6th.
 
 [00:09:43] Marshall Masters:  
-26th of August,
+26th of August, excuse me.
 
 [00:09:46] Art Bell:  
-Of August. Okay, I thought it was something's pointing to September 6th, though, right?
+Oh, 26th of August. Okay, I thought it was something's pointing to September 6th, though, right?
 
 [00:09:49] Marshall Masters:  
 Right. Now, this is a formation that appeared back in 1995, the Titchborne formation, and it has it has basically just a chart of our inner solar system, and when you align it, it comes up perfectly with Mars basically being the time measure on the outer ring, and you know we sat down and we checked it out ourselves. We vetted his work, and he's on you know he's on the money with the times, and what he's showing on the 6th of September is that there is going to be an object that will be between the orbits of Venus and Earth. It'll be on the other side of the sun, and that's what's showing in the formation. Now, what happened on the 28th of August was that we noticed an unidentified winged object in the SOHO LASCO C3 image. Now, the fact that it's winged is important with SOHO because that means it's too bright to be a star, something in the background. So it's going to be a large object.
@@ -746,7 +746,7 @@ They tell me? That's
 Right.
 
 [00:58:40] Caller 4:  
-Well, I had to make it down to the way, way far away, about four miles towards Pacifica, Daly City, to get far away from people. So I'm walking, exhausted. I took a nap. Right as there were three crafts, you know, following me, and I knew I was going to make contact. So you know, I just wait. Right, and
+Well, I had to make it down to the beach, way, way far away, about four miles towards Pacifica, Daly City, to get far away from people. So I'm walking, exhausted. I took a nap. Right as there were three crafts, you know, following me, and I knew I was going to make contact. So you know, I just wait. Right, and
 
 [00:59:06] Art Bell:  
 In the interest of time, try and answer my question. What did they tell you?
@@ -1147,13 +1147,13 @@ Listening to you on 550 KCRS.
 Right.
 
 [01:20:11] Caller 11 (Jeff):  
-Okay. Had a quick comment for you and two questions.
+Okay. I had a quick comment for you and then two questions.
 
 [01:20:14] Art Bell:  
 Mm-hmm.
 
 [01:20:15] Caller 11 (Jeff):  
-Is just wanted to thank you. It's great to hear your voice again.
+First comment is, I just wanted to thank you. It's great to hear your voice again.
 
 [01:20:18] Art Bell:  
 Thank you.
@@ -1240,7 +1240,7 @@ Gonna have to be real fast.
 Yes. Okay. The thing is that I'll cut it short. I was at the edge of this cliff. There was nothing but sand, and it was late, late at night. It was nothing but stars out, and I could see a bunch of lights coming over the top of the sky. It looked like falling stars, but when I started noticing, it just got completely filled up with nothing but UFOs. And at the middle of all the UFOs, I could see a counter, like you would see a speedometer, and the numbers were just going and going and going and going and going, and then finally they stopped, and they stopped for about five seconds, and I saw two thousand and three, and then the numbers stopped there, and when they stopped there, then they continued to go again, and they didn't stop again.
 
 [01:24:03] Art Bell:  
-Well, maybe, maybe, maybe, sir, I gotta go. But that that may have been a prophetic dream. You imagine looking out and seeing as far as the eye can see, nothing but millions of UFOs, the entire Earth being invaded. The entire Earth. That many of them. Wouldn't be time to do anything, would there? We'll be right back.
+Well, maybe, maybe, maybe, sir, I gotta go. But that that may have been a prophetic dream. Can you imagine looking out and seeing as far as the eye can see, nothing but millions of UFOs, the entire Earth being invaded. The entire Earth. That many of them. Wouldn't be time to do anything, would there? We'll be right back.
 
 [01:26:14] Ross Mitchell (recording):  
 From coast to coast and worldwide on the internet. This is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
@@ -2472,7 +2472,7 @@ Of all who are here?
 [02:27:08] Caller 29 (Tony):  
 I always remember that part. That always stuck in my head. Where one would be left behind in the field.
 
-He would be in the field. One would be left behind. The other would be taken.
+Two would be in the field. One would be left behind. The other would be taken.
 
 [02:27:16] Art Bell:  
 What would you think if you woke up one day and all your friends, who were really the best people you ever knew, were gone?
@@ -2502,7 +2502,7 @@ I'd sure like to encourage people to
 Turn your radio off.
 
 [02:30:31] Caller 30 (Ryan):  
-Look into this historical artwork thing. You've had to get.
+Look into this historical artwork thing. You've had a guest.
 
 [02:30:35] Art Bell:  
 Wait a minute. Slow up. Hold it. Hold it. Hold it. Slow up. Turn your radio off.
