@@ -2836,7 +2836,7 @@ Sure.
 [02:35:08] Art Bell:  
 All right then, stay right there. Austin, Texas. Once again, boy, we're lighting up Austin. Good morning, everybody. This is CBC.
 
-[02:35:14] Unknown Speaker 3:  
+[02:35:14] Unknown Speaker 3 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:36:48] Ross Mitchell (recording):  
