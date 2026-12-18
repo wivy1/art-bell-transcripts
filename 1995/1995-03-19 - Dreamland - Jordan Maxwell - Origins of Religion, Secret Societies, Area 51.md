@@ -255,7 +255,7 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 It certainly is. Dreamland, Dreamland, underway for a Sunday evening. I'm Art Bell. That's a busy night. All right, to Jordan Maxwell. Jordan, are you there?
 
 [00:24:27] Jordan Maxwell:  
-Yes, sir.
+Yes, I am.
 
 [00:24:28] Art Bell:  
 All right. Linda Moulton Howe mentioned in her piece the rising sun.
@@ -1034,7 +1034,7 @@ That's 818 area, 769-1071.
 Oh, you'll get some calls.
 
 [01:23:32] Jordan Maxwell:  
-So I wish, I wish- hope so. I have videos. I have videos which I have done presentations, which I have. I have slide presentations documenting everything I've been saying. I have audio tapes and material. So if you're interested in any of this kind of research, I'll make it all available to you. Give me a, a call or write me at the P.O. Box 7442, Burbank, California, 91510.
+So I wish, I wish- hope so. I have videos. I have videos which I have done presentations, which I have. I have slide presentations documenting everything I've been saying. I have audio tapes and materials. So if you're interested in any of this kind of research, I'll make it all available to you. Give me a, a call or write me at the P.O. Box 7442, Burbank, California, 91510.
 
 [01:23:58] Art Bell:  
 All right. Very good. Back to the lines. First time caller line. You're on the air with Jordan Maxwell.
