@@ -701,7 +701,7 @@ A.D., in the Roman period. It was a Greek ship, a merchant ship, and it had trad
 At 64 A.D.?
 
 [01:13:24] Richard L. Thompson:  
-Right now, technologically, that was certainly as advanced, if not more advanced, than a good clock, a good mechanical clock.
+Right. Now, technologically, that was certainly as advanced, if not more advanced, than a good clock, a good mechanical clock.
 
 [01:13:33] Art Bell:  
 Indeed,
