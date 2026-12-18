@@ -770,7 +770,13 @@ All right, let's go back to the phone and see what they say. East of the Rockies
 Hello, Art, and greetings to your guests. Listen, I'm going to ask you just a generic question. If you were to be an alien force coming here, would you look at man as a mistake? I know I've asked it before, but I kind of want you to expand on it with your current guest.
 
 [01:20:53] Art Bell:  
-All right, sure. Good night, Art. Good night. you want to answer that, Moira?
+All right, sure.
+
+[01:20:54] Caller 2:  
+Good night, Art.
+
+[01:20:55] Art Bell:  
+Good night. you want to answer that, Moira?
 
 [01:20:58] Moira Timms:  
 Would I be a would I be a grey, or would I be one of the others?
