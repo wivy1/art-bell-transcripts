@@ -247,7 +247,7 @@ Now they're separated by the current sheet, and that current sheet really is a t
 [00:20:05] Art Bell:  
 All right, hold the conjugate surface for the break here. We're at the bottom of the hour. Charles Cagle is my guest, and we are talking about ball lightning for a very specific reason, and because of the direction it led him. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:20:22] Ross Mitchell:  
+[00:20:22] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:21:10] Art Bell:  
@@ -1039,7 +1039,7 @@ It'll probably begin to subside because you know, if it's above sea level, as so
 [01:18:08] Art Bell:  
 Well, you said the reversal would be a 15-day process in all likelihood. Listen, hold on. We'll come back and open the lines next. Charles Cagle is my guest. This is Coast to Coast AM.
 
-[01:18:44] Ross Mitchell:  
+[01:18:44] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [01:19:32] Art Bell:  
