@@ -1177,7 +1177,7 @@ Thank you very much, Art.
 [01:34:15] Art Bell:  
 Take care. Remember, our bulletin board number is area code 702-727-1709. To get a tape of this or any other program, call 1-800-917-4278. From the high desert adjacent to Dreamland. Good night.
 
-[01:34:39] Unknown Speaker 6:  
+[01:34:39] Unknown Speaker 6 (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see.
 
 Please join us again next week at this time for Dreamland.
