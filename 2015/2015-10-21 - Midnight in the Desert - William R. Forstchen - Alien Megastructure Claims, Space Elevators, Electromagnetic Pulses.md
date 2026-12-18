@@ -1429,7 +1429,7 @@ I got to add something very personal. My fiancé and I are getting married in Ga
 [02:06:04] Art Bell:  
 Yeah, I don't think any
 
-[02:06:06] William R. Forstchen:  
+[02:06:06] Art Bell:  
 Of us will ever forget.
 
 [02:06:07] Art Bell:  
