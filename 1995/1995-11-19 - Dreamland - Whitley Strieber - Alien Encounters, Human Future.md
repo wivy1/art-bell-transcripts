@@ -29,7 +29,7 @@ It's kind of an interesting thing to say.
 Well, it's you know we all have the you go to the light. Obviously, the light is good concept. And boy, that's creepy. Isn't it creepy?
 
 [00:04:17] Whitley Strieber:  
-Could I have been talking about you know? I once wrote a horror story, but it was fiction about that, about the light being a trick.
+But I have been talking about, you know, I once wrote a horror story, but it was fiction about that, about the light being a trick.
 
 [00:04:24] Art Bell:  
 Oh really?
@@ -53,7 +53,7 @@ How creepy is right?
 Somehow, I finally concluded after this bothered me for literally years. I finally concluded, look, God, you know, getting into heaven isn't which door do you choose kind of situation. No. So it's not going to be a trick.
 
 [00:05:09] Whitley Strieber:  
-I don't think so either. I think that that I mean, there may have been a time when system that I was trapped in for so many years would have would have caused me to cough up an idea like that, but I don't think so. Anything like that anymore. I don't think it's a it's a very there seems to be a lot of a lot of sort of independence, as it were. And I think if you're going to go somewhere bad, it's because you that's where you decide to go.
+I don't think so either. I think that that I mean, there may have been a time when my fear system that I was trapped in for so many years would have would have caused me to cough up an idea like that, but I don't think so. Anything like that anymore. I don't think it's a it's a very there seems to be a lot of a lot of sort of independence, as it were. And I think if you're going to go somewhere bad, it's because you that's where you decide to go.
 
 [00:05:46] Art Bell:  
 I'm with you.
@@ -224,7 +224,7 @@ And an interesting thing, by the way, is that the the some of these old stellar 
 That's incredible.
 
 [00:23:08] Whitley Strieber:  
-Yeah. Now, what does that mean? Well, all it adds up to is really something very straightforward. There is going to be a lot of change around here. It's not going to be like this for very much longer. And now I notice that the the now that we're reaching the so-called millennium, the sort of conventional press is beginning to beat the drums for no change. But that's not going to happen. There is changes, massive changes on the way. Change in the way we act and think, a change in the world around us. That book I just wrote, The Secret School, was all about this, about the changes that are going to take place, as I understand them.
+Yeah. Now, what does that mean? Well, all it adds up to is really something very straightforward. There is going to be a lot of change around here. It's not going to be like this for very much longer. And now I notice that the the now that we're reaching the so-called millennium, the sort of conventional press is beginning to beat the drums for no change. But that's not going to happen. There is changes, massive changes on the way. Change in the way we act and think, a change in the world around us. That book I just wrote, The Secret School, is all about this, about the changes that are going to take place, as I understand them.
 
 [00:23:47] Art Bell:  
 I'm with you, Whitley. Animals have instincts. I believe that human beings either had them at one time and to some degree do, or are now developing them. I can't tell which. I'm a mere mortal, but a lot of us can feel it. You know, you can feel something about to happen. The other foot, oh yeah, the other shoe about to come down.
