@@ -1886,7 +1886,7 @@ I try to get across to people, everybody out there, what's so cool about listeni
 And that's what the- that's going to be the title of the final book, "The Final Light"?
 
 [02:16:49] Dannion Brinkley:  
-Well, I think it's called Still in the Light. Lose the fear and it's still the light.
+Well, I think it's called Still in the Light. Lose the fear and instill the light.
 
 [02:16:52] Art Bell:  
 Yeah, they change these titles as they go.
