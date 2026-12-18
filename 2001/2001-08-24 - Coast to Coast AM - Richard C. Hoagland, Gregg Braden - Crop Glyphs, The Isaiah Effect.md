@@ -1301,7 +1301,7 @@ Well, what apparently began to happen was as those who were, when the informatio
 I'm asking.
 
 [01:36:08] Gregg Braden:  
-Well, what we're saying, everything we're about to do this evening is contained. References are contained in that Great Isaiah Scroll. What Isaiah is saying to us in the language of his time-that was given to him from a previous time-is that within every moment of our lives, there are many worlds that exist. We touch those worlds through the language of emotion in our bodies. When we feel the feeling in our bodies, the feeling is what awakens that possibility, that quantum possibility, and brings it to bear upon our lives. And now, quantum science is saying precisely the same thing, through the language of Dr. Hugh Everett III from Princeton University, who formulated 1957 the parallel worlds possibilities. And Michio Kaku is talking about the 10 and 11 dimensions.
+Well, what we're saying, everything we're about to do this evening is contained. References are contained in that Great Isaiah Scroll. What Isaiah is saying to us in the language of his time-that was given to him from a previous time-is that within every moment of our lives, there are many worlds that exist. We touch those worlds through the language of emotion in our bodies. When we feel the feeling in our bodies, the feeling is what awakens that possibility, that quantum possibility, and brings it to bear upon our lives. And now, quantum science is saying precisely the same thing, through the language of Dr. Hugh Everett III from Princeton University, who formulated in 1957 the parallel worlds possibilities. And Michio Kaku is talking about the 10 and 11 dimensions.
 
 [01:37:01] Art Bell:  
 That's right.
@@ -1415,7 +1415,7 @@ I'm working with a researcher, a shroud researcher. Her name is Sue Benford, and
 No, this was derived from one drop of blood supplied by a pregnant woman in America, and the picture of the fetus was then taken from that with this machine in Great Britain.
 
 [01:44:34] Gregg Braden:  
-Because yes, in the holographic principle, when you have a portion of the whole, physically, the energetic blueprint of the whole exists in its entirety. So if you've got a piece of it, you've got the whole thing through the holographic principle. Now, where this gets really interesting is if this were a fake, if it were painted, if were simply an X-ray, even an X-ray, Art, information is truncated. When we X-ray bones, they appear flattened or distorted. Sometimes.
+Because yes, in the holographic principle, when you have a portion of the whole, physically, the energetic blueprint of the whole exists in its entirety. So if you've got a piece of it, you've got the whole thing through the holographic principle. Now, where this gets really interesting is if this were a fake, if it were painted, if it were simply an X-ray, even an X-ray, Art, information is truncated. When we X-ray bones, they appear flattened or distorted. Sometimes.
 
 [01:45:09] Art Bell:  
 That's right.
