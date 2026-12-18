@@ -193,7 +193,7 @@ Sure.
 [00:21:54] Art Bell:  
 Don McAlvany is my guest, and he, of course, has been publishing for many years, the McAlvany Intelligence Advisor. Back with Don McAlvany, and more on the state of the world, I guess, and we'll get to the state of this country, our economy, the crime bill, and more. Coming up next on the CBC Radio Network.
 
-[00:22:44] Ross Mitchell:  
+[00:22:44] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
 [00:22:53] Art Bell:  
@@ -341,7 +341,7 @@ Yeah, I'll hang around.
 [00:43:45] Art Bell:  
 Yeah, good. All right, stay right there. My guest is Don McAlvany, a publisher of the McAlvany Intelligence Advisor, which you can get, by the way, by calling right now 1-800-525-9556. This is the CBC Radio Network.
 
-[00:44:31] Ross Mitchell:  
+[00:44:31] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, 702-727-1222, 702-727-1222. Or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [00:44:59] Art Bell:  
@@ -741,7 +741,7 @@ Indeed, indeed. And watch, watch for a state of national emergency. Watch and se
 [01:26:35] Art Bell:  
 All right, hold that thought. Don McAlvany is my guest. This is pretty hot stuff. Hope you're listening. We'll tell you how to get tapes if you need them. You're listening to the best, largest, fastest growing live all-night talk show in America. This is Coast to Coast AM.
 
-[01:27:18] Ross Mitchell:  
+[01:27:18] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll-free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:27:37] Art Bell:  
@@ -938,7 +938,7 @@ And so, I agree. I think Christians need to be taking a stand for Jesus Christ, 
 [01:47:40] Art Bell:  
 That's it. All right, Don. Hold on. We're at the bottom of the hour. We'll be right back to you. Don McAlvany is my guest. There will be more.
 
-[01:48:17] Ross Mitchell:  
+[01:48:17] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:48:25] Art Bell:  
