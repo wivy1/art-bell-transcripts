@@ -160,7 +160,7 @@ Both, and that's where the. And thank you for having put it in that phrase, beca
 [00:17:57] Art Bell:  
 All right, all right, and explain it, you shall. We're at a break point. Relax. You're going about 100 miles an hour. We could use we could use about 70. Stay right where you are. It pours forth from him, doesn't it? Charles Ostman is an expert in something called nanotechnology. Sit down, put on your thinking cap, and I think you're going to be surprised at what's coming. I'm Art Bell.
 
-[00:18:55] Ross Mitchell:  
+[00:18:55] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:19:18] Art Bell:  
@@ -411,7 +411,7 @@ I apologize.
 [00:39:14] Art Bell:  
 We're at a break. Charles Ostman is my guest, and we will be right back. Are we going to ever go back to where we started from? Keep listening. Not a chance, folks. So you might as well sit back and see where it is we're headed. And I'll tell you, it's a strange place. Keep listening.
 
-[00:40:17] Ross Mitchell:  
+[00:40:17] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now, here again, Art Bell.
 
 [00:40:41] Art Bell:  
@@ -591,7 +591,7 @@ Into their backyard. If they didn't have a sense of security about where our sta
 [00:59:00] Art Bell:  
 I'm not so sure. I'm secure about it. Charles, hold on. When we come back, nanotechnology, one oh one. I'm Art Bell, and this is CBC.
 
-[00:59:43] Ross Mitchell:  
+[00:59:43] Ross Mitchell (recording):  
 Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:00:04] Art Bell:  
@@ -816,7 +816,7 @@ Okay.
 [01:18:46] Art Bell:  
 Maybe. All right, Charles, stay where you are.
 
-[01:19:12] Ross Mitchell:  
+[01:19:12] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at seven zero two seven two seven one two two seven zero two, seven two seven one two two two. Now, here again, Art Bell.
 
 [01:19:36] Art Bell:  
@@ -2163,7 +2163,7 @@ Oh, sure, I'll hang.
 [02:38:00] Art Bell:  
 All right, all right. Charles Ostman is my guest, and we're talking about nanotechnology and more.
 
-[02:38:43] Ross Mitchell:  
+[02:38:43] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [02:39:14] Art Bell:  
