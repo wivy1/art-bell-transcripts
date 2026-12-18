@@ -1438,7 +1438,7 @@ I didn't fool anybody. It was true.
 It was true. It was true. Oh, this time the jury is really this like what three in a row, four in a row for the jury. All right, thank you very much.
 
 [01:11:36] Caller 24 (Tom):  
-No problem, sir.
+No problem, sir. Thank you very much.
 
 [01:11:37] Art Bell:  
 Take care. Now let's think about this a little bit. If you're going to tell a true story and you want to fool the jury, I guess you can't really throw anything into intention. It's the way you tell it. Now, if you act a little hinky, now that was a really good story. Imagine the people! My God, giving stones, pounding on the windows. So there's a visual there, and it's-I guess it's something we can accept. How could he have? He could have laughed a couple of times, a couple of little misplaced chuckles, maybe, as he told that story. And I think the jury would have said, "Ah, baloney." He was too good, too sincere. Wildcard line, you're on the air. Hello.
