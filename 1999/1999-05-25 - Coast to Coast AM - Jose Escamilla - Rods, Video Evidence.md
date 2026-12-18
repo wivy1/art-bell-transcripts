@@ -78,8 +78,11 @@ You see them in your peripheral vision, don't you?
 [00:07:08] Jose Escamilla:  
 Right in your eye peripheral, or if you've ever seen something that passed in front of your face so fast, and you automatically think it was an insect or a bird, but then when you look in the direction that it traveled, and there's nothing there,
 
-[00:07:20] Art Bell:  
-Or you dismiss it as an artifact of your own eye. In other words, we all have seen little weird things that our eyes seem to see, floating things.
+[00:07:20] Jose Escamilla:  
+Or you dismiss it as an artifact of your own eye.
+
+[00:07:23] Art Bell:  
+In other words, we all have seen little weird things that our eyes seem to see, floating things.
 
 [00:07:30] Jose Escamilla:  
 Exactly.
