@@ -294,7 +294,7 @@ It steps it up through the diode circuit, which is built inside of the circuit, 
 [00:16:06] Art Bell:  
 All right, again, I'm going to stop you. I'm going to stop you because I really, really, really want to understand this. We're at the half-hour break. Just relax. When I come back, I'm going to ask you what frequency our souls operate at. You know, Kenneth. Hey, Kenneth, what is the frequency? I think that's the first thing we've got to know. Steven Gibbs is my guest. We're going to talk tonight about a time machine. We'll be right back.
 
-[00:16:35] Unknown Speaker 2:  
+[00:16:35] Unknown Speaker 2 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell. Now here again, Art Bell.
 
 [00:16:44] Art Bell:  
