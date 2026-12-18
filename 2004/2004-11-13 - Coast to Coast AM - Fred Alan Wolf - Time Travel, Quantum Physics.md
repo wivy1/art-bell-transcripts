@@ -939,7 +939,7 @@ That's a perfectly valid one. In fact, there's no way that you could prove it wr
 [01:25:54] Art Bell:  
 Hold it, hold it, right there. We're here at the top of the hour. This is great stuff. So in other words, there is a way around these nasty paradoxes. My guest is Professor Fred Alan Wolf, very pro time travel, very pro time travel. It's going to be a blast.
 
-[01:28:00] Ross Mitchell:  
+[01:28:00] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:28:41] Art Bell:  
@@ -1434,7 +1434,7 @@ With Buddha too. All right, all right, Professor Wolf, hold on. When we come bac
 [02:09:40] Ross Mitchell (recording):  
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
 
-[02:11:28] Ross Mitchell:  
+[02:11:28] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:12:10] Art Bell:  
