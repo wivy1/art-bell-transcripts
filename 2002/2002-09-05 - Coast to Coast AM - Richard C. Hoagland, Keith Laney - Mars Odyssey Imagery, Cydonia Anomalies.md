@@ -2413,7 +2413,7 @@ We have to get the rest of it. He is adamant, and the people behind him are that
 [01:42:45] Art Bell:  
 Yeah, blown sky high. Maybe it's hard to know. Is this the real McCoy or is it a big fraud?
 
-[01:43:39] Ross Mitchell:  
+[01:43:39] Ross Mitchell (recording):  
 Wildcard line at 1-775-727-1222. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:44:01] Art Bell:  
