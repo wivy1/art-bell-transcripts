@@ -748,7 +748,7 @@ Yes. We're told about seven thunders.
 [01:24:41] Art Bell:  
 All right. Listen, we're at the top of the hour. Great place. So Robert, hold tight and thunder when we return. Rolling thunder indeed. In the meantime, both of our sides are more or less crippled. What did we do? Yeah, what did we do? Stay right where you are, Robert. Robert Ghost Wolf is my guest, and when we return, we will discuss the seven thunders. Is all of this making sense to you? By the bottom of the hour, we'll be taking calls from the high desert. This is Coast to Coast AM.
 
-[01:25:27] Ross Mitchell:  
+[01:25:27] Ross Mitchell (recording):  
 Coast to Coast AM with Art Bell.
 
 [01:25:31] Art Bell:  
