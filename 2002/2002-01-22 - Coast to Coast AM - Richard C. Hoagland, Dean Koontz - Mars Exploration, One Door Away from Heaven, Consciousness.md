@@ -1208,7 +1208,7 @@ Well, I left that to you. Thank you very much for doing it.
 Well, anyway, I do appreciate your books. I don't. I can't see very well, you know. I have to have my bifocals plus a magnifying glass, so it's kind of hard to concentrate on a book.
 
 [02:49:53] Art Bell:  
-Well, books on tape are a blessing, not just for those without sight, but for those who travel are on the road a lot. They're a blessing. Are you putting most of your books or a lot of them on tape, Dean?
+Well, books on tape are a blessing, not just for those without sight, but for those who travel or are on the road a lot. They're a blessing. Are you putting most of your books or a lot of them on tape, Dean?
 
 [02:50:06] Dean Koontz:  
 You know, originally when they put books on tape, they only would do abridged versions, and so I licensed one of those, and it was so hard that they cut 75 percent of the novel, and I said I'll never license that again. So for years I didn't license them, and then finally they started doing unabridged, and I started licensing them. And now virtually all of the new ones, as they come out, go well. All of the new ones go right on tape.
