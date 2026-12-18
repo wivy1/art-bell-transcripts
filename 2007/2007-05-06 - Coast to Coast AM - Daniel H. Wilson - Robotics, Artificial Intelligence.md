@@ -721,7 +721,7 @@ That doesn't help me.
 Well, you know, yeah, it'll be. I'm very interested to see if this will take off because you know different people are comfortable with different levels of technology.
 
 [01:18:18] Art Bell:  
-It might take off. I mean, just you're having said this opens up so many possibilities. Oh my God, you know the labor force over there is so inexpensive that I'm really afraid it makes sense.
+It might take off. I mean, just your having said this opens up so many possibilities. Oh my God, you know the labor force over there is so inexpensive that I'm really afraid it makes sense.
 
 [01:18:34] Daniel H. Wilson:  
 Well, this does make sense if you actually turn it. If you turn this equation upside down, there's something called Robonaut, which is a NASA humanoid. It's actually a human, almost exactly from the waist up. It's got the same number of joints, the same number of everything that a person has, and what that means is when you control it, there's a one-to-one mapping. And so, Robonaut has been used by highly specialized experts to do research, you know, to teleoperate research instead of having someone.
@@ -1108,7 +1108,7 @@ Yeah, that's my favorite thing about diving too. Actually, is just that feeling 
 Yeah, so it's close, but it's not real weightlessness. Nor, I suppose, is the vomit comet. But-
 
 [01:51:38] Daniel H. Wilson:  
-No, I think you know it's free fall. That's what weightlessness is. That's what kind of freaks me out about it. Is your body, know, is evolved obviously for gravity, and so when you are weightless, you're going to feel like you're falling, like you jumped off a building. That's right, and you know that makes people throw up and makes people do different things. But I mean, imagine trying to get used to that. You know, it's amazing that
+No, I think you know it's free fall. That's what weightlessness is. That's what kind of freaks me out about it. Is your body, you know, is evolved obviously for gravity, and so when you are weightless, you're going to feel like you're falling, like you jumped off a building. That's right, and you know that makes people throw up and makes people do different things. But I mean, imagine trying to get used to that. You know, it's amazing that
 
 [01:52:00] Art Bell:  
 Well, people do.
@@ -1150,7 +1150,7 @@ Yeah, these social robots.
 Yeah, these cute little things.
 
 [01:55:17] Daniel H. Wilson:  
-The thing is that everybody, if it looks at you and it squeaks and it sounds, I mean, you just project on you say, "This thing loves me." The same thing you would say to your cat. Would your cat eat your corpse if you passed away in your house, yes, does it love you? Everybody says yes, of course. You know, it doesn't really. Sorry, that's an awful example. It doesn't really matter, though. People project onto their animals and onto their robots equally.
+The thing is that everybody, if it looks at you and it squeaks and it sounds, I mean, you just project on it and you say, "This thing loves me." The same thing you would say to your cat. Would your cat eat your corpse if you passed away in your house, yes, does it love you? Everybody says yes, of course. You know, it doesn't really. Sorry, that's an awful example. It doesn't really matter, though. People project onto their animals and onto their robots equally.
 
 [01:55:43] Art Bell:  
 So, yes, I guess that's true. I, but a cat, it, well, it does love you.
@@ -1515,7 +1515,7 @@ And when you have a system that just has to recognize anybody who's going to cal
 And there's maybe there's just something about his voice that is so far out of the general realm that the computer is taught that you can't hear him.
 
 [02:26:13] Daniel H. Wilson:  
-One thing I find that people do is they'll talk really slowly. If, for instance, it's not recognizing you might talk really slow. The problem is that works for babies, humans, and that's what we're programmed to do to help little kids learn how to speak. But it does not help the robots because they have not been trained to recognize slow motion speech. Right. And if you get angry too, if you start putting emotion into your voice, again, that's going to really lower the accuracy.
+One thing I find that people do is they'll talk really slowly. If, for instance, it's not recognizing you, you might talk really slow. The problem is that works for babies, humans, and that's what we're programmed to do to help little kids learn how to speak. But it does not help the robots because they have not been trained to recognize slow motion speech. Right. And if you get angry too, if you start putting emotion into your voice, again, that's going to really lower the accuracy.
 
 [02:26:41] Art Bell:  
 Okay. Actually, voice recognition software. I recall it had to be eight, seven or eight years ago. I got a program that would presumably type as you spoke, and yes, you had to It had a recommended text, a very long text that you had to speak and speak and speak and speak, and it never did really work quite right, to be honest with you. And how far have they come with that? Is it better now?
