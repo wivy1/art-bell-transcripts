@@ -2118,7 +2118,7 @@ Cut you. All right. Here we go.
 [02:04:19] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's fearful to you?
 
-[02:04:23] Unknown Speaker 11 (recording):  
+[02:04:23] Resident (recording):  
 Yes.
 
 [02:04:34] Art Bell:  
@@ -2133,13 +2133,13 @@ Hey, let me try listening to it that way.
 [02:04:53] Barbara McBeath (recording):  
 And what is transpiring here? Is it something that's fearful to you?
 
-[02:04:58] Unknown Speaker 11 (recording):  
+[02:04:58] Resident (recording):  
 Yes.
 
 [02:05:02] Art Bell:  
 Yeah.
 
-[02:05:06] Unknown Speaker 12:  
+[02:05:06] Unknown Speaker 11:  
 Boy,
 
 [02:05:08] Art Bell:  
@@ -2208,7 +2208,7 @@ On this one, this is at a different location. We went on an investigation. We ar
 [02:08:07] Art Bell:  
 Here we go.
 
-[02:08:09] Unknown Speaker 13 (recording):  
+[02:08:09] Investigation participant (recording):  
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:08:23] Art Bell:  
@@ -2232,7 +2232,7 @@ Yeah, it could be.
 [02:09:15] Art Bell:  
 Could be. All right, here it is again.
 
-[02:09:17] Unknown Speaker 13 (recording):  
+[02:09:17] Investigation participant (recording):  
 Do you want to come talk to us? Is there something you'd like us to know?
 
 [02:09:32] Art Bell:  
@@ -2462,7 +2462,7 @@ Oh yeah. Yes, we would, but it's never been offered yet. So.
 [02:19:44] Art Bell:  
 Well, I guess it's as easy for the person to get out a recorder, listen to the program, learn how to do it, and do it themselves, right?
 
-[02:19:51] Unknown Speaker 14:  
+[02:19:51] Unknown Speaker 12:  
 Yep.
 
 [02:19:53] Art Bell:  
@@ -2471,7 +2471,7 @@ Okay. To Weatherford, Texas, and Devon, you're on with the GIS.
 [02:19:57] Caller 12 (Devon):  
 Hi. Well, I guess I'd like to start by saying I can sympathize with the other driver. I drive all night long delivering newspapers, so I kind of know what he's feeling. The recording with the woman with the broken neck. When I was listening to it, it sounded like she was asking, like, who broke her neck, as opposed to accusing.
 
-[02:20:17] Unknown Speaker 15:  
+[02:20:17] Unknown Speaker 13:  
 Oh.
 
 [02:20:21] Art Bell:  
@@ -2486,7 +2486,7 @@ Number 10. Yep. All right. While we've got this caller on the line, let's hit it
 [02:20:32] Brendan Cook (recording):  
 Oh, that can't be good.
 
-[02:20:36] Unknown Speaker 16 (recording):  
+[02:20:36] Unknown Speaker 14 (recording):  
 [unclear: He] broke my neck. [unclear: He] broke my neck. [unclear: He] broke my neck.
 
 [02:20:44] Art Bell:  
@@ -2741,7 +2741,7 @@ The majority of them are very short, maybe one word.
 [02:32:09] Art Bell:  
 Okay, so the longer ones are very unusual.
 
-[02:32:12] Unknown Speaker 17:  
+[02:32:12] Unknown Speaker 15:  
 Yeah,
 
 [02:32:13] Art Bell:  
@@ -2816,7 +2816,7 @@ That's what I wanted to know. You guys are great. Thanks so much.
 [02:34:51] Art Bell:  
 Right. Thank you. And I agree completely. I've said this a million times. I you know as tempting as it must be, because I'm sure you can use the funding.
 
-[02:35:02] Unknown Speaker 18:  
+[02:35:02] Unknown Speaker 16:  
 We could.
 
 [02:35:03] Art Bell:  
