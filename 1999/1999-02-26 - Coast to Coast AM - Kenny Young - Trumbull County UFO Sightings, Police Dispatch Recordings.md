@@ -616,13 +616,13 @@ County Dispatch.
 [00:36:52] Unknown Speaker 5 (recording):  
 Okay.
 
-[00:36:53] Unknown Speaker 1 (recording):  
+[00:36:53] Royanne (recording):  
 Bob, I swear to God, four calls in on an unidentified object over Liberty.
 
-[00:36:59] Unknown Speaker 5 (recording):  
+[00:36:59] Bob (recording):  
 Four calls.
 
-[00:37:00] Unknown Speaker 1 (recording):  
+[00:37:00] Royanne (recording):  
 Four calls on an unidentified flying object.
 
 [00:37:03] Unknown Speaker 5 (recording):  
@@ -889,7 +889,7 @@ County Dispatch, may I help you?
 [00:47:27] Stacey Adger (recording):  
 Hi, dear. This is Stacy from 33.
 
-[00:47:30] Unknown Speaker 1 (recording):  
+[00:47:30] Royanne (recording):  
 Hi, Stacy, how are you?
 
 [00:47:31] Stacey Adger (recording):  
@@ -1327,7 +1327,7 @@ Nine ninety eight radio.
 [01:06:19] Unknown Speaker 1 (recording):  
 Nine ninety eight.
 
-[01:06:21] Unknown Speaker 4 (recording):  
+[01:06:21] Tobe Melero (recording):  
 I'm clear. I don't see anything right now. What I saw, I have no idea what I saw. It just might have been just a light up in the sky. I don't know. Be in service.
 
 [01:06:31] Unknown Speaker 1 (recording):  
@@ -1405,7 +1405,7 @@ Okay. Bye bye.
 [01:08:10] Unknown Speaker 1 (recording):  
 We've contacted the FAA administration in Warren. They've advised nothing on the radar scope in a 60- mile radius of Youngstown. They did advise they have no communication with any helicopters or any private owned vehicles, air vehicles.
 
-[01:08:34] Unknown Speaker 4 (recording):  
+[01:08:34] Tobe Melero (recording):  
 98, they're not aware of anything then, right?
 
 [01:08:38] Unknown Speaker 1 (recording):  
@@ -1432,19 +1432,19 @@ Who's there, radio?
 [01:09:22] Unknown Speaker 1 (recording):  
 Go ahead.
 
-[01:09:23] Unknown Speaker 4 (recording):  
+[01:09:23] Tobe Melero (recording):  
 If you get any more calls, try to get an address. I'd like to speak to the people making the calls, please.
 
 [01:09:29] Unknown Speaker 1 (recording):  
 Copy.
 
-[01:09:39] Unknown Speaker 4 (recording):  
+[01:09:39] Tobe Melero (recording):  
 998 to radio.
 
 [01:09:43] Unknown Speaker 1 (recording):  
 998, go ahead.
 
-[01:09:45] Unknown Speaker 4 (recording):  
+[01:09:45] Tobe Melero (recording):  
 I'll be out of service for a few minutes. I have to gather my thoughts.
 
 [01:09:51] Unknown Speaker 1 (recording):  
@@ -1906,7 +1906,7 @@ That's what I saw.
 [01:26:37] Unknown Speaker 1 (recording):  
 And I said, well, I said, could it be like a weather balloon? He goes, no. He goes, these lights are incredibly bright. He goes, and this thing is just. He goes, and this thing's just hovering. It's not moving. And I said, well, maybe it's a private plane or something.
 
-[01:26:50] Unknown Speaker 4 (recording):  
+[01:26:50] Tobe Melero (recording):  
 This thing, whatever it was, lit up. I mean, literally lit up. You could stand. If you were underneath it, you could see. It would be like daylight, but red light.
 
 [01:26:59] Unknown Speaker 1 (recording):  
