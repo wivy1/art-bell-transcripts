@@ -1003,7 +1003,7 @@ I'm not sure at what resolution. The I had asked Tom Van Flandern, by the way, t
 All right, we were talking about polls a minute ago. Yeah. For a long time, the American public didn't want really a damn thing to do with going to Mars. It was going to cost a whole lot of money. Now, all of a sudden, those numbers do appear to be changing in favor of a manned mission to Mars. Yeah. Now, have we been getting slow release information designed to do exactly that and build us toward, you know, a consensus to? By God, we've got to get to Mars. Do you believe that's been going on?
 
 [01:07:53] Michael C. Luckman:  
-Yeah, I think so. I think so. I don't think that all these pictures necessarily would be available to us. Obviously, when they dumped 65,000 pictures out, they knew that it'd be poured over by people like you and me and so many other scientists, astronomers, whatnot. And so they allowed them out. I think that that says quite a lot right there. There is also a very much a I would say a political effect.
+Yeah, I think so. I think so. I don't think that all these pictures necessarily would be available to us. Obviously, when they dumped 65,000 pictures out, they knew that it'd be pored over by people like you and me and so many other scientists, astronomers, whatnot. And so they allowed them out. I think that that says quite a lot right there. There is also a very much a I would say a political effect.
 
 [01:08:22] Art Bell:  
 Well, I know, but that's a little like you know if you if you're an attorney, you're in the middle of a lawsuit. You request a document, and they bring in a warehouse. You know, and they bring in a warehouse of documents, and you've got to go through that warehouse to maybe find the document you're looking for. They can drown you in information.
@@ -2350,7 +2350,7 @@ Well, yeah, obviously something is going on. The question is, what is going on? 
 Yes, sir. If you assume that 10 billion years ago, that people went to live in interstellar space, about 10 billion per galaxy, there must be an awful lot of dark matter out there, and these UFOs are their reconnaissance missions, and they might have charts that show us as still being aboriginal savages that eat one another, they'd be afraid to land in certain places, and they're more likely replenishing some of the things they can't continuously recycle, like oxygen from our atmosphere.
 
 [02:36:56] Art Bell:  
-That may well be. I read a very interesting article the other day about. Scientists are saying now that one of the first space probes that we sent out, which is now beginning to get in really deep space outside the galaxy, is some mysterious unknown force, is actually slowing it down significantly. I mean, you know, sort of like the satellite, or the space probe, I guess it's more accurately called, is running into some kind of slow but sure barrier out there. There's a lot of strange things that we don't know about. West of the Rockies, you're on the air with Michael C. Luckman. Hello.
+That may well be. I read a very interesting article the other day about. Scientists are saying now that one of the first space probes that we sent out, which is now beginning to get into really deep space outside the galaxy, is some mysterious unknown force, is actually slowing it down significantly. I mean, you know, sort of like the satellite, or the space probe, I guess it's more accurately called, is running into some kind of slow but sure barrier out there. There's a lot of strange things that we don't know about. West of the Rockies, you're on the air with Michael C. Luckman. Hello.
 
 [02:37:36] Caller 20 (Debbie):  
 Hi. Interesting show tonight.
@@ -2494,7 +2494,7 @@ So they had to be a pretty good bit of distance apart.
 Yeah, it'll be interesting to see when Dr. Van Flandern begins looking at the second face, which you say he's already seen, and then begins to do some of the mathematical calculations comparing the two. You know the Cydonia image and what you have found, or actually, you gave credit to somebody else at the beginning.
 
 [02:42:28] Michael C. Luckman:  
-Yeah, there's a guy by the name there's a astronomer by the name of Greg Orme, O-R-M-E, who found this. I believe he's an amateur astronomer, and he was the guy who actually made the discovery.
+Yeah, there's a guy by the name there's an astronomer by the name of Greg Orme, O-R-M-E, who found this. I believe he's an amateur astronomer, and he was the guy who actually made the discovery.
 
 [02:42:43] Art Bell:  
 Okay, east of the Rockies, you're on the air with Michael C. Luckman. Good morning. Hello. Yes. Yes.
