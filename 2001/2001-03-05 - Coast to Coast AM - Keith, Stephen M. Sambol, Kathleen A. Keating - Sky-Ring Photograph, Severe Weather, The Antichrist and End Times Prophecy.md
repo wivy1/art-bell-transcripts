@@ -1478,7 +1478,7 @@ Absolutely, absolutely. And I even have the Bible Code referring to it.
 How did you come to get involved in the Bible Code business, Kathleen?
 
 [01:28:11] Kathleen A. Keating:  
-It was another tool of research, and it was brought to my attention by a lot of researchers and theologians. And I thought, well, maybe you know, I take a look at it. It may not have been anything that I thought was going to work out. But the more I got into it, the more I thought that, boy, this is the real article. I don't know if you work with it at all, Art.
+It was another tool of research, and it was brought to my attention by a lot of researchers and theologians. And I thought, well, maybe, you know, I'd take a look at it. It may not have been anything that I thought was going to work out. But the more I got into it, the more I thought that, boy, this is the real article. I don't know if you work with it at all, Art.
 
 [01:28:34] Art Bell:  
 No, I have not yet. I mean, I know obviously something about it, but I don't know what it reveals. So, assist me, Kathleen. What do we find as we begin to look through the front of the Bible through the eyes of the decoder?
@@ -2714,7 +2714,7 @@ What if you die on Wednesday?
 Well, yeah, there's that, but I mean, you still will have eliminated on all the previous Sundays all the previous bad things that you thought you could get away with during the week.
 
 [02:33:11] Kathleen A. Keating:  
-You're going to pay for it in purgatory. I mean, I know that's a big topic that people don't believe in it, but I do believe in purgatory, and I think that you may be able to confess on Saturday and go to mass on Sunday, but I think ultimately you're going to have to pay some time because your soul is stained from those indulgences, over indulgences.
+You're going to pay for it in purgatory. I mean, I know that's a big topic that people don't believe in it, but I do believe in purgatory, and I think that you may be able to confess that on Saturday and go to mass on Sunday, but I think ultimately you're going to have to pay some time because your soul is stained from those indulgences, over indulgences.
 
 [02:33:29] Art Bell:  
 What do you think purgatory is?
@@ -2813,7 +2813,7 @@ Bill, Bill, Bill, Bill. Slow down.
 I'm trying to say that modern day science shows that the biblical God is wrong. Therefore, if there were an intelligence that inspired people years ago, maybe it's ET extraterrestrials, and this is an evolutionary test. And instead of people being raptured up, they're captured into UFOs as specimens. If we have a nuclear war, what I'm trying to say is the ETs are seeing this as an evolutionary test. If we can make-
 
 [02:38:28] Art Bell:  
-Bill, you're speeding up again. I'm going to take it for you from there. Kathleen, is it possible that God will use that word so everybody understands what we're talking about? The Creator created others as well as ourselves.
+Bill, you're speeding up again. I'm going to take it for you from there. Kathleen, is it possible that God (we'll use that word so everybody understands what we're talking about), the Creator, created others as well as ourselves?
 
 [02:38:45] Kathleen A. Keating:  
 I think they're out there, whether the ETs are demons or not. I think they were created by God. I think that they were not demons to begin with, or what appears to be extraterrestrials. I think that we have to accept the fact that there may be different things out there that we don't know about, but as far as man itself, I think we were the. That's it. But I think someone created the ETs that we're seeing. I think that's God.
@@ -3635,7 +3635,7 @@ Absolutely, absolutely.
 That will withstand or try to withstand.
 
 [03:20:15] Kathleen A. Keating:  
-They will. They will put up a valiant fight against the Antichrist and his forces, and they will have powers that the saints in earlier times really had wished had been born now, so that they could experience them.
+They will. They will put up a valiant fight against the Antichrist and his forces, and they will have powers that the saints in earlier times really had wished they'd been born now, so that they could experience them.
 
 [03:20:26] Caller 27 (Matt):  
 So they won't hide. They will.
