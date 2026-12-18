@@ -122,7 +122,7 @@ Interesting.
 That's another a possibility.
 
 [00:12:40] Art Bell:  
-Even when you talk to Dr. Zahi Hawass, director of antiquities over there, and him how the pyramids were built, he goes, I don't know. You know, I don't know. That's part of the mystery.
+Even when you talk to Dr. Zahi Hawass, director of antiquities over there, and you ask him how the pyramids were built, he goes, I don't know. You know, I don't know. That's part of the mystery.
 
 [00:12:51] Boris Said:  
 Well, if I can jump in for a second, I'd like to point something out. When we interviewed, when we did the experiments in the first show, we interviewed a guy with a giant crane. He had some humongous, great crane, the largest land-based movable crane in the world, or something. And he flat said, I don't see any way you could lift these stones, even using two cranes. Yeah. Now, what I think Tom's experiments suggest is that in theory it could have been done. And yes, we don't know how it's done today, but 50 years ago we didn't know how to float an object the size of a pea without touching it. So the point is that if the principle works in a tiny object. Why then couldn't a combination of these principles? Why it wasn't just logical to assume that we will ultimately figure out how to lift bigger and better objects?
@@ -221,7 +221,7 @@ I'm sorry.
 What you'd not told me about this.
 
 [00:20:44] Boris Said:  
-I'm sorry. We were when we were testing one night. Tom got all his equipment set up, and all of us, the whole crew, everybody down. I'll tell you, as far as I was concerned, I thought we were having an earthquake. It was extraordinary, and everybody sort of looked at everybody sideways and looked up at the ceiling, and then fled like jackrabbits out through the tunnel and into the grand gallery, from which we watched the rest of the proceeding. I just watched. I mean, it was an amazing experience.
+I'm sorry. We were when we were testing one night. Tom got all his equipment set up, and all of us, the whole crew, everybody down. I'll tell you, as far as I was concerned, I thought we were having an earthquake. It was extraordinary, and everybody sort of looked at everybody sideways and nervously looked up at the ceiling, and then fled like jackrabbits out through the tunnel and into the grand gallery, from which we watched the rest of the proceeding. I just watched. I mean, it was an amazing experience.
 
 [00:21:16] Art Bell:  
 How low down do you think? How many of you were there total?
@@ -311,7 +311,7 @@ Where are these openings to the outside? Because when I was in the King's Chambe
 Well, there are two. There's one on the north wall and one on the south wall, aren't they, Tom?
 
 [00:34:58] Tom Danley:  
-Well, the King's Chamber passages are blocked off. Right. The what they call the star shafts or air shafts, and it's I think somewhat questionable whether those are star shafts or not because if they would be set up so that you could sight through them, but instead they go about ten feet straight and then angle up. If you take the model and include both of those, excuse me, air shafts and look at the prediction, and then say, okay, well those are closed off. Let's model the main tunnel that goes into the King's Chamber. You end up with something that's almost exactly the same. So acoustically, the what you would expect with the air shafts being open is pretty similar to what you have al-Ma'mun carved to get in there.
+Well, the King's Chamber passages are blocked off. Right. The what they call the star shafts or air shafts, and it's I think somewhat questionable whether those are star shafts or not because if they were, you would think they would be set up so that you could sight through them, but instead they go about ten feet straight and then angle up. If you take the model and include both of those, excuse me, air shafts and look at the prediction, and then say, okay, well those are closed off. Let's model the main tunnel that goes into the King's Chamber. You end up with something that's almost exactly the same. So acoustically, the what you would expect with the air shafts being open is pretty similar to what you have al-Ma'mun carved to get in there.
 
 [00:36:06] Boris Said:  
 Why also are that when they built the pyramid the sides were smooth, so that effect of the wind blowing into was in fact the air shafts, which we have to assume at one point were probably open. If the sides of the pyramid were smooth, then the effect would have been more pronounced.
@@ -446,7 +446,7 @@ Interesting.
 That's a that would be for fairly low frequencies where the dimensions of the wavelengths are
 
 [00:51:37] Art Bell:  
-Large. All right. Now back to the King's Chamber at Giza. Tom, you think the purpose of that pyramid was or is? Surely we have not found pharaohs or people buried there.
+Large. All right. Now back to the King's Chamber at Giza. Tom, what do you think the purpose of that pyramid was or is? Surely we have not found pharaohs or people buried there.
 
 [00:51:58] Tom Danley:  
 No, that's true. I don't know if I don't have my own theory. That's for sure. But what I can say, after actually being there and going in a number of the places that we went to, that I went to with Boris, a couple things strike me. That for one thing, the Egyptians were very skilled at building tunnels and caves underground. We went in one that was over a hundred feet deep and had several different levels. And the pyramid also has several underground passages that appear to come up underneath the structure itself. They're all blocked off now, but given the ease with which they were tunneling, it's very easy to imagine that there was an underground access to the inside of the pyramid. That would be one observation. The other thing is that a lot of the theories are about the pyramid that it wasn't a tomb, and certainly the fact that they never found any mummies or anything else that directly pointed to that sort of supports that. If the pyramid were constructed to be a temple or a site of a ritual, then you have a whole different scenario possible that the sound part of the system was intentional and was designed into it.
@@ -485,7 +485,7 @@ Oh, I don't okay. Just use that for one second, but I'm not sure how that relate
 Well, the point is this: Atlantis is a word that we've used to describe sort of generically some pretty clever ancestors, and whether they were Atlanteans or Egyptians, I'm sure if we stopped calling them Atlanteans and started calling them Egyptians, we'd get a lot more support in Egypt.
 
 [00:57:44] Art Bell:  
-You know, I think you're right,
+You know, I think you're probably right,
 
 [00:57:45] Boris Said:  
 But the point is that that nobody I've ever talked to, who's been a tourist, who's gone around Egypt, normal, intelligent people, capable of earning enough money to go to Egypt on holiday, and they go through all the tombs of the left bank, and they go through all the tombs on the Giza Plateau, and then they go to the pyramid. Not anybody that I've ever talked to in ten years of working over there has ever said to me, "Gee, this feels like a tomb." Everybody comes out and says the one thing we're sure it's not is a tomb.
@@ -500,7 +500,7 @@ Now you know, Zahi Hawass is a friend, and I have utmost respect for him, and I 
 I couldn't agree more, but that does not have to automatically lead to Atlantis or point to the fact that it was an Atlantis society. It could have been whoever was there before the Egyptians.
 
 [00:58:57] Boris Said:  
-Oh, exactly. I've never. I mean, Bob Shaw said that in our first tape. I mean, that they're Martians or little green men or Atlanteans. I'm just saying that that there was something here 25,000 years ago that was very advanced, and that's all we're trying to establish. We're not trying to put a name to it. I think that that at kind of has a mythos about it, you know. It's like if you don't understand it, describe it to God and the angels, you know. I mean, that's sort of the way our society works. But I don't, I don't think that's the answer. I think we have to keep digging and looking and finding out if this is a logical system, who built it, and to what purpose.
+Oh, exactly. I've never. I mean, Bob Shaw said that in our first tape. I mean, that they're Martians or little green men or Atlanteans. I'm just saying that that there was something here 25,000 years ago that was very advanced, and that's all we're trying to establish. We're not trying to put a name to it. I think that that at kind of has a mythos about it, you know. It's like if you don't understand it, ascribe it to God and the angels, you know. I mean, that's sort of the way our society works. But I don't, I don't think that's the answer. I think we have to keep digging and looking and finding out if this is a logical system, who built it, and to what purpose.
 
 [00:59:34] Art Bell:  
 Well, I kind of like the idea that I had a little while ago, and that is, again, I don't have words to describe what I felt in the sarcophagus in the chamber. I have there aren't words. However, it seems to me that if the totality of the experience is produced by the sonic properties in there, that be able to be precisely plotted and duplicated. It should be able to be done, and if that would be true, you would then have the opportunity to test and see if you could produce an altered state similar to the one that you get in there, and that would seem to me to be a very very worthwhile endeavor experiment.
@@ -692,7 +692,7 @@ All right. Well, there's nobody in Egypt who is going to let you drill or tunnel
 And back towards the Sphinx.
 
 [01:17:12] Art Bell:  
-Yeah. Now, are you that that is there?
+Yeah. Now, how sure are you that that is there?
 
 [01:17:20] Boris Said:  
 Well, I'm this sure, Art. The radar and the seismic tests indicate a thirty by forty foot chamber about thirty feet below the paws.
@@ -809,7 +809,7 @@ Well, there. John is a maker of great rifts. That's what he does best in the wor
 Why did Mr. West feel that Zahi was dedicated to his destruction?
 
 [01:34:26] Boris Said:  
-Well, here's the thing, John. John is a guy, and I think a brilliant guy, but he does not have the kind of doctorates that it takes to impress the Egyptian academic society.
+Well, here's the thing, John. John is a very well-educated guy, and I think a brilliant guy, but he does not have the kind of doctorates that it takes to impress the Egyptian academic society.
 
 [01:34:42] Art Bell:  
 I see.
@@ -1019,7 +1019,7 @@ Yes, I think it's possible. I again, I think that the Hall of Records. If you th
 It could be. Now, now my question is, if the answer is not a foretelling of the coming of Christ, something that validates Christianity, or Buddhism, or any other, or perhaps Islam, whatever. If it validates none of the religions, and suggests to us that our ancestors, those who came before us, were not of this world, and that's entirely possible, Boris. Absolutely, it would upset everything that we know and everything that we are. And there are people who would kill to prevent that information from becoming public.
 
 [02:01:26] Boris Said:  
-Well, that's absolutely true, Art. But you look at it a different If we don't pretty quickly accept everything that we are and everything that we're doing, we're going to kill ourselves. I mean, we're headed in the wrong direction ecologically, sociologically, economically. We're headed for disaster. I mean, I'm not an alarmist, but I think it's about time that somebody breathed some fresh air into this thing and said, "Hey, guys, you took a wrong turn someplace. You should turn left back there at that church."
+Well, that's absolutely true, Art. But you look at it a different way. If we don't pretty quickly upset everything that we are and everything that we're doing, we're going to kill ourselves. I mean, we're headed in the wrong direction ecologically, sociologically, economically. We're headed for disaster. I mean, I'm not an alarmist, but I think it's about time that somebody breathed some fresh air into this thing and said, "Hey, guys, you took a wrong turn someplace. You should turn left back there at that church."
 
 [02:01:52] Art Bell:  
 Yeah.
@@ -1466,7 +1466,7 @@ Exactly right. Yes, he does not. He does not embrace anything otherworldly or ot
 Metaphysical.
 
 [02:40:11] Boris Said:  
-Nothing metaphysical, right? And I mean that doesn't make him any different from Mark Lehner or any of the other scientists I've met since I've been working on this project. They're all pretty steadfast. I mean, even Robert Schoch was a little bit was. We used to call it the A word. If anybody mentioned Atlantis, Schoch used to get room.
+Nothing metaphysical, right? And I mean that doesn't make him any different from Mark Lehner or any of the other scientists I've met since I've been working on this project. They're all pretty steadfast. I mean, even Robert Schoch was a little bit was. We used to call it the A word. If anybody mentioned Atlantis, Schoch used to get up and leave the room.
 
 [02:40:31] Art Bell:  
 West of the Rockies, you're on the air with Boris Said.
