@@ -745,7 +745,7 @@ Well, or an intelligence, yeah. But I mean, you know, some their answer was that
 And what was the compelling evidence that you feel caused them to vote that way?
 
 [01:25:07] Philip Gardiner:  
-I don't know. I think it was probably accumulation. They just didn't see enough evidence to say that there wasn't really. You know, their underlying belief systems or whatever it was from their own backgrounds just stated that there must be something that started it, and whether that's because we're a being that has a beginning and an end, and therefore we cannot see something that goes on forever, we cannot perceive that. I don't know, but their perception.
+I don't know. I think it was probably accumulation. They just didn't see enough evidence to say that there wasn't really. You know, their underlying belief systems or whatever it was from their own backgrounds just stated that there must be something that started it, and whether that's because we're a being that has a beginning and an end, and therefore we cannot see something that goes on forever, we cannot perceive that. I don't know. But their perception was that it's not that.
 
 [01:25:34] Art Bell:  
 And then something about the most powerful society revealed - The World's Most Powerful Society Revealed, The Shining Ones. Who are the Shining Ones? Are they real, or do they just a bunch of millionaires helping each other?
