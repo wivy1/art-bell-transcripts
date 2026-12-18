@@ -427,10 +427,10 @@ And that is that some months ago, the Jeff Broadstreet, I think his name is, fro
 I I kind of remember you're telling me you were going to go to California to see this strange film
 
 [00:26:10] Whitley Strieber:  
-Video. Yes, and some others did, I believe, who are now going to be in the documentary that they that they have made. I followed their various attempts to, or heard stories of their various attempts to get a TV special organized around this film. So, in other words,
+Video. Yes, and some others did, I believe, who are now going to be in the documentary that they that they have made. I followed their various attempts to, or heard stories of their various attempts to get a TV special organized around this film.
 
 [00:26:29] Art Bell:  
-They they went and shopped
+So, in other words, they they went and shopped
 
 [00:26:30] Whitley Strieber:  
 The
