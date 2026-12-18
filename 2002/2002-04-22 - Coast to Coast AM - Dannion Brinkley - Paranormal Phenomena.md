@@ -44,7 +44,7 @@ Yeah, all right.
 You've been here since 1757.
 
 [00:07:30] Art Bell:  
-Mean like your family tree?
+You mean like your family tree?
 
 [00:07:32] Dannion Brinkley:  
 Yeah, this house we we built. This house we bought this land in 1757. Built the house in 1804.
@@ -1393,7 +1393,7 @@ Yeah, I have one in Palmyra, a beautiful chandelier.
 So these were obviously twelve separate beings.
 
 [01:37:18] Dannion Brinkley:  
-Separate and so so magnificent. It was I can remember the taste of being humbled, art, the humbling all of these beings as it moved across me. I can remember that. This is distinct. These are the little moments that I hold on to.
+Separate and so so magnificent. It was I can remember the taste of being humbled, art, the humbling awe of these beings as it moved across me. I can remember that. This is distinct. These are the little moments that I hold on to.
 
 [01:37:34] Art Bell:  
 Now, remember, folks, this is where you go when you make the wrong choice. So watch yourself. Yeah, I mean, you told me yourself, wrong choice. Anyway, so here you are. For
@@ -1474,7 +1474,7 @@ Right.
 So, if I had made it up in 1992, it would still be the most wondrous stuff in the world about the peace accords, the Oslo peace accord, and then the Wye River peace accord. I talk about two peace accords that would be signed. What would be happening in Israel right now? The Palestinian issue. That now they will come and there'll be a after this big deal over Jerusalem that there would be a place where it would come that that as this Jerusalem issue is to be settled, what will happen? And it's about a police force that'll come and see what people can look at right now. Is buy that book and look at page, look at box four and five. And remember, I've been saying this for 25 years, and I say the time frames and the places when it'll be. And the accuracy of it is is that they know where we are over there. After twelve of these boxes and watching them, it's. I've always thought, to me personally, Art, it was me being trapped. I predicted Chernobyl. I predicted. Yeah, all of those
 
 [01:42:14] Art Bell:  
-For all of those that are out there saying, "Oh, come on, it's in the book." Sorry, go ahead, Dan.
+For all of those that are sitting out there saying, "Oh, come on, it's in the book." Sorry, go ahead, Dan.
 
 [01:42:19] Dannion Brinkley:  
 Next twenty-five years.
@@ -1549,7 +1549,7 @@ And I was so happy. You know, I've always, you know, why I react to stuff now. I
 Okay, you were floating. We'll get to that. You were floating down the hall looking for your body. You obviously found it
 
 [01:47:39] Dannion Brinkley:  
-And trying to had to figure out how to get back in and think. I mean, listen to where I was now. I was back, Dannion's personality. I went from roaming the universe back to the Dannion personality. Ah. Okay, and it's depressing. Trust me, to come back to be me again, Art.
+And trying to had to figure out how to get back into things. I mean, listen to where I was now. I was back, Dannion's personality. I went from roaming the universe back to the Dannion personality. Ah. Okay, and it's depressing. Trust me, to come back to be me again, Art.
 
 [01:47:57] Art Bell:  
 Yeah,
