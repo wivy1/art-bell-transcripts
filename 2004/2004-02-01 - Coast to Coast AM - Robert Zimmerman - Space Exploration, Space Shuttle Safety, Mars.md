@@ -290,10 +290,10 @@ Yeah. Yes, that's right. I had it back to front. Anyway, I recall him saying tha
 Yeah.
 
 [00:20:29] Caller 6:  
-And so I'm not certain what I think of his predictive abilities. All right.
+And so I'm not certain what I think of his predictive abilities.
 
 [00:20:35] Art Bell:  
-Having said that, hold on a moment. All right.
+All right. Having said that, hold on a moment. All right.
 
 [00:20:38] Caller 6:  
 Yeah.
