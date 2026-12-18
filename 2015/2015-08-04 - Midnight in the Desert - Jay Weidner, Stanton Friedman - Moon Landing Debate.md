@@ -15,7 +15,7 @@ And I might add that the cameraman does what I would have done. He gets behind t
 
 Okay, so once again, just so that you listen to the words and know that I wasn't actually dedicating this to Donald Trump, it was tongue in cheek. It was actually about everybody coming to America. If you listen to the words, it's rather plain actually. I say nevertheless Thursday's debate is going to be worth the watch,  worth the price of admission. Have no idea what's going to happen. Anyway, listen a little bit if you would to the words, and understand that I was trying to imply that the Donald, or no Donald, baby, we're America, and they're coming. That's it, Keith. Let it roll.
 
-[00:11:20] Ross Mitchell:  
+[00:11:20] Ross Mitchell (recording):  
 Want to take a ride? From the high desert and the Great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:11:37] Art Bell:  
@@ -219,7 +219,7 @@ The head of Iran's Cultural Heritage and Tourism Organization believes that in a
 
 Last night on Dark Matter News, we reported the sad news of the savage murder of the traveling robot known as Hitchbot. Hitchbot was traveling in Philadelphia after safely touring Canada, Germany and the Netherlands. Today, footage of what is claimed to be the final moments of the traveling robot Hitchbot has been released, but there are suspicions of a cruel prank. Popular local vlogger Jesse Wellens, who was among the last people to see Hitchbot alive on Saturday, together with another vlogger Ed Bassmaster, claimed Monday that he had acquired footage of the attack. Hitchbot, which was designed as a social experiment project to see if humans can empathize with a helpless child-sized machine that needed their help to get around, was found decapitated last Saturday after a brutal attack in Philadelphia. The video uploaded to Snapchat shows a man in a backwards hat and a Philadelphia Eagles jersey, identifying him as number 12, Randall Cunningham, a quarterback for the NFL team in the 1980s and early 90s. The video shows someone having ripped off the robot's arm and stomping on something obstructed from the view twice. No motive for the attack was apparent from the footage. There is speculation that the video may have been made by Wellens himself as a prank. Bassmaster, who was with Wellens during the encounter, often wears an oversized number 12 Philadelphia Eagles jersey while acting as an alter ego character. Hitchbot was created by Canadian researchers, Professor Frauke Zeller from Ryerson University. It relied on its goofy appearance and limited means of communications, powered by a special computer program, to steal rides from humans. He stole plenty of hearts too along the way. Check out `DarkMatterNews.com` for a look at the videos in question and decide for yourself, fake or prank. I'm Leo Ashcraft for Dark Matter News.
 
-[00:34:22] Ross Mitchell:  
+[00:34:22] Ross Mitchell (recording):  
 Want to take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-92-225-5278.
 
 [00:34:43] Art Bell:  
@@ -441,7 +441,7 @@ What's your reaction then to Ben Rich's statement that they're 70 years ahead of
 [00:50:42] Art Bell:  
 All right, guys, hold tight, hold tight. We'll get to that. We'll be right back. This is midnight.
 
-[00:52:27] Ross Mitchell:  
+[00:52:27] Ross Mitchell (recording):  
 Midnight in the desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD 55. That's MITD 55.
 
 [00:52:39] Art Bell:  
@@ -689,7 +689,7 @@ Dark Matter News: A massive sinkhole has swallowed up an intersection in Brookly
 
 The fabled Bishopville, South Carolina swamp creature, known as Lizard Man, appears to have surfaced again Sunday afternoon. Sarah, a Sumter woman who says she went to church with a friend Sunday morning, stepped out of the sanctuary to see the lizard man running along the tree line. So she did what anyone else would do. She took a picture with her phone. She says they were just a mile or so from Scape Ore Swamp, the site of a similar spotting of what may also be the lizard man in May. A man who asked not to be identified submitted a short video of what he thought was the lizard man Monday morning. He said he took the video in May while coon hunting, but kept its existence quiet until he saw the reports of lizard man outside a church. Scape Ore Swamp is the area where most of the lizard man sightings over the last 30 years have been focused. Yes, there's quite a lot of local lore surrounding the reptilian humanoid, including the first sighting in the summer of 1988. There have been searches by Destination Truth and Mysteries at the Museum as recently as 2013. In a 2014 episode of Ancient Aliens, the lizard man was mentioned. The tales have been documented in a cryptology book titled Lizard Man: The Story of the Bishopville Monster. But the creature has not been seen in more than a decade. Until now, possibly creating yet another ripple in the swampy waters around Bishopville. I'm Leo Ashcraft for Dark Matter News.
 
-[01:24:29] Ross Mitchell:  
+[01:24:29] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:24:44] Art Bell:  
@@ -923,7 +923,7 @@ Yup.
 [01:44:01] Art Bell:  
 Okay. All right. Yup. This is Midnight in the Desert. I'm Art Bell.
 
-[01:45:10] Ross Mitchell:  
+[01:45:10] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:45:21] Art Bell:  
@@ -1214,7 +1214,7 @@ Good.
 [02:01:17] Art Bell:  
 Okay. All right, you two, hold tight. We're at a break point. Stanton Friedman, Jay Weidner, my guests. We're discussing now all kinds of things. At the moment, it seems radiation levels. I'm Art Bell and this is Midnight in the Desert.
 
-[02:03:16] Ross Mitchell:  
+[02:03:16] Ross Mitchell (recording):  
 What's said in the dark stays in the dark. Call Midnight in the Desert at 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:03:28] Art Bell:  
@@ -1323,7 +1323,7 @@ It's a ghost town and former city in Ottawa County, Oklahoma. Formerly a major n
 
 Surgeons in Manchester have performed the first bionic eye implant in a patient with the most common cause of sight loss in the developed world. Ray Flynn, age 80, has dry age-related macular degeneration, which has led to the total loss of his central vision. He is using a retinal implant, which converts video images from a miniature video camera worn on his glasses. He can now make out the direction of white lines on a computer screen using the retinal implant. Mr. Flynn said he was delighted with the implant and hoped in time it would improve his vision sufficiently to help him with day to day tasks like gardening and shopping. The images from his glasses are converted into electrical pulses and transmitted wirelessly to an array of electrodes attached to the retina. The electrodes stimulate the retina's remaining cells, which send the information to the brain. In a test two weeks after surgery, Mr. Flynn was able to detect the pattern of horizontal, vertical and diagonal lines on a computer screen using the implant with his eyelids closed. Macular degeneration can be a devastating condition, and many people are now affected as we live longer. These are early trials, but in time this research may lead to a really useful device for people who lose their central vision. I'm Leo Ashcraft for Dark Matter News.
 
-[02:17:23] Ross Mitchell:  
+[02:17:23] Ross Mitchell (recording):  
 Want to take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:17:34] Art Bell:  
