@@ -21,7 +21,7 @@ Now this is interesting. This comes from the following comes from Whitley Strieb
 
 And this email, Art, this last weekend, you mentioned that it was strange that in other countries, if people see UFOs, they report them to the military, and we don't do that here in the United States. I know why. Well, he's right. I did say that in other countries, like South America, for example, and much of Europe, people will call the military if there's a UFO here in the U.S. No, and there is a good reason why. Carlene writes, there's no number. So you'd have to guess which agency are they listed in your local phone book, the one, which one of their many offices and so forth. Chances are you'd get a lower-level clerk, maybe an enlisted person who wouldn't know what to do with a phone call. Wasn't included in their training, so they'd leave a message for someone who'd probably think the whole thing was a joke. But we do have our local law enforcement that do get such calls. I think a lot of people used to call their local radio stations, but that's become a joke with all the mergers. I tried to call a local station about something big happening in the San Diego area. Just kept getting told the news department wasn't in, or the phone line doesn't even get answered. So that's a pretty good point, isn't it? There's really nobody in the military that you can call. Really, no one. I have made or tried to make such calls in the past, and I had a little bit of luck, but not a lot. And generally, you don't get past the night duty officer or somebody like that. So we don't in this country. Civilians don't really communicate directly with their military, do they anymore? There may have been a day in America where that was once routinely done, and if you had a question that would seem to bear on something the military might know about, you could call them. But a good point is made here. Who would you call now? There is no real office to report unidentified flying objects officially. There's not even anybody investigating them. As a matter of fact, all of that ended with Project Blue Book. If you believe that, I've got a river that you might want to consider purchasing. Of course, they're investigating, but there's no public admission of this, nor is there any agency that you can pick up the telephone and call, as you would with a crime, if you thought it was interstate, you'd call the FBI, right? Federal crime or a local crime. But where do you report a UFO? You can't. There is really nowhere. There's Peter Davenport, of course, the UFO Reporting Center, NIDS, perhaps. But and that's fine. Thank goodness we've got at least that. But none of it is even remotely official. Even though NIDS, of course, has people that can go out and investigate such claims when they are backed up by something physical, for example. That certainly tempts them. But nobody in the military-you can't pick up the phone, say, "Would you give me the military's UFO investigation number, please?" They're not going to give you that number. Because there is no such thing. All right, we're gonna do open lines in the half hour coming up, so you're gonna want to listen very carefully for the numbers coming up. They are a little different on the weekend. Open lines means anything at all you want to talk about, whatever it may be. We're that close, and it's coming
 
-[00:22:55] Ross Mitchell:  
+[00:22:55] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033 from west of the Rockies. Call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:37] Art Bell:  
@@ -661,7 +661,7 @@ Absolutely.
 [01:03:56] Art Bell:  
 You can virtually publish something. So, have slander and libel laws, for example, caught up with the internet? Does somebody have to be? Suppose they write under their own name, and they slander somebody. Do they are they then legally responsible for that slander as they would be if it were a published story in a newspaper? Hold the answer to that question, Lauren. We'll be right back.
 
-[01:04:58] Ross Mitchell:  
+[01:04:58] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
 
 [01:06:19] Art Bell:  
@@ -961,7 +961,7 @@ Exactly, it could cost you more to manage the infrastructure for doing that than
 [01:25:19] Art Bell:  
 That's fascinating. Well, where if you were the government and you wanted a piece of the internet, where would you get it? Consider that, Lauren. We're at the top of the hour. Lauren Weinstein is my guest. We're discussing the internet. It's fascinating. On the internet, you can be anything you want to be right now, and a lot of people want to be a lot of different things. Some of them not too tasteful. It's a strange but necessary place to modern life.
 
-[01:27:00] Ross Mitchell:  
+[01:27:00] Ross Mitchell (recording):  
 Call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:17] Art Bell:  
@@ -1729,7 +1729,7 @@ China or anywhere.
 [02:30:06] Art Bell:  
 All right, hold on. Trying to give you an idea of the world you're living in right now. How do you like it? Lauren Weinstein is my guest, and in the middle of the night, in the middle of a hot one, this is Coast to Coast AM. I'm Art Bell.
 
-[02:31:46] Ross Mitchell:  
+[02:31:46] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:26] Art Bell:  
