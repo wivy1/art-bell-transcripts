@@ -317,7 +317,7 @@ But that was just an outline of an idea, and Velikovsky never really drew out al
 
 Now, the result of that was that I actually arrived at a very unified theory of ancient mythology. It's highly Velikovskian, but it's not strictly Velikovskian. I did come to the conclusion that Velikovsky's Venus and Mars scenarios in the 1500 BC time frame, and then the 700 BC time frame, that those have to be reconsidered, and that there is actually something like a myth-making epoch in which the primary themes of myth originated, and this myth-making epoch was prior to the dawn of civilization.
 
-Now, the reason why mentioning this point specifically is this myth-making epoch, I do now firmly believe, as the age in which all of the great mythical traditions originated, and that the most traumatic experiences in the history of mankind were involved in this period of time. It was a completely different natural order. The planet Saturn did indeed, exactly as Velikovsky claimed, dominate the sky at that time.
+Now, the reason why mentioning this point specifically is this myth-making epoch, I do now firmly believe, can be regarded as the age in which all of the great mythical traditions originated, and that the most traumatic experiences in the history of mankind were involved in this period of time. It was a completely different natural order. The planet Saturn did indeed, exactly as Velikovsky claimed, dominate the sky at that time.
 
 Now I found some really extraordinary things that I had never anticipated. One, for example, was that in a number of ancient languages, the words in those languages for sun, the- these are words that are translated as sun, such as the Greek Helios or the Latin Sol, or the Assyrian Babylonian Shamash, those words for sun were the names of the planet Saturn in those ancient languages.
 
@@ -904,7 +904,7 @@ All right.
 [01:24:47] Dave Talbott:  
 Well, the twelve signs of the zodiac, I personally believe, are late, sir. But the astronomical or celestial origins of the the great myths of the world, I have no doubt of that.
 
-The first expressions of the religions were intimately tied to these great mythical traditions. The religions were entirely cosmic in their original orientations, and I mentioned earlier the the myth of the original superior sun god. And those religions generated or worshipped that ancient celestial power around the world. There really is no question on that, and I'd be happy to talk further on that if there's specific questions that anybody has in that area.
+The first expressions of the religions were intimately tied to these great mythical traditions. The religions were entirely cosmic in their original orientations, and I mentioned earlier the the myth of the original superior sun god. And those religions venerated or worshipped that ancient celestial power around the world. There really is no question on that, and I'd be happy to talk further on that if there's specific questions that anybody has in that area.
 
 [01:25:33] Art Bell:  
 Well, what would be the best example you could give us of of that tracing some of the modern religions?
@@ -1011,7 +1011,7 @@ Well, it is Velikovsky, and it's just-
 [01:36:33] Dave Talbott:  
 It's a Velikovskyan idea, certainly. I mean, it has that that motif to it, and I'd be interested in seeing when people have something to suggest relative to disaster and so on, I'd be interested in seeing the nature of the reasoning. I do think we have to apply normal rules of logic and demonstration, and not not fall into the trap of just simply speculating on a subject randomly. And we do see a lot of that when it comes to this type of subject.
 
-So I'm personally I'm very reluctant to make statements relative to anticipated disasters. That that the solar system has been unstable in very recent times is enough of a warning to us. And beyond that, I think that we have to we have to speak with some in hand, and so on.
+So I'm personally I'm very reluctant to make statements relative to anticipated disasters. That that the solar system has been unstable in very recent times is enough of a warning to us. And beyond that, I think that we have to we have to speak with some evidence in hand, and so on.
 
 [01:37:31] Art Bell:  
 All right, from Al at the University of Arizona. "I'd like to ask Dave if he's looked into historical India because they understood astronomy to be to a very high degree. India is also where the Greeks learned science. This was during Alexander the Great."
