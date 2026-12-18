@@ -286,7 +286,7 @@ Yeah. I was thinking if you knew anybody that would trade like the meteor for li
 [00:19:23] Art Bell:  
 You want a Tickle Me Elmo? Yeah, that seems like that seems like a very cheap trade to me, sir. You're selling out cheap. I mean, NASA says if we find the big green meteorite, you get $5,000, and you could tickle yourself to death for five grand. So, I don't know. You decide. Tickle Me Elmo doll. From the high desert, this is CBC.
 
-[00:19:57] Unknown Speaker 2 (recording):  
+[00:19:57] TRN/CBC network ID (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:20:14] Ross Mitchell (recording):  
@@ -805,7 +805,7 @@ No.
 [00:38:15] Art Bell:  
 No,
 
-[00:38:15] Unknown Speaker 3:  
+[00:38:15] Unknown Speaker 2:  
 No.
 
 [00:38:16] Caller 9 (James):  
@@ -844,7 +844,7 @@ Thank you.
 [00:39:05] Art Bell:  
 Thank you very much. All right, we're going to break here at the top of the hour. You're listening to the CBC Radio Network, American Style.
 
-[00:39:28] Unknown Speaker 4 (recording):  
+[00:39:28] Unknown Speaker 3 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:40:29] Ross Mitchell (recording):  
@@ -1268,7 +1268,7 @@ Yes, but the organization that that pulled the stats
 [01:00:00] Art Bell:  
 Yeah. Okay. I've already got you. I've got a a question for you, sir. Sure. Yes. And I'll let you consider it during the break if you can hold on. And that is, not so much arguing about the increase in drug use, but the why of it. Why people are driven today more than ever to use drugs. Think about that. We'll be right back to you. This is CBC.
 
-[01:00:32] Unknown Speaker 5 (recording):  
+[01:00:32] TRN/CBC network ID (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:00:44] Art Bell (recording):  
@@ -1534,7 +1534,7 @@ That's some kind of hole. Well, there's nothing natural about it, of course. Tha
 [01:25:21] Art Bell:  
 This is the American CBC Radio Network.
 
-[01:25:42] Unknown Speaker 6 (recording):  
+[01:25:42] Unknown Speaker 4 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll-free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:26:56] Ross Mitchell (recording):  
@@ -2047,7 +2047,7 @@ Order.
 [01:44:47] Art Bell:  
 Yes, I'm going to be part of the ruling class. Thank you. Oh my God. We'll be right back. This is CBC.
 
-[01:45:05] Unknown Speaker 7 (recording):  
+[01:45:05] TRN/CBC network ID (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:45:16] Ross Mitchell (recording):  
@@ -2683,7 +2683,7 @@ Thanks, sir.
 [02:06:53] Art Bell:  
 Right, thank you. From a member. We'll be right back. Here's a little song about the devil. That's right, is.
 
-[02:07:51] Unknown Speaker 8 (recording):  
+[02:07:51] Unknown Speaker 5 (recording):  
 You’re listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:08:59] Ross Mitchell (recording):  
@@ -3268,7 +3268,7 @@ Please send me a copy of that. I think it's because there's so many cat lovers a
 [02:26:44] Art Bell:  
 That's true. Thank you very much for the call. And my cat Comet, by the way, Comet Report, is doing so well. Comet now spends 80% of his time out with the rest of us, as opposed to being under the bed, it used to be the other way around. You would only come out when people went to sleep. Now, Comet comes out and is becoming a social cat. I mean, not completely social, mind you. He has yet to intentionally come up and rub up against me, but that day is coming. That day is coming, and I can pick him up and I can cuddle him. It's a really weird thing. I can pick Comet up and cuddle him, but he doesn't like sitting on laps. But boy, if you cuddle him, he'll start to purr. Ooh, Comet is my wild cat, and when I say wild, we're talking 10 on a scale of 10. This cat was get me near a human, and I'm going to bite him and scratch him and die if I have to stay, you know, that kind of wild. So that's a long way. We've come a long way. It's been about what nine or ten months. Breaking here at the bottom of the hour. I'm your trilateral guy at CBC.
 
-[02:28:18] Unknown Speaker 9 (recording):  
+[02:28:18] TRN/CBC network ID (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:28:53] Ross Mitchell (recording):  
@@ -3399,7 +3399,7 @@ Talk
 [02:32:58] Art Bell:  
 About dumb.
 
-[02:33:00] Unknown Speaker 10:  
+[02:33:00] Unknown Speaker 6:  
 Dumb.
 
 [02:33:02] Caller 51:  
@@ -3933,10 +3933,10 @@ Well, you're wonderful, Art, and thanks for your, your keeping me awake all nigh
 [02:47:32] Art Bell:  
 All right, my friend. Take care, and report immediately to the John Birch Society. All right. Well, we're going to pause here. And again, if you want proof of my power in my recent trilateral association, check out the Las Vegas Sun newspaper. I ordered them to print an article. You'll see it.
 
-[02:48:10] Unknown Speaker 11 (recording):  
+[02:48:10] Unknown Speaker 7 (recording):  
 This is CBC.
 
-[02:48:30] Unknown Speaker 12 (recording):  
+[02:48:30] Unknown Speaker 8 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:49:48] Ross Mitchell (recording):  
@@ -4748,7 +4748,7 @@ But I've seen a drawing of it, and it looks sort of like the down you'd see on a
 [03:08:34] Art Bell:  
 Interesting. All right. Well, listen. I got a break at the bottom of the hour. Thank you very much. Take care. Just for everybody in Ohio. You people be careful out there. It's dangerous.
 
-[03:09:27] Unknown Speaker 13 (recording):  
+[03:09:27] TRN/CBC network ID (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:10:08] Ross Mitchell (recording):  
@@ -4763,7 +4763,7 @@ She? You don't have to answer. There's no need
 [03:10:44] Art Bell:  
 To see. Coming to Boulder City
 
-[03:10:46] Unknown Speaker 14:  
+[03:10:46] Unknown Speaker 9:  
 Too. I'll see your belly dance, dancer, and you can be my.
 
 [03:10:53] Art Bell:  
