@@ -4,7 +4,7 @@
 **Guest:** Richard C. Hoagland  
 **Topics:** LADEE Moon Mission, Lunar Structure Claims, Mars Gale Crater  
 
-[00:01:34] Ross Mitchell:  
+[00:01:34] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the Great American Southwest exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:47] Art Bell:  
@@ -182,7 +182,7 @@ Yeah, I'm listening to you on the other side.
 [00:12:10] Art Bell:  
 So, how about that? No question about Canada anymore, I guess, huh? The Pope, amazingly to me, this is a real wow. The Pope is warning that the Catholic Church's moral structure might fall like a his words house of cards if it doesn't balance its divisive rules about abortion and gays and contraception. My goodness gracious, what kind of Pope is this? He's really going for change. Now I'm married to a Catholic, as you know. And these are indeed serious matters to so many Catholics, you know. Certainly here in the U.S., that's really big news. This Pope is going to make big changes. Okay, you can stop calling in Canada. I see them all. It's okay, we've got it covered apparently. But you know, you'll be welcome to the show. Mexico has trouble. The horror there, you know, storm after storm, and now dirt and rock come tumbling down a hillside. There's 97 dead. They're really going through in Mexico, in Syria, they're moving around chemical weapons like a little shell game. Meanwhile, Al Qaeda militants seized a town near the Turkish border on Thursday after expelling Western-backed rebels from the area, demonstrating the growing power of jihadis. Great, just absolutely great. Al Qaeda militants take a town near the Turkish border. Just perfect. All right, blew away too much time. Richard C. Hoagland is coming up in a moment. My old friend Richard. Richard C. Hoagland is a former NASA consultant and former science adviser to Walter Cronkite and CBS News, all during the epic Apollo missions to the Moon. That must have been so cool. He's author of two best-selling books on his 40 years of intensive research into the possibility of a former ancient solar system-wide high-tech civilization, the Monuments of Mars: A City on the Edge of Forever, and with Mike Bara, Dark Mission: The Secret History of NASA. Hoagland is currently principal investigator of the not-for-profit space research and public policy organization, the Enterprise Mission. It's been a long time coming. Up in a moment, Richard C. "Can you see it now?" Hoagland? So, from space and 29,000 miles above your head, I'm Art Bell, and this is Dark Matter.
 
-[00:16:54] Ross Mitchell:  
+[00:16:54] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:17:08] Art Bell:  
@@ -683,7 +683,7 @@ Dome on the moon. Maybe that's what I'm saying here. Maybe, and if it is a dome 
 [00:42:53] Art Bell:  
 Oh, you caught me!
 
-[00:42:55] Ross Mitchell:  
+[00:42:55] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:43:08] Art Bell:  
@@ -1511,7 +1511,7 @@ So if
 [01:35:24] Art Bell:  
 And that's and that and since I agree with that, hold on, Richard. We're going to do a quick break here. We do have them. The again is it's got to be a matter of trust. And plus, I want you to go to the C. Crane website, the Senta Ally. This is the coolest thing you've ever seen. I'm telling you, trust me. I've taken this ally and the Senta Ally and shown my friends. Every single one of them said, "I have to have it," and that that includes my wife. We went to see Bob and Sue Crane, and Bob demonstrated the Senta. It wasn't out yet, you know. It was just getting started, and my wife saw it, and my wife started jumping up and down, wanting one. And of course, he gave it to her. What it is is a nine-inch. That's all. I had said more. It's only nine-inch. It's a portable stereo oval cylinder speaker that you can carry anywhere you go. It's very lightweight. Fits into a giant pant pocket, actually, backpack, or even a briefcase. Has excellent audio and delivers crisp, full stereo sound that's totally out of this world. The Senta gets together with anything you've got by Bluetooth. You know, just like that. It's got a USB thumb drive if you want an SD card, eighth inch patch cord, and listen with the Ally, you can stream audio via Bluetooth from your phone, tablet, laptop, satellite radio, da da, or any other Bluetooth-enabled device, and it comes out sounding like you're in a concert hall. It's got rechargeable batteries; it'll play for up to 10 hours. How's that? 10 hours on rechargeables. It's you know good for barbecues, out at the beach, trips to the lake. You can leave it on your kitchen counter, and what's on that little cell phone sounds like an orchestra. Trust me. Call them now. 800-522-8863. That's 800-522-8863. Operators are sitting around right now, waiting for you to call. And by the way, after you get the set and try it, you call me on the air and tell everybody how it sounds. All right? And they've got a free catalog too. `ccrane.com`. It's awesome stuff. Richard C. Hoagland is my guest, and yes, we're having a discussion. It's called a talk show.
 
-[01:39:07] Ross Mitchell:  
+[01:39:07] Ross Mitchell (recording):  
 Want to take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS Very Large Signal, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:39:22] Art Bell:  
@@ -1853,7 +1853,7 @@ Well, George is an honorable man.
 [02:02:15] Art Bell:  
 We can take a break here, and then you know I do want to go to the next photograph. The next photograph is the launch with the frog, and I actually don't know the whole story. I've seen the picture, but it's awesome. So we'll do that when we come back. From the high desert, this is Dark Matter.
 
-[02:04:17] Ross Mitchell:  
+[02:04:17] Ross Mitchell (recording):  
 To be part of Dark Matter this night, please direct your finger digits to dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:04:27] Art Bell:  
@@ -2429,7 +2429,7 @@ Go phone.
 [02:29:27] Art Bell:  
 So our phone number here at Dark Matter is 855-REAL-UFO. It's easy 1-855-REAL-UFO or 1-855-732-5836. We are now officially taking calls. So be my guest. There really is a lot to talk about. All I ask is if you want to disagree, be polite. You may be bit strident as I have been, but be polite, all right? Richard C. Hoagland is my guest. It's been one whale of a night, and I bet it's going to get even better. Dark Matter in the nighttime, coming to you from the high desert and the great American Southwest.
 
-[02:31:44] Ross Mitchell:  
+[02:31:44] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO at 1-855-732-5836.
 
 [02:31:58] Art Bell:  
@@ -2897,7 +2897,7 @@ A view of the Earth, and if you want a view of the Earth, you need lots and lots
 [02:55:44] Art Bell:  
 Gotcha. Yeah, it'd be gorgeous, absolutely gorgeous. Okay, Richard, we're going to pause here and this one's for you, all the way. And number nine, definitely for number nine. In the nighttime, you're listening to Dark Matter. I'm Art Bell, and this is Extra Terrestrial Radio.
 
-[02:57:39] Ross Mitchell:  
+[02:57:39] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:57:51] Art Bell:  
@@ -3259,7 +3259,7 @@ The current Curiosity mission has a very complicated gadget inside called the SA
 [03:19:02] Art Bell:  
 All right, all right, Richard, sit tight. We've got a short break ahead. You're listening to Dark Matter, and I must say, number nine, number nine, number nine. If you see any photograph on my website, `artbell.com`, this picture, number nine. My goodness, it's just about got me.
 
-[03:21:01] Ross Mitchell:  
+[03:21:01] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:21:14] Art Bell:  
