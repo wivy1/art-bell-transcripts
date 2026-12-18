@@ -2307,7 +2307,7 @@ Yes, sir.
 [02:27:00] Caller 45:  
 The icon of nighttime talk radio.
 
-[02:27:02] Unknown Speaker 7:  
+[02:27:02] Art Bell:  
 Icon.
 
 [02:27:03] Caller 45:  
@@ -2472,7 +2472,7 @@ Yes,
 [02:33:15] Caller 47 (Milton):  
 I know where he can get it for eight bucks.
 
-[02:33:17] Unknown Speaker 8:  
+[02:33:17] Unknown Speaker 7:  
 Well,
 
 [02:33:18] Art Bell:  
