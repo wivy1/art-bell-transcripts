@@ -1100,7 +1100,7 @@ Yes, I would. Now, the thing is, though, Art, you have to understand that I thin
 Right.
 
 [01:11:59] James Van Praagh:  
-I have had experiences when I was in Sedona, Arizona, once, where we went out looking for UFOs, and we did see many of them. And at least they were lots different colors in that sky, and they were all seemed to be in some kind of systematic form. And I felt an energy all around me, different energies, and I started tuning myself to that energy. And I was told that these beings were from the Pleiades, these particular beings, and they said, you know, "We don't understand the human beings. You have an element around you called love, yet you don't use it." And that was all they said. That was all they said.
+I have had experiences when I was in Sedona, Arizona, once, where we went out looking for UFOs, and we did see many of them. And at least they were lots of different colors in that sky, and they were all seemed to be in some kind of systematic form. And I felt an energy all around me, different energies, and I started tuning myself to that energy. And I was told that these beings were from the Pleiades, these particular beings, and they said, you know, "We don't understand the human beings. You have an element around you called love, yet you don't use it." And that was all they said. That was all they said.
 
 [01:12:37] Art Bell:  
 By the way, what is it about Sedona and other similar areas that appear very, very powerful special areas? What is it about them? What's-
@@ -1358,7 +1358,7 @@ Just the awareness, Art, that you know you've hurt people, brings you one step f
 Oh, I've thought a lot about it.
 
 [01:31:59] James Van Praagh:  
-Just imagine the people who hurt people have no where the awareness that they hurt someone, no consciousness that they hurt someone. Think of where they're at.
+Just imagine the people who hurt people who have no awareness that they hurt someone, no consciousness that they hurt someone. Think of where they're at.
 
 [01:32:07] Art Bell:  
 Well, that you know, if it's like our legal system, they probably aren't held responsible. Just those of us who know what we've done and feel it and feel guilt that now we're going to get clobbered, you know we did it with premeditation.
