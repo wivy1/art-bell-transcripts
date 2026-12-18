@@ -44,7 +44,7 @@ Steensen, Danish.
 Steensen, Steensen. I might be able to do that. Steensen.
 
 [00:34:10] Robert Steensen:  
-Yeah, it's kind of semis arranged if you look at it.
+Yeah, it's kind of semis arranged if you look at it hard.
 
 [00:34:13] Art Bell:  
 All right, all right. I'll work. Now you've worked for Hard Copy?
@@ -632,7 +632,7 @@ And somehow you managed to actually speak to the president-
 Face to face.
 
 [01:04:42] Art Bell:  
-Yes. Yeah. There's a you know there's a religious fellow who does that at every inauguration. CNN covered that. Somehow he always gets to the president, despite the Secret Service's best efforts. He gets right up and shakes hands with the president. Incidentally, folks, the picture of Dean Kamen that we've got a link to, assuming that link is still up and they don't yank it, we've saved the photograph. If they do, the picture is of Dean Kamen himself sitting in it next to President Clinton. Correct, Robert?
+Yes. Yeah. There's a you know there's a religious fellow who does that at every inauguration. CNN covered that. Somehow he always gets to the president, despite the Secret Service's best efforts. He gets right up and shakes hands with the president. Incidentally, folks, the picture of Dean Kamen that we've got a link to, assuming that link is still up and they don't yank it. We've saved the photograph if they do. The picture is of Dean Kamen himself sitting in it next to President Clinton. Correct, Robert?
 
 [01:05:12] Robert Steensen:  
 That is absolutely correct.
