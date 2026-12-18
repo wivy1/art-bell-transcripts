@@ -217,7 +217,7 @@ Billy Meier.
 Billy Meier.
 
 [00:21:32] James W. Deardorff:  
-Huh. And that got me interested in looking into more and more things, and I came across this document called the Talmud of Jmmanuel. Its translation, anyhow. And at that time, it was still only in German language, and we're struggling to translate it into English. But it purports to be the true teachings of Jesus. I know there's a lot of channelings around that purport to do the same thing, and they all differ from one another. But this one has much more the ring of proof to it.
+Huh. And that got me interested in looking into more and more things, and I came across this document called the Talmud of Jmmanuel. Its translation, anyhow. And at that time, it was still only in German language, and we're struggling to translate it into English. But it purports to be the true teachings of Jesus. I know there's a lot of channelings around that purport to do the same thing, and they all differ from one another. But this one has much more of the ring of truth to it.
 
 [00:22:04] Art Bell:  
 How did you, Jim? How did you come upon this document? How did you get it?
@@ -247,7 +247,7 @@ It was always discovered in 1963. Yeah.
 Right. All right. So you came upon this document written mostly in German.
 
 [00:24:01] James W. Deardorff:  
-Yeah, it's written in- it's been translated from the original Aramaic, with the help of this piece to learn and understood the Aramaic into Meier's language, which is German or Swiss German.
+Yeah, it's written in- it's been translated from the original Aramaic, with the help of this priest who learned and understood some Aramaic into Meier's language, which is German or Swiss German.
 
 [00:24:11] Art Bell:  
 Mm-hmm.
@@ -1342,7 +1342,7 @@ Yeah, the concept of the devil doesn't appear in the Talmud of Jmmanuel. That is
 The word Talmud. What does that translate mean?
 
 [01:36:37] James W. Deardorff:  
-I think it's when I looked up the Jewish word that goes back even before the Talmud of Jerusalem or the Talmud of Babylonia, to have the meaning original meaning in Aramaic or Hebrew of teachings received by a disciple, and so this would be teachings received by the disciple who wrote the Talmud of Jmmanuel, detailing Jmmanuel's experiences and teachings.
+I think it's when I looked it up, it's a Jewish word that goes back even before the Talmud of Jerusalem or the Talmud of Babylonia, to have the meaning original meaning in Aramaic or Hebrew of teachings received by a disciple, and so this would be teachings received by the disciple who wrote the Talmud of Jmmanuel, detailing Jmmanuel's experiences and teachings.
 
 [01:37:07] Art Bell:  
 All right, we've got about a minute on the wild card line. You're on the air with Professor Deardorff. Hi.
