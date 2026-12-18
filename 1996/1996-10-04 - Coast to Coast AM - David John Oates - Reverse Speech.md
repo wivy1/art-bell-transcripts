@@ -1350,7 +1350,7 @@ It would be the end of a lot of things as we know it. You know, a lot of end tim
 [01:16:05] Art Bell:  
 All right, we'll get to that. Stay right where you are. Rest. We'll be right back. This is CBC. I'm Art Bell. Stay right there.
 
-[01:16:15] Ross Mitchell:  
+[01:16:15] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [01:16:32] Art Bell:  
