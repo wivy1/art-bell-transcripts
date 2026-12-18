@@ -286,7 +286,7 @@ Oh, thank you, thank you. Believe it. Thank you, thank you. Finally, somebody wi
 It is beautiful. I mean,
 
 [00:32:48] Art Bell:  
-Is it exactly what I said? Either half materialized or half dematerialized. One or the other.
+Now, is it, is it exactly what I said, either half materialized or half dematerialized, one or the other?
 
 [00:32:55] Caller 5 (Jason):  
 I don't know, but it's giving me chicken skin just thinking about it. Yeah. I looked at it and I was like, "Wow, that is crazy." It looks like a girl to me.
