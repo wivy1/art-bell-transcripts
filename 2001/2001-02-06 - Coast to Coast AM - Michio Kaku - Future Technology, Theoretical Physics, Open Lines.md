@@ -1673,7 +1673,7 @@ Nothing, hyperspatial nothing, right?
 We do have to talk a little bit about the possibility of creation at that point, don't we? In other words, creation is equally possible with anything else you can imagine.
 
 [02:17:35] Michio Kaku:  
-That's right. There could be genesis happening all the time, even as we speak. Universes might be being created, and every time we see a black hole, and we've documented now 38. That's the latest tally now. 38 black holes in outer space. They may actually be gateways to a baby universe out there. In fact, that was the title of Stephen Hawking's latest book, *Black Holes and Baby Universes*. So this is being considered very carefully by physicists. That this could be a model for creation itself, that our universe may have budded, or our universe may have simply popped into existence out of nothing, because it doesn't take much energy to create a universe.
+That's right. There could be genesis happening all the time, even as we speak. Universes might be being created. And every time we see a black hole- and we've documented now 38, that's the latest tally now, 38 black holes in outer space- they may actually be gateways to a baby universe out there. In fact, that was the title of Stephen Hawking's latest book, *Black Holes and Baby Universes*. So this is being considered very carefully by physicists. That this could be a model for creation itself, that our universe may have budded, or our universe may have simply popped into existence out of nothing, because it doesn't take much energy to create a universe.
 
 [02:18:14] Art Bell:  
 So then another dimension could be very close to us.
@@ -1691,7 +1691,7 @@ If you read H. G. Wells' novel, how did the man become invisible? Well, he was b
 Would there be, conceivably, another universe as populated as this one, and very much like or very much different from this one?
 
 [02:19:14] Michio Kaku:  
-Well, we don't know. However, the speculation is that if there's another bubble just a millimeter away from our bubble, yes, we would feel its gravity. It would; this other universe would be invisible, just like the Invisible Man. So it could be a paradigm for dark matter. Now, of course, this is still wild speculation.
+Well, we don't know. However, the speculation is that if there's another bubble just a millimeter away from our bubble, yes, we would feel its gravity. It would- this other universe would be invisible, just like the Invisible Man. So it could be a paradigm for dark matter. Now, of course, this is still wild speculation.
 
 [02:19:32] Art Bell:  
 Sure.
