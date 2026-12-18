@@ -796,7 +796,7 @@ And the freezer was gone.
 [01:23:01] Art Bell:  
 Gone. Hold on, Doctor. We're at the bottom of the hour. We'll be right back. This is Coast to Coast AM.
 
-[01:23:18] Unknown Speaker 1:  
+[01:23:18] KOMO Station ID:  
 KOMO News Talk 1000, KOMO, Seattle's news, traffic and weather station.
 
 [01:23:25] Eric Heintz:  
