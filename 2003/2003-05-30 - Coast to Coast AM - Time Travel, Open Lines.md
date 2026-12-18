@@ -612,7 +612,7 @@ Yes, in 1988.
 By how did it happen?
 
 [00:46:16] Caller 6 (Nunnehi):  
-I went to bed. I went to sleep. I woke up early morning hours. Everybody asleep, and my bedroom door was open, and I knew I must walk. I must get out of bed and walk down the hall. And when I went down the hall to the entry hall, the front door was open, and I knew I was going to go meet ghosts-people who had died. I understood, in my understanding, in my understanding, they were-I thought of them as ghosts. I thought it was going to be extremely boring. Not happy about this.
+I went to bed. I went to sleep. I woke up early morning hours. Everybody asleep, and my bedroom door was open, and I knew I must walk. I must get out of bed and walk down the hall. And when I went down the hall to the entry hall, the front door was open, and I knew I was going to go meet ghosts-people who had died. I understood, in my understanding, in my understanding, they were-I thought of them as ghosts. I thought it was going to be extremely boring. I'm not happy about this.
 
 [00:46:58] Art Bell:  
 Meeting dead people? Yeah, I mean, why did you? First of all, why, even with what happened, would you have a knowing that this was what was going to occur?
@@ -1448,7 +1448,7 @@ Oh yes,
 That's really why I'm calling.
 
 [01:38:01] Art Bell:  
-Saw right.
+Sorry.
 
 [01:38:02] Caller 17 (Joe):  
 You know, George, the past couple of weeks has raised some interesting questions about it.
@@ -1607,7 +1607,7 @@ And yeah, and I saw a crash, and it was a mortal wound to the driver. And I call
 Okay, this would be more commonly referred to as precognition. You saw something that was about to happen. I suppose, in a sense, that's time travel, isn't it? Precognition. I had one experience like that only, and so you made a call.
 
 [01:44:10] Caller 18 (Steve):  
-Yes, I told mom, and so I said, “Let me know what happens,” because I saw something very frightening, and indeed, everything I saw was what happened about two hours later. And as far as space shows concern, I'm one of those people that every time you have a guest on, I've had almost every experience that most of your guests have. It's just been like that my whole life since I was a small kid.
+Yes, I told mom, and so I said, “Let me know what happens,” because I saw something very frightening, and indeed, everything I saw was what happened about two hours later. And as far as spatial is concerned, I'm one of those people that every time you have a guest on, I've had almost every experience that most of your guests have. It's just been like that my whole life since I was a small kid.
 
 [01:44:37] Art Bell:  
 Well, I've been on the air a long time, had a lot of guests. That would mean that you are a very experienced person, indeed.
@@ -1667,7 +1667,7 @@ But the first person told me was a very religious person, and they told me that 
 Second,
 
 [01:48:37] Caller 18 (Steve):  
-This was in Princeton, New Jersey. The second person said it to me was in a place called Oat, South Carolina, when I went to Darlington to see an auto race.
+This was in Princeton, New Jersey. The second person said it to me was in a place called Oates, South Carolina, when I went to Darlington to see an auto race.
 
 [01:48:47] Art Bell:  
 Uh huh. But you were telling me you were on a ship. Get to that part.
@@ -1727,7 +1727,7 @@ And there were streaks across the stars that were not stars.
 What happened to these photographs?
 
 [01:51:00] Caller 18 (Steve):  
-Me.
+Excuse me?
 
 [01:51:00] Art Bell:  
 The photographs. What happened to them?
@@ -2573,7 +2573,7 @@ Way to go!
 Real quick question first before I get to my point. I have a book on non-surgical back care that I'd like to send you. And how do I go about getting that to you?
 
 [02:33:44] Art Bell:  
-Well, I suppose if you send it to the network and don't ask me for an address because I don't have one right here, send it to the network. You know they're very well known, Premiere Radio in Los Angeles. You'll find a way; it'll get to me.
+Well, I suppose if you send it to the network and don't ask me for an address because I don't have one right here. I don't know. Send it to the network. You know they're very well known, Premiere Radio in Los Angeles. You'll find a way; it'll get to me.
 
 [02:33:58] Caller 26 (Kathleen):  
 Oh, okay, that'd be fine. Yeah, I fell off a telephone pole myself, so I understand about trauma injury.
@@ -2894,7 +2894,7 @@ Correct. The other item is that space and time, in fact, do have a similarity be
 Yes,
 
 [02:45:31] Caller 29 (David):  
-And that creates space. Now, at times when I'm driving a cab, and I notice that I'm putting in a lot of people and delivering them, and as time appears to be going very slow because I look at the clock and I see that I've done more in say two hours than I would normally do in twelve. And then it seems about six and a half hours later, it begins to catch up with itself, and everything goes back normal.
+And that creates space. Now, at times when I'm driving a cab, and I notice that I'm putting in a lot of people and delivering them, and this time appears to be going very slow because I look at the clock and I see that I've done more in say two hours than I would normally do in twelve. And then it seems about six and a half hours later, it begins to catch up with itself, and everything goes back normal.
 
 [02:46:05] Art Bell:  
 Huh? That's really intriguing. Again, that's very much like another caller was telling. So you know, Phil got zapped by the lightning with a telephone. He was pushed out, and then the reverse process seemed to ensue, and he very quickly, in an increasing way, increasing exponentially in speed, came back, zap like that. So pretty interesting. As you consider the nature of time and the possibility of time travel, all of this is absolutely riveting, and it's been something that I've been studying perhaps more than I've even mentioned to you or that you've imagined as you've listened to my program. I've spent a fair amount of time on it and have some devices that I'm ever so tempted to test myself, and that was plural, as in more than one device. Sort of a little tantalizing place to leave it, huh? It has been an absolute pleasure hosting for these last couple of days. George will be back with you, I trust, on Monday. Certainly, I believe that to be so. I think he is scheduled to be back in his chair again, and it's just been an awful lot of fun. You know, it's one of those things that somebody once told me is in your blood, radio. That is, and as you know, it's securely in my blood. It runs, it runs like the SARS virus through my blood. So I'll be back again. You can depend on that. Thank you all. What a wonderful night. Friday nights, Saturday mornings are great. I think we'll let Crystal take us out as usual. Y'all take care now. From the High Desert, I'm Art Bell.
