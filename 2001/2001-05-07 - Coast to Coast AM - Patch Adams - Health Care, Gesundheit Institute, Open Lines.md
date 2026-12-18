@@ -263,7 +263,7 @@ What was the traditional medical community's, and I mean local to you at that ti
 No idea.
 
 [00:26:33] Art Bell:  
-No idea. They never gave you feedback. You never heard whether they liked what you were doing.
+No idea? They never gave you feedback? You never heard whether they liked what you were doing?
 
 [00:26:38] Patch Adams:  
 Well, I mean, if they don't like you, they would sic the medical society on you. So we never had any problems, and we were very friendly and fun to be with. We and so we made friends with a lot of doctors. We were also doctors that would make home visits, which we were the only doctors at that in this area that made home visits. So we were appreciated, and it was the fact that we really wanted to build a hospital that made us stop seeing patients.
