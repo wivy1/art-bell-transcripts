@@ -520,7 +520,7 @@ So at this point, we'll just go ahead and pick it up as the tapes begin.
 [00:34:49] Art Bell:  
 All right. Here we go.
 
-[00:34:53] Unknown Speaker 1 (recording):  
+[00:34:53] Royanne (recording):  
 County Dispatch, may I help you?
 
 [00:34:54] Unknown Speaker 2 (recording):  
@@ -691,19 +691,19 @@ Why don't you call the air base and see if they got-
 [00:38:00] Unknown Speaker 1 (recording):  
 I'm stroking the hell out of this guy. Was it moving at slower speed? Did it dip directly down? I'm gonna start a freaking panic. You guys got freaking UFOs over there?
 
-[00:38:12] Unknown Speaker 5 (recording):  
+[00:38:12] Bob (recording):  
 Yeah, ask them if they got any, uh... Spock's in town.
 
 [00:38:15] Unknown Speaker 1 (recording):  
 Huh?
 
-[00:38:16] Unknown Speaker 5 (recording):  
+[00:38:16] Bob (recording):  
 Ask them if Spock is in town.
 
 [00:38:19] Unknown Speaker 1 (recording):  
 If Doc is in town?
 
-[00:38:20] Unknown Speaker 5 (recording):  
+[00:38:20] Bob (recording):  
 Spock.
 
 [00:38:21] Unknown Speaker 1 (recording):  
@@ -742,7 +742,7 @@ All right, bye-bye.
 [00:39:06] Unknown Speaker 4 (recording):  
 I'll be in the area in about just 30 seconds here. Is there one particular block that's going over one area of the Sampson Road or drive?
 
-[00:39:22] Unknown Speaker 1 (recording):  
+[00:39:22] Royanne (recording):  
 Okay, to our knowledge we've had four different calls and this particular one came over Sampson.
 
 [00:39:30] Unknown Speaker 4 (recording):  
@@ -913,7 +913,7 @@ They're telling me this too, but I mean, it's I mean it's probably some weather 
 [00:47:58] Stacey Adger (recording):  
 I don't know what it is.
 
-[00:47:59] Unknown Speaker 1 (recording):  
+[00:47:59] Royanne (recording):  
 If it was, what the hell would they come to Liberty for? There's no intelligent life in Liberty. Come on now. We're telling everybody they're doing a sequel to the what's that new Star Trek movie, Generation?
 
 [00:48:15] Stacey Adger (recording):  
@@ -943,19 +943,19 @@ Well, we got four calls on it. The last guy said it was a fighter plane. So you 
 [00:48:59] Stacey Adger (recording):  
 I was impressed because I heard the way you dispatched it, and I said she's trying real hard not to break.
 
-[00:49:07] Unknown Speaker 1 (recording):  
+[00:49:07] Royanne (recording):  
 I'm working with the biggest jokers on the force tonight, so it's real hard not to.
 
 [00:49:12] Stacey Adger (recording):  
 You lucky girl.
 
-[00:49:12] Unknown Speaker 1 (recording):  
+[00:49:12] Royanne (recording):  
 Well, if we do run into a UFO, I swear I will call you personally.
 
 [00:49:17] Stacey Adger (recording):  
 Okay.
 
-[00:49:18] Unknown Speaker 1 (recording):  
+[00:49:18] Royanne (recording):  
 We'll give you an exclusive.
 
 [00:49:19] Stacey Adger (recording):  
