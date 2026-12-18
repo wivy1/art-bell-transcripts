@@ -1370,7 +1370,7 @@ Anyway, head up. I applaud you, Matthew, for your book. I think it's a very good
 Well,
 
 [01:54:20] Caller 8 (Jim):  
-One of the nice things about the book because it's a good desire to do that. So you know, I just wanted to say thank you for that.
+One of the nice things about the book is that it's a good desire to do that. So you know, I just wanted to say thank you for that.
 
 [01:54:27] Matthew Stein:  
 One of the nice things about the book is it's a great CYA book. You know, cover your behind. Right. You can have it on your shelf, and even if you haven't really prepared, if things go down, you will be way, way, way better off with my book on the shelf. Now, whether it's just going down for a week, perhaps as a hurricane, perhaps as an earthquake, perhaps as a terrorist act, perhaps just you know something causes the grid to fry for a while, whether it's two days or a week or a month or a year, you're going to be in much better shape if you have my book than if you don't. Naturally, if you have the book, you might become motivated to read some of it and make some preparations, so you're a little bit better prepared than just having the book. But just having the book is a whole lot better than nothing.
