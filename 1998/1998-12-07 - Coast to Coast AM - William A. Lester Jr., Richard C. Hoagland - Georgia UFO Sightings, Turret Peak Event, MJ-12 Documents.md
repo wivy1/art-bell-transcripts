@@ -205,7 +205,7 @@ Because the state police had blocked off all the roads around. You physically co
 [00:17:24] Art Bell:  
 All right, hold on, Richard. We're at the bottom of the hour. We'll be right back. Certainly, the reports of the weather, first the snow and then the dense fog in central Arizona, all those reports are absolutely true. So if something did come down, would we know about it? Probably not. What do we know about an ELF signal? We'll tell you about that coming up.
 
-[00:18:41] Ross Mitchell:  
+[00:18:41] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:19:26] Art Bell:  
