@@ -269,7 +269,7 @@ I have no idea. I've never personally heard of it, but I'm you know most things 
 Okay.
 
 [00:29:58] Art Bell:  
-I mean, they're both giant pressure systems, right? So I would think it could happen that we had that perfect storm off the northeast coast years ago, where two low pressure systems joined. So yeah, I suppose why not?
+I mean, they're both giant low-pressure systems, right? So I would think it could happen that we had that perfect storm off the northeast coast years ago, where two low pressure systems joined. So yeah, I suppose why not?
 
 [00:30:11] Caller 2:  
 Okay. Leading into my prediction, I was having a daydream the other day. I was just kind of dozing off during class, and I was in Florida. I was on vacation, and it was kind of around the end of like October, or sorry, August, even September, like when school usually starts. And I had this dream about an existing hurricane, kind of like joining with another hurricane, kind of like catching up to it,
