@@ -4,7 +4,7 @@
 **Guests:** Jonathan Reed, Robert Raith, Dan McEvoy  
 **Topic:** Alien Encounter Claims  
 
-[00:01:34] Ross Mitchell:  
+[00:01:34] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the Great American Southwest, exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:47] Art Bell:  
@@ -24,7 +24,7 @@ Beirut seems now they've mapped out the trajectory of the rockets that delivered
 
 Let me talk to you for a moment. You trust me, right? I hope you trust me after all these years. It's something called the Senta Ally, and boy, is it an ally! Instead of a little tinny sound coming out of your cell phone, all you do is put your cell phone together by Bluetooth with the Senta Ally, and then you've got music that sounds like a concert hall. I'm not kidding, folks. It sounds that good. I've shown this to my friends, and they all want it, and they and then all their friends want it. It's one of those things you have to see to believe. Go to the `ccrane.com` website and see it. I want you to see it because it's hard to describe. It's kind of a half circle. Anyway, you can carry it anywhere. It's light, powerful, rechargeable. Can accept Bluetooth, USB thumb drives, SD cards, and on and on and on. Anything you want. Full stereo sound that makes a well. It frankly it makes most stereos sound lousy. It's that good. You can take it anywhere. Picnics, room to room, whatever you want, and it'll stay connected by Bluetooth. It is so cool. It is exactly $69.95, which I wouldn't have believed. $69.95. The Senta Ally. If you trust me about cool electronics gadgets, trust me on this. Their number is 1-800-522-8863. That's 1-800-522-8863, the C. Crane Company. And what we're going to do tonight is going right back to near the beginning. I'm Art Bell, and this is Dark Matter.
 
-[00:14:28] Ross Mitchell:  
+[00:14:28] Ross Mitchell (recording):  
 Wanna take a ride from the high desert and the great American Southwest?
 
 [00:14:33] Art Bell:  
@@ -402,7 +402,7 @@ When I finally got enough.
 [00:40:52] Art Bell:  
 No, doctor, hold it right there. Hold it right there. We're going to take a break. My guest is Doctor Jonathan Reed. And I guess I don't have to tell you what you're hearing. This is contact.
 
-[00:42:31] Ross Mitchell:  
+[00:42:31] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:43:09] Art Bell:  
@@ -708,7 +708,7 @@ Right.
 [01:07:13] Art Bell:  
 All right, doctor. Hold it right there. We've got to take a break, and this is some story, and you're far from done, folks. Earlier, when I advertise C. Crane products, I say things like, you know, trust me on this. Well, trust me on this one. It's the FM transmitter, and this so goes with Sirius XM. If you have a Sirius XM receiver, and you buy one of these FM transmitters, and you hook your Sirius up to it, then you can set the FM transmitter to transmit anywhere in the FM band, and everything that's coming over Sirius XM gets retransmitted in the FM band. Now that means you can go to any radio in your house and listen away. Is that smart or what? Now, of course, Sirius XM is not the only thing you can attach it to. You can attach it to your iPhone and play music, iPad, iPod, smartphone, computer, internet radio. Doesn't matter. It'll transmit all of it to the FM radios throughout your house. They say up to 45 feet line of sight. However, we always like to remind you not to attach a 30-inch wire to it for improved distance. We like to remind you not to go to the internet and look up ways you can fiddle with it. It's powered by an AC adapter. Runs on two AA batteries if you want it to. I prefer the AC adapter. Covers the whole FM band. Now, it's $59.95. That's what it says right here: $59.95. Call the C. Crane right now, the C. Crane Company at 1-800-522-8863. The number again: 1-800-522-8863. And don't forget, you can go to `ccrane.com` and you can get a catalog. All right. Well, Doctor Reed is going to be back in a moment, and I don't know about you, but with this story, I need these breaks. You're listening to Dark Matter, exclusively on Sirius XM.
 
-[01:11:09] Ross Mitchell:  
+[01:11:09] Ross Mitchell (recording):  
 Space, the new frontier for Art Bell's Dark Matter. To call the show, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:11:20] Art Bell:  
@@ -1098,7 +1098,7 @@ Well, they were in black suits and they looked like that to me, but I had never 
 [01:37:51] Art Bell:  
 I understand, Doctor. Hold on, we've got to take a break. Doctor Jonathan Reed is my guest. We're crashing websites all over the place. That I know because I'm crashing here. Alien in the freezer story. I'm Art Bell. This is Dark Matter.
 
-[01:39:08] Ross Mitchell:  
+[01:39:08] Ross Mitchell (recording):  
 Dark Matter, much like Sirius XM, is all around you. To beam up with us, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:39:20] Art Bell:  
@@ -1470,7 +1470,7 @@ Okay.
 [02:02:04] Art Bell:  
 See what we can do. We do have numbers and contact information for Robert Raith and the other two witnesses. Whether we can get them through a jammed up phone system, we'll see. I'm Art Bell, and this is Dark Matter.
 
-[02:03:31] Ross Mitchell:  
+[02:03:31] Ross Mitchell (recording):  
 Want to take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS, Very Large Signal, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:03:46] Art Bell:  
@@ -1872,7 +1872,7 @@ Like time had been reversed in that place.
 [02:26:42] Art Bell:  
 Okay, all right, Doctor, hold tight right there. Now we are going to open the lines. If you have a question for Doctor Reed, please give us a call. The number is 1-855-REAL-UFO, or if you wish 1-855-732-5836. Now I am led to I think I understand that our lines are now open to Canadians, as well as Americans. If you have a question, now would be the time. We're going to take a break here, and if we're able to get any other witnesses, we'll pursue that as well. We've got a couple of other numbers of witnesses here. It's quite a tale, no question about it. Alien in the freezer. This is Dark Matter on Sirius XM.
 
-[02:28:58] Ross Mitchell:  
+[02:28:58] Ross Mitchell (recording):  
 Want to take a ride? To initiate a dialogue sequence with Art Bell, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:29:09] Art Bell:  
@@ -2205,7 +2205,7 @@ It communicated before I could even say anything. It was answering my thoughts. 
 [02:53:56] Art Bell:  
 All right, Doctor, hold tight. Doctor Jonathan Reed is my guest. You're listening to Dark Matter, exclusively on Sirius XM Radio. I'm Art Bell.
 
-[02:55:36] Ross Mitchell:  
+[02:55:36] Ross Mitchell (recording):  
 You're listening to Dark Matter with Art Bell. For you to really matter, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:55:47] Art Bell:  
@@ -2538,7 +2538,7 @@ We are being shown and given direction that probably has been given to us for ce
 [03:15:52] Art Bell:  
 All right, doctor. We've got one more break and one more round of questions, and that's it. Doctor Jonathan Reed is my guest. This is Dark Matter. I'm Art Bell, exclusively on Sirius XM Radio.
 
-[03:17:24] Ross Mitchell:  
+[03:17:24] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:17:38] Art Bell:  
