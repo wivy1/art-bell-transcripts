@@ -1737,7 +1737,7 @@ Then this voice was recorded. It says, "He's been cut open."
 [02:18:40] Art Bell:  
 He's been cut open. All right.
 
-[02:18:44] Unknown Speaker 11 (recording):  
+[02:18:44] Building Owner (recording):  
 You're in the bank right now. You're in customer service.
 
 [02:18:57] Art Bell:  
@@ -1749,7 +1749,7 @@ Yes.
 [02:19:02] Art Bell:  
 Oh, okay. You agree with that? I thought you were saying it was a man's voice. No, it's a woman's voice. He's cut off. Let's one more time.
 
-[02:19:09] Unknown Speaker 11 (recording):  
+[02:19:09] Building Owner (recording):  
 You're in the bank right now. You're in customer service.
 
 [02:19:15] Unknown Speaker 5 (recording):  
@@ -1866,7 +1866,7 @@ Please come and talk with us.
 [02:24:10] Unknown Speaker 5 (recording):  
 Be careful. Be careful. Be careful.
 
-[02:24:13] Unknown Speaker 12:  
+[02:24:13] Unknown Speaker 11:  
 Again.
 
 [02:24:19] Barbara McBeath (recording):  
@@ -2022,21 +2022,21 @@ Hello.
 [02:30:21] Brendan Cook (recording):  
 Okay.
 
-[02:30:21] Unknown Speaker 13 (recording):  
+[02:30:21] Unknown Speaker 12 (recording):  
 I'm working.
 
-[02:30:22] Unknown Speaker 13 (recording):  
+[02:30:22] Unknown Speaker 12 (recording):  
 Uh huh.
 
 [02:30:22] Brendan Cook (recording):  
 Thank you.
 
-[02:30:23] Unknown Speaker 13 (recording):  
+[02:30:23] Unknown Speaker 12 (recording):  
 Huh.
 
 I'm working.
 
-[02:30:25] Unknown Speaker 13 (recording):  
+[02:30:25] Unknown Speaker 12 (recording):  
 I'm working.
 
 [02:30:29] Art Bell:  
@@ -2063,7 +2063,7 @@ Hello.
 [02:30:42] Brendan Cook (recording):  
 Okay.
 
-[02:30:43] Unknown Speaker 13 (recording):  
+[02:30:43] Unknown Speaker 12 (recording):  
 I'm working.
 
 [02:30:46] Brendan Cook (recording):  
@@ -2099,7 +2099,7 @@ The website is `ghostpix.com`.
 [02:32:16] Art Bell:  
 `ghostpix.com`. So that would be a place to continue your investigation if you have been intrigued. In the meantime, your calls coming up. From the high desert, maybe the highest mountain. This is Coast to Coast AM. I'm Art Bell.
 
-[02:33:26] Unknown Speaker 14:  
+[02:33:26] Unknown Speaker 13:  
 Falling in love was the last thing I
 
 [02:33:34] Unknown Speaker 5:  
