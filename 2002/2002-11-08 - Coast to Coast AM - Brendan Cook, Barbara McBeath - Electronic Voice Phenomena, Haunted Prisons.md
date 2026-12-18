@@ -2135,7 +2135,7 @@ No.
 No, and maybe that's the best evidence I've heard yet, you two, of the sort of rolling contemporary nature of this.
 
 [02:23:18] Brendan Cook:  
-Well, it's definitely interactive. I mean, for anybody to say, no, that's a cell phone transmission or radio frequency being picked up. I mean, odds of that happening in that context is just nothing. I mean, there's no way.
+Well, it's definitely interactive. I mean, for anybody to say, no, that's a cell phone transmission or a radio frequency being picked up. I mean, odds of that happening in that context is just nothing. I mean, there's no way.
 
 [02:23:38] Art Bell:  
 What are you guys doing next? I mean, what's next for you? I know that you're very much into the digital world now, right?
@@ -2312,7 +2312,7 @@ And has any of this, or even electromagnetic radiation? I mean, anything that yo
 Yes, it has produced reactions.
 
 [02:33:43] Brendan Cook:  
-Well, I mean, if you just look at the voice that we played earlier tonight, the mortician's house, where we told him to interact with the boy, and he put down his child's toy, and the child says, "I see, good, good."
+Well, I mean, if you just look at the voice that we played earlier tonight at the mortician's house, where we told him to interact with the boy, and he put down his child's toy, and the child says, "I see, good, good."
 
 [02:33:58] Funeral Director (recording):  
 Hey, buddy.
