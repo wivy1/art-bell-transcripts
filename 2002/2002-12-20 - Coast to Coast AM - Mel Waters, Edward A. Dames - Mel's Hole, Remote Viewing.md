@@ -170,7 +170,7 @@ Yeah.
 And now ice burning is weird.
 
 [00:07:44] Mel Waters:  
-Yeah. Yes. And he just he took this home and set it in his wood stove and it kept them toasty warm throughout the winter.
+Yeah. Yes. And he just he took this home and set it in his wood stove and it kept him toasty warm throughout the winter.
 
 [00:07:51] Art Bell:  
 Throughout the winter.
@@ -578,7 +578,7 @@ Okay, and we had experiences with it. I won't go into the whole thing, but what 
 Red Elk, yes.
 
 [00:27:37] Mel Waters:  
-And he talked about these things. They're called rock flyers, and that's what he described them at. But he described these seal. He's like a Native Indian kind of Native American sort of guy.
+And he talked about these things. They're called rock flyers, and that's what he described them at. But he described these seals. He's like a Native Indian kind of Native American sort of guy.
 
 [00:27:47] Art Bell:  
 Yes,
@@ -863,7 +863,7 @@ You know, I remember that.
 And I've been told by the Basque that they left that there. That they were Basque in the area of the Washington Hole, and they left that whale bone there, kind of as a marker. That's all I want to say about that. That's what I've been told.
 
 [00:39:40] Art Bell:  
-Do you think that somehow those beneath ground understood something about what we needed, or what they thought we needed?
+Do you think that somehow those beneath ground understood something about what we needed to do, or what they thought we needed?
 
 [00:39:54] Mel Waters:  
 Well, I'll tell you this much, because there were other things that were said that, and this might explain some things to you. But you know, we talked about the greedy and undisciplined use of the ice, and they said that they these seal creatures they can travel between these worlds, and that there are other people in other worlds that have designs on this world because this world is in pretty good shape. There are some people out there in other worlds that are similar to us, but their world is so horrible.
