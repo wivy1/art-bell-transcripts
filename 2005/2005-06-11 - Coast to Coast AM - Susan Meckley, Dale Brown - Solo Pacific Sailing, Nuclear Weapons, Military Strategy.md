@@ -287,7 +287,7 @@ Yes.
 And I said, "My gosh, I want to do that." So my whole life has been aimed towards getting to the point where I could do it, and now here I am.
 
 [00:14:58] Art Bell:  
-Sure, have done it. Is there anything at all, being the curious ham operator I am, that you're going to change? I mean, was your antenna appropriate? Was your radio the one you wanted? Would you change anything?
+You sure have done it. Is there anything at all, being the curious ham operator I am, that you're going to change? I mean, was your antenna appropriate? Was your radio the one you wanted? Would you change anything?
 
 [00:15:13] Susan Meckley:  
 I am going to change from a backstay to a sloping dipole.
