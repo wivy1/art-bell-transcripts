@@ -187,7 +187,7 @@ Meaning that there's 49 people that are affiliated as people who study the teach
 [00:21:11] Art Bell:  
 All right, Michael, hold tight. So it's not some big commune. You know, there's a lot of rumors that were out there about Meier and the whole thing. From the high desert, in the middle of the night, with a full moon hanging right over all of us. This is Coast to Coast AM. Don't touch that dial.
 
-[00:22:26] Unknown Speaker 1:  
+[00:22:26] Métisse (recording):  
 Wanna, I wanna, I wanna, I wanna. In the depths of my mind, I wanna. Can you hear my heartbeat in this heart? Do you know
 
 [00:22:40] Ross Mitchell (recording):  
