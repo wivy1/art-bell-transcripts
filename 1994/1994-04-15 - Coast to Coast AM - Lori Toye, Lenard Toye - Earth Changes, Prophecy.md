@@ -346,7 +346,7 @@ Yeah, the coastline runs through Phoenix.
 Yeah. Where does that place you?
 
 [00:26:15] Lori Toye:  
-Up on a range of mountains. They're the White Mountains on the Mogollon Rim, which is a granite formation. And they say, which this is one thing I have found out in working with Earth Changes prophecies, that living in areas where there's granite formations, it is safer in terms of if you're hunting for a safe place to look to live.
+We're up on a range of mountains near the White Mountains on the Mogollon Rim, which is a granite formation. And they say, which this is one thing I have found out in working with Earth Changes prophecies, that living in areas where there's granite formations, it is safer in terms of if you're hunting for a safe place to look to live.
 
 Primarily because basalt rock explodes under pressure, particularly if you get the grinding of tectonic plates and that kind of activity going on with major Earth changes. You you get an earthquake, say above an eight point. It some of that basalt will just turn into ash. In fact, most of Oregon is covered by basalt flows.
 
@@ -1043,12 +1043,12 @@ Denver. Oh, yes, Denver, the new coastline.
 New well, yeah. I'm not so sure if I believe all that. Where does she get all this information?
 
 [01:09:44] Art Bell:  
-All right. that's a fairer question. We answered it earlier, but maybe you didn't hear it. It came to her, Lori. Lori, where'd you get the info?
+All right. that's a fair question. We answered it earlier, but maybe you didn't hear it. It came to her, Lori. Lori, where'd you get the info?
 
 [01:09:52] Lori Toye:  
 Well, this started as what we had spoken about as a vision, a series of visions, and then it evolved into some of the most fantastic, detailed information ever seen of this nature.
 
-In what, for what we know of as history, but one thing that was really fascinating about the material was not only all of the stunning detail that was given with it, is that it contained such a strong spiritual message.
+In what, from what we know of as history, but one thing that was really fascinating about the material was not only all of the stunning detail that was given with it, is that it contained such a strong spiritual message.
 
 [01:10:26] Caller 6:  
 I'll tell you. I'll just hang up and just listen.
