@@ -389,7 +389,7 @@ Yeah, of course. So it'll be interesting. All right, now look, I want to turn fo
 Okay, this is one of the questions that Arthur asked because you know Malin doesn't do a very good job of tabulating his data, but we put on the web. And if you go to, you know, the program area of Art's site tonight and go over to the glass image line and click on that, you'll see a whole series of images that I uploaded to Keith earlier this evening while Frasier was in the background. That's why I was watching Frasier. I wanted something in the background while I was doing this grunt work.
 
 [00:26:58] Art Bell:  
-Well, it was odd that I saw it, did all the emails, and then called you, and you said I saw it. It was weird.
+Well, it was odd that I saw it, did all the emails, and then called you, and you said, "I saw it." It was weird.
 
 [00:27:05] Richard C. Hoagland:  
 Well, I got to tell you something here. I actually do watch Frasier, and I watch a few other things to keep track of what's going on in the country. You can't talk to people unless you know what people are interested in. I just wish I had had a heads up that Glenn was going to be on. Anyway, if you go to this image, we call it the Glass Tunnels of Mars revisited because we published this on the 7th of June last year.
@@ -425,7 +425,7 @@ Yes.
 Because in the model, that Cydonia is a city, and that it's on a planet that's pretty desolate and dry and not habitable, and that anybody living or going around would have to do so in a protected environment. You know, the city is not like New York. It's basically the arcology concept I've talked about for years: huge, contained structures where all the atmosphere and people live inside.
 
 [00:28:49] Art Bell:  
-Richard, quick question: Where is this on Mars, with reference to Cydonia? Where is this?
+Richard, a quick question. Where is this on Mars? With reference to Cydonia, where is this?
 
 [00:28:54] Richard C. Hoagland:  
 It is. It is to the northwest.
@@ -446,7 +446,7 @@ And it's out under what used to be the ancient northern ocean of Mars. Remember,
 Right.
 
 [00:29:14] Richard C. Hoagland:  
-That back when Mars had oceans and atmosphere and was warm and wet, as the geologists term it would have been like San Francisco would have been sitting on a peninsula, surrounded by water on two if not three sides. And so I started looking under this ocean. And the reason I did that is because the sediments under oceans are very soft, and when they dry out, they blow away. And my theory was that if there was interesting stuff that had been built under the ocean, if the ocean levels had risen and fallen like they have in the Aegean Sea, for instance, here on Earth, that there might be better preserved archaeology ruins out under those sediments than on dry land, which has been exposed for a very long time.
+That back when Mars had oceans and atmosphere and was warm and wet, as the geologists term it, it would have been like San Francisco, would have been sitting on a peninsula, surrounded by water on two, if not three, sides. And so I started looking under this ocean. And the reason I did that is because the sediments under oceans are very soft, and when they dry out, they blow away. And my theory was that if there was interesting stuff that had been built under the ocean, if the ocean levels had risen and fallen like they have in the Aegean Sea, for instance, here on Earth, that there might be better preserved archaeology ruins out under those sediments than on dry land, which has been exposed for a very long time.
 
 [00:30:01] Art Bell:  
 Right?
