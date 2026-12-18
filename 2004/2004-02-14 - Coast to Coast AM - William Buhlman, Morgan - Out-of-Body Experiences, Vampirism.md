@@ -579,7 +579,7 @@ Even though I've been having a little fun with Morgan, Morgan is a to read from 
 Yes.
 
 [00:24:16] Art Bell:  
-Well, first of all, before we dive into the phones here, there are a lot of people have questions for you. Obviously,
+Well, first of all, before we dive into the phones here, there are a lot of people who have questions for you. Obviously,
 
 [00:24:22] Morgan:  
 Sure.
@@ -1199,7 +1199,7 @@ What is that? Some kind of plug? That's a plug, huh?
 No.
 
 [00:36:50] Art Bell:  
-Do you have a serious question? Come on, we got a vampire here. You don't get a chance to ask a vampire question every day. Okay.
+Do you have a serious question? Come on, we got a vampire here. You don't get a chance to ask a vampire a question every day. Okay.
 
 [00:36:56] Caller 7 (Jazz Cat):  
 No,
@@ -2040,7 +2040,7 @@ Yeah.
 Explore this for yourself and have the experience yourself. Self-initiate the experience.
 
 [01:29:59] Art Bell:  
-Here. Try this one out, William. During this break, my wife and I were talking, and I remember I don't know who was months and a year ago maybe. My wife was driving. We were on the way home, last leg on the way home, and she said, "I've got to stop." She put her head down. She said, "We got to stop the car for a minute." And she said, "Did you know that was an OBE?" And I, I said, "No." They can occasionally occur at truly inopportune moments when you know when you're in a car or driving or whatever. That that's a really bad moment for one of these, but they do happen, don't they?
+Here. Try this one out, William. During this break, my wife and I were talking, and I remember I don't know, it was months and a year ago maybe. My wife was driving. We were on the way home, last leg on the way home, and she said, "I've got to stop." She put her head down. She said, "We got to stop the car for a minute." And she said, "Did you know that was an OBE?" And I, I said, "No." They can occasionally occur at truly inopportune moments when you know when you're in a car or driving or whatever. That that's a really bad moment for one of these, but they do happen, don't they?
 
 [01:30:39] William Buhlman:  
 Absolutely. Yeah, I write about that in one of my books where a woman actually, she found herself. She was watching herself driving the car as she was floating above her car.
@@ -2809,7 +2809,7 @@ Right.
 Yeah.
 
 [02:22:10] Caller 11:  
-Well, here's a question that I like to ask your guests. My mother, five months before she passed away, my father told us that they had separate bedrooms, and her bedroom was next to his, and he heard a noise like in the kitchen, and he thought, "What's Mom doing up?"
+Well, here's a question that I'd like to ask your guests. My mother, five months before she passed away, my father told us that they had separate bedrooms, and her bedroom was next to his, and he heard a noise like in the kitchen, and he thought, "What's Mom doing up?"
 
 [02:22:29] Art Bell:  
 Speak up good and loud.
@@ -3172,7 +3172,7 @@ Remarkable.
 I'm like one of the early guys on the web.
 
 [02:41:00] Art Bell:  
-So when you go Google this up, `outofbody.com` is probably got to be right there.
+So when you go Google this up, `outofbody.com` has probably got to be right there.
 
 [02:41:04] William Buhlman:  
 Yeah, or astral projection. I you'll you'll see one of my sites come up.
