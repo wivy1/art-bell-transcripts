@@ -1394,7 +1394,7 @@ I mean, I couldn't come up with this stuff. I don't have the imagination for it 
 That you know, and we have nothing to gain. I mean, we don't want any money.
 
 [01:35:24] Art Bell:  
-Yeah, I know that that really is true. You all are not seeking. You're not writing a book. You're not selling anything. That I'm. Are you selling anything?
+Yeah, I know that that really is true. You all are not seeking. You're not writing a book. You're not selling anything that I'm aware. Are you selling anything?
 
 [01:35:32] Brendan Cook:  
 No, no. I mean, we'll never charge for an investigation. We'll never charge for merchandise or access to the website. Anything. I don't think there's any reason someone should charge for that, especially doing this kind of thing.
@@ -2351,7 +2351,7 @@ And Art, I just want to say, first of all, I'm glad you're back, and I hope your
 All right, thank you.
 
 [02:23:41] Caller 13 (Christopher):  
-So, and now what I like to say to Brendan, I seem to recall at one point or another somebody was using a television set to try to communicate with the other side. Do you know anything about that? And should we ever consider using that?
+So, and now what I'd like to say to Brendan, I seem to recall at one point or another somebody was using a television set to try to communicate with the other side. Do you know anything about that? And should we ever consider using that?
 
 [02:23:56] Brendan Cook:  
 Yes, yes. There was a guy. Actually, there's been a couple of people that do it. The one that I'm familiar with, and I can't remember his name, he actually has a website. But the only problem is, it's all in French.
