@@ -157,7 +157,7 @@ I don't remember getting taken to cleaners much recently. The only one that we s
 I think that was it.
 
 [00:15:07] Chris Moneymaker:  
-Yeah, we all started with 100,000 in chips, and they start the blinds real high in that. It was a fun type game. It was you know just have a good time. I flopped. I got a straight on the river, and a girl had a full house. And you know I thought she may had the full house, but I called anyways. It's sort of second guessing my first gut instinct, but you know it happens sometimes in poker. So -
+Yeah, we all started with 100,000 in chips, and they start the blinds real high in that. It was a fun type game. It was you know just have a good time. I flopped. I got a straight on the river, and a girl had a full house. And you know I thought she may have had the full house, but I called anyways. It's sort of second guessing my first gut instinct, but you know it happens sometimes in poker. So -
 
 [00:15:32] Art Bell:  
 Yeah, like they keep saying that's poker.
@@ -247,7 +247,7 @@ Yeah, I've played with him three or four times actually.
 Right. Weird, weird glasses that he puts on, and these little weird fossils that he keeps around as like a lucky charm. Is there anything that you do like Fossil Man? Anything you wear or that you've done that sticks with you and you keep with you for luck?
 
 [00:25:22] Chris Moneymaker:  
-I wear my Oakley sunglasses basically just to hide my eyes like he does. Other than that, I really don't have anything that keep with too much.
+I wear my Oakley sunglasses basically just to hide my eyes like he does. Other than that, I really don't have anything that I keep with too much.
 
 [00:25:31] Art Bell:  
 How important are the eyes in the you know in terms of the rest of the face? I mean, tics and all the rest of it, the way you look, or even flaring your nostrils, whatever. How important are the eyes?
@@ -427,7 +427,7 @@ I thought I was in the top 40%, probably. The term- I think if you're in the top
 Anyone can win. And did you remain as aggressive? And by aggressive, folks, we mean even if you're sitting there with, you know, a seven and a two or something, you still come roaring out with $100,000 or something crazy that makes everybody gulp five times. Did you stay that? Were you that aggressive straight through? Did a lot of switch up?
 
 [00:35:45] Chris Moneymaker:  
-Oh, tons of switch up. The very beginning, the first two days, actually, I was probably the least aggressive anybody in the whole tournament. I just wanted to last as long as I could. That was my sole purpose was to stay in there as long as I could, and I didn't really mix it up very much for the first two days. I, you know, I kept making money because I had good hands. It's not till the third day that I really start being aggressive, and I just I didn't change gears much till the third day. Then I started going real fast, and then real slow, then back fast again.
+Oh, tons of switch up. The very beginning, the first two days, actually, I was probably the least aggressive of anybody in the whole tournament. I just wanted to last as long as I could. That was my sole purpose was to stay in there as long as I could, and I didn't really mix it up very much for the first two days. I, you know, I kept making money because I had good hands. It's not till the third day that I really start being aggressive, and I just I didn't change gears much till the third day. Then I started going real fast, and then real slow, then back fast again.
 
 [00:36:20] Art Bell:  
 Huh. It must be. Well, let me ask: Is it just a way to make a living, or is it like when you win, whether it's just on a daily basis or even the big one that you won? Is it like a high? You know, almost like a drug high or something when you win? There must be some of that.
