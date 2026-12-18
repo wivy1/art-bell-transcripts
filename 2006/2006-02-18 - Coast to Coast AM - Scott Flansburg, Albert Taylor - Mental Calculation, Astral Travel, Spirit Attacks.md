@@ -1729,7 +1729,7 @@ Are you following the work at Princeton?
 No, I'm not up to speed on that.
 
 [01:47:00] Art Bell:  
-Oh my goodness! The Human Consciousness Project. You don't know about that?
+Oh, man. Oh my goodness! The Human Consciousness Project. You don't know about that?
 
 [01:47:05] Albert Taylor:  
 No, I haven't heard about that.
