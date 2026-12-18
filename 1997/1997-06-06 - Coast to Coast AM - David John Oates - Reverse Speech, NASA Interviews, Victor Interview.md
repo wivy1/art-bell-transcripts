@@ -182,7 +182,10 @@ And I'll do that once more. And that's a classic example of reverse speech. What
 Okay.
 
 [00:24:39] Tape playback:  
-So I always have to grab one, act. Yeah. Well, obviously I have it there. I'll give it to you.
+So I always have to grab one, act.
+
+[00:24:41] David's Friend (recording):  
+Yeah. Well, obviously I have it there. I'll give it to you.
 
 [00:24:45] David John Oates:  
 And backwards he says pleased to be your friend. Please be more serious. Please be more serious. And I think that one's fairly clear too.
