@@ -2731,13 +2731,13 @@ Oh yes.
 I think, or I got a dream the other day about it. That someone figured out how we could make one and try to communicate with them. So we went up to a field, 50 by 70 foot, like a picture or a hieroglyphic. I don't know how to explain it, but it was in my dream. Like I said, hello, you know, here we are in the way that we sent the Arecibo message.
 
 [02:43:07] Art Bell:  
-So you think we will start communicating with them? I'll put them in quotes with crop circles.
+So you think we will start communicating with ‘them’ (I'll put ‘them’ in quotes) with crop circles?
 
 [02:43:14] Caller 40 (Northbound Bob):  
 Yeah, or they're going to try. We're going to try.
 
 [02:43:18] Art Bell:  
-You know, it's not a bad idea actually. I mean, if you consider the theory that crop circles are an attempt to communicate with us, that are here you go, Mel, Signs.
+You know, it's not a bad idea actually. I mean, if you consider the theory that crop circles are an attempt to communicate with us that are- here you go, Mel: *Signs*.
 
 [02:43:28] Caller 40 (Northbound Bob):  
 Yeah.
@@ -2746,7 +2746,7 @@ Yeah.
 Then why not try and communicate back using the same method?
 
 [02:43:32] Caller 40 (Northbound Bob):  
-There you go. Communication is the key. We got to get some kind of help down here.
+There you go. Communication is the key. We've got to get some kind of help down here.
 
 [02:43:43] Art Bell:  
 Okay. Okay. You got it. Thank you very much. That's very intriguing. And why not when you think about it, huh? One of the main theories about crop circles is that they are a form or a type of communication. If somebody could even decipher to the point of a beginning of an understanding of what they meant, then one might indeed attempt to create a crop circle that would communicate back in the same way we're being communicated with, if that's what it is. Very, very, very interesting. Wildcard line, you're on the air. Hello. Going once. Going twice.
