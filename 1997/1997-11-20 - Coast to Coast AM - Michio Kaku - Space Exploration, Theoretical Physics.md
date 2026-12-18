@@ -148,8 +148,8 @@ That's right. In fact, I've talked to you know on my radio show here in New York
 [00:20:42] Art Bell:  
 My oh, absolutely. My audience will understand because I advertise a spread spectrum 900 megahertz phone, and I've talked to them about that a little bit. And so the light bulb just went on. I'm sure you're absolutely correct, Doctor. Hold on, we're at the bottom of the hour. Of course. Why didn't I think of that? Spread spectrum. We'll talk about that. This is Coast to Coast AM.
 
-[00:21:49] Ross Mitchell:  
-Fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
+[00:21:49] Ross Mitchell (recording):  
+To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [00:22:07] Art Bell:  
 Now back to Dr. Kaku. Dr. So there you go. Spread spectrum technology, and if the noise floor, say at one point two gigs or four gigs or you know what movie Contact, whatever, wherever we're looking, if the noise floor was just slightly higher in a certain spectrum, we'd never even notice.
@@ -337,8 +337,8 @@ All right, hold it right there, and you've got a good long break. Relax, and I'm
 [00:39:03] Announcer:  
 Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[00:40:21] Ross Mitchell:  
-Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A., then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[00:40:21] Ross Mitchell (recording):  
+To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A., then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:40:39] Art Bell:  
 Oh, good morning, everybody from the High Desert. Glad to be here, stretching from the Hawaiian Islands in the west, eastward to the Caribbean, south into South America, north to the pole, and worldwide on the internet. This, of course, is Coast to Coast AM, and I've got a real treat for you this morning. Dr. Michio Kaku is an authority on relativity theory and quantum physics. He is a professor of theoretical physics at the City University of New York. He's also the author of the widely acclaimed bestseller Hyperspace, which both the New York Times and the Washington Post selected as one of the top science books of the year. He also is author of Beyond Einstein and Quantum Field Theory: A Modern Introduction. He is well on his way to filling the shoes of Dr. Carl Sagan in the sense that he is able to communicate to the American public what otherwise scientists seem unable to articulate in a manner that we lowlives can absorb. It's a real treat. We're talking well. We talked a little bit about SETI in the first hour, and that SETI is actually a rather primitive way to look for signals from elsewhere, and that really you would want to look for spread spectrum transmissions. In other words, transmissions on many frequencies simultaneously, which would achieve much more power, would get by suns and planets that might be in the way, and otherwise stop the signal, giving it an opportunity to get through. And it was a real aha moment for me. And we are not looking for any such signal. So we talked about that, and then we began talking about gravity. And I'm still not sure I fully got that one down yet. And we'll pick up on that in a moment. All right, let's try again. Here he is, a brilliant man, Dr. Michio Kaku, from New York. Doctor?
