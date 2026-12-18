@@ -454,7 +454,7 @@ Okay.
 [00:42:41] Art Bell:  
 Now that is one I haven't heard. Apparently, John has seen something, as he thinks back over it. We'll get to that right after the news at the top of the hour. Cheerio, everybody. Friday night turning into Saturday morning. This is CBC.
 
-[00:43:25] Ross Mitchell:  
+[00:43:25] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye. Toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [00:43:53] Art Bell:  
@@ -677,7 +677,7 @@ Not unless of policy, cockpit etiquette, bring this up unless I've been with a c
 [01:02:58] Art Bell:  
 All right, we're at the bottom of the hour. This is where we pause. We've been doing sort of a historical look at UFOs, how John became involved, and we're just about up to modern. This is CBC.
 
-[01:03:39] Ross Mitchell:  
+[01:03:39] Ross Mitchell (recording):  
 [unclear: From the peering] Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:03:58] Art Bell:  
@@ -980,7 +980,7 @@ Well, yeah, that's. I don't have any opinion on that.
 [01:23:51] Art Bell:  
 All right, John, hold it right there. Relax. We'll be back. I'll get that statement by Neil Armstrong. Stay right there. Okay. You're listening to the CBC Radio Network. My guest is John Lear.
 
-[01:24:33] Ross Mitchell:  
+[01:24:33] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:24:40] Art Bell:  
@@ -1264,7 +1264,7 @@ It was just an unfortunate incident.
 [01:42:24] Art Bell:  
 You know, I mean, here we've got a Harvard professor, lots of credibility, and, and he gets set up. I mean, that's just almost too much for even me. John, hang tight. We're bottom of the hour. We'll be back to you. John Lear is my guest, pilot, pilot now, captain of an aircraft. We'll be back with more on UFOs.
 
-[01:43:11] Ross Mitchell:  
+[01:43:11] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:43:18] Art Bell:  
@@ -1710,7 +1710,7 @@ Okay.
 [02:03:06] Art Bell:  
 All right, relax for a few minutes. You're listening to Coast to Coast AM on the CBC Radio Network. If this kind of information disturbs you (and it does many), reach over and turn your radio off. For everybody else, there will be more.
 
-[02:03:51] Ross Mitchell:  
+[02:03:51] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:04:19] Art Bell:  
@@ -2138,7 +2138,7 @@ Yeah, I suppose at the levels all this moves, a Congress person is not much. All
 
 My guest is John Lear, pilot, airline captain, and believer in IFOs, identified flying objects. That's the nature of the discussion this morning. It may disturb you. If it does, turn it off. If you want a copy of the entire program, you can call beginning right now area code 503-664-7966.
 
-[02:25:01] Ross Mitchell:  
+[02:25:01] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
 [02:25:10] Art Bell:  
@@ -2642,7 +2642,7 @@ You can never destroy the soul. It goes on forever and ever and ever. And some p
 [02:46:14] Art Bell:  
 All right. On that note, vessels, all of you, containers. We are going to have to pause for mortal news at the top of the hour. We'll be back with John Lear and more from the CBC Radio Network.
 
-[02:46:56] Ross Mitchell:  
+[02:46:56] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll-free 1-800-618-8255. That's 1-800-618-8255. Five. This is the CBC Radio Network.
 
 [02:47:18] Art Bell:  
@@ -3139,7 +3139,7 @@ Certainly possible. A very good friend of mine, one morning, was-
 [03:07:24] Art Bell:  
 John. We'll we'll have to hold the the rest of this, I guess. So stay right where you are. We'll be right back to you. You're listening to the CBC Radio Network.
 
-[03:07:33] Ross Mitchell:  
+[03:07:33] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers seven zero two zero two seven two seven one two two two, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [03:08:29] Art Bell:  
