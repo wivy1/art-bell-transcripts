@@ -1111,7 +1111,7 @@ It only takes a few.
 [02:02:59] Art Bell:  
 I nobody understands it. I understand. I acknowledge that. If we are to imagine a conspiracy as small as you imagine it to be, then you must also imagine it is extremely sophisticated. So that certainly, if they wanted to fake the photographs, they would get it done without the average, honest NASA console worker having the slightest idea of what occurred. Richard, we're going to have to pick this up on the other side of the news. Coming up next, we will pick up on that exact point. This is Coast to Coast AM.
 
-[02:03:42] KSTP Station ID:  
+[02:03:42] KSTP Station ID (recording):  
 AM 1500 KSTP.
 
 [02:03:44] Ross Mitchell (recording):  
