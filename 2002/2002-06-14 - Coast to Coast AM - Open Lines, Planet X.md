@@ -155,7 +155,7 @@ It would be. Tinker would be. You know, would be. Remember, during the Cold War,
 Oh man, I didn't know that. Of course, I wasn't born yet, but oh yeah, I was. Anyway, okay. Before I answer your question, I have to tell you about somebody becoming invisible. I've been trying to reach you since that show that you had. There's a written account. It's two thousand years old. During the ministry of Christ, he ministered for three and a half years before being crucified. A couple of times, he made the Sadducees and Pharisees really angry. One time, they wanted to stone him, and another time, they were going to throw him off a cliff. And he made himself invisible and walked through their midst, and it's written in the Bible.
 
 [00:32:09] Art Bell:  
-Also, there's even a case of invisibility in the Bible.
+Oh, so there's even a case of invisibility in the Bible.
 
 [00:32:12] Caller 3 (Kathy):  
 Yes, I couldn't believe it when you guys were talking about it, I was like, "Ah!"
@@ -707,7 +707,7 @@ So that you wouldn't be able to get any kind of government assistance.
 Well, listen, I hate to say this, but probably it would be true that those who did make the most money last year, they would be let in.
 
 [01:00:56] Caller 11 (John):  
-Uh huh. Because they'd have to have.
+Uh huh. Because they'd have to have a grub stake.
 
 [01:00:58] Art Bell:  
 I know that. I know that sounds really cynical, but.
@@ -1145,7 +1145,7 @@ Yeah, that's it. Lower your voice even more.
 All right.
 
 [01:20:53] Art Bell:  
-Is it sounding slightly better? All right, go ahead.
+This is sounding slightly better. All right, go ahead.
 
 [01:20:55] Caller 17:  
 Well, I just wanted to say that I definitely try to survive it, and there's some things that I see in the Bible that says this is going to happen.
@@ -1208,7 +1208,7 @@ No foolish dream to make me cry. You meet an obstacle, you go round it.
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:24:37] Art Bell:  
-This song fits so well. This topic, doesn't many that we discuss on this program. Oh, I want to remind you what we're discussing this morning is a scenario, not necessarily known to be scientific fact at all, though thought to be true by certainly many. It is a scenario of Planet X, either a burned-out sun or another planetary body that is inbound toward Earth. Those who believe this say it's coming in 2003, and that soon we will know. Soon the entire world will know, and the question is, if you realized you had about say three months, and that was it. What do you think the world would do? What would you personally do? How would you react? Would you hang around? Would you? Well, Ken in Winnipeg, Canada says, "Do you think it'd be easy living after Planet X knocks out our planet right out of orbit?" No, it would be almost impossible to live. Impossible to grow food. The dead would be lucky. They'd be the lucky ones, indeed. Arch. All right, back into the night we go. What an absolutely fascinating topic. You know, I don't, I don't know anybody else who really has ever done a topic like this before? First-time caller line, you're on the air. Hello.
+This song fits so well this topic, doesn't it? In fact, many that we discuss on this program. Oh, I want to remind you what we're discussing this morning is a scenario, not necessarily known to be scientific fact at all, though thought to be true by certainly many. It is a scenario of Planet X, either a burned-out sun or another planetary body that is inbound toward Earth. Those who believe this say it's coming in 2003, and that soon we will know. Soon the entire world will know, and the question is, if you realized you had about say three months, and that was it. What do you think the world would do? What would you personally do? How would you react? Would you hang around? Would you? Well, Ken in Winnipeg, Canada says, "Do you think it'd be easy living after Planet X knocks out our planet right out of orbit?" No, it would be almost impossible to live. Impossible to grow food. The dead would be lucky. They'd be the lucky ones, indeed. Arch. All right, back into the night we go. What an absolutely fascinating topic. You know, I don't, I don't know anybody else who really has ever done a topic like this before? First-time caller line, you're on the air. Hello.
 
 [01:26:21] Caller 19 (Sam):  
 Hello.
