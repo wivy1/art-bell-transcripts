@@ -88,7 +88,7 @@ Well, I mean, everyone knows what we do on the X-Files and how we have dealt wit
 Do you personally, underline personally, believe there is an ET presence on Earth, or that we are being visited?
 
 [00:10:46] Chris Carter:  
-Well, it's funny because I've never ever had an experience myself. I've never had an encounter, ever seen a UFO. But I have some kind of instinctual sense that there is more, you know, to the world than meets the eye. And certainly, like even skeptics like Carl Sagan, believe that the odds are too great to discount it.
+Well, it's funny because I've never ever had an experience myself. I've never had an encounter, never seen a UFO. But I have some kind of instinctual sense that there is more, you know, to the world than meets the eye. And certainly, like even skeptics like Carl Sagan, believe that the odds are too great to discount it.
 
 [00:11:18] Art Bell:  
 You may have heard the beginning of the show just before you came on. I said two commercial airline pilots, heavies, you know, 747-type pilots in the southern tier of the U.S. have sighted a giant black triangle moving, and they said monstrous. Actually, I think that was a word they used. Traveling at an incredible speed, it's pretty hard to ignore those kind of reports.
@@ -133,7 +133,7 @@ Well, I guess I've been doing this too long, but I have come to believe that the
 Right.
 
 [00:15:33] Art Bell:  
-And so I think we are being visited. And how many of these contacts of yours? You said they've said things like you have no idea how close you are. Right. Could you relate to what? I mean, were they being specific at all in any area?
+And so I think we are being visited. And have any of these contacts of yours... You said they've said things like you have no idea how close you are. Right. Could you relate to what? I mean, were they being specific at all in any area?
 
 [00:15:52] Chris Carter:  
 Classified information that has been collected and not disseminated, and that we've kind of has putting pieces, fragments of the truth or the or of fact together. We've sort of pieced it together in such a way that it is closer to a possibly a hidden truth.
@@ -325,7 +325,7 @@ I'm a hopeful person, to be honest. I'm a happy person. I'm a person who wants t
 You see, I sort of believe the same thing. I do think there's a change coming. Some sort of you know, it's an overused phrase, paradigm shift. Something's going to happen, something fairly major. And I think that discussing it and having people begin to consider it is a kind of a protective thing. It causes them to begin to think about preparedness and that sort of thing. That's a good idea, no matter what.
 
 [00:32:59] Chris Carter:  
-Right. You know, the and the opening credits of the Millennium originally, we had the words " worry" and " wait," and those were significant words to me, be for me or in for Lance Henriksen or Frank Black, because they are a kind of little watchword for me.
+Right. You know, in the opening credits of the Millennium originally, we had the words " worry" and " wait," and those were significant words to me, be for me or in for Lance Henriksen or Frank Black, because they are a kind of bitter watchword for me.
 
 [00:33:18] Art Bell:  
 Now, did you tell us a little while ago that essentially Mulder and Scully were going to consummate the Millennium?
@@ -349,7 +349,7 @@ No, there aren't. Any other? They tend to be the typical franchises: the Law Sho
 I know.
 
 [00:34:17] Chris Carter:  
-And I try to do something different. As I have done over the past while with X-Files, Harsh Realm, and Millennium. And sometimes they work, obviously. And then this recent was made. Sometimes they don't, but I'll continue to try to do something different because it's what interests me.
+And I try to do something different. As I have done over the past while with X-Files, Harsh Realm, and Millennium. And sometimes they work, obviously, and as this recent decision was made, sometimes they don't, but I'll continue to try to do something different because it's what interests me.
 
 [00:34:36] Art Bell:  
 Well, I think the entertainment industry, taken as a whole, ran out of ideas years ago, and it just seems like we're seeing them regurgitated all over the place. And that's kind of why I stepped away from what I was doing about a decade ago and began doing something. I was sick of it all.
@@ -1355,7 +1355,7 @@ In control groups. Now-
 In control groups.
 
 [01:49:10] Art Bell:  
-They're doing some other work too at Princeton that involves the mind affecting random numbered generators, and they are proving that it can be done. And I have done it, Uri. I've got a I've got the program.
+They're doing some other work too at Princeton that involves the mind affecting random number generators, and they are proving that it can be done. And I have done it, Uri. I've got a I've got the program.
 
 [01:49:22] Uri Geller:  
 I believe you. I mean, Professor Jahn for 11 years, and this is Princeton University. We're not talking about a small parapsychological Association. Here, this is a mega university, a prestigious conservative place. I've been a professor for 11 years, not for one month, because I was tested at Stanford for just maybe six months.
@@ -1382,7 +1382,7 @@ Of course, and it'll happen. Some scientists. I'm working now with someone calle
 Well, the average citizen would always say the skeptic would always say, well, if he has these powers, then why isn't he rich? Why didn't he make a lot of money in the stock market or gold or silver or something like that? But you did, didn't you?
 
 [01:51:51] Uri Geller:  
-Well, yes. I mean, I'm a millionaire today. If I, you know, I don't want to sound boasting, but I made enough money. I actually, in the mid '70s, diverted my powers to find oil. And I they open maps in front of me, and I said, okay, this is where I feel it is. Then we flew over with airplanes and helicopters, and I was successful. I didn't do it many times. I was also very young and gullible then. And I remember the Mexican president sent me up with a helicopter with some Mexican geologist, and I pointed up at a place in the Gulf of Mexico and I marked it on the map with a little X, and a year and a half later, I read in the Financial Times that they found the biggest offshore oil there, and I laughed today because all I got out of it was a Mexican passport. The president made me a Mexican citizen.
+Well, yes. I mean, I'm a millionaire today. If I, you know, I don't want to sound boasting, but I made enough money. I actually, in the mid '70s, diverted my powers to find oil. And I they opened maps in front of me, and I said, okay, this is where I feel it is. Then we flew over with airplanes and helicopters, and I was successful. I didn't do it many times. I was also very young and gullible then. And I remember the Mexican president sent me up with a helicopter with some Mexican geologist, and I pointed up at a place in the Gulf of Mexico and I marked it on the map with a little X, and a year and a half later, I read in the Financial Times that they found the biggest offshore oil there, and I laughed today because all I got out of it was a Mexican passport. The president made me a Mexican citizen.
 
 [01:52:42] Art Bell:  
 Did you really?
