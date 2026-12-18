@@ -156,8 +156,8 @@ You're welcome.
 [00:19:36] Art Bell:  
 Take care. See you next week. All right, there you are. Coming up on tonight's Dreamland is Dannion Brinkley. Yeah, he's really something. Just back from Lima, Peru, and we're going to catch him about an hour and a half or so off the airplane. I'm Art Bell. This is Dreamland. This is the end of side one. Please leave the cassette exactly where it is.
 
-[00:20:31] Ross Mitchell:  
-You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+[00:20:31] Ross Mitchell (recording):  
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:20:53] Art Bell:  
 Certainly is best-selling author and world-renowned speaker Dannion Brinkley lives in South Carolina. That's where he does hospice work, carries on the work he was called to do, and researches alternative medical therapies. Brinkley works closely with the National Institutes of Health, Board of Compatible and Alternative Medicine, to create a better perspective on wellness. Doctor Raymond Moody's most noted student of the near-death experience, Dannion's had two near-death experiences after being struck by lightning and during open-heart surgery, fourteen years apart. He is the co-author of the international bestseller " Saved by the Light," and on a regular basis around the national media circuit, he's lectured at numerous colleges and universities, has appeared on such national TV shows as Oprah, Larry King Live, and Unsolved Mysteries. In a moment, Dannion Brinkley. Well, all right, here we go to Dannion Brinkley. I know he's back from Lima, Peru. Hi, Dannion.
@@ -378,8 +378,8 @@ We must become aware. We must be able to handle it like in " At Peace in the Lig
 [00:40:12] Art Bell:  
 All right, Dannion, I've got several questions. Hold it right there, relax. We'll be back to you at the top of the hour. Dannion Brinkley is my guest. *At Peace and Light*, his latest book, and boy, do I have a lot of questions. I bet you do too. Stay right there. This is Dreamland.
 
-[00:40:59] Ross Mitchell:  
-With your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. Seven zero two seven one two two two, or the wild card line at area code seven two seven one two nine five seven two seven one two nine five in the seven zero two area code. Now again, here's Art
+[00:40:59] Ross Mitchell (recording):  
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. Seven zero two seven one two two two, or the wild card line at area code seven two seven one two nine five seven two seven one two nine five in the seven zero two area code. Now again, here's Art
 
 [00:41:26] Art Bell:  
 Bell. Those are the numbers. Don't call yet. Hang in there. We'll get to the lines. That thing is always a semi lie when it says we continue with your calls. We'll get to calls. I'm Art Bell. This is Dreamland. Dannion Brinkley back again. Dannion,
@@ -567,8 +567,8 @@ You're not going to run me off, are you?
 [00:59:08] Art Bell:  
 No, no. We'll be right back. This is Dreamland.
 
-[00:59:15] Ross Mitchell:  
-Hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the Wildcard Line at 702-727-1295. This is the
+[00:59:15] Ross Mitchell (recording):  
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the Wildcard Line at 702-727-1295. This is the CBC Radio Network.
 
 [01:00:01] Art Bell:  
 Good evening from the High Desert. My guest, Dannion Brinkley. He'll be right back. Back now to Dannion Brinkley. And Dannion, I think we talked about this last time. But I've been doing this talk show now for about about a dozen years. Just this this one, it's become larger and larger nationally. But Dannion, I have felt what I call, for lack of any better word, a quickening, and I think that goes right along with what you were saying. I've noticed that events in every arena, economic, social, geophysical, every arena, things are quickening, happening faster, becoming rapidly. I don't know if more dangerous is the right word. They're moving. In other words, it's moving towards something.
@@ -1038,10 +1038,10 @@ That's what you know what art. That's what I like about you and your listeners, 
 [01:39:36] Art Bell:  
 All right, hold it right there, Dannion. Was achieved through the basics: medical care, access to medical care, food. shelter. If they control those things, they control you. Man, what a night! Dannion Brinkley, just back from Peru by hours, is my guest, and he'll be right back.
 
-[01:40:09] Ross Mitchell:  
+[01:40:09] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. Early in the program, call toll free 1-800-618-8255 one eight hundred six one eight. Time caller. Three code 702-727-1222. Seven zero two. Seven five.
 
-[01:40:37] Ross Mitchell:  
+[01:40:37] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [01:40:40] Art Bell:  
