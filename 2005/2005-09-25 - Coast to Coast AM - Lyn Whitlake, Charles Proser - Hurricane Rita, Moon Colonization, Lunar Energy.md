@@ -166,7 +166,7 @@ It was on Fox News.
 Okay.
 
 [00:25:26] Caller 2:  
-They interviewed him, and I never seen, never heard his name, and I didn't catch it. It was so fast. This guy was kind of a radical, you know. And then the first time the guy asked him a question about global warming, and no, no, no. And then he says, "Well, is it true that the warmer waters cause it to increase?" And he just exploded. He says, "The only thing that will stop hurricanes from coming is the Niño start working against it. Every time we have a year with the Niño, it affects the upper atmosphere. Says it has to be cold in the atmosphere and hot on the bottom for something to happen."
+They interviewed him, and I never seen, never heard his name, and I didn't catch it because it was so fast. This guy was kind of a radical, you know. And then the first time the guy asked him a question about global warming, and no, no, no. And then he says, "Well, is it true that the warmer waters cause it to increase?" And he just exploded. He says, "The only thing that will stop hurricanes from coming is the Niño start working against it. Every time we have a year with the Niño, it affects the upper atmosphere. Says it has to be cold in the atmosphere and hot on the bottom for something to happen."
 
 [00:26:01] Art Bell:  
 Well, let me get this straight. When it was suggested that the hot water caused the hurricane to grow in strength, he went berserk.
@@ -211,7 +211,7 @@ Yeah, there's no no question about it.
 But that's the start of the Colonial Pipeline there.
 
 [00:28:37] Art Bell:  
-The we dodged a bullet thing doesn't sell too well in a lot of parts of Louisiana, Texas right now.
+The we dodged a bullet thing doesn't sell too well in a lot of parts of Louisiana and Texas right now.
 
 [00:28:42] Caller 3:  
 I know we lost a lot of good folks down in South Louisiana. Some those are some really good people there. I worked there when I was in college during the summers, and there's some really fine and good-hearted folks there.
@@ -1759,7 +1759,7 @@ One thing that concerned me was, is if some scientists out there had gathered to
 Yeah, that's a good point. How much breathable, sustainable air do we have left? Is probably a better question. There's a lot of air up there, but.
 
 [02:17:52] Caller 13 (Paul):  
-So I've been thinking about this for years now, Art. After ten years listening, pretty much every night, I see these big cones going from each country, each wealthy country, up into outer space to their own base, to their own hotels, to their own colonies. I also see us in the oceans, growing our food on the water, since that's more surface, and putting solar desalination and hydrogen plants around the coastlines of all the continents to pipe in not only hydrogen for fuel, but to get it from solar means out in the ocean and pipe in clean desalinated water for consumption at the same time. And unfortunately, the people in current control of the power, the oil companies and the banks, they'll have to have a large investment in such a project for it to even be passed.
+So I've been thinking about this for years now, Art. After ten years of listening, pretty much every night, I see these big cones going from each country, each wealthy country, up into outer space to their own base, to their own hotels, to their own colonies. I also see us in the oceans, growing our food on the water, since that's more surface, and putting solar desalination and hydrogen plants around the coastlines of all the continents to pipe in not only hydrogen for fuel, but to get it from solar means out in the ocean and pipe in clean desalinated water for consumption at the same time. And unfortunately, the people in current control of the power, the oil companies and the banks, they'll have to have a large investment in such a project for it to even be passed.
 
 [02:18:38] Art Bell:  
 Well, that's right, and so they've got to see the end of their little fossil fuel empire and begin to invest. I guess that's when we'll know, Chip. When these large companies begin to invest in these kinds of things, we'll know we're close to the end. That'll be like the canary,
