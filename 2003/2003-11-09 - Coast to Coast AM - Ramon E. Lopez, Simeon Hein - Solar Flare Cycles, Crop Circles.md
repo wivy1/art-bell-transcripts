@@ -465,7 +465,7 @@ Good night.
 [00:42:22] Art Bell:  
 Well, there you are, folks. Nobody really knows, but the sun, she's wiggling pretty hard right now. Fascinating. We'll just have to wait and see what comes around the horn. From the High Desert, I'm Art Bell in the middle of the night. Stay right where you are. It's going to get very, very interesting.
 
-[00:43:29] Ross Mitchell:  
+[00:43:29] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 1-775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:44:30] Art Bell:  
@@ -746,10 +746,10 @@ I think they're all in subtly all in the same category. You know, Dr. William Ti
 [01:02:47] Art Bell:  
 You mentioned that that person was very quiet because of the I don't know the reaction, I guess, of people to that ability, and that's an interesting area to focus on. Of course, you know, a couple hundred years ago, a hundred years ago, whatever, we'd have burned somebody like that squarely at the stake. Well, an interesting thing has happened in modern times. We still more or less want to do that, Simeon. Hold on, we'll get right back to you. We still want to do the modern equivalent of that, actually, and that is burn something like that at the stake before there's more of them.
 
-[01:03:28] Ross Mitchell:  
+[01:03:28] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on now.
 
-[01:05:18] Ross Mitchell:  
+[01:05:18] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:05:52] Art Bell:  
@@ -1118,7 +1118,7 @@ No, you could do that. I'm not sure if the static charge is the only thing that'
 [01:24:33] Art Bell:  
 Well, that would either rule in or rule out the static field itself as a causative agent in the phenomena that's experienced by those in the middle of these crop circles, man-made or otherwise. Doctor, hold on. We're at the top of the hour from the high desert in the middle of the night. This night, we're talking about crop circles and stuff. Actually, a lot of other stuff along with it. But right now, crop circles. Fascinating. The night time, the right time for this kind of talk.
 
-[01:25:43] Ross Mitchell:  
+[01:25:43] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:27:00] Art Bell:  
@@ -1373,7 +1373,7 @@ Absolutely. In the videos, they come over the hill. I mean, they come from out o
 [01:46:54] Art Bell:  
 Hold it right there, Doctor Simeon Hein is my guest. We're discussing crop circles, ones made by humans, ones made by, well, we just don't know. Anyway, the phenomena associated actually with both from the high desert. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:48:31] Ross Mitchell:  
+[01:48:31] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. Reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:49:07] Art Bell:  
