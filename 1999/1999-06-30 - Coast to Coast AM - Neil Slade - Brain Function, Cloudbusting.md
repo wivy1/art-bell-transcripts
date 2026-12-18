@@ -43,7 +43,7 @@ He was in the Battle of the Bulge, and he was one of the first people to arrive 
 Sure.
 
 [00:07:24] Neil Slade:  
-This is what Lingo decided to do.
+So this is what Lingo decided to do.
 
 [00:07:27] Art Bell:  
 And what was the form or the nature of the research that he pursued privately?
@@ -55,7 +55,7 @@ Well, what's very interesting about this, he didn't directly go into research be
 That's the problem. When you leave the universities, the money dries up.
 
 [00:07:46] Neil Slade:  
-Money dries up. So he thought, well, what can I do? And he thought about it. Well, let's see. I can tell a good story, and I know three chords on the guitar. So what he did is he became a folk singer in Denver, and he started playing around all the nightclubs and nightspots in Denver. And he got a radio show on KFML here, and he built up a reputation. And he somehow managed to get himself on Groucho Marx's You Bet Your Life television show.
+The money dries up. So he thought, well, what can I do? And he thought about it. Well, let's see. I can tell a good story, and I know three chords on the guitar. So what he did is he became a folk singer in Denver, and he started playing around all the nightclubs and nightspots in Denver. And he got a radio show on KFML here, and he built up a reputation. And he somehow managed to get himself on Groucho Marx's You Bet Your Life television show.
 
 [00:08:19] Art Bell:  
 No kidding.
@@ -73,7 +73,7 @@ He dressed up in buckskins and a coonskin cap, and he played the part of the bac
 Right?
 
 [00:09:20] Neil Slade:  
-They didn't know this in New York or Hollywood, right? But anyway, so they brought him out to- No, Groucho Marx was in Hollywood, so it was a New York producer saw him, and they brought him to New York, and they gave him a summer replacement show on NBC National Television.
+They didn't know this in New York or Hollywood, right? But anyway, so they brought him out to- No, Groucho Marx was in Hollywood, so it was in New York, the producer saw him, and they brought him to New York, and they gave him a summer replacement show on NBC National Television.
 
 [00:09:39] Art Bell:  
 Uh huh.
@@ -103,7 +103,7 @@ He gave the other one to the guy who owned the land, and now he had the land for
 Now that is a cool story.
 
 [00:10:44] Neil Slade:  
-Yeah. So he went up there and he began to build log cabin facility.
+Yeah. So he went up there and he began to build log cabin facilities.
 
 [00:10:54] Art Bell:  
 Yes.
@@ -1222,7 +1222,7 @@ Hello there.
 Hi.
 
 [01:10:40] Caller 1 (James Henry):  
-How you doing, Mister Bell?
+How you doing, Mister Art Bell?
 
 [01:10:41] Art Bell:  
 I'm fine, sir.
