@@ -1384,7 +1384,7 @@ Well, all I could say is that you know a true scientist does not you know throw 
 All right, let's talk about evidence for a moment. If somebody claimed to have an alien artifact, or maybe, let's say, a piece of a ship, or some material that wasn't of Earth, from their point of view, it was from a crash or something like that. How would you, or could you, absolutely verify the artifact is alien?
 
 [01:34:15] David Darling:  
-You'd first of all have to get it into a pretty sophisticated materials lab and put it under spectrometers and all the rest of it, and you'd be looking for a material that, you know, an obviously artificial material, some alloy, or you know, other substance, crystalline substance, or what have you-that we knew nothing about on Earth. You know, so you'd be looking for something unusual. That kind of is obvious, but it is the first thing you'd look for. If you could demonstrate conclusively that this was an artificial material, and that wouldn't be too difficult to do, and then go beyond that and look at the catalog of known materials and say, "Well, this doesn't correspond to anything we know," then it might start to go on, and you think maybe
+You'd first of all have to get it into a pretty sophisticated materials lab and put it under spectrometers and all the rest of it, and you'd be looking for a material that, you know, an obviously artificial material, some alloy, or you know, other substance, crystalline substance, or what have you-that we knew nothing about on Earth. You know, so you'd be looking for something unusual. That kind of is obvious, but it is the first thing you'd look for. If you could demonstrate conclusively that this was an artificial material, and that wouldn't be too difficult to do, and then go beyond that and look at the catalog of known materials and say, "Well, this doesn't correspond to anything we know," then the lights start to go on, and you think maybe
 
 [01:35:04] Art Bell:  
 I had such a piece of material, David. I had such a piece of material. It went to Carnegie. It emitted. I, you know, I've got the report somewhere. It emitted a whole bunch more of something than it was supposed to. It was layers of bismuth and, you know, I've got to go back now. So many years ago, bismuth, I believe, and magnesium, made in such a way that it couldn't be duplicated. And there were many who tried. And, but still, over the years, yes. Then it was declared it's anomalous. We don't know where it is. We don't know how to make it. We couldn't duplicate it. But so it's anomalous. It just, you know, it slips through the years. And so, would it really be identified? And would somebody yell out alien? Could it? Could they be that sure? I'm not so sure.
@@ -1555,7 +1555,7 @@ Right. Right. So you don't have to get rid of the pollution. You just get used t
 You learn to love it like the bomb, uh huh. But the whole anyway, folks, drifting away. But the concept of a message within our DNA, within this so-called we call junk DNA. Maybe it's not junk at all. Maybe oh well. Some would say it once had a purpose, or it may, in our evolutionary path, yet have a purpose, or maybe it's just a message. Ah. All right. That would also suggest, Professor, that we are the aliens, that we were designed in the fashion you suggested possible, and that we basically are the aliens, right?
 
 [01:46:27] David Darling:  
-Well, that we are part alien, at least, yeah. That we are not entirely of this world, as it were. Yeah, yeah. Certainly, that whole aspect to it.
+Well, that we are part alien, at least, yeah. That we are not entirely of this world, as it were. Yeah, yeah. There's certainly that whole aspect to it.
 
 You know, I mean, we are extraterrestrial, after all. I mean, we come from stardust. What the heck? You know, we do come from the stars in that sense, and maybe information-wise, we
 
@@ -1850,7 +1850,7 @@ Of the ones who do.
 Well, there is that. That's right.
 
 [02:07:46] David Darling:  
-Yeah, you might expect that you know, and even between cultures, you know, it doesn't matter whether you know Hindu or Jew or have a lot of these experiences are common. They're not sort of parochial to whatever you happen to believe in. They just you know they're just there, and I think that's kind of telling. There's all sorts of reasons why people may not have the experience. They may have them and not remember them, for instance. You know, it's hard to say.
+Yeah, you might expect that you know, and even between cultures, you know, it doesn't matter whether you know Hindu or Jew or what have you. A lot of these experiences are common. They're not sort of parochial to whatever you happen to believe in. They just you know they're just there, and I think that's kind of telling. There's all sorts of reasons why people may not have the experience. They may have them and not remember them, for instance. You know, it's hard to say.
 
 [02:08:10] Art Bell:  
 Possible, and there's even a small percentage of them that are negative, not positive. They didn't go out and embrace the universe. They went virtually to hell.
@@ -2207,7 +2207,7 @@ Lighter than air, maybe.
 Yeah, yeah. I mean, you know, it obviously employs some propulsion system that is not in general use. Whether it's actually technically anti gravity or not, I don't know, but it's defying gravity in a sense. Yeah.
 
 [02:30:05] Art Bell:  
-Well, one of the main reasons that a lot of the people who are looking into this wanted all to break open is because they feel we need a new energy source, and we do very desperately, don't we?
+Well, one of the main reasons that a lot of the people who are looking into this want it all to break open is because they feel we need a new energy source, and we do very desperately, don't we?
 
 [02:30:15] David Darling:  
 Absolutely.
