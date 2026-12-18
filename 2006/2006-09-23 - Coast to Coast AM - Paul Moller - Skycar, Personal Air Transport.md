@@ -580,7 +580,7 @@ Well, there are, but you know, the price of entry is so high. Our company, which
 $200 million on the one hand is a lot of money, and on the other isn't. I mean, in a way, it is certainly, but and in fact, how have you done that? $200 million for an individual or even a small company is one hell of a lot of money.
 
 [01:12:59] Paul Moller:  
-Well, that's one of the reasons it's taken me so long, because of course to do that, I've had to do a lot of other things. I've had to go out there and become a real estate. I'm in real estate. I've made many millions of dollars in real estate, which always ended up back in the in this technology, much to the concern of my wife. And I've of course had the SuperTrapp muffler, where we did about $200 million in sales over a number of years. I built a number of unmanned aircraft for the military, as I said earlier. But these are, these tend to, you know, reduce the amount of effort I can put in one direction at any one time. So it is not something that I can pursue as aggressively as I would like. But clearly, at this point in time, I recognize I have to have a partner, and that's exactly you know I'm not at liberty to tell the kinds of names we're talking to. But I can tell you, one of the people that we have as a potential strategic partner is one of the largest corporations in America.
+Well, that's one of the reasons it's taken me so long, because of course to do that, I've had to do a lot of other things. I've had to go out there and become a real estate. I'm in real estate. I've made many millions of dollars in real estate, which always ended up back in the in this technology, much to the concern of my wife. And I've of course had the SuperTrapp muffler, where we did about $200 million in sales over a number of years. I built a number of unmanned aircraft for the military, as I said earlier. But these are, these tend to, you know, reduce the amount of effort I can put in one direction at any one time. So it is not something that I can pursue as aggressively as I would like. But clearly, at this point in time, I recognize that I have to have a partner, and that's exactly you know I'm not at liberty to tell the kinds of names we're talking to. But I can tell you, one of the people that we have as a potential strategic partner is one of the largest corporations in America.
 
 [01:14:01] Art Bell:  
 Huh. Justin in Phoenix, Arizona, asks if the Skyway system is eventually so advanced, would it be so advanced that a blind person, for example, might be able to operate a Skycar?
@@ -802,7 +802,7 @@ Hello, yeah, I - hello, Mr. Bell. Hello, Mr. Moller. I've been seeing stuff on t
 Okay? A Moller?
 
 [01:42:59] Paul Moller:  
-No, it's not. But the idea here would be flight on demand rather than schedule. So it's mass transportation, but at a more individual level. For example, you'd have probably six passenger type vehicles at the airport. When six people arrive, it leaves. When six more people arrive, it leaves. So that you're not on schedule, but you're on demand, and that's a form of mass transportation, but at a much more individual level. That's possible. Skycars cannot be built big. The physics, the laws involved, don't allow that to go beyond a certain point. But it still allows mass transportation the way I describe it.
+No, it's not. But the idea here would be flight on demand rather than schedule. So it's mass transportation, but at a much more individual level. For example, you'd have probably six passenger type vehicles at the airport. When six people arrive, it leaves. When six more people arrive, it leaves. So that you're not on schedule, but you're on demand, and that's a form of mass transportation, but at a much more individual level. That's possible. Skycars cannot be built big. The physics, the laws involved, don't allow that to go beyond a certain point. But it still allows mass transportation the way I describe it.
 
 [01:43:39] Art Bell:  
 Okay, well, that's all right. I, you know, a bus would be more like you know getting on a 767 or something like that. Anyway, Paul, I like the idea of the small Skycar, and I guess you do too. East of the Rockies, you're on the air with Paul Moller. Hi.
@@ -1028,7 +1028,7 @@ Wow.
 The one I bought. But A, my wife doesn't want a maid. B, then she wouldn't have much to do. She really likes doing it herself. And so the answer is we have maid's quarters, but we don't have a maid. That's it. So we just use it for I don't know washing, and we even have a maid's bathroom or a comfort room as they're called here. But no, we don't have a maid. But to give you some idea of the cost, if we did have a maid, it's about $30 to $40 at the most a month for a live-in maid.
 
 [02:06:05] Caller 20:  
-Unreal. Yeah, I know. There's, what, about like 50,000 to 100,000 Americans that are living in Philippines that are retired.
+Unreal. Yeah, I know. There's, what, about like 50,000 to 100,000 Americans that are living in the Philippines that are retired.
 
 [02:06:14] Art Bell:  
 You know, that's interesting. I don't know what the number is, but there are quite a few of us.
@@ -1058,7 +1058,7 @@ Hello, Art. This is John from Long Island, New York.
 Hi, John.
 
 [02:06:55] Caller 21 (John):  
-How are you doing? I just have a couple of quick questions. Are you ever planning to move back to the United States? And the second question is, do you feel besides that disturbing letter that you got, do you feel just as comfortable being in the Philippines that you know you would in the United States here back home?
+How are you doing? I just have a couple of quick questions. Are you ever planning to move back to the United States? And the second question is, do you feel besides that disturbing letter that you got, do you feel just as comfortable being in the Philippines as, you know, you would in the United States here back home?
 
 [02:07:14] Art Bell:  
 Okay. Let's see. I'll try and answer both questions for you. Want to take it on the air? Yeah, I guess you do. Okay. All right. Let's see. Do I ever plan on going back to the U.S.? Well, yes, probably. No, possibly. I don't know. I really have not thought that far ahead yet. I did buy the condominium here in Manila, and I absolutely love it. And I'm here because that's where Airyn is. And so let's see. The second part. Do I feel comfortable here? Yes, I feel as comfortable here as I would anywhere else. Up until the time this letter began to circulate again. Now it is dangerous. There's you know there's I guess no two ways about it. It is dangerous. So it's something that I'm going to have to think a little bit about. But I don't know. As I say, this is not one of those things that you. I'm not a runner. I don't run away from things. I sometimes run to them, but not away from them. So, my inclination is not to run away from this. But I do. I'm realistic, and so I do recognize the danger from this damn letter and so it's something I'm thinking about. Will I ever come back? Yeah, maybe. Certainly, there's a lot back there for me, and so we'll see. I would like very much for Airyn to see the U.S. She is not one of those gals who particularly wants to live in the United States, but you know, one never knows. So who knows what the future holds? Let's go west of the Rockies and say, "Howdy!" You're on the air. Hello.
@@ -1094,7 +1094,7 @@ Well, it's actually pretty fun. It's scary, and yeah, it's all about alien abduc
 Well, thank you so very much, and I'm glad you enjoyed it. I guess it came as a surprise to you when my voice just popped out all of a sudden.
 
 [02:09:49] Caller 22:  
-Yeah, it made the game all of a sudden that much more exciting to get to the next level, so I can hear the next phase of what was going on.
+Yeah, it made the game all of a sudden that much more exciting to get to the next level, so I could hear the next phase of what was going on.
 
 [02:09:58] Art Bell:  
 All right. Well, you're not all the way through it yet. I take it.
@@ -1396,7 +1396,7 @@ Okay, and I guess you're also familiar with the PEAR project out of Princeton Un
 Very much so.
 
 [02:31:21] Caller 32 (Tim):  
-Okay, have you considered that a tape recorder recording silence is recording a random information? It's basically a random event or random information generator slash recorder.
+Okay, have you considered that a tape recorder recording silence is recording random information? It's basically a random event or random information generator slash recorder.
 
 [02:31:34] Art Bell:  
 I think that's fair. Sure.
