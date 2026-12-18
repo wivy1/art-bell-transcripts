@@ -9,7 +9,7 @@ From the High Desert and the Great American Southwest, I bid you all good evenin
 
 Man found guilty in racial killing. The white supremacist convicted of murder, the horrid dragging murder has- is now convicted. We'll have to wait and see what they are going to do to him. It could be capital punishment. It could never be rough enough. And you know the temptation is always to say he ought to be- They ought to drag him the way he did his victim. But then society would be doing what it at least doesn't do. And I always thought the taking of a life was sufficient and proper, not torture. Tempting as it is to want to suggest. Serbs agreed in principle Tuesday to give self-limited rule to ethnic Albanians in Kosovo, but the two sides did fail after 17 days of intense negotiations to conclude a deal for ending their year-long conflict. Now, I guess NATO's plans to bomb are on target. I wonder if we were ever serious about that. When I say on target, I mean not on target. If you follow me, they have threatened and deadlines and threatened and deadlines and done nothing. Mayor Richard M. Daley reelected Tuesday in Chicago. What would Chicago be without a Daley? And so life goes on as usual in Chicago. In a moment, there have- I'll tell you there have been things streaking across our skies, triangular things, balls of fire, in the last 24 hours, even over populated Los Angeles, oh, they had a real winner, and we'll tell you all about that coming up in a moment. In the next hour, Jeanne Cavelos is here, and she is absolutely incredible. It's going to be a good night.
 
-[00:07:20] Unknown Speaker 1:  
+[00:07:20] KFAB Station ID:  
 News Radio 1110 KFAB.
 
 [00:07:32] Art Bell:  
@@ -493,7 +493,7 @@ It's true. All right, thank you very much. People begin to get testy. They lose 
 [01:00:57] Art Bell:  
 You're about to meet a really neat lady. If you didn't hear her on Dreamland, and many of you would not have, she's Jeanne Cavelos. Now, who's Jeanne Cavelos? She began her professional life as, get this, an astrophysicist and mathematician. Taught astronomy at Michigan State University and Cornell University. Worked in the astronaut training division at NASA's Johnson Space Center. She's a dedicated fan of the X-Files, Star Wars, and I guess actually science fiction, no doubt in general, and she can tell you how a lot of science, real science, applies to what you see in those programs. Of course, she can just tell you a whole lot about real science as well. She's really something, and she's coming up next.
 
-[01:06:38] Unknown Speaker 1:  
+[01:06:38] KFAB Station ID:  
 News Radio 1110 KFAB.
 
 [01:06:49] Art Bell:  
@@ -703,7 +703,7 @@ News Radio 1110 KFAB on air, online, on demand, `KFAB.com`.
 [01:29:13] Art Bell:  
 If they are out there, I say they, and if they have been out there for a long time, and if they have been watching us, imagine they're watching. Prior to 1947-48, they watch a bunch of ants down here walk around, bashing each other's head in, having world wars, doing all kinds of nasty things. World War II had just ended. It was brutal. They probably observed all that and said they're not ready. But then all of a sudden there was a bright flash. There was a mushroom cloud. There was radiation. We discovered element 92. Now, if you were them, what would you have done at that point? Just a sort of a question. And then, of course, there was Roswell. Shortly after that bright flash, there was Roswell. The 509th Bomb Group headquarters-the very place from which the first bombs that were ever dropped came. 509th at Roswell. And then, of course, there was that thing at Roswell. Then, all of a sudden, there was the transistor and all that has come since. We'll talk more in a moment.
 
-[01:33:34] Unknown Speaker 1:  
+[01:33:34] KFAB Station ID:  
 News Radio 1110 KFAB.
 
 [01:33:45] Art Bell:  
@@ -907,7 +907,7 @@ News Radio 1110 KFAB on air, online, on demand.
 [02:00:52] Art Bell:  
 Jeanne Cavelos, who is my guest, began her life, her science life as an astrophysicist and mathematician. Taught astronomy at Michigan State and Cornell, and worked in the astronaut training division at NASA's Johnson Space Center. That's what she's done. She's authored a book called The Science of the X-Files, and she's working on a new book. We'll ask her about that as well. And we're going to get phones pretty quickly, so hang loose. I'm sure you've got questions for somebody of this caliber. I sure do.
 
-[02:06:14] Unknown Speaker 1:  
+[02:06:14] KFAB Station ID:  
 News Radio 1110 KFAB.
 
 [02:06:26] Art Bell:  
@@ -1078,7 +1078,7 @@ Oh, gee, a change in the climate. Now, let's think about that one. We've got a b
 [02:28:53] Art Bell:  
 Jeanne Cavelos is here. We're about to go to the phones, so stand by for that. We're going to ask once again about punctuated something or another when we get back, and then it's to the phones.
 
-[02:32:20] Unknown Speaker 1:  
+[02:32:20] KFAB Station ID:  
 News Radio 1110 KFAB.
 
 [02:32:32] Art Bell:  
@@ -1306,7 +1306,7 @@ Twelve Monkeys.
 [03:01:10] Art Bell:  
 That's actually our only hope. Good morning, everybody. Jeanne Cavelos is here, and she's going to do the final hour. That'll make it a four-hour program.
 
-[03:04:37] Unknown Speaker 1:  
+[03:04:37] KFAB Station ID:  
 News Radio 1110 KFAB.
 
 [03:04:44] Art Bell:  
@@ -1488,13 +1488,13 @@ Well, you know, that always bothered me because Einstein said, "Oh, everything's
 [03:22:48] Art Bell:  
 Wow! Hold it right there. We'll be right back.
 
-[03:23:22] Unknown Speaker 1:  
+[03:23:22] KFAB Station ID:  
 Newsradio 1110 KFAB.
 
 [03:28:48] Art Bell:  
 Jeanne Cavelos is here, and we're talking about science, and we're talking about astronomy, the science of the X-Files, the science of actually a lot of what you see in the movies and television. So we'll do more of that in a moment. Stay right where you are.
 
-[03:31:24] Unknown Speaker 1:  
+[03:31:24] KFAB Station ID:  
 News Radio 1110 KFAB.
 
 [03:31:37] Art Bell:  
