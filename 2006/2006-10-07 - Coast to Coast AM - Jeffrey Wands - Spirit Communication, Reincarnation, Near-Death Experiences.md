@@ -278,7 +278,7 @@ Oh, and she can make you adobo and all that stuff.
 But oh, the food over here. And you know, I want to be careful here. A lot of the food here is absolutely wonderful. A lot of Filipino food is simply wonderful.
 
 [00:29:22] Caller 5 (Tim):  
-Absolutely, I've been around it nine years. Again, I'm divorced, but you know, I'm still very close to my ex and the kids and the family. And I can tell you, you're in a beautiful place and a beautiful part of the world. And you were missed while you were gone. I'm so glad to have you back, and I'm so glad I got a chance to say hello.
+Absolutely, I've been around it nine years. Again, I'm divorced, but you know, I'm still very close to my ex and the kids and the family. And I can tell you, you're in a beautiful place in a beautiful part of the world. And you were missed while you were gone. I'm so glad to have you back, and I'm so glad I got a chance to say hello.
 
 [00:29:40] Art Bell:  
 Well, it is nothing short of I'm glad you did say hello, and it's nothing short of amazing that we have the ability to actually do a radio program from one side of the world to the other. Only a company as big as Clear Channel would have the facilities and the oomph and the everything it takes to get something like that done, to be able to broadcast from one side of the world to the other, is you know just absolutely even to me just simply amazing. Going back to the first-time caller line, you're on the air, Matt. I think from California.
