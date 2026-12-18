@@ -983,7 +983,7 @@ They're coming up.
 Okay. There's four of them there right now. My listener is doing me a favor in getting these images up quickly. Some are drawings.
 
 [00:53:41] Bugs:  
-I think everybody else hit the website same time as me.
+I think everybody else hit the website at the same time as me.
 
 [00:53:44] Art Bell:  
 Two of them are. Looks like at least one is a photograph. Two may be photographs, and two are drawings.
