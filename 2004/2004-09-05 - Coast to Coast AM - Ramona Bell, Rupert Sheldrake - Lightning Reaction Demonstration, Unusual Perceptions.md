@@ -76,7 +76,7 @@ Well, yes, sir. You know, first, first, last of the month, last month, it looked
 Yeah, it, well, it did certainly weaken, but the downside of it was it lingered so damn long.
 
 [00:27:09] Caller 2 (Stephen):  
-Oh man, it puts so much rain on them. But if it hit Miami, it'd been another Andrew all over again. But I believe it's in the Gulf now, and I believe it's hit it right up through Panama City and right up through the right up through Georgia and into Atlanta and whatever.
+Oh man, it puts so much rain on them. But if it had hit Miami, it'd have been another Andrew all over again. But I believe it's in the Gulf now, and I believe it's hit it right up through Panama City and right up through the right up through Georgia and into Atlanta and whatever.
 
 [00:27:27] Art Bell:  
 Yeah, now look out for Ivan.
@@ -340,7 +340,7 @@ Ah yes, about November seventeenth or around there last year, there were several
 And what did they do?
 
 [00:41:11] Caller 8 (Richard):  
-Okay, they were doing some several different types of zigzags, patterns that are like squares and circles, all different kinds of geometric types, and we just look really funny, and they're following each other and twisting around each other.
+Okay, they were doing some several different types of zigzags, patterns that are like squares and circles, all different kinds of geometric types, and it just looked really funny, and they're following each other and twisting around each other.
 
 [00:41:24] Art Bell:  
 And were they producing dirty little chemtrails behind them?
@@ -721,7 +721,7 @@ But I think it would. It would if it worked. If it worked in California, then pe
 And you don't feel that they're somewhat suspect? I mean, people love to make claims about things that happen that they claim afterwards they knew were was going to happen without documentation thereof. So,
 
 [01:21:52] Rupert Sheldrake:  
-Well, the ones that I take most seriously ones where there were independent witnesses, where people told their dreams to somebody else first.
+Well, the ones that I take most seriously are ones where there were independent witnesses, where people told their dreams to somebody else first.
 
 [01:21:59] Art Bell:  
 That would be good, yes.
@@ -1201,7 +1201,7 @@ And I have a brief premonition story, and I'd like the professor to comment on h
 Professor,
 
 [02:26:48] Rupert Sheldrake:  
-Well, I mean that does sound like a possible case of precognition. It's a bit like Art's story of knowing someone was going to slam into his car outside. Yeah, I mean, I think that, I mean, I think it's certainly possible, and I think quite a number of these stories do concern cars and car accidents.
+Well, I mean that does sound like a possible case of precognition. It's a bit like Art's story of knowing someone was going to slam into his car outside his house. Yeah, I mean, I think that, I mean, I think it's certainly possible, and I think quite a number of these stories do concern cars and car accidents.
 
 [02:27:11] Art Bell:  
 That's because we care a lot about cars here in America. I know in Britain you share a similar love for these machines.
