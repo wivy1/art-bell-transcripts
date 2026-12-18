@@ -62,7 +62,7 @@ Right.
 Yes.
 
 [00:21:41] Caller 1 (Brandy):  
-And I gave some thought to that, and I think that evolution, human evolution itself, has not stopped, but maybe the factors that influence it have changed. And it's not-it's not all about.
+And I gave some thought to that, and I think that evolution, human evolution itself, has not stopped, but maybe the factors that influence it have changed. And it's not-it's not all about that.
 
 [00:21:56] Art Bell:  
 Well, okay then. Okay then. Let's go with that for a second. If the factors that influence evolution have changed, then in what way do you see us evolving?
@@ -95,7 +95,7 @@ I, I, I. Well, I guess change always is. But yeah, I, I'm with you. It's kind of
 I can see that. That popped in my head almost immediately after.
 
 [00:23:14] Art Bell:  
-How old you?
+How old are you?
 
 [00:23:15] Caller 1 (Brandy):  
 I'm 27.
@@ -1320,7 +1320,7 @@ At about 10 o'clock, my mom came in, woke me up crying, and said that Wendell an
 Wow. Oh no, I believe it.
 
 [02:16:17] Caller 9 (Roger):  
-I went from a, like you said, a disbeliever or non-interest to a definite believer, because, I'm, you know, I was a football player, in the army and everything, and been always serious about things, and just convinced me.
+I went from a, like you said, a disbeliever or non-interest to a definite believer, because, I'm, you know, I was a football player, in the army and everything, and been always serious about things, and it just convinced me.
 
 [02:16:36] Art Bell:  
 Well, this is something to be very curious about. All right, caller, thank you very much.
@@ -1353,7 +1353,7 @@ And see a different place. Hold on, Doctor. We're at the bottom of the hour. A v
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:19:04] Art Bell:  
-Certainly is. Doctor Janis Amatuzio is my guest. She's an ME from the Upper Midwest, and she's told some pretty interesting stories. Should help you think about what may be coming. No correction. What is coming? I'm Art Bell. Stay right where you are. Doctor, somebody Fast Blasted me that they've been checking Amazon cannot find your book. Is it not available there?
+It certainly is. Doctor Janis Amatuzio is my guest. She's an ME from the Upper Midwest, and she's told some pretty interesting stories. Should help you think about what may be coming. No correction. What is coming? I'm Art Bell. Stay right where you are. Doctor, somebody Fast Blasted me that they've been checking Amazon cannot find your book. Is it not available there?
 
 [02:19:47] Janis Amatuzio:  
 It's not quite yet on Amazon. We hope it'll be on in the next week or so. Right now, you can get it through our website or by calling our office.
