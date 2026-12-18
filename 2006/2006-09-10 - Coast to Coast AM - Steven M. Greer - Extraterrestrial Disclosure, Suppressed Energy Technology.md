@@ -834,7 +834,7 @@ Hey, Art Bell. I'd like to thank you and Mr. Greer for everything y'all done.
 Yes, sir.
 
 [02:35:09] Caller 17:  
-Great work, both of you, Mr. Bell. You led me to truth, and I found the truth, and Mr. Greer kind of illuminated it a little bit, and it wouldn't be fair of me to receive all this without trying to give something back. I would like to ask Mr. Greer, have you read the Urantia Papers?
+Y'all have done great work, both of you, Mr. Bell. You led me to truth, and I found the truth, and Mr. Greer kind of illuminated it a little bit, and it wouldn't be fair of me to receive all this without trying to give something back. I would like to ask Mr. Greer, have you read the Urantia Papers?
 
 [02:35:24] Steven M. Greer:  
 Yes, I'm familiar with those.
