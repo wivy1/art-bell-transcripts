@@ -152,7 +152,7 @@ Because they have nobody else that even comes close to explaining what's going o
 Well, it's a good thing when people think a lot of themselves. It's good good.
 
 [00:28:07] Caller 2 (Dan):  
-Have you noticed the sun is a awful lot larger in the sky than it used to be?
+Have you noticed the sun is an awful lot larger in the sky than it used to be?
 
 [00:28:12] Art Bell:  
 No, that's one thing I haven't noticed. It seems to be the same size, but rather spotted. You know, like it has a bit of acne or something.
@@ -569,7 +569,7 @@ She had a series of close encounters back in the seventies, and she was studied 
 Uh huh. Oh yes, I know Raymond.
 
 [00:47:14] Whitley Strieber:  
-Well, one of the I know back in the mid-'80s, gentleman who was reading one of the books noticed that the star language that Betty was speaking was ancient Gaelic, and he translated the Gaelic words. It was very interesting, and I talked about this in one of my books. And now there's a lot of star language in Betty's stuff. Another man translated realized that the Paul Potter is his name, and his website is `ufophysics.com`. Realized that a lot of the other stuff was in ancient Latin, which Betty doesn't know Gaelic or.
+Well, one of the I know back in the mid-'80s, a gentleman who was reading one of the books noticed that the star language that Betty was speaking was ancient Gaelic, and he translated the Gaelic words. It was very interesting, and I talked about this in one of my books. And now there's a lot of star language in Betty's stuff. Another man translated realized that the Paul Potter is his name, and his website is `ufophysics.com`. Realized that a lot of the other stuff was in ancient Latin, which Betty doesn't know Gaelic or.
 
 [00:48:01] Art Bell:  
 Yeah, I was about to ask. How in the world would she be doing either one?
