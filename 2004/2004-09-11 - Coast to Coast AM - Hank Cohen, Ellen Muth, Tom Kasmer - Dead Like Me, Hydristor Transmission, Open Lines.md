@@ -329,7 +329,7 @@ No, you know I think we could do the show, but I don't think we could do the sho
 It would not be as real, would it? Would it, Ellen?
 
 [00:24:55] Ellen Muth:  
-Not at all. I mean, it's interesting you would ask that because a lot of people have asked me that question. You know, why not the WB or Fox? And I said, you know, basically a lot of the things that happen in our show you can't show on regular network TV, and a lot of people, you know, like my grandmother would say, I can't watch you because you swear too much, and it's kind of funny, but a lot of it is necessary for the sense of humor that the scene is set.
+Not at all. I mean, it's interesting you would ask that because a lot of people have asked me that question. You know, why not the WB or Fox? And I said, you know, basically a lot of the things that happen in our show you can't show on regular network TV, and a lot of people, you know, like my grandmother would say, I can't watch you because you swear too much, and it's kind of funny, but a lot of it is necessary for the sense of humor that the scene is set in.
 
 [00:25:30] Art Bell:  
 Absolutely,
@@ -362,7 +362,7 @@ They just pass on over.
 Yeah.
 
 [00:26:47] Art Bell:  
-Ellen, as your role develops, I mean, you were taken really early in your life, just as you were developed. Yeah, I think. And so I wonder if you will develop physical relationships, perhaps even at some point losing your astral virginity.
+Ellen, as your role develops, I mean, you were taken really early in your life, just as you were developing. Yeah, I think. And so I wonder if you will develop physical relationships, perhaps even at some point losing your astral virginity.
 
 [00:27:06] Ellen Muth:  
 You know what's really interesting about that is I was thinking I'm the youngest one of the Reapers, and we're not supposed to age at all. And I was thinking, you know, right now I'm 23 years old. What's gonna, you know, if the show keeps going, what's gonna happen once I reach like 25? I'm not gonna look like I look anymore. And
@@ -437,7 +437,7 @@ Yeah.
 Hank, we're in what the second season is playing now.
 
 [00:30:18] Hank Cohen:  
-It is, and the first season is out on DVD and doing very well.
+It is, and the first season is out on DVD and doing pretty well.
 
 [00:30:22] Art Bell:  
 And does it look like the ratings will sustain three and four? I mean, how far ahead do you look?
@@ -2123,7 +2123,7 @@ Well, I was wondering, has anybody reported any UFO sightings by the I-80 corrid
 Now you see, I know you're not just asking that out of the blue, so it must mean that you saw something.
 
 [02:04:54] Caller 15 (Chad):  
-Well, yeah, me and my stepson, we team drive, and we were heading westbound, right past Lincoln, and I was looking in the sky, and the sun was setting. Couldn't see the sun, but it was still pretty bright out. But there was three really, really bright objects. Probably about five, six miles out from us, heading out west, and they were just like really bright lights. I mean, they weren't too big, but they were spread out over probably about a mile area, and there was three of them, and there were and like a triangle shaped formation, but they were so far out you could see it, and they were stationary.
+Well, yeah, me and my stepson, we team drive, and we were heading westbound, right past Lincoln, and I was looking in the sky, and the sun was setting. Couldn't see the sun, but it was still pretty bright out. But there was three really, really bright objects. Probably about five, six miles out from us, heading out west, and they were just like really bright lights. I mean, they weren't too big, but they were spread out over probably about a mile area, and there was three of them, and they were in like a triangle shaped formation, but they were so far out you could see it, and they were stationary.
 
 [02:05:39] Art Bell:  
 What do you think you saw, Chad?
