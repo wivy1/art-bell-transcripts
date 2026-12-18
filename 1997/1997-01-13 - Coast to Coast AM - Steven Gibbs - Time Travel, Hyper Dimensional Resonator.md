@@ -3330,7 +3330,7 @@ Do you understand what I'm saying, though? That-
 [02:46:47] Art Bell:  
 I do, sir, but I think I've proved my point. Well, I'll be right back. This is the American CBC Radio Network. Dave Butts.
 
-[02:46:58] Unknown Speaker 7:  
+[02:46:58] Unknown Speaker 7 (recording):  
 Now, here again, Art Bell.
 
 [02:46:59] Art Bell:  
