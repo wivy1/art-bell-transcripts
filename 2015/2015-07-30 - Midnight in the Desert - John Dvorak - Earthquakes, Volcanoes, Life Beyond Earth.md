@@ -1922,7 +1922,7 @@ That's a fair way, Doctor. Hold tight. We're at a break point. We'll be right ba
 [02:13:19] Leo Ashcraft:  
 For Dark Matter News, I'm Leo Ashcraft.
 
-[02:13:25] Unknown Speaker 2 (recording):  
+[02:13:25] Golden Record mother (recording):  
 Oh, come on now. Be good boys. Be good boys. Be good boys.
 
 [02:13:32] Leo Ashcraft:  
