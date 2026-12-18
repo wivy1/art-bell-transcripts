@@ -2527,7 +2527,7 @@ And you used to play the song "Highwayman" quite a bit.
 I played it two nights ago, sir.
 
 [02:30:41] Caller 33 (Jeff):  
-Yes, and as you're probably aware, Art, song was written by Jimmy Webb, who also wrote a lot of the big hits for Glen Campbell back in the late '60s, early '70s.
+Yes, and as you're probably aware, Art, that song was written by Jimmy Webb, who also wrote a lot of the big hits for Glen Campbell back in the late '60s, early '70s.
 
 [02:30:53] Art Bell:  
 Yes, sir.
