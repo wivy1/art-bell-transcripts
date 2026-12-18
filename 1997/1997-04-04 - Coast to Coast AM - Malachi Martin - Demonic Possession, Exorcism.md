@@ -181,7 +181,7 @@ And they made that decision, which passed down the line. In those days, Art, it'
 [00:19:24] Art Bell:  
 Flowed to everywhere. Father, hold on. Sure. We'll be right back to you. We're at the bottom of the hour. My guest is Father Malachi Martin from the High Desert. You're listening to the CBC Radio Network.
 
-[00:19:38] Ross Mitchell:  
+[00:19:38] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:28] Art Bell:  
@@ -466,7 +466,7 @@ It's fantastic, and the point is that the potential was there, and now that's on
 [00:42:20] Art Bell:  
 The numbers are changing quickly. Father, relax, take care. We'll be back to you after the top of the hour. My guest is Father Malachi Martin. Does it surprise you to know that exorcisms since 1970 are up 800 percent? Now, just what do you suppose that might mean?
 
-[00:42:44] Ross Mitchell:  
+[00:42:44] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:43:33] Art Bell:  
@@ -1363,7 +1363,7 @@ All right, Father, hold it right there. I want to remind everybody out there to 
 [02:08:44] Unknown Speaker 1:  
 The devil went down to Georgia. He was looking for a soul to steal. He was in a bind because he was way behind. He was willing to make a deal. When he came across this young man, sawing on a fiddle and playing it hot, and the devil jumped up on a hickory stump and said, " Boy, let me tell you what. I guess you didn't know it, but I'm a fiddle player too, and if you'd care to take a dare, I'll make a bet with you. Now you play pretty good fiddle, boy, but give the devil his due. I bet a fiddle of gold against your soul, ' cause I think I'm better than you. The boy says, " My name's Johnny, and it might be a sin, but I'll take your bet. You're gonna regret, ' cause I'm the best as ever been."
 
-[02:09:18] Ross Mitchell:  
+[02:09:18] Ross Mitchell (recording):  
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:10:06] Art Bell:  
