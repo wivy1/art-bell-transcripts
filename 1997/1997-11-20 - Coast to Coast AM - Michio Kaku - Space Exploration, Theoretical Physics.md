@@ -334,7 +334,7 @@ Mm-hmm. That's right, and you're in free fall. Right, and that's how they made t
 [00:38:01] Art Bell:  
 All right, hold it right there, and you've got a good long break. Relax, and I'm going to think about that during the break, and I think ask you about it again. I'm getting a lot of emails. If you want to call the number on the Egypt cruise, it Egypt, Alaska, it may be all booked up or maybe not. I'm not sure yet. You can try them. The nationwide number is 1-800-888-5509. Or in California, it's area code 310-568-0138. Going to be some Dr. Zahi Hawass, Dannion Brinkley, Graham Hancock, Robert Bauval, Doctor Ed Krupp, and I'll be Monterey. This is Coast to Coast.
 
-[00:39:03] Announcer (recording):  
+[00:39:03] CBC call-in liner (recording):  
 Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:40:21] Ross Mitchell (recording):  
