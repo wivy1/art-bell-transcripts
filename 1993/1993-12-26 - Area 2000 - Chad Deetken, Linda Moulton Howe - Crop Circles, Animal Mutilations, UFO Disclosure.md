@@ -4,7 +4,7 @@
 **Guests:** Chad Deetken, Linda Moulton Howe  
 **Topics:** Crop Circles, Animal Mutilations, UFO Disclosure  
 
-[00:00:00] Unknown Speaker 1:  
+[00:00:00] Unknown Speaker 1 (recording):  
 This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near death and after death experiences. To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:30] Art Bell:  
@@ -1188,7 +1188,7 @@ Wonderful, Chad Deetken. Thank you. And that's it, folks. I'm sorry we're out of
 
 Remember, your contact at the Bigelow Foundation is Angela Thompson at area code 702-456-1606, for Area 2000, I'm Art Bell.
 
-[01:46:43] Unknown Speaker 1:  
+[01:46:43] Unknown Speaker 1 (recording):  
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000, a program that introduces our listeners to the scientific approach for discussion of two particular subjects: UFOs and near death and after death experiences.
 
 To contact the Bigelow Foundation, please call during the week between nine a.m. and five p.m. Area code 702-456-1606. Ask for Angela Thompson. That's area code 702-456-1606. And be with us next Sunday evening at eight for another edition of Area 2000.
