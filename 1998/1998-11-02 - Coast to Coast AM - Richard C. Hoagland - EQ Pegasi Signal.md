@@ -107,7 +107,7 @@ A number, in itself, kind of intriguing. So I made the projection that if this w
 Right.
 
 [00:10:47] Richard C. Hoagland:  
-So-called Doppler shift. Well, that's how we left our audience on Friday night. On Sunday, on the first of November, there is posted on the web from a Japanese amateur astronomer a very high precision radio spectrum analysis of the same signal. And guess what? In two days, it has fallen by about one and a half megahertz, which translates to a rough curve that will bring it to zero the first week at Earth in December.
+So-called Doppler shift. Well, that's how we left it for our audience on Friday night. On Sunday, on the first of November, there is posted on the web from a Japanese amateur astronomer a very high precision radio spectrum analysis of the same signal. And guess what? In two days, it has fallen by about one and a half megahertz, which translates to a rough curve that will bring it to zero the first week at Earth in December.
 
 [00:11:17] Art Bell:  
 You know-
@@ -173,7 +173,7 @@ That's what they're assuming. All right, they're looking for Earth.
 Well-
 
 [00:14:21] Richard C. Hoagland:  
-Right? Well, the only question that should be asked, and you didn't ask him because you know you can't think of everything, but the question I'd like to ask him someday is: if it's not the place where anybody would hang out, why were you listening to it in the first place? Why was it on his list? Because time on Arecibo is very valuable.
+Right? Well, the only question that should be asked, and you didn't ask him because you know you can't think of everything, but the question I'd like you to ask him someday is: if it's not the place where anybody would hang out, why were you listening to it in the first place? Why was it on his list? Because time on Arecibo is very valuable.
 
 [00:14:37] Art Bell:  
 Yes, it is.
@@ -377,7 +377,7 @@ Ah, Jim Warwick is my old and dear friend, one of the few people of integrity th
 Oh, okay. So he's a heavyweight.
 
 [00:26:34] Richard C. Hoagland:  
-A heavyweight. He was at the University of Colorado, ran a company called Radiophysics. We met during the Voyager encounters and had an extraordinary set of experiences regarding an anomaly he detected with the Voyager missions in Saturn's rings. And I wrote some pieces for Science Digest and Analog, and ultimately it wound up in Monuments. And we've known each other for many, many years. And when I have a really sticky problem, it requires a political insight into the background machinations of NASA,
+A heavyweight. He was at the University of Colorado, ran a company called Radiophysics. We met during the Voyager encounters and had an extraordinary set of experiences regarding an anomaly he detected with the Voyager missions in Saturn's rings. And I wrote some pieces for Science Digest and Analog, and ultimately it wound up in Monuments. And we've known each other for many, many years. And when I have a really sticky problem that requires a political insight into the background machinations of NASA,
 
 [00:27:02] Art Bell:  
 Right.
@@ -500,7 +500,7 @@ Oh yeah.
 All right. So no, it's kind of like you don't want to leap yet, but remember, Friday night I said it had to drift. Sunday night we get the report. It's drifting. That's called prediction and success. And we'll have more data points. Remember, every single day this thing is getting closer. If I'm right, it's getting stronger. If I'm right, more amateurs should be able to pick it up. If I'm right, and on Wednesday we got a major press conference backed by major astronomical associations in London, and an Enterprise rep will be there.
 
 [00:33:58] Art Bell:  
-Well, there are, as I said, a lot of people out trashing me, trashing you, trashing, I guess, the people that are putting these reports up, and that's all fine and well. But they're not doing- The only thing that bothers me about the criticism is the criticism doesn't seem to be saying, "Hey, we have trained our dishes up there. Ha ha ha. There's nothing. We hear nothing." That's not what they're saying. They're just sort of coming at this like, you know, "We don't believe it. We don't believe- we have not announced it. We don't believe it." That's the way they're attacking it.
+Well, there are, as I said, a lot of people out trashing me, trashing you, trashing, I guess, the people that are putting these reports up, and that's all fine and well. But they're not doing it. The only thing that bothers me about the criticism is the criticism doesn't seem to be saying, "Hey, we have trained our dishes up there. Ha ha ha. There's nothing. We hear nothing." That's not what they're saying. They're just sort of coming at this like, you know, "We don't believe it. We don't believe- we have not announced it. We don't believe it." That's the way they're attacking it.
 
 [00:34:37] Richard C. Hoagland:  
 It's churlish. Let me go back to the web for a second and quote to you from Dore himself. He posted some new data today.
@@ -605,13 +605,13 @@ Just because of the nuisance to other associated frequencies and national timing
 That's right.
 
 [00:37:45] Richard C. Hoagland:  
-Yeah. No, this is getting, as I said, better and better, and we'll know a lot more as of Wednesday. I strongly urge people who have computers to go to the website `EnterpriseMission.com` and read "The Implications of a Call from Pegasus." You will find data there that connects a lot of dots that goes to a very deep pattern, and this seems to be part of a pattern. I'll give you an example. Remember how I said on Friday night that I was very curious as to the location of the signal?
+Yeah. No, this is getting, as I said, better and better, and we'll know a lot more as of Wednesday. I strongly urge people who have computers to go to the website `EnterpriseMission.com` and read "The Implications of a Call from Pegasus." You will find data there that connects a lot of dots. It goes to a very deep pattern, and this seems to be part of a pattern. I'll give you an example. Remember how I said on Friday night that I was very curious as to the location of the signal?
 
 [00:38:12] Art Bell:  
 Yes.
 
 [00:38:13] Richard C. Hoagland:  
-EQ Pegasi is a little double star system, M-type dwarfs, one ten-thousandth the brightness of the Sun, 21, 22 light years out, on the celestial sky, which has a set of coordinates pegged to Greenwich, like latitude and longitude on the Earth.
+EQ Pegasi is a little double star system, M-type dwarfs, one ten-thousandth of the brightness of the Sun, 21, 22 light years out, on the celestial sky, which has a set of coordinates pegged to Greenwich, like latitude and longitude on the Earth.
 
 [00:38:27] Art Bell:  
 Yes.
@@ -920,7 +920,7 @@ Yes.
 I got a call from an intelligence source, and I know this source, okay. This individual told me that one of the reasons you had been forced off the air was to prevent you from covering this December event. And I put that on the shelf with all the other stuff because, of course, you and I know each other, and we, you know. Now, of course, I'm looking back and I'm saying, why was this person linking your, you know, need to go into hiatus for a couple of weeks with an event that we didn't even know was going to happen?
 
 [00:54:29] Art Bell:  
-Well, even though he's obviously wrong, linking in the manner that he did, but to say that is strange.
+Well, even though he's obviously wrong, linking it in the manner that he did, but to say that is strange.
 
 [00:54:40] Richard C. Hoagland:  
 This is how those folks think. Remember, they're into puzzles. They're into funny, complicated head games.
