@@ -344,7 +344,13 @@ I did not need to go to a lab for that, Art. If I look at a photograph of Santa 
 You're a trained photographer. If you've been, I'm not an expert in this, although I've taken tens of thousands of photographs. I just wonder where you went to draw this conclusion.
 
 [00:32:45] Art Bell:  
-All right, that's a fair question. Small model. We'll deal with it when we get back. What hardware and software and who? Both of you, relax. Hold it right there. We'll be back for before we. Well, let's put it this way: we have miles and miles to go. Jim Dilettoso and Kal Korff in debate. I'm Art Bell. This is Coast to Coast AM.
+All right, that's a fair question. Small model. We'll deal with it when we get back.
+
+[00:32:48] Jim Dilettoso:  
+What hardware and software and who?
+
+[00:32:50] Art Bell:  
+Both of you, relax. Hold it right there. We'll be back for before we. Well, let's put it this way: we have miles and miles to go. Jim Dilettoso and Kal Korff in debate. I'm Art Bell. This is Coast to Coast AM.
 
 [00:33:45] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499. 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
