@@ -12,7 +12,7 @@ So now on to some housekeeping things. I would like to welcome aboard KKFT Reno 
 
 So open lines. Now I would prefer paranormal if you have paranormal, if you can bring that to the table. But anything goes. Anything at all. We are going to set up, however, a special line suggested by a listener. And when I saw this last night, I called Heather, my producer, and I said, " This has got to be it. It's called our 'scot-free' line." Now, what a great name, a 'scot-free' line. What I want you to do, and I know that all of us, at one time or another, have gotten away with something scot-free, right? Whatever it is. Now, I will make every attempt, even though sometimes I can see a city you might be calling from. I'm going to make every attempt tonight not to say the name of the city, even if I see it. So, if there is something in your life that you would like to unburden yourself about tonight. This would be an obvious chance. So if you can think of something that you got away with scot-free, either now or when you were younger, the special number is area code. Are you ready? 575-208-7787. And by the way, by the way, that number, when you call that number, just so you know, little humor here, that number rings through Roswell, New Mexico, and then comes to me. So the person who set up the numbers for me had an obvious sense of humor. Now let me give that to you again. The Scot-Free number, if you want to unburden yourself about anything at all, the Scot-Free number is one and then area code 575-208-7787. And with that, we're going to break. And when we come back, with a two-drink minimum, maximum. I'm sorry, maximum. With that in mind, please keep that in mind. Anything goes. Let's just have fun tonight.
 
-[00:16:31] Ross Mitchell:  
+[00:16:31] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:16:45] Art Bell:  
@@ -208,7 +208,7 @@ Sorry.
 [00:26:56] Art Bell:  
 Extinguish your. Oh yes. All right. I see. We have a break. So Paul, you hold on, extinguish your device, please, and we'll be back.
 
-[00:27:39] Ross Mitchell:  
+[00:27:39] Ross Mitchell (recording):  
 Wanna take a ride? Exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:27:55] Art Bell:  
@@ -670,7 +670,7 @@ Oh yeah, for sure. No more Ouija for me or Ouija.
 [00:45:38] Art Bell:  
 Ouija. All right. Thank you very much for the call. I appreciate it. Yes, I'm quite aware the correct pronunciation is Ouija. Ouija board. I will not have anything to do with them. And before you pick up the phone and/or get ready to send me a wormhole message, I will not talk about my experience. And nothing is going to get me to. It was that scary. And I look. I don't think it's the board or any other trinket or anything that you would do. It's just the intent. When you pick up and start playing Ouija or anything else that tries, you know, if you sit in a circle and hold hands and try to summon a spirit, you're probably going to get what you don't want. And so you don't do these things. I mean, if you seek, you will find, and if you're found, it could well go in a direction that you don't really want it to go in. So my advice is, don't do it. Open lines all night long. This is Midnight in the Desert, and I'm Art Bell. Two drink max. Two drink max. Two drink max.
 
-[00:47:32] Ross Mitchell:  
+[00:47:32] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:47:46] Art Bell:  
@@ -1276,7 +1276,7 @@ Yeah. Thanks, Art.
 [01:15:57] Art Bell:  
 Thank you for the call. Scot-free. Him walking away with that on it stuck to him. That one's good, all right. That's going to be a good night. Someone said I got knocked off Periscope. I'll check it out. From the High Desert, this is Midnight in the Desert. I'm Art Bell.
 
-[01:16:39] Ross Mitchell:  
+[01:16:39] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the Great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:16:56] Art Bell:  
@@ -2359,7 +2359,7 @@ That was just at the very end of the days. Oh yeah, they did have it. That's why
 [02:04:24] Art Bell:  
 Yeah. Well, if you've been caught, it could have been end days for you, indeed. All right. Well, thank you very much for the call. Thank you, Michael. Appreciate it. I'm still actually not over J.C. This is a Friday night. Anything goes. Open lines night. Midnight in the Desert. Good to be here. We'll be right back. Well, not right back, but we'll be back.
 
-[02:05:21] Ross Mitchell:  
+[02:05:21] Ross Mitchell (recording):  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer and call MITD55. That's MITD55.
 
 [02:05:33] Art Bell:  
