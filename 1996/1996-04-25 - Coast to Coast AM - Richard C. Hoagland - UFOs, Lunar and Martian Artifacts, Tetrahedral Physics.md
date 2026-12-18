@@ -341,7 +341,7 @@ And I didn't talk about that in public until for for five years until we publish
 [00:37:45] Art Bell:  
 All right, hold it right there, Richard. Relax for a few minutes. We'll get back to you. Since you mentioned Memphis, of course I have an affiliate right there in Memphis, a WMC, the mighty WMC, and I would like to invite anybody who attended that particular talk to give us a call right now at 1-800-825-5033. If everybody else would be so kind as to hold off, 1-800-825-5033. If you happen to be one of the people that were in the audience there in Memphis, that would be a useful bit of input to get from you as we continue this morning with Richard C. Hoagland, science advisor to Walter Cronkite, Angstrom Science Award winner. There'll be more coming up next. Stay right there.
 
-[00:38:42] Ross Mitchell:  
+[00:38:42] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:39:06] Art Bell:  
