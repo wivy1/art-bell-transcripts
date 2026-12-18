@@ -2690,7 +2690,7 @@ And there was some old folks who had owned it, and the I'm saying old, well I'm 
 Well, it's all relative as yeah.
 
 [02:12:16] Caller 24 (Jack):  
-Anyway, and he didn't want to leave the house. What had happened is they had a tax problem, you know. Believe it or not, they were about five years in arrears, and it's a real kind county because three years is usually max. So anyway, they finally got out of because they had the house was paid for. Okay. So anyway, this old man used to be down where I'm living. I live in the lower area, and the thing is, is he used to sit down here with his pussy cat, have the drapes and all the nice windows down here, and look out there. And he just loved this place. This is the place he figured he would retire. As it was, the financially he couldn't do it.
+Anyway, and he didn't want to leave the house. What had happened is they had a tax problem, you know. Believe it or not, they were about five years in arrears, and it's a real kind county because three years is usually max. So anyway, they finally got out of it because they had the house was paid for. Okay. So anyway, this old man used to be down where I'm living. I live in the lower area, and the thing is, is he used to sit down here with his pussy cat, have the drapes and all the nice windows down here, and look out there. And he just loved this place. This is the place he figured he would retire. As it was, the financially he couldn't do it.
 
 [02:12:53] Art Bell:  
 Gotcha.
