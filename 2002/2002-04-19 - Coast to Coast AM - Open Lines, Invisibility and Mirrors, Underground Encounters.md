@@ -1497,7 +1497,7 @@ Yeah, I was listening to you Friday night, and you had a fellow on there that sa
 Stop time. Yes, we talked about that last week a little bit. He claimed he could stop, literally stop time, like in an old Twilight Zone where everything freezes. Yes.
 
 [01:44:09] Caller 21:  
-Well, I tried desperately to call in that night. I listened to you every night a long-time listener, my dad turned me on to your show.
+Well, I tried desperately to call in that night. I listened to you every night. I'm a long-time listener. My dad turned me on to your show.
 
 [01:44:19] Art Bell:  
 Are you telling me you've done this, or you know somebody who does?
