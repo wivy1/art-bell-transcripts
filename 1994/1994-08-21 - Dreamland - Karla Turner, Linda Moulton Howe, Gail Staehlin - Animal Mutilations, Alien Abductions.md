@@ -378,7 +378,7 @@ By report. As much as anything in this field is going to be proven, so maybe I s
 
 To my satisfaction, I have a very short list of things I consider facts in this phenomenon because they are extremely hard to pin down. Things change, perceptions are distorted and there's so much deception at the heart of the entire phenomenon, an illusion there, that pinning down any kind of fact is just almost impossible. But I think it's been confirmed to me at least by a number of investigated events that there are targeted sightings in which people are targeted for the sighting and the people with them are not.
 
-In fact, I have witnessed a version of this last December. My mother-in-law, my husband, and I were called by some other people in the county where we live now that they had had a sighting of a craft and it was moving. When it moved away from their area, it moved in our general direction, and we went out onto the road to an open spot on the top of the mountain ridge where we lived, so we could see a great distance, and we watched the craft come in, traverse the horizon less than a mile from us, and we watched it all together, talking about it as we watched it. And when it was gone and we were recapping what we had seen, we each had seen it with different colors, doing different types of expressions of color and light.
+In fact, I had witnessed a version of this last December. My mother-in-law, my husband, and I were called by some other people in the county where we live now that they had had a sighting of a craft and it was moving. When it moved away from their area, it moved in our general direction, and we went out onto the road to an open spot on the top of the mountain ridge where we lived, so we could see a great distance, and we watched the craft come in, traverse the horizon less than a mile from us, and we watched it all together, talking about it as we watched it. And when it was gone and we were recapping what we had seen, we each had seen it with different colors, doing different types of expressions of color and light.
 
 [00:28:49] Art Bell:  
 Oh boy! Well, that makes collection of data a little more difficult, doesn't it?
@@ -404,7 +404,7 @@ It's very difficult, though, for a hard scientist to swallow it. But it- neverth
 [00:30:07] Karla Turner:  
 Well, I'll- in just a moment, when we have a break, I'll pull out a little statement that I had put together trying to deal with how do we approach this phenomena. What are our options? And I'll share that with you at our next- after our next break.
 
-But one thing we have- whatever one's approach may have been to this phenomenon in the past, there seems to have been such an acceleration of activity in all phases of it since the- I would say 1986 is just a starting point, although, you know, that's- that's very vague. There's been such an intense increase in activity. I think it has chipped and hammered away at everyone's preconceptions about this phenomenon.
+But one thing we have- whatever one's approach may have been to this phenomenon in the past, there seems to have been such an acceleration of activity in all phases of it since the- I would say 1986 was just a starting point, although, you know, that's- that's very vague. There's been such an intense increase in activity. I think it has chipped and hammered away at everyone's preconceptions about this phenomenon.
 
 [00:30:46] Art Bell:  
 How long do you think we have been visited on this earth?
@@ -754,7 +754,7 @@ So he did a quick reassessment.
 [00:57:36] Karla Turner:  
 He did begin to look for some explanations. Nothing his spirit guides had ever given him had anything to do with this. Had ever prepared him or discussed it, whatever. So we began a- This has gone on for several years now.
 
-The investigation into his lifelong series of events is probably more in depth than any one investigation I've been involved in, and we've got a number of signed affidavits protesting to the veracity of the accounts. We've done hypnosis with a number of people after their conscious recollections have been recorded. The verification of these series of events is extraordinary, and among those we have to deal with the question of cloning and replacement, and in fact the nature of the human soul and what we may not have understood about it all along.
+The investigation into his lifelong series of events is probably more in depth than any one investigation I've been involved in, and we've got a number of signed affidavits attesting to the veracity of the accounts. We've done hypnosis with a number of people after their conscious recollections have been recorded. The verification of these series of events is extraordinary, and among those we have to deal with the question of cloning and replacement, and in fact the nature of the human soul and what we may not have understood about it all along.
 
 [00:58:22] Art Bell:  
 The nature of the human soul.
