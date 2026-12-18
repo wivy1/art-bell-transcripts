@@ -737,7 +737,7 @@ Well, how do you record all your shows? You must have an awful.
 No, no, no, no, no. What do you mean? How do I? I play them. In other words, my show comes up live as it is right now. But it's being recorded. No, no, no, no, no! It is.
 
 [00:29:16] Caller 6 (Joe):  
-I mean, you're recording it at KNYE for later?
+Does that mean you're recording it at KNYE for later?
 
 [00:29:18] Art Bell:  
 No, no, not we're not. We're just playing it live. It comes down from satellite in a flash, and we just air it live, sir. That's all.
@@ -845,7 +845,7 @@ Hi, Art.
 Hi.
 
 [00:33:34] Caller 9:  
-I want to give you.
+I want to give you something.
 
 [00:33:35] Art Bell:  
 Turn your radio off, please.
@@ -1729,7 +1729,7 @@ It's heading their way. That the strong winds when you mix that with you know wh
 And by the way, folks, if you click on that little map, it gives you a big map, and then it gives you all the explanation. That's really a cool link.
 
 [01:35:11] Warren Faidley:  
-Yeah, they do a great job. The SPC. I mean, this you can't give enough credit for putting this out.
+Yeah, they do a great job at the SPC. I mean, this you can't give enough credit for putting this out.
 
 [01:35:16] Art Bell:  
 Now, in fact, I'm bookmarking that as we speak.
