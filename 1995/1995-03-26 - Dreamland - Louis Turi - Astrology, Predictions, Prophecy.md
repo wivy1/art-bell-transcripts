@@ -799,7 +799,7 @@ You have to understand. You have to be practical when it comes to this world. Th
 [00:48:48] Art Bell:  
 Yes, Doctor. All right, hold on. I do, yes. Hold on. We're at the top of the hour. You're listening to CBC.
 
-[00:48:58] Unknown Speaker 3:  
+[00:48:58] Unknown Speaker 3 (recording):  
 Now, as a public service, Talk 102 presents this radio quiz. Many stations.
 
 [00:49:10] Ross Mitchell (recording):  
