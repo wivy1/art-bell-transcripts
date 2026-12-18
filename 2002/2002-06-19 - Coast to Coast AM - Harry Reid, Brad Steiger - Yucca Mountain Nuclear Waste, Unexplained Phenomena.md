@@ -1405,7 +1405,7 @@ So I've never really looked closely.
 Doctors have never commented or said anything to you?
 
 [01:41:11] Caller 3:  
-No, I've never. I guess they never really looked close enough. They kind of look maybe just like a birthmark, or just unless you look close enough to see. Do you want me to? I can next time by my brother take a digital photo and
+No, I've never. I guess they never really looked close enough. They kind of look maybe just like a birthmark, or just unless you look close enough to see. Do you want me to? I can next time I'm by my brother take a digital photo and
 
 [01:41:26] Art Bell:  
 By all means.
@@ -1524,7 +1524,7 @@ Hello. This is John from Orlando.
 Yes, John.
 
 [01:47:42] Caller 5 (John):  
-Yes. Hello. I've been down to Coral Castle and I took a bunch of pictures. He actually, before you even brought it up on the show, I was a big fan of his, so I went down there and took pictures. And he actually created a magnetic wheel. Nobody talks about this. One of the main things, if you go down there right now, still there right now in the museum.
+Yes. Hello. I've been down to Coral Castle and I took a bunch of pictures. He actually, before you even brought it up on the show, I was a big fan of his, so I went down there and took pictures. And he actually created a magnetic wheel. Nobody talks about this. One of the main things, if you go down there right now, it's still there right now in the museum.
 
 [01:48:02] Art Bell:  
 A magnetic wheel.
