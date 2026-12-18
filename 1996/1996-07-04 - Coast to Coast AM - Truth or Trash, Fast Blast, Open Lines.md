@@ -1786,10 +1786,10 @@ Oh, you think it's true? All right, all right. Oh, not. I hope not. East of the 
 It's trash. It's Urban Legend. It was in this month's Playboy with a bunch of others.
 
 [01:19:33] Art Bell:  
-Really? Yeah,
+Really?
 
 [01:19:34] Caller 46:  
-An article on Urban Legend.
+Yeah, an article on Urban Legend.
 
 [01:19:36] Art Bell:  
 Huh? Wildcard line, you're on the air. Truth or trash?
