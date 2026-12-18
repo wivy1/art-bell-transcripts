@@ -1462,7 +1462,7 @@ All your long stories are I'm noticing short. So we we've got a good long show n
 [01:31:49] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft.
 
-[01:31:52] Trailer Narrator:  
+[01:31:52] Trailer Narrator (recording):  
 And 1985 is not his year, but Dr. Brown is about to change all that.
 
 [01:31:59] Michael J. Fox (film clip, as Marty McFly):  
