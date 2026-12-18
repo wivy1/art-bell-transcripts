@@ -403,7 +403,7 @@ NASA has captured a beautiful, rare view of the moon passing in front of the sun
 
 There's a picture floating around social media. It states that at 12:30 on August 27th, you will see two moons in the sky, but only one will be the moon. The other will be Mars. It continues by saying it won't happen again until 2287, adding that no one alive today has ever witnessed this happening. The email and photo are perpetuating a hoax that rears its crazy head every summer since 2003, 12 years running. That's a long time for a hoax to run in our world of information. Mars can never appear as large as a full moon as seen from Earth. Mars isn't even visible in July 2015, and although it may come into view in the east before dawn by August 27th, 2015, it won't be anywhere near the July or August full moon. What's more, Mars is nowhere near its brightest or closest in July or August of 2015, or at any time this year. This year so far, Mars has been relatively inconspicuous in our sky. It's on the far side of the Sun from Earth. That'll continue to be the case throughout the rest of the year. So how did this rumor of Mars as big and bright as the Moon get started? It started with an actual event in 2003. On August 27th of that year, Earth and Mars came slightly closer than they'd been in 60,000 years. Our two worlds, center to center, were less than 35 million miles apart, just over three light minutes apart. The last people to come so close to Mars were Neanderthals. So was Mars as big and bright as the Moon even at its closest in 2003? Never, but the legend continues. I'm Leo Ashcraft for Dark Matter News.
 
-[00:33:12] Ross Mitchell:  
+[00:33:12] Ross Mitchell (recording):  
 While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:33:25] Art Bell:  
@@ -859,7 +859,7 @@ The ionosphere disturbs the signal to begin with.
 [00:52:44] Art Bell:  
 Hold it right there, gentlemen. I have to break. This is radio. I have to deal with time. This is midnight.
 
-[00:53:58] Ross Mitchell:  
+[00:53:58] Ross Mitchell (recording):  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now, here's Art.
 
 [00:54:05] Art Bell:  
@@ -1378,7 +1378,7 @@ Of the 91 metals that we know to exist, only three are truly magnetic at room te
 
 It seems like close encounters of the window seat kind are happening more frequently these days. Videos have been released of three different UFO sightings near commercial aircraft that have occurred over the past several months, with more undoubtedly unrecorded or unreported. What's causing this sudden attraction of UFOs to airplanes? The most recent sighting has been getting a lot of publicity since it occurred at JFK Airport at New York City while the plane was taking off. The video taken by an anonymous plane enthusiast shows a Virgin Atlantic plane rising in the sky on July 7th and then being overtaken by a UFO seen flying above it. The cigar-shaped object is too close to be another commercial aircraft, and no military jets were reported in the area. The next two sightings took place in England, one from June 12th over Lambourn, England, showing an airplane passing by a UFO, and the third sighting was made by a passenger inside a plane flying over Liverpool. There's been no definitive identifications of any of these UFOs seen accompanying or passing the planes. Commercial and military pilots admit they see a lot of UFOs, but sightings by passengers and ground witnesses are less frequent. So what do you think these objects are? Why are they hanging around airplanes? Check out the photos and videos at `darkmatternews.com` and let us know your opinion. I'm Leo Ashcraft for Dark Matter News.
 
-[01:28:11] Ross Mitchell:  
+[01:28:11] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:28:22] Art Bell:  
@@ -1440,7 +1440,7 @@ Yeah, well, it's food for thought, anyways. Thank you very much for taking my ca
 [01:32:34] Art Bell:  
 Well, thank you for making it. And I want to report very quickly before we move on on something that is we've been talking about for years. HAARP. Do you know about HAARP? The High Frequency Active Auroral Research Program. Guess what, folks? It's going to transfer from military into academic hands next month. That's right. The military is giving up HAARP. After a swell of support last year from the scientific community and intervention by Alaska Senator Lisa Murkowski, plus a lot of uncertainty before that, the U.S. Air Force laid its plans to shutter the ultra high-power HAARP and demolish it. Now, the University of Alaska Fairbanks has won a bid to assume ownership of the facility near Gakona. That's going to happen on August 11. Now, I'm a ham operator, and a lot of ham operators think that our government, while it had HAARP in its hands, screwed up our ionosphere big time. So now it's going to pass, and actually the ARRL, the organization that represents amateur radio, David Sumner, has written the U.S. Secretary of Defense to urge that HAARP be maintained in its current condition until the UAF Geophysical Institute's proposal process has been completed by the National Science Foundation. He says most of our six- 164,000 members employ ionospheric propagation of HF radio signals for their communications and technical investigations. Sumner told then Defense Secretary Hagel, ionospheric research therefore has great significance and importance to us, and as ham operators, certainly the ionosphere is very, very important. But frankly, Mr. Sumner, a lot of the hams out here think that they really screwed it up. And if there's any hams out there who want to comment on that, you're welcome to. So, HAARP passes from government hands into private hands. Then what? Well, because I blew a break in the last half hour on purpose, and I mean blew it. In fact, we blew everything right on through the roof. We'll take that break now, and then we'll continue from the High Desert. This is Midnight in the Desert. My name is Art Bell. Stay with us and rock and roll.
 
-[01:37:10] Ross Mitchell:  
+[01:37:10] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:37:27] Art Bell:  
@@ -1632,7 +1632,7 @@ No, no, no, no head injury.
 [01:45:44] Art Bell:  
 Look, look, look here. We're at a break point. I'm going to hold you over, all right? We've got to explore this. I've got to try to understand. There's got to be a way to- Hold on. This is midnight. I'm Art Bell.
 
-[01:47:29] Ross Mitchell:  
+[01:47:29] Ross Mitchell (recording):  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only use Skype with a headset mic if on a computer and call MITD 55. That's MITD 55.
 
 [01:47:42] Art Bell:  
@@ -1932,7 +1932,7 @@ Well, Art, that brings me to a very paranoid feeling, and I have these equations
 [02:03:27] Art Bell:  
 All right. Well, I'm sorry. We don't have time for the equations, but feel free to email them to me. Be happy to take a look. In the meantime, buy a gun. If you've really got that, they're going to get you. From the high desert, the great American Southwest. This is Midnight in the Desert, rocking in the nighttime, and taken over.
 
-[02:05:13] Ross Mitchell:  
+[02:05:13] Ross Mitchell (recording):  
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:05:27] Art Bell:  
