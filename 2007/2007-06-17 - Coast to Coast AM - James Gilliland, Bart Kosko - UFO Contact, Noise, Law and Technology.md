@@ -518,7 +518,7 @@ You know, Art, I think that will happen someday, but right now there's so much c
 I know.
 
 [00:55:03] Bart Kosko:  
-For carriers that it's gone just as you know the other direction. A lot of the kids we teach at USC and our graduate program in signal processing go out and get jobs. They're the ones who drop your calls. They're the ones if you're in LA who go around with antenna devices measuring the current signal strengths and they make decisions directly or algorithmically whether to add more bits, more juice to your channel or to cut you off. It is tightly constrained. You know, those companies I think have fairly thin profit margins, but over time it should improve. But you're absolutely right. The quality isn't real great. I think, on the other hand, Art, other than folks like you have more experience in audio, I don't think there's a lot of consumer complaints about it.
+For carriers that it's gone just as you know the other direction. A lot of the kids we teach at USC in our graduate program in signal processing go out and get jobs. They're the ones who drop your calls. They're the ones if you're in LA who go around with antenna devices measuring the current signal strengths and they make decisions directly or algorithmically whether to add more bits, more juice to your channel or to cut you off. It is tightly constrained. You know, those companies I think have fairly thin profit margins, but over time it should improve. But you're absolutely right. The quality isn't real great. I think, on the other hand, Art, other than folks like you have more experience in audio, I don't think there's a lot of consumer complaints about it.
 
 [00:55:42] Art Bell:  
 Well, there ought to be.
@@ -1159,7 +1159,7 @@ Exactly. Exactly right. Because first degree murder, it's got to be willful and 
 Here, this asks you just for an opinion, but here it goes.
 
 [02:02:36] Bart Kosko:  
-As long as not on a specific case, because I can't.
+As long as it's not on a specific case, because I can't.
 
 [02:02:38] Art Bell:  
 No, it's not. It's of course not. I know you're a lawyer now. You're so hard to talk to now. All right, this is just an opinion, general question. If we were able to take a snapshot of a brain, ah, and we were able to make the determination that somebody had a thought about what they were going to do before they pulled the trigger?
