@@ -182,7 +182,7 @@ Yes, if I like it or not. Yes, that's the first sighting.
 And then what?
 
 [00:12:23] Stan Romanek:  
-Well, then the thing finally kind of darted off to the left, if I'm not mistaken, and then kind of corkscrewed away. And just a little ways down the road, there's a pull-off where people can walk their dogs. And right after the thing disappeared, I went and found some other witnesses, and we talked about it. Now the interesting thing, and I, you know, I've told a few people, but I noticed I didn't notice that one of the other witnesses noticed it. We saw two F-16s fly overhead about ten minutes later.
+Well, then the thing finally kind of darted off to the left, if I'm not mistaken, and then kind of corkscrewed away. And just a little ways down the road, there's a pull-off where people can walk their dogs. And right after the thing disappeared, I went and found some other witnesses, and we talked about it. Now the interesting thing, and I, you know, I've told a few people, but I noticed I didn't notice it. One of the other witnesses noticed it. We saw two F-16s fly overhead about ten minutes later.
 
 [00:12:57] Art Bell:  
 Oh, isn't that interesting?
