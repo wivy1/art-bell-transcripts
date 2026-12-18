@@ -5,7 +5,7 @@
 **Topics:** Disclosure '99
 
 [00:00:19] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, and welcome to the big show. That's all they used to say. From the Hawaiian and Tahitian Islands west- eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. Wherever you may be and worldwide on the internet, thanks to broadcast.com. Thank you, broadcast.com. And soon, Intel and broadcast.com will be bringing you streaming live video of this program along with the audio.
+From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, and welcome to a big shoo, as Sullivan used to say. From the Hawaiian and Tahitian Islands west- eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. Wherever you may be and worldwide on the internet, thanks to broadcast.com. Thank you, broadcast.com. And soon, Intel and broadcast.com will be bringing you streaming live video of this program along with the audio.
 
 All right, I've got a brief announcement. Very nice one. The latest station to join our pre-feed every night is none other than KSFO. KSFO in San Francisco notified us today. The beginning Monday, they're going to start the show at eight o'clock at night Pacific time, two hours early. And they'll be carrying the last two hours for those in the Bay Area that could not stay up late enough to hear it the night before, and this has really gone bananas. As a matter of fact, with KSFO, we have about a hundred radio stations now. It's amazing. I would announce that about two weeks ago. Now taking the pre-feeds. Thank you, Jack Swanson, for carrying the show before the show, and they kind of sort of dovetail one into the other.
 
@@ -774,7 +774,7 @@ And I'm throwing down the gauntlet here. What I'm saying is, you know, if you ha
 [01:37:58] Art Bell:  
 All right, Dr. Greer, we're out of time. I hope the American public does exactly that. Thank you so very much, Dr. Greer. When we come back, Richard C. Hoagland and Stephen Bassett are joined by Peter Gersten, and that should be a very interesting conversation in light of recent events. This is Coast to Coast AM.
 
-In a moment, we will be joined by Peter Gersten. Peter is the founder of CAUS, that Citizens Against UFO Secrecy, the publisher of the CAUS Updates mail list, which you ought to be on. He'll tell you how if you're not yet, and a pioneer in the use of FOIA lawsuits to force UFO-related document disclosure. He is an attorney, and of course Richard C. Hoagland, and with us all evening Stephen Bassett, a lobbyist, a UFO lobbyist from Washington D.C. As Disclosure '99 continues. We'll get right back to it.
+In a moment, we will be joined by Peter Gersten. Peter is the founder of CAUS, that's Citizens Against UFO Secrecy, the publisher of the CAUS Updates mail list, which you ought to be on. He'll tell you how if you're not yet, and a pioneer in the use of FOIA lawsuits to force UFO-related document disclosure. He is an attorney, and of course Richard C. Hoagland, and with us all evening Stephen Bassett, a lobbyist, a UFO lobbyist from Washington D.C. As Disclosure '99 continues. We'll get right back to it.
 
 Here we go again. Stephen Bassett, Richard C. Hoagland, and now Peter Gersten. Peter, good morning.
 
@@ -953,7 +953,7 @@ They certainly do. I understand. After the last time you were on, you got about 
 Two thousand, over two thousand more, and I probably got another five hundred more based on tonight's show.
 
 [02:01:49] Art Bell:  
-That's good. All right, and you can reach any of these websites you've heard about tonight, folks. Simply by going to my website, we have the entire selection there with links, including the one Peter Gersten's website. Now comes William J. Birnes. Welcome, William.
+That's good. All right, and you can reach any of these websites you've heard about tonight, folks. Simply by going to my website, we have the entire selection there with links, including the one to Peter Gersten's website. Now comes William J. Birnes. Welcome, William.
 
 [02:02:05] William J. Birnes:  
 How are you, Art? How are you tonight?
@@ -1144,7 +1144,7 @@ I don't know. It's difficult to say because NASA holds the strings on the puppet
 James,
 
 [02:21:04] James Erjavec:  
-It took a bit for us to get the images of Cydonia. I know Richard C. Hoagland worked a lot on it. He had people sending in our group, SPSR. We're pressing NASA on it. They got the images, and then we get three of them, and then they're off to the main mission. So I think it will be kind of these serendipitous as to what we get next in the Cydonia region from the Global Surveyor, and so it's really difficult to say as to you know how much more we're going to go.
+It took a bit for us to get the images of Cydonia. I know Richard C. Hoagland worked a lot on it. He had people sending in our group, SPSR. We're pressing NASA on it. They got the images, and then we get three of them, and then they're off to the main mission. So I think it will kind of be serendipitous as to what we get next in the Cydonia region from the Global Surveyor, and so it's really difficult to say as to you know how much more we're going to go.
 
 [02:21:30] Art Bell:  
 Okay, James. This is Art Bell. Let me ask you this: with respect to the photographs we did get, the first one was terribly disappointing. Bad quality. I called it. To me, it looked like a cat box more than a face. You know, just lumps and bumps.
@@ -1156,7 +1156,7 @@ Right,
 And that was the one widely, you know, sent around the world, and unfortunately, the one that was commented upon and kind of was case closed. It's not a face, but later enhancements began to change that story. The general public never got it. Is that your position?
 
 [02:22:05] James Erjavec:  
-Yeah, yeah, that is our position. My position, as well as the group's position, that we really got burned on that first image, and it's a difficult. As a geologist, I'm able to look. I looked at the thing initially and was very disappointed. Oh my God, what is this?
+Yeah, yeah, that is our position. My position, as well as the group's position, that we really got burned on that first image, and it's a difficult. As a geologist, I'm able to look. I looked at the thing initially and was very disappointed. I said, "Oh my God, what is this?"
 
 [02:22:21] Art Bell:  
 Yeah,
@@ -1338,7 +1338,7 @@ Back to that same paradox, you've got increasing evidence that this could have b
 Is there anything else? By the way, James, is it possible for you to kind of mention some of the other people in the SPSR group? Give the listeners a little sense of the breadth of it.
 
 [02:42:59] James Erjavec:  
-Yes, I could. Mark Carlotto is a main investigator. Horace Crater, Dr. Horace Crater, Professor Stan McDaniel, Lan Fleming, Harry Moore is a geologist. Lan Fleming is an engineer. I think he worked at NASA at some point. We've got James Strange, who's in religious studies. We've got Erol Torun is in the group. I'm just looking through John Brandenburg, of course, and Vince DiPietro, who you know was involved with discovering the face initially with Greg Molenaar. So I mean, it's a very broad, you know, set of disciplines. I mean, you know, you can pretty much, you got a question about something, you can find someone in the group who, you know, may be able to answer it for you.
+Yes, I could. Mark Carlotto is a main investigator. Horace Crater, Dr. Horace Crater, Professor Stan McDaniel, Lan Fleming, Harry Moore is a geologist. Lan Fleming is an engineer. I think he worked at NASA at some point. We've got James Strange, who's in religious studies. We've got Erol Torun is in the group. I'm just looking through John Brandenburg, of course, and Vince DiPietro, who you know was involved with discovering the face initially with Greg Molenaar. So I mean, it's a very broad, you know, set of disciplines. I mean, you know, you can pretty much, if you've got a question about something, you can find someone in the group who, you know, may be able to answer it for you.
 
 [02:43:41] Stephen Bassett:  
 Yes, it's a powerful group. I mean, if anything breaks on this, in other words, if suddenly things come around and this artificiality gets confirmed, SPSR is in a superb position. I would expect that you all are going to virtually, you're going to be on a worldwide tour. You're going to need press agents just to keep track of the people who are absolutely have to have your attention. And it's well earned. This is some tremendous research here that's been done.
@@ -1396,7 +1396,7 @@ Well, let me throw two cents worth in here. During the Cold War, I questioned do
 And I think that we have an extension of that thinking with some of the space program today. They want to keep these contractors in business. They want to keep the money flowing. They want to keep the jobs on hand. And yet, I think everybody in this discussion would agree that you know, if we would throw more money at new and innovative technology, we may not need a station.
 
 [02:49:31] Stephen Bassett:  
-I'd like to also add something here, and I'm not trying to put James Erjavec on the spot by any means. The fact is, is that this group of scientists and people and thinkers are just about - I mean, it's about as pure science as it gets. I mean, they are - they clearly are excited. There's enormous amount of potential implications here. They're just credibly excited. They've been putting a lot of time in this. Years go by because of the nature of where this planet is and how long it takes to get a shot up there, and the fact that we keep losing spacecraft at critical moments. So they have to go through all these years. They're not making any money from this, so it's really pure science, and they're trying to interact with our space agency.
+I'd like to also add something here, and I'm not trying to put James Erjavec on the spot by any means. The fact is, is that this group of scientists and people and thinkers are just about - I mean, it's about as pure science as it gets. I mean, they are - they clearly are excited. There's enormous amount of potential implications here. They're just incredibly excited. They've been putting a lot of time in this. Years go by because of the nature of where this planet is and how long it takes to get a shot up there, and the fact that we keep losing spacecraft at critical moments. So they have to go through all these years. They're not making any money from this, so it's really pure science, and they're trying to interact with our space agency.
 
 A couple of weeks ago, this is about five weeks ago, John McLaughlin, one of the big political pundits here in Washington, has a program in addition to McLaughlin Group called One on One. And this Sunday, particular Sunday, he had Dan Goldin on as his guest, along with another gentleman, I think representing NASA or another agency. And in the middle of this program, John McLaughlin and I've been trying to get to him. I've talked at length with his aide, but I can't get beyond his aide. Trying to get to John, he turned to Dan Goldin and out of- he asked him a very interesting question. He basically said, and I think I've got it right. One word may be off. He said, "Dan, is is NASA still involved in black budget programs?"
 
@@ -1537,7 +1537,7 @@ Well, I think the listeners. This was already brought up a little bit earlier, b
 
 And as long as you have these major networks and these major mass media, the so called establishment media, Time, Newsweek, U.S. News and World Report, New York Times, Washington Post, and these TV networks, as long as they're under the control of people that are owned by these defense contractors, let's face it, and have extensive ties into the banking interest, into the military interest. You know, it's going to be an uphill fight.
 
-And guys, I guess that brings up one of my biggest, the thing that grips me, the thing that just gets me livid when I think about it, is that I've heard a lot of people today, Peter Gersten, complain about this, and James, and we're all in this situation. I keep I laughingly tell people this is really true. If I had one helper, I'd be dangerous. But I'm one guy trying to do stuff. Steve, you understand this, and Art, actually, you do too. I mean, you know, even though you've got you've begun to assemble kind of a some staffs their support there, but we are up against a really monolithic entity, a real with deep pockets. The people who are trying to just to spread disinformation and chaos and this, you know, all this stuff. These people have unlimited resources to draw on. Well,
+And guys, I guess that brings up one of my biggest, the thing that gripes me, the thing that just gets me livid when I think about it, is that I've heard a lot of people today, Peter Gersten, complain about this, and James, and we're all in this situation. I keep I laughingly tell people this is really true. If I had one helper, I'd be dangerous. But I'm one guy trying to do stuff. Steve, you understand this, and Art, actually, you do too. I mean, you know, even though you've got you've begun to assemble kind of a some staffs their support there, but we are up against a really monolithic entity, a real with deep pockets. The people who are trying to just to spread disinformation and chaos and this, you know, all this stuff. These people have unlimited resources to draw on. Well,
 
 [03:12:21] Art Bell:  
 Let me tell you what's both.
