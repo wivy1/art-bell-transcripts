@@ -289,7 +289,7 @@ I took an eight-page fax from the Tennessee Emergency Management Agency that nig
 Tell us as much as you can.
 
 [00:20:33] Peter Davenport:  
-Essentially, what happened is a sighting occurred that, by the way, was very similar to one that we had taken from Mecosta County, Rodney, Michigan, on the 4th of January. Three days later, we take the call from TEMA, Tennessee Emergency Management Agency, based in Nashville. They've been very helpful, by the way, and I hope I'm not violating a confidence, but, after all, they are a public agency. They call the officer in charge. The OIC called me to report that they had experienced an incident in Warren County. They didn't know the nature of it exactly, but they apparently had called the Air Force Recovery Coordination Center, AFRCC in Langley, Virginia.
+Essentially, what happened is a sighting occurred that, by the way, was very similar to one that we had taken from Mecosta County, Rodney, Michigan, on the 4th of January. Three days later, we take the call from TEMA, Tennessee Emergency Management Agency, based in Nashville. They've been very helpful, by the way, and I hope I'm not violating a confidence, but, after all, they are a public agency. They called, the officer in charge, the OIC, called me to report that they had experienced an incident in Warren County. They didn't know the nature of it exactly, but they apparently had called the Air Force Recovery Coordination Center, AFRCC in Langley, Virginia.
 
 [00:21:15] Art Bell:  
 Right?
@@ -552,7 +552,7 @@ I got a written report not too long ago, and it is fascinating what they drew. I
 That's weird. I, of course, have had my own. I'm sure you've heard it if you're a listener to the show. But I've had my own sighting of a triangular object. It's the only thing I've ever seen, Peter. And it wasn't one of those things that you think you see. It was right above me. It was very real. It was very silent. It wasn't flying. It was floating, and it scared the you know what out of me.
 
 [00:38:00] Peter Davenport:  
-Yes. I have had those triangles reported to the hotline, probably from thirty or forty states. Some of the reports are just breathtaking. And we now have a number of written reports from people. We traditionally ask for a written report as a follow-up to the telephone report. Some people have been excellent about it. They have included drawings. They've included drawings from their children who saw it also, and it can no longer be denied. Our- that people are seeing the most incredible craft in the atmosphere above the United States of America.
+Yes. I have had those triangles reported to the hotline, probably from thirty or forty states. Some of the reports are just breathtaking. And we now have a number of written reports from people. We traditionally ask for a written report as a follow-up to the telephone report. Some people have been excellent about it. They have included drawings. They've included drawings from their children who saw it also, and it can no longer be denied, Art, that people are seeing the most incredible craft in the atmosphere above the United States of America.
 
 [00:38:37] Art Bell:  
 Yes.
