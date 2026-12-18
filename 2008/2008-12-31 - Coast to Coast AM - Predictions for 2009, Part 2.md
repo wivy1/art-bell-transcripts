@@ -1003,7 +1003,7 @@ Green gadgets.
 Green gadgets.
 
 [00:54:13] Caller 19:  
-That's my prediction. I think we're going to see a surge in entrepreneurship in the United States of America, and people are going to not sit around and wait for the corporations to give them back jobs. They're going to get up. They're going to pull their intelligence and their knowledge and their resources, and they're going to make small businesses and services to serve their communities.
+That's my prediction. I think we're going to see a surge in entrepreneurship in the United States of America, and people are going to not sit around and wait for the corporations to give them back jobs. They're going to get up. They're going to pool their intelligence and their knowledge and their resources, and they're going to make small businesses and services to serve their communities.
 
 [00:54:40] Art Bell:  
 So little gadgets that are green and good for the earth.
