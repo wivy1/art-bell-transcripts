@@ -1304,16 +1304,16 @@ No kidding.
 So we got the holes, we got the little blue lights, we got the things shooting up in the air. The strong depth of field would be the runway, and said airport. So it was really very easy for the judges to then match that.
 
 [00:52:28] Art Bell:  
-Were you an experienced remote viewer at that juncture.
+Were you an experienced remote viewer at that juncture?
 
 [00:52:33] Marilyn Schlitz:  
-I don't know, experienced, but I had started doing experiments in about '77. Really, when Targ and Puthoff's book "Mind-Reach" came out.
+I don't know, experienced, but I had started doing experiments in about '77, really when Targ and Puthoff's book "Mind-Reach" came out.
 
 [00:52:44] Art Bell:  
 So you were experienced then?
 
 [00:52:45] Marilyn Schlitz:  
-A little bit, yeah. We'd been playing with it, kind of dabbling with it.
+A little bit, yeah, and we'd been playing with it, kind of dabbling with it.
 
 [00:52:48] Art Bell:  
 Not a complete neophyte.
