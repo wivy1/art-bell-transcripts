@@ -4,7 +4,7 @@
 **Guests:** Richard C. Hoagland, Robert Ghost Wolf  
 **Topics:** Europa Mission, Native American Prophecy, Sacred Amulets  
 
-[00:00:00] Unknown Speaker 1:  
+[00:00:00] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:00:44] Art Bell:  
@@ -604,7 +604,7 @@ It's a huge hot planet about the size of Jupiter, orbiting a star about 50 light
 [00:59:29] Dave Michaels:  
 Thousands of people remain out of their flooded homes along the Red River in Grand Forks, North Dakota, a city of 50,000 where most of the population was evacuated. Some residents returned briefly to their homes. Downtown floodwaters remain several feet deep. The rest of the school year has been canceled. Dave Michaels on the USA Radio Network.
 
-[01:00:02] Unknown Speaker 1:  
+[01:00:02] Unknown Speaker 1 (recording):  
 Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:00:44] Ross Mitchell (recording):  
@@ -1035,7 +1035,7 @@ We, in March, did see sales down a little bit, but we think that could be more w
 [01:59:17] Dave Michaels:  
 Walter Molony is a spokesman for the National Association of Realtors. He says home sales are still relatively healthy and he expects them to continue at about this rate. Thousands of people remain out of their flooded homes along the Red River. Some of the residents of Grand Forks, North Dakota, did return to their homes on Friday. The rest of the school year in that city has been canceled because of the flooding. Dave Michaels with News on the USA Radio Network.
 
-[01:59:59] Unknown Speaker 1:  
+[01:59:59] Unknown Speaker 1 (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:01:18] Ross Mitchell (recording):  
@@ -1303,7 +1303,7 @@ A federal judge has accepted a guilty plea from a Florida couple in exchange for
 
 In San Francisco, striking garbage collectors and managers reached a tentative agreement on Friday to end a two-day-old strike for higher wages. Radio Network.
 
-[02:59:59] Unknown Speaker 1:  
+[02:59:59] Unknown Speaker 1 (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [03:01:15] Ross Mitchell (recording):  
@@ -1886,7 +1886,7 @@ But Medicare is something we we all agree on. I have to say that you know Democr
 [03:59:30] Dave Michaels:  
 That's Republican Congressman Dan Miller. In releasing the annual report, Health Secretary Donna Shalala said the financial prognosis for the program was marginally better due to a slowdown in home health care and other of the fast growing parts of Medicare. Dave Michaels with news on the USA Radio Network.
 
-[04:00:02] Unknown Speaker 1:  
+[04:00:02] Unknown Speaker 1 (recording):  
 To Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [04:00:44] Ross Mitchell (recording):  
