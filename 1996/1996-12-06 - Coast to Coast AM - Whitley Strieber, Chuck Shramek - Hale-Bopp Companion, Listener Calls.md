@@ -412,13 +412,13 @@ Well, there you
 Are. Everything I lost, I ended up. I mean, even economically, we suffered terribly from this.
 
 [00:26:01] Art Bell:  
-Sure. Sure. But now, but now you're in position where you can speak out without
+Sure. Sure. But now, but now you're in a position where you can speak out without
 
 [00:26:06] Whitley Strieber:  
 Absolutely
 
 [00:26:06] Art Bell:  
-Great fear. Now, Professor Brown, same deal. He's tenured. They might try to get him, but he's tenured. You know, he's fairly safe. And then there's Art Bell. I'm too crazy to care. Getting to the point where I just don't care, so I can do this kind of thing, and maybe to a lesser degree Prudence because of her situation.
+Great fear. Now, Professor Brown, same deal. He's tenured. They might try to get him, but he's tenured. You know, he's fairly safe. And then there's Art Bell. I'm too crazy to care. I'm getting to the point where I just don't care, so I can do this kind of thing, and maybe to a lesser degree Prudence because of her situation.
 
 [00:26:27] Whitley Strieber:  
 No, but she's more fragile, and I think that that's a that's a whole different
@@ -451,13 +451,13 @@ Yes, Art and Whitley. It's been an absolutely incredible program. I'm calling fr
 No.
 
 [00:28:08] Caller 3 (Ben):  
-Another thing I wanted to say was just that I think we're all tending to focus too much on trying to get approval from these very same sources, with this belief that somehow this will give us, the people that perceive this thing in a different sort of way, more credence. We don't need their approval. We need to go ahead, and they're the caboose in this whole thing. We can march ahead, and it really doesn't matter whether they approve or agree or not. You know, I'm tired of of holding back to wait for these cabooses to catch up to us. Yeah, but we need to make the train longer. I think left behind in the dust. So be it. So what? Third thing I just want to mention really quickly is back maybe half an hour ago, as I was listening to you folks, my mind all of a sudden flashed on something that I've heard in the past. An author, Zecharia Sitchin, has written a number of books. I've never read any of them, much to my regret. But I've heard of him interviewed a number of times, and he seems to talk about some kind of a planet-like object that returns to the to this region of space. The you know this region around Earth about once every three thousand years. All right,
+Another thing I wanted to say was just that I think we're all tending to focus too much on trying to get approval from these very same sources, with this belief that somehow this will give us, the people that perceive this thing in a different sort of way, more credence. We don't need their approval. We need to go ahead, and they're the caboose in this whole thing. We can march ahead, and it really doesn't matter whether they approve or agree or not. You know, I'm tired of of holding back to wait for these cabooses to catch up to us. Yeah, but we need to make the train longer. I think left behind in the dust. So be it. So what? Third thing I just want to mention really quickly is back maybe half an hour ago, as I was listening to you folks, my mind all of a sudden flashed on something that I've heard in the past. An author, Zecharia Sitchin, has written a number of books. I've never read any of them, much to my regret. But I've heard him interviewed a number of times, and he seems to talk about some kind of a planet-like object that returns to the to this region of space. The you know this region around Earth about once every three thousand years. All right,
 
 [00:29:35] Art Bell:  
 Sir. We'll hold it there. Go ahead,
 
 [00:29:36] Whitley Strieber:  
-Whitley. Everybody who has not read Zecharia Sitchin's book, The Twelfth Planet, ought to go out and pick up a copy, or go to the library and get a copy and read it. I've been reading it all week, and I have to tell you, if he's right about this, he is the absolutely one of the geniuses of the age. But in any case, it's an absolutely fascinating read that enables you to open your mind to the possibility that this object may be something returning, rather than something coming for the first time. A fascinating possibility.
+Whitley. Everybody who has not read Zecharia Sitchin's book, The Twelfth Planet, ought to go out and pick up a copy, or go to the library and get a copy and read it. I've been reading it all week, and I have to tell you, if he's right about this, he is absolutely one of the geniuses of the age. But in any case, it's an absolutely fascinating read that enables you to open your mind to the possibility that this object may be something returning, rather than something coming for the first time. A fascinating possibility.
 
 [00:30:10] Art Bell:  
 All right, east of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.
@@ -610,7 +610,7 @@ I, I would have to agree. All right, Whitley, stand by, and we'll get back to yo
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:39:49] Art Bell:  
-Are we really so sure what's out there? I don't think so. Are we so sure that the paradigms are as we imagine them to be, as we demand they must be? I don't think so.
+Are we really so sure of what's out there? I don't think so. Are we so sure that the paradigms are as we imagine them to be, as we demand they must be? I don't think so.
 
 [00:40:06] Art Bell:  
 You don't have to put up with it. I know many of you do, but you don't have to. What am I talking about? Do you know Americans have no guarantee? It's getting pretty late in San Antonio. Probably a little after four o'clock.
@@ -730,7 +730,7 @@ Like to make a comment and ask Whitley a question, kind of a little bit off the 
 Yes,
 
 [00:48:16] Caller 8 (Michael):  
-And I I really think that I think instead of talking about a time frame of a week or so if this astrophysicist come forth, think maybe we could think in terms of maybe a month or two, even more, whatever it takes. And I also agree with an earlier caller who said that we really don't need the verification of any of these astrophysicists to know what we what seems to be taking place.
+And I I really think that I think instead of talking about a time frame of a week or so if this astrophysicist does come forth, I think maybe we could think in terms of maybe a month or two, even more, whatever it takes. And I also agree with an earlier caller who said that we really don't need the verification of any of these astrophysicists to know what we what seems to be taking place.
 
 [00:48:38] Art Bell:  
 Yeah, I meant to comment on that. I I agree with that.
