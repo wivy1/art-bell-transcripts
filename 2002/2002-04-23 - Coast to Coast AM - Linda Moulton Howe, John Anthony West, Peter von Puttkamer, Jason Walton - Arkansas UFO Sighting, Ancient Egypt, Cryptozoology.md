@@ -2003,7 +2003,7 @@ Yeah.
 [02:50:30] Art Bell:  
 Regarding the sightings of Bigfoot, that really would account for a lot. Yep. Well, I don't know why I like monsters, but I do. Sitting here doing the show, talking to you, I like monsters, but in seeing one, no, thank you. Listen, we'll hold you around.
 
-[02:50:45] Unknown Speaker 13:  
+[02:50:45] Unknown Speaker 13 (recording):  
 Believe or disbelieve on the chupacabra.
 
 [02:50:48] Art Bell:  
