@@ -23,7 +23,7 @@ Well, it just turned out that way. I'm not saying that I sought out any of those
 True.
 
 [00:05:11] Jim Dilettoso:  
-Which we did for many years under my direction of company that I ran in the seventies through the mid eighties.
+Which we did for many years under my direction of a company that I ran in the seventies through the mid eighties.
 
 [00:05:19] Art Bell:  
 So then I guess then that kind of technological background fits into NASA in the imaging area.
@@ -65,7 +65,7 @@ No, I've seen a couple of the news programs, but I haven't seen any of the stori
 Oh my goodness! Well, there you are by your computer, showing the graphics of what appeared over Phoenix back on March 13th. Now, I would like to start by straightening out one big question. Okay. Were there one or two sightings on March 13th, and I don't mean just you know people at different locations, but different actual appearances of something?
 
 [00:06:42] Jim Dilettoso:  
-Yes, there were a number of incidents and that happened, and what we've done is group them now into events. The sightings first came about in Paulden at 8:16, as reported to Peter Davenport. Yes, he actually would have been the first official person to know about this. By coincidence, that night Steven Greer was here at our lab editing the video tapes that he was going to use a month later in Washington.
+Yes, there were a number of incidents and sightings that happened, and what we've done is group them now into events. The sightings first came about in Paulden at 8:16, as reported to Peter Davenport. Yes, he actually would have been the first official person to know about this. By coincidence, that night Steven Greer was here at our lab editing the video tapes that he was going to use a month later in Washington.
 
 [00:07:11] Art Bell:  
 Who will be on the program later this morning, by the way?
@@ -89,7 +89,7 @@ That lasted until 8:25 PM, where it started to be seen in the center of Phoenix 
 Like a freight train.
 
 [00:08:42] Jim Dilettoso:  
-Right, like standing at a subway station looking at a train go by. Although they said it was moving at about 30 miles an hour only in their estimation, close enough to hit with a ball, and they felt like they were looking at a train going by. It was so and took so long to go overhead,
+Right, like standing at a subway station looking at a train go by. Although they said it was moving at about 30 miles an hour only in their estimation, close enough to hit with a ball, and they felt like they were looking at a train going by. It was so immense and took so long to go overhead.
 
 [00:09:04] Art Bell:  
 And so they saw absolute substance to it. Do they describe the substance?
@@ -179,7 +179,7 @@ Yes,
 Is that fair or is that inaccurate?
 
 [00:18:24] Jim Dilettoso:  
-Well, I think it's a fair way to do it when you're trying to tell a story to the general public who is rarely exposed to any kind of UFO story in national media such as USA Today. Multiple sightings, multiple witnesses. Was it one object that come back together, or is it multiple objects? And right now we view it as four separate incidents.
+Well, I think it's a fair way to do it when you're trying to tell a story to the general public who is rarely exposed to any kind of UFO story in national media such as USA Today. Multiple sightings, multiple witnesses. Was it one object that could separate and then come back together, or was it multiple objects? And right now we view it as four separate incidents.
 
 [00:18:53] Art Bell:  
 All right, Jim, hold tight. We'll be right back to you. Bottom of the hour. This is CBC.
@@ -224,7 +224,7 @@ In. Well, what was your conclusion with regard to the Billy Meier case, and what
 Well, my conclusion back then was that the pictures that Billy Meier took in the seventies are absolutely without fail a large object over twenty feet in diameter. I believe that as the years went on and the organization of East German patriots grew up around Billy, that they began to create their own evidence to tell the story, the legend of Billy Meier, who has really become a recluse in his own home. But the materials, the real materials in the Billy Meier case, have never reached the public or the UFO community. By 1979, we withdrew. No more evidence out to the
 
 [00:28:14] Art Bell:  
-UFO. Right, right. Just sum up, if I understand what you just said. You said the original materials, the original evidence, you feel was real and valid, and that only as the cult around Billy Meier built up did the evidence become convoluted and a lot of it false?
+UFO. Right, right. To sum up, if I understand what you just said. You said the original materials, the original evidence, you feel was real and valid, and that only as the cult around Billy Meier built up did the evidence become convoluted and a lot of it false?
 
 [00:28:32] Jim Dilettoso:  
 That's correct, and
@@ -299,7 +299,7 @@ Yes. Well, these are still frames out of videotapes that we got.
 Right.
 
 [00:35:11] Jim Dilettoso:  
-Frame number one is taken a. Not sure of the order. Let me say the number of lights. The picture that has nine lights in it.
+Frame number one is taken from a... I'm not sure of the order. Let me say the number of lights. The picture that has nine lights in it.
 
 [00:35:25] Art Bell:  
 Yes.
@@ -311,7 +311,7 @@ Was taken from Apache Junction by Chuck Reardon in the far east part of the vall
 Right.
 
 [00:35:36] Jim Dilettoso:  
-Shows nine lights in what can be viewed as either a very large circular or boomerang object. Right. The other one has seven lights in it. Six in a cluster and one far off to the left. That was taken in the far north part of Phoenix, looking south, by a noted local businessman. Yet if we use his name on the radio, but he's been on television, so I'll say it's Mike Kristin. Okay. The other one was taken by a noted local professional woman who desires to remain anonymous at this time because of her the field that she's in, and she videotaped with a high eight camera, two lights, five lights, six lights in a row, like the other videos. The lights came on and then they went off. So we have these three as three exacting positions to be able to triangulate, and triangulation has done satellite imagery, and everybody uses it. Okay, to get an exact location. Well, what we did was with these three images that are up on the web now, and the video that's in front of and behind these still frames went. It got a topographical map from U.S. Geological Survey, 3D topographical map loaded into a garden variety usable program called AutoCAD.
+Shows nine lights in what can be viewed as either a very large circular or boomerang object. Right. The other one has seven lights in it. Six in a cluster and one far off to the left. That was taken in the far north part of Phoenix, looking south, by a noted local businessman that I'm not sure yet if we use his name on the radio, but he's been on television, so I'll say it's Mike Kristin. Okay. The other one was taken by a noted local professional woman who desires to remain anonymous at this time because of her the field that she's in, and she videotaped with a high eight camera, two lights, five lights, six lights in a row, like the other videos. The lights came on and then they went off. So we have these three as three exacting positions to be able to triangulate, and triangulation has done satellite imagery, and everybody uses it. Okay, to get an exact location. Well, what we did was with these three images that are up on the web now, and the video that's in front of and behind these still frames went. It got a topographical map from U.S. Geological Survey, 3D topographical map loaded into a garden variety usable program called AutoCAD.
 
 [00:37:10] Art Bell:  
 Right.
@@ -341,7 +341,7 @@ Everybody, if you've been watching CNN at all, you've seen Jim Dilettoso. He's m
 Okay, that's to be expected.
 
 [00:41:37] Art Bell:  
-And so the best way sometimes to get to the truth, and I would like to do it without too much heat, if I can manage that, because that's the best way to get to the truth. Is Richard Motzer? Richard is the State Field investigator from MUFON, as we mentioned last hour in Arizona. And Richard, are you there?
+And so the best way sometimes to get to the truth, and I would like to do it without too much heat, if I can manage that, because that's the best way to get to the truth. Is Richard Motzer? Richard is the State Field investigator for MUFON, as we mentioned last hour in Arizona. And Richard, are you there?
 
 [00:41:57] Caller 1 (Richard):  
 I am. Yes, sir.
