@@ -392,7 +392,7 @@ So that's eliminated. The FAA actually has a pilot's license right now that you 
 Oh.
 
 [00:45:39] Paul Moller:  
-It's called a powered lift pilot's license, but it still would be, you know, similar what you have to have today, until the sky's organized, you're going to have to know a lot about what's going on out there. You're still going to have to be watching your back all the time.
+It's called a powered lift pilot's license, but it still would be, you know, similar to what you have to have today, until the sky's organized, you're going to have to know a lot about what's going on out there. You're still going to have to be watching your back all the time.
 
 [00:45:55] Art Bell:  
 But once the sky was organized, as you put it, I would presume nothing, perhaps more complicated or just a little more complicated than a regular driver's license.
