@@ -196,7 +196,7 @@ Thank you.
 [00:20:01] Art Bell:  
 When we come back, repeat of a late yesterday morning interview with Steve Forbes. We'll be right back.
 
-[00:20:17] Unknown Speaker 1:  
+[00:20:17] Unknown Speaker 1 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:20:27] Art Bell:  
@@ -973,7 +973,7 @@ All right, see you.
 [01:04:52] Art Bell:  
 All right, take care. Coming up, Ma Bell. That's actually my mom. Coming up next. She's here to visit, so I'm going to put her on the radio, ask her questions, and be nice.
 
-[01:05:40] Unknown Speaker 3:  
+[01:05:40] Unknown Speaker 3 (recording):  
 This is CBC. This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:05:50] Art Bell (recording):  
