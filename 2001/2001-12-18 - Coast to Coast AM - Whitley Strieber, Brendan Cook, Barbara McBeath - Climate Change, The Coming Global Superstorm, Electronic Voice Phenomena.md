@@ -141,7 +141,7 @@ I know,
 And you know what we really ought to be doing is just forget the emotions and objectively figure out what's really going on and plan for whatever we have to plan for.
 
 [00:14:55] Art Bell:  
-But you see, that requires the leaders that I was talking to a little about a little while ago, to realize that these agencies forget listening to us. You know, these agencies that they sustain with government money, our money, that they listen to them, and they're not listening to them because the implications of listening to them are well, they're not something they can face up to.
+But you see, that requires the leaders that I was talking to you about a little while ago, to realize that these agencies forget listening to us. You know, these agencies that they sustain with government money, our money, that they listen to them, and they're not listening to them because the implications of listening to them are well, they're not something they can face up to.
 
 [00:15:20] Whitley Strieber:  
 Right, they just can't, and especially because of the fact that the United States Congress and the administration, all of them, are heavily influenced by lobbyists who are saying that this isn't the problem, and unfortunately, that a lot of different companies and industries that could benefit from reducing their emissions are working on the assumption that that would be a very costly process that they would not be able to recover from, and that it would cause them a lot of economic hardship. When the opposite, at least according to Dupont's experience, is true,
@@ -528,7 +528,7 @@ Exactly. So that would indicate to me that they must have a much clearer view fr
 Yes, because it's consciousness. It's they're not inhibited by the physical being.
 
 [00:53:05] Art Bell:  
-The other thing I get from listening to the electronic voice phenomena is that we probably don't change much if we are warm, loving people When we kick the bucket, then there's a good chance we're warm-loving spirits on the other side. If we're miserable bastards here, then we're playing miserable bastards over there.
+The other thing I get from listening to the electronic voice phenomena is that we probably don't change much if we are warm, loving people When we kick the bucket, then there's a good chance we're warm-loving spirits on the other side. If we're miserable bastards here, then we're probably miserable bastards over there.
 
 [00:53:26] Barbara McBeath:  
 I believe that.
@@ -1413,7 +1413,7 @@ Yes. And what you said about it sounding like someone that's talking that has a 
 Yeah. Boy, I wish I could learn more about the other side. Maybe we're not meant to know. Do you run up against that? That occasionally you just finally throw up your hands and say we're not meant to know.
 
 [01:49:00] Barbara McBeath:  
-I don't think we will probably ever know. I don't think that we can comprehend. Well, lies in wait for us. Well, it's probably a good thing that we don't know.
+I don't think we will probably ever know. I don't think that we can comprehend what lies in wait for us. Well, it's probably a good thing that we don't know.
 
 [01:49:13] Art Bell:  
 Maybe it is. I am though beginning to certainly believe there absolutely is something. The evidence to me is mounting very very heavily on the side that there is. There is something after this physical death, and what you all are doing here certainly adds to that. All right, number thirteen.
@@ -1695,7 +1695,7 @@ All right. What do you think? What was this interactive, or is this just somethi
 This are you referring to the voice or the whistle?
 
 [02:07:42] Art Bell:  
-Well, it says whistle. I don't know. I mean, what was this whistle? Whatever that means, was it interactive response or just something you caught?
+Well, it says whistle. I don't know. I mean, what was this whistle? Whatever that means, was it an interactive response or just something you caught?
 
 [02:07:51] Brendan Cook:  
 Well, in the clip, you're going to hear this little short. It sounds like a whistle. It's like it whistles twice, and then and Barbara and Roger heard this at the time,
@@ -1869,7 +1869,7 @@ Cheesy.
 Whatever it is, it's not good. Oh, not good at all. Yeah, that's a moan, all right. That's more of a that's like a death moan. I mean, that's like a you're gonna die moan. Yeah.
 
 [02:17:30] Barbara McBeath:  
-I just think it sounds like a stereotype. What people would imagine a ghost to sound like, you know, an old haunted home.
+I just think it sounds like a stereotype of what people would imagine a ghost to sound like, you know, an old haunted home.
 
 [02:17:38] Art Bell:  
 But has it ever occurred to you that that old stereotype that most myths are, you know, they have some vestige of truth in them, and most stereotypes have some vestige of reason for being that stereotype. In other words, that did occur to you?
