@@ -142,7 +142,7 @@ We're Talk One O-
 [00:17:18] Unknown Speaker 2:  
 Two.
 
-[00:17:26] Ross Mitchell:  
+[00:17:26] Ross Mitchell (recording):  
 Talk with Art Bell. First time callers to Dreamland dial 702-727-1222. This is Dreamland on the CBC Radio Network.
 
 [00:17:43] Art Bell:  
