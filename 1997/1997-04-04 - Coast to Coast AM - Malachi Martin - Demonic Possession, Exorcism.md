@@ -970,7 +970,7 @@ All right. Father, stay right there. Rest for a few minutes. We'll be back. My g
 [01:22:30] Art Bell:  
 And this is CBC.
 
-[01:23:01] Ross Mitchell:  
+[01:23:01] Ross Mitchell (recording):  
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:23:23] Art Bell:  
@@ -1243,7 +1243,7 @@ Me
 [01:45:42] Unknown Speaker 2:  
 Down to die, going up to the spirit in the sky, going up to the spirit in the sky. Where I'm gonna go when I die?
 
-[01:45:58] Ross Mitchell:  
+[01:45:58] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:46:20] Art Bell:  
@@ -1963,7 +1963,7 @@ I wish I could say yea or nay to that, Art. I can't.
 [02:47:38] Art Bell:  
 Right. I can't. And no man shall know. All right, Father, stand by. We'll get right back to you. All right, everybody. Again, I'll say it one more time, because I'm getting all kinds of faxes about this. Please don't fax me. I just can't return them. The number to get a copy of this program is 1-800-917-4278. If busy, keep trying throughout the weekend.
 
-[02:48:06] Ross Mitchell:  
+[02:48:06] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:49:06] Art Bell:  
@@ -2458,7 +2458,7 @@ I'll expose them to me. I'll chat with them.
 [03:06:44] Art Bell:  
 All right, Father, stay right there. We'll be right back to you from the high desert. I'm Art Bell, and you're listening to Coast to Coast AM. Again, to get a copy of this program, 1-800-917-4278.
 
-[03:07:51] Ross Mitchell:  
+[03:07:51] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [03:08:10] Art Bell:  
