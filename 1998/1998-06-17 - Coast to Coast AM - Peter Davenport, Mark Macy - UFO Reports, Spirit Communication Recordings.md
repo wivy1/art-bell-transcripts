@@ -1516,7 +1516,7 @@ And I think that the Lord's going to put us in a position to work with other peo
 [02:11:25] Eric Kirschner:  
 The defense presents the closing arguments later on this morning, with the jury expected to begin deliberations later on in the day. Washington's first lady, Mona Lee Locke, returned from a fact-finding mission to China yesterday. Governor Gary Locke's wife led a delegation of 50 people to explore and share ideas about early childhood education in both countries.
 
-[02:11:42] Unknown Speaker 8:  
+[02:11:42] Mona Lee Locke (recording):  
 Already, many of the delegates are talking about going back, maybe teaching English there, having delegations from China come back, forming sister schools.
 
 [02:11:52] Eric Kirschner:  
@@ -1759,7 +1759,7 @@ Very pleased to be home and back on English soil.
 [02:41:28] Joe Vaughn:  
 First though, then later after that news conference, she'll head home to her home in Elton, her hometown, where ABC's Linda Alban is waiting.
 
-[02:41:36] Unknown Speaker 9:  
+[02:41:36] Unknown Speaker 8:  
 A rainy homecoming for Louise Woodward, the British au pair, flying back first class from Boston with her father and a Massachusetts state trooper. She looked tired but composed upon her arrival at Heathrow Airport. Here in Elton, Woodward's hometown, there are yellow ribbons everywhere, and in some windows, posters that read "Justice for Louise."
 
 [02:41:55] Joe Vaughn:  
@@ -1768,7 +1768,7 @@ Tobacco legislation appears to be dead for this session of Congress. Republican 
 [02:42:01] Vic Ratner:  
 The legislation to reduce teen smoking never got a clear up or down Senate vote. It was buried in a parliamentary maneuver.
 
-[02:42:08] Unknown Speaker 10 (recording):  
+[02:42:08] Unknown Speaker 9 (recording):  
 Point of order is sustained, and the bill falls.
 
 [02:42:10] Vic Ratner:  
@@ -2227,7 +2227,7 @@ All right. You said you had one more to play.
 [03:29:04] Mark Macy:  
 Yeah. This is as I mentioned earlier. It's very difficult for our spirit colleagues to contact us, especially if they've been away from the Earth for a while. They have to revert to old patterns of thinking and acting that were that they were used to on Earth that they've long forgotten. And with this is a contact from Scott Joplin. He was a ragtime composer. He composed the music for a movie that came out a few years ago called The Sting. And he's been in contact with us a little bit off and on for the past ten years. And this was his very first contact with Earth after he had died. It came in 1987. He called Maggy Harsch-Fischbach in Luxembourg, and you can tell the difficulty he had trying to just say the word hello at the beginning of the conversation. It took about four efforts before he could finally say hello. Okay, so you'll hear that now.
 
-[03:30:08] Unknown Speaker 11 (recording):  
+[03:30:08] Unknown Speaker 10 (recording):  
 Hello? Hello? Hello? Hello? Hello? Hello? I'm Mr. Chaplin. Tell me if you want to speak. Chaplin. Chaplin Scott. Hello? Chaplin. Yes, I can hear you. Okay. I'm Mr. Chaplin. I'm here with me. Hello, Mr. Chaplin. I'm here with me. Hello. Mr. Chaplin. Yes? We see...
 
 [03:30:32] Mark Macy:  
@@ -2308,7 +2308,7 @@ We'll have you back again. Thank you. Take care, Mark. Okay, that's Mark Macy fr
 [03:39:42] Joe Vaughn:  
 From ABC News. I'm Joe Vaughn. Louise Woodward is hoping to close the door behind her now and resume a normal life in England, the former au pair convicted in the U.S. for killing an eight-month-old boy in her care returned to her homeland during the night. ABC's Linda Alvin is here with us live now from the village of Elton, where Woodward finally has been reunited with her family. Linda.
 
-[03:40:00] Unknown Speaker 9:  
+[03:40:00] Unknown Speaker 8:  
 Joe, a rainy homecoming for Louise Woodward here in Elton. The van carrying Louise Woodward from the Manchester Airport has just turned into Marsh Lane. The street sign decorated with two yellow ribbons. Woodward driving up to the family's red brick home. In the window, there is a poster which says Justice for Louise. A few supporters standing outside the house, and Louise for the first time walking through her front door in nearly two years to be reunited with her sister Vicky. Joe.
 
 [03:40:28] Joe Vaughn:  
@@ -2851,7 +2851,7 @@ And I think that the Lord's going to put us in a position to work with other peo
 [04:08:54] Eric Kirschner:  
 The defense presents its closing arguments later on this morning, with the jury expected to begin deliberations later on in the day. Washington's first lady, Mona Lee Locke, returned from a fact-finding mission to China yesterday. Governor Gary Locke's wife led a delegation of 50 people to explore and share ideas about early childhood education in both countries.
 
-[04:09:12] Unknown Speaker 8:  
+[04:09:12] Mona Lee Locke (recording):  
 Already, many of the delegates are talking about going back, maybe teaching English there, having delegations from China come back, forming sister schools.
 
 [04:09:20] Eric Kirschner:  
