@@ -1621,7 +1621,7 @@ Well, who knows? But boy, he was sure was keyed off when he when my friend threa
 [01:37:46] Art Bell:  
 All right, Steven. In a moment, we're going to take calls. Stay right where you are. Next segment, we'll take calls for Steven Gibbs. Time machines.
 
-[01:39:06] Ross Mitchell:  
+[01:39:06] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [01:39:29] Art Bell:  
