@@ -1644,13 +1644,13 @@ My question was the anomaly that we see on the photos with the stone that is rol
 All right.
 
 [02:40:29] Don Ecker:  
-Okay. Now those particular cases you're talking about that take place out in the Mojave, I know a lot of people over the years have researched those. The research that I'm familiar with concerning the Mojave Desert moving stones is that when it rains out there, and it does rain, not often, but when it does, it rains a lot. There is some type of process that have caused these stones to move because of the water action. On the Moon, of course, there's no weather, there's no moisture to speak of, and it doesn't explain how these things came up and out of a crater. And when you look at the larger of those two objects, I am convinced. Number one, that is not a rolling stone or rock. That it is some type of equipment. What makes me think that is when you look very close, you can almost see the axles coming out of the side of that, and the very unusual tread that it's leaving in the lunar dust.
+Okay. Now those particular cases you're talking about that take place out in the Mojave, I know a lot of people over the years have researched those. The research that I'm familiar with concerning the Mojave Desert moving stones is that when it rains out there, and it does rain, not often, but when it does, it rains a lot. But there is some type of process that have caused these stones to move because of the water action. On the Moon, of course, there's no weather, there's no moisture to speak of, and it doesn't explain how these things came up and out of a crater. And when you look at the larger of those two objects, I am convinced. Number one, that is not a rolling stone or rock. That it is some type of equipment. What makes me think that is when you look very close, you can almost see the axles coming out of the side of that, and the very unusual tread that it's leaving in the lunar dust.
 
 [02:41:33] Caller 5:  
-In fact, I can see that. So, so the correlation. You, it's not similar with it's not water moving the stones on the lunar surface, and so the action would not be the same as what we're seeing in the Mojave Desert. Then-
+In fact, I can see that. So, so the correlation. You, it's not similar with it's not water moving the stones on the lunar surface, and so the action would not be the same as what we're seeing in the Mojave Desert, then?
 
 [02:41:48] Don Ecker:  
-That's my speculation. That's correct.
+Well, that's my speculation. That's correct.
 
 [02:41:51] Caller 5:  
 Even as large as the stones are that are being moved out in the Mojave Desert.
@@ -1662,7 +1662,7 @@ Right.
 Okay. All right. All right. All right. Thank you very much.
 
 [02:41:58] Art Bell:  
-Oh, that's right. You had a question?
+Oh, that's right. You had a question for me?
 
 [02:42:01] Caller 5:  
 Yes, I do. I've also heard of UFO abduction insurance, and I've heard it mentioned by Stanton Friedman. Yes. I was wondering if you'd ever heard of that, Art.
