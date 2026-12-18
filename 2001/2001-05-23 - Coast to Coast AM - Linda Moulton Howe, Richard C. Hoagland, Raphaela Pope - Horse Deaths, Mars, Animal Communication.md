@@ -362,7 +362,7 @@ NASA may officially downplay it. Remember what Weiler said in the letter. He sai
 Right.
 
 [00:27:51] Richard C. Hoagland:  
-But it doesn't matter what NASA says if the image is of appropriate quality and full on, great illumination.
+But it doesn't matter what NASA says. If the image is of appropriate quality and full-on, great illumination,
 
 [00:27:57] Art Bell:  
 Yeah.
@@ -458,7 +458,7 @@ Why would somebody finger me to represent the president's position, knowing full
 Pretty good. Pretty good, Richard.
 
 [00:33:11] Richard C. Hoagland:  
-We have his son who takes office, and within days of taking office, I get a call from my associate that says they are thinking seriously about moving ahead with the man mission to Mars because of what's on Mars, meaning artifacts. And at some point, now my source and I discuss this, and we looked at the possibilities of yes, possibilities no, and there would have to be something in between. You can't just have an announcement in July. By the way, you know the date when this announcement might be made, July 20. You cannot have between December of 2000 and July 20th of 2001, 2001. Everybody, this a stunning step function. This falling off the edge of the cliff into free fall, without something happening in the interim, in between. You have to get pregnant. So what's going on with NASA and with Weiler and with us and this set of images and this imminent press conference? Somehow dealing with the face on Mars fits into the larger picture. Everyone,
+We have his son who takes office, and within days of taking office, I get a call from my associate that says they are thinking seriously about moving ahead with the manned mission to Mars because of what's on Mars, meaning artifacts. And at some point, now my source and I discuss this, and we looked at the possibilities of yes, possibilities no, and there would have to be something in between. You can't just have an announcement in July. By the way, you know the date when this announcement might be made, July 20. You cannot have between December of 2000 and July 20th of 2001, 2001. Everybody, this a stunning step function. This falling off the edge of the cliff into free fall, without something happening in the interim, in between. You have to get pregnant. So what's going on with NASA and with Weiler and with us and this set of images and this imminent press conference? Somehow dealing with the face on Mars fits into the larger picture. Everyone,
 
 [00:34:13] Art Bell:  
 Do you expect the announcement of the press conference tomorrow will cover the subject material? In other words, that they're going to say.
