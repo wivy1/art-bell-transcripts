@@ -1490,7 +1490,7 @@ Art, you are the greatest. You have reached me in a place where others have fail
 [01:27:05] David Masters (recording):  
 Art, you're the best man. Happy birthday from David Masters.
 
-[01:27:08] Unknown Speaker 5 (recording):  
+[01:27:08] Roger Fredinburg (recording):  
 Ah, yes, Art Bell. Happy birthday, fifty years old. Art, you're fifty years old. I even talked to Ramona, and guess what? She told me you're not as good as you once were, but you're as good once as you ever were. The regular guy says, "Happy birthday."
 
 [01:27:20] Stephanie Smith (recording):  
@@ -1529,7 +1529,7 @@ Yeah, but there's something. There's something else there. There's something els
 [01:28:58] Recorded Staff Voice:  
 The network has three cats, and the cats are Kendra. Then there's the daughter Casey, and then there's the new one whose name is Andy. Art, they've been in touch with your cat Abby, and they have a little something for you too.
 
-[01:29:14] Unknown Speaker 6:  
+[01:29:14] Unknown Speaker 5:  
 Oh boy.
 
 [01:29:22] Art Bell:  
