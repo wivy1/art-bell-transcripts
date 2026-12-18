@@ -424,7 +424,7 @@ Yeah.
 [00:54:02] Art Bell:  
 This is true? You're saying that a person with multiple personalities, one of them can have blue eyes, but when they switch personalities, actually it's documented the eyes
 
-[00:54:10] Bruce Lipton:  
+[00:54:10] Art Bell:  
 Change color right there in front of your face.
 
 [00:54:14] Art Bell:  
