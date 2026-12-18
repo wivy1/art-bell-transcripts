@@ -366,7 +366,7 @@ Well, I don't think I don't think the psychokinetic effect is cumulative. I don'
 [00:40:46] Art Bell:  
 Anybody who could snap a key could snap a blood vessel, I would imagine, Doctor. Hold on, we're at the top of the hour. Relax, we'll be right back to you. Doctor Barry Taff is my guest. I'm Art Bell. This is CBC.
 
-[00:41:49] Ross Mitchell:  
+[00:41:49] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:42:13] Art Bell:  
@@ -883,7 +883,7 @@ Well, by knowing the frame rate of the video and how much distance is traveled i
 [01:20:29] Art Bell:  
 A lot of legitimate scientists right now are studying something really weird that occurred in the atmosphere, the upper atmosphere, I think in August. Ha ha ha! Again, August, in which an object traveled through the atmosphere at 1/100 the speed of light. It was a light object itself, and they have no idea what it was. It maintained its shape, which, if projected from Earth, it would not have. So it was a real something. But traveling a lot faster than what you measured. Doctor, stand by. We'll be right back. This is CBC.
 
-[01:21:10] Ross Mitchell:  
+[01:21:10] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:22:03] Art Bell:  
@@ -1395,7 +1395,7 @@ Yeah, now I think it's getting almost 2 o'clock. I think the most another half h
 [02:02:12] Art Bell:  
 All right. All right. Let me do that then, and stand by. We'll get right back to you.
 
-[02:03:38] Ross Mitchell:  
+[02:03:38] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:04:03] Art Bell:  
