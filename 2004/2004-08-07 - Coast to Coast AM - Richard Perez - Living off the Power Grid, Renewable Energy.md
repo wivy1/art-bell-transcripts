@@ -151,7 +151,7 @@ Well, that's you, but that's pretty common knowledge, really. I mean, you don't 
 Well, it just intrigues me because I never hear this ever mentioned on the news.
 
 [00:18:05] Art Bell:  
-Well, I'm afraid, Art just don't want to hear about that.
+Well, I'm afraid Art just doesn't want to hear about that.
 
 [00:18:08] Caller 1:  
 Oh, well, okay, all right.
@@ -652,7 +652,7 @@ Finally got through to you.
 Been a long time.
 
 [00:40:19] Caller 11 (Dave):  
-I just wanted to say I don't think stand another four years of Bush, but it's pretty scary out there.
+I just wanted to say I don't think we could stand another four years of Bush, but it's pretty scary out there.
 
 [00:40:27] Art Bell:  
 Well, I don't know. We're in the middle of a conflict with Iraq, and my thinking was-I'm just guessing-but that the American people probably would be disinclined, you know, to change presidents right in the middle of a conflict.
@@ -1650,7 +1650,7 @@ Because that's generating energy. All right, Richard Perez is my guest from Home
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
 
 [01:49:23] Art Bell:  
-And Richard Perez from Home Power Magazine, and it's really this really is fascinating stuff, just in case you didn't know, and I certainly didn't, about these new cars. We're kind of into that in other ways that you can save power, or maybe you'd rather think of it this way: save money. You know how I see it. I see it this way: people don't have to go out and convert their house immediately to, you know, be off the grid or sharing with the grid or whatever, and they don't have to buy a new car right away or appliances or light bulbs or anything else. But it seems to me, Richard, that as life goes along, why the next time you buy a light bulb, you buy one of these instead of rushing out replacing everything. The next time an appliance goes out, you go and you look for the Energy Star. The next time you go to buy a car, you take a good hard look at the kind of car you just talked about. In other words, you do these things as the time for the decision about these things comes to pass naturally, huh?
+And Richard Perez from Home Power Magazine, and it's really this really is fascinating stuff, just in case you didn't know, and I certainly didn't, about these new cars. We're kind of into that. Another way is that you can save power, or maybe you'd rather think of it this way: save money. You know how I see it. I see it this way: people don't have to go out and convert their house immediately to, you know, be off the grid or sharing with the grid or whatever, and they don't have to buy a new car right away or appliances or light bulbs or anything else. But it seems to me, Richard, that as life goes along, why the next time you buy a light bulb, you buy one of these instead of rushing out replacing everything. The next time an appliance goes out, you go and you look for the Energy Star. The next time you go to buy a car, you take a good hard look at the kind of car you just talked about. In other words, you do these things as the time for the decision about these things comes to pass naturally, huh?
 
 [01:50:40] Richard Perez:  
 That's it. You know, I've been working on this for gee over thirty years now, and there's still you know things I'm replacing, things I'm changing, and no, you don't have to change your life overnight, and but there are things that you can do overnight, like turn off those light bulbs in rooms where nobody's at, and you know, there are mindful things that you can do. And the big ticket items, you know, converting to solar power, buying a new energy efficient vehicle. When the time comes to get a new car or to buy a used one, or the time comes to reside your house or re-roof it, that's the time to put some insulation in. So you know, a bit at a time.
@@ -1767,7 +1767,7 @@ I mean, I'm not alone in saying this. The apologists for it are basically oil pr
 Yes, is what he says?
 
 [01:59:46] Richard Perez:  
-Yes. He also he wants to raise vehicle standards to 36 miles to the gallon by 2015. And from the look at hybrid vehicles, that's easily doable. I mean, Honda is making them. Ford just licensed the hybrid vehicle technology from Toyota. They're going to be producing their first vehicles. Going to be one of their big SUVs.
+Yes. He also he wants to raise vehicle standards to 36 miles to the gallon by 2015. And from the look at hybrid vehicles, that's easily doable. I mean, Honda is making them. Ford just licensed the hybrid vehicle technology from Toyota. They're going to be producing their first vehicles. It's going to be one of their big SUVs.
 
 [02:00:10] Art Bell:  
 Yeah, tell me something, Richard. Has the day of the muscle car gone?
