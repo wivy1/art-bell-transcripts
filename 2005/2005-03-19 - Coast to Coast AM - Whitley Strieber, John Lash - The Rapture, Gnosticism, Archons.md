@@ -1128,16 +1128,16 @@ That could never happen, huh? People giving up or gaining security for just givi
 [01:49:07] Unknown Speaker 1:  
 Oh
 
-[01:49:19] Unknown Speaker 7:  
+[01:49:19] Unknown Speaker 7 (recording):  
 Lord, and I've been waiting
 
-[01:49:21] Unknown Speaker 1:  
+[01:49:21] Unknown Speaker 1 (recording):  
 For this
 
 [01:49:23] Unknown Speaker 8:  
 Moment. And what
 
-[01:49:27] Unknown Speaker 1:  
+[01:49:27] Unknown Speaker 1 (recording):  
 You really don't know why. near, slide to help the shadow drift away. Come to me, baby, you'll see. Who's gonna love you, baby? Who's gonna help you through the night? Who's gonna love you, mama? Who's always there to make it? Who's gonna love you?
 
 [01:50:36] Ross Mitchell (recording):  
