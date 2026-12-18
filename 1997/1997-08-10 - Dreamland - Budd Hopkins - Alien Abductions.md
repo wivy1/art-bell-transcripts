@@ -289,7 +289,7 @@ Sure, absolutely. And so, witness intimidation is the basic method that the debu
 [00:41:46] Art Bell:  
 No, I didn't see one of those. All right, Budd, hold tight. We'll get back to you after the top of the hour. You've got a good little break here. I want to take one second out and tell everybody that in a few moments there's a program on TBS You might want to go set your VCR right now. It begins in about two minutes or so. And I suspect pieces and parts or portions of my program are going to be on that. So set a VCR. Stay with Dreamland. Topics on TBS beginning in about two minutes. That's a don't miss it kind of warning. I'm Art Bell from an area near Dreamland. This is Dreamland.
 
-[00:43:30] Ross Mitchell:  
+[00:43:30] Ross Mitchell (recording):  
 AM fifteen hundred KSTP. From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:44:18] Art Bell:  
@@ -421,7 +421,7 @@ Yes, I have sketches from everybody, and I have reproduced those sketches in the
 [01:01:47] Art Bell:  
 I can understand that. All right, Budd, hold tight. We're at the bottom of the hour. My guest is Budd Hopkins. You're hearing the witnessed story. It is absolutely remarkable. Perhaps Nova should have done a bit on that. What do you think? I'm Art Bell from the High Desert near Dreamland. This is Dreamland.
 
-[01:02:15] Ross Mitchell:  
+[01:02:15] Ross Mitchell (recording):  
 The Talk Station, AM 1500 KSTP. From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. Now again, here's Art Bell.
 
 [01:03:08] Art Bell:  
@@ -817,7 +817,7 @@ Well, I tell you, one of the interestingly, this having been written by Carl Sag
 [01:41:43] Art Bell:  
 Well, it was tender, actually, with respect to his real position. I think. All right, hold on, Budd. We're at the top of the hour once again, bottom of the hour actually, and boy, it's flown by. All right, I'm Art Bell. You're listening to Dreamland, and Budd Hopkins at that, on Dreamland, and we're discussing mainly abductions, and they too, but things are on the increase. Abductions, crop circles, animal mutilations, sightings. Think it might be leading to something. We'll be right back.
 
-[01:42:21] Ross Mitchell:  
+[01:42:21] Ross Mitchell (recording):  
 AM fifteen hundred KSTP
 
 [01:42:28] Art Bell:  
