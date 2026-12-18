@@ -613,39 +613,39 @@ I also have interviewed several people who have described seeing what they descr
 [00:59:45] Art Bell:  
 All right, and here it comes again from Puerto Rico.
 
-[00:59:50] Unknown Speaker 1:  
+[00:59:50] Unknown Speaker 1 (recording):  
 I got up about 4:30 in the morning to get some things in the van because we sell, we have a cafeteria, a van, so I have to put the stuff in the van to go about six o'clock in the morning to sell, and I saw this little kid about three feet tall, white, real big eyes, real nice eyes, and he was looking at me from the rock. And I say no, it can't be a kid at this time outside. That must be a crazy mother. But then you know he got scared of me and I got scared too. We say no, this is it's not a kid.
 
 I went inside and I told my sister that if I tell her something, don't tell nobody because they're gonna think I'm crazy. But I just saw a little guy with beautiful big eyes and he was white. He wasn't gray at all. You know, like very white, but you can see it because he show up in a next to the rock and I have the lights on the van on. That's why I get to see him.
 
-[01:00:48] Linda Moulton Howe:  
+[01:00:48] Linda Moulton Howe (recording):  
 When you say the eyes were beautiful, can you describe them in some detail?
 
-[01:00:51] Unknown Speaker 1:  
+[01:00:51] Unknown Speaker 1 (recording):  
 Yeah, because they were big and bright, and they looked to you straight in the eye. But I was scared. I won't look too much. I just look once and change my look to someplace else.
 
-[01:01:02] Linda Moulton Howe:  
+[01:01:02] Linda Moulton Howe (recording):  
 Compare them to human eyes.
 
-[01:01:04] Unknown Speaker 1:  
+[01:01:04] Unknown Speaker 1 (recording):  
 No, they're not. They're not like ours because they don't have no the middle part. They don't have no middle part and it's only black.
 
-[01:01:14] Linda Moulton Howe:  
+[01:01:14] Linda Moulton Howe (recording):  
 All black. Can you show me the shape on your face? Show me what you were looking at. How big?
 
-[01:01:18] Unknown Speaker 1:  
+[01:01:18] Unknown Speaker 1 (recording):  
 Oh, looks like a kid, about five years old. That's it.
 
-[01:01:23] Linda Moulton Howe:  
+[01:01:23] Linda Moulton Howe (recording):  
 But of the eyes, how big?
 
-[01:01:25] Unknown Speaker 1:  
+[01:01:25] Unknown Speaker 1 (recording):  
 Of the eyes. Real big and like going back. No hair, and I can see only, you know, when he show like that, he only show one hand, but I can see too much of the hand. Only that he grabbed to the rock, he look at me, he got scared, and I got scared too. I feel like.
 
-[01:01:45] Linda Moulton Howe:  
+[01:01:45] Linda Moulton Howe (recording):  
 And the color of the skin, was it absolutely white?
 
-[01:01:48] Unknown Speaker 1:  
+[01:01:48] Unknown Speaker 1 (recording):  
 Yeah, like a white kid, like pure white, but not so white or gray. I guess it was because of the light or something. I don't know, but he was there. I don't know where he came from.
 
 [01:02:02] Art Bell:  
