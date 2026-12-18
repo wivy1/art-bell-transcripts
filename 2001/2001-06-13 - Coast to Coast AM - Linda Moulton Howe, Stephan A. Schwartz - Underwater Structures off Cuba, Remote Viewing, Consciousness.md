@@ -1787,13 +1787,13 @@ Yeah, that's well, that's what I was trying to point out.
 Right. Yeah.
 
 [02:38:07] Art Bell:  
-And you know that much time, 450 BC until what 2,500 years later, roughly. Right. Good heavens!
+And, you know, that much time, 450 BC until, what, 2,500 years later, roughly? Right. Good heavens!
 
 [02:38:16] Caller 13 (Brandon):  
 Yeah, that's that. That I was in total agreement with you. Just thought I'd point that out because I think that's mainly where the discrepancy falls in. Not necessarily who wrote the Bible, because I mean I think that's pretty much set in stone where that came from. I think, like you and me pointed out, the discrepancy mainly falls in. I mean, 2,000 years is a long time to keep translating things over and over again. So
 
 [02:38:38] Art Bell:  
-Appreciate the call, sir, and I certainly agree with you. I don't know. It doesn't, as I said last night, it doesn't rock my faith in some sort of creation, creator, and a creation that occurred because I believe that. I really do. Even the physicists shy away from explaining the moment of creation. They can't. Nobody can, and so you might as well believe there is a creator, particularly for what it implies with regard to your immortal soul. Right. West of the Rockies, you're on the air. Hello.
+I appreciate the call, sir, and I certainly agree with you. I don't know. It doesn't, as I said last night, it doesn't rock my faith in some sort of creation- a creator, and a creation that occurred, because I believe that. I really do. Even the physicists shy away from explaining the moment of creation. They can't. Nobody can, and so you might as well believe there is a creator, particularly for what it implies with regard to your immortal soul. Right. West of the Rockies, you're on the air. Hello.
 
 [02:39:09] Caller 14 (Gary):  
 Hello, Art. This Gary from San Diego.
