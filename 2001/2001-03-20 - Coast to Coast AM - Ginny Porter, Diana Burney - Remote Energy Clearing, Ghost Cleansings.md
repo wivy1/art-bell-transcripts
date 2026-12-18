@@ -2294,7 +2294,7 @@ Well, I can imagine because I've played myself a voicemail of the echo just.
 Oh, see, there you are. It's like torture.
 
 [02:19:30] Caller 15:  
-Yes. Well, I'm sorry to say, I should have called analog. I could have switched analog, but I didn't get it in time, and I was so glad to get through.
+Yes. Well, I'm sorry to say, I should have called analog. I could have switched to analog, but I didn't get it in time, and I was so glad to get through.
 
 [02:19:36] Art Bell:  
 I understand. Anyway, the fact of the matter is-
@@ -2354,7 +2354,7 @@ Okay, located Northwest Pennsylvania.
 Yes, sir.
 
 [02:21:02] Caller 16:  
-Okay, I've sent you a couple of pictures, some facts, some information about an anomaly that I have found over east of Dayton, Ohio. And you gave me your home address where I sent pictures to. And last time I talked to you said you did not receive them.
+Okay, I've sent you a couple of pictures, some facts, some information about an anomaly that I have found over east of Dayton, Ohio. And you gave me your home address where I sent pictures to. And last time I talked to you, you said you did not receive them.
 
 [02:21:24] Art Bell:  
 No, and but however, we've gone through the mail. I now have a mountain of mail in my living room to go through. Literally, literally a mountain of mail. So it's in there. Well, actually, this was probably last July. Oh God, that was in that case. You're right. I don't have it.
@@ -2483,7 +2483,7 @@ It's absolutely a beautiful signal all night long. Yes, sir. Anyway, I can't sol
 It is like chalk, isn't it?
 
 [02:32:12] Caller 18:  
-Until I met my future wife to be, and her mother made lima beans, and I expected the same horrible thing. And I found something that was totally different. The best thing I can say about them is that even didn't even taste like lima beans.
+Until I met my future wife to be, and her mother made lima beans, and I expected the same horrible thing. And I found something that was totally different. The best thing I can say about them is that they didn't even taste like lima beans.
 
 [02:32:25] Art Bell:  
 Well, what did she do? Irradiate them?
@@ -2621,7 +2621,7 @@ Right. I'm. I've been probably listening for a few years, and this is probably t
 That's me too.
 
 [02:36:19] Caller 20:  
-And my brother had mentioned that there's a campgrounds not too far from Dayton. I think it's southeast. I'm not sure. It's called Fort Ancient. It's or Camp Kern actually, and it's near an old Indian burial because that's where the Miamisburg Indians, the Miami, the Miamis, the Bur, the got the mound builders are all in that area. But the reason I wanted to call is because he had mentioned that he had seen something late into the night, very similar about that, and I realized that you've got Wright-Pat Air Force Base right there, Project Blue Book, all the things from the '70s, and that's where a lot of experimental airplanes are probably being used. I used to work on the base as a citizen, so I never would be able to get into any of those, you know, neat little areas. But I wouldn't doubt it if it was something military, especially with Wright-Pat Air Force Base just being right there near Dayton, Ohio.
+And my brother had mentioned that there's a campground not too far from Dayton. I think it's southeast. I'm not sure. It's called Fort Ancient. It's or Camp Kern actually, and it's near an old Indian burial because that's where the Miamisburg Indians, the Miami, the Miamis, the Bur, the got the mound builders are all in that area. But the reason I wanted to call is because he had mentioned that he had seen something late into the night, very similar about that, and I realized that you've got Wright-Pat Air Force Base right there, Project Blue Book, all the things from the '70s, and that's where a lot of experimental airplanes are probably being used. I used to work on the base as a citizen, so I never would be able to get into any of those, you know, neat little areas. But I wouldn't doubt it if it was something military, especially with Wright-Pat Air Force Base just being right there near Dayton, Ohio.
 
 [02:37:17] Art Bell:  
 Yeah, but a wagon wheel.
