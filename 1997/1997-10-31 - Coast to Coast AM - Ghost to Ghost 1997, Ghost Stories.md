@@ -1779,7 +1779,7 @@ The subcommittee of the National Toxicology Program's Board of Scientific Counse
 [03:00:07] Announcer:  
 To Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[03:01:27] Ross Mitchell:  
+[03:01:27] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from east of the Rockies. Dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [03:02:06] Art Bell:  
@@ -2406,7 +2406,7 @@ The FBI is investigating the possible criminal violations by California law enfo
 [04:00:06] Announcer:  
 To Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[04:01:34] Ross Mitchell:  
+[04:01:34] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [04:01:52] Art Bell:  
