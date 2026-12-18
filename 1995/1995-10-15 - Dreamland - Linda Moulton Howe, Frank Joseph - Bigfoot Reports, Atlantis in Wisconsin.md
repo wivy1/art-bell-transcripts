@@ -805,7 +805,7 @@ Right there definitely is. And the phenomena that has been taking place in the B
 [01:20:57] Art Bell:  
 All right, all right, Frank, we've got to hold it there. You've heard of Comet Hale-Bopp? Oh, you haven't heard about Hale-Bopp, huh? We just got a report. We'll talk about it when we come back. That a large piece or chunk of Hale-Bopp has broken off. Fascinating. This is Dreamland. We'll be right back.
 
-[01:21:22] Ross Mitchell:  
+[01:21:22] Ross Mitchell (recording):  
 1-800-618-TALK. First time callers, area code 702-727-1295 in the seven zero two area code. Now again, here's Art Bell.
 
 [01:21:42] Art Bell:  
