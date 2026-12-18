@@ -8,7 +8,7 @@
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [00:00:49] Art Bell:  
-Once again, here I am coming up in a moment. Loren Coleman, who is one of the world's leading cryptozoologists, animal guys. I'll tell you more about him shortly. So that is straight ahead, and that will probably be the central topic for tonight. It's a good one too because I've got an awful lot of questions about what animals in general have been doing lately, and a lot of stories too. Latest out of India, animals attacking people, turning on people. I remember a movie I saw once. I'll never remember the name of it. Please don't fax it to me. It doesn't matter. Cats went berserk, latched onto the faces of their owners, dogs biting butts of the ones who have loved and cared and fed them, that sort of thing. Goldfish jumping out, and oh, you don't want to know what they did. Anyway, maybe it was Day of the Animals, Attack of the Animals, something like that. But there's something strange out there going on. There's no question about it. And we'll talk about Bigfoot. Very credible stuff with regard to Yeti or Bigfoot, and many of the other mythological question mark animals that we talk about. Just want to remind you of a couple of things. News-wise, there's not much except Iraq, where we are not going in to inspect what we forced, and so they're probably you know moving the crates out as fast as they can. I'm not sure what we've won over there. There was a definite reaction from the good people at Nightline at ABC. They sent me a fax tonight. Nightline sent me a fax. In fact, I had them posted on the website. Says, dear Mr. Bell, we're impressed with the responsiveness of your listeners. They have successfully tied up our fax machine and hurt our ability to send faxes within ABC News. Please don't put our fax number on the air. If your listeners are anxious to be in touch with us, please have them write to us at ABC News Nightline, 1717 Desales Street, D E S A L E S Desales, I guess. That's a Desales Street Northwest, Washington D.C. 20036. Thanks for your understanding. Sincerely, the Nightline staff. So I guess they noticed. All right, we're going to plunge right into the world of animals in a moment. As I said, he is one of the world's leading cryptozoologists, an honorary member of several international cryptozoological organizations. He is a life member of the International Society of Cryptozoology. Coleman has written books, and more than a hundred articles on the subject has appeared frequently on radio and TV programs. Has lectured from Idaho to London. Has been both on and off camera, consultant to NBC's Unsolved Mysteries, A&E's Ancient Mysteries, and In Search Of, Discovery Channel's In the Unknown and other reality-based programs. Underlined reality, he contributes a bi-monthly cryptozoology column, On the Trail, to the London-based international magazine, Fortean Times, and Mysterious World, to Fate. On October 20, 1997, occasion of the thirtieth anniversary of the famous filming of the California Sasquatch, Loren Coleman was one of the first ten inductees into the new Roger Patterson Memorial Bigfoot Museum in Portland, Oregon. Coleman has been investigating in the field, and in the library, cryptozoological evidence and folklore, since the Yeti caught his interest in 1960, which led him, I guess, to research mysterious panther sightings, reports of apes in the American Midwest, other than the ones that can be seen, for example, on the streets of some major Midwest cities. He's traveled to 45 states throughout Canada, Mexico, and the Virgin Islands, interviewing witnesses of lake monsters, Sasquatch, giant snakes, mystery feline, phantom kangaroo, kangaroos, really? A thunderbird and other creature reports in folklore. His first articles published in 1969. Then he went on to write two books with Jerome Clark: "The Unidentified" and "Creatures of the Outer Edge." Oh, this is my kind of guy, I can tell. Loren Coleman has a forthcoming book, April of '99, on the international situation regarding Bigfoot and related humanoids, and a journal, "The Cryptozoologist," slated for publication at the end of '98. So, I could go on and on and on. He has many, many, many years of study, academic and investigative work in the field to his credit, has been all over the media. Here is Loren Coleman. Loren, welcome to the program.
+Once again, here I am coming up in a moment. Loren Coleman, who is one of the world's leading cryptozoologists, animal guys. I'll tell you more about him shortly. So that is straight ahead, and that will probably be the central topic for tonight. It's a good one too because I've got an awful lot of questions about what animals in general have been doing lately, and a lot of stories too. Latest out of India, animals attacking people, turning on people. I remember a movie I saw once. I'll never remember the name of it. Please don't fax it to me. It doesn't matter. Cats went berserk, latched onto the faces of their owners, dogs biting butts of the ones who have loved and cared and fed them, that sort of thing. Goldfish jumping out, and oh, you don't want to know what they did. Anyway, maybe it was Day of the Animals, Attack of the Animals, something like that. But there's something strange out there going on. There's no question about it. And we'll talk about Bigfoot. Very credible stuff with regard to Yeti or Bigfoot, and many of the other mythological question mark animals that we talk about. Just want to remind you of a couple of things. News-wise, there's not much except Iraq, where we are not going in to inspect what we forced, and so they're probably you know moving the crates out as fast as they can. I'm not sure what we've won over there. There was a definite reaction from the good people at Nightline at ABC. They sent me a fax tonight. Nightline sent me a fax. In fact, I had them posted on the website. It says, dear Mr. Bell, we're impressed with the responsiveness of your listeners. They have successfully tied up our fax machine and hurt our ability to send faxes within ABC News. Please don't put our fax number on the air. If your listeners are anxious to be in touch with us, please have them write to us at ABC News Nightline, 1717 Desales Street, D E S A L E S Desales, I guess. That's a Desales Street Northwest, Washington D.C. 20036. Thanks for your understanding. Sincerely, the Nightline staff. So I guess they noticed. All right, we're going to plunge right into the world of animals in a moment. As I said, he is one of the world's leading cryptozoologists, an honorary member of several international cryptozoological organizations. He is a life member of the International Society of Cryptozoology. Coleman has written books, and more than a hundred articles on the subject has appeared frequently on radio and TV programs. Has lectured from Idaho to London. Has been both on and off camera, consultant to NBC's Unsolved Mysteries, A&E's Ancient Mysteries, and In Search Of, Discovery Channel's In the Unknown and other reality-based programs. Underlined reality, he contributes a bi-monthly cryptozoology column, On the Trail, to the London-based international magazine, Fortean Times, and Mysterious World, to Fate. On October 20, 1997, occasion of the thirtieth anniversary of the famous filming of the California Sasquatch, Loren Coleman was one of the first ten inductees into the new Roger Patterson Memorial Bigfoot Museum in Portland, Oregon. Coleman has been investigating in the field, and in the library, cryptozoological evidence and folklore, since the Yeti caught his interest in 1960, which led him, I guess, to research mysterious panther sightings, reports of apes in the American Midwest, other than the ones that can be seen, for example, on the streets of some major Midwest cities. He's traveled to 45 states throughout Canada, Mexico, and the Virgin Islands, interviewing witnesses of lake monsters, Sasquatch, giant snakes, mystery feline, phantom kangaroo, kangaroos, really? A thunderbird and other creature reports in folklore. His first articles published in 1969. Then he went on to write two books with Jerome Clark: "The Unidentified" and "Creatures of the Outer Edge." Oh, this is my kind of guy, I can tell. Loren Coleman has a forthcoming book, April of '99, on the international situation regarding Bigfoot and related humanoids, and a journal, "The Cryptozoologist," slated for publication at the end of '98. So, I could go on and on and on. He has many, many, many years of study, academic and investigative work in the field to his credit, has been all over the media. Here is Loren Coleman. Loren, welcome to the program.
 
 [00:06:08] Loren Coleman:  
 Good morning, Art.
@@ -209,7 +209,7 @@ John Landis knew all about that. Well, a woman named Bobby Short, a great invest
 No kidding! No kidding.
 
 [00:20:04] Loren Coleman:  
-So, and that's now been published. I published it in England. She's published it in the newsletter of the North American Science Institute.
+So, and that's now been published. I published it in England, and she's published it in the newsletter of the North American Science Institute.
 
 [00:20:14] Art Bell:  
 I take it then that you feel the Patterson tape is legit.
@@ -314,7 +314,7 @@ Do you take a lot of heat?
 Oh, of course. Yeah, sure.
 
 [00:27:30] Art Bell:  
-Bigfoot is by no means the only creature that you have investigated. You've looked at quite a few, haven't you? And one that you didn't list here, but that I found eternally interesting, is the chupacabra.
+Bigfoot is by no means the only creature that you have investigated. You've looked at quite a few, haven't you? And one that you didn't list here, but that I have found eternally interesting, is the chupacabra.
 
 [00:27:45] Loren Coleman:  
 Sure.
@@ -374,7 +374,7 @@ Oh, Loren,
 And I believe it's available through one of those websites, the chupacabra websites.
 
 [00:30:41] Art Bell:  
-If you could give me an address, I would very much like to get a link up to that and see.
+If you could give me an address, I would very much like to get a link up to that and see it.
 
 [00:30:45] Loren Coleman:  
 Well, I'll email it to you. Okay.
@@ -496,7 +496,7 @@ Really talks about the whole idea that that these kangaroos, as people are calli
 [00:35:50] Art Bell:  
 All right, we're going to break here at the top of the hour. But when we come back, what I want to ask you about is the source of these creatures. In other words, have they been around for a long, long time, and they have simply successfully hidden from us. Is there the possibility that some of these creatures, whatever they are, are new? Because there are new creatures that appear on the earth from time to time, right? Supposed to be, if evolution is as it is described. So they might be new, or of course there is a third possibility: they might be from elsewhere. Loren Coleman, a world-famous cryptozoologist, is our guest, and we will be back. This is Coast to Coast AM.
 
-Most famous cryptozoologist. We're talking about Bigfoot, Nessie, kangaroos that are not exactly kangaroos, the chupacabra. We're talking of many things. This man is a scientist. He has consulted for just about every major television program that you can imagine that deals with this sort of thing. He has been studying these animals for probably about I don't know nine to forty years. Traveled to 45 states, the Virgin Islands, Canada, Mexico, all over the place in search of. And that's what we're talking about. Are you? Oh, and we will get to phones. East coasters, great show, Tim. Well, it is a good question. It seems like the west, the northwest, the southwest, has a disproportionate number of these stories. Loren, what about the? Well, you told us about Ohio. What about the east?
+Most famous cryptozoologist. We're talking about Bigfoot, Nessie, kangaroos that are not exactly kangaroos, the chupacabra. We're talking of many things. This man is a scientist. He has consulted for just about every major television program that you can imagine that deals with this sort of thing. He has been studying these animals for probably about I don't know nine to forty years. Traveled to 45 states, the Virgin Islands, Canada, Mexico, all over the place in search of. And that's what we're talking about. Are you? Oh, and we will get to phones. What about East coasters? Great show, Tim. Well, it is a good question. It seems like the west, the northwest, the southwest, has a disproportionate number of these stories. Loren, what about the? Well, you told us about Ohio. What about the east?
 
 [00:37:48] Loren Coleman:  
 Oh, I think the east is full of stories. You have Eastern Canada has the Wendigo stories.
@@ -858,7 +858,7 @@ That's right.
 And in it, he promulgates the theory that hominoids, as we know them, are the natural descendants of the planet Earth, and that human beings are created genetically engineered creatures. Yes, self-evident. You know, in their own anatomy, and that- that's what hominoids have been kind of pushed to the edges. But they're the natural descendants of the earth.
 
 [01:00:50] Art Bell:  
-One can- I can embrace that concept. In other words, we are the ones living more unnaturally, if you will, than they are ones living naturally.
+One can- I can embrace that concept. In other words, we are the ones living more unnaturally, if you will, than they are the ones living naturally.
 
 [01:01:02] Caller 2 (John):  
 Right. Apes and presumably hominoids have forty-six pairs of chromosomes, where we have twenty or forty. They have forty-eight, rather. We have forty-six, twenty-three, and twenty-four. I wonder what Mister Coleman has to say about Mister Pye's theory, and you know what he might if he's heard of him.
@@ -987,7 +987,7 @@ Yeah. Yes.
 Yeah. No. No, I'm not real familiar with it.
 
 [01:08:47] Caller 4 (Kathy):  
-Well, it was so funny because I just finished reading this book, and then you're on tonight. This was a area of land between Alaska, the Canadian border area there, and they found a tooth. This is what started the you know the book the story. They found a tooth, and it was funny. You just mentioned that you'd have five people in this book. They chose five people to go out.
+Well, it was so funny because I just finished reading this book, and then you're on tonight. This was an area of land between Alaska and the Canadian border area up there, and they found a tooth. This is what started the you know the book the story. They found a tooth, and it was funny. You just mentioned that you'd have five people in this book. They chose five people to go out.
 
 [01:09:20] Art Bell:  
 Kidding!
@@ -1184,7 +1184,7 @@ Hi. Let's see. So this is a question for Art Bell's guest.
 Ah, yes, he's right here. You're going to have to speak up good and loud for us.
 
 [01:22:55] Caller 8 (Art):  
-Well, very good. Yes, it's about an animal I saw in Taipei, Taiwan, Taipei, in about 1986. Wanted to ask him about it.
+Well, very good. Yes, it's about an animal I saw in Taipei, Taiwan, Taipei, in about 1986. I wanted to ask him about it.
 
 [01:23:02] Art Bell:  
 Okay. All right. Would you turn off your radio, please, sir?
@@ -1684,7 +1684,7 @@ E-M-A, and then the numeral one.
 Yes.
 
 [01:48:27] Loren Coleman:  
-At Maine, like the state, with E on the end of it. So Maine. Dot R-R. Dot com. And also, I'm in most search engines.
+At Maine, like the state, with the E on the end of it. So Maine. Dot R-R. Dot com. And also, I'm in most search engines.
 
 [01:48:40] Art Bell:  
 L-C-O-L-E-M-A-1 at maine dot R-R dot com.
@@ -1726,7 +1726,7 @@ Okay. Good. I have a question. Back in the mid-'50s, I recall as a child, there 
 I've not heard of that one at all.
 
 [01:49:41] Caller 17:  
-A friend of mine reiterated that same story to me. He was from the same area, and we were talking about that just the other day. I was just curious if you'd heard it.
+A friend of mine reiterated that same story to me. He was from the same area, and we were talking about that just the other day. I was just curious if you'd heard of it.
 
 [01:49:49] Art Bell:  
 A lead coffin
