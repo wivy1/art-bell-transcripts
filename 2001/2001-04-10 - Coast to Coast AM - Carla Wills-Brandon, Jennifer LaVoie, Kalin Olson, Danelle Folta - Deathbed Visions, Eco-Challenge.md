@@ -624,7 +624,7 @@ The men.
 The men?
 
 [00:36:57] Jennifer LaVoie:  
-Yeah, I think the women were kind of for us. I mean, I don't know. I would have to say both. But a lot of the women were like, "Yeah, you know, being a woman, I hope they kick butt." But then a lot of the guys were really nice too, just because the fact that we were in Playboy, I think it was kind of like, "Ooh," you know, we definitely didn't, we definitely don't look like the typical adventure racers.
+Yeah, I think the women were kind of for us. I mean, I don't know. I would have to say both. But a lot of the women were like, "Yeah, you know, being a woman, I hope they kick butt." But then a lot of the guys were really nice too, just because of the fact that we were in Playboy, I think it was kind of like, "Ooh," you know, we definitely didn't, we definitely don't look like the typical adventure racers.
 
 [00:37:16] Kalin Olson:  
 But I think it kind of, you know, when Team Playboy is passing you and you're three guys, three tough guys, yeah,
