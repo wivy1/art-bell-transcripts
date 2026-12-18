@@ -133,7 +133,7 @@ And again, well, can you make it? Can you make a judgment or even a guess about 
 All I could say is they were on the other side of South Mountain, and from where I was at, South Mountain was probably eight to ten miles away.
 
 [00:10:25] Art Bell:  
-Okay, to ten miles plus then. Yes, and the eye would these lights be? I mean, if you were to hold your thumb out as far as you could hold it, as large as your thumb, as large as a dime, a quarter-is there any reference you can give us?
+Okay, to ten miles plus then. Yes, and how large to the eye would these lights be? I mean, if you were to hold your thumb out as far as you could hold it, as large as your thumb, as large as a dime, a quarter-is there any reference you can give us?
 
 [00:10:46] Caller 1 (David Johnson):  
 No, probably the only reference is the landing lights on the seven thirty-seven that we were that was turning into the other runway. Were probably four or five times smaller, but of course-
@@ -151,10 +151,10 @@ So wow, well, yeah, but things get smaller at a greater distance, right?
 Oh, yeah, presumably.
 
 [00:11:10] Art Bell:  
-So that would make them comparatively very, very
+So that would make them comparatively very, very large.
 
 [00:11:14] Caller 1 (David Johnson):  
-It appeared that way, and that's why after I landed, I thought it was unusual.
+Well, it appeared that way, and that's why after I landed, I thought it was unusual.
 
 [00:11:20] Art Bell:  
 Well, David, I really appreciate it. Did you have a conversation with your first officer about all of this afterwards?
@@ -187,13 +187,13 @@ Yes, sir. Never?
 Never. No. I mean, I've seen lights in the air, and usually it's landing lights or things like that, but nothing. And the color is what really struck me is that odd orange glow, and it kind of they pulse. They were they get slightly brighter and
 
 [00:12:45] Art Bell:  
-An unusual amount of pollution over Phoenix that night?
+Was there an unusual amount of pollution over Phoenix that night?
 
 [00:12:53] Caller 1 (David Johnson):  
 Well, I couldn't tell you that, Art. I mean, it seems like the more I fly into Phoenix, the more pollution I see. But I just couldn't say that, especially at night. It's hard to judge.
 
 [00:13:05] Art Bell:  
-All right, David, I really appreciate you coming forward, and it will encourage others to come forward. We have a lot of reports of lights, just as you have described, and why in Phoenix specifically, I don't know. But I appreciate you coming on the air.
+All right, David, I really appreciate your coming forward, and it will encourage others to come forward. We have a lot of reports of lights, just as you have described, and why in Phoenix specifically, I don't know. But I appreciate your coming on the air.
 
 [00:13:18] Caller 1 (David Johnson):  
 Sure.
@@ -205,7 +205,7 @@ Thank you, David.
 Glad you're feeling better.
 
 [00:13:21] Art Bell:  
-Ah, thank you. Thank you very much, and take care. All right, that's a commercial airline pilot for a regional airline that feeds America West. David and he is but one of many who have seen again what appears to be another set of lights that have appeared over the city of Phoenix. Why Phoenix? I don't know, but I have report after report after report of more stuff seen in Phoenix. So he's certainly not the only one, but he is a qualified observer, and I thought you should hear from him.
+Ah, thank you. Thank you very much, and take care. All right, that's a commercial airline pilot for a regional airline that feeds America West, David Johnson. And he is but one of many who have seen again what appears to be another set of lights that have appeared over the city of Phoenix. Why Phoenix? I don't know, but I have report after report after report of more stuff seen in Phoenix. So he's certainly not the only one, but he is a qualified observer, and I thought you should hear from him.
 
 All right, we are going to stay with open lines, and anything you want to talk about is fair game. I've got a whole lot of material here. Again, I've got a report here from San Diego saying that two San Diego scientists have now proven that the fossilized bacteria or whatever it was in the Mars rock, they thought was life, is actually of earthly origin. Now, this is just from a listener, so I would like to get some confirmation on it. Feinstein is not going to run for governor of California as the president would have her do. He's the only one; she is the only one that he believes could win. Kaczynski indeed is competent to stand trial. Whether or not he's going to be allowed to represent himself is another question altogether. On the cloning front, it looks like the Jews may allow cloning. It may be that Jewish tradition and belief does not rule out cloning, would seem to here in the West, as you know, Richard Seed, a physicist, says, and is continuing to say, by the way, that he is determined to clone a human child within eighteen months. They have warned him against doing that. I would very much like to interview, Dr. Seed, and see exactly what it is he has in mind, how he would go about doing it, and what he thinks the implications of it would be. So, if anybody has Dr. Seed's ear out there, email me or fax me or something, and we indeed will interview him. And I've got a lot of other news here, which I'll kind of slip in as we go.
 
@@ -224,7 +224,7 @@ Ari in Texas.
 Yes, sir.
 
 [00:16:23] Caller 2 (Ari):  
-Hey, I had a prediction. I know it's kind of late, no, but
+Hey, I had a prediction. I know it's kind of late now, but
 
 [00:16:27] Art Bell:  
 No, you're way late. You can make it, but I'm not recording it officially.
@@ -392,7 +392,7 @@ And they did a time lapse that night, and the- excuse me, I'm a little nervous. 
 Right,
 
 [00:25:01] Caller 4:  
-And our meteorologist explained that due to all the moisture in there.
+And our meteorologist explained that due to all the moisture in the air.
 
 [00:25:09] Art Bell:  
 Hold on a second. Now the pilot said there was not an unusual amount of moisture in the air.
@@ -554,7 +554,7 @@ Yeah. Well, it's not that. I wanted to ask myself. I just didn't quite thought o
 All right. What is it?
 
 [00:30:00] Caller 6:  
-I was told to ask you just how much truth you can handle.
+I was told to ask you just how much truth you could handle.
 
 [00:30:04] Art Bell:  
 Oh, I don't know. Everybody's truth is so subjective. How much truth can I handle? How much can you dish out? Quite a bit. Go for it.
