@@ -232,7 +232,7 @@ Yeah, it would seem so, except for the space shuttle is out of the atmosphere. A
 [00:17:29] Art Bell:  
 All right. Well, listen. Hold on a moment. We'll get right back to you. This is CBC,
 
-[00:17:59] Ross Mitchell:  
+[00:17:59] Ross Mitchell (recording):  
 That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:18:41] Art Bell:  
@@ -661,7 +661,7 @@ Well, look, I appreciate it.
 [00:38:05] Art Bell:  
 All right. Take care. As you know, Mir has more trouble. The oxygen generator, the brand new one, is at least temporarily out of having to light oxygen-burning wicks or candles. Very interesting that these wicks or candles, whatever they are, produce oxygen. Because conventional wisdom always suggested when you light a candle, it takes us oxygen to burn. Now, obviously, these are specifically designed to emit oxygen. Somebody out there will know how it works. I don't. From the High Desert, coming up on the top of the hour. This is CBC.
 
-[00:40:03] Ross Mitchell:  
+[00:40:03] Ross Mitchell (recording):  
 Toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:40:20] Art Bell:  
