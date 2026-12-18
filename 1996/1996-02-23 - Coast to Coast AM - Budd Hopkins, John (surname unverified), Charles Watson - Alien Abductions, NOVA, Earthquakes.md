@@ -116,7 +116,7 @@ Oh, there's no investigation done at all. And as John will explain, one of the m
 [00:19:57] Art Bell:  
 Hold it right there, Budd and John. And we'll come back and we will find out what John's story is. That's coming next. My guest is Budd Hopkins and John. Coming next.
 
-[00:20:15] Unknown Speaker 1 (recording):  
+[00:20:15] WTAZ station promo (recording):  
 Here's Peoria's electronic town hall. Going strong for ten years. Oh, going strong for ten years. Peoria's talk radio. News Talk 102.3 WTAZ.
 
 [00:20:48] Art Bell:  
@@ -325,7 +325,7 @@ Wait a minute, they say it's fungus here.
 [00:50:33] Budd Hopkins:  
 They said it's fungus without ever having looked at anything. In other words, it is fungus. in the same way that an abduction recollection is a false memory. For the reason that UFOs don't exist, therefore they can't land, and therefore they can't do anything to the ground, and therefore any memory of such a landing or an experience is has to be false because they, in their infinite wisdom and in their wisdom and their intense belief system know that such things can't happen. They declined to look at any of the evidence I had to look at the photographs, to have the photographs studied, or to have anybody come and look at any of the wounds on any of the abductees or learn anything about it. They simply proclaimed them no evidence. Well, they proclaimed them to be nothing more than the everyday bumps and bruises one might expect to get.
 
-[00:51:26] Unknown Speaker 2:  
+[00:51:26] Unknown Speaker 1:  
 Yeah.
 
 [00:51:28] Budd Hopkins:  
@@ -418,7 +418,7 @@ Well, that was my question. No, certainly not in this description which is entit
 [01:02:08] Budd Hopkins:  
 In other words, they are they're simply asserting an opinion and doing absolutely no scientific research whatsoever.
 
-[01:02:14] Unknown Speaker 3:  
+[01:02:14] Unknown Speaker 2:  
 Forth
 
 [01:02:14] John:  
@@ -523,7 +523,7 @@ A couple questions. First of all to Budd and John, have both of you seen the sho
 [01:11:34] Art Bell:  
 Good question.
 
-[01:11:35] Unknown Speaker 4:  
+[01:11:35] Unknown Speaker 3:  
 Yes. Well, you have.
 
 [01:11:37] John:  
@@ -636,7 +636,7 @@ I would just say totally dishonest.
 [01:19:39] Art Bell:  
 Good enough. I want to thank you both for both being honest and being here at what must be nearly four o'clock in the morning, just about four o'clock in the morning in New York.
 
-[01:19:48] Unknown Speaker 5:  
+[01:19:48] Unknown Speaker 4:  
 It is.
 
 [01:19:49] John:  
@@ -1214,7 +1214,7 @@ And is it dash between? Slow that down a little.
 [02:02:21] Charles Watson:  
 Dot com c o m, and on there will be one. It's got some examples of our newsletter. It's got some seismowatch with Seismo-Fax Alert. It tells a little bit about what seismowatch is all about. It's kind of it's very in the beginning stage under construction
 
-[02:02:38] Unknown Speaker 6:  
+[02:02:38] Unknown Speaker 5:  
 As between.
 
 [02:02:39] Art Bell:  
@@ -1308,7 +1308,7 @@ Oh yeah, but you know if you're in the mechanical area, like in in downtown Los 
 [02:08:15] Art Bell:  
 One of my deepest, darkest fears is something we'll talk a little bit about when we come back. I always have this horrible, horrible fear of the earth opening up and swallowing me up. I mean, that's in the movies, but of course, nothing like that in real life can happen. Hey, Bob. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
 
-[02:08:35] Unknown Speaker 7:  
+[02:08:35] WTAZ station ID (recording):  
 WTAZ, Morton-Peoria.
 
 [02:09:00] Art Bell:  
@@ -1631,10 +1631,10 @@ Oh, then I'll talk to him the following day, and it's yeah, the birds are singin
 [02:24:46] Art Bell:  
 Yeah. Well, I I'm like that myself, and I'm sure you are. I mean, you have days when the world's crashing in on you, and then you have days when things are clicking and the birds are singing, as you say, and all the rest of it. Even though you've gone through this, the mind softens, the memory. I guess. All right, Charles, hold on. We'll be right back to you for the final half hour. My guest, a consulting geologist named Charles Watson from Reno. I'm Art Bell, and this, as usual, is the unexpected. We'll be right back.
 
-[02:25:23] Unknown Speaker 6:  
+[02:25:23] Unknown Speaker 5:  
 I can't be.
 
-[02:25:31] Unknown Speaker 7:  
+[02:25:31] WTAZ station ID (recording):  
 It's like having the Internet on the radio. Peoria's Talk Radio, News Talk 102.3 WTAZ.
 
 [02:31:20] Ross Mitchell:  
