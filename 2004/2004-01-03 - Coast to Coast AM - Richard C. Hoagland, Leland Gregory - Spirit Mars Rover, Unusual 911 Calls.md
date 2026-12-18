@@ -1096,7 +1096,7 @@ Do you believe this?
 [00:52:11] Phone caller 7 (Mark) (recording):  
 A C.
 
-[00:52:12] Unknown Speaker 2 (recording):  
+[00:52:12] Club Veg quiz host (recording):  
 I'm gonna ask you again. How do you spell AC/DC?
 
 [00:52:17] Phone caller 7 (Mark) (recording):  
@@ -1105,7 +1105,7 @@ A D A C.
 [00:52:20] Unknown Speaker 2 (recording):  
 Mark,
 
-[00:52:23] Unknown Speaker 2 (recording):  
+[00:52:23] Club Veg quiz host (recording):  
 One more time, Mark. How do you spell AC/DC?
 
 [00:52:25] Phone caller 7 (Mark) (recording):  
@@ -1123,7 +1123,7 @@ Say A C. Spell A C. Spell A C D C.
 [00:52:34] Phone caller 7 (Mark) (recording):  
 [unclear: I] spell A A A D D C. A A D A A. Oh, I'm getting this all wrong.
 
-[00:52:42] Unknown Speaker 2 (recording):  
+[00:52:42] Club Veg quiz host (recording):  
 You are, Mark. You are. You're getting it seriously wrong. Just tuned in. Mark is from Greenacre.
 
 [00:52:49] Unknown Speaker 2 (recording):  
