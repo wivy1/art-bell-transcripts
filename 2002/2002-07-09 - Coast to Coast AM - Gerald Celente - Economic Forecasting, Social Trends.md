@@ -400,7 +400,7 @@ Yes,
 And I think people really are going. You'll notice on the internet. I'm not going to say any sites, but on the internet, there's a lot of sites that are popping up now dealing with prophecy and those kind of things that didn't.
 
 [00:32:34] Art Bell:  
-Oh well, listen, I've got to tell you, and I really mean this personally. I am absolutely. Don't get me wrong. I'm fascinated, even riveted. What's going on in the world right now has got to be on a drama level. More interest, no matter what number you give it, and my number would be pretty low, I'm afraid. I'm kind of, I'm sort of cynical, I guess. But from a drama point of view, oh my God, these are fascinating times with all this pressure and all these things occurring. They're absolutely fascinating times to be alive and to watch. Where you know how this is going to unfold. Fascinating. East of the Rockies, you're on the air.
+Oh well, listen, I've got to tell you, and I really mean this personally. I am absolutely. Don't get me wrong. I'm fascinated, even riveted. What's going on in the world right now has got to be on a drama level, more interesting, no matter what number you give it, and my number would be pretty low, I'm afraid. I'm kind of, I'm sort of cynical, I guess. But from a drama point of view, oh my God, these are fascinating times with all this pressure and all these things occurring. They're absolutely fascinating times to be alive and to watch. Where you know how this is going to unfold. Fascinating. East of the Rockies, you're on the air.
 
 [00:33:15] Caller 8 (John):  
 Hey, how you doing, Art?
@@ -703,7 +703,7 @@ It's a sign of the times.
 Yeah. The president gave a speech today that was billed, you know, for the Wall Street types. Really, calling for the accountability, you know, putting more white collar folks in jail for what they do and that sort of thing, increasing the penalties. Wall Street took a look at that and listened to that and went down 178 points today.
 
 [00:49:52] Gerald Celente:  
-Well, sure. You know, I mean, that's just what do they call these things? Photo opportunities. You know, I'm from the Bronx. We used to call those things publicity stunts. And they huff and bluff all the time. You know, when the Enron thing started to collapse, you know, they told us they were going to get tough in the politicians' court for the limelight. But you know, right after the smoke died down, the toughest laws were all but dead, and it goes on and on, issue after issue. Now things are serious here, and Wall Street knows it. You know, I oh I could never figure out. I remember this woman who was the CEO of Mattel, and as she drove the country, the company into the ground, she was given this huge bailout. They call them golden parachutes. She's not alone; a whole bunch of them. You know what? These aren't golden parachutes. As I look at this now, my belief is that that's hush money. These corporations aren't making any money. You can't make money in a global society. In economic terms, it's called an imbalance between productive capacity and purchasing power.
+Well, sure. You know, I mean, that's just what do they call these things? Photo opportunities. You know, I'm from the Bronx. We used to call those things publicity stunts. And they huff and bluff all the time. You know, when the Enron thing started to collapse, you know, they told us they were going to get tough and the politicians fought for the limelight. But you know, right after the smoke died down, the toughest laws were all but dead, and it goes on and on, issue after issue. Now things are serious here, and Wall Street knows it. You know, I oh I could never figure out. I remember this woman who was the CEO of Mattel, and as she drove the country, the company into the ground, she was given this huge bailout. They call them golden parachutes. She's not alone; a whole bunch of them. You know what? These aren't golden parachutes. As I look at this now, my belief is that that's hush money. These corporations aren't making any money. You can't make money in a global society. In economic terms, it's called an imbalance between productive capacity and purchasing power.
 
 [00:51:07] Art Bell:  
 Boy, I thought I was cynical. Boy, you're really just outdoing me.
@@ -877,7 +877,7 @@ All right, well now the banks. You know, I'm hearing some disturbing things abou
 Oh, sure. You know exactly. You know, the banks have been part of this great speculative boom. I mean, they're the ones that fueled it. I love it. They call liquidity. You know, cheap money is what it is.
 
 [01:08:16] Art Bell:  
-Remember what happened with Mexico? A lot of cheap money out there right now. Really?
+A lot of liquidity. Remember what happened with Mexico? A lot of cheap money out there right now. Really?
 
 [01:08:20] Gerald Celente:  
 Oh yeah, yeah. You keep lowering interest rates, and it gets cheaper and cheaper.
@@ -1674,7 +1674,7 @@ Oh, it'd be great. And
 Do it. Sounds great.
 
 [02:14:13] Caller 14 (Debbie):  
-Yeah. Also, you might want to look into Mr. Ernest Callenbach's book. Ecotopia has a pretty sane way of living on the earth. Sometimes.
+Yeah. Also, you might want to look into Mr. Ernest Callenbach's book, Ecotopia, as a pretty sane way of living on the earth. Sometimes.
 
 [02:14:24] Art Bell:  
 All right. So you don't discourage anybody from plunging into a new business world. You don't say the atmosphere is so bad that you just throw up your hands and give up and don't.
