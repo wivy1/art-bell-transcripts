@@ -8,7 +8,7 @@
 KSTP, St. Paul, Minneapolis.
 
 [00:00:35] Art Bell:  
-From the high desert in the Great American Southwest, I bid you all good evening, good morning across this great land from way west, the Hawaiian and Easter Island chains, across flyover country to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, worldwide on the internet. This is Coast to Coast AM. Good morning, everybody. I'm Art Bell. Tonight, Richard C. Hoagland, Angström Science Award winner, advisor to NASA, advisor at one time to science. That is. Let me try that all over again. One time advisor to NASA, science advisor to Walter Cronkite, CBS's Walter Cronkite, and he will be with us momentarily. All kinds of things to discuss with Richard C. Hoagland. Been a while since he's been on the radio. We'll ask him what he's been doing.
+From the high desert in the Great American Southwest, I bid you all good evening, good morning across this great land from way west, the Hawaiian and Easter Island chains, across flyover country to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, worldwide on the internet. This is Coast to Coast AM. Good morning, everybody. I'm Art Bell. Tonight, Richard C. Hoagland, Angström Science Award winner, advisor to NASA, advisor at one time to science. That is. Let me try that all over again. One time advisor to NASA, science advisor to Walter Cronkite, CBS's Walter Cronkite, and he will be with us momentarily. All kinds of things to discuss with Richard C. Hoagland. It's been a while since he's been on the radio. We'll ask him what he's been doing.
 
 [00:04:49] Art Bell:  
 Well, all right. One little note before we begin, and that is tomorrow night. As you know, Malachi Martin, or you may not know, was called out of town, an emergency kind of trip, so he is not going to be with us this week, but will next week. We'll let you know when. Tomorrow night, however, for at least a couple of hours, we are going speak with Al Bielek, the Philadelphia experiment. Al Bielek, you might want to pass the word. Now, all the way across the country, where it's late and Richard C. Hoagland is awake. Here he is, Richard.
@@ -296,7 +296,7 @@ Well, you'll be darting from building to building wearing thirty five sunblock a
 Well, then I think we are because here, listen to this, Richard. We are, but the U.S. We use an enormous amount of the world's resources, energy resources. Now, the rest of the world. I went to China. I saw it, Richard. I know what's going on, and so many other spots in the world. They want what we've got, and the only way they're going to get there right now is the same way we did. So if you think there's depletion going on now, you just wait till some of these other countries begin to crank up industrially.
 
 [00:32:56] Richard C. Hoagland:  
-Well, to some extent you're right. To some extent you're not because you're extrapolating linearly. The fact is that chlorofluorohydrocarbons are not the most efficient way to make air conditioners. They happen to be the first way. They happen to be the cheapest way. There are there there is a progression of engineering going on, and by the time they you get to the level where the Chinese have mass access to money and and technology to where they can afford the kind of air conditioners we have, there'll be a different kind of air conditioning fluid, so they will not impact the environment the way we have.
+Well, to some extent you're right, and to some extent you're not because you're extrapolating linearly. The fact is that chlorofluorohydrocarbons are not the most efficient way to make air conditioners. They happen to be the first way. They happen to be the cheapest way. There are there there is a progression of engineering going on, and by the time they you get to the level where the Chinese have mass access to money and and technology to where they can afford the kind of air conditioners we have, there'll be a different kind of air conditioning fluid, so they will not impact the environment the way we have.
 
 [00:33:33] Art Bell:  
 If that is the only influence on the ozone. Now let me ask you one.
@@ -305,7 +305,7 @@ If that is the only influence on the ozone. Now let me ask you one.
 Well, it's one of the primary ones.
 
 [00:33:38] Art Bell:  
-I understand, but I want you to knock something down or confirm it. People are constantly calling, even some in who have said every time we launch a shuttle we destroy quite a bit of ozone. Is that baloney or is it real?
+I understand, but I want you to knock something down or confirm it. People are constantly calling, even some in science who have said every time we launch a shuttle we destroy quite a bit of ozone. Is that baloney or is it real?
 
 [00:33:53] Richard C. Hoagland:  
 No, it's absolutely real. It's absolutely real. It's not just the shuttle; it's any major solid fuel rocket. All right, Ariane, the Deltas. It's a major problem. Now the way you get around that problem is you stop launching shuttles with this stupid arcane backward technology, and you go to anti gravity. Okay, you apply hyperdimensional physics. Now I was very heartened the other day to see that the Final Frontier magazine, which I wanted to talk about anyway, you know, published out of the Midwest,
@@ -1022,7 +1022,7 @@ There are also millions of other people who know exactly what I'm doing.
 I know.
 
 [01:33:29] Richard C. Hoagland:  
-This is a very complex matrix we're trying to understand. I know. And what I'm trying to do is give people a sense of the process. Because look, I'm a voice on the radio. I could be saying and there'll be people who will believe me and people who will disbelieve.
+This is a very complex matrix we're trying to understand. I know. And what I'm trying to do is give people a sense of the process. Because look, I'm a voice on the radio. I could be saying anything, and there'll be people who will believe me and people who will disbelieve.
 
 [01:33:47] Art Bell:  
 I know.
@@ -1091,7 +1091,7 @@ Yes.
 For reasons having nothing to do with Charles Shram making Saturn-like objects.
 
 [01:38:05] Art Bell:  
-Right, right, right, right. But I did. I asked Alan Hale about Van Flander's ideas, and he doesn't buy it.
+Right, right, right, right. But I did. I asked Alan Hale about Van Flandern's ideas, and he doesn't buy it.
 
 [01:38:14] Richard C. Hoagland:  
 Well, there is a picture on the web showing Hale-Bopp fragmenting into six separate objects that was taken in the last few days. Ah, and I've got six sets of images of it, and we've done all the images.
@@ -1919,7 +1919,7 @@ About right. All right. Now let me give you the second data point. Since this is
 Right?
 
 [02:25:37] Richard C. Hoagland:  
-And I simply looked over, and I happen to notice Leo on the horizon. And I thought, holy cow! And I looked. I did the program, and I measured the angle, and it's exactly that angle, 19 minutes, 31 arc seconds. And that arc seconds will vary by a few arc seconds depending upon the exact time of perihelion, which they don't give us closer than a minute. NASA doesn't give it to us closer than a minute.
+And I simply looked over, and I happened to notice Leo on the horizon. And I thought, holy cow! And I looked. I did the program, and I measured the angle, and it's exactly that angle, 19 minutes, 31 arc seconds. And that arc seconds will vary by a few arc seconds depending upon the exact time of perihelion, which they don't give us closer than a minute. NASA doesn't give it to us closer than a minute.
 
 [02:26:03] Art Bell:  
 Right.
@@ -1982,7 +1982,7 @@ And I'll tell you, those with computers better get up to the website and take a 
 Maybe you can go. Maybe. And we're almost booked for Alaska. The 23rd, we meet in British Columbia, Vancouver. What a place! We get on board a brand new Princess ship, brand new called the Dawn, the Dawn Princess, we sail the famed Inside Passage to Ketchikan, Juneau, Skagway, then ride on up to the towering face of the ice fields in Glacier Bay National Park and majestic College Fjord, and then we go to Interior Alaska.
 
 [02:31:02] Art Bell:  
-This is where the wimpy Alaskan cruises and the real ones are separated. When we get to Seward, we go to Anchorage, board the Princess Cruises luxurious Ultra Dome railcars, and head on the Alaska Railroad to Denali National Park, and then Fairbanks. I mean, this is the trip of a lifetime, and guess what? They've got financing now. There's financing. They call it the Love Boat Loan. I don't know a lot about it yet, but I just got word yesterday that they can immediately, virtually immediately, finance you to come on this trip. It just happened, folks. So look, the trip is about booked. You better jump on this immediately. East of the Rockies, call 1-800-633-2732. Let me give that number to you again. I hope you're jotting it down. 1-800-633-2732. West of the Rockies, it's 1-800-848-7120. That's 1-800-848-7120. Financing part of it is brand new. That's pretty cool. So there you go, Richard C. Hoagland. Back in a moment. All right, in a moment, I've got a fax here from Ed Dames, Major Ed Dames, about Hale-Bopp. Are you making six zero? And a brief detour, but not that far, to the world of remote viewing and Major Ed Dames. This just cleared my fax machine. Art, as promised, here is a Hale-Bopp spot report. One, in a process strangely similar to that of mitosis, in other words, biological cell division, the Hale-Bopp comet has recently split into two almost equal asymmetrical parts, A and B. Two, Hale-Bopp A will undergo a radical change in trajectory, turning away from Earth. Hale-Bopp B will continue along an Earth. That was, I'm sorry, Hale-Bopp A will undergo the radical change. Hale-Bopp B will continue along an Earth-grazing trajectory, possibly affecting minor geophysical change. There is a form of intelligence. Get this. There is a form of intelligence associated with this astronomical phenomenon, the nature of which PSI TECH has yet to establish. Technical remote viewing is continuing. Signed, Ed Dames. Richard, you're back on the air again.
+This is where the wimpy Alaskan cruises and the real ones are separated. When we get to Seward, we go to Anchorage, board the Princess Cruises' luxurious Ultra Dome railcars, and head on the Alaska Railroad to Denali National Park, and then Fairbanks. I mean, this is the trip of a lifetime, and guess what? They've got financing now. There's financing. They call it the Love Boat Loan. I don't know a lot about it yet, but I just got word yesterday that they can immediately, virtually immediately, finance you to come on this trip. It just happened, folks. So look, the trip is about booked. You better jump on this immediately. East of the Rockies, call 1-800-633-2732. Let me give that number to you again. I hope you're jotting it down. 1-800-633-2732. West of the Rockies, it's 1-800-848-7120. That's 1-800-848-7120. Financing part of it is brand new. That's pretty cool. So there you go, Richard C. Hoagland. Back in a moment. All right, in a moment, I've got a fax here from Ed Dames, Major Ed Dames, about Hale-Bopp. Are you making six zero? And a brief detour, but not that far, to the world of remote viewing and Major Ed Dames. This just cleared my fax machine. Art, as promised, here is a Hale-Bopp spot report. One, in a process strangely similar to that of mitosis, in other words, biological cell division, the Hale-Bopp comet has recently split into two almost equal asymmetrical parts, A and B. Two, Hale-Bopp A will undergo a radical change in trajectory, turning away from Earth. Hale-Bopp B will continue along an Earth. That was, I'm sorry, Hale-Bopp A will undergo the radical change. Hale-Bopp B will continue along an Earth-grazing trajectory, possibly affecting minor geophysical change. There is a form of intelligence. Get this. There is a form of intelligence associated with this astronomical phenomenon, the nature of which PSI TECH has yet to establish. Technical remote viewing is continuing. Signed, Ed Dames. Richard, you're back on the air again.
 
 [02:34:14] Richard C. Hoagland:  
 Hi there.
@@ -2768,7 +2768,7 @@ Fair enough.
 All right. Thank you very much for the call. East of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [03:22:20] Caller 5 (Andy):  
-Hi, Art. This is Andy in Norman, Oklahoma, and I really enjoy the program. I just wanted to ask briefly if you could touch on while we still have a couple minutes left about maybe his thoughts on the aspects of human evolution that may be coming into play because of this and the quickening and the changing of the harmonic resonance of the hyperdimensional reality, okay, and such.
+Hi, Art. This is Andy in Norman, Oklahoma, and I've really enjoyed the program tonight. I just wanted to ask briefly if you could touch on while we still have a couple minutes left about maybe his thoughts on the aspects of human evolution that may be coming into play because of this and the quickening and the changing of the harmonic resonance of the hyperdimensional reality, okay, and such.
 
 [03:22:41] Richard C. Hoagland:  
 That's an excellent question, and I think I got a pretty good answer. If we're right, if this physics in fact is part of our reality, is modulating our reality, then as the phase relationship between the planets and the spin axes orient in this key geometry, you would get what Art keeps calling the quickening, which is in fact an accelerating resonance to a resonance peak. This in turn should have an effect on the biology of the planet, on the meteorology. That's why I call it hyperdimensional weather, Art. All right.
