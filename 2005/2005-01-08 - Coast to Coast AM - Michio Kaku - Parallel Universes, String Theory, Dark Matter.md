@@ -675,7 +675,7 @@ Yes, sir.
 Physicists often talk about it being perhaps no more than a millimeter away, but invisible because it's hovering just above us. And even though we cannot send a space probe there because we're stuck on our universe, gravity freely goes between them. So the presence, the presence of the other universe may actually be felt in our universe. And like I said, this is shadow matter or dark matter. And dark matter, you can look in any astronomy book, and you see whole chapters devoted to the mystery called dark matter, which somebody was going to get a Nobel Prize trying to figure out what dark matter really is.
 
 [01:04:33] Art Bell:  
-All right, Professor, hold it right there. Oh boy, if you could see the big smile on my face, a big, broad Enzyte-like grin, because of what he's saying and what so many of you have said. And I'm not saying one absolutely underwrites the other, but well, I don't know. Like Iraq and Vietnam, I see lots of really good parallels. From the high desert in the middle of the darkness, it's exactly where we do our business. This is Coast to Coast AM.
+All right, Professor, hold it right there. Oh boy, if you could see the big smile on my face, a big, broad Enzyte-like grin, because of what he's saying and what so many of you have said. And I'm not saying one absolutely underwrites the other, but well, I don't know. Like Iraq and Vietnam, I see lots of really good parallels. From the high desert in the middle of the darkness, which is exactly where we do our business. This is Coast to Coast AM.
 
 [01:06:49] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -918,7 +918,7 @@ Okay, but again, just the sheer numbers alone indicate there are going to be sit
 Oh, I think it's without question.
 
 [01:24:07] Art Bell:  
-I mean, even now we're leaning toward discoveries that are suggesting there's life on Mars, microbial perhaps, but life on Mars. That's just our nearest number one neighbor. So, if that's the case, then life must be common. If it's common, well, then of course I get down a line. But I'd say, okay, fine. Then where the hell is it? Why haven't we heard somebody knock?
+I mean, even now we're leaning toward discoveries that are suggesting there's life on Mars, microbial perhaps, but life on Mars. That's just our nearest number one neighbor. So, if that's the case, then life must be common. If it's common, well, then of course I get down the line a little bit and I'd say, okay, fine. Then where the hell is it? Why haven't we heard somebody knock?
 
 [01:24:35] Michio Kaku:  
 Well, my attitude is that if they really are Type Three, that is, if they're galactic, and they really have the energy capable of going between star systems, which means they have access to the Planck energy. That would mean that the distance between them and us is like the distance between us and an anthill, and we don't visit anthills too often, right? We don't give beads to them, trinkets to ants.
@@ -1490,7 +1490,7 @@ Well, I hope to educate the public to the enormous revolutionary advances taking
 When do you think it possible, Professor, that some sort of concrete, you know, warm barrel evidence is discovered?
 
 [02:14:57] Michio Kaku:  
-Well, it could happen pretty soon. First of all, in the year 2011, just six years from now, LISA will be sent into orbit, most ambitious NASA satellite ever sent into orbit. Three satellites connected by laser beams to make an equilateral triangle in outer space. The triangle will be 3 million miles across, and it'll be connected by three laser beams, making a triangle. And any gravity wave, like a gravity wave from a colliding black hole, or even remnant gravity waves from the Big Bang itself, which is still circulating around our universe, that'll hit the three satellites, jiggle the laser beams, and immediately we should see the interference pattern of the shock wave of the gravity wave. Now, just remember that we have baby pictures of the Big Bang, but these baby pictures of the Big Bang are when the baby universe was about 300,000 years of age. So, think of a baby being born. We now have pictures of the infant universe at about an hour after birth.
+Well, it could happen pretty soon. First of all, in the year 2011, just six years from now, LISA will be sent into orbit, the most ambitious NASA satellite ever sent into orbit. Three satellites connected by laser beams to make an equilateral triangle in outer space. The triangle will be 3 million miles across, and it'll be connected by three laser beams, making a triangle. And any gravity wave, like a gravity wave from a colliding black hole, or even remnant gravity waves from the Big Bang itself, which is still circulating around our universe, that'll hit the three satellites, jiggle the laser beams, and immediately we should see the interference pattern of the shock wave of the gravity wave. Now, just remember that we have baby pictures of the Big Bang, but these baby pictures of the Big Bang are when the baby universe was about 300,000 years of age. So, think of a baby being born. We now have pictures of the infant universe at about an hour after birth.
 
 [02:16:02] Art Bell:  
 I know.
@@ -1727,7 +1727,7 @@ The book is coming out this week. If you're at the bookstore, you'll be some of 
 Is there a lot of people there in the Bay Area? Is there any place people in the Bay Area and its surroundings, can go to get the times, dates, and all the rest of that?
 
 [02:37:34] Michio Kaku:  
-Well, you can go to my website, for example, `mkaku.org`, M-K-A-K-U dot org. Tomorrow around noontime, I'll be at Stacy's Bookstore in San Francisco.
+Well, you can go to my website, for example, `mkaku.org`, M-K-A-K-U dot org. Tomorrow around noontime, I'll be at Stacey's Bookstore in San Francisco.
 
 [02:37:45] Art Bell:  
 Really?
@@ -1739,7 +1739,7 @@ Tomorrow night I'll be in Los Altos at the Main Street Forum in Los Altos. Tuesd
 That's very ambitious.
 
 [02:38:07] Michio Kaku:  
-Yeah, it's a city a day, so I'll be hitting a lot of cities. And then in February, I go to England, and I'll be touring the United Kingdom.
+Yeah, it's a city a day, so I'll be hitting a lot of cities. And then in February, I'll go to England, and I'll be touring the United Kingdom.
 
 [02:38:13] Art Bell:  
 Do you enjoy it? Book tours are serious matters in terms of plunking down right in the middle of your life and changing it.
