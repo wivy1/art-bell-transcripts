@@ -19,7 +19,7 @@ But when you read stories like this one, maybe you can believe. An 80-mile-an-ho
 
 I have mentioned feral people a few times on the show, and somebody sent me this from Chuck Shepherd's News of the Weird, whatever that is. In February, social workers found a feral family of six. Only the father spoke any kind of recognizable language. Others used hand signs and noises. Living in a shed on a farm in Free State, North Africa, none of the kids, aged 14 to 26, had ever met anyone outside the family, and simply ran into the woods any time any visitors ever approached. One boy, only in a moved around only in a kind of a frog-like manner. In other words, he didn't even walk. The father said the kids were born normal, and he assumed their poor development and was punishment because he could not afford the ceremonial sacraments of their tribe, so they grew up being completely feral, truly feral. Not well, yes, humans, but not humans who had ever touched any part of society ever, but rather wild humans, as you would have a wild cat or a wild dog. Truly feral human beings, kind of an oddity in the modern world, but there you are. It does happen. I'm Art Bell, and this is Coast to Coast AM in the nighttime.
 
-[00:20:59] Ross Mitchell:  
+[00:20:59] Ross Mitchell (recording):  
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.
 
 [00:22:21] Art Bell:  
@@ -1604,7 +1604,7 @@ I was on the Jodie Foster side of things.
 [02:30:14] Art Bell:  
 Yes. Yeah. I thought you. I thought perhaps that would be the case. Which is fascinating. I'm Art Bell. Good evening. This is Coast to Coast AM.
 
-[02:31:53] Ross Mitchell:  
+[02:31:53] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:32:34] Art Bell:  
