@@ -1443,7 +1443,7 @@ Well, yeah, and there again, I don't think you'd get government agencies to spri
 Well, that's if that's true. It's extremely sad.
 
 [01:42:33] James McCanney:  
-And can we allow government agencies to be in control of these when they have political agendas? To not scare the people, or to you know say things that are politically correct. A volcano going off in the Western U.S. is exactly a politically correct statement.
+And can we allow government agencies to be in control of these when they have political agendas? To not scare the people, or to you know say things that are politically correct. A volcano going off in the Western U.S. isn't exactly a politically correct statement.
 
 [01:42:52] Art Bell:  
 Well, I mean, for example, last night on 60 Minutes, they pointed out that one of the Democrat administrations tried to pressure Hansen into saying that it was actually worse than it was at that time, and he wouldn't do that either. I just thought I'd throw that in for balance. So, agendas, yes, they seem to carry the day, don't they? Right,
