@@ -275,7 +275,7 @@ Right. Well, we had parrots when we when I was younger, and they loved to take a
 Oh. So it's not an odd thing to give a parrot a shower.
 
 [00:32:02] Caller 5:  
-Oh, it wasn't for us. I don't know that everybody that has one does it, but they really like getting a shower, especially if you start them from when they're real young.
+Oh, it wasn't for us. I don't know that everybody that has one does it, but they really like getting in a shower, especially if you start them from when they're real young.
 
 [00:32:10] Art Bell:  
 Okay. All right. Well, that that explains that. It doesn't explain why this cat would so viciously attack his owner simply because he got sprayed with a little bit of water.
