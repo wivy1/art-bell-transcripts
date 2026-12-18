@@ -10,7 +10,7 @@ You're listening to the Dark Matter Radio Network.
 [00:02:10] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon around the world in all the world's time zones covered by this program. Midnight in the Desert. I'm Art Bell, and it's Friday. Now, 18 to 20 years ago, respectively, I interviewed a young man named Mike Marcum, who I affectionately dubbed Madman Marcum. And that is affectionate, too. I called him Madman because the things he was proposing to do, I thought, would get him cooked like a French fry, and it may yet do that. I have, thanks to my producer, Heather Wade, located Madman. We've got him secreted away to a very special location where he can do an interview. That's right, Madman Marcum. Mike Marcum is here. Thank God. Frankly, I thought he had toasted himself, and of course you can't ever rule that out with this young man. So that's where we're going tonight. We're going to interview Madman Marcum. What an incredible, incredible find. Just a couple of things. My usual Skype lecture. No, you don't get away from that. I'll try and make it short. One great way to call us, whether you're in North America or the world, is by Skype. If you have a smartphone, and most do now, download Skype. It's free. Go to your toy store or your update center or whatever, and download Skype. When you do that, don't go to the place where you dial the phone. Go to Add a contact. That's usually a little plus symbol that you want to find. Add a contact, and then you add us. If you're in North America, Canada, or America, you add MITD51 Midnight in the Desert 51 MITD51, and then we will appear in your list of contacts. Simple as that. You can press the button in your contacts and call us, and it'll sound really good. Same deal outside of North America, anywhere else in the rest of the world. Only you put in MITD55, Midnight in the Desert, MITD, just the initials, upper or lowercase doesn't matter, 55. All right. That said, let's see what else. Is there anything else critical? I want to thank everybody. I usually thank Telos, Keith Rowland, Heather, especially Heather Wade tonight. StreamGuys; `LV.net`; sales, Pete Eberhardt; TuneIn Radio; Leo Ashcraft for Dark Matter News. Of course, my wife and my daughter, who put up with my being gone and working a lot of the day. That said, in a moment, coming up is a man that you probably haven't heard. Well, maybe on tape. A lot of people have reviewed the interview of Madman years ago, but certainly you have not heard him in years. So coming up in a moment, the man who traveled in time. And yes, ladies and gentlemen, you'll learn tonight he really did travel in time. Midnight in the Desert. I'm Art Bell, and we are rocking tonight. Oh, by the way, Art Bell 51 on Twitter. We may do a periscope later if I get in the mood. So, Art Bell 51.
 
-[00:09:46] Ross Mitchell:  
+[00:09:46] Ross Mitchell (recording):  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:10:00] Art Bell:  
@@ -1063,7 +1063,7 @@ Yeah. Well, I mean, keep in mind the plus. Well, that's another thing I was tryi
 [00:59:07] Art Bell:  
 All right, and that's where we're going to leave it. Wow, I'm beginning to learn new things now. I was sort of caught up to a point, but there is much more to come. Mike, Madman Marcum, is my guest. I believe he's achieved time travel.
 
-[01:02:34] Ross Mitchell:  
+[01:02:34] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:02:45] Art Bell:  
@@ -1279,7 +1279,7 @@ No, I mean basically, I mean it's weird. Basically, it erased. I mean, I could s
 [01:16:30] Art Bell:  
 Ah, so weird. All right, hold tight. My short break. Mike Madman Marcum is my guest. This man has traveled in time.
 
-[01:20:18] Ross Mitchell:  
+[01:20:18] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the Great American Southwest, this is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:20:35] Art Bell:  
@@ -1475,8 +1475,8 @@ Southwest has certainly been hit hard this year with its lack of precipitation, 
 
 In a small town in the middle of western Tokyo, there sits a patch of green. It's not a garden or somebody's yard. It's something quite different and unexpected. It's an abandoned military base, but not just any base. It's the former headquarters of all the U.S. Pacific forces during the Cold War. The installation is hard to see. That's because it's covered up by nature, overgrown. Though no one has worked there for years, it is by no means lifeless. Others say it's because it's haunted now and was haunted back when the Americans were stationed there. Some locals have confessed to feeling a strangeness in the area because of the yūrei, and this reason they believe has something to do with why the Americans relocated, literally leaving equipment in place. In some instances, what is this strangeness the locals are referring to, and what is the yūrei? The strangeness refers to the very large and very old Japanese cemetery at Fuchu, as well as what appears to be a large ancient burial mound. Yūrei is the Japanese term for spirit or ghost. Fuchu is located in the geographic center of Tokyo, about 20 minutes away from the hustle and bustle of the famous downtown megapolis. To the east and the large Takeo mountain range to the west. Most non-Japanese don't know about Fuchu, and when U.S. forces operated there, they liked it that way, because this was the command center, not just for Tokyo, but it was the headquarters for the entire Far East. And now it's covered in vines and overgrowth, as if nature rose up and tried to pull it into the earth. So why did the U.S. military invest so much money in this area, then pack up and go north. Could the nearby large Fuchu cemetery be to blame? Many Japanese believe so, but it's not just Japanese who think this. In fact, the remains of who is regarded as the first American casualty of World War II is interred there. Robert K Reichert, older brother to the U.S. ambassador to Japan Edwin O Reichert, he was killed in the bombing of Shanghai in 1937. His remains were brought back to Japan and he was buried in Fuchu cemetery. For those interested, his grave and tombstone are also covered by vines and overgrowth. It certainly is a very interesting story with lots of pictures of this facility. Rob Riley has put together a very in-depth article. Take a look at it. Let us know what you think might be going on at `DarkMatterNews.com`.
 
-[01:38:59] Ross Mitchell:  
-Midnight in the Desert spans the world. To callers from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD 55. That's MITD 55.
+[01:38:59] Ross Mitchell (recording):  
+Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD 55. That's MITD 55.
 
 [01:39:48] Art Bell:  
 All right. So what we're gonna do is open the lines. Well, actually, let me note two things. Number one, I am now on Periscope. I promise that. And frequently on Fridays we do a sort of a Periscope session. So hello there, if you're watching. Generally seeing the back of my head can't be very exciting, but you can see the show kind of in motion from that that angle. So I set it up that way rather than facing me and my ugly mug. No point in that. So we have classic stuff here. Mike Madman Marcum. You have now heard his story. I think to date, I'm sure there's there's much more to say. For example, Mike, here's a question. Somebody wants to know why, for example, weren't the police there or somebody to stop you from jumping through? They had to know that you were you were building up to it, right?
@@ -1850,7 +1850,7 @@ No, no, no. The Earth.
 [01:59:14] Art Bell:  
 I'm with you. I'm with you. So, in other words, why didn't he materialize in space? We're at a break, and I have to break. So, Mike, that is kind of a cool question, and one worth considering during the break. I'm Art Bell.
 
-[02:02:36] Ross Mitchell:  
+[02:02:36] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:02:51] Art Bell:  
