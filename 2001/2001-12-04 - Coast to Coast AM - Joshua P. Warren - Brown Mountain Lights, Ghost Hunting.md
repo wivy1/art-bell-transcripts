@@ -326,7 +326,7 @@ Okay. Two quick things. One's a prediction, and one's a statement. I don't know 
 Oh, several days, oh yes.
 
 [00:27:01] Caller 2:  
-There's been a lot of unusual statements coming from North Korea, and especially if anything's coming back on Monday on your show.
+There's been a lot of unusual statements coming from North Korea, and especially if Ed Dames is coming back on Monday on your show.
 
 [00:27:10] Art Bell:  
 Yep.
