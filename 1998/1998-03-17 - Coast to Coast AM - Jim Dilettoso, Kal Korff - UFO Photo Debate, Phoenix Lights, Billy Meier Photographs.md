@@ -760,7 +760,7 @@ Jim, you're interrupting me again.
 [01:14:25] Art Bell:  
 Excuse me, gentlemen. Gentlemen, let me interrupt both of you because we are at the top of the hour. And when we get back, we will jump into the meat of this. There was an article in the Phoenix New Times recently that got all of this going afresh, which was an expose type article. And we will discuss that article when we get back. Kal Korff and Jim Dilettoso, a debate underway. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:15:00] Ross Mitchell:  
+[01:15:00] Ross Mitchell (recording):  
 First time callers may reach Art at area code 702-727-1222 seven zero two seven two seven twelve twenty two. Now, here again is Art.
 
 [01:15:21] Art Bell:  
