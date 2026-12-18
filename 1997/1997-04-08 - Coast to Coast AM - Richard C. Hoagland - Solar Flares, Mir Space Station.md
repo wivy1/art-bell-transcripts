@@ -44,7 +44,7 @@ All right. Let's back up and start a square one. For people who don't know anyth
 Okay. The
 
 [00:01:25] Richard C. Hoagland:  
-Sun is a star. It's almost a million miles in diameter. Eight hundred and thousand miles across. It's very bright, and we are less than 100 million miles from the surface, 93 million miles. All right, we orbit in a period of one year. It's roughly a circular orbit. Our orbit varies by a couple of million miles, but basically we go around the sun at the same distance all year long, give or take a couple of percentage points. The sun is not a quiet star. It has activity both inside and ultimately on the surface. And regardless of what model you look to to to explain why the sun shines,
+Sun is a star. It's almost a million miles in diameter. Eight hundred and some thousand miles across. It's very bright, and we are less than 100 million miles from the surface, 93 million miles. All right, we orbit in a period of one year. It's roughly a circular orbit. Our orbit varies by a couple of million miles, but basically we go around the sun at the same distance all year long, give or take a couple of percentage points. The sun is not a quiet star. It has activity both inside and ultimately on the surface. And regardless of what model you look to to to explain why the sun shines,
 
 [00:02:06] Art Bell:  
 Yes,
@@ -80,7 +80,7 @@ That's the standard model, is the fusion reactor. In fact, our data suggests tha
 On.
 
 [00:02:45] Richard C. Hoagland:  
-Right. One year being one orbit. All right. Okay. It will last for at least another five billion years. Okay. So this is a very natural, normal thing in the immense, enormous history of this star that are tethered to, called the sun, on which all our life is totally, and I mean totally dependent. In the last 50 years, astronomers, of which I count myself one, because that's my background. This is really kind of, you know, old home for me because I, I, you know, eat this stuff up, and that's how I got into this field.
+Right. One year being one orbit. All right. Okay. It will last for at least another five billion years. Okay. So this is a very natural, normal thing in the immense, enormous history of this star that we are tethered to, called the sun, on which all our life is totally, and I mean totally dependent. In the last 50 years, astronomers, of which I count myself one, because that's my background. This is really kind of, you know, old home for me because I, I, you know, eat this stuff up, and that's how I got into this field.
 
 [00:03:20] Art Bell:  
 Sure.
@@ -128,7 +128,7 @@ We're just coming out of the low point in this eleven-year wax and wane spottedn
 Right
 
 [00:06:59] Richard C. Hoagland:  
-Now, the spots that turned out were not the really important thing. They were an indicator of much more intrinsic and deep-seated solar variability. And when we got satellites up, beginning with Skylab and Solar Max and a bunch of others, I mean, the space program has really been doing some important, neat stuff. It's contributed to our knowledge, our database, and our economic well-being. It was discovered that, in fact, the so-called solar constant, which is a fiction astrophysics. It now turns out, astronomers, you know, in the last few hundred years, were measuring the amount of light and heat coming from the sun,
+Now, the spots that turned out were not the really important thing. They were an indicator of much more intrinsic and deep-seated solar variability. And when we got satellites up, beginning with Skylab and Solar Max and a bunch of others, I mean, the space program has really been doing some important, neat stuff. It's contributed to our knowledge, our database, and our economic well-being. It was discovered that, in fact, the so-called solar constant, which is a fiction in astrophysics. It now turns out, astronomers, you know, in the last few hundred years, were measuring the amount of light and heat coming from the sun,
 
 [00:07:38] Art Bell:  
 Right?
@@ -194,7 +194,7 @@ Mm-hmm.
 What What is the difference?
 
 [00:10:30] Richard C. Hoagland:  
-Size. In other words, the sun is hiccuping, but on a scale bigger, much bigger than it normally does.
+Scale. Size. In other words, the sun is hiccuping, but on a scale bigger, much bigger than it normally does.
 
 [00:10:37] Art Bell:  
 As in firecracker compared to bomb.
@@ -644,7 +644,7 @@ But if it's bad for the shuttle, then why is it okay for Mir?
 Because Mir has shielding. The shuttle isn't meant to be a bus.
 
 [00:29:55] Art Bell:  
-I'm going to give you some news you didn't know. Okay. I have a lot of hams. In fact, talked to MIR a couple of weeks ago. We talked to MIR.
+I'm going to give you some news you didn't know. Okay. I have a lot of hams. In fact, I talked to MIR a couple of weeks ago. We talked to MIR.
 
 [00:30:03] Richard C. Hoagland:  
 Yes.
@@ -710,7 +710,7 @@ Well, as as Mark Twain used to say about being ridden out of town on a rail afte
 About. All right. In an article which I've been telling my audience about, entitled "The Man Who Started the Myth," Time Magazine wrote about me, wrote about my show. You know, it's the connection they tried to make to the the suicides in Rancho Santa Fe. And interestingly, as they wrote about me in their style, it says, "Other remarkable Bell shows" (I'm reading from the Time article) "have involved such subjects as a 57 Chevy that just fell out of the sky in Long Beach" (true), "a farmer who threw machinery and dead cows into a hole on his property and claimed that they never hit bottom" (true), "and an interview with Richard C. Hoagland who claims the government is suppressing news of alien structures on the Moon and Mars." Now, I did the interview with a guy from Time. Your name never came up, and yet you showed up
 
 [00:32:38] Richard C. Hoagland:  
-In the article. Isn't that interesting? By almost like church lady.
+In the article. Isn't that interesting? I almost feel like Church Lady.
 
 [00:32:42] Art Bell:  
 Isn't that
