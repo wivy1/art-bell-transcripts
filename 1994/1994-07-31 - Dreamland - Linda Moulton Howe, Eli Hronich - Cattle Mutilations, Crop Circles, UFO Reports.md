@@ -428,12 +428,12 @@ You bet. Thank you, and we'll do that, of course, from time to time. Linda, whil
 
 "A friend of mine who was a stonemason was working on an old home in Los Angeles, on finishing the wine cellar in the old existing basement. He photographed his work for his scrapbook. When he developed the pictures, this is what showed up on one picture. He did not see anything when the photo was taken. However, on questioning the architect, was told that three crews, carpenters and so forth, walked off the project. It seems they felt very cold air, and some were pushed down the stairs by an unseen force.
 
-"Since these photos were taken, I've talked to the architect and was told the home is about a hundred years old. Was listed for sale after the man who lived there died. The architect also told me that a Chinese man was interested in buying the home, but when they brought their priests to okay the home and bless it, they left in a hurry, screaming. Evidently the new owner, who's having it completely renovated, knows about the ghost, but does not know what has happened to the workman, nor have they seen this photo. The friend of mine who took the photograph is a Muslim, a very religious man, does not have any interest or belief in ghosts. Just thought you'd like to see it."
+"Since these photos were taken, I've talked to the architect and was told the home is about a hundred years old. Was listed for sale after the man who lived there died. The architect also told me that a Chinese man was interested in buying the home, but when they brought their priests to okay the home and bless it, they left in a hurry, screaming. Evidently the new owner, who's having it completely renovated, knows about the ghost, but does not know what has happened to the workmen, nor have they seen this photo. The friend of mine who took the photograph is a Muslim, a very religious man, does not have any interest or belief in ghosts. Just thought you'd like to see it."
 
 Now, he also has the negative, and what this photograph is is a picture of some stonework that he apparently did in this home. And lo and behold, taking up about a third of the picture, and it's a high-quality, 35-millimeter photograph, is, I would say, a partially formed entity, clearly with a head, a torso, arm, leg, and it almost looks like smoke, but it obviously is not. You're able to actually look through most of it and see the stonework in the background. So that if you can imagine a kind of a very smoky, almost solid look in a couple of places, but half formed, that's what I've got. I've got this photograph, Linda. It is astounding.
 
 [00:50:46] Linda Moulton Howe:  
-Well, I sure like to see it, and I wonder, Art, when you say "entity," is it humanoid shaped?
+Well, I sort of like to see it, and I wonder, Art, when you say "entity," is it humanoid shaped?
 
 [00:50:52] Art Bell:  
 Yes.
@@ -454,7 +454,7 @@ I'm already arranging it, Linda.
 Great, because there is a scientist I know and we've spoken together in conferences who studies ghosts. He's been on Unsolved Mysteries, and what I could do is also discuss this with him, do an interview for Dreamland in the future.
 
 [00:51:27] Art Bell:  
-I would love it. I would love it. All right, you'll do it. All right, first-time caller line. You're on the air with Linda Moulton Howe. Hi.
+I would love it. I would love it. All right, let's do it. All right, first-time caller line. You're on the air with Linda Moulton Howe. Hi.
 
 [00:51:34] Caller 2:  
 Hi. Yeah, I've witnessed a couple of UFOs, but I wonder- Well, about three different times in my life. I reported every one of them. One of them actually turned off my car coming up the coast to Ventura, and was kind of a white phosphorus wedge that came flying at me at a very high rate of speed. Except the car that it turned off had what they call a perfection engine, a $2,500 dragster-type engine.
