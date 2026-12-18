@@ -1145,7 +1145,7 @@ You fell against it.
 And when I fell against it, I burned my hand, just like you would be touching dry ice. And it was cold, and it was hard like stone, like granite or marble. And I backed off of it, and I tried to get up. And again, I was sick and I was throwing up violently. And I pushed against this thing to stand up, and it would not move. It would not move a fraction of an inch. It wasn't just floating. It was cemented in place, like Robert said, anchored to the air, and there was nothing underneath it, there was nothing over it.
 
 [01:42:05] Art Bell:  
-So if you fell into it didn't budge when you fell into it.
+So if you fell into it, it didn't budge when you fell into it?
 
 [01:42:09] Jonathan Reed:  
 It stayed. Didn't move a fraction of an inch.
