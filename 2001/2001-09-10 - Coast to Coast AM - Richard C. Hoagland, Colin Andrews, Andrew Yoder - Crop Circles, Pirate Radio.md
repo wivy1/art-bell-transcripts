@@ -1032,7 +1032,7 @@ So. Okay. All right, Andrew Yoder. Hold on. When we come back, we'll have actual
 [01:20:57] Art Bell:  
 Real pirate broadcasts, captured on tape, real pirate broadcasts coming up in a moment. They're going to be more than you think they are. It's pretty wild stuff, and it's right here. All right, here we go. What I'm going to do very quickly, just before I bring Andrew back on, is play a couple of clips. These are actual pirate broadcasts, very short clips that you're about to hear. But these are actual pirate broadcasts. Here we go.
 
-[01:21:43] Pirate Broadcast (Recording):  
+[01:21:43] Radio Comedy Club International Announcer (recording):  
 Just when you thought it was safe, to stop by your shortwave radio. You are listening to the special Halloween edition of Radio Comedy Club International. The fun one.
 
 [01:21:59] Art Bell:  
@@ -1494,7 +1494,7 @@ Yeah, exactly. So if there are a couple guys who are out there taking all kinds 
 [01:56:27] Art Bell:  
 Well, here, folks, is another example. Dramatic going on the air. Listen to this.
 
-[01:56:34] Pirate Broadcast (Recording):  
+[01:56:34] WIMP Announcer (recording):  
 And now, ladies and gentlemen, get ready for the most awesome radio experience of this week. From somewhere floating on a briefcase near the North American coast, this is Nerd Radio for the Midwest. WIMP. Wimp Radio. And now, ladies and gentlemen, put your hands on the radio and prepare, prepare for Capacitor and Kid playing radio. WIMP now takes the air for its broadcast day.
 
 [01:57:25] Art Bell:  
