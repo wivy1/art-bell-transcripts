@@ -1218,7 +1218,7 @@ Well, you know, again, we talked a bit about before what the government does wit
 [02:08:47] Art Bell:  
 Well, if HAARP can affect the ionosphere with different geomagnetic reflections on what plants, the Earth, human beings, they claim they might be able to affect the weather. Hold on, Lynne. We're here at the top of the hour already. We'll be right back. Lynne McTaggart is my guest, and this is the voice of Crystal.
 
-[02:10:59] Ross Mitchell:  
+[02:10:59] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:40] Art Bell:  
