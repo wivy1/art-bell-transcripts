@@ -58,7 +58,7 @@ Oh, I know.
 Right? I mean, I remember that. You look at a table, and oh my God, look at this! Wow, look how it curves down here. And you're just learning, and everything in the whole world is new, and you're learning about everything new. And but now you have already absorbed
 
 [00:29:48] Caller 1 (Dean):  
-And returned to that moment of clarity. But what it takes often is sometimes when you want to reach that highest nun, you might have to climb down that deepest valley and reach within yourself and look into the mind's eye and actually yourself and look, and also look into your past and look at where you've been to actually maybe see where your present and future lie. And I think, in a sense, too, that can almost open up that clarity again and get in touch with your inner child.
+And returned to that moment of clarity. But what it takes often is sometimes when you want to reach that highest mountain, you might have to climb down that deepest valley and reach within yourself and look into the mind's eye and actually yourself and look, and also look into your past and look at where you've been to actually maybe see where your present and future lie. And I think, in a sense, too, that can almost open up that clarity again and get in touch with your inner child.
 
 [00:30:09] Art Bell:  
 All right, good wish. Thank you very much that everybody would have that instant moment of clarity when everything was new again and everything was an adventure again. And actually, I think you can pretty much live your life that way anyway, if you strive. That's what he was saying. East of the Rockies, you're on the air. Hi.
@@ -130,7 +130,7 @@ Let me try it one more time.
 I heard.
 
 [00:32:14] Caller 2 (Marcus):  
-Stogie, say hi to me. Say hi. Come on, say hi. Say hi. Come on, do it. Speak to me. Say hi. Do you love me? Do you love me? Do you love me? Say hi. Speak. Say hi. Say hi. Hi. Well, of course she's going to get to know. She does real well.
+Stogie, say hi to me. Say hi. Come on, say hi. Say hi. Come on, do it. Speak to me. Say hi. Do you love me? Do you love me? Do you love me? Say hi. Speak. Say hi. Say hi. Hi. That's the closest she's going to get tonight. She does real well.
 
 [00:32:33] Art Bell:  
 Well, it's inevitable, you know. You put the phone there, it's like Stogie saying, "Hey, what do you think this is? I don't do this for everybody."
@@ -940,7 +940,7 @@ Stilted, you know, like Twilight Zone. You know what I mean? There were some car
 All right, all right. Thank you very much for the call. And there are some pretty strange places out here in the American desert. There really are some pretty strange things that happened out here in the very, very remote desert. And a lot of people have always said, "Well, how come this stuff always happens out there, where there's absolutely nobody?" And well, just because it does. And there is an area between Los Angeles and Las Vegas that you pass through called Baker, California, and there is a strange sort of-I call it the triangle. I just pick that name, you know, the Baker triangles. People would understand what I mean. But within a certain range of Baker, in almost any direction, some pretty strange things have happened. I mean, really strange. Wildcard line, you're on the air. Hello.
 
 [01:21:01] Caller 19:  
-You were talking about miracles.
+Hello, Art. You were talking about miracles.
 
 [01:21:03] Art Bell:  
 Yes, sir.
@@ -1252,7 +1252,7 @@ Hi. Hi. Hello. My name is Joycelyn, and I live in Kansas City, Missouri.
 All right, Joycelyn.
 
 [01:38:05] Caller 25 (Joycelyn):  
-Aha, and I've been listening to you for a long, long time. You're 77 years old, and you keep me company at night.
+Aha, and I've been listening to you for a long, long time. I'm 77 years old, and you keep me company at night.
 
 [01:38:12] Art Bell:  
 Well, I'm glad.
@@ -1510,7 +1510,7 @@ I got a UFO story that it's kind of an unusual story. I brought some information
 Well, lay it on us.
 
 [01:47:57] Caller 29 (Jerry):  
-Last summer, I had a very vivid- you know, I'm 35 years old. I sleep well. I'm a pilot. Don't fly professionally, but I've got a commercial instrument CFI to add some credibility. I've been in the aviation business for 15 years. And excuse me, I basically had a very vivid dream of being shown a UFO. I walked into what was some type of an old storage area, maybe a 50 by 50 room, maybe 20 foot, 25 foot high ceilings.
+Last summer, I had a very vivid dream. You know, I'm 35 years old. I sleep well. I'm a pilot. Don't fly professionally, but I've got a commercial instrument CFI to add some credibility. I've been in the aviation business for 15 years. And excuse me, I basically had a very vivid dream of being shown a UFO. I walked into what was some type of an old storage area, maybe a 50 by 50 room, maybe 20 foot, 25 foot high ceilings.
 
 [01:48:32] Art Bell:  
 Right.
