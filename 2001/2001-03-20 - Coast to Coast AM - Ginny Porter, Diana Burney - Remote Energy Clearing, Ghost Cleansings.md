@@ -266,7 +266,7 @@ I just wanted you to know that a long time ago, I heard a really wonderful speak
 Yes.
 
 [00:27:30] Caller 5 (Ricky):  
-He was talking about the fact that we actually do not have a shortage of oil at all. He's a man of some notoriety. Who it would be wonderful if you had him on the show. And-
+He was talking about the fact that we actually do not have a shortage of oil at all. He's a man of some notoriety, so it would be wonderful if you had him on the show. And-
 
 [00:27:43] Art Bell:  
 Dear lady, at present rates of consumption, in probably 35 years, all the oil in the world is going to be effectively gone.
