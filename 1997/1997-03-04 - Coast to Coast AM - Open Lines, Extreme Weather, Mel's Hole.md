@@ -2627,7 +2627,13 @@ Yeah, well, you watch him. You know, they suck the breath from babies in the mid
 Well, we've got a pretty good-sized house full of cats, and all of a bunch of good pets. Now we're cat lovers, also. Definitely cat lovers.
 
 [02:05:27] Art Bell:  
-Hail one world order, sir. Good night, Art. Good night. First-time caller line, you're on the air. Hello. What have been? Wild card line, you're on the air. Good morning.
+Hail one world order, sir.
+
+[02:05:30] Caller 41:  
+Good night, Art.
+
+[02:05:31] Art Bell:  
+Good night. First-time caller line, you're on the air. Hello. What have been? Wild card line, you're on the air. Good morning.
 
 [02:05:38] Caller 42:  
 Hi. Good morning, Art. I have a couple of questions about cloning, but first of all, I think it's pretty obvious how much the Tripartite Commission paid you. How much? It's not very much money, but you couldn't resist the symbolic significance. Six hundred and sixty-six thousand dollars.
