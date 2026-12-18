@@ -550,7 +550,7 @@ Fourteen witnesses,
 Fourteen witnesses.
 
 [00:45:48] Peter Davenport:  
-And we were able to interview three of them. And of course, a good investigator is always skeptical,
+And we were able to interview three of them. And of course, one, a good investigator is always skeptical,
 
 [00:45:55] Art Bell:  
 Yes,
@@ -634,7 +634,7 @@ Well, we're talking about people that were scared, scared by this event as much 
 Then how did you get them to talk?
 
 [00:49:38] Peter Davenport:  
-They were willing to talk to us in a special fashion. I will say, these people really, really do not want any publicity, and that is sort of an interesting aspect. That, from my vantage point, I think Bob would probably agree. That is a very good sign. These people do not have any kind of agenda they apparently are trying to fulfill. They would not even allow us to photograph them, and there are certain aspects of our interview that we probably should just gloss over here and not mention at all. But they took a day off. It was their day off when we interviewed them, and they assembled and drove some distance to meet with us to share with us firsthand what it was that they allegedly had seen just about eight days earlier. And it was interesting to watch them interact with one another. We interviewed them together for a host of reasons. Generally, you like to interview people separately. We did it together for a host of reasons, and it was very interesting to see how each of them amplified what the other one would say.
+They were willing to talk to us in a special fashion. I will say, these people really, really do not want any publicity, and that is sort of an interesting aspect. That, from my vantage point, and I think Bob would probably agree, that is a very good sign. These people do not have any kind of agenda they apparently are trying to fulfill. They would not even allow us to photograph them, and there are certain aspects of our interview that we probably should just gloss over here and not mention at all. But they took a day off. It was their day off when we interviewed them, and they assembled and drove some distance to meet with us to share with us firsthand what it was that they allegedly had seen just about eight days earlier. And it was interesting to watch them interact with one another. We interviewed them together for a host of reasons. Generally, you like to interview people separately. We did it together for a host of reasons, and it was very interesting to see how each of them amplified what the other one would say.
 
 [00:50:48] Art Bell:  
 Were you taping?
@@ -931,7 +931,7 @@ I presume it's out to the west because if you go east from Chicago, of course, i
 All right.
 
 [01:11:17] Unknown Speaker 2 (recording):  
-And it wasn't moving. It was just sitting there in the sky. And I was driving towards it. And I wanted to make a turn, and it was coming closer. And then it was right above me, and it was triangular shaped, and it had lights on, like on the end of the like the wings of it.
+And it wasn't moving. It was just sitting there in the sky. And I was driving towards it. And I went to make a turn, and it was coming closer. And then it was right above me, and it was triangular shaped, and it had lights on, like on the end of the like the wings of it.
 
 [01:11:33] Peter Davenport (recording):  
 Mm-hmm.
@@ -973,7 +973,7 @@ And then later when we saw it, it was going south. It like turned.
 Okay.
 
 [01:11:59] Unknown Speaker 2 (recording):  
-No, I came in the house, and I said, "Mom, you gotta come out here. There's something in the sky."
+So I came in the house, and I said, "Mom, you gotta come out here. There's something in the sky."
 
 [01:12:04] Peter Davenport (recording):  
 Mm-hmm. Okay.
@@ -1012,7 +1012,7 @@ Where the point was, okay, probably around 10:35. There were lights all around i
 Have you
 
 [01:13:59] Unknown Speaker 3 (recording):  
-Ever flying airplane sound at all? And even when there's planes going really high overhead, because we are a rural suburb and it's dark, you will hear it at night. There was no sound. We were out there listening to critters.
+Ever flying airplane sound at all? And even when there's planes going really high overhead, because we are a rural suburb and it's dark, you will hear it at night. There was no sound. We were out there looking at critters.
 
 [01:14:14] Peter Davenport:  
 Yeah. It was so silent as this object passed over them. They could hear the critters. She says
@@ -1156,7 +1156,7 @@ Yeah,
 And wouldn't you love to know? I mean, there's got to be a paperwork trail a mile long about that thing.
 
 [01:24:13] Peter Davenport:  
-Yeah, of course. I don't know much about Roswell. I find some of these cases that we talk about routinely to be even more gripping, more alarming than Roswell. Let's face it, Roswell was over half a century.
+Yeah, of course. I don't know much about Roswell. I find some of these cases that we talk about routinely to be even more gripping, more alarming than Roswell. Let's face it, Roswell was over half a century ago.
 
 [01:24:25] Art Bell:  
 The one you just brought us comes to mind. Fourteen witnesses.
@@ -1273,7 +1273,7 @@ I know. You should follow up by calling Linda.
 Yes.
 
 [01:30:59] Art Bell:  
-And playing this for her. Well, now there's nothing to play. I guess that we should get this segment to Linda so that she hears it, so she knows what's going on. I mean, this is really in her.
+And playing this for her. Well, no, there's nothing to play. I guess that we should get this segment to Linda so that she hears it, so she knows what's going on. I mean, this is really in her.
 
 [01:31:10] Peter Davenport:  
 Yeah. I'll get in touch with her and let her know about this case. We wanted to make sure that it was real. We actually didn't believe it at first. We wanted to go down, talk to the people, see the place with our own eyes, look for evidence, and so on and so forth. But after our day of investigating this, I'm pretty well satisfied that this is a real case.
@@ -1324,7 +1324,7 @@ Yeah, this woman who just reported from La Mirada, she pointed out that there we
 I hear you.
 
 [01:34:49] Peter Davenport:  
-And we hear that all the time. In fact, it's reminiscent of a report from the second of February that I think I played on an earlier program of Coast from Sicklerville, New Jersey. It's about fifteen twenty miles southeast of Philadelphia. That's exactly what the woman reported she allegedly had seen on the second of February this year. So there's consistency between these reports.
+And we hear that all the time. In fact, it's reminiscent of a report from the second of February that I think I played on an earlier program, an earlier program of Coast from Sicklerville, New Jersey. It's about fifteen twenty miles southeast of Philadelphia. That's exactly what the woman reported she allegedly had seen on the second of February this year. So there's consistency between these reports.
 
 [01:35:14] Art Bell:  
 But I mean, even our own government, our own air force, we've got stealth fighters, we've got stealth bombers, we've got black helicopters, and if we don't want them seen, at night, they don't get seen.
