@@ -816,7 +816,7 @@ Take baby steps, baby steps. Just become comfortable with it.
 Okay, you're lying there. You're terrified. Tell me what then.
 
 [00:57:31] Albert Taylor:  
-Try to relax. That relaxation is a big key because your heart rate will start going up. You'll start panicking. Try not to do that because nothing is going to happen to you. That's the first thing is you don't know what's going to happen. But I'm telling you is nothing is going to happen.
+Try to relax. That relaxation is a big key because your heart rate will start going up. You'll start panicking. Try not to do that because nothing is going to happen to you. That's the first thing is you don't know what's going to happen. But I'm telling you this: nothing is going to happen.
 
 [00:57:46] Art Bell:  
 So, so don't relax?
@@ -1191,7 +1191,7 @@ Well, wait, but once you're past that, and you're, you know, you're getting freq
 Oh, once you get there, you'll never- My mother is 80 years old, and she's been having these experiences since she was a little girl. It wasn't up until her about maybe six or seven years ago that I shared with her what this really is. And since her first full blown out-of-body experience without fear, she has never gone back to not wanting them. And she's 80, so it's changed her life after seven and a half decades, and she has never been the same. So that's how wonderful this thing is. She dreaded it all this time, but now it's the most incredible thing in her whole life at this late- at late stage in her life.
 
 [01:17:54] Art Bell:  
-Well, Albert, for somebody who is in jail, and I have a lot of people in the hoosegow listen to me because I get- I know, I get the letters, I get the letters. Yeah, so for somebody in jail, this would be a really good thing, for somebody who can't otherwise travel. Maybe they're confined to bed, maybe they've got a spinal injury, they can't move, whatever the cause would be. This is a way to still move independent of the body.
+Well, Albert, for somebody who is in jail, and I have a lot of people in the hoosegow that listen to me because I get- I know, I get the letters, I get the letters. Yeah, so for somebody in jail, this would be a really good thing, for somebody who can't otherwise travel. Maybe they're confined to bed, maybe they've got a spinal injury, they can't move, whatever the cause would be. This is a way to still move independent of the body.
 
 [01:18:21] Albert Taylor:  
 Oh, definitely.
@@ -1536,7 +1536,7 @@ And they would try to report it. And since that's such an ancient belief, then t
 And it was usually priests or other people who had a lifestyle that didn't let them really go into that area anyway.
 
 [01:35:44] Albert Taylor:  
-I would say the priest probably never, or the high priest or whatever they would been called at that time, probably never would have admitted to it. Usually it was the people or the common folk that would talk about things like that, and they would go to the head of the church or whatever the spiritual leader of that area, and he would be the one to either condemn them, or exorcise them, or whatever,
+I would say the priest probably never, or the high priest or whatever they would have been called at that time, probably never would have admitted to it. Usually it was the people or the common folk that would talk about things like that, and they would go to the head of the church or whatever the spiritual leader of that area, and he would be the one to either condemn them, or exorcise them, or whatever,
 
 [01:36:07] Caller 5 (Joy):  
 Or exorcise them. One quick further question: If a person isn't ethical, and they're out there, I mean, because I've known people who've had them, they didn't even expect it.
@@ -2016,7 +2016,7 @@ I'm going to be washing it.
 Oh.
 
 [01:57:32] Caller 11:  
-Don't worry about it. Let's go brighter on that. I tell you what. You know, I actually I used to live near Vegas, and actually I used to live there. Oh my God. I was born there and lived there more- most the part of my life, and was raised with the. They taught me when I was younger that bombs used to explode in Nevada and the things that were really going on in Area 51. And I was raised with that. And my, actually my stepfather used to help build Nellis Air Force Base, and I was there when the marshmallow factory and everything blew up. I experienced all of that.
+Don't worry about it. Let's go brighter on that. I tell you what. You know, I actually I used to live near Vegas, and actually I used to live there. Oh my God. I was born there and lived there more- most of the part of my life, and was raised with the. They taught me when I was younger that bombs used to explode in Nevada and the things that were really going on in Area 51. And I was raised with that. And my, actually my stepfather used to help build Nellis Air Force Base, and I was there when the marshmallow factory and everything blew up. I experienced all of that.
 
 [01:58:06] Art Bell:  
 Boy, the next thing you're going to tell me is your silver unguided missile is cruising the streets of Pahrump every day.
@@ -2208,7 +2208,7 @@ Well-
 How could you not? In thousands of responses, have one negative one.
 
 [02:07:36] Albert Taylor:  
-How could you? Nothing permanently negative. To me, if you have a bad experience and then you come back and oh, oh, well, that was I didn't like that. To me, that's not a bad thing. It's not something that is to be that you should run from. It's just you didn't have a pleasant experience that particular time, but you weren't harmed in any way. It was nothing permanent. I think you're asking me about something that would harm you after the experience that you would have to deal with in your life. Is that what you're asking?
+How could you? Nothing permanently negative. To me, if you have a bad experience and then you come back and oh, oh, well, that was I didn't like that. To me, that's not a bad thing. It's not something that is to be that you should run from. It's just you didn't have a pleasant experience at that particular time, but you weren't harmed in any way. It was nothing permanent. I think you're asking me about something that would harm you after the experience that you would have to deal with in your life. Is that what you're asking?
 
 [02:08:04] Art Bell:  
 No, negative could be- Well, now let's see what could be negative. All right, so fine, you go on your little-
@@ -2477,7 +2477,7 @@ Right, and it's all on my website also.
 Mm mm mm. All right, excellent. First-time caller line, you're on the air with Doctor Albert Taylor. Good morning.
 
 [02:23:11] Caller 17:  
-Hello. Hello. I have like three quick things here. The first question I have is: When you are in this projection, can you project to a different time, as opposed like the future or the past, or are you always in the present?
+Hello. Hello. I have like three quick things here. The first question I have is: When you are in this projection, can you project to a different time, as opposed to like the future or the past, or are you always in the present?
 
 [02:23:28] Albert Taylor:  
 I have done that, but I don't do that anymore. But yes, it is possible, and I have done that.
