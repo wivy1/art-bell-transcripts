@@ -38,7 +38,7 @@ A rock fall that kicks something up 9,000 feet?
 Yep, that's what I thought too. They've been having some of the earthquakes there. You just begin to wonder.
 
 [00:30:30] Art Bell:  
-A rock fall? Mmm. Tectonic rock fall? I don't think that I buy it. Nope. I suppose if it was a like a landslide, a gigantic landslide, then that's
+A rock fall? Mmm. Tectonic rock fall? I don't think that I'd buy it. Nope. I suppose if it was a like a landslide, a gigantic landslide, then that's
 
 [00:30:43] Caller 1 (Rick):  
 What they're saying.
@@ -329,7 +329,7 @@ Yeah, it was traffic was ruined. So the main thing that came about that was that
 I know, but it got ruined and then it came back all by itself. Remarkable. I'm Art Bell. This is Coast to Coast AM
 
 [00:44:58] Art Bell:  
-Good morning, everybody, and welcome to another week of Coast to Coast AM. And again, we are welcoming a new affiliate-a pretty cool one too-WHP AM in Harrisburg, Pennsylvania, serving that whole area of Pennsylvania. This is a very strange show. You'll find that out soon enough. Listen, there is a photograph on my website right now, which is unlike any photograph I have ever seen in my whole life. The reactions, I can't describe it to you because, frankly, this thing can't be described. Someone here writes, "Hey, Art, my interpretation is it's a melted Texan." By the way, we're trying to help the Texans out, and if it's possible with mind power, millions of minds working on the same thing, we're trying to create rain in Texas, specifically Dallas, North Texas, and all. It is the Great Rain Experiment Part Two. So I'm asking all of my audience to take just one moment out, kind of picture Texas in your mind, go into as much of a meditative state as you're able to, and try to picture rain, moisture, the gathering of clouds above Texas, and let's see what we can do. It worked in Florida, maybe it'll work in Texas. Anyway, there's a big old high over the area, so let's try. Let's give it a try over the next 24 hours. All of you collectively, when you get an extra moment, consider rain and clouds over Texas. Okay. Again, another reaction to the picture up on the website. I mean, I got this thing like five minutes before airtime, and I shipped it to Keith, who got it up there right away. Keith Rowland, my esteemed webmaster. Here's another reaction, Art. Oh my lord! I just left your website. By God, is this photo real? Of course, I have no idea. It's bizarre, but it sure looks real. I recommend everybody go check it out. Somebody else asking, Art, a few questions. He says, regarding the picture I just saw it. Whoa! Can you tell us any more about the origins of the picture? Well, the guy who sent it has an email address. You can email and ask him. A few questions we should ask. One, is it human? Two, is it the remnants of a human? Three, is something devouring a human? And frankly, I don't know. But if you want to get a look at that photograph, go to my website and take a look. See, it's `www.artbell.com`. `www.artbell.com`. It is bizarre, and I suppose it fits right in. All right, in a moment. Well, in a moment, I'll explain to you what's about to happen.
+Good morning, everybody, and welcome to another week of Coast to Coast AM. And again, we are welcoming a new affiliate-a pretty cool one too-WHP AM in Harrisburg, Pennsylvania, serving that whole area of Pennsylvania. This is a very strange show. You'll find that out soon enough. Listen, there is a photograph on my website right now, which is unlike any photograph I have ever seen in my whole life. The reactions, I can't describe it to you because, frankly, this thing can't be described. Someone here writes, "Hey, Art, my interpretation is it's a melted Texan." By the way, we're trying to help the Texans out, and if it's possible with mind power, millions of minds working on the same thing, we're trying to create rain in Texas, specifically Dallas, North Texas, and all. It is the Great Rain Experiment Part Two. So I'm asking all of my audience to take just one moment out, kind of picture Texas in your mind, go into as much of a meditative state as you're able to, and try to picture rain, moisture, the gathering of clouds above Texas, and let's see what we can do. It worked in Florida, maybe it'll work in Texas. Anyway, there's a big old high over the area, so let's try it. Let's give it a try over the next 24 hours. All of you collectively, when you get an extra moment, consider rain and clouds over Texas. Okay. Again, another reaction to the picture up on the website. I mean, I got this thing like five minutes before airtime, and I shipped it to Keith, who got it up there right away. Keith Rowland, my esteemed webmaster. Here's another reaction, Art. Oh my lord! I just left your website. By God, is this photo real? Of course, I have no idea. It's bizarre, but it sure looks real. I recommend everybody go check it out. Somebody else asking, Art, a few questions. He says, regarding the picture I just saw it. Whoa! Can you tell us any more about the origins of the picture? Well, the guy who sent it has an email address. You can email and ask him. A few questions we should ask. One, is it human? Two, is it the remnants of a human? Three, is something devouring a human? And frankly, I don't know. But if you want to get a look at that photograph, go to my website and take a look. See, it's `www.artbell.com`. `www.artbell.com`. It is bizarre, and I suppose it fits right in. All right, in a moment. Well, in a moment, I'll explain to you what's about to happen.
 
 [00:49:33] Art Bell:  
 All right, I'm going to tell you what I know about the man coming on right now, and this is all I know. We are going to be discovering this together. I got a call from my network office earlier in the day, and they said there is a man desperate to get hold of you, Art. He is from a lost tribe in Nigeria. He is in fact Nigerian, of course. His name, I think I can pronounce it, is Efiong Sam. Efiong is his first name, Sam his last name, S A M. He is in fact Nigerian, and I'll tell you what he told me. He told me he comes from a lost tribe in Nigeria, and I'm. We'll have to define what a lost tribe is. And Nigeria, as you know, is locked in a terrible, destructive civil war right now. But as Efiong Sam says, that God is now on Earth. God is on Earth, and God is a member of this tribe. He also told me that the Israelis sent a delegation to Africa, to his tribe, to Nigeria, and that's all I knew. And I thought, this is interesting, so I said, "Stop! I want to hear the rest of it on the air." I don't like pre-interviewing past a certain point. You know, I want to hear a little bit of what somebody has to say, but past that point, I want to discover things as you do. So, that's all I know. Here he is, Efiong Sam. Welcome to the program.
@@ -353,7 +353,7 @@ Yeah, I'm from the lost tribe. You know, the Israelites when they arrive Canaan.
 Yes.
 
 [00:51:44] Efiong Sam:  
-I'm going to speak so that your listeners can hear me very well because of my dialect. When my ancestors left Egypt and through the journey in the wilderness, they finally arrived Canaan, and there, some tribes were eventually lost through history, and this has been known to us in Nigeria that we are the lost one of the. In fact, in the area I'm trying to describe to you, the Calabar. I don't know if you are familiar very well with
+I'm going to speak slowly so that your listeners can hear me very well because of my dialect. When my ancestors left Egypt and through the journey in the wilderness, they finally arrived in Canaan, and there, some tribes were eventually lost through history, and this has been known to us in Nigeria that we are the lost one of the. In fact, in the area I'm trying to describe to you, the Calabar. I don't know if you are familiar very well with
 
 [00:52:30] Art Bell:  
 No, I am not. The Calabar is that correct? Calabar.
@@ -362,7 +362,7 @@ No, I am not. The Calabar is that correct? Calabar.
 Calabar is a city right by the coast in eastern Nigeria.
 
 [00:52:40] Art Bell:  
-Okay, well, I'm going to try and bring myself up a map here so I can take a look, and maybe I let's see where is my world map. Anyway, so you have been in this tribe for all your life.
+Okay, well, I'm going to try and bring myself up a map here so I can take a look, and maybe I can. Let's see where is my world map. Anyway, so you have been in this tribe for all your life.
 
 [00:52:56] Efiong Sam:  
 Yeah, I've been with them. Yeah, with them all my life, and we've been here in eastern Nigeria for a very long period of time, from 900 BC when we left Canaan.
@@ -587,7 +587,7 @@ Oh, not even before our great grandparents. You know, I'm just I'm about 50 year
 Yes, sir.
 
 [01:02:52] Efiong Sam:  
-Okay. Other people who were my great grandparents, my father, the rest who were before us, knew the same. So he been passed from generation to generation till he actually manifests, you know, in person. So we just worship and believe he is the one.
+Okay. Other people who were my great-great-grandparents, my father, the rest who were before us, knew the same. So he been passed from generation to generation till he actually manifests, you know, in person. So we just worship and believe he is the one.
 
 [01:03:12] Art Bell:  
 Uh huh. And he says he is the one.
@@ -623,7 +623,7 @@ That and trying to fulfill the prophecy at the end time, many many lost tribes w
 All right. On that note, hold it right there. We're coming to the bottom of the hour break. My guest is Efiong Sam. He's Nigerian. I'm Art Bell. This is Coast to Coast AM.
 
 [01:07:06] Art Bell:  
-Ooh, people get so angry. You should read some of the facts I have here. Present them with something that challenges whether it's baloney or not what they believe, and I'm telling you, they go totally, absolutely crackers bananas. That's it.
+Ooh, people get so angry. You should read some of the facts that I have here. Present them with something that challenges whether it's baloney or not what they believe, and I'm telling you, they go totally, absolutely crackers bananas. That's it.
 
 [01:07:56] Art Bell:  
 We are talking now about two tribes, lost tribes. I believe we're talking about lost tribes of Israel, the Canaanites and the Edomites. I believe my guest is Nigerian Efiong Sam, and he says, God is here on Earth and now alive, and he is in one of these tribes. Is he in the Calabarians or the Edomites?
@@ -713,7 +713,7 @@ Just and what I'm telling, selling is this. God is on earth.
 Oh, I understand that. No, I meant, are you selling anything? Books?
 
 [01:13:37] Efiong Sam:  
-Oh no, I'm not. I have a lot of things that publications that I can you know send to, who's anybody interested? Because what I'm telling you, we have everything outlined. We have books that we published about his second coming of, yeah, we have books here about his second coming, the tribe he had, you know, he was foretold, prophesied that he will manifest at this end time. Then there are other documents about have you about the lost tribes? And yeah, I have few things that I can that might help enlighten whoever is interested.
+Oh no, I'm not. I have a lot of things that publications that I can you know send to, who's anybody interested? Because what I'm telling you, we have everything outlined. We have books that we published about his second coming of, yeah, we have books here about his second coming, the tribe he had, you know, he was foretold, prophesied that he will manifest at this end time. Then there are other documents about have you about the lost tribes? And yeah, I have a few things that I can that might help enlighten whoever is interested.
 
 [01:14:22] Art Bell:  
 Ah, this is a very hard interview for me, Efiong, because I have no way of knowing except by your faith and your word, what you say is true. Ah, you say that the events will begin in a very short time, very few months. You say now.
@@ -905,7 +905,7 @@ Yeah. So the same thing is at this time, you know. So, but will that stop what i
 How long are you going to be in the United States?
 
 [01:23:11] Efiong Sam:  
-Oh, I'll probably here till December, sometime early next year, I will be going back. You know, I talked to I talked with you know Richard.
+Oh, I'll probably here till December or sometime early next year, I will be going back. You know, I talked to I talked with you know Richard.
 
 [01:23:21] Art Bell:  
 Yes,
@@ -929,7 +929,7 @@ No, not so much from the U.S.
 Well, all I can say to you is that I have listened to what you said, and I don't know that I can believe, and I don't know that I don't believe. I just I'm not. I don't know what to think. Efiong. I'm. I'm being honest with you right now. I don't. I don't know what to think.
 
 [01:24:40] Efiong Sam:  
-The reason I want you to, you know, you can find out, you know, is yourself. You mentioned that you're going to South Africa in October or something.
+The reason I want you to, you know, you can find out, you know, this for yourself. You mentioned that you're going to South Africa in October or something.
 
 [01:24:50] Art Bell:  
 I am yes.
