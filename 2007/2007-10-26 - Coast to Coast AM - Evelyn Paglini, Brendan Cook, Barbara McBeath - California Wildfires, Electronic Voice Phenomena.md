@@ -728,7 +728,7 @@ All right, and for the doubters out there, I would like to say that over the yea
 Yep. Yeah.
 
 [00:53:11] Art Bell:  
-So people who are doubters find out very quickly that this is real. Now, other people will say, "Isn't it possible that it would be a radio station somehow getting picked up in the circuitry or whatever, and that's what you're hearing?" And what traditionally has been your response to that?
+So people who are doubters find out very quickly that this is real. Now, other people will say, "Isn't it possible that it would be a radio station somehow getting picked up in the circuitry or whatever, and that that's what you're hearing?" And what traditionally has been your response to that?
 
 [00:53:30] Brendan Cook:  
 There, you know, originally I was a skeptic. I didn't believe this. I thought there's just no way. There's no way you're going to go to a cemetery at one o'clock in the morning, basically start talking to yourself, and expect to hear anything. And until I got that first voice, I was like, you know, there's just no way. But when I heard the first voice, I was. I mean, it's almost life changing because all of a sudden you're like, well, there is something. There's, you know, whether it's a ghost or whatever, there's something there, and you know. Then again, being very rational about it, I was trying to figure out, well, what could it be? Could it be radio transmission? Could it be, you know, we've heard baby monitors because we pick up kids' voices. They could be baby monitor. The problem with that is when you start getting the contemporary information, you start getting voices that respond to you or what's going on at the time. You know, the odds of that being a skip transmission or anything like that-it's just I don't buy it.
@@ -914,7 +914,7 @@ Yeah, this was one of them.
 Yeah, yeah, and there's others that are just so. I mean, they're almost buried in the static. And that's something else we should have mentioned at the beginning. Is you know what we're playing tonight are you know what they call a class A EVP. These are you know you can hear them. You know there's something there.
 
 [01:03:50] Art Bell:  
-Top of the line. It should be mentioned. You guys spent hours and hours and hours going over recordings to come up with these very short little things, right?
+Top of the line. It should be mentioned. You guys spend hours and hours and hours going over recordings to come up with these very short little things, right?
 
 [01:04:00] Brendan Cook:  
 Oh yes, definitely. And there's certainly things that we couldn't play, you know, because either somebody is talking during the time that the EVP comes in, so it's just too hard to decipher.
