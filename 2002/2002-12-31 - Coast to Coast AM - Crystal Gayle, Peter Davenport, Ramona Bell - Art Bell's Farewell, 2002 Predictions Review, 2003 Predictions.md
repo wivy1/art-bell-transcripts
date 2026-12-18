@@ -752,7 +752,7 @@ Yeah, do you hear that? She's not a jealous type. They signed a bunch of the che
 Well, sorry about Deion Sanders, but they can do without him.
 
 [01:21:15] Art Bell:  
-Well, now you can say all that a minute. You're going on the air after 12 o'clock. All right, we'll take a picture too. They've got a shot Super Bowl too. It's going to be hell of a playoff year, I'll tell you what. West of the Rockies, you are on the air. Hi. Hi. Hi.
+Well, now you can say all that in a minute. You're going on the air after 12 o'clock. All right, we'll take a picture too. They've got a shot Super Bowl too. It's going to be hell of a playoff year, I'll tell you what. West of the Rockies, you are on the air. Hi. Hi. Hi.
 
 [01:21:34] Caller 12:  
 Art?
@@ -1375,7 +1375,7 @@ Which is no small duty.
 That's right. It's no small thing. All right.
 
 [02:12:02] Caller 23 (Scott):  
-And the question is actually probably more towards your wife. I heard her say earlier that she did traffic reports up there. You have traffic in Pahrump?
+And the question is actually probably more towards your wife. I heard her say earlier that she did traffic reports up there. Do you have traffic in Pahrump?
 
 [02:12:13] Art Bell:  
 No, no, no, no, sir. Traffic in radio speak means scheduling of advertising and that sort of thing.
@@ -1555,13 +1555,13 @@ I'd like to say thanks for the years.
 You bet.
 
 [02:17:09] Caller 26 (Karen):  
-And gonna miss the intelligence and the wit.
+And I'm gonna miss the intelligence and the wit.
 
 [02:17:12] Art Bell:  
 Thank you.
 
 [02:17:12] Caller 26 (Karen):  
-Especially the humor, like I'm losing Johnny Carson again. Prediction for the next year.
+Especially the humor. Feel like I'm losing Johnny Carson again. Prediction for the next year.
 
 [02:17:20] Art Bell:  
 Yes.
@@ -1678,7 +1678,7 @@ Really?
 Yes.
 
 [02:21:44] Art Bell:  
-Well, you're going to provide me with some email. Actually, if I write a book, and I'm not ruling out the possibility, I will write on the subject of time travel.
+Well, you're going to have to provide me with some email. Actually, if I write a book, and I'm not ruling out the possibility, I will write on the subject of time travel.
 
 [02:21:56] Caller 29 (Roxanne):  
 Oh, that would be great.
