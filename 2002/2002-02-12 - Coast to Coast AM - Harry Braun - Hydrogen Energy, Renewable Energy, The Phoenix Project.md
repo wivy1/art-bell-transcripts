@@ -72,7 +72,7 @@ I am in Wisconsin.
 Okay, that's a good start. What's up?
 
 [00:14:28] Caller 2:  
-Well, I just had a story. Just heard.
+Well, I just had a story. Is this Art?
 
 [00:14:31] Art Bell:  
 Yes.
@@ -273,7 +273,7 @@ Why?
 I'm calling from Indiana.
 
 [00:25:49] Art Bell:  
-Yeah, I understand. Well, you can't originally be from Indiana, not without accent.
+Yeah, I understand. Well, you can't originally be from Indiana, not with that accent.
 
 [00:25:54] Caller 5:  
 Oh yes, I've lived here all my life.
@@ -315,7 +315,7 @@ Right.
 And I stopped, and it hit me, and it just-it was from the inside out. I just turned like to an iceberg, and it-it moved through me, and when it left me, you just there was the hair stood up all over my body. It was something else.
 
 [00:27:30] Art Bell:  
-Oh, better you than me. I very much appreciated the story, sir. I don't know. Entities moving through you. I don't know for sure that represents exactly what we just heard. It could be he walked into a room and there were entities there, and he could have hit a cold room. That you know, there are cold rooms, but I'm not sure how you would really know an entity had moved through you unless you had some visualization of it. Otherwise, how can you be sure of the effect? It could have been an effect on you that did not involve something moving through you. The idea of an entity moving through me gives me the GBS. East of the Rockies, you're on the air. Hello. Hello. Yeah. Hello. Hi. Turn your radio off, please.
+Oh, better you than me. I very much appreciate the story, sir. I don't know. Entities moving through you. I don't know for sure that represents exactly what we just heard. It could be he walked into a room and there were entities there, and he could have hit a cold room. That you know, there are cold rooms, but I'm not sure how you would really know an entity had moved through you unless you had some visualization of it. Otherwise, how can you be sure of the effect? It could have been an effect on you that did not involve something moving through you. The idea of an entity moving through me gives me the GBS. East of the Rockies, you're on the air. Hello. Hello. Yeah. Hello. Hi. Turn your radio off, please.
 
 [00:28:20] Caller 6 (Chris):  
 Okay. Hang on a minute.
@@ -1612,7 +1612,7 @@ Like it is in Germany, that's right.
 And then if hydrogen's $2 a gallon, everybody will go, gee, that's cheap stuff. I'm going to get my hydrogen.
 
 [01:41:03] Art Bell:  
-And okay, okay. What about this? Let's think for a second about what would happen if it went to say $5 a gallon for- When we had a gas shortage and when prices went way up here recently, we slipped into a recession, and prices haven't really gone up at all compared to what you're talking about, right?
+And okay, okay. What about this? Let's think for a second about what would happen if it went to say $5 a gallon for some period of time. When we had a gas shortage and when prices went way up here recently, we slipped into a recession, and prices haven't really gone up at all compared to what you're talking about, right?
 
 [01:41:30] Harry Braun:  
 Well, they were as high as gasoline was $2.30 a gallon in some parts of the country.
@@ -1866,7 +1866,7 @@ Sure, sure, sure.
 Or the military costs, and if we have a fair accounting system, and only the Congress can give that to us.
 
 [01:58:52] Art Bell:  
-All right, all right. I want to turn you over to the audience now, West of the Rockies. Hello there. Turn the radio off, please. You're on the air with Harry Braun. Hello.
+All right, all right. I want to turn you over to the audience now, West of the Rockies. Hello there. Turn your radio off, please. You're on the air with Harry Braun. Hello.
 
 [01:59:03] Caller 10 (James):  
 Hello. Yes, sir. I didn't know which line I was on.
