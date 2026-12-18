@@ -879,7 +879,7 @@ And it just cracked me up the way he does this and the way he says that.
 [01:17:10] Art Bell:  
 All right. Well, here it comes, folks.
 
-[01:17:12] Unknown Speaker 4 (recording):  
+[01:17:12] Staff member (recording):  
 This was the other. This was the main guy, Dr. Edward Woodruff. Wife,
 
 [01:17:19] Unknown Speaker 5 (recording):  
@@ -888,7 +888,7 @@ Very feisty. Very feisty. Very feisty.
 [01:17:28] Art Bell:  
 Okay, so there's no question. I heard that very clearly, very feisty. No question about it. We'll do this one more time for those who are listening, and I know that people are listening very carefully. So we're going to do this again. And the pre-dialog was, this was yeah, this was the main guy, Dr. Edward Woodruff, and his wife, and that's where the human voices stop in this case, and the voice that you're going to hear is going to say, very feisty. Listen.
 
-[01:18:00] Unknown Speaker 4 (recording):  
+[01:18:00] Staff member (recording):  
 This was, yeah, this was the main guy, Dr. Edward Woodruff. Wife.
 
 [01:18:08] Unknown Speaker 5 (recording):  
