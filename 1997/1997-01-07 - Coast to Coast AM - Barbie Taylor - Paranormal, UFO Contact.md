@@ -331,7 +331,7 @@ I never saw the movie.
 [00:40:21] Art Bell:  
 Oh, you never saw something about it. Really, all right. Well, I will tell you a little more about it after the break, and we'll discuss it. Stay right there. Dr. Barbie Taylor is my guest, and she is in Las Vegas. She'll be back right after the news, as will I.
 
-[00:40:44] Unknown Speaker 2:  
+[00:40:44] Unknown Speaker 1:  
 This is CBC. Here again, Art Bell.
 
 [00:40:49] Art Bell:  
@@ -694,7 +694,7 @@ Sure.
 [00:59:07] Art Bell:  
 Good. Because I'm feeling this is going to be interesting. I wonder if he was in another dimension. We'll be right back.
 
-[00:59:18] Unknown Speaker 1 (recording):  
+[00:59:18] CBC network ID (recording):  
 This is the CBC Radio Network.
 
 [00:59:33] Art Bell:  
@@ -907,7 +907,7 @@ Well, see, I believe it can be all of the above. I don't think that those things
 [01:22:10] Art Bell:  
 Well, I have a feeling you're right, and I don't know. Stand by, Doctor. We'll be back to you. Which of the above is true? But one of them is, because clearly, very clearly, something really is going on. We'll be right back.
 
-[01:22:37] Unknown Speaker 2 (recording):  
+[01:22:37] Unknown Speaker 1 (recording):  
 Here again, Art Bell.
 
 [01:22:38] Art Bell:  
@@ -1408,7 +1408,7 @@ Yes, Taylor. That is correct.
 [02:03:33] Art Bell:  
 I was afraid for a second I might have had her confused with Albert Taylor, but I don't. They share the same last name, Dr. Barbie Taylor. All right, we're going to go into open lines for the next couple of hours. Anything you would like to talk about is fair game. I have this funny feeling that a lot of you are very interested in this OBE business. We've been in and out of that on the show now for quite some time. It is absolutely fascinating. The ability to leave your body and to go where, into what realm, for what reason. I'm not sure. I'm not convinced it is a good thing. And by the way, with regard to remote viewing, I'm not even convinced that's a good thing. Does that surprise me?
 
-[02:04:26] Unknown Speaker 2 (recording):  
+[02:04:26] Unknown Speaker 1 (recording):  
 This is CBC.
 
 [02:04:37] Art Bell:  
@@ -1441,7 +1441,7 @@ Yeah.
 [02:05:24] Caller 15 (PJ):  
 Go to workout club and I'm pedaling a stationary bike. Now. And ...
 
-[02:05:30] Unknown Speaker 2 (recording):  
+[02:05:30] Unknown Speaker 1 (recording):  
 Call the wild card line, area 702-727-1295.
 
 [02:05:36] Caller 15 (PJ):  
@@ -1516,7 +1516,7 @@ Hello, Art.
 [02:08:08] Art Bell:  
 Hello.
 
-[02:08:09] Unknown Speaker 2 (recording):  
+[02:08:09] Unknown Speaker 1 (recording):  
 Call toll free 1-800-618-8255.
 
 [02:08:14] Caller 16:  
@@ -2251,7 +2251,7 @@ Yes, it is.
 [02:35:51] Caller 30 (Chuck):  
 Hey, Art.
 
-[02:35:54] Unknown Speaker 2 (recording):  
+[02:35:54] Unknown Speaker 1 (recording):  
 First time callers, call area 702-727-1222.
 
 [02:35:59] Art Bell:  
@@ -2869,7 +2869,7 @@ Maybe.
 [03:01:16] Art Bell:  
 We'll be right back.
 
-[03:01:28] Unknown Speaker 2 (recording):  
+[03:01:28] CBC network ID (recording):  
 This is the CBC Radio Network.
 
 [03:01:31] Art Bell:  
