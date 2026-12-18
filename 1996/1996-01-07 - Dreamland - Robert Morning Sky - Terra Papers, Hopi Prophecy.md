@@ -58,7 +58,7 @@ No, none. And there wasn't really. There was a little pool of blood inside the b
 [00:07:05] Linda Moulton Howe:  
 All right. And was that animal? Did it have any temperature left in its skin?
 
-[00:07:10] Unknown Speaker 1:  
+[00:07:10] Tim Howard:  
 Right. It was still fairly warm, and we were kind of trying to determine when it died, you know. So we checked around there, and rigor mortis or nothing hadn't set in. The the animal was still a little warm, and joints all moved and everything. The cow was bloated up, though, and stunk.
 
 [00:07:30] Linda Moulton Howe:  
@@ -324,7 +324,7 @@ I wonder how Zecharia Sitchin would pronounce it.
 [00:36:35] Art Bell:  
 All right, listen, Robert. We're at the top of the hour, so you can take a rest and think about that one, and we'll be right back to you. Robert Morning Sky is my guest, and he is a Native American of the Hopi Indian Nation. He speaks, though, for himself and very well indeed. There is much more to come on Dreamland. I'm Art Bell. We'll be right back.
 
-[00:38:50] Unknown Speaker 2:  
+[00:38:50] Unknown Speaker 1:  
 Robert Morning
 
 [00:39:12] Ross Mitchell (recording):  
