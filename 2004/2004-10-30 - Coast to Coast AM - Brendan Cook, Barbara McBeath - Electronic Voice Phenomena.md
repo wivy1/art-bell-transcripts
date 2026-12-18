@@ -129,7 +129,7 @@ Yeah.
 They took her license away. She had, you know, a watch with a second hand that was her nurse's watch. It stopped exactly the same time that they took her license away, at 8:23, and she died two years ago at 8:23, 25 years apart.
 
 [00:17:51] Art Bell:  
-Well, 8:23 was a bad time for that lady. No question about it. In fact, I suppose every hour is the minute hand swept around. Well, wild card line, you're on the air. Hello.
+Well, 8:23 was a bad time for that lady. No question about it. In fact, I suppose every hour as the minute hand swept around. Well, wild card line, you're on the air. Hello.
 
 [00:18:07] Caller 4:  
 Hi. I have a solution to the problem of time zones. Sorry, not time zones. The changing back and forth, the daylight saving.
@@ -470,7 +470,7 @@ Yeah, it really is. I mean, I even keep my time on the same time. Like me and my
 Liars. Maybe state by state, we should begin switching, whether they like it or not. That's how we do it. See, at the grassroots level, we get our state legislatures say, Washington, take your time, and you know, whatever. In other words, Nevada. We could join Arizona very quickly. We're, you know, neighbors. Why not?
 
 [00:36:06] Caller 11 (Steve):  
-Yeah, especially in the southern states, because I mean, you know, when it stays light so doggone long, it makes it hotter in the evening time, and it doesn't save energy because it makes people have to run air conditioning longer because it doesn't. The sun doesn't set as early when people come home from work, so it makes it use up more electricity.
+Yeah, especially in the southern state, because I mean, you know, when it stays light so doggone long, it makes it hotter in the evening time, and it doesn't save energy because it makes people have to run air conditioning longer because it doesn't. The sun doesn't set as early when people come home from work, so it makes it use up more electricity.
 
 [00:36:23] Art Bell:  
 Well said, sir. Thank you very much. So, in the name of energy and conservation and the oil we're running out of, for God's sake, stop this foolishness. Even if we had all the oil in the world, I'd be saying that. This is insanity, and there's not one person out there who can give me one logical, good reason why we should continue to do this. It's stupid. First time caller line. You're on the air. Hello.
@@ -1085,7 +1085,7 @@ That's right. Well, we hope to collect the best anyway.
 All right. So let us proceed with what we have for what last two or three months.
 
 [01:09:16] Brendan Cook:  
-All right. Well, now this clip this was recorded in the Gold Hill Hotel in Virginia City. And what you're going to hear is, first of all, let me explain. We had done a complete overnight investigation with the five members of the GIS. We had taken, I believe it was the Brewery Lodge, which was an offshoot of this hotel, which was almost just a separate house. And we had the run of the entire thing. We were able to lock the entire house down, go inside the house, and do our investigation overnight. And I believe it consists of three different bedrooms. Each couple got a bedroom, and Barry got his own bedroom. And we each set up our video cameras in our rooms and all that.
+All right. Well, now this clip this was recorded in the Gold Hill Hotel in Virginia City. And what you're going to hear is, first of all, let me explain. We had done a complete overnight investigation with the five members of the GIS. We had taken, I believe it was the Brewery Lodge, which was an offshoot of this hotel, which was almost just a separate house. And we had the run of the entire thing. We were able to lock the entire house down, go inside the house, and do our investigation overnight. And I believe it consisted of three different bedrooms. Each couple got a bedroom, and Barry got his own bedroom. And we each set up our video cameras in our rooms and all that.
 
 [01:10:01] Art Bell:  
 Well, I've been to Virginia City, you two. It's a pretty creepy old place, anyway. In a lot of ways, isn't it?
@@ -2227,7 +2227,7 @@ Really?
 That's very surprising to me. Although, perhaps you all don't. You. You're not exorcists, right?
 
 [02:26:53] Barbara McBeath:  
-Right, and we don't have all the answers. We're still, you know, there's things that change my theories on things, you know. I mean, we people expect us to have answers, and we were very leery about people that have answers, you know, because I could make up anything that would sound good and reasonable and say that this is a fact, and I can't present myself that way.
+Right, and we don't have all the answers. We're still, you know, there's things that change my theories on things, you know. I mean, we people expect us to have answers, and we're very leery about people that have answers, you know, because I could make up anything that would sound good and reasonable and say that this is a fact, and I can't present myself that way.
 
 [02:27:20] Art Bell:  
 Nor should you.
