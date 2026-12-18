@@ -74,13 +74,13 @@ Something like *Pet Sematary*. Yeah.
 Ah, no, I was talking about the movie.
 
 [00:19:12] Art Bell:  
-Oh, oh, well, yeah, exactly. Like *Pet Sematary*, sir, you're correct. That's just what it's like. And I mean, that's something Mel has to take into consideration before his final breath is drawn. Whether he must modify that or not. Be a long climb up out of Mel's hole. Would it? Maybe the impossible climb, but the dog made it, after all. We'll be right back.
+Oh, oh, well, yeah, exactly. Like *Pet Sematary*, sir, you're correct. That's just what it's like. And I mean, that's something Mel has to take into consideration before his final breath is drawn. Whether he must modify that or not. Be a long climb up out of Mel's hole. Wouldn't it? Maybe the impossible climb, but the dog made it, after all. We'll be right back.
 
 [00:22:21] Art Bell:  
 Just running with the night-that's what we do here. Chasing shadows. Good morning, everybody. It's great to be here. We've got open lines coming up next segment. Then, following that, at the top of the hour, a very interesting gentleman. Very hard interview to get. Robert Bruce, who's pretty much a recluse, all the way down in Australia. It's a 16-hour difference from here. He'd be talking to us about all sorts of things: OBEs, Kundalini, clairvoyance, healing, psychic attacks, all kinds of interesting things coming up at the top of the hour. But open lines straight ahead. Stay right there.
 
 [00:23:17] Art Bell:  
-All right, that story I told you about the pop bottle-I'm checking right now, but probably yeah. Here it is: frozen bottle falls from sky. Yeah, it's good. It's got the email there, and it's got the picture of the pop bottle. Huh? Frozen? Can tell it's frozen, and you can see the broken tree branches. Remember that movie about the Coke bottle that fell out of the sky? What the hell's the name of that? Something of the gods. Anyway, looks like that. Maybe it's an alien pop bottle. Ah, let's see. What a way to begin. East of the Rockies, you're on the air. Hello.
+All right, that story I told you about the pop bottle-I'm checking right now, but probably yeah. Here it is: frozen bottle falls from sky. Yeah, it's good. It's got the email there, and it's got the picture of the pop bottle. Huh? Frozen? You can tell it's frozen, and you can see the broken tree branches. Remember that movie about the Coke bottle that fell out of the sky? What the hell's the name of that? Something of the gods. Anyway, looks like that. Maybe it's an alien pop bottle. Ah, let's see. What a way to begin. East of the Rockies, you're on the air. Hello.
 
 [00:24:22] Caller 2 (Tawasi):  
 Hello, Art Bell.
@@ -371,7 +371,7 @@ Good morning, Art.
 Hi.
 
 [00:35:59] Caller 7:  
-First, I want to ask you about *The Mothman Prophecies*. If you've seen that movie,
+First, I want to ask you about *The Mothman Prophecies*. Have you seen that movie?
 
 [00:36:03] Art Bell:  
 No, I have not yet seen it. I interviewed the man who wrote *The Mothman Prophecies*.
@@ -1223,7 +1223,7 @@ Yes. Yes, where he was, and he had some success. And they had a young girl, ther
 Yes, I was honoured to be able to interview Robert Monroe before he passed, and boy, he was doing some very important work, wasn't he?
 
 [02:03:41] Robert Bruce:  
-Yes, he was. He contributed enormously to the our knowledge on these things, which say that sort of proof to other scientists, they want to do it themselves. So you have to continually prove these things, and they do need to be more experiments on this. But in my way of thinking, the biggest problem a person has trying to validate real-time out-of-body experience is that as soon as you pass your projected double through a solid object, you open yourself up to reality fluctuations. What is passing through a wall, for example? Have you ever seen Ghost, the movie Ghost, where Patrick Swayze moves through that person in the hospital?
+Yes, he was. He contributed enormously to the our knowledge on these things, which say that sort of proof to other scientists, they want to do it themselves. So you have to continually prove these things, and there do need to be more experiments on this. But in my way of thinking, the biggest problem a person has trying to validate real-time out-of-body experience is that as soon as you pass your projected double through a solid object, you open yourself up to reality fluctuations. What is passing through a wall, for example? Have you ever seen Ghost, the movie Ghost, where Patrick Swayze moves through that person in the hospital?
 
 [02:04:20] Art Bell:  
 I think I have. Yes, I did see that.
