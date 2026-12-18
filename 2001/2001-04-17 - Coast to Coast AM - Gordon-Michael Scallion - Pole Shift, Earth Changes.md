@@ -1136,7 +1136,7 @@ All right. All right. Stay right there. Gordon-Michael Scallion is my guest. I'm
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:06:42] Art Bell:  
-We're getting a show in the heavens tonight. Some of the heavens. This from Larry, a retired chief petty officer, not a cook. He says, "Just getting home from work, could not miss the show in the sky. It was just fantastic. Blue to pink light, and the lights were coming in waves across the sky. I live 60 miles south of Yellowstone Park and have a great view of the Tetons from my location, to give you an idea of where I live." So it's putting on a show for us tonight. Fairly synchronistic, wouldn't you say? Once again, here is Gordon-Michael Scallion, and Gordon, your book is available pretty much, I guess, worldwide, right?
+We're getting a show in the heavens tonight. Some of the heavens. This from Larry, a retired chief petty officer. Not a cook, he says. "Just getting home from work, could not miss the show in the sky. It was just fantastic. Blue to pink light, and the lights were coming in waves across the sky. I live 60 miles south of Yellowstone Park and have a great view of the Tetons from my location, to give you an idea of where I live." So it's putting on a show for us tonight. Fairly synchronistic, wouldn't you say? Once again, here is Gordon-Michael Scallion, and Gordon, your book is available pretty much, I guess, worldwide, right?
 
 [02:07:30] Gordon-Michael Scallion:  
 It is. They can most- you know, all the major booksellers have it. And if you can't find it in stock, you can get it through `amazon.com` or through our website at `matrixinstitute.com`.
@@ -1151,7 +1151,7 @@ They're going to do well. I forecasted years ago that they were going to make it
 Yeah, they are.
 
 [02:08:09] Gordon-Michael Scallion:  
-And I recommend them people to get my book if they're online.
+And I recommend them- people to get my book if they're online.
 
 [02:08:12] Art Bell:  
 Well, they need to hang in there with what they're doing price-wise. It's a really good break for everybody. All right, and then you also have a newsletter, right? And I want you to plug that.
