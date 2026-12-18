@@ -1061,7 +1061,7 @@ Huh? Boy, you talking to me?
 [01:17:32] WTAZ station promo (recording):  
 This Monday is Coats for Kids Night as the Chiefs host Burlington. Join Talk 102, the Salvation Army, Children's Hospital of Illinois, and the Peoria Chiefs in supporting this outstanding program. Remember, bring a child's coat, new or used, to the game. Coats for Kids, proudly supported by Talk 102.
 
-[01:17:48] Unknown Speaker 5:  
+[01:17:48] WTAZ weather announcer:  
 Good evening, and here's the Talk 102 forecast for Central Illinois tonight. A 30 percent chance of showers and thunderstorms. We'll have an overnight low of 72 degrees. Tomorrow, a 40 percent chance of storms. The high on Monday is expected to be around 90, and on Tuesday, partly sunny, hot and humid with a high near 95 degrees. At 8:33, it is 80 degrees. Keep listening. More of Dreamland is coming up here on Talk 102.
 
 [01:18:24] WTAZ station ID (recording):  
@@ -1342,7 +1342,7 @@ Of course you would.
 [01:36:27] Caller 9 (Joanne):  
 I don't think in terms of white or black.
 
-[01:36:29] Unknown Speaker 6:  
+[01:36:29] Unknown Speaker 5:  
 Mm.
 
 [01:36:30] Caller 9 (Joanne):  
@@ -1354,7 +1354,7 @@ You're quite welcome.
 [01:36:43] Caller 9 (Joanne):  
 And I've heard about the reincarnation, and that's a big part of witchcraft, also.
 
-[01:36:52] Unknown Speaker 7:  
+[01:36:52] Unknown Speaker 6:  
 Uh-huh.
 
 [01:36:53] Caller 9 (Joanne):  
