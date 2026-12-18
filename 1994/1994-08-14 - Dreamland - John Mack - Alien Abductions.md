@@ -420,7 +420,7 @@ Okay.
 [00:44:08] Art Bell:  
 All right, Doctor Mack, stay right there. Professor, Harvard professor John Mack is my guest. Fascinating session. Still plenty of time to get in if you would like to. We've got another hour to go. You're listening to a Sunday evening Dreamland on the CBC Radio Network.
 
-[00:45:20] Ross Mitchell:  
+[00:45:20] Ross Mitchell (recording):  
 With your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:45:49] Art Bell:  
