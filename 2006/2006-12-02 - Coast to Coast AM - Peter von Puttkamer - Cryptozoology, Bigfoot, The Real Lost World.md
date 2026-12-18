@@ -1014,7 +1014,7 @@ And so the good news was and actually what makes this even more amazing is that 
 The scientists are going to just go crazy trying to figure out what what nutritional value can. That one just has me lost, and I'm sure everybody else too. Let's go to Wildcard Line, Houston. Ivan, you're on the air.
 
 [02:11:29] Caller 6 (Ivan):  
-Hi, I'm I'm 17 years old. I've been Ecuador for five years, and I want to ask Peter a question. Has he ever heard of a cave in Ecuador that leads to China?
+Hi, I'm I'm 17 years old. I've lived in Ecuador for five years, and I want to ask Peter a question. Has he ever heard of a cave in Ecuador that leads to China?
 
 [02:11:45] Art Bell:  
 Wow! A cave to China, huh? I I sort of doubt it. But Ivan, don't go away, Peter. I'd I'd say you probably haven't, right?
