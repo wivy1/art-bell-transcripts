@@ -4,7 +4,7 @@
 **Guest:** Karla Turner  
 **Topics:** Animal Mutilations, Alien Abductions  
 
-[00:00:15] Unknown Speaker 1 (recording):  
+[00:00:15] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
 [00:00:34] Art Bell:  
@@ -1178,7 +1178,7 @@ I would have to see more specifically what you're talking about before I would k
 
 In fact, one of the most extraordinary things I think I remember hearing, not in a case I investigated, but that someone else had, involving three women abducted in the New Mexico area, taken to what they all three recalled as an underground facility of some sort where both non-human and human personnel were employed, and one of them saying that she put on a certain type of outfit and went to a machine, I guess an equivalent of a computer console-type setup. Said she punched in her code and then began working.
 
-[01:23:27] Unknown Speaker 2:  
+[01:23:27] Unknown Speaker 1:  
 Mm-hmm.
 
 [01:23:29] Karla Turner:  
@@ -1282,7 +1282,7 @@ Hi, Jody.
 [01:27:27] Caller 9 (Jody):  
 Hi, Doctor. Why is it- The last caller hit on it a little. Why is it that it's only the people reporting about the hybrids that you seem to doubt? And also, I'd like to know who is it that you think the Bible is referring to when it speaks of demons and angels? Thank you.
 
-[01:27:44] Unknown Speaker 3:  
+[01:27:44] Unknown Speaker 2:  
 All right.
 
 [01:27:44] Karla Turner:  
