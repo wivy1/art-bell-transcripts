@@ -415,7 +415,7 @@ Okay, I'll be listening, Art. Thanks a lot.
 [00:27:50] Art Bell:  
 All right, you're welcome.
 
-[00:27:51] Ross Mitchell:  
+[00:27:51] Ross Mitchell (recording):  
 Call the wildcard lines, area 702-727-1295.
 
 [00:27:57] Art Bell:  
