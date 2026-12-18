@@ -2297,7 +2297,7 @@ Or oh it would just tear it all up. Uh-huh. So we ran the new ducting and had co
 Wow!
 
 [02:31:36] Caller 16 (Nancy):  
-I just close off the vent that comes down in my bedroom because I'm not in there. I'm not using it, and I keep the one open in the living room because the dogs refuse to come outside when it's that hot. I don't come trip me up in the garage, but you know they like to sleep in the afternoon. So
+I just close off the vent that comes down in my bedroom because I'm not in there. I'm not using it, and I keep the one open in the living room because the dogs refuse to come outside when it's that hot. They'll come trip me up in the garage, but you know they like to sleep in the afternoon. So
 
 [02:31:53] Art Bell:  
 Well, I'm going to look into it.
