@@ -1088,10 +1088,10 @@ Yeah, yeah. That'll all turn around, I would imagine.
 You think so?
 
 [01:09:32] Harold Ort:  
-I would imagine.
+I would imagine so.
 
 [01:09:33] Art Bell:  
-Think that'll match a deal?
+You think that'll make a deal?
 
 [01:09:35] Harold Ort:  
 Yeah, yeah. And my columnist Eric Force did. I think he did a fantastic job with that. And there's a lot more to hear out there too. I mean, certainly all of the U.S. slash North American media, AM/FM that streams it. I've read that it's become more of a, I'd say a novelty, but there, you know, it's about advertising. You know, advertisers aren't ready to- Why have Steve Snowmobile Service from, you know, upper New Jersey or Pennsylvania streamed on the internet here heard off in Wyoming somewhere? You know you're not going to get a buyer on that, but certainly a larger corporate account such as you have, sure. You know, but I think that with we've got shortwave stations that are now BBCs all over the internet. You know, clearly they stream their stuff. Third World countries are streaming their audio from their shortwave outlets. As a matter of fact, Radio- Swiss Radio. A lot of people don't know the Swiss Radio International. In a matter of a month or two, I forget the exact timeline, but very soon is ceasing their overseas shortwave and in favor of the satellite end of things and streaming audio.
