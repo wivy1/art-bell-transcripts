@@ -2126,7 +2126,7 @@ Go ahead. I'm sorry.
 We'll get to the question. Let's.
 
 [02:40:46] Caller 25 (Leah):  
-I also have a question.
+I also have a question that you're going to be talking about.
 
 [02:40:47] Art Bell:  
 Yeah, I got that. Hold the question.
