@@ -389,7 +389,7 @@ I appreciate that. Thank you. West of the Rockies, you're on the air with John K
 [00:51:35] Caller 2 (Jennifer):  
 Oh, great, Art. This is Jennifer from Sonora, California.
 
-[00:51:39] Unknown Speaker 3:  
+[00:51:39] Caller 2 (Jennifer):  
 Yes.
 
 [00:51:41] Caller 2 (Jennifer):  
@@ -604,7 +604,7 @@ Yes.
 [01:07:23] Caller 7:  
 I have a couple quick questions for you, John.
 
-[01:07:26] Unknown Speaker 4:  
+[01:07:26] Unknown Speaker 3:  
 Okay.
 
 [01:07:27] Caller 7:  
@@ -963,7 +963,7 @@ I'm sorry, I don't immediately recall what you're talking about.
 [01:36:57] Caller 16 (Russell):  
 Remember, it was a truth or trash, and it was my friend, and it was the Panama invasion, and he was basically.
 
-[01:37:03] Unknown Speaker 5:  
+[01:37:03] Unknown Speaker 4:  
 Oh
 
 [01:37:04] Art Bell:  
@@ -1083,7 +1083,7 @@ Be sitting there chomping away right now on a lamb chop.
 [01:41:05] Art Bell:  
 There may be no real Art Bell. The whole thing may
 
-[01:41:09] Unknown Speaker 6:  
+[01:41:09] Unknown Speaker 5:  
 Be a. No, this
 
 [01:41:10] Caller 18 (Sam):  
@@ -1122,7 +1122,7 @@ There is a big difference.
 [01:42:08] Art Bell:  
 Yes, sir. What
 
-[01:42:08] Unknown Speaker 7:  
+[01:42:08] Unknown Speaker 6:  
 Is
 
 [01:42:09] Caller 18 (Sam):  
@@ -1647,7 +1647,7 @@ I
 [02:02:39] Caller 26:  
 Know,
 
-[02:02:39] Unknown Speaker 8:  
+[02:02:39] Unknown Speaker 7:  
 and the
 
 [02:02:39] Art Bell:  
@@ -2121,7 +2121,7 @@ I think it's hilarious that these guys they can say that about Christianity or s
 [02:24:03] Art Bell:  
 No, it's true.
 
-[02:24:06] Unknown Speaker 9:  
+[02:24:06] Unknown Speaker 8:  
 So
 
 [02:24:06] Art Bell:  
@@ -2169,7 +2169,7 @@ Well, that's why Rittmeister here voted for Pat Buchanan
 [02:25:25] Art Bell:  
 Because no, no, you, you, you have, you're not going to be able to vote for Pat Buchanan. I know.
 
-[02:25:29] Unknown Speaker 10:  
+[02:25:29] Unknown Speaker 9:  
 Be
 
 [02:25:30] Caller 32 (Gerhardt):  
@@ -2399,7 +2399,7 @@ Hi,
 [02:40:44] Caller 37:  
 Art. Hi.
 
-[02:40:44] Unknown Speaker 11:  
+[02:40:44] Unknown Speaker 10:  
 Hi.
 
 [02:40:44] Art Bell:  
@@ -2426,7 +2426,7 @@ Have no problem with that. We probably talk about religion more than anybody els
 [02:42:10] Caller 37:  
 You do. One other, a couple of comments I wanted to make to you is, you know, the lady that called in and talked about the fact that, oh, God had separated the races and everything, and a lot of people. Oh, you
 
-[02:42:22] Unknown Speaker 12:  
+[02:42:22] Unknown Speaker 11:  
 Mean
 
 [02:42:23] Art Bell:  
@@ -2669,7 +2669,7 @@ I don't know.
 [02:51:41] Caller 41 (Dan):  
 Yeah. Well, I'm glad that he missed a few on the. The.
 
-[02:51:44] Unknown Speaker 13:  
+[02:51:44] Unknown Speaker 12:  
 Didn't.
 
 [02:51:45] Caller 41 (Dan):  
