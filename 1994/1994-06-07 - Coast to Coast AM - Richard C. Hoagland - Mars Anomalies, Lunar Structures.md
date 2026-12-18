@@ -726,7 +726,7 @@ The human condition.
 [00:43:23] Art Bell:  
 All right, I want you to relax for a few minutes. I'm going to take care of some business, do news at the top of the hour, and we'll come back and talk about the detail of what's up there. Richard C. Hoagland? Stand by, stay right where you are. We'll get back to Richard C. Hoagland. This is some pretty good stuff.
 
-[00:43:36] Ross Mitchell:  
+[00:43:36] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network
 
 [00:44:34] Art Bell:  
