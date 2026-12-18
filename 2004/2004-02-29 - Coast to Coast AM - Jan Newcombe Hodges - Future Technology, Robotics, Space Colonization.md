@@ -2622,7 +2622,7 @@ Yes.
 Uh huh.
 
 [02:24:59] Caller 15:  
-And the other is wow. The book A Primer for Tomorrow will be on sale March first. It's on this website, your website. So it's March first where you are. Want to buy it? All right.
+And the other is wow. The book A Primer for Tomorrow will be on sale March first. It's on this website, your website. So it's March first where you are. I want to buy it. All right.
 
 [02:25:12] Jan Newcombe Hodges:  
 Well, we're the book was for sale before, and we went through another company that took credit cards, and we just didn't like the way that was going. So we're taking it over ourselves, and it begins tomorrow.
@@ -2631,7 +2631,7 @@ Well, we're the book was for sale before, and we went through another company th
 I see.
 
 [02:25:24] Jan Newcombe Hodges:  
-So all the books will be for sale off our websites.
+So all the books will be for sale off our website.
 
 [02:25:28] Art Bell:  
 Soul.
@@ -2847,7 +2847,7 @@ My guest is Jan Newcombe Hodges. What do you think about Jan? He's really someth
 I explain everything that leads up to it, and I try to explain the best I can how things work, not only how, but why.
 
 [02:34:43] Art Bell:  
-I can give you one way they don't work, and this is a little tip for my audience. You heard that CD skipping, right? That was a CD skipping. In order to clean that and make the information once available for transfer, you just take a little denatured alcohol and a soft cloth, and you clean the CD, and then you dry it very carefully. And it's going to be a very soft cloth, and voila, the CD and the information are now clear again. And that's what I did during the break, and that's why you heard that bad CD. So there you are. So, Jan, this technology that you have for greater information transfer-in fact, so great that it would change the entire face of the globe-you're sort of half sitting on it, developing a little bit, trying to make a few bucks, and keep it out of the hands of the bad guys. That about what it boils down to?
+I can give you one way they don't work, and this is a little tip for my audience. You heard that CD skipping, right? That was a CD skipping. In order to clean that and make the information once available for transfer, you just take a little denatured alcohol and a soft cloth, and you clean the CD, and then you dry it very carefully. And it's going to be a very soft cloth, and voila, the CD and the information are now clear again. And that's what I did during the break, and that's why you heard that bad CD. So there you are. So, Jan, this technology that you have for greater information transfer-in fact, so great that it would change the entire face of the globe-you're sort of half sitting on it, developing a little bit, trying to make a few bucks, and keep it out of the hands of the bad guys. Is that about what it boils down to?
 
 [02:35:35] Jan Newcombe Hodges:  
 Yeah, I guess I know it's going to come about when this technology is married with another technology, and on and on and on, and eventually we'll get where we want to go, where we should have been 50 years ago. But I can't do it alone, Art, and I just need the support of a lot of people-not just you know-I just want people to understand and believe. I try to educate people on where things are going. There's two ways you can actually educate people on this. You can either entertain them with toys that they say, "Well, that's not threatening." Then you come out with a real thing. They go, "Oh, that's cool. I saw that in the toy once." Or you can just force it on them, and I don't want this forced on them at all.
@@ -2960,7 +2960,7 @@ Why do we have people. Why do we have to put people up there? We have the
 Well, most people on the planet now. They are born, live, and die within 100 miles of where they live. Uh huh. You could build a craft 100 miles in diameter, and they would never know the difference.
 
 [02:40:43] Jan Newcombe Hodges:  
-Yeah. Well, Buckminster Fuller had a theory once: you build a globe, a sphere, three miles in diameter, it would float by itself. You could fill that thing up with people, and away you go.
+Yeah. Well, Buckminster Fuller had a theory once: you build a globe, a sphere, three miles in diameter, it would float by itself. Now you could fill that thing up with people, and away you go.
 
 [02:40:53] Art Bell:  
 You do sound like you have a lot in common, Jan. Do you have some way that this caller?
