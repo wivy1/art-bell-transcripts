@@ -872,8 +872,11 @@ Right.
 [01:09:55] Richard C. Hoagland:  
 On this foundation.
 
-[01:09:56] Art Bell:  
-It's like a template. I can understand how that would add to the bottom line, cut some time off the bee building, and all the rest of it. But
+[01:09:56] Richard C. Hoagland:  
+It's like a template.
+
+[01:09:58] Art Bell:  
+I can understand how that would add to the bottom line, cut some time off the bee building, and all the rest of it. But
 
 [01:10:03] Richard C. Hoagland:  
 Well, it's even more interesting.
