@@ -478,7 +478,7 @@ The manager, we finally got a hold of. This was one o'clock in the morning. We w
 So you were standing about where it would have come from, right?
 
 [00:25:19] Caller 5:  
-And I also stepped it off from the empty our condominium to the point where the noise would have come from.
+And I also stepped it off from the front of her condominium to the point where the noise would have come from.
 
 [00:25:28] Art Bell:  
 Yes.
