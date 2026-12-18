@@ -5,7 +5,7 @@
 **Topics:** Ancient Egypt, Giza Pyramids  
 
 [00:00:00] Art Bell:  
-From the high desert and the Great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many time zones, stretching commercially from the Tahitian and Hawaiian Islands in the west, eastward to the Caribbean and the U.S. Virgin Islands, and actually into Newfoundland, which may be a little further east. We're arguing about that now. South into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and I'm not going to pull any punches with you folks. I am sick as a dog. My flu has come roaring back, as has my wife's. We're running temperatures of around 102. However, I absolutely had to get the interview in tonight that I'm about to do. So sick or not, I'm going to do it. My guest tonight is a Dr. Zahi Hawass, who is director of antiquities at Giza in Egypt. That's where the pyramids and the Sphinx are. That's what he takes care of, and we're going to talk with him in a few moments. This is kind of a prelude to a cruise, which is going to take place in May tenth through the seventeenth. It's going to be wild. On that cruise will be Doctor Zahi Hawass, the man you're about to hear from, Dannion Brinkley, you know well, Graham Hancock, Robert Bauval, Doctor Ed Krupp, and I will try and moderate all of this. So, it's going to be wild. Now, if you would like to come along on this cruise, I'm going to give you the relevant phone numbers right now. You can still come along. Nationwide, with the exception of California, the number is 1-800-888-5509. That's 1-800-888-5509. If you're in California, call area code 310-568-0138. That's area code 310-568-0138. In a moment, Doctor Zahi Hawass. Now, all right. Here is Doctor Zahi Hawass, director of antiquities for Giza in Egypt. Doctor, welcome to the program.
+From the high desert and the Great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many time zones, stretching commercially from the Tahitian and Hawaiian Islands in the west, eastward to the Caribbean and the U.S. Virgin Islands, and actually into Newfoundland, which may be a little further east. We're arguing about that now. South into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and I'm not going to pull any punches with you folks. I am sick as a dog. My flu has come roaring back, as has my wife's. We're running temperatures of around 102. However, I absolutely had to get the interview in tonight that I'm about to do. So sick or not, I'm going to do it. My guest tonight is a Dr. Zahi Hawass, who is director of antiquities at Giza in Egypt. That's where the pyramids and the Sphinx are. That's what he takes care of, and we're going to talk with him in a few moments. This is kind of a prelude to a cruise, which is going to take place in May, May tenth through the seventeenth. It's going to be wild. On that cruise will be Doctor Zahi Hawass, the man you're about to hear from, Dannion Brinkley, you know well, Graham Hancock, Robert Bauval, Doctor Ed Krupp, and I will try and moderate all of this. So, it's going to be wild. Now, if you would like to come along on this cruise, I'm going to give you the relevant phone numbers right now. You can still come along. Nationwide, with the exception of California, the number is 1-800-888-5509. That's 1-800-888-5509. If you're in California, call area code 310-568-0138. That's area code 310-568-0138. In a moment, Doctor Zahi Hawass. Now, all right. Here is Doctor Zahi Hawass, director of antiquities for Giza in Egypt. Doctor, welcome to the program.
 
 [00:02:48] Zahi Hawass:  
 Thank you. How are you, Art?
@@ -20,7 +20,7 @@ I'm very sorry to hear that.
 Well, that's all right. I want to get through. Look, I wouldn't miss this for the world. You are and have been described, and I believe you are a very powerful man in Egypt. Is that true?
 
 [00:03:10] Zahi Hawass:  
-No, I'm not. I'm a very modest man. I'm not powerful man or anything. I think my work talks about it. Then, but I before really we talk, I want to tell you something, Art.
+No, I'm not. I'm a very modest man. I'm not a powerful man or anything. I think my work talks about it. Then, but I before really we talk, I want to tell you something, Art.
 
 [00:03:25] Art Bell:  
 Okay.
@@ -47,7 +47,7 @@ Well, yes. Let's cover that. I, of course, you are very strong. And how old are 
 I am fifty, five-zero. Fifty.
 
 [00:04:00] Art Bell:  
-You're fifty. Well, you ran around the Giza like a little child, and I panted and huffed and puffed and nearly fainted trying to keep up with you. So, so if you're certainly a very strong man. There's no question about that. I've got to say this, doctor. If there is something at Giza that you did not want me to see, now I want to tell the audience you gave me carte blanche. You signed and you took me around, and you had your people. And you said go anywhere he wants. That's true. But if there was something there, Doctor, that you did not want me to see, I'm sure that I would not have known where to look. Is that fair?
+You're fifty. Well, you ran around the Giza like a little child, and I panted and huffed and puffed and nearly fainted trying to keep up with you. So, so if you're certainly a very strong man. There's no question about that. I've got to say this, doctor. If there is something at Giza that you did not want me to see, now I want to tell the audience you gave me carte blanche. You signed papers and you took me around, and you had your people. And you said go anywhere he wants. That's true. But if there was something there, Doctor, that you did not want me to see, I'm sure that I would not have known where to look. Is that fair?
 
 [00:04:47] Zahi Hawass:  
 Fair, of course.
@@ -59,7 +59,7 @@ So there could be something there that I would have certainly missed?
 I am sure of that.
 
 [00:04:53] Art Bell:  
-Ah. All right. In Graham Hancock's book, Zahi Hawass was quoted as saying that the Sphinx is the soul of Egypt. Doctor Hawass is portrayed as a man who derides the Edgar Cayce prophecies regarding the Sphinx. Wouldn't it be in his interest to find nothing that would prove the Egyptians did not build the Sphinx.
+Ah. All right. In Graham Hancock's book, Zahi Hawass was quoted as saying that the Sphinx is the soul, the soul of Egypt. Doctor Hawass is portrayed as a man who derides the Edgar Cayce prophecies regarding the Sphinx. Wouldn't it be in his interest to find nothing that would prove the Egyptians did not build the Sphinx.
 
 [00:05:20] Zahi Hawass:  
 Oh, do you mean that maybe something like this would be found?
@@ -74,7 +74,7 @@ You know, as I told you last time when we meet, that of course, you know, I am a
 Like a war.
 
 [00:06:19] Zahi Hawass:  
-Yes. And what's really happening? There is many accusation that they were saying all of them against me, which I believe it is not true, because there is many things are okay. When they talked even in the last KMT issue about my relation with the Cayce Foundation, which I right do not deny that, the only thing-the only thing-that my relation with the Cayce Foundation was that I met Yolanda Casey. But I am always saying to people, if you are a scientist, you can come and work in the pyramids. If you are not a scientist, you have to take your idea and go to any university in the United States or a museum and convince them and come and work.
+Yes. And what's really happening? There is many accusations that they were saying all of them against me, which I believe it is not true, because there is many things are okay. When they talked even in the last KMT issue about my relation with the Cayce Foundation, which I right do not deny that, the only thing-the only thing-that my relation with the Cayce Foundation was that I met Yolanda Casey. But I am always saying to people, if you are a scientist, you can come and work in the pyramids. If you are not a scientist, you have to take your idea and go to any university in the United States or a museum and convince them and come and work.
 
 [00:07:11] Art Bell:  
 When I was in your office at Giza, I asked you about John Anthony West, and you said, "By law, John Anthony West is not allowed on Giza." You remember that?
@@ -188,7 +188,7 @@ Yes, I mean this is the first time really I say that.
 Why? Why are you doing that?
 
 [00:13:51] Zahi Hawass:  
-You know, Art, pyramids needs to have relax. They need restoration. You cannot leave the pyramid. The four thousand people a day will enter inside without doing restoration and doing ventilation and doing things like that. And this why the Great Pyramid was open for the last six years, and we needed do some work inside for six months. Then I'm telling the people who are not hiding anything, who are going to announce, and in the same time, we are going to allow the people who will enter to have meditation. We are not going to stop that. We'll continue that. We'll just stop the visitors.
+You know, Art, pyramids needs to have relax. They need restoration. You cannot leave the pyramid. The four thousand people a day will enter inside without doing restoration and doing ventilation and doing things like that. And this is why the Great Pyramid was open for the last six years, and we needed to do some work inside for six months. Then I'm telling the people who are not hiding anything, who are going to announce, and in the same time, we are going to allow the people who will enter to have meditation. We are not going to stop that. We'll continue that. We'll just stop the visitors.
 
 [00:14:34] Art Bell:  
 The big mass, the big mass of visitors, four thousand.
@@ -386,7 +386,7 @@ No, no, no, no one, no one really stopped us of digging anything. It's in a time
 It is there.
 
 [00:28:20] Zahi Hawass:  
-Yes. But what's important, art, is to keep it safe. And therefore, for the last ten years, I was so busy in the Sphinx are in a good shape, we finished it now.
+Yes. But what's important, art, is to keep it safe. And therefore, for the last ten years, I was so busy in trying to make the Sphinx in a good shape. We finished it now.
 
 [00:28:35] Art Bell:  
 You have done that; it's beautiful.
@@ -437,7 +437,7 @@ There were many bags full of stones that that people took photographs of.
 I have those photographs. What's wrong with that? The five rooms was full of stones. Then I cleaned them. Then we were able to undertook to draw the inscriptions inside the five rooms. And therefore, we had to clean them. If you clean them, you have to take the stones down. Then the workmen were transporting the stones out of the pyramid. But anyone wanted to try to, I mean, for the last months, many people entered. I give them permission. Let's go and look and see.
 
 [00:33:43] Art Bell:  
-I have, doctor, one of stones that somebody gave me, and
+I have, doctor, one of those stones that somebody gave me, and
 
 [00:33:49] Zahi Hawass:  
 You know this is illegal. You know they are not supposed to take stones from the pyramid.
@@ -494,13 +494,13 @@ And how they move the stones.
 Yes, it was amazing.
 
 [00:39:59] Zahi Hawass:  
-And that's exactly what the ancient Egyptians did. But we discovered, in my excavations on the south of the Great Pyramid, I found evidence of the ramp that the Egyptians used to transport the stones. And that is very important discovery, and it existed just on the south west corner, south west of the Great Pyramid.
+And that's exactly what the ancient Egyptians did. But we discovered, in my excavations on the south of the Great Pyramid, I found evidence of the ramp that the Egyptians used to transport the stones. And that is a very important discovery, and it existed just on the south west corner, south west of the Great Pyramid.
 
 [00:40:23] Art Bell:  
 Well, nobody understands how these stones could have been lifted at the higher points of the pyramid. Nobody, you?
 
 [00:40:30] Zahi Hawass:  
-Of course, all the stones were taken from the plateau, and I am telling you that until now there was a French movie that they did last summer in the pyramid, and I we showed my workmen showed how they were cutting the stones, transporting the stones on sledges, and this was about 240 feet. The quarry located 240 feet away from the base of the pyramid, and we found other evidence that I will show you on the slides in the debate on the cruise about we discovered things about how they made the base, how they cut the base.
+Of course, all the stones were taken from the plateau, and I am telling you that until now there was a French movie that they did last summer in the pyramid, and I we showed them, my workmen showed how they were cutting the stones, transporting the stones on sledges, and this was about 240 feet. The quarry located 240 feet away from the base of the pyramid, and we found other evidence that I will show you on the slides in the debate on the cruise about we discovered things about how they made the base, how they cut the base.
 
 [00:41:13] Art Bell:  
 You also, doctor, found the tombs of the people who built the pyramids, didn't you? Are you able to talk about that?
