@@ -523,7 +523,7 @@ M. C. Escher, the Dutch artist. Are you familiar with him?
 [00:36:04] Art Bell:  
 No, and I don't have time to become familiar with him because we're coming up on the top of the hour. I appreciate the call. By the way, he began the call by saying, "How's your dash?" And if you've ever looked at a tombstone, you'll notice it gives the name and a year and the dash and then the year of death. The dash refers to that period of life, as in now. How's your dash? We'll be right back.
 
-[00:36:44] Network Announcer:  
+[00:36:44] Network Announcer (recording):  
 Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 1-800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:38:07] Ross Mitchell (recording):  
