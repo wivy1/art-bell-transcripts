@@ -476,7 +476,7 @@ Want any copycats, and there were.
 Yeah, and there were. Nevertheless, I thought they were very sensitive to it and did a very good job of covering it in the way they did. Shane in Texas, somewhere in Texas, in a truck. You're on with Dr. Paglini.
 
 [00:35:39] Caller 7 (Shane):  
-Greetings, Art, Dr. Paglini. I'm beside myself, excited for the opportunity. I'm a truck driver going through East Texas. Thank you.
+Greetings, Art, Dr. Paglini. I'm beside myself with joy for the opportunity. I'm a truck driver going through East Texas. Thank you.
 
 [00:35:50] Caller 7 (Shane):  
 Okay, I believe that creation is an ongoing event, and beginning of creation is thought, and I believe very much in the power of positive thinking, and I would like to know, Doctor Paglini, what do you have to say about that as it relates to the year 2012?
