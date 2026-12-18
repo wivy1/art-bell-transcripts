@@ -345,7 +345,7 @@ It's going fine.
 Yeah, I heard about your bad day. That is a pretty bad day.
 
 [00:52:14] Caller 8 (Tim):  
-Well, my best day happened about ten years ago, and believe it or not, the first time I ever saw and talked to a ghost.
+Well, my best day happened about ten years ago, and believe it or not, it's the first time I ever saw and talked to a ghost.
 
 [00:52:22] Art Bell:  
 You you consider having a ghost talk to you a good day? Okay.
@@ -414,7 +414,7 @@ Thank you. All right. this is about my best and worst day, all within the same t
 You too.
 
 [00:54:18] Caller 9:  
-Anyway, I was moving from Vegas to Phoenix, and I decided to take the scenic route Route sixty six and decided to stop and flag, fill up my gas tank, and then go down South Eighty six. Anyway, I was in an Oldsmobile, which is ninety eight. They're pretty big cars.
+Anyway, I was moving from Vegas to Phoenix, and I decided to take the scenic route Route sixty six and decided to stop in Flag, fill up my gas tank, and then go down South Eighty six. Anyway, I was in an Oldsmobile, which is ninety eight. They're pretty big cars.
 
 [00:54:42] Art Bell:  
 Oh yeah.
