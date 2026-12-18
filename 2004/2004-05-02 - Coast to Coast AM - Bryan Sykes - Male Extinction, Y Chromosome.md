@@ -279,7 +279,7 @@ Robo- Robonaut. That's pretty good.
 Yeah, it looks pretty- Looks pretty cool. Looks like a- Looks like a robot with a base like the Segway.
 
 [00:37:55] Art Bell:  
-Well, they've got a lot of work to do with robots to get them really, really where we expect. You know, robots by now we're supposed to be doing everything for us, the dishes, everything, and it just hasn't happened. It's very disappointing.
+Well, they've got a lot of work to do with robots to get them really, really where we expect. You know, robots by now were supposed to be doing everything for us, the dishes, everything, and it just hasn't happened. It's very disappointing.
 
 [00:38:08] Caller 6 (Experiment 626):  
 Just like you, I've been waiting for that, and we said way more. Weren't we promised that back in 2000?
