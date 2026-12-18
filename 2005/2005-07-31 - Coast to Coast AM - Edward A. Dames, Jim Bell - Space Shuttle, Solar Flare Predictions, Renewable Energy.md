@@ -614,7 +614,7 @@ Well, that's you know, and you're in even a better place than we are here.
 But I'm you know what I've done, I'm sorry to say, Jim, is not necessarily economically a reasonable thing for people to do. It costs a lot of money.
 
 [00:47:34] Jim Bell:  
-No, and that's what I want to address. That's what I'm addressing in the book is as a plan where yeah people are going to pay money, but instead of having to come up with upfront money or going to you know going to hock or something like that, all they would have to do is just continuing their paying their utility bill, and the bill would actually gradually start going down. Of and the solar might not even be on the roof, but it would might be on a parking lot over a shopping center down the street, but their house would be made as energy efficient as possible. Maybe even putting in you know the most efficient refrigerator and better lighting and skylights where it made sense to take advantage of daylighting and you know all the things that.
+No, and that's what I want to address. That's what I'm addressing in the book is as a plan where yeah people are going to pay money, but instead of having to come up with upfront money or going to you know going to hock or something like that, all they would have to do is just continuing their paying their utility bill, and the bill would actually gradually start going down. Of and the solar might not even be on their roof, but it would might be on a parking lot over a shopping center down the street, but their house would be made as energy efficient as possible. Maybe even putting in you know the most efficient refrigerator and better lighting and skylights where it made sense to take advantage of daylighting and you know all the things that.
 
 [00:48:14] Art Bell:  
 Well, all these things are kind of at the margin of what you can do. You can do quite a bit, but again, it depends on how many people out there are really awake.
@@ -662,7 +662,7 @@ But the plan that this plan that I'm proposing and that I'm working with the Apo
 Yes.
 
 [00:53:05] Jim Bell:  
-Yeah. Okay. Well, they just love to bid a proof of concept project, say for the city of San Diego, that would be that would advance the energy profile use of the city, Sandy. You know, some commercial, some industrial.
+Yeah. Okay. Well, they just love to bid a proof of concept project, say for the city of San Diego, that would be that would match the energy profile use of the city, Sandy. You know, some commercial, some industrial.
 
 [00:53:18] Art Bell:  
 Yeah, but who pays for it, Jim?
