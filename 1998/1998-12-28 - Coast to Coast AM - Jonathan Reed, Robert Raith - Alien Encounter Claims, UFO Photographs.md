@@ -10,7 +10,7 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of t
 [00:01:25] Art Bell:  
 Once again, here I am, and I always use this bumper music because that's how Robert Raith got my attention the first time. He said, " Want to take a ride?" And a ride indeed it has been. Robert Raith and Dr. Jonathan Reed are my guests tonight. Dr. Jonathan Reed had an encounter with an alien being and an obelisk in the woods in Washington. We have done, I think, two prior shows on this, and actually the other night Bob Kiviat said to me on the phone as we were doing the show on the alien hoax thing that ran tonight, that in his opinion this now rises to the level of the alien autopsy, and it'll probably be in his next program. So, there you are. Tonight, we're going to do. I guess we'll do a recap on the incident itself, and we'll try and keep that short. And we'll follow that up with your questions. Now, let me advise you that photographs of the story that you're about to hear are on my website. In fact, there are two brand new ones that just got on my website because the good doctor just sent them to me last week. These photographs show in great detail the side of the alien head, the unseen side, the other side, the unheard side, and they also show the doctor examining the eye of the alien. Now, in World's Greatest Hoaxes, that was pretty well panned, with the exception of one call last hour. They said you've got to know where this stuff comes from. They kept saying that in the show. In this case, we know where this stuff comes from. It comes from Doctor Reed, who's my guest. He'll be up shortly.
 
-Now, again, I want to preface what's about to happen by telling you that Doctor Reed has sent me two new photographs of the absolutely astounding apparent encounter that Doctor Reed had with this alien, and these new photographs are even more detailed, closer up, and more amazing. So, if you want to see the latest, they went up actually this weekend, this last weekend, or at the beginning of the holiday weekend, and they are on my website now. So, if you have access to a computer, or you can get to a computer, do it, and go to my website at `www.artbell` - that's A-R-T-B-E-L-L - dot com. `www.artbell.com`. No capitals, just like that. `artbell.com`, and you will see in the new section an announcement of the two latest photographs received. Two new Jonathan Reed alien photos is what you want to click on and take a look. Now, Robert Raith introduced me to Dr. Jonathan Reed, asked me if I wanted to take a ride and what a ride it's been. Let me bring them on. Robert, are you there?
+Now, again, I want to preface what's about to happen by telling you that Doctor Reed has sent me two new photographs of the absolutely astounding apparent encounter that Doctor Reed had with this alien, and these new photographs are even more detailed, closer up, and more amazing. So, if you want to see the latest, they went up actually this weekend, this last weekend, or at the beginning of the holiday weekend, and they are on my website now. So, if you have access to a computer, or you can get to a computer, do it, and go to my website at `www.artbell` - that's A-R-T-B-E-L-L - dot com. `www.artbell.com`. No capitals, just like that. `artbell.com`, and you will see in the new section an announcement of the two latest photographs received. Two new Jonathan Reed alien photos is what you want to click on and take a look. Now, Robert Raith introduced me to Dr. Jonathan Reed, asked me if I wanted to take a ride and what a ride it's been. Let me bring him on. Robert, are you there?
 
 [00:04:49] Robert Raith:  
 I am here.
@@ -1246,7 +1246,7 @@ Well, I can understand that, and Robert, I guess that's where you come in, huh?
 Yes.
 
 [01:09:50] Art Bell:  
-Trying to document all this and get the word out.
+Trying to document all of this and get the word out.
 
 [01:09:52] Robert Raith:  
 Absolutely. When I met with Jonathan, it was quite an experience. Let me tell you.
@@ -1465,7 +1465,7 @@ There's one other point I'd like to make.
 Sure,
 
 [01:18:43] Jonathan Reed:  
-It's a perfect time. This isn't about just me anymore. This is about everyone who's listening to my voice. It's about Art Bell. It's about people who respect Art Bell Show and the availability for people to come on, tell their story, without the fear of being, you know, threatened. This is a wonderful forum. We need more forums like this. But there's one thing that nobody knows, and I'm going to tell you now. There was a piece of hard evidence that I have, that I had in my possession, that has been examined and safely stored, and is now out of this country.
+It's a perfect time. This isn't about just me anymore. This is about everyone who's listening to my voice. It's about Art Bell. It's about people who respect Art Bell's show and the availability for people to come on, tell their story, without the fear of being, you know, threatened. This is a wonderful forum. We need more forums like this. But there's one thing that nobody knows, and I'm going to tell you now. There was a piece of hard evidence that I have, that I had in my possession, that has been examined and safely stored, and is now out of this country.
 
 [01:19:28] Art Bell:  
 Oh my!
@@ -2494,7 +2494,7 @@ Yes.
 What was that he said that was coming from the sky? King of Fear.
 
 [01:59:50] Art Bell:  
-All right. What I recommend to you is I can't take the time right now. I'm sorry. You'll have to go back and listen to the archive, which is on the web, and that'll fill in the blanks for you. Would take too much time right now. I have another guest on. First time caller line, you're on the air with Doctor Reed and Robert Raith. Hi. Hello.
+All right. What I recommend to you is I can't take the time right now. I'm sorry. You'll have to go back and listen to the archive, which is on the web, and that'll fill in the blanks for you. It would take too much time right now. I have another guest on. First time caller line, you're on the air with Doctor Reed and Robert Raith. Hi. Hello.
 
 [02:00:09] Caller 20 (Mary):  
 Hello.
@@ -2800,7 +2800,7 @@ Oh, that's really something I hadn't heard that before. All right, caller, thank
 Thank you very much.
 
 [02:09:12] Art Bell:  
-Right, take care. Here's somebody from El Paso, Texas, sending email to me. Would you please ask Dr. Reed if he's even speculated as to what the alien was doing in the woods in the first place?
+Right, take care. Here's somebody from El Paso, Texas, sending an email to me. Would you please ask Dr. Reed if he's even speculated as to what the alien was doing in the woods in the first place?
 
 [02:09:28] Jonathan Reed:  
 Actually, I've done a lot of thinking about it, but again, it would be total speculation because I have no clue. There was no signs of any tools or digging or sampling of anything. I thought about vegetation or plants or anything, but the only thing I found was one small piece of hardware, which again I had in my possession, and it has been stowed away out of the country, no longer in my hands.
@@ -2983,7 +2983,7 @@ How you doing?
 Fine.
 
 [02:16:19] Caller 28 (Frank):  
-One question. I seem to notice that story remains fairly consistent between the interviews. The only question that I had was concerning the visit to his house, where his house was ransacked and the evidence was taken. The first time he mentioned that he drove by and actually saw the vans and people carrying stuff. This time he said that it was the neighbors that had saw it. He didn't say that he had directly witnessed it. I wouldn't wonder if he could comment on that.
+One question. I seem to notice that the story remains fairly consistent between the interviews. The only question that I had was concerning the visit to his house, where his house was ransacked and the evidence was taken. The first time he mentioned that he drove by and actually saw the vans and people carrying stuff. This time he said that it was the neighbors that had saw it. He didn't say that he had directly witnessed it. I wouldn't wonder if he could comment on that.
 
 [02:16:46] Art Bell:  
 Okay, doctor.
