@@ -1625,9 +1625,9 @@ Exactly, and I've done so because it's helpful to me in the present.
 Well, all right. Is, would you advise the average person who's having an average life and they're okay, you know, no horrible habits or anything, nothing really wrong? Is there any reason for them to go rummaging back into past lives?
 
 [01:51:11] Elaine Stevens:  
-Well, I think so because if we're just having an ordinary life, as you say, and we're just sort of rocking along, I personally would like to know that there is more to me than the fact that I went to the grocery store this afternoon and got food for the barbecue to in that I did all these mundane things. 
+Well, I think so because if we're just having an ordinary life, as you say, and we're just sort of rocking along, I personally would like to know that there is more to me than the fact that I went to the grocery store this afternoon and got food for the barbecue and that I did all these mundane things. 
 
-I I hope to think that there is dimensions to me that I need to explore and I need to expand my creative abilities and I need to expand my mind in as many ways as I can. We get kind of locked into that mundane stuff, and that's dangerous.
+I I hope to think that there are dimensions to me that I need to explore and I need to expand my creative abilities and I need to expand my mind in as many ways as I can. We get kind of locked into that mundane stuff, and that's dangerous.
 
 [01:51:48] Art Bell:  
 Okay, east of the Rockies, you're on the air with Elaine Stevens. Good evening.
