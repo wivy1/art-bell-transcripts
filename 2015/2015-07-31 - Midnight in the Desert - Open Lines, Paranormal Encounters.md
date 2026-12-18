@@ -2649,7 +2649,7 @@ The researchers used the newly developed Ebola shot in so-called ring vaccinatio
 
 The latest Ebola outbreak started in early 2014 and embraced primarily three West African countries: Sierra Leone, Liberia, and Guinea. Up to July 26, there were 27,784 registered cases and 11,294 people died from the virus. So the good news: it looks like our neighbors to the north have developed a possible cure. I'm Leo Ashcraft for Dark Matter News.
 
-[02:16:42] Ross Mitchell:  
+[02:16:42] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:17:01] Art Bell:  
