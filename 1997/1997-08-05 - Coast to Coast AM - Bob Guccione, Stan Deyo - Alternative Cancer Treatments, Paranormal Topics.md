@@ -157,7 +157,7 @@ Right.
 [00:19:39] Art Bell:  
 Wow. All right. Hold tight. We're at the bottom of the hour. We'll be right back. Bob Guccione, publisher of Penthouse Magazine, is my guest. That's a pretty remarkable story, isn't it? Now, why do you suppose the rest of us can't get that?
 
-[00:19:54] KSTP Station ID:  
+[00:19:54] KSTP Station ID (recording):  
 The talk station, AM 1500 KSTP.
 
 [00:20:05] Art Bell:  
