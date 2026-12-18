@@ -499,8 +499,8 @@ Blount says the flight is now back on track. The Immigration and Naturalization 
 [00:59:29] Art Bell:  
 Those of you who are wanting to call, I anticipate oh at the bottom of the hour or a little past that we'll begin taking calls. So good afternoon to everybody on `broadcast.com`. I'm Art Bell.
 
-[01:00:19] Ross Mitchell:  
-Talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first time caller to Dreamland, reach Art at area code 702-727-1222. This is Dreamland with Art Bell.
+[01:00:19] Ross Mitchell (recording):  
+To talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first time caller to Dreamland, reach Art at area code 702-727-1222. This is Dreamland with Art Bell.
 
 [01:00:48] Art Bell:  
 It is really an amazing thing that you can interview somebody as I have Dr. Taff. This being the fourth time, because he's such a fascinating person, and in the fourth interview find out so much you didn't know about the man. Absolutely remarkable, nothing short of remarkable. Dr. Taff, we'll be right back. Well, all right. Once again, from Los Angeles, California, here is Dr. Barry Taff. Doctor, welcome back.
@@ -1033,8 +1033,8 @@ Turning to Wall Street today, the Dow finished the week on the downside again, o
 [01:59:04] Art Bell:  
 Okay, I've got one line open and available, which is the East of the Rockies toll-free line at 1-800-825-5033, 1-800-825-5033. Broadcast in about one minute.
 
-[02:00:20] Ross Mitchell:  
-Talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first-time caller to Dreamland, reach Art at area code 702-727-1222. Is Dreamland with Art Bell.
+[02:00:20] Ross Mitchell (recording):  
+To talk with Art Bell on Dreamland from the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first-time caller to Dreamland, reach Art at area code 702-727-1222. Is Dreamland with Art Bell.
 
 [02:00:49] Art Bell:  
 It is indeed, and my guest is Dr. Barry Taff, and we're talking about actually many things. His new book is " Aliens Above, Ghosts Below: Explorations of the Unknown." We'll tell you how to get that, by the way, or when it's going to become available. Would love to hear from you. I've got a fax here, and I've got certainly a big question about things demonic. Now, as we were discussing just prior to the break, as you well know, if you're a listener of my show, I've had Father Malachi Martin on many times, and he's a pretty convincing guy when it comes to the fact that these are demonic presences. We'll get back to Dr. Taff in a moment. Well, all right. Once again, Dr. Barry Taff. Doctor, welcome back.
@@ -1267,7 +1267,7 @@ Unquestionably. I mean, I could no more give this up than I could. I would willi
 [02:22:21] Art Bell:  
 All right. Hold on. We'll be back to you in a moment. From an area adjacent to an area called Dreamland, This is Dreamland. I'm Art Bell. Stay right where you are. Okay, hello there, `broadcast.com` listeners. You are more than invited to call us. The west of the Rockies line, if you want to pick up the phone and ask a question about a very wide area of inquiry, as you can see, we are having a very, indeed, wide area of inquiry west of the Rockies. It is 1-800-618-8255. That's 1-800-618-8255. Or east of the Rockies, anywhere east of the Rockies, and this includes Canada as well. 1-800-825-5033, 1-800-825-5033, and I would be particularly interested in any of you who have evidence or what you think is evidence of life after death, relatives who have died, that sort of thing. This is going to be an eternal. I don't know if I ought to use that word. Anyway, it's going to be an area of inquiry for me during the rest of my life on Earth. I guarantee that, as Dr. Taff just said. So, any questions you have, we'd be glad to take your calls, and glad you're out there on `broadcast.com`. You can also catch us actually doing the show on website, on the studio cam, which I've got up right now, you're listening to Dreamland from Nevada.
 
-[02:27:54] Ross Mitchell:  
+[02:27:54] Ross Mitchell (recording):  
 To talk with Art Bell on Dreamland from the Kingdom of Nye, east of the Rockies, dial 1-800-825-5033, west of the Rockies. 1-800-618-8255, including Montana, Wyoming, Colorado, and New Mexico. First-time callers may reach Art at area code 702-727-1222, or call Art on the Wild Card line at area code 702-727-1295. Now again, here's Art Bell.
 
 [02:28:51] Art Bell:  
