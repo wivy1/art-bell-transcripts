@@ -1839,7 +1839,7 @@ Has to pay all expenses, and the other person gets to come and go whenever they 
 [01:54:17] Art Bell:  
 Huh. I think he's had a bad experience. What do you folks think? This is CBC.
 
-[01:54:30] Unknown Speaker 2:  
+[01:54:30] Unknown Speaker 2 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:54:44] Ross Mitchell (recording):  
@@ -3979,7 +3979,7 @@ All right, well I've got to run. Thank you, and I'll leave your name at the fron
 [03:17:38] Art Bell:  
 All right, we've got a break here at the bottom of the hour, and we'll be right back from the High Desert, where it's finally dry again. Did a lot of raining yesterday. This is the American CBC Radio Network.
 
-[03:18:08] Unknown Speaker 3:  
+[03:18:08] Unknown Speaker 3 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:18:44] Ross Mitchell (recording):  
