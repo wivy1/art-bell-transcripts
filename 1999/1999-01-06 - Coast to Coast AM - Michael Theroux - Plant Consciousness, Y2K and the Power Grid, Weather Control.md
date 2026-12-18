@@ -812,7 +812,7 @@ Happy plants, sad plants.
 Yeah, and I guess a lot of that is very subjective because we don't know a lot about plants and botanists don't seem to you know look into those areas of the of research with plants. So we really don't know exactly you know why these things are happening. But some researchers feel that they're very in tune with the plants, and of course you can look at a number of researchers who would say you know by talking to your plants that makes them grow better, etc.
 
 [01:00:04] Art Bell:  
-There is really so much we don't know about our own planet, isn't there? I mean, we are talking venturing into space and other planets, and we don't know a whole lot about our own.
+There is really so much we don't know about our own planet, isn't there? I mean, we are talking about venturing into space and other planets, and we don't know a whole lot about our own.
 
 [01:00:15] Michael Theroux:  
 Well, yeah, that's very true.
@@ -1088,7 +1088,7 @@ Well, good monitoring, yes. Of course, the Chinese kept records all the way back
 Be interesting. We have a satellite about a million miles out, SOHO, SOHO, that looks at the sun and gives us some pretty impressive, weird photos in every spectrum just about that the sun produces, and they're really eerie to look at. And there's a sort of an ongoing thing with the SOHO satellite. It's on. It's off. It sees things that it shouldn't have seen. Then it suddenly goes off. And I think right now it's off again. SOHO is off again, I believe, isn't it?
 
 [01:22:26] Michael Theroux:  
-The last time I saw, I think it was off.
+The last time I saw it, I think it was off.
 
 [01:22:29] Art Bell:  
 Off, yeah. You have any comments on a couple of images that appear anomalous that have been captured by SOHO?
@@ -1211,7 +1211,7 @@ Back now to Michael Theroux, Michael of Borderlands. And by the way, we've got a
 It sure is.
 
 [01:33:44] Art Bell:  
-With the X, yeah, I figured that. All right. And God, I love Paris. I've been Paris twice now, and I'm going to go back again. We really love Paris, but the French are pretty weird, Michael.
+With the X, yeah, I figured that. All right. And God, I love Paris. I've been to Paris twice now, and I'm going to go back again. We really love Paris, but the French are pretty weird, Michael.
 
 [01:33:57] Michael Theroux:  
 Well, I'm Canadian French.
@@ -1268,7 +1268,7 @@ For instance, these rings were appearing over Amarillo, Texas, Brownsville, Texa
 Right,
 
 [01:38:19] Michael Theroux:  
-All over the country, you'll see these things. And but it seemed a bit to you know be more frequent around Amarillo, Texas. So I called National Weather Service in Amarillo, and I talked with a technician there, and he told me, "Yes, we know all about it. We have a faulty automatic gain control, and the parts are on order, and we'll have it fixed."
+All over the country, you'll see these things. And but it seemed a bit to you know be more frequent around Amarillo, Texas. So I called the National Weather Service in Amarillo, and I talked with a technician there, and he told me, "Yes, we know all about it. We have a faulty automatic gain control, and the parts are on order, and we'll have it fixed."
 
 [01:38:41] Art Bell:  
 Yeah.
@@ -1367,7 +1367,7 @@ Was Tesla a genuine genius or a nutcase or both?
 Well, I think he was definitely a genuine genius. As far as being a nutcase in his later years, I think he still wanted. I don't think he was a nutcase, but I think he still wanted the attention.
 
 [01:46:28] Art Bell:  
-Well, that was cool. I should have said. Okay, a lot of genius types are considered to be somewhat anti-social, if not at the edge of madness. You know, genius and madness seem to sort of walk almost hand in hand sometimes.
+Well, that was cruel. I should have said nutcase. A lot of genius types are considered to be somewhat anti-social, if not at the edge of madness. You know, genius and madness seem to sort of walk almost hand in hand sometimes.
 
 [01:46:46] Michael Theroux:  
 Oh yes, I know several people like that. Several people that write for our magazine are like that.
@@ -1466,7 +1466,7 @@ Interviewed, and he has been detecting these incredible pulses, very low frequen
 I have. We've actually spoken a little bit by email. One of the things, you know, he's doing some very similar research that we've done in the past and are currently doing. As a matter of fact, a researcher that works with us named Eric Dollard is doing very similar research. He's looking at higher frequencies, of course, but yeah, I've seen the things that Mr. Plyler is picking up. You know, there could be some correlation to solar activity. I think that's you know something to look into is that if there are any correlations with you know events of that nature. But he's definitely picking some things up. It looks, you know, he's definitely doing some good research there.
 
 [01:56:13] Art Bell:  
-All right, let's stay in the earth for a moment. The famous Taos Hum. I notice you've done a little work on that, and it's not just Taos. Here where I live, we've had it too, very seriously had it. I've told a story several times on the air. A friend of mine across town, here in Pahrump, Nevada, who built a porch for his house, and he sunk, you know, the great big, I don't know, two by fours or sixes or whatever, they sink into the ground as supports for the porch. And when he did that, the hum in his house-he's a friend of mine, a ham-was so bad that he couldn't sleep at night. Scariest thing you ever saw. He finally ended up tearing down the porch. Now, I happen to know this to be an absolutely, absolutely true story. In Taos, New Mexico, they've had this weird hum. What do you think it is?
+All right, let's stay in the earth for a moment. The famous Taos Hum. I notice you've done a little work on that, and it's not just Taos. Here where I live, we've had it too, very seriously had it. I've told a story several times on the air of a friend of mine across town, here in Pahrump, Nevada, who built a porch for his house, and he sunk, you know, the great big, I don't know, two by fours or sixes or whatever, they sink into the ground as supports for the porch. And when he did that, the hum in his house-he's a friend of mine, a ham-was so bad that he couldn't sleep at night. Scariest thing you ever saw. He finally ended up tearing down the porch. Now, I happen to know this to be an absolutely, absolutely true story. In Taos, New Mexico, they've had this weird hum. What do you think it is?
 
 [01:57:15] Michael Theroux:  
 That's still that's a very good question. We've been doing research on this one for many years as well. I've heard it myself. It's kept me awake at night. I haven't heard it in oh, probably a year and a half now, which leads me to believe that it's definitely artificial. I don't know where it's really coming from. We've looked into a number of things. It seems to have an acoustic quality to it, but then again, since it's definitely got an infrasound component to it, something that's below the threshold of hearing, there seems to be another means of conduction through the body too. And that building certain structures like this porch can actually enhance the effect.
@@ -1568,7 +1568,7 @@ Yeah. So who's you know, who's watching over these people? And the answer really
 Yes. That's. Yeah. Well, who is supposed to? I think it's a good thing that people are, you know, that there are activists out there that are, you know, looking into these things. I wish in some cases that the activists, many of them, would get their information a little bit more correct as far as the technical side of things is concerned. But there's no doubt that they're playing a significant role if they can actually get in there and do something about it.
 
 [02:10:00] Art Bell:  
-All right. When we get back from the break, we're going to take now. I'm going to ask you about ufology and UFOs very quickly, and then if you're up for it, I'm going to turn you over to the audience and allow them to ask you questions. How?
+All right. When we get back from the break, we're going to take now. I'm going to ask you about ufology and UFOs very quickly, and then if you're up for it, I'm going to turn you over to the audience and allow them to ask you questions. Hello?
 
 [02:10:13] Michael Theroux:  
 Oh yes, I'm certainly up for that.
@@ -2231,7 +2231,7 @@ Yes, very clearly.
 Okay. So now, Michael, when I'm listening to you, I'm listening to an individual who you know has never really seen something, broad daylight, eight ten hours, right? And they know what they see. You know, they have good visibilities. They're normal people, and then everybody takes the word of the Air Force as opposed to them, and that's what I think Art has a real touch for, and that's the incredible frustration of normal, ordinary, decent, law-abiding people that have their head screwed on right, and ultra conservatives. They see this, they know what they've seen, and they get a bunch of crap out of the government.
 
 [02:55:23] Art Bell:  
-No, no, the caller's got a really good point. Now I had a really clear close-up sighting of something that was completely inexplicable. When you have finally seen one of these things yourself, close up, it changes you. It has to change you. You have to begin imagining things that you didn't imagine before because you had the experience. And so, that caller is absolutely correct. The individual that he described with the head screwed on fairly straight-don't necessarily put myself in that category-but there are many of them. And then the government and the Air Force. We might as well ask you about, for example, the great Roswell case closed news conference with Colonel Haynes. Remember Colonel Haynes?
+No, no, the caller's got a really good point. Now I had a really clear close-up sighting of something that was completely inexplicable. When you have finally seen one of these things yourself, close up, it changes you. It has to change you. You have to begin imagining things that you didn't imagine before because you had the experience. And so, that caller is absolutely correct. The individual that he described with the head screwed on fairly straight-I don't necessarily put myself in that category-but there are many of them. And then the government and the Air Force. We might as well ask you about, for example, the great Roswell case closed news conference with Colonel Haynes. Remember Colonel Haynes?
 
 [02:56:19] Michael Theroux:  
 Oh yes, that you mean as far as the Air Force their explanation of it?
@@ -2300,7 +2300,7 @@ Yes, my name is Diana, and I'm calling from the Seattle area.
 Hi, Diana.
 
 [03:00:35] Caller 15 (Diana):  
-Hi. I want to first of all congratulate you, Art, on the quality of your show-not only the entertainment, but the vast knowledge and information that you bring to us. Yourself and your guests that you have on the show.
+Hi. I want to first of all congratulate you, Art, on the quality of your show-not only the entertainment, but the vast knowledge and information that you bring to us through yourself and your guests that you have on the show.
 
 [03:00:47] Art Bell:  
 Would you be kind enough to turn your radio off, please?
@@ -2426,7 +2426,7 @@ As in relatively connected.
 Right.
 
 [03:03:38] Art Bell:  
-Yeah. All right. Good question. I my answer would be absolutely yes. That environment is a closed ecosystem, and how can it not be all related? What would you say, Michael?
+Yeah. All right. Good question. I my answer would be absolutely yes, that the environment is a closed ecosystem, and how can it not be all related? What would you say, Michael?
 
 [03:03:54] Michael Theroux:  
 I think it's hard to say that it is related, and the reason for saying that is looking at. Well, take for instance El Niño. Okay, we have the Southern Oscillation Index, which you know goes between cold and warm. That's a particular area that affects weather in different areas. We see the weather patterns changing, solar activity is on the increase, but that doesn't necessarily mean that is what is responsible for the things that are happening to animals and things that are happening to our environment. Those things may be caused by any number of things, like what we're talking about with, you know, military applications of low-frequency sonar, you know, radar technologies, any vast number of electromagnetic technologies that could be disrupting things as well. I don't know that, and of course, you know, those electromagnetic technologies could be disrupting the weather too. So it's a revolving circle.
