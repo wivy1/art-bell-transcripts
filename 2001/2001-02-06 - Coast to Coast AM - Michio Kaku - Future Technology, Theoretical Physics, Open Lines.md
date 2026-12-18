@@ -1847,7 +1847,7 @@ Right, but my AOL address is open to the public.
 Okay, `mkaku@aol.com`. Very good. Here's a question from Patrick in New Orleans, Louisiana, who asks, "What would be your solution to the world's overpopulation, and how serious a problem is it?"
 
 [02:32:01] Michio Kaku:  
-Well, believe it or not, the problem in Europe and Japan is underpopulation. In those areas, the birth rate is plunging from 2.0 children per family down to about 1.5 children per family, and so the population of Europe and Japan. Their population is aging, but there are very few children coming up the ranks, and that's why they need immigration to keep the factories the service sector going. And that, of course, is creating tension in Europe with regards to immigration.
+Well, believe it or not, the problem in Europe and Japan is underpopulation. In those areas, the birth rate is plunging from 2.0 children per family down to about 1.5 children per family, and so the population of Europe and Japan. Their population is aging, but there are very few children coming up the ranks, and that's why they need immigration to keep the factories and the service sector going. And that, of course, is creating tension in Europe with regards to immigration.
 
 [02:32:35] Art Bell:  
 But on a global scale.
