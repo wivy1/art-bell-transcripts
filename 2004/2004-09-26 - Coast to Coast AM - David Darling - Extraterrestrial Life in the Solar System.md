@@ -1341,7 +1341,7 @@ Literally, and almost literally, our doorstep. I think until the garbage starts 
 [01:25:29] Art Bell:  
 Professor, hold on. We're at the top of the hour. I'm Art Bell. This is Coast to Coast AM.
 
-[01:27:20] Ross Mitchell:  
+[01:27:20] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell
 
 [01:28:00] Art Bell:  
@@ -1867,7 +1867,7 @@ Yeah, but you know, it's the best data we have. You know, these people are like 
 [02:08:43] Art Bell:  
 It's called Flatliners. Yeah, they were volunteer student volunteers. Right, right. Listen, hold on, Professor. We're going to come back and go to the phones here in a minute. I'm Art Bell. Professor David Darling is my guest.
 
-[02:10:31] Ross Mitchell:  
+[02:10:31] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:11] Art Bell:  
