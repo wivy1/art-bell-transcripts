@@ -48,7 +48,7 @@ No, I didn't. There. One day, I just I kind of did not work early, and I was goi
 Well, that was a prize, 500 grand.
 
 [00:06:40] Brittany Petros:  
-Yeah, and I thought, you know, I could do that, and I was kind of at the point of my life where I wanted to change, and I had never when I went to college. I never lived in a dorm. I was never in a sorority. I've kind of always lived alone. I've had a roommate here and there, but I thought, wow, that'd be really neat to live with nine people from all over. Just the whole concept, I thought, was interesting. So I went down to the. It was a local place in Minneapolis, and I signed up. And they had a whole bunch of people. We just all went in a room, and we stood on this little X taped on the floor. And they said, "Tell us why you're interesting for two minutes." Go. I rambled. I have no idea to this day what I said. And they said, "Thank you very much," and I left. And about a month later, I got a phone call, and it's funny because my old job was pharmaceutical sales, and we did a lot of things for indigent patients, and you know, sharing and sharing hands kind of things.
+Yeah, and I thought, you know, I could do that, and I was kind of at the point in my life where I wanted to change, and I had never when I went to college. I never lived in a dorm. I was never in a sorority. I've kind of always lived alone. I've had a roommate here and there, but I thought, wow, that'd be really neat to live with nine people from all over. Just the whole concept, I thought, was interesting. So I went down to the. It was a local place in Minneapolis, and I signed up. And they had us, they had a whole bunch of people. We just all went in a room, and we stood on this little X taped on the floor. And they said, "Tell us why you're interesting for two minutes." Go. I rambled. I have no idea to this day what I said. And they said, "Thank you very much," and I left. And about a month later, I got a phone call, and it's funny because my old job was pharmaceutical sales, and we did a lot of things for indigent patients, and you know, Sharing and Caring Hands kind of things.
 
 [00:07:32] Art Bell:  
 Sure.
@@ -81,7 +81,7 @@ And you were telling me, and obviously they're going to try and pick very outgoi
 Yeah.
 
 [00:09:50] Art Bell:  
-And you fit that category. You're definitely really outgoing. And you were telling me though that there were there was a contestant in that final bit of time with you that was even more outgoing.
+And you fit in that category. You're definitely really outgoing. And you were telling me though that there were there was a contestant in that final bit of time with you that was even more outgoing.
 
 [00:10:04] Brittany Petros:  
 Yeah, I was actually really tame. I mean, those of us that were picked to go in the house, we were not the most exciting people of the. They narrowed it down to 64 to go to LA for those final auditions. I mean, and there was one girl who was flashing people, and she didn't have underwear on. And there was-
@@ -174,7 +174,7 @@ And nominate two people strategically, and then I go, but I can't because they'r
 Was the editing fair?
 
 [00:15:43] Brittany Petros:  
-Yeah, I mean it. It definitely edited for the most interesting, not always the most positive. I mean, anytime there was any kind of an emotion or someone cried or someone yelled, that made it on TV.
+Yeah, I mean it. It definitely edited for the most interesting, not always the most positive. I mean, anytime there was any kind of an emotion where someone cried or someone yelled, that made it on TV.
 
 [00:15:54] Art Bell:  
 They were right on that.
@@ -690,7 +690,7 @@ Josh mouthed the words "I love you" to me.
 Oh my God, really?
 
 [00:40:01] Brittany Petros:  
-And I was like, Oh my God, oh my God! And then I went to the door and he kissed my eyelids, and I went outside, and my mom was saying George's family. I was thinking in my head, Josh just told me he loved me. I was not. I didn't give two craps what my mom was saying. And then I went to the live show, and I'm trying to talk to Julie Chen, and I'm like, What just happened right there? And so it took me, you know, and it's crazy because you add to that the fact that I hadn't heard noise and everybody is clapping and talking and just there's- there was so much background noise I couldn't even focus. Like I couldn't even think of anything and then my mom, oh, it was horrible.
+And I was like, Oh my God, oh my God! And then I went to the door and he kissed my eyelids, and I went outside, and my mom was saying George's family. I was thinking in my head, Josh just told me he loved me. I was not. I didn't give two craps what my mom was saying. And then I went to the live show, and I'm trying to talk to Julie Chen, and I'm like, "What just, what just happened right there?" And so it took me, you know, and it's crazy because you add to that the fact that I hadn't heard noise and everybody is clapping and talking and just there's- there was so much background noise I couldn't even focus. Like I couldn't even think of anything and then my mom, oh, it was horrible.
 
 [00:40:45] Art Bell:  
 You were really in love with Josh, weren't you?
@@ -891,7 +891,7 @@ I mean to be fair, the house guests were also nominating the most compelling cha
 Right. At times, it even seemed as if the people in the house were forgetting that it was a game for survival there, that it was a you know a last man standing kind of game where they were trying to keep more peace in the community there than to keep in some of the people who would have caused them trouble and maybe made their own chances a bit better.
 
 [00:55:09] Art Bell:  
-Well, if there is another Big Brother, and I guess there is going to be, they're going to have to devise a way, I think, to change the whole dynamic of the thing, and I'm not sure how you would do that and allow the public to participate, have voting to banish somebody and all the rest of it. Same thing's going to happen, isn't it?
+Well, if there is another Big Brother, and I guess there is going to be, they're going to have to devise a way, I think, to change the whole dynamic of the thing, and I'm not sure how you would do that and allow the public to participate and have voting to banish somebody and all the rest of it. Same thing's going to happen, isn't it?
 
 [00:55:27] Burt Kearns:  
 I think they might stack the house with a lot more Will Megas. Might be a whole house of Will.
@@ -2448,7 +2448,7 @@ Well, they called me their secret weapon. Basically, working the same stuff you 
 Most definitely. There's a new film that's coming out in about two weeks called 15 Minutes. It's a Robert De Niro movie, and it is about two killers who come over from Russia and document all of their killings with a home video camera, and then sell it to a TV show.
 
 [02:34:18] Caller 11:  
-Unbelievable! Geez, yeah, I've been doing this for a while too, and there's a lot of times where we see celebrities doing things that would actually destroy their careers, and you have to back out then. I'm sure you probably run those same circumstances, right?
+Unbelievable! Geez, yeah, I've been doing this for a while too, and there's a lot of times where we see celebrities doing things that would actually destroy their careers, and you have to back out then. I'm sure you probably were in those same circumstances, right?
 
 [02:34:29] Burt Kearns:  
 Oh, sure.
