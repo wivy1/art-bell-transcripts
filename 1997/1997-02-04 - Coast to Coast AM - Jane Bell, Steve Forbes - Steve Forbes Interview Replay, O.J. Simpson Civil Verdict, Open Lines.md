@@ -4832,7 +4832,7 @@ Sure. Well, here's Mike.
 [03:11:37] Art Bell:  
 In other words, I'm hedging my bet. Hold on, we'll come back to you after the break.
 
-[03:11:58] Unknown Speaker 4:  
+[03:11:58] Unknown Speaker 4 (recording):  
 This is CBC.
 
 [03:12:12] Unknown Speaker 11 (recording):  
