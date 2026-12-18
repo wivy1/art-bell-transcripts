@@ -1840,10 +1840,10 @@ Hello, Felix.
 Yeah, I really hate it that I can't hear the responses that, you know, hey, they cut the show off.
 
 [02:49:07] Art Bell:  
-Well, they went to their morning show, I suppose. There. Do you have a question for Whitley? yes, I have
+Well, they went to their morning show, I suppose. There. Do you have a question for Whitley?
 
 [02:49:13] Caller 10 (Felix):  
-A question and a comment.
+Yes, I have a question and a comment.
 
 [02:49:15] Art Bell:  
 All right, go ahead.
