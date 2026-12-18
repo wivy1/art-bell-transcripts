@@ -253,7 +253,7 @@ It is, and I know why the day after tomorrow is such a political hot potato. I k
 I agree. It is indeed, and what is again so worrisome about it is the fact that we have the consensus is that the film is really an exaggeration for effect. It's a piece of fiction in order to point out a dangerous possibility, but one that is going to unfold over a ten year period, which somehow or another kind of takes the air out of it. I it you know it's again you know we can put it off, we can put it off, but the reality is this that we need to go back to that 5,200-year period and find out what was going on. We know actually a good bit about it. That the scientist who made this discovery said the plant had to be captured by a very large snowfall, a snowfall and climate change that began very abruptly, fast enough to capture the plant, that is to quick freeze it, but not kill it. He said that is astounding. Now we know what happened. A lot was going on then. We know that there was an incredible drought all through the whole tropical belt of this planet at that period in time. A drought so devastating that human beings gave up their nomadic existence and began to aggregate in small groups in what became cities near places where there was still water. In other words, whatever it was, we're still experiencing the effects of it because this is when we began to start living in cities. That's how devastating this was.
 
 [00:26:56] Art Bell:  
-Well, you know, I'm not real good at either at suggesting what might have done this, but you do a great deal of flying, don't you? You've been to Europe a few.
+Well, you know, I'm not real good at either at suggesting what might have done this, but you do a great deal of flying, don't you? You've been to Europe a few years ago.
 
 [00:27:06] Whitley Strieber:  
 Yeah, a lot, all over the place.
@@ -298,7 +298,7 @@ Science fiction.
 Well, I hope it is too. But I mean, as of right now, it is a science fiction movie. I mean, they're not presenting.
 
 [00:31:48] Whitley Strieber:  
-They're presenting it as saying that it's based on the reality of sudden climate change, but it's a fictional version of it. That's what they think. I think they're wrong. I think it's quite a real.
+They're presenting it as saying that it's based on the reality of sudden climate change, but it's a fictional version of it. That's what they think. I think they're wrong. I think it's quite a real version of it.
 
 [00:31:58] Art Bell:  
 I know you do, but here's what I think. I think that inside a lot of people who are listening to us tonight, Whitley, there is a sort of a sixth sense that's telling these people that it could happen, and that's what differentiates this from aliens in large ships beaming, you know, destroying cities and the rest of it. That's so implausible, as compared to this. That this is just a little too close to possible reality, and it really gives people the heebie-jeebies.
