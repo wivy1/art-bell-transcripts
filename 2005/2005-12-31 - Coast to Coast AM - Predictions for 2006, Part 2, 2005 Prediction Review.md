@@ -1731,7 +1731,7 @@ Pretty good. Happy New Year!
 Thank you.
 
 [01:21:02] Caller 32:  
-I started out listening to you last night, and naturally I fell asleep, thinking, "Geez, I sure wish I could come up with something." So anyhow, I woke up, and so I just kind of came to me. Okay, two thousand six will be the period of the great and dreadful day of the Lord, and increasingly evident that it is the beginning of the great tribulations.
+I started out listening to you last night, and naturally I fell asleep, thinking, "Geez, I sure wish I could come up with something." So anyhow, I woke up, and so this kind of came to me. Okay, two thousand six will be the period of the great and dreadful day of the Lord, and increasingly evident that it is the beginning of the great tribulations.
 
 [01:21:30] Art Bell:  
 That's quite a bit to come to you. How did that happen? I mean, it just washed over you. A voice spoke to you, or just what?
@@ -3139,7 +3139,7 @@ Well, because it's going to be on the PlayStation, you know they're going to be 
 Yeah, yeah, yeah.
 
 [02:15:06] Caller 60 (Wayne):  
-But the problem is with the media. That's why they're having trouble getting media that will write. It's the laser can write those super small tracks. Is how they get the huge write amounts.
+But the problem is with the media. That's why they're having trouble getting media that will write. If the laser can write those super small tracks, that's how they get the huge write amounts.
 
 [02:15:16] Art Bell:  
 Yes.
