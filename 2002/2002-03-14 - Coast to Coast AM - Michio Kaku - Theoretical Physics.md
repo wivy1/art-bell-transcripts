@@ -244,7 +244,7 @@ That's considered impossible. That means that things could travel faster than th
 Or here on Earth as well, somewhere else here on Earth, or
 
 [00:19:28] Michio Kaku:  
-Even here under two places on Earth.
+Even here on Earth, two places on Earth.
 
 [00:19:30] Art Bell:  
 This is a whole non-local argument. Now, let me ask you this: I have interviewed our own government had this this remote viewing program going on for twenty years. You know, a taxpayer expense. They had remote viewers trying to visualize gas canisters in Iraq and all those sorts of things. And there was some success with it, some level of success, despite what has been said about it. There was success, and the remote viewers claim that their information comes from this non-local everything. You know that that everything is connected, and that their information flows from this this what would you call it? This non-locality.
@@ -298,7 +298,7 @@ And if you make a measurement on the left-hand beam, and the measurement says it
 Right.
 
 [00:22:11] Michio Kaku:  
-And you can do that with an ordinary polarized UV at a drugstore.
+And you can do that with an ordinary polarizer you buy at a drugstore.
 
 [00:22:14] Art Bell:  
 Okay.
@@ -703,7 +703,7 @@ And so when the internet gradually becomes a learning machine, and it learns so 
 I know, but but but but you will have gone too far, and you will not be able to pull the plug because there is no single plug.
 
 [00:46:49] Michio Kaku:  
-Well, that's the problem. We're going to be very dependent on it. Whole cities, whole cities will have their plumbing, their sewage system, their electrical output connected to this internet, right?
+Well, that's the problem. We're going to be very dependent on it. Whole cities, whole cities will have their plumbing, their sewage systems, their electrical output connected to this internet, right?
 
 [00:46:58] Art Bell:  
 Yeah.
@@ -1167,7 +1167,7 @@ However, he's now retracted that statement. His wax image may keep on saying tha
 Or a black hole.
 
 [01:16:56] Michio Kaku:  
-Or black hole. Either you have lots of negative energy or positive energy. Black hole would have lots of positive energy, for example, and you would have to be probably in a very advanced type two or more likely type three civilization before you can manipulate and play with black holes the same way that we play with billiard balls on a table. Once you have that kind of power, that you can juggle black holes, then perhaps you can have gateways to the past. Okay. So and again, we think that going through a black hole, you disintegrate, you die, you don't go through. But actually, black holes are spinning, and they're spinning very rapidly. We photograph over fifty of them now with the Hubble Space Telescope, and they're spinning very rapidly, so that the black hole does not collapse to a dot. It collapses to a ring, a ring of neutrons. And this ring of neutrons is spinning very rapidly. That's why it doesn't collapse. Centrifugal force prevents it from collapsing. And as you fall through the ring, you're falling through the looking glass, the looking glass of Alice, which connects Oxford, the countryside of Oxford to Wonderland,
+Or black hole. Either you have lots of negative energy or positive energy. Black hole would have lots of positive energy, for example, and you would have to be probably in a very advanced type two or more likely type three civilization before you can manipulate and play with black holes the same way that we play with billiard balls on a table. Once you have that kind of power, that you can juggle black holes, then perhaps you can have gateways to the past. Okay. So and again, we think that going through a black hole, you disintegrate, you die, you don't go through. But actually, black holes are spinning, and they're spinning very rapidly. We photographed over fifty of them now with the Hubble Space Telescope, and they're spinning very rapidly, so that the black hole does not collapse to a dot. It collapses to a ring, a ring of neutrons. And this ring of neutrons is spinning very rapidly. That's why it doesn't collapse. Centrifugal force prevents it from collapsing. And as you fall through the ring, you're falling through the looking glass, the looking glass of Alice, which connects Oxford, the countryside of Oxford to Wonderland,
 
 [01:18:02] Art Bell:  
 Just like Contact, the movie.
@@ -1197,7 +1197,7 @@ And my, I actually have two questions. Is that all right?
 Sure.
 
 [01:18:33] Caller 1:  
-Yeah, my first question was about quantum computers. Would there possibly be, say, you know, quantum computer that could use millions or billions of atoms that could actually use extreme abstract calculations, some normal computers can't do. Solve, say, like the unified field theory or something in a couple of microseconds.
+Yeah, my first question was about quantum computers. Would there possibly be, say, you know, quantum computer that could use millions or billions of atoms that could actually use extreme abstract calculations, something normal computers can't do. Solve, say, like the unified field theory or something in a couple of microseconds.
 
 [01:18:53] Art Bell:  
 Right.
