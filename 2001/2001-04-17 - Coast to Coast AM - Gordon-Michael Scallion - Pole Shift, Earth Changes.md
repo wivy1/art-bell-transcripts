@@ -1124,10 +1124,10 @@ So then they're instructional.
 Yes.
 
 [02:04:25] Art Bell:  
-Well, so far we're not doing really good at picking up the book and studying because we haven't quite deciphered them. I'll hold on. We're already at the top of the hour, Gordon. You good to go?
+Well, so far we're not doing really good at picking up the book and studying because we haven't quite deciphered them. Hold on. We're already at the top of the hour, Gordon. You good to go?
 
 [02:04:36] Gordon-Michael Scallion:  
-Yes, good to go.
+Yes, I'm good to go.
 
 [02:04:36] Art Bell:  
 All right. All right. Stay right there. Gordon-Michael Scallion is my guest. I'm Art Bell, and this is Coast to Coast AM. Morning.
