@@ -433,13 +433,13 @@ Ah, yes. Well, now that's the ancient astronaut theory. Let's just consider the 
 Okay.
 
 [00:46:02] Richard L. Thompson:  
-Either they did it on their own, the way we did. Now, what is the minimum thing you would have to do? We're talking about advanced astronomy, and I can still go in later into the story about the connection with Egypt that we just mentioned.
+Either they did it on their own, the way we did. Now, what is the minimum thing you would have to do? We're talking about advanced astronomy, and I can still go in later into the story about the connection with Egypt that we just mentioned-
 
 [00:46:18] Art Bell:  
 Right.
 
 [00:46:18] Richard L. Thompson:  
-Before, but there you're talking about Earth measurement, which, in modern terms, basically what you need are good telescopes. You have to make a telescope, and you have to have some kind of calibrated device for sensitively measuring what direction it's pointing in.
+before. But there you're talking about Earth measurement, which, in modern terms, basically what you need are good telescopes. You have to make a telescope, and you have to have some kind of calibrated device for sensitively measuring what direction it's pointing in.
 
 [00:46:37] Art Bell:  
 Right.
