@@ -953,7 +953,7 @@ Yeah, quantum computers would be a kind of computer that would be based on a com
 In what explainable, understandable sense?
 
 [01:16:58] Brian Greene:  
-Well, the computers that we all use in our desks, generally, just to simplify things, do one operation after another.
+Well, the computers that we all use on our desks, generally, just to simplify things, do one operation after another.
 
 [01:17:05] Art Bell:  
 Right.
@@ -1115,7 +1115,7 @@ We don't know at the instant-that's the problem-but we do know...
 Or even prior to?
 
 [01:26:13] Brian Greene:  
-Prior to is even a more difficult question, we can come to if you want. But we do understand what they were a split second after.
+Prior to is even a more difficult question, we can come to that if you want. But we do understand what they were a split second after.
 
 [01:26:20] Art Bell:  
 All right. Well, we'll talk about that, and and then perhaps even speculate about before, if you can do that. There was not time. There were not things. There was nothing, and then there was the singularity, and then there was everything, right? And and all of that, except for the instant after. All of that prior to is a complete mystery to the best minds in physics, and one of those is my guest tonight. His name is Dr. Brian Greene. From the high desert in the middle of the night. I'm Art Bell.
