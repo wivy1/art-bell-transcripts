@@ -875,7 +875,7 @@ And it was clear looking at it on the TV and watching the video rewound several 
 Right.
 
 [00:47:45] Neil Slade:  
-He also struck me as being, you know, in person totally sincere, and I invited him over. He wasn't trying to sell me anything. I had just read about it, and you know, in the newsletter. So my impression from the very start was, this is a guy telling an honest story. Yeah.
+He also struck me as being, you know, in person totally sincere, and I invited him over. He wasn't trying to sell me anything. I had just read about it, and you know, in a newsletter. So my impression from the very start was, this is a guy telling an honest story. Yeah.
 
 [00:48:06] Art Bell:  
 Oh,
@@ -1001,7 +1001,7 @@ From the right, and I'm just from what I'm remembering, a lot of that was very s
 Yeah.
 
 [00:55:18] Neil Slade:  
-Well, this is something I have been looking very, very closely at. This I have not been able to find any holes in this whatsoever. Right. But here's where I'm. What I'm. Where I'm coming from. Now. One of the things I've really been investigating, along with this UFO thing this past month, is proof scientific proof of paranormal abilities.
+Well, this is something that I've been looking very, very closely at. This I have not been able to find any holes in this whatsoever. Right. But here's where I'm. What I'm. Where I'm coming from. Now. One of the things I've really been investigating, along with this UFO thing this past month, is proof scientific proof of paranormal abilities.
 
 [00:55:41] Art Bell:  
 Yes.
@@ -1019,7 +1019,7 @@ Really? Now I did not hear, but a small portion of the Geller show.
 Okay,
 
 [00:56:23] Neil Slade:  
-Well that it actually happened. Oh yeah, it actually on your show. Yeah, because I got the emails. Very interesting. That's very interesting. So I don't know what I am. What I'm here's what I'm getting. One of the very interesting things about Geller that I found out was that when he is all by himself, and I mean when he's sitting in a room by himself alone, he does not manifest these abilities, and he knows that, and he's observed this himself.
+Well that it actually happened. Oh yeah, it actually on your show. Yeah, because I got the emails. Very interesting. That's very interesting. So I don't know what I am. What I'm here's what I'm getting at. One of the very interesting things about Geller that I found out was that when he is all by himself, and I mean when he's sitting in a room by himself alone, he does not manifest these abilities, and he knows that, and he's observed this himself.
 
 [00:56:51] Art Bell:  
 Really?
@@ -1370,7 +1370,7 @@ I know who just sort of followed along, like I just did, and felt the same thing
 And you know, it always blows me away because, here's a letter I got from Kate.
 
 [01:19:59] Art Bell:  
-Yes. Hold on. We'll do the letter. All right. Break is coming up. We have to do these. I'm Art Bell. This is Coast to Coast AM. Once again, the very fascinating Neil Slade. Neil, you are about to read a letter or something.
+Yes. Hold on. We'll do the letter. All right. Break is coming up. We have to do these. I'm Art Bell. This is Coast to Coast AM. Once again, the very fascinating Neil Slade. Neil, you were about to read a letter or something.
 
 [01:20:15] Neil Slade:  
 Yes. Well, all getting around to my UFO experience, ultimately, the conversations with
@@ -1490,7 +1490,7 @@ It takes money.
 It takes a lot of money. Yes. And so not at that particular point yet, but all of the subjective data, all of the feedback, all of the research that Lingo did for many years, it all points to that. Yes, something is definitely happening here, and it is certainly within the realm of possibility, that we will be able to trace, we will be able to link the imaging of the imagery type of amygdala exercises with exactly the type of increase in blood flow to the frontal lobes and the decrease in the fight or flight types of responses. But every indicator that we have subjectively points to that at this point, anyway. And you know, just the basic tenets of neuroanatomy say that this is certainly possible, if not extremely likely, and so forth.
 
 [01:31:21] Art Bell:  
-I want to talk for a second about the nature of the brain, if you wouldn't mind. It's going to get off on sort of a limb here, but I had a really profound experience recently, Neil. Really, really profound. Maybe you heard it. You know, I know you listen to the show sometimes. Did you hear the show with Pam?
+I want to talk for a second about the nature of the brain, if you wouldn't mind. It's going to get off on sort of a limb here, but I've had a really profound experience recently, Neil. Really, really profound. Maybe you heard it. You know, I know you listen to the show sometimes. Did you hear the show with Pam?
 
 [01:31:46] Neil Slade:  
 I don't think so.
