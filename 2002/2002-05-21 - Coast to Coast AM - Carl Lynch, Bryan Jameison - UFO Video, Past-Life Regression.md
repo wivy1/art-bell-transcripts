@@ -1640,7 +1640,7 @@ Because I didn't like the responsibility of making decisions for people. In othe
 That's very interesting.
 
 [01:47:53] Bryan Jameison:  
-Yeah. Whoever wrote from Florida really should go back to his Bible and read a little more thoroughly, because there are definite indications that Jesus believed in reincarnation. As a matter of fact, he could not have been the Messiah if there was no such thing as reincarnation, and that's something most Christians are totally unaware of.
+Yeah. Whoever wrote from Florida really should go back to his Bible and read it a little more thoroughly, because there are definite indications that Jesus believed in reincarnation. As a matter of fact, he could not have been the Messiah if there was no such thing as reincarnation, and that's something most Christians are totally unaware of.
 
 [01:48:17] Art Bell:  
 Well, well, you know, but most Christians don't believe or have not been told that they will arise as did Christ.
@@ -1895,7 +1895,7 @@ Wow, your guest is holding up really good. You're playing devil's advocate reall
 Thank you.
 
 [02:02:15] Caller 4:  
-Because I know you. You always talk about. You always wonder about. You know, thinking, geez, is reincarnation? You know, you swing towards that a little bit yourself. But anyway, I was sort of wondering. There's something that happened to me a little while back. My friend he had a cat, and I've known him for years. And the cat used to stare at the fish tank for years. It just sit up in a certain spot and stare at the fish tank, watch the fish all the time. Right. It got old after a while. It passed away. Right. And they got rid of the fish. And then my friend he got a new cat, and it would sit in the same spot, stare at the area where the fish tank was for hours on end. And I told him, I said, look at that. What? There's nothing there. Staring just like the other cat. And I was wondering, does this pass on to our pet? Could do animals reincarnate? Because that was really eerie. Because the cat did it all the time.
+Because I know you. You always talk about. You always wonder about. You know, thinking, geez, is reincarnation? You know, you swing towards that a little bit yourself. But anyway, I was sort of wondering. There's something that happened to me a little while back. My friend he had a cat, and I've known him for years. And the cat used to stare at the fish tank for years. It just sit up in a certain spot and stare at the fish tank and watch the fish all the time. Right. It got old after a while. It passed away. Right. And they got rid of the fish. And then my friend he got a new cat, and it would sit in the same spot, stare at the area where the fish tank was for hours on end. And I told him, I said, look at that. What? There's nothing there. Staring just like the other cat. And I was wondering, does this pass on to our pet? Could do animals reincarnate? Because that was really eerie. Because the cat did it all the time.
 
 [02:03:00] Art Bell:  
 Oh, that's a great story. Apparently they do.
