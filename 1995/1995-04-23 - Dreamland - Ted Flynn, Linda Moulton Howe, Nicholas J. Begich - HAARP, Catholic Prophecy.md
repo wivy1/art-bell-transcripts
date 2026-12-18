@@ -567,7 +567,7 @@ There is generally fear around a great deal of these UFO sightings. There's disu
 [00:57:49] Art Bell:  
 That answers the question very well, indeed, Ted. Hold on, we're at the bottom of the hour. Ted Flynn is my guest. His book, The Thunder of Justice. If you'll get a piece of paper, we'll tell you how to get it in a moment.
 
-[00:58:22] Unknown Speaker 2:  
+[00:58:22] Dreamland return announcement:  
 Here's Art Bell.
 
 [00:58:23] Art Bell:  
