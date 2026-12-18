@@ -91,7 +91,7 @@ Yeah, brother.
 [00:20:21] Art Bell:  
 All right, Ed, hold on. My guest is Major Ed Dames. We're talking about what he seems to have predicted accurately. For our sun. I guarantee you. I just. I guarantee you. If anybody had said the sun would have this kind of activity years after the peak of the sun cycle, they'd have said he was nuts. And they did. And apparently, he's not. From the high desert, this is Coast to Coast AM.
 
-[00:22:29] Ross Mitchell:  
+[00:22:29] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:23:06] Art Bell:  
@@ -319,7 +319,7 @@ Good night.
 [00:41:53] Art Bell:  
 That's Major Ed Dames, or Doctor Doom, if you will. Coming up next in a moment, this is going to be a fascinating program. M. R. Franks is here. Mr. Franks sent me a book, and we're going to be talking about the universe and multiple realities and multiple dimensions. This is Coast to Coast AM. I'm Art Bell.
 
-[00:42:44] Ross Mitchell:  
+[00:42:44] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:44:01] Art Bell:  
@@ -1486,7 +1486,7 @@ I have no doubt about our ability in that regard. I question that just asking. I
 [02:07:18] Art Bell:  
 Well, right, but and I'm not saying that's all. I mean, they also chant and concentrate and pray for the sick and things like that that would seem more traditional to us. But they don't stop there. They pray to be the boss. They pray to be the CEO. They pray to be successful in business and life and all the rest of it. Their entire religion is wrapped around that concept, Professor. We're going to open the phone lines when we get back here in a few moments. And if you have questions for Professor Franks, and I bet you do, I wonder how much of this sunk in out there. I'm suspecting the latter hour or so, quite a bit. Really, the professor is telling us that so much of what we talk about on this program, it's all real. It's all true.
 
-[02:09:33] Ross Mitchell:  
+[02:09:33] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:10:11] Art Bell:  
