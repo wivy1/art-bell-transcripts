@@ -59,7 +59,7 @@ So, but you still you haven't answered my question. I mean, just sitting and obs
 I didn't, I wasn't bowled over, but I was already aware of the allegations of government secrecy and cover-ups, and I, A, don't know the details of the allegations, and, B, I am firmly convinced the government always doesn't always tell us the truth. That's true today as much as it probably was back then.
 
 [00:12:30] Art Bell:  
-Yeah, it absolutely is. That's right. I thought the text message was, but you know, kind of damning, in a way. I mean, some of the things said in there weren't exactly the story they were kneeling on there, huh? So the Sci Fi Channel contacted you because you're, I guess, in New Mexico. You're at the university and you're an archaeologist. So it makes sense they would go to you, right?
+Yeah, it absolutely is. That's right. I thought the text message was, but you know, kind of damning, in a way. I mean, some of the things said in there weren't exactly the story they were kneeling on there, huh? All right, so the Sci Fi Channel contacted you because you're, I guess, in New Mexico. You're at the university and you're an archaeologist. So it makes sense they would go to you, right?
 
 [00:12:57] William H. Doleman:  
 Well, pretty much because despite the unusual nature of the site and the reported unusual origin of the site, it's still essentially just like any other archaeological site. Something happened there and left physical evidence. The crucial difference is probably that most of the time when we go to an archaeological site, there's some evidence on the surface that it's there. Not always, though, but sometimes, usually there is. In this case, there wasn't, so we had to rely on the UFO researchers Don Schmitt and Tom Carey, who in turn are relying on eyewitness accounts and on having actually been taken there by eyewitnesses or people who knew the eyewitnesses and said, This is where it happened. This is where there used to be a mark in the ground, which is now covered up.
@@ -185,7 +185,7 @@ And so we put test pits in there. We also eventually used a backhoe to excavate 
 Yeah.
 
 [00:27:05] William H. Doleman:  
-But in the beginning, of course, all we had was the results of his survey, and it just tells us that there's something under the surface. And so we put test pits into that location. At the same time, we were also saying, okay, if animals buried stuff, maybe we should put test pits in places where we see evidence of animals burrowing, but not recently, longer ago. So we put a test pit in a couple of those things, and finally, figuring that you know, water runs downhill. Every geomorphologist and fluvial sedimentologist in the world knows that. Knows that generally speaking, sediments get carried from high places low places,
+But in the beginning, of course, all we had was the results of his survey, and it just tells us that there's something under the surface. And so we put test pits into that location. At the same time, we were also saying, okay, if animals buried stuff, maybe we should put test pits in places where we see evidence of animals burrowing, but not recently, longer ago. So we put a test pit in a couple of those things, and finally, figuring that you know, water runs downhill. Every geomorphologist and fluvial sedimentologist in the world knows that. Knows that generally speaking, sediments get carried from high places to low places,
 
 [00:27:46] Art Bell:  
 Right.
@@ -449,7 +449,7 @@ The first thing was that when I came back, about let's see, I got to look at a c
 Yeah.
 
 [00:40:31] William H. Doleman:  
-And half. And then I went back and looked at it more thoroughly on October the 11th, and then I did some final looking at it about a week after that. And finally, I worked up the nerves to kind of start scraping away at it and seeing what I could find. I ended up taking soil samples and stuff like that. And it mostly, when I first went back to it and after that, had faded. Second of all, some of the features that stuck out like sore thumbs in the photograph and when I originally looked at it had also somewhat disappeared. Now, first question: Did anybody go in there and fool with it besides me? I'm really certain that didn't happen.
+And a half. And then I went back and looked at it more thoroughly on October the 11th, and then I did some final looking at it about a week after that. And finally, I worked up the nerves to kind of start scraping away at it and seeing what I could find. I ended up taking soil samples and stuff like that. And it mostly, when I first went back to it and after that, had faded. Second of all, some of the features that stuck out like sore thumbs in the photograph and when I originally looked at it had also somewhat disappeared. Now, first question: Did anybody go in there and fool with it besides me? I'm really certain that didn't happen.
 
 [00:41:12] Art Bell:  
 All right.
@@ -1772,7 +1772,7 @@ I can't argue with you on that. You're absolutely right, in my opinion. That's m
 Well, where is this going? Has it gone as far as it's going to go?
 
 [02:20:05] William McDonald:  
-Or that depends on when the extinction point for each faction is. Remember, it's not a unified council out there. You've got different factions that are like tribes of Bedouins. They're just way more advanced than us, and they're out there looking after their own interests and their own survival. They got their own motherships. They've got their own, you know, raw resources for minerals, but they need us for liquid water and DNA in this sector of space.
+It really depends on when the extinction point for each faction is. Remember, it's not a unified council out there. You've got different factions that are like tribes of Bedouins. They're just way more advanced than us, and they're out there looking after their own interests and their own survival. They got their own motherships. They've got their own, you know, raw resources for minerals, but they need us for liquid water and DNA in this sector of space.
 
 [02:20:32] Art Bell:  
 Well, interestingly, though, we are, Bill, beginning to poison ourselves. We are beginning to change the weather. We're beginning to change our reproductive capabilities. California right now is experiencing a rash of autism that you just will blow your mind if you look into it. I mean, we're beginning to hurt our own DNA, in my opinion.
