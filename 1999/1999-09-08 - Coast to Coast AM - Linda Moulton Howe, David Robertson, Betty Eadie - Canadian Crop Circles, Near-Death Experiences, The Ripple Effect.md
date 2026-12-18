@@ -56,7 +56,7 @@ Do you think any human could have done that?
 No, no, it was too complex for a person to have done. They might have been able to draw it, like on a graph or on a piece of paper, but even that would have taken a lot of skill just to draw it out.
 
 [00:14:05] Linda Moulton Howe:  
-I talked with one of Clynt King's neighbors who lives about a mile south of the fields containing the pictograms. Carl Salt said one night in the middle of July he was up reading around 3 a.m. He looked out the window toward King's farm and saw a glowing object, the color of a red traffic light, moving up and down like an elevator above the trees between his property and Clynt King's.
+I talked with one of Clynt King's neighbors who lives about a mile south of the fields containing the pictograms. Carl Salt said one night in the middle of July he was up reading around 3 a.m. He looked out the window toward King's farm and saw a glowing object, quote, "the color of a red traffic light," unquote, moving up and down like an elevator above the trees between his property and Clynt King's.
 
 [00:14:31] Carl Salt (recording):  
 Like I'm looking at the back window now and over the tree lines. These trees are quite tall. They'd have to be probably 50, 60 feet in the air. And that object, from where I'm looking at now, would have to be pretty big. Like I would imagine, at least I don't know, 20 feet, 20 to 30 feet in height. So.
@@ -65,7 +65,7 @@ Like I'm looking at the back window now and over the tree lines. These trees are
 And was it circular or oval?
 
 [00:14:53] Carl Salt (recording):  
-No, I really couldn't distinguish. It was sort of like a arresting glow around this object, whatever it was. And it was like a light bulb almost. It was just like red light bulb going up and down again.
+No, I really couldn't distinguish it. It was sort of like a arresting glow around this object, whatever it was. And it was like a light bulb almost. It was just like red light bulb going up and down again.
 
 [00:15:04] Linda Moulton Howe (recording):  
 And so it went up and down again like an elevator?
@@ -89,7 +89,7 @@ Yes.
 And you compare it against the trees, how would you-
 
 [00:15:33] Carl Salt (recording):  
-Well, if you put your fingers up against a window now, I would say to be about the width of my two fingers, which is almost the width of the canopy of one of these large trees I can see now. So-
+Well, if you put your fingers up against a window now, I would say it would be about the width of my two fingers, which is almost the width of the canopy of one of these large trees I can see now. So-
 
 [00:15:43] Linda Moulton Howe (recording):  
 Okay.
@@ -107,7 +107,7 @@ Yes, yeah.
 That is pretty big.
 
 [00:15:55] Carl Salt (recording):  
-That is large. Yes, it is. It almost covers the top of the canopy of that tree that I'm looking at right now. Just went over the canopy of the tree and then came back and then started going down again. And then it went down and I didn't see the light again.
+That is large. Yes, it is. It almost covers the top of the canopy of that tree that I'm looking at right now. It went over the canopy of the tree and then came back and then started going down again. And then it went down and I didn't see the light again.
 
 [00:16:11] Linda Moulton Howe (recording):  
 And going down behind the trees, what would be behind those trees?
@@ -309,7 +309,7 @@ No, we haven't. We have 20, 30 kilometer winds is the highest we've had. You kno
 And I learned another thing tonight that Judy Arndt, when she was doing the survey, found swollen nodes on the plants, and she's taken some photographs of that, which we will be able to look at as well. And that, Art, begins to separate this formation into that category of physical effects on the plant that you can't make with boards or string anyway.
 
 [00:41:06] Art Bell:  
-David, I really, really want to thank- Do you want to just venture a guess for us, David, about what did this? You want to join the crowd and guess what did this to your field?
+David, I really, really want to thank you. Do you want to just venture a guess for us, David, about what did this? You want to join the crowd and guess what did this to your field?
 
 [00:41:19] David Robertson:  
 Well, I don't know. I've guessed a lot of things, but I guess when it comes right down to it, it's whatever you believe. If you believe it could be one thing, it could be that, and if you believe it could be something else, it could be that. But so far, I've left it with an open mind, and I haven't drawn any conclusions of what it is or who, or whatever did it, or what it is. But to me, it's got to be something. That a conclusion I have sort of kicked around the most is it has to be some higher intelligence than what we are, or something that somebody that's really got some higher form of transportation than what we have, or somebody that's designed something that the rest of the world don't, or the rest of the common people don't know about.
@@ -549,7 +549,7 @@ So, what you wanted to do is what happened?
 Exactly. I had this strong desire of love for them, and I wanted to be with them.
 
 [00:59:14] Art Bell:  
-And so what happened? There you were.
+And so it happened. There you were.
 
 [00:59:16] Betty Eadie:  
 And then I went actually, as I thought it. I looked around the room and I looked for a place to exit, which is another curious thought because wouldn't you naturally exit through the door?
@@ -576,7 +576,7 @@ I understood, and so I left.
 One more question on behalf of everybody who wants to know these things. As a spirit, Betty, when did you have - you had sight? You said you could see your husband, you could see your children, and what of yourself? I mean, what of yourself?
 
 [01:01:53] Betty Eadie:  
-At that time, I knew that I was whole, but I wasn't interested in myself. I felt that I had all of my body parts. I didn't look at myself until much later, when I went back to the hospital, and then I was drawn into this - by this energy into what then appeared to be like a tunnel, and I was drawn into this dark space. It was totally black. Now, before I had my experience, I was claustrophobic, and very frightened of darkness. I was raised in boarding schools, and Indian boarding schools, and that had taught me a lot of fear. So, under normal conditions, if I were in something dark, I would have absolutely panicked. But in this place, it was so filled with love, so nurturing, and so beautiful that I actually felt that I would prefer this place any other place that I had ever experienced, and then I felt I saw a pinpoint of light that pierced this blackness, and then I wanted to go to that light. It was my heart's desire to go to the light, and at that point, I begin to - I swirled and began to travel towards that light, going feet first. This is when I noticed that I had a spiritual body.
+At that time, I knew that I was whole, but I wasn't interested in myself. I felt that I had all of my body parts. I didn't look at myself until much later, when I went back to the hospital, and then I was drawn into this - by this energy into what then appeared to be like a tunnel, and I was drawn into this dark space. It was totally black. Now, before I had my experience, I was claustrophobic, and very frightened of darkness. I was raised in boarding schools, and Indian boarding schools, and that had taught me a lot of fear. So, under normal conditions, if I were in something dark, I would have absolutely panicked. But in this place, it was so filled with love, so nurturing, and so beautiful that I actually felt that I would prefer this place to any other place that I had ever experienced, and then I felt I saw a pinpoint of light that pierced this blackness, and then I wanted to go to that light. It was my heart's desire to go to the light, and at that point, I begin to - I swirled and began to travel towards that light, going feet first. This is when I noticed that I had a spiritual body.
 
 [01:03:28] Art Bell:  
 I see.
@@ -737,7 +737,7 @@ You know, about a week ago, a lot of people must have caught it. CNN actually di
 You know, Art, it amazes me that anyone could believe that that is where God would send anyone, because first He would send us down to Earth, remove from our memory that He even exists, place us in homes that are terribly dysfunctional, we have to go through life, through all of this corruption that is out there, and then go to hell because we didn't understand or know of Him.
 
 [01:24:39] Art Bell:  
-I know, but then there are some worse than others, and there are some bad people, Betty, there this world now, it may not be. I don't think God sends anybody to hell, but maybe in the end they send themselves.
+I know, but then there are some worse than others, and there are some bad people, Betty, in this world now, it may not be. I don't think God sends anybody to hell, but maybe in the end they send themselves.
 
 [01:24:52] Betty Eadie:  
 They certainly do, and many, many of these people, I was shown such - so many incredible things that I couldn't even write about them in Embraced or any of my books, because I'll tell you, I mean, it's been 26 years since I had the experience.
@@ -896,7 +896,7 @@ They lose their power, their energy, and it weakens.
 Yes.
 
 [01:42:24] Betty Eadie:  
-And so this is why it goes through. But actually, one of the things again that I was taught while I was there, and that is that these electrical waves, our voices, yours and mine right now, travel not only to radio, but it actually - the vibrations of our tones that we produce literally enter into every person on this earth.
+And so this is why it goes through. But actually, one of the things again that I was taught while I was there, and that is that these electrical waves, our voices, yours and mine right now, travel not only to radio, to radio, but it actually - the vibrations of our tones that we produce literally enter into every person on this earth.
 
 [01:42:49] Art Bell:  
 A collective.
@@ -1298,7 +1298,7 @@ Well, of course, you're not going to hear too much new from me. I think just abo
 Earth changes, and there would be no escape.
 
 [02:10:14] Betty Eadie:  
-There is no escape from it, but except for that, we can make a difference in change in this world by changing, literally, changing our minds about it. But there will be, and I was shown massive panic. I was shown darkness that would come upon the earth. All the things that you have heard probably for eons about the earth, I was shown that that was a possibility. We have produced this negativity. This - it's a negative energy, and it's brought to the point of destruction.
+There is no escape from it, but except for that, we can make a difference in changing this world by changing, literally, changing our minds about it. But there will be, and I was shown massive panic. I was shown darkness that would come upon the earth. All the things that you have heard probably for eons about the earth, I was shown that that was a possibility. We have produced this negativity. This - it's a negative energy, and it's brought to the point of destruction.
 
 [02:10:48] Art Bell:  
 Well,
