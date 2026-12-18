@@ -46,7 +46,7 @@ How are you this evening?
 Quite well, thank you.
 
 [00:25:37] Caller 1 (Paul):  
-Great. First, your topic. I think what I feel the last couple of years are already that the summers have gotten a lot hotter. The sun seems it seems to be hotter, and I do agree with what you're saying. I think something rash is going to happen. I feel.
+Great. First, your topic. I think what I feel the last couple of years, Art, is that the summers have gotten a lot hotter. The sun seems it seems to be hotter, and I do agree with what you're saying. I think something rash is going to happen. I feel.
 
 [00:25:53] Art Bell:  
 I can feel it coming. Yeah. I know it's coming. I just, I, all of me feels it. It's just one of those knowing things, which I wouldn't expect to mean much to you, but.
@@ -414,7 +414,7 @@ I'm a hypnotist for many years, and I have one subject that I put under, and she
 Why so?
 
 [00:46:56] Caller 5 (Dan):  
-Ah, well, she oh well, I'll explain a few of the things she comes up with, and I never suggest you know anything. In fact, she doesn't know who I am and the subject we're into. She's far away from. So the things that I've asked her about was what are the chemtrails. And she described the ships as being big airplanes with only windows up in the front. They weren't passenger.
+Ah, well, she oh well, I'll explain a few of the things she comes up with, and I never suggest you know anything. In fact, she doesn't know who Art Bell is, and the subject we're into. She's far away from. So the things that I've asked her about was what are the chemtrails. And she described the ships as being big airplanes with only windows up in the front. They weren't passenger.
 
 [00:47:21] Art Bell:  
 Now, now, why would you have reason to believe that under hypnosis or not, she would know what chemtrails are?
