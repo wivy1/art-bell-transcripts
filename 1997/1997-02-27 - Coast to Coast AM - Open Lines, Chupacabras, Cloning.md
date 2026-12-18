@@ -12,10 +12,10 @@ General Schwarzkopf, Norman, Iraqi War, Schwarzkopf, says he doubts that U.S. tr
 [00:21:00] Art Bell:  
 Is there a special woman in your life? If so, then she could sure use a bit of extra help around the house. I'm sure. Absolutely fresh clones is the answer. See your woman's eyes light up when she receives the Magunga shipment of fresh clones in a large triangular crate. More clones than she's ever seen. At Absolutely Fresh Clones, all they grow are clones. As far as the eye can see, they are a clone farm in Southern California. And when you call, they go out and harvest fresh clones. They place a huge selection of the best clones in a large triangular crate, which is then FedExed to you at the very next opportunity. all this for $399.95, which includes shipping and handling. Absolutely fresh clones guarantees their clones will be the freshest and largest shipment of clones that you can get. Their clones, the best workers money can buy. If their clones don't perform to your expectations, return them for a full refund, no questions asked. So, what are you waiting for? Get your special someone out there, out of the house, away from work, and give her clones. Smart guys know that when she has free time, they benefit. Call twenty four hours a day, one eight hundred two clone. That's one eight hundred two clones. Ha ha. We'll probably be right back. This is CBC.
 
-[00:22:49] Network Announcer:  
+[00:22:49] Network Announcer (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[00:23:14] Ross Mitchell:  
+[00:23:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell
 
 [00:23:48] Art Bell:  
@@ -474,10 +474,10 @@ Yeah, but you know, the the ocean with the magnetic lines of force of the Earth 
 [00:42:26] Art Bell:  
 That's correct. All right, sir. Thank you very much. It's very much like the whales with their low frequencies talking to each other. Take a break. We'll be right back. This is CBC.
 
-[00:43:40] Network Announcer:  
+[00:43:40] Network Announcer (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[00:44:56] Ross Mitchell:  
+[00:44:56] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:45:17] Art Bell:  
@@ -714,13 +714,13 @@ That is my question to you. Do you have any sources? I am. I am a letter writer,
 [01:05:17] Art Bell:  
 Well, obviously, begin, thank you, by contacting your state representatives. It's something that can be done, I believe, at the state level, to begin with. Then it may have to travel up the courts. But I've thought this for a very long time. You see, our civil system can be used to literally terrorize somebody financially, because you can charge anybody just about with anything, and they are then, of course, forced to defend themselves, unless they are without means, and then, of course. somebody of a lesser quality will be appointed to defend them. No, I think that the loser in these kinds of things ought to have to pay. And then, if you're really sure you've got a civil case of harm, you're going to bring a case. If you're really sure. But if you're not sure, or if it is frivolous in some manner, then you're not going to bring it because if you lose, you're going to have to cough up the money. And there is a case of somebody what having to cough up $21,000, which for the average person would force them to do exactly what she's doing, and that is put their house on the market, and it would ruin their lives. Now, you all think about it out there. Isn't that a good idea? Sure, bring a case. But if you lose, and the person is declared to be innocent, then you pay. Instead of just hoping you get a judgment, if you don't, well, you terrorize them with legal fees. Does not seem fair to me, and our justice system is about... supposed to be about being fair, right?
 
-[01:07:26] Network Announcer:  
+[01:07:26] Network Announcer (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:07:35] Art Bell:  
 Hi, I'm Art Bell. Survey says people love it, and I think you will too. We don't do your cookie cutter style talk radio. We don't sit here and bash for hours on end. Instead, we explore interesting, intriguing, strange, even bizarre topics. I'll tell you what, it's a lot of fun. It's different, and it's right here in the middle of the night. Art Bell interviews Dr. John Haaland, president of PEAR Incorporated, on psychokinesis. That's this weekend on Dreamland. This is Art Bell. If human beings only use a small portion of our brains, what makes us think we know it all? Just because we can't prove it yet does not mean it may not be so. Dreamland.
 
-[01:08:40] Ross Mitchell:  
+[01:08:40] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:09:28] Art Bell:  
@@ -1263,7 +1263,7 @@ Well, I said it earlier, and I really mean it. I'd be in jail, or I'd be up for 
 [01:32:38] Unknown Speaker 1:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[01:33:54] Ross Mitchell:  
+[01:33:54] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:34:17] Art Bell:  
@@ -1842,7 +1842,7 @@ Huh. I think he's had a bad experience. What do you folks think? This is CBC.
 [01:54:30] Unknown Speaker 2:  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[01:54:44] Ross Mitchell:  
+[01:54:44] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:55:29] Art Bell:  
@@ -2319,10 +2319,10 @@ Yes, it's very very cold.
 [02:14:38] Art Bell:  
 I've got you. Yeah, I've been up on Haleakalā. It's really a secret. All right, well listen, great hearing from you. Thank you for making my night. Okay. See you later. Now if I were a dictator, what do you think I would have done with all those callers who were anyone's paying attention to what I was trying to do, huh? Shredded. That's what with prejudice.
 
-[02:15:32] Network Announcer:  
+[02:15:32] Network Announcer (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[02:17:07] Ross Mitchell:  
+[02:17:07] Ross Mitchell (recording):  
 Call Art Bell toll-free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:17:29] Art Bell:  
@@ -2839,7 +2839,7 @@ All right then, stay right there. Austin, Texas. Once again, boy, we're lighting
 [02:35:14] Unknown Speaker 3:  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[02:36:48] Ross Mitchell:  
+[02:36:48] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:37:12] Art Bell:  
@@ -3396,7 +3396,7 @@ See you later. That'll do it. At least for this hour, and for some of you altoge
 [02:56:59] Unknown Speaker 5:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[02:58:29] Ross Mitchell:  
+[02:58:29] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:58:52] Art Bell:  
@@ -3982,7 +3982,7 @@ All right, we've got a break here at the bottom of the hour, and we'll be right 
 [03:18:08] Unknown Speaker 3:  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[03:18:44] Ross Mitchell:  
+[03:18:44] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:19:08] Art Bell:  
