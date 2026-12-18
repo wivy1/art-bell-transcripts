@@ -1819,7 +1819,7 @@ All right. We're going to hear from Dean Harrison now, and we're going to follow
 [02:37:31] Dean Harrison (recording):  
 The favorite means of death of animals by the Yowie: decapitation, a quick break of the neck, and bodily dismemberment. All those things don't sit very well with me.
 
-[02:37:42] Unknown Speaker 15 (recording):  
+[02:37:42] O'Connor (recording):  
 I was told we have kangaroos, wallabies, wombats, everything, but what I heard behind that bush is something I have never heard, and nor could I describe that roar to anybody. It was so menacing, so savage, and it was directed at me. It made the hair on my neck literally stand up. I break out into goose pimples every time I think about it.
 
 [02:38:09] Art Bell:  
@@ -2478,7 +2478,7 @@ Yes, and check your local listings. And June 25th at ten o'clock.
 [03:23:17] Art Bell:  
 All right. See if you can email that to me, and we'll get those times on again for the show, and we'll be right back with Peter.
 
-[03:23:59] Unknown Speaker 16 (recording):  
+[03:23:59] Unknown Speaker 15 (recording):  
 Art and special guest George Carlin.
 
 [03:24:03] George Carlin (recording):  
@@ -2490,7 +2490,7 @@ George, a twenty-five would turn entire continents over.
 [03:24:23] George Carlin (recording):  
 Ah, now you're talking, Art.
 
-[03:24:27] Unknown Speaker 16 (recording):  
+[03:24:27] Unknown Speaker 15 (recording):  
 Coast to Coast AM with Art Bell, weeknights on this station.
 
 [03:25:31] Art Bell (recording):  
