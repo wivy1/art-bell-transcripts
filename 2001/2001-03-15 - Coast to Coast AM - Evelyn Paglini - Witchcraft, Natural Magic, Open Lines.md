@@ -125,7 +125,7 @@ Where are you?
 I'm calling from North Providence, Rhode Island.
 
 [00:19:40] Art Bell:  
-Are you all right? You just changed phones.
+Are you? All right. You just changed phones.
 
 [00:19:43] Caller 3:  
 Absolutely, because you don't like radio phones, so I don't like them either.
@@ -566,13 +566,13 @@ Hello.
 I'd like to discuss chemtrails.
 
 [00:36:17] Art Bell:  
-Would you? All right. What do you want to say?
+Would you now? All right. What do you want to say?
 
 [00:36:21] Caller 11:  
 You were talking about aluminum and chemtrails. Aluminum and chemtrails. Yes. Right. You know, Alcoa makes atomized aluminum. Aluminum. Right.
 
 [00:36:33] Art Bell:  
-It's hard word to say aluminum. Yes, it is. Now, are you shutting down windows or just opening them?
+It's a hard word to say, aluminum. Yes, it is. Now, are you shutting down windows or just opening them?
 
 [00:36:43] Caller 11:  
 Well, actually, I was just opening them.
