@@ -318,7 +318,7 @@ We are obviously pleased and satisfied with the verdict. I just like to undersco
 [00:56:54] Jason Walker:  
 A jury has been selected for the trial of Oklahoma City bombing suspect Terry Nichols. On that panel, seven women and five men. Opening statements get underway Monday. A gag order in the Paula Jones sexual harassment suits against President Clinton. A judge has ordered attorneys from both sides to stop discussing the case outside the courtroom. This is USA Radio News. Congress being warned that much of America can expect a rather abnormally dangerous weather conditions this winter because of the weather system in the Pacific known as El Nino. Of the National Oceanic and Atmospheric Administration says there's still much to be learned about this weather phenomenon.
 
-[00:58:38] Unknown Speaker 1:  
+[00:58:38] Elbert W. Friday:  
 The El Nino situation that exists today is indeed being blamed for everything, and yet we have to be very careful that we don't overattribute meteorological and hydrological events to this particular pattern.
 
 [00:58:51] Jason Walker:  
@@ -1986,7 +1986,7 @@ All right, hold on. Stay right where you are. We're right in the middle of a two
 [03:55:37] Jason Walker:  
 USA Radio Network News. I'm Jason Walker. A verdict last night in the murder trial of British nanny Louise Woodward in suburban Boston.
 
-[03:56:01] Unknown Speaker 2:  
+[03:56:01] Unknown Speaker 1:  
 Is the defendant guilty or not guilty? Guilty. Guilty of what? Guilty of murder in second degree. Members of the jury, how could the verdict be recorded by the court? The chair has done their work. We say the defendant is guilty of second degree murder. So, say you
 
 [03:56:15] Jason Walker:  
