@@ -463,7 +463,7 @@ Well, Doctor Melvin Morse, I think he wrote a book a while back about titled "Pa
 [01:34:01] Art Bell:  
 Well, see, all right, see, the people who would debunk this kind of thing would say, well, sure. The more you thought about her, the more of an effect there was because you were manipulating, in essence. We've got a break. Your own brain to bring that on. Albert Taylor is my guest.
 
-[01:35:59] Ross Mitchell:  
+[01:35:59] Ross Mitchell (recording):  
 Want to take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS Very Large Signal, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:36:28] Art Bell:  
