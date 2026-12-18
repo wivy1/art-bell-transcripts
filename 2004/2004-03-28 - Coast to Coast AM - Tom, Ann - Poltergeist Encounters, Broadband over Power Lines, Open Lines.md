@@ -595,7 +595,7 @@ The FEMA filing was very strong. They essentially said, "Look, our receivers and
 After doing more research, Bell says he decided to take the case to his listeners, and he says the only way to do it is to point out the risk to their safety.
 
 [00:34:19] Art Bell (recording):  
-I don't think we're going to combat it by saying save ham radio. The public doesn't care enough, and I'm sorry to have to say that, but that's what I believe. I love ham radio. It's been my life. I've been ham since I was 12, but the greater, larger American public just doesn't care enough about ham radio. And if they think they can, you know, plug in their computer to the wall and have instant internet, that's a more attractive idea to them than the guy down the block with a tower in the air.
+I don't think we're going to combat it by saying save ham radio. The public doesn't care enough, and I'm sorry to have to say that, but that's what I believe. I love ham radio. It's been my life. I've been a ham since I was 12, but the greater, larger American public just doesn't care enough about ham radio. And if they think they can, you know, plug in their computer to the wall and have instant internet, that's a more attractive idea to them than the guy down the block with a tower in the air.
 
 [00:34:48] Mark Abramowicz (recording):  
 Bell says his mission is clear.
@@ -638,7 +638,7 @@ It is, and we're about to enter the unscreened underbelly of the genetic pool of
 
 Other than that, let's see what else is going on. White House in trouble on the 9/11 thing. Condoleezza Rice probably not going to testify. Gas prices. Oh, gas prices. Huh. Huh. Have you seen them in California. They're headed rapidly now toward the three-dollar gallon. And when we're at these kinds of prices for gas at this time of year in summer, the vacation period, which generally bumps another five cents or more to the cost, is just ahead of us. You know we're headed toward three bucks a gallon. So I guess we're about to have some kind of gas crisis.
 
-It looks like a whirling storm battered the coast of southern Brazil. This is a storm shouldn't even been there. It was a hurricane born off the coast of Brazil. They don't birth there, folks. They birth off the coast of Africa. But this one did, defying the scientists who say it can't happen. In fact, down in Brazil, the scientists are saying it's not a hurricane. Our scientists here in the U.S. are saying, "Oh, yes, it is." At least Category One winds, as high as 94 miles an hour. It has an eye. It has a traditional, from the satellite view, of a hurricane, and it has 90. Oh, it's a hurricane. It shouldn't be there, but it is there. And now in Brazil, it has killed. Our weather is, in fact, changing. So, no screeners, no safety nets. Let's rock. Hi there, you're on the air.
+It looks like a whirling storm battered the coast of southern Brazil. This is a storm, shouldn't have even been there. It was a hurricane born off the coast of Brazil. They don't birth there, folks. They birth off the coast of Africa. But this one did, defying the scientists who say it can't happen. In fact, down in Brazil, the scientists are saying it's not a hurricane. Our scientists here in the U.S. are saying, "Oh, yes, it is." At least Category One winds, as high as 94 miles an hour. It has an eye. It has a traditional, from the satellite view, of a hurricane, and it has 90. Oh, it's a hurricane. It shouldn't be there, but it is there. And now in Brazil, it has killed. Our weather is, in fact, changing. So, no screeners, no safety nets. Let's rock. Hi there, you're on the air.
 
 [00:48:43] Caller 1 (Richard):  
 Yeah, hi, Art.
@@ -2464,7 +2464,7 @@ No, no. But when I picked up the phone just now and said, "Hey, you're on the ai
 No, I've been because I've been on the phone with your last three, four callers. I've been. I thought there was, you know, I thought. Don't know if you could hear me, but I was talking anyway. And I thought they could hear me.
 
 [02:21:04] Art Bell:  
-I see. So you thought you were on there the whole time? I see. Well, you're just
+I see. So you thought you were on the air the whole time? I see. Well, you're just
 
 [02:21:08] Caller 24:  
 No, no. I knew I wasn't on the whole. I mean,
@@ -2940,7 +2940,7 @@ Well, I'm telling you right now, you better convert your talk into sitting down.
 What's going to happen with your allies? Like I'm from Canada, okay. I'm ex-military myself. I've used HF and I've communicated with your counterparts in the military. The Air Force air-to-ground system would be wiped right out. You're talking HF, VLF, everything gone. I just don't see how it can actually work.
 
 [02:46:08] Art Bell:  
-You and me both, brother. I don't. It's not make any sense. It's a terrible mistake, and what we need is enough time for the engineers who I know are in the FCC. Who are, you know, I had a guest from the American Radio Relay League on, and he said he knew some highly placed engineers in the Federal Communications Commission-they were just shaking their head about this. But you know, the leadership there is bent on doing this, and it's kind of like-you know-they have jobs and families. And but if you talk to the engineers, even at the FCC, they're just shaking their heads. What the hell are we doing? You know.
+You and me both, brother. I don't even know. It's not making any sense. It's a terrible mistake, and what we need is enough time for the engineers who I know are in the FCC. Who are, you know, I had a guest from the American Radio Relay League on, and he said he knew some highly placed engineers in the Federal Communications Commission-they were just shaking their head about this. But you know, the leadership there is bent on doing this, and it's kind of like-you know-they have jobs and families. And but if you talk to the engineers, even at the FCC, they're just shaking their heads. What the hell are we doing? You know.
 
 [02:46:52] Caller 32:  
 What are we going to do? Like, I know satcoms are nice to have, but you know, I mean, I've been a long-time listener. I've been following the solar flare situation and all that good stuff. And you turn around, you have to sit back and go, does this make real good sense?
