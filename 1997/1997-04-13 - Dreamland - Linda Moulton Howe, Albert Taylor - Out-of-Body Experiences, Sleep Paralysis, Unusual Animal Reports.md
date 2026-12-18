@@ -507,7 +507,7 @@ People who possess guns should be subjected to at least as much investigation, r
 [00:55:19] Unknown Speaker 1:  
 As far as non-violent crime that affects taxpayers, tomorrow the Attorney General is to say whether she'll appoint an independent investigator on campaign fundraising. A 21-year-old man has skillfully beaten all competitors, won big money and made history in Augusta, Georgia. Tiger Woods becomes the youngest and first Asian American and first African American to win a major golf tournament, the Masters. Woods tells CBS Sports black golfers like Lee Elders were on his mind.
 
-[00:55:43] Unknown Speaker 12 (recording):  
+[00:55:43] Tiger Woods (recording):  
 I was thinking about my family and what they've done for me and for the game of golf. And as coming up eighteen, I said a little prayer, said thanks, thanks to those guys.
 
 [00:55:53] Unknown Speaker 1:  
@@ -1210,7 +1210,7 @@ Appeared to be in the prime of his life too. I would imagine
 [01:47:47] Caller 4 (John):  
 He was. Yeah, yeah, he was just 46. I was 18.
 
-[01:47:50] Unknown Speaker 13:  
+[01:47:50] Unknown Speaker 12:  
 Wow.
 
 [01:47:50] Caller 4 (John):  
@@ -1282,7 +1282,7 @@ Today, my my whole mindset was never make a bogey. If I didn't make a bogey, the
 [01:52:46] Joe Vaughn:  
 That was from the CBS telecast in which Tiger Woods became the first African American and the first Asian American to put on the green jacket of the Masters champion. In the dining room of the Augusta National Golf Club, the meaning was not lost on Isaac Lee, who waits on a mostly white crowd.
 
-[01:53:01] Unknown Speaker 14:  
+[01:53:01] Unknown Speaker 13:  
 You somewhat get tied up and feeling depressed, like maybe you're less than a person, you know, because this is a former plantation, you know that. So I mean, in to see someone black that rides the cage, man, that's just awesome.
 
 [01:53:15] Joe Vaughn:  
@@ -1331,7 +1331,7 @@ Buy Levitron from this ad. I mean, it is available elsewhere, but we've got it a
 
 You can fly even longer and higher with the incredible Levitron Perpetuator and the awesome new Super Levitron. Now I've flown my regular Levitron, but I've not yet. I just got my new Super Levitron, so want to try that one. The perpetuator keeps your Levitron going darn near forever, and the Super Levitron uses very rare, a very rare mineral, iron boron magnet to fly. Get this, twice as high as the original. So get the most amazing technology currently available on our planet by calling 1-800-275-2877. One more time, that's 1-800-275-2877.
 
-[02:02:11] Unknown Speaker 15:  
+[02:02:11] Unknown Speaker 14:  
 You hear a lot of new and wild stuff listening to Art Bell. Now you can read about that stuff in After Dark, the official Art Bell newsletter. This color newsletter covers the juiciest and most delicious subjects that get talked about right here in the middle of the night. And it showcases the best of Art Bell's website. The newsletter captures the highlights from art shows and delivers them to your mailbox every month. After Dark contains color pictures, text from Art's hot interviews, how to order taped copies of Art's hot interviews, and much more. Subscribe today by calling toll free 1-800-917-4278. You'll get sixteen sizzling pages and twelve monthly issues for only thirty nine ninety five. For and a little more, call right now 1-800-917-4278 and start your collection of After Dark newsletters. Call toll free 1-800-917-4278. Call right now.
 
 [02:03:08] Art Bell:  
@@ -1553,7 +1553,7 @@ All right, you need an encore presentation of this gentleman and Elizabeth Clare
 [02:13:26] Art Bell:  
 Well, you know, a lot of my guests. When you when you think about it, range from Catholic priests to people who claim to remote view to people who soul travel, like Albert Taylor, and I have reason to believe they're all moving in the same plane.
 
-[02:13:42] Unknown Speaker 16:  
+[02:13:42] Unknown Speaker 15:  
 Yeah,
 
 [02:13:42] Art Bell:  
@@ -1757,7 +1757,7 @@ From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 [02:25:45] Art Bell:  
 Well, good evening. Good evening, everybody. Great to be here. My guest is fantastic. He is Albert Taylor. He has written a book called Soul Traveler. And by the way, if you want a copy of this program, and I can imagine you would, you can begin ordering it now by calling 1-800-917-4278. And I say that because I'm beginning to get faxes already asking me that. I can tell when it's a hot one that you want a copy of. So it's 1-800-917-4278 to get a copy. Give me a minute to tell you about magnetic water conditioning. Specifically, G M X. It works, and I know that you doubt it. Anybody in their right mind would doubt that magnetics, without machines, without chemicals, could condition your water. Certainly, I doubted it. But I'll give you the the most graphic example I've had. I've had it in my home three years, and it's been working there fine. When I bought this new spa for my bad back, I love this spa. It's made of composite materials. Nothing can hurt it. So anyway, I got it all installed, and I filled it up with water. know. Proud new owner, and I went out and the next day, and here's all of this white gunk all right at the waterline on the composite material, and I totally freaked out, and I called GMX and I said, "Quick, please help," and they sent magnetic arrays, and I put them on the output side of the water pump for the spa, clamped them on there, and 24 hours later I went back, and every single bit of that white gunk was gone, flat gone, and it has never been back since. Boy, was that a graphic demo. So here's the deal: you buy the magnets, you experience what I experienced, or you get your money back. If it doesn't work, you get your money back, pure and simple, guaranteed. The number is 1-800-406-0469. Once again, that's 1-800-406-0469, GMX. In today's world of shaky currencies, massive borrowing, and higher interest rates, it might be time to get a little old-fashioned with your money. Time to buy gold. Most investors know that gold is a good investment during times of inflation. Actually, gold is a hedge against all forms of economic uncertainty. Gold's value went up eight hundred percent during the inflationary seventies, fifteen percent during the market crash of eighty seven and seventy percent during the Great Depression. The Swiss refer to gold as the ultimate currency since it retains its purchasing power when all else fails. Eventually, all paper currencies inflate and fail. Even the celebrated Swiss franc has lost over fifty percent of its buying power since nineteen forty five. No paper currency is immune. Gold, on the other hand, will buy everything today that it bought twenty, fifty, even a hundred years ago. So, if you're uncomfortable about the ever growing government debt, perpetual deficits, rising taxes, and their effect on your personal net worth, it's time to face facts. Call North American Trading at 1-800-359-4255, and ask for their free information on buying gold safely and privately. Remember 1-800-359-4255 North American Trading, America's trusted name in private hard assets. You don't have to be rich to own gold, just smart. All right, I guess I'll go ahead and read this. Albert, you're going to enjoy this. Get a chuckle out of it, dear Art. I would not suggest that you try this OBE stuff. Given how many guys make comments about Ramona, I would suspect that the minute you left your body, there would be about a dozen, maybe a hundred others, just waiting to jump in. What I wonder is, would your radio program change? Could we tell the difference on this end? Good luck, Ramona. Signed, Kirk. So I suppose my earlier comment about Shannon now has come back to haunt me karmically.
 
-[02:30:13] Unknown Speaker 17:  
+[02:30:13] Unknown Speaker 16:  
 That's
 
 [02:30:14] Albert Taylor:  
@@ -1868,7 +1868,7 @@ Well, yes, definitely. The physical things I've been right one hundred percent o
 [02:33:20] Art Bell:  
 Ah.
 
-[02:33:20] Unknown Speaker 18:  
+[02:33:20] Unknown Speaker 17:  
 Now
 
 [02:33:21] Albert Taylor:  
@@ -1991,7 +1991,7 @@ Air
 [02:35:42] Art Bell:  
 With Albert Taylor. Hi.
 
-[02:35:44] Unknown Speaker 19:  
+[02:35:44] Unknown Speaker 18:  
 Hello.
 
 [02:35:45] Caller 14 (Jack):  
@@ -2180,7 +2180,7 @@ Well, hi, Mike.
 [02:44:05] Caller 18 (Mike):  
 I was just going to say it, or I have a comment, basically, that there was one one time that my girlfriend and I, who were both under the influence of LSD, while having sex, left our bodies.
 
-[02:44:17] Unknown Speaker 20:  
+[02:44:17] Unknown Speaker 19:  
 Well,
 
 [02:44:19] Art Bell:  
