@@ -411,13 +411,13 @@ But I will tell you one thing on this, Art. Jay Barbree from NBC News is a frien
 [00:42:11] Art Bell:  
 All right, Martin, hold on. We'll do our news break here at the top of the hour and be right back. The man knows how to tell a story, doesn't he? Martin Caidin, "Ghosts in the Air." More coming up.
 
-[00:42:29] Unknown Speaker 3 (recording):  
+[00:42:29] WTAZ BQ View promo (recording):  
 Attention, BQ fans. BQ has moved. Well, sort of anyway. You'll still be able to hear her from two to four afternoons here on Talk 102. But her show is actually on from 11 to 1. Confused? Anyway, if you want to call BQ, use your number from 11 to 1 and listen from two to four. The number is eight hundred five ten talk. So dial from eleven to one and listen from two to four at a regular time. It's the all new BQ View, sort of, on Central Illinois Talk Radio, Talk 102.
 
 [00:42:58] Bob Hirshon (recording):  
 A mystery of missing meteors. I'm Bob Hirshon, and this is *Why Is It?* In popular legend, some craters are rumored to have been caused by alien spacecraft crashing into the Earth. In fact, the craters do come from objects crashing in from outer space, comets and meteorites. But what Isler Coats of Metairie, Louisiana, wants to know is
 
-[00:43:19] Unknown Speaker 4 (recording):  
+[00:43:19] Unknown Speaker 3 (recording):  
 Why is it there are no meteors? What happens to the meteors when they make the crater?
 
 [00:43:24] Bob Hirshon (recording):  
@@ -441,7 +441,7 @@ How could people here think that he is so wonderful and a savior when he is a ty
 [00:45:30] Jan Johnson:  
 Castro tonight took his pitch for lifting the economic embargo on Cuba to a church in Harlem. He says Washington acts as though there is still a cold war. I'm Jan Johnson.
 
-[00:46:02] Unknown Speaker 5:  
+[00:46:02] Unknown Speaker 4:  
 One oh six.
 
 [00:46:32] Ross Mitchell (recording):  
