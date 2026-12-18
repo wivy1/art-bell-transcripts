@@ -1286,10 +1286,10 @@ I will, I will, I will discuss anything on any given night, sir. Do you wait a m
 What about you?
 
 [01:55:53] Art Bell:  
-Wait a minute. Do you hear? Do you hear Rush doing that? No, I
+Wait a minute. Do you hear? Do you hear Rush doing that?
 
 [01:55:57] Caller 7:  
-Do not.
+No, I do not.
 
 [01:55:58] Art Bell:  
 No, you do not.
