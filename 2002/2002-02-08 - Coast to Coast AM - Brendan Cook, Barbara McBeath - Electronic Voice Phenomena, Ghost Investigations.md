@@ -934,7 +934,7 @@ It's kind of like fishing.
 Exactly.
 
 [01:18:25] Art Bell:  
-That's interesting. Is there anything at all that either one of you have learned correlate with getting a lot of voices versus not even having a little tug on your line? In other words, the cycle of the moon, or the kind of weather that's going on, or the time of the month, or I don't know, whatever.
+That's interesting. Is there anything at all that either one of you have learned to correlate with getting a lot of voices versus not even having a little tug on your line? In other words, the cycle of the moon, or the kind of weather that's going on, or the time of the month, or I don't know, whatever.
 
 [01:18:45] Barbara McBeath:  
 I personally think that we get some of our best ones when it's cold.
