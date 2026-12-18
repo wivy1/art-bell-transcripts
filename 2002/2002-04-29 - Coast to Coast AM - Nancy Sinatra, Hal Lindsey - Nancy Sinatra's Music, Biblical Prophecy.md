@@ -110,7 +110,7 @@ Yeah.
 Yeah, the Irish, wonderful Irish musicians.
 
 [00:10:42] Art Bell:  
-Incredible. So it's obviously recognized as something incredibly classic. In fact, in a lot of ways now, Some Velvet Morning, as I played it, has received more attention than when it actually was released. In fact, all of your music just comes back, so it's like fall in love all over again.
+Incredible. So it's obviously recognized as something incredibly classic. In fact, in a lot of ways now, Some Velvet Morning, as I've played it, has received more attention than when it actually was released. In fact, all of your music just comes back, so it's like you fall in love all over again.
 
 [00:11:00] Nancy Sinatra:  
 Thank you. You know what? Part of it is that the arrangements were classic. They just never go out of style.
@@ -140,7 +140,7 @@ Yeah, yeah, yeah, and you know it when it's happening. You can feel it. It's jus
 I felt like that with a couple of the things we did for the new album, which when we were in the studio, the magic was there. The new tracks when we did Hotel California and 99 Miles from L.A., I got the same goosebumps. You know where the hair on your neck stands up.
 
 [00:12:31] Art Bell:  
-California Girls, the CD, right?
+California Girl, the CD, right?
 
 [00:12:34] Nancy Sinatra:  
 The CD, yes. It's called California Girl, based on the Brian Wilson California Girls song, and Brian sings on that with me. I felt like I was singing with the Beach Boys. He did like six parts, and Jeffrey Foskett, with whom he tours a lot now, does that real high voice. Jeffrey sang three times. It was just a huge vocal group. It's wonderful. I just love it.
@@ -482,7 +482,7 @@ I hate not knowing that.
 It was just it's another sort of it takes you off into a different place kind of song like some of that which you did. It just sort of takes you. That's what music does. It takes you off to a different place. Do you have comments on today's music? I mean, all the music you produced. Gosh, you know you can sing, you can tap your foot. It's real music. It has a melody. You can actually understand the words, even if at times perhaps not what they mean. You can understand every word sung now today, and I'm sure it's my age, and I'll be 57 in June. I really have a difficult time with about 90% of today's music. How about you?
 
 [00:41:28] Nancy Sinatra:  
-I can identify with a lot of it. I do enjoy some of the acts today, like Backstreet Boys and 'N Sync. I think wonderful, wonderful musicians, and I appreciate the almost like the MGM studio system that cranks these groups out. You know, I think it's great that they have all this preparation. I just wish, in my heart of hearts, that the music was better.
+I can identify with a lot of it. I do enjoy some of the acts of today, like Backstreet Boys and 'N Sync. I think wonderful, wonderful musicians, and I appreciate the almost like the MGM studio system that cranks these groups out. You know, I think it's great that they have all this preparation. I just wish, in my heart of hearts, that the music was better.
 
 [00:42:00] Art Bell:  
 Yeah, I'm with you all the way. Do you think that the pendulum will swing? Is it not inevitable, or is that just wishful thinking on the part of those who remember well? Will it come back the other way?
