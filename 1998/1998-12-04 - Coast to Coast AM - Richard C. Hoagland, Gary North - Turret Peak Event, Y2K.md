@@ -4,7 +4,7 @@
 **Guests:** Richard C. Hoagland, Gary North  
 **Topics:** Turret Peak Event, Y2K  
 
-[00:00:02] KSTP Announcer:  
+[00:00:02] KSTP Announcer (recording):  
 Rockies, and you're listening to AM 1500 KSTP.
 
 [00:00:28] Art Bell:  
