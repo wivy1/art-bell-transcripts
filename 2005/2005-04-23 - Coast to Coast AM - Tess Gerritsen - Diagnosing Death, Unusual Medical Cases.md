@@ -81,7 +81,7 @@ Yes, one month each way. One month earlier and one month later. They say it save
 Well, then why don't we extend it all together?
 
 [00:25:07] Caller 2 (Jim):  
-Why don't we just do it that way?
+That's right. Why don't we just do it that way?
 
 [00:25:08] Art Bell:  
 Keep it all year long.
@@ -207,7 +207,7 @@ It was because of the fuel crisis.
 Yes. You know, and why can't we live like that? I mean, we have a fuel crisis today, as far as I'm concerned. If you've bought gas lately, you know it.
 
 [00:32:56] Caller 6:  
-Oh Lord, tell me about it. It, you know, what it was is all the parents complained because little Billy and Susie had to stand out in the dark and wait for the school bus. I was living Chicago at the time, and it is dark there that time of year. But so what? Give them a flashlight. Put them on. Put some reflective clothing on them. I mean,
+Oh Lord, tell me about it. It, you know, what it was is all the parents complained because little Billy and Susie had to stand out in the dark and wait for the school bus. I was living in Chicago at the time, and it is dark there that time of year. But so what? Give them a flashlight. Put them on. Put some reflective clothing on them. I mean,
 
 [00:33:16] Art Bell:  
 That's right. That's what they make little LED lights for.
