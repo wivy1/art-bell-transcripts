@@ -5,7 +5,7 @@
 **Topics:** Triangle Sighting, UFOs, NASA Secrecy Claims  
 
 [00:00:00] Art Bell:  
-One moment, John Lear. Before I get to John, and we have in radio the luxury of a lot of time. John is on the line and able to hear what I'm saying right now. And I guess I'm going to begin this show with my experience, so it's out of the way. And I'm going to relate this experience to you because it really, in some ways, accounts for why John is here on this particular morning. Because when I saw what I saw this last Sunday, I picked up the phone the moment I hit the house and called John Lear's house. Unfortunately, at that point, got a tape, and related briefly my experience, and John called me the next day, and it was like a confession or something. I had to get all to John.
+One moment, John Lear. Before I get to John, and we have in radio the luxury of a lot of time. John is on the line and able to hear what I'm saying right now. And I guess I'm going to begin this show with my experience, so it's out of the way. And I'm going to relate this experience to you because it really, in some ways, accounts for why John is here on this particular morning. Because when I saw what I saw this last Sunday, I picked up the phone the moment I hit the house and called John Lear's house. Unfortunately, at that point, got a tape, and related briefly my experience, and John called me the next day, and it was like a confession or something. I had to get hold of John.
 
 So here's what happened briefly this last Sunday, and I will neither, if I'm able, add to it or detract from it. I'm going to tell you the story just as it happened. On my way home to a little town to the west of Las Vegas, about 60 miles to the west, called Pahrump, Nevada, and I was about a mile from home, and on a street that runs from east or east-west, and I was traveling east to west to intersect with a street that runs north-south, and would take me on the final leg home. It was about eleven. It was between eleven and eleven thirty. I'm sorry, I didn't really note the time that carefully, but somewhere in that window between eleven and eleven thirty, I should suspect about eleven fifteen or twenty would be my best guess.
 
@@ -110,7 +110,7 @@ I thought it was very interesting. It's about two or three years old, and I reme
 Right.
 
 [00:17:00] John Lear:  
-And he doesn't. It seems as though he remembers, you know, himself initiating the investigation into UFOs, but he doesn't remember that you know that I was on his program and I you know originally started. Not that I care one way or the other, but it would be nice for him to say once in a while. You know, John Lear was the one that originally piqued my interest and did the initial investigation on.
+And he doesn't. It seems as though he remembers, you know, himself initiating the investigation into UFOs, but he doesn't remember that you know that I was on his program and I you know originally started. Not that I care one way or the other, but it would be nice for him to say once in a while. You know, John Lear was the one that originally piqued my interest and did the initial investigation on this.
 
 [00:17:26] Art Bell:  
 Oh, John, I would say you are the great granddaddy of researchers in the UFO field.
@@ -203,7 +203,7 @@ The President of the United States makes decisions on information that is fed to
 So basically, that's how it goes. The president of the United States does not have a need to know to run the day-to-day stuff. He's merely a figurehead as far as running our country.
 
 [00:29:01] Art Bell:  
-All right, this implies then an ongoing, literally, I guess I hate to use the phrase because it's such a catchphrase, but a secret government, a government that transcends presidential administrations that come and go, and holds some very important information always to itself. About right?
+All right, this implies then an ongoing, literally, I guess I hate to use the phrase because it's such a catchphrase, but a secret government, a government that transcends presidential administrations that come and go, and holds some very important information always to itself. Is that right?
 
 [00:29:20] John Lear:  
 Certainly, and that was set up by President Truman in 1947. It was called the MJ-12. He initially appointed the 12 persons that were part of that secret government. They were various intelligence, military, and scientific personnel to basically study the recovered saucer and the implications of it.
