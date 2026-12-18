@@ -709,7 +709,7 @@ I think a lot of people could. I think people need to see evidence, and I think.
 And then some couldn't.
 
 [01:01:10] David B. Sereda:  
-And some couldn't, absolutely couldn't. But you know, now we found evidence of the great flood of the time of Noah, and we're now finding evidence of Atlantis. So the story is starting to unfold as we get closer to yet that same turning point that the Hopi elders spoke of, and I think that is why at this time in history there so many sightings of UFOs and what may possibly be actually are ancient gods and goddesses from other stars.
+And some couldn't, absolutely couldn't. But you know, now we found evidence of the great flood of the time of Noah, and we're now finding evidence of Atlantis. So the story is starting to unfold as we get closer to yet that same turning point that the Hopi elders spoke of, and I think that is why at this time in history there are so many sightings of UFOs and what may possibly be actually our ancient gods and goddesses from other stars.
 
 [01:01:39] Art Bell:  
 Oh, there is an interesting thought. Hold it right there. We'll be right back. It's the bottom of the hour. David Sereda and Dan Aykroyd are here. I'm Art Bell.
