@@ -160,7 +160,7 @@ Yes, well what I'm saying is this is built into the laws of physics.
 [00:19:47] Art Bell:  
 Oh I think you're right, Terence. We're at the bottom of the hour. I think you're exactly right, Terence. Stay right where you are. Oh, interesting, very interesting. Terence McKenna, from the Big Island of Hawaii, is my guest. I'm Art Bell, and this is CBC.
 
-[00:20:46] Ross Mitchell:  
+[00:20:46] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now, here again, Art Bell.
 
 [00:21:11] Art Bell:  
@@ -370,7 +370,7 @@ All right.
 [00:40:37] Art Bell:  
 Stay right there. This is CBC.
 
-[00:41:16] Ross Mitchell:  
+[00:41:16] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:38] Art Bell:  
@@ -484,7 +484,7 @@ Well, that's what it is, dimethyltryptamine. It occurs in a number of plant spec
 [00:59:37] Art Bell:  
 All right, all right, hold tight, Terence. We're at another break point. Stay put. We'll be right back to you. This is CBC.
 
-[01:00:16] Ross Mitchell:  
+[01:00:16] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:00:41] Art Bell:  
@@ -724,7 +724,7 @@ Okay.
 [01:20:32] Art Bell:  
 All right, Terence McKenna. Terence McKenna. Wow, is my guest. Are you listening from the high desert? I'm Art Bell, and this is the independent and sometimes very strange but fascinating CBC Network.
 
-[01:21:29] Ross Mitchell:  
+[01:21:29] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:21:52] Art Bell:  
@@ -885,13 +885,13 @@ There you go.
 [01:39:20] Art Bell:  
 All right, hold on, Terence. Rest, and when we come back, we'll tackle the second part of the question, which involves remote viewing and the realm in which that occurs. Fascinating stuff. Terence McKenna, right back. This is CBC.
 
-[01:40:06] Ross Mitchell:  
+[01:40:06] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:40:30] Art Bell:  
 Once again, here I am. Good morning, Terence McKenna is my guest, and oh, what a wide variety of reactions indeed we're receiving. To some, Terence is a heretic. He's dabbling in the black arts, witchcraft, magic, perhaps even the Antichrist. To others, this kind of reaction, Art. I'm a computer artist programmer. Consider myself a very intelligent person. I've been listening with absolute fascination. I think that your guest is right on the mark. It explains everything very succinctly. It's brilliant. Period. That's Dave in Milwaukee, and we'll get back to Terence in a moment.
 
-[01:41:34] Ross Mitchell:  
+[01:41:34] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:41:57] Art Bell:  
@@ -1185,7 +1185,7 @@ Yes, it rests on a foundation of chemical machinery. It is not simply the produc
 [01:59:54] Art Bell:  
 All right. Well, rest your chemical machine for a moment, and we'll come right back. Terence McKenna from the Big Island of Hawaii is my guest. We've got thirty more. If you've got a question, we've got phone lines. I'm Art Bell and this is CBC.
 
-[02:01:16] Ross Mitchell:  
+[02:01:16] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [02:01:40] Art Bell:  
@@ -1410,7 +1410,7 @@ Bye bye.
 [02:20:57] Art Bell:  
 Take care. From the Big Island of Hawaii, he's headed back up to his mountain, and me, I may be headed for the volcano. Who knows? That's H-C-E at well dot com. This is the American Independent CBC Radio Network. We'll be right back.
 
-[02:22:23] Ross Mitchell:  
+[02:22:23] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:22:45] Art Bell:  
@@ -1812,7 +1812,7 @@ And our conclusions are just our conclusions. They don't mean anything. Just lik
 [02:39:06] Art Bell:  
 Well, I know, but we also, at the same time, do not want to be blind to the possibility that there are avenues other than the ones we have yet traveled down. If you follow me, this is CBC.
 
-[02:40:47] Ross Mitchell:  
+[02:40:47] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:41:11] Art Bell:  
