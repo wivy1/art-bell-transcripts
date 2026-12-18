@@ -1065,7 +1065,7 @@ And we saw a what we thought was a meteor heading north to south, and it seemed 
 [01:01:12] Art Bell:  
 All right, well that's kind of a long shot, but look, I appreciate the report, sir. And Joyce, hold on. We'll be right back. We're going to discuss a little more about some of the UFO work that Joyce does in conjunction with Beyond Boundaries. This is CBC.
 
-[01:01:42] Unknown Speaker 2 (recording):  
+[01:01:42] TRN/CBC network ID (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:01:53] Art Bell (recording):  
@@ -1536,7 +1536,7 @@ Well, thank you, Art.
 [01:23:10] Art Bell:  
 Take care. That's Joyce Murphy. I'm Art Bell, and this is the American CBC Radio Network.
 
-[01:23:16] Unknown Speaker 3 (recording):  
+[01:23:16] Unknown Speaker 2 (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:24:41] Ross Mitchell (recording):  
@@ -1842,7 +1842,7 @@ Okay, great. So I'll stay tuned.
 [01:42:15] Art Bell:  
 All right, stay tuned. All right. Well, I've learned not to scoff at that which I hear of this sort. People in Arizona, what do you know about this? Is there any truth to it? Should we expect to see these people, this crew, this disappeared crew, drop from the skies like a mid-'50s automobile? Maybe a decade from now. What the hell's going on out there, anyway? Anybody in Arizona know what this man was talking about? I've certainly heard of some sabotage being committed against rail lines and trains, but nothing about entire crews disappearing. What is going on out there? From the high desert, right in the middle of high weirdness, this is CBC.
 
-[01:43:15] Unknown Speaker 4 (recording):  
+[01:43:15] TRN/CBC network ID (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:44:03] Ross Mitchell (recording):  
@@ -2324,7 +2324,7 @@ Fantastic.
 [02:02:39] Art Bell:  
 All right, take care. It deals with different topics. Tomorrow night, for example, Whitley Strieber is going to be here, and we're going to talk about the possibility of something hitting Earth, specifically an asteroid near Earth asteroids, and we're going to talk about something very worrisome, and that is the breakup of the Larsen ice shelf in the Antarctic. It's the damnedest thing you've ever heard. I've got from Sydney, Australia. I've got a story. Deep holes, cracks several miles long are spreading through an Antarctic ice shelf, and scientists who examine them predict the shelf will soon collapse. Two years ago, the northern section of the 620-mile-long Larsen ice shelf collapsed after a period of warmer than usual temperatures. They are now suggesting that one scientist said, quote, "It will be destroyed without any doubt." This is a scientist who has spent the past seven years observing that area, and he now believes the entire ice shelf is going to. So we're going to be talking about that tomorrow. And I don't mean to unnecessarily worry you, but this is a real story, strange but true. So Whitley Strieber here tomorrow night talking about near Earth asteroids, as well as this problem, apparent problem with the Larsen ice shelf. I know, folks, if it isn't the quickening, then what in the world is it? We're going to break here at the top of the hour. I'm Art Bell from the High Desert, the apparent new home of the Chupacabra. This is CBC.
 
-[02:04:54] Unknown Speaker 5 (recording):  
+[02:04:54] Unknown Speaker 3 (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:06:11] Ross Mitchell (recording):  
@@ -2825,7 +2825,7 @@ Well, I look. I don't. All right, thank you. I don't know for sure that the gove
 [02:24:34] Art Bell:  
 I am. We'll be right back.
 
-[02:24:46] Unknown Speaker 6 (recording):  
+[02:24:46] TRN/CBC network ID (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:25:31] Ross Mitchell (recording):  
@@ -3274,7 +3274,7 @@ Yeah. Pretty much.
 [02:44:30] Art Bell:  
 Okay. I think I've got it. I appreciate the call, sir. Seems like a lot of trouble to go through, doesn't it? All right. Well, it's the hour. We'll take a break here, and we will be back, I think. I'm Art Bell, and this is CBC.
 
-[02:44:59] Unknown Speaker 7 (recording):  
+[02:44:59] Unknown Speaker 4 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:46:29] Ross Mitchell (recording):  
@@ -3583,7 +3583,7 @@ For the fun of it? Not for the fun of it, but I don't. You know, I'm not sure wh
 [03:02:24] Art Bell:  
 All right, I know, I know. All right. Well, the last I heard with regard to Flight 800 is, once again, they're holding all three options open. Mechanical problems, a missile, blah blah blah. All options are being held open, according to the FBI. The story keeps changing. Well, we're going to break here. We'll be right back. You're listening to the CBC Radio Network. I'm Art Bell.
 
-[03:03:16] Unknown Speaker 8 (recording):  
+[03:03:16] TRN/CBC network ID (recording):  
 TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:03:54] Ross Mitchell (recording):  
