@@ -36,7 +36,7 @@ Sure. Well, I was glad to be able to get them up on your site. I don't think my 
 None of them do. Anyway, listen, Bonnie. You know, I know you seek out the deepest caves in the world, like a mountain climber has been asked so many times. Why? Why do you do this? Why do you go? I'm curious. Everybody's curious about what's in our earth, but I'm not so curious that I would go down into a cave 5 feet, much less 1,000 or 1,500. Not a chance. Why do you do this?
 
 [00:06:56] Bonnie Crystal:  
-Well, for me, it's one of those things that, as a child, I always wanted to go out and do things that the mommy wouldn't let me do. You know, "Don't go in that cave, Bonnie." You know, don't. But on the other hand, it's more than that. It's really that I grew up with the saying, you know, you go out there and go where no one's gone before, and to make the first steps into a world where no human is has seen before, or at least not seen alive after they did it.
+Well, for me, it's one of those things that, as a child, I always wanted to go out and do things that, that mommy wouldn't let me do. You know, "Don't go in that cave, Bonnie." You know, don't. But on the other hand, it's more than that. It's really that I grew up with the saying, you know, you go out there and go where no one's gone before, and to make the first steps into a world where no human is has seen before, or at least not seen alive after they did it.
 
 [00:07:36] Art Bell:  
 Yeah.
@@ -45,7 +45,7 @@ Yeah.
 I think that's fascinating for me, and it makes me feel like I'm more alive to experience it.
 
 [00:07:44] Art Bell:  
-Well, that's a good analogy. I mean, we know less what about what is below our feet than we do what's in space. We really haven't explored a great deal below our Earth. Now, why Peru? How high do you go in the Andes to get to these incredible caves?
+Well, that's a good analogy. I mean, we know less about what is below our feet than we do what's in space. We really haven't explored a great deal below our Earth. Now, why Peru? How high do you go in the Andes to get to these incredible caves?
 
 [00:08:03] Bonnie Crystal:  
 Well, our base camp for the last phase of the expedition was at 14,000 feet elevation.
@@ -222,13 +222,13 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Indeed, so my guest is a good friend of mine, Bonnie Crystal. She's a spelunker, presently in Peru, in Lima, Peru. She goes down into the earth, really far down into the earth, as far perhaps as a human can go in discovered caves. That's what she does. I don't know why. Well, I guess she just sort of told me it's not something I would do, but it sure is something I love hearing about. Well, as I mentioned, Bonnie's also a ham operator, a very devoted one, and she's a backpacker. Figures, right? That is someone who carries a radio on their back in a backpack and communicates on shortwave, and that's what she's taken down there with her. And believe it or not, she apparently heard me on the 75-meter band from way out in the middle of nowhere in Peru, and then on 18 meters, I guess. Is that right, Bonnie?
 
 [00:24:23] Bonnie Crystal:  
-Yeah, I heard your signal loud and clear from our base camp there and up in the highlands. It was coming through great.
+Yeah, I heard your signal loud and clear from our base camp there up in the highlands. It was coming through great.
 
 [00:24:31] Art Bell:  
 Yeah, it's great to hear, music to my ears. And we're going to try and communicate as you go back out. Now you're headed back out to go where? Another month out there? Where?
 
 [00:24:43] Bonnie Crystal:  
-Well, we're headed a little further north than we were before. We're going to be up in the Chachapoyan area. The Chachapoyans were pre-Inca civilization, and they still exist as a people as a culture. And not a whole lot was known about them until recently. But they lived in this area of where I found thousands of caves. And we're going to be up around 9,000 to 13,000 feet for our next camp, and possibly as high as 14,000 feet.
+Well, we're headed a little further north than we were before. We're going to be up in the Chachapoyan area. The Chachapoyans were pre-Inca civilization, and they still exist as a people as a culture. And not a whole lot was known about them until recently. But they lived in this area where I found thousands of caves. And we're going to be up around 9,000 to 13,000 feet for our next camp, and possibly as high as 14,000 feet.
 
 [00:25:21] Art Bell:  
 Nice.
