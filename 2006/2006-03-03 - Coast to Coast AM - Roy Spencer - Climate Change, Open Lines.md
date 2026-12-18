@@ -308,10 +308,10 @@ Right,
 Which would really reduce the timescale of of the events they find down there. So that's what has me skeptical.
 
 [00:32:43] Art Bell:  
-Well, if they look back, I guess in ice cores in in certain places, they can see when something apparently hit the Earth an asteroid and probably wiped out the dinosaurs. Some scientists or most. Well,
+Well, if they look back, I guess in ice cores in in certain places, they can see when something apparently hit the Earth an asteroid and probably wiped out the dinosaurs. Some scientists or most.
 
 [00:32:55] Roy Spencer:  
-But that's all indirect dating too. I think the only thing we have good dates for is known volcanic eruptions in specific years, you know, let's say a volcano back in fifteen thirty-two or something, when we have historical records of what happened. Otherwise, all you're doing is replacing one dating technique with another. You know, so the whole sixty-five million years thing, I don't trust a whole lot either.
+Well, but that's all indirect dating too. I think the only thing we have good dates for is known volcanic eruptions in specific years, you know, let's say a volcano back in fifteen thirty-two or something, when we have historical records of what happened. Otherwise, all you're doing is replacing one dating technique with another. You know, so the whole sixty-five million years thing, I don't trust a whole lot either.
 
 [00:33:17] Art Bell:  
 Uh huh. Okay. How good are our current satellites in terms of helping us try and decide who's right about this climate thing? How much? I guess they're of large assistance, right?
