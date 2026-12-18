@@ -947,7 +947,7 @@ Yes, many.
 What is your take on this? I mean, I can't even sleep. I guess that's why I'm up.
 
 [02:07:30] Art Bell:  
-Doctor, are those who have passed able to make use of electromagnetic media in the way she described?
+Okay. Doctor, are those who have passed able to make use of electromagnetic media in the way she described?
 
 [02:07:42] Laurie Nadel:  
 Well, there are many reports, and I said there's this whole field of what's called instrumental trans T-R-A-N-S communication or ITC, in which there have been many reports of loved ones sending messages through the telephone lines or through computers or you know other forms of electronic communication. I'm not saying that it's common, but there certainly is a lot of there are a lot of anecdotal reports, and there are experiments being done in Luxembourg, in Europe, and here, the United States as well.
