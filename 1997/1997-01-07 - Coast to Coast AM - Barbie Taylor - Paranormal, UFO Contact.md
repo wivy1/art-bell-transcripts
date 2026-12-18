@@ -694,7 +694,7 @@ Sure.
 [00:59:07] Art Bell:  
 Good. Because I'm feeling this is going to be interesting. I wonder if he was in another dimension. We'll be right back.
 
-[00:59:18] Unknown Speaker 1:  
+[00:59:18] Unknown Speaker 1 (recording):  
 This is the CBC Radio Network.
 
 [00:59:33] Art Bell:  
@@ -907,7 +907,7 @@ Well, see, I believe it can be all of the above. I don't think that those things
 [01:22:10] Art Bell:  
 Well, I have a feeling you're right, and I don't know. Stand by, Doctor. We'll be back to you. Which of the above is true? But one of them is, because clearly, very clearly, something really is going on. We'll be right back.
 
-[01:22:37] Unknown Speaker 2:  
+[01:22:37] Unknown Speaker 2 (recording):  
 Here again, Art Bell.
 
 [01:22:38] Art Bell:  
@@ -2869,7 +2869,7 @@ Maybe.
 [03:01:16] Art Bell:  
 We'll be right back.
 
-[03:01:28] Unknown Speaker 2:  
+[03:01:28] Unknown Speaker 2 (recording):  
 This is the CBC Radio Network.
 
 [03:01:31] Art Bell:  
