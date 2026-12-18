@@ -56,7 +56,7 @@ Yes, sir. Welcome back.
 Thank you. Where are you?
 
 [00:27:18] Caller 2:  
-Up here in the northeast, up in the Hudson River, Troy, New York.
+Up here in the northeast, up on the Hudson River, Troy, New York.
 
 [00:27:23] Art Bell:  
 Okay.
