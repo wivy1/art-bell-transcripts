@@ -266,7 +266,7 @@ Well, all right. Do either one of you think that what we're about to do tonight 
 I don't know that I would say dangerous, except that if they do figure out it's him, which we've taken great pains to make sure that they cannot figure out that it's him, I think he could lose his job.
 
 [00:18:29] Art Bell:  
-And if somebody comes to you with some sort of court order trying to get information on who he is based on what you reveal tonight, what would you do?
+And if somebody comes to you with some sort of court order trying to get information on who he is based on what you revealed tonight, what would you do?
 
 [00:18:38] Tiffany Brendt:  
 I just have terrible short-term memory problems, Art.
