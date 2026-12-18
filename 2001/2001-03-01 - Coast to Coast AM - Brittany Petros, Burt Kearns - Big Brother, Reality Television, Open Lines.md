@@ -651,16 +651,16 @@ Well, now I remember you had an opportunity to send Josh a message, and you had 
 Oh, funny!
 
 [00:37:48] Art Bell:  
-So, so then when you got out and you got to see all of this, you had an opportunity to give Josh a message, and you told him, as I recall, you could only trust. What did you say?
+So, so then when you got out and you got to see all of this, you had an opportunity to give Josh a message, and you told him, as I recall, you could only trust- what did you say?
 
 [00:37:58] Brittany Petros:  
-I said you can for sure trust Curtis and Eddie, and I have questions about the rest.
+I said, "You can for sure trust Curtis and Eddie, and I have questions about the rest."
 
 [00:38:04] Art Bell:  
 Uh-huh. Pretty strong message, actually.
 
 [00:38:06] Brittany Petros:  
-Yeah, and it was I was in a very difficult position because I had not yet seen the tapes. I hadn't had the benefit of being able to watch the live feeds. I mean, I left the show, went to New York, did a big press tour. I hadn't even seen the show being out. I have all my friends and family, everyone giving me their two cents, and for everybody you know that liked one house guest, somebody else hated them, and I couldn't get any information out of the behind the scenes people because they were all still working and they were supposed to be neutral. And it wasn't until the whole show was over and done, and all these freelance people went on to another job, then they started spilling the beans of stuff that they saw. So the general gist that I got was pretty much everybody thought Curtis and Eddie were trustworthy. And then I had, of course, my connection with Josh. So I was like, okay, those three.
+Yeah, and it was- I was in a very difficult position because I had not yet seen the tapes. I hadn't had the benefit of being able to watch the live feeds. I mean, I left the show, went to New York, did a big press tour. I hadn't even seen the show being out. I have all my friends and family, everyone giving me their two cents, and for everybody you know that liked one house guest, somebody else hated them, and I couldn't get any information out of the behind the scenes people because they were all still working and they were supposed to be neutral. And it wasn't until the whole show was over and done, and all these freelance people went on to another job, then they started spilling the beans of stuff that they saw. So the general gist that I got was pretty much everybody thought Curtis and Eddie were trustworthy. And then I had, of course, my connection with Josh. So I was like, okay, those three.
 
 [00:39:07] Art Bell:  
 Were you upset with George? I know when you came out of the house, your mom said you were the most popular. George had you voted out, and described a little what was going on in his hometown. That got to you for a while because in the AOL interview, you were obviously pretty upset about that.
