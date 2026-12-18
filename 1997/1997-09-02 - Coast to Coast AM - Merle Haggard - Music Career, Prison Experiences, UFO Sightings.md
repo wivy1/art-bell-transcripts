@@ -134,7 +134,7 @@ And but when I woke up in the hole and realized what was that, I made a turnarou
 And you could have been. You probably could have been in another timeline. You could have been. You know, some other. I believe there may be different timelines, and if there are, you could have made a different decision, go a whole different way.
 
 [00:16:44] Merle Haggard:  
-That's right. And I did make a decision to come out and do everything I could. I never was afraid of work. I came out, went to work as an electrician for my brother. I was twenty-two years old, and started playing four nights a week in a little bar in Bakersfield. And for $10 a night, and that was nineteen sixty. And then one thing led to another. By nineteen sixty-two, I was in Las Vegas working the best country band on the West Coast, Wynn Stewart. I worked there on East Fremont back in Las Vegas, which is a little town.
+That's right. And I did make a decision to come out and do everything I could. I never was afraid of work. I came out and went to work as an electrician for my brother. I was twenty-two years old, and started playing four nights a week in a little bar in Bakersfield. And for $10 a night, and that was nineteen sixty. And then one thing led to another. By nineteen sixty-two, I was in Las Vegas working the best country band on the West Coast, Wynn Stewart. I worked there on East Fremont back in Las Vegas, which is a little town.
 
 [00:17:23] Art Bell:  
 Yeah, that's when I lived there. It was about one hundred and fifty thousand. It's a million people.
@@ -188,7 +188,7 @@ Well, I tell you, I used to play twenty-one at Benny's place down there, and I a
 Oh yeah.
 
 [00:20:46] Merle Haggard:  
-And I remember one incident where Elvis was in town, and so he'd invited me and my band to come out, and I'd had won twenty-five thousand dollars Benny had two guys following me all the time, making sure nobody robbed me, because he knew I'd been up a long time, and I went out to the international and wound up getting robbed anyway. But it was one of the strangest things you ever heard of. I had the money sitting in front of me on a table. I was eating a steak and had it in an envelope. Was going to put it in a in the case for the show, and this money was laying on this table. And I went in to shave and I turned my face to do the right side of my face, and in that period of time, the butler or the waiter came in and wheeled that table out, don't you see? And when I turned back around and the table was gone, I hollered at the other people in the room there was a couple of girls, guitar players and things. They said, "No, we didn't take it." I ran out there and I opened the door, at the time I got to the door and looked at the table, I could see this guy running at the end of the hall, and he had the 25. I think it was 23-5, to be exact. That's what it was.
+And I remember one incident where Elvis was in town, and so he'd invited me and my band to come out, and I'd had won twenty-five thousand dollars Benny had two guys following me all the time, making sure nobody robbed me, because he knew I'd been up a long time, and I went out to the international and wound up getting robbed anyway. But it was one of the strangest things you ever heard of. I had the money sitting in front of me on a table. I was eating a steak and had it in an envelope. Was going to put it in a in the case for the show, and this money was laying on this table. And I went in to shave and I turned my face to do the right side of my face, and in that period of time, the butler or the waiter came in and wheeled that table out, don't you see? And when I turned back around and the table was gone, I hollered at the other people in the room there was a couple of girls and guitar players and things. They said, "No, we didn't take it." I ran out there and I opened the door, at the time I got to the door and looked at the table, I could see this guy running at the end of the hall, and he had the 25. I think it was 23-5, to be exact. That's what it was.
 
 [00:22:21] Art Bell:  
 So he'd been following you all along, just waiting.
@@ -875,7 +875,7 @@ I didn't like that, and I wanted when I went into the music business and started
 Twenty four years.
 
 [01:35:57] Merle Haggard:  
-With our own sound, and we're still together with we still have not they've not missed paychecks since 1965, and I'm really proud of the band. We have a great band, and we play everything. We play everything from blues to rock and roll to jazz and to uh country and pop. We play all sorts of music. We play Louisiana Cajun music. We call it Paul Cajun. We play reggae. We do it all, whatever is necessary.
+With our own sound, and we're still together with we still have not they've not missed paychecks since 1965, and I'm really proud of the band. We have a great band, and we play everything. We play everything from blues to rock and roll to jazz and to uh country and pop. We play all sorts of music. We play Louisiana Cajun music. We call it pop Cajun. And we play reggae. We do it all, whatever is necessary.
 
 [01:36:37] Art Bell:  
 I'm intrigued by reggae music.
@@ -1847,7 +1847,7 @@ Hello. Hello. Yeah, this is Brian from Ground Zero once again.
 Phoenix, huh?
 
 [02:43:43] Caller 8 (Brian):  
-Yeah, Phoenix. Okay. Anyways, this is actually kind of like a fantasy land for me. One, being with talking with Merle Haggard, being musician such as I am, and also talking with you again, Art, being a DJ such as myself here in Phoenix, really awesome thing to do. But I do have one question for Merle. I basically I don't know if you've heard me lately before, Art, but I did write a tune referring towards your book about the quickening, and it'll be done probably September 15. I'll send you a copy, and hopefully you'll like it. Thank you. I hope it's heavy, but you'll like it. But one question for Merle is, what do you think about Art's book, The Quickening El Nino in the Pacific, and possibly this upcoming winter, and all hell's basically going to break loose on the West Coast.
+Yeah, Phoenix. Okay. Anyways, this is actually kind of like a fantasy land for me. One, being with talking with Merle Haggard, being a musician such as I am, and also talking with you again, Art, being a DJ such as myself here in Phoenix, really awesome thing to do. But I do have one question for Merle. I basically I don't know if you've heard me lately before, Art, but I did write a tune referring towards your book about the quickening, and it'll be done probably September 15. I'll send you a copy, and hopefully you'll like it. Thank you. I hope it's heavy, but you'll like it. But one question for Merle is, what do you think about Art's book, The Quickening El Nino in the Pacific, and possibly this upcoming winter, and all hell's basically going to break loose on the West Coast.
 
 [02:44:44] Art Bell:  
 All right. Well, yeah, I don't think he's had a chance to read my book yet.
@@ -1970,7 +1970,7 @@ Janie Fricke.
 Was Janie Fricke.
 
 [02:53:17] Merle Haggard:  
-Janie Fricke, that came about is kind of an odd way it came about. I came into she had guess she had done a guest shot on a record previous to that song of mine called A Place to Fall Apart, and I came into town. She asked me to do a return guest shot on her record, and it was out among the stars. And I went over to do a couple of lines on it, and they just flipped over what I did, and wound up taking that piece of material away from her, and they did it right before my eyes, and I never forgive him for it. Forgive him for it was so cruel, they took that song away from her and gave it to me, and I'll always be apologizing to her for that. But it was a great piece of material, and they thought it was better for a man to sing it.
+Janie Fricke, that came about is kind of an odd way it came about. I came into she had guess she had done a guest shot on a record previous to that song of mine called A Place to Fall Apart, and I came into town and she asked me to do a return guest shot on her record, and it was out among the stars. And I went over to do a couple of lines on it, and they just flipped over what I did, and wound up taking that piece of material away from her, and they did it right before my eyes, and I never forgive him for it. Forgive him for it was so cruel, they took that song away from her and gave it to me, and I'll always be apologizing to her for that. But it was a great piece of material, and they thought it was better for a man to sing it.
 
 [02:54:13] Caller 10 (Bob):  
 Beautiful piece of music, and I that maybe Art gets a chance to listen to it. I think it'll be a one of his favorites to put in his favorite collection.
