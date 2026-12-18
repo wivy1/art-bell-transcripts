@@ -1262,7 +1262,7 @@ Really? Huh. That's a pretty good deal, a trial, huh?
 All right.
 
 [02:29:18] Art Bell:  
-All right. There you are, folks. Don't lose that number: 603-363-4164. Now, there's been, for a long time now, a really interesting controversy going on with respect to Mars, and scientists thought, no, there would not, could not possibly be life on Mars. Just couldn't possibly be. However, Arthur, Sir Arthur C. Clarke, of recent days has been coming out and saying pretty incredible things based on some new things that he's seen on Mars. This big glass worm he's been pointing to, and some other things that have led him to say he believes there is large life on Mars. From Clarke, that's really an incredible statement to make. Now he didn't say whether he believes they're there now or were once there. All he says is large life on Mars. That's really something from Clarke, and indeed, some of the artifacts we're beginning to see now on Mars are really, really curious. And I've never talked with you about Mars at all, as far as I recall. But I'd like to. What have you seen about Mars?
+All right. There you are, folks. Don't lose that number: 603-363-4164. Now, there's been, for a long time now, a really interesting controversy going on with respect to Mars, and scientists have thought, no, there would not, could not possibly be life on Mars. Just couldn't possibly be. However, Arthur, Sir Arthur C. Clarke, of recent days has been coming out and saying pretty incredible things based on some new things that he's seen on Mars. This big glass worm he's been pointing to, and some other things that have led him to say he believes there is large life on Mars. From Clarke, that's really an incredible statement to make. Now he didn't say whether he believes they're there now or were once there. All he says is large life on Mars. That's really something from Clarke, and indeed, some of the artifacts we're beginning to see now on Mars are really, really curious. And I've never talked with you about Mars at all, as far as I recall. But I'd like to. What have you seen about Mars?
 
 [02:30:39] Gordon-Michael Scallion:  
 Mars was important enough that I included a whole chapter on it in my book.
@@ -1277,7 +1277,7 @@ And it was based on a series of altered-state transcripts that I brought through
 That there had been.
 
 [02:31:34] Gordon-Michael Scallion:  
-And that triggered the conductor at that time, who was my wife Cynthia, to immediately change all of her questions that she had prepared in a highly different area that she was going in, and she just put those aside and felt it was really important. Her intuition was saying, "Follow this up."
+And that triggered the conductor at that time, who was my wife Cynthia, to immediately change all of her questions that she had prepared in the entirely different area that she was going in, and she just put those aside and felt it was really important. Her intuition was saying, "Follow this up."
 
 [02:31:52] Art Bell:  
 Yes.
