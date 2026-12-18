@@ -2947,7 +2947,7 @@ We certainly don't know that it was a hoax at all. No, absolutely not. What came
 I see.
 
 [02:35:39] Art Bell:  
-It's certainly you can depend on one thing. It sure as hell wasn't orchestrated by me or anybody for me or any of that ballooning that people sometimes think. If it was a hoax,
+It's certainly you can depend on one thing. It sure as hell wasn't orchestrated by me or anybody for me or any of that baloney that people sometimes think. If it was a hoax,
 
 [02:35:50] Caller 35:  
 However, you tell them not to do it.
@@ -3031,7 +3031,7 @@ Hello.
 Hey, promise you aren't going to think I'm nuts when I say this.
 
 [02:37:11] Art Bell:  
-Well, I don't. I can't fully promise. I'll make an effort. Okay, let's hear it.
+Well, I don't. I can't fully promise, but I'll make an effort. Okay, let's hear it.
 
 [02:37:16] Caller 36:  
 The guy that talked about the blood being the carrier of the soul.
@@ -3142,7 +3142,7 @@ Well, the ground's still so frozen that it can't thaw out unless it stays that w
 Ah. That's a strange Alaskan Christmas.
 
 [02:40:30] Caller 38 (Matt):  
-Well, it's probably HAARP, but I predict the Mississippi River Delta is in a flood so bad. It's too bad, but
+Well, it's probably HAARP, but I predict the Mississippi River Delta is going to flood so bad. It's too bad, but
 
 [02:40:41] Art Bell:  
 Mississippi floods, huh?
