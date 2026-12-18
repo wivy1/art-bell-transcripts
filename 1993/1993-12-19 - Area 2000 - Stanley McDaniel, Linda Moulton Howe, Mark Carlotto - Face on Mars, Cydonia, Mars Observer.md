@@ -198,7 +198,7 @@ Surely.
 [00:24:03] Art Bell:  
 Professor Stanley McDaniel is my guest. This is Area 2000.
 
-[00:24:12] Unknown Speaker 2:  
+[00:24:12] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:24:19] Art Bell:  
@@ -464,7 +464,7 @@ I have to say that I have taken the arguments against the object being artificia
 [00:52:46] Art Bell:  
 All right, professor, this is a point where we have to take a break for news at the top of the hour. That means five minutes to sit back and relax, and we'll be back at it. All right, stay right there, and we'll be back with Professor Stanley McDaniel right after the news. You're listening, of course, to Area 2000 from Las Vegas. I'm Art Bell. Glad you're with us this evening, and if you'll stay right there, there's a lot more to come.
 
-[00:53:30] Unknown Speaker 2:  
+[00:53:30] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown, this is KDWN, Las Vegas.
 
 [00:53:40] Art Bell:  
@@ -706,7 +706,7 @@ Surely.
 [01:18:27] Art Bell:  
 Stay right there, Professor. This is Area 2000 from Las Vegas.
 
-[01:18:36] Unknown Speaker 2:  
+[01:18:36] KDWN Station ID:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [01:18:46] Art Bell:  
