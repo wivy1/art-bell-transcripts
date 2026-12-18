@@ -2445,7 +2445,7 @@ All right, we're almost out of time, Al. But maybe one more wild card line. You'
 [03:49:06] Caller 16 (Richard):  
 Hello, Art. Richard in Kelso. I was hoping Mr. Taylor could explain what happened to me. I was having a vivid dream one night a couple years ago. I was dreaming I was at my old house where I grew up, ten miles away. I woke up. I was wide awake, and yet I was paralyzed. I couldn't move. I tried to yell into my wife. She couldn't. I mean, I couldn't get anything out. So I blinked my eyes, and suddenly I was back at my old house, ten miles away. I was still conscious that I was paralyzed, and I blinked my eyes, and I was back in my bedroom. I still couldn't move. I blinked my eyes again. I was back at the old house, ten miles away.
 
-[03:49:48] Unknown Speaker 6:  
+[03:49:48] Albert Taylor:  
 Wow!
 
 [03:49:49] Caller 16 (Richard):  
