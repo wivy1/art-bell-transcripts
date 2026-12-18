@@ -1076,7 +1076,7 @@ Right.
 And as we begin to the aging process that begins at birth, we begin to lose the qualities of that fifth element of DNA, and that many researchers now are believing is is responsible for the aging and diseaseing that we're seeing. So up to six percent of the cytosine bases at birth are of this fifth type of DNA. And this glyph is showing an altered DNA. And if we look at this as an embryonic image rather than as an alien or an off planet image, it may be telling us something very important about ourselves. And this context, when we look back at the glyphs that have occurred primarily in England and all over the world since 1994, there is a recurrent theme. Whether it's through the language of electronics or sacred geometry or planetary science and cosmology, all of them keep pointing back to us, telling us something about ourselves. And I think this particular glyph may just be a Rosetta stone of glyphs. And once we understand this, I think the others are going to make tremendously more sense to us.
 
 [01:01:03] Art Bell:  
-Well, with the intricate detail and sublime differences between what was sent and what has been received and now recognized as received, it almost seems impossible to me that human beings could have done this. I suppose it's got to be within the realm of possibility. But for me, it's easy, much easier to believe it's either a alien or b a message from time, either our own far past or our own distant future, or I don't know, almost anything other than a couple of guys with boards and chains. I just, I don't buy that. Do you?
+Well, with the intricate detail and sublime differences between what was sent and what has been received and now recognized as received, it almost seems impossible to me that human beings could have done this. I suppose it's got to be within the realm of possibility. But for me, it's easy, much easier to believe it's either A, alien, or B, a message from time, either our own far past or our own distant future, or I don't know, almost anything other than a couple of guys with boards and chains. I just, I don't buy that. Do you?
 
 [01:01:42] Gregg Braden:  
 Well, I don't buy that. And while I've seen from the air, I've seen glyphs, hoaxed, and from the air, they look pretty good. When you get up close, there's absolutely no comparison, Art. When you see the very fine delineation between the standing crops and where the glyph begins, and the interwoven nature, there are actually in one of our first books, Awakening to Zero Point, there is actually a photograph of this interwoven nature of the crops, and I just don't know how anyone could weave those stalks together to such a degree, covering so many acres in such a brief period of time, and do so so consistently. So it'll be interesting, I think, on this glyph when the researchers actually get there to test the seeds and see if the magnetic fluctuations are there, see if the microwave fluctuations are there, and I think we'll know more about that.
@@ -1085,13 +1085,13 @@ Well, I don't buy that. And while I've seen from the air, I've seen glyphs, hoax
 No doubt. If you had to make a guess right now, a hoaxster, or aliens, or human beings, either from the future or the past, where would you be guessing?
 
 [01:02:58] Gregg Braden:  
-Well, I look at these, I'm looking at how they're made, where they come from, and what the message is. And there are three different ways to look at them. We understand, I think, the mechanism. Some of them actually, I think, originate from human consciousness. Others are coming, obviously, from somewhere else. And the message is a message. It keeps playing back to us.
+Well, when I look at these, I'm looking at how they're made, where they come from, and what the message is. And there are three different ways to look at them. We understand, I think, the mechanism. Some of them actually, I think, originate from human consciousness. Others are coming, obviously, from somewhere else. And the message is a message that keeps playing back to us.
 
 [01:03:19] Art Bell:  
-All right. And
+All right.
 
 [01:03:20] Gregg Braden:  
-I hear the music, so we can pick it up after.
+And I hear the music, so we can pick it up after this.
 
 [01:03:21] Art Bell:  
 That's right, and we'll pick it right up at the message. I'm Art Bell, and from the high desert in the middle of the night, this is Coast to Coast AM.
