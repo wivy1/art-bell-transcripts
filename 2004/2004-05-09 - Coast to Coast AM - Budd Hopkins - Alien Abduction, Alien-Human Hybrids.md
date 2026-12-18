@@ -49,7 +49,7 @@ Maybe there was something. Maybe it was an article related to some very early wo
 Exactly. Yeah, it does relate to Tesla too. Also, Kobe earthquake was not a natural event either. All right, we'll see now.
 
 [00:13:27] Art Bell:  
-That all right. Well, that hold it there. I, you know, just start to move from well, maybe Tesla did was onto something about earthquakes. To the Kobe quake wasn't natural. This quake, that quake wasn't natural. We don't know that. We certainly don't know that. And my guess is is that it was natural. And my guess is also that we can no more create than and then we can stop earthquakes. Despite the rosy outcome of 10.5. Now I don't think we have any control at all over the move of moving plates, the large plates that are below us that we walk tenderly upon the surface of. Now I don't think we can control those at all. East of the Rockies, you're on the air. Good morning.
+That all right. Well, that will hold it there. I, you know, just start to move from well, maybe Tesla did was onto something about earthquakes. To the Kobe quake wasn't natural. This quake, that quake wasn't natural. We don't know that. We certainly don't know that. And my guess is is that it was natural. And my guess is also that we can no more create than and then we can stop earthquakes. Despite the rosy outcome of 10.5. Now I don't think we have any control at all over the move of moving plates, the large plates that are below us that we walk tenderly upon the surface of. Now I don't think we can control those at all. East of the Rockies, you're on the air. Good morning.
 
 [00:14:14] Caller 2 (Bruce):  
 All right, hi.
@@ -1210,7 +1210,7 @@ Yes. Have you heard of an individual named Bashar?
 No.
 
 [02:07:45] Caller 14 (Chris):  
-Go on your computer. He's a hybrid, 175,000 years in the future, who came back in time and has been speaking with us through a trans-channeling process for about 10 years. And he wrote a very good book called- well, that's actually transcripts of a trans-channeling session- called Blueprint for Change.
+Go on your computer. He's a hybrid, 175,000 years in the future, who came back in time and has been speaking with us through a trans-channeling process for about 10 years. And he wrote a very good book called- well, it's actually transcripts of a trans-channeling session- called Blueprint for Change.
 
 [02:08:09] Art Bell:  
 Yeah, I'm not a big fan of channeling. Not because I don't think it exists; because it very well may. It's as likely as any other phenomena of its type. It's just that channeling is so easily picked apart, you know, because it seems to come out. I mean, out of the mouths of babes, you know, that sort of thing, out of the mouths of others, through the brain into the conscious typewriter of somebody who puts together channeled work. I'm not saying it doesn't exist. I'm just saying that there's so much room for misunderstanding about the material. From the High Desert, this is Coast to Coast AM.
