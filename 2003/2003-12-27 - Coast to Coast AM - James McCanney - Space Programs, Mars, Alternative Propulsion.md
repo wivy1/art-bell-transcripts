@@ -578,7 +578,7 @@ So people can go visit that. But basically, it looks exactly like what NASA is p
 All right, I'm on your web page. I'm one of the ones who wants to see it. Where do I go to see cosmos?
 
 [00:52:13] James McCanney:  
-Just at the very very top, there's a link. It just says coast to coast. It says something like C to C notes. And you click on that link, and you'll go to a sub page. And then there will be links that can bring up the pictures.
+Just at the very very top, there's a link. It just says coast to coast. It says something like C to C notes. And you click on that link, and you'll go to a sub page. And then there will be other links that can bring up the pictures.
 
 [00:52:34] Art Bell:  
 Okay, and it's actually
