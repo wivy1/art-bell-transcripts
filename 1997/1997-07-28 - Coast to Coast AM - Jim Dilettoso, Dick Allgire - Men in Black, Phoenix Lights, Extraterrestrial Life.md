@@ -203,7 +203,7 @@ Okay. I thought I missed it, and I wanted to pick it up. I'll look for that. I k
 Most people do.
 
 [00:32:05] Caller 4 (Raymond):  
-Dialing around the radio, looking for some, and I stumbled upon it. You had a guest on. I think it was from the South somewhere, and he said he had shot like a Bigfoot type animal, and he buried it.
+Dialing around the radio and looking for some, and I stumbled upon it. And you had a guest on. I think it was from the South somewhere, and he said he had shot like a Bigfoot type animal, and he buried it.
 
 [00:32:18] Art Bell:  
 Oh yes.
@@ -890,7 +890,7 @@ Well, unfortunately, things are always done on her terms, and I can't get her to
 So, in other words, she only talks to you at inconvenient times when you have when
 
 [01:04:39] Caller 17:  
-It's convenient with her. I said I was thinking about getting and trying to record it sometime and make.
+It's convenient with her. I said I was thinking about getting it, trying to record it sometime and make.
 
 [01:04:43] Art Bell:  
 All right, do that, and when you get it, be sure and call me back. Come on now, people, don't misuse that line. I'm going to start screening it so we get the real animals here.
@@ -968,7 +968,7 @@ Oh, you did. I love it. Thank you.
 Thank you. I'll see you later.
 
 [01:08:07] Art Bell:  
-Yeah, that was a definite milk. Ah, gee. All right. We talked about we had a dreamland. I said this earlier on communication with animals yesterday, and I suppose that's what's driving me to this. And I never have quite gotten it down the way I want it. That is, and I've tried to show on communicating with animals, and one of these days I'm going to get the right person. It's all going to click. It was very interesting, and it was very provocative, and raised a lot of provocative questions. But it still wasn't quite the show I wanted. East of the Rockies, you're on the air. Hello.
+Yeah, that was a definite milk. Ah, gee. All right. We talked about we had a dreamland. I said this earlier on communication with animals yesterday, and I suppose that's what's driving me to this. And I never have quite gotten it down the way I want it. That is, and I've tried a show on communicating with animals, and one of these days I'm going to get the right person. It's all going to click. It was very interesting, and it was very provocative, and raised a lot of provocative questions. But it still wasn't quite the show I wanted. East of the Rockies, you're on the air. Hello.
 
 [01:08:44] Caller 19:  
 How's it going, Art?
@@ -2159,7 +2159,7 @@ Yeah, the ABC affiliate.
 The ABC affiliate.
 
 [02:15:37] Dick Allgire:  
-All right. Before we get to that story, real quick, I got to tell you something that your show has really changed my life and opened up my consciousness so much. I used to driving home after the news have my radio tuned to the news station and listen to it coming in, so I could be up on the news before I got to work.
+All right. Before we get to that story, real quick, I've got to tell you something. Your show has really changed my life and opened up my consciousness so much. I used to driving home after the news have my radio tuned to the news station. I'd listen to it coming in, so I could be up on the news before I got to work.
 
 [02:15:55] Art Bell:  
 Sure.
@@ -2240,7 +2240,7 @@ Right,
 Been here for a while. I and I didn't know I was interviewing him until an hour before today. That's the way TV news works. But describe for me what that does if I get a chance to go to him. I'll. It's over a South American city, right?
 
 [02:21:30] Art Bell:  
-That's right. The operators of the outside cameras on the shuttle are. I mean, the city when you start, it's pan back, and it's nothing more than a dot. I mean, a city from space is sort of a little pixel, a dot, and they are able to zoom in, and they zoom in on this city. And at that point, you can see the city lights. It's taking oh, I don't know, maybe a fourth of the total a screen. So it's you know you're seeing the city quite well, the lights of the city, and the camera sits there and waits. And in about a minute, something flares and flies up from Earth into space. And I don't know how to describe it except it was some sort of plasma shot or of something or some sort of craft that really took off. It was obvious that whoever was operating the cameras on the shuttle knew this event was about to occur, where it was going to occur, and when. And it is so startling. And then that's only part of it. The rest of it concern objects seen near the terminator. You know, when they're going either from light to darkness or darkness to light, that simply defy all explanation. And I would love to sit down with somebody like Story Musgrave and have him talk to us about these ice crystals, particularly the one that flew up from Earth from the city.
+That's right. The operators of the outside cameras on the shuttle are. I mean, the city when you start, it's pan back, and it's nothing more than a dot. I mean, a city from space is sort of a little pixel, a dot, and they are able to zoom in, and they zoom in on this city. And at that point, you can see the city lights. It's taking oh, I don't know, maybe a fourth of the total a screen. So it's you know you're seeing the city quite well, the lights of the city, and the camera sits there and waits and waits. And in about a minute, something flares and flies up from Earth into space. And I don't know how to describe it except it was some sort of plasma shot or of something or some sort of craft that really took off. It was obvious that whoever was operating the cameras on the shuttle knew this event was about to occur, where it was going to occur, and when. And it is so startling. And then that's only part of it. The rest of it concern objects seen near the terminator. You know, when they're going either from light to darkness or darkness to light, that simply defy all explanation. And I would love to sit down with somebody like Story Musgrave and have him talk to us about these ice crystals, particularly the one that flew up from Earth from the city.
 
 [02:23:04] Dick Allgire:  
 So, well, I'll tell you what. I'll try to get to his if I don't have a different assignment tomorrow. I'll try to get to his presentation. And for those of you in Hawaii listening, it is at the Bishop Museum tomorrow at noon. He'll be giving just-I mean, the alien stuff aside, just his shots of from the space shuttle are stunning. But he really puts up a shot of a typical gray or an alien, and says, "Folks, these guys are real." I think it's-I think it's part of the gradual process of getting us used to this. I think it's this gradual revelation.
