@@ -214,7 +214,7 @@ I couldn't see. We couldn't. It was just so dark outside, but it either fell nea
 So all kinds of debris.
 
 [00:17:27] Caller 3:  
-Yeah, yeah, and then plus debris on the road. They didn't get to take all of it up, and so that got scattered around everywhere.
+Yeah, yeah, and then plus debris on the road. They didn't get to pick all of it up, and so that got scattered around everywhere.
 
 [00:17:33] Art Bell:  
 Do you have a sense of how much damage? If you were to close your eyes and imagine, how bad is it going to be when the sun comes up?
@@ -648,7 +648,7 @@ I'm near Gainesville, Florida, heading south on 75. We're having some gusts over
 You're in an 18-wheeler. Is that right?
 
 [00:36:29] Caller 12:  
-Yeah, I had a couple of gusts hit me. So, well, I'm planning to try and stop and check it out in Ocala.
+Yeah, I had a couple of gusts hit me so far. I'm planning to try and stop and check it out in Ocala.
 
 [00:36:35] Art Bell:  
 Are you running full or empty?
@@ -932,7 +932,7 @@ Hold it right there. In addition to that, it was learned the other day that the 
 To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:05:49] Art Bell:  
-Watching CNN as the hurricane tears at Melbourne, Florida, and a whole lot more of Florida. Actually, this is going to cover a lot of territory, and it's bad one. We'll be right back. Watching Anderson Cooper, you know, during times like this, I wouldn't kid you. You know, I've got CNN video on in the background, so I'm watching. And watching Anderson Cooper is kind of, I don't know, kind of interesting. The guy is obviously enjoying himself, and this is now the second hurricane that he's, you know, he's a big guy at CNN, bigger than the guys who would draw the short stick. So he volunteered to do this. He's enjoying his reporting. He would seem to be enjoying it very much, and he's doing a very good job. So, three cheers for Anderson Cooper! Yeah, go on down there now. Twice, once again. Here's Sean David Morton. Sean, since you're a psychic, this is a straight out question.
+Watching CNN as the hurricane tears at Melbourne, Florida, and a whole lot more of Florida. Actually, this is going to cover a lot of territory, and it's a bad one. We'll be right back. Watching Anderson Cooper, you know, during times like this, I wouldn't kid you. You know, I've got CNN video on in the background, so I'm watching. And watching Anderson Cooper is kind of, I don't know, kind of interesting. The guy is obviously enjoying himself, and this is now the second hurricane that he's, you know, he's a big guy at CNN, bigger than the guys who would draw the short stick. So he volunteered to do this. He's enjoying his reporting. He would seem to be enjoying it very much, and he's doing a very good job. So, three cheers for Anderson Cooper! Yeah, go on down there now. Twice, once again. Here's Sean David Morton. Sean, since you're a psychic, this is a straight out question.
 
 [01:07:02] Sean David Morton:  
 Okay.
