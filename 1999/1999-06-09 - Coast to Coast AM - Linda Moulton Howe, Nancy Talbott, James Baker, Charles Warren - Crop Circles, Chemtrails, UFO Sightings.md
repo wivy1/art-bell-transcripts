@@ -175,7 +175,7 @@ That's correct. I live about ten miles south of it.
 And I understand that you've been seeing air traffic and contrails for at least ten years there. So what was unusual back on March 17th when you took those first photos?
 
 [00:25:57] Charles Warren:  
-Well, the air traffic here is quite normal, departures and arrivals and flyovers. But on March 17th at 9:00 a.m., I walked outside my back door and was instantly amazed at a enormous checkerboard pattern to the south of my house. When I look to the west, I notice dozens upon dozens of contrails stretching from horizon to horizon, running north to south, and this went on until approximately 4 p.m. and it just turned out to be a completely cloudy day, and it was actually started out to be the nicest day of the year.
+Well, the air traffic here is quite normal, departures and arrivals and flyovers. But on March 17th at 9:00 a.m., I walked outside my back door and was instantly amazed at a enormous checkerboard pattern to the south of my house. When I looked to the west, I noticed dozens upon dozens of contrails stretching from horizon to horizon, running north to south, and this went on until approximately 4 p.m. and it just turned out to be a completely cloudy day, and it actually started out to be the nicest day of the year.
 
 [00:26:38] Linda Moulton Howe:  
 Well, what especially was unusual about what you called the checkerboard?
@@ -562,7 +562,7 @@ Yes.
 And he was puzzled by the number of contrails and that there were those X shapes again, and so he started aiming the camera sequentially just because he was provoked by the contrails. And he did not realize until he went to his computer to download the digital images that had been taken at about two seconds apart in a series, and then the very last photograph had three unidentified objects in this frame that is there at the website, and the frame just before it, two seconds before, is also there. There's nothing in the clouds, the contrails, or the sky in the immediately preceding frame, and then suddenly two seconds later, not only is there a white, what looks like a white spherical object, there are two black objects that look long. You almost think they could be jets, but he said, "I couldn't hear any sound. I didn't hear anything." And he did not see them when he was photographing through his camera. What are these strange unidentified objects that keep cropping up in association with the contrails as well?
 
 [00:53:30] Art Bell:  
-I don't know. I saw an object associated with the contrail some time ago, but I'm not going to go into that. Let's go to calls on our first-time caller line. You are on the air. Oh, wait a minute. I see what I need to do here. Hold on a second. Let me try this, and let's make sure that Chuck, you still there?
+I don't know. I saw an object associated with the contrail some time ago, but I'm not going to go into that. Let's go to calls on our first-time caller line. You are on the air. Oh, wait a minute. I see what I need to do here. Hold on a second. Let me try this, and let's make sure that. Chuck, are you still there?
 
 [00:53:52] Charles Warren:  
 Yes, I'm still there.
@@ -598,7 +598,7 @@ There is a price, sir. I can assure you.
 I wanted to- You know, I have some comments to make. You know, Rousseau, in his writings about the social contract, about 400 years ago, 500 years ago, stated that the government is supposed to represent the general will of the people, and I've noticed over the centuries that there seems to be a big gap that's being bridged between the people and the government. And the guests that you have on tonight, and the subject you're talking about, is just one more example of where I see like there seems to be this facade of democracy. I mean, granted, I know our day-to-day lives are a lot better in this country than in other parts of the world, but at the same time, I see this facade of democracy to keep the people happy. But in reality, behind the scenes, there are government agencies like the ones that your guests had listed that are basically doing what they want to do, and really, we have no say about it.
 
 [00:55:30] Art Bell:  
-Let's get comments on that from either one or both of our guests, Charles and Linda. Are we living a facade of democracy? Is there, in your collective opinions, something else going on behind the elected officials?
+All right. Let's get comments on that from either one or both of our guests, Charles and Linda. Are we living a facade of democracy? Is there, in your collective opinions, something else going on behind the elected officials?
 
 [00:55:47] Linda Moulton Howe:  
 I think, Art, that was made clear by documents that have been released concerning the Truman administration that there was a great deal of concern about what was crashing in a variety of places that were labeled unidentified craft of unknown origin back 50 years ago, and it set in motion probably for very benevolent and very practical and very intelligent reasons, policies to keep the public and the media completely in the dark, while government insiders tried to figure out what was going on and to ascertain: did they have a national security threat? So if you say that has been the context for all of their decisions for a half a century and counting, then right now we are living the legacy of continued entrenchment of that point of view. And I think at that, when you have had that long of inside government, highly classified, highly secret power over secret knowledge that is kept from the public, you are in a state where it may jeopardize what we consider to be a constitutional democracy.
@@ -721,7 +721,7 @@ I looked towards the mountains, and I saw this. It was like a - this red circula
 Well, here we go again.
 
 [01:04:22] Caller 4 (Bobby):  
-Yeah. And it was just - it was going in a straight line, and like I watched it for like three minutes. Then my wife locked up everything. She came out. I was like, you know, just pointing to it and was like, "Look." And next thing I knew, right when we were getting to leave out of the parking lot, I just saw it fade out. It was really odd.
+Yeah. And it was just - it was going in a straight line, and like I watched it for like three minutes. Then my wife locked up everything. She came out. I was like, you know, just pointing to it and was like, "Look." And next thing I knew, right when we were getting ready to leave out of the parking lot, I just saw it fade out. It was really odd.
 
 [01:04:43] Linda Moulton Howe:  
 When was this exactly?
