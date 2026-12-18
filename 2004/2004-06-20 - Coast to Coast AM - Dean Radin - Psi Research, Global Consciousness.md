@@ -674,13 +674,13 @@ Alrighty.
 So you answered your own question.
 
 [00:41:30] Caller 9:  
-Alrighty. Well, I look forward to hearing from him. And hey, just want to let you know, I enjoy your show. Enjoy listening to on the weekends. I work the night shift there, and you're the highlight of the shift there.
+Alrighty. Well, I look forward to hearing from him. And hey, just want to let you know, I enjoy your show. Enjoy listening to you on the weekends. I work the night shift there, and you're the highlight of the shift there.
 
 [00:41:38] Art Bell:  
 Thank you. What is it you think that is going on? As a newbie to all of this, what do you think?
 
 [00:41:44] Caller 9:  
-Well, it's certainly very interesting. I was a longtime critic, and talking to some of my friends who claim that they saw a few things, and kind of introducing me to your show, it's kind of change my thinking just a little bit on the subject there. So it is interesting.
+Well, it's certainly very interesting. I was a longtime critic, and talking to some of my friends who claim that they saw a few things, and kind of introduced me to your show, it's kind of changed my thinking just a little bit on the subject there. So it is interesting.
 
 [00:42:02] Art Bell:  
 All right, well you're in luck in another way as well. Coming up in a moment is a fellow named Dean Radin, and he will introduce you to what may be going on in the middle of your own mind. His book is The Conscious Universe. It's going to be fascinating. Stay right where you are.
@@ -698,7 +698,7 @@ In addition, he's author of the book The Conscious Universe, which I have in my 
 
 "Nonsense!" barked the man in the pinstripe suit. "There isn't a shred of evidence for psychic phenomena." The clacking sound of the rails punctuated his blunt dismissal. His companion, a young woman with luminous eyes and an immense halo of hair, was unimpressed. "Harry," she said, glaring at him, "The evidence is staring you in the face."
 
-When I boarded the commuter train a few minutes earlier, I was looking forward to an uneventful trip. But as the train began to move, two latecomers rushed in and took seats right next to me. Their argument clearly had been percolating for some time. Harry, it seems, was an advertisement for Brooks Brothers, complete with a attaché case and Wall Street Journal tucked under one arm. She was dressed in saffron and carried a well-worn book bag.
+When I boarded the commuter train a few minutes earlier, I was looking forward to an uneventful trip. But as the train began to move, two latecomers rushed in and took seats right next to me. Their argument clearly had been percolating for some time. Harry, it seems, was an advertisement for Brooks Brothers, complete with an attaché case and Wall Street Journal tucked under one arm. She was dressed in saffron and carried a well-worn book bag.
 
 "In my meditation last night," she said, pouting, "I received a message from Zeron." Harry rolled his eyes and, voice dripping with sarcasm, said, "Would that be the Zeron from the planet Pluto, or is Zeron from Atlantis?" "Oh, the one from Atlantis, of course. You know the Plutonians aren't telepathic. We communed mentally through his dolphin friends. He said my psychic abilities would improve if I got my aura cleaned."
 
@@ -710,7 +710,7 @@ I quickly added, "On the other hand, regardless of how persuasive your personal 
 
 After my little speech, both of my new acquaintances adopted scowls for different reasons. Shirley's face wavered between awe and bewilderment, while Harry narrowed one functioning eye and said suspiciously, "What makes you think you know anything?"
 
-I sighed, realizing that I had just made a mistake. From past experience, I knew it would take about six hours of discussion about science, history, psychology, and physics just to reach the starting ground of educated opinion. I wanted to explain to Harry and Shirley that what many people think they know about psychic phenomena ain't necessarily so. I wanted to describe how scientists had essentially proven that psi exists using the same well-accepted experimental methods familiar to scientists in many disciplines. I also wanted to explain why hardly anyone knew this yet, but no one likes a lecture. So instead, I wished I just had a book that I could hand them that would explain all of this for me. This is that book.
+I sighed, realizing that I had just made a mistake. From past experience, I knew it would take about six hours of discussion about science, history, psychology, and physics just to reach the starting ground of educated opinion. I wanted to explain to Harry and Shirley that what many people think they know about psychic phenomena ain't necessarily so. I wanted to describe how scientists had essentially proven that psi exists using the same well-accepted experimental methods familiar to scientists in many disciplines. I also wanted to explain why hardly anyone knew this yet, but no one likes a lecture. So instead, I wished I just had a book that I could hand to them that would explain all of this for me. This is that book.
 
 And that book is called The Conscious Universe. Its author, Dean Radin. In a moment. So Dean, welcome back to the program.
 
@@ -1284,7 +1284,7 @@ Well, there are six different games, and the one game I'll talk about now is the
 Right.
 
 [01:30:15] Dean Radin:  
-So one run on this test will be 25 cards, 25 trials. Each time you select, you try to select the one that the computer will randomly select. And so we provide a hall of fame and we provide feedback, and it's you can see that people are involved in competitions and so on.
+So one run on this test will be 25 cards, 25 trials. Each time you select, you try to select the one that you think the computer will randomly select. And so we provide a hall of fame and we provide feedback, and it's you can see that people are involved in competitions and so on.
 
 [01:30:34] Art Bell:  
 Yes, but your motive is not to just let them have fun guessing about stuff. You obviously have a motive here, and how many people GotPsi?
@@ -2124,7 +2124,7 @@ Much easier.
 The remote viewers almost all claim that the government had its $20 million dabble with remote viewing, and it's all done and finished. And [unclear: Iowa], so you know, if remote viewing really works reliably, and there are so many that claim that it does, I've interviewed so many, then they wouldn't be done with it. How could they be? So we all heard the Nightline show where they finally admitted, yes, we did do it. 20 million bucks of taxpayer money was spent on remote viewing secretly for years, and so I, for one, think that if it did work, it's still now going on, and probably a parallel effort to yours as well. I wonder where all this might happen.
 
 [02:24:36] Dean Radin:  
-Well, you're making what was taught to me over and over again, and is called the rational man mistake. You're making the hypothesis that people are rational, and especially that in politics people are rational, and it just doesn't work that way.
+Well, you're making what was taught to me over and over again, and it's called the rational man mistake. You're making the hypothesis that people are rational, and especially that in politics people are rational, and it just doesn't work that way.
 
 And I remember when I first started working at SRI, and I had the briefings, the classified briefings of what we actually knew at that time. I kept saying the same thing: Holy smoke! If this stuff is as real as it looks, then how come it isn't widely known? I mean, this is amazing from a scientific perspective and also for its usefulness. And I was advised to not make the rational man mistake. It does not it, you know, there is a rational argument. Of course, it should be used, but that doesn't necessarily mean that it will.
 
@@ -2404,7 +2404,7 @@ So the story is that if we look at what's happening now and for quantum computin
 That's right.
 
 [02:42:03] Dean Radin:  
-And just the other day, finally atoms have been entangled. Before that, it was mainly photons, but now atoms can be entangled. And larger and larger systems for longer period of time, and so on. They're learning how to create large entangled systems. The next step is going to be entanglement of biological systems. They'll probably start first with single cells or below that, and eventually get to tissue, and eventually get to organs, and then somebody's going to ask the rhetorical question: Well, what happens if you entangle brains? What would that feel like to entangle somebody's brain with another brain?
+And just the other day, finally atoms have been entangled. Before that, it was mainly photons, but now atoms can be entangled. And larger and larger systems for longer periods of time, and so on. They're learning how to create large entangled systems. The next step is going to be entanglement of biological systems. They'll probably start first with single cells or below that, and eventually get to tissue, and eventually get to organs, and then somebody's going to ask the rhetorical question: Well, what happens if you entangle brains? What would that feel like to entangle somebody's brain with another brain?
 
 [02:42:44] Art Bell:  
 How do you envision this process could it- could occur? How
