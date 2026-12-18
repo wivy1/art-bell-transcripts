@@ -2145,7 +2145,7 @@ Because of activity taking place in this house. The lady that lives there-it was
 [02:22:54] Brendan Cook:  
 And I think, you know, honestly, she was probably the most disturbed by the activity. Out of all the people we've come in contact with, yes, that have activity happening in their home, she was the most disturbed. I mean, it bothered her to a point where I mean, she was just upset when she would talk to us about it. All right, let's play this. Here we go.
 
-[02:23:15] Unknown Speaker 1 (recording):  
+[02:23:15] Resident (recording):  
 The room is always cold, and it-I mean, just walk in here, it is cold. I don't-I don't like this room. Every time I slept in here, I've had nightmares.
 
 [02:23:33] Art Bell:  
@@ -2157,7 +2157,7 @@ Yes.
 [02:23:40] Art Bell:  
 Go to bed. Now everybody, listen again. Now that I've told you, see if that's what you hear.
 
-[02:23:45] Unknown Speaker 1 (recording):  
+[02:23:45] Resident (recording):  
 The room is always cold, and it-I mean, just walk in here, it is cold. I don't-I don't like this room. Every time I slept in here, I've had
 
 [02:24:01] Art Bell:  
