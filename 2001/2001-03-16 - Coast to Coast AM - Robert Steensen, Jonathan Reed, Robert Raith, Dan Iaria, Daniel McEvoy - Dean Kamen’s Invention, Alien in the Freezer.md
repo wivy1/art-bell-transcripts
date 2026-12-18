@@ -65,7 +65,7 @@ Who did you do that for?
 I did that for Hard Copy.
 
 [00:34:29] Art Bell:  
-Hard Copy. All right. So you've got a big background in breaking these kinds of stories or working on very high profile stories. How did you get onto the IT story?
+*Hard Copy*. All right. So you've got a big background in breaking these kinds of stories or working on very high-profile stories. How did you get onto the IT story?
 
 [00:34:42] Robert Steensen:  
 Well, basically, I found out that there was going to be a secret convention of engineers, and I'm into technology myself. And I found out there was a rumor that some guy was going to release some interesting technological device. And I found out, I reviewed a video, actually, at the convention. I looked, and here he comes out on this device. Do you want me to describe what it is?
@@ -101,7 +101,7 @@ Then we have a photograph, you believe, of it as well, right?
 Absolutely. The videotape that I have and a website that we're going to put on a little later in the show shows the device that I have on the video with the President of the United States, and underneath the caption, he won the 2000 award for technology, National Medal of Technology.
 
 [00:36:02] Art Bell:  
-So, in other words, it's Dean Kamen sitting on the device. Sitting on Ginger. Sitting on Ginger, next to President Clinton, right?
+So, in other words, it's Dean Kamen sitting on the device. Sitting on Ginger. Sitting on Ginger next to President Clinton, right?
 
 [00:36:10] Robert Steensen:  
 President Clinton, yes.
@@ -110,10 +110,10 @@ President Clinton, yes.
 And now this is a website. It's on the web. I mean, there it is, hiding in plain sight. Now, why hasn't everybody somehow found this website, obscure as it may be, and discovered Ginger? How come we're just hearing about it now?
 
 [00:36:32] Robert Steensen:  
-Well, frankly, quite frankly, that nobody knows what it looks like. There's only been teasers out there about something that defies gravity, in which it does defy gravity in an interesting way.
+Well, frankly... quite frankly, that nobody knows what it looks like. There's only been teasers out there about something that defies gravity, in which it does defy gravity in an interesting way.
 
 [00:36:41] Art Bell:  
-All right. So then, you cobbled it all together. In other words, you got the audio and the video from the seminar. A little of the audio we're going to hear that shortly. Dean Kamen's own voice, and then you put that together with the picture and compared it to the video and said, "Voila."
+All right. So then, you cobbled it all together. In other words, you got the audio and the video from the seminar. A little of the audio, we're going to hear that shortly. Dean Kamen's own voice. And then you put that together with the picture and compared it to the video and said, "Voilà!"
 
 [00:36:59] Robert Steensen:  
 Yep.
@@ -122,10 +122,10 @@ Yep.
 So that's how it all happened, right?
 
 [00:37:00] Robert Steensen:  
-Yep. And actually, you heard him say, "Ginger, this is Ginger," like that, and he mumbled that. That part I didn't get, but his actually release name is different than Ginger. That was just a teaser name.
+Yep. And actually, you heard him say, "Ginger, this is Ginger," like that, and he mumbled that. That part I didn't get, but his actual release name is different than Ginger. That was just a teaser name.
 
 [00:37:11] Art Bell:  
-All right, Keith, pull the trigger. What that just did is, within a minute or two, the photograph or the link to the photograph of Ginger with the President of the United States and Dean Kamen sitting on Ginger is going to be on my website. So I think it might be an appropriate time, Robert, to play the audio and tell us exactly what we're going to be hearing.
+All right, Keith, pull the trigger. What that just did is, within a minute or two, the photograph, or the link to the photograph, of Ginger with the President of the United States and Dean Kamen sitting on Ginger is going to be on my website. So I think it might be an appropriate time, Robert, to play the audio and tell us exactly what we're going to be hearing.
 
 [00:37:37] Robert Steensen:  
 Okay, right now, since you can't see what I'm looking at right now, he's coming in through the doors through the convention.
@@ -134,7 +134,7 @@ Okay, right now, since you can't see what I'm looking at right now, he's coming 
 You're looking at the videotape.
 
 [00:37:45] Robert Steensen:  
-Yeah, I'm going to be looking at the videotape, and he drives up on this device, and he goes up to the podium, and then he's at the microphone, and then from there you'll hear what he's saying.
+Yeah, I'm going to be looking at the videotape. And he drives up on this device, and he goes up to the podium. And then he's at the microphone, and then from there you'll hear what he's saying.
 
 [00:37:53] Art Bell:  
 All right. Okay,
