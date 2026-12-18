@@ -4,7 +4,7 @@
 **Guests:** Richard C. Hoagland, Whitley Strieber  
 **Topics:** Comet ISON and NASA, Alien Abduction, Communion  
 
-[00:01:33] Ross Mitchell:  
+[00:01:33] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the Great American Southwest exclusively on SiriusXM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:46] Art Bell:  
@@ -13,7 +13,7 @@ Greetings and welcome to Extra Terrestrial Radio. It's a pleasure to be here. I 
 [00:12:44] Art Bell:  
 Left channel, that's a left channel. Now you're rockin' in both channels. This is Dark Matter, I'm Art Bell. We'll be right back.
 
-[00:14:17] Ross Mitchell:  
+[00:14:17] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:15:00] Art Bell:  
@@ -744,7 +744,7 @@ That night was ruined.
 
 I was going to say, hold on, Whitley. We do have a break here. We've got lots of time on satellite radio, but occasional breaks. Insect eyes. I don't like the sound of that. Big insect eyes and blue. Not a good color. I'm Art Bell and this is Dark Matter with Whitley Strieber.
 
-[01:10:29] Ross Mitchell:  
+[01:10:29] Ross Mitchell (recording):  
 Space, the new frontier for Art Bell's Dark Matter. To call the show, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:10:53] Art Bell:  
@@ -947,7 +947,7 @@ It means this: the soul is real. There is an afterlife, and not only that, we ar
 [01:34:01] Art Bell:  
 All right, that's a big wow. Hold it right there. I'll do the break, and we'll come back. That's a good place to break, or a bad place, depending on how you look at it. Wow, there is an afterlife, but not the one we've been taught about. All right, the Senta Ally Bluetooth Speaker. Not an easy transition from Whitley. This is a remarkable product. It's hard to sell because it's hard to describe in a sense. It's about nine inches long, and there is a lot packed into that nine inches. It's just remarkable. It's a speaker, all right, and much more. But think of it as a speaker that will produce sound that is wonderful. If you're used to hearing, you know, your little cell phone or your tablet or whatever, pretty tinny audio, right? But you've got all your favorite music there. So if you don't have headphones on, how are you going to hear the music properly? This is the answer right here. the Senta Ally Bluetooth. That's right, Bluetooth speaker. When you get it, you can mate it up with whatever you want. Your cell phone, your tablet. It's even got a built-in FM radio, by the way. It's got rechargeable batteries. It will last about, get this, folks, 10 hours. So you mate it up with your cell phone, and all of a sudden, just like that, that fast, your favorite music is coming out of the Senta Ally, and it sounds like I don't know. It sounds like a big hi-fi stereo, and it's just this little thing that you can carry. In fact, it comes with a carrying case. So Bluetooth to anything you want. Built-in FM radio. That's just sort of a gigantic bonus, and it works wirelessly with whatever you've got, including a satellite radio. Anything else you can name that might have Bluetooth connectivity, and if it doesn't, there's a little 1/8-inch cord you can plug in from whatever it is, like a say a satellite radio, and then you're all set. You will get this, and you will show it to one of your friends, and I guarantee you that friend will go. I want one, or I'm going to take that one, and I'll pay you for it. It's $69.95. It's that good. The Senta Ally Bluetooth Speaker. You should call the C. Crane Company right this minute and order one. Trust me on this. You'll be the hit of any gathering you're around. You know, you show it to people, they go berserk. The number is 1-800-522-8863. I'm going to give you the number again and again. You can call it right now and order the Senta Ally Bluetooth Speaker. 1-800-522-8863. C. Crane Company. All right, with us tonight is Whitley Strieber, and his story is, you know, on the one hand, I want to say like no other, and really it is like no other. Except Whitley's telling you, and I'm telling you, that many others have experienced some portion of or what he did. So it's not as uncommon as you think, but it is scary. This is Dark Matter.
 
-[01:40:00] Ross Mitchell:  
+[01:40:00] Ross Mitchell (recording):  
 Dark matter, much like Sirius XM, is all around you. To beam up with us, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:40:11] Art Bell:  
@@ -1127,7 +1127,7 @@ Oh absolutely.
 [01:58:53] Art Bell:  
 Okay, we've got a break here, and looking and finding something familiar, and then presenting you with that so that you don't lose your mind on the spot. You're listening to Dark Matter. I'm Art Bell.
 
-[02:01:46] Ross Mitchell:  
+[02:01:46] Ross Mitchell (recording):  
 Want to take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS Very Large Signal, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:02:02] Art Bell:  
@@ -1355,7 +1355,7 @@ You hear a whining noise in the ear, and a ear turns gets hot and turns bright r
 [02:27:52] Art Bell:  
 All right, hold tight, hold tight, stay right there. So, you know, the surgeon came on and told me all about it. That's pretty strong evidence in my mind, along with Doctor Roger Leir. I mean, very, very strong evidence. This is just strange stuff. But then again, this is dark matter.
 
-[02:29:34] Ross Mitchell:  
+[02:29:34] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:29:57] Art Bell:  
@@ -1721,7 +1721,7 @@ I hope I am.
 [02:57:05] Art Bell:  
 I really hope you're right. All right, hold tight. We'll take a break here. It's hard to even understand why somebody would be compelled to continue to seek this out after everything he described. Beyond my ability to digest, this is Dark Matter.
 
-[02:59:25] Ross Mitchell:  
+[02:59:25] Ross Mitchell (recording):  
 To be part of Dark Matter this night, please direct your finger digits to dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:59:37] Art Bell:  
@@ -1961,7 +1961,7 @@ Sure.
 [03:19:37] Art Bell:  
 All right. I mean, Roger, hold tight. We're really burning time here. So stay right where you are, and we'll be right back. This is Dark Matter. 855-REAL-UFO.
 
-[03:21:00] Ross Mitchell:  
+[03:21:00] Ross Mitchell (recording):  
 Want to take a ride? To initiate a dialogue sequence with Art Bell, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:21:19] Art Bell:  
