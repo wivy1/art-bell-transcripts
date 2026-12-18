@@ -1147,7 +1147,7 @@ This is your official KWHN forecast from the Doppler 5 Storm Center. Today's goi
 [01:16:48] Unknown Speaker 1:  
 News Talk 1320, KWHN, Fort Smith.
 
-[01:21:30] Ross Mitchell:  
+[01:21:30] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:22:07] Art Bell:  
