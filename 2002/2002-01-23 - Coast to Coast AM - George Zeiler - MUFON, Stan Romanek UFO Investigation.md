@@ -166,7 +166,7 @@ I know, but it's you get so many calls about them and everything.
 Well, that's quite all right. They are something. I don't know what they are. But what did you see exactly?
 
 [00:28:19] Caller 4:  
-The most fascinating one was in Sausalito, right over almost downtown, coming into the marina. There, my brother and I looked up and saw it looked like a super white, bright spotlight from a like we thought a helicopter going back and forth, searching this one little square block area. Right, and then it just shot straight up in the air, and it with lightning speed, and left a blue, green streak in the upper atmosphere that lasted for over half an hour.
+The most fascinating one was in Sausalito, right over almost downtown, coming into the marina. There, my brother and I looked up and saw what looked like a super white, bright spotlight from a like we thought a helicopter going back and forth, searching this one little square block area. Right, and then it just shot straight up in the air, and it with lightning speed, and left a blue, green streak in the upper atmosphere that lasted for over half an hour.
 
 [00:28:50] Art Bell:  
 Well, see now that was no helicopter. That was obviously no helicopter. Now, I you know, I have people on who are skeptical, but you know, you said boring when you got on. There's nothing boring about seeing that. It'll leave your mouth hanging open on your chest. You know, it your chest. Now this is going on all over the world, and I get these skeptics on here, and they say, "Well, I tend to put down UFOs because I just don't believe in that stuff, or because they would make contact, or something or another." All the things that people say, and yet this is going on; it is real; it is happening, and somebody's got to look into it.
@@ -277,7 +277,7 @@ Yes, I do know what you mean.
 I haven't like seen a formula for that.
 
 [00:35:14] Art Bell:  
-Well, I there is no formula. There are sort of rough ways to you know you hold it up and you say well it was roughly the size of if you have reference objects, but otherwise it's very difficult to say how unless you know how big something is and what its altitude is, it's very, very difficult to come up with any sort of speed estimate. Now of course when they get radar on it and that sort of thing, then they can do that and they have measured some incredible speeds on radar speeds that normal man would not be capable of and of course would turn us to jelly. The g forces involved would turn us to jelly. West of the Rockies, you're on the air. Hello.
+Well, I there is no formula. There are sort of rough ways to you know you hold it up and you say well it was roughly the size of if you have reference objects, but otherwise it's very difficult to say how unless you know how big something is and what its altitude is, it's very, very difficult, very difficult to come up with any sort of speed estimate. Now of course when they get radar on it and that sort of thing, then they can do that and they have measured some incredible speeds on radar speeds that normal man would not be capable of and of course would turn us to jelly. The g forces involved would turn us to jelly. West of the Rockies, you're on the air. Hello.
 
 [00:36:01] Caller 7 (Bob):  
 Well, hello, Mister Bell. Hello there. You got Southbound Bob here in California.
@@ -422,7 +422,7 @@ Actually, the Stan Romanek case started when this particular sighting on Septemb
 Uh-huh.
 
 [00:50:25] George Zeiler:  
-Now that's pretty unusual in the settlement. That it's you know a pretty heavy metropolitan area. For us, it was in our backyard because our headquarters is only about three miles from there.
+Now that's pretty unusual in itself, in that it's you know a pretty heavy metropolitan area. For us, it was in our backyard because our headquarters is only about three miles from there.
 
 [00:50:36] Art Bell:  
 Right.
@@ -810,7 +810,7 @@ You know, I had to laugh about that because you know Barry Goldwater when he was
 I have audio tape of his saying that. By the way.
 
 [01:23:49] George Zeiler:  
-Incredible. I have to twist your arm to get you to give us a copy for our museum.
+Incredible. I'll have to twist your arm to get you to give us a copy for our museum.
 
 [01:23:55] Art Bell:  
 Yes, yes, I have audio tape of that, and incredible. That is a true story, and also, I've heard several others. I mean, I had a caller who said he went to a book signing for Jimmy Carter, and you know how it is. I do anyway. At a book signing, your head is down, and boy, you're just signing one after another after another. And this gentleman said he went up to Jimmy Carter and somehow managed to capture his attention, and said, "Mr. President, you promised you would tell us what you would find out about UFOs when you got into office." And Jimmy Carter just stopped cold, and began. Actually, a tear appeared in his eye, and he looked at this fellow, and without comment, it went on. But in other words, he was extremely emotional at even being asked that question, and so you know, obviously the average person like myself is going to think, "Well, my God, if presidents of the U.S. don't know about this, or it's so secret they if they do know, they cannot talk, then it must be a secret so sovereign, so well kept, hard as that is to believe, that there's almost a government operating outside a government to keep it."
@@ -822,7 +822,7 @@ You know, I don't know how to respond to that because I don't know that that's a
 Well, I mean that steps easily around what I just said. It's a government operating outside the constitutional guidelines that we all think we have to operate by, even the government, right?
 
 [01:26:11] George Zeiler:  
-Well, that's why it's important when citizens people like the people in MUFON are here, and that's what we're trying to do. I mean, we're trying to gain the scientific evidence, and you know, as you know, the we have long lists of people with highly tappable credentials, those of which you've had on your own show. Sure, Stanton Friedman, Philip Corso, number of people, John Schuessler,
+Well, that's why it's important when citizens people like the people in MUFON are here, and that's what we're trying to do. I mean, we're trying to gain the scientific evidence, and you know, as you know, the we have long lists of people with highly toutable credentials, those of which you've had on your own show. Sure, Stanton Friedman, Philip Corso, number of people, John Schuessler,
 
 [01:26:42] Art Bell:  
 On and on and on. Right. Yes, indeed. Absolutely.
