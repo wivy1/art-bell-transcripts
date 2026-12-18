@@ -131,7 +131,7 @@ Yeah.
 Wrap them up, take them away, guys. Feel yourself.
 
 [00:13:16] Melvin Morse:  
-Well, that's the exciting thing about near-death research, Art, is that what you're describing is now I think been demonstrated beyond the doubt that when we die, we do die fully conscious, even if our, you know, ears aren't working properly, our eyes aren't working properly, etc. All the evidence would indicate that when you die, you're completely conscious, you're completely aware. In fact, you have a consciousness that extends beyond your physical body. So I think that that's correct. What you're saying is not a weird question at all. This is one of the most important questions that people have for me because they, you know, I'll give you an example. A close friend of mine, he called me up one night crying after reading my research, and I said, you know, why is this so, you know, moving to you? And he said, well, it's because when my dad died, I was so felt so guilty that I couldn't say goodbye to him. You know, he hadn't really known his dad very, you know, kind got estranged from him over the years, and you know, hadn't told him he loved him in a long time, and he was in the intensive care unit, but his dad was profoundly comatose.
+Well, that's the exciting thing about near-death research, Art, is that what you're describing is now I think been demonstrated beyond the doubt that when we die, we do die fully conscious, even if our, you know, ears aren't working properly, our eyes aren't working properly, etc. All the evidence would indicate that when you die, you're completely conscious, you're completely aware. In fact, you have a consciousness that extends beyond your physical body. So I think that that's correct. What you're saying is not a weird question at all. This is one of the most important questions that people have for me because they, you know, I'll give you an example. A close friend of mine, he called me up one night crying after reading my research, and I said, you know, why is this so, you know, moving to you? And he said, well, it's because when my dad died, I was so felt so guilty that I couldn't say goodbye to him. You know, he hadn't really known his dad very, you know, kind of got estranged from him over the years, and you know, hadn't told him he loved him in a long time, and he was in the intensive care unit, but his dad was profoundly comatose.
 
 [00:14:23] Art Bell:  
 Yes,
@@ -1574,7 +1574,7 @@ And his conversation with that man, and then there was an analogy made on anothe
 Yes.
 
 [01:56:56] Caller 2 (Dave):  
-And it's what we now know our universe, I guess.
+And it's what we now know as our universe, I guess.
 
 [01:57:01] Art Bell:  
 That was the Big Bang.
@@ -1889,7 +1889,7 @@ Hi. Listen, great show. I love your show.
 Welcome back.
 
 [02:13:39] Caller 4 (Mark):  
-Thank you. Okay, my doctor, the doctor, I have a question for. I was shocked by electricity. I was an electrician for a lot of years, and I received a shock by high voltage. It was 220 volts, and since then, I had it wasn't a near-death experience, but at the time that happened, I was on a ladder, and I fell off the ladder, and I seemed to be disconnected. I was there, but what my vision was like a TV screen at three in the morning when the station goes off the air.
+Thank you. Okay, my doctor, the doctor, I have a question for. I was shocked by electricity. I was an electrician for a lot of years, and I received a shock by high voltage. It was 220 volts, and since then, I had it wasn't a near-death experience, but at the time that it happened, I was on a ladder, and I fell off the ladder, and I seemed to be disconnected. I was there, but what my vision was like a TV screen at three in the morning when the station goes off the air.
 
 [02:14:11] Melvin Morse:  
 Right, right,
@@ -1979,7 +1979,7 @@ Yeah, I think it's a soft system of physics we're dealing with here, and I've ev
 Yeah, yeah, yeah. All right. Well, thank you very much. I, you know, I'm not. That's a lot of anecdotal stuff. I.
 
 [02:21:06] Melvin Morse:  
-Well, but I would like to just comment a couple things. Valerie Hunt, who's a PhD down at I think University of California, Los Angeles, she has done a lot of this same kind of work. So this kind of work is being done in a modern sense. She has actually mapped out the energy patterns surrounding people's body. She's shown that these energy patterns change with different degrees of health, and she's even shown that the people who have had near-death experiences have a unique electromagnetic signature.
+Well, but I would like to just comment on a couple things. Valerie Hunt, who's a PhD down at I think University of California, Los Angeles, she has done a lot of this same kind of work. So this kind of work is being done in a modern sense. She has actually mapped out the energy patterns surrounding people's body. She's shown that these energy patterns change with different degrees of health, and she's even shown that the people who have had near-death experiences have a unique electromagnetic signature.
 
 [02:21:39] Art Bell:  
 Oh yeah.
@@ -2135,7 +2135,7 @@ Yeah, yeah.
 Well, that didn't get there by accident.
 
 [02:32:49] Melvin Morse:  
-Yeah, but I don't know why that would negate the concept of evolution. It just pushes evolution back a few you know million years or billion years or what have you. And when you look at like I was saying before the break, the Christian de Duve, Nobel Prize-winning molecular biologist, he says that there is an imperative in the universe to evolve towards conscious life. So you know, not just that we evolve, but that you know specifically that we evolve towards conscious life. So if that's true, then I think it is reasonable that we have evolved you know in multiple places throughout the universe. I'm not sure why that you know I'm not the leap I don't understand is you know is why that then sort of solidifies the Bible's.
+Yeah, but I don't know why that would negate the concept of evolution. It just pushes evolution back a few you know million years or billion years or what have you. And when you look at like I was saying before the break, the Christian de Duve, Nobel Prize-winning molecular biologist, he says that there is an imperative in the universe to evolve towards conscious life. So you know, not just that we evolve, but that you know specifically that we evolve towards conscious life. So if that's true, then I think it is reasonable that we have evolved you know in multiple places throughout the universe. I'm not sure why that you know, I'm not sure. The leap I don't understand is you know is why that then sort of solidifies the Bible's.
 
 [02:33:36] Art Bell:  
 Oh, I'm with you there. I there may have been some further crashing point that we missed unfortunately that would have gone in that direction, but I don't see how, from where he went. Yeah, yeah, west of the Rockies. You're on the air with Dr. Melvin Morse. Hi.
