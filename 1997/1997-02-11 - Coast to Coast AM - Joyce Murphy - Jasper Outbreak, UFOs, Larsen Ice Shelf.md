@@ -3583,7 +3583,7 @@ For the fun of it? Not for the fun of it, but I don't. You know, I'm not sure wh
 [03:02:24] Art Bell:  
 All right, I know, I know. All right. Well, the last I heard with regard to Flight 800 is, once again, they're holding all three options open. Mechanical problems, a missile, blah blah blah. All options are being held open, according to the FBI. The story keeps changing. Well, we're going to break here. We'll be right back. You're listening to the CBC Radio Network. I'm Art Bell.
 
-[03:03:16] Unknown Speaker 8:  
+[03:03:16] Unknown Speaker 8 (recording):  
 TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:03:54] Ross Mitchell (recording):  
