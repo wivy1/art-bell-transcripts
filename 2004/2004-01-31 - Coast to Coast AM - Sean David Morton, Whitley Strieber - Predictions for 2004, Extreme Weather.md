@@ -92,7 +92,7 @@ The reason was-
 I had swimmers calling saying, "Oh my God, what is going on?" It was like stepping into ice. They said-
 
 [00:15:05] Whitley Strieber:  
-Right, that the Gulf Stream, as it weakened, as it weakens, it will go farther and farther out to sea, because in effect is getting shorter, and the long loop that presses up against the continental shelf gets tighter, and that pulls it all out to sea, and that's what happened, and that's why the cold water was coming all the way down from Labrador. And I thought, Oh my goodness, this water is seeping down the continental shelf so far, because the Gulf Stream, which we watch, we have a an area on our website that you can click on called the Quick Watch, and it gives you a quick reading of basically of climate change flashpoints and a rating as to how close we are at any given time.
+Right, that the Gulf Stream, as it weakened, as it weakens, it will go farther and farther out to sea, because in effect it's getting shorter, and the long loop that presses up against the continental shelf gets tighter, and that pulls it all out to sea, and that's what happened, and that's why the cold water was coming all the way down from Labrador. And I thought, Oh my goodness, this water is seeping down the continental shelf so far, because the Gulf Stream, which we watch, we have a an area on our website that you can click on called the Quick Watch, and it gives you a quick reading of basically of climate change flashpoints and a rating as to how close we are at any given time.
 
 [00:15:52] Art Bell:  
 All right, what can you tell me, for example, about the American Northeast? Let's just take that as an example.
@@ -1392,7 +1392,7 @@ Yes, I have some info first, and a great question. What you guys were talking ab
 Okay.
 
 [02:25:39] Caller 2:  
-But my question was, has have they applied the people that use the deciphering technology for the Bible code? Have any of them applied that to any of the books that were omitted from the Bible? I want to know, Sean, do anything about that?
+But my question was, has have they applied the people that use the deciphering technology for the Bible code? Have any of them applied that to any of the books that were omitted from the Bible? I want to know if Sean knew anything about that.
 
 [02:25:55] Sean David Morton:  
 If I heard him correctly, you mean to the apocryphal books in the Bible?
