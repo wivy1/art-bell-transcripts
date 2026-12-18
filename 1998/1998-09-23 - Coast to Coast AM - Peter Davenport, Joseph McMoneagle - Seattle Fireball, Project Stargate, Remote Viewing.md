@@ -4,7 +4,7 @@
 **Guests:** Peter Davenport, Joseph McMoneagle  
 **Topics:** Seattle Fireball, Project Stargate, Remote Viewing  
 
-[00:00:13] Ross Mitchell:  
+[00:00:13] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages.
 
 [00:00:31] Art Bell:  
