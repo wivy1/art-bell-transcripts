@@ -575,7 +575,7 @@ The Tulsa area.
 So, how did this begin?
 
 [01:08:45] Dan:  
-Me and my neighbor. He also he works for the major newspaper in town, and me and him went four-wheeling, and we went up to the northeastern part of the state. Went a ways back off the road. Traveled along the river. We followed the river for quite a ways. Real rugged country, just four-wheel-drive country.
+Me and my neighbor. He also he works for the major newspaper in town, and me and him went four-wheeling, and we went up to the northeastern part of the state. Went quite a ways back off the road. Traveled along the river. We followed the river for quite a ways. Real rugged country, just four-wheel-drive country.
 
 [01:09:09] Art Bell:  
 Sure.
@@ -911,7 +911,7 @@ It is so sad, and why we can't face the truth. But it's not in the index of a lo
 I just want to understand the truth about what these things are. Hold on, Robert. We're at the top of the hour. My guest is Robert Morgan. He's perhaps one of the world's greatest Bigfoot experts. And in a moment, you'll hear from yet another police officer, the telephone lines allowing, who also witnessed and backs up the story of Dan. From the High Desert, I'm Art Bell. This is Coast to Coast AM.
 
 [01:29:01] Art Bell:  
-Robert Morgan is my guest, and because the officer I have on the line right now is actually on patrol, I suspect he's in his patrol car right now. We're going to hold the break for a moment, and with Robert Morgan directly back to Oklahoma to a patrol car and an officer named Jeff. Jeff, are you there? Wait a minute. Let's punch the button. Jeff, are you there?
+Robert Morgan is my guest, and because the officer I have on the line right now is actually on patrol, I suspect he's in his patrol car right now. We're going to hold the break for a moment, and with Robert Morgan go directly back to Oklahoma to a patrol car and an officer named Jeff. Jeff, are you there? Wait a minute. Let's punch the button. Jeff, are you there?
 
 [01:29:22] Jeff:  
 Yes. How are you doing this morning, Art?
