@@ -2989,7 +2989,7 @@ And I lived in this beautiful sorority. It's the oldest on campus. It's historic
 Beautiful. Sounds beautiful.
 
 [02:54:05] Caller 30 (Cynthia):  
-Yeah, and it's beautiful, and it never seemed spooky to me living there because it was all I was full of lively women and music.
+Yeah, and it's beautiful, and it never seemed spooky to me living there because it was always full of lively women and music.
 
 [02:54:13] Art Bell:  
 Oh, we all know from having seen all the ghost stories in the world that lots of things happen in girls' dorms.
