@@ -322,7 +322,7 @@ Yes, but not at the rate, or not at the hopping that you would expect at one-six
 [00:19:22] Art Bell:  
 All right, all right, hold on, Wayne. We're at the bottom of the hour here. I don't know. I don't buy it. I think we did go to the moon. At least I think we did. And I'll listen to the rest of the evidence. It is one of the most controversial things Wayne Green talks about, so I thought we'd kick that one off right away. Did we, or did we not go to the moon? Wayne says no, and we'll hear the rest of the evidence. I'm Art Bell. This is Coast to Coast AM.
 
-[00:20:14] Ross Mitchell:  
+[00:20:14] Ross Mitchell (recording):  
 Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:20:48] Art Bell:  
