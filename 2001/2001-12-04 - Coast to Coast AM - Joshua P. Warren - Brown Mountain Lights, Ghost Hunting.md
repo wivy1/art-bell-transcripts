@@ -941,7 +941,7 @@ Okay. Well, of course, the tools we use vary a lot depending upon the subject ma
 Oh, excellent!
 
 [01:12:05] Joshua P. Warren:  
-We also are fairly experimental. We have some electrostatic generators that we incorporate in some of our ghost research as well.
+We also are fairly experimental. We have some electrostatic generators that we incorporate into some of our ghost research as well.
 
 [01:12:11] Art Bell:  
 Oh, that's getting active, huh?
@@ -1898,7 +1898,7 @@ I have a tale and a question. I used to work at a casino, and they it shut down.
 Right.
 
 [02:31:23] Caller 12:  
-And security there occasionally picked up on their video cameras a shadow moving about. It'd show up in photos taken of groups that were doing schooling and such down there for the place. And occasionally, every time I got out, well, not every, but once in a while, when I got out on second deck, out of the corner of my eye, I'd see something move. And if I looked in that direction, I'd see a human form kind of fade out and disappear.
+And security there occasionally picked up on their video cameras a shadow moving about. It'd show up in photos taken of groups that were doing schooling and such down there for the place. And occasionally, every time I got out, well, not every, but once in a while, when I got out on the second deck, out of the corner of my eye, I'd see something move. And if I looked in that direction, I'd see a human form kind of fade out and disappear.
 
 [02:31:53] Art Bell:  
 Yes.
