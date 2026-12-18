@@ -614,7 +614,7 @@ Which we're doing very quickly, and interestingly, I have one of the great exper
 Assuming that the thousand year figure is correct, what would you do between now and then, or now and the no turning back point, to correct it?
 
 [00:51:01] Peter Ward:  
-Well, it's simple fix. Well, I tell my audiences when they ask about this, tongue in cheek, that the simplest way is to tell all the volcanoes on the planet to stop, because you know we've had a lot of greenhouse gas going in forever, really, all through history. Coming, well,
+Well, it's simple fix. Well, I tell my audiences when they ask about this, tongue in cheek, that the simplest way is to tell all the volcanoes on the planet to stop, because you know we've had a lot of greenhouse gas going in forever, really, all through Earth history. Coming in, well,
 
 [00:51:17] Art Bell:  
 Professor, you know we can't do that.
@@ -1478,7 +1478,7 @@ Yeah, because I was asked the same question actually in a radio station two days
 Let us absolutely do that.
 
 [02:17:01] Peter Ward:  
-Yeah, I'll get him on. I think he'd be wonderful for your listeners. He discovered directionality in humans. He found that we have magnetic particles, and some people do have greater directionality. But going back to the bee question, I was asking him.
+Yeah, I'll get him on. I think he'd be wonderful for your listeners. He discovered directionality in humans. He found that we have magnetic particles, and some people do have greater directionality. But going back to the bee question, I was asking him this question.
 
 [02:17:16] Art Bell:  
 I'll tell you what, Professor. We're at the top of the hour. Hold the bee question until after the break. My guest is Professor Peter Ward. I'm Art Bell. Here I am. Hi, everybody. It's great to be here. My guest is Professor Peter Ward, and in a moment we will ask if there's any possibility that this whole bee thing is somehow climate related. We'll be right back. I think that to one degree or another, most all of us, whether we want to admit it or not, see the changes going on around us now. Professor, it's just asking you for a guess, but is it possible that this horrible thing going on with the bees is somehow climate related?
