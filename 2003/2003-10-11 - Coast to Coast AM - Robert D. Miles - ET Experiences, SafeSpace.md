@@ -385,7 +385,7 @@ Yeah, I think a lot of people out there and your listening audience probably hav
 How many? How many died trying?
 
 [00:47:42] Robert D. Miles:  
-Well, I don't know for sure, but I know a lot of lived and had terrific experiences from it. I've known a lot of them.
+Well, I don't know for sure, but I know a lot have lived and had terrific experiences from it. I've known a lot of them.
 
 [00:47:48] Art Bell:  
 I mean, if you're out in the middle of the Pacific and you hit a storm and you're by yourself, baby, that's one lonely, scary place to be. That's a big ocean out there.
