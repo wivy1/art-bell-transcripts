@@ -431,7 +431,7 @@ I thought that the ozone blocked ultraviolet.
 It also blocks heat, ultraviolet, thermal energy. Now, listen, Art. The important thing that I have to say is that we can fix this. We know how to make ozone, and we know how to get it up there.
 
 [00:39:37] Art Bell:  
-Actually, you're quite correct. There are a number of plans, none of which, of course, have been executed with our knowledge, for replenishing ozone, I mean high-flying aircraft releasing that kind of thing. There is a lot of talk about that, and you know sometimes when you look at pictures like the one that I've got on the website right now, the Southeast U.S. Just don't miss that. Be sure you see that because I want your comments on it. And when you see something like that, you realize that we are having an effect on the climate. That this, what you're seeing with your very own eyes, how could that not have an effect on the climate of that area? How could it not? When man is putting those sort of a sustained clouds over a certain area, that's going to change the weather in some way or another, is it not? Just take a good look at the photograph. East of the Rockies, you're on the air. Hello.
+Actually, you're quite correct. There are a number of plans, none of which, of course, have been executed with our knowledge, for replenishing ozone, I mean high-flying aircraft releasing that kind of thing. There is a lot of talk about that, and you know sometimes when you look at pictures like the one that I've got up on the website right now, the Southeast U.S. Just don't miss that. Be sure you see that because I want your comments on it. And when you see something like that, you realize that we are having an effect on the climate. That this, what you're seeing with your very own eyes, how could that not have an effect on the climate of that area? How could it not? When man is putting those sort of a sustained clouds over a certain area, that's going to change the weather in some way or another, is it not? Just take a good look at the photograph. East of the Rockies, you're on the air. Hello.
 
 [00:40:38] Caller 7:  
 Hello.
@@ -521,7 +521,7 @@ Nasdaq. Okay. I'm sorry. I wasn't sure, and I wanted to be clear on that with Na
 Thank you, and Coast to Coast AM for having me this evening.
 
 [00:47:13] Art Bell:  
-I've been a. I don't, don't know, like I guess everybody doesn't do it, but I watch our economy very closely, and I've had a sort of a rough sense lately that we're sort of on some sort of a precipice. Now, maybe what you have to say will confirm that, or perhaps not. But I'm very interested in what your view is, U.S. economy. In other words, where are we? Let's just keep it in into this year. We're supposedly in a recovery right now. Some people say it's a jobless recovery. Is it a recovery technically?
+I've been a. I don't, don't know, like I guess everybody doesn't do it, but I watch our economy very closely, and I've had a sort of a rough sense lately that we're sort of on some sort of a precipice. Now, maybe what you have to say will confirm that, or perhaps not. But I'm very interested in what your view is, the U.S. economy. In other words, where are we? Let's just keep it in into this year. We're supposedly in a recovery right now. Some people say it's a jobless recovery. Is it a recovery technically?
 
 [00:47:53] Joseph Meyer:  
 Well, Art, we've got the worst job picture I think of any so-called recovery since 1930, and we're continuing to see jobs move offshore, and we're continuing to see, I believe, companies be very reluctant to come ahead and begin to hire. As you know, we've had interest rates falling now for four years, and one would have to believe at this point in the economic cycle that companies should be coming ahead and starting to hire, and unfortunately, they are not.
@@ -1148,7 +1148,7 @@ Thereby discouraging outsourcing widget production.
 Yes.
 
 [01:33:59] Art Bell:  
-Well, I suppose that would be one way you could do it, as opposed to just simply telling companies they cannot have the freedom to do what they need to do. But that, of course, would bring with it its own set of problems. Right now, gee, we can go as consumers and find all kinds of sifty bargains all over the place. But if you stopped the flow of those bargains, Joseph, what would that do to America? I mean, all of a sudden there would be a demand for things that we're not set to manufacture right now.
+Well, I suppose that would be one way you could do it, as opposed to just simply telling companies they cannot have the freedom to do what they need to do. But that, of course, would bring with it its own set of problems. Right now, gee, we can go as consumers and find all kinds of spiffy bargains all over the place. But if you stopped the flow of those bargains, Joseph, what would that do to America? I mean, all of a sudden there would be a demand for things that we're not set to manufacture right now.
 
 [01:34:31] Joseph Meyer:  
 Well, I think the problem, quite frankly, Art, is we cannot compete with this sweatshop labor around the world.
@@ -1481,7 +1481,7 @@ Well, I think people are living paycheck to paycheck. They're not concerned abou
 No. No, I can't. But let's take a selfish little turn here for a moment, and along with all of this potential bad news and real bad news for the economy, what would you recommend to people personally? I mean, if you're talking to someone out there right now, living paycheck to paycheck, and you know they say, okay, you know, I'm kind of buying what Joseph is selling here, I believe this, but what can they do?
 
 [02:01:09] Joseph Meyer:  
-Well, I think you certainly should be looking at, as I said earlier, not taking on any additional debt. Certainly, you should be looking to reduce your debt. There are ways in which you can do that. You know, if you've bought a home and I think you've built some halfway decent equity in it, it may not be a bad idea to sell that house, pay off the mortgage, and go and rent for a while, because if I'm right on what's going to happen with housing, Art, you're going to be able to come back in the market two years from now. It certainly prices far less than they are today, and if I'm wrong and prices continue to go somewhat higher, at least you're going to have cash. You're going to have your equity, so that if you lose your job, you're going to be able to live until this economy turns around.
+Well, I think you certainly should be looking at, as I said earlier, not taking on any additional debt. Certainly, you should be looking to reduce your debt. There are ways in which you can do that. You know, if you've bought a home and I think you've built some halfway decent equity in it, it may not be a bad idea to sell that house, pay off the mortgage, and go and rent for a while, because if I'm right on what's going to happen with housing, Art, you're going to be able to come back in the market two years from now at certainly prices far less than they are today, and if I'm wrong and prices continue to go somewhat higher, at least you're going to have cash. You're going to have your equity, so that if you lose your job, you're going to be able to live until this economy turns around.
 
 [02:01:57] Art Bell:  
 It's a rare thing to hear someone like yourself, coming from Wall Street, telling people basically to convert what they have into cash. I mean, that just doesn't come from the mouths of people like yourself, Joseph.
@@ -1532,7 +1532,7 @@ Yes.
 Yes.
 
 [02:03:52] Art Bell:  
-All right. Is it lost the concept that gold would be good to be into in hard economic times? Is that concept been forgotten, or why is the amount of ownership so low?
+All right. Is it lost the concept that gold would be good to be into in hard economic times? Has that concept been forgotten, or why is the amount of ownership so low?
 
 [02:04:07] Joseph Meyer:  
 Well, the last time we had $850 gold, which I'm sure you remember, in 1980 and '81.
@@ -1562,7 +1562,7 @@ Ah.
 I think they were very concerned, as you know, when we traded over $400 an ounce. We've had gold literally go up 66% from the $255-an-ounce low that was put in a little over 16 months ago. So we've got the dollar at an eight-year low, and I believe silver is probably the most undervalued asset on the face of the earth. So I like silver, quite frankly, better than I like gold.
 
 [02:05:33] Art Bell:  
-Is it going to be too sensitive for me to ask you about manipulation in our markets, Joseph? Whether it be the metal markets, precious metals, or even the market itself, I have watched some of the strangest happenings. When the market gets very volatile, I actually will sit for hours watching the ticker. You know, you kind of get to be, it's kind of like a drama, you know. When it's really volatile, it is very dramatic indeed. And there are times, Joseph, where I could just swear that somebody stepped in and made what was happening stop. And I refer to a precipitous fall in the Dow. I mean, just suddenly, really frightening. And it's like there was nothing to change the atmosphere of selling that was going on, except suddenly it did change. And somebody like myself sits back at those moments and says, I wonder if some large federal institution just did something.
+Is it going to be too sensitive for me to ask you about manipulation in our markets, Joseph? Whether it be the metal markets, precious metals, or even the market itself, I have watched some of the strangest happenings. When the market gets very volatile, I actually will sit for hours watching the ticker. You know, you kind of get to be, it's kind of like a drama, you know. When it's really volatile, it is very dramatic indeed. And there are times, Joseph, where I could just swear that somebody stepped in and made what was happening stop. And I refer to a precipitous fall in the Dow. I mean, just suddenly, really frightening. And it's like there was nothing to change the atmosphere of selling that was going on, except suddenly it did change. And somebody like myself sits back at those moments and says, hmm, I wonder if some large federal institution just did something.
 
 [02:06:39] Joseph Meyer:  
 Well, you're absolutely right. There's a piece of legislation dating back to 1980 which very few people are aware of, and that legislation is titled the Monetary Control Act of 1980. You can go on the internet; you can find that legislation. You can read it. What it basically says, and the reason that that legislation, Art, quite frankly, was enacted, is as you know, in the early 1980s there were serious problems with Mexico, right? And there was a problem that Mexico would default on the indebtedness that it had to the U.S. And we had some big banks, money center banks, that were holding an awful lot of Mexico's debt.
@@ -1778,7 +1778,7 @@ There's no rhyme or reason in terms of looking at the numbers, and I've got the 
 Yes.
 
 [02:28:02] Caller 13:  
-Now I'm also in Alberta. We're the energy capital of North America. We've got all kinds of oil exploration that's going on here, and what I'm seeing up here doesn't relate into the numbers either. And any type of modeling you try to do now, you can't go by it. And we're so, I guess, depend on information and data, but you start running these things, and it shows clearly to me that there's something behind all this stuff.
+Now I'm also in Alberta. We're the energy capital of North America. We've got all kinds of oil exploration that's going on here, and what I'm seeing up here doesn't relate into the numbers either. And any type of modeling you try to do now, you can't go by it. And we're so, I guess, dependent on information and data, but you start running these things, and it shows clearly to me that there's something behind all this stuff.
 
 [02:28:27] Art Bell:  
 Basically, you're saying you can't model because the numbers are cooked.
@@ -1856,7 +1856,7 @@ Yes, I'm calling from Galveston, Texas, and I just wanted to say thank you for h
 You're very welcome.
 
 [02:34:11] Caller 14:  
-He has opened my eyes to a lot of things, and I've been very paranoid over the past six months or so about the economic situation of the United States and of myself, and all my friends just laugh at me and go on buying their SUVs and their homes at their low interest rates, and I just want to say thank you for bringing this information out and let more people know about this.
+He has opened my eyes to a lot of things, and I've been very paranoid over the past six months or so about the economic situation of the United States and of myself, and all my friends just laugh at me and go on buying their SUVs and their homes at their low interest rates, and I just want to say thank you for bringing this information out and letting more people know about this.
 
 [02:34:42] Art Bell:  
 You're very welcome, and take care. So just a big thank you, I guess, Joseph.
