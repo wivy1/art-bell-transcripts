@@ -1100,7 +1100,7 @@ Right. For example, if we had an air conditioner that had a rule in it of the fo
 You know, I read an article from the BBC the other day that stated it may be a bit premature, but it said the first biological computer was born the other day, and they claimed to be using leeches, you know, the leeches, lousy little leeches, to compute. And they showed this jar full of leeches. It's a disgusting thing to think about, but are they on to something with that direction of development with biological?
 
 [00:54:03] Bart Kosko:  
-They certainly are. That's touching on the sister technology of fuzzy systems, and those are neural networks, are computers that are based on the brain that recognize patterns, and it's often fun to compare them or test them on the simplest neural organisms like worms and leeches and things like that, or to take the giant squid. It's been especially popular as a laboratory experimental device to see how signals propagate down fibers, and these systems don't have these creatures don't have a lot of neurons, unlike you and me. In your brain, you have over a hundred billion neurons, and by the way, it's easy to remember that number because that's roughly the number of stars in the Milky Way galaxy, which in turn is roughly the number of known galaxies in the universe.
+They certainly are. That's touching on the sister technology of fuzzy systems, and those are neural networks, or computers that are based on the brain that recognize patterns, and it's often fun to compare them or test them on the simplest neural organisms like worms and leeches and things like that, or to take the giant squid. It's been especially popular as a laboratory experimental device to see how signals propagate down fibers, and these systems don't have these creatures don't have a lot of neurons, unlike you and me. In your brain, you have over a hundred billion neurons, and by the way, it's easy to remember that number because that's roughly the number of stars in the Milky Way galaxy, which in turn is roughly the number of known galaxies in the universe.
 
 [00:54:41] Art Bell:  
 Interesting coincidence.
@@ -1253,7 +1253,7 @@ The bifurcation of consciousness. It's a real issue that we'll have to face some
 That's right.
 
 [01:08:04] Bart Kosko:  
-The cheapest computer has a backup, and so as you back up, would you like just to back up your last year or two of brain thought?
+The cheapest computer has a backup, and so as you back up, wouldn't you like just to back up your last year or two of brain thought?
 
 [01:08:12] Art Bell:  
 I don't know. I probably wouldn't go for the last year or two, but there would be segments. Yes, I'd pick out segments, and I'd say, "Let's have a look at it."
@@ -1490,7 +1490,7 @@ Absolutely.
 So the people who are going to be able to afford this sort of thing are going to be the very well off in our country. How would you imagine them doing it? In other words, somehow we picture an old guy on his deathbed, the last throes, and you're going to upload his brain. Well, what you're going to get is what there is, and that's kind of a degraded brain at that point, isn't it?
 
 [01:28:43] Bart Kosko:  
-It raises a real question about when is it an optimal time to die or upload. But the nature on this score of cryonics is what we call computer science a push down stack. Remember those trays? You put one on top, and it pushes down the whole stack.
+It raises a real question about when is it an optimal time to die or upload. But the nature on this score of cryonics is what we call in computer science a push down stack. Remember those trays? You put one on top, and it pushes down the whole stack.
 
 [01:28:56] Art Bell:  
 Yes.
@@ -2108,7 +2108,7 @@ I'm not sure why that should happen. At the same time, Art, if I turned around a
 Yes, yes, it is. But you would pursue experiencing that moment.
 
 [02:10:55] Bart Kosko:  
-Yeah, I think you would. I think we're all fascinated by the end. By the way, I wanted to point out there's a famous story by Robert Heinlein, the science fiction author. In fact, his first sold short story called "Life-Line", about a man who devises a technology. In principle, it's possible that just we have something called the leaky cable equation. If there's a leak in a telephone cable in the ocean, you can send an electrical signal through it and find out where the leak is, and the ships go out and fix it. He used that with the principle of the general relativity, and you're kind of a big pink worm in space time, with your birth and with your death, and you could send a signal down, and he would tell you the answer to when you would die and how, and the story proceeds from there.
+Yeah, I think you would. I think we're all fascinated by the end. By the way, I wanted to point out there's a famous story by Robert Heinlein, the science fiction author. In fact, his first sold short story called "Life-Line", about a man who devises a technology. In principle, it's possible that just we have something called the leaky cable equation. If there's a leak in a telephone cable in the ocean, you can send an electrical signal through it and find out where the leak is, and the ships go out and fix it. He used that with the principle of the general relativity, and you're kind of a big pink worm in space time, with your birth and with your death, and you could send a signal down, and he would sell you the answer to when you would die and how, and the story proceeds from there.
 
 [02:11:33] Art Bell:  
 All right, I want to get to a few calls now, so here we go. West of the Rockies, you're on the air with Professor Kosko. Hi.
@@ -2333,7 +2333,7 @@ Ah, different story. Let me comment general than specific.
 Okay,
 
 [02:30:58] Bart Kosko:  
-The idea of the brain as a quantum receiver. This reflects my colleague, Professor Stephen Grossberg, one of the great unsung heroes of the mind. He's at Boston University, and he has said the brain is a measurement device operating at the quantum level. A measurement device operating at the quantum level, and the example again is if you're hit with a single photon of light, that's recorded in your brain, and potentially encoded into your neural networks, and possibly downloaded into those synapses. So, in that sense, great things to be said for that. In terms of Professor Penrose's theory, this is theory, kind of trying to stick in the old classical linguistic notion of a free will and what are called microtubules. I don't think it makes sense on its face. I don't think he's worked out the information threading structure. Same kind of problem people have with soul. But what's the information compression mechanism here in the coding, decoding? But worst of all, there's been absolutely no evidence for it and no critical test proposed on how to refute the hypothesis. I think so far, so bad.
+The idea of the brain as a quantum receiver. This reflects my colleague, Professor Stephen Grossberg, one of the great unsung heroes of the mind. He's at Boston University, and he has said the brain is a measurement device operating at the quantum level. A measurement device operating at the quantum level, and the example again is if you're hit with a single photon of light, that's recorded in your brain, and potentially encoded into your neural networks, and possibly downloaded into those synapses. So, in that sense, great things to be said for that. In terms of Professor Penrose's theory, this is a theory, kind of trying to stick in the old classical linguistic notion of a free will and what are called microtubules. I don't think it makes sense on its face. I don't think he's worked out the information threading structure. Same kind of problem people have with soul. But what's the information compression mechanism here in the coding, decoding? But worst of all, there's been absolutely no evidence for it and no critical test proposed on how to refute the hypothesis. I think so far, so bad.
 
 [02:31:56] Caller 4:  
 My comment would be that for me, anyway, I know it doesn't hold any water anyway with you, but for me, it's a matter of experience that consciousness precedes materiality, and I suggest that experiences such as out-of-body experiences, past-life remembrances, and direct conscious telepathy work against the claim of meat as creating consciousness.
