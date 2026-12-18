@@ -942,7 +942,7 @@ On the dog versus the cat. Yeah. I'm a dog lover, Great Dane to be particular, b
 Yes.
 
 [01:07:49] Caller 15:  
-I rescued, lived in the Scott Valley, and I rescued from the barn, kind of a lame, slightly lame little kitten. We used to keep cats up there, barely feed them to keep them around, and all. And I rescued this kitten, brought it down to the house. No one really, particularly cared or liked it, and they somehow nicknamed it Judas, as a little black female kitten. But you know that thing would follow me out into the field to set the irrigation pipe, some four- 400 feet of it, and it just bounced through that. By six o'clock morning, bounced through that wet oats, and it'd follow me into town. It would sit at the back door of the restaurant. Unbelievable! I would call it, and if it was anywhere near my voice,
+I rescued, lived in the Scott Valley, and I rescued from the barn, kind of a lame, slightly lame little kitten. We used to keep cats up there, barely feed them to keep them around, and all. And I rescued this kitten, brought it down to the house. No one really, particularly cared or liked it, and they somehow nicknamed it Judas, as a little black female kitten. But you know that thing would follow me out into the field to set the irrigation pipe, some four- 400 feet of it, and it just bounced through that, about six o'clock in the morning, bounced through that wet oats, and it'd follow me into town. It would sit at the back door of the restaurant. Unbelievable! I would call it, and if it was anywhere near my voice,
 
 [01:08:42] Art Bell:  
 It would come.
@@ -1647,7 +1647,7 @@ His name is Dr. Frank E. Stranges.
 Oh, Dr. Stranges, yes. He came to Las Vegas not long ago, and I was going to have him on, but we never connected.
 
 [01:37:20] Caller 24:  
-Well, I do have a phone number. We can contact him.
+Well, I do have a phone number where you can contact him.
 
 [01:37:23] Art Bell:  
 Well, you're- you're welcome. You can't give it to me now because I don't want to give it over the air.
