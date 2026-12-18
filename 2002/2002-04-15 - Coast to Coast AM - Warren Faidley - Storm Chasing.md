@@ -698,7 +698,7 @@ Ten feet inside.
 Mhm.
 
 [00:44:07] Art Bell:  
-We had about we have very tight building. We had about five feet. It found its way in somehow or another. It was like it was incredible. I just have you ever seen anything like this?
+We had about we have a very tight building. We had about five feet. It found its way in somehow or another. It was like it was incredible. I just have you ever seen anything like this?
 
 [00:44:17] Caller 13:  
 No, I've never seen anything like this. It just, I mean, it shook the house almost. Like it was, it had to be around 100 miles an hour.
