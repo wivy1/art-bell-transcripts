@@ -17,7 +17,7 @@ There is one little Darwin-like thing that I have once again done, and I kind of
 
 And by the way, I'm trying to interview the Commissioner of the FCC. I've got a request in for a number of reasons I'll tell you about, and we would ask him, of course, about that. But the Commissioner, while I've got the thought here, the commissioner has proposed low-power FM, and the radio industry is going absolutely crazy. And I happen to agree with the FCC commissioner on this one, and I would like to have him on the air to talk about it. So if you are a friend of the FCC commissioner, tell him Art Bell really, really, really wants to talk to him and give him some help with a grassroots movement, because otherwise it's going to get squished. Now, the other item I would like to ask him about is the per-minute charge on the internet, because they are preparing-I was told by CNN-to start charging you per minute to be on the internet, even though you're making a local call, and one last time, I want to go back and I want to read you my little bumper sticker if I can find it, and then I'll tell you about my latest Darwin adventure. Every normal man, this is H.L. Mencken, every normal man must be tempted at times to spit on his hands, hoist the black flag, and begin slitting throats. End quote. I agree with that one.
 
-Well, okay, so we finished last night's program, pretty tense stuff, right? Because I'm doing this for the first time with moving video, and I decide that I'm going to occupy my mind by fixing an amplifier, working on an amplifier, so I got the amplifier out and got it all opened up, and I was looking at it, trying to figure out what could possibly be wrong. And I reached up to the ashtray and grabbed my cigarette and smoked the wrong end. Put the lit end of the cigarette into my mouth. What happened was the audible portion of that had you been here would have sounded like the. What followed then, of course, could not be aired, and today I still have a big red mark on the inside of my lip. This is serious Darwin Award stuff. Why would they give somebody like this a radio program? I'm going to be on Larry King Live next Friday, week from today, as a matter of fact. And maybe I'll pose that question: Why the hell would they give somebody like me a radio program anyway? I step into clear air, nearly kill myself. At one point a couple of years ago, I glued my lips together, and now, if I sound strange to you, it's because I took a great big long draw on the wrong end of a cigarette. Pathetic. Really, really, really pathetic. And by the way, you cannot put a Band-Aid there; it's on the inside. God, it hurts. All right, here is Kenny Young. Kenny, hi.
+Well, okay, so we finished last night's program, pretty tense stuff, right? Because I'm doing this for the first time with moving video, and I decide that I'm going to occupy my mind by fixing an amplifier, working on an amplifier, so I got the amplifier out and got it all opened up, and I was looking at it, trying to figure out what could possibly be wrong. And I reached up to the ashtray and grabbed my cigarette and smoked the wrong end. Put the lit end of the cigarette into my mouth. What happened was the audible portion of that had you been here would have sounded like the. What followed then, of course, could not be aired, and today I still have a big red mark on the inside of my lip. This is serious Darwin Award stuff. Why would they give somebody like this a radio program? I'm going to be on Larry King Live next Friday, a week from today, as a matter of fact. And maybe I'll pose that question: Why the hell would they give somebody like me a radio program anyway? I step into clear air, nearly kill myself. At one point a couple of years ago, I glued my lips together, and now, if I sound strange to you, it's because I took a great big long draw on the wrong end of a cigarette. Pathetic. Really, really, really pathetic. And by the way, you cannot put a Band-Aid there; it's on the inside. God, it hurts. All right, here is Kenny Young. Kenny, hi.
 
 [00:08:24] Kenny Young:  
 Hello, Art.
@@ -323,7 +323,7 @@ December 14 of 1994. All right, Kenny, hold on. We'll get right back to you. Now
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:21:57] Art Bell:  
-In a moment, we're going to find out if Kenny is the one who provided NBC with the tapes that you're about to hear. Somehow, Kenny got his hands on them. We are about to find out. If I was judging his story correctly, it sounds like someone in the 911 center sent him the tapes, which is in itself sort of in a, as Stan Friedman would say, in a gray basket to do such a thing. But he's got 'em, and you're going to hear 'em because I'm going to let 'em be played. Trouble we get in, huh? I get a lot of trouble all the time, but that too is okay. Okay, here we go again, Kenny. You're back on the air, and we're warming up to how you got these tapes.
+In a moment, we're going to find out if Kenny is the one who provided NBC with the tapes that you're about to hear. Somehow, Kenny got his hands on them. We are about to find out. If I was judging his story correctly, it sounds like someone in the 911 center sent him the tapes, which is in itself sort of in a, as Stan Friedman would say, in a gray basket to do such a thing. But he's got 'em, and you're going to hear 'em because I'm going to let 'em be played. Trouble we get in, huh? I get in a lot of trouble all the time, but that too is okay. Okay, here we go again, Kenny. You're back on the air, and we're warming up to how you got these tapes.
 
 [00:23:01] Kenny Young:  
 Okay. Well, like I was saying, the gentleman there that saw the report on the internet sent me a little letter in the mail saying they'd retrieved the date, and how they did this was quite interesting. They apparently, as a joke or something at the 911 center, or as a friendly thing that they do at the center, they clip out little articles of in the newspaper and make little false headlines. And they may have done this like every now and then, like if a story came up or something, where they clip out little letters out of a newspaper, they assemble them together and makes a funny little headline, and they maybe file it away somewhere.
@@ -428,7 +428,7 @@ All right. How did you feel about giving it to NBC? Were you happy to do it? Loo
 Yeah, I was kind of excited that that this case would receive maybe some attention. You know, of course, I didn't know of the Confirmation program, and you know of what the other content of the show would be.
 
 [00:28:34] Art Bell:  
-Of course, you never do. Even if you're on the show, Kenny, I can tell you that rarely do you understand what the content is going to be until you see the final product. When you saw it, since you saw it, give us your opinion on Confirmation in general. I'd be very interested, since you were on it, since you were part of it. What do you think?
+Of course, you never do. Even if you're on the show, Kenny, I can tell you that rarely do you understand what the content is going to be until you see the final product. When you saw it, since you saw it, give us your opinion on Confirmation in general. I'd be very interested, since you were on it, since you were part of it. What did you think?
 
 [00:28:57] Kenny Young:  
 Well, you know, like my hat's off to the producers and for getting these courageous police officers to go on camera. That was really a effort, a feat right there. As far as the rest of the program, you know, I've got my feelings about the abduction scenario, and I'm not really too much into that.
@@ -3407,7 +3407,7 @@ Listen, I need to catch you up on one thing. The Federal Communications Commissi
 Thank you, Art.
 
 [02:21:28] Art Bell:  
-All right. I guess this is one of those things, just like everything else on my program, Kenny, where people are going to sit out there and they've listened all this. They're going to digest it and they're going to come up with their own opinion. But one thing's for sure: they were hearing the real thing as it occurred.
+All right. I guess this is one of those things, just like everything else on my program, Kenny, where people are going to sit out there and they've listened to all this. They're going to digest it and they're going to come up with their own opinion. But one thing's for sure: they were hearing the real thing as it occurred.
 
 [02:21:47] Kenny Young:  
 Right. It keeps the debate going.
@@ -3656,7 +3656,7 @@ Yeah,
 That's me, you know.
 
 [02:29:48] Caller 8:  
-Yeah. Oh, yeah. Well, I mean, if I were, I mean, normally, I've been on TV a few times, Hard Copy and stuff, and I wore suit. I mean, if I went normally to where I normally look, people don't take me seriously at all.
+Yeah. Oh, yeah. Well, I mean, if I were, I mean, normally, I've been on TV a few times, Hard Copy and stuff, and I wore a suit. I mean, if I went normally to where I normally look, people wouldn't take me seriously at all.
 
 [02:30:01] Art Bell:  
 If I, yeah, but if I wear a suit, that's not me, and I'd rather have people think, "Geez, he should have wore a suit."
@@ -3968,10 +3968,10 @@ Dot net.
 And the website address is home.`fuse.net/UFO`.
 
 [02:38:29] Art Bell:  
-All right, and there is for those of you who didn't get that there's a link. Just go down to Kenny's name on my website, Kenny Young, and you'll see the link right there, and you can send him email. Is that reasonable, caller?
+All right, and there is for those of you who didn't get that there's a link. Just go down to Kenny's name on my website, Kenny Young, and you'll see the link right there, and you can send him an email. Is that reasonable, caller?
 
 [02:38:42] Caller 12:  
-Oh yeah, no problem.
+Oh yeah, no problem at all.
 
 [02:38:43] Art Bell:  
 All right, then please do. Now that's interesting. Have you heard anything like that before?
