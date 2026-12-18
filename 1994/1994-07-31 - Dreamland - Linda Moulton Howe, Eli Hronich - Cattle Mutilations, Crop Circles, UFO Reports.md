@@ -7,7 +7,7 @@
 [00:00:02] Unknown Speaker 1:  
 The following program has been pre-recorded for broadcast.
 
-[00:00:09] Unknown Speaker 2:  
+[00:00:09] Art Bell:  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
 [00:00:29] Art Bell:  
@@ -129,7 +129,7 @@ And that's what I'm trying to find out. And when we come back from the commercia
 [00:20:01] Art Bell:  
 All right, Linda Moulton Howe, our guest for the full Dreamland program this week. We'll be talking about this and a lot more. Actually, her knowledge is very wide-ranging, and so stay tuned. There's a lot more to come. You're listening to Dreamland on the CBC Radio Network.
 
-[00:20:23] Unknown Speaker 3:  
+[00:20:23] Unknown Speaker 2:  
 Two FM.
 
 [00:20:27] Ross Mitchell (recording):  
@@ -714,7 +714,7 @@ Phoenix.
 [01:11:39] Caller 6:  
 Yes, sir. I have two questions. Have either of you seen the movie Overlords of the UFO?
 
-[01:11:45] Unknown Speaker 4:  
+[01:11:45] Unknown Speaker 3:  
 No. No.
 
 [01:11:46] Caller 6:  
@@ -746,7 +746,7 @@ Hi, Martin. We've talked lots of times.
 [01:15:13] Caller 7 (Martin):  
 I'm also a researcher in this subject, Linda, and am writing a book on extraterrestrial life, UFOs, from a theological perspective.
 
-[01:15:24] Unknown Speaker 5:  
+[01:15:24] Unknown Speaker 4:  
 Right.
 
 [01:15:24] Caller 7 (Martin):  
