@@ -2403,7 +2403,7 @@ There was, it was a picture of me and my brother and my sister.
 Right.
 
 [02:44:11] Caller 20:  
-And it was like our body or our presence had shifted all the way over and away from where that room is in the background of the picture, and our presence had kind of shifted over away from ourselves. It was, but that our bodies were the only thing that were double exposed in the that looked double exposed in the picture, and there was it was a little vaporous kind of thing going on there too. It was a, you know, and we taken like three pictures outside that day of us in our Halloween outfits, and the one with the room in the background was the only one that was different.
+And it was like our body or our presence had shifted all the way over and away from where that room is in the background of the picture, and our presence had kind of shifted over away from ourselves. It was, but that our bodies were the only thing that were double exposed in the that looked double exposed in the picture, and there was it was a little vaporous kind of thing going on there too. It was a, you know, and we'd taken like three pictures outside that day of us in our Halloween outfits, and the one with the room in the background was the only one that was different.
 
 [02:44:57] Art Bell:  
 Well, then I'm going to ask you the same thing. Do you still have the photograph?
@@ -2412,7 +2412,7 @@ Well, then I'm going to ask you the same thing. Do you still have the photograph
 I believe my mother has it, and I think she, yeah, she has a scanner. So, I'll have her look for that, and I'll send it to you.
 
 [02:45:09] Art Bell:  
-Boy, we live in some day and age, don't we? When mom has a scanner?
+Boy, we live in some day and age, don't we, when mom has a scanner?
 
 [02:45:12] Caller 20:  
 Yeah, I'm telling you.
