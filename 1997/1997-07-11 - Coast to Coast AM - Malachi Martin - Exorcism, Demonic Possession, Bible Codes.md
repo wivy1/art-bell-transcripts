@@ -763,7 +763,7 @@ You know, and then a lot of people see who are not acquainted with the phenomeno
 [01:15:07] Art Bell:  
 Father, hold on. We're at the top of the hour. Stand by. We'll be back. Father Malachi Martin is my guest.
 
-[01:15:59] Ross Mitchell:  
+[01:15:59] Ross Mitchell (recording):  
 Now, from the Kingdom of Nye, more coast to coast AM with Art Bell. Here again is Art.
 
 [01:16:07] Art Bell:  
