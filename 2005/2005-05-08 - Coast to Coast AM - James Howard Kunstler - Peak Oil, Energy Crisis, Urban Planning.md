@@ -701,7 +701,7 @@ It's always hard to call, and the conventional wisdom is you see it in the rearv
 [01:04:53] Art Bell:  
 All right. So we see something in the rearview mirror. We're not exactly sure what it is yet, but there is an image in the rearview mirror, and it may be peak oil. James, hold on a sec. We're at the bottom of the hour. We'll be right back. Now, what does this mean? Well, it means everything for us. I mean, everything. Our whole economy. Everything you know, everything you do, is powered one way or the other. And maybe the power is almost gone. We'll be back.
 
-[01:07:05] Ross Mitchell:  
+[01:07:05] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:47] Art Bell:  
