@@ -1414,7 +1414,7 @@ Yeah, back on the show.
 Yes, as he develops more evidence for rods, and it's already very conclusive, we will of course have him back. Yes.
 
 [01:43:09] Caller 27 (Dan):  
-Well, could that been what that last caller, his cat seen? Do they go inside?
+Well, could that have been what that last caller, his cat seen? Do they go inside?
 
 [01:43:15] Art Bell:  
 The only thing that I've never heard about a rod is that it makes noise. Rods have always been silent, and that man said that whatever this cat had, it made a noise kind of like a very high voltage electrical line. So that sounded a little different. But in back to rods again, I'm convinced they're real. The video is extremely compelling.
