@@ -354,10 +354,10 @@ And what what is it that you've made out of that?
 We don't think. We think it's a model of some kind. There's all kinds of things that don't add up in that. For instance, it was supposedly taken in the summer, but the trees in the back don't have any leaves on like it was late fall or stuff. Some of the shadows don't match up. That is, they go one way and not the other way. Some of the grass in front of the thing-just normal grass-is knee high, meaning that hey, this is more probably some model of some kind. We don't we don't go along with that one at all either.
 
 [00:37:05] Art Bell:  
-All right, now despite the fact that you looked at some of these things that have really made the headlines, and you you come away doubtful about them, you still have a basic belief that the Bigfoot thing is real, don't you? Exactly
+All right, now despite the fact that you looked at some of these things that have really made the headlines, and you you come away doubtful about them, you still have a basic belief that the Bigfoot thing is real, don't you?
 
 [00:37:20] Ray Crowe:  
-Right. The problem is about 90% of the reports that come in are hoaxes, errors, as one thing or another, but that still doesn't mean I don't pay any attention to them because I know there are some of those reports that are good, and we do our best to investigate them all. But you never know. For instance, the Peter Byrne that I was talking about earlier once told me a story that he investigated of a state policeman that had come and told him about a Bigfoot sighting. Well, he went back with the state policeman, and the policeman was very embarrassed because there was just a big black stump
+Exactly, right. The problem is about 90% of the reports that come in are hoaxes, errors, as one thing or another, but that still doesn't mean I don't pay any attention to them because I know there are some of those reports that are good, and we do our best to investigate them all. But you never know. For instance, the Peter Byrne that I was talking about earlier once told me a story that he investigated of a state policeman that had come and told him about a Bigfoot sighting. Well, he went back with the state policeman, and the policeman was very embarrassed because there was just a big black stump
 
 [00:37:56] Art Bell:  
 There.
