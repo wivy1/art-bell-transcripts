@@ -1264,19 +1264,19 @@ Look, all right. Can you stand by during the break here?
 Forever.
 
 [01:04:04] Art Bell:  
-Yeah, forever. All right. Well, we got a break, so it's not forever, but a few minutes. We'll be right back.
+Yeah, forever. All right. Well, we've got a break, so it's not forever, but a few minutes. We'll be right back.
 
 [01:04:22] Ross Mitchell:  
 Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's show over and over and over. To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell,
 
 [01:06:33] Art Bell:  
-Rocking the nighttime with predictions for 2004. Now that's something we do once a year, and we do it every single year, and then lock them all the way in the Bell Family vaults, bringing them out to embarrass you next year. Only this year, I'm thinking you're going to do great things. That's right, great things this year because you thought really hard about it, right? I believe we were chatting with a somewhat twisted Wiccan priest of some sort who claimed that I twisted him. Isn't that right?
+Rocking the nighttime with predictions for 2004. Now that's something we do once a year, and we do it every single year, and then lock them all the way in the Bell Family vault, bringing them out to embarrass you next year. Only this year, I'm thinking you're going to do great things. That's right, great things this year because you thought really hard about it, right? I believe we were chatting with a somewhat twisted Wiccan priest of some sort who claimed that I twisted him. Isn't that right?
 
 [01:07:12] Caller 18 (Reverend Wolf):  
 Yeah, you twisted me.
 
 [01:07:13] Art Bell:  
-I twisted you. All right, so you no doubt have a twisted prediction for me.
+Yeah, I twisted you. All right, so you no doubt have a twisted prediction for me.
 
 [01:07:19] Caller 18 (Reverend Wolf):  
 Oh, I tried to come up with a good prediction, but the one that's getting trying to get my attention the most is this: I have a massive natural explosion of nuclear proportion at a place called Wolf's Head. Nuclear. I kind of get the feeling it's near the Bering Strait, but I don't know where that is.
@@ -1363,7 +1363,7 @@ John, I'm from London, Ontario.
 London, Ontario. Hi, John. Glad to have you on the program. What's up?
 
 [01:12:06] Caller 20 (John):  
-Not too much. I just like to say thanks and nice to meet you and everything. And my prediction is a little more lighthearted, but I would… Win the World Series.
+Not too much. I'd just like to say thanks and nice to meet you and everything. And my prediction is a little more lighthearted, but I would… Win the World Series.
 
 [01:12:20] Art Bell:  
 That's not. That's come on. That's not. That's not lighthearted at all.
@@ -2623,7 +2623,7 @@ My prediction is one of President Bush's daughters will become pregnant.
 It's not going to be Howard, is it?
 
 [02:07:35] Caller 37 (Judy):  
-I don't know which one. But that thought just zinged in my head when you started talking about predictions.
+I don't know which one. But that thought just zinged in my head when you started talking about prediction.
 
 [02:07:44] Art Bell:  
 Oh well, they're frisky little things, aren't they?
@@ -2695,10 +2695,10 @@ Hey, Art.
 Yes.
 
 [02:13:13] Caller 38 (Matt):  
-Well, I just wanted to say I am very grateful for you having me on.
+Well, I just want to say I am very grateful for you having me on.
 
 [02:13:18] Art Bell:  
-Well, thank you. All right, we're going to have to do it again because we don't take last names. So your name is.
+Well, thank you. All right, we're going to have to do it again because we don't take last name. So your name is.
 
 [02:13:30] Caller 38 (Matt):  
 Oh, okay. I'm sorry about that.
