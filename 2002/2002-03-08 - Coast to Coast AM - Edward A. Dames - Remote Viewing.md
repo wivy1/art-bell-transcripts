@@ -692,7 +692,7 @@ Well, the McCarthy during the McCarthy era, I could see something like that happ
 [00:58:23] Art Bell:  
 Only if they had a really really good reason. Ed, hold on, we're at the bottom of the hour. We're also going to talk about the nature of time, time, time. By the way, I got a call from the the producer of the new movie, The Time Machine. I'm going to try and get him here on the air for you. From the high desert, little town called Pahrump, Nevada. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:00:42] Ross Mitchell:  
+[01:00:42] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:01:20] Art Bell:  
