@@ -247,7 +247,7 @@ That's right.
 And Ken's own experience, which is what I wanted him to relate to the National Press Club this morning, is of an honest guy doing a job that was an eighteen twenty hour day, demanding Chinese fire drill of getting astronauts to and from the moon safely, as rapidly, rapid fire, bang bang bang as possible. Nobody had time in the system to look at and question details and photographs when the official, you know, interpreters were telling them this is what you're seeing. And it's that process of expecting to see what you expect to see, which I think accounts for the fact that you only require a tiny handful of people at the top to manipulate the system. So everybody else, as honest as they are and as hardworking as motivated as they are, they just don't see it because it's not blatantly obvious. It requires an educated eye to understand how to look at these photographs to start with.
 
 [00:26:14] Art Bell:  
-All right. Would you please give us a rundown, since the rundown was not given ahead of time, who was about who was there? We know that Ken certainly was there, and who else did you have at the press conference, and what kind of reception did they get?
+All right. Would you please give us a rundown, since the rundown was not given ahead of time, who was- about who was there? We know that Ken certainly was there, and who else did you have at the press conference, and what kind of reception did they get?
 
 [00:26:30] Richard C. Hoagland:  
 Okay. In addition to Ken, we had Marvin Czarnik, who is an engineer. His experience goes back all the way to the Mercury program and Gemini. He was a key engineer responsible for the rendezvous radar development and implementation of procedures in Gemini, and later on, he helped, you know, train the Apollo crews in the in the development of rendezvous techniques. And he was also involved, I believe, in environmental control systems. And basically, his experience was with the astronauts, with the day-to-day operations, with the engineering, with the process of going to and from the moon, and he then went to a major aerospace company, McDonnell Douglas, where he spent a lot of times working with both NASA systems as well as military black budgeted systems.
@@ -1047,7 +1047,7 @@ John Holliman is the science reporter, the space reporter for CNN.
 Yes, indeed.
 
 [01:21:43] Richard C. Hoagland:  
-Well, I was at that point feeling a little bit pissed off at CNN because they did not show up. They promised this on the phone; they would show up. They did not show up. So I, you know, I pick up the phone and I said to John, "I said, hi, John. I said, Dick Hoagland here. I'm a fan of yours." And he said, "Dick, he says I'm becoming a fan of yours. What in the world is going on? Tell me about these pictures."
+Well, I was at that point feeling a little bit pissed off at CNN because they did not show up. They promised us on the phone they would show up. They did not show up. So I, you know, I pick up the phone and I said to John, "I said, hi, John. I said, Dick Hoagland here. I'm a fan of yours." And he said, "Dick, he says I'm becoming a fan of yours. What in the world is going on? Tell me about these pictures."
 
 [01:22:08] Richard C. Hoagland:  
 And we had a conversation. He has agreed that he wants to do a major story on this. He wants to do it while Ken and company are still here in Washington at the Washington bureau.
@@ -1203,7 +1203,7 @@ Okay. Now, and you've been talking about that a little bit. Okay. Now, there was
 Indeed,
 
 [01:51:05] Caller 2:  
-And he made the statement that that recent work with radiometric and radioceramic dating has been showing that maybe the millions of years are only thousands of years because of errors in the method, many many errors and assumptions and errors in the method. And that statement was made on the special, and it kind of was passed off. That was toward the end, but then another statement was made by a scientist, as you recall, who said he's convinced that mankind has amnesia. Okay, now we've been I've been hearing people talk about that maybe there's been many cycles of high tech and low tech over the years, but we don't have any proof of that. The biblical model actually states that before the flood, and civilization was very far advanced. In the beginning, man was created in the image of God, et cetera, et cetera, and all the evidence we're finding in the geological record shows not only do dinosaurs and man live together, which is is corresponded with biblical model, because they were all created together in the beginning, but also that what we're finding in the geological record, both in arid climates in rocks, fossils, and also though under the ice in areas, are large trees and plants that some of which are the same species of those we have today, but are anywhere from five to fifty times larger than they are today.
+And he made the statement that that recent work with radiometric and radioisotopic dating has been showing that maybe the millions of years are only thousands of years because of errors in the method, many many errors and assumptions and errors in the method. And that statement was made on the special, and it kind of was passed off. That was toward the end, but then another statement was made by a scientist, as you recall, who said he's convinced that mankind has amnesia. Okay, now we've been I've been hearing people talk about that maybe there's been many cycles of high tech and low tech over the years, but we don't have any proof of that. The biblical model actually states that before the flood, and civilization was very far advanced. In the beginning, man was created in the image of God, et cetera, et cetera, and all the evidence we're finding in the geological record shows not only do dinosaurs and man live together, which is is corresponded with biblical model, because they were all created together in the beginning, but also that what we're finding in the geological record, both in arid climates in rocks, fossils, and also though under the ice in areas, are large trees and plants that some of which are the same species of those we have today, but are anywhere from five to fifty times larger than they are today.
 
 [01:52:24] Art Bell:  
 Well, all I can say is if man and dinosaur were created together, and there's evidence that
@@ -1287,7 +1287,7 @@ Okay. Well, that's a pseudonym for.
 You still got it on. If you don't turn that radio off, I'm going to have
 
 [01:58:33] Caller 4 (Leonard's little sister):  
-To lead line. Okay, I was just listening the other day. The Christian that called you, and the reason the Christians try to talk to with scripture is so that you'll understand what the Bible means. Well,
+To lead line. Okay, I was just listening the other day. The Christian that called you, and the reason the Christians try to talk to you with scripture is so that you'll understand what the Bible means. Well,
 
 [01:58:46] Art Bell:  
 That's fine, but that that is one of my ground rules on this program.
