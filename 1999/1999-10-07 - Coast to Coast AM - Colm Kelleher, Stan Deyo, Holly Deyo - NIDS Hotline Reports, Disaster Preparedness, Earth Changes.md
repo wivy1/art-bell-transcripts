@@ -62,7 +62,7 @@ Well, we've had a number of cases that have happened, as I said, right through t
 The ranch, all right.
 
 [00:06:38] Colm Kelleher:  
-The ranch. So really briefly, what happened was that two people were driving in car between Claremore and Inola, which is in the northeast part of Oklahoma, at about 8:30 p.m. on the 17th of September, which is a few weeks ago. They were crossing a bridge, and one of the people in the car saw what looked like an airplane at the beginning. Told his friend to stop the car. He got out because it did seem unusual. Turned out that there was a large triangular craft right over a house that appeared to be abandoned. But the triangular craft looked like it was searching for something. It had three beams of light coming down to the ground and moving around. It looked like it was searching for something. No sound, and absolutely no sound at all.
+The ranch. So really briefly, what happened was that two people were driving in a car between Claremore and Inola, which is in the northeast part of Oklahoma, at about 8:30 p.m. on the 17th of September, which is a few weeks ago. They were crossing a bridge, and one of the people in the car saw what looked like an airplane at the beginning. Told his friend to stop the car. He got out because it did seem unusual. Turned out that there was a large triangular craft right over a house that appeared to be abandoned. But the triangular craft looked like it was searching for something. It had three beams of light coming down to the ground and moving around. It looked like it was searching for something. No sound, and absolutely no sound at all.
 
 [00:07:37] Art Bell:  
 How about size?
@@ -425,7 +425,7 @@ Well, when you look at it on a map compared to other big places, yes, it does. H
 Well, when you compare size, if you were to lay us over the United States, it'd be about the same size. Who has the right to claim continent?
 
 [00:40:18] Art Bell:  
-Well, you're nowhere near the size of our continent when you consider Canada, Northlands, and all the way down as South America. Now you're talking about a continent. Go and look at Africa. That's a continent. But Australia?
+Well, you're nowhere near the size of our continent when you consider Canada, Northlands, and all the way down to South America. Now you're talking about a continent. Go and look at Africa. That's a continent. But Australia?
 
 [00:40:29] Stan Deyo:  
 Well, we get back an oversized island, then, don't we?
@@ -698,7 +698,7 @@ Yep.
 And it may well be just another bunch of baloney on the internet.
 
 [01:10:35] Stan Deyo:  
-But you know, Art, I wonder that you still got to check these things out, understandably. But with the internet, it's something. It's a new kind of psychological warfare weapon that can be used against the United States. And if you look at the United States, a little bit of Europe and Australia. I mean, in Japan, we're the internet users.
+But you know, Art, I wonder that you still got to check these things out, understandably. But with the internet, it's something. It's a new kind of psychological warfare weapon that can be used against the United States. And if you look at the United States, a little bit of Europe and Australia. I mean, and Japan, we're the internet users.
 
 [01:10:58] Art Bell:  
 Right.
@@ -707,7 +707,7 @@ Right.
 So somebody from the outside, supposing they were wanting to create a bit of havoc in the United States, could certainly do that if they could start a panic over whether it be bio warfare, you know, anthrax in your milk or something, and you know, the sun's going to blow up and send a you know big glob of burning goo down and burn you up or something. If they could get the people enough people to panic by or you know distrust the government, then it would work. It would be a great preliminary thing.
 
 [01:11:27] Art Bell:  
-You're so correct. You're so correct. And I must tell you, I have people prepared to come on the air, reporting to be from government agencies, willing to talk about this November story, but I don't buy it yet. And I it would be irresponsible to go on the air with it yet. But I am following it, and you know I feel some responsibility to tell the audience that something is going on.
+You're so correct. You're so correct. And I must tell you, I have people prepared to come on the air, purporting to be from government agencies, willing to talk about this November story, but I don't buy it yet. And I it would be irresponsible to go on the air with it yet. But I am following it, and you know I feel some responsibility to tell the audience that something is going on.
 
 [01:11:59] Stan Deyo:  
 Yeah. Ask yourself this. Sorry, you still there?
@@ -1290,7 +1290,7 @@ Well,
 They say the 11th of October in this Philippines kind thing. He said there's going to be a volcano erupting. He saw a huge earthquake on the 11th of October on the west coast somewhere.
 
 [02:11:29] Art Bell:  
-Well, gee whiz, we've only got three days. Well, all right. Listen, you two. I know that you've got book out, Holly. The book is not in American bookstores, and so I would like to ask you what people can do to get your book.
+Well, gee whiz, we've only got three days. Well, all right. Listen, you two. I know that you've got the book out, Holly. The book is not in American bookstores, and so I would like to ask you what people can do to get your book.
 
 [02:11:48] Holly Deyo:  
 Well, actually, it is in. It's handled by John and Katie Miller at Phantom Bookshop. They handle all of Stan's books, but this book was, as you can tell, is lots of pictures, lots of photos, and so forth. It was very expensive.
@@ -1527,7 +1527,7 @@ Not a problem. It being quiet, leaving us alone, so we're leaving it alone.
 All right. Well, again, your website, of course, is linked to mine. A lot of people are used to going mine, so just get on my website as usual and scroll down to Stan and Holly's name. Click on that, and off you go to their website, and you can see what they're doing. All right. Here we go. First-time caller line. You're on the air with Stan and Holly Deyo.
 
 [02:21:40] Caller 3 (Kimberly):  
-Hi, Holly. This is Kimberly from Dayton, Ohio. Kimberly. Glad your book's out. I've got a question for you though. Years ago, I had prepared like become by becoming a nurse, so if we had martial law or something, I could get around basically and could barter, you know, my services. My question is, how are we going to get through with? Should we buy silver or gold, or should maybe we buy food as a bartering tool? Which one should you invest in more, or maybe gold or silver? And also, what are we also going to do about like antibiotics and things that we have to get a hold of there?
+Hi, Holly. This is Kimberly from Dayton, Ohio. I'm glad your book's out. I've got a question for you though. Years ago, I had prepared like become by becoming a nurse, so if we had martial law or something, I could get around basically and could barter, you know, my services. My question is, how are we going to get through with? Should we buy silver or gold, or should maybe we buy food as a bartering tool? Which one should you invest in more, or maybe gold or silver? And also, what are we also going to do about like antibiotics and things that we have to get a hold of there?
 
 [02:22:14] Art Bell:  
 All right, I have some suggestions about the latter. What do you think about the bartering scheme if things fall apart? What recommendations do you make, Holly or Stan?
