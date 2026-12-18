@@ -716,7 +716,7 @@ Yes. Chase.
 Now, do you really mean that in the literal sense of the word? Because that implies intelligent action. Yes.
 
 [00:47:55] Rob Riggs:  
-I interviewed a man in Belmont when I was teaching school there, and word got out that I was. This is when I first started researching the book. This man came to me. His name was Jim. And he said, "Mr. Riggs," he says, "I want to tell you about what happened to me on Bragg Road. And it's been 30 years since I saw this thing, and I have never told anyone before, and I have never been back to that place." He saw the light. He went out there when he was a teenager, bunch of kids. The light comes up, approaches them from the front of their vehicle, gets right over their car, into their car, and stalls the engine.
+I interviewed a man in Beaumont when I was teaching school there, and word got out that I was. This is when I first started researching the book. This man came to me. His name was Jim. And he said, "Mr. Riggs," he says, "I want to tell you about what happened to me on Bragg Road. And it's been 30 years since I saw this thing, and I have never told anyone before, and I have never been back to that place." He saw the light. He went out there when he was a teenager, bunch of kids. The light comes up, approaches them from the front of their vehicle, gets right over their car, into their car, and stalls the engine.
 
 [00:48:36] Art Bell:  
 Oh, that would indicate electromagnetic, right?
