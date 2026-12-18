@@ -785,7 +785,7 @@ Yep, like a financial market.
 And
 
 [00:39:00] Caller 16 (Dan):  
-In '08 and '09, it's going to go strong, and then there's going to be some kind of some that interrupts it, but then it will come back.
+In '08 and '09, it's going to go strong, and then there's going to be some kind of something that interrupts it, but then it will come back.
 
 [00:39:12] Art Bell:  
 Okay, I'm trying to understand what form a new market,
@@ -1817,7 +1817,7 @@ This is Sierra from New York City.
 Hi, Sierra.
 
 [01:35:34] Caller 38 (Sierra):  
-And I just I had to call after a caller a while ago said you made a prediction about George.
+And I just I had a call after a caller a while ago said you made a prediction about George.
 
 [01:35:42] Art Bell:  
 Oh, yes.
