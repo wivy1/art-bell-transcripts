@@ -330,7 +330,7 @@ I was devastated, being the fact that I'm an officer and it's something that cou
 [00:58:13] Heather Fraley:  
 Union officials have been pressing for body armor to be supplied to their members since February. 15 Mexican prison guards needed hospital treatment Wednesday after inmates who cooked their meals spiked the food with drugs in a failed escape plan. None of the inmates at the prison managed to escape. Most of the guards were treated and released, but one remains in the hospital. It's a tradition for inmates to prepare the meals for the guards, but this was the first escape attempt of its kind. Heather Fraley, USA Radio Network.
 
-[00:58:46] Unknown Speaker 7:  
+[00:58:46] Unknown Speaker 7 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:00:07] Ross Mitchell (recording):  
@@ -650,7 +650,7 @@ Police raided a five-story, multi-million-dollar mansion in exclusive Bel Air, w
 [01:58:23] Heather Fraley:  
 A new study says women may be able to reduce their risk of breast cancer by adopting a Japanese-style diet rich in fish oils, vegetables, and soy products, researchers say that women were able to change the composition of their breast tissue and plasma after three months on the altered diet. This is Heather Fraley on the USA Network.
 
-[01:58:53] Unknown Speaker 7:  
+[01:58:53] Unknown Speaker 7 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:00:40] Art Bell:  
@@ -1043,7 +1043,7 @@ There's no question that the blocking agent plus the radiation is better than th
 [02:58:18] Heather Fraley:  
 Dr. Lang co-authored an editorial accompanying the study, which appears in the latest edition of the New England Journal of Medicine. A Florida judge ruled Wednesday that tobacco companies cannot use public knowledge of the dangers of smoking as a defense. The decision comes two days before the trial of Florida's billion-dollar Medicaid lawsuit. Lawyers for the tobacco industry are now stripped of their key defense. This is Heather Fraley, USA Network.
 
-[02:58:52] Unknown Speaker 7:  
+[02:58:52] Unknown Speaker 7 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll-free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [03:00:36] Art Bell:  
@@ -1271,7 +1271,7 @@ I was listening earlier to the show, where Robert was talking about the power of
 [03:22:12] Art Bell:  
 All right, that's a very good question. Hang on through the bottom of the hour, or rather, listen on the radio, and we'll try and address that with regard to music when we come back. It is the bottom of the hour. Robert Ghost Wolf is my guest. This is CBC.
 
-[03:27:44] Ross Mitchell:  
+[03:27:44] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:28:31] Art Bell:  
@@ -1534,13 +1534,13 @@ The White House disclosed yesterday that an Asian tycoon who gave the Democratic
 [03:57:45] Unknown Speaker 3:  
 NASA says astronaut Wendy Lawrence will not replace Michael Foale aboard the Russian Mir space station in September. NASA's John Lawrence, who is no relation, says she's too small for the suit to be used in the spacewalk to fix one of Mir's modules.
 
-[03:57:59] Unknown Speaker 20:  
+[03:57:59] John Lawrence:  
 It's very handy, very prudent to have a crew member on board who can act as a backup. So we want to have a backup in the subsequent mission when those two astronauts go outside the spacecraft. Wendy Lawrence is too small to fit into the Russian spacesuit.
 
 [03:58:14] Heather Fraley:  
 NASA says Lawrence will still fly on this U.S. shuttle mission to pick up Michael Foale, but Dr. David Wolf will remain aboard Mir for the extended stay. The Justice Department says three Columbia HCA healthcare executives have been charged with fraud in a federal probe into an alleged billing scam, a federal grand jury in Florida indicted the executives on five counts of alleged conspiracy to submit false cost reports under U.S. healthcare programs, Medicare fraud, and making false statements. Heather Fraley, USA Network.
 
-[03:58:43] Unknown Speaker 7:  
+[03:58:43] Unknown Speaker 7 (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [04:00:34] Art Bell:  
@@ -1803,7 +1803,7 @@ Well, the next book is called "The Return of the Nowhere." It has to do with a l
 [04:22:21] Art Bell:  
 Robert, hold tight. We're about there. We'll be right back. I'm Art Bell. This is CBC.
 
-[04:28:41] Ross Mitchell:  
+[04:28:41] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [04:29:10] Art Bell:  
