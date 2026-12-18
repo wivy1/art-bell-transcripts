@@ -1127,7 +1127,7 @@ And there are those who who have certainly published adequately to present that 
 [01:47:19] Art Bell:  
 All right, all right, hold it right there. We're at the break point, and shortly after we come back, I'm going to turn this over to all of you. It seems to me like you might have a thing or two you want to say to Michael Horn. I mean, this is impressive and interesting, and very concerning.
 
-[01:48:00] Unknown Speaker 1:  
+[01:48:00] Unknown Speaker 1 (recording):  
 Will you ever win?
 
 [01:49:27] Ross Mitchell (recording):  
