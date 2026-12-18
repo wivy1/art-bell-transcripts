@@ -2260,7 +2260,7 @@ Yeah, you know that was the, in my opinion, the last great uncovered hurricane b
 Yeah.
 
 [02:04:59] Warren Faidley:  
-But with all the new cable stations since then, and a lot of them have come on on air since, and when there's any kind of a hurricane threat now, I can guarantee you, you're going to see massive coverage.
+But with all the new cable stations since then, and a lot of them have come on on air since then, when there's any kind of a hurricane threat now, I can guarantee you, you're going to see massive coverage.
 
 [02:05:08] Art Bell:  
 Yeah, but he wants to know how to get through.
