@@ -740,7 +740,7 @@ Yeah, so we're you know we're heading back, and we're near Portland, and he turn
 Yeah, I got a lot of hey, I'm dangling here. What's the story on Mel's Hole now? To bring everybody just very quickly, the one-on-one. You found you had a piece of property in Washington.
 
 [00:48:34] Mel Waters:  
-Yeah, out near Ellensburg, Washington, the center of Washington State, near the Manastash Ridge, which is sort of like the mountain range that runs along. Ellensburg is in the Kittitas Valley, and so you got a valley. You've got mountain ranges and ridges and so forth, and that's basically where the property is located out there.
+Yeah, out near Ellensburg, Washington, the center of Washington State, up near the Manastash Ridge, which is sort of like the mountain range that runs along. Ellensburg is in the Kittitas Valley, and so you got a valley. You've got mountain ranges and ridges and so forth, and that's basically where the property is located out there.
 
 [00:48:57] Art Bell:  
 Tell them what happened. Go ahead, tell them.
