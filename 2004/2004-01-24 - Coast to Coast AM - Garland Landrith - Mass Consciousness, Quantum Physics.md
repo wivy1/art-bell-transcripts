@@ -532,7 +532,7 @@ But
 Yes.
 
 [00:34:57] Caller 11:  
-I'm like a kid, you know, and I have lots to ask you.
+I'm like a kid, you know, and I have a lot of stuff to ask you.
 
 [00:35:00] Art Bell:  
 You what? You have a lot to ask me?
