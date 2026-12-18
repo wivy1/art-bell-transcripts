@@ -2521,13 +2521,13 @@ Thank you, appreciate it.
 You also aced me because I would have said, you swear this is true, right?
 
 [01:46:20] Caller 54 (Tom):  
-May I name? Can I name in the magazine?
+May I name- can I name the magazine?
 
 [01:46:23] Art Bell:  
 Yeah, absolutely.
 
 [01:46:24] Caller 54 (Tom):  
-Okay, the magazine's a local magazine about folklore, legends, ghosts, paranormal. It's called Weird New Jersey. Now, this article is written by the one of the owners of the magazine. So, this was based. In fact, this is where I might be a little off, though. I think the book is called, and it's out of print. And this woman's currently searching for another author for a sequel to this book called. It's either the Blair or the Brier affair. It was almost Blair spelled differently, but the magazine, and you probably could find it on the internet, is Weird New Jersey. They just recently put an article out.
+Okay, the magazine's a local magazine about folklore, legends, ghosts, paranormal. It's called *Weird New Jersey*. Now, this article was written by one of the owners of the magazine. So, this was based- in fact, this is where I might be a little off, though. I think the book is called, and it's out of print. And this woman's currently searching for another author for a sequel to this book called. It's either the Blair or the Brier affair. It was almost Blair spelled differently, but the magazine, and you probably could find it on the internet, is Weird New Jersey. They just recently put an article out.
 
 [01:46:55] Art Bell:  
 All right, you're telling me it's a true story, anyway.
