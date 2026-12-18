@@ -182,7 +182,7 @@ Is that still in the cheaper, faster category?
 No, no, no. This is not cheaper, faster.
 
 [00:16:44] Art Bell:  
-Doesn't seem cheap.
+It doesn't seem cheaper.
 
 [00:16:45] Richard C. Hoagland:  
 This is big and heavy and loaded for bear.
@@ -1268,7 +1268,7 @@ Yeah, they're they're coming, and the airlines, they are responsible organizatio
 Doctor, we're at the bottom of the hour, so hold on. We'll be right back. Doctor Ramon E. Lopez on the Sun. I'm Art Bell.
 
 [01:46:16] Art Bell:  
-My guest is Dr. Ramon E. Lopez. His book is *Storms from the Sun*. If you want to know more about it, it's on my website. You can make your way to his book at `amazon.com`, or you can get it. The Sun. How important is it? Well, gee, an awful lot of remote civilizations and little tiny untouched areas of the world where people are found still worship the sun, and I wonder maybe they just didn't have it that wrong.
+My guest is Dr. Ramon E. Lopez. His book is *Storms from the Sun*. If you want to know more about it, it's on my website. You can make your way to his book at `amazon.com`, where you can get it. The Sun. How important is it? Well, gee, an awful lot of remote civilizations and little tiny untouched areas of the world where people are found still worship the sun, and I wonder maybe they just didn't have it that wrong.
 
 [01:47:11] Art Bell:  
 Tell you something: if you go to my website and over on the left-hand side, down at the bottom where it says Home, is the last item on the left on the front of the website. There it says Home, and then you just hold your cursor over that, you go to Active. There you will go to current solar data from NOAA, and there you can go to today's space weather. There'll be a bunch of charts there showing what's going on on the sun. It's nice and quiet, I see at the moment, but it'll it'll show you on a daily basis what is going on. You can read the space weather for any given day. It's really, really, really interesting to be able to see what's going on. As a ham operator, of course, it affects me enough that I check that all the time. Doctor, welcome back to the program.
@@ -1805,7 +1805,7 @@ Hold tight. We're at the bottom of the hour. We'll be right back. Dr. Ramon E. L
 My guest is Dr. Ramon E. Lopez, who wrote a book called *Storms from the Sun*, and you can read much more about it by going to my website. Under tonight's guest info, you'll be led right to the right place to grab up *Storms from the Sun*. And I personally think the sun has a whole lot to do with a whole lot of things that a lot of people think of as myth, like the stock market, human behavior, you know, that kind of stuff.
 
 [02:30:12] Art Bell:  
-All right, a couple of observations from me, Doctor. Again, I'm a ham operator, and I one of the things I do. I'm a six meter fanatic. I like six meters, which is 50 megahertz roughly. And what I found something very interesting that you can go to the space weather website, and you can look at the chart. And as a sun eruption begins, you can see the chart begin to climb. And what I found is you can take. I've got a six meter beam at 100 feet, pointed, course, horizontally. But even even at that, you can listen to the noise level at fifty megahertz. Just you know, simply listening to the noise, and even before the chart will begin to rise on the internet, you can see a six to a ten dB rise in the base noise level at fifty megahertz as the eruption begins. It's really fascinating.
+All right, a couple of observations from me, Doctor. Again, I'm a ham operator, and I one of the things I do. I'm a six meter fanatic. I like six meters, which is 50 megahertz roughly. And what I found something very interesting that you can go to the space weather website, and you can look at the chart. And as a sun eruption begins, you can see the chart begin to climb. And what I found is you can take. I've got a six meter beam at 100 feet, pointed, of course, horizontally. But even even at that, you can listen to the noise level at fifty megahertz. Just you know, simply listening to the noise, and even before the chart will begin to rise on the internet, you can see a six to a ten dB rise in the base noise level at fifty megahertz as the eruption begins. It's really fascinating.
 
 [02:31:08] Ramon E. Lopez:  
 Very interesting.
@@ -1835,7 +1835,7 @@ If there was a gigantic event on the sun, just a one of those gigantic solar fla
 Eight minutes. Well, the thing goes off in the sun, and we don't know that it's happened yet because the speed of light is the fastest that information or anything can travel. So eight minutes later, we get the first rise in the X rays and everything else. That would tell us that something big has gone off. As far as the cloud of plasma and magnetic field that would come and hit the Earth's magnetic field and create one of these magnetic storms, that might take a day or two. So we've got some warning to protect our technology.
 
 [02:32:26] Art Bell:  
-Ah, okay, very interesting. So a day or two. Well, what we've noticed is that Hams, that is, that from you know you see that event as it occurs on the Sun, and you can actually then watch the chart on the internet start up. That's that's really interesting. But then two three days later, the ionosphere begins to absorb, and all of a sudden, signals aren't going anywhere anymore in the short wave spectrum.
+Ah, okay, very interesting. So a day or two. Well, what we've noticed is that Hams, that is, that from you know you see that event as it occurs on the Sun, and you can actually then watch the chart on the internet start up. That's that's really interesting. But then two or three days later, the ionosphere begins to absorb, and all of a sudden, signals aren't going anywhere anymore in the short wave spectrum.
 
 [02:32:53] Unknown Speaker 9:  
 Mm-hmm.
