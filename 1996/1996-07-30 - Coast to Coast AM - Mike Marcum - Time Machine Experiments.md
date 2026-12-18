@@ -4,7 +4,7 @@
 **Guest:** Mike Marcum  
 **Topic:** Time Machine Experiments  
 
-[00:00:01] Unknown Speaker 1 (recording):  
+[00:00:01] CBC call-in liner (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. this is the CBC Radio Network.
 
 [00:01:24] Art Bell:  
@@ -1230,7 +1230,7 @@ Okay.
 [00:40:28] Art Bell:  
 My guest is Madman Marcum. His plans have increased exponentially. In fact, a lot of the work is done. We'll be back, maybe.
 
-[00:40:41] Unknown Speaker 1 (recording):  
+[00:40:41] CBC call-in liner (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:42:06] Ross Mitchell (recording):  
@@ -1239,7 +1239,7 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, 
 [00:42:31] Art Bell:  
 Thank you, WTAZ. I've been looking for this song. The people at WTAZ sent me back, said, "We've got it right here in our hot little hands. How would you like us to send you a copy?"
 
-[00:42:57] Unknown Speaker 2:  
+[00:42:57] Unknown Speaker 1:  
 Yes.
 
 [00:42:59] Art Bell:  
@@ -2226,7 +2226,7 @@ Turn my radio off. No problem.
 [01:17:08] Art Bell:  
 Very important, yes.
 
-[01:17:10] Unknown Speaker 3:  
+[01:17:10] Unknown Speaker 2:  
 Turn it off.
 
 [01:17:11] Art Bell (recording):  
@@ -2349,7 +2349,7 @@ See there? I take requests.
 [01:20:59] Art Bell:  
 Now, Michael, you listen to this. You're listening to the CBC Radio Network. Stay right there.
 
-[01:21:50] Unknown Speaker 4 (recording):  
+[01:21:50] CBC call-in liner (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:22:31] Ross Mitchell (recording):  
@@ -2679,7 +2679,7 @@ Madman should be allowed to continue as an entrepreneur, since he has not taken 
 [01:38:30] Caller 17 (Chris):  
 Well, personally, I think he should be allowed to go ahead and go through with this. I mean, he's not hurting anybody but himself. If anything does go wrong,
 
-[01:38:38] Unknown Speaker 5:  
+[01:38:38] Unknown Speaker 3:  
 Yeah, true.
 
 [01:38:39] Caller 17 (Chris):  
@@ -3266,7 +3266,7 @@ Well, you know anything really that'll you know track it.
 [01:57:09] Art Bell:  
 Dogs make more noise. They bark a lot.
 
-[01:57:11] Unknown Speaker 6:  
+[01:57:11] Unknown Speaker 4:  
 Yeah,
 
 [01:57:12] Art Bell:  
@@ -3332,7 +3332,7 @@ Yes.
 [01:59:19] Caller 25 (Brian):  
 I know some people mentioned this Montauk project. I heard something about an alternative one, two, and three, and then Philadelphia experiment all tied in.
 
-[01:59:27] Unknown Speaker 7:  
+[01:59:27] Unknown Speaker 5:  
 Yep.
 
 [01:59:28] Caller 25 (Brian):  
