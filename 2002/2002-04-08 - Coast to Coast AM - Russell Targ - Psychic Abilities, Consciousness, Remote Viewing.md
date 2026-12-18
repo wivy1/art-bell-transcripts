@@ -1109,7 +1109,7 @@ Doctor.
 That is, you are that flow of loving awareness. Yeah. It's available.
 
 [01:52:44] Art Bell:  
-Yeah. Yes, Doctor. When do you think that all of this information, which sounds, you know, if somebody's just listening and turn on the last 15 minutes or something, like New Age claptrap, when do you think that this information that you and I and a lot of my audience know is absolutely true, and actual physics are going to meet? It's headed. You know, you can see the two roads headed toward an intersection somewhere down line. I wonder how far away that is.
+Yeah. Yes, Doctor. When do you think that all of this information, which sounds, you know, if somebody's just listening and turned on the last 15 minutes or something, like New Age claptrap, when do you think that this information that you and I and a lot of my audience know is absolutely true, and actual physics are going to meet? It's headed. You know, you can see the two roads headed toward an intersection somewhere down line. I wonder how far away that is.
 
 [01:53:14] Russell Targ:  
 Well, I think that's going to happen in the next decade. I think that the
@@ -1415,7 +1415,7 @@ Well, the data is much stronger for inflowing information. I'm sure it is for pu
 But is it possible?
 
 [02:23:12] Russell Targ:  
-I mean, to the extent that I can visualize something here in front of me, and we've done this experiment. I can visualize something, and you will then tell me what it is. There is no doubt that I can put out a signal, and you can pick it up. Now, of course, you're able to do that because there's only one of us here, and there's no separation between us. So the model that I am broadcasting a psychic signal from here to your studio does not a good model because we know that the distance doesn't matter. But certainly, I can conjure up a picture, and you can describe that picture. That's like injecting it into the society, but you really have to be open and searching for that. It's not likely that I'm going to be able to cause you to do something that I would not otherwise have done.
+I mean, to the extent that I can visualize something here in front of me, and we've done this experiment. I can visualize something, and you will then tell me what it is. There is no doubt that I can put out a signal, and you can pick it up. Now, of course, you're able to do that because there's only one of us here, and there's no separation between us. So the model that I am broadcasting a psychic signal from here to your studio, that's not a good model because we know that the distance doesn't matter. But certainly, I can conjure up a picture, and you can describe that picture. That's like injecting it into the society, but you really have to be open and searching for that. It's not likely that I'm going to be able to cause you to do something that I would not otherwise have done.
 
 [02:24:07] Art Bell:  
 All right, hold it right there. We're at the bottom of the hour. I have a question about the number of minds, whether it really matters or not.
