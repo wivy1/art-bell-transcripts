@@ -346,11 +346,11 @@ Well, I'll start first with what George was saying about this sense of forebodin
 Exactly.
 
 [00:32:43] Budd Hopkins:  
-And I will add what I have. So, my feelings about this. The first point about it is that after having conducted this investigation that we did through the Roper Organization, poll looking into how percentage of United people we think have had UFO abduction experiences, and we found a step number of people who seem to have had these experiences. At the time, we came up with a rough guess of one in every 50 Americans. I'm higher than that.
+And I will add what I have to say and my feelings about this. The first point about it is that after having conducted this investigation that we did through the Roper Organization, a poll looking into what percentage of the American people we think have had UFO abduction experiences, and we found a step number of people who seem to have had these experiences. At the time, we came up with a rough guess of one in every 50 Americans. I'm higher than that.
 
 Now, what that means, of course, is that whatever is going on in Mars, right here and now on this planet, right in Nevada and Nebraska, New York City, and whatnot, there are abductions taking place as we speak. The numbers would imply that it has to be that frequent.
 
-So something absolutely enormous is going on on this planet, and the point is, in terms of the foreboding that people feel-a sense of something about to happen-rather than there being necessarily some single solitary event, what's been happening is that more and more and more people are coming to realize that this crazy stuff is actually going on. People are having these experiences, and the evidence is amassing itself. So, really, this can't be kept under wraps any much longer.
+So something absolutely enormous is going on on this planet, and the point is, in terms of the foreboding that people feel-a sense of something about to happen-rather than there being necessarily some single solitary event, what's been happening is that more and more and more people are coming to realize that this crazy stuff is actually going on. People are having these experiences, and the evidence is amassing itself. So, really, this can't be kept under wraps for much longer.
 
 [00:34:14] Art Bell:  
 When do you think? My guess: We're talking about an astrological event in July next July. Is coming next July.
