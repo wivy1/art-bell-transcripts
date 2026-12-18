@@ -1126,7 +1126,7 @@ Would you pay 15 cents to hear this show in its entirety? That's the daily charg
 [01:27:08] Art Bell:  
 Some people really.
 
-[01:27:45] Unknown Speaker 1:  
+[01:27:45] Unknown Speaker 1 (recording):  
 I wonder if you think about me It's a part of the time, and you're the one I'm most dreaming of.
 
 [01:28:19] Ross Mitchell (recording):  
