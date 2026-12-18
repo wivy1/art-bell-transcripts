@@ -34,7 +34,7 @@ Yeah, yeah. I'm not entirely sure, really.
 Okay, I'm hearing some sort of behind the scenes words that there are observations going on now of gigantic, their words, explosions on the far side of the sun, and they're able to observe this only by apparently looking at the CME as it ejects beyond the rim of the sun. But they're observing explosions. Does that surprise you?
 
 [00:09:17] Ramon E. Lopez:  
-No, it doesn't surprise me at all. And in fact, I looked at the data myself, and yeah, there are very large explosions going off on the far side of the sun. It is most likely that same active sunspot region 486, that blasted us a couple of weeks ago.
+No, it doesn't surprise me at all. And in fact, I looked at the data myself, and yeah, there are very large explosions going off on the far side of the sun. It is most likely that same active sunspot region, Region 486, that blasted us a couple of weeks ago.
 
 [00:09:33] Art Bell:  
 Okay,
@@ -94,7 +94,7 @@ Well, it compresses the Earth's magnetic field, but that's not really. It's not 
 The polarization.
 
 [00:13:12] Ramon E. Lopez:  
-If the magnetic field is pointing southward in the solar wind, then it can interconnect with Earth's northward magnetic field, and you can transfer energy. And that's really it's this transfer of energy. It's sort of like a big electric dynamo out in space. That's what drives currents in Earth's upper atmosphere. That's what produces the aurora. It's a it's an indirect effect. And if you have a monster blast from the sun, then you will significantly compress your magnetic field, and you could, if the cloud's magnetic field is pointing in the right way, have a big storm. And this is exactly what happened in 1859. That the aurora was seen over Havana, Cuba, and Galveston, Texas, and off the coast of Nicaragua, in places where you never see the aurora. And it really scared the bejesus out of people.
+If the magnetic field is pointing southward in the solar wind, then it can interconnect with Earth's northward magnetic field, and you can transfer energy. And that's really it's this transfer of energy. It's sort of like a big electric dynamo out in space. That's what drives currents in Earth's upper atmosphere. That's what produces the aurora. It's a it's an indirect effect. And if you have a monster blast from the sun, then you will significantly compress the Earth's magnetic field, and you could, if the cloud's magnetic field is pointing in the right way, have a big storm. And this is exactly what happened in 1859. That the aurora was seen over Havana, Cuba, and Galveston, Texas, and off the coast of Nicaragua, in places where you never see the aurora. And it really scared the bejesus out of people.
 
 [00:14:01] Art Bell:  
 Oh, I bet it did. Yeah, but
@@ -142,7 +142,7 @@ And this last set of storms, there were two Japanese satellites that did have pr
 That's what I heard, Professor. Hold it right there, and we'll be right back. You'll have to excuse me, Professor. I almost missed a commercial break, and those Los Angeles people, you just know, they get just so upset when I miss breaks. So there you are. So we did lose a couple of, or I guess, a couple Japanese satellites had a problem. I thought most of them had been hardened against this sort of thing.
 
 [00:17:12] Ramon E. Lopez:  
-Well, many many spacecraft have been hardened, and engineers are starting to learn. But it's always hard to tell, you know, how much design do you put in to the spacecraft because protecting against these kinds of things is just an expensive proposition, especially when you're talking about designing specialty computer chips. So what I heard was that one Japanese satellite went into what's called safe mode. It was having a problem; it shut itself down. And then there was another one that they lost communications with. They're not sure what happened, and they don't know if they're going to be able to talk to it again.
+Well, many many spacecraft have been hardened, and engineers are starting to learn. But it's always hard to tell, you know, how much design do you put in to the spacecraft because protecting against these kinds of things is just an expensive proposition, especially when you're talking about designing specialty computer chips. So what I heard was that one Japanese satellite went into what's called safe mode. It was having a problem; it shut itself down. And then there was another one that they lost communications with. They're not really sure what happened, and they don't know if they're going to be able to talk to it again.
 
 [00:17:45] Art Bell:  
 Okay, with respect to the core again, the movie. If we had no magnetic field on Earth, what would these storms do then?
@@ -337,7 +337,7 @@ Yes.
 We have to wait to see what happens in the in a couple of weeks.
 
 [00:33:45] Art Bell:  
-Unusual, Professor, when you take the sun as a whole, that these monstrous spots would congregate kind of in one area and then be so quiescent on the other side? Isn't that strange?
+Is it unusual, Professor, when you take the sun as a whole, that these monstrous spots would congregate kind of in one area and then be so quiescent on the other side? Isn't that strange?
 
 [00:33:59] Ramon E. Lopez:  
 I'm actually not sure how strange that is because you get all kinds of behavior from the sun, and there are plenty of times I've seen that one, you know, the side that's facing us doesn't have any sunspots, but there seems to be magnetic activity on the other side. But the difference is so huge. If they're as big as they were when they was facing us, that does seem a little bit odd to me. But not my field exactly, so I can't say if how many other times people have seen that kind of behavior.
@@ -430,7 +430,7 @@ You might want to go up to X40, X50, something like that.
 X40 or X50.
 
 [00:40:19] Ramon E. Lopez:  
-Yeah, that's and let me tell you, this is just totally a guess. The biggest thing that we've got on record for forty some years is X28. So let's go ahead and make an X50, and who knows? That might not be enough either to capture some flares.
+Yeah, that's and let me tell you, Art, this is just totally a guess. The biggest thing that we've got on record for forty some years is X28. So let's go ahead and make an X50, and who knows? That might not be enough either to capture some flares.
 
 [00:40:34] Art Bell:  
 Uh huh.
@@ -723,7 +723,7 @@ And cup his hands over it, and the hands spun around on the watch. At the end of
 So it was a show.
 
 [00:59:58] Simeon Hein:  
-Well, it's kind of like a show, but it's something that he could demonstrate that I don't think was explainable by any conventional magic. In fact, if there's anyone that can explain how someone just could make the hands on the watch spin around simply by touching it, I mean, not turning the dial, just by touching it, I'd like to. At the end of the show, he just said, "Come over here, we're saying I'm going to show you something." He ran his hands over my forearm, and I could feel the electricity coming out of his hands. I could feel like a mild shock, kind of like you get.
+Well, it's kind of like a show, but it's something that he could demonstrate that I don't think was explainable by any conventional magic. In fact, if there's anyone that can explain how someone just could make the hands on the watch spin around simply by touching it, I mean, not turning the dial, just by touching it, I'd like to know. At the end of the show, he just said, "Come over here for a second. I'm going to show you something." He ran his hands over my forearm, and I could feel the electricity coming out of his hands. I could feel like a mild shock, kind of like you get.
 
 [01:00:22] Art Bell:  
 Really?
@@ -1782,7 +1782,7 @@ Michael and Dr. Hein, look, it's either been demonstrated by a group of people t
 No.
 
 [02:26:02] Simeon Hein:  
-Well, I think they can, and I think Michael has not mentioned. He's only mentioned two circles at about 40 that I know circle makers, and some of the best of the circle makers. He doesn't even is not familiar with them.
+Well, I think they can, and I think Michael has not mentioned. He's only mentioned two circles out of about 40 that I know circle makers, and some of the best of the circle makers. He doesn't even is not familiar with them.
 
 [02:26:14] Art Bell:  
 He is
@@ -1848,7 +1848,7 @@ I tell you, they would ask me to watch personally. I have been asked to watch pe
 Why not?
 
 [02:28:34] Michael Glickman:  
-I've taken the results of the event and studied them after the event, but I will not grace them with my presence because I think they are deceivers. I mean, I saw this famous one that so moved Simeon at Cherhill, the eleventh hole, and it's junk. It's a piece of design.
+I've taken the results of the event and studied them after the event, but I will not grace them with my presence because I think they are deceivers. I mean, I saw this famous one that so moved Simeon at Cherhill, the elevenfold, and it's junk. It's a piece of design.
 
 [02:28:57] Simeon Hein:  
 The Circular magazine called it one of the great circles of all time, and I know local-
@@ -1968,7 +1968,7 @@ I haven't seen a ten-acre one.
 Not the little ones, Doctor.
 
 [02:39:38] Simeon Hein:  
-No, the one. You know, we made one in 2001 that was 300 feet across, Art. 300 feet is pretty big. It's the size of a football field, and again, it's on the Opening Minds website. It's on the back cover of Opening Minds. We made that with beginners in five hours. It just seems to me a logical extension. If you had ten, twenty-year-olds or people in that age group who had a lot of experience, you could do a big one. But I can't prove that. It's just my belief system based on what I was seeing.
+No, the one. You know, we made one in 2001 that was 300 feet across, Art. 300 feet is pretty big. It's the size of a football field, and again, it's on the Opening Minds website. It's on the back cover of Opening Minds. We made that with beginners in five hours. It just seems to me a logical extension. If you had ten, twenty-year-olds or people in that age group who had a lot of experience, you could do a big one. But I can't prove that. It's just my belief system based on what I've seen.
 
 [02:40:04] Art Bell:  
 Oh, but proof is important, and you're you know you are telling me you did make the statement tonight that your opinion, even the big, giant, complicated ones, were darn well man-made.
@@ -2046,7 +2046,7 @@ Well, you know, this is rough because crop circle researchers are themselves alr
 Then they're maybe afraid of.
 
 [02:45:24] Art Bell:  
-And here you guys are, back each other around on the end of the limb, and I hear a cracking sound.
+And here you guys are batting each other around on the end of the limb, and I hear a cracking sound.
 
 [02:45:30] Simeon Hein:  
 I think the whole point is to get to the truth, and I think the public needs to make their own minds up about it. But let me just tell you a quick anecdote about that. After I made was involved in watching the Cherhill 2000 formation, a very well-known researcher in England came up to me at a crop circle conference, and she said to me, "What did you see out there, Simeon?" And I told her, and she said, "You know, I've known for five years they were all man-made." Once I made one with my husband, we knew that they were all man-made. And I said, "Well, why don't you tell people?"
