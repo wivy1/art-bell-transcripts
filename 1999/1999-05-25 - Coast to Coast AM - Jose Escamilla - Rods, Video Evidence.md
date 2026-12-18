@@ -229,7 +229,10 @@ Yeah, he said, "Look, it's definitely not a hoax." He said, "If it is a hoax, he
 For Phil Klass, that's like an endorsement. Believe me, it is. I know Phil.
 
 [00:16:29] Jose Escamilla:  
-That's the first time that he's ever not debunked something. Instead, he said, "I'd like to see further evidence." And look, we do too.
+That's the first time that he's ever not debunked something. Instead, he said, "I'd like to see further evidence."
+
+[00:16:34] Art Bell:  
+And look, we do too.
 
 [00:16:37] Art Bell:  
 Okay, well that's what we've got. Further evidence, and we're running it on streaming video right now. I'm going to continue to run it again and again so you can see it. All you need is a G2 player. Go to my website, click on streaming video, and sit there and experience the wonderment. Something is living with us, folks, and we have the evidence. Another life form is living with us, and we didn't even know it. This is Coast to Coast AM. I am going to ask - now we are running this video again and again on the streaming video. So when we begin to take calls, which is going to be a while yet, I'm going to ask only those that have seen the video or been able to go to Jose Escamilla's website and see the moving video there call in, because you are going to have comments that I think are going to be of great value to the rest of the audience. Seeing is believing, and when you see this video, I, again, I guarantee it'll blow your mind. So if you want to send me email or a fax and you've seen it in the streaming video, please by all means render your comments up. But when we do open the lines, we will restrict the lines to those who have seen the video, so that those of you who aren't - you know, the bulk of you - only a percentage with computers and so forth can really get a good look, the one that we're offering right now, but their input to this program is going to be of obvious great value because they will have seen with their own eyes. Otherwise, I would imagine this videotape or videotapes are available somehow. Jose, you make those available to the public, don't you?
