@@ -233,7 +233,7 @@ When he was admitted in the hospital, they had been doing CPR for more than half
 And what is doing the perceiving since it's not an active brain, eye, ear system?
 
 [00:27:24] Pim van Lommel (recording):  
-Exactly, exactly. That means that when there is no activity in the brain, let's say flat EEG, and people can still have a full consciousness with cognition, with emotion, with memories from their youth, or for the possibility of perceiving that it means that it must be something that can be received by your brain. So there is something out of your body, but you can receive in your body by your brain.
+Exactly, exactly. That means that when there is no activity in the brain, let's say flat EEG, and people can still have a full consciousness with cognition, with emotion, with memories from their youth, or for the possibility of perceiving that it means that there must be something that can be received by your brain. So there is something out of your body, but you can receive in your body by your brain.
 
 [00:28:01] Linda Moulton Howe (recording):  
 Do you think that that is indirect proof of a soul, spirit?
