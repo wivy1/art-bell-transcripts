@@ -255,7 +255,7 @@ So this started essentially a two-year relationship that ended when she passed o
 So it would seem. I'm curious, very curious about this. What did she tell you, and what did you find out about the very nature of life after death?
 
 [00:25:45] Chet Snow:  
-Well, clearly the first thing was that, surprise, surprise, you don't just disappear, and it's not just a big sleep. That very much, as I later learned in the near-death experience reports, you have this incredibly wonderful sensation of being out of the physical form, although you feel you're still in your body, and yet if you look around, you can find where your body is in most cases, and you are. And the interesting thing she said was - the reaction was, her reaction was - I mean, well, I'm trying to get it right: "I'm not nearly as pretty as I thought I was."
+Well, clearly the first thing was that, surprise, surprise, you don't just disappear, and it's not just a big sleep. That very much, as I later learned in the near-death experience reports, you have this incredibly wonderful sensation of being out of the physical form, although you feel you're still in your body, and yet if you look around, you can find where your body is in most cases, and you are. And the interesting thing she said was - her reaction was, her reaction was - I mean, well, I'm trying to get it right: "I'm not nearly as pretty as I thought I was."
 
 [00:26:33] Art Bell:  
 Well, I would imagine if you were old, frail, and ill when you passed away, it would be relief to be out of the physical body.
@@ -395,7 +395,7 @@ Well, you have a video. Go back and look for the guy in the pink hat, and I have
 Very interested in the nature of time. Now, one of the things you have researched is future lives. It's - it is possible, in other words, to take somebody into a hypnotic state and progress them into some life they have yet to live. Correct?
 
 [00:37:48] Chet Snow:  
-That's right. That is the consciousness aspect of it. All of this, of course, is in my book, "Mass Dreams of the Future," which I wrote and using some of the techniques from Helen Wambach, whom I was talking about earlier, and which we'll put in the address a little later. We have available and would love to have people get in touch with. It's quite a reference book because it not only goes into the future life progressions of both individuals and groups, and talks about the farther ahead future, like a hundred years from now or three hundred years from now. But it has a whole section on what are the ancient prophecies about the near term future.
+That's right. That is the consciousness aspect of it. All of this, of course, is in my book, "Mass Dreams of the Future," which I wrote and using some of the techniques from Helen Wambach, whom I was talking about earlier, and which we'll put in the address a little later. We have available and we'd love to have people get in touch with. It's quite a reference book because it not only goes into the future life progressions of both individuals and groups, and talks about the farther ahead future, like a hundred years from now or three hundred years from now. But it has a whole section on what are the ancient prophecies about the near term future.
 
 [00:38:28] Art Bell:  
 One...
@@ -617,7 +617,7 @@ Well, a soul sharing several bodies.
 I've ruminated about this, and at times I thought there are people roaming the planet now who damn near seem soulless. In other words, the human life is worth nearly nothing. People who would go into a 7-Eleven and take what money was there now will take the money, and just for the pure joy of it, or because they want to take life, or because they don't care about life, they'll shoot the guy. They'll take his money, and then they'll shoot the guy when they don't need to. These are people, it seems to me, almost without souls, as I think of them.
 
 [00:58:43] Chet Snow:  
-Well, there may be something along that line. One of the prophets that our convention was saying that there has been something she could only see as a wave of evil that has been sort of loosed here for testing in the last few years, and it is actually accelerated. And this is very eerie because Art, this was, what, ten days ago? she said that it was unleashed for the month of November, that there would be violent acts that would catch everyone's attention in the month of November around the world.
+Well, there may be something along that line. One of the prophets at our convention was saying that there has been something she could only see as a wave of evil that has been sort of loosed here for testing in the last few years, and it is actually accelerated. And this is very eerie because Art, this was, what, ten days ago? she said that it was unleashed for the month of November, that there would be violent acts that would catch everyone's attention in the month of November around the world.
 
 [00:59:15] Art Bell:  
 Got my attention. Let us take a few phone calls. I want to remind people anywhere east of the Rockies. That's the one number we haven't managed to get out. If you're east of the Rockies, the number is 1-800-825-5033. 1-800-825-5033. West of the Rockies, you're on the air with Doctor Chet Snow.
