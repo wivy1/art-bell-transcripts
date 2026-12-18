@@ -1170,7 +1170,7 @@ To find a weak point in a person's physical health and hurry it along and virtua
 Yes, that's what you do when you are placing a curse on an individual. What you are trying to do, especially if you are trying to hit them in the health arena, is you would accelerate the weaknesses of the body.
 
 [01:33:25] Art Bell:  
-You know, I'm not sure if you followed this or not, Evelyn, but it was awfully interesting. It seems light compared to what we're talking about, but it's in the same realm. There was the awful Curse of the Bambino, right?
+You know, I'm not sure if you've followed this or not, Evelyn, but it was awfully interesting. It seems light compared to what we're talking about, but it's in the same realm. There was the awful Curse of the Bambino, right?
 
 [01:33:38] Evelyn Paglini:  
 Correct.
@@ -1848,7 +1848,7 @@ Well, have I?
 Well, I would have to have more than just your first name, honey.
 
 [02:05:13] Art Bell:  
-All right, and you can't do that here. Moreover, we're not doing personal readings. So here's what you do: you contact Evelyn privately. We're not doing these kind of personal reading things tonight, for one reason that you just heard that it's not really possible. But it is possible to have your question answered. So, again, let me give out the phone number: area code 818-407-1951. And by the way, is that a 24-hour number of some sort?
+All right, and you can't do that here. Moreover, we're not doing personal readings. So here's what you do: you contact Evelyn privately. We're not doing these kind of personal reading things tonight, for one reason that you just heard, that's not really possible. But it is possible to have your question answered. So, again, let me give out the phone number: area code 818-407-1951. And by the way, is that a 24-hour number of some sort?
 
 [02:05:43] Evelyn Paglini:  
 Yes, because there will either be a person to pick it up, or they can leave messages on the voicemail. They can also go to `www.mysticalblend.com`. The catalog is up there, as well as a free class on the auras. I'm going to be putting another one up on palmistry, and there's an awful lot of very good links and excellent book recommendations up there.
