@@ -572,11 +572,11 @@ Yeah, it's a regulation under a limited set of circumstances. It's a limiting ca
 [01:05:09] Art Bell:  
 There's a good parallel. That's a very good parallel. Doctors, stand by. We're at the top of the hour. Relax. You've got about seven minutes. My guest is Doctor Brian O'Leary from an area near Greenland. This is Greenland.
 
-[01:05:25] Unknown Speaker 4:  
-Any numbers for so I can learn more about the capabilities? I'm sorry, I didn't catch your
+[01:05:25] Caller 2 (Bob):  
+Any numbers for so I can learn more about the capabilities?
 
 [01:05:33] Dr. Brian O'Leary:  
-Question.
+I'm sorry, I didn't catch your question.
 
 [01:05:33] Art Bell:  
 I think he's asking about remote viewing. Is that correct?
@@ -797,7 +797,7 @@ Yes, I am. All right. I'm glad to be back.
 [01:22:14] Art Bell:  
 Yeah, I'm glad to. All right. I listen. Before we get back into where you were headed, you were in the Apollo program, so there had to have been times when you and Buzz Aldrin, or you and any other astronaut who did make it into space. Got sit down and have a few martinis or ten together. Did they ever?
 
-[01:22:36] Unknown Speaker 5:  
+[01:22:36] Unknown Speaker 4:  
 Well,
 
 [01:22:37] Dr. Brian O'Leary:  
