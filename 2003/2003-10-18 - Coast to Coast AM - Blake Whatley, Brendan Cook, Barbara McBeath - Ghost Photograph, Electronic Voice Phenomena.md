@@ -1352,7 +1352,7 @@ Yeah. Four different times, and he talks about the dungeon. So we know that. Fou
 No question about that, guys. No question at all. Now, when you heard that, what do you surmise from that? That this torture is going on eternally. I think that's a yes, probably, isn't it?
 
 [01:55:24] Brendan Cook:  
-Well, we talked about that when I heard it, and then I brought up to Barbara and had her listen to it. She was extremely disturbed by it. I mean, as she just told you, and we started talking about why you would hear this. I mean, why you would hear this voice screaming?
+Well, we talked about that when I heard it, and then I brought it up to Barbara and had her listen to it. She was extremely disturbed by it. I mean, as she just told you, and we started talking about why you would hear this. I mean, why you would hear this voice screaming?
 
 [01:55:41] Art Bell:  
 Yes.
