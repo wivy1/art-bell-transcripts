@@ -1765,7 +1765,7 @@ Exactly.
 [02:04:42] Art Bell:  
 Hold on, hold on, Dan. We're at the top of the hour. Well, there you are. Maybe we do it all again and again. I don't know. Dan sure seems to be. Dannion Brinkley is my guest. I'm Art Bell. Don't touch that dial.
 
-[02:06:22] Ross Mitchell:  
+[02:06:22] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:06:58] Art Bell:  
@@ -2047,7 +2047,7 @@ I can. I take, you know, 20 to 30 milligrams a day.
 [02:25:57] Art Bell:  
 Hold on, Dannion. I'm Art Bell. We're going to take calls in a minute for Dannion Brinkley. Stay right where you are.
 
-[02:27:31] Ross Mitchell:  
+[02:27:31] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:28:05] Art Bell:  
@@ -2494,7 +2494,7 @@ I'd like to stay. I mean, thank you.
 [02:47:45] Art Bell:  
 Right. Consider it done. Rest, revive, take a good deep breath, and we'll answer a lot of phones in the next hour.
 
-[02:49:16] Ross Mitchell:  
+[02:49:16] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:49:53] Art Bell:  
