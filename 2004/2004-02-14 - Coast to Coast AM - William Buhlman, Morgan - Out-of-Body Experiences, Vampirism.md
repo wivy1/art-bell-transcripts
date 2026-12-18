@@ -2494,7 +2494,7 @@ All right, Mike from Colorado Springs, Colorado, is on my computer screen, not b
 [01:59:56] William Buhlman:  
 Absolutely.
 
-You know what's funny is that of the biblical text, many of the religions were created from OBEs. Look at Revelations begins with "I was in the spirit on the Lord's day."
+You know what's funny is that most of the biblical text, many of the religions were created from OBEs. Look at Revelation. It begins with "I was in the spirit on the Lord's day."
 
 [02:00:09] Art Bell:  
 Yeah,
@@ -2557,7 +2557,7 @@ I'm just using this as an example, my point is this applies to everything. This 
 Yes.
 
 [02:04:35] William Buhlman:  
-What does a psychic do? People, you know, no one ever talks about this. Psychics are sensitive. They are sensitive to the energy around the person. You know what they're actually reading, and most people have no idea this. They're reading the energy, the thought forms around the person, and that's how they can. I'm talking about a good psychic, not some quack.
+What does a psychic do? People, you know, no one ever talks about this. Psychics are sensitive. They are sensitive to the energy around the person. You know what they're actually reading, and most people have no idea of this. They're reading the energy, the thought forms around the person, and that's how they can. I'm talking about a good psychic, not some quack.
 
 [02:04:59] Art Bell:  
 Right.
