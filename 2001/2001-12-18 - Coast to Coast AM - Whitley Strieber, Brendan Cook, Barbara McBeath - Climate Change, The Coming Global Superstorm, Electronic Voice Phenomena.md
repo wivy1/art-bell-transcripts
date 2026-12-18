@@ -1083,7 +1083,7 @@ Yeah, yeah, and we had to rush and make the set list for you so we could get it 
 All right, all right. So let's all listen very carefully. You're listening for a child's voice after her.
 
 [01:28:54] Jenny (recording):  
-Everybody here, will you please talk to us?
+Anybody here? Will you please talk to us?
 
 [01:29:09] Art Bell:  
 What? And what do you think it said there?
