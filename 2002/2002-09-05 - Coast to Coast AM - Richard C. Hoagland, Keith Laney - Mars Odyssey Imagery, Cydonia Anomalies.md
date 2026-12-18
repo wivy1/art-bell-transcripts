@@ -122,7 +122,7 @@ He is. He works on the East Coast. He lives in Charlotte, North Carolina, not fa
 Right.
 
 [00:09:59] Richard C. Hoagland:  
-He is an independent contractor. He does image processing. He's been a member of the anomalous community, meaning he's looked at moon data and Mars data, whatever, for years and years and years. And as I said in the last year or so, he was accepted by the NASA program at NASA Ames to work on data for them in preparation for the unmanned rover landings on Mars in 2004.
+He is an independent contractor. He does image processing. He's been a member of the anomalous community, meaning he's looked at moon data and Mars data and whatever, for years and years and years. And as I said in the last year or so, he was accepted by the NASA program at NASA Ames to work on data for them in preparation for the unmanned rover landings on Mars in 2004.
 
 [00:10:22] Art Bell:  
 Okay, so he's doing serious work for NASA.
@@ -2438,7 +2438,7 @@ That notwithstanding, the internal consistency of this data, and its match with 
 Right,
 
 [01:47:41] Richard C. Hoagland:  
-That was laid out in London at the Science Museum with a whole bunch of very prestigious Russian scientists that were allowed to come out to the West and lay out the data, yes, where it all disappeared, and I've got the videotape from that program. You see in their imagery essentially identical buried subterranean structures to what we're seeing on this data tonight. Now their camera was not as sophisticated because it was 10 years ago or more.
+That was laid out in London at the Science Museum with a whole bunch of very prestigious Russian scientists that were allowed to come out to the West and lay out the data, yes, before it all disappeared, and I've got the videotape from that program. You see in their imagery essentially identical buried subterranean structures to what we're seeing on this data tonight. Now their camera was not as sophisticated because it was 10 years ago or more.
 
 [01:48:09] Art Bell:  
 Right.
