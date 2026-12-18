@@ -1768,10 +1768,10 @@ So that's your optimism stops at the dollar.
 Exactly,
 
 [01:24:37] Art Bell:  
-So to speak. Okay. Well,
+So to speak. Okay.
 
 [01:24:39] Caller 30 (Dan):  
-I go down with the ship.
+Well, I go down with the ship.
 
 [01:24:41] Art Bell:  
 Yeah, boy. I don't know why I'm laughing. 74 is your prediction number. All righty. Thank you very much for the call and take care. Okay, East of the Rockies, you're on the air. Good morning to you.
