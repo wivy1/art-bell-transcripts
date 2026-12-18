@@ -41,7 +41,7 @@ Well, now that's I'm even thinking back to the beginning of when I first got was
 Why?
 
 [00:09:11] John Shepherd:  
-That's because well, because oftentimes I would leave the classroom. I got bored in kindergarten, and I would end up going down to the boiler room in the school building, which was on the southeast side of Detroit where I lived. And I would go down there and talk with the guys that run the boilers, and they would show me the sight glasses and let me peer inside of them and see them working. And I got real interested in that sort of thing, mechanical things, electrical things,
+That's because well, because oftentimes I would leave the classroom. I got bored in kindergarten, and I would end up going down to the boiler room in the school building, which was on the southeast side of Detroit where I lived. And I would go down there and talk with the guys that were on the boilers, and they would show me the sight glasses and let me peer inside of them and see them working. And I got real interested in that sort of thing, mechanical things, electrical things,
 
 [00:09:39] Art Bell:  
 Machinery.
@@ -71,13 +71,13 @@ I did when I was young, like that.
 Well, anyway, look around. Skipping ahead from kindergarten, I mean, this business of beginning to try to attract UFOs, and a lot of people out there would say you ought to be really careful what you wish for or try to achieve. But why did it begin? How did it begin?
 
 [00:10:59] John Shepherd:  
-That's a good question. I started out after all, past the kindergarten stage, and on into the '60s. We're talking early '60s, mid '60s now. I was fascinated by programs like The Outer Limits, Forbidden Planet, and The Day the Earth Stood Still.
+That's a good question. I started out after all this, past this kindergarten stage, and on into the '60s. We're talking early '60s, mid '60s now. I was fascinated by programs like The Outer Limits, Forbidden Planet, and The Day the Earth Stood Still.
 
 [00:11:21] Art Bell:  
 All favorites of mine.
 
 [00:11:24] John Shepherd:  
-Yeah, very powerful, very influential kind of things. Things like TV had never really seen before. They were kind of a almost a whole new creative genre or release of ideas. And especially Outer Limits being a series, there was every week there was something different on there. And the one I remember most clearly that started me off on this track a little bit, I think, was “The Galaxy Being”, the first pilot episode. That was something. And with that, I was off. That had my imagination just going like crazy. And if you remember that episode, this guy that worked at a radio station and was in the transmitter building and had his own little setup there.
+Yeah, very powerful, very influential kind of things. Things like TV I had never really seen before. They were kind of a almost a whole new creative genre or release of ideas. And especially Outer Limits being a series, it was every week there was something different on there. And the one that I remember most clearly that started me off on this track a little bit, I think, was “The Galaxy Being”, the first pilot episode. That was something. And with that, I was off. That had my imagination just going like crazy. And if you remember that episode, this guy that worked at a radio station and was in the transmitter building and had his own little setup there.
 
 [00:12:09] Art Bell:  
 He was. You know what? I don't remember it yet. So, go ahead.
@@ -86,10 +86,10 @@ He was. You know what? I don't remember it yet. So, go ahead.
 Yeah, he had his own radio setup at the transmitter where he could broadcast programs-not music per se-but he was broadcasting like codes and information out into space, trying to contact a distant star system. And in this in this segment, he established contact and he had like a very neat special effects. They had this like glass box where it looked like they were superimposing and projecting a telescope image of liturgical figures, this kind of thing, on this glass, and this being would kind of fade in and appear in here and in this glass chamber, and it was like it almost reminds you of what would now be a hologram by today's standards. Way back then,
 
 [00:12:55] Art Bell:  
-God, I missed that. How could I miss that?
+How did I miss that? How could I miss that?
 
 [00:12:57] John Shepherd:  
-Oh, it's a wonderful segment. It is brilliant. If you ever get a chance, you'll want to check it out. It just, it fired my imagination so much.
+Oh, it's a wonderful segment. It is brilliant. If you ever get a chance, you'll want to check it out. It's just, it fired my imagination so much.
 
 [00:13:07] Art Bell:  
 All right, you must have been what, a teen at that point, or how old?
@@ -113,7 +113,7 @@ Oh, fascinating.
 Oh yes, it is.
 
 [00:14:11] John Shepherd:  
-Because I heard a lot of this through WJR radio when I was living on the southeast side there in Detroit, during this time, I was glued to that radio. It was mysterious. I was hearing these incredible stories about this object that was set down in a farmer's field that had was like a large oval shape and had a quilted surface to it. And the farmer that owned the field and his son went out there to look at it. Didn't get very close, and to where the point where the son said something like, "Look at that awful thing," and it started to glow and it lifted off the ground and took off. And it was really just had me transfixed. I have no other words for it. And something unusual happened shortly thereafter because I was so fascinated with these sightings. I spent nights outside watching with a. I had a Tasco 10-power handheld spotting scope. Nothing fancy. I would sit out there evenings and watch the sky and watch the sky. See lots of planes go over. You know the regular kind of thing.
+Because I heard a lot of this through WJR radio when I was living on the southeast side there in Detroit, during this time, I was glued to that radio. It was mysterious. I was hearing these incredible stories about this object that sat down in a farmer's field that had was like a large oval shape and had a quilted surface to it. And the farmer that owned the field and his son went out there to look at it. Didn't get very close, and to where the point where the son said something like, "Look at that awful thing," and it started to glow and it lifted off the ground and took off. And it was really just had me transfixed. I have no other words for it. And something unusual happened shortly thereafter because I was so fascinated with these sightings. I spent nights outside watching with a. I had a Tasco 10-power handheld spotting scope. Nothing fancy. I would sit out there evenings and watch the sky and watch the sky. See lots of planes go over. You know the regular kind of thing.
 
 [00:15:14] Art Bell:  
 Sure.
@@ -125,7 +125,7 @@ And one night I experienced something that to this day still remains pretty much
 Sure.
 
 [00:16:20] John Shepherd:  
-And I watched that thing, and sure enough, it was moving. It reached. It moved to a point of about a 45-degree angle to my viewing and at that point, I could just see what looked like a speck of light drop out of it. Just, there was no doors opened or anything like that. But I saw a speck of light. That's the best description I can give. Just appear from it and just descend very slowly down towards the city skyline. The object continued on overhead until I couldn't see anymore. The other object that descended, got to the point where you couldn't see it because of the light from the city. It got down into that lit area and you couldn't see it anymore. Now that was kind of strange. I thought, boy, that's weird. Why would an airplane drop something out of it like that? You know, I was thinking these kind of things. I thought, boy, that's really fascinating.
+And I watched that thing, and sure enough, it was moving. It reached. It moved to a point of about a 45-degree angle to my viewing point, and at that point, I could just see what looked like a speck of light drop out of it. Just, there was no doors opened or anything like that. But I saw a speck of light. That's the best description I can give. Just appear from it and just descend very slowly down towards the city skyline. The object continued on overhead until I couldn't see it anymore. The other object that descended, got to the point where you couldn't see it because of the light from the city. It got down into that lit area and you couldn't see it anymore. Now that was kind of strange. I thought, boy, that's weird. Why would an airplane drop something out of it like that? You know, I was thinking these kind of things. I thought, boy, that's really fascinating.
 
 [00:17:10] Art Bell:  
 Sure.
