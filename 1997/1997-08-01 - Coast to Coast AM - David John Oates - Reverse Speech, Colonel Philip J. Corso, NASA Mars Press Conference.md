@@ -804,13 +804,13 @@ A gracious goodbye to an outgoing administration.
 [01:02:08] David John Oates:  
 And backwards he says, "You're fired."
 
-[01:02:13] Unknown Speaker 1 (recording):  
+[01:02:13] Wendell Ford (recording):  
 You're fired. You're fired.
 
 [01:02:14] David John Oates:  
 Hey, old pilot. Ha, ha, ha. Old pilot. Just a classic example. And I've actually got a little audio trick on there. So I'm going to run it forwards again, and then play it backwards, and I've got the reversal repeating over and over again.
 
-[01:02:25] Unknown Speaker 1 (recording):  
+[01:02:25] Wendell Ford (recording):  
 Today, our nation bids a gracious goodbye to outgoing administration. The old timers, the old timers, the old timers.
 
 [01:02:42] David John Oates:  
@@ -1755,7 +1755,7 @@ All right. Boy, you did some fast work, didn't you?
 [02:14:28] David John Oates:  
 Oh yes, I did. And we're going to start with this conference now. Is he's talking about there? As we know, they haven't had any problems so far. There be no computer resets, etc.
 
-[02:14:42] Unknown Speaker 2 (recording):  
+[02:14:42] Unknown Speaker 1 (recording):  
 There have been no computer resets that plagued us earlier in the mission, and there have been no significant communication problems that also we had some difficulties with earlier.
 
 [02:14:53] David John Oates:  
@@ -1773,7 +1773,7 @@ Then set even greater land distance rover records on Mars by going a full six me
 [02:15:39] David John Oates:  
 Okay, the rover is out hunting around. Two reversals. The first one says, " Reveal the dark city. Reveal the dark city. Absolutely, once again. Now this next one is freaky. This occurred immediately after. I think it. Well, I hope it's metaphoric. That it says, and the white man's skull. We see it now. Sorry, and the white man's skull. Period. We see it now hidden. And the white man's skull. We see it now hidden. I'll talk it. I'll play it, and I'll talk about what I think it means. And
 
-[02:16:18] Unknown Speaker 2 (recording):  
+[02:16:18] Unknown Speaker 1 (recording):  
 The white man's skull. We see it now hidden.
 
 [02:16:21] Art Bell:  
@@ -1788,13 +1788,13 @@ That even greater land distance rover records on Mars by going a full six meters
 [02:16:43] David John Oates:  
 And they just talk about they're traveling behind these two rocks. It's just operations the rovers being put through. And I think we are seeing one of the other things that rover is doing, looking for a city and the remains of something. We'll play those two reversals again.
 
-[02:17:05] Unknown Speaker 2 (recording):  
+[02:17:05] Unknown Speaker 1 (recording):  
 Hurry over barracks, hurry over barracks.
 
 [02:17:08] David John Oates:  
 I mean, you know, a little bit of a tonal glitch on that one. But and the white man's skull, we see it now hidden, and the
 
-[02:17:16] Unknown Speaker 2 (recording):  
+[02:17:16] Unknown Speaker 1 (recording):  
 White man's skull we see it now hidden. And the white man's skull we see it now hidden.
 
 [02:17:21] Art Bell:  
@@ -1935,7 +1935,7 @@ All right.
 [02:23:31] David John Oates:  
 Get the rest of them. But I have a couple little goodies here. I want to. I've actually got a couple reversals on the actual landing itself. So let me just run some of them.
 
-[02:23:44] Unknown Speaker 3 (recording):  
+[02:23:44] Unknown Speaker 2 (recording):  
 That is still alive on the surface, and that was the biggest uncertainty as to whether it was going to make it to the surface and hit the surface. That means the parachutes worked, the heat shield worked, the airbags worked. It all worked.
 
 [02:23:56] Art Bell:  
@@ -2013,7 +2013,7 @@ Yeah, that's right. Play with.
 [02:26:50] David John Oates:  
 The next one is a big question which I will let Richard answer next time he's on your program, and it says we feel we'll beat the law. We feel we'll beat the law. Will be blown. And once more. Oh, here we go. Will be blown. There we go. Actually, let me squeeze just one final one. Sure. This was on a reporter who was actually asked the questions, and it was such a clear reversal. I normally, you know, I just didn't. I quite. I heard it quite by accident when I was rewinding the tape.
 
-[02:27:25] Unknown Speaker 4 (recording):  
+[02:27:25] Unknown Speaker 3 (recording):  
 These very dramatic differences in temperature and wind between five feet up and right down on the surface it suggests that in the immediate neighbourhood of the surface there is in fact a distinct micro environment.
 
 [02:27:39] David John Oates:  
@@ -2067,7 +2067,7 @@ Oh, we've had people in this country do that.
 [02:29:46] David John Oates:  
 Oh, I absolutely know. So he ran on the platform that he'd given up all his illicit life lifestyle. So a reporter comes to him and says, "Well, how do you plan to celebrate now, Mister Hawke?"
 
-[02:29:58] Unknown Speaker 5 (recording):  
+[02:29:58] Unknown Speaker 4 (recording):  
 What do you celebrate? What do you celebrate? What is celebration like now? Oh, several cups of tea.
 
 [02:30:05] David John Oates:  
@@ -2079,7 +2079,7 @@ Aussie sarcasm, yes.
 [02:30:12] David John Oates:  
 And he says backwards, "Used to smoke the best marijuana."
 
-[02:30:18] Unknown Speaker 5 (recording):  
+[02:30:18] Unknown Speaker 4 (recording):  
 Used to smoke the best marijuana.
 
 [02:30:23] David John Oates:  
@@ -2091,7 +2091,7 @@ Well, you know, you really need to play that for the Australian version of 60 Mi
 [02:30:38] David John Oates:  
 I will definitely do that. It's hilarious. Let me run it again.
 
-[02:30:45] Unknown Speaker 5 (recording):  
+[02:30:45] Unknown Speaker 4 (recording):  
 Mr. Speaker. No.
 
 [02:30:48] David John Oates:  
@@ -2264,7 +2264,7 @@ And if I can, I'll hunt you down.
 [02:41:52] David John Oates:  
 Oh boy, I better, you better get that investor's house now. Okay. Here's a, here's a fascinating reversal. It's not from a politician or anything. It just shows some of the just some of the interesting aspects of reverse speech. And the reversal is actually on me, and I'm with a client, and she's just telling me a couple of things about herself. And you'll hear me say two things. I say, oh really? And then I say, doing what?
 
-[02:42:24] Unknown Speaker 6 (recording):  
+[02:42:24] Unknown Speaker 5 (recording):  
 Don't laugh, but when you said that word, reminds me of my first business. Oh really? I was about nine years old. Doing what? Well, back east they used coal in the winter time.
 
 [02:42:37] David John Oates:  
@@ -2392,25 +2392,25 @@ At that point, though, I wouldn't put anybody on the program, so no problem.
 [02:47:51] David John Oates:  
 Okay, well we're doing fine on that. Oh, here's one on David Koresh. I'm just slushing down my screen, and this is during the siege with the FBI and the CIA outside, and he's actually giving I think he's actually giving a little sermon.
 
-[02:48:11] Unknown Speaker 7 (recording):  
+[02:48:11] Unknown Speaker 6 (recording):  
 I've heard a lot of statements the past couple of days from people that are versed in scripture and for people that are students of Bible, saying this, the saying that about the meanings of these seals. But remember, we already see that in heaven, Christ when he reveals the seal.
 
 [02:48:29] David John Oates:  
 Ah, we won't listen to the rest of that. But he says in reverse, though. We're sad. Look what's happened.
 
-[02:48:35] Unknown Speaker 7 (recording):  
+[02:48:35] Unknown Speaker 6 (recording):  
 We're sad. Look what's happened.
 
 [02:48:38] David John Oates:  
 That's good. We're sad. Look what's happened. Yeah, and there's one other. I'm not too sure what this one says. Let's find out.
 
-[02:48:44] Unknown Speaker 7 (recording):  
+[02:48:44] Unknown Speaker 6 (recording):  
 Well, he see the meaning with my blood, man.
 
 [02:48:46] David John Oates:  
 Oh yeah, we see the meaning with my blood.
 
-[02:48:51] Unknown Speaker 7 (recording):  
+[02:48:51] Unknown Speaker 6 (recording):  
 We see the meaning with my blood, man.
 
 [02:48:53] David John Oates:  
@@ -2422,13 +2422,13 @@ Okay, that seems to have something attached to the end of it that doesn't seem.
 [02:48:58] David John Oates:  
 You're quite right. I cut it off earlier. Okay, we see the meaning with my blood. The answers soon. That's the entire reversal. Oh.
 
-[02:49:07] Unknown Speaker 7 (recording):  
+[02:49:07] Unknown Speaker 6 (recording):  
 We see the meaning with my blood. The answers soon.
 
 [02:49:10] David John Oates:  
 Ah yes.
 
-[02:49:11] Unknown Speaker 7 (recording):  
+[02:49:11] Unknown Speaker 6 (recording):  
 We see the meaning with my blood. The answers soon.
 
 [02:49:14] David John Oates:  
