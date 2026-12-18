@@ -2924,7 +2924,7 @@ Yeah.
 I wonder how the misery index would be today.
 
 [03:24:47] Caller 34 (John):  
-Well, I don't know. A lot of people in our country, I think they're miserable or are because they have to work so hard for the unattainable goal.
+Well, I don't know. A lot of people in our country, I think, think they're miserable or are because they have to work so hard for the unattainable goal.
 
 [03:24:56] Art Bell:  
 Yeah. Yep. Maybe you're right. It'll be fun to have another misery index. How miserable are you? I can't remember exactly how they measured misery. Was it on a one to ten? I can't remember. First time caller line. You're on the air. Hello.
