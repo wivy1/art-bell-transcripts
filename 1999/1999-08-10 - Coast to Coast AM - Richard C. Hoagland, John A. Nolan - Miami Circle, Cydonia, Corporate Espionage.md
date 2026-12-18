@@ -47,7 +47,7 @@ It really is true, Art, and New Mexico is so special. The sky here tonight is in
 Yes,
 
 [00:04:13] Richard C. Hoagland:  
-We'll get to that in a couple of minutes. But being here is good for the soul. It just feels, you know, it feels nice to be back at Enterprise.
+We'll get to that in a couple of minutes. But being here is, it just is good for the soul. It just feels, you know, it feels nice to be back at Enterprise.
 
 [00:04:24] Art Bell:  
 I understand. Going home is always great, and it's great to have you there, Richard. You've been missed. What we're going to have to do tonight, Richard, is as you and I discussed prior to the program because we only have an hour. We'll line up more time.
@@ -101,7 +101,7 @@ Well, we're going to stick it up on the website. This is one of those things whe
 All right.
 
 [00:06:54] Richard C. Hoagland:  
-Number two, we of course have something that we're doing on the circle front, which is `savethecircle.org`, which is the website and the organization we put together to raise funds. The trial where the eminent domain proceeding will be decided will take place October 4th. We have had a tremendous response from people all across the country, and I want to thank everybody who's reached into their pockets and you know bought the medallions and the posters. And I have to go back now and sign a lot more because they all went like snow in the sunshine. The reason that the Journal is really interested, is because this is the first time that grassroots America, ordinary rank and file folks, are really interested in something so ancient and something so provocative. And this thing that's been created in Miami, where ordinary folks got together and basically said to the political structure, "Stop! You know the dollar stops here. You're not going to destroy this." This is news. So let's continue to make news, folks. Okay. If you want to donate to the Circle, if you want to get access to any of the things we've created as keepsakes, we have a really amazing T-shirt now, which has the you know Miami Save the Circle logo that Kynthia created, and we've got the medallions, you know the actual facsimiles of the circle that are astronomically accurate.
+Number two, we of course have something that we're doing on the circle front, which is `savethecircle.org`, which is the website and the organization we put together to raise funds. The trial where the eminent domain proceeding will be decided will take place October 4th. We have had a tremendous response from people all across the country, and I want to thank everybody who's reached into their pockets and you know bought the medallions and the posters. And I have to go back now and sign a lot more because they all went like snow in the sunshine. That is the reason that the Journal is really interested, is because this is the first time that grassroots America, ordinary rank and file folks, are really interested in something so ancient and something so provocative. And this thing that's been created in Miami, where ordinary folks got together and basically said to the political structure, "Stop! You know the dollar stops here. You're not going to destroy this." This is news. So let's continue to make news, folks. Okay. If you want to donate to the Circle, if you want to get access to any of the things we've created as keepsakes, we have a really amazing T-shirt now, which has the you know Miami Save the Circle logo that Kynthia created, and we've got the medallions, you know the actual facsimiles of the circle that are astronomically accurate.
 
 [00:08:18] Art Bell:  
 We love those, Ramona and I love those. They're gold and they're incredible, Richard.
@@ -221,7 +221,7 @@ Like little bar after bar after bar.
 Oh, I recall, yes.
 
 [00:12:48] Richard C. Hoagland:  
-All like they look like piano keys. They are as regular and geometric as piano keys. He managed to miss those this time. He managed to miss everything, and he claims that it's because he had to narrow the width to get the shot and all this malarkey. And it's all just Felder Carb, as an old producer friend of mine used to say.
+All like they look like piano keys. They are as regular and geometric as piano keys. He managed to miss those this time. He managed to miss everything, and he claims that it's because he had to narrow the width to get the shot and all this malarkey. And it's all just feldercarb, as an old producer friend of mine used to say.
 
 [00:13:09] Art Bell:  
 All right, so an opportunity
@@ -377,7 +377,7 @@ And there has been so much hype around this eclipse. If I felt a little better a
 Right.
 
 [00:25:41] Richard C. Hoagland:  
-But if the thousands of people who are gathering on the southern part of the island, so that it's actually gently sinking, if they see something, it may be a little more extraordinary than just an eclipse. The reason I say this is because some years ago in Mexico, as you know, there was a total eclipse of the sun, and people were out looking. You know, Mexico City is at 19.5 degrees, of course, and lo and behold, something like 140 or 150 different people with video cameras recorded on that one afternoon, for a few moments, few minutes, a whole cluster of what they called UFOs up around the sun.
+But if the thousands of people who are gathering on the southern part of the island, so that it's actually gently sinking, if they see something, it may be a little more extraordinary than just an eclipse. The reason I say this is because some years ago in Mexico, as you know, there was a total eclipse of the sun, and people were out looking. You know, Mexico City is at 19.5 degrees, of course, and lo and behold, something like 140 or 150 different people with video cameras recorded on that one afternoon, for a few moments, a few minutes, a whole cluster of what they called UFOs up around the sun.
 
 [00:26:23] Art Bell:  
 That's right.
@@ -515,7 +515,7 @@ Yes.
 Yeah. Okay.
 
 [00:32:55] Richard C. Hoagland:  
-Well, obviously, what we need to do is to keep an eye out for what's going to happen tomorrow morning, obviously tomorrow night, you know, in one way or another, you're going to be discussing it, and it will be on the web. We're going to do some links ourselves over on Enterprise.
+Well, obviously, what we need to do is to keep an eye out for what's going to happen tomorrow morning. And obviously, tomorrow night, you know, in one way or another, you're going to be discussing it, and it will be on the web. We're going to do some links ourselves over on Enterprise.
 
 [00:33:08] Art Bell:  
 Now let's keep it straight. It's really not tomorrow morning my time. It's Wednesday, correct?
