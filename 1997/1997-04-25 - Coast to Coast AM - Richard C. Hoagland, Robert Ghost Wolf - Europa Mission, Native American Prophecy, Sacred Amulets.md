@@ -199,7 +199,7 @@ And maybe it should be our decision and not theirs.
 [00:23:22] Art Bell:  
 And maybe you're right. All right, it is our tax dollars after all. Are you surprised? A decision, a firm one, apparently, not to go to the most interesting place we've found called Europa. Unbelievable.
 
-[00:29:14] Ross Mitchell:  
+[00:29:14] Ross Mitchell (recording):  
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:29:40] Art Bell:  
@@ -1139,7 +1139,7 @@ And they seem to be taking on their own intelligence, which is another thing tha
 [02:23:05] Art Bell:  
 Well, probably like most things, Robert, they have a purpose, and increasingly that purpose seems to be less friendly. to us, harder to get hold of. We're beginning to get more disease, which we cannot control with traditional methods. Simply can't control. And penicillins don't work anymore. That sort of thing. We'll be right back. We're at the bottom of the hour. My guest is Robert Ghost Wolf. I'm Art Bell.
 
-[02:29:14] Ross Mitchell:  
+[02:29:14] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:29:51] Art Bell:  
@@ -2233,7 +2233,7 @@ Oh yeah. Good morning, yes, gentlemen. Yes, I've seen a V-shaped object like you
 [04:23:21] Art Bell:  
 We will discuss when we come back premonitions that's a good question visions premonitions that sort of thing when we come back from the high desert you're listening to the American CBC Radio Network. I
 
-[04:29:17] Ross Mitchell:  
+[04:29:17] Ross Mitchell (recording):  
 Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [04:29:39] Art Bell:  
