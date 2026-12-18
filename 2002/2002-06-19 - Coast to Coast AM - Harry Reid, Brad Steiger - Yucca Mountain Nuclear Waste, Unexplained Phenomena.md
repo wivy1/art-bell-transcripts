@@ -785,7 +785,7 @@ That big,
 Right?
 
 [01:10:05] Art Bell:  
-Would these be more genetically close to what once was than are the rest of this, or what?
+Would these be more genetically close to what once was than are the rest of us, or what?
 
 [01:10:14] Brad Steiger:  
 Well, again, that topic is dealt with in in this special. There is the genetic giant, and then what is that? Well, I hate to say disease, but it's in a sense a disease. That you know, the acromegalia. The people grow nine feet tall, but you know they really they have trouble walking. Their internal organs are are usually not in very good shape.
@@ -1306,7 +1306,7 @@ I'm in Indianapolis, and I've been listening a long time, but I had to call beca
 Yes. Yes.
 
 [01:34:22] Caller 2 (Lee):  
-Okay, about ten years ago, when I was living in Washington D.C., right on 16th Street, about 24 blocks from the White House, I was, I had my back to the wall that divides the kitchen from the living area, and my neighbor from down the hall and my 18 year old daughter, we were all standing there in like a little conversation circle. In the middle of the comp, we were talking about finding a bigger apartment, and all of a sudden, this ball at eye level, traveling, oh, I don't know, I guess you'd say about maybe 10 miles an hour. It's kind of hard to judge that, but it's moving, right? It comes from the direction of the window. When we first spotted it, it was coming from that direction. I didn't see it actually come through that window Because I didn't spot it till it was actually in the room. You see what I'm saying?
+Okay, about ten years ago, when I was living in Washington D.C., right on 16th Street, about 24 blocks from the White House, I was, I had my back to the wall that divides the kitchen from the living area, and my neighbor from down the hall and my 18 year old daughter, we were all standing there in like a little conversation circle. In the middle of the conversation, we were talking about finding a bigger apartment, and all of a sudden, this ball at eye level, traveling, oh, I don't know, I guess you'd say about maybe 10 miles an hour. It's kind of hard to judge that, but it's moving, right? It comes from the direction of the window. When we first spotted it, it was coming from that direction. I didn't see it actually come through that window Because I didn't spot it till it was actually in the room. You see what I'm saying?
 
 [01:35:19] Unknown Speaker 5:  
 Right.
@@ -1465,7 +1465,7 @@ Hi, I'm Bob. I'm listening to your WLS out of Chicago.
 Hey, Bob.
 
 [01:43:22] Caller 4 (Bob):  
-And in August of '81, I used to spend my summers out by my cousins. and one summer that summer, he told me about a ball that's been hanging around his house. I thought he was just trying to scare the crap out of me, and I was about fifteen at the time. And we were coming back from a swimming party, probably about nine thirty at night. I had brand new pair of glasses on. We both weren't drinking anything, and we were coming parallel on the next block over from his house. And I see this light, this ball of light. He said, "There it is! There it is!" So we turn off the lights, turn the corner. We're creeping up on this thing, and this is hovering under the window in the kitchen where my parents and his parents were. And this thing shot out in front of us, in front of the street, maybe about 25 feet up above the ground. We turned the lights on, and this thing moved at a velocity that I have never seen anything move before in my life. It was a fluorescent green,
+And in August of '81, I used to spend my summers out by my cousins. and one summer that summer, he told me about a ball that's been hanging around his house. I thought he was just trying to scare the crap out of me, and I was about fifteen at the time. And we were coming back from a swimming party, probably about nine thirty at night. I had a brand new pair of glasses on. We both weren't drinking anything, and we were coming parallel on the next block over from his house. And I see this light, this ball of light. He said, "There it is! There it is!" So we turn off the lights, turn the corner. We're creeping up on this thing, and this is hovering under the window in the kitchen where my parents and his parents were. And this thing shot out in front of us, in front of the street, maybe about 25 feet up above the ground. We turned the lights on, and this thing moved at a velocity that I have never seen anything move before in my life. It was a fluorescent green,
 
 [01:44:34] Brad Steiger:  
 Right?
@@ -1477,7 +1477,7 @@ About the size, maybe a little smaller than a stop sign, a little bigger than a 
 How do you know that?
 
 [01:45:11] Caller 4 (Bob):  
-Because it started out in front of the car, and as soon as we turned the lights on, it went and it moved through the branches of the trees, maneuvered through the branches of the trees at a velocity you wouldn't believe. It was incredible.
+Because it darted out in front of the car, and as soon as we turned the lights on, it went and it moved through the branches of the trees, maneuvered through the branches of the trees at a velocity you wouldn't believe. It was incredible.
 
 [01:45:27] Brad Steiger:  
 Yeah. Again, I don't know what we're dealing with here, but I had an experience when I was a teenager. I'm a farm boy originally, small Iowa town, and I'm doing chores one night, and I hear girls screaming at the end of our lane. and I can make out three girls. And again, you know, small town, so I could figure out who they were, but I could not imagine why they were screaming.
@@ -1644,7 +1644,7 @@ There's a lot of strange things, and even in the museum, he actually had. There'
 All right.
 
 [01:51:03] Caller 5 (John):  
-A piece of rock that he used before you know that big stone door that opens with a finger.
+A piece of rock that he used for, you know, that big stone door that opens with a finger.
 
 [01:51:10] Brad Steiger:  
 Right.
