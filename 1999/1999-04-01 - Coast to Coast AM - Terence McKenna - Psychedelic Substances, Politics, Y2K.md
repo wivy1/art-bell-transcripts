@@ -206,7 +206,7 @@ But the fact is, cannabis is such an effective stress reducer that whatever effe
 [00:34:32] Art Bell:  
 Do you think that there will be any progress soon based on the recent statements made? Is there going to be some sort of- Now, even my state, Nevada. Now, Nevada, Terence, does not look kindly on even marijuana. It is a felony in Nevada. And recently, we had a statewide initiative here in which the people of Nevada said yes to, you know-
 
-[00:35:02] Network Announcer:  
+[00:35:02] Network Announcer (recording):  
 Call toll free 1-800-618-8255.
 
 [00:35:09] Art Bell:  
