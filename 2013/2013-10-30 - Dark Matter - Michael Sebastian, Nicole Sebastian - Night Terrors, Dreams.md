@@ -4,7 +4,7 @@
 **Guests:** Michael Sebastian, Nicole Sebastian  
 **Topics:** Night Terrors, Dreams  
 
-[00:01:34] Ross Mitchell:  
+[00:01:34] Ross Mitchell (recording):  
 Want to take a ride? From the high desert and the Great American Southwest exclusively on SiriusXM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:48] Art Bell:  
