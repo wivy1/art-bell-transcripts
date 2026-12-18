@@ -686,7 +686,7 @@ I still think there would be evidence of that on the surface, and let me point o
 No right. Out on a limb here for a second, there are many people doing work that has looked at the Cydonia region of Mars. They have found what they think are artifacts that are not natural. They've done mathematical studies that seem to show that these objects are not natural. What is your view of this? You know, the face on Mars, the so-called pyramids, and so forth and so on. Have you looked at that?
 
 [01:00:59] Harold Levison:  
-Well, not. I mean, I'm obviously curious about it, and I've read some things about it. And although my research area it's not my research area, my feeling about it is that the pyramids, as far as I understand it, can be explained by the wind patterns we see on Mars and as erosion artifacts. The face on Mars is, I think, just a coincidence. And I think the story I can tell is that I don't know if you recall Little Cassini was a year and a half two years ago Galileo flew by an asteroid called Ida
+Well, not. I mean, I'm obviously curious about it, and I've read some things about it. And although my research area it's not my research area, my feeling about it is that the pyramids, as far as I understand it, can be explained by the wind patterns we see on Mars and as erosion artifacts. The face on Mars is, I think, just a coincidence. And I think the story I can tell is that I don't know if you recall, a little, I guess that was a year and a half or two years ago, Galileo flew by an asteroid called Ida
 
 [01:01:43] Art Bell:  
 Yes
@@ -998,7 +998,7 @@ Ah, yes, sir.
 Yes, sir. I'd like to ask your guest if anyone has ever done a computer model based upon the planetary dynamics of the theories proposed by Immanuel Velikovsky concerning the you know Venusian comet Martian being pulled out from an inner orbit and how that might be related to the Martian meteorite thing.
 
 [01:33:43] Harold Levison:  
-The answer to that question is that, as we currently understand how dynamics work, that whole thing could not work. Venus is in a very stable orbit, and when we study Venus's orbit, go forward and backward and integrate its orbit for billions of years, it stays exactly where it is. Velikovsky's ideas, I believe, state that this whole event must have happened around 2,000 years ago, if I remember what he thinks correctly, and that clearly could not have happened. Venus really needs to be there in order to keep the Earth stable. The Earth's orbit being stable really depends on Venus being where it is, so the fact that the Earth is even here indicates that Venus was there since the formation of the planets, and so I think that any serious modeling of Velikovsky's ideas seem to indicate that they're not right.
+The answer to that question is that, as we currently understand how dynamics work, that whole thing could not work. Venus is in a very stable orbit, and when we study Venus's orbit, go forward and backward and integrate its orbit for billions of years, it stays exactly where it is. Velikovsky's ideas, I believe, state that this whole event must have happened around 2,000 years ago, if I remember what he thinks correctly, and that clearly could not have happened. Venus really needs to be there in order to keep the Earth stable. The Earth's orbit being stable really depends on Venus being where it is, so the fact that the Earth is even here indicates that Venus was there since the formation of the planets, and so I think that any really serious modeling of Velikovsky's ideas seem to indicate that they're not right.
 
 [01:34:43] Art Bell:  
 All right, back to Europa for just one second. You admitted that it's possible that life might exist under the surface of Europa in that ocean at something past the microbial level. Is there any reason to say no? It could not be. When I would suggest to you that something as complex, for example, as Earth's dolphin, might exist below the surface.
@@ -1124,7 +1124,7 @@ But then the water could be very warm, and the fissures could be result of escap
 All right, let's ask about a specific. Imagine this: tens of miles of ice below it, the water. What kind of temperature could you speculate? And I know it's speculation, doctor. What kind of temperature of the water might we imagine?
 
 [01:41:41] Harold Levison:  
-I'm not exactly sure. I'm not exactly sure what the limits of the models predict for what temperatures there could be. There could be volcanic activity, so could get actually very hot in some places at the place where the rock meets the water. But clearly, we're talking about temperatures that are conducive, if it's liquid water, to the you know the existence of life.
+I'm not exactly sure. I'm not exactly sure what the limits of the models predict for what temperatures there could be. There could be volcanic activity, so it could get actually very hot in some places at the place where the rock meets the water. But clearly, we're talking about temperatures that are conducive, if it's liquid water, to the you know the existence of life.
 
 [01:42:09] Art Bell:  
 Wow.
@@ -2069,7 +2069,7 @@ It's just a matter of expense. I agree. You know, I use the Hubble Space Telesco
 Wow!
 
 [02:43:29] Harold Levison:  
-It is an amazing piece of equipment. The, however, the cost of getting a man to the to space telescope was less than building another space telescope, and that's probably not true for Mars. And so you have to look at the economics of it. And I and the other issue, of course, is the technology does not yet exist to get people to Mars. But yet we can certainly send spacecraft there. The thing that people have to be more aware, and I think it's sort of a problem in the PR machine of NASA, is that exploration of space is a risky business, and we're things like the Mars Explorer is are we're going to lose spacecraft every once in a while. It's a very risky thing to do, and if you're willing to take that risk, then I think robotics are the way to do it. It's also a lot safer. No one's going to die sending a robot to Mars.
+It is an amazing piece of equipment. The, however, the cost of getting a man to the to space telescope was less than building another space telescope, and that's probably not true for Mars. And so you have to look at the economics of it. And I and the other issue, of course, is the technology does not yet exist to get people to Mars. But yet we can certainly send spacecraft there. The thing that people have to be more aware of, and I think it's sort of a problem in the PR machine of NASA, is that exploration of space is a risky business, and we're things like the Mars Explorer is are we're going to lose spacecraft every once in a while. It's a very risky thing to do, and if you're willing to take that risk, then I think robotics are the way to do it. It's also a lot safer. No one's going to die sending a robot to Mars.
 
 [02:44:27] Art Bell:  
 That's true. Wildcard line, you're on the air with Doctor Levison. Good morning.
