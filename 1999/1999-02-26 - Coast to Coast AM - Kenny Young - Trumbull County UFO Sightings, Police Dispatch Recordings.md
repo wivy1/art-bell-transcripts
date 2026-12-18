@@ -11,7 +11,7 @@ Good morning from the high desert. Kenny Young is coming right up. Boy, are you 
 To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:01:53] Art Bell:  
-It seems appropriate for what we're about to do. Kenny Young is coming up. He's 32 years old, a musician, a writer, a photographer, and video production specialist from Cincinnati, Ohio, which happens to be the home of my parent company, Jacor. I think I'm not really sure who owns me anymore. It was Premiere and Jacor, and now Clear Channel I think has purchased us, and maybe somebody else. I'm not really sure who owns me now, but they're out there somewhere, and some of them are in Cincinnati. I'm convinced. Employed at Telecommunications Board of Northern Kentucky, Kenny Young schooled at Southern Ohio College and majored in audio video production. His interests include astronomy, religion, and he says skepticism. Now, what does Kenny have? Kenny has the entire enchilada that you've never heard. Kenny somehow got hold of the Trumbull County police tape of what occurred there. Remember that at the end of Confirmation, those of you who saw incredible sighting by police officers in Trumbull County? And at the end, it was of course dismissed by a skeptic, just like that, as a star, it was a star, he said. And I think when you're through hearing what really happened, the whole thing, you will get a good chuckle out of what the skeptic had to say at the end. Kenny, though, says he is himself a skeptic. We'll find out about that.
+It seems appropriate for what we're about to do. Kenny Young is coming up. He's 32 years old, a musician, a writer, a photographer, and video production specialist from Cincinnati, Ohio, which happens to be the home of my parent company, Jacor. I think I'm not really sure who owns me anymore. It was Premiere and Jacor, and now Clear Channel I think has purchased us, and maybe somebody else. I'm not really sure who owns me now, but they're out there somewhere, and some of them are in Cincinnati. I'm convinced. Employed at Telecommunications Board of Northern Kentucky, Kenny Young schooled at Southern Ohio College and majored in audio video production. His interests include astronomy, religion, and he says skepticism. Now, what does Kenny have? Kenny has the entire enchilada that you've never heard. Kenny somehow got hold of the Trumbull County police tape of what occurred there. Remember that at the end of Confirmation, those of you who saw it, this incredible sighting by police officers in Trumbull County? And at the end, it was of course dismissed by a skeptic, just like that, as a star, it was a star, he said. And I think when you're through hearing what really happened, the whole thing, you will get a good chuckle out of what the skeptic had to say at the end. Kenny, though, says he is himself a skeptic. We'll find out about that.
 
 There is one little Darwin-like thing that I have once again done, and I kind of hurt myself. Not kind of, I did. I don't know if you can see it here on my lip. Actually, not my lip. It's on my inner lip. Now you're never going to be able to see that. It was last night after I got off here. As you know, last night we inaugurated video streaming, the G2 system of Intel and `Broadcast.com`, in partnership, bringing you actual moving video of this radio program. That's right. You can go up there and to my website, download the G2 player. It's free, and then come back after you have the player and click on streaming video, and then you get to see me here moving in actual motion, as much as I can muster, doing the radio show, and you also get the audio. It is astounding technology, and of course, depending on the speed of your connection, you will see what I regard as astoundingly good video. Astoundingly, and we are disseminating this to thousands of you, and it's all free. It's a grand experiment. Enjoy it while you may, because the news is the Federal Communications Commission.
 
@@ -65,7 +65,7 @@ So there is reason to be skeptical, but with regard to what happened in Trumbull
 Oh sure, I was on it, right?
 
 [00:10:05] Art Bell:  
-You're actually on it.
+You were actually on it.
 
 [00:10:06] Kenny Young:  
 Yeah, yeah. That the gentleman that was giving his explanation for the event,
@@ -98,7 +98,7 @@ Well, this whole event started from it was more or less something that I kind of
 I know the name.
 
 [00:11:57] Kenny Young:  
-He reported on in one of his Status reports, I believe, and the report said something like a lime green ball of light seen overhead smashes into ground. Chief of police witnesses, and according to how the story went from that point, a clandestine recovery team from Wright-Patterson Air Force Base supposedly came out and retrieved some kind of object. So I was, you know, just fishing around through some of these reports of Leonard Stringfield's, and I saw this one. I said, "Well, hey, you know, this is something maybe we can follow up on." So.
+He reported on in one of his Status reports, I believe, and the report said something like a lime green ball of light seen overhead smashes into ground. Chief of police witnesses, and according to how the story went from that point, a clandestine recovery team from Wright-Patterson Air Force Base supposedly came out and retrieved some kind of object. So I was, you know, just fishing around through some of these reports of Leonard Stringfield's, and I saw this one, and I said, "Well, hey, you know, this is something maybe we can follow up on." So.
 
 [00:12:33] Art Bell:  
 So, in other words, one case led to another.
@@ -164,7 +164,7 @@ They were there.
 I didn't-
 
 [00:15:00] Kenny Young:  
-Say it was there. The press was on top of the story, but interestingly enough, which makes this story quite interesting, they didn't report it.
+The press was there. The press was on top of the story, but interestingly enough, which makes this story quite interesting, they didn't report it.
 
 [00:15:09] Art Bell:  
 Ha ha! Well, that accounts for my not hearing it.
@@ -227,10 +227,10 @@ And did you ask them, hey guys, gals, why didn't you report that which you inves
 Right, right.
 
 [00:16:33] Art Bell:  
-What they say?
+What did they say?
 
 [00:16:35] Kenny Young:  
-Well, it's kind of like you're, you know, not a runaround, but just basically a fledging out of the issue. Well, you know, we were off the next day, and really there was nothing to follow up on, and you know, nothing ever came of it.
+Well, it's kind of like you're, you know, not a runaround, but just basically a fudging out of the issue. Well, you know, we were off the next day, and really there was nothing to follow up on, and you know, nothing ever came of it.
 
 [00:16:50] Art Bell:  
 What?
@@ -260,7 +260,7 @@ Okay.
 Now you still haven't answered my question, and my question was, how did you get these tapes?
 
 [00:17:49] Kenny Young:  
-Well, based upon when I blundered upon the story back in '96, and that's why I followed up on it. And from what I could gather, I had some remarkable details of a saucer, a flying saucer, with structure that rotated as if it were on an axis. I took all of this data, I compiled it into a report and I posted on the internet on my website, and it sat there for about two years basically as a report, and I get a kind email from a gentleman who is actually with the Trumbull County 911 center, and he sends me an email last year to tell me that he saw my report on the internet and he said, "We were-"
+Well, based upon when I blundered upon the story back in '96, and that's why I followed up on it. And from what I could gather, I had some remarkable details of a saucer, a flying saucer, with structure that rotated as if it were on an axis. I took all of this data, I compiled it into a report and I posted it on the internet on my website, and it sat there for about two years basically as a report, and I get a kind email from a gentleman who is actually with the Trumbull County 911 center, and he sends me an email last year to tell me that he saw my report on the internet and he said, "We were-"
 
 [00:18:36] Art Bell:  
 Oh, well, let me interrupt you. Sorry, you said website, and I suddenly looked down and realized you do have a website.
@@ -302,7 +302,7 @@ The 911 center.
 The 911 center.
 
 [00:19:50] Kenny Young:  
-And they conduct a little inquiry, and they were able to retrieve something I was never able to get back in the '96 phase of the investigation.
+And they conducted a little inquiry, and they were able to retrieve something I was never able to get back in the '96 phase of the investigation.
 
 [00:19:58] Art Bell:  
 What was that?
