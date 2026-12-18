@@ -1231,7 +1231,7 @@ Well, the the the main information I have on that is from Beck, who of reports f
 [01:22:05] Art Bell:  
 All right, Wayne, hang in there. We'll be right back. My guest is Wayne Green. You're listening to the American CBC Radio Network. Stay right there.
 
-[01:22:29] Ross Mitchell:  
+[01:22:29] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:23:08] Art Bell:  
@@ -3301,7 +3301,7 @@ Sure.
 [03:02:40] Art Bell:  
 Hold on, we'll be right back. Wayne Green is my guest. I'm Art Bell. Stay right there.
 
-[03:03:01] Ross Mitchell:  
+[03:03:01] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:04:03] Art Bell:  
