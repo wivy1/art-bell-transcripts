@@ -920,7 +920,7 @@ Either that or the orb was going to do a crazy Ivan. I don't know if you've ever
 I- it could be Ivan, but I think I hear the B sound, Iban.
 
 [00:56:45] Art Bell:  
-I don't. I'm not. I'm not hearing Ivan in that. Let me try to. I'm not sure what I'm hearing there. It's obviously a voice, but I'm not sure what it's saying. I'm not sure it's saying Ivan. Okay, number 11.
+I don't. I'm not. I'm not hearing Ivan in that. Let me try to. I'm not sure what I'm hearing there. It's obviously a voice, but I'm not sure what it's saying, and I'm not sure it's saying Ivan. Okay, number 11.
 
 [00:57:03] Brendan Cook:  
 All right, this one I'm sure you could guess where this one was recorded. It's the same place as the last few voices.
@@ -2096,7 +2096,7 @@ How you doing? Great to have you back, Art.
 Thank you.
 
 [01:55:08] Caller 4 (Josh):  
-Hi, Barbara. Hey, Brendan. This is Josh from Seattle. Something really crazy. Well, okay, this tonight's show really interested me because something that happened about two months ago. It was late night, and I was recording a compact disc onto a blank tape from my stereo, and I fell asleep. And the CD had finished recording, and the tape there was still more tape left. And I listened to the CD afterwards, and I wanted to tape more stuff onto the blank space that was remaining on the tape. And I could distinctly hear somebody sobbing, they're sobbing their eyes out, going, "Tell them I love them, and I did not do it." And I've let a couple of my friends and a few my family members listen to this, and they can hear it too. And I just didn't want to bring this to anybody else. You know, out of fear of them calling me a crackpot or something, and I was just wondering, is there any way I could possibly like send this tape to you or something like that?
+Hi, Barbara. Hey, Brendan. This is Josh from Seattle. Something really crazy. Well, okay, this tonight's show really interested me because something that happened about two months ago. It was late night, and I was recording a compact disc onto a blank tape from my stereo, and I fell asleep. And the CD had finished recording, and the tape there was still more tape left. And I listened to the CD afterwards, and I wanted to tape more stuff onto the blank space that was remaining on the tape. And I could distinctly hear somebody sobbing, they're sobbing their eyes out, going, "Tell them I love them, and I did not do it." And I've let a couple of my friends and a few of my family members listen to this, and they can hear it too. And I just didn't want to bring this to anybody else. You know, out of fear of them calling me a crackpot or something, and I was just wondering, is there any way I could possibly like send this tape to you or something like that?
 
 [01:56:23] Brendan Cook:  
 If you have the ability to maybe transfer it to a WAV file, just you know the anomalous voice part of it, you could send it directly to the site, and we could look at it and run it through our graphic analysis.
@@ -2219,7 +2219,7 @@ Yeah.
 Did you find out that that was true?
 
 [02:00:39] Caller 5 (Tim):  
-I didn't find out that was true or not. No, I'm not sure if it ever came to light or not, but then right after that, I heard a whistle as well. Like I heard earlier, it went just like that. And I've been interested in this phenomenon. I also bought this book that I got through Wayne Green on his Guide to Wisdom, which it's called by Peter Bander.
+I didn't find out if it was true or not. No, I'm not sure if it ever came to light or not, but then right after that, I heard a whistle as well. Like I heard earlier, it went just like that. And I've been interested in this phenomenon. I also bought this book that I got through Wayne Green on his Guide to Wisdom, which it's called by Peter Bander.
 
 [02:01:04] Barbara McBeath:  
 Yes.
@@ -2267,7 +2267,7 @@ Oh yes, yes. News Talk 990.
 And I'll bet they hardly know what to think about us over there.
 
 [02:02:20] Caller 6 (Shannon):  
-Well, we seem to enjoy the listeners, and I know. I wanted to ask Brendan and Barbara. Does the tune that the Whistling Ghost you had sound familiar to you?
+Well, we seem to enjoy the listeners, and I know. I wanted to ask Brendan and Barbara. Does the tune of the Whistling Ghost you had sound familiar to you?
 
 [02:02:31] Barbara McBeath:  
 No, I mean it sounds. It reminds me of an old Western song, and I would love if anybody out there knows what that tune is. I would love to know it.
