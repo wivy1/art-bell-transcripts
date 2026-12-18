@@ -557,7 +557,7 @@ Yeah, it's creepy.
 Yeah, you can walk for a period of about 20 feet or so, and there's a hole right there. You can actually walk around the hole, and that hole in the edge of the floor that leads down into the pit that directly relates to the year 2005 because that's going to be the crux point of when 2005 is when everything is going to build up between 2005 and 2006.
 
 [01:40:23] Art Bell:  
-All right, hold it, hold it right there. We've got a break here at the top of the hour, and we do have one more live hour to go. Sean David Morton is my guest. Going to talk more about the weather between now and 2012, 2005, huh?
+All right, hold it, hold it right there. We've got a break here at the top of the hour, and we do have one more live hour to go. Sean David Morton is my guest. We're going to talk more about the weather between now and 2012. 2005, huh?
 
 [01:40:43] Art Bell:  
 Once again, Sean David Morton. Sean, welcome back. Again, I want to cover if possible between now and 2005, or even 2012. Already, most people can see a profound difference in the weather, a big difference in the weather. Where is that headed?
@@ -572,7 +572,7 @@ And how quickly is it going to worsen?
 Well, the biggest thing that you saw this year that I thought was and remember we're talking about an entire cycle, but the biggest thing that we saw this year is that my prediction for the year was that I thought that the hurricane season would be particularly flat this year, but that we would see these land based storms that we would start moving into a period where you would see mega tornadoes, freak tornadoes, and I think all the way back in 1994, gosh, on the show that long ago, I was we were talking about what I was calling hypercanes and actually supercanes that these hurricanes would get bigger and bigger and bigger.
 
 [01:41:51] Art Bell:  
-And that's exactly I saw CNN story and they said that's exactly what's going to happen about the second or third revision already this year. They said look out, they're going to get really big, right?
+And that's exactly- I saw a CNN story, and they said that's exactly what's going to happen, about the second or third revision already this year. They said, "Look out, they're going to get really big," right?
 
 [01:42:00] Sean David Morton:  
 I think there's going to be less of them this year, though. I think it's just going to be a flattened out year for hurricanes. But once again, we're finding these storms that are literally monsters, kind of popping up out of nowhere that are monstrous, but are moving in through land. And one of my big predictions was that Tornado Alley this year would have these super tornadoes, these F3, 4, and 5 tornadoes that would whack these various areas. The same thing in regards to tornado activity in England, where they've never really had them before. So, I mean, if you're dealing with, well, not if we are dealing with the reduction of the Larsen Ice Shelf in the South Pole. Oh yeah, that is increasing the water levels on the planet. Remember, the planet's always going to be, it's always going to be two-thirds water, one-third land. So you have to, which is the same ratio of water to mass in the human body. It just means that certain land masses are going to begin to rise, and other land masses are going to begin to sink.
