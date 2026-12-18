@@ -86,7 +86,7 @@ Well, I love them. You know, and of course they're everywhere in the Philippines
 Sure. And the other thing I want to tell you about this this fellow, as well as Ward Dean, would make an excellent guest. But this fellow, Charles McGee, MD, authored a book, "Healing Energies of Heat and Light." Well, based on the evidence that he presents, it's a light technology that he brought over from a French medical doctor, Nozier, who actually invented this in the '60s when he discovered that it was all about frequency in the human body. That different types of tissue emanate a signature energy frequency.
 
 [00:24:39] Art Bell:  
-I can buy into all that. We don't have time for a lot of it here, but I'll tell you what. Email me. if you would please, Art Bell at `mindspring.com` or Art Bell at `aol.com`, and I will. I'll look into the whole thing, and we'll even look into the possibility of a guest appearance. Okay, so we'll do the best we can. I know I know that you're right about coconuts. Airyn has told me all kinds of things about the healing benefits of coconuts, so I I totally buy into it. Let's go to one of the wildcard lines, number four, actually, and say, " How do you're on the air?"
+I can buy into all that. We don't have time for a lot of it here, but I'll tell you what. Email me. if you would please, Art Bell at `mindspring.com` or Art Bell at `aol.com`, and I will. I'll look into the whole thing, and we'll even look into the possibility of a guest appearance. Okay, so we'll do the best we can. I know I know that you're right about coconuts. Airyn has told me all kinds of things about the healing benefits of coconuts, so I I totally buy into it. Let's go to one of the wildcard lines, number four, actually, and say, "Howdy, you're on the air."
 
 [00:25:20] Caller 3:  
 Hello, Art. Welcome back to the United States.
@@ -220,7 +220,7 @@ Oh yeah, it was a it was absolutely chaotic going over the hill, and it's going 
 Our weather is going nuts.
 
 [00:32:26] Caller 6 (Robert):  
-I'm sorry, my question, Art, is I'm a ham radio operator. I just a tech class, and I heard you say on the 25th that there was a no the no code had been taken out of the test. And I was just wondering what kind of upgrade or what that puts my tech class into. Do I upgrade or can I go into 10 meter phone now? Or I just
+I'm sorry, my question, Art, is I'm a ham radio operator. I just took tech class, and I heard you say on the 25th that there was a no the no code had been taken out of the test. And I was just wondering what kind of upgrade or what that puts my tech class into. Do I upgrade or can I go into 10 meter phone now? Or I just
 
 [00:32:46] Art Bell:  
 I can't answer that question. I have not looked into it sufficiently to be able to tell you. 10 meters isn't all that much open at the moment in this part of the sun cycle, but I'll look into it and I'll get that on the air for you.
