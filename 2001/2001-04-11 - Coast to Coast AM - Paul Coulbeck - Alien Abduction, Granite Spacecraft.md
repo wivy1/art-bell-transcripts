@@ -1385,7 +1385,7 @@ There's- those are four, five photographs.
 No, no, I don't have all those five photographs up because- oh, wait a minute, yes, I do too. Yes. I see. Now I see. All right, I see. These are separate photographs.
 
 [01:35:53] Paul Coulbeck:  
-Those are little separate photographs pasted to that piece of cardboard or whatever.
+Those are little separate photographs pasted to that piece of cardboard or whatever you've got.
 
 [01:35:57] Art Bell:  
 I've got you. Yep, yep, yep, yep.
@@ -1406,7 +1406,7 @@ Right.
 It's the big, yeah. It's just the box. And-
 
 [01:36:20] Art Bell:  
-So what we're seeing is we're seeing his craft disappear into the sky.
+And so what we're seeing is we're seeing his craft disappear into the sky.
 
 [01:36:23] Paul Coulbeck:  
 This ain't disappearing into the sky.
@@ -1418,10 +1418,10 @@ That's what that is.
 Yes.
 
 [01:36:26] Art Bell:  
-How disappointing for him that must have been. Even though he did get a couple of pictures, it would have been so much better with all the people there during the day. And-
+How disappointing for him that must have been. Even though he did get a couple of pictures, it would have been so much better with all the people there during the day.
 
 [01:36:33] Paul Coulbeck:  
-They would have been there just a couple of days later.
+And they would have been there just a couple of days later.
 
 [01:36:35] Art Bell:  
 Must have been very disappointing.
