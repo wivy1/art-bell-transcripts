@@ -100,13 +100,13 @@ Well, that's a that's a good question, and I don't think I can really answer tha
 
 So we know that the stuff is still hanging around there now, a month more than a month afterwards. As to whether or not it's going to be permanent, we really don't know. We won't know that for a while. Maybe you know next year, if we see these things are fading rapidly, we'll be able to say yeah they're going to go away.
 
-It's pretty clear they're not forming a new red spot. Some people thought, oh, this is how the Great Red Spot was formed, but that doesn't seem to be true. We're not seeing giant new vortices or hurricanes forming at these latitudes. We're really seeing a band of material. So it's just a question of how long it takes that band to fade. It might take a year. Might take two. Mhm.
+It's pretty clear they're not forming a new red spot. Some people thought, oh, this is how the Great Red Spot was formed, but that doesn't seem to be true. We're not seeing giant new vortices or hurricanes forming at these latitudes. We're really seeing a band of material. So it's just a question of how long it takes that band to fade. It might take a year. It might take two. Mhm.
 
 [00:11:39] Linda Moulton Howe (recording):  
 And somebody with like a normal telescope, let's say a four-inch Dynascope reflector or something like that, can they still see these impact places clearly?
 
 [00:11:51] Heidi Hammel (recording):  
-Someone with a small telescope who knows what to look for can probably still see them. It's a little bit harder than it was months ago, though, and here's why. A month ago, these features were very localized. They were spots, and it's easy to see a dark spot. But when you then take that spot and you spread it out, as is happening, its contrast drops quite a bit. And so, if you don't know where to look, it's not as easy to see the spots.
+Someone with a small telescope who knows what to look for can probably still see them. It's a little bit harder than it was a month ago, though, and here's why. A month ago, these features were very localized. They were spots, and it's easy to see a dark spot. But when you then take that spot and you spread it out, as it's happening, its contrast drops quite a bit. And so, if you don't know where to look, it's not as easy to see the spots.
 
 So it's, it's a question of how familiar a person is with Jupiter. If they know where Jupiter normally does not have dark band here, and they see the band, then they know that's from the impact site. But it doesn't have these very obvious big dark blotches like it did a month ago.
 
@@ -1081,7 +1081,7 @@ Well, I always thought what the, what the military would do is call me to active
 Right. Right.
 
 [01:21:08] Kevin Randle:  
-And then Don would be out there by himself with me, just saying, "Well, if I was you, I'd look at that sort of thing." But, but again, if they do that sort of thing, that it's a tacit admission that what we're doing is, is accurate and correct, and the best movies will leave us alone.
+And then Don would be out there by himself with me, just saying, "Well, if I was you, I'd look at that sort of thing." But, but again, if they do that sort of thing, that it's a tacit admission that what we're doing is, is accurate and correct, and their best move is to leave us alone.
 
 [01:21:21] Art Bell:  
 And that's exactly what they're doing. So time, time taking care of a lot for them.
