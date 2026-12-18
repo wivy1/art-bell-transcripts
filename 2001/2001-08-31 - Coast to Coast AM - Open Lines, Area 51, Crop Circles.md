@@ -460,7 +460,7 @@ I think it would. I mean, if it has a life, then it has to have a soul. There's 
 But you still might want one.
 
 [00:38:28] Caller 8:  
-No, not really. I drive with my husband. It get crowded in here. We had three people.
+No, not really. I drive with my husband. It'd get crowded in here if we had three people.
 
 [00:38:35] Art Bell:  
 Three's a crowd, right?
