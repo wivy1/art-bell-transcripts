@@ -4,7 +4,7 @@
 **Guest:** Richard Glen Boire  
 **Topics:** Cognitive Liberty, Drug Prohibition  
 
-[00:00:00] Unknown Speaker 1:  
+[00:00:00] Unknown Speaker 1 (recording):  
 This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:00:04] Art Bell:  
