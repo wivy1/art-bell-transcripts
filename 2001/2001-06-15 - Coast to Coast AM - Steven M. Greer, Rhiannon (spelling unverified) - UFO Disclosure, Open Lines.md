@@ -1034,7 +1034,7 @@ Yes. Hi, Art.
 Hi.
 
 [01:47:35] Caller 8:  
-I'm listening in Charleston, South Carolina. Well, good. Thirty a.m. And as usual, you're keeping me up much later than I ought to be.
+I'm listening in Charleston, South Carolina. Well, good. 4:30 a.m. And as usual, you're keeping me up much later than I ought to be.
 
 [01:47:44] Art Bell:  
 It is late in Charleston, yes.
