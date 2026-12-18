@@ -1072,7 +1072,7 @@ Well, it's not on a record that you could read. I suppose you could track him do
 No, please don't. Okay,
 
 [01:36:27] Zeph Daniel:  
-Because it you'd be it would blow your mind. Oh, and you can research me elsewhere for that. And I don't do a lot of. I hate dropping names anyway. I don't hate people. You know, I don't want.
+Because it you'd be it would blow your mind. Oh, and you can research me elsewhere for that. And I don't do a lot of names. I hate dropping names anyway. I don't hate people. You know, I don't want.
 
 [01:36:40] Art Bell:  
 Thank you. Don't drop names.
