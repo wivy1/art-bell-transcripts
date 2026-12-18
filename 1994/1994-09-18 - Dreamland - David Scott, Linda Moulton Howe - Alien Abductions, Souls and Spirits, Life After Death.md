@@ -476,7 +476,13 @@ You have to recognize that when one gets started searching for something, you ru
 That's the answer, yeah. Yeah. Okay. Okay.
 
 [00:45:32] Unknown Speaker 2:  
-No. Fine. Okay. Then who is God? All right. If you want to go that route, that's wonderful. The unfortunate thing about that type of thing is, there's a long history in our past where misinformation has become born, and that's what I become concerned about.
+No.
+
+[00:45:32] Art Bell:  
+Fine.
+
+[00:45:33] David Scott:  
+Okay. Then who is God? All right. If you want to go that route, that's wonderful. The unfortunate thing about that type of thing is, there's a long history in our past where misinformation has become born, and that's what I become concerned about.
 
 [00:45:59] Art Bell:  
 All right. Well, I'm a big boy. I can face up to facts the way they- they really are, and you- you tell me. I mean, you don't believe in the Big Bang. You, in- in essence, tell me that everything always has and always will be here, and the only constant is change. That's a very difficult concept for most people, me included. Always has been, and always will be.
