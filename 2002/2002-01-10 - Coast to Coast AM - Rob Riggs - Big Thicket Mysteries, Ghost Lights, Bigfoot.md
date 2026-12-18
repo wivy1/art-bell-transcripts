@@ -1106,7 +1106,7 @@ Yeah.
 One close up, one far away, and you can see it's the same thing, the same shape, and you can see that it has moved. Now, another interesting thing. Have you heard about these orbs?
 
 [01:13:09] Art Bell:  
-Oh, I've heard so much about these orbs that we've had to take an entire portion of our website and devoted to nothing but orb photographs. Yes.
+Oh, I've heard so much about these orbs that we've had to take an entire portion of our website and devote it to nothing but orb photographs. Yes.
 
 [01:13:19] Rob Riggs:  
 The orbs show up on Bragg Road, and they show up in areas where there are Bigfoot sightings.
@@ -1855,7 +1855,7 @@ And five of them were darker color, and one was a lighter color, and it really s
 All right, six at once, Rob. What's the likelihood that would be a family? I hear that these creatures, you know, a lot of people, a lot of the Bigfoot people I've interviewed have said that they're family oriented, really family oriented.
 
 [01:52:03] Rob Riggs:  
-I talked. I was on doing a radio show down in Beaumont, Texas, and lady called from Port Arthur, which is near there, and said when she was a child, I used to go out swimming in the bayou near Port Arthur, and they went out to go swimming one day and they saw a an adult and a child, you know, a smaller Bigfoot.
+I talked. I was on doing a radio show down in Beaumont, Texas, and a lady called from Port Arthur, which is near there, and said when she was a child, I used to go out swimming in the bayou near Port Arthur, and they went out to go swimming one day and they saw a an adult and a child, you know, a smaller Bigfoot.
 
 [01:52:29] Art Bell:  
 Right.
