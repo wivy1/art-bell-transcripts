@@ -1765,7 +1765,7 @@ Should pay more attention to that kind of
 [01:48:55] Art Bell:  
 Stuff. Yeah, you really should. First on
 
-[01:48:57] John A. Nolan:  
+[01:48:57] Art Bell:  
 The production side, not on the other side.
 
 [01:49:00] Art Bell:  
