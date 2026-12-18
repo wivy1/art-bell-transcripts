@@ -1098,7 +1098,7 @@ You know,
 [01:03:59] Art Bell:  
 Professor. Hold on. We'll be right back. David Darling, an astronomer, a British astronomer at that, is with us. I'm Art Bell, and of course, in the middle of the night, which is where we do biz. This is Coast to Coast AM. Don't touch that dial.
 
-[01:05:43] Ross Mitchell:  
+[01:05:43] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:24] Art Bell:  
