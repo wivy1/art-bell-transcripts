@@ -1644,8 +1644,11 @@ Oh, I don't know about that, but I do have a crystal ball.
 [02:02:38] Caller 26:  
 I
 
+[02:02:39] Caller 26:  
+Know,
+
 [02:02:39] Unknown Speaker 8:  
-Know, and the
+and the
 
 [02:02:39] Art Bell:  
 Reason you have me. A real, a real crystal ball.
