@@ -2349,7 +2349,7 @@ Take care, West of the Rockies. You're on the air with Dr. Paul Shuch. Hi.
 [02:49:56] Caller 16 (H.B.):  
 Yeah.
 
-[02:49:57] Ross Mitchell:  
+[02:49:57] Ross Mitchell (recording):  
 First time callers, area 702-727-1222.
 
 [02:50:03] Caller 16 (H.B.):  
