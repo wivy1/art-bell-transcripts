@@ -911,7 +911,7 @@ A brand new house. Hold that thought during the break. We're at the top of the h
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:20:53] Art Bell:  
-Yes, certainly yes. We're talking about energy and how to save money on your bill right now. Donald Wulfinghoff is my guest. He's written the Bible on this, and if you doubt that, go take a look at my webcam picture. I'm holding a picture of his book. It's like a $200 book. Anyway, that's what I heard. We'll ask maybe if it is. The network says $200 book, and I believe it. It's gigantic, and it's used on every continent around the world with regard to energy. So if you want the Bible, here it is. You know, on this subject, and believe me, a lot of people are going to begin to get religion on this subject very shortly. I'm Art Bell. Don't move. Once again, back to the man who wrote the Bible on energy, Don Wulfinghoff. Don, welcome back.
+Yes, certainly yes. We're talking about energy and how to save money on your bill right now. Donald Wulfinghoff is my guest. He's written the Bible on this, and if you doubt that, go take a look at my webcam picture. I'm holding a picture of his book. It's like a $200 book. Anyway, that's what I heard. We'll ask. Maybe it isn't. The network says it's a $200 book, and I believe it. It's gigantic, and it's used on every continent around the world with regard to energy. So if you want the Bible, here it is. You know, on this subject, and believe me, a lot of people are going to begin to get religion on this subject very shortly. I'm Art Bell. Don't move. Once again, back to the man who wrote the Bible on energy, Don Wulfinghoff. Don, welcome back.
 
 [01:21:54] Donald Wulfinghoff:  
 Thank you.
@@ -1604,7 +1604,7 @@ How would you use it? Would you put it like on the roof or on the ceiling of the
 Well, I wouldn't use it. I wouldn't use it in a house because it's a plastic material and it deteriorates over time. One of the philosophies that I have about building, whether it's residential or commercial buildings, is that whatever you put in that building should either last as long as the building is going to last, or be very easily replaceable. Well, insulation ought to last as long as the building, and that is relatively short-lived stuff.
 
 [02:09:19] Caller 10:  
-I've flame tested it, and it doesn't burn or anything. And it seems like if it didn't have any UV hitting it, it would last a long, long time. But I do agree with you that urethane. I worked with urethane foams in yacht construction and mold building, and it's terribly dangerous stuff. But I didn't realize Reflectix was a not a good.
+I've flame tested it, and it doesn't burn or anything. And it seems like if it didn't have any UV hitting it, it would last a long, long time. But I do agree with you that urethane. I worked with urethane foams in yacht construction and mold building, and it's terribly dangerous stuff. But I didn't realize Reflectix was a not a good thing.
 
 [02:09:36] Donald Wulfinghoff:  
 I cannot speak to that trade name, but there are many people who manufacture that kind of product. You're a yacht builder.
