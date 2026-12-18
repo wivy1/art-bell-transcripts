@@ -373,7 +373,10 @@ I'm really looking forward to that.
 Right.
 
 [00:24:45] Art Bell:  
-All right, Rene Barnett. Thank you so very, very much. Unless Whitley, do you have any questions or anything I didn't cover that you would like to cover? No, I think that
+All right, Rene Barnett. Thank you so very, very much. Unless Whitley, do you have any questions or anything I didn't cover that you would like to cover?
+
+[00:24:54] Whitley Strieber:  
+No, I think that
 
 [00:24:55] Whitley Strieber:  
 It was it was fine. We could go on at this point. I don't have any questions for Rene.
