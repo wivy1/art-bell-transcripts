@@ -59,7 +59,7 @@ I don't know what's going on, but let's play a cut from Reno, Nevada, this after
 [00:10:36] Reno witness (recording):  
 Pulling up to my daughter's school in Reno, Nevada, to pick her up. At - my friend and myself were sitting in a van. We were facing west. The Sierra Nevada mountain range is less than a quarter mile directly ahead of us. A little bit to the south of our view, we saw two very, very small, darkly shaped objects, and they were only about maybe 100 yards, 150 yards ahead of us, just over the top of my daughter's school. They were flying from south to north. Their distance apart from one another was about 15 feet. And the reason that we know this was because just as they passed in front of our vision, and got, oh, I, at about two o'clock, a Cessna aircraft was heading from west to east, and they flew right in front of it. And that gave us a beautiful judge of the distance that they were from us, their size, and their - so both of their sizes. For instance, if you take from the cockpit to the end of the wing of the aircraft, they were a little smaller than that. There were no wings on these two. They were making no sound, and we watched them for approximately 30 seconds. Let's see. Any -
 
-[00:12:13] Peter Davenport:  
+[00:12:13] Peter Davenport (recording):  
 Did they, from your vantage point -
 
 [00:12:14] Reno witness (recording):  
