@@ -2154,10 +2154,10 @@ So we stay together no matter what. Well, that's a - that's moving back toward t
 Good morning, Art. Happy New Year to you and yours.
 
 [01:39:02] Art Bell:  
-Yes, sir. Thank you.
+Yes, sir.
 
 [01:39:03] Caller 42 (Jason):  
-This is Jason listening on in Portland on 1190 KEX.
+Thank you. This is Jason listening on in Portland on 1190 KEX.
 
 [01:39:07] Art Bell:  
 Of course.
