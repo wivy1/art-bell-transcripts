@@ -647,7 +647,7 @@ Please, please air it.
 It was so funny that what I did was I put it up on the website about a year and a half ago, raw, and I put all kinds of warnings on there, really, really, really bad language and all the rest of it. But we did put the unedited version on my website. It's the wildest thing we ever did in that category.
 
 [00:37:59] Leland Gregory:  
-It's very funny. My partners and I just, you know, we had the option of course including it as is and several of the other cuts as is with all the language and, you know, expletives and things like that. For some reason we just decided you know let's go ahead and censor them out, make it more broad-based, and so more people would, you know, be able to buy it. Because you wouldn't buy it for your, you know, a younger person.
+It's very funny. My partners and I just, you know, we had the option of, of course, including it as is and several of the other cuts as is with all the language and, you know, expletives and things like that. For some reason we just decided you know let's go ahead and censor them out, make it more broad-based, and so more people would, you know, be able to buy it. Because you wouldn't buy it for your, you know, a younger person.
 
 [00:38:23] Art Bell:  
 That's right.
@@ -863,7 +863,7 @@ It takes about a year for it to get on the shelves.
 That's right.
 
 [00:52:26] Leland Gregory:  
-And then about six months or so to write it. So it's been about two and a half years, and it took that long to collect this many audio cuts because they're very, very, very hard to get.
+And then about six months or so to write it. So it's been about two, two and a half years, and it took that long to collect this many audio cuts because they're very, very, very hard to get.
 
 [00:52:39] Art Bell:  
 All right, shall we proceed by the number?
@@ -1616,7 +1616,7 @@ I've got stuff. Where do I send it?
 Yeah, exactly. I mean, what a great attitude is that? It's like, yeah, I think everyone understands that. I'm certainly not out to insult the intelligence of the 911 operators. That's a group of people that I respect very highly.
 
 [01:40:21] Art Bell:  
-I wonder how many people, Leland, are out there this morning who listen to my program, and we have a big listenership who are hearing themselves? You ever wonder about that?
+I wonder how many people, Leland, are out there this morning who listen to my program, and we have a big, big listenership who are hearing themselves? You ever wonder about that?
 
 [01:40:32] Leland Gregory:  
 Well, see, there's the educational component that we were talking about. It sounds like it's beneficial, but we don't know why. Hopefully they will hear themselves and go, you know, maybe next time I cut my foot on a beer bottle, I won't call 911, or you know, things like that. I mean, because everyone makes mistakes. I mean, we're all fallible.
@@ -2399,7 +2399,7 @@ Oh, I'm sure.
 Not very unusual.
 
 [02:21:01] Leland Gregory:  
-Well, I think the last one that we can work on this one would be track 41, "Calling from the Coaster," and that's another example of, as we spoke about earlier, people having 911 on a one-button speed dial, and it accidentally being pushed.
+Well, I think the last one that we can work on, on this one would be track 41, "Calling from the Coaster," and that's another example of, as we spoke about earlier, people having 911 on a one-button speed dial, and it accidentally being pushed.
 
 [02:21:17] Art Bell:  
 All right, here you go.
