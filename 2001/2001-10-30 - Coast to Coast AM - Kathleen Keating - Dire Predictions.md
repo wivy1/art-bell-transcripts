@@ -2291,7 +2291,7 @@ Hi there. My name is Damon.
 Yes, sir.
 
 [02:02:56] Caller 25 (Damon):  
-Calling from Hornby Island, out in the west coast here, Canada.
+Calling from Hornby Island, out on the west coast here, Canada.
 
 [02:02:59] Art Bell:  
 Yes, indeed.
@@ -2795,7 +2795,7 @@ I'd like to
 Turn your radio off, please.
 
 [02:25:43] Caller 36:  
-Yes. I'd like to play a little game of ifs here. If the Lord Jesus Christ and the apostles that were raising the dead and what have you had this Bible code information, number one, did they say it was going to be hidden from the wise and prudent, delivered to little children? And number two is, would these disciples and apostles that were raising the dead would they be selling the information in books? And I'll turn off to get the answer. Thank you very much. All right.
+Yes. I'd like to play a little game of ifs here. If the Lord Jesus Christ and the apostles that were raising the dead and what have you had this Bible code information, number one, did they say it was going to be hidden from the wise and prudent, but delivered to little children? And number two is, would these disciples and apostles that were raising the dead would they be selling the information in books? And I'll turn off to get the answer. Thank you very much. All right.
 
 [02:26:14] Art Bell:  
 Kathleen.
