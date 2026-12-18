@@ -740,7 +740,7 @@ With remote viewing and with the near-death experience.
 I sure have.
 
 [01:13:52] Brian L. Weiss:  
-That consciousness goes on, learning never stops, and since we have more than one chance to get it right, we seem to come back here into an infant's body. I want to answer one more question. I know you're going to ask it, but certainly there are many people out there. It's the other question, the intellectual question that that stops people sometimes from studying this further, because they can't, they always ask me, and I ask myself this question when it first started happening to me: How do the numbers fit? Perhaps they're in more physical bodies now than ever before. Where are the souls coming from, if reincarnation is real?
+That consciousness goes on, learning never stops, and since we have more than one chance to get it right, we seem to come back here into an infant's body. I want to answer one more question. I know you're going to ask it, but certainly there are many people out there. It's the other question, the intellectual question that that stops people sometimes from studying this further, because they can't, they always ask me, and I ask myself this question when it first started happening to me: How do the numbers fit? Perhaps there are more physical bodies now than ever before. Where are the souls coming from, if reincarnation is real?
 
 [01:14:29] Art Bell:  
 Yes, excellent question. Yes, I would have asked it.
@@ -779,7 +779,7 @@ Well, here's another one for you that fits in with what you said last night. I h
 Yes.
 
 [01:17:13] Art Bell:  
-So literally, there would be a new bubble, a new universe created, that could also account for.
+So literally, there would be a new bubble, a new universe created, that could also account for a lot of reality.
 
 [01:17:20] Brian L. Weiss:  
 Exactly, it gets very, very interesting that way. I think this world, this physical dimension, here we have time, here we have past lives, but when you get outside of here, maybe everything is even simultaneous, and only longitudinal here. And I think the same thing with the future, because sometimes, again, rarely, but sometimes a patient will flip into a future life, something that seems not to have happened yet, and that may not be the actual future. It could be a distortion. It could be probable futures and possible futures.
@@ -1246,7 +1246,7 @@ It was enough for me. I stood up and I took the microphone off because we had an
 Yes.
 
 [01:52:59] Brian L. Weiss:  
-The show stopped. There was a live studio audience. A lot of people. A lot of money goes into this, but we had a very clear agreement: no skeptics. and producer comes running and says, "What are you doing?" And I said, "I'm leaving." He said, "You can't leave." I said, "Why not? I don't work for you. You broke this agreement that we had, and we were very clear about that." He said, "Well, I'll take the skeptic off, and we'll just retape from there." I said, "No, I'm leaving anyway. I can't trust you now."
+The show stopped. There was a live studio audience. A lot of people. A lot of money goes into this, but we had a very clear agreement: no skeptics. and the producer comes running out and says, "What are you doing?" And I said, "I'm leaving." He said, "You can't leave." I said, "Why not? I don't work for you. You broke this agreement that we had, and we were very clear about that." He said, "Well, I'll take the skeptic off, and we'll just retape from there." I said, "No, I'm leaving anyway. I can't trust you now."
 
 [01:53:28] Art Bell:  
 Good for you. Good for you. I have on my wall a Snuffed Candle Award. I was given that award by the CSICOP people one year, and I wanted it so badly. I've you know, it's in a beautiful wood frame. They sent it to me, and it's up on the wall, and I put it up there proudly. I consider that a badge, you know, of something or another. I'm proud that I got it.
@@ -1899,7 +1899,7 @@ And maybe God doesn't have a mind that we can conceptualize or understand. Maybe
 It just seems that this process of a progression would be so much easier with memories and lessons learned in place. I mean, look how much wiser we are at 50 or 60 or 70 years of age than we were at 19.
 
 [02:46:29] Brian L. Weiss:  
-Yes, you're absolutely right, and it leads even then to the next question: Why did God make us at all? What does God need us here for? And that kind of thing. It's again in giving motives. He's
+Yes, you're absolutely right, and it leads even then to the next question: Why did God make us at all? What does God need us here for? And that kind of thing. It's again in giving motives or reasons. He's
 
 [02:46:41] Art Bell:  
 Obviously got a sense of humor.
