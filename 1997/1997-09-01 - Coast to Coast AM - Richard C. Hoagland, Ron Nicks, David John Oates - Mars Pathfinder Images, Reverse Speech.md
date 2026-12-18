@@ -2148,7 +2148,13 @@ So the X-ray guys are looking at data. They're looking at curves and graphs and 
 Yes.
 
 [03:03:27] Richard C. Hoagland:  
-They're not necessarily seeing the imagery that Ron and I are looking at. I understand all that, but what? All right. They think they're looking at a rock.
+They're not necessarily seeing the imagery that Ron and I are looking at.
+
+[03:03:31] Art Bell:  
+I understand all that, but what?
+
+[03:03:32] Richard C. Hoagland:  
+All right. They think they're looking at a rock.
 
 [03:03:34] Art Bell:  
 Yes.
