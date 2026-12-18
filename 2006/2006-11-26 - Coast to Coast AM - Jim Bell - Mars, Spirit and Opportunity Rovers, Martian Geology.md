@@ -576,7 +576,7 @@ Where the rovers are, when it's summertime, and Mars has seasons like the Earth,
 Yeah. Wow, that's actually a temperature we could survive in.
 
 [01:03:30] Jim Bell:  
-Yeah, I mean it's cold, but survivable. Certainly comparable to a balmy day in the Antarctic or Greenland, for example. The issue, the big issue with people being on Mars is the atmosphere. It's extremely thin. There isn't.
+Yeah, I mean it's cold, but survivable. Certainly comparable to a balmy day in the Antarctic or Greenland, for example. The issue, the big issue with people being on Mars is the atmosphere. It's extremely thin. There isn't any atmosphere.
 
 [01:03:43] Art Bell:  
 Now that was my next question. What is the atmosphere?
