@@ -757,7 +757,7 @@ All I seen was just two dog feet, like you know. I didn't see the rest of the bo
 But they were like dog feet.
 
 [01:04:49] Caller 15 (Wayne):  
-Yeah, and my toy was gone. It went out the window quick. Then what really got me, and when I was about fourteen, and my mom, my dad was separated, and all of a sudden about two o'clock in the morning, there's like a big explosion in my head, you know. And I got up, ran out in the kitchen, and my mom, she goes, she asked me, "What's wrong? What's wrong?" I said, "Something's wrong with Dad," you know, because he worked, you know, distance away, and I said, "She said, ' Nah, it can't be.'" I said, "Mom, there's something's going on because I have a feeling something's wrong." You know, and then by an hour later, she got a phone call. He got hit by a truck and trailer.
+Yeah, and my toy was gone. It went out the window quick. Then what really got me, and when I was about fourteen, and my mom, my dad was separated, and all of a sudden about two o'clock in the morning, there's like a big explosion in my head, you know. And I got up, ran out in the kitchen, and my mom, she goes, she asked me, "What's wrong? What's wrong?" I said, "Something's wrong with Dad," you know, because he worked, you know, distance away, and I said, "She said, ' Nah, it can't be.'" I said, "Mom, there's something that's going on because I have a feeling something's wrong." You know, and then by an hour later, she got a phone call. He got hit by a truck and trailer.
 
 [01:05:30] Art Bell:  
 I'm so sorry that there are so many, many stories like that. For some reason, people they seem to know when something awful has happened to a relative. Now, I have no idea how that happens or why that happens, but it does. That communication takes place. A relative somewhere has died, and as that man said, it's like an explosion in your head. You just suddenly know, and you've got to ask yourself what mechanism transmits that message. It's really as mysterious as other things that we cannot explain. Wildcard line, you're on the air.
@@ -1198,7 +1198,7 @@ Hi, Art. This is Carl from Milwaukee.
 How you doing?
 
 [01:47:46] Caller 25 (Carl):  
-Good. This involves my wife and her family. I had met her in high school, and for a while I went on a road, and when I came back, I met up with her again, and her father passed away, and like most of her family members, I guess he had had his body donated to medical science. And two years after we got married and moved into this house here, I have a dream, and in the dream, we're in the cemetery, and I don't know how I knew it was her dad because I really don't have a lot of recollection about what he looked like or sounded like, but I knew it was him, and I asked, "What are you doing here?" And he says, "I'm looking for my body." That's when I woke up, and when I woke up, I was even more scared because I couldn't move, and I call up my barely was able to call up my wife Stan twice. And the next morning I was kind of miffed at her because you know she didn't answer me, and I asked her, "Did you hear me call you?" And she said, "Yes, I did." I said, "Why didn't you reply?" She says, "Because you sounded like my father."
+Good. This involves my wife and her family. I had met her in high school, and for a while I went on a road, and when I came back, I met up with her again, and her father passed away, and like most of her family members, I guess he had had his body donated to medical science. And two years after we got married and moved into this house here, I have a dream, and in the dream, we're in the cemetery, and I don't know how I knew it was her dad because I really don't have a lot of recollection about what he looked like or sounded like, but I knew it was him, and I asked, "What are you doing here?" And he says, "I'm looking for my body." That's when I woke up, and when I woke up, I was even more scared because I couldn't move, and I call up my barely was able to call up my wife's name twice. And the next morning I was kind of miffed at her because you know she didn't answer me, and I asked her, "Did you hear me call you?" And she said, "Yes, I did." I said, "Why didn't you reply?" She says, "Because you sounded like my father."
 
 [01:49:02] Art Bell:  
 That's pretty strange. All right,
@@ -1507,7 +1507,7 @@ I'll tell you what. I'll tell you what. We're coming up on a break. Hold it righ
 I sure can.
 
 [02:16:14] Art Bell:  
-Okay. Good. Stay right there. We'll be right back. Do you feel that hand? Ghost to ghost. A.M. On this All Hallows' Eve. I'm Art Bell, and we'll be right back. Well, all right. As promised, back to the first-time caller line catches up and go right ahead.
+Okay. Good. Stay right there. We'll be right back. Do you feel that hand? Ghost to ghost. A.M. On this All Hallows' Eve. I'm Art Bell, and we'll be right back. Well, all right. As promised, back to the first-time caller line. Catch us up and go right ahead.
 
 [02:16:32] Caller 34:  
 That me?
@@ -1594,7 +1594,7 @@ Okay. Well, anyway, to finish up the story, as my dad went downstairs and becaus
 Right.
 
 [02:21:14] Caller 32:  
-And the pots and pans were laying all over the floor, and my dad had seen some, you know, something, you know, go down the stairway, and then the pots and pans were all over the floor, and then later my dad told me that told us, you know, he saw Uncle and then my dad just passed away here a few years ago, and in my dream, and this is real weird, my dream, and I got two other brothers. We all had the same dream, and that night, then my dad passed away, and we dreamed that dad was up in heaven, and there was a big crowd below him, you know, thousands and thousands of people, and my uncle was up there to greet him, and my dad just looked so great, and he just had the biggest smile on his face, and he just twitched his eyes and nodded his head like.
+And the pots and pans were laying all over the floor, and my dad had seen some, you know, something, you know, go down the stairway, and then the pots and pans were laying all over the floor, and then later my dad told me that told us, you know, he saw Uncle and then my dad just passed away here a few years ago, and in my dream, and this is real weird, my dream, and I got two other brothers. We all had the same dream, and that night, then my dad passed away, and we dreamed that dad was up in heaven, and there was a big crowd below him, you know, thousands and thousands of people, and my uncle was up there to greet him, and my dad just looked so great, and he just had the biggest smile on his face, and he just twitched his eyes and nodded his head like.
 
 [02:22:20] Art Bell:  
 Okay, well, listen, we've got to hold it right there. I appreciate the recall, and I do recall that story, and so I guess the dream was sort of the end of that. Wild Card Line, you're on the air.
