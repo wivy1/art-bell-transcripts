@@ -1593,7 +1593,7 @@ Yeah, you know, we talked. We've talked about that too. And the point I make is 
 That's right.
 
 [02:39:28] Peter Davenport:  
-And these people work for us. The instant that relationship changes or begins to appear to have changed, is time for us to get up off our overstuffed chairs and start reminding these people very politely that they still work for us, and whether the outcome of this is good, bad, or indifferent, it belongs to us.
+And these people work for us. The instant that relationship changes or begins to appear to have changed, it's time for us to get up off our overstuffed chairs and start reminding these people very politely that they still work for us, and whether the outcome of this is good, bad, or indifferent, it belongs to us.
 
 [02:39:52] Art Bell:  
 Okay. There is one other possibility, and that is that they know they're here. It has to be well documented. If it's not ours, then they know they're here. They've certainly seen it on radar. They have better radar than the FAA does.
