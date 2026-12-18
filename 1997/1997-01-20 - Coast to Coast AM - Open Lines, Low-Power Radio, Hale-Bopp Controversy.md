@@ -55,7 +55,7 @@ Yeah, well, maybe not release it, but as far as I can see.
 No, he's not going to send it to anybody.
 
 [00:22:11] Caller 1 (Jim):  
-Yeah, well, maybe not even send it to anybody, but you know, somebody that you know that you could trust to come over to his house and look at it just-
+Yeah, well, maybe not even send it to anybody, but you know, somebody that you know that you could trust, could come over to his house and look at it just-
 
 [00:22:20] Art Bell:  
 No, no, no, no, no! You're not hearing me. He's not going to allow that.
@@ -1462,7 +1462,7 @@ But yeah, but I had to send you the picture to, yeah, mainly to give you a giggl
 No, I don't have it yet, but I will giggle and I may post it when I get it.
 
 [01:35:06] Caller 19 (Dana):  
-I'm not worried about posting. I sent it mainly just to give you a laugh because it was just the fact she learned it on her own at the age of four months. She still does it.
+I'm not worried about posting it. I sent it mainly just to give you a laugh because it was just the fact she learned it on her own at the age of four months. She still does it.
 
 [01:35:14] Art Bell:  
 All right, I'll look for it.
@@ -1914,7 +1914,7 @@ And you could see, I figured it was Hale-Bopp right away. You could see it was a
 Well, that could be Hale-Bopp.
 
 [01:50:34] Caller 26 (Jeff):  
-Well, just to the right of that, there was another bright spot, and I'm not sure if that was a planet. I'm like you. I just got a telescope, and I haven't got a chance to use it. It's raining right now, so.
+Well, just to the right of that, there was another bright spot, and I'm not sure if that was a planet. I'm like you. I just got a telescope, and I haven't got a chance to use it yet. It's raining right now, so.
 
 [01:50:43] Art Bell:  
 That's my problem.
@@ -3707,7 +3707,7 @@ Well, they do that on a fairly regular basis without intelligence. All right, th
 
 At least seven people, I knew it, are dead, and ten seriously injured following two powerful earthquakes in China. The quakes were only about a minute apart. They rocked China's northwestern province, causing houses to collapse and apartment buildings to crack. In one town, the tremblers knocked down the surrounding wall of a police detention center, but inmates remained locked in their cells. So there you've got it. It was in the six point something range, and that size of an earthquake in China, even in relatively uninhabited areas, can be very deadly. Ah, dear Art, you've been talking about your love of clocks.
 
-Here is I don't know if I love them. Here's a joke for you. A man passed away and was at the gate of St. Peter's, St. Peter, and there he was saying, "Let me give you a tour." So the man walked with him into an auditorium where the walls were literally lined with clocks. The man said, "What's with all the clocks on the wall?" St. Peter said, "Each person has a certain amount of time on Earth, and the clocks record that time." The man looked and said, "Why do all the clocks show different times?" St. Peter said, "Again, each person is allowed a certain amount of time on Earth, and each time they lie, their clock runs faster and their time is shortened." man looked at the ceiling, and saw a big clock with its hands literally twirling around and around, and asked, "What about that clock up there?" And Saint Peter said, "Oh, that's O.J. Simpson's. We use it as a ceiling fan." East of the Rockies, you're on the air.
+Here is I don't know if I love them. Here's a joke for you. A man passed away and was at the gate of St. Peter's, St. Peter, and there he was saying, "Let me give you a tour." So the man walked with him into an auditorium where the walls were literally lined with clocks. The man said, "What's with all the clocks on the wall?" St. Peter said, "Each person has a certain amount of time on Earth, and the clocks record that time." The man looked and said, "Why do all the clocks show different times?" St. Peter said, "Again, each person is allowed a certain amount of time on Earth, and each time they lie, their clock runs faster and their time is shortened." The man looked at the ceiling, and saw a big clock with its hands literally twirling around and around, and asked, "What about that clock up there?" And Saint Peter said, "Oh, that's O.J. Simpson's. We use it as a ceiling fan." East of the Rockies, you're on the air.
 
 [02:58:49] Caller 51 (Carl):  
 Hold on, let me hear the punchline. No, I'm kidding. All right, I got a couple things for you.
@@ -3827,7 +3827,7 @@ Well, you know, maybe he's going to do it. I don't know.
 But tell him if he wants to tell the difference. Well, first let me tell you this. I have a way that we can make him talk.
 
 [03:01:00] Art Bell:  
-Well, before you give that, again I want to say whatever short-term gain there might have been with regard to book sales or whatever. I mean, a lot of guys I have sell books, even most of them, as a matter of fact. Certainly is going to be offset by a long-term loss that is far greater as a result of this.
+Well, before you give that, again I want to say whatever short-term gain there might have been with regard to book sales or whatever. I mean, a lot of guests I have sell books, even most of them, as a matter of fact. Certainly is going to be offset by a long-term loss that is far greater as a result of this.
 
 [03:01:19] Caller 51 (Carl):  
 That's correct.
