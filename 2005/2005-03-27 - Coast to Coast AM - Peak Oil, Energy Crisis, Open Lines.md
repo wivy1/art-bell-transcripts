@@ -2111,7 +2111,7 @@ You know, one one thing that I think sometimes gets missed. You know, we could l
 Okay, I see where you're coming from, but still, you've got to propel car A, B, C, and D, millions of them, from here to there, and that's going to cost a lot of energy, right?
 
 [02:16:05] Caller 24 (Joe):  
-Yes, it would. But we have a lot of coal in this country. We have, you know, there's still a lot of oil, but we could generate electricity using it more efficiently. Use, you know, pollution controls. You know, millions of dollars worth pollution controls to really get it clean electricity and just be more efficient.
+Yes, it would. But we have a lot of coal in this country. We have, you know, there's still a lot of oil, but we could generate electricity using it more efficiently. Use, you know, pollution controls. You know, millions of dollars worth of pollution controls to really get it clean electricity and just be more efficient.
 
 [02:16:28] Art Bell:  
 And according to this trucker that called a little while ago. Every emission control they put on a car reduces the mileage that it gets, or truck.
@@ -2233,7 +2233,7 @@ Yeah, that would be the name in use. All right. Thank you very much for the call
 All right. You have a good night, Art.
 
 [02:22:57] Art Bell:  
-Right. Right. You too. And I hope this is sort of sinking in. It certainly is to me. In other words, what would occur? Is there really any question about what would occur if the pinch turned into a grab? If the oils began to dry up from an economic point of view, what at five, six, seven, eight, nine, ten dollars a gallon? Wherever it's ultimately headed, each one of those dollars would bring with it millions of Americans who would be homeless, or would not be able to feed their families, or would not be able to make their mortgage payments, or whatever. East of the Rockies, you're on the air. Hello.
+Right. Right. You too. And I hope this is sort of sinking in. It certainly is to me. In other words, what would occur? Is there really any question about what would occur if the pinch turned into a grab? If the oil began to dry up from an economic point of view, what at five, six, seven, eight, nine, ten dollars a gallon? Wherever it's ultimately headed, each one of those dollars would bring with it millions of Americans who would be homeless, or would not be able to feed their families, or would not be able to make their mortgage payments, or whatever. East of the Rockies, you're on the air. Hello.
 
 [02:23:39] Caller 26 (Ron):  
 East of the Rockies. Hi, Art.
@@ -2582,7 +2582,7 @@ I hope not. I, you know, I really hope not. But I think attitudes have to change
 Well, you're going to have to tell me more. I mean, describe a changed attitude to me. What is a person with a changed attitude?
 
 [02:42:11] Caller 31:  
-Well, the technology. I mean, we got to look at this now. I mean, the changes have to have, you know, they have to start going in that direction. At different technologies for, you know, for our power, and you know, start steering away from using petroleum.
+Well, the technology. I mean, we got to look at this now. I mean, the changes have to happen, you know, they have to start going in that direction. At different technologies for, you know, for our power, and you know, start steering away from using petroleum.
 
 [02:42:26] Art Bell:  
 Seems like it ought to be underway right now, doesn't it?
