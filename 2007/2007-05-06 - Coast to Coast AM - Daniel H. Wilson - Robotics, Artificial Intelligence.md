@@ -352,7 +352,7 @@ I wanted to let you know that there is going to be a report about the bees on, I
 Yes, I had heard that. We discussed it last night. Somebody said CBS was going to do a story on it. Is that coming up tomorrow night?
 
 [00:38:27] Caller 9:  
-Yes, tomorrow night. Yeah. And I must miss that portion of your program. However, I've been listening since I was like 11 years old, and I'm almost 21 now. So you definitely have done the right thing all this time.
+Yes, tomorrow night. Yeah. And I must have missed that portion of your program. However, I've been listening since I was like 11 years old, and I'm almost 21 now. So you definitely have done the right thing all this time.
 
 [00:38:42] Art Bell:  
 Well, I appreciate that.
@@ -393,7 +393,7 @@ Yes, I thought the whole thing was really, really excellent. Is that in our futu
 Yeah, I think a lot of that stuff is in our future. Although they, of course, in the movie they play around with some different possibilities. You know, they have Gigolo Joe, which is a robot that satisfies you know carnal love, and then there's of course the little boy David, who satisfies more of you know a higher level sense of love. And there's a lot of indications that people do interact with humanoid robots the same way they interact with people because they just the way that the robot looks it provokes and invokes all of that natural built in all those natural built in mechanisms for human interaction. And there's no way to turn it off.
 
 [00:42:41] Art Bell:  
-Yeah, yeah. Actually, in the movie there was no way to turn it off. They had I think five key words or phrases that would then initiate the bonding between the boy and mom, and I was so good. Anyway, where in the world are we, in your estimation, with artificial intelligence? How are we going to even know when we get there?
+Yeah, yeah. Actually, in the movie there was no way to turn it off. They had I think five key words or phrases that would then initiate the bonding between the boy and mom, and it was so good. Anyway, where in the world are we, in your estimation, with artificial intelligence? How are we going to even know when we get there?
 
 [00:43:05] Daniel H. Wilson:  
 Well, artificial intelligence is a huge field, and in any scientific endeavor, you try to nail down some really specific problem that you can solve, and you can say, okay, look, I did this. Now let's go to the next problem.
