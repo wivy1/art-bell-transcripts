@@ -1331,7 +1331,7 @@ How you doing, Robert?
 G'day, mate. You got through.
 
 [02:13:48] Caller 11 (Zuffo):  
-Unbelievably, I've tried calling your show, Art, so many thousands of times and never get through. And tonight, just after one try, it was like very great. Art, I just wanted to say hello and wanted to say hi. So many times, listened to you for years, and I think your show is the best.
+Unbelievably, I've tried calling your show, Art, so many thousands of times and never get through. And tonight, just after one try, it was like very great. Art, I just wanted to say hello and wanted to say hi. So many times, I've listened to you for years, and I think your show is the best.
 
 [02:14:05] Art Bell:  
 Oh, thank you. You obviously know each other.
