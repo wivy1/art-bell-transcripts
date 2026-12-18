@@ -5,7 +5,7 @@
 **Topics:** Libertarian Presidential Campaign, Remote Viewing Predictions  
 
 [00:00:29] Art Bell:  
-From the high desert and the great American Southwest. I bid you all good evening, good morning, good afternoon, wherever you may be in the world's prolific time zones, however many they may be, all of them covered quite thoroughly, one way or the other, by this program, Coast to Coast AM. I'm Art Bell, reminding you that life is not a journey to the grave with the intention of arriving safely in a pretty and well preserved body, but rather to skid in broadside, thoroughly used up, totally worn out, loudly proclaiming, " Wow, what a ride!" Right? We don't know who said that, but it just seems to fit ever so well. How many of you saw the debates? Raise your hands. Oh, that's pretty good. Well, actually, not that good, according to the you know the surveys done by Nielsen or you know whoever rates that kind of thing, but debates we did have, if you call them that. And so I'm going to talk all about that for a reason that will be incredibly obvious in a moment.
+From the high desert and the great American Southwest. I bid you all good evening, good morning, good afternoon, wherever you may be in the world's prolific time zones, however many they may be, all of them covered quite thoroughly, one way or the other, by this program, Coast to Coast AM. I'm Art Bell, reminding you that life is not a journey to the grave with the intention of arriving safely in a pretty and well preserved body, but rather to skid in broadside, thoroughly used up, totally worn out, and loudly proclaiming, " Wow, what a ride!" Right? We don't know who said that, but it just seems to fit ever so well. How many of you saw the debates? Raise your hands. Oh, that's pretty good. Well, actually, not that good, according to the you know the surveys done by Nielsen or you know whoever rates that kind of thing, but debates we did have, if you call them that. And so I'm going to talk all about that for a reason that will be incredibly obvious in a moment.
 
 First though, I want to wish my wife, my beautiful wife Ramona, happy birthday, hun. It's her birthday today, and a special day, and she's got some family visiting, and just pretty cool day. Lovely wife of now many years.
 
@@ -389,7 +389,7 @@ All right, here was a big one in both of the debates. How would Michael Badnarik
 Excuse me.
 
 [00:33:37] Art Bell:  
-I'm sure I'm doing a lot of talking.
+I'm sure you're doing a lot of talking.
 
 [00:33:38] Michael Badnarik:  
 Yeah, we have to realize that most of these people hate us because we're their bombing buildings and you know killing innocent civilians. I mean it's not because you know they're you know jealous of our you know wealth and freedoms. I mean that's a ridiculous statement. If you have a hornet's nest on your property, there is always a small but finite chance that you know you'll be stung by a hornet. On the other hand, if you go out with a baseball bat and you start beating on this hornet's nest in an effort to kill hornets, is your chance of going to being stung going to increase or decrease?
@@ -1324,7 +1324,7 @@ This was this particular event. This incident took place at a school, the Ariel 
 All right.
 
 [01:51:33] Ed Dames:  
-There were it was a break. The staff of the school's international school was were at a meeting. There were some older children that were playing basketball in the basketball court and witnessed a very large group of younger schoolchildren, elementary schoolchildren from six to twelve, walk away and into the brush. They thought it was odd, but didn't stop playing basketball.
+There were it was a break. The staff of the school's international school was were at a meeting. There were some older children that were playing basketball on the basketball court and witnessed a very large group of younger schoolchildren, elementary schoolchildren from six to twelve, walk away and into the brush. They thought it was odd, but didn't stop playing basketball.
 
 [01:52:00] Art Bell:  
 Well, it's odd for children to do that. How many was it again?
@@ -1435,7 +1435,7 @@ You know, Ed, let me stop you here. If what you're saying is true, and there wou
 Actually, it is a very significant event in the annals of ufology, and particularly in the area of abductions. And Professor Mack just happened to be there in Africa.
 
 [01:58:05] Art Bell:  
-Yeah, you know, I vaguely actually do remember something about this. I don't remember hearing it in the kind of detail you're relating tonight with that message and so forth and so on. But I kind of remember that Mack did run in. Professor did run into something in Africa.
+Yeah, you know, I vaguely actually do remember something about this. I don't remember hearing it in the kind of detail you're relating tonight with that message and so forth and so on. But I kind of remember that Mack did run in. The professor did run into something in Africa.
 
 [01:58:22] Ed Dames:  
 Well, he has so much that he's done in his career, but this and this, I think, this particular. I mean, he was leading an international abduction project.
