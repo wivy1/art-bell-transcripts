@@ -482,7 +482,7 @@ I also heard recently, Richard, that we're filling our oil reserve, meaning we'r
 Right, the strategic national reserve, and that's of course that's a political decision and may or may not be a good one, but it's.
 
 [00:50:05] Art Bell:  
-Richard, how much oil do we have in reserve when everything's full, and we have our reserve hole? How much? How much is that? Is it?
+Richard, how much oil do we have in reserve when everything's full, and we have our reserve full, how much? How much is that? Is it?
 
 [00:50:14] Richard Heinberg:  
 I don't have that figure.
@@ -539,7 +539,7 @@ Well, the important peak is the peak in what we can get out of the ground.
 Okay, right.
 
 [00:57:24] Richard Heinberg:  
-We can always build more refineries. You can't build them overnight. Obviously, it takes months and months and a lot of investment. But it's that's doable. But when the peak in global oil production arrives, nothing we can do. No amount of investment will change that. We'll be on the downhill side, and we know this is going to happen because it's already happened in country after country. I mean, the United States is the best example of that. The U.S. is where the oil industry started back in 1859 with the first commercial oil well in Pennsylvania, and for decades the U.S. was the world's foremost oil producing nation. In fact, we were the world's foremost oil exporting nation. We were the Saudi Arabia of the late 19th and early 20th centuries. The U.S. became the most mature oil producing province in the world, which means there are more oil wells drilled in the U.S. than in the rest of the world put together.
+We can always build more refineries. You can't build them overnight. Obviously, it takes months and months and a lot of investment. But it's that's doable. But when the peak in global oil production arrives, nothing we can do. No amount of investment will change that. We'll be on the downhill side, and we know this is going to happen because it's already happened in country after country. I mean, the United States is the best example of that. The U.S. is where the oil industry started back in 1859 with the first commercial oil well in Pennsylvania, and for decades the U.S. was the world's foremost oil producing nation. In fact, we were the world's foremost oil exporting nation. We were the Saudi Arabia of the late 19th and early 20th centuries. The U.S. became the most mature oil producing province in the world, which means there were more oil wells drilled in the U.S. than in the rest of the world put together.
 
 [00:58:25] Art Bell:  
 All right. Well, here's something that you can clarify for me. Yeah. Right, you are on all of that, but then we started capping a lot of wells, and here too is a great deal of controversy. I've heard it said that we have capped a lot of wells, and perhaps wisely so, in that we are now using up the rest of the world's oil-the Middle East oil, the oil coming from wherever-and that if necessary, it's like a sort of a strategic reserve that's still in the ground. Is there anything to that?
@@ -1046,7 +1046,7 @@ Yes, I've heard that. Okay, Richard, hold tight. We're at the bottom of the hour
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:51] Art Bell:  
-Good credentials and expert on the world's oil. My guest is Richard Heinberg. He's written a book called "Party's Over: Oil, War and the Fate of Industrial Society." Is that's us? I keep saying, and this we're right in the middle of this party right now. And if you have questions for Richard, relevant questions for somebody like Richard with his expertise, then we'd welcome them, and those are the relevant telephone numbers where you can ask them. In a moment, we'll get it underway. Maybe it's important that people understand that their entire life, oil is around you everywhere. I would urge you look around you right now in the room you're in. You may have a television. Oh, look at that plastic all around that TV. That's oil. That comes from oil. You know, the computer monitor I've got here. Oh, my telephone. Look at that petroleum base. Everything around us, virtually everything around us, is petroleum based. So if we don't have oil, we're going to run out of a lot more than just gas in the tank, aren't we, Richard?
+Good credentials, an expert on the world's oil. My guest is Richard Heinberg. He's written a book called "Party's Over: Oil, War and the Fate of Industrial Society." Is that's us? I keep saying, and this we're right in the middle of this party right now. And if you have questions for Richard, relevant questions for somebody like Richard with his expertise, then we'd welcome them, and those are the relevant telephone numbers where you can ask them. In a moment, we'll get it underway. Maybe it's important that people understand that their entire life, oil is around you everywhere. I would urge you look around you right now in the room you're in. You may have a television. Oh, look at that plastic all around that TV. That's oil. That comes from oil. You know, the computer monitor I've got here. Oh, my telephone. Look at that petroleum base. Everything around us, virtually everything around us, is petroleum based. So if we don't have oil, we're going to run out of a lot more than just gas in the tank, aren't we, Richard?
 
 [01:51:17] Richard Heinberg:  
 Yeah, that's right. I mean, even if it's not made out of oil, chances are it was delivered to your home one way or another by a cheap oil.
@@ -1115,7 +1115,7 @@ Thank you, sir. I'm reading out of the newsletter this month's publication from 
 Oh, a subscriber to your newsletter.
 
 [01:54:26] Caller 9 (Neil):  
-From the March edition called Götterdämmerung, he brings up some very interesting points. That one is that our economy is being undermined from a lot of borrowed money, and this seemed the energy crisis is symptomatic of the whole borrowed energy, borrowed money syndrome, and I'm wondering if Mr. Heinberg has a different model, a different social model. I was lucky enough to go overseas and live as a military dependent when I was a juvenile, and then again as a soldier, and I saw the European system, which was, well, gas was $4 or $5 a gallon, and people used mass transit more. They still do. We haven't adapted that model. We probably can't adapt that model just because of our social things. You did mention the earlier points, Richard, which were farm your own food at home, something I strongly believe in. Walk whenever possible. Use less fossil fuel. Use less energy consumptive, but my question is, what social model could you pick out of anywhere in the world? Should say they're doing it right, or they're doing it so well? And the other question is, why has our government, our current government, made such a colossal failure of, not only of wasting our money, but of wasting all the energy?
+From the March edition called Götterdämmerung, he brings up some very interesting points. That one is that our economy is being undermined from a lot of borrowed money, and this seemed the energy crisis is symptomatic of the whole borrowed energy, borrowed money syndrome, and I'm wondering if Mr. Heinberg has a different model, a different social model. I was lucky enough to go overseas and live as a military dependent when I was a juvenile, and then again as a soldier, and I saw the European system, which was, well, gas was $4 or $5 a gallon, and people used mass transit more. They still do. We haven't adapted that model. We probably can't adapt that model just because of our social things. You did mention the earlier points, Richard, which were farm your own food at home, something I strongly believe in. Walk whenever possible. Use less fossil fuel. Use less energy consumptive, but my question is, what social model could you pick out of anywhere in the world to say they're doing it right, or they're doing it so well? And the other question is, why has our government, our current government, made such a colossal failure of, not only of wasting our money, but of wasting all the energy?
 
 [01:55:49] Art Bell:  
 All right, last one first, I guess.
@@ -2030,7 +2030,7 @@ Yes.
 And that's the kind of thing. Those are the kinds of hard choices we need to be making, triage, in a sense.
 
 [02:49:39] Art Bell:  
-And that's the message. And the party's over, right?
+And that's the message in The Party's Over, right?
 
 [02:49:42] Richard Heinberg:  
 Yeah,
@@ -2039,7 +2039,7 @@ Yeah,
 People can get this on Amazon, places like
 
 [02:49:44] Richard Heinberg:  
-Oh, absolutely, yeah. In the book, I try to inform the reader just how important oil is to our way of life, and give the scientific arguments for why oil is about to peak in production, and then discuss all the various alternatives from nuclear to solar and wind, and then this in the final chapter talk about the choices that people can make in their individual lives. By the way, we have
+Oh, absolutely, yeah. In the book, I try to inform the reader just how important oil is to our way of life, and give the scientific arguments for why oil is about to peak in production, and then discuss all the various alternatives from nuclear to solar and wind, and then just in the final chapter talk about the choices that people can make in their individual lives. By the way, we have
 
 [02:50:08] Art Bell:  
 Such a short, so it's going to be a great book. Grab it up, folks. Just very quickly, the nuclear option. What is your position on that?
@@ -2060,4 +2060,4 @@ I really want to thank you for coming on the air with me tonight, and I think wh
 Well, thank you, Art. It's been a pleasure speaking with you and your listeners.
 
 [02:51:11] Art Bell:  
-Night. There you have it, and I really mean that too. What he just said should be required listening in Congress, in the Senate. Some committee is going to call this man and let him tell the truth, and let them digest this information and see if they really want to do anything about it. Because I know a lot of you do. That's it for the weekend. That's all there is. I've got to go. This is Art Bell from the High Desert in the middle of the night. As always, good night.
+Night. There you have it, and I really mean that too. What he just said should be required listening in Congress, in the Senate. Some committee has got to call this man and let him tell the truth, and let them digest this information and see if they really want to do anything about it. Because I know a lot of you do. That's it for the weekend. That's all there is. I've got to go. This is Art Bell from the High Desert in the middle of the night. As always, good night.
