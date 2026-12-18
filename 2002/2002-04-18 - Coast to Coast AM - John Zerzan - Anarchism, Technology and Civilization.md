@@ -773,7 +773,7 @@ Yeah, I think that's well. That's one way to put it. I'm not.
 That is one way to put it.
 
 [01:33:18] John Zerzan:  
-To deprive people of things, but is to imagine a healthier place where people wouldn't be dependent on those things or trying to derive satisfaction from those things, which are destructive.
+It's not to deprive people of things, but it is to imagine a healthier place where people wouldn't be dependent on those things or trying to derive satisfaction from those things, which are destructive.
 
 [01:33:32] Art Bell:  
 I have one, two, three, four, five, seven computers here in the house. I have five vehicles, including my RV. So I just I'm enwrapped, enshrouded in technology, John.
@@ -788,7 +788,7 @@ When the internet goes down, I panic.
 That's how far removed from the natural world and each other we've become.
 
 [01:34:02] Art Bell:  
-But we may have different views of the value of these things. I'm too minded about it. I've got gas guzzling this and that, but I drive around a little Geo three cylinder Geo Metro 99% of the time. However, I still love occasionally to get out in a car that drinks gas like you know like a drunk on Saturday night and goes real fast, John. I like getting on the internet. I like having information at my fingertips. I'm in that business. I do a radio show. That might be added. So do you. You do a radio show, right? Right. Well, that means that you have to utilize a hell of a lot of technology to get your voice into the air.
+But we may have different views of the value of these things. I'm two-minded about it. I've got gas guzzling this and that, but I drive around a little Geo three cylinder Geo Metro 99% of the time. However, I still love occasionally to get out in a car that drinks gas like you know like a drunk on Saturday night and goes real fast, John. I like getting on the internet. I like having information at my fingertips. I'm in that business. I do a radio show. That might be added. So do you. You do a radio show, right? Right. Well, that means that you have to utilize a hell of a lot of technology to get your voice into the air.
 
 [01:34:45] John Zerzan:  
 That's right. Just like tonight. That's right.
@@ -1211,16 +1211,16 @@ Even electricity.
 Yep.
 
 [02:09:42] Art Bell:  
-And God, a
+And God, a telephone?
 
 [02:09:48] John Zerzan:  
-Have a telephone for a while, but then I ended up getting one.
+Yep. I didn't have a telephone for a while, but then I ended up getting one.
 
 [02:09:51] Art Bell:  
 Why, John?
 
 [02:09:52] John Zerzan:  
-Well, actually, because my daughter moved here, and she didn't. She said, "Well, forgot to get a telephone. I can't even call you up." So I immediately did because I wanted to be in touch with her. But I was doing okay without one.
+Well, actually, because my daughter moved here, and she didn't. She said, "Well, for God's sake, get a telephone. I can't even call you up." So I immediately did because I wanted to be in touch with her. But I was doing okay without one.
 
 [02:10:03] Art Bell:  
 But isn't that a big advantage of technology? I mean, even at the personal level.
