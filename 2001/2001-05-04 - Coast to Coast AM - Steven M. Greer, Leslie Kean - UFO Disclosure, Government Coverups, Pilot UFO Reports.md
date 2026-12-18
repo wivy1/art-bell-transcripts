@@ -1205,7 +1205,7 @@ I understand.
 And I've got, like, five or six of them. Okay, and the newest one is a Panasonic, and I've tried and it just doesn't come through. There is some- I don't know if I'm in kind of a vortex where I live.
 
 [02:22:09] Art Bell:  
-You must be in a vortex because you can almost get it on a tooth filling anywhere.
+You must be in a vortex because you can almost get it on a tooth filling anywhere else.
 
 [02:22:14] Caller 11 (D):  
 Well, the other night I couldn't get you. I could barely- All of a sudden there you were, and I didn't even know when you came back. I- you know, I'd been surfing both AM and FM.
