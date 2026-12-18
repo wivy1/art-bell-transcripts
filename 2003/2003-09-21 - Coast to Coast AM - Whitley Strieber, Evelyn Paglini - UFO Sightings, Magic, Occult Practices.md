@@ -14,7 +14,7 @@ It's great to be back, Art, and it's so great to have you back on the air.
 Thank you.
 
 [00:03:47] Whitley Strieber:  
-Hearing that voice saying from the high desert, what adventure those words bring. It just is really exciting. I'm.
+Hearing that voice saying from the high desert, what adventure those words bring. It's just really exciting. I'm.
 
 [00:03:55] Art Bell:  
 Thank you.
@@ -116,7 +116,7 @@ But again, to me, there you go. We've got the paranormal and ufology is sort of 
 Yeah, it's all one thing. I hate it when I see these people trying to turn this into something where we're saying, well, these are aliens from another planet. On the one hand, on the other hand, there's fascinating stuff like the Mars effect. What does it mean?
 
 [00:11:07] Art Bell:  
-Well, it doesn't mean just the the very proximity of Mars itself has some kind of oh I don't know what would be the right word. Some sort of vibratory, dimensional effect on Earth and Earthlings, or is it, you know, something coming from Mars? Or I mean,
+Well, does it mean just the the very proximity of Mars itself has some kind of oh I don't know what would be the right word. Some sort of vibratory, dimensional effect on Earth and Earthlings, or is it, you know, something coming from Mars? Or I mean,
 
 [00:11:25] Whitley Strieber:  
 We have a on our website right now. We have a fascinating paper. It's been rewritten, and the scientist who wrote it rewrote it in nontechnical terms, so it's easy to read by a particle physicist from Spain, Beatriz Gato-Rivera, who suggests that maybe we are embedded in a much larger galactic civilization, in the same way the mountain gorilla is embedded in our civilization and has only just the smallest amount of access to what's really going on. It's an interesting idea, isn't it? Now you take that with the Mars effect, and you look at the Chilbolton crop circle form crop formation.
@@ -257,7 +257,7 @@ And he was wondering if it was, you know, similar here, and and so that was kind
 Ern, before we go on, I want to. People are writing me emails asking where to find this on my website. You know, the news changes every day on the site, and this is not today's news. They need to put British Columbia into the search engine, and the and the the helicopter, the the helicopter we're going to talk about, they need to put the word Brighton into the search engine, and they'll get all of those stories that way. But you know, I did not know until this moment that it's going so big down in in in Mexico. I knew about the UK. It's big in Canada, in the UK. It's happening across the US. There was even, as I said or alluded to earlier, a police helicopter taping a UFO in in the UK. The the the jury is in on this stuff, and yet the American media is dead silent. I think it's a I think it's a controlled media. I don't think it's really free anymore in any sense that we used to be. And one of the things that they they don't like to talk about is this. And it could be, of course, that they don't want to talk about it because it's now obvious that they've been laughing about it for years and blowing it off, and that's wrong. They made a mistake.
 
 [00:26:10] Art Bell:  
-Well, but see, that's the way all news departments treat it, Whitley, if a story like this comes in, it's used as a kicker. I don't care how serious it is. You know, somebody got abducted. They'll forget the burns and the marks and all the rest of it. It's just a kicker story. You know, something make people laugh the end of a newscast. That's all.
+Well, but see, that's the way all news departments treat it, Whitley, if a story like this comes in, it's used as a kicker. I don't care how serious it is. You know, somebody got abducted. They'll forget the burns and the marks and all the rest of it. It's just a kicker story. You know, something to make people laugh at the end of a newscast. That's all.
 
 [00:26:29] Whitley Strieber:  
 That's that's all it is. And yet, it seems to me that if these people, like I did, are getting things implanted into their bodies and having genetic material taken from them, that that's kind of not a kicker.
@@ -1370,7 +1370,7 @@ So you you cite the the rumor that there could be others actually pulling the st
 Yes, from England to the Middle East, to here in America.
 
 [01:43:41] Art Bell:  
-Do you, Matt? Do you believe that to be? You believe that to be true?
+Do you, Matt? Do you believe that to be true? You believe that to be true?
 
 [01:43:45] Evelyn Paglini:  
 I believe that to be true. There is several societies. Art, let me tell you something. I have recently shut down an avenue that I was involved with for many many years, and that was infiltration of secret societies. And because, let's say, the voice, all right, is a little bit too well known, I have now discontinued that aspect of me.
@@ -1768,7 +1768,7 @@ Hi, Art.
 Hi.
 
 [02:04:32] Caller 3 (Amber):  
-Nice to hear your voice again.
+It's nice to hear your voice again.
 
 [02:04:34] Art Bell:  
 Thank you. Where are you?
@@ -2130,7 +2130,7 @@ Hello, Miss Evelyn.
 Yes. Hello.
 
 [02:23:09] Caller 6 (Mary):  
-Hi. I'm so happy that I was able to talk to you, but wanted to mention too that.
+Hi. I'm so happy that I was able to talk to you, but I wanted to mention to you that-
 
 [02:23:16] Evelyn Paglini:  
 What's your name, hon?
@@ -2578,7 +2578,7 @@ Yeah.
 No, that's called an attraction ritual. In other words, what you want to do is call in a person that is going to meet, let's say, the criteria to have the attributes that you desire. So you put out a general call for a female with those attributes.
 
 [02:46:20] Art Bell:  
-After the poor lonely J Lo, are you? I was I was a joke, sir. Sorry.
+After the poor lonely J Lo, are you? That was a joke, sir. Sorry.
 
 [02:46:26] Caller 12:  
 No, I'm serious. I was wondering, like like a celebrity or something.
@@ -2623,7 +2623,7 @@ Ah. Ah, magic. Well, any final words for for the potentials out there, Evelyn?
 That for the average person, don't fear it. Get acquainted with it. Use it. stay in balance. It will improve your life. It will open up so many doors, and it will raise your spiritual awakening.
 
 [02:48:11] Art Bell:  
-And make you a better person, and and it really can do material things for you as well. It can enrich you or send you down the road of fame or whatever it is you, I guess, desire, huh?
+And make you a better person, and and it really can do material things for you as well. It can enrich you or send you down the road to fame or whatever it is you, I guess, desire, huh?
 
 [02:48:21] Evelyn Paglini:  
 You can bring into the physical plane of existence that which you desire. But remember, all power has a price to be paid.
