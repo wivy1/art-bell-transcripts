@@ -5,7 +5,7 @@
 **Topics:** Timewave Zero, Time Travel, Psychedelics  
 
 [00:00:24] Art Bell:  
-From the high desert in the Great American Southwest, I bid you good all. Good evening, or good morning, as the case may be, across all these time zones, stretching from way out in the Pacific with the Tahitian and Hawaiian island chains, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet, this is Coast to Coast AM. Good morning, everybody. I'm Art Bell. And in the continuing adventure into the unknown, uncharted territories of the human mind, we're going to be departing a little in a way this night and interviewing a very, very unusual individual on the Big Island of Hawaii, named Terence McKenna. Who is Terence McKenna? Well, among other things, he's probably the successor to Timothy Leary. That may not be the focus, or it may turn into the focus of the interview. I don't know, and I don't care. He also has a lot of very interesting views on time and what we are approaching. We'll talk about all that with Terence McKenna. Very interesting fellow. In a moment, as a matter of fact, he had to come down. Oh, we'll find out about that from a very obscure location. All right, this should be most interesting. First, let us see if we can establish contact. Terence McKenna, are you there?
+From the high desert in the Great American Southwest, I bid you good all. Good evening, or good morning, as the case may be, across all these time zones, stretching from way out in the Pacific with the Tahitian and Hawaiian island chains, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet, this is Coast to Coast AM. Good morning, everybody. I'm Art Bell. And in the continuing adventure into the unknown, uncharted territories of the human mind, we're going to be departing a little in a way this night and interviewing a very, very unusual individual on the Big Island of Hawaii, named Terence McKenna. Who is Terence McKenna? Well, among other things, he's probably the successor to Timothy Leary. That may not be the focus, or it may turn into the focus of the interview. I don't know, and I don't care. He also has a lot of very interesting views on time and what we are approaching. We'll talk about all that with Terence McKenna, a very interesting fellow. In a moment, as a matter of fact, he had to come down. Oh, we'll find out about that from a very obscure location. All right, this should be most interesting. First, let us see if we can establish contact. Terence McKenna, are you there?
 
 [00:02:07] Terence McKenna:  
 I am, Art. Good evening. How are you?
@@ -757,7 +757,7 @@ Well, we have it, but we don't do much.
 You don't do much with it. All right. Well, 20/20, about a week ago, did a truly fascinating segment. Maybe you heard me talking about it on the program. Damn this thing. They followed a 57-year-old woman who received both a heart and lung transplant from a teenage boy. When she woke up from the operation, she had the immediate cravings. I mean, immediate cravings of a teenage boy, and if that's not enough for you, Terence, she of course had no idea who the donor was, but she had a dream, in one of the successive nights, in which she dreamt the name of the donor. All of this was chronicled on 20/20. Now, again, it goes to the question of the nature of the soul, but I mean these are physical body parts, and the obvious implication here is that some essence of that boy was transferred to this woman, and it is not the only case of this. It has been noted again and again in transplant cases, what does that suggest?
 
 [01:27:49] Terence McKenna:  
-Well, you know, we have memories, and we've never located, though we believe they are in the brain. We've never proven or demonstrated that. My friend Rupert Sheldrake, the British physicist, he believes everything has a kind of memory: objects, organs, ideologies, and that these things surround objects like auras and follow them through time. That correct can't move a heart or an organ from one body to another without some of the dare we say it karma associated with it coming with it. I don't see how it could be any other.
+Well, you know, we have memories, and we've never located, though we believe they are in the brain. We've never proven or demonstrated that. My friend Rupert Sheldrake, the British physicist, he believes everything has a kind of memory: objects, organs, ideologies, and that these things surround objects like auras and follow them through time. That correct can't move a heart or an organ from one body to another without some of the dare we say it karma associated with it coming with it. I don't see how it could be any other way.
 
 [01:28:29] Art Bell:  
 Sure, we dare say that no problem, and I think it's fascinating. So it, again, is really evidence of. I don't know if I dare use the word soul, because I'm not sure that is the soul. But it certainly is some sort of transference that is occurring, that indicates that maybe our soul or our being, is in no central location, but rather, a total part of it. Yes.
@@ -895,7 +895,7 @@ Once again, here I am. Good morning, Terence McKenna is my guest, and oh, what a
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:41:57] Art Bell:  
-That's who we are. Just a quick promo tomorrow night. Sean Morton at eleven o'clock. Then at midnight, Victor, and Victor will be using a voice changing device in describing his experience at Area 51 during the alien interrogation. We have a worldwide exclusive on my website right now. A second photograph, the second photograph of the alien interrogation. Whitley Strieber and a few other select people have seen the entire thing with great emotional reaction. But tomorrow night, you will hear Victor for an hour at midnight Pacific. He will then be followed by Sean David Morton. It should be quite an evening. For now, and by the way, that photograph you really should see it between now tomorrow. Don't miss it. `www.artbell.com`. And as you listen to Terence McKenna this night, also know that if you go there, there is a link to the website where you can find materials on Terence McKenna. Terence, here we are once again. Are you there?
+That's who we are. Just a quick promo tomorrow night. Sean Morton at eleven o'clock. Then at midnight, Victor, and Victor will be using a voice changing device in describing his experience at Area 51 during the alien interrogation. We have a worldwide exclusive on my website right now. A second photograph, the second photograph of the alien interrogation. Whitley Strieber and a few other select people have seen the entire thing with great emotional reaction. But tomorrow night, you will hear Victor for an hour at midnight Pacific. He will then be followed by Sean David Morton. It should be quite an evening. For now, and by the way, that photograph you really should see it between now and tomorrow. Don't miss it. `www.artbell.com`. And as you listen to Terence McKenna this night, also know that if you go there, there is a link to the website where you can find materials on Terence McKenna. Terence, here we are once again. Are you there?
 
 [01:43:14] Terence McKenna:  
 I am.
@@ -1012,7 +1012,7 @@ Hi, Art.
 Hi. Where are you?
 
 [01:50:44] Caller 5:  
-I actually am also from San Francisco. Okay. So it seems to be San Francisco night for the last few. Well,
+I actually am also from San Francisco. Okay. So it seems to be San Francisco night for the last few callers. Well,
 
 [01:50:50] Art Bell:  
 I'm not surprised.
@@ -1216,7 +1216,7 @@ All right. Yeah, I first discovered you, Art, about three years ago, and I was g
 Yes.
 
 [02:03:09] Caller 8:  
-Now we've got you on CFUN in Vancouver, and we're all real happy about it. Thank you. You keep us up all night. So, Terence, I've read, I think, all of your books, if not most of them, and in True Hallucinations, there's a part where you have a mushroom in the hut with you and your brother, and he makes a sound that you describe, but I think nobody else that you know, unless we were there, we wouldn't understand the sound. Makes the mushroom glow or appear to, and you were speaking before about human consciousness interacting through resonance with the universe around us, and I wonder if you could sort of explain how those two things tie in. And in doing so, like to ask you if you've read The Holographic Universe by Michael Talbot.
+Now we've got you on CFUN in Vancouver, and we're all real happy about it. Thank you. You keep us up all night. So, Terence, I've read, I think, all of your books, if not most of them, and in True Hallucinations, there's a part where you have a mushroom in the hut with you and your brother, and he makes a sound that you describe, but I think nobody else that you know, unless we were there, we wouldn't understand the sound. Makes the mushroom glow or appear to, and you were speaking before about human consciousness interacting through resonance with the universe around us, and I wonder if you could sort of explain how those two things tie in. And in doing so, I'd like to ask you if you've read The Holographic Universe by Michael Talbot.
 
 [02:04:02] Terence McKenna:  
 I have read The Holographic Universe. He was a friend of mine. He unfortunately died a few years ago.
@@ -1561,7 +1561,7 @@ Hi. Yeah. I was just. I was listening to the show tonight. It was a great show.
 Thank you.
 
 [02:29:56] Caller 15 (Dave):  
-And I was wondering if, you know, I'm kind of looking at as far as other life being out there, and does this necessarily mean that maybe you know with the NASA and the new discoveries being made, would this you know basically know the thought that there is other life out there, or are we just you know is not
+And I was wondering if, you know, I'm kind of looking at it as far as other life being out there, and does this necessarily mean that maybe you know with the NASA and the new discoveries being made, would this you know basically know the thought that there is other life out there, or are we just you know is not
 
 [02:30:22] Art Bell:  
 At all.
@@ -2109,7 +2109,7 @@ Oh, good morning. This is Phil, out of Oregon.
 Yes, Phil.
 
 [02:54:57] Caller 26 (Phil):  
-Well, I was sitting here listening to folks come call in, complain about possibilities being nil. I try to keep an open mind. Now, regardless,
+Well, I was sitting here listening to folks come call in and complain about possibilities being nil. I try to keep an open mind. Now, regardless,
 
 [02:55:11] Art Bell:  
 What possibilities being nil?
@@ -2145,7 +2145,7 @@ Well, my
 Except where there have been massive burnings, probably
 
 [02:56:08] Caller 26 (Phil):  
-Volcano, things of the sort. I just started listening to recently. I've really tuned in with your show. Thanks for being on.
+Volcano, things of the sort. I just started listening to you recently. I've really tuned in with your show. Thanks for being on.
 
 [02:56:18] Art Bell:  
 Well, thanks for calling.
