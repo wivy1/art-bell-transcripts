@@ -524,7 +524,7 @@ For
 [00:34:36] Ross Mitchell:  
 Me,
 
-[00:34:39] Unknown Speaker 1:  
+[00:34:39] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:35:54] Ross Mitchell (recording):  
