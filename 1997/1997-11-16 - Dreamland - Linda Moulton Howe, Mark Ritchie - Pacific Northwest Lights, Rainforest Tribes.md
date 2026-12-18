@@ -47,7 +47,7 @@ Thirty-six pieces. You could count them?
 Why, 45 seconds is a long time.
 
 [00:03:40] Linda Moulton Howe (recording):  
-So you were able to watch this for 45?
+So you were able to watch this for 45 seconds?
 
 [00:03:42] Ken Henriksen (recording):  
 Oh, it was stunning. It was stunning. It took 30 seconds before it broke, so it was, you know, a total of just over a minute, a minute and a quarter.
@@ -176,13 +176,13 @@ It's a question mark.
 I had told Officer Johnson about the Tonasket reports, and he was puzzled. So was Marty Kellogg in Sandpoint, Idaho, around 9:15 p.m. Friday, about the same time that the Russian rocket fell apart. She was driving with her young son when they saw seven glowing white lights in the sky, not moving at all. Marty Kellogg.
 
 [00:09:11] Marty Kellogg (recording):  
-It wasn't something far away that was moving and could have been an airplane. They were these huge lights in the sky, stationary, not moving.
+It wasn't something far away that was moving. It could have been an airplane. They were these huge lights in the sky, stationary, not moving.
 
 [00:09:18] Linda Moulton Howe (recording):  
 Were they in a line or?
 
 [00:09:21] Marty Kellogg (recording):  
-Yes, there was a definite formation. There were four on the top in a straight line, and if you draw four straight circles in a straight line, you have three spaces between the circles, and the bottom were three, and they were in those spaces.
+Yes, there was a definite formation. There were four on the top in a straight line, and if you draw four straight circles in a straight line, you have three spaces between those circles, and the bottom were three, and they were in those spaces.
 
 [00:09:38] Linda Moulton Howe (recording):  
 So it was like a formation of four on top and three below, all in a line.
@@ -194,16 +194,16 @@ You have these seven bright lights, and every time I describe it, I hold my hand
 Well, how did they go?
 
 [00:10:52] Marty Kellogg (recording):  
-They were just gone. Well, there was no movement. They didn't disappear. They didn't go to the right, go to the left, zoom off. They were gone. It's like if you had seven lights in the sky and you took a switch and you turned off the lights instantaneously. The tail, everything, instantaneously was gone.
+They were just gone. Well, there was no movement. They didn't disappear. They didn't go to the right, go to the left, zoom off. They were gone. It's like if you had seven lights in the sky and you took a switch and you turned off the light instantaneously. The tail, everything, instantaneously was gone.
 
 [00:11:15] Linda Moulton Howe:  
 About that same time, back west toward Vancouver, in Abbotsford, British Columbia, apparently pieces of the Russian rocket were falling to the ground. The John and Pat Kramer family even heard and felt huge booms.
 
 [00:11:28] Kramer Family Member (recording):  
-It sounded like almost fireworks, except quite a bit stronger. Like you know, it impacted the walls a little bit more. You know, the percussion. So it was you know fairly strong, and there were about you know maybe four, five, or six booms. And I was just actually talking to my daughter since that phone call, and she saw them in the sky. And we actually the TV station here showed them. They looked like streaks of light with bright spots and sort of like you know, almost like fireworks.
+It sounded like almost fireworks, except they were quite a bit stronger. Like you know, it impacted the walls a little bit more. You know, the percussion. So it was you know fairly strong, and there were about you know maybe four, five, or six booms. And I was just actually talking to my daughter since that phone call, and she saw them in the sky. And we actually, the TV stations here showed them. They looked like streaks of light with bright spots and sort of like you know, almost like fireworks.
 
 [00:12:03] Linda Moulton Howe:  
-I just called the Abbotsford police for you to see if the police- They said that their phones were ringing off the hooks because there was so much shuddering. Like we not only saw it, we felt it. But that they do not have any reports of debris in the fields. However, in the Vancouver Sun, it says debris fell in Burnaby, British Columbia, which is a suburb of Vancouver and Abbotsford and the ocean. So, Art, I think that what has occurred here on Friday was more than one event.
+Abbotsford, I just called the Abbotsford police for you to see if the police- They said that their phones were ringing off the hooks because there was so much shuddering. Like we not only saw it, we felt it. But that they do not have any reports of debris in the fields. However, in the Vancouver Sun, it says debris fell in Burnaby, British Columbia, which is a suburb of Vancouver and Abbotsford and the ocean. So, Art, I think that what has occurred here on Friday was more than one event.
 
 [00:12:39] Art Bell:  
 Oh, I- No. Listen, Linda.
@@ -227,7 +227,7 @@ That there would be landfall from these objects.
 All right, I talked. That's the astronomer. Now I talked to- I can't tell you how many people Friday night from Seattle, including the news director of KOMO, who said, "Hey, look, this thing did not land in the ocean. I stood here and watched it pass from west to east over my head and continue east." I talked to people as far east as Eastern Washington who said they saw it going over their heads.
 
 [00:14:04] Linda Moulton Howe:  
-Right, and the Vancouver Sun clearly has had somebody report that they have had material fall just exactly like the Kramers heard these booms, and I'm curious if anyone listening knows of has any debris that has fallen. If they could contact you and me, I'd sure like to know about this. And my fax number is area code 215-491-9842. That's area code 215-491-9842. And my mailing address is post office box three hundred in Jamison, Pennsylvania, zip code one eight nine two nine. That's post office box three hundred in Jamison, PA, zip code one eight nine two nine, and I want to, Art, also thank you and Peter Davenport in the UFO Reporting Center for contacting me on the Tonasket, the Abbotsford, and the Sandpoint people because it's especially noteworthy to realize that Idaho is an entirely another state further east. And whatever Marty Kellogg and her son watched, he said for at least five to ten minutes, and raising her hands up and saying that to her they would have been the size of coffee cup saucers, seven of them stacked still in the air from somewhere five to seven to ten minutes. We are not talking about what happened over Victoria, and I would encourage anybody listening who also saw other objects further east, east in Washington, east in Oregon, Idaho, if they would contact me. I got a fax on Friday myself from a man in Wyoming who had seen a very bright, startlingly bright object that evening. Whether or not all of these things are connected, there certainly were more than one event occurring on Friday, November fourteenth.
+Right, and the Vancouver Sun clearly has had somebody report that they have had material fall just exactly like the Kramers heard these booms, and I'm curious if anyone listening knows of has any debris that has fallen. If they could contact you and me, I'd sure like to know about this. And my fax number is area code 215-491-9842. That's area code 215-491-9842. And my mailing address is post office box three hundred in Jamison, Pennsylvania, zip code one eight nine two nine. That's post office box three hundred in Jamison, PA, zip code one eight nine two nine, and I want to, Art, also thank you and Peter Davenport in the UFO Reporting Center for contacting me on the Tonasket, the Abbotsford, and the Sandpoint people because it's especially noteworthy to realize that Idaho is an entirely another state further east. And whatever Marty Kellogg and her son watched, she said for at least five to ten minutes, and raising her hands up and saying that to her they would have been the size of coffee cup saucers, seven of them stacked still in the air from somewhere five to seven to ten minutes. We are not talking about what happened over Victoria, and I would encourage anybody listening who also saw other objects further east, east in Washington, east in Oregon, Idaho, if they would contact me. I got a fax on Friday myself from a man in Wyoming who had seen a very bright, startlingly bright object that evening. Whether or not all of these things are connected, there certainly were more than one event occurring on Friday, November fourteenth.
 
 [00:16:17] Art Bell:  
 Well, then, in many ways, this is memorable of the Phoenix incident because, on the one hand, a lot of people tried to explain that you'll recall as flares. In this case, an SL-12.
