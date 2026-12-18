@@ -652,7 +652,7 @@ All right.
 [00:42:59] Art Bell:  
 Take care, you two. From the high desert in the middle of the night, I'm Art Bell. James McCanney, upcoming after the break at the top of the hour. As for the rest of you, don't touch that dial.
 
-[00:44:27] Ross Mitchell:  
+[00:44:27] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:08] Art Bell:  
@@ -852,7 +852,7 @@ Right.
 [01:04:32] Art Bell:  
 Right. All right, Professor. Hold on. Professor James McCanney is my guest, and right now we're talking about comets, their effect on the sun, and of course, when the sun gets affected, or well, let's see, how could we put this? When the sun sneezes, that's a pretty good analogy, actually, to a full halo. Achoo! When the sun sneezes, we definitely catch cold here on Earth.
 
-[01:06:09] Ross Mitchell:  
+[01:06:09] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:50] Art Bell:  
@@ -1392,7 +1392,7 @@ Right, and that's part of what I think was actually planned disinformation about
 [01:47:34] Art Bell:  
 Could be interesting point of view about Planet X and all the publicity going around it to desensitize us.
 
-[01:49:59] Ross Mitchell:  
+[01:49:59] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:40] Art Bell:  
