@@ -482,7 +482,7 @@ What if there were only three planes?
 Well, what if a lot of things? But but here's something we can we can do. It's a hard search. I mean, I know we will come up with the photographs. I trust we will because I do believe that a plane did indeed impact the Pentagon. I just thought it is a challenging question because my brief look didn't yield anything at all, and my memory of seeing the early photographs also didn't yield anything in that category. And I sort of vaguely wondered about it at the time, but those things you just let go unless you're forced to think about it. That's what this email did from the high desert. I'm Art Bell. Coming up, Seth Shostak from Arecibo in Puerto Rico.
 
 [00:44:49] Art Bell:  
-In a moment, we're going all the way to Puerto Rico and Dr. Seth Shostak, who is the director of SETI, Search for Extraterrestrial Intelligence, it should be very interesting. Matter of fact, we're going to dial them up directly because I want you to hear the intro you get when you call Arecibo. We'll do that here in a moment. Stay right where you are.
+In a moment, we're going all the way to Puerto Rico and Dr. Seth Shostak, who is the director of SETI, Search for Extraterrestrial Intelligence, it should be very interesting. Matter of fact, we're going to dial him up directly because I want you to hear the intro you get when you call Arecibo. We'll do that here in a moment. Stay right where you are.
 
 [00:47:42] Art Bell:  
 All right, this should be kind of cool. We are now going to call. As I speak, we're going to call Arecibo. I think. So, I wanted you to hear this. Let's see. Let's do this and bring this
@@ -500,7 +500,7 @@ Huh huh huh huh huh. See what happens this time.
 When dialing operator assisted calls with a zero or direct dial calls with a one, you must dial the area code and the telephone number to complete your call.
 
 [00:48:32] Art Bell:  
-Well, that's what I did. That's what I did. Are you are you a human? You're not a human. You're not even a human. Oh, good. See, I was going to do this for dramatic value because I thought it was really cool, And now I can't. Before I got right through, I'll try it again here. It's ridiculous. Dialing the whole number.
+Well, that's what I did. That's what I did. Are you an operator-assisted call? Are you a human? You're not a human. You're not even a human. Oh, good. See, I was going to do this for dramatic value because I thought it was really cool, And now I can't. Before I got right through, I'll try it again here. It's ridiculous. Dialing the whole number.
 
 [00:49:02] Arecibo Observatory recording:  
 This is the Arecibo Observatory. Este es el Observatorio de Arecibo. Para versión en español, oprima el uno. Our business hours are Monday through Friday from 8 a.m. to 4:30 p.m. If you are using a touchtone phone and you know the desired extension, dial it now. For visitor center information, press four. For our directory by department, press five. For our directory by name, press six.
@@ -593,7 +593,7 @@ It is. In fact, it's situated in a bowl-shaped valley, which is not coincidental
 Really?
 
 [00:56:03] Seth Shostak:  
-Yeah, yeah. Now I don't know whether that really happened. Everybody says it did, but you know, it's one of those stories that may or may not be true. But it is so that the bowl in which the antenna sits is Was more or less spherically shaped or round, I should say, to begin with, which minimized the amount of bulldozing they had to do of the local topography. So, the dish itself is a thousand feet across, which makes it the mother of all radio telescopes. It is by far the world's largest radio telescope, and you can name any other one you want, and it will easily get lost in this one. This is big.
+Yeah, yeah. Now I don't know whether that really happened. Everybody says it did, but you know, it's one of those stories that may or may not be true. But it is so that the bowl in which the antenna sits is Was more or less spherically shaped or round, I should say, to begin with, which minimized the amount of bulldozing they had to do with the local topography. So, the dish itself is a thousand feet across, which makes it the mother of all radio telescopes. It is by far the world's largest radio telescope, and you can name any other one you want, and it will easily get lost in this one. This is big.
 
 [00:56:39] Art Bell:  
 Now, this is interesting. I'm beginning to get one. I've got two camera setups: SETI Cam A, right, which says "Forbidden," and SETI Cam B, which is beginning to show a photograph. I can only see the top part of somebody's head here, and I guess I'm going to get the rest of it as bandwidth will finally allow as the program goes on.
@@ -935,7 +935,7 @@ And you know what that march of technology is going to be? There's something in 
 And so it seems to.
 
 [01:24:45] Seth Shostak:  
-It does. He keeps throwing out those computers every every couple of years. You got to throw out your computer and buy a new one because the technology has marched on. Well, that technology affects what we're doing, and on the basis of this march of technology, you can kind of estimate how many stars you're going to be able to look at, say, ten years from now or twenty years from now. And it's not going to be another 600 stars. It's going to be 600,000 stars.
+It does. You keep throwing out those computers every every couple of years. You got to throw out your computer and buy a new one because the technology has marched on. Well, that technology affects what we're doing, and on the basis of this march of technology, you can kind of estimate how many stars you're going to be able to look at, say, ten years from now or twenty years from now. And it's not going to be another 600 stars. It's going to be 600,000 stars.
 
 [01:25:08] Art Bell:  
 Wow.
