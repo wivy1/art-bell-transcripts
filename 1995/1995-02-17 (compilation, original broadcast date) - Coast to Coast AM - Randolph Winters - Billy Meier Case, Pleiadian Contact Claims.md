@@ -111,7 +111,7 @@ Imagine a remote area of Switzerland. A farmer is contacted by extraterrestrials
 Randolph, I guess at this point in the story we've we've gone through his childhood. He's in his mid 30s now. He's taking photographs like crazy and having a lot of interaction with with these aliens. What I want to do now is, I guess, find out how in the world you managed to get in on all this, how you managed to make contact with Billy Meier. How did you do that?
 
 [00:09:24] Randolph Winters:  
-Well, actually, I came. I started seeing the photos myself about 1979 when they found their way to America. Billy first publishes photos in newspapers and magazines around Europe. He lives in Switzerland, so they started appearing in periodicals around there, and people, scientists, UFO investigators in the European area started, you know, looking into the case. People by the thousands around Europe were flocking to his home, and we knew nothing about it here in America.
+Well, actually, I came. I started seeing the photos myself about 1979 when they found their way to America. Billy first published his photos in newspapers and magazines around Europe. He lives in Switzerland, so they started appearing in periodicals around there, and people, scientists, UFO investigators in the European area started, you know, looking into the case. People by the thousands around Europe were flocking to his home, and we knew nothing about it here in America.
 
 And then Colonel Wendell Stevens, who's into UFO investigation here in the United States, heard about it, went to Switzerland, looked into it himself, and I saw some of the photos he was bringing back from Switzerland. And when I saw them, I thought, my, these are amazing. I was shocked by them, like most people are the first time that they see them. Absolutely. You know, we're used to seeing UFOs in the sky, a white, blurry object, and maybe one or two photos at best, but nothing like you know what you're looking at there. And Meier is taking pictures in the daytime. They're posing for them. They're beautiful. They're clear, and they're so obviously real. You just have to stop whatever you're doing and take a second look.
 
@@ -187,7 +187,7 @@ Sure.
 [00:14:51] Randolph Winters:  
 And which is what we have to do in our society. And Billy couldn't deal with that too long. He put up with it you know for four or five years, and eventually, as his family was, his situation was getting very difficult. His wife was getting upset with people trampling through the yard, and thousands of people had, you know, come to the farm.
 
-So Billy finally just closed the doors, and he had formed a group around himself of people that were willing to help him and help him disseminate the information. And he just decided he wasn't going to be public at all. He was going to write books and put them out in German. And if people wanted to read or hear about it, they just have to read a book. But he wasn't going to talk to anybody.
+So Billy finally just closed the doors, and he had formed a group around himself of people that were willing to help him and help him disseminate the information. And he just decided he wasn't going to be public at all. He was going to write books and put them out in German. And if people wanted to read or hear about it, they just have to read a book. But he wasn't going to talk to anybody anymore.
 
 [00:15:29] Art Bell:  
 I can understand that.
@@ -615,7 +615,7 @@ Yeah, he says there will be no more Florida in about two years. The, the whole s
 Talk about a rogue wave!
 
 [00:55:04] Randolph Winters:  
-Well, interestingly enough, Meier said the same thing twenty years ago. He was asking him about the future, and they told him the same thing, that by around the turn of the century that the hurricanes would increase tremendously, and so would the earthquakes. And now they seem to be stepping up the contact, saying that ninety-five is the year we start really paying attention because they really step up. Mm-hmm.
+Well, interestingly enough, Meier said the same thing twenty years ago. He was asking them about the future, and they told him the same thing, that by around the turn of the century that the hurricanes would increase tremendously, and so would the earthquakes. And now they seem to be stepping up the contact, saying that ninety-five is the year we start really paying attention because they really step up. Mm-hmm.
 
 [00:55:24] Art Bell:  
 Well, Gordon did make a prediction with regard to hurricanes in Florida.
