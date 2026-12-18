@@ -505,7 +505,7 @@ Control freak doctors who become gods themselves, so to speak, because they live
 [01:03:46] Art Bell:  
 Dannion, bottom of the hour, rest. We'll be right back to you. My guest is Dannion Brinkley, and we'll both be back, I think, in a moment.
 
-[01:04:07] Ross Mitchell:  
+[01:04:07] Ross Mitchell (recording):  
 Talk on the FM? You bet. We're Talk 102, WTAZ.
 
 [01:05:19] Unknown Speaker 3:  
@@ -532,7 +532,7 @@ We all know it's fun to rock and roll and party, but if you're going to drink, p
 [01:09:17] Unknown Speaker 8:  
 Brought to you by this station and the National Association of Broadcasters.
 
-[01:09:23] Unknown Speaker 6:  
+[01:09:23] Unknown Speaker 6 (recording):  
 You're listening to Coast to Coast AM here on Talk 102.
 
 [01:09:27] Unknown Speaker 9:  
