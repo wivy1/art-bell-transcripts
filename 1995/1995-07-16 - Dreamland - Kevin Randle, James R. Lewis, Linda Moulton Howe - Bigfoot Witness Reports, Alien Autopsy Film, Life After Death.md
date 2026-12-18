@@ -1025,37 +1025,37 @@ Oh two.
 [01:16:50] Rich Draeger (station promo):  
 Nothing beats a night out at the ballpark, especially when it means so much to the children of Central Illinois. Hi, this is Talk 102's Rich Draeger
 
-[01:16:57] Jack Craig:  
+[01:16:57] Jack Craig (station promo):  
 And I'm Jack Craig.
 
 [01:16:58] Rich Draeger (station promo):  
 Join us this Monday evening at Pete Vonachen Stadium as the Peoria Chiefs take on the Burlington Bees.
 
-[01:17:02] Jack Craig:  
+[01:17:02] Jack Craig (station promo):  
 That should be a heck of a game, Rich,
 
 [01:17:04] Rich Draeger (station promo):  
 And an equally good opportunity, Jack, to support the Coats for Kids Campaign.
 
-[01:17:08] Jack Craig:  
+[01:17:08] Jack Craig (station promo):  
 Yep, just bring in a new or used children's coat with you to drop off at the front gate, and your donation will get you into the game for just a dollar, and it'll help the Salvation Army keep deserving area children nice and warm for the winter ahead. So join us, won't you?
 
 [01:17:20] Rich Draeger (station promo):  
 Hey, good job, Jack.
 
-[01:17:21] Jack Craig:  
+[01:17:21] Jack Craig (station promo):  
 Yeah, thanks, Rich. You know, one thing's still bugging me.
 
 [01:17:24] Rich Draeger (station promo):  
 What's up?
 
-[01:17:25] Jack Craig:  
+[01:17:25] Jack Craig (station promo):  
 It's kind of warm for coats, isn't it?
 
 [01:17:26] Rich Draeger (station promo):  
 No, it's for this winter. Didn't you pay attention to what I just said?
 
-[01:17:31] Jack Craig:  
+[01:17:31] Jack Craig (station promo):  
 Huh? Boy, you talking to me?
 
 [01:17:32] Unknown Speaker 5 (recording):  
