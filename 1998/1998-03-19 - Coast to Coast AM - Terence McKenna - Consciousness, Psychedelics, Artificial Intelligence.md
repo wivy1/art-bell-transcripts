@@ -860,7 +860,7 @@ It's the it's no no no no. It's girls without razors.
 [02:22:50] Art Bell:  
 Oh my God! All right, Terence, hold on. It's a great place to break while I try and catch my breath. Terence McKenna is my guest. You ought to see his website. I'm Art Bell. This is Coast to Coast AM. This is Art Bell inviting you to join me every weeknight for interesting and controversial talk from Area 51 in Nevada, UFOs, time travel, the paranormal. Look, if you're talking about it, possibly just even thinking about it, you can guarantee we'll be covering it. It's coast to coast with me, Art Bell. Take a flight into strange airspace. Explore a world of mystery and supernatural phenomena. Don't take a wrong turn, though; you might run into the monsters of your dreams. This week on Dreamland, Mark Smith, author of Auras: See Them in Only 60 Seconds. Hello, I'm Art Bell. I'll guide you safely through Dreamland into the Kingdom of Nye.
 
-[02:29:35] Ross Mitchell:  
+[02:29:35] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [02:29:55] Art Bell:  
@@ -1028,7 +1028,7 @@ On Wall Street Thursday, another record day. The Dow climbing 27 points to close
 [02:59:59] Unknown Speaker 1:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[03:00:44] Ross Mitchell:  
+[03:00:44] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222 from east of the Rockies. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [03:01:59] Art Bell:  
