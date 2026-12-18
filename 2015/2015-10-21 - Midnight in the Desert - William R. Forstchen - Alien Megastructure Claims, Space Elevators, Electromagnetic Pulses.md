@@ -85,7 +85,7 @@ And it was whether there is or there is not. Both prospects are equally in
 [00:26:15] Art Bell:  
 The Desert via Skype worldwide, if
 
-[00:26:55] Ross Mitchell:  
+[00:26:55] Ross Mitchell (recording):  
 On a computer, please be sure to use a headphone mic and call MITD That's MITD
 
 [00:27:02] Art Bell:  
@@ -355,7 +355,7 @@ Yes, you have a weight that is rocket powered, and you guide it down. It's like 
 [00:46:00] Art Bell:  
 All right, hold it right there. Hold it right there. We're at a two-minute break here, so take a deep breath and we'll be right back. Professor Forstchen is my guest. I'm Art Bell, and you know what this is, right? Midnight in the desert. Think about it, a space elevator, pillar to the sky.
 
-[00:46:49] Ross Mitchell:  
+[00:46:49] Ross Mitchell (recording):  
 Midnight sweeps across America. You've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:47:02] Art Bell:  
