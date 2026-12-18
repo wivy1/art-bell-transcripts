@@ -653,7 +653,7 @@ About 22 years ago, my wife and I bought an older house, and I created a small b
 Right.
 
 [00:35:44] Caller 10:  
-And it had a window that was visible when the door was open. You can see right into the room and right to the window. And it was a small room, so just opposite the door was where the bed was and a little dresser and an old toy chest. One night, about 2:30 in the morning, my daughter called to me, and she said, "Daddy, Daddy, Daddy," and I said, "Come here." And she said, "I can't. There's someone in the doorway." So I just leaned out of the bed onto the with my arm on the floor and looked out, and I could see her window, and there was nobody in the doorway. And I said, "Come in to me. Come to the bedroom." And she said, "I can't." She said, "There's a very, very tall man in the doorway, and he's shaking his finger at me. No." So I said, "Well, you tell him what we've always discussed that you have to come to me." So I watched her step out in front of the light of the window, and when she went to the doorway, she squeezed past, and she said, "Excuse me." She came running in and jumped in the bed with my wife and I said, "What was that all about?" And she said, "There was a man bigger than you, with yellow eyes, who was standing there staring at me."
+And it had a window that was visible when the door was open. You can see right into the room and right to the window. And it was a small room, so just opposite the door was where the bed was and a little dresser and an old toy chest. One night, about 2:30 in the morning, my daughter called to me, and she said, "Daddy, Daddy, Daddy," and I said, "Come here." And she said, "I can't. There's someone in the doorway." So I just leaned out of the bed onto the with my arm on the floor and looked out, and I could see her window, and there was nobody in the doorway. And I said, "Come in to me. Come to the bedroom." And she said, "I can't." She said, "There's a very, very tall man in the doorway, and he's shaking his finger at me. No." So I said, "Well, you tell him what we've always discussed that you have to come to me." So I watched her step out in front of the light of the window, and when she went to the doorway, she squeezed past, and she said, "Excuse me." She came running in and jumped in the bed with my wife and I. And I said, "What was that all about?" And she said, "There was a man bigger than you, with yellow eyes, who was standing there staring at me."
 
 [00:36:52] Art Bell:  
 Oh, brother, yellow eyes, huh?
@@ -1999,7 +1999,7 @@ Yeah, that's what it could have been. As a matter of fact, it is odd. It is kind
 Right.
 
 [01:50:52] Art Bell:  
-Just somehow alien enough, but the two people would come up with that was pretty weird.
+Just somehow alien enough, but that two people would come up with that was pretty weird.
 
 [01:50:56] Leland Gregory:  
 Yeah, really. Unless it's like the Dahmer restaurant.
@@ -2008,7 +2008,7 @@ Yeah, really. Unless it's like the Dahmer restaurant.
 It's unfortunate, isn't it, that some of these just are not clearer. They have these people don't know they have these giant reel-to-reel recorders that are going at an extremely slow speed, and so of course you can't get the sound quality that you want a lot of times.
 
 [01:51:23] Leland Gregory:  
-Right, and we even took them to you know an audio studio and worked on as much as we could, and it I mean that's as good as it sounds.
+Right, and we even took them to you know an audio studio and worked on them as much as we could, and it I mean that's as good as it sounds.
 
 [01:51:32] Art Bell:  
 Okay,
@@ -2229,7 +2229,7 @@ Yeah,
 They deserve medals.
 
 [02:04:14] Art Bell:  
-Well, I've you know Bob Crane of C. Crane Company is a good friend of mine, and he runs an electronic company, and you could imagine with some fairly sophisticated electronics getting out there, some of the calls they get.
+Well, I've you know Bob Crane of the C. Crane Company, he's a good friend of mine, and he runs an electronic company, and you could imagine with some fairly sophisticated electronics getting out there, some of the calls they get.
 
 [02:04:26] Leland Gregory:  
 Right.
