@@ -4,7 +4,7 @@
 **Topics:** Open Lines, Euthanasia, Immigration  
 
 [00:00:19] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening and morning, as the case may be in all these many time zones now, actually worldwide, and I'll talk a little more about that tonight. Welcome. Good to have you. Coast to Coast AM is a show, but the coverage now is sort of worldwide. It's actually amazing what's happened to this program, but commercially from the Hawaiian Islands, the Tahitian Islands, all the way across this great land to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide via the internet. This is Coast to Coast AM. Gosh, it's good to be here, everybody.
+From the High Desert in the Great American Southwest. I bid you all good evening and morning, as the case may be in all these many time zones now, actually worldwide, and I'll talk a little more about that tonight. Welcome. Good to have you. Coast to Coast AM is a show, but the coverage now is sort of worldwide. It's actually amazing what's happened to this program, but commercially from the Hawaiian Islands, the Tahitian Islands, all the way across this great land to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide via the internet. This is Coast to Coast AM. Gosh, it's good to be here, everybody.
 
 I want to get this out right away. I learned last night that real audio was down for a while on the internet, or if not most of the program. So there you are. Our international line works. Ta-da! AT&T has done it, folks, and we learned that throughout the evening, last evening, and we got it checked out from all kinds of locations around the world, and we'll we'll give it out now, along with the other numbers we have. We're now prepared to take free international calls. I say again, free international calls. We have right here, right here in front of my finger, the first truly toll-free international line in the world. And AT&T did that for us, and I want to thank AT&T. Man, they have worked their butts off, and they actually did it. They didn't even know if they could do it. It was a challenge, and they took it up. So we have an international toll-free line. It will not cost you any money from anywhere in the world, and the way you call it. Now listen very, very carefully. It may vary a little country to country. In some countries, you're going to have to get the operator, like Hong Kong. But in many countries, all you've got to do is call up your operator and get the AT&T USA direct access number. Get it and dial it, and then dial 800-893-0903. It is going to take us a while, obviously, to develop this and for the word to get out. The new international line is now up on the web page as well. But let me say it one more time. If you want to call internationally from wherever you are in the world, you just toll free at that. Just an amazing thing, and I again, boy, thank you, AT and T, for all your work. Dial and all the nasty things I said about AT and T. Dial your AT and T USA direct access number, and then our 800-893-0903 number. That's 800-893-0903 internationally. When we begin taking calls now.
 
@@ -81,7 +81,7 @@ So yeah,
 But that's the society's dictating what you know the individual does.
 
 [00:29:57] Art Bell:  
-All right, dear. Thank you. Well, obviously, I'm not going go any farther than that. On my international line, which is ringing. Hello. Hello there.
+All right, dear. Thank you. Well, obviously, I'm not going to go any farther than that. On my international line, which is ringing. Hello. Hello there.
 
 [00:30:04] Caller 2 (Kumi):  
 Hello. I’m Kumi.
@@ -264,7 +264,7 @@ Oh, my sir, there's been about a thousand miles of water under the bridge since 
 Okay. Did any NASA officials come forward with them? There was talk of
 
 [00:33:42] Art Bell:  
-Man and astronaut. Yes, yes, sir. Yes, they did. But of the archive people who took care of the photographs came forward. So yes, I but I really can't fill you in on all of this. Catch up with it on the website or our newsletter.
+Man and astronaut. Yes, yes, sir. Yes, they did. But one of the archive people who took care of the photographs came forward. So yes, I but I really can't fill you in on all of this. Catch up with it on the website or our newsletter.
 
 [00:33:56] Caller 3:  
 I realize that I'm amazed that the networks, the major networks, haven't picked this up.
@@ -312,7 +312,7 @@ Yes.
 Somehow I get in behind and get in the drawer from from behind somehow.
 
 [00:35:32] Art Bell:  
-Yes, sir. Behind, behind. 2020 hindsight, psychic vision. Should have told me last night. Sheesh! I almost had a heart attack. Well, today Comet is beginning to slowly come forth. It's really funny to listen to. He's having this little internal fight with himself. He's living in the bathroom, and that's his safe place. And you'll hear this meow meow meow like this, and he's what? What he's doing is he's fighting with himself. It's like “I want to come out. I'm lonely. I really want friends, but you know, I'm scared to death of you.” And so that's exactly where it is. And he's venturing out now. He'll steal out from his room and walk around the living room a little bit, and then suddenly get spooked and go running back to his bathroom. And then you'll hear a meow, and he'll fight with himself for a while, and he'll come out again. And he'll look around. It really is pretty cool, actually. We're watching a completely wild animal discover a civilized world, and he's not banging into walls anymore, anything like that, he's walking. So things are a changing, and it's really, really fun to watch. But man, if you could have seen that cat gum shooting out of that door, heart attack time! East of the Rockies, you're on the air. Hello.
+Yes, sir. Behind, behind. 2020 hindsight, psychic vision. Should have told me last night. Sheesh! I almost had a heart attack. Well, today Comet is beginning to slowly come forth. It's really funny to listen to. He's having this little internal fight with himself. He's living in the bathroom, and that's his safe place. And you'll hear this meow meow meow like this, and he's what? What he's doing is he's fighting with himself. It's like “I want to come out. I'm lonely. I really want friends, but you know, I'm scared to death of you.” And so that's exactly where it is. And he's venturing out now. He'll steal out from his room and walk around the living room a little bit, and then suddenly get spooked and go running back to his bathroom. And then you'll hear him meow, and he'll fight with himself for a while, and he'll come out again. And he'll look around. It really is pretty cool, actually. We're watching a completely wild animal discover a civilized world, and he's not banging into walls anymore, anything like that, he's walking. So things are a changing, and it's really, really fun to watch. But man, if you could have seen that cat gum shooting out of that door, heart attack time! East of the Rockies, you're on the air. Hello.
 
 [00:37:11] Caller 5 (Jeff):  
 Hello, Art.
@@ -2610,7 +2610,7 @@ The devil. I was going to call in and say that until Bryn Marie got got in ahead
 Then he called us. He called us with some level of telephone technology. That's right. And then he was distributed throughout the world by the internet. He's probably bashing his head against the blank stone wall right now.
 
 [02:47:56] Caller 33 (Steve):  
-That's right. If God would have wanted to talk all over the world, he would have us a cup and a string attached to our mouth.
+That's right. If God would have wanted us to talk all over the world, he would have given us a cup and a string attached to our mouth.
 
 [02:48:09] Art Bell:  
 Oh, one of the best calls of the night, Steve.
@@ -2619,7 +2619,7 @@ Oh, one of the best calls of the night, Steve.
 Okay.
 
 [02:48:11] Art Bell:  
-Thank you. If God had wanted us to do all that, he'd he'd given us a string attached to our ears with a cup. That's right. East of the Rockies, you're on the air. Hello.
+Thank you. If God had wanted us to do all that, he'd- he'd have given us a string attached to our ears with a cup. That's right. East of the Rockies, you're on the air. Hello.
 
 [02:48:25] Caller 34:  
 Hi, Art.
