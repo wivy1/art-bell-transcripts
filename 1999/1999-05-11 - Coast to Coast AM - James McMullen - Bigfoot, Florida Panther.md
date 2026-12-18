@@ -432,7 +432,7 @@ Okay, one more. How long do you think before Curtis gets back the hour?
 [00:22:29] Art Bell:  
 Well, I don't know. Ask Curtis when he thinks hell is going to freeze over and-
 
-[00:22:33] Ross Mitchell:  
+[00:22:33] Ross Mitchell (recording):  
 Do the wild thing at 775-727-1295.
 
 [00:22:40] Art Bell:  
@@ -549,7 +549,7 @@ What did he say?
 [00:26:23] Caller 10 (Paul):  
 Well-
 
-[00:26:24] Ross Mitchell:  
+[00:26:24] Ross Mitchell (recording):  
 West of the Rockies, call toll free 1-800-618-8255.
 
 [00:26:30] Caller 10 (Paul):  
