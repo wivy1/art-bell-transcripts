@@ -365,7 +365,7 @@ All right, Richard, hold it. Let him say what he wants to say. Then you can read
 It said on behalf of Richard C. Hoagland and Art Bell for subsequent play on the Art Bell show, and like I said, there's no way I'm going to do a taped interview because everything gets distorted. I've seen it. Can I just go back to O.J. Simpson's story? You say-
 
 [00:21:52] Richard C. Hoagland:  
-No, sir. You may not. Let me finish, okay? No, there's a joke. There was a joke in the New Yorker many years ago. It's a cartoon written by one of their eloquent cartoonists, which depicts two dogs sitting in front of a computer terminal. One dog says the other, "Go on, type something." On the internet, nobody knows you're a dog. The problem with the internet, the problem with this entire discussion this evening, is it's soap opera. It's virtual reality soap opera. You have been pointing fingers from the other side.
+No, sir. You may not. Let me finish, okay? No, there's a joke. There was a joke in the New Yorker many years ago. It's a cartoon written by one of their eloquent cartoonists, which depicts two dogs sitting in front of a computer terminal. One dog says to the other, "Go on, type something." On the internet, nobody knows you're a dog. The problem with the internet, the problem with this entire discussion this evening, is it's soap opera. It's virtual reality soap opera. You have been pointing fingers from the other side.
 
 [00:22:21] Paul Dore:  
 That's your website, is it?
@@ -908,7 +908,7 @@ You bet. We're at the top of the hour, and we will be back and continue with thi
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here is Art.
 
 [00:38:50] Art Bell:  
-Paul Dore is here from Great Britain, and so is Richard C. Hoagland, and we are talking about the Pegasus hoax, and we'll get right back to it. All and somehow lower the rhetoric. Both of you are back on the air again, and I want to say this: I'm a real neophyte when it comes to the internet. I've been learning over the last few years, but I'm still a neophyte. If I need help with something like trying to trace something or something like that, I turn to Keith Rowland, who is my webmaster, and he helps me. I'm a neophyte, Paul. I'm telling you right now, Richard. Richard, when it comes to email and things about the net, no offense, Richard, but Richard is a complete dummy compared to me, and I'm a dummy. I'm a neophyte. So Richard C. Hoagland would not have the expertise to fake anything, Paul. You, on the other hand, and I'm not saying you have faked anything other than the one thing you have admitted to.
+Paul Dore is here from Great Britain, and so is Richard C. Hoagland, and we are talking about the Pegasus hoax, and we'll get right back to it. All right, let's try and somehow lower the rhetoric. Both of you are back on the air again, and I want to say this: I'm a real neophyte when it comes to the internet. I've been learning over the last few years, but I'm still a neophyte. If I need help with something like trying to trace something or something like that, I turn to Keith Rowland, who is my webmaster, and he helps me. I'm a neophyte, Paul. I'm telling you right now, Richard. Richard, when it comes to email and things about the net, no offense, Richard, but Richard is a complete dummy compared to me, and I'm a dummy. I'm a neophyte. So Richard C. Hoagland would not have the expertise to fake anything, Paul. You, on the other hand, and I'm not saying you have faked anything other than the one thing you have admitted to.
 
 [00:39:53] Paul Dore:  
 I don't know how to fake-
@@ -1400,7 +1400,7 @@ Well, I can assure you that would not be Richard Hoagland. There's no question a
 The only problem I've got is the person that did the hoax. If you look at their other stuff, it's they haven't got the know-how and the storytelling ability that Richard's got.
 
 [01:01:01] Art Bell:  
-I think Richard picked up on this after it happened, Paul. And I think that if you and Richard got together and compared your information and got some assistance, we could really find out who did do this and more importantly, why they did it. The place where I tend to agree with Richard, Paul, is that this was done for more than just a simple joke. This was done for a larger reason. Do you think that possible?
+I think Richard picked up on this after it happened, Paul. And I think that if you and Richard got together and compared your information and got some assistance, we could really find out who did do this and more importantly, why they did it. The place where I tend to agree with Richard, Paul, is that this was done for more than just a simple joke. This was done for a larger reason. Do you think that's possible?
 
 [01:01:29] Paul Dore:  
 No.
@@ -1526,7 +1526,7 @@ Paul, I do tend to agree that there is some other reason behind this, other than
 Well, okay, but the person that did the hoax previously hoaxed the Rainbow Documents. I've been told. Now, what purpose did they do that?
 
 [01:06:21] Art Bell:  
-The Rainbow Documents. I'm sorry, I'm not familiar.
+The Rainbow Documents. I'm sorry, I'm not familiar with them.
 
 [01:06:24] Paul Dore:  
 I'm not familiar with them either.
@@ -2577,7 +2577,7 @@ Okay, that's fine. First, let us now retreat. This last hour was one of the most
 Well, I think unfortunately, the first thing I got was why did I pick up the phone tonight when Art Bell called me? That's the first thing. I think that unfortunately, it's kind of what I expected. I don't know if you have the entire article that he wrote that you took those excerpts from, but I have the entire thing.
 
 [02:00:09] Art Bell:  
-Yeah, I just read a portion of about half of it. I think.
+Yeah, I just read a portion of it, about half of it, I think.
 
 [02:00:12] Michael Bara:  
 I think it really jumps back and forth between sanity and almost what I would describe as insanity. There's a number of things in there that are really bizarre, and I kind of was beginning to come to the conclusion from reading and reviewing what was on there that this was somebody who, you know, I think we should feel sorry for. I think he's got some problems.
@@ -2700,7 +2700,7 @@ Oh, that's sorry. Yes, I forgot that. This electronic instant satisfaction, inst
 Yeah.
 
 [02:05:44] Michael Bara:  
-Well, you know, and I also would like to comment. I mean, he did send two emails to my public email address and he you know accused us of faking everything, which is whenever I hear this, it really makes me laugh because I mean we don't have time to fake anything and we don't have to. I mean there's so many things so many projects we'd like to work on that we don't have time for that is really silly.
+Well, you know, and I also would like to comment. I mean, he did send two emails to my public email address and he you know accused us of faking everything, which is whenever I hear this, it really makes me laugh because I mean we don't have time to fake anything and we don't have to. I mean there's so many things so many projects we'd like to work on that we don't have time for. That is really silly.
 
 [02:06:11] Art Bell:  
 Well Michael, didn't it bother you a little, Michael, that he said he agreed with every word of what I read at the opening of the segment that he agreed that weather control was going on but that Richard was a pathological liar with regard to the evidence that he put on the website?
@@ -2776,7 +2776,7 @@ Well, what I can tell you is that starting with President Clinton's visit to Hou
 Right?
 
 [02:17:15] Michael Bara:  
-David found some reversals from Dan Goldin, who made a speech just prior in introducing the president. And in those, there was a mention of something going down in December. Now, I don't remember the exact reversal. It's no longer on David's website. At least it was not the last time I checked. That I don't think that one is there. But it used to be there, and a lot of us have it. And I think I've got it somewhere in my hard drive.
+David found some reversals from Dan Goldin, who made a speech just prior to introducing the president. And in those, there was a mention of something going down in December. Now, I don't remember the exact reversal. It's no longer on David's website. At least it was not the last time I checked. That I don't think that one is there. But it used to be there, and a lot of us have it. And I think I've got it somewhere in my hard drive.
 
 [02:17:43] Art Bell:  
 Sure.
@@ -2986,7 +2986,7 @@ Yeah. I mean, I really hate to pile on, but David is leaving us no choice in the
 Right.
 
 [02:29:18] Keith Rowland:  
-And so, once he finally decided he was going to do the program, once we decided, once we found out you were coming back, then we had about a week before David was going to go on to find somebody to transfer the website to. I spent several days doing so. He spent several days looking for somebody. We finally got somebody. I worked for two days with the new provider in getting the website moved over as smooth as possible, and I got email accounts transferred over there. All the website material I personally transferred to the new website, so on, so on. The new internet provider was more than you know, welcome my help, and it got it transferred over. Matter of fact, the website had been up a couple days prior airtime of his program,
+And so, once he finally decided he was going to do the program, once we decided, once we found out you were coming back, then we had about a week before David was going to go on to find somebody to transfer the website to. I spent several days doing so. He spent several days looking for somebody. We finally got somebody. I worked for two days with the new provider in getting the website moved over as smooth as possible, and I got email accounts transferred over there. All the website material I personally transferred to the new website, so on and so on. The new internet provider was more than you know, welcome my help, and it got it transferred over. Matter of fact, the website had been up a couple days prior airtime of his program,
 
 [02:30:01] Art Bell:  
 Right?
@@ -3033,10 +3033,10 @@ Appreciated. Take care. That's Keith Rowland, my webmaster. And now let me see i
 I am here.
 
 [02:35:04] Art Bell:  
-All right, and if I'm doing this right, Mike Bara should be here. Michael,
+All right, and if I'm doing this right, Mike Bara should be here. Michael?
 
 [02:35:09] Michael Bara:  
-Here.
+I'm here.
 
 [02:35:09] Art Bell:  
 Okay, good.
@@ -3120,7 +3120,7 @@ You just-it's the second item down on the main page. Click on that. Scan down to
 So, in other words, they can compare what Pinella did in terms of reversals of the same material with what David Oates presented.
 
 [02:38:05] Michael Bara:  
-Exactly. Yeah, he's got both there. What he sent David, and how it came back out again. One other thing, too, I want to clear up is that I did go to Oates' website during the break here, and what I previously said that the December seventh reversals were gone, both the Dan Goldin reversal and the bringing NASA with December seventh are both back on the website. They were gone for a period of a couple weeks, given the transition. I guess that's reasonable, but they're back up there now.
+Exactly. Yeah, he's got both there. What he sent David, and how it came back out again. One other thing, too, I want to clear up is that I did go to Oates' website during the break here, and what I previously said that the December seventh reversals were gone, both the Dan Goldin reversal and the bringing NASA with December seventh are both back on the website. They were gone for a period of a couple of weeks, given the transition. I guess that's reasonable, but they're back up there now.
 
 [02:38:33] Art Bell:  
 I see. All right, so people can hear them. Good.
