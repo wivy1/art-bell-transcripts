@@ -4,7 +4,7 @@
 **Guest:** Rebecca O'Donnell  
 **Topics:** Ghost Stories, Ghost Photo Contest  
 
-[00:01:33] Ross Mitchell:  
+[00:01:33] Ross Mitchell (recording):  
 Wanna take a ride? From the high desert and the great American Southwest exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:47] Art Bell:  
