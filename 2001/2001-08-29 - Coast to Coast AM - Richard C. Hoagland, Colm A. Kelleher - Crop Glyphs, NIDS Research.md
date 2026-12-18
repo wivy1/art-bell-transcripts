@@ -243,7 +243,7 @@ That's remarkable. I've heard that before, but yes, that's remarkable.
 And then other formations that we went into, maybe in the ensuing days, there was no hint of that whatsoever. And it just seemed to be this particular formation. It was very disorienting, and all of the people that I was with felt the same.
 
 [00:24:43] Art Bell:  
-So one might speculate little bit of residual energy of some sort or another left because it was so fresh.
+So one might speculate a little bit of residual energy of some sort or another left because it was so fresh?
 
 [00:24:53] Colm Kelleher:  
 That was the speculation that was going around. We had no, we didn't have any measuring equipment with us. We were simply there to grab, to gather the plants, and just to ship them back to Dr. Levengood.
