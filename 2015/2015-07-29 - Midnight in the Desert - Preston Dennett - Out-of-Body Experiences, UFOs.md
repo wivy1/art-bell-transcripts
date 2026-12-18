@@ -843,8 +843,11 @@ Well, I have heard that people do get attached to houses, that ghosts get attach
 [00:56:47] Preston Dennett:  
 Yeah, I love my little house.
 
-[00:56:49] Art Bell:  
-I don't want to leave it. I mean, it is part of a human's comfort level, right? In life, your house is your castle, whatever you want to call it, your comfort place.
+[00:56:49] Preston Dennett:  
+I don't want to leave it.
+
+[00:56:50] Art Bell:  
+I mean, it is part of a human's comfort level, right? In life, your house is your castle, whatever you want to call it, your comfort place.
 
 [00:56:59] Preston Dennett:  
 But here's the thing, Art. You have one on the other side. You can create one, is what I'm saying. And it's awesome because you can build things any way you want with just your thought power. You know, once you get good at this and you go up, what I would say, you know, to the next dimension beyond, or a dimension beyond the pastoral realms, which is, you know, gets really crazy up in the higher realms because you can do all these things that are like superhuman.
