@@ -808,7 +808,7 @@ Absolutely, absolutely.
 [01:03:20] Art Bell:  
 Yeah, sure. Elton, hold on. We'll be right back to you. It's bottom of the hour break. Remember to order a copy of this or any other Dreamland program. Boy, I'll bet you'd like a copy of this one, wouldn't you? Call 1-800-917-4278 newsletter. Also at that number 1-800-917-4278. We'll be right back. changing.
 
-[01:03:55] Unknown Speaker 3 (recording):  
+[01:03:55] WTAZ station ID (recording):  
 You're right where you should be. Talk 102.
 
 [01:04:01] Art Bell:  
@@ -1140,10 +1140,10 @@ All right, that's a good hook. The human mind coming up next with Elton Elliott.
 [01:24:35] Ross Mitchell (recording):  
 Hot talk, Talk 102.
 
-[01:24:51] Unknown Speaker 4:  
+[01:24:51] Unknown Speaker 3:  
 Here's the Talk 102 forecast for Central Illinois. Clear and cooler tonight with a low near 50 degrees. Increasing cloudiness tomorrow and a high around 75. And Tuesday's outlook: occasional showers and thunderstorms likely with a high near 65 degrees. At seven seven twenty seven, it's 66 degrees. Keep listening. Dreamland continues on Talk 102.
 
-[01:26:09] Unknown Speaker 5 (recording):  
+[01:26:09] Unknown Speaker 4 (recording):  
 If you enjoy Dreamland's weekly news segments by Linda Moulton Howe, which features updates about mysterious phenomena. Then you might want to know more about her books and documentaries. Linda Moulton Howe is an Emmy award-winning television producer, writer, and researcher of Earth mysteries linked to non-human intelligences. Her books and videos provide scientific data and firsthand eyewitnesses. Linda Moulton Howe's two books, "An Alien Harvest" and " Glimpses of Other Realities," are acclaimed for their quality, depth, photographs, and drawings. If you are interested in learning more about the mysterious animal mutilations, crop circles, UFO sightings, the human abduction syndrome, and government knowledge about these worldwide phenomena, you will enjoy these books and videos available directly from LMH Productions. You can dial one eight hundred seven zero seven ninety nine ninety three to order. That's 1-800-707-9993.
 
 [01:27:16] Art Bell:  
@@ -1248,7 +1248,7 @@ All right. Boy, this is just a mind-boggling technology and I'm sitting here alm
 [01:34:40] Caller 12:  
 Yeah, this reminds me of a couple things that in my past. One is be careful what you ask for. The second reminded me of King Midas and the Golden Touch when he hugged his daughter.
 
-[01:34:50] Unknown Speaker 6:  
+[01:34:50] Unknown Speaker 5:  
 Mm-hmm.
 
 [01:34:51] Caller 12:  
@@ -1323,7 +1323,7 @@ And those strains of viruses, and I was kind of wondering, since they haven't be
 [01:37:41] Art Bell:  
 What a damn good question! You know, the caller is right. Ebola, they have speculated it comes from crystals and caves, and they've talked about a million different things, but they don't know. They have no idea where it keeps coming from.
 
-[01:37:53] Unknown Speaker 7:  
+[01:37:53] Unknown Speaker 6:  
 Or
 
 [01:37:53] Elton Elliott:  
