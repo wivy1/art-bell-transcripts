@@ -1344,28 +1344,28 @@ Yeah.
 [02:10:43] Art Bell:  
 In a moment, it will begin.
 
-[02:10:45] Unknown Speaker 1:  
+[02:10:45] Unknown Speaker 1 (recording):  
 Now that
 
-[02:10:51] Unknown Speaker 10:  
+[02:10:51] Unknown Speaker 10 (recording):  
 You're
 
-[02:10:53] Unknown Speaker 1:  
+[02:10:53] Unknown Speaker 1 (recording):  
 Gone, needles
 
-[02:10:54] Unknown Speaker 11:  
+[02:10:54] Unknown Speaker 11 (recording):  
 And pins.
 
-[02:10:56] Unknown Speaker 1:  
+[02:10:56] Unknown Speaker 1 (recording):  
 While I sit here, watching that
 
-[02:10:59] Unknown Speaker 12:  
+[02:10:59] Unknown Speaker 12 (recording):  
 Clock, till
 
-[02:11:04] Unknown Speaker 1:  
+[02:11:04] Unknown Speaker 1 (recording):  
 You return, lighting
 
-[02:11:11] Unknown Speaker 13:  
+[02:11:11] Unknown Speaker 13 (recording):  
 That
 
 [02:12:38] Ross Mitchell (recording):  
