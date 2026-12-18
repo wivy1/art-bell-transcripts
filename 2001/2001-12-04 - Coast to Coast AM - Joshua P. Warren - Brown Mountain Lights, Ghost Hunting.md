@@ -785,10 +785,10 @@ And are there photographs of this or any?
 Have seen a photograph of this, and strangely enough, after he died, someone or some entity supposedly came in with a bulldozer and wiped out his shop and wiped clean any trace he had ever been there, and no one seems to know what happened to this mummy. But I have seen a photograph of it, and in fact, I am in possession of a photograph, and I'd be happy to send it on to you.
 
 [00:50:37] Art Bell:  
-Oh, who are you really? Do you have it in handy computer form by any chance?
+Oh, are you really? Do you have it in handy computer form by any chance?
 
 [00:50:43] Joshua P. Warren:  
-You know, I don't have it scanned in, and as a matter of fact, my scanner is not functioning. I could take a JPEG of it with a Mavica and send it, even though it wouldn't be good quality. And of course, I don't have rights to this picture, but this photograph.
+You know, I don't have it scanned in, and as a matter of fact, my scanner is not functioning. I could take a JPEG of it with a Mavica and send it, even though it wouldn't be good quality. And of course, I don't have rights to this picture, but this photograph-
 
 [00:50:57] Art Bell:  
 Well, who does?
@@ -1031,7 +1031,7 @@ Right. I'll certainly do it.
 You guys have just been keeping this stuff to yourself, huh?
 
 [01:16:58] Joshua P. Warren:  
-Pretty much. Yes, we have an archive, and you know, we do segments here and there for TV, and especially around Halloween. You know, there's always an interest in paranormal research, and so you know, some of our footage, just like the Brown Mountain footage, we were the first team to capture footage of the Brown Mountain Lights to our knowledge, in history, and you know we have a work ethic. We're very determined when we get on the scene that if something is happening, by golly, we want to document it. You know,
+Pretty much. Yes, we have an archive, and you know, we do segments here and there for TV, and especially around Halloween. You know, there's always an interest in paranormal research, and so you know, some of our footage, just like the Brown Mountain footage, we were the first team to capture footage of the Brown Mountain Lights, to our knowledge, in history. And you know we have a work ethic. We're very determined when we get on the scene that if something is happening, by golly, we want to document it. You know,
 
 [01:17:26] Art Bell:  
 Sure.
