@@ -1621,7 +1621,7 @@ The beginning.
 Yes, around 1979, I got involved in a haunted house project. When I say haunted house project, I'm talking a theatrical event that would happen every year in my hometown up in Vermont.
 
 [01:45:49] Art Bell:  
-You mean they put on a play about a haunted house?
+You mean they put on a play about a haunted house or something?
 
 [01:45:52] Caller 23 (Jim):  
 No, we found an old building and we put on a haunted house.
@@ -1636,7 +1636,7 @@ We didn't realize the building was already occupied.
 Actually haunted.
 
 [01:46:03] Caller 23 (Jim):  
-Oh yeah. Well, the whole thing was started by the local Jaycees, and they were just doing it as a fundraiser. I got yanked in.
+Oh yeah. Well, the whole thing was started by the local Jaycees, and they were just doing it as a fundraiser, and I got yanked in.
 
 [01:46:10] Art Bell:  
 Jaycees is usually pretty nice.
@@ -1648,7 +1648,7 @@ Oh yeah, yeah, yeah. Great bunch of people.
 Oh, oh, you mean the function, not the haunted?
 
 [01:46:16] Caller 23 (Jim):  
-Yeah, yeah, yeah, yeah. Great bunch of people were, you know, getting involved, raised a little money for the community, and they pulled me in because they knew I was a makeup artist. And of course, when you're doing a scary haunted house, you want someone who can do the blood and the gore and all the fun stuff like that. So I got pulled in. So I went to a meeting at this building, and I pull up in front of this thing, and it looked like the Addams Family lived there. It was old. It was an old abandoned school building. Well, not entirely abandoned. Some of the offices were still being used, but it had been built around the turn of the century, very Victorian, two-story redstone kind of building.
+Yeah, yeah, yeah, yeah. A great bunch of people were, you know, getting involved and raised a little money for the community, and they pulled me in because they knew I was a makeup artist. And of course, when you're doing a scary haunted house, you want someone who can do the blood and the gore and all the fun stuff like that. So I got pulled in. So I went to a meeting at this building, and I pull up in front of this thing, and it looked like the Addams Family lived there. It was old. It was an old abandoned school building. Well, not entirely abandoned. Some of the offices were still being used, but it had been built around the turn of the century, very Victorian, two-story redstone kind of building.
 
 [01:46:51] Art Bell:  
 All right, listen, we've got this mentally pictured. Hold on, we'll do it after the break. All right?
@@ -1660,7 +1660,7 @@ Okay, sure.
 All right, all right, good. Stay right there.
 
 [01:47:43] Art Bell:  
-When you think about it, what better place for hauntings to occur than the yearly haunted house in town? You know, a lot of civic organizations do it for Halloween, right? They all build a haunted house. Goes on in almost every town across America. What better place, particularly over many years, to actually, you know, have the real thing present- the real McCoy- because you'd never be able to separate them, and nobody'd ever believe a word you say, and people can't hear you scream in space. West of the Rockies, you're on the air. Hello.
+When you think about it, what better place for hauntings to occur than the yearly haunted house in town? You know, a lot of civic organizations do it for Halloween, right? They all build a haunted house. It goes on in almost every town across America. What better place, particularly over many years, to actually, you know, have the real thing present- the real McCoy- because you'd never be able to separate them, and nobody'd ever believe a word you say, and people can't hear you scream in space. West of the Rockies, you're on the air. Hello.
 
 [01:48:21] Caller 24 (Marie):  
 Hi, Art. This is Marie in Spokane.
