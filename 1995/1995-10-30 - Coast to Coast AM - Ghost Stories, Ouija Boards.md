@@ -490,7 +490,7 @@ My name is Casey.
 Casey. Casey from Detroit, brother. Thank you.
 
 [00:46:12] Caller 4 (Casey):  
-Well, that's good listening to you, Art, and I'm sure you're going to get a lot more listeners from Detroit.
+Well, it's good listening to you, Art, and I'm sure you're going to get a lot more listeners from Detroit.
 
 [00:46:15] Art Bell:  
 All right. Thank you. Yeah, good to be on the air there.
@@ -567,7 +567,7 @@ Doing guy stuff.
 Yeah. And I was sitting there, and I, watching my smoke from my cigarette go up, and all of a sudden I see a face kind of appear into it. You know the smoke going up into the air,
 
 [00:48:54] Caller 5:  
-And I ask my friend, you know, "You see it?" And he's like, "Yeah," and it smiled kind of, and then it smiled. Yeah, it just smiled.
+And I asked my friend, you know, "Do you see it?" And he's like, "Yeah," and it smiled kind of, and then it smiled. Yeah, it just smiled.
 
 [00:49:07] Art Bell:  
 Now I could understand people blow smoke rings. Yeah, I could even understand blowing a face, but I can't understand it smiling.
