@@ -704,7 +704,7 @@ Is there any chance your program's going to be available through that?
 Yes, there's a good chance.
 
 [00:31:49] Caller 10 (Dale):  
-Ah, that answers my question because I'm going to buy that specifically. I'm going to subscribe specifically so I can pull you in wherever I'm at.
+Ah, that answers my question because I'm going to buy that just specifically. I'm going to subscribe specifically so I can pull you in wherever I'm at.
 
 [00:31:57] Art Bell:  
 Well, I imagine it's going to be something like that is going to I think mainly people like yourself, you know, long haul truck drivers, and I can absolutely understand why you would want it.
