@@ -1400,7 +1400,7 @@ And the brother dies, and now he's the wife of she's the wife of the other broth
 Which brings us to Focus Twenty Seven, or maybe we could go at Area Twenty Seven. Sure, right. So Area Twenty Seven, what is that?
 
 [01:56:55] Bruce Moen:  
-It's the third major area of our afterlife existence, and it's an area I would describe as one in which all the people there are in free association with all the other people there. That no one's beliefs are forced on anyone else. No one's will is forced on anyone else. It's a place where where thoughts are things and anything you desire. I mean, art. Maybe you'd like to live in a huge house overlooking the ocean in the tropics. Focus 27 is a place where the act of imagining such a place creates it in a way that is so real to you that it's just like a physical reality. A place where there's really no need to work for a living. I mean, you want a steak, you want it done exactly the way you like it. Just imagine it, and it's as real as.
+It's the third major area of our afterlife existence, and it's an area I would describe as one in which all the people there are in free association with all the other people there. That no one's beliefs are forced on anyone else. No one's will is forced on anyone else. It's a place where where thoughts are things and anything you desire. I mean, art. Maybe you'd like to live in a huge house overlooking the ocean in the tropics. Focus 27 is a place where the act of imagining such a place creates it in a way that is so real to you that it's just like a physical reality. A place where there's really no need to work for a living. I mean, you want a steak, you want it done exactly the way you like it. Just imagine it, and it's as real as it is.
 
 [01:57:49] Art Bell:  
 So then you you certainly are telling me then that in the afterlife, there is physicality as we understand it here. I mean, you're talking steaks the way you want them, and beer and women and sex and all that, right?
@@ -1652,7 +1652,7 @@ And they they're obviously just as deeply in love with this other person. Now, w
 How does this play out in heaven? How does it play out in heaven? Yeah.
 
 [02:13:40] Bruce Moen:  
-Well, in in a little bit of experience I have with such things, I would say that that they will be reunited in that in the afterlife. The original couple will certainly be able to to meet with each other, communicate with each other, and and perhaps this idea that we can only love one person is a physical world thing that we've taken on as a belief. And if these are truly loving people. would have to surmise that that the three of them will be able to exist in a way that that's beneficial for all. And then I don't mean necessarily married again or anything like that.
+Well, in in a little bit of experience I have with such things, I would say that that they will be reunited in that in the afterlife. The original couple will certainly be able to to meet with each other, communicate with each other, and and perhaps this idea that we can only love one person is a physical world thing that we've taken on as a belief. And if these are truly loving people, I would have to surmise that that the three of them will be able to exist in a way that that's beneficial for all. And then I don't mean necessarily married again or anything like that.
 
 [02:14:28] Art Bell:  
 Sounds a little communal.
@@ -1664,7 +1664,7 @@ Yeah. As I said before, this this focus twenty seven place, a place where no one
 Okay, east of the Rockies, you're on the air with Bruce Moen. Hello.
 
 [02:15:07] Caller 3:  
-Hello. Hello. Am I on there?
+Hello. Hello. Am I on the air?
 
 [02:15:09] Art Bell:  
 I think you are. Yeah. I hope you are. If you're not, we're in trouble.
@@ -1742,7 +1742,7 @@ That's fine. I was wondering, Bruce, do you ever get people? I mean, excuse me. 
 I'm glad you asked that question. I'm not a medium. I'm not someone like John Edward or Van Praagh who does this for people. I'm the kind of person who teaches others how to do it for themselves or to do it for others,
 
 [02:20:17] Art Bell:  
-Makes absolute sense. First time caller line, not a lot to talk. First time callers, area code 775-727-1222. Linda, I'm going to have to bleep that out. The one rule we have here is you're not allowed to use your last name on the air. So no problem. Let's begin again. You are Linda, and where are you?
+Makes absolute sense. First time caller line, not a lot of time. First time callers, area code 775-727-1222. Linda, I'm going to have to bleep that out. The one rule we have here is you're not allowed to use your last name on the air. So no problem. Let's begin again. You are Linda, and where are you?
 
 [02:20:37] Caller 5 (Linda):  
 I'm in Scottsdale.
