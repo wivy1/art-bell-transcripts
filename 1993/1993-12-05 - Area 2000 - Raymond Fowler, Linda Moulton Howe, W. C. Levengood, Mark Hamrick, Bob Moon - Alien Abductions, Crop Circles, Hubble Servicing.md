@@ -4,7 +4,7 @@
 **Guests:** Raymond Fowler, Linda Moulton Howe, W. C. Levengood  
 **Topics:** Alien Abductions, Crop Circles, Hubble Servicing  
 
-[00:00:02] Unknown Speaker 1 (recording):  
+[00:00:02] Area 2000 opening announcement (recording):  
 The following program is made possible by a grant from the Bigelow Foundation. Welcome to Area 2000. This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near death and after death experiences.
 
 To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
@@ -456,10 +456,10 @@ Oh, I'm ready.
 [00:54:38] Thomas Akers (recording):  
 Okay. They say you got a go for release.
 
-[00:54:40] Unknown Speaker 2:  
+[00:54:40] Unknown Speaker 1:  
 Expect twenty pulses on the arm. Okay, no hands! Is going to be twenty pulses on the heart rate for a shut burn.
 
-[00:54:48] Unknown Speaker 2 (recording):  
+[00:54:48] Unknown Speaker 1 (recording):  
 Okay.
 
 [00:54:49] Bob Moon:  
