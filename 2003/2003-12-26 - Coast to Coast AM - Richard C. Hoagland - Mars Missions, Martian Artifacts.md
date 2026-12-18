@@ -92,7 +92,7 @@ Well, I would generally agree with you that something bizarre is going on. In fa
 Right.
 
 [00:10:35] Richard C. Hoagland:  
-Many many years ago, when I was a fledgling reporter, you know, just a neophyte with CBS, working for Walter, they sent me out to JPL for oh the first time, and I remember wandering into an office one afternoon and I saw this blackboard, and it had a whole bunch of equations scribbled on it, and it had to do with the Mariner 6 and 7 at that time that were about to arrive at Mars. This was a couple of days after the Apollo 11 landing, and we'd all moved, all of us that had covered Apollo 11, which was incredible, up the street from Downey where North American Rockwell had their headquarters, where I had literally built a solar system in an abandoned aircraft hangar that we could wander through. They moved us all up the street to JPL to Pasadena to cover the flybys of Mars, which were literally only the second flyby that the United States had ever sent. The first one was Mariner 4 in '65, and this was now Mariner 6 and 7 in '69. So we get there, and no sooner had we arrived than there's a bulletin that they had lost contact with one of the spacecraft. They were two spacecraft en route, right? And we all rushed back to JPL because you know the guys had their pagers, and there were no cell phones in those days. It was literal little beeps, and then you went and found a phone somewhere.
+Many many years ago, when I was a fledgling reporter, you know, just a neophyte with CBS, working for Walter, they sent me out to JPL for oh the first time, and I remember wandering into an office one afternoon and I saw this blackboard, and it had a whole bunch of equations scribbled on it, and it had to do with the Mariner 6 and 7 at that time that were about to arrive at Mars. This was a couple of days after the Apollo 11 landing, and we'd all moved, all of us that had covered Apollo 11, which was incredible, up the street from Downey where North American Rockwell had their headquarters, where I had literally built a solar system in an abandoned aircraft hangar that we could wander through. They moved us all up the street to JPL to Pasadena to cover the flybys of Mars, which were literally only the second flyby that the United States had ever sent. The first one was Mariner 4 in '65, and this was now Mariner 6 and 7 in '69. So we get there, and no sooner had we arrived than there's a bulletin that they had lost contact with one of the spacecraft. There were two spacecraft en route, right? And we all rushed back to JPL because you know the guys had their pagers, and there were no cell phones in those days. It was literal little beeps, and then you went and found a phone somewhere.
 
 [00:12:00] Art Bell:  
 Sure.
@@ -116,7 +116,7 @@ And the engineer standing at the blackboard, turned and looked at me. He says, "
 The Great
 
 [00:12:55] Richard C. Hoagland:  
-Galactic. The Great Galactic Ghoul. And what they described to me was that they had noticed that a lot of the spacecraft that we and the Russians at that time, the Soviet Union, had tried to send to Mars, even as early as 1969, never made it. And they, this some wag, some you know clown, had basically put down the idea that there was this big you know galactic monster out there eating spacecraft headed for Mars. Well, it was tongue in cheek, of course. But over the years, as more and more missions have gone from more and more countries, the Japanese are the latest to fall prey a couple three weeks ago. You know, it it's not much of a joke.
+Galactic Ghoul. The Great Galactic Ghoul. And what they described to me was that they had noticed that a lot of the spacecraft that we and the Russians at that time, the Soviet Union, had tried to send to Mars, even as early as 1969, never made it. And they, this some wag, some you know clown, had basically put down the idea that there was this big you know galactic monster out there eating spacecraft headed for Mars. Well, it was tongue in cheek, of course. But over the years, as more and more missions have gone from more and more countries, the Japanese are the latest to fall prey a couple three weeks ago. You know, it it's not much of a joke.
 
 [00:13:39] Art Bell:  
 No.
@@ -755,13 +755,13 @@ Okay, all right, Richard, hold tight. We are at the top of the hour. I don't kno
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with guest host Art Bell. To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. And now sitting in for George Noory, here is Art Bell.
 
 [00:45:02] Art Bell:  
-Yes, indeed, here I am, and this is. I want you to listen very closely to me right now. All right, beginning tomorrow night, and then Wednesday night as well. I am going to be here, and during that time period, we are going to do what we traditionally do in the time period between Christmas and the New Year, and that is make predictions. It's your opportunity to make a prediction about something you think a major event that will occur in the year 2004. Now, listen to me, doggone it! Listen to me. I want a good hit rate this year, and what that means is that you just can't pull this prediction from any old orifice. I want you to sit down, spend a little quiet time, let your mind go as blank as you can get it, and then reach way out into that area from which such things come, I guess, and really try and give me a good prediction. I want the hit rate way up this year, and so it requires your cooperation. We'll begin taking the predictions, which are duly assigned a number and recorded and kept for a year in the Bell family vault. So this year, I want your cooperation. That means that you really take the time before you make your call, whether it's on Sunday or next Wednesday, as the year and calendar flips, to make your prediction a good one, a thoughtful one, one that you plucked from that special area that predictions, such predictions come from, and if you really spend a little time on it, we'll get some good predictions. And I want a great hit rate. It's going to be the best year we've ever had, but it all depends on you. Once again, Richard C. Hoagland, and we were about to be avail the contents of this email, Richard.
+Yes, indeed, here I am, and this is. I want you to listen very closely to me right now. All right, beginning tomorrow night, and then Wednesday night as well. I am going to be here, and during that time period, we are going to do what we traditionally do in the time period between Christmas and the New Year, and that is make predictions. It's your opportunity to make a prediction about something you think a major event that will occur in the year 2004. Now, listen to me, doggone it! Listen to me. I want a good hit rate this year, and what that means is that you just can't pull this prediction from any old orifice. I want you to sit down, spend a little quiet time, let your mind go as blank as you can get it, and then reach way out into that area from which such things come, I guess, and really try and give me a good prediction. I want the hit rate way up this year, and so it requires your cooperation. We'll begin taking the predictions, which are duly assigned and numbered and recorded and kept for a year in the Bell family vault. So this year, I want your cooperation. That means that you really take the time before you make your call, whether it's on Sunday or next Wednesday, as the year and calendar flips, to make your prediction a good one, a thoughtful one, one that you plucked from that special area that predictions, such predictions come from, and if you really spend a little time on it, we'll get some good predictions. And I want a great hit rate. It's going to be the best year we've ever had, but it all depends on you. Once again, Richard C. Hoagland, and we were about to be avail the contents of this email, Richard.
 
 [00:46:58] Richard C. Hoagland:  
 Well, before we get to that, I got a call during the break.
 
 [00:47:01] Art Bell:  
-Oh, good. Well, I got a fast blast. I want to talk about that.
+Oh, good. Well, I got a fast blast I want to talk to you about then.
 
 [00:47:04] Richard C. Hoagland:  
 Okay.
@@ -818,7 +818,7 @@ Maybe there could have been a lot of water.
 Yeah.
 
 [00:51:55] Richard C. Hoagland:  
-Then we get Odyssey in orbit. We get the GRS instrument, and my God, pole to pole, it's dripping with water. Of course, frozen.
+Then we get Odyssey in orbit. We get the GRS instrument, and my God, pole to pole, it's dripping with water. Of course, it's frozen.
 
 [00:52:04] Art Bell:  
 Yes.
@@ -860,7 +860,7 @@ Exactly. That's called science.
 Yep, you did it.
 
 [00:53:11] Richard C. Hoagland:  
-OEG board here. That's science.
+No Ouija board here. That's science.
 
 [00:53:12] Art Bell:  
 You predicted they would find the water, and they found it.
@@ -974,7 +974,7 @@ MARSIS can possibly reveal subsurface features equally as exciting, he says. To 
 All right. Well, so that would seem to be follow this particular radar. Okay, fine. If this mission should succeed and should get such photographs of underground cities that you and I both believe are there, then presumably somebody at some, I would say high level has made a decision that it's time for the world to find out that there was a civilization on Mars, or it wouldn't be happening.
 
 [00:58:38] Richard C. Hoagland:  
-That's one excellent model, and that's the model I would have gone for up until the last year and a half. Okay.
+That's one excellent model, and that's the model I would have gone for up until the last year, year and a half. Okay.
 
 [00:58:47] Art Bell:  
 Really?
@@ -1055,7 +1055,7 @@ All right, hold it right there. It's two a.m. It's a totally non-trivial argumen
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with guest host Art Bell. To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. And now sitting in for George Noory, here is Art Bell.
 
 [01:05:28] Art Bell:  
-Larry from Akron, Ohio says, "You know, it makes no difference what's on Mars. I still have to go to work tomorrow. I still have to pay my bills." And Larry's right, of course, but he may not be thinking this all the way through. And that's really where we need to get to in this discussion about why this is not just important, but it's incredibly important for all of us who are curious about our own origins and why we're here, and how we got here, and what we're supposed to be doing, and you know the big unanswered questions. So Richard, there's Larry, over there in Akron, who's saying, "Look, makes no difference. Don't care what's on Mars. Have to go to work tomorrow. Have to pay my bills. Don't care what's on Mars. Why should he care? Why should Larry care? Why is it important? That's really the center question amidst all this. We've got to answer, I think.
+Larry from Akron, Ohio says, "You know, it makes no difference what's on Mars. I still have to go to work tomorrow. I still have to pay my bills." And Larry's right, of course, but he may not be thinking this all the way through. And that's really where we need to get to in this discussion about why this is not just important, but it's incredibly important for all of us. All of us who are curious about our own origins and why we're here, and how we got here, and what we're supposed to be doing, and you know the big unanswered questions. So Richard, there's Larry, over there in Akron, who's saying, "Look, makes no difference. Don't care what's on Mars. Have to go to work tomorrow. Have to pay my bills. Don't care what's on Mars. Why should he care? Why should Larry care? Why is it important? That's really the center question amidst all this. We've got to answer, I think.
 
 [01:06:34] Richard C. Hoagland:  
 Well, all right. Let me give you a trivial answer, and we'll get to the big stuff in a few minutes.
