@@ -1262,7 +1262,7 @@ Well, I don't know. I think we need to talk to Betty Grissom, and I hope she res
 [02:00:11] Art Bell:  
 Huh? All right, look. We're going to go to the phones. We're at the bottom of the hour. Sit tight, Richard. Nobody ever said this would be a rose garden, and whoever it was who told me that all those years ago when I began doing talk radio, sure was correct. And by the way, Mister Rosenthal, Harry Rosenthal's fax number, if it's out of paper by now, try tomorrow. Is area code two o two seven seven six nine five seven zero. That's two o two seven seven six nine five seven zero.
 
-[02:01:05] Ross Mitchell:  
+[02:01:05] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:01:54] Art Bell:  
@@ -1595,7 +1595,7 @@ Think when Mr. Tackett was was reporting earlier in the evening, he said that th
 [02:20:49] Art Bell:  
 Hold it there. This is CBC.
 
-[02:21:00] Ross Mitchell:  
+[02:21:00] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:21:31] Art Bell:  
