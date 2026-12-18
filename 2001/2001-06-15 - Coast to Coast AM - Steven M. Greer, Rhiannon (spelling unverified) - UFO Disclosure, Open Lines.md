@@ -1046,7 +1046,7 @@ It sure is. Well, I had a question, and I don't think it was addressed while Doc
 Okay.
 
 [01:47:52] Caller 8:  
-What I really want to raise is concern of mine regarding the whole matter of disclosure. Isn't it obvious that if this technology, this advanced extraterrestrial technology exists, and it's intrinsically tied with our military, that it is the crown jewels of our defense.
+What I really want to raise is a concern of mine regarding the whole matter of disclosure. Isn't it obvious that if this technology, this advanced extraterrestrial technology exists, and it's intrinsically tied with our military, that it is the crown jewels of our defense.
 
 [01:48:10] Art Bell:  
 Right.
@@ -1655,7 +1655,7 @@ Well, yes.
 Total, total deception.
 
 [02:23:14] Art Bell:  
-Well, as the good doctor pointed out, they Hazel O'Leary admitted poisoning people with radiation. And as he pointed out, we were aghast, but we digested it, we lived through it, and now we've moved on. The only difference between that example, parallel that he drew, and what's going on right now is that this secret may still have reason to be kept, contemporary reason to be kept, versus what happened long enough ago that you could say, well, you know, it was a long time ago, and boy, we were bad, weren't we? I mean, we mistreated the Native Americans a long time ago. That was really bad, and somehow we digested. We make it part of almost part of history.
+Well, as the good doctor pointed out, they Hazel O'Leary admitted poisoning people with radiation. And as he pointed out, we were aghast, but we digested it, we lived through it, and now we've moved on. The only difference between that example, the parallel that he drew, and what's going on right now is that this secret may still have reason to be kept, contemporary reason to be kept, versus what happened long enough ago that you could say, well, you know, it was a long time ago, and boy, we were bad, weren't we? I mean, we mistreated the Native Americans a long time ago. That was really bad, and somehow we digested. We make it part of almost part of history.
 
 [02:23:57] Caller 16:  
 Yes, exactly.
@@ -1976,7 +1976,7 @@ Yeah.
 No. Not our NASA.
 
 [02:38:44] Caller 20 (Lamont):  
-And I was also wondering. I noticed that your website today, you have something on the Bell Witch there.
+And I was also wondering. I noticed at your website today, you have something on the Bell Witch there.
 
 [02:38:52] Art Bell:  
 Huh.
@@ -2900,7 +2900,7 @@ Yeah.
 You know, it's a different thing.
 
 [03:24:22] Caller 34 (John):  
-Okay. And the other thing, you had a former caller talking about the human condition, and must be historically challenged. It's really no different now than at any point when you think about it in terms of percentages.
+Okay. And the other thing, you had a former caller talking about the human condition, and it must be historically challenged. It's really no different now than at any point when you think about it in terms of percentages.
 
 [03:24:34] Art Bell:  
 Yeah.
