@@ -1033,7 +1033,7 @@ Yes, he went room to room, said prayers in each room, using holy water, and ther
 [01:02:12] Art Bell:  
 Nor am I, but very interesting. All right, stand by, George. We're already at the bottom of the first hour. Goes very quickly. George Lutz is my guest. He's the man, along with his family, who lived the real Amityville horror. And as the night progresses, we're going to get that story as it really occurred, with the time necessary, which you have with the luxury of radio, to extract that kind of information. So that's what we're up to this night. George Lutz is here. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:04:37] Ross Mitchell:  
+[01:04:37] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:05:13] Art Bell:  
