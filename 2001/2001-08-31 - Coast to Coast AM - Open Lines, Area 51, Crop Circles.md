@@ -3238,7 +3238,7 @@ And
 Who could not be? I mean, no matter what you think of it, it's so controversial, so compelling.
 
 [02:45:06] Caller 20 (Richard):  
-Yeah. Well, what I'm thinking is, I have this theory that I've come up with. It's kind of a fun theory of, you know, since it becomes so intricate, the chains and boards are out, and the overnight thing is really, how are they doing it overnight? And the only thing I can think of, thinking out of the box, is some kind of maybe a large rubber stamp thing, picked up by a helicopter and covered over the field, just kind of lightly dropped on the crops. Maybe a little steam injected to soften up the wheat and just kind of wouldn't that be? Would that be something?
+Yeah. Well, what I'm thinking is, I have this theory that I've come up with. It's kind of a fun theory of, you know, since it becomes so intricate, the chains and boards are out, and the overnight thing is really, how are they doing it overnight? And the only thing I can think of, thinking out of the box, is some kind of maybe a large rubber stamp type thing that's picked up by a helicopter and covered over the field, just kind of lightly dropped on the crops. Maybe a little steam injected to soften up the wheat and just kind of wouldn't that be? Would that be something?
 
 [02:45:46] Art Bell:  
 It would be something, but it would be also a little obvious. I mean, I can picture this helicopter carrying this thing that would be.
@@ -3298,7 +3298,7 @@ Had a car wreck, compressed my vertebrae, lost about a half inch of my height wh
 Life goes on.
 
 [02:46:43] Caller 45 (Professor):  
-Hey, listen, Art. I had enjoyed the pleasure of having a national radio show on a little network the past year and a half, and it was a lot of fun. And I met a lot of people and had a lot of very interesting guests on. One of the people that I had on frequently was a guy that worked in a CSETI program, and he was one of the people that actually met creatures or beings, rather. You know, some of them weren't like anything we'd ever seen before in the field. He actually got up close.
+Hey, listen, Art. I had enjoyed the pleasure of having a national radio show on a little network the past year and a half, and it was a lot of fun. And I met a lot of people and I had a lot of very interesting guests on. One of the people that I had on frequently was a guy that worked in a CSETI program, and he was one of the people that actually met creatures or beings, rather. You know, some of them weren't like anything we'd ever seen before in the field. He actually got up close.
 
 [02:47:09] Art Bell:  
 I would love to interview him.
