@@ -2600,7 +2600,7 @@ Great.
 Stay right there. Dr. Marilyn Schlitz is my guest, director of research at the Institute of Noetic Sciences. She's definitely a heavyweight in this field. We're probably pushing her out pretty far in a limb, but that's what we do with guests here, and she's being a good sport about it. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [02:26:48] Art Bell:  
-Dr. Marilyn Schlitz, director of research at the Institute of Noetic Sciences, and so much more, is my guest, and we're allowing you to pick up the telephone and ask questions. So if you have one, do that, and we'll get you on the air, Doctor Schlitz. I'm getting messages, interesting messages from people like Lois in Temple, Texas, on the computer. Say things like, "All right, I went to her website, and for some reason, her website is telling me I'm not authorized to take psi tested. Is your website somehow psychically determining some people here are a total waste of psychic time?"
+Dr. Marilyn Schlitz, director of research at the Institute of Noetic Sciences, and so much more, is my guest, and we're allowing you to pick up the telephone and ask questions. So if you have one, do that, and we'll get you on the air, Doctor Schlitz. I'm getting messages, interesting messages from people like Lois in Temple, Texas, on the computer. Say things like, "Art, I went to her website, and for some reason, her website is telling me I'm not authorized to take psi tests." Is your website somehow psychically determining some people here are a total waste of psychic time?
 
 [02:27:28] Marilyn Schlitz:  
 No, she should. Maybe she's not clicking at the right place. You have to register, so she does have to provide some information. You have to register.
@@ -2855,10 +2855,10 @@ All right, doctor, we are out of time.
 Right.
 
 [02:45:25] Art Bell:  
-It has been a pleasure having you here, and I would love to have you back when you're able. In the meantime, enormous numbers of people are going to my website, jumping to yours, and taking the psi test. Excellent.
+It has been a pleasure having you here, and I would love to have you back when you're able. In the meantime, enormous numbers of people are going to my website, jumping to yours, and taking the psi test.
 
 [02:45:35] Marilyn Schlitz:  
-We love that.
+Excellent. We love that.
 
 [02:45:36] Art Bell:  
 I will. I'd really like to know how that comes out.
