@@ -1030,7 +1030,7 @@ I want to focus on the physical reality of the abduction phenomenon.
 [01:22:33] Art Bell:  
 We'll be right back and do that.
 
-[01:22:49] Ross Mitchell:  
+[01:22:49] Ross Mitchell (recording):  
 Of the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:23:20] Art Bell:  
