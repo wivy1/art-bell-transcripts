@@ -654,7 +654,7 @@ I can't. Other than I know it had to be. It sounds silly. Almost several footbal
 Oh, that's quite all right. Actually, your report coincides with many others that saw an object that was extremely large, or several of them. So it just flew directly over, or I flew is the wrong word. You see, with the UFO I saw, I described it as floating, not flying. Flying requires enough air to be going by wings to support it in the air. What I saw didn't do that, and it sounds like what you saw wasn't doing that.
 
 [00:54:16] Sue Watson:  
-Right, floating is a good term, and there was absolutely no noise. It was amazing that we could watch this again, a solid, you know, and I call it a vehicle because I don't know what else to say. It was an aircraft, solid piece of aircraft that was moving together. We could see the underneath of it, and it was, like I say, lit up around the outline of the vehicle, and you know, it was so incredible. We're waving. You know, the kids were waving at it. You know, just like this is amazing that we've never seen anything like this.
+Right, floating is a good term, and there was absolutely no noise. It was amazing that we could watch this again, a solid, you know, and I call it a vehicle because I don't know what else to say. It was an aircraft, solid piece of aircraft that was moving together. We could see the underneath of it, and it was, like I say, lit up around the outline of the vehicle, and you know, it was so incredible. We're all waving. You know, the kids were waving at it. You know, just like this is amazing that we've never seen anything like this.
 
 [00:54:55] Art Bell:  
 Yes.
@@ -1007,7 +1007,7 @@ I feel that too. We're going to have to. We and ufology are going to have to gra
 But how do you graduate from that if you're not given more? You can only go get what they'll give us, apparently, because if they're there, they're that far ahead of us. So we get what they give, and what they give is endless eyewitnesses. People are just seeing these things everywhere. I mean,
 
 [01:22:28] Peter Davenport:  
-Everybody sees them, but allegedly, our government employees and members of the press. I don't understand, but some of these- you and I have done some really dramatic programs in the past.
+Everybody sees them, but allegedly, our government employees and members of the press. I don't understand, but some of these witnesses- you and I have done some really dramatic programs in the past.
 
 [01:22:40] Art Bell:  
 Sure, you bet.
@@ -1063,7 +1063,7 @@ Unless, unless Peter, they accept the fact that it's all being covered up, and t
 [01:25:06] Ross Mitchell (recording):  
 The official website of Coast to Coast AM is `www.coasttocoastam.com`. Log on now.
 
-[01:26:53] Ross Mitchell:  
+[01:26:53] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:34] Art Bell:  
@@ -1426,7 +1426,7 @@ At the Mullis Center in Friday Harbor. But it's where it is is really not import
 And the subject material.
 
 [02:12:51] Peter Davenport:  
-The subject material will not be politics, as much as I've been talking about them for the last hour. It will be UFOs. Got an all-new presentation, and we'll be touching on some of the more dramatic reports that have come into the center during my nine years of tenure here, and should be a good show. A lot of interesting people there. I'm putting on a presentation Friday night at seven o'clock downtown Friday Harbor, and then a repeat performance the next day at 1 p.m. for those people who prefer not to go out at night. So the Mullis Center and downtown Friday Harbor, and really looking forward to it. There's some neat, neat people up there, and I'm looking forward to meeting them.
+The subject material will not be politics, as much as I've been talking about them for the last hour. It will be UFOs. I've got an all-new presentation, and we'll be touching on some of the more dramatic reports that have come into the center during my nine years of tenure here, and should be a good show. A lot of interesting people there. I'm putting on a presentation Friday night at seven o'clock downtown Friday Harbor, and then a repeat performance the next day at 1 p.m. for those people who prefer not to go out at night. So the Mullis Center and downtown Friday Harbor, and really looking forward to it. There's some neat, neat people up there, and I'm looking forward to meeting them.
 
 [02:13:34] Art Bell:  
 All right, I'm sure it'll be full. About seating limited to about 150, right?
@@ -1852,7 +1852,7 @@ But I've got kind of a one size fits all kind of answer for the problems: the pr
 Sure, go ahead.
 
 [02:39:40] Caller 7 (Roland):  
-Is that? Thank you. If the people have- they have a, they're in their comfortable zone. They have something to eat. Their life is okay. They're not going to want to get out. They're not going to want to rock the boat. Secondly, if they have something to lose, they're also they're easily controlled. If you have something to lose, you're easily controlled, and the government does that. Case in point, UFO related. The first fellow that the first station that reported recovered disc in Roswell, the FCC went to him and told him to shut it down, quiet down, or you're going to lose your license. Yeah, you remember that, Peter?
+Is that? Thank you. If the people have- they have a, they're in their comfortable zone. They have something to eat. Their life is okay. They're not going to want to get out of it. They're not going to want to rock the boat. Secondly, if they have something to lose, they're also they're easily controlled. If you have something to lose, you're easily controlled, and the government does that. Case in point, UFO related. The first fellow that the first station that reported recovered disc in Roswell, the FCC went to him and told him to shut it down, quiet down, or you're going to lose your license. Yeah, you remember that, Peter?
 
 [02:40:22] Peter Davenport:  
 Yeah, that's right. There was a lot of disinformation spread back in July of 1947. They had to put a cap on that discovery for sure.
