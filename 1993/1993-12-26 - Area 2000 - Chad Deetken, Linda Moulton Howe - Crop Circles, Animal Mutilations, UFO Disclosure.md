@@ -139,13 +139,13 @@ I'm currently in Seattle, enjoying Christmas with my relatives.
 Well, we've got a better connection than we did at that phone booth in England. Chad, I guess I'd like to begin with your career. How and why you got into all this? What in the world led you into this kind of research, Chad?
 
 [00:27:31] Chad Deetken:  
-Oh, Art. I've been interested in UFOs in the past, but not more than most ordinary citizens. Until 1990, when I saw a TV show, Unsolved Mysteries. It was on crop circles. It was quite a good show, and that was the first time I'd ever been exposed to the crop circle phenomenon. And it once I heard about the facts of this strange phenomenon, I realized immediately that there is something very very odd going on that we cannot explain in any way in traditional terms. Our science and technology was not able to explain what was going on here. And this was-it seemed to me that it was like a door that was opening to possibly another dimension.
+Oh, Art. I've been interested in UFOs in the past, but not more than most ordinary citizens. Until 1990, when I saw a TV show, Unsolved Mysteries. It was on crop circles. It was quite a good show, and that was the first time I'd ever been exposed to the crop circle phenomenon. And it once I heard about the facts of this strange phenomenon, I realized immediately that there was something very very odd going on that we cannot explain in any way in traditional terms. Our science and technology was not able to explain what was going on here. And this was-it seemed to me that it was like a door that was opening to possibly another dimension.
 
 [00:28:19] Art Bell:  
 When, Chad, did the whole crop circle phenomenon begin? I mean, has it been going on forever? Is it just something that we noticed suddenly and you know have been going on for some time. Do you think, or did it have a definitive beginning?
 
 [00:28:37] Chad Deetken:  
-Well, it's very very difficult to trace it back throughout history. Although we do find regional references to a phenomenon that appears to be similar to crop circles, but it really came into public prominence in the late '70s and early '80s. And the reason for that is because they started appearing in numbers in one particular area of the world, and that is in South Central England, in an area of Stonehenge, Avebury, Silbury megalithic monuments dating back to pre-druid times.
+Well, it's very very difficult to trace it back throughout history. Although we do find occasional references to a phenomenon that appears to be similar to crop circles, but it really came into public prominence in the late '70s and early '80s. And the reason for that is because they started appearing in numbers in one particular area of the world, and that is in South Central England, in an area of Stonehenge, Avebury, Silbury megalithic monuments dating back to pre-druid times.
 
 During those during the early '80s, the numbers were quite minor. There were maybe three, four, five, half a dozen per year, and progressively each year we saw more and more. And Colin Andrews and Pat Delgado were one of the first researchers that started investigating this on a full time basis.
 
@@ -261,7 +261,7 @@ Not really, no. The only pattern that we've seen frequently recurring are simple
 When you're looking for some sign of a message, and I realize that I may be looking out of my own dimension, or within my own dimension and not looking out of mine, you look for anything we would understand, as you suggested, planetary symbols, some sort of language, some repetitive nature to what's being done. Something that would tell you that it's an intelligence rather than a random occurrence.
 
 [00:42:53] Chad Deetken:  
-Yeah, yeah, that's pretty well without doubt. There is an intelligence involved, not just in the placing of the formations in wheat in the crop fields. We have only on one or two occasions got them to go across roads or anything of that nature. They always place quite nicely in fields, so they're well aimed.
+Yeah, yeah, that's pretty well without doubt. There is an intelligence involved, not just in the placing of the formations in wheat in the crop fields. We have only on one or two occasions got them to go across roads or anything of that nature. They're always placed quite nicely in fields, so they're well aimed.
 
 [00:43:15] Art Bell:  
 What about percentage of fakes? Now, obviously, you were unable to examine every one of them that occurred, or even perhaps most of them. But in those you did examine, did you ever find one that you declared a fake, or one that you thought perhaps a farmer did to attract attention or charge admission or whatever.
