@@ -111,7 +111,7 @@ And I'll give phone numbers out at the end of this report. But I'd like to share
 [00:12:52] Art Bell:  
 All right, good.
 
-[00:12:54] Unknown Speaker 1 (recording):  
+[00:12:54] Mr. Kamper (recording):  
 It wasn't a completely round circle. It was more. After we've looked at it more, it's more shaped like a an eye or a football or something like that. It was more oblong than what it was round.
 
 [00:13:08] Linda Moulton Howe (recording):  
@@ -188,7 +188,7 @@ No, not in this area or not anywhere. No.
 [00:15:19] Linda Moulton Howe (recording):  
 And how long have you been farming corn?
 
-[00:15:23] Unknown Speaker 1 (recording):  
+[00:15:23] Mr. Kamper (recording):  
 Oh, no, we just celebrated our 50th wedding anniversary, and and that's 50 years anyway we've been farming.
 
 [00:15:27] Linda Moulton Howe (recording):  
@@ -417,7 +417,7 @@ Attention, BQ fans. BQ has moved. Well, sort of anyway. You'll still be able to 
 [00:42:58] Bob Hirshon (recording):  
 A mystery of missing meteors. I'm Bob Hirshon, and this is *Why Is It?* In popular legend, some craters are rumored to have been caused by alien spacecraft crashing into the Earth. In fact, the craters do come from objects crashing in from outer space, comets and meteorites. But what Isler Coats of Metairie, Louisiana, wants to know is
 
-[00:43:19] Unknown Speaker 3 (recording):  
+[00:43:19] Coats (recording):  
 Why is it there are no meteors? What happens to the meteors when they make the crater?
 
 [00:43:24] Bob Hirshon (recording):  
@@ -441,7 +441,7 @@ How could people here think that he is so wonderful and a savior when he is a ty
 [00:45:30] Jan Johnson:  
 Castro tonight took his pitch for lifting the economic embargo on Cuba to a church in Harlem. He says Washington acts as though there is still a cold war. I'm Jan Johnson.
 
-[00:46:02] Unknown Speaker 4:  
+[00:46:02] Unknown Speaker 3:  
 One oh six.
 
 [00:46:32] Ross Mitchell (recording):  
