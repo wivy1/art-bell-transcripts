@@ -1175,7 +1175,7 @@ We'll come back to all of this in a moment. Let's jump to something light for a 
 Yes.
 
 [01:36:19] Art Bell:  
-Let's just sort of jump off the dire cliff for a second and ask about that. I think the current trends in entertainment are fascinating to watch, and by that I mean, for example, reality TV. I'm kind of a reality TV nut. I do like a lot of it. I might even watch my stupid fat fiance, whatever the hell it is coming up. Boy, I'll tell you, entertainment really has taken a right turn, a severe right turn. And where do you think it's going from here? I mean, already we're really long way down a interesting road with what's going on right now.
+Let's just sort of jump off the dire cliff for a second and ask about that. I think the current trends in entertainment are fascinating to watch, and by that I mean, for example, reality TV. I'm kind of a reality TV nut. I do like a lot of it. I might even watch my stupid fat fiance, whatever the hell it is coming up. Boy, I'll tell you, entertainment really has taken a right turn, a severe right turn. And where do you think it's going from here? I mean, already we're really a long way down an interesting road with what's going on right now.
 
 [01:37:01] Gerald Celente:  
 Keep them laughing.
@@ -1277,7 +1277,7 @@ Well, for that, according to you, we're going to need the Great Recession.
 Well, and again, that's what I'm doing myself. And this band that I'm putting together, this ten piece band, I'm using all young talent. You know, I'm using kids. You know, between the ages of kid. You know, when you get in your mid fifties, I get kids in their twenties.
 
 [01:41:52] Art Bell:  
-Well, as I said, if all this turns music around, maybe to be almost worth it.
+Well, as I said, if all this turns music around, maybe it'd be almost worth it.
 
 [01:41:56] Gerald Celente:  
 I agree. You know, it's going to happen. Well, hard are dying for entertainment. They're dying for a good time. Only the people that really have their heads buried in the sand don't know how bad it is. Look at the people. Look again at the latest polls. What if 45% of the people are worried about having jobs or losing them? You know, these are real numbers. When people are working like crazy, they don't have. They're working harder. They're earning less. You know, I talked about how different it is in Europe than here. We're working nine full work weeks longer than the Europeans. That's true. We're not number one. We're number thirty-seventh in healthcare according to the World Health Organization. We're number fourteenth when it comes to longevity. That's a big one. I want to be number one with longevity. You know, people know how bad things are, and they want to be entertained.
@@ -2159,7 +2159,7 @@ Right, and then we're saying you know it's good, but you know we like gold. Okay
 Okay, well there you are, and I understand exactly what you're saying about gold. Wildcard line, you're on the air with Gerald Celente. Hello.
 
 [02:38:52] Caller 13:  
-Yeah, hello. I'd like to say that this is the golden age of radio may be over, but this is a platinum age because of Coast to Coast and Art Bell. Thank you. I don't like to say that I think that digital photography should not take over entirely, because you can't get special films like infrared and other films. So I hope that regular photography is here to stay. My question.
+Yeah, hello. I'd like to say that this is the golden age of radio may be over, but this is a platinum age because of Coast to Coast and Art Bell. Thank you. I'd also like to say that I think that digital photography should not take over entirely, because you can't get special films like infrared and other films. So I hope that regular photography is here to stay. My question.
 
 [02:39:17] Gerald Celente:  
 I wouldn't say that digital is better either. By the way, I'm just saying that, for instance, you know, you have companies like Kodak just announcing last week that they're abandoning some of their you know regular film camera projects and going more into digital. So when I talk about silver, you know, silver was used a lot in the photographic industry.
@@ -2201,7 +2201,7 @@ Exactly.
 See, so does science, and I'm not saying science will pull our fat out of the fire, but you know, it's a wild card. It's possible. It's a wild card.
 
 [02:41:06] Gerald Celente:  
-But then there's the other side of it. It could also be after the fall of the Roman Empire, they became a dark age.
+But then there's the other side of it. It could also be after the fall of the Roman Empire, there became a dark age.
 
 [02:41:12] Art Bell:  
 Yeah, that's right.
