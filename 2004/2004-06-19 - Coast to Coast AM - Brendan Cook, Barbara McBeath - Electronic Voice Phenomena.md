@@ -333,7 +333,7 @@ Okay, three different incidents. The same thing happened. Somebody or knocking o
 Then cutting to the chase, you think you might have had an encounter with a ghost?
 
 [00:41:54] Caller 7 (Mitch):  
-Not really sure. Just each time when the door was answered, a family relative and passed away, and I'm wondering if other incidents, I mean similar things have happened or not. You know, I
+Not really sure. Just each time when the door was answered, a family relative had passed away, and I'm wondering if other incidents, I mean similar things have happened or not. You know, I
 
 [00:42:08] Art Bell:  
 I have no idea, sir, but your story is one of millions, millions. Coming up, EVP.
@@ -345,7 +345,7 @@ When the bullet hits the bone, there may be a lot of things you'll begin to disc
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:43] Art Bell:  
-In all the years of doing talk radio, this really is one of the scariest kind of nights you can spend. It'll be with Brendan Cook and Barbara McBeath, both of these members of the Ghost Investigators Society are devoted people. The GIS is a nonprofit organization. You really ought to make immediate note of that. Nonprofit organization. They don't make money. They don't sell T-shirts, tops, anything. They don't even sell tapes. They put them up on the web for you to hear for free. They're dedicated to something that's been going on since the invention of electronics, just about. And that is ghosts. Not only do they conduct investigations, but they also instruct, assist, and educate anyone out there, including you, who believes they may be experiencing ghostly phenomena, or those who are just simply curious. In an effort to educate the public about ghosts. The GIS hopes the EVPs, electronic voice phenomena, presented will help demonstrate that the consciousness does survive after the body dies, and that these voices you're going to hear may help to give a different perspective about life, death, and ghosts. Welcome, Brendan and Barbara.
+In all the years of doing talk radio, this really is one of the scariest kind of nights you can spend. It'll be with Brendan Cook and Barbara McBeath, both of these members of the Ghost Investigators Society are devoted people. The GIS is a nonprofit organization. You really ought to make immediate note of that. Nonprofit organization. They don't make money. They don't sell T-shirts, cups, anything. They don't even sell tapes. They put them up on the web for you to hear for free. They're dedicated to something that's been going on since the invention of electronics, just about. And that is ghosts. Not only do they conduct investigations, but they also instruct, assist, and educate anyone out there, including you, who believes they may be experiencing ghostly phenomena, or those who are just simply curious. In an effort to educate the public about ghosts. The GIS hopes the EVPs, electronic voice phenomena, presented will help demonstrate that the consciousness does survive after the body dies, and that these voices you're going to hear may help to give a different perspective about life, death, and ghosts. Welcome, Brendan and Barbara.
 
 [00:46:09] Barbara McBeath:  
 Thank you. It's nice to be back.
@@ -453,7 +453,7 @@ I bet Brendan smiled.
 Yeah, he did. And it's difficult to find a good quality tape recorder anymore. I think they're starting to discontinue them.
 
 [00:50:46] Art Bell:  
-Yes, the world is changing. I'm telling you, Barbara, it's changing.
+Yes, the world is changing, Barbara. I'm telling you, Barbara, it's changing.
 
 [00:50:49] Barbara McBeath:  
 Yeah, it is.
