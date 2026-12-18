@@ -314,7 +314,7 @@ Well, what do you think we're looking at down here?
 I don't know, honest, Bob. I don't know. I all I can do is confirm that I have several emails that I'm holding about the subject.
 
 [00:36:50] Caller 5 (Bob):  
-Two nights in a row, same time, same spot. Tonight we were driving down the mountain from up on the Ruidoso, and bigger than life. They're not moving like it, like an aircraft was doing them, and a real strange.
+Two nights in a row, same time, same spot. Tonight we were driving down the mountain from up on the Ruidoso, and bigger than life. They're not moving like it, like an aircraft was doing them. And real strange.
 
 [00:37:05] Art Bell:  
 We're coming into a very interesting time when we're getting an awful lot of sightings of an awful lot of strange things, Bob. It's happening all at once. Interesting to know. Thank you. I, you know, I don't know what to say to that except to say to all of you, we are getting into an extremely interesting time. Maybe we're about to enter one of those great flaps, you know, when just gazillions of things are seen suddenly. Wildcard line, you are on the air. Hello.
@@ -452,7 +452,7 @@ Yeah. The warning signs that I gave on your show years ago was that we needed to
 I've been hearing about bulges in mountains in the Northwest.
 
 [00:49:59] Gordon-Michael Scallion:  
-There has been upthrust. In fact, you know, fortunately we have great technology through satellite measurements, and so we can see when ranges change or the elevations change. And good-sized quakes, of course, will cause the Earth to change its contours, and so there has been, and we do have the data to suggest that land masses have risen. But it's not uncommon after good sized quakes that we see this. The bulges, however, if they're accompanied by increased thermal activity in the ground, that's a real warning sign that we're looking at volcanic activity. The Cascades.
+There has been upthrust. In fact, you know, fortunately we have great technology through satellite measurements, and so we can see when ranges change or the elevations change. And good-sized quakes, of course, will cause the Earth to change its contours, and so there has been, and we do have the data that suggests that land masses have risen. But it's not uncommon after good sized quakes that we see this. The bulges, however, if they're accompanied by increased thermal activity in the ground, that's a real warning sign that we're looking at volcanic activity. The Cascades.
 
 [00:50:39] Art Bell:  
 Oh yeah, it's hard to say the magma is moving.
@@ -464,7 +464,7 @@ Yeah, and the Cascades is a target area. You know, for over twenty years now, Mo
 Is it going to be once you're certain that it has begun, whatever that sign might be, then how rapidly does it unfold, or are these events yet far apart?
 
 [00:51:45] Gordon-Michael Scallion:  
-They're a series. I mean, if we were to look back ten years, we'll say, and looked at the Earth and changes, we would say, you know, it's long term. Yet, you know, we saw what happened in the '90s. It's just been unprecedented. You know, the quakes are deeper and the ground there are larger in magnitude. We've got glaciers melting. You know, we have a significant change in the Earth that says these things have already begun. The changes I see are continual and building, kind of like going up a hill. It's kind of like that kind of an action. And then along that way, along that pathway, there are great changes, and then a pulling back, a resting time period, and then more great changes. So these will occur over the next ten years, where you'll see some major ones, and then quieting down, and then more major ones, and then culminating somewhere around 2012 with a with kind of a final change where we see land masses literally separated. New maps of the world.
+They're a series. I mean, if we were to look back ten years, we'll say, and looked at the Earth and changes, we would say, you know, it's long term. Yet, you know, we saw what happened in the '90s. It's just been unprecedented. You know, the quakes are deeper in the ground. They're larger in magnitude. We've got glaciers melting. You know, we have a significant change in the Earth that says these things have already begun. The changes I see are continual and building, kind of like going up a hill. It's kind of like that kind of an action. And then along that way, along that pathway, there are great changes, and then a pulling back, a resting time period, and then more great changes. So these will occur over the next ten years, where you'll see some major ones, and then quieting down, and then more major ones, and then culminating somewhere around 2012 with a with kind of a final change where we see land masses literally separated. New maps of the world.
 
 [00:53:01] Art Bell:  
 Yes, I have your map. Of course, it's going to be a very different world, and a lot of it's not going to be here anymore, at least as far as human beings are concerned. I suppose the Earth will continue to rotate, but it'll just be a whole new plan, won't it?
@@ -590,7 +590,7 @@ Yeah. My advice that I've been sharing for years was the same, whether we're hea
 That's true.
 
 [01:08:30] Gordon-Michael Scallion:  
-I think that people right now should be in a very strong cash position, whenever possible. I know there's a huge number of people out there waiting for the market to rebound, and they just said, "Well, it always comes back. It has, you know, for the past umpteen years, it's always come back if you wait."
+I think that people right now should be in a very strong cash position, whenever possible. I know there's a huge number of people out there who are waiting for the market to rebound, and they just said, "Well, it always comes back. It has, you know, for the past umpteen years, it's always come back if you wait."
 
 [01:08:46] Art Bell:  
 In your view?
