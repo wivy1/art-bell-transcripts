@@ -618,7 +618,7 @@ We cannot reconstruct the history, but there are wondrous clues which we can fol
 [00:39:32] Art Bell:  
 All right, hold it right there. We'll be right back. You're listening to the CBC Radio Network.
 
-[00:40:06] Ross Mitchell:  
+[00:40:06] Ross Mitchell (recording):  
 Art Bell, toll-free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033.
 
 [00:40:27] Art Bell:  
@@ -2444,7 +2444,7 @@ You get all the physics that would allow this other stuff to suddenly take off.
 [02:13:38] Art Bell:  
 All right, hang there just one moment, Richard. We'll be right back to you. It's interesting he should be saying this. A lot of people lately have been saying the moon was not always there and may have impacted Earth and literally bounced back, which we will in just a moment.
 
-[02:14:14] Ross Mitchell:  
+[02:14:14] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:14:45] Art Bell:  
@@ -2858,7 +2858,7 @@ Anyway, so we started looking at at an atlas through an industrialist friend of 
 [02:32:22] Art Bell:  
 But it's, it's, yeah, it's good enough. It's good enough. What's still there. True, what you're saying. All right, hold on, Richard. We'll be right back to you, Richard C. Hoagland, on the CBC Radio Network.
 
-[02:32:59] Ross Mitchell:  
+[02:32:59] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:33:26] Art Bell:  
@@ -3168,7 +3168,7 @@ The purpose was to verify this theory.
 [02:51:24] Art Bell:  
 We'll be right back.
 
-[02:51:53] Ross Mitchell:  
+[02:51:53] Ross Mitchell (recording):  
 Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:52:13] Art Bell:  
