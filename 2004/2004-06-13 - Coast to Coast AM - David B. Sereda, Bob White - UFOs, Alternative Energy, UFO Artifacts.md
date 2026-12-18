@@ -857,7 +857,7 @@ Good old swamp gas. Yes. What?
 All these brilliant scientists. Now I have a seventh grade education, and all these brilliant scientists say, "Well, possibly what you saw was a flying, was a falling star." I have a seventh grade education, and I know there's no such thing as a falling star.
 
 [00:34:22] Art Bell:  
-Well, why don't they? They don't fall and then hover and then join other falling. Well, they're meteorites while hovering. They just don't do that.
+Well, why don't they? They don't fall and then hover and then join other falling stars. But they're meteorites while hovering. They just don't do that.
 
 [00:34:31] Bob White:  
 No, they don't, and they're not stars anyway. They're meteorites.
@@ -893,7 +893,7 @@ Uh huh.
 And when I told him that, he said, "Boy, that's great news. I'll call him and check with him." I said, "Yeah, you do that."
 
 [00:35:57] Art Bell:  
-That'd be big news, all right. And came back to you and said, "Guess what?"
+That'd be big news, all right. And he came back to you and said, "Guess what?"
 
 [00:36:01] Bob White:  
 Yeah, he denied it.
@@ -1112,7 +1112,7 @@ Yeah, for fun. For fun, yeah. I remember him getting so pissed off. I thought, o
 All right. So you grew up to be an adult researching UFOs, and you turned from wanting to be an astronaut. That was, I guess, very early, huh?
 
 [00:49:46] David B. Sereda:  
-Well, actually, at that time, my stepfather Dave Cooper was a science teacher, and I was collecting scrap missions of every Apollo mission there was, and just dreaming about going into space. And I really believed. In fact, I remember one day eating lunch at a restaurant in Vancouver, Canada, and this man just standing up out of the blue and tapping me on the shoulder. I've never seen before in my life, and he says, "Excuse me, sir, but I see you as an astronaut in your future." And then he went and sat back down. And I thought, oh my God, maybe I'm really going to make it, or I'm going to get abducted one day. I don't know what one of the two.
+Well, actually, at that time, my stepfather Dave Cooper was a science teacher, and I was collecting scrap missions of every Apollo mission there was, and just dreaming about going into space. And I really believed. In fact, I remember one day eating lunch at a restaurant in Vancouver, Canada, and this man just standing up out of the blue and tapping me on the shoulder. I've never seen him before in my life, and he says, "Excuse me, sir, but I see you as an astronaut in your future." And then he went and sat back down. And I thought, oh my God, maybe I'm really going to make it, or I'm going to get abducted one day. I don't know what one of the two.
 
 [00:50:20] Art Bell:  
 All right. So now, as an adult, would you regard yourself as, I guess, a ufologist? Huh?
