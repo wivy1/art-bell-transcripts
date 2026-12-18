@@ -730,7 +730,7 @@ I'm in La Crosse, Wisconsin.
 [01:28:28] Art Bell:  
 Oh, La Crosse. Okay. Hi, Paul.
 
-[01:28:30] Unknown Speaker 1:  
+[01:28:30] Caller 2 (Paul):  
 Right line and all that there.
 
 [01:28:31] Art Bell:  
