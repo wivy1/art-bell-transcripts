@@ -558,7 +558,13 @@ No,
 I'm not kidding you. I'll promise you. I'll pay part of your bill. Forty nine dollars a
 
 [00:41:17] Art Bell:  
-Month? Yes, I'm on the service right now. Oh, come on!
+Month?
+
+[00:41:18] Caller 6 (Joe):  
+Yes, I'm on the service right now.
+
+[00:41:20] Art Bell:  
+Oh, come on!
 
 [00:41:20] Caller 6 (Joe):  
 I'm not kidding. Hey, it sounds good.
