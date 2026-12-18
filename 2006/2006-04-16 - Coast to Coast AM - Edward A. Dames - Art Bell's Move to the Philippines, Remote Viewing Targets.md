@@ -50,7 +50,7 @@ Well, I'll be. I didn't know that.
 Yes, sir. You can do it.
 
 [00:13:57] Caller 1 (Ray):  
-Well, I spent a couple weeks over there in the Philippines, you know, about the same time last year, and I tell you, the hardest thing I ever done in my life was get back on the plane, you know, to come back over here.
+Well, I spent a couple weeks over there in the Philippines, you know, about the same time last year, and I tell you, the hardest thing I've ever done in my life was get back on the plane, you know, to come back over here.
 
 [00:14:08] Art Bell:  
 Oh, I hear you.
@@ -110,7 +110,7 @@ Yeah, it's like almost losing a twin when you're that close. Because from what I
 Never, sir, never for a day. So trust me when I tell you. And I asked a million times. I think I said it last night. I told Ramona a million times. Kick me in the ass if I'm doing the wrong thing here. No kicks ever came. Quite to the contrary, everything went boom, boom, boom, boom, boom. And then when I actually went there, it was better than I could have ever hoped for.
 
 [00:19:18] Caller 2:  
-Oh God, it's almost like surreal. I'm sure your life here in completely different environment.
+Oh God, it's almost like surreal. I'm sure your life here in a completely different environment.
 
 [00:19:24] Art Bell:  
 It is
@@ -362,7 +362,7 @@ Yes, just wanted to congratulate you on going to the Philippines.
 Thank you.
 
 [00:32:19] Caller 7:  
-I was there. My fiance was there now, and we're just almost getting her paperwork done. Everything was cleared in the states, so we should be getting her over here in about three months.
+I was there. My fiance lives there now, and we're just almost getting her paperwork done. Everything was cleared in the states, so we should be getting her over here in about three months.
 
 [00:32:33] Art Bell:  
 Well, you see, I chose to go the other way. Yeah. My bride just doesn't care about coming here, so.
