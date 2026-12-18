@@ -635,7 +635,7 @@ Well, see, then you haven't changed.
 Yeah, haven't changed. It's a pain.
 
 [00:36:18] Art Bell:  
-I know. I know. It's something that you live. I too live that same thing. I mean, I've been really slammed around, and I've never, even though you try and put on the face, I've never really, you know, they get me. I mean, it gets me. I read somebody really comes after me, and it gets me. It does get to you. It goes to your soul because you're putting your soul into this, and so I don't know. It just goes right to your soul. It's like there's no way to stop it. You put on a brave face, but really, it still gets you, right?
+I know. I know. It's something that you live. I too live that same thing. I mean, I've been really slammed around, and I've never, even though you try and put on the face, I've never really, you know, they get me. I mean, it gets me. I read somebody who really comes after me, and it gets me. It does get to you. It goes to your soul because you're putting your soul into this, and so I don't know. It just goes right to your soul. It's like there's no way to stop it. You put on a brave face, but really, it still gets you, right?
 
 [00:36:49] Chuck Barris:  
 Yeah, and it does, and it's way out of whack. I mean, you know, the it's just a television program. You know, it's just a movie. It's just a book. There's a zillion other books and a zillion other movies. So, what are you getting so upset about? I mean, that's the way I kind of look at it now. But it's not the way I behave before, and that's a shame.
@@ -992,7 +992,7 @@ You know, I couldn't get the baseball scores, the basketball scores, you know, a
 So were you alone most of that time? The time you were in France?
 
 [01:01:20] Chuck Barris:  
-No, I was married for part of that time, and you know, I had friends there, other writers who were my friends previously who lived there, and gave me the idea going there. It was great. I mean, I lived in the south of France, had this great little house overlooking the Mediterranean, a little little speedboat, and I played pool and the you know bocce in the town square in the afternoon, and it was fun. It was great. But then all of a sudden, like you just looked up. I looked up one day and wondered what I was doing there.
+No, I was married for part of that time, and you know, I had friends there, other writers who were my friends previously who lived there, and gave me the idea going there. It was great. I mean, I lived in the south of France, I had this great little house overlooking the Mediterranean, a little little speedboat, and I played pool and the you know bocce in the town square in the afternoon, and it was fun. It was great. But then all of a sudden, like you just looked up. I looked up one day and wondered what I was doing there.
 
 [01:02:01] Art Bell:  
 Time to go home.
