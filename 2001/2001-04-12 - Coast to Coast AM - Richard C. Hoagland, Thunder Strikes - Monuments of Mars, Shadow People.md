@@ -2667,7 +2667,7 @@ Yes.
 What are we looking at there?
 
 [02:35:10] Thunder Strikes:  
-Wow. I don't know. They if we were a little more detailed, it could possibly be you know like what we call the Sasquatch twins that we were speaking of earlier.
+Wow. I don't know. They- if it were a little more detailed, it could possibly be, you know, like what we call the Sasquatch twins that we were speaking of earlier.
 
 [02:35:21] Art Bell:  
 Sure.
