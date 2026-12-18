@@ -2274,7 +2274,10 @@ Oh, you did?
 Yes, the Howitzer picture. I swear, and I've got a comparison side by side, so you can see what a real Howitzer looks like. And if it don't look like now, Ron is very leery of me giving these things names, but since the other guys have been calling things Scooby Doo and Fluffer Duffer and whatever, which of course one
 
 [03:15:55] Art Bell:  
-Then you would call it the Howitzer or the Generator or the Gyroscope. Why not? It looks like it. Well, at least your names don't come from cartoons, and that could be a code.
+Then you would call it the Howitzer or the Generator or the Gyroscope. Why not? It looks like it. Well, at least your names don't come from cartoons.
+
+[03:16:10] Richard C. Hoagland:  
+And that could be a code.
 
 [03:16:12] Richard C. Hoagland:  
 If you look at the entire panorama, which we'll lay out on Thursday night, the naming of various features. There's one little feature right next to the lander, which they have named appropriately, Cardiac Hill.
