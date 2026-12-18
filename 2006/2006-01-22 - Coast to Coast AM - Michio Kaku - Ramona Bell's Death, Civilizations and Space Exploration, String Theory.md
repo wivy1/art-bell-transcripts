@@ -222,7 +222,7 @@ Well, it's in outer space where you don't have problems of scattering of light a
 Here, but wouldn't you also have that the moment you left the atmosphere? I mean, in the space station, for example.
 
 [00:59:07] Michio Kaku:  
-That's right. You could put this satellite pretty much on any platform up there, out of space. But the Kepler is one that specifically designed, specifically designed to scan 100,000 stars, and hopefully it'll get about 600 Earth-like planets identified in outer space.
+That's right. You could put this satellite pretty much on any platform up there, out of space. But the Kepler is one that's specifically designed, specifically designed to scan 100,000 stars, and hopefully it'll get about 600 Earth-like planets identified in outer space.
 
 [00:59:27] Art Bell:  
 God, that would be exciting.
@@ -438,7 +438,7 @@ Well, a double flash on a distant star or a distant planet would be too faint to
 Okay, that was my whole point. I mean, these modern ufology was born just when that happened, and you think that's a coincidence?
 
 [01:13:22] Michio Kaku:  
-Well, it's hard to say. But all I'm saying is that the probability is that the most likely place to find evidence for visitation is on the moon, because the fact that they're ideal places to simply observe, the rise and fall of Type Zero civilizations.
+Well, it's hard to say. But all I'm saying is that the probability is that the most likely place to find evidence for visitation is on the moon, because of the fact that they're ideal places to simply observe, the rise and fall of Type Zero civilizations.
 
 [01:13:40] Art Bell:  
 Well, here's another one for you. If a very advanced alien civilization detected, you know, an atomic bomb going off, and then hydrogen bombs, and that they'd begin really looking, and we did plenty of, you know, above ground testing to give them lots of examples, right?
@@ -525,7 +525,7 @@ Yes.
 So the immigrants sacrifice themselves so that the next generation can get the access to all the goodies.
 
 [01:19:31] Art Bell:  
-Okay, but I'm saying it's not just immigrants. That kind of ethic reigns at home as well. In other words, I'm saying these are very bright people, scientifically bright, and you know the kind of cultural differences that you're talking about. I'm not sure they'll last. Already, Japan is changing radically, and China can't be that far behind.
+Okay, but I'm saying it's not just immigrants, that that kind of ethic reigns at home as well. In other words, I'm saying these are very bright people, scientifically bright, and you know the kind of cultural differences that you're talking about. I'm not sure they'll last. Already, Japan is changing radically, and China can't be that far behind.
 
 [01:19:54] Michio Kaku:  
 Right, but take a look at Japan. People once thought 15 years ago that Japan was going to take over the world.
@@ -798,7 +798,7 @@ Well, first of all, I don't think that's going to happen. But if there is a piec
 Right?
 
 [01:37:03] Michio Kaku:  
-Then you have to just pick up the pieces and keep on moving. However, the problem that we string theorists have, in other words, if I'm going to be my worst critic, if I'm going to be my own worst critic, the problem with string theory is not that at all. The problem with string theory is that there is a multiverse. It predicts millions of different kinds of possible universes.
+Then you have to just pick up the pieces and keep on moving. However, the problem that we string theorists have, in other words, if I'm going to be my worst critic, if I'm going to be my own worst critic, the problem with string theory is not that, not that at all. The problem with string theory is that there is a multiverse. It predicts millions of different kinds of possible universes.
 
 [01:37:27] Art Bell:  
 Yes.
@@ -1026,7 +1026,7 @@ Yeah, but even you know, even in the 1800s, Charles Darwin realized the laws of 
 Okay, I guess some of the audience might not know what we're talking about, and it's this, folks, that the end will not be necessarily quick unless we bump into a black hole or something. Otherwise, the end will be a very lonely, empty sky with everything having separated us from us at such a distance that we are all alone, and I suppose the sun finally blinks out, and it's a pretty dismal ending, all things considered.
 
 [01:51:52] Michio Kaku:  
-Yes, right. See, the philosophers asked a question: Are we going to end in fire or ice? And we can answer these questions. The Earth will end in fire, because we'll be eaten up by the sun about 5 billion years from now. The sun will end in ice; it will turn into a small black dwarf star billions of years from now. And the universe, we once debated whether it will end in fire, like a big crunch, or ice, like a big freeze. And all the data indicates that we're headed for a big freeze, much faster than anyone thought. The universe is accelerating; it's not slowing down at all.
+Yes, right. See, the philosophers asked the question: Are we going to end in fire or ice? And we can answer these questions. The Earth will end in fire, because we'll be eaten up by the sun about 5 billion years from now. The sun will end in ice; it will turn into a small black dwarf star billions of years from now. And the universe, we once debated whether it will end in fire, like a big crunch, or ice, like a big freeze. And all the data indicates that we're headed for a big freeze, much faster than anyone thought. The universe is accelerating; it's not slowing down at all.
 
 [01:52:30] Art Bell:  
 Nothing that should be concerning us, I take it, you know, personally. I mean, personally.
@@ -1122,7 +1122,7 @@ Memories and molecules.
 Right, and you would send both the molecules, which would then form DNA factories and clone the species without a memory, and then the information would go through the wormhole, which would then program the brains to have the memories and personalities of their predecessors.
 
 [02:00:12] Art Bell:  
-Professor, then why isn't it possible that's how we got here? That somebody did exactly that. And
+Professor, then why isn't it possible that that's how we got here? That somebody did exactly that. And
 
 [02:00:23] Michio Kaku:  
 Well, it's possible that a neighboring soap bubble next to ours is very old and it is experiencing a de Sitter expansion.
@@ -1131,7 +1131,7 @@ Well, it's possible that a neighboring soap bubble next to ours is very old and 
 Yes.
 
 [02:00:31] Michio Kaku:  
-And perhaps they left their universe to go to a warmer one, and we by comparison are much warmer than a universe where all the black holes are blinking out and there's nothing but Hawking radiation left. So it's conceivable that they would probably want to enter our universe, much like our universe, which is, you know, still relatively young.
+And perhaps they left their universe to go to a warmer one, and we by comparison are much warmer than a universe where all the black holes are blinking out and there's nothing but Hawking radiation left. So it's conceivable that they would probably want to enter a universe, much like our universe, which is, you know, still relatively young.
 
 [02:00:51] Art Bell:  
 God. I mean, that's a whole theory of creation, there, buddy.
@@ -1176,7 +1176,7 @@ You know, almost everything you say is so optimistic about life being out there 
 Yes, but I just think that SETI's not going to find anything. I would put money on the table that they're probably not going to find that much in outer space because we're looking at the wrong place. Our instruments are too crude.
 
 [02:04:42] Art Bell:  
-If you were running SETI and had a unlimited budget, something SETI can only wish for and dream about. But if you did, how would you look, Professor?
+If you were running SETI and had an unlimited budget, something SETI can only wish for and dream about. But if you did, how would you look, Professor?
 
 [02:04:54] Michio Kaku:  
 Well, assuming I had unlimited budget, I would start to look at different frequencies beyond hydrogen. That is, I think, the worst place to look because that's where all the garbage is. Why would an advanced species want to communicate on the garbage frequencies of exploding stars and dying stars? There's a lot of static out there. Why communicate on the static? I would start to Fourier transform all the different frequencies and start to look for, you know, different kinds of harmonics, different kinds of frequencies, possibility of laser communication, possibility of spread spectrum communication, all of which cost much more money than SETI can afford. So I'm not astonished at all that they found nothing. Well, if they find anything, it'll be a miracle.
@@ -1269,7 +1269,7 @@ In Beijing as a consequence of this. But the emperor's attitude was, "Is that al
 So then you can imagine a Type Three civilization simply, finally, knowing it all, and then concluding there is no good reason to go forward because there is nothing more to be known.
 
 [02:11:07] Michio Kaku:  
-That's conceivable. Again, I don't think it's the most likely avenue. You know, there are 100 billion stars in the Milky Way galaxy, and if even only a fraction of them have planets, that means an awful lot of planets to explore. Each one with a different ecology, and a different probability of life, and so I would suspect that they would have many, many new frontiers to conquer. Not to mention the possibility of higher dimensions. So I would say that the probability of their committing suicide, like how the Chinese committed civilization suicide by burning the boats, I think we're kind of small. I think they're going to be peaceful, peaceful because they've had millions of years to outgrow the savagery of their origins, and I think they're going to be curious.
+That's conceivable. Again, I don't think it's the most likely avenue. You know, there are 100 billion stars in the Milky Way galaxy, and if even only a fraction of them have planets, that means there are an awful lot of planets to explore. Each one with a different ecology, and a different probability of life, and so I would suspect that they would have many, many new frontiers to conquer. Not to mention the possibility of higher dimensions. So I would say that the probability of their committing suicide, like how the Chinese committed civilization suicide by burning the boats, I think we're kind of small. I think they're going to be peaceful, peaceful because they've had millions of years to outgrow the savagery of their origins, and I think they're going to be curious.
 
 [02:11:53] Art Bell:  
 In the end, you're actually a very optimistic person, aren't you?
