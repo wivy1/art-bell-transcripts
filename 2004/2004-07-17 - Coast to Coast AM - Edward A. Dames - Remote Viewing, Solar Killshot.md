@@ -67,7 +67,7 @@ Like the North Magnetic Pole, and it's said that within the next 100 years or so
 [00:20:15] Art Bell:  
 Well, actually, sir, what they're saying is that the entire field is about to reverse. The whole magnetic field of the Earth is going to reverse. Now they talk in terms of thousands of years, but they also say that what, 10 or 20%, no, 10 to 15% of the reversal has already occurred. So thousands of years and 10 or 15%, which have already happened, it just doesn't add up to me. Boom ba indeed. Welcome to the program. This is Coast to Coast AM.
 
-[00:22:39] Ross Mitchell:  
+[00:22:39] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:20] Art Bell:  
@@ -415,7 +415,7 @@ And how that you know can be used? I mean, how we can use that potentially as an
 [00:41:44] Art Bell:  
 Maybe someday, but right now, I would say the magnetic field is much more in control of us than we are of it for energy purposes or anything else. I think that we are to some degree like the migratory birds, aren't we? I mean, think about it. How could we not be affected by something as elemental as the Earth's magnetic field, that which surrounds us all? Oh no, we're like the birds. We may not fly north or south for the winter, but otherwise, we're like the birds. If you'll stay right there, in a moment, we've got Major Ed Dames, Doctor Doom.
 
-[00:43:27] Ross Mitchell:  
+[00:43:27] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:56] Art Bell:  
@@ -703,7 +703,7 @@ I, you know, we were professional military officers, and there's you know there'
 [01:03:39] Art Bell:  
 Just ethics, pure and simple. All right, Ed. Hold on, hold it right there. We're at the bottom of the hour. No, they would never, ever do anything like that because it's against the law. I'm Art Bell, and this, in the middle of the night, is that strange program known as Coast to Coast AM. Keep your seats, but keep those belts on.
 
-[01:05:26] Ross Mitchell:  
+[01:05:26] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:07] Art Bell:  
