@@ -730,7 +730,7 @@ In the early hours after the tsunami, it was ham radio that was on the air, savi
 [01:35:56] Leo Ashcraft:  
 Researchers have discovered the world's oldest fossilized sperm. According to the new study, the cells date back some 50 million years. The sperm fragments were found and trapped in the wall of a fossilized worm cocoon in Antarctica. Sperm cells are rarely found in fossil record as they tend to be short lived and have delicate structures that don't fossilize well. The research team from Sweden, Italy and Argentina used a scanning electron microscope to look at the specimen's surface, which revealed the presence of the sperm cell fragments from a 50 million year old Clitellata. Researchers suggest that the sperm fragments are similar to that of a group of leech like worms found on the shells of modern crayfish in the northern hemisphere, where they feed on dead organic matter. Further studies on the cocoon could reveal a great deal of information, which has been overlooked by paleontologists who tend to focus on relatively hard structures like bones and shells. For Dark Matter News, I'm Leo Ashcraft.
 
-[01:40:13] Ross Mitchell:  
+[01:40:13] Ross Mitchell (recording):  
 Midnight in the Desert, exclusively on the Dark Matter Digital Network with Art Bell, invites you to call now. 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:40:26] Art Bell:  
@@ -1236,7 +1236,7 @@ The world's first full head transplant could take place as soon as 2017 if the c
 [02:38:07] Unknown Speaker 1:  
 Broadcasting from near the banks of the Upper Cumberland River, this is WTWW Lebanon, Tennessee.  USA.
 
-[02:39:35] Ross Mitchell:  
+[02:39:35] Ross Mitchell (recording):  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:39:51] Art Bell:  
