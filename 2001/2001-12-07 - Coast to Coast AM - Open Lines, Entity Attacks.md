@@ -2908,7 +2908,7 @@ Yes. Yes, indeed.
 Speaking of the Dropa stones and the experiments that NASA did with the tether
 
 [02:22:32] Art Bell:  
-And the Dropa stone-shaped craft that were miles long, and then there was a photograph taken by the lady of the dropper.
+And the Dropa stone-shaped craft that were miles long, and then there was a photograph taken by the lady of the Dropa.
 
 [02:22:42] Caller 27 (Jason):  
 Yes.
