@@ -215,7 +215,9 @@ That's right. That's right. You had seen it live. So, what did you think?
 My mouth was wide open. It's like its time has come. It's 2001. We're on the avalanche of disclosure.
 
 [00:17:54] Art Bell:  
-Gotcha, Richard. Thanks. Hold on. We're at the bottom of the hour. From the high desert, the soggy desert. This is Coast to Coast AM. Why do people say the things I say anyway? People like Sir Arthur C. Clarke, who has been a very conservative person, as Richard pointed out, is right. Why did Carl Sagan say what he said toward the end? Why did Senator John Glenn say what he said last night on Frasier in the context of comedy? Question mark. I don't know. You might want to take a look at a photograph we've got up on the website. It's actually a series of photographs, but the one up there of the glass worm or the tunnel, depending on what you want to call it, is awesome. The night from the damp desert. It's back to the mountains of New Mexico and Richard C. Hoagland. Richard, here you are again.
+Gotcha, Richard. Thanks. Hold on. We're at the bottom of the hour. From the high desert, the soggy desert. This is Coast to Coast AM.
+
+Oh, why do people say the things they say anyway? People like Sir Arthur C. Clarke, who has been a very conservative person, as Richard pointed out, is right. Why did Carl Sagan say what he said toward the end? Why did Senator John Glenn say what he said last night on Frasier in the context of comedy? Question mark. I don't know. You might want to take a look at a photograph we've got up on the website. It's actually a series of photographs, but the one up there of the glass worm or the tunnel, depending on what you want to call it, is awesome. The night from the damp desert. It's back to the mountains of New Mexico and Richard C. Hoagland. Richard, here you are again.
 
 [00:19:03] Richard C. Hoagland:  
 Much better sounds. Much better.
@@ -1031,10 +1033,10 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 Ah, now that would be a ride, wouldn't it? How about that? Do you want to go to Mars in our lifetimes? Hasn't seemed possible until recently, has it? But maybe with the new discoveries and some of the things being said, well, maybe just maybe we're going to get to take that ride. Back now to the mountains of New Mexico in the dark of night, Richard C. Hoagland. Richard, here we are once again.
 
 [00:59:30] Richard C. Hoagland:  
-Sound effects perfect.
+Sound effects are perfect.
 
 [00:59:32] Art Bell:  
-I'm glad you like them. It's actually raining. I'm getting sick of the rain, Richard. The desert is turning into a soggy mess.
+I'm glad you like them. It's actually raining here. I'm getting sick of the rain, Richard. The desert is turning into a soggy mess.
 
 [00:59:39] Richard C. Hoagland:  
 Well, be lucky you have rain because at 8,000 feet, what you get as rain, we get as snow.
