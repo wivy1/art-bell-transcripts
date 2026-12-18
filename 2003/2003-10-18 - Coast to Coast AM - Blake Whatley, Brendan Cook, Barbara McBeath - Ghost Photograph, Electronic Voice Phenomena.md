@@ -1057,7 +1057,7 @@ And we all know that I was complaining it was cold, and I looked into me about o
 [01:35:24] Art Bell:  
 All right, now once again, what you are supposedly hearing here, and it's a little indistinct, is the prison director, and he and I were over there, and we were complaining it was cold, then something you can't make out, and then supposedly we got warm, and he was.
 
-[01:35:42] EVP recording:  
+[01:35:42] Prison Director (recording):  
 And he and I were over there. We're complaining it was cold, and then something we got warm.
 
 [01:35:57] Art Bell:  
