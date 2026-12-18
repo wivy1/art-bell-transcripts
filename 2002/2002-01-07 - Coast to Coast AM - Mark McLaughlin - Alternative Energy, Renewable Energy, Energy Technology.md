@@ -917,7 +917,7 @@ Yeah, whatever it is, it produces energy. It's just generic term. You've got the
 Yeah, there's a law in the books from the '50s, I think, made right after World War II. It's a secrecy thing, and they have used it. I mean, I couldn't
 
 [01:09:35] Art Bell:  
-Wait a minute though. What justification would there be? Such thing would save societies, but so what would be the national security implication of it, please?
+Wait a minute though. What justification would there be? Such a thing would save society's butt. So what would be the national security implication of it, please?
 
 [01:09:46] Mark McLaughlin:  
 Well, you would have to look at each individual example, but it would be something that they felt. Threaten the oil companies. Pretty much carte blanche. Whatever. If the government wants what you have, they can come and get it.
