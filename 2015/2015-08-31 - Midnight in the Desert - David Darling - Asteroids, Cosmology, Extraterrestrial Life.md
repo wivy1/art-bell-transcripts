@@ -297,7 +297,7 @@ Yes, by a Dutch company. Yeah, and then there's also this new initiative where p
 [00:46:12] Art Bell:  
 All right, doctor. I'm sorry, I've got to break you off there and hold on. We're at a break, so we'll be back. This is Midnight in the Desert. Doctor David Darling is my guest. This is going to be- is really good stuff.
 
-[00:46:44] Ross Mitchell:  
+[00:46:44] Ross Mitchell (recording):  
 It's not radio, but it is what's next, exclusively on the Dark Matter Digital Network. Midnight in the Desert with Art Bell. Now, here's Art.
 
 [00:46:54] Art Bell:  
@@ -425,7 +425,7 @@ Whenever somebody tells me something, first of all, I look. I don't just take fo
 [01:01:57] Art Bell:  
 Or doctor, how about this? We have objects that have hovered above our strategic rocket areas and actually disabled ICBMs in their launch silos. Now, that's pretty well documented. Whether they actually were the agent that disabled them or not, I don't know. But that did in fact happen. Listen. So let's pick up on that when we get back. We're at a break point here. Doctor David Darling, astronomer, is with us. And man, good stuff. All the way from Scotland. I'm Art Bell, and this is Midnight in the Desert.
 
-[01:03:11] Ross Mitchell:  
+[01:03:11] Ross Mitchell (recording):  
 Coming to you at the speed of light in the darkness. This is Midnight in the Desert with Art Bell. Now here's Art.
 
 [01:03:18] Art Bell:  
@@ -937,7 +937,7 @@ Okay. Well. Well. Yeah. It's now a commonly accepted theory. We don't know wheth
 [01:45:35] Art Bell:  
 Doctor, I'm sorry to have to do this, but we have to break. So, hold tight, and we'll come back and discuss the dimensions.
 
-[01:46:11] Ross Mitchell:  
+[01:46:11] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:46:28] Art Bell:  
@@ -1111,7 +1111,7 @@ And there have been false alarms in the past, and we know that that information 
 [01:57:21] Art Bell:  
 All right, hold tight, Doctor. Area code 952-225-5278. That's a public number, 952-225-5278. Otherwise, Skype here or worldwide.
 
-[01:57:49] Ross Mitchell:  
+[01:57:49] Ross Mitchell (recording):  
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:58:01] Art Bell:  
