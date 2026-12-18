@@ -1065,7 +1065,7 @@ Might still get by. Every time I think about it, I want to
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:56] Art Bell:  
-It certainly is. Jan Newcombe Hodges is my guest. He's a well, I don't know. I haven't thought of a moniker yet. He's an inventor, obviously. He's a tinkerer, obviously, and he's come up with some pretty fascinating things. If you want to begin with antigravity, and we'll cover a lot more with him. Fascinating guy. By the way, we've got him on a different telephone. We'll see if we've got an improved situation in a moment. Are you going to pursue this anti-gravity technology to the next step? I mean, are you going to try and really cause something to levitate?
+It certainly is. Jan Newcombe Hodges is my guest. He's a well, I don't know. I haven't thought of a moniker yet. He's an inventor, obviously. He's a tinkerer, obviously, and he's come up with some pretty fascinating things. If you want to begin with antigravity, and we'll cover a lot more with him. Fascinating guy. By the way, we've got him on a different telephone. We'll see if we've got an improved situation in a moment. Jan, are you going to pursue this anti-gravity technology to the next step? I mean, are you going to try and really cause something to levitate?
 
 [01:07:41] Jan Newcombe Hodges:  
 Yeah, you know, the problem on this, Art, is money.
@@ -1568,7 +1568,7 @@ It is, and Jan Newcombe Hodges, and you know, under other conditions, I might be
 I can consider the possibility, Jan, that everything and even living beings on a frequency yet farther up have a vibrational level, an actual frequency. Frequencies are nothing but rates of vibration, and so everything indeed could have a frequency. And so maybe the technology you're working on, maybe it really, maybe there really is something there. I guess is what I'm saying. Listen, time travel is something you claim to know something about. The same technology, same application, somehow.
 
 [01:29:57] Jan Newcombe Hodges:  
-Yeah, it's very close. It's making a copy of, and it's not even a copy. It's transmitting data. You can transmit information. Every, every communication system, every network requires a physical connection of some kind. Now, the physical connection in our case is wires, fiber optics, things like that. On the level of time and souls, if you will, we're talking in the particle level. Okay, we're transmitting on the particle level. You have electrons, which are these big bowling balls, run by particles. Now, the particles themselves carry the information. They're streaming just like a carrier wave. Now, the great part of a particle is-I can give you. I have to do an analogy on this one, just to.
+Yeah, it's very close. It's making a copy of, and it's not even a copy. It's transmitting data. You can transmit information. Every, every communication system, every network requires a physical connection of some kind. Now, the physical connection in our case is wires, fiber optics, things like that. On the level of time and souls, if you will, we're talking in the particle level. Okay, we're transmitting on the particle level. You have electrons, which are these big bowling balls, surrounded by particles. Now, the particles themselves carry the information. They're streaming just like a carrier wave. Now, the great part of a particle is-I can give you. I have to do an analogy on this one, just to.
 
 [01:30:52] Art Bell:  
 You're going to get too technical.
@@ -2187,7 +2187,7 @@ But we're humans, you know. We are the Klingons.
 Well, again, I wonder how you deal with the people you deal with. I mean, do you make deals with them? Do you? They're going to want a lot of what you're not going to want to give. How do you handle that with them?
 
 [02:03:41] Jan Newcombe Hodges:  
-Give and take. A lot of give and take. It's well, we have to think back to Tesla, I suppose.
+Give and take. A lot of give and take. It's interesting. Well, we have to think back to Tesla, I suppose.
 
 [02:03:54] Art Bell:  
 Okay.
