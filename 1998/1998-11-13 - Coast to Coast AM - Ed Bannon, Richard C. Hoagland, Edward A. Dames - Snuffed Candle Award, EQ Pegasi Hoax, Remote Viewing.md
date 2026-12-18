@@ -23,7 +23,7 @@ I'm in Los Angeles. Well, Hollywood, actually.
 Excellent. Oh, you're okay. So you were right there. It was convenient for you to go. You're doing some sort of- I mean, why were you there? You're doing documentary work, I guess, on the paranormal?
 
 [00:02:55] Ed Bannon:  
-Yes, I'm involved with this producer that is doing this independent product of a documentary on paranormal phenomena.
+Yes, I'm involved with this producer that is doing this independent project of a documentary on paranormal phenomena.
 
 [00:03:05] Art Bell:  
 Okay, so you said ABC Television was also there?
@@ -41,7 +41,7 @@ Oh yes, very well done.
 Very well done, huh? Okay. What? How would you describe- other than the roasting, which we don't have to go over because I know what they said- that you tried to ask a few questions, I guess, toward the end, or what?
 
 [00:03:39] Ed Bannon:  
-Yes, this- there were three very distinguished gentlemen that are in- they're in that article that I sent you, they both got up, or all three of them got up, and went on quite lengthily in a speech, which altogether took about an hour. And at the end of this hour, the gentleman, the producer I was with, Ted, asked, he said, "Well, can we have questions now?" And ABC was already- as soon as the awards were handed out, they were gone. So, and I'm not sure how many people that were left behind me because we were right up in the front. So Ted asked the question, asked a couple of questions, and then
+Yes, this- there were three very distinguished gentlemen that are in- they're in that article that I sent you, they both got up, or all three of them got up, and went on quite lengthily in a speech, which altogether took about an hour. And at the end of this hour, the gentleman, the producer that I was with, Ted, asked, he said, "Well, can we have questions now?" And ABC was already- as soon as the awards were handed out, they were gone. So, and I'm not sure how many people that were left behind me because we were right up in the front. So Ted asked the question, asked a couple of questions, and then
 
 [00:04:20] Art Bell:  
 What did he ask?
@@ -101,7 +101,7 @@ Well, I'm going back tomorrow. There's a couple more interviews that we want to 
 Well, you know, Ed, I'm really glad you were there and you could come and report on it tonight. It would be interesting to see what ABC-
 
 [00:06:29] Ed Bannon:  
-You know, Art, there's one other thing I have to say.
+You know, Art, there's one other thing, though, I have to say.
 
 [00:06:32] Art Bell:  
 Sure.
@@ -188,7 +188,7 @@ Yeah, we need to really put a question mark around this hoax business because, a
 Yeah, it's all up there on the website. And strangely, people are blaming- some people are blaming you and even me for perpetrating this hoax, when clearly the evidence is very concrete.
 
 [00:10:12] Richard C. Hoagland:  
-Well, let's start with the specific. Earlier this week, a couple days ago, there was a very enterprising - I use that term advisedly - individual from North Carolina who sent us, you, trail of numbers, the headers on these various messages and websites.
+Well, let's start with some specifics. Earlier this week, a couple days ago, there was a very enterprising - I use that term advisedly - individual from North Carolina who sent us, you, trail of numbers, the headers on these various messages and websites.
 
 [00:10:35] Art Bell:  
 Yes.
@@ -278,7 +278,7 @@ Now that I found very interesting, because you put that together with Seth Shost
 Uh huh.
 
 [00:13:56] Richard C. Hoagland:  
-They are not one and the same, and this is something everybody should keep in mind tonight. So back to Mr. Dore. What Mr. Dore has done on his own website is as interesting as attacking me in this set of private communications, because at the top of his website he lists a series of links, and the first link is Enterprise. Now, why in the world would Mister Dore, who claims we're behind this, perpetrating this absurdity,
+They are not one and the same, and this is something everybody should keep in mind tonight. So back to Mr. Dore. What Mr. Dore has done on his own website is as interesting as attacking me in this set of private communications, because at the top of his website he lists a series of links, and the first link is to Enterprise. Now, why in the world would Mister Dore, who claims we're behind this, perpetrating this absurdity,
 
 [00:14:22] Art Bell:  
 Why would he link to your-
@@ -353,10 +353,10 @@ To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial yo
 It is. Do you know that in the last seven days we have had five sun flares and five attendant geomagnetic storms? The sun is beginning to act up, and one of these days soon it's going to take down the power grid. And if you don't have power, let me tell you, you'll notice it right away. If you really doubt what I'm saying, you know, someday go out and just turn off the main power breaker to your house and go inside and see how dead it all is and dark. And that's why you should own the Baygen Radio Freeplay with a light. Baygen with a light. There's only one place you can buy it in the whole USA. In fact, the whole world, and that's C. Crane Company. This radio has a little crank on the side. You turn it for 30 seconds, and the radio plays for 30 minutes and issues light. This 12-foot cord, plug it in the back of the radio, and there's a magnetic light there, LED array that'll last for 100,000 hours. 100,000 hours? Nothing lasts that long anymore. But this does. Every time you turn that crank, you get 30 minutes of AM, FM, and shortwave at full room volume and light. So if you think Y2K or whatever else may come along and knock out your power and you don't have one of these, you're out of your mind. They're $149.95, $149.95. If you want one and they're going fast, you can be sure they're not going to last till Christmas. Call Bob Crane Saturday nine to five. That's right, they're open Saturday nine to five or 7:30 Monday morning. Hope there are some left by then. At 1-800-522-8863. Good from Canada and America. 1-800-522-8863.
 
 [00:22:18] Art Bell:  
-All right, here we go. Back now to Richard C. Hoagland, and let us now move on to a couple of other possible implications of the meteor storm that is getting ready to grace our skies. Richard, I'm carried on Galaxy 5, along with Rush and Laura and Michael Reagan and many others. HBO, Cinemax, all of these movie services. About 30 percent of the nation's telephone service, and on and on and on and on. Galaxy 5 is really, really important, and right in the middle of the Leonid meteor storm, they are going to do what?
+All right, here we go. Back now to Richard C. Hoagland, and let us now move on to a couple of other possible implications of the Leonid meteor storm that is getting ready to grace our skies. Richard, I'm carried on Galaxy 5, along with Rush and Laura and Michael Reagan and many others. HBO, Cinemax, all of these movie services. About 30 percent of the nation's telephone service, and on and on and on and on. Galaxy 5 is really, really important, and right in the middle of the Leonid meteor storm, they are going to do what?
 
 [00:22:59] Richard C. Hoagland:  
-Well, we saw a posting a few days ago on some website, and unfortunately, when I went back to look for it went away, and I didn't really think much of it because I thought, you know, the web, the internet is absolutely awash with stuff you can't check.
+Well, we saw a posting a few days ago on some website, and unfortunately, when I went back to look for it, it went away. And I didn't really think much of it because I thought, you know, the web, the internet is absolutely awash with stuff you can't check.
 
 [00:23:13] Art Bell:  
 That's-
