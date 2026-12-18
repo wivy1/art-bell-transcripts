@@ -675,7 +675,10 @@ And then that we have- You hear that? There's the first beep.
 Yeah.
 
 [00:37:12] Peter Gersten:  
-You can't- How can somebody call me while I'm talking to you? I don't understand the mentality of some people. Don't they realize I'm talking to you on the phone? It's wild, huh?
+You can't- How can somebody call me while I'm talking to you? I don't understand the mentality of some people. Don't they realize I'm talking to you on the phone?
+
+[00:37:20] Art Bell:  
+It's wild, huh?
 
 [00:37:21] Art Bell:  
 Yeah. Well, it's the world.
