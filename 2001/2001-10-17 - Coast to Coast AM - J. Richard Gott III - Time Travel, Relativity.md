@@ -728,7 +728,7 @@ And because of those trips, he's traveling very slow relative to the speed of li
 What does that mean for him? Really, nothing, right?
 
 [00:50:44] J. Richard Gott III:  
-Well, it's a small amount. You might say, well, human beings would have a hard time detecting it, but it's the sort of thing that can be detected very easily with an atomic clock. In fact, scientists in the '70s an atomic clock on a plane trip east around the Earth, so that the airplane speed added to the rotational velocity of the Earth, and when the plane came back, its atomic clock was 59 nanoseconds slow. That's a nanosecond is a billionth of a second, but this was easy for them to measure, and it was in accord with what Einstein's theory would have predicted.
+Well, it's a small amount. You might say, well, human beings would have a hard time detecting it, but it's the sort of thing that can be detected very easily with an atomic clock. In fact, scientists in the '70s an atomic clock on a plane trip east around the Earth, so that the airplane's speed added to the rotational velocity of the Earth, and when the plane came back, its atomic clock was 59 nanoseconds slow. That's a nanosecond is a billionth of a second, but this was easy for them to measure, and it was in accord with what Einstein's theory would have predicted.
 
 [00:51:25] Art Bell:  
 So, so even Einstein says time travel is possible to the future at least.
