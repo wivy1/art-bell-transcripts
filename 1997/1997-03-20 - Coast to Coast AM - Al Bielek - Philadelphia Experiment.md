@@ -285,7 +285,7 @@ True. 400 up to 500 megs with push-pull triodes. This was before the days of the
 [00:20:03] Art Bell:  
 Good lord, Al. We're at a break point. Relax. We'll be right back to you. This is absolutely fascinating stuff. And in case you don't know it, what you're listening to is a technical description of a time machine. Listen very carefully. This is the independent CBC Radio Network.
 
-[00:20:23] Ross Mitchell:  
+[00:20:23] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:21:21] Art Bell:  
@@ -645,7 +645,7 @@ Well, he did not at that point because he said to the Navy, I have to examine th
 [00:41:45] Art Bell:  
 Pulsing. All right, hold it right there, Al. Relax. We've got several minutes. We'll be back, and then we will talk about what happened at Philadelphia. This is CBC.
 
-[00:42:24] Ross Mitchell:  
+[00:42:24] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:42:48] Art Bell:  
@@ -933,7 +933,7 @@ They didn't say that initially. In fact, von Neumann had already anticipated thi
 [01:01:34] Art Bell:  
 All right, we're at the bottom of the hour. I want to ask you about the the condition of those sailors and how they were, and whether they were treated, and a lot more about it. So hold on, my guest is Al Bielek. The subject: the Philadelphia Experiment.
 
-[01:02:24] Ross Mitchell:  
+[01:02:24] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
 
 [01:02:46] Art Bell:  
@@ -1236,7 +1236,7 @@ I'm Dr. John von Neumann. I said you couldn't be. We just left him about an hour
 [01:22:36] Art Bell:  
 Yeah, of course. All right, that's a great place for a cliffhanger. Al, hold on, relax, grab a cup of something. We'll be back to you shortly. You're listening to what I think is a historic interview. He's about seventy now, venerable. Al Bielek. I'm Art Bell. This is CBC.
 
-[01:23:39] Ross Mitchell:  
+[01:23:39] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:24:03] Art Bell:  
