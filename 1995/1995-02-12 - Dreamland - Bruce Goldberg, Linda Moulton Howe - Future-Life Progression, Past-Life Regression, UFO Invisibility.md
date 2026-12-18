@@ -922,7 +922,7 @@ The light people basically are extraterrestrials, if you will, who actually came
 [01:14:58] Art Bell:  
 All right, that's it. We're out of time for this hour. We'll be back with Dr. Bruce Goldberg. Boy, I'm glad I'm I've asked. We'll we'll come back and talk more about the light people in a moment. This is CBC. Five
 
-[01:15:19] Ross Mitchell:  
+[01:15:19] Ross Mitchell (recording):  
 Five 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:15:35] Art Bell:  
