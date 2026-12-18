@@ -406,7 +406,7 @@ Yeah, isn't that nice? I'm from New England originally. I'm on an old ranch out 
 Okay.
 
 [00:32:30] Caller 7 (Bill):  
-But with he was like an old historian. He used to dabble in the antique. He used to sell the antique phonographs and stuff. And we used to just talk about normal things most of our you know time together. And then around 1987, I used to stop by a lot because his wife had gotten Alzheimer's, so I'd stop off and see if everything was all right. And when I went in one day, he came down the and he was shaking his head, and he was all upset over something, and I couldn't figure out what his problem was because I never saw him like that before. And he kept saying he just couldn't believe that they put that on TV last night, and I didn't know what it was. And I kept saying, "What do you mean, you know, upset over what, Jim, on TV?" And he said, "Did you see that television show last night, that mysteries thing? And that was the one with Robert Stack."
+But with he was like an old historian. He used to dabble in the antique. He used to sell the antique phonographs and stuff. And we used to just talk about normal things most of our you know time together. And then around 1987, I used to stop by a lot because his wife had gotten Alzheimer's, so I'd stop off and see if everything was all right. And when I went in one day, he came down the stairs and he was shaking his head, and he was all upset over something, and I couldn't figure out what his problem was because I never saw him like that before. And he kept saying he just couldn't believe that they put that on TV last night, and I didn't know what it was. And I kept saying, "What do you mean, you know, upset over what, Jim, on TV?" And he said, "Did you see that television show last night, that mysteries thing? And that was the one with Robert Stack."
 
 [00:33:28] Art Bell:  
 Uh huh.
@@ -1264,7 +1264,7 @@ Yes, and I think when I went there, I received a reception from the very beginni
 They were aware of your arrival.
 
 [01:53:54] Roger Leir:  
-Evidently, the stairs were rolled up to the plane, and we were sitting in the back. I was there with my friend, another doctor who had agreed to go and do some of my filming for me. And so the rest of the passengers on the plane got up and got off before we. And we grabbed the bags that we had, and we started walking off the plane. As we started going off, we noticed that there was a crowd of people. I mean, people poured out of this little terminal to come up to the plane. And I'll tell you the truth, I was kind of scared.
+Evidently, the stairs were rolled up to the plane, and we were sitting in the back. I was there with my friend, another doctor who had agreed to go and do some of my filming for me. And so the rest of the passengers on the plane got up and got off before we did. And we grabbed the bags that we had, and we started walking off the plane. As we started going off, we noticed that there was a crowd of people. I mean, people poured out of this little terminal to come up to the plane. And I'll tell you the truth, I was kind of scared.
 
 [01:54:31] Art Bell:  
 Doctor, with that kind of a reception, wouldn't you also be perhaps concerned about the possibility of a setup? I mean, it sounds as though it almost could be planned.
