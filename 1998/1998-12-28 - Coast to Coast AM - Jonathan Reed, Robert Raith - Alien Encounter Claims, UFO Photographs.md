@@ -4,7 +4,7 @@
 **Guests:** Jonathan Reed, Robert Raith  
 **Topics:** Alien Encounter Claims, UFO Photographs  
 
-[00:00:42] Ross Mitchell:  
+[00:00:42] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:01:25] Art Bell:  
