@@ -580,7 +580,7 @@ Well, to use my favorite expression, yikes!
 [01:04:01] David John Oates:  
 Yeah, right. Okay, and here's another one. This is the same kid who had the diaper problem, and I think I actually don't know the circumstances behind this, but I presume his pants weren't staying up because something broke or something.
 
-[01:04:14] Tape playback:  
+[01:04:14] Father (recording):  
 Not crying, baby. Not crying, baby. Yeah, you're a very you're a not crying baby. You're a happy baby. Your baby's little pants are gonna tear.
 
 [01:04:27] David John Oates:  
