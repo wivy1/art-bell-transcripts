@@ -1656,13 +1656,13 @@ That's a scary thought.
 It is. I gotta go. Good morning, everybody. It's a breaking news morning. Check out the crop circle on my website.
 
 [02:32:02] Art Bell:  
-The two new crop circles, one of which is a face. In my opinion, it's like a Rorschach test, I suppose. But in my opinion, not a human face. You take a look for yourself on `artbell.com`. It's two hours old now, to us anyway, and it's not a human face. This I don't think it is. A lot of people have a lot to say about what that means. The ghost video that we've got on the website that you can download and look at for yourself. I'm watching the. It's kind of intriguing. The fast blast coming in. Some people think it's a drop of water or something. Others say absolutely real. Some people say the face is fake, that it's crocheted or something. Well, it's not. That's a real crop circle. Some guy says, "My wife says it's crocheted, so it has to be." Always believe the wife, or at least tell her you do. I'm Art Bell. If you'll stay right there, we'll get into more of all of this breaking news in just a moment.
+The two new crop circles, one of which is a face. In my opinion, it's like a Rorschach test, I suppose. But in my opinion, not a human face. You take a look for yourself on `artbell.com`. It's two hours old now, to us anyway, and it's not a human face. This I don't think it is. A lot of people have a lot to say about what that means. The ghost video that we've got on the website that you can download and look at for yourself. I'm watching the- it's kind of intriguing- the Fast Blast coming in. Some people think it's a drop of water or something. Others say absolutely real. Some people say the face is fake, that it's crocheted or something. Well, it's not. That's a real crop circle. Some guy says, "My wife says it's crocheted, so it has to be." Always believe the wife, or at least tell her you do. I'm Art Bell. If you'll stay right there, we'll get into more of all of this breaking news in just a moment.
 
 [02:33:22] Art Bell:  
 Back into the night of open lines on the first time caller line. You're on the air. Cheerio.
 
 [02:33:40] Caller 12:  
-Hello, Art. Hi there. I have a question. Ask you. I heard you talk several times over the air about seeing a V-shaped UFO
+Hello, Art. Hi there. I have a question to ask you. I heard you talk several times over the air about seeing a V-shaped UFO.
 
 [02:33:48] Art Bell:  
 Passed right over our heads, my wife and myself.
