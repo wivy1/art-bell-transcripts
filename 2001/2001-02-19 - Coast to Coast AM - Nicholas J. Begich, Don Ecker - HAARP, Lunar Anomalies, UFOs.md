@@ -1304,10 +1304,10 @@ Well, you know that is very interesting to me because Japanese don't have the sa
 Do you know what's so hard for me in looking at all of this is that with all the goings on and everything that we see from day to day, I say somewhere there is the smoking gun. In fact, there should be hundreds or thousands of smoking guns. You can watch America's Funniest Home Videos and you pick up little pieces of things that nobody ever would have thought that somebody could have caught on tape. But because there's so much information gathering and we get so close, but we never get all the way there.
 
 [02:09:36] Don Ecker:  
-There is, and it's been broadcast for a good ten plus years. Don't lose sight of all the television programs in the last ten years that made this subject a mainstay, programs like Hard Copy, programs like A Current Affair, programs like Unsolved Mysteries, and the bottom line is, the second you put UFO on the label, it's basically consigned to the round file by the mainstream media. You know, back in 1989, my very first public appearance on this subject was on Larry King Live in connection with the sightings that were taking place in the USSR in the city of Voronezh.
+There is, and it's been broadcast for a good ten plus years. Don't lose sight of all the television programs in the last ten years that made this subject a mainstay, programs like Hard Copy, programs like A Current Affair, programs like Unsolved Mysteries, and the bottom line is, the second you put UFO on the label, it's basically consigned to the round file by the mainstream media. You know, back in 1989, my very first public appearance on this subject was on Larry King Live in connection with the sightings that were taking place in the USSR in the city of Voronezh. Okay?
 
 [02:10:25] Art Bell:  
-Okay. Yes.
+Yes.
 
 [02:10:26] Don Ecker:  
 And this made such a splash in the Western press, that all the major networks covered this story because TASS reported it. You know, like I stated on King's program, TASS is not known or was not known for its sense of humor.
