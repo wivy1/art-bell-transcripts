@@ -2364,7 +2364,7 @@ Yeah, or if the company owns it, and they say we want to establish our own netwo
 [02:12:41] Art Bell:  
 Well, and that's why they would be doing it for money. So it's you know it's
 
-[02:12:46] Caller 16:  
+[02:12:46] Art Bell:  
 All it's all money
 
 [02:12:46] Art Bell:  
