@@ -8,7 +8,7 @@
 From the High Desert and the Great American Southwest. I bid you good evening, good morning across all these many time zones, from the Tahitian and Hawaiian Islands, racing eastward toward the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, worldwide on the internet. This is Coast to Coast AM. I'm Art Bell, and in a moment, Dr. Jesse Marcel Jr. from Montana, and he is a doctor, and he is in practice now, and he's got to get up early in the morning. So we've got him for about an hour, and we are going to make the best use of the time we can. So that coming up in a moment.
 
 [00:02:08] Art Bell:  
-Doctor Jesse Marcel Jr. is in Montana, where it's already midnight. It's going to be a long day for him tomorrow, and has been a long day for him today. So we're going to get right down to business, Doctor. Welcome to the program.
+Doctor Jesse Marcel Jr. is in Montana, where it's already midnight. It's going to be a long day for him tomorrow, and it has been a long day for him today. So we're going to get right down to business, Doctor. Welcome to the program.
 
 [00:02:21] Jesse Marcel Jr.:  
 Good morning.
@@ -329,7 +329,7 @@ Buried by that time. When when did the interest or the rush of interest come bac
 Well, you know, not for for years. No, as a matter of fact, the first interview I know that my dad officially gave to was Stan Friedman, and that was in 1978, I believe.
 
 [00:19:13] Art Bell:  
-Stan is a good friend. Oh yeah, very very nice guy. Very nice guy. Of course, nobody thought to take photographs or anything like that at one thirty or two o'clock in the morning.
+Stan is a good friend. Oh yeah, he's a very very nice guy. Very nice guy. Of course, nobody thought to take photographs or anything like that at one thirty or two o'clock in the morning.
 
 [00:19:26] Jesse Marcel Jr.:  
 No, no such thing as a Polaroid camera then, or even a camera that we had in the house.
@@ -428,7 +428,7 @@ All right, sir. Do you remember the movie, the recent movie about Roswell?
 Yes.
 
 [00:24:13] Art Bell:  
-When you sat down and watched that, was it a big laugh? Was some of it accurate? A little bit of it with a lot of dramatic license, or how would you characterize?
+When you sat down and watched that, was it a big laugh? Was some of it accurate? A little bit of it with a lot of dramatic license, or how would you characterize it?
 
 [00:24:23] Jesse Marcel Jr.:  
 Well, no, I think it was a job well done. I think the events as depicted in 1947 were pretty accurate. You know, with exception of them showing me keeping a piece that my dad had to go back and recoup. That didn't happen. But I think by and large, it was pretty accurate, at least in 1947.
@@ -797,7 +797,7 @@ Doctor Marcel, thank you.
 Well, thank you very much, Art.
 
 [00:42:33] Art Bell:  
-Take care, sir. That's Doctor Jesse Marcel, and he's the man who was there. And so there, you've heard it, his own words, and that may help some of you separate myth. and it sounded very much to me as though he didn't embellish a thing and told us all he could remember. Isn't that something?
+Take care, sir. That's Doctor Jesse Marcel, and he's the man who was there. And so there, you've heard it, his own words, and that may help some of you separate myth from reality. And it sounded very much to me as though he didn't embellish a thing and told us all he could remember. Isn't that something?
 
 [00:44:05] Art Bell:  
 Let me tell you how unusual a night we're having. There was, as you know, a full moon eclipse. saw it. It was a red moon. Incredible. It is a big full moon out there tonight. There are magnetic storms washing over the Earth as we speak. I'm a shortwave person, as you know, and I monitor generally a lot of frequencies. And the broadcast band is down. Propagation is down. WWV on five megahertz is barely audible. We must be awash with radiation. That's all I can say. It's one of those nights, one of those full moon nights, and it is kind of strange out there. So I would say, buckle in and get ready for just about anything in the Middle East, we are trying to arrange. Everybody's trying to arrange peace because they have what could turn into a civil war going on there. Fifty-five dead, if you count those dead on both sides, Palestinian and Israeli. And I don't know. I don't think this is going to work out. It was all about a tunnel near a holy place. The tunnel is still there. They're not going to remove it.
@@ -947,7 +947,7 @@ As Matter of fact, I want to communicate with him.
 All right. Well, he'll be here tomorrow night, so call in. Yeah, but
 
 [01:08:37] Caller 4 (Mallory Cross):  
-I've been calling you for one hour and one half every few seconds to get through, and that's why I called. That's why I want you at least or somebody to have have a way that Hancock can can can contact me because I have another book about the. Okay. Well, you heard about the stones in Ica, Peru, that have engravings on them from the time of the dinosaurs?
+I've been calling you for one hour and one half every few seconds to get through, and that's why I called you. That's why I want you at least or somebody to have have a way that Hancock can can can contact me because I have another book about the. Okay. Well, you heard about the stones in Ica, Peru, that have engravings on them from the time of the dinosaurs?
 
 [01:08:59] Art Bell:  
 Yes. Yes, I have.
@@ -1022,7 +1022,7 @@ Bayford?
 What was the incident?
 
 [01:10:23] Caller 5:  
-The book was about an. You didn't say. You just said it was an incident that the government or the Navy had kept secret or something until now, and this gentleman-I thought you said the author's name was Hudson, but I cannot get any information.
+The book was about an incident. You didn't say. You just said it was an incident that the government or the Navy had kept secret or something until now, and this gentleman-I thought you said the author's name was Hudson, but I cannot get any information.
 
 [01:10:37] Art Bell:  
 Oh, you're referring to a book called Black Alert.
@@ -1244,7 +1244,7 @@ Okay,
 What I'm trying to say is all these different theories that with the shafts and all these things. What happened? Something came to me as a revelation of the way things are lined up in the in the desert. Could could these pyramids have been beacons?
 
 [01:15:54] Art Bell:  
-Well, you've asked a central question that everybody is trying to answer. In other words, what are the pyramids? Why are they there? What lies beneath the Sphinx and other chambers that have yet to be explored? There are many people, knowledgeable people, who think that there is a virtual library of information within the Sphinx. It is entirely possible. There has been a license issued. open the hidden chamber of the Sphinx in December of this year, and I know a lot more about this right now than I can tell you about. A lot of it will become, I think, apparent tomorrow night. So, in the interest of not beginning a war here, I'm going to keep my mouth shut and say that you should listen tomorrow night. And I don't guarantee what you're going to hear. If that sounds overly dramatic to you, I'm sorry, but I'm trying to give you some sense that there's something dramatic, very dramatic, going on. Without getting into it, for the sake of the fact that by tomorrow night it may be resolved, and I only hope that it is, or it's going to be one rough ride tomorrow night. First time caller line, you're on the air. Hello.
+Well, you've asked a central question that everybody is trying to answer. In other words, what are the pyramids? Why are they there? What lies beneath the Sphinx and other chambers that have yet to be explored? There are many people, knowledgeable people, who think that there is a virtual library of information within the Sphinx. It is entirely possible. There has been a license issued to open the hidden chamber of the Sphinx in December of this year, and I know a lot more about this right now than I can tell you about. A lot of it will become, I think, apparent tomorrow night. So, in the interest of not beginning a war here, I'm going to keep my mouth shut and say that you should listen tomorrow night. And I don't guarantee what you're going to hear. If that sounds overly dramatic to you, I'm sorry, but I'm trying to give you some sense that there's something dramatic, very dramatic, going on. Without getting into it, for the sake of the fact that by tomorrow night it may be resolved, and I only hope that it is, or it's going to be one rough ride tomorrow night. First time caller line, you're on the air. Hello.
 
 [01:17:32] Caller 9 (Nathan):  
 Yes, this is Nathan calling from San Antonio with the mighty WOAI.
@@ -1433,7 +1433,7 @@ But about the first 15 minutes, I'm calling from Little Rock, Arkansas. First 15
 Oh yes, that's where all the secrets were told.
 
 [01:23:42] Caller 11:  
-I did not. They had some about a man, some some other show, and I guess it crossed the line. And I didn't know if there was something. I just didn't know if you guys talked about something important. We missed. We caught the last 45 minutes. This first 15 minutes, they didn't air your show.
+I did not. They had some about a man, some some other show, and I guess it crossed the line. And I didn't know if there was something. I just didn't know if you guys were talking about something important. We missed. We caught the last 45 minutes. This first 15 minutes, they didn't air your show.
 
 [01:23:55] Art Bell:  
 That's where he described the beings that he watched. He watched cut up on the table.
