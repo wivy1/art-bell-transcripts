@@ -1233,7 +1233,7 @@ Okay, Bob. What's your question?
 [01:26:33] Caller 9 (Bob):  
 Well, it's kind of a question. You may have talked about it, but there was a book came out, the Philadelphia Experiment, and in it they talked about a physicist or a researcher named Brown. And evidently he had developed- Pardon?
 
-[01:26:51] Unknown Speaker 3:  
+[01:26:51] Glenn Campbell:  
 Townsend Brown.
 
 [01:26:52] Caller 9 (Bob):  
