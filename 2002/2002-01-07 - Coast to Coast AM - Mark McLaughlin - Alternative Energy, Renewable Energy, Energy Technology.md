@@ -335,7 +335,7 @@ Well, but you did that.
 No, no, I didn't put anything in. I'm taking away. No, no, no.
 
 [00:32:50] Art Bell:  
-Oh, I see what you're saying. That's interesting. All right, well, send it to me. So if you're saying that you have found something in photograph that is not there until you apply a particular effect. I'll be willing to look at that. However, once you have a picture like the one he's working with in digital form, you can do anything to it. I mean, you can modify it. And he was just at the beginning of learning how to use his photo program and amazed. But I would suggest, well, maybe you never know. He might have found something. So send it along, and I'm willing to look. But it's likely an artifact of what you have done. West of the Rockies, you're on the air. Hello.
+Oh, I see what you're saying. That's interesting. All right, well, send it to me. So if you're saying that you have found something in the photograph that is not there until you apply a particular effect. I'll be willing to look at that. However, once you have a picture like the one he's working with in digital form, you can do anything to it. I mean, you can modify it. And he was just at the beginning of learning how to use his photo program and amazed. But I would suggest, well, maybe you never know. He might have found something. So send it along, and I'm willing to look. But it's likely an artifact of what you have done. West of the Rockies, you're on the air. Hello.
 
 [00:33:35] Caller 8:  
 Hi, Art.
