@@ -1277,7 +1277,7 @@ Yeah.
 But if you admit to the possibility that consciousness exists independent of matter, which their parallel universes doesn't admit. So we're all splitting into millions of copies of ourselves every minute. Each has a consciousness, but is unaware of the others. But that just somehow doesn't ring true.
 
 [01:54:59] Art Bell:  
-Aren't you saying that a single or many consciousness is though can have an effect on matter?
+Aren't you saying that a single or many consciousnesses though can have an effect on matter?
 
 [01:55:05] M. R. Franks:  
 Oh, absolutely.
