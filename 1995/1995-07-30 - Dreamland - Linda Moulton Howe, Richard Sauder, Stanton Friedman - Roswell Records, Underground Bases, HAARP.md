@@ -140,7 +140,7 @@ I want to remind everybody if you want copies of the Roswell five photographs, w
 
 For now, a break at the bottom of the hour, and Dreamland will be right back.
 
-[00:17:36] Unknown Speaker 1 (recording):  
+[00:17:36] WTAZ station ID (recording):  
 We're Talk One Hundred and Two, Central Illinois Talk Radio.
 
 [00:20:08] Lyle Dean:  
@@ -344,7 +344,7 @@ Benjamin Franklin, after the after the convention that wrote the United States C
 [00:44:38] Art Bell:  
 That's right, and, and so that is correct.
 
-[00:44:40] Unknown Speaker 2:  
+[00:44:40] Unknown Speaker 1:  
 Government.
 
 [00:44:41] Richard Sauder:  
@@ -440,7 +440,7 @@ I see.
 [00:53:23] Richard Sauder:  
 I think that's preposterous. Clearly, I assume Linda Moulton Howe was either a small child at the time, also, or not born. Yes, yes, yes. I think she's about my age. I'm forty years old.
 
-[00:53:34] Unknown Speaker 3:  
+[00:53:34] Unknown Speaker 2:  
 Huh.
 
 [00:53:35] Art Bell:  
@@ -998,13 +998,13 @@ Oh, I'm not going to. I'm not going to use that cop out. I. All right, stay righ
 
 Okay, break here at the bottom of the hour. This is Dreamland program.
 
-[01:36:03] Unknown Speaker 4:  
+[01:36:03] Unknown Speaker 3:  
 Is
 
-[01:36:10] Unknown Speaker 5:  
+[01:36:10] Unknown Speaker 4:  
 George Gordon,
 
-[01:36:26] Unknown Speaker 6:  
+[01:36:26] Unknown Speaker 5:  
 George Whiting,
 
 [01:36:38] G. Gordon Liddy:  
@@ -1015,13 +1015,13 @@ One cost of doing business and you base everything on that and when somebody com
 
 I'm glad you called. Thanks for the story. We'll take a quick break and be back with more after this. You're listening to the EIB Network.
 
-[01:38:47] Unknown Speaker 7:  
+[01:38:47] Unknown Speaker 6:  
 This is Talk 102.
 
 [01:40:21] Art Bell:  
 Talk radio with all the rough edges gone is kind of like eating all your food without spice. It is filling, but it's awfully bland. This is Art Bell, host of Coast to Coast AM, where we don't screen calls, so it gets pretty spicy. It's live talk in the early morning hours. Actually, the middle of the night, right here on Talk 102, Central Illinois Talk Radio, every Tuesday through Saturday morning, beginning at 3 a.m.
 
-[01:40:48] Unknown Speaker 5:  
+[01:40:48] Unknown Speaker 4:  
 Coast to Coast AM, here on Talk One Hundred Two.
 
 [01:40:54] Rush Limbaugh:  
