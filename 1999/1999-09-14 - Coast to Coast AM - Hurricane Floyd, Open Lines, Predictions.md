@@ -94,13 +94,13 @@ And so, who am I to call anybody an idiot? In fact, Lyn Whitlake and I chased to
 Fun, all right. It's gonna be fun.
 
 [00:04:23] Art Bell:  
-Well, it was fun, and we lived through it. But when you think back on it, it was pretty stupid. Appreciate your call, sir.
+Well, it was fun, and we lived through it. But when you think back on it, it was pretty stupid. I appreciate your call, sir.
 
 [00:04:31] Caller 1 (Ryan):  
 All right, thanks.
 
 [00:04:32] Art Bell:  
-Thank you. Yeah, we chased tornadoes. We used to, in fact, we chased some cells right up into Oklahoma from Amarillo. At Volkswagen, man, we had some close calls too. Lyn, or as he is known down in Lake Charles, Robin-I think they call him Robin down there. His real name is Lyn Whitlake. When we were in the Air Force at Amarillo, we used to chase them, and I don't know how we lived through that. Yeah, I really, you know, I joke about this, but I would be-I would volunteer. I'd be the idiot who'd raise his hand and say yes. I mean, it would be exciting in a way, but that would be with a lesser storm. You know, when you get something this size, you sure as hell wouldn't want to be standing on a barrier island, for example, because it might not exist. Now, standing inland a little bit, in an eye, maybe, but not with these kinds of winds. I don't think we'll have to see what they do. West of the Rockies, you're on the air. Hello.
+Thank you. Yeah, we chased tornadoes. We used to, in fact, we chased some cells right up into Oklahoma from Amarillo. At Volkswagen, man, we had some close calls too. Lyn, or as he is known down in Lake Charles, Robin-I think they call him Robin down there. His real name is Lyn Whitlake. When we were in the Air Force at Amarillo, we used to chase them, and I don't know how we lived through that. Yeah, I really, you know, I joke about this, but I would be-I would volunteer. I'd be the idiot who'd raise his hand and say yes. I mean, it would be exciting in a way, but that would be with a lesser storm. You know, when you get something this size, you sure as hell wouldn't want to be standing on a barrier island, for example, because it might not exist. Now, standing inland a little bit, in an eye, maybe, but not with these kinds of winds. I don't think so. We'll have to see what they do. West of the Rockies, you're on the air. Hello.
 
 [00:05:39] Caller 2:  
 Hello, Art.
@@ -124,7 +124,7 @@ Well, that's an interesting prediction.
 It won't do any more.
 
 [00:06:00] Art Bell:  
-Basing this on?
+What are you basing this on?
 
 [00:06:02] Caller 2:  
 Perception, put it that way. I gave you all kinds of predictions back in '95 in letters that I wrote to you, and you didn't believe any of them.
@@ -211,7 +211,7 @@ This is Art Bell.
 Bingo. Good job.
 
 [00:09:07] Caller 3:  
-I've done this call that I listen to your show for last three years now. I'm calling from Halifax, Nova Scotia, by the way.
+I've done this call that I listen to your show for the last three years now. I'm calling from Halifax, Nova Scotia, by the way.
 
 [00:09:14] Art Bell:  
 Way up in Nova Scotia.
@@ -268,7 +268,7 @@ Well, there, no, and now cats clearly see things that we don't see.
 I know.
 
 [00:10:40] Art Bell:  
-Now, stupid humans look at that and they say, "What the hell's a matter with that cat?" Look at it. Well, it's probably seeing something that we just can't see. That's what I think.
+Now, stupid humans look at that and they say, "What the hell's the matter with that cat?" Look at it. Well, it's probably seeing something that we just can't see. That's what I think.
 
 [00:10:51] Caller 4 (Ten):  
 Well, I think they meditate.
@@ -442,7 +442,7 @@ How do you do that, by the way, as a goddess? You just sort of close your eyes, 
 No, I actually, what I'll do is I'll give her a case of acne, and then he doesn't like her.
 
 [00:14:53] Art Bell:  
-That's just as it. You are so bad.
+That's just as it is. You are so bad.
 
 [00:14:57] Caller 4 (Ten):  
 You're bad. You're worse than I am. But you are the best thing in radio.
@@ -532,7 +532,7 @@ All right, sir. I appreciate your saying. Well, the first officer who called a w
 Reported that northwest of the eye wall, they had a buoy that just recorded 52-foot seas. I repeat, 52-foot seas. Try and let your mind imagine that. The largest evacuation of U.S. citizens in U.S. history, 2.6 million are fleeing this storm. The latest projections show it coming ashore at the North Carolina, South Carolina border, but that seems to change each time they get a new forecast. The last one seemed to show it jogging a little to the west. You know, the last part of the little jog was toward the west. So, who knows? The ridge is weakening a little bit. That would have affected the storm, and everybody's got to be on the lookout. And I mean everybody. It's still east southeast of the Cape by about 125 miles, and it's still moving northwest, as far as we know. We should have new information soon. Obviously, we're going to be dealing with this tonight. Tomorrow night, we'll have Whitley Strieber here a little bit. Whitley and I have authored a new book called The Coming Superstorm, and the subject matter is entirely appropriate to what's going on. So we'll have him on and talk with him a little bit. But basically, we're going to be doing open lines so that we can kind of keep in touch with what's going on. Now, listen, any of you out there that have appropriate photographs, personal photographs, is what we really want that have to do with this storm. We'd love to have you send them to my webmaster. He is webmaster. Keith Rowland, actually. `webmaster@artbell.com`. So, we're looking for personally oriented type photographs. We also have a link to the webcams in the path of the hurricane. So during the day, that'll be very useful. At night, not very useful unless they've got you know night vision equipment. But during the day, tomorrow or later today, now actually in my time zone and yours, I'm sure, you'll be able to go to my website and look at those webcams. It is an awesome site. They're in the blackout zone where they don't really have new satellite information yet. It's coming shortly on the hurricane, but they do have it on radar. And ooh, you ought to see the eye as defined on radar. It is incredible.
 
 [00:21:03] Art Bell:  
-They're part of the family, right? Well, then take food for them because likely they will need it, and for yourself, and you know whatever you've got around that's camping stuff, be a real good idea to have with you. So we're sort of tracking this monster, and a monster it is-the feeder bands now. Bearing in mind where it is, east southeast by 125 miles of the Cape, the feeder bands are slamming into North Carolina with heavy rain. Can you imagine the size of a hurricane that would do that? It's down still east southeast of the Cape, and yet slamming feeder bands into North Carolina-that is one big mother of a storm. First-time caller line. You're on the air. Hi.
+They're part of the family, right? Well, then take food for them because likely they will need it, and for yourself, and you know whatever you've got around that's camping stuff, it'd be a real good idea to have with you. So we're sort of tracking this monster, and a monster it is-the feeder bands now. Bearing in mind where it is, east southeast by 125 miles of the Cape, the feeder bands are slamming into North Carolina with heavy rain. Can you imagine the size of a hurricane that would do that? It's down still east southeast of the Cape, and yet slamming feeder bands into North Carolina-that is one big mother of a storm. First-time caller line. You're on the air. Hi.
 
 [00:21:48] Caller 6:  
 All right.
@@ -676,7 +676,7 @@ Yes.
 I notice that most of your guests have got computers or websites or that sort of thing. Would it be possible for you to have a setup where you, on the internet, where you can have a split screen where you would be on one side and your guests would be on the other side. So, us people at home, when we're watching on the internet, we can watch both of you the same.
 
 [00:25:36] Art Bell:  
-That would be so cool, wouldn't? Let me explain to you on the air what that would take, though, and why we can't do it right now. In order to have the streaming video that, for example, I have right now that you can see in here, it requires a very special line to be installed by the phone company. It's a frame relay. It's called a frame relay line. And in this case, it goes straight from here to Dallas, where `Broadcast.com` is, and delivers a very fast stream to `Broadcast.com`. And then, of course, I've got cameras and I've got lighting all of that to contend with, so trying to set that up for each and every guest that we would have on the program would be logistically absolutely, completely, utterly impossible. Now, if a guest had a camera already set up, try to think about this. I don't think that we could get streaming video, but we might be able to get the webcam that I've got, so you would see a photograph of the guest if they already had a computer and the right program and a camera. But even that is kind of difficult logistically. So I don't know. East of the Rockies, you're on the air. Good morning. Hi.
+That would be so cool, wouldn't it? Let me explain to you on the air what that would take, though, and why we can't do it right now. In order to have the streaming video that, for example, I have right now that you can see and hear, it requires a very special line to be installed by the phone company. It's a frame relay. It's called a frame relay line. And in this case, it goes straight from here to Dallas, where `Broadcast.com` is, and delivers a very fast stream to `Broadcast.com`. And then, of course, I've got cameras and I've got lighting and all of that to contend with, so trying to set that up for each and every guest that we would have on the program would be logistically absolutely, completely, utterly impossible. Now, if a guest had a camera already set up, try to think about this. I don't think that we could get streaming video, but we might be able to get the webcam that I've got, so you would see a photograph of the guest if they already had a computer and the right program and a camera. But even that is kind of difficult logistically. So I don't know. East of the Rockies, you're on the air. Good morning. Hi.
 
 [00:26:56] Caller 8 (Antoinette):  
 Hi. Calling for Art.
