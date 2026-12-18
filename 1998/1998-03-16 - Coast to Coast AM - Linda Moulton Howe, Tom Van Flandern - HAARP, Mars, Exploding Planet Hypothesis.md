@@ -88,7 +88,7 @@ Well, we had a. At this point, the answer, the simple answer, is no. But that's 
 [00:18:38] Art Bell:  
 All right, we're going to have to hold it right there. I'm Art Bell and from the High Desert this is Coast to Coast AM.
 
-[00:19:30] Ross Mitchell:  
+[00:19:30] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:19:57] Art Bell:  
@@ -211,7 +211,7 @@ Thank you. Bye bye.
 [00:38:03] Art Bell:  
 All right, when we come back, Professor Tom Van Flandern, I'm Art Bell. This is Coast
 
-[00:38:15] Ross Mitchell:  
+[00:38:15] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222 702-727-1222. Now here again is Art.
 
 [00:38:43] Art Bell:  
@@ -367,7 +367,7 @@ Mars is a red planet.
 [00:59:06] Art Bell:  
 I understand red now, Doctor. Hold on for just a moment. We'll be right back. This is Coast to Coast AM.
 
-[00:59:57] Ross Mitchell:  
+[00:59:57] Ross Mitchell (recording):  
 What does code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [01:00:13] Art Bell:  
@@ -535,7 +535,7 @@ Yes, maybe we evolved somewhere else and transferred to this planet.
 [01:19:33] Art Bell:  
 Who? Well, now you've really got some people angry. It does, however, fortunately or unfortunately, it does make sense. It really does make sense. Now, I take it that you have run this by some of your peers, and I wonder what sort of reaction you're. Well, I'll tell you what. We're at the top of the hour. This is a lot of information, and I want to be sure I understand it. So when we come back from the break, it's a good long one for you. We will again roll over the evidence, the new evidence that causes Dr. Van Flandern to suggest the world had better get ready for a surprise on Mars. I'm Art Bell, and this is Coast to Coast AM.
 
-[01:20:59] Ross Mitchell:  
+[01:20:59] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [01:21:29] Art Bell:  
@@ -682,7 +682,7 @@ Are you completely comfortable that if he does get a good image of Cydonia, he w
 [01:39:58] KSTP Station ID:  
 The Talk Station, AM 1500 KSTP.
 
-[01:40:31] Ross Mitchell:  
+[01:40:31] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [01:40:54] Art Bell:  
@@ -856,7 +856,7 @@ Well, given an infinite universe with infinite time to evolve things, shall we s
 [02:00:23] Art Bell:  
 Indeed, Doctor, hold on, we'll be right back. This is Coast to Coast AM.
 
-[02:00:42] Ross Mitchell:  
+[02:00:42] Ross Mitchell (recording):  
 It's time. To talk with Art Bell in the Kingdom of Nye from outside the U.S., first, dial your access number to the USA. Then, 800-893-0... then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. Or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:02:05] Art Bell:  
@@ -1090,13 +1090,13 @@ Ah, all right. And on that note, we will break here at the half hour point. Call
 [02:20:42] KSTP Station ID:  
 The talk station, AM 1500 KSTP.
 
-[02:21:06] Ross Mitchell:  
+[02:21:06] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Please call 1-800-825-5033. West of the Rockies, including Montana, Wyoming, eight two five five. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [02:21:37] Art Bell:  
 My guest...
 
-[02:21:37] Ross Mitchell:  
+[02:21:37] Ross Mitchell (recording):  
 Now again, here's Art.
 
 [02:21:39] Art Bell:  
