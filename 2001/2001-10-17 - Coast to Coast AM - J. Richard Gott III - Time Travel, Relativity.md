@@ -1856,7 +1856,9 @@ Well, so in other words, professor, a lot of physicists and hard scientists have
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:19:19] Art Bell:  
-It certainly is. Good morning, Professor Gott. J. Richard Gott is my guest. His book is Time Travel in Einstein's Universe. We're in Einstein's universe, and if you'd like to get a hold of that book, and I can imagine you wouldn't do a lot more reading, it's available by going to my website tonight's guest info, and it'll take you right over to `amazon.com` where you can snatch up a copy for yourself. Professor, be right back. Back now to Professor Gott. Behind me, Professor, I've got a Pentium 4, 1.7-gigahertz computer, and things are changing rapidly. But suppose we were to get to the point, Professor, where we suddenly had a Pentium 7000, you know, a quantum computer. Yeah, we had a quantum computer. What could we do with that?
+It certainly is. Good morning, Professor Gott. J. Richard Gott is my guest. His book is Time Travel in Einstein's Universe. We're in Einstein's universe, and if you'd like to get a hold of that book, and I can imagine you wouldn't do a lot more reading, it's available by going to my website tonight's guest info, and it'll take you right over to `amazon.com` where you can snatch up a copy for yourself. Professor, we'll be right back.
+
+Back now to Professor Gott. Behind me, Professor, I've got a Pentium 4, 1.7-gigahertz computer, and things are changing rapidly. But suppose we were to get to the point, Professor, where we suddenly had a Pentium 7000, you know, a quantum computer. If we had a quantum computer, what could we do with that?
 
 [02:20:14] J. Richard Gott III:  
 Well, one of the people have talked about is having a quantum computer, which takes advantage of the fact that you know particles have a wave like nature, and so when you do some calculate when you do some calculation or you send an electron through a couple of slits and hit a wall, there's just a wave function that tells you the probability of the electron landing at different places, and so the one of the things that people have talked about is arranging a quantum computer so that it would do a calculation you were-you were-you were taking advantages, as it were, in the many worlds theory of quantum mechanics. So the fact that in the many different worlds, the computer would be working on many different aspects of the problem, and then at the end you would all in parallel, and then they would interact with each other, and you'd put together the answer at the end, and it would give you your answer at the end. And again, if you were on the conservative side, you'd say, well, the peculiar laws of quantum mechanics allowed you to do this calculation and get the benefit of many different calculations being done, and you got your answer at the end. So there are people thinking about these things of using this aspect that of quantum mechanics to increase the computational ability of computers.
@@ -2126,7 +2128,7 @@ That was your brethren now that said that.
 What?
 
 [02:38:07] Art Bell:  
-That was your brethren that said that of the past.
+That was your brethren that said that in the past.
 
 [02:38:10] J. Richard Gott III:  
 Oh, scientists! Yeah, we're scientists. Can be wrong in the past, but Leonardo was smart enough to know that if birds could fly, then in principle, so could we. The laws of physics did not stop a bird from flying, so you could imagine a flying machine. So, like I said, we see particles that are going fast enough to allow time travel to the future. Right today, professor, and so we could do it too.
