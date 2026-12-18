@@ -258,7 +258,7 @@ The thing would be dismissed completely out of hand and immediately, except for 
 Right.
 
 [00:26:24] Martin Caidin:  
-And my wife is also a premier flight attendant for American Airlines, so I get into a lot of these airplanes. Now, the girl was down in the galley, alone, and looked up at the mirror and saw the reflection of the dead pilot. Which and she had never seen his face before, but she recognized it from photographs. And he looked at her and said, "This aircraft or this type of aircraft will never again crash," which is a pretty hard statement to make, and even harder to believe because many crashes are out of our hands completely. But she went upstairs and refused ever to come back down again, into the galley. Now that's what happened with this one particular airplane. You were told this by a friend for one reason. He knew you. If you had been a stranger or a newsman per se, without knowing him, I assure you he never would have spoken to you about this.
+And my wife is also a premier flight attendant for American Airlines, so I get into a lot of these airplanes. Now, the girl was down in the galley, alone, and looked up at the mirror and saw the reflection of the dead pilot. Which and she had never seen his face before, but she recognized him from photographs. And he looked at her and said, "This aircraft or this type of aircraft will never again crash," which is a pretty hard statement to make, and even harder to believe because many crashes are out of our hands completely. But she went upstairs and refused ever to come back down again, into the galley. Now that's what happened with this one particular airplane. You were told this by your friend for one reason. He knew you. If you had been a stranger or a newsman per se, without knowing him, I assure you he never would have spoken to you about this.
 
 [00:27:18] Art Bell:  
 Oh, and he he asked me. I'm not going to be able to reveal his name until he until he retires.
@@ -270,7 +270,7 @@ All right. Many of the many of the pilots simply will not talk to newsmen becaus
 Yes, I know. Believe me, I know.
 
 [00:27:35] Martin Caidin:  
-Well, we got that point out of the way immediately. So what happens is when when an event takes place and the pilots know what's happened to a great deal, and some of which they don't know. The newspapers come out with stories that all conflict with each other because everybody is grabbing in the dark, and that's why the newsmen stay away from these people. They don't trust them. They're incompetent. They make up the stories as they go along.
+Well, we got that point out of the way immediately. So what happens is when when an event takes place and the pilots know what's happened to a great deal, and some of which they don't know. The newspapers come out with stories that all conflict with each other because everybody is grabbing in the dark, and that's why the newsmen stay away from these people. They don't trust them. They're incompetent. They make up their stories as they go along.
 
 [00:27:59] Art Bell:  
 I don't disagree, Martin. I've been interviewed and misquoted enough times to sink a ship. Besides that, it's proven, Martin, when there's a big news event and the newspeople have no news whatsoever, they finally will, in desperation, turn to interviewing and misquoting each other.
