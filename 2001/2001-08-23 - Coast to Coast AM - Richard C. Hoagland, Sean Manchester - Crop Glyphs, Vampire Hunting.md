@@ -101,7 +101,7 @@ Yeah, we've got seven images arrayed one through seven, top to bottom. Right. An
 Right. All right. You're referring to the face, right?
 
 [00:09:34] Richard C. Hoagland:  
-Well, the face image. But what I didn't know until I saw this shot is that a few days earlier, around the 14th, there had been another image same field, a few a couple hundred feet away, and it's across the fence line from a very prestigious English Defense Department radio telescope facility.
+Well, the face image. But what I didn't know until I saw this shot is that a few days earlier, around the 14th, there had been another image in the same field, a few, a couple hundred feet away, and it's across the fence line from a very prestigious English Defense Department radio telescope facility.
 
 [00:09:59] Art Bell:  
 Richard, that radio telescope in the picture is pointed straight up.
@@ -461,7 +461,7 @@ There's a change.
 There's a change. That crop circle or that crop glyph is in the place of the telescope in the right-hand message.
 
 [00:22:27] Art Bell:  
-And if I were to guess what it was showing, Richard, box in the middle, and there are there appears to be.
+And if I were to guess what it was showing, Richard, there's a box in the middle, and there are there appears to be.
 
 [00:22:34] Richard C. Hoagland:  
 Well, look at image five. All right, remember this is a schematic. They had to scrunch it into this little place that they used to place it. But the real one is right down below it in image five.
@@ -626,7 +626,7 @@ That's a lot of stars. Now it was beamed in one direction, and there are. It was
 Yes.
 
 [00:30:15] Richard C. Hoagland:  
-Morton has proven that this field, this piece of real estate, is mathematically linked to Cydonia, the face on Mars. So when I realized that, when I did a little homework today and found that he'd already done that a year ago and published it, I then was really, really convinced that this face that you're so excited about is supposed to represent our friend at Cydonia. But what it would be if both halves were symmetrical? In other words, the hominid and the right half with subtleties. Now, if you look carefully at the image, go back up to image number one.
+Morton has proven that this field, this piece of real estate, is mathematically linked to Cydonia, the face on Mars. So when I realized that, when I did a little homework today and found that he'd already done that a year ago and published it, I then was really, really convinced that this face that you're so excited about is supposed to represent our friend at Cydonia. But what it would be if both halves were symmetrical? In other words, the hominid half and the right half with subtleties. Now, if you look carefully at the image, go back up to image number one.
 
 [00:30:49] Art Bell:  
 I'm here.
