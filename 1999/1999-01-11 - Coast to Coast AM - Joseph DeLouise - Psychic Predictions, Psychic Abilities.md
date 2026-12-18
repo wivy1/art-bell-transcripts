@@ -905,7 +905,7 @@ When they were getting messages.
 Why would nuns use Ouija boards?
 
 [01:03:47] Joseph DeLouise:  
-Don't ask me why would nuns. I don't know. This was about, I'd say about twenty, twenty-five years ago. And they says, Joseph, the Ouija board said this, the Ouija board said that. And I would listen them saying, Gee, that's interesting. So they got the priests involved with it.
+Don't ask me why would nuns. I don't know. This was about, I'd say about twenty, twenty-five years ago. And they says, Joseph, the Ouija board said this, the Ouija board said that. And I would listen and say, Gee, that's interesting. So they got the priests involved with it.
 
 [01:04:04] Art Bell:  
 Yeah.
@@ -929,13 +929,13 @@ I want you to understand, we're not talking about Catholic nuns or Catholic prie
 There are, right? And nuns, I suppose. So this was not Catholicism.
 
 [01:10:11] Joseph DeLouise:  
-Was well, I don't want to say it wasn't.
+This was, well, I don't want to say it wasn't.
 
 [01:10:13] Art Bell:  
 All right, okay, okay.
 
 [01:10:14] Joseph DeLouise:  
-And I was doing a show for a church to raise some money, and of course, the priest came up to me. Says, Joseph, what you're doing is evil. I says, Look, Father, we're having a little fun. We're raising some money, and I'm giving people my impressions. Well, anyway, the nuns liked what I was talking about, and they thought they could be honest with me, and came to me and told me about the Ouija board. And for months, they would be coming in just to talk to me. God, we got this message. We did this. We did that. And one day, the Ouija board says, "Take it to the bishop." Now, that doesn't mean the bishop in Chicago. That means their bishop.
+And I was doing a show for a church to raise some money, and of course, the priest came up to me and says, Joseph, what you're doing is evil. I says, Look, Father, we're having a little fun. We're raising some money, and I'm giving people my impressions. Well, anyway, the nuns liked what I was talking about, and they thought they could be honest with me, and came to me and told me about the Ouija board. And for months, they would be coming in just to talk to me. God, we got this message. We did this. We did that. And one day, the Ouija board says, "Take it to the bishop." Now, that doesn't mean the bishop in Chicago. That means their bishop.
 
 [01:10:52] Art Bell:  
 I've got you.
@@ -959,7 +959,7 @@ They were becoming obsessed and possessed because that Ouija board was really ta
 I know, and you know, Ouija boards are still manufactured and sold as toys, as you well know.
 
 [01:11:41] Joseph DeLouise:  
-Yeah, well, they made a lot of money with Ouija boards, right? And let me just say one thing: if they start to work, you're in trouble.
+Yeah, well, they made a lot of money with Ouija boards, right? But let me just say one thing: if they start to work, you're in trouble.
 
 [01:11:50] Art Bell:  
 I couldn't agree with that more. I couldn't agree more. Yeah, I do agree. So anyway, obviously you've got some clients. I'm much less interested in their financial advice than I am in what lies ahead for all of us. That is of interest to me. What lies ahead in the world? What kind of year we're going to have? What's this Y2K thing going to be like? You know that sort of thing. What lies ahead for everybody?
@@ -1139,7 +1139,7 @@ And I was touching her hair and massaging it and rolling it up, and she says, "J
 Right.
 
 [01:17:26] Joseph DeLouise:  
-So anyway, she told him, and this man had his show in Gary. He was doing a radio show, and he felt, "God, this guy's pretty good. Let me get him." And so I started appearing on the air, and of course people called up and they wanted little readings like Joseph. I lost my gun, or I lost this. Where do you see? And I would say, "Well, just go in the closet on the right side. You look at there." And believe it or not, everything I was talking about was, you know materializing. So one day, after about ten or fifteen shows, he says, "Joseph, enough of this. Why don't you make a prediction?" I says, "What's that?" He says, "That you're going to predict something that's going to happen."
+So anyway, she told him, and this man had his show in Gary. He was doing a radio show, and he felt, "God, this guy's pretty good. Let me get him." And so I started to appear on the air, and of course people called up and they wanted little readings like Joseph. I lost my gun, or I lost this. Where do you see? And I would say, "Well, just go in the closet on the right side. You look at there." And believe it or not, everything I was talking about was, you know materializing. So one day, after about ten or fifteen shows, he says, "Joseph, enough of this. Why don't you make a prediction?" I says, "What's that?" He says, "That you're going to predict something that's going to happen."
 
 [01:18:15] Art Bell:  
 Right.
@@ -1250,10 +1250,10 @@ Huh. Joseph, it's the top of the hour, and you've got twelve minutes. So, get yo
 I'll try.
 
 [01:26:40] Art Bell:  
-All right. Good. Good. Stay right there. Little break here at the top of the hour. My guest is Joseph DeLouise. He is one of our nation's most famous psychics in his seventies now. And tonight, right here on Coast to Coast AM, don't touch that dial.
+All right. Good. Good. Stay right there. We'll break here at the top of the hour. My guest is Joseph DeLouise. He is one of our nation's most famous psychics in his seventies now. And tonight, right here on Coast to Coast AM, don't touch that dial.
 
 [01:28:52] Art Bell:  
-Boy, have I ever put up a neat picture for you! Talking to Joseph got me interested in my own crystal ball, and there's a story that goes with this crystal ball that's kind of cool. Bob Crane, whose picture was on my website during the weekend, by the way, because he was here. I don't know, it was about a year ago, and Bob went to Taiwan, and he was in a remote village somewhere in Taiwan, and I had expressed an interest in owning a crystal ball, and I didn't care if it was real glass; it would have been cool. But Bob set out to get me a real crystal ball, and he went into this little village, a mountain village, in Taiwan, and he found a crystal ball, a pure crystal ball. They are very rare. Pure crystal balls are very rare. You know, most of them have flaws, and they're very expensive. And so he walked into this little shop, and you know he thought he had the right price for the crystal ball. He had done his math, and so he said, "Okay, I'll buy it." Well, at this point, the entire family is roused from upstairs, and they come down and they start giving him cigarettes and gifts, and they have a party, and he's wondering, what's going on here? I've spent $70, I think, and it's kind of like I'm a head of state or something, and so anyway, the party proceeds, and they just give him a great old time, and then it comes time to pay for the crystal ball, and it turns out to be many, many hundreds of dollars. Well, by this time, of course, the entire family had been somewhat-I don't want to use that word. There had been a big party over his purchase. Let us put it that way. So he didn't have the heart not to buy it. So he bought it for me, and I've got a crystal ball.
+Boy, have I ever put up a neat picture for you! Talking to Joseph got me interested in my own crystal ball, and there's a story that goes with this crystal ball that's kind of cool. Bob Crane, whose picture was on my website during the weekend, by the way, because he was here. I don't know, it was about a year ago, and Bob went to Taiwan, and he was in a remote village somewhere in Taiwan, and I had expressed an interest in owning a crystal ball, and I didn't care if it was really glass; it would have been cool. But Bob set out to get me a real crystal ball, and he went into this little village, a mountain village, in Taiwan, and he found a crystal ball, a pure crystal ball. They are very rare. Pure crystal balls are very rare. You know, most of them have flaws, and they're very expensive. And so he walked into this little shop, and you know he thought he had the right price for the crystal ball. He had done his math, and so he said, "Okay, I'll buy it." Well, at this point, the entire family is roused from upstairs, and they come down and they start giving him cigarettes and gifts, and they have a party, and he's wondering, what's going on here? I've spent $70, I think, and it's kind of like I'm a head of state or something, and so anyway, the party proceeds, and they just give him a great old time, and then it comes time to pay for the crystal ball, and it turns out to be many, many hundreds of dollars. Well, by this time, of course, the entire family had been somewhat-I don't want to use that word. There had been a big party over his purchase. Let us put it that way. So he didn't have the heart not to buy it. So he bought it for me, and I've got a crystal ball.
 
 And I just went into the other room and got my crystal ball, and put it right up to the webcam, and took a picture of myself through the crystal ball. You're actually looking through the crystal ball. It's really a cool photograph. It's up on my website right now. We're talking about crystal balls, so I thought I'd give it a try. Take a look. See, you're actually looking straight through a crystal, pure crystal ball. Then there's those other photographs, and you've got to see those. One is of a jet, a Phantom, breaking the sound barrier near ground level or almost at ground level during an air show, and the other is of maybe a ground boring machine. We're not sure what the hell it is. You tell us. The person who sent it thought it was a machine designed to bore into the ground.
 
@@ -1405,7 +1405,7 @@ Cayce got his not his power, but his talent from what do we call it? Hypnosis. H
 I interviewed Edgar Cayce Jr.
 
 [01:39:46] Joseph DeLouise:  
-Yeah, I've been on a couple of shows with them. Very interesting person. Has no psychic ability at all, but his father's got it all.
+Yeah, I've been on a couple of shows with him. Very interesting person. Has no psychic ability at all, but his father's got it all.
 
 [01:39:55] Art Bell:  
 Well, he's about as psychic as a brick. So it's apparently not genetic, huh?
@@ -1453,7 +1453,7 @@ I'm not really down on. I feel like people need it. They wake up in the middle o
 So you never did that though.
 
 [01:42:33] Joseph DeLouise:  
-Never, never. I always did it for free or nothing, you know. But that's where they got the idea. I was on WGN, WLS. I would be doing shows. The lines would be filled. People would show up. They give me their birthday. Give them a little reading. They would come in for a bigger reading, and it was a lot of fun.
+Never, never. I always did it for free or nothing, you know. But that's where they got the idea. I was on WGN, WLS. I would be doing shows. The lines would be filled. People would call up. They'd give me their birthday. I'd give them a little reading. They would come in for a bigger reading, and it was a lot of fun.
 
 [01:42:52] Art Bell:  
 I'll tell you, Joseph. I've always had a theory that runs counter to what. See, most talk show hosts will have somebody on like yourself who gives readings, and of course that lights up the phones like crazy. Oh, everybody wants a reading.
@@ -1471,10 +1471,10 @@ They'll knock out your phone.
 Absolutely, but the problem is that it's not really any good for ratings at all because everybody wants their free reading.
 
 [01:43:16] Joseph DeLouise:  
-Of course, and everybody don't want to listen to everybody's.
+Of course, and everybody don't want to listen to everybody's reading.
 
 [01:43:18] Art Bell:  
-But every that's right. Who the hell cares? I mean,
+That's right. Who the hell cares? I mean,
 
 [01:43:21] Joseph DeLouise:  
 You know, years ago when I would even appear on a radio or television show, I made a policy never to give more than four to five readings, and because people would turn you off.
