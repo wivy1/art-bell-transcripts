@@ -887,7 +887,7 @@ Yeah, and when our government back in, gosh, I think it was like around 1990, 89
 That's right. That's right. That's right. Even the Catholic Church, Linda, has had all sorts of interest in what's going on in deep space and what might be approaching Earth to the degree that they have pushed aside environmental concerns, to get observatories built in places where nobody else could get them built. I mean, pressure-serious pressure-from the Vatican to get this done because they're watching for something.
 
 [01:31:44] Linda Moulton Howe:  
-Yes, and all of us should be watching the skies and trying to get as much information as possible, not turning away from it, trying to understand what happened on this planet 1200 BC. But Linda, it's human to be very relevant to now.
+Yes, and all of us should be watching the skies and trying to get as much information as possible, not turning away from it, trying to understand what happened on this planet 1200 BC. It should be very relevant to now.
 
 [01:32:01] Art Bell:  
 Linda, it's human nature to turn away from it. It's a basic tenet, a belief of ours that everything we know and think of around us is is solid, and if it once wasn't solid, it might not be solid again. Linda, hold on. We're at the bottom of the hour. When we get back, I think I'll ask when this is going to really be breaking news in the mainstream press. I wonder how long they can keep this bottled up until you and I are gone, until the next generation comes. I don't think they can. They can wait that long. I mean, look at how it's breaking on this program. We'll be right back.
