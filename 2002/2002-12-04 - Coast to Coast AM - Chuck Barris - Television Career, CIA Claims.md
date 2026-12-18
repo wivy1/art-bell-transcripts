@@ -734,13 +734,13 @@ Yeah.
 How many of the secretaries knew the men better than the wives? And I suppose then wives had a sad face and walked out, and it couldn't have been a happy moment.
 
 [00:46:26] Chuck Barris:  
-Oh, it was worse than that. I mean, like the husband would come out first, and host would say, "How many presents has your secretary bought your wife?"
+Oh, it was worse than that. I mean, like the husband would come out first, and the host would say, "How many presents has your secretary bought your wife?"
 
 [00:46:35] Art Bell:  
 Oh God!
 
 [00:46:36] Chuck Barris:  
-And he'd say, "None, never." And then the secretary come out, and she would say, "Three." I got her the ninety for your anniversary, and I got her that. And then the wife would come out and say, "He better had said none," and he would hold his card up with zero, which you know. And then the host, the evil host, would say, "Well, that's not what the secretary said," and the wife would crumble right on the air.
+And he'd say, "None, never." And then the secretary would come out, and she would say, "Three." I got her the ninety for your anniversary, and I got her that. And then the wife would come out and say, "He better had said none," and he would hold his card up with zero, which you know. And then the host, the evil host, would say, "Well, that's not what the secretary said," and the wife would crumble right on the air.
 
 [00:47:01] Art Bell:  
 Oh God!
