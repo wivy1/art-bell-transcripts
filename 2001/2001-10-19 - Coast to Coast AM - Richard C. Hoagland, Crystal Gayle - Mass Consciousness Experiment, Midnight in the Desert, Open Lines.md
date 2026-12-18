@@ -613,7 +613,7 @@ What's that?
 I would have dropped the atomic love bomb.
 
 [01:01:49] Caller 6 (Cindy):  
-Oh, absolutely, absolutely. But you know, it does something. It what it does to us psychologically. You know, even have to hold me for five minutes and then go back to that. You know how we were, but only for just a few minutes of holding that. And to me, that's kind of what Jesus must have meant when he said pray for our enemies. Because it got so silly that after a while, I was thinking, you know, how can love and hate coexist same in the same existence.
+Oh, absolutely, absolutely. But you know, it does something. It what it does to us psychologically. You know, even if it's only for five minutes and then go back to that. You know how we were, but only for just a few minutes of holding that. And to me, that's kind of what Jesus must have meant when he said pray for our enemies. Because it got so silly that after a while, I was thinking, you know, how can love and hate coexist same in the same existence.
 
 [01:02:19] Art Bell:  
 Well, they can't. I don't know either. I don't know the answers to these questions. But I meant the real atomic bomb. I that was my first inclination.
