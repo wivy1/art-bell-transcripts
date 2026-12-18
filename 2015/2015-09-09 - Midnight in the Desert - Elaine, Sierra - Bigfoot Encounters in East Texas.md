@@ -7,7 +7,7 @@
 [00:00:31] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening, good afternoon, good morning, whatever the case may be, wherever you are in this wide, wide world, all the time zones covered by this program, Midnight in the Desert. I’m Art Bell. It is a pleasure to be here with you at this time of day, whatever that is. It's going to be a unique show tonight for sure. We have two rules for the show: only as you should know by now, no bad language, and only one call per show. Matthew. I want to welcome some new affiliates to the program tonight. Let us begin with the commercial one, KAWL, thirteen seventy AM in York, Nebraska. All right. Now the following are non-comms, but they do cover these areas pretty well, so welcome to KFTW 95.5 in Fort Worth, Texas. We're going to be talking about Texas. KIYQ 107.1 in Las Vegas, over the hill. WEFA 92.5 FM in Ocala, Florida. WZQR 100.7, and I'm going to have trouble with this in Bokeelia, Florida. I believe that's correct. Bokeelia, Florida. KQRP. Not WKRP. KQRP, ninety-two point nine in Malakoff, Texas. KTSQ in Purley, Texas, on ninety-seven point three. And then finally, KZPZ. Kind of like that one, KZPZ, as in easy peasy. One hundred six point seven FM, Mount Vernon, Texas. So a lot going on in Texas, more than you know. I'm going to read you this, and you can make of this what you will. But it scared me a little bit. I guess you understand who the Inuit are, right? The Inuit up north. Well, the Inuit elders have sent a warning, actually, to NASA from the Inuit people. They are warning that the change in climate on our Earth is not due to global warming, but rather because they say the Earth is shifting a bit. Holy mackerel! The Inuits are a local people that live in the Arctic regions of Canada, the U.S., and Greenland. They're excellent weather forecasters, and so were their ancestors. Presently, they are warning NASA that the cause of change in weather, earthquakes, and so forth, not due to global warming as the world thinks. They also say the Earth has actually shifted or wobbled. Their sky has changed. Their sky has changed. The elders declare (listen very carefully) that the sun rises at a different position now, not where it used to previously. They also say now they've got longer daylight to hunt with. The sun is a lot higher than earlier. It gets warmer much quickly. Other elders across the north also confirming the same thing about the sky changing when interviewed. They also allege that the position of the sun, moon, and stars have all changed, causing changes in the temperature. This has also affected the wind, it is very difficult to predict the weather now, according to them, because of these changes. All the elders confirm that the Earth has shifted. Now, is that something to worry about, or is that something to worry about? The Earth has shifted. In other words, wobbled or tilted toward the north. So all the all the sky looks different to them. The stars, where the sun is, when the sun is, everything has changed. And sure enough, if you think about it, that that is definitely something that NASA might want to look into. All right, in a moment, a lady named Elaine, who lives in Texas. Matter of fact, Elaine moved to rural East Texas from Hawaii in late 2006. She very quickly realized that life in East Texas was, well, a bit different from what she left behind in Hawaii. At her new isolated country home, she soon realized that she and her son were not alone. Not alone. Elaine felt as if she was being watched. She noticed her rabbits were being set free; their cages, you know, opened during the night. Heard rocks being thrown at the house. Frightened. She didn't know what she was dealing with until one night she came face to face with what she could only call Bigfoot. Now, East Texas is renowned for its Bigfoot. That would be plural, I guess. Bigfoot, right? You wouldn't say foots, big foots, no. Bigfoot. It's the singular and the plural, I think. Anyway, we're going to interview Elaine tonight, and you're going to hear about it. She has not previously been interviewed on any radio program. She has not written any books. She is not profit-oriented. Yes, everybody wants money, but she doesn't appear to be doing anything at all to be trying to generate a profit from all of this. In fact, she's not going to let you know exactly where she is in East Texas. Nor are we necessarily using a name that will lead you to her. But she definitely is coming up next from the high desert in the great American Southwest. This is Midnight in the Desert, and yeah, Dancing Queen seems appropriate at the moment.
 
-[00:08:49] Ross Mitchell:  
+[00:08:49] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:09:03] Art Bell:  
@@ -313,7 +313,7 @@ I better have stuff to write a book, but I'm just trying to compile it all becau
 [00:27:36] Art Bell:  
 Oh, I bet you do. We'll be right back.
 
-[00:29:10] Ross Mitchell:  
+[00:29:10] Ross Mitchell (recording):  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:29:18] Art Bell:  
@@ -580,7 +580,7 @@ All right. Well, I'd like to get other recordings from you. We've got to take a 
 [00:48:54] Unknown Speaker 6:  
 The night
 
-[00:50:07] Ross Mitchell:  
+[00:50:07] Ross Mitchell (recording):  
 Midnight in the Desert is a wild trip across the day's divisor. Get your ticket to ride by calling 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:50:20] Art Bell:  
@@ -904,7 +904,7 @@ Yeah, and the police, they didn't know what to think. You know, nobody ever susp
 [01:16:30] Art Bell:  
 All right, Sierra. Thank you very much. We're going to take a break here. Elaine, when we come back, what do you folks think?
 
-[01:18:20] Ross Mitchell:  
+[01:18:20] Ross Mitchell (recording):  
 The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:18:36] Art Bell:  
@@ -1192,7 +1192,7 @@ Yep.
 [01:37:25] Art Bell:  
 Okay. Well, we'll see if we can reestablish communication with Elaine. Something happened and went just like that. We'll be right back.
 
-[01:38:59] Ross Mitchell:  
+[01:38:59] Ross Mitchell (recording):  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD fifty-five. That's MITD fifty-five.
 
 [01:39:15] Art Bell:  
@@ -1525,7 +1525,7 @@ Gotcha. All right. Well, I wouldn't like that. My guest is Elaine. No further ID
 [01:59:59] Unknown Speaker 11:  
 In
 
-[02:00:40] Ross Mitchell:  
+[02:00:40] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:00:55] Art Bell:  
