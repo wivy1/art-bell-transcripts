@@ -1713,10 +1713,10 @@ Well, I understand that people who believe the Bible and who accept the Christia
 [02:32:14] Art Bell:  
 All right, All right, hold it right there, and we'll come back and find out who did make the Archons. You know, it seems like he almost had to have, unless they were simply a byproduct of creation. If we buy into that creative instant, that tiny little thing smaller than a quark that became all that now is, all that we know of. I'm Art Bell.
 
-[02:33:11] Unknown Speaker 15:  
+[02:33:11] Unknown Speaker 15 (recording):  
 It is the night.
 
-[02:33:41] Unknown Speaker 1:  
+[02:33:41] Unknown Speaker 1 (recording):  
 My body's weak. I'm
 
 [02:34:12] Ross Mitchell (recording):  
