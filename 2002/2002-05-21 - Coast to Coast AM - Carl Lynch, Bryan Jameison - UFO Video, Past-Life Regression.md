@@ -47,7 +47,7 @@ Yeah, I thought maybe. I thought maybe. Okay. And so you have, and why it was wi
 Oh yeah, I've got almost an hour of other objects.
 
 [00:22:24] Art Bell:  
-Anything up in this class? I mean, to me, you know, I said on the air, it looks like something right out of Close Encounters of the Third Kind.
+Anything up in this class? I mean, to me, you know, I said on the air, this scene, it looks like something right out of Close Encounters of the Third Kind.
 
 [00:22:33] Carl Lynch:  
 Yeah, there's only one other clip, one other video I have of something that was doing flips over just right behind our house.
@@ -1664,7 +1664,7 @@ Well, they don't come to me for regression because I don't bump onto that.
 You don't.
 
 [01:50:01] Bryan Jameison:  
-I bumped onto a couple of artists that were artists in past lives. One of them an inspiring artist. Another was an artist that couldn't sell any paintings.
+I bumped onto a couple of artists that were artists in past lives. One of them an aspiring artist. Another was an artist that couldn't sell any paintings.
 
 [01:50:08] Art Bell:  
 But that's the closest you've come.
@@ -1895,7 +1895,7 @@ Wow, your guest is holding up really good. You're playing devil's advocate reall
 Thank you.
 
 [02:02:15] Caller 4:  
-Because I know you. You always talk about. You always wonder about. You know, thinking, geez, is reincarnation? You know, you swing towards that a little bit yourself. But anyway, I was sort of wondering. There's something that happened to me a little while back. My friend he had a cat, and I've known him for years. And the cat used to stare at the fish tank for years. It just sit up in a certain spot and stare at the fish tank and watch the fish all the time. Right. It got old after a while. It passed away. Right. And they got rid of the fish. And then my friend he got a new cat, and it would sit in the same spot, stare at the area where the fish tank was for hours on end. And I told him, I said, look at that. What? There's nothing there. Staring just like the other cat. And I was wondering, does this pass on to our pet? Could do animals reincarnate? Because that was really eerie. Because the cat did it all the time.
+Because I know you. You always talk about. You always wonder about. You know, thinking, geez, is reincarnation? You know, you swing towards that a little bit yourself. But anyway, I was sort of wondering. There's something that happened to me a little while back. My friend he had a cat, and I've known him for years. And the cat used to stare at the fish tank for years. It would just sit up in a certain spot and stare at the fish tank and watch the fish all the time. Right. It got old after a while. It passed away. Right. And they got rid of the fish. And then my friend he got a new cat, and it would sit in the same spot, stare at the area where the fish tank was for hours on end. And I told him, I said, look at that. What? There's nothing there. Staring just like the other cat. And I was wondering, does this pass on to our pet? Could do animals reincarnate? Because that was really eerie. Because the cat did it all the time.
 
 [02:03:00] Art Bell:  
 Oh, that's a great story. Apparently they do.
@@ -2024,7 +2024,7 @@ That's right.
 And that would seem such a nonsensical, at least from our perspective, a nonsensical endless loop of contrary existences.
 
 [02:08:21] Bryan Jameison:  
-Well, that's what I've been looking for 33 years: is some consistent patterns, and there are a few, but there's just as much mystery there as there was 32 years ago. I mean, for every answer I get, there are ten more questions. So it's a.
+Well, that's what I've been looking for for 33 years: is some consistent patterns, and there are a few, but there's just as much mystery there as there was 32 years ago. I mean, for every answer I get, there are ten more questions. So it's a.
 
 [02:08:37] Art Bell:  
 Well, I appreciate your honesty. West of the Rockies. You're on the air with Bryan Jameison. Hello. Hello there. Oh, that darn sticky button. West of the Rockies. Now you're on the air. Hello.
@@ -2051,7 +2051,7 @@ Well, I see the whole human experience. I don't mean to make light of it, but I 
 Ah,
 
 [02:09:40] Bryan Jameison:  
-We play these various roles. And one time you're the villain. Next time you're the hero, you know. Next time you're a member, you're always a member of the audience. So you get into these little charades that we go through, and we have to take them seriously, you know. Otherwise, why we keep doing it? And I find that that emotion seems to be one of the big things here, is we get into emotion here, whereas we don't do it quite the same way elsewhere. And so the when you talk about past life wisdom, how many wise people do you know of in body right now? I mean, the human race has not necessarily been known for its wisdom. So if you were never wise, you didn't have much to bring with you.
+We play these various roles. And one time you're the villain. Next time you're the hero, you know. Next time you're a member, you're always a member of the audience. So you get into these little charades that we go through, and we have to take them seriously, you know. Otherwise, why would we keep doing it? And I find that that emotion seems to be one of the big things here, is we get into emotion here, whereas we don't do it quite the same way elsewhere. And so the when you talk about past life wisdom, how many wise people do you know of in body right now? I mean, the human race has not necessarily been known for its wisdom. So if you were never wise, you didn't have much to bring with you.
 
 [02:10:23] Art Bell:  
 Your views are really interesting. I mean, it's a.
