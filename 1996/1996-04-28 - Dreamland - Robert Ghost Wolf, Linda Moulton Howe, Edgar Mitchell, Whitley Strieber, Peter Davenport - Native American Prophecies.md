@@ -1185,10 +1185,10 @@ Okay, look, sorry, let me ask this question. It's a two-part question, and then 
 And secondly, these other these other we'll recall dimensions, but these other levels of existence in those other dimensions or those other level of existence are they are there three dimensional worlds?
 
 [01:44:14] Art Bell:  
-All right, that's a good question. Both of them, good. Yes, we talk frequently of higher levels. Are there lower levels? Yes,
+All right, that's a good question. Both of them, good. Yes, we talk frequently of higher levels. Are there lower levels?
 
 [01:44:20] Robert Ghost Wolf:  
-There are. That's where your what chupacabra is coming from.
+Yes, there are. That's where your what chupacabra is coming from.
 
 [01:44:25] Art Bell:  
 The lower levels.
