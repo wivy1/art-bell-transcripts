@@ -818,7 +818,7 @@ It's like a motion picture film. We're going from frame to frame, from universe 
 Yes.
 
 [01:20:28] M. R. Franks:  
-But unlike a motion picture film, where every frame is defined and there's no way to get off track, this is a an assembly of universes, a lattice, if you will, so that the mind is free to go into different frames or universes. And he simply took the consciousnesses of his followers with him universes in which there were more fish in the basket, because every conceivable arrangement of matter exists.
+But unlike a motion picture film, where every frame is defined and there's no way to get off track, this is a an assembly of universes, a lattice, if you will, so that the mind is free to go into different frames or universes. And he simply took the consciousnesses of his followers with him to universes in which there were more fish in the basket, because every conceivable arrangement of matter exists.
 
 [01:21:05] Art Bell:  
 There was a guest on before you appeared tonight, Ed Dames.
