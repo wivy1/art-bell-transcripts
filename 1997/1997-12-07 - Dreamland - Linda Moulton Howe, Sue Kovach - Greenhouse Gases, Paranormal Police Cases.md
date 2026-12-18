@@ -85,7 +85,7 @@ Look forward.
 [00:16:47] Art Bell:  
 Take care, Linda Moulton Howe. I'm Art Bell.
 
-[00:16:52] Network Announcer:  
+[00:16:52] Network Announcer (recording):  
 This is Dreamland with Art Bell. Now here again is Art.
 
 [00:16:56] Art Bell:  
@@ -406,7 +406,7 @@ We want the problem fixed. We don't want this happening to anyone else.
 [00:37:19] USA Radio News:  
 Last month, the FBI ruled out a bomb blast or missile attack as possible causes that led to mechanical failure.
 
-[00:37:25] Network Announcer:  
+[00:37:25] Network Announcer (recording):  
 This is Dreamland with Art Bell. Now, here again is Art.
 
 [00:37:30] Art Bell:  
@@ -640,7 +640,7 @@ Well, I said it took some time, and there were some that I didn't get. So, but I
 [00:53:44] Art Bell:  
 All right, Sue, hold on. We'll be right back to you. I've got an idea that might be kind of fun. When we begin taking calls, maybe you can sense what I'm up to. From an area near Dreamland, this is Dreamland.
 
-[00:53:59] Network Announcer:  
+[00:53:59] Network Announcer (recording):  
 This is Dreamland with Art Bell. Now again, here's Art.
 
 [00:54:03] Art Bell:  
@@ -952,7 +952,7 @@ There are reports the Justice Department has given an ultimatum to Charlie Trie.
 [01:12:37] USA Radio News:  
 Key Republicans are staffing up criticism of Attorney General Janet Reno, demanding that the FBI mount an independent investigation of campaign finance. Reno says, despite her decision not to appoint an independent prosecutor, her department's own probe is not over. This is USA Radio News.
 
-[01:12:57] Network Announcer:  
+[01:12:57] Network Announcer (recording):  
 This is Dreamland with Art Bell. Now here again is Art.
 
 [01:13:01] Art Bell:  
