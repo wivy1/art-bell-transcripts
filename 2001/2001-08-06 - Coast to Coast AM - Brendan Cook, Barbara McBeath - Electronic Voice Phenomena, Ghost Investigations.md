@@ -2030,7 +2030,7 @@ Yeah, in other words, to help prove that it's not one of you.
 Right.
 
 [02:09:30] Art Bell:  
-No, I'm with you there. All right, fine. Well, that's an open invitation that I'm sure some will do it. This program's on tape, and they can pick it off. The last one that we have here, where was this done?
+No, I'm with you there. All right, fine. Well, that's an open invitation, and I'm sure some will do it. This program's on tape, and they can pick it off. The last one that we have here, where was this done?
 
 [02:09:42] Brendan Cook:  
 All right. Well, this last one, actually, we had played this on your last show, and we just got so many responses from it that we decided we'd play it again just to let people hear it who didn't have a computer or anything.
@@ -2285,7 +2285,7 @@ Okay.
 And in the '90s, my mom, who's since passed away, had the same experience. And I'm just if your guests and or yourself can comment on a commonality like that.
 
 [02:19:59] Art Bell:  
-Okay. All right. Well, we got to take a break, but we'll do that when we come back. We'll cover the subject of shadow people, and I'll ask my guests about that. It would go right along with what they're doing, wouldn't it? So how do you feel after hearing all of this? Little tingle down the spine, possibly. I have plenty of those. I'm Art Bell from the High Desert in the middle of the night. This is Coast to Coast AM.
+Okay. All right. Well, we got to take a break, but we'll do that when we come back. We'll cover the subject of shadow people, and I'll ask my guests about that. It would go right along with what they're doing, wouldn't it? So how do you feel after hearing all of this? A little tingle down the spine, possibly? I have plenty of those. I'm Art Bell from the High Desert in the middle of the night. This is Coast to Coast AM.
 
 [02:21:11] Art Bell:  
 Remember, we're only here for a blink of an eye, the cosmic blink of an eye. Anybody who passes away, you might as well tell them, "See you tomorrow," because you will. But we're there forever. At least many believe that. I'm Art Bell, and this is Coast to Coast AM. So appropriate, isn't it? All right, welcome back, my two guests, of course, Barbara McBeath and Brendan Cook from the GIS, the Ghost Investigator Society. Not everybody in the world has a computer, folks. If they want to get hold of you, and they can't email you or get to your website, do you have any sort of address or phone number that you can give people?
@@ -2321,7 +2321,7 @@ You know we have, and it's I mean it's been brought up to us before, but that re
 Ethics.
 
 [02:22:58] Brendan Cook:  
-You know, and a lot of stuff we do is pretty close to borderline on that, but that's one thing that is just kind of crossing over for us, and it's something I mean it almost be like befriending the person just to do that.
+You know, and a lot of stuff we do is pretty close to borderline on that, but that's one thing that is just kind of crossing over for us, and it's something I mean it'd almost be like befriending the person just to do that.
 
 [02:23:11] Art Bell:  
 Yeah, yeah. Do you understand, caller?
@@ -2624,7 +2624,7 @@ I just have I just want to ask when y'all play the samples of the ghost, it's we
 I'm not sure what you mean.
 
 [02:34:20] Caller 18 (Scott):  
-That you know how like a lot of the samples it'll play it'll have like this little feedback, but like during the voice or whatever, and it'll like I don't know like a microphone maybe, like feedbacking or something. It's weird. I'm not. What I'm trying to get is once I had a video camera, and my friends and I, it was about nine years ago. We had we were messing around with it, and it ended up that week I had had this haunting, and this the all these like demonic like pig growls came out over the videotape, and it went on for like three or four minutes. It was really strange. Demonic pig. The best way I can describe it is for me to be to do it, which would be kind of like it was like that. It was very strange. It sounded like a pig and a dog. It was very strange, and the thing would talk to me and my mom and do strange things. It was very strange.
+That you know how like a lot of the samples it'll play it'll have like this little feedback, but like during the voice or whatever, and it'll like I don't know like a microphone maybe, like feedbacking or something. It's weird. I'm not. What I'm trying to get at is once I had a video camera, and my friends and I, it was about nine years ago. We had we were messing around with it, and it ended up that week I had had this haunting, and this the all these like demonic like pig growls came out over the videotape, and it went on for like three or four minutes. It was really strange. Demonic pig. The best way I can describe it is for me to be to do it, which would be kind of like it was like that. It was very strange. It sounded like a pig and a dog. It was very strange, and the thing would talk to me and my mom and do strange things. It was very strange.
 
 [02:35:17] Art Bell:  
 All right, you two. You know, we've talked about things demonic, and I know you try and stay away from it, but inevitably, I'm sure that you have recorded a few that you probably considered on the demonic side. Yes.
@@ -2714,7 +2714,7 @@ About between five and six years.
 And what kind of things happen?
 
 [02:39:07] Caller 20:  
-Well, my wife hears most. The wife and actually the kids too. But a couple times, they about between most the bad stuff is between like two and four in the morning. Like I had the 23-year-old stepson. He was living with us at the time, but he was on the couch, and all of a sudden they just like they had the kitchen drawers was slamming, the silverware was flying, and everything else. And the wife we woke the wife up, and she went in, and he was laying on the couch. That's where he was sleeping then. But he was laying on the couch with his blanket over his head, and she asked him what was going on. He said, "I don't know. I'm afraid to go in and see what's happening." And there was a one day I was. This was in broad daylight. I was sitting on the couch. Nobody else was home, and I heard a baby crying. And I went outside and looked, and there was nobody around. No, well, actually, nobody around close to us even has a baby.
+Well, my wife hears most. The wife and actually the kids too. But a couple times, they about between most of the bad stuff is between like two and four in the morning. Like I had the 23-year-old stepson. He was living with us at the time, but he was on the couch, and all of a sudden they just like they had the kitchen drawers was slamming, the silverware was flying, and everything else. And the wife we woke the wife up, and she went in, and he was laying on the couch. That's where he was sleeping then. But he was laying on the couch with his blanket over his head, and she asked him what was going on. He said, "I don't know. I'm afraid to go in and see what's happening." And there was a one day I was. This was in broad daylight. I was sitting on the couch. Nobody else was home, and I heard a baby crying. And I went outside and looked, and there was nobody around. No, well, actually, nobody around close to us even has a baby.
 
 [02:40:15] Barbara McBeath:  
 Have you researched this house? Have you done some history research?
