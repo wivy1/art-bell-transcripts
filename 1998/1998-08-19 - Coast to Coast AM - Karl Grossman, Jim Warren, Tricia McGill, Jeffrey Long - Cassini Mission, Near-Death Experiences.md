@@ -307,7 +307,7 @@ Well, it's more than that. To get the U.S. Department of Energy, which has the e
 [00:35:36] Art Bell:  
 Look, my fax machine and the conduit to me is open. So if there's anybody checking radiation levels and we get any information, I'll pass it on. If you get any more information, you guys call me. We'll go from there. All right. Right. All right. Thank you all, and good night, gentlemen. And thank you very much for coming on. That's it. Now you've heard it. It may be completely groundless, but sort of sounded like there might be something to it. I'm Art Bell. This is Coast to Coast AM.
 
-[00:36:44] Ross Mitchell:  
+[00:36:44] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222.
 
 [00:37:09] Art Bell:  
