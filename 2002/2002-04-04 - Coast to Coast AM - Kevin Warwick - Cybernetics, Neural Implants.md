@@ -79,7 +79,7 @@ I'm the caller that gave you the idea to use time warp field generators to speed
 [00:18:43] Art Bell:  
 Oh, really? Okay, then I remember you. Well, I must say, you know, when you think about that a little bit, I wonder, you know, if you modify what he's said a little bit, so he would use electromagnets. Well, that might be one direction, or another direction simply might be permanent magnets. What if pistons were outfitted with a very very strong magnets, whether they be electromagnetic or whether they be simply magnetized, very strong permanent magnets? As the piston did its work, it would attract, repel, attract, repel, attract, repel, wouldn't it? And so, gosh, I wonder if that young man, some of you great thinkers out there, might apply some of your thinking to what he just said. He's kind of got an idea there. I just suddenly got my head ticking. You know, there might be some sort of magnetic aid. I'm not talking here about some sort of a machine, mysterious machine that'll get, you know, 5,000 miles to the gallon. But you might suddenly get a whole lot better mileage if you used magnetism in the piston process. What an interesting thought! Thank you, young man. I'm Art Bell, and this is Coast to Coast AM in the night time with open lines between now and the top of the hour, and then the professor, who's got the implant in his arm, now.
 
-[00:21:43] Ross Mitchell:  
+[00:21:43] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:22:16] Art Bell:  
@@ -1393,7 +1393,7 @@ Yeah, so press a button and my finger starts wiggling around. Well, that's serio
 [01:43:55] Art Bell:  
 Oh, I'm certain you're going to go right ahead with it, Professor. I can tell. Stand by, hold it right where you are. I'm Art Bell. And the professor.
 
-[01:45:52] Ross Mitchell:  
+[01:45:52] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:32] Art Bell:  
@@ -1615,7 +1615,7 @@ I'll go and try it in the lab now.
 [02:05:50] Art Bell:  
 Ah, no, don't do that. Stay right there, though. We've got another hour to do. Professor Kevin Warwick, the world's first human cyborg. I'm Art Bell.
 
-[02:07:05] Ross Mitchell:  
+[02:07:05] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:07:41] Art Bell:  
