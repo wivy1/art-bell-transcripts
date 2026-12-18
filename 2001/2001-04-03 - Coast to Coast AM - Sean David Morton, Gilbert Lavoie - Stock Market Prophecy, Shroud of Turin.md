@@ -737,7 +737,7 @@ With the negative face and the blood marks that are the cutout there.
 I see it. I see it. Yes.
 
 [02:00:59] Gilbert Lavoie:  
-And that, and you see that the it's as if the cloth was then was originally on the face, and then it was straightened out, and then in between the blood marks that were originally on the temples and cheeks, a snapshot you might say, or a negative image of the face came in between those blood marks that were originally on the temples and cheeks. If you get what I mean.
+And that, and you see that the it's as if the cloth was then, it was originally on the face, and then it was straightened out, and then in between the blood marks that were originally on the temples and cheeks, a snapshot you might say, or a negative image of the face came in between those blood marks that were originally on the temples and cheeks. If you get what I mean.
 
 [02:01:19] Art Bell:  
 I do. Yes.
@@ -1028,7 +1028,7 @@ Please, please.
 Telephone number for.
 
 [02:31:23] Art Bell:  
-By the way, Susan in Seattle writes, "Why shouldn't I believe this is just another Christian trying to make money off Jesus?" I tell you, he's a physician and internist, so probably has all the money he needs anyway.
+By the way, Susan in Seattle writes, "Why shouldn't I believe this is just another Christian trying to make money off Jesus?" I tell you, he's a physician and internist who probably has all the money he needs anyway.
 
 [02:31:39] Gilbert Lavoie:  
 I don't make any money on this. I spend money on it.
@@ -1499,7 +1499,7 @@ What's that?
 They bring forth fuzzy photographs to try and prove that a man and dinosaur walked along together happily, hand in hand, or a claw in hand.
 
 [03:16:17] Caller 7 (Steve):  
-Well, there's something really important I would want to get out, and that is in the first chapter of Genesis, in the first verse. You know, it says that the world was without form. Well, the Bible also says that God cannot create imperfection. Yes. So there's speculation here that there was more than one destruction, you know, other than the flood.
+Well, there's something really important here, though, I would want to get out, and that is in the first chapter of Genesis, in the first verse. You know, it says that the world was without form. Well, the Bible also says that God cannot create imperfection. Yes. So there's speculation here that there was more than one destruction, you know, other than the flood.
 
 [03:16:39] Art Bell:  
 They can't create imperfection? Then what are you and I doing here?
