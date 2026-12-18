@@ -8,7 +8,7 @@
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499.
 
 [00:00:52] Art Bell:  
-Thank you, Neil Diamond. I got my photo, you know. And it's up on the website. Hardly anybody gets to get a photo with Neil Diamond. But Ramona and I did. It was so cool. It's on the website now. Good morning, everybody. Well, hey, there's no way you can just not get chills with that song. There's nobody like Diamond, nobody. Well, there's always things I forget, so I've got a couple of notes for you. Note number one: Welcome WSGW AM in Saginaw, Michigan. Now taking the show seven nights a week. Good to have you with us, Saginaw. That's one. Two: Albert Taylor, author of Soul Traveler, is going to be up shortly. We're going to talk about a lot more than Soul Travel this time. Then I'm supposed to remind you that if you have a computer. `Broadcast.com` is is coming to see me all the way from Dallas. And there's this new, it's called a frame rate line or frame rate something or another. And then they're going to put in a computer, one fast computer. And we're going to be sending streaming video with this new G2 technology. In kind of a three month experiment, so go to my website where I embarrassingly speculated I might be wrong. Indeed, I am wrong, and you can link and go right over and download G2, so you're ready. It could happen as early as the end of the week. We'll see. Then one other item: Larry King and I are going to exchange visits. I'm going to be on Larry King Live Friday, March 5th, which should be quite an experience, for an hour, I am told. In return, he has promised to come on my program and talk to all you know everybody who used to listen to him here late at night. We should have a lot to talk about.
+Thank you, Neil Diamond. I got my photo, you know. And it's up on the website. Hardly anybody gets to get a photo with Neil Diamond. But Ramona and I did. It was so cool. It's on the website now. Good morning, everybody. Well, hey, there's no way you can just not get chills with that song. There's nobody like Diamond, nobody. Well, there's always things I forget, so I've got a couple of notes for you. Note number one: Welcome WSGW AM in Saginaw, Michigan. Now taking the show seven nights a week. Good to have you with us, Saginaw. That's one. Two: Albert Taylor, author of Soul Traveler, is going to be up shortly. We're going to talk about a lot more than Soul Travel this time. Then I'm supposed to remind you that if you have a computer. `Broadcast.com` is is coming to see me all the way from Dallas. And there's this new, it's called a frame rate line or frame rate something or another. And then they're going to put in a computer, one fast computer. And we're going to be sending streaming video with this new G2 technology. In kind of a three month experiment, so go to my website where I embarrassingly speculated I might be wrong. Indeed, I am wrong, and you can hit a link and go right over and download G2, so you're ready. It could happen as early as the end of the week. We'll see. Then one other item: Larry King and I are going to exchange visits. I'm going to be on Larry King Live Friday, March 5th, which should be quite an experience, for an hour, I am told. In return, he has promised to come on my program and talk to all you know everybody who used to listen to him here late at night. We should have a lot to talk about.
 
 Then, of course, there's The Source, and I want to tell you about that. Brad Steiger and I have written a book called The Source, which touches every single aspect of the paranormal. And then, in the end, in a way that I refuse to give away, ties it all together. In other words, so much in the world of the paranormal-whether it's what Al Taylor is going to talk about tonight, or it's UFO sightings, or it's Bigfoot sightings, or it's any one of a gazillion things-our speculation is, with some substance, that there is a single source that will explain all of this. And that's what the book is: The Source. If you would like a dual autograph copy, be aware, my tolerance for autographing is very, very small indeed, and so I will poop out early, which means that you must order soon if you want the Brad Steiger and Art Bell autograph. Brad Steiger, I think, has a lot of stamina, and will probably keep doing it, but I won't. So, if you want a copy of The Source autographed, it's 1-800-864-7991. Now it's hit in the bookstores nationwide, but of course there will not be autographs there. 1-800-864-7991. One last item. Something you didn't know: the guy who does the voice
 
@@ -73,7 +73,7 @@ Well, there are. Why did you hold things back, Albert?
 Because I, first of all, well, you got to remember here I was training astronauts at Johnson Space Center, and I knew if the book got out, I didn't want it to be too far out there, so that maybe I would lose my standing at NASA and all the other programs. So I was reluctant to really tell everyone exactly what was happening. Plus, it conflicted with my Catholic upbringing and everything that I've grown up with. So it was very difficult for me to even accept it myself, let alone try to tell someone else about it. But now I think I'm ready.
 
 [00:08:45] Art Bell:  
-No, how much did you hold back?
+Now, how much did you hold back?
 
 [00:08:48] Albert Taylor:  
 I'd say a good 40%.
@@ -175,7 +175,7 @@ No. So what? No, what did you do?
 Well, in light of all this, the thing is, is that I still kept thinking, okay, what's going on here? There's got to be something going on. My traveling companion was getting very upset, and that's what I mean about being available. Instead of me getting upset about it, you know,
 
 [00:12:06] Art Bell:  
-You know, you turn around your traveling companion at a moment like that, and you say, "We weren't supposed to be on that flight."
+You know, you turn around to your traveling companion at a moment like that, and you say, "We weren't supposed to be on that flight."
 
 [00:12:13] Albert Taylor:  
 Exactly. Exactly.
@@ -199,13 +199,13 @@ Just kidding.
 We weren't going the same place. I don't know if I took her seat, but I made a seat available for someone.
 
 [00:13:51] Art Bell:  
-When you went to Greece, did you happen to get Patmos?
+When you went to Greece, did you happen to get to Patmos?
 
 [00:13:55] Albert Taylor:  
 No.
 
 [00:13:56] Art Bell:  
-All right. The next time you go to Greece, be sure you get Patmos. Patmos is a Greek island that is like heaven. It's like going to heaven. Or at least I think it is.
+All right. The next time you go to Greece, be sure you get to Patmos. Patmos is a Greek island that is like heaven. It's like going to heaven. Or at least I think it is.
 
 [00:14:08] Albert Taylor:  
 I'm going. Well, when I went this time, I got away from the tour group, and I rented a motorcycle and I went up into the Dictean Mountains.
@@ -493,7 +493,7 @@ Oh yeah, well that's basically it. Is that when you limit the amount of informat
 Well, if you thought you had another shot at life, then you might do a lot of things you might not otherwise do.
 
 [00:26:30] Albert Taylor:  
-Well, you know, if you thought you had another shot at life, then you may really look at this one and say, well, why do I keep coming back here? I got a real point of this. I got to get it straight.
+Well, you know, if you thought you had another shot at life, then you may really look at this one and say, well, why do I keep coming back here? What's the real point of this? I've got to get it straight.
 
 [00:26:40] Art Bell:  
 Here's the real problem I've got with reincarnation. What the hell good is it?
@@ -625,7 +625,7 @@ Right. Right. And that has to do with being available. Like I mentioned before, 
 It's true.
 
 [00:33:58] Albert Taylor:  
-Yesterday is a canceled check. We only have right now, so it's very, very important for us to be alert and aware right now, because things are happening to us to help us to evolve every minute of the day. Sometimes I never thought I'd even get into this. I was talking, you know, I started off having out of body experiences, and now it's opened the door so wide that I'm covering reincarnation and past lives and more evolution.
+And yesterday is a canceled check. We only have right now, so it's very, very important for us to be alert and aware right now, because things are happening to us to help us to evolve every minute of the day. Sometimes I never thought I'd even get into this. I was talking, you know, I started off having out of body experiences, and now it's opened the door so wide that I'm covering reincarnation and past lives and more evolution.
 
 [00:34:25] Art Bell:  
 You know why? I'll tell you why. Because it's all tied together.
@@ -673,7 +673,7 @@ Right. Right.
 And you know we're talking three or four days here. Now you show me somebody sitting up after three or four days, and I'll sit down and listen real hard to their story.
 
 [00:37:56] Albert Taylor:  
-Well, you know what's amazing, Art, is speaking of real death and near death. I'm going to be in Seattle on the sixth speaking to the Seattle International Association of Near-Death Studies. Now I've been a member of IANDS for a number of years now, I think about seven years. And what's amazing to me, I've had a chance to talk to people from all over the U.S. and in different countries, and it doesn't matter what they believe. Some of them are atheists, some of them are Christians, some of them are Muslims. It doesn't matter. They all talk about some kind of spiritual experience after they've had this the near death, or after there's been a trauma. And 90% of them talk about the same thing, but don't know each other and have various beliefs. Beliefs, and some of them are atheists. So it's a puzzle to me why all of these people are having these isolated experiences and are talking about the same.
+Well, you know what's amazing, Art, is speaking of real death and near death. I'm going to be in Seattle on the sixth speaking to the Seattle International Association of Near-Death Studies. Now I've been a member of IANDS for a number of years now, I think about seven years. And what's amazing to me, I've had a chance to talk to people from all over the U.S. and in different countries, and it doesn't matter what they believe. Some of them are atheists, some of them are Christians, some of them are Muslims. It doesn't matter. They all talk about some kind of spiritual experience after they've had this the near death, or after there's been a trauma. And 90% of them talk about the same thing, but don't know each other and have various beliefs. Beliefs, and some of them are atheists. So it's a puzzle to me why all of these people are having these isolated experiences and are talking about the same thing..
 
 [00:38:52] Art Bell:  
 May I ask a question?
