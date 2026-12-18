@@ -21,10 +21,10 @@ Scientists do have an answer to a puzzling, a dead zone found this summer off th
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:15] Art Bell:  
-Well, you may have noticed a sort of a stutter start there, and I'm going to tell you what's going on. And I am not a happy camper about this. But I had all of my lines lit with people ready to go on the air with a comment about one thing or another, you know. And once again, all my phones cut off. They all just went like that suddenly. And this is something that occurred back when I was having phone lines dump on me all the time. It broke up one of my shows, and it might be doing it again. So I'm going to try and line all this up. Anyway, we're about to take phone calls. I think if whatever it is in the electronic world out there will allow me to do it. So, with that in mind, as I continue to shuffle some equipment around here, we'll be right back on the phones. Maybe.
+Well, you may have noticed a sort of a stutter start there, and I'm going to tell you what's going on. And I am not a happy camper about this. But I had all of my lines lit with people ready to go on the air with a comment about one thing or another, you know. And once again, all my phones cut off. They all just went like that suddenly. And this is something that occurred back when I was having phone lines dump on me all the time. It broke up one of my shows, and it might be doing it again. So I'm going to try and line all this up. Anyway, we're about to take phone calls. I think, I think, if whatever it is in the electronic world out there will allow me to do it. So, with that in mind, as I continue to shuffle some equipment around here, we'll be right back on the phones. Maybe.
 
 [00:21:21] Caller 1:  
-A customer came in. I work strictly nights at a gas station, and you get me through my night shifts. I thank God for you. Thank you for your station. And I was mentioning to him about an episode I had here in the station. He said to me, "Call Art Bell." I said, "To be honest with you, I said, 'Who the hell's Art Bell?'"
+A customer came in. I work strictly nights at a gas station, and you get me through my night shifts. I said, thank God for you. Thank you for your station. And I was mentioning to him about an episode I had here in the station. He said to me, "Call Art Bell." I said, "To be honest with you, I said, 'Who the hell's Art Bell?'"
 
 [00:21:36] Art Bell:  
 I am.
@@ -54,7 +54,7 @@ This gentleman was about - what he looked like, he was about forty years of age.
 Forty years of age, and you had to go show him how to pump gas.
 
 [00:22:04] Caller 1:  
-I had to show him how to do it. Obviously, first I went on the intercom, told him how to do it: lift the red lever, push the button, blah blah blah. He did not know how to do it. I had to go out. I was frustrated. It's like, haven't you ever pumped gas before? He said, "No, no big deal." So he pumped his gas. Came into the gas station. He took out, and you got to understand something here. I've got this all on tape. Okay.
+I had to show him how to do it. Obviously, first I went on the intercom, told him how to do it: lift the red lever, push the button, blah blah blah. He did not know how to do it. I had to go out. I was getting frustrated. It's like, haven't you ever pumped gas before? He said, "No, no big deal." So he pumped his gas. Came into the gas station. He took out, and you got to understand something here. I've got this all on tape. Okay.
 
 [00:22:25] Art Bell:  
 Okay. Proceed.
@@ -108,7 +108,7 @@ Well, for example, this was last summer. I'm driving along. It's a moonless nigh
 Well, you said that it - yeah, like a curtain, like it descended on you. Could you tell how wide an area around you was encompassed, or was that impossible to discern?
 
 [00:27:02] Caller 2:  
-It seemed to me as like a, I'd say about a half a mile in circumference. I mean, it was just incredible. I couldn't believe it.
+It seemed to me it was like, oh, I'd say about a half a mile in circumference. I mean, it was just incredible. I couldn't believe it.
 
 [00:27:10] Art Bell:  
 And what happened with this light?
