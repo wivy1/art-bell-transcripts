@@ -1405,7 +1405,7 @@ And yes, and many many people have said that actually because you we're not used
 [02:29:20] Art Bell:  
 Yes, indeed. All right, hold tight, y'all. So in other words, you begin drifting off. You start having little fantasies of whatever, and then, and you're out. From the high desert in the great American Southwest, this is Dark Matter.
 
-[02:31:37] Ross Mitchell:  
+[02:31:37] Ross Mitchell (recording):  
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:31:50] Art Bell:  
