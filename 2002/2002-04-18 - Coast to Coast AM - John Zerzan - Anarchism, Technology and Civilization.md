@@ -475,7 +475,7 @@ On Wall Street Thursday, the Dow lost 15 points. The Nasdaq was down eight. Jaso
 [00:59:01] Art Bell:  
 Call right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver Airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server, where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505
 
-[01:00:42] Ross Mitchell:  
+[01:00:42] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:01:18] Art Bell:  
@@ -1915,7 +1915,7 @@ John, hold on. We're at the bottom of the elevator. We've got a break here, and 
 [03:26:56] Art Bell:  
 Military weather control. The Indiana Hum, Planet X, Earth Changes, Underground Cities, Human Experiments by the Grays at New Mexico Military Bases, Lizard People under the Denver Airport, Green Children, Robot Cats. What on earth am I talking about? Of course, it's the one and only After Dark Newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. You can believe that in the April issue of After Dark. Subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505
 
-[03:29:27] Ross Mitchell:  
+[03:29:27] Ross Mitchell (recording):  
 Of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:30:02] Art Bell:  
