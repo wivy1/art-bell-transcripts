@@ -2256,7 +2256,7 @@ These people seem to think that they were kind of crazy for even questioning wha
 [02:50:19] Art Bell:  
 Yeah, well, if they want to do it, they now have an opportunity. It's like a representative when they go to Washington. They have the best of intentions, but when they get there, they get self-absorbed. They worry about only being reelected and perpetuating their own existence and all the rest of that. So we really do have a golden nugget of an opportunity here. If if NASA is listening and decides they'll participate. All right, bottom of the hour. We'll be right back. My guest is Richard C. Hoagland. The subject or subjects very non-trivial indeed. Maybe we can return some confidence and eliminate some cynicism. What do you think? This is CBC.
 
-[02:51:11] Ross Mitchell:  
+[02:51:11] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [02:51:45] Unknown Speaker 3:  
