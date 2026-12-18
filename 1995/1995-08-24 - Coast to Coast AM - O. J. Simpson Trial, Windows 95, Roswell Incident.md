@@ -180,7 +180,7 @@ This is Bob from Moses Lake, Washington.
 Yes, sir.
 
 [00:38:31] Caller 3 (Bob):  
-Yeah, I just the other day you're talking about the quickening, and I just wanted to say that people like Charlie and Doctor D are good arguments for that happening pretty soon. And I sure hope that Windows 95 is pretty easy, so they can use it.
+Yeah, I just the other day you were talking about the quickening, and I just wanted to say that people like Charlie and Doctor D are good arguments for that happening pretty soon. And I sure hope that Windows 95 is pretty easy, so they can use it.
 
 [00:38:47] Art Bell:  
 And you think? Would you call them architects of the quickening?
@@ -1561,7 +1561,7 @@ Well, you know those comets are very bad too, because when they give off, when t
 Now you're going to scare people.
 
 [01:58:46] Caller 21:  
-I'm mostly worried about Jupiter. I'm glad to see it; it's pretty far away from Jupiter, so under its influence.
+I'm mostly worried about Jupiter. I'm glad to see it; it's pretty far away from Jupiter, but it's still under its influence.
 
 [01:58:54] Art Bell:  
 Yeah, that's right. All right, thank you. And it has to move through the asteroid belt, doesn't it? So there's going to be various pulls and tugs on it there as well. And you know, everybody who's anybody is saying it's going to miss Earth. What do they know? I tend to think they're probably right, and the odds of it missing are much greater than of it hitting. But I just I think the timing of it, and the size of it, and the location of it, and all of that is very fascinating. And I guess that's all I'm going to say about it right now. You you be sure and get our newsletter. You take a look at that thing. It's something against a star field. It's very impressive, and and the photograph is going to come out very well. So anyway, you order get that newsletter if you don't have our newsletter yet. I can't imagine why. Wildcard line, you're on the air. Hello.
@@ -2691,7 +2691,7 @@ Well, no, you were saying that.
 I was saying there was a guy on CNN who was saying that computers and the whole trip, the whole information age, is evil.
 
 [02:49:29] Caller 38 (Sue):  
-Well, you know, you're not going to have any kind of window. Well, I don't know what you'll end up with, but it really takes over the whole computer.
+Well, you know, you're not going to have any kind of Windows. Well, I don't know what you'll end up with, but it really takes over the whole computer.
 
 [02:49:35] Art Bell:  
 Well, yeah, it's a new operating system.
