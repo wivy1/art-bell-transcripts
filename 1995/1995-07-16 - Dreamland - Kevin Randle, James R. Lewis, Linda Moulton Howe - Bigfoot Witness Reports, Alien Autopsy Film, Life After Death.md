@@ -1058,7 +1058,7 @@ No, it's for this winter. Didn't you pay attention to what I just said?
 [01:17:31] Jack Craig:  
 Huh? Boy, you talking to me?
 
-[01:17:32] Unknown Speaker 5:  
+[01:17:32] Unknown Speaker 5 (recording):  
 This Monday is Coats for Kids Night as the Chiefs host Burlington. Join Talk 102, the Salvation Army, Children's Hospital of Illinois, and the Peoria Chiefs in supporting this outstanding program. Remember, bring a child's coat, new or used, to the game. Coats for Kids, proudly supported by Talk 102.
 
 [01:17:48] Unknown Speaker 6:  
