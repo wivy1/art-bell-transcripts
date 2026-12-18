@@ -1120,7 +1120,7 @@ Prior to is even a more difficult question, we can come to if you want. But we d
 [01:26:20] Art Bell:  
 All right. Well, we'll talk about that, and and then perhaps even speculate about before, if you can do that. There was not time. There were not things. There was nothing, and then there was the singularity, and then there was everything, right? And and all of that, except for the instant after. All of that prior to is a complete mystery to the best minds in physics, and one of those is my guest tonight. His name is Dr. Brian Greene. From the high desert in the middle of the night. I'm Art Bell.
 
-[01:26:57] Ross Mitchell:  
+[01:26:57] Ross Mitchell (recording):  
 Would you pay 15 cents to hear this show in its entirety? That's the daily charge for streaming. Sign up at `www.coasttocoastam.com`. And
 
 [01:27:08] Art Bell:  
