@@ -778,7 +778,7 @@ Yeah, the rest of the story. Good good question.
 [01:36:52] Robert Morning Sky:  
 Thank you. Yes, I mean the the purpose of my spending this this year in going to the public and telling the story is that I think it's the timing is crucial. It is part of the the ending of the cycle. The the relationship was rather odd in that the star being in communicating, and it's a long story and how it occurred, but in communicating with my grandfather and the other five, essentially began to describe what I would call the warrior discipline, disciplines, the warrior ways of of beings in the stars, and what my grandfather and his friends discovered was that many of the Native American warrior ways, for example, the use of a vision quest, the use of something as simple as a feather, some of the techniques that were used in war were in fact born in the stars. And for my grandfather and the others, this was confirmation that all of the the ancient legends that we were born in the stars and that our ways came down to us from the stars, was confirmation to them.
 
-Now, if you then turn around and look at this being who my grandfather and the others in in called the star elder out of respect for his wisdom, and certainly that he came from the stars, the Star Elder, the Dean found himself in a primitive society. He found himself in a savage world. Now, if you were to land in the center of the deepest, darkest jungle, and suddenly these primitives walk up to you and using stones they begin to play this little game called Nintendo, certainly you're going to be astonished that where did you get this and how did you know? So there was there was surprise on both ends because a star being sees primitives practicing star ways, and primitives see a star being confirming that their ways, in fact, are born in the stars.
+Now, if you then turn around and look at this being who my grandfather and the others in in called the star elder out of respect for his wisdom, and certainly that he came from the stars, the Star Elder, the being, found himself in a primitive society. He found himself in a savage world. Now, if you were to land in the center of the deepest, darkest jungle, and suddenly these primitives walk up to you and using stones they begin to play this little game called Nintendo, certainly you're going to be astonished that where did you get this and how did you know? So there was there was surprise on both ends because a star being sees primitives practicing star ways, and primitives see a star being confirming that their ways, in fact, are born in the stars.
 
 [01:38:58] Art Bell:  
 All right. Well, we don't have a lot of time. So what became of the creature?
@@ -1013,7 +1013,7 @@ Here's one other fact seems relevant. Art, would you please ask your guest if he
 Thank you.
 
 [01:54:15] Robert Morning Sky:  
-I know I am completely ignorant of that, and again, can only suggest that it is a major coincidence. Or again, we just simply allow it to speak with me.
+No, I'm completely ignorant of that, and again, can only suggest that it is a major coincidence. Or again, we just simply allow it to speak with me.
 
 [01:54:27] Art Bell:  
 Hello. Good afternoon.
