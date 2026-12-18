@@ -697,7 +697,7 @@ All right.
 Thank you very much. Good night, Neil. That's Neil Slade. That's it. Absolutely amazing stuff. You've got to admit. I'm sorry I wasn't alive to see Mike. I was a little guy then, and I wouldn't have known Mike from Shinola. Well, with that in mind, we're going to break here, and when we come back, we're going to be talking about polar shifts. This is Coast to Coast AM.
 
 [00:41:25] Art Bell:  
-And I'm getting a lot of faxes that are saying on Mike the Headless Chicken, "BS. We don't believe it." Well, it's a UPI story, folks. You can pull it out of the archives. It was back in '45. It's true. Mike the Headless Chicken, who lived for four and one half years. Moreover, we've got a photograph of Mike up on the website right now. Just go down and go to Neil Slade's name and click on it, and you'll see Mike the Headless Chicken who lived. He lived until he choked on a kernel of corn, stuffed down his feeding neck. It's the truth. I don't care what you say. You can read the UPI story. Well, all right. Stewart Best is coming up shortly. He is an author, video producer, lecturer, audio news tapes, and so forth. He's a former professional corporate jet pilot for- in fact, for 25 years. Worked for Fortune 500 companies like General Electric, Northern Pacific, Burlington Northern, and so forth. Then he retired into professional photography, portraits, and commercial special effects. Moved into video production, documentaries on the enigmas of the world and Christian prophecy, which range from the political affairs of mankind, Earth changes and the coming polar shift. How many of you know what a polar shift is? It may not be a good thing, but it has occurred many times in Earth's past. So he's also, by the way, the person who produced actually 22 video productions, but including Iron Mountain: Blueprint for Tyranny, Iron Mountain 2, Iron Mountain 3, The Atlantis Chronicles, Harbinger of Trouble, Comet Hale-Bopp, UFOs: Gateway to Hell, Daniel and the Four Beast Powers, and much more. Author of eight investigative reports, books from Babylon Is Rising to Daniel and the Four Beast Powers. This is obviously going to be a very, very, very interesting interview, and so we're going to talk about all kinds of things. I think we are going to begin in a moment with a polar shift. Now, what is the polar shift? If you'll stay right where you are, you're about to find out. Well, all right, here we go. Here is Stewart Best. Stewart, welcome to the program.
+And I'm getting a lot of faxes that are saying on Mike the Headless Chicken, "BS. We don't believe it." Well, it's a UPI story, folks. You can pull it out of the archives. It was back in '45. It's true. Mike the Headless Chicken, who lived for four and one half years. Moreover, we've got a photograph of Mike up on the website right now. Just go down and go to Neil Slade's name and click on it, and you'll see Mike the Headless Chicken who lived. He lived until he choked on a kernel of corn, stuffed down his feeding neck. It's the truth. I don't care what you say. You can read the UPI story. Well, all right. Stewart Best is coming up shortly. He is an author, video producer, lecturer, audio news tapes, and so forth. He's a former professional corporate jet pilot for- in fact, for 25 years. Worked for Fortune 500 companies like General Electric, Northern Pacific, Burlington Northern, and so forth. Then he retired into professional photography, portraits, and commercial special effects. Moved into video production, documentaries on the enigmas of the world and Christian prophecy, which range from the political affairs of mankind to Earth changes and the coming polar shift. How many of you know what a polar shift is? It may not be a good thing, but it has occurred many times in Earth's past. So he's also, by the way, the person who produced actually 22 video productions, but including Iron Mountain: Blueprint for Tyranny, Iron Mountain 2, Iron Mountain 3, The Atlantis Chronicles, Harbinger of Trouble, Comet Hale-Bopp, UFOs: Gateway to Hell, Daniel and the Four Beast Powers, and much more. Author of eight investigative reports, books from Babylon Is Rising to Daniel and the Four Beast Powers. This is obviously going to be a very, very, very interesting interview, and so we're going to talk about all kinds of things. I think we are going to begin in a moment with a polar shift. Now, what is the polar shift? If you'll stay right where you are, you're about to find out. Well, all right, here we go. Here is Stewart Best. Stewart, welcome to the program.
 
 [00:43:59] Stewart Best:  
 Well, thank you for having me, Art. I really appreciate it.
@@ -718,7 +718,7 @@ Oh yes.
 The Atlantis Chronicles?
 
 [00:44:28] Stewart Best:  
-Well, The Atlantis Chronicles was a research video that we did to try and find out the truth about Atlantis, what it was really all about, and it's a very interesting video. That took four hours. It's a four-hour video.
+Well, The Atlantis Chronicles was a research video that we did to try and find out the truth about Atlantis and what it was really all about, and it's a very interesting video. That took four hours. It's a four-hour video.
 
 [00:44:42] Art Bell:  
 Four-hour video. UFOs?
@@ -931,7 +931,7 @@ Nothing to protect you from them, right?
 That's right, because it's the magnetic field that actually does most of the protecting. Which is one of the reasons why your satellites and/or manned satellites are below the Van Allen belt because they're protected by the Van Allen belt itself from the more lethal rays of the sun.
 
 [00:54:55] Art Bell:  
-So if suddenly it went zero, in essence, we would be immediately, particularly if it's a bad solar cycle time, which by the way we happen to be coming up on-
+So if suddenly it went to zero, in essence, we would be immediately, particularly if it's a bad solar cycle time, which by the way we happen to be coming up on-
 
 [00:55:07] Stewart Best:  
 Yes.
@@ -1267,7 +1267,7 @@ And he collated these plasma balls with the introduction of major earthquake act
 Well, then if it's not objects entering the atmosphere and it's plasma balls, that might explain why occasionally we get reports that plasma balls hover in midair. Because you know rocks don't do that; they fall, right? Anyway, we're going to break here at the top of the hour, and we'll be right back with Stewart Best. This is Coast to Coast AM.
 
 [01:22:01] Art Bell:  
-My guest is Stewart Best, and we are talking about possibility of a really big, really quick change coming upon us, and the fact that these signs are out there right now. Well, you know the story about Mike the Headless Chicken really made a lot of people angry. I don't know why. It's like they say, it can't be. It's not true. Well, go look. It's on my web page right now. Mike the Headless Chicken is there. Mike lived four years without a head. I'm sorry, like it or not, like it or lump it, it's a true story. It's an absolutely true story. Right now we're going back to Stewart Best and we're talking about something pretty freaky. It's a pole shift, and I just now got this in from Peter Davenport at the National UFO Reporting Center in Washington. "Good evening, Art and Ramona," he says. He knows Ramona. Some interesting sightings over the Western U.S. tonight. Just in the last couple hours, the first report we received from a woman in San Antonio at about 2400 hours Central. She alleges to have seen a prominent orange fireball with a long yellow tail move in level flight. That's underlined: in level flight, from her right to left as she faced the southwest. Said it was very strange indeed, could not possibly have been an aircraft, a meteor, or anything else. Then at 22:48 hours Pacific, 12 minutes earlier, a couple had a very interesting sighting of an oval object streaking across the sky in Ventura. No lights, very bizarre in appearance. Three minutes prior to the latter sighting at 23:15 Mountain, a witness allegedly saw a very strange triangular object near the Salt Lake City Airport. Also, there were apparently many witnesses to the explosion over northern Wisconsin last Thursday. It was very dramatic, they say. Peter. An explosion over Wisconsin, huh?
+My guest is Stewart Best, and we are talking about the possibility of a really big, really quick change coming upon us, and the fact that these signs are out there right now. Well, you know the story about Mike the Headless Chicken really made a lot of people angry. I don't know why. It's like they say, it can't be. It's not true. Well, go look. It's on my web page right now. Mike the Headless Chicken is there. Mike lived four years without a head. I'm sorry, like it or not, like it or lump it, it's a true story. It's an absolutely true story. Right now we're going back to Stewart Best and we're talking about something pretty freaky. It's a pole shift, and I just now got this in from Peter Davenport at the National UFO Reporting Center in Washington. "Good evening, Art and Ramona," he says. He knows Ramona. Some interesting sightings over the Western U.S. tonight. Just in the last couple hours, the first report we received from a woman in San Antonio at about 2400 hours Central. She alleges to have seen a prominent orange fireball with a long yellow tail move in level flight. That's underlined: in level flight, from her right to left as she faced the southwest. Said it was very strange indeed, could not possibly have been an aircraft, a meteor, or anything else. Then at 22:48 hours Pacific, 12 minutes earlier, a couple had a very interesting sighting of an oval object streaking across the sky in Ventura. No lights, very bizarre in appearance. Three minutes prior to the latter sighting at 23:15 Mountain, a witness allegedly saw a very strange triangular object near the Salt Lake City Airport. Also, there were apparently many witnesses to the explosion over northern Wisconsin last Thursday. It was very dramatic, they say. Peter. An explosion over Wisconsin, huh?
 
 [01:24:21] Stewart Best:  
 Well, we heard about it. I didn't actually see it.
@@ -1600,7 +1600,7 @@ You've got something here called UFOs: Gateway to Hell.
 Yes.
 
 [01:47:42] Art Bell:  
-Now, what exactly do you mean by that? We are inundated now with UFOs. With- Stewart, I've got to be honest with you. I saw one myself. I didn't see a light in the sky. I didn't see a vaguely, you know, fuzzy object. What I saw came above my head. It blanked out the stars and the moon. It was gigantic. It was triangular. It was silent, and it was moving. It was not flying. It was not in aerodynamic flight, Stewart. It was defying gravity. And this came over the head of myself and my wife, and we watched it go across the valley. I guarantee- There are few things in life I can guarantee, but I can guarantee you what I saw.
+Now, what exactly do you mean by that? We are inundated now with UFOs. With- Stewart, I've got to be honest with you. I saw one myself. I didn't see a light in the sky. I didn't see a vaguely, you know, fuzzy object. What I saw came above my head. It blanked out the stars and the moon. It was gigantic. It was triangular. It was silent, and it was moving. It was not flying. It was not in aerodynamic flight, Stewart. It was defying gravity. And this came over the head of myself and my wife, and we watched it go across the valley. I guarantee you. There are few things in life I can guarantee, but I can guarantee you what I saw.
 
 [01:48:29] Stewart Best:  
 Oh, absolutely. I don't question that a bit. My wife saw a very large triangular object when she left the bank one evening down in Menomonie.
@@ -1981,7 +1981,7 @@ No, this isn't Scotch, though.
 Goodbye. East of the Rockies, You're on the air. Hi, Stewart Best, Art Bell, whoever else might be around.
 
 [02:14:09] Caller 5:  
-Morning, Art.
+Good morning, Art.
 
 [02:14:09] Art Bell:  
 Morning. Where are you?
@@ -2208,7 +2208,7 @@ I'm not sure what a ghost is, but I do know that the Lord did say that ghosts ex
 They are. Okay, interesting answer. Wildcard line, you're on the air with Stewart Best. Hi.
 
 [02:29:52] Caller 8 (John):  
-Hi, Art. This is John, Bozeman, Montana.
+Hi, Art. This is John in Bozeman, Montana.
 
 [02:29:54] Art Bell:  
 Hello, John.
@@ -2334,7 +2334,7 @@ Thank you.
 Take care. I've always thought the two could go hand in hand. East of the Rockies, you're on the air with Stewart Best, and not a lot of time.
 
 [02:36:28] Caller 9:  
-Yeah, yeah. Since the term is Earth science, one caller mentioned Mr.- well, that says he had on. Let's look at the oceans as a lens that may be heating the Earth. This is kind of interesting concept. I'd like to be finding somebody that might- this is my own personal theory that you know the ocean could work as a lens to heat the core of the earth. Now somebody might say, well, the oceans are cold inside there, but a lens stays cold, but yet you can light a cigarette if you light it. Now, you want- I'm a little into astrogeology and volcanology and all that, and why there is a Ring of Fire, and this subject becomes rather interesting. The- to Michio Kaku, he might- I'd like to get some earth scientists interested in this theory of mine. What do you think about that, Art? And I'd like to know what your guest thinks about it too, because I think this could be, you know, kind of profound. There might be mountains in there. You might have scratches in the lens, but you still light a cigarette. The focal end is still in the center of the earth, and as the sun reacts on this, of course the earth is going to heat.
+Yeah, yeah. Since the term is Earth science, one caller mentioned Mr.- well, that says he had on. Let's look at the oceans as a lens that may be heating the Earth. This is kind of an interesting concept. I'd like to be finding somebody that might- this is my own personal theory that you know the ocean could work as a lens to heat the core of the earth. Now somebody might say, well, the oceans are cold inside there, but a lens stays cold, but yet you can light a cigarette if you light it. Now, you want- I'm a little into astrogeology and volcanology and all that, and why there is a Ring of Fire, and this subject becomes rather interesting. The- to Michio Kaku, he might- I'd like to get some earth scientists interested in this theory of mine. What do you think about that, Art? And I'd like to know what your guest thinks about it too, because I think this could be, you know, kind of profound. There might be mountains in there. You might have scratches in the lens, but you still light a cigarette. The focal end is still in the center of the earth, and as the sun reacts on this, of course the earth is going to heat.
 
 [02:37:42] Art Bell:  
 Well, you're talking about the theory of global warming, sir. Is what you're talking about the lens effect produced by additional things in our atmosphere? What you're talking about, I don't think it's just your theory. It's a lot of people's theory. Listen, we are running out of time, Stewart. I want you to be able to- We have a link to your website on our website now. I should have had that up much earlier. I should have asked you. Everybody has a website. I just forgot to ask. Also, the phone number where- and what you think, you know, people who have not been exposed to Stewart Best before and who want to be, what should they get first?
@@ -2346,7 +2346,7 @@ Well, boy, that's a hard question. It depends on their area of interest. We have
 Most of my audience is going to be more interested in that, I assure you, than they will be the politicals.
 
 [02:38:39] Stewart Best:  
-Yeah, then probably our UFO video and The Atlantis Chronicles. We are coming out in June with another one. Be about June 10th. I figure to have it off. It's called Mega Earth Changes and the Coming Polar Shift.
+Yeah, then probably our UFO video and The Atlantis Chronicles. We are coming out in June with another one. It will be about June 10th. I figure to have it off. It's called Mega Earth Changes and the Coming Polar Shift.
 
 [02:38:52] Art Bell:  
 Wow.
