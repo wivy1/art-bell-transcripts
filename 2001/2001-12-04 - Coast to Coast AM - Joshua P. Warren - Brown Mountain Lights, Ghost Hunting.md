@@ -1084,7 +1084,7 @@ Okay.
 [01:19:37] Art Bell:  
 Lines of magnetism, kind of like the Earth itself has. Very interesting. We've been hearing about these migratory problems lately, with the sun active above us, going crazy, actually. And the people... The people here on Earth, they've been going kind of crazy too. We'll be right back.
 
-[01:20:40] Ross Mitchell:  
+[01:20:40] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:21:15] Art Bell:  
