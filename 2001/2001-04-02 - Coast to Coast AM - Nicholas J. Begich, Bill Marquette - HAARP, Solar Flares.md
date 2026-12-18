@@ -131,7 +131,7 @@ Biggest ever recorded, then?
 Yeah, in the X-ray classification.
 
 [00:09:18] Art Bell:  
-Wow, wow. Now the good- there's good news and bad news. The good news is that you were telling me that because it had rotated almost over the edge, it's not- probably not headed toward Earth.
+Wow, wow. Now the good- there's good news and bad news. The good news is that you were telling me that because it had rotated almost over to the edge, it's not- probably not headed toward Earth.
 
 [00:09:32] Bill Marquette:  
 That's correct. That's it. As far as we can tell right now, the terrestrial effects of this flare will be minor. And the one on the twenty ninth that was I believe an X1.7. Right, but it was in a very favored position.
