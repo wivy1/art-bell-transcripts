@@ -316,7 +316,7 @@ You got to just report what your sources are telling you. I mean, for months I d
 [00:19:31] Art Bell:  
 Well, one thing's for sure. There- Thank you, Richard. And we'll be right back. There's something going on. There are too many reports out there now for nothing to be going on. This is something. The question is what and why the officialdom is reacting the way they are.
 
-[00:23:14] Ross Mitchell:  
+[00:23:14] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:23:46] Art Bell:  
@@ -700,7 +700,7 @@ Precisely.
 [00:43:11] Art Bell:  
 All right, good enough. Hold on, Richard. We'll be back to you after the break. So you're sort of caught up. This thing is going on by the hour. But one thing, whatever it is, it certainly is exciting. This is Coast to Coast AM.
 
-[00:44:16] Ross Mitchell:  
+[00:44:16] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:44:54] Art Bell:  
