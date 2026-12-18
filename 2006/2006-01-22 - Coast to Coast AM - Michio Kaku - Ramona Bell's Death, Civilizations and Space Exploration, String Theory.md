@@ -222,7 +222,7 @@ Well, it's in outer space where you don't have problems of scattering of light a
 Here, but wouldn't you also have that the moment you left the atmosphere? I mean, in the space station, for example.
 
 [00:59:07] Michio Kaku:  
-That's right. You could put this satellite pretty much on any platform up there, out of space. But the Kepler is one that's specifically designed, specifically designed to scan 100,000 stars, and hopefully it'll get about 600 Earth-like planets identified in outer space.
+That's right. You could put this satellite pretty much on any platform up there in outer space. But the Kepler is one that's specifically designed, specifically designed to scan 100,000 stars, and hopefully it'll get about 600 Earth-like planets identified in outer space.
 
 [00:59:27] Art Bell:  
 God, that would be exciting.
