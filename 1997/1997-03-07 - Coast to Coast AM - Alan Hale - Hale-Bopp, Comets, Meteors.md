@@ -77,7 +77,7 @@ So the one dead giveaway for a comet is a comet will move against the background
 Sure.
 
 [00:08:22] Alan Hale:  
-Since they're members of the solar system. So I went ahead and just sketched the little fuzzy thing and the stars that were around it, and then went into my office to see, you know, go through all the catalogs just to make sure there's nothing cataloged in that position. It didn't seem to be anything.
+Since they're members of the solar system. So I went ahead and just sketched the little fuzzy thing and the stars that were around it, and then went into my office to see, you know, go through all the catalogs just to make sure there's nothing cataloged in that position. There didn't seem to be anything.
 
 [00:08:39] Art Bell:  
 When did your heart begin to beat a little faster?
@@ -577,7 +577,7 @@ And
 All right, comets are said. Now this this is mythology and legend and Native American lore, but obviously comets are said to be harbingers of change. And I'm sure you get a lot of that. Could there, you know, at the basis, at the bottom of a lot of what is called myth, there's some grain of truth. And let's see, comets as harbingers of change. Where might such a myth have come from?
 
 [00:46:19] Alan Hale:  
-Actually, it's not that hard to understand. Put yourself back into shoes of someone who was living, say, five or six hundred years ago. there the people then were familiar, of course, with the the normal nighttime star patterns that we that they saw and that we see today.
+Actually, it's not that hard to understand. Put yourself back in the shoes of someone who was living, say, five or six hundred years ago. there the people then were familiar, of course, with the the normal nighttime star patterns that we that they saw and that we see today.
 
 [00:46:34] Art Bell:  
 Right.
@@ -601,7 +601,7 @@ And then fading off back into nowhere, say a couple of months later, I think it 
 That's true.
 
 [00:47:28] Alan Hale:  
-There's always a war. Rulers always die. There's an assassination. There's a plague or an earthquake or you name it. And I think it was only natural to associate that those events on Earth with the comet that was in the sky at that time, forgetting that two years ago, when there was no comet in the sky, there were still bad events happening. But people would make the association the events that happened when the comet was in the skies. Comets ended up getting this bad rap that when there's a comet in the sky, something bad happens. Well, maybe it always does because there's always something bad happening.
+There's always a war. Rulers always die. There's an assassination. There's a plague or an earthquake or you name it. And I think it was only natural to associate that those events on Earth with the comet that was in the sky at that time, forgetting that two years ago, when there was no comet in the sky, there were still bad events happening. But people would make the association the events that happened when the comet was in the sky. And comets ended up getting this bad rap that when there's a comet in the sky, something bad happens. Well, maybe it always does because there's always something bad happening.
 
 [00:48:00] Art Bell:  
 Well, maybe it's a little like the virgins tossed into the volcano business. Volcanoes erupt and then eventually they stop to stop erupting. And if you throw a virgin in, when they stop, you might conclude, therefore, that the virgin stopped the volcano.
@@ -661,7 +661,7 @@ I've been to Australia several times. It's a lovely place, and I look for any ex
 Well, that's a good one. All right. What is the best viewing time for us, and does it vary in the U.S. from where we are in the Southwest, say, to the Northeast corridor or Florida? Does it vary at all?
 
 [00:50:29] Alan Hale:  
-Not really. It's because the comet's basically visible in the same location from anywhere on the Earth. Just as the Earth turns, obviously, you know, the hours are different depending on where you're located, whether North America, Europe, whoever. Right now, the comet, as you know, is a morning object. Although it is far enough north now that it is starting to become visible in the evening sky during dusk, but very, very low in the northwest. When I've not seen it myself, that, but because I don't, I've got mountains in that direction. I can't. I don't have a good horizon in that direction.
+Not really. It's because the comet's basically visible in the same location from anywhere on the Earth. Just as the Earth turns, obviously, you know, the hours are different depending on where you're located, whether North America, Europe, whoever. Right now, the comet, as you know, is a morning object. Although it is far enough north now that it is starting to become visible in the evening sky during dusk, but very, very low in the northwest. I have not seen it myself, that, but because I don't, I've got mountains in that direction. I can't. I don't have a good horizon in that direction.
 
 [00:51:01] Art Bell:  
 Right. By when would you say it will be a good evening object?
@@ -1054,7 +1054,7 @@ We would regard it as a bad day.
 We'd regard a bad day, especially if you were in the the area under which it passed. You'd probably be holding your breath because I'm not sure we'd be able to predict its path that accurately ahead of time. We would certainly be seeing this as a possibility of an impact, and would hold our breath seeing if it really did or not.
 
 [01:18:23] Art Bell:  
-By the way, and there's got to be a quick answer because we're at the top of the hour. But in the movie Asteroid, they predicted that it was going to whack Kansas City, and and I was sitting there thinking, you know, they can't even properly predict when satellites are where they're going to impact, and they miss that by continent size margins. Was that unrealistic that it would hit Kansas City?
+By the way, and this has got to be a quick answer because we're at the top of the hour. But in the movie Asteroid, they predicted that it was going to whack Kansas City, and and I was sitting there thinking, you know, they can't even properly predict when satellites are where they're going to impact, and they miss that by continent size margins. Was that unrealistic that it would hit Kansas City?
 
 [01:18:45] Alan Hale:  
 I think we'd be able to say, be able to identify a hemisphere.
@@ -1078,7 +1078,7 @@ Otherwise, you cannot miss it.
 That's right. It is a very serious item. How do you think that the present brightness in the morning sky will compare to the best moment in the evening sky when it moves?
 
 [01:21:40] Alan Hale:  
-If it continues to behave itself, that isn't if. It should still be quite a bit brighter when we see it in the evening, toward the end of this month and early April, than it is right now. We still have quite a ways to go.
+If it continues to behave itself, that is an if, it should still be quite a bit brighter when we see it in the evening, toward the end of this month and early April, than it is right now. We still have quite a ways to go.
 
 [01:21:53] Art Bell:  
 Wow, people are never going to forget this. And you, and just let me. Then we'll go to the phones. Let me ask you about that. You are forevermore, forevermore, going to be associated with this comet and known by this comet. How do you feel about that?
@@ -1273,7 +1273,7 @@ So they could have been the discoverer, but they weren't.
 Theoretically.
 
 [01:31:41] Art Bell:  
-All right. We in the media, your fairly prominent Dr. Hale. Tom Bopp, on the other hand, is not. I mean, Bopp is almost like a mythical character who is never seen and never heard. Is there really a Mr. Bopp?
+All right. We in the media, you're fairly prominent, Dr. Hale. Tom Bopp, on the other hand, is not. I mean, Bopp is almost like a mythical character who is never seen and never heard. Is there really a Mr. Bopp?
 
 [01:31:59] Alan Hale:  
 He's a incredibly nice guy. He's very nice. I had not heard of Tom. I don't know if he'd heard of me or not prior to that infamous night.
@@ -1288,7 +1288,7 @@ Tom is an amateur astronomer who works and lives around Phoenix and was out with
 It it really is going to be a kind of an interesting couple of months for you now, because I think even though the media at a gigantic level has not yet grasped this, they're about to.
 
 [01:32:58] Alan Hale:  
-Yeah, they they're in the process of doing that right now. I've had, I'm getting, let's say, quite a few interviews. I give three or four interviews a day right now.
+Yeah, they they're in the process of doing that right now. I've had, I'm getting, like I say, quite a few interviews. I give three or four interviews a day right now.
 
 [01:33:06] Art Bell:  
 Really?
@@ -1471,7 +1471,7 @@ Well, Immanuel Velikovsky, for one.
 Okay, I have a tendency to discount the works of Velikovsky. He had a lot of ideas, which have since been shown to have been unverified. The idea that, for example, I think he was that Jupiter emits comets.
 
 [01:43:55] Caller 3 (Mark):  
-Well, yes, I agree with that. But his accounts from the middle of the second millennium are not myth. They're actually oral traditions and rock art and whatnot of a worldwide catastrophe and descriptions of you know horse hair, the raging bull, which this comet has got the two horns, and there's descriptions of it rising from the east and growing bright and heading north. And but I would suggest everybody to look into it. And my other question is, could you explain why NASA has cut off pictures from Hubble since October of '95?
+Well, yes, I agree with that. But his accounts from the middle of the second millennium are not myths. They're actually oral traditions and rock art and whatnot of a worldwide catastrophe and descriptions of you know horse hair, the raging bull, which this comet has got the two horns, and there's descriptions of it rising from the east and growing bright and heading north. And but I would suggest everybody to look into it. And my other question is, could you explain why NASA has cut off pictures from Hubble since October of '95?
 
 [01:44:32] Art Bell:  
 Well, he just explained that. Did you not, Doctor?
