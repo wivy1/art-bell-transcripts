@@ -4,7 +4,7 @@
 **Guests:** Don Berliner, Linda Moulton Howe, Michael Lindemann  
 **Topics:** Roswell, UFO Disclosure, Future Trends  
 
-[00:00:03] Unknown Speaker 1:  
+[00:00:03] Unknown Speaker 1 (recording):  
 The following program is made possible by a grant from the Bigelow Foundation. Welcome to Area 2000. This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near death and after death experiences. To contact the Bigelow Foundation during the work week, call Angela Thompson between nine a.m. and five p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:39] Art Bell:  
