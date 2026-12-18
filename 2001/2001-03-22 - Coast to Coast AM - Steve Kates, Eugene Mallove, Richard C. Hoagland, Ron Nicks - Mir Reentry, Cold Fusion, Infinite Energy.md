@@ -152,7 +152,7 @@ Quite rare, Art. You're absolutely right, and I've seen an amazing object once. 
 Oh, you saw that during the day?
 
 [00:13:40] Steve Kates:  
-Oh, I know. This is an evening. Okay, but this is amazing. I mean, this is just so rare. And I've witnessed, like many people, the propensity of these big fireballs moving across the sky. I remember back in New Jersey when I was quite young, looking into the early evening sky, an object shaking across the sky, making noises like that of a mini sonic boom. So the folks in Fiji and in Tonga, they got to see, and hopefully, we'll get to see some amazing footage of this man-made ending of Mir with, like they described it, fingers of light moving almost parallel to the horizon.
+Oh, no. This is in the evening. Okay, but this is amazing. I mean, this is just so rare. And I've witnessed, like many people, the propensity of these big fireballs moving across the sky. I remember back in New Jersey when I was quite young, looking into the early evening sky, an object shaking across the sky, making noises like that of a mini sonic boom. So the folks in Fiji and in Tonga, they got to see, and hopefully, we'll get to see some amazing footage of this man-made ending of Mir with, like they described it, fingers of light moving almost parallel to the horizon.
 
 [00:14:13] Art Bell:  
 Do you think, as you mentioned earlier, there were several privately chartered jets and planes that headed to the Pacific to see this? I wonder if they were, since they laid a little heavy on the reentry, the Progress rocket. I guess they had somebody had a heavy finger on it.
@@ -170,13 +170,13 @@ I think they may be disappointed. I think from what I've watched on the ground t
 I'm sure we're going to get an interview with an incredibly excited Mr. Tagahashi who was out there just about a mile or two from where it probably came down.
 
 [00:16:02] Steve Kates:  
-Oh, that's wonderful! I can't wait. I think that's exactly the most amazing stuff going on here. But Art, the whole point of this is, from my perspective, is that you know, folks can go out there as you do, as we do, and I know thousands of listeners do, maybe millions of listeners. I would hope you go out and you don't really need a lot of expensive equipment to see things. There's just a wealth of objects that you can observe regularly, and we observe the International Space Station on just about you know every other day here in Phoenix.
+Oh, that's wonderful! I can't wait. I think that's exactly the most amazing stuff going on here. But Art, the whole point of this is, from my perspective, is that you know, folks can go out there as you do, as we do, and I know thousands of listeners do, maybe millions of listeners, I would hope. You go out and you don't really need a lot of expensive equipment to see things. There's just a wealth of objects that you can observe regularly, and we observe the International Space Station on just about you know every other day here in Phoenix.
 
 [00:16:31] Art Bell:  
 Oh, it's very bright.
 
 [00:16:32] Steve Kates:  
-Oh, it's beautiful, and even the Hubble Space Telescope. I tell the folks on one of the TV shows that the stations here in Phoenix how to see that, and they're amazed that that little dot has given us this beautiful series of the eye into the depth of the universe. So there's so much to see out there, and you know we just want to stay in touch with.
+Oh, it's beautiful, and even the Hubble Space Telescope. I tell the folks on one of the TV shows that the stations here in Phoenix how to see that, and they're amazed that that little dot has given us this beautiful series of the eye into the depth of the universe. So there's so much to see out there, and, you know, we just want to stay in touch with that.
 
 [00:16:49] Art Bell:  
 How long do you think the International Space Station might be up there?
