@@ -1117,7 +1117,7 @@ Here we go.
 We're inviting you to speak with us. You might have to tell your name. You talk with us and you introduce yourself. I'm Barbara.
 
 [01:11:38] Art Bell:  
-That sure does sound like a woman laughing to me. And okay, so that's Barbara leaving the mausoleum, closing the door, and then comes the laugh. Is anybody here? No, no, no, no. Let's go back here. Here - that is clearly a woman's laugh.
+That sure does sound like a woman laughing to me. And okay, so that's Barbara leaving the mausoleum, closing the door, and then comes the laugh. Is anybody here? No, no, no, no. Let's go back here. Here we go. That is clearly a woman's laugh.
 
 [01:12:35] Barbara McBeath:  
 Yeah, there was me and Jenny were the two women that were there, and neither one of us laughed like that. That wasn't our laugh.
