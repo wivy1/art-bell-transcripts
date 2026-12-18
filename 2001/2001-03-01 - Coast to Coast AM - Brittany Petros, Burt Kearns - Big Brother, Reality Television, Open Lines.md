@@ -1536,10 +1536,10 @@ Hi, Art. My name is Melissa. I'm calling from London.
 Hi, Melissa from London, Ontario.
 
 [01:40:53] Caller 1 (Melissa):  
-Okay. Yeah. I'm calling to tell you about a show called The Lofters, which is based in Toronto.
+Okay. Yeah. I'm calling to tell you about a show called *The Lofters*, which is based in Toronto.
 
 [01:41:00] Art Bell:  
-That's a Canadian show.
+That's a Canadian show?
 
 [01:41:02] Caller 1 (Melissa):  
 Yep, and it actually features live feed on the internet. Do you want the URL?
@@ -1551,7 +1551,7 @@ No, don't give it to me on the internet. We can find it.
 It's called the Lo-
 
 [01:41:11] Art Bell:  
-It's called the Lofters.
+It's called *The Lofters*.
 
 [01:41:12] Caller 1 (Melissa):  
 Lofters.
@@ -1560,13 +1560,13 @@ Lofters.
 And what is it all about?
 
 [01:41:14] Caller 1 (Melissa):  
-Basically, what it is is they sent eight people, four guys and four girls, to live in a loft for a year. And the main difference with the rest of the shows that you've been talking about tonight is that they actually get paid to stay there for the entire year. Nobody gets kicked off. Nobody, you know, there's no voting against a certain person, no alliances or anything like that. But they actually make TV shows on the live feed.
+Basically, what it is, is they sent 8 people, 4 guys and 4 girls, to live in a loft for a year. And the main difference with the rest of the shows that you've been talking about tonight is that they actually get paid to stay there for the entire year. Nobody gets kicked off. Nobody, you know, there's no voting against a certain person, no alliances or anything like that. But they actually make TV shows on the live feed...
 
 [01:41:50] Art Bell:  
-Just like Big Brother.
+Just like *Big Brother*.
 
 [01:41:51] Caller 1 (Melissa):  
-That are basically produced by the people who live in the loft.
+...that are basically produced by the people who live in the loft.
 
 [01:41:54] Art Bell:  
 That's just like Big Brother, then.
@@ -1578,10 +1578,10 @@ Well, yeah, basically like Big Brother. I never actually saw Big Brother, so.
 Well, is this just the tension between them? Is that kind of what they focus on, or-
 
 [01:42:04] Caller 1 (Melissa):  
-Not so much as the type of programming that they're doing? I mean, there is a nightly show weeknights on a channel here, but basically it shows them interviewing people. They get to go and interview rock stars, and they chat with people on their website. So there is a lot of contact with the outside world.
+Not so much as the type of programming that they're doing. I mean, there is a nightly show, weeknights, on a channel here. But basically, it shows them interviewing people. They get to go and interview rock stars, and they chat with people on their website. So there is a lot of contact with the outside world.
 
 [01:42:34] Art Bell:  
-So it's an internet only thing, or it's on TV as well.
+So it's an internet-only thing, or it's on TV as well?
 
 [01:42:37] Caller 1 (Melissa):  
 It's on TV as well.
