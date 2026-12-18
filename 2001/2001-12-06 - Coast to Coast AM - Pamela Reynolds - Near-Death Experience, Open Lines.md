@@ -566,7 +566,7 @@ You channel it, huh?
 I channel it from the land that I live on, the sacred ground here.
 
 [00:38:28] Art Bell:  
-So it's the land that talks to you.
+So it's the land that talks to you?
 
 [00:38:31] Caller 9 (Russell):  
 It's the land that communicates with me when I'm in a certain state.
@@ -596,7 +596,7 @@ What is your talk host's name?
 His name is Zane Emerson Waldo.
 
 [00:39:12] Art Bell:  
-Zane Emerson Waldo.
+Zane Emerson Waldo?
 
 [00:39:15] Caller 9 (Russell):  
 Emerson Waldo.
