@@ -581,10 +581,10 @@ Altadena, California.
 It's right on the borders there of Pasadena.
 
 [00:47:04] Art Bell:  
-Okay. I am most curious to know what kind of person a skeptic is, and boy, you're really at the top of the list after having read what I read introducing you here. You're really at the top of the list. So, I mean, what kind of person becomes? I don't know, skeptic. What kind of guy are you? I mean, do you kick cats?
+Okay. I am most curious to know what kind of person a skeptic is, and boy, you're really at the top of the list after having read what I read introducing you here. You're really at the top of the list. So, I mean, what kind of person becomes, well, I don't know, a skeptic? What kind of guy are you? I mean, do you kick cats?
 
 [00:47:25] Michael Shermer:  
-Really, a skeptic is not. Just like little much is it just a way of thinking?
+Really, a skeptic is not so much as it's just a way of thinking.
 
 [00:47:29] Art Bell:  
 A way of thinking.
@@ -1054,7 +1054,7 @@ Okay, so what happened was 5,000 to 7,000 years ago is religions and state socie
 But if you don't believe in all of these things that that dictate this control you've talked about, well, then where are you?
 
 [01:21:12] Michael Shermer:  
-Well, that's what states are for too. States have laws. Actually, states are better out than religion. Religion just has moral precepts that says you're going to be punished in the next life if you're not good.
+Well, that's what states are for too. States have laws. Actually, states are better at it than religion. Religion just has moral precepts that says you're going to be punished in the next life if you're not good.
 
 [01:21:21] Art Bell:  
 So your morality, personal morality,
@@ -2002,7 +2002,7 @@ Well, the easiest, simplest way to spike, particularly the blood pressure one is
 I'll be damned.
 
 [02:26:56] Michael Shermer:  
-And that's what I said when this guy told me. I said, "Oh, come on! There's no way I'm going to be able to do this." And so I tried it, and I could spike my blood pressure by like 60 points in a matter of seconds, just by squeezing your sphincter muscle while you give the answer. It's the most unbelievable thing, but it's absolutely true. The lie detector test is not a reliable thing. It should not be used in well, it isn't allowed to be used in court, and it shouldn't be because it's not reliable and it's easy to beat.
+And that's what I said when this guy told me. I said, "Oh, come on! There's no way I'm going to be able to do this." And so I tried it, and I could spike my blood pressure by like 60 points in a matter of seconds, just by squeezing your sphincter muscle while you give the answer. It's the most unbelievable thing, but it's absolutely true. The lie detector test is not a reliable thing. It should not be used in court. Well, it isn't allowed to be used in court, and it shouldn't be because it's not reliable and it's easy to beat.
 
 [02:27:25] Art Bell:  
 Well, I've heard some things on this program that would definitely spike your sphincter.
