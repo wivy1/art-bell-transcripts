@@ -1622,7 +1622,7 @@ You are in my family's home area. My family is from Gonzales, Louisiana, which i
 Pretty haunted state, to be sure.
 
 [02:14:22] Barbara McBeath:  
-Yes, it's a wonderful state. I love it, but we've never.
+Yes, it's a wonderful state. I love it, but we've never done it.
 
 [02:14:27] Art Bell:  
 When you all go on vacation, wherever it is that you go on vacation, Barbara, do you always carry your gear with you?
