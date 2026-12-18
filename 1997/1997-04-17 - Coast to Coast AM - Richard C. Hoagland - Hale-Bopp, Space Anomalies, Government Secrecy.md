@@ -41,7 +41,7 @@ Well, you're right about the internet. It has certainly, you know, it helps and 
 On balance. Well, I'm hoping it's going to help because I've spent a lot of time and effort getting some stuff over to Keith Rowland, our our able web webmaster.
 
 [00:08:08] Art Bell:  
-Well, let us begin there, so that everybody has an opportunity to begin heading Direction, what do you have up on the web tonight?
+Well, let us begin there, so that everybody has an opportunity to begin heading in that direction, what do you have up on the web tonight?
 
 [00:08:17] Richard C. Hoagland:  
 Well, every time you introduce me, the one thing that you neglect to mention is that I am head of a multidisciplinary investigation, a team of people who are literally laboring around the country tonight on various projects designed to move us forward, to to bring that frontier a little closer to where ordinary folks who don't have the resources to pursue these studies can make a determination whether we're dealing with fact or fantasy.
@@ -293,7 +293,7 @@ First, though, the BayGen Freeplay Radio.
 And start your collection of After Dark newsletters. Call toll free 1-800-917-4278. Call right now.
 
 [00:37:05] Art Bell:  
-All right, this is something that I've done about four times a year, and I'm going to begin doing it again now to keep you informed on how the program, this program, is going. I spoke earlier in the day with Mike Elder, who is the operations manager of WLS Radio in Chicago, which, by the way, originally stood for World's Largest Store. did you know that? The mighty WLS eight ninety in Chicago, and Mike was overjoyed as was I when I heard that our numbers, survey numbers, in Chicago, in one book, in this last book, have for all categories of twelve years old plus, have doubled. We have actually doubled the survey numbers in Chicago. So I want to thank everybody in Chicago and in the surrounding areas. Actually, when you're talking about WLS, you're talking about thirty eight states or something, so they're heard all over the place. But in Metro Chicago, our numbers doubled in one survey. The larger markets, as the surveys come out, reported first, and so now I want to turn my attention to Andy Ludlam at KABC, who I communicated with earlier in the day. And the numbers for Los Angeles are in, and they are absolutely staggering. In my time period, from midnight to four in Los Angeles, we have pulled a 13.9 share. Now, in a city the size of Los Angeles, that is absolutely beyond belief. And 13.9 as a share for all categories of 12 plus rates among the highest ratings achieved by any radio station in Los Angeles. So I have a lot of people to thank, and this morning they would obviously be the people of Chicago, the people of Los Angeles, who obviously are listening in gigantic numbers. As a matter of fact, in Los Angeles, this 13.9 rating is over roughly no, it's over twice the share of the next closest competitor. In other words, we have twice the listeners of the next closest competitor, and as you know, there are many, many, many radio stations in Los Angeles. So it is a great honor, and I want to thank everybody there. And I am going to Mike, rather Andy Ludlam, suggested that I would frame the survey, and that's probably exactly what I'm going to do. I'm going to put it in a nice frame somewhere. It's one of the best ever received. So, having said that, in a moment, no, not a moment, right now, let's go back to Manhattan and Richard C. Hoagland. Richard,
+All right, this is something that I've done about four times a year, and I'm going to begin doing it again now to keep you informed on how the program, this program, is going. I spoke earlier in the day with Mike Elder, who is the operations manager of WLS Radio in Chicago, which, by the way, originally stood for World's Largest Store. did you know that? The mighty WLS eight ninety in Chicago, and Mike was overjoyed as was I when I heard that our numbers, survey numbers, in Chicago, in one book, in this last book, have for all categories of twelve years old plus, have doubled. We have actually doubled the survey numbers in Chicago. So I want to thank everybody in Chicago and in the surrounding areas. Actually, when you're talking about WLS, you're talking about thirty eight states or something, so they're heard all over the place. But in Metro Chicago, our numbers doubled in one survey. The larger markets, as the surveys come out, reported first, and so now I want to turn my attention to Andy Ludlam at KABC, who I communicated with earlier in the day. And the numbers for Los Angeles are in, and they are absolutely staggering. In my time period, from midnight to four in Los Angeles, we have pulled a 13.9 share. Now, in a city the size of Los Angeles, that is absolutely beyond belief. And 13.9 as a share for all categories of 12 plus rates among the highest ratings ever achieved by any radio station in Los Angeles. So I have a lot of people to thank, and this morning they would obviously be the people of Chicago, the people of Los Angeles, who obviously are listening in gigantic numbers. As a matter of fact, in Los Angeles, this 13.9 rating is over roughly no, it's over twice the share of the next closest competitor. In other words, we have twice the listeners of the next closest competitor, and as you know, there are many, many, many radio stations in Los Angeles. So it is a great honor, and I want to thank everybody there. And I am going to Mike, rather Andy Ludlam, suggested that I would frame the survey, and that's probably exactly what I'm going to do. I'm going to put it in a nice frame somewhere. It's one of the best ever received. So, having said that, in a moment, no, not a moment, right now, let's go back to Manhattan and Richard C. Hoagland. Richard,
 
 [00:40:08] Richard C. Hoagland:  
 You can take a moment if you want.
@@ -1196,7 +1196,7 @@ Click on that, and it takes you directly to the good stuff. Yep. From which you 
 Sure.
 
 [01:56:47] Richard C. Hoagland:  
-Is not cheap. And to produce high quality video product from that to provide the information to people out of the hinterlands all across the country tonight. That's not cheap.
+Is not cheap. And to produce high quality video product from that to provide the information to people out in the hinterlands all across the country tonight. That's not cheap.
 
 [01:56:58] Art Bell:  
 Yeah, it all costs money.
@@ -1622,7 +1622,7 @@ Deterrence,
 Yes, deterrence. And indeed, reflecting on history, though we got close, it worked. I mean, so far it's worked.
 
 [02:33:32] Richard C. Hoagland:  
-Well, but again, you're taking history as we've been given it through the official channels. Are you sure it worked? Are you sure the Cold War really existed at all? That it wasn't one huge shaggy dog story to all occupied while the really important events of history were quietly going on underground and behind the scenes.
+Well, but again, you're taking history as we've been given it through the official channels. Are you sure it worked? Are you sure the Cold War really existed at all? That it wasn't one huge shaggy dog story to keep us all occupied while the really important events of history were quietly going on underground and behind the scenes.
 
 [02:33:50] Art Bell:  
 Well, we've had an opportunity to crush some SSATs and other things that were clearly. Oh, lots of neat toys that
@@ -1676,7 +1676,7 @@ Yes.
 Sorry, couldn't resist. People, I want to talk for a second about this. When I have you on the air and we do a program as we are tonight, I get reactions that vary from "Man, this guy is traddling on about nothing" or "This is boring" to "Oh my God, the light bulb went on. This is the most exciting thing I've ever heard." And it seems to depend on how people listen to you. If they really listen to you, they get it. If they just sort of casually have the radio on, they don't get it at all. It doesn't sink in. No light bulbs go on, and they just hear chatter. And I get a mix. There's no middle ground. They either seem to not get it, or they completely get it. Have you noticed that in the reaction that you get to people who write to you?
 
 [02:36:29] Richard C. Hoagland:  
-Well, yeah. I mean, over the last 15 years, there's been an extraordinarily broad segment of people that we've exposed, you know, our data to. Sure. And a lot of people, because we're not used to in this culture taking anything seriously, except the Fed or you know Newt Gingrich's bank account, or you know stuff like that. This does sound like it's coming from outer space to most people. They have no reference. Now your audience is different because they're used to thinking about things that normally folks don't think about. It's true. But even so, as I said at the top of the show, you yourself do not often tell your audience when you're being serious as opposed to when you have things on that are just fun and games. And because we don't have an educational system that's worth anything in terms of discernment, in terms of figuring things out, what most people do is they listen for a familiar authority figure. The fact that Ted Koppel says nice things about me, that Arthur Clarke says nice things about me, that Bob Jastrow says nice things about me-these are people that some people know, and everybody knows Koppel. For a lot of people, it's going to be, oh, Ted Koppel says something. Maybe I should listen to him, even though they haven't a clue to what I'm talking about. It's just that Ted Koppel, an authority figure that they see every night on ABC, you know, acknowledge that I did something 20 years ago before NASA said it's true. That puts you in a whole different ballpark.
+Well, yeah. I mean, over the last 15 years, there's been an extraordinarily broad segment of people that we've exposed, you know, our data to. Sure. And a lot of people, because we're not used to in this culture taking anything seriously, except the Fed or you know Newt Gingrich's bank account, or you know stuff like that. This does sound like it's coming from outer space to most people. They have no reference. Now your audience is different because they're used to thinking about things that normally folks don't think about. It's true. But even so, as I said at the top of the show, you yourself do not often tell your audience when you're being serious as opposed to when you have things on that are just fun and games. And because we don't have an educational system that's worth anything in terms of discernment, in terms of figuring things out, what most people do is they listen for a familiar authority figure. The fact that Ted Koppel says nice things about me, that Arthur Clarke says nice things about me, that Bob Jastrow says nice things about me-these are people that some people know, and everybody knows Koppel. For a lot of people, it's going to be, oh, Ted Koppel says something. Maybe I should listen to him, even though they haven't a clue as to what I'm talking about. It's just that Ted Koppel, an authority figure that they see every night on ABC, you know, acknowledge that I did something 20 years ago before NASA said it's true. That puts you in a whole different ballpark.
 
 [02:38:00] Art Bell:  
 Yeah. How do you think that got to Mr. Koppel?
@@ -2096,7 +2096,7 @@ Oh, I'm calling you. I'm totally shocked that I got through. Okay. Okay. Yeah. T
 Turn it off.
 
 [03:07:59] Caller 5:  
-Oh yeah. Okay. I turn it off. Okay. I have something interesting that well might interest you guys. I'm from Auburn, Washington.
+Oh yeah. Okay. I turn it off. Okay. I have something interesting that, well, it might interest you guys. I'm from Auburn, Washington.
 
 [03:08:08] Art Bell:  
 Yes.
@@ -2216,7 +2216,7 @@ Oh yes. Oh, you must understand that from the way the sun is coming up.
 Oh, that's what that stuff was coming. Oh, I wondered it was getting light out. Anyway, you've done it again.
 
 [03:13:26] Art Bell:  
-Yeah. Well, you've done it again. Thank you, Richard. And it's not a goodbye. It's until next time, and I have a feeling that's not going to be far away.
+Yeah. Well, you've done it again. Thank you, Richard. And as always, it's not a goodbye. It's until next time, and I have a feeling that's not going to be far away.
 
 [03:13:36] Richard C. Hoagland:  
 I do too.
