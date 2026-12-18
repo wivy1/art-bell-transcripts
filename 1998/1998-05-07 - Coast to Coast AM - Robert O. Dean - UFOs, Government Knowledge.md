@@ -314,7 +314,7 @@ Oh. Okay.
 So. So.
 
 [00:33:13] Caller 3 (Tim):  
-I. I read over him. That was the only one that really kind of concerned me. You know. So. I really appreciate Art. That's all. Really wanted to know.
+I. I read over him. That was the only one that really kind of concerned me. You know. So, I really appreciate it, Art. That's all I really wanted to know.
 
 [00:33:20] Art Bell:  
 All right. Thank you very much. No, I don't worry about all the stuff that is written. You know, if you're worried about that, you'd spend all your time worrying about it. It is done generally by small minds who have much too much time on their hands and generally are not employed legitimately. On the international line, you're on the air. Hello.
@@ -326,7 +326,7 @@ Let me just get the radio here, Art.
 Okay. Where are you?
 
 [00:33:41] Caller 4 (Steve):  
-Ah, good morning. I'm calling. Steve calling from Ecum Secum, Nova Scotia, listening in on 920 CJCH Halifax.
+Ah, good morning. I'm calling. Steve calling from Ecum Secum, Nova Scotia, Art, listening in on 920 CJCH Halifax.
 
 [00:33:48] Art Bell:  
 Yes, sir.
@@ -488,7 +488,7 @@ Can you hear me okay?
 Hear you fine. Well, hold on a minute. We got echo. See if I can correct that. Okay, let me try again here. Yeah, it's a little bit better. Where are you?
 
 [00:39:10] Caller 5:  
-I am calling from Hurst, Texas. Listen to you at 570 KLIF.
+I am calling from Hurst, Texas. Listening to you at 570 KLIF.
 
 [00:39:16] Art Bell:  
 Yes, sir.
@@ -614,7 +614,7 @@ Fine. I love your show.
 Thank you.
 
 [00:42:53] Caller 7 (Richard):  
-I heard about the show that you had last. Some about statues in the Rocky Mountains.
+I heard about the show that you had last, something about statues in the Rocky Mountains.
 
 [00:43:00] Art Bell:  
 Ah, yes, with Robert Ghost Wolf, and we've got photographs on the website of those.
@@ -968,7 +968,7 @@ But this object that you've just been quoting about, what the RAF is talking abo
 Ah, yes, I know. And I again, I don't mean in any way to worry you, but you know that same Wave Rider fax that was up there that caused you so much grief. It made a prediction about a triangular craft observed headed from the British area toward America across the North Atlantic. It predicted that.
 
 [01:03:35] Robert O. Dean:  
-Well, I think it's happening all the time, Art. These big black triangles have been spotted now for quite a number of years. I'm sure you're familiar with the famous flap that went on some years back in the Hudson Valley, Hynek and Philip Imbrogno wrote a beautiful book called Night Siege about these gigantic black triangles that were hovering all over the Hudson Valley. This one gigantic object covered over the Indian Point nuclear reactor for over an hour. Thousands of people had stopped on the freeways and were looking at this thing. And then we had a similar flap in Belgium, where the big black triangles were being spotted, and now they're being spotted all over northern England.
+Well, I think it's happening all the time, Art. These big black triangles have been spotted now for quite a number of years. I'm sure you're familiar with the famous flap that went on some years back in the Hudson Valley. Hynek and Philip Imbrogno wrote a beautiful book called Night Siege about these gigantic black triangles that were hovering all over the Hudson Valley. This one gigantic object covered over the Indian Point nuclear reactor for over an hour. Thousands of people had stopped on the freeways and were looking at this thing. And then we had a similar flap in Belgium, where the big black triangles were being spotted, and now they're being spotted all over northern England.
 
 [01:04:18] Art Bell:  
 And that's what I saw myself. That's my big black triangle.
@@ -3617,7 +3617,7 @@ So we have any opportunity to get a good sight at all, or to get a what? To get 
 I'm crossing my fingers. I mean, I'll be in just about the right area at just about the right time, and it is indeed possible, particularly at sea, that we may get quite a display. I'm really looking forward to it.
 
 [03:47:08] Caller 30:  
-Well, I wish you a lot of luck, and I want to thank you while I have you on the line because I don't know if I'll ever get an opportunity to talk to you again. I've listened to you for probably about five years now, and you got me through a lot of sleepless nights when I was in law school. And I really I spend more time listening to your show than I did on my studies. Everything went okay, but it was really very enjoyable. And I continue to listen to you whenever I get an opportunity.
+Well, I wish you a lot of luck, and I want to thank you while I have you on the line because I don't know if I'll ever get an opportunity to talk to you again. I've listened to you for probably about five years now, and you got me through a lot of sleepless nights when I was in law school. And I really I spent more time listening to your show than I did on my studies. Everything went okay, but it was really very enjoyable. And I continue to listen to you whenever I get an opportunity.
 
 [03:47:33] Art Bell:  
 Thank you, my friend.
@@ -3737,7 +3737,7 @@ I don't have it on me, but I believe it was. He was ridiculed for being a ufolog
 Well, they have certainly used it for fuel to suggest that there are artificial objects at Cydonia, but Richard has never been identified, as far as I know, as a ufologist.
 
 [03:51:15] Caller 32 (Chris):  
-Well, then he should be ticked off. But you know, like you hear about that explosion in space, you know, as soon as I heard you say it, the news was delivered, and there it was in the USA Today. It was in The Tennessean. Oh yes. And I was like, hey, you know, this because sometimes I hear things on your show, and I've got them all way looking for it, and I can't find it. But there it was, national news, explosion in space. But the stuff in Mars, nah, I don't believe it anymore. I did for a while, but you know, I can't find it nowhere. So I'm gonna have to just don't believe it no more.
+Well, then he should be ticked off. But you know, like you hear about that explosion in space, you know, as soon as I heard you say it, the news was delivered, and there it was in the USA Today. It was in The Tennessean. Oh yes. And I was like, hey, you know, this because sometimes I hear things on your show, and I've gone all the way looking for it, and I can't find it. But there it was, national news, explosion in space. But the stuff in Mars, nah, I don't believe it anymore. I did for a while, but you know, I can't find it nowhere. So I'm gonna have to say, I just don't believe it no more.
 
 [03:51:46] Art Bell:  
 You can't find what nowhere no more.
