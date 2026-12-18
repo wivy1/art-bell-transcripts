@@ -101,7 +101,7 @@ Exactly.
 Yeah,
 
 [00:16:30] Caller 2 (Joseph):  
-And he would be the le creme to le creme of a good interview.
+And he would be the le creme de la creme of a good interview.
 
 [00:16:37] Art Bell:  
 We'll look into it, sir. Thank you very much. Yeah, I bet there would be a lot of stories that could be told. Stories that it's really amazing to me how many stories just never make it to the news. You never hear them. You know, unless you're listening to long-form talk radio like this, you're never going to hear them. This may be the only. Sometimes a story will break here, and then, of course, spread to the mainstream press. That has happened many times. But other times, you will only hear it here. It will never go anywhere else. Doesn't mean it's not true. It just means that for some collective, interesting reason, the mainstream press doesn't print it. West of the Rockies, you're on the air. Hello.
