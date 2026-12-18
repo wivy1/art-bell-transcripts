@@ -1522,7 +1522,7 @@ This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home
 [00:57:37] Art Bell (recording):  
 Hi, this is Art Bell. I have absolutely no idea what my program is all about. I never do. Night to night, it's whatever's hot. That's what we do. Whatever's going on during the day, or whatever we can cook up. It's fun though, and it's right here. It's CBC, Chancellor Broadcasting Company for the strange and unusual. It's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas. Is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week right here on Dreamland.
 
-[00:59:01] Ross Mitchell:  
+[00:59:01] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:59:23] Art Bell:  
@@ -2101,7 +2101,7 @@ You know, that doesn't make any sense. What you just said to me anyway makes no 
 [01:19:29] Unknown Speaker 3 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[01:20:54] Ross Mitchell:  
+[01:20:54] Ross Mitchell (recording):  
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:21:17] Art Bell:  
@@ -2542,7 +2542,7 @@ See you later. That was the big retort. It's nice down here. Yeah, well, it may 
 [01:40:40] Unknown Speaker 4 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[01:41:12] Ross Mitchell:  
+[01:41:12] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:41:35] Art Bell:  
